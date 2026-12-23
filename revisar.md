@@ -190,6 +190,24 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           87
         ]
+      ],
+      "yoNuncaFrases": [
+        [
+          0,
+          720
+        ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
+        ]
       ]
     }
   },
@@ -23594,12 +23612,8527 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 87,
       "original": "Ame sia ame nano xexlẽme si wòno le round si va yi me",
       "propuesta": "Fefewɔla ɖe sia ɖe nano zi siwo sɔ kple zi siwo wòno le fefe ƒe ɣeyiɣi si va yi me."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 0,
+      "original": "Miatrɔ egbe egbe miagblɔ nu si miewɔ kpɔ gbeɖe o. Ame si wɔe kpɔ la nano",
+      "propuesta": "Mitrɔ nu, ame ɖeka megbe ame bubu, miagblɔ nu si miewɔ kpɔ gbeɖe o. Fefewɔla siwo wɔe kpɔ la nano nu."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 1,
+      "original": "Ame aɖeke megblɔ na nye kpɔ be nye tɔ le sue o",
+      "propuesta": "Ame aɖeke megblɔ nam kpɔ be nye gbɔdɔdɔnu sue o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 2,
+      "original": "Ame aɖeke megblɔ na nye kpɔ be meƒona hurr le alɔ̃ me o",
+      "propuesta": "Ame aɖeke megblɔ nam kpɔ be nye gbɔgbɔ wɔa gbe ne medɔ alɔ̃ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 3,
+      "original": "Ame aɖeke megblɔ na nye kpɔ be matso afɔ le afɔ dzi elabena mele tsɔtsɔ kabakaba o",
+      "propuesta": "Ame aɖeke mebia nye kpɔ be mawɔe blewu vie, elabena mele wɔwɔm kaba akpa o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 4,
+      "original": "Nyemé nye phone ge toilette me kpɔ o",
+      "propuesta": "Nye asitelefon mege afɔkpɔƒe ƒe kɔnu me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 5,
+      "original": "Condom megbã ɖe nye ŋu kpɔ o",
+      "propuesta": "Gbɔdɔdɔkotoku megbã ɖe ŋunye kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 6,
+      "original": "Nyemagbugbɔ nu kple ame si le afi sia gbeɖe o",
+      "propuesta": "Nyematu nu na ame si le afisia gbeɖe o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 7,
+      "original": "Nyemagbugbɔ nu kple player si le nye ɖusime gbeɖe o",
+      "propuesta": "Nyematu nu na fefewɔla si le nye ɖusime gbeɖe o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 8,
+      "original": "Nyemetsɔ ame bubuwo ƒe taste hea wo kpɔ gbeɖe o",
+      "propuesta": "Nyemegblɔ nu vɔ̃ tso nu siwo ame bubuwo lɔ̃ ŋu kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 9,
+      "original": "Nyemegblẽ bathroom ƒe ʋɔ nu ʋu ne mele aƒe gbeɖe o",
+      "propuesta": "Nyemegblẽ afɔkpɔƒe ƒe ʋɔtru ʋuʋu ɖi ne mele aƒe gbeɖe o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 10,
+      "original": "Nyemeʋu fridzia zi geɖe henɔ lalam be nuɖuɖu yeyewo nado kpɔ o.",
+      "propuesta": "Nyemeʋu tsifafaɖoƒe ƒe ʋɔtru zi geɖe henɔ mɔ kpɔm be nuɖuɖu yeye aɖe adze le eme kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 11,
+      "original": "Nyemewu enu be maɖu ŋdinu le ŋdi kanya le ɣeyiɣi si me ame bubuwo dze ŋkekea gɔme xoxo o.",
+      "propuesta": "Nyemeɖu abolo si wotoa le ami me le ŋdi si me ame bubuwo dze woƒe ŋkeke gɔme xoxo kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 12,
+      "original": "Nyemé police station me va kpɔ o",
+      "propuesta": "Nyemeɖo kpovitɔwo ƒe dɔwɔƒe kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 13,
+      "original": "Nyemé camp wɔ le towo me kpɔ o",
+      "propuesta": "Nyemeɖo avɔxɔ aɖe atsɔ anɔ towo me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 14,
+      "original": "Nyemexɔ kukiwo kpɔ evɔ nyemenya nusi xɔm menɔ la ƒe susu sue aɖeke o.",
+      "propuesta": "Nyemelɔ̃ ɖe internet dzi ƒe kukiwo dzi mànya nu si lɔ̃m mele ŋu o kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 16,
+      "original": "Nyemé ame bubu ƒe private parts shave kpɔ o",
+      "propuesta": "Nyemelu ame bubu ƒe gbɔdɔdɔnuwo ƒe fuwo kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 17,
+      "original": "Nyemé police officer ƒo kpɔ o",
+      "propuesta": "Nyemeƒo kpovitɔ aɖe kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 18,
+      "original": "Nyemetsɔ \"nyateƒenya\" kpe ɖe nane si menye nyateƒe ŋutɔŋutɔ o ŋu kpɔ o.",
+      "propuesta": "Nyemetsɔ «nyateƒeme» kpe ɖe nane si menye nyateƒe tututu o ŋu kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 19,
+      "original": "Nyemetsi nane kpɔ henɔ mɔ kpɔm be aɖo kpe edzi be menya nu tso kɔmpiutawo ŋu o.",
+      "propuesta": "Nyemetsi mɔ̃ aɖe nu eye gbugbɔ na wòwɔ dɔ, hena mɔ kpɔm be aɖo kpe edzi be menya kɔmpiuta ŋuti nu kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 20,
+      "original": "Nyemé ga ɖo bet dzi kpɔ o",
+      "propuesta": "Nyemeƒo ga ƒe fefe kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 22,
+      "original": "Nyemé ame scratch alo ame scratch nye le sex me kpɔ o",
+      "propuesta": "Nyemeka ame kple asikɔ̃wo alo ame mekam kple asikɔ̃wo le gbɔdɔdɔ me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 23,
+      "original": "Nyemé ta ɖe eme na ame esi nyemese nu si wògblɔna o kpɔ o",
+      "propuesta": "Nyemekli ta na ame aɖe esi nyemele eƒe nyawo dzi tom o kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 24,
+      "original": "Nyemeʋuʋu ta le dzeɖoɖo aɖe me tso nyati aɖe si ŋu nyemenya fucking susu aɖeke le o ŋu kpɔ o.",
+      "propuesta": "Nyemekli ta le dzeɖoɖo aɖe me le nya aɖe si ŋu nyemenya nane kura o kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 25,
+      "original": "Nyemé nye partner bla le sex me kpɔ o",
+      "propuesta": "Nyemebla nye lɔlɔ̃tɔ le gbɔdɔdɔ me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 27,
+      "original": "Nyemé dance koŋkoŋ kpɔ o",
+      "propuesta": "Nyemeɖu ɣe amama kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 28,
+      "original": "Nyemé dance koŋkoŋ le mirror ŋkume kpɔ o",
+      "propuesta": "Nyemeɖu ɣe amama le ahuhɔe ƒe ŋkume kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 29,
+      "original": "Nyemé ame bubu ƒe glass me no nu esi ame ma menya o kpɔ o",
+      "propuesta": "Nyemeno nu tso ame bubu ƒe kplu me esi ame ma menya o kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 30,
+      "original": "Nyemé mixed drink wu 5 no le zã ɖeka me kpɔ o",
+      "propuesta": "Nyemeno aha si wohe kple nono bubu la ƒe kplu atɔ̃ wu le zã ɖeka me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 31,
+      "original": "Nyemé shot si le dzom me no kpɔ o",
+      "propuesta": "Nyemeno aha kpluvi si le dzo dom kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 32,
+      "original": "Nyemégbugbɔ nu kple ame si le braces me kpɔ o",
+      "propuesta": "Nyemetu nu na ame si ƒe aɖuɖoɖonu le nu me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 33,
+      "original": "Nyemégbugbɔ nu kple ame si metsri kpɔ o",
+      "propuesta": "Nyemetu nu na ame si melé fu kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 34,
+      "original": "Nyemewɔ Google dzi nane le nyaʋiʋli aɖe titina be matsɔ aɖo kpe edzi ko be nye nya sɔ o.",
+      "propuesta": "Nyemedi nane le Google dzi le nyaʋiʋli aɖe titina be maɖo kpe edzi ko be nye nya sɔ kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 35,
+      "original": "Nyemé internet dzi di mɔ siwo dzi woato flirt kpɔ o",
+      "propuesta": "Nyemedi mɔ siwo woato alé lɔlɔ̃tɔ le internet dzi kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 36,
+      "original": "Nyemedi nusiwo kplɔ wo nɔewo ɖo ƒe nuwuwu hafi wu enu kpɔ o.",
+      "propuesta": "Nyemedi televiziɔ̃ dzi sinitata si wogbã ɖe akpa geɖe me ƒe nuwuwu hafi mekpɔe vɔ kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 38,
+      "original": "Nyemé internet dzi di mɔ siwo dzi woato awɔ oral sex nyuie kpɔ o",
+      "propuesta": "Nyemedi ale si woawɔ gbɔdɔdɔ kple nu nyuie wu le internet dzi kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 39,
+      "original": "Nyemé nye ŋkɔ di le Google dzi kpɔ o",
+      "propuesta": "Nyemedi nye ŋkɔ le Google dzi kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 41,
+      "original": "Nyemé do le gotagome kpɔ o",
+      "propuesta": "Nyemeɖe mi le go kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 42,
+      "original": "Nyemé do le beach dzi kpɔ o",
+      "propuesta": "Nyemeɖe mi le ƒuta kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 43,
+      "original": "Nyemé do eye toilette ƒe tsi splasha nye kpɔ o",
+      "propuesta": "Nyemeɖe mi eye afɔkpɔƒe ƒe tsi kɔ ɖe dzinye kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 45,
+      "original": "Nyemé sex position trɔ elabena cramp xɔ nye kpɔ o",
+      "propuesta": "Nyemetrɔ nɔnɔme le gbɔdɔdɔ me elabena ŋutilã ƒe lã vɛm vevie kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 46,
+      "original": "Nyemé contact aɖe ƒe ŋkɔ trɔ be woamanya ame kae wònye o kpɔ o",
+      "propuesta": "Nyemetrɔ ame aɖe ƒe ŋkɔ le nye telefon me be woamanya ame kae wònye o kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 47,
+      "original": "Nyemetrɔ ha si ame bubu ƒo kpɔ o elabena mebu be tɔnye enyo wu le nyateƒe me",
+      "propuesta": "Nyemetrɔ ha si ame bubu ƒo kpɔ o elabena mebu be tɔnye nyo wu le nyateƒe me."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 49,
+      "original": "Nyemetrɔ nye profile foto kpɔ henɔ mɔ kpɔm be ame aɖe koŋ nakpɔe o.",
+      "propuesta": "Nyemetrɔ nye ŋkɔta kpɔ henɔ mɔ kpɔm be ame aɖe tɔxɛ nakpɔe o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 50,
+      "original": "Nyemé plan kple xɔlɔ̃wo cancel be mawɔ sex kple ame aɖe kpɔ o",
+      "propuesta": "Nyemegbe ɖoɖo si le xɔ̃nyewo kple nye dome be mawɔ gbɔdɔdɔ kple ame aɖe kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 51,
+      "original": "Nyemé One Direction ƒe ha ha kpɔ o",
+      "propuesta": "Nyemedzi One Direction ƒe ha kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 54,
+      "original": "Nyemé goal si womexɔ o ɖu dzidzɔ kpɔ o",
+      "propuesta": "Nyemeɖu dzidzɔ ɖe fudo si womelɔ̃ ɖe edzi o ta kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 55,
+      "original": "Nyemekpɔ nane si me nublanuinya kura le le fiẽnuɖuɖu me kpɔ o elabena nye kuviatɔ akpa be maɖa nu.",
+      "propuesta": "Nyemeɖu fiẽnu si me nublanuinya kura le elabena asɔ ku nam akpa be maɖa nu kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 56,
+      "original": "Nyemé nu ɖa esi mele koŋkoŋ kpɔ o",
+      "propuesta": "Nyemeɖa nu esi mele amama kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 57,
+      "original": "Nyemé vandalism wɔ kpɔ o",
+      "propuesta": "Nyemegblẽ ame bubu ƒe nunɔamesiwo ɖe dziku me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 58,
+      "original": "Nyemé nuɖuɖu si me cannabis le ɖu kpɔ o",
+      "propuesta": "Nyemeɖu nuɖuɖu si me cannabis le kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 59,
+      "original": "Nyemeɖu nane si ge ɖe anyigba to sekɛnd atɔ̃ ƒe sea dzi wɔwɔ me kpɔ o.",
+      "propuesta": "Nyemeɖu nane si ge ɖe anyigba esi mebu be sɛkɔnd atɔ̃ me wòte ŋu anɔ anyi womagblẽ o kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 60,
+      "original": "Nyemé nuɖuɖu ɖu tso ame aɖe ƒe ŋutilã dzi kpɔ o",
+      "propuesta": "Nyemeɖu nu tso ame aɖe ƒe ŋutilã dzi kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 62,
+      "original": "Nyemé nye penis alo breasts sɔ kple nye xɔlɔ̃wo tɔ kpɔ o",
+      "propuesta": "Nyemetsɔ nye gbɔdɔdɔnu alo nye no sɔ kple nye xɔ̃wo tɔwo kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 63,
+      "original": "Nyemé ame bubu kple nye wɔ competition be míakpɔ ame ɖeka kpɔ o",
+      "propuesta": "Nyemeʋli kple ame aɖe le ame ɖeka ƒe lɔlɔ̃ xɔxɔ me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 64,
+      "original": "Nyemé sticker alo trading-card collection ɖe blibo kpɔ o",
+      "propuesta": "Nyemedzra foto alo fefegbalẽvi siwo woƒona ƒu la katã ɖo kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 65,
+      "original": "Nyemé alcohol ƒle esi nyemexɔ ƒe si se la di o kpɔ o",
+      "propuesta": "Nyemeƒle aha esi nyemexɔ ƒe si se la di o kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 66,
+      "original": "Nyemé nu ƒle le sex shop kpɔ o",
+      "propuesta": "Nyemeƒle nane le fe si me wodzraa gbɔdɔdɔnuwo kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 67,
+      "original": "Nyemé cannabis 25 g wu ƒle le zi ɖeka me kpɔ o",
+      "propuesta": "Nyemeƒle cannabis 25 g wu le zi ɖeka me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 69,
+      "original": "Nyemé car ku esi meku aha le ŋu kpɔ o",
+      "propuesta": "Nyemeku ʋu esi aha mu nye kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 71,
+      "original": "Nyemé stripper aɖe nya kpɔ o",
+      "propuesta": "Nyemenya ɣeɖula aɖe si ɖea eƒe awuwo le ɣeɖuɣi me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 72,
+      "original": "Nyemé ame siwo kple mehook up ƒe xexlẽme kpɔ o",
+      "propuesta": "Nyemexlẽ ame siwo metu nu na la ƒe xexlẽme kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 75,
+      "original": "Nyemeflu ame le dodokpɔ aɖeke me kpɔ o eye ɣemaɣi gɔ̃ hã la, mexɔ dzesi si vɔ̃ɖi wu amesi gbɔ meblea ame le.",
+      "propuesta": "Nyemeda alakpa le dodokpɔ me eye mexɔ dzesi si vɔ̃ wu ame si ƒe ŋuɖoɖo mekpɔ la tɔ kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 77,
+      "original": "Nyemé race me ƒu km 10 wu kpɔ o",
+      "propuesta": "Nyemeƒu du km 10 wu le duƒoƒo ƒe ʋiʋli me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 78,
+      "original": "Nyemé spirits xɔ se kpɔ o",
+      "propuesta": "Nyemexɔ gbɔgbɔwo dzi se kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 79,
+      "original": "Nyemé bu be STI xɔ nye kpɔ o",
+      "propuesta": "Nyemebu be gbɔdɔdɔ dzi dɔ siwo trɔa le ame bubuwo gbɔ va ŋunye kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 80,
+      "original": "Nyemé ame aɖe tsɔ nya vɔ̃ eye emegbe mekpɔ be wòse conversation la katã kpɔ o",
+      "propuesta": "Nyemegblɔ nu vɔ̃ tso ame aɖe ŋu eye meva nya be ame la se nye nyawo katã kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 81,
+      "original": "Nyemeɖe ɖeklemi referee aɖeke kpɔ ne nyemekpɔ fefea nyuie o",
+      "propuesta": "Nyemeɖe ɖeklemi fefedrɔ̃la aɖe kpɔ ne nyemekpɔ fefe la nyuie o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 82,
+      "original": "Nyemeɖe ɖeklemi ame aɖe ƒe hadzidzi ƒe vivisese kpɔ to gbeɖuɖɔ ŋutɔŋutɔ siwo le nye haƒoƒo ƒe xexlẽdzesiwo me me o.",
+      "propuesta": "Nyemeɖe ɖeklemi ame aɖe ƒe ha siwo wòlɔ̃ kpɔ esi ha gbegblẽ ŋutɔŋutɔwo le nye haƒowo me o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 85,
+      "original": "Nyemé New Year resolution aɖe wɔ va se ɖe nuwuwu kpɔ o",
+      "propuesta": "Nyemewɔ nu si meɖo be mawɔ le ƒe yeye me vaseɖe nuwuwu kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 86,
+      "original": "Nyemé old photo aɖe like le vodada me esi mele ame stalk le online kpɔ o",
+      "propuesta": "Nyemede lɔ̃lɔ̃ ƒe dzesi ɖe ame aɖe ƒe foto xoxo dzi le vodada me esime mele eƒe nyawo dim le internet dzi kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 87,
+      "original": "Nyemé ame aɖe ƒe butt ƒo esi míele sex from behind kpɔ o",
+      "propuesta": "Nyemeƒo ame aɖe asi ɖe afɔme esi míele gbɔdɔdɔ wɔm le afɔ eve kple asi eve dzi kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 88,
+      "original": "Nyemé date aɖe ŋu tsi eye nyemeyi o kpɔ o",
+      "propuesta": "Nyemeɖo lɔlɔ̃me ƒe dogogo ɖi eye meyi o kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 89,
+      "original": "Nyemé rim job na ame kpɔ o",
+      "propuesta": "Nyemewɔ gbɔdɔdɔ kple nu ɖe ame aɖe ƒe agɔme kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 90,
+      "original": "Nyemé paper si dzi nye phone number le na ame kpɔ o",
+      "propuesta": "Nyemetsɔ agbalẽ si dzi nye telefon ƒe xexlẽdzesi le na ame aɖe kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 91,
+      "original": "Nyemetsa zi geɖe be madi ʋutɔɖoƒe kpɔ o elabena nyemexe euro eve o.",
+      "propuesta": "Nyemezɔ xlã teƒe aɖe zi geɖe be madi ʋuɖoƒe elabena nyemedi be maxe dola eve o kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 92,
+      "original": "Nyemenyi fe si mede euro eve o kpɔ o eye mekpɔ mɔ le adzame be ame kemɛa aŋlɔe be.",
+      "propuesta": "Nyemenyi fe si mede dola eve o eye melala ɣaɣla me be ame kemɛa aŋlɔe be kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 94,
+      "original": "Nyemeʋli mɔnu aɖe koŋ si dzi woato aɖa nuɖuɖu si wozãna le blema abe Dukɔa ƒe nya ene ta kpɔ o.",
+      "propuesta": "Nyemeʋli nya ɖe ale si wòle be woaɖa akple kple fetridetsi la ŋu abe dukɔa ƒe nya gã ene kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 95,
+      "original": "Nyemé ame aɖe gblẽ le didi me kpɔ o",
+      "propuesta": "Nyemegblẽ ame aɖe ɖi le didi me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 97,
+      "original": "Nyemé avu ƒe do gblẽ le mɔ dzi eye nyemekɔe o kpɔ o",
+      "propuesta": "Nyemegblẽ avu ƒe mi ɖi le mɔ dzi màkɔe o kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 99,
+      "original": "Nyemegblẽ nugoe aɖeke ɖe fridzi me ɣeyiɣi didi ale gbegbe be wòdoa vɔvɔ̃ na ame be maʋui kpɔ o.",
+      "propuesta": "Nyemegblẽ nudzraɖonu aɖe ɖe tsifafaɖoƒe ɣeyiɣi didi ale gbegbe be ne meʋu nu la vɔvɔ̃ le kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 102,
+      "original": "Nyemé di be couple aɖe nadze hlẽ be mate ŋu ahoo kple ame ɖeka le wo dome kpɔ o",
+      "propuesta": "Nyemedi be lɔlɔ̃me ƒe kadodo aɖe nagblẽ bene mate ŋu atu nu na ame ɖeka tso wo dome kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 103,
+      "original": "Nyemé nye ame aɖe ƒe sexual partner gbãtɔ kpɔ o",
+      "propuesta": "Nyemenye ame aɖe ƒe gbɔdɔdɔtɔ gbãtɔ kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 105,
+      "original": "Nyemé penis draw ɖe car si ƒo ɖi dzi kpɔ o",
+      "propuesta": "Nyemewɔ ŋutsu ƒe gbɔdɔdɔnu ƒe tata ɖe ʋu ƒuƒlu aɖe dzi kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 106,
+      "original": "Nyemé gblɔ 'melɔ̃ wò' esi nyemesee le dzi o kpɔ o",
+      "propuesta": "Nyemegblɔ «Melɔ̃ wò» esi nyemese lɔlɔ̃me le dzi me o kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 107,
+      "original": "Nyemé ame bubu ƒe ŋkɔ yɔ le sex me kpɔ o",
+      "propuesta": "Nyemeyɔ ame bubu ƒe ŋkɔ le gbɔdɔdɔ me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 108,
+      "original": "Nyemé gblɔ 'nyemagano gbeɖe o' le drunkness megbe kpɔ o",
+      "propuesta": "Nyemegblɔ be «Nyemagano aha gbeɖe o» le ahamumu megbe kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 109,
+      "original": "Nyemegblɔ kpɔ be Kristmas medzɔa dzi nam o eye emegbe mebu ŋkekenyuiawo nu vevii kura o.",
+      "propuesta": "Nyemegblɔ kpɔ be Kristoƒe dzigbe medzɔa dzi nam o eye emegbe mebu ŋkekenyuiawo nu vevie kura o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 111,
+      "original": "Nyemegblɔ kpɔ be \"abe alesi nye zɔhɛ ɖe eme ene\" o elabena fucking susu aɖeke menɔ asinye si matsɔ akpe ɖe eŋu o.",
+      "propuesta": "Nyemegblɔ kpɔ be «Abe ale si nye dɔhati ɖe eme ene» elabena nyemenya nane kura si matsɔ akpe ɖe eŋu o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 114,
+      "original": "Nyemegblɔ kpɔ be \"Nyemetsɔ ɖeke le eme o\" tso nane si me kɔ ƒã be nyemetsɔ ɖeke le eme o ŋu o.",
+      "propuesta": "Nyemegblɔ kpɔ be «Nyemebu ɖeke le eme o» tso nane si mele nye vevie la ŋu o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 118,
+      "original": "Nyemegblɔ kpɔ be \"Phone sia vɔ̃ kɔŋ\" esime wòdze ƒã be kuxia nye tɔnye o",
+      "propuesta": "Nyemegblɔ kpɔ be «Asitelefon sia vɔ̃ kura» esime wòdze ƒã be kuxia tso gbɔnye o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 126,
+      "original": "Nyemé kpɔ dzidzɔ le slap xɔxɔ me le sex me kpɔ o",
+      "propuesta": "Nyemekpɔ dzidzɔ le esi woƒo asi nam le gbɔdɔdɔ me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 127,
+      "original": "Drama aɖeke si meku ɖe ŋunye kura o la medzɔ dzi nam ŋutɔŋutɔ kpɔ o.",
+      "propuesta": "Nyaʋiʋli gã aɖe si meku ɖe ŋunye kura o medzɔa dzi nam ŋutɔŋutɔ kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 128,
+      "original": "Nyemé sperm donate kpɔ o",
+      "propuesta": "Nyemena nye dzidzitsi kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 129,
+      "original": "Nyemé alɔ̃ dɔ le beach dzi kpɔ o",
+      "propuesta": "Nyemedɔ alɔ̃ le ƒuta kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 130,
+      "original": "Nyemé ɖo kpe ɖe ame aɖe si le afi sia ƒe sexuality ŋu kpɔ o",
+      "propuesta": "Nyemebu ɖe ame aɖe si le afisia la ƒe lɔlɔ̃me didi ŋu be ŋutsuwoe alo nyɔnuwoe o kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 131,
+      "original": "Nyemé nye ŋutɔ ƒe sexuality ŋu ɖo kpe kpɔ o",
+      "propuesta": "Nyemebu ɖe ɖokuiwò ƒe lɔlɔ̃me didi ŋu be ŋutsuwoe alo nyɔnuwoe o kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 132,
+      "original": "Nyemé nɔ unsure be mewɔ sex kple ame aɖe alo o kpɔ o",
+      "propuesta": "Nyemebu eŋu kpɔ be mewɔ gbɔdɔdɔ kple ame aɖe alo ao o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 133,
+      "original": "Nyemé nɔ unsure be ege xoxo alo o kpɔ o",
+      "propuesta": "Nyemebu eŋu kpɔ be ege xoxo alo haɖe o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 134,
+      "original": "Nyemé relationship aɖe me nɔ wu ƒe 2 kpɔ o",
+      "propuesta": "Nyemenɔ lɔlɔ̃me ƒe kadodo ɖeka me ƒe eve wu kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 135,
+      "original": "Nyemé sex si mewɔna kple ex aɖe ƒe hiãse kpɔ o",
+      "propuesta": "Gbɔdɔdɔ si mewɔna kple nye lɔlɔ̃tɔ tsã la mehiãm kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 136,
+      "original": "Nyemé tsɔ ame aɖe ɖo aha le ŋu be mate ŋu ahoo kplii kpɔ o",
+      "propuesta": "Nyemena aha mu ame aɖe be mate ŋu atu nu nɛ kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 139,
+      "original": "Nyemedze nusiwo kplɔ wo nɔewo ɖo gɔme kpɔ le esi amesiame nɔ nu ƒom tso eŋu ta ko o.",
+      "propuesta": "Nyemedze televiziɔ̃ dzi sinitata si wogbã ɖe akpa geɖe me gɔme le esi ame sia ame nɔ nu ƒom tso eŋu ta ko kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 140,
+      "original": "Nyemé ame bubu ƒe sex toys kpɔ kpɔ o",
+      "propuesta": "Nyemekpɔ ame bubu ƒe gbɔdɔdɔnu fefenuwo kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 142,
+      "original": "Nyemé brothel me yi kpɔ o",
+      "propuesta": "Nyemeyi ahasiwo ƒe aƒe me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 145,
+      "original": "Nyemé mobile money transfer aɖe wɔ kple message si woate ŋu azã abe ʋɔnudrɔ̃ƒe ƒe kpeɖodzi ene kpɔ o",
+      "propuesta": "Nyemetsɔ ga ɖo na ame to telefon dzi kple gbedeasi si woate ŋu azã abe ʋɔnudrɔ̃ƒe ƒe kpeɖodzi ene kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 146,
+      "original": "Nyemé sexual message ɖo na ame si menye ame si medii o kpɔ o",
+      "propuesta": "Nyemeɖo gbɔdɔdɔ ƒe gbedeasi na ame vodada kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 148,
+      "original": "Nyemé belch le ame ɖu nu ɖe eŋu me kpɔ o",
+      "propuesta": "Nyemeɖe ya tso nu me esi mele nu tum na ame kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 149,
+      "original": "Nyemé message nye ex esi meku aha le ŋu kpɔ o",
+      "propuesta": "Nyemeɖo gbedeasi na nye lɔlɔ̃tɔ tsã esi aha mu nye kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 150,
+      "original": "Nyemé ame aɖe le afi sia wɔ sex ƒe gbe se kpɔ o",
+      "propuesta": "Nyemese ame aɖe si le afisia ƒe gbe esime wòle gbɔdɔdɔ wɔm kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 151,
+      "original": "Nyemé xɔlɔ̃ eve wɔ sex ƒe gbe se kpɔ o",
+      "propuesta": "Nyemese xɔ̃ eve ƒe gbe esi wole gbɔdɔdɔ wɔm kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 154,
+      "original": "Nyemé kpɔ ame aɖe le shower me le adzame kpɔ o",
+      "propuesta": "Nyemekpɔ ame aɖe esime ele tsi lem le bebeme kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 155,
+      "original": "Nyemé peek ɖe changing room si le gender si doa nye dzidzɔ me kpɔ o",
+      "propuesta": "Nyemekpɔ ame siwo ƒe gbɔdɔdɔ ƒe didi le asinye ɖe wo ŋu la ƒe awutrɔƒe le ɣaɣla me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 156,
+      "original": "Nyemé ski wɔ kpɔ o",
+      "propuesta": "Nyemetsɔ atikpewo ɖo nye afɔwo te azɔ le tsi kpe dzi kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 157,
+      "original": "Nyemé te ɖe ku ŋu le party zã me kpɔ o",
+      "propuesta": "Nyemete ɖe ku ŋu le zãɖuɣi me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 158,
+      "original": "Nyemé nɔ relationship kple ame si sex addiction le eŋu kpɔ o",
+      "propuesta": "Nyemenɔ le lɔlɔ̃me kple ame si mate ŋu atsi gbɔdɔdɔ ƒe didi nu o kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 159,
+      "original": "Nyemé ge friend zone me kpɔ o",
+      "propuesta": "Nyemelɔ̃ ame aɖe esi wòbua nye be xɔ̃ koe kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 160,
+      "original": "Nyemé ŋkeke eve wu nɔ esi nyemeklɔ nye ŋutilã kpɔ o",
+      "propuesta": "Nyemenɔ ŋkeke eve wu tsi malelemalelee kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 161,
+      "original": "Nyemé ƒe blibo nɔ sex manɔme le esime mawɔ sex xoxo megbe kpɔ o",
+      "propuesta": "Nyemenɔ ƒe blibo gbɔdɔdɔ mawɔmawɔe le esi mewɔ gbɔdɔdɔ xoxo megbe kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 163,
+      "original": "Nyemé signature fake kpɔ o",
+      "propuesta": "Nyemewɔ ame bubu ƒe asiŋlɔ alakpa kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 164,
+      "original": "Nyemeto klass me kpɔ eye emegbe wòdo dziku le esi woɖe nu vevi aɖe me ta o.",
+      "propuesta": "Nyemesi suku eye emegbe wòdo dziku nam le esi woɖe nu vevi aɖe me ta kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 165,
+      "original": "Nyemé dɔ alo class ŋu tsi hangover ta kpɔ o",
+      "propuesta": "Nyemetsi dɔ alo suku ŋu le ahanono geɖe ƒe ŋkeke evelia dzi kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 166,
+      "original": "Nyemé fantasy wɔ be mawɔ sex le lift me kpɔ o",
+      "propuesta": "Nyemetsɔ susu bu be mawɔ gbɔdɔdɔ le mɔ̃ si kɔa ame dzi kple anyi le xɔ gãwo me la me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 173,
+      "original": "Nyemé wɔ abe sober ene le nye dzilawo ŋkume esi meku aha le ŋu kpɔ o",
+      "propuesta": "Nyemewɔ abe aha memu nye o ene le nye dzilawo ƒe ŋkume esi aha mu nye kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 174,
+      "original": "Nyemewɔ aʋatso mɔ̃ɖaŋununya ƒe kuxiwo tsɔ ɖo kpe nane si nyemewɔ o ko dzi kpɔ o.",
+      "propuesta": "Nyemegblɔ alakpa be mɔ̃ ƒe kuxi le eme be maɖe mɔ le nane si nyemewɔ o ŋu kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 175,
+      "original": "Nyemewɔ abe ɖe mekpɔ ame aɖe si nyam kɔte dze sii ene kpɔ o eye nyemenya fucking susu aɖeke be amesiwo wonye o.",
+      "propuesta": "Nyemewɔ abe menya ame aɖe si nya nye nyuie la ene esi nyemenya ame si wònye kura o kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 177,
+      "original": "Nyemé wɔ abe ame aɖe ƒe boyfriend ene kpɔ o",
+      "propuesta": "Nyemewɔ abe menye ame aɖe ƒe ŋutsu lɔlɔ̃tɔ ene kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 178,
+      "original": "Nyemé orgasm fake kpɔ o",
+      "propuesta": "Nyemewɔ alakpa abe gbɔdɔdɔ ƒe dzidzɔ gãtɔ va ŋunye ene kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 179,
+      "original": "Nyemé sex wɔ kple ame si le srɔ̃ɖeɖe me kpɔ o",
+      "propuesta": "Nyemewɔ gbɔdɔdɔ kple ame si ɖe srɔ̃ kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 180,
+      "original": "Nyemé sex wɔ kple ame si ƒe gender sɔ kple nye tɔ kpɔ o",
+      "propuesta": "Nyemewɔ gbɔdɔdɔ kple ame si nye ŋutsu alo nyɔnu abe nye ke ene kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 181,
+      "original": "Nyemé sex wɔ kple ame si menya ŋkeke ma dzi ko kpɔ o",
+      "propuesta": "Nyemewɔ gbɔdɔdɔ kple ame si medo go gbe ma gbe ko kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 182,
+      "original": "Nyemé sex wɔ kple ame si wɔ viwo kpɔ o",
+      "propuesta": "Nyemewɔ gbɔdɔdɔ kple ame si viwo le si kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 183,
+      "original": "Nyemé sex wɔ kple ame si player bubu le afi sia hã wɔ sex kplii kpɔ o",
+      "propuesta": "Nyemewɔ gbɔdɔdɔ kple ame si kple fefewɔla bubu si le afisia la hã wɔ gbɔdɔdɔ kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 184,
+      "original": "Nyemé sex wɔ le menstruation ɣeyiɣi kpɔ o",
+      "propuesta": "Nyemewɔ gbɔdɔdɔ le nyɔnuwo ƒe ɣletivi vaƒe kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 185,
+      "original": "Nyemé sex wɔ kple ex le breakup megbe kpɔ o",
+      "propuesta": "Nyemewɔ gbɔdɔdɔ kple nye lɔlɔ̃tɔ tsã esi míegblẽ mía nɔewo megbe kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 186,
+      "original": "Nyemé sex wɔ le nye pet ŋkume kpɔ o",
+      "propuesta": "Nyemewɔ gbɔdɔdɔ le nye aƒelã ƒe ŋkume kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 187,
+      "original": "Nyemé sex wɔ kple colleague kpɔ o",
+      "propuesta": "Nyemewɔ gbɔdɔdɔ kple nye dɔhati aɖe kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 188,
+      "original": "Nyemé sex wɔ kple family member kpɔ o. No sip 2 bubu ne ètso teƒe sue si ame sia ame nya wo nɔewo me",
+      "propuesta": "Nyemewɔ gbɔdɔdɔ kple nye ƒometɔ aɖe kpɔ o. No zi eve bubu ne ètso kɔƒe sue me."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 189,
+      "original": "Nyemé sex wɔ kple tourist kpɔ o",
+      "propuesta": "Nyemewɔ gbɔdɔdɔ kple mɔzɔla si va anyigba didi aɖe kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 190,
+      "original": "Nyemé sex wɔ le xɔlɔ̃ ƒe aƒe kpɔ o",
+      "propuesta": "Nyemewɔ gbɔdɔdɔ le xɔ̃nye ƒe aƒe kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 191,
+      "original": "Nyemé sex wɔ le ave me kpɔ o",
+      "propuesta": "Nyemewɔ gbɔdɔdɔ le ave me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 192,
+      "original": "Nyemé sex wɔ le car bonnet dzi kpɔ o",
+      "propuesta": "Nyemewɔ gbɔdɔdɔ le ʋu ƒe mɔ̃ ƒe nuʋuʋu si le ŋgɔa dzi kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 193,
+      "original": "Nyemé sex wɔ le cinema kpɔ o",
+      "propuesta": "Nyemewɔ gbɔdɔdɔ le sinitata kpɔƒe kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 194,
+      "original": "Nyemé sex wɔ le car me kpɔ o",
+      "propuesta": "Nyemewɔ gbɔdɔdɔ le ʋu me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 195,
+      "original": "Nyemé sex wɔ le nye dzilawo ƒe bedroom kpɔ o",
+      "propuesta": "Nyemewɔ gbɔdɔdɔ le nye dzilawo ƒe alɔ̃dɔƒe kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 196,
+      "original": "Nyemé sex wɔ le dɔwɔƒe kpɔ o",
+      "propuesta": "Nyemewɔ gbɔdɔdɔ le dɔwɔƒe kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 197,
+      "original": "Nyemé sex wɔ le swimming pool kpɔ o",
+      "propuesta": "Nyemewɔ gbɔdɔdɔ le tsileƒe me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 198,
+      "original": "Nyemé sex wɔ le beach dzi kpɔ o",
+      "propuesta": "Nyemewɔ gbɔdɔdɔ le ƒuta kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 199,
+      "original": "Nyemé sex wɔ le public kpɔ o",
+      "propuesta": "Nyemewɔ gbɔdɔdɔ le amewo ƒe teƒe aɖe kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 200,
+      "original": "Nyemé sex wɔ le tent me kpɔ o",
+      "propuesta": "Nyemewɔ gbɔdɔdɔ le avɔxɔ me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 201,
+      "original": "Nyemé sex wɔ le table dzi kpɔ o",
+      "propuesta": "Nyemewɔ gbɔdɔdɔ le kplɔ̃ dzi kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 202,
+      "original": "Nyemé sex wɔ esi ame bubu le aƒe la me kpɔ o",
+      "propuesta": "Nyemewɔ gbɔdɔdɔ esi ame bubu le aƒe la me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 203,
+      "original": "Nyemé sex wɔ esi mele porn kpɔm kpɔ o",
+      "propuesta": "Nyemewɔ gbɔdɔdɔ esime mele gbɔdɔdɔ ƒe sinitata kpɔm kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 204,
+      "original": "Nyemé sex wɔ esi nyemedi be mawɔe o kpɔ o",
+      "propuesta": "Nyemewɔ gbɔdɔdɔ esi didi mele asinye be mawɔe o kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 205,
+      "original": "Nyemé shisha no kpɔ o",
+      "propuesta": "Nyemeno shisha kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 206,
+      "original": "Nyemé smoke kple nye dzilawo kpɔ o",
+      "propuesta": "Nyemeno atama kple nye dzilawo kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 207,
+      "original": "Nyemé smoke kple family member kpɔ o",
+      "propuesta": "Nyemeno atama kple nye ƒometɔ aɖe kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 208,
+      "original": "Nyemé cannabis smoke kpɔ o",
+      "propuesta": "Nyemeno cannabis kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 210,
+      "original": "Nyemé euro 400 wu tsɔ ƒle awu le ŋkeke ɖeka me kpɔ o",
+      "propuesta": "Nyemezã dola 400 wu ƒle awu le ŋkeke ɖeka me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 211,
+      "original": "Nyemé ga geɖe wu tsɔ ƒle alcohol wu nuɖuɖu le ɣleti ɖeka me kpɔ o",
+      "propuesta": "Nyemezã ga geɖe wu ƒle aha wu nuɖuɖu le ɣleti ɖeka me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 212,
+      "original": "Nyemé moan kple gbe sesẽ ŋutɔ le sex me kpɔ o",
+      "propuesta": "Nyemedo lɔlɔ̃me ƒe gbe sesĩe akpa le gbɔdɔdɔ me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 214,
+      "original": "Nyemé ɣli ɖe nye boss ŋu kpɔ o",
+      "propuesta": "Nyemedo ɣli ɖe nye dɔmegã ŋu kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 215,
+      "original": "Nyemé porn video save le favourites kpɔ o",
+      "propuesta": "Nyemedzra gbɔdɔdɔ ƒe sinitata ɖo le sinitata siwo melɔ̃ wu la dome kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 216,
+      "original": "Nyemedzra nuɖuɖukotoku ɖe nuɖuɖukotoku bubu me kpɔ o",
+      "propuesta": "Nyemedzra aƒedzranuwo ƒe kotoku ɖeka ɖo ɖe aƒedzranuwo ƒe kotoku bubu me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 220,
+      "original": "Nyemé nu sexual aɖe wɔ le school alo university kpɔ o",
+      "propuesta": "Nyemewɔ nu si ku ɖe gbɔdɔdɔ ŋu le suku alo yunivɛsiti kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 221,
+      "original": "Nyemé xɔlɔ̃ yeye wɔ le nightclub bathroom kpɔ o",
+      "propuesta": "Nyemewɔ xɔ̃ yeye le zãɖuƒe ƒe afɔkpɔƒe kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 222,
+      "original": "Nyemé he ɖokui le ame aɖe ƒe kiss ŋu kpɔ o",
+      "propuesta": "Nyemehe ta ɖa le ame si di be yeatu nu nam la gbɔ kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 223,
+      "original": "Nyemé class ŋu tsi kpɔ o",
+      "propuesta": "Nyemesi suku kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 224,
+      "original": "Nyemé nɔ koŋkoŋ le beach kpɔ o",
+      "propuesta": "Nyemenɔ amama le ƒuta kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 225,
+      "original": "Nyemé titjob na ame alo xɔ kpɔ o",
+      "propuesta": "Nyemewɔ gbɔdɔdɔ kple ŋutsu ƒe gbɔdɔdɔnu le no eve dome kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 226,
+      "original": "Nyemé skydiving wɔ kpɔ o",
+      "propuesta": "Nyemedzo tso yameʋu me kple ya me dzidodo ƒe avɔ kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 227,
+      "original": "Nyemewɔ bungee jumping kpɔ o",
+      "propuesta": "Nyemedzo tso kɔkɔme kple ka si woblã ɖe ŋunye kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 228,
+      "original": "Nyemé sexting wɔ kpɔ o",
+      "propuesta": "Nyemeɖo gbɔdɔdɔ ŋuti gbedeasiwo kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 229,
+      "original": "Nyemé snowboard wɔ kpɔ o",
+      "propuesta": "Nyemezɔ le tsi kpe dzi le kpo ɖeka dzi kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 230,
+      "original": "Nyemé surf wɔ kpɔ o",
+      "propuesta": "Nyemezɔ le atsiaƒu ƒe ʋugbe dzi le kpo dzi kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 231,
+      "original": "Nyemé topless wɔ kpɔ o",
+      "propuesta": "Nyemenɔ no mamama kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 232,
+      "original": "Nyemé 69 wɔ kpɔ o",
+      "propuesta": "Nyemewɔ gbɔdɔdɔ ƒe nɔnɔme 69 kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 233,
+      "original": "Nyemé ge belch contest me kpɔ o",
+      "propuesta": "Nyemede yaɖeɖe tso nu me ƒe ʋiʋli me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 234,
+      "original": "Nyemé livestream wɔ le Twitch dzi kpɔ o",
+      "propuesta": "Nyemewɔ sinitata le Twitch dzi le ɣeyiɣi ma ke me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 235,
+      "original": "Nyemé restaurant alo bar gblẽ ɖi esi nyemexe fe o kpɔ o",
+      "propuesta": "Nyemedzo le nuɖuƒe alo aha noƒe màxe fe o kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 236,
+      "original": "Nyemé striptease wɔ kpɔ o",
+      "propuesta": "Nyemeɖe awuwo le ŋunye esime mele ɣe ɖum kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 237,
+      "original": "Nyemé threesome wɔ kpɔ o",
+      "propuesta": "Nyemewɔ gbɔdɔdɔ kple ame bubu eve ɖekae kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 238,
+      "original": "Nyemewɔ nuƒo aɖeke kpɔ ne nyemexlẽ slide si wode asi nam va yi o.",
+      "propuesta": "Nyemewɔ nuƒoƒo le amewo ŋkume esi nyemexlẽ sinitata ƒe akpa si wotsɔ nam la hafi o kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 241,
+      "original": "Nyemé list wɔ le ame siwo kple mehook up ŋu kpɔ o",
+      "propuesta": "Nyemeŋlɔ ame siwo metu nu na la ƒe ŋkɔwo ɖe agbalẽ me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 242,
+      "original": "Nyemé wɔ ɖokui vomit be mate ŋu agano kpɔ o",
+      "propuesta": "Nyemeɖe xe le nye ŋutɔ ƒe didi nu be mate ŋu agano aha kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 243,
+      "original": "Nyemé si le police ŋkume kpɔ o",
+      "propuesta": "Nyemesi tso kpovitɔwo gbɔ kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 244,
+      "original": "Nyemé yi class esi meku aha le ŋu kpɔ o",
+      "propuesta": "Nyemeyi suku esi aha mu nye kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 245,
+      "original": "Nyemé yi class esi mehigh kpɔ o",
+      "propuesta": "Nyemeyi suku esi menɔ atike manyamanya nom eye nye susu trɔ kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 246,
+      "original": "Nyemeyi klass kpɔ le esi woxɔ ŋkɔ yɔyɔ ta ko o.",
+      "propuesta": "Nyemeyi suku le esi woyɔa ŋkɔwo ta ko kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 248,
+      "original": "Nyemé casino yi kpɔ o",
+      "propuesta": "Nyemeyi ga ƒe fefewɔƒe kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 249,
+      "original": "Nyemé strip club yi kpɔ o",
+      "propuesta": "Nyemeyi zãɖuƒe si me ɣeɖulawo ɖea awuwo le wo ŋu kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 251,
+      "original": "Nyemé festival yi kpɔ o",
+      "propuesta": "Nyemeyi azã gã aɖe kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 252,
+      "original": "Nyemé yi hotel be mawɔ sex kpɔ o",
+      "propuesta": "Nyemeyi amedzroxɔ be mawɔ gbɔdɔdɔ kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 253,
+      "original": "Nyemé yi bathroom esi bill va be ame bubu axe ɖe nye teƒe kpɔ o",
+      "propuesta": "Nyemeyi afɔkpɔƒe ne fe xexe ƒe ɣeyiɣi va be ame bubu naxe ɖe teƒenye kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 254,
+      "original": "Nyemé yi cinema kple ame aɖe hlavã be maka asie ɖe eŋu kpɔ o",
+      "propuesta": "Nyemeyi sinitata kpɔƒe kple ame aɖe be mate ŋu akae kple lɔlɔ̃ kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 255,
+      "original": "Nyemé psychologist alo therapist gbɔ yi kpɔ o",
+      "propuesta": "Nyemeyi tagbãdɔ ŋuti dɔwɔla gbɔ kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 256,
+      "original": "Nyemé cemetery yi le zã kpɔ o",
+      "propuesta": "Nyemeyi yɔdoƒe le zã me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 257,
+      "original": "Nyemé do go underwear manɔme kpɔ o",
+      "propuesta": "Nyemedo go ɖe mɔ dzi màdo awu gɔmevi o kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 258,
+      "original": "Nyemé ame aɖe dze agbagba be wòagblẽ eƒe partner le nye ŋusẽ me kpɔ o",
+      "propuesta": "Nyemedo ŋusẽ ɖe ame aɖe dzi be wòagblẽ eƒe lɔlɔ̃tɔ ɖi kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 259,
+      "original": "Nyemé nye dzilawo busu le susu vɔ̃ me kpɔ o",
+      "propuesta": "Nyemegblɔ busunya na nye dzilawo le susu gbegblẽ me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 261,
+      "original": "Nyemé dze agbagba be mayɔ spirit aɖe kpɔ o. No sip 3 bubu ne ewɔ dɔ",
+      "propuesta": "Nyemete kpɔ be mayɔ gbɔgbɔ aɖe kpɔ o. No zi etɔ̃ bubu ne edze edzi."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 262,
+      "original": "Nyemé dze agbagba be mahoo kple famous person kpɔ o",
+      "propuesta": "Nyemete kpɔ be mawɔ lɔlɔ̃me ƒe kadodo kple ame ŋkɔxɔɖitɔ kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 263,
+      "original": "Nyemé dze agbagba be mana xɔlɔ̃ aɖe ƒe sexual desire nado kpɔ o",
+      "propuesta": "Nyemete kpɔ be mana gbɔdɔdɔ ƒe didi nanɔ nye xɔ̃ aɖe si kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 264,
+      "original": "Nyemé dze agbagba le anal sex ŋu eye nu meyɔ o kpɔ o",
+      "propuesta": "Nyemete kpɔ be mawɔ gbɔdɔdɔ le agɔme gake medze edzi o kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 265,
+      "original": "Nyemé character aɖe roleplay wɔ le sex me kpɔ o",
+      "propuesta": "Nyemewɔ ame bubu ƒe nɔnɔme le gbɔdɔdɔ me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 266,
+      "original": "Nyemé role-playing/RPG game wɔ kpɔ o",
+      "propuesta": "Nyemeƒo fefe si me amewo wɔa fefeme nɔnɔmetatawo ƒe dɔwo kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 267,
+      "original": "Nyemé spin the bottle wɔ kpɔ o",
+      "propuesta": "Nyemeƒo atukpa tɔtrɔ ƒe fefe kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 268,
+      "original": "Nyemé 'cookie game' si me nuɖuɖu le wɔ kpɔ o",
+      "propuesta": "Nyemeƒo fefe si me biscuit woɖo gbɔdɔdɔ ƒe ʋiʋli me la kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 269,
+      "original": "Nyemé Wombo Combo wɔ kpɔ o",
+      "propuesta": "Nyemeƒo Wombo Combo kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 270,
+      "original": "Hafi egbe zã va la, nyemé Wombo Combo wɔ kpɔ o",
+      "propuesta": "Hafi egbe zã la, nyemeƒo Wombo Combo kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 271,
+      "original": "Nyemé beer pong wɔ kpɔ o",
+      "propuesta": "Nyemeƒo beer pong, ahakpluwo me bɔlu ƒuƒu ƒe fefe, kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 272,
+      "original": "Nyemé paintball wɔ kpɔ o",
+      "propuesta": "Nyemeƒo paintball, amadede ƒe bɔlu ƒoƒo ƒe fefe, kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 273,
+      "original": "Nyemé strip poker wɔ kpɔ o",
+      "propuesta": "Nyemeƒo poker si me ame si ƒe la ɖea awu le eŋu kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 274,
+      "original": "Nyemé video game ɖeka wɔ wu hour 500 kpɔ o",
+      "propuesta": "Nyemeƒo vidiofefe ɖeka gaƒoƒo 500 wu kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 276,
+      "original": "Nyemé ame aɖe ƒe butt leme alo ame le nye butt leme kpɔ o",
+      "propuesta": "Nyemele ame aɖe ƒe agɔme alo ame aɖe mele nye agɔme kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 277,
+      "original": "Nyemé ame bubu ƒe phone xle le adzame kpɔ o",
+      "propuesta": "Nyemexlẽ nuwo le ame bubu ƒe asitelefon dzi le ɣaɣla me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 279,
+      "original": "Nyemé nye phone do dzi ŋutɔ be makpɔ network kpɔ o",
+      "propuesta": "Nyemedo nye asitelefon ɖe dzi wu bene maxɔ gbe si tso telefon ƒe mɔ̃wo gbɔ kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 280,
+      "original": "Nyemé flirt kple ame aɖe be mana ame bubu ƒe jealous ado kpɔ o",
+      "propuesta": "Nyemetu nu na ame aɖe be ŋuʋa nawɔ ame bubu kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 281,
+      "original": "Nyemé flirt kple ame aɖe esi mele relationship me kpɔ o",
+      "propuesta": "Nyemewɔ lɔlɔ̃me ƒe kadodo kple ame bubu esime nye lɔlɔ̃tɔ le asinye kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 282,
+      "original": "Nyemé flirt kple waiter alo waitress kpɔ o",
+      "propuesta": "Nyemewɔ lɔlɔ̃me ƒe kadodo kple nuɖuƒe dɔwɔla aɖe kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 283,
+      "original": "Nyemé flirt kple ame aɖe le online kpɔ o",
+      "propuesta": "Nyemewɔ lɔlɔ̃me ƒe kadodo yeye le internet dzi kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 284,
+      "original": "Nyemé female teacher aɖe yɔ 'Mama' le vodada me kpɔ o",
+      "propuesta": "Nyemeyɔ nyɔnu nufiala aɖe be «Dada» le vodada me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 285,
+      "original": "Nyemé phone-sex number ƒo kpɔ o",
+      "propuesta": "Nyemeƒo telefon na xexlẽdzesi si ƒoƒo me ame si aƒo nu kple wò le gbɔdɔdɔ me la kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 286,
+      "original": "Nyemé va pre-party esi meku aha le ŋu kpɔ o",
+      "propuesta": "Nyemeɖo ƒuƒoƒo si wona hafi woayi zãɖuƒe la esi aha mu nye kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 287,
+      "original": "Nyemé va dɔwɔƒe esi meku aha le ŋu kpɔ o",
+      "propuesta": "Nyemeɖo dɔwɔƒe esi aha mu nye kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 288,
+      "original": "Nyemé braces do kpɔ o",
+      "propuesta": "Nyemedo aɖuɖoɖonuwo kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 289,
+      "original": "Nyemé socks vovovo do le afɔ eveawo me kpɔ o",
+      "propuesta": "Nyemedo afɔwu vovovo ɖe nye afɔ eveawo dzi kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 290,
+      "original": "Nyemé awu ɖeka do ŋkeke eve egbe yome kpɔ o",
+      "propuesta": "Nyemedo awu ɖeka ma ke ŋkeke eve si kplɔ wo nɔewo ɖo kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 291,
+      "original": "Nyemé socks ɖeka do wu ŋkeke eve egbe yome kpɔ o",
+      "propuesta": "Nyemedo afɔwu ɖeka ma ke wu ŋkeke eve si kplɔ wo nɔewo ɖo kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 293,
+      "original": "Nyemé shapewear do kpɔ o",
+      "propuesta": "Nyemedo alimevɔ si nana alime tsi tsitri kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 294,
+      "original": "Nyemé aɖatsi le film ta kpɔ o",
+      "propuesta": "Nyemefa avi le sinitata aɖe ta kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 295,
+      "original": "Nyemé gblɔ na ame aɖe be wòanɔ anye le sex me kpɔ o",
+      "propuesta": "Nyemegblɔ na ame aɖe be wòanɔ ɣeɖeɖi le gbɔdɔdɔ me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 296,
+      "original": "Nyemé nye do ƒe photo ɖo kpɔ o",
+      "propuesta": "Nyemeɖo nye mi ƒe foto kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 297,
+      "original": "Nyemé voice note ɖo esi mele mi wɔm kpɔ o",
+      "propuesta": "Nyemeɖo gbedeasi kple gbe esi mele adudɔ ɖɔm kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 299,
+      "original": "Nyemé ame aɖe masturbate kple nye afɔwo kpɔ o",
+      "propuesta": "Nyemewɔ ɖokui ƒe gbɔdɔdɔ na ame aɖe kple nye afɔwo kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 300,
+      "original": "Nyemé ame aɖe masturbate esi mele car kum kpɔ o",
+      "propuesta": "Nyemewɔ ɖokui ƒe gbɔdɔdɔ na ame aɖe esi mele ʋu kum kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 301,
+      "original": "Nyemé ame aɖe masturbate va se ɖe orgasm kpɔ o",
+      "propuesta": "Nyemewɔ ɖokui ƒe gbɔdɔdɔ na ame aɖe vaseɖe gbɔdɔdɔ ƒe dzidzɔ gãtɔ la va nɛ kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 302,
+      "original": "Nyemé mi wɔ le mɔ dzi kpɔ o",
+      "propuesta": "Nyemeɖɔ adudɔ le mɔ dzi kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 303,
+      "original": "Nyemé mi wɔ le shower me kpɔ o",
+      "propuesta": "Nyemeɖɔ adudɔ le tsileƒe kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 304,
+      "original": "Nyemé aʋatso na ame aɖe le group sia me kpɔ o",
+      "propuesta": "Nyemegblɔ alakpa na ame aɖe le ƒuƒoƒo sia me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 305,
+      "original": "Nyemé aʋatso le Never Have I Ever sia me kpɔ o",
+      "propuesta": "Nyemegblɔ alakpa le «Nyemenye nu aɖe wɔ kpɔ o» sia me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 306,
+      "original": "Nyemé aʋatso le job interview me kpɔ o",
+      "propuesta": "Nyemegblɔ alakpa le dɔxɔxɔ ƒe biabia me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 307,
+      "original": "Nyemé aʋatso esi míele Never Have I Ever wɔm kpɔ o",
+      "propuesta": "Nyemegblɔ alakpa esi míele «Nyemewɔe kpɔ o» ƒe fefe wɔm kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 308,
+      "original": "Nyemé aʋatso le ame neni kple mehook up ŋu kpɔ o",
+      "propuesta": "Nyemegblɔ alakpa le ame nenie metu nu na la ŋu kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 309,
+      "original": "Nyemé gblɔ be family member aɖe ku be mate ŋu asi le nu aɖe ŋu kpɔ o",
+      "propuesta": "Nyemegblɔ alakpa be nye ƒometɔ aɖe ku be mate ŋu asi le nane ŋu kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 310,
+      "original": "Nyemé aʋatso le nenye be mehook up kple ame aɖe ŋu kpɔ o",
+      "propuesta": "Nyemegblɔ alakpa be metu nu na ame aɖe kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 311,
+      "original": "Nyemé aʋatso le nye ƒe ŋu kpɔ o",
+      "propuesta": "Nyemegblɔ alakpa tso nye ƒe ŋu kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 312,
+      "original": "Nyemé aʋatso le nye ŋutɔ ŋu be mate ŋu ahoo kple ame kpɔ o",
+      "propuesta": "Nyemegblɔ alakpa tso ɖokuinye ŋu be mate ŋu axɔ ame ƒe lɔlɔ̃ kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 313,
+      "original": "Nyemé aʋatso le nye virgin status ŋu kpɔ o",
+      "propuesta": "Nyemegblɔ alakpa kpɔ be nyee mewɔ gbɔdɔdɔ zi ɖeka kura o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 314,
+      "original": "Nyemé finger wu 3 tsɔ ge ame bubu me alo ame tsɔ finger wu 3 ge nye me le sex me kpɔ o",
+      "propuesta": "Nyemetsɔ asibidɛ etɔ̃ wu de ame bubu me alo ame bubu metsɔ asibidɛ etɔ̃ wu dem le gbɔdɔdɔ me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 315,
+      "original": "Nyemé finger ɖeka tsɔ ge ame bubu ƒe anus me alo ame tsɔ finger ɖeka ge nye anus me le sex me kpɔ o",
+      "propuesta": "Nyemetsɔ asibidɛ ɖeka de ame bubu ƒe agɔme alo ame bubu metsɔ asibidɛ ɖeka de nye agɔme le gbɔdɔdɔ me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 318,
+      "original": "Nyemé nipple ɖu kpɔ o",
+      "propuesta": "Nyemeɖu no ƒe nu kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 319,
+      "original": "Nyemé hiã be ame aɖe naɖo ŋku ame si kple mehook up ŋu nam elabena nyemesee be o kpɔ o",
+      "propuesta": "Mefia nye kpɔ o be ame aɖe naɖo ŋku ame si metu nu na la ŋu nam elabena nyemeɖo ŋku eŋu o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 321,
+      "original": "Nyemé nye socks ƒe ʋeʋẽ kpɔ le esi meɖe wo ɖa megbe kpɔ o",
+      "propuesta": "Nyemese nye afɔwuwo ƒe ʋe ne meɖe wo ɖa megbe kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 322,
+      "original": "Nyemé nye panties ƒe ʋeʋẽ kpɔ le esi meɖe wo ɖa megbe kpɔ o",
+      "propuesta": "Nyemese nye awu gɔmeviwo ƒe ʋe ne meɖe wo ɖa megbe kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 324,
+      "original": "Nyemé ŋlɔ be exam aɖe le asinye kpɔ o",
+      "propuesta": "Nyemeŋlɔ ŋku be dodokpɔ aɖe le asinye kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 326,
+      "original": "Nyemexe nane kpɔ o eye megblɔ be \"àtsɔm adzo fifia\" esi menya be ele be mati ame aɖe yome kwasiɖa geɖe.",
+      "propuesta": "Nyemexe nane eye megblɔ be «Miaɖo ga la nam to telefon dzi emegbe», esi menya be ele be mati ame aɖe yome kwasiɖa geɖe kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 327,
+      "original": "Nyemé Pornhub Premium ƒe fee xe alo e kpɔ ɖa kpɔ o",
+      "propuesta": "Nyemexe Pornhub Premium ƒe fe alo mezãe kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 328,
+      "original": "Nyemé OnlyFans ƒe subscription fee xe kpɔ o",
+      "propuesta": "Nyemexe OnlyFans ƒe fe si woxea ɣeyiɣi sia ɣeyiɣi kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 329,
+      "original": "Nyemé sex tɔ be mayi bathroom kpɔ o",
+      "propuesta": "Nyemedzudzɔ gbɔdɔdɔ wɔwɔ be mayi afɔkpɔƒe kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 330,
+      "original": "Nyemekpɔ gome le aura-ʋa aɖeke me kpɔ o",
+      "propuesta": "Nyemede ʋiʋli aɖe si me wobu ame ƒe nɔnɔme ƒe ŋusẽ dzi la me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 331,
+      "original": "Nyemé ge protest alo demonstration me kpɔ o",
+      "propuesta": "Nyemede ame geɖe ƒe tsitreƒoƒo si me wotsia tre ɖe nane ŋu la me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 332,
+      "original": "Nyemé ge orgy me kpɔ o",
+      "propuesta": "Nyemede ame geɖe ƒe gbɔdɔdɔ me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 333,
+      "original": "Nyemezã ɣeyiɣi geɖe tsɔ tia nusiwo kplɔ wo nɔewo ɖo wu ekpɔkpɔ kpɔ o.",
+      "propuesta": "Nyemezã ɣeyiɣi geɖe wu tsɔ tia televiziɔ̃ dzi sinitata si wogbã ɖe akpa geɖe me wu ale si mekpɔe kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 334,
+      "original": "Nyemé nɔ alɔ̃ made made le horror movie ta kpɔ o",
+      "propuesta": "Nyemenɔ zã ɖeka katã alɔ̃ madɔmadɔe le vɔvɔ̃ ƒe sinitata ta kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 337,
+      "original": "Nyemé cigarette bia stranger aɖe kpɔ o",
+      "propuesta": "Nyemebia atamaka tso amedzro aɖe gbɔ kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 338,
+      "original": "Nyemé ha bia DJ kpɔ o",
+      "propuesta": "Nyemebia DJ be wòaƒo ha aɖe nam kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 339,
+      "original": "Nyemé booger tsɔ ɖo table te kpɔ o",
+      "propuesta": "Nyemetsɔ ŋɔtimeŋoti ɖo kplɔ̃ te kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 340,
+      "original": "Nyemé bu menstruation ƒe taste ŋu kpɔ o",
+      "propuesta": "Nyemebu ale si nyɔnu ƒe ɣletivi vaƒe ʋu la ƒe vivisese ate ŋu anɔe ŋu kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 341,
+      "original": "Nyemé bu nu siwo mekpɔ sexy o ŋu be matso orgasm megbe kpɔ o",
+      "propuesta": "Nyemebu nu siwo nana gbɔdɔdɔ ƒe didi yia anyi ŋu be gbɔdɔdɔ ƒe dzidzɔ gãtɔ natsia megbe kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 343,
+      "original": "Nyemé bu be ame aɖe le kisser vɔ̃ ŋutɔ kpɔ o",
+      "propuesta": "Nyemebu be ame aɖe tua nu vɔ̃ ŋutɔ kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 344,
+      "original": "Nyemé bu be sex nyuitɔ si mekpɔ le nye agbe me nye kple ex kpɔ o",
+      "propuesta": "Nyemebu be nye agbe me gbɔdɔdɔ nyuitɔ si mewɔ la nye kple nye lɔlɔ̃tɔ tsã kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 345,
+      "original": "Nyemé bu be ame si ɖu nu ɖe nye ŋu nyuie wu la le afi sia kpɔ o",
+      "propuesta": "Nyemebu be ame si tu nu nam nyuie wu la le afisia kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 346,
+      "original": "Nyemé bu be ame si dance nyuie la awɔ sex nyuie hã kpɔ o",
+      "propuesta": "Nyemebu be ne ame aɖe ɖua ɣe nyuie la, wɔa gbɔdɔdɔ nyuie hã kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 347,
+      "original": "Nyemé bu be ɖewohĩ menye asexual kpɔ o",
+      "propuesta": "Nyemebu be gbɔdɔdɔ ƒe didi mele asinye ɖe ame aɖeke ŋu o kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 348,
+      "original": "Nyemesusui kpɔ be ele be odio si wu miniti eve nanye sedzidada o.",
+      "propuesta": "Nyemebu kpɔ be gbedeasi kple gbe si xɔ miniti eve wu la nanye nusi se gbe o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 349,
+      "original": "Nyemé bu be ame aɖe le afi sia le kisser vɔ̃ ŋutɔ kpɔ o",
+      "propuesta": "Nyemebu be ame aɖe si le afisia tua nu vɔ̃ ŋutɔ kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 350,
+      "original": "Nyemé bu be ame aɖe le afi sia ƒe ʋeʋẽ vɔ̃ kpɔ o",
+      "propuesta": "Nyemebu be ame aɖe le afisia ƒe ʋe vɔ̃ kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 352,
+      "original": "Nyemé virginity bu le teƒe si menye aba dzi o kpɔ o",
+      "propuesta": "Nyemewɔ gbɔdɔdɔ zi gbãtɔ le teƒe si menye aba dzi o kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 353,
+      "original": "Nyemé ga si xɔ asi wu €100 bu le casino kpɔ o",
+      "propuesta": "Nyemebu dola 100 wu le ga ƒe fefewɔƒe kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 354,
+      "original": "Nyemé nye driving licence ƒe points bu le traffic offence ta kpɔ o",
+      "propuesta": "Nyemebu dzesi aɖewo tso nye ʋukuku ƒe mɔɖeɖegbalẽ dzi le mɔzɔzɔse dzodzro ta kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 355,
+      "original": "Nyemé ame aɖe kpɔ esi wòle masturbation wɔm kpɔ o",
+      "propuesta": "Nyemekpɔ ame aɖe esi wòle ɖokui ƒe gbɔdɔdɔ wɔm kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 356,
+      "original": "Nyemé ame aɖe kpɔ esi wòle nye breasts kpɔm kpɔ o",
+      "propuesta": "Nyemekpɔ ame aɖe esi wòle nye no kpɔm kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 357,
+      "original": "Nyemé ame aɖe kpɔ esi wòle sex wɔm kpɔ o",
+      "propuesta": "Nyemekpɔ ame aɖe esi wòle gbɔdɔdɔ wɔm kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 358,
+      "original": "Nyemé nye dzilawo kpɔ esi wole sex wɔm kpɔ o",
+      "propuesta": "Nyemekpɔ nye dzilawo esi wole gbɔdɔdɔ wɔm kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 359,
+      "original": "Nyemé STI xɔ kpɔ o",
+      "propuesta": "Nyemexɔ dɔ si trɔa le gbɔdɔdɔ dzi kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 361,
+      "original": "Nyemé volunteer work wɔ kpɔ o",
+      "propuesta": "Nyemewɔ dɔ aɖe kpe ɖe ame bubuwo ŋu femaxee kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 362,
+      "original": "Nyemé fisting wɔ kpɔ o",
+      "propuesta": "Nyemetsɔ nye asi si melé ɖe alɔmã me de ame bubu me le gbɔdɔdɔ me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 363,
+      "original": "Nyemé BDSM wɔ alo BDSM gear zã kpɔ o",
+      "propuesta": "Nyemewɔ BDSM, si me nuwɔla xɔa lɔlɔ̃me dzidzɔ tso ameblabla kple vevesese me, alo mezã eƒe fefenuwo kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 364,
+      "original": "Nyemé anal sex wɔ kpɔ o",
+      "propuesta": "Nyemewɔ gbɔdɔdɔ le agɔme kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 365,
+      "original": "Nyemé sex wɔ kple ame 5 alo wu 5 le nye agbe me kpɔ o",
+      "propuesta": "Nyemewɔ gbɔdɔdɔ kple ame atɔ̃ alo wu wo le nye agbe me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 366,
+      "original": "Nyemé sex wɔ kple ame si tsitsi wu nye le ƒe 10 me kpɔ o",
+      "propuesta": "Nyemewɔ gbɔdɔdɔ kple ame si tsi wu nye ƒe ewo kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 367,
+      "original": "Nyemé sex wɔ kple ame si ƒe ƒexɔxɔ sue wu tɔnye le ƒe 10 me kpɔ o",
+      "propuesta": "Nyemewɔ gbɔdɔdɔ kple ame si menye tsitsi abe nye ene ƒe ewo kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 368,
+      "original": "Nyemé sex wɔ le mirror ŋkume kpɔ o",
+      "propuesta": "Nyemewɔ gbɔdɔdɔ le ahuhɔe ƒe ŋkume kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 369,
+      "original": "Nyemé sex wɔ le nightclub bathroom kpɔ o",
+      "propuesta": "Nyemewɔ gbɔdɔdɔ le zãɖuƒe ƒe afɔkpɔƒe kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 370,
+      "original": "Nyemé sex wɔ le gbedzi alo farm area kpɔ o",
+      "propuesta": "Nyemewɔ gbɔdɔdɔ le gbedzi kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 371,
+      "original": "Nyemé sex wɔ le lift me kpɔ o",
+      "propuesta": "Nyemewɔ gbɔdɔdɔ le mɔ̃ si kɔa ame dzi kple anyi le xɔ gãwo me la me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 372,
+      "original": "Nyemé oral sex na ame si meshave eƒe private parts o kpɔ o",
+      "propuesta": "Nyemewɔ gbɔdɔdɔ kple nu na ame si melu eƒe gbɔdɔdɔnuwo ƒe fuwo o kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 373,
+      "original": "Nyemé sex wɔ condom manɔme kpɔ o",
+      "propuesta": "Nyemewɔ gbɔdɔdɔ màzã gbɔdɔdɔkotoku o kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 376,
+      "original": "Nyemé kpɔ esime mate ŋu atsɔ nu aɖe ge nye goroto me didi wu kpɔ o",
+      "propuesta": "Nyemete kpɔ kpɔ o be mate ŋu atsɔ nane ade nye vɔme didiƒe nenie wu."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 377,
+      "original": "Nyemé cocaine kpɔ ɖa kpɔ o",
+      "propuesta": "Nyemezã kokain kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 378,
+      "original": "Nyemé pet food ɖu kpɔ o",
+      "propuesta": "Nyemeɖu aƒelãwo ƒe nuɖuɖu kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 379,
+      "original": "Nyemé menstrual blood ƒe taste kpɔ o",
+      "propuesta": "Nyemekpɔ nyɔnu ƒe ɣletivi vaƒe ʋu ƒe vivisese kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 380,
+      "original": "Nyemé nye semen ƒe taste kpɔ o",
+      "propuesta": "Nyemekpɔ ɖokuinye ƒe dzidzitsi ƒe vivisese kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 381,
+      "original": "Nyemé magic mushrooms ɖu kpɔ o",
+      "propuesta": "Nyemeɖu akɔ si nana ame kpɔa nu siwo meli o la kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 382,
+      "original": "Nyemé hard drug kpɔ ɖa kpɔ o",
+      "propuesta": "Nyemezã atike manyamanya si trɔa ame ƒe susu vevie kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 384,
+      "original": "Nyemé dzom ɖe kitchen le vodada me kpɔ o",
+      "propuesta": "Nyemena dzo dzɔ ɖe nuɖaƒe le vodada me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 385,
+      "original": "Nyemé finger ge vagina me kpɔ o",
+      "propuesta": "Nyemetsɔ asibidɛ de nyɔnu ƒe gbɔdɔdɔnu me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 386,
+      "original": "Nyemé philosophical quote ɖo nye photo dzi kpɔ o",
+      "propuesta": "Nyemeŋlɔ nya siwo me nunya gã le ɖe nye fotowo dzi kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 387,
+      "original": "Nyemé condom do kple nye nu kpɔ o",
+      "propuesta": "Nyemetsɔ nye nu do gbɔdɔdɔkotoku na ame aɖe kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 389,
+      "original": "Nyemetɔ dzo nane kpɔ o eye medze agbagba be mana ame bubuwo naxɔe ase be \"toasted\" koe wòle o.",
+      "propuesta": "Nyemetɔ dzo nane eye medze agbagba be mana ame bubuwo naxɔe se be «wodzee ko» kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 390,
+      "original": "Nyemé di be manye Pokémon trainer kpɔ o",
+      "propuesta": "Nyemedi be manye Pokémon ƒe hehexɔxɔla kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 391,
+      "original": "Nyemé di be mawɔ sex kple xɔlɔ̃ aɖe ƒe brother alo sister kpɔ o",
+      "propuesta": "Nyemedi be mawɔ gbɔdɔdɔ kple xɔ̃nye aɖe ƒe nɔvi kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 392,
+      "original": "Nyemé di be mawɔ sex kple xɔlɔ̃ aɖe ƒe partner kpɔ o",
+      "propuesta": "Nyemedi be mawɔ gbɔdɔdɔ kple xɔ̃nye aɖe ƒe lɔlɔ̃tɔ kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 393,
+      "original": "Nyemé di be mawɔ sex kple xɔlɔ̃ aɖe ƒe mother alo father kpɔ o",
+      "propuesta": "Nyemedi be mawɔ gbɔdɔdɔ kple xɔ̃nye aɖe ƒe dada alo fofo kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 395,
+      "original": "Nyemé nye private parts ŋu kɔ̃ le public kpɔ o",
+      "propuesta": "Nyemeka nye gbɔdɔdɔnuwo le amewo ƒe ŋkume kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 396,
+      "original": "Nyemé ame bubu ƒe car scratch kpɔ o",
+      "propuesta": "Nyemeka ʋu bubu ƒe ŋutilã kple ŋusẽ kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 397,
+      "original": "Nyemé threesome gbe kpɔ o",
+      "propuesta": "Nyemegbe ame etɔ̃ ƒe gbɔdɔdɔ kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 398,
+      "original": "Nyemé drink aɖe xɔ ɖe nye mo kpɔ o",
+      "propuesta": "Ame aɖe mekɔ kplu me nono ɖe nye ŋkume kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 399,
+      "original": "Nyemé neighbourwo ƒe complaint xɔ le party ta kpɔ o",
+      "propuesta": "Aƒelikawo megblɔ nya vɔ̃ nam tso nye dzidzɔɖuɣi aɖe ŋu kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 400,
+      "original": "Nyemé oral sex xɔ kpɔ o",
+      "propuesta": "Nyemexɔ gbɔdɔdɔ si wowɔ kple nu kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 401,
+      "original": "Nyemé hickey xɔ kpɔ o",
+      "propuesta": "Nyemexɔ lɔlɔ̃me naɖo ƒe dzesi le nye kɔ dzi kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 402,
+      "original": "Nyemé oral sex xɔ esi mele video game wɔm kpɔ o",
+      "propuesta": "Nyemexɔ gbɔdɔdɔ kple nu esime mele vidiofefe wɔm kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 403,
+      "original": "Nyemé slap xɔ le sex me kpɔ o",
+      "propuesta": "Ame aɖeke meƒo asi nam le gbɔdɔdɔ me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 405,
+      "original": "Nyemé slap xɔ le flirt ta kpɔ o",
+      "propuesta": "Ame aɖeke meƒo asi nam le esi mele lɔlɔ̃tɔ dim ta kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 407,
+      "original": "Nyemé hotel room reserve sex ko ta kpɔ o",
+      "propuesta": "Nyemeɖo amedzroxɔ ɖeka ɖi be mawɔ gbɔdɔdɔ ko kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 409,
+      "original": "Nyemé phone call xɔ le sex me kpɔ o",
+      "propuesta": "Nyemexɔ telefon yɔyɔ esi mele gbɔdɔdɔ wɔm kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 410,
+      "original": "Nyemé photo edit hafi mepost le social media kpɔ o",
+      "propuesta": "Nyemeɖɔ foto aɖe ɖo hafi metsɔe ɖo internet dzi ƒomedodoƒe aɖe dzi kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 412,
+      "original": "Nyemé nye partner ƒe last-seen check kpɔ o",
+      "propuesta": "Nyemekpɔ ɣeyiɣi mamlɛtɔ si nye lɔlɔ̃tɔ le internet dzi kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 415,
+      "original": "Nyemé nu fi tso nye dzilawo gbɔ kpɔ o",
+      "propuesta": "Nyemefi nu tso nye dzilawo gbɔ kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 416,
+      "original": "Nyemé nu si xɔ asi wu €50 fi kpɔ o",
+      "propuesta": "Nyemefi nu si xɔ asi wu dola 50 kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 417,
+      "original": "Nyemé nu fi le shop kpɔ o",
+      "propuesta": "Nyemefi nu le fe aɖe me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 418,
+      "original": "Nyemé glass aɖe fi le nightclub kpɔ o",
+      "propuesta": "Nyemefi kplu aɖe le zãɖuƒe kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 419,
+      "original": "Nyemé nu si mexɔ le loan dzi gbã alo bu kpɔ o",
+      "propuesta": "Nyemegbã alo mebu nu si wodo nam kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 420,
+      "original": "Nyemé condom gbã kpɔ o",
+      "propuesta": "Nyemegbã gbɔdɔdɔkotoku kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 421,
+      "original": "Nyemé relationship wɔ nuwuwu kple text message kpɔ o",
+      "propuesta": "Nyemewɔ lɔlɔ̃me ƒe kadodo aɖe ƒe nuwuwu to gbedeasi dzi kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 422,
+      "original": "Nyemé nya mɔ si woƒoa musical instrument aɖe kpɔ o",
+      "propuesta": "Nyemenya ale si woƒoa hadzidzinu aɖe kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 423,
+      "original": "Nyemé awu ɖe dirty-laundry basket me eye megadoe kpɔ o",
+      "propuesta": "Nyemeɖe awu le awu ƒuƒluwo ƒe kotoku me eye medo ake kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 424,
+      "original": "Nyemé do go kple awu si trɔ le me kpɔ o",
+      "propuesta": "Nyemedo go tso aƒe kple awu si trɔ le eme kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 425,
+      "original": "Nyemé do tso bathroom me kple mo vɔ̃ be ame bubuwo nabu be ʋeʋẽ vɔ̃ la nɔ afi ma xoxo kpɔ o",
+      "propuesta": "Nyemedo go tso afɔkpɔƒe kple nɔnɔme si fia be ame bubu aɖe gblẽ ʋe vɔ̃ ɖi afima xoxo be womabu be nyee o kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 426,
+      "original": "Nyemé do tso nye dukɔ me kpɔ o",
+      "propuesta": "Nyemedo go tso nye dukɔ me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 427,
+      "original": "Nyemé do le TV dzi kpɔ o",
+      "propuesta": "Nyemedze le televiziɔ̃ dzi kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 428,
+      "original": "Nyemé do le news me kpɔ o",
+      "propuesta": "Nyemedze le nyadzɔdzɔwo me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 429,
+      "original": "Nyemé dzi campfire tso kpɔ o",
+      "propuesta": "Nyemeso to dzo gã aɖe dzi kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 431,
+      "original": "Nyemé se ame bubu ƒe erection le dance me kpɔ o",
+      "propuesta": "Nyemese be ame bubu ƒe gbɔdɔdɔnu tsi tre esime míele ɣe ɖum kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 432,
+      "original": "Nyemé nublanui se ɖe dictator aɖe ŋu kpɔ o",
+      "propuesta": "Nyemelɔ̃ dukɔdzikpɔla gbɔdzrɔ̃ aɖe ƒe nya kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 433,
+      "original": "Nyemé death threat xɔ kpɔ o",
+      "propuesta": "Ame aɖeke megblɔ nam be yewu nye kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 434,
+      "original": "Nyemé kpe ɖe ame aɖe ŋu be wòatrɔ asi le eƒe partner ŋu kpɔ o",
+      "propuesta": "Nyemekpe ɖe ame aɖe ŋu be wòawɔ nuteƒemawɔmawɔ ɖe eƒe lɔlɔ̃tɔ ŋu kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 435,
+      "original": "Nyemé nye class representative kpɔ o",
+      "propuesta": "Nyemenye nye suku ƒe xɔ me nusrɔ̃lawo ƒe teƒenɔla kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 436,
+      "original": "Police mexɔ nye yi kpɔ o",
+      "propuesta": "Kpovitɔwo mele nye kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 437,
+      "original": "Nyemé nye ame aɖe ƒe secret lover kpɔ o",
+      "propuesta": "Nyemenye ame aɖe ƒe lɔlɔ̃tɔ ɣaɣlatɔ kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 438,
+      "original": "Nyemé nɔ handcuff me ɖe aba ŋu kpɔ o",
+      "propuesta": "Womebla nye asiwo ɖe aba aɖe ŋu kple asiblanuxɔnuwo kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 439,
+      "original": "Nyemé nightclub dzoe ɖe kpɔ o",
+      "propuesta": "Womeɖe nye le zãɖuƒe aɖe kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 440,
+      "original": "Nyemé public place aɖe dzoe ɖe kpɔ o",
+      "propuesta": "Womeɖe nye le teƒe si ame sia ame zãna aɖe kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 441,
+      "original": "Nyemé trɔ asi le partner ŋu alo partner trɔ asi le nye ŋu kpɔ o",
+      "propuesta": "Nyemewɔ nuteƒemawɔmawɔ ɖe nye lɔlɔ̃tɔ ŋu alo eya mewɔ nuteƒemawɔmawɔ ɖe ŋunye kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 442,
+      "original": "Nyemé nye ame mamlɛtɔ si dzo le nightclub kpɔ o",
+      "propuesta": "Nyemenye ame mamlɛtɔ si do go tso zãɖuƒe kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 443,
+      "original": "Nyemé fine xɔ kpɔ o",
+      "propuesta": "Wometsɔ tohehe ƒe ga xexe na nye kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 444,
+      "original": "Nyemé speeding ticket xɔ kpɔ o",
+      "propuesta": "Wometsɔ tohehe ƒe ga xexe nam le ʋu kuku kaba akpa ta kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 445,
+      "original": "Nyemé ame aɖe kpɔ nye esi mele sex wɔm kpɔ o",
+      "propuesta": "Ame aɖeke mekpɔ nye esi mele gbɔdɔdɔ wɔm kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 446,
+      "original": "Nyemé surgery wɔ kpɔ o",
+      "propuesta": "Womewɔ dɔdaƒoƒo ɖe ŋutilãnye ŋu kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 447,
+      "original": "Nye dzilawo mekɔ nye esi meku aha le ŋu kpɔ o",
+      "propuesta": "Nye dzilawo mele nye esi aha mu nye kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 448,
+      "original": "Ame mekɔ nye le sex act ƒe titina kpɔ o",
+      "propuesta": "Womele nye le gbɔdɔdɔ wɔwɔ ƒe titina kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 449,
+      "original": "Nye dzilawo mekɔ nye esi mehigh eye meva aƒe kpɔ o",
+      "propuesta": "Nye dzilawo mele nye esi atike manyamanya si meno la trɔ nye susu eye meva aƒe kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 450,
+      "original": "Nye dzilawo mekɔ nye esi mele smoke wɔm kpɔ o",
+      "propuesta": "Nye dzilawo mele nye esi mele atama nom kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 451,
+      "original": "Nyemé nye in-laws kɔ nye esi mele sex wɔm kpɔ o",
+      "propuesta": "Nye srɔ̃ dzilawo mele nye esi mele gbɔdɔdɔ wɔm kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 452,
+      "original": "Nyemé reject le public kpɔ o",
+      "propuesta": "Ame aɖeke megbe nye le amewo ƒe ŋkume kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 453,
+      "original": "Nyemé ame 2 alo wu 2 reject le zã ɖeka me kpɔ o",
+      "propuesta": "Ame eve alo wu eve megbe nye le zã ɖeka me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 454,
+      "original": "Nyemé voyeurism wɔ kpɔ o",
+      "propuesta": "Nyemekpɔ ame aɖe esi ele amama alo ele gbɔdɔdɔ wɔm le ɣaɣla me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 456,
+      "original": "Nyemé dream be wodzi nye ɖe fictional universe me kpɔ o",
+      "propuesta": "Nyemeku drɔ̃e be wodzim le xexe si woƒe tata le ŋutinya alakpa me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 458,
+      "original": "Nyemé suspect be nye dzilawo dometɔ ɖeka trɔ asi le bubu ŋu kpɔ o",
+      "propuesta": "Nyemebu be nye dzilawo dometɔ ɖeka mewɔ nuteƒe na evelia o kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 459,
+      "original": "Nyemé ame aɖe le afi sia stalk le online kpɔ o",
+      "propuesta": "Nyemedi ame aɖe si le afisia ƒe nyawo vevie le internet dzi kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 460,
+      "original": "Nyemé nye drink ƒe photo post le Instagram kpɔ o",
+      "propuesta": "Nyemeɖo nye aha ƒe kplu ƒe foto ɖe Instagram dzi kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 461,
+      "original": "Nyemé nu post online be nye crush naɖo ŋu nam kpɔ o",
+      "propuesta": "Nyemeɖo nane ɖe internet ƒe ƒomedodoƒewo dzi be ame si melɔ̃ la naɖo ŋu nam kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 462,
+      "original": "Nyemetsɔ social media story aɖe da ɖe Internet dzi kpɔ o eye melé ŋku ɖe amesiwo kpɔe ŋu zi geɖe.",
+      "propuesta": "Nyemeɖo foto alo sinitata si woakpɔ ŋkeke ɖeka ko ɖe internet dzi eye mekpɔ ame siwo kpɔe zi geɖe kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 463,
+      "original": "Nyemé ge alcohol-induced coma me kpɔ o",
+      "propuesta": "Nyemege ŋkumatsitsime le aha mu nye ta kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 464,
+      "original": "Nyemé nye ex bia be wòagbugbɔ va gbɔnye kpɔ o",
+      "propuesta": "Nyemebia nye lɔlɔ̃tɔ tsã vevie be wòagbugbɔ va gbɔnye kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 466,
+      "original": "Nyemé criminal record nɔ asinye kpɔ o",
+      "propuesta": "Nyemenɔ nuvɔ̃dɔwo ƒe dzesi le ʋɔnudrɔ̃ƒe kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 467,
+      "original": "Nyemé jealous le ame aɖe si le afi sia ŋu kpɔ o",
+      "propuesta": "Ŋuʋa mewɔ nye le ame aɖe si le afisia ŋu kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 468,
+      "original": "Nyemé fantasy wɔ le phone sia tɔ ŋu kpɔ o",
+      "propuesta": "Nyemetsɔ susu bu lɔlɔ̃me kple telefon sia tɔ ŋu kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 469,
+      "original": "Nyemé sexual fantasy wɔ le ame aɖe si le group sia me ŋu kpɔ o",
+      "propuesta": "Nyemebu gbɔdɔdɔ ŋu kple ame aɖe si le ƒuƒoƒo sia me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 470,
+      "original": "Nyemeʋu tab siwo wu 50 le browser la me kpɔ o.",
+      "propuesta": "Nyemeʋu internet dzi nuxlẽƒe ƒe axa 50 wu ɖekae kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 471,
+      "original": "Nyemé penis si didi wu 15 cm nɔ asinye alo menɔ kple ame si wɔe kpɔ o",
+      "propuesta": "Gbɔdɔdɔnu si didi wu 15 cm mele asinye alo nyemenɔ kple ame si tɔ didi nenema wu kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 472,
+      "original": "Nyemé bra ƒe hook ɖeɖe me xaxa kpɔ o",
+      "propuesta": "Nyemekpɔ kuxi le no ƒe awu ƒe nuʋuʋu me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 473,
+      "original": "Nyemé nightclub me gege mele se nye o kpɔ o",
+      "propuesta": "Womegbe mɔ nam be mage zãɖuƒe me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 474,
+      "original": "Nyemé fia ame mɔ si woɖea bra ƒe hook alo ame fia nye kpɔ o",
+      "propuesta": "Nyemefia ame alo ame mefia nye ale si woʋua no ƒe awu ƒe nu kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 475,
+      "original": "Nyemé si yi bathroom le nuɖuɖu si do kpe ŋutɔ megbe kpɔ o",
+      "propuesta": "Nyemesi yi afɔkpɔƒe le nuɖuɖu si me atadi geɖe le megbe kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 476,
+      "original": "Nyemé nye asi ge toilette ƒe tsi me kpɔ o",
+      "propuesta": "Nyemetsɔ asinye de afɔkpɔƒe ƒe kɔnu me tsi me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 477,
+      "original": "Nyemé sex tɔ elabena nyemete ŋu tsi klẽklẽ kpɔ o",
+      "propuesta": "Nyemedzudzɔ gbɔdɔdɔ elabena nyemete ŋu atsi nukoko nu o kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 478,
+      "original": "Nyemé hiã be makpɔ movie ɖeka zi eve elabena mewɔ sex le gbãtɔ me kpɔ o",
+      "propuesta": "Nyemekpɔ sinitata ɖeka ma ke zi eve, elabena mewɔ gbɔdɔdɔ le zi gbãtɔ me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 479,
+      "original": "Nyemé hiã be makpɔ movie ɖeka zi eve hafi mase egɔme kpɔ o",
+      "propuesta": "Nyemekpɔ sinitata ɖeka ma ke zi eve hafi mese egɔme kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 480,
+      "original": "Nyemé hangover xɔ kpɔ o",
+      "propuesta": "Ahano geɖe ƒe ŋkeke evelia ƒe dɔ mexɔ nye kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 481,
+      "original": "Nyemé semen nɔ nye mo dzi kpɔ o",
+      "propuesta": "Ŋutsu ƒe dzidzitsi menɔ nye ŋkume kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 482,
+      "original": "Nyemé sex wɔ kple ame si le relationship me kpɔ o",
+      "propuesta": "Nyemewɔ gbɔdɔdɔ kple ame si lɔlɔ̃tɔ le si kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 483,
+      "original": "Nyemé sex wɔ esi socks le afɔnye kpɔ o",
+      "propuesta": "Nyemewɔ gbɔdɔdɔ esi afɔwuwo le afɔnye kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 484,
+      "original": "Nyemé sex wɔ kple xɔlɔ̃ aɖe ƒe ƒometɔ aɖe kpɔ o",
+      "propuesta": "Nyemewɔ gbɔdɔdɔ kple xɔ̃nye aɖe ƒe ƒometɔ kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 485,
+      "original": "Nyemé sex wɔ kple costume kpɔ o",
+      "propuesta": "Nyemewɔ gbɔdɔdɔ esi medo awu abe nane bubu ene kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 486,
+      "original": "Nyemé sex wɔ le tsi me kpɔ o",
+      "propuesta": "Nyemewɔ gbɔdɔdɔ le tsi me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 487,
+      "original": "Nyemé sex wɔ le plane dzi kpɔ o",
+      "propuesta": "Nyemewɔ gbɔdɔdɔ le yameʋu me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 488,
+      "original": "Nyemé sex wɔ le hot tub kpɔ o",
+      "propuesta": "Nyemewɔ gbɔdɔdɔ le tsidziwɔƒe si me tsidzɔdzɔ le kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 489,
+      "original": "Nyemé sex wɔ esi mele reggaetón ha sem kpɔ o",
+      "propuesta": "Nyemewɔ gbɔdɔdɔ esi mele Afrobeats ƒe ha sem kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 490,
+      "original": "Nyemé sex wɔ esi mehigh kpɔ o",
+      "propuesta": "Nyemewɔ gbɔdɔdɔ esi meno atike manyamanya eye nye susu trɔ kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 491,
+      "original": "Nyemé sex wɔ esi mele smoke wɔm kpɔ o",
+      "propuesta": "Nyemewɔ gbɔdɔdɔ esi mele atama nom kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 492,
+      "original": "Nyemé sexual activity wɔ le video call me kpɔ o",
+      "propuesta": "Nyemewɔ gbɔdɔdɔ to telefon dzi sinitata ƒe nuƒoƒo dzi kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 493,
+      "original": "Nyemé phone sex wɔ kpɔ o",
+      "propuesta": "Nyemewɔ gbɔdɔdɔ to telefon dzi kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 494,
+      "original": "Nyemé car accident me ge kpɔ o",
+      "propuesta": "Nyemege ʋu ƒe afɔku me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 495,
+      "original": "Nyemé high va se ɖe esi ŋutilãme dɔ sesẽ xɔ nye kpɔ o",
+      "propuesta": "Atike manyamanya nono megbe dɔ sesẽ mexɔ nye eye nye mo metrɔ ɣi kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 496,
+      "original": "Nyemé hickey xɔ le teƒe dziƒo aɖe kpɔ o",
+      "propuesta": "Lɔlɔ̃me naɖo ƒe dzesi menɔ teƒe dzɔdzɔtɔ aɖe le ŋutilãnye dzi kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 497,
+      "original": "Nyemé hickey xɔ le teƒe bubu si menye kɔ dzi o kpɔ o",
+      "propuesta": "Lɔlɔ̃me naɖo ƒe dzesi menɔ teƒe aɖe si menye kɔ dzi o le ŋutilãnye dzi kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 498,
+      "original": "Nyemé dildo lé le asi kpɔ o",
+      "propuesta": "Nyemelé gbɔdɔdɔnu alakpa aɖe ɖe asinye kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 499,
+      "original": "Nyemé crush nɔ xɔlɔ̃ aɖe ƒe brother alo sister ŋu kpɔ o",
+      "propuesta": "Nyemelɔ̃ xɔ̃nye aɖe ƒe nɔvi le lɔlɔ̃me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 500,
+      "original": "Nyemé crush nɔ teacher aɖe ŋu kpɔ o",
+      "propuesta": "Nyemelɔ̃ nufiala aɖe le lɔlɔ̃me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 501,
+      "original": "Nyemé friend with benefits nɔ asinye kpɔ o",
+      "propuesta": "Xɔ̃ aɖe si kple mewɔna gbɔdɔdɔ mele asinye kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 502,
+      "original": "Nyemé nɔ teƒe si penis metso o esi medi be wòatso kpɔ o",
+      "propuesta": "Nye gbɔdɔdɔnu metsi tre o esime medi be wòatsi tre kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 503,
+      "original": "Nyemé wet dream wɔ le ame aɖe si le afi sia ŋu kpɔ o",
+      "propuesta": "Nyemewɔ gbɔdɔdɔ kple ame aɖe si le afisia le drɔ̃e me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 504,
+      "original": "Nyemé vɔ̃ unplanned pregnancy kpɔ o",
+      "propuesta": "Nyemevɔ̃ kpɔ be mexɔ fu alo mena ame aɖe xɔ fu màɖo ɖi o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 506,
+      "original": "Nyemé yi date kple ame aɖe be mawɔ ame bubu veve kpɔ o",
+      "propuesta": "Nyemedo go le lɔlɔ̃me kple ame aɖe be mawɔ vevesese na ame bubu ko kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 508,
+      "original": "Nyemé sexual fantasy wɔ le teacher aɖe ŋu kpɔ o",
+      "propuesta": "Nyemebu gbɔdɔdɔ ŋu le nye susu me kple nufiala aɖe kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 509,
+      "original": "Nyemé ge fight vavã me kpɔ o",
+      "propuesta": "Nyemege aʋawɔwɔ vavã aɖe me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 511,
+      "original": "Nyemé nɔ open relationship me kpɔ o",
+      "propuesta": "Nyemenɔ lɔlɔ̃me ƒe kadodo si me mɔ le ame eveawo si be woaxɔ lɔlɔ̃tɔ bubuwo kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 512,
+      "original": "Nyemé relationship si didi wu ƒe 1 me nɔ kpɔ o",
+      "propuesta": "Nyemenɔ lɔlɔ̃me ƒe kadodo aɖe me ƒe ɖeka wu kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 513,
+      "original": "Nyemé yi hospital le party zã megbe kpɔ o",
+      "propuesta": "Nyemeɖo dɔyɔƒe le zãɖuɣi megbe kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 514,
+      "original": "Nyemé eraser aɖe zã va se ɖe esi wòvɔ blibo kpɔ o",
+      "propuesta": "Nyemezã ŋɔŋlɔdzesi tutunu ɖeka vaseɖe esime wòvɔ blibo kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 515,
+      "original": "Nyemé ame aɖe ƒe ɖa he le sex me kpɔ o",
+      "propuesta": "Nyemehe ame aɖe ƒe taɖa le gbɔdɔdɔ me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 516,
+      "original": "Nyemé flirt abe joke ene eye wòdze edzi wu esi mebu kpɔ o",
+      "propuesta": "Nyemedi lɔlɔ̃tɔ abe nukoko ene eye wòmeva edzi nyuie wu ale si mebu kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 517,
+      "original": "Nyemé ukulele ƒo kpɔ o",
+      "propuesta": "Nyemeƒo ukulele kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 518,
+      "original": "Nyemé musical instrument ƒo le music band me kpɔ o",
+      "propuesta": "Nyemeƒo haƒoƒonu le haƒoƒola ƒuƒoƒo aɖe me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 519,
+      "original": "Nyemé hard drugs zã kpɔ o",
+      "propuesta": "Nyemezã atike manyamanya si trɔa ame ƒe susu vevie kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 520,
+      "original": "Nyemé morning-after pill ɖu kpɔ o",
+      "propuesta": "Nyemeno atike si xea fu nu ne wowɔ gbɔdɔdɔ vɔ megbe la kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 521,
+      "original": "Nyemé Viagra zã kpɔ o",
+      "propuesta": "Nyemeno Viagra kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 522,
+      "original": "Nyemé kɔƒe atsɔ ɣla fart kpɔ o",
+      "propuesta": "Nyemekɔ be maɣla yaɖeɖe kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 523,
+      "original": "Nyemé semen mi kpɔ o",
+      "propuesta": "Nyememe ŋutsu ƒe dzidzitsi kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 525,
+      "original": "Nyemé ame aɖe tsyɔ kple chocolate kpɔ o",
+      "propuesta": "Nyemetsɔ tsɔkolat tsyɔ ame aɖe kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 526,
+      "original": "Nyemé nu bubu si menye toilet paper o zã atsɔ kɔ nye megbe kpɔ o",
+      "propuesta": "Nyemezã nu bubu si menye afɔkpɔgbalẽ o atsɔ aklɔ nye agɔme kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 527,
+      "original": "Nyemé dating app zã kpɔ o",
+      "propuesta": "Nyemezã asitelefon ƒe dɔwɔnu si kpena ɖe lɔlɔ̃tɔ didi ŋu kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 528,
+      "original": "Nyemé condom si ƒe taste le eme zã kpɔ o",
+      "propuesta": "Nyemezã gbɔdɔdɔkotoku siwo ƒe vivisese le kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 529,
+      "original": "Nyemé sunglasses do be makpɔ ame aɖe le ɣaɣla me kpɔ o",
+      "propuesta": "Nyemedo ɣedzenuŋkukplɔ be makpɔ ame aɖe le ɣaɣla me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 530,
+      "original": "Nyemé ice zã le bed me kpɔ o",
+      "propuesta": "Nyemezã tsikpe le aba dzi kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 531,
+      "original": "Nyemé gblɔ be 'Menye wò o, nyee nye' le breakup me kpɔ o",
+      "propuesta": "Nyemegblɔ be «Menye wò o, nyee» esi mele lɔlɔ̃me ƒe kadodo aɖe dometɔm kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 532,
+      "original": "Nyemé padding zã be nu aɖe nakpɔ gã wu kpɔ o",
+      "propuesta": "Nyemetsɔ nu aɖe ɖo awu me be nu aɖe nakpɔ lolo wu kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 533,
+      "original": "Nyemé underwear si ame bubu do xoxo do kpɔ o",
+      "propuesta": "Nyemedo awu gɔmevi si ame bubu do xoxo kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 534,
+      "original": "Nyemé Tinder zã kpɔ o",
+      "propuesta": "Nyemezã Tinder kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 535,
+      "original": "Nyemé condom si ƒe expiry date va yi zã kpɔ o",
+      "propuesta": "Nyemezã gbɔdɔdɔkotoku si ƒe zãzãɣi vɔ xoxo kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 536,
+      "original": "Nyemé condom zã abe balloon ene kpɔ o",
+      "propuesta": "Nyemezã gbɔdɔdɔkotoku abe bɔlu si me woƒo ya ene kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 537,
+      "original": "Nyemé nye dzilawo dometɔ aɖe ƒe condom zã kpɔ o",
+      "propuesta": "Nyemezã nye dzilawo ƒe gbɔdɔdɔkotoku aɖe kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 538,
+      "original": "Nyemé clitoral suction toy zã kpɔ o",
+      "propuesta": "Nyemezã gbɔdɔdɔ ƒe fefenu si noa kliitoris kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 539,
+      "original": "Nyemé tampon zã wu gaƒoƒo 12 kpɔ o",
+      "propuesta": "Nyemezã nyɔnu ƒe ɣletivi vaƒe ʋu xɔnu si wodea me gaƒoƒo 12 wu kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 540,
+      "original": "Nyemé pregnancy test zã kpɔ o",
+      "propuesta": "Nyemezã funɔnɔ ƒe dodokpɔnu kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 541,
+      "original": "Nyemé sanitary pad ɖeka do wu ŋkeke 1 kpɔ o",
+      "propuesta": "Nyemezã nyɔnu ƒe ɣletivi vaƒe ʋu xɔavɔ ɖeka wu ŋkeke ɖeka kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 545,
+      "original": "Nyemé sex toy zã kpɔ o",
+      "propuesta": "Nyemezã gbɔdɔdɔ ƒe fefenu kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 546,
+      "original": "Nyemé vibrator zã kpɔ o",
+      "propuesta": "Nyemezã gbɔdɔdɔnu si ʋua ʋua kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 548,
+      "original": "Nyemé drugs dzra kpɔ o",
+      "propuesta": "Nyemedzra atike manyamanya kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 549,
+      "original": "Nyemé dukɔ wu 10 me tsa kpɔ o",
+      "propuesta": "Nyemetsa ɖe dukɔ 10 wu me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 550,
+      "original": "Nyemé tsa gaƒoƒo 1 alo wu nenema sex ko ta kpɔ o",
+      "propuesta": "Nyemetsa gaƒoƒo ɖeka alo wu nenema le gbɔdɔdɔ wɔwɔ ko ta kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 551,
+      "original": "Nyemé ame aɖe le group sia me kpɔ amama kpɔ o",
+      "propuesta": "Nyemekpɔ ame aɖe si le ƒuƒoƒo sia me amama kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 552,
+      "original": "Nyemé nye dzilawo dometɔ aɖe kpɔ esi wòhigh kpɔ o",
+      "propuesta": "Nyemekpɔ nye dzilawo dometɔ aɖe esi wòno atike manyamanya eye eƒe susu trɔ kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 553,
+      "original": "Nyemé hentai kpɔ kpɔ o",
+      "propuesta": "Nyemekpɔ hentai kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 555,
+      "original": "Nyemé gay porn kpɔ kpɔ o",
+      "propuesta": "Nyemekpɔ ŋutsuwo dome alo nyɔnuwo dome gbɔdɔdɔ ƒe sinitata kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 556,
+      "original": "Nyemé Titanic kpɔ kpɔ o",
+      "propuesta": "Nyemekpɔ Titanic kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 558,
+      "original": "Nyemé movie ɖeka kpɔ wu zi 10 kpɔ o",
+      "propuesta": "Nyemekpɔ sinitata ɖeka ma ke zi 10 wu kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 559,
+      "original": "Nyemé nɔ dukɔ bubu me kpɔ o",
+      "propuesta": "Nyemenɔ dukɔ bubu me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 560,
+      "original": "Nyemé ɖuɖɔ le ame si medze ŋunye ŋkume kpɔ o",
+      "propuesta": "Nyemeɖe xe le ame si melɔ̃ ƒe ŋkume kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 561,
+      "original": "Nyemé ɖuɖɔ esi mele ame aɖe gbugbɔ nu kpɔ o",
+      "propuesta": "Nyemeɖe xe esi mele nu tum na ame aɖe kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 562,
+      "original": "Nyemé ɖuɖɔ alo do tsi ɖe ame aɖe ŋu kpɔ o",
+      "propuesta": "Nyemeɖe xe alo meɖɔ adudɔ ɖe ame aɖe dzi kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 563,
+      "original": "Nyemé ɖuɖɔ ɖe ame bubu ŋu kpɔ o",
+      "propuesta": "Nyemeɖe xe ɖe ame bubu dzi kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 564,
+      "original": "Nyemé trɔ yi nɔ nye ex gbɔ kpɔ o",
+      "propuesta": "Nyemegbugbɔ yi nye lɔlɔ̃tɔ tsã gbɔ kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 565,
+      "original": "Nyemé nye penis do go kple stain le anal sex megbe kpɔ o",
+      "propuesta": "Nyemeɖe nye gbɔdɔdɔnu do go kple dzesi ƒoƒo le agɔme ƒe gbɔdɔdɔ megbe kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 566,
+      "original": "Nyemawɔ make-out kple player si le nye miame o",
+      "propuesta": "Nyematu nu kple aɖe na fefewɔla si le nye miame gbeɖe o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 567,
+      "original": "Nyemé kpe ɖe xɔlɔ̃ aɖe ŋu be wòhook up kple ame aɖe kpɔ o",
+      "propuesta": "Nyemekpe ɖe nye xɔ̃ aɖe ŋu be wòatu nu na ame aɖe kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 568,
+      "original": "Nyemé fake phone number na ame aɖe kpɔ o",
+      "propuesta": "Nyemetsɔ telefon ƒe xexlẽdzesi alakpa na ame aɖe kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 569,
+      "original": "Nyemé gblɔ na ɖevi be eƒe childhood character si wòlɔ̃ menɔ anyi o kpɔ o",
+      "propuesta": "Nyemegblɔ na ɖevi be Santa Claus alo ame si va xɔa aɖu siwo gea ɖi la menɔ anyi vavã o kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 570,
+      "original": "Nyemé alakpa tso nye sex experience ŋu na partner yeye kpɔ o",
+      "propuesta": "Nyemegblɔ alakpa tso nye gbɔdɔdɔ tsãwo ŋu na nye lɔlɔ̃tɔ yeye kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 571,
+      "original": "Nyemé kpɔ ame aɖe le afisia ƒe megbe le ŋkume dzadzra me kpɔ o",
+      "propuesta": "Nyemekpɔ ame aɖe si le afisia ƒe afɔme le ɣaɣla me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 572,
+      "original": "Nyemé ame aɖe ƒe megbe ɖu kpɔ o",
+      "propuesta": "Nyemeɖu ame aɖe ƒe afɔme kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 573,
+      "original": "Nyemé ɣla be meku sigaret le ame aɖe gbɔ kpɔ o",
+      "propuesta": "Nyemeɣla be menoa atama ɖe ame aɖe gbɔ kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 574,
+      "original": "Nyemé na ame aɖe va orgasm kpɔ o",
+      "propuesta": "Nyemena gbɔdɔdɔ ƒe dzidzɔ gãtɔ nɔ ame aɖe si kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 575,
+      "original": "Nyemé ɖo eŋu be 'wò hã' esi waiter gblɔ be 'enjoy your meal' kpɔ o",
+      "propuesta": "Nyemeɖo ŋu be «wò hã» esi nuɖuƒe dɔwɔla gblɔ be «Nuɖuɖu la navivi na wò» kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 576,
+      "original": "Nyemé hook up kple ame si nye xɔlɔ̃ le flirt kplii kpɔ o",
+      "propuesta": "Nyemetu nu na ame si nye xɔ̃ le lɔlɔ̃me dim la kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 577,
+      "original": "Nyemé ame aɖe ƒe ɖa lé esi wòle ɖuɖɔm kpɔ o",
+      "propuesta": "Nyemelé ame aɖe ƒe taɖa esime wòle xe ɖem kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 578,
+      "original": "Nyemé ame aɖe ƒe penis lé esi wòle tsi dom kpɔ o",
+      "propuesta": "Nyemelé ame aɖe ƒe gbɔdɔdɔnu esi wòle adudɔ ɖɔm kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 579,
+      "original": "Nyemé flirt kple ame aɖe be maxɔ nu aɖe ko kpɔ o",
+      "propuesta": "Nyemefia lɔlɔ̃ ame aɖe be maxɔ nane ko kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 580,
+      "original": "Nyemé sex wɔ kple ame si nye virgin kpɔ o",
+      "propuesta": "Nyemewɔ gbɔdɔdɔ kple ame si mewɔ gbɔdɔdɔ kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 581,
+      "original": "Nyemé sex wɔ kple ame wu 1 le ŋkeke ɖeka me kpɔ o",
+      "propuesta": "Nyemewɔ gbɔdɔdɔ kple ame ɖeka wu le ŋkeke ɖeka me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 582,
+      "original": "Nyemé sex wɔ esi ame bubuwo le gbɔ kpɔ o. Cat hã xɔ",
+      "propuesta": "Nyemewɔ gbɔdɔdɔ esi ame bubuwo nɔ anyi kpɔ o. Dadi hã xɔ."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 583,
+      "original": "Nyemé sex wɔ le shower me kpɔ o",
+      "propuesta": "Nyemewɔ gbɔdɔdɔ le tsileƒe kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 584,
+      "original": "Nyemé sex wɔ le missionary position me kpɔ o",
+      "propuesta": "Nyemewɔ gbɔdɔdɔ le nɔnɔme si me ame ɖeka mlɔ anyi le megbe eye evelia le edzi la me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 585,
+      "original": "Nyemé sex wɔ le public transport dzi kpɔ o",
+      "propuesta": "Nyemewɔ gbɔdɔdɔ le amewo ƒe ʋu me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 586,
+      "original": "Nyemé sex wɔ esi nye ŋutɔ nyemelɔ̃ be mawɔe o kpɔ o",
+      "propuesta": "Nyemewɔ gbɔdɔdɔ esi nyemelɔ̃ ɖe edzi o kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 587,
+      "original": "Nyemé dɔ kple ame aɖe le first date dzi kpɔ o",
+      "propuesta": "Nyemedɔ alɔ̃ kple ame aɖe le lɔlɔ̃me ƒe dogogo gbãtɔ dzi kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 588,
+      "original": "Nyemé dɔ kple ame si mekpɔ le Tinder dzi kpɔ o",
+      "propuesta": "Nyemedɔ alɔ̃ kple ame si medo go le Tinder dzi kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 589,
+      "original": "Nyemé dɔ kple ame aɖe esi nyemenya eƒe ŋkɔ o kpɔ o",
+      "propuesta": "Nyemedɔ alɔ̃ kple ame aɖe mànya eƒe ŋkɔ o kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 590,
+      "original": "Nyemé sex wɔ kple nye xɔlɔ̃ nyuitɔ kpɔ o",
+      "propuesta": "Nyemedɔ alɔ̃ kple nye xɔ̃ nyuitɔ kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 591,
+      "original": "Nyemé sex wɔ kple ame si nyemenya o kpɔ o",
+      "propuesta": "Nyemedɔ alɔ̃ kple amedzro aɖe kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 592,
+      "original": "Nyemé fart ɖo ɖe eme esi mele oral sex xɔm kpɔ o",
+      "propuesta": "Nyemetsia yaɖeɖe nu esime mele gbɔdɔdɔ kple nu xɔm kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 593,
+      "original": "Nyemé nu si meborrow tso ame aɖe gbɔ tsɔ de asi kpɔ o",
+      "propuesta": "Nyemetsɔ nu si wodo nam la xɔe ɖe ɖokuinye si kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 594,
+      "original": "Nyemé gym me ge be maflirt kple ame aɖe kpɔ o",
+      "propuesta": "Nyemeŋlɔ ŋkɔnye ɖe ŋutilãkpekpeɖeŋu wɔƒe be madi lɔlɔ̃tɔ kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 596,
+      "original": "Nyemé regret ame si kplim virginity bu kpɔ o",
+      "propuesta": "Nye dzi meɖe fu nam kpɔ o le ame si kple mewɔ gbɔdɔdɔ zi gbãtɔ la ta."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 597,
+      "original": "Nyemé regret be mebreak up kple partner aɖe kpɔ o",
+      "propuesta": "Nye dzi meɖe fu nam kpɔ o le esi megblẽ nye lɔlɔ̃tɔ ɖi ta."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 598,
+      "original": "Nyemé regret message si meɖo egbe kpɔ o. Ɖe phone la ɖi eye nàdzudzɔ nu ma",
+      "propuesta": "Nye dzi meɖe fu nam kpɔ o le gbedeasi si meɖo egbe ta. Gblẽ asitelefon la ɖi eye nàdzudzɔ bometsitsinu wɔwɔ."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 599,
+      "original": "Nyemé regret tattoo aɖe kpɔ o",
+      "propuesta": "Nye dzi meɖe fu nam kpɔ o le tata si meŋlɔ ɖe ŋutilãnye dzi tegbee la ta."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 600,
+      "original": "Nyemé ŋu ku le ame si kplim sex wɔ ta kpɔ o",
+      "propuesta": "Ŋu mekpem le esi mewɔ gbɔdɔdɔ kple ame aɖe ta kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 601,
+      "original": "Nyemé tsi me yi amama le beach kpɔ o",
+      "propuesta": "Nyemele tsi amama le ƒuta kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 602,
+      "original": "Nyemé ame aɖe le afisia gbugbɔ nu kpɔ o",
+      "propuesta": "Nyemetu nu na ame aɖe si le afisia kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 603,
+      "original": "Nyemé nye xɔlɔ̃ vevitɔ gbugbɔ nu kpɔ o",
+      "propuesta": "Nyemetu nu na nye xɔ̃ nyuitɔ kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 604,
+      "original": "Nyemé ɖi afɔ ɖe nye ŋutɔ ŋu kpɔ o",
+      "propuesta": "Nyemeɖe mi ɖe ɖokuinye dzi kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 605,
+      "original": "Nyemé bicycle dzi ge kpɔ o",
+      "propuesta": "Nyemege ɖi tso afɔkati dzi kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 606,
+      "original": "Nyemé nye ɖa ƒe color trɔ kpɔ o",
+      "propuesta": "Nyemetrɔ taɖanye ƒe amadede kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 607,
+      "original": "Nyemé du yi ɖe glass door ŋu kpɔ o",
+      "propuesta": "Nyemetu ɖe ahuhɔ̃ ƒe ʋɔtru ŋu kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 608,
+      "original": "Nyemé penis wu 2 no le zã ɖeka me kpɔ o",
+      "propuesta": "Nyemewɔ gbɔdɔdɔ kple nu na ŋutsu eve wu le zã ɖeka me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 609,
+      "original": "Nyemé oral sex na nyɔnu wu 1 le zã ɖeka me kpɔ o",
+      "propuesta": "Nyemewɔ gbɔdɔdɔ kple nu na nyɔnu ɖeka wu le zã ɖeka me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 610,
+      "original": "Nyemé penis wu 1 no le ɣeyiɣi ɖeka me kpɔ o",
+      "propuesta": "Nyemewɔ gbɔdɔdɔ kple nu na ŋutsu ɖeka wu le ɣeyiɣi ɖeka me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 611,
+      "original": "Nyemé nye ŋutɔ ƒe mɔkɔkɔ ɖu kpɔ o",
+      "propuesta": "Nyemeɖu nye ŋɔtimeŋoti kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 612,
+      "original": "Nyemé penis no to condom me kpɔ o",
+      "propuesta": "Nyemewɔ gbɔdɔdɔ kple nu na gbɔdɔdɔnu si gbɔdɔdɔkotoku le ŋu kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 613,
+      "original": "Nyemé penis no to flavoured condom me kpɔ o",
+      "propuesta": "Nyemewɔ gbɔdɔdɔ kple nu na gbɔdɔdɔnu si gbɔdɔdɔkotoku si ƒe vivisese le la le ŋu kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 614,
+      "original": "Nyemé porn magazine ƒle kpɔ o",
+      "propuesta": "Nyemeƒle gbɔdɔdɔ ƒe tatawo ƒe agbalẽ kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 615,
+      "original": "Nyemé orgasm va hafi magblɔ na ame bubu kpɔ o",
+      "propuesta": "Gbɔdɔdɔ ƒe dzidzɔ gãtɔ meva ŋunye kpɔ esi nyemegblɔe na ame bubu hafi o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 616,
+      "original": "Nyemé nye private parts do vɔ̃ esi mele shaving kpɔ o",
+      "propuesta": "Nyemewɔ abi ɖe ɖokuinye ŋu esime mele nye gbɔdɔdɔnuwo ƒe fu lum kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 617,
+      "original": "Nyemé fake social media account wɔ kpɔ o",
+      "propuesta": "Nyemewɔ akɔnta alakpa le internet ƒe ƒomedodoƒe aɖe dzi kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 618,
+      "original": "Nyemé alakpa aɖe xɔ se elabena nyemedi be maxɔ nyateƒe la o kpɔ o",
+      "propuesta": "Nyemexɔ alakpa aɖe se elabena nyemedi be maxɔ nyateƒe la se o kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 619,
+      "original": "Nyemé kpɔ be ame aɖe le ŋku lém esi mele sex wɔm kpɔ o. Cat hã xɔ",
+      "propuesta": "Nyemenya kpɔ be ame aɖe le ŋku lém esime mele gbɔdɔdɔ wɔm o. Dadi hã xɔ."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 620,
+      "original": "Nyemé nye underwear gblẽ ɖe ame bubu ƒe aƒe kpɔ o",
+      "propuesta": "Nyemegblẽ nye awu gɔmevi ɖi le ame bubu ƒe aƒe kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 621,
+      "original": "Nyemé fɔ nyemenya afi si mele o kpɔ o",
+      "propuesta": "Nyemefɔ tso alɔ̃ me mànya afi si mele o kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 622,
+      "original": "Nyemé costume do le sex me kpɔ o",
+      "propuesta": "Nyemedo awu abe nane bubu ene le gbɔdɔdɔ me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 623,
+      "original": "Nyemé ku aha kple nye dzilawo kpɔ o",
+      "propuesta": "Aha memu nye esi menɔ kple nye dzilawo kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 624,
+      "original": "Nyemé nɔ drunk wu ŋkeke 3 egbe yome kpɔ o",
+      "propuesta": "Aha memu nye ŋkeke etɔ̃ wu si kplɔ wo nɔewo ɖo kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 625,
+      "original": "Nyemé ku aha le ŋdi me kpɔ o",
+      "propuesta": "Aha memu nye le ŋdi me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 626,
+      "original": "Nyemé ku aha nye ɖeka kpɔ o",
+      "propuesta": "Aha memu nye ɖeka kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 627,
+      "original": "Nyemé erection kpɔ le class me kpɔ o",
+      "propuesta": "Nye gbɔdɔdɔnu metsi tre le suku me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 628,
+      "original": "Nyemé lɔ̃ ame wu 1 le ɣeyiɣi ɖeka me kpɔ o",
+      "propuesta": "Nyemelɔ̃ ame ɖeka wu le ɣeyiɣi ɖeka me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 629,
+      "original": "Nyemé dɔmedzoe le video game wɔwɔ ta kpɔ o",
+      "propuesta": "Dɔme medzoem le vidiofefe wɔwɔ ta kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 630,
+      "original": "Nyemé ge hole vlo me le sex me kpɔ o",
+      "propuesta": "Nyemege do si me mele be mage o alo ame bubu mege do si me mele be wòage o le gbɔdɔdɔ me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 631,
+      "original": "Nyemé sex wɔ kple nye neighbour kpɔ o",
+      "propuesta": "Nyemewɔ gbɔdɔdɔ kple nye aƒelika aɖe kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 632,
+      "original": "Nyemé cigarette butt si le ashtray me ku kpɔ o",
+      "propuesta": "Nyemeno atamaka ƒe susɔe si le atamaka ƒe dzofi dzraɖoƒe kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 633,
+      "original": "Nyemé nu vevim wɔ ɖe nye ŋutɔ ŋu le masturbation me kpɔ o",
+      "propuesta": "Nyemewɔ nu vevi ɖe ɖokuinye ŋu le ɖokuinye ƒe gbɔdɔdɔ me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 634,
+      "original": "Nyemé nu vevim wɔ ɖe nye ŋutɔ ŋu le sex me kpɔ o",
+      "propuesta": "Nyemewɔ nu vevi ɖe ɖokuinye ŋu le gbɔdɔdɔ me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 635,
+      "original": "Nyemé masturbate eye enumake yi alɔ̃ kpɔ o",
+      "propuesta": "Nyemewɔ ɖokuinye ƒe gbɔdɔdɔ eye enumake medɔ alɔ̃ kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 636,
+      "original": "Nyemé tsa kple nye ex kpɔ o",
+      "propuesta": "Nyemetsa kple nye lɔlɔ̃tɔ tsã kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 637,
+      "original": "Nyemé bu ame eve si le afisia le sex wɔm le susu me kpɔ o",
+      "propuesta": "Nyemebu ame eve si le afisia la ƒe gbɔdɔdɔ wɔwɔ ŋu le susu me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 638,
+      "original": "Nyemé bu nye xɔlɔ̃ aɖe ƒe penis ƒe lolome ŋu kpɔ o",
+      "propuesta": "Nyemebu xɔ̃nye aɖe ƒe gbɔdɔdɔnu ƒe lolome ŋu le susu me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 639,
+      "original": "Nyemé te ɖe ŋu be mano nye ŋutɔ ƒe penis kpɔ o",
+      "propuesta": "Nyemete kpɔ be mawɔ gbɔdɔdɔ kple nu na ɖokuinye ƒe gbɔdɔdɔnu kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 640,
+      "original": "Nyemé wɔ abe mele dɔ lém ene be magbe sex kpɔ o",
+      "propuesta": "Nyemewɔ alakpa abe dɔ le lém ene be magbe gbɔdɔdɔ kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 641,
+      "original": "Nyemé hook up kple ame si ƒexɔxɔ ƒe vovototo si le mí dome wu ƒe 10 kpɔ o",
+      "propuesta": "Nyemetu nu na ame si ƒe ƒexɔxɔ kple tɔnye ƒe vovototo wu ƒe 10 kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 642,
+      "original": "Nyemé hook up kple ame si ƒexɔxɔ ƒe vovototo si le mí dome wu ƒe 5 kpɔ o",
+      "propuesta": "Nyemetu nu na ame si ƒe ƒexɔxɔ kple tɔnye ƒe vovototo wu ƒe 5 kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 643,
+      "original": "Nyemé hook up kple ame aɖe be mawu ame etɔ̃lia vevi ko kpɔ o",
+      "propuesta": "Nyemetu nu na ame aɖe be mawɔ vevesese na ame etɔ̃lia ko kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 644,
+      "original": "Nyemé hook up kple ame aɖe elabena medesparate kpɔ o",
+      "propuesta": "Nyemetu nu na ame aɖe le esi mabu mɔ ɖe gbe ta kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 645,
+      "original": "Nyemé hook up kple ame aɖe le pitié ta kpɔ o",
+      "propuesta": "Nyemetu nu na ame aɖe le nublanuikpɔkpɔ ta kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 646,
+      "original": "Nyemé hook up kple ame aɖe le afisia kpɔ o",
+      "propuesta": "Nyemetu nu na ame aɖe si le afisia kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 647,
+      "original": "Nyemé hook up kple ame si ɖuɖɔ ɖe anyi ɣeyiɣi sue aɖe do ŋgɔ kpɔ o",
+      "propuesta": "Nyemetu nu na ame si ɖe xe enumake hafi la kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 648,
+      "original": "Nyemé hook up kple ame si nyemedze ŋunye o kpɔ o",
+      "propuesta": "Nyemetu nu na ame si nyemelɔ̃ o kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 649,
+      "original": "Nyemé hook up kple ame si le relationship me kpɔ o",
+      "propuesta": "Nyemetu nu na ame si lɔlɔ̃tɔ le si kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 650,
+      "original": "Nyemé hook up kple ame aɖe eye enumake meɖo regret kpɔ o",
+      "propuesta": "Nyemetu nu na ame aɖe eye dziɖoamefu va nam enumake emegbe kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 651,
+      "original": "Nyemé hook up kple ame 2 alo wu nenema siwo ƒe gender vovovo le zã ɖeka me kpɔ o",
+      "propuesta": "Nyemetu nu na ame eve alo wu nenema, siwo dome ŋutsuwo kple nyɔnuwo le, le zã ɖeka me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 652,
+      "original": "Nyemé hook up kple ame 2 alo wu nenema le zã ɖeka me kpɔ o",
+      "propuesta": "Nyemetu nu na ame eve alo wu nenema le zã ɖeka me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 653,
+      "original": "Nyemé hook up kple ame 2 le ɣeyiɣi ɖeka me kpɔ o",
+      "propuesta": "Nyemetu nu na ame eve ɖekae kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 654,
+      "original": "Nyemé hook up kple ame si nye xɔlɔ̃ aɖe hã hook up kplii kpɔ o",
+      "propuesta": "Nyemetu nu na ame si nye xɔ̃ aɖe tu nu na kpɔ hã kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 655,
+      "original": "Nyemé hook up kple nye xɔlɔ̃ vevitɔ kpɔ o",
+      "propuesta": "Nyemetu nu na nye xɔ̃ nyuitɔ kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 656,
+      "original": "Nyemé hook up kple ame si le nu sia xlẽm kpɔ o",
+      "propuesta": "Nyemetu nu na ame si le nya sia xlẽm kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 657,
+      "original": "Nyemé hook up alo dɔ kple ame si tso dukɔ bubu me kpɔ o",
+      "propuesta": "Nyemetu nu na alo medɔ alɔ̃ kple ame si tso dukɔ bubu me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 658,
+      "original": "Nyemé hook up alo dɔ kple nye xɔlɔ̃ aɖe ƒe ex kpɔ o",
+      "propuesta": "Nyemetu nu na alo medɔ alɔ̃ kple nye xɔ̃ aɖe ƒe lɔlɔ̃tɔ tsã kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 659,
+      "original": "Nyemé toilet paper zã sesẽ ale gbegbe be wòŋe eye nye asibidada ka nye anus kpɔ o",
+      "propuesta": "Nyemekɔ nye agɔme sesĩe ale gbegbe be afɔkpɔgbalẽ la ŋe eye nye asibidɛ ka nye agɔme kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 660,
+      "original": "Nyemé semen kɔ le bedsheet dzi kpɔ o",
+      "propuesta": "Nyemekɔ ŋutsu ƒe dzidzitsi tso aba dzi avɔwo dzi kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 661,
+      "original": "Nyemé nu aɖe tsɔ tso ame ƒe aƒe be manya mɔ atsɔ agbɔ yi kpɔ o",
+      "propuesta": "Nyemetsɔ nu aɖe tso ame aɖe ƒe aƒe be maxɔ mɔ atrɔ ayi kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 662,
+      "original": "Nyemé masturbate zi 4 le ŋkeke ɖeka me kpɔ o",
+      "propuesta": "Nyemewɔ ɖokuinye ƒe gbɔdɔdɔ zi 4 le ŋkeke ɖeka me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 663,
+      "original": "Nyemé nuɖuɖu zã le masturbation me kpɔ o",
+      "propuesta": "Nyemezã nuɖuɖu le ɖokuinye ƒe gbɔdɔdɔ me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 664,
+      "original": "Nyemé masturbate kple xɔlɔ̃ aɖe kpɔ o",
+      "propuesta": "Nyemewɔ ɖokuinye ƒe gbɔdɔdɔ kple nye xɔ̃ aɖe kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 665,
+      "original": "Nyemé nu si mewɔ na sex o zã le masturbation me kpɔ o",
+      "propuesta": "Nyemezã nu si womede ɖo na gbɔdɔdɔ o le ɖokuinye ƒe gbɔdɔdɔ me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 666,
+      "original": "Nyemé masturbate esi mele movie si menye porn o kpɔm kpɔ o",
+      "propuesta": "Nyemewɔ ɖokuinye ƒe gbɔdɔdɔ esi mele sinitata si menye gbɔdɔdɔ ƒe sinitata o kpɔm kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 667,
+      "original": "Nyemé masturbate le xɔlɔ̃ aɖe ƒe aƒe kpɔ o",
+      "propuesta": "Nyemewɔ ɖokuinye ƒe gbɔdɔdɔ le nye xɔ̃ aɖe ƒe aƒe kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 668,
+      "original": "Nyemé masturbate le class alo dɔwɔƒe kpɔ o",
+      "propuesta": "Nyemewɔ ɖokuinye ƒe gbɔdɔdɔ le suku alo dɔwɔƒe kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 669,
+      "original": "Nyemé masturbate le cinema kpɔ o",
+      "propuesta": "Nyemewɔ ɖokuinye ƒe gbɔdɔdɔ le sinitata kpɔƒe kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 670,
+      "original": "Nyemé masturbate le car me kpɔ o",
+      "propuesta": "Nyemewɔ ɖokuinye ƒe gbɔdɔdɔ le ʋu me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 671,
+      "original": "Nyemé masturbate le group me kpɔ o",
+      "propuesta": "Nyemewɔ ɖokuinye ƒe gbɔdɔdɔ le ame ƒuƒoƒo aɖe me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 672,
+      "original": "Nyemé masturbate le gaƒoƒo 24 siwo va yi me kpɔ o",
+      "propuesta": "Nyemewɔ ɖokuinye ƒe gbɔdɔdɔ le gaƒoƒo 24 siwo va yi me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 673,
+      "original": "Nyemé masturbate le public kpɔ o",
+      "propuesta": "Nyemewɔ ɖokuinye ƒe gbɔdɔdɔ le amewo ƒe teƒe aɖe kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 674,
+      "original": "Nyemé masturbate enumake le fɔfɔ megbe kpɔ o",
+      "propuesta": "Nyemewɔ ɖokuinye ƒe gbɔdɔdɔ enumake le nye fɔfɔ megbe kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 675,
+      "original": "Nyemé masturbate esi mele ame aɖe le afisia ŋu bum kpɔ o",
+      "propuesta": "Nyemewɔ ɖokuinye ƒe gbɔdɔdɔ esi mele ame aɖe si le afisia ŋu bum kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 676,
+      "original": "Nyemé masturbate elabena nu me le tɔtrɔ̃ kpɔ o",
+      "propuesta": "Nyemewɔ ɖokuinye ƒe gbɔdɔdɔ le esi nu me tɔtrɔ̃ nye ta kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 677,
+      "original": "Nyemé masturbate eye megbe nyemé asi klɔ kpɔ o",
+      "propuesta": "Nyemewɔ ɖokuinye ƒe gbɔdɔdɔ eye nyemeklɔ asinye emegbe o kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 678,
+      "original": "Nyemé do tsi ɖe nye ŋutɔ ŋu kpɔ o",
+      "propuesta": "Nyemeɖɔ adudɔ ɖe ɖokuinye dzi kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 679,
+      "original": "Nyemé nye penis ƒe lolome dzidze kpɔ o",
+      "propuesta": "Nyemedzidze nye gbɔdɔdɔnu ƒe didime kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 680,
+      "original": "Nyemé nye asibidada de nye megbe kpɔ o",
+      "propuesta": "Nyemede nye asibidɛ ɖeka ɖe nye agɔme kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 681,
+      "original": "Nyemé nu si mewɔ hena eme dedede o de nye ŋutɔ me kpɔ o",
+      "propuesta": "Nyemetsɔ nu si womede ɖo na nu ma o de ɖokuinye me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 682,
+      "original": "Nyemé nye aŋɔwo ɖu kpɔ o",
+      "propuesta": "Nyemeɖu nye asikɔ̃wo kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 683,
+      "original": "Nyemé ʋu yi aƒe yeye me kpɔ o",
+      "propuesta": "Nyemeyi aƒe yeye me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 684,
+      "original": "Nyemé ŋlɔ ame si kplim hook up kpɔ o",
+      "propuesta": "Nyemeŋlɔ ŋku le ame si metu nu na la ŋu kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 685,
+      "original": "Nyemé ŋlɔ be meɖo plan kple ame aɖe kpɔ o",
+      "propuesta": "Nyemeŋlɔ ŋku be meɖo ɖi be mado go kple ame aɖe kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 686,
+      "original": "Nyemé nye aɖu aɖe gbagbã kpɔ o",
+      "propuesta": "Nyemegbã aɖu aɖe le nu me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 687,
+      "original": "Nyemé chewing gum na tso nye nu me yi ame bubu ƒe nu me kpɔ o",
+      "propuesta": "Nyemetsɔ nuɖuɖu si ame ɖua màmea o (tsitsivɔ) tso nye nu me yi ame bubu ƒe nu me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 688,
+      "original": "Nyemé fight sesẽ kple ame aɖe kpɔ o",
+      "propuesta": "Nyemewɔ aʋa sesĩ kple ame aɖe kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 689,
+      "original": "Nyemé nye kpekpeme dzidze do ŋgɔ na toilet yiyime eye megbe kpɔ o",
+      "propuesta": "Nyemedzidze nye kpekpeme hafi meyi afɔkpɔƒe kple esi meyi vɔ megbe kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 690,
+      "original": "Nyemé bu be magbɔ nɔ nye ex gbɔ nyuie kpɔ o",
+      "propuesta": "Nyemebu eŋu be magbugbɔ ayi nye lɔlɔ̃tɔ tsã gbɔ kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 691,
+      "original": "Nyemé tsɔ ŋku ɖo likes siwo mexɔ le social media ŋu kpɔ o",
+      "propuesta": "Nyemebu nye lɔ̃lɔ̃ ƒe dzesi siwo mexɔ le internet ƒe ƒomedodoƒe aɖe dzi ŋu vevie kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 692,
+      "original": "Nyemé mlɔ face down le beach be maɣla erection kpɔ o",
+      "propuesta": "Nyememlɔ anyi kpoo le ƒuta be maɣla esi nye gbɔdɔdɔnu tsi tre kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 694,
+      "original": "Nyemé dɔ alɔ̃ le sex me kpɔ o",
+      "propuesta": "Nyemedɔ alɔ̃ le gbɔdɔdɔ me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 695,
+      "original": "Nyemé nɔ madzidzɔ le sex megbe kpɔ o",
+      "propuesta": "Nyemenɔ dzidzɔ manɔmee le gbɔdɔdɔ megbe kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 696,
+      "original": "Nyemé dzo bi nye esi mele nuɖaɖa wɔm kpɔ o",
+      "propuesta": "Dzo mebi nye esi mele nuɖaɖa wɔm kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 697,
+      "original": "Nyemé di be ma hook up kple ame aɖe le afisia kpɔ o",
+      "propuesta": "Nyemedi be matu nu na ame aɖe si le afisia kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 698,
+      "original": "Nyemé nye megbe ka eye megbe meŋɔ nye asiwo kpɔ o",
+      "propuesta": "Nyemeka nye agɔme eye mese asibidɛnye ƒe ʋe emegbe kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 699,
+      "original": "Nyemé ko le funeral kpɔ o",
+      "propuesta": "Nyemeko nu le yɔyɔƒe kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 700,
+      "original": "Nyemé nye penis ƒe frenulum ŋe le sex me kpɔ o",
+      "propuesta": "Ka sue si léa nye gbɔdɔdɔnu ƒe ŋutilã ɖe edzi la meŋe le gbɔdɔdɔ me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 701,
+      "original": "Nyemé provocative photo le nye ŋutɔ ŋu ɖe kpɔ o",
+      "propuesta": "Nyemeɖe ɖokuinye ƒe foto si nana lɔlɔ̃me ƒe didi dzea dzi kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 702,
+      "original": "Nyemé xɔlɔ̃ aɖe dzɔ nye dzi kpɔ o",
+      "propuesta": "Nye xɔ̃ aɖe medze ŋunye le lɔlɔ̃me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 703,
+      "original": "Nyemé nye partner ƒe xɔlɔ̃ dzɔ nye dzi kpɔ o",
+      "propuesta": "Nye lɔlɔ̃tɔ ƒe xɔ̃ aɖe medze ŋunye le lɔlɔ̃me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 704,
+      "original": "Nyemé ƒomevi aɖe dzɔ nye dzi kpɔ o",
+      "propuesta": "Nye ƒometɔ aɖe medze ŋunye le lɔlɔ̃me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 705,
+      "original": "Nyemé cartoon character aɖe dzɔ nye dzi kpɔ o",
+      "propuesta": "Nɔnɔmetata sini me ame aɖe medze ŋunye le lɔlɔ̃me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 706,
+      "original": "Nyemé ame aɖe le afisia ƒe dada alo fofo dzɔ nye dzi le sex me kpɔ o",
+      "propuesta": "Gbɔdɔdɔ ƒe didi mele asinye ɖe ame aɖe si le afisia ƒe dada alo fofo ŋu kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 707,
+      "original": "Nyemé dɔ kple nye ex kpɔ o",
+      "propuesta": "Nyemedɔ alɔ̃ kple nye lɔlɔ̃tɔ tsã kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 708,
+      "original": "Tso esime game la dze egɔme la, nyemé belch alo fart kpɔ o",
+      "propuesta": "Tso fefe la ƒe gɔmedzedze me la, nyemeɖe ya tso nu me alo agɔme kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 709,
+      "original": "Nyemé fart le swimming pool me kpɔ o",
+      "propuesta": "Nyemeɖe ya tso agɔme le tsileƒe me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 710,
+      "original": "Nyemé fart esi mele nu ɖum kpɔ o",
+      "propuesta": "Nyemeɖe ya tso agɔme esi mele nu ɖum kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 711,
+      "original": "Nyemé fart esi mele exercise wɔm kpɔ o",
+      "propuesta": "Nyemeɖe ya tso agɔme esi mele ŋutilãkpekpeɖeŋu dɔ wɔm kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 712,
+      "original": "Nyemé silent fart ɖe kpɔ o",
+      "propuesta": "Nyemeɖe ya tso agɔme blewu màna gbe aɖe naɖi o kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 713,
+      "original": "Nyemé fart eye metsɔe de ame bubu dzi kpɔ o",
+      "propuesta": "Nyemeɖe ya tso agɔme eye metsɔ vodada la de ame bubu dzi kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 714,
+      "original": "Nyemé sexy do le job interview me kpɔ o",
+      "propuesta": "Nyemedo awu si nana lɔlɔ̃me ƒe didi dzea dzi yi dɔxɔxɔ ƒe biabia kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 715,
+      "original": "Nyemé ɖuɖɔ ɖe nye ŋutɔ ŋu kpɔ o",
+      "propuesta": "Nyemeɖe xe ɖe ɖokuinye dzi kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 716,
+      "original": "Nyemawɔ hook up kple ame aɖe le afisia o",
+      "propuesta": "Nyematu nu na ame aɖe si le afisia gbeɖe o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 718,
+      "original": "Nyemetsɔ nuɖuɖu vivi vevi ɖe sex ŋu o",
+      "propuesta": "Nyemelɔ̃ nuɖuɖu vivi aɖe wu gbɔdɔdɔ gbeɖe o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 719,
+      "original": "Nyemawɔ sex kple ame aɖe le afisia o",
+      "propuesta": "Nyemawɔ gbɔdɔdɔ kple ame aɖe si le afisia gbeɖe o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 720,
+      "original": "Nyemetsɔ social media ɖe nye tsaƒewo afia be ma show off o",
+      "propuesta": "Nyemezã internet ƒe ƒomedodoƒewo atsɔ awɔ dada le nye mɔzɔzɔwo ŋu kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 0,
+      "original": "aƒe",
+      "propuesta": "anyi"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 1,
+      "original": "ʋɔtrɔ",
+      "propuesta": "awu dzotɔ"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 2,
+      "original": "kplɔ̃",
+      "propuesta": "to ƒe go sesẽ"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 3,
+      "original": "agbalẽ",
+      "propuesta": "akɔdiɔŋ"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 4,
+      "original": "nuŋlɔɖi",
+      "propuesta": "sinitata me fefewɔla"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 5,
+      "original": "gaʋu",
+      "propuesta": "tsitata"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 6,
+      "original": "mɔ",
+      "propuesta": "DNA"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 7,
+      "original": "suku",
+      "propuesta": "tsi"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 8,
+      "original": "agble",
+      "propuesta": "hɔ"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 9,
+      "original": "asime",
+      "propuesta": "ayo"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 10,
+      "original": "avɔ",
+      "propuesta": "anyigbavɔ"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 11,
+      "original": "alẽfu",
+      "propuesta": "telefon ƒe dɔwɔnu"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 12,
+      "original": "aƒeme",
+      "propuesta": "kadzidɔe"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 13,
+      "original": "gbadzaƒe",
+      "propuesta": "haƒokaƒonu"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 14,
+      "original": "ati",
+      "propuesta": "xɔtuƒe tatawɔla"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 15,
+      "original": "ave",
+      "propuesta": "atsiaƒu me nu ƒuƒoƒo"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 16,
+      "original": "atikutsetse",
+      "propuesta": "mɔli"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 17,
+      "original": "abolo",
+      "propuesta": "mɔ̃ si noa ɖi"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 18,
+      "original": "bli",
+      "propuesta": "yameʋu me yamekɔla"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 19,
+      "original": "dzomi",
+      "propuesta": "ɣletivinyala"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 20,
+      "original": "ayo",
+      "propuesta": "duƒoƒo fefe"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 21,
+      "original": "nagoti",
+      "propuesta": "atom"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 22,
+      "original": "tɔmelã",
+      "propuesta": "togbeɖoƒenuwo"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 23,
+      "original": "koklo",
+      "propuesta": "ametsɔʋu gã"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 24,
+      "original": "sɔ̃",
+      "propuesta": "golo"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 25,
+      "original": "kese",
+      "propuesta": "yameʋu"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 26,
+      "original": "ako",
+      "propuesta": "bakteria"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 27,
+      "original": "adoglo",
+      "propuesta": "ƒuta ƒe tsigɔme"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 28,
+      "original": "dzata",
+      "propuesta": "ɣeɖula"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 29,
+      "original": "ŋutsuvi",
+      "propuesta": "bale"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 30,
+      "original": "vi",
+      "propuesta": "asifubɔl"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 31,
+      "original": "asi",
+      "propuesta": "tɔdziʋu"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 32,
+      "original": "ŋku",
+      "propuesta": "ʋuƒoƒonu ƒuƒoƒo"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 33,
+      "original": "ã",
+      "propuesta": "elektrik-kpe gã"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 34,
+      "original": "ɣe",
+      "propuesta": "besbɔl"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 35,
+      "original": "dzo",
+      "propuesta": "agbalẽxɔƒe"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 36,
+      "original": "tɔ",
+      "propuesta": "gasɔ"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 37,
+      "original": "ya",
+      "propuesta": "dzotsila"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 38,
+      "original": "gatsi",
+      "propuesta": "ave"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 39,
+      "original": "ŋutsu",
+      "propuesta": "afɔkpa didi"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 40,
+      "original": "aƒe gã",
+      "propuesta": "asiƒoƒo fefe"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 41,
+      "original": "aƒe yeye",
+      "propuesta": "kɔvɔ"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 42,
+      "original": "aƒe nyui",
+      "propuesta": "sɔ"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 43,
+      "original": "aƒe yibɔ",
+      "propuesta": "kaktus"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 44,
+      "original": "xɔ gã",
+      "propuesta": "kafe"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 45,
+      "original": "xɔ yeye",
+      "propuesta": "afɔwu kpui"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 46,
+      "original": "xɔ nyui",
+      "propuesta": "aba"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 47,
+      "original": "xɔ yibɔ",
+      "propuesta": "litsa"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 48,
+      "original": "ʋɔtrɔ gã",
+      "propuesta": "fotomɔ̃"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 49,
+      "original": "ʋɔtrɔ yeye",
+      "propuesta": "ʋukpe gã"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 50,
+      "original": "ʋɔtrɔ nyui",
+      "propuesta": "ŋgɔwu"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 51,
+      "original": "ʋɔtrɔ yibɔ",
+      "propuesta": "agalã"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 52,
+      "original": "glĩ gã",
+      "propuesta": "kangaru"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 53,
+      "original": "glĩ yeye",
+      "propuesta": "aklo"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 54,
+      "original": "glĩ nyui",
+      "propuesta": "kafe kple notsi ƒe ʋuʋu"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 55,
+      "original": "glĩ yibɔ",
+      "propuesta": "abɔbɔ"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 56,
+      "original": "kplɔ̃ gã",
+      "propuesta": "atikpala"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 57,
+      "original": "kplɔ̃ yeye",
+      "propuesta": "tsidzeƒe"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 58,
+      "original": "kplɔ̃ nyui",
+      "propuesta": "aʋaxɔ gã"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 59,
+      "original": "kplɔ̃ yibɔ",
+      "propuesta": "tsɔkolat"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 60,
+      "original": "zikpui gã",
+      "propuesta": "tsɔkolat nono dzotɔ"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 61,
+      "original": "zikpui yeye",
+      "propuesta": "tsiwuwuawu"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 62,
+      "original": "zikpui nyui",
+      "propuesta": "gasɔkuƒe fefe"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 63,
+      "original": "zikpui yibɔ",
+      "propuesta": "gbagbã"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 64,
+      "original": "agbalẽ gã",
+      "propuesta": "sinitata kpɔƒe"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 65,
+      "original": "agbalẽ yeye",
+      "propuesta": "alidziblanu"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 66,
+      "original": "agbalẽ nyui",
+      "propuesta": "sukuxɔme"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 67,
+      "original": "agbalẽ yibɔ",
+      "propuesta": "ʋu"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 68,
+      "original": "nuŋlɔti gã",
+      "propuesta": "nuɖala"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 69,
+      "original": "nuŋlɔti yeye",
+      "propuesta": "yovone"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 70,
+      "original": "nuŋlɔti nyui",
+      "propuesta": "yameƒuʋu"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 71,
+      "original": "nuŋlɔti yibɔ",
+      "propuesta": "zikpui ƒe avɔnu"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 72,
+      "original": "lɛta gã",
+      "propuesta": "kola"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 73,
+      "original": "lɛta yeye",
+      "propuesta": "suku"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 74,
+      "original": "lɛta nyui",
+      "propuesta": "nɔnɔmetata agbalẽ"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 75,
+      "original": "lɛta yibɔ",
+      "propuesta": "awudzraɖoaɖaka"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 76,
+      "original": "gaʋu gã",
+      "propuesta": "kliɖoɖonu"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 77,
+      "original": "gaʋu yeye",
+      "propuesta": "haƒoƒo ƒe azã"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 78,
+      "original": "gaʋu nyui",
+      "propuesta": "vidiofefemɔ̃"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 79,
+      "original": "gaʋu yibɔ",
+      "propuesta": "gɔmenya ɣaɣla"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 80,
+      "original": "ʋunɔƒe gã",
+      "propuesta": "internet gbedeasi"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 81,
+      "original": "ʋunɔƒe yeye",
+      "propuesta": "ʋɔtru avɔ"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 82,
+      "original": "ʋunɔƒe nyui",
+      "propuesta": "nuɖuɖu si woƒo le ami me"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 83,
+      "original": "ʋunɔƒe yibɔ",
+      "propuesta": "nuŋlɔgbalẽ"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 84,
+      "original": "mɔ gã",
+      "propuesta": "nudzenu"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 85,
+      "original": "mɔ yeye",
+      "propuesta": "to me do"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 86,
+      "original": "mɔ nyui",
+      "propuesta": "dzigbe ŋkekenyui"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 87,
+      "original": "mɔ yibɔ",
+      "propuesta": "ƒumeha"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 88,
+      "original": "mɔdodo gã",
+      "propuesta": "aɖudɔwɔla"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 89,
+      "original": "mɔdodo yeye",
+      "propuesta": "gbegblẽ ƒuƒu"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 90,
+      "original": "mɔdodo nyui",
+      "propuesta": "mɔzɔgbe"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 91,
+      "original": "mɔdodo yibɔ",
+      "propuesta": "nyagɔmeɖegbalẽ"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 92,
+      "original": "suku gã",
+      "propuesta": "nusɔsrɔ̃ ƒe nyaɖasegbalẽ"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 93,
+      "original": "suku yeye",
+      "propuesta": "abolo vivi gli"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 94,
+      "original": "suku nyui",
+      "propuesta": "drago"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 95,
+      "original": "suku yibɔ",
+      "propuesta": "yameƒumɔ̃ sue"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 96,
+      "original": "kɔledzi gã",
+      "propuesta": "tsileƒe"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 97,
+      "original": "kɔledzi yeye",
+      "propuesta": "anyigba ƒuƒu ƒe to"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 98,
+      "original": "kɔledzi nyui",
+      "propuesta": "ɣe xɔxɔ"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 99,
+      "original": "kɔledzi yibɔ",
+      "propuesta": "atiglinyi"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 100,
+      "original": "agble gã",
+      "propuesta": "amamama nuɖuɖu"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 101,
+      "original": "agble yeye",
+      "propuesta": "to dzi lilili"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 102,
+      "original": "agble nyui",
+      "propuesta": "skɔpiɔn"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 103,
+      "original": "agble yibɔ",
+      "propuesta": "dɔwɔkplɔ̃"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 104,
+      "original": "asime gã",
+      "propuesta": "yiʋiʋli"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 105,
+      "original": "asime yeye",
+      "propuesta": "spageti"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 106,
+      "original": "asime nyui",
+      "propuesta": "ahuhɔ̃"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 107,
+      "original": "asime yibɔ",
+      "propuesta": "tsikpedzi gasɔ"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 108,
+      "original": "fiase gã",
+      "propuesta": "ketekenɔƒe"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 109,
+      "original": "fiase yeye",
+      "propuesta": "fɔbɔlfefeƒe gã"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 110,
+      "original": "fiase nyui",
+      "propuesta": "nudzraɖotokpo"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 111,
+      "original": "fiase yibɔ",
+      "propuesta": "dodokpɔ"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 112,
+      "original": "avɔ gã",
+      "propuesta": "gbɔgbɔ"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 113,
+      "original": "avɔ yeye",
+      "propuesta": "atikedzraƒe"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 114,
+      "original": "avɔ nyui",
+      "propuesta": "azãdidi ƒe asime"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 115,
+      "original": "avɔ yibɔ",
+      "propuesta": "flamingo"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 116,
+      "original": "awu gã",
+      "propuesta": "flã"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 117,
+      "original": "awu yeye",
+      "propuesta": "atẽ"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 118,
+      "original": "awu nyui",
+      "propuesta": "foto"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 119,
+      "original": "awu yibɔ",
+      "propuesta": "fotoɖela"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 120,
+      "original": "alẽfu gã",
+      "propuesta": "nuŋlɔgbɔƒe"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 121,
+      "original": "alẽfu yeye",
+      "propuesta": "strɔberi"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 122,
+      "original": "alẽfu nyui",
+      "propuesta": "yɔyɔ"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 123,
+      "original": "alẽfu yibɔ",
+      "propuesta": "ʋudziɖonu xɔ gã"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 124,
+      "original": "ka gã",
+      "propuesta": "fubɔl"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 125,
+      "original": "ka yeye",
+      "propuesta": "biskit"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 126,
+      "original": "ka nyui",
+      "propuesta": "koklonɔ"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 127,
+      "original": "ka yibɔ",
+      "propuesta": "srimpi"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 128,
+      "original": "aƒeme gã",
+      "propuesta": "dadi"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 129,
+      "original": "aƒeme yeye",
+      "propuesta": "tomatre detsi fafa"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 130,
+      "original": "aƒeme nyui",
+      "propuesta": "ŋutilãkpekpeɖeŋu wɔƒe"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 131,
+      "original": "aƒeme yibɔ",
+      "propuesta": "tsikpe to"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 132,
+      "original": "agblexɔ gã",
+      "propuesta": "nusɔsrɔ̃ nuwuwu azã"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 133,
+      "original": "agblexɔ yeye",
+      "propuesta": "tsikpe si wogbã"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 134,
+      "original": "agblexɔ nyui",
+      "propuesta": "tsikpe si dzea tso yame"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 135,
+      "original": "agblexɔ yibɔ",
+      "propuesta": "tsinuʋuʋunu"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 136,
+      "original": "gbadzaƒe gã",
+      "propuesta": "kriketvi"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 137,
+      "original": "gbadzaƒe yeye",
+      "propuesta": "asiwu"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 138,
+      "original": "gbadzaƒe nyui",
+      "propuesta": "gita"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 139,
+      "original": "gbadzaƒe yibɔ",
+      "propuesta": "lãblodo le abolo me"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 140,
+      "original": "abɔ gã",
+      "propuesta": "tsikpe vivi"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 141,
+      "original": "abɔ yeye",
+      "propuesta": "tɔmenyi"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 142,
+      "original": "abɔ nyui",
+      "propuesta": "hoki"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 143,
+      "original": "abɔ yibɔ",
+      "propuesta": "ɖeɖi"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 144,
+      "original": "ati gã",
+      "propuesta": "abolo dzodoƒe"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 145,
+      "original": "ati yeye",
+      "propuesta": "dɔyɔƒe gã"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 146,
+      "original": "ati nyui",
+      "propuesta": "amedzroxɔ"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 147,
+      "original": "ati yibɔ",
+      "propuesta": "gagbenɔnu"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 148,
+      "original": "seƒoƒo gã",
+      "propuesta": "nuŋlɔmɔ̃"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 149,
+      "original": "seƒoƒo yeye",
+      "propuesta": "atiama tsi"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 150,
+      "original": "seƒoƒo nyui",
+      "propuesta": "tɔtitina anyigba"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 151,
+      "original": "seƒoƒo yibɔ",
+      "propuesta": "gbeha"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 152,
+      "original": "ave gã",
+      "propuesta": "haƒe lã si wodze"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 153,
+      "original": "ave yeye",
+      "propuesta": "atikeƒe kɔla"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 154,
+      "original": "ave nyui",
+      "propuesta": "sɔvedã"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 155,
+      "original": "ave yibɔ",
+      "propuesta": "dzudo"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 156,
+      "original": "gbe gã",
+      "propuesta": "ʋɔnudrɔ̃la"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 157,
+      "original": "gbe yeye",
+      "propuesta": "kiwi"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 158,
+      "original": "gbe nyui",
+      "propuesta": "dodokpɔƒe"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 159,
+      "original": "gbe yibɔ",
+      "propuesta": "akaɖi"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 160,
+      "original": "atikutsetse gã",
+      "propuesta": "atinuŋlɔti"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 161,
+      "original": "atikutsetse yeye",
+      "propuesta": "avɔklɔmɔ̃"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 162,
+      "original": "atikutsetse nyui",
+      "propuesta": "notsi"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 163,
+      "original": "atikutsetse yibɔ",
+      "propuesta": "dzata"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 164,
+      "original": "nuku gã",
+      "propuesta": "agbalẽ"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 165,
+      "original": "nuku yeye",
+      "propuesta": "fɔmizi gbedzi"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 166,
+      "original": "nuku nyui",
+      "propuesta": "lɛmɔn"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 167,
+      "original": "nuku yibɔ",
+      "propuesta": "lɛmɔn tsi"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 168,
+      "original": "abolo gã",
+      "propuesta": "tsidzadza"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 169,
+      "original": "abolo yeye",
+      "propuesta": "ako"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 170,
+      "original": "abolo nyui",
+      "propuesta": "nudzodzoe si keklẽna le zã me"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 171,
+      "original": "abolo yibɔ",
+      "propuesta": "ɣleti"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 172,
+      "original": "notsi gã",
+      "propuesta": "apɔl"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 173,
+      "original": "notsi yeye",
+      "propuesta": "anyigba ƒe tata"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 174,
+      "original": "notsi nyui",
+      "propuesta": "kpakpaluʋʋi"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 175,
+      "original": "notsi yibɔ",
+      "propuesta": "ɖɔkta"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 176,
+      "original": "bli gã",
+      "propuesta": "atsiaƒu me lã si dze abe dzetsi ene"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 177,
+      "original": "bli yeye",
+      "propuesta": "tɔmelã si me akpa eve le"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 178,
+      "original": "bli nyui",
+      "propuesta": "melon"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 179,
+      "original": "bli yibɔ",
+      "propuesta": "USB gaɖoƒe"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 180,
+      "original": "akple gã",
+      "propuesta": "asime"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 181,
+      "original": "akple yeye",
+      "propuesta": "gbexɔnu"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 182,
+      "original": "akple nyui",
+      "propuesta": "nukenu sue kpɔmɔ̃"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 183,
+      "original": "akple yibɔ",
+      "propuesta": "anyitsi"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 184,
+      "original": "dzomi gã",
+      "propuesta": "akpawo kɔnu"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 185,
+      "original": "dzomi yeye",
+      "propuesta": "tsɔkolat kafe"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 186,
+      "original": "dzomi nyui",
+      "propuesta": "afɔkpo si te ʋuviwo le"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 187,
+      "original": "dzomi yibɔ",
+      "propuesta": "to gã"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 188,
+      "original": "sabala gã",
+      "propuesta": "mu"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 189,
+      "original": "sabala yeye",
+      "propuesta": "asitelefon"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 190,
+      "original": "sabala nyui",
+      "propuesta": "duli"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 191,
+      "original": "sabala yibɔ",
+      "propuesta": "blema nunɔewo dzraɖoƒe"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 192,
+      "original": "ayo gã",
+      "propuesta": "ŋuti"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 193,
+      "original": "ayo yeye",
+      "propuesta": "tsime tɔtɔ"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 194,
+      "original": "ayo nyui",
+      "propuesta": "yameʋu si yia ɣletiviwo gbɔ"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 195,
+      "original": "ayo yibɔ",
+      "propuesta": "Kristoƒe dzigbe"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 196,
+      "original": "tomatre gã",
+      "propuesta": "tsifafaɖoƒe"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 197,
+      "original": "tomatre yeye",
+      "propuesta": "likpo gã"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 198,
+      "original": "tomatre nyui",
+      "propuesta": "yame tsikpe ƒuƒu"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 199,
+      "original": "tomatre yibɔ",
+      "propuesta": "atsiaƒugã"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 200,
+      "original": "nagoti gã",
+      "propuesta": "opera"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 201,
+      "original": "nagoti yeye",
+      "propuesta": "kɔmpiuta"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 202,
+      "original": "nagoti nyui",
+      "propuesta": "gana"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 203,
+      "original": "nagoti yibɔ",
+      "propuesta": "jollof mɔli"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 204,
+      "original": "gumetakui gã",
+      "propuesta": "deti"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 205,
+      "original": "gumetakui yeye",
+      "propuesta": "abolo"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 206,
+      "original": "gumetakui nyui",
+      "propuesta": "abolodzraƒe"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 207,
+      "original": "gumetakui yibɔ",
+      "propuesta": "abolowɔla"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 208,
+      "original": "tɔmelã gã",
+      "propuesta": "panda"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 209,
+      "original": "tɔmelã yeye",
+      "propuesta": "tatafianu"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 210,
+      "original": "tɔmelã nyui",
+      "propuesta": "awudɔme didi"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 211,
+      "original": "tɔmelã yibɔ",
+      "propuesta": "tsinuɖoƒe"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 212,
+      "original": "lã gã",
+      "propuesta": "dzudzɔƒe"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 213,
+      "original": "lã yeye",
+      "propuesta": "poteto"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 214,
+      "original": "lã nyui",
+      "propuesta": "tomegɛ"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 215,
+      "original": "lã yibɔ",
+      "propuesta": "aŋanyi"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 216,
+      "original": "koklo gã",
+      "propuesta": "nyadzɔdzɔŋlɔla"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 217,
+      "original": "koklo yeye",
+      "propuesta": "avu"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 218,
+      "original": "koklo nyui",
+      "propuesta": "klaunfis"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 219,
+      "original": "koklo yibɔ",
+      "propuesta": "piano"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 220,
+      "original": "koklozi gã",
+      "propuesta": "pingwin"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 221,
+      "original": "koklozi yeye",
+      "propuesta": "paini ati"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 222,
+      "original": "koklozi nyui",
+      "propuesta": "nɔnɔmetatawɔla"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 223,
+      "original": "koklozi yibɔ",
+      "propuesta": "atsiaƒu me afifito"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 224,
+      "original": "sɔ̃ gã",
+      "propuesta": "nuŋlɔkplɔ̃"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 225,
+      "original": "sɔ̃ yeye",
+      "propuesta": "pizza"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 226,
+      "original": "sɔ̃ nyui",
+      "propuesta": "ɣletivi si zɔa ɣe xlã"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 227,
+      "original": "sɔ̃ yibɔ",
+      "propuesta": "akɔɖu"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 228,
+      "original": "tedzi gã",
+      "propuesta": "ƒuta"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 229,
+      "original": "tedzi yeye",
+      "propuesta": "dukɔme ƒe ƒuƒoƒoƒe"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 230,
+      "original": "tedzi nyui",
+      "propuesta": "kpovitɔ"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 231,
+      "original": "tedzi yibɔ",
+      "propuesta": "gbegbeƒe"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 232,
+      "original": "kese gã",
+      "propuesta": "nufiala"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 233,
+      "original": "kese yeye",
+      "propuesta": "ʋɔtru"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 234,
+      "original": "kese nyui",
+      "propuesta": "tɔdziʋuwo nɔƒe"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 235,
+      "original": "kese yibɔ",
+      "propuesta": "axɔ̃"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 236,
+      "original": "fɔmizi gã",
+      "propuesta": "ɔktopus"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 237,
+      "original": "fɔmizi yeye",
+      "propuesta": "asika"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 238,
+      "original": "fɔmizi nyui",
+      "propuesta": "notsi ƒe tsiƒuƒu"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 239,
+      "original": "fɔmizi yibɔ",
+      "propuesta": "ke"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 240,
+      "original": "ako gã",
+      "propuesta": "kɔmpiuta ƒe afi"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 241,
+      "original": "ako yeye",
+      "propuesta": "suku ƒe fefeɣi"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 242,
+      "original": "ako nyui",
+      "propuesta": "didime dzidzekpe"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 243,
+      "original": "ako yibɔ",
+      "propuesta": "gaƒoƒonu"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 244,
+      "original": "ahɔnɔe gã",
+      "propuesta": "nuɖuƒe"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 245,
+      "original": "ahɔnɔe yeye",
+      "propuesta": "ame ƒe tata"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 246,
+      "original": "ahɔnɔe nyui",
+      "propuesta": "fia"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 247,
+      "original": "ahɔnɔe yibɔ",
+      "propuesta": "tɔ"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 248,
+      "original": "adoglo gã",
+      "propuesta": "oak ati"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 249,
+      "original": "adoglo yeye",
+      "propuesta": "mɔ̃ si wɔa dɔ abe ame ene"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 250,
+      "original": "adoglo nyui",
+      "propuesta": "roz"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 251,
+      "original": "adoglo yibɔ",
+      "propuesta": "ŋlɔnu si me amadede gbɔ le"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 252,
+      "original": "akpɔkplɔ gã",
+      "propuesta": "internet mamaɖomɔ̃"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 253,
+      "original": "akpɔkplɔ yeye",
+      "propuesta": "rugbi"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 254,
+      "original": "akpɔkplɔ nyui",
+      "propuesta": "aba dzi avɔ"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 255,
+      "original": "akpɔkplɔ yibɔ",
+      "propuesta": "lãblodo"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 256,
+      "original": "dzata gã",
+      "propuesta": "salmon"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 257,
+      "original": "dzata yeye",
+      "propuesta": "sadin"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 258,
+      "original": "dzata nyui",
+      "propuesta": "agbaƒoƒo ze"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 259,
+      "original": "dzata yibɔ",
+      "propuesta": "nuku"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 260,
+      "original": "hɔ̃ gã",
+      "propuesta": "zikpui si dzi ame geɖe nɔa anyi"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 261,
+      "original": "hɔ̃ yeye",
+      "propuesta": "tagɛ"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 262,
+      "original": "hɔ̃ nyui",
+      "propuesta": "detsi"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 263,
+      "original": "hɔ̃ yibɔ",
+      "propuesta": "tsimeʋu"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 264,
+      "original": "asi gã",
+      "propuesta": "ŋusẽtɔ si wɔa nu nyui"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 265,
+      "original": "asi yeye",
+      "propuesta": "atsiaƒudzɔzɔ le kpo dzi"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 266,
+      "original": "asi nyui",
+      "propuesta": "susi"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 267,
+      "original": "asi yibɔ",
+      "propuesta": "zikpui si me megbe mele o"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 268,
+      "original": "afɔ gã",
+      "propuesta": "tako"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 269,
+      "original": "afɔ yeye",
+      "propuesta": "keki gã"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 270,
+      "original": "afɔ nyui",
+      "propuesta": "taxi"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 271,
+      "original": "afɔ yibɔ",
+      "propuesta": "ka dzi ʋu si to yame"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 272,
+      "original": "ŋku gã",
+      "propuesta": "avɔkaka ka"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 273,
+      "original": "ŋku yeye",
+      "propuesta": "tenis"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 274,
+      "original": "ŋku nyui",
+      "propuesta": "dzodzidzemɔ̃"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 275,
+      "original": "ŋku yibɔ",
+      "propuesta": "kesinɔnu siwo woɣla"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 276,
+      "original": "tome gã",
+      "propuesta": "gbohlotsu"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 277,
+      "original": "tome yeye",
+      "propuesta": "tomatre"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 278,
+      "original": "tome nyui",
+      "propuesta": "tonik tsi"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 279,
+      "original": "tome yibɔ",
+      "propuesta": "koklozi si wodze ɖe agba me"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 280,
+      "original": "tɔ gã",
+      "propuesta": "klo"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 281,
+      "original": "tɔ yeye",
+      "propuesta": "agblewɔʋu"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 282,
+      "original": "tɔ nyui",
+      "propuesta": "klover"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 283,
+      "original": "tɔ yibɔ",
+      "propuesta": "keteke"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 284,
+      "original": "atsiaƒu gã",
+      "propuesta": "kpẽ"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 285,
+      "original": "atsiaƒu yeye",
+      "propuesta": "waintikutsetse"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 286,
+      "original": "atsiaƒu nyui",
+      "propuesta": "nyinɔ"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 287,
+      "original": "atsiaƒu yibɔ",
+      "propuesta": "yaɖeavɔʋu"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 288,
+      "original": "lilikpo gã",
+      "propuesta": "fesre"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 289,
+      "original": "lilikpo yeye",
+      "propuesta": "nyɔnuwu"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 290,
+      "original": "lilikpo nyui",
+      "propuesta": "lãdɔwɔla"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 291,
+      "original": "lilikpo yibɔ",
+      "propuesta": "vidiofefe"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 292,
+      "original": "gatsi gã",
+      "propuesta": "violin"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 293,
+      "original": "gatsi yeye",
+      "propuesta": "to si me dzo dona"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 294,
+      "original": "gatsi nyui",
+      "propuesta": "karɔt"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 295,
+      "original": "gatsi yibɔ",
+      "propuesta": "afɔkpa"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 296,
+      "original": "agba gã",
+      "propuesta": "lãwo dzraɖoƒe"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 297,
+      "original": "agba yeye",
+      "propuesta": "avugbe"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 298,
+      "original": "agba nyui",
+      "propuesta": "afɔkpa si wodze tso ati me"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 299,
+      "original": "agba yibɔ",
+      "propuesta": "atikutsetse ƒe tsi"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 0,
+      "original": "xɔ",
+      "propuesta": "adzadza"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 1,
+      "original": "glĩ",
+      "propuesta": "dzaket"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 2,
+      "original": "zikpui",
+      "propuesta": "tɔgodo goglo"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 3,
+      "original": "nuŋlɔti",
+      "propuesta": "numehaƒonu"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 4,
+      "original": "lɛta",
+      "propuesta": "hadzila"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 5,
+      "original": "ʋunɔƒe",
+      "propuesta": "amitata"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 6,
+      "original": "mɔdodo",
+      "propuesta": "kromosom"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 7,
+      "original": "kɔledzi",
+      "propuesta": "tsi si me ya le"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 8,
+      "original": "agbleɖo",
+      "propuesta": "aʋako"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 9,
+      "original": "fiase",
+      "propuesta": "sabala"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 10,
+      "original": "awu",
+      "propuesta": "xɔme anyigbavɔ"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 11,
+      "original": "ka",
+      "propuesta": "internet axa"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 12,
+      "original": "agblexɔ",
+      "propuesta": "hamsta"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 13,
+      "original": "abɔ",
+      "propuesta": "lira"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 14,
+      "original": "seƒoƒo",
+      "propuesta": "mɔ̃ɖaŋudɔwɔla"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 15,
+      "original": "gbe",
+      "propuesta": "kɔral"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 16,
+      "original": "nuku",
+      "propuesta": "pasta"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 17,
+      "original": "notsi",
+      "propuesta": "kuxɔ"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 18,
+      "original": "akple",
+      "propuesta": "yameʋukula"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 19,
+      "original": "sabala",
+      "propuesta": "yamenɔnɔme ŋutinunyala"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 20,
+      "original": "tomatre",
+      "propuesta": "maraton"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 21,
+      "original": "gumetakui",
+      "propuesta": "molekul"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 22,
+      "original": "lã",
+      "propuesta": "gbedodonu"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 23,
+      "original": "koklozi",
+      "propuesta": "gaƒeʋu"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 24,
+      "original": "tedzi",
+      "propuesta": "emu"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 25,
+      "original": "fɔmizi",
+      "propuesta": "helikɔpta"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 26,
+      "original": "ahɔnɔe",
+      "propuesta": "vairus"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 27,
+      "original": "akpɔkplɔ",
+      "propuesta": "ƒuta ƒe tsigɔme gã"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 28,
+      "original": "hɔ̃",
+      "propuesta": "ŋutilãkpekpeɖeŋu fefewɔla"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 29,
+      "original": "nyɔnuvi",
+      "propuesta": "egbeɣeɖuɖu"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 30,
+      "original": "dzila",
+      "propuesta": "volibɔl"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 31,
+      "original": "afɔ",
+      "propuesta": "dzidzɔɖuʋu"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 32,
+      "original": "tome",
+      "propuesta": "ʋuƒoƒo"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 33,
+      "original": "nu",
+      "propuesta": "elektrik-kpe sue"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 34,
+      "original": "ɣleti",
+      "propuesta": "kriket"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 35,
+      "original": "tsi",
+      "propuesta": "agbalẽdzraƒe"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 36,
+      "original": "atsiaƒu",
+      "propuesta": "afɔtsɔgasɔ"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 37,
+      "original": "lilikpo",
+      "propuesta": "tsime ame xɔla"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 38,
+      "original": "agba",
+      "propuesta": "avegbã"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 39,
+      "original": "nyɔnu",
+      "propuesta": "afɔkpa si ɖoa afɔ ƒe ʋeta"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 40,
+      "original": "aƒe sue",
+      "propuesta": "karate"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 41,
+      "original": "aƒe xoxo",
+      "propuesta": "kɔka"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 42,
+      "original": "aƒe vɔ̃",
+      "propuesta": "tedzi"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 43,
+      "original": "aƒe ɣie",
+      "propuesta": "aloevera"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 44,
+      "original": "xɔ sue",
+      "propuesta": "ti"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 45,
+      "original": "xɔ xoxo",
+      "propuesta": "afɔwu didi"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 46,
+      "original": "xɔ vɔ̃",
+      "propuesta": "alɔ̃vɔ si wobla ɖe dzi"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 47,
+      "original": "xɔ ɣie",
+      "propuesta": "igwana"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 48,
+      "original": "ʋɔtrɔ sue",
+      "propuesta": "ŋukpɔmɔ̃ eve"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 49,
+      "original": "ʋɔtrɔ xoxo",
+      "propuesta": "ʋukpe si wokplɔna"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 50,
+      "original": "ʋɔtrɔ vɔ̃",
+      "propuesta": "kɔnu si le ŋgɔwu me"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 51,
+      "original": "ʋɔtrɔ ɣie",
+      "propuesta": "lobsta"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 52,
+      "original": "glĩ sue",
+      "propuesta": "koala"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 53,
+      "original": "glĩ xoxo",
+      "propuesta": "kayak"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 54,
+      "original": "glĩ vɔ̃",
+      "propuesta": "kafe kple notsi geɖe"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 55,
+      "original": "glĩ ɣie",
+      "propuesta": "abɔbɔ si akpa mele ŋu o"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 56,
+      "original": "kplɔ̃ sue",
+      "propuesta": "xɔmenu ƒe atiwɔla"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 57,
+      "original": "kplɔ̃ xoxo",
+      "propuesta": "tsidoƒe"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 58,
+      "original": "kplɔ̃ vɔ̃",
+      "propuesta": "fiagã ƒe xɔ"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 59,
+      "original": "kplɔ̃ ɣie",
+      "propuesta": "sukli si wode dzo"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 60,
+      "original": "zikpui sue",
+      "propuesta": "koko"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 61,
+      "original": "zikpui xoxo",
+      "propuesta": "tsihatifo"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 62,
+      "original": "zikpui vɔ̃",
+      "propuesta": "gasɔkuku-tsitsilele-duƒoƒo"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 63,
+      "original": "zikpui ɣie",
+      "propuesta": "renda"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 64,
+      "original": "agbalẽ sue",
+      "propuesta": "agbalẽme fefe kpɔƒe"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 65,
+      "original": "agbalẽ xoxo",
+      "propuesta": "awu léka si woɖo abɔ dzi"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 66,
+      "original": "agbalẽ vɔ̃",
+      "propuesta": "nusɔsrɔ̃ me ƒuƒoƒo"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 67,
+      "original": "agbalẽ ɣie",
+      "propuesta": "mɔtosɔ"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 68,
+      "original": "nuŋlɔti sue",
+      "propuesta": "nuɖuƒe dɔwɔla"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 69,
+      "original": "nuŋlɔti xoxo",
+      "propuesta": "peya"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 70,
+      "original": "nuŋlɔti vɔ̃",
+      "propuesta": "yame nutɔ didimɔ̃"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 71,
+      "original": "nuŋlɔti ɣie",
+      "propuesta": "takpanu"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 72,
+      "original": "lɛta sue",
+      "propuesta": "lɛmɔn nono"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 73,
+      "original": "lɛta xoxo",
+      "propuesta": "yunivɛsiti"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 74,
+      "original": "lɛta vɔ̃",
+      "propuesta": "ŋutinya didi le tata me"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 75,
+      "original": "lɛta ɣie",
+      "propuesta": "nudzraɖoaɖaka si me aɖakaviwo le"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 76,
+      "original": "gaʋu sue",
+      "propuesta": "kɔnu si me ɖoɖo le"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 77,
+      "original": "gaʋu xoxo",
+      "propuesta": "azã gã"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 78,
+      "original": "gaʋu vɔ̃",
+      "propuesta": "vidiofefe dziɖoɖonu"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 79,
+      "original": "gaʋu ɣie",
+      "propuesta": "PIN dzesi"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 80,
+      "original": "ʋunɔƒe sue",
+      "propuesta": "telefon gbedeasi"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 81,
+      "original": "ʋunɔƒe xoxo",
+      "propuesta": "ʋɔtru ƒe kekeli xɔnu"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 82,
+      "original": "ʋunɔƒe vɔ̃",
+      "propuesta": "akpɔnɔ me lã"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 83,
+      "original": "ʋunɔƒe ɣie",
+      "propuesta": "ɣeyiɣiɖoɖogbalẽ"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 84,
+      "original": "mɔ sue",
+      "propuesta": "fɔk"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 85,
+      "original": "mɔ xoxo",
+      "propuesta": "to me xɔ"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 86,
+      "original": "mɔ vɔ̃",
+      "propuesta": "srɔ̃ɖeɣi"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 87,
+      "original": "mɔ ɣie",
+      "propuesta": "boso"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 88,
+      "original": "mɔdodo sue",
+      "propuesta": "aɖuɖoɖola"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 89,
+      "original": "mɔdodo xoxo",
+      "propuesta": "gbeƒe anyigba"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 90,
+      "original": "mɔdodo vɔ̃",
+      "propuesta": "gbɔxɔgbe"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 91,
+      "original": "mɔdodo ɣie",
+      "propuesta": "nunya gbagbalẽ"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 92,
+      "original": "suku sue",
+      "propuesta": "nyaɖasegbalẽ"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 93,
+      "original": "suku xoxo",
+      "propuesta": "abolo didi si woƒo le ami me"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 94,
+      "original": "suku vɔ̃",
+      "propuesta": "dinosaur"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 95,
+      "original": "suku ɣie",
+      "propuesta": "ɖinoxɔmɔ̃ si zɔa eɖokui"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 96,
+      "original": "kɔledzi sue",
+      "propuesta": "tsileze"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 97,
+      "original": "kɔledzi xoxo",
+      "propuesta": "tsinɔƒe le gbegblẽ me"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 98,
+      "original": "kɔledzi vɔ̃",
+      "propuesta": "yame kekeli dziƒo"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 99,
+      "original": "kɔledzi ɣie",
+      "propuesta": "dzotsinyi"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 100,
+      "original": "agble sue",
+      "propuesta": "amawo si wodze"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 101,
+      "original": "agble xoxo",
+      "propuesta": "mɔzɔzɔ le gbedzi"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 102,
+      "original": "agble vɔ̃",
+      "propuesta": "yiyi"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 103,
+      "original": "agble ɣie",
+      "propuesta": "nuɖukplɔ̃"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 104,
+      "original": "asime sue",
+      "propuesta": "aŋutrɔƒoƒo"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 105,
+      "original": "asime xoxo",
+      "propuesta": "makarɔni"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 106,
+      "original": "asime vɔ̃",
+      "propuesta": "glasi"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 107,
+      "original": "asime ɣie",
+      "propuesta": "tsikpedzi kpo"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 108,
+      "original": "fiase sue",
+      "propuesta": "yameʋudzeƒe"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 109,
+      "original": "fiase xoxo",
+      "propuesta": "xɔ me fefewɔƒe"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 110,
+      "original": "fiase vɔ̃",
+      "propuesta": "awudzraɖoxɔ"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 111,
+      "original": "fiase ɣie",
+      "propuesta": "aƒeme dɔ"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 112,
+      "original": "avɔ sue",
+      "propuesta": "amekuku si gbugbɔ agbe"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 113,
+      "original": "avɔ xoxo",
+      "propuesta": "atike ŋlɔɖoƒe"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 114,
+      "original": "avɔ vɔ̃",
+      "propuesta": "mɔdzi asime"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 115,
+      "original": "avɔ ɣie",
+      "propuesta": "herɔn"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 116,
+      "original": "awu sue",
+      "propuesta": "notsi ƒe nu vivi"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 117,
+      "original": "awu xoxo",
+      "propuesta": "klarinet"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 118,
+      "original": "awu vɔ̃",
+      "propuesta": "nɔnɔmetata"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 119,
+      "original": "awu ɣie",
+      "propuesta": "sinitataɖela"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 120,
+      "original": "alẽfu sue",
+      "propuesta": "asikɔkɔze"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 121,
+      "original": "alẽfu xoxo",
+      "propuesta": "raspberi"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 122,
+      "original": "alẽfu vɔ̃",
+      "propuesta": "kuku gbɔ nɔnɔ zã me"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 123,
+      "original": "alẽfu ɣie",
+      "propuesta": "ʋu si me wotsɔa nuwo"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 124,
+      "original": "ka sue",
+      "propuesta": "asimebɔl"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 125,
+      "original": "ka xoxo",
+      "propuesta": "keki sue"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 126,
+      "original": "ka vɔ̃",
+      "propuesta": "kpakpa"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 127,
+      "original": "ka ɣie",
+      "propuesta": "prɔn"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 128,
+      "original": "aƒeme sue",
+      "propuesta": "hli"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 129,
+      "original": "aƒeme xoxo",
+      "propuesta": "tomatre detsi ƒe abolo si me le"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 130,
+      "original": "aƒeme vɔ̃",
+      "propuesta": "fefe vovovo wɔƒe"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 131,
+      "original": "aƒeme ɣie",
+      "propuesta": "tsikpe si le tɔ dzi"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 132,
+      "original": "agblexɔ sue",
+      "propuesta": "nunana ƒe azã"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 133,
+      "original": "agblexɔ xoxo",
+      "propuesta": "mɔli notsi"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 134,
+      "original": "agblexɔ vɔ̃",
+      "propuesta": "tsikpe sue le anyigba dzi"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 135,
+      "original": "agblexɔ ɣie",
+      "propuesta": "tsika"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 136,
+      "original": "gbadzaƒe sue",
+      "propuesta": "sɔvi"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 137,
+      "original": "gbadzaƒe xoxo",
+      "propuesta": "asiwu si me asibidɛwo ƒu"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 138,
+      "original": "gbadzaƒe vɔ̃",
+      "propuesta": "ukulele"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 139,
+      "original": "gbadzaƒe ɣie",
+      "propuesta": "lãdidi le abolo me"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 140,
+      "original": "abɔ sue",
+      "propuesta": "atikutsetse ƒe tsikpe"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 141,
+      "original": "abɔ xoxo",
+      "propuesta": "to"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 142,
+      "original": "abɔ vɔ̃",
+      "propuesta": "lakrɔs"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 143,
+      "original": "abɔ ɣie",
+      "propuesta": "baba"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 144,
+      "original": "ati sue",
+      "propuesta": "maikrowev"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 145,
+      "original": "ati xoxo",
+      "propuesta": "dɔyɔƒe sue"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 146,
+      "original": "ati vɔ̃",
+      "propuesta": "amedzroxɔ sue"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 147,
+      "original": "ati ɣie",
+      "propuesta": "elektrik gagbenɔnu"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 148,
+      "original": "seƒoƒo sue",
+      "propuesta": "gbalẽtataxɔmɔ̃"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 149,
+      "original": "seƒoƒo xoxo",
+      "propuesta": "kamomil tsi"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 150,
+      "original": "seƒoƒo vɔ̃",
+      "propuesta": "anyigba si ƒe axa etɔ̃ ƒo tsi xlã"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 151,
+      "original": "seƒoƒo ɣie",
+      "propuesta": "ha"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 152,
+      "original": "ave sue",
+      "propuesta": "koklogã ƒe lã"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 153,
+      "original": "ave xoxo",
+      "propuesta": "agbledela"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 154,
+      "original": "ave vɔ̃",
+      "propuesta": "zibra"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 155,
+      "original": "ave ɣie",
+      "propuesta": "tekundo"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 156,
+      "original": "gbe sue",
+      "propuesta": "seŋuti ʋlila"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 157,
+      "original": "gbe xoxo",
+      "propuesta": "mangɔ"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 158,
+      "original": "gbe vɔ̃",
+      "propuesta": "yamekpɔƒe"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 159,
+      "original": "gbe ɣie",
+      "propuesta": "akaɖi si wobla ɖe ka me"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 160,
+      "original": "atikutsetse sue",
+      "propuesta": "ganuŋlɔti"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 161,
+      "original": "atikutsetse xoxo",
+      "propuesta": "agbaklɔmɔ̃"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 162,
+      "original": "atikutsetse vɔ̃",
+      "propuesta": "notsi si wode vevi"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 163,
+      "original": "atikutsetse ɣie",
+      "propuesta": "blekpɔe"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 164,
+      "original": "nuku sue",
+      "propuesta": "ɣleti me nyadzɔdzɔgbalẽ"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 165,
+      "original": "nuku xoxo",
+      "propuesta": "fɔmizi aƒeme"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 166,
+      "original": "nuku vɔ̃",
+      "propuesta": "laim"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 167,
+      "original": "nuku ɣie",
+      "propuesta": "ŋuti tsi"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 168,
+      "original": "abolo sue",
+      "propuesta": "yameʋuʋu"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 169,
+      "original": "abolo xoxo",
+      "propuesta": "ako sue"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 170,
+      "original": "abolo vɔ̃",
+      "propuesta": "bitil"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 171,
+      "original": "abolo ɣie",
+      "propuesta": "ɣe"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 172,
+      "original": "notsi sue",
+      "propuesta": "pea"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 173,
+      "original": "notsi xoxo",
+      "propuesta": "dzidzedzenu si fia dziehe"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 174,
+      "original": "notsi vɔ̃",
+      "propuesta": "bɔtsri"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 175,
+      "original": "notsi ɣie",
+      "propuesta": "dɔyɔla"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 176,
+      "original": "bli sue",
+      "propuesta": "atsiaƒu me lã si dze abe seƒoƒo ene"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 177,
+      "original": "bli xoxo",
+      "propuesta": "tɔmelã si me akpa eve kli le"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 178,
+      "original": "bli vɔ̃",
+      "propuesta": "dzamatre"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 179,
+      "original": "bli ɣie",
+      "propuesta": "kɔmpiuta gaɖoƒe"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 180,
+      "original": "akple sue",
+      "propuesta": "asime gã"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 181,
+      "original": "akple xoxo",
+      "propuesta": "gbe dzraɖomɔ̃"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 182,
+      "original": "akple vɔ̃",
+      "propuesta": "yamekpɔmɔ̃"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 183,
+      "original": "akple ɣie",
+      "propuesta": "atikutsetse ƒe sukli"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 184,
+      "original": "dzomi sue",
+      "propuesta": "mɔzɔkotoku"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 185,
+      "original": "dzomi xoxo",
+      "propuesta": "kafe si me notsi meli o"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 186,
+      "original": "dzomi vɔ̃",
+      "propuesta": "afɔkpa siwo dzi ʋuviwo le"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 187,
+      "original": "dzomi ɣie",
+      "propuesta": "to sue"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 188,
+      "original": "sabala sue",
+      "propuesta": "tagbatsu"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 189,
+      "original": "sabala xoxo",
+      "propuesta": "asigaƒoƒonu si wɔa dɔ abe telefon ene"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 190,
+      "original": "sabala vɔ̃",
+      "propuesta": "adzexe"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 191,
+      "original": "sabala ɣie",
+      "propuesta": "tatawo fiaƒe"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 192,
+      "original": "ayo sue",
+      "propuesta": "mandarin"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 193,
+      "original": "ayo xoxo",
+      "propuesta": "tsime gome yiyi"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 194,
+      "original": "ayo vɔ̃",
+      "propuesta": "satelit"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 195,
+      "original": "ayo ɣie",
+      "propuesta": "Ƒe yeye"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 196,
+      "original": "tomatre sue",
+      "propuesta": "tsikpeɖoƒe"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 197,
+      "original": "tomatre xoxo",
+      "propuesta": "likpo sue"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 198,
+      "original": "tomatre vɔ̃",
+      "propuesta": "tsikpe"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 199,
+      "original": "tomatre ɣie",
+      "propuesta": "atsiaƒu"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 200,
+      "original": "nagoti sue",
+      "propuesta": "ha kple sinitata fefe"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 201,
+      "original": "nagoti xoxo",
+      "propuesta": "tablɛt"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 202,
+      "original": "nagoti vɔ̃",
+      "propuesta": "gana blaka"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 203,
+      "original": "nagoti ɣie",
+      "propuesta": "rizoto"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 204,
+      "original": "gumetakui sue",
+      "propuesta": "neti"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 205,
+      "original": "gumetakui xoxo",
+      "propuesta": "abolo si wodze"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 206,
+      "original": "gumetakui vɔ̃",
+      "propuesta": "kekidzraƒe"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 207,
+      "original": "gumetakui ɣie",
+      "propuesta": "kekiwɔla"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 208,
+      "original": "tɔmelã sue",
+      "propuesta": "gana ɣi si nɔa avuvɔƒe"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 209,
+      "original": "tɔmelã xoxo",
+      "propuesta": "kɔmpiuta tatafianu"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 210,
+      "original": "tɔmelã vɔ̃",
+      "propuesta": "dzin awu"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 211,
+      "original": "tɔmelã ɣie",
+      "propuesta": "anyigba si me tsi le"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 212,
+      "original": "lã sue",
+      "propuesta": "seƒoƒoƒe"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 213,
+      "original": "lã xoxo",
+      "propuesta": "mɔli vivi"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 214,
+      "original": "lã vɔ̃",
+      "propuesta": "asigɛ"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 215,
+      "original": "lã ɣie",
+      "propuesta": "zukini"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 216,
+      "original": "koklo sue",
+      "propuesta": "agbalẽŋlɔla"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 217,
+      "original": "koklo xoxo",
+      "propuesta": "gbete"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 218,
+      "original": "koklo vɔ̃",
+      "propuesta": "bɔl ƒe tɔmelã"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 219,
+      "original": "koklo ɣie",
+      "propuesta": "gasikpehaƒonu"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 220,
+      "original": "koklozi sue",
+      "propuesta": "pafin"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 221,
+      "original": "koklozi xoxo",
+      "propuesta": "firi ati"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 222,
+      "original": "koklozi vɔ̃",
+      "propuesta": "atikenunyawɔla"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 223,
+      "original": "koklozi ɣie",
+      "propuesta": "anyigba didi dila"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 224,
+      "original": "sɔ̃ sue",
+      "propuesta": "mɔ̃ si fia tata ɖe gli dzi"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 225,
+      "original": "sɔ̃ xoxo",
+      "propuesta": "kalzon"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 226,
+      "original": "sɔ̃ vɔ̃",
+      "propuesta": "ɣletivi"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 227,
+      "original": "sɔ̃ ɣie",
+      "propuesta": "atɔtɔ"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 228,
+      "original": "tedzi sue",
+      "propuesta": "tsimefefewɔƒe"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 229,
+      "original": "tedzi xoxo",
+      "propuesta": "mɔ gã"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 230,
+      "original": "tedzi vɔ̃",
+      "propuesta": "nyatakakaɣaɣla dila"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 231,
+      "original": "tedzi ɣie",
+      "propuesta": "agble"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 232,
+      "original": "kese sue",
+      "propuesta": "nusrɔ̃la"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 233,
+      "original": "kese xoxo",
+      "propuesta": "aƒe ƒe ʋɔtru gã"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 234,
+      "original": "kese vɔ̃",
+      "propuesta": "tɔdziʋuwo ƒe tsitreƒe"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 235,
+      "original": "kese ɣie",
+      "propuesta": "nyinudzila"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 236,
+      "original": "fɔmizi sue",
+      "propuesta": "skwid"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 237,
+      "original": "fɔmizi xoxo",
+      "propuesta": "kɔgɛ"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 238,
+      "original": "fɔmizi vɔ̃",
+      "propuesta": "notsi ƒe ami"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 239,
+      "original": "fɔmizi ɣie",
+      "propuesta": "atikpa"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 240,
+      "original": "ako sue",
+      "propuesta": "kɔmpiuta ƒe afi ƒe anyivɔ"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 241,
+      "original": "ako xoxo",
+      "propuesta": "dzudzɔɣi"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 242,
+      "original": "ako vɔ̃",
+      "propuesta": "kɔdzekɔnu"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 243,
+      "original": "ako ɣie",
+      "propuesta": "ɣeyiɣi dzidzemɔ̃"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 244,
+      "original": "ahɔnɔe sue",
+      "propuesta": "kafenoƒe"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 245,
+      "original": "ahɔnɔe xoxo",
+      "propuesta": "ɖokui ƒe tata"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 246,
+      "original": "ahɔnɔe vɔ̃",
+      "propuesta": "dukɔ gãwo ƒe fiagã"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 247,
+      "original": "ahɔnɔe ɣie",
+      "propuesta": "tɔɖi"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 248,
+      "original": "adoglo sue",
+      "propuesta": "oak ati si me aŋgba yia ɖi o"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 249,
+      "original": "adoglo xoxo",
+      "propuesta": "yame me amegbetɔ"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 250,
+      "original": "adoglo vɔ̃",
+      "propuesta": "tulip"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 251,
+      "original": "adoglo ɣie",
+      "propuesta": "ŋlɔnu sesĩ"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 252,
+      "original": "akpɔkplɔ sue",
+      "propuesta": "modem"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 253,
+      "original": "akpɔkplɔ xoxo",
+      "propuesta": "Amerika ƒe fubɔl"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 254,
+      "original": "akpɔkplɔ vɔ̃",
+      "propuesta": "alɔ̃vɔ dzotɔ"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 255,
+      "original": "akpɔkplɔ ɣie",
+      "propuesta": "tsɔrizo"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 256,
+      "original": "dzata sue",
+      "propuesta": "tuna"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 257,
+      "original": "dzata xoxo",
+      "propuesta": "abɔbi"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 258,
+      "original": "dzata vɔ̃",
+      "propuesta": "daze"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 259,
+      "original": "dzata ɣie",
+      "propuesta": "nuku si le zom"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 260,
+      "original": "hɔ̃ sue",
+      "propuesta": "asidzikpui"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 261,
+      "original": "hɔ̃ xoxo",
+      "propuesta": "kuku si me ŋgɔnu le"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 262,
+      "original": "hɔ̃ vɔ̃",
+      "propuesta": "detsi gɔgɔe"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 263,
+      "original": "hɔ̃ ɣie",
+      "propuesta": "atsiaƒu dzi ʋu gã"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 264,
+      "original": "asi sue",
+      "propuesta": "nuvɔ̃wɔla"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 265,
+      "original": "asi xoxo",
+      "propuesta": "atsiaƒudzɔzɔ le kpo dzi kple yaɖeavɔ"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 266,
+      "original": "asi vɔ̃",
+      "propuesta": "sasimi"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 267,
+      "original": "asi ɣie",
+      "propuesta": "zikpui"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 268,
+      "original": "afɔ sue",
+      "propuesta": "burito"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 269,
+      "original": "afɔ xoxo",
+      "propuesta": "pastri"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 270,
+      "original": "afɔ vɔ̃",
+      "propuesta": "ʋu si woyɔna to telefon dzi"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 271,
+      "original": "afɔ ɣie",
+      "propuesta": "ka tsɔŋusẽkeke si zɔa to dzi"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 272,
+      "original": "ŋku sue",
+      "propuesta": "awudonu"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 273,
+      "original": "ŋku xoxo",
+      "propuesta": "padel"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 274,
+      "original": "ŋku vɔ̃",
+      "propuesta": "yame ŋutetemesẽdzidzemɔ̃"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 275,
+      "original": "ŋku ɣie",
+      "propuesta": "atsyɔ̃ɖonu xɔasi"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 276,
+      "original": "tome sue",
+      "propuesta": "tatra"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 277,
+      "original": "tome xoxo",
+      "propuesta": "atadi"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 278,
+      "original": "tome vɔ̃",
+      "propuesta": "ginger ale"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 279,
+      "original": "tome ɣie",
+      "propuesta": "koklozi si wohe ɖe nɔewo me edze ɖe agba me"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 280,
+      "original": "tɔ sue",
+      "propuesta": "lo"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 281,
+      "original": "tɔ xoxo",
+      "propuesta": "anyigba kuʋu"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 282,
+      "original": "tɔ vɔ̃",
+      "propuesta": "fɛn"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 283,
+      "original": "tɔ ɣie",
+      "propuesta": "anyigba te keteke"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 284,
+      "original": "atsiaƒu sue",
+      "propuesta": "saksɔfon"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 285,
+      "original": "atsiaƒu xoxo",
+      "propuesta": "tseri"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 286,
+      "original": "atsiaƒu vɔ̃",
+      "propuesta": "alẽ"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 287,
+      "original": "atsiaƒu ɣie",
+      "propuesta": "yaɖeavɔʋu si teƒe eve le"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 288,
+      "original": "lilikpo sue",
+      "propuesta": "xɔ dzi dzudzɔƒe"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 289,
+      "original": "lilikpo xoxo",
+      "propuesta": "alikɔdɔ"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 290,
+      "original": "lilikpo vɔ̃",
+      "propuesta": "agbenɔnɔ ŋutinunyala"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 291,
+      "original": "lilikpo ɣie",
+      "propuesta": "kplɔ̃ dzi fefe"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 292,
+      "original": "gatsi sue",
+      "propuesta": "selo"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 293,
+      "original": "gatsi xoxo",
+      "propuesta": "dzo tsi si dona tso anyigba me"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 294,
+      "original": "gatsi vɔ̃",
+      "propuesta": "aŋetu"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 295,
+      "original": "gatsi ɣie",
+      "propuesta": "duƒoƒo ƒe afɔkpa"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 296,
+      "original": "agba sue",
+      "propuesta": "tɔmelãwo dzraɖoƒe"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 297,
+      "original": "agba xoxo",
+      "propuesta": "dzakal"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 298,
+      "original": "agba vɔ̃",
+      "propuesta": "afɔkpa si me afɔ ƒe nuʋuʋu le"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 299,
+      "original": "agba ɣie",
+      "propuesta": "notsi kple atikutsetse nono"
     }
   ],
-  "siguiente": [
-    "non_ios",
-    "yoNuncaFrases",
-    0
-  ]
+  "siguiente": null
 }
 <!-- AUDIT-END -->
