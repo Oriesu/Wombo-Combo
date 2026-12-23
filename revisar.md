@@ -146,6 +146,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           21
         ]
+      ],
+      "challenges123": [
+        [
+          0,
+          59
+        ]
       ]
     },
     "non_ios": {}
@@ -164,12 +170,96 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 8,
       "original": "Pēc kārtas sauciet citātus no “Nelūgtie viesi”",
       "propuesta": "Pēc kārtas sauciet citātus no seriāla “Nelūgtie viesi”."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "challenges123",
+      "indice": 0,
+      "original": "Atceries 3 jautājumus, frāzes vai uzdevumus no iepriekšējām 3 kārtām.",
+      "propuesta": "Atceries jautājumus, frāzes vai uzdevumus no iepriekšējām 3 kārtām."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "challenges123",
+      "indice": 4,
+      "original": "Nosauc 3 ēdienus, ko izmantotu, lai padarītu situāciju karstāku.",
+      "propuesta": "Nosauc 3 ēdienus, ar kuriem mēģinātu uzkurināt gaisotni."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "challenges123",
+      "indice": 5,
+      "original": "Nosauc 3 Viagra alternatīvas.",
+      "propuesta": "Nosauc 3 alternatīvas Viagrai."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "challenges123",
+      "indice": 24,
+      "original": "Nosauc 3 lietas, kas bērnībā tev riebās, bet tagad patīk.",
+      "propuesta": "Nosauc 3 lietas, kas bērnībā tev riebās, bet tagad ļoti patīk."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "challenges123",
+      "indice": 28,
+      "original": "Nosauc 3 lietas, ko teiktu, ja trāpītu nepareizajā caurumā.",
+      "propuesta": "Nosauc 3 lietas, ko teiktu, ja otrs trāpītu nepareizajā caurumā."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "challenges123",
+      "indice": 32,
+      "original": "Nosauc 3 lietas, ko darītu, ja iedzertu par daudz Viagra un tavs randiņš atceltos.",
+      "propuesta": "Nosauc 3 lietas, ko darītu, ja būtu iedzēris par daudz Viagras un randiņš tiktu atcelts."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "challenges123",
+      "indice": 33,
+      "original": "Nosauc 3 lietas, ko baznīcā var darīt bez lūgšanās.",
+      "propuesta": "Nosauc 3 lietas, ko dari baznīcā, izņemot lūgšanos."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "challenges123",
+      "indice": 39,
+      "original": "Nosauc 3 lietas, ko nevajadzētu teikt trijatā.",
+      "propuesta": "Nosauc 3 lietas, ko nevajadzētu teikt seksa laikā trijatā."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "challenges123",
+      "indice": 51,
+      "original": "Nosauc 3 lietas, kas var noiet greizi erotiskā tiešraidē.",
+      "propuesta": "Nosauc 3 lietas, kas var noiet greizi tiešraidē par seksuālām fantāzijām."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "challenges123",
+      "indice": 55,
+      "original": "Nosauc 3 lietas, ko var saspiest.",
+      "propuesta": "Nosauc 3 lietas, no kurām var kaut ko izspiest."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "challenges123",
+      "indice": 56,
+      "original": "Nosauc 3 lietas, ko var pateikt gan taksometrā, gan gultā.",
+      "propuesta": "Nosauc 3 lietas, ko var pateikt gan braucot ar Bolt, gan gultā."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "challenges123",
+      "indice": 57,
+      "original": "Nosauc 3 lietas, kas ir tīrs izrādīšanās šovs.",
+      "propuesta": "Nosauc 3 lietas, ko dara tikai tāpēc, lai izrādītos."
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    0
+    60
   ]
 }
 <!-- AUDIT-END -->
