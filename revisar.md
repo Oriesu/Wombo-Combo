@@ -111,7 +111,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "preferencias": [
         [
           0,
-          74
+          145
         ]
       ]
     },
@@ -1020,12 +1020,117 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 74,
       "original": "Bahwa semua anak kecil menunjuk ke arah Anda dan mulai menangis atau semua orang yang lebih tua salah mengira Anda sebagai orang yang berhutang uang kepada mereka?",
       "propuesta": "Mending semua anak kecil menunjuk kamu lalu menangis, atau semua orang lanjut usia salah mengira kamu sebagai orang yang berutang kepada mereka?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "preferencias",
+      "indice": 79,
+      "original": "Mending bos baru adalah mantan yang membencimu atau orang yang pernah kamu bully di sekolah dan sekarang juga membencimu?",
+      "propuesta": "Mending bos baru adalah mantan yang membencimu atau orang yang pernah kamu rundung di sekolah dan sekarang juga membencimu?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "preferencias",
+      "indice": 87,
+      "original": "Apakah Anda lebih suka bayangan Anda sendiri yang mencoba membunuh Anda tiga kali sehari, atau menderita torsi testis sendiri?",
+      "propuesta": "Mending bayanganmu sendiri mencoba membunuhmu tiga kali sehari atau salah satu buah zakarmu terpuntir?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "preferencias",
+      "indice": 89,
+      "original": "Mending satu anggota keluarga pasangan membencimu setengah mati atau sangat tertarik secara seksual dan terang-terangan menunjukkannya?",
+      "propuesta": "Mending salah satu mertuamu membencimu setengah mati atau sangat tertarik secara seksual padamu dan terang-terangan menunjukkannya?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "preferencias",
+      "indice": 97,
+      "original": "Mending tiba-tiba di-cancel seluruh internet padahal nggak salah atau nggak pernah menerima oral lagi?",
+      "propuesta": "Mending tiba-tiba dikucilkan semua orang di internet padahal nggak salah atau nggak pernah menerima seks oral lagi?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "preferencias",
+      "indice": 98,
+      "original": "Mending jadi pelayan jutawan baik hati atau pasangan orang superbrengsek?",
+      "propuesta": "Mending jadi budak jutawan baik hati atau pasangan orang superbrengsek?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "preferencias",
+      "indice": 100,
+      "original": "Mending bisa menghilang atau terbang?",
+      "propuesta": "Mending bisa jadi tak terlihat atau bisa terbang?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "preferencias",
+      "indice": 107,
+      "original": "Mending jadi supositoria atau sikat toilet?",
+      "propuesta": "Mending jadi obat yang dimasukkan lewat anus atau sikat toilet?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "preferencias",
+      "indice": 117,
+      "original": "Mending tato di penis atau tato nama mantan?",
+      "propuesta": "Mending menato gambar penis di badanmu atau menato nama mantan?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "preferencias",
+      "indice": 123,
+      "original": "Harus berkomunikasi secara eksklusif melalui peribahasa yang diciptakan atau semua percakapan Anda berakhir dengan moral yang tidak masuk akal?",
+      "propuesta": "Mending cuma bisa berkomunikasi pakai peribahasa karangan sendiri atau setiap percakapan harus diakhiri dengan pesan moral yang nggak masuk akal?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "preferencias",
+      "indice": 125,
+      "original": "Harus tidur dengan bantal yang selalu hangat atau mandi dengan pancuran yang menghina Anda saat sedang bersabun?",
+      "propuesta": "Mending harus tidur dengan bantal yang selalu panas atau mandi dengan pancuran yang menghina kamu saat sedang mandi?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "preferencias",
+      "indice": 128,
+      "original": "Harus mengenakan kostum dinosaurus untuk setiap wawancara kerja atau muncul di setiap pernikahan dengan berpakaian seperti badut?",
+      "propuesta": "Mending pakai kostum dinosaurus setiap wawancara kerja atau berpakaian seperti badut setiap datang ke pernikahan?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "preferencias",
+      "indice": 129,
+      "original": "Mending ada kumbang raksasa terus mengorbit kamu seperti bulan atau setiap mau keluar rumah harus mengambil kunci dari anus kuda?",
+      "propuesta": "Mending ada lebah besar terus mengelilingimu kayak bulan atau setiap mau keluar rumah harus mengambil kunci dari anus kuda?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "preferencias",
+      "indice": 135,
+      "original": "Mending foreplay parah sama teman atau foreplay hebat sama kakek-nenek?",
+      "propuesta": "Mending bercumbu sebelum seks dengan payah sama teman atau sangat nikmat sama kakek-nenek?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "preferencias",
+      "indice": 140,
+      "original": "Mending nonton orang seks atau membiarkan orang nonton kamu?",
+      "propuesta": "Mending nonton orang seks atau membiarkan orang nonton kamu saat seks?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "preferencias",
+      "indice": 145,
+      "original": "Kamu menumpahkan secangkir minuman mendidih. Mending kena laptop baru atau alat kelamin?",
+      "propuesta": "Kamu menumpahkan secangkir teh mendidih. Mending kena laptop baru atau alat kelamin?"
     }
   ],
   "siguiente": [
     "ios",
-    "preferencias",
-    75
+    "verdades",
+    0
   ]
 }
 <!-- AUDIT-END -->
