@@ -148,7 +148,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          159
+          239
         ]
       ]
     },
@@ -1547,12 +1547,68 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 159,
       "original": "고양이처럼 행동하고 네가 고른 사람이 쓰다듬게 해.",
       "propuesta": "고양이처럼 행동하고 네가 고른 주인에게 쓰다듬어 달라고 해."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "retos",
+      "indice": 178,
+      "original": "동전 던지기. 앞면: 네 옷 한 가지. 뒷면: 원하는 플레이어 옷 한 가지.",
+      "propuesta": "동전을 던져. 앞면이면 네 옷 한 벌을 벗고, 뒷면이면 네가 고른 플레이어의 옷 한 벌을 벗겨."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "retos",
+      "indice": 186,
+      "original": "이름이 M으로 시작하는 첫 연락처에 전화해. 엄마는 제외. 생일축하 노래 불러. 성공하면 다른 노래 부를 사람을 골라",
+      "propuesta": "이름이 ㅁ으로 시작하는 첫 연락처에 전화해. 엄마는 제외야. 생일 축하 노래를 불러. 성공하면 다른 노래를 부를 사람을 골라"
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "retos",
+      "indice": 191,
+      "original": "----와 눈 마주치고 번갈아 최고의 랩 라인을 말해. 먼저 웃거나 막히는 사람이 져",
+      "propuesta": "----의 눈을 보면서 번갈아 가장 멋진 작업 멘트를 날려. 먼저 웃거나 막히는 사람이 져"
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "retos",
+      "indice": 211,
+      "original": "갤러리 마지막 사진을 더우인이나 모멘트에 올려.",
+      "propuesta": "갤러리의 마지막 사진을 위챗 모멘트에 올려."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "retos",
+      "indice": 222,
+      "original": "랜덤 더우인 영상이나 모멘트 게시물을 골라 최대한 비슷하게 따라 올려. 상대가 알아챌까?",
+      "propuesta": "랜덤 위챗 모멘트 게시물을 골라 최대한 비슷하게 따라 올려. 상대가 알아챌까?"
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "retos",
+      "indice": 230,
+      "original": "이번 라운드 내내 물건 ####개를 손에 들고 있어",
+      "propuesta": "이번 라운드 내내 물건 ####개를 하나도 떨어뜨리지 않고 들고 있어"
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "retos",
+      "indice": 236,
+      "original": "‘라’ 소리만으로 노래 하나 흥얼거려 오른쪽 사람이 맞히게 해. 맞히면 그 사람이 흥얼거릴 차례야",
+      "propuesta": "‘카’ 소리만으로 노래 하나를 흥얼거려 오른쪽 사람이 맞히게 해. 맞히면 그 사람이 흥얼거릴 차례야"
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "retos",
+      "indice": 237,
+      "original": "한 라운드 동안 모든 문장을 ‘브로’로 끝내",
+      "propuesta": "한 라운드 동안 모든 문장을 ‘야, 인마’로 끝내"
     }
   ],
   "siguiente": [
     "ios",
     "retos",
-    160
+    240
   ]
 }
 <!-- AUDIT-END -->
