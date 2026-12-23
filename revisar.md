@@ -101,6 +101,18 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           413
         ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          133
+        ]
+      ],
+      "preferencias": [
+        [
+          0,
+          145
+        ]
       ]
     },
     "non_ios": {}
@@ -329,11 +341,284 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 391,
       "original": "Nomme 3 sélections nationales qui ont déjà gagné une grande compétition internationale",
       "propuesta": "Nomme 3 rois ou reines de pays différents"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 2,
+      "original": "Qui est le plus susceptible d'être la première personne que tu appellerais pour faire disparaître un cadavre ?",
+      "propuesta": "Qui appellerais-tu en premier pour t'aider à faire disparaître un cadavre ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 3,
+      "original": "Qui est le plus susceptible d'être exclu d'un braquage imaginaire ?",
+      "propuesta": "Qui serait la dernière personne que tu prendrais dans ton équipe pour un braquage imaginaire ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 4,
+      "original": "Qui est le plus susceptible d'être la dernière personne à qui tu confierais ton enfant ?",
+      "propuesta": "À qui serais-tu le moins susceptible de confier ton enfant ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 9,
+      "original": "Qui est le plus susceptible de participer à une émission de téléréalité ?",
+      "propuesta": "Qui est le plus susceptible de participer à une émission de téléréalité comme Secret Story ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 13,
+      "original": "Qui est le plus susceptible d'embrasser vraiment bien ?",
+      "propuesta": "Qui est le plus susceptible d'être la personne qui embrasse le mieux ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 14,
+      "original": "Qui est le plus susceptible de conduire vraiment mal ?",
+      "propuesta": "Qui est le plus susceptible d'être la personne qui conduit le plus mal ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 24,
+      "original": "Qui est le plus susceptible d'être obsédé par les likes sur les réseaux sociaux ?",
+      "propuesta": "Qui est le plus susceptible d'être obsédé par les mentions « J'aime » sur les réseaux sociaux ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 61,
+      "original": "Qui est le plus susceptible de ne tenir absolument pas longtemps au lit ?",
+      "propuesta": "Qui est le plus susceptible de jouir en quelques secondes au lit ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 71,
+      "original": "Qui est le plus susceptible de brûler énormément de calories en faisant l'amour ?",
+      "propuesta": "Qui est le plus susceptible de brûler le plus de calories en faisant l'amour ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 77,
+      "original": "Qui est le plus susceptible de tout quitter pour une vie religieuse ?",
+      "propuesta": "Qui est le plus susceptible de devenir bonne sœur ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 89,
+      "original": "Qui est le plus susceptible de se masturber très souvent ?",
+      "propuesta": "Qui est le plus susceptible de se masturber le plus souvent ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 107,
+      "original": "Qui est le plus susceptible d'être un sugar baby ?",
+      "propuesta": "Qui est le plus susceptible de sortir avec quelqu'un de riche en échange d'argent ou de cadeaux ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 109,
+      "original": "Qui est le plus susceptible d'être secrètement obsédé par le sexe ?",
+      "propuesta": "Qui est le plus susceptible d'être secrètement obsessionnel à propos de tout ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 111,
+      "original": "Qui est le plus susceptible de poster une photo sans se soucier de savoir si les autres sont horribles dessus ?",
+      "propuesta": "Qui est le plus susceptible de publier une photo sur les réseaux sociaux sans se soucier de savoir si les autres sont horribles dessus ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 132,
+      "original": "Qui est le plus susceptible de regarder énormément de porno ?",
+      "propuesta": "Qui est le plus susceptible de regarder le plus de porno ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "preferencias",
+      "indice": 1,
+      "original": "Boire l'eau d'une piscine publique ou manger un beignet récupéré dans une poubelle ?",
+      "propuesta": "Boire l'eau d'une piscine publique ou manger un croissant récupéré dans une poubelle ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "preferencias",
+      "indice": 9,
+      "original": "Jouir chaque fois que quelqu'un te demande « Tu vas où ? » ou vomir sur toi dès qu'un tube que tout le monde connaît passe ?",
+      "propuesta": "Jouir chaque fois que quelqu'un te demande « Tu vas où ? » ou vomir sur toi dès qu'une chanson de Shakira passe ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "preferencias",
+      "indice": 11,
+      "original": "Liker par accident une vieille photo de ton ex ou envoyer par erreur un nude dans le groupe de discussion du travail ?",
+      "propuesta": "Aimer par accident une vieille photo de ton ex ou envoyer par erreur une photo de toi à poil dans le groupe WhatsApp du travail ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "preferencias",
+      "indice": 18,
+      "original": "Rater le dernier penalty d'une finale de Coupe du monde ou travailler en annonçant aux petits enfants que leur personnage préféré n'existe pas ?",
+      "propuesta": "Rater le dernier penalty d'une finale de Coupe du monde ou travailler en annonçant aux petits enfants que le père Noël n'existe pas ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "preferencias",
+      "indice": 20,
+      "original": "Gagner une grosse somme ou voir ton meilleur ami gagner vingt fois plus ?",
+      "propuesta": "Gagner 50 000 € ou voir ton meilleur ami gagner 1 million d'euros ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "preferencias",
+      "indice": 24,
+      "original": "Repasser tous les examens de ta scolarité ou recommencer depuis le début le confinement de la pandémie ?",
+      "propuesta": "Repasser tous tes examens du lycée ou recommencer le confinement de la pandémie depuis le premier jour ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "preferencias",
+      "indice": 53,
+      "original": "Préféreriez-vous dormir huit heures en dix minutes, mais vous réveiller en criant « Je suis un grille-pain ! » non-stop pendant les trente prochaines minutes, ou ne jamais avoir besoin de dormir, mais devoir rester allongé comme un mannequin pendant deux heures chaque jour ?",
+      "propuesta": "Dormir huit heures en dix minutes, mais te réveiller en criant « Je suis un grille-pain ! » pendant les trente minutes suivantes, ou ne plus jamais avoir besoin de dormir, mais devoir rester debout, immobile comme un mannequin, pendant deux heures chaque jour ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "preferencias",
+      "indice": 54,
+      "original": "Pouvoir devenir invisible quand vous le souhaitez, mais vos vêtements restent visibles, ou pouvoir traverser les murs, mais déclencher une alarme en le faisant ?",
+      "propuesta": "Pouvoir devenir invisible quand tu le souhaites, mais tes vêtements restent visibles, ou pouvoir traverser les murs en déclenchant une alarme à chaque fois ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "preferencias",
+      "indice": 55,
+      "original": "Être capable de remonter le temps cinq minutes une fois par jour, mais se laisser poursuivre par un poulet pendant les 24 heures suivantes, ou être capable d'arrêter le temps cinq minutes par jour, tout en restant complètement nu ?",
+      "propuesta": "Pouvoir remonter le temps de cinq minutes une fois par jour, mais te faire poursuivre par une poule pendant les 24 heures suivantes, ou pouvoir arrêter le temps cinq minutes par jour, mais perdre tous tes poils et tes cheveux à chaque fois ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "preferencias",
+      "indice": 57,
+      "original": "Qu'à chaque fois que vous entrez dans une pièce, une musique de cirque retentit ou qu'à chaque fois que vous en sortez, toutes les personnes présentes applaudissent avec soulagement ?",
+      "propuesta": "Qu'une musique de cirque retentisse chaque fois que tu entres dans une pièce ou que tout le monde applaudisse de soulagement chaque fois que tu en sors ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "preferencias",
+      "indice": 60,
+      "original": "Que chaque message que tu envoies soit automatiquement copié à ton ou ta partenaire, ou que ton destin quotidien dépende d'un hamster qui décide si ta journée sera bonne ou horrible ?",
+      "propuesta": "Que chaque message WhatsApp que tu envoies soit automatiquement transmis à ton ou ta partenaire, ou que ton destin quotidien dépende d'un hamster qui décide si ta journée sera bonne ou horrible ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "preferencias",
+      "indice": 64,
+      "original": "Que le prochain dirigeant de ton pays soit un extrémiste religieux ou que ton équipe ou sportif préféré ne gagne plus jamais de grande compétition ?",
+      "propuesta": "Que le prochain dirigeant de ton pays soit un extrémiste religieux ou que ton équipe nationale de football ne se qualifie plus jamais pour la Coupe du monde ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "preferencias",
+      "indice": 65,
+      "original": "Que la publicité soit le seul divertissement disponible ou que du heavy metal passe à fond dans tous les lieux publics ?",
+      "propuesta": "Que les émissions de téléachat soient le seul divertissement disponible ou que du heavy metal passe à fond dans tous les lieux publics ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "preferencias",
+      "indice": 68,
+      "original": "Qu'un grand musée de ton pays consacre une exposition entière à ta vie amoureuse ou dormir pendant un mois dans un camion-poubelle ?",
+      "propuesta": "Que le Louvre consacre une exposition entière à ta vie amoureuse ou dormir pendant un mois dans un camion-poubelle ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "preferencias",
+      "indice": 74,
+      "original": "Que tous les petits enfants vous montrent du doigt et se mettent à pleurer ou que toutes les personnes âgées vous prennent pour quelqu'un qui leur doit de l'argent ?",
+      "propuesta": "Que tous les petits enfants te montrent du doigt et se mettent à pleurer ou que toutes les personnes âgées te prennent pour quelqu'un qui leur doit de l'argent ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "preferencias",
+      "indice": 76,
+      "original": "Que tous tes contacts reçoivent une notification chaque fois que tu chies ou chaque fois que tu baises ?",
+      "propuesta": "Que tous tes contacts WhatsApp reçoivent une notification chaque fois que tu chies ou chaque fois que tu baises ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "preferencias",
+      "indice": 77,
+      "original": "Que ta mère écrive des histoires érotiques dont tu es le personnage principal ou que tes beaux-parents aient un portrait de toi à poil dans leur salon ?",
+      "propuesta": "Que ta mère écrive des histoires érotiques dont tu es le personnage principal ou que tes beaux-parents aient un portrait de toi à poil dans leur salle à manger ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "preferencias",
+      "indice": 87,
+      "original": "Préféreriez-vous que votre propre ombre essaie de vous tuer trois fois par jour, ou que vous subissiez vous-même une torsion testiculaire ?",
+      "propuesta": "Que ta propre ombre essaie de te tuer trois fois par jour ou subir une torsion testiculaire ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "preferencias",
+      "indice": 97,
+      "original": "Être victime d'un énorme bad buzz par erreur ou ne plus jamais recevoir de sexe oral ?",
+      "propuesta": "Te faire lyncher sur les réseaux à tort ou ne plus jamais recevoir de sexe oral ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "preferencias",
+      "indice": 108,
+      "original": "Être un sans-abri heureux ou être Hitler deux ans avant son suicide ?",
+      "propuesta": "Être un sans-abri heureux dans une grande ville ou être Hitler deux ans avant son suicide ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "preferencias",
+      "indice": 119,
+      "original": "Avoir les cheveux de Trump ou les sourcils d'un politicien de ton pays ?",
+      "propuesta": "Avoir les cheveux de Trump ou les sourcils de Frida Kahlo ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "preferencias",
+      "indice": 123,
+      "original": "Devoir communiquer exclusivement à travers des proverbes inventés ou voir toutes vos conversations se terminer par une morale absurde ?",
+      "propuesta": "Ne pouvoir communiquer qu'avec des proverbes inventés ou devoir terminer chacune de tes conversations par une morale absurde ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "preferencias",
+      "indice": 125,
+      "original": "Devoir dormir avec un oreiller toujours chaud ou se doucher avec un pommeau de douche qui vous insulte pendant que vous vous savonnez ?",
+      "propuesta": "Dormir avec un oreiller toujours chaud ou te doucher avec un pommeau de douche qui t'insulte pendant que tu te savonnes ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "preferencias",
+      "indice": 131,
+      "original": "Avoir un poil de nez de 6 cm, épais et indestructible, ou ne pouvoir manger des pizzas qu'avec de la pâte à tartiner au chocolat ?",
+      "propuesta": "Avoir un poil de nez de 6 cm, épais et indestructible, ou ne pouvoir manger des pizzas qu'avec du Nutella ?"
     }
   ],
   "siguiente": [
     "ios",
-    "quienMasProbableFrases",
+    "verdades",
     0
   ]
 }
