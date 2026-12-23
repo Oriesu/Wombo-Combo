@@ -99,7 +99,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          79
+          159
         ]
       ]
     },
@@ -266,12 +266,194 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 74,
       "original": "Faɗi hanyoyi 3 na jawo cunkoson kilomita 100 a wani babban birni",
       "propuesta": "Faɗi hanyoyi 3 na jawo cunkoson ababen hawa na tsawon kilomita 100 a kan babbar hanya"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 84,
+      "original": "Faɗi hanyoyi 3 na sa mutumin da kuka yi ɗan soyayya da shi jiya ya bar gidanka",
+      "propuesta": "Faɗi hanyoyi 3 na sa wanda kuka yi soyayya da shi a daren jiya ya bar gidanka"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 85,
+      "original": "Faɗi hanyoyi 3 na zama viral",
+      "propuesta": "Faɗi hanyoyi 3 na sa abin da ka wallafa ya bazu sosai a intanet"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 92,
+      "original": "Faɗi hanyoyi 3 na gane mai ra'ayin siyasa mai tsananin ƙarfi",
+      "propuesta": "Faɗi hanyoyi 3 na gane mai ra'ayin siyasa na matsanancin dama"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 93,
+      "original": "Faɗi hanyoyi 3 na gane mutumin da ke yaudarar masoya don jima'i",
+      "propuesta": "Faɗi hanyoyi 3 na gane mai yawan neman masoya ko mai nuna soyayyar ƙarya don samun jima'i"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 97,
+      "original": "Faɗi abubuwa 3 da mai hidimar mashaya zai iya cewa yana ba da giya",
+      "propuesta": "Faɗi maganganu 3 da mai yawan neman masoya yakan yi don jan hankalin wani"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 101,
+      "original": "Faɗi ruwa iri 3 da za ka iya yin wanka a ciki",
+      "propuesta": "Faɗi abubuwa masu ruwa-ruwa iri 3 da za ka iya yin wanka a cikinsu"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 105,
+      "original": "Faɗi wurare 3 da za ka sa al'aurarka yau da dare",
+      "propuesta": "Faɗi wurare 3 da kake shirin saka azzakarinka yau da dare"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 106,
+      "original": "Faɗi wurare 3 masu ban mamaki da za a yi al'aura",
+      "propuesta": "Faɗi wurare 3 masu ban mamaki na wasa da al'aura"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 123,
+      "original": "Ba da dalilai 3 na shan bleach",
+      "propuesta": "Ba da dalilai 3 na shan ruwan sinadarin wanke kaya mai kashe launi"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 124,
+      "original": "Ba da dalilai 3 na shiga orgy tare da kakarka",
+      "propuesta": "Ba da dalilai 3 na yin jima'i cikin rukuni tare da kakarka"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 125,
+      "original": "Ba da dalilai 3 na shiga shirin gasar TV",
+      "propuesta": "Ba da dalilai 3 na shiga shirin gasar talabijin"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 131,
+      "original": "Faɗi abubuwa 3 da za ka iya saka a cikin tsagin wandon mai gyaran famfo",
+      "propuesta": "Faɗi abubuwa 3 da za ka iya saka a tsagin duwawun mai gyaran famfo da yake bayyana daga wandonsa"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 137,
+      "original": "Faɗi abinci 3 da kake dafawa amma mashahurin mai dafa abinci zai tofar da su",
+      "propuesta": "Faɗi abinci 3 da kake yawan dafawa amma Gordon Ramsay zai tofar da su"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 143,
+      "original": "Ba da dalilai 3 na zuwa wurin ibada sanye da thong",
+      "propuesta": "Ba da dalilai 3 na zuwa wurin ibada sanye da ƙaramin wandon ciki mai siririn igiya a baya"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 144,
+      "original": "Ba da dalilai 3 na kai man shanu zuwa fitar soyayyarka ta Tinder na gaba",
+      "propuesta": "Ba da dalilai 3 na ɗaukar man shanu a ganawar soyayya ta gaba da ka shirya ta manhajar neman masoyi"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 145,
+      "original": "Ba da dalilai 3 na saka azzakarinka cikin famfon cakulan",
+      "propuesta": "Ba da dalilai 3 na saka azzakarinka cikin maɓuɓɓugar cakulan"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 147,
+      "original": "Ba da dalilai 3 na ƙin lasar nono",
+      "propuesta": "Ba da dalilai 3 na ƙin lasar kan nono"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 148,
+      "original": "Ba da dalilai 3 na ɓoye Instagram stories ɗinka daga wani",
+      "propuesta": "Ba da dalilai 3 na ɓoye labaran ɗan lokaci na Instagram daga wani"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 149,
+      "original": "Ba da dalilai 3 na jin ƙamshin hannunka bayan ka sosa ɗuwawunka",
+      "propuesta": "Ba da dalilai 3 na shinshin hannunka bayan ka sosa ɗuwawunka"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 150,
+      "original": "Ba da dalilai 3 na buɗe asusun OnlyFans",
+      "propuesta": "Ba da dalilai 3 na buɗe asusun da mutane ke biyan kuɗi don ganin hotuna ko bidiyoyin batsa"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 151,
+      "original": "Ba da dalilai 3 na yin aikin wucin gadi na sayar da munduwa a bakin teku",
+      "propuesta": "Ba da dalilai 3 na karɓar aikin wucin gadi na sayar da munduwa a kasuwar bakin ruwa"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 152,
+      "original": "Ba da dalilai 3 da asusun OnlyFans na ɗan wasan da ke hagunka zai iya yin suna sosai",
+      "propuesta": "Ba da dalilai 3 da asusun hotuna ko bidiyoyin batsa na ɗan wasan da ke hagunka zai iya samun masu biyan kuɗi da yawa"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "Ba da dalilai 3 na ketarewa zuwa ɗaya gefen titi",
+      "propuesta": "Ba da dalilai 3 da za ka so fita soyayya da mutumin da jinsinku ɗaya"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 155,
+      "original": "Ba da dalilai 3 na shiga orgy",
+      "propuesta": "Ba da dalilai 3 na shiga jima'in rukuni"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 158,
+      "original": "Faɗi red flags 3 idan kana fara sanin wani",
+      "propuesta": "Faɗi alamun gargaɗi 3 da za su sa ka yi hattara idan kana fara sanin wani"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 159,
+      "original": "Faɗi dokoki 3 na asali don friends with benefits ya yi aiki",
+      "propuesta": "Faɗi ƙa'idoji 3 na asali don abokantakar da ake yin jima'i ba tare da alkawarin soyayya ba ta yi aiki"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    80
+    160
   ]
 }
 <!-- AUDIT-END -->
