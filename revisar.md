@@ -223,6 +223,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           180
         ]
+      ],
+      "retos": [
+        [
+          0,
+          65
+        ]
       ]
     }
   },
@@ -10922,12 +10928,145 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 179,
       "original": "Hûn diçin partyekê: kî yekem radizê, kî dibe coma alkolê û kî bi organîzatorê partyê re seks dike?",
       "propuesta": "Hûn hemû diçin şahiyekê: kî yekem radizê, kî ji ber alkolê dikeve komayê û kî bi organîzatorê şahiyê re seks dike?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 0,
+      "original": "---- divê li beşa laşê te ya ku hilbijêre hickey çêbike yan 3 qurt vexwe",
+      "propuesta": "---- divê şopa mijandinê li beşa laşê te ya ku hilbijêre çêbike. Heke neke, tu 3 qurt vedixwî"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 2,
+      "original": "---- deverek û ---- pozîsyonek hilbijêre. Yek dor li wê dever û pozîsyonê bimîne, bi cil û dekorasyona ku lîstikvanên din biryar didin; yan 4 qurt vexwe",
+      "propuesta": "---- cihekî û ---- pozîsyonekê hilbijêre. Yek dor li wî cihî û wê pozîsyonê bimîne, bi cil û xemla ku lîstikvanên din biryar didin, yan 4 qurt vexwe"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 3,
+      "original": "---- li guhê te pirsek dike. Tu divê bersivê bi dengê bilind bidî da ku hemû bibihîzin. Her kes ku dixwaze pirsê bizane divê 5 qurt vexwe; paşê pirsê li guhê wî/wê bibêje",
+      "propuesta": "---- li guhê te pirsekê dike. Divê tu bersivê bi dengê bilind bidî da ku hemû bibihîzin. Lîstikvanê ku dixwaze pirsê bizane divê 5 qurt vexwe. Pirsê li guhê wî/wê bibêje"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 4,
+      "original": "---- û tu pişt bi pişt rawestin û seksa telefonê teqlîd bikin. Heke kom nepejirîne, 3 qurt vedixwin",
+      "propuesta": "---- û tu pişt bi pişt rawestin û seksa telefonê teqlîd bikin. Heke kom nepejirîne, hûn 3 qurt vedixwin"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 5,
+      "original": "----, ---- û ---- her yek şapikek li te bide. Li gorî xwe wan 1, 2 an 3 qurt bidin vexwarin",
+      "propuesta": "----, ---- û ---- her yek divê li te şapikekê bidin. Li gorî biryara xwe, wan 1, 2 an 3 qurt bidin vexwarin"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 6,
+      "original": "----, ---- û tu bi destên hev girtî 5 squat bi hevahengî bikin. Her car dadikevin bibêjin 'oh, erê'",
+      "propuesta": "----, ---- û tu bi destên hev girtî 5 caran bi hevahengî rûnin û rabin. Her car dadikevin bibêjin 'oh, erê'"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 9,
+      "original": "Bes e: qedeha xwe yekcarî biqedîne",
+      "propuesta": "Here: qedeha xwe yekcarî biqedîne"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 12,
+      "original": "Rengê kincê hundir ê her kesî texmîn bike. Ji bo her xeletiyê vexwe. Ji bo piştrastkirinê divê nîşan bidin",
+      "propuesta": "Rengê kincê hundir ê her kesî texmîn bike. Ji bo her şaşiyê vexwe. Ji bo piştrastkirinê divê nîşanî te bidin"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 20,
+      "original": "Bi ---- re tango reqs bike. Heke yek ji we red bike, 2 qurt vexwe",
+      "propuesta": "Bi ---- re tango reqs bike. Yê ku red bike 2 qurt vedixwe"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 34,
+      "original": "Her lîstikvan malzemeyek hildibijêre ku vexwarina weya paşîn divê tê de hebe.",
+      "propuesta": "Her lîstikvan madeyekê hilbijêre ku divê di vexwarina te ya pêş de hebe"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 37,
+      "original": "Her lîstikvanê din li beşa laşê te ya ku hilbijêre şapikek bide; ji bo her kesekî ku neke tu 1 qurt vexwe",
+      "propuesta": "Her lîstikvanê din divê li beşa laşê te ya ku hilbijêre şapikek bide, an tu ji bo her yekî ji wan qurtek vexwî"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 38,
+      "original": "Her lîstikvanê din li beşa laşê te ya ku hilbijêre ziman bixe; yê ku red bike 3 qurt vedixwe (sînor derbas neke)",
+      "propuesta": "Her lîstikvanê din divê beşa laşê te ya ku hilbijêre bilîse; yê ku red bike 3 qurt vedixwe (sînor derbas neke)"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 42,
+      "original": "Ji bo hemû şevê wêneyê profîla tora civakî ya xwe bi wêneyek ku lîstikvanên din hilbijêrin biguherîne yan 4 qurt vexwe",
+      "propuesta": "Ji bo hemû şevê wêneyê profîla WhatsAppa xwe bi wêneyekî ku lîstikvanên din hilbijêrin biguherîne yan 4 qurt vexwe"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 48,
+      "original": "Li yekem wêneyê ku dema vekirina tora civakî derdikeve, binivîse 'Uff, pir HOT 🔥'",
+      "propuesta": "Li yekem wêneyê ku dema Instagramê vedikî derdikeve, binivîse 'Uff, pir HOT'"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 52,
+      "original": "Ji storyek random re bi tiştê ku kom biryar dide bersiv bide yan 3 qurt vexwe",
+      "propuesta": "Ji storyeke tesadufî re bi tiştê ku kom biryar dide bersiv bide yan 3 qurt vexwe"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 53,
+      "original": "Kengê lîstikvanek dixwaze here destşoyî, tu ew li pişta xwe bibe û vegerîne yan 3 qurt vexwe",
+      "propuesta": "Kengê keçikek bixwaze here destşoyî, tu wê li pişta xwe bibe û vegerîne yan 3 qurt vexwe"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 57,
+      "original": "Sırra lîstikvanekî din bibêje yan 3 qurt vexwe",
+      "propuesta": "Razê lîstikvanekî din bibêje yan 3 qurt vexwe"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 59,
+      "original": "Yek ji wet dreamên xwe bibêje",
+      "propuesta": "Yek ji xewnên xwe yên şil bibêje"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 61,
+      "original": "Ji hevalên xwe re masterclass-ek bide ku klîtorîs çawa tê dîtin",
+      "propuesta": "Ji hevalên xwe re dersekî pisporane bide ku klîtorîs çawa tê dîtin"
     }
   ],
   "siguiente": [
     "non_ios",
     "retos",
-    0
+    66
   ]
 }
 <!-- AUDIT-END -->
