@@ -124,7 +124,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          479
+          599
         ]
       ]
     },
@@ -753,12 +753,61 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 470,
       "original": "I have never had more than 50 tabs open in the browser.",
       "propuesta": "I have never had more than 50 browser tabs open."
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 488,
+      "original": "I have never had sex in a hot tub",
+      "propuesta": "I have never had sex in a spa pool"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 510,
+      "original": "I have never had a playlist whose name I would be embarrassed to show.",
+      "propuesta": "I have never had a playlist with a name I'd be embarrassed to show anyone."
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 514,
+      "original": "I have never used an eraser until it was completely gone",
+      "propuesta": "I have never used up an entire rubber"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 565,
+      "original": "I have never pulled my penis out stained after anal sex",
+      "propuesta": "I have never pulled out dirty after anal sex"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 566,
+      "original": "I would never make out with the player to my left",
+      "propuesta": "I would never pash the player to my left"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 586,
+      "original": "I have never had sex when I did not actually want to",
+      "propuesta": "I have never had sex without actually wanting to"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 596,
+      "original": "I have never regretted who I lost my virginity to",
+      "propuesta": "I have never regretted the person I lost my virginity to"
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    480
+    600
   ]
 }
 <!-- AUDIT-END -->
