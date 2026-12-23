@@ -242,6 +242,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           299
         ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
+        ]
       ]
     }
   },
@@ -14301,12 +14307,2108 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 299,
       "original": "ಪಾಯಸ",
       "propuesta": "ಜ್ಯೂಸ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 0,
+      "original": "ಎರಡು",
+      "propuesta": "ಕಣಜ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 1,
+      "original": "ಕಪ್ಪು",
+      "propuesta": "ಜಾಕೆಟ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 2,
+      "original": "ಬೆಕ್ಕು",
+      "propuesta": "ಕಂದಕ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 3,
+      "original": "ಪಕ್ಷಿ",
+      "propuesta": "ಮೌತ್ ಆರ್ಗನ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 4,
+      "original": "ಕಣಜ",
+      "propuesta": "ಗಾಯಕ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 5,
+      "original": "ಪೇರಳೆ",
+      "propuesta": "ತೈಲವರ್ಣ ಚಿತ್ರ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 6,
+      "original": "ಬೆಳ್ಳುಳ್ಳಿ",
+      "propuesta": "ವರ್ಣತಂತು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 7,
+      "original": "ಅನ್ನ",
+      "propuesta": "ಸೋಡಾ ನೀರು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 8,
+      "original": "ಅಪ್ಪ",
+      "propuesta": "ಗಿಡುಗ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 9,
+      "original": "ಕೂದಲು",
+      "propuesta": "ಈರುಳ್ಳಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 10,
+      "original": "ಕಟ್ಟಡ",
+      "propuesta": "ಕಾರ್ಪೆಟ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 11,
+      "original": "ಲ್ಯಾಪ್‌ಟಾಪ್",
+      "propuesta": "ವೆಬ್‌ಸೈಟ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 12,
+      "original": "ಕಾಲೇಜು",
+      "propuesta": "ಹ್ಯಾಮ್ಸ್ಟರ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 13,
+      "original": "ಬಸ್ಸು",
+      "propuesta": "ಲೈರ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 14,
+      "original": "ದಾದಿ",
+      "propuesta": "ಇಂಜಿನಿಯರ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 15,
+      "original": "ಟಿ ಶರ್ಟ್",
+      "propuesta": "ಹವಳ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 16,
+      "original": "ಫುಟ್ಬಾಲ್",
+      "propuesta": "ಪಾಸ್ತಾ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 17,
+      "original": "ನೋಟ್‌ಬುಕ್",
+      "propuesta": "ಪೊರಕೆ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 18,
+      "original": "ಸಂಜೆ",
+      "propuesta": "ಪೈಲಟ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 19,
+      "original": "ಚಂದ್ರ",
+      "propuesta": "ಹವಾಮಾನ ತಜ್ಞ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 20,
+      "original": "ದಸರಾ",
+      "propuesta": "ಮ್ಯಾರಥಾನ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 21,
+      "original": "ಕುಡಿಯುವುದು",
+      "propuesta": "ಅಣು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 22,
+      "original": "ಚಿಕ್ಕ",
+      "propuesta": "ಸ್ಪೀಕರ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 23,
+      "original": "ನೃತ್ಯ",
+      "propuesta": "ಟ್ರಾಮ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 24,
+      "original": "ನಾಲ್ಕು",
+      "propuesta": "ಎಮು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 25,
+      "original": "ನೀಲಿ",
+      "propuesta": "ಹೆಲಿಕಾಪ್ಟರ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 26,
+      "original": "ಕತ್ತೆ",
+      "propuesta": "ವೈರಸ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 27,
+      "original": "ಗುಬ್ಬಚ್ಚಿ",
+      "propuesta": "ಸಾಗರದ ಕೊಲ್ಲಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 28,
+      "original": "ಗೆದ್ದಲು",
+      "propuesta": "ಜಿಮ್ನಾಸ್ಟ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 29,
+      "original": "ಮಾವಿನಹಣ್ಣು",
+      "propuesta": "ಸಮಕಾಲೀನ ನೃತ್ಯ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 30,
+      "original": "ಅರಿಶಿನ",
+      "propuesta": "ವಾಲಿಬಾಲ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 31,
+      "original": "ಮೊಸರು",
+      "propuesta": "ವಿಹಾರ ನೌಕೆ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 32,
+      "original": "ತಂದೆ",
+      "propuesta": "ತಾಳವಾದ್ಯ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 33,
+      "original": "ಕಿವಿ",
+      "propuesta": "ಸಾಮಾನ್ಯ ಸೆಲ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 34,
+      "original": "ಕಿಟಕಿ",
+      "propuesta": "ಕ್ರಿಕೆಟ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 35,
+      "original": "ಟ್ಯಾಬ್ಲೆಟ್",
+      "propuesta": "ಪುಸ್ತಕದಂಗಡಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 36,
+      "original": "ಗ್ರಂಥಾಲಯ",
+      "propuesta": "ಸ್ಕೂಟರ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 37,
+      "original": "ಮೆಟ್ರೋ",
+      "propuesta": "ಜೀವರಕ್ಷಕ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 38,
+      "original": "ವಿದ್ಯಾರ್ಥಿ",
+      "propuesta": "ದಟ್ಟ ಅರಣ್ಯ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 39,
+      "original": "ಜೀನ್ಸ್",
+      "propuesta": "ಪಾದಗಂಟಿನ ಬೂಟು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 40,
+      "original": "ವಾಲಿಬಾಲ್",
+      "propuesta": "ಕರಾಟೆ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 41,
+      "original": "ಪೆನ್ಸಿಲ್",
+      "propuesta": "ಟೈ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 42,
+      "original": "ರಾತ್ರಿ",
+      "propuesta": "ಕತ್ತೆ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 43,
+      "original": "ಗ್ರಹ",
+      "propuesta": "ಲೋಳೆಸರ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 44,
+      "original": "ಸಂಕ್ರಾಂತಿ",
+      "propuesta": "ಚಹಾ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 45,
+      "original": "ಬರುವುದು",
+      "propuesta": "ಉದ್ದ ಸಾಕ್ಸ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 46,
+      "original": "ಹಳೆಯ",
+      "propuesta": "ಜೋಲಿ ಮಂಚ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 47,
+      "original": "ಶಿಲ್ಪಕಲೆ",
+      "propuesta": "ಇಗ್ವಾನಾ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 48,
+      "original": "ಆರು",
+      "propuesta": "ಬೈನಾಕ್ಯುಲರ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 49,
+      "original": "ಹಸಿರು",
+      "propuesta": "ಟ್ರೇಲರ್ ಲಾರಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 50,
+      "original": "ಎಮ್ಮೆ",
+      "propuesta": "ಪೋಲೋ ಶರ್ಟ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 51,
+      "original": "ಪಾರಿವಾಳ",
+      "propuesta": "ಲಾಬ್ಸ್ಟರ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 52,
+      "original": "ಪತಂಗ",
+      "propuesta": "ಕೋಆಲಾ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 53,
+      "original": "ಮೂಸಂಬಿ",
+      "propuesta": "ಕಯಾಕ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 54,
+      "original": "ಸಿಹಿಗೆಣಸು",
+      "propuesta": "ಲಾಟೆ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 55,
+      "original": "ಸಕ್ಕರೆ",
+      "propuesta": "ಚಿಪ್ಪಿಲ್ಲದ ಬಸವನಹುಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 56,
+      "original": "ತಮ್ಮ",
+      "propuesta": "ಪೀಠೋಪಕರಣ ತಯಾರಕ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 57,
+      "original": "ಬಾಯಿ",
+      "propuesta": "ನೀರಿನ ಬುಗ್ಗೆ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 58,
+      "original": "ಕುರ್ಚಿ",
+      "propuesta": "ಅರಮನೆ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 59,
+      "original": "ಮೌಸ್",
+      "propuesta": "ಮಿಠಾಯಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 60,
+      "original": "ಮಾರುಕಟ್ಟೆ",
+      "propuesta": "ಕೋಕೋ ಪುಡಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 61,
+      "original": "ಬೈಕ್",
+      "propuesta": "ಕೊಡೆ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 62,
+      "original": "ಸೈನಿಕ",
+      "propuesta": "ಟ್ರೈಯಥ್ಲಾನ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 63,
+      "original": "ಸಲ್ವಾರ್",
+      "propuesta": "ಹಿಮಜಿಂಕೆ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 64,
+      "original": "ಟೆನಿಸ್",
+      "propuesta": "ರಂಗಭೂಮಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 65,
+      "original": "ಶಾರ್ಪನರ್",
+      "propuesta": "ಸಸ್ಪೆಂಡರ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 66,
+      "original": "ನಾಳೆ",
+      "propuesta": "ಸೆಮಿನಾರ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 67,
+      "original": "ಭೂಮಿ",
+      "propuesta": "ಮೋಟಾರ್‌ಸೈಕಲ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 68,
+      "original": "ನವರಾತ್ರಿ",
+      "propuesta": "ವೇಟರ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 69,
+      "original": "ಕೇಳುವುದು",
+      "propuesta": "ಅವಕಾಡೊ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 70,
+      "original": "ಕೆಟ್ಟದು",
+      "propuesta": "ಬಾಹ್ಯಾಕಾಶ ಶೋಧಕ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 71,
+      "original": "ನಾಟಕ",
+      "propuesta": "ತಲೆಯಾಣೆ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 72,
+      "original": "ಎಂಟು",
+      "propuesta": "ನಿಂಬೆ ಸೋಡಾ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 73,
+      "original": "ಕಂದು",
+      "propuesta": "ವಿಶ್ವವಿದ್ಯಾಲಯ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 74,
+      "original": "ಕುರಿ",
+      "propuesta": "ಗ್ರಾಫಿಕ್ ಕಾದಂಬರಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 75,
+      "original": "ಗಿಳಿ",
+      "propuesta": "ಬೆಡ್‌ಸೈಡ್ ಟೇಬಲ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 76,
+      "original": "ನೊಣ",
+      "propuesta": "ಸೆಟ್ ಸ್ಕ್ವೇರ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 77,
+      "original": "ದಾಳಿಂಬೆ",
+      "propuesta": "ಸಂಗೀತೋತ್ಸವ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 78,
+      "original": "ಬೆಂಡೆಕಾಯಿ",
+      "propuesta": "ಗೇಮ್ ಕಂಟ್ರೋಲರ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 79,
+      "original": "ತುಪ್ಪ",
+      "propuesta": "ಪಿನ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 80,
+      "original": "ತಂಗಿ",
+      "propuesta": "ಟೆಕ್ಸ್ಟ್ ಮೆಸೇಜ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 81,
+      "original": "ನಾಲಿಗೆ",
+      "propuesta": "ವಿಂಡೋ ಬ್ಲೈಂಡ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 82,
+      "original": "ದಿಂಬು",
+      "propuesta": "ಸಮೋಸಾ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 83,
+      "original": "ಸ್ಕ್ಯಾನರ್",
+      "propuesta": "ಪ್ಲಾನರ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 84,
+      "original": "ಚಿಕಿತ್ಸಾಲಯ",
+      "propuesta": "ಫೋರ್ಕ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 85,
+      "original": "ಮೊಟಾರ್ ಸೈಕಲ್",
+      "propuesta": "ಶಿಲಾಗುಹೆ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 86,
+      "original": "ತೋಟಗಾರ",
+      "propuesta": "ಮದುವೆ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 87,
+      "original": "ಲುಂಗಿ",
+      "propuesta": "ತಿಮಿಂಗಿಲ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 88,
+      "original": "ಕಬಡ್ಡಿ",
+      "propuesta": "ಹಲ್ಲು ಜೋಡಣೆ ತಜ್ಞ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 89,
+      "original": "ಚಾಕ್",
+      "propuesta": "ಹುಲ್ಲುಗಾವಲು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 90,
+      "original": "ಮೊನ್ನೆ",
+      "propuesta": "ಸ್ವಾಗತ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 91,
+      "original": "ನೀರು",
+      "propuesta": "ವಿಶ್ವಕೋಶ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 92,
+      "original": "ಹುಟ್ಟುಹಬ್ಬ",
+      "propuesta": "ಪ್ರಮಾಣಪತ್ರ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 93,
+      "original": "ಬರೆಯುವುದು",
+      "propuesta": "ಚುರೋ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 94,
+      "original": "ತಣ್ಣಗೆ",
+      "propuesta": "ಡೈನೋಸಾರ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 95,
+      "original": "ವೀಣೆ",
+      "propuesta": "ರೋಬೋಟ್ ವ್ಯಾಕ್ಯೂಮ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 96,
+      "original": "ಹತ್ತು",
+      "propuesta": "ಬಾತ್‌ಟಬ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 97,
+      "original": "ಗುಲಾಬಿ",
+      "propuesta": "ಮರುದ್ಯಾನ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 98,
+      "original": "ಕಾಡುಹಂದಿ",
+      "propuesta": "ಧ್ರುವಪ್ರಭೆ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 99,
+      "original": "ಕೋಳಿ",
+      "propuesta": "ಖಡ್ಗಮೃಗ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 100,
+      "original": "ಜೀರುಂಡೆ",
+      "propuesta": "ಹುರಿದ ತರಕಾರಿಗಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 101,
+      "original": "ಅನಾನಸ್",
+      "propuesta": "ಚರಣ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 102,
+      "original": "ಹೀರೆಕಾಯಿ",
+      "propuesta": "ಜೇಡ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 103,
+      "original": "ಚಹಾ",
+      "propuesta": "ಊಟದ ಮೇಜು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 104,
+      "original": "ಹೆಂಡತಿ",
+      "propuesta": "ಬಿಲ್ಲುಗಾರಿಕೆ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 105,
+      "original": "ಕೆನ್ನೆ",
+      "propuesta": "ಮ್ಯಾಕರೋನಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 106,
+      "original": "ಕಂಬಳಿ",
+      "propuesta": "ಗಾಜು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 107,
+      "original": "ವೈಫೈ",
+      "propuesta": "ಸ್ನೋಬೋರ್ಡಿಂಗ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 108,
+      "original": "ದವಾಖಾನೆ",
+      "propuesta": "ವಿಮಾನ ನಿಲ್ದಾಣ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 109,
+      "original": "ಹೆಲಿಕಾಪ್ಟರ್",
+      "propuesta": "ಒಳಾಂಗಣ ಕ್ರೀಡಾಂಗಣ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 110,
+      "original": "ಕಮ್ಮಾರ",
+      "propuesta": "ಬಟ್ಟೆಯ ಕಪಾಟು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 111,
+      "original": "ಕುರ್ಥಿ",
+      "propuesta": "ಹೋಮ್‌ವರ್ಕ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 112,
+      "original": "ಕುಸ್ತಿ",
+      "propuesta": "ಜಾಂಬಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 113,
+      "original": "ಮಾರ್ಕರ್",
+      "propuesta": "ಆಯುರ್ವೇದ ಔಷಧದಂಗಡಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 114,
+      "original": "ನಂತರ",
+      "propuesta": "ಬೀದಿ ಮಾರುಕಟ್ಟೆ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 115,
+      "original": "ಮಣ್ಣು",
+      "propuesta": "ಕೊಕ್ಕರೆ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 116,
+      "original": "ಈದ್",
+      "propuesta": "ಕಸ್ಟರ್ಡ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 117,
+      "original": "ತೆಗೆದುಕೊಳ್ಳುವುದು",
+      "propuesta": "ಕ್ಲಾರಿನೆಟ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 118,
+      "original": "ಗಿಡ್ಡ",
+      "propuesta": "ವಿವರಣಾ ಚಿತ್ರ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 119,
+      "original": "ಮೃದಂಗ",
+      "propuesta": "ವಿಡಿಯೋಗ್ರಾಫರ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 120,
+      "original": "ಹನ್ನೆರಡು",
+      "propuesta": "ವಾಶ್‌ಬೇಸಿನ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 121,
+      "original": "ಬೆಳ್ಳಿ",
+      "propuesta": "ರಾಸ್ಪ್‌ಬೆರಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 122,
+      "original": "ಖಡ್ಗಮೃಗ",
+      "propuesta": "ಶವದ ಜಾಗರಣೆ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 123,
+      "original": "ಕೊಕ್ಕರೆ",
+      "propuesta": "ಪಿಕಪ್ ಟ್ರಕ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 124,
+      "original": "ಚೇಳು",
+      "propuesta": "ಬ್ಯಾಸ್ಕೆಟ್‌ಬಾಲ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 125,
+      "original": "ರಾಮಫಲ",
+      "propuesta": "ಮಫಿನ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 126,
+      "original": "ತೊಂಡೆಕಾಯಿ",
+      "propuesta": "ಬಾತುಕೋಳಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 127,
+      "original": "ಇಡ್ಲಿ",
+      "propuesta": "ಕ್ರೇಫಿಶ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 128,
+      "original": "ಮಗಳು",
+      "propuesta": "ಹುಲಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 129,
+      "original": "ರೆಪ್ಪೆ",
+      "propuesta": "ಕುಂಬಳಕಾಯಿ ಸೂಪ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 130,
+      "original": "ಮಲಗುವ ಕೋಣೆ",
+      "propuesta": "ಕ್ರೀಡಾ ಕೇಂದ್ರ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 131,
+      "original": "ಅಪ್ಲಿಕೇಶನ್",
+      "propuesta": "ಹಿಮಗಡ್ಡೆಯ ಪರ್ವತ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 132,
+      "original": "ಮೈದಾನ",
+      "propuesta": "ಪ್ರಶಸ್ತಿ ಸಮಾರಂಭ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 133,
+      "original": "ದೋಣಿ",
+      "propuesta": "ಐಸ್ ಟೀ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 134,
+      "original": "ಮಾಣಿಗ",
+      "propuesta": "ಹಿಮಪದರ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 135,
+      "original": "ಸ್ಕರ್ಟ್",
+      "propuesta": "ಹೋಸ್ ಪೈಪ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 136,
+      "original": "ಕ್ಯಾರಂ",
+      "propuesta": "ಮಿಡತೆ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 137,
+      "original": "ಮನೆಕೆಲಸ",
+      "propuesta": "ಮುಷ್ಟಿ ಗವಸು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 138,
+      "original": "ತಿಂಗಳು",
+      "propuesta": "ಯುಕಲೇಲೆ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 139,
+      "original": "ಮರಳು",
+      "propuesta": "ಹಾಟ್ ಡಾಗ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 140,
+      "original": "ಜಾತ್ರೆ",
+      "propuesta": "ಹಣ್ಣಿನ ಸಾರ್‌ಬೆ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 141,
+      "original": "ಮಾರುವುದು",
+      "propuesta": "ಎಮ್ಮೆ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 142,
+      "original": "ತಗ್ಗು",
+      "propuesta": "ಲ್ಯಾಕ್ರಾಸ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 143,
+      "original": "ಕ್ಲಾರಿನೆಟ್",
+      "propuesta": "ಗೆದ್ದಲು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 144,
+      "original": "ಹದಿನಾಲ್ಕು",
+      "propuesta": "ಮೈಕ್ರೋವೇವ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 145,
+      "original": "ಕೇಸರಿ",
+      "propuesta": "ಕ್ಲಿನಿಕ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 146,
+      "original": "ಸಿಂಹ",
+      "propuesta": "ಹಾಸ್ಟೆಲ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 147,
+      "original": "ಗಿಡುಗ",
+      "propuesta": "ವಿದ್ಯುತ್ಕಾಂತ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 148,
+      "original": "ಸೀಬೆಹಣ್ಣು",
+      "propuesta": "ಸ್ಕ್ಯಾನರ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 149,
+      "original": "ದೊಣ್ಣೆಮೆಣಸಿನಕಾಯಿ",
+      "propuesta": "ಕ್ಯಾಮಮೈಲ್ ಚಹಾ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 150,
+      "original": "ಬೋಂಡಾ",
+      "propuesta": "ಪರ್ಯಾಯ ದ್ವೀಪ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 151,
+      "original": "ಅಜ್ಜಿ",
+      "propuesta": "ಹಂದಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 152,
+      "original": "ಕಾಲು",
+      "propuesta": "ಟರ್ಕಿ ಮಾಂಸ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 153,
+      "original": "ಶೌಚಾಲಯ",
+      "propuesta": "ರೈತ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 154,
+      "original": "ಸಂದೇಶ",
+      "propuesta": "ಜೀಬ್ರಾ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 155,
+      "original": "ಟ್ಯಾಕ್ಸಿ",
+      "propuesta": "ಟೇಕ್ವಾಂಡೋ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 156,
+      "original": "ಪತ್ರಕರ್ತ",
+      "propuesta": "ವಕೀಲ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 157,
+      "original": "ಶೂ",
+      "propuesta": "ಮಾವಿನಹಣ್ಣು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 158,
+      "original": "ನಡಿಗೆ",
+      "propuesta": "ವೀಕ್ಷಣಾಲಯ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 159,
+      "original": "ಅಧ್ಯಾಯ",
+      "propuesta": "ಲಾಟೀನು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 160,
+      "original": "ದಶಕ",
+      "propuesta": "ಪೆನ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 161,
+      "original": "ಹಿಮ",
+      "propuesta": "ಡಿಶ್‌ವಾಶರ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 162,
+      "original": "ದೇವತೆ",
+      "propuesta": "ಮೊಸರು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 163,
+      "original": "ಏಳುವುದು",
+      "propuesta": "ಚಿರತೆ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 164,
+      "original": "ಹಗುರ",
+      "propuesta": "ನಿಯತಕಾಲಿಕೆ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 165,
+      "original": "ಕೀಬೋರ್ಡು",
+      "propuesta": "ಮೊಲ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 166,
+      "original": "ಹದಿನಾರು",
+      "propuesta": "ಹಸಿರು ನಿಂಬೆ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 167,
+      "original": "ಬೆಳ್ಳಿಯ ಬಣ್ಣ",
+      "propuesta": "ಕಿತ್ತಳೆ ಸೋಡಾ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 168,
+      "original": "ಚೀತಾ",
+      "propuesta": "ಬಿರುಗಾಳಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 169,
+      "original": "ರಣಹದ್ದು",
+      "propuesta": "ಬಜ್ರಿಗಾರ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 170,
+      "original": "ಅಂಜೂರ",
+      "propuesta": "ದುಂಬಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 171,
+      "original": "ಕ್ಯಾರೆಟ್",
+      "propuesta": "ಸೂರ್ಯ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 172,
+      "original": "ಅವಲಕ್ಕಿ",
+      "propuesta": "ಪೇರಳೆ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 173,
+      "original": "ದೊಡ್ಡಪ್ಪ",
+      "propuesta": "ದಿಕ್ಸೂಚಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 174,
+      "original": "ಉಗುರು",
+      "propuesta": "ತುಂಬಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 175,
+      "original": "ಮಂಚ",
+      "propuesta": "ದಾದಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 176,
+      "original": "ಪಿನ್",
+      "propuesta": "ಸಮುದ್ರ ಅನಿಮೋನ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 177,
+      "original": "ಲಾರಿ",
+      "propuesta": "ಕ್ಲ್ಯಾಮ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 178,
+      "original": "ಗಾಯಕ",
+      "propuesta": "ಕಲ್ಲಂಗಡಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 179,
+      "original": "ಸ್ಯಾಂಡಲ್",
+      "propuesta": "ಹಾರ್ಡ್ ಡಿಸ್ಕ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 180,
+      "original": "ಡೈವಿಂಗ್",
+      "propuesta": "ಸೂಪರ್‌ಮಾರ್ಕೆಟ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 181,
+      "original": "ಪ್ರಶ್ನೆ",
+      "propuesta": "ರೆಕಾರ್ಡರ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 182,
+      "original": "ನಿಮಿಷ",
+      "propuesta": "ದೂರದರ್ಶಕ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 183,
+      "original": "ನೆರಳು",
+      "propuesta": "ಜಾಮ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 184,
+      "original": "ಪೂಜೆ",
+      "propuesta": "ಸೂಟ್‌ಕೇಸ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 185,
+      "original": "ಓಡುವುದು",
+      "propuesta": "ಎಸ್ಪ್ರೆಸೊ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 186,
+      "original": "ನಿಧಾನ",
+      "propuesta": "ರೋಲರ್ ಸ್ಕೇಟ್ಸ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 187,
+      "original": "ಸಿತಾರ್",
+      "propuesta": "ಗುಡ್ಡ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 188,
+      "original": "ಹದಿನೆಂಟು",
+      "propuesta": "ನೊಣ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 189,
+      "original": "ಪಾಂಡಾ",
+      "propuesta": "ಸ್ಮಾರ್ಟ್‌ವಾಚ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 190,
+      "original": "ಒಣದ್ರಾಕ್ಷಿ",
+      "propuesta": "ಗೂಬೆ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 191,
+      "original": "ಮೂಲಂಗಿ",
+      "propuesta": "ಕಲಾ ಗ್ಯಾಲರಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 192,
+      "original": "ಚಪಾತಿ",
+      "propuesta": "ಮ್ಯಾಂಡರಿನ್ ಕಿತ್ತಳೆ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 193,
+      "original": "ದೊಡ್ಡಮ್ಮ",
+      "propuesta": "ಡೈವಿಂಗ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 194,
+      "original": "ಮೊಣಕೈ",
+      "propuesta": "ಉಪಗ್ರಹ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 195,
+      "original": "ಚಿತ್ರ",
+      "propuesta": "ಹೊಸ ವರ್ಷ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 196,
+      "original": "ವೀಡಿಯೊ",
+      "propuesta": "ಫ್ರೀಜರ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 197,
+      "original": "ಬುಲ್ಡೋಜರ್",
+      "propuesta": "ತೆಳು ಮಂಜು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 198,
+      "original": "ಸಂಗೀತಗಾರ",
+      "propuesta": "ಮಂಜುಗಡ್ಡೆ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 199,
+      "original": "ಹೆಲ್ಮೆಟ್",
+      "propuesta": "ಸಮುದ್ರ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 200,
+      "original": "ಮ್ಯಾರಥಾನ್",
+      "propuesta": "ಸಂಗೀತ ನಾಟಕ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 201,
+      "original": "ಪರಿಹಾರ",
+      "propuesta": "ಟ್ಯಾಬ್ಲೆಟ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 202,
+      "original": "ಕ್ಷಣ",
+      "propuesta": "ಕಂದು ಕರಡಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 203,
+      "original": "ಮಿಂಚು",
+      "propuesta": "ರಿಸೊಟ್ಟೋ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 204,
+      "original": "ನೈವೇದ್ಯ",
+      "propuesta": "ತೆಂಗಿನ ಮರ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 205,
+      "original": "ನಿಲ್ಲುವುದು",
+      "propuesta": "ಟೋಸ್ಟ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 206,
+      "original": "ಕಹಿ",
+      "propuesta": "ಕೇಕ್ ಅಂಗಡಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 207,
+      "original": "ಡ್ರಮ್",
+      "propuesta": "ಪೇಸ್ಟ್ರಿ ತಯಾರಕ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 208,
+      "original": "ಇಪ್ಪತ್ತು",
+      "propuesta": "ಹಿಮಕರಡಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 209,
+      "original": "ಕಾಂಗರೂ",
+      "propuesta": "ಕಂಪ್ಯೂಟರ್ ಮಾನಿಟರ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 210,
+      "original": "ಕರಬೂಜ",
+      "propuesta": "ಜೀನ್ಸ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 211,
+      "original": "ಹೂಕೋಸು",
+      "propuesta": "ತೇವಭೂಮಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 212,
+      "original": "ನಾನ್",
+      "propuesta": "ತೋಟ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 213,
+      "original": "ಅತ್ತೆ",
+      "propuesta": "ಸಿಹಿಗೆಣಸು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 214,
+      "original": "ಹಿಮ್ಮಡಿ",
+      "propuesta": "ಉಂಗುರ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 215,
+      "original": "ಚಾವಣಿ",
+      "propuesta": "ಜುಕೀನಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 216,
+      "original": "ಸ್ಪೀಕರ್",
+      "propuesta": "ಬರಹಗಾರ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 217,
+      "original": "ವ್ಯಾನ್",
+      "propuesta": "ತೋಳ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 218,
+      "original": "ವಕೀಲ",
+      "propuesta": "ಪಫರ್‌ಫಿಶ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 219,
+      "original": "ಕಾಲ್ಚೀಲ",
+      "propuesta": "ಕೀಬೋರ್ಡ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 220,
+      "original": "ಕರಾಟೆ",
+      "propuesta": "ಪಫಿನ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 221,
+      "original": "ಕವಿತೆ",
+      "propuesta": "ಫರ್ ಮರ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 222,
+      "original": "ಮಂಗಳವಾರ",
+      "propuesta": "ಶಿಲ್ಪಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 223,
+      "original": "ಮಂಜು",
+      "propuesta": "ಅನ್ವೇಷಕ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 224,
+      "original": "ರಂಗೋಲಿ",
+      "propuesta": "ಪ್ರೊಜೆಕ್ಟರ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 225,
+      "original": "ಕಲಿಸುವುದು",
+      "propuesta": "ಕ್ಯಾಲ್ಜೋನ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 226,
+      "original": "ಖಾರ",
+      "propuesta": "ನಕ್ಷತ್ರ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 227,
+      "original": "ರಾಗ",
+      "propuesta": "ಅನಾನಸ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 228,
+      "original": "ನಲವತ್ತು",
+      "propuesta": "ಈಜುಕೊಳ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 229,
+      "original": "ತೋಳ",
+      "propuesta": "ಅವೆನ್ಯೂ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 230,
+      "original": "ಚೆರ್ರಿ",
+      "propuesta": "ಪತ್ತೇದಾರ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 231,
+      "original": "ಸೋರೆಕಾಯಿ",
+      "propuesta": "ಹೊಲ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 232,
+      "original": "ಪುಳಿಯೋಗರೆ",
+      "propuesta": "ವಿದ್ಯಾರ್ಥಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 233,
+      "original": "ಅಳಿಯ",
+      "propuesta": "ಗೇಟ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 234,
+      "original": "ಕುತ್ತಿಗೆ",
+      "propuesta": "ದೋಣಿ ಕಟ್ಟೆ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 235,
+      "original": "ಮೆಟ್ಟಿಲು",
+      "propuesta": "ಉಣ್ಣೆ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 236,
+      "original": "ರೆಕಾರ್ಡರ್",
+      "propuesta": "ಸ್ಕ್ವಿಡ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 237,
+      "original": "ಅಗ್ನಿಶಾಮಕ ವಾಹನ",
+      "propuesta": "ಹಾರ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 238,
+      "original": "ವಾಸ್ತುಶಿಲ್ಪಿ",
+      "propuesta": "ಬೆಣ್ಣೆ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 239,
+      "original": "ಬೆಲ್ಟ್",
+      "propuesta": "ಕೊಂಬೆ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 240,
+      "original": "ತೈಕ್ವಾಂಡೋ",
+      "propuesta": "ಮೌಸ್ ಪ್ಯಾಡ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 241,
+      "original": "ಪ್ರಬಂಧ",
+      "propuesta": "ವಿಶ್ರಾಂತಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 242,
+      "original": "ಗುರುವಾರ",
+      "propuesta": "ಕೋನಮಾಪಕ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 243,
+      "original": "ಚಂಡಮಾರುತ",
+      "propuesta": "ಸ್ಟಾಪ್‌ವಾಚ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 244,
+      "original": "ಕೀರ್ತನೆ",
+      "propuesta": "ಕೆಫೆ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 245,
+      "original": "ಮುಚ್ಚುವುದು",
+      "propuesta": "ಸ್ವಯಂ ಭಾವಚಿತ್ರ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 246,
+      "original": "ಕೊಳಕು",
+      "propuesta": "ಸಾಮ್ರಾಟ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 247,
+      "original": "ಲಯ",
+      "propuesta": "ಸರೋವರ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 248,
+      "original": "ಅರವತ್ತು",
+      "propuesta": "ಮಹಾಗನಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 249,
+      "original": "ಅಳಿಲು",
+      "propuesta": "ಏಲಿಯನ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 250,
+      "original": "ನೆಲ್ಲಿಕಾಯಿ",
+      "propuesta": "ಟ್ಯೂಲಿಪ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 251,
+      "original": "ಪಡುವಲಕಾಯಿ",
+      "propuesta": "ಮಾರ್ಕರ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 252,
+      "original": "ಮೊಸರನ್ನ",
+      "propuesta": "ಮೋಡೆಮ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 253,
+      "original": "ಮೊಮ್ಮಗಳು",
+      "propuesta": "ಅಮೆರಿಕನ್ ಫುಟ್ಬಾಲ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 254,
+      "original": "ಬೆನ್ನು",
+      "propuesta": "ಹೊದಿಕೆ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 255,
+      "original": "ಕೀಲಿ",
+      "propuesta": "ಚೋರಿಜೋ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 256,
+      "original": "ಬ್ಯಾಟರಿ",
+      "propuesta": "ಟ್ಯೂನಾ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 257,
+      "original": "ಜಲಾಂತರ್ಗಾಮಿ",
+      "propuesta": "ಆಂಚೋವಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 258,
+      "original": "ಸಂಶೋಧಕ",
+      "propuesta": "ಅಡುಗೆ ಪಾತ್ರೆ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 259,
+      "original": "ಉಂಗುರ",
+      "propuesta": "ಮೊಳಕೆ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 260,
+      "original": "ಧ್ಯಾನ",
+      "propuesta": "ತೋಳುಕುರ್ಚಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 261,
+      "original": "ಗಣಿತ",
+      "propuesta": "ಕ್ಯಾಪ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 262,
+      "original": "ಶನಿವಾರ",
+      "propuesta": "ಕ್ರೀಮ್ ಸೂಪ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 263,
+      "original": "ಸಾಗರ",
+      "propuesta": "ಹಡಗು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 264,
+      "original": "ಅಳುವುದು",
+      "propuesta": "ವಿಲನ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 265,
+      "original": "ಕುರೂಪಿ",
+      "propuesta": "ವಿಂಡ್‌ಸರ್ಫಿಂಗ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 266,
+      "original": "ವೇದಿಕೆ",
+      "propuesta": "ಸಶಿಮಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 267,
+      "original": "ಎಂಬತ್ತು",
+      "propuesta": "ಕುರ್ಚಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 268,
+      "original": "ಹೆಗ್ಗಣ",
+      "propuesta": "ಬುರಿಟೋ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 269,
+      "original": "ಬಟಾಣಿ",
+      "propuesta": "ಪೇಸ್ಟ್ರಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 270,
+      "original": "ರಸಂ",
+      "propuesta": "ಆಪ್ ಕ್ಯಾಬ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 271,
+      "original": "ಮೇಣದಬತ್ತಿ",
+      "propuesta": "ಇಳಿಜಾರು ರೈಲು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 272,
+      "original": "ಕುದುರೆಗಾಡಿ",
+      "propuesta": "ಹ್ಯಾಂಗರ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 273,
+      "original": "ಕ್ಯಾಮೆರಾಮನ್",
+      "propuesta": "ಪ್ಯಾಡೆಲ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 274,
+      "original": "ಬಳೆ",
+      "propuesta": "ವಾಯುಭಾರಮಾಪಕ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 275,
+      "original": "ಬ್ಯಾಟ್",
+      "propuesta": "ರತ್ನ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 276,
+      "original": "ಭೂಗೋಳ",
+      "propuesta": "ಸ್ಟಿಂಗ್‌ರೇ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 277,
+      "original": "ರಜಾದಿನ",
+      "propuesta": "ದಪ್ಪ ಮೆಣಸಿನಕಾಯಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 278,
+      "original": "ಪರ್ಯಾಯ ದ್ವೀಪ",
+      "propuesta": "ಜಿಂಜರ್ ಏಲ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 279,
+      "original": "ಕುಣಿಯುವುದು",
+      "propuesta": "ಮೊಟ್ಟೆ ಭುರ್ಜಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 280,
+      "original": "ಸುಳ್ಳು",
+      "propuesta": "ಮೊಸಳೆ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 281,
+      "original": "ಕಲಾವಿದ",
+      "propuesta": "ಜೆಸಿಬಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 282,
+      "original": "ನೂರು",
+      "propuesta": "ಜರೀಗಿಡ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 283,
+      "original": "ಗೊರಿಲ್ಲಾ",
+      "propuesta": "ಮೆಟ್ರೋ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 284,
+      "original": "ಹುರಳಿಕಾಯಿ",
+      "propuesta": "ಸ್ಯಾಕ್ಸೋಫೋನ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 285,
+      "original": "ಸಾರು",
+      "propuesta": "ಚೆರಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 286,
+      "original": "ಟಾರ್ಚ್",
+      "propuesta": "ಕುರಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 287,
+      "original": "ಎತ್ತಿನಗಾಡಿ",
+      "propuesta": "ಜೋಡಿದೋಣಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 288,
+      "original": "ಅಂಗಡಿಕಾರ",
+      "propuesta": "ಬಾಲ್ಕನಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 289,
+      "original": "ಮಂಗಳಸೂತ್ರ",
+      "propuesta": "ಸ್ಕರ್ಟ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 290,
+      "original": "ನೆಟ್",
+      "propuesta": "ಜೀವಶಾಸ್ತ್ರಜ್ಞ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 291,
+      "original": "ವ್ಯಾಕರಣ",
+      "propuesta": "ಬೋರ್ಡ್ ಗೇಮ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 292,
+      "original": "ಫೆಬ್ರವರಿ",
+      "propuesta": "ಚೆಲ್ಲೊ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 293,
+      "original": "ಪ್ರಪಾತ",
+      "propuesta": "ಬಿಸಿನೀರಿನ ಚಿಲುಮೆ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 294,
+      "original": "ಗೆಲ್ಲುವುದು",
+      "propuesta": "ಕುಂಬಳಕಾಯಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 295,
+      "original": "ಕಠಿಣ",
+      "propuesta": "ರನ್ನಿಂಗ್ ಶೂ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 296,
+      "original": "ಕಾರ್ಯಕ್ರಮ",
+      "propuesta": "ಅಕ್ವೇರಿಯಂ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 297,
+      "original": "ಲಕ್ಷ",
+      "propuesta": "ಗುಳ್ಳೆನರಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 298,
+      "original": "ಒರಾಂಗುಟಾನ್",
+      "propuesta": "ಸ್ಯಾಂಡಲ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorSimilares",
+      "indice": 299,
+      "original": "ಕೇಸರಿ ಬಾತ್",
+      "propuesta": "ಮಿಲ್ಕ್‌ಶೇಕ್"
     }
   ],
-  "siguiente": [
-    "non_ios",
-    "impostorSimilares",
-    0
-  ]
+  "siguiente": null
 }
 <!-- AUDIT-END -->
