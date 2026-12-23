@@ -148,7 +148,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          239
+          251
         ]
       ]
     },
@@ -1603,12 +1603,40 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 237,
       "original": "한 라운드 동안 모든 문장을 ‘브로’로 끝내",
       "propuesta": "한 라운드 동안 모든 문장을 ‘야, 인마’로 끝내"
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "retos",
+      "indice": 242,
+      "original": "바닥에 엎어져 물고기처럼 퍼덕이며 ‘MAGIKAAAARP!’ 외쳐",
+      "propuesta": "바닥에 엎드려 물 밖에 나온 물고기처럼 퍼덕이며 ‘잉어킹!’이라고 외쳐"
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "retos",
+      "indice": 245,
+      "original": "너와 ----가 30초 윗몸일으키기. 이긴 사람이 진 사람에게 미션 준다.",
+      "propuesta": "너와 ----, 둘이 30초 동안 윗몸일으키기를 해. 이긴 사람이 진 사람에게 미션을 줘."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "retos",
+      "indice": 246,
+      "original": "너와 ----가 캣워크 대결. 더 못한 사람이 그룹이 정한 미션 수행.",
+      "propuesta": "너와 ----, 둘이 캣워크 대결을 해. 더 못한 사람이 그룹이 정한 미션을 수행해."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "retos",
+      "indice": 247,
+      "original": "바닥에 누워. ----이/가 ####0cm 높이에서 부드러운 물건을 빈 용기에 떨어뜨려 넣어 봐",
+      "propuesta": "바닥에 누워. ----에게 ####0cm 높이에서 부드러운 물건을 빈 용기에 떨어뜨려 넣게 해"
     }
   ],
   "siguiente": [
     "ios",
-    "retos",
-    240
+    "equipos",
+    0
   ]
 }
 <!-- AUDIT-END -->
