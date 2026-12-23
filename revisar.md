@@ -101,6 +101,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           413
         ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          74
+        ]
       ]
     },
     "non_ios": {}
@@ -693,12 +699,103 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 413,
       "original": "Kamu diundang ke party dan harus membawa 3 benda yang huruf depannya sama dengan huruf pertama namamu. Kamu bawa apa?",
       "propuesta": "Kamu diundang ke pesta dan harus membawa 3 benda yang huruf depannya sama dengan huruf pertama namamu. Kamu bawa apa?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 9,
+      "original": "Siapa yang paling mungkin ikut reality show?",
+      "propuesta": "Siapa yang paling mungkin ikut acara realitas?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 22,
+      "original": "Siapa yang paling mungkin paling kangen pasangannya?",
+      "propuesta": "Siapa yang kira-kira paling kangen pasangannya?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 24,
+      "original": "Siapa yang paling mungkin terobsesi sama jumlah like di media sosial?",
+      "propuesta": "Siapa yang paling mungkin terobsesi sama jumlah tanda suka di media sosial?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 26,
+      "original": "Siapa yang paling mungkin paling jago di ranjang?",
+      "propuesta": "Siapa yang kira-kira paling jago di ranjang?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 27,
+      "original": "Siapa yang paling mungkin paling payah di ranjang?",
+      "propuesta": "Siapa yang kira-kira paling payah di ranjang?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 35,
+      "original": "Siapa yang paling mungkin paling berisik di ranjang?",
+      "propuesta": "Siapa yang kira-kira paling berisik di ranjang?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 36,
+      "original": "Siapa yang paling mungkin paling jago oral?",
+      "propuesta": "Siapa yang kira-kira paling jago seks oral?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 42,
+      "original": "Siapa yang paling mungkin paling banyak seks minggu ini?",
+      "propuesta": "Siapa yang kira-kira paling banyak berhubungan seks minggu ini?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 44,
+      "original": "Siapa yang paling mungkin gagal total saat flirting? Kalau malam ini berhasil dapat gebetan, tunjuk dia lagi",
+      "propuesta": "Siapa yang paling mungkin gagal total saat merayu? Kalau malam ini berhasil dapat gebetan, dia berhak minta penilaian ulang"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 59,
+      "original": "Siapa yang paling mungkin nggak balas chat?",
+      "propuesta": "Siapa yang paling mungkin nggak balas pesan?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 61,
+      "original": "Siapa yang paling mungkin paling cepat selesai di ranjang?",
+      "propuesta": "Siapa yang kira-kira paling cepat selesai di ranjang?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 67,
+      "original": "Siapa yang paling mungkin paling telat kehilangan keperawanan/keperjakaannya?",
+      "propuesta": "Siapa yang paling mungkin kehilangan keperawanan atau keperjakaan paling akhir?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 69,
+      "original": "Siapa yang paling mungkin menamai anaknya dari karakter serial, film, atau video game?",
+      "propuesta": "Siapa yang paling mungkin menamai anaknya dari karakter serial, film, atau gim video?"
     }
   ],
   "siguiente": [
     "ios",
     "quienMasProbableFrases",
-    0
+    75
   ]
 }
 <!-- AUDIT-END -->
