@@ -142,6 +142,18 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           720
         ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
+        ]
       ]
     },
     "non_ios": {}
@@ -2316,11 +2328,130 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 716,
       "original": "Ég myndi aldrei kyssa neinn hérna.",
       "propuesta": "Ég myndi aldrei fara í sleik við neinn hérna."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "impostorComunes",
+      "indice": 10,
+      "original": "Gólfmotta",
+      "propuesta": "Gólfteppi"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "impostorComunes",
+      "indice": 202,
+      "original": "Björn",
+      "propuesta": "Svartbjörn"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "impostorComunes",
+      "indice": 230,
+      "original": "Lögregla",
+      "propuesta": "Lögreglumaður"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "impostorComunes",
+      "indice": 253,
+      "original": "Rugby",
+      "propuesta": "Rúgbí"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "impostorSimilares",
+      "indice": 10,
+      "original": "Teppalagt gólf",
+      "propuesta": "Dyramotta"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "impostorSimilares",
+      "indice": 49,
+      "original": "Flutningabíll",
+      "propuesta": "Sementbíll"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "impostorSimilares",
+      "indice": 55,
+      "original": "Snigill án skeljar",
+      "propuesta": "Brekkusnigill"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "impostorSimilares",
+      "indice": 75,
+      "original": "Skúffuskápur",
+      "propuesta": "Náttborð"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "impostorSimilares",
+      "indice": 89,
+      "original": "Savanna",
+      "propuesta": "Savanni"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "impostorSimilares",
+      "indice": 177,
+      "original": "Samloka",
+      "propuesta": "Hörpudiskur"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "impostorSimilares",
+      "indice": 199,
+      "original": "Haf",
+      "propuesta": "Lón"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "impostorSimilares",
+      "indice": 209,
+      "original": "Tölvuskjár",
+      "propuesta": "Sjónvarp"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "impostorSimilares",
+      "indice": 211,
+      "original": "Votlendi",
+      "propuesta": "Fen"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "impostorSimilares",
+      "indice": 230,
+      "original": "Leynilögreglumaður",
+      "propuesta": "Rannsóknarlögreglumaður"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "impostorSimilares",
+      "indice": 248,
+      "original": "Steineik",
+      "propuesta": "Beyki"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "impostorSimilares",
+      "indice": 270,
+      "original": "Einkabíll með bílstjóra",
+      "propuesta": "Hópferðabíll"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "impostorSimilares",
+      "indice": 287,
+      "original": "Katamaran",
+      "propuesta": "Tvíbytnubátur"
     }
   ],
   "siguiente": [
-    "ios",
-    "impostorComunes",
+    "non_ios",
+    "rules",
     0
   ]
 }
