@@ -170,6 +170,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           154
         ]
+      ],
+      "verdades": [
+        [
+          0,
+          182
+        ]
       ]
     }
   },
@@ -4007,6 +4013,412 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "ruta": "ios/game_data_km.json",
       "lista": "verdades",
       "indice": 179,
+      "original": "អ្នកមើល អាសអាភាស ទេ?",
+      "propuesta": "អ្នកមើលរឿងអាសអាភាសទេ?"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "verdades",
+      "indice": 1,
+      "original": "អ្នកនឹងរួមភេទជាមួយតួ គំនូរជីវចល មួយណា?",
+      "propuesta": "អ្នកនឹងរួមភេទជាមួយតួអង្គគំនូរជីវចលមួយណា?"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "verdades",
+      "indice": 2,
+      "original": "អ្នកបាត់ ព្រហ្មចារីភាព នៅអាយុប៉ុន្មាន ហើយជាមួយអ្នកណា?",
+      "propuesta": "អ្នករួមភេទលើកដំបូងនៅអាយុប៉ុន្មាន ហើយជាមួយអ្នកណា?"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "verdades",
+      "indice": 4,
+      "original": "តើអ្នកតែង តាមដានលួចលាក់ អ្នកណាតាម អនឡាញ?",
+      "propuesta": "តើអ្នកតែងលួចតាមដានអ្នកណាតាមអនឡាញ?"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "verdades",
+      "indice": 8,
+      "original": "អ្នកធ្លាប់ ការរួមភេទបីនាក់ ទេ? បើមិនធ្លាប់ ផឹក។ ប្រហែលវាជួយឱ្យអ្នកបានធ្វើម្តង។",
+      "propuesta": "អ្នកធ្លាប់រួមភេទបីនាក់ទេ? បើមិនធ្លាប់ ផឹក។ ប្រហែលវាជួយឱ្យអ្នកបានធ្វើម្តង។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "verdades",
+      "indice": 9,
+      "original": "អ្នកធ្លាប់ សុបិនសើម ទេ? ប្រាប់ពួកយើងមក។",
+      "propuesta": "អ្នកធ្លាប់សុបិនរឿងផ្លូវភេទរហូតដល់ឈានដល់ចំណុចកំពូលពេលគេងទេ? ប្រាប់ពួកយើងមក។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "verdades",
+      "indice": 11,
+      "original": "អ្នកធ្លាប់ ស្និទ្ធស្នាលជាមួយមនុស្សច្រើននាក់ក្នុងយប់តែមួយទេ?",
+      "propuesta": "អ្នកធ្លាប់ស្និទ្ធស្នាលជាមួយមនុស្សច្រើននាក់ក្នុងយប់តែមួយទេ?"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "verdades",
+      "indice": 18,
+      "original": "អ្នកធ្លាប់ ស្និទ្ធស្នាលជាមួយមនុស្សប៉ុន្មាននាក់?",
+      "propuesta": "អ្នកធ្លាប់ស្និទ្ធស្នាលជាមួយមនុស្សប៉ុន្មាននាក់?"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "verdades",
+      "indice": 24,
+      "original": "គ្រប់គ្នារត់ ម៉ារ៉ាតុង ៖ អ្នកណាទៅដល់មុន អ្នកណាស្ទើរខ្សោះសួត ហើយអ្នកណាបោក?",
+      "propuesta": "គ្រប់គ្នារត់ម៉ារ៉ាតុង៖ អ្នកណាទៅដល់មុន អ្នកណាហត់ស្ទើរដាច់ខ្យល់ ហើយអ្នកណាបន្លំ?"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "verdades",
+      "indice": 27,
+      "original": "តើប៉ុន្មានដងដែលអ្នកសម្រេចកាមដោយខ្លួនឯងក្នុងមួយថ្ងៃ?",
+      "propuesta": "អ្នកធ្លាប់សម្រេចកាមដោយខ្លួនឯងច្រើនបំផុតប៉ុន្មានដងក្នុងមួយថ្ងៃ?"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "verdades",
+      "indice": 30,
+      "original": "វីដេអូ អាសអាភាស ចម្លែកបំផុតដែលអ្នកធ្លាប់មើលគឺអ្វី?",
+      "propuesta": "វីដេអូអាសអាភាសចម្លែកបំផុតដែលអ្នកធ្លាប់មើលគឺអ្វី?"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "verdades",
+      "indice": 33,
+      "original": "កុកតែល សំណព្វរបស់អ្នកគឺអ្វី?",
+      "propuesta": "កុកតែលសំណព្វរបស់អ្នកគឺអ្វី?"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "verdades",
+      "indice": 34,
+      "original": "ការស្រមើស្រមៃ ផ្លូវភេទរបស់អ្នកគឺអ្វី?",
+      "propuesta": "ការស្រមើស្រមៃផ្លូវភេទរបស់អ្នកគឺអ្វី?"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "verdades",
+      "indice": 41,
+      "original": "ចំណូលចិត្តលាក់លៀម សម្ងាត់របស់អ្នកគឺអ្វី?",
+      "propuesta": "តើទម្លាប់ញៀនដែលអ្នកមិនហ៊ានប្រាប់គេគឺអ្វី?"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "verdades",
+      "indice": 45,
+      "original": "ការណាត់ជួប អាក្រក់បំផុតរបស់អ្នកគឺអ្វី? ហេតុអ្វី?",
+      "propuesta": "ការណាត់ជួបអាក្រក់បំផុតរបស់អ្នកគឺអ្វី? ហេតុអ្វី?"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "verdades",
+      "indice": 49,
+      "original": "កម្មវិធី ល្អបំផុត 3 ក្នុងទូរស័ព្ទអ្នកមានអ្វីខ្លះ?",
+      "propuesta": "កម្មវិធីល្អបំផុត 3 ក្នុងទូរស័ព្ទអ្នកមានអ្វីខ្លះ?"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "verdades",
+      "indice": 50,
+      "original": "តើពេលណាដែលអ្នកសម្រេចកាមដោយខ្លួនឯង?",
+      "propuesta": "លើកចុងក្រោយដែលអ្នកសម្រេចកាមដោយខ្លួនឯងគឺពេលណា?"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "verdades",
+      "indice": 52,
+      "original": "អ្នកត្រូវផឹកប៉ុន្មានកែវ ទើបព្រម ថើបបែបបារាំង ----?",
+      "propuesta": "អ្នកត្រូវផឹកប៉ុន្មានកែវ ទើបព្រមថើប ---- ដោយប្រើអណ្តាត?"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "verdades",
+      "indice": 54,
+      "original": "តាំងពីបាត់ ព្រហ្មចារីភាព មក យូរបំផុតដែលអ្នកមិនបានរួមភេទគឺប៉ុន្មាន?",
+      "propuesta": "តាំងពីរួមភេទលើកដំបូងមក តើអ្នកធ្លាប់មិនបានរួមភេទយូរបំផុតប៉ុន្មាន?"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "verdades",
+      "indice": 55,
+      "original": "អ្នកមិនបានទៅមើល បណ្ដាញសង្គម របស់ អតីតសង្សារ អស់ប៉ុន្មានហើយ?",
+      "propuesta": "អ្នកមិនបានទៅមើលបណ្ដាញសង្គមរបស់អតីតសង្សារអស់ប៉ុន្មានហើយ?"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "verdades",
+      "indice": 70,
+      "original": "អ្នកព្រម ការរួមភេទបីនាក់ ជាមួយមនុស្ស 2 នាក់នៅទីនេះទេ?",
+      "propuesta": "អ្នកព្រមរួមភេទបីនាក់ជាមួយមនុស្ស 2 នាក់នៅទីនេះទេ?"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "verdades",
+      "indice": 74,
+      "original": "អ្នកធ្លាប់ទិញ ឧបករណ៍ផ្លូវភេទ ទេ? មួយណា?",
+      "propuesta": "អ្នកធ្លាប់ទិញឧបករណ៍ផ្លូវភេទទេ? មួយណា?"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "verdades",
+      "indice": 78,
+      "original": "អ្នកធ្លាប់ចូល ការរួមភេទជាក្រុម ទេ? បើមិនធ្លាប់ អ្នកព្រមទេ?",
+      "propuesta": "អ្នកធ្លាប់រួមភេទជាក្រុមទេ? បើមិនធ្លាប់ អ្នកព្រមទេ?"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "verdades",
+      "indice": 79,
+      "original": "អ្នកធ្លាប់ទៅ ការណាត់ជួប ជាមួយមនុស្សដែលស្គាល់តាម អនឡាញ ទេ?",
+      "propuesta": "អ្នកធ្លាប់ទៅណាត់ជួបជាមួយមនុស្សដែលស្គាល់តាមអនឡាញទេ?"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "verdades",
+      "indice": 82,
+      "original": "អ្នកធ្លាប់ ការរួមភេទតាមទូរស័ព្ទ ទេ? បើធ្លាប់ ប្រាប់មក។ បើមិនធ្លាប់ ផឹក!",
+      "propuesta": "អ្នកធ្លាប់រួមភេទតាមទូរស័ព្ទទេ? បើធ្លាប់ ប្រាប់មក។ បើមិនធ្លាប់ ផឹក!"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "verdades",
+      "indice": 89,
+      "original": "អ្នកធ្លាប់ សុបិនសើម អំពីមនុស្សម្នាក់នៅទីនេះទេ?",
+      "propuesta": "អ្នកធ្លាប់សុបិនផ្លូវភេទអំពីមនុស្សម្នាក់នៅទីនេះ រហូតដល់ឈានដល់ចំណុចកំពូលពេលគេងទេ?"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "verdades",
+      "indice": 100,
+      "original": "បើអ្នកជា អាសអាភាស តារា អ្នកចង់មានឈ្មោះអ្វី?",
+      "propuesta": "បើអ្នកជាតារារឿងអាសអាភាស អ្នកចង់មានឈ្មោះហៅក្រៅអ្វី?"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "verdades",
+      "indice": 104,
+      "original": "រឿងក្លាហានបំផុតដែលអ្នកធ្លាប់ធ្វើនៅ ជប់លៀង គឺអ្វី?",
+      "propuesta": "រឿងក្លាហានបំផុតដែលអ្នកធ្លាប់ធ្វើនៅពិធីជប់លៀងគឺអ្វី?"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "verdades",
+      "indice": 108,
+      "original": "អ្វីជារឿងអាម៉ាស់បំផុតដែលយើងអាចរកឃើញក្នុង ប្រវត្តិស្វែងរក របស់អ្នក?",
+      "propuesta": "អ្វីជារឿងអាម៉ាស់បំផុតដែលយើងអាចរកឃើញក្នុងប្រវត្តិស្វែងរករបស់អ្នក?"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "verdades",
+      "indice": 111,
+      "original": "អ្វីធ្វើឱ្យអ្នក មានអារម្មណ៍ចង់រួមភេទ ជាងគេ?",
+      "propuesta": "អ្វីធ្វើឱ្យអ្នកមានអារម្មណ៍ចង់រួមភេទជាងគេ?"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "verdades",
+      "indice": 113,
+      "original": "របស់ចុងក្រោយដែលអ្នក ស្វែងរក ក្នុងទូរស័ព្ទគឺអ្វី?",
+      "propuesta": "តើអ្នកបានស្វែងរកអ្វីចុងក្រោយបំផុតក្នុងទូរស័ព្ទរបស់អ្នក?"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "verdades",
+      "indice": 115,
+      "original": "បើដឹងថា មេ ចាប់អារម្មណ៍ផ្លូវភេទលើអ្នក អ្នកធ្វើអ្វី?",
+      "propuesta": "បើដឹងថាមេអ្នកចាប់អារម្មណ៍លើអ្នក អ្នកធ្វើអ្វី?"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "verdades",
+      "indice": 117,
+      "original": "បើរកឃើញ ប្រដាប់រំញ័រ ក្នុងតុជាប់គ្រែម្តាយ អ្នកធ្វើអ្វី?",
+      "propuesta": "បើរកឃើញប្រដាប់រំញ័រក្នុងថតតុក្បែរគ្រែម្តាយ អ្នកធ្វើអ្វី?"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "verdades",
+      "indice": 118,
+      "original": "បើឃើញម្តាយនៅ ក្លឹបរាត្រី អ្នកធ្វើអ្វី?",
+      "propuesta": "បើឃើញម្តាយនៅក្លឹបរាត្រី អ្នកធ្វើអ្វី?"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "verdades",
+      "indice": 119,
+      "original": "បើផ្ញើរូបអាក្រាតចូល ក្រុម ថ្នាក់ ឬការងារដោយចៃដន្យ ហើយលុបមិនបាន អ្នកធ្វើអ្វី?",
+      "propuesta": "បើផ្ញើរូបអាក្រាតចូលក្រុមថ្នាក់ ឬការងារដោយចៃដន្យ ហើយលុបមិនបាន អ្នកធ្វើអ្វី?"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "verdades",
+      "indice": 128,
+      "original": "បើមានគេឱ្យ 20 លាន៛ ដើម្បី រាំដោះខោអាវ មុខមនុស្ស 100 នាក់ អ្នកធ្វើទេ?",
+      "propuesta": "បើមានគេឱ្យ 20 លាន៛ ដើម្បីរាំដោះខោអាវមុខមនុស្ស 100 នាក់ អ្នកធ្វើអ្វី?"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "verdades",
+      "indice": 134,
+      "original": "ផ្នែករាងកាយណាធ្វើឱ្យអ្នក មានអារម្មណ៍ចង់រួមភេទ ជាងគេ?",
+      "propuesta": "ផ្នែករាងកាយណាធ្វើឱ្យអ្នកមានអារម្មណ៍ចង់រួមភេទជាងគេ?"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "verdades",
+      "indice": 136,
+      "original": "អ្នកគិតយ៉ាងម៉េចអំពី ការរួមភេទបីនាក់?",
+      "propuesta": "អ្នកគិតយ៉ាងម៉េចអំពីការរួមភេទបីនាក់?"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "verdades",
+      "indice": 137,
+      "original": "អ្នកគិតថា ---- ចូលចិត្តអ្វីជាង៖ បញ្ចប់គ្រប់ប្រយោគដោយពាក្យជេរ ឬ អើក ក្នុងគ្រប់ប្រយោគ? ទាយខុស ផឹក។",
+      "propuesta": "អ្នកគិតថា ---- ចូលចិត្តអ្វីជាង៖ បញ្ចប់គ្រប់ប្រយោគដោយពាក្យជេរ ឬអើកក្នុងគ្រប់ប្រយោគ? ទាយខុស ផឹក។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "verdades",
+      "indice": 140,
+      "original": "អ្នកនឹងជ្រើស អំណាចពិសេស អ្វី?",
+      "propuesta": "អ្នកនឹងជ្រើសអំណាចពិសេសអ្វី?"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "verdades",
+      "indice": 142,
+      "original": "អ្នកចូលចិត្ត អាសអាភាស ប្រភេទណា?",
+      "propuesta": "អ្នកចូលចិត្តរឿងអាសអាភាសប្រភេទណា?"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "verdades",
+      "indice": 144,
+      "original": "ក្នុងក្រុម អ្នកណាឆ្លាត អ្នកណា សិចស៊ី ហើយអ្នកណាកំប្លែង?",
+      "propuesta": "ក្នុងក្រុម អ្នកណាឆ្លាត អ្នកណាស្អាត ហើយអ្នកណាកំប្លែង?"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "verdades",
+      "indice": 146,
+      "original": "អ្នកព្រមបែកពីដៃគូដើម្បីបាន 4 ពាន់លាន៛ ទេ?",
+      "propuesta": "អ្នកព្រមបែកពីដៃគូដើម្បីបាន 4 ពាន់លាន៛ទេ?"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "verdades",
+      "indice": 149,
+      "original": "បើអាចនិយាយអ្វីក៏បានទៅ មេ ដោយគ្មានផលវិបាក អ្នកនឹងនិយាយអ្វី?",
+      "propuesta": "បើអាចនិយាយអ្វីក៏បានទៅមេដោយគ្មានផលវិបាក អ្នកនឹងនិយាយអ្វី?"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "verdades",
+      "indice": 155,
+      "original": "បើ អតីតសង្សារ របស់អ្នកថត អាសអាភាស អ្នកមើលទេ?",
+      "propuesta": "បើអតីតសង្សាររបស់អ្នកថតរឿងអាសអាភាស អ្នកមើលទេ?"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "verdades",
+      "indice": 156,
+      "original": "បើអាច ការណាត់ជួប ជាមួយអ្នកលេងម្នាក់ អ្នកជ្រើសអ្នកណា?",
+      "propuesta": "បើអាចណាត់ជួបជាមួយអ្នកលេងម្នាក់ អ្នកជ្រើសអ្នកណា?"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "verdades",
+      "indice": 158,
+      "original": "បើត្រូវរស់ដោយខ្វះអារម្មណ៍មួយក្នុងប្រាំ អ្នកជ្រើសមួយណា?",
+      "propuesta": "បើត្រូវរស់ដោយខ្វះឥន្ទ្រីយារម្មណ៍មួយក្នុងចំណោមប្រាំ អ្នកនឹងជ្រើសបាត់មួយណា?"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "verdades",
+      "indice": 161,
+      "original": "បើអាចដាក់ឈ្មោះកូនអ្វីក៏បានលើពិភពលោក អ្នកជ្រើសអ្វី?",
+      "propuesta": "បើត្រូវដាក់ឈ្មោះកូនតាមឈ្មោះទីកន្លែងណាមួយនៅលើពិភពលោក អ្នកនឹងជ្រើសឈ្មោះអ្វី?"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "verdades",
+      "indice": 163,
+      "original": "បើទទួល 4,000 ៛ សម្រាប់មនុស្សម្នាក់ៗដែលអ្នកធ្លាប់ ស្និទ្ធស្នាលជាមួយ ឥឡូវអ្នកអាចទិញអ្វីបាន?",
+      "propuesta": "បើទទួល 4,000៛ សម្រាប់មនុស្សម្នាក់ៗដែលអ្នកធ្លាប់ស្និទ្ធស្នាលជាមួយ ឥឡូវអ្នកអាចទិញអ្វីបាន?"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "verdades",
+      "indice": 164,
+      "original": "បើអ្នកមាន Guinness ពិភពលោក កំណត់ត្រា មួយ វានឹងជាកំណត់ត្រាអ្វី?",
+      "propuesta": "បើអ្នកមានកំណត់ត្រាពិភពលោក Guinness មួយ វានឹងជាកំណត់ត្រាអ្វី?"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "verdades",
+      "indice": 165,
+      "original": "អ្នកព្រមញ៉ាំ កន្លាត មួយដើម្បីបាន 1.2 លាន៛ ទេ? តម្លៃទាបបំផុតដែលអ្នកព្រមគឺប៉ុន្មាន?",
+      "propuesta": "អ្នកព្រមញ៉ាំកន្លាតមួយដើម្បីបាន 1.2 លាន៛ទេ? តម្លៃប៉ុន្មានទើបអ្នកព្រម?"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "verdades",
+      "indice": 166,
+      "original": "អ្នកចូលចិត្តទទួល ការរួមភេទតាមរន្ធគូថ ទេ?",
+      "propuesta": "អ្នកចូលចិត្តឱ្យគេរួមភេទជាមួយអ្នកតាមរន្ធគូថទេ?"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "verdades",
+      "indice": 169,
+      "original": "អ្នកធ្លាប់ត្រូវគេចាប់បានពេលមើល អាសអាភាស ទេ?",
+      "propuesta": "អ្នកធ្លាប់ត្រូវគេចាប់បានពេលមើលរឿងអាសអាភាសទេ?"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "verdades",
+      "indice": 171,
+      "original": "អ្នកធ្លាប់សម្រេចកាមដោយខ្លួនឯងដោយប្រើរូប អតីតសង្សារ ទេ?",
+      "propuesta": "អ្នកធ្លាប់សម្រេចកាមដោយខ្លួនឯងដោយប្រើរូបអតីតសង្សារទេ?"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "verdades",
+      "indice": 172,
+      "original": "បើដៃគូអ្នកជា អាសអាភាស តារាសម្ដែង អ្នកមានបញ្ហាទេ?",
+      "propuesta": "បើដៃគូអ្នកជាតារាសម្ដែងរឿងអាសអាភាស អ្នកមានបញ្ហាទេ?"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "verdades",
+      "indice": 175,
+      "original": "ការរួមភេទនៅទីសាធារណៈធ្វើឱ្យអ្នក មានអារម្មណ៍ចង់រួមភេទ ទេ?",
+      "propuesta": "ការរួមភេទនៅទីសាធារណៈធ្វើឱ្យអ្នកមានអារម្មណ៍រំភើបផ្លូវភេទទេ?"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "verdades",
+      "indice": 176,
+      "original": "អ្នកព្រមសាក់មុខ ---- លើខ្លួនដើម្បីបាន 200 លាន៛ ទេ?",
+      "propuesta": "អ្នកព្រមសាក់រូបមុខ ---- លើខ្លួនដើម្បីបាន 200 លាន៛ទេ?"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "verdades",
+      "indice": 181,
+      "original": "គ្រប់គ្នាទៅ ជប់លៀង ៖ អ្នកណាគេងលក់មុន អ្នកណាពុលស្រា ហើយអ្នកណាដេកជាមួយម្ចាស់ផ្ទះ?",
+      "propuesta": "គ្រប់គ្នាទៅជប់លៀង៖ អ្នកណាគេងលក់មុន អ្នកណាសន្លប់ដោយសារស្រា ហើយអ្នកណារួមភេទជាមួយអ្នករៀបចំពិធី?"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "verdades",
+      "indice": 182,
       "original": "អ្នកមើល អាសអាភាស ទេ?",
       "propuesta": "អ្នកមើលរឿងអាសអាភាសទេ?"
     }
