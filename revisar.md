@@ -124,7 +124,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          479
+          599
         ]
       ]
     },
@@ -2825,12 +2825,201 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 479,
       "original": "Ποτέ δεν έχω δει την ίδια ταινία δεύτερη φορά επειδή δεν την κατάλαβα με την πρώτη.",
       "propuesta": "Ποτέ δεν έχω χρειαστεί να δω μια ταινία δεύτερη φορά για να την καταλάβω."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "yoNuncaFrases",
+      "indice": 498,
+      "original": "Ποτέ δεν έχω κρατήσει dildo στα χέρια μου.",
+      "propuesta": "Ποτέ δεν έχω κρατήσει ψεύτικο πέος στα χέρια μου."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "yoNuncaFrases",
+      "indice": 501,
+      "original": "Ποτέ δεν είχα φιλική σχέση που να περιλαμβάνει και σεξ.",
+      "propuesta": "Ποτέ δεν είχα φίλο ή φίλη με τον οποίο ή την οποία έκανα και σεξ."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "yoNuncaFrases",
+      "indice": 503,
+      "original": "Ποτέ δεν έχω δει υγρό όνειρο με κάποιον που είναι εδώ.",
+      "propuesta": "Ποτέ δεν έχω δει ερωτικό όνειρο με οργασμό για κάποιον που είναι εδώ."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "yoNuncaFrases",
+      "indice": 504,
+      "original": "Ποτέ δεν έχω τρομάξει ότι προέκυψε ανεπιθύμητη εγκυμοσύνη.",
+      "propuesta": "Ποτέ δεν έχω τρομάξει επειδή νόμιζα ότι προέκυψε ανεπιθύμητη εγκυμοσύνη."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "yoNuncaFrases",
+      "indice": 505,
+      "original": "Ποτέ δεν είχα γείτονα που τον ήξερα τέλεια από τους θορύβους του αλλά όχι από το όνομά του.",
+      "propuesta": "Ποτέ δεν είχα γείτονα που ήξερα τέλεια από τους θορύβους του, αλλά δεν ήξερα το όνομά του."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "yoNuncaFrases",
+      "indice": 507,
+      "original": "Δεν είχα ποτέ διαφωνία συγκατοίκησης για το ποιος πρέπει να βγάλει τα σκουπίδια.",
+      "propuesta": "Ποτέ δεν έχω τσακωθεί με συγκάτοικο για το ποιος θα βγάλει τα σκουπίδια."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "yoNuncaFrases",
+      "indice": 510,
+      "original": "Ποτέ δεν είχα λίστα τραγουδιών με όνομα που θα ντρεπόμουν να δείξω.",
+      "propuesta": "Ποτέ δεν είχα λίστα τραγουδιών με τίτλο που θα ντρεπόμουν να δείξω."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "yoNuncaFrases",
+      "indice": 512,
+      "original": "Ποτέ δεν έχω κάνει σχέση πάνω από έναν χρόνο.",
+      "propuesta": "Ποτέ δεν έχω μείνει σε σχέση πάνω από έναν χρόνο."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "yoNuncaFrases",
+      "indice": 514,
+      "original": "Ποτέ δεν έχω τελειώσει ολόκληρη γόμα.",
+      "propuesta": "Ποτέ δεν έχω χρησιμοποιήσει μια γόμα μέχρι να τελειώσει."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "yoNuncaFrases",
+      "indice": 516,
+      "original": "Ποτέ δεν έχω την πέσει σε κάποιον για πλάκα και τελικά να πάει καλύτερα απ’ όσο περίμενα.",
+      "propuesta": "Ποτέ δεν έχω πέσει σε κάποιον για πλάκα και τελικά τα έχω πάει καλύτερα απ’ όσο περίμενα."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "yoNuncaFrases",
+      "indice": 517,
+      "original": "Ποτέ δεν έχω παίξει ukulele.",
+      "propuesta": "Ποτέ δεν έχω παίξει γιουκαλίλι."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "yoNuncaFrases",
+      "indice": 537,
+      "original": "Ποτέ δεν έχω πάρει προφυλακτικό από τους γονείς μου.",
+      "propuesta": "Ποτέ δεν έχω χρησιμοποιήσει προφυλακτικό των γονιών μου."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "yoNuncaFrases",
+      "indice": 545,
+      "original": "Ποτέ δεν έχω χρησιμοποιήσει sex toy.",
+      "propuesta": "Ποτέ δεν έχω χρησιμοποιήσει ερωτικό βοήθημα."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "yoNuncaFrases",
+      "indice": 554,
+      "original": "Ποτέ δεν έχω δει κάτι να το λένε «μουσακά» και έχω σκεφτεί ότι αυτό θα έπρεπε να είναι έγκλημα.",
+      "propuesta": "Ποτέ δεν έχω δει να αποκαλούν κάτι «μουσακά» και σκεφτεί ότι αυτό θα έπρεπε να είναι έγκλημα."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "yoNuncaFrases",
+      "indice": 555,
+      "original": "Ποτέ δεν έχω δει gay porn.",
+      "propuesta": "Ποτέ δεν έχω δει γκέι πορνό."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "yoNuncaFrases",
+      "indice": 557,
+      "original": "Δεν έχω δει ποτέ περίληψη ταινίας γιατί ήμουν πολύ τεμπέλης να την δω ολόκληρη.",
+      "propuesta": "Ποτέ δεν έχω δει περίληψη μιας ταινίας επειδή βαριόμουν να τη δω ολόκληρη."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "yoNuncaFrases",
+      "indice": 564,
+      "original": "Ποτέ δεν έχω ξαναταφτιάξει με πρώην.",
+      "propuesta": "Ποτέ δεν έχω ξανασμίξει με τον ή την πρώην μου."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "yoNuncaFrases",
+      "indice": 567,
+      "original": "Ποτέ δεν έχω κάνει προξενιό σε φίλο.",
+      "propuesta": "Ποτέ δεν έχω βοηθήσει έναν φίλο να βρει κάποιον για φάσωμα."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "yoNuncaFrases",
+      "indice": 570,
+      "original": "Ποτέ δεν έχω πει ψέματα σε νέο σύντροφο για το πόση εμπειρία έχω στο σεξ.",
+      "propuesta": "Ποτέ δεν έχω πει ψέματα σε νέο σύντροφο για τις προηγούμενες σεξουαλικές μου εμπειρίες."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "yoNuncaFrases",
+      "indice": 576,
+      "original": "Ποτέ δεν έχω κλέψει το φλερτ ενός φίλου μου.",
+      "propuesta": "Ποτέ δεν έχω φασωθεί με κάποιον που φλέρταρε ένας φίλος μου."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "yoNuncaFrases",
+      "indice": 579,
+      "original": "Ποτέ δεν έχω φλερτάρει επίτηδες μόνο για να πάρω κάτι.",
+      "propuesta": "Ποτέ δεν έχω κάνει ερωτικά παιχνίδια με κάποιον μόνο και μόνο για να κερδίσω κάτι."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "yoNuncaFrases",
+      "indice": 580,
+      "original": "Ποτέ δεν έχω κάνει σεξ με παρθένο άτομο.",
+      "propuesta": "Ποτέ δεν έχω κάνει σεξ με κάποιον που δεν είχε ξανακάνει σεξ."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "yoNuncaFrases",
+      "indice": 582,
+      "original": "Ποτέ δεν έχω κάνει σεξ ενώ υπήρχαν άλλοι πολύ κοντά — η γάτα μετράει.",
+      "propuesta": "Ποτέ δεν έχω κάνει σεξ ενώ υπήρχαν κι άλλοι τριγύρω (η γάτα μετράει)."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "yoNuncaFrases",
+      "indice": 584,
+      "original": "Ποτέ δεν έχω κάνει σεξ σε ιεραποστολικό.",
+      "propuesta": "Ποτέ δεν έχω κάνει σεξ στην ιεραποστολική στάση."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "yoNuncaFrases",
+      "indice": 590,
+      "original": "Ποτέ δεν έχω κάνει σεξ με τον/την καλύτερό/ή μου φίλο/η.",
+      "propuesta": "Ποτέ δεν έχω κάνει σεξ με τον κολλητό ή την κολλητή μου."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "yoNuncaFrases",
+      "indice": 593,
+      "original": "Ποτέ δεν έχω κρατήσει για πάντα κάτι που μου είχαν δανείσει.",
+      "propuesta": "Ποτέ δεν έχω ιδιοποιηθεί κάτι που μου είχαν δανείσει."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "yoNuncaFrases",
+      "indice": 596,
+      "original": "Ποτέ δεν έχω μετανιώσει με ποιον έχασα την παρθενιά μου.",
+      "propuesta": "Ποτέ δεν έχω μετανιώσει για το άτομο με το οποίο έχασα την παρθενιά μου."
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    480
+    600
   ]
 }
 <!-- AUDIT-END -->
