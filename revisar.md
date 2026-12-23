@@ -174,7 +174,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          639
+          720
         ]
       ]
     },
@@ -3092,12 +3092,75 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 636,
       "original": "Мен эч качан эксим менен саякатка чыккан эмесмин",
       "propuesta": "Мен эч качан мурунку сүйүктүүм менен саякатка чыккан эмесмин"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "yoNuncaFrases",
+      "indice": 641,
+      "original": "Мен эч качан менден 10 жылдан ашык жаш айырмасы бар адам менен жакындашкан эмесмин",
+      "propuesta": "Мен эч качан жашы меникинен 10 жылдан ашык айырмаланган адам менен жакындашкан эмесмин"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "yoNuncaFrases",
+      "indice": 642,
+      "original": "Мен эч качан менден 5 жылдан ашык жаш айырмасы бар адам менен жакындашкан эмесмин",
+      "propuesta": "Мен эч качан жашы меникинен 5 жылдан ашык айырмаланган адам менен жакындашкан эмесмин"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "yoNuncaFrases",
+      "indice": 658,
+      "original": "Мен эч качан досумдун экси менен жакындашкан же секс кылган эмесмин",
+      "propuesta": "Мен эч качан досумдун мурунку сүйүктүүсү менен жакындашкан же секс кылган эмесмин"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "yoNuncaFrases",
+      "indice": 659,
+      "original": "Мен эч качан көтүмдү ушунчалык катуу сүрткөн эмесмин: кагаз айрылып, манжам ануска тийип кеткен эмес",
+      "propuesta": "Мен эч качан көтүмдү ушунчалык катуу сүртүп, кагаз айрылып, манжам ануска тийип кеткен эмес"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "yoNuncaFrases",
+      "indice": 665,
+      "original": "Мен эч качан жансыз буюм менен мастурбация кылган эмесмин",
+      "propuesta": "Мен эч качан мастурбацияга арналбаган буюм менен мастурбация кылган эмесмин"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "yoNuncaFrases",
+      "indice": 683,
+      "original": "Мен эч качан көчүп жашаган эмесмин",
+      "propuesta": "Мен эч качан башка үйгө көчүп көргөн эмесмин"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "yoNuncaFrases",
+      "indice": 690,
+      "original": "Мен эч качан эксим менен кайра кошулууну ойлонгон эмесмин",
+      "propuesta": "Мен эч качан мурунку сүйүктүүм менен кайра кошулууну ойлонгон эмесмин"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "yoNuncaFrases",
+      "indice": 701,
+      "original": "Мен эч качан өзүмдүн провокациялуу сүрөтүмдү тарткан эмесмин",
+      "propuesta": "Мен эч качан өзүмдү атайын азгырыктуу позада сүрөткө тарткан эмесмин"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "yoNuncaFrases",
+      "indice": 707,
+      "original": "Мен эч качан эксим менен секс кылган эмесмин",
+      "propuesta": "Мен эч качан мурунку сүйүктүүм менен секс кылган эмесмин"
     }
   ],
   "siguiente": [
     "ios",
-    "yoNuncaFrases",
-    640
+    "impostorComunes",
+    0
   ]
 }
 <!-- AUDIT-END -->
