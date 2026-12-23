@@ -2187,7 +2187,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 86,
       "original": "Eg havi ongantíð av misgáum like'að eina gamla mynd, meðan eg stalkeraði onkran",
-      "propuesta": "Eg havi ongantíð av misgáum dámt eina gamla mynd, meðan eg lúri eftir onkrum á netinum"
+      "propuesta": "Eg havi ongantíð av misgáum dámt eina gamla mynd, meðan eg lúrdi eftir onkrum á netinum"
     },
     {
       "ruta": "ios/game_data_fo.json",
@@ -5582,7 +5582,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 86,
       "original": "Eg havi ongantíð av misgáum like'að eina gamla mynd, meðan eg stalkeraði onkran",
-      "propuesta": "Eg havi ongantíð av misgáum dámt eina gamla mynd, meðan eg lúri eftir onkrum á netinum"
+      "propuesta": "Eg havi ongantíð av misgáum dámt eina gamla mynd, meðan eg lúrdi eftir onkrum á netinum"
     },
     {
       "ruta": "non_ios/game_data_fo.json",
