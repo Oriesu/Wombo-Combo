@@ -112,6 +112,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           133
         ]
+      ],
+      "preferencias": [
+        [
+          0,
+          145
+        ]
       ]
     },
     "non_ios": {}
@@ -1355,11 +1361,200 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 133,
       "original": "Chi è più probabile che torni con l'ex?",
       "propuesta": "Chi pensate che torni con l'ex?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "preferencias",
+      "indice": 2,
+      "original": "Bere uno shot dall'ombelico peloso di qualcuno o baciare con la lingua una persona senza denti?",
+      "propuesta": "Bere un cicchetto dall'ombelico peloso di qualcuno o baciare con la lingua una persona senza denti?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "preferencias",
+      "indice": 3,
+      "original": "Cambiare sesso ogni volta che starnutisci o non riuscire a distinguere un neonato da un cupcake?",
+      "propuesta": "Cambiare sesso ogni volta che starnutisci o non riuscire a distinguere un neonato da un tortino?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "preferencias",
+      "indice": 5,
+      "original": "Mangiare porridge tutti i giorni per un anno o sbattere il mignolo del piede contro un mobile ogni giorno per 3 mesi?",
+      "propuesta": "Mangiare pappa d'avena tutti i giorni per un anno o sbattere il mignolo del piede contro un mobile ogni giorno per 3 mesi?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "preferencias",
+      "indice": 11,
+      "original": "Mettere per sbaglio like a una vecchia foto dell'ex o mandare per sbaglio una foto nuda nel gruppo WhatsApp del lavoro?",
+      "propuesta": "Mettere per sbaglio un like a una vecchia foto dell'ex o mandare per sbaglio una tua foto di nudo nel gruppo WhatsApp del lavoro?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "preferencias",
+      "indice": 35,
+      "original": "Pisciare addosso ogni volta che ridi o cagarti addosso ogni volta che ti spaventi?",
+      "propuesta": "Pisciarti addosso ogni volta che ridi o cagarti addosso ogni volta che ti spaventi?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "preferencias",
+      "indice": 40,
+      "original": "Ti serve una batteria per vivere: preferisci 4 ore di autonomia o autonomia infinita ma una vita massima di 50 anni?",
+      "propuesta": "Ti serve una batteria per vivere: preferisci 4 ore di autonomia o un'autonomia infinita, ma vivere solo fino a 50 anni?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "preferencias",
+      "indice": 41,
+      "original": "Non lavarti mai più o non masturbarti mai più?",
+      "propuesta": "Non farti mai più la doccia o non masturbarti mai più?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "preferencias",
+      "indice": 42,
+      "original": "Non cambiarti i vestiti per un mese o non lavarti per un mese?",
+      "propuesta": "Portare gli stessi vestiti per un mese o non farti la doccia per un mese?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "preferencias",
+      "indice": 48,
+      "original": "Non bere mai più alcol o arrivare ubriaco/a a ogni colloquio di lavoro della tua vita?",
+      "propuesta": "Non bere mai più alcol o arrivare ubriaco/a a ogni colloquio di lavoro per il resto della vita?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "preferencias",
+      "indice": 53,
+      "original": "Preferiresti dormire otto ore in dieci minuti, ma svegliarti gridando \"Sono un tostapane!\" ininterrottamente per i successivi trenta minuti, o non aver mai bisogno di dormire, ma dover restare sdraiato immobile come un manichino per due ore ogni giorno?",
+      "propuesta": "Dormire otto ore in soli dieci minuti, ma al risveglio urlare 'Sono un tostapane!' per mezz'ora, o non aver mai bisogno di dormire ma dover stare in piedi immobile come un manichino per due ore al giorno?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "preferencias",
+      "indice": 54,
+      "original": "Essere in grado di diventare invisibile quando vuoi, ma i tuoi vestiti sono ancora visibili, o essere in grado di camminare attraverso i muri, ma suonare un allarme mentre lo fai?",
+      "propuesta": "Poter diventare invisibile quando vuoi, ma con i vestiti ancora visibili, o poter attraversare i muri facendo scattare un allarme ogni volta?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "preferencias",
+      "indice": 55,
+      "original": "Essere in grado di tornare indietro nel tempo di cinque minuti una volta al giorno, ma avere una gallina che ti insegue per le successive 24 ore, o essere in grado di fermare il tempo cinque minuti al giorno, ma rimanere completamente nudo?",
+      "propuesta": "Poter riavvolgere il tempo di cinque minuti una volta al giorno ma farti inseguire da una gallina per le 24 ore successive, o poter fermare il tempo per cinque minuti al giorno perdendo ogni volta tutti i peli del corpo?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "preferencias",
+      "indice": 56,
+      "original": "Essere in grado di volare, ma solo alla velocità di una persona che cammina, o essere in grado di teletrasportarsi, ma apparire sempre vestito da pollo?",
+      "propuesta": "Poter volare, ma solo alla velocità di chi cammina, o teletrasportarti ovunque, ma arrivare sempre con un costume da pollo?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "preferencias",
+      "indice": 57,
+      "original": "Che ogni volta che entri in una stanza suona la musica del circo o che ogni volta che esci tutti i presenti applaudono con sollievo?",
+      "propuesta": "Far partire la musica del circo ogni volta che entri in una stanza o far applaudire tutti per il sollievo ogni volta che esci?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "preferencias",
+      "indice": 58,
+      "original": "Che ogni volta che starnutisci ti cadono i pantaloni o che ogni volta che sbadigli urli come una capra?",
+      "propuesta": "Farti cadere i pantaloni ogni volta che starnutisci o urlare come una capra ogni volta che sbadigli?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "preferencias",
+      "indice": 61,
+      "original": "Essere trascinato/a in una conga ogni volta che esci di casa o svegliarti ogni giorno con 'Sarà perché ti amo'?",
+      "propuesta": "Essere trascinato/a in un trenino di sconosciuti ogni volta che esci di casa o svegliarti ogni giorno con 'Sarà perché ti amo'?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "preferencias",
+      "indice": 72,
+      "original": "Farti pisciare addosso o vomitare addosso?",
+      "propuesta": "Farti pisciare addosso o farti vomitare addosso?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "preferencias",
+      "indice": 79,
+      "original": "Avere come nuovo capo un ex che ti odia o una persona che prendevi in giro a scuola e che ti odia altrettanto?",
+      "propuesta": "Avere come nuovo capo un ex che ti odia o una persona che bullizzavi a scuola e che ti odia altrettanto?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "preferencias",
+      "indice": 81,
+      "original": "Far andare a letto il tuo partner con il tuo migliore amico/a o con qualcuno della tua famiglia?",
+      "propuesta": "Far andare a letto il tuo partner con il tuo migliore amico o la tua migliore amica, oppure con qualcuno della tua famiglia?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "preferencias",
+      "indice": 87,
+      "original": "Preferiresti che la tua ombra tentasse di ucciderti tre volte al giorno, o subiresti tu stesso una torsione testicolare?",
+      "propuesta": "Avere un'ombra che tenta di ucciderti tre volte al giorno o subire una torsione testicolare?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "preferencias",
+      "indice": 108,
+      "original": "Essere un senzatetto felice in una città progressista o essere Hitler due anni prima del suo suicidio?",
+      "propuesta": "Essere una persona senza fissa dimora felice in una grande città o essere Hitler due anni prima del suo suicidio?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "preferencias",
+      "indice": 114,
+      "original": "Poter pisciare solo da sdraiato/a o dover compilare un modulo e passare un'ora dal notaio ogni volta che vuoi fare sesso?",
+      "propuesta": "Poter pisciare solo da sdraiato/a o dover compilare un modulo e passare un'ora in un ufficio pubblico ogni volta che vuoi fare sesso?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "preferencias",
+      "indice": 124,
+      "original": "Piegare 10 lenzuola con gli angoli ogni giorno o mangiare 10 fette biscottate a colazione senza poter bere niente?",
+      "propuesta": "Piegare 10 lenzuola con gli angoli ogni giorno o mangiare 10 cracker secchissimi a colazione senza poter bere niente?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "preferencias",
+      "indice": 127,
+      "original": "Dover parlare sempre usando un pupazzo a mano o avere come unico partner una bambola gonfiabile di silicone?",
+      "propuesta": "Dover parlare sempre tramite una marionetta da mano o avere come unico partner una bambola erotica di silicone?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "preferencias",
+      "indice": 128,
+      "original": "Dover indossare un costume da dinosauro ad ogni colloquio di lavoro o presentarsi ad ogni matrimonio vestito da clown?",
+      "propuesta": "Indossare un costume da dinosauro a ogni colloquio di lavoro o presentarti vestito/a da pagliaccio a ogni matrimonio?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "preferencias",
+      "indice": 129,
+      "original": "Avere un bombo gigante che ti orbita intorno come la Luna tutto il tempo o dover recuperare le chiavi di casa dall'ano di un cavallo ogni volta che vuoi uscire?",
+      "propuesta": "Avere un bombo che ti gira intorno come la Luna tutto il tempo o dover recuperare le chiavi di casa dall'ano di un cavallo ogni volta che vuoi uscire?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "preferencias",
+      "indice": 143,
+      "original": "Vivere in un mondo senza porno o in un mondo dove una volta all'anno c'è la Purga?",
+      "propuesta": "Vivere in un mondo senza porno o in un mondo in cui una volta all'anno si svolge la notte del giudizio come nel film?"
     }
   ],
   "siguiente": [
     "ios",
-    "preferencias",
+    "verdades",
     0
   ]
 }
