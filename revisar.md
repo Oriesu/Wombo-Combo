@@ -198,6 +198,18 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           283
         ]
+      ],
+      "equipos": [
+        [
+          0,
+          128
+        ]
+      ],
+      "beber": [
+        [
+          0,
+          87
+        ]
       ]
     }
   },
@@ -3547,11 +3559,641 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 270,
       "original": "1ラウンドの間、誰かに気づかれず写真を撮る。成功したらその人が2口、バレたら自分が2口",
       "propuesta": "1ラウンドの間、他のプレイヤー1人に気づかれないようにその人の写真を撮って。成功したら撮られた人が2口、バレたら自分が2口飲む"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 0,
+      "original": "----、自分のチームの独身者1人につき1口飲んで",
+      "propuesta": "----、自分のチームで恋人がいない人1人につき1口飲んで"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 2,
+      "original": "----、チーム次第だ。チーム内に画面が割れたり傷だらけのスマホが1台あるごとに1口",
+      "propuesta": "----、チーム次第だ。チーム内で画面が割れているか傷ついているスマホ1台につき1口飲んで"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 3,
+      "original": "----、10秒で同じ文字から始まる国を5つ言って。成功したら相手チームの負け、失敗したら自分のチームの負け。",
+      "propuesta": "----、10秒以内に同じ文字から始まる国名を5つ言って。成功したら相手チームが負け、失敗したら自分のチームが負ける。"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 5,
+      "original": "----、頭の高さからコインをグラスへ投げ入れて。3回以内に入れば相手チームの負け、入らなければ自分のチームの負け。",
+      "propuesta": "----、頭の高さからコインをグラスに投げ入れて。チャンスは3回。入れば相手チームが負け、3回とも外したら自分のチームが負ける。"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 6,
+      "original": "----、自分のチームの誰かとお互いにキスしてもいいと思ったら、キスをすれば自分のチームの勝ち。パスするなら自分のチームの負け。",
+      "propuesta": "----、同じチームの誰かとお互いに同意して唇にキスをしたら、君たちのチームが勝ち。どちらかがパスしたらこのラウンドは負け。"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 8,
+      "original": "----、自分のチームは「自分がグラスを空ける」か「他の全員が1口ずつ飲む」か選ぶ。本当の仲間が分かる",
+      "propuesta": "----、自分のチームは、君がグラスを空にするか、他のチームメイト全員が1口ずつ飲むか選ぶ。本当の仲間が分かるぞ"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 9,
+      "original": "----、チーム全員で五十音を逆順に、一人一音ずつ言う。誰かが間違えたら自分のチームの負け。成功したら相手チームの負け。",
+      "propuesta": "----、自分のチームで五十音を逆順に、一人一音ずつ言って。誰かが間違えたら自分のチームが負け、最後の「あ」まで言えたら相手チームが負ける。"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 10,
+      "original": "----、チーム全員1分間完全に沈黙。誰かが話したら自分のチームの負け。全員が黙っていられたら相手チームの負け。",
+      "propuesta": "----、自分のチームは1分間静かにしていよう。誰かが話したら自分のチームが負け、誰も話さなければ相手チームが負ける。"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 11,
+      "original": "----、相手チームの1人に目を閉じてもらい、渡した物を3つ手触りで当ててもらおう。1つでも外したら相手チームの負け。全部当てたら自分のチームの負け。",
+      "propuesta": "----、相手チームの1人を選んで。目を閉じてもらい、渡した3つの物を手触りだけで当ててもらおう。1つでも間違えたらその人のチームが負け、全部正解なら自分のチームが負ける。"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 13,
+      "original": "両チームが交互に個人的ではない質問を出し合う。最初に答えられなかったチームが負け。",
+      "propuesta": "両チームが交互に個人的な内容ではない質問を出し合う。最初に答えられなかったチームがこのラウンドに負ける。"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 14,
+      "original": "両チームで個人的な質問を出し合う。一番気まずい質問をしたチームが勝ち。質問にはちゃんと答えること。",
+      "propuesta": "両チームが交互に個人的な質問を出し合い、答える。一番気まずい質問をしたチームがこのラウンドの勝ち。"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 15,
+      "original": "一番最近ネット通販を利用した人がいるチームが負け。",
+      "propuesta": "一番最近ネット通販で買い物をした人のチームがこのラウンドに負ける。"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 16,
+      "original": "一番背が低い人がいるチームが負け。",
+      "propuesta": "一番背が低い人のチームがこのラウンドに負ける。"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 17,
+      "original": "各チーム1人がショットを飲む。空のグラスを逆さに置き、指を乗せてその周りを5周。",
+      "propuesta": "各チームから1人選んでショットを飲んでもらう。飲み終えたらグラスを逆さに置き、指を1本乗せてグラスの周りを5周する。一番早かった人の勝ち。"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 18,
+      "original": "各チームは****の対決に参加する代表者を1人選びます。",
+      "propuesta": "各チームは****の対決に出る代表を1人選んで。"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 19,
+      "original": "各チームは****の対決に参加する代表者を1人選びます。",
+      "propuesta": "各チームは****の対決に出る代表を1人選んで。"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 20,
+      "original": "各チームは****の対決に参加する代表者を1人選びます。",
+      "propuesta": "各チームは****の対決に出る代表を1人選んで。"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 21,
+      "original": "各チームは****の対決に参加する代表者を1人選びます。",
+      "propuesta": "各チームは****の対決に出る代表を1人選んで。"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 22,
+      "original": "各チームは****の対決に参加する代表者を1人選びます。",
+      "propuesta": "各チームは****の対決に出る代表を1人選んで。"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 23,
+      "original": "各チームは****の対決に参加する代表者を1人選びます。",
+      "propuesta": "各チームは****の対決に出る代表を1人選んで。"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 24,
+      "original": "各チームは****の対決に参加する代表者を1人選びます。",
+      "propuesta": "各チームは****の対決に出る代表を1人選んで。"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 25,
+      "original": "各チームは****の対決に参加する代表者を1人選びます。",
+      "propuesta": "各チームは****の対決に出る代表を1人選んで。"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 26,
+      "original": "各チームは****の対決に参加する代表者を1人選びます。",
+      "propuesta": "各チームは****の対決に出る代表を1人選んで。"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 27,
+      "original": "各チームは****の対決に参加する代表者を1人選びます。",
+      "propuesta": "各チームは****の対決に出る代表を1人選んで。"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 28,
+      "original": "各チームは****の対決に参加する代表者を1人選びます。",
+      "propuesta": "各チームは****の対決に出る代表を1人選んで。"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 29,
+      "original": "各チームは****の対決に参加する代表者を1人選びます。",
+      "propuesta": "各チームは****の対決に出る代表を1人選んで。"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 30,
+      "original": "各チームは****の対決に参加する代表者を1人選びます。",
+      "propuesta": "各チームは****の対決に出る代表を1人選んで。"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 31,
+      "original": "各チームは****の対決に参加する代表者を1人選びます。",
+      "propuesta": "各チームは****の対決に出る代表を1人選んで。"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 32,
+      "original": "各チームは****の対決に参加する代表者を1人選びます。",
+      "propuesta": "各チームは****の対決に出る代表を1人選んで。"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 33,
+      "original": "各チームは****の対決に参加する代表者を1人選びます。",
+      "propuesta": "各チームは****の対決に出る代表を1人選んで。"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 34,
+      "original": "各チームは****の対決に参加する代表者を1人選びます。",
+      "propuesta": "各チームは****の対決に出る代表を1人選んで。"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 35,
+      "original": "各チームは****の対決に参加する代表者を1人選びます。",
+      "propuesta": "各チームは****の対決に出る代表を1人選んで。"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 36,
+      "original": "各チームは****の対決に参加する代表者を1人選びます。",
+      "propuesta": "各チームは****の対決に出る代表を1人選んで。"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 37,
+      "original": "各チームは****の対決に参加する代表者を1人選びます。",
+      "propuesta": "各チームは****の対決に出る代表を1人選んで。"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 38,
+      "original": "各チームは****の対決に参加する代表者を1人選びます。",
+      "propuesta": "各チームは****の対決に出る代表を1人選んで。"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 39,
+      "original": "各チームは****の対決に参加する代表者を1人選びます。",
+      "propuesta": "各チームは****の対決に出る代表を1人選んで。"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 40,
+      "original": "各チームは****の対決に参加する代表者を1人選びます。",
+      "propuesta": "各チームは****の対決に出る代表を1人選んで。"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 41,
+      "original": "各チームは****の対決に参加する代表者を1人選びます。",
+      "propuesta": "各チームは****の対決に出る代表を1人選んで。"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 42,
+      "original": "各チームは****の対決に参加する代表者を1人選びます。",
+      "propuesta": "各チームは****の対決に出る代表を1人選んで。"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 43,
+      "original": "各チームは****の対決に参加する代表者を1人選びます。",
+      "propuesta": "各チームは****の対決に出る代表を1人選んで。"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 44,
+      "original": "各チームは****の対決に参加する代表者を1人選びます。",
+      "propuesta": "各チームは****の対決に出る代表を1人選んで。"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 45,
+      "original": "各チームは****の対決に参加する代表者を1人選びます。",
+      "propuesta": "各チームは****の対決に出る代表を1人選んで。"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 46,
+      "original": "各チームは****の対決に参加する代表者を1人選びます。",
+      "propuesta": "各チームは****の対決に出る代表を1人選んで。"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 47,
+      "original": "各チームは****の対決に参加する代表者を1人選びます。",
+      "propuesta": "各チームは****の対決に出る代表を1人選んで。"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 48,
+      "original": "各チームは****の対決に参加する代表者を1人選びます。",
+      "propuesta": "各チームは****の対決に出る代表を1人選んで。"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 49,
+      "original": "各チームは****の対決に参加する代表者を1人選びます。",
+      "propuesta": "各チームは****の対決に出る代表を1人選んで。"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 50,
+      "original": "各チームは****の対決に参加する代表者を1人選びます。",
+      "propuesta": "各チームは****の対決に出る代表を1人選んで。"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 51,
+      "original": "各チーム代表1人でファッションショー。ランウェイでのスタイルがいまいちだった人のチームが負け。",
+      "propuesta": "各チームから代表を1人選んでファッションショーを開催。ランウェイで一番ダサい歩き方をした人のチームがこのラウンドに負ける。"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 52,
+      "original": "各チーム代表1人を部屋の外へ。その間、各チームはメンバーの体のどこかに物を3つ隠す。代表は目隠しで2分以内に相手チームの物を探す。",
+      "propuesta": "各チームの代表1人が部屋の外へ出る。その間、残りのメンバーが自分のチームの誰かの服や体に物を3つ隠す。代表は目隠しをして、2分以内に相手チームの物を探す。より多く見つけたチームが勝ち。"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 54,
+      "original": "各チーム一番いい太ももの人を代表にして、20秒スクワット勝負。",
+      "propuesta": "各チームで一番立派な太ももを持つ人を代表に選ぶ。20秒間のスクワット対決で、より多くできた人が勝ち。"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 55,
+      "original": "各チーム代表1人で腕立て伏せ勝負。回数が少なかった人のチームが負け。",
+      "propuesta": "各チームから代表を1人選んで腕立て伏せ対決。回数が少なかった人のチームがこのラウンドに負ける。"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 56,
+      "original": "各チーム代表1人。グラスを満たしてから早飲み＋フリップカップ対決。",
+      "propuesta": "各チームから代表を1人選び、2人ともコップを満たす。先に飲み干し、指ではじいてコップを逆さにできた人が勝ち。"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 58,
+      "original": "各チーム、元恋人との一番ドラマチックな話を持つ人を代表にする。詳しく話して、より悲惨な話をした人が勝ち。",
+      "propuesta": "各チームから、元恋人との一番ドラマチックな話を持つ人を代表に選ぶ。2人が詳しく話し、より悲しい話をした人が勝ち。"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 59,
+      "original": "30秒で「飲む」に関係する歌詞がある曲をメモにできるだけ書く。曲数が少ないチームが負け。",
+      "propuesta": "各チームは30秒で、歌詞に「飲む」という言葉が入っている曲をできるだけ多く書き出す。曲数が少ないチームが負け。"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 62,
+      "original": "未読メッセージ数が一番多い人のいるチームが負け。",
+      "propuesta": "未読メッセージ数が一番多い人のチームがこのラウンドに負ける。"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 63,
+      "original": "一番年上の人がいるチームが勝ち。",
+      "propuesta": "一番年上の人のチームがこのラウンドの勝ち。"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 64,
+      "original": "今週一番睡眠時間が短かった人がいるチームが負け。",
+      "propuesta": "今週一番睡眠時間が短かった人のチームがこのラウンドに負ける。"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 66,
+      "original": "独身者が多いチームは自由な人生に乾杯して飲む",
+      "propuesta": "恋人がいない人が多いチームは自由な人生に乾杯して飲む"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 68,
+      "original": "服装に使われている色の種類が多いチームが勝ち。",
+      "propuesta": "メンバーの服装に使われている色の種類が多いチームが勝ち。"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 72,
+      "original": "元恋人の合計人数が多いチームが負け。",
+      "propuesta": "元恋人の合計人数が多いチームがこのラウンドに負ける。"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 74,
+      "original": "メガネかコンタクトの人が多いチームが負け。",
+      "propuesta": "メガネやコンタクトレンズを使っている人が多いチームがこのラウンドに負ける。"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 75,
+      "original": "TikTokへ投稿したことがある人が多いチームが負け。",
+      "propuesta": "TikTokに投稿したことがある人が多いチームがこのラウンドに負ける。"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 76,
+      "original": "動物のタトゥーが多いチームが負け。同数なら引き分け。",
+      "propuesta": "動物のタトゥーの合計数が多いチームがこのラウンドに負ける。同数なら引き分け。"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 78,
+      "original": "相手チームが曲を5曲書く。----は自分のチームから1人選び、その人が犬みたいに「ワン」だけで曲をハミング。2分で全部当てたら相手チームの負け、無理なら自分のチームの負け。",
+      "propuesta": "相手チームが5曲書き出す。----、自分のチームから1人選び、犬のように「ワン」という声だけで曲をハミングしてもらおう。2分以内に全曲当てたら相手チームが負け、当てられなかったら自分のチームが負ける。"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 79,
+      "original": "相手チームが4〜5文字の単語を5つこっそり書く。----は自分のチームから1人選び、その人がお尻で空中に文字を書く。2分で全部当てたら相手チームの負け、無理なら自分のチームの負け。",
+      "propuesta": "相手チームが4〜5文字の単語を5つこっそり書く。----、自分のチームから1人選び、お尻の動きで空中に文字を書いてもらおう。2分以内に全部当てたら相手チームが負け、当てられなかったら自分のチームが負ける。"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 84,
+      "original": "今の外気温をより近く当てたチームが勝ち。",
+      "propuesta": "現在の外気温をより正確に当てたチームが勝ち。"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 87,
+      "original": "Instagramに一番最近投稿した人のチームが負け。",
+      "propuesta": "Instagramへの投稿が一番最近だった人のチームがこのラウンドに負ける。"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 89,
+      "original": "この家のペットを最初になでた人のチームが勝ち。ペットがいなければ、今これを読んでる人をなでればOK。",
+      "propuesta": "この家のペットを最初になでた人のチームが勝ち。ペットがいなければ、今これを読んでる人をなでて。"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 91,
+      "original": "今週一番変な夢を見た人が内容を話す。その人のチームが勝ち。",
+      "propuesta": "今週一番変な夢を見た人がその内容を話す。その人のチームが勝ち。"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 94,
+      "original": "一番長く遠距離恋愛をした人のチームが勝ち。",
+      "propuesta": "一番長く遠距離恋愛をしたことがある人のチームが勝ち。"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 95,
+      "original": "全員が同じポーズをしたチーム自撮りを最初に撮れたチームが勝ち。",
+      "propuesta": "全員が同じ表情かポーズをした集合自撮りを最初に撮れたチームが勝ち。"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 96,
+      "original": "チーム内の2人を最初にキスさせたチームが勝ち。",
+      "propuesta": "チーム内の2人が最初に唇にキスし合ったチームが勝ち。"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 99,
+      "original": "ここにいない誰かと最初にビデオ通話をつなげた人のチームが勝ち。",
+      "propuesta": "ここにいない人と最初にビデオ通話をつなげた人のチームが勝ち。"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 100,
+      "original": "このゲームをやろうと言い出した天才、おめでとう。その人のチームはこのラウンドで自動的に勝利。",
+      "propuesta": "このゲームをやろうと提案した天才、おめでとう！ その人のチームがこのラウンドで自動的に勝利。"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 108,
+      "original": "1分で「飲む」に関係する歌詞がある曲をメモに多く書けたチームが勝ち。",
+      "propuesta": "各チームは1分で、歌詞に「飲む」という言葉が入っている曲をできるだけ多く書き出す。曲数が多いチームが勝ち。"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 112,
+      "original": "一番高そうなコーデの人がいるチームが勝ち。",
+      "propuesta": "一番高価な服装の人がいるチームが勝ち。"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 114,
+      "original": "今夜より前にWombo Comboを遊んだことがある人は手を挙げて。手が多いチームが勝ち。",
+      "propuesta": "今夜より前にWombo Comboを遊んだことがある人は手を挙げて。手を挙げた人が多いチームが勝ち。"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 116,
+      "original": "交互に相手チームへの悪口をクリエイティブに言う。同じ内容は禁止。ネタ切れしたチームが負け。",
+      "propuesta": "両チームが交互に、工夫を凝らして相手への悪口を言う。同じ内容は禁止。先にネタ切れしたチームがこのラウンドに負ける。"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 118,
+      "original": "交互に、遊びや飲み会をキャンセルする言い訳を言う。重複するかネタ切れしたチームが負け。",
+      "propuesta": "両チームが交互に遊びの約束をキャンセルする言い訳を言う。言い訳が重複するか思いつかなくなったチームがこのラウンドに負ける。"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 119,
+      "original": "2ラウンドの間、同じチームのメンバー同士で体に触れるのは禁止。触れたらそのチームはそのラウンドで負け。",
+      "propuesta": "次の2ラウンドは同じチームのメンバー同士が体に触れてはいけない。2人が触れ合ったら、そのチームがそのラウンドに負ける。"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 121,
+      "original": "明日の朝一番早いアラームを設定している人のチームが負け。",
+      "propuesta": "明日の朝、一番早い時刻にアラームを設定している人は誰？ その人のチームがこのラウンドに負ける。"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 122,
+      "original": "最後にトイレへ行った人のチームが負け。",
+      "propuesta": "最後にトイレに行った人のチームがこのラウンドに負ける。"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 123,
+      "original": "人数が多いチームは、その有利さを埋めるためにこのラウンドで負け。同じ人数なら引き分け。",
+      "propuesta": "一方のチームの人数が多い場合、人数差を調整するため、多いチームがこのラウンドに負ける。同人数なら引き分け。"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 126,
+      "original": "赤いものを身につけているプレイヤー1人につき、自分のチームに1点。点数が少ないチームが負け。",
+      "propuesta": "赤いものを身につけているプレイヤー1人につき、自分のチームに1ポイント。ポイントが少ないチームがこのラウンドに負ける。"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 127,
+      "original": "各チーム代表1人が氷を握り、溶けるまで耐える。先に手放した人のチームが負け。",
+      "propuesta": "各チームから代表を1人選び、氷を手に握って溶けるまで待つ。先に氷を手放した人のチームがこのラウンドに負ける。"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 128,
+      "original": "Valar Drinkghulis：2チームに分かれて向かい合い、リレー形式でグラスを空にする。先に全員飲み終えたチームがゲーム勝利",
+      "propuesta": "ヴァラー・ドリンクグリス：2チームで向かい合い、リレー形式でグラスを空にする。先に全員が飲み終えたチームがゲームの勝者！"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "beber",
+      "indice": 35,
+      "original": "サンダルを履いてる人が飲む",
+      "propuesta": "ビーチサンダルを履いている人が飲む"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "beber",
+      "indice": 57,
+      "original": "くせ毛の人は飲む",
+      "propuesta": "巻き毛の人が飲む"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "beber",
+      "indice": 63,
+      "original": "独身の人は飲む",
+      "propuesta": "恋人がいない人は飲む"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "beber",
+      "indice": 80,
+      "original": "金髪・明るい髪の人は飲む",
+      "propuesta": "金髪の人は飲む"
     }
   ],
   "siguiente": [
     "non_ios",
-    "equipos",
+    "yoNuncaFrases",
     0
   ]
 }
