@@ -208,7 +208,14 @@ No quedan dudas específicas documentadas que requieran una entrada independient
         ]
       ]
     },
-    "non_ios": {}
+    "non_ios": {
+      "rules": [
+        [
+          0,
+          32
+        ]
+      ]
+    }
   },
   "cambios": [
     {
@@ -14357,11 +14364,102 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 299,
       "original": "peesariranjoo fula",
       "propuesta": "milkshake"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "rules",
+      "indice": 1,
+      "original": "Sisaŋ i mu seducteur le ti. I be se ka i ñaa kiliŋ datugu moo doo ma i lafta a la; a ye i jaabi ni compliment ye. Ni a ma wo ke, a ye minni kiliŋ min",
+      "propuesta": "Sisaŋ i mu moo min be kanunteelu ñini le ti. I be se ka i ñaa kiliŋ datugu moo doo ma waati min i lafita a la; a ye i jaabi ni kuma diimaa ye. Ni a ma wo ke, a ye minni kiliŋ min."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "rules",
+      "indice": 3,
+      "original": "Siñaa fila tuloŋ kono, i be se ka moo were min i no na. Siñaa kiliŋ, i ka kan ka min moo were no na. Ni tuloŋ banna i ma o ke, i ka i koppo ban kiliŋ na",
+      "propuesta": "Siñaa fila tuloŋ kono, i be se ka moo were to a ka min i noo na. Siñaa kiliŋ, i ka kan ka min moo were noo na. Ni tuloŋ banna i ma o ke, i ka i koppo ban kiliŋ na."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "rules",
+      "indice": 5,
+      "original": "Lamini fila kɔnɔ i ka kan ka kuma, ka mankan gɛlɛn dɔ fɔ cogo jugu la i ka kan na ni laɲini ye.",
+      "propuesta": "Tour fila kono i ka kan ka kuma ka mankaŋ gelen doo fo cogo jaw la i ka kaŋ na, i yere fe."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "rules",
+      "indice": 8,
+      "original": "Tuloŋkeelaa toolu be i don fini kono min be i toro niŋ ka i ke nogoya. I sigi o cogo la fo tuloŋ labaŋ",
+      "propuesta": "Tuloŋkeelaa toolu be i don fini kono min be i tooro niŋ ka i ke maloya la. I sigi o cogo la fo tuloŋ labaŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "rules",
+      "indice": 12,
+      "original": "I ye Cupidon ye: tuloŋkeelaa fila sugandi ka olu ke teri-jugulu ye. Ni kiliŋ be min, too kiliŋ fana be min",
+      "propuesta": "I ye Cupidon ye: tuloŋkeelaa fila sugandi ka olu ke kanuñogolu ye. Ni kiliŋ be min, too kiliŋ fana be min."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "rules",
+      "indice": 13,
+      "original": "I ye group ka saoul officiel ye: ni i tour sera, minni kiliŋ min ka minni kiliŋ di moo were ma",
+      "propuesta": "I ye kafoo ka dolo mintigi caakiriŋ ye: ni i tour sera, minni kiliŋ min ka minni kiliŋ di moo were ma."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "rules",
+      "indice": 16,
+      "original": "Fo tuloŋ labaŋ, moo si kana taa toilet ni a ma a koppo ban",
+      "propuesta": "Fo tuloŋ labaŋ, moo si kana taa kabinee to ni a ma a kopoo ban."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "rules",
+      "indice": 20,
+      "original": "« Haa » ni « Hani » kana fo nin tuloŋo kono. Moo min be wo kumalu fo, a ye minni fula min",
+      "propuesta": "« Owo » ni « Ayi » kana fo nin tuloŋo kono. Moo min be wo kumalu fo, a ye minni fila min."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "rules",
+      "indice": 21,
+      "original": "Here te bi su: bee ka minni saba min",
+      "propuesta": "Here te moo jawolu ye: bee ka minni saba min."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "rules",
+      "indice": 24,
+      "original": "Ni joint be munu bi su, tour fila kono minni kiliŋ be ke bouffée kiliŋ ye. Ni joint te yen walima moo te sigareti min, a ka minnilu hake ke fila ye ☺️",
+      "propuesta": "Ni cannabis be yen bi su, tour fila kono minni kiliŋ be ke bouffée kiliŋ ye. Ni cannabis te yen walima moo te a min, a ka minnilu hake ke fila ye ☺️."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "rules",
+      "indice": 26,
+      "original": "Koppo doo laben ni i b'a fe feŋ min ye. Fo a be dafalen, tuloŋkeelaa bee ka min o koppo kiliŋ na",
+      "propuesta": "Kopoo doo laben ni i b'a fe feŋ min ye. Fo a be konofen soto la, tuloŋkeelaa bee ka min o kopoo kiliŋ na."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "rules",
+      "indice": 30,
+      "original": "Tuloŋkeelaa bee ka kuma bee kuma labaŋ segin. Labaŋ. Ni i filira, minni kiliŋ. Kiliŋ. A be jo ni moo doo ye a koppo ban kiliŋ na. Kiliŋ na",
+      "propuesta": "Tuloŋkeelaa bee ka kuma bee la dañe labaŋ segin. Labaŋ. Ni i filira, minni kiliŋ. Kiliŋ. A be jo ni moo doo ye a kopoo dafalen ban kiliŋ na. Dafalen."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "rules",
+      "indice": 32,
+      "original": "Tuloŋ kono, i be se ka tuloŋkeelaa were la défi ke i no la siña fila. Siña kiliŋ i ka kan ka défi ke tuloŋkeelaa were no la. Ni tuloŋ banna i ma a ke, alu be se ka i la juru sara",
+      "propuesta": "Tuloŋ kono, siñaa fila i be se ka tuloŋkeelaa were to a ka défi ke i noo na. Siñaa kiliŋ i ka kan ka défi ke tuloŋkeelaa were noo na. Ni tuloŋ banna i ma a ke, a toolu be se ka u monee bo i la."
     }
   ],
   "siguiente": [
     "non_ios",
-    "rules",
+    "frikiQuestions",
     0
   ]
 }
