@@ -162,7 +162,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          179
+          251
         ]
       ]
     },
@@ -1673,12 +1673,103 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 167,
       "original": "Фильмден бир сценаны туурап бер. Калгандар кайсы фильм экенин тапсын",
       "propuesta": "Фильмден бир көрүнүштү туурап бер. Калгандар кайсы фильм экенин тапсын"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "retos",
+      "indice": 182,
+      "original": "Сага акыркы чалган адамга чал",
+      "propuesta": "Акыркы жолу телефон аркылуу сүйлөшкөн адамыңа чал"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "retos",
+      "indice": 188,
+      "original": "WhatsAppтан бирөөгө эң мыкты оргазмыңды туурап voice message жөнөт",
+      "propuesta": "Ватсаптан бирөөгө эң мыкты оргазмыңды туурап үн билдирүүсүн жөнөт"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "retos",
+      "indice": 201,
+      "original": "Оң жагыңдагы оюнчу менен perreo/twerk бийле",
+      "propuesta": "Оң жагыңдагы оюнчу менен жамбашыңарды тийгизип реггетон бийлегиле"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "retos",
+      "indice": 202,
+      "original": "Реалдуу бир тилек айт. Оюн бүткөнгө чейин калгандар аны аткарганга аракет кылышат",
+      "propuesta": "Реалдуу бир тилек айт. Оюн бүткөнгө чейин калгандар аны аткарышы керек"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "retos",
+      "indice": 203,
+      "original": "---- романтикалуу түрдө үйлөнүү сунушун жаса",
+      "propuesta": "---- романтикалуу түрдө үйлөнүү сунушун айт"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "retos",
+      "indice": 207,
+      "original": "5 отжимание кылууга батынган оюнчунун астына жат",
+      "propuesta": "5 жолу колго таянып, жерден өйдө түртүлүп көнүгүү жасоого батынган оюнчунун астына жат"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "retos",
+      "indice": 211,
+      "original": "Галереяңдагы акыркы сүрөттү Instagramга жүктө",
+      "propuesta": "Галереяңдагы акыркы сүрөттү Инстаграмга жүктө"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "retos",
+      "indice": 222,
+      "original": "Instagramдан кокус бир стори тандап, мүмкүн болушунча окшош кылып өзүң да стори тарт. Байкашабы?",
+      "propuesta": "Инстаграмдан кокус бир стори тандап, мүмкүн болушунча окшош кылып өзүң да стори жарыяла. Байкашабы?"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "retos",
+      "indice": 228,
+      "original": "TikTokко «Macarena» ырдап жаткан видеоңду жүктө. Кийинки раундга чейин өчүрбө",
+      "propuesta": "Инстаграм Reels'ке «Макаренаны» ырдап жаткан видеоңду жүктө. Кийинки раундга чейин өчүрбө"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "retos",
+      "indice": 229,
+      "original": "Стулга чыгып, көкүрөгүңдү ур да, Tarzanдай кыйкыр",
+      "propuesta": "Стулга чыгып, көкүрөгүңдү ур да, Тарзандай кыйкыр"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "retos",
+      "indice": 237,
+      "original": "Бир раунд бардык сүйлөмүңдү «брат» деп бүтүр",
+      "propuesta": "Бир раунд бардык сүйлөмүңдү «брат» деген сөз менен бүтүр"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "retos",
+      "indice": 242,
+      "original": "Полго жатып, суудан чыккан балыктай туйлап «MAGIKAAAARP!» деп кыйкыр",
+      "propuesta": "Полго жатып, суудан чыккан балыктай туйлап «МАГИКААААРП!» деп кыйкыр"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "retos",
+      "indice": 246,
+      "original": "Сен жана ---- мода көрсөтмө кылгыла. Начар жасаган адам топ тандаган тапшырманы аткарат",
+      "propuesta": "Сен жана ---- модель болуп мода көргөзмөсүн өткөргүлө. Начар жасаган адам топ тандаган тапшырманы аткарат"
     }
   ],
   "siguiente": [
     "ios",
-    "retos",
-    180
+    "equipos",
+    0
   ]
 }
 <!-- AUDIT-END -->
