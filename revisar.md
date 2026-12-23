@@ -136,7 +136,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          125
+          251
         ]
       ]
     },
@@ -6862,12 +6862,873 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 125,
       "original": "Group kaw na person langai lata nna nanhte a wedding hpe act galaw u",
       "propuesta": "Hpung kaw na masha langai lata nna nan lahkawng a hkungran poi hpe madun mu."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 126,
+      "original": "Family group hta «nanhte grandparent rai na sai» ngu send u",
+      "propuesta": "Nta masha ni a Telegram hpung kaw «Nanhte ji ni rai na sai» ngu laika jaw u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 127,
+      "original": "Na ex hpe shi hpe miss galaw ai ngu send u",
+      "propuesta": "Moi nang hte tsawra lai wa sai wa hpe «Nang hpe shachyen nga nngai» ngu laika jaw u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 128,
+      "original": "Na ex hpe «Ngai hta chlamydia nga ai» ngu message send u",
+      "propuesta": "Moi nang hte tsawra lai wa sai wa hpe «Ngai kaw chlamydia nga ai» ngu laika jaw u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 129,
+      "original": "Nang hpe byin sai sexual story langai tsun u",
+      "propuesta": "Nang hpe byin yu sai sex lam langai tsun dan u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 130,
+      "original": "Fake orgasm galaw u",
+      "propuesta": "Orgasm byin ai zawn galaw madun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 131,
+      "original": "10 seconds tinang a hkring spin galaw nna hka hpe glass hta drop langai mung n shat hku hpring hkra bun na try u",
+      "propuesta": "Sekon 10 tinang hkrang nna hka hpe lashi kaw hka ta langai mung n shat ai hku hpring hkra bun yu u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 132,
+      "original": "Bottle shing n rai bung ai hpan hpe spin galaw nna pointing galaw ai person hpe kiss galaw u",
+      "propuesta": "Palang shing n rai dai hte bung ai hpan hpe hkrang nna shawng de madun ai masha hpe n-gup hte chyup u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 133,
+      "original": "Na turn bai du hkra mayu ai ten «GRENADE!» ngu shout galaw u. Baw hpang jahtum cover galaw ai wa lose rai",
+      "propuesta": "Na lang bai du hkra mayu ai ten «GRENADE!» ngu kaw u. Baw hpang jahtum kaw hkum da ai wa sum na."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 134,
+      "original": "Round langai song hkawn zawn ga tsun u",
+      "propuesta": "Ginsup langai laman mahkawn hkawn ai zawn ga tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 135,
+      "original": "Round langai foreign accent hte ga tsun u",
+      "propuesta": "Ginsup langai laman kaga mungdan na masha ni a ga tsun hku hte tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 136,
+      "original": "Round langai GPS voice hte ga tsun u",
+      "propuesta": "Ginsup langai laman GPS nsen zawn ga tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 138,
+      "original": "Push-up 5 galaw u",
+      "propuesta": "Pompes 5 galaw u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 139,
+      "original": "Player langai na npu hta nga yang push-up 5 galaw u. Down sa ai lang shagu shi hpe kiss galaw u",
+      "propuesta": "Ginsup ai wa langai na npu kaw yup nga yang pompes 5 galaw u. Lawu de du ai lang shagu shi hpe n-gup hte chyup u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 140,
+      "original": "Robot dance galaw u",
+      "propuesta": "Robot zawn htawt u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 141,
+      "original": "Kaga ni jaw ai challenge hpe galaw u",
+      "propuesta": "Kaga ni jaw ai galaw lam hpe galaw u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 142,
+      "original": "Mayu ai player hte team rai u. Round langai nanhte lahkawng hpe hkrum ai challenge ni hpe rau galaw mu",
+      "propuesta": "Mayu ai ginsup ai wa hte hpung rai u. Ginsup langai laman nan lahkawng hpe hkrum ai galaw lam ni hpe rau galaw mu."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 143,
+      "original": "Lata n jai ai hku na ass hpe scratch galaw na lam 3 hpe mime galaw u",
+      "propuesta": "Lata n jai lang ai hku na dang hpe hkrat na lam 3 hpe ga n tsun ai hku madun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 144,
+      "original": "Left maga player hte rock-paper-scissors galaw u. Lose ai wa gaw win ai wa lata ai imitation hpe galaw na",
+      "propuesta": "Letawng maga ginsup ai wa hte nlung, laika, dat ai hpan ginsup u. Sum ai wa gaw awng ai wa lata ai chyam sha lam galaw na."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 147,
+      "original": "---- hte arm wrestling galaw u. Win ai wa gaw lose ai wa hum galaw ra ai song langai lata na",
+      "propuesta": "---- hte lata n-gun chyam u. Awng ai wa gaw sum ai wa n-gup hkum da nna hkawn na mahkawn langai lata na."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 148,
+      "original": "Kaga ni jaw ai ga 5 hte rap galaw u. Shanhte gaw nang hpe score jaw na",
+      "propuesta": "Kaga ni jaw ai ga si 5 hte rap hkawn u. Shanhte gaw nang hpe masat jaw na."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 149,
+      "original": "---- hte freestyle battle galaw u",
+      "propuesta": "---- hte shawng lajang da ai ga n nga ai rap chyam mu."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 150,
+      "original": "Na hkrum ai shawng object hpe 10 seconds masturbate galaw nga zawn hold galaw u",
+      "propuesta": "Na shawng hkrum ai hpan hpe sekon 10 masturbate galaw nga ai zawn madun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 151,
+      "original": "Na baw hta object langai da nna balance hold galaw hku squat langai galaw u",
+      "propuesta": "Na baw kaw hpan langai da nna n hkrat shangun ai hku langai lang dung rawt u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 152,
+      "original": "Nang hkrum ai strange dik ai object hte selfie la nna na nu hpe send u",
+      "propuesta": "Nang hkrum ai grau hpa n rai ai hpan hte na hkum sumla la nna na nu hpe jaw u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 153,
+      "original": "Player shagu hte photo langai lang la u",
+      "propuesta": "Ginsup ai wa shagu hte sumla langai langai la u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 154,
+      "original": "Double chin galaw nna selfie la nna crush hpe send u",
+      "propuesta": "Na n-gup npu kaw sha lahkawng madun nna na hkum sumla la u. Nang tsawra mayu ai wa hpe jaw u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 155,
+      "original": "Group hta person shagu a breath hpe smell yu nna worst gara wa rai hpe tsun u",
+      "propuesta": "Hpung kaw masha shagu a nne a nam hpe nam yu nna nam hpu dik ai wa gara rai hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 156,
+      "original": "Group lata da ai player a armpit hpe smell yu u",
+      "propuesta": "Hpung lata da ai ginsup ai wa a lata npu kaw nam yu u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 157,
+      "original": "Group hta person langai hpe imitate galaw u, kaga ni gara wa rai hpe guess galaw na",
+      "propuesta": "Hpung kaw na masha langai zawn galaw madun u. Kaga ni gara wa rai hpe tam chye na."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 158,
+      "original": "Animal lahkawng hpe imitate galaw u. Group gaw hpa animal rai hpe guess galaw na",
+      "propuesta": "Dusat lahkawng zawn galaw madun u. Hpung gaw hpa dusat rai hpe tam chye na."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 159,
+      "original": "Cat hpe imitate galaw nna nang lata da ai «owner» gaw nang hpe pet galaw na",
+      "propuesta": "Lanyau zawn galaw u, nang lata da ai «madwa» gaw nang hpe lata hte hkrat na."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 160,
+      "original": "Group lata da ai player hpe imitate galaw u. Kaga player ni gaw na acting hpe evaluation galaw na",
+      "propuesta": "Hpung lata da ai ginsup ai wa zawn galaw madun u. Kaga ginsup ai wa ni na galaw lam hpe masat jaw na."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 161,
+      "original": "Dog hpe imitate galaw nna nang hpang gap ai object hpe n-gup hte la sa u",
+      "propuesta": "Gwi zawn galaw nna nang hpang jahkrat ya ai hpan hpe n-gup hte sha la wa u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 162,
+      "original": "Zombie hpe imitate galaw u",
+      "propuesta": "Zombie zawn galaw u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 163,
+      "original": "Chicken hpe imitate galaw u",
+      "propuesta": "U zawn galaw u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 164,
+      "original": "Na ass hpe slap galaw nna song rhythm langai galaw u. Wa mi guess lu hkra continue galaw u",
+      "propuesta": "Na dang hpe lata hte adup nna mahkawn nsen langai shapraw u. Masha langai dai mahkawn hpe chye lu hkra galaw u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 165,
+      "original": "Right maga player lata da ai animal hpe imitate galaw u",
+      "propuesta": "Hkra maga na ginsup ai wa lata da ai dusat zawn galaw u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 166,
+      "original": "German language hte orgasm hpe imitate galaw u",
+      "propuesta": "German ga hte orgasm byin ai zawn madun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 167,
+      "original": "Film scene langai hpe imitate galaw u. Kaga ni hpa film rai hpe guess galaw na",
+      "propuesta": "Sumla ga kaw na a hka langai zawn galaw madun u. Kaga ni hpa sumla ga rai hpe tam chye na."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 168,
+      "original": "Famous film langai hpe imitate galaw u. Shawng guess ai wa hpang na film hpe lata na",
+      "propuesta": "Mying kaba ai sumla ga langai zawn galaw madun u. Shawng tam chye ai wa hpang na sumla ga hpe lata na."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 169,
+      "original": "10 seconds freestyle rap galaw u",
+      "propuesta": "Sekon 10 shawng lajang da ai ga n nga ai rap hkawn u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 170,
+      "original": "Opposite sex person langai hte T-shirt swap galaw u",
+      "propuesta": "Nang hte la num n bung ai masha langai hte tricot shada galai u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 171,
+      "original": "Right maga person a lam fake story langai tsun u",
+      "propuesta": "Hkra maga ginsup ai wa a lam masu langai hpan tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 172,
+      "original": "Friend langai hpe party shaga u. Shi sa na matu convince galaw yu u",
+      "propuesta": "Na manang langai hpe pyaw ai poi kaw shaga u. Shi sa na matu tsun yu u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 173,
+      "original": "Right maga person gaw nang raw kau na hpun palaw langai lata na",
+      "propuesta": "Hkra maga masha gaw nang raw kau na bu hpun langai lata na."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 174,
+      "original": "---- a elbow hpe lick yu u",
+      "propuesta": "---- a lata hkum hkyen hpe lick u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 175,
+      "original": "Beard gra nga ai person a beard hpe lick yu u",
+      "propuesta": "N-gup npu hpun grau law ai masha a n-gup npu hpun hpe lick u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 176,
+      "original": "Na lagaw hpe lick yu u",
+      "propuesta": "Na lagaw hpe lick u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 177,
+      "original": "Coin 3 lang toss galaw u. Heads shagu hta hpun palaw langai raw u",
+      "propuesta": "Gumhpraw si langai hpe masum lang jahkrat u. Baw hkrang maga hkrat ai lang shagu bu hpun langai raw u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 178,
+      "original": "Coin toss galaw u. Heads yang tinang hpun palaw langai raw u; tails yang mayu ai player langai a hpun palaw langai raw shangun u",
+      "propuesta": "Gumhpraw si langai jahkrat u. Baw hkrang maga hkrat yang tinang bu hpun langai raw u; kaga maga hkrat yang mayu ai ginsup ai wa langai a bu hpun langai raw u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 179,
+      "original": "Round 3 laman du ai message yawng hpe nsen hte hti u",
+      "propuesta": "Ginsup masum lang laman nang hpe du ai laika yawng hpe nsen kaba hte hti u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 180,
+      "original": "Rawt nna Cupid zawn nang lata da ai player lahkawng hpe «arrow gap». Shanhte shada kiss galaw na",
+      "propuesta": "Rawt nna Cupid zawn nang lata da ai ginsup ai wa lahkawng hpe arrow gap nga ai zawn galaw u. Shanhte shada n-gup hte chyup ra ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 181,
+      "original": "Random person langai hpe phone shaga nna orgasm galaw nga ai old person voice imitate galaw u",
+      "propuesta": "Masha langai hpe phone shaga nna orgasm byin nga ai asak kaba sai wa a nsen zawn galaw u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 182,
+      "original": "Na hpang jahtum phone shaga sai person hpe bai shaga u",
+      "propuesta": "Na hpang jahtum phone shaga sai masha hpe bai shaga u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 183,
+      "original": "Unknown number hpe phone shaga nna serious voice hte «Anhte shi hpe sat sai. Body hpe hpa galaw na?» ngu tsun u",
+      "propuesta": "N chye ai phone numbat langai hpe shaga nna teng ai nsen hte «Anhte shi hpe sat sai. Shi a hkum hpe hpa galaw na?» ngu tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 184,
+      "original": "Relative langai hpe phone shaga nna nang pregnant rai shing n rai wa mi hpe pregnant shangun sai ngu believe shangun u",
+      "propuesta": "Nta masha langai hpe phone shaga nna nang kasha hkam la nga ai shing n rai masha langai hpe kasha hkam la shangun sai ngu kam shangun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 185,
+      "original": "Random number hpe phone shaga nna pizza order galaw u. «Wrong number» ngu tsun tim insist galaw nga u",
+      "propuesta": "Phone numbat langai hpe shaga nna pizza hpyi u. «Numbat shut ai» ngu tsun tim bai hpyi nga u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 186,
+      "original": "M letter hte hpaw ai shawng contact hpe phone shaga u — «Mama» n count — nna «Happy Birthday» song hkawn u. Galaw lu yang kaga song langai hkawn na player langai lata u",
+      "propuesta": "M laika hte hpang ai shawng masha hpe phone shaga u — «Mama» hpe n hti na — nna «Happy Birthday» mahkawn hkawn u. Galaw lu yang kaga mahkawn langai hkawn na ginsup ai wa langai lata u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 187,
+      "original": "Na n-gup hpe liquid hpan langai hte hpring shangun u. Na turn bai du hkra swallow mung spit mung n galaw na",
+      "propuesta": "Na n-gup hpe lu mai ai hpan langai hte hpring shangun u. Na lang bai du hkra n shu, n taw na."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 188,
+      "original": "Telegram hte wa mi hpe na best fake orgasm voice message send u",
+      "propuesta": "Telegram hte masha langai hpe na grau kaja ai orgasm byin ai zawn galaw ai nsen laika jaw u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 189,
+      "original": "Round langai myi lajang da u",
+      "propuesta": "Ginsup langai laman myi hkum da u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 190,
+      "original": "Na shirt kata ice bang nna melt hkra da u",
+      "propuesta": "Na tricot kata kaw hka chik hpan bang nna shalai mat hkra da u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 191,
+      "original": "---- a myi hta mada nna turn hte na best reggaeton line ni tsun mu. Shawng hkrung ai shing n rai ga n tam lu ai wa lose rai",
+      "propuesta": "---- a myi kaw mada nna lang shagu na grau kaja ai reggaeton mahkawn a ga ni tsun mu. Shawng ngwi ai shing n rai ga n tam lu ai wa sum na."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 192,
+      "original": "Gawan de mada nna na forehead hta card langai da u, lata n jai ai hku n-gup du hkra shachyut u",
+      "propuesta": "Gawan de mada nna na man ntsa kaw laika hpang langai da u. Lata n jai lang ai hku n-gup du hkra la u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 193,
+      "original": "Na gallery a hpang jahtum photo 3 hpe show galaw u",
+      "propuesta": "Na phone kaw hpang jahtum sumla 3 hpe madun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 194,
+      "original": "Round langai clap galaw ai hpe n stop na",
+      "propuesta": "Ginsup langai laman lata hput di ai hpe n hkring na."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 195,
+      "original": "Na turn bai du hkra swear n galaw na",
+      "propuesta": "Na lang bai du hkra ga hkrap n tsun na."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 196,
+      "original": "Round langai ga n tsun na",
+      "propuesta": "Ginsup langai laman ga n tsun na."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 197,
+      "original": "30 seconds myi n blink na",
+      "propuesta": "Sekon 30 myi n dam na."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 198,
+      "original": "Na tongue numb rai wa zawn myit u. Round langai tongue hpe pru da nna game galaw u",
+      "propuesta": "Na shinglet hkam sha n chye ai zawn galaw u. Ginsup langai laman shinglet hpe shapraw da nna ginsup u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 199,
+      "original": "Na lata hpe knee npu kaw na lai shangun nna nose du hkra la u. 10 seconds hold galaw u, kaga ni nang hpe tease galaw na",
+      "propuesta": "Na lata hpe lagaw hkum hkyen npu kaw na lai shangun nna nawt masat u. Sekon 10 dai hku nga u, kaga ni nang hpe ngwi na."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 200,
+      "original": "Hpang na round 3 standing hku nga u",
+      "propuesta": "Hpang na ginsup masum lang laman yap nga u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 201,
+      "original": "Right maga player hte gra close dance galaw u",
+      "propuesta": "Hkra maga na ginsup ai wa hte dang shada masat da nna htawt u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 202,
+      "original": "Possible wish langai tsun u. Game ngut hkra kaga ni dai hpe fulfill galaw na try na",
+      "propuesta": "Teng sha byin mai ai nang mayu ai lam langai tsun u. Ginsup ngut hkra kaga ni dai hpe byin shangun na shakut na."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 203,
+      "original": "---- hpe romantic hku marriage proposal galaw u",
+      "propuesta": "---- hpe nam la byin na grai tsawra ai ga hte hpyi u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 204,
+      "original": "30 seconds na ass hpe show da u, group gaw «ass kaja» rai n rai vote galaw na",
+      "propuesta": "Sekon 30 na dang hpe shapraw da u, hpung gaw dang tsawm ai rai n rai lata na."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 205,
+      "original": "Four-leg hku nga nna hka lu nga ai dog hpe imitate galaw u",
+      "propuesta": "Lata lagaw mali hte ga kaw nga nna hka lu nga ai gwi zawn galaw u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 206,
+      "original": "Four-leg hku nga nna puppy zawn bark galaw u",
+      "propuesta": "Lata lagaw mali hte ga kaw nga nna gwi ma zawn ngung u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 207,
+      "original": "Push-up 5 galaw hpyi ai player a npu hta yup u",
+      "propuesta": "Pompes 5 galaw na hkap ai ginsup ai wa a npu kaw yup u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 208,
+      "original": "Na baw hta empty glass langai da nna 8 seconds balance hold galaw u",
+      "propuesta": "Na baw kaw hka n nga ai lashi langai da nna sekon 8 n hkrat shangun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 209,
+      "original": "Round langai na baw hta shoe langai da nna sa u. Hkrat n shangun na try u",
+      "propuesta": "Ginsup langai laman na baw kaw lagaw hpai langai da nna hkawm u. Hkrat n shangun na shakut u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 210,
+      "original": "Si hte milk hpe mix galaw ai milkshake langai mungchyin nna waiter zawn group hpe introduce galaw u",
+      "propuesta": "Si sha hte milk hpe raw bang nna nnan ai tissit langai hpan u. Lusha jaw ai wa zawn hpung hpe madun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 211,
+      "original": "Na gallery a hpang jahtum photo hpe Instagram hta post galaw u",
+      "propuesta": "Na phone kaw hpang jahtum sumla hpe Telegram Stories kaw shadang da u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 212,
+      "original": "Underwear du hkra hpun palaw raw nna RUN!",
+      "propuesta": "Kata bu hpun sha ngam hkra kaga bu hpun yawng raw nna HKAT U!"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 213,
+      "original": "Lata n jai ai hku kaga player langai a hpun palaw langai raw u",
+      "propuesta": "Lata n jai lang ai hku kaga ginsup ai wa langai a bu hpun langai raw u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 214,
+      "original": "Kaga player langai a T-shirt hpe raw u",
+      "propuesta": "Kaga ginsup ai wa langai a tricot hpe raw u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 215,
+      "original": "Turn langai laman T-shirt hpe raw da u",
+      "propuesta": "Na lang bai du hkra tricot hpe raw da u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 216,
+      "original": "Na hpun palaw langai raw u",
+      "propuesta": "Na bu hpun langai raw u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 217,
+      "original": "Kaga player langai kaw na slap langai hkap u",
+      "propuesta": "Kaga ginsup ai wa a lata hte adup ai hpe langai lang hkam la u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 218,
+      "original": "Group hpe funny face #### galaw na challenge jaw u. N hkrung ai hku try u",
+      "propuesta": "Hpung hpe #### ngwi shangun ai man hkrang galaw shangun u. Nang n ngwi hkra shakut u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 219,
+      "original": "---- matu hka glass langai prepare galaw nna luxury restaurant a waiter zawn jaw u",
+      "propuesta": "---- matu hka lashi langai jahkrup nna lusha dut ai nta kaba kaw lusha jaw ai wa zawn jaw u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 220,
+      "original": "Ground hta roll galaw nna na hpun palaw hpe dirty shangun u. N hpring yang kaga ni garum na",
+      "propuesta": "Ga kaw hkrang u na bu hpun ni hkyak mat hkra. N rawng yang kaga ni garum mai ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 221,
+      "original": "Solidarity show galaw u: left hte right neighbor hpe hkrum ai challenge ni hpe shanhte a malai galaw u",
+      "propuesta": "Kaga ni hpe garum u: letawng hte hkra maga ginsup ai wa ni hpe hkrum ai galaw lam ni hpe shanhte a malai galaw u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 222,
+      "original": "Instagram kaw random story langai lata nna possible hkra exact copy zawn na story hta post galaw u. Shi notice galaw na i?",
+      "propuesta": "Telegram kaw na story langai lata nna dai hte grau bung hkra na story kaw shadang da u. Shi chye mat na i?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 223,
+      "original": "Kaga player ni na social media hta na photo langai lata nna caption langai mungchyin na permit jaw u",
+      "propuesta": "Kaga ginsup ai wa ni hpe internet kaw na sumla langai lata nna dai a npu kaw ka da na ga hpan na ahkang jaw u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 224,
+      "original": "Cold rai yang hpun palaw langai, hot rai yang hpun palaw lahkawng raw u",
+      "propuesta": "Chik ai yang bu hpun langai, katsi ai yang bu hpun lahkawng raw u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 225,
+      "original": "Light on rai yang off galaw, off rai yang on galaw u. Round langai dai hku da u",
+      "propuesta": "Htoi rawng yang htoi hpe shami kau u, htoi n nga yang htoi hpe da u. Ginsup langai laman dai hku da u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 226,
+      "original": "Round 2 ---- a knee hta dung u",
+      "propuesta": "Ginsup lahkawng lang ---- a lagaw hkum hkyen ntsa kaw dung u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 227,
+      "original": "Na lata hta microphone nga zawn round hta byin nga ai hpan ni hpe live comment galaw u",
+      "propuesta": "Na lata kaw microphone nga ai zawn ginsup lang hta byin nga ai lam yawng hpe nsen hte tsun dan u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 228,
+      "original": "TikTok hta «Macarena» hkawn nga ai na video hpe post galaw u. Hpang na round du hkra n delete na",
+      "propuesta": "TikTok kaw «Macarena» hkawn nga ai na video hpe shadang da u. Hpang na lang du hkra n kau na."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 229,
+      "original": "Chair a ntsa hta rawt, na chest hpe hit nna Tarzan zawn shout galaw u",
+      "propuesta": "Jang a ntsa kaw yap nna na hkum shawng hpe adup u, Tarzan zawn kaw u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 230,
+      "original": "Ndai round #### object hpe hkrat n shangun ai hku rau hold galaw u",
+      "propuesta": "Ndai ginsup langai laman hpan #### hpe hkrat n shangun ai hku rau rim u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 231,
+      "original": "Left maga player a ear hta week day ni hpe sexy hku whisper galaw u",
+      "propuesta": "Letawng maga ginsup ai wa a na kaw laban na shani ni a mying hpe sex myit shangun ai nsen kaji hte tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 232,
+      "original": "Right maga player a ear hta year month ni hpe sexy hku whisper galaw u",
+      "propuesta": "Hkra maga ginsup ai wa a na kaw ning na shata ni a mying hpe sex myit shangun ai nsen kaji hte tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 233,
+      "original": "Round langai myi hkum da nna nga u",
+      "propuesta": "Ginsup langai laman myi hkum da nna nga u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 234,
+      "original": "Myi hkum da nna player langai jaw ai fruit juice hpa rai hpe guess galaw u",
+      "propuesta": "Myi hkum da nna ginsup ai wa langai jaw ai si sha hka hpa rai hpe tam chye u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 235,
+      "original": "Myi hkum da nna player shagu a face hpe touch nna gara wa rai hpe guess galaw u",
+      "propuesta": "Myi hkum da nna ginsup ai wa shagu a man hpe lata hte masat u, gara wa rai hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 236,
+      "original": "Mayu ai song langai hpe «ka» sound sha hte right neighbor hpe hum galaw u. Shi guess lu yang shi a hum galaw na turn rai",
+      "propuesta": "Mayu ai mahkawn langai hpe «ka» nsen sha hte hkra maga na wa hpe hkawn u. Shi chye lu yang shi a lang rai sai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 237,
+      "original": "Round langai na sentence shagu hpe «brat» ngu ngut u",
+      "propuesta": "Ginsup langai laman na ga yan shagu hpe «Manang» ngu ngut u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 238,
+      "original": "8 seconds laman lata n jai ai hku na tongue hpe nose du shangun na try u",
+      "propuesta": "Sekon 8 laman lata n jai lang ai hku na shinglet hpe nawt hkra la na shakut u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 239,
+      "original": "Nang hte gra tsan ai player a hkring hta nga ai empty glass hta object bang na chance 3 lang nga ai",
+      "propuesta": "Nang hte grau tsan dik ai ginsup ai wa a n kau kaw nga ai lashi hpa mung n nga ai hta hpan langai jahkrat bang na ahkang masum lang nga ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 240,
+      "original": "Round langai laman player langai hte funny photo langai la u. Group gaw prize jaw na jaw n ra hpe decide galaw na",
+      "propuesta": "Ginsup langai laman ginsup ai wa langai hte ngwi shangun ai sumla langai la u. Hpung gaw pahtau jaw ging n ging hpe lata na."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 241,
+      "original": "Coin toss galaw u. Heads yang nang a shawng maga player hpe kiss galaw u",
+      "propuesta": "Gumhpraw si langai jahkrat u. Baw hkrang maga hkrat yang na shawng maga ginsup ai wa hpe n-gup hte chyup u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 242,
+      "original": "Ground hta yup nna hka kaw na fish zawn jump galaw nna «MAGIKAAARP!» ngu shout galaw u",
+      "propuesta": "Ga kaw yup nna hka kaw na pru mat ai nga zawn jawn u, «MAGIKAAARP!» ngu kaw u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 243,
+      "original": "Loud burp galaw u",
+      "propuesta": "N-gup kaw na nbung nsen kaba shapraw u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 244,
+      "original": "Na n-gup n hpaw ai hku song langai hum galaw u. Kaga ni hpa song rai hpe guess galaw na",
+      "propuesta": "Na n-gup n hpaw ai hku mahkawn langai hkawn u. Kaga ni hpa mahkawn rai hpe tam chye na."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 245,
+      "original": "Nang hte ---- 30 seconds abs exercise galaw mu. Win ai wa lose ai wa hpe challenge jaw na",
+      "propuesta": "Nang hte ---- sekon 30 sit-up galaw mu. Awng ai wa gaw sum ai wa hpe galaw lam langai jaw na."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 246,
+      "original": "Nang hte ---- runway model zawn sa nna fashion show galaw mu. Worse rai ai wa group lata da ai challenge galaw na",
+      "propuesta": "Nang hte ---- bu hpun ni hpe madun ai wa zawn hkawm sa mu. Grau n kaja ai wa hpung lata da ai galaw lam galaw na."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 247,
+      "original": "Ground hta yup u. ---- gaw ####0 cm height kaw na soft object langai hpe empty container kata de shadut na try na",
+      "propuesta": "Ga kaw yup u. ---- gaw ####0 cm ntsa kaw na hpan nem langai hpe hpa mung n nga ai lajang kata de jahkrat bang na shakut na."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 248,
+      "original": "Ground hta yup u, kaga player ni nang hpe n gap ai hku na ntsa kaw lai na",
+      "propuesta": "Ga kaw yup u. Kaga ginsup ai wa ni nang a ntsa kaw lai sa na ahkang jaw u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 249,
+      "original": "Mayu ai person hte 5 minutes private sha nga u — shing n rai ra ai law hkra",
+      "propuesta": "Mayu ai masha hte minit 5 lahkawng sha nga mu, shing n rai nang ra ai aten daram."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 250,
+      "original": "Group lata da ai person hte 5 minutes private sha nga u",
+      "propuesta": "Hpung lata da ai masha hte minit 5 lahkawng sha nga mu."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 251,
+      "original": "Nang hkrit mat sai: burpees #### galaw u",
+      "propuesta": "Shakut u: burpees #### galaw u."
     }
   ],
   "siguiente": [
     "ios",
-    "retos",
-    126
+    "equipos",
+    0
   ]
 }
 <!-- AUDIT-END -->
