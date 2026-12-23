@@ -2525,6 +2525,62 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 278,
       "original": "Ginger ale",
       "propuesta": "Gaseosa de jengibre"
+    },
+    {
+      "ruta": "ios/game_data_es_ANDINO.json",
+      "lista": "verdades",
+      "indice": 21,
+      "original": "¿Qué edad tenías cuando diste tu primer beso?",
+      "propuesta": "¿A qué edad diste tu primer beso?"
+    },
+    {
+      "ruta": "non_ios/game_data_es_ANDINO.json",
+      "lista": "verdades",
+      "indice": 21,
+      "original": "¿Qué edad tenías cuando diste tu primer beso?",
+      "propuesta": "¿A qué edad diste tu primer beso?"
+    },
+    {
+      "ruta": "ios/game_data_es_ANDINO.json",
+      "lista": "preferencias",
+      "indice": 2,
+      "original": "¿Beber un shot de un ombligo peludo o darle un beso con lengua a alguien sin dientes?",
+      "propuesta": "¿Tomar un trago corto de un ombligo peludo o darle un beso con lengua a alguien sin dientes?"
+    },
+    {
+      "ruta": "non_ios/game_data_es_ANDINO.json",
+      "lista": "preferencias",
+      "indice": 3,
+      "original": "¿Beber un shot de un ombligo peludo o darle un beso con lengua a alguien sin dientes?",
+      "propuesta": "¿Tomar un trago corto de un ombligo peludo o darle un beso con lengua a alguien sin dientes?"
+    },
+    {
+      "ruta": "ios/game_data_es_ANDINO.json",
+      "lista": "retos",
+      "indice": 21,
+      "original": "Tómate un shot de vinagre",
+      "propuesta": "Tómate un trago corto de vinagre"
+    },
+    {
+      "ruta": "non_ios/game_data_es_ANDINO.json",
+      "lista": "retos",
+      "indice": 28,
+      "original": "Tómate un shot de vinagre",
+      "propuesta": "Tómate un trago corto de vinagre"
+    },
+    {
+      "ruta": "ios/game_data_es_ANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 231,
+      "original": "Yo nunca he hecho topless",
+      "propuesta": "Yo nunca he estado en público con los pechos al descubierto"
+    },
+    {
+      "ruta": "non_ios/game_data_es_ANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 231,
+      "original": "Yo nunca he hecho topless",
+      "propuesta": "Yo nunca he estado en público con los pechos al descubierto"
     }
   ],
   "siguiente": null
