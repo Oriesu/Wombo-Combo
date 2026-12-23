@@ -232,6 +232,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           154
         ]
+      ],
+      "verdades": [
+        [
+          0,
+          180
+        ]
       ]
     }
   },
@@ -3637,11 +3643,214 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 154,
       "original": "Karstas tējas krūze izkrīt no rokām: vai tu labāk uzlietu to savam jaunajam klēpjdatoram vai dzimumorgāniem?",
       "propuesta": "Tu apgāz krūzi ar verdošu tēju. Vai tu labāk to uzlietu uz sava jaunā datora vai uz dzimumorgāniem?"
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "verdades",
+      "indice": 3,
+      "original": "Par ko balsoji pēdējās vēlēšanās?",
+      "propuesta": "Par kuru partiju balsoji pēdējās vēlēšanās?"
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "verdades",
+      "indice": 4,
+      "original": "Kura cilvēka sociālos tīklus tu slepus pārbaudi?",
+      "propuesta": "Kuru tu parasti stalko sociālajos tīklos?"
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "verdades",
+      "indice": 7,
+      "original": "Vai tava dzīvība kādreiz ir bijusi briesmās? Kas notika?",
+      "propuesta": "Vai kādreiz esi bijis uz nāves sliekšņa? Kas notika?"
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "verdades",
+      "indice": 8,
+      "original": "Vai tev kādreiz ir gadījies piedalīties trijatā? Ja nē, iedzer — varbūt palīdzēs.",
+      "propuesta": "Vai tev kādreiz ir gadījies piedalīties seksā trijatā? Ja nē, iedzer — varbūt palīdzēs."
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "verdades",
+      "indice": 20,
+      "original": "Ar kuru dziedātāju pavadītu vienu pilnīgi traku nakti?",
+      "propuesta": "Ar kuru mākslinieku pavadītu vienu pilnīgi traku nakti?"
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "verdades",
+      "indice": 24,
+      "original": "Vai tici spokiem?",
+      "propuesta": "Vai tici gariem?"
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "verdades",
+      "indice": 40,
+      "original": "Kura ir visapkaunojošākā vieta, kur tev nācies dirst?",
+      "propuesta": "Kura ir visneērtākā vieta, kur tev nācies dirst?"
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "verdades",
+      "indice": 41,
+      "original": "Kura ir visapkaunojošākā vieta, kur tev ir gadījies nodarboties ar seksu?",
+      "propuesta": "Kura ir visneērtākā vieta, kur tev ir gadījies nodarboties ar seksu?"
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "verdades",
+      "indice": 46,
+      "original": "Kāds būtu tavs pirmais jautājums, ja pamostos pēc 100 gadiem sasaldēts?",
+      "propuesta": "Kāds būtu tavs pirmais jautājums, ja pamostos pēc 100 gadiem, kas pavadīti sasaldētā stāvoklī?"
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "verdades",
+      "indice": 48,
+      "original": "Kad pēdējo reizi masturbējāties?",
+      "propuesta": "Kad pēdējo reizi masturbēji?"
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "verdades",
+      "indice": 50,
+      "original": "---- stāv tev pretī. Cik dzērienu tev vajadzētu, lai ar šo cilvēku skūpstītos ar mēli?",
+      "propuesta": "Cik dzērienu tev vajadzētu, lai skūpstītos ar ---- ar mēli?"
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "verdades",
+      "indice": 66,
+      "original": "Tev ir problēmas un tu zvani diviem spēlētājiem: kurš atbild uzreiz, bet kurš tikai pēc nedēļas?",
+      "propuesta": "Tu esi briesmās un zvani diviem spēlētājiem: kurš atbild uzreiz, bet kurš tikai pēc nedēļas?"
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "verdades",
+      "indice": 67,
+      "original": "Vai tev ir gadījies iemīlēties? Kurā?",
+      "propuesta": "Vai esi iemīlējies? Kurā?"
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "verdades",
+      "indice": 68,
+      "original": "Vai tu piedalītos trijatā ar diviem cilvēkiem, kas ir šeit?",
+      "propuesta": "Vai tu piedalītos seksā trijatā ar diviem šeit klātesošajiem?"
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "verdades",
+      "indice": 89,
+      "original": "Vai tu bieži par sevi kaut ko samelo?",
+      "propuesta": "Vai ir kādi meli par sevi, ko tu mēdz stāstīt?"
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "verdades",
+      "indice": 112,
+      "original": "---- šodien smird. Ko tu darītu?",
+      "propuesta": "Ko tu darītu, ja ---- nepatīkami ostu?"
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "verdades",
+      "indice": 113,
+      "original": "Ko darītu, ja uzzinātu, ka patīc savam priekšniekam?",
+      "propuesta": "Ko darītu, ja uzzinātu, ka tavs priekšnieks ir tevī ieķēries?"
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "verdades",
+      "indice": 122,
+      "original": "Ko darītu, ja tevi šantažētu: samaksā 10 000 € vai tava lielākā slepenība kļūs publiska?",
+      "propuesta": "Ko darītu, ja tevi šantažētu: samaksā 9000 € vai tavs lielākais noslēpums kļūs publisks?"
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "verdades",
+      "indice": 126,
+      "original": "Ko darītu, ja tev piedāvātu 5 000 € par striptīzu 100 cilvēku priekšā?",
+      "propuesta": "Ko darītu, ja tev piedāvātu 4500 € par striptīzu 100 cilvēku priekšā?"
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "verdades",
+      "indice": 135,
+      "original": "---- izvēlas starp divām nelaimēm: beigt katru teikumu ar rupjību vai atraugāties katra teikuma vidū. Ko, tavuprāt, šis cilvēks izvēlēsies? Ja kļūdies, dzer.",
+      "propuesta": "Kam ---- dotu priekšroku: beigt katru teikumu ar apvainojumu vai katrā teikumā atraudzīties? Ja kļūdies, dzer."
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "verdades",
+      "indice": 144,
+      "original": "Vai izšķirtos ar partneri par 1 000 000 dolāru?",
+      "propuesta": "Vai izšķirtos ar partneri par 900 000 €?"
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "verdades",
+      "indice": 152,
+      "original": "Ja uz 3 dienām dotos uz vientuļu salu, kuru spēlētāju ņemtu līdzi?",
+      "propuesta": "Ja uz 3 dienām iestrēgtu uz vientuļas salas, kuru spēlētāju ņemtu līdzi?"
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "verdades",
+      "indice": 161,
+      "original": "Ja par katru cilvēku, ar kuru tev ir gadījies kārtīgi bučoties, saņemtu 1 €, ko tu šobrīd varētu nopirkt?",
+      "propuesta": "Ja par katru cilvēku, ar kuru tev ir gadījies kārtīgi bučoties, saņemtu 90 centus, ko tu šobrīd varētu nopirkt?"
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "verdades",
+      "indice": 163,
+      "original": "Vai par 300 € apēstu prusaku? Par kādu summu tu to izdarītu?",
+      "propuesta": "Vai par 270 € apēstu prusaku? Par kādu summu tu to izdarītu?"
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "verdades",
+      "indice": 166,
+      "original": "Vai tevi kādreiz uz laiku ir izmetuši no skolas vai augstskolas?",
+      "propuesta": "Vai tevi kādreiz ir izslēguši no skolas?"
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "verdades",
+      "indice": 168,
+      "original": "Vai esi kādreiz kaut ko iebāzis sev anālajā atverē?",
+      "propuesta": "Vai esi kādreiz kaut ko sev iebāzis dirsā?"
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "verdades",
+      "indice": 174,
+      "original": "---- pozē tava tetovējuma skicei. Vai uztetovētu šī cilvēka seju sev par 50 000 €?",
+      "propuesta": "Vai par 45 000 € uztetovētu sev ---- seju?"
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "verdades",
+      "indice": 175,
+      "original": "Vai norītu sveša cilvēka spermu par 500 €? Par kādu summu to izdarītu?",
+      "propuesta": "Vai norītu sveša cilvēka spermu par 450 €? Par kādu summu to izdarītu?"
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "verdades",
+      "indice": 179,
+      "original": "Jūs ejat dzert: kurš aizmieg pirmais, kurš dabū saindēšanos ar alkoholu un kurš pārgulēs ar mājas saimnieku?",
+      "propuesta": "Jūs ejat uz ballīti: kurš aizmieg pirmais, kurš nonāk alkohola komā un kurš pārgulēs ar ballītes rīkotāju?"
     }
   ],
   "siguiente": [
     "non_ios",
-    "verdades",
+    "retos",
     0
   ]
 }
