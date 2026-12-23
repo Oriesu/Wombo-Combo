@@ -58,3 +58,30 @@ No quedan dudas específicas documentadas que requieran una entrada independient
 ## Dzongkha — game_data_dz.json
 
 - Impostor: léxico de referencia, [diccionarios de la Dzongkha Development Commission](https://sourceforge.net/projects/dzongkha-dictionaries/files/) (CC BY-SA 3.0). Las equivalencias especialmente técnicas o poco comunes requieren validación lingüística nativa; no quedan pares duplicados.
+
+## Bloque activo de auditoría
+
+<!-- AUDIT-START -->
+{
+  "archivo": "game_data_ee.json",
+  "base": "fa4352dff6dc0a5f8430c7ddec686df48ffa35d5",
+  "blobs": {
+    "ios/game_data_en_world.json": "54374a27d446d8cad9cde00ab3425abe00876bbc",
+    "non_ios/game_data_ee.json": "eae5b01c32f582ae0badab22024d9d7d188206a4",
+    "ios/game_data_es_ES.json": "6eb32c076d894fddc44855ee4b3498508049ae0e",
+    "non_ios/game_data_es_ES.json": "6af8abfc2b418c6e98224d2965d9332f891def49",
+    "ios/game_data_ee.json": "51c6521e22e29242d49d826666d8aa65640c1d11",
+    "non_ios/game_data_en_world.json": "35ac90ff82b0203beaaf5e403ca6b6bba2249d2b"
+  },
+  "revisado": {
+    "ios": {},
+    "non_ios": {}
+  },
+  "cambios": [],
+  "siguiente": [
+    "ios",
+    "frikiQuestions",
+    0
+  ]
+}
+<!-- AUDIT-END -->
