@@ -166,6 +166,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           720
         ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
       ]
     },
     "non_ios": {
@@ -2116,11 +2122,32 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 716,
       "original": "난 여기 있는 누구와도 후크업 안 할 거야",
       "propuesta": "난 여기 있는 누구와도 키스하거나 진한 스킨십을 하지 않을 거야"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "impostorComunes",
+      "indice": 27,
+      "original": "후미",
+      "propuesta": "작은 만"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "impostorComunes",
+      "indice": 202,
+      "original": "곰",
+      "propuesta": "흑곰"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "impostorComunes",
+      "indice": 209,
+      "original": "화면",
+      "propuesta": "스크린"
     }
   ],
   "siguiente": [
     "ios",
-    "impostorComunes",
+    "impostorSimilares",
     0
   ]
 }
