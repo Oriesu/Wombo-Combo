@@ -195,6 +195,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           128
         ]
+      ],
+      "beber": [
+        [
+          0,
+          87
+        ]
       ]
     }
   },
@@ -22941,12 +22947,505 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 128,
       "original": "Valar Drinkghulis: दो teams बनाओ ते आमने-सामने खड़ो। relay race च हर player अपना glass मुकाए। पैह्ली team जेह्ड़ी खत्म करै, game जित्ते",
       "propuesta": "Valar Drinkghulis: दो टीमां बनाओ ते आमने-सामने खड़ो। बारी-बारी दौड़ च हर खिलाड़ी अपना गिलास मुकाए। पैह्ली टीम जेह्ड़ी मुकाए, खेढ जित्तग।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "beber",
+      "indice": 0,
+      "original": "---- ते तूं bottle flip करो। पैह्लें सफल होने वाला दूए गी पिलावै",
+      "propuesta": "---- ते तूं बोतल हवा च पलटाइयै सीधी खड़ी करो। पैह्लें सफल होने आह्ला दूए गी पिलाए।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "beber",
+      "indice": 3,
+      "original": "अपने नेईं, कुसै होर दे glass थमां 2 घूंट पी",
+      "propuesta": "अपने नेईं, कुसै होर दे गिलास थमां 2 घूंट पी।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "beber",
+      "indice": 6,
+      "original": "phone दा सब थमां ज्यादा addicted बंदा पीए",
+      "propuesta": "मोबाइल दा सभनें शा ज्यादा आदी बंदा पीऐ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "beber",
+      "indice": 7,
+      "original": "सब थमां लंबा player पीए",
+      "propuesta": "सभनें शा लम्मा खिलाड़ी पीऐ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "beber",
+      "indice": 8,
+      "original": "सब थमां छोटा player पीए—concentrated perfume बनने आस्तै",
+      "propuesta": "सभनें शा निक्के कद आह्ला खिलाड़ी पीऐ—इत्तर बनने आस्तै।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "beber",
+      "indice": 9,
+      "original": "सब थमां competitive player पीए",
+      "propuesta": "सभनें शा ज्यादा मुकाबला करने आह्ला खिलाड़ी पीऐ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "beber",
+      "indice": 10,
+      "original": "सब थमां ugly player पीए",
+      "propuesta": "सभनें शा बदसूरत खिलाड़ी पीऐ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "beber",
+      "indice": 11,
+      "original": "सब थमां hot player पीए",
+      "propuesta": "सभनें शा सोह्ना खिलाड़ी पीऐ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "beber",
+      "indice": 12,
+      "original": "सब थमां stingy player पीए",
+      "propuesta": "सभनें शा कंजूस खिलाड़ी पीऐ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "beber",
+      "indice": 15,
+      "original": "sex आस्तै सब थमां desperate player पीए",
+      "propuesta": "हमबिस्तर होने आस्तै सभनें शा ज्यादा बेताब खिलाड़ी पीऐ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "beber",
+      "indice": 16,
+      "original": "जिसदा breakup सब थमां recent ऐ, ओ पीए",
+      "propuesta": "जिसदा प्रेमी रिश्ता सभनें शा पिच्छें टूटेआ ऐ, ओह् पीऐ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "beber",
+      "indice": 17,
+      "original": "सब थमां खराब music taste वाला पीए",
+      "propuesta": "संगीत दी सभनें शा खराब पसंद आह्ला पीऐ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "beber",
+      "indice": 20,
+      "original": "हर plan आस्तै ready रहने वाला पीए",
+      "propuesta": "हर कार्यक्रम आस्तै तैयार रौह्ने आह्ला पीऐ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "beber",
+      "indice": 21,
+      "original": "सब थमां चंगा music taste वाला पीए",
+      "propuesta": "संगीत दी सभनें शा चंगी पसंद आह्ला पीऐ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "beber",
+      "indice": 22,
+      "original": "जिसदा birthday सब थमां नेड़े ऐ, ओ पीए",
+      "propuesta": "जिसदा जन्मदिन सभनें शा नेड़े ऐ, ओह् पीऐ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "beber",
+      "indice": 23,
+      "original": "अपने partner दे अलावा कुसै गी सब थमां recently kiss करने वाला पीए",
+      "propuesta": "अपने प्रेमी साथी दे अलावा कुसै गी सभनें शा पिच्छें चुम्मी देने आह्ला पीऐ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "beber",
+      "indice": 24,
+      "original": "सब थमां recently condoms खरीदने वाला पीए",
+      "propuesta": "सभनें शा पिच्छें कंडोम खरीदने आह्ला पीऐ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "beber",
+      "indice": 25,
+      "original": "सब थमां recently text message भेजने वाला पीए",
+      "propuesta": "सभनें शा पिच्छें लिखे दा सुनेहा भेजने आह्ला पीऐ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "beber",
+      "indice": 26,
+      "original": "सब थमां recently car च sex करने वाला पीए",
+      "propuesta": "सभनें शा पिच्छें गड्डी च हमबिस्तर होआ बंदा पीऐ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "beber",
+      "indice": 27,
+      "original": "सब थमां recently porn दिक्खने वाला पीए",
+      "propuesta": "सभनें शा पिच्छें अश्लील वीडियो दिक्खने आह्ला पीऐ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "beber",
+      "indice": 28,
+      "original": "सब थमां recently three-way kiss करने वाला पीए",
+      "propuesta": "सभनें शा पिच्छें त्रिकड़ी दी चुम्मी देने आह्ला पीऐ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "beber",
+      "indice": 29,
+      "original": "सब थमां drunk player पीए",
+      "propuesta": "सभनें शा मते नशे च धुत्त खिलाड़ी पीऐ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "beber",
+      "indice": 30,
+      "original": "सब थमां घट drunk player पीए",
+      "propuesta": "सभनें शा घट्ट नशे आह्ला खिलाड़ी पीऐ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "beber",
+      "indice": 31,
+      "original": "phone दे हर unread notification आस्तै 1 घूंट पी",
+      "propuesta": "अपने मोबाइल दे हर अनपढ़े सूचित सुनेहे आस्तै 1 घूंट पी।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "beber",
+      "indice": 32,
+      "original": "सब थमां bad smell वाला पीए",
+      "propuesta": "जिस थमां सभनें शा ज्यादा बदबू आवै ओह् पीऐ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "beber",
+      "indice": 33,
+      "original": "सब थमां ज्यादा flirt करने वाला पीए",
+      "propuesta": "सभनें शा ज्यादा इश्क लड़ाने आह्ला पीऐ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "beber",
+      "indice": 34,
+      "original": "white socks पाए player पीए",
+      "propuesta": "सफेद जुराबां पाने आह्ले खिलाड़ी पीन।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "beber",
+      "indice": 35,
+      "original": "flip-flops पाए player पीए",
+      "propuesta": "चप्पलां पाने आह्ले खिलाड़ी पीन।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "beber",
+      "indice": 36,
+      "original": "सब थमां expensive outfit वाला पीए",
+      "propuesta": "सभनें शा मैंह्गे कपड़े पाने आह्ला पीऐ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "beber",
+      "indice": 37,
+      "original": "सब थमां घटिया underwear वाला पीए",
+      "propuesta": "सभनें शा घटिया अंदरले कपड़े पाने आह्ला पीऐ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "beber",
+      "indice": 38,
+      "original": "सब थमां sexy underwear वाला पीए",
+      "propuesta": "सभनें शा कामुक अंदरले कपड़े पाने आह्ला पीऐ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "beber",
+      "indice": 39,
+      "original": "सब थमां लम्मे चिर थमां sex नेईं करने वाला पीए",
+      "propuesta": "सभनें शा लम्मे चिर थमां हमबिस्तर नेईं होआ खिलाड़ी पीऐ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "beber",
+      "indice": 41,
+      "original": "सब थमां ticklish player पीए",
+      "propuesta": "जिसगी सभनें शा मती गुदगुदी लग्गदी ऐ ओह् पीऐ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "beber",
+      "indice": 43,
+      "original": "सब थमां sexy mouth वाला पीए",
+      "propuesta": "सभनें शा कामुक मुंह आह्ला खिलाड़ी पीऐ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "beber",
+      "indice": 44,
+      "original": "सब थमां बड्डा forehead वाला पीए",
+      "propuesta": "सभनें शा बड्डा मत्था आह्ला खिलाड़ी पीऐ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "beber",
+      "indice": 46,
+      "original": "सब थमां ugly ex वाला पीए",
+      "propuesta": "जिसदे पुराने प्रेमी साथी सभनें शा बदसूरत न ओह् पीऐ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "beber",
+      "indice": 47,
+      "original": "सब थमां खराब dress वाला पीए",
+      "propuesta": "सभनें शा खराब कपड़े पाने आह्ला पीऐ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "beber",
+      "indice": 48,
+      "original": "football fans पीन",
+      "propuesta": "फुटबॉल दे शौकीन पीन।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "beber",
+      "indice": 50,
+      "original": "gymbros पीन",
+      "propuesta": "जेह्ड़े कसरत दी थाह्र पर बड़ा समां बितांदे न ओह् पीन।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "beber",
+      "indice": 51,
+      "original": "जेह्ड़े अज्ज sex करना चाहंदे न ओ पीन। सचमुच hookup मिलग सोचदे न तां 2 घूंट",
+      "propuesta": "जेह्ड़े अज्ज हमबिस्तर होना चाहंदे न ओह् पीन। जे सोचदे न जे सचमुच होई जाङन तां 2 घूंट।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "beber",
+      "indice": 53,
+      "original": "1.75 m थमां लंबें players पीन",
+      "propuesta": "1.75 m थमां लम्मे खिलाड़ी पीन।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "beber",
+      "indice": 54,
+      "original": "1.75 m थमां छोटें players पीन",
+      "propuesta": "1.75 m थमां निक्के खिलाड़ी पीन।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "beber",
+      "indice": 55,
+      "original": "किसै बी size दी beard वाले पीन",
+      "propuesta": "कुसै बी किस्म दी दाढ़ी आह्ले पीन।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "beber",
+      "indice": 56,
+      "original": "driving licence वाले पीन",
+      "propuesta": "गड्डी चलाने दा लाइसेंस आह्ले पीन।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "beber",
+      "indice": 57,
+      "original": "curly hair वाले पीन",
+      "propuesta": "घुंघराले बालें आह्ले पीन।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "beber",
+      "indice": 60,
+      "original": "pets वाले पीन",
+      "propuesta": "पालतू जानवर आह्ले पीन।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "beber",
+      "indice": 61,
+      "original": "piercings वाले पीन",
+      "propuesta": "जिनें शरीर च गह्ने पाने आस्तै छेद कराए दे न ओह् पीन।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "beber",
+      "indice": 62,
+      "original": "tattoos वाले पीन",
+      "propuesta": "शरीर पर गोदने गुदाए दे बंदे पीन।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "beber",
+      "indice": 63,
+      "original": "सिंगल लोक पींदे न।",
+      "propuesta": "बिना प्रेमी साथी आह्ले लोक पीन।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "beber",
+      "indice": 64,
+      "original": "जेह्ड़े long-distance relation च रौह चुके न, सारे पीन",
+      "propuesta": "जेह्ड़े दूर रौहंदे प्रेमी साथी कन्नै रिश्ते च रेहे दे न ओह् सारे पीन।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "beber",
+      "indice": 65,
+      "original": "3 थमां ज्यादा tattoos वाले पीन",
+      "propuesta": "3 थमां मते गोदने गुदाए दे बंदे पीन।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "beber",
+      "indice": 66,
+      "original": "जिनें दे नांऽ च अ ऐ, ओ पीन",
+      "propuesta": "जिनें दे नांऽ च अ जां आ दी आवाज ऐ ओह् पीन।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "beber",
+      "indice": 67,
+      "original": "जिनें दे नांऽ च ए ऐ, ओ पीन",
+      "propuesta": "जिनें दे नांऽ च ए दी आवाज ऐ ओह् पीन।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "beber",
+      "indice": 68,
+      "original": "जिनें दे नांऽ च इ ऐ, ओ पीन",
+      "propuesta": "जिनें दे नांऽ च इ जां ई दी आवाज ऐ ओह् पीन।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "beber",
+      "indice": 69,
+      "original": "जिनें दे नांऽ च ओ ऐ, ओ पीन",
+      "propuesta": "जिनें दे नांऽ च ओ दी आवाज ऐ ओह् पीन।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "beber",
+      "indice": 70,
+      "original": "जिनें दे नांऽ च उ ऐ, ओ पीन",
+      "propuesta": "जिनें दे नांऽ च उ जां ऊ दी आवाज ऐ ओह् पीन।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "beber",
+      "indice": 72,
+      "original": "इस चंगी gathering दे नाम ते सारे toast करियै पीओ",
+      "propuesta": "इस चंगी मुलाकात दे नांऽ पर सारे गिलास चुक्कियै पीओ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "beber",
+      "indice": 73,
+      "original": "अगली turn च जेह्ड़े हस्सन ते जेह्ड़े कुसै गी हसान, सारे पीन",
+      "propuesta": "अगली बारी च जेह्ड़े हस्सन ते जेह्ड़े कुसै गी हस्सान सारे पीन।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "beber",
+      "indice": 74,
+      "original": "फर्श lava ऐ: जेह्ड़ा आखरी ऊंची चीज ते चढ़ै, ओ अपना glass मुकाए",
+      "propuesta": "फर्श खौलदा लावा ऐ: जेह्ड़ा आखरी उंची चीज़ पर चढ़ै ओह् अपना गिलास मुकाए।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "beber",
+      "indice": 75,
+      "original": "dark/brown hair वाले पीन",
+      "propuesta": "काले जां भूरे बालें आह्ले पीन।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "beber",
+      "indice": 76,
+      "original": "80 kg थमां ज्यादा वजन वाले अपना drink मुकान",
+      "propuesta": "80 kg थमां मते वजन आह्ले अपना गिलास मुकान।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "beber",
+      "indice": 78,
+      "original": "relation च रहने वाले पीन",
+      "propuesta": "प्रेमी साथी आह्ले पीन।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "beber",
+      "indice": 79,
+      "original": "light skin tone वाले पीन",
+      "propuesta": "गोरी चमड़ी आह्ले पीन।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "beber",
+      "indice": 80,
+      "original": "blond hair वाले पीन",
+      "propuesta": "सुनहरे बालें आह्ले पीन।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "beber",
+      "indice": 81,
+      "original": "हर player दा surname दस्स। हर गलती ते 1 घूंट पी",
+      "propuesta": "हर खिलाड़ी दा कुलनाम दस्स। हर गलती पर 1 घूंट पी।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "beber",
+      "indice": 82,
+      "original": "इक film दा नांऽ दस्स। जेह्ड़े नेईं दिक्खी, ओ पीन",
+      "propuesta": "इक फिल्म दा नांऽ दस्स। जेह्ड़े नेईं दिक्खी ओह् पीन।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "beber",
+      "indice": 83,
+      "original": "heels पाए player पीन",
+      "propuesta": "उंची अड्डी दे जूते पाने आह्ले पीन।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "beber",
+      "indice": 84,
+      "original": "watch पाई ऐ तां पी",
+      "propuesta": "घड़ी पाई ऐ तां पी।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "beber",
+      "indice": 85,
+      "original": "rings पाईयां न तां पी",
+      "propuesta": "मुंदरियां पाइयां न तां पी।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "beber",
+      "indice": 86,
+      "original": "phone नजर आ रेहा ऐ तां पी",
+      "propuesta": "तेरा मोबाइल नजर आ रेहा ऐ तां पी।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "beber",
+      "indice": 87,
+      "original": "सारे ओन्ने गै घूंट पीन जिन्ने पिछले राउंड च पीते हे",
+      "propuesta": "सारे उन्ने गै घूंट पीन जिन्ने पिछली बारी पीते हे।"
     }
   ],
-  "siguiente": [
-    "non_ios",
-    "beber",
-    0
-  ]
+  "siguiente": null
 }
 <!-- AUDIT-END -->
