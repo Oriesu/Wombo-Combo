@@ -119,6 +119,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           179
         ]
+      ],
+      "retos": [
+        [
+          0,
+          79
+        ]
       ]
     },
     "non_ios": {}
@@ -1565,12 +1571,159 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 179,
       "original": "Èske ou gade porno?",
       "propuesta": "Èske ou gade pònografi?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "retos",
+      "indice": 0,
+      "original": "---- vide yon resipyan dlo sou ou",
+      "propuesta": "---- vide yon bokit dlo sou ou"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "retos",
+      "indice": 5,
+      "original": "----, ---- ak ou fè 5 squat ansanm pandan nou kenbe men. Chak fwa nou desann, di 'oh, wi'",
+      "propuesta": "----, ---- ak ou fè 5 akoupi ansanm pandan nou kenbe men. Chak fwa nou desann, di 'O, wi'"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "retos",
+      "indice": 8,
+      "original": "Devine 5 bagay ki nan yon sak oswa sakado lòt jwè yo chwazi. Pran yon ti tap nan kou pou chak move repons",
+      "propuesta": "Devine 5 bagay ki nan yon sak oswa sakado lòt jwè yo chwazi. Pran yon ti tap dèyè tèt ou pou chak move repons"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "retos",
+      "indice": 10,
+      "original": "Devine nimewo soulye chak jwè. Mete soulye moun ou te pi lwen nimewo li a",
+      "propuesta": "Devine gwosè soulye chak jwè. Mete soulye moun ou te pi twonpe w sou gwosè li a"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "retos",
+      "indice": 14,
+      "original": "Fè yon ti breakdance",
+      "propuesta": "Fè yon ti dans brekdans"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "retos",
+      "indice": 16,
+      "original": "Danse Macarena",
+      "propuesta": "Danse Makarenna"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "retos",
+      "indice": 17,
+      "original": "Danse konpa ak ----",
+      "propuesta": "Danse tango ak ----"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "retos",
+      "indice": 30,
+      "original": "Chak lòt jwè ba w yon kalòt sou pati kò li chwazi oswa fè yon squat pou chak jwè",
+      "propuesta": "Chak lòt jwè ba w yon kalòt sou pati kò li chwazi oswa ou menm fè yon akoupi pou chak lòt jwè"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "retos",
+      "indice": 34,
+      "original": "Chante opera",
+      "propuesta": "Chante yon chante opera"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "retos",
+      "indice": 37,
+      "original": "Ekri 'Waw, HOT!' kòm kòmantè sou premye foto ou wè lè ou louvri Instagram",
+      "propuesta": "Ekri 'Waw, ala bèl!' kòm kòmantè sou premye foto ou wè lè ou louvri Instagram"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "retos",
+      "indice": 41,
+      "original": "Reponn yon story o aza ak sa gwoup la chwazi",
+      "propuesta": "Reponn yon piblikasyon tanporè ou chwazi o aza ak sa gwoup la chwazi"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "retos",
+      "indice": 48,
+      "original": "Rakonte tout moun youn nan rèv mouye ou yo",
+      "propuesta": "Rakonte tout moun youn nan rèv erotik ou yo"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "retos",
+      "indice": 50,
+      "original": "Bay zanmi w yon klas mèt sou kijan pou jwenn klitoris la",
+      "propuesta": "Bay zanmi w yon gwo leson sou fason pou jwenn klitoris la"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "retos",
+      "indice": 56,
+      "original": "Bay tout moun menm sèks avè w yon ti bo",
+      "propuesta": "Bay tout moun menm sèks avè w yon ti bo sou bouch"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "retos",
+      "indice": 57,
+      "original": "Bay tout moun sèks opoze a yon ti bo",
+      "propuesta": "Bay tout moun sèks opoze a yon ti bo sou bouch"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "retos",
+      "indice": 59,
+      "original": "Bay 5 like sou foto premye moun ki pa popilè ou wè sou Instagram",
+      "propuesta": "Peze bouton 'renmen' sou 5 foto premye moun ki pa popilè ou wè sou Instagram"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "retos",
+      "indice": 65,
+      "original": "Deklare lanmou w bay premye chat WhatsApp nan lis ou a, san fanmi ni gwoup",
+      "propuesta": "Deklare lanmou w bay premye moun nan lis konvèsasyon WhatsApp ou a, san fanmi ni gwoup"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "retos",
+      "indice": 67,
+      "original": "Kite ---- poste yon story sou Instagram ou. Kite l la jouk jwèt la fini",
+      "propuesta": "Kite ---- mete yon piblikasyon tanporè sou Instagram ou. Kite l la jouk jwèt la fini"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "retos",
+      "indice": 71,
+      "original": "Kite yon moun ekri yon mo sou fwon w ak lipstick. Kite l la jouk jwèt la fini",
+      "propuesta": "Kite yon moun ekri yon mo sou fwon w ak wouj pou bouch. Kite l la jouk jwèt la fini"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "retos",
+      "indice": 75,
+      "original": "Kite lòt jwè yo karese w pandan w ap miaule ak ronronnen tankou chat",
+      "propuesta": "Kite lòt jwè yo karese w pandan w ap fè 'miaou' epi w ap gwonde dousman tankou yon chat"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "retos",
+      "indice": 76,
+      "original": "Kite yon moun rache kèk plim sou bra w",
+      "propuesta": "Kite yon moun rache kèk pwal sou bra w"
     }
   ],
   "siguiente": [
     "ios",
     "retos",
-    0
+    80
   ]
 }
 <!-- AUDIT-END -->
