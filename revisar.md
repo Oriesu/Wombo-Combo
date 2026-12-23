@@ -124,7 +124,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          119
+          239
         ]
       ]
     },
@@ -2167,12 +2167,278 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 119,
       "original": "Δεν έχω πει ποτέ «δεν προσβάλλω» αμέσως πριν προσβάλω κάποιον.",
       "propuesta": "Ποτέ δεν έχω πει «δεν θέλω να σε προσβάλω» λίγο πριν προσβάλω κάποιον."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "yoNuncaFrases",
+      "indice": 120,
+      "original": "Δεν είπα ποτέ «ένα και φύγαμε» γνωρίζοντας πολύ καλά ότι ήταν ψέμα.",
+      "propuesta": "Ποτέ δεν έχω πει «ένα ακόμα και φύγαμε», ξέροντας πολύ καλά ότι λέω ψέματα."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "yoNuncaFrases",
+      "indice": 121,
+      "original": "Δεν έχω πει ποτέ «το έκανα αυτό» βλέποντας επαγγελματικά αθλήματα από τον καναπέ.",
+      "propuesta": "Ποτέ δεν έχω πει «κι εγώ το έκανα αυτό», βλέποντας επαγγελματίες αθλητές από τον καναπέ μου."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "yoNuncaFrases",
+      "indice": 126,
+      "original": "Ποτέ δεν μου έχει αρέσει να με χτυπάνε στο σεξ.",
+      "propuesta": "Ποτέ δεν μου έχει αρέσει να τρώω σφαλιάρα την ώρα του σεξ."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "yoNuncaFrases",
+      "indice": 127,
+      "original": "Ποτέ δεν μου άρεσε πραγματικά ένα δράμα που δεν είχε καμία απολύτως σχέση με εμένα.",
+      "propuesta": "Ποτέ δεν έχω απολαύσει υπερβολικά ένα δράμα που δεν είχε καμία απολύτως σχέση με εμένα."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "yoNuncaFrases",
+      "indice": 128,
+      "original": "Ποτέ δεν έχω δώσει σπέρμα.",
+      "propuesta": "Ποτέ δεν έχω κάνει δωρεά σπέρματος."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "yoNuncaFrases",
+      "indice": 131,
+      "original": "Ποτέ δεν έχω αμφιβάλλει για το ποιο φύλο με ελκύει.",
+      "propuesta": "Ποτέ δεν έχω αμφιβάλει για τον σεξουαλικό προσανατολισμό μου."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "yoNuncaFrases",
+      "indice": 134,
+      "original": "Ποτέ δεν έχω κάνει σχέση πάνω από 2 χρόνια.",
+      "propuesta": "Ποτέ δεν έχω μείνει σε σχέση πάνω από 2 χρόνια."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "yoNuncaFrases",
+      "indice": 137,
+      "original": "Ποτέ δεν άρχισα να μελετώ σοβαρά το προηγούμενο βράδυ.",
+      "propuesta": "Ποτέ δεν έχω αρχίσει το σοβαρό διάβασμα το προηγούμενο βράδυ."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "yoNuncaFrases",
+      "indice": 138,
+      "original": "Δεν έχω ξεκινήσει ποτέ δίαιτα Δευτέρα και την έστειλα στο διάολο πριν από την Τετάρτη.",
+      "propuesta": "Ποτέ δεν έχω αρχίσει δίαιτα τη Δευτέρα και την έχω γράψει στα παλιά μου τα παπούτσια πριν από την Τετάρτη."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "yoNuncaFrases",
+      "indice": 139,
+      "original": "Δεν ξεκίνησα ποτέ μια σειρά απλά επειδή όλοι μιλούσαν γι' αυτήν.",
+      "propuesta": "Ποτέ δεν έχω αρχίσει μια σειρά μόνο και μόνο επειδή όλοι μιλούσαν γι’ αυτήν."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "yoNuncaFrases",
+      "indice": 140,
+      "original": "Ποτέ δεν έχω βρει sex toys άλλου.",
+      "propuesta": "Ποτέ δεν έχω βρει ερωτικά βοηθήματα άλλου ατόμου."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "yoNuncaFrases",
+      "indice": 141,
+      "original": "Ποτέ δεν έχω ξανακάνει πρόβα λογομαχίας στη φαντασία μου και κέρδισα με μεγάλη διαφορά.",
+      "propuesta": "Ποτέ δεν έχω κάνει πρόβα έναν καβγά στη φαντασία μου και τον έχω κερδίσει πανηγυρικά."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "yoNuncaFrases",
+      "indice": 145,
+      "original": "Ποτέ δεν έχω στείλει μεταφορά μέσω κινητού με αιτιολογία που θα μπορούσε να χρησιμοποιηθεί ως αποδεικτικό στο δικαστήριο.",
+      "propuesta": "Ποτέ δεν έχω στείλει χρήματα μέσω IRIS με αιτιολογία που θα μπορούσε να χρησιμοποιηθεί ως αποδεικτικό στοιχείο στο δικαστήριο."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "yoNuncaFrases",
+      "indice": 146,
+      "original": "Ποτέ δεν έχω στείλει sext σε λάθος άτομο.",
+      "propuesta": "Ποτέ δεν έχω στείλει πονηρό μήνυμα σε λάθος άτομο."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "yoNuncaFrases",
+      "indice": 147,
+      "original": "Δεν έχω στείλει ποτέ \"χαχαχαχα\" χωρίς να γελάσω το παραμικρό.",
+      "propuesta": "Ποτέ δεν έχω στείλει «χαχαχαχα» χωρίς να έχω γελάσει στο ελάχιστο."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "yoNuncaFrases",
+      "indice": 149,
+      "original": "Ποτέ δεν έχω στείλει μεθυσμένο μήνυμα στον/στην πρώην μου.",
+      "propuesta": "Ποτέ δεν έχω στείλει μήνυμα στον ή στην πρώην μου ενώ ήμουν μεθυσμένος ή μεθυσμένη."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "yoNuncaFrases",
+      "indice": 153,
+      "original": "Δεν περίμενα ποτέ την ημέρα πληρωμής σαν να ήταν Χριστούγεννα.",
+      "propuesta": "Ποτέ δεν έχω περιμένει την ημέρα πληρωμής σαν να ήταν Χριστούγεννα."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "yoNuncaFrases",
+      "indice": 159,
+      "original": "Ποτέ δεν έχω φάει friendzone.",
+      "propuesta": "Ποτέ δεν μου έχει πει κάποιος που γούσταρα ότι με βλέπει μόνο φιλικά."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "yoNuncaFrases",
+      "indice": 164,
+      "original": "Ποτέ δεν έχω λείψει από μάθημα και μετά αγανάκτησα επειδή εκεί εξήγησαν κάτι σημαντικό.",
+      "propuesta": "Ποτέ δεν έχω λείψει από μάθημα και μετά αγανακτήσει επειδή εξηγήθηκε κάτι σημαντικό."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "yoNuncaFrases",
+      "indice": 168,
+      "original": "Ποτέ δεν προσποιήθηκα ότι ξέρω τραγούδι για να μη μοιάζω με παππού.",
+      "propuesta": "Ποτέ δεν έχω προσποιηθεί ότι ξέρω ένα τραγούδι για να μη μοιάζω με παππού."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "yoNuncaFrases",
+      "indice": 169,
+      "original": "Ποτέ δεν προσποιήθηκα ότι κατάλαβα το τέλος μιας ταινίας.",
+      "propuesta": "Ποτέ δεν έχω προσποιηθεί ότι κατάλαβα το τέλος μιας ταινίας."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "yoNuncaFrases",
+      "indice": 170,
+      "original": "Ποτέ δεν προσποιήθηκα ότι καταλαβαίνω τι μου εξηγούσε ένας μηχανικός για να μην φανεί ότι θα μπορούσαν εύκολα να με εξαπατήσουν.",
+      "propuesta": "Ποτέ δεν έχω προσποιηθεί ότι καταλαβαίνω τι μου εξηγεί ένας μηχανικός για να μη φανεί ότι μπορεί εύκολα να με κοροϊδέψει."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "yoNuncaFrases",
+      "indice": 171,
+      "original": "Ποτέ δεν προσποιήθηκα ότι είμαι συγκεντρωμένος στο τηλέφωνό μου για να αποφύγω να πω ένα γεια σε κάποιον.",
+      "propuesta": "Ποτέ δεν έχω προσποιηθεί ότι είμαι απορροφημένος ή απορροφημένη στο κινητό μου για να αποφύγω να χαιρετήσω κάποιον."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "yoNuncaFrases",
+      "indice": 172,
+      "original": "Ποτέ δεν προσποιήθηκα ότι έκανα κάτι όταν περνούσε το αφεντικό ή ο δάσκαλός μου.",
+      "propuesta": "Ποτέ δεν έχω κάνει ότι ασχολούμαι με κάτι όταν περνούσε κοντά μου το αφεντικό ή ο καθηγητής μου."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "yoNuncaFrases",
+      "indice": 174,
+      "original": "Ποτέ δεν προσποιήθηκα τεχνικά προβλήματα για να δικαιολογήσω κάτι που απλά δεν είχα κάνει.",
+      "propuesta": "Ποτέ δεν έχω επικαλεστεί δήθεν τεχνικά προβλήματα για να δικαιολογήσω κάτι που απλώς δεν είχα κάνει."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "yoNuncaFrases",
+      "indice": 175,
+      "original": "Ποτέ δεν προσποιήθηκα ότι αναγνωρίζω κάποιον που με ήξερε ξεκάθαρα και δεν είχα ιδέα ποιος ήταν.",
+      "propuesta": "Ποτέ δεν έχω προσποιηθεί ότι αναγνωρίζω κάποιον που με ήξερε ξεκάθαρα, ενώ δεν είχα ιδέα ποιος ήταν."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "yoNuncaFrases",
+      "indice": 176,
+      "original": "Ποτέ δεν προσποιήθηκα ότι ήξερα για το ποδόσφαιρο κατά τη διάρκεια μιας συνομιλίας.",
+      "propuesta": "Ποτέ δεν έχω προσποιηθεί σε συζήτηση ότι ξέρω από ποδόσφαιρο."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "yoNuncaFrases",
+      "indice": 180,
+      "original": "Ποτέ δεν έχω κάνει σεξ με άτομο του ίδιου φύλου.",
+      "propuesta": "Ποτέ δεν έχω κάνει σεξ με άτομο του ίδιου φύλου με το δικό μου."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "yoNuncaFrases",
+      "indice": 186,
+      "original": "Ποτέ δεν έχω κάνει σεξ με το κατοικίδιό μου στο ίδιο δωμάτιο.",
+      "propuesta": "Ποτέ δεν έχω κάνει σεξ μπροστά στο κατοικίδιό μου."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "yoNuncaFrases",
+      "indice": 209,
+      "original": "Ποτέ δεν έχω ξοδέψει χρήματα για να γλιτώσω μια γελοία μικρή προσπάθεια.",
+      "propuesta": "Ποτέ δεν έχω ξοδέψει λεφτά για να γλιτώσω γελοία μικρό κόπο."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "yoNuncaFrases",
+      "indice": 225,
+      "original": "Ποτέ δεν έχω κάνει ή δεχτεί titjob.",
+      "propuesta": "Ποτέ δεν έχω κάνει ή δεχτεί σεξουαλική διέγερση με το στήθος."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "yoNuncaFrases",
+      "indice": 226,
+      "original": "Ποτέ δεν έχω κάνει skydiving.",
+      "propuesta": "Ποτέ δεν έχω κάνει ελεύθερη πτώση με αλεξίπτωτο."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "yoNuncaFrases",
+      "indice": 227,
+      "original": "Δεν έχω κάνει ποτέ bungee jumping",
+      "propuesta": "Ποτέ δεν έχω κάνει μπάντζι τζάμπινγκ."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "yoNuncaFrases",
+      "indice": 228,
+      "original": "Ποτέ δεν έχω κάνει sexting.",
+      "propuesta": "Ποτέ δεν έχω ανταλλάξει σεξουαλικά μηνύματα."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "yoNuncaFrases",
+      "indice": 229,
+      "original": "Ποτέ δεν έχω κάνει snowboard.",
+      "propuesta": "Ποτέ δεν έχω κάνει σνόουμπορντ."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "yoNuncaFrases",
+      "indice": 230,
+      "original": "Ποτέ δεν έχω κάνει surf.",
+      "propuesta": "Ποτέ δεν έχω κάνει σερφ."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "yoNuncaFrases",
+      "indice": 231,
+      "original": "Ποτέ δεν έχω κάνει topless ηλιοθεραπεία.",
+      "propuesta": "Ποτέ δεν έχω μείνει με γυμνό στήθος δημόσια."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "yoNuncaFrases",
+      "indice": 234,
+      "original": "Ποτέ δεν έχω κάνει stream στο Twitch.",
+      "propuesta": "Ποτέ δεν έχω κάνει ζωντανή μετάδοση στο Twitch."
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    120
+    240
   ]
 }
 <!-- AUDIT-END -->
