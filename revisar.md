@@ -122,7 +122,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          179
+          279
         ]
       ]
     },
@@ -296,12 +296,75 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 160,
       "original": "Serveri aperippat 'Suna piumaviuk?' akissutit pingasut taakkit",
       "propuesta": "Tunniussisup aperippatit 'Suna piumaviuk?' akissutit pingasut taakkit"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "challenges123",
+      "indice": 181,
+      "original": "Pingasunik assigiinngitsunik naammassillugu: Toqunissaq pitsaaneruvoq uannit...",
+      "propuesta": "Pingasunik assigiinngitsunik naammassillugu: Toqujumavunga, taamaaliussaguma..."
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "challenges123",
+      "indice": 185,
+      "original": "Maria Meeraq immaqa taama puritanerujussuunnginneranut tunngavilersuutit pingasut saqqummiukkit.",
+      "propuesta": "Jomfru Maria immaqa taama puritanerujussuunnginneranut tunngavilersuutit pingasut saqqummiukkit."
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "challenges123",
+      "indice": 192,
+      "original": "Ikinngutit kunissallugu pissutaasut pingasut oqaatigikkit",
+      "propuesta": "Ikinngutit kuninnissaanut pissutaasut pingasut oqaatigikkit"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "challenges123",
+      "indice": 213,
+      "original": "Togimi imaluunniit metro-mi perusuersartarfimmut toqqorniarnissamut pissutaasut pingasut oqaatigikkit",
+      "propuesta": "Umiarsuarmi ilaasartaatip perusuersartarfianut toqqorniarnissamut pissutaasut pingasut oqaatigikkit"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "challenges123",
+      "indice": 218,
+      "original": "Sissami sex-ernnginnissamut pissutaasut pingasut oqaatigikkit",
+      "propuesta": "Sissami sex-ernissamut naaggaarnernut pissutaasut pingasut oqaatigikkit"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "challenges123",
+      "indice": 219,
+      "original": "Meeqqiornnginnissamut pissutaasut pingasut oqaatigikkit",
+      "propuesta": "Meeqqanik peqannginnissamut pissutaasut pingasut oqaatigikkit"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "challenges123",
+      "indice": 225,
+      "original": "Ataataq ernerlu sex-eqatiginissaannut, Anersaalli Illernartoq pinnagu, pissutaasut pingasut oqaatigikkit",
+      "propuesta": "Ataataq ernerlu sex-eqatiginissaannut (Anersaalli Illernartoq pinnagu) pissutaasut pingasut oqaatigikkit"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "challenges123",
+      "indice": 249,
+      "original": "Sex sioqqullugu nallavinni niaqup ataanut ilillugit kingornalu tigusinnaasatit pingasut taakkit",
+      "propuesta": "Sex sioqqullugu akisivit ataanut ilillugit sex-ertillutillu tigusinnaasatit pingasut taakkit"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "challenges123",
+      "indice": 268,
+      "original": "Kondomit nioqqutissiat aqqi pingasut taakkit",
+      "propuesta": "Kondomit mærkii pingasut taakkit"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    180
+    280
   ]
 }
 <!-- AUDIT-END -->
