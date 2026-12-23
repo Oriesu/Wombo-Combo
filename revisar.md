@@ -140,7 +140,44 @@ No quedan dudas específicas documentadas que requieran una entrada independient
         ]
       ]
     },
-    "non_ios": {}
+    "non_ios": {
+      "rules": [
+        [
+          0,
+          32
+        ]
+      ],
+      "frikiQuestions": [
+        [
+          0,
+          22
+        ]
+      ],
+      "challenges123": [
+        [
+          0,
+          413
+        ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          133
+        ]
+      ],
+      "preferencias": [
+        [
+          0,
+          154
+        ]
+      ],
+      "verdades": [
+        [
+          0,
+          182
+        ]
+      ]
+    }
   },
   "cambios": [
     {
@@ -1192,11 +1229,326 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 295,
       "original": "Trainer",
       "propuesta": "Running shoe"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "rules",
+      "indice": 1,
+      "original": "You're now the group's official flirt. Wink at any player whenever you want, and they must answer with a pick-up line. If they don't, they drink 1 sip",
+      "propuesta": "You're now the group's official flirt. Wink at any player whenever you want, and they must pay you a compliment. If they don't, they drink 1 sip"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "rules",
+      "indice": 8,
+      "original": "The other players dress you as awkwardly and ridiculously as they can. Stay like that until the end of the game",
+      "propuesta": "The other players dress you as uncomfortably and awkwardly as they can. Stay like that until the end of the game"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "rules",
+      "indice": 19,
+      "original": "Nobody can touch their phone, except to play Wombo Combo or complete a challenge. The first person who does drinks 3 sips",
+      "propuesta": "Nobody can touch their phone except to play Wombo Combo or complete a challenge. The first person to break this rule drinks 3 sips"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "rules",
+      "indice": 23,
+      "original": "In turn order, each player gives 1 sip to any player they choose",
+      "propuesta": "In turn order, each player assigns 1 sip to any player they choose"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "frikiQuestions",
+      "indice": 8,
+      "original": "Take turns naming famous SpongeBob SquarePants quotes",
+      "propuesta": "Take turns naming famous quotes from SpongeBob SquarePants"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "frikiQuestions",
+      "indice": 9,
+      "original": "Take turns naming rugby union players",
+      "propuesta": "Take turns naming Australian or New Zealand rugby union players"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "challenges123",
+      "indice": 0,
+      "original": "Remember the questions, sentences or challenges from the last 3 turns",
+      "propuesta": "Recall the questions, statements or challenges from the last 3 turns"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "challenges123",
+      "indice": 24,
+      "original": "Name 3 things you hated as a child but love now",
+      "propuesta": "Name 3 things that disgusted you as a child but you love now"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "challenges123",
+      "indice": 38,
+      "original": "Name 3 things you would give to someone you're flirting with",
+      "propuesta": "Name 3 things you would give someone you've hooked up with"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "challenges123",
+      "indice": 59,
+      "original": "Name 3 things you love getting wet",
+      "propuesta": "Name 3 things you love to get wet"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "challenges123",
+      "indice": 97,
+      "original": "Name 3 things a bartender might say while serving a beer",
+      "propuesta": "Name 3 typical pick-up lines a player would use"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "challenges123",
+      "indice": 115,
+      "original": "Name 3 moments when you let your date pay",
+      "propuesta": "Name 3 times when you let your date pay"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "challenges123",
+      "indice": 119,
+      "original": "Name 3 truly embarrassing moments you had as a kid",
+      "propuesta": "Name 3 truly embarrassing things we did as kids"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "challenges123",
+      "indice": 128,
+      "original": "Name 3 reasons to have haemorrhoids",
+      "propuesta": "Name 3 reasons you might get haemorrhoids"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "challenges123",
+      "indice": 143,
+      "original": "Name 3 reasons to go to church wearing a thong",
+      "propuesta": "Name 3 reasons to go to church wearing a G-string"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "Name 3 reasons to switch teams",
+      "propuesta": "Name 3 reasons you would date someone of your own gender"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "challenges123",
+      "indice": 185,
+      "original": "Give 3 reasons why the group's biggest goody-two-shoes might not be so innocent after all",
+      "propuesta": "Give 3 arguments that the Virgin Mary wasn't so innocent after all"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "challenges123",
+      "indice": 208,
+      "original": "Give 3 reasons to meet your friend's ex",
+      "propuesta": "Give 3 reasons to meet up with your friend's ex"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "challenges123",
+      "indice": 225,
+      "original": "Give 3 reasons to sleep with both the father and the son, but not the Holy Spirit",
+      "propuesta": "Give 3 reasons to sleep with both the father and the son"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "challenges123",
+      "indice": 260,
+      "original": "Name 3 things your grandmother always says",
+      "propuesta": "Name 3 phrases your grandmother always says"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "challenges123",
+      "indice": 270,
+      "original": "Name 3 moments when you squeeze your arse",
+      "propuesta": "Name 3 moments when you clench your arse cheeks"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "challenges123",
+      "indice": 371,
+      "original": "Name 3 reasons you might catch COVID-19",
+      "propuesta": "Name 3 reasons you'd be willing to catch COVID-19"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 20,
+      "original": "Who is most likely to say 'I am not racist, but...' ?",
+      "propuesta": "Who is most likely to say 'I'm not racist, but...'?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 23,
+      "original": "Who is most likely to still be hot at 70?",
+      "propuesta": "Who is most likely to be the hottest at 70?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 61,
+      "original": "Who is most likely to last no time in bed?",
+      "propuesta": "Who is most likely to last no time at all in bed?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 67,
+      "original": "Who is most likely to lose their virginity the latest?",
+      "propuesta": "Who is most likely to lose their virginity last?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 109,
+      "original": "Who is most likely to secretly be obsessive about everything?",
+      "propuesta": "Who is most likely to be secretly obsessive?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 111,
+      "original": "Who is most likely to post a photo without caring whether everyone else looks terrible?",
+      "propuesta": "Who is most likely to post a photo on social media without caring whether everyone else looks good?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 114,
+      "original": "Who is most likely to help you while you hug the toilet? This angel may give their sip to someone else if they want",
+      "propuesta": "Who is most likely to help you while you're hugging the toilet? This angel may give their sip to someone else if they want"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "preferencias",
+      "indice": 5,
+      "original": "Only be able to walk while slipping around or only crawl?",
+      "propuesta": "Only be able to walk by slipping and sliding or only be able to crawl?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "preferencias",
+      "indice": 15,
+      "original": "Wake up in the boot of a car with no idea how you got there or open your own boot and find someone sleeping inside?",
+      "propuesta": "Wake up in the boot of a car with no idea how you got there or open the boot of your own car and find someone sleeping inside?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "preferencias",
+      "indice": 20,
+      "original": "In a zombie apocalypse, would you rather zombies could only be killed by licking their ears, or they leave you alone if you masturbate them?",
+      "propuesta": "In a zombie apocalypse, would you rather be able to kill zombies only by licking one of their ears, or have them leave you alone if you masturbate them?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "preferencias",
+      "indice": 24,
+      "original": "Win 50 grand or have your best mate win a million?",
+      "propuesta": "Win $50,000 or have your best mate win $1 million?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "preferencias",
+      "indice": 51,
+      "original": "Never have a holiday again or listen to a one-hour Fidel Castro speech every morning?",
+      "propuesta": "Never go on holiday again or listen to a one-hour Fidel Castro speech every morning?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "preferencias",
+      "indice": 56,
+      "original": "Step on a syringe on top of a pile of crack or spend a week in an abandoned occupied building?",
+      "propuesta": "Step on a syringe on top of a pile of crack or spend a week in a squat?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "preferencias",
+      "indice": 63,
+      "original": "Every time your national team scores, the nearest person hits you hard, or live in a world where Messi was born in France and France won the 2022 World Cup?",
+      "propuesta": "Every time your national rugby team scores, the nearest person hits you hard, or live in a world where Richie McCaw was born in France and France won the 2011 Rugby World Cup?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "preferencias",
+      "indice": 72,
+      "original": "Have the Louvre open an exhibition about your entire love life or sleep inside a rubbish truck for a month?",
+      "propuesta": "Have a major national art gallery open an exhibition about your entire love life or sleep inside a rubbish truck for a month?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "preferencias",
+      "indice": 105,
+      "original": "Be enslaved by a kind millionaire or be the partner of a complete asshole?",
+      "propuesta": "Be the slave of a kind millionaire or be the partner of a complete arsehole?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "preferencias",
+      "indice": 115,
+      "original": "Be a happy homeless person in New York or be Hitler two years before his suicide?",
+      "propuesta": "Be a happy homeless person in a major city or be Hitler two years before his suicide?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "preferencias",
+      "indice": 137,
+      "original": "Have a robotic arm that steals things or one that keeps grabbing people's butts?",
+      "propuesta": "Have a robotic arm that steals things or one that keeps grabbing people's arses?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "verdades",
+      "indice": 68,
+      "original": "You are in danger and call 2 players: who answers immediately and who replies a week later?",
+      "propuesta": "You're in danger and call 2 players: who picks up straight away and who gets back to you a week later?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "verdades",
+      "indice": 103,
+      "original": "How old were you when you had your first kiss? Drink half that number in sips",
+      "propuesta": "At what age did you have your first kiss? Drink half that number in sips"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "verdades",
+      "indice": 119,
+      "original": "What would you do if you accidentally sent a nude to your class or work group and could not delete it?",
+      "propuesta": "What would you do if you accidentally sent a nude to your class or work group chat and couldn't delete it?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "verdades",
+      "indice": 154,
+      "original": "If you were stuck on an island for 3 days, which player would you take with you?",
+      "propuesta": "If you were stranded on an island for 3 days, which player would you take with you?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "verdades",
+      "indice": 176,
+      "original": "Would you tattoo ----'s face on yourself for 50 grand?",
+      "propuesta": "Would you tattoo ----'s face on yourself for $50,000?"
     }
   ],
   "siguiente": [
     "non_ios",
-    "rules",
+    "retos",
     0
   ]
 }
