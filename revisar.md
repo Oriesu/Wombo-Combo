@@ -138,7 +138,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          359
+          413
         ]
       ]
     },
@@ -662,12 +662,89 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 359,
       "original": "Ачкычсыз пиво ачуунун 3 жолун ата",
       "propuesta": "Бөтөлкө ачкычсыз пиво ачуунун 3 жолун ата"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 371,
+      "original": "Covid-19ду атайын жуктуруп алгың келгендей 3 себеп ойлоп тап",
+      "propuesta": "Ковид-19ду атайын жуктуруп алгың келгендей 3 себеп ойлоп тап"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 373,
+      "original": "Орточо пенис өлчөмү чоң деп айтылган 3 өлкөнү ата",
+      "propuesta": "Пенистин орточо узундугу дүйнөлүк орточо көрсөткүчтөн жогору болгон 3 өлкөнү ата"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 375,
+      "original": "Сол жагыңдагы оюнчу «ыплас иштерди» кылгысы келген 3 адамды ата",
+      "propuesta": "Сол жагыңдагы оюнчу кимдер менен «ыплас иштерди» кылгысы келерин айт: 3 адамды ата"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 378,
+      "original": "Сенин оюңча «трэш ТВ» эмес 3 телеберүүнү ата",
+      "propuesta": "Сенин оюңча сапатсыз, маанисиз шоу болбогон 3 телеберүүнү ата"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 382,
+      "original": "Аналдык агартуу жасатканга 3 себеп ата",
+      "propuesta": "Анустун айланасын агартып алууга 3 себеп ата"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 386,
+      "original": "Мүчөңө Caesar соусун сүйкөгөнгө 3 абсурд себеп ата",
+      "propuesta": "Мүчөңө «Цезарь» соусун сүйкөгөнгө 3 себеп ата"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 387,
+      "original": "Тазалык курун колдонгонго 3 себеп ата",
+      "propuesta": "Жыныстык катнашка жол бербеген тазалык курун колдонгонго 3 себеп ата"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 388,
+      "original": "Досуңдун апасы менен жатышың керек деген 3 абсурд себеп айт",
+      "propuesta": "Досуңдун апасы менен жатышың керек деген 3 себеп айт"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 392,
+      "original": "Аныкы кичинекей экенин көрсөткөн 3 белгини ата",
+      "propuesta": "Пениси кичинекей экенин көрсөткөн 3 белгини ата"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 393,
+      "original": "Аныкы аябай чоң экенин көрсөткөн 3 белгини ата",
+      "propuesta": "Пениси аябай чоң экенин көрсөткөн 3 белгини ата"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 398,
+      "original": "Алып туруп «seen» кылып коё турган 3 түрдүү билдирүүнү ата",
+      "propuesta": "Окуп туруп жооп бербей коё турган 3 түрдүү билдирүүнү ата"
     }
   ],
   "siguiente": [
     "ios",
-    "challenges123",
-    360
+    "quienMasProbableFrases",
+    0
   ]
 }
 <!-- AUDIT-END -->
