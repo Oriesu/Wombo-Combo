@@ -140,7 +140,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          539
+          720
         ]
       ]
     },
@@ -2022,12 +2022,243 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 532,
       "original": "胸や体型を盛るパッドを使ったことない",
       "propuesta": "何かを大きく見せるために詰め物をしたことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 552,
+      "original": "親のどちらかがハイになってるところを見たことない",
+      "propuesta": "親のどちらかが薬物でハイになってるところを見たことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 554,
+      "original": "どう見ても違う料理を「パエリア」と呼んでるのを見て、犯罪だと思ったことない",
+      "propuesta": "どう見ても別物の料理を「寿司」と呼んでるのを見て、もはや犯罪だと思ったことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 566,
+      "original": "左隣の人とはディープキスしない",
+      "propuesta": "左隣の人とは絶対ディープキスしない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 567,
+      "original": "友達にいい感じの相手を紹介して成立させたことない",
+      "propuesta": "友達がディープキスできる相手を見つけるのを手伝ったことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 571,
+      "original": "この中の誰かのお尻をこっそり見たことない",
+      "propuesta": "この中の誰かのお尻をじっと見たことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 588,
+      "original": "Tinderで知り合った人と寝たことない",
+      "propuesta": "Tinderで知り合った人とセックスしたことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 589,
+      "original": "名前も知らない相手と寝たことない",
+      "propuesta": "名前も知らない相手とセックスしたことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 612,
+      "original": "コンドームを付けたままフェラしたことない",
+      "propuesta": "相手がコンドームを付けたままフェラしたことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 615,
+      "original": "イく時に相手へ何も言わなかったことない",
+      "propuesta": "相手に何も言わずにイったことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 635,
+      "original": "抜いてそのまま寝落ちしたことない",
+      "propuesta": "オナニーしてそのまま寝たことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 639,
+      "original": "自分で自分のチンコを口に入れようとしたことない",
+      "propuesta": "自分で自分のチンコをしゃぶろうとしたことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 641,
+      "original": "10歳を超えて年が離れた人といい感じになったことない",
+      "propuesta": "10歳を超えて年が離れた人とディープキスしたことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 642,
+      "original": "5歳を超えて年が離れた人といい感じになったことない",
+      "propuesta": "5歳を超えて年が離れた人とディープキスしたことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 643,
+      "original": "第三者を傷つけるため誰かといい感じになったことない",
+      "propuesta": "第三者を傷つけるため誰かとディープキスしたことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 644,
+      "original": "必死すぎて好きでもない相手といい感じになったことない",
+      "propuesta": "必死になって誰かとディープキスしたことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 645,
+      "original": "かわいそうだからという理由で誰かといい感じになったことない",
+      "propuesta": "かわいそうだからという理由で誰かとディープキスしたことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 646,
+      "original": "ここにいる誰かとイチャついたことない",
+      "propuesta": "ここにいる誰かとディープキスしたことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 647,
+      "original": "吐いた直後の人といい感じになったことない",
+      "propuesta": "吐いた直後の人とディープキスしたことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 648,
+      "original": "好きじゃない人といい感じになったことない",
+      "propuesta": "好きじゃない人とディープキスしたことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 649,
+      "original": "恋人がいる人といい感じになったことない",
+      "propuesta": "恋人がいる人とディープキスしたことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 650,
+      "original": "誰かといい感じになって直後に後悔したことない",
+      "propuesta": "誰かとディープキスして直後に後悔したことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 651,
+      "original": "同じ夜に違う性別の2人以上とイチャついたことない",
+      "propuesta": "同じ夜に違う性別の2人以上とディープキスしたことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 652,
+      "original": "同じ夜に2人以上とイチャついたことない",
+      "propuesta": "同じ夜に2人以上とディープキスしたことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 653,
+      "original": "同時に2人とイチャついたことない",
+      "propuesta": "同時に2人とディープキスしたことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 654,
+      "original": "友達と同じ相手といい感じになったことない",
+      "propuesta": "友達がディープキスした相手と自分もディープキスしたことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 655,
+      "original": "親友とイチャついたことない",
+      "propuesta": "親友とディープキスしたことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 656,
+      "original": "今これを読んでる人といい感じになったことない",
+      "propuesta": "今これを読んでる人とディープキスしたことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 657,
+      "original": "外国人といい感じになったり寝たりしたことない",
+      "propuesta": "外国人とディープキスしたりセックスしたりしたことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 658,
+      "original": "友達の元恋人といい感じになったり寝たりしたことない",
+      "propuesta": "友達の元恋人とディープキスしたりセックスしたりしたことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 665,
+      "original": "大人のおもちゃじゃない物を使ってオナニーしたことない",
+      "propuesta": "本来セックス用ではない物を使ってオナニーしたことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 684,
+      "original": "いい感じになった相手のことを忘れたことない",
+      "propuesta": "ディープキスした相手を忘れたことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 697,
+      "original": "ここにいる誰かといい感じになりたいと思ったことない",
+      "propuesta": "ここにいる誰かとディープキスしたいと思ったことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 716,
+      "original": "ここにいる誰かとは絶対イチャつかない",
+      "propuesta": "ここにいる誰かとは絶対ディープキスしない"
     }
   ],
   "siguiente": [
     "ios",
-    "yoNuncaFrases",
-    540
+    "impostorComunes",
+    0
   ]
 }
 <!-- AUDIT-END -->
