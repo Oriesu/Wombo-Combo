@@ -149,7 +149,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "verdades": [
         [
           0,
-          89
+          179
         ]
       ]
     },
@@ -3515,12 +3515,313 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 86,
       "original": "Last week su e sex kɛ ɓuri siŋ 2?",
       "propuesta": "Last lɔku su e sex kɛ ɓuri siŋ 2?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "verdades",
+      "indice": 90,
+      "original": "Lie tɔnɔ ya ɓe e bɔ e pɔɔ plenty time?",
+      "propuesta": "Lie tɔnɔ ya ɓe e bɔ e pɔɔ plenty tãi?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "verdades",
+      "indice": 92,
+      "original": "Zombie-ŋai world su pai: nuu ɓe bunker ya, nuu ɓe a ku first, da nuu ɓe a sex kɛ zombie da?",
+      "propuesta": "Zombie-ŋai world su pai: nuu ɓe bunker ya, nuu ɓe a ku file, da nuu ɓe a sex kɛ zombie da?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "verdades",
+      "indice": 93,
+      "original": "E money tɛɛ nɔ e pulu li e past moment tɔnɔ? ɲa, ɓe, da kula?",
+      "propuesta": "E sɛŋ-kau tɛɛ nɔ e pulu li e past moment tɔnɔ? ɲa, ɓe, da kula?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "verdades",
+      "indice": 94,
+      "original": "E partner cheat e ma e best friend da kɛɛ, e forgive?",
+      "propuesta": "E partner cheat e ma e wɔ barân lɛlɛ kpɔ da kɛɛ, e forgive?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "verdades",
+      "indice": 95,
+      "original": "seo-kau ɲa pɔɔ e stranger kill?",
+      "propuesta": "Sɛŋ-kau ɲa pɔɔ e nɔya kill?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "verdades",
+      "indice": 96,
+      "original": "seo-kau ɲa pɔɔ e eyebrow-ŋai shave?",
+      "propuesta": "Sɛŋ-kau ɲa pɔɔ e eyebrow-ŋai shave?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "verdades",
+      "indice": 99,
+      "original": "E pɛli year 10 pulu li, mɛni e change?",
+      "propuesta": "E pɛli káraŋ 10 pulu li, mɛni e change?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "verdades",
+      "indice": 101,
+      "original": "E age kaa ɲa e first kiss time?",
+      "propuesta": "E káraŋ kaa ɲa e file kiss tãi?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "verdades",
+      "indice": 105,
+      "original": "Mɛni strange kɛtɛ ɓe nuu e lɛɛ kɛ bed ma?",
+      "propuesta": "Mɛni strange kɛtɛ ɓe nuu e lɛɛ kɛ gbìŋ ma?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "verdades",
+      "indice": 107,
+      "original": "Mɛni shame kɛtɛ ɓe a kɛ e ma sex time?",
+      "propuesta": "Mɛni shame kɛtɛ ɓe a kɛ e ma sex tãi?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "verdades",
+      "indice": 108,
+      "original": "Lottery e win kɛɛ, mɛni first e kɛ?",
+      "propuesta": "Lottery e win kɛɛ, mɛni file e kɛ?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "verdades",
+      "indice": 115,
+      "original": "Mɛni e kɛ siŋ e vibrator gɛ e mother wɔ bedside table ma?",
+      "propuesta": "Mɛni e kɛ siŋ e vibrator gɛ e lee wɔ gbìŋ yala têebele ma?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "verdades",
+      "indice": 116,
+      "original": "Mɛni e kɛ siŋ e mother gɛ club su?",
+      "propuesta": "Mɛni e kɛ siŋ e lee gɛ club su?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "verdades",
+      "indice": 117,
+      "original": "Mɛni e kɛ siŋ e nude send class loo work group su by mistake da e fe pɛli delete?",
+      "propuesta": "Mɛni e kɛ siŋ e nude-photo tɛɛ class loo tii group su by mistake da e fe pɛli delete?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "verdades",
+      "indice": 118,
+      "original": "Mɛni e kɛ siŋ e nɔ bed su night da e maŋ nuu e pɛrɛ yãi?",
+      "propuesta": "Mɛni e kɛ siŋ e nɔ gbìŋ su kpíni da e maŋ nuu e pɛrɛ yãi?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "verdades",
+      "indice": 119,
+      "original": "Mɛni e kɛ siŋ e kaa opposite gender day tɔnɔ?",
+      "propuesta": "Mɛni e kɛ siŋ e kaa opposite gender yele tɔnɔ?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "verdades",
+      "indice": 121,
+      "original": "Mɛni e kɛ siŋ e gɛ gɛɛ e parent tɔnɔ e gbɛtɛ cheat?",
+      "propuesta": "Mɛni e kɛ siŋ e gɛ gɛɛ e lee loo e nân e gbɛtɛ cheat?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "verdades",
+      "indice": 122,
+      "original": "Mɛni e kɛ siŋ nuu threaten gɛɛ a e secret kɛtɛ bɔ public ma nɔ e fe money ɓe a pɛli e life change tɛɛ a ma?",
+      "propuesta": "Mɛni e kɛ siŋ nuu threaten gɛɛ a e secret kɛtɛ bɔ public ma nɔ e fe US$9,000 (GNF 60,000,000) tɛɛ a ma?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "verdades",
+      "indice": 126,
+      "original": "Mɛni e kɛ siŋ month salary tɛɛ e ma nɔ e striptease kɛ nuu 100 yala?",
+      "propuesta": "Mɛni e kɛ siŋ US$4,500 (GNF 30,000,000) tɛɛ e ma nɔ e striptease kɛ nuu 100 yala?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "verdades",
+      "indice": 127,
+      "original": "Mɛni e kɛ siŋ e best friend confess gɛɛ a wɛli e ma?",
+      "propuesta": "Mɛni e kɛ siŋ e wɔ barân lɛlɛ kpɔ confess gɛɛ a wɛli e ma?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "verdades",
+      "indice": 129,
+      "original": "Mɛni e kɛ siŋ first visit e in-law pɛrɛ da e toilet block?",
+      "propuesta": "Mɛni e kɛ siŋ file visit e in-law pɛrɛ da e kpó-pɛrɛ block?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "verdades",
+      "indice": 136,
+      "original": "Prison su li mɛni ɓe e fe kɛ pɔɔ loo e friend lɛɛ prison su li mɛni ɓe e kɛ pɔɔ?",
+      "propuesta": "Prison su li mɛni ɓe e fe kɛ pɔɔ loo e wɔ barân lɛɛ prison su li mɛni ɓe e kɛ pɔɔ?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "verdades",
+      "indice": 137,
+      "original": "Question ɓe e fear gɛɛ a pai game ŋai su kaa mɛni?",
+      "propuesta": "Marê ɓe e fear gɛɛ a pai pèle ŋai su kaa mɛni?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "verdades",
+      "indice": 139,
+      "original": "Woo ɓe e wɛli nuu é bɔ e ma bed ma?",
+      "propuesta": "Woo ɓe e wɛli nuu é bɔ e ma gbìŋ ma?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "verdades",
+      "indice": 141,
+      "original": "Player-ŋai su, nuu ɓe e lìn a penis kɛtɛ ɓuri, kɛdɛ ɓuri, da nyɔ ɓuri?",
+      "propuesta": "Player-ŋai su, nuu ɓe e lìn a tògɔ kɛtɛ ɓuri, kɛdɛ ɓuri, da nyɔ ɓuri?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "verdades",
+      "indice": 143,
+      "original": "Nuu ɓe a pɛli ku first da ɲa?",
+      "propuesta": "Nuu ɓe a pɛli ku file da ɲa?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "verdades",
+      "indice": 144,
+      "original": "E partner lɛɛ money ɓe a change e life pɔɔ?",
+      "propuesta": "E partner lɛɛ US$900,000 (GNF 6,000,000,000) pɔɔ?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "verdades",
+      "indice": 146,
+      "original": "E pɛli car kele buy, ɓe e tɔŋ?",
+      "propuesta": "E pɛli kélen kele buy, ɓe e tɔŋ?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "verdades",
+      "indice": 148,
+      "original": "E pɛli nɔ player gbɛtɛ tɔnɔ day 1, nuu ɓe e nɔ?",
+      "propuesta": "E pɛli nɔ player gbɛtɛ tɔnɔ yele 1, nuu ɓe e nɔ?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "verdades",
+      "indice": 149,
+      "original": "E pɛli real animal kele ya pet abe, ɓe e tɔŋ da kula?",
+      "propuesta": "E pɛli real sua kele ya pet abe, ɓe e tɔŋ da kula?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "verdades",
+      "indice": 151,
+      "original": "E lɛɛ li-mɛni tɔnɔ li life gbɛli, ɓe e tɔŋ?",
+      "propuesta": "E lɛɛ mii-sɛŋ tɔnɔ mii life gbɛli, ɓe e tɔŋ?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "verdades",
+      "indice": 152,
+      "original": "E lɛɛ nɔ isolated island ma day 3, player ɓe e taa e da?",
+      "propuesta": "E lɛɛ nɔ isolated island ma yele 3, player ɓe e taa e da?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "verdades",
+      "indice": 156,
+      "original": "E lɛɛ live nɔ sense tɔnɔ fe e ya, ɓe e tɔŋ?",
+      "propuesta": "E lɛɛ live nɔ sense 5 su tɔnɔ fe e ya, ɓe e tɔŋ?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "verdades",
+      "indice": 157,
+      "original": "E lɛɛ seo-kau gɛ illegal ma, e kɛ ɲa?",
+      "propuesta": "E lɛɛ sɛŋ-kau gɛ illegal ma, e kɛ ɲa?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "verdades",
+      "indice": 159,
+      "original": "E lɛɛ e child daa tɛɛ world wɔ laa kele, ɓe e tɔŋ?",
+      "propuesta": "E lɛɛ e lôlon laa tɛɛ world wɔ place tɔnɔ pɔɔ, ɓe e tɔŋ?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "verdades",
+      "indice": 161,
+      "original": "E gɛ drink-price kele nuu kele pɔɔ ɓe e pécho kɛ a da, mɛni e pɛli buy tɔɔ?",
+      "propuesta": "E gɛ US$1 (GNF 6,000) nuu kele pɔɔ ɓe e pécho kɛ a da, mɛni e pɛli buy tɔɔ?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "verdades",
+      "indice": 163,
+      "original": "E cockroach li week salary pɔɔ? Minimum money ɲa e accept?",
+      "propuesta": "E cockroach mii US$260 (GNF 1,800,000) pɔɔ? Minimum sɛŋ-kau ɲa e accept?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "verdades",
+      "indice": 165,
+      "original": "Nuu e ma tu sex time xoxo, loo e tu nuu ma xoxo?",
+      "propuesta": "Nuu e ma tu sex tãi xoxo, loo e tu nuu ma xoxo?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "verdades",
+      "indice": 168,
+      "original": "E mɛni tɔnɔ taa e butt su xoxo?",
+      "propuesta": "E mɛni tɔnɔ taa e kpála su xoxo?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "verdades",
+      "indice": 171,
+      "original": "E always e yee wash before e gɔ toilet su?",
+      "propuesta": "E always e yee waa before e gɔ kpó-pɛrɛ su?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "verdades",
+      "indice": 174,
+      "original": "E ---- wɔ face tattoo kɛ year salary pɔɔ?",
+      "propuesta": "E ---- wɔ neyen tattoo kɛ US$45,000 (GNF 300,000,000) pɔɔ?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "verdades",
+      "indice": 175,
+      "original": "E sex kɛ e friend tɔnɔ wɔ partner da?",
+      "propuesta": "E sex kɛ e wɔ barân tɔnɔ wɔ partner da?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "verdades",
+      "indice": 178,
+      "original": "Ka kele party su li: nuu ɓe a sleep first, nuu ɓe alcohol poisoning gɛ, da nuu ɓe a sex kɛ host da?",
+      "propuesta": "Ka kele party su li: nuu ɓe a nyii file, nuu ɓe alcohol coma gɛ, da nuu ɓe a sex kɛ host da?"
     }
   ],
   "siguiente": [
     "ios",
-    "verdades",
-    90
+    "retos",
+    0
   ]
 }
 <!-- AUDIT-END -->
