@@ -138,6 +138,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           251
         ]
+      ],
+      "equipos": [
+        [
+          0,
+          113
+        ]
       ]
     },
     "non_ios": {}
@@ -7723,11 +7729,74 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 251,
       "original": "Nang hkrit mat sai: burpees #### galaw u",
       "propuesta": "Shakut u: burpees #### galaw u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "equipos",
+      "indice": 10,
+      "original": "Hpung ni langai ngut langai shada a tinang lam ni san nna htan mu. Htan na matu yak dik ai san ga san ai hpung awng na.",
+      "propuesta": "Hpung ni langai ngut langai shada a tinang lam ni san nna htan mu. Htan na matu shara hkum lu dik ai san ga san ai hpung awng na."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "equipos",
+      "indice": 47,
+      "original": "Hpung shagu hpun palaw madun na malai langai lata mu. Madun ai lam ntsa e hpun palaw n tsawm dik ai wa a hpung shum na.",
+      "propuesta": "Hpung shagu hpun palaw madun na malai langai lata mu. Madun ai lam kaw hkawm sa hku n tsawm dik ai wa a hpung shum na."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "equipos",
+      "indice": 49,
+      "original": "Hpung shagu labang n-gun kaja dik ai wa hpe lata mu. Malai lahkawng yan sekan 20 laman grau law lang dung nna rawt lu ai wa awng na.",
+      "propuesta": "Hpung shagu labang kaja dik ai wa hpe lata mu. Malai lahkawng yan sekan 20 laman grau law lang dung nna rawt lu ai wa awng na."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "equipos",
+      "indice": 60,
+      "original": "Masha yawng a Instagram hpang hkan ai ni hpe pawng yu mu. Law dik ai hpung awng na.",
+      "propuesta": "Masha yawng a Telegram hpang hkan ai ni hpe pawng yu mu. Law dik ai hpung awng na."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "equipos",
+      "indice": 74,
+      "original": "Ya shinggan kaw gade hkru nga ai hpe teng ai de ni dik tsun lu ai hpung awng na.",
+      "propuesta": "Ya shinggan kaw kade katsi ai shing n rai chik ai hpe teng ai de ni dik tsun lu ai hpung awng na."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "equipos",
+      "indice": 75,
+      "original": "Instagram hta shawng na tsawra manang a hpang hkan nga ai masha grau law ai hpung awng na.",
+      "propuesta": "Telegram hta shawng na tsawra manang a hpang hkan nga ai masha grau law ai hpung awng na."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "equipos",
+      "indice": 77,
+      "original": "Instagram hta hpang jahtum shachyam da ai wa a hpung shum na.",
+      "propuesta": "Telegram hta hpang jahtum sumla shachyam da ai wa a hpung shum na."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "equipos",
+      "indice": 81,
+      "original": "Hpang jahtum hta num la htinggaw galaw yu ai wa a hpung awng na.",
+      "propuesta": "Hpang jahtum hta sex galaw yu ai wa a hpung awng na."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "equipos",
+      "indice": 97,
+      "original": "Mying hkung ai Myen hte Jinghpaw mahkawn a bai bai mahkawn ai daw hpe rau grau law mahkawn lu ai hpung awng na.",
+      "propuesta": "World Cup mahkawn ni a bai bai mahkawn ai daw hpe rau grau law mahkawn lu ai hpung awng na."
     }
   ],
   "siguiente": [
     "ios",
-    "equipos",
+    "yoNuncaFrases",
     0
   ]
 }
