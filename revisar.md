@@ -156,6 +156,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           113
         ]
+      ],
+      "yoNuncaFrases": [
+        [
+          0,
+          99
+        ]
       ]
     },
     "non_ios": {
@@ -1903,12 +1909,313 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 99,
       "original": "팀원들의 시계와 반지를 합쳐 가장 많은 팀이 승리한다",
       "propuesta": "팀원들의 시계와 반지를 합쳐 가장 많은 팀이 이겨."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 1,
+      "original": "아무도 내 물건이 작다고 말한 적 없어.",
+      "propuesta": "내 자지가 작다는 말을 들어본 적 없어."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 3,
+      "original": "내가 너무 빨라서 천천히 하라고 들은 적 없어.",
+      "propuesta": "너무 빨리 움직인다며 천천히 하라는 말을 들어본 적 없어."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 8,
+      "original": "평소 남의 취향을 보고 사람을 판단하지 않아.",
+      "propuesta": "남의 취향을 비난한 적 없어."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 10,
+      "original": "새로운 음식이 나올 때까지 냉장고를 여러 번 열어 본 적이 없습니다.",
+      "propuesta": "새로운 먹을 게 생겼을까 싶어서 냉장고를 몇 번이고 열어 본 적 없어."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 11,
+      "original": "나는 다른 사람들이 이미 하루를 시작하고 있는 시간에 이른 아침에 아침 식사를 끝내본 적이 없습니다.",
+      "propuesta": "남들은 하루를 시작할 시간에 밤새 놀다가 아침으로 유탸오를 먹은 적 없어."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 14,
+      "original": "나는 내가 무엇을 받아들이고 있는지 전혀 알지 못한 채 쿠키를 받아들인 적이 없습니다.",
+      "propuesta": "뭘 허용하는지도 모르면서 쿠키 사용을 허용한 적 없어."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 15,
+      "original": "저는 첫 문장도 읽지 않고 조건을 받아들인 적이 없습니다.",
+      "propuesta": "첫 문장조차 안 읽고 이용 약관에 동의한 적 없어."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 18,
+      "original": "나는 문자 그대로 사실이 아닌 것에 '문자 그대로'를 추가한 적이 없습니다.",
+      "propuesta": "말 그대로 사실이 아닌 얘기에 ‘말 그대로’라는 표현을 붙인 적 없어."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 19,
+      "original": "나는 컴퓨터에 대해 알고 있다는 것을 증명할 수 있기를 바라면서 무언가를 껐다가 켜본 적이 없습니다.",
+      "propuesta": "컴퓨터를 잘 아는 척하려고 기기를 껐다 켜본 적 없어."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 21,
+      "original": "나는 팀이 이겼다는 이유만으로 팀을 지지한 적이 없습니다.",
+      "propuesta": "이기고 있다는 이유만으로 어느 팀을 응원한 적 없어."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 24,
+      "original": "나는 내가 전혀 모르는 주제에 관해 대화할 때 고개를 끄덕인 적이 한 번도 없다.",
+      "propuesta": "하나도 모르는 얘기를 들으면서 아는 척 고개를 끄덕인 적 없어."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 26,
+      "original": "저는 작품을 길게 보이도록 글자 크기나 여백을 늘린 적이 없습니다.",
+      "propuesta": "과제가 길어 보이게 글씨 크기나 여백을 늘린 적 없어."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 34,
+      "original": "나는 논쟁 중에 내가 옳았다는 것을 증명하기 위해 무언가를 구글링한 적이 없습니다.",
+      "propuesta": "말다툼 중 내가 맞다는 걸 증명하려고 바이두에서 검색한 적 없어."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 36,
+      "original": "나는 시리즈를 끝내기 전에 시리즈의 끝을 찾아본 적이 없습니다.",
+      "propuesta": "드라마를 다 보기 전에 결말을 찾아본 적 없어."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 37,
+      "original": "나는 휴대폰을 손에 쥐고 있는 동안 한 번도 휴대폰을 찾아본 적이 없다.",
+      "propuesta": "휴대폰을 손에 들고 있으면서 휴대폰을 찾은 적 없어."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 39,
+      "original": "내 이름을 인터넷에 검색해본 적 없어.",
+      "propuesta": "내 이름을 바이두에서 검색해본 적 없어."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 40,
+      "original": "나는 안경을 쓰고 안경을 찾아 본 적이 없습니다.",
+      "propuesta": "안경을 쓰고 있으면서 안경을 찾은 적 없어."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 44,
+      "original": "나는 좋은 성적을 얻으려고 노력하는 대신 합격해야 할 최소 성적을 계산해 본 적이 없습니다.",
+      "propuesta": "좋은 성적을 받으려는 대신 통과하려면 몇 점만 받으면 되는지 계산한 적 없어."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 47,
+      "original": "나는 객관적으로 내 음악이 더 좋다고 생각해서 다른 사람이 연주한 음악을 바꾼 적이 없습니다.",
+      "propuesta": "내 음악 취향이 더 좋다고 생각해서 다른 사람이 틀어 놓은 노래를 바꾼 적 없어."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 48,
+      "original": "나는 그룹의 어느 누구도 나와 동의하지 않는다는 사실을 알고도 내 의견을 조금도 바꾼 적이 없습니다.",
+      "propuesta": "아무도 내 말에 동의하지 않는 걸 알고 슬쩍 의견을 바꾼 적 없어."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 49,
+      "original": "나는 특정인이 보기를 기대하면서 프로필 사진을 변경한 적이 없습니다.",
+      "propuesta": "특정한 사람이 보길 바라면서 프로필 사진을 바꾼 적 없어."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 52,
+      "original": "저는 가사의 절반 이상을 차지하는 노래를 부른 적이 없습니다.",
+      "propuesta": "가사의 절반 이상을 지어내서 노래를 부른 적 없어."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 53,
+      "original": "나는 무슨 일이 일어났는지 정확히 알지 못한 채 어떤 것을 축하한 적이 없습니다.",
+      "propuesta": "무슨 일이 있었는지도 모르면서 축하한 적 없어."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 55,
+      "original": "나는 요리하기가 너무 게을러서 저녁 식사로 완전히 비참한 것을 먹어 본 적이 없습니다.",
+      "propuesta": "요리하기 귀찮아서 형편없는 음식으로 저녁을 때운 적 없어."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 59,
+      "original": "저는 5초 법칙을 적용해 바닥에 떨어진 것을 먹어본 적이 없습니다.",
+      "propuesta": "바닥에 떨어진 음식을 5초의 법칙이라며 주워 먹은 적 없어."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 61,
+      "original": "나는 접시를 씻지 않기 위해 팬에서 바로 먹은 적이 없습니다.",
+      "propuesta": "접시 설거지하기 싫어서 프라이팬에서 바로 먹은 적 없어."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 68,
+      "original": "나는 스포츠를 할 때보다 거리에서 입을 의도로 스포츠 의류를 구입한 적이 없습니다.",
+      "propuesta": "운동할 때보다 평소에 입을 생각으로 운동복을 산 적 없어."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 70,
+      "original": "나는 다른 차를 따라 운전해 본 적이 없습니다. 거기까지 가는 방법을 모르고 차를 잃어버렸을 때 당황했기 때문입니다.",
+      "propuesta": "길을 몰라서 앞차를 따라가다가 놓치고 당황한 적 없어."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 73,
+      "original": "나는 내가 누구에 대해 이야기하고 있는지 완벽하게 알 수 있을 만큼 충분한 정보를 제공하는 \"이름을 밝히지 않고\" 일화를 말한 적이 없습니다.",
+      "propuesta": "‘이름은 말 안 할게’ 하면서 누군지 다 알아챌 만큼 자세하게 이야기한 적 없어."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 74,
+      "original": "나는 한 번도 이야기를 해본 적이 없었고, 도중에 나는 이미 그 사람에게 그 이야기를 했다는 것을 깨달았습니다.",
+      "propuesta": "이야기를 하다 말고 이미 그 사람한테 해 준 이야기라는 걸 깨달은 적 없어."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 75,
+      "original": "나는 시험에서 부정행위를 한 적이 없으며, 심지어 부정행위를 했던 사람보다 더 나쁜 성적을 받은 적도 있습니다.",
+      "propuesta": "시험에서 커닝하고도 베낀 상대보다 낮은 점수를 받은 적 없어."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 76,
+      "original": "나는 누군가를 정정한 적이 없으며 나중에 내가 틀렸다는 것을 알게 되었습니다.",
+      "propuesta": "다른 사람 말이 틀렸다고 지적했다가 내가 틀렸다는 걸 알게 된 적 없어."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 81,
+      "original": "나는 플레이를 잘 보지 않고 심판을 비판한 적이 없다.",
+      "propuesta": "경기 장면을 제대로 보지도 않고 심판을 욕한 적 없어."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 82,
+      "original": "나는 내 재생 목록에 진짜 쓰레기를 넣어서 누군가의 음악적 취향을 비판한 적이 없습니다.",
+      "propuesta": "내 플레이리스트에도 구린 노래가 잔뜩 있는데 남의 음악 취향을 욕한 적 없어."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 83,
+      "original": "나는 결코 험담을 비판하고 모든 세부 사항을 요청한 적이 없습니다.",
+      "propuesta": "남의 뒷담화를 나무라고 나서 자세한 내용을 다 물어본 적 없어."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 84,
+      "original": "나는 내가 아는 사람을 만나지 않고 길을 건너본 적이 없습니다.",
+      "propuesta": "아는 사람을 피하려고 길 건너편으로 간 적 없어."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 91,
+      "original": "2유로를 내지 않아서 주차장을 찾으러 여러 번 돌아본 적이 없습니다.",
+      "propuesta": "주차비 15위안 아끼려고 주차할 곳을 찾으며 몇 바퀴씩 돈 적 없어."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 92,
+      "original": "나는 2유로 미만의 빚을 진 적이 없으며, 상대방이 그 빚을 잊어주기를 은근히 바랐습니다.",
+      "propuesta": "15위안도 안 되는 돈을 빌려 놓고 상대가 잊어버리길 은근히 바란 적 없어."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 93,
+      "original": "나는 정당화하기 어려운 강도로 한 브랜드의 코코아 파우더를 다른 브랜드보다 옹호한 적이 없습니다.",
+      "propuesta": "코카콜라와 펩시 중 하나를 지나치게 열성적으로 편든 적 없어."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 94,
+      "original": "나는 전통 요리를 준비하는 구체적인 방법을 마치 국가의 문제인 것처럼 옹호한 적이 없습니다.",
+      "propuesta": "만두를 간장에 찍어 먹을지 식초에 찍어 먹을지 국가 중대사처럼 주장한 적 없어."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 96,
+      "original": "나는 뭔가가 나에게 상처를 주었고 집에 돌아왔을 때 마법처럼 아프지 않게 되었기 때문에 운동을 중단한 적이 없습니다.",
+      "propuesta": "어딘가 아프다며 운동을 그만뒀는데 집에 도착하자마자 신기하게 안 아파진 적 없어."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 98,
+      "original": "시간이 너무 많이 흘러 당황스러워서 메시지를 답장 없이 남겨둔 적이 없습니다.",
+      "propuesta": "답장이 너무 늦어 민망하다는 이유로 결국 메시지에 답하지 않은 적 없어."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 99,
+      "original": "나는 용기를 냉장고에 너무 오랫동안 방치하여 여는 것이 무서웠던 적이 없습니다.",
+      "propuesta": "냉장고에 음식 통을 너무 오래 둬서 열어 보기가 무서웠던 적 없어."
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    0
+    100
   ]
 }
 <!-- AUDIT-END -->
