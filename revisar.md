@@ -238,6 +238,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           128
         ]
+      ],
+      "beber": [
+        [
+          0,
+          87
+        ]
       ]
     }
   },
@@ -9341,11 +9347,81 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 126,
       "original": "Кызыл түстөгү бир нерсе кийген ар бир оюнчу командасына бир упай алып келет. Упайы аз команда бул раундда утулат.",
       "propuesta": "Кызыл түстөгү бир нерсе кийген ар бир оюнчу командасына бирден упай алып келет. Упайы азыраак команда раундда утулат."
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "beber",
+      "indice": 0,
+      "original": "---- экөөңөр bottle flip кылгыла. Биринчи ийгиликтүү кылган адам экинчисин ичирет",
+      "propuesta": "---- экөөңөр бөтөлкөнү абада айландырып, түбүнө тик түшүрүүгө аракет кылгыла. Биринчи ийгиликтүү кылган адам экинчисин ичирет"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "beber",
+      "indice": 31,
+      "original": "Телефонуңдагы ар бир окулбаган билдирүү үчүн 1 ууртам ич",
+      "propuesta": "Телефонуңдагы ар бир карала элек эскертме үчүн 1 ууртам ич"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "beber",
+      "indice": 36,
+      "original": "Эң кымбат outfit кийген адам ичет",
+      "propuesta": "Эң кымбат кийим кийген адам ичет"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "beber",
+      "indice": 41,
+      "original": "Эң катуу кытыгылаган адам ичет",
+      "propuesta": "Кытыгыласаң эң көп күлгөн адам ичет"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "beber",
+      "indice": 46,
+      "original": "Экстери эң түрү суук адам ичет",
+      "propuesta": "Мурунку сүйүктүүлөрү эң түрү суук адам ичет"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "beber",
+      "indice": 50,
+      "original": "Gymbroлор ичишет",
+      "propuesta": "Күнү-түнү спорт залда жүргөндөр ичишет"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "beber",
+      "indice": 52,
+      "original": "Балык белгисинин адамдары ичет",
+      "propuesta": "Зодиак белгиси Балык болгондор ичишет"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "beber",
+      "indice": 62,
+      "original": "Татуусу барлар ичишет",
+      "propuesta": "Татуировкасы барлар ичишет"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "beber",
+      "indice": 64,
+      "original": "Алыс аралыктагы мамиледе болгон адам ичет",
+      "propuesta": "Алыс аралыктагы мамиледе болгондор ичишет"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "beber",
+      "indice": 65,
+      "original": "3төн көп татуусу барлар ичишет",
+      "propuesta": "3төн көп татуировкасы барлар ичишет"
     }
   ],
   "siguiente": [
     "non_ios",
-    "beber",
+    "yoNuncaFrases",
     0
   ]
 }
