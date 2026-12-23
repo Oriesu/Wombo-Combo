@@ -130,7 +130,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          359
+          539
         ]
       ]
     },
@@ -990,12 +990,82 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 348,
       "original": "Ma pole kunagi mõelnud, et üle kahe minuti pikkune heli peaks olema ebaseaduslik.",
       "propuesta": "Ma pole kunagi mõelnud, et üle kahe minuti pikkune häälsõnum peaks olema ebaseaduslik."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "yoNuncaFrases",
+      "indice": 362,
+      "original": "Ma pole kunagi fisting'ut proovinud.",
+      "propuesta": "Ma pole kunagi proovinud rusikaga tungimist (fisting'ut)."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "yoNuncaFrases",
+      "indice": 375,
+      "original": "Ma pole kunagi raha laenanud, mõeldes sellele, et tõenäoliselt ei näe ma seda enam kunagi.",
+      "propuesta": "Ma pole kunagi kellelegi raha laenanud, mõeldes, et tõenäoliselt ei näe ma seda raha enam kunagi."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "yoNuncaFrases",
+      "indice": 376,
+      "original": "Ma pole kunagi testinud, kui sügavale midagi alla neelata suudan.",
+      "propuesta": "Ma pole kunagi proovinud, kui sügavale kurku suudan midagi pista."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "yoNuncaFrases",
+      "indice": 398,
+      "original": "Ma pole kunagi klaasi sisu näkku saanud.",
+      "propuesta": "Ma pole kunagi jooki näkku saanud."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "yoNuncaFrases",
+      "indice": 412,
+      "original": "Ma pole kunagi kontrollinud, millal mu partner viimati online oli.",
+      "propuesta": "Ma pole kunagi kontrollinud, millal mu partner viimati võrgus oli."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "yoNuncaFrases",
+      "indice": 413,
+      "original": "Ma pole kunagi enne nimemakse saatmist nime kolm korda kontrollinud, kartes kogemata mõnd võõrast rahastada.",
+      "propuesta": "Ma pole kunagi enne mobiiliga ülekande tegemist saaja nime kolm korda kontrollinud, kartes kogemata võõrale raha saata."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "yoNuncaFrases",
+      "indice": 434,
+      "original": "Ma pole kunagi aidanud kellelgi petmist varjata.",
+      "propuesta": "Ma pole kunagi aidanud kellelgi oma partnerit petta."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "yoNuncaFrases",
+      "indice": 462,
+      "original": "Ma pole kunagi lugu üles laadinud ja olen mitu korda kontrollinud, kes on seda näinud.",
+      "propuesta": "Ma pole kunagi sotsiaalmeediasse lugu postitanud ja siis mitu korda kontrollinud, kes seda näinud on."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "yoNuncaFrases",
+      "indice": 477,
+      "original": "Ma pole kunagi seksi pooleli jätnud, sest hakkasin naerma.",
+      "propuesta": "Ma pole kunagi seksi pooleli jätnud, sest ei suutnud naermist lõpetada."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "yoNuncaFrases",
+      "indice": 532,
+      "original": "Ma pole kunagi midagi toppinud, et see suurem paistaks.",
+      "propuesta": "Ma pole kunagi polstrit kasutanud, et miski suurem paistaks."
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    360
+    540
   ]
 }
 <!-- AUDIT-END -->
