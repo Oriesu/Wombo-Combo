@@ -159,13 +159,13 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "impostorComunes": [
         [
           0,
-          99
+          199
         ]
       ],
       "impostorSimilares": [
         [
           0,
-          99
+          199
         ]
       ]
     },
@@ -221,13 +221,13 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "impostorComunes": [
         [
           0,
-          99
+          199
         ]
       ],
       "impostorSimilares": [
         [
           0,
-          99
+          199
         ]
       ]
     }
@@ -12027,12 +12027,2812 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 99,
       "original": "kifalu yina",
       "propuesta": "Rhinocéros"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 100,
+      "original": "ngandu ya nene",
+      "propuesta": "Salade"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 101,
+      "original": "ngandu ya mpembe",
+      "propuesta": "Escalade"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 102,
+      "original": "ngandu ya mbote",
+      "propuesta": "Scorpion"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 103,
+      "original": "ngandu ya mpa",
+      "propuesta": "Bureau"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 104,
+      "original": "ngandu yayi",
+      "propuesta": "Escrime"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 105,
+      "original": "ngo ya nene",
+      "propuesta": "Spaghetti"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 106,
+      "original": "ngo ya mpembe",
+      "propuesta": "Kitala-tala"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 107,
+      "original": "ngo ya mbote",
+      "propuesta": "Ski"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 108,
+      "original": "ngo ya mpa",
+      "propuesta": "Gare"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 109,
+      "original": "ngo yayi",
+      "propuesta": "Stade"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 110,
+      "original": "ngoma ya nene",
+      "propuesta": "Étagère ya babuku"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 111,
+      "original": "ngoma ya mpembe",
+      "propuesta": "Examen"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 112,
+      "original": "ngoma ya mbote",
+      "propuesta": "Fantôme"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 113,
+      "original": "ngoma ya mpa",
+      "propuesta": "Pharmacie"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 114,
+      "original": "ngoma yayi",
+      "propuesta": "Foire"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 115,
+      "original": "nguba ya nene",
+      "propuesta": "Flamant rose"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 116,
+      "original": "nguba ya mpembe",
+      "propuesta": "Flan"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 117,
+      "original": "nguba ya mbote",
+      "propuesta": "Flûte"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 118,
+      "original": "nguba ya mpa",
+      "propuesta": "Foto"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 119,
+      "original": "nguba yayi",
+      "propuesta": "Photographe"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 120,
+      "original": "ngulu ya nene",
+      "propuesta": "Évier"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 121,
+      "original": "ngulu ya mpembe",
+      "propuesta": "Fraise"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 122,
+      "original": "ngulu ya mbote",
+      "propuesta": "Funérailles"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 123,
+      "original": "ngulu ya mpa",
+      "propuesta": "Fourgonnette"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 124,
+      "original": "ngulu yayi",
+      "propuesta": "Football"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 125,
+      "original": "ngumba ya nene",
+      "propuesta": "Biscuit"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 126,
+      "original": "ngumba ya mpembe",
+      "propuesta": "Nsusu"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 127,
+      "original": "ngumba ya mbote",
+      "propuesta": "Crevette"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 128,
+      "original": "ngumba ya mpa",
+      "propuesta": "Pusi"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 129,
+      "original": "ngumba yayi",
+      "propuesta": "Supa ya tomate"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 130,
+      "original": "muinda ya nene",
+      "propuesta": "Gym"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 131,
+      "original": "muinda ya mpembe",
+      "propuesta": "Glacier"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 132,
+      "original": "muinda ya mbote",
+      "propuesta": "Remise ya diplôme"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 133,
+      "original": "muinda ya mpa",
+      "propuesta": "Granité"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 134,
+      "original": "muinda yayi",
+      "propuesta": "Grêle"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 135,
+      "original": "nkafi ya nene",
+      "propuesta": "Robinet"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 136,
+      "original": "nkafi ya mpembe",
+      "propuesta": "Grillon"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 137,
+      "original": "nkafi ya mbote",
+      "propuesta": "Gant"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 138,
+      "original": "nkafi ya mpa",
+      "propuesta": "Gitare"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 139,
+      "original": "nkafi yayi",
+      "propuesta": "Hamburger"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 140,
+      "original": "dikaku ya nene",
+      "propuesta": "Glace ya kudia"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 141,
+      "original": "dikaku ya mpembe",
+      "propuesta": "Kiboko"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 142,
+      "original": "dikaku ya mbote",
+      "propuesta": "Hockey"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 143,
+      "original": "dikaku ya mpa",
+      "propuesta": "Fourmi"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 144,
+      "original": "dikaku yayi",
+      "propuesta": "Furu"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 145,
+      "original": "kikalu ya nene",
+      "propuesta": "Lupitalu"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 146,
+      "original": "kikalu ya mpembe",
+      "propuesta": "Hôtel"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 147,
+      "original": "kikalu ya mbote",
+      "propuesta": "Aimant"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 148,
+      "original": "kikalu ya mpa",
+      "propuesta": "Imprimante"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 149,
+      "original": "kikalu yayi",
+      "propuesta": "Tisane"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 150,
+      "original": "lukalu ya nene",
+      "propuesta": "Kisanga"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 151,
+      "original": "lukalu ya mpembe",
+      "propuesta": "Ngulu ya mfinda"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 152,
+      "original": "lukalu ya mbote",
+      "propuesta": "Jambon"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 153,
+      "original": "lukalu ya mpa",
+      "propuesta": "Jardinier"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 154,
+      "original": "lukalu yayi",
+      "propuesta": "Girafe"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 155,
+      "original": "mukanda ya nene",
+      "propuesta": "Judo"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 156,
+      "original": "mukanda ya mpembe",
+      "propuesta": "Juge"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 157,
+      "original": "mukanda ya mbote",
+      "propuesta": "Kiwi"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 158,
+      "original": "mukanda ya mpa",
+      "propuesta": "Laboratoire"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 159,
+      "original": "mukanda yayi",
+      "propuesta": "Mwinda"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 160,
+      "original": "nkuni ya nene",
+      "propuesta": "Crayon"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 161,
+      "original": "nkuni ya mpembe",
+      "propuesta": "Machine ya kuyobisa bilele"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 162,
+      "original": "nkuni ya mbote",
+      "propuesta": "Mabele ya kunwa"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 163,
+      "original": "nkuni ya mpa",
+      "propuesta": "Nkosi"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 164,
+      "original": "nkuni yayi",
+      "propuesta": "Buku"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 165,
+      "original": "nkusu ya nene",
+      "propuesta": "Lièvre"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 166,
+      "original": "nkusu ya mpembe",
+      "propuesta": "Citron"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 167,
+      "original": "nkusu ya mbote",
+      "propuesta": "Limonade"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 168,
+      "original": "nkusu ya mpa",
+      "propuesta": "Mvula"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 169,
+      "original": "nkusu yayi",
+      "propuesta": "Perroquet"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 170,
+      "original": "dilala ya nene",
+      "propuesta": "Luciole"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 171,
+      "original": "dilala ya mpembe",
+      "propuesta": "Ngonda"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 172,
+      "original": "dilala ya mbote",
+      "propuesta": "Pomme"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 173,
+      "original": "dilala ya mpa",
+      "propuesta": "Carte géographique"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 174,
+      "original": "dilala yayi",
+      "propuesta": "Papillon"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 175,
+      "original": "mulangi ya nene",
+      "propuesta": "Munganga"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 176,
+      "original": "mulangi ya mpembe",
+      "propuesta": "Méduse"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 177,
+      "original": "mulangi ya mbote",
+      "propuesta": "Moule"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 178,
+      "original": "mulangi ya mpa",
+      "propuesta": "Melon"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 179,
+      "original": "mulangi yayi",
+      "propuesta": "Clé USB"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 180,
+      "original": "lape ya nene",
+      "propuesta": "Zandu"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 181,
+      "original": "lape ya mpembe",
+      "propuesta": "Microphone"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 182,
+      "original": "lape ya mbote",
+      "propuesta": "Microscope"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 183,
+      "original": "lape ya mpa",
+      "propuesta": "Miel"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 184,
+      "original": "lape yayi",
+      "propuesta": "Sac à dos"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 185,
+      "original": "dilonga ya nene",
+      "propuesta": "Moka"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 186,
+      "original": "dilonga ya mpembe",
+      "propuesta": "Skateboard"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 187,
+      "original": "dilonga ya mbote",
+      "propuesta": "Ngumba"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 188,
+      "original": "dilonga ya mpa",
+      "propuesta": "Moustique"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 189,
+      "original": "dilonga yayi",
+      "propuesta": "Telefone"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 190,
+      "original": "loso ya nene",
+      "propuesta": "Chauve-souris"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 191,
+      "original": "loso ya mpembe",
+      "propuesta": "Musée"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 192,
+      "original": "loso ya mbote",
+      "propuesta": "Orange"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 193,
+      "original": "loso ya mpa",
+      "propuesta": "Natation"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 194,
+      "original": "loso yayi",
+      "propuesta": "Vaisseau spatial"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 195,
+      "original": "dimanga ya nene",
+      "propuesta": "Noël"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 196,
+      "original": "dimanga ya mpembe",
+      "propuesta": "Frigo"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 197,
+      "original": "dimanga ya mbote",
+      "propuesta": "Brouillard"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 198,
+      "original": "dimanga ya mpa",
+      "propuesta": "Neige"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 199,
+      "original": "dimanga yayi",
+      "propuesta": "Océan"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 100,
+      "original": "ngandu ya fioti",
+      "propuesta": "Bandunda ya kuyoka"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 101,
+      "original": "ngandu ya ndombe",
+      "propuesta": "Randonnée"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 102,
+      "original": "ngandu ya mbi",
+      "propuesta": "Araignée"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 103,
+      "original": "ngandu ya ntama",
+      "propuesta": "Mesa ya kudia"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 104,
+      "original": "ngandu yina",
+      "propuesta": "Tir à l'arc"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 105,
+      "original": "ngo ya fioti",
+      "propuesta": "Macaroni"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 106,
+      "original": "ngo ya ndombe",
+      "propuesta": "Verre"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 107,
+      "original": "ngo ya mbi",
+      "propuesta": "Snowboard"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 108,
+      "original": "ngo ya ntama",
+      "propuesta": "Aéroport"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 109,
+      "original": "ngo yina",
+      "propuesta": "Arena"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 110,
+      "original": "ngoma ya fioti",
+      "propuesta": "Armoire"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 111,
+      "original": "ngoma ya ndombe",
+      "propuesta": "Devoir ya nzo"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 112,
+      "original": "ngoma ya mbi",
+      "propuesta": "Zombie"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 113,
+      "original": "ngoma ya ntama",
+      "propuesta": "Herboristerie"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 114,
+      "original": "ngoma yina",
+      "propuesta": "Zandu ya bala-bala"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 115,
+      "original": "nguba ya fioti",
+      "propuesta": "Héron"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 116,
+      "original": "nguba ya ndombe",
+      "propuesta": "Crème anglaise"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 117,
+      "original": "nguba ya mbi",
+      "propuesta": "Clarinette"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 118,
+      "original": "nguba ya ntama",
+      "propuesta": "Illustration"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 119,
+      "original": "nguba yina",
+      "propuesta": "Cameraman"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 120,
+      "original": "ngulu ya fioti",
+      "propuesta": "Lavabo"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 121,
+      "original": "ngulu ya ndombe",
+      "propuesta": "Framboise"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 122,
+      "original": "ngulu ya mbi",
+      "propuesta": "Veillée mortuaire"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 123,
+      "original": "ngulu ya ntama",
+      "propuesta": "Pick-up"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 124,
+      "original": "ngulu yina",
+      "propuesta": "Basket-ball"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 125,
+      "original": "ngumba ya fioti",
+      "propuesta": "Muffin"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 126,
+      "original": "ngumba ya ndombe",
+      "propuesta": "Canard"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 127,
+      "original": "ngumba ya mbi",
+      "propuesta": "Écrevisse"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 128,
+      "original": "ngumba ya ntama",
+      "propuesta": "Tigre"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 129,
+      "original": "ngumba yina",
+      "propuesta": "Supa ya courge"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 130,
+      "original": "muinda ya fioti",
+      "propuesta": "Centre sportif"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 131,
+      "original": "muinda ya ndombe",
+      "propuesta": "Iceberg"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 132,
+      "original": "muinda ya mbi",
+      "propuesta": "Remise ya prix"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 133,
+      "original": "muinda ya ntama",
+      "propuesta": "Ti ya madidi"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 134,
+      "original": "muinda yina",
+      "propuesta": "Givre"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 135,
+      "original": "nkafi ya fioti",
+      "propuesta": "Tuyau ya masa"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 136,
+      "original": "nkafi ya ndombe",
+      "propuesta": "Sauterelle"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 137,
+      "original": "nkafi ya mbi",
+      "propuesta": "Moufle"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 138,
+      "original": "nkafi ya ntama",
+      "propuesta": "Ukulélé"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 139,
+      "original": "nkafi yina",
+      "propuesta": "Hot-dog"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 140,
+      "original": "dikaku ya fioti",
+      "propuesta": "Sorbet"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 141,
+      "original": "dikaku ya ndombe",
+      "propuesta": "Buffle"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 142,
+      "original": "dikaku ya mbi",
+      "propuesta": "Lacrosse"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 143,
+      "original": "dikaku ya ntama",
+      "propuesta": "Termite"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 144,
+      "original": "dikaku yina",
+      "propuesta": "Micro-ondes"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 145,
+      "original": "kikalu ya fioti",
+      "propuesta": "Clinique"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 146,
+      "original": "kikalu ya ndombe",
+      "propuesta": "Auberge"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 147,
+      "original": "kikalu ya mbi",
+      "propuesta": "Électroaimant"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 148,
+      "original": "kikalu ya ntama",
+      "propuesta": "Scanner"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 149,
+      "original": "kikalu yina",
+      "propuesta": "Camomille"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 150,
+      "original": "lukalu ya fioti",
+      "propuesta": "Péninsule"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 151,
+      "original": "lukalu ya ndombe",
+      "propuesta": "Ngulu ya nzo"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 152,
+      "original": "lukalu ya mbi",
+      "propuesta": "Dinde"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 153,
+      "original": "lukalu ya ntama",
+      "propuesta": "Muntu ya bilanga"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 154,
+      "original": "lukalu yina",
+      "propuesta": "Zèbre"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 155,
+      "original": "mukanda ya fioti",
+      "propuesta": "Taekwondo"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 156,
+      "original": "mukanda ya ndombe",
+      "propuesta": "Avocat ya tribunal"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 157,
+      "original": "mukanda ya mbi",
+      "propuesta": "Manga"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 158,
+      "original": "mukanda ya ntama",
+      "propuesta": "Observatoire"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 159,
+      "original": "mukanda yina",
+      "propuesta": "Lanterne"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 160,
+      "original": "nkuni ya fioti",
+      "propuesta": "Stylo"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 161,
+      "original": "nkuni ya ndombe",
+      "propuesta": "Lave-vaisselle"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 162,
+      "original": "nkuni ya mbi",
+      "propuesta": "Yaourt"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 163,
+      "original": "nkuni ya ntama",
+      "propuesta": "Ngo"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 164,
+      "original": "nkuni yina",
+      "propuesta": "Magazine"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 165,
+      "original": "nkusu ya fioti",
+      "propuesta": "Lapin"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 166,
+      "original": "nkusu ya ndombe",
+      "propuesta": "Citron vert"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 167,
+      "original": "nkusu ya mbi",
+      "propuesta": "Soda ya orange"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 168,
+      "original": "nkusu ya ntama",
+      "propuesta": "Tempête"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 169,
+      "original": "nkusu yina",
+      "propuesta": "Perruche"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 170,
+      "original": "dilala ya fioti",
+      "propuesta": "Scarabée"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 171,
+      "original": "dilala ya ndombe",
+      "propuesta": "Ntangu"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 172,
+      "original": "dilala ya mbi",
+      "propuesta": "Poire"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 173,
+      "original": "dilala ya ntama",
+      "propuesta": "Boussole"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 174,
+      "original": "dilala yina",
+      "propuesta": "Libellule"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 175,
+      "original": "mulangi ya fioti",
+      "propuesta": "Infirmier"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 176,
+      "original": "mulangi ya ndombe",
+      "propuesta": "Anémone ya nzadi-mungwa"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 177,
+      "original": "mulangi ya mbi",
+      "propuesta": "Palourde"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 178,
+      "original": "mulangi ya ntama",
+      "propuesta": "Pastèque"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 179,
+      "original": "mulangi yina",
+      "propuesta": "Disque dur"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 180,
+      "original": "lape ya fioti",
+      "propuesta": "Supermarché"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 181,
+      "original": "lape ya ndombe",
+      "propuesta": "Enregistreur"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 182,
+      "original": "lape ya mbi",
+      "propuesta": "Télescope"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 183,
+      "original": "lape ya ntama",
+      "propuesta": "Confiture"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 184,
+      "original": "lape yina",
+      "propuesta": "Valise"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 185,
+      "original": "dilonga ya fioti",
+      "propuesta": "Expresso"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 186,
+      "original": "dilonga ya ndombe",
+      "propuesta": "Patins à roulettes"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 187,
+      "original": "dilonga ya mbi",
+      "propuesta": "Colline"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 188,
+      "original": "dilonga ya ntama",
+      "propuesta": "Mouche"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 189,
+      "original": "dilonga yina",
+      "propuesta": "Montre connectée"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 190,
+      "original": "loso ya fioti",
+      "propuesta": "Hibou"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 191,
+      "original": "loso ya ndombe",
+      "propuesta": "Galerie"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 192,
+      "original": "loso ya mbi",
+      "propuesta": "Mandarine"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 193,
+      "original": "loso ya ntama",
+      "propuesta": "Plongée"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 194,
+      "original": "loso yina",
+      "propuesta": "Satellite"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 195,
+      "original": "dimanga ya fioti",
+      "propuesta": "Mvula ya mpa"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 196,
+      "original": "dimanga ya ndombe",
+      "propuesta": "Congélateur"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 197,
+      "original": "dimanga ya mbi",
+      "propuesta": "Brume"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 198,
+      "original": "dimanga ya ntama",
+      "propuesta": "Glace"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 199,
+      "original": "dimanga yina",
+      "propuesta": "Nzadi-mungwa"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 100,
+      "original": "ngandu ya nene",
+      "propuesta": "Salade"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 101,
+      "original": "ngandu ya mpembe",
+      "propuesta": "Escalade"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 102,
+      "original": "ngandu ya mbote",
+      "propuesta": "Scorpion"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 103,
+      "original": "ngandu ya mpa",
+      "propuesta": "Bureau"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 104,
+      "original": "ngandu yayi",
+      "propuesta": "Escrime"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 105,
+      "original": "ngo ya nene",
+      "propuesta": "Spaghetti"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 106,
+      "original": "ngo ya mpembe",
+      "propuesta": "Kitala-tala"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 107,
+      "original": "ngo ya mbote",
+      "propuesta": "Ski"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 108,
+      "original": "ngo ya mpa",
+      "propuesta": "Gare"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 109,
+      "original": "ngo yayi",
+      "propuesta": "Stade"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 110,
+      "original": "ngoma ya nene",
+      "propuesta": "Étagère ya babuku"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 111,
+      "original": "ngoma ya mpembe",
+      "propuesta": "Examen"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 112,
+      "original": "ngoma ya mbote",
+      "propuesta": "Fantôme"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 113,
+      "original": "ngoma ya mpa",
+      "propuesta": "Pharmacie"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 114,
+      "original": "ngoma yayi",
+      "propuesta": "Foire"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 115,
+      "original": "nguba ya nene",
+      "propuesta": "Flamant rose"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 116,
+      "original": "nguba ya mpembe",
+      "propuesta": "Flan"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 117,
+      "original": "nguba ya mbote",
+      "propuesta": "Flûte"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 118,
+      "original": "nguba ya mpa",
+      "propuesta": "Foto"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 119,
+      "original": "nguba yayi",
+      "propuesta": "Photographe"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 120,
+      "original": "ngulu ya nene",
+      "propuesta": "Évier"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 121,
+      "original": "ngulu ya mpembe",
+      "propuesta": "Fraise"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 122,
+      "original": "ngulu ya mbote",
+      "propuesta": "Funérailles"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 123,
+      "original": "ngulu ya mpa",
+      "propuesta": "Fourgonnette"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 124,
+      "original": "ngulu yayi",
+      "propuesta": "Football"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 125,
+      "original": "ngumba ya nene",
+      "propuesta": "Biscuit"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 126,
+      "original": "ngumba ya mpembe",
+      "propuesta": "Nsusu"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 127,
+      "original": "ngumba ya mbote",
+      "propuesta": "Crevette"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 128,
+      "original": "ngumba ya mpa",
+      "propuesta": "Pusi"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 129,
+      "original": "ngumba yayi",
+      "propuesta": "Supa ya tomate"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 130,
+      "original": "muinda ya nene",
+      "propuesta": "Gym"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 131,
+      "original": "muinda ya mpembe",
+      "propuesta": "Glacier"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 132,
+      "original": "muinda ya mbote",
+      "propuesta": "Remise ya diplôme"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 133,
+      "original": "muinda ya mpa",
+      "propuesta": "Granité"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 134,
+      "original": "muinda yayi",
+      "propuesta": "Grêle"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 135,
+      "original": "nkafi ya nene",
+      "propuesta": "Robinet"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 136,
+      "original": "nkafi ya mpembe",
+      "propuesta": "Grillon"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 137,
+      "original": "nkafi ya mbote",
+      "propuesta": "Gant"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 138,
+      "original": "nkafi ya mpa",
+      "propuesta": "Gitare"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 139,
+      "original": "nkafi yayi",
+      "propuesta": "Hamburger"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 140,
+      "original": "dikaku ya nene",
+      "propuesta": "Glace ya kudia"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 141,
+      "original": "dikaku ya mpembe",
+      "propuesta": "Kiboko"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 142,
+      "original": "dikaku ya mbote",
+      "propuesta": "Hockey"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 143,
+      "original": "dikaku ya mpa",
+      "propuesta": "Fourmi"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 144,
+      "original": "dikaku yayi",
+      "propuesta": "Furu"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 145,
+      "original": "kikalu ya nene",
+      "propuesta": "Lupitalu"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 146,
+      "original": "kikalu ya mpembe",
+      "propuesta": "Hôtel"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 147,
+      "original": "kikalu ya mbote",
+      "propuesta": "Aimant"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 148,
+      "original": "kikalu ya mpa",
+      "propuesta": "Imprimante"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 149,
+      "original": "kikalu yayi",
+      "propuesta": "Tisane"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 150,
+      "original": "lukalu ya nene",
+      "propuesta": "Kisanga"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 151,
+      "original": "lukalu ya mpembe",
+      "propuesta": "Ngulu ya mfinda"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 152,
+      "original": "lukalu ya mbote",
+      "propuesta": "Jambon"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 153,
+      "original": "lukalu ya mpa",
+      "propuesta": "Jardinier"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 154,
+      "original": "lukalu yayi",
+      "propuesta": "Girafe"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 155,
+      "original": "mukanda ya nene",
+      "propuesta": "Judo"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 156,
+      "original": "mukanda ya mpembe",
+      "propuesta": "Juge"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 157,
+      "original": "mukanda ya mbote",
+      "propuesta": "Kiwi"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 158,
+      "original": "mukanda ya mpa",
+      "propuesta": "Laboratoire"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 159,
+      "original": "mukanda yayi",
+      "propuesta": "Mwinda"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 160,
+      "original": "nkuni ya nene",
+      "propuesta": "Crayon"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 161,
+      "original": "nkuni ya mpembe",
+      "propuesta": "Machine ya kuyobisa bilele"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 162,
+      "original": "nkuni ya mbote",
+      "propuesta": "Mabele ya kunwa"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 163,
+      "original": "nkuni ya mpa",
+      "propuesta": "Nkosi"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 164,
+      "original": "nkuni yayi",
+      "propuesta": "Buku"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 165,
+      "original": "nkusu ya nene",
+      "propuesta": "Lièvre"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 166,
+      "original": "nkusu ya mpembe",
+      "propuesta": "Citron"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 167,
+      "original": "nkusu ya mbote",
+      "propuesta": "Limonade"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 168,
+      "original": "nkusu ya mpa",
+      "propuesta": "Mvula"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 169,
+      "original": "nkusu yayi",
+      "propuesta": "Perroquet"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 170,
+      "original": "dilala ya nene",
+      "propuesta": "Luciole"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 171,
+      "original": "dilala ya mpembe",
+      "propuesta": "Ngonda"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 172,
+      "original": "dilala ya mbote",
+      "propuesta": "Pomme"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 173,
+      "original": "dilala ya mpa",
+      "propuesta": "Carte géographique"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 174,
+      "original": "dilala yayi",
+      "propuesta": "Papillon"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 175,
+      "original": "mulangi ya nene",
+      "propuesta": "Munganga"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 176,
+      "original": "mulangi ya mpembe",
+      "propuesta": "Méduse"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 177,
+      "original": "mulangi ya mbote",
+      "propuesta": "Moule"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 178,
+      "original": "mulangi ya mpa",
+      "propuesta": "Melon"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 179,
+      "original": "mulangi yayi",
+      "propuesta": "Clé USB"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 180,
+      "original": "lape ya nene",
+      "propuesta": "Zandu"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 181,
+      "original": "lape ya mpembe",
+      "propuesta": "Microphone"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 182,
+      "original": "lape ya mbote",
+      "propuesta": "Microscope"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 183,
+      "original": "lape ya mpa",
+      "propuesta": "Miel"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 184,
+      "original": "lape yayi",
+      "propuesta": "Sac à dos"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 185,
+      "original": "dilonga ya nene",
+      "propuesta": "Moka"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 186,
+      "original": "dilonga ya mpembe",
+      "propuesta": "Skateboard"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 187,
+      "original": "dilonga ya mbote",
+      "propuesta": "Ngumba"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 188,
+      "original": "dilonga ya mpa",
+      "propuesta": "Moustique"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 189,
+      "original": "dilonga yayi",
+      "propuesta": "Telefone"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 190,
+      "original": "loso ya nene",
+      "propuesta": "Chauve-souris"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 191,
+      "original": "loso ya mpembe",
+      "propuesta": "Musée"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 192,
+      "original": "loso ya mbote",
+      "propuesta": "Orange"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 193,
+      "original": "loso ya mpa",
+      "propuesta": "Natation"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 194,
+      "original": "loso yayi",
+      "propuesta": "Vaisseau spatial"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 195,
+      "original": "dimanga ya nene",
+      "propuesta": "Noël"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 196,
+      "original": "dimanga ya mpembe",
+      "propuesta": "Frigo"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 197,
+      "original": "dimanga ya mbote",
+      "propuesta": "Brouillard"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 198,
+      "original": "dimanga ya mpa",
+      "propuesta": "Neige"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorComunes",
+      "indice": 199,
+      "original": "dimanga yayi",
+      "propuesta": "Océan"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 100,
+      "original": "ngandu ya fioti",
+      "propuesta": "Bandunda ya kuyoka"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 101,
+      "original": "ngandu ya ndombe",
+      "propuesta": "Randonnée"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 102,
+      "original": "ngandu ya mbi",
+      "propuesta": "Araignée"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 103,
+      "original": "ngandu ya ntama",
+      "propuesta": "Mesa ya kudia"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 104,
+      "original": "ngandu yina",
+      "propuesta": "Tir à l'arc"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 105,
+      "original": "ngo ya fioti",
+      "propuesta": "Macaroni"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 106,
+      "original": "ngo ya ndombe",
+      "propuesta": "Verre"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 107,
+      "original": "ngo ya mbi",
+      "propuesta": "Snowboard"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 108,
+      "original": "ngo ya ntama",
+      "propuesta": "Aéroport"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 109,
+      "original": "ngo yina",
+      "propuesta": "Arena"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 110,
+      "original": "ngoma ya fioti",
+      "propuesta": "Armoire"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 111,
+      "original": "ngoma ya ndombe",
+      "propuesta": "Devoir ya nzo"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 112,
+      "original": "ngoma ya mbi",
+      "propuesta": "Zombie"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 113,
+      "original": "ngoma ya ntama",
+      "propuesta": "Herboristerie"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 114,
+      "original": "ngoma yina",
+      "propuesta": "Zandu ya bala-bala"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 115,
+      "original": "nguba ya fioti",
+      "propuesta": "Héron"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 116,
+      "original": "nguba ya ndombe",
+      "propuesta": "Crème anglaise"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 117,
+      "original": "nguba ya mbi",
+      "propuesta": "Clarinette"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 118,
+      "original": "nguba ya ntama",
+      "propuesta": "Illustration"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 119,
+      "original": "nguba yina",
+      "propuesta": "Cameraman"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 120,
+      "original": "ngulu ya fioti",
+      "propuesta": "Lavabo"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 121,
+      "original": "ngulu ya ndombe",
+      "propuesta": "Framboise"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 122,
+      "original": "ngulu ya mbi",
+      "propuesta": "Veillée mortuaire"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 123,
+      "original": "ngulu ya ntama",
+      "propuesta": "Pick-up"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 124,
+      "original": "ngulu yina",
+      "propuesta": "Basket-ball"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 125,
+      "original": "ngumba ya fioti",
+      "propuesta": "Muffin"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 126,
+      "original": "ngumba ya ndombe",
+      "propuesta": "Canard"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 127,
+      "original": "ngumba ya mbi",
+      "propuesta": "Écrevisse"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 128,
+      "original": "ngumba ya ntama",
+      "propuesta": "Tigre"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 129,
+      "original": "ngumba yina",
+      "propuesta": "Supa ya courge"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 130,
+      "original": "muinda ya fioti",
+      "propuesta": "Centre sportif"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 131,
+      "original": "muinda ya ndombe",
+      "propuesta": "Iceberg"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 132,
+      "original": "muinda ya mbi",
+      "propuesta": "Remise ya prix"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 133,
+      "original": "muinda ya ntama",
+      "propuesta": "Ti ya madidi"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 134,
+      "original": "muinda yina",
+      "propuesta": "Givre"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 135,
+      "original": "nkafi ya fioti",
+      "propuesta": "Tuyau ya masa"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 136,
+      "original": "nkafi ya ndombe",
+      "propuesta": "Sauterelle"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 137,
+      "original": "nkafi ya mbi",
+      "propuesta": "Moufle"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 138,
+      "original": "nkafi ya ntama",
+      "propuesta": "Ukulélé"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 139,
+      "original": "nkafi yina",
+      "propuesta": "Hot-dog"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 140,
+      "original": "dikaku ya fioti",
+      "propuesta": "Sorbet"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 141,
+      "original": "dikaku ya ndombe",
+      "propuesta": "Buffle"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 142,
+      "original": "dikaku ya mbi",
+      "propuesta": "Lacrosse"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 143,
+      "original": "dikaku ya ntama",
+      "propuesta": "Termite"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 144,
+      "original": "dikaku yina",
+      "propuesta": "Micro-ondes"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 145,
+      "original": "kikalu ya fioti",
+      "propuesta": "Clinique"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 146,
+      "original": "kikalu ya ndombe",
+      "propuesta": "Auberge"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 147,
+      "original": "kikalu ya mbi",
+      "propuesta": "Électroaimant"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 148,
+      "original": "kikalu ya ntama",
+      "propuesta": "Scanner"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 149,
+      "original": "kikalu yina",
+      "propuesta": "Camomille"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 150,
+      "original": "lukalu ya fioti",
+      "propuesta": "Péninsule"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 151,
+      "original": "lukalu ya ndombe",
+      "propuesta": "Ngulu ya nzo"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 152,
+      "original": "lukalu ya mbi",
+      "propuesta": "Dinde"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 153,
+      "original": "lukalu ya ntama",
+      "propuesta": "Muntu ya bilanga"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 154,
+      "original": "lukalu yina",
+      "propuesta": "Zèbre"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 155,
+      "original": "mukanda ya fioti",
+      "propuesta": "Taekwondo"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 156,
+      "original": "mukanda ya ndombe",
+      "propuesta": "Avocat ya tribunal"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 157,
+      "original": "mukanda ya mbi",
+      "propuesta": "Manga"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 158,
+      "original": "mukanda ya ntama",
+      "propuesta": "Observatoire"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 159,
+      "original": "mukanda yina",
+      "propuesta": "Lanterne"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 160,
+      "original": "nkuni ya fioti",
+      "propuesta": "Stylo"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 161,
+      "original": "nkuni ya ndombe",
+      "propuesta": "Lave-vaisselle"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 162,
+      "original": "nkuni ya mbi",
+      "propuesta": "Yaourt"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 163,
+      "original": "nkuni ya ntama",
+      "propuesta": "Ngo"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 164,
+      "original": "nkuni yina",
+      "propuesta": "Magazine"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 165,
+      "original": "nkusu ya fioti",
+      "propuesta": "Lapin"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 166,
+      "original": "nkusu ya ndombe",
+      "propuesta": "Citron vert"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 167,
+      "original": "nkusu ya mbi",
+      "propuesta": "Soda ya orange"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 168,
+      "original": "nkusu ya ntama",
+      "propuesta": "Tempête"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 169,
+      "original": "nkusu yina",
+      "propuesta": "Perruche"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 170,
+      "original": "dilala ya fioti",
+      "propuesta": "Scarabée"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 171,
+      "original": "dilala ya ndombe",
+      "propuesta": "Ntangu"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 172,
+      "original": "dilala ya mbi",
+      "propuesta": "Poire"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 173,
+      "original": "dilala ya ntama",
+      "propuesta": "Boussole"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 174,
+      "original": "dilala yina",
+      "propuesta": "Libellule"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 175,
+      "original": "mulangi ya fioti",
+      "propuesta": "Infirmier"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 176,
+      "original": "mulangi ya ndombe",
+      "propuesta": "Anémone ya nzadi-mungwa"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 177,
+      "original": "mulangi ya mbi",
+      "propuesta": "Palourde"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 178,
+      "original": "mulangi ya ntama",
+      "propuesta": "Pastèque"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 179,
+      "original": "mulangi yina",
+      "propuesta": "Disque dur"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 180,
+      "original": "lape ya fioti",
+      "propuesta": "Supermarché"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 181,
+      "original": "lape ya ndombe",
+      "propuesta": "Enregistreur"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 182,
+      "original": "lape ya mbi",
+      "propuesta": "Télescope"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 183,
+      "original": "lape ya ntama",
+      "propuesta": "Confiture"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 184,
+      "original": "lape yina",
+      "propuesta": "Valise"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 185,
+      "original": "dilonga ya fioti",
+      "propuesta": "Expresso"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 186,
+      "original": "dilonga ya ndombe",
+      "propuesta": "Patins à roulettes"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 187,
+      "original": "dilonga ya mbi",
+      "propuesta": "Colline"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 188,
+      "original": "dilonga ya ntama",
+      "propuesta": "Mouche"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 189,
+      "original": "dilonga yina",
+      "propuesta": "Montre connectée"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 190,
+      "original": "loso ya fioti",
+      "propuesta": "Hibou"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 191,
+      "original": "loso ya ndombe",
+      "propuesta": "Galerie"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 192,
+      "original": "loso ya mbi",
+      "propuesta": "Mandarine"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 193,
+      "original": "loso ya ntama",
+      "propuesta": "Plongée"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 194,
+      "original": "loso yina",
+      "propuesta": "Satellite"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 195,
+      "original": "dimanga ya fioti",
+      "propuesta": "Mvula ya mpa"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 196,
+      "original": "dimanga ya ndombe",
+      "propuesta": "Congélateur"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 197,
+      "original": "dimanga ya mbi",
+      "propuesta": "Brume"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 198,
+      "original": "dimanga ya ntama",
+      "propuesta": "Glace"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "impostorSimilares",
+      "indice": 199,
+      "original": "dimanga yina",
+      "propuesta": "Nzadi-mungwa"
     }
   ],
   "siguiente": [
     "ios",
     "impostorComunes",
-    100
+    200
   ]
 }
 <!-- AUDIT-END -->
