@@ -111,7 +111,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "preferencias": [
         [
           0,
-          59
+          119
         ]
       ]
     },
@@ -4002,12 +4002,418 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 59,
       "original": "Mgbe ọ bụla Super Eagles score, ị ga-ahọrọ ka onye kacha nso tie gị ezigbo slap, ma ọ bụ ka biggest sporting rival gị merie major tournament ọ bụla?",
       "propuesta": "Ị ga-ahọrọ ka onye kacha nso maa gị ụra ike mgbe ọ bụla Super Eagles tinyere bọọlụ n’ime goolu, ka ọ bụ ibi n’ụwa ebe a mụrụ Messi na France ma France merie iko mba ụwa 2022?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 60,
+      "original": "Ị ga-ahọrọ ka WhatsApp message ọ bụla i send gaa partner gị automatically, ma ọ bụ ka hamster kpebie kwa ụbọchị ma ụbọchị gị ga-adị mma ma ọ bụ ọjọọ?",
+      "propuesta": "Ị ga-ahọrọ ka e zigara onye gị na ya na-akpa ozi WhatsApp ọ bụla i zipụrụ ozugbo, ka ọ bụ ka obere anụ hamster kpebie kwa ụbọchị ma ụbọchị gị ga-adị mma ma ọ bụ ọjọọ?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 61,
+      "original": "Ị ga-ahọrọ ka strangers dọkpụrụ gị banye conga line mgbe ọ bụla i si n’ụlọ pụta, ma ọ bụ teta kwa ụtụtụ ka 'YMCA' na-akpọ?",
+      "propuesta": "Ị ga-ahọrọ ka ndị ị na-amaghị dọkpụrụ gị banye n’ahịrị ndị na-agba egwu conga mgbe ọ bụla i si n’ụlọ pụta, ka ọ bụ teta kwa ụtụtụ ka ‘YMCA’ na-akpọ?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 62,
+      "original": "Ị ga-ahọrọ ịga kparịta ụka na boss gị mgbe ọ bụla ọ gara toilet, ma ọ bụ ka ọrụ gị bụrụ ịgbanwe nappy ya mgbe sumo fights gasịrị?",
+      "propuesta": "Ị ga-ahọrọ iso onye isi gị gaa ụlọ mposi kparịta ụka mgbe ọ bụla ọ gara ebe ahụ, ka ọ bụ ka ọrụ gị bụrụ ịgbanwe akwa nsị ya mgbe ọgụ sumo gasịrị?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 63,
+      "original": "Ị ga-ahọrọ ka voice note ọ bụla ị na-enweta otu afọ dum dị karịa minutes 10, ma ọ bụ hụ photo ex gị na new partner ya kwa izu?",
+      "propuesta": "Ị ga-ahọrọ ka ozi olu ọ bụla ị na-enweta otu afọ dum dị karịa nkeji 10, ka ọ bụ ịhụ foto onye gị na ya kpaburu na onye ọhụrụ ya kwa izu?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 64,
+      "original": "Ị ga-ahọrọ ka next leader nke Nigeria bụrụ religious extremist ma ọ bụ ka favourite team/sportsperson gị ghara imeri major competition ọzọ?",
+      "propuesta": "Ị ga-ahọrọ ka onye ọchịchị ọzọ nke Naịjirịa bụrụ onye okpukperechi ya gafere oke, ka ọ bụ ka otu bọọlụ mba gị ghara iru iko mba ụwa ọzọ?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 65,
+      "original": "Ị ga-ahọrọ ka shopping adverts bụrụ naanị entertainment n’ụwa ma ọ bụ ka heavy metal na-akpọ full volume n’ebe ọha niile?",
+      "propuesta": "Ị ga-ahọrọ ka mmemme ahịa telivishọn bụrụ naanị ntụrụndụ n’ụwa, ka ọ bụ ka egwu heavy metal na-ada n’olu kacha elu n’ebe ọha niile?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 66,
+      "original": "Ị ga-ahọrọ ka achọta drugs 20 kg n’ime suitcase gị ma ọ bụ dead body n’ime car boot gị?",
+      "propuesta": "Ị ga-ahọrọ ka achọta ọgwụ ọjọọ 20 kg n’ime akpa njem gị, ka ọ bụ ozu mmadụ n’ime akpa azụ ụgbọala gị?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 67,
+      "original": "Ị ga-ahọrọ ka rumour gbasaa na ị bụ nnukwu idiot ma ọ bụ na ị dị bad n’elu akwa?",
+      "propuesta": "Ị ga-ahọrọ ka mmadụ niile kwenye na ị bụ onye nzuzu, ka ọ bụ na ị dị njọ n’elu akwa?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 68,
+      "original": "Ị ga-ahọrọ ka famous museum mepee exhibition gbasara love life gị niile ma ọ bụ rahụ n’ime rubbish truck otu ọnwa?",
+      "propuesta": "Ị ga-ahọrọ ka nnukwu ụlọ ngosi ihe mgbe ochie mepee ngosi gbasara ndụ ịhụnanya gị niile, ka ọ bụ rahụ ụra n’ime ụgbọala mkpofu ahịhịa otu ọnwa?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 69,
+      "original": "Ị ga-ahọrọ ka ị na-ahọrọ slowest queue/lane mgbe niile ma ọ bụ ka toilet ọ bụla ị chọrọ bụrụ occupied?",
+      "propuesta": "Ị ga-ahọrọ ka ị na-ahọrọ ahịrị ma ọ bụ ụzọ ụgbọala kacha aga nwayọ mgbe niile, ka ọ bụ ka ụlọ mposi ọ bụla ị chọrọ nwee onye nọ n’ime ya?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 70,
+      "original": "Ị ga-ahọrọ ṅụọ naanị mmiri ma ọ bụ ka drink ọ bụla nwee otu drop urine n’ime ya?",
+      "propuesta": "Ị ga-ahọrọ ịṅụ naanị mmiri, ka ọ bụ ka ihe ọṅụṅụ ọ bụla nwee otu ntapụ mmamịrị n’ime ya?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 71,
+      "original": "Ị ga-ahọrọ shark attack gị na naanị pool noodle iji chebe onwe gị, ma ọ bụ bear attack gị na naanị water balloons?",
+      "propuesta": "Ị ga-ahọrọ ka azụ shark wakpo gị ma i nwee naanị eriri ụfụfụ a na-eji egwuri egwu n’ọdọ mmiri chebe onwe gị, ka ọ bụ ka anụ ọhịa bear wakpo gị ma i nwee naanị balọn mmiri?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 72,
+      "original": "Ị ga-ahọrọ ka mmadụ piss gị n’ahụ ma ọ bụ vomit gị n’ahụ?",
+      "propuesta": "Ị ga-ahọrọ ka mmadụ mamịrị gị n’ahụ, ka ọ bụ ka o gbọọ agbọ n’ahụ gị?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 73,
+      "original": "Ị ga-ahọrọ ka partner gị nọdụ gị ala kwa ụbọchị mgbe ọrụ gasịrị kọwa complaints ogologo, ma ọ bụ ka oral sex ọ bụla ị na-enweta jọgburu ruo na ọ na-afụ gị ụfụ?",
+      "propuesta": "Ị ga-ahọrọ ka onye gị na ya na-akpa mee ka ị nọdụ ala kwa ụbọchị mgbe ọrụ gasịrị gee ọtịta ya niile ntị, ka ọ bụ ka mmekọahụ ọnụ ọ bụla ị na-enweta jọgbuo ruo na ọ na-afụ gị ụfụ?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 74,
+      "original": "Na ụmụntakịrị niile na-atụ gị aka wee malite ibe ákwá ka ọ bụ na ndị okenye niile na-eme ka ị bụrụ onye ji ha ụgwọ?",
+      "propuesta": "Ị ga-ahọrọ ka ụmụntakịrị niile tụọ gị aka malite ibe ákwá, ka ọ bụ ka ndị agadi niile chee n’amaghị ama na ị bụ onye ji ha ego?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 75,
+      "original": "Ị ga-ahọrọ ka onye ọ bụla kwenye na Earth flat ma ọ bụ ka onye ọ bụla na-ata nri ọnụ meghere?",
+      "propuesta": "Ị ga-ahọrọ ka onye ọ bụla kwenye na ụwa dị larịị, ka ọ bụ ka onye ọ bụla na-ata nri ọnụ meghere?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 76,
+      "original": "Ị ga-ahọrọ ka WhatsApp contacts gị niile nweta notification mgbe ọ bụla ị shit ma ọ bụ mgbe ọ bụla ị na-eme sex?",
+      "propuesta": "Ị ga-ahọrọ ka ndị niile nọ na kọntaktị WhatsApp gị nweta ozi ọkwa mgbe ọ bụla ị na-aga nsị, ka ọ bụ mgbe ọ bụla ị na-enwe mmekọahụ?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 77,
+      "original": "Ị ga-ahọrọ ka nne gị dee erotic stories ebe gị bụ main character, ma ọ bụ ka in-laws gị tinye naked portrait gị n’ime dining room?",
+      "propuesta": "Ị ga-ahọrọ ka nne gị dee akụkọ mmekọahụ ebe gị bụ onye isi n’akụkọ ahụ, ka ọ bụ ka nne na nna di ma ọ bụ nwunye gị kwụnye ihe osise ị gba ọtọ n’ụlọ iri nri ha?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 78,
+      "original": "Ị ga-ahọrọ ka nne gị jiri leash na-ejegharị gị ma ọ bụ buru gị n’aka mgbe niile?",
+      "propuesta": "Ị ga-ahọrọ ka nne gị jiri eriri kee gị na-ejegharị gị, ka ọ bụ ka ọ buru gị n’aka mgbe niile?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 79,
+      "original": "Ị ga-ahọrọ ka new boss gị bụrụ ex kpọrọ gị asị, ma ọ bụ onye i bully mgbe school nke kpọrọ gị asị kwa?",
+      "propuesta": "Ị ga-ahọrọ ka onye isi ọrụ ọhụrụ gị bụrụ onye gị na ya kpaburu nke kpọrọ gị asị, ka ọ bụ onye i megburu n’ụlọ akwụkwọ nke kpọkwara gị asị?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 80,
+      "original": "Ị ga-ahọrọ ka partner gị kwaa ákwá n’oge sex ma ọ bụ insult gị nke ukwuu?",
+      "propuesta": "Ị ga-ahọrọ ka onye gị na ya na-akpa kwaa ákwá n’oge mmekọahụ, ka ọ bụ kparịa gị nke ukwuu?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 81,
+      "original": "Ị ga-ahọrọ ka partner gị mee sex na best friend gị ma ọ bụ onye dị n’ezinụlọ gị?",
+      "propuesta": "Ị ga-ahọrọ ka onye gị na ya na-akpa nwee mmekọahụ na ezigbo enyi gị, ka ọ bụ onye dị n’ezinụlọ gị?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 82,
+      "original": "Ị ga-ahọrọ ka partner gị hapụ gị gaa onye same sex ma ọ bụ opposite sex?",
+      "propuesta": "Ị ga-ahọrọ ka onye gị na ya na-akpa hapụ gị gaa onye bụ otu nwoke ma ọ bụ nwanyị dị ka ya, ka ọ bụ onye nke ọzọ?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 83,
+      "original": "Ị ga-ahọrọ ka partner gị na-akpọ gị 'obere love m' n’ihu onye ọ bụla mgbe niile, ma ọ bụ ka o nwee voodoo doll gị ma jiri ya mgbe unu na-argue?",
+      "propuesta": "Ị ga-ahọrọ ka onye gị na ya na-akpa na-akpọ gị ‘obere ịhụnanya m’ n’ihu onye ọ bụla mgbe niile, ka ọ bụ ka o nwee ihe oyiyi voodoo nke gị ma jiri ya mee ihe mgbe unu na-arụ ụka?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 84,
+      "original": "Ị ga-ahọrọ ka partner gị tinye bag n’isi gị mgbe ọ bụla unu na-eme sex, ma ọ bụ nye gị performance review mgbe ọ bụla gasịrị?",
+      "propuesta": "Ị ga-ahọrọ ka onye gị na ya na-akpa tinye akpa n’isi gị mgbe ọ bụla unu na-enwe mmekọahụ, ka ọ bụ ka o nye gị nyocha etu i mere mgbe ọ bụla gasịrị?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 85,
+      "original": "Ị ga-ahọrọ ka partner gị ka nwee tattoo aha ex ya ma jụ iwepụ ya, ma ọ bụ ka o na-achọsi ike ka ị tattoo aha ya?",
+      "propuesta": "Ị ga-ahọrọ ka onye gị na ya na-akpa ka nwee akara aha onye ya na ya kpaburu n’akpụkpọ ahụ ya ma jụ iwepụ ya, ka ọ bụ ka ọ na-achọsi ike ka i gbuo akara aha ya n’akpụkpọ ahụ gị?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 86,
+      "original": "Ị ga-ahọrọ ka partner gị nwee otu lover ọ hụrụ n’anya, ma ọ bụ ọtụtụ lovers ọ naghị ahụ n’anya?",
+      "propuesta": "Ị ga-ahọrọ ka onye gị na ya na-akpa nwee otu onye ọzọ ọ hụrụ n’anya, ka ọ bụ ọtụtụ ndị ọzọ nke ọ naghị ahụ n’anya?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 87,
+      "original": "Ọ ga-amasị gị ka onyinyo nke gị nwaa igbu gị ugboro atọ n'ụbọchị, ma ọ bụ na-ata ahụhụ n'onwe gị?",
+      "propuesta": "Ị ga-ahọrọ ka onyinyo gị nwaa igbu gị ugboro atọ kwa ụbọchị, ka ọ bụ ka mkpụrụ amụ gị tụgharịa n’ime akpa amụ gị?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 88,
+      "original": "Ị ga-ahọrọ ka farts gị na-ada dịka car horn, ma ọ bụ ka ị na-eti Tarzan yell mgbe ọ bụla ị piss?",
+      "propuesta": "Ị ga-ahọrọ ka ikuku ị na-agba site n’ike gị na-ada dịka opi ụgbọala, ka ọ bụ ka ị na-eti mkpu dịka Tarzan mgbe ọ bụla ị na-amamịrị?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 89,
+      "original": "Ị ga-ahọrọ ka otu in-law gị kpọọ gị asị site n’obi ya niile, ma ọ bụ nwee sexual attraction siri ike n’ebe gị nọ ma mee ka ọ pụta ìhè?",
+      "propuesta": "Ị ga-ahọrọ ka otu nne ma ọ bụ nna di ma ọ bụ nwunye gị kpọọ gị asị site n’obi ya niile, ka ọ bụ ka onye ahụ nwee agụụ mmekọahụ siri ike n’ebe gị nọ ma mee ka ọ pụta ìhè?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 90,
+      "original": "Ị ga-ahọrọ ka a mụọ gị ọzọ dịka baby nke ex gị ma ọ bụ dịka nkịta kacha happy n’ụwa?",
+      "propuesta": "Ị ga-ahọrọ ka a mụọ gị ọzọ dịka nwa onye gị na ya kpaburu, ka ọ bụ dịka nkịta kacha nwee obi ụtọ n’ụwa?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 91,
+      "original": "Ị ga-ahọrọ ịmata mgbe ọ bụla nne na nna gị na-eme sex, ma ọ bụ ka ha mara mgbe ọ bụla gị na-eme ya?",
+      "propuesta": "Ị ga-ahọrọ ịmata mgbe ọ bụla nne na nna gị na-enwe mmekọahụ, ka ọ bụ ka ha mata mgbe ọ bụla gị na-eme ya?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 94,
+      "original": "Ị ga-ahọrọ date neighbour gị na-adịghị wow mana ọ na-asa ahụ ma nwee car, ma ọ bụ were transports dị iche iche were ọtụtụ hours gaa hụ love of your life?",
+      "propuesta": "Ị ga-ahọrọ ịkpa ịhụnanya na onye agbata obi gị na-adịghị adọrọ mmasị nke ukwuu mana ọ na-asa ahụ ma nwee ụgbọala, ka ọ bụ ịbanye bọs abụọ, ụgbọ oloko dị n’okpuru ala na ụgbọ oloko ọzọ ka ị hụ onye ị kacha hụ n’anya?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 95,
+      "original": "Ị ga-ahọrọ ịnọdụ n’elu cake ma ọ bụ iri cake?",
+      "propuesta": "Ị ga-ahọrọ ịnọdụ n’elu achịcha emume, ka ọ bụ iri ya?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 96,
+      "original": "Ị ga-ahọrọ inwe mmetụta na mmadụ na-ele gị mgbe ọ bụla ị gara toilet ma ọ bụ mgbe ọ bụla ị masturbate?",
+      "propuesta": "Ị ga-ahọrọ inwe mmetụta na mmadụ na-ele gị mgbe ọ bụla ị gara ụlọ mposi, ka ọ bụ mgbe ọ bụla ị na-egbo onwe gị agụụ mmekọahụ?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 97,
+      "original": "Ị ga-ahọrọ nnukwu bad buzz/cancel culture by mistake ma ọ bụ ghara inweta oral sex ọzọ?",
+      "propuesta": "Ị ga-ahọrọ ka ndị mmadụ n’ihu ọha jụ ma katọọ gị n’amaghị ama, ka ọ bụ ghara inweta mmekọahụ ọnụ ọzọ?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 98,
+      "original": "Ị ga-ahọrọ ịbụ servant nke millionaire dị nice ma ọ bụ partner nke complete asshole?",
+      "propuesta": "Ị ga-ahọrọ ịbụ ohu onye ọgaranya nwere ezi obi, ka ọ bụ onye na-akpa ịhụnanya na onye jọgburu onwe ya?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 99,
+      "original": "Ị ga-ahọrọ inwe bad luck n’ezie ma onye ọ bụla ghara ịma, ma ọ bụ ka onye ọ bụla chee na ị na-eweta bad luck mgbe ọ bụghị eziokwu?",
+      "propuesta": "Ị ga-ahọrọ iweta ọdachi n’ezie ma onye ọ bụla ghara ịma, ka ọ bụ ka onye ọ bụla chee na ị na-eweta ọdachi mgbe ọ bụghị eziokwu?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 100,
+      "original": "Ị ga-ahọrọ ịbụ invisible ma ọ bụ nwee ike ife efe?",
+      "propuesta": "Ị ga-ahọrọ ka mmadụ ghara ịhụ gị anya, ka ọ bụ inwe ike ife efe?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 101,
+      "original": "Ị ga-ahọrọ ịbụ face of anti-vaccine campaign ma ọ bụ climate-change denial campaign?",
+      "propuesta": "Ị ga-ahọrọ ịbụ ihu mkpọsa megide ọgwụ mgbochi ọrịa, ka ọ bụ mkpọsa na-agọnahụ mgbanwe ihu igwe?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 102,
+      "original": "Ị ga-ahọrọ ịbụ onye onye ọ bụla kpọrọ asị n’ọrụ mana a na-promote ya mgbe niile, ma ọ bụ onye onye ọ bụla hụrụ n’anya mana ọ naghị aga n’ihu?",
+      "propuesta": "Ị ga-ahọrọ ịbụ onye onye ọ bụla kpọrọ asị n’ọrụ mana a na-ebuli ya n'ọkwa mgbe niile, ka ọ bụ onye onye ọ bụla hụrụ n’anya mana ọ naghị aga n’ihu?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 103,
+      "original": "Ị ga-ahọrọ ịdị average n’ọrụ gị ma ọ bụ average n’elu akwa?",
+      "propuesta": "Ị ga-ahọrọ ịdị n’etiti n’ọrụ gị, ka ọ bụ ịdị n’etiti n’elu akwa?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 104,
+      "original": "Ị ga-ahọrọ ịbụ racist ma ọ bụ homophobic?",
+      "propuesta": "Ị ga-ahọrọ ịbụ onye na-akpa ókè agbụrụ, ka ọ bụ onye kpọrọ ndị nwere ịhụnanya n’ebe onye otu nwoke ma ọ bụ nwanyị dị ka ha nọ asị?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 105,
+      "original": "Ị ga-ahọrọ ịbụ brilliant musician drugs bibiri kpamkpam ma ọ bụ average musician nwere perfect health?",
+      "propuesta": "Ị ga-ahọrọ ịbụ onye egwu nwere amamihe pụrụ iche ọgwụ ọjọọ bibiri kpamkpam, ka ọ bụ onye egwu nkịtị nwere ahụike zuru oke?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 106,
+      "original": "Ị ga-ahọrọ ịbụ cult leader ma ọ bụ drug cartel boss? Kọwaa ihe kpatara",
+      "propuesta": "Ị ga-ahọrọ ịbụ onye isi otu nzuzo okpukperechi, ka ọ bụ onye isi òtù na-ere ọgwụ ọjọọ? Kọwaa ihe kpatara"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 107,
+      "original": "Ị ga-ahọrọ ịbụ suppository ma ọ bụ toilet brush?",
+      "propuesta": "Ị ga-ahọrọ ịbụ ọgwụ a na-etinye n’oghere ike, ka ọ bụ brọsh ụlọ mposi?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 108,
+      "original": "Ị ga-ahọrọ ịbụ happy homeless person na Lagos ma ọ bụ Hitler afọ 2 tupu suicide ya?",
+      "propuesta": "Ị ga-ahọrọ ịbụ onye na-enweghị ebe obibi nwere obi ụtọ na Lagos, ka ọ bụ ịbụ Hitler afọ 2 tupu o gbuo onwe ya?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 109,
+      "original": "Ị ga-ahọrọ ịbụ vegan ma ọ bụ feminist?",
+      "propuesta": "Ị ga-ahọrọ ịbụ onye na-adịghị eri ihe ọ bụla sitere n’anụmanụ, ka ọ bụ onye na-akwado nha anya ụmụ nwanyị na ụmụ nwoke?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 110,
+      "original": "Ị ga-ahọrọ ịnọ virgin ndụ gị niile ma ọ bụ nweta cancer?",
+      "propuesta": "Ị ga-ahọrọ ịnọ n’enweghị mmekọahụ ọ bụla ndụ gị niile, ka ọ bụ inweta ọrịa kansa?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 111,
+      "original": "Ị ga-ahọrọ naanị ije mgbe ị na-dance ma ọ bụ naanị ikwu okwu mgbe ị na-abụ abụ?",
+      "propuesta": "Ị ga-ahọrọ naanị ije mgbe ị na-agba egwu, ka ọ bụ naanị ikwu okwu mgbe ị na-abụ abụ?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 112,
+      "original": "Ị ga-ahọrọ naanị ikwu okwu mgbe ị na-eti mkpu ma ọ bụ naanị whisper?",
+      "propuesta": "Ị ga-ahọrọ naanị ikwu okwu mgbe ị na-eti mkpu, ka ọ bụ naanị ikwu okwu nwayọ nwayọ?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 113,
+      "original": "Ị ga-ahọrọ iji naanị akwụkwọ osisi hichaa butt gị ma ọ bụ lee celebrity gossip/reality TV awa 10 kwa izu?",
+      "propuesta": "Ị ga-ahọrọ iji naanị akwụkwọ osisi hichaa ike gị, ka ọ bụ ikiri mmemme asịrị banyere ndị ama ama awa 10 kwa izu?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 114,
+      "original": "Ị ga-ahọrọ naanị piss mgbe ị dina ala, ma ọ bụ mgbe ọ bụla ị chọrọ sex, jupụta form ma nọrọ government office otu hour?",
+      "propuesta": "Ị ga-ahọrọ naanị ịmamịrị mgbe ị dina ala, ka ọ bụ mgbe ọ bụla ị chọrọ mmekọahụ, dee akwụkwọ ma nọrọ n’ụlọ ọrụ gọọmenti otu awa?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 115,
+      "original": "Ị ga-ahọrọ ka orgasm were hours 3 ma ọ bụ naanị seconds 40?",
+      "propuesta": "Ị ga-ahọrọ ka iru oke ụtọ mmekọahụ were awa 3, ka ọ bụ naanị sekọnd 40?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 116,
+      "original": "Ị ga-ahọrọ tattoo butt gị ma ọ bụ pierce tongue gị? Gịnị mere?",
+      "propuesta": "Ị ga-ahọrọ igbu akara n’akpụkpọ ike gị, ka ọ bụ ịmịpu ire gị iji tinye ihe ịchọ mma? Gịnị mere?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 117,
+      "original": "Ị ga-ahọrọ penis tattoo ma ọ bụ tattoo aha ex gị?",
+      "propuesta": "Ị ga-ahọrọ igbu ihe osise amụ n’akpụkpọ ahụ gị, ka ọ bụ igbu akara aha onye gị na ya kpaburu?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 118,
+      "original": "Ị ga-ahọrọ inwe ọnụ abụọ ma ọ bụ anus abụọ?",
+      "propuesta": "Ị ga-ahọrọ inwe ọnụ abụọ, ka ọ bụ oghere ike abụọ?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 119,
+      "original": "Ị ga-ahọrọ Donald Trump hair ma ọ bụ eyebrows nke politician Naịjirịa ị họọrọ?",
+      "propuesta": "Ị ga-ahọrọ ntutu Donald Trump, ka ọ bụ ajị nku anya Frida Kahlo?"
     }
   ],
   "siguiente": [
     "ios",
     "preferencias",
-    60
+    120
   ]
 }
 <!-- AUDIT-END -->
