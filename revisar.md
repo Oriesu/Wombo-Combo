@@ -96,6 +96,18 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           413
         ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          133
+        ]
+      ],
+      "preferencias": [
+        [
+          0,
+          145
+        ]
       ]
     },
     "non_ios": {}
@@ -310,11 +322,179 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 393,
       "original": "Nimeta 3 märki, et tal on hiiglaslik.",
       "propuesta": "Nimeta 3 märki, et tal on hiiglaslik peenis."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 24,
+      "original": "Kes on like'ide pärast kõige rohkem kinnisidees?",
+      "propuesta": "Kes on sotsiaalmeedias meeldimiste kogumisest kõige rohkem kinnisidees?"
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 84,
+      "original": "Kes laseks kõige tõenäolisemalt genitaalidesse piercing'u teha?",
+      "propuesta": "Kes laseks kõige tõenäolisemalt endale suguelunditesse needi panna?"
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 107,
+      "original": "Kes hakkaks kõige tõenäolisemalt sugar baby'ks?",
+      "propuesta": "Kes hakkaks kõige tõenäolisemalt jõuka inimese ülalpeetavaks armukeseks?"
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 110,
+      "original": "Kes jääks kõige tõenäolisemalt „Squid Game'is“ ellu?",
+      "propuesta": "Kes jääks kõige tõenäolisemalt „Kalmaarimängus“ ellu?"
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 122,
+      "original": "Kellel on kõige tõenäolisemalt seksuaalfunktsiooni häire?",
+      "propuesta": "Kellel on kõige tõenäolisemalt seksuaalprobleeme?"
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "preferencias",
+      "indice": 2,
+      "original": "Kas jooksid pigem shot'i karvasest nabast või suudleksid keelega hambutut inimest?",
+      "propuesta": "Kas jooksid pigem pitsi kanget jooki karvasest nabast või suudleksid keelega hambutut inimest?"
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "preferencias",
+      "indice": 11,
+      "original": "Kas paneksid pigem kogemata like'i oma eksi vanale pildile või saadaksid kogemata alastipildi töö WhatsAppi gruppi?",
+      "propuesta": "Kas märgiksid pigem kogemata oma eksi vana pildi meeldivaks või saadaksid kogemata alastipildi töö WhatsAppi gruppi?"
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "preferencias",
+      "indice": 16,
+      "original": "Kas oleksid pigem väga hästi tasustatud tutvuste kaudu tööle saanud tüüp, keda kõik vihkavad, või rügaksid Aafrikas lapsi päästes sandikopikate eest, ilma et keegi su tööd tunnustaks?",
+      "propuesta": "Kas oleksid pigem tänu tutvustele väga hästi tasustatud tööl, kus kõik sind vihkavad, või rügaksid abivajavaid lapsi päästes sandikopikate eest, ilma et keegi su tööd tunnustaks?"
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "preferencias",
+      "indice": 53,
+      "original": "Kas sa eelistaksid magada kaheksa tundi kümne minuti jooksul, kuid ärkaksid üles hüüdes \"Ma olen röster!\" vahetpidamata järgmised kolmkümmend minutit või ei pea kunagi magama, vaid pead iga päev kaks tundi paigal lamama nagu mannekeen?",
+      "propuesta": "Kas magaksid pigem kümne minutiga kaheksa tundi und täis, kuid peaksid ärgates veel kolmkümmend minutit karjuma „Ma olen röster!“, või ei peaks sa kunagi magama, kuid peaksid iga päev kaks tundi mannekeenina liikumatult seisma?"
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "preferencias",
+      "indice": 54,
+      "original": "Kas saate muutuda nähtamatuks millal iganes soovite, kuid teie riided on endiselt nähtavad, või kas saate kõndida läbi seinte, kuid anda seda tehes häirekella?",
+      "propuesta": "Kas saaksid pigem muutuda nähtamatuks, millal tahad, kuid su riided jääksid nähtavaks, või kõndida läbi seinte, kuid iga kord käivituks häire?"
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "preferencias",
+      "indice": 55,
+      "original": "Kas teil on võimalus kord päevas viis minutit ajas tagasi minna, kuid tibu jälitab teid järgmised 24 tundi või saate viis minutit päevas aega peatada, kuid jääte seda tehes täiesti paljaks?",
+      "propuesta": "Kas saaksid pigem kord päevas viis minutit ajas tagasi minna, kuid kana jälitaks sind järgmised 24 tundi, või saaksid viis minutit päevas aega peatada, kuid kaotaksid iga kord kõik kehakarvad?"
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "preferencias",
+      "indice": 56,
+      "original": "Lennata, kuid ainult kõndiva inimese kiirusega või teleportreeruda, kuid alati kanana riietatuna ilmuda?",
+      "propuesta": "Kas saaksid pigem lennata, kuid ainult kõndiva inimese kiirusega, või teleportreeruda, kuid ilmuksid alati kanakostüümis?"
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "preferencias",
+      "indice": 57,
+      "original": "Et iga kord, kui ruumi sisenete, mängib tsirkusemuusika või iga kord, kui lahkute, kõik kohalviibijad aplodeerivad kergendatult?",
+      "propuesta": "Kas iga kord ruumi sisenedes mängiks pigem tsirkusemuusika või aplodeeriksid kõik ruumist lahkudes kergendatult?"
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "preferencias",
+      "indice": 58,
+      "original": "Et iga kord, kui aevastad, kukuvad püksid alla või et iga kord haigutades karjud nagu kits?",
+      "propuesta": "Kas sul kukuksid pigem iga aevastusega püksid alla või karjuksid iga haigutuse ajal nagu kits?"
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "preferencias",
+      "indice": 64,
+      "original": "Kas su riigi järgmine president oleks pigem usufanaatik või ei pääseks Eesti jalgpallikoondis enam kunagi MM-ile?",
+      "propuesta": "Kas su riigi järgmine president oleks pigem usufanaatik või ei pääseks su riigi jalgpallikoondis mitte kunagi MM-ile?"
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "preferencias",
+      "indice": 74,
+      "original": "Et kõik väikesed lapsed näitavad sulle otsa ja hakkavad nutma või et kõik vanemad inimesed peavad sind ekslikult kellekski, kes on neile raha võlgu?",
+      "propuesta": "Kas kõik väikesed lapsed osutaksid pigem sulle ja hakkaksid nutma või peaksid kõik vanemad inimesed sind ekslikult kellekski, kes on neile raha võlgu?"
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "preferencias",
+      "indice": 87,
+      "original": "Kas eelistaksite, et teie vari prooviks teid kolm korda päevas tappa või kannataksite ise munandite väände all?",
+      "propuesta": "Kas su vari prooviks sind pigem kolm korda päevas tappa või kannataksid munandi väändumise all?"
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "preferencias",
+      "indice": 116,
+      "original": "Kas teeksid pigem tagumikule tätoveeringu või keelde piercing'u? Miks?",
+      "propuesta": "Kas laseksid pigem tagumikule tätoveeringu teha või keelde needi panna? Miks?"
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "preferencias",
+      "indice": 123,
+      "original": "Kas peate suhtlema ainult väljamõeldud vanasõnade kaudu või kõik teie vestlused lõppevad absurdse moraaliga?",
+      "propuesta": "Kas peaksid pigem suhtlema ainult väljamõeldud vanasõnade abil või lõpetama iga vestluse absurdse moraaliga?"
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "preferencias",
+      "indice": 125,
+      "original": "Kas peate magama alati sooja padjaga või dušši all dušiotsaga, mis solvab teid seebi tõmbamise ajal?",
+      "propuesta": "Kas peaksid pigem magama alati kuuma padjaga või käima duši all, mille otsik sind seebitamise ajal solvab?"
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "preferencias",
+      "indice": 126,
+      "original": "Kas sind saadetaks pigem Eestist välja või ei tohiks sa kunagi Eestist lahkuda?",
+      "propuesta": "Kas sind saadetaks pigem oma riigist välja või ei tohiks sa enam kunagi oma riigist lahkuda?"
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "preferencias",
+      "indice": 128,
+      "original": "Kas peate igal tööintervjuul kandma dinosauruse kostüümi või ilmuma igasse pulma klouniks riietatuna?",
+      "propuesta": "Kas peaksid pigem igal tööintervjuul kandma dinosaurusekostüümi või ilmuma igasse pulma klouniriietuses?"
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "preferencias",
+      "indice": 136,
+      "original": "Kas su hammaste asemel kasvaksid pigem karvad või häbemekarvade asemel hambad?",
+      "propuesta": "Kas sul kasvaksid pigem hammaste asemel häbemekarvad või häbemekarvade asemel hambad?"
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "preferencias",
+      "indice": 144,
+      "original": "Kas oksendaksid pigem iga kord ärgates või oleksid pidamatu?",
+      "propuesta": "Kas oksendaksid pigem iga kord ärgates või kannataksid pidamatuse all?"
     }
   ],
   "siguiente": [
     "ios",
-    "quienMasProbableFrases",
+    "verdades",
     0
   ]
 }
