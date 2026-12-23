@@ -99,7 +99,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          199
+          299
         ]
       ]
     },
@@ -434,12 +434,145 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 199,
       "original": "Bay 3 rezon pou pa poste foto ak mennaj ou sou rezo sosyal",
       "propuesta": "Bay 3 rezon pou pa mete foto ak mennaj ou sou rezo sosyal"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 200,
+      "original": "Bay 3 rezon pou kache ou gen mennaj",
+      "propuesta": "Bay 3 rezon pou kache lefètke ou gen mennaj"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 202,
+      "original": "Bay 3 rezon pou padone oswa esplike yon pwoblèm ereksyon",
+      "propuesta": "Bay 3 rezon pou eskize oswa esplike poukisa kòk ou pa kanpe"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 204,
+      "original": "Bay 3 rezon pou sèvi ak navigasyon prive sou telefòn ou",
+      "propuesta": "Bay 3 rezon pou navige sou entènèt an prive ak telefòn ou"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 213,
+      "original": "Bay 3 rezon pou kache nan twalèt yon bis",
+      "propuesta": "Bay 3 rezon pou kache nan twalèt yon bis ki fè vwayaj long"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 221,
+      "original": "Bay 3 rezon pou patisipe nan yon reality show ak mennaj ou",
+      "propuesta": "Bay 3 rezon pou patisipe nan yon emisyon reyalite ak mennaj ou"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 222,
+      "original": "Bay 3 rezon pou ale nan yon reality show pandan w ap fè kòm si ou selibatè",
+      "propuesta": "Bay 3 rezon pou patisipe nan yon emisyon reyalite pandan w ap pran pòz ou selibatè"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 225,
+      "original": "Bay 3 rezon pou kouche ak papa a ak pitit gason an, men pa ak Sentespri a",
+      "propuesta": "Bay 3 rezon pou kouche ni ak Papa a ni ak Pitit Gason an (men pa ak Sentespri a)"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 227,
+      "original": "Bay 3 reyaksyon si mennaj ou ba w yon strap-on",
+      "propuesta": "Bay 3 reyaksyon si mennaj ou ba w yon fo penis ki gen senti pou mare l nan ren"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 228,
+      "original": "Bay 3 vrè rezon pou ale nan jim",
+      "propuesta": "Bay 3 vrè rezon pou ale nan sal espò"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 231,
+      "original": "Site 3 kòmantè ou ta ekri anba yon videyo porno",
+      "propuesta": "Site 3 kòmantè ou ta ekri anba yon videyo pònografi"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 234,
+      "original": "Site 3 bagay ki pi reyèl pase reality TV",
+      "propuesta": "Site 3 bagay ki pi reyèl pase fo tete nan yon emisyon reyalite kote moun ap chèche mennaj"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 238,
+      "original": "Site 3 bagay ou fè lè w cho",
+      "propuesta": "Site 3 bagay ou fè lè w anvi fè sèks"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 239,
+      "original": "Site 3 bagay ou fè mal anpil",
+      "propuesta": "Site 3 bagay ou pa konn fè ditou"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 255,
+      "original": "Site 3 jou nan ane a kote ou konnen ou pap benyen",
+      "propuesta": "Site 3 jou nan ane a kote ou konnen ou p ap benyen"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 256,
+      "original": "Site 3 eskiz ou ta bay si yo bare w ap eseye pran transpò san peye",
+      "propuesta": "Site 3 eskiz ou ta bay si yo bare w nan transpò san tikè"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 271,
+      "original": "Site 3 non tipik pou yon moun ki toujou nan fèt",
+      "propuesta": "Site 3 non moun ou konn jwenn souvan kay fi oswa gason ki toujou nan fèt"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 280,
+      "original": "Site 3 rezon pou pa mete mennaj ou ak pitit ou kòm wallpaper telefòn ou",
+      "propuesta": "Site 3 rezon pou pa mete foto mennaj ou ak pitit ou kòm imaj fon ekran telefòn ou"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 284,
+      "original": "Site 3 kondisyon pou vin aktè oswa aktris porno",
+      "propuesta": "Site 3 kondisyon pou vin aktè oswa aktris nan fim pònografi"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 295,
+      "original": "Site 3 pi gwo bagay ou janm mete nan bouch ou",
+      "propuesta": "Site 3 pi gwo bagay ou janm manje"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    200
+    300
   ]
 }
 <!-- AUDIT-END -->
