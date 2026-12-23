@@ -104,7 +104,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          249
+          413
         ]
       ]
     },
@@ -397,12 +397,138 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 241,
       "original": "Nefndu 3 hluti sem þú myndir aldrei segja við foreldra makans.",
       "propuesta": "Nefndu 3 hluti sem þú myndir aldrei segja við tengdamömmu þína."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 266,
+      "original": "Nefndu 3 leiðir til að láta besta vininn vita að þú myndir sofa hjá honum.",
+      "propuesta": "Nefndu 3 leiðir til að segja besta vini þínum að þig langi að sofa hjá honum."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 273,
+      "original": "Nefndu 3 orð sem eiga alls ekki saman.",
+      "propuesta": "Nefndu 3 orð sem hafa ekkert með hvert annað að gera."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 287,
+      "original": "Nefndu 3 áskriftir sem þú gætir ekki lifað án.",
+      "propuesta": "Nefndu 3 mánaðaráskriftir sem þú gætir ekki lifað án."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 292,
+      "original": "Nefndu 3 kosti við langtímasamband.",
+      "propuesta": "Nefndu 3 kosti við fjarsamband."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 299,
+      "original": "Finndu 3 skýringar ef einhver gripi þig með typpið í krukku.",
+      "propuesta": "Finndu 3 skýringar ef einhver gripi þig með typpið í sultukrukku."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 300,
+      "original": "Finndu 3 sérstaklega ógeðslegar leiðir til að klúðra öllu í vinnunni.",
+      "propuesta": "Finndu 3 öfgafullar leiðir til að klúðra öllu í vinnunni."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 301,
+      "original": "Finndu 3 ógeðslega hluti sem þú gætir gert sambýlingnum.",
+      "propuesta": "Ímyndaðu þér 3 hræðileg hrekki sem þú gætir gert sambýlingnum."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 308,
+      "original": "Nefndu 3 hluti sem gerðust bara af því að þú þorðir ekki að viðurkenna að þú vissir eitthvað ekki.",
+      "propuesta": "Nefndu 3 hluti sem gerðust bara af því að þú neitaðir að viðurkenna að þú kynni ekki að gera eitthvað."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 319,
+      "original": "Nefndu 3 staði þar sem þú getur bleytt hann.",
+      "propuesta": "Nefndu 3 staði þar sem þú gætir bleytt typpið."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 325,
+      "original": "Nefndu 3 manneskjur sem gera þig óglatt þegar þú sérð þær.",
+      "propuesta": "Nefndu 3 manneskjur sem þig langar að æla þegar þú sérð."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 327,
+      "original": "Nefndu 3 vini sem ættu alls ekki að vera vakandi til sjö um morguninn.",
+      "propuesta": "Nefndu 3 vini sem myndu ekki endast á djamminu til sjö um morguninn."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 331,
+      "original": "Nefndu 3 vini sem þú hefur þegar séð nakta eða myndir sjá nakta.",
+      "propuesta": "Nefndu 3 vini sem þú hefur þegar séð nakta eða langar að sjá nakta."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 335,
+      "original": "Nefndu 3 kaup sem þú hefur gert alveg á impuls.",
+      "propuesta": "Nefndu 3 skyndikaup sem þú hefur gert."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 345,
+      "original": "Nefndu 3 hluti sem þú hefur gert og fóru í taugarnar á foreldrunum.",
+      "propuesta": "Nefndu 3 hluti sem þú hefur gert og gerðu foreldra þína reiða."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 350,
+      "original": "Nefndu 3 hluti sem geta stækkað þó þú snertir þá ekki.",
+      "propuesta": "Nefndu 3 hluti sem þú getur stækkað án þess að snerta þá."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 373,
+      "original": "Nefndu 3 lönd þar sem meðalstærð typpis er sögð vera mest.",
+      "propuesta": "Nefndu 3 lönd þar sem meðalstærð typpis er sögð vera yfir heimsmeðaltali."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 391,
+      "original": "Nefndu 3 konunga Spánar.",
+      "propuesta": "Nefndu 3 konunga eða drottningar frá mismunandi löndum."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 410,
+      "original": "Nefndu 3 bestu líkamlegu eiginleikana þína.",
+      "propuesta": "Nefndu 3 það besta við útlit þitt."
     }
   ],
   "siguiente": [
     "ios",
-    "challenges123",
-    250
+    "quienMasProbableFrases",
+    0
   ]
 }
 <!-- AUDIT-END -->
