@@ -140,7 +140,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "verdades": [
         [
           0,
-          79
+          179
         ]
       ]
     },
@@ -1270,12 +1270,89 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 58,
       "original": "Erinarsuut sorleq oqaasertai tamakkerlugit nalunngiliuk?",
       "propuesta": "Erinarsuut sorleq oqaasertai tamakkerlugit nalunngiligit?"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "verdades",
+      "indice": 88,
+      "original": "Maaniittumik erotiskimik sinnattornikuuit?",
+      "propuesta": "Maaniittoq sinnattoralugu orgasmiunikuuit?"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "verdades",
+      "indice": 91,
+      "original": "Kialuunniit isigaasa inuai milluarnikuigit?",
+      "propuesta": "Kialuunniit isigai milluarnikuigit?"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "verdades",
+      "indice": 92,
+      "original": "Zombiet tiguaapput: kina bunker-eqarpa, kina siulliulluni toqussava, kinalu zombie-mik sex-eqarluni naammassissava?",
+      "propuesta": "Zombiet tiguariartorput: kina bunker-eqarpa, kina siulliulluni toqussava, kinalu zombie-mik sex-eqassava?"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "verdades",
+      "indice": 118,
+      "original": "Unnuami siniffimmi nalallutit angerlarsimaffinnut isertoq tusarukku suna iliuuserissagaluarpiuk?",
+      "propuesta": "Unnuami siniffimmi nalallutit angerlarsimaffinni tillinniartoq tusarukku suna iliuuserissagaluarpiuk?"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "verdades",
+      "indice": 132,
+      "original": "Timivit ilaa sorleq sexerusutsitsinerpaava?",
+      "propuesta": "Timip ilaa sorleq sexerusutsitsinerpaava?"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "verdades",
+      "indice": 135,
+      "original": "---- suna toqqassagaluaraa isumaqarpit: oqaaseqatigiit tamaasa oqaasipalaamik naammassisarlugit imaluunniit oqaaseqatigiit tamaasa kingorna suaartarluni?",
+      "propuesta": "---- suna toqqassagaluaraa isumaqarpit: oqaaseqatigiit tamaasa oqaasipalaamik naammassisarlugit imaluunniit oqaaseqatigiit tamaasa bøvserluni?"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "verdades",
+      "indice": 141,
+      "original": "Pinnguartut akornanni kina anginersamik, mikinersamik kusanaannerpaamillu peqarpa isumaqarpit?",
+      "propuesta": "Pinnguartut akornanni kina penis-imik anginersamik, mikinersamik kusanaannerpaamillu peqarpa isumaqarpit?"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "verdades",
+      "indice": 144,
+      "original": "Aapparpit qimannissaanut million dollar ataaseq akissarsiarissagukku akuersissavit?",
+      "propuesta": "Aapparpit qimannissaanut 7.500.000 kr. akissarsiarissagukku akuersissavit?"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "verdades",
+      "indice": 157,
+      "original": "Inatsisinik unioqqutitsillutit aningaasanik earnsariaqaruit qanoq iliussagaluarpit?",
+      "propuesta": "Inatsisinik unioqqutitsillutit aningaasanik pissarsiniaruit qanoq iliussagaluarpit?"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "verdades",
+      "indice": 161,
+      "original": "Score-risimasat tamaasa 1 kr.-mik pissarsiffigigukkit maanna suna pisiarisinnaassagaluarpiuk?",
+      "propuesta": "Score-risimasat tamaasa 7,50 kr.-mik pissarsiffigigukkit maanna suna pisiarisinnaassagaluarpiuk?"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "verdades",
+      "indice": 178,
+      "original": "Festiliarpusi: kina siulliulluni sinissava, kina alkoholforgiftning-eqassava, kinalu hostip siniffiani naammassissava?",
+      "propuesta": "Festiliarpusi: kina siulliulluni sinissava, kina alkoholforgiftning-eqassava, kinalu festimik aaqqissuussisumik sex-eqassava?"
     }
   ],
   "siguiente": [
     "ios",
-    "verdades",
-    80
+    "retos",
+    0
   ]
 }
 <!-- AUDIT-END -->
