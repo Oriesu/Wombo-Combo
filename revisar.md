@@ -220,6 +220,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           154
         ]
+      ],
+      "verdades": [
+        [
+          0,
+          180
+        ]
       ]
     }
   },
@@ -8553,11 +8559,193 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 152,
       "original": "Порно жок дүйнөдө жашайсыңбы же жылына бир жолу Purge болгон дүйнөдөбү?",
       "propuesta": "Порно жок дүйнөдө жашайсыңбы же жылына бир жолу «Сот түнү» тасмасындагыдай кылмышка тыюу жок дүйнөдөбү?"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "verdades",
+      "indice": 4,
+      "original": "Кимди көбүнчө сталк кыласың?",
+      "propuesta": "Соцтармактан кимдин баракчасын көп жашыруун карайсың?"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "verdades",
+      "indice": 9,
+      "original": "Эротикалык түш көрдүң беле? Айтып бер",
+      "propuesta": "Түшүңдө оргазм болуп көрдүң беле? Айтып бер"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "verdades",
+      "indice": 16,
+      "original": "Акыркы сексуалдык мамилең кандай болду?",
+      "propuesta": "Акыркы убактардагы сексиң кандай болуп жатат?"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "verdades",
+      "indice": 31,
+      "original": "Эң жакшы көргөн коктейлиң кайсы?",
+      "propuesta": "Эң жакшы көргөн алкоголдук коктейлиң кайсы?"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "verdades",
+      "indice": 43,
+      "original": "Эң жаман дейтиң кайсы болду? Эмне үчүн?",
+      "propuesta": "Эң жаман сүйүү жолугушууң кайсы болду? Эмне үчүн?"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "verdades",
+      "indice": 48,
+      "original": "Сиз акыркы жолу качан мастурбация кылдыңыз?",
+      "propuesta": "Акыркы жолу качан мастурбация кылдың?"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "verdades",
+      "indice": 53,
+      "original": "Эксиңдин соцтармагын карабай койгонуңа канча болду?",
+      "propuesta": "Мурунку сүйүктүүңдүн соцтармагын карабай койгонуңа канча болду?"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "verdades",
+      "indice": 72,
+      "original": "Секс-оюнчук сатып алып көрдүң беле? Кайсыны?",
+      "propuesta": "Секс оюнчугун сатып алып көрдүң беле? Кайсыны?"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "verdades",
+      "indice": 87,
+      "original": "Бул жердеги бирөө тууралуу эротикалык түш көрдүң беле?",
+      "propuesta": "Бул жердеги бирөө тууралуу түш көрүп, түшүңдө оргазм болуп көрдүң беле?"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "verdades",
+      "indice": 106,
+      "original": "Браузер тарыхыңдан таба турган эң уят нерсе эмне?",
+      "propuesta": "Интернеттен караган баракчаларыңдын тарыхынан таба турган эң уят нерсе эмне?"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "verdades",
+      "indice": 113,
+      "original": "Жетекчиң сени жактырарын билсең эмне кылмаксың?",
+      "propuesta": "Жетекчиңдин сага көңүлү бар экенин билсең эмне кылмаксың?"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "verdades",
+      "indice": 117,
+      "original": "Жылаңач сүрөтүңдү кокус класс/жумуш группага жөнөтүп, өчүрө албай калсаң эмне кылмаксың?",
+      "propuesta": "Жылаңач сүрөтүңдү кокус класстын же жумуштун тобуна жөнөтүп, өчүрө албай калсаң эмне кылмаксың?"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "verdades",
+      "indice": 120,
+      "original": "Бир тууганыңдын өнөктөшү сени менен флирт кыла баштаса эмне кылмаксың?",
+      "propuesta": "Бир тууганыңдын өнөктөшү сени менен мамиле кургусу келсе эмне кылмаксың?"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "verdades",
+      "indice": 122,
+      "original": "Эң чоң сырыңды айтып салабыз деп коркутуп, 1 000 000 сом талап кылышса эмне кылмаксың?",
+      "propuesta": "Эң чоң сырыңды айтып салабыз деп коркутуп, 500 000 сом талап кылышса эмне кылмаксың?"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "verdades",
+      "indice": 126,
+      "original": "100 адамдын алдында стриптиз кылсаң 500 000 сом берем дешсе эмне кылмаксың?",
+      "propuesta": "100 адамдын алдында стриптиз кылсаң 250 000 сом берем дешсе эмне кылмаксың?"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "verdades",
+      "indice": 132,
+      "original": "Денеңдин кайсы бөлүгү сени эң көп козгойт?",
+      "propuesta": "Дененин кайсы бөлүгү сени эң көп козгойт?"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "verdades",
+      "indice": 144,
+      "original": "100 000 000 сом үчүн өнөктөшүң менен ажырашмаксыңбы?",
+      "propuesta": "50 000 000 сом үчүн өнөктөшүң менен ажырашмаксыңбы?"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "verdades",
+      "indice": 153,
+      "original": "Эксиң порно тартса, көрмөксүңбү?",
+      "propuesta": "Мурунку сүйүктүүң порно тартса, көрмөксүңбү?"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "verdades",
+      "indice": 154,
+      "original": "Оюнчулардын бири менен дейтке чыгууга мүмкүнчүлүк болсо, ким менен?",
+      "propuesta": "Оюнчулардын бири менен сүйүү жолугушуусуна чыгууга мүмкүнчүлүк болсо, ким менен чыгат элең?"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "verdades",
+      "indice": 161,
+      "original": "Жакындашкан ар адамың үчүн 100 сомдон алсаң, азыр эмнени сатып ала алмаксың?",
+      "propuesta": "Жакындашкан ар адамың үчүн 50 сомдон алсаң, азыр эмнени сатып ала алмаксың?"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "verdades",
+      "indice": 162,
+      "original": "Guinness рекордуң болсо, эмне боюнча болмок?",
+      "propuesta": "Гиннес рекордуң болсо, эмне боюнча болмок?"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "verdades",
+      "indice": 163,
+      "original": "30 000 сом үчүн таракан жемексиңби? Канча акчага макул болмоксуң?",
+      "propuesta": "15 000 сом үчүн таракан жемексиңби? Канча акчага макул болмоксуң?"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "verdades",
+      "indice": 169,
+      "original": "Эксиңдин сүрөтүн карап мастурбация кылдың беле?",
+      "propuesta": "Мурунку сүйүктүүңдүн сүрөтүн карап мастурбация кылдың беле?"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "verdades",
+      "indice": 170,
+      "original": "Өнөктөшүң порно актёр/актриса болсо сага тоскоол болмокпу?",
+      "propuesta": "Өнөктөшүң порно актёр же актриса болсо, каршы болмоксуңбу?"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "verdades",
+      "indice": 174,
+      "original": "5 000 000 сом үчүн ---- жүзүн тату кылдырат белең?",
+      "propuesta": "2 500 000 сом үчүн ---- жүзүн тату кылдырат белең?"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "verdades",
+      "indice": 175,
+      "original": "50 000 сом үчүн тааныбаган адамдын спермасын жутмаксыңбы? Канча акчага?",
+      "propuesta": "25 000 сом үчүн тааныбаган адамдын спермасын жутмаксыңбы? Канча акчага?"
     }
   ],
   "siguiente": [
     "non_ios",
-    "verdades",
+    "retos",
     0
   ]
 }
