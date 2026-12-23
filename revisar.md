@@ -191,6 +191,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           32
         ]
+      ],
+      "challenges123": [
+        [
+          0,
+          413
+        ]
       ]
     }
   },
@@ -11996,11 +12002,2090 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 32,
       "original": "گیمَس مَنٛز زٕ لَٹہِ ہیکَکھ بیاکھ کھِلاڑی پننِ جایہِ challenge پورٕ کرنٲوِتھ۔ اَکہِ لَٹہِ گژھِ ژےٚ بیاکِس کھِلاڑِس جایہِ challenge پورٕ کرُن۔ اگر یہِ کرنہٕ برونٛہہ گیم ختم گژھِ، تِم ہیکن ژےٚ نِش بدلہٕ نِتھ",
       "propuesta": "گیمَس مَنٛز زٕ لَٹہِ ہیکَکھ بیاکھ کھِلاڑی پننِ جایہِ چیلنج پورٕ کرنٲوِتھ۔ اَکہِ لَٹہِ گژھِ ژےٚ بیاکِس کھِلاڑِس جایہِ چیلنج پورٕ کرُن۔ اگر یہِ کرنہٕ برونٛہہ گیم ختم گژھِ، باقی کھِلاڑی ہیکن ژےٚ نِش بدلہٕ نِتھ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 0,
+      "original": "پَتہٕ وَن اَگلہِ 3 ٹرنَن ہِنٛدۍ سوال، جملہٕ یا challenge",
+      "propuesta": "پَتِمِس 3 ٹرنَن ہِنٛدۍ سوال، جملہٕ یا چیلنج یاد کٔرِتھ وَن"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 6,
+      "original": "وَن 3 دوست یِمَن سۭتۍ ژٕ porn ہیکَکھ وُچھِتھ",
+      "propuesta": "وَن 3 دوست یِمَن سۭتۍ ژٕ پورن ہیکَکھ وُچھِتھ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 7,
+      "original": "وَن 3 جانور یِم ژٕ bed پٮ۪ٹھ نقل ہیکَکھ کَرِتھ۔ نقل کر",
+      "propuesta": "وَن 3 جانور یِم ژٕ بِسترَس پٮ۪ٹھ نقل ہیکَکھ کَرِتھ۔ نقل کر"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 9,
+      "original": "وَن 3 celebrity یِم پَننِس بٔڈِس... خٲطرٕ مشہور چھِ...",
+      "propuesta": "وَن 3 مشہوٗر شخص یِم پَننِس بٔڈِس... خٲطرٕ مشہوٗر چھِ..."
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 10,
+      "original": "وَن 3 شہر یِتھ ژٕ sex کرمُت چھُکھ",
+      "propuesta": "وَن 3 شہر یَتھ ژٕ سیکس کرمُت چھُکھ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 12,
+      "original": "وَن 3 چیز یِمَن بارَس مَنٛز sex دوران ہرگز سوچُن نہٕ گژھِ",
+      "propuesta": "وَن 3 چیز یِمَن بارَس مَنٛز سیکس دوران ہرگز سوچُن نہٕ گژھِ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 15,
+      "original": "وَن 3 مزاحیہ چیز یِم beauty salon مَنٛز ژےٚ سۭتۍ ہیکن گژھِتھ",
+      "propuesta": "وَن 3 مزاحیہ چیز یِم بیوٗٹی سیلونَس مَنٛز ژےٚ سۭتۍ ہیکن گژھِتھ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 16,
+      "original": "وَن 3 شرمناک چیز یِم public مَنٛز ژےٚ سۭتۍ ہیکن گژھِتھ",
+      "propuesta": "وَن 3 شرمناک چیز یِم عام جایہِ ژےٚ سۭتۍ ہیکن گژھِتھ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 17,
+      "original": "وَن 3 چیز یِم free phone ہٕنٛد Instagram contest کھۄتہٕ تہِ زیادٕ fake چھِ",
+      "propuesta": "وَن 3 چیز یِم Instagram پٮ۪ٹھ مفت فون دِنہٕ ہٕنٛد انعامی مقابلہٕ کھۄتہٕ تہِ زیادٕ جھوٗٹھ چھِ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 19,
+      "original": "وَن 3 وجہ زِ single روزُن چھُ بہتر",
+      "propuesta": "وَن 3 وجہ زِ اَکھلے روزُن چھُ بہتر"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 22,
+      "original": "وَن 3 چیز یِمَن مَنٛز ژےٚ risk ہیٚون گژھِ ہا",
+      "propuesta": "وَن 3 چیز یِمَن مَنٛز ژےٚ خطرٕ مول ہیٚون گژھِ ہا"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 23,
+      "original": "وَن 3 چیز یِم ژٕ sex-shop پٮ۪ٹھ خریٖد کَرِکھ",
+      "propuesta": "وَن 3 چیز یِم ژٕ سیکس شاپ پٮ۪ٹھ خریٖد کَرِکھ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 26,
+      "original": "وَن 3 جملہٕ یِم ژٕ وَنِکھ ییلہِ size ناامید کَرِ",
+      "propuesta": "وَن 3 جملہٕ یِم ژٕ وَنِکھ ییلہِ سائز ژےٚ ناامید کَرِ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 27,
+      "original": "وَن 3 چیز یِم ژٕ hangover سۭتۍ صُبح اُٹھِتھ وَنِکھ",
+      "propuesta": "وَن 3 چیز یِم ژٕ خُمارَس سۭتۍ صُبح اُٹھِتھ وَنِکھ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 32,
+      "original": "وَن 3 چیز یِم ژٕ کَرِکھ اگر بہت Viagra ہیٚو تہٕ ژےٚ date cancel کَرِ",
+      "propuesta": "وَن 3 چیز یِم ژٕ کَرِکھ اگر واریاہ Viagra ہیٚو تہٕ ژےٚ ڈیٹ رَد گژھِ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 35,
+      "original": "وَن 3 چیز یِم ژٕ پننِس porn film مَنٛز کَرِکھ",
+      "propuesta": "وَن 3 چیز یِم ژٕ پننِس پورن فلمَس مَنٛز کَرِکھ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 36,
+      "original": "وَن 3 چیز یِم ژٕ sex دوران ٹوٗٹراوٕمتۍ چھِ",
+      "propuesta": "وَن 3 چیز یِم ژٕ سیکس دوران ٹوٗٹراوٕمتۍ چھِ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 37,
+      "original": "وَن 3 جملہٕ یِم ژٕ پننِس بِلّس/بلیس وَنِکھ ییلہِ سُہ ژےٚ masturbation کَران وُچھِ",
+      "propuesta": "وَن 3 جملہٕ یِم ژٕ پننِس بِلّس وَنِکھ ییلہِ سُہ ژےٚ مشت زنی کَران وُچھِ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 38,
+      "original": "وَن 3 تحفہٕ یِم ژٕ پننِس date کَرَن والِس دِکھ",
+      "propuesta": "وَن 3 تحفہٕ یِم ژٕ تَتھ شخصَس دِکھ یُس ژےٚ پسند چھُ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 39,
+      "original": "وَن 3 چیز یِم threesome دوران وَنُن نہٕ گژھِ",
+      "propuesta": "وَن 3 چیز یِم تھری سم دوران وَنُن نہٕ گژھِ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 41,
+      "original": "وَن 3 چیز یِم ژٕ sex دوران پَننِس partner کَدہِ نہٕ وَنِکھ",
+      "propuesta": "وَن 3 چیز یِم ژٕ سیکس دوران پَننِس ساتھی کَدہِ نہٕ وَنِکھ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 42,
+      "original": "وَن 3 چیز یِم light بند آسُن سۭتۍ کَرُن ناممکن چھُ",
+      "propuesta": "وَن 3 چیز یِم بَتی بند آسُن سۭتۍ کَرُن ناممکن چھُ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 43,
+      "original": "وَن 3 چیز یِم ژےٚ jail مَنٛز ہیکن پَکنٲوِتھ",
+      "propuesta": "وَن 3 چیز یِم ژےٚ جیلَس مَنٛز ہیکن پَکنٲوِتھ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 44,
+      "original": "وَن 3 چیز یِم ژٕ date برونٛہہ تیار کَران چھُکھ",
+      "propuesta": "وَن 3 چیز یِم ژٕ ڈیٹ برونٛہہ تیار کَران چھُکھ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 45,
+      "original": "وَن 3 چیز یِم ژٕ پَننِس anus مَنٛز لُکٲوِتھ ہیکَکھ",
+      "propuesta": "وَن 3 چیز یِم ژٕ پَننِس مقعدَس مَنٛز لُکٲوِتھ ہیکَکھ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 46,
+      "original": "وَن 3 چیز یِم club ہٕنٛد backroom مَنٛز ہیکن گژھِتھ",
+      "propuesta": "وَن 3 چیز یِم کلبٕکِس اندھارِ کمرَس مَنٛز ہیکن گژھِتھ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 47,
+      "original": "وَن 3 چیز یِم Ouija session دوران ہیکن گژھِتھ",
+      "propuesta": "وَن 3 چیز یِم Ouija بورڈ کھیلَن دوران ہیکن گژھِتھ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 48,
+      "original": "وَن 3 چیز یِم plane مَنٛز سخت نشہٕ کٔرِتھ ہیکن گژھِتھ",
+      "propuesta": "وَن 3 چیز یِم جہازَس مَنٛز سخت نشہٕ کٔرِتھ ہیکن گژھِتھ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 49,
+      "original": "وَن 3 چیز یِم doggy style دوران غلط ہیکن گژھِتھ",
+      "propuesta": "وَن 3 چیز یِم ڈاگی اسٹایل سیکس دوران غلط ہیکن گژھِتھ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 50,
+      "original": "وَن 3 چیز یِم facial دوران غلط ہیکن گژھِتھ",
+      "propuesta": "وَن 3 چیز یِم بوٹھَس پٮ۪ٹھ منی خارج کرنہٕ دوران غلط ہیکن گژھِتھ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 51,
+      "original": "وَن 3 چیز یِم sexual fantasies ہُنٛد live دوران خراب ہیکن گژھِتھ",
+      "propuesta": "وَن 3 چیز یِم جنسی تصوّراتن ہٕنٛدِ بارَس مَنٛز لایِو سٹریم دوران خراب ہیکن گژھِتھ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 52,
+      "original": "وَن 3 چیز یِم club ہٕنٛد washroom مَنٛز مِلِتھ ہیکن",
+      "propuesta": "وَن 3 چیز یِم کلبٕکِس غسل خانَس مَنٛز مِلِتھ ہیکن"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 53,
+      "original": "وَن micropenis compensate کرنہٕ خٲطرٕ 3 طریقہٕ",
+      "propuesta": "وَن واریاہ لۄکُٹ عضوِ تناسل ہٕنٛز کمی پوٗرٕ کرنہٕ خٲطرٕ 3 طریقہٕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 56,
+      "original": "وَن 3 جملہٕ یِم taxi مَنٛز تہٕ bed پٮ۪ٹھ دۄنٛوَن جایَن وَنِتھ ہیکن",
+      "propuesta": "وَن 3 جملہٕ یِم ٹیکسی مَنٛز تہٕ بِسترَس پٮ۪ٹھ دۄنٛوَن جایَن وَنِتھ ہیکن"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 57,
+      "original": "وَن 3 چیز یِم صرف show-off چھِ",
+      "propuesta": "وَن 3 چیز یِم صرف دکھاوٕ چھِ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 58,
+      "original": "وَن 3 احساس یِم ژےٚ گژھن اگر ژےٚ ماجہٕ ژےٚ best friend سۭتۍ sex کَرِ",
+      "propuesta": "وَن 3 احساس یِم ژےٚ گژھن اگر ژےٚ ماجہٕ ژےٚ ساروٕے قریبی دوست سۭتۍ سیکس کَرِ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 60,
+      "original": "وَن 3 چیز یِم ژےٚ پَننِس sexuality بارَس مَنٛز شک پٲدٕ کرن",
+      "propuesta": "وَن 3 چیز یِم ژےٚ پَننِس جنسی رجحانَس بارَس مَنٛز شک پٲدٕ کرن"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 61,
+      "original": "وَن 3 چیز یِم ژےٚ goosebumps دِن",
+      "propuesta": "وَن 3 چیز یِم ژےٚ بدنٕکۍ وال کھَڑا کرن"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 65,
+      "original": "وَن 3 چیز یِم club ہٕنٛد washroom ہِش گندٕ چھِ",
+      "propuesta": "وَن 3 چیز یِم کلبٕکِس غسل خانَس ہِش گندٕ چھِ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 68,
+      "original": "وَن 3 مضبوط بہانٕ زِ oral sex cheating کیوں نہٕ چھُ",
+      "propuesta": "وَن 3 مضبوط بہانٕ زِ زبانی سیکس بےوفٲیی کیوں نہٕ چھُ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 69,
+      "original": "وَن 3 وضاحت یِم ژٕ دِکھ اگر ژےٚ masturbation کَران پکڑن",
+      "propuesta": "وَن 3 وضاحت یِم ژٕ دِکھ اگر ژےٚ مشت زنی کَران پکڑن"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 71,
+      "original": "وَن 3 sexual fetish",
+      "propuesta": "وَن 3 خاص جنسی شوق"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 73,
+      "original": "وَن party مَنٛز free drink حاصل کرنہٕ خٲطرٕ 3 طریقہٕ",
+      "propuesta": "وَن پارٹی مَنٛز مفت شراب حاصل کرنہٕ خٲطرٕ 3 طریقہٕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 74,
+      "original": "وَن 3 طریقہٕ یِمَن سۭتۍ سرینگرَس مَنٛز اَسہٕ ٹریفک جام گژھِ زِ ساروٕے شہر رُکِ",
+      "propuesta": "وَن 3 طریقہٕ یِمَن سۭتۍ سرینگرٕچِس مصروف سڑکِ پٮ۪ٹھ 100 کلومیٹر ٹریفک جام گژھِ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 77,
+      "original": "وَن 3 طریقہٕ کٲنٛسہِ وَننہٕ خٲطرٕ زِ zipper کھولمُت چھُ",
+      "propuesta": "وَن 3 طریقہٕ کٲنٛسہِ وَننہٕ خٲطرٕ زِ پتلونُک زِپ کھولمُت چھُ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 78,
+      "original": "وَن 3 طریقہٕ پَننِس ex پٮ۪ٹھ نشان تراونہٕ خٲطرٕ",
+      "propuesta": "وَن 3 طریقہٕ پَننِس ایکس پٮ۪ٹھ نشان تراونہٕ خٲطرٕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 79,
+      "original": "وَن anus stretch کرنہٕ خٲطرٕ 3 طریقہٕ",
+      "propuesta": "وَن مقعد پھیلٲونہٕ خٲطرٕ 3 طریقہٕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 81,
+      "original": "وَن fart لُکٲوِنہٕ خٲطرٕ 3 طریقہٕ",
+      "propuesta": "وَن پاد لُکٲوِنہٕ خٲطرٕ 3 طریقہٕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 82,
+      "original": "وَن jail پٮ۪ٹھ فرار گژھنہٕ خٲطرٕ 3 طریقہٕ",
+      "propuesta": "وَن جیلہٕ پٮ۪ٹھ فرار گژھنہٕ خٲطرٕ 3 طریقہٕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 83,
+      "original": "وَن accident fake کرنہٕ خٲطرٕ 3 طریقہٕ",
+      "propuesta": "وَن حادثُک بہانہٕ کرنہٕ خٲطرٕ 3 طریقہٕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 84,
+      "original": "وَن 3 طریقہٕ پَننِس one-night stand کَنہِ وَننہٕ خٲطرٕ زِ وۄنۍ گھرہٕ نیرنُک وقت چھُ",
+      "propuesta": "وَن 3 طریقہٕ یِمَن سۭتۍ ژٕ راتِچہٕ مَحبُوبَس پَننِہ گھرٕ نیرنَس تیار کَرِکھ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 85,
+      "original": "وَن viral گژھنہٕ خٲطرٕ 3 طریقہٕ",
+      "propuesta": "وَن وائرل گژھنہٕ خٲطرٕ 3 طریقہٕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 86,
+      "original": "وَن drug بیٚہوشی سۭتۍ لے گژھنہٕ خٲطرٕ 3 طریقہٕ",
+      "propuesta": "وَن نشہٕ آور چیز لُکٲوِتھ نِنہٕ خٲطرٕ 3 طریقہٕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 87,
+      "original": "وَن party مَنٛز virgin پہچاننہٕ خٲطرٕ 3 طریقہٕ",
+      "propuesta": "وَن پارٹی مَنٛز کنوارٕ آدمۍ پہچاننہٕ خٲطرٕ 3 طریقہٕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 88,
+      "original": "وَن club اندر alcohol لُکٲوِتھ نِنہٕ خٲطرٕ 3 طریقہٕ",
+      "propuesta": "وَن کلب اندر شراب لُکٲوِتھ نِنہٕ خٲطرٕ 3 طریقہٕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 89,
+      "original": "وَن hickey لُکٲوِنہٕ خٲطرٕ 3 طریقہٕ",
+      "propuesta": "وَن چُمٕ ہُنٛد داغ لُکٲوِنہٕ خٲطرٕ 3 طریقہٕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 90,
+      "original": "وَن 3 طریقہٕ پیسہٕ دِنہٕ خٲطرٕ ییلہِ card تہٕ cash دۄنٛوے نہٕ آسن",
+      "propuesta": "وَن 3 طریقہٕ پیسہٕ دِنہٕ خٲطرٕ ییلہِ نہٕ کارڈ آسِ تہٕ نہٕ نقد پیسہٕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 91,
+      "original": "وَن virginity ختم گژھنہٕ خٲطرٕ 3 طریقہٕ",
+      "propuesta": "وَن کنوارٕ پن ختم گژھنہٕ خٲطرٕ 3 طریقہٕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 92,
+      "original": "وَن extreme-right آدمۍ پہچاننہٕ خٲطرٕ 3 نشان",
+      "propuesta": "وَن انتہا پسند دچھنِہ بازُک آدمۍ پہچاننہٕ خٲطرٕ 3 نشان"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 93,
+      "original": "وَن fuckboy یا سخت flirt پہچاننہٕ خٲطرٕ 3 نشان",
+      "propuesta": "وَن عورتَن پَتہٕ پَتہٕ روزن وول یا فک بوے پہچاننہٕ خٲطرٕ 3 نشان"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 94,
+      "original": "وَن supermarket مَنٛز ژورُن کرنہٕ خٲطرٕ 3 طریقہٕ",
+      "propuesta": "وَن سپر مارکیٹ مَنٛز ژورُن کرنہٕ خٲطرٕ 3 طریقہٕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 96,
+      "original": "وَن windshield ہُنٛد سوراخ بند کرنہٕ خٲطرٕ 3 طریقہٕ",
+      "propuesta": "وَن گاڑِ ہِنٛدِ برونٹھِس شیشہٕ ہُنٛد سوراخ بند کرنہٕ خٲطرٕ 3 طریقہٕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 97,
+      "original": "وَن 3 جملہٕ یِم waiter بیئر serve کَران وَنِتھ ہیکِ",
+      "propuesta": "وَن 3 جملہٕ یِم عورتَن سۭتۍ فلرٹ کرن وول اکثر وَنان چھُ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 98,
+      "original": "وَن 3 جملہٕ یِم ژےٚ «یِہ free چھُ!» بوزنہٕ ہِش خوشی دِن",
+      "propuesta": "وَن 3 جملہٕ یِم ژےٚ «سارے پیسہٕ دِنہٕ آمتۍ!» بوزنہٕ ہِش خوشی دِن"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 99,
+      "original": "وَن 3 جملہٕ یِم job interview تہٕ sex-toy party دۄنٛوَن مَنٛز برابر چَلن",
+      "propuesta": "وَن 3 جملہٕ یِم نوکرِ ہِنٛدِ انٹرویو تہٕ جنسی کھلونَن ہِنٛز پارٹی دۄنٛوَن مَنٛز برابر چَلن"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 100,
+      "original": "وَن گاڑی مَنٛز sex کرنہٕ ہٕنٛد 3 نقصان",
+      "propuesta": "وَن گاڑی مَنٛز سیکس کرنہٕ ہٕنٛد 3 نقصان"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 101,
+      "original": "وَن 3 liquid یِمَن مَنٛز ژٕ غسل ہیکَکھ کَرِتھ",
+      "propuesta": "وَن 3 رَس یِمَن مَنٛز ژٕ غسل ہیکَکھ کَرِتھ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 102,
+      "original": "وَن 3 پاگل پن یِم ژٕ sex حاصل کرنہٕ خٲطرٕ ہیکَکھ کَرِتھ",
+      "propuesta": "وَن 3 پاگل پن یِم ژٕ سیکس کرنہٕ خٲطرٕ ہیکَکھ کَرِتھ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 103,
+      "original": "وَن 3 جایہٕ یِتھ ژٕ condom لُکٲوِکھ یُتھ ژےٚ ماجہٕ نہٕ وُچھِ",
+      "propuesta": "وَن 3 جایہٕ یِتھ ژٕ کنڈوم لُکٲوِکھ یُتھ ژےٚ ماجہٕ نہٕ وُچھِ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 104,
+      "original": "وَن 3 جایہٕ یِتھ ژٕ کَدہِ vomit کرمُت چھُکھ",
+      "propuesta": "وَن 3 جایہٕ یِتھ ژٕ کَدہِ اُلٹی کرمُژ چھَکھ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 105,
+      "original": "وَن 3 جایہٕ یِتھ ژٕ اَز راتہٕ پَننہٕ private parts تراونُک plan کَران چھُکھ",
+      "propuesta": "وَن 3 جایہٕ یِتھ ژٕ اَز راتہٕ پَنُن عضوِ تناسل تراونہٕ خٲطرٕ سوچان چھُکھ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 106,
+      "original": "وَن 3 عجیب جایہٕ یِتھ masturbation کرِتھ ہیکن",
+      "propuesta": "وَن 3 عجیب جایہٕ یِتھ مشت زنی کرِتھ ہیکن"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 107,
+      "original": "وَن blowjob دِنہٕ ہٕنٛد 3 طریقہٕ",
+      "propuesta": "وَن زبانی سیکس دِنہٕ ہٕنٛد 3 طریقہٕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 108,
+      "original": "وَن morning erection handle کرنہٕ ہٕنٛد 3 طریقہٕ",
+      "propuesta": "وَن صُبحہٕ ہٕنٛدِ عضوِ تناسلَس کھڑا گژھنہٕ سۭتۍ نمٹنہٕ ہٕنٛد 3 طریقہٕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 109,
+      "original": "وَن teacher ہٕنٛدۍ 3 irritating عادت",
+      "propuesta": "وَن استادَن ہِنٛز 3 پریشان کرن وٲلۍ عادتہٕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 112,
+      "original": "وَن toilet مَنٛز 3 مزٕدار لمحہٕ",
+      "propuesta": "وَن غسل خانَس مَنٛز 3 مزٕدار لمحہٕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 114,
+      "original": "وَن 3 موقعہٕ ییلہِ ژٕ «کشمیر زندہ باد!» یا یِتھ قسمُک patriotic نعرٕ وَنِکھ",
+      "propuesta": "وَن 3 موقعہٕ ییلہِ ژٕ «ہندوستان زندہ باد!» وَنِکھ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 115,
+      "original": "وَن 3 لَٹہِ ییلہِ ژٕ پَننِس date کَنہِ bill دِتھ",
+      "propuesta": "وَن 3 لَٹہِ ییلہِ ژٕ پَننِس ڈیٹَس پیسہٕ دِنہٕ دیُتھ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 117,
+      "original": "وَن masturbation کرنہٕ خٲطرٕ 3 perfect موقعہٕ",
+      "propuesta": "وَن مشت زنی کرنہٕ خٲطرٕ 3 بہترین موقعہٕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 118,
+      "original": "وَن پَنُن nude photo نِنہٕ خٲطرٕ 3 اچھا وقت",
+      "propuesta": "وَن پَنُن ننگُ فوٹو نِنہٕ خٲطرٕ 3 اچھا وقت"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 121,
+      "original": "وَن party مَنٛز صرف sex partner ژھارَنہٕ خٲطرٕ گھومُن ہٕنٛد 3 وجہ",
+      "propuesta": "وَن پارٹی مَنٛز صرف سیکس ساتھی ژھارَنہٕ خٲطرٕ گھومُن ہٕنٛد 3 وجہ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 122,
+      "original": "وَن museum مَنٛز ننگہٕ روزنہٕ ہٕنٛد 3 وجہ",
+      "propuesta": "وَن عجائب خانَس مَنٛز ننگہٕ روزنہٕ ہٕنٛد 3 وجہ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 123,
+      "original": "وَن bleach چاونہٕ ہٕنٛد 3 وجہ",
+      "propuesta": "وَن بلیچ چاونہٕ ہٕنٛد 3 وجہ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 124,
+      "original": "وَن پننِہ نانی/دادی سۭتۍ orgy کرنہٕ ہٕنٛد 3 وجہ",
+      "propuesta": "وَن پننِہ نانی/دادی سۭتۍ اجتماعی سیکس کرنہٕ ہٕنٛد 3 وجہ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 125,
+      "original": "وَن TV game show مَنٛز حصہٕ نِنہٕ ہٕنٛد 3 وجہ",
+      "propuesta": "وَن ٹی وی مقابلَس مَنٛز حصہٕ نِنہٕ ہٕنٛد 3 وجہ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 126,
+      "original": "وَن dating show مَنٛز حصہٕ نِنہٕ ہٕنٛد 3 وجہ",
+      "propuesta": "وَن ڈیٹنگ پروگرامَس مَنٛز حصہٕ نِنہٕ ہٕنٛد 3 وجہ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 128,
+      "original": "وَن hemorrhoids گژھنہٕ ہٕنٛد 3 وجہ",
+      "propuesta": "وَن بواسیر گژھنہٕ ہٕنٛد 3 وجہ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 129,
+      "original": "وَن 85 ؤرۍ عمرِ مردس سۭتۍ date پٮ۪ٹھ گژھنہٕ ہٕنٛد 3 وجہ",
+      "propuesta": "وَن 85 ؤرۍ عمرِ مردس سۭتۍ ڈیٹ پٮ۪ٹھ گژھنہٕ ہٕنٛد 3 وجہ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 130,
+      "original": "وَن جنازٕ/ماتم دوران erection گژھنہٕ ہٕنٛد 3 وجہ",
+      "propuesta": "وَن جنازٕ یا ماتم دوران عضوِ تناسل کھڑا گژھنہٕ ہٕنٛد 3 وجہ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 131,
+      "original": "وَن 3 چیز یِم ژٕ plumber سُنٛد butt crack مَنٛز تراوِتھ ہیکَکھ",
+      "propuesta": "وَن 3 چیز یِم ژٕ نل مرمت کرن وٲلۍ سٕنٛدِ گاٹھَن ہِنٛز درز مَنٛز تراوِتھ ہیکَکھ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 132,
+      "original": "وَن 3 چیز یِم ژٕ sex دوران استعمال کرُن پسند کَرِکھ",
+      "propuesta": "وَن 3 چیز یِم ژٕ سیکس دوران استعمال کرُن پسند کَرِکھ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 133,
+      "original": "وَن G سۭتۍ شروع گژھن وٲلۍ 3 ملک",
+      "propuesta": "وَن گ سۭتۍ شروع گژھن وٲلۍ 3 ملک"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 135,
+      "original": "وَن 3 آدمۍ یِمَن سۭتۍ ژٕ porn film بَناوِکھ",
+      "propuesta": "وَن 3 آدمۍ یِمَن سۭتۍ ژٕ پورن فلم بَناوِکھ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 136,
+      "original": "وَن 3 آدمۍ یِمَن hair transplant ہٕنٛز واقعی ضرورت چھِ",
+      "propuesta": "وَن 3 آدمۍ یِمَن بال لگوانُک واقعی ضرورت چھِ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 139,
+      "original": "وَن 3 offer یِمَن ژٕ فوراً «ہاں» وَنِکھ",
+      "propuesta": "وَن 3 پیشکشہٕ یِمَن ژٕ فوراً «ہاں» وَنِکھ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 140,
+      "original": "وَن 3 survival challenge یِم ژٕ زِیٖتِکھ",
+      "propuesta": "وَن 3 بچنہٕ ہٕنٛدۍ مقابلہٕ یِم ژٕ زِیٖتِکھ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 141,
+      "original": "وَن 3 مصیبت یِم پاخانہٕ کٔرِتھ toilet paper نہٕ لَبنہٕ ہِش خراب چھِ",
+      "propuesta": "وَن 3 مصیبت یِم پاخانہٕ کٔرِتھ صفٲیی ہُنٛد کاغذ نہٕ لَبنہٕ ہِش خراب چھِ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 143,
+      "original": "وَن مذہبی تقریب مَنٛز thong پہنِتھ گژھنہٕ ہٕنٛد 3 وجہ",
+      "propuesta": "وَن مذہبی تقریب مَنٛز تھانگ پہنِتھ گژھنہٕ ہٕنٛد 3 وجہ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 144,
+      "original": "وَن اَگلہِ Tinder date پٮ۪ٹھ butter نِنہٕ ہٕنٛد 3 وجہ",
+      "propuesta": "وَن اَگلہِ Tinder ڈیٹ پٮ۪ٹھ مکھن نِنہٕ ہُنٛد 3 وجہ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 145,
+      "original": "وَن پَنُن penis chocolate fountain مَنٛز تراونہٕ ہٕنٛد 3 وجہ",
+      "propuesta": "وَن پَنُن عضوِ تناسل چاکلیٹَکِس چشمَس مَنٛز تراونہٕ ہٕنٛد 3 وجہ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 146,
+      "original": "وَن پَننِس ex سۭتۍ photo delete کرنہٕ ہٕنٛد 3 وجہ",
+      "propuesta": "وَن پَننِس پرانِس ساتھی سۭتۍ فوٹو نہٕ مٹاونہٕ ہٕنٛد 3 وجہ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 147,
+      "original": "وَن nipple نہٕ چاٹنہٕ ہٕنٛد 3 وجہ",
+      "propuesta": "وَن چھاتِ ہُنٛد نوک نہٕ چاٹنہٕ ہٕنٛد 3 وجہ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 148,
+      "original": "وَن کٲنٛسہِ نِش پَننہٕ Instagram stories لُکٲوِنہٕ ہٕنٛد 3 وجہ",
+      "propuesta": "وَن کٲنٛسہِ نِش پَننہٕ Instagram سٹوریز لُکٲوِنہٕ ہٕنٛد 3 وجہ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 149,
+      "original": "وَن پَنُن butt کھرچِتھ پَتہٕ اَتھ بوٚنٛہٕ ہٕنٛد 3 وجہ",
+      "propuesta": "وَن پَنُن گاٹھ کھرچِتھ پَتہٕ اَتھ بوٚنٛہٕ ہٕنٛد 3 وجہ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 150,
+      "original": "وَن OnlyFans account کھولنہٕ ہٕنٛد 3 وجہ",
+      "propuesta": "وَن OnlyFans اکاؤنٹ کھولنہٕ ہٕنٛد 3 وجہ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 151,
+      "original": "وَن beach پٮ۪ٹھ bracelet وِکرَنہٕ ہُنٛد temporary job قبول کرنہٕ ہٕنٛد 3 وجہ",
+      "propuesta": "وَن دریاوَس کنارَس پٮ۪ٹھ کنگن وِکرَنہٕ ہٕنٛز عارضی نوکری قبول کرنہٕ ہٕنٛد 3 وجہ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 152,
+      "original": "وَن 3 وجہ زِ ژےٚ کھوورِ طرفہٕ کھِلاڑی سُنٛد OnlyFans account بہت potential تھاوِ",
+      "propuesta": "وَن 3 وجہ زِ ژےٚ کھوورِ طرفہٕ کھِلاڑی سُنٛد OnlyFans اکاؤنٹ کامیاب ہیکِ گژھِتھ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 153,
+      "original": "وَن 3 وجہ زِ کٲنٛسہِ ژےٚ message seen کٔرِتھ جواب نہٕ دِتھ",
+      "propuesta": "وَن 3 وجہ زِ کٲنٛسہِ ژےٚ پیغام پٔرِتھ جواب نہٕ دیُتھ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "وَن 3 وجہ کٲنٛسہِ آوان وُچھِتھ road ہُنٛد بیٚیہِ پاسہٕ گژھنہٕ خٲطرٕ",
+      "propuesta": "وَن 3 وجہ پَننِہ جنسِ کِس آدمِس سۭتۍ ڈیٹ کرنہٕ خٲطرٕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 155,
+      "original": "وَن orgy مَنٛز join کرنہٕ ہٕنٛد 3 وجہ",
+      "propuesta": "وَن اجتماعی سیکسَس مَنٛز شریک گژھنہٕ ہٕنٛد 3 وجہ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 156,
+      "original": "وَن glow-in-the-dark condom استعمال کرنہٕ ہٕنٛد 3 وجہ",
+      "propuesta": "وَن اندھارَس مَنٛز چمکن وول کنڈوم استعمال کرنہٕ ہٕنٛد 3 وجہ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 157,
+      "original": "وَن 3 reaction اگر ژےٚ cheating کَران پکڑن",
+      "propuesta": "وَن 3 رد عمل اگر ژےٚ ساتھی سۭتۍ بے وفٲیی کَران پکڑن"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 158,
+      "original": "وَن کٲنٛسہِ نوٚو جانان وِزِ 3 red flag",
+      "propuesta": "وَن کٲنٛسہِ نوٚو جانان وِزِ 3 ریڈ فلیگ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 159,
+      "original": "وَن friends-with-benefits relationship چلاونہٕ خٲطرٕ 3 basic rule",
+      "propuesta": "وَن سیکس وٲلِس دوستَس سۭتۍ رشتہٕ چلاونہٕ خٲطرٕ 3 بنیادی اصول"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 160,
+      "original": "وَن 3 جواب ییلہِ waiter پٔرژھِ «ژےٚ کیا دِی؟»",
+      "propuesta": "وَن 3 جواب ییلہِ کھٮ۪نہٕ دِن وول پٔرژھِ «ژےٚ کیا دِی؟»"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 161,
+      "original": "وَن 3 series یِمَن بیٚیہِ season گژھن آسُن",
+      "propuesta": "وَن 3 سیریز یِمَن بیٚیہِ سیزن گژھن آسُن"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 162,
+      "original": "وَن 3 situation یِتھ ژےٚ زِبان فائدہٕ مند ہیکِ گژھِتھ",
+      "propuesta": "وَن 3 حالَتہٕ یِتھ ژےٚ زِبان فائدہٕ مند ہیکِ گژھِتھ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 163,
+      "original": "وَن 3 situation یِتھ سچ وَننہٕ کھۄتہٕ دروغ وَنُن بہتر چھُ",
+      "propuesta": "وَن 3 حالَتہٕ یِتھ سچ وَننہٕ کھۄتہٕ دروغ وَنُن بہتر چھُ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 164,
+      "original": "وَن 3 situation یِتھ lubricant ضروری چھُ",
+      "propuesta": "وَن 3 حالَتہٕ یِتھ چِکناہٹ دِن وول جیل ضروری چھُ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 165,
+      "original": "وَن club مَنٛز بغیر پیسہٕ دِتھ اندر گژھنہٕ خٲطرٕ 3 tactic",
+      "propuesta": "وَن کلب مَنٛز بغیر پیسہٕ دِتھ اندر گژھنہٕ خٲطرٕ 3 چال"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 166,
+      "original": "وَن penis بٔڈ کرنہٕ ہٕنٛد 3 technique",
+      "propuesta": "وَن عضوِ تناسل بٔڈ کرنہٕ ہٕنٛد 3 طریقہٕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 167,
+      "original": "وَن sex پَتہٕ جسم درد نِش بچنہٕ خٲطرٕ 3 technique",
+      "propuesta": "وَن سیکس پَتہٕ جسم درد نِش بچنہٕ خٲطرٕ 3 طریقہٕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 168,
+      "original": "وَن 3 medical test یِمَن negative نتیجهٕ آسن بہتر",
+      "propuesta": "وَن 3 طبی ٹیسٹ یِمَن منفی نتیجہٕ آسُن بہتر چھُ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 169,
+      "original": "وَن 3 punishment یِم ژےٚ turn on کرن",
+      "propuesta": "وَن 3 قسمہٕ ہِنٛز سزا یِم ژےٚ جنسی جوش دِن"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 170,
+      "original": "وَن rope ہٕنٛد 3 استعمال",
+      "propuesta": "وَن رَژِ ہٕنٛد 3 استعمال"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 171,
+      "original": "وَن electric toothbrush ہٕنٛد 3 عجیب استعمال",
+      "propuesta": "وَن بجلی سۭتۍ چَلن وٲلِس دَنٛدَن ہِنٛدِ برشَکۍ 3 عجیب استعمال"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 172,
+      "original": "وَن showerhead ہٕنٛد 3 ممکن استعمال",
+      "propuesta": "وَن شاورَکِس سرَکۍ 3 ممکن استعمال"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 173,
+      "original": "وَن پَننِس بابَس سۭتۍ brothel مَنٛز گژھنہٕ ہٕنٛد 3 فائدٕ",
+      "propuesta": "وَن پَننِس بابَس سۭتۍ کوٹھَس مَنٛز گژھنہٕ ہٕنٛد 3 فائدٕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 174,
+      "original": "وَن نٔنۍ قد وٲلۍ شخص سۭتۍ date کرنہٕ ہٕنٛد 3 فائدٕ",
+      "propuesta": "وَن نٔنۍ قد وٲلۍ شخص سۭتۍ ڈیٹ کرنہٕ ہٕنٛد 3 فائدٕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 175,
+      "original": "وَن نابینا شخص سۭتۍ date کرنہٕ ہٕنٛد 3 فائدٕ",
+      "propuesta": "وَن نابینا شخص سۭتۍ ڈیٹ کرنہٕ ہٕنٛد 3 فائدٕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 176,
+      "original": "وَن نٔنۍ breast آسُن ہٕنٛد 3 فائدٕ",
+      "propuesta": "وَن نٔنۍ چھاتۍ آسُن ہٕنٛد 3 فائدٕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 179,
+      "original": "وَن porn film شوٗٹ کرنہٕ خٲطرٕ 3 ساروٕے خراب جایہٕ",
+      "propuesta": "وَن پورن فلم بناونہٕ خٲطرٕ 3 ساروٕے خراب جایہٕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 182,
+      "original": "3 طریقہٕ پورٕ کر: پٔتۍ دۄہ بہٕ family gathering مَنٛز گٔوس...",
+      "propuesta": "3 طریقہٕ پورٕ کر: پٔتۍ دۄہ بہٕ خاندانی تقریب مَنٛز گٔوس..."
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 186,
+      "original": "دِی 3 مشورٕ دۄنٛوے testicle اَکِس وارَس بوٚٹھ مَنٛز نِنہٕ خٲطرٕ",
+      "propuesta": "دِی 3 مشورٕ دۄنٛوے خصیہٕ اَکِس وارَس بوٚٹھ مَنٛز نِنہٕ خٲطرٕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 187,
+      "original": "دِی 3 بہانٕ اگر 2 second مَنٛز orgasm گژھِ",
+      "propuesta": "دِی 3 بہانٕ اگر 2 سیکنڈ مَنٛز انزال گژھِ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 188,
+      "original": "دِی 3 بہانٕ پننِس بچس سمجھاونہٕ خٲطرٕ زِ ییلہِ سُہ دروازٕ کھول، توہہِ oral sex نہٕ کَران ٲسۍ",
+      "propuesta": "دِی 3 بہانٕ پننِس بچس سمجھاونہٕ خٲطرٕ زِ ییلہِ سُہ دروازٕ کھول، توہہِ زبانی سیکس نہٕ کَران ٲسۍ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 191,
+      "original": "دِی 3 وجہ یِتھے وۄنۍ quickie کرنہٕ خٲطرٕ",
+      "propuesta": "دِی 3 وجہ یِتھے وۄنۍ جلدی سیکس کرنہٕ خٲطرٕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 192,
+      "original": "دِی 3 وجہ پَننِس دوستَس kiss کرنہٕ خٲطرٕ",
+      "propuesta": "دِی 3 وجہ پَننِس دوستَس چُمہٕ دِنہٕ خٲطرٕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 193,
+      "original": "دِی 3 وجہ sex دوران اَچھ بند کرنہٕ خٲطرٕ",
+      "propuesta": "دِی 3 وجہ سیکس دوران اَچھ بند کرنہٕ خٲطرٕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 194,
+      "original": "دِی 3 وجہ messaging app پٮ۪ٹھ بات کرنہٕ خٲطرٕ",
+      "propuesta": "دِی 3 وجہ Telegram پٮ۪ٹھ کتھ کرنہٕ خٲطرٕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 195,
+      "original": "دِی 3 وجہ بیٚیَن پنُن sex وُچھن دِنہٕ خٲطرٕ",
+      "propuesta": "دِی 3 وجہ بیٚیَن پنُن سیکس وُچھن دِنہٕ خٲطرٕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 196,
+      "original": "دِی 3 وجہ پَنُن nude photo سوزنہٕ خٲطرٕ",
+      "propuesta": "دِی 3 وجہ پَنُن ننگُ فوٹو سوزنہٕ خٲطرٕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 197,
+      "original": "دِی 3 وجہ topless گژھنہٕ خٲطرٕ",
+      "propuesta": "دِی 3 وجہ ٹاپ لیس گژھنہٕ خٲطرٕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 198,
+      "original": "دِی 3 وجہ دوستَس سۭتۍ toilet گژھنہٕ خٲطرٕ",
+      "propuesta": "دِی 3 وجہ دوستَس سۭتۍ غسل خانَس گژھنہٕ خٲطرٕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 199,
+      "original": "دِی 3 وجہ social media پٮ۪ٹھ پَننِس partner سۭتۍ photo نہٕ پوسٹ کرنہٕ خٲطرٕ",
+      "propuesta": "دِی 3 وجہ سوشل میڈیا پٮ۪ٹھ پَننِس ساتھی سۭتۍ فوٹو نہٕ تراونہٕ خٲطرٕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 200,
+      "original": "دِی 3 وجہ لُکٲوِنہٕ خٲطرٕ زِ ژٕ relationship مَنٛز چھُکھ",
+      "propuesta": "دِی 3 وجہ لُکٲوِنہٕ خٲطرٕ زِ ژےٚ چھُ محبوب"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 201,
+      "original": "دِی 3 وجہ old-age home مَنٛز ننگہٕ گھومنہٕ خٲطرٕ",
+      "propuesta": "دِی 3 وجہ بوڈَن ہِنٛدِ رہنہٕ جایہِ مَنٛز ننگہٕ گھومنہٕ خٲطرٕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 202,
+      "original": "دِی 3 وجہ bed پٮ۪ٹھ erection fail گژھنہٕ معاف یا explain کرنہٕ خٲطرٕ",
+      "propuesta": "دِی 3 وجہ بِسترَس پٮ۪ٹھ عضوِ تناسل کھڑا نہٕ گژھنہٕ معاف کرنہٕ یا بہانہٕ کرنہٕ خٲطرٕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 203,
+      "original": "دِی 3 وجہ پَننہِ دوستَن ہٕنٛدۍ condom سوراخ کرنہٕ خٲطرٕ",
+      "propuesta": "دِی 3 وجہ پَننہِ دوستَن ہٕنٛدۍ کنڈوم سوراخ کرنہٕ خٲطرٕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 204,
+      "original": "دِی 3 وجہ فونَس پٮ۪ٹھ private/incognito browsing استعمال کرنہٕ خٲطرٕ",
+      "propuesta": "دِی 3 وجہ فونَس پٮ۪ٹھ خفیہ براؤزنگ استعمال کرنہٕ خٲطرٕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 205,
+      "original": "دِی 3 وجہ sex دوران کٲنٛسہِ سرَس پٮ۪ٹھ bag تراونہٕ خٲطرٕ",
+      "propuesta": "دِی 3 وجہ سیکس دوران کٲنٛسہِ سرَس پٮ۪ٹھ تھیلی تراونہٕ خٲطرٕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 206,
+      "original": "دِی 3 وجہ vagina درد گژھنہٕ ہٕنٛد",
+      "propuesta": "دِی 3 وجہ فرجَس درد گژھنہٕ ہٕنٛد"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 207,
+      "original": "دِی 3 وجہ penis درد گژھنہٕ ہٕنٛد",
+      "propuesta": "دِی 3 وجہ عضوِ تناسلَس درد گژھنہٕ ہٕنٛد"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 208,
+      "original": "دِی 3 وجہ پَننِس دوست سُنٛد ex date کرنہٕ خٲطرٕ",
+      "propuesta": "دِی 3 وجہ پَننِس دوست سُنٛد پرانُ ساتھی سۭتۍ ڈیٹ کرنہٕ خٲطرٕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 210,
+      "original": "دِی 3 وجہ پَننہٕ nude photo ہُنٛد album تھاونہٕ خٲطرٕ",
+      "propuesta": "دِی 3 وجہ پَننہٕ ننگہٕ فوٹو ہُنٛد البم تھاونہٕ خٲطرٕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 211,
+      "original": "دِی 3 وجہ lift مَنٛز note تراونہٕ خٲطرٕ",
+      "propuesta": "دِی 3 وجہ لفٹ مَنٛز خط تراونہٕ خٲطرٕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 213,
+      "original": "دِی 3 وجہ سفر دوران toilet مَنٛز لُکنہٕ خٲطرٕ",
+      "propuesta": "دِی 3 وجہ لوکل ریل ہِنٛدِ غسل خانَس مَنٛز لُکنہٕ خٲطرٕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 214,
+      "original": "دِی 3 وجہ public transport مَنٛز sex کرنہٕ خٲطرٕ",
+      "propuesta": "دِی 3 وجہ عوامی گاڑیَن مَنٛز سیکس کرنہٕ خٲطرٕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 215,
+      "original": "دِی 3 وجہ naturism آزماونہٕ خٲطرٕ",
+      "propuesta": "دِی 3 وجہ ننگہٕ روزنُک رواج آزماونہٕ خٲطرٕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 216,
+      "original": "دِی 3 وجہ waiter/waitress پننہِ گھر نِنہٕ خٲطرٕ",
+      "propuesta": "دِی 3 وجہ کھٮ۪نہٕ دِن وٲلِس پننہِ گھر نِنہٕ خٲطرٕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 218,
+      "original": "دِی 3 وجہ beach پٮ۪ٹھ sex نہٕ کرنہٕ خٲطرٕ",
+      "propuesta": "دِی 3 وجہ سمندر کنارَس پٮ۪ٹھ سیکس نہٕ کرنہٕ خٲطرٕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 220,
+      "original": "دِی 3 وجہ partner سۭتۍ نہٕ روزنہٕ خٲطرٕ",
+      "propuesta": "دِی 3 وجہ پَننِس محبوبَس سۭتۍ نہٕ روزنہٕ خٲطرٕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 221,
+      "original": "دِی 3 وجہ couple بنِتھ reality show مَنٛز حصہٕ نِنہٕ خٲطرٕ",
+      "propuesta": "دِی 3 وجہ پَننِس ساتھی سۭتۍ جوڑی بنِتھ ریئلٹی شو مَنٛز حصہٕ نِنہٕ خٲطرٕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 222,
+      "original": "دِی 3 وجہ single بننُک ڈرامہٕ کٔرِتھ reality show مَنٛز حصہٕ نِنہٕ خٲطرٕ",
+      "propuesta": "دِی 3 وجہ اَکہٕ لوت بننُک ڈرامہٕ کٔرِتھ ریئلٹی شو مَنٛز حصہٕ نِنہٕ خٲطرٕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 224,
+      "original": "دِی 3 وجہ پَننِس partner سُنٛد بھائی یا بہن سۭتۍ sex کرنہٕ خٲطرٕ",
+      "propuesta": "دِی 3 وجہ پَننِس محبوب سُنٛد بھائی یا بہن سۭتۍ سیکس کرنہٕ خٲطرٕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 225,
+      "original": "دِی 3 وجہ اَکِس family ہٕنٛد دۄہ member سۭتۍ sex کرنہٕ خٲطرٕ",
+      "propuesta": "دِی 3 وجہ باب تہٕ تَمہِ سُنٛد نیچوٗ سۭتۍ سیکس کرنہٕ خٲطرٕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 226,
+      "original": "دِی 3 وجہ پَننِس ex سۭتۍ بیٚیہِ بات شروع کرنہٕ خٲطرٕ",
+      "propuesta": "دِی 3 وجہ پَننِس پرانِس ساتھی سۭتۍ بیٚیہِ کتھ شروع کرنہٕ خٲطرٕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 227,
+      "original": "دِی 3 reaction اگر partner ژےٚ strap-on dildo harness تحفہٕ دِی",
+      "propuesta": "دِی 3 رد عمل اگر محبوب ژےٚ پٹَس سۭتۍ باندھن وول مصنوعی عضوِ تناسل تحفہٕ دِی"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 228,
+      "original": "دِی gym گژھنہٕ ہٕنٛد 3 اصلی وجہ",
+      "propuesta": "دِی جم گژھنہٕ ہٕنٛد 3 اصلی وجہ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 230,
+      "original": "وَن 3 app یِم single روزنہٕ وِزِ لازمی چھِ",
+      "propuesta": "وَن 3 ایپ یِم بِنا ساتھی روزنہٕ وِزِ لازمی چھِ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 231,
+      "original": "وَن 3 comment یِم ژٕ porn video ہٕنٛد بۄن لیکھِکھ",
+      "propuesta": "وَن 3 تبصرٕ یِم ژٕ پورن ویڈیو ہٕنٛد بۄن لیکھِکھ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 234,
+      "original": "وَن 3 چیز یِم reality show کھۄتہٕ تہِ زیادٕ «real» چھِ",
+      "propuesta": "وَن 3 چیز یِم ڈیٹنگ شو مَنٛز وُچھنہٕ یِن وٲلٕن چھاتِ کھۄتہٕ تہِ زیادٕ اصلی چھِ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 235,
+      "original": "وَن 3 چیز یِم ژٕ بڑی party پَتہٕ کھٮ۪وان چھُکھ",
+      "propuesta": "وَن 3 چیز یِم ژٕ بڑی پارٹی پَتہٕ کھٮ۪وان چھُکھ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 236,
+      "original": "وَن 3 چیز یِم celebrity marriage کھۄتہٕ تہِ کم وقت چَلان چھِ",
+      "propuesta": "وَن 3 چیز یِم مشہور آدمیُن ہِنٛز شٲدی کھۄتہٕ تہِ کم وقت چَلان چھِ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 238,
+      "original": "وَن 3 چیز یِم ژٕ horny آسُن وِزِ کَران چھُکھ",
+      "propuesta": "وَن 3 چیز یِم ژٕ جنسی خُمارَس مَنٛز کَران چھُکھ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 240,
+      "original": "وَن 3 چیز یِم ژٕ کَرِکھ اگر ژٕ پَننہِ ماجہٕ بابن sex کَران بوٗزِکھ",
+      "propuesta": "وَن 3 چیز یِم ژٕ کَرِکھ اگر ژٕ پَننہِ ماجہٕ بابن سیکس کَران بوٗزِکھ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 241,
+      "original": "وَن 3 چیز یِم ژٕ پَننِس mother-in-law کَدہِ نہٕ وَنِکھ",
+      "propuesta": "وَن 3 چیز یِم ژٕ پَننِہ ساسَس کَدہِ نہٕ وَنِکھ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 243,
+      "original": "وَن 3 چیز یِم مقامی لوگ tourist کھۄتہٕ ہمیشہ بہتر کَران چھِ",
+      "propuesta": "وَن 3 چیز یِم جنوبُکۍ لوگ شمالُکٮ۪ن لوگَن کھۄتہٕ بہتر کَران چھِ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 246,
+      "original": "وَن 3 چیز یِم anal sex دوران ہیکن گژھِتھ",
+      "propuesta": "وَن 3 چیز یِم مقعدی سیکس دوران ہیکن گژھِتھ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 249,
+      "original": "وَن 3 چیز یِم ژٕ sex برونٛہہ pillow ہٕنٛد بۄن لُکٲوِتھ تہٕ دوران باہر کَڈِتھ ہیکَکھ",
+      "propuesta": "وَن 3 چیز یِم ژٕ سیکس برونٛہہ تکیہٕ ہٕنٛد بۄن لُکٲوِتھ تہٕ دوران باہر کَڈِتھ ہیکَکھ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 253,
+      "original": "وَن 3 چیز یِم robot ژےٚ partner کھۄتہٕ بہتر کَرِ",
+      "propuesta": "وَن 3 چیز یِم روبوٹ ژےٚ ساتھی کھۄتہٕ بہتر کَرِ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 254,
+      "original": "وَن 3 جایہٕ یِتھ study کرنہٕ گژھِتھ ژےٚ زیادہ sex مِلِنُک chance آسِہ",
+      "propuesta": "وَن 3 جایہٕ یِتھ پڑنہٕ گژھِتھ ژےٚ زیادٕ سیکس مِلِنُک موقعہٕ آسِہ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 256,
+      "original": "وَن 3 بہانٕ یِم ژٕ public transport مَنٛز ticket بغیر پکڑنہٕ وِزِ دِکھ",
+      "propuesta": "وَن 3 بہانٕ یِم ژٕ ریل گاڑی مَنٛز ٹکٹ بغیر پکڑنہٕ وِزِ دِکھ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 258,
+      "original": "وَن کُنہِ جایہٕ پٮ۪ٹھ bill نہٕ دِتھ نیرنہٕ خٲطرٕ 3 طریقہٕ",
+      "propuesta": "وَن کُنہِ جایہٕ پٮ۪ٹھ بِل نہٕ دِتھ نیرنہٕ خٲطرٕ 3 طریقہٕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 259,
+      "original": "وَن semen ہُنٛد داغ صاف کرنہٕ خٲطرٕ 3 طریقہٕ",
+      "propuesta": "وَن منی ہُنٛد داغ صاف کرنہٕ خٲطرٕ 3 طریقہٕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 261,
+      "original": "وَن 3 بٔڈۍ حماقت یِم ژٕ teenage وِزِ کٔرِمٕژٕ چھِ",
+      "propuesta": "وَن 3 بٔڈۍ حماقت یِم ژٕ جوانی ہِنٛدِ شروعاتَس مَنٛز کٔرِمٕژٕ چھِ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 264,
+      "original": "وَن date خٲطرٕ 3 perfect جایہٕ",
+      "propuesta": "وَن ڈیٹ خٲطرٕ 3 بہترین جایہٕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 266,
+      "original": "وَن پَننِس best friend کَنہِ سمجھاونہٕ خٲطرٕ 3 طریقہٕ زِ ژٕ تَس سۭتۍ sex کرُن یژھان چھُکھ",
+      "propuesta": "وَن پَننِس ساروٕے قریبی دوستَس سمجھاونہٕ خٲطرٕ 3 طریقہٕ زِ ژٕ تَس سۭتۍ سیکس کرُن یژھان چھُکھ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 267,
+      "original": "وَن cheating پَتہٕ بدلہٕ نِنہٕ خٲطرٕ 3 طریقہٕ",
+      "propuesta": "وَن بے وفٲیی پَتہٕ بدلہٕ نِنہٕ خٲطرٕ 3 طریقہٕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 268,
+      "original": "وَن condom ہٕنٛد 3 brand",
+      "propuesta": "وَن کنڈوم ہٕنٛد 3 برانڈ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 270,
+      "original": "وَن 3 موقعہٕ ییلہِ ژٕ پَننہٕ butt tight کَران چھُکھ",
+      "propuesta": "وَن 3 موقعہٕ ییلہِ ژٕ پَننہٕ گاٹھ سخت کَران چھُکھ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 271,
+      "original": "وَن party animal ہٕنٛدۍ 3 stereotype ناوٕ",
+      "propuesta": "وَن 3 ناوٕ یِم بناوٹی شان وٲلٮ۪ن جوانَن سۭتۍ جوڑنہٕ چھِ یِوان"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 272,
+      "original": "وَن روزمرہٕ ہٕنٛدۍ 3 چیز یِم ژےٚ horny کرن",
+      "propuesta": "وَن روزمرہٕ ہٕنٛدۍ 3 چیز یِم ژےٚ جنسی جوش دِن"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 275,
+      "original": "وَن 3 سوال یِم ژٕ sexologist پٔرژھِکھ",
+      "propuesta": "وَن 3 سوال یِم ژٕ جنسی صحت کِس ماہرَس پٔرژھِکھ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 276,
+      "original": "وَن sex addict شخص سۭتۍ date کرنہٕ ہٕنٛد 3 مسئلہٕ",
+      "propuesta": "وَن سیکسَکِس عادی شخصَس سۭتۍ ڈیٹ کرنہٕ ہٕنٛد 3 مسئلہٕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 277,
+      "original": "وَن 3 پیشہٕ یِم ژےٚ fantasy دِن",
+      "propuesta": "وَن 3 پیشہٕ یِم ژےٚ جنسی خیال دِن"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 279,
+      "original": "وَن 3 وجہ پَننہِ دوستَن partner پٮ۪ٹھ ترجیح دِنہٕ خٲطرٕ",
+      "propuesta": "وَن 3 وجہ پَننہِ دوستَن محبوبَس پٮ۪ٹھ ترجیح دِنہٕ خٲطرٕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 280,
+      "original": "وَن 3 وجہ partner تہٕ بچہٕ phone wallpaper نہٕ بناونہٕ خٲطرٕ",
+      "propuesta": "وَن 3 وجہ ساتھی تہٕ بچَن ہانٛز فوٹو فونَکِس سکرینَس پٮ۪ٹھ نہٕ تھاونہٕ خٲطرٕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 281,
+      "original": "وَن 3 وجہ partner پننہِ دوستَن نہٕ ملاونہٕ خٲطرٕ",
+      "propuesta": "وَن 3 وجہ ساتھی پننہِ دوستَن نہٕ ملاونہٕ خٲطرٕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 282,
+      "original": "وَن inflatable sex doll تھاونہٕ ہٕنٛد 3 وجہ",
+      "propuesta": "وَن ہوا سۭتۍ بھرن وٲلِہ جنسی گۄنٛڈِ تھاونہٕ ہٕنٛد 3 وجہ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 283,
+      "original": "وَن 3 وجہ زِ ژےٚ partner گژھِ نہٕ ژےٚ ترک کَرُن",
+      "propuesta": "وَن 3 وجہ زِ ژےٚ ساتھی گژھِ نہٕ ژےٚ ترک کَرُن"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 284,
+      "original": "وَن porn actor/actress بننہٕ خٲطرٕ 3 ضروری خوبی",
+      "propuesta": "وَن پورن اداکار بننہٕ خٲطرٕ 3 ضروری خوبی"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 285,
+      "original": "وَن 3 نشان زِ یُس ژےٚ سۭتۍ بات کَران چھُ سُہ sex یژھان چھُ",
+      "propuesta": "وَن 3 نشان زِ یُس ژےٚ سۭتۍ کتھ کَران چھُ سُہ سیکس یژھان چھُ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 286,
+      "original": "وَن 3 situation یِتھ نیٖندر کَرُن pretend کرُن بہتر چھُ",
+      "propuesta": "وَن 3 حالَتہٕ یِتھ نیٖندرِ ہُنٛد بہانہٕ کرُن بہتر چھُ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 287,
+      "original": "وَن 3 monthly subscription یِمَن بغیر ژٕ روزِتھ نہٕ ہیکَکھ",
+      "propuesta": "وَن 3 رٮ۪تہٕ وار سبسکرپشن یِمَن بغیر ژٕ روزِتھ نہٕ ہیکَکھ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 288,
+      "original": "وَن party مَنٛز alcohol لُکٲوِتھ اندر نِنہٕ خٲطرٕ 3 technique",
+      "propuesta": "وَن پارٹی مَنٛز شراب لُکٲوِتھ اندر نِنہٕ خٲطرٕ 3 طریقہٕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 289,
+      "original": "وَن school/college مَنٛز cheating کرنہٕ خٲطرٕ 3 technique",
+      "propuesta": "وَن سکولَس مَنٛز نقل کرنہٕ خٲطرٕ 3 طریقہٕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 290,
+      "original": "وَن shower مَنٛز masturbation کرنہٕ ہٕنٛد 3 فائدٕ",
+      "propuesta": "وَن شاورَس مَنٛز مشت زنی کرنہٕ ہٕنٛد 3 فائدٕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 292,
+      "original": "وَن long-distance relationship ہٕنٛد 3 فائدٕ",
+      "propuesta": "وَن دوٗر روزن وٲلِس ساتھی سۭتۍ رشتُکۍ 3 فائدٕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 293,
+      "original": "وَن یا mime کر 3 sexual position یِم ژٕ آزماوُن یژھان چھُکھ",
+      "propuesta": "وَن یا نقل کر 3 جنسی پوزیشن یِم ژٕ آزماوُن یژھان چھُکھ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 296,
+      "original": "خیال کر زِ اَسۍ body swap کَرو؛ وَن 3 چیز یِم ژٕ کَرِکھ",
+      "propuesta": "خیال کر زِ اَسۍ جسم بدلٲوَو؛ وَن 3 چیز یِم ژٕ کَرِکھ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 298,
+      "original": "خیال کر 1 ؤرۍ sex بغیر گژھِتھ 3 چیز کیا گژھن",
+      "propuesta": "خیال کر 1 ؤرۍ سیکس بغیر گژھِتھ 3 چیز کیا گژھن"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 299,
+      "original": "خیال کر ژےٚ penis jam ہٕنٛد jar مَنٛز آسِہ تہٕ ژےٚ پکڑن؛ وَن 3 وضاحت",
+      "propuesta": "خیال کر ژےٚ عضوِ تناسل جامَکِس مرتبانَس مَنٛز آسِہ تہٕ ژےٚ پکڑن؛ وَن 3 وضاحت"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 300,
+      "original": "خیال کر work پٮ۪ٹھ سب کُچھ تباہ کرنہٕ ہٕنٛد 3 extreme طریقہٕ",
+      "propuesta": "خیال کر نوکری پٮ۪ٹھ سارُے کینٛہہ تباہ کرنہٕ ہٕنٛد 3 انتہائی طریقہٕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 301,
+      "original": "خیال کر roommate سۭتۍ کرنہٕ خٲطرٕ 3 خوفناک حرکت",
+      "propuesta": "خیال کر پَننِس کمرٕ ساتھی سۭتۍ کرنہٕ خٲطرٕ 3 خراب حرکت"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 302,
+      "original": "خیال کر date دوران 3 ساروٕے awkward situation",
+      "propuesta": "خیال کر ڈیٹ دوران 3 ساروٕے شرمندگی ہٕنٛز حالَتہٕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 303,
+      "original": "وَن 3 جایہٕ یِتھ «داخلہٕ منع» board گژھِ آسُن",
+      "propuesta": "وَن 3 جایہٕ یِتھ «داخلہٕ منع» ہُنٛد نشان گژھِ آسُن"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 305,
+      "original": "وَن 3 چیز یِم ژٕ اَکھ دۄہ invisible آسِتھ کَرِکھ",
+      "propuesta": "وَن 3 چیز یِم ژٕ اَکھ دۄہ نظرِ نہٕ یِنۍ وول آسِتھ کَرِکھ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 307,
+      "original": "وَن 3 چیز یِم ژٕ کَرِکھ اگر ژےٚ پورٕ یقین آسِہ زِ کانٛہہ consequence نہٕ آسِہ",
+      "propuesta": "وَن 3 چیز یِم ژٕ کَرِکھ اگر ژےٚ پورٕ یقین آسِہ زِ کانٛہہ نتیجہٕ نہٕ آسِہ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 309,
+      "original": "وَن 3 چیز یِم cucumber سۭتۍ کھٮ۪نہٕ بغیر کَرِتھ ہیکن",
+      "propuesta": "وَن 3 چیز یِم لٲرۍ سۭتۍ کھٮ۪نہٕ بغیر کَرِتھ ہیکن"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 310,
+      "original": "وَن 3 چیز یِم spoon سۭتۍ کھٮ۪نہٕ بغیر کَرِتھ ہیکن",
+      "propuesta": "وَن 3 چیز یِم چمچَس سۭتۍ کھٮ۪نہٕ بغیر کَرِتھ ہیکن"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 311,
+      "original": "وَن 3 چیز یِم string theory کھۄتہٕ تہِ مشکل explain کرنہٕ چھِ",
+      "propuesta": "وَن 3 چیز یِم سٹرنگ تھیوری کھۄتہٕ تہِ مشکل سمجھاونہٕ چھِ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 312,
+      "original": "وَن 3 چیز یِم lift ہٕنٛد خاموشی کھۄتہٕ تہِ awkward چھِ",
+      "propuesta": "وَن 3 چیز یِم لفٹ ہٕنٛد خاموشی کھۄتہٕ تہِ شرمناک چھِ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 313,
+      "original": "وَن 3 چیز یِم poor network دۄہ mobile data کھۄتہٕ تہِ آہستہٕ چھِ",
+      "propuesta": "وَن 3 چیز یِم عوامی WiFi نیٹ ورک کھۄتہٕ تہِ آہستہٕ چھِ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 314,
+      "original": "وَن 3 چیز یِم telenovela ہٕنٛد ending کھۄتہٕ تہِ زیادہ predictable چھِ",
+      "propuesta": "وَن 3 چیز یِم ٹی وی ڈراماہُک انجام کھۄتہٕ تہِ آسانی سۭتۍ اندازٕ لاگنہٕ چھِ یِوان"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 315,
+      "original": "وَن 3 چیز یِم ژٕ porn وُچھِتھ پَتہٕ پَننِس آپَس وَنان چھُکھ",
+      "propuesta": "وَن 3 چیز یِم ژٕ پورن وُچھِتھ پَتہٕ پَننِس آپَس وَنان چھُکھ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 316,
+      "original": "وَن ژےٚ 3 بےکار talent یِمَن پٮ۪ٹھ ژٕ فخر کَران چھُکھ",
+      "propuesta": "وَن ژےٚ 3 بےکار ہنر یِمَن پٮ۪ٹھ ژٕ فخر کَران چھُکھ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 317,
+      "original": "وَن 3 invention یِم ثابت کرن زِ انسانیت غلط طرف گژھان چھِ",
+      "propuesta": "وَن 3 ایجاد یِم ثابت کرن زِ انسانیت غلط طرف گژھان چھِ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 318,
+      "original": "وَن 3 invention یِم دُنیاہَس فوراً ضرورت چھِ",
+      "propuesta": "وَن 3 ایجاد یِم دُنیاہَس فوراً ضرورت چھِ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 320,
+      "original": "وَن 3 جایہٕ یِتھ ژٕ پَنُن fist تراوِتھ ہیکَکھ",
+      "propuesta": "وَن 3 جایہٕ یِتھ ژٕ پَنُن مُٹھ تراوِتھ ہیکَکھ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 323,
+      "original": "وَن 3 film یِمَن ہُنٛد porn version ژٕ وُچھُن یژھان چھُکھ",
+      "propuesta": "وَن 3 فلم یِمَن ہُنٛد پورن ورژن ژٕ وُچھُن یژھان چھُکھ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 324,
+      "original": "وَن 3 آدمۍ یِمَن ژٕ sex دوران تہِ phone answer کَرِکھ",
+      "propuesta": "وَن 3 آدمۍ یِمَن ژٕ سیکس دوران تہِ فونَس پٮ۪ٹھ جواب دِکھ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 325,
+      "original": "وَن 3 آدمۍ یِم وُچھِتھ ژےٚ vomit کرُن یِیہِ",
+      "propuesta": "وَن 3 آدمۍ یِم وُچھِتھ ژےٚ اُلٹی کرُن یِیہِ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 329,
+      "original": "وَن 3 کھِلاڑی یِمَن sex ہٕنٛز ساروٕے زیادٕ ضرورت چھِ",
+      "propuesta": "وَن 3 کھِلاڑی یِمَن سیکس ہٕنٛز ساروٕے زیادٕ ضرورت چھِ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 330,
+      "original": "وَن 3 وۄنۍکۍ porn actor/actress",
+      "propuesta": "وَن 3 وۄنۍکۍ پورن اداکار"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 332,
+      "original": "وَن 3 app یِم ژٕ صُبح اُٹھِتھ خودکار پٲٹھۍ کھولان چھُکھ",
+      "propuesta": "وَن 3 ایپ یِم ژٕ صُبح اُٹھِتھ خودکار پٲٹھۍ کھولان چھُکھ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 333,
+      "original": "وَن پَننہِ breast خٲطرٕ 3 nickname",
+      "propuesta": "وَن پَننِہ چھاتِ خٲطرٕ 3 عرفی ناوٕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 334,
+      "original": "وَن golden shower ہٕنٛد 3 فائدٕ",
+      "propuesta": "وَن کٲنٛسہِ پٮ۪ٹھ جنسی مزٕ خٲطرٕ پیشاب کرنہٕ ہٕنٛد 3 فائدٕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 335,
+      "original": "وَن 3 impulse purchase",
+      "propuesta": "وَن 3 چیز یِم ژٕ سوچنہٕ بغیر ہیوٚتھ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 337,
+      "original": "وَن 3 چیز یِم reality show وُچھِتھ سِکھِتھ ہیکن",
+      "propuesta": "وَن 3 چیز یِم ریئلٹی شو وُچھِتھ سِکھِتھ ہیکن"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 339,
+      "original": "وَن 3 چیز یِم sex سۭتۍ سۭتۍ کَرِتھ ہیکن",
+      "propuesta": "وَن 3 چیز یِم سیکس سۭتۍ سۭتۍ کَرِتھ ہیکن"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 340,
+      "original": "وَن 3 چیز یِم ژٕ کَرِکھ ییلہِ ژےٚ پتہٕ چَلِ زِ یِہ واقعی بہت tight چھُ",
+      "propuesta": "وَن 3 چیز یِم ژٕ کَرِکھ ییلہِ ژےٚ پتہٕ چَلِ زِ یِہ واقعی بہت تنگ چھُ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 343,
+      "original": "وَن 3 چیز یِم ژٕ کَرِکھ ییلہِ پتہٕ چَلِ زِ ژےٚ سۭتۍ cheating گٔیہِ",
+      "propuesta": "وَن 3 چیز یِم ژٕ کَرِکھ ییلہِ پتہٕ چَلِ زِ ژےٚ ساتھی کٔر بے وفٲیی"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 344,
+      "original": "وَن 3 چیز یِم ژٕ کَرِکھ اگر ژٕ opposite sex گژھِکھ",
+      "propuesta": "وَن 3 چیز یِم ژٕ کَرِکھ اگر ژٕ بیٚیہِ جنسِ ہُنٛد گژھِکھ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 348,
+      "original": "وَن 3 چیز یِم class مَنٛز تہٕ sex دوران دۄنٛوَن جایَن وَنِتھ ہیکن",
+      "propuesta": "وَن 3 چیز یِم کلاسَس مَنٛز تہٕ سیکس دوران دۄنٛوَن جایَن وَنِتھ ہیکن"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 349,
+      "original": "وَن 3 چیز یِم vibrator بدل ہیکن گژھِتھ",
+      "propuesta": "وَن 3 چیز یِم وائبریٹرُک بدل ہیکن گژھِتھ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 351,
+      "original": "وَن 3 چیز یِم ژٕ fine نِش بچنہٕ خٲطرٕ کَرِکھ",
+      "propuesta": "وَن 3 چیز یِم ژٕ جرمانہٕ نِش بچنہٕ خٲطرٕ کَرِکھ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 354,
+      "original": "وَن 3 چیز یِم ژےٚ لگاون زِ ژٕ toxic relationship مَنٛز چھُکھ",
+      "propuesta": "وَن 3 چیز یِم ژےٚ لگاون زِ ژٕ نقصان دِن وٲلِس رشتَس مَنٛز چھُکھ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 355,
+      "original": "وَن porn actor/actress بننہٕ ہٕنٛد 3 نقصان",
+      "propuesta": "وَن پورن اداکار بننہٕ ہٕنٛد 3 نقصان"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 356,
+      "original": "وَن 3 sexy costume",
+      "propuesta": "وَن 3 جنسی کشش وٲلۍ پوشاک"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 357,
+      "original": "وَن 3 emoji یِم sexual meaning دِن",
+      "propuesta": "وَن 3 ایموجی یِم جنسی مطلب دِن"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 358,
+      "original": "وَن 3 expression یِم ژےٚ نانی/دادی سمجھِہ نہٕ",
+      "propuesta": "وَن 3 جملہٕ یِم ژےٚ نانی/دادی سمجھِہ نہٕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 359,
+      "original": "وَن bottle opener بغیر beer کھولنہٕ خٲطرٕ 3 طریقہٕ",
+      "propuesta": "وَن بوتل کھولن وٲلِس چیزَس بغیر بیئر کھولنہٕ خٲطرٕ 3 طریقہٕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 360,
+      "original": "وَن partner یا دوستَس آسانی سۭتۍ تنگ کرنہٕ خٲطرٕ 3 طریقہٕ",
+      "propuesta": "وَن ساتھی یا دوستَس آسانی سۭتۍ تنگ کرنہٕ خٲطرٕ 3 طریقہٕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 361,
+      "original": "وَن گھرِچۍ handcuff بناونہٕ خٲطرٕ 3 طریقہٕ",
+      "propuesta": "وَن گھرِ ہتھکڑی بناونہٕ خٲطرٕ 3 طریقہٕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 362,
+      "original": "وَن دِماغ خالی/relax کرنہٕ خٲطرٕ 3 طریقہٕ",
+      "propuesta": "وَن دِماغ صاف کرنہٕ خٲطرٕ 3 طریقہٕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 364,
+      "original": "وَن attention حاصل کرنہٕ خٲطرٕ 3 طریقہٕ",
+      "propuesta": "وَن توجہ حاصل کرنہٕ خٲطرٕ 3 طریقہٕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 365,
+      "original": "وَن teacher ہٕنٛدۍ 3 typical جملہٕ",
+      "propuesta": "وَن استادَن ہٕنٛدۍ 3 عام جملہٕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 366,
+      "original": "وَن porn ہٕنٛدۍ 3 typical جملہٕ",
+      "propuesta": "وَن پورن ہٕنٛدۍ 3 عام جملہٕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 367,
+      "original": "وَن نشہٕ حالتہٕ مَنٛز sex کرنہٕ ہٕنٛد 3 نقصان",
+      "propuesta": "وَن نشہٕ حالتہٕ مَنٛز سیکس کرنہٕ ہٕنٛد 3 نقصان"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 368,
+      "original": "وَن 3 جایہٕ یِتھ ژٕ پَننِس boss سۭتۍ ملُن نہٕ یژھ",
+      "propuesta": "وَن 3 جایہٕ یِتھ ژٕ پَننِس افسرَس سۭتۍ ملُن نہٕ یژھ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 371,
+      "original": "وَن 3 وجہ زِ ژٕ خوشی سۭتۍ اَکھ ہفتہٕ گھرِ بند روزِکھ",
+      "propuesta": "وَن 3 وجہ یِمَن خٲطرٕ ژٕ کووڈ-19 لگُن تہِ قبول کَرِکھ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 372,
+      "original": "وَن 3 چیز یِم penis ہٕنٛد size ہِش چھِ",
+      "propuesta": "وَن 3 چیز یِم عضوِ تناسل ہٕنٛدِ قدِ ہِش چھِ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 373,
+      "original": "وَن 3 ملک یِتھ average penis size عالمی average کھۄتہٕ بٔڈ چھُ",
+      "propuesta": "وَن 3 ملک یِتھ عضوِ تناسلُک اوسط قد دُنیاہٕ کِس اوسط کھۄتہٕ بٔڈ چھُ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 374,
+      "original": "وَن پَننہِ جسم ہٕنٛد 3 حصہٕ یِم ژٕ کَدہِ shave/wax نہٕ کَران چھُکھ",
+      "propuesta": "وَن پَننہِ جسم ہٕنٛد 3 حصہٕ یِمَن پٮ۪ٹھ ژٕ کَدہِ بال نہٕ کَڈان چھُکھ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 375,
+      "original": "وَن 3 آدمۍ یِمَن سۭتۍ ژےٚ کھوورِ طرفہٕ کھِلاڑی dirty چیز کرُن یژھِ",
+      "propuesta": "وَن 3 آدمۍ یِمَن سۭتۍ ژےٚ کھوورِ طرفہٕ کھِلاڑی گنٛدہٕ چیز کرُن یژھِ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 377,
+      "original": "وَن 3 پیشہٕ یِم porn film مَنٛز اکثر وُچھنہٕ یِن",
+      "propuesta": "وَن 3 پیشہٕ یِم پورن فلم مَنٛز اکثر وُچھنہٕ یِن"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 378,
+      "original": "وَن 3 reality show یِمَن ژٕ defend کَرِکھ زِ «یِہ trash TV نہٕ چھُ»",
+      "propuesta": "وَن 3 ریئلٹی شو یِم بےکار ٹی وی پروگرام نہٕ چھِ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 379,
+      "original": "وَن fake phone number دِنہٕ خٲطرٕ 3 وجہ",
+      "propuesta": "وَن غلط فون نمبر دِنہٕ خٲطرٕ 3 وجہ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 380,
+      "original": "وَن sex دوران socks نہٕ کَڈنہٕ خٲطرٕ 3 وجہ",
+      "propuesta": "وَن سیکس دوران جرابہٕ نہٕ کَڈنہٕ خٲطرٕ 3 وجہ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 381,
+      "original": "وَن خاموشی سۭتۍ sex کرنہٕ خٲطرٕ 3 وجہ",
+      "propuesta": "وَن خاموشی سۭتۍ سیکس کرنہٕ خٲطرٕ 3 وجہ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 382,
+      "original": "وَن anus bleach کرنہٕ خٲطرٕ 3 وجہ",
+      "propuesta": "وَن مقعد صاف سفید کرنہٕ خٲطرٕ 3 وجہ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 383,
+      "original": "وَن shower مَنٛز sex نہٕ کرنہٕ خٲطرٕ 3 وجہ",
+      "propuesta": "وَن شاورَس مَنٛز سیکس نہٕ کرنہٕ خٲطرٕ 3 وجہ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 384,
+      "original": "وَن threesome رد کرنہٕ خٲطرٕ 3 وجہ",
+      "propuesta": "وَن تھری سم رد کرنہٕ خٲطرٕ 3 وجہ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 385,
+      "original": "وَن fake nails تھاونہٕ خٲطرٕ 3 وجہ",
+      "propuesta": "وَن نقلی ناخن تھاونہٕ خٲطرٕ 3 وجہ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 386,
+      "original": "وَن private parts Caesar sauce سۭتۍ ڈھکنہٕ خٲطرٕ 3 وجہ",
+      "propuesta": "وَن عضوِ تناسل سیزر ساس سۭتۍ ڈھکنہٕ خٲطرٕ 3 وجہ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 387,
+      "original": "وَن chastity belt استعمال کرنہٕ خٲطرٕ 3 وجہ",
+      "propuesta": "وَن پاکدامنی ہُنٛد کمر بند استعمال کرنہٕ خٲطرٕ 3 وجہ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 388,
+      "original": "وَن 3 وجہ زِ ژٕ پَننِس دوستَس ہٕنٛز ماجہٕ سۭتۍ sex کَرِکھ",
+      "propuesta": "وَن 3 وجہ زِ ژٕ پَننِس دوستَس ہٕنٛز ماجہٕ سۭتۍ سیکس کَرِکھ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 390,
+      "original": "وَن 3 reaction اگر کانٛہہ sex پَتہٕ ژےٚ وَنِ زِ تَس chlamydia چھُ",
+      "propuesta": "وَن 3 رد عمل اگر کانٛہہ سیکس پَتہٕ ژےٚ وَنِ زِ تَس کلیمیڈیا چھُ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 391,
+      "original": "وَن مختلف ملکَن ہٕنٛد 3 راجہٕ یا ملکہٕ",
+      "propuesta": "وَن کشمیرُکۍ پرانۍ 3 راجہٕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 392,
+      "original": "وَن 3 نشان زِ تَسُنٛد penis نٔنۍ چھُ",
+      "propuesta": "وَن 3 نشان زِ تَسُنٛد عضوِ تناسل لوٚکُٹ چھُ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 393,
+      "original": "وَن 3 نشان زِ تَسُنٛد penis بہت بٔڈ چھُ",
+      "propuesta": "وَن 3 نشان زِ تَسُنٛد عضوِ تناسل بہت بٔڈ چھُ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 394,
+      "original": "وَن 3 series یِمَن مَنٛز ژٕ روزُن یژھان چھُکھ",
+      "propuesta": "وَن 3 سیریز یِمَن مَنٛز ژٕ روزُن یژھان چھُکھ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 395,
+      "original": "وَن «sex کرُن» وَننہٕ خٲطرٕ 3 مختلف طریقہٕ",
+      "propuesta": "وَن «سیکس کرُن» وَننہٕ خٲطرٕ 3 مختلف طریقہٕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 396,
+      "original": "وَن 3 situation یِتھ ژےٚ گاڑی ہرگز خراب نہٕ گژھِ",
+      "propuesta": "وَن 3 حالَتہٕ یِتھ ژےٚ گاڑی ہرگز خراب نہٕ گژھِ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 397,
+      "original": "وَن 3 situation یِتھ ژٕ «تَتھ طرف مَت!» زوٗر سان وَنِکھ",
+      "propuesta": "وَن 3 حالَتہٕ یِتھ ژٕ «تَتھ طرف مَت!» زوٗر سان وَنِکھ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 398,
+      "original": "وَن 3 قسمکۍ message یِم ژےٚ یِن تہٕ ژٕ seen کٔرِتھ جواب نہٕ دِکھ",
+      "propuesta": "وَن 3 قسمکۍ پیغام یِم ژےٚ یِن تہٕ ژٕ پٔرِتھ جواب نہٕ دِکھ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 399,
+      "original": "وَن police baton ہٕنٛد 3 استعمال",
+      "propuesta": "وَن پولیسِہ ہِنٛدِ ڈنڈُکۍ 3 استعمال"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 400,
+      "original": "وَن پَننِس best friend سۭتۍ sex کرنہٕ ہٕنٛد 3 فائدٕ",
+      "propuesta": "وَن پَننِس ساروٕے قریبی دوستَس سۭتۍ سیکس کرنہٕ ہٕنٛد 3 فائدٕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 402,
+      "original": "وَن 3 celebrity یِم کَدہِ jail مَنٛز ٲسۍ",
+      "propuesta": "وَن 3 مشہور آدمۍ یِم کَدہِ جیلَس مَنٛز ٲسۍ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 403,
+      "original": "وَن porn ہٕنٛد 3 ساروٕے عجیب category",
+      "propuesta": "وَن پورن ہٕنٛد 3 ساروٕے عجیب قسمہٕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 405,
+      "original": "وَن گھرَس مَنٛز sex کرنہٕ خٲطرٕ 3 ساروٕے اچھۍ جایہٕ",
+      "propuesta": "وَن گھرَس مَنٛز سیکس کرنہٕ خٲطرٕ 3 ساروٕے اچھۍ جایہٕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 406,
+      "original": "وَن بچپنہٕ ہٕنٛد 3 ساروٕے اچھۍ TV show",
+      "propuesta": "وَن بچپنہٕ ہٕنٛد 3 ساروٕے اچھۍ ٹی وی پروگرام"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 408,
+      "original": "وَن 3 ساروٕے خراب zodiac sign",
+      "propuesta": "وَن 3 ساروٕے خراب برج"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 410,
+      "original": "وَن پَننہٕ جسم ہٕنٛد 3 ساروٕے اچھۍ feature",
+      "propuesta": "وَن پَننہٕ جسم ہٕنٛد 3 ساروٕے اچھۍ خوبی"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 411,
+      "original": "وَن A حرف سۭتۍ شروع گژھن وول اَکھ شہر، اَکھ fruit تہٕ اَکھ جانور",
+      "propuesta": "وَن ا حرف سۭتۍ شروع گژھن وول اَکھ شہر، اَکھ میوٕ تہٕ اَکھ جانور"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "challenges123",
+      "indice": 413,
+      "original": "ژٕ party مَنٛز دعوت چھُکھ تہٕ ژےٚ پَننِس ناوُک گوڈنِک حرف سۭتۍ شروع گژھن وٲلۍ 3 چیز نٮ۪نہٕ چھِ۔ کیا نِکھ؟",
+      "propuesta": "ژٕ پارٹی مَنٛز دعوت چھُکھ تہٕ ژےٚ پَننِس ناوُک گوڈنِک حرف سۭتۍ شروع گژھن وٲلۍ 3 چیز نٮ۪نہٕ چھِ۔ کیا نِکھ؟"
     }
   ],
   "siguiente": [
     "non_ios",
-    "challenges123",
+    "quienMasProbableFrases",
     0
   ]
 }
