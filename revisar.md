@@ -8495,7 +8495,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 313,
       "original": "Nyemé aʋatso le nye virgin status ŋu kpɔ o",
-      "propuesta": "Nyemegblɔ alakpa be nyemewɔ gbɔdɔdɔ kpɔ o kpɔ o."
+      "propuesta": "Nyemegblɔ alakpa kpɔ be nyee mewɔ gbɔdɔdɔ zi ɖeka kura o."
     },
     {
       "ruta": "ios/game_data_ee.json",
@@ -11169,7 +11169,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "impostorComunes",
       "indice": 12,
       "original": "aƒeme",
-      "propuesta": "adɔ"
+      "propuesta": "kadzidɔe"
     },
     {
       "ruta": "ios/game_data_ee.json",
@@ -11253,7 +11253,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "impostorComunes",
       "indice": 24,
       "original": "sɔ̃",
-      "propuesta": "ɔstrits"
+      "propuesta": "golo"
     },
     {
       "ruta": "ios/game_data_ee.json",
@@ -11694,7 +11694,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "impostorComunes",
       "indice": 87,
       "original": "mɔ yibɔ",
-      "propuesta": "dɔlfin"
+      "propuesta": "ƒumeha"
     },
     {
       "ruta": "ios/game_data_ee.json",
