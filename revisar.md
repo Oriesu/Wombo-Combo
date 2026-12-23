@@ -111,7 +111,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "preferencias": [
         [
           0,
-          74
+          145
         ]
       ]
     },
@@ -1062,12 +1062,201 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 71,
       "original": "Da te napadne morski pas, a za obranu imaš samo madrac na napuhavanje, ili medvjed, a imaš samo vodene balone?",
       "propuesta": "Da te napadne morski pas, a za obranu imaš samo pjenasti štap za plivanje, ili medvjed, a imaš samo balone s vodom?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 76,
+      "original": "Da svi tvoji WhatsApp kontakti dobiju poruku svaki put kad sereš ili svaki put kad se jebeš?",
+      "propuesta": "Da svi tvoji kontakti na WhatsAppu dobiju obavijest svaki put kad sereš ili svaki put kad se jebeš?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 77,
+      "original": "Da tvoja mama piše erotske priče u kojima si glavni lik ili da tvoji punac/punica ili svekar/svekrva u dnevnoj sobi imaju tvoju golu sliku?",
+      "propuesta": "Da tvoja mama piše erotske priče u kojima si glavni lik ili da roditelji tvog partnera/partnerice u blagovaonici imaju tvoju golu sliku?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 85,
+      "original": "Da partner/partnerica ima istetovirano ime bivšeg/bivše i odbija da ga ukloni ili da opsesivno insistira da ti istetoviraš njegovo/njeno ime?",
+      "propuesta": "Da partner/partnerica ima istetovirano ime bivšeg/bivše i odbija ga ukloniti ili da opsesivno inzistira na tome da ti tetoviraš njegovo/njezino ime?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 86,
+      "original": "Da partner/partnerica ima jednog ljubavnika kojeg voli ili MNOGO ljubavnika koje ne voli?",
+      "propuesta": "Da partner/partnerica ima jednog ljubavnika ili ljubavnicu koju voli ili mnogo, MNOGO njih koje ne voli?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 87,
+      "original": "Biste li radije da vas vlastita sjena pokuša ubiti tri puta dnevno ili da sami trpite torziju testisa?",
+      "propuesta": "Da te vlastita sjena pokuša ubiti tri puta dnevno ili da patiš od torzije testisa?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 97,
+      "original": "Biti javno cancelan/cancelana greškom ili nikad više ne dobiti oralni seks?",
+      "propuesta": "Da te javno prozovu i bojkotiraju greškom ili da nikad više ne dobiješ oralni seks?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 100,
+      "original": "Biti nevidljiv/a ili moći letjeti?",
+      "propuesta": "Biti nevidljiv/nevidljiva ili moći letjeti?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 101,
+      "original": "Biti zaštitno lice antivakserske kampanje ili kampanje koja negira klimatsku krizu?",
+      "propuesta": "Biti zaštitno lice antivakserske kampanje ili kampanje koja niječe klimatske promjene?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 102,
+      "original": "Biti osoba koju svi na poslu mrze ali stalno dobiva unapređenja ili osoba koju svi obožavaju ali nikad ne napreduje?",
+      "propuesta": "Biti osoba koju svi na poslu mrze, ali stalno dobiva promaknuća, ili osoba koju svi obožavaju, ali nikad ne napreduje?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 103,
+      "original": "Biti osrednji profesionalac ili osrednji ljubavnik?",
+      "propuesta": "Biti osrednji/osrednja na poslu ili osrednji ljubavnik/osrednja ljubavnica?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 105,
+      "original": "Biti genijalan glazbenik potpuno uništen drogom ili prosječan glazbenik savršenog zdravlja?",
+      "propuesta": "Biti genijalan glazbenik ili glazbenica potpuno uništena drogom ili prosječan glazbenik ili glazbenica savršenog zdravlja?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 108,
+      "original": "Biti sretan beskućnik u saveznoj državi američkog Srednjeg zapada kojom upravlja Demokratska stranka ili biti Hitler 2 godine prije samoubojstva?",
+      "propuesta": "Biti sretan beskućnik u velikom gradu ili biti Hitler 2 godine prije samoubojstva?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 109,
+      "original": "Biti vegan/veganka ili feminista/feministkinja?",
+      "propuesta": "Biti vegan/veganka ili feminist/feministica?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 111,
+      "original": "Moći hodati samo plešući ili sve izgovarati kao u mjuziklu?",
+      "propuesta": "Moći hodati samo plešući ili govoriti samo pjevajući?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 113,
+      "original": "Moći brisati guzicu samo lišćem ili morati gledati 10 sati trač-emisija tjedno?",
+      "propuesta": "Moći brisati guzicu samo lišćem ili morati gledati 10 sati emisija o tračevima slavnih tjedno?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 120,
+      "original": "Imati lice bivšeg/bivše ili njegovu/njenu građu?",
+      "propuesta": "Imati lice bivšeg/bivše ili njegovo/njezino tijelo?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 123,
+      "original": "Morate komunicirati isključivo putem izmišljenih poslovica ili vam svi razgovori završavaju apsurdnim moralom?",
+      "propuesta": "Moći razgovarati samo izmišljenim poslovicama ili svaki razgovor morati završiti besmislenom poukom?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 125,
+      "original": "Morate spavati s jastukom koji je uvijek topao ili se tuširati s glavom tuša koja vas vrijeđa dok se sapunate?",
+      "propuesta": "Spavati na uvijek vrućem jastuku ili se tuširati pod tušem koji te vrijeđa dok se pereš?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 126,
+      "original": "Morati otići u egzil ili nikad više ne moći napustiti svoju zemlju?",
+      "propuesta": "Biti prisiljen/prisiljena zauvijek napustiti svoju zemlju ili je više nikad ne moći napustiti?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 128,
+      "original": "Morate nositi kostim dinosaura na svakom razgovoru za posao ili se na svakom vjenčanju pojaviti odjeveni kao klaun?",
+      "propuesta": "Nositi kostim dinosaura na svakom razgovoru za posao ili na svako vjenčanje doći u kostimu klauna?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 130,
+      "original": "Imati robotsku ruku kleptomana ili ruku koja stalno štipa tuđe guzice?",
+      "propuesta": "Imati robotsku ruku koja krade stvari ili ruku koja stalno hvata tuđe guzice?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 131,
+      "original": "Imati jednu dlaku dugu 6 cm, debelu i neuništivu, koja raste iz nosa ili jesti samo picu s Nutellom?",
+      "propuesta": "Imati jednu dlaku dugu 6 cm, debelu i neuništivu, koja raste iz nosa ili jesti samo pizzu s Nutellom?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 133,
+      "original": "Imati vezu u kojoj nema sumnje, ali nema ni strasti, ili vezu punu strasti, ali stalno sumnjati jedno u drugo?",
+      "propuesta": "Imati vezu punu povjerenja, ali bez uzbuđenja, ili strastvenu vezu bez povjerenja?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 138,
+      "original": "Imaš dug: posuditi novac od mafije ili oteti poznanika i tražiti otkup?",
+      "propuesta": "Imaš dug: posuditi novac od mafije ili oteti poznanika i tražiti otkupninu?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 139,
+      "original": "Godinu dana čistiti zatvorske toalete ili greškom provesti 90 dana u psihijatrijskoj bolnici?",
+      "propuesta": "Godinu dana čistiti zatvorske toalete ili greškom provesti tri mjeseca u psihijatrijskoj bolnici?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 141,
+      "original": "Do kraja života imati bokserske rukavice na rukama ili peraja na nogama?",
+      "propuesta": "Do kraja života imati boksačke rukavice na rukama ili peraje na nogama?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 145,
+      "original": "Proliješ šalicu vrućeg čaja: radije po novom računalu ili po genitalijama?",
+      "propuesta": "Proliješ šalicu kipućeg čaja: radije po novom računalu ili po genitalijama?"
     }
   ],
   "siguiente": [
     "ios",
-    "preferencias",
-    75
+    "verdades",
+    0
   ]
 }
 <!-- AUDIT-END -->
