@@ -96,6 +96,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           413
         ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          133
+        ]
       ]
     },
     "non_ios": {}
@@ -2039,11 +2045,704 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 413,
       "original": "𞤇𞤫 𞤲𞤮𞤣𞥆𞤭𞥅 𞤥𞤢 𞤨𞤢𞤪𞤼𞤴, 𞤳𞤢𞤣𞤭 𞤢 𞤬𞤮𞤼𞤭 𞤪𞤮𞥅𞤲𞤣𞤵𞤣𞤫 𞤳𞤵𞥅𞤶𞤫 𞤼𞤢𞤼𞤭 𞤯𞤫 𞤨𞤵𞤯𞥆𞤭 𞤫 𞤤𞤫𞤼𞥆𞤫𞤪 𞤢𞤪𞤢𞤲𞤮𞤤 𞤭𞤲𞥆𞤣𞤫 𞤥𞤢𞥄. 𞤑𞤮 𞤸𞤮𞤲𞤯𞤵𞤲 𞤢 𞤪𞤮𞥅𞤲𞤣𞤮𞤼𞤮؟",
       "propuesta": "𞤇𞤫 𞤲𞤮𞤣𞥆𞤭𞥅 𞤥𞤢 𞤬𞤭𞤶𞤭𞤪𞤣𞤫, 𞤳𞤢𞤣𞤭 𞤢 𞤬𞤮𞤼𞤭 𞤪𞤮𞥅𞤲𞤣𞤵𞤣𞤫 𞤳𞤵𞥅𞤶𞤫 𞤼𞤢𞤼𞤭 𞤯𞤫 𞤨𞤵𞤯𞥆𞤭 𞤫 𞤢𞤤𞤳𞤵𞤤 𞤢𞤪𞤢𞤲𞤮𞤤 𞤭𞤲𞥆𞤣𞤫 𞤥𞤢𞥄. 𞤑𞤮 𞤸𞤮𞤲𞤯𞤵𞤲 𞤢 𞤪𞤮𞥅𞤲𞤣𞤮𞤼𞤮؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 1,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤳𞤭𞤣𞤲𞤢𞤨𞥆𞤫𞥅𞤣𞤫؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤲𞤢𞤲𞤺𞤭𞤪𞤫𞥅𞤣𞤫 𞤣𞤮𞥅𞤤𞤫 𞤳𞤢𞤣𞤭 𞤪𞤮𞥅𞤲𞤣𞤫𞥅𞤣𞤫؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 2,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤢 𞤲𞤮𞤣𞥆𞤢𞤼𞤢 𞤲𞤺𞤢𞤥 𞤱𞤢𞤤𞥆𞤵𞤣𞤫 𞤥𞤢 𞤭𞤼𞥆𞤵𞤣𞤫 𞤷𞤮𞤪𞤨𞤧𞤫؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤢 𞤲𞤮𞤣𞥆𞤢𞤼𞤢 𞤲𞤺𞤢𞤥 𞤱𞤢𞤤𞥆𞤵𞤣𞤫 𞤥𞤢 𞤭𞤼𞥆𞤵𞤣𞤫 𞤬𞤵𞤪𞤫𞥅؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 3,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤢 𞤩𞤵𞤪𞤭 𞤧𞤢𞤤𞤢𞥄𞤣𞤫 𞤲𞤢𞥄𞤼𞤲𞤵𞤣𞤫 𞤲𞤣𞤫𞤪 𞤪𞤮𞤦𞥆𞤫𞤪𞤴 𞤥𞤭𞥅𞤶𞤢𞥄𞤯𞤮؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤢 𞤩𞤵𞤪𞤭 𞤧𞤢𞤤𞤢𞥄𞤣𞤫 𞤲𞤢𞥄𞤼𞤲𞤵𞤣𞤫 𞤲𞤣𞤫𞤪 𞤺𞤵𞤶𞥆𞤫 𞤥𞤭𞥅𞤶𞤢𞥄𞤯𞤫؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 5,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞤯𞤣𞤫 𞤨𞤮𞤧𞤼𞤵𞤪𞤫 𞤫 𞤧𞤮𞤷𞤭𞤢𞤤 𞤥𞤫𞤣𞤭𞤢؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤥𞤢𞤱𞤲𞤭𞤼𞤮𞤪𞤣𞤫 𞤸𞤮𞥅𞤪𞤫 𞤫 𞤤𞤢𞤴𞤤𞤢𞤴𞤼𞤮𞤤 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 6,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤼𞤭𞤥𞥆𞤵𞤣𞤫 𞤣𞤪𞤵𞤲𞤳 𞤧𞤢𞤲𞥆𞤫 𞤶𞤫𞤥𞥆𞤢 𞤸𞤢𞤲𞥆𞤣𞤫؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤼𞤭𞤥𞥆𞤵𞤣𞤫 𞤥𞤢𞤲𞥆𞤺𞤵𞤺𞤮𞤤 𞤢𞤤𞤳𞤮𞥅𞤤 𞤧𞤢𞤲𞥆𞤫 𞤶𞤫𞤥𞥆𞤢 𞤸𞤢𞤲𞥆𞤣𞤫؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 8,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤱𞤵𞥅𞤪𞤢𞥄𞤣𞤫 𞤣𞤵𞥅𞤩𞤭 𞤫 𞤭𞤧𞤤𞤢𞤲𞤣 𞤼𞤢𞤱𞤢 𞤱𞤢𞤤𞤢𞥄 𞤴𞤭𞤥𞤩𞤫؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤱𞤵𞥅𞤪𞤢𞥄𞤣𞤫 𞤣𞤵𞥅𞤩𞤭 𞤫 𞤤𞤫𞤴𞤣𞤭 𞤸𞤢𞤳𞥆𞤵𞤲𞤣𞤫 𞤥𞤢𞥄𞤴𞤮 𞤼𞤢𞤱𞤢 𞤱𞤢𞤤𞤢𞥄 𞤴𞤭𞤥𞤩𞤫؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 9,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤴𞤭'𞤫𞥅𞤣𞤫 𞤫 Big Brother Naija؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤴𞤭'𞤫𞥅𞤣𞤫 𞤫 𞤨𞤮𞤪𞤮𞤺𞤢𞤪𞤢𞤥 𞤼𞤫𞤤𞤫 𞤦𞤢𞤲𞤢 𞤄𞤭𞤺 𞤄𞤪𞤮𞤼𞤸𞤫𞤪؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 10,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤸𞤢𞥄 𞤶𞤮𞥅𞤲𞤭 𞤯𞤢𞥄𞤲𞤢 𞤫 𞤼𞤫𞤣𞥆𞤴 𞤦𞤫𞤢𞤪؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤸𞤢𞥄 𞤶𞤮𞥅𞤲𞤭 𞤯𞤢𞥄𞤲𞤢 𞤫 𞤲𞤢𞤼𞤢𞤤 𞤣𞤢𞤦𞥆𞤢 𞤬𞤭𞤶𞤭𞤪𞤣𞤫؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 13,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤳𞤭𞤧𞥆 𞤥𞤮𞤰𞥆𞤵𞤣𞤫؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤥𞤵𞥅𞤧𞤣𞤫 𞤸𞤵𞤲𞥆𞤣𞤵𞤳𞤮 𞤺𞤮𞤯𞥆𞤮 𞤩𞤵𞤪𞤯𞤫 𞤥𞤮𞤰𞥆𞤵𞤣𞤫؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 14,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤣𞤪𞤭𞤾𞤫 𞤦𞤮𞤲𞤵𞤣𞤫؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤣𞤮𞤺𞤭𞤲𞤣𞤫 𞤮𞤼𞤮 𞤩𞤵𞤪𞤯𞤫 𞤦𞤮𞤲𞤵𞤣𞤫؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 16,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤥𞤭𞥅𞤶𞤵𞤣𞤫 𞤳𞤮 𞤮 𞤧𞤫𞤿𞤴 𞤩𞤵𞤪𞤭 𞤳𞤮 𞤮 𞤱𞤮𞤲𞤭 𞤺𞤮𞥅𞤲𞤺𞤢؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤥𞤭𞥅𞤶𞤵𞤣𞤫 𞤳𞤮 𞤮 𞤱𞤫𞤤𞤭 𞤩𞤵𞤪𞤭 𞤳𞤮 𞤮 𞤱𞤮𞤲𞤭 𞤺𞤮𞥅𞤲𞤺𞤢؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 17,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤸𞤢𞥄𞤤𞤣𞤫 𞤶𞤮𞤳𞤫 𞤳𞤢𞤣𞤭 𞤸𞤢𞤴 𞤺𞤮𞥅𞤼𞤮 𞤶𞤢𞤤𞤢𞥄؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤸𞤢𞥄𞤤𞤣𞤫 𞤸𞤢𞥄𞤤𞤢 𞤬𞤭𞤶𞤭𞤪𞤣𞤫 𞤳𞤢𞤣𞤭 𞤸𞤢𞤴 𞤺𞤮𞥅𞤼𞤮 𞤶𞤢𞤤𞤢𞥄؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 18,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤥𞤢𞤶𞥆𞤵𞤣𞤫 𞤲𞤣𞤫𞤪 𞤶𞤫𞤥𞥆𞤢 𞤨𞤢𞤪𞤼𞤴؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤥𞤢𞤶𞥆𞤵𞤣𞤫 𞤲𞤣𞤫𞤪 𞤶𞤫𞤥𞥆𞤢 𞤬𞤭𞤶𞤭𞤪𞤣𞤫؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 19,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤱𞤭𞤴𞤣𞤫 '𞤸𞤢𞤲𞥆𞤣𞤫 𞤥𞤭 𞤴𞤢𞤪𞤢𞤼𞤢𞥄' 𞤳𞤢𞤣𞤭 𞤼𞤭𞤥𞥆𞤢 𞤣𞤪𞤵𞤲𞤳؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤱𞤭𞤴𞤣𞤫 '𞤸𞤢𞤲𞥆𞤣𞤫 𞤥𞤭 𞤴𞤢𞤪𞤢𞤼𞤢𞥄' 𞤳𞤢𞤣𞤭 𞤼𞤭𞤥𞥆𞤢 𞤥𞤢𞤲𞥆𞤺𞤵𞤺𞤮𞤤 𞤢𞤤𞤳𞤮𞥅𞤤؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 20,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤱𞤭𞤴𞤣𞤫 '𞤥𞤭 𞤱𞤮𞤲𞤢𞥄 𞤪𞤢𞤷𞤭𞤧𞤼, 𞤢𞤥𞥆𞤢...'؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤱𞤭𞤴𞤣𞤫 '𞤥𞤭 𞤶𞤮𞤺𞤢𞥄𞤳𞤭 𞤴𞤭𞤥𞤩𞤫 𞤫 𞤤𞤫𞤻𞤮𞤤 𞤥𞤢𞤩𞥆𞤫, 𞤢𞤥𞥆𞤢...'؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 22,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤲𞤢𞥄𞤥𞤲𞤵𞤣𞤫 𞤨𞤢𞤪𞤼𞤲𞤫𞤪 𞤥𞤵𞤥؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤲𞤢𞥄𞤥𞤲𞤵𞤣𞤫 𞤺𞤭𞤯𞤮 𞤥𞤵𞤥؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 23,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤸𞤢𞥄 𞤣𞤵𞥅𞤩𞤭 𞥗𞥐 𞤩𞤫𞤴𞤣𞤢 𞤧𞤫𞤿𞤴؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤸𞤢𞥄 𞤣𞤵𞥅𞤩𞤭 𞥗𞥐 𞤩𞤫𞤴𞤣𞤢 𞤱𞤫𞤤𞤣𞤫 𞤴𞤭𞤥𞤩𞤫؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 24,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤮𞤦𞤧𞤫𞤧𞥆𞤫𞤣 𞤫 𞤤𞤭𞤳𞤫𞤧 𞤧𞤮𞤷𞤭𞤢𞤤 𞤥𞤫𞤣𞤭𞤢؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤩𞤫𞤴𞤣𞤵𞤣𞤫 𞤥𞤭𞥅𞤶𞤮 𞤫 𞤤𞤭𞤥𞤮𞥅𞤪𞤫 𞤶𞤢𞤩𞥆𞤫 𞤬𞤮𞤼𞤮𞥅𞤶𞤭 𞤥𞤵𞤥 𞤫 𞤤𞤢𞤴𞤤𞤢𞤴𞤼𞤮𞤤 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 25,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤱𞤢𞤯𞤵𞤣𞤫 𞤧𞤫𞤿 𞤶𞤫𞤥𞥆𞤢 𞤸𞤢𞤲𞥆𞤣𞤫؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤱𞤢𞤯𞤵𞤣𞤫 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭 𞤶𞤫𞤥𞥆𞤢 𞤸𞤢𞤲𞥆𞤣𞤫؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 30,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤶𞤢𞥄𞤤𞤵𞤣𞤫 𞤤𞤮𞤼𞤫𞤪𞤭𞤫 𞤳𞤢𞤣𞤭 𞤥𞤢𞤶𞥆𞤭𞤲𞤣𞤫 𞤼𞤭𞤷𞤳𞤫𞤼؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤶𞤢𞥄𞤤𞤵𞤣𞤫 𞤤𞤮𞤼𞤫𞤪𞤭 𞤳𞤢𞤣𞤭 𞤥𞤢𞤶𞥆𞤭𞤲𞤣𞤫 𞤦𞤭𞤴𞤫 𞤥𞤵𞤥؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 32,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤶𞤢𞥄𞤤𞤵𞤣𞤫 𞤥𞤫𞤣𞤢𞤤 𞤌𞤤𞤴𞤥𞤨𞤭𞤷؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤶𞤢𞥄𞤤𞤵𞤣𞤫 𞤳𞤢𞤩𞤭𞤪𞤺𞤢𞤤 𞤼𞤫𞤣𞥆𞤵𞤲𞤺𞤢𞤤 𞤫 𞤌𞤤𞤭𞤥𞤨𞤭𞤴𞤢؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 33,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤶𞤢𞥄𞤤𞤵𞤣𞤫 𞤥𞤫𞤣𞤢𞤤 𞤆𞤢𞤪𞤢𞤤𞤴𞤥𞤨𞤭𞤷؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤶𞤢𞥄𞤤𞤵𞤣𞤫 𞤳𞤢𞤩𞤭𞤪𞤺𞤢𞤤 𞤼𞤫𞤣𞥆𞤵𞤲𞤺𞤢𞤤 𞤫 𞤆𞤢𞤪𞤢𞤤𞤭𞤥𞤨𞤭𞤳؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 34,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤱𞤢𞤯𞤣𞤫 𞤧𞤼𞤢𞤪𞤬𞤭𞥃 𞤲𞤣𞤫 𞤮𞤯𞤮𞤲 𞤱𞤢𞤯𞤢 𞤧𞤫𞤿؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤱𞤢𞤤𞥆𞤢𞥄𞤣𞤫 𞤼𞤢𞤱𞤢 𞤮 𞤣𞤭𞤤𞥆𞤢𞤼𞤢𞥄 𞤦𞤢𞤲𞤢 𞤤𞤭𞥅𞤲𞤺𞤵 𞤸𞤮𞥅𞤣𞤫𞤪𞤫 𞤲𞤣𞤫 𞤮𞤯𞤮𞤲 𞤱𞤢𞤯𞤢 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 36,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤱𞤢𞤯𞤣𞤫 𞤮𞤪𞤢𞤤 𞤧𞤫𞤿 𞤥𞤮𞤰𞥆𞤵𞤣𞤫؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤱𞤢𞤯𞤣𞤫 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭 𞤫 𞤸𞤵𞤲𞥆𞤣𞤵𞤳𞤮 𞤩𞤵𞤪𞤯𞤫 𞤥𞤮𞤰𞥆𞤵𞤣𞤫؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 38,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤰𞤢𞤥𞤣𞤫 𞤰𞤢𞤥𞤪𞤫 𞤬𞤮𞥅𞤤𞤭𞥃؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤰𞤢𞤥𞤣𞤫 𞤰𞤢𞤥𞤪𞤫 𞤲𞤣𞤫 𞤢𞤤𞤢𞥄 𞤸𞤢𞤳𞥆𞤭𞤤𞥆𞤫؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 39,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤥𞤫𞥅𞤯𞤵𞤣𞤫 𞤮𞤪𞤢𞤤 𞤧𞤫𞤿 𞤫 𞤬𞤢𞤪𞤶𞤭 𞤩𞤵𞤪𞤯𞤫 𞤯𞤵𞥅𞤯𞤵𞤣𞤫؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤥𞤫𞥅𞤯𞤵𞤣𞤫 𞤯𞤫𞤥𞤵𞤣𞤫 𞤬𞤢𞤪𞤶𞤭 𞤯𞤭 𞤩𞤵𞤪𞤭 𞤯𞤵𞥅𞤯𞤵𞤣𞤫؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 40,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤥𞤫𞥅𞤯𞤵𞤣𞤫 𞤮𞤪𞤢𞤤 𞤧𞤫𞤿 𞤫 𞥁𞤢𞤳𞤢𞤪𞤭 𞤩𞤵𞤪𞤯𞤫 𞤯𞤵𞥅𞤯𞤵𞤣𞤫؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤥𞤫𞥅𞤯𞤵𞤣𞤫 𞤥𞤵𞥅𞤧𞤣𞤫 𞥁𞤢𞤳𞤢𞤪𞤭 𞤯𞤭 𞤩𞤵𞤪𞤭 𞤯𞤵𞥅𞤯𞤵𞤣𞤫؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 42,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤸𞤫𞤩𞤵𞤣𞤫 𞤧𞤫𞤿 𞤯𞤵𞥅𞤯𞥆𞤵𞤥 𞤴𞤮𞤲𞤼𞤫𞤪𞤫 𞤲𞤣𞤫𞥅؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤸𞤫𞤩𞤵𞤣𞤫 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭 𞤯𞤵𞥅𞤯𞥆𞤵𞤥 𞤴𞤮𞤲𞤼𞤫𞤪𞤫 𞤲𞤣𞤫𞥅؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 44,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤦𞤮𞤲𞥆𞤵𞤣𞤫 𞤤𞤭𞤺𞥆𞤮𞤤 𞤣𞤢𞤼𞤭𞤲𞤺؟ 𞤅𞤮 𞤮 𞤸𞤫𞤩𞤭𞥅 𞤸𞤮𞥅𞤳𞤵𞤨 𞤶𞤫𞤥𞥆𞤢, 𞤮 𞤸𞤫𞤩𞤢 𞤪𞤫𞤾𞤢𞤲𞤷𞤸𞤢",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤦𞤮𞤲𞥆𞤵𞤣𞤫 𞤯𞤢𞤩𞥆𞤵𞤺𞤮𞤤 𞤺𞤭𞤯𞤮؟ 𞤅𞤮 𞤮 𞤸𞤫𞤩𞤭𞥅 𞤺𞤭𞤯𞤮 𞤶𞤫𞤥𞥆𞤢, 𞤮 𞤸𞤫𞤩𞤢 𞤤𞤢𞥄𞤱𞤮𞤤 𞤳𞤢𞤣𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 45,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤱𞤮𞥅𞤣𞤵𞤣𞤫 𞤨𞤫𞤲𞤭𞤧 𞤩𞤵𞤪𞤯𞤮 𞤥𞤢𞤱𞤯𞤵𞤣𞤫؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤱𞤮𞥅𞤣𞤵𞤣𞤫 𞥁𞤢𞤳𞤢𞤪𞤭 𞤩𞤵𞤪𞤯𞤮 𞤥𞤢𞤱𞤯𞤵𞤣𞤫؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 46,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤸𞤮𞤴𞤬𞤵𞤣𞤫 𞤴𞤢𞤤𞤼𞤵𞤣𞤫 𞤨𞤢𞤪𞤼𞤴 𞤳𞤢𞤣𞤭 𞤩𞤢𞥄𞤱𞤮 𞤥𞤵𞤥 𞤮 𞤴𞤭𞤯𞤢𞥄 𞤱𞤢𞤪𞤼𞤵𞤣𞤫 𞤧𞤢𞥄𞤪𞤫؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤸𞤮𞤴𞤬𞤵𞤣𞤫 𞤴𞤢𞤤𞤼𞤵𞤣𞤫 𞤬𞤭𞤶𞤭𞤪𞤣𞤫 𞤳𞤢𞤣𞤭 𞤩𞤢𞥄𞤱𞤮 𞤥𞤵𞤥 𞤮 𞤴𞤭𞤯𞤢𞥄 𞤱𞤢𞤪𞤼𞤵𞤣𞤫 𞤧𞤢𞥄𞤪𞤫؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 47,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤨𞤢𞤪𞤼𞤲𞤫𞤪 𞤥𞤵𞤥 𞤱𞤢𞤯𞤢 𞤭𞤲𞤬𞤭𞤣𞤫𞤤𞤭𞤼𞤴 𞤫 𞤥𞤵𞤥؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤺𞤭𞤯𞤮 𞤥𞤵𞤥 𞤶𞤢𞤲𞤬𞤢 𞤥𞤮؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 48,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤱𞤵𞤶𞥆𞤵𞤣𞤫 𞤨𞤢𞤪𞤼𞤲𞤫𞤪 𞤸𞤭𞤺𞤭𞤪𞤢𞥄𞤯𞤮 𞤥𞤵𞤥؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤱𞤵𞤶𞥆𞤵𞤣𞤫 𞤺𞤭𞤯𞤮 𞤸𞤭𞤺𞤭𞤪𞤢𞥄𞤯𞤮 𞤥𞤵𞤥؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 49,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤪𞤮𞥅𞤲𞤣𞤵𞤣𞤫 𞤶𞤢𞤷𞤳𞤫𞤼 '𞤲𞤺𞤢𞤥 𞤳𞤮 𞤱𞤢𞥄𞤱𞤭 𞤱𞤢𞤯𞤣𞤫' 𞤸𞤢𞤴 𞤧𞤮 𞤯𞤵𞤥 𞤱𞤵𞤤𞤭 𞥓𞥐 °C؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤪𞤮𞥅𞤲𞤣𞤵𞤣𞤫 𞤷𞤮𞤤𞤼𞤢𞤤 𞤯𞤮𞤱𞤪𞤮𞤱𞤢𞤤 '𞤲𞤺𞤢𞤥 𞤳𞤮 𞤱𞤢𞥄𞤱𞤭 𞤱𞤢𞤯𞤣𞤫' 𞤸𞤢𞤴 𞤧𞤮 𞤯𞤵𞤥 𞤱𞤵𞤤𞤭 𞥓𞥐 °𞤕؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 51,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤱𞤢𞤪𞤵𞤣𞤫 𞤺𞤮𞤯𞥆𞤮 𞤫 𞤢𞤷𞥆𞤭𞤣𞤫𞤲𞤼؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤱𞤢𞤪𞤵𞤣𞤫 𞤺𞤮𞤯𞥆𞤮 𞤼𞤢𞤱𞤢 𞤮 𞤴𞤭𞤯𞤢𞥄𞤴؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 52,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤸𞤢𞥄𞤤𞤵𞤣𞤫 𞤣𞤮𞤱 𞤫𞤿 𞤥𞤵𞤥؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤸𞤢𞥄𞤤𞤵𞤣𞤫 𞤣𞤮𞤱 𞤺𞤭𞤯𞤮 𞤥𞤵𞤥 𞤩𞤫𞤲𞥆𞤵𞤯𞤮؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 53,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤥𞤢𞥄𞤴𞤣𞤫 𞤢𞤪𞤢𞤲𞤮 𞤲𞤣𞤫𞤪 𞥁𞤮𞤥𞤦𞤭𞤫 𞤢𞤨𞤮𞤷𞤢𞤤𞤴𞤨𞤧𞤫؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤥𞤢𞥄𞤴𞤣𞤫 𞤢𞤪𞤢𞤲𞤮 𞤧𞤮 𞤥𞤢𞤴𞤩𞤫 𞤵𞤥𞥆𞤭𞥅 𞤳𞤢𞤣𞤭 𞤢𞤣𞥆𞤵 𞤦𞤮𞤲𞤢𞤲𞥆𞤣𞤫؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 54,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤥𞤢𞥄𞤴𞤣𞤫 𞤢𞤪𞤢𞤲𞤮 𞤲𞤣𞤫𞤪 𞤸𞤮𞤪𞥆𞤮𞤪 𞤬𞤭𞤤𞤥؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤥𞤢𞥄𞤴𞤣𞤫 𞤢𞤪𞤢𞤲𞤮 𞤲𞤣𞤫𞤪 𞤬𞤭𞤤𞤥 𞤳𞤵𞤤𞤮𞤤؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 55,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤥𞤢𞥄𞤴𞤣𞤫 𞤲𞤺𞤢𞤥 𞤱𞤢𞤯𞤵𞤣𞤫 𞤸𞤵𞥅𞤲𞤣𞤫 𞤬𞤮𞥅𞤤𞤭𞥃؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤥𞤢𞥄𞤴𞤣𞤫 𞤲𞤺𞤢𞤥 𞤱𞤢𞤯𞤵𞤣𞤫 𞤸𞤵𞥅𞤲𞤣𞤫 𞤲𞤣𞤫 𞤢𞤤𞤢𞥄 𞤸𞤢𞤳𞥆𞤭𞤤𞥆𞤫؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 56,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤥𞤢𞥄𞤴𞤣𞤫 𞤾𞤭𞤪𞤺𞤭𞤲؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤥𞤢𞥄𞤴𞤣𞤫 𞤼𞤢𞤱𞤢 𞤮 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 58,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤧𞤮𞤳𞤤𞤵𞤣𞤫 𞤤𞤭𞤾𞤫𞤪 𞤳𞤫𞤧𞤮 𞤤𞤢𞤱؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤧𞤮𞤳𞤤𞤵𞤣𞤫 𞤩𞤫𞤪𞤲𞤣𞤫 𞤳𞤫𞤧𞤮 𞤤𞤢𞤱؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 59,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤸𞤮𞤼𞤮 𞤶𞤢𞥄𞤦𞤢𞥄𞤣𞤫 𞤥𞤫𞤧𞥆𞤢𞤺𞤫𞤧؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤸𞤮𞤼𞤮 𞤶𞤢𞥄𞤦𞤢𞥄𞤣𞤫 𞤩𞤢𞤼𞤢𞤳𞤵𞥅𞤶𞤫؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 60,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤸𞤢𞤯𞤵𞤣𞤫 𞤴𞤭𞤥𞤩𞤫 𞤺𞤮𞤯𞥆𞤫 𞤸𞤢𞥄𞤤𞤵𞤣𞤫 𞤲𞤣𞤫𞤪 𞤷𞤮𞤲𞤾𞤫𞤪𞤧𞤢𞤼𞤭𞤮𞤲؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤸𞤢𞤯𞤵𞤣𞤫 𞤴𞤭𞤥𞤩𞤫 𞤺𞤮𞤯𞥆𞤫 𞤸𞤢𞥄𞤤𞤵𞤣𞤫 𞤫 𞤴𞤫𞥅𞤱𞤼𞤫𞤪𞤫؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 62,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤸𞤮𞤼𞤮 𞤩𞤮𞤪𞤲𞤵𞤣𞤫 𞤵𞤲𞤣𞤫𞤪𞤱𞤫𞤢𞤪؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤸𞤮𞤼𞤮 𞤩𞤮𞤪𞤲𞤵𞤣𞤫 𞤷𞤮𞤥𞤷𞤭 𞤤𞤫𞤧𞤯𞤭؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 63,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤧𞤭𞥅𞤬𞤼𞤮𞤪𞤢𞥄𞤴 𞤸𞤢𞤴 𞤸𞤵𞥅𞤲𞤣𞤫 𞤩𞤢𞥄𞤱𞤮 𞤶𞤫𞤥𞥆𞤢 𞤨𞤢𞤪𞤼𞤴؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤧𞤭𞥅𞤬𞤼𞤮𞤪𞤢𞥄𞤴 𞤸𞤢𞤴 𞤸𞤵𞥅𞤲𞤣𞤫 𞤩𞤢𞥄𞤱𞤮 𞤶𞤫𞤥𞥆𞤢 𞤬𞤭𞤶𞤭𞤪𞤣𞤫؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 66,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤥𞤢𞤶𞥆𞤭𞤲𞤣𞤫 𞤨𞤢𞤧𞥆𞤨𞤮𞤪𞤼 𞤫 𞤼𞤪𞤢𞤾𞤫𞤤؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤥𞤢𞤶𞥆𞤭𞤲𞤣𞤫 𞤣𞤫𞤬𞤼𞤫𞤪𞤫 𞤴𞤢𞤸𞤣𞤵 𞤥𞤵𞤥 𞤲𞤣𞤫 𞤮𞤯𞤮𞤲 𞤴𞤢𞤸𞤢؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 67,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤥𞤢𞤶𞥆𞤭𞤲𞤣𞤫 𞤾𞤭𞤪𞤺𞤭𞤲𞤭𞤼𞤴 𞤩𞤵𞤪𞤯𞤮 𞤧𞤢𞤳𞥆𞤵𞤣𞤫؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤱𞤢𞤯𞤣𞤫 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭 𞤤𞤢𞥄𞤱𞤮𞤤 𞤢𞤪𞤢𞤲𞤮𞤤 𞤩𞤵𞤪𞤯𞤮 𞤧𞤢𞤳𞥆𞤵𞤣𞤫؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 68,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤱𞤢𞤯𞤵𞤣𞤫 𞤭𞤲𞤬𞤭𞤣𞤫𞤤𞤭𞤼𞤴؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤶𞤢𞤲𞤬𞤢𞤣𞤫 𞤺𞤭𞤯𞤮 𞤥𞤵𞤥؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 69,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤸𞤮𞤳𞥆𞤵𞤣𞤫 𞤩𞤭𞤲𞥆𞤺𞤫𞤤 𞤥𞤵𞤥 𞤭𞤲𞥆𞤣𞤫 𞤷𞤸𞤢𞤪𞤢𞤷𞤼𞤫𞤪 𞤧𞤫𞤪𞤭𞤫𞤧, 𞤬𞤭𞤤𞤥 𞤱𞤢𞤤𞥆𞤢 𞤾𞤭𞤣𞤫𞤮𞤶𞤵𞤫𞤺𞤮؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤸𞤮𞤳𞥆𞤵𞤣𞤫 𞤩𞤭𞤲𞥆𞤺𞤫𞤤 𞤥𞤵𞤥 𞤭𞤲𞥆𞤣𞤫 𞤲𞤫𞤯𞥆𞤮 𞤫 𞤧𞤫𞥅𞤪𞤭𞥅, 𞤬𞤭𞤤𞤥 𞤱𞤢𞤤𞥆𞤢 𞤬𞤭𞤶𞤭𞤪𞤣𞤫 𞤮𞤪𞤣𞤭𞤲𞤢𞤼𞤫𞤪؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 70,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤨𞤪𞤮𞤨𞤮𞤧𞤫𞤣𞤫 𞤨𞤢𞤪𞤼𞤴 𞤳𞤢𞤣𞤭 𞤩𞤢𞥄𞤱𞤮 𞤥𞤵𞤥 𞤸𞤮𞤴𞤬𞤵𞤣𞤫 𞤴𞤢𞤤𞤼𞤵𞤣𞤫؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤰𞤢𞤩𞥆𞤵𞤣𞤫 𞤴𞤢𞤤𞤼𞤵𞤺𞤮𞤤 𞤳𞤢𞤣𞤭 𞤩𞤢𞥄𞤱𞤮 𞤥𞤵𞤥 𞤸𞤮𞤴𞤬𞤵𞤣𞤫 𞤴𞤢𞤤𞤼𞤵𞤣𞤫؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 71,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤸𞤵𞤩𞥆𞤭𞤲𞤣𞤫 𞤷𞤢𞤤𞤮𞤪𞤭𞤫𞤧 𞤩𞤵𞤪𞤯𞤫 𞤯𞤵𞥅𞤯𞤵𞤣𞤫 𞤲𞤣𞤫𞤪 𞤧𞤫𞤿؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤸𞤵𞥅𞤼𞤮𞤪𞤢𞥄𞤣𞤫 𞤣𞤮𞥅𞤤𞤫 𞤩𞤢𞤲𞤣𞤵 𞤩𞤵𞤪𞤯𞤫 𞤯𞤵𞥅𞤯𞤵𞤣𞤫 𞤲𞤣𞤫𞤪 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 73,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤱𞤢𞤯𞤵𞤣𞤫 𞤧𞤫𞤿 𞤫 𞤴𞤵𞤥𞥆𞤢 𞤱𞤢𞤤𞥆𞤢 𞤦𞤢𞥄𞤦𞤢 𞤺𞤮𞥅𞤼𞤮 𞤫 𞤯𞤮؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤱𞤢𞤯𞤵𞤣𞤫 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭 𞤫 𞤴𞤵𞤥𞥆𞤢 𞤱𞤢𞤤𞥆𞤢 𞤦𞤢𞥄𞤦𞤢 𞤺𞤮𞥅𞤼𞤮 𞤫 𞤯𞤮𞥅؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 74,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤶𞤢𞤩𞤵𞤣𞤫 𞤨𞤤𞤢𞤲 𞤳𞤢𞤤𞤢؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤶𞤢𞤩𞤵𞤣𞤫 𞤥𞤭𞥅𞤶𞤮 𞤴𞤢𞤤𞤼𞤵𞤺𞤮𞤤 𞤳𞤢𞤤𞤢؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 77,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤤𞤢𞥄𞤼𞤵𞤣𞤫 𞤲𞤵𞤲؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤤𞤢𞥄𞤼𞤵𞤣𞤫 𞤣𞤫𞤦𞥆𞤮 𞤣𞤭𞥅𞤲𞤫 𞤑𞤭𞤪𞤭𞤧𞤼𞤢؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 78,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤤𞤢𞥄𞤼𞤵𞤣𞤫 𞤧𞤼𞤪𞤭𞤨𞥆𞤫𞤪؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤤𞤢𞥄𞤼𞤵𞤣𞤫 𞤲𞤫𞤯𞥆𞤮 𞤬𞤭𞤶𞤮𞤼𞤮𞥅𞤯𞤮 𞤭𞤼𞥆𞤵𞤣𞤫 𞤷𞤮𞤥𞤷𞤭 𞤴𞤫𞥅𞤧𞤮 𞤴𞤭𞤥𞤩𞤫؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 80,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤯𞤢𞥄𞤲𞤢𞥄𞤣𞤫 𞤫 𞤷𞤤𞤢𞤧𞥆؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤯𞤢𞥄𞤲𞤢𞥄𞤣𞤫 𞤫 𞤶𞤢𞤲𞥆𞤺𞤭𞤪𞤣𞤫؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 81,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤤𞤢𞥄𞤼𞤵𞤣𞤫 𞤸𞤭𞤺𞤭𞤪𞤢𞥄𞤯𞤮 𞤧𞤼𞤪𞤢𞤲𞤺𞤫𞤪 𞤲𞤣𞤫𞤪 𞤶𞤫𞤥𞥆𞤢 𞤨𞤢𞤪𞤼𞤴؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤤𞤢𞥄𞤼𞤵𞤣𞤫 𞤸𞤭𞤺𞤭𞤪𞤢𞥄𞤯𞤮 𞤫 𞤲𞤫𞤯𞥆𞤮 𞤥𞤮 𞤮 𞤢𞤲𞥆𞤣𞤢𞥄 𞤲𞤣𞤫𞤪 𞤶𞤫𞤥𞥆𞤢 𞤬𞤭𞤶𞤭𞤪𞤣𞤫؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 82,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤤𞤢𞥄𞤼𞤵𞤣𞤫 𞤬𞤢𞤥𞤮𞤵𞤧؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤤𞤢𞥄𞤼𞤵𞤣𞤫 𞤲𞤫𞤯𞥆𞤮 𞤢𞤲𞥆𞤣𞤢𞥄𞤯𞤮؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 83,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤤𞤢𞥄𞤼𞤵𞤣𞤫 𞤪𞤭𞤷𞤸 𞤫 𞤷𞤢𞤧𞤭𞤲𞤮؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤤𞤢𞥄𞤼𞤵𞤣𞤫 𞤢𞤤𞤯𞤵𞤯𞤮 𞤫 𞤳𞤢𞤧𞤭𞤲𞥆𞤮؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 84,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤱𞤢𞤯𞤣𞤫 𞤨𞤭𞤫𞤪𞤷𞤭𞤲𞤺 𞤫 𞤺𞤫𞤲𞤭𞤼𞤢𞤤𞤧؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤱𞤢𞤯𞤣𞤫 𞤳𞤢𞤩𞤭𞤪𞤺𞤢𞤤 𞤫 𞥁𞤢𞤳𞤢𞤪𞤭 𞤱𞤢𞤤𞥆𞤢 𞤬𞤢𞤪𞤶𞤭؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 85,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤢𞤷𞥆𞤵𞤣𞤫 𞤷𞤮𞤲𞤣𞤮𞤥𞤧 𞤥𞤵𞤥 𞤫𞤿𞤨𞤭𞤪𞤫؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤢𞤷𞥆𞤵𞤣𞤫 𞤳𞤢𞤩𞥆𞤭𞤪𞤯𞤫 𞥁𞤢𞤳𞤢𞤪𞤭 𞤥𞤵𞤥 𞤸𞤢𞥄 𞤧𞤢𞤸𞤢𞥄 𞤥𞤵𞤥 𞤼𞤭𞤥𞥆𞤢؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 86,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤴𞤢𞤤𞤼𞤭𞤲𞤣𞤫 𞤧𞤫𞤷𞤪𞤫𞤼 𞤼𞤢𞤱𞤢 𞤮 𞤴𞤭𞤯𞤢𞥄𞤴؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤴𞤢𞤤𞤼𞤭𞤲𞤣𞤫 𞤧𞤭𞤪𞥆𞤵 𞤼𞤢𞤱𞤢 𞤮 𞤴𞤭𞤯𞤢𞥄𞤴؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 90,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤲𞤢𞥄𞤼𞤣𞤫 𞤬𞤭𞤺𞤸𞤼؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤲𞤢𞥄𞤼𞤣𞤫 𞤸𞤢𞤩𞤪𞤫؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 91,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤴𞤫𞤶𞥆𞤭𞤼𞤣𞤫 𞤦𞤭𞤪𞤼𞤸𞤣𞤢𞤴 𞤴𞤭𞤥𞤩𞤫؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤴𞤫𞤶𞥆𞤭𞤼𞤣𞤫 𞤻𞤢𞤤𞤯𞤫 𞤶𞤭𞤦𞤭𞤲𞤢𞤲𞥆𞤣𞤫 𞤴𞤭𞤥𞤩𞤫؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 92,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤴𞤫𞤶𞥆𞤭𞤼𞤣𞤫 𞤦𞤭𞤪𞤼𞤸𞤣𞤢𞤴 𞤨𞤢𞤪𞤼𞤲𞤫𞤪 𞤥𞤵𞤥؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤴𞤫𞤶𞥆𞤭𞤼𞤣𞤫 𞤻𞤢𞤤𞤢𞤱𞤥𞤢 𞤶𞤭𞤦𞤭𞤲𞤢𞤲𞥆𞤣𞤫 𞤺𞤭𞤯𞤮 𞤥𞤵𞤥؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 93,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤤𞤢𞥄𞤼𞤵𞤣𞤫 𞤦𞤢𞤤𞤣؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤤𞤢𞥄𞤼𞤵𞤣𞤫 𞤥𞤮 𞤸𞤮𞥅𞤪𞤫 𞤢𞤤𞤢𞥄 𞤺𞤢𞥄𞤧𞤢؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 95,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤼𞤢𞤼𞥆𞤮𞥅 𞤭𞤲𞥆𞤣𞤫 𞤲𞤫𞤯𞥆𞤮 𞤥𞤮 𞤮 𞤢𞤲𞥆𞤣𞤭 𞤴𞤮𞤲𞤼𞤫𞤪𞤫 𞤺𞤮𞥅𞤼𞤫 𞤼𞤢𞤲؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤱𞤭𞤲𞥆𞤣𞤭𞤲𞤣𞤫 𞤭𞤲𞥆𞤣𞤫 𞤲𞤫𞤯𞥆𞤮 𞤥𞤮 𞤮 𞤢𞤲𞥆𞤣𞤭 𞤴𞤮𞤲𞤼𞤫𞤪𞤫 𞤺𞤮𞥅𞤼𞤫 𞤼𞤢𞤲 𞤫 𞤩𞤢𞤲𞤣𞤵؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 96,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤬𞤢𞤪𞤼 𞤳𞤢𞤣𞤭 𞤧𞤢𞤤𞤭 𞤳𞤮 𞤳𞤢𞤲𞤳𞤮 𞤱𞤢𞤯𞤭؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤨𞤫𞤣𞥆𞤵𞤣𞤫 𞤳𞤢𞤣𞤭 𞤧𞤢𞤤𞤭 𞤳𞤮 𞤳𞤢𞤲𞤳𞤮 𞤱𞤢𞤯𞤭؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 98,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤢𞤣𞤮𞤨𞤼𞤫𞤣𞤫؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤸𞤫𞤩𞤣𞤫 𞤴𞤵𞤥𞥆𞤢 𞤫 𞤦𞤢𞥄𞤦𞤢 𞤸𞤫𞤧𞤩𞤫؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 99,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤤𞤢𞥄𞤼𞤵𞤣𞤫 𞤜𞤋𞤆 𞤷𞤵𞤧𞤼𞤮𞤥𞤫𞤪 𞤦𞤪𞤮𞤼𞤸𞤫𞤤؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤤𞤢𞥄𞤼𞤵𞤣𞤫 𞤷𞤮𞤳𞥆𞤮𞤱𞤮 𞤯𞤵𞥅𞤯𞤩𞤫 𞤫 𞤧𞤵𞥅𞤣𞤵 𞤩𞤫 𞤲𞤶𞤫𞥅𞤴𞤢𞤼𞤢 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 100,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤷𞤮𞤲𞤼𞤪𞤮𞤤𞥆𞤵𞤣𞤫 𞤨𞤢𞤪𞤼𞤲𞤫𞤪 𞤥𞤵𞤥 𞤧𞤢𞤲𞥆𞤫؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤯𞤮𞤱𞤣𞤫 𞤺𞤭𞤯𞤮 𞤥𞤵𞤥 𞤧𞤢𞤲𞥆𞤫؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 101,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤢𞤪𞥆𞤫𞤧𞤼𞤫𞤣؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤲𞤢𞤲𞤺𞤫𞥅𞤣𞤫 𞤫 𞤶𞤵𞥅𞤯𞤫 𞤨𞤮𞤤𞤭𞤧؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 103,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤤𞤢𞥄𞤼𞤵𞤣𞤫 𞤭𞤲𞤬𞤭𞤣𞤫𞤤؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤤𞤢𞥄𞤼𞤵𞤣𞤫 𞤶𞤢𞤲𞤬𞤮𞥅𞤱𞤮 𞤺𞤭𞤯𞤮؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 104,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤱𞤵𞥅𞤪𞤢𞥄𞤣𞤫 𞤫 𞤷𞤫𞥅𞤣𞤫 𞤨𞤢𞤪𞤼𞤲𞤫𞤪 𞤥𞤵𞤥؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤱𞤵𞥅𞤪𞤢𞥄𞤣𞤫 𞤫 𞤷𞤫𞥅𞤣𞤫 𞤺𞤭𞤯𞤮 𞤥𞤵𞤥؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 105,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤤𞤢𞥄𞤼𞤵𞤣𞤫 𞤨𞤮𞥅𞤪؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤤𞤢𞥄𞤼𞤵𞤣𞤫 𞤼𞤢𞤤𞤳𞤢؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 106,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤤𞤢𞥄𞤼𞤵𞤣𞤫 𞤨𞤪𞤮 𞤫 𞤣𞤮𞤺𞤣𞤫 𞤳𞤭𞤧𞥆؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤩𞤵𞤪𞤵𞤣𞤫 𞤴𞤭𞤥𞤩𞤫 𞤬𞤮𞤬 𞤫 𞤣𞤮𞤺𞤣𞤫 𞤥𞤵𞥅𞤧𞤵𞤺𞤮𞤤 𞤫 𞤸𞤵𞤲𞥆𞤣𞤵𞤳𞤮؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 107,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤤𞤢𞥄𞤼𞤵𞤣𞤫 𞤧𞤵𞤺𞤢𞤪 𞤦𞤢𞤦𞤴؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤸𞤫𞤩𞤣𞤫 𞤺𞤮𞤤𞥆𞤫 𞤷𞤫𞥅𞤣𞤫 𞤫 𞤺𞤭𞤯𞤮 𞤥𞤢𞤱𞤯𞤮 𞤩𞤵𞤪𞤯𞤮 𞤢𞤤𞤯𞤵𞤣𞤫؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 108,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤤𞤢𞥄𞤼𞤵𞤣𞤫 𞤧𞤵𞤦𞤥𞤭𞤧𞥆𞤭𞤾𞤫 𞤲𞤣𞤫𞤪 𞤧𞤫𞤿؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤯𞤮𞤬𞤼𞤢𞥄𞤣𞤫 𞤺𞤭𞤯𞤮 𞤥𞤵𞤥 𞤲𞤣𞤫𞤪 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 109,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤤𞤢𞥄𞤼𞤵𞤣𞤫 𞤨𞤫𞤪𞤾𞤫𞤪𞤼 𞤫 𞤧𞤭𞤪𞥆𞤵؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤩𞤫𞤴𞤣𞤵𞤣𞤫 𞤥𞤭𞥅𞤶𞤮 𞤣𞤮𞤱 𞤸𞤵𞥅𞤲𞤣𞤫 𞤳𞤢𞤤𞤢 𞤫 𞤧𞤭𞤪𞥆𞤵؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 111,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤨𞤮𞤧𞤼𞤵𞤣𞤫 𞤬𞤮𞤼𞤮 𞤫 𞤧𞤮𞤷𞤭𞤢𞤤 𞤥𞤫𞤣𞤭𞤢 𞤼𞤢𞤱𞤢 𞤮 𞤧𞤮𞤵𞤷𞤭𞤴𞤢𞥄𞤲𞤭 𞤲𞤮 𞤱𞤮𞤩𞥆𞤫 𞤲𞤺𞤢𞤪𞤼𞤭 𞤲𞤣𞤫𞤪 𞤬𞤮𞤼𞤮؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤱𞤭𞤲𞥆𞤣𞤵𞤣𞤫 𞤬𞤮𞤼𞤮 𞤫 𞤤𞤢𞤴𞤤𞤢𞤴𞤼𞤮𞤤 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤼𞤢𞤱𞤢 𞤮 𞤥𞤭𞥅𞤶𞤢𞥄𞤲𞤭 𞤧𞤮 𞤱𞤮𞤩𞥆𞤫 𞤲𞤺𞤢𞤪𞤼𞤭 𞤥𞤮𞤰𞥆𞤭 𞤫 𞤬𞤮𞤼𞤮؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 112,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤸𞤫𞤩𞤵𞤣𞤫 𞤨𞤪𞤮𞤦𞤤𞤫𞤥 𞤫 𞤴𞤵𞤥𞥆𞤢 𞤫 𞤦𞤢𞥄𞤦𞤢 𞤥𞤵𞤥 𞤧𞤢𞤦𞤵 𞤮 𞤱𞤮𞤲𞤭 𞤯𞤮𞥅 𞤶𞤫𞤥𞥆𞤢 𞤸𞤢𞤲𞥆𞤣𞤫؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤸𞤫𞤩𞤵𞤣𞤫 𞤷𞤢𞤯𞤫𞥅𞤤𞤫 𞤫 𞤴𞤵𞤥𞥆𞤢 𞤫 𞤦𞤢𞥄𞤦𞤢 𞤥𞤵𞤥 𞤧𞤢𞤦𞤵 𞤮 𞤱𞤮𞤲𞤭 𞤯𞤮𞥅 𞤶𞤫𞤥𞥆𞤢 𞤸𞤢𞤲𞥆𞤣𞤫؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 113,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤱𞤢𞤯𞤣𞤫 𞤴𞤮𞤲𞤼𞤫𞤪𞤫 𞤯𞤭𞤯𞤭 𞤼𞤢𞤱𞤮 𞤮 𞤶𞤢𞥄𞤦𞤭𞥅 𞤥𞤫𞤧𞥆𞤢𞤺𞤫؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤱𞤢𞤯𞤣𞤫 𞤴𞤮𞤲𞤼𞤫𞤪𞤫 𞤯𞤭𞤯𞤭 𞤼𞤢𞤱𞤮 𞤮 𞤶𞤢𞥄𞤦𞤭𞥅 𞤩𞤢𞤼𞤢𞤳𞤵𞤪𞤵؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 114,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤱𞤢𞤤𞥆𞤵𞤣𞤫 𞤥𞤢 𞤲𞤣𞤫 𞤢𞤯𞤢 𞤴𞤵𞤱𞤵𞤣𞤫 𞤫 𞤼𞤮𞤭𞤤𞤫𞤼؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤱𞤢𞤤𞥆𞤵𞤣𞤫 𞤥𞤢 𞤲𞤣𞤫 𞤢𞤯𞤢 𞤴𞤵𞤱𞤵𞤣𞤫 𞤫 𞤧𞤵𞥅𞤣𞤵 𞤷𞤢𞤷𞥆𞤭𞤪𞤣𞤵؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 115,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤱𞤮𞥅𞤣𞤵𞤣𞤫 𞤣𞤭𞤤𞤣𞤮 𞤩𞤵𞤪𞤯𞤮 𞤥𞤢𞤱𞤯𞤵𞤣𞤫؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤱𞤮𞥅𞤣𞤵𞤣𞤫 𞥁𞤢𞤳𞤢𞤪𞤭 𞤬𞤫𞤱𞤲𞤣𞤮 𞤩𞤵𞤪𞤯𞤮 𞤥𞤢𞤱𞤯𞤵𞤣𞤫؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 116,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤸𞤢𞤪𞤢𞤥𞤫𞥅𞤣𞤫 𞤲𞤢𞥄𞤼𞤣𞤫 𞤷𞤤𞤵𞤦؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤸𞤢𞤪𞤢𞤥𞤫𞥅𞤣𞤫 𞤲𞤢𞥄𞤼𞤣𞤫 𞤲𞤮𞤳𞥆𞤵 𞤬𞤭𞤶𞤭𞤪𞤣𞤫 𞤶𞤫𞤥𞥆𞤢؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 117,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤱𞤢𞤯𞤵𞤣𞤫 𞤧𞤫𞤿 𞤯𞤵𞥅𞤯𞥆𞤵𞤥 𞤲𞤣𞤫𞤪 𞤲𞤴𞤢𞤤𞤢𞤱𞤥𞤢 𞤺𞤮𞥅𞤼𞤮؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤱𞤢𞤯𞤵𞤣𞤫 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭 𞤯𞤵𞥅𞤯𞥆𞤵𞤥 𞤲𞤣𞤫𞤪 𞤲𞤴𞤢𞤤𞤢𞤱𞤥𞤢 𞤺𞤮𞥅𞤼𞤮؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 118,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤱𞤮𞥅𞤣𞤵𞤣𞤫 𞤨𞤵𞤦𞤭𞤷 𞤸𞤢𞤭𞤪 𞤯𞤵𞥅𞤯𞥆𞤵𞤥؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤱𞤮𞥅𞤣𞤵𞤣𞤫 𞤺𞤢𞥄𞤧𞤢 𞥁𞤢𞤳𞤢𞤪𞤭 𞤱𞤢𞤤𞥆𞤢 𞤬𞤢𞤪𞤶𞤭 𞤯𞤵𞥅𞤯𞥆𞤵𞤥؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 119,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤱𞤮𞥅𞤣𞤵𞤣𞤫 𞤦𞤵𞤼𞥆 𞤩𞤵𞤪𞤯𞤮 𞤥𞤮𞤰𞥆𞤵𞤣𞤫؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤱𞤮𞥅𞤣𞤵𞤣𞤫 𞤩𞤢𞤤𞥆𞤭 𞤷𞤢𞤺𞥆𞤢𞤤 𞤩𞤵𞤪𞤯𞤭 𞤥𞤮𞤰𞥆𞤵𞤣𞤫؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 120,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤴𞤵𞤥𞥆𞤢 𞤫 𞤦𞤢𞥄𞤦𞤢 𞤥𞤵𞤥 𞤲𞤺𞤮𞤲𞤭 𞤧𞤭𞤦𞤤𞤭𞤲𞤺𞤧؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤴𞤵𞤥𞥆𞤢 𞤫 𞤦𞤢𞥄𞤦𞤢 𞤥𞤵𞤥 𞤲𞤺𞤮𞤲𞤭 𞤦𞤢𞤲𞥆𞤣𞤭𞤪𞤢𞥄𞤩𞤫؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 121,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤱𞤮𞥅𞤣𞤵𞤣𞤫 𞤥𞤵𞤧𞤭𞤷 𞤼𞤢𞤧𞤼𞤫 𞤩𞤵𞤪𞤯𞤮 𞤦𞤮𞤲𞤵𞤣𞤫؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤧𞤵𞤩𞤢𞥄𞤣𞤫 𞤺𞤭𞤥𞤫 𞤩𞤵𞤪𞤯𞤫 𞤦𞤮𞤲𞤵𞤣𞤫؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 122,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤱𞤮𞥅𞤣𞤵𞤣𞤫 𞤧𞤫𞤿𞤵𞤢𞤤 𞤣𞤴𞤧𞤬𞤵𞤲𞤷𞤼𞤭𞤮𞤲؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤱𞤮𞥅𞤣𞤵𞤣𞤫 𞤷𞤢𞤯𞤫𞥅𞤤𞤫 𞤫 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 123,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤱𞤢𞤯𞤵𞤣𞤫 𞤧𞤫𞤿 𞤫 𞤲𞤫𞤯𞥆𞤮 𞤥𞤮 𞤮 𞤴𞤭'𞤢𞤼𞤢𞥄 𞤥𞤮 𞤥𞤮𞤰𞥆𞤭؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤱𞤢𞤯𞤵𞤣𞤫 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭 𞤫 𞤲𞤫𞤯𞥆𞤮 𞤥𞤮 𞤮 𞤴𞤭'𞤢𞤼𞤢𞥄 𞤥𞤮 𞤥𞤮𞤰𞥆𞤭؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 124,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤱𞤢𞤯𞤵𞤣𞤫 𞤧𞤫𞤿 𞤫 𞤼𞤫𞤢𞤷𞤸𞤫𞤪 𞤲𞤺𞤢𞤥 𞤸𞤫𞤩𞤣𞤫 𞤺𞤪𞤢𞤣𞤫 𞤥𞤮𞤰𞥆𞤮؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤱𞤢𞤯𞤵𞤣𞤫 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭 𞤫 𞤫𞤳𞥆𞤭𞤼𞤭𞤲𞤮𞥅𞤱𞤮 𞤲𞤺𞤢𞤥 𞤸𞤫𞤩𞤣𞤫 𞤤𞤭𞤥𞤺𞤢𞤤 𞤥𞤮𞤰𞥆𞤢𞤤؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 125,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤸𞤫𞤩𞤵𞤣𞤫 𞤨𞤪𞤫𞤺𞤲𞤢𞤲𞤷𞤴 𞤥𞤮 𞤴𞤭𞤯𞤢𞥄𞤴 𞤱𞤢𞤤𞥆𞤢 𞤪𞤫𞤲𞥆𞤵𞤣𞤫 𞤲𞤫𞤯𞥆𞤮 𞤺𞤮𞤯𞥆𞤮 𞤼𞤢𞤱𞤢 𞤮 𞤴𞤭𞤯𞤢𞥄𞤴؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤸𞤫𞤩𞤵𞤣𞤫 𞤪𞤫𞥅𞤣𞤵 𞤼𞤢𞤱𞤢 𞤮 𞤴𞤭𞤯𞤢𞥄𞤴 𞤱𞤢𞤤𞥆𞤢 𞤪𞤫𞤲𞥆𞤵𞤣𞤫 𞤲𞤫𞤯𞥆𞤮 𞤺𞤮𞤯𞥆𞤮 𞤼𞤢𞤱𞤢 𞤮 𞤴𞤭𞤯𞤢𞥄𞤴؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 126,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤱𞤮𞥅𞤣𞤵𞤣𞤫 𞤪𞤫𞤢𞤤𞤭𞤼𞤴 𞥃𞤮𞤱 𞤥𞤵𞤥؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤱𞤮𞥅𞤣𞤵𞤣𞤫 𞤨𞤮𞤪𞤮𞤺𞤢𞤪𞤢𞤥 𞤼𞤫𞤤𞤫 𞤸𞤮𞤤𞥆𞤵𞤯𞤮 𞤲𞤺𞤵𞥅𞤪𞤲𞤣𞤢𞤥 𞤥𞤵𞤥؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 127,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤧𞤫𞥅𞤪𞤼𞤵𞤣𞤫 𞤫 𞤨𞤢𞤪𞤼𞤲𞤫𞤪 𞤥𞤵𞤥 𞤢𞤪𞤢𞤲𞤮؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤧𞤫𞥅𞤪𞤼𞤵𞤣𞤫 𞤫 𞤺𞤭𞤯𞤮 𞤥𞤵𞤥 𞤢𞤪𞤢𞤲𞤮؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 130,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤺𞤮𞤤𞥆𞤵𞤣𞤫 𞤫 𞤬𞤢𞤪𞤥؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤺𞤮𞤤𞥆𞤵𞤣𞤫 𞤫 𞤲𞤺𞤫𞤧𞤢؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 131,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤴𞤢𞤸𞤣𞤫 𞤷𞤤𞤵𞤦 𞤳𞤢𞤣𞤭 𞤸𞤮𞤼𞤮 𞤴𞤭𞤥𞤦𞤵𞤣𞤫؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤴𞤢𞤸𞤣𞤫 𞤲𞤮𞤳𞥆𞤵 𞤬𞤭𞤶𞤭𞤪𞤣𞤫 𞤶𞤫𞤥𞥆𞤢 𞤳𞤢𞤣𞤭 𞤸𞤮𞤼𞤮 𞤣𞤭𞤤𞥆𞤵𞤣𞤫 𞤩𞤢𞤲𞤣𞤵 𞤫 𞤺𞤭𞤥𞤮𞤤؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 133,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤱𞤢𞤪𞤼𞤵𞤣𞤫 𞤫 𞤫𞤿 𞤥𞤵𞤥؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤱𞤢𞤪𞤼𞤵𞤣𞤫 𞤫 𞤺𞤭𞤯𞤮 𞤥𞤵𞤥 𞤩𞤫𞤲𞥆𞤵𞤯𞤮؟"
     }
   ],
   "siguiente": [
     "ios",
-    "quienMasProbableFrases",
+    "preferencias",
     0
   ]
 }
