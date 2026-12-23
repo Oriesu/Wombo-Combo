@@ -125,6 +125,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           251
         ]
+      ],
+      "equipos": [
+        [
+          0,
+          59
+        ]
       ]
     },
     "non_ios": {}
@@ -955,12 +961,33 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 251,
       "original": "Megszívtad: csinálj #### négyütemű fekvőtámaszt",
       "propuesta": "Megszívtad: csinálj #### négyütemű fekvőtámaszt."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "equipos",
+      "indice": 4,
+      "original": "----, egy percig figyeld meg jól az ellenfél ruháját. Ezután menj ki, miközben ők 6 kérdést készítenek a szettjükről. Ha legalább 3-ra jól válaszolsz, a csapatod nyer.",
+      "propuesta": "----, egy percig figyeld meg jól az ellenfél ruházatát. Ezután menj ki, miközben ők 6 kérdést készítenek a ruháikról. Ha legalább 3-ra jól válaszolsz, a csapatod nyer."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "equipos",
+      "indice": 48,
+      "original": "Mindkét csapat küldjön ki egy képviselőt a szobából. Ezután mindkét csapat rejtsen el 3 tárgyat a saját játékosain. A bekötött szemű képviselőknek 2 percük van megtalálni az ellenfél tárgyait.",
+      "propuesta": "Mindkét csapat küldjön ki egy képviselőt a szobából. Ezután mindkét csapat rejtsen el 3 tárgyat a saját játékosain. A bekötött szemű képviselőknek 2 percük van megtalálni az ellenfél tárgyait. Amelyik csapat többet talál, nyer."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "equipos",
+      "indice": 49,
+      "original": "Mindkét csapat válassza ki a legjobb combú játékost. 20 másodperces guggolóverseny következik.",
+      "propuesta": "Mindkét csapat válassza ki a legjobb combú játékost. Az a csapat nyer, amelyiknek a képviselője 20 másodperc alatt több guggolást végez."
     }
   ],
   "siguiente": [
     "ios",
     "equipos",
-    0
+    60
   ]
 }
 <!-- AUDIT-END -->
