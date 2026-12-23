@@ -174,7 +174,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          179
+          239
         ]
       ]
     },
@@ -1482,12 +1482,40 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 178,
       "original": "Met monētu. Ģerbonis: novelc vienu apģērba gabalu. Cipars: liec paša izvēlētam spēlētājam novilkt vienu.",
       "propuesta": "Met monētu. Ģerbonis: novelc vienu apģērba gabalu. Cipars: novelc vienu apģērba gabalu paša izvēlētam spēlētājam."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "retos",
+      "indice": 191,
+      "original": "Skaties ---- acīs un pamīšus sakiet savas labākās pieciršanas frāzes. Kurš pirmais iesmejas vai paliek bez idejām, zaudē.",
+      "propuesta": "Skaties ---- acīs un pamīšus sakiet savas labākās reggaetona dziedātāju pieciršanas frāzes. Kurš pirmais iesmejas vai paliek bez idejām, zaudē."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "retos",
+      "indice": 201,
+      "original": "Nodejo erotisku deju spēlētājam pa labi.",
+      "propuesta": "Dejo ar spēlētāju pa labi, seksīgi berzējoties gar viņu reggaetona ritmā."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "retos",
+      "indice": 217,
+      "original": "Ļauj citam spēlētājam tev iepļaukāt.",
+      "propuesta": "Ļauj citam spēlētājam iesist tev pļauku."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "retos",
+      "indice": 236,
+      "original": "Dungo spēlētājam pa labi vienu dziesmu, izmantojot tikai “la-la”. Ja uzmin, tagad ir viņa kārta dungot.",
+      "propuesta": "Dungo spēlētājam pa labi vienu dziesmu, izmantojot tikai skaņu «ka». Ja uzmin, tagad ir viņa kārta dungot."
     }
   ],
   "siguiente": [
     "ios",
     "retos",
-    180
+    240
   ]
 }
 <!-- AUDIT-END -->
