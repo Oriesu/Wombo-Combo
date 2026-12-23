@@ -131,6 +131,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           113
         ]
+      ],
+      "yoNuncaFrases": [
+        [
+          0,
+          99
+        ]
       ]
     },
     "non_ios": {}
@@ -1955,12 +1961,166 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 110,
       "original": "Pelukan grup! Apa yang terjadi di game tetap di game.",
       "propuesta": "Pelukan bareng! Apa yang terjadi di permainan ini tetap di sini."
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 11,
+      "original": "Aku nggak pernah baru selesai sarapan nasi uduk saat orang lain sudah mulai menjalani hari",
+      "propuesta": "Aku belum pernah mengakhiri malam nongkrong dengan sarapan nasi uduk saat orang lain baru mulai menjalani hari"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 13,
+      "original": "Aku belum pernah camping di gunung",
+      "propuesta": "Aku belum pernah berkemah di gunung"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 14,
+      "original": "Aku nggak pernah asal menerima cookies tanpa tahu sebenarnya aku menyetujui apa",
+      "propuesta": "Aku nggak pernah asal menerima kuki situs web tanpa tahu sebenarnya aku menyetujui apa"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 26,
+      "original": "Aku nggak pernah membesarkan font atau margin supaya tugas kelihatan lebih panjang",
+      "propuesta": "Aku nggak pernah membesarkan ukuran huruf atau batas halaman supaya tugas kelihatan lebih panjang"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 30,
+      "original": "Aku belum pernah minum lebih dari 5 cocktail dalam satu malam",
+      "propuesta": "Aku belum pernah minum lebih dari 5 koktail dalam satu malam"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 31,
+      "original": "Aku belum pernah minum flaming shot",
+      "propuesta": "Aku belum pernah menenggak minuman keras yang sedang menyala"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 35,
+      "original": "Aku belum pernah cari tips flirting di internet",
+      "propuesta": "Aku belum pernah cari kiat merayu orang di internet"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 36,
+      "original": "Aku nggak pernah mencari ending serial sebelum selesai menontonnya",
+      "propuesta": "Aku nggak pernah mencari akhir cerita serial sebelum selesai menontonnya"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 38,
+      "original": "Aku belum pernah cari tips di internet soal cara oral yang lebih baik",
+      "propuesta": "Aku belum pernah cari kiat di internet soal cara melakukan seks oral yang lebih baik"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 39,
+      "original": "Aku belum pernah Google namaku sendiri",
+      "propuesta": "Aku belum pernah mencari namaku sendiri di Google"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 55,
+      "original": "Aku nggak pernah makan malam yang menyedihkan cuma karena malas masak",
+      "propuesta": "Aku nggak pernah makan malam dengan makanan ala kadarnya yang menyedihkan cuma karena malas masak"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 65,
+      "original": "Aku belum pernah membeli atau mencoba mendapatkan alkohol saat masih di bawah umur",
+      "propuesta": "Aku belum pernah membeli alkohol saat masih di bawah umur"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 66,
+      "original": "Aku belum pernah membeli sesuatu di sex shop",
+      "propuesta": "Aku belum pernah membeli sesuatu di toko perlengkapan seks"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 68,
+      "original": "Aku nggak pernah beli baju olahraga dengan niat lebih besar buat dipakai nongkrong daripada olahraga",
+      "propuesta": "Aku nggak pernah beli baju olahraga yang lebih sering kupakai buat nongkrong daripada olahraga"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 71,
+      "original": "Aku belum pernah melihat stripper secara langsung",
+      "propuesta": "Aku belum pernah bertemu penari telanjang secara langsung"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 72,
+      "original": "Aku belum pernah benar-benar menghitung berapa orang yang pernah ku-hook up",
+      "propuesta": "Aku belum pernah menghitung berapa orang yang pernah bermesraan denganku"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 79,
+      "original": "Aku belum pernah curiga kena IMS",
+      "propuesta": "Aku belum pernah curiga kena infeksi menular seksual"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 82,
+      "original": "Aku nggak pernah mengkritik selera musik orang lain padahal playlist-ku sendiri penuh lagu sampah",
+      "propuesta": "Aku nggak pernah mengkritik selera musik orang lain padahal daftar putarku sendiri penuh lagu sampah"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 86,
+      "original": "Aku belum pernah nggak sengaja nge-like foto lama saat stalk seseorang",
+      "propuesta": "Aku belum pernah nggak sengaja menyukai foto lama saat kepoin akun seseorang diam-diam"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 89,
+      "original": "Aku belum pernah melakukan rim job",
+      "propuesta": "Aku belum pernah menjilat anus seseorang"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 91,
+      "original": "Aku nggak pernah muter-muter cari parkir cuma demi menghemat sekitar Rp30.000",
+      "propuesta": "Aku nggak pernah muter-muter cari parkir gratis cuma demi menghemat sekitar Rp37.000"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 92,
+      "original": "Aku nggak pernah punya utang kurang dari Rp30.000 sambil diam-diam berharap orangnya lupa",
+      "propuesta": "Aku nggak pernah punya utang kurang dari Rp37.000 sambil diam-diam berharap orangnya lupa"
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    0
+    100
   ]
 }
 <!-- AUDIT-END -->
