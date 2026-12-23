@@ -250,6 +250,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           720
         ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
       ]
     }
   },
@@ -10725,11 +10731,2111 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 707,
       "original": "Мен эч качан эксим менен секс кылган эмесмин",
       "propuesta": "Мен эч качан мурунку сүйүктүүм менен секс кылган эмесмин"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 0,
+      "original": "бир",
+      "propuesta": "бал аары"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 1,
+      "original": "ак",
+      "propuesta": "пальто"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 2,
+      "original": "ит",
+      "propuesta": "тик аска"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 3,
+      "original": "торгой",
+      "propuesta": "аккордеон"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 4,
+      "original": "аары",
+      "propuesta": "актёр"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 5,
+      "original": "алма",
+      "propuesta": "акварель"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 6,
+      "original": "картошка",
+      "propuesta": "ДНК"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 7,
+      "original": "нан",
+      "propuesta": "суу"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 8,
+      "original": "эне",
+      "propuesta": "бүркүт"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 9,
+      "original": "баш",
+      "propuesta": "сарымсак"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 10,
+      "original": "үй",
+      "propuesta": "килем"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 11,
+      "original": "компьютер",
+      "propuesta": "колдонмо"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 12,
+      "original": "мектеп",
+      "propuesta": "тыйын чычкан"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 13,
+      "original": "автобус",
+      "propuesta": "арфа"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 14,
+      "original": "дарыгер",
+      "propuesta": "архитектор"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 15,
+      "original": "көйнөк",
+      "propuesta": "риф"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 16,
+      "original": "футбол",
+      "propuesta": "күрүч"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 17,
+      "original": "китеп",
+      "propuesta": "чаң соргуч"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 18,
+      "original": "таң",
+      "propuesta": "космонавт"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 19,
+      "original": "күн нуру",
+      "propuesta": "астроном"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 20,
+      "original": "нооруз",
+      "propuesta": "жеңил атлетика"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 21,
+      "original": "баруу",
+      "propuesta": "атом"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 22,
+      "original": "чоң",
+      "propuesta": "кулакчын"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 23,
+      "original": "музыка",
+      "propuesta": "автобус"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 24,
+      "original": "үч",
+      "propuesta": "төө куш"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 25,
+      "original": "кызыл",
+      "propuesta": "учак"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 26,
+      "original": "жылкы",
+      "propuesta": "бактерия"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 27,
+      "original": "карга",
+      "propuesta": "булуң"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 28,
+      "original": "кумурска",
+      "propuesta": "бийчи"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 29,
+      "original": "банан",
+      "propuesta": "балет"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 30,
+      "original": "сабиз",
+      "propuesta": "гандбол"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 31,
+      "original": "боорсок",
+      "propuesta": "кайык"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 32,
+      "original": "чоң ата",
+      "propuesta": "барабан топтому"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 33,
+      "original": "көз",
+      "propuesta": "аккумулятор"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 34,
+      "original": "эшик",
+      "propuesta": "бейсбол"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 35,
+      "original": "уюлдук телефон",
+      "propuesta": "китепкана"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 36,
+      "original": "университет",
+      "propuesta": "велосипед"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 37,
+      "original": "поезд",
+      "propuesta": "өрт өчүрүүчү"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 38,
+      "original": "мугалим",
+      "propuesta": "токой"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 39,
+      "original": "футболка",
+      "propuesta": "өтүк"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 40,
+      "original": "волейбол",
+      "propuesta": "бокс"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 41,
+      "original": "калем",
+      "propuesta": "моюн орогуч"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 42,
+      "original": "күн",
+      "propuesta": "жылкы"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 43,
+      "original": "жылдыз",
+      "propuesta": "кактус"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 44,
+      "original": "туулган күн",
+      "propuesta": "кофе"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 45,
+      "original": "отуруу",
+      "propuesta": "байпак"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 46,
+      "original": "жаңы",
+      "propuesta": "керебет"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 47,
+      "original": "сүрөт өнөрү",
+      "propuesta": "хамелеон"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 48,
+      "original": "беш",
+      "propuesta": "фотоаппарат"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 49,
+      "original": "жашыл",
+      "propuesta": "жүк ташуучу машина"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 50,
+      "original": "уй",
+      "propuesta": "футболка"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 51,
+      "original": "көгүчкөн",
+      "propuesta": "краб"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 52,
+      "original": "көпөлөк",
+      "propuesta": "кенгуру"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 53,
+      "original": "апельсин",
+      "propuesta": "каноэ"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 54,
+      "original": "помидор",
+      "propuesta": "капучино"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 55,
+      "original": "эт",
+      "propuesta": "үлүл"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 56,
+      "original": "ага",
+      "propuesta": "жыгач уста"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 57,
+      "original": "мурун",
+      "propuesta": "шаркыратма"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 58,
+      "original": "үстөл",
+      "propuesta": "сепил"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 59,
+      "original": "клавиатура",
+      "propuesta": "шоколад"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 60,
+      "original": "дүкөн",
+      "propuesta": "ысык шоколад"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 61,
+      "original": "велосипед",
+      "propuesta": "жамынгыч плащ"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 62,
+      "original": "милиционер",
+      "propuesta": "велоспорт"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 63,
+      "original": "шым",
+      "propuesta": "бугу"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 64,
+      "original": "теннис",
+      "propuesta": "кинотеатр"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 65,
+      "original": "өчүргүч",
+      "propuesta": "кур"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 66,
+      "original": "бүгүн",
+      "propuesta": "сабак"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 67,
+      "original": "асман",
+      "propuesta": "унаа"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 68,
+      "original": "курман айт",
+      "propuesta": "ашпозчу"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 69,
+      "original": "уктоо",
+      "propuesta": "кокос"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 70,
+      "original": "жакшы",
+      "propuesta": "ракета"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 71,
+      "original": "кино",
+      "propuesta": "диван жаздыгы"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 72,
+      "original": "жети",
+      "propuesta": "кола"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 73,
+      "original": "күрөң",
+      "propuesta": "мектеп"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 74,
+      "original": "кой",
+      "propuesta": "комикс"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 75,
+      "original": "бүркүт",
+      "propuesta": "комод"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 76,
+      "original": "чиркей",
+      "propuesta": "циркуль"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 77,
+      "original": "лимон",
+      "propuesta": "концерт"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 78,
+      "original": "пияз",
+      "propuesta": "оюн приставкасы"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 79,
+      "original": "шорпо",
+      "propuesta": "сырсөз"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 80,
+      "original": "эже",
+      "propuesta": "электрондук кат"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 81,
+      "original": "тиш",
+      "propuesta": "парда"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 82,
+      "original": "керебет",
+      "propuesta": "крокет"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 83,
+      "original": "принтер",
+      "propuesta": "дептер"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 84,
+      "original": "оорукана",
+      "propuesta": "кашык"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 85,
+      "original": "мотоцикл",
+      "propuesta": "үңкүр"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 86,
+      "original": "дыйкан",
+      "propuesta": "туулган күн"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 87,
+      "original": "юбка",
+      "propuesta": "дельфин"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 88,
+      "original": "хоккей",
+      "propuesta": "тиш доктур"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 89,
+      "original": "такта",
+      "propuesta": "чөл"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 90,
+      "original": "кечээ",
+      "propuesta": "коштошуу"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 91,
+      "original": "аба",
+      "propuesta": "сөздүк"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 92,
+      "original": "рождество",
+      "propuesta": "диплом"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 93,
+      "original": "жеш",
+      "propuesta": "пончик"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 94,
+      "original": "ысык",
+      "propuesta": "ажыдаар"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 95,
+      "original": "комуз",
+      "propuesta": "дрон"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 96,
+      "original": "тогуз",
+      "propuesta": "душ"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 97,
+      "original": "күлгүн",
+      "propuesta": "кум дөбө"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 98,
+      "original": "төө",
+      "propuesta": "күн тутулуу"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 99,
+      "original": "ителги",
+      "propuesta": "пил"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 100,
+      "original": "таракан",
+      "propuesta": "салат"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 101,
+      "original": "жүзүм",
+      "propuesta": "аскага чыгуу"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 102,
+      "original": "ашкабак",
+      "propuesta": "чаян"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 103,
+      "original": "палоо",
+      "propuesta": "жазуу үстөлү"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 104,
+      "original": "уул",
+      "propuesta": "фехтование"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 105,
+      "original": "эрин",
+      "propuesta": "спагетти"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 106,
+      "original": "жаздык",
+      "propuesta": "күзгү"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 107,
+      "original": "интернет",
+      "propuesta": "лыжа"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 108,
+      "original": "дарыкана",
+      "propuesta": "темир жол бекети"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 109,
+      "original": "учак",
+      "propuesta": "стадион"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 110,
+      "original": "жыгач уста",
+      "propuesta": "текче"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 111,
+      "original": "чапан",
+      "propuesta": "экзамен"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 112,
+      "original": "бокс",
+      "propuesta": "арбак"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 113,
+      "original": "ак такта",
+      "propuesta": "дарыкана"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 114,
+      "original": "азыр",
+      "propuesta": "жарманке"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 115,
+      "original": "от",
+      "propuesta": "фламинго"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 116,
+      "original": "той",
+      "propuesta": "флан"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 117,
+      "original": "көрүү",
+      "propuesta": "флейта"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 118,
+      "original": "узун",
+      "propuesta": "фотосүрөт"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 119,
+      "original": "чоор",
+      "propuesta": "фотограф"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 120,
+      "original": "он бир",
+      "propuesta": "ашкана раковинасы"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 121,
+      "original": "кызгылт сары",
+      "propuesta": "кулпунай"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 122,
+      "original": "арстан",
+      "propuesta": "жаназа"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 123,
+      "original": "каз",
+      "propuesta": "фургон"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 124,
+      "original": "жөргөмүш",
+      "propuesta": "футбол"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 125,
+      "original": "анар",
+      "propuesta": "печенье"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 126,
+      "original": "капуста",
+      "propuesta": "тоок"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 127,
+      "original": "бешбармак",
+      "propuesta": "креветка"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 128,
+      "original": "бала",
+      "propuesta": "мышык"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 129,
+      "original": "каш",
+      "propuesta": "муздак помидор шорпосу"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 130,
+      "original": "ашкана",
+      "propuesta": "машыгуу залы"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 131,
+      "original": "вебсайт",
+      "propuesta": "мөңгү"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 132,
+      "original": "сейил бак",
+      "propuesta": "бүтүрүү кечеси"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 133,
+      "original": "кеме",
+      "propuesta": "муздуу суусундук"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 134,
+      "original": "ашпозчу",
+      "propuesta": "мөндүр"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 135,
+      "original": "куртка",
+      "propuesta": "кран"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 136,
+      "original": "дзюдо",
+      "propuesta": "кара чегиртке"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 137,
+      "original": "экзамен",
+      "propuesta": "мээлей"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 138,
+      "original": "апта",
+      "propuesta": "гитара"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 139,
+      "original": "таш",
+      "propuesta": "гамбургер"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 140,
+      "original": "салт",
+      "propuesta": "балмуздак"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 141,
+      "original": "окуу",
+      "propuesta": "бегемот"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 142,
+      "original": "бийик",
+      "propuesta": "хоккей"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 143,
+      "original": "гитара",
+      "propuesta": "кумурска"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 144,
+      "original": "он үч",
+      "propuesta": "меш"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 145,
+      "original": "алтын түстүү",
+      "propuesta": "оорукана"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 146,
+      "original": "илбирс",
+      "propuesta": "мейманкана"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 147,
+      "original": "тоок",
+      "propuesta": "магнит"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 148,
+      "original": "чегиртке",
+      "propuesta": "принтер"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 149,
+      "original": "дарбыз",
+      "propuesta": "чөп чай"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 150,
+      "original": "баклажан",
+      "propuesta": "арал"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 151,
+      "original": "казы",
+      "propuesta": "каман"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 152,
+      "original": "күйөө",
+      "propuesta": "ветчина"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 153,
+      "original": "кол",
+      "propuesta": "багбан"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 154,
+      "original": "жуунучу бөлмө",
+      "propuesta": "жираф"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 155,
+      "original": "электрондук почта",
+      "propuesta": "дзюдо"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 156,
+      "original": "шаар",
+      "propuesta": "сот"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 157,
+      "original": "такси",
+      "propuesta": "киви"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 158,
+      "original": "жазуучу",
+      "propuesta": "лаборатория"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 159,
+      "original": "жемпир",
+      "propuesta": "лампа"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 160,
+      "original": "күрөш",
+      "propuesta": "карандаш"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 161,
+      "original": "сабак",
+      "propuesta": "кир жуугуч машина"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 162,
+      "original": "жыл",
+      "propuesta": "сүт"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 163,
+      "original": "жамгыр",
+      "propuesta": "арстан"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 164,
+      "original": "бата",
+      "propuesta": "китеп"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 165,
+      "original": "сүйлөө",
+      "propuesta": "коён"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 166,
+      "original": "оор",
+      "propuesta": "лимон"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 167,
+      "original": "пианино",
+      "propuesta": "лимонад"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 168,
+      "original": "он беш",
+      "propuesta": "жамгыр"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 169,
+      "original": "ачык көк",
+      "propuesta": "тоту куш"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 170,
+      "original": "аюу",
+      "propuesta": "жаркырак коңуз"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 171,
+      "original": "короз",
+      "propuesta": "ай"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 172,
+      "original": "курт",
+      "propuesta": "алма"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 173,
+      "original": "кулпунай",
+      "propuesta": "карта"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 174,
+      "original": "ачуу калемпир",
+      "propuesta": "көпөлөк"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 175,
+      "original": "жал",
+      "propuesta": "дарыгер"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 176,
+      "original": "келин",
+      "propuesta": "медуза"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 177,
+      "original": "манжа",
+      "propuesta": "мидия"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 178,
+      "original": "балкон",
+      "propuesta": "коон"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 179,
+      "original": "сыр сөз",
+      "propuesta": "флешка"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 180,
+      "original": "кыштак",
+      "propuesta": "базар"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 181,
+      "original": "жүк ташуучу унаа",
+      "propuesta": "микрофон"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 182,
+      "original": "актёр",
+      "propuesta": "микроскоп"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 183,
+      "original": "өтүк",
+      "propuesta": "бал"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 184,
+      "original": "көк бөрү",
+      "propuesta": "рюкзак"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 185,
+      "original": "суроо",
+      "propuesta": "мокка"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 186,
+      "original": "секунд",
+      "propuesta": "скейтборд"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 187,
+      "original": "жарык",
+      "propuesta": "тоо"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 188,
+      "original": "дуба",
+      "propuesta": "чиркей"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 189,
+      "original": "берүү",
+      "propuesta": "телефон"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 190,
+      "original": "таттуу",
+      "propuesta": "жарганат"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 191,
+      "original": "барабан",
+      "propuesta": "музей"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 192,
+      "original": "он жети",
+      "propuesta": "апельсин"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 193,
+      "original": "ачык жашыл",
+      "propuesta": "сүзүү"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 194,
+      "original": "карышкыр",
+      "propuesta": "космос кемеси"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 195,
+      "original": "ак куу",
+      "propuesta": "Рождество"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 196,
+      "original": "ийнелик",
+      "propuesta": "муздаткыч"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 197,
+      "original": "карагат",
+      "propuesta": "туман"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 198,
+      "original": "буурчак",
+      "propuesta": "кар"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 199,
+      "original": "кымыз",
+      "propuesta": "океан"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 200,
+      "original": "небере",
+      "propuesta": "опера"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 201,
+      "original": "алакан",
+      "propuesta": "компьютер"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 202,
+      "original": "күзгү",
+      "propuesta": "аюу"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 203,
+      "original": "камера",
+      "propuesta": "палоо"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 204,
+      "original": "өлкө",
+      "propuesta": "пальма"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 205,
+      "original": "трактор",
+      "propuesta": "нан"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 206,
+      "original": "бийчи",
+      "propuesta": "нан бышыруучу жай"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 207,
+      "original": "бут кийим",
+      "propuesta": "наабайчы"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 208,
+      "original": "шахмат",
+      "propuesta": "панда"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 209,
+      "original": "маселе",
+      "propuesta": "экран"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 210,
+      "original": "дүйшөмбү",
+      "propuesta": "шым"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 211,
+      "original": "күн күркүрөө",
+      "propuesta": "саз"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 212,
+      "original": "белек",
+      "propuesta": "парк"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 213,
+      "original": "сатып алуу",
+      "propuesta": "картошка"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 214,
+      "original": "ачуу даам",
+      "propuesta": "сөйкө"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 215,
+      "original": "обон",
+      "propuesta": "бадыраң"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 216,
+      "original": "он тогуз",
+      "propuesta": "журналист"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 217,
+      "original": "кара көк",
+      "propuesta": "ит"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 218,
+      "original": "коён",
+      "propuesta": "клоун балык"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 219,
+      "original": "турна",
+      "propuesta": "пианино"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 220,
+      "original": "сүлүк",
+      "propuesta": "пингвин"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 221,
+      "original": "өрүк",
+      "propuesta": "карагай"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 222,
+      "original": "маш",
+      "propuesta": "сүрөтчү"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 223,
+      "original": "айран",
+      "propuesta": "каракчы"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 224,
+      "original": "кайын ата",
+      "propuesta": "такта"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 225,
+      "original": "чыканак",
+      "propuesta": "пицца"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 226,
+      "original": "дубал",
+      "propuesta": "планета"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 227,
+      "original": "кулакчын",
+      "propuesta": "банан"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 228,
+      "original": "көчө",
+      "propuesta": "пляж"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 229,
+      "original": "джип",
+      "propuesta": "аянт"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 230,
+      "original": "судья",
+      "propuesta": "милиционер"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 231,
+      "original": "байпак",
+      "propuesta": "шалбаа"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 232,
+      "original": "тогуз коргоол",
+      "propuesta": "мугалим"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 233,
+      "original": "жомок",
+      "propuesta": "эшик"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 234,
+      "original": "шаршемби",
+      "propuesta": "порт"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 235,
+      "original": "булут",
+      "propuesta": "бүргө"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 236,
+      "original": "бешик той",
+      "propuesta": "осьминог"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 237,
+      "original": "күлүү",
+      "propuesta": "билерик"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 238,
+      "original": "таза",
+      "propuesta": "сыр"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 239,
+      "original": "сахна",
+      "propuesta": "тамыр"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 240,
+      "original": "отуз",
+      "propuesta": "компьютер чычканы"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 241,
+      "original": "сүрөт боёгу",
+      "propuesta": "танапис"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 242,
+      "original": "кирпи",
+      "propuesta": "сызгыч"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 243,
+      "original": "үкү",
+      "propuesta": "саат"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 244,
+      "original": "бал аары",
+      "propuesta": "ресторан"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 245,
+      "original": "кара өрүк",
+      "propuesta": "портрет"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 246,
+      "original": "жүгөрү",
+      "propuesta": "падыша"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 247,
+      "original": "сүт",
+      "propuesta": "дарыя"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 248,
+      "original": "таяке",
+      "propuesta": "эмен"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 249,
+      "original": "ийин",
+      "propuesta": "робот"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 250,
+      "original": "пол",
+      "propuesta": "роза"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 251,
+      "original": "микрофон",
+      "propuesta": "фломастер"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 252,
+      "original": "көпүрө",
+      "propuesta": "роутер"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 253,
+      "original": "тез жардам унаасы",
+      "propuesta": "регби"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 254,
+      "original": "инженер",
+      "propuesta": "шейшеп"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 255,
+      "original": "мээлей",
+      "propuesta": "сосиска"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 256,
+      "original": "чуркоо",
+      "propuesta": "лосось"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 257,
+      "original": "роман",
+      "propuesta": "сардина"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 258,
+      "original": "жума",
+      "propuesta": "таба"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 259,
+      "original": "бороон",
+      "propuesta": "урук"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 260,
+      "original": "комуз чертүү",
+      "propuesta": "диван"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 261,
+      "original": "ойноо",
+      "propuesta": "калпак"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 262,
+      "original": "сулуу",
+      "propuesta": "шорпо"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 263,
+      "original": "өнөрпоз",
+      "propuesta": "суу астындагы кеме"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 264,
+      "original": "элүү",
+      "propuesta": "комикс супербаатыры"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 265,
+      "original": "түс",
+      "propuesta": "сёрфинг"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 266,
+      "original": "чычкан",
+      "propuesta": "суши"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 267,
+      "original": "тоңкулдак",
+      "propuesta": "табуретка"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 268,
+      "original": "чымын-чиркей",
+      "propuesta": "тако"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 269,
+      "original": "киви",
+      "propuesta": "торт"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 270,
+      "original": "сулу",
+      "propuesta": "такси"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 271,
+      "original": "быштак",
+      "propuesta": "аркан жол"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 272,
+      "original": "карындаш",
+      "propuesta": "кир кургаткыч"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 273,
+      "original": "арка",
+      "propuesta": "теннис"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 274,
+      "original": "кулпу",
+      "propuesta": "термометр"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 275,
+      "original": "кубаттагыч",
+      "propuesta": "казына"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 276,
+      "original": "банк",
+      "propuesta": "акула"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 277,
+      "original": "суу астындагы кайык",
+      "propuesta": "помидор"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 278,
+      "original": "окумуштуу",
+      "propuesta": "тоник"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 279,
+      "original": "шляпа",
+      "propuesta": "омлет"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 280,
+      "original": "сууда сүзүү",
+      "propuesta": "таш бака"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 281,
+      "original": "тарых",
+      "propuesta": "трактор"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 282,
+      "original": "жекшемби",
+      "propuesta": "үч жалбырактуу беде"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 283,
+      "original": "океан",
+      "propuesta": "поезд"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 284,
+      "original": "чачыла",
+      "propuesta": "сурнай"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 285,
+      "original": "баштоо",
+      "propuesta": "жүзүм"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 286,
+      "original": "чын",
+      "propuesta": "уй"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 287,
+      "original": "спектакль",
+      "propuesta": "жел кайык"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 288,
+      "original": "жетимиш",
+      "propuesta": "терезе"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 289,
+      "original": "ак боз",
+      "propuesta": "көйнөк"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 290,
+      "original": "маймыл",
+      "propuesta": "ветеринар"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 291,
+      "original": "тоту куш",
+      "propuesta": "видео оюн"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 292,
+      "original": "жумуртка курту",
+      "propuesta": "скрипка"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 293,
+      "original": "авокадо",
+      "propuesta": "жанар тоо"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 294,
+      "original": "күрүч",
+      "propuesta": "сабиз"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 295,
+      "original": "май",
+      "propuesta": "бут кийим"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 296,
+      "original": "дос",
+      "propuesta": "зоопарк"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 297,
+      "original": "көкүрөк",
+      "propuesta": "түлкү"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 298,
+      "original": "чырак",
+      "propuesta": "сабо"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "impostorComunes",
+      "indice": 299,
+      "original": "телевизор",
+      "propuesta": "шире"
     }
   ],
   "siguiente": [
     "non_ios",
-    "impostorComunes",
+    "impostorSimilares",
     0
   ]
 }
