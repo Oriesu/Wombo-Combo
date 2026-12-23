@@ -494,13 +494,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_is.json",
       "lista": "challenges123",
-      "indice": 227,
-      "original": "Nefndu 3 viðbrögð ef makinn gefur þér strap-on.",
-      "propuesta": "Nefndu 3 viðbrögð ef makinn gefur þér óladildó."
-    },
-    {
-      "ruta": "ios/game_data_is.json",
-      "lista": "challenges123",
       "indice": 234,
       "original": "Nefndu 3 hluti sem eru raunverulegri en brjóst í raunveruleikaþáttum.",
       "propuesta": "Nefndu 3 hluti sem eru raunverulegri en gervibrjóst í stefnumótaþætti."
@@ -1627,13 +1620,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     },
     {
       "ruta": "ios/game_data_is.json",
-      "lista": "equipos",
-      "indice": 107,
-      "original": "Hver hefur stillt vekjaraklukkuna fyrst á morgun? Lið viðkomandi tapar umferðinni.",
-      "propuesta": "Hver er með vekjaraklukkuna stillta á elsta tímann á morgun? Lið viðkomandi tapar umferðinni."
-    },
-    {
-      "ruta": "ios/game_data_is.json",
       "lista": "yoNuncaFrases",
       "indice": 12,
       "original": "Ég hef aldrei endað á lögreglustöð eftir djamm.",
@@ -2559,13 +2545,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "non_ios/game_data_is.json",
       "lista": "rules",
-      "indice": 13,
-      "original": "Þú ert opinberi drykkjumaður hópsins: í hvert skipti sem röðin kemur að þér drekkurðu 1 sopa og lætur einhvern annan drekka 1.",
-      "propuesta": "Þú ert opinberi fyllibytta hópsins: í hvert skipti sem röðin kemur að þér drekkurðu 1 sopa og lætur einhvern annan drekka 1 sopa."
-    },
-    {
-      "ruta": "non_ios/game_data_is.json",
-      "lista": "rules",
       "indice": 15,
       "original": "Skatturinn kallar: hver leikmaður tekur af sér eina flík og er án hennar út leikinn.",
       "propuesta": "Skatturinn hefur fundið upp nýtt gjald: hver leikmaður tekur af sér eina flík og er án hennar út leikinn."
@@ -2576,13 +2555,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 19,
       "original": "Enginn má snerta símann sinn nema til að spila Wombo Combo eða leysa verkefni. Sá fyrsti sem gerir það drekkur 3 sopa.",
       "propuesta": "Enginn má snerta símann sinn nema til að spila Wombo Combo eða leysa verkefni. Sá fyrsti sem brýtur regluna drekkur 3 sopa."
-    },
-    {
-      "ruta": "non_ios/game_data_is.json",
-      "lista": "rules",
-      "indice": 22,
-      "original": "Þú mátt ekki nota annan helming líkamans: lokaðu öðru auganu og ekki nota handlegg eða fót sömu megin út leikinn.",
-      "propuesta": "Þú mátt ekki nota aðra hlið líkamans: hyljið annað augað og notaðu hvorki handlegg né fót sömu megin út leikinn."
     },
     {
       "ruta": "non_ios/game_data_is.json",
@@ -2856,13 +2828,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 222,
       "original": "Nefndu 3 ástæður fyrir því að fara í raunveruleikaþátt þegar þú ert á lausu.",
       "propuesta": "Nefndu 3 ástæður fyrir því að fara í raunveruleikaþátt og þykjast vera á lausu."
-    },
-    {
-      "ruta": "non_ios/game_data_is.json",
-      "lista": "challenges123",
-      "indice": 227,
-      "original": "Nefndu 3 viðbrögð ef makinn gefur þér strap-on.",
-      "propuesta": "Nefndu 3 viðbrögð ef makinn gefur þér óladildó."
     },
     {
       "ruta": "non_ios/game_data_is.json",
@@ -5607,6 +5572,41 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 287,
       "original": "Katamaran",
       "propuesta": "Tvíbytnubátur"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "equipos",
+      "indice": 88,
+      "original": "Til hamingju með snillinginn sem stakk upp á þessum leik! Liðið þitt vinnur þessa umferð sjálfkrafa.",
+      "propuesta": "Til hamingju með snillinginn sem stakk upp á þessum leik. Lið viðkomandi vinnur umferðina sjálfkrafa."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "equipos",
+      "indice": 107,
+      "original": "Hver hefur stillt vekjaraklukkuna fyrst á morgun? Lið viðkomandi tapar umferðinni.",
+      "propuesta": "Hver er með vekjaraklukkuna stillta á allra fyrsta tímann á morgun? Lið viðkomandi tapar umferðinni."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "retos",
+      "indice": 236,
+      "original": "Raulaðu lag fyrir leikmanninn hægra megin með bara „la-la“. Ef viðkomandi giskar rétt á hann að raula næsta lag.",
+      "propuesta": "Raulaðu lag fyrir leikmanninn hægra megin með því að segja bara „ka“. Ef viðkomandi giskar rétt á hann að raula næsta lag."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "rules",
+      "indice": 13,
+      "original": "Þú ert opinberi drykkjumaður hópsins: í hvert skipti sem röðin kemur að þér drekkurðu 1 sopa og lætur einhvern annan drekka 1.",
+      "propuesta": "Þú ert opinber fyllibytta hópsins: í hvert skipti sem röðin kemur að þér drekkurðu 1 sopa og lætur einhvern annan drekka 1 sopa."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "rules",
+      "indice": 22,
+      "original": "Þú mátt ekki nota annan helming líkamans: lokaðu öðru auganu og ekki nota handlegg eða fót sömu megin út leikinn.",
+      "propuesta": "Þú mátt ekki nota aðra hlið líkamans: hyldu annað augað og notaðu hvorki handlegg né fót sömu megin út leikinn."
     }
   ],
   "siguiente": null
