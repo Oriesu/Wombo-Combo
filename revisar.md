@@ -130,7 +130,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "quienMasProbableFrases": [
         [
           0,
-          79
+          133
         ]
       ]
     },
@@ -871,12 +871,61 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 70,
       "original": "모임을 잡아놓고 정작 본인이 안 나올 것 같은 사람은?",
       "propuesta": "놀러 가자고 해 놓고 막상 귀찮아할 것 같은 사람은?"
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 99,
+      "original": "유흥업소 VIP일 것 같은 사람은?",
+      "propuesta": "성매매 업소의 VIP 손님일 것 같은 사람은?"
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 103,
+      "original": "연애 중 바람필 것 같은 사람은?",
+      "propuesta": "연애 중 바람피울 것 같은 사람은?"
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 104,
+      "original": "애인한테 경제적으로 먹여 살림 받을 것 같은 사람은?",
+      "propuesta": "애인에게 경제적으로 의존할 것 같은 사람은?"
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 109,
+      "original": "겉보기엔 멀쩡한데 속으론 제일 변태일 것 같은 사람은?",
+      "propuesta": "겉보기엔 멀쩡한데 속으로는 별난 습관이 많을 것 같은 사람은?"
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 120,
+      "original": "부모가 서로 친척일 것 같은 사람은?",
+      "propuesta": "부모가 서로 남매일 것 같은 사람은?"
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 123,
+      "original": "제일 못생긴 사람이랑 섹스할 것 같은 사람은?",
+      "propuesta": "못생긴 사람이랑 섹스할 것 같은 사람은?"
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 125,
+      "original": "계획에 없던 임신을 할 것 같은 사람은?",
+      "propuesta": "계획에 없던 임신을 하거나 상대를 임신시킬 것 같은 사람은?"
     }
   ],
   "siguiente": [
     "ios",
-    "quienMasProbableFrases",
-    80
+    "preferencias",
+    0
   ]
 }
 <!-- AUDIT-END -->
