@@ -127,3 +127,29 @@ No quedan dudas específicas documentadas que requieran una entrada independient
 - **`lua` (ciluba de Kasai):** se corrigieron sistemáticamente las formas negativas defectuosas de Yo nunca, los equívocos entre besar/enamorarse y sexo, las penalizaciones incompatibles con iOS, y 300 parejas artificiales de Impostor. Queda contraste nativo de vocabulario especializado de Impostor y formas coloquiales sexuales sin documentación suficiente; no reproducir de forma automática léxico del kiluba de Katanga.
 
 - **Magahi (`mag`)**: falta validación nativa del registro juvenil y de algunos términos especializados de Impostor (distinción de bivalvos, fauna y vocabulario técnico). Se ha corregido el cruce masivo de mecánicas de `non_ios` en `ios`, conservado los marcadores y revisado ambas listas completas. La prohibición de alcohol de Bihar no abarca todo el público magahí; no se ha cambiado el diseño de los modos de juego. Si el producto necesitara un catálogo específico para Bihar, habría que decidirlo a nivel de producto.
+
+## Bloque activo de auditoría
+<!-- AUDIT-START -->
+{
+  "archivo": "game_data_mai.json",
+  "base": "a7b30caf9b81a44ec812493390f697719ebaaeb1",
+  "blobs": {
+    "ios/game_data_mai.json": "f0e8163cc23075bd8e7a4e6ff46bdba8138cbbf0",
+    "ios/game_data_es_ES.json": "59b6522e478f749c901a185f8d4273f6ec9a7d83",
+    "ios/game_data_en_world.json": "a9780386ab3008332f2f17dcdad957b80a311204",
+    "non_ios/game_data_mai.json": "1df2536d8a1244b6d3b92d565c42fa15e8ecbc6a",
+    "non_ios/game_data_es_ES.json": "753fb3522df5815761c127a0180a432e18a55575",
+    "non_ios/game_data_en_world.json": "442c4bc6e33d4b8663bbd7d4340e2fd42db11428"
+  },
+  "revisado": {
+    "ios": {},
+    "non_ios": {}
+  },
+  "cambios": [],
+  "siguiente": [
+    "ios",
+    "frikiQuestions",
+    0
+  ]
+}
+<!-- AUDIT-END -->
