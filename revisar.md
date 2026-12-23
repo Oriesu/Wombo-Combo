@@ -234,6 +234,18 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           299
         ]
+      ],
+      "rules": [
+        [
+          0,
+          32
+        ]
+      ],
+      "beber": [
+        [
+          0,
+          87
+        ]
       ]
     }
   },
@@ -12060,12 +12072,176 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 299,
       "original": "taanna aput",
       "propuesta": "Smoothie"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "rules",
+      "indice": 1,
+      "original": "Maanna ussernartuussaatit. Pinnguartoq nammineq toqqakkat isinnik qissimigaaruk; taassumalu ussernartumik akissavaatit. Akissanngippat ataasiarluni imissaaq",
+      "propuesta": "Maanna score-riniartartuuvutit. Pinnguartoq nammineq toqqakkat isinnik qissimigaaruk; taassuma nuannisaartumik ilinnik nersualaarissavaatit. Taamaaliunngippat ataasiarluni imissaaq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "rules",
+      "indice": 3,
+      "original": "Pinnguarnerup ingerlanerani marloriarlutit pinnguartoq alla illit sinnerlutit imersinnaavat. Ataasiarlutit aamma pinnguartup allap sinnerani imissaatit. Pinnguarneq naammassippat taamaaliornissat suli angunngikkukku, imigassat nungullugu imeruk",
+      "propuesta": "Pinnguarnerup ingerlanerani marloriarlutit pinnguartoq alla illit sinnerlutit imertissinnaavat. Ataasiarlutit pinnguartup allap sinnerani imissaatit. Pinnguarneq naammassippat tamanna suliarisimanngikkukku imigassat nungullugu imeruk"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "rules",
+      "indice": 7,
+      "original": "Pinnguarnerup ingerlanerani kimulluunniit immiaaqqamut nuuttumut marloriaammik imertitsisoqassaaq",
+      "propuesta": "Pinnguarnerup ingerlanerani sapiinngitsut immiaaqqamik imertut marloriaammik imissapput"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "rules",
+      "indice": 16,
+      "original": "Pinnguarneq ingerlallartillugu kinaluunniit perusuersartarfiliaarsinnaanngilaq imigassani nungullugu imereersimanngikkuni",
+      "propuesta": "Pinnguarnerup naammassinissaata tungaanut kinaluunniit perusuersartarfiliaarsinnaanngilaq imigassani nungullugu imereersimanngikkuni"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "rules",
+      "indice": 21,
+      "original": "Eqqissisoqassanngilaq: tamarmik pingasoriarlutik imissapput",
+      "propuesta": "Ajortunut eqqissisoqassanngilaq: tamarmik pingasoriarlutik imissapput"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "rules",
+      "indice": 30,
+      "original": "Kikkut tamarmik oqaaseqatigiit tamaasa oqaasiisa kingullersaannik uteqqiisassapput. Uteqqiisassapput. Kukkuneq ataaseq = imerneq ataaseq. Ataaseq. Malittarisassaq unissaaq kinaluunniit imigassani tamakkerlugu imerpat. Imerpat",
+      "propuesta": "Kikkut tamarmik oqaaseqatigiit tamaasa oqaasiisa kingullersaannik uteqqiisassapput. Uteqqiisassapput. Kukkuneq ataaseq = imerneq ataaseq. Ataaseq. Malittarisassaq unissaaq kinaluunniit imerfini ulikkaartoq nungullugu imerpat. Imerpat"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "rules",
+      "indice": 32,
+      "original": "Pinnguarnermi marloriarlutit pinnguartartoq alla illit sinnerlutit unammilligassamik suliaqarsinnaavat. Ataasiarlutit pinnguartartoq alla sinnerlugu unammilligassamik suliaqassaatit. Pinnguarneq naammassippat tamanna suliarisimanngikkukku akiniaasinnaapput",
+      "propuesta": "Pinnguarnermi marloriarlutit pinnguartoq alla illit sinnerlutit unammilligassamik suliarinnitsissinnaavat. Ataasiarlutit pinnguartoq alla sinnerlugu unammilligassamik suliaqassaatit. Pinnguarneq naammassippat tamanna suliarisimanngikkukku akiniaasinnaapput"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "beber",
+      "indice": 4,
+      "original": "Maani kialuunniit ateq ajorluinnartoq isumaqarukku pingasoriarlutit imerit",
+      "propuesta": "Maani inuk ateq ajorluinnartumik peqartoq isumaqaruit pingasoriarlutit imerit"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "beber",
+      "indice": 12,
+      "original": "Piumannginnerpaaq imissaaq",
+      "propuesta": "Aningaasanoortuunnginnerpaaq imissaaq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "beber",
+      "indice": 20,
+      "original": "Kinaluunniit illoqarfimmukarnissamik siunnersuigaangat peqataajuaannartoq imissaaq",
+      "propuesta": "Pilersaarutinut sunulluunniit peqataajuaannartoq imissaaq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "beber",
+      "indice": 41,
+      "original": "Kitikkuminartoq imissaaq",
+      "propuesta": "Kitillatsikkuminartoq imissaaq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "beber",
+      "indice": 48,
+      "original": "Arsaannermik nuannarisaqartut tamarmik imissapput",
+      "propuesta": "Isikkamik arsarnermik nuannarisaqartut tamarmik imissapput"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "beber",
+      "indice": 49,
+      "original": "Imigassartortartut imigassartortarput",
+      "propuesta": "Pujortartartut tamarmik imissapput"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "beber",
+      "indice": 52,
+      "original": "Inuit Pisces-imiittut imigassartortarput",
+      "propuesta": "Ullorissat malillugit Pisces-imi inunngorsimasut tamarmik imissapput"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "beber",
+      "indice": 57,
+      "original": "Nutsat peqittunik nujalillit tamarmik imissapput",
+      "propuesta": "Nujaminnik eqingaartunik peqartut tamarmik imissapput"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "beber",
+      "indice": 59,
+      "original": "Mobilskærmimik aserorsimasumik imaluunniit aserorsimasumik imigassartorlutik",
+      "propuesta": "Oqarasuaatip saqqaanik aserorsimasumik imaluunniit ridserilimmik peqartut tamarmik imissapput"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "beber",
+      "indice": 63,
+      "original": "Inuit kisimiittut imigassartortarput",
+      "propuesta": "Aappaqanngitsut tamarmik imissapput"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "beber",
+      "indice": 64,
+      "original": "Ungasissumi najugaqarlutik aappaqatigiissimasoq imissaaq",
+      "propuesta": "Ungasissumi najugaqarlutik aappaqatigiissimasut tamarmik imissapput"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "beber",
+      "indice": 66,
+      "original": "Atiminni A-mik allagartallit tamarmik imissapput.",
+      "propuesta": "Atiminni A-mik naqinnilittut tamarmik imissapput."
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "beber",
+      "indice": 67,
+      "original": "Atiminni E-mik allagartallit tamarmik imissapput.",
+      "propuesta": "Atiminni E-mik naqinnilittut tamarmik imissapput."
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "beber",
+      "indice": 68,
+      "original": "Atiminni I-mik allagartallit tamarmik imissapput.",
+      "propuesta": "Atiminni I-mik naqinnilittut tamarmik imissapput."
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "beber",
+      "indice": 69,
+      "original": "Atiminni O-mik allagartallit tamarmik imissapput.",
+      "propuesta": "Atiminni O-mik naqinnilittut tamarmik imissapput."
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "beber",
+      "indice": 70,
+      "original": "Atiminni U-mik allagartallit tamarmik imissapput.",
+      "propuesta": "Atiminni U-mik naqinnilittut tamarmik imissapput."
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "beber",
+      "indice": 72,
+      "original": "Tamarmik ataatsimoorneq nuannersoq una pillugu imissapput",
+      "propuesta": "Ataatsimoorneq nuannersoq una pillugu ataatsimoorluta skål-eritsi!"
     }
   ],
-  "siguiente": [
-    "non_ios",
-    "rules",
-    0
-  ]
+  "siguiente": null
 }
 <!-- AUDIT-END -->
