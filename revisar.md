@@ -7713,13 +7713,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_hi.json",
       "lista": "impostorComunes",
-      "indice": 198,
-      "original": "हिम",
-      "propuesta": "बर्फ़बारी"
-    },
-    {
-      "ruta": "ios/game_data_hi.json",
-      "lista": "impostorComunes",
       "indice": 202,
       "original": "भालू",
       "propuesta": "काला भालू"
@@ -7818,20 +7811,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_hi.json",
       "lista": "impostorSimilares",
-      "indice": 127,
-      "original": "बड़ा झींगा",
-      "propuesta": "नदी का केकड़ा"
-    },
-    {
-      "ruta": "ios/game_data_hi.json",
-      "lista": "impostorSimilares",
-      "indice": 137,
-      "original": "ऊन का मिटन",
-      "propuesta": "बिना अलग उँगलियों वाला दस्ताना"
-    },
-    {
-      "ruta": "ios/game_data_hi.json",
-      "lista": "impostorSimilares",
       "indice": 170,
       "original": "भृंग",
       "propuesta": "भृंग कीट"
@@ -7842,13 +7821,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 173,
       "original": "दिशासूचक",
       "propuesta": "दिशासूचक यंत्र"
-    },
-    {
-      "ruta": "ios/game_data_hi.json",
-      "lista": "impostorSimilares",
-      "indice": 174,
-      "original": "व्याध-पतंग",
-      "propuesta": "व्याध पतंग"
     },
     {
       "ruta": "ios/game_data_hi.json",
@@ -16323,13 +16295,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "non_ios/game_data_hi.json",
       "lista": "impostorComunes",
-      "indice": 198,
-      "original": "हिम",
-      "propuesta": "बर्फ़बारी"
-    },
-    {
-      "ruta": "non_ios/game_data_hi.json",
-      "lista": "impostorComunes",
       "indice": 202,
       "original": "भालू",
       "propuesta": "काला भालू"
@@ -16428,20 +16393,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "non_ios/game_data_hi.json",
       "lista": "impostorSimilares",
-      "indice": 127,
-      "original": "बड़ा झींगा",
-      "propuesta": "नदी का केकड़ा"
-    },
-    {
-      "ruta": "non_ios/game_data_hi.json",
-      "lista": "impostorSimilares",
-      "indice": 137,
-      "original": "ऊन का मिटन",
-      "propuesta": "बिना अलग उँगलियों वाला दस्ताना"
-    },
-    {
-      "ruta": "non_ios/game_data_hi.json",
-      "lista": "impostorSimilares",
       "indice": 170,
       "original": "भृंग",
       "propuesta": "भृंग कीट"
@@ -16452,13 +16403,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 173,
       "original": "दिशासूचक",
       "propuesta": "दिशासूचक यंत्र"
-    },
-    {
-      "ruta": "non_ios/game_data_hi.json",
-      "lista": "impostorSimilares",
-      "indice": 174,
-      "original": "व्याध-पतंग",
-      "propuesta": "व्याध पतंग"
     },
     {
       "ruta": "non_ios/game_data_hi.json",
@@ -16529,6 +16473,62 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 296,
       "original": "एक्वेरियम",
       "propuesta": "मछलीघर"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 21,
+      "original": "तुमने पहली बार किस उम्र में किस किया था?",
+      "propuesta": "तुम्हारा पहला चुंबन किस उम्र में हुआ था?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 101,
+      "original": "तुमने पहली बार किस उम्र में किस किया था?",
+      "propuesta": "पहली बार किसी को चूमा तो तुम्हारी उम्र कितनी थी?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "retos",
+      "indice": 193,
+      "original": "गैलरी की आखिरी 3 फोटो दिखाओ",
+      "propuesta": "बाकी खिलाड़ियों को अपने फोन की गैलरी की आखिरी 3 तस्वीरें देखने दो"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "retos",
+      "indice": 233,
+      "original": "एक राउंड आंखें बंद रखो",
+      "propuesta": "एक दौर आँखों पर पट्टी बाँधे रखो"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "impostorSimilares",
+      "indice": 127,
+      "original": "बड़ा झींगा",
+      "propuesta": "क्रेफ़िश"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "impostorSimilares",
+      "indice": 137,
+      "original": "ऊन का मिटन",
+      "propuesta": "बिना अलग उँगलियों वाला ऊनी दस्ताना"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "impostorSimilares",
+      "indice": 127,
+      "original": "बड़ा झींगा",
+      "propuesta": "क्रेफ़िश"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "impostorSimilares",
+      "indice": 137,
+      "original": "ऊन का मिटन",
+      "propuesta": "बिना अलग उँगलियों वाला ऊनी दस्ताना"
     }
   ],
   "siguiente": null
