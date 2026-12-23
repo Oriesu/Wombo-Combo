@@ -170,7 +170,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "verdades": [
         [
           0,
-          119
+          177
         ]
       ]
     },
@@ -2276,12 +2276,187 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 119,
       "original": "एक माय-बाप केँ दोसर केँ धोखा दे करैत पकड़ लिअ तँ की करबह?",
       "propuesta": "माय-बाप मे सँ एक केँ दोसर सँ बेवफाई करैत पकड़बह तँ की करबह?"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 120,
+      "original": "कोनो तोहर सभसँ पैघ राज खोलबाक धमकी दऽ 10 लाख रुपैया मांगे तँ की करबह?",
+      "propuesta": "कोनो तोहर सभसँ पैघ राज खोलबाक धमकी दऽ 3.25 लाख भारतीय रुपैया (6 लाख नेपाली रुपैया) माँगय तँ की करबह?"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 122,
+      "original": "पता चले कि अनजाने मे अपन दूरक कजिन संग सूतू चुकल छह तँ की करबह?",
+      "propuesta": "पता चलय जे अनजाने मे अपन दोसर पीढ़ीक कजिन संग सेक्स कएने छह तँ की करबह?"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 123,
+      "original": "बहुत दूर सपना नौकरी मिलय आ ओकर लेल सभ छोड़ब पड़े तँ की करबह?",
+      "propuesta": "बहुत दूर अपन सपनाक नौकरी भेटय आ ओकर लेल सभ किछु छोड़य पड़य तँ की करबह?"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 124,
+      "original": "100 लोकक सामने स्ट्रिप करबाक लेल 5 लाख रुपैया मिलय तँ की करबह?",
+      "propuesta": "100 लोकक सामने स्ट्रिपटीज़ करबाक लेल 1.6 लाख भारतीय रुपैया (3 लाख नेपाली रुपैया) भेटय तँ की करबह?"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 127,
+      "original": "पार्टनरक माय-बापक घर पहिल बेर जाउ आ टॉयलेट जाम कर दू तँ की करबह?",
+      "propuesta": "पार्टनरक माय-बापक घर पहिल बेर जेबह आ टॉयलेट जाम कऽ देबह तँ की करबह?"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 133,
+      "original": "तोहर हिसाब सँ ---- की चुनत: हर वाक्य गाली सँ खत्म करब कि हर वाक्यक बाद डकार लेब?",
+      "propuesta": "तोहर हिसाब सँ ---- की चुनत: हर वाक्य गारि सँ खत्म करब कि हर वाक्य मे डकार लेब?"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 134,
+      "original": "जे काम तोँ नहि केल ओकर लेल गिरफ्तार होयब, कि जे तोँ केल ओकर लेल दोस्त केँ जेल जायबाक देब?",
+      "propuesta": "जे काज तोँ नहि कएलह ओकर लेल जेल जायब, कि जे काज तोँ कएलह ओकर लेल दोस्त केँ जेल जाय देब?"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 135,
+      "original": "एहि गेम मे कोन सवाल आयबाक सँ सभसँ बेसी डरैत हो?",
+      "propuesta": "एहि गेम मे कोन सवाल आयबाक तोरा सभसँ बेसी डर अछि?"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 142,
+      "original": "10 करोड़ रुपैया लेल पार्टनर सँ ब्रेकअप करबह?",
+      "propuesta": "3.25 करोड़ भारतीय रुपैया (6 करोड़ नेपाली रुपैया) लेल पार्टनर सँ ब्रेकअप करबह?"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 149,
+      "original": "ज़िंदगी भर खाली एक व्यंजन खानी हो तँ कोन?",
+      "propuesta": "जिनगी भर खाली एक व्यंजन खाय पड़य तँ कोन चुनबह?"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 150,
+      "original": "3 दिन द्वीप पर फंस जाउ तँ कोन खेलाड़ी केँ संग ले जेबह?",
+      "propuesta": "3 दिन एकटा सुनसान टापू पर फँसि जेबह तँ कोन खेलाड़ी केँ संग लऽ जेबह?"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 154,
+      "original": "पाँच इन्द्रिय मे सँ एक छोड़नी पड़े तँ कोन?",
+      "propuesta": "पाँच इन्द्रिय मे सँ एक छोड़य पड़य तँ कोन चुनबह?"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 156,
+      "original": "एतय कोनो एक खेलाड़ीक निप्पल चाट करब पड़े तँ केकर?",
+      "propuesta": "एतय कोनो एक खेलाड़ीक निप्पल चाटय पड़य तँ केकर?"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 157,
+      "original": "बच्चा केँ कोनो सेहो नाम दे सकह तँ की राखबह?",
+      "propuesta": "बच्चाक नाम दुनियाक कोनो जगहक नाम पर राखय पड़य तँ की राखबह?"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 159,
+      "original": "हर हुकअप लेल 100 रुपैयामिलय तँ एखन ओहि पैसा सँ की खरीद सकैत छह?",
+      "propuesta": "जतेक लोक संग चुम्मा-चाटी कएने छह, हर लोक लेल 33 भारतीय रुपैया (60 नेपाली रुपैया) भेटय तँ एखन की कीनि सकैत छह?"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 160,
+      "original": "तोहर Guinness World Record कोन चीज मे होयत?",
+      "propuesta": "तोहर गिनीज वर्ल्ड रिकॉर्ड कोन चीज मे होयत?"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 161,
+      "original": "की 30,000 रुपैया लेल तिलचट्टा खायबह? सभसँ कम कतेक चाही?",
+      "propuesta": "की 10,000 भारतीय रुपैया (18,000 नेपाली रुपैया) लेल तिलचट्टा खायबह? कतेक मे खायबह?"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 163,
+      "original": "की सेक्सक दौरान कोनो तोरा पर थूक केने छी कि तोँ कोनो पर?",
+      "propuesta": "की सेक्सक दौरान कोनो तोरा पर थूकने अछि वा तोँ केकरो पर?"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 164,
+      "original": "की कहियो स्कूल/कॉलेज सँ निकाल देल गेल हो?",
+      "propuesta": "की कहियो स्कूल सँ निकालल गेल छह?"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 165,
+      "original": "की कहियो पोर्न देखैत पकड़े गेल हो?",
+      "propuesta": "की कहियो पोर्न देखैत पकड़ल गेल छह?"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 166,
+      "original": "की कहियो अपन गुदा मे किछु डाला अछि?",
+      "propuesta": "की कहियो अपन गाँड़ मे किछु डालने छह?"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 167,
+      "original": "की कहियो एक्सक फोटो देखि हस्तमैथुन कर केने छी?",
+      "propuesta": "की कहियो एक्सक फोटो देखि हस्तमैथुन कएने छह?"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 172,
+      "original": "50 लाख रुपैया लेल ----क चेहरा टैटू कराओगे?",
+      "propuesta": "16 लाख भारतीय रुपैया (30 लाख नेपाली रुपैया) लेल अपन देह पर ----क चेहराक टैटू बनबायबह?"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 174,
+      "original": "की एक्के लिंगक लोक संग सेक्स करबह?",
+      "propuesta": "की अपन समान लिंगक लोक संग सेक्स करबह?"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 176,
+      "original": "तोँ सभ पार्टी जा रहल हो: के पहिने सोएत, केकरा शराबक जहर चढ़त आ के मेजबान संग सोएत?",
+      "propuesta": "सभ पार्टी जा रहल छी: के पहिने सूति जायत, के शराब पीबि कोमा मे चलि जायत आ के पार्टी देनिहार संग सेक्स करत?"
     }
   ],
   "siguiente": [
     "ios",
-    "verdades",
-    120
+    "retos",
+    0
   ]
 }
 <!-- AUDIT-END -->
