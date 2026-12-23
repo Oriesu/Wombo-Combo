@@ -1,1 +1,1 @@
-game_data_fr_ANTILLES.json
+game_data_fr_CA.json
