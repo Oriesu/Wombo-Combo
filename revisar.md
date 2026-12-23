@@ -232,6 +232,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           154
         ]
+      ],
+      "verdades": [
+        [
+          0,
+          180
+        ]
       ]
     }
   },
@@ -5835,11 +5841,333 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 152,
       "original": "पोर्न बिना दुनिया कि अइसन दुनिया जहाँ साल में एक बेर Purge हो?",
       "propuesta": "पोर्न बिना दुनिया कि अइसन दुनिया जहाँ साल में एक बेर «द पर्ज» जइसन दिन हो?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 0,
+      "original": "---- केकरा जानवर जइसन लगऽ हइ?",
+      "propuesta": "---- कोन जानवर जइसन लगऽ हइ?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 4,
+      "original": "आमतौर पर केकरा पीछा कर करऽ हउ?",
+      "propuesta": "आमतौर पर सोशल मीडिया पर केकर प्रोफाइल चुपके-चुपके देखऽ हउ?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 9,
+      "original": "कभी यौन सपना भइल हइ? पूरा कहानी सुनावऽ",
+      "propuesta": "कभी कामुक सपना आके नींद में चरमसुख मिलल हइ? पूरा कहानी सुनावऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 11,
+      "original": "कभी एके रात में कई लोग से हुकअप कइलऽ हउ?",
+      "propuesta": "कभी एके रात में कई लोग के साथ चुम्मा-चाटी कइले हउ?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 16,
+      "original": "तोर पिछला सेक्स कइसन रहल?",
+      "propuesta": "हाल में जे सेक्स कइले हउ, ऊ कइसन रहल?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 18,
+      "original": "कतेक लोग के साथ हुकअप कइले हउ?",
+      "propuesta": "कतेक लोग के साथ चुम्मा-चाटी कइले हउ?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 23,
+      "original": "मैराथन में एहिजा के पहिले पहुँचतइ, केकर फेफड़ा बाहर आ जइतइ आउर के धोखा करतइ?",
+      "propuesta": "हमनी सब मैराथन दौड़ऽ ही: के पहिले पहुँचतइ, केकर फेफड़ा बाहर आ जइतइ आउ के नकल करतइ?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 27,
+      "original": "सबसे खराब कोन जगह हस्तमैथुन कर कइले हउ?",
+      "propuesta": "सबसे खराब कोन जगह हस्तमैथुन कइले हउ?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 31,
+      "original": "तोर पसंदीदा पेय का हइ?",
+      "propuesta": "तोर पसंदीदा दारू वाला मिक्स ड्रिंक का हइ?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 37,
+      "original": "तोर पसंदीदा सेक्स पोज़िशन का हइ? नमूना देऽ!",
+      "propuesta": "तोर पसंदीदा सेक्स पोज़िशन का हइ? करके देखावऽ!"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 38,
+      "original": "एक दिन में सबसे जादे कतेक बेर हस्तमैथुन कर कइले हउ?",
+      "propuesta": "एक दिन में सबसे जादे कतेक बेर हस्तमैथुन कइले हउ?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 39,
+      "original": "तोर राज लत/बुरी आदत का हइ?",
+      "propuesta": "तोर अइसन बुरी लत का हइ जे तू केहू के नइ बतावऽ?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 40,
+      "original": "सबसे असहज कोन जगह टॉयलेट करे पड़ल हइ?",
+      "propuesta": "सबसे असहज कोन जगह पाखाना करे पड़ल हइ?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 46,
+      "original": "100 साल जमा रहना रहके जागबऽ त पहिला सवाल का पूछबऽ?",
+      "propuesta": "100 साल बर्फ में जमल रहला के बाद जागबऽ त पहिला सवाल का पूछबऽ?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 48,
+      "original": "आखिरी बार कब हो गेल हल ?",
+      "propuesta": "आखिरी बेर हस्तमैथुन कब कइलऽ?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 50,
+      "original": "---- के जीभ चुम्मा देवे खातिर कतेक पेय चाही?",
+      "propuesta": "---- के जीभ से चुम्मा देवे खातिर कतेक ड्रिंक पीए पड़तउ?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 64,
+      "original": "जेतना नशा कोशिश कइले हउ सबके नाम बोलऽ। एको नइ त पीऽ!",
+      "propuesta": "आज तक जेतना नशीला पदार्थ आजमइले हउ, सबके नाम बोलऽ। एको नाम नइ बतइलऽ त पीऽ!"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 69,
+      "original": "अपन लिंग के केहू के चुम्मा कइले हउ?",
+      "propuesta": "अपन जइसन लिंग वाला केहू के चुम्मा कइले हउ?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 70,
+      "original": "टॉयलेट के अलावा कहीं टॉयलेट कइले हउ? कहाँ?",
+      "propuesta": "टॉयलेट के अलावा कहीं पाखाना कइले हउ? कहाँ?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 71,
+      "original": "कभी गुदा चाटना देलऽ कि लेलऽ हउ?",
+      "propuesta": "कभी केहू के गांड़ चटले हउ कि केहू तोर गांड़ चटलके हइ?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 73,
+      "original": "कभी परीक्षा में धोखा कइले हउ?",
+      "propuesta": "कभी परीक्षा में नकल कइले हउ?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 79,
+      "original": "कभी पार्टनर के धोखा दे कइले हउ? केकरा साथ?",
+      "propuesta": "कभी पार्टनर के धोखा देले हउ? केकरा साथ?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 81,
+      "original": "अपन लिंग के केहू के साथ सेक्स कइले हउ?",
+      "propuesta": "अपन जइसन लिंग वाला केहू के साथ सेक्स कइले हउ?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 87,
+      "original": "एहिजा के केहू पर यौन सपना भइल हइ?",
+      "propuesta": "एहिजा के केहू के बारे में कामुक सपना आके नींद में चरमसुख मिलल हइ?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 94,
+      "original": "पार्टनर तोर सबसे नजदीकी दोस्त के साथ धोखा दे करे त माफ करबऽ?",
+      "propuesta": "पार्टनर तोर सबसे नजदीकी दोस्त के साथ धोखा देवे त माफ करबऽ?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 106,
+      "original": "तोर इतिहास में सबसे शर्मनाक का मिल सकऽ हइ?",
+      "propuesta": "तोर ब्राउजिंग हिस्ट्री में सबसे शर्मनाक का मिल सकऽ हइ?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 113,
+      "original": "पता चले बॉस तोरा पसंद करऽ हइ त का करबऽ?",
+      "propuesta": "पता चले कि बॉस तोरा पर फिदा हइ त का करबऽ?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 117,
+      "original": "गलती से क्लास/काम ग्रुप में नग्न भेज देबऽ आउर हटाव नइ कर पइबऽ त का करबऽ?",
+      "propuesta": "गलती से क्लास कि काम के ग्रुप में नंगा फोटो भेज देबऽ आउ मिटा नइ पइबऽ त का करबऽ?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 120,
+      "original": "तोर भाई/बहिन के पार्टनर तोरा फ्लर्ट करे त का करबऽ?",
+      "propuesta": "तोर भाई कि बहिन के पार्टनर तोरा पटावे के कोसिस करे त का करबऽ?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 121,
+      "original": "अपन माँ-बाप में से एक के दोसरा के धोखा दे करते पकड़बऽ त का करबऽ?",
+      "propuesta": "अपन माँ-बाप में से एक के दोसरा के धोखा देते पकड़बऽ त का करबऽ?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 122,
+      "original": "केहू बोले ₹10 लाख दे, नइ त तोर सबसे बड़का राज बता देब—का करबऽ?",
+      "propuesta": "केहू बोले ₹3.25 लाख दे, नइ त तोर सबसे बड़का राज बता देब—का करबऽ?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 123,
+      "original": "पता चले तीन बच्चा होवे वाला हइ त का करबऽ?",
+      "propuesta": "पता चले एके बेर में तीन गो बच्चा होवे वाला हइ त का करबऽ?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 125,
+      "original": "सपना नौकरी बहुत दूर मिले आउर सब छोड़के जाए के पड़े त का करबऽ?",
+      "propuesta": "सपना के नौकरी बहुत दूर मिले आउ सब छोड़के जाए के पड़े त का करबऽ?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 126,
+      "original": "100 लोग के सामने स्ट्रिपटीज़ खातिर ₹5 लाख मिले त का करबऽ?",
+      "propuesta": "100 लोग के सामने स्ट्रिपटीज करे खातिर ₹1.6 लाख मिले त का करबऽ?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 141,
+      "original": "खिलाड़ी सब में केकर सबसे बड़का, सबसे छोट आउर सबसे बदसूरत होवे के अनुमान हइ?",
+      "propuesta": "खिलाड़ी सब में केकर लिंग सबसे बड़का, सबसे छोट आउ सबसे बदसूरत हइ, तोरा का लगऽ हइ?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 144,
+      "original": "1 मिलियन डॉलर खातिर पार्टनर से ब्रेकअप करबऽ?",
+      "propuesta": "₹3.25 करोड़ खातिर पार्टनर से ब्रेकअप करबऽ?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 161,
+      "original": "हर हुकअप पर ₹100 मिले हल त अब तक का खरीद सकऽ हलऽ?",
+      "propuesta": "जेकरा-जेकरा साथ चुम्मा-चाटी कइले हउ, हर आदमी पर ₹33 मिले हल त अब का खरीद सकऽ हलऽ?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 162,
+      "original": "तोर Guinness रिकॉर्ड हो त किस चीज के?",
+      "propuesta": "तोर गिनीज रिकॉर्ड हो त किस चीज के?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 163,
+      "original": "तिलचट्टा खाए खातिर ₹30,000 लेबऽ? नइ त कतेक?",
+      "propuesta": "₹10,000 खातिर तिलचट्टा खइबऽ? नइ त कतेक में?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 164,
+      "original": "तोरा एनल मिल करना पसंद हइ?",
+      "propuesta": "तोरा अपन गांड़ में सेक्स करवाना पसंद हइ?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 166,
+      "original": "कभी स्कूल/कॉलेज से निलंबित कि निकालल भइलऽ हउ?",
+      "propuesta": "कभी स्कूल से निकालल भइलऽ हउ?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 169,
+      "original": "एक्स के फोटो देखके हस्तमैथुन कर कइले हउ?",
+      "propuesta": "एक्स के फोटो देखके हस्तमैथुन कइले हउ?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 174,
+      "original": "---- के चेहरा टैटू करावे खातिर ₹50 लाख लेबऽ?",
+      "propuesta": "₹16 लाख खातिर अपन देह पर ---- के चेहरा के टैटू बनवइबऽ?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 175,
+      "original": "अनजान आदमी के वीर्य निगले खातिर ₹50,000 लेबऽ? नइ त कतेक?",
+      "propuesta": "अनजान आदमी के वीर्य निगले खातिर ₹16,000 लेबऽ? नइ त कतेक में?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 177,
+      "original": "अपन लिंग के केहू के साथ सेक्स करबऽ?",
+      "propuesta": "अपन जइसन लिंग वाला केहू के साथ सेक्स करबऽ?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 179,
+      "original": "पार्टी में के पहिले सुततइ, के शराब जहर चढ़ना तक पी लेतइ आउर के मेजबान के साथ सेक्स करतइ?",
+      "propuesta": "सब पार्टी में गेलऽ: के पहिले सुततइ, के दारू पीके कोमा में चल जइतइ आउ के पार्टी करे वाला के साथ सेक्स करतइ?"
     }
   ],
   "siguiente": [
     "non_ios",
-    "verdades",
+    "retos",
     0
   ]
 }
