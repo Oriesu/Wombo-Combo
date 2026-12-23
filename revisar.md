@@ -170,7 +170,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          199
+          251
         ]
       ]
     },
@@ -2675,12 +2675,145 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 193,
       "original": "ສະແດງ 3 ຮູບຫຼ້າສຸດໃນ ແກລເລີຣີ.",
       "propuesta": "ໃຫ້ຄົນອື່ນເບິ່ງ 3 ຮູບຫຼ້າສຸດໃນແກລເລີຣີຂອງເຈົ້າ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 201,
+      "original": "ເຕັ້ນ ເຕັ້ນບົດບຽດ ກັບຜູ້ຫຼິ້ນຂ້າງຂວາ.",
+      "propuesta": "ເຕັ້ນບົດບຽດແລະສ່າຍກົ້ນກັບຜູ້ຫຼິ້ນຂ້າງຂວາ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 203,
+      "original": "ຂໍ ---- ແຕ່ງງານໃຫ້ ໂຣແມນຕິກ ທີ່ສຸດ.",
+      "propuesta": "ຂໍ ---- ແຕ່ງງານແບບໂຣແມນຕິກທີ່ສຸດ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 207,
+      "original": "ນອນຢູ່ລຸ່ມຜູ້ຫຼິ້ນຄົນໃດກໍໄດ້ທີ່ກ້າເຮັດ ວິດພື້ນ 5 ຄັ້ງ.",
+      "propuesta": "ນອນຢູ່ລຸ່ມຜູ້ຫຼິ້ນຄົນໃດກໍໄດ້ທີ່ກ້າວິດພື້ນ 5 ຄັ້ງ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 211,
+      "original": "ໂພສຮູບຫຼ້າສຸດໃນ ແກລເລີຣີ ລົງ Instagram.",
+      "propuesta": "ໂພສຮູບຫຼ້າສຸດໃນແກລເລີຣີຂອງເຈົ້າລົງ Instagram."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 212,
+      "original": "ຢູ່ແຕ່ຊຸດຊັ້ນໃນແລ້ວແລ່ນ!.",
+      "propuesta": "ຖອດເສື້ອຜ້າໃຫ້ເຫຼືອແຕ່ຊຸດຊັ້ນໃນ ແລ້ວແລ່ນ!"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 221,
+      "original": "ຊ່ວຍກັນ: ເຮັດ ຄຳທ້າທາຍ ແທນຄົນຂ້າງຊ້າຍແລະຂ້າງຂວາ.",
+      "propuesta": "ມີນ້ຳໃຈແດ່: ເຮັດຄຳທ້າທາຍແທນຜູ້ຫຼິ້ນຂ້າງຊ້າຍແລະຂ້າງຂວາ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 222,
+      "original": "ເລືອກ Instagram ສະຕໍຣີ ແບບສຸ່ມ ແລ້ວໂພສ ສະຕໍຣີ ຂອງເຈົ້າໃຫ້ຄ້າຍທີ່ສຸດ. ເຂົາຈະຮູ້ບໍ?",
+      "propuesta": "ເລືອກສະຕໍຣີໃນ Instagram ແບບສຸ່ມ ແລ້ວລົງສະຕໍຣີຂອງເຈົ້າຮຽນແບບໃຫ້ຄ້າຍທີ່ສຸດ. ລາວຈະຮູ້ໂຕບໍ?"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 223,
+      "original": "ໃຫ້ຜູ້ຫຼິ້ນຄົນອື່ນເລືອກຮູບໃນໂຊຊຽວມີເດຍຂອງເຈົ້າ 1 ຮູບ ແລ້ວຄິດຄຳບັນຍາຍໃຕ້ຮູບນັ້ນ.",
+      "propuesta": "ໃຫ້ຜູ້ຫຼິ້ນຄົນອື່ນເລືອກຮູບໃນໂຊຊຽວຂອງເຈົ້າ 1 ຮູບ ແລ້ວຄິດຄຳບັນຍາຍໃຫ້ຮູບນັ້ນ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 227,
+      "original": "ເຮັດຄືຖື ໄມໂຄຣໂຟນ ແລ້ວລາຍງານທຸກຢ່າງທີ່ເກີດໃນຮອບນີ້.",
+      "propuesta": "ເຮັດທ່າຖືໄມໂຄຣໂຟນ ແລ້ວລາຍງານສົດທຸກຢ່າງທີ່ເກີດໃນຮອບນີ້."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 228,
+      "original": "ໂພສ TikTok ຮ້ອງ «Macarena». ປະໄວ້ຈົນຮອບຕໍ່ໄປ.",
+      "propuesta": "ລົງຄລິບຮ້ອງເພງ «Macarena» ໃນ TikTok. ປະຄລິບໄວ້ຈົນຮອດຮອບຕໍ່ໄປ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 231,
+      "original": "ກະຊິບຊື່ມື້ທັງ 7 ໃສ່ຫູຄົນຂ້າງຊ້າຍດ້ວຍສຽງ ເຊັກຊີ.",
+      "propuesta": "ກະຊິບຊື່ມື້ທັງ 7 ໃສ່ຫູຄົນຂ້າງຊ້າຍດ້ວຍສຽງເຊັກຊີ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 232,
+      "original": "ກະຊິບຊື່ເດືອນທັງ 12 ໃສ່ຫູຄົນຂ້າງຂວາດ້ວຍສຽງ ເຊັກຊີ.",
+      "propuesta": "ກະຊິບຊື່ເດືອນທັງ 12 ໃສ່ຫູຄົນຂ້າງຂວາດ້ວຍສຽງເຊັກຊີ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 236,
+      "original": "ຮຳເພງໃດກໍໄດ້ໂດຍໃຊ້ພຽງສຽງ «ka» ໃຫ້ຄົນຂ້າງຂວາທາຍ. ຖ້າທາຍຖືກ ຮອດວາລະເຂົາຮຳເພງແທນ.",
+      "propuesta": "ຮຳເພງໃດກໍໄດ້ໂດຍໃຊ້ພຽງສຽງ «ກາ» ໃຫ້ຄົນຂ້າງຂວາທາຍ. ຖ້າທາຍຖືກ ເຖິງຮອບຂອງລາວທີ່ຈະຮຳເພງ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 237,
+      "original": "ຈົບທຸກປະໂຫຍກດ້ວຍ «bro» ຕະຫຼອດ 1 ຮອບ.",
+      "propuesta": "ຈົບທຸກປະໂຫຍກດ້ວຍ «ອ້າຍເອີ້ຍ» ຕະຫຼອດ 1 ຮອບ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 243,
+      "original": "ເອີ້ກ ໃຫ້ດັງ.",
+      "propuesta": "ເອີ້ກໃຫ້ດັງໆ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 245,
+      "original": "ເຈົ້າກັບ ---- ເຮັດ ຊິດອັບ 30 ວິນາທີ. ຜູ້ຊະນະໃຫ້ ຄຳທ້າທາຍ ຄົນແພ້.",
+      "propuesta": "ເຈົ້າກັບ ---- ເຮັດຊິດອັບ 30 ວິນາທີ. ຜູ້ຊະນະເລືອກຄຳທ້າທາຍໃຫ້ຄົນແພ້."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 246,
+      "original": "ເຈົ້າກັບ ---- ເຮັດ ແຟຊັນໂຊ. ຄົນທີ່ເຮັດໄດ້ຫ່ວຍກວ່າ ເຮັດ ຄຳທ້າທາຍ ທີ່ກຸ່ມເລືອກ.",
+      "propuesta": "ເຈົ້າກັບ ---- ຍ່າງໂຊແຟຊັນ. ຄົນທີ່ເຮັດໄດ້ຫ່ວຍກວ່າຕ້ອງເຮັດຄຳທ້າທາຍທີ່ກຸ່ມເລືອກ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 247,
+      "original": "ນອນລົງພື້ນ. ---- ຕ້ອງພະຍາຍາມປ່ອຍຂອງອ່ອນໆ 1 ຊິ້ນລົງໃສ່ພາຊະນະເປົ່າ ຈາກຄວາມສູງ ####0 cm.",
+      "propuesta": "ນອນລົງພື້ນ. ---- ຕ້ອງພະຍາຍາມປ່ອຍຂອງອ່ອນໆ 1 ຊິ້ນລົງໃສ່ພາຊະນະເປົ່າຈາກຄວາມສູງ ####0 ຊັງຕີແມັດ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 251,
+      "original": "ຊວຍແລ້ວ: ເຮັດ burpee #### ເທື່ອ.",
+      "propuesta": "ຊວຍແລ້ວ: ເຮັດບາພີ #### ເທື່ອ."
     }
   ],
   "siguiente": [
     "ios",
-    "retos",
-    200
+    "equipos",
+    0
   ]
 }
 <!-- AUDIT-END -->
