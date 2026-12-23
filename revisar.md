@@ -96,6 +96,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           133
         ]
+      ],
+      "preferencias": [
+        [
+          0,
+          145
+        ]
       ]
     },
     "non_ios": {}
@@ -275,11 +281,81 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 114,
       "original": "Who is most likely to help you while you hug the toilet?",
       "propuesta": "Who is most likely to help you while you're hugging the toilet?"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "preferencias",
+      "indice": 4,
+      "original": "Only be able to walk while slipping around or only crawl?",
+      "propuesta": "Only be able to walk by slipping and sliding or only be able to crawl?"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "preferencias",
+      "indice": 13,
+      "original": "Wake up in the boot of a car with no idea how you got there or open your own boot and find someone sleeping inside?",
+      "propuesta": "Wake up in the boot of a car with no idea how you got there or open the boot of your own car and find someone sleeping inside?"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "preferencias",
+      "indice": 20,
+      "original": "Win 50 grand or have your best mate win a million?",
+      "propuesta": "Win $50,000 or have your best mate win $1 million?"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "preferencias",
+      "indice": 47,
+      "original": "Never have a holiday again or listen to a one-hour Fidel Castro speech every morning?",
+      "propuesta": "Never go on holiday again or listen to a one-hour Fidel Castro speech every morning?"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "preferencias",
+      "indice": 52,
+      "original": "Step on a syringe on top of a pile of crack or spend a week in an abandoned occupied building?",
+      "propuesta": "Step on a syringe on top of a pile of crack or spend a week in a squat?"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "preferencias",
+      "indice": 59,
+      "original": "Every time your national team scores, the nearest person hits you hard, or live in a world where Messi was born in France and France won the 2022 World Cup?",
+      "propuesta": "Every time your national rugby team scores, the nearest person hits you hard, or live in a world where Richie McCaw was born in France and France won the 2011 Rugby World Cup?"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "preferencias",
+      "indice": 68,
+      "original": "Have the Louvre open an exhibition about your entire love life or sleep inside a rubbish truck for a month?",
+      "propuesta": "Have a major national art gallery open an exhibition about your entire love life or sleep inside a rubbish truck for a month?"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "preferencias",
+      "indice": 98,
+      "original": "Be enslaved by a kind millionaire or be the partner of a complete asshole?",
+      "propuesta": "Be the slave of a kind millionaire or be the partner of a complete arsehole?"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "preferencias",
+      "indice": 108,
+      "original": "Be a happy homeless person in New York or be Hitler two years before his suicide?",
+      "propuesta": "Be a happy homeless person in a major city or be Hitler two years before his suicide?"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "preferencias",
+      "indice": 130,
+      "original": "Have a robotic arm that steals things or one that keeps grabbing people's butts?",
+      "propuesta": "Have a robotic arm that steals things or one that keeps grabbing people's arses?"
     }
   ],
   "siguiente": [
     "ios",
-    "preferencias",
+    "verdades",
     0
   ]
 }
