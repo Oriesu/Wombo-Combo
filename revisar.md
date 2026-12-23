@@ -102,6 +102,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           145
         ]
+      ],
+      "verdades": [
+        [
+          0,
+          89
+        ]
       ]
     },
     "non_ios": {}
@@ -1156,12 +1162,131 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 145,
       "original": "Σου πέφτει ένα φλιτζάνι καυτό τσάι: θα προτιμούσες να χυθεί πάνω στο καινούριο laptop σου ή στα γεννητικά σου όργανα;",
       "propuesta": "Αναποδογυρίζεις ένα φλιτζάνι καυτό τσάι. Θα προτιμούσες να χυθεί πάνω στον καινούριο υπολογιστή σου ή στα γεννητικά σου όργανα;"
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "verdades",
+      "indice": 2,
+      "original": "Σε ποια ηλικία έχασες την παρθενιά σου και με ποιον/ποια;",
+      "propuesta": "Σε ποια ηλικία έχασες την παρθενιά σου και με ποιο άτομο;"
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "verdades",
+      "indice": 4,
+      "original": "Ποιον τσεκάρεις κρυφά στα social;",
+      "propuesta": "Ποιον παρακολουθείς συχνά κρυφά στα κοινωνικά δίκτυα;"
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "verdades",
+      "indice": 9,
+      "original": "Έχεις δει ποτέ υγρό όνειρο; Πες μας.",
+      "propuesta": "Έχεις δει ποτέ ερωτικό όνειρο με οργασμό; Περιέγραψέ το."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "verdades",
+      "indice": 18,
+      "original": "Με πόσα άτομα έχεις φιληθεί ή έχεις φασωθεί;",
+      "propuesta": "Με πόσα άτομα έχεις φασωθεί;"
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "verdades",
+      "indice": 24,
+      "original": "Τρέχετε μαραθώνιο: ποιος τερματίζει πρώτος, ποιος φτύνει πνευμόνι και ποιος κλέβει;",
+      "propuesta": "Τρέχετε όλοι μαραθώνιο: ποιος τερματίζει πρώτος, ποιος φτύνει πνευμόνι και ποιος κλέβει;"
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "verdades",
+      "indice": 35,
+      "original": "Ποιο είναι το μεγαλύτερο διάστημα που έχεις μείνει ξύπνιος/α χωρίς να κοιμηθείς;",
+      "propuesta": "Πόσες ώρες το πολύ έχεις μείνει χωρίς ύπνο;"
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "verdades",
+      "indice": 38,
+      "original": "Ποιο είναι το χειρότερο χαρακτηριστικό σου;",
+      "propuesta": "Ποιο είναι το μεγαλύτερο ελάττωμά σου;"
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "verdades",
+      "indice": 48,
+      "original": "Ποια είναι τα 3 καλύτερα apps στο κινητό σου;",
+      "propuesta": "Ποιες είναι οι 3 καλύτερες εφαρμογές στο κινητό σου;"
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "verdades",
+      "indice": 54,
+      "original": "Πόσο καιρό έχεις να τσεκάρεις τα social του/της πρώην σου;",
+      "propuesta": "Πόσο καιρό έχεις να κοιτάξεις τα κοινωνικά δίκτυα του ή της πρώην σου;"
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "verdades",
+      "indice": 56,
+      "original": "Πες μια ιστορία για σένα που μπορεί να είναι αληθινή ή μούφα. Οι υπόλοιποι μαντεύουν.",
+      "propuesta": "Πες μια ιστορία που μπορεί να σου έχει συμβεί ή όχι. Οι υπόλοιποι πρέπει να μαντέψουν αν λες αλήθεια ή ψέματα."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "verdades",
+      "indice": 67,
+      "original": "Έχεις μπλέξει και παίρνεις 2 παίκτες τηλέφωνο: ποιος απαντάει αμέσως και ποιος μία εβδομάδα μετά;",
+      "propuesta": "Κινδυνεύεις και παίρνεις 2 παίκτες τηλέφωνο: ποιος απαντάει αμέσως και ποιος μία εβδομάδα μετά;"
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "verdades",
+      "indice": 69,
+      "original": "Θα έκανες τρίο με δύο άτομα που είναι εδώ;",
+      "propuesta": "Θα έκανες τρίο με δύο από τα άτομα που είναι εδώ;"
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "verdades",
+      "indice": 70,
+      "original": "Έχεις φιλήσει ποτέ άτομο του ίδιου φύλου;",
+      "propuesta": "Έχεις φιλήσει ποτέ άτομο του ίδιου φύλου με το δικό σου;"
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "verdades",
+      "indice": 73,
+      "original": "Έχεις αγοράσει ποτέ sex toy; Τι;",
+      "propuesta": "Έχεις αγοράσει ποτέ κάποιο ερωτικό βοήθημα; Ποιο;"
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "verdades",
+      "indice": 78,
+      "original": "Έχεις γνωρίσει από κοντά κάποιον που γνώρισες online;",
+      "propuesta": "Έχεις βρεθεί από κοντά με κάποιον που γνώρισες στο διαδίκτυο;"
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "verdades",
+      "indice": 82,
+      "original": "Έχεις κάνει ποτέ σεξ με άτομο του ίδιου φύλου;",
+      "propuesta": "Έχεις κάνει ποτέ σεξ με άτομο του ίδιου φύλου με το δικό σου;"
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "verdades",
+      "indice": 88,
+      "original": "Έχεις δει ποτέ υγρό όνειρο με κάποιον που είναι εδώ;",
+      "propuesta": "Έχεις δει ποτέ ερωτικό όνειρο με οργασμό για κάποιον που είναι εδώ;"
     }
   ],
   "siguiente": [
     "ios",
     "verdades",
-    0
+    90
   ]
 }
 <!-- AUDIT-END -->
