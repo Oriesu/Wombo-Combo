@@ -89,13 +89,49 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     "ios/game_data_id.json": "95be5bea1d2af12e9df8b185c8122772a6873607"
   },
   "revisado": {
-    "ios": {},
+    "ios": {
+      "frikiQuestions": [
+        [
+          0,
+          21
+        ]
+      ]
+    },
     "non_ios": {}
   },
-  "cambios": [],
+  "cambios": [
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "frikiQuestions",
+      "indice": 4,
+      "original": "Bergiliran sebut efek mabuk atau hangover",
+      "propuesta": "Bergiliran sebut efek mabuk atau gejala setelah mabuk"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "frikiQuestions",
+      "indice": 11,
+      "original": "Bergiliran sebut board game",
+      "propuesta": "Bergiliran sebut permainan papan"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "frikiQuestions",
+      "indice": 19,
+      "original": "Bergiliran sebut cara lain untuk bilang 'minum'. Slang juga boleh",
+      "propuesta": "Bergiliran sebut cara lain untuk bilang 'minum'. Bahasa gaul juga boleh"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "frikiQuestions",
+      "indice": 20,
+      "original": "Bergiliran sebut superhero",
+      "propuesta": "Bergiliran sebut pahlawan super"
+    }
+  ],
   "siguiente": [
     "ios",
-    "frikiQuestions",
+    "challenges123",
     0
   ]
 }
