@@ -154,6 +154,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           413
         ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          69
+        ]
       ]
     },
     "non_ios": {}
@@ -1131,12 +1137,159 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 412,
       "original": "घर मे आग लगल तँ कोन 3 चीज सभ बचाओगे?",
       "propuesta": "घर मे आगि लगल तँ कोन 3 चीज बचयबह?"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 0,
+      "original": "के सभसँ बेसी अपन ही दुनिया मे खोया रहैत अछि?",
+      "propuesta": "केकर दिमाग सभसँ कम चलैत अछि?"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 3,
+      "original": "जँ डकैतीक योजना बनय तँ टीम मे सभसँ कम केकरा लेबह?",
+      "propuesta": "काल्पनिक डकैतीक योजना बनय तँ केकरा टीम मे नहि लेबह?"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 4,
+      "original": "बच्चाक देखभाल लेल सभसँ अन्तिम भरोसा कोन पर करबह?",
+      "propuesta": "अपन बच्चाक देखभाल करबाक लेल केकरा पर सभसँ कम भरोसा करबह?"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 5,
+      "original": "सोशल मीडिया पर इन्फ्लुएंसर बनबाक सभसँ बेसी नाटक के करैत अछि?",
+      "propuesta": "सोशल मीडिया पर सभसँ बेसी देखाबा के करैत अछि?"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 8,
+      "original": "के कोनो सुनसान द्वीप पर कई साल बचि कऽ सकैत अछि?",
+      "propuesta": "के सुनसान टापू पर कतेको साल बचि कऽ रहि सकैत अछि?"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 9,
+      "original": "के रियलिटी शो मे पहुँचबाक सभसँ बेसी संभावना रखैत अछि?",
+      "propuesta": "«बिग बॉस» रियलिटी शो मे पहुँचबाक सभसँ बेसी संभावना केकर अछि?"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 10,
+      "original": "के एखन सेहो भरल नरम खिलौना लऽ सुतैत होयत?",
+      "propuesta": "के एखनहुँ टेडी बियर लऽ कऽ सुतैत होयत?"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 14,
+      "original": "सभसँ खराब गाड़ी चलाब के करैत अछि?",
+      "propuesta": "सभसँ खराब गाड़ी के चलबैत अछि?"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 19,
+      "original": "के बाजत «आइ नहि पी रहल» आ आखिर मे सभसँ बेसी पिअत?",
+      "propuesta": "के बाजत «आइ नहि पीब» आ आखिर मे धुत भऽ जायत?"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 28,
+      "original": "बचपन मे सभसँ डरावना देखाइ पड़बाक वला के रहल होयत?",
+      "propuesta": "बचपन मे सभसँ बदसूरत के रहल होयत?"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 29,
+      "original": "80s मे पैदा होइत तँ सभसँ खुश के रहैत?",
+      "propuesta": "1980क दशक मे सभसँ खुश के रहितय?"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 30,
+      "original": "लॉटरी जीतकर टिकट खो देबाक वला के होयत?",
+      "propuesta": "लॉटरी जीति कऽ टिकट हेरा देबाक वला के होयत?"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 31,
+      "original": "«The Hunger Games» के जितत?",
+      "propuesta": "«द हंगर गेम्स» मे जीतेबाक सभसँ बेसी संभावना केकर अछि?"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 39,
+      "original": "एखन धरि सभसँ बेसी योनि के चाट केने होयत?",
+      "propuesta": "जिनगी मे सभसँ बेसी योनि के चाटने होयत?"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 40,
+      "original": "एखन धरि सभसँ बेसी पेनिस के चूस केने होयत?",
+      "propuesta": "जिनगी मे सभसँ बेसी लिंग के चूसने होयत?"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 45,
+      "original": "सभसँ पैघ केकर होयबाक संभावना अछि?",
+      "propuesta": "केकर लिंग सभसँ पैघ होयबाक संभावना अछि?"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 46,
+      "original": "पार्टी पर जायबाक मे पहिने नखरे के करत आ फेर घर जायबाक नाम नहि लेत?",
+      "propuesta": "पार्टी जाय मे आलस के करत आ फेर घर घुरबाक नाम नहि लेत?"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 47,
+      "original": "धोखा दे होयबाक सभसँ बेसी संभावना केकरा संग अछि?",
+      "propuesta": "अपन पार्टनर सँ धोखा खयबाक सभसँ बेसी संभावना केकर अछि?"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 57,
+      "original": "केकरा तुरंत एक आ पेय चाही?",
+      "propuesta": "केकरा एक आओर ड्रिंकक सभसँ बेसी जरूरत अछि?"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 59,
+      "original": "मेसेजक जवाब सभसँ कम के करैत अछि?",
+      "propuesta": "मेसेजक जवाब नहि देबाक सभसँ बेसी संभावना केकर अछि?"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 68,
+      "original": "पार्टनर केँ धोखा दे के कऽ सकैत अछि?",
+      "propuesta": "अपन पार्टनर केँ धोखा देबाक सभसँ बेसी संभावना केकर अछि?"
     }
   ],
   "siguiente": [
     "ios",
     "quienMasProbableFrases",
-    0
+    70
   ]
 }
 <!-- AUDIT-END -->
