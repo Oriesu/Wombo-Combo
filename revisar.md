@@ -142,13 +142,49 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     "non_ios/game_data_en_world.json": "442c4bc6e33d4b8663bbd7d4340e2fd42db11428"
   },
   "revisado": {
-    "ios": {},
+    "ios": {
+      "frikiQuestions": [
+        [
+          0,
+          21
+        ]
+      ]
+    },
     "non_ios": {}
   },
-  "cambios": [],
+  "cambios": [
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "frikiQuestions",
+      "indice": 2,
+      "original": "बारी-बारी मिथिलाक लोकप्रिय खाना—दही-चूड़ा, तरुआ, पुआ जेकाँ—क नाम बाजू",
+      "propuesta": "बारी-बारी मिथिलाक लोकप्रिय खेनाइक नाम बाजू"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "frikiQuestions",
+      "indice": 8,
+      "original": "बारी-बारी «The Simpsons»क मशहूर डायलॉग बाजू",
+      "propuesta": "बारी-बारी «पंचायत» वेब सीरीज़क मशहूर डायलॉग बाजू"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "frikiQuestions",
+      "indice": 16,
+      "original": "बारी-बारी «The Simpsons»क पात्रक नाम बाजू",
+      "propuesta": "बारी-बारी «द सिम्पसन्स»क पात्रक नाम बाजू"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "frikiQuestions",
+      "indice": 19,
+      "original": "बारी-बारी «पिअब» लेल अलग-अलग चलताऊ शब्द कि अभिव्यक्ति बाजू",
+      "propuesta": "बारी-बारी «पिअब» लेल दोसर समानार्थी शब्द वा अभिव्यक्ति बाजू"
+    }
+  ],
   "siguiente": [
     "ios",
-    "frikiQuestions",
+    "challenges123",
     0
   ]
 }
