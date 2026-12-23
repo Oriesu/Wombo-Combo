@@ -140,6 +140,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           413
         ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          69
+        ]
       ]
     },
     "non_ios": {}
@@ -739,12 +745,89 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 398,
       "original": "Алып туруп «seen» кылып коё турган 3 түрдүү билдирүүнү ата",
       "propuesta": "Окуп туруп жооп бербей коё турган 3 түрдүү билдирүүнү ата"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 0,
+      "original": "Кимдин башы бир аз жетпей калышы көбүрөөк мүмкүн?",
+      "propuesta": "Кимдин акылы бир аз кем болушу мүмкүн?"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 9,
+      "original": "Ким Big Brother сыяктуу reality show'го чыгып калышы мүмкүн?",
+      "propuesta": "Ким «Чоң ага» (Big Brother) сыяктуу реалити-шоуго чыгып калышы мүмкүн?"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 10,
+      "original": "Ким азыр деле плюш оюнчук кучактап уктайт болушу мүмкүн?",
+      "propuesta": "Ким азыр деле жумшак оюнчук кучактап укташы мүмкүн?"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 31,
+      "original": "Ким Hunger Games'те жеңип чыгышы мүмкүн?",
+      "propuesta": "Ким «Ачкачылык оюндары» аттуу таймашта жеңип чыгышы мүмкүн?"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 39,
+      "original": "Ким өмүрүндө эң көп вагина жалаган болушу мүмкүн?",
+      "propuesta": "Ким өмүрүндө эң көп кыздын жыныс мүчөсүн жалаган болушу мүмкүн?"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 41,
+      "original": "Ким оюн башталгандан бери ичкен болуп түр көрсөтүп жүрүшү мүмкүн?",
+      "propuesta": "Ким оюн башталгандан бери ичкендей түр көрсөтүп жүрүшү мүмкүн?"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 44,
+      "original": "Ким флирт кылып жатып баарын бузуп коюшу мүмкүн? Бүгүн иши жүрүшсө, реваншка укугу бар",
+      "propuesta": "Ким бирөө менен таанышайын деп жатып баарын бузуп коюшу мүмкүн? Бүгүн кечинде иши жүрүшсө, реваншка укугу бар"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 52,
+      "original": "Ким экси тууралуу сөздү эң көп баштайт?",
+      "propuesta": "Ким мурунку сүйүктүүсүн сөз кылышы мүмкүн?"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 56,
+      "original": "Ким кыз/жигит бойдон өлүп калышы көбүрөөк мүмкүн?",
+      "propuesta": "Ким эч качан секс кылбай өлүп калышы мүмкүн?"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 58,
+      "original": "Кимге жакында жаңы боор керек болуп калышы мүмкүн?",
+      "propuesta": "Кимге тез арада жаңы боор керек болуп калышы мүмкүн?"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 69,
+      "original": "Ким баласына сериал, фильм же оюн каарманынын атын коюшу мүмкүн?",
+      "propuesta": "Ким баласына сериалдын, фильмдин же видеооюндун каарманынын атын коюшу мүмкүн?"
     }
   ],
   "siguiente": [
     "ios",
     "quienMasProbableFrases",
-    0
+    70
   ]
 }
 <!-- AUDIT-END -->
