@@ -164,6 +164,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           145
         ]
+      ],
+      "verdades": [
+        [
+          0,
+          59
+        ]
       ]
     },
     "non_ios": {}
@@ -1253,12 +1259,117 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 143,
       "original": "पोर्न बिना दुनिया कि अइसन दुनिया जहाँ साल में एक बेर Purge हो?",
       "propuesta": "पोर्न बिना दुनिया कि अइसन दुनिया जहाँ साल में एक बेर «द पर्ज» जइसन दिन हो?"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 0,
+      "original": "---- केकरा जानवर जइसन लगऽ हइ?",
+      "propuesta": "---- कोन जानवर जइसन लगऽ हइ?"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 4,
+      "original": "आमतौर पर केकरा पीछा कर करऽ हउ?",
+      "propuesta": "आमतौर पर सोशल मीडिया पर केकर प्रोफाइल चुपके-चुपके देखऽ हउ?"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 9,
+      "original": "कभी यौन सपना भइल हइ? पूरा कहानी सुनावऽ",
+      "propuesta": "कभी कामुक सपना आके नींद में चरमसुख मिलल हइ? पूरा कहानी सुनावऽ"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 11,
+      "original": "कभी एके रात में कई लोग से हुकअप कइलऽ हउ?",
+      "propuesta": "कभी एके रात में कई लोग के साथ चुम्मा-चाटी कइले हउ?"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 16,
+      "original": "तोर पिछला सेक्स कइसन रहल?",
+      "propuesta": "हाल में जे सेक्स कइले हउ, ऊ कइसन रहल?"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 18,
+      "original": "कतेक लोग के साथ हुकअप कइले हउ?",
+      "propuesta": "कतेक लोग के साथ चुम्मा-चाटी कइले हउ?"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 23,
+      "original": "मैराथन में एहिजा के पहिले पहुँचतइ, केकर फेफड़ा बाहर आ जइतइ आउर के धोखा करतइ?",
+      "propuesta": "हमनी सब मैराथन दौड़ऽ ही: के पहिले पहुँचतइ, केकर फेफड़ा बाहर आ जइतइ आउ के नकल करतइ?"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 27,
+      "original": "सबसे खराब कोन जगह हस्तमैथुन कर कइले हउ?",
+      "propuesta": "सबसे खराब कोन जगह हस्तमैथुन कइले हउ?"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 31,
+      "original": "तोर पसंदीदा पेय का हइ?",
+      "propuesta": "तोर पसंदीदा दारू वाला मिक्स ड्रिंक का हइ?"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 37,
+      "original": "एक दिन में सबसे जादे कतेक बेर हस्तमैथुन कर कइले हउ?",
+      "propuesta": "एक दिन में सबसे जादे कतेक बेर हस्तमैथुन कइले हउ?"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 38,
+      "original": "तोर राज लत/बुरी आदत का हइ?",
+      "propuesta": "तोर अइसन बुरी लत का हइ जे तू केहू के नइ बतावऽ?"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 39,
+      "original": "सबसे असहज कोन जगह टॉयलेट करे पड़ल हइ?",
+      "propuesta": "सबसे असहज कोन जगह पाखाना करे पड़ल हइ?"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 45,
+      "original": "100 साल जमा रहना रहके जागबऽ त पहिला सवाल का पूछबऽ?",
+      "propuesta": "100 साल बर्फ में जमल रहला के बाद जागबऽ त पहिला सवाल का पूछबऽ?"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 47,
+      "original": "आखिरी बार कब हो गेल हल ?",
+      "propuesta": "आखिरी बेर हस्तमैथुन कब कइलऽ?"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 49,
+      "original": "---- के जीभ चुम्मा देवे खातिर कतेक पेय चाही?",
+      "propuesta": "---- के जीभ से चुम्मा देवे खातिर कतेक ड्रिंक पीए पड़तउ?"
     }
   ],
   "siguiente": [
     "ios",
     "verdades",
-    0
+    60
   ]
 }
 <!-- AUDIT-END -->
