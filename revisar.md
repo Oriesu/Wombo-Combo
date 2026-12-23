@@ -99,7 +99,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          159
+          249
         ]
       ]
     },
@@ -448,12 +448,215 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 159,
       "original": "Faɗi dokoki 3 na asali don friends with benefits ya yi aiki",
       "propuesta": "Faɗi ƙa'idoji 3 na asali don abokantakar da ake yin jima'i ba tare da alkawarin soyayya ba ta yi aiki"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 161,
+      "original": "Faɗi jerin shiri 3 da kake ganin sun cancanci ƙarin seasons",
+      "propuesta": "Faɗi shirye-shiryen talabijin 3 da kake ganin sun cancanci a ƙara musu sabbin zango"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 164,
+      "original": "Faɗi yanayi 3 da lubricant ya zama dole",
+      "propuesta": "Faɗi yanayi 3 da man shafawa don sauƙaƙa zamewa yayin jima'i ya zama dole"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 168,
+      "original": "Faɗi gwaje-gwaje 3 da kake son sakamakonsu ya fito negative",
+      "propuesta": "Faɗi gwaje-gwaje 3 da kake son sakamakonsu ya nuna babu cuta ko abin da ake nema"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 170,
+      "original": "Faɗi amfani 3 na igiya",
+      "propuesta": "Faɗi hanyoyi 3 na amfani da igiya"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 171,
+      "original": "Faɗi amfani 3 da ba a saba yi da burushin haƙori na lantarki ba",
+      "propuesta": "Faɗi hanyoyi 3 da ba a saba amfani da burushin haƙora na lantarki da su ba"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 172,
+      "original": "Faɗi amfani 3 na kan shawa",
+      "propuesta": "Faɗi hanyoyi 3 na amfani da kan famfon wanka"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 177,
+      "original": "Faɗi manyan laifuka 3 na mutumin da ke damanka",
+      "propuesta": "Faɗi munanan halaye 3 mafi girma na mutumin da ke damanka"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 180,
+      "original": "Faɗi manyan amfani 3 na petroleum jelly",
+      "propuesta": "Faɗi manyan hanyoyi 3 na amfani da man Vaseline"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 181,
+      "original": "Cika wannan ta hanyoyi 3: Gara mutuwa da...",
+      "propuesta": "Cika wannan ta hanyoyi 3: Gara in mutu da in..."
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 185,
+      "original": "Ba da hujjoji 3 da wani mutumin da ake ɗauka mai tsarki bai kasance marar laifi sosai ba",
+      "propuesta": "Ba da hujjoji 3 da ke nuna cewa mutumin da kowa ke ɗauka mai tsarkin hali ba shi da tsarki kamar yadda ake zato"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 187,
+      "original": "Ba da uzuri 3 bayan ka gama cikin daƙiƙa 2",
+      "propuesta": "Ba da uzurai 3 bayan ka kai kololuwar jin daɗin jima'i cikin daƙiƙa 2"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 191,
+      "original": "Ba da dalilai 3 na yin quickie nan take a nan",
+      "propuesta": "Ba da dalilai 3 na yin jima'i na gaggawa a nan yanzu"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 197,
+      "original": "Ba da dalilai 3 na zama ba riga",
+      "propuesta": "Ba da dalilai 3 na yawo ba tare da rufe ɓangaren sama na jiki ba"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 202,
+      "original": "Ba da dalilai 3 na yafewa ko bayyana dalilin da azzakari bai tashi ba",
+      "propuesta": "Ba da dalilai 3 na yafewa ko bayyana dalilin da ya sa azzakari ya ƙi tashi"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 204,
+      "original": "Ba da dalilai 3 na amfani da binciken sirri a wayarka",
+      "propuesta": "Ba da dalilai 3 na amfani da yanayin binciken intanet a ɓoye a wayarka"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 205,
+      "original": "Ba da dalilai 3 na saka jaka a kan wani yayin jima'i",
+      "propuesta": "Ba da dalilai 3 na rufe kan wani da jaka yayin jima'i"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 210,
+      "original": "Ba da dalilai 3 na samun album na hotunan tsiraici",
+      "propuesta": "Ba da dalilai 3 na tara kundin hotunan tsiraici"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 211,
+      "original": "Ba da dalilai 3 na barin saƙo a lif",
+      "propuesta": "Ba da dalilai 3 na barin saƙo a cikin injin ɗagawa tsakanin bene-bene"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 213,
+      "original": "Ba da dalilai 3 na ɓoyewa a bayan gidan jirgin ƙasa ko metro",
+      "propuesta": "Ba da dalilai 3 na ɓoyewa a bandakin jirgin ƙasa ko tashar mota"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 216,
+      "original": "Ba da dalilai 3 na kai mai mashaya gida",
+      "propuesta": "Ba da dalilai 3 na kai ma'aikacin mashaya gidanka"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 221,
+      "original": "Ba da dalilai 3 na shiga shirin talabijin na zahiri tare da masoyinka",
+      "propuesta": "Ba da dalilai 3 na shiga shirin talabijin da ake nuna rayuwar mutane ta zahiri tare da masoyinka"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 222,
+      "original": "Ba da dalilai 3 na shiga shirin talabijin na zahiri kana kwaikwayon cewa ba ka da masoyi",
+      "propuesta": "Ba da dalilai 3 na shiga shirin talabijin na rayuwar zahiri kana nuna kamar ba ka da masoyi"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 225,
+      "original": "Ba da dalilai 3 na kwanciya da uba da ɗansa a cikin dare ɗaya",
+      "propuesta": "Ba da dalilai 3 na yin jima'i da uba da ɗansa duka"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 227,
+      "original": "Faɗi martani 3 idan masoyinka ya ba ka strap-on",
+      "propuesta": "Faɗi martani 3 idan masoyinka ya ba ka kayan jima'i mai kama da azzakari da ake ɗaurawa a ƙugu"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 229,
+      "original": "Faɗi hobbies 3 na masu kuɗi",
+      "propuesta": "Faɗi abubuwa 3 da masu kuɗi ke yi don nishaɗi"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 233,
+      "original": "Faɗi wawancin abubuwa 3 da ka yi kwanan nan",
+      "propuesta": "Faɗi abubuwan wauta 3 da ka yi kwanan nan"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 234,
+      "original": "Faɗi abubuwa 3 da suka fi reality TV zama na gaske",
+      "propuesta": "Faɗi abubuwa 3 da suka fi nonon bogi a shirin talabijin na neman masoyi zama na gaske"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 239,
+      "original": "Faɗi abubuwa 3 da ka iya su da matuƙar muni",
+      "propuesta": "Faɗi abubuwa 3 da ba ka iya yi sam"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 242,
+      "original": "Faɗi abubuwa 3 da mutane ke faɗa wasa da kai a bayanka",
+      "propuesta": "Faɗi maganganu 3 da mutane ke yi game da kai a bayanka"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    160
+    250
   ]
 }
 <!-- AUDIT-END -->
