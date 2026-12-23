@@ -166,7 +166,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          119
+          179
         ]
       ]
     },
@@ -3021,12 +3021,215 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 117,
       "original": "Banda koyemba nzembo. ---- asengeli kokoba. Soki ayebi te, amela ba gorgées 3",
       "propuesta": "Banda koyemba nzembo. ---- asengeli kokoba"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 120,
+      "original": "Tinda 'Nakanisi nakosala trio lelo na butu' mpe sima 'Oops, natindaki moto ya mabe' na moto oyo ---- aponi",
+      "propuesta": "Tinda 'Nakanisi nakosiba bato misato elongo lelo na butu' mpe nsima 'Oops, natindelaki moto ya mabe' na moto oyo ---- aponi"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 122,
+      "original": "Tinda demande na compte privé Instagram oyo groupe eponi. Soki bandimi yo liboso lisano esila, pesa ba gorgées 3",
+      "propuesta": "Tinda demande na compte privé Instagram oyo basani mosusu baponi. Soki bandimi yo liboso lisano esila, pona moto moko asalela bino imitation"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 131,
+      "original": "Zinga yo moko secondes 10 mpe tondisa verre sans kosopa. Soki olongi, bato nyonso bamela longola yo; soki okosi, mela",
+      "propuesta": "Zinga yo moko secondes 10 mpe meka kotondisa verre na mai kozanga kosopa ata litanga moko"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 132,
+      "original": "Balola bouteille to eloko ya ndenge wana mpe pesa moto oyo etali kiss",
+      "propuesta": "Balola bouteille to eloko ya ndenge wana mpe pesa moto oyo esɛngi lipwepwe"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 133,
+      "original": "Ganga 'GRENADE!' ntango nyonso olingi liboso tour na yo ezonga. Moto ya suka kozipa motó amela",
+      "propuesta": "Ganga 'GRENADE!' ntango nyonso olingi liboso ngala na yo ezonga. Moto ya suka kozipa motó abungi"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 135,
+      "original": "Loba na accent ya mboka mosusu tour moko. Soki oboyi to obosani, mela",
+      "propuesta": "Loba na accent ya mboka mosusu ngala moko"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 136,
+      "original": "Loba na mongongo ya GPS tour moko. Soki obosani, mela ba gorgées 3",
+      "propuesta": "Loba na mongongo ya GPS ngala moko"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 137,
+      "original": "Sala burpees ####, to mela ndambo ya nombre wana ya gorgées, arrondir likolo",
+      "propuesta": "Sala burpees ####"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 139,
+      "original": "Sala pompes 5 na mosani moko na se na yo. Mbala nyonso okiti, pesa ye kiss",
+      "propuesta": "Sala pompes 5 na mosani moko na se na yo. Mbala nyonso okiti, pesa ye lipwepwe"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 142,
+      "original": "Sala équipe na mosani oyo oponi. Mbala nyonso moko ameli, mosusu mpe amela",
+      "propuesta": "Sala équipe na mosani oyo oponi. Na ngala moko, bokosala elongo bamekano nyonso oyo ekokómela bino"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 143,
+      "original": "Mekola na nzoto ndenge 3 ya komikɔta na masoko sans kosalela maboko",
+      "propuesta": "Mekola na nzoto ndenge 3 ya kokweya masoko na yo kozanga kosalela maboko"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 144,
+      "original": "Sala pierre-papier-ciseaux na mosani ya mopanzi na yo ya mwasi. Oyo abungisi amela",
+      "propuesta": "Sala pierre-papier-ciseaux na mosani oyo azali na gauche na yo. Oyo abungi amekola eloko oyo molongi aponi"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 147,
+      "original": "Sala bras de fer na ----. Oyo abungisi amela ba gorgées 3",
+      "propuesta": "Sala bras de fer na ----. Molongi apona nzembo oyo oyo abungi akoyemba na monoko ya kokangama"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 148,
+      "original": "Sala rap na maloba 5 oyo basani mosusu bapesi yo. Bango bakata soki obiki to omeli",
+      "propuesta": "Sala rap na maloba 5 oyo basani mosusu bapesi yo. Bango bakopesa yo note"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 151,
+      "original": "Sala squat moko na eloko ekangami équilibre likolo ya motó. Soki ekweyi, mela ba gorgées 2",
+      "propuesta": "Fanda mpe telema mbala moko na eloko moko ya équilibre likolo ya motó na yo"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 152,
+      "original": "Zwa selfie na verre na yo mpe tinda photo na mama na yo, to mela ba gorgées 3",
+      "propuesta": "Zwa selfie na eloko ya kokamwa koleka oyo ozwi mpe tinda photo na mama na yo"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 154,
+      "original": "Zwa photo oyo ezali kolakisa double menton mpe tinda na crush na yo",
+      "propuesta": "Zwa photo oyo ezali kolakisa double menton na yo mpe tinda na moto oyo olingaka"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 155,
+      "original": "Yoka nsolo ya mpema ya bato nyonso na groupe mpe loba nani azali na oyo ya mabe koleka",
+      "propuesta": "Yoka nsolo ya mpema ya bato nyonso na groupe mpe loba nani azali na mpema ya nsolo mabe koleka"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 157,
+      "original": "Mekola moto moko na groupe mpe tika basusu bakanisa nani",
+      "propuesta": "Mekola moto moko na groupe mpe tika basusu bayeba nani ezali"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 158,
+      "original": "Mekola banyama mibale. Soki moto moko te ayebi, mela ba gorgées 2",
+      "propuesta": "Mekola banyama mibale. Groupe esengeli koyeba ezali banyama nini"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 160,
+      "original": "Mekola mosani oyo groupe eponi. Soki basani bakanisi osalaki yango malamu te, mela ba gorgées 2",
+      "propuesta": "Mekola mosani oyo groupe eponi. Basani bakopesa yo note na ndenge omekoli ye"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 165,
+      "original": "Mekola nyama oyo mosani ya mopanzi na yo ya mobali aponi",
+      "propuesta": "Mekola nyama oyo mosani oyo azali na droite na yo aponi"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 167,
+      "original": "Mekola scène moko ya film. Soki moto moko te ayebi, mela",
+      "propuesta": "Mekola scène moko ya film. Basusu basengeli koyeba film nini ezali"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 168,
+      "original": "Mekola film célèbre. Moto ya liboso koyeba apesa ba gorgées 3",
+      "propuesta": "Mekola film oyo eyebani mingi. Moto ya liboso koyeba aponi film oyo elandi"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 169,
+      "original": "Improviser rap ya secondes 10",
+      "propuesta": "Bimisa rap ya secondes 10 na makanisi na yo kaka"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 170,
+      "original": "Bobongola chemise na yo na ya moto ya genre mosusu",
+      "propuesta": "Bongola T-shirt na yo na ya moto ya sexe mosusu"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 171,
+      "original": "Kanisa lisolo mpo na mosani ya mopanzi na yo ya mobali",
+      "propuesta": "Bimisa lisolo moko mpo na mosani oyo azali na droite na yo"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 172,
+      "original": "Benga moninga moko aye na soirée. Soki aye te, mela ba gorgées 3",
+      "propuesta": "Benga moninga moko aya na soirée. Meka kondimisa ye aya"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 173,
+      "original": "Moto ya loboko na yo ya mobali apona elamba moko oyo okolongola",
+      "propuesta": "Mosani oyo azali na droite na yo apona elamba moko oyo okolongola"
     }
   ],
   "siguiente": [
     "ios",
     "retos",
-    120
+    180
   ]
 }
 <!-- AUDIT-END -->
