@@ -193,6 +193,18 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           283
         ]
+      ],
+      "equipos": [
+        [
+          0,
+          128
+        ]
+      ],
+      "beber": [
+        [
+          0,
+          87
+        ]
       ]
     }
   },
@@ -22631,11 +22643,1530 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 283,
       "original": "ꆏ惨了：ꃅ #### burpees",
       "propuesta": "ꆏꌬ：ꅉꇬꑌꄉꇇꑍꑭꑍꄂ，ꑭꑍꑭꊁꏯꅐꄉꀱꇁꄉꀀꄓꄉꐂ #### ꄐ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 0,
+      "original": "----，ꆏꌩꏪꊿꁥ里ꐥ几个单身ꌠꊿ，ꆏ就ꎧꅝ几口",
+      "propuesta": "----，ꅽꊿꁥꇬꉂꌠꊿꀋꐥꌠꊿꂱꑱꎆꃅꎧꁠꆤꋍꆤꅝ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 1,
+      "original": "----，ꆏ从0开始，每次加4，数到100。全部数对则另一ꌩꏪꊿꁥꈊꋋꂷꇬꀋꄿ；出错则ꅽꌩꏪꊿꁥꈊꋋꂷꇬꀋꄿ，而且另一ꌩꏪꊿꁥ可以给ꆏꋍꌩꏪꌤ。",
+      "propuesta": "----，0 ꄉꇬꂾꇖꋍꄐꋍꄐꇱꄉ 100 ꑟꃷ。100 ꑟꄉꀋꆹꑽꆏꉻꊿꁥꈔ。ꆹꑽꆏꅽꊿꁥꈔꄉꉻꊿꁥꆏꏭꃅꎭꌠꌤꋍꑵꌞ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 2,
+      "original": "----，ꆏꌠ命运交给ꌩꏪꊿꁥ ꃅꐯ：ꆍꌩꏪꊿꁥ每ꐥ一台屏幕裂掉或破掉ꌠꄆꅇ，ꆏ就ꎧꅝ1口",
+      "propuesta": "----，ꅽꊿꁥꇬꄆꅇꄆꑳꇬꈂꐈꀋꉬꆏꈿꁮꌠꄆꅇꂱꑱꎆꃅꎧꁠꆤꋍꆤꅝ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 3,
+      "original": "----，10ꇙ内ꉙꄉ5个以同一字母开头ꌠꇩꏤ。成功则另一ꌩꏪꊿꁥꈊꋋꂷꇬꀋꄿ，否则ꅽꌩꏪꊿꁥꈊꋋꂷꇬꀋꄿ。",
+      "propuesta": "----，10 s ꇬꁱꂷꑍꀋꉬꌠꂴꐯꅐꌠꃅꄷꉬꂷꂓꉉ。ꃅꌬꆏꉻꊿꁥꈩꀜꋋꈭꈔ，ꀋꉬꆏꅽꊿꁥꈔ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 4,
+      "original": "----，从ꅽꌩꏪꊿꁥ选ꋍꊿꎧꅝ一小杯烈ꎧ。如果拒绝，ꅽꌩꏪꊿꁥꈊꋋꂷꇬꀋꄿ。",
+      "propuesta": "----，ꅽꊿꁥꇬꊿꋍꂷꌋꄉꎧꀞꍗꋍꂷꅝꄻ。ꋌꀋꈁꆏꅽꊿꁥꈩꀜꋋꈭꈔ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 5,
+      "original": "----，从头部高度把一枚硬币丢进杯子。ꆏꐥ3次ꊜꋽꄮ。丢中则另一ꌩꏪꊿꁥꈊꋋꂷꇬꀋꄿ，全部没中则ꅽꌩꏪꊿꁥꈊꋋꂷꇬꀋꄿ。",
+      "propuesta": "----，ꅽꀂꏾꈯꄿꄉꎆꅊꋍꂷꀞꍗꇬꇵꎭ。ꆏꌕꄐꃅꄎ。ꇵꑌꆏꉻꊿꁥꈩꀜꋋꈭꈔ，ꌕꄐꈀꐥꀋꑌꆏꅽꊿꁥꈔ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 6,
+      "original": "----，如果ꆏ和同一ꌩꏪꊿꁥ的一名ꐋꀨ都同意，就ꈜ对ꈜꁬ一下，ꅽꌩꏪꊿꁥꊋ。否则ꅽꌩꏪꊿꁥꈊꋋꂷꇬꀋꄿ。",
+      "propuesta": "----，ꆏꌋꆀꅽꊿꁥꇬꊿꋍꂷꑍꂷꈁꆏꂱꑆꐊꄉꁬꏶ。ꅽꊿꁥꊋ。ꀋꃅꈁꆏꅽꊿꁥꈩꀜꋋꈭꈔ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 7,
+      "original": "----，ꆏꐥ1ꃏ仔细看另一ꌩꏪꊿꁥꌠꃢꈜ。然后离开，ꋀꊇ会根据outfit准备6个ꅇꎼ。",
+      "propuesta": "----，ꆏ1 min ꇬꉻꊿꁥꃢꈜꑽꏹꉜ，ꊁꆏꅐꁧ。ꋀꊇꃢꈜꅇꂷꃘꑵꅲꎭꌠꄻ。ꆏꌕꑵꅇꀱꉉꉬꆏꅽꊿꁥꊋ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 8,
+      "original": "----，ꆏꌠꌩꏪꊿꁥ必须二选一：让ꆏ把ꎺꀉꌠꎧꎧꅝꀐ，或者每个ꌩꏪꊿꁥ ꃅꐯ各ꎧꅝ1口。真正ꌠꃅꐯ就在这一刻见分晓",
+      "propuesta": "----，ꅽꊿꁥꆏꎧꀞꍗꈀꐥꅝꌦꄻꌠꅀꊿꂱꑱꎧꁠꆤꋍꆤꅝꌠꌋꎭ。ꋋꄮꆏꅽꐋꀨꅇꐯꌠꌧꄎ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 9,
+      "original": "----，ꆍꌩꏪꊿꁥ倒着ꉙ完整个英文字母表，每ꊿꋍ字母。有人出错则ꅽꌩꏪꊿꁥꈊꋋꂷꇬꀋꄿ；全部正确则另一ꌩꏪꊿꁥꈊꋋꂷꇬꀋꄿ。",
+      "propuesta": "----，ꆍꊿꁥꑱꇩꉙꁱꂷꊁꄉꂴꏯꀱꄉꂱꑱꋍꂷꉉ。ꊿꋍꂷꆹꑽꆏꆍꊿꁥꈩꀜꋋꈭꈔ；A ꑟꆏꉻꊿꁥꈔ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 10,
+      "original": "----，ꆍꌩꏪꊿꁥ必须安静1ꃏ。有人开口则ꅽꌩꏪꊿꁥꈊꋋꂷꇬꀋꄿ，否则另一ꌩꏪꊿꁥꈊꋋꂷꇬꀋꄿ。",
+      "propuesta": "----，ꆍꊿꁥ1 min ꇬꅇꀋꉉꄉꐥ。ꊿꋍꂷꅇꉉꆏꆍꊿꁥꈩꀜꋋꈭꈔ，ꀋꉬꆏꉻꊿꁥꈔ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 11,
+      "original": "----，选另一ꌩꏪꊿꁥ一名ꌩꏪꊿ闭眼，只用手摸来辨认ꆏ给的3样ꀋꂿ。答错任何一样则他所在ꌩꏪꊿꁥꈊꋋꂷꇬꀋꄿ；全部答对则ꅽꌩꏪꊿꁥꈊꋋꂷꇬꀋꄿ。",
+      "propuesta": "----，ꉻꊿꁥꄉꊿꋍꂷꌋꄉꑓꂭꄻ。ꆏꌞꌠꊵꑵꌕꑵꇇꌌꐛꄉꑞꉬꌠꄤ。ꋍꑵꑌꄤꆹꑽꆏꋌꊿꁥꈩꀜꋋꈭꈔ；ꌕꑵꈀꐥꄤꉬꆏꅽꊿꁥꈔ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 12,
+      "original": "数到3，ꂷꌠꊿ一起憋气。ꂴꐯ个忍不住呼吸ꌠꊿ所在ꌩꏪꊿꁥꈊꋋꂷꇬꀋꄿ。",
+      "propuesta": "ꌕꃷꑟꆏꊿꈀꐥꐞꇈꌠꋇ。ꇬꂾꌗꅐꌠꊿꊿꁥꈩꀜꋋꈭꈔ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 13,
+      "original": "ꌩꏪꊿꁥꑍꂷ轮流问对方不涉及隐私ꌠꅇꎼ。最先答不出来ꌠꌩꏪꊿꁥꈊꋋꂷꇬꀋꄿ。",
+      "propuesta": "ꊿꁥꑍꁥꋴꑌꁮꃅꅇꂷꉘꌠꀋꉬꌠꅇꂷꐊꅲ。ꇬꂾꅇꀱꀋꉉꄎꌠꊿꁥꈩꀜꋋꈭꈔ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 14,
+      "original": "ꌩꏪꊿꁥꑍꂷ轮流问对方私ꊿꅇꎼ，每个问题都要回答。问出最尴尬问题ꌠꌩꏪꊿꁥꊋ。",
+      "propuesta": "ꊿꁥꑍꁥꋴꑌꁮꃅꅇꂷꉘꌠꐊꅲꄉꅇꀱꉉ。ꎲꄏꀉꑌꌠꅇꂷꅲꌠꊿꁥꈩꀜꋋꈭꊋ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 15,
+      "original": "最近一次网购时间最接近现在ꌠꊿ所在ꌩꏪꊿꁥꈊꋋꂷꇬꀋꄿ。",
+      "propuesta": "ꃷꁨꇬꊵꑵꃼꀐꌠꄮꀋꃅꌠꌋꆀꄹꀉꑌꌠꊿꊿꁥꈩꀜꋋꈭꈔ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 16,
+      "original": "最矮ꌠꊿ所在ꌩꏪꊿꁥꈊꋋꂷꇬꀋꄿ。",
+      "propuesta": "ꈯꄿꂶꎭꀉꑌꌠꊿꊿꁥꈩꀜꋋꈭꈔ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 17,
+      "original": "ꌩꏪꊿꁥ ꂷꂷ派一ꊿꎧꅝ一杯烈ꎧ。ꎧꅝꀐ后把ꎧꀀ倒扣，手指压在杯底上绕着ꎧꀀ转5圈。",
+      "propuesta": "ꊿꁥꂱꑱꎃꊐꊿꋍꂷꌋꄉꎧꀞꍗꋍꂷꅝ。ꅝꌦꄮꀞꍗꀱꅔꄉꍌꊪꇬꄂ，ꇇꏸꋍꏸꌌꐛꄉꀞꍗꈭꈭꉬꄐꁧ。ꇬꂾꌬꌠꊿꊿꁥꊋ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 18,
+      "original": "ꊿꋍꊈꋑꀋꋒꃅꊿꋍꂷꌋꌊ，**** ꋓꉚꎻ。",
+      "propuesta": "ꊿꁥꂱꑱꎃꊐꊿꋍꂷꌋꄉ **** ꇬꊋꑌꎭꄻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 19,
+      "original": "ꊿꋍꊈꋑꀋꋒꃅꊿꋍꂷꌋꌊ，**** ꋓꉚꎻ。",
+      "propuesta": "ꊿꁥꂱꑱꎃꊐꊿꋍꂷꌋꄉ **** ꇬꊋꑌꎭꄻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 20,
+      "original": "ꊿꋍꊈꋑꀋꋒꃅꊿꋍꂷꌋꌊ，**** ꋓꉚꎻ。",
+      "propuesta": "ꊿꁥꂱꑱꎃꊐꊿꋍꂷꌋꄉ **** ꇬꊋꑌꎭꄻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 21,
+      "original": "ꊿꋍꊈꋑꀋꋒꃅꊿꋍꂷꌋꌊ，**** ꋓꉚꎻ。",
+      "propuesta": "ꊿꁥꂱꑱꎃꊐꊿꋍꂷꌋꄉ **** ꇬꊋꑌꎭꄻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 22,
+      "original": "ꊿꋍꊈꋑꀋꋒꃅꊿꋍꂷꌋꌊ，**** ꋓꉚꎻ。",
+      "propuesta": "ꊿꁥꂱꑱꎃꊐꊿꋍꂷꌋꄉ **** ꇬꊋꑌꎭꄻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 23,
+      "original": "ꊿꋍꊈꋑꀋꋒꃅꊿꋍꂷꌋꌊ，**** ꋓꉚꎻ。",
+      "propuesta": "ꊿꁥꂱꑱꎃꊐꊿꋍꂷꌋꄉ **** ꇬꊋꑌꎭꄻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 24,
+      "original": "ꊿꋍꊈꋑꀋꋒꃅꊿꋍꂷꌋꌊ，**** ꋓꉚꎻ。",
+      "propuesta": "ꊿꁥꂱꑱꎃꊐꊿꋍꂷꌋꄉ **** ꇬꊋꑌꎭꄻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 25,
+      "original": "ꊿꋍꊈꋑꀋꋒꃅꊿꋍꂷꌋꌊ，**** ꋓꉚꎻ。",
+      "propuesta": "ꊿꁥꂱꑱꎃꊐꊿꋍꂷꌋꄉ **** ꇬꊋꑌꎭꄻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 26,
+      "original": "ꊿꋍꊈꋑꀋꋒꃅꊿꋍꂷꌋꌊ，**** ꋓꉚꎻ。",
+      "propuesta": "ꊿꁥꂱꑱꎃꊐꊿꋍꂷꌋꄉ **** ꇬꊋꑌꎭꄻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 27,
+      "original": "ꊿꋍꊈꋑꀋꋒꃅꊿꋍꂷꌋꌊ，**** ꋓꉚꎻ。",
+      "propuesta": "ꊿꁥꂱꑱꎃꊐꊿꋍꂷꌋꄉ **** ꇬꊋꑌꎭꄻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 28,
+      "original": "ꊿꋍꊈꋑꀋꋒꃅꊿꋍꂷꌋꌊ，**** ꋓꉚꎻ。",
+      "propuesta": "ꊿꁥꂱꑱꎃꊐꊿꋍꂷꌋꄉ **** ꇬꊋꑌꎭꄻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 29,
+      "original": "ꊿꋍꊈꋑꀋꋒꃅꊿꋍꂷꌋꌊ，**** ꋓꉚꎻ。",
+      "propuesta": "ꊿꁥꂱꑱꎃꊐꊿꋍꂷꌋꄉ **** ꇬꊋꑌꎭꄻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 30,
+      "original": "ꊿꋍꊈꋑꀋꋒꃅꊿꋍꂷꌋꌊ，**** ꋓꉚꎻ。",
+      "propuesta": "ꊿꁥꂱꑱꎃꊐꊿꋍꂷꌋꄉ **** ꇬꊋꑌꎭꄻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 31,
+      "original": "ꊿꋍꊈꋑꀋꋒꃅꊿꋍꂷꌋꌊ，**** ꋓꉚꎻ。",
+      "propuesta": "ꊿꁥꂱꑱꎃꊐꊿꋍꂷꌋꄉ **** ꇬꊋꑌꎭꄻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 32,
+      "original": "ꊿꋍꊈꋑꀋꋒꃅꊿꋍꂷꌋꌊ，**** ꋓꉚꎻ。",
+      "propuesta": "ꊿꁥꂱꑱꎃꊐꊿꋍꂷꌋꄉ **** ꇬꊋꑌꎭꄻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 33,
+      "original": "ꊿꋍꊈꋑꀋꋒꃅꊿꋍꂷꌋꌊ，**** ꋓꉚꎻ。",
+      "propuesta": "ꊿꁥꂱꑱꎃꊐꊿꋍꂷꌋꄉ **** ꇬꊋꑌꎭꄻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 34,
+      "original": "ꊿꋍꊈꋑꀋꋒꃅꊿꋍꂷꌋꌊ，**** ꋓꉚꎻ。",
+      "propuesta": "ꊿꁥꂱꑱꎃꊐꊿꋍꂷꌋꄉ **** ꇬꊋꑌꎭꄻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 35,
+      "original": "ꊿꋍꊈꋑꀋꋒꃅꊿꋍꂷꌋꌊ，**** ꋓꉚꎻ。",
+      "propuesta": "ꊿꁥꂱꑱꎃꊐꊿꋍꂷꌋꄉ **** ꇬꊋꑌꎭꄻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 36,
+      "original": "ꊿꋍꊈꋑꀋꋒꃅꊿꋍꂷꌋꌊ，**** ꋓꉚꎻ。",
+      "propuesta": "ꊿꁥꂱꑱꎃꊐꊿꋍꂷꌋꄉ **** ꇬꊋꑌꎭꄻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 37,
+      "original": "ꊿꋍꊈꋑꀋꋒꃅꊿꋍꂷꌋꌊ，**** ꋓꉚꎻ。",
+      "propuesta": "ꊿꁥꂱꑱꎃꊐꊿꋍꂷꌋꄉ **** ꇬꊋꑌꎭꄻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 38,
+      "original": "ꊿꋍꊈꋑꀋꋒꃅꊿꋍꂷꌋꌊ，**** ꋓꉚꎻ。",
+      "propuesta": "ꊿꁥꂱꑱꎃꊐꊿꋍꂷꌋꄉ **** ꇬꊋꑌꎭꄻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 39,
+      "original": "ꊿꋍꊈꋑꀋꋒꃅꊿꋍꂷꌋꌊ，**** ꋓꉚꎻ。",
+      "propuesta": "ꊿꁥꂱꑱꎃꊐꊿꋍꂷꌋꄉ **** ꇬꊋꑌꎭꄻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 40,
+      "original": "ꊿꋍꊈꋑꀋꋒꃅꊿꋍꂷꌋꌊ，**** ꋓꉚꎻ。",
+      "propuesta": "ꊿꁥꂱꑱꎃꊐꊿꋍꂷꌋꄉ **** ꇬꊋꑌꎭꄻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 41,
+      "original": "ꊿꋍꊈꋑꀋꋒꃅꊿꋍꂷꌋꌊ，**** ꋓꉚꎻ。",
+      "propuesta": "ꊿꁥꂱꑱꎃꊐꊿꋍꂷꌋꄉ **** ꇬꊋꑌꎭꄻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 42,
+      "original": "ꊿꋍꊈꋑꀋꋒꃅꊿꋍꂷꌋꌊ，**** ꋓꉚꎻ。",
+      "propuesta": "ꊿꁥꂱꑱꎃꊐꊿꋍꂷꌋꄉ **** ꇬꊋꑌꎭꄻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 43,
+      "original": "ꊿꋍꊈꋑꀋꋒꃅꊿꋍꂷꌋꌊ，**** ꋓꉚꎻ。",
+      "propuesta": "ꊿꁥꂱꑱꎃꊐꊿꋍꂷꌋꄉ **** ꇬꊋꑌꎭꄻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 44,
+      "original": "ꊿꋍꊈꋑꀋꋒꃅꊿꋍꂷꌋꌊ，**** ꋓꉚꎻ。",
+      "propuesta": "ꊿꁥꂱꑱꎃꊐꊿꋍꂷꌋꄉ **** ꇬꊋꑌꎭꄻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 45,
+      "original": "ꊿꋍꊈꋑꀋꋒꃅꊿꋍꂷꌋꌊ，**** ꋓꉚꎻ。",
+      "propuesta": "ꊿꁥꂱꑱꎃꊐꊿꋍꂷꌋꄉ **** ꇬꊋꑌꎭꄻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 46,
+      "original": "ꊿꋍꊈꋑꀋꋒꃅꊿꋍꂷꌋꌊ，**** ꋓꉚꎻ。",
+      "propuesta": "ꊿꁥꂱꑱꎃꊐꊿꋍꂷꌋꄉ **** ꇬꊋꑌꎭꄻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 47,
+      "original": "ꊿꋍꊈꋑꀋꋒꃅꊿꋍꂷꌋꌊ，**** ꋓꉚꎻ。",
+      "propuesta": "ꊿꁥꂱꑱꎃꊐꊿꋍꂷꌋꄉ **** ꇬꊋꑌꎭꄻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 48,
+      "original": "ꊿꋍꊈꋑꀋꋒꃅꊿꋍꂷꌋꌊ，**** ꋓꉚꎻ。",
+      "propuesta": "ꊿꁥꂱꑱꎃꊐꊿꋍꂷꌋꄉ **** ꇬꊋꑌꎭꄻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 49,
+      "original": "ꊿꋍꊈꋑꀋꋒꃅꊿꋍꂷꌋꌊ，**** ꋓꉚꎻ。",
+      "propuesta": "ꊿꁥꂱꑱꎃꊐꊿꋍꂷꌋꄉ **** ꇬꊋꑌꎭꄻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 50,
+      "original": "ꊿꋍꊈꋑꀋꋒꃅꊿꋍꂷꌋꌊ，**** ꋓꉚꎻ。",
+      "propuesta": "ꊿꁥꂱꑱꎃꊐꊿꋍꂷꌋꄉ **** ꇬꊋꑌꎭꄻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 51,
+      "original": "ꌩꏪꊿꁥꂷꂷ派一ꊿ走秀。台步表现最差ꌠꊿ所在ꌩꏪꊿꁥꈊꋋꂷꇬꀋꄿ。",
+      "propuesta": "ꊿꁥꂱꑱꊿꋍꂷꌋꄉꃢꈜꉜꄻꄉꁧꌠꈩꀜꃅ。ꁧꌠꃅꄸꀉꑌꌠꊿꊿꁥꈩꀜꋋꈭꈔ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 52,
+      "original": "ꌩꏪꊿꁥ ꂷꂷ各派一ꊿ离开房间，然后把3样ꀋꂿ藏在ꎺꀉꌩꏪꊿ身上。两位代表蒙眼后ꐥ2ꃏ找出对方ꌩꏪꊿꁥꌠꀋꂿ。",
+      "propuesta": "ꊿꁥꂱꑱꊿꋍꂷꌋꄉꁨꇬꄉꅐꁧꄻ。ꊿꁥꂱꑱꊵꑵꌕꑵꅽꊿꁥꊿꇭꀧꇬꉘ。ꎃꊐꊿꑓꉱꄉ2 min ꇬꉻꊿꁥꉘꌠꊵꑵꎹ。ꎹꑌꀉꑌꌠꊿꁥꊋ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 53,
+      "original": "ꌩꏪꊿꁥ ꂷꂷ选出最大ꌠ烟枪。两位代表各ꎧꅝ1口，当作警告",
+      "propuesta": "ꊿꁥꂱꑱꅝꌠꀉꑌꌠꊿꋍꂷꌋ。ꑍꂷꂱꑱꎧꁠꆤꋍꆤꅝ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 54,
+      "original": "ꌩꏪꊿꁥ ꂷꂷ选出大腿最强ꌠꊿ，20ꇙ内比ꈀꂷ深蹲最多。",
+      "propuesta": "ꊿꁥꂱꑱꁱꊋꑌꀉꑌꌠꊿꋍꂷꌋ。20 s ꇬꑌꄉꀀꄓꄉꊋꑌꎭ。ꃅꄐꀉꑌꌠꊿꁥꊋ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 55,
+      "original": "ꌩꏪꊿꁥꂷꂷ派一ꊿ比俯卧撑。做得最少ꌠꊿ所在ꌩꏪꊿꁥꈊꋋꂷꇬꀋꄿ。",
+      "propuesta": "ꊿꁥꂱꑱꊿꋍꂷꌋꄉꇇꑍꇇꌌꇭꀧꐕꄉꊋꑌꎭ。ꃅꄐꀄꊭꀉꑌꌠꊿꊿꁥꈩꀜꋋꈭꈔ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 56,
+      "original": "ꌩꏪꊿꁥ ꂷꂷ派一名代表，把ꎧꀀ倒满。",
+      "propuesta": "ꊿꁥꂱꑱꎃꊐꊿꋍꂷꌋꄉꀞꍗꁰꇅꃅꎧꏴ。ꎧꅝꌦꄉꀞꍗꇇꏸꌌꐂꄻꄉꀱꅔꌠꇬꂾꃅꄎꌠꊿꊿꁥꊋ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 57,
+      "original": "ꌩꏪꊿꁥꂷꂷ选出那个总是迟到ꌠꊿ。两ꊿ比赛谁先ꎧꅝꀐꎺꀉꌠꎧ，最先喝完ꌠꊿꊋ。",
+      "propuesta": "ꊿꁥꂱꑱꄮꁨꇁꌠꀉꑌꌠꊿꋍꂷꌋ。ꑍꂷꎧꅝꌦꌠꊋꑌꎭ。ꇬꂾꎧꅝꌦꌠꊿꊋ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 58,
+      "original": "ꌩꏪꊿꁥꂷꂷ选出关于前任故事最戏剧化ꌠꊿ，把细节都ꉙ出来。故事最惨ꌠꊿ所在ꌩꏪꊿꁥꊋ。",
+      "propuesta": "ꊿꁥꂱꑱꉻꉂꌠꊿꅇꂷꉌꂵꄸꀉꑌꐥꌠꊿꌋ。ꑍꂷꈀꐥꅇꂷꉉ。ꅇꂷꉌꂵꄸꀉꑌꌠꊿꊿꁥꊋ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 59,
+      "original": "ꌩꏪꊿꁥꂷꂷꐥ30ꇙ写出尽可能多的歌词里有“ꎧꅝ”ꌠꑵ。写得较少ꌠꌩꏪꊿꁥꈊꋋꂷꇬꀋꄿ。",
+      "propuesta": "ꊿꁥꂱꑱ30 s ꇬ «ꅝ» ꅇꂷꐥꌠꑵꉙꂓꀉꑌꁱ。ꁱꑌꀄꊭꀉꑌꌠꊿꁥꈩꀜꋋꈭꈔ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 60,
+      "original": "ꂷꌠꊿꉙꄉꎺꀉꌠ星座。星座种类最多ꌠꌩꏪꊿꁥꊋ。",
+      "propuesta": "ꈩꀜꊿꂱꑱꅽꈎꆪꑍꌗꌐꂷꉉ。ꌐꂷꑵꀉꑌꐥꌠꊿꁥꊋ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 61,
+      "original": "刚才ꉬ哪一ꌩꏪꊿꁥꊁꆏꎧꅝꌠ？很好，ꀱꎧꅝ一次",
+      "propuesta": "ꈀꁥꌐꂫꎧꅝꀐ？ꉾ。ꋀꊇꎧꀱꄉꅝ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 62,
+      "original": "未读ꅇꆠ最多ꌠꊿ所在ꌩꏪꊿꁥꈊꋋꂷꇬꀋꄿ。",
+      "propuesta": "ꅇꂷꀋꉜꀋꉆꌠꀉꑌꐥꌠꊿꊿꁥꈩꀜꋋꈭꈔ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 63,
+      "original": "最年长ꌠꌩꏪꊿ所在ꌩꏪꊿꁥꊋ。",
+      "propuesta": "ꈎꀉꑌꌠꈩꀜꊿꊿꁥꊋ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 64,
+      "original": "这周睡得最少ꌠꊿ所在ꌩꏪꊿꁥꈊꋋꂷꇬꀋꄿ。",
+      "propuesta": "ꆏꊂꋋꆏꇬꏀꀄꊭꀉꑌꌠꊿꊿꁥꈩꀜꋋꈭꈔ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 65,
+      "original": "ꌩꏪꊿꁥ里ꒆꑍ最接近ꉪꑍꌠꊿ所在ꌩꏪꊿꁥꊋ.",
+      "propuesta": "ꒆꑍꀃꑍꌋꆀꄹꀉꑌꌠꊿꊿꁥꊋ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 66,
+      "original": "单身ꊿ数最多ꌠꌩꏪꊿꁥ为单身好生活干杯",
+      "propuesta": "ꉂꌠꊿꀋꐥꌠꊿꀉꑌꐥꌠꊿꁥꐥꌠꉾꌠꒉꄸꎧꀞꍗꐕꄉꅝ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 67,
+      "original": "Xiaohongshu ꇬ粉丝总数最多ꌠꌩꏪꊿꁥꊋ。",
+      "propuesta": "Xiaohongshu ꇬꊂꈹꌠꊿꀉꑌꐥꌠꊿꁥꊋ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 68,
+      "original": "全ꌩꏪꊿꁥ衣服颜色种类最多ꌠꌩꏪꊿꁥꊋ。",
+      "propuesta": "ꊿꁥꊿꃢꈜꑓꂄꑵꀉꑌꐥꌠꊿꁥꊋ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 69,
+      "original": "ꎧꀀ里ꎧ最满ꌠꌩꏪꊿꁥ全部ꎧꅝꀐ。ꌩꏪꊿꁥ ꃅꐯ之间可以互相帮忙",
+      "propuesta": "ꎧꀞꍗꇬꎧꀉꑌꐥꌠꊿꁥꎧꈀꐥꅝꌦ。ꊿꁥꋍꁥꇬꐊꄉꇤꀨꄎ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 70,
+      "original": "ꎧꀀ里ꎧ种类最多ꌠꌩꏪꊿꁥꊋ。另一ꌩꏪꊿꁥ下次可以试试新种类的ꎧ。",
+      "propuesta": "ꊿꁥꊿꀞꍗꇬꎧꑵꀉꑌꐥꌠꊿꁥꊋ。ꈔꌠꊿꁥꊁꆏꑵꀉꑌꌠꌋꄎ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 71,
+      "original": "全ꌩꏪꊿꁥ穿孔最多ꌠꌩꏪꊿꁥꊋ.",
+      "propuesta": "ꇭꀧꇬꐬꂿꄉꅑꌠꊵꑵꀉꑌꐥꌠꊿꁥꊋ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 72,
+      "original": "前任总数最多ꌠꌩꏪꊿꁥꈊꋋꂷꇬꀋꄿ。",
+      "propuesta": "ꉻꉂꌠꊿꀉꑌꐥꌠꊿꁥꈩꀜꋋꈭꈔ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 73,
+      "original": "装了交友软件ꌠꊿ最多ꌠꌩꏪꊿꁥ一起举杯，为爱情ꎧꅝ一杯",
+      "propuesta": "ꉂꌠꊿꎹꄎꌠꄆꅇꏦꌤꐥꌠꊿꀉꑌꐥꌠꊿꁥꉂꌠꒉꄸꎧꀞꍗꐕꄉꅝ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 74,
+      "original": "戴眼镜或隐形眼镜ꊿ数最多ꌠꌩꏪꊿꁥꈊꋋꂷꇬꀋꄿ。",
+      "propuesta": "ꑓꑳꈚꌠꊿꀉꑌꐥꌠꊿꁥꈩꀜꋋꈭꈔ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 75,
+      "original": "Douyin ꇬ发过视频ꌠꌩꏪꊿ最多ꌠꌩꏪꊿꁥꈊꋋꂷꇬꀋꄿ。",
+      "propuesta": "Douyin ꇬꄆꑳꎭꀐꌠꊿꀉꑌꐥꌠꊿꁥꈩꀜꋋꈭꈔ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 76,
+      "original": "ꑌꊂ纹身总数最多ꌠꌩꏪꊿꁥꈊꋋꂷꇬꀋꄿ。一样多则本轮平局。",
+      "propuesta": "ꇙꇙꌐꇭꀧꇬꁱꌠꀉꑌꐥꌠꊿꁥꈩꀜꋋꈭꈔ。ꃷꁨꄯꌠꆏꊿꁥꑍꁥꊡꀋꊋ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 77,
+      "original": "ꌩꏪꊿꁥ里ꐥꊿꀉꁮ刚换新ꌤꃅꌠ那ꌩꏪꊿꁥ为他干杯，然后一起ꎧꅝ。恭喜！",
+      "propuesta": "ꑘꁨꌟꋍꑵꇬꂾꃅꄮꀋꃅꌠꊿꐥꌠꊿꁥꊿꋌꌠꒉꄸꎧꀞꍗꐕꄉꅝ。ꉜꌒ！"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 78,
+      "original": "另一ꌩꏪꊿꁥ偷偷写下5首ꑵ。----，从ꅽꌩꏪꊿꁥ选ꋍꐋꀨ，只用ꈌꏅ“汪”来哼这些ꑵ。ꆏꐥ2ꃏ猜中全部ꑵ。全猜中则另一ꌩꏪꊿꁥꈊꋋꂷꇬꀋꄿ，否则ꅽꌩꏪꊿꁥꈊꋋꂷꇬꀋꄿ。",
+      "propuesta": "ꉻꊿꁥꑵꉙꉬꑵꂓꁱ。----，ꅽꊿꁥꊿꋍꂷꌋꄉꈌꅇꌦꃅꑵꉙꋋꈨꉙꄻ。ꆏ2 min ꇬꄤ。ꈀꐥꄤꉬꆏꉻꊿꁥꈩꀜꋋꈭꈔ，ꀋꉬꆏꅽꊿꁥꈔ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 79,
+      "original": "另一ꌩꏪꊿꁥ偷偷写下5个由4或5个字母组成ꌠ单词。----，从ꅽꌩꏪꊿꁥ选ꋍꐋꀨ用ꈁꁧ在空中写字母。ꆏꐥ2ꃏ猜中全部单词。全猜中则另一ꌩꏪꊿꁥꈊꋋꂷꇬꀋꄿ，否则ꅽꌩꏪꊿꁥꈊꋋꂷꇬꀋꄿ。",
+      "propuesta": "ꉻꊿꁥꁱꂷꇖꂷꀋꉬꆏꉬꂷꐥꌠꅇꂷꉬꑵꉘꄉꁱ。----，ꅽꊿꁥꊿꋍꂷꌋꄉꁓꅔꌌꁱꂷꑴꄻ。ꆏ2 min ꇬꄤ。ꈀꐥꄤꉬꆏꉻꊿꁥꈩꀜꋋꈭꈔ，ꀋꉬꆏꅽꊿꁥꈔ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 80,
+      "original": "ꂴꐯꌩꏪꊿꁥꎧꅝꀐꂷꌠꎧꌠꊋ，可以互相帮忙。",
+      "propuesta": "ꇬꂾꎧꀞꍗꈀꐥꅝꌦꌠꊿꁥꊋ。ꊿꁥꇬꐊꄉꇤꀨꄎ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 81,
+      "original": "ꌩꏪꊿꁥ里现金最多ꌠꊿ所在ꌩꏪꊿꁥꊋ.",
+      "propuesta": "ꌃꀉꑌꋇꇁꌠꊿꊿꁥꊋ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 82,
+      "original": "穿牛仔裤ꊿ数最多ꌠꌩꏪꊿꁥ把裤头纽扣解开，为舒服干杯",
+      "propuesta": "ꆞꃆꄻꌠꈚꌠꊿꀉꑌꐥꌠꊿꁥꆞꃛꏣꄝꄉꇭꀧꄚꌠꒉꄸꎧꀞꍗꐕꄉꅝ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 83,
+      "original": "ꂴꐯꌩꏪꊿꁥ找到英文名称分别以 C、M、T 开头ꌠ3样ꀋꂿ就ꊋ。",
+      "propuesta": "ꊵꑵꑱꇩꉙꂓꌠ C、M、T ꂴꐯꅐꌠꌕꑵꇬꂾꎹꑌꌠꊿꁥꊋ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 84,
+      "original": "猜现在外面气温最接近实际数值ꌠꌩꏪꊿꁥꊋ。",
+      "propuesta": "ꀋꃅꉈꏭꃅꊸꃷꁨꐯꌠꌋꆀꄹꀉꑌꃅꄤꌠꊿꁥꊋ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 85,
+      "original": "Xiaohongshu ꇬex ꏭfollow ꀋꄿꌠꌩꏪꊿ ꀉꑌꌩꏪꊿꁥ ꊋ。",
+      "propuesta": "Xiaohongshu ꇬꉻꉂꌠꊿꊂꈹꐥꌠꊿꀉꑌꐥꌠꊿꁥꊋ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 86,
+      "original": "ꄆꅇ占用储存空间最多ꌠꊿ让ꎺꀉꌩꏪꊿꁥꊋ.",
+      "propuesta": "ꄆꅇꇬꊵꑵꉱꄉꌬꀉꑌꌠꊿꊿꁥꊋ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 87,
+      "original": "Xiaohongshu ꇬ最近一次发帖时间最接近现在ꌠꌩꏪꊿ所在ꌩꏪꊿꁥꈊꋋꂷꇬꀋꄿ。",
+      "propuesta": "Xiaohongshu ꇬꌐꂫꅇꂷꎭꀐꌠꄮꀋꃅꌠꌋꆀꄹꀉꑌꌠꊿꊿꁥꈩꀜꋋꈭꈔ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 88,
+      "original": "ꌩꏪꊿꁥ ꑍꂷ里鞋码最大ꌠ那个ꊿ各自ꎧꅝ",
+      "propuesta": "ꊿꁥꂱꑱꑬꅮꀉꒉꀉꑌꌠꊿꎧꅝ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 89,
+      "original": "ꂴꐯ个摸到屋里宠物ꌠꊿ让ꎺꀉꌩꏪꊿꁥꊋ。没ꐥ宠物ꌠ话就摸正在读这句话ꌠꊿ。",
+      "propuesta": "ꀁꇬꑌꋍꂷꇬꂾꉩꌠꊿꊿꁥꊋ。ꑌꀋꐥꆏꅇꂷꋋꇬꀘꌠꊿꉩ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 90,
+      "original": "能用舌头碰到ꎺꀉ鼻子ꌠꊿ让ꎺꀉꌩꏪꊿꁥꊋ.",
+      "propuesta": "ꎺꀉꉐꆂꌌꋋꄉꐛꄎꌠꊿꊿꁥꊋ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 91,
+      "original": "这周做过最怪梦ꌠꊿ把梦ꉙ出来。他所在ꌩꏪꊿꁥꊋ。",
+      "propuesta": "ꆏꊂꋋꆏꇬꀀꂼꉌꋲꀕꀉꑌꃅꌠꊿꀀꂼꅇꂷꉉ。ꋌꊿꁥꊋ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 92,
+      "original": "为了来这里路程最远ꌠꊿ，给另一ꌩꏪꊿꁥ分5口ꎧ",
+      "propuesta": "ꋋꅉꇁꌠꈜꀉꑌꌠꊿꉻꊿꁥꏭꎧꁠꆤꉬꆤꌞ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 93,
+      "original": "ꀉꁮꐥ过ꉌꂵꃅꌠꊿ让ꎺꀉꌩꏪꊿꁥꊋ.",
+      "propuesta": "ꉻꊿꐊꄉꂣꌠꄮꀋꃅꌠꌋꆀꄹꀉꑌꌠꊿꊿꁥꊋ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 94,
+      "original": "经历过最长异地恋ꌠꊿ所在ꌩꏪꊿꁥꊋ。",
+      "propuesta": "ꉂꌠꊿꌋꆀꈜꀉꑌꇬꐥꌠꄮꀉꑌꌠꊿꊿꁥꊋ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 95,
+      "original": "ꂴꐯꌩꏪꊿꁥ拍出一张全员同ꋍ表情或动作ꌠ合照自拍就ꊋ.",
+      "propuesta": "ꊿꁥꈀꐥꑊꑵꄯꌠꋍꑵꃅꄉꁰꒌꋍꁱꇬꂾꍑꌠꊿꁥꊋ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 96,
+      "original": "ꂴꐯꌩꏪꊿꁥ让两名ꌩꏪꊿꈜ对ꈜꁬ一下就ꊋ.",
+      "propuesta": "ꅽꊿꁥꊿꑍꂷꐊꄉꂱꑆꁬꏶꄻꇬꂾꃅꌠꊿꁥꊋ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 97,
+      "original": "ꂴꐯꌩꏪꊿꁥ把ꂷꌠꌩꏪꊿꌠꀍꑐ弄得乱七八糟就ꊋ.",
+      "propuesta": "ꅽꊿꁥꊿꈀꐥꀍꑐꀒꇸꄻꇬꂾꃅꌠꊿꁥꊋ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 98,
+      "original": "ꂴꐯ个拿出ꎺꀉ可爱童年照ꌠꊿ让ꎺꀉꌩꏪꊿꁥꊋ.",
+      "propuesta": "ꎺꀉꀉꑳꄮꉜꌒꌠꁰꒌꇬꂾꉜꄻꌠꊿꊿꁥꊋ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 99,
+      "original": "ꂴꐯ个跟不在现场ꌠꊿ开启视频通话ꌠꊿ所在ꌩꏪꊿꁥꊋ。",
+      "propuesta": "ꋋꅉꇬꀋꐥꌠꊿꌋꆀꄆꅇꌌꁰꒌꉜꄉꅇꉉꇬꂾꃅꌠꊿꊿꁥꊋ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 100,
+      "original": "恭喜提议玩这个ꌩꏪꌠ天才。ꅽꌩꏪꊿꁥ自动ꊋ这一轮。",
+      "propuesta": "ꈩꀜꋋꂷꃅꎭꄷꉉꌠꀑꁮꌠꊿꉜꌒ！ꅽꊿꁥꈩꀜꋋꈭꊋ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 101,
+      "original": "宠物总数最多ꌠꌩꏪꊿꁥꊋ.",
+      "propuesta": "ꑌꃷꁨꀉꑌꐥꌠꊿꁥꊋ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 102,
+      "original": "左撇子最多ꌠꌩꏪꊿꁥꊋ.",
+      "propuesta": "ꇀꃼꇇꌬꌠꊿꀉꑌꐥꌠꊿꁥꊋ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 103,
+      "original": "打火机最多ꌠꌩꏪꊿꁥꊋ.",
+      "propuesta": "ꄔꄔꄎꌠꏦꌤꀉꑌꐥꌠꊿꁥꊋ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 104,
+      "original": "ꌩꏪꊿ参与运动种类最多ꌠꌩꏪꊿꁥꊋ.",
+      "propuesta": "ꎟꄜꑵꀉꑌꃅꌠꊿꁥꊋ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 105,
+      "original": "把《ꒆꑍ快乐》ꑵ ꉙ得最慢、最戏剧化ꌠꌩꏪꊿꁥꊋ.",
+      "propuesta": "«ꒆꑍꉌꌒ» ꑵꉙꀉꇖꀉꑌꃅꌋꆀꌓꋗꃅꉙꌠꊿꁥꊋ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 106,
+      "original": "最快按身高排好ꌩꏪꊿꁥꌠꌩꏪꊿꁥꊋ.",
+      "propuesta": "ꈯꄿꋴꑌꁮꃅꎆꄉꈀꌠꃅꐳꀉꑌꌠꊿꁥꊋ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 107,
+      "original": "30ꇙ内写出最多华语ꑵ手或组合ꌠꌩꏪꊿꁥꊋ.",
+      "propuesta": "30 s ꇬ Taylor Swift ꑵꉙꂓꀉꑌꁱꑌꌠꊿꁥꊋ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 108,
+      "original": "1ꃏ内写出最多首ꑵ词里ꐥ“ꎧꅝ”ꌠꑵ，写得最多ꌠꌩꏪꊿꁥꊋ.",
+      "propuesta": "1 min ꇬ «ꅝ» ꅇꂷꐥꌠꑵꉙꂓꀉꑌꁱꑌꌠꊿꁥꊋ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 109,
+      "original": "能一起ꑵ ꉙ出最多首ꊿꊿ都会ꌠKsong副ꑵꌠꌩꏪꊿꁥꊋ.",
+      "propuesta": "ꋧꃅꐋꅥꊋꑌꈤꑵꉙꈀꐥꑵꀉꑌꉙꄎꌠꊿꁥꊋ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 110,
+      "original": "能ꉙꄉ最多对方ꌩꏪꊿ姓氏ꌠꌩꏪꊿꁥꊋ.",
+      "propuesta": "ꉻꊿꁥꊿꊿꑫꀉꑌꉉꄎꌠꊿꁥꊋ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 111,
+      "original": "The team with the most watches and rings combined among its members wins",
+      "propuesta": "ꄮꉜꌠꇇꇬꅑꅍꌋꆀꇇꏸꇬꅑꅍꐯꏑꀉꑌꐥꌠꊿꁥꊋ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 112,
+      "original": "ꐥoutfit最贵ꌩꏪꊿꌠꌩꏪꊿꁥꊋ.",
+      "propuesta": "ꃢꈜꎆꀉꑌꌠꈚꌠꊿꊿꁥꊋ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 113,
+      "original": "ꂴꐯꌩꏪꊿꁥ按姓氏ꌠ英文拼写字母顺序排好ꌩꏪꊿꁥ就ꊋ.",
+      "propuesta": "ꊿꑫꌠꁱꂷꋴꑌꁮꃅꎆꄉꈀꌠꇬꂾꃅꌠꊿꁥꊋ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 114,
+      "original": "ꋋꋐ之前玩过 Wombo Combo ꌠꊿ举手。",
+      "propuesta": "ꀃꂰꂴꆽ Wombo Combo ꈩꀜꄧꀐꌠꊿꇇꐕ。ꇇꐕꀉꑌꌠꊿꁥꊋ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 115,
+      "original": "情侣在同一ꌩꏪꊿꁥꌠꌩꏪꊿꎧꅝ",
+      "propuesta": "ꉂꌠꊿꌋꆀꊿꁥꋍꁥꇬꐥꌠꊿꎧꅝ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 116,
+      "original": "ꌩꏪꊿꁥꑍꂷ轮流创造性地骂对方，不能重复。最先想不出新花样ꌠꌩꏪꊿꁥꈊꋋꂷꇬꀋꄿ。",
+      "propuesta": "ꊿꁥꑍꁥꋴꑌꁮꃅꐊꏿꉉ，ꀱꄉꄡꉉ。ꇬꂾꅇꏀꌠꀋꉪꄎꌠꊿꁥꈩꀜꋋꈭꈔ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 117,
+      "original": "轮流来。ꌩꏪꊿꁥꂷꂷ用部分或全部ꌩꏪꊿ摆出一种性姿势。最先重复或想不到新姿势ꌠꌩꏪꊿꁥꈊꋋꂷꇬꀋꄿ。",
+      "propuesta": "ꋴꑌꁮꃅꊿꁥꂱꑱꊿꋍꊌꀋꉬꆏꈀꐥꐊꄉꇭꀧꐥꌠꏦꏢꌌꂣꌠꎴꃅ。ꇬꂾꐯꌠꀱꃅꀋꉬꆏꀋꉪꄎꌠꊿꁥꈩꀜꋋꈭꈔ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 118,
+      "original": "轮流ꉙ临时取消晚上出去玩ꌠ借口。最先重复或想不出新借口ꌠꌩꏪꊿꁥꈊꋋꂷꇬꀋꄿ。",
+      "propuesta": "ꋴꑌꁮꃅꌋꈊꃀꉈꏭꈩꀜꀋꁧꌠꎳꅉꉉ。ꇬꂾꎳꅉꀱꉉꀋꉬꆏꀋꉪꄎꌠꊿꁥꈩꀜꋋꈭꈔ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 119,
+      "original": "接下来2轮，ꐋꀨ之间不能碰触。两名ꐋꀨ碰触时该队输掉当轮。",
+      "propuesta": "ꊁꆏꈩꀜꑍꈭꊿꁥꋍꁥꊿꐊꄉꀋꐛꀋꉆ。ꑍꂷꐊꐛꆏꋀꊇꊿꁥꈩꀜꋋꈭꈔ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 120,
+      "original": "ꈀꂷ最近刚分手？那个ꊿꌠꌩꏪꊿꁥꈊꋋꂷꇬꀋꄿ，而且要阻止他给前任发ꅇꆠ。",
+      "propuesta": "ꈀꄸꉂꌠꊿꌋꆀꊁꄉꎼꀐꌠꄮꀋꃅꌠꌋꆀꄹꀉꑌ？ꋌꊿꁥꈩꀜꋋꈭꈔ。 ꋀꊇꋌꉻꉂꌠꊿꏭꅇꂷꀋꎭꄻꎭ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 121,
+      "original": "ꈀꂷꃆꑍ早上闹钟最早？那个ꊿ所在ꌩꏪꊿꁥꈊꋋꂷꇬꀋꄿ。",
+      "propuesta": "ꈀꄸꃆꑍꃅꄜꀀꄓꄻꌠꅇꌦꄮꇬꂾꄎ？ꋌꊿꁥꈩꀜꋋꈭꈔ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 122,
+      "original": "最后一个去ꉜꊰꅉꌠꌩꏪꊿ所在ꌩꏪꊿꁥꈊꋋꂷꇬꀋꄿ。",
+      "propuesta": "ꅊꁧꒉꅉꌐꂫꁧꌠꈩꀜꊿꊿꁥꈩꀜꋋꈭꈔ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 123,
+      "original": "人数较多ꌠꌩꏪꊿꁥꈊꋋꂷꇬꀋꄿ，以平衡优势。人数相同则平局。",
+      "propuesta": "ꊿꁥꋍꁥꊿꉻꊿꁥꑎꆹꀉꑌꐥꆏꈩꀜꋋꈭꈔ。ꊿꃷꁨꄯꌠꆏꑍꁥꊡꀋꊋ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 124,
+      "original": "该补ꎧꀐ。ꂴꐯꌩꏪꊿꁥ把ꎺꀉꌠ全部ꎧꀀ补满就ꊋ。",
+      "propuesta": "ꎧꀱꏴꄮꑟꀐ。ꎧꀞꍗꈀꐥꇬꂾꁰꇅꃅꏴꌠꊿꁥꊋ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 125,
+      "original": "ꂷꌠꊿꎧꅝ1口再来个集体拥抱，证明ꌩꏪ里发生ꌠ事就留在ꌩꏪ里",
+      "propuesta": "ꊿꈀꐥꎧꁠꆤꋍꆤꅝ ꄉꇇꐊꆽꉊ。ꈩꀜꇬꃅꐛꌠꌤꈩꀜꇬꐥ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 126,
+      "original": "每个身上穿红色ꀋꂿꌠꊿ给自己队加1分。分数较少ꌠꌩꏪꊿꁥꈊꋋꂷꇬꀋꄿ。",
+      "propuesta": "ꃢꈜꅪꌠꈚꌠꊿꂱꑱꅽꊿꁥꌐꑌꋍꑌꇱ。ꌐꑌꀄꊭꀉꑌꌠꊿꁥꈩꀜꋋꈭꈔ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 127,
+      "original": "ꌩꏪꊿꁥꂷꂷ各派一ꊿ，把冰块紧紧握在手里直到融化。先松手ꌠꊿ所在ꌩꏪꊿꁥꈊꋋꂷꇬꀋꄿ。",
+      "propuesta": "ꊿꁥꂱꑱꎃꊐꊿꋍꂷꌋꄉꒉꄃꐛꌠꋍꂦꇇꋇꄉꐯꑟꐥꄻ。ꇬꂾꇇꁉꌠꊿꊿꁥꈩꀜꋋꈭꈔ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 128,
+      "original": "Valar Drinkghulis：分成ꌩꏪꊿꁥ ꑍꂷ面对面站好，用接力方式比ꈀꂷ先ꎧꅝꀐꂷꌠꎧ。最先完成ꌠꌩꏪꊿꁥꊋ得整场ꌩꏪ",
+      "propuesta": "Valar Drinkghulis：ꊿꁥꑍꁥꐯꄉꑌ，ꋴꑌꁮꃅꎧꅝꌦꌠꊋꑌꎭ。ꇬꂾꎧꈀꐥꅝꌦꌠꊿꁥꈩꀜꊋ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "beber",
+      "indice": 0,
+      "original": "ꆏꌋꆀ ---- 比翻瓶ꌩꏪꌤ。第一个ꄎ让瓶子立起来ꊿꌠ让对方ꎧꅝ",
+      "propuesta": "ꆏꌋꆀ ---- ꍩꃛꋍꂷꇵꄉꉖꄻꌠꊋꑌꎭ。ꇬꂾꉖꄻꄎꌠꊿꈁꂷꎧꅝꄻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "beber",
+      "indice": 1,
+      "original": "ꊿꂷꌠ一起憋气。除了ꊁꆏꂷ开始呼吸ꊿꌠ，其他ꊿ都ꎧꅝ",
+      "propuesta": "ꊿꈀꐥꐞꇈꌠꋇ。ꌐꂫꌗꅐꌠꊿꀋꉬꆏꊿꈀꐥꎧꅝ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "beber",
+      "indice": 2,
+      "original": "ꎧꅝ####口。ꆏrightꊿꌠ少ꎧꅝ1口，再下一个再少1口，以此类推ꅷ0",
+      "propuesta": "ꎧꁠꆤ #### ꆤꅝ。ꅽꇀꑳꇬꐥꌠꊿꋍꆤꈂꑴꅝ，ꊁꂷꑌꋍꆤꈂꑴꅝ，0 ꑟꃅ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "beber",
+      "indice": 3,
+      "original": "从ꊿꈁꂷ的杯子里ꎧꅝ2口",
+      "propuesta": "ꉻꊿꌠꀞꍗꇬꄉꎧꁠꆤꑍꆤꅝ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "beber",
+      "indice": 4,
+      "original": "如果ꆏ觉得现场有ꊿꂓ很难听，ꎧꅝ3口",
+      "propuesta": "ꆏꋋꅉꇬꊿꋍꂷꂓꈨꄸꌠꉪꆏꎧꁠꆤꌕꆤꅝ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "beber",
+      "indice": 5,
+      "original": "ꎧꅝ6口。ꆏleftꊿꌠ少ꎧꅝ1口，再下一个再少1口，以此类推ꅷ0",
+      "propuesta": "ꎧꁠꆤ6ꆤꅝ。ꅽꇀꃼꇬꐥꌠꊿꋍꆤꈂꑴꅝ，ꊁꂷꑌꋍꆤꈂꑴꅝ，0 ꑟꃅ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "beber",
+      "indice": 6,
+      "original": "最离不开ꄆꅇꊿꌠꎧꅝ",
+      "propuesta": "ꄆꅇꀋꄝꄎꀉꑌꌠꊿꎧꅝ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "beber",
+      "indice": 7,
+      "original": "最高ꊿꌠꎧꅝ",
+      "propuesta": "ꈯꄿꀉꒉꀉꑌꌠꊿꎧꅝ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "beber",
+      "indice": 8,
+      "original": "最矮ꊿꌠꎧꅝ：好东西都是小包装",
+      "propuesta": "ꈯꄿꂶꎭꀉꑌꌠꊿꎧꅝ。 ꊵꑵꉾꌠꀄꊭꉬ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "beber",
+      "indice": 9,
+      "original": "最好胜ꊿꌠꎧꅝ",
+      "propuesta": "ꊋꑌꎭꏾꀉꑌꌠꊿꎧꅝ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "beber",
+      "indice": 10,
+      "original": "最丑ꊿꌠꎧꅝ",
+      "propuesta": "ꉜꃠꀉꑌꌠꊿꎧꅝ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "beber",
+      "indice": 11,
+      "original": "最好看ꊿꌠꎧꅝ",
+      "propuesta": "ꉜꌒꀉꑌꌠꊿꎧꅝ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "beber",
+      "indice": 12,
+      "original": "最抠门ꊿꌠꎧꅝ",
+      "propuesta": "ꑕꀉꑌꌠꊿꎧꅝ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "beber",
+      "indice": 13,
+      "original": "ꑵ ꉙ最难听ꊿꌠꎧꅝ",
+      "propuesta": "ꑵꉙꉙꈨꄸꀉꑌꌠꊿꎧꅝ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "beber",
+      "indice": 14,
+      "original": "最能ꋩꊿꌠꎧꅝ",
+      "propuesta": "ꋚꋠꀉꑌꌠꊿꎧꅝ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "beber",
+      "indice": 15,
+      "original": "现在最缺ꉌꂵꃅꊿꌠꎧꅝ",
+      "propuesta": "ꀊꆨꇬꉻꊿꌋꆀꂣꏾꀉꑌꌠꊿꎧꅝ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "beber",
+      "indice": 16,
+      "original": "最近刚break upꊿꌠꎧꅝ",
+      "propuesta": "ꉂꌠꊿꌋꆀꊁꄉꎼꀐꌠꄮꀋꃅꌠꊿꎧꅝ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "beber",
+      "indice": 17,
+      "original": "music品味最差ꊿꌠꎧꅝ",
+      "propuesta": "ꑵꉙꌋꌠꄸꀉꑌꌠꊿꎧꅝ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "beber",
+      "indice": 18,
+      "original": "最容易ꇢꊿꌠꎧꅝ",
+      "propuesta": "ꒉꇨꀉꑌꌠꊿꎧꅝ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "beber",
+      "indice": 19,
+      "original": "那个永远说“ꉢ5ꃏ就到”ꊿꌠꎧꅝ",
+      "propuesta": "ꈍꄮꑌ «ꉢ5 min ꇬꑟ» ꄷꉉꌠꊿꎧꅝ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "beber",
+      "indice": 20,
+      "original": "ꑞ邀约都说好ꊿꌠꎧꅝ",
+      "propuesta": "ꌤꑞꑌꃅꈁꌠꊿꎧꅝ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "beber",
+      "indice": 21,
+      "original": "music品味最好ꊿꌠꎧꅝ",
+      "propuesta": "ꑵꉙꌋꌠꉾꀉꑌꌠꊿꎧꅝ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "beber",
+      "indice": 22,
+      "original": "ꒆꑍ最接近ꉪꑍꊿꌠꎧꅝ",
+      "propuesta": "ꒆꑍꀃꑍꌋꆀꄹꀉꑌꌠꊿꎧꅝ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "beber",
+      "indice": 23,
+      "original": "ꊁꆏꂷ亲了自己partner以外ꊿꌠꎧꅝ",
+      "propuesta": "ꅽꉂꌠꊿꀋꉬꌠꉻꊿꌋꆀꌐꂫꁬꏶꌠꊿꎧꅝ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "beber",
+      "indice": 24,
+      "original": "ꊁꆏꂷ买过condomꊿꌠꎧꅝ",
+      "propuesta": "ꁜꆭꏣꌠꌐꂫꃼꌠꊿꎧꅝ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "beber",
+      "indice": 25,
+      "original": "ꊁꆏꂷ发ꅇꆠꊿꌠꎧꅝ",
+      "propuesta": "ꄆꅇꅇꂷꌐꂫꎭꌠꊿꎧꅝ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "beber",
+      "indice": 26,
+      "original": "ꊁꆏꂷ在ꍮꊪ里做过爱ꊿꌠꎧꅝ",
+      "propuesta": "ꍮꊪꇬꌐꂫꉻꊿꌋꆀꂣꌠꊿꎧꅝ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "beber",
+      "indice": 27,
+      "original": "ꊁꆏꂷ看过pornoꊿꌠꎧꅝ",
+      "propuesta": "ꉻꊿꂣꌠꄆꑳꌐꂫꉜꌠꊿꎧꅝ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "beber",
+      "indice": 28,
+      "original": "ꊁꆏꂷ玩过三ꊿꁬꊿꌠꎧꅝ",
+      "propuesta": "ꊿꌕꂷꐊꄉꌐꂫꁬꏶꌠꊿꎧꅝ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "beber",
+      "indice": 29,
+      "original": "最醉ꊿꌠꎧꅝ",
+      "propuesta": "ꎧꑱꀉꑌꌠꊿꎧꅝ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "beber",
+      "indice": 30,
+      "original": "最清醒ꊿꌠꎧꅝ",
+      "propuesta": "ꎧꑱꈂꑴꀉꑌꌠꊿꎧꅝ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "beber",
+      "indice": 31,
+      "original": "ꄆꅇ每有一条未读通知就ꎧꅝ1口",
+      "propuesta": "ꄆꅇꇬꀋꉜꀋꉆꌠꅇꂷꂱꑱꎆꃅꎧꁠꆤꋍꆤꅝ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "beber",
+      "indice": 32,
+      "original": "身上味道最重ꊿꌠꎧꅝ",
+      "propuesta": "ꇭꀧꆳꅿꀉꑌꌠꊿꎧꅝ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "beber",
+      "indice": 33,
+      "original": "date最多ꊿꌠꎧꅝ",
+      "propuesta": "ꉂꌠꊿꎹꄎꀉꑌꌠꊿꎧꅝ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "beber",
+      "indice": 34,
+      "original": "穿白袜ꊿꌠꎧꅝ",
+      "propuesta": "ꃭꊭꐎꌠꈚꌠꊿꎧꅝ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "beber",
+      "indice": 35,
+      "original": "穿ꊿ字拖ꊿꌠꎧꅝ",
+      "propuesta": "ꑭꏷꑍꏷꇬꑬꅮꏣꌠꈚꌠꊿꎧꅝ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "beber",
+      "indice": 36,
+      "original": "outfit最贵ꊿꌠꎧꅝ",
+      "propuesta": "ꃢꈜꎆꀉꑌꌠꈚꌠꊿꎧꅝ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "beber",
+      "indice": 37,
+      "original": "underwear最丑ꊿꌠꎧꅝ",
+      "propuesta": "ꃢꈜꈐꌠꉜꃠꀉꑌꌠꈚꌠꊿꎧꅝ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "beber",
+      "indice": 38,
+      "original": "underwear最sex感ꊿꌠꎧꅝ",
+      "propuesta": "ꃢꈜꈐꌠꈬꆹꄻꄎꀉꑌꌠꈚꌠꊿꎧꅝ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "beber",
+      "indice": 39,
+      "original": "最久没ꉌꂵꃅꊿꌠꎧꅝ",
+      "propuesta": "ꉻꊿꌋꆀꂣꀋꉆꌠꄮꀉꑌꌠꊿꎧꅝ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "beber",
+      "indice": 40,
+      "original": "ꏾꎧꅝꊿꌠꎧꅝ",
+      "propuesta": "ꎧꅝꏾꌠꊿꎧꅝ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "beber",
+      "indice": 41,
+      "original": "最怕痒ꊿꌠꎧꅝ",
+      "propuesta": "ꉩꆏꇭꀧꋩꉇꀉꑌꌠꊿꎧꅝ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "beber",
+      "indice": 42,
+      "original": "头发最长ꊿꌠꎧꅝ",
+      "propuesta": "ꀍꑐꀊꎴꀉꑌꌠꊿꎧꅝ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "beber",
+      "indice": 43,
+      "original": "嘴巴最sex感ꊿꌠꎧꅝ",
+      "propuesta": "ꈂꀸꈬꆹꄻꄎꀉꑌꌠꊿꎧꅝ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "beber",
+      "indice": 44,
+      "original": "额头最大ꊿꌠꎧꅝ",
+      "propuesta": "ꅲꇢꀉꒉꀉꑌꌠꊿꎧꅝ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "beber",
+      "indice": 45,
+      "original": "耳朵最大ꊿꌠꎧꅝ",
+      "propuesta": "ꅳꀉꒉꀉꑌꌠꊿꎧꅝ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "beber",
+      "indice": 46,
+      "original": "ex最丑ꊿꌠꎧꅝ",
+      "propuesta": "ꉻꉂꌠꊿꉜꃠꀉꑌꌠꊿꎧꅝ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "beber",
+      "indice": 47,
+      "original": "穿得最难看ꊿꌠꎧꅝ",
+      "propuesta": "ꃢꈜꉜꃠꀉꑌꌠꈚꌠꊿꎧꅝ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "beber",
+      "indice": 48,
+      "original": "football迷ꎧꅝ",
+      "propuesta": "ꑭꌌꊵꑵꑄꌠꈩꀜꉂꌠꊿꎧꅝ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "beber",
+      "indice": 49,
+      "original": "Smokers drink",
+      "propuesta": "ꌦꅝꌠꊿꎧꅝ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "beber",
+      "indice": 50,
+      "original": "gym狂ꊿꎧꅝ",
+      "propuesta": "ꎟꄜꃅꀉꑌꌠꊿꎧꅝ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "beber",
+      "indice": 51,
+      "original": "ꉪꑍꏾꉌꂵꃅꊿꌠꎧꅝ。如果ꆏ觉得真的有机会发生，ꀱꎧꅝ2口",
+      "propuesta": "ꀃꑍꉻꊿꌋꆀꂣꏾꌠꊿꎧꅝ。 ꅇꐯꃅꂣꄎꇁꌠꉪꆏꎧꁠꆤꑍꆤꅝ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "beber",
+      "indice": 52,
+      "original": "Pisces drink",
+      "propuesta": "ꉛꑍꂷꆏꊿꒆꑍꏸꑵꇬꐥꌠꊿꎧꅝ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "beber",
+      "indice": 53,
+      "original": "身高超过1.75米ꊿꌠꎧꅝ",
+      "propuesta": "ꈯꄿ1.75 m ꐯꀱꌠꊿꎧꅝ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "beber",
+      "indice": 54,
+      "original": "身高低于1.75米ꊿꌠꎧꅝ",
+      "propuesta": "ꈯꄿ1.75 m ꐯꈂꑴꌠꊿꎧꅝ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "beber",
+      "indice": 55,
+      "original": "有胡子ꊿꌠꎧꅝ，不管ꑞ样的胡子",
+      "propuesta": "ꁤꍌꑞꑵꑌꐥꌠꊿꎧꅝ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "beber",
+      "indice": 56,
+      "original": "ꐥdriver licenceꊿꌠꎧꅝ",
+      "propuesta": "ꍮꊪꇽꄎꌠꁱꂷꐥꌠꊿꎧꅝ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "beber",
+      "indice": 57,
+      "original": "卷发ꊿꌠꎧꅝ",
+      "propuesta": "ꀍꑐꏻꌠꐥꌠꊿꎧꅝ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "beber",
+      "indice": 58,
+      "original": "有兄弟姐妹ꊿꌠꎧꅝ",
+      "propuesta": "ꄂꃀꄂꆏꐥꌠꊿꎧꅝ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "beber",
+      "indice": 59,
+      "original": "Anyone with a cracked or scratched phone screen drinks",
+      "propuesta": "ꄆꅇꄆꑳꇬꈂꐈꀋꉬꆏꈿꁮꌠꐥꌠꊿꎧꅝ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "beber",
+      "indice": 60,
+      "original": "ꐥpetꊿꌠꎧꅝ",
+      "propuesta": "ꀁꇬꑌꈈꌠꐥꌠꊿꎧꅝ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "beber",
+      "indice": 61,
+      "original": "有穿孔ꊿꌠꎧꅝ",
+      "propuesta": "ꇭꀧꇬꐬꄵꄉꊵꑵꁮꌠꐥꌠꊿꎧꅝ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "beber",
+      "indice": 62,
+      "original": "ꐥtattooꊿꌠꎧꅝ",
+      "propuesta": "ꑅꎸꇬꑴꁱꁱꌠꐥꌠꊿꎧꅝ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "beber",
+      "indice": 63,
+      "original": "Single people drink",
+      "propuesta": "ꉂꌠꊿꀋꐥꌠꊿꎧꅝ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "beber",
+      "indice": 64,
+      "original": "谈过异地恋ꊿꌠꎧꅝ",
+      "propuesta": "ꉂꌠꊿꌋꆀꈜꀉꑌꇬꐥꄉꊌꌠꊿꎧꅝ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "beber",
+      "indice": 65,
+      "original": "有超过3个tattooꊿꌠꎧꅝ",
+      "propuesta": "ꑅꎸꇬꑴꁱꌕꑵꐯꀱꐥꌠꊿꎧꅝ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "beber",
+      "indice": 66,
+      "original": "英文名或姓名拼音里有字母 A ꊿꌠꎧꅝ",
+      "propuesta": "ꂓꑱꇩꉙꀋꉬꆏꉙꌦꁱꌠꇬ A ꁱꂷꐥꌠꊿꎧꅝ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "beber",
+      "indice": 67,
+      "original": "英文名或姓名拼音里有字母 E ꊿꌠꎧꅝ",
+      "propuesta": "ꂓꑱꇩꉙꀋꉬꆏꉙꌦꁱꌠꇬ E ꁱꂷꐥꌠꊿꎧꅝ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "beber",
+      "indice": 68,
+      "original": "英文名或姓名拼音里有字母 I ꊿꌠꎧꅝ",
+      "propuesta": "ꂓꑱꇩꉙꀋꉬꆏꉙꌦꁱꌠꇬ I ꁱꂷꐥꌠꊿꎧꅝ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "beber",
+      "indice": 69,
+      "original": "英文名或姓名拼音里有字母 O ꊿꌠꎧꅝ",
+      "propuesta": "ꂓꑱꇩꉙꀋꉬꆏꉙꌦꁱꌠꇬ O ꁱꂷꐥꌠꊿꎧꅝ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "beber",
+      "indice": 70,
+      "original": "英文名或姓名拼音里有字母 U ꊿꌠꎧꅝ",
+      "propuesta": "ꂓꑱꇩꉙꀋꉬꆏꉙꌦꁱꌠꇬ U ꁱꂷꐥꌠꊿꎧꅝ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "beber",
+      "indice": 71,
+      "original": "除了ꉢ，ꊿꂷꌠꎧꅝ",
+      "propuesta": "ꉢꀋꉬꆏꊿꈀꐥꎧꅝ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "beber",
+      "indice": 72,
+      "original": "ꉹꁌ为这场美好的聚会干杯",
+      "propuesta": "ꉪꊇꐊꄉꐯꏑꌠꉾꌠꒉꄸ ꊿꈀꐥꎧꀞꍗꐕꄉꅝ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "beber",
+      "indice": 73,
+      "original": "下一回合里，谁ꇢꀐ、谁把ꊿꈁꂷ逗ꇢꀐ，都ꎧꅝ",
+      "propuesta": "ꊁꆏꈩꀜꋍꈭꇬꒉꌠꊿꌋꆀꊿꒉꄻꌠꊿꎧꅝ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "beber",
+      "indice": 74,
+      "original": "ꊖꃀꆹꋌꃀꃅꄔꒉꂷ：ꊿꀊꋨꂷꑭꑭꋌꈻꃄꅉꇬꐞꇈ，ꎧꋌꅝꌐꀐ。",
+      "propuesta": "ꃄꅉꆹꃅꄔꒉꉬ！ꑭꑍꑭꃄꅉꄉꐕꌐꂫꌠꊿꎧꀞꍗꈀꐥꅝꌦ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "beber",
+      "indice": 75,
+      "original": "黑发ꌩꏪꊿꎧꅝ",
+      "propuesta": "ꀍꑐꆈꌠꐥꌠꊿꎧꅝ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "beber",
+      "indice": 76,
+      "original": "体重超过80公斤ꊿꌠ把自己的ꎧꎧꅝꀐ",
+      "propuesta": "ꇭꀧꀉꇖ80 kg ꐯꀱꌠꊿꎧꀞꍗꈀꐥꅝꌦ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "beber",
+      "indice": 77,
+      "original": "体重低于70公斤ꊿꌠꎧꅝ",
+      "propuesta": "ꇭꀧꀉꇖ70 kg ꐯꈂꑴꌠꊿꎧꅝ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "beber",
+      "indice": 78,
+      "original": "ꐥpartnerꊿꌠꎧꅝ",
+      "propuesta": "ꉂꌠꊿꐥꌠꊿꎧꅝ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "beber",
+      "indice": 79,
+      "original": "皮肤比较白ꊿꌠꎧꅝ",
+      "propuesta": "ꑅꎸꐎꌠꐥꌠꊿꎧꅝ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "beber",
+      "indice": 80,
+      "original": "金发ꌩꏪꊿꎧꅝ",
+      "propuesta": "ꀍꑐꀊꏂꌠꐥꌠꊿꎧꅝ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "beber",
+      "indice": 81,
+      "original": "说出每个ꌩꏪꊿ的姓。每错一个ꎧꅝ1口",
+      "propuesta": "ꈩꀜꊿꂱꑱꏤꂓꉉ。ꆹꑽꋍꂷꎆꃅꎧꁠꆤꋍꆤꅝ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "beber",
+      "indice": 82,
+      "original": "说一部ꄆꒌ。没看过ꊿꌠꎧꅝ",
+      "propuesta": "ꄆꑳꋍꑵꂓꉉ。ꀋꉜꀋꋻꌠꊿꎧꅝ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "beber",
+      "indice": 83,
+      "original": "穿高跟鞋ꊿꌠꎧꅝ",
+      "propuesta": "ꑬꅮꊁꄿꀑꀉꑌꌠꈚꌠꊿꎧꅝ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "beber",
+      "indice": 84,
+      "original": "戴手表的话就ꎧꅝ",
+      "propuesta": "ꇇꇬꄮꉜꌠꏦꌤꈚꌠꊿꎧꅝ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "beber",
+      "indice": 85,
+      "original": "戴戒指的话就ꎧꅝ",
+      "propuesta": "ꇇꏸꇬꏣꌠꊵꑵꈚꌠꊿꎧꅝ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "beber",
+      "indice": 86,
+      "original": "如果ꆏꌠꄆꅇ现在看得见，ꎧꅝ",
+      "propuesta": "ꅽꄆꅇꀊꆨꇬꉜꄎꆏꎧꅝ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "beber",
+      "indice": 87,
+      "original": "ꊿꂷꌠꎧꅝ和上ꈊ一样多的量",
+      "propuesta": "ꊿꈀꐥꃅꈴꌠꈭꇬꎧꅝꀐꌠꐯꎧꅝ。"
     }
   ],
   "siguiente": [
     "non_ios",
-    "equipos",
+    "yoNuncaFrases",
     0
   ],
   "pendientesLinguisticos": {
