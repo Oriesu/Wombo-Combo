@@ -140,7 +140,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          599
+          720
         ]
       ]
     },
@@ -3394,12 +3394,152 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 595,
       "original": "Men hech qachon sport zaliga qatnashmaganman va besh martadan kamroq borganman.",
       "propuesta": "Men hesh qashan sport zalına jazılıp, bes retten az barmaǵanman."
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 617,
+      "original": "Men hesh qashan social tarmaqta jalǵan akkaunt ashpaǵanman",
+      "propuesta": "Men hesh qashan sociallıq tarmaqta jalǵan jeke bet ashpaǵanman"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 635,
+      "original": "Men hesh qashan «bir ret masturbaciya qılıp, uyıqlap qalıw» qılmaǵanman",
+      "propuesta": "Men hesh qashan masturbatsiya qılıp, dárhal uyıqlap qalmaǵanman"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 636,
+      "original": "Men hesh qashan eksim menen sayaxatqa shıqpaǵanman",
+      "propuesta": "Men hesh qashan burınǵı súyiklim menen sayaxatqa shıqpaǵanman"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 658,
+      "original": "Men hesh qashan dosımnıń eksi menen súyisip-jaqınlaspaǵanman yamasa seks qılmaǵanman",
+      "propuesta": "Men hesh qashan dosımnıń burınǵı súyiklisi menen súyisip-jaqınlaspaǵanman yamasa seks qılmaǵanman"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 660,
+      "original": "Men hesh qashan spermamdı prostınyaǵa súrtpegenmen",
+      "propuesta": "Men hesh qashan tósek jaymasındaǵı spermanı tazalamaǵanman"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 665,
+      "original": "Men hesh qashan jansız buyım menen masturbaciya qılmaǵanman",
+      "propuesta": "Men hesh qashan seks ushın arnalmaǵan buyım menen masturbatsiya qılmaǵanman"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 686,
+      "original": "Men hesh qashan tisimi sındırmaǵanman",
+      "propuesta": "Men hesh qashan tisimdi sındırmaǵanman"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 690,
+      "original": "Men hesh qashan eksim menen qaytıwdı oylap kórmegenmen",
+      "propuesta": "Men hesh qashan burınǵı súyiklim menen qayta jarasıwdı jiddiy oylap kórmegenmen"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 691,
+      "original": "Men hesh qashan social tarmaqtaǵı layklar sanınan qáweterlenbegenmen",
+      "propuesta": "Men hesh qashan sociallıq tarmaqtaǵı unatıw belgileriniń sanı ushın qáweterlenbegenmen"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 693,
+      "original": "Men hech qachon liftda qolmaganman.",
+      "propuesta": "Men hesh qashan liftte qamalıp qalmaǵanman."
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 700,
+      "original": "Men hesh qashan seks waqtında uzengishemdi jırtıp almaǵanman",
+      "propuesta": "Men hesh qashan seks waqtında penis basınıń astındaǵı júka teri baylamın jırtıp almaǵanman"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 707,
+      "original": "Men hesh qashan eksim menen seks qılmaǵanman",
+      "propuesta": "Men hesh qashan burınǵı súyiklim menen seks qılmaǵanman"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 708,
+      "original": "Men hesh qashan oyın baslanǵannan beri kekirmegenmen de, fart qılmaǵanman da",
+      "propuesta": "Oyın baslanǵannan beri kekirmegenmen de, gaz shıǵarmaǵanman da"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 709,
+      "original": "Men hesh qashan basseynda fart qılmaǵanman",
+      "propuesta": "Men hesh qashan basseynda gaz shıǵarmaǵanman"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 710,
+      "original": "Men hesh qashan tamaq jep atırǵanda fart qılmaǵanman",
+      "propuesta": "Men hesh qashan tamaq jep atırǵanda gaz shıǵarmaǵanman"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 711,
+      "original": "Men hesh qashan shınıǵıp atırǵanda fart qılmaǵanman",
+      "propuesta": "Men hesh qashan shınıǵıp atırǵanda gaz shıǵarmaǵanman"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 712,
+      "original": "Men hesh qashan dawıssız fart qılmaǵanman",
+      "propuesta": "Men hesh qashan dawıssız gaz shıǵarmaǵanman"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 713,
+      "original": "Men hesh qashan fart qılıp, ayıptı birewge awdarmaǵanman",
+      "propuesta": "Men hesh qashan gaz shıǵarıp, ayıptı birewge awdarmaǵanman"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 714,
+      "original": "Men hesh qashan jumıs intervyusına ádeyi seksi kiyim kiymegenmen",
+      "propuesta": "Men hesh qashan jumısqa kiriw ushın sáwbetlesiwge ádeyi seksual kiyim kiymegenmen"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 720,
+      "original": "Men hesh qashan sayaxatlarım menen maqtanıw ushın social tarmaqlardı isletpeymen",
+      "propuesta": "Men hesh qashan sayaxatlarım menen maqtanıw ushın sociallıq tarmaqlardı isletpeymen"
     }
   ],
   "siguiente": [
     "ios",
-    "yoNuncaFrases",
-    600
+    "impostorComunes",
+    0
   ]
 }
 <!-- AUDIT-END -->
