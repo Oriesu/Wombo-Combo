@@ -1810,13 +1810,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_it.json",
       "lista": "retos",
-      "indice": 17,
-      "original": "Balla un tango con ----.",
-      "propuesta": "Balla la salsa con ----."
-    },
-    {
-      "ruta": "ios/game_data_it.json",
-      "lista": "retos",
       "indice": 30,
       "original": "Tutti gli altri giocatori ti danno uno schiaffo sulla parte del corpo che vogliono oppure fanno uno squat per ogni giocatore",
       "propuesta": "Tutti gli altri giocatori ti danno uno schiaffo a testa sulla parte del corpo che preferiscono, oppure fai tu uno squat per ogni altro giocatore"
@@ -6230,6 +6223,55 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 230,
       "original": "Detective",
       "propuesta": "Investigatore"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "retos",
+      "indice": 193,
+      "original": "Mostra le ultime 3 foto della galleria",
+      "proposta": "Fai vedere agli altri giocatori le ultime 3 foto nella galleria del telefono"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "equipos",
+      "indice": 88,
+      "original": "Congratulazioni al genio che ha proposto di giocare. La tua squadra vince automaticamente questo turno.",
+      "proposta": "Congratulazioni al genio che ha proposto di giocare! La sua squadra vince automaticamente questo turno."
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "verdades",
+      "indice": 101,
+      "original": "Quanti anni avevi quando hai dato il primo bacio?",
+      "proposta": "A che età hai dato il tuo primo bacio?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "yoNuncaFrases",
+      "indice": 146,
+      "original": "Non ho mai mandato un messaggio hot alla persona sbagliata",
+      "proposta": "Non ho mai mandato un messaggio piccante alla persona sbagliata"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "equipos",
+      "indice": 100,
+      "original": "Congratulazioni al genio che ha proposto di giocare. La tua squadra vince automaticamente questo turno.",
+      "proposta": "Congratulazioni al genio che ha proposto di giocare! La sua squadra vince automaticamente questo turno."
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "retos",
+      "indice": 218,
+      "original": "Mostra le ultime 3 foto della galleria",
+      "proposta": "Fai vedere agli altri giocatori le ultime 3 foto nella galleria del telefono"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "yoNuncaFrases",
+      "indice": 146,
+      "original": "Non ho mai mandato un messaggio hot alla persona sbagliata",
+      "proposta": "Non ho mai mandato un messaggio piccante alla persona sbagliata"
     }
   ],
   "siguiente": null
