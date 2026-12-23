@@ -170,7 +170,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          204
+          251
         ]
       ]
     },
@@ -2185,12 +2185,75 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 204,
       "original": "30 sekundžių atkišk užpakalį, kad grupė nubalsuotų, ar tavo užpakalis puikus.",
       "propuesta": "30 sekundžių atkišk užpakalį, kad grupė nubalsuotų, ar turi puikią šikną."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 208,
+      "original": "Užsidėk tuščią stiklinę ant galvos ir išlaikyk ją pusiausvyroje 8 sekundes.",
+      "propuesta": "Užsidėk tuščią stiklinę ant galvos ir 8 sekundes išlaikyk jos pusiausvyrą."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 213,
+      "original": "Nenaudodamas rankų nurenk vieną drabužį nuo kito žaidėjo.",
+      "propuesta": "Nenaudodamas rankų nuvilk kitam žaidėjui vieną drabužį."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 214,
+      "original": "Nurenk kito žaidėjo marškinėlius.",
+      "propuesta": "Nuvilk kitam žaidėjui marškinėlius."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 217,
+      "original": "Leisk kitam žaidėjui tau pliaukštelėti.",
+      "propuesta": "Gauk antausį nuo kito žaidėjo."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 218,
+      "original": "Mesk grupei iššūkį parodyti #### juokingų grimasų. Stenkis nenusijuokti.",
+      "propuesta": "Mesk grupei iššūkį ištaisyti #### juokingų grimasų. Stenkis nenusijuokti."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 222,
+      "original": "Išsirink atsitiktinę „Instagram“ istoriją ir įkelk savo kuo panašesnę versiją. Ar žmogus pastebės?",
+      "propuesta": "Išsirink atsitiktinį „Instagram“ story ir įkelk savo, kuo tiksliau jį atkartojęs. Ar žmogus pastebės?"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 230,
+      "original": "Visą šį raundą laikyk #### daiktų nieko nepamesdamas.",
+      "propuesta": "Visą šį raundą laikyk #### daiktų ir nė vieno nenumest."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 247,
+      "original": "Atsigulk ant grindų. ---- iš ####0 cm aukščio bando įmesti minkštą daiktą į tuščią indą.",
+      "propuesta": "Atsigulk ant grindų. ---- turi pabandyti iš ####0 cm aukščio numesti minkštą daiktą į tuščią indą."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 251,
+      "original": "Nepasisekė: atlik #### burpių",
+      "propuesta": "Šūdas: padaryk #### burpees."
     }
   ],
   "siguiente": [
     "ios",
-    "retos",
-    205
+    "equipos",
+    0
   ]
 }
 <!-- AUDIT-END -->
