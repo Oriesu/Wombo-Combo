@@ -198,7 +198,14 @@ No quedan dudas específicas documentadas que requieran una entrada independient
         ]
       ]
     },
-    "non_ios": {}
+    "non_ios": {
+      "rules": [
+        [
+          0,
+          32
+        ]
+      ]
+    }
   },
   "cambios": [
     {
@@ -4393,11 +4400,46 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 283,
       "original": "Metropolitenas",
       "propuesta": "Metro"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "rules",
+      "indice": 1,
+      "original": "Nuo šiol tu – grupės viliotojas. Kada nori, mirktelk bet kuriam žaidėjui, o jis turi atsakyti kabinimo fraze. Jei neatsako – geria 1 gurkšnį.",
+      "propuesta": "Nuo šiol tu — grupės viliotojas. Kada nori, mirktelk bet kuriam žaidėjui, o jis turi atsakyti komplimentu. Jei neatsako, geria 1 gurkšnį."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "rules",
+      "indice": 5,
+      "original": "Du raundus turite kalbėti, sąmoningai neteisingai ištardami vieną iš sudėtingų jūsų kalbos garsų.",
+      "propuesta": "Du raundus kalbėk švepluodamas: vietoj „š“ tark „s“."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "rules",
+      "indice": 15,
+      "original": "Mokesčių inspekcija įvedė naują mokestį: kiekvienas žaidėjas nusivelka po vieną drabužį ir jo neapsivelka iki žaidimo pabaigos.",
+      "propuesta": "Valstybinė mokesčių inspekcija reikalauja papildomo mokesčio: kiekvienas žaidėjas nusivelka po vieną drabužį ir jo neapsivelka iki žaidimo pabaigos."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "rules",
+      "indice": 31,
+      "original": "Tu ir priešais sėdintis žaidėjas atliekate abu iššūkius.",
+      "propuesta": "Tu ir priešais sėdintis žaidėjas turite kartu atlikti visas abiem tekusias užduotis."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "rules",
+      "indice": 32,
+      "original": "Du kartus per žaidimą gali paprašyti kito žaidėjo atlikti užduotį už tave. Vieną kartą per žaidimą turi atlikti užduotį už kitą žaidėją. Jei žaidimas baigsis, o tu to nebūsi padaręs, kiti galės atkeršyti",
+      "propuesta": "Du kartus per žaidimą gali liepti kitam žaidėjui atlikti užduotį už tave. Vieną kartą per žaidimą turi atlikti užduotį už kitą žaidėją. Jei žaidimas baigsis, o tu to nebūsi padaręs, kiti žaidėjai galės tau atkeršyti."
     }
   ],
   "siguiente": [
     "non_ios",
-    "rules",
+    "frikiQuestions",
     0
   ]
 }
