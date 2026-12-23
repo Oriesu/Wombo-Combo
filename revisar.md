@@ -193,6 +193,36 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           283
         ]
+      ],
+      "equipos": [
+        [
+          0,
+          128
+        ]
+      ],
+      "beber": [
+        [
+          0,
+          87
+        ]
+      ],
+      "yoNuncaFrases": [
+        [
+          0,
+          720
+        ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
+        ]
       ]
     }
   },
@@ -6006,12 +6036,1926 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 283,
       "original": "Ou nan kaka: fè #### burpees",
       "propuesta": "Ou nan kaka: fè #### bèpi (desann atè, fè ponp, leve epi sote)"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "equipos",
+      "indice": 2,
+      "original": "----, sò w nan men ekip ou: bwè 1 gòje pou chak ekran telefòn fann oswa kraze nan ekip ou",
+      "propuesta": "----, sò w nan men ekip ou: bwè 1 gòje pou chak ekran telefòn fann oswa grate nan ekip ou"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "equipos",
+      "indice": 51,
+      "original": "Chak ekip chwazi yon jwè pou yon defile mòd. Jwè ki gen pi move fason mache sou podium nan fè ekip li pèdi wonn nan.",
+      "propuesta": "Chak ekip chwazi yon jwè pou yon defile mòd. Jwè ki pi mal mache sou pis defile a fè ekip li pèdi wonn nan."
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "equipos",
+      "indice": 54,
+      "original": "Chak ekip chwazi jwè ki gen pi bèl kwis la. Yo konpetisyon pou fè plis squat nan 20 segonn.",
+      "propuesta": "Chak ekip chwazi jwè ki gen pi bèl kwis la. Moun ki fè plis akoupi epi leve nan 20 segonn genyen."
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "equipos",
+      "indice": 55,
+      "original": "Chak ekip chwazi yon jwè pou yon konkou push-up. Jwè ki fè mwens push-up la fè ekip li pèdi wonn nan.",
+      "propuesta": "Chak ekip chwazi yon jwè pou yon konkou ponp. Jwè ki fè mwens ponp lan fè ekip li pèdi wonn nan."
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "equipos",
+      "indice": 56,
+      "original": "Chak ekip chwazi yon reprezantan epi tou de plen vè yo. Premye moun ki fini bwason li epi reyisi yon flip cup genyen.",
+      "propuesta": "Chak ekip chwazi yon reprezantan epi toude plen vè yo. Premye moun ki fini bwason li epi fè vè a vire tèt anba ak yon sèl kou dwèt genyen."
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "equipos",
+      "indice": 60,
+      "original": "Chak jwè di siy zodiac li. Ekip ki gen plis siy diferan genyen.",
+      "propuesta": "Chak jwè di siy zodyak li. Ekip ki gen plis siy diferan genyen."
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "equipos",
+      "indice": 71,
+      "original": "Ekip ki gen plis piercing genyen.",
+      "propuesta": "Ekip ki gen plis twou pèse pou mete bijou genyen."
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "equipos",
+      "indice": 73,
+      "original": "Ekip ki gen plis manm ak yon aplikasyon randevou sou telefòn yo leve vè epi bwè nan onè lanmou",
+      "propuesta": "Ekip ki gen plis manm ak yon aplikasyon pou chèche mennaj sou telefòn yo leve vè epi bwè nan onè lanmou"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "equipos",
+      "indice": 75,
+      "original": "Ekip ki gen plis jwè ki deja poste sou TikTok pèdi wonn nan.",
+      "propuesta": "Ekip ki gen plis jwè ki deja mete yon piblikasyon sou TikTok pèdi wonn nan."
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "equipos",
+      "indice": 76,
+      "original": "Ekip ki gen plis tatoo bèt pèdi wonn nan. Si yo egal, wonn nan fini match nil.",
+      "propuesta": "Ekip ki gen plis tatouaj bèt pèdi wonn nan. Si yo egal, wonn nan fini match nil."
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "equipos",
+      "indice": 79,
+      "original": "Lòt ekip la ekri an sekrè 5 mo ki gen 4 oswa 5 lèt. ----, chwazi yon moun nan ekip ou pou eple yo pandan l ap trase lèt yo ak bounda li. Ou gen 2 minit pou devine yo tout. Si w reyisi, lòt ekip la pèdi wonn nan. Sinon, ekip ou pèdi.",
+      "propuesta": "Lòt ekip la ekri an sekrè 5 mo ki gen 4 oswa 5 lèt. ----, chwazi yon moun nan ekip ou pou eple yo pandan l ap trase lèt yo ak bouda li. Ou gen 2 minit pou devine yo tout. Si w reyisi, lòt ekip la pèdi wonn nan. Sinon, ekip ou pèdi."
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "equipos",
+      "indice": 82,
+      "original": "Ekip ki gen plis moun ki mete jeans louvri bouton yo epi leve vè pou konfò",
+      "propuesta": "Ekip ki gen plis moun ki mete djin louvri bouton yo epi leve vè pou konfò"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "equipos",
+      "indice": 83,
+      "original": "Premye ekip ki jwenn yon bagay ki kòmanse ak C, yon lòt ak M epi yon lòt ak T genyen.",
+      "propuesta": "Premye ekip ki jwenn yon bagay ki kòmanse ak K, yon lòt ak M epi yon lòt ak T genyen."
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "equipos",
+      "indice": 86,
+      "original": "Jwè ki gen plis espas depo telefòn li okipe fè ekip li genyen.",
+      "propuesta": "Jwè ki itilize plis espas nan memwa telefòn li fè ekip li genyen."
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "equipos",
+      "indice": 87,
+      "original": "Jwè ki poste pi resamman sou Instagram fè ekip li pèdi wonn nan.",
+      "propuesta": "Dènye jwè ki mete yon piblikasyon sou Instagram fè ekip li pèdi wonn nan."
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "equipos",
+      "indice": 95,
+      "original": "Premye ekip ki pran yon selfie gwoup kote tout moun fè menm figi oswa menm jès genyen.",
+      "propuesta": "Premye ekip ki pran pwòp foto gwoup li kote tout moun fè menm figi oswa menm jès genyen."
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "equipos",
+      "indice": 102,
+      "original": "Ekip ki gen plis moun goch genyen.",
+      "propuesta": "Ekip ki gen plis moun ki sèvi ak men goch yo plis genyen."
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "equipos",
+      "indice": 109,
+      "original": "Ekip ki ka chante ansanm plis refren chante Eurovision genyen.",
+      "propuesta": "Ekip ki ka chante ansanm plis refren chante Koup di Mond foutbòl la genyen."
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "equipos",
+      "indice": 111,
+      "original": "Ekip la ki gen manm ki gen plis mont ak bag nan ranport total",
+      "propuesta": "Ekip ki gen plis mont ak bag an total sou manm li yo genyen"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "equipos",
+      "indice": 117,
+      "original": "Youn apre lòt, chak ekip jwe yon pozisyon seksyèl ak kèk oswa tout manm li yo. Premye ekip ki repete yon pozisyon oswa ki pa gen lide ankò pèdi wonn nan.",
+      "propuesta": "Youn apre lòt, chak ekip imite yon pozisyon seksyèl ak kèk oswa tout manm li yo. Premye ekip ki repete yon pozisyon oswa ki pa gen lide ankò pèdi wonn nan."
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "beber",
+      "indice": 0,
+      "original": "Ou menm ak ---- fè yon bottle flip. Premye moun ki reyisi fè lòt la bwè",
+      "propuesta": "Ou menm ak ---- eseye voye yon boutèy anlè pou li vire epi tonbe kanpe dwat. Premye moun ki reyisi a fè lòt la bwè"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "beber",
+      "indice": 16,
+      "original": "Moun ki fèk soti nan yon relasyon pi resamman an bwè",
+      "propuesta": "Dènye moun ki separe ak mennaj li a bwè"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "beber",
+      "indice": 27,
+      "original": "Dènye moun ki gade porno a bwè",
+      "propuesta": "Dènye moun ki gade pònografi a bwè"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "beber",
+      "indice": 28,
+      "original": "Dènye moun ki fè yon bo a twa bwè",
+      "propuesta": "Dènye moun ki fè yon bo an twa bwè"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "beber",
+      "indice": 33,
+      "original": "Moun ki jwenn plis randevou amoure a bwè",
+      "propuesta": "Moun ki gen plis siksè lè l ap file moun bwè"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "beber",
+      "indice": 35,
+      "original": "Nenpòt moun ki mete sapat oswa flip-flop bwè",
+      "propuesta": "Nenpòt moun ki mete sapat ki pase ant gwo zòtèy ak lòt la bwè"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "beber",
+      "indice": 38,
+      "original": "Moun ki mete kilòt ki pi sexy a bwè",
+      "propuesta": "Moun ki mete kilòt ki pi seduisan an bwè"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "beber",
+      "indice": 41,
+      "original": "Moun ki pi chatouye fasil la bwè",
+      "propuesta": "Moun ki pi fasil pou fè chatouy la bwè"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "beber",
+      "indice": 43,
+      "original": "Moun ki gen bouch ki pi sexy a bwè",
+      "propuesta": "Moun ki gen bouch pi seduisan an bwè"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "beber",
+      "indice": 49,
+      "original": "Fimè bwè",
+      "propuesta": "Tout moun ki fimen bwè"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "beber",
+      "indice": 50,
+      "original": "Fanatik jim yo bwè",
+      "propuesta": "Moun ki dejwe sal espò yo bwè"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "beber",
+      "indice": 51,
+      "original": "Nenpòt moun ki vle fè sèks jodi a bwè. Pran 2 gòje si ou panse sa pral rive vre",
+      "propuesta": "Nenpòt moun ki anvi fè sèks jodi a bwè. Moun ki panse sa pral rive vre a bwè 2 gòje an total"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "beber",
+      "indice": 52,
+      "original": "Moun ki nan siy Pisces la bwè",
+      "propuesta": "Moun ki fèt anba siy Pwason an bwè"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "beber",
+      "indice": 59,
+      "original": "Moun ki gen yon bwè ekran mobil kase oswa grate",
+      "propuesta": "Moun ki gen ekran telefòn yo kase oswa grate bwè"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "beber",
+      "indice": 61,
+      "original": "Nenpòt moun ki gen piercing bwè",
+      "propuesta": "Nenpòt moun ki gen twou nan kò l pou mete bijou bwè"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "beber",
+      "indice": 62,
+      "original": "Nenpòt moun ki gen tatoo bwè",
+      "propuesta": "Nenpòt moun ki gen tatouaj bwè"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "beber",
+      "indice": 63,
+      "original": "Moun ki pa marye yo bwè",
+      "propuesta": "Tout moun ki pa gen mennaj bwè"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "beber",
+      "indice": 65,
+      "original": "Nenpòt moun ki gen plis pase 3 tatoo bwè",
+      "propuesta": "Nenpòt moun ki gen plis pase 3 tatouaj bwè"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 11,
+      "original": "Mwen pa janm fini pran manje pou manje maten byen bonè nan maten nan yon moman lè lòt moun te deja kòmanse jounen an.",
+      "propuesta": "Mwen poko janm fini yon sware ap manje dejene menm lè lòt moun t ap kòmanse jounen yo."
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 13,
+      "original": "Mwen poko janm kanpe kan nan mòn",
+      "propuesta": "Mwen poko janm monte tant pou m dòmi nan mòn"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 14,
+      "original": "Mwen pa janm aksepte cookies san mwen pa t gen okenn lide sa mwen t ap aksepte.",
+      "propuesta": "Mwen poko janm aksepte ti fichye (kouki) yon sit entènèt san m pa t gen okenn lide sa m t ap aksepte."
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 18,
+      "original": "Mwen pa janm te ajoute \"literalman\" nan yon bagay ki pa t literalman vre.",
+      "propuesta": "Mwen poko janm sèvi ak mo 'toutbon' pou yon bagay ki pa t vre toutbon."
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 26,
+      "original": "Mwen pa janm ogmante gwosè lèt yo oswa maj yo pou fè yon travay parèt pi long.",
+      "propuesta": "Mwen poko janm ogmante gwosè lèt yo oswa espas sou rebò paj yo pou fè yon devwa parèt pi long."
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 37,
+      "original": "Mwen pa janm chache telefòn selilè mwen pandan mwen te gen li nan men mwen.",
+      "propuesta": "Mwen poko janm chèche telefòn mwen alòske li te nan men m."
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 40,
+      "original": "Mwen pa janm chèche linèt pandan m ap mete yo.",
+      "propuesta": "Mwen poko janm chèche linèt mwen pandan yo sou je m."
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 49,
+      "original": "Mwen pa janm chanje foto pwofil mwen espere yon moun espesifik wè li.",
+      "propuesta": "Mwen poko janm chanje foto pwofil mwen nan espwa yon moun byen presi ap wè l."
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 55,
+      "original": "Mwen pa janm manje yon dine vrèman tris sèlman paske mwen te twò parese pou kwit manje.",
+      "propuesta": "Mwen poko janm manje yon manje ki vrèman mizerab pou dine paske mwen te twò parese pou kwit."
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 58,
+      "original": "Mwen poko janm manje yon bagay ki gen kannabis ladan l",
+      "propuesta": "Mwen poko janm manje yon bagay ki gen mariwana ladan l"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 59,
+      "original": "Mwen pa janm manje yon bagay ki te tonbe atè a aplike règ senk dezyèm lan.",
+      "propuesta": "Mwen poko janm manje yon bagay ki te tonbe atè paske m te ranmase l anvan senk segonn pase."
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 62,
+      "original": "Mwen poko janm konpare penis mwen oswa tete mwen ak pa zanmi m yo",
+      "propuesta": "Mwen poko janm konpare kòk mwen oswa tete mwen ak pa zanmi m yo"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 63,
+      "original": "Mwen poko janm antre nan konpetisyon ak yon moun pou n jwenn menm moun nan",
+      "propuesta": "Mwen poko janm fè konpetisyon ak yon moun pou n sedui menm moun nan"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 64,
+      "original": "Mwen poko janm fini yon koleksyon kat oswa sticker",
+      "propuesta": "Mwen poko janm fini yon koleksyon kat oswa imaj otokolan"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 66,
+      "original": "Mwen poko janm achte anyen nan yon sex shop",
+      "propuesta": "Mwen poko janm achte anyen nan yon boutik jwèt seksyèl"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 67,
+      "original": "Mwen poko janm achte plis pase 25 g kannabis yon sèl kou",
+      "propuesta": "Mwen poko janm achte plis pase 25 g mariwana yon sèl kou"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 70,
+      "original": "Mwen pa janm kondi dèyè yon lòt machin paske mwen pa t konnen wout la, epi panike lè mwen pèdi li.",
+      "propuesta": "Mwen poko janm suiv yon lòt machin paske mwen pa t konnen wout la, epi te panike lè mwen pa t wè l ankò."
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 71,
+      "original": "Mwen poko janm rankontre yon stripper",
+      "propuesta": "Mwen poko janm rankontre yon moun ki danse ap dezabiye l pou lajan"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 72,
+      "original": "Mwen poko janm konte konbyen moun mwen deja fè bagay ak yo",
+      "propuesta": "Mwen poko janm konte konbyen moun mwen deja bo ak pasyon"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 82,
+      "original": "Mwen pa janm kritike gou mizik yon moun pandan playlist pa m yo te chaje ak mizik fatra.",
+      "propuesta": "Mwen poko janm kritike gou mizik yon moun alòske lis chante pa m yo te chaje ak move mizik."
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 86,
+      "original": "Mwen poko janm bay like sou yon vye foto pandan m t ap stalk yon moun",
+      "propuesta": "Mwen poko janm peze bouton 'renmen' sou yon ansyen foto pandan m t ap fouye pwofil yon moun an kachèt"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 89,
+      "original": "Mwen poko janm fè sèks oral sou twou dèyè yon moun",
+      "propuesta": "Mwen poko janm niche twou dèyè yon moun"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 91,
+      "original": "Mwen pa janm fè plizyè tou pou m jwenn pakin sèlman pou m pa peye de dola.",
+      "propuesta": "Mwen poko janm fè plizyè tou nan machin pou jwenn pakin gratis sèlman pou m pa peye 260 goud."
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 92,
+      "original": "Mwen pa janm dwe yon moun mwens pase de dola epi an kachèt espere li bliye sa.",
+      "propuesta": "Mwen poko janm dwe yon moun mwens pase 260 goud epi an kachèt espere li bliye sa."
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 93,
+      "original": "Mwen pa janm defann yon mak poud kakawo sou yon lòt ak yon entansite ki difisil pou jistifye.",
+      "propuesta": "Mwen poko janm defann yon mak poud chokola kont yon lòt ak plis pasyon pase sa ki nòmal."
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 94,
+      "original": "Mwen pa janm defann yon fason espesifik pou prepare yon plat tradisyonèl kòm si se te yon kesyon Leta.",
+      "propuesta": "Mwen poko janm defann yon fason patikilye pou prepare yon plat tradisyonèl tankou se te yon kesyon leta."
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 95,
+      "original": "Mwen poko janm kite yon moun ak anvi toujou sou li",
+      "propuesta": "Mwen poko janm kite yon moun ki toujou anvi jwenn plis nan men m"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 99,
+      "original": "Mwen pa janm kite yon resipyan manje nan frijidè a tèlman lontan mwen te pè louvri li.",
+      "propuesta": "Mwen poko janm kite yon resipyan nan frijidè a tèlman lontan mwen te vin pè louvri l."
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 100,
+      "original": "Mwen pa janm kite yon bagay kraze lakay pandan plizyè mwa paske 'li toujou mache'.",
+      "propuesta": "Mwen poko janm kite yon bagay ki kraze san repare l pandan plizyè mwa paske 'li toujou mache'."
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 101,
+      "original": "Mwen pa janm telechaje yon aplikasyon, mwen te louvri li yon fwa epi pa janm ankò.",
+      "propuesta": "Mwen poko janm telechaje yon aplikasyon, louvri l yon sèl fwa epi pa sèvi avè l ankò."
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 102,
+      "original": "Mwen poko janm swete yon relasyon fini pou m te ka fè bagay ak youn nan moun yo",
+      "propuesta": "Mwen poko janm swete yon koup separe pou m eseye file youn nan moun yo"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 108,
+      "original": "Mwen poko janm di 'Mwen pap janm bwè ankò' apre m fin sou",
+      "propuesta": "Mwen poko janm di 'Mwen p ap janm bwè ankò' apre m fin sou"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 111,
+      "original": "Mwen pa janm di 'jan patnè mwen sot esplike a' paske mwen pa t gen anyen pou m ajoute.",
+      "propuesta": "Mwen poko janm di 'jan kamarad klas mwen sot esplike a' paske m pa t gen okenn lide sa m ta ajoute."
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 112,
+      "original": "Mwen pa janm di \"m'ap rive\" san m' poko kite kay la.",
+      "propuesta": "Mwen poko janm di 'm ap rive tousuit' alòske m poko menm kite lakay mwen."
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 115,
+      "original": "Mwen pa janm di 'mwen merite sa' jis anvan mwen pran yon move desizyon finansye.",
+      "propuesta": "Mwen poko janm di 'mwen merite sa' jis anvan mwen depanse lajan yon fason mwen regrèt apre."
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 116,
+      "original": "Mwen pa janm di \"se pa kritike\" lè mwen te trè klè ke mwen ta pral kritike.",
+      "propuesta": "Mwen poko janm di 'se pa jije m ap jije w, men...' jis anvan mwen jije yon moun."
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 119,
+      "original": "Mwen pa janm di 'san mwen pa vle ofanse w' jis anvan mwen ofanse yon moun.",
+      "propuesta": "Mwen poko janm di 'pa fache' jis anvan mwen ofanse yon moun."
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 135,
+      "original": "Mwen poko janm sonje sèks mwen te konn fè ak ansyen mennaj mwen",
+      "propuesta": "Mwen poko janm santi sèks mwen te konn fè ak ansyen mennaj mwen manke m"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 136,
+      "original": "Mwen poko janm fè yon moun sou pou eseye fè bagay avè l",
+      "propuesta": "Mwen poko janm fè yon moun sou pou eseye bo l"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 139,
+      "original": "Mwen pa janm kòmanse yon seri tou senpleman paske tout moun t ap pale de li.",
+      "propuesta": "Mwen poko janm kòmanse gade yon seri sèlman paske tout moun t ap pale de li."
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 141,
+      "original": "Mwen pa janm repete yon diskisyon nan imajinasyon mwen epi genyen l fasil fasil.",
+      "propuesta": "Mwen poko janm fè repetisyon yon diskisyon nan tèt mwen epi genyen l byen fasil."
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 145,
+      "original": "Mwen pa janm voye yon MonCash ak yon nòt ki ta ka sèvi kòm prèv nan tribinal.",
+      "propuesta": "Mwen poko janm voye lajan sou MonCash ak yon deskripsyon peman ki ta ka sèvi kòm prèv nan tribinal."
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 147,
+      "original": "Mwen pa janm voye 'hahaha' san mwen pa t ri menm yon ti kras.",
+      "propuesta": "Mwen poko janm voye 'hahahaha' san mwen pa t ri menm yon ti kras."
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 155,
+      "original": "Mwen poko janm espyone andedan vestyè sèks ki atire m nan",
+      "propuesta": "Mwen poko janm espyone moun k ap chanje rad nan vestyè moun ki gen sèks ki atire m nan"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 156,
+      "original": "Mwen poko janm al ski",
+      "propuesta": "Mwen poko janm glise sou nèj ak ski"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 158,
+      "original": "Mwen poko janm ak yon moun ki dejwe sèks",
+      "propuesta": "Mwen poko janm renmen ak yon moun ki dejwe sèks"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 162,
+      "original": "Mwen pa janm egzajere yon istwa jiskaske teknikman li te vin fiksyon.",
+      "propuesta": "Mwen poko janm egzajere yon istwa tèlman li prèske tounen yon istwa envante nèt."
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 163,
+      "original": "Mwen poko janm fo yon siyati",
+      "propuesta": "Mwen poko janm falsifye yon siyati"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 165,
+      "original": "Mwen poko janm rate travay oswa klas akoz tèt fè mal apre mwen fin bwè twòp",
+      "propuesta": "Mwen poko janm rate travay oswa klas paske m te malad apre m fin bwè twòp"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 168,
+      "original": "Mwen pa janm pran pòz mwen konnen yon chante pou m pa parèt demode.",
+      "propuesta": "Mwen poko janm pran pòz mwen konnen yon chante pou yo pa pran m pou yon vye granmoun."
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 169,
+      "original": "Mwen pa janm pretann konprann fini yon fim.",
+      "propuesta": "Mwen poko janm pran pòz mwen konprann fen yon fim."
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 172,
+      "original": "Mwen pa janm pran pòz m ap travay lè bòs mwen oswa pwofesè mwen pase toupre.",
+      "propuesta": "Mwen poko janm pran pòz m ap fè yon bagay lè bòs mwen oswa pwofesè mwen pase toupre."
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 175,
+      "original": "Mwen pa janm pran pòz mwen rekonèt yon moun ki te rekonèt mwen, pandan mwen pa t gen okenn lide kiyès li te ye.",
+      "propuesta": "Mwen poko janm pran pòz mwen rekonèt yon moun ki te byen konnen m, alòske m pa t gen okenn lide kiyès li ye."
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 184,
+      "original": "Mwen poko janm fè sèks pandan règ",
+      "propuesta": "Mwen poko janm fè sèks pandan mwen oswa mennaj mwen te gen règ nou"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 186,
+      "original": "Mwen poko janm fè sèks ak bèt kay mwen nan chanm nan",
+      "propuesta": "Mwen poko janm fè sèks pandan bèt kay mwen te nan menm chanm nan"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 189,
+      "original": "Mwen poko janm fè sèks ak yon touris",
+      "propuesta": "Mwen poko janm fè sèks ak yon touri"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 203,
+      "original": "Mwen poko janm fè sèks pandan m t ap gade porno",
+      "propuesta": "Mwen poko janm fè sèks pandan m t ap gade pònografi"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 205,
+      "original": "Mwen poko janm fimen hookah",
+      "propuesta": "Mwen poko janm fimen chicha"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 210,
+      "original": "Mwen poko janm depanse plis pase 400 dola nan rad nan yon sèl jou.",
+      "propuesta": "Mwen poko janm depanse plis pase 65 000 goud nan rad nan yon sèl jou."
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 215,
+      "original": "Mwen poko janm mete yon videyo porno nan favorites mwen",
+      "propuesta": "Mwen poko janm mete yon videyo pònografi nan lis videyo prefere mwen"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 219,
+      "original": "Mwen pa janm pran 30 foto prèske menm jan pou m fini pa poste premye a.",
+      "propuesta": "Mwen poko janm pran 30 foto prèske menm jan epi fini pa pibliye premye a."
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 224,
+      "original": "Mwen poko janm fè nudis sou yon plaj",
+      "propuesta": "Mwen poko janm rete toutouni sou yon plaj"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 227,
+      "original": "Mwen pa janm fè bungee jumping",
+      "propuesta": "Mwen poko janm sote ak yon kòd elastik mare nan pye m"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 228,
+      "original": "Mwen poko janm fè sexting",
+      "propuesta": "Mwen poko janm voye mesaj seksyèl bay yon moun"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 229,
+      "original": "Mwen poko janm fè snowboard",
+      "propuesta": "Mwen poko janm glise sou yon planch sou nèj"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 230,
+      "original": "Mwen poko janm fè surf",
+      "propuesta": "Mwen poko janm glise sou vag lanmè sou yon planch"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 231,
+      "original": "Mwen poko janm rete topless",
+      "propuesta": "Mwen poko janm rete ak tèt kò mwen dekouvri"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 234,
+      "original": "Mwen poko janm fè stream sou Twitch",
+      "propuesta": "Mwen poko janm fè yon emisyon an dirèk sou Twitch"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 236,
+      "original": "Mwen poko janm fè yon striptease",
+      "propuesta": "Mwen poko janm danse pandan m ap dezabiye m pou sedui moun"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 237,
+      "original": "Mwen poko janm fè sèks a twa",
+      "propuesta": "Mwen poko janm fè sèks an twa"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 238,
+      "original": "Mwen pa janm fè yon prezantasyon san mwen pa t li davans diapozitiv ki te pou mwen an.",
+      "propuesta": "Mwen poko janm fè yon prezantasyon san m pa t li paj prezantasyon yo te ban mwen an davans."
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 239,
+      "original": "Mwen pa janm pran foto manje mwen epi lè mwen fini, manje a te deja frèt.",
+      "propuesta": "Mwen poko janm pran tèlman tan pou m pran foto manje mwen, manje a te gentan frèt lè m fini."
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 241,
+      "original": "Mwen poko janm fè yon lis tout moun mwen deja fè bagay ak yo",
+      "propuesta": "Mwen poko janm fè yon lis tout moun mwen deja bo ak pasyon"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 247,
+      "original": "Mwen pa janm ale fè yon demach konvenki mwen te gen tout papye yo, epi dekouvri se egzakteman papye mwen te bezwen an ki te manke.",
+      "propuesta": "Mwen poko janm al nan yon biwo leta kwè mwen gen tout papye yo, epi dekouvri se egzakteman papye mwen bezwen an ki manke."
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 249,
+      "original": "Mwen poko janm ale nan yon strip club",
+      "propuesta": "Mwen poko janm ale nan yon klèb kote moun danse ap dezabiye yo"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 251,
+      "original": "Mwen poko janm ale nan yon festival",
+      "propuesta": "Mwen poko janm ale nan yon festivite"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 262,
+      "original": "Mwen poko janm eseye fè bagay ak yon moun popilè",
+      "propuesta": "Mwen poko janm eseye sedui yon moun popilè"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 266,
+      "original": "Mwen poko janm jwe yon jwèt role-playing",
+      "propuesta": "Mwen poko janm jwe yon jwèt kote chak moun jwe wòl yon pèsonaj"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 271,
+      "original": "Mwen poko janm jwe beer pong",
+      "propuesta": "Mwen poko janm jwe jwèt kote w voye ti boul nan gode byè"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 272,
+      "original": "Mwen poko janm jwe paintball",
+      "propuesta": "Mwen poko janm jwe penbòl (voye boul penti sou lòt jwè yo)"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 273,
+      "original": "Mwen poko janm jwe strip poker",
+      "propuesta": "Mwen poko janm jwe pokè kote moun ki pèdi oblije retire rad"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 276,
+      "original": "Mwen poko janm niche bouda yon moun oswa kite yon moun niche pa m",
+      "propuesta": "Mwen poko janm niche twou dèyè yon moun oswa kite yon moun niche pa m"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 280,
+      "original": "Mwen poko janm fè bagay ak yon moun sèlman pou fè yon lòt moun jalou",
+      "propuesta": "Mwen poko janm bo yon moun sèlman pou fè yon lòt moun jalou"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 281,
+      "original": "Mwen poko janm fè bagay ak yon moun pandan m te nan yon relasyon",
+      "propuesta": "Mwen poko janm bo yon lòt moun pandan m te nan yon relasyon"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 282,
+      "original": "Mwen poko janm bo oswa kouche ak yon bamann",
+      "propuesta": "Mwen poko janm bo yon sèvè oswa yon bamann"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 283,
+      "original": "Mwen poko janm fè bagay ak yon moun mwen te konnen sou entènèt",
+      "propuesta": "Mwen poko janm file yon moun sou entènèt"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 292,
+      "original": "Mwen pa janm pote yon sandwich manman m te prepare pou mwen, vlope nan papye aliminyòm, nan yon laj kote sa te deja yon ti jan wont.",
+      "propuesta": "Mwen poko janm pote yon sandwich manman m te vlope nan papye aliminyòm pou mwen pandan m te deja twò gran pou sa."
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 305,
+      "original": "Mwen poko janm bay manti nan 'Mwen poko janm' sa a",
+      "propuesta": "Mwen poko janm bay manti nan wonn 'Mwen poko janm' sa a"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 308,
+      "original": "Mwen poko janm bay manti sou kantite moun mwen deja fè bagay ak yo",
+      "propuesta": "Mwen poko janm bay manti sou kantite moun mwen deja bo ak pasyon"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 310,
+      "original": "Mwen poko janm bay manti pou fè moun kwè mwen te fè bagay ak yon moun",
+      "propuesta": "Mwen poko janm bay manti pou fè moun kwè mwen te bo yon moun"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 312,
+      "original": "Mwen poko janm bay manti sou tèt mwen pou m te ka fè bagay ak yon moun",
+      "propuesta": "Mwen poko janm bay manti sou tèt mwen pou m te ka sedui yon moun"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 315,
+      "original": "Mwen poko janm mete yon dwèt oswa kite yo mete yon dwèt nan bouda mwen pandan sèks",
+      "propuesta": "Mwen poko janm mete yon dwèt nan twou dèyè yon moun oswa kite yo mete yon dwèt nan twou dèyè pa m pandan sèks"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 317,
+      "original": "Mwen pa janm gade kont labank mwen epi deside li te pi bon pou m fèmen aplikasyon an.",
+      "propuesta": "Mwen poko janm gade kont labank mwen epi deside li pi bon pou m fèmen aplikasyon bank lan."
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 319,
+      "original": "Pèsonn poko janm oblije raple m ak kiyès mwen te fè bagay paske mwen pa t sonje",
+      "propuesta": "Pèsonn poko janm oblije raple m kiyès mwen te bo paske mwen pa t sonje"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 323,
+      "original": "Mwen pa janm bliye non yon moun kèk segonn apre yo te prezante tèt yo.",
+      "propuesta": "Mwen poko janm bliye non yon moun kèk segonn apre moun sa a fin prezante tèt li."
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 326,
+      "original": "Mwen pa janm peye pou yon bagay epi di 'voye MonCash la ban mwen' pandan mwen te konnen mwen t ap oblije kouri dèyè kèk moun pandan plizyè semèn.",
+      "propuesta": "Mwen poko janm peye pou yon bagay epi di 'voye lajan an ban mwen sou MonCash pita' alòske m te konnen m t ap oblije kouri dèyè moun pandan plizyè semèn."
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 330,
+      "original": "Mwen pa janm patisipe nan yon batay aura",
+      "propuesta": "Mwen poko janm patisipe nan yon konkou pou wè kiyès ki gen plis prezans ak karizma."
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 336,
+      "original": "Mwen pa janm kòmande salad epi apre sa manje nan plat lòt moun.",
+      "propuesta": "Mwen poko janm kòmande salad epi apre sa vòlè manje nan plat lòt moun."
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 339,
+      "original": "Mwen poko janm kole yon boul nen anba yon tab",
+      "propuesta": "Mwen poko janm kole larim sèk nen m anba yon tab"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 341,
+      "original": "Mwen poko janm panse ak bagay ki pa sexy pou pran plis tan anvan mwen jwi",
+      "propuesta": "Mwen poko janm panse ak bagay ki pa eksite m pou m pran plis tan anvan mwen jwi"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 342,
+      "original": "Mwen pa janm panse èdtan pita sou repons pafè mwen ta dwe bay.",
+      "propuesta": "Mwen poko janm jwenn repons pafè mwen ta dwe bay la sèlman plizyè èdtan apre."
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 343,
+      "original": "Mwen poko janm panse yon moun bo terib",
+      "propuesta": "Mwen poko janm panse yon moun bo mal nèt"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 345,
+      "original": "Mwen poko janm panse moun ki bo m pi byen la a se yon moun ki nan gwoup la",
+      "propuesta": "Mwen poko janm panse moun ki te bo m pi byen an se yon moun ki la a"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 348,
+      "original": "Mwen pa janm panse ke yon odyo ki gen plis pase de minit ta dwe ilegal.",
+      "propuesta": "Mwen poko janm panse yon mesaj vwa ki dire plis pase de minit ta dwe ilegal."
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 349,
+      "original": "Mwen poko janm panse yon moun ki la a bo terib",
+      "propuesta": "Mwen poko janm panse yon moun ki la a bo mal nèt"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 353,
+      "original": "Mwen poko janm pèdi plis pase 100 dola nan kazino",
+      "propuesta": "Mwen poko janm pèdi plis pase 13 000 goud nan kazino"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 354,
+      "original": "Mwen poko janm gen pwoblèm ak lisans kondwi mwen akoz yon enfraksyon",
+      "propuesta": "Mwen poko janm resevwa pwen penalite sou pèmi kondwi mwen"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 362,
+      "original": "Mwen poko janm eseye fisting",
+      "propuesta": "Mwen poko janm eseye mete tout pwen men m nan vajen oswa twou dèyè yon moun pandan sèks"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 372,
+      "original": "Mwen poko janm fè sèks oral sou yon moun ki pa t raze",
+      "propuesta": "Mwen poko janm fè sèks oral sou yon moun ki pa t raze pwal nan pati prive l"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 375,
+      "original": "Mwen pa janm prete lajan mwen panse ke mwen ta pwobableman pa janm wè li ankò.",
+      "propuesta": "Mwen poko janm prete yon moun lajan pandan mwen te panse m te ka pa janm wè lajan sa a ankò."
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 376,
+      "original": "Mwen poko janm teste jouk ki distans mwen ka vale yon bagay",
+      "propuesta": "Mwen poko janm teste jis nan ki fon mwen ka fè yon bagay antre nan gòj mwen"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 378,
+      "original": "Mwen poko janm eseye manje bèt kay",
+      "propuesta": "Mwen poko janm goute manje ki fèt pou bèt kay"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 397,
+      "original": "Mwen poko janm refize yon sèks a twa",
+      "propuesta": "Mwen poko janm refize fè sèks an twa"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 406,
+      "original": "Mwen pa janm reòganize machin lave asyèt la apre yon lòt moun te ranpli l 'mal'.",
+      "propuesta": "Mwen poko janm ranje asyèt yo ankò nan machin ki lave yo apre yon moun te mete yo 'mal'."
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 410,
+      "original": "Mwen poko janm retouche yon foto anvan m poste l sou rezo sosyal",
+      "propuesta": "Mwen poko janm modifye yon foto anvan m mete l sou rezo sosyal"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 411,
+      "original": "Mwen pa janm retade ale kay doktè/dantis jouk kò mwen fè m konprann negosyasyon pa t yon opsyon ankò.",
+      "propuesta": "Mwen poko janm ranvwaye vizit kay doktè oswa dantis jouk kò m fè m konprann pa gen fason pou m retade sa ankò."
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 412,
+      "original": "Mwen poko janm tcheke dènye lè mennaj mwen te online",
+      "propuesta": "Mwen poko janm tcheke dènye lè mennaj mwen te konekte"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 413,
+      "original": "Mwen pa janm tcheke non moun nan twa fwa anvan mwen voye yon MonCash paske mwen te pè voye lajan bay yon moun mwen pa konnen.",
+      "propuesta": "Mwen poko janm tcheke non moun nan twa fwa anvan m voye lajan sou MonCash paske mwen te pè voye bay yon moun mwen pa konnen."
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 414,
+      "original": "Mwen pa janm priye san mwen pa yon kwayan jis anvan mwen wè yon nòt.",
+      "propuesta": "Mwen poko janm priye jis anvan m gade nòt egzamen mwen malgre mwen pa yon moun relijye."
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 416,
+      "original": "Mwen poko janm vòlè yon bagay ki vo plis pase 50 dola",
+      "propuesta": "Mwen poko janm vòlè yon bagay ki vo plis pase 6 500 goud"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 420,
+      "original": "Mwen poko janm pete yon kapòt",
+      "propuesta": "Mwen poko janm chire yon kapòt"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 421,
+      "original": "Mwen poko janm fini yon relasyon pa mesaj tèks",
+      "propuesta": "Mwen poko janm mete fen nan yon relasyon pa mesaj tèks"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 425,
+      "original": "Mwen poko janm soti nan twalèt ap fè figi degoutan pou moun panse move sant la te deja la",
+      "propuesta": "Mwen poko janm soti nan twalèt ak yon figi degoute pou moun kwè se yon lòt moun ki kite move sant la"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 435,
+      "original": "Mwen poko janm reprezantan klas",
+      "propuesta": "Mwen poko janm sèvi kòm reprezantan klas"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 437,
+      "original": "Mwen poko janm mennaj kachèt yon moun",
+      "propuesta": "Mwen poko janm mennaj yon moun an kachèt"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 446,
+      "original": "Mwen poko janm fè operasyon",
+      "propuesta": "Mwen poko janm sibi yon operasyon"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 451,
+      "original": "Bèlparan mwen poko janm bare m ap fè sèks",
+      "propuesta": "Paran mennaj mwen poko janm bare m ap fè sèks"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 452,
+      "original": "Mwen poko janm jwenn rejè an piblik",
+      "propuesta": "Pèsonn poko janm rejte m devan lòt moun"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 453,
+      "original": "Mwen poko janm jwenn rejè nan men de moun oswa plis nan menm lannuit lan",
+      "propuesta": "De moun oswa plis poko janm rejte m nan menm lannuit lan"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 454,
+      "original": "Mwen poko janm voyeur",
+      "propuesta": "Mwen poko janm pran plezi ap gade yon moun an kachèt nan yon sitiyasyon entim"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 455,
+      "original": "Mwen pa janm mete yon gwoup sou silans paske moun ladan l yo t ap rann mwen fou.",
+      "propuesta": "Mwen poko janm fèmen son notifikasyon yon gwoup konvèsasyon paske mwen pa t ka sipòte manm li yo."
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 456,
+      "original": "Mwen poko janm reve mwen te fèt nan yon mond fiksyon",
+      "propuesta": "Mwen poko janm reve mwen te fèt nan yon mond imajinè"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 457,
+      "original": "Mwen pa janm soufle sou yon aparèy elektwonik kòm yon metòd reparasyon ofisyèl.",
+      "propuesta": "Mwen poko janm soufle sou yon aparèy elektwonik tankou se te yon metòd ofisyèl pou repare l."
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 459,
+      "original": "Mwen poko janm stalk yon moun ki la a sou entènèt",
+      "propuesta": "Mwen poko janm fouye pwofil yon moun ki la a an kachèt sou entènèt"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 460,
+      "original": "Mwen poko janm poste foto bwason mwen sou Instagram",
+      "propuesta": "Mwen poko janm mete foto bwason mwen sou Instagram"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 461,
+      "original": "Mwen poko janm poste yon bagay sou rezo sosyal sèlman pou moun mwen renmen an kachèt reponn",
+      "propuesta": "Mwen poko janm mete yon bagay sou rezo sosyal sèlman pou moun mwen renmen an kachèt reponn"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 462,
+      "original": "Mwen pa janm poste yon story epi tcheke plizyè fwa kiyès ki te wè l.",
+      "propuesta": "Mwen poko janm mete yon piblikasyon tanporè epi tcheke plizyè fwa kiyès ki te wè l."
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 471,
+      "original": "Mwen poko janm gen oswa rete ak yon moun ki te gen penis pi long pase 15 cm",
+      "propuesta": "Mwen poko janm gen yon penis ki pi long pase 15 cm ni kouche ak yon moun ki gen youn konsa"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 489,
+      "original": "Mwen poko janm fè sèks pandan konpa ap jwe",
+      "propuesta": "Mwen poko janm fè sèks pandan reggaeton ap jwe"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 492,
+      "original": "Mwen poko janm fè sèks sou videyo apèl",
+      "propuesta": "Mwen poko janm fè sèks pandan yon apèl videyo"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 498,
+      "original": "Mwen poko janm kenbe yon dildo nan men mwen",
+      "propuesta": "Mwen poko janm kenbe yon fo penis nan men mwen"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 501,
+      "original": "Mwen poko janm gen yon zanmi ak avantaj",
+      "propuesta": "Mwen poko janm gen yon zanmi mwen konn fè sèks avè l san nou pa mennaj"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 502,
+      "original": "Mwen poko janm pa ka gen ereksyon lè mwen te vle",
+      "propuesta": "Mwen poko janm pa ka fè kòk mwen kanpe lè mwen te vle"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 503,
+      "original": "Mwen poko janm fè yon rèv mouye sou yon moun ki la a",
+      "propuesta": "Mwen poko janm fè yon rèv erotik sou yon moun ki la a"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 504,
+      "original": "Mwen poko janm pran yon gwo laperèz pou gwosès",
+      "propuesta": "Mwen poko janm pè paske mwen oswa mennaj mwen te ka ansent"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 510,
+      "original": "Mwen pa janm gen yon playlist ki gen non mwen ta wont montre.",
+      "propuesta": "Mwen poko janm gen yon lis chante ki gen yon non mwen ta wont montre lòt moun."
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 517,
+      "original": "Mwen poko janm jwe ukulele",
+      "propuesta": "Mwen poko janm jwe ikilele"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 518,
+      "original": "Mwen poko janm nan yon gwoup mizik",
+      "propuesta": "Mwen poko janm fè pati yon gwoup mizik"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 520,
+      "original": "Mwen poko janm pran grenn jou apre",
+      "propuesta": "Mwen poko janm pran grenn kontrasepsyon dijans"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 527,
+      "original": "Mwen poko janm sèvi ak yon aplikasyon randevou",
+      "propuesta": "Mwen poko janm sèvi ak yon aplikasyon pou chèche mennaj"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 534,
+      "original": "Mwen poko janm gen Tinder",
+      "propuesta": "Mwen poko janm sèvi ak Tinder"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 539,
+      "original": "Mwen poko janm kite yon tampon plis pase 12 èdtan",
+      "propuesta": "Mwen poko janm kenbe yon tanpon pandan plis pase 12 èdtan"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 543,
+      "original": "Mwen pa janm itilize fou a kòm depo.",
+      "propuesta": "Mwen poko janm sèvi ak fou a pou sere bagay."
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 553,
+      "original": "Mwen poko janm gade hentai",
+      "propuesta": "Mwen poko janm gade desen anime japonè ki gen pònografi ladan yo"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 554,
+      "original": "Mwen pa janm wè yo rele yon bagay 'paella' epi panse sa ta dwe yon krim.",
+      "propuesta": "Mwen poko janm wè yo prezante yon bagay kòm yon plat tradisyonèl tankou diri ak dyondyon epi panse sa ta dwe yon krim."
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 555,
+      "original": "Mwen poko janm gade porno gay",
+      "propuesta": "Mwen poko janm gade pònografi kote moun menm sèks fè sèks"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 562,
+      "original": "Mwen poko janm vomi oswa pipi sou yon zanmi",
+      "propuesta": "Mwen poko janm vomi oswa pipi sou yon moun"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 567,
+      "original": "Mwen poko janm ede yon zanmi fè bagay ak yon moun",
+      "propuesta": "Mwen poko janm ede yon zanmi jwenn yon moun pou l bo"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 569,
+      "original": "Mwen poko janm di yon timoun laverite sou Tonton Nwèl oswa yon lòt tradisyon menm jan an",
+      "propuesta": "Mwen poko janm di yon timoun laverite sou Tonton Nwèl, fe dan yo oswa yon lòt bagay menm jan an"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 590,
+      "original": "Mwen poko janm dòmi nan menm kabann ak pi bon zanmi m.",
+      "propuesta": "Mwen poko janm fè sèks ak pi bon zanmi mwen"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 591,
+      "original": "Mwen poko janm dòmi nan menm kabann ak yon moun mwen pa konnen.",
+      "propuesta": "Mwen poko janm fè sèks ak yon moun mwen pa konnen"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 594,
+      "original": "Mwen poko janm antre jim sèlman pou m te ka fè bagay ak moun",
+      "propuesta": "Mwen poko janm enskri nan sal espò sèlman pou m te ka sedui yon moun"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 595,
+      "original": "Mwen pa janm enskri nan jim epi ale mwens pase senk fwa.",
+      "propuesta": "Mwen poko janm enskri nan sal espò epi ale mwens pase senk fwa."
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 599,
+      "original": "Mwen poko janm regrèt yon tatoo",
+      "propuesta": "Mwen poko janm regrèt yon tatouaj"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 605,
+      "original": "Mwen poko janm tonbe sou bisiklèt",
+      "propuesta": "Mwen poko janm tonbe sot sou bisiklèt"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 607,
+      "original": "Mwen poko janm mache antre nan yon pòt an vè",
+      "propuesta": "Mwen poko janm frape nan yon pòt an vè pandan m t ap mache"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 611,
+      "original": "Mwen poko janm manje yon boul nen",
+      "propuesta": "Mwen poko janm manje larim sèk nen m"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 614,
+      "original": "Mwen poko janm achte yon magazin porno",
+      "propuesta": "Mwen poko janm achte yon magazin pònografi"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 616,
+      "original": "Mwen poko janm koupe tèt mwen pandan m t ap raze pati prive mwen",
+      "propuesta": "Mwen poko janm koupe po m pandan m t ap raze pati prive mwen"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 624,
+      "original": "Mwen poko janm rete sou plis pase twa jou youn apre lòt",
+      "propuesta": "Mwen poko janm vin sou plis pase twa jou youn apre lòt"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 630,
+      "original": "Mwen poko janm antre, oswa kite yon moun antre, nan move twou a",
+      "propuesta": "Mwen poko janm antre nan move twou yon moun pa erè, ni kite yon moun antre nan move twou pa m"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 632,
+      "original": "Mwen poko janm fimen yon bout sigarèt mwen pran nan sandriye",
+      "propuesta": "Mwen poko janm fimen yon bout sigarèt mwen pran nan sannriye"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 641,
+      "original": "Mwen poko janm bo oswa kouche ak yon moun ki gen plis pase 10 an diferans avè m",
+      "propuesta": "Mwen poko janm bo ak pasyon ak yon moun ki gen plis pase 10 an diferans avè m"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 642,
+      "original": "Mwen poko janm bo oswa kouche ak yon moun ki gen plis pase 5 an diferans avè m",
+      "propuesta": "Mwen poko janm bo ak pasyon ak yon moun ki gen plis pase 5 an diferans avè m"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 643,
+      "original": "Mwen poko janm bo oswa kouche ak yon moun sèlman pou fè yon twazyèm moun mal",
+      "propuesta": "Mwen poko janm bo ak pasyon ak yon moun sèlman pou fè yon twazyèm moun mal"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 644,
+      "original": "Mwen poko janm bo oswa kouche ak yon moun paske mwen te dezespere",
+      "propuesta": "Mwen poko janm bo ak pasyon ak yon moun paske mwen te dezespere"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 645,
+      "original": "Mwen poko janm bo oswa kouche ak yon moun paske mwen te gen pitye pou li",
+      "propuesta": "Mwen poko janm bo ak pasyon ak yon moun paske mwen te gen pitye pou li"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 646,
+      "original": "Mwen poko janm bo oswa kouche ak yon moun ki la a",
+      "propuesta": "Mwen poko janm bo ak pasyon ak yon moun ki la a"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 647,
+      "original": "Mwen poko janm bo oswa kouche ak yon moun ki te fèk vomi",
+      "propuesta": "Mwen poko janm bo ak pasyon ak yon moun ki te fèk vomi"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 648,
+      "original": "Mwen poko janm bo oswa kouche ak yon moun mwen pa t renmen",
+      "propuesta": "Mwen poko janm bo ak pasyon ak yon moun mwen pa t renmen"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 649,
+      "original": "Mwen poko janm bo oswa kouche ak yon moun ki te nan yon relasyon",
+      "propuesta": "Mwen poko janm bo ak pasyon ak yon moun ki te nan yon relasyon"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 650,
+      "original": "Mwen poko janm bo oswa kouche ak yon moun epi regrèt sa tousuit",
+      "propuesta": "Mwen poko janm bo ak pasyon ak yon moun epi regrèt sa tousuit"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 651,
+      "original": "Mwen poko janm bo oswa kouche ak de moun oswa plis ki gen sèks diferan nan menm lannuit lan",
+      "propuesta": "Mwen poko janm bo ak pasyon ak de moun oswa plis ki gen sèks diferan nan menm lannuit lan"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 652,
+      "original": "Mwen poko janm bo oswa kouche ak de moun oswa plis nan menm lannuit lan",
+      "propuesta": "Mwen poko janm bo ak pasyon ak de moun oswa plis nan menm lannuit lan"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 653,
+      "original": "Mwen poko janm bo oswa kouche ak de moun an menm tan",
+      "propuesta": "Mwen poko janm bo ak pasyon ak de moun an menm tan"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 654,
+      "original": "Mwen poko janm bo oswa kouche ak menm moun ak yon zanmi",
+      "propuesta": "Mwen poko janm bo ak pasyon ak menm moun ak yon zanmi"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 655,
+      "original": "Mwen poko janm bo oswa kouche ak pi bon zanmi mwen",
+      "propuesta": "Mwen poko janm bo ak pasyon ak pi bon zanmi mwen"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 656,
+      "original": "Mwen poko janm bo oswa kouche ak moun k ap li sa a",
+      "propuesta": "Mwen poko janm bo ak pasyon ak moun k ap li sa a"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 666,
+      "original": "Mwen poko janm mastibe pandan m t ap gade yon fim ki pa porno",
+      "propuesta": "Mwen poko janm mastibe pandan m t ap gade yon fim ki pa pònografi"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 676,
+      "original": "Mwen poko janm mastibe paske m te annwiye",
+      "propuesta": "Mwen poko janm mastibe paske m te annuiye"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 679,
+      "original": "Mwen poko janm mezire penis mwen",
+      "propuesta": "Mwen poko janm mezire pwòp penis mwen"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 684,
+      "original": "Mwen poko janm bliye yon moun mwen te bo oswa kouche avè l",
+      "propuesta": "Mwen poko janm bliye yon moun mwen te bo ak pasyon"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 689,
+      "original": "Mwen poko janm peze tèt mwen anvan ak apre m al twalèt",
+      "propuesta": "Mwen poko janm peze mwen anvan ak apre m al twalèt"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 691,
+      "original": "Mwen poko janm enkyete sou kantite like mwen jwenn sou rezo sosyal",
+      "propuesta": "Mwen poko janm enkyete sou kantite moun ki renmen piblikasyon mwen sou rezo sosyal"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 696,
+      "original": "Mwen poko janm boule tèt mwen pandan m t ap kwit manje",
+      "propuesta": "Mwen poko janm boule kò m pandan m t ap kwit manje"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 697,
+      "original": "Mwen poko janm vle bo oswa kouche ak yon moun ki la a",
+      "propuesta": "Mwen poko janm anvi bo yon moun ki la a ak pasyon"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 700,
+      "original": "Mwen poko janm chire ti po anba penis mwen pandan sèks",
+      "propuesta": "Mwen poko janm chire ti bann po anba tèt penis mwen pandan sèks"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 701,
+      "original": "Mwen poko janm pran yon foto pwovokan de tèt mwen",
+      "propuesta": "Mwen poko janm pran yon foto pwovokan tèt mwen"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 714,
+      "original": "Mwen poko janm abiye sexy pou yon entèvyou travay",
+      "propuesta": "Mwen poko janm abiye yon fason seduisan pou yon entèvyou travay"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "yoNuncaFrases",
+      "indice": 716,
+      "original": "Mwen pa ta janm bo oswa kouche ak yon moun ki la a",
+      "propuesta": "Mwen pa ta janm bo ak pasyon yon moun ki la a"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "impostorComunes",
+      "indice": 31,
+      "original": "bato",
+      "propuesta": "kannòt"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "impostorComunes",
+      "indice": 48,
+      "original": "kamera",
+      "propuesta": "aparèy foto"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "impostorComunes",
+      "indice": 93,
+      "original": "benyen bannann",
+      "propuesta": "beye bannann"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "impostorComunes",
+      "indice": 98,
+      "original": "eklips",
+      "propuesta": "eklips solèy"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "impostorComunes",
+      "indice": 101,
+      "original": "eskalad",
+      "propuesta": "grenpe wòch"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "impostorComunes",
+      "indice": 118,
+      "original": "foto",
+      "propuesta": "fotografi"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "impostorComunes",
+      "indice": 130,
+      "original": "jim",
+      "propuesta": "sal jimnastik"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "impostorComunes",
+      "indice": 136,
+      "original": "krikèt ensèk",
+      "propuesta": "krikèt"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "impostorComunes",
+      "indice": 161,
+      "original": "machin alave",
+      "propuesta": "machin lave rad"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "impostorComunes",
+      "indice": 166,
+      "original": "sitwon",
+      "propuesta": "sitwon jòn"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "impostorComunes",
+      "indice": 185,
+      "original": "moka",
+      "propuesta": "kafe moka"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "impostorComunes",
+      "indice": 186,
+      "original": "skate",
+      "propuesta": "planch ak wou"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "impostorComunes",
+      "indice": 202,
+      "original": "lous",
+      "propuesta": "lous nwa"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "impostorComunes",
+      "indice": 204,
+      "original": "palmis",
+      "propuesta": "pye dat"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "impostorComunes",
+      "indice": 209,
+      "original": "ekran",
+      "propuesta": "ekran pwojeksyon"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "impostorComunes",
+      "indice": 221,
+      "original": "pen pyebwa",
+      "propuesta": "pye pen"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "impostorComunes",
+      "indice": 295,
+      "original": "soulye",
+      "propuesta": "soulye abiye"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "impostorSimilares",
+      "indice": 31,
+      "original": "yatch",
+      "propuesta": "yòt"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "impostorSimilares",
+      "indice": 50,
+      "original": "mayot polo",
+      "propuesta": "mayo polo"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "impostorSimilares",
+      "indice": 60,
+      "original": "kakawo",
+      "propuesta": "poud kakawo"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "impostorSimilares",
+      "indice": 75,
+      "original": "kabinè tiwa",
+      "propuesta": "ti tab bò kabann"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "impostorSimilares",
+      "indice": 88,
+      "original": "òtodontis",
+      "propuesta": "espesyalis aparèy dan"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "impostorSimilares",
+      "indice": 107,
+      "original": "planch nèj",
+      "propuesta": "glise sou nèj ak yon planch"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "impostorSimilares",
+      "indice": 113,
+      "original": "boutik remèd",
+      "propuesta": "boutik remèd fèy"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "impostorSimilares",
+      "indice": 127,
+      "original": "gwo kribich",
+      "propuesta": "kribich dlo dous"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "impostorSimilares",
+      "indice": 146,
+      "original": "lotèl jèn",
+      "propuesta": "obèj pou vwayajè"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "impostorSimilares",
+      "indice": 154,
+      "original": "zèb",
+      "propuesta": "zèb (bèt ak ray nwa e blan)"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "impostorSimilares",
+      "indice": 167,
+      "original": "ji zoranj",
+      "propuesta": "gazoz zoranj"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "impostorSimilares",
+      "indice": 172,
+      "original": "pwa",
+      "propuesta": "pwa fwi"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "impostorSimilares",
+      "indice": 198,
+      "original": "glas jele",
+      "propuesta": "glas"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "impostorSimilares",
+      "indice": 248,
+      "original": "chenn vèt",
+      "propuesta": "pye akajou"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "impostorSimilares",
+      "indice": 252,
+      "original": "modèm",
+      "propuesta": "woutè"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "impostorSimilares",
+      "indice": 263,
+      "original": "bato lagè",
+      "propuesta": "bato"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "impostorSimilares",
+      "indice": 270,
+      "original": "machin sou aplikasyon",
+      "propuesta": "taptap"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "impostorSimilares",
+      "indice": 272,
+      "original": "sèso",
+      "propuesta": "sèso rad"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "impostorSimilares",
+      "indice": 299,
+      "original": "bwason fwi melanje",
+      "propuesta": "bwason lèt ak krèm glase"
     }
   ],
-  "siguiente": [
-    "non_ios",
-    "equipos",
-    0
-  ]
+  "siguiente": null
 }
 <!-- AUDIT-END -->
