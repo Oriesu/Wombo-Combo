@@ -180,7 +180,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          91
+          175
         ]
       ]
     }
@@ -1592,12 +1592,89 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 81,
       "original": "Let ---- grab your arse for 7 seconds. If either person refuses, drink 3 sips",
       "propuesta": "Let ---- grab your arse for 7 seconds. Whoever refuses drinks 3 sips"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "retos",
+      "indice": 105,
+      "original": "For the next 2 rounds, move in slow motion or drink 3 sips",
+      "propuesta": "For the next 2 rounds, act in slow motion or drink 3 sips"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "retos",
+      "indice": 106,
+      "original": "For one round, you and ---- must stay hugging or both drink 3 sips",
+      "propuesta": "For one round, you and ---- must stay in each other's arms or drink 3 sips each"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "retos",
+      "indice": 107,
+      "original": "For one round, keep one hand on the shoulder of the player to your right and one foot on the player to your left. If you stop, drink 4 sips",
+      "propuesta": "For one round, keep one hand on the shoulder of the player to your right and one foot on the player to your left. If you don't do it or remove either or both, drink 4 sips"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "retos",
+      "indice": 119,
+      "original": "The group chooses who you must DM 'Want to meet?' or you drink 3 sips",
+      "propuesta": "The group chooses who you must DM 'Want to catch up?' or you drink 3 sips"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "retos",
+      "indice": 120,
+      "original": "The group chooses who you must act out a sex position with and which position, or drink 3 sips",
+      "propuesta": "Act out a sex position with the person chosen by the group, in the position they choose, or drink 3 sips"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "retos",
+      "indice": 124,
+      "original": "The other players choose a video. If you can watch it without laughing, everyone else drinks. If you laugh, you drink",
+      "propuesta": "The other players choose a video. If you can watch the whole thing without laughing, everyone else drinks. If you laugh, you drink"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "retos",
+      "indice": 135,
+      "original": "Send a message proposing sex to the third person in your WhatsApp list or drink 3 sips",
+      "propuesta": "Send a message proposing sex to the third person in your WhatsApp chat list or drink 3 sips"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "retos",
+      "indice": 151,
+      "original": "Speak by singing for 1 round or drink 3 sips",
+      "propuesta": "Speak in song for 1 round or drink 3 sips"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "retos",
+      "indice": 165,
+      "original": "Rap using five words chosen by the other players. They decide whether you are safe or you drink",
+      "propuesta": "Rap using five words chosen by the other players. They decide whether you get out of drinking or have to drink"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "retos",
+      "indice": 168,
+      "original": "Do a squat while balancing an object on your head. If it falls, drink 2 sips",
+      "propuesta": "Do a squat while balancing an object on your head. If you fail, drink 2 sips"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "retos",
+      "indice": 169,
+      "original": "Take a selfie with your drink and send it to your mother or drink 3 sips",
+      "propuesta": "Take a selfie with your drink and send it to your mum or drink 3 sips"
     }
   ],
   "siguiente": [
     "non_ios",
     "retos",
-    92
+    176
   ]
 }
 <!-- AUDIT-END -->
