@@ -150,6 +150,18 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           720
         ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
+        ]
       ]
     },
     "non_ios": {}
@@ -11809,11 +11821,4169 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 720,
       "original": "Ngai nga a travel lam hpe brag galaw na matu social media hpa ten mung n jai lang ai",
       "propuesta": "Ngai nye a hkawm sa ai lam ni hpe tinang hpe kaba shangun na matu internet kaw galoi mung n shadang da ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 3,
+      "original": "ga",
+      "propuesta": "bum"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 4,
+      "original": "bum",
+      "propuesta": "nu"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 5,
+      "original": "nu",
+      "propuesta": "myi"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 6,
+      "original": "baw",
+      "propuesta": "ladi"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 7,
+      "original": "myi",
+      "propuesta": "lata"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 8,
+      "original": "ladi",
+      "propuesta": "salum"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 9,
+      "original": "lata",
+      "propuesta": "gwi"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 10,
+      "original": "salum",
+      "propuesta": "jum"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 11,
+      "original": "gwi",
+      "propuesta": "galang"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 12,
+      "original": "nga",
+      "propuesta": "lapu"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 13,
+      "original": "palamla",
+      "propuesta": "sharawng"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 14,
+      "original": "tsap",
+      "propuesta": "n-gaw gawk"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 15,
+      "original": "chyu",
+      "propuesta": "pyek"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 16,
+      "original": "jum",
+      "propuesta": "chyahkyawn"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 17,
+      "original": "n-gu",
+      "propuesta": "hpaw lam"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 18,
+      "original": "laika",
+      "propuesta": "baluk"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 19,
+      "original": "hpun",
+      "propuesta": "ba heng"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 20,
+      "original": "ndai hka",
+      "propuesta": "nam shan"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 21,
+      "original": "hka kaba",
+      "propuesta": "hkauna"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 22,
+      "original": "hka nnan",
+      "propuesta": "mam"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 23,
+      "original": "hka hkyeng",
+      "propuesta": "hkau sin"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 24,
+      "original": "hka chyang",
+      "propuesta": "hkau dum"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 25,
+      "original": "ndai wan",
+      "propuesta": "sum wan"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 26,
+      "original": "wan kaba",
+      "propuesta": "muk tawng"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 27,
+      "original": "wan nnan",
+      "propuesta": "hkau mun"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 28,
+      "original": "wan hkyeng",
+      "propuesta": "kahkum"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 29,
+      "original": "wan chyang",
+      "propuesta": "lamung"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 30,
+      "original": "ndai jan",
+      "propuesta": "mak chyawk"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 31,
+      "original": "jan kaba",
+      "propuesta": "mak man"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 32,
+      "original": "jan nnan",
+      "propuesta": "machyang"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 33,
+      "original": "jan hkyeng",
+      "propuesta": "gwi hkawm"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 34,
+      "original": "jan chyang",
+      "propuesta": "mak hpyik bawm"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 35,
+      "original": "ndai shata",
+      "propuesta": "na htam"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 36,
+      "original": "shata kaba",
+      "propuesta": "htu"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 37,
+      "original": "shata nnan",
+      "propuesta": "nam htan"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 38,
+      "original": "shata hkyeng",
+      "propuesta": "beer"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 39,
+      "original": "shata chyang",
+      "propuesta": "coffee"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 40,
+      "original": "ndai shagan",
+      "propuesta": "gawm"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 41,
+      "original": "shagan kaba",
+      "propuesta": "ka mai"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 42,
+      "original": "shagan nnan",
+      "propuesta": "jam na"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 43,
+      "original": "shagan hkyeng",
+      "propuesta": "shingnoi"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 44,
+      "original": "shagan chyang",
+      "propuesta": "hkau dawm"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 45,
+      "original": "ndai shana",
+      "propuesta": "htung lai"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 46,
+      "original": "shana kaba",
+      "propuesta": "mak dum"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 47,
+      "original": "shana nnan",
+      "propuesta": "hpa jet"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 48,
+      "original": "shana hkyeng",
+      "propuesta": "sumpan"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 49,
+      "original": "shana chyang",
+      "propuesta": "gun hkung"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 50,
+      "original": "ndai marang",
+      "propuesta": "hkyep din"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 51,
+      "original": "marang kaba",
+      "propuesta": "jawng hkam"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 52,
+      "original": "marang nnan",
+      "propuesta": "hpun dung"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 53,
+      "original": "marang hkyeng",
+      "propuesta": "gawk"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 54,
+      "original": "marang chyang",
+      "propuesta": "kenghku"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 55,
+      "original": "ndai hkyen",
+      "propuesta": "nba"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 56,
+      "original": "hkyen kaba",
+      "propuesta": "wan hkru"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 57,
+      "original": "hkyen nnan",
+      "propuesta": "mahkrai"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 58,
+      "original": "hkyen hkyeng",
+      "propuesta": "zunlawng"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 59,
+      "original": "hkyen chyang",
+      "propuesta": "hkraw"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 60,
+      "original": "ndai nbung",
+      "propuesta": "hpung nam"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 61,
+      "original": "nbung kaba",
+      "propuesta": "mahkup"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 62,
+      "original": "nbung nnan",
+      "propuesta": "lamu"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 63,
+      "original": "nbung hkyeng",
+      "propuesta": "shana"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 64,
+      "original": "nbung chyang",
+      "propuesta": "kawa"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 65,
+      "original": "ndai ga",
+      "propuesta": "mai sak"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 66,
+      "original": "ga kaba",
+      "propuesta": "namlap"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 67,
+      "original": "ga nnan",
+      "propuesta": "hpun pawt"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 68,
+      "original": "ga hkyeng",
+      "propuesta": "sumwum"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 69,
+      "original": "ga chyang",
+      "propuesta": "tsing"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 70,
+      "original": "ndai nlung",
+      "propuesta": "awng lawt"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 71,
+      "original": "nlung kaba",
+      "propuesta": "malut"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 72,
+      "original": "nlung nnan",
+      "propuesta": "hpri"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 73,
+      "original": "nlung hkyeng",
+      "propuesta": "lung seng"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 74,
+      "original": "nlung chyang",
+      "propuesta": "pat"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 75,
+      "original": "ndai bum",
+      "propuesta": "sumri"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 76,
+      "original": "bum kaba",
+      "propuesta": "bau"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 77,
+      "original": "bum nnan",
+      "propuesta": "sumpyi"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 78,
+      "original": "bum hkyeng",
+      "propuesta": "tingse"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 79,
+      "original": "bum chyang",
+      "propuesta": "piano"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 80,
+      "original": "ndai panglai",
+      "propuesta": "poi"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 81,
+      "original": "panglai kaba",
+      "propuesta": "labau"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 82,
+      "original": "panglai nnan",
+      "propuesta": "laili laika"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 83,
+      "original": "panglai hkyeng",
+      "propuesta": "ga shadawn"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 84,
+      "original": "panglai chyang",
+      "propuesta": "nau"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 85,
+      "original": "ndai nu",
+      "propuesta": "kahpu"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 86,
+      "original": "nu kaba",
+      "propuesta": "karat"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 87,
+      "original": "nu nnan",
+      "propuesta": "kaji"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 88,
+      "original": "nu hkyeng",
+      "propuesta": "magam"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 89,
+      "original": "nu chyang",
+      "propuesta": "gaida"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 90,
+      "original": "ndai wa",
+      "propuesta": "duwa"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 91,
+      "original": "wa kaba",
+      "propuesta": "hkawhkam"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 92,
+      "original": "wa nnan",
+      "propuesta": "sara"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 93,
+      "original": "wa hkyeng",
+      "propuesta": "tsi sarawun"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 94,
+      "original": "wa chyang",
+      "propuesta": "police"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 95,
+      "original": "ndai num sha",
+      "propuesta": "hpyen du"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 96,
+      "original": "num sha kaba",
+      "propuesta": "jaugawng"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 97,
+      "original": "num sha nnan",
+      "propuesta": "jang ngin"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 98,
+      "original": "num sha hkyeng",
+      "propuesta": "hpaga la"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 99,
+      "original": "num sha chyang",
+      "propuesta": "madu"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 100,
+      "original": "ndai mying",
+      "propuesta": "madu jan"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 101,
+      "original": "mying kaba",
+      "propuesta": "tsawra myit"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 102,
+      "original": "mying nnan",
+      "propuesta": "ga sadi"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 103,
+      "original": "mying hkyeng",
+      "propuesta": "ga san"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 104,
+      "original": "mying chyang",
+      "propuesta": "bungli"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 105,
+      "original": "ndai masha",
+      "propuesta": "manu"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 106,
+      "original": "masha kaba",
+      "propuesta": "numshang"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 107,
+      "original": "masha nnan",
+      "propuesta": "mungdan"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 108,
+      "original": "masha hkyeng",
+      "propuesta": "bu ga"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 109,
+      "original": "masha chyang",
+      "propuesta": "lup"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 110,
+      "original": "ndai baw",
+      "propuesta": "htingnu"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 111,
+      "original": "baw kaba",
+      "propuesta": "hpung htingnu"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 112,
+      "original": "baw nnan",
+      "propuesta": "Karai"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 113,
+      "original": "baw hkyeng",
+      "propuesta": "dumsa"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 114,
+      "original": "baw chyang",
+      "propuesta": "hka lup"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 115,
+      "original": "ndai myi",
+      "propuesta": "mara"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 116,
+      "original": "myi kaba",
+      "propuesta": "tara"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 117,
+      "original": "myi nnan",
+      "propuesta": "gumlau"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 118,
+      "original": "myi hkyeng",
+      "propuesta": "machyi"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 119,
+      "original": "myi chyang",
+      "propuesta": "hka li"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 120,
+      "original": "ndai na",
+      "propuesta": "bu"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 121,
+      "original": "na kaba",
+      "propuesta": "hkamja nta"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 122,
+      "original": "na nnan",
+      "propuesta": "man"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 123,
+      "original": "na hkyeng",
+      "propuesta": "shinglet"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 124,
+      "original": "na chyang",
+      "propuesta": "lata n-dau"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 125,
+      "original": "ndai ladi",
+      "propuesta": "dang bau"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 126,
+      "original": "ladi kaba",
+      "propuesta": "hkyi"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 127,
+      "original": "ladi nnan",
+      "propuesta": "gwi kasha"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 128,
+      "original": "ladi hkyeng",
+      "propuesta": "hpungyawt"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 129,
+      "original": "ladi chyang",
+      "propuesta": "hkawm"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 130,
+      "original": "ndai n-gup",
+      "propuesta": "rawt"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 131,
+      "original": "n-gup kaba",
+      "propuesta": "hkrap"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 132,
+      "original": "n-gup nnan",
+      "propuesta": "madat"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 133,
+      "original": "n-gup hkyeng",
+      "propuesta": "tsun"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 134,
+      "original": "n-gup chyang",
+      "propuesta": "hpyi"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 135,
+      "original": "ndai shinglet",
+      "propuesta": "dut"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 136,
+      "original": "shinglet kaba",
+      "propuesta": "la"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 137,
+      "original": "shinglet nnan",
+      "propuesta": "shang"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 138,
+      "original": "shinglet hkyeng",
+      "propuesta": "hpaw"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 139,
+      "original": "shinglet chyang",
+      "propuesta": "hkrat"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 140,
+      "original": "ndai lata",
+      "propuesta": "hkrit"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 141,
+      "original": "lata kaba",
+      "propuesta": "pyaw"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 142,
+      "original": "lata nnan",
+      "propuesta": "matsan"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 143,
+      "original": "lata hkyeng",
+      "propuesta": "hkrung"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 144,
+      "original": "lata chyang",
+      "propuesta": "katsi"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 145,
+      "original": "ndai lagaw",
+      "propuesta": "hpraw"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 146,
+      "original": "lagaw kaba",
+      "propuesta": "galu"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 147,
+      "original": "lagaw nnan",
+      "propuesta": "kaba"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 148,
+      "original": "lagaw hkyeng",
+      "propuesta": "lawan"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 149,
+      "original": "lagaw chyang",
+      "propuesta": "zen"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 150,
+      "original": "ndai salum",
+      "propuesta": "dingdung"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 151,
+      "original": "salum kaba",
+      "propuesta": "gaja"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 152,
+      "original": "salum nnan",
+      "propuesta": "shingtai"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 153,
+      "original": "salum hkyeng",
+      "propuesta": "kawsi"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 154,
+      "original": "salum chyang",
+      "propuesta": "myin"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 155,
+      "original": "ndai nra",
+      "propuesta": "myet myet"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 156,
+      "original": "nra kaba",
+      "propuesta": "sadi"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 157,
+      "original": "nra nnan",
+      "propuesta": "ga masu"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 158,
+      "original": "nra hkyeng",
+      "propuesta": "shut"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 159,
+      "original": "nra chyang",
+      "propuesta": "chye"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 160,
+      "original": "ndai sai",
+      "propuesta": "gumhpraw hka"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 161,
+      "original": "sai kaba",
+      "propuesta": "rim"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 162,
+      "original": "sai nnan",
+      "propuesta": "tam"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 163,
+      "original": "sai hkyeng",
+      "propuesta": "galai"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 164,
+      "original": "sai chyang",
+      "propuesta": "n-gun"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 165,
+      "original": "ndai hkyi",
+      "propuesta": "shatsawm"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 166,
+      "original": "hkyi kaba",
+      "propuesta": "kahtam"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 167,
+      "original": "hkyi nnan",
+      "propuesta": "hpyet"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 168,
+      "original": "hkyi hkyeng",
+      "propuesta": "gawp"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 169,
+      "original": "hkyi chyang",
+      "propuesta": "garum"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 170,
+      "original": "ndai hpun",
+      "propuesta": "shakram"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 171,
+      "original": "hpun kaba",
+      "propuesta": "dangrang"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 172,
+      "original": "hpun nnan",
+      "propuesta": "matan"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 173,
+      "original": "hpun hkyeng",
+      "propuesta": "sumla ga"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 174,
+      "original": "hpun chyang",
+      "propuesta": "cinema"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 175,
+      "original": "ndai gwi",
+      "propuesta": "radio"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 176,
+      "original": "gwi kaba",
+      "propuesta": "camera"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 177,
+      "original": "gwi nnan",
+      "propuesta": "computer"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 178,
+      "original": "gwi hkyeng",
+      "propuesta": "Wi-Fi"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 179,
+      "original": "gwi chyang",
+      "propuesta": "Telegram"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 180,
+      "original": "ndai nyaung",
+      "propuesta": "email"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 181,
+      "original": "nyaung kaba",
+      "propuesta": "USB"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 182,
+      "original": "nyaung nnan",
+      "propuesta": "printer"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 183,
+      "original": "nyaung hkyeng",
+      "propuesta": "ga makoi"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 184,
+      "original": "nyaung chyang",
+      "propuesta": "GPS"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 185,
+      "original": "ndai nga",
+      "propuesta": "battery"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 186,
+      "original": "nga kaba",
+      "propuesta": "layit"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 187,
+      "original": "nga nnan",
+      "propuesta": "refrigerator"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 188,
+      "original": "nga hkyeng",
+      "propuesta": "washing machine"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 189,
+      "original": "nga chyang",
+      "propuesta": "microwave"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 190,
+      "original": "ndai u",
+      "propuesta": "toaster"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 191,
+      "original": "u kaba",
+      "propuesta": "mixer"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 192,
+      "original": "u nnan",
+      "propuesta": "shower"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 193,
+      "original": "u hkyeng",
+      "propuesta": "soap"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 194,
+      "original": "u chyang",
+      "propuesta": "toothbrush"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 195,
+      "original": "ndai palamla",
+      "propuesta": "perfume"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 196,
+      "original": "palamla kaba",
+      "propuesta": "football"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 197,
+      "original": "palamla nnan",
+      "propuesta": "basketball"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 198,
+      "original": "palamla hkyeng",
+      "propuesta": "tennis"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 199,
+      "original": "palamla chyang",
+      "propuesta": "judo"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 200,
+      "original": "ndai u di",
+      "propuesta": "boxing"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 201,
+      "original": "u di kaba",
+      "propuesta": "bicycle"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 202,
+      "original": "u di nnan",
+      "propuesta": "mawda"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 203,
+      "original": "u di hkyeng",
+      "propuesta": "truck"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 204,
+      "original": "u di chyang",
+      "propuesta": "train"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 205,
+      "original": "ndai tsap",
+      "propuesta": "taxi"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 206,
+      "original": "tsap kaba",
+      "propuesta": "sumlaung"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 207,
+      "original": "tsap nnan",
+      "propuesta": "li"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 208,
+      "original": "tsap hkyeng",
+      "propuesta": "rocket"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 209,
+      "original": "tsap chyang",
+      "propuesta": "planet"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 210,
+      "original": "ndai gumra",
+      "propuesta": "virus"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 211,
+      "original": "gumra kaba",
+      "propuesta": "microscope"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 212,
+      "original": "gumra nnan",
+      "propuesta": "DNA"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 213,
+      "original": "gumra hkyeng",
+      "propuesta": "cancer"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 214,
+      "original": "gumra chyang",
+      "propuesta": "vitamin"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 215,
+      "original": "ndai nta",
+      "propuesta": "hospital"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 216,
+      "original": "nta kaba",
+      "propuesta": "hotel"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 217,
+      "original": "nta nnan",
+      "propuesta": "hpaji jawng"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 218,
+      "original": "nta hkyeng",
+      "propuesta": "market"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 219,
+      "original": "nta chyang",
+      "propuesta": "hpalap nta"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 220,
+      "original": "ndai chyu",
+      "propuesta": "pizza"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 221,
+      "original": "chyu kaba",
+      "propuesta": "hamburger"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 222,
+      "original": "chyu nnan",
+      "propuesta": "ice cream"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 223,
+      "original": "chyu hkyeng",
+      "propuesta": "chocolate"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 224,
+      "original": "chyu chyang",
+      "propuesta": "cake"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 225,
+      "original": "ndai lagat ntsin",
+      "propuesta": "salad"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 226,
+      "original": "lagat ntsin kaba",
+      "propuesta": "lamung ntsin"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 227,
+      "original": "lagat ntsin nnan",
+      "propuesta": "lemonade"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 228,
+      "original": "lagat ntsin hkyeng",
+      "propuesta": "sushi"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 229,
+      "original": "lagat ntsin chyang",
+      "propuesta": "mohinga"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 230,
+      "original": "ndai jum",
+      "propuesta": "Myitkyina"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 231,
+      "original": "jum kaba",
+      "propuesta": "Yangon"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 232,
+      "original": "jum nnan",
+      "propuesta": "Hpakant"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 233,
+      "original": "jum hkyeng",
+      "propuesta": "Indawgyi"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 234,
+      "original": "jum chyang",
+      "propuesta": "Mali Hka"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 235,
+      "original": "ndai n-gu",
+      "propuesta": "Myanmar"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 236,
+      "original": "n-gu kaba",
+      "propuesta": "China"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 237,
+      "original": "n-gu nnan",
+      "propuesta": "Japan"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 238,
+      "original": "n-gu hkyeng",
+      "propuesta": "France"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 239,
+      "original": "n-gu chyang",
+      "propuesta": "Brazil"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 240,
+      "original": "ndai hpri",
+      "propuesta": "Australia"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 241,
+      "original": "hpri kaba",
+      "propuesta": "Thingyan"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 242,
+      "original": "hpri nnan",
+      "propuesta": "Christmas"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 243,
+      "original": "hpri hkyeng",
+      "propuesta": "Manau poi"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 244,
+      "original": "hpri chyang",
+      "propuesta": "football stadium"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 245,
+      "original": "ndai lai",
+      "propuesta": "boxing glove"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 246,
+      "original": "lai kaba",
+      "propuesta": "raincoat"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 247,
+      "original": "lai nnan",
+      "propuesta": "hkumhpra"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 248,
+      "original": "lai hkyeng",
+      "propuesta": "htung"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 249,
+      "original": "lai chyang",
+      "propuesta": "fan"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 250,
+      "original": "ndai laika",
+      "propuesta": "lagaw hpai"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 251,
+      "original": "laika kaba",
+      "propuesta": "lata nari"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 252,
+      "original": "laika nnan",
+      "propuesta": "ring"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 253,
+      "original": "laika hkyeng",
+      "propuesta": "necklace"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 254,
+      "original": "laika chyang",
+      "propuesta": "maw"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 255,
+      "original": "ndai hpa lap",
+      "propuesta": "se"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 256,
+      "original": "hpa lap kaba",
+      "propuesta": "pencil"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 257,
+      "original": "hpa lap nnan",
+      "propuesta": "notebook"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 258,
+      "original": "hpa lap hkyeng",
+      "propuesta": "gumhpraw htung"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 259,
+      "original": "hpa lap chyang",
+      "propuesta": "kawk"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 260,
+      "original": "ndai jum dwi",
+      "propuesta": "shat sha ku"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 261,
+      "original": "jum dwi kaba",
+      "propuesta": "chyaw"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 262,
+      "original": "jum dwi nnan",
+      "propuesta": "hpa"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 263,
+      "original": "jum dwi hkyeng",
+      "propuesta": "shannga"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 264,
+      "original": "jum dwi chyang",
+      "propuesta": "magwi"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 265,
+      "original": "ndai kukdun",
+      "propuesta": "kai ke"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 266,
+      "original": "kukdun kaba",
+      "propuesta": "prang tai"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 267,
+      "original": "kukdun nnan",
+      "propuesta": "shu"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 268,
+      "original": "kukdun hkyeng",
+      "propuesta": "palam la"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 269,
+      "original": "kukdun chyang",
+      "propuesta": "ji grawng"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 270,
+      "original": "ndai nten",
+      "propuesta": "bying"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 271,
+      "original": "nten kaba",
+      "propuesta": "katsu"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 272,
+      "original": "nten nnan",
+      "propuesta": "hkoi"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 273,
+      "original": "nten hkyeng",
+      "propuesta": "dumsi"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 274,
+      "original": "nten chyang",
+      "propuesta": "mak wau"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 275,
+      "original": "ndai shabyi",
+      "propuesta": "mai hpang"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 276,
+      "original": "shabyi kaba",
+      "propuesta": "tau ba"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 277,
+      "original": "shabyi nnan",
+      "propuesta": "ba kyi"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 278,
+      "original": "shabyi hkyeng",
+      "propuesta": "hparaw"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 279,
+      "original": "shabyi chyang",
+      "propuesta": "nprik"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 280,
+      "original": "ndai du",
+      "propuesta": "htu leng"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 281,
+      "original": "du kaba",
+      "propuesta": "nam pan"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 282,
+      "original": "du nnan",
+      "propuesta": "mai pau"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 283,
+      "original": "du hkyeng",
+      "propuesta": "hkyen tawng"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 284,
+      "original": "du chyang",
+      "propuesta": "nlung"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 285,
+      "original": "ndai hkum",
+      "propuesta": "marang htu"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 286,
+      "original": "hkum kaba",
+      "propuesta": "nam muk dara"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 287,
+      "original": "hkum nnan",
+      "propuesta": "hkrun lam"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 288,
+      "original": "hkum hkyeng",
+      "propuesta": "museum"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 289,
+      "original": "hkum chyang",
+      "propuesta": "bank"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 290,
+      "original": "ndai kan",
+      "propuesta": "jawng sara"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 291,
+      "original": "kan kaba",
+      "propuesta": "tsi sara"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 292,
+      "original": "kan nnan",
+      "propuesta": "sumla ga masha"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 293,
+      "original": "kan hkyeng",
+      "propuesta": "laika ka ai wa"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 294,
+      "original": "kan chyang",
+      "propuesta": "shat gap ai wa"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 295,
+      "original": "ndai kara",
+      "propuesta": "dum galaw ai wa"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 296,
+      "original": "kara kaba",
+      "propuesta": "hkring hku"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 297,
+      "original": "kara nnan",
+      "propuesta": "hkungran"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 298,
+      "original": "kara hkyeng",
+      "propuesta": "nat ga"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorComunes",
+      "indice": 299,
+      "original": "kara chyang",
+      "propuesta": "robot"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 3,
+      "original": "nlung",
+      "propuesta": "panglai"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 4,
+      "original": "panglai",
+      "propuesta": "wa"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 5,
+      "original": "wa",
+      "propuesta": "na"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 6,
+      "original": "du",
+      "propuesta": "n-gup"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 7,
+      "original": "na",
+      "propuesta": "lagaw"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 8,
+      "original": "n-gup",
+      "propuesta": "sai"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 9,
+      "original": "lagaw",
+      "propuesta": "lanyau"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 10,
+      "original": "sai",
+      "propuesta": "jum dwi"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 11,
+      "original": "nyaung",
+      "propuesta": "u hka"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 12,
+      "original": "u",
+      "propuesta": "hkang se"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 13,
+      "original": "kukdun",
+      "propuesta": "sha lawm"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 14,
+      "original": "gumra",
+      "propuesta": "kadawn"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 15,
+      "original": "lagat ntsin",
+      "propuesta": "kai dawn"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 16,
+      "original": "jum dwi",
+      "propuesta": "wadu"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 17,
+      "original": "u di",
+      "propuesta": "nga la"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 18,
+      "original": "mying",
+      "propuesta": "nga urat"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 19,
+      "original": "nta",
+      "propuesta": "ba lip"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 20,
+      "original": "dai hka",
+      "propuesta": "u shan"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 21,
+      "original": "hka kaji",
+      "propuesta": "yi"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 22,
+      "original": "hka dingsa",
+      "propuesta": "hkau lam"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 23,
+      "original": "hka hpraw",
+      "propuesta": "hkau soi"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 24,
+      "original": "hka tsit",
+      "propuesta": "hkau puk"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 25,
+      "original": "dai wan",
+      "propuesta": "hpak chyaw"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 26,
+      "original": "wan kaji",
+      "propuesta": "ngu hpa"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 27,
+      "original": "wan dingsa",
+      "propuesta": "mam nli"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 28,
+      "original": "wan hpraw",
+      "propuesta": "mak ang hkang"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 29,
+      "original": "wan tsit",
+      "propuesta": "mak lang"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 30,
+      "original": "dai jan",
+      "propuesta": "mak wan"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 31,
+      "original": "jan kaji",
+      "propuesta": "magaw"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 32,
+      "original": "jan dingsa",
+      "propuesta": "mahkaw"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 33,
+      "original": "jan hpraw",
+      "propuesta": "gwi lung"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 34,
+      "original": "jan tsit",
+      "propuesta": "mahkri sum"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 35,
+      "original": "dai shata",
+      "propuesta": "hkau hpa"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 36,
+      "original": "shata kaji",
+      "propuesta": "htu buk"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 37,
+      "original": "shata dingsa",
+      "propuesta": "nam oi"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 38,
+      "original": "shata hpraw",
+      "propuesta": "wine"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 39,
+      "original": "shata tsit",
+      "propuesta": "hpalap"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 40,
+      "original": "dai shagan",
+      "propuesta": "pat gawm"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 41,
+      "original": "shagan kaji",
+      "propuesta": "ngoi"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 42,
+      "original": "shagan dingsa",
+      "propuesta": "sumla"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 43,
+      "original": "shagan hpraw",
+      "propuesta": "sawng"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 44,
+      "original": "shagan tsit",
+      "propuesta": "sadek"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 45,
+      "original": "dai shana",
+      "propuesta": "htung ba"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 46,
+      "original": "shana kaji",
+      "propuesta": "sumbu"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 47,
+      "original": "shana dingsa",
+      "propuesta": "hpa jawng"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 48,
+      "original": "shana hpraw",
+      "propuesta": "hpa kau"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 49,
+      "original": "shana tsit",
+      "propuesta": "mawng din"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 50,
+      "original": "dai marang",
+      "propuesta": "hking"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 51,
+      "original": "marang kaji",
+      "propuesta": "baw lukup"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 52,
+      "original": "marang dingsa",
+      "propuesta": "daw lum"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 53,
+      "original": "marang hpraw",
+      "propuesta": "shat gawk"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 54,
+      "original": "marang tsit",
+      "propuesta": "ku"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 55,
+      "original": "dai hkyen",
+      "propuesta": "yup ku"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 56,
+      "original": "hkyen kaji",
+      "propuesta": "salu"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 57,
+      "original": "hkyen dingsa",
+      "propuesta": "nam hpai"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 58,
+      "original": "hkyen hpraw",
+      "propuesta": "hkin gau"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 59,
+      "original": "hkyen tsit",
+      "propuesta": "layang"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 60,
+      "original": "dai nbung",
+      "propuesta": "dumbang"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 61,
+      "original": "nbung kaji",
+      "propuesta": "nbung"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 62,
+      "original": "nbung dingsa",
+      "propuesta": "itri"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 63,
+      "original": "nbung hpraw",
+      "propuesta": "jahpawt"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 64,
+      "original": "nbung tsit",
+      "propuesta": "lahkra"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 65,
+      "original": "dai ga",
+      "propuesta": "mai hkai"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 66,
+      "original": "ga kaji",
+      "propuesta": "lakung"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 67,
+      "original": "ga dingsa",
+      "propuesta": "hpun ndung"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 68,
+      "original": "ga hpraw",
+      "propuesta": "shalawng"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 69,
+      "original": "ga tsit",
+      "propuesta": "sumpra"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 70,
+      "original": "dai nlung",
+      "propuesta": "mung zung"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 71,
+      "original": "nlung kaji",
+      "propuesta": "maw ya"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 72,
+      "original": "nlung dingsa",
+      "propuesta": "ja"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 73,
+      "original": "nlung hpraw",
+      "propuesta": "ngin"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 74,
+      "original": "nlung tsit",
+      "propuesta": "kanoi"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 75,
+      "original": "dai bum",
+      "propuesta": "sai dawng"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 76,
+      "original": "bum kaji",
+      "propuesta": "shupsheng"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 77,
+      "original": "bum dingsa",
+      "propuesta": "dumba"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 78,
+      "original": "bum hpraw",
+      "propuesta": "guitar"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 79,
+      "original": "bum tsit",
+      "propuesta": "keyboard"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 80,
+      "original": "dai panglai",
+      "propuesta": "hkungran poi"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 81,
+      "original": "panglai kaji",
+      "propuesta": "shi laika"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 82,
+      "original": "panglai dingsa",
+      "propuesta": "laika buk"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 83,
+      "original": "panglai hpraw",
+      "propuesta": "ga malai"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 84,
+      "original": "panglai tsit",
+      "propuesta": "ning"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 85,
+      "original": "dai nu",
+      "propuesta": "kanau"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 86,
+      "original": "nu kaji",
+      "propuesta": "agu"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 87,
+      "original": "nu dingsa",
+      "propuesta": "dwi"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 88,
+      "original": "nu hpraw",
+      "propuesta": "manaw"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 89,
+      "original": "nu tsit",
+      "propuesta": "shingkra"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 90,
+      "original": "dai wa",
+      "propuesta": "hkring mang"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 91,
+      "original": "wa kaji",
+      "propuesta": "hkawhkam jan"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 92,
+      "original": "wa dingsa",
+      "propuesta": "hpaji salang"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 93,
+      "original": "wa hpraw",
+      "propuesta": "wa tsi sarawun"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 94,
+      "original": "wa tsit",
+      "propuesta": "hpyen la"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 95,
+      "original": "dai num sha",
+      "propuesta": "hpyen dap"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 96,
+      "original": "num sha kaji",
+      "propuesta": "hkauna la"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 97,
+      "original": "num sha dingsa",
+      "propuesta": "jang hpri"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 98,
+      "original": "num sha hpraw",
+      "propuesta": "maw hpyi"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 99,
+      "original": "num sha tsit",
+      "propuesta": "nchyang"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 100,
+      "original": "dai mying",
+      "propuesta": "manang jan"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 101,
+      "original": "mying kaji",
+      "propuesta": "manawn ai myit"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 102,
+      "original": "mying dingsa",
+      "propuesta": "tara ga"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 103,
+      "original": "mying hpraw",
+      "propuesta": "ga htai"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 104,
+      "original": "mying tsit",
+      "propuesta": "hpaji"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 105,
+      "original": "dai masha",
+      "propuesta": "gumhpraw"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 106,
+      "original": "masha kaji",
+      "propuesta": "ginwang"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 107,
+      "original": "masha dingsa",
+      "propuesta": "mungkan"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 108,
+      "original": "masha hpraw",
+      "propuesta": "maigan"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 109,
+      "original": "masha tsit",
+      "propuesta": "lupwa"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 110,
+      "original": "dai baw",
+      "propuesta": "hkaw"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 111,
+      "original": "baw kaji",
+      "propuesta": "gawng ngu"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 112,
+      "original": "baw dingsa",
+      "propuesta": "nat"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 113,
+      "original": "baw hpraw",
+      "propuesta": "myihtoi"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 114,
+      "original": "baw tsit",
+      "propuesta": "naw ku"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 115,
+      "original": "dai myi",
+      "propuesta": "ari"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 116,
+      "original": "myi kaji",
+      "propuesta": "tara agyi"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 117,
+      "original": "myi dingsa",
+      "propuesta": "shang lawt"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 118,
+      "original": "myi hpraw",
+      "propuesta": "tsi"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 119,
+      "original": "myi tsit",
+      "propuesta": "zin li"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 120,
+      "original": "dai na",
+      "propuesta": "kan mase"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 121,
+      "original": "na kaji",
+      "propuesta": "tsi shara"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 122,
+      "original": "na dingsa",
+      "propuesta": "tsingdu"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 123,
+      "original": "na hpraw",
+      "propuesta": "nten"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 124,
+      "original": "na tsit",
+      "propuesta": "lata nhtau"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 125,
+      "original": "dai ladi",
+      "propuesta": "labang"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 126,
+      "original": "ladi kaji",
+      "propuesta": "jit"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 127,
+      "original": "ladi dingsa",
+      "propuesta": "u kasha"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 128,
+      "original": "ladi hpraw",
+      "propuesta": "nbungli jawn"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 129,
+      "original": "ladi tsit",
+      "propuesta": "gagat"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 130,
+      "original": "dai n-gup",
+      "propuesta": "dung"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 131,
+      "original": "n-gup kaji",
+      "propuesta": "mani"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 132,
+      "original": "n-gup dingsa",
+      "propuesta": "yu"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 133,
+      "original": "n-gup hpraw",
+      "propuesta": "ka"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 134,
+      "original": "n-gup tsit",
+      "propuesta": "jaw"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 135,
+      "original": "dai shinglet",
+      "propuesta": "mari"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 136,
+      "original": "shinglet kaji",
+      "propuesta": "hpai"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 137,
+      "original": "shinglet dingsa",
+      "propuesta": "pru"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 138,
+      "original": "shinglet hpraw",
+      "propuesta": "pat hkum"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 139,
+      "original": "shinglet tsit",
+      "propuesta": "jawn"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 140,
+      "original": "dai lata",
+      "propuesta": "gaya"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 141,
+      "original": "lata kaji",
+      "propuesta": "pawt"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 142,
+      "original": "lata dingsa",
+      "propuesta": "lusu"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 143,
+      "original": "lata hpraw",
+      "propuesta": "si"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 144,
+      "original": "lata tsit",
+      "propuesta": "kahtet"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 145,
+      "original": "dai lagaw",
+      "propuesta": "chyang"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 146,
+      "original": "lagaw kaji",
+      "propuesta": "gadun"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 147,
+      "original": "lagaw dingsa",
+      "propuesta": "kaji ai"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 148,
+      "original": "lagaw hpraw",
+      "propuesta": "lau"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 149,
+      "original": "lagaw tsit",
+      "propuesta": "zep zep"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 150,
+      "original": "dai salum",
+      "propuesta": "bawk"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 151,
+      "original": "salum kaji",
+      "propuesta": "n kaja"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 152,
+      "original": "salum dingsa",
+      "propuesta": "rau nga ai"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 153,
+      "original": "salum hpraw",
+      "propuesta": "hpanggara"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 154,
+      "original": "salum tsit",
+      "propuesta": "hkyet"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 155,
+      "original": "dai nra",
+      "propuesta": "hkring"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 156,
+      "original": "nra kaji",
+      "propuesta": "mau"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 157,
+      "original": "nra dingsa",
+      "propuesta": "ga teng"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 158,
+      "original": "nra hpraw",
+      "propuesta": "jaw ai"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 159,
+      "original": "nra tsit",
+      "propuesta": "malap"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 160,
+      "original": "dai sai",
+      "propuesta": "shap"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 161,
+      "original": "sai kaji",
+      "propuesta": "dat"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 162,
+      "original": "sai dingsa",
+      "propuesta": "mu"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 163,
+      "original": "sai hpraw",
+      "propuesta": "malai"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 164,
+      "original": "sai tsit",
+      "propuesta": "atsam"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 165,
+      "original": "dai hkyi",
+      "propuesta": "shadu"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 166,
+      "original": "hkyi kaji",
+      "propuesta": "lep"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 167,
+      "original": "hkyi dingsa",
+      "propuesta": "ka-e"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 168,
+      "original": "hkyi hpraw",
+      "propuesta": "magap"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 169,
+      "original": "hkyi tsit",
+      "propuesta": "bau maka"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 170,
+      "original": "dai hpun",
+      "propuesta": "hkaptau"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 171,
+      "original": "hpun kaji",
+      "propuesta": "tawngba"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 172,
+      "original": "hpun dingsa",
+      "propuesta": "madi"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 173,
+      "original": "hpun hpraw",
+      "propuesta": "video ginsup"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 174,
+      "original": "hpun tsit",
+      "propuesta": "TV"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 175,
+      "original": "dai gwi",
+      "propuesta": "microphone"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 176,
+      "original": "gwi kaji",
+      "propuesta": "phone"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 177,
+      "original": "gwi dingsa",
+      "propuesta": "tablet"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 178,
+      "original": "gwi hpraw",
+      "propuesta": "mobile data"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 179,
+      "original": "gwi tsit",
+      "propuesta": "Viber"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 180,
+      "original": "dai nyaung",
+      "propuesta": "SMS"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 181,
+      "original": "nyaung kaji",
+      "propuesta": "hard disk"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 182,
+      "original": "nyaung dingsa",
+      "propuesta": "scanner"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 183,
+      "original": "nyaung hpraw",
+      "propuesta": "PIN"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 184,
+      "original": "nyaung tsit",
+      "propuesta": "map"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 185,
+      "original": "dai nga",
+      "propuesta": "charger"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 186,
+      "original": "nga kaji",
+      "propuesta": "aircon"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 187,
+      "original": "nga dingsa",
+      "propuesta": "freezer"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 188,
+      "original": "nga hpraw",
+      "propuesta": "dishwasher"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 189,
+      "original": "nga tsit",
+      "propuesta": "oven"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 190,
+      "original": "dai u",
+      "propuesta": "rice cooker"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 191,
+      "original": "u kaji",
+      "propuesta": "blender"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 192,
+      "original": "u dingsa",
+      "propuesta": "bathtub"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 193,
+      "original": "u hpraw",
+      "propuesta": "shampoo"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 194,
+      "original": "u tsit",
+      "propuesta": "toothpaste"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 195,
+      "original": "dai palamla",
+      "propuesta": "makeup"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 196,
+      "original": "palamla kaji",
+      "propuesta": "volleyball"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 197,
+      "original": "palamla dingsa",
+      "propuesta": "badminton"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 198,
+      "original": "palamla hpraw",
+      "propuesta": "table tennis"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 199,
+      "original": "palamla tsit",
+      "propuesta": "karate"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 200,
+      "original": "dai u di",
+      "propuesta": "wrestling"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 201,
+      "original": "u di kaji",
+      "propuesta": "motorcycle"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 202,
+      "original": "u di dingsa",
+      "propuesta": "bus"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 203,
+      "original": "u di hpraw",
+      "propuesta": "tractor"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 204,
+      "original": "u di tsit",
+      "propuesta": "tram"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 205,
+      "original": "dai tsap",
+      "propuesta": "tuk tuk"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 206,
+      "original": "tsap kaji",
+      "propuesta": "helicopter"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 207,
+      "original": "tsap dingsa",
+      "propuesta": "dak hpai"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 208,
+      "original": "tsap hpraw",
+      "propuesta": "satellite"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 209,
+      "original": "tsap tsit",
+      "propuesta": "comet"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 210,
+      "original": "dai gumra",
+      "propuesta": "bacteria"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 211,
+      "original": "gumra kaji",
+      "propuesta": "telescope"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 212,
+      "original": "gumra dingsa",
+      "propuesta": "chromosome"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 213,
+      "original": "gumra hpraw",
+      "propuesta": "diabetes"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 214,
+      "original": "gumra tsit",
+      "propuesta": "vaccine"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 215,
+      "original": "dai nta",
+      "propuesta": "clinic"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 216,
+      "original": "nta kaji",
+      "propuesta": "guesthouse"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 217,
+      "original": "nta dingsa",
+      "propuesta": "university"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 218,
+      "original": "nta hpraw",
+      "propuesta": "supermarket"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 219,
+      "original": "nta tsit",
+      "propuesta": "lusha dut shara"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 220,
+      "original": "dai chyu",
+      "propuesta": "sandwich"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 221,
+      "original": "chyu kaji",
+      "propuesta": "hot dog"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 222,
+      "original": "chyu dingsa",
+      "propuesta": "yogurt"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 223,
+      "original": "chyu hpraw",
+      "propuesta": "candy"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 224,
+      "original": "chyu tsit",
+      "propuesta": "biscuit"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 225,
+      "original": "dai lagat ntsin",
+      "propuesta": "soup"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 226,
+      "original": "lagat ntsin kaji",
+      "propuesta": "mak chyawk ntsin"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 227,
+      "original": "lagat ntsin dingsa",
+      "propuesta": "soda"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 228,
+      "original": "lagat ntsin hpraw",
+      "propuesta": "noodles"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 229,
+      "original": "lagat ntsin tsit",
+      "propuesta": "ohn no khao swe"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 230,
+      "original": "dai jum",
+      "propuesta": "Manmaw"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 231,
+      "original": "jum kaji",
+      "propuesta": "Mandalay"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 232,
+      "original": "jum dingsa",
+      "propuesta": "Mogok"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 233,
+      "original": "jum hpraw",
+      "propuesta": "Inle"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 234,
+      "original": "jum tsit",
+      "propuesta": "Chindwin"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 235,
+      "original": "dai n-gu",
+      "propuesta": "Thailand"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 236,
+      "original": "n-gu kaji",
+      "propuesta": "India"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 237,
+      "original": "n-gu dingsa",
+      "propuesta": "Korea"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 238,
+      "original": "n-gu hpraw",
+      "propuesta": "Germany"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 239,
+      "original": "n-gu tsit",
+      "propuesta": "Argentina"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 240,
+      "original": "dai hpri",
+      "propuesta": "New Zealand"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 241,
+      "original": "hpri kaji",
+      "propuesta": "Thadingyut"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 242,
+      "original": "hpri dingsa",
+      "propuesta": "New Year"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 243,
+      "original": "hpri hpraw",
+      "propuesta": "shangai nhtoi poi"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 244,
+      "original": "hpri tsit",
+      "propuesta": "sports hall"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 245,
+      "original": "dai lai",
+      "propuesta": "helmet"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 246,
+      "original": "lai kaji",
+      "propuesta": "coat"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 247,
+      "original": "lai dingsa",
+      "propuesta": "mattress"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 248,
+      "original": "lai hpraw",
+      "propuesta": "suitcase"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 249,
+      "original": "lai tsit",
+      "propuesta": "jawng"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 250,
+      "original": "dai laika",
+      "propuesta": "boots"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 251,
+      "original": "laika kaji",
+      "propuesta": "nari"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 252,
+      "original": "laika dingsa",
+      "propuesta": "bracelet"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 253,
+      "original": "laika hpraw",
+      "propuesta": "earring"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 254,
+      "original": "laika tsit",
+      "propuesta": "yoi"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 255,
+      "original": "dai hpa lap",
+      "propuesta": "sumse"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 256,
+      "original": "hpa lap kaji",
+      "propuesta": "pen"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 257,
+      "original": "hpa lap dingsa",
+      "propuesta": "calendar"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 258,
+      "original": "hpa lap hpraw",
+      "propuesta": "purse"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 259,
+      "original": "hpa lap tsit",
+      "propuesta": "yep"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 260,
+      "original": "dai jum dwi",
+      "propuesta": "bowl"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 261,
+      "original": "jum dwi kaji",
+      "propuesta": "fork"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 262,
+      "original": "jum dwi dingsa",
+      "propuesta": "nhtu"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 263,
+      "original": "jum dwi hpraw",
+      "propuesta": "tsap"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 264,
+      "original": "jum dwi tsit",
+      "propuesta": "dumbau"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 265,
+      "original": "dai kukdun",
+      "propuesta": "gawn"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 266,
+      "original": "kukdun kaji",
+      "propuesta": "salaw"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 267,
+      "original": "kukdun dingsa",
+      "propuesta": "shingnyen"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 268,
+      "original": "kukdun hpraw",
+      "propuesta": "gaw yeng"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 269,
+      "original": "kukdun tsit",
+      "propuesta": "ji nu"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 270,
+      "original": "dai nten",
+      "propuesta": "tau"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 271,
+      "original": "nten kaji",
+      "propuesta": "kawp"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 272,
+      "original": "nten dingsa",
+      "propuesta": "ba leng"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 273,
+      "original": "nten hpraw",
+      "propuesta": "sharam"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 274,
+      "original": "nten tsit",
+      "propuesta": "makawk"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 275,
+      "original": "dai shabyi",
+      "propuesta": "mak si"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 276,
+      "original": "shabyi kaji",
+      "propuesta": "kahkum si"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 277,
+      "original": "shabyi dingsa",
+      "propuesta": "hpak"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 278,
+      "original": "shabyi hpraw",
+      "propuesta": "hkying hka"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 279,
+      "original": "shabyi tsit",
+      "propuesta": "hpak kyi"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 280,
+      "original": "dai du",
+      "propuesta": "htu hkam"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 281,
+      "original": "du kaji",
+      "propuesta": "tawng mu"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 282,
+      "original": "du dingsa",
+      "propuesta": "mai sang"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 283,
+      "original": "du hpraw",
+      "propuesta": "rum"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 284,
+      "original": "du tsit",
+      "propuesta": "hkumpup"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 285,
+      "original": "dai hkum",
+      "propuesta": "nbung kaba"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 286,
+      "original": "hkum kaji",
+      "propuesta": "hka nawng"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 287,
+      "original": "hkum dingsa",
+      "propuesta": "mawda lam"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 288,
+      "original": "hkum hpraw",
+      "propuesta": "library"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 289,
+      "original": "hkum tsit",
+      "propuesta": "post office"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 290,
+      "original": "dai kan",
+      "propuesta": "jawng ma"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 291,
+      "original": "kan kaji",
+      "propuesta": "nurse"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 292,
+      "original": "kan dingsa",
+      "propuesta": "mahkawn sara"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 293,
+      "original": "kan hpraw",
+      "propuesta": "shiga ka ai wa"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 294,
+      "original": "kan tsit",
+      "propuesta": "lusha jaw ai wa"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 295,
+      "original": "dai kara",
+      "propuesta": "yi galaw ai wa"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 296,
+      "original": "kara kaji",
+      "propuesta": "tara jeyang shara"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 297,
+      "original": "kara dingsa",
+      "propuesta": "shangai nhtoi"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 298,
+      "original": "kara hpraw",
+      "propuesta": "zombie"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "impostorSimilares",
+      "indice": 299,
+      "original": "kara tsit",
+      "propuesta": "alien"
     }
   ],
   "siguiente": [
-    "ios",
-    "impostorComunes",
+    "non_ios",
+    "rules",
     0
   ]
 }
