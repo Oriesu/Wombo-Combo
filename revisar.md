@@ -140,7 +140,44 @@ No quedan dudas específicas documentadas que requieran una entrada independient
         ]
       ]
     },
-    "non_ios": {}
+    "non_ios": {
+      "rules": [
+        [
+          0,
+          32
+        ]
+      ],
+      "frikiQuestions": [
+        [
+          0,
+          22
+        ]
+      ],
+      "challenges123": [
+        [
+          0,
+          413
+        ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          133
+        ]
+      ],
+      "preferencias": [
+        [
+          0,
+          154
+        ]
+      ],
+      "verdades": [
+        [
+          0,
+          182
+        ]
+      ]
+    }
   },
   "cambios": [
     {
@@ -1423,11 +1460,522 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 298,
       "original": "Sandal",
       "propuesta": "Flip-flop"
+    },
+    {
+      "ruta": "non_ios/game_data_en_WEST_AFRICA.json",
+      "lista": "rules",
+      "indice": 1,
+      "original": "You're now the group's official flirt. Wink at any player whenever you want, and they must answer with a pickup line. If they don't, they drink 1 sip",
+      "propuesta": "You're now the group's official flirt. Wink at any player whenever you want, and they must pay you a compliment. If they don't, they drink 1 sip"
+    },
+    {
+      "ruta": "non_ios/game_data_en_WEST_AFRICA.json",
+      "lista": "rules",
+      "indice": 5,
+      "original": "For two rounds, speak with a lisp: pronounce every 's' and 'z' sound as 'th'.",
+      "propuesta": "For two rounds, pronounce every 'th' sound as 's' or 'z'."
+    },
+    {
+      "ruta": "non_ios/game_data_en_WEST_AFRICA.json",
+      "lista": "rules",
+      "indice": 8,
+      "original": "The other players dress you as awkwardly and ridiculously as they can. Stay like that until the end of the game",
+      "propuesta": "The other players dress you as uncomfortably and awkwardly as they can. Stay like that until the end of the game"
+    },
+    {
+      "ruta": "non_ios/game_data_en_WEST_AFRICA.json",
+      "lista": "rules",
+      "indice": 19,
+      "original": "Nobody can touch their phone, except to play Wombo Combo or complete a challenge. The first person who does drinks 3 sips",
+      "propuesta": "Nobody can touch their phone except to play Wombo Combo or complete a challenge. The first person to break this rule drinks 3 sips"
+    },
+    {
+      "ruta": "non_ios/game_data_en_WEST_AFRICA.json",
+      "lista": "rules",
+      "indice": 23,
+      "original": "In turn order, each player gives 1 sip to any player they choose",
+      "propuesta": "In turn order, each player assigns 1 sip to any player they choose"
+    },
+    {
+      "ruta": "non_ios/game_data_en_WEST_AFRICA.json",
+      "lista": "frikiQuestions",
+      "indice": 1,
+      "original": "Take turns naming European capitals",
+      "propuesta": "Take turns naming African capital cities"
+    },
+    {
+      "ruta": "non_ios/game_data_en_WEST_AFRICA.json",
+      "lista": "frikiQuestions",
+      "indice": 8,
+      "original": "Take turns naming famous SpongeBob SquarePants quotes",
+      "propuesta": "Take turns naming famous quotes from SpongeBob SquarePants"
+    },
+    {
+      "ruta": "non_ios/game_data_en_WEST_AFRICA.json",
+      "lista": "challenges123",
+      "indice": 0,
+      "original": "Remember the questions, sentences or challenges from the last 3 turns",
+      "propuesta": "Recall the questions, statements or challenges from the last 3 turns"
+    },
+    {
+      "ruta": "non_ios/game_data_en_WEST_AFRICA.json",
+      "lista": "challenges123",
+      "indice": 17,
+      "original": "Name 3 things more fake than those phone giveaways on Instagram",
+      "propuesta": "Name 3 things more fake than free-phone giveaways on Instagram"
+    },
+    {
+      "ruta": "non_ios/game_data_en_WEST_AFRICA.json",
+      "lista": "challenges123",
+      "indice": 24,
+      "original": "Name 3 things you hated as a child but love now",
+      "propuesta": "Name 3 things that disgusted you as a child but you love now"
+    },
+    {
+      "ruta": "non_ios/game_data_en_WEST_AFRICA.json",
+      "lista": "challenges123",
+      "indice": 33,
+      "original": "Name 3 things you do in church besides praying",
+      "propuesta": "Name 3 things you do during a religious service besides praying"
+    },
+    {
+      "ruta": "non_ios/game_data_en_WEST_AFRICA.json",
+      "lista": "challenges123",
+      "indice": 38,
+      "original": "Name 3 things you would give someone you're flirting with",
+      "propuesta": "Name 3 things you'd give someone you've been seeing"
+    },
+    {
+      "ruta": "non_ios/game_data_en_WEST_AFRICA.json",
+      "lista": "challenges123",
+      "indice": 59,
+      "original": "Name 3 things you love getting wet",
+      "propuesta": "Name 3 things you love to get wet"
+    },
+    {
+      "ruta": "non_ios/game_data_en_WEST_AFRICA.json",
+      "lista": "challenges123",
+      "indice": 70,
+      "original": "Name 3 ways to say you really need to poop",
+      "propuesta": "Name 3 ways to say you really need to take a shit"
+    },
+    {
+      "ruta": "non_ios/game_data_en_WEST_AFRICA.json",
+      "lista": "challenges123",
+      "indice": 73,
+      "original": "Name 3 ways to get free drinks at a party",
+      "propuesta": "Name 3 ways to get free drinks on a night out"
+    },
+    {
+      "ruta": "non_ios/game_data_en_WEST_AFRICA.json",
+      "lista": "challenges123",
+      "indice": 84,
+      "original": "Name 3 ways to make last night's hookup leave your place",
+      "propuesta": "Name 3 ways to get last night's date to leave your place"
+    },
+    {
+      "ruta": "non_ios/game_data_en_WEST_AFRICA.json",
+      "lista": "challenges123",
+      "indice": 97,
+      "original": "Name 3 typical lines from someone who is always trying to flirt",
+      "propuesta": "Name 3 typical pick-up lines used by a flirt"
+    },
+    {
+      "ruta": "non_ios/game_data_en_WEST_AFRICA.json",
+      "lista": "challenges123",
+      "indice": 115,
+      "original": "Name 3 moments when you let your date pay",
+      "propuesta": "Name 3 times when you let your date pay"
+    },
+    {
+      "ruta": "non_ios/game_data_en_WEST_AFRICA.json",
+      "lista": "challenges123",
+      "indice": 128,
+      "original": "Name 3 reasons to have hemorrhoids",
+      "propuesta": "Name 3 reasons you might get hemorrhoids"
+    },
+    {
+      "ruta": "non_ios/game_data_en_WEST_AFRICA.json",
+      "lista": "challenges123",
+      "indice": 141,
+      "original": "Name 3 things as awful as pooping and finding there is no toilet paper",
+      "propuesta": "Name 3 things as awful as taking a shit and finding there's no toilet paper"
+    },
+    {
+      "ruta": "non_ios/game_data_en_WEST_AFRICA.json",
+      "lista": "challenges123",
+      "indice": 142,
+      "original": "Name 3 reasons to poop in your hand",
+      "propuesta": "Name 3 reasons to shit in your hand"
+    },
+    {
+      "ruta": "non_ios/game_data_en_WEST_AFRICA.json",
+      "lista": "challenges123",
+      "indice": 143,
+      "original": "Name 3 reasons to attend Mass wearing a thong",
+      "propuesta": "Name 3 reasons to attend a religious service wearing only a G-string"
+    },
+    {
+      "ruta": "non_ios/game_data_en_WEST_AFRICA.json",
+      "lista": "challenges123",
+      "indice": 150,
+      "original": "Name 3 reasons to open an OnlyFans account",
+      "propuesta": "Name 3 reasons to open a paid page for adult content"
+    },
+    {
+      "ruta": "non_ios/game_data_en_WEST_AFRICA.json",
+      "lista": "challenges123",
+      "indice": 151,
+      "original": "Name 3 reasons to take a temporary job selling bracelets on a waterfront promenade",
+      "propuesta": "Name 3 reasons to take a temporary job selling bracelets at a waterfront market"
+    },
+    {
+      "ruta": "non_ios/game_data_en_WEST_AFRICA.json",
+      "lista": "challenges123",
+      "indice": 152,
+      "original": "Name 3 reasons why the OnlyFans account of the player to your left would have huge potential",
+      "propuesta": "Name 3 reasons why the paid adult-content page of the player on your left would have huge potential"
+    },
+    {
+      "ruta": "non_ios/game_data_en_WEST_AFRICA.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "Name 3 reasons why you might switch your sexual orientation",
+      "propuesta": "Name 3 reasons you'd date someone of your own gender"
+    },
+    {
+      "ruta": "non_ios/game_data_en_WEST_AFRICA.json",
+      "lista": "challenges123",
+      "indice": 182,
+      "original": "Complete this in 3 ways: The other day I went to Mass to...",
+      "propuesta": "Complete this in 3 ways: The other day I went to a religious service to..."
+    },
+    {
+      "ruta": "non_ios/game_data_en_WEST_AFRICA.json",
+      "lista": "challenges123",
+      "indice": 208,
+      "original": "Give 3 reasons to meet your friend's ex",
+      "propuesta": "Give 3 reasons to meet up with your friend's ex"
+    },
+    {
+      "ruta": "non_ios/game_data_en_WEST_AFRICA.json",
+      "lista": "challenges123",
+      "indice": 225,
+      "original": "Give 3 reasons to sleep with both the Father and the Son, but not the Holy Spirit",
+      "propuesta": "Give 3 reasons to sleep with both the father and the son"
+    },
+    {
+      "ruta": "non_ios/game_data_en_WEST_AFRICA.json",
+      "lista": "challenges123",
+      "indice": 234,
+      "original": "Name 3 things more real than the breasts you see on reality TV",
+      "propuesta": "Name 3 things more real than the fake boobs on a reality dating show"
+    },
+    {
+      "ruta": "non_ios/game_data_en_WEST_AFRICA.json",
+      "lista": "challenges123",
+      "indice": 260,
+      "original": "Name 3 things your grandmother always says",
+      "propuesta": "Name 3 phrases your grandmother always says"
+    },
+    {
+      "ruta": "non_ios/game_data_en_WEST_AFRICA.json",
+      "lista": "challenges123",
+      "indice": 270,
+      "original": "Name 3 moments when you squeeze your butt",
+      "propuesta": "Name 3 moments when you clench your butt cheeks"
+    },
+    {
+      "ruta": "non_ios/game_data_en_WEST_AFRICA.json",
+      "lista": "challenges123",
+      "indice": 319,
+      "original": "Name 3 places where you can get it wet",
+      "propuesta": "Name 3 places where you could get your dick wet"
+    },
+    {
+      "ruta": "non_ios/game_data_en_WEST_AFRICA.json",
+      "lista": "challenges123",
+      "indice": 331,
+      "original": "Name 3 friends you have already seen or would see naked",
+      "propuesta": "Name 3 friends you've already seen naked or would like to see naked"
+    },
+    {
+      "ruta": "non_ios/game_data_en_WEST_AFRICA.json",
+      "lista": "challenges123",
+      "indice": 371,
+      "original": "Name 3 reasons why you would catch COVID-19",
+      "propuesta": "Name 3 reasons you'd be willing to catch COVID-19"
+    },
+    {
+      "ruta": "non_ios/game_data_en_WEST_AFRICA.json",
+      "lista": "challenges123",
+      "indice": 378,
+      "original": "Name 3 shows on Africa Magic Family that aren't trash TV",
+      "propuesta": "Name 3 shows on Africa Magic that aren't trash TV"
+    },
+    {
+      "ruta": "non_ios/game_data_en_WEST_AFRICA.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 3,
+      "original": "Who are you least likely to include in a hypothetical heist?",
+      "propuesta": "Who's least likely to be included in your imaginary heist?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_WEST_AFRICA.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 9,
+      "original": "Who is most likely to appear on Big Brother?",
+      "propuesta": "Who is most likely to appear on Big Brother Naija?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_WEST_AFRICA.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 20,
+      "original": "Who is most likely to say 'I am not racist, but...' ?",
+      "propuesta": "Who is most likely to say 'I'm not racist, but...'?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_WEST_AFRICA.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 23,
+      "original": "Who is most likely to still be hot at 70?",
+      "propuesta": "Who is most likely to be the hottest at 70?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_WEST_AFRICA.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 61,
+      "original": "Who is most likely to last no time in bed?",
+      "propuesta": "Who is most likely to last no time at all in bed?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_WEST_AFRICA.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 67,
+      "original": "Who is most likely to lose their virginity the latest?",
+      "propuesta": "Who is most likely to lose their virginity last?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_WEST_AFRICA.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 109,
+      "original": "Who is most likely to secretly be a total obsessive?",
+      "propuesta": "Who's most likely to secretly be obsessive about everything?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_WEST_AFRICA.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 111,
+      "original": "Who is most likely to post a photo without caring whether everyone else looks terrible?",
+      "propuesta": "Who is most likely to post a photo on social media without caring whether everyone else looks good?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_WEST_AFRICA.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 114,
+      "original": "Who is most likely to help you while you hug the toilet? This angel may give their sip to someone else if they want",
+      "propuesta": "Who is most likely to help you while you're hugging the toilet? This angel may give their sip to someone else if they want"
+    },
+    {
+      "ruta": "non_ios/game_data_en_WEST_AFRICA.json",
+      "lista": "preferencias",
+      "indice": 5,
+      "original": "Only be able to walk while slipping around or only crawl?",
+      "propuesta": "Only be able to walk by slipping and sliding or only be able to crawl?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_WEST_AFRICA.json",
+      "lista": "preferencias",
+      "indice": 15,
+      "original": "Wake up in the boot of a car with no idea how you got there or open your own boot and find someone sleeping inside?",
+      "propuesta": "Wake up in the boot of a car with no idea how you got there or open the boot of your own car and find someone sleeping inside?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_WEST_AFRICA.json",
+      "lista": "preferencias",
+      "indice": 24,
+      "original": "Win €50,000 or have your best friend win €1,000,000?",
+      "propuesta": "Win US$50,000 or have your best friend win US$1 million?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_WEST_AFRICA.json",
+      "lista": "preferencias",
+      "indice": 38,
+      "original": "Pee out a grape or poop out a pineapple?",
+      "propuesta": "Piss out a grape or shit out a pineapple?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_WEST_AFRICA.json",
+      "lista": "preferencias",
+      "indice": 39,
+      "original": "Pee yourself whenever you laugh or poop yourself whenever you get scared?",
+      "propuesta": "Piss yourself whenever you laugh or shit yourself whenever you get scared?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_WEST_AFRICA.json",
+      "lista": "preferencias",
+      "indice": 51,
+      "original": "Never have a holiday again or listen to a one-hour speech by Fidel Castro every morning?",
+      "propuesta": "Never have a holiday again or listen to a one-hour political speech every morning?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_WEST_AFRICA.json",
+      "lista": "preferencias",
+      "indice": 63,
+      "original": "Every time your national team scores, the nearest person hits you hard, or live in a world where Messi was born in Brazil and Brazil won the 2010 World Cup?",
+      "propuesta": "Get slapped hard by the nearest person every time your national football team scores, or live in a world where Messi was born in Brazil and Brazil won the 2010 World Cup?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_WEST_AFRICA.json",
+      "lista": "preferencias",
+      "indice": 64,
+      "original": "Have every WhatsApp message you send copied to your partner, or have your fate decided every day by a hamster choosing whether your day will be good or terrible?",
+      "propuesta": "Have every WhatsApp message you send copied to your partner, or have your fate each day decided by a hamster choosing whether you have a good or terrible day?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_WEST_AFRICA.json",
+      "lista": "preferencias",
+      "indice": 68,
+      "original": "Have your country's next president be a religious extremist or have your national football team never qualify for the World Cup again?",
+      "propuesta": "Have your country's next president be a religious extremist or have your national football team never qualify for the Africa Cup of Nations again?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_WEST_AFRICA.json",
+      "lista": "preferencias",
+      "indice": 80,
+      "original": "Have all your WhatsApp contacts get a notification every time you poop or every time you have sex?",
+      "propuesta": "Have all your WhatsApp contacts get a notification every time you take a shit, or every time you have sex?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_WEST_AFRICA.json",
+      "lista": "preferencias",
+      "indice": 105,
+      "original": "Be the slave of a kind millionaire or be the partner of a complete asshole?",
+      "propuesta": "Be the slave of a kind millionaire or be the partner of a complete arsehole?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_WEST_AFRICA.json",
+      "lista": "preferencias",
+      "indice": 115,
+      "original": "Be a happy homeless person in a Democratic Midwestern state or be Hitler two years before his suicide?",
+      "propuesta": "Be a happy homeless person in a major city or be Hitler two years before his suicide?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_WEST_AFRICA.json",
+      "lista": "verdades",
+      "indice": 11,
+      "original": "Have you ever hooked up with several people in the same night?",
+      "propuesta": "Have you ever made out with several people in the same night?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_WEST_AFRICA.json",
+      "lista": "verdades",
+      "indice": 18,
+      "original": "How many people have you hooked up with?",
+      "propuesta": "How many people have you made out with?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_WEST_AFRICA.json",
+      "lista": "verdades",
+      "indice": 31,
+      "original": "What is the worst thing you did as a child? If it isn't that bad, drink!",
+      "propuesta": "What's the naughtiest thing you did as a child? If it isn't that bad, drink!"
+    },
+    {
+      "ruta": "non_ios/game_data_en_WEST_AFRICA.json",
+      "lista": "verdades",
+      "indice": 42,
+      "original": "What is the most uncomfortable place where you have had to poop?",
+      "propuesta": "What is the most uncomfortable place where you've had to take a shit?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_WEST_AFRICA.json",
+      "lista": "verdades",
+      "indice": 68,
+      "original": "You are in danger and call 2 players: who answers immediately and who replies a week later?",
+      "propuesta": "You're in danger and call 2 players: who picks up straight away and who gets back to you a week later?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_WEST_AFRICA.json",
+      "lista": "verdades",
+      "indice": 72,
+      "original": "Have you ever pooped somewhere that wasn't a bathroom? Where?",
+      "propuesta": "Have you ever taken a shit somewhere that wasn't a bathroom? Where?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_WEST_AFRICA.json",
+      "lista": "verdades",
+      "indice": 103,
+      "original": "How old were you when you had your first kiss? Drink half that number in sips",
+      "propuesta": "At what age did you have your first kiss? Drink half that number in sips"
+    },
+    {
+      "ruta": "non_ios/game_data_en_WEST_AFRICA.json",
+      "lista": "verdades",
+      "indice": 119,
+      "original": "What would you do if you accidentally sent a nude to your class or work group and couldn't delete it?",
+      "propuesta": "What would you do if you accidentally sent a nude to your class or work group chat and couldn't delete it?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_WEST_AFRICA.json",
+      "lista": "verdades",
+      "indice": 124,
+      "original": "What would you do if someone threatened to reveal your biggest secret unless you paid them €10,000?",
+      "propuesta": "What would you do if someone threatened to reveal your biggest secret unless you paid them US$10,000?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_WEST_AFRICA.json",
+      "lista": "verdades",
+      "indice": 128,
+      "original": "What would you do if someone offered you €5,000 to perform a striptease in front of 100 people?",
+      "propuesta": "What would you do if someone offered you US$5,000 to perform a striptease in front of 100 people?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_WEST_AFRICA.json",
+      "lista": "verdades",
+      "indice": 146,
+      "original": "Would you break up with your partner for €1 million?",
+      "propuesta": "Would you break up with your partner for US$1 million?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_WEST_AFRICA.json",
+      "lista": "verdades",
+      "indice": 154,
+      "original": "If you were stuck on an island for 3 days, which player would you take with you?",
+      "propuesta": "If you were stranded on an island for 3 days, which player would you take with you?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_WEST_AFRICA.json",
+      "lista": "verdades",
+      "indice": 163,
+      "original": "If you got €1 for every person you have hooked up with, what could you buy right now?",
+      "propuesta": "If you got US$1 for every person you've made out with, what could you buy right now?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_WEST_AFRICA.json",
+      "lista": "verdades",
+      "indice": 165,
+      "original": "Would you eat a cockroach for €300? How much would it take?",
+      "propuesta": "Would you eat a cockroach for US$300? How much would it take?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_WEST_AFRICA.json",
+      "lista": "verdades",
+      "indice": 176,
+      "original": "Would you tattoo ----'s face on yourself for €50,000?",
+      "propuesta": "Would you tattoo ----'s face on yourself for US$50,000?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_WEST_AFRICA.json",
+      "lista": "verdades",
+      "indice": 177,
+      "original": "Would you swallow a stranger's semen for €500? How much would it take?",
+      "propuesta": "Would you swallow a stranger's semen for US$500? How much would it take?"
     }
   ],
   "siguiente": [
     "non_ios",
-    "rules",
+    "retos",
     0
   ]
 }
