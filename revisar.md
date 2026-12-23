@@ -156,6 +156,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           145
         ]
+      ],
+      "verdades": [
+        [
+          0,
+          59
+        ]
       ]
     },
     "non_ios": {}
@@ -1994,12 +2000,180 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 144,
       "original": "Okopona nini: kosanza mbala nyonso olamuki to kozala na incontinence?",
       "propuesta": "Okopona nini: kosanza mbala nyonso olamuki to kokoka kokanga masuba na yo te?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "verdades",
+      "indice": 2,
+      "original": "Obungisaki virginité na yo na mibu boni, mpe na nani?",
+      "propuesta": "Osalaki sexe mpo na mbala ya liboso na mibu boni, mpe na nani?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "verdades",
+      "indice": 4,
+      "original": "Nani nde ostalkaka mingi?",
+      "propuesta": "Nani nde otalaka compte na ye na réseaux sociaux na kobombama mbala mingi?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "verdades",
+      "indice": 8,
+      "original": "Osila kosala trio?",
+      "propuesta": "Osila kosiba bato misato elongo?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "verdades",
+      "indice": 9,
+      "original": "Osila kozwa rêve érotique? Yebisa biso",
+      "propuesta": "Osila kozwa orgasme na ndoto ntango olali? Yebisa biso"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "verdades",
+      "indice": 12,
+      "original": "Osila kokende sans kofuta facture?",
+      "propuesta": "Osila kobima na restaurant kozanga kofuta facture?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "verdades",
+      "indice": 16,
+      "original": "Ba rapports sexuels na yo ya suka ezalaki ndenge nini?",
+      "propuesta": "Ba rapports sexuels na yo ya mikolo oyo ezalaki ndenge nini?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "verdades",
+      "indice": 19,
+      "original": "Osalaki rapport sexuel ya liboso na mibu boni?",
+      "propuesta": "Osibaki mpo na mbala ya liboso na mibu boni?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "verdades",
+      "indice": 21,
+      "original": "Célébrité nini okosiba na ye?",
+      "propuesta": "Moto nini ya lokumu okosiba na ye?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "verdades",
+      "indice": 22,
+      "original": "Rapport sexuel na yo ya malamu koleka ezalaki na nani? Yebisa biso!",
+      "propuesta": "Sexe oyo esepelisaki yo koleka nyonso ezalaki na nani? Yebisa biso!"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "verdades",
+      "indice": 23,
+      "original": "Soki bozali kokima marathon: nani akokoma liboso, nani akolemba makasi, mpe nani akosala triche?",
+      "propuesta": "Bozali kokima marathon: nani akokoma liboso, nani mpema ekokata, mpe nani akokosa?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "verdades",
+      "indice": 26,
+      "original": "Ntango nini ya molai koleka osila kolekisa sans kosukola nzoto?",
+      "propuesta": "Eleki ntango boni oyo olekisaki kozanga kosukola nzoto?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "verdades",
+      "indice": 31,
+      "original": "Boisson alcoolisée nini olingaka mingi?",
+      "propuesta": "Cocktail ya masanga nini olingaka mingi?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "verdades",
+      "indice": 33,
+      "original": "Record na yo ya ngonga sans kolala ezali boni?",
+      "propuesta": "Record na yo ya ngonga kozanga kolala ezali boni?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "verdades",
+      "indice": 39,
+      "original": "Esika nini ya inconfortable koleka oyo osila kosala besoin?",
+      "propuesta": "Esika nini ya mpasi koleka oyo esengaki okende kosumba?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "verdades",
+      "indice": 40,
+      "original": "Esika nini ya inconfortable koleka oyo osila kosiba?",
+      "propuesta": "Esika nini ya mpasi koleka oyo osila kosiba?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "verdades",
+      "indice": 41,
+      "original": "Eloko nini ya salité koleka osila kosala na mbeto?",
+      "propuesta": "Likambo nini ya mbindo koleka osila kosala na mbeto?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "verdades",
+      "indice": 44,
+      "original": "Prix nini okotya mpo moto alekisa butu na yo?",
+      "propuesta": "Mbongo boni okosenga mpo moto alekisa butu elongo na yo?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "verdades",
+      "indice": 47,
+      "original": "Mbala ya nsuka oyo ozalaki kosala masturbation ntango nini?",
+      "propuesta": "Mbala ya suka omasturbaki ezalaki ntango nini?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "verdades",
+      "indice": 48,
+      "original": "Mbala ya suka osalaki sexe ezalaki ntango nini?",
+      "propuesta": "Mbala ya suka osibaki ezalaki ntango nini?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "verdades",
+      "indice": 49,
+      "original": "Osengeli komela ba verres boni mpo opesa ---- kiss ya lolemo?",
+      "propuesta": "Osengeli komela ba verres boni mpo opesa ---- lipwepwe na lolemo?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "verdades",
+      "indice": 51,
+      "original": "Nsima ya kobungisa virginité, ntango nini ya molai koleka osila kolekisa sans rapports sexuels?",
+      "propuesta": "Nsima ya kosiba mpo na mbala ya liboso, ntango nini ya molai koleka olekisi kozanga kosiba?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "verdades",
+      "indice": 54,
+      "original": "Yebisa lisolo moko oyo ekoki kozala vérité to lokuta. Basani basengeli kokanisa soki ezali solo.",
+      "propuesta": "Yebisa lisolo moko oyo ekómelaki yo to oyo obimisi kaka na makanisi. Basani basengeli koyeba soki ezali solo to lokuta."
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "verdades",
+      "indice": 55,
+      "original": "Yebisa biso ndenge mbala ya suka osalaki sexe ezalaki",
+      "propuesta": "Yebisa biso ndenge mbala ya suka osibaki ezalaki"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "verdades",
+      "indice": 58,
+      "original": "Na 1 kino 10, okopesa performance na yo ya sexe note nini?",
+      "propuesta": "Na 1 kino 10, okomipesa note boni na ndenge osibaka?"
     }
   ],
   "siguiente": [
     "ios",
     "verdades",
-    0
+    60
   ]
 }
 <!-- AUDIT-END -->
