@@ -104,7 +104,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          279
+          413
         ]
       ]
     },
@@ -362,12 +362,152 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 276,
       "original": "性欲が強すぎる人と付き合う問題点を3つ挙げて",
       "propuesta": "セックス依存症の人と付き合う時の問題点を3つ挙げて"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 282,
+      "original": "ダッチワイフを持つ理由を3つ挙げて",
+      "propuesta": "空気で膨らませるタイプのダッチワイフを持つ理由を3つ挙げて"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 298,
+      "original": "1年間セックスを断ったら起こりそうなことを3つ想像して",
+      "propuesta": "1年間セックスしなかったら起こりそうなことを3つ想像して"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 307,
+      "original": "絶対に何の結果も責任もないならやることを3つ挙げて",
+      "propuesta": "何をしても絶対におとがめも悪い結果もないならやることを3つ挙げて"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 315,
+      "original": "AVを見終わった直後、自分に言い聞かせることを3つ挙げて",
+      "propuesta": "AVを見終わった直後に自分に言うことを3つ挙げて"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 318,
+      "original": "今この世界に今すぐ必要な発明を3つ挙げて",
+      "propuesta": "世界が今すぐ必要としている発明を3つ挙げて"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 319,
+      "original": "アソコを濡らせそうな場所を3つ挙げて",
+      "propuesta": "チンコを濡らせそうな場所を3つ挙げて"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 322,
+      "original": "四つんばいで終わる場面を3つ挙げて",
+      "propuesta": "四つんばいになることがある場面を3つ挙げて"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 327,
+      "original": "朝7時まで起きていられなさそうな友達を3人挙げて",
+      "propuesta": "朝7時まで遊び歩いていられなさそうな友達を3人挙げて"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 331,
+      "original": "裸を見たことがある、または見てもいい友達を3人挙げて",
+      "propuesta": "裸を見たことがある、または見てみたい友達を3人挙げて"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 334,
+      "original": "黄金シャワーのメリットを3つ挙げて",
+      "propuesta": "聖水プレイのメリットを3つ挙げて"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 337,
+      "original": "恋愛リアリティ番組を見て学べることを3つ挙げて",
+      "propuesta": "リアリティ番組を見て学べることを3つ挙げて"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 346,
+      "original": "歳を取るとキツくなるものを3つ挙げて",
+      "propuesta": "時間がたつと魅力がなくなるものを3つ挙げて"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 353,
+      "original": "人にされると好きなことを3つ挙げて",
+      "propuesta": "人にしてもらうのが好きなことを3つ挙げて"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 373,
+      "original": "平均よりペニスが大きいと言われる国を3つ挙げて",
+      "propuesta": "世界平均よりもペニスが大きいと言われる国を3つ挙げて"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 382,
+      "original": "アナル漂白をする理由を3つ挙げて",
+      "propuesta": "肛門の色を漂白する理由を3つ挙げて"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 388,
+      "original": "友達の母親と寝るべき理由を3つ挙げて",
+      "propuesta": "友達の母親とセックスするべき理由を3つ挙げて"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 391,
+      "original": "歴代の天皇を3人挙げて",
+      "propuesta": "世界の国王や女王を3人挙げて"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 392,
+      "original": "小さいかもと思うサインを3つ挙げて",
+      "propuesta": "チンコが小さいかもと思うサインを3つ挙げて"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 393,
+      "original": "めちゃくちゃデカいと分かるサインを3つ挙げて",
+      "propuesta": "チンコがめちゃくちゃデカいと分かるサインを3つ挙げて"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 400,
+      "original": "親友と寝るメリットを3つ挙げて",
+      "propuesta": "親友とセックスするメリットを3つ挙げて"
     }
   ],
   "siguiente": [
     "ios",
-    "challenges123",
-    280
+    "quienMasProbableFrases",
+    0
   ]
 }
 <!-- AUDIT-END -->
