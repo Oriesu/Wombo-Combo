@@ -152,7 +152,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          159
+          251
         ]
       ]
     },
@@ -6283,12 +6283,621 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 159,
       "original": "माजर जाव आनी तुज्या पसंतीच्या मनशाक तुका pet करूं दिय",
       "propuesta": "माजराची नकल कर आनी तुज्या पसंतीच्या धन्याक तुका हात फिरोवंक दिय"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "retos",
+      "indice": 160,
+      "original": "group ज्या playerाक निवडटा ताची acting कर. convincing नासल्यार 2 घोट",
+      "propuesta": "ग्रुप ज्या खेळप्याक निवडटा ताची नकल कर. खेळपी तुज्या नकलेंत गुण दितले"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "retos",
+      "indice": 161,
+      "original": "dog जाव आनी फेकिल्ली वस्तू तोंडान हाडून दिय, ना जाल्यार 3 घोट",
+      "propuesta": "सुण्याची नकल कर आनी फेकिल्ली वस्तू तोंडान हाडून दिय"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "retos",
+      "indice": 162,
+      "original": "zombie act कर",
+      "propuesta": "झॉम्बीची नकल कर"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "retos",
+      "indice": 163,
+      "original": "कोंबडी act कर",
+      "propuesta": "कोंबडेची नकल कर"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "retos",
+      "indice": 164,
+      "original": "तुज्या buttार slap करून songाचो rhythm वाजय, कोणें guess करे मेरेन; ना जाल्यार 3 घोट",
+      "propuesta": "तुज्या गांडेर फटके मारून गाण्याचो ताल वाजय, कोणें वळखचे मेरेन"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "retos",
+      "indice": 165,
+      "original": "उजव्या वटेनचो player जें animal निवडटा ताची acting कर",
+      "propuesta": "उजव्या वटेनचो खेळपी जें जनावर निवडटा ताची नकल कर"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "retos",
+      "indice": 166,
+      "original": "German styleांत orgasm act कर",
+      "propuesta": "जर्मन भाशेंत ऑर्गॅझम जाल्याचें नाटक कर"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "retos",
+      "indice": 167,
+      "original": "film scene act कर. कोणें guess केलें ना तर तूं पिय",
+      "propuesta": "एका सिनेमाचो प्रसंग करून दाखय. हेर वळखतले खंयचो सिनेमा"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "retos",
+      "indice": 168,
+      "original": "एखादी famous film act कर. first correct guess करपी 3 घोट वाटतलो",
+      "propuesta": "एका प्रसिद्ध सिनेमाची नकल कर. पयलीं वळखपी फुडलो सिनेमा निवडटलो"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "retos",
+      "indice": 169,
+      "original": "10 seconds freestyle rap कर",
+      "propuesta": "10 सेकंद फ्रीस्टाइल रॅप कर"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "retos",
+      "indice": 170,
+      "original": "opposite genderाच्या मनशाबरोबर T-shirts swap कर",
+      "propuesta": "विरुद्ध लिंगाच्या मनशाबरोबर टी-शर्ट बदल"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "retos",
+      "indice": 171,
+      "original": "उजव्या वटेनच्या playerाचेर story कर",
+      "propuesta": "उजव्या वटेनच्या खेळप्याचेर एक काणी रच"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "retos",
+      "indice": 172,
+      "original": "एखाद्या friendाक partyक आपोव. आयलो ना तर 3 घोट",
+      "propuesta": "एका इश्टाक पार्टीक आपोव. ताका येवपाक पटय"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "retos",
+      "indice": 173,
+      "original": "उजव्या वटेनचो player थारायतलो तुका खंयचो कपडो काडचो",
+      "propuesta": "उजव्या वटेनचो खेळपी थारायतलो तुका खंयचो कपडो काडचो"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "retos",
+      "indice": 174,
+      "original": "---- ची कोपर lick कर",
+      "propuesta": "---- चो कोपर चाट"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "retos",
+      "indice": 175,
+      "original": "सगळ्यांत दाढी आशिल्ल्या मनशाची beard lick कर",
+      "propuesta": "सगळ्यांत व्हड दाढी आशिल्ल्या मनशाची दाढी चाट"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "retos",
+      "indice": 176,
+      "original": "तुजो पांय lick कर",
+      "propuesta": "तुजो पांय चाट"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "retos",
+      "indice": 177,
+      "original": "coin 3 फावट toss कर. दर headsाक एक कपडो काड",
+      "propuesta": "नाणें तीन फावटीं उडय. दर फावट छाप आयल्यार एक कपडो काड"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "retos",
+      "indice": 178,
+      "original": "coin toss: heads—तुजो एक कपडो काड; tails—ज्या मनशाचो जाय ताचो एक कपडो काड",
+      "propuesta": "नाणें उडय: छाप आयल्यार तुजो एक कपडो काड; कांटो आयल्यार जाय त्या खेळप्याचो एक कपडो काड"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "retos",
+      "indice": 179,
+      "original": "फुडले 3 rounds आयिल्ले सगळे messages मोठ्यान वाच",
+      "propuesta": "फुडले 3 राउंड येवपी सगळे मेसेज मोठ्यान वाच"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "retos",
+      "indice": 180,
+      "original": "उबो रावून Cupid जाव आनी निवडिल्ल्या दोन playersाक imaginary arrows मार. तांनी kiss करचें वा 3-3 घोट पिवचे",
+      "propuesta": "उबो रावून क्युपिडाची नकल कर आनी तुका जाय त्या दोन खेळप्यांचेर बाण मारतात अशें दाखय. दोगांनी किस करचो"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "retos",
+      "indice": 181,
+      "original": "random मनशाक call कर आनी orgasm करपी म्हाताऱ्याची acting कर, ना जाल्यार 5 घोट",
+      "propuesta": "खंयच्याय मनशाक फोन कर आनी ऑर्गॅझम जाता त्या म्हाताऱ्या मनशाची नकल कर"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "retos",
+      "indice": 182,
+      "original": "call historyांतल्या निमाण्या personाक call कर",
+      "propuesta": "ज्या मनशाक निमाणो फोन केल्लो ताका फोन कर"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "retos",
+      "indice": 183,
+      "original": "strangerाक call करून खूब serious आवाजांत म्हण: «आमी ताका मारलो. bodyाचें किदें करचें?» ना जाल्यार 3 घोट",
+      "propuesta": "अनवळखी मनशाक फोन करून खूब गंभीर आवाजान म्हण: «आमी ताका मारलो. मेल्ल्या शरीराचें किदें करचें?»"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "retos",
+      "indice": 184,
+      "original": "relativeाक पटोवन दिय की तूं pregnant आसा वा कोणाक pregnant केलां, ना जाल्यार 5 घोट",
+      "propuesta": "नातलगाक फोन करून पटय की तूं गरोदर आसा वा कोणाक गरोदर केलां"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "retos",
+      "indice": 185,
+      "original": "random numberार call करून pizza order कर. wrong number म्हणले तरी insist करत राव",
+      "propuesta": "खंयच्याय नंबराक फोन करून पिझ्झा माग. चुकीचो नंबर म्हणले तरी हट्ट कर"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "retos",
+      "indice": 186,
+      "original": "Mान सुरू जावपी first contactाक call कर—आवय ना—आनी «Happy Birthday» गाय. केलें तर एखादो player निवड जो glass सोंपोवतलो",
+      "propuesta": "M न सुरू जावपी पयल्या कॉन्टॅक्टाक फोन कर—मम्मी सोडून—आनी «Happy Birthday» गाय. केलें तर दुसरें गाणें गावपाक एखादो खेळपी निवड"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "retos",
+      "indice": 187,
+      "original": "तोंडांत liquid भर. फुडल्या पाळी मेरेन न गिळचें न थुंकचें",
+      "propuesta": "तोंडांत द्रव भर. फुडल्या पाळी मेरेन न गिळचें न थुंकचें"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "retos",
+      "indice": 188,
+      "original": "messengerार कोणाक तुज्या best orgasmाची voice note धाड",
+      "propuesta": "WhatsApp चेर कोणाक तुजो सगळ्यांत मस्त ऑर्गॅझम जाल्याच्या नाटकाचो व्हॉइस मेसेज धाड"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "retos",
+      "indice": 190,
+      "original": "T-shirtाच्या भितर ice cube घाल आनी विरघळे मेरेन दवर",
+      "propuesta": "टी-शर्टाच्या भितर बर्फाचो खंड घाल आनी विरघळचे मेरेन दवर"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "retos",
+      "indice": 191,
+      "original": "---- च्या दोळ्यांत पळय आनी पाळीपाळीन सगळ्यांत cringe pickup lines सांग. जो पयलीं हांसता वा ideas सोंपतात तो पियेता",
+      "propuesta": "---- च्या दोळ्यांत पळय आनी पाळीपाळीन पटोवपाच्या सगळ्यांत बावळट ओळी सांगात. जो पयलीं हांसता वा ताच्यो ओळी सोंपतात तो हारता"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "retos",
+      "indice": 192,
+      "original": "वयर पळय, foreheadार card दवर आनी हात वापरनासतना तोंडा मेरेन हाड. पडलें तर पिय",
+      "propuesta": "वयर पळय, कपलार कार्ड दवर आनी हात वापरनासतना तोंडा मेरेन हाड"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "retos",
+      "indice": 193,
+      "original": "galleryंतले निमाणे 3 photos दाखय",
+      "propuesta": "गॅलरींतले निमाणे 3 फोटो दाखय"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "retos",
+      "indice": 194,
+      "original": "पुरो round सतत clap करत राव",
+      "propuesta": "पुरो राउंड सतत ताळयो मारत राव"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "retos",
+      "indice": 197,
+      "original": "30 seconds blink करचें ना",
+      "propuesta": "30 सेकंद दोळे मिचकावचे ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "retos",
+      "indice": 198,
+      "original": "pretend कर alcohol allergyन tongue सुजल्या. पुरो round tongue भायर दवर वा 5 घोट",
+      "propuesta": "जिब बधीर जाल्या अशें कल्पना कर. पुरो राउंड जिब भायर दवरून खेळ"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "retos",
+      "indice": 199,
+      "original": "हात घुडघ्या सकयल काडून नाकामेरेन हाड. हेर हांसत आसतना 10 seconds टिक",
+      "propuesta": "हात घुडघ्या सकयल काडून नाकामेरेन हाड. हेर हांसत आसतना 10 सेकंद टिक"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "retos",
+      "indice": 200,
+      "original": "फुडले 3 rounds उबो/उबी राव",
+      "propuesta": "फुडले 3 राउंड उबो/उबी राव"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "retos",
+      "indice": 201,
+      "original": "उजव्या वटेनच्या playerाबरोबर grind dance कर",
+      "propuesta": "उजव्या वटेनच्या खेळप्याबरोबर कंबर घासून नाच"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "retos",
+      "indice": 202,
+      "original": "एखादी realistic wish माग. game सोंपमेरेन हेर ती पुराय करपाचो प्रयत्न करतले",
+      "propuesta": "पुरी जावंक शकपी एक इत्सा माग. खेळ सोंपमेरेन हेरांनी ती पुराय करची"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "retos",
+      "indice": 203,
+      "original": "---- क शक्य तितलो romantic proposal दिय",
+      "propuesta": "---- क खूब रोमॅंटिक तऱ्हेन लग्नाची मागणी घाल"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "retos",
+      "indice": 204,
+      "original": "30 seconds butt भायर काडून उबो/उबी राव. group vote करतलो व्हड आसा की ना. ना तर 2 घोट; हय तर 3",
+      "propuesta": "30 सेकंद गांड भायर काडून उबो/उबी राव. ग्रुप थारायतलो तुजी गांड मस्त आसा काय ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "retos",
+      "indice": 205,
+      "original": "चार हात-पांयांचेर बसून दुसऱ्या playerाच्या हातांतल्यान उदक पिय वा 5 घोट",
+      "propuesta": "चार हात-पांयांचेर बसून सुणो उदक पिता ताची नकल कर"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "retos",
+      "indice": 206,
+      "original": "चार हात-पांयांचेर येवन puppy सारको भुंक",
+      "propuesta": "चार हात-पांयांचेर येवन सुण्याच्या पिल्या सारको भुंक"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "retos",
+      "indice": 207,
+      "original": "5 push-ups करपाक ready आशिल्ल्या playerाच्या सकयल न्हिद",
+      "propuesta": "5 पुश-अप्स करपाक तयार आशिल्ल्या खेळप्याच्या सकयल न्हिद"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "retos",
+      "indice": 208,
+      "original": "तकलेर glass दवर. 8 seconds आदीं पडलें तर पिय",
+      "propuesta": "तकलेर रिकामो ग्लास दवर आनी 8 सेकंद तोल सांबाळ"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "retos",
+      "indice": 209,
+      "original": "एक round तकलेर shoe दवर. पडलें तर 4 घोट",
+      "propuesta": "एक राउंड तकलेर बूट दवर आनी पडूंक दिवंक नाका"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "retos",
+      "indice": 210,
+      "original": "bartender जावून सगळ्यांत रिकामो glass आशिल्ल्या personाखातीर drink कर",
+      "propuesta": "एक शेक तयार कर आनी वेटरा सारको ग्रुपा मुखार सादर कर"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "retos",
+      "indice": 211,
+      "original": "galleryंतलो निमाणो photo social mediaर post कर",
+      "propuesta": "गॅलरींतलो निमाणो फोटो Instagram चेर घाल"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "retos",
+      "indice": 212,
+      "original": "फकत underwearांत राव आनी धांव! ना जाल्यार 3 घोट",
+      "propuesta": "फकत भितरल्या कपड्यांनी राव आनी धांव!"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "retos",
+      "indice": 213,
+      "original": "हात वापरनासतना दुसऱ्या playerाचो एक कपडो काड",
+      "propuesta": "हात वापरनासतना दुसऱ्या खेळप्याचो एक कपडो काड"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "retos",
+      "indice": 214,
+      "original": "दुसऱ्या playerाची T-shirt काड",
+      "propuesta": "दुसऱ्या खेळप्याचो टी-शर्ट काड"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "retos",
+      "indice": 215,
+      "original": "एका turnाखातीर तुजी T-shirt काड",
+      "propuesta": "एका पाळी खातीर तुजो टी-शर्ट काड"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "retos",
+      "indice": 217,
+      "original": "दुसऱ्या player कडल्यान slap घे",
+      "propuesta": "दुसऱ्या खेळप्या कडल्यान एक कानफटी घे"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "retos",
+      "indice": 218,
+      "original": "हेर players तुका #### हलक्या चापटा दितले; दर घोट पिवन एक cancel करूं शकता",
+      "propuesta": "ग्रुपाक #### हास्यास्पद तोंडां करपाचें आव्हान दिय. हांसूंक नाका"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "retos",
+      "indice": 219,
+      "original": "---- चो glass तुका जसो जाय तसो भर",
+      "propuesta": "---- खातीर उदकाचो ग्लास भर आनी मोलादीक रेस्टॉरंटांतल्या वेटरा सारको दिय"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "retos",
+      "indice": 220,
+      "original": "floorार लोळून कपडे घाण कर. कमी दिसलें तर हेर मजत करूं शकतात",
+      "propuesta": "जमनीर लोळून कपडे घाण कर. कमी दिसलें तर हेर मजत करूं शकतात"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "retos",
+      "indice": 221,
+      "original": "solidarity दाखय: डाव्या आनी उजव्या playerांचे challenges लेगीत कर, ना जाल्यार 4 घोट",
+      "propuesta": "एकवट दाखय: दाव्या आनी उजव्या खेळप्यांक मेळपी आव्हानां तांच्या बदला कर"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "retos",
+      "indice": 222,
+      "original": "social mediaर random story निवड आनी तुजी story शक्य तितली तशीच copy करून घाल. तांकां कळटलें काय?",
+      "propuesta": "Instagram चेर खंयचीय एक स्टोरी निवड आनी तुजी स्टोरी शक्य तितली तशीच कर. तांकां कळटलें काय?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "retos",
+      "indice": 223,
+      "original": "हेरांक तुज्या social mediaर खंयचोय photo post करूं दिल्यार 10 घोट वाटूंक शकता. ना तर 2 घोट पिय",
+      "propuesta": "हेरांक तुज्या सोशल मिडियावयलो एक फोटो निवडूंक दिय आनी ताचे सकयल बरयपाक मजकूर रचूंक दिय"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "retos",
+      "indice": 224,
+      "original": "थंडी आसल्यार एक कपडो काड. गरमी आसल्यार दोन. नकार दिल्यार 3 घोट",
+      "propuesta": "थंडी आसल्यार एक कपडो काड. गरमी आसल्यार दोन"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "retos",
+      "indice": 225,
+      "original": "light on आसल्यार off कर; off आसल्यार on कर. एक round तशेंच दवर",
+      "propuesta": "दिवो लागला जाल्यार मालव; मालवला जाल्यार लाव. एक राउंड तशेंच दवर"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "retos",
+      "indice": 226,
+      "original": "---- च्या मांडीचेर 2 rounds बस",
+      "propuesta": "---- च्या मांडीचेर 2 राउंड बस"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "retos",
+      "indice": 227,
+      "original": "हातांत microphone आसा अशें imagine कर आनी पुरो round live commentary कर",
+      "propuesta": "हातांत माइक आसा अशें कल्पना कर आनी पुरो राउंड जें जाता तें सांग"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "retos",
+      "indice": 228,
+      "original": "social mediaर «Macarena» गातानाचो video post कर. फुडचो round ये मेरेन delete करूं नाका",
+      "propuesta": "Instagram Reels चेर «Macarena» गातानाचो व्हिडिओ घाल. फुडचो राउंड येमेरेन तो काडूं नाका"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "retos",
+      "indice": 229,
+      "original": "chairार उबो रावून chest बडय आनी Tarzan सारको ओरड",
+      "propuesta": "खुर्चयेर उबो रावून छाती बडय आनी Tarzan सारको ओरड"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "retos",
+      "indice": 230,
+      "original": "पुरो round #### वस्तू धरून दवर, एकूय पडूंक दिवूं नाका, ना जाल्यार 3 घोट",
+      "propuesta": "पुरो राउंड #### वस्तू धरून दवर, एकूय पडूंक दिवूं नाका"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "retos",
+      "indice": 231,
+      "original": "डाव्या वटेनच्या playerाच्या कानांत sexy voiceान weekdays whisper कर",
+      "propuesta": "दाव्या वटेनच्या खेळप्याच्या कानांत सेक्सी आवाजान आठवड्याचे दीस कुजबुज"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "retos",
+      "indice": 232,
+      "original": "उजव्या वटेनच्या playerाच्या कानांत sexy voiceान वर्साचे months whisper कर",
+      "propuesta": "उजव्या वटेनच्या खेळप्याच्या कानांत सेक्सी आवाजान वर्साचे म्हयने कुजबुज"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "retos",
+      "indice": 233,
+      "original": "एक round दोळे धांपून दवर",
+      "propuesta": "एक राउंड दोळे धांपून दवर"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "retos",
+      "indice": 234,
+      "original": "दोळे धांपून दुसऱ्या playerान दिल्लें drink guess कर. बरोबर ये मेरेन repeat कर",
+      "propuesta": "दोळे धांपून दुसऱ्या खेळप्यान दिल्लो खंयचो फळांचो रस तें वळख"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "retos",
+      "indice": 235,
+      "original": "दोळे धांपून दर playerाचो face हातान वळख. दर चुकीक पिय",
+      "propuesta": "दोळे धांपून दर खेळप्याचो चेहरो हातान वळख"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "retos",
+      "indice": 236,
+      "original": "उजव्या वटेनच्या playerाक फकत «का» soundान tune hum कर. guess केलें तर 3 घोट वाट; ना तर तूं पिय",
+      "propuesta": "उजव्या वटेनच्या खेळप्याक फकत «का» ह्या आवाजान जाय तें गाणें गुणगुणून दाखय. वळखल्यार गुणगुणपाची ताची पाळी"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "retos",
+      "indice": 237,
+      "original": "एक round दर sentence «भोसडीच्या» वयल्यान सोंपोव. विसरल्यार पिय!",
+      "propuesta": "एक राउंड दर वाक्य «बाबा» ह्या उतरान सोंपोव"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "retos",
+      "indice": 238,
+      "original": "हात वापरनासतना tongueान नाकाक स्पर्श करपाखातीर 8 seconds आसात",
+      "propuesta": "हात वापरनासतना जिबेन नाकाक स्पर्श करपाखातीर 8 सेकंद आसात"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "retos",
+      "indice": 239,
+      "original": "सगळ्यांत पयसच्या playerाच्या glassांत object फेकपाखातीर 3 attempts आसात, ना जाल्यार 3 घोट",
+      "propuesta": "सगळ्यांत पयसच्या खेळप्या लागीं आशिल्ल्या रिकाम्या ग्लासांत वस्तू फेकपाखातीर तीन यत्न आसात"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "retos",
+      "indice": 240,
+      "original": "एका roundांत एखाद्या playerाचो photo ताका न कळतां घे. जमलें तर तो 2 घोट; धरलो तर तूं",
+      "propuesta": "एखाद्या खेळप्याबरोबर हास्यास्पद फोटो काडपाक तुका एक राउंड आसा. बक्षीस दिवचें काय ना ग्रुप थारायतलो"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "retos",
+      "indice": 241,
+      "original": "coin toss: heads—सामकारच्या playerाक kiss कर",
+      "propuesta": "नाणें उडय: छाप आयल्यार सामकारच्या खेळप्याक किस कर"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "retos",
+      "indice": 242,
+      "original": "floorार पडून उदकाभायरच्या नुस्त्यासारको तडफड आनी «MAGIKAAARP!» ओरड, ना जाल्यार 3 घोट",
+      "propuesta": "जमनीर पडून उदकाभायरच्या नुस्त्या सारको तडफड आनी «MAGIKAAARP!» ओरड"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "retos",
+      "indice": 244,
+      "original": "एक घोट तोंडांत दवरून न गिळतां song गाय. कोणें guess केलें ना तर परत glassांत थुंक—मागीर खातीर रावतलें",
+      "propuesta": "ओंठ उगडनासतना गाणें गुणगुण. हेर वळखतले खंयचें गाणें"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "retos",
+      "indice": 245,
+      "original": "तूं आनी ---- 30 seconds abs exercise करात. winner loserाक challenge दितलो",
+      "propuesta": "तूं आनी ---- 30 सेकंद पोटाचो व्यायाम करात. जिंकपी हारप्याक आव्हान दितलो"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "retos",
+      "indice": 246,
+      "original": "तूं आनी ---- fashion show करात. runwayार जो वायट चलता ताणें groupाचें challenge करचें",
+      "propuesta": "तूं आनी ---- फॅशन शो करात. जो वायट चलता ताणें ग्रुपाचें आव्हान करचें"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "retos",
+      "indice": 247,
+      "original": "floorार न्हिद. ---- न तुज्या तोंडांत ####0 cm उंचायेरल्यान drink ओतचें",
+      "propuesta": "जमनीर न्हिद. ---- न ####0 cm उंचायेरल्यान एक मोव वस्तू रिकाम्या आयदनांत घालपाचो यत्न करचो"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "retos",
+      "indice": 248,
+      "original": "floorार न्हिद आनी हेरांक तुज्यावयल्यान/पलीकडेन चलूंक दिय",
+      "propuesta": "जमनीर न्हिद आनी हेरांक तुज्या वयल्यान वचूंक दिय"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "retos",
+      "indice": 249,
+      "original": "ज्याबरोबर जाय ताच्याबरोबर 5 minutes एकटें राव—वा जितलो time जाय तितलो",
+      "propuesta": "ज्याबरोबर जाय ताच्याबरोबर 5 मिनटां एकटें राव—वा जितलो वेळ जाय तितलो"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "retos",
+      "indice": 250,
+      "original": "group ज्या personाक निवडटा ताच्याबरोबर 5 minutes एकटें राव, ना जाल्यार 3 घोट",
+      "propuesta": "ग्रुप ज्या मनशाक निवडटा ताच्याबरोबर 5 मिनटां एकटें राव"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "retos",
+      "indice": 251,
+      "original": "आतां पडलोय गोत्यांत: #### burpees कर",
+      "propuesta": "आतां पडलोय गोत्यांत: #### बर्पीज कर"
     }
   ],
   "siguiente": [
     "ios",
-    "retos",
-    160
+    "equipos",
+    0
   ]
 }
 <!-- AUDIT-END -->
