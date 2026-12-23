@@ -120,6 +120,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           133
         ]
+      ],
+      "preferencias": [
+        [
+          0,
+          145
+        ]
       ]
     },
     "non_ios": {}
@@ -3827,11 +3833,963 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 133,
       "original": "Gara wa ex hpang bai wa na?",
       "propuesta": "Gara wa moi tsawra lai wa sai wa hte bai rau nga na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 0,
+      "original": "Shata 3 laman cold water hte sha shower lu na, shing n rai hpang na nang like ai person 3 gaw nang hpe reject galaw na?",
+      "propuesta": "Ning masum na gumhpro shaning hta hka chik hte sha hka su na, shing n rai hpang na nang tsawra ai masha masum gaw nang hpe n hkap na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 1,
+      "original": "Public pool a hka lu na, shing n rai garbage kaw na croissant sha na?",
+      "propuesta": "Masha yawng hka shang ai hka nawng a hka lu na, shing n rai hpan hkyak ai shara kaw na croissant sha na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 2,
+      "original": "Hairy belly button kaw na shot lu na, shing n rai wa n nga ai person hte tongue kiss galaw na?",
+      "propuesta": "Hpun law ai gumbyin kaw na shot lu na, shing n rai wa n nga ai masha hte shinglet hte chyup na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 3,
+      "original": "Sneeze galaw ai lang shagu na sex galai wa na, shing n rai baby hte old person hpe n hkyen lu na?",
+      "propuesta": "Hachyi ai lang shagu na la num hkrang galai wa na, shing n rai kasha kaji hte cupcake hpe n hkyen lu na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 4,
+      "original": "Always slide hku sa na, shing n rai crawl hku sa na?",
+      "propuesta": "Shani shagu lagaw shalai ai hku sha hkawm sa lu na, shing n rai lagaw lata hte sha hkawm lu na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 5,
+      "original": "Ning langai porridge sha sha na, shing n rai shata 3 hta shani shagu lagaw toe hpe furniture hta hkrum na?",
+      "propuesta": "Ning langai shat pyen sha na, shing n rai shata 3 hta shani shagu lagaw nhtau kaji hpe nta hpan hte hkrum na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 6,
+      "original": "Life yawng salad sha sha na, shing n rai langai lang human meat sha na?",
+      "propuesta": "Asak hkrung ai tup salad sha sha na, shing n rai langai lang masha a shan sha na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 7,
+      "original": "Na pet hpe sha na, shing n rai shi nang hpe sha na?",
+      "propuesta": "Na nta kaw rawt jaw ai dusat hpe sha na, shing n rai shi nang hpe sha na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 8,
+      "original": "Ga nsen hte song always hkawn rai tim ga hkrak n hkawn ai wa hte nga na, shing n rai cook gra like rai tim gra bad hku shat gap ai wa hte?",
+      "propuesta": "Mahkawn n kaja hku n hkring ai wa hte rau nga na, shing n rai shat gap ai hpe grai ra tim grai n kaja hku gap ai wa hte nga na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 9,
+      "original": "Wa mi «Gara de sa nga?» ngu san hte immediately orgasm byin na, shing n rai wedding hit song na ai lang shagu vomit galaw na?",
+      "propuesta": "Wa mi «Gara de sa nga?» ngu san ai lang shagu orgasm byin na, shing n rai Shakira mahkawn na ai lang shagu na hkum hta n-gup kaw na lusha hkru kau na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 10,
+      "original": "Na partner n cheat tim cheat nga ai ngu nang myit na, shing n rai shi cheat tim nang hpa ten mung n chye na?",
+      "propuesta": "Na tsawra ai wa kaga hte makoi sex n galaw tim galaw nga ai ngu myit na, shing n rai shi galaw tim nang hpa ten mung n chye na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 11,
+      "original": "Na ex a old photo hpe accidentally like galaw na, shing n rai work Telegram group hta nude photo hpe wrong hku send na?",
+      "propuesta": "Moi nang hte tsawra lai wa sai wa a sumla asan hpe n myit ai hku ra ai masat jaw na, shing n rai bungli Telegram hpungde hkum bu n bu ai sumla shut nna jaw na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 12,
+      "original": "Homeless person a hair hpe na wa hte raw na, shing n rai cocaine hkai sai gorilla gaw full force hte nang hpe masturbate galaw ya na?",
+      "propuesta": "Nta n nga ai masha a hkum hpun hpe na wa hte raw na, shing n rai cocaine hkai sai gorilla gaw n-gun yawng hte nang hpe masturbate galaw ya na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 13,
+      "original": "Na hpa hku shang ai n chye ai car trunk hta rawt na, shing n rai na car trunk hpaw nna wa mi kata yup nga ai hpe mu na?",
+      "propuesta": "Hpa hku shang ai n chye ai mawda hpang kata kaw rawt na, shing n rai na mawda hpang hpaw nna masha langai kata yup nga ai hpe mu na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 14,
+      "original": "Rain hkrum hte melt wa na, shing n rai dog ni hpe gra tasty hku mu shangun na?",
+      "propuesta": "Marang hkrum hte shalai mat na, shing n rai gwi ni nang hpe grai sha pyaw ai zawn mu na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 15,
+      "original": "Dominant rai na, shing n rai submissive rai na?",
+      "propuesta": "Kaga wa hpe uphkang na, shing n rai kaga wa a ga madat na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 16,
+      "original": "Connection hte lu ai salary kaja job hta yawng nang hpe n tsaw ra na, shing n rai kasha ni hpe rescue galaw nna salary yawm hku work tim wa mi mung n value na?",
+      "propuesta": "Chye ai masha ni majaw gumhpraw law lu ai bungli lu nna yawng nang hpe n tsawra na, shing n rai kasha ni hpe hkye la nna gumhpraw grai yawm lu ai bungli galaw tim kadai mung nang hpe n chye na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 17,
+      "original": "Ning langai constipation, shing n rai ning langai diarrhea?",
+      "propuesta": "Ning langai shat hprawng n lu na, shing n rai ning langai hpa law na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 18,
+      "original": "World Cup final hta deciding penalty miss na, shing n rai shani shagu kasha ni hpe «Santa Claus gaw na nu-wa ni rai» ngu tsun ai job galaw na?",
+      "propuesta": "World Cup final kaw hpang jahtum penalty hpe shut na, shing n rai shani shagu ma kaji ni hpe «Santa Claus gaw teng n rai» ngu tsun ai bungli galaw na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 20,
+      "original": "$50,000 win na, shing n rai na best friend $1 million win na?",
+      "propuesta": "250 000 000 kyat lu na, shing n rai na grau tsawra ai manang 5 000 000 000 kyat lu na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 21,
+      "original": "Lottery win na, shing n rai na biggest enemy gaw tinang a gumhpraw yawng sum na?",
+      "propuesta": "Lottery awng na, shing n rai na grau n tsawra ai wa gaw tinang a gumhpraw yawng sum na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 22,
+      "original": "Orgasm shagu «Waka Waka» ngu shout galaw na, shing n rai Shakira song na ai lang shagu orgasm byin na?",
+      "propuesta": "Orgasm byin ai lang shagu «Waka Waka» ngu kaw na, shing n rai Shakira mahkawn na ai lang shagu orgasm byin na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 23,
+      "original": "Mickey Mouse nsen hte ga tsun na, shing n rai na thought ni hpe 50-year-old heavy-smoking truck driver nsen hte na na?",
+      "propuesta": "Mickey Mouse nsen hte ga tsun na, shing n rai na myit ni hpe hka shangun ai 50 ning shang sai mawda kaba shawng ai wa a nsen hte na na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 24,
+      "original": "School exam yawng bai sit na, shing n rai pandemic lockdown hpe shawng kaw na bai hkrum na?",
+      "propuesta": "Jawng kaba na laika chyam ai lam yawng bai chyam na, shing n rai COVID-19 aten nta kaw shada da ai hpe shawng lani kaw na bai hkrum na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 26,
+      "original": "Week shagu dentist sa na, shing n rai shata shagu proctologist sa na?",
+      "propuesta": "Laban shagu wa machyi lam sara kaw sa na, shing n rai shata shagu dang machyi lam sara kaw sa na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 27,
+      "original": "Na mying Adolf Hitler rai na, shing n rai shi a face hte moustache nga na?",
+      "propuesta": "Na mying Adolf Hitler rai na, shing n rai shi a man hkrang hte n-gup sum hpun mung nga na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 28,
+      "original": "40 ning hta friend ni hta gumhpraw gra yawm lu na, shing n rai gra law lu tim shanhte hpe ning langai hta langai lang sha mu na?",
+      "propuesta": "40 ning hta na manang ni yawng hta gumhpraw grai yawm lu na, shing n rai grai law lu tim shanhte hpe ning langai kaw langai lang sha mu na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 29,
+      "original": "Always hour langai shawng du na, shing n rai always hour langai hpang du na?",
+      "propuesta": "Aten shagu hkying langai shawng du na, shing n rai aten shagu hkying langai hpang du na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 30,
+      "original": "Orgasm shagu hkra hkra na, shing n rai hkra ai lang shagu orgasm byin na?",
+      "propuesta": "Orgasm byin ai lang shagu hkrap na, shing n rai hkrap ai lang shagu orgasm byin na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 31,
+      "original": "Chihuahua size bull 50 hte fight na, shing n rai bull size chihuahua langai hte?",
+      "propuesta": "Chihuahua kaji hkrang ai nga la 50 hte gasat na, shing n rai nga la hkrang ai chihuahua langai hte gasat na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 32,
+      "original": "World a hpang jahtum panda ni hpe sat nna wa mi mung n chye na, shing n rai na boss shani shagu coworker ni a shawng nang hpe humiliate galaw na?",
+      "propuesta": "Mungkan na hpang jahtum panda ni hpe sat nna kadai mung n chye na, shing n rai na bungli up ai wa shani shagu rau bungli galaw ai masha ni a shawng nang hpe kaya jaw na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 33,
+      "original": "N-gup kaw na urine pru na, shing n rai anus kaw na sha na?",
+      "propuesta": "N-gup kaw na chyaw hka pru na, shing n rai dang hku kaw na sha na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 34,
+      "original": "Grape size hpan hpe pee out galaw na, shing n rai pineapple size hpan hpe poop out galaw na?",
+      "propuesta": "Grape si langai hpe chyaw hka hte pru na, shing n rai pineapple si langai hpe shat hprawng hte pru na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 35,
+      "original": "Hkrung ai lang shagu na hkum hta pee pru na, shing n rai hkrit ai lang shagu pants hta shit galaw na?",
+      "propuesta": "Ngwi ai lang shagu na hkum hta chyaw hka pru na, shing n rai hkrit ai lang shagu labu hta shat hprawng na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 36,
+      "original": "Height 1.30 m rai na, shing n rai 2.40 m rai na?",
+      "propuesta": "Hkum galu 1.30 m rai na, shing n rai 2.40 m rai na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 37,
+      "original": "Virgin hku si na, shing n rai si na shawng shani langai first sex galaw nna life yawng waste sai ngu chye na?",
+      "propuesta": "Sex n galaw yu shi ai hku si na, shing n rai si na shawng shani langai shawng lang sex galaw nna asak tup aten sum sai ngu chye na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 38,
+      "original": "Pain hte si tim yawng nang peaceful hku si sai ngu myit na, shing n rai peaceful hku si tim yawng nang gra suffer sai ngu myit na?",
+      "propuesta": "Machyi hkam nna si tim yawng nang simsa hku si sai ngu myit na, shing n rai simsa hku si tim yawng nang grai machyi hkam sha sai ngu myit na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 39,
+      "original": "Rich hku shangai nna 50 ning hta yawng sum na, shing n rai poor hku shangai nna 50 ning hta lottery win na?",
+      "propuesta": "Sut masa kaba ai nta kaw shangai nna 50 ning hta yawng sum na, shing n rai gumhpraw n nga ai nta kaw shangai nna 50 ning hta lottery awng na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 40,
+      "original": "Life hpe battery ra ai: 4-hour charge, shing n rai unlimited charge rai tim life 50 ning sha?",
+      "propuesta": "Asak hkrung na battery ra ai: hkying 4 sha hkam na battery, shing n rai hpa ten mung n ngut ai battery rai tim 50 ning sha nga lu na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 41,
+      "original": "Hpa ten mung shower n lu na, shing n rai hpa ten mung masturbate n galaw na?",
+      "propuesta": "Hpa ten mung bai hka n su na, shing n rai hpa ten mung masturbate n galaw na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 42,
+      "original": "Shata langai hpun palaw n galai na, shing n rai shata langai shower n lu na?",
+      "propuesta": "Shata langai bu hpun n galai na, shing n rai shata langai hka n su na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 43,
+      "original": "Wa mi nang hpe lie tsun ai hpe hpa ten mung n chye na, shing n rai always chye tim yawng nang hpe lie gra law tsun na?",
+      "propuesta": "Wa mi nang hpe ga masu tsun ai hpe hpa ten mung n chye na, shing n rai aten shagu chye tim yawng nang hpe grai law ga masu tsun na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 44,
+      "original": "Elbow hpe n hkawt lu na, shing n rai shani shagu Nazi salute galaw ra na?",
+      "propuesta": "Lata hkum hkyen hpe n hkawt lu na, shing n rai masha ni hte hkrum yang aten shagu Nazi salute jaw ra na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 46,
+      "original": "Hpa ten mung bai hunger n byin na, shing n rai taste sense hpe lose galaw na?",
+      "propuesta": "Hpa ten mung bai masha n tsawra na, shing n rai lusha hpe hkam sha n chye na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 47,
+      "original": "Hpa ten mung vacation n sa na, shing n rai morning shagu Fidel Castro speech hour langai na na?",
+      "propuesta": "Hpa ten mung nhtoi hkring na shara kaga de n sa na, shing n rai shani hkying shagu Fidel Castro a hkying langai na ga tsun hpe na na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 48,
+      "original": "Alcohol hpa ten mung bai n lu na, shing n rai life yawng job interview shagu drunk hku sa na?",
+      "propuesta": "Charu hpa ten mung bai n lu na, shing n rai asak tup bungli lu na ga san ga htai shagu charu nang nna sa na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 49,
+      "original": "Shower lu ai hpang hour 3 sha ngut jang smell pru na, shing n rai public hta sha shower lu mai na?",
+      "propuesta": "Hka su ngut ai hpang hkying 3 sha ngut jang nam hpu pru na, shing n rai masha ni a shawng kaw sha hka su mai na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 50,
+      "original": "Ning langai war hta nga na, shing n rai ning langai prison hta nga na?",
+      "propuesta": "Ning langai majan kaw nga na, shing n rai ning langai hkring hku kaw nga na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 52,
+      "original": "Drug-use place hta syringe hpe lagaw hkrum na, shing n rai week langai abandoned house hta stranger ni hte nga na?",
+      "propuesta": "Crack hpan ni kaw nga ai syringe hpe lagaw hkrum na, shing n rai laban langai masha ni mahku n lu ai hku shang nga ai nta kaw nga na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 53,
+      "original": "Minit shi laman hkying hkum 8 yup nna, \"Ngai gaw toaster langai mi re!\" hpang na minit sumshi tup n hkring n sa yup ra ai, shing nrai galoi mung yup n ra ai, raitim shani shagu hkying hkum lahkawng tup mannequin zawn n shamu n shamawt ai sha yup ra ai kun?",
+      "propuesta": "Minit 10 kata hkying 8 yup nna rawt yang minit 30 tup «Ngai gaw toaster langai re!» ngu kaw ra na, shing n rai hpa ten mung yup n ra tim shani shagu hkying 2 tup mannequin zawn n shamu n shamawt ai hku yap ra na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 54,
+      "original": "Nang ra sharawng ai aten hta n mu lu ai wa tai wa lu ai raitim, na a hpun palawng ni hpe naw mu lu ai, shing nrai bunghku ni hpe lai nna hkawm sa lu ai raitim, dai hku galaw ai shaloi alarm nsen shapraw lu ai kun?",
+      "propuesta": "Nang mayu ai ten nang hpe n mu lu ai wa tai wa lu ai, raitim na bu hpun ni hpe naw mu lu ai, shing n rai bunghku ni lai hkawm sa lu ai raitim lang shagu alarm nsen pru na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 55,
+      "original": "Lani mi hta kalang minit kru daram aten hpe bai nhtang wa lu ai, raitim, hpang na hkying hkum 24 tup gwi langai mi nang hpe hkan shachyut ai, shing nrai, lani mi hta minit kru daram aten hpe jahkring kau lu ai, raitim dai hku galaw let, kara n rawng ai sha ngam nga ai kun?",
+      "propuesta": "Shani langai kaw langai lang minit 5 eten hpe bai nhtang wa lu ai, raitim hpang na hkying 24 tup u yi langai nang hpe hkan na, shing n rai shani shagu minit 5 aten jahkring kau lu ai raitim dai hku galaw ai lang shagu hkum hpun yawng sum na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 56,
+      "original": "Nbungli jawn lu ai, raitim, hkawm sa ai masha langai a lawan ai hku sha, shing nrai, teleport galaw lu ai, raitim, galoi mung gwi zawn bu hpun nna dan dawng nga ai kun?",
+      "propuesta": "Nbungli jawn lu ai raitim hkawm sa ai masha a lawan hte sha, shing n rai gara shara de mung ahkyak du lu ai raitim aten shagu u zawn bu hpun nna du na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 57,
+      "original": "Nang nta langai mi de shang shagu circus mahkawn ni dum ai (sh) nang pru wa shagu dai shara kaw nga ai masha yawng gaw myit simsa ai hte lata hput di ai kun?",
+      "propuesta": "Nang hkrung langai de shang ai lang shagu circus mahkawn dum na, shing n rai nang pru wa ai lang shagu dai shara kaw nga ai masha yawng myit simsa nna lata hput di na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 58,
+      "original": "Nang n-gup n-gu shagu na a palawng hkrat mat ai (sh) nang n-gup n-gu shagu bainam zawn jahtau ai ngu ai kun?",
+      "propuesta": "Nang hachyi ai lang shagu na labu hkrat mat na, shing n rai nang n-gup hpaw nna hkum htang ai lang shagu bainam zawn kaw na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 59,
+      "original": "Na favorite national football team goal hta beside person nang hpe hit na, shing n rai na team World Cup hpa ten mung n shang lu ai world hta nga na?",
+      "propuesta": "Na mungdan baw ginsup tarbaɛt goal bang ai lang shagu n kau dik ai masha nang hpe myi hpe adup na, shing n rai Messi gaw France kaw shangai nna France 2022 World Cup awng ai mungkan hta nga na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 60,
+      "original": "Na Telegram message shagu a copy partner hpang du na, shing n rai hamster langai gaw shani shagu na mood hpe control galaw na?",
+      "propuesta": "Na Telegram laika shagu a copy na tsawra ai wa hpang du na, shing n rai hamster langai gaw shani shagu nang hpe nhtoi kaja shing n rai n kaja lu na hpe lata na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 61,
+      "original": "Nta kaw na pru ai lang shagu dance parade hta nang hpe bang na, shing n rai morning shagu loud wedding music hte wake-up rai na?",
+      "propuesta": "Nta kaw na pru ai lang shagu n chye ai masha ni nang hpe conga htawt ai hpung kaw bang na, shing n rai shani hkying shagu «YMCA» mahkawn hte rawt na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 62,
+      "original": "Na boss toilet sa ai lang shagu shi hte rau shang na, shing n rai sumo fight hpang shi a diaper galai ya na?",
+      "propuesta": "Na bungli up ai wa toilet sa ai lang shagu shi hte rau shang nna ga tsun ra na, shing n rai sumo gasat ai hpang shi a diaper galai ya na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 63,
+      "original": "Ning langai laman nang lu ai voice message shagu 10 minutes hta grau rai na, shing n rai week shagu ex hpe new partner hte photo hta mu na?",
+      "propuesta": "Ning langai tup nang lu ai nsen laika shagu minit 10 hta grau rai na, shing n rai laban shagu moi nang hte tsawra ai wa shi a tsawra ai wa nnan hte sumla kaw mu na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 64,
+      "original": "Hpang na president religious extremist rai na, shing n rai national football team hpa ten mung World Cup n du lu na?",
+      "propuesta": "Na mungdan hpang na du gaw hpung lam hta grai hkam ai wa rai na, shing n rai mungdan a baw ginsup tarbaɛt hpa ten mung World Cup n du lu na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 65,
+      "original": "Entertainment gaw teleshopping sha rai na, shing n rai public place shagu hta heavy metal full volume hte always na na?",
+      "propuesta": "Mungkan ting kaw TV hta hpan dut ai mahkawn sha yu lu na, shing n rai masha yawng nga ai shara shagu heavy metal mahkawn nsen grau kaba hte na na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 66,
+      "original": "Na suitcase hta drug 20 kg mu na, shing n rai na car trunk hta dead body mu na?",
+      "propuesta": "Na hpan hkum hta drug 20 kg mu na, shing n rai na mawda hpang kata kaw si ai masha hkum mu na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 67,
+      "original": "«Stupid rai ai» ngu rumor spread na, shing n rai «sex gra bad galaw ai» ngu rumor spread na?",
+      "propuesta": "Yawng nang hpe hpa mung n chye ai ngu kam na, shing n rai yawng nang hpe sex grai n kaja galaw ai ngu kam na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 68,
+      "original": "National art museum hta na love-life yawng a exhibition hpaw na, shing n rai shata langai garbage truck hta yup na?",
+      "propuesta": "Mungdan a sumla madun ai nta kaba gaw na tsawra lam yawng hpe madun na, shing n rai shata langai hpan hkyak hpai ai mawda kaba kata kaw yup na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 69,
+      "original": "Always slowest line hpe lata na, shing n rai toilet gra ra ai ten toilet always occupied rai na?",
+      "propuesta": "Aten shagu grau n lawan ai lam shing n rai masha ni htum nga ai shara hpe lata na, shing n rai toilet grai ra ai ten aten shagu kaga wa nga na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 70,
+      "original": "Hka sha lu mai na, shing n rai lu ai drink shagu hta urine drop langai nga na?",
+      "propuesta": "Hka sha lu mai na, shing n rai lu ai hpan shagu chyaw hka ta langai nga na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 71,
+      "original": "Shark attack hta pool noodle sha hte defend na, shing n rai bear attack hta water balloon sha hte?",
+      "propuesta": "Shark nang hpe hkap ai aten hka nawng ginsup hpan nem sha hte hkum hkang na, shing n rai sap nang hpe hkap ai ten hka bang ai balloon ni sha hte hkum hkang na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 72,
+      "original": "Wa mi nang hpe pee galaw na, shing n rai nang hpe vomit galaw na?",
+      "propuesta": "Masha langai na hkum hta chyaw hka chya na, shing n rai na hkum hta lusha hkru kau na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 73,
+      "original": "Work hpang shani shagu na partner hour langai lecture jaw na, shing n rai oral sex shagu pain hte bad rai na?",
+      "propuesta": "Bungli ngut hpang shani shagu na tsawra ai wa nang hpe dung shangun nna n pyaw ai lam law law tsun na, shing n rai n-gup hte sex galaw ai lang shagu machyi hkra n kaja na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 75,
+      "original": "Yawng Earth flat ngu believe na, shing n rai yawng n-gup hpaw nna food chew na?",
+      "propuesta": "Yawng mungkan gaw pa ai ngu kam na, shing n rai yawng n-gup hpaw nna lusha sha na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 76,
+      "original": "Poop galaw ai lang shagu Telegram contact yawng hpe notification du na, shing n rai sex galaw ai lang shagu?",
+      "propuesta": "Shat hprawng ai lang shagu Telegram kaw nang chye ai masha yawng hpe laika du na, shing n rai sex galaw ai lang shagu du na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 77,
+      "original": "Na nu gaw main character nang rai ai erotic story ni ka na, shing n rai in-law ni a living room hta na nude portrait da na?",
+      "propuesta": "Na nu gaw nang hpe kaba masha hku bang nna sex lam labau ni ka na, shing n rai mayu ni a shat sha ai hkrung kaw na bu n bu ai sumla da na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 78,
+      "original": "Na nu nang hpe rope hte leash galaw na, shing n rai shani shagu lata hte hpawt la na?",
+      "propuesta": "Na nu nang hpe hkring hte hkrit nna hkawm na, shing n rai aten shagu lata hte hpawt la na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 79,
+      "original": "Na new boss gaw nang hpe n tsaw ra ai ex rai na, shing n rai school hta nang hpe bully galaw sai hte ya mung n tsaw ra ai wa rai na?",
+      "propuesta": "Na bungli up ai wa nnan gaw nang hpe n tsawra ai moi tsawra ai wa rai na, shing n rai jawng kaw nang shagu hkap ai wa nnan gaw ya mung nang hpe n tsawra ai wa rai na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 80,
+      "original": "Na partner sex aten hkra na, shing n rai nang hpe gra insult galaw na?",
+      "propuesta": "Na tsawra ai wa sex aten hkrap na, shing n rai nang hpe grai hkum hkum tsun na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 81,
+      "original": "Na partner best friend hte yup na, shing n rai na relative langai hte?",
+      "propuesta": "Na tsawra ai wa na grau tsawra ai manang hte sex galaw na, shing n rai na nta masha langai hte sex galaw na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 82,
+      "original": "Na partner nang hpe tinang a same sex person a matu kau na, shing n rai opposite sex person a matu?",
+      "propuesta": "Na tsawra ai wa nang hpe shi hte la num bung ai wa majaw kau na, shing n rai shi hte la num n bung ai wa majaw kau na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 83,
+      "original": "Na partner public hta always nang hpe «my little animal» ngu shaga na, shing n rai na voodoo doll hpe da nna fight aten jai na?",
+      "propuesta": "Na tsawra ai wa masha ni a shawng kav aten shagu nang hpe «Nye tsawra ai ma kaji» ngu shaga na, shing n rai nang zawn hkum hkrang ai voodoo doll da nna ga law ai aten jai lang na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 84,
+      "original": "Na partner sex shagu na baw hta bag hpun na, shing n rai finish hpang «performance review» jaw na?",
+      "propuesta": "Na tsawra ai wa sex galaw ai lang shagu na baw hta hkumhprawng hpun na, shing n rai ngut ai lang shagu na galaw lam hpe masat jaw na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 85,
+      "original": "Na partner ex a mying tattoo nga nna n remove mayu na, shing n rai nang hpe mung tinang a mying tattoo galaw shangun na?",
+      "propuesta": "Na tsawra ai wa moi tsawra lai wa sai wa a mying tattoo nga nna n dat kau mayu na, shing n rai nang hpe shi a mying tattoo galaw shangun na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 86,
+      "original": "Na partner hta shi tsaw ra ai lover langai nga na, shing n rai n tsaw ra ai lover gra law nga na?",
+      "propuesta": "Na tsawra ai wa kaw shi tsawra ai makoi wa langai nga na, shing n rai n tsawra ai makoi wa grai law law nga na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 87,
+      "original": "Nang hkum nan a sumla hpe lani mi hta masum lang sat na matu shakut na hpe ra sharawng na kun, shing nrai, nang hkum nan testicular torsion hpe hkam sha na hpe ra sharawng na kun?",
+      "propuesta": "Nang a awngla gaw nang hpe shani masum lang sat na matu shakut na, shing n rai testicular torsion hkam sha na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 88,
+      "original": "Fart galaw ai ten car horn nsen pru na, shing n rai pee galaw ai ten Tarzan zawn shout galaw na?",
+      "propuesta": "Fart galaw ai ten mawda horn nsen pru na, shing n rai chyaw hka chya ai ten Tarzan zawn kaw na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 89,
+      "original": "In-law langai nang hpe gra n tsaw ra na, shing n rai nang hpe gra sexual attraction nga nna hkrak mu na?",
+      "propuesta": "Mayu langai nang hpe grai n tsawra na, shing n rai nang hte sex grai galaw mayu nga nna hkrak madun na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 90,
+      "original": "Na ex a kasha hku bai shangai na, shing n rai world a happiest dog rai na?",
+      "propuesta": "Moi nang hte tsawra lai wa sai wa a kasha hku bai shangai na, shing n rai mungkan a grau pyaw ai gwi tai na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 91,
+      "original": "Na nu-wa ni sex galaw na time hpe nang chye na, shing n rai shanhte na sex time hpe chye na?",
+      "propuesta": "Na nu-wa ni sex galaw ai aten shagu nang chye na, shing n rai nang sex galaw ai aten shagu shanhte chye na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 93,
+      "original": "Yawng a thought hpe read lu na, shing n rai yawng na thought hpe chye na?",
+      "propuesta": "Yawng a myit ni hpe chye lu na, shing n rai yawng na myit ni hpe chye na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 94,
+      "original": "Gra attractive n rai tim clean hte car nga ai neighbor hte dating galaw na, shing n rai na life-love hpe mu na bus lahkawng, metro hte train galai sa na?",
+      "propuesta": "Grai n tsawm ai raitim hka su ai hte mawda nga ai n kau na nta masha hte tsawra lam nga na, shing n rai na asak tup tsawra ai wa hpe hkrum na bus lahkawng, metro hte train galai sa ra na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 96,
+      "original": "Toilet shang ai lang shagu wa mi yu nga zawn hkrum na, shing n rai masturbate galaw ai lang shagu?",
+      "propuesta": "Toilet shang ai lang shagu masha langai yu nga ai zawn hkrum na, shing n rai masturbate galaw ai lang shagu?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 97,
+      "original": "Social media hta mistake langai majaw «cancel» rai na, shing n rai hpa ten mung oral sex n galaw na?",
+      "propuesta": "Internet hta shut nna masha yawng nang hpe n ra shangun na, shing n rai hpa ten mung kaga wa nang hpe n-gup hte sex n galaw ya na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 98,
+      "original": "Kind billionaire a slave rai na, shing n rai gra bad person a partner rai na?",
+      "propuesta": "Myit kaja ai millionaire a mayam rai na, shing n rai grai n kaja ai masha a tsawra ai wa rai na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 99,
+      "original": "Unfaithful rai nna wa mi mung n chye na, shing n rai faithful rai tim yawng n faithful ngu myit na?",
+      "propuesta": "Teng ai hku gam n kaja la wa ai wa rai tim kadai mung n chye na, shing n rai gam n kaja n la wa tim yawng nang hpe dai hku myit na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 100,
+      "original": "Invisible rai na, shing n rai fly lu na?",
+      "propuesta": "Kadai mung nang hpe n mu lu na, shing n rai nbungli jawn lu na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 101,
+      "original": "Anti-vaccine campaign a face rai na, shing n rai climate-change denial campaign a face rai na?",
+      "propuesta": "Hkamja tsi n hkap ging ai ngu shadum ai hpung a man rai na, shing n rai mungkan a namgalai lam n nga ngu tsun ai hpung a man rai na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 102,
+      "original": "Work hta yawng nang hpe n tsaw ra tim promotion always lu na, shing n rai yawng nang hpe tsaw ra tim promotion hpa ten mung n lu na?",
+      "propuesta": "Bungli kaw yawng nang hpe n tsawra tim aten shagu hkangai lu na, shing n rai yawng nang hpe tsawra tim hkangai hpa ten mung n lu na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 103,
+      "original": "Na career hta average rai na, shing n rai bed hta average rai na?",
+      "propuesta": "Na bungli kaw n kaja n n kaja rai na, shing n rai yup hkum kaw n kaja n n kaja rai na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 104,
+      "original": "Racist rai na, shing n rai homophobic rai na?",
+      "propuesta": "Amyu kaga ni hpe n ra ai wa rai na, shing n rai la num bung ai wa hte tsawra ai ni hpe n ra ai wa rai na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 105,
+      "original": "Drug majaw life hkyek sai great musician rai na, shing n rai health kaja rai tim ordinary musician rai na?",
+      "propuesta": "Drug majaw asak lam hkyek mat sai mahkawn sara kaba rai na, shing n rai hkamja kaja ai mahkawn sara amyu amyu rai na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 106,
+      "original": "Cult guru rai na, shing n rai drug cartel boss rai na? Na answer hpe explain galaw u",
+      "propuesta": "Ga masu hpung a du rai na, shing n rai drug dut ai hpung a du rai na? Hpa majaw hpe tsun dan u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 107,
+      "original": "Suppository rai na, shing n rai toilet brush rai na?",
+      "propuesta": "Dang hku hta bang na tsi rai na, shing n rai toilet shatsawm ai brush rai na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 108,
+      "original": "Happy homeless hku nga na, shing n rai Hitler rai nna suicide n galaw shi ai shawng ning lahkawng hta nga na?",
+      "propuesta": "Mare kaba kaw pyaw ai nta n nga wa rai na, shing n rai Hitler shi hkum nan si na shawng ning lahkawng ai ten rai na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 110,
+      "original": "Life yawng virgin rai na, shing n rai cancer lu na?",
+      "propuesta": "Asak tup sex n galaw yu ai wa rai na, shing n rai cancer hkam sha na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 111,
+      "original": "Only dance hte sha sa lu na, shing n rai song hkawn hte sha ga tsun lu na?",
+      "propuesta": "Htawt ai hku sha hkawm lu na, shing n rai mahkawn hkawn ai hku sha ga tsun lu na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 112,
+      "original": "Only shout hte sha ga tsun na, shing n rai only whisper hte sha?",
+      "propuesta": "Grai kaw ai hku sha ga tsun lu na, shing n rai nsen kaji hte sha ga tsun lu na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 113,
+      "original": "Na ass hpe tree leaf sha hte clean na, shing n rai week hta gossip show 10 hours yu na?",
+      "propuesta": "Na dang hpe hpun lap sha hte shatsawm na, shing n rai laban langai kaw mying kaba masha ni a shiga tsun ai TV hkying 10 yu na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 114,
+      "original": "Pee galaw na lying down sha mai na, shing n rai sex shagu shawng notary form hte official paper hour langai fill galaw na?",
+      "propuesta": "Yup nga ai hku sha chyaw hka chya lu na, shing n rai sex galaw mayu ai lang shagu laika hpe ka nna mungdan amu nta kaw hkying langai nga ra na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 115,
+      "original": "Orgasm du na 3 hours ra na, shing n rai 40 seconds sha?",
+      "propuesta": "Orgasm du na hkying 3 ra na, shing n rai sekon 40 sha ra na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 116,
+      "original": "Na ass hta tattoo galaw na, shing n rai na tongue hta piercing galaw na? Hpa majaw?",
+      "propuesta": "Na dang hta tattoo galaw na, shing n rai na shinglet hta piercing bang na? Hpa majaw?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 117,
+      "original": "Penis picture tattoo galaw na, shing n rai na ex a mying tattoo galaw na?",
+      "propuesta": "Penis sumla hpe tattoo galaw na, shing n rai moi nang hte tsawra lai wa sai wa a mying tattoo galaw na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 118,
+      "original": "N-gup lahkawng nga na, shing n rai anus lahkawng nga na?",
+      "propuesta": "N-gup lahkawng nga na, shing n rai dang hku lahkawng nga na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 119,
+      "original": "Trump hair nga na, shing n rai Brezhnev zawn eyebrow gra hkat nga na?",
+      "propuesta": "Donald Trump a kara nga na, shing n rai Frida Kahlo a myi ntsa hpun nga na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 120,
+      "original": "Na ex a face nga na, shing n rai shi a body nga na?",
+      "propuesta": "Moi nang hte tsawra lai wa sai wa a man hkrang nga na, shing n rai shi a hkum hkring nga na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 121,
+      "original": "Always pee mayu zawn hkrum na, shing n rai always cliff kaw na hkrat nga zawn hkrum na?",
+      "propuesta": "Aten shagu chyaw hka na hkum kaw pru na zawn hkam sha na, shing n rai aten shagu bum yan kaw na hkrat nga zawn hkam sha na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 122,
+      "original": "Shana shagu ear hta mosquito nsen hte yup na, shing n rai wa mi ga tsun ai lang shagu background hta «Baby Shark» na na?",
+      "propuesta": "Shana shagu na kata kaw mosquito nsen hte yup na, shing n rai masha langai ga tsun ai lang shagu «Baby Shark» na na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 124,
+      "original": "Shani shagu fitted sheet 10 fold galaw na, shing n rai morning food hta drink n nga ai dry biscuit 10 sha na?",
+      "propuesta": "Shani shagu yup hkum a shim hpun 10 hpe hkyep da na, shing n rai shani hkying sha na lusha kaw hpa mung n lu nna grai hkang ai biscuit 10 sha na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 125,
+      "original": "Galoi mung katsi ai pillow hte yup ra ai (sh) nang sau htu nga ai shaloi nang hpe jahpoi asawng ai shower head hte hka shin ra ai kun?",
+      "propuesta": "Aten shagu grai katsi ai hkumhpra hte yup na, shing n rai nang hka su nga ai aten nang hpe ga hkrap tsun ai hka pru hpan hte hka su na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 126,
+      "original": "Mungdan kaw na exile rai na, shing n rai life yawng dai mungdan kaw na pru n lu na?",
+      "propuesta": "Mungdan kaw na hpa ten mung bai n wa lu ai hku shachyut hkam na, shing n rai asak tup dai mungdan kaw na pru n lu na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 127,
+      "original": "Always hand puppet hte ga tsun na, shing n rai na only partner gaw silicone sex doll rai na?",
+      "propuesta": "Aten shagu lata hta hpun ai ma ginsup masha hte sha ga tsun na, shing n rai na langai sha tsawra ai wa gaw silicone sex doll rai na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 128,
+      "original": "Bungli interview shagu hta dinosaur bu hpun palawng bu hpun ra ai (sh) hkungran poi shagu hta clown zawn bu hpun nna sa ra ai kun?",
+      "propuesta": "Bungli lu na ga san ga htai shagu kaw dinosaur bu hpun bu ra na, shing n rai hkungran poi shagu clown zawn bu hpun nna sa ra na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 129,
+      "original": "Bee zawn insect langai Moon gaw Earth hpe circle galaw zawn nang hpe always circle galaw na, shing n rai nta kaw na pru ai lang shagu key hpe horse anus kaw na la ra na?",
+      "propuesta": "Bumblebee langai shata gaw mungkan hpe hkrang galaw ai zawn nang hpe aten shagu hkrang galaw na, shing n rai nta kaw na pru ai lang shagu nta a key hpe gumra a dang hku kaw na la ra na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 130,
+      "original": "Lagu mayu ai robot arm nga na, shing n rai people a ass hpe always touch ai robot arm nga na?",
+      "propuesta": "Hpan ni lagu ai robot lata nga na, shing n rai masha ni a dang hpe aten shagu rim ai robot lata nga na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 131,
+      "original": "Na nose hta 6 cm hkat ai n hkyek lu ai hair langai nga na, shing n rai pizza hpe chocolate cream hte sha sha na?",
+      "propuesta": "Na nawt kaw 6 cm galu ai hkyek n lu ai hpun langai nga na, shing n rai pizza hpe Nutella hte sha sha lu na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 132,
+      "original": "Na face gaw ass zawn rai tim body kaja nga na, shing n rai face gra tsawm tim body bad rai na?",
+      "propuesta": "Na man hkrang n tsawm tim hkum hkring kaja nga na, shing n rai man hkrang grai tsawm tim hkum hkring n kaja nga na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 133,
+      "original": "Trust gra nga tim passion n nga ai relationship, shing n rai passion gra nga tim trust hpa mung n nga ai relationship?",
+      "propuesta": "Kam hpa grai rawng tim tsawra myit n rawng ai tsawra lam nga na, shing n rai tsawra myit grai rawng tim kam hpa n rawng ai tsawra lam nga na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 134,
+      "original": "Sugar hpe severe allergy nga na, shing n rai oral sex hpe allergy nga na?",
+      "propuesta": "Sani hpe grai allergy nga na, shing n rai n-gup hte sex hpe allergy nga na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 135,
+      "original": "Na friend ni hte terrible foreplay, shing n rai na grandparent ni hte amazing foreplay?",
+      "propuesta": "Na manang ni hte sex n galaw shi ai shawng lam grai n kaja na, shing n rai na ji ni hte dai lam grai kaja na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 136,
+      "original": "Wa malai pubic hair nga na, shing n rai pubic hair malai wa ni nga na?",
+      "propuesta": "Wa ni a malai sex hkum shara na hpun nga na, shing n rai sex hkum shara na hpun a malai wa ni nga na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 137,
+      "original": "Life yawng baby voice nga na, shing n rai old-person voice nga na?",
+      "propuesta": "Asak tup ma kaji nsen nga na, shing n rai asak tup asak kaba wa nsen nga na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 138,
+      "original": "Debt nga ai: mafia kaw gumhpraw hpyi na, shing n rai chye ai person langai hpe kidnap galaw nna ransom hpyi na?",
+      "propuesta": "Gumhpraw hka nga ai: mafia kaw na gumhpraw hpyi la na, shing n rai nang chye ai masha langai hpe rim la nna gumhpraw hpyi na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 139,
+      "original": "Ning langai prison toilet clean galaw na, shing n rai mistake majaw shata 3 psychiatric hospital hta lock da hkrum na?",
+      "propuesta": "Ning langai hkring hku kaw toilet shatsawm na, shing n rai shut ai majaw shata 3 myit machyi ai ni a hkamja nta kaw nga hkam na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 141,
+      "original": "Always boxer glove lata hta hpun nna nga na, shing n rai always swim fin lagaw hta hpun nna nga na?",
+      "propuesta": "Aten shagu lata kaw boxing glove hpun nna nga na, shing n rai aten shagu lagaw kaw hka shang na fin hpun nna nga na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 142,
+      "original": "«1984» society hta nga na, shing n rai full anarchy hta nga na?",
+      "propuesta": "«1984» laika buk kaw na hku nga na, shing n rai hpa mung tara n nga ai shara kaw nga na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 143,
+      "original": "Porno n nga ai world hta nga na, shing n rai ning langai hta langai lang «Purge» byin ai world hta nga na?",
+      "propuesta": "Porno n nga ai mungkan hta nga na, shing n rai ning langai kaw langai lang «The Purge» byin ai mungkan hta nga na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 144,
+      "original": "Rawt ai lang shagu vomit galaw na, shing n rai urine hpe n control lu na?",
+      "propuesta": "Rawt ai lang shagu n-gup kaw na lusha hkru kau na, shing n rai chyaw hka chya ai hpe n hkang lu na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "preferencias",
+      "indice": 145,
+      "original": "Hot tea accidentally spill sai: na new computer hta, shing n rai na genitals hta?",
+      "propuesta": "Grai katsi ai tea hka hpe shu kau sai. Na computer nnan hta hkrat na, shing n rai na sex hkum shara kaw hkrat na?"
     }
   ],
   "siguiente": [
     "ios",
-    "preferencias",
+    "verdades",
     0
   ]
 }
