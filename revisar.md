@@ -132,6 +132,18 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           720
         ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
+        ]
       ]
     },
     "non_ios": {}
@@ -2285,11 +2297,200 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 716,
       "original": "En ikinä säätäisi kenenkään täällä olevan kanssa",
       "propuesta": "En ikinä pussailisi kenenkään täällä olevan kanssa"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "impostorComunes",
+      "indice": 31,
+      "original": "Laiva",
+      "propuesta": "Vene"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "impostorComunes",
+      "indice": 51,
+      "original": "Rapu",
+      "propuesta": "Taskurapu"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "impostorComunes",
+      "indice": 82,
+      "original": "Lihapyörykkä",
+      "propuesta": "Kroketti"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "impostorComunes",
+      "indice": 114,
+      "original": "Markkinat",
+      "propuesta": "Huvipuisto"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "impostorComunes",
+      "indice": 118,
+      "original": "Valokuva",
+      "propuesta": "Valokuvaus"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "impostorComunes",
+      "indice": 136,
+      "original": "Sirkka",
+      "propuesta": "Kenttäsirkka"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "impostorComunes",
+      "indice": 185,
+      "original": "Mutteripannu",
+      "propuesta": "Mokkakahvi"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "impostorComunes",
+      "indice": 202,
+      "original": "Karhu",
+      "propuesta": "Mustakarhu"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "impostorComunes",
+      "indice": 204,
+      "original": "Palmu",
+      "propuesta": "Taatelipalmu"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "impostorComunes",
+      "indice": 209,
+      "original": "Näyttö",
+      "propuesta": "Valkokangas"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "impostorComunes",
+      "indice": 240,
+      "original": "Hiiri",
+      "propuesta": "Tietokonehiiri"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "impostorComunes",
+      "indice": 272,
+      "original": "Pyykkiteline",
+      "propuesta": "Pyykkinaru"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "impostorComunes",
+      "indice": 295,
+      "original": "Kenkä",
+      "propuesta": "Juhlakengät"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "impostorSimilares",
+      "indice": 8,
+      "original": "Haukka",
+      "propuesta": "Jalohaukka"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "impostorSimilares",
+      "indice": 27,
+      "original": "Poukama",
+      "propuesta": "Merenlahti"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "impostorSimilares",
+      "indice": 45,
+      "original": "Sukkahousu",
+      "propuesta": "Reisisukka"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "impostorSimilares",
+      "indice": 75,
+      "original": "Laatikosto",
+      "propuesta": "Yöpöytä"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "impostorSimilares",
+      "indice": 119,
+      "original": "Kuvaaja",
+      "propuesta": "Elokuvaaja"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "impostorSimilares",
+      "indice": 127,
+      "original": "Tiikerirapu",
+      "propuesta": "Jokirapu"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "impostorSimilares",
+      "indice": 248,
+      "original": "Korkkitammi",
+      "propuesta": "Mahonki"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "impostorSimilares",
+      "indice": 251,
+      "original": "Korostuskynä",
+      "propuesta": "Korostustussi"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "impostorSimilares",
+      "indice": 263,
+      "original": "Sotalaiva",
+      "propuesta": "Laiva"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "impostorSimilares",
+      "indice": 270,
+      "original": "Kuljettajallinen vuokra-auto",
+      "propuesta": "Sovelluksella tilattu kyyti"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "impostorSimilares",
+      "indice": 271,
+      "original": "Funikulaari",
+      "propuesta": "Kiskoköysirata"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "impostorSimilares",
+      "indice": 278,
+      "original": "Inkivääriolut",
+      "propuesta": "Inkiväärilimonaadi"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "impostorSimilares",
+      "indice": 295,
+      "original": "Lenkkitossu",
+      "propuesta": "Lenkkikengät"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "impostorSimilares",
+      "indice": 299,
+      "original": "Smoothie",
+      "propuesta": "Pirtelö"
     }
   ],
   "siguiente": [
-    "ios",
-    "impostorComunes",
+    "non_ios",
+    "rules",
     0
   ]
 }
