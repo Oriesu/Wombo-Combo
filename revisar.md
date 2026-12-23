@@ -156,7 +156,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "verdades": [
         [
           0,
-          59
+          119
         ]
       ]
     },
@@ -1303,12 +1303,54 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 52,
       "original": "Эксиңдин соцтармагын карабай койгонуңа канча болду?",
       "propuesta": "Мурунку сүйүктүүңдүн соцтармагын карабай койгонуңа канча болду?"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "verdades",
+      "indice": 71,
+      "original": "Секс-оюнчук сатып алып көрдүң беле? Кайсыны?",
+      "propuesta": "Секс оюнчугун сатып алып көрдүң беле? Кайсыны?"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "verdades",
+      "indice": 86,
+      "original": "Бул жердеги бирөө тууралуу эротикалык түш көрдүң беле?",
+      "propuesta": "Бул жердеги бирөө тууралуу түш көрүп, түшүңдө оргазм болуп көрдүң беле?"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "verdades",
+      "indice": 104,
+      "original": "Браузер тарыхыңдан таба турган эң уят нерсе эмне?",
+      "propuesta": "Интернеттен караган баракчаларыңдын тарыхынан таба турган эң уят нерсе эмне?"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "verdades",
+      "indice": 111,
+      "original": "Жетекчиң сени жактырарын билсең эмне кылмаксың?",
+      "propuesta": "Жетекчиңдин сага көңүлү бар экенин билсең эмне кылмаксың?"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "verdades",
+      "indice": 115,
+      "original": "Жылаңач сүрөтүңдү кокус класс/жумуш группага жөнөтүп, өчүрө албай калсаң эмне кылмаксың?",
+      "propuesta": "Жылаңач сүрөтүңдү кокус класстын же жумуштун тобуна жөнөтүп, өчүрө албай калсаң эмне кылмаксың?"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "verdades",
+      "indice": 118,
+      "original": "Бир тууганыңдын өнөктөшү сени менен флирт кыла баштаса эмне кылмаксың?",
+      "propuesta": "Бир тууганыңдын өнөктөшү сени менен мамиле кургусу келсе эмне кылмаксың?"
     }
   ],
   "siguiente": [
     "ios",
     "verdades",
-    60
+    120
   ]
 }
 <!-- AUDIT-END -->
