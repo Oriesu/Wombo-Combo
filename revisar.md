@@ -200,7 +200,14 @@ No quedan dudas específicas documentadas que requieran una entrada independient
         ]
       ]
     },
-    "non_ios": {}
+    "non_ios": {
+      "rules": [
+        [
+          0,
+          32
+        ]
+      ]
+    }
   },
   "cambios": [
     {
@@ -14860,11 +14867,109 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 299,
       "original": "ciibi ne nzubu",
       "propuesta": "Milk-shake"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "rules",
+      "indice": 1,
+      "original": "Mpindieu udi séducteur. Udi mua kututa disu ku munayi umue diba dionso; yeye udi ne bua kukujokeja na compliment. Biwikala kakulongelapo, nua gorgée 1",
+      "propuesta": "Mpindieu udi séducteur. Tuta disu kudi munayi udi usungula dîba dionso; yeye udi ne bua kukuandamuna ne compliment. Biwikala kayi muenze to, yeye anue gorgée umue."
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "rules",
+      "indice": 3,
+      "original": "Misangu ibidi mu jeu, udi mua kutuma munayi mukuabu anue pa muaba webe. Musangu umue, wewe mene udi ne bua kunua pa muaba wa munayi mukuabu. Jeu wajika kuyi muenze bualu ebu, jikija verre webe",
+      "propuesta": "Misangu ibidi mu tshisakana, udi mua kutuma munayi mukuabu anue pa muaba webe. Musangu umue, wewe nkayebe udi ne bua kunua pa muaba wa munayi mukuabu. Biwikala tshisakana tshijike kuyi muenze nanku to, mana verre webe."
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "rules",
+      "indice": 5,
+      "original": "Bua bikondo bibidi udi ne tshia kuakula, wela bibi ku budisuile umue wa ku miaku mikole ya mu muakulu webe.",
+      "propuesta": "Mu ba tours babidi, akula ne ludimi pankatshi pa menu, wenze son wa «s» bikole."
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "rules",
+      "indice": 6,
+      "original": "Kufika jeu ijika, diba dionso neunue, nua gorgée umue kabidi. Diba tshionso neupeshe gorgées, pesha musangu ibidi",
+      "propuesta": "Too ne padi tshisakana tshijika, dîba dionso neunue, nua gorgée umue kabidi. Dîba dionso neupeshe gorgées, pesha misangu ibidi."
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "rules",
+      "indice": 9,
+      "original": "Sungula ba coudes anyi makolo. Udi mua kabidi kugumba eu wakasungula to Kufika jeu ijika",
+      "propuesta": "Sungula ba coudes anyi mabolongo. Kubongola bitupa biudi musungule to too ne tshisakana tshijike."
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "rules",
+      "indice": 12,
+      "original": "Udi Cupidon: sungula banayi ibidi eu nebafike couple. Biwikala umue wakanua, mukuabu ne anue",
+      "propuesta": "Udi Cupidon: sungula banayi babidi ne bafike couple. Dîba dionso umue unua, mukuabu pende anue."
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "rules",
+      "indice": 14,
+      "original": "Diba tshionso miniti 3 yapita, ganga diba kufika groupe ekobosana ete uvua ne bua kuenza tshio anyi Kufika jeu ijika. Biwikala wakapua muoyo, nua gorgée 1",
+      "propuesta": "Pa minite 3 yonso, ela mbila bua kuamba dîba, too ne groupe ipue muoyo ne: uvua ne bua kuenza nanku, anyi tshisakana tshijike. Nua gorgée umue pa dîba dionso dipua muoyo."
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "rules",
+      "indice": 15,
+      "original": "Mpako esengi taxe ya kubakisa: Munayi yonso umusha tshilamba umue ne atikala kupanga tshio Kufika jeu ijika",
+      "propuesta": "Service ya impôts idi ilomba taxe wa kubakisa: munayi yonso afumye tshilamba tshimue ne ashale kayi natshi to too ne tshisakana tshijike."
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "rules",
+      "indice": 16,
+      "original": "Kufika jeu ijika, Kutupu muntu nansha umue ende mu toilette kumpala ujikija verre nende",
+      "propuesta": "Too ne tshisakana tshijike, munayi nansha umue kena mua kuya ku WC kumpala wa kumana verre wende to."
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "rules",
+      "indice": 24,
+      "original": "Biwikala 'Marie-Jeanne' udi ku soirée eu, Mu misangu 2 gorgées netshifike ba taffes. Biwikala udi to anyi munayi utu ufuima fodya to, gorgées ikale anu musangu ibidi ☺️​",
+      "propuesta": "Biwikala «Marie-Jeanne» (cannabis) udi pa fête eu, mu ba tours babidi ba gorgées ne bavudibue ba taffes. Biwikala kadi nansha munayi kena unua fwanka to, ba gorgées bavudibue babidi anu ☺️​"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "rules",
+      "indice": 25,
+      "original": "Biwikala obotamaki na ngondo ya nombre pair, udi mua kuenzesha tshianza umue to mu jeu mujima. Biwikala to, udi mua kuenzesha bianza yonso ibidi to",
+      "propuesta": "Biwikala wakabutuka mu ngondo wa nombre pair, udi mua kusadila anu tshianza tshimue mu tshisakana tshijima. Biwikala to, kuenzesha nansha tshianza tshimue to."
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "rules",
+      "indice": 30,
+      "original": "Banayi bonso bazongela diyi ya ndekelu ya diyi yonso. Diyi. Gorgée 1 bua faute. Faute. Ijika diba muntu umue wajikija verre nende mujima. Mujima",
+      "propuesta": "Banayi bonso bavuluije dîyi dia ndekelu dia phrase yonso. Phrase. Gorgée umue bua faute yonso. Faute. Tshisakana tshia mukenji eu tshijika padi muntu umue umana verre wende muwule. Muwule."
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "rules",
+      "indice": 31,
+      "original": "Wewe ne munayi udi musombele pabuipi nebe nukuenzangana ba défis ibidi",
+      "propuesta": "Wewe ne munayi udi musombele kumpala kuebe nuenzangane ba défis banu babidi."
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "rules",
+      "indice": 32,
+      "original": "Misangu ibidi mu jeu, udi mua kuenza bua munayi mukuabu enze défi muaba webe. Musangu umue udi ne bua kuenza défi muaba wa munayi mukuabu. Bu jeu ijika kuyi muenze nanku, badi mua kukupingajila",
+      "propuesta": "Misangu ibidi mu tshisakana, udi mua kutuma munayi mukuabu enze défi pa muaba webe. Musangu umue, udi ne bua kuenza défi wa munayi mukuabu. Biwikala tshisakana tshijike kuyi muenze nanku to, banayi bakuabu badi mua kukupingajila."
     }
   ],
   "siguiente": [
     "non_ios",
-    "rules",
+    "frikiQuestions",
     0
   ]
 }
