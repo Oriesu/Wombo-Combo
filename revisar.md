@@ -210,6 +210,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           32
         ]
+      ],
+      "frikiQuestions": [
+        [
+          0,
+          22
+        ]
       ]
     }
   },
@@ -6065,11 +6071,39 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 32,
       "original": "गेम मे दू बेर तोँ आन खेलाड़ी सँ अपन बदला चुनौती पूरा करा सकैत छह। एक बेर तोरा आन खेलाड़ीक बदला चुनौती पूरा करय पड़त। जँ ई केने बिना गेम खत्म भऽ गेल, तँ ओ सभ बदला लऽ सकैत अछि",
       "propuesta": "गेम मे दू बेर तोँ आन खेलाड़ी सँ अपन बदला चुनौती पूरा करा सकैत छह। एक बेर तोरा आन खेलाड़ीक चुनौती पूरा करय पड़त। जँ ई केने बिना गेम खत्म भऽ गेल, तँ बाकी खेलाड़ी तोरा सँ बदला लऽ सकैत अछि"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "frikiQuestions",
+      "indice": 2,
+      "original": "बारी-बारी मिथिलाक लोकप्रिय खाना—दही-चूड़ा, तरुआ, पुआ जेकाँ—क नाम बाजू",
+      "propuesta": "बारी-बारी मिथिलाक लोकप्रिय खेनाइक नाम बाजू"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "frikiQuestions",
+      "indice": 8,
+      "original": "बारी-बारी «The Simpsons»क मशहूर डायलॉग बाजू",
+      "propuesta": "बारी-बारी «पंचायत» वेब सीरीज़क मशहूर डायलॉग बाजू"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "frikiQuestions",
+      "indice": 16,
+      "original": "बारी-बारी «The Simpsons»क पात्रक नाम बाजू",
+      "propuesta": "बारी-बारी «द सिम्पसन्स»क पात्रक नाम बाजू"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "frikiQuestions",
+      "indice": 20,
+      "original": "बारी-बारी «पिअब» लेल अलग-अलग चलताऊ शब्द कि अभिव्यक्ति बाजू",
+      "propuesta": "बारी-बारी «पिअब» लेल दोसर समानार्थी शब्द वा अभिव्यक्ति बाजू"
     }
   ],
   "siguiente": [
     "non_ios",
-    "frikiQuestions",
+    "challenges123",
     0
   ]
 }
