@@ -240,6 +240,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           720
         ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
       ]
     }
   },
@@ -22930,11 +22936,109 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 720,
       "original": "हांव केन्नाच travel show-off करपाखातीर social media वापरिना",
       "propuesta": "हांव केन्नाच म्हज्या प्रवासाची शेखी मिरोवपाक सोशल मिडिया वापरिना"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "impostorComunes",
+      "indice": 20,
+      "original": "मैदानी खेळ",
+      "propuesta": "ऍथलेटिक्स"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "impostorComunes",
+      "indice": 47,
+      "original": "सरडो",
+      "propuesta": "रंग बदलपी सरडो"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "impostorComunes",
+      "indice": 62,
+      "original": "सायकल शर्यत",
+      "propuesta": "सायकलिंग"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "impostorComunes",
+      "indice": 86,
+      "original": "जल्मदिस",
+      "propuesta": "वाडदीस"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "impostorComunes",
+      "indice": 120,
+      "original": "रांदपघराचो सिंक",
+      "propuesta": "रांदपाच्या कुडीचो सिंक"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "impostorComunes",
+      "indice": 127,
+      "original": "ल्हान कोळंबी",
+      "propuesta": "कोळंबी"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "impostorComunes",
+      "indice": 177,
+      "original": "शिंपलो",
+      "propuesta": "मसल शिंपलो"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "impostorComunes",
+      "indice": 203,
+      "original": "शीत",
+      "propuesta": "पुलाव"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "impostorComunes",
+      "indice": 223,
+      "original": "समुद्री चाचे",
+      "propuesta": "दर्याचो चाचो"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "impostorComunes",
+      "indice": 228,
+      "original": "दर्यादेग",
+      "propuesta": "दर्याची देग"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "impostorComunes",
+      "indice": 230,
+      "original": "पुलीस",
+      "propuesta": "पोलिस"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "impostorComunes",
+      "indice": 241,
+      "original": "शाळेची सुट्टी",
+      "propuesta": "शाळेचें मध्यंतर"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "impostorComunes",
+      "indice": 282,
+      "original": "त्रिदली गवत",
+      "propuesta": "त्रिपानी गवत"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "impostorComunes",
+      "indice": 295,
+      "original": "बूट",
+      "propuesta": "पांयतणां"
     }
   ],
   "siguiente": [
     "non_ios",
-    "impostorComunes",
+    "impostorSimilares",
     0
   ]
 }
