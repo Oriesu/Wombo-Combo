@@ -154,7 +154,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "preferencias": [
         [
           0,
-          49
+          99
         ]
       ]
     },
@@ -1770,12 +1770,131 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 47,
       "original": "Okopona nini: kozala lisusu na vacances te to koyoka discours ya heure moko ya dictateur moko tongo nyonso?",
       "propuesta": "Okopona nini: kozala lisusu na vacances te to koyoka discours ya ngonga moko ya Fidel Castro tongo nyonso?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "preferencias",
+      "indice": 53,
+      "original": "Okolinga kolala ngonga mwambe na miniti zomi, kasi kolamuka koganga \"Nazali toast!\" kozanga kotika mpo na miniti ntuku misato oyo ekolanda, to kozala na mposa ya kolala ata moke te, kasi kolala kaka lokola mannequin na boumeli ya ngonga mibale mokolo na mokolo?",
+      "propuesta": "Okopona nini: kolala ngonga 8 na miniti 10 kaka, kasi kolamuka koganga 'Nazali grille-pain!' miniti 30 kozanga kotika, to kozala na posa ya kolala ata mbala moko te kasi kotikala lokola mannequin kozanga koningana ngonga 2 mokolo nyonso?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "preferencias",
+      "indice": 54,
+      "original": "Kozala na likoki ya kokóma moto oyo amonanaka te ntango nyonso oyo olingi, kasi bilamba na yo ezali kaka komonana, to kozala na likoki ya kotambola na bifelo, kasi kobɛta alarme ntango ozali kosala yango?",
+      "propuesta": "Okopona nini: kokoma komonana te ntango nyonso olingi kasi bilamba na yo ezala kaka komonana, to koleka katikati ya bifelo kasi alarme ebeta mbala nyonso osali yango?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "preferencias",
+      "indice": 55,
+      "original": "Kozala na likoki ya kozonga nsima na ntango miniti mitano mbala moko na mokolo, kasi kozala na nsoso oyo ezali kolanda yo na boumeli ya ngonga 24 oyo ekolanda, to kozala na likoki ya kopekisa ntango miniti mitano na mokolo, kasi kotikala mpenza mpamba na nsuki kosala bongo?",
+      "propuesta": "Okopona nini: kozongisa ntango miniti 5 mbala moko na mokolo kasi nsoso moko elanda yo ngonga 24, to kotelemisa ntango miniti 5 na mokolo kasi suki nyonso ya nzoto na yo elongwa na ntango wana?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "preferencias",
+      "indice": 56,
+      "original": "Kozala na makoki ya kopumbwa, kasi kaka na vitesse ya moto oyo azali kotambola, to kozala na makoki ya ko teleporter, kasi komonana ntango nyonso kolata lokola nsoso?",
+      "propuesta": "Okopona nini: kopumbwa kaka na vitesse ya moto oyo azali kotambola, to koleka na mbala moko na esika mosusu kasi komonana ntango nyonso na costume ya nsoso?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "preferencias",
+      "indice": 57,
+      "original": "Que chaque fois que okoti na chambre musique ya cirque ebetaka to que chaque fois otiki batu nionso oyo bazali wana babetaka maboko na soulagement?",
+      "propuesta": "Okopona nini: mbala nyonso okoti na chambre musique ya cirque ebeta, to mbala nyonso obimi bato nyonso oyo bazali wana babeta maboko mpo motema na bango ekiti?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "preferencias",
+      "indice": 58,
+      "original": "Que chaque fois que o étouffer pantalon na yo ekweya na se to que chaque fois ozo s’afonner o gangaka lokola ntaba?",
+      "propuesta": "Okopona nini: mbala nyonso osinze pantalon na yo ekweya, to mbala nyonso ofungoli monoko mpo na mpongi oganga lokola ntaba?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "preferencias",
+      "indice": 59,
+      "original": "Okopona nini: mbala nyonso équipe nationale etie but, moto ya pene abeta yo makasi, to kofanda na mokili oyo équipe oyo ezalaki presque champion ebungisa finale ya Coupe du monde?",
+      "propuesta": "Okopona nini: mbala nyonso équipe nationale etie but moto oyo azali pembeni na yo abeta yo makasi, to kofanda na mokili oyo équipe nationale na bino akokoka lisusu kolonga compétition monene te?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "preferencias",
+      "indice": 65,
+      "original": "Okopona nini: divertissement kaka ezala téléachat to heavy metal ebɛta makasi na bisika nyonso ya public?",
+      "propuesta": "Okopona nini: eloko kaka ya kosepelisa bato ezala téléachat, to musique heavy metal ebeta makasi na bisika nyonso ya public?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "preferencias",
+      "indice": 69,
+      "original": "Okopona nini: kopona ntango nyonso file ya lent koleka to toilette ezala occupé mbala nyonso olingi kokende?",
+      "propuesta": "Okopona nini: kopona ntango nyonso nzela to molɔngɔ ya bato oyo ezali kotambola na bolembu koleka, to toilette ezala occupé mbala nyonso olingi kokende?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "preferencias",
+      "indice": 74,
+      "original": "Que bana mike nionso ba pointer yo pe ba banda kolela to que ba grands nionso ba confondre yo mutu oyo azali na nyongo na bango?",
+      "propuesta": "Okopona nini: bana mike nyonso balakisa yo na mosapi mpe babanda kolela, to mibange nyonso bakanisa ete ozali moto oyo azali na nyongo na bango?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "preferencias",
+      "indice": 75,
+      "original": "Okopona nini: bato nyonso bazala bato oyo bandimaka ete mokili ezali plat to bato nyonso batuna bilei na monoko polele?",
+      "propuesta": "Okopona nini: bato nyonso bandima ete mabele ezali plat to bato nyonso batambwisa mino na bilei na monoko ya kofungwama?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "preferencias",
+      "indice": 79,
+      "original": "Okopona nini: patron na yo ya sika azala ex oyo ayinaka yo, to moto oyo ozalaki ko harceler na kelasi mpe ye mpe ayinaka yo?",
+      "propuesta": "Okopona nini: patron na yo ya sika azala ex oyo ayinaka yo, to moto oyo ozalaki konyokola na kelasi mpe ye mpe ayinaka yo?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "preferencias",
+      "indice": 81,
+      "original": "Okopona nini: partenaire na yo asiba na meilleur ami na yo to na moto ya libota na yo?",
+      "propuesta": "Okopona nini: partenaire na yo asiba na moninga na yo ya motema to na moto ya libota na yo?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "preferencias",
+      "indice": 82,
+      "original": "Okopona nini: partenaire na yo atika yo mpo na moto ya sexe moko na ye to ya sexe opposé?",
+      "propuesta": "Okopona nini: partenaire na yo atika yo mpo na moto ya sexe moko na ye to mpo na moto ya sexe ekeseni na ye?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "preferencias",
+      "indice": 84,
+      "original": "Okopona nini: partenaire na yo atia yo sac na motó mbala nyonso bozali kosiba, to apesa yo évaluation ya performance na suka?",
+      "propuesta": "Okopona nini: partenaire na yo atia yo sac na motó mbala nyonso bozali kosiba, to apesa yo note mpo na ndenge osibi na suka?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "preferencias",
+      "indice": 87,
+      "original": "Okolinga ete elili na yo moko emeka koboma yo mbala misato na mokolo, to yo moko onyokwama na torsion ya testicules?",
+      "propuesta": "Okopona nini: elili na yo emeka koboma yo mbala 3 na mokolo, to ba testicules na yo ebaluka mpe epesa yo mpasi makasi?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "preferencias",
+      "indice": 97,
+      "original": "Okopona nini: ko cancel yo na public mpo na erreur to kozwa lisusu sexe oral ata mokolo moko te?",
+      "propuesta": "Okopona nini: bato nyonso baboya yo na public na erreur to kozwa lisusu sexe oral ata mokolo moko te?"
     }
   ],
   "siguiente": [
     "ios",
     "preferencias",
-    50
+    100
   ]
 }
 <!-- AUDIT-END -->
