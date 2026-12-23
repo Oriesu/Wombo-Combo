@@ -145,7 +145,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "verdades": [
         [
           0,
-          119
+          177
         ]
       ]
     },
@@ -4953,12 +4953,369 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 119,
       "original": "اگر پتہٕ چَلِ زِ ژےٚ اَکھ parent دوٚیِمَس cheat کَران چھُ، کیا کَرِکھ؟",
       "propuesta": "اگر پتہٕ چَلِ زِ ژےٚ ماجہٕ یا باب دوٚیِمَس سۭتۍ بے وفٲیی کَران چھُ، کیا کَرِکھ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "verdades",
+      "indice": 120,
+      "original": "اگر کانٛہہ دھمکی دِی زِ ژےٚ ساروٕے بٔڈ راز کھولِ مگر ژٕ زندگی بدلَن والی رقم دِکھ، کیا کَرِکھ؟",
+      "propuesta": "اگر کانٛہہ دھمکی دِی زِ ژےٚ ساروٕے بٔڈ راز کھولِ اگر ژٕ ₹3.25 لاکھ نہٕ دِکھ، کیا کَرِکھ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "verdades",
+      "indice": 121,
+      "original": "اگر خبر مِلِ زِ ژےٚ triplets گژھن، کیا کَرِکھ؟",
+      "propuesta": "اگر خبر مِلِ زِ ژےٚ اَکہِ وارِ تریہِ بچہٕ گژھن، کیا کَرِکھ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "verdades",
+      "indice": 122,
+      "original": "اگر پتہٕ چَلِ زِ ژٕ بے خبری مَنٛز second cousin سۭتۍ sex کرمُت چھُکھ، کیا کَرِکھ؟",
+      "propuesta": "اگر پتہٕ چَلِ زِ ژٕ بے خبری مَنٛز پَننِس دوٚیِمِس کزنَس سۭتۍ سیکس کرمُت چھُکھ، کیا کَرِکھ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "verdades",
+      "indice": 123,
+      "original": "اگر dream job بہت دوٗر مِلِ تہٕ ساروٕے چھوڑُن پَیہِ، کیا کَرِکھ؟",
+      "propuesta": "اگر خوابُک نوکری بہت دوٗر مِلِ تہٕ سارُے چھوڑُن پَیہِ، کیا کَرِکھ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "verdades",
+      "indice": 124,
+      "original": "اگر 100 آدمین ہٕنٛد برونٛہہ striptease کرنہٕ خٲطرٕ اَکھ مہینُک salary مِلِ، کیا کَرِکھ؟",
+      "propuesta": "اگر 100 آدمین ہٕنٛد برونٛہہ سٹرپ ٹیز کرنہٕ خٲطرٕ ₹1.6 لاکھ مِلِ، کیا کَرِکھ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "verdades",
+      "indice": 125,
+      "original": "اگر best friend اقرار کَرِ زِ سُہ ژےٚ love کَران چھُ، کیا کَرِکھ؟",
+      "propuesta": "اگر ساروٕے قریبی دوست اقرار کَرِ زِ سُہ ژےٚ محبت کَران چھُ، کیا کَرِکھ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "verdades",
+      "indice": 126,
+      "original": "اگر partner ژےٚ تَسُنٛد ناوٕ tattoo کرنہٕ وَنِ، کیا کَرِکھ؟",
+      "propuesta": "اگر ساتھی ژےٚ تَسُنٛد ناوٕ ٹیٹو کرنہٕ وَنِ، کیا کَرِکھ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "verdades",
+      "indice": 127,
+      "original": "اگر in-laws ہٕنٛد گھر گوڈنِچ visit مَنٛز toilet block کَرِکھ، کیا کَرِکھ؟",
+      "propuesta": "اگر ساس سُسرَن ہٕنٛد گھر گوڈنِچ وار گژھِتھ بیت الخلا بند کَرِکھ، کیا کَرِکھ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "verdades",
+      "indice": 129,
+      "original": "کَس کھِلاڑی zoo مَنٛز بند کرُن گژھِ؟",
+      "propuesta": "کَس کھِلاڑی چڑیا گھرَس مَنٛز بند کرُن گژھِ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "verdades",
+      "indice": 130,
+      "original": "ژےٚ کٲنٛز body part ساروٕے زیادٕ turn on کَران چھِ؟",
+      "propuesta": "ژےٚ کٲنٛز جسمُک حصہٕ ساروٕے زیادٕ جنسی جوش دِوان چھُ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "verdades",
+      "indice": 132,
+      "original": "threesome بارَس مَنٛز ژےٚ کیا خیال چھُ؟",
+      "propuesta": "تھری سم بارَس مَنٛز ژےٚ کیا خیال چھُ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "verdades",
+      "indice": 134,
+      "original": "کُنہِ ناکرد جرم خٲطرٕ ژٕ jail گژھِکھ یا ژےٚ دوست ژےٚ کرمِتۍ جرم خٲطرٕ jail گژھِ؟",
+      "propuesta": "کُنہِ ناکرد جرم خٲطرٕ ژٕ جیلَس گژھِکھ یا ژےٚ دوست ژےٚ کرمِتۍ جرم خٲطرٕ جیلَس گژھِ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "verdades",
+      "indice": 135,
+      "original": "کٲنٛز سوال چھُ یَس ژٕ ڈَران چھُکھ زِ یِمِس game مَنٛز یِی؟",
+      "propuesta": "کٲنٛز سوال چھُ یَس ژٕ ڈَران چھُکھ زِ یِمِس گیمَس مَنٛز یِی؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "verdades",
+      "indice": 136,
+      "original": "اگر اَکھ superpower ژارُن پَیہِ، کٲنٛز؟",
+      "propuesta": "اگر اَکھ غیر معمولی طاقت ژارُن پَیہِ، کٲنٛز؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "verdades",
+      "indice": 137,
+      "original": "bed پٮ۪ٹھ ژٕ کیا بوزُن پسند کَران چھُکھ؟",
+      "propuesta": "بِسترَس پٮ۪ٹھ ژٕ کیا بوزُن پسند کَران چھُکھ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "verdades",
+      "indice": 138,
+      "original": "ژےٚ کٲنٛز porn category پسند چھِ؟",
+      "propuesta": "ژےٚ کٲنٛز پورن قسم پسند چھِ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "verdades",
+      "indice": 139,
+      "original": "کھِلاڑین مَنٛز ژےٚ خیالَس مَنٛز کَس ساروٕے بٔڈ، ساروٕے نٔنۍ تہٕ ساروٕے بدصورت penis چھُ؟",
+      "propuesta": "کھِلاڑین مَنٛز ژےٚ خیالَس مَنٛز کَس ساروٕے بٔڈ، ساروٕے لوٚکُٹ تہٕ ساروٕے بدصورت عضوِ تناسل چھُ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "verdades",
+      "indice": 140,
+      "original": "گروپُک عقلمند، خوبصورت تہٕ funny کُس کُس چھُ؟",
+      "propuesta": "گروپُک عقلمند، خوبصورت تہٕ ہنساون وول کُس کُس چھُ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "verdades",
+      "indice": 141,
+      "original": "گوڈٕ مرنُک chance کَس ساروٕے زیادٕ چھُ تہٕ کِتھ پٲٹھۍ؟",
+      "propuesta": "گوڈٕ مرنُک امکان کَس ساروٕے زیادٕ چھُ تہٕ کِتھ پٲٹھۍ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "verdades",
+      "indice": 142,
+      "original": "زندگی بدلَن والی رقم خٲطرٕ partner چھوڑِکھا؟",
+      "propuesta": "₹3.2 کروڑ خٲطرٕ ساتھی چھوڑِکھا؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "verdades",
+      "indice": 143,
+      "original": "ساروٕے اچھِ body وول شخص نِشاندہی کر",
+      "propuesta": "ساروٕے اچھِ جسم وول کھِلاڑی نِشاندہی کر"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "verdades",
+      "indice": 145,
+      "original": "اگر boss کَنہِ بغیر consequence یُس تہِ وَنِتھ ہیکِکھ، کیا وَنِکھ؟",
+      "propuesta": "اگر افسرَس کانٛہہ تہِ وَنِتھ ہیکِکھ تہٕ کانٛہہ نتیجہٕ نہٕ آسِہ، کیا وَنِکھ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "verdades",
+      "indice": 147,
+      "original": "اگر واقعی موجود کٲنٛز تہِ جانور pet تھاوِتھ ہیکِکھ، کٲنٛز تہٕ کیوں؟",
+      "propuesta": "اگر واقعی موجود کٲنٛز تہِ جانور پالِتھ تھاوِتھ ہیکِکھ، کٲنٛز تہٕ کیوں؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "verdades",
+      "indice": 148,
+      "original": "اگر کَس تہِ celebrity سۭتۍ sex کَرِتھ ہیکِکھ، کَس ژارِکھ؟",
+      "propuesta": "اگر کَس تہِ مشہور آدمِس سۭتۍ سیکس کَرِتھ ہیکِکھ، کَس ژارِکھ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "verdades",
+      "indice": 149,
+      "original": "اگر زندگی بھر صرف اَکھے dish کھٮ۪ن پَیہِ، کٲنٛز ژارِکھ؟",
+      "propuesta": "اگر زندگی بھر صرف اَکھے کھٮ۪نہٕ کھٮ۪ن پَیہِ، کٲنٛز ژارِکھ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "verdades",
+      "indice": 150,
+      "original": "اگر 3 دۄہ جزیرَس پٮ۪ٹھ isolated روزُن پَیہِ، کَس کھِلاڑی سۭتۍ نِکھ؟",
+      "propuesta": "اگر 3 دۄہ جزیرَس پٮ۪ٹھ اَکہٕ لوت روزُن پَیہِ، کَس کھِلاڑی سۭتۍ نِکھ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "verdades",
+      "indice": 151,
+      "original": "اگر ex porn کَرِ، ژٕ وُچھِکھا؟",
+      "propuesta": "اگر پرانُ ساتھی پورن بناوِ، ژٕ وُچھِکھا؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "verdades",
+      "indice": 152,
+      "original": "اگر کھِلاڑین مَنٛز کُنہِ اَکِس سۭتۍ date کرُن پَیہِ، کَس ژارِکھ؟",
+      "propuesta": "اگر کھِلاڑین مَنٛز کُنہِ اَکِس سۭتۍ ڈیٹ کرُن پَیہِ، کَس ژارِکھ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "verdades",
+      "indice": 153,
+      "original": "اگر shop کھولُن پَیہِ، کیا وِکرِکھ؟",
+      "propuesta": "اگر دکان کھولُن پَیہِ، کیا وِکرِکھ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "verdades",
+      "indice": 154,
+      "original": "اگر پننہٕ 5 senses مَنٛز اَکھ بغیر روزُن پَیہِ، کٲنٛز ژارِکھ؟",
+      "propuesta": "اگر پننہٕ 5 حواسَن مَنٛز اَکھ بغیر روزُن پَیہِ، کٲنٛز ژارِکھ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "verdades",
+      "indice": 155,
+      "original": "اگر illegal پٲٹھۍ پیسہٕ کماوُن پَیہِ، کِتھ پٲٹھۍ کَرِکھ؟",
+      "propuesta": "اگر غیر قانونی پٲٹھۍ پیسہٕ کماوُن پَیہِ، کِتھ پٲٹھۍ کَرِکھ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "verdades",
+      "indice": 156,
+      "original": "اگر کُنہِ کھِلاڑی سُنٛد nipple چاٹُن پَیہِ، کَس ژارِکھ؟",
+      "propuesta": "اگر کُنہِ کھِلاڑی سُنٛد چھاتِ ہُنٛد نوک چاٹُن پَیہِ، کَس ژارِکھ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "verdades",
+      "indice": 158,
+      "original": "اگر کُنہِ کھِلاڑی سۭتۍ sex کرُن پَیہِ، کَس ژارِکھ تہٕ کیوں؟",
+      "propuesta": "اگر کُنہِ کھِلاڑی سۭتۍ سیکس کرُن پَیہِ، کَس ژارِکھ تہٕ کیوں؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "verdades",
+      "indice": 159,
+      "original": "اگر ہر شخص یَس سۭتۍ ژٕ make-out کرمُت چھُکھ تَس بدلہٕ اَکھ drink ہٕنٛز قیمت مِلِ، وۄنۍ کیا خریٖد کَرِتھ ہیکَکھ؟",
+      "propuesta": "اگر ہر شخص یَس سۭتۍ ژٕ چُمہٕ چُمۍ چھُکھ تَس بدلہٕ ₹30 مِلِ، وۄنۍ کیا خریٖد کَرِتھ ہیکَکھ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "verdades",
+      "indice": 160,
+      "original": "اگر Guinness record ژےٚ ناوَس آسِہ، کَس چیز خٲطرٕ؟",
+      "propuesta": "اگر Guinness ریکارڈ ژےٚ ناوَس آسِہ، کَس چیز خٲطرٕ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "verdades",
+      "indice": 161,
+      "original": "اَکھ ہفتہٕ ہٕنٛد salary خٲطرٕ cockroach کھٮ۪کھا؟ کم از کم کَتہٕ رقم قبول کَرِکھ؟",
+      "propuesta": "₹10,000 خٲطرٕ کاکروچ کھٮ۪کھا؟ کم از کم کَتہٕ رقم قبول کَرِکھ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "verdades",
+      "indice": 162,
+      "original": "ژےٚ anal sex receive کرُن پسند چھا؟",
+      "propuesta": "ژےٚ مقعدی سیکس حاصل کرُن پسند چھا؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "verdades",
+      "indice": 163,
+      "original": "کَدہِ sex دوران کٲنٛسہِ ژےٚ پٮ۪ٹھ تھُکمُت یا ژٕ کٲنٛسہِ پٮ۪ٹھ تھُکمُت چھا؟",
+      "propuesta": "کَدہِ سیکس دوران کٲنٛسہِ ژےٚ پٮ۪ٹھ تھُکمُت یا ژٕ کٲنٛسہِ پٮ۪ٹھ تھُکمُت چھا؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "verdades",
+      "indice": 164,
+      "original": "کَدہِ school پٮ۪ٹھ کَڈمُت چھا؟",
+      "propuesta": "کَدہِ سکولَس پٮ۪ٹھ کَڈمُت چھا؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "verdades",
+      "indice": 165,
+      "original": "کَدہِ porn وُچھان پکڑنہٕ آمُت چھا؟",
+      "propuesta": "کَدہِ پورن وُچھان پکڑنہٕ آمُت چھا؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "verdades",
+      "indice": 166,
+      "original": "کَدہِ پننِس butt مَنٛز کانٛہہ چیز تراومٕژٕ چھا؟",
+      "propuesta": "کَدہِ پننِس مقعدَس مَنٛز کانٛہہ چیز تراومٕژٕ چھا؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "verdades",
+      "indice": 167,
+      "original": "کَدہِ ex سُنٛد photo استعمال کٔرِتھ masturbation کرمُت چھا؟",
+      "propuesta": "کَدہِ پرانِس ساتھی سٕنٛز فوٹو استعمال کٔرِتھ مشت زنی کرمُت چھا؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "verdades",
+      "indice": 168,
+      "original": "اگر partner porn actor/actress آسِہ، ژےٚ برا لگِہ؟",
+      "propuesta": "اگر ساتھی پورن اداکار آسِہ، ژےٚ برا لگِہ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "verdades",
+      "indice": 169,
+      "original": "toilet نیرنہٕ برونٛہہ ژٕ ہمیشہ اَتھ دھوان چھُکھا؟",
+      "propuesta": "غسل خانَس نیرنہٕ برونٛہہ ژٕ ہمیشہ اَتھ دھوان چھُکھا؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "verdades",
+      "indice": 170,
+      "original": "ژٕ shower مَنٛز urine کَران چھُکھا؟",
+      "propuesta": "ژٕ شاورَس مَنٛز پیشاب کَران چھُکھا؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "verdades",
+      "indice": 171,
+      "original": "public sex ژےٚ turn on کَران چھا؟",
+      "propuesta": "لوکَن برونٛہہ سیکس ژےٚ جنسی جوش دِوان چھا؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "verdades",
+      "indice": 172,
+      "original": "اَکھ وُہُر salary خٲطرٕ ---- سُنٛد چہرٕ tattoo کَرِکھا؟",
+      "propuesta": "₹16 لاکھ خٲطرٕ ---- سُنٛد چہرٕ ٹیٹو کَرِکھا؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "verdades",
+      "indice": 173,
+      "original": "کُنہِ دوست سُنٛد partner سۭتۍ sex کَرِکھا؟",
+      "propuesta": "کُنہِ دوست سُنٛد ساتھی سۭتۍ سیکس کَرِکھا؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "verdades",
+      "indice": 174,
+      "original": "پننِہ جنس ہٕنٛد شخص سۭتۍ sex کَرِکھا؟",
+      "propuesta": "پننِہ جنس ہٕنٛد شخص سۭتۍ سیکس کَرِکھا؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "verdades",
+      "indice": 176,
+      "original": "توہہِ سارِے party مَنٛز گژھو: کُس گوڈٕ نیٖندر کَرِ، کُس alcohol poisoning تام پہنچِ، تہٕ کُس host سۭتۍ sex کَرِ؟",
+      "propuesta": "توہہِ سارِے پارٹی مَنٛز گژھو: کُس گوڈٕ نیٖندر کَرِ، کُس شراب سۭتۍ بے ہوش گژھِ، تہٕ کُس میزبانَس سۭتۍ سیکس کَرِ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "verdades",
+      "indice": 177,
+      "original": "ژٕ porn وُچھان چھُکھا؟",
+      "propuesta": "ژٕ پورن وُچھان چھُکھا؟"
     }
   ],
   "siguiente": [
     "ios",
-    "verdades",
-    120
+    "retos",
+    0
   ]
 }
 <!-- AUDIT-END -->
