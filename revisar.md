@@ -117,7 +117,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "verdades": [
         [
           0,
-          59
+          119
         ]
       ]
     },
@@ -1327,12 +1327,82 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 49,
       "original": "Ե՞րբ եք վերջին անգամ զբաղվել ձեռնաշարժությամբ:",
       "propuesta": "Վերջին անգամ ե՞րբ ես ձեռնաշարժություն արել"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "verdades",
+      "indice": 69,
+      "original": "Այստեղից երկու մարդու հետ եռյակ կանեի՞ր",
+      "propuesta": "Այստեղից երկու մարդու հետ երեքով սեքս կանեի՞ր"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "verdades",
+      "indice": 72,
+      "original": "Երբևէ անիլինգուս արե՞լ ես կամ քեզ արե՞լ են",
+      "propuesta": "Երբևէ մեկի հետանցքը լիզե՞լ ես կամ քոնը լիզե՞լ են"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "verdades",
+      "indice": 73,
+      "original": "Երբևէ սեքս-թոյ գնե՞լ ես։ Ի՞նչ",
+      "propuesta": "Երբևէ սեռական խաղալիք գնե՞լ ես։ Ինչպիսի՞ն"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "verdades",
+      "indice": 74,
+      "original": "Երբևէ քննությունից արտագրե՞լ ես",
+      "propuesta": "Երբևէ քննության ժամանակ արտագրե՞լ ես"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "verdades",
+      "indice": 78,
+      "original": "Երբևէ հանդիպե՞լ ես մեկի հետ, ում ինտերնետով ես ճանաչել",
+      "propuesta": "Երբևէ ժամադրության գնացե՞լ ես մեկի հետ, ում հետ ծանոթացել ես համացանցում"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "verdades",
+      "indice": 80,
+      "original": "Երբևէ դավաճանե՞լ ես։ Ո՞ւմ հետ",
+      "propuesta": "Երբևէ դավաճանե՞լ ես զուգընկերոջդ։ Ո՞ւմ հետ"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "verdades",
+      "indice": 92,
+      "original": "Զոմբիները հարձակվել են․ ո՞ր խաղացողն ունի բունկեր, ո՞վ է առաջինը մեռնում, իսկ ո՞վ է զոմբիի հետ սեքս անում",
+      "propuesta": "Զոմբիները հարձակվել են․ ո՞ր խաղացողն ունի ապաստարան, ո՞վ է առաջինը մեռնում, իսկ ո՞վ է զոմբիի հետ սեքս անում"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "verdades",
+      "indice": 101,
+      "original": "Քանի՞ տարեկան էիր առաջին համբույրիդ ժամանակ։",
+      "propuesta": "Առաջին անգամ համբուրվելիս քանի՞ տարեկան էիր։"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "verdades",
+      "indice": 106,
+      "original": "Բրաուզերիդ պատմության մեջ ո՞րն է ամենաամոթալի բանը, որ կարող ենք գտնել",
+      "propuesta": "Համացանցային որոնումներիդ պատմության մեջ ո՞րն է ամենաամոթալի բանը, որ կարող ենք գտնել"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "verdades",
+      "indice": 115,
+      "original": "Ի՞նչ կանեիր, եթե մորդ մահճակալի կողքի սեղանին վիբրատոր գտնեիր",
+      "propuesta": "Ի՞նչ կանեիր, եթե մորդ անկողնու կողքի պահարանում վիբրատոր գտնեիր"
     }
   ],
   "siguiente": [
     "ios",
     "verdades",
-    60
+    120
   ]
 }
 <!-- AUDIT-END -->
