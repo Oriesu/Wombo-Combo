@@ -178,6 +178,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           283
         ]
+      ],
+      "equipos": [
+        [
+          0,
+          128
+        ]
       ]
     }
   },
@@ -22455,11 +22461,669 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 283,
       "original": "Ège ɖe afɔku me: wɔ burpees ####",
       "propuesta": "Èva kpɔ fukpekpe: wɔ burpee ƒe ŋutilãkpekpeɖeŋu dɔ zi ####."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 0,
+      "original": "----, no sip 1 le single person sia single person si le wò team me ta",
+      "propuesta": "----, no zi ɖeka le wò ƒuƒoƒo me tɔ siwo lɔlɔ̃tɔ mele wo si o la dometɔ ɖe sia ɖe ta."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 1,
+      "original": "----, xlẽ 4 ɖe 4 dzi va ɖo 100. Ne èɖo 100 eye mèwɔ vodada o la, ƒuƒoƒo bubu la maɖu dzi o. Ne èwɔ vodada la, wò ƒuƒoƒo la maɖu dzi ɖe ɣeyiɣi sia me o, eye ƒuƒoƒo bubu la ana dɔ aɖe wò.",
+      "propuesta": "----, xlẽ 4 ɖe 4 dzi va ɖo 100. Ne èɖo 100 eye mèwɔ vodada o la, ƒuƒoƒo bubu la ƒe. Ne èwɔ vodada la, wò ƒuƒoƒo la ƒe, eye ƒuƒoƒo bubu la ana dodokpɔ aɖe wò."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 2,
+      "original": "----, wò team la ate ŋu aɖo wò gbedasi: no sip 1 le phone screen sia screen si gbã alo xɔ scratch le team la me ta",
+      "propuesta": "----, wò ƒuƒoƒo la ŋue wònya le: no zi ɖeka le asitelefon si ƒe ŋkume gbã alo wòxɔ abi la ɖe sia ɖe ta le wò ƒuƒoƒo me."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 3,
+      "original": "----, gblɔ dukɔ atɔ̃ siwo ƒe ŋkɔwo dze egbeaŋlɔdzesi ɖeka dzi le sɛkɔnd 10 me. Ne èwɔe la, ƒuƒoƒo bubu la maɖu dzi o. Ne mèwɔe o la, wò ƒuƒoƒo la maɖu dzi o.",
+      "propuesta": "----, gblɔ dukɔ atɔ̃ siwo ƒe ŋkɔwo dze ŋɔŋlɔdzesi ɖeka dzi le sɛkɔnd 10 me. Ne èwɔe la, ƒuƒoƒo bubu la ƒe. Ne mèwɔe o la, wò ƒuƒoƒo la ƒe."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 4,
+      "original": "----, tia ame ɖeka le wò ƒuƒoƒo me be wòano shot. Ne egbe la, wò ƒuƒoƒo la maɖu dzi ɖe ɣeyiɣi sia me o.",
+      "propuesta": "----, tia ame ɖeka le wò ƒuƒoƒo me be wòano aha ƒe kpluvi ɖeka. Ne meno o la, wò ƒuƒoƒo la ƒe."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 5,
+      "original": "----, dze agbagba be yealã gaɖevi aɖe ade kplu me tso ta fili. Mɔɖeɖe etɔ̃ le asiwò. Ne gaɖevi la yi kplu la me la, ƒuƒoƒo bubu la maɖu dzi o. Ne meyi eme zi etɔ̃awo dometɔ ɖeke o la, wò ƒuƒoƒo la maɖu dzi o.",
+      "propuesta": "----, te kpɔ be yealã gaɖevi ɖeka ade kplu me tso ta ƒe kɔkɔme. Dodokpɔ etɔ̃ le asiwò. Ne gaɖevi la yi kplu la me la, ƒuƒoƒo bubu la ƒe. Ne èwɔ vodada zi etɔ̃awo katã la, wò ƒuƒoƒo la ƒe."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 7,
+      "original": "----, minute 1 le asiwò be nàkpɔ team bubu ƒe awuwo nyuie. Emegbe do go esi woawɔ questions 6 tso outfitawo ŋu. Ne èɖo 3 nyuie la, wò team adzi.",
+      "propuesta": "----, miniti ɖeka le asiwò be nàkpɔ ƒuƒoƒo bubu la ƒe awuwo nyuie. Emegbe dzo le wo gbɔ hafi woasɔ biabia ade tso woƒe awuwo ŋu. Ne èɖo etɔ̃ nyuie la, wò ƒuƒoƒo la aɖu dzi."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 8,
+      "original": "----, wò team la netia be nàwu wò glass alo teammate sia teammate nano sip 1. Afi siae míakpɔ xɔlɔ̃ vavãwo",
+      "propuesta": "----, wò ƒuƒoƒo la natia be nàno wò kplu la katã alo ƒuƒoƒoa me tɔ ɖe sia ɖe nano zi ɖeka. Afisiae míakpɔ xɔ̃ vavãwo."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 9,
+      "original": "----, wò ƒuƒoƒo la nagblɔ egbeaŋlɔdzesiwo tso mamlɛtɔ la dzi ava ɖo gbãtɔ la dzi. Fefewɔla ɖesiaɖe nagblɔ dzesi ɖeka. Ne ame aɖe wɔ vodada la, miaƒe ƒuƒoƒo la maɖu dzi ɖe ɣeyiɣi sia me o. Ne mieɖo A dzi la, ƒuƒoƒo bubu la maɖu dzi o.",
+      "propuesta": "----, wò ƒuƒoƒo la nagblɔ ŋɔŋlɔdzesiwo tso mamlɛtɔ la dzi ava ɖo gbãtɔ la dzi. Fefewɔla ɖe sia ɖe nagblɔ dzesi ɖeka. Ne ame aɖe wɔ vodada la, miaƒe ƒuƒoƒo la ƒe. Ne mieɖo A dzi la, ƒuƒoƒo bubu la ƒe."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 17,
+      "original": "Team sia team netia player ɖeka maɖu shot. Ne ewui la, atsɔ glass la atrɔ ɖe anyigba, atsɔ asibidɛ aɖo dzi eye wòatrɔ zi 5 le eŋu. Ame si wu tsɔtsɔ la adzi.",
+      "propuesta": "Ƒuƒoƒo ɖe sia ɖe natia fefewɔla ɖeka be wòano aha ƒe kpluvi ɖeka. Ne wònoe katã vɔ la, natrɔ kplu la ƒe nu anyi ɖe kplɔ̃ dzi, atsɔ asibidɛ ɖeka aɖo edzi eye wòazɔ xlãe zi atɔ̃. Ame si wu enu kaba wu la aɖu dzi."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 18,
+      "original": "Team sia team netia player ɖeka na ****",
+      "propuesta": "Ƒuƒoƒo ɖesiaɖe netia ame ɖeka be wòaʋli le **** me."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 19,
+      "original": "Team sia team netia player ɖeka na ****",
+      "propuesta": "Ƒuƒoƒo ɖesiaɖe netia ame ɖeka be wòaʋli le **** me."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 20,
+      "original": "Team sia team netia player ɖeka na ****",
+      "propuesta": "Ƒuƒoƒo ɖesiaɖe netia ame ɖeka be wòaʋli le **** me."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 21,
+      "original": "Team sia team netia player ɖeka na ****",
+      "propuesta": "Ƒuƒoƒo ɖesiaɖe netia ame ɖeka be wòaʋli le **** me."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 22,
+      "original": "Team sia team netia player ɖeka na ****",
+      "propuesta": "Ƒuƒoƒo ɖesiaɖe netia ame ɖeka be wòaʋli le **** me."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 23,
+      "original": "Team sia team netia player ɖeka na ****",
+      "propuesta": "Ƒuƒoƒo ɖesiaɖe netia ame ɖeka be wòaʋli le **** me."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 24,
+      "original": "Team sia team netia player ɖeka na ****",
+      "propuesta": "Ƒuƒoƒo ɖesiaɖe netia ame ɖeka be wòaʋli le **** me."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 25,
+      "original": "Team sia team netia player ɖeka na ****",
+      "propuesta": "Ƒuƒoƒo ɖesiaɖe netia ame ɖeka be wòaʋli le **** me."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 26,
+      "original": "Team sia team netia player ɖeka na ****",
+      "propuesta": "Ƒuƒoƒo ɖesiaɖe netia ame ɖeka be wòaʋli le **** me."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 27,
+      "original": "Team sia team netia player ɖeka na ****",
+      "propuesta": "Ƒuƒoƒo ɖesiaɖe netia ame ɖeka be wòaʋli le **** me."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 28,
+      "original": "Team sia team netia player ɖeka na ****",
+      "propuesta": "Ƒuƒoƒo ɖesiaɖe netia ame ɖeka be wòaʋli le **** me."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 29,
+      "original": "Team sia team netia player ɖeka na ****",
+      "propuesta": "Ƒuƒoƒo ɖesiaɖe netia ame ɖeka be wòaʋli le **** me."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 30,
+      "original": "Team sia team netia player ɖeka na ****",
+      "propuesta": "Ƒuƒoƒo ɖesiaɖe netia ame ɖeka be wòaʋli le **** me."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 31,
+      "original": "Team sia team netia player ɖeka na ****",
+      "propuesta": "Ƒuƒoƒo ɖesiaɖe netia ame ɖeka be wòaʋli le **** me."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 32,
+      "original": "Team sia team netia player ɖeka na ****",
+      "propuesta": "Ƒuƒoƒo ɖesiaɖe netia ame ɖeka be wòaʋli le **** me."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 33,
+      "original": "Team sia team netia player ɖeka na ****",
+      "propuesta": "Ƒuƒoƒo ɖesiaɖe netia ame ɖeka be wòaʋli le **** me."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 34,
+      "original": "Team sia team netia player ɖeka na ****",
+      "propuesta": "Ƒuƒoƒo ɖesiaɖe netia ame ɖeka be wòaʋli le **** me."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 35,
+      "original": "Team sia team netia player ɖeka na ****",
+      "propuesta": "Ƒuƒoƒo ɖesiaɖe netia ame ɖeka be wòaʋli le **** me."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 36,
+      "original": "Team sia team netia player ɖeka na ****",
+      "propuesta": "Ƒuƒoƒo ɖesiaɖe netia ame ɖeka be wòaʋli le **** me."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 37,
+      "original": "Team sia team netia player ɖeka na ****",
+      "propuesta": "Ƒuƒoƒo ɖesiaɖe netia ame ɖeka be wòaʋli le **** me."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 38,
+      "original": "Team sia team netia player ɖeka na ****",
+      "propuesta": "Ƒuƒoƒo ɖesiaɖe netia ame ɖeka be wòaʋli le **** me."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 39,
+      "original": "Team sia team netia player ɖeka na ****",
+      "propuesta": "Ƒuƒoƒo ɖesiaɖe netia ame ɖeka be wòaʋli le **** me."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 40,
+      "original": "Team sia team netia player ɖeka na ****",
+      "propuesta": "Ƒuƒoƒo ɖesiaɖe netia ame ɖeka be wòaʋli le **** me."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 41,
+      "original": "Team sia team netia player ɖeka na ****",
+      "propuesta": "Ƒuƒoƒo ɖesiaɖe netia ame ɖeka be wòaʋli le **** me."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 42,
+      "original": "Team sia team netia player ɖeka na ****",
+      "propuesta": "Ƒuƒoƒo ɖesiaɖe netia ame ɖeka be wòaʋli le **** me."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 43,
+      "original": "Team sia team netia player ɖeka na ****",
+      "propuesta": "Ƒuƒoƒo ɖesiaɖe netia ame ɖeka be wòaʋli le **** me."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 44,
+      "original": "Team sia team netia player ɖeka na ****",
+      "propuesta": "Ƒuƒoƒo ɖesiaɖe netia ame ɖeka be wòaʋli le **** me."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 45,
+      "original": "Team sia team netia player ɖeka na ****",
+      "propuesta": "Ƒuƒoƒo ɖesiaɖe netia ame ɖeka be wòaʋli le **** me."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 46,
+      "original": "Team sia team netia player ɖeka na ****",
+      "propuesta": "Ƒuƒoƒo ɖesiaɖe netia ame ɖeka be wòaʋli le **** me."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 47,
+      "original": "Team sia team netia player ɖeka na ****",
+      "propuesta": "Ƒuƒoƒo ɖesiaɖe netia ame ɖeka be wòaʋli le **** me."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 48,
+      "original": "Team sia team netia player ɖeka na ****",
+      "propuesta": "Ƒuƒoƒo ɖesiaɖe netia ame ɖeka be wòaʋli le **** me."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 49,
+      "original": "Team sia team netia player ɖeka na ****",
+      "propuesta": "Ƒuƒoƒo ɖesiaɖe netia ame ɖeka be wòaʋli le **** me."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 50,
+      "original": "Team sia team netia player ɖeka na ****",
+      "propuesta": "Ƒuƒoƒo ɖesiaɖe netia ame ɖeka be wòaʋli le **** me."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 51,
+      "original": "Ƒuƒoƒo ɖesiaɖe netia ame ɖeka be wòakpe ɖe avɔwu fiafia ƒe ʋiʋli me. Ame si fia eƒe awuwo le mɔ si mele nyuie wu le kplɔ̃ dzi o la ƒe ƒuƒoƒo maɖu dzi ɖe ɣeyiɣi sia me o.",
+      "propuesta": "Ƒuƒoƒo ɖe sia ɖe natia ame ɖeka be wòakpe ɖe awuwo fiafia ƒe ʋiʋli me. Ame si fia eƒe awuwo vɔ̃ wu la ƒe ƒuƒoƒo la ƒe."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 52,
+      "original": "Team sia team netia player ɖeka nado go le xɔ la me. Emegbe team sia team naɣla nu 3 ɖe eƒe amewo ƒe ŋutilã dzi. Representativeawo naɖe ŋkuɖoƒe, eye woate ŋu akpɔ team bubu ƒe nuwo le minute 2 me.",
+      "propuesta": "Ƒuƒoƒo ɖesiaɖe netia ame ɖeka be wòado go le xɔ la me. Ne wodogo vɔ la, ƒuƒoƒo ɖesiaɖe naɣla nu etɔ̃ ɖe eƒe amewo dometɔ aɖewo ƒe ŋutilã dzi. Woabla ŋku na amesiwo wodogo la, eye woakpɔ nu siwo ƒuƒoƒo bubu la ɣla katã le miniti eve me. Ƒuƒoƒo si kpɔ nu geɖe wu la aɖu dzi."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 53,
+      "original": "Team sia team netia ame si noa atama wu. Ame eveawo nano sip 1 abe nuxlɔ̃ame ene",
+      "propuesta": "Ƒuƒoƒo ɖe sia ɖe natia ame si noa atama wu. Ame eveawo nano zi ɖeka abe nuxlɔ̃ame ene."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 54,
+      "original": "Team sia team netia player si ƒe ata le nyuie wu.",
+      "propuesta": "Ƒuƒoƒo ɖesiaɖe netia fefewɔla si ƒe atawo le nyuie wu la. Ame eveawo naʋli le klo fewu kple tsitre ƒe ʋiʋli me. Ame si awɔe zi geɖe wu le sɛkɔnd 20 me la aɖu dzi."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 55,
+      "original": "Ƒuƒoƒo ɖesiaɖe netia ame ɖeka na push-up ƒe ʋiʋli. Ame si awɔ push-up ʋɛ aɖewo wu la ƒe ƒuƒoƒo maɖu dzi ɖe ɣeyiɣi sia me o.",
+      "propuesta": "Ƒuƒoƒo ɖe sia ɖe natia ame ɖeka na asiwo ƒe ŋutilãkpekpeɖeŋu dɔ ƒe ʋiʋli. Ame si awɔe zi sue wu la ƒe ƒuƒoƒo la ƒe."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 56,
+      "original": "Team sia team netia representative ɖeka eye woƒe glasswo nayi full.",
+      "propuesta": "Ƒuƒoƒo ɖe sia ɖe natia ame ɖeka eye ame eveawo nayɔ woƒe kpluwo me. Ame gbãtɔ si ano eƒe kplu katã eye wòaka kplu la aɖe atɔ le ya me zi ɖeka eye wòadze le kplɔ̃ dzi kple enu ɖe anyi la aɖu dzi."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 60,
+      "original": "Fefewɔla ɖesiaɖe nagblɔ eƒe zodiac dzesi. Ƒuƒoƒo si me zodiac dzesi vovovo geɖe wu le la aɖu dzi.",
+      "propuesta": "Fefewɔla ɖe sia ɖe nagblɔ eƒe ɣletivi ƒe dzesi. Ƒuƒoƒo si me ɣletivi ƒe dzesi vovovo geɖe wu le la aɖu dzi."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 61,
+      "original": "Team kae no mlɔeba? Enyo. Wona no ake",
+      "propuesta": "Ƒuƒoƒo kae no nu mamlɛtɔ? Enyo. Woagbugbɔ ano nu ake."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 65,
+      "original": "Team si me player si ƒe birthday te ɖe egbe ŋu wu la adzi.",
+      "propuesta": "Ƒuƒoƒo si me ame si ƒe dzigbe te ɖe egbe ŋu wu la le la aɖu dzi."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 66,
+      "original": "Team si me single person geɖe wu le la nawɔ toast na agbe nyui",
+      "propuesta": "Ƒuƒoƒo si me lɔlɔ̃tɔ manɔmee tɔwo sɔ gbɔ wu la nado woƒe kpluwo dzi le agbe nyui ta."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 69,
+      "original": "Team si ƒe glasswo yɔ wu la nawu wo katã. Team members ate ŋu akpe ɖe wo nɔewo ŋu",
+      "propuesta": "Ƒuƒoƒo si ƒe kpluwo yɔ fũ wu la nano wo katã. Miate ŋu akpe ɖe mia nɔewo ŋu."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 71,
+      "original": "Team si me piercing geɖe wu le la adzi.",
+      "propuesta": "Ƒuƒoƒo si me atsyɔ̃ɖonu siwo woɖo ɖe do siwo woƒu ɖe ŋutilã me la sɔ gbɔ wu la aɖu dzi."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 73,
+      "original": "Team si me ame geɖe wu siwo ƒe phone dzi dating app le la nawɔ toast eye woano le lɔlɔ̃ ta",
+      "propuesta": "Ƒuƒoƒo si me ame siwo ƒe asitelefon dzi dɔwɔnu kpena ɖe lɔlɔ̃tɔ didi ŋu la sɔ gbɔ wu la nado woƒe kpluwo dzi eye woano nu le lɔlɔ̃ ta."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 74,
+      "original": "Ƒuƒoƒo si me ame siwo do ŋkukplɔ alo lens ɖe ŋku me la sɔ gbɔ wu la maɖu dzi ɖe ɣeyiɣi sia me o.",
+      "propuesta": "Ƒuƒoƒo si me ame siwo do ŋkukplɔ alo ŋkukplɔ sue ɖe ŋku me la sɔ gbɔ wu la ƒe."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 77,
+      "original": "Team si me ame aɖe dze dɔ yeye gɔme le ɣeyiɣi kpui me la nawɔ toast na eya eye nano. Congrats!",
+      "propuesta": "Ƒuƒoƒo si me ame aɖe dze dɔ yeye gɔme le ɣeyiɣi kpui me la nado kpluwo dzi le eya ta eye woano nu. Míekafu wò le dɔ yeye la ta!"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 79,
+      "original": "Ƒuƒoƒo bubu la naŋlɔ nyawo atɔ̃ le adzame, egbeaŋlɔdzesi ene alo atɔ̃ nanɔ nya ɖesiaɖe me. ----, tia ame ɖeka le wò ƒuƒoƒo me be wòatsɔ eƒe ɖome atata egbeaŋlɔdzesiwo. Miniti eve le asiwò be nàde nyaawo katã dzesi. Ne ède wo katã dzesi la, ƒuƒoƒo bubu la maɖu dzi o. Ne mède wo katã dzesi o la, wò ƒuƒoƒo la maɖu dzi o.",
+      "propuesta": "Ƒuƒoƒo bubu la naŋlɔ nya atɔ̃ le ɣaɣla me, ŋɔŋlɔdzesi ene alo atɔ̃ nanɔ nya ɖe sia ɖe me. ----, tia ame ɖeka le wò ƒuƒoƒo me be wòatsɔ eƒe afɔme atata ŋɔŋlɔdzesiwo. Miniti eve le asiwò be nàde nyaawo katã dzesi. Ne ède wo katã dzesi la, ƒuƒoƒo bubu la ƒe. Ne mèwɔe o la, wò ƒuƒoƒo la ƒe."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 81,
+      "original": "Team si me player si ƒe ga si le eƒe asime fifia sɔ gbɔ wu la adzi.",
+      "propuesta": "Ƒuƒoƒo si me fefewɔla si ƒe ga si le eƒe asi me fifia sɔ gbɔ wu la le la aɖu dzi."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 82,
+      "original": "Team si me ame geɖe wu le jeans me la naɖe buttonwo eye nawɔ toast na comfort",
+      "propuesta": "Ƒuƒoƒo si me ame geɖe wu do dzin awu la naɖe awuawo ƒe nuɖoɖonuwo eye woado woƒe kpluwo dzi le ŋutifafa ta."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 83,
+      "original": "Team gbãtɔ si akpɔ nu ɖeka si dze C dzi, bubu dze M dzi eye bubu dze T dzi la adzi.",
+      "propuesta": "Ƒuƒoƒo gbãtɔ si akpɔ nu ɖeka si dze K dzi, bubu dze M dzi eye bubu dze T dzi la aɖu dzi."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 85,
+      "original": "Team si me ame geɖe wu siwo gakplɔ woƒe ex le Instagram dzi la adzi.",
+      "propuesta": "Ƒuƒoƒo si me ame siwo gakplɔ woƒe lɔlɔ̃tɔ xoxowo ɖe Instagram dzi la sɔ gbɔ wu la aɖu dzi."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 86,
+      "original": "Player si ƒe phone storage yɔ wu la ana eƒe team adzi.",
+      "propuesta": "Fefewɔla si ƒe gigabyte siwo wòzã le eƒe telefon dzi sɔ gbɔ wu la ana eƒe ƒuƒoƒo aɖu dzi."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 88,
+      "original": "Player si ƒe shoe size gã wu le team sia team me la nano",
+      "propuesta": "Fefewɔla si ƒe afɔkpa ƒe lolome gã wu le ƒuƒoƒo ɖe sia ɖe me la nano nu."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 89,
+      "original": "Player gbãtɔ si aka asie ɖe xɔ la ƒe pet ŋu la ana eƒe team adzi. Ne pet mele o la, kaka asie ɖe ame si xle nu sia ŋu.",
+      "propuesta": "Fefewɔla gbãtɔ si atɔ asi ɖe aƒe la me lã aɖe ŋu la ana eƒe ƒuƒoƒo aɖu dzi. Ne aƒe me lã mele afi o la, mitɔ asi ɖe ame si xlẽ nya sia ŋu."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 90,
+      "original": "Player si ate ŋu atsɔ eƒe aɖe akaka eƒe ŋɔti ŋu la ana eƒe team adzi.",
+      "propuesta": "Fefewɔla si ate ŋu atsɔ eƒe aɖe aka eƒe ŋɔti ŋu la ana eƒe ƒuƒoƒo aɖu dzi."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 92,
+      "original": "Player si tso teƒe didi wu va afi sia la na sip 5 na team bubu",
+      "propuesta": "Fefewɔla si tso teƒe diditɔ va afisia la nana ame siwo le ƒuƒoƒo bubu la me nano zi atɔ̃."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 93,
+      "original": "Player si wɔ sex le ɣeyiɣi si te kpɔ wu la ana eƒe team adzi.",
+      "propuesta": "Fefewɔla si wɔ gbɔdɔdɔ le ɣeyiɣi si te ɖe fifia ŋu wu la ana eƒe ƒuƒoƒo aɖu dzi."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 95,
+      "original": "Team gbãtɔ si awɔ group selfie si me ame sia ame wɔ gesture ɖeka la adzi.",
+      "propuesta": "Ƒuƒoƒo gbãtɔ si aɖe wo katã ƒe foto eye wo katã awɔ dzesi ɖeka le eme la aɖu dzi."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 96,
+      "original": "Team gbãtɔ si ana eƒe member eve nagbugbɔ nu kple wo nɔewo la adzi.",
+      "propuesta": "Ƒuƒoƒo gbãtɔ si ana eƒe amewo dometɔ eve nasu nu kple wo nɔewo la aɖu dzi."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 97,
+      "original": "Team gbãtɔ si ana eƒe ame sia ame ƒe ɖa nayi scatter katã la adzi.",
+      "propuesta": "Ƒuƒoƒo gbãtɔ si awɔ eƒe amewo katã ƒe ɖa naxaxa katã la aɖu dzi."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 98,
+      "original": "Player gbãtɔ si afia photo nyui tso eƒe ɖeviɣi la ana eƒe team adzi.",
+      "propuesta": "Fefewɔla gbãtɔ si afia eƒe ɖeviɣi ƒe foto nyui aɖe la ana eƒe ƒuƒoƒo aɖu dzi."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 99,
+      "original": "Fefewɔla gbãtɔ si ate ŋu aƒo nu kple ame si mele afi sia o le video dzi la ana eƒe ƒuƒoƒo aɖu dzi.",
+      "propuesta": "Fefewɔla gbãtɔ si ate ŋu aƒo nu kple ame si mele afisia o ne wo katã ate ŋu akpɔ nɔewo ƒe tata to telefon dzi la ana eƒe ƒuƒoƒo aɖu dzi."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 101,
+      "original": "Team si me pet geɖe wu le la adzi.",
+      "propuesta": "Ƒuƒoƒo si ƒe aƒe me lãwo katã ƒe xexlẽme sɔ gbɔ wu la aɖu dzi."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 102,
+      "original": "Team si me left-handed player geɖe wu le la adzi.",
+      "propuesta": "Ƒuƒoƒo si me fefewɔla siwo zã woƒe mia asi wɔa nu la sɔ gbɔ wu la aɖu dzi."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 103,
+      "original": "Team si me lighter geɖe wu le la adzi.",
+      "propuesta": "Ƒuƒoƒo si me dzoƒoɖonu sɔ gbɔ wu la aɖu dzi."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 104,
+      "original": "Team si ƒe amewo wɔ sport ƒomevi geɖe wu la adzi.",
+      "propuesta": "Ƒuƒoƒo si ƒe amewo wɔ lãmesẽkplefefe vovovo geɖe wu la aɖu dzi."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 105,
+      "original": "Team si adzi 'Happy Birthday' blewu eye dramatic wu la adzi.",
+      "propuesta": "Ƒuƒoƒo si adzi « Happy Birthday » blewu eye wòatsɔ seselelãme vevi wu adzie la aɖu dzi."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 106,
+      "original": "Team si aɖo eɖokui ɖe height order me kabakaba wu la adzi.",
+      "propuesta": "Ƒuƒoƒo si aɖo eƒe amewo ɖe fli me ɖe woƒe kɔkɔme nu kaba wu la aɖu dzi."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 107,
+      "original": "Team si ate ŋu aŋlɔ Burna Boy ƒe ha geɖe wu le second 30 me la adzi.",
+      "propuesta": "Ƒuƒoƒo si aŋlɔ Burna Boy ƒe ha ƒe ŋkɔ geɖe wu le sɛkɔnd 30 me la aɖu dzi."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 108,
+      "original": "Team si ate ŋu aŋlɔ ha geɖe wu siwo me 'drink' le le minute 1 me la adzi.",
+      "propuesta": "Ƒuƒoƒo si aŋlɔ ha geɖe wu siwo me nya «no» le le miniti ɖeka me la aɖu dzi."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 109,
+      "original": "Team si ate ŋu adzi AFRIMA ha ƒe chorus geɖe wu le ha ɖekae me la adzi.",
+      "propuesta": "Ƒuƒoƒo si ate ŋu adzi AFRIMA ƒe hawo ƒe akpa siwo wogbugbɔna dzi la geɖe wu ɖekae la aɖu dzi."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 110,
+      "original": "Team si ate ŋu agblɔ team bubu ƒe players ƒe surnames geɖe wu la adzi.",
+      "propuesta": "Ƒuƒoƒo si ate ŋu agblɔ ƒuƒoƒo bubu la me tɔwo ƒe ƒomeŋkɔ geɖe wu la aɖu dzi."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 111,
+      "original": "Ƒuƒoƒo si me tɔwo ƒe gaƒoɖokui kple asigɛwo sɔ gbɔ wu le wo katã me la ɖua dzi",
+      "propuesta": "Ƒuƒoƒo si me tɔwo ƒe gaƒoɖokui kple asigɛwo sɔ gbɔ wu le wo katã me la aɖu dzi."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 112,
+      "original": "Team si me player si ƒe outfit xɔ asi wu la adzi.",
+      "propuesta": "Fefewɔla si ƒe awuwo xɔ asi wu la ƒe ƒuƒoƒo aɖu dzi."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 113,
+      "original": "Team gbãtɔ si aɖo eɖokui alphabetically le surname nu la adzi.",
+      "propuesta": "Ƒuƒoƒo gbãtɔ si aɖo eƒe amewo ɖe fli me ɖe woƒe ƒomeŋkɔwo ƒe ŋɔŋlɔdzesi ƒe ɖoɖo nu la aɖu dzi."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 114,
+      "original": "Do asi dzi ne èwɔ Wombo Combo kpɔ hafi egbe zã.",
+      "propuesta": "Do asi ɖe dzi ne èwɔ Wombo Combo kpɔ hafi zã sia. Ƒuƒoƒo si me asi siwo wodo ɖe dzi la sɔ gbɔ wu la aɖu dzi."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 115,
+      "original": "Player si ƒe partner le team ɖeka me kplii la nano",
+      "propuesta": "Fefewɔla siwo ƒe lɔlɔ̃tɔwo le ƒuƒoƒo ɖeka me kple wo la nano nu."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 119,
+      "original": "Le fefe ƒe ɣeyiɣi eve me la, ele be ƒuƒoƒo ɖesiaɖe me tɔwo naka asi ɖe wo nɔewo ŋu o. Ne ame eve ka asi ɖe wo nɔewo ŋu la, woƒe ƒuƒoƒo maɖu dzi ɖe ɣeyiɣi ma me o.",
+      "propuesta": "Le fefe ƒe ɣeyiɣi eve me la, mele be ƒuƒoƒo ɖe sia ɖe me tɔwo naka asi ɖe wo nɔewo ŋu o. Ne ame eve ka asi ɖe wo nɔewo ŋu la, woƒe ƒuƒoƒo la ƒe le ɣeyiɣi ma me."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 120,
+      "original": "Ame kae kple eƒe lɔlɔ̃tɔ gble wo nɔewo ɖe ɣeyiɣi si te ɖe fifia ŋu wu? Eƒe ƒuƒoƒo maɖu dzi ɖe ɣeyiɣi sia me o, eye woakpɔ egbɔ be megada gbedeasi ɖe eƒe lɔlɔ̃tɔ xoxo la o.",
+      "propuesta": "Ame kae kple eƒe lɔlɔ̃tɔ gble wo nɔewo ɖe ɣeyiɣi si te ɖe fifia ŋu wu? Eƒe ƒuƒoƒo la ƒe, eye ele be woakpɔ egbɔ be megaɖo gbedeasi na eƒe lɔlɔ̃tɔ tsã o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 125,
+      "original": "Ame sia ame nano sip 1 eye miakaka asi le group hug me be nu si dzɔ le game me la nɔ game me",
+      "propuesta": "Ame sia ame nano zi ɖeka eye miaƒo mia nɔewo ƒe lã ɖekae be nu si dzɔ le fefe la me nɔa fefe la me."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 127,
+      "original": "Ame ɖeka tso ƒuƒoƒo ɖesiaɖe me nalé tsikpe sue aɖe ɖe eƒe asi si wòtu me va se ɖe esime tsikpe la alolo. Ame gbãtɔ si aɖe asi le eŋu la ƒe ƒuƒoƒo maɖu dzi ɖe ɣeyiɣi sia me o.",
+      "propuesta": "Ame ɖeka tso ƒuƒoƒo ɖe sia ɖe me nalé tsikpe sue aɖe ɖe eƒe asi si wòtu me vaseɖe esime tsikpe la atrɔ zu tsi. Ame gbãtɔ si aɖe asi le eŋu la ƒe ƒuƒoƒo la ƒe."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 128,
+      "original": "Valar Drinkghulis: ma mia ɖokui ɖe team eve me, mitɔtrɔ wo nɔewo ŋu eye miawɔ relay be miawu miaƒe drinkwo. Team gbãtɔ si awui la adzi game la",
+      "propuesta": "Valar Drinkghulis: Ma mia ɖokui ɖe ƒuƒoƒo eve me eye mitsi tre ɖe mia nɔewo ŋkume. Ƒu du le mɔ si me miatrɔ nu be miaƒe nonowo navɔ la nu. Ƒuƒoƒo gbãtɔ si wu enu la aɖu fefe la dzi."
     }
   ],
   "siguiente": [
     "non_ios",
-    "equipos",
+    "beber",
     0
   ]
 }
