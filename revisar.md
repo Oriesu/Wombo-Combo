@@ -136,7 +136,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "preferencias": [
         [
           0,
-          79
+          145
         ]
       ]
     },
@@ -1045,12 +1045,103 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 74,
       "original": "어린 아이들이 모두 당신을 가리키며 울기 시작하거나, 나이 많은 사람들이 당신을 돈을 빚진 사람으로 오해하는 것인가요?",
       "propuesta": "모든 어린애가 널 가리키며 울기 vs 모든 노인이 널 자기한테 돈 빌린 사람으로 착각하기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "preferencias",
+      "indice": 82,
+      "original": "애인이 동성에게 너를 버리기 vs 이성에게 너를 버리기?",
+      "propuesta": "애인이 동성을 만나려고 널 떠나기 vs 이성을 만나려고 널 떠나기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "preferencias",
+      "indice": 86,
+      "original": "애인이 사랑하는 애인 한 명 두기 vs 사랑은 안 하지만 수많은 애인 두기?",
+      "propuesta": "애인에게 진심으로 사랑하는 내연 상대가 한 명 있기 vs 사랑하지 않는 내연 상대가 엄청 많이 있기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "preferencias",
+      "indice": 87,
+      "original": "하루에 세 번씩 자신의 그림자가 당신을 죽이려고 하거나 고환 염전을 겪게 하시겠습니까?",
+      "propuesta": "네 그림자가 하루에 세 번씩 널 죽이려고 하기 vs 고환이 꼬이기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "preferencias",
+      "indice": 89,
+      "original": "애인 가족 중 한 명이 널 죽도록 싫어하기 vs 너한테 성적으로 너무 끌려 티를 팍팍 내기?",
+      "propuesta": "장인·장모나 시부모 중 한 명이 널 죽도록 싫어하기 vs 너한테 성적으로 끌려 티를 팍팍 내기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "preferencias",
+      "indice": 94,
+      "original": "별로 매력 없지만 깔끔하고 차 있는 이웃과 데이트하기 vs 환승 여러 번 해서 인생의 사랑 만나러 가기?",
+      "propuesta": "별로 매력 없지만 샤워도 하고 차도 있는 이웃과 데이트하기 vs 버스 두 번, 지하철, 기차를 타고 인생의 사랑을 만나러 가기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "preferencias",
+      "indice": 98,
+      "original": "착한 백만장자의 하인 되기 vs 완전 쓰레기의 연인 되기?",
+      "propuesta": "착한 백만장자의 노예 되기 vs 완전 쓰레기의 연인 되기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "preferencias",
+      "indice": 99,
+      "original": "진짜 불운하지만 아무도 모르기 vs 실제론 아닌데 모두가 네가 불운하다고 믿기?",
+      "propuesta": "남에게 불운을 부르는 사람인데 아무도 모르기 vs 실제론 아닌데 모두가 네가 불운을 부른다고 믿기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "preferencias",
+      "indice": 117,
+      "original": "성기에 문신 vs 전 애인 이름 문신?",
+      "propuesta": "자지 그림 문신하기 vs 전 애인 이름 문신하기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "preferencias",
+      "indice": 123,
+      "original": "꾸며낸 속담으로만 소통해야 하나요, 아니면 모든 대화가 터무니없는 교훈으로 끝나야 하나요?",
+      "propuesta": "지어낸 속담으로만 대화하기 vs 모든 대화를 터무니없는 교훈으로 끝내기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "preferencias",
+      "indice": 125,
+      "original": "항상 따뜻한 베개를 베고 자야 하거나 비누칠을 하는 동안 모욕을 주는 샤워 헤드로 샤워해야 합니까?",
+      "propuesta": "항상 따뜻한 베개를 베고 자기 vs 비누칠할 때마다 샤워기가 널 모욕하기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "preferencias",
+      "indice": 128,
+      "original": "면접 때마다 공룡 의상을 입어야 하거나 광대 복장을 하고 결혼식에 참석해야 합니까?",
+      "propuesta": "모든 면접에 공룡 복장으로 가기 vs 모든 결혼식에 광대 복장으로 가기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "preferencias",
+      "indice": 129,
+      "original": "거대한 벌레가 달처럼 항상 주위를 돌기 vs 외출할 때마다 말 항문에서 열쇠 꺼내기?",
+      "propuesta": "큰 호박벌이 달처럼 항상 네 주위를 돌기 vs 외출할 때마다 말 항문에서 집 열쇠 꺼내기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "preferencias",
+      "indice": 132,
+      "original": "얼굴은 별로인데 몸은 완벽 vs 얼굴은 완벽인데 몸은 별로?",
+      "propuesta": "얼굴은 엉덩이처럼 못생겼지만 몸매는 완벽하기 vs 얼굴은 완벽하지만 몸매는 엉망인 상태로 살기?"
     }
   ],
   "siguiente": [
     "ios",
-    "preferencias",
-    80
+    "verdades",
+    0
   ]
 }
 <!-- AUDIT-END -->
