@@ -224,6 +224,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           133
         ]
+      ],
+      "preferencias": [
+        [
+          0,
+          154
+        ]
       ]
     }
   },
@@ -17916,11 +17922,417 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 133,
       "original": "Nganyi udi mua kuzongana na ex nende kupita bakuabu?",
       "propuesta": "Nganyi udi mua kupingana kudi ex wende kupita bakuabu?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "preferencias",
+      "indice": 1,
+      "original": "Udi usungula tshinyi: kusukula ne mayi a mashika mu hivers 3 anyi bantu 3 banunange bakubenge?",
+      "propuesta": "Udi usungula tshinyi: kusukula ne mayi a mashika mu bikondo 3 bia mashika, anyi bantu 3 ba pa nyuma baudi ne bua kunanga bakubenge?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "preferencias",
+      "indice": 4,
+      "original": "Udi usungula tshinyi: kushintulula sexe diba dionso osinze nansha kukoka kumanya to bébé na cupcake?",
+      "propuesta": "Udi usungula tshinyi: kushintulula sexe webe dîba dionso utua mishiku, anyi kupanga kumanya dishilangana pankatshi pa bébé ne cupcake?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "preferencias",
+      "indice": 5,
+      "original": "Udi usungula tshinyi: kuya diba yonso udi ko glisser nansha kuya na quatre pattes?",
+      "propuesta": "Udi usungula tshinyi: kuya dîba dionso udi uselela, anyi kuya pa bianza ne mabolongo?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "preferencias",
+      "indice": 10,
+      "original": "Udi usungula tshinyi: kujika diba dionso muntu wakakonka 'Udi kuya penyi?' nansha kumisanza diba dionso musambu ya star umue eu mmumanye ebɛti?",
+      "propuesta": "Udi usungula tshinyi: kupeta orgasme dîba dionso muntu wakukonka «Udi uya penyi?», anyi kudisanzila dîba dionso musambu wa Fally Ipupa utamba?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "preferencias",
+      "indice": 11,
+      "original": "Udi usungula tshinyi: kuela meji partenaire webe udi kuenza infidélité nansha utu wenza to, nansha wenza tshio ne oyeba to?",
+      "propuesta": "Udi usungula tshinyi: kuela meji ne partenaire webe udi ukukeba dishima mu dinanga kadi kena wenza nanku to, anyi wenza nanku kadi kuena mumanye to?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "preferencias",
+      "indice": 12,
+      "original": "Udi usungula tshinyi: kupesha like na accident na photo ya kale ya ex webe nansha kutuma nude na erreur mu groupe wa mudimu?",
+      "propuesta": "Udi usungula tshinyi: kupesha like mu tshilema pa photo wa kale wa ex webe, anyi kutuma nude mu tshilema mu groupe WhatsApp wa mudimu?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "preferencias",
+      "indice": 13,
+      "original": "Udi usungula tshinyi: kuenza sexe anal na ntaba ne Kutupu muntu nansha umue umanye, nansha kuenza tshio to kadi Bantu bonso bela meji ne wakenza? Bukata netu, sexe tshidi sexe...",
+      "propuesta": "Udi usungula tshinyi: kuenza sexe anal ne mbuji ne kakuena nansha muntu umue umanye, anyi kubenga kuenza nanku kadi bantu bonso bela meji ne: wakenza? Anu pankatshi petu, sexe i sexe."
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "preferencias",
+      "indice": 16,
+      "original": "Udi usungula tshinyi: kunyangwa diba dionso mbula esimbi wewe nansha kwikala elengi bua bambwa?",
+      "propuesta": "Udi usungula tshinyi: kunyanga dîba dionso mvula yakukua, anyi kuikala tshiakudia tshitu mbwa usua bikole?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "preferencias",
+      "indice": 24,
+      "original": "Udi usungula tshinyi: kukuata 50 000 dollars nansha meilleur meme nebe ukuata million 1?",
+      "propuesta": "Udi usungula tshinyi: kutshimuna 45 000 dollars US, anyi mulunda webe wa pa muoyo atshimune 900 000 dollars US?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "preferencias",
+      "indice": 25,
+      "original": "Udi usungula tshinyi: kuenza loterie nansha monguna nebe ya tshinene abungisa argent nende yonso?",
+      "propuesta": "Udi usungula tshinyi: kutshimuna loterie, anyi muena lukuna webe munene ajimije makuta ende onso?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "preferencias",
+      "indice": 26,
+      "original": "Udi usungula tshinyi: kuela mbila 'Waka Waka' diba dionso osilisi nansha kujika diba dionso Shakira ebɛti?",
+      "propuesta": "Udi usungula tshinyi: kwela mbila «Waka Waka» dîba dionso upeta orgasme, anyi kupeta orgasme dîba dionso Shakira uimba?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "preferencias",
+      "indice": 27,
+      "original": "Udi usungula tshinyi: kuakula na diwi ya Mickey nansha kumvua makanisi nebe na diwi ya chauffeur ya camion molangi ya bidimu 50?",
+      "propuesta": "Udi usungula tshinyi: kuakula ne dîyi dia Mickey, anyi kumvua meji ebe ne dîyi dia chauffeur wa camion wa bidimu 50 utu unua fwanka?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "preferencias",
+      "indice": 31,
+      "original": "Udi usungula tshinyi: dina diebe ikale Adolf Hitler nansha kwikala na tshiseka nende, moustache yonso?",
+      "propuesta": "Udi usungula tshinyi: dîna diebe dikale Adolf Hitler, anyi kuikala ne mpala wende, ne moustache yonso?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "preferencias",
+      "indice": 39,
+      "original": "Udi usungula tshinyi: kumisuba diba dionso waseka nansha kumisala besoin diba dionso obangi?",
+      "propuesta": "Udi usungula tshinyi: kudisuba dîba dionso useka, anyi kudiela bubi dîba dionso ukuata buowa?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "preferencias",
+      "indice": 40,
+      "original": "Udi usungula tshinyi: kwikala 1,30 m nansha 2,40 m?",
+      "propuesta": "Udi usungula tshinyi: kuikala ne 1,30 m anyi 2,40 m wa bula?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "preferencias",
+      "indice": 43,
+      "original": "Udi usungula tshinyi: kubotama riche ne kujimija yonso na bidimu 50, nansha kubotama pauvre ne kuenza loterie na bidimu 50?",
+      "propuesta": "Udi usungula tshinyi: kubutuka ne bupeta ne kujimija bionso ku bidimu 50, anyi kubutuka mupange makuta ne kutshimuna loterie ku bidimu 50?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "preferencias",
+      "indice": 45,
+      "original": "Udi usungula tshinyi: kusukula mubidi kabidi nansha umue nansha kumasturber kabidi nansha umue?",
+      "propuesta": "Udi usungula tshinyi: kubenga kusukula mubidi kabidi, anyi kubenga kudimasturbate kabidi?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "preferencias",
+      "indice": 47,
+      "original": "Udi usungula tshinyi: kumanya to diba bakosaka wewe, nansha kumanya diba yonso ne Bantu bonso bakosaka wewe bikole?",
+      "propuesta": "Udi usungula tshinyi: kupanga kumanya dîba bantu bakubepa, anyi kumanya dîba dionso ne bantu bonso bakubepa bikole?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "preferencias",
+      "indice": 49,
+      "original": "Udi usungula tshinyi: kusua kabidi nansha umue nansha kulingama kabidi nansha umue?",
+      "propuesta": "Udi usungula tshinyi: kubenga kunanga kabidi nansha muntu umue to, anyi kubenga kunangibua kabidi nansha kudi muntu umue to?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "preferencias",
+      "indice": 51,
+      "original": "Udi usungula tshinyi: kwikala kabidi na vacances to nansha kumvua discours ya heure umue ya dictateur umue dinda yonso?",
+      "propuesta": "Udi usungula tshinyi: kubenga kupeta vacances kabidi, anyi kumvua discours wa Fidel Castro wa dîba dimue ku dinda dionso?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "preferencias",
+      "indice": 53,
+      "original": "Udi usungula tshinyi: kutuadija kumvua nyama bibi diba 3 kupwa ya kusukula nansha kusukula anu kumpala ya bantu?",
+      "propuesta": "Udi usungula tshinyi: kutuadija kununkisha bibi mêba 3 panyima pa kusukula mubidi, anyi kusukula mubidi anu kumpala kua bantu?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "preferencias",
+      "indice": 57,
+      "original": "Udi musue kulala mêba muanda mukulu mu minite dikumi, kadi ujuka wela mbila ne: \"Ndi muena mampa!\" kakuyi kuimana mu minite makumi asatu idi ilonda, anyi kuyi dijinga ne kulala nansha kakese, kadi kuikala ne bua kulala anu bu tshiamu tshia nzembu munkatshi mua mêba abidi dituku dionso?",
+      "propuesta": "Udi usungula tshinyi: kulala mêba 8 mu minite 10, kadi ujuke wela mbila «Ndi grille-pain!» minite 30 yonso, anyi kupanga dijinga dia kulala kadi kuimana kayi unyingalala to bu mannequin mêba abidi dituku dionso?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "preferencias",
+      "indice": 58,
+      "original": "Kuikala ne mushindu wa kuikala muntu udi kayi umueneka dîba dionso diudi musue, kadi bilamba biebe bidi anu bimueneka, anyi kuikala ne mushindu wa kupitshila mu bimanu, kadi wela dîyi dia alarme paudi wenza nanku anyi?",
+      "propuesta": "Udi usungula tshinyi: kupanga kuonekana dîba dionso diudi musue, kadi bilamba biebe bidi bimueneka, anyi kupitshila mu bimanu kadi alarme idi ila dîba dionso?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "preferencias",
+      "indice": 60,
+      "original": "Kuikala ne mushindu wa kubuuka, kadi anu ne lubilu lua muntu udi wenda, anyi kuikala ne mushindu wa kuendakana, kadi misangu yonso umueneka muvuale bu nkutshi?",
+      "propuesta": "Udi usungula tshinyi: kubuuka anu ne lubilu lua muntu udi wenda ku makasa, anyi kufika ku muaba wonso lukasa kadi misangu yonso ufika muvuale bu nkutshi?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "preferencias",
+      "indice": 61,
+      "original": "Ne: dîba dionso diudi ubuela mu nzubu, mijiki ya cirque idi ikuata anyi ne: dîba dionso diudi upatuka muntu yonso udiku udi ukuma bianza ne disulakana anyi?",
+      "propuesta": "Udi usungula tshinyi: dîba dionso diudi ubuela mu tshisuku, miziki wa cirque ula, anyi dîba dionso diudi upatuka, bantu bonso bakume bianza ne disanka dia dipatuka diebe?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "preferencias",
+      "indice": 62,
+      "original": "Ne dîba dionso diudi utua mishiku pantalo webe udi upona panshi anyi dîba dionso diudi utua mishiku udi wela mbila bu mbuji?",
+      "propuesta": "Udi usungula tshinyi: dîba dionso utua mishiku pantalon webe upone panshi, anyi dîba dionso upatula mukana bua tulu wele mbila bu mbuji?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "preferencias",
+      "indice": 63,
+      "original": "Udi usungula tshinyi: diba dionso équipe nationale etie but, muntu ya pabuipi ututa wewe bikole, nansha kushikama na buloba eu équipe eu yadi presque champion ebungisa finale ya Coupe du monde?",
+      "propuesta": "Udi usungula tshinyi: dîba dionso équipe nationale wa Congo utea but, muntu udi pabuipi nebe akutape bikole, anyi kusomba mu buloba mu Argentine kavua mutshimune Coupe du monde wa 2022 to?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "preferencias",
+      "indice": 64,
+      "original": "Udi usungula tshinyi: message yonso wakatuma ekende copie kudi ya partenaire webe, nansha destin nebe dituku yonso ikale na hamster eu eponaka biwikala dituku nebe netshikale bimpe nansha bibi?",
+      "propuesta": "Udi usungula tshinyi: message yonso utuma pa WhatsApp ifike kabidi kudi partenaire webe, anyi hamster asungule dituku dionso biwikala neusanke anyi kuukenga?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "preferencias",
+      "indice": 68,
+      "original": "Udi usungula tshinyi: président eu ukaiya ekale extrémiste religieux nansha équipe nationale ya football ekota kabidi nansha umue na Coupe du monde?",
+      "propuesta": "Udi usungula tshinyi: président ulonda ekale extrémiste religieux, anyi équipe nationale wa football kayi mua kubuela kabidi mu Coupe du monde to?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "preferencias",
+      "indice": 72,
+      "original": "Udi usungula tshinyi: musée tshinene efungola exposition ya histoire ya dinanga nebe mujima nansha ulala ngondo 1 na camion ya poubelle?",
+      "propuesta": "Udi usungula tshinyi: Musée national de la RDC ifungule exposition wa malu onso a dinanga diebe, anyi ulale ngondo umue mu camion wa poubelle?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "preferencias",
+      "indice": 79,
+      "original": "Udi usungula tshinyi: Bantu bonso bekale bantu eu bandimaka ete buloba tshidi plat nansha Bantu bonso batuna biakudia na mukana patoke?",
+      "propuesta": "Udi usungula tshinyi: bantu bonso betabe ne buloba budi plate, anyi bantu bonso badie ne mukana mufunguke?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "preferencias",
+      "indice": 80,
+      "original": "Udi usungula tshinyi: contacts nebe yonso bakuata alerte diba dionso wakenza besoin, nansha bakuata tshio diba dionso wewenza sexe?",
+      "propuesta": "Udi usungula tshinyi: contacts yonso ya WhatsApp webe ipete alerte dîba dionso uya ku kabine, anyi dîba dionso wenza sexe?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "preferencias",
+      "indice": 82,
+      "original": "Udi usungula tshinyi: mamu webe ufika masolo érotiques eu wewe udi personnage principal, nansha beaux-parents nebe batula tableau nebe butaka na salon?",
+      "propuesta": "Udi usungula tshinyi: mamu webe afunde masolo érotiques muudi personnage principal, anyi beaux-parents bebe bateke tableau webe wa butaka mu salon wabu?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "preferencias",
+      "indice": 84,
+      "original": "Udi usungula tshinyi: meilleur meme nebe wenza trio na partenaire webe ne umue ba baledi bebe, nansha akosa wewe na entreprise eu nukakangula pamo ne waleka wewe kayi ne argent?",
+      "propuesta": "Udi usungula tshinyi: mulunda webe wa pa muoyo enze trio ne partenaire webe ne mulédi umue wa baledi bebe, anyi akubepe mu entreprise unudi bafungule pamue ne akuleke kayi ne makuta?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "preferencias",
+      "indice": 87,
+      "original": "Udi usungula tshinyi: partenaire webe usambakena na meilleur meme nebe nansha na muntu ya libota nebe?",
+      "propuesta": "Udi usungula tshinyi: partenaire webe alale ne mulunda webe wa pa muoyo, anyi ne muntu wa mu dîku diebe?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "preferencias",
+      "indice": 92,
+      "original": "Udi usungula tshinyi: partenaire webe ekale na amant umue eu utu usua, nansha ba amants ebele eu utu usua to?",
+      "propuesta": "Udi usungula tshinyi: partenaire webe ekale ne amant umue udiyenanga, anyi ba amants ba bungi menemene badiye kayi munange to?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "preferencias",
+      "indice": 93,
+      "original": "Udiku musue bua mundidimbi webe ukushipe misangu isatu ku dituku anyi, anyi wewe nkayebe ukenga ne disama dia tshiadi anyi?",
+      "propuesta": "Udi usungula tshinyi: mundidimbi webe atshishe kukushipa misangu 3 dituku dionso, anyi ukenga ne torsion testiculaire?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "preferencias",
+      "indice": 94,
+      "original": "Udi usungula tshinyi: ba pets nebe eyokana bu klaxon nansha wenza cri ya Tarzan diba dionso udi kusuba?",
+      "propuesta": "Udi usungula tshinyi: musha webe uvue bu klaxon, anyi wela mbila bu Tarzan dîba dionso usuba?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "preferencias",
+      "indice": 100,
+      "original": "Udi usungula tshinyi: kupatuka na voisin nebe eu udi extraordinaire to kadi asukolaka mubidi ne udi na motoka, nansha kukuata ba bus ibidi, transport mukuabu ibidi bua kumona dinanga ya muoyo webe?",
+      "propuesta": "Udi usungula tshinyi: kulongangana ne voisin webe udi kayi wa kitoko bikole to kadi utu usukula mubidi ne udi ne motoka, anyi kukuata ba bus babidi ne ba taxis babidi bua kumona muntu udi munange kukolela?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "preferencias",
+      "indice": 101,
+      "original": "Udi usungula tshinyi: ngondo 6 na lukanu nansha kulekela gardien ya sexe umue nebe usambakena nebe ne upatuka dituku wana?",
+      "propuesta": "Udi usungula tshinyi: kupitshisha ngondo 6 mu lukanu, anyi kulekela gardien wa sexe umue nebe alale nebe ne upatuke dituku adi?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "preferencias",
+      "indice": 104,
+      "original": "Udi usungula tshinyi: ko cancel wewe na public bua erreur nansha kukuata kabidi sexe oral nansha umue?",
+      "propuesta": "Udi usungula tshinyi: bantu bakulekele balonda pa public bua faute, anyi kubenga kupeta sexe oral kabidi nansha musangu umue to?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "preferencias",
+      "indice": 112,
+      "original": "Udi usungula tshinyi: kwikala musicien tshinene eu drogue ebebisi bia menemene, nansha musicien moyen kadi na santé ya bikole?",
+      "propuesta": "Udi usungula tshinyi: kuikala musicien munene mubebishibue bikole ne drogue, anyi musicien wa tshianana kadi ne bukole bua mubidi?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "preferencias",
+      "indice": 115,
+      "original": "Udi usungula tshinyi: kwikala kayi ne-abri ya esengo na buloba ya mosika nansha kwikala Hitler bidimu 2 kumpala amiboma?",
+      "propuesta": "Udi usungula tshinyi: kuikala muntu kayi ne nzubu kadi udi ne disanka mu ditunga dikuabu, anyi kwikala Hitler bidimu 2 kumpala kua kudishipa?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "preferencias",
+      "indice": 120,
+      "original": "Udi usungula tshinyi: kumipangusa matshi anu na nkasa ya nzete nansha kumona diba 10 ya ba émissions ya commérages poso yonso?",
+      "propuesta": "Udi usungula tshinyi: kudisukula matako anu ne makasa a mitshi, anyi kumona ba émissions a commérages mêba 10 lumingu luonso?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "preferencias",
+      "indice": 122,
+      "original": "Udi usungula tshinyi: kukuata diba 3 bualu ujikija nansha kujika na secondes 40?",
+      "propuesta": "Udi usungula tshinyi: kupitshisha mêba 3 kumpala kua kupeta orgasme, anyi kuyipeta mu secondes 40?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "preferencias",
+      "indice": 123,
+      "original": "Udi usungula tshinyi: kutatouer matshi nebe nansha kuenza piercing na ludimi? Bua tshinyi?",
+      "propuesta": "Udi usungula tshinyi: kuteka tatouage ku matako ebe, anyi kuenza piercing mu ludimi? Bua tshinyi?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "preferencias",
+      "indice": 124,
+      "original": "Udi usungula tshinyi: kutatouer mukoshi nansha dina dia ex webe?",
+      "propuesta": "Udi usungula tshinyi: kutatouer pénis anyi dîna dia ex webe?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "preferencias",
+      "indice": 127,
+      "original": "Udi usungula tshinyi: kwikala na tshiseka ya ex webe nansha mubidi wa ex webe?",
+      "propuesta": "Udi usungula tshinyi: kuikala ne mpala wa ex webe anyi mubidi wa ex webe?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "preferencias",
+      "indice": 130,
+      "original": "Kuikala ne bua kuyukila anu ku diambuluisha dia nsumuinu mienza anyi kuikala ne miyuki yebe yonso ijika ne bikadilu bibi anyi?",
+      "propuesta": "Udi usungula tshinyi: kuyukila ne bantu anu ne nsumuinu iudi mufunde wewe nkayebe, anyi kujikija miyuki yebe yonso ne dilongesha dia tshilowa?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "preferencias",
+      "indice": 131,
+      "original": "Udi usungula tshinyi: kukuata ba draps-housses 10 dituku yonso nansha kudia biscuits 10 ya kukauka na dinda kayi ne kunua?",
+      "propuesta": "Udi usungula tshinyi: kufungila ba draps-housses 10 dituku dionso, anyi kudia biscuits 10 miyume ku dinda kayi munue nansha tshintu tshimue to?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "preferencias",
+      "indice": 132,
+      "original": "Udi ne tshia kulala ne tshilamba tshia kulala tshidi anu ne kapia anyi kuowa mâyi ne tshilamba tshia kuowa mâyi tshidi tshikupenda paudi wela sabune anyi?",
+      "propuesta": "Udi usungula tshinyi: kulala ne oreiller udi ne kapia dîba dionso, anyi kusukula ne pommeau de douche utu ukupenda powela savon?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "preferencias",
+      "indice": 133,
+      "original": "Udi usungula tshinyi: kuya exil pambelu ya buloba nansha kupatuka kabidi nansha umue na buloba nebe?",
+      "propuesta": "Udi usungula tshinyi: kuya mu exil pambelu pa ditunga, anyi kupanga kupatuka mu ditunga diebe muoyo webe mujima?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "preferencias",
+      "indice": 135,
+      "original": "Kudi ne tshia kuvuala tshilamba tshia dinosaure ku nkonko yonso ya mudimu anyi kulua ku dibaka dionso muvuale bu muena bundu anyi?",
+      "propuesta": "Udi usungula tshinyi: kuvuala déguisement wa dinosaure ku ba entretiens d'embauche bonso, anyi kuya ku dibaka dionso muvuale bu clown?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "preferencias",
+      "indice": 136,
+      "original": "Udi usungula tshinyi: abeille tshinene ezingaka wewe bu ngondo diba yonso, nansha kubimisa bafungola wa nzubu na anus ya mpunda diba dionso udi musue kupatuka?",
+      "propuesta": "Udi usungula tshinyi: ditumba dinene dia nzoyi dikuzunguluka bu ngondo misangu yonso, anyi kupatula bafungula ba nzubu mu anus wa mpunda dîba dionso diudi musue kupatuka?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "preferencias",
+      "indice": 139,
+      "original": "Udi usungula tshinyi: kwikala na tshiseka bu matshi kadi mubidi wa kukamwa, nansha tshiseka ya muimpe bia menemene kadi mubidi wa bibi?",
+      "propuesta": "Udi usungula tshinyi: kuikala ne mpala mubi bu matako kadi mubidi muimpe menemene, anyi mpala muimpe menemene kadi mubidi mubi?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "preferencias",
+      "indice": 145,
+      "original": "Udi na nyongo ya kufuta: usungule kulomba argent kudi ya mafia nansha kukuata muntu eu mmumanye ne kulomba rançon?",
+      "propuesta": "Udi ne dibanza dia makuta: udi usungula kulomba makuta kudi mafia anyi kukuata muntu udi mumanye ku bukole ne kulomba rançon?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "preferencias",
+      "indice": 147,
+      "original": "Partenaire nebe ne umue ba baledi bebe babongoli mubidi, ne tshidi mua kupingana anu biwikala wewenza sexe na umue. Usungula partenaire webe na mubidi wa muledi nebe, nansha muledi nebe na mubidi wa partenaire?",
+      "propuesta": "Partenaire webe ne mulédi umue wa baledi bebe bashintulula mibidi. Bidi mua kupingana anu biwikala walala ne umue wabu. Neulale ne partenaire webe mu mubidi wa mulédi webe, anyi ne mulédi webe mu mubidi wa partenaire webe?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "preferencias",
+      "indice": 154,
+      "original": "Biwikala usopa tasse ya thé wa muntu: usungula bua iye pa ordinateur webe mupia anyi pa parties génitales ebe?",
+      "propuesta": "Udi umwangata tasse wa thé udi upela: udi usungula amwangike pa ordinateur webe mupia-mupia anyi pa parties génitales ebe?"
     }
   ],
   "siguiente": [
     "non_ios",
-    "preferencias",
+    "verdades",
     0
   ]
 }
