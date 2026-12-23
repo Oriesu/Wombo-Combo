@@ -109,3 +109,30 @@ No quedan dudas específicas documentadas que requieran una entrada independient
 
 - El bloque original mezcla kurmanji en escritura árabe, sorani y cadenas completas en alfabeto latino; se unificó la variedad y se reconstruyeron los 300 pares de Impostor a partir de ES, con apoyo del [diccionario de Chyet](https://ferheng.io/) y [Kurmancî, Instituto Kurdo de París](https://www.institutkurde.org/publications/kurmanci/telechargement/ku52.pdf). Queda por contrastar con hablantes de la variante árabe la naturalidad dialectal del vocabulario especializado de Impostor (especialmente [51,55,85,97,102,127,136,169,174,177,235,248,276]) y los términos sexuales de menor uso documentado. No se ha certificado naturalidad nativa.
 - Para los importes, no hay una PPA doméstica siria reciente y homogénea con España. Se han aproximado mediante precios comparados actuales, conservando USD para el mercado levantino compartido; pendiente un contraste de mayor precisión cuando exista una serie fiable (ver criterios.md).
+
+## Bloque activo de auditoría
+
+<!-- AUDIT-START -->
+{
+  "archivo": "game_data_ku_KURMANJI.json",
+  "base": "4d1d88029620c40a09b0854add06999ca765310d",
+  "blobs": {
+    "ios/game_data_ku_KURMANJI.json": "8d0f465d05111fbb788f92e27fa6f93ab14a2615",
+    "ios/game_data_es_ES.json": "59b6522e478f749c901a185f8d4273f6ec9a7d83",
+    "ios/game_data_en_world.json": "a9780386ab3008332f2f17dcdad957b80a311204",
+    "non_ios/game_data_ku_KURMANJI.json": "142e2b90492242388ac71ac760b1d015fadc5b34",
+    "non_ios/game_data_es_ES.json": "753fb3522df5815761c127a0180a432e18a55575",
+    "non_ios/game_data_en_world.json": "442c4bc6e33d4b8663bbd7d4340e2fd42db11428"
+  },
+  "revisado": {
+    "ios": {},
+    "non_ios": {}
+  },
+  "cambios": [],
+  "siguiente": [
+    "ios",
+    "frikiQuestions",
+    0
+  ]
+}
+<!-- AUDIT-END -->
