@@ -142,6 +142,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           21
         ]
+      ],
+      "challenges123": [
+        [
+          0,
+          34
+        ]
       ]
     },
     "non_ios": {}
@@ -174,12 +180,89 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 19,
       "original": "Iš eilės vardykite žodžio „gerti“ sinonimus ir slengo variantus",
       "propuesta": "Iš eilės vardykite žodžio „gerti“ sinonimus (tinka ir posakiai)"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 3,
+      "original": "Įvardyk 3 vietas, į kurias jau teko įkišti kojas.",
+      "propuesta": "Įvardyk 3 skyles, į kurias jau esi įkišęs kojas."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 6,
+      "original": "Įvardyk 3 draugus, su kuriais galėtum žiūrėti pornografiją.",
+      "propuesta": "Įvardyk 3 draugus, su kuriais galėtum žiūrėti porno."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 8,
+      "original": "Įvardyk 3 tragiškas dainas, kurių žodžius vis tiek visi moka.",
+      "propuesta": "Įvardyk 3 šūdinas dainas, kurių žodžius vis tiek visi moka."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 10,
+      "original": "Įvardyk 3 miestus, kuriuose turėjai sekso.",
+      "propuesta": "Įvardyk 3 miestus, kuriuose esi dulkinęsis."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 12,
+      "original": "Įvardyk 3 dalykus, apie kuriuos sekso metu geriau negalvoti.",
+      "propuesta": "Įvardyk 3 dalykus, apie kuriuos geriau negalvoti dulkinantis."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 13,
+      "original": "Įvardyk 3 didžiulius dalykus, kurie jau buvo patekę į tavo mažą burnytę.",
+      "propuesta": "Įvardyk 3 didžiulius dalykus, kurie jau tilpo į tavo burnytę."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 18,
+      "original": "Įvardyk 3 mažyčius dalykus, kurie vis dar stebina.",
+      "propuesta": "Įvardyk 3 mažyčius dalykus, kurie tave pribloškia."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 19,
+      "original": "Įvardyk 3 priežastis, kodėl gyvenimas be partnerio yra geresnis.",
+      "propuesta": "Įvardyk 3 priežastis, kodėl geriau būti be poros."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 24,
+      "original": "Įvardyk 3 dalykus, kurių vaikystėje nekentei, o dabar dievini.",
+      "propuesta": "Įvardyk 3 dalykus, kurie vaikystėje kėlė šleikštulį, o dabar tau labai patinka."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 25,
+      "original": "Įvardyk 3 dalykus, kuriuos sakytum nusileidęs žemyn ir užuodęs žuvį.",
+      "propuesta": "Įvardyk 3 dalykus, kuriuos pasakytum nusileidęs žemyn ir pajutęs žuvies kvapą."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 32,
+      "original": "Įvardyk 3 dalykus, kuriuos darytum išgėrus per daug „Viagros“, kai pasimatymas atšaukiamas.",
+      "propuesta": "Įvardyk 3 dalykus, kuriuos darytum, jei išgertum per daug „Viagros“, o pasimatymas būtų atšauktas."
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    0
+    35
   ]
 }
 <!-- AUDIT-END -->
