@@ -78,13 +78,561 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     "ios/game_data_es_ES.json": "6eb32c076d894fddc44855ee4b3498508049ae0e"
   },
   "revisado": {
-    "ios": {},
+    "ios": {
+      "frikiQuestions": [
+        [
+          0,
+          21
+        ]
+      ],
+      "challenges123": [
+        [
+          0,
+          413
+        ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          133
+        ]
+      ],
+      "preferencias": [
+        [
+          0,
+          145
+        ]
+      ],
+      "verdades": [
+        [
+          0,
+          179
+        ]
+      ],
+      "retos": [
+        [
+          0,
+          251
+        ]
+      ],
+      "equipos": [
+        [
+          0,
+          113
+        ]
+      ]
+    },
     "non_ios": {}
   },
-  "cambios": [],
+  "cambios": [
+    {
+      "ruta": "ios/game_data_en_PITCAIRN_NORFOLK.json",
+      "lista": "frikiQuestions",
+      "indice": 8,
+      "original": "Take turns naming famous SpongeBob SquarePants quotes",
+      "propuesta": "Take turns naming famous quotes from SpongeBob SquarePants"
+    },
+    {
+      "ruta": "ios/game_data_en_PITCAIRN_NORFOLK.json",
+      "lista": "challenges123",
+      "indice": 0,
+      "original": "Remember the questions, sentences or challenges from the last 3 turns",
+      "propuesta": "Recall the questions, statements or challenges from the last 3 turns"
+    },
+    {
+      "ruta": "ios/game_data_en_PITCAIRN_NORFOLK.json",
+      "lista": "challenges123",
+      "indice": 24,
+      "original": "Name 3 things you hated as a child but love now",
+      "propuesta": "Name 3 things that disgusted you as a child but you love now"
+    },
+    {
+      "ruta": "ios/game_data_en_PITCAIRN_NORFOLK.json",
+      "lista": "challenges123",
+      "indice": 38,
+      "original": "Name 3 things you would give to someone you are hooking up with",
+      "propuesta": "Name 3 things you'd give someone you've been seeing"
+    },
+    {
+      "ruta": "ios/game_data_en_PITCAIRN_NORFOLK.json",
+      "lista": "challenges123",
+      "indice": 59,
+      "original": "Name 3 things you love getting wet",
+      "propuesta": "Name 3 things you love to get wet"
+    },
+    {
+      "ruta": "ios/game_data_en_PITCAIRN_NORFOLK.json",
+      "lista": "challenges123",
+      "indice": 67,
+      "original": "Name 3 excuses for not replying to the last message you got",
+      "propuesta": "Name 3 excuses for not replying to your last WhatsApp message"
+    },
+    {
+      "ruta": "ios/game_data_en_PITCAIRN_NORFOLK.json",
+      "lista": "challenges123",
+      "indice": 84,
+      "original": "Name 3 ways to make last night's hookup leave your place",
+      "propuesta": "Name 3 ways to get last night's date to leave your place"
+    },
+    {
+      "ruta": "ios/game_data_en_PITCAIRN_NORFOLK.json",
+      "lista": "challenges123",
+      "indice": 96,
+      "original": "Name 3 ways to cover a hole in a windshield",
+      "propuesta": "Name 3 ways to cover a hole in a windscreen"
+    },
+    {
+      "ruta": "ios/game_data_en_PITCAIRN_NORFOLK.json",
+      "lista": "challenges123",
+      "indice": 97,
+      "original": "Name 3 things a bartender might say while serving a beer",
+      "propuesta": "Name 3 typical pick-up lines a player would use"
+    },
+    {
+      "ruta": "ios/game_data_en_PITCAIRN_NORFOLK.json",
+      "lista": "challenges123",
+      "indice": 115,
+      "original": "Name 3 moments when you let your date pay",
+      "propuesta": "Name 3 times when you let your date pay"
+    },
+    {
+      "ruta": "ios/game_data_en_PITCAIRN_NORFOLK.json",
+      "lista": "challenges123",
+      "indice": 128,
+      "original": "Name 3 reasons to have hemorrhoids",
+      "propuesta": "Name 3 reasons you might get haemorrhoids"
+    },
+    {
+      "ruta": "ios/game_data_en_PITCAIRN_NORFOLK.json",
+      "lista": "challenges123",
+      "indice": 143,
+      "original": "Name 3 reasons to go to church wearing a thong",
+      "propuesta": "Name 3 reasons to go to church wearing only a G-string"
+    },
+    {
+      "ruta": "ios/game_data_en_PITCAIRN_NORFOLK.json",
+      "lista": "challenges123",
+      "indice": 151,
+      "original": "Name 3 reasons to take a temporary job selling bracelets on the waterfront",
+      "propuesta": "Name 3 reasons to take a temporary job selling bracelets at a waterfront market"
+    },
+    {
+      "ruta": "ios/game_data_en_PITCAIRN_NORFOLK.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "Name 3 reasons to cross to the other side of the street",
+      "propuesta": "Name 3 reasons you would date someone of your own gender"
+    },
+    {
+      "ruta": "ios/game_data_en_PITCAIRN_NORFOLK.json",
+      "lista": "challenges123",
+      "indice": 194,
+      "original": "Give 3 reasons to communicate through Telegram",
+      "propuesta": "Give 3 reasons to use Telegram"
+    },
+    {
+      "ruta": "ios/game_data_en_PITCAIRN_NORFOLK.json",
+      "lista": "challenges123",
+      "indice": 208,
+      "original": "Give 3 reasons to meet your friend's ex",
+      "propuesta": "Give 3 reasons to meet up with your friend's ex"
+    },
+    {
+      "ruta": "ios/game_data_en_PITCAIRN_NORFOLK.json",
+      "lista": "challenges123",
+      "indice": 225,
+      "original": "Give 3 reasons to sleep with both the father and the son, but not the Holy Spirit",
+      "propuesta": "Give 3 reasons to sleep with both the father and the son (but not the Holy Spirit)"
+    },
+    {
+      "ruta": "ios/game_data_en_PITCAIRN_NORFOLK.json",
+      "lista": "challenges123",
+      "indice": 260,
+      "original": "Name 3 things your grandmother always says",
+      "propuesta": "Name 3 phrases your grandmother always says"
+    },
+    {
+      "ruta": "ios/game_data_en_PITCAIRN_NORFOLK.json",
+      "lista": "challenges123",
+      "indice": 270,
+      "original": "Name 3 moments when you squeeze your arse",
+      "propuesta": "Name 3 moments when you clench your arse cheeks"
+    },
+    {
+      "ruta": "ios/game_data_en_PITCAIRN_NORFOLK.json",
+      "lista": "challenges123",
+      "indice": 295,
+      "original": "List the 3 biggest things you have ever put in your mouth",
+      "propuesta": "List the 3 biggest things you have ever eaten"
+    },
+    {
+      "ruta": "ios/game_data_en_PITCAIRN_NORFOLK.json",
+      "lista": "challenges123",
+      "indice": 319,
+      "original": "Name 3 places where you can get wet",
+      "propuesta": "Name 3 places where you could get your dick wet"
+    },
+    {
+      "ruta": "ios/game_data_en_PITCAIRN_NORFOLK.json",
+      "lista": "challenges123",
+      "indice": 371,
+      "original": "Name 3 reasons why you would be willing to catch Covid-19",
+      "propuesta": "Name 3 reasons you'd be willing to catch COVID-19"
+    },
+    {
+      "ruta": "ios/game_data_en_PITCAIRN_NORFOLK.json",
+      "lista": "challenges123",
+      "indice": 386,
+      "original": "Name 3 reasons to cover your private parts in Caesar dressing",
+      "propuesta": "Name 3 reasons to cover your dick in Caesar dressing"
+    },
+    {
+      "ruta": "ios/game_data_en_PITCAIRN_NORFOLK.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 9,
+      "original": "Who's most likely to end up on Big Brother?",
+      "propuesta": "Who's most likely to appear on a reality show like Big Brother?"
+    },
+    {
+      "ruta": "ios/game_data_en_PITCAIRN_NORFOLK.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 20,
+      "original": "Who's most likely to say 'I am not racist, but...' ?",
+      "propuesta": "Who's most likely to say 'I'm not racist, but...'?"
+    },
+    {
+      "ruta": "ios/game_data_en_PITCAIRN_NORFOLK.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 23,
+      "original": "Who's most likely to still be hot at 70?",
+      "propuesta": "Who's most likely to be the hottest at 70?"
+    },
+    {
+      "ruta": "ios/game_data_en_PITCAIRN_NORFOLK.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 61,
+      "original": "Who's most likely to last no time in bed?",
+      "propuesta": "Who's most likely to last no time at all in bed?"
+    },
+    {
+      "ruta": "ios/game_data_en_PITCAIRN_NORFOLK.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 67,
+      "original": "Who's most likely to lose their virginity the latest?",
+      "propuesta": "Who's most likely to lose their virginity last?"
+    },
+    {
+      "ruta": "ios/game_data_en_PITCAIRN_NORFOLK.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 109,
+      "original": "Who's most likely to secretly be a total pervert?",
+      "propuesta": "Who's most likely to be secretly obsessive?"
+    },
+    {
+      "ruta": "ios/game_data_en_PITCAIRN_NORFOLK.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 111,
+      "original": "Who's most likely to post a photo without caring whether everyone else looks terrible?",
+      "propuesta": "Who's most likely to post a photo on social media without caring whether everyone else looks good?"
+    },
+    {
+      "ruta": "ios/game_data_en_PITCAIRN_NORFOLK.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 114,
+      "original": "Who's most likely to help you while you hug the toilet?",
+      "propuesta": "Who's most likely to help you while you're hugging the toilet?"
+    },
+    {
+      "ruta": "ios/game_data_en_PITCAIRN_NORFOLK.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 125,
+      "original": "Who is most likely to have an unplanned pregnancy or get someone pregnant unexpectedly?",
+      "propuesta": "Who is most likely to get pregnant or get someone else pregnant by accident?"
+    },
+    {
+      "ruta": "ios/game_data_en_PITCAIRN_NORFOLK.json",
+      "lista": "preferencias",
+      "indice": 4,
+      "original": "Only be able to walk while slipping around or only crawl?",
+      "propuesta": "Only be able to walk by slipping and sliding or only be able to crawl?"
+    },
+    {
+      "ruta": "ios/game_data_en_PITCAIRN_NORFOLK.json",
+      "lista": "preferencias",
+      "indice": 11,
+      "original": "Accidentally like an old photo of your ex or accidentally send a nude to your work group chat?",
+      "propuesta": "Accidentally like an old photo of your ex or accidentally send a nude to your work WhatsApp group?"
+    },
+    {
+      "ruta": "ios/game_data_en_PITCAIRN_NORFOLK.json",
+      "lista": "preferencias",
+      "indice": 13,
+      "original": "Wake up in the boot of a car with no idea how you got there or open your own boot and find someone sleeping inside?",
+      "propuesta": "Wake up in the boot of a car with no idea how you got there or open the boot of your own car and find someone sleeping inside?"
+    },
+    {
+      "ruta": "ios/game_data_en_PITCAIRN_NORFOLK.json",
+      "lista": "preferencias",
+      "indice": 17,
+      "original": "Be constipated for 1 year or have diarrhea for 1 year?",
+      "propuesta": "Be constipated for 1 year or have diarrhoea for 1 year?"
+    },
+    {
+      "ruta": "ios/game_data_en_PITCAIRN_NORFOLK.json",
+      "lista": "preferencias",
+      "indice": 20,
+      "original": "Win 50 grand or have your best friend win a million?",
+      "propuesta": "Win $50,000 or have your best friend win $1 million?"
+    },
+    {
+      "ruta": "ios/game_data_en_PITCAIRN_NORFOLK.json",
+      "lista": "preferencias",
+      "indice": 27,
+      "original": "Be named Adolf Hitler or have his face, mustache included?",
+      "propuesta": "Be named Adolf Hitler or have his face, moustache included?"
+    },
+    {
+      "ruta": "ios/game_data_en_PITCAIRN_NORFOLK.json",
+      "lista": "preferencias",
+      "indice": 36,
+      "original": "Be 4 ft 3 in tall or 7 ft 10 in tall?",
+      "propuesta": "Be 1.30 m tall or 2.40 m tall?"
+    },
+    {
+      "ruta": "ios/game_data_en_PITCAIRN_NORFOLK.json",
+      "lista": "preferencias",
+      "indice": 59,
+      "original": "Every time your national football team scores, the nearest person hits you hard, or live in a world where the Netherlands beat Spain in the 2010 World Cup final?",
+      "propuesta": "Every time your favourite national football team scores a goal, the nearest person slaps you hard, or live in a world where Iniesta was born in the Netherlands and they won the 2010 World Cup?"
+    },
+    {
+      "ruta": "ios/game_data_en_PITCAIRN_NORFOLK.json",
+      "lista": "preferencias",
+      "indice": 60,
+      "original": "Every message you send is copied to your partner, or every day your fate depends on a hamster deciding whether your day will be good or terrible?",
+      "propuesta": "Have every WhatsApp message you send copied to your partner, or have your fate each day decided by a hamster choosing whether you have a good or terrible day?"
+    },
+    {
+      "ruta": "ios/game_data_en_PITCAIRN_NORFOLK.json",
+      "lista": "preferencias",
+      "indice": 68,
+      "original": "Have the Louvre open an exhibition about your entire love life or sleep inside a rubbish truck for a month?",
+      "propuesta": "Have a major national art gallery open an exhibition about your entire love life or sleep inside a rubbish truck for a month?"
+    },
+    {
+      "ruta": "ios/game_data_en_PITCAIRN_NORFOLK.json",
+      "lista": "preferencias",
+      "indice": 76,
+      "original": "Have all your contacts get a notification every time you have a shit or every time you have sex?",
+      "propuesta": "Have all your WhatsApp contacts get a notification every time you have a shit or every time you have sex?"
+    },
+    {
+      "ruta": "ios/game_data_en_PITCAIRN_NORFOLK.json",
+      "lista": "preferencias",
+      "indice": 94,
+      "original": "Date your neighbour, who is not very attractive but showers and has a car, or take two buses, a boat and a plane to see the love of your life?",
+      "propuesta": "Date your neighbour, who isn't very attractive but showers and has a car, or take two bus rides, a boat and a plane to see the love of your life?"
+    },
+    {
+      "ruta": "ios/game_data_en_PITCAIRN_NORFOLK.json",
+      "lista": "preferencias",
+      "indice": 98,
+      "original": "Be enslaved by a kind millionaire or be the partner of a complete asshole?",
+      "propuesta": "Be the slave of a kind millionaire or be the partner of a complete arsehole?"
+    },
+    {
+      "ruta": "ios/game_data_en_PITCAIRN_NORFOLK.json",
+      "lista": "preferencias",
+      "indice": 108,
+      "original": "Be a happy homeless person in a Democratic-leaning Midwestern US state or be Hitler two years before his suicide?",
+      "propuesta": "Be a happy homeless person in a major city or be Hitler two years before his suicide?"
+    },
+    {
+      "ruta": "ios/game_data_en_PITCAIRN_NORFOLK.json",
+      "lista": "preferencias",
+      "indice": 129,
+      "original": "Have a giant bumblebee orbit you like the Moon all the time or pull your house keys out of a horse's anus every time you want to go out?",
+      "propuesta": "Have a bumblebee orbit you like the Moon all the time or pull your house keys out of a horse's anus every time you want to go out?"
+    },
+    {
+      "ruta": "ios/game_data_en_PITCAIRN_NORFOLK.json",
+      "lista": "preferencias",
+      "indice": 131,
+      "original": "Have one thick, unbreakable 2.5-inch hair growing from your nose or only be allowed to eat pizza with Nutella?",
+      "propuesta": "Have one thick, unbreakable 6 cm hair growing from your nose or only be allowed to eat pizza with Nutella?"
+    },
+    {
+      "ruta": "ios/game_data_en_PITCAIRN_NORFOLK.json",
+      "lista": "verdades",
+      "indice": 11,
+      "original": "Have you ever hooked up with several people in the same night?",
+      "propuesta": "Have you ever made out with several people in the same night?"
+    },
+    {
+      "ruta": "ios/game_data_en_PITCAIRN_NORFOLK.json",
+      "lista": "verdades",
+      "indice": 18,
+      "original": "How many people have you hooked up with?",
+      "propuesta": "How many people have you made out with?"
+    },
+    {
+      "ruta": "ios/game_data_en_PITCAIRN_NORFOLK.json",
+      "lista": "verdades",
+      "indice": 31,
+      "original": "What is the worst thing you did as a child?",
+      "propuesta": "What is the naughtiest thing you did as a child?"
+    },
+    {
+      "ruta": "ios/game_data_en_PITCAIRN_NORFOLK.json",
+      "lista": "verdades",
+      "indice": 67,
+      "original": "You are in danger and call 2 players: who answers immediately and who replies a week later?",
+      "propuesta": "You're in danger and call 2 players: who picks up straight away and who gets back to you a week later?"
+    },
+    {
+      "ruta": "ios/game_data_en_PITCAIRN_NORFOLK.json",
+      "lista": "verdades",
+      "indice": 101,
+      "original": "How old were you when you had your first kiss?",
+      "propuesta": "At what age did you have your first kiss?"
+    },
+    {
+      "ruta": "ios/game_data_en_PITCAIRN_NORFOLK.json",
+      "lista": "verdades",
+      "indice": 117,
+      "original": "What would you do if you accidentally sent a nude to your class or work group and could not delete it?",
+      "propuesta": "What would you do if you accidentally sent a nude to your class or work group chat and couldn't delete it?"
+    },
+    {
+      "ruta": "ios/game_data_en_PITCAIRN_NORFOLK.json",
+      "lista": "verdades",
+      "indice": 122,
+      "original": "What would you do if someone threatened to reveal your biggest secret unless you paid them ten grand?",
+      "propuesta": "What would you do if someone threatened to reveal your biggest secret unless you paid them $10,000?"
+    },
+    {
+      "ruta": "ios/game_data_en_PITCAIRN_NORFOLK.json",
+      "lista": "verdades",
+      "indice": 126,
+      "original": "What would you do if someone offered you five grand to perform a striptease in front of 100 people?",
+      "propuesta": "What would you do if someone offered you $5,000 to perform a striptease in front of 100 people?"
+    },
+    {
+      "ruta": "ios/game_data_en_PITCAIRN_NORFOLK.json",
+      "lista": "verdades",
+      "indice": 155,
+      "original": "If you had to open a store, what would it sell?",
+      "propuesta": "If you had to open a shop, what would it sell?"
+    },
+    {
+      "ruta": "ios/game_data_en_PITCAIRN_NORFOLK.json",
+      "lista": "verdades",
+      "indice": 161,
+      "original": "If you got a dollar for every person you have hooked up with, what could you buy right now?",
+      "propuesta": "If you got $1 for every person you have made out with, what could you buy right now?"
+    },
+    {
+      "ruta": "ios/game_data_en_PITCAIRN_NORFOLK.json",
+      "lista": "verdades",
+      "indice": 163,
+      "original": "Would you eat a cockroach for $300? What is the lowest price you would accept?",
+      "propuesta": "Would you eat a cockroach for $300? How much would it take?"
+    },
+    {
+      "ruta": "ios/game_data_en_PITCAIRN_NORFOLK.json",
+      "lista": "verdades",
+      "indice": 174,
+      "original": "Would you tattoo ----'s face on yourself for 50 grand?",
+      "propuesta": "Would you tattoo ----'s face on yourself for $50,000?"
+    },
+    {
+      "ruta": "ios/game_data_en_PITCAIRN_NORFOLK.json",
+      "lista": "retos",
+      "indice": 8,
+      "original": "Guess 5 things inside a bag or backpack chosen by the other players. One light tap on the back of your head for every wrong guess",
+      "propuesta": "Guess 5 things inside a bag or backpack chosen by the other players. Get a slap on the back of your head for every wrong guess"
+    },
+    {
+      "ruta": "ios/game_data_en_PITCAIRN_NORFOLK.json",
+      "lista": "retos",
+      "indice": 30,
+      "original": "Every other player gives you one slap on any body part they choose or does a squat for each player",
+      "propuesta": "Every other player gives you one slap on a body part of their choice, or you do one squat per other player."
+    },
+    {
+      "ruta": "ios/game_data_en_PITCAIRN_NORFOLK.json",
+      "lista": "retos",
+      "indice": 42,
+      "original": "Whenever a girl wants to go to the toilet, carry her there and back on your back",
+      "propuesta": "Whenever a girl wants to go to the toilet, give her a piggyback ride there and back"
+    },
+    {
+      "ruta": "ios/game_data_en_PITCAIRN_NORFOLK.json",
+      "lista": "retos",
+      "indice": 65,
+      "original": "Declare your love to the first WhatsApp chat (not family or a group)",
+      "propuesta": "Declare your love to the first person in your WhatsApp chat list, excluding family and group chats"
+    },
+    {
+      "ruta": "ios/game_data_en_PITCAIRN_NORFOLK.json",
+      "lista": "retos",
+      "indice": 92,
+      "original": "For the next 2 rounds, move in slow motion",
+      "propuesta": "For the next 2 rounds, act in slow motion"
+    },
+    {
+      "ruta": "ios/game_data_en_PITCAIRN_NORFOLK.json",
+      "lista": "retos",
+      "indice": 93,
+      "original": "For one round, you and ---- must stay hugging",
+      "propuesta": "For one round, you and ---- must stay in each other's arms"
+    },
+    {
+      "ruta": "ios/game_data_en_PITCAIRN_NORFOLK.json",
+      "lista": "retos",
+      "indice": 121,
+      "original": "Send a message proposing sex to the third person in your WhatsApp chats",
+      "propuesta": "Send a message proposing sex to the third person in your WhatsApp chat list"
+    },
+    {
+      "ruta": "ios/game_data_en_PITCAIRN_NORFOLK.json",
+      "lista": "retos",
+      "indice": 193,
+      "original": "Show the last 3 photos in your gallery",
+      "propuesta": "Let the other players see the last 3 photos in your phone's gallery"
+    },
+    {
+      "ruta": "ios/game_data_en_PITCAIRN_NORFOLK.json",
+      "lista": "retos",
+      "indice": 251,
+      "original": "Suck it: do #### burpees",
+      "propuesta": "Suck it up: do #### burpees"
+    },
+    {
+      "ruta": "ios/game_data_en_PITCAIRN_NORFOLK.json",
+      "lista": "equipos",
+      "indice": 49,
+      "original": "Each team chooses the player with the best thighs. They compete to do the most squats in 20 seconds.",
+      "propuesta": "Each team chooses the player with the best thighs. The representative who does the most squats in 20 seconds wins."
+    },
+    {
+      "ruta": "ios/game_data_en_PITCAIRN_NORFOLK.json",
+      "lista": "equipos",
+      "indice": 97,
+      "original": "The team that can sing the most choruses from Eurovision Song Contest entries together wins.",
+      "propuesta": "The team that can sing along to the most choruses from Pacific Break songs wins."
+    },
+    {
+      "ruta": "ios/game_data_en_PITCAIRN_NORFOLK.json",
+      "lista": "equipos",
+      "indice": 107,
+      "original": "Who has the earliest morning alarm? Their team loses the round.",
+      "propuesta": "Who has the earliest alarm set for tomorrow morning? Their team loses the round."
+    }
+  ],
   "siguiente": [
     "ios",
-    "frikiQuestions",
+    "yoNuncaFrases",
     0
   ]
 }
