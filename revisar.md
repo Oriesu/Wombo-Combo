@@ -187,6 +187,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           182
         ]
+      ],
+      "retos": [
+        [
+          0,
+          91
+        ]
       ]
     }
   },
@@ -2703,12 +2709,110 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 177,
       "original": "Lenyelnéd egy idegen spermáját 200 000 forintért? Mennyiért?",
       "propuesta": "Lenyelnéd egy idegen spermáját 170 000 forintért? Mennyiért?"
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "retos",
+      "indice": 0,
+      "original": "---- szívjon neked szívásnyomot oda, ahová akar, vagy igyál 3 kortyot.",
+      "propuesta": "---- csináljon neked szívásnyomot oda, ahová akar. Ha nem teszi, igyál 3 kortyot."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "retos",
+      "indice": 4,
+      "original": "---- és te üljetek egymásnak háttal, és játsszatok el egy telefonszexet. Ha a társaság nem elégedett, mindketten igyatok 3 kortyot.",
+      "propuesta": "---- és te álljatok egymásnak háttal, és játsszatok el egy telefonszexet. Ha a társaság nem elégedett, mindketten igyatok 3 kortyot."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "retos",
+      "indice": 11,
+      "original": "Találj ki 5 dolgot, ami a többiek által kiválasztott táskában vagy hátizsákban lehet. Hibánként igyál.",
+      "propuesta": "Találj ki 5 dolgot, ami a többiek által kiválasztott táskában vagy hátizsákban van. Minden hibáért igyál 1 kortyot."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "retos",
+      "indice": 12,
+      "original": "Tippeld meg mindenki alsóneműjének színét. Hibánként igyál. Ellenőrzésképp meg kell mutatniuk.",
+      "propuesta": "Tippeld meg mindenki alsóneműjének színét. Hibánként igyál 1 kortyot. Ellenőrzésképp meg kell mutatniuk."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "retos",
+      "indice": 13,
+      "original": "Tippeld meg minden játékos cipőméretét. Hibánként igyál.",
+      "propuesta": "Tippeld meg minden játékos cipőméretét. Minden hibáért igyál 1 kortyot."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "retos",
+      "indice": 21,
+      "original": "Táncolj el egy dalt, amit a társaság választ.",
+      "propuesta": "Táncolj egy dalra, amit a társaság választ."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "retos",
+      "indice": 33,
+      "original": "A száddal rajzolj valamit ---- hátára. Ha nem csinálod meg, vagy nem találja ki, mi az, igyál 3 kortyot.",
+      "propuesta": "Csókokkal rajzolj valamit ---- hátára. Ha nem csinálod meg, vagy nem találja ki, mi az, igyál 3 kortyot."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "retos",
+      "indice": 35,
+      "original": "Minden játékos választ egy szót. Küldj valakinek egy üzenetet, amelyben az összes szó szerepel, vagy igyál 4 kortyot",
+      "propuesta": "Minden játékos választ egy szót. Küldj valakinek egy üzenetet, amelyben az összes szó szerepel, vagy igyál 4 kortyot."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "retos",
+      "indice": 37,
+      "original": "Minden más játékos csapjon rád egyszer az általa választott testrészedre, vagy igyál játékosonként 1 kortyot.",
+      "propuesta": "Minden más játékos csapjon rád egyszer az általa választott testrészen, vagy igyál minden másik játékos után 1 kortyot."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "retos",
+      "indice": 48,
+      "original": "Írd oda, hogy „Uhh, de HOT” az első Instagram-poszt alá, amit meglátsz.",
+      "propuesta": "Írd oda, hogy „Hű, de dögös!” az első fotó alá, amit az Instagramon meglátsz."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "retos",
+      "indice": 56,
+      "original": "Meséld el a legcikibb szexuális élményedet, vagy igyál 5 kortyot.",
+      "propuesta": "Meséld el a legrosszabb szexuális élményedet, vagy igyál 5 kortyot."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "retos",
+      "indice": 71,
+      "original": "Lájkold be az első nem híres ember 5 posztját, akit az Instagram feldob, vagy igyál 3 kortyot.",
+      "propuesta": "Lájkold az első nem híres ember 5 fotóját, akit az Instagram feldob, vagy igyál 3 kortyot."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "retos",
+      "indice": 81,
+      "original": "Hagyd, hogy ---- 7 másodpercig fogdossa a feneked. Ha valamelyikőtök tiltakozik, igyál 3 kortyot.",
+      "propuesta": "Hagyd, hogy ---- 7 másodpercig fogdossa a feneked. Aki tiltakozik, igyon 3 kortyot."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "retos",
+      "indice": 89,
+      "original": "Hagyj kitépni néhány szőrszálat a karodból, vagy igyál 3 kortyot.",
+      "propuesta": "Hagyd, hogy kitépjenek néhány szőrszálat a karodból, vagy igyál 3 kortyot."
     }
   ],
   "siguiente": [
     "non_ios",
     "retos",
-    0
+    92
   ]
 }
 <!-- AUDIT-END -->
