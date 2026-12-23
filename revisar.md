@@ -135,7 +135,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          79
+          159
         ]
       ]
     },
@@ -323,12 +323,180 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 78,
       "original": "3 rê bibêje ku tu dikarî li exa xwe şop bihêlî",
       "propuesta": "3 rê bibêje ku tu dikarî li hevjînê xwe yê berê şop bihêlî"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 95,
+      "original": "3 rê bibêje ku bizanî ew pir kûr e",
+      "propuesta": "3 rê bibêje ku bizanî wî endamê xwe yê nêrînê heta dawî têxistiye"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 97,
+      "original": "3 gotinên bartenderê bibêje",
+      "propuesta": "3 gotinên baw ên jinbazekî bibêje"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 98,
+      "original": "3 hevok bibêje ku te bi qasî 'îro hemû li ser hesabê malê ye' kêfxweş bikin",
+      "propuesta": "3 hevok bibêje ku te bi qasî «hemû hatiye dayîn» kêfxweş bikin"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 99,
+      "original": "3 hevok bibêje ku hem di hevpeyvîna karî de hem jî di partyek seks-toy de rast tên",
+      "propuesta": "3 hevok bibêje ku hem di hevpeyvîna karî de hem jî di partiya lîstikên seksî de rast tên"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 105,
+      "original": "3 cih bibêje ku tu îşev organê xwe têxî hundir",
+      "propuesta": "3 cih bibêje ku tu îşev endamê xwe yê nêrînê têxî hundir"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 115,
+      "original": "3 dem bibêje ku te hişt date-a te hesabê bide",
+      "propuesta": "3 dem bibêje ku te hişt kesê hevdîtina te hesabê bide"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 121,
+      "original": "3 sedem bibêje ku tu tenê ji bo temaşekirinê li derdora navenda şevê bigerî",
+      "propuesta": "3 sedem bibêje ku tu di partyê de bigerî tenê ji bo dîtina hevalekî seksî"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 124,
+      "original": "3 sedemên pûç bibêje ku kesek orgiyek bi dapîra xwe re bike",
+      "propuesta": "3 sedem bibêje ku kesek orgiyek bi dapîra xwe re bike"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 126,
+      "original": "3 sedem bibêje ku tu biçî bernameyek date-ê",
+      "propuesta": "3 sedem bibêje ku tu biçî bernameyeka hevdîtinên evînî"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 129,
+      "original": "3 sedem bibêje ku tu bi zilamekî 85 salî re date bikî",
+      "propuesta": "3 sedem bibêje ku tu bi zilamekî 85 salî re hevdîtineka evînî bikî"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 131,
+      "original": "3 tişt bibêje ku dikarî têxî nav qula 'plumber'ê",
+      "propuesta": "3 tişt bibêje ku dikarî têxî nav şikava qûna borîçêkerê"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 136,
+      "original": "3 kes bibêje ku divê biçin transplantasyona porê",
+      "propuesta": "3 kes bibêje ku divê biçin çandina porê"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 137,
+      "original": "3 xwarin bibêje ku tu tim çêdikî lê aşpêjekî profesyonel bi dîtina wan tûf bike",
+      "propuesta": "3 xwarin bibêje ku tu tim çêdikî lê Somer Sivrioğlu bi dîtina wan tûf bike"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 140,
+      "original": "3 testên jiyanmayînê bibêje ku tu tê de yekem bibî",
+      "propuesta": "3 ceribandinên jiyanmayînê bibêje ku tu tê de yekem bibî"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 141,
+      "original": "3 bela bibêje ku bi qasî destşoyî kirin û kaxez tunebûn xerab in",
+      "propuesta": "3 bela bibêje ku bi qasî qezaya mezin kirin û tunebûna kaxeza destşoyê xerab in"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 142,
+      "original": "3 sedemên pûç bibêje ku mirov destşoyiya xwe bike nav destê xwe",
+      "propuesta": "3 sedem bibêje ku mirov qezaya mezin bike nav destê xwe"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 144,
+      "original": "3 sedem bibêje ku tu di date-a Tinderê ya pêş de rûn bi xwe re bibî",
+      "propuesta": "3 sedem bibêje ku tu di hevdîtina xwe ya dî ya Tinderê de rûn bi xwe re bibî"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 146,
+      "original": "3 sedem bibêje ku wêneyên bi exa xwe re jê bibî",
+      "propuesta": "3 sedem bibêje ku wêneyên bi hevjînê xwe yê berê re jê nebibî"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 147,
+      "original": "3 sedem bibêje ku nipple-ê nelelîsî",
+      "propuesta": "3 sedem bibêje ku serê pêsîrê nelelîsî"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 150,
+      "original": "3 sedem bibêje ku hesabek OnlyFans vekî",
+      "propuesta": "3 sedem bibêje ku hesabek li platformeka naveroka seksî ya bi pere vekî"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 151,
+      "original": "3 sedem bibêje ku karê demkî yê firotina bilezikên li cihên geştê qebûl bikî",
+      "propuesta": "3 sedem bibêje ku karê demkî yê firotina bilezikên li kêleka behrê qebûl bikî"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 152,
+      "original": "3 sedem bibêje ku OnlyFans-a lîstikvanê li çepê te dikare pir serkeftî be",
+      "propuesta": "3 sedem bibêje ku hesabê naveroka seksî yê lîstikvanê li çepê te dikare pir serkeftî be"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "3 sedem bibêje ku tu biçî aliyê din ê kolanê",
+      "propuesta": "3 sedem bibêje ku tu bi kesekî heman zayenda xwe re derkevî"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 157,
+      "original": "3 reaksiyon bibêje heke di xiyanetê de te bigirin",
+      "propuesta": "3 kardanewe bibêje heke di xiyanetê de te bigirin"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    80
+    160
   ]
 }
 <!-- AUDIT-END -->
