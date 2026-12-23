@@ -134,7 +134,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "quienMasProbableFrases": [
         [
           0,
-          79
+          133
         ]
       ]
     },
@@ -448,12 +448,26 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 47,
       "original": "애인이 바람피울 것 같은 사람은 누구야?",
       "propuesta": "애인에게 바람맞을 것 같은 사람은 누구야?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 85,
+      "original": "콘돔을 유통기한까지 묵혀 둘 것 같은 사람은 누구야?",
+      "propuesta": "콘돔을 유통기한이 지나도록 묵혀 둘 것 같은 사람은 누구야?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 109,
+      "original": "겉으로는 멀쩡한데 사적으로는 완전 변태일 것 같은 사람은 누구야?",
+      "propuesta": "겉으로는 멀쩡한데 몰래 별난 습관을 갖고 있을 것 같은 사람은 누구야?"
     }
   ],
   "siguiente": [
     "ios",
-    "quienMasProbableFrases",
-    80
+    "preferencias",
+    0
   ]
 }
 <!-- AUDIT-END -->
