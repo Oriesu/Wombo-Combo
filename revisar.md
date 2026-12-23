@@ -126,6 +126,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           113
         ]
+      ],
+      "yoNuncaFrases": [
+        [
+          0,
+          359
+        ]
       ]
     },
     "non_ios": {}
@@ -3987,12 +3993,1853 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 110,
       "original": "Mi bǐ ní hɛn yé ɖée ɖò asì mɛ! Nǔ e dzɔ ɖò ahwan é mɛ ɔ́ ní nɔ̀ ɖò ahwan é mɛ.",
       "propuesta": "Mǐ bí ní kplá así kɔ̀ nú miɖéé! Nǔ e dzɔ ɖò ayihún é mɛ ɔ́ ní nɔ̀ ɖò ayihún é mɛ."
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 0,
+      "original": "Mɛ ɖé sia ɖé ɖɔ nǔ ɖé é má blo kpɔ́n.",
+      "propuesta": "Mɛ ɖokpo ɖokpo na ɖɔ nǔ ɖé é ma blo kpɔ́n ǎ. Mɛ ɖé lɛ ko bloe ɔ́ na do àlɔ̀ jí."
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 1,
+      "original": "Un má ɖɔ na ce kpɔ́n ɖɔ ce tɔ ɖò vi ǎ",
+      "propuesta": "Mɛ aɖeke ma ɖɔ nú ce kpɔ́n ɖɔ adà ce kpɛví ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 2,
+      "original": "Un má ɖɔ na ce kpɔ́n ɖɔ Un má fo hurr ɖò alɔ̃ mɛ ǎ",
+      "propuesta": "Mɛ aɖeke ma ɖɔ nú ce kpɔ́n ɖɔ un nɔ ronfler hwenu un nɔ dɔ alɔ̃ ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 3,
+      "original": "Un má ɖɔ na ce kpɔ́n ɖɔ matso àfɔ̀ ɖò àfɔ̀ jí elabena Un má ɖò tsɔtsɔ kabakaba ǎ",
+      "propuesta": "Mɛ aɖeke ma bia ce kpɔ́n ɖɔ má blo nǔ blɛwu ɖó un nɔ bloe kabakaba wutu ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 4,
+      "original": "Un má ce phone na toilette mɛ kpɔ́n",
+      "propuesta": "Un ma jo tɛ́lɛ́fɔ́nù ce do ɖe adadojí mɛ kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 5,
+      "original": "Condom megbã ɖe ce nu kpɔ́n",
+      "propuesta": "Condom ma gbã hwenu un zãe kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 6,
+      "original": "Nyemaɖu nǔ ɖe mɛ ɖé ɖò afí é nu kpɔ́n ǎ",
+      "propuesta": "Un ma na kísì nú mɛ ɖé ɖò afí é gbeɖé ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 7,
+      "original": "Nyemaɖu nǔ ɖe player ɖé ɖò ce nuɖusi nu kpɔ́n ǎ",
+      "propuesta": "Un ma na kísì nú ayihúntɔ́ ɖé ɖò ce alɔjǐ jí gbeɖé ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 9,
+      "original": "Nyemegblẽ bathroom sín vɔ nǔ vu nú Un má ɖò xwé kpɔ́n ǎ",
+      "propuesta": "Un ma nɔ jo adadojí sín hɔ̀n vuvu do nú un ɖò xwé ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 12,
+      "original": "Un má police station mɛ wá kpɔ́n",
+      "propuesta": "Un má police station mɛ wá kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 13,
+      "original": "Un má camp blo ɖò towo mɛ kpɔ́n",
+      "propuesta": "Un má camp blo ɖò towo mɛ kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 16,
+      "original": "Un má mɛ ɖévò sín private parts shave kpɔ́n",
+      "propuesta": "Un má mɛ ɖévò sín private parts shave kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 17,
+      "original": "Un má police officer fo kpɔ́n",
+      "propuesta": "Un ma xo police officer ɖé kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 20,
+      "original": "Un má akwɛ ɖo bet jí kpɔ́n",
+      "propuesta": "Un má akwɛ ɖo bet jí kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 22,
+      "original": "Un má mɛ scratch alo mɛ scratch ce ɖò sex mɛ kpɔ́n",
+      "propuesta": "Un ma ka mɛ ɖé kpóɖó ce fɛ̀n alo mɛ ɖé ma ka ce ɖò sex mɛ kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 23,
+      "original": "Un má wutu ɖe mɛ na mɛ hwenu nyemese nǔ ɖé towegblɔna ǎ kpɔ́n",
+      "propuesta": "Un ma xo ta nú mɛ ɖé mà se xó é ɖò ɖɔ wɛ kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 25,
+      "original": "Un má ce partner bla ɖò sex mɛ kpɔ́n",
+      "propuesta": "Un má ce partner bla ɖò sex mɛ kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 27,
+      "original": "Un má dance konkon kpɔ́n",
+      "propuesta": "Un ma kɔ ɖù amama kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 28,
+      "original": "Un má dance konkon ɖò mirror nkume kpɔ́n",
+      "propuesta": "Un ma kɔ ɖù amama ɖò nukpɛ́n nukɔn kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 29,
+      "original": "Un má mɛ ɖévò sín glass mɛ nù nǔ hwenu menya ǎ kpɔ́n",
+      "propuesta": "Un má mɛ ɖévò sín vɛ̀rɛ̀ mɛ nù nǔ hwenu menya ǎ kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 30,
+      "original": "Un má mixed drink hú 5 nù ɖò ze ɖokpo mɛ kpɔ́n",
+      "propuesta": "Un má mixed drink hú 5 nù ɖò ze ɖokpo mɛ kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 31,
+      "original": "Un má shot ɖé ɖò dzom mɛ nù kpɔ́n",
+      "propuesta": "Un má shot ɖé ɖò dzom mɛ nù kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 32,
+      "original": "Un má mɛ ɖé ɖò braces mɛ ɖù nǔ ɖe enu kpɔ́n",
+      "propuesta": "Un ma kísì nú mɛ ɖé ɖó gàn ɖò aɖu jí kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 33,
+      "original": "Un má mɛ ɖé má kpɔ́n dzidzɔ ɖò enu ǎ ɖù nǔ ɖe enu kpɔ́n",
+      "propuesta": "Un ma kísì nú mɛ ɖé un lé fu kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 35,
+      "original": "Un má internet jí jlo ali ɖé lɛ jí woato flirt kpɔ́n",
+      "propuesta": "Un má internet jí jlo ali ɖé lɛ jí woato flirt kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 37,
+      "original": "Un ko ba alokan ce kpɔ́n hwenu e un ɖò alɔ ce mɛ é ǎ.",
+      "propuesta": "Un ma ba tɛ́lɛ́fɔ́nù ce hwenu é ɖò alɔ̀ ce mɛ kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 38,
+      "original": "Un má internet jí jlo ali ɖé lɛ jí woato blo oral sex ganji kpɔ́n",
+      "propuesta": "Un má internet jí jlo ali ɖé lɛ jí woato blo oral sex ganji kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 39,
+      "original": "Un má ce nyìkɔ́ jlo ɖò Google jí kpɔ́n",
+      "propuesta": "Un má ce nyìkɔ́ jlo ɖò Google jí kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 41,
+      "original": "Un má do ɖò gotagome kpɔ́n",
+      "propuesta": "Un má do ɖò gotagome kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 42,
+      "original": "Un má do ɖò beach jí kpɔ́n",
+      "propuesta": "Un má do ɖò xu to jí kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 43,
+      "original": "Un má do bɔ̀ toilette sín sìn splasha ce kpɔ́n",
+      "propuesta": "Un má do bɔ̀ adadojí sín sìn splasha ce kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 45,
+      "original": "Un má sex position trɔ elabena cramp xwé ce kpɔ́n",
+      "propuesta": "Un má sex position trɔ elabena cramp xwé ce kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 46,
+      "original": "Un má contact ɖé sín nyìkɔ́ trɔ ɖɔ woamanya mɛ tɛ́ towenye ǎ kpɔ́n",
+      "propuesta": "Un má contact ɖé sín nyìkɔ́ trɔ ɖɔ woamanya mɛ tɛ́ towenye ǎ kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 50,
+      "original": "Un má plan kpóɖó xɔntɔñye cancel ɖɔ mawɔ sex kpóɖó mɛ ɖé kpɔ́n",
+      "propuesta": "Un má plan kpóɖó xɔntɔñye cancel ɖɔ mawɔ sex kpóɖó mɛ ɖé kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 51,
+      "original": "Un má One Direction sín ha ha kpɔ́n",
+      "propuesta": "Un má One Direction sín ha ha kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 54,
+      "original": "Un má goal ɖé womexɔ ǎ ɖù dzidzɔ kpɔ́n",
+      "propuesta": "Un má goal ɖé womexɔ ǎ ɖù dzidzɔ kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 56,
+      "original": "Un má nǔ ɖa hwenu Un má ɖò konkon kpɔ́n",
+      "propuesta": "Un ma ɖa nǔ hwenu un ɖò amama kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 57,
+      "original": "Un má vandalism blo kpɔ́n",
+      "propuesta": "Un má vandalism blo kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 58,
+      "original": "Un má nuɖuɖu ɖé mɛ cannabis ɖò ɖù kpɔ́n",
+      "propuesta": "Un má nuɖuɖu ɖé mɛ cannabis ɖò ɖù kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 59,
+      "original": "Un ko ɖu nǔ e jɛ kɔ́mɛ bo zán sɛ́n cɛju atɔ́ɔ́n tɔn é kpɔ́n ǎ.",
+      "propuesta": "Un ko ɖu nǔ e jɛ kɔ́mɛ bo zán sɛ́n nukún hwihwe 5 tɔn é kpɔ́n ǎ."
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 60,
+      "original": "Un má nuɖuɖu ɖù sín mɛ ɖé sín awu jí kpɔ́n",
+      "propuesta": "Un má nuɖuɖu ɖù sín mɛ ɖé sín awu jí kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 62,
+      "original": "Un má ce penis alo breasts sɔ kpóɖó ce xɔntɔñye tɔ kpɔ́n",
+      "propuesta": "Un má ce adà alo anɔ̆ lɛ sɔ kpóɖó ce xɔntɔñye tɔ kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 63,
+      "original": "Un má mɛ ɖévò kpóɖó ce blo competition ɖɔ míakpɔ mɛ ɖokpo kpɔ́n",
+      "propuesta": "Un má mɛ ɖévò kpóɖó ce blo competition ɖɔ míakpɔ mɛ ɖokpo kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 64,
+      "original": "Un má sticker alo trading-card collection ɖe blibo kpɔ́n",
+      "propuesta": "Un má sticker alo trading-kátì collection ɖe blibo kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 65,
+      "original": "Un má alcohol fle hwenu nyemexɔ sín ɖé sɛ́ ɔ́ jlo ǎ kpɔ́n",
+      "propuesta": "Un má ahan fle hwenu nyemexɔ sín ɖé sɛ́ ɔ́ jlo ǎ kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 66,
+      "original": "Un má nǔ fle ɖò sex shop kpɔ́n",
+      "propuesta": "Un má nǔ fle ɖò sex shop kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 67,
+      "original": "Un má cannabis 25 g hú fle ɖò whe ɖokpo mɛ kpɔ́n",
+      "propuesta": "Un má cannabis 25 g hú fle ɖò whe ɖokpo mɛ kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 69,
+      "original": "Un má car ku hwenu meku ahan ɖò nu kpɔ́n",
+      "propuesta": "Un ma kun mɔ́tɔ́ hwenu ahan ɖò nunye kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 71,
+      "original": "Un má stripper ɖé nyá kpɔ́n",
+      "propuesta": "Un má stripper ɖé nyá kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 72,
+      "original": "Un má mɛ ɖé lɛ kpóɖó mehook up sín xexlẽme kpɔ́n",
+      "propuesta": "Un ma xlẽ mɛ ɖé lɛ un ko kísì nú sín xexlɛ́ kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 77,
+      "original": "Un má race mɛ fu km 10 hú kpɔ́n",
+      "propuesta": "Un má race mɛ fu km 10 hú kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 78,
+      "original": "Un má spirits xwé sɛ́ kpɔ́n",
+      "propuesta": "Un má spirits xwé sɛ́ kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 79,
+      "original": "Un má lìn ɖɔ STI xwé ce kpɔ́n",
+      "propuesta": "Un má lìn ɖɔ STI xwé ce kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 80,
+      "original": "Un má mɛ ɖé ze nyá vɔ̃ bɔ̀ emegbe má kpɔ́n ɖɔ towese conversation ɔ́ bí kpɔ́n",
+      "propuesta": "Un má mɛ ɖé ze nyá vɔ̃ bɔ̀ emegbe má kpɔ́n ɖɔ towese conversation ɔ́ bí kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 85,
+      "original": "Un má New Year resolution ɖé blo wá sɛ́ ɖe nǔwuwu kpɔ́n",
+      "propuesta": "Un má New Year resolution ɖé blo wá sɛ́ ɖe nǔwuwu kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 86,
+      "original": "Un má old photo ɖé like ɖò faute mɛ hwenu Un má ɖò mɛ stalk ɖò online kpɔ́n",
+      "propuesta": "Un ma ɖɔ ɖɔ fɔtó xoxo ɖé nyɔ nú mi ɖò accident mɛ hwenu un ɖò mɛ ɖé kpɔ́n wɛ ɖò internet jí kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 87,
+      "original": "Un má mɛ ɖé sín wutu fo hwenu míele sex from behind kpɔ́n",
+      "propuesta": "Un ma xo mɛ ɖé sín yonu hwenu míele sex blo ɖò gudo nu kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 88,
+      "original": "Un má date ɖé nu sìn bɔ̀ nyemeyi ǎ kpɔ́n",
+      "propuesta": "Un má date ɖé nu sìn bɔ̀ nyemeyi ǎ kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 89,
+      "original": "Un má rim job na mɛ kpɔ́n",
+      "propuesta": "Un ma le mɛ ɖé sín yonu kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 90,
+      "original": "Un má paper ɖé jí ce phone number ɖò na mɛ kpɔ́n",
+      "propuesta": "Un ma na mɛ ɖé wema ɖé mɛ tɛ́lɛ́fɔ́nù ce sín xexlɛ́ ɖò kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 91,
+      "original": "Un ko ɖisa azɔn mɔkpan bo ba fí e è na sɔ́ mɔ̌to ɖó é kpɔ́n ǎ, ɖó un sú euro wè ǎ.",
+      "propuesta": "Un ko ɖisa azɔn mɔkpan bo ba fí e è na sɔ́ mɔ̌to ɖó é kpɔ́n ǎ, ɖó un sú 1 300 FCFA ǎ."
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 92,
+      "original": "Un ɖu axɔ e hwe hú euro wè é kpɔ́n ǎ bɔ un ko ɖó nukún ɖò nǔglɔ ɖɔ mɛ ɖevo ɔ na wɔn.",
+      "propuesta": "Un ɖu axɔ e hwe hú 1 300 FCFA é kpɔ́n ǎ bɔ un ko ɖó nukún ɖò nǔglɔ ɖɔ mɛ ɖevo ɔ na wɔn."
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 95,
+      "original": "Un má mɛ ɖé gblẽ ɖò didi mɛ kpɔ́n",
+      "propuesta": "Un má mɛ ɖé gblẽ ɖò didi mɛ kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 97,
+      "original": "Un má avu sín do gblẽ ɖò ali jí bɔ̀ nyemekɔe ǎ kpɔ́n",
+      "propuesta": "Un ma jo avu sín mĭ ɖò ali jí bo ma kɔe ǎ kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 102,
+      "original": "Un má jlo ɖɔ couple ɖé nadze hlẽ ɖɔ mate nu ahoo kpóɖó mɛ ɖokpo ɖò ye dome kpɔ́n",
+      "propuesta": "Un má jlo ɖɔ couple ɖé nadze hlẽ ɖɔ mate nu ahoo kpóɖó mɛ ɖokpo ɖò ye dome kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 103,
+      "original": "Un má ce mɛ ɖé sín sexual partner títɔ́ kpɔ́n",
+      "propuesta": "Un má ce mɛ ɖé sín sexual partner títɔ́ kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 105,
+      "original": "Un má penis draw ɖe car ɖé fo ɖi jí kpɔ́n",
+      "propuesta": "Un ma ɖe adà sín aworan ɖe mɔ́tɔ́ ɖé ɖò zikpui mɛ jí kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 106,
+      "original": "Un má ɖɔ 'melɔ̃ towe' hwenu nyemesee ɖò jí ǎ kpɔ́n",
+      "propuesta": "Un ma ɖɔ 'Un yi wan nú we' hwenu un ma yi wan nú we ǎ kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 107,
+      "original": "Un má mɛ ɖévò sín nyìkɔ́ yɔ ɖò sex mɛ kpɔ́n",
+      "propuesta": "Un má mɛ ɖévò sín nyìkɔ́ yɔ ɖò sex mɛ kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 108,
+      "original": "Un má ɖɔ 'nyemagano kpɔ́n ǎ' ɖò drunkness godo kpɔ́n",
+      "propuesta": "Un má ɖɔ 'nyemagano kpɔ́n ǎ' ɖò drunkness godo kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 111,
+      "original": "Un ko ɖɔ \"as my partner expliqué\" kpɔ́n ǎ, ɖó un ɖó linlin fucking ɖé bo na gɔ́ na ǎ.",
+      "propuesta": "Un ma ɖɔ 'abe ce xɔntɔn ɖò kílásì mɛ ɖe nǔ ɔ́ mɛ ɖi' hwenu un ma tùn nǔ ɖé ma ɖɔ ɖe jí kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 114,
+      "original": "Un ko ɖɔ \"Un ma lin nuɖe a\" kpɔn nu nuɖe bɔ e ɖo wɛn ɖɔ un ma lin nuɖe do wutu tɔn a.",
+      "propuesta": "Un ma ɖɔ 'Un ma lin nuɖe wú ǎ' nú nǔ ɖé un nɔ lin wú tawun kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 119,
+      "original": "Un ko ɖɔ \"no offense\" kpɔ́n cobo dó xomɛsin nú mɛɖé ǎ.",
+      "propuesta": "Un ma ɖɔ 'Un ma jlo na gblẽ xomɛ towe ǎ' cobo gblẽ xomɛ mɛ ɖé kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 124,
+      "original": "Un ko dɔn nǔ dó jɔhɔn e ɖò jɔhɔnmɛhun ɔ mɛ é wu kpɔ́n ǎ.",
+      "propuesta": "Un ma dɔn nǔ dó jɔhɔn fafe e ɖò air condition mɛ é wu kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 126,
+      "original": "Un má kpɔ́n dzidzɔ ɖò slap xɔxɔ mɛ ɖò sex mɛ kpɔ́n",
+      "propuesta": "Un má kpɔ́n dzidzɔ ɖò slap xɔxɔ mɛ ɖò sex mɛ kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 128,
+      "original": "Un má sperm donate kpɔ́n",
+      "propuesta": "Un ma na akɔ́ sín sperm kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 129,
+      "original": "Un má alɔ̃ azɔ́ ɖò beach jí kpɔ́n",
+      "propuesta": "Un má alɔ̃ azɔ́ ɖò xu to jí kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 130,
+      "original": "Un má lìn mɛ ɖé ɖé ɖò afí é sín sexuality nu kpɔ́n",
+      "propuesta": "Un má lìn mɛ ɖé ɖé ɖò afí é sín sexuality nu kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 131,
+      "original": "Un má ce wutu sín sexuality nu ɖo kpe kpɔ́n",
+      "propuesta": "Un má ce wutu sín sexuality nu ɖo kpe kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 132,
+      "original": "Un má nɔ́ unsure ɖɔ mewɔ sex kpóɖó mɛ ɖé alo ǎ kpɔ́n",
+      "propuesta": "Un má nɔ́ unsure ɖɔ mewɔ sex kpóɖó mɛ ɖé alo ǎ kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 133,
+      "original": "Un má nɔ́ unsure ɖɔ ege xoxo alo ǎ kpɔ́n",
+      "propuesta": "Un má nɔ́ unsure ɖɔ ege xoxo alo ǎ kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 134,
+      "original": "Un má relationship ɖé mɛ nɔ́ hú sín 2 kpɔ́n",
+      "propuesta": "Un ma nɔ wanwǎn kpóɖó mɛ ɖé hú xwè wè kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 135,
+      "original": "Un má sex ɖé mewɔna kpóɖó ex ɖé sín hiãse kpɔ́n",
+      "propuesta": "Un má sex ɖé mewɔna kpóɖó ex ɖé sín hiãse kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 136,
+      "original": "Un má ze mɛ ɖé ɖo ahan ɖò nu ɖɔ mate nu ahoo kplii kpɔ́n",
+      "propuesta": "Un má ze mɛ ɖé ɖo ahan ɖò nu ɖɔ mate nu ahoo kplii kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 139,
+      "original": "Un ko bɛ́ tuto ɖé kpɔ́n ɖó mɛ bǐ ɖò xó ɖɔ dó wǔ tɔn wɛ wutu ǎ.",
+      "propuesta": "Un ma dze série ɖé kpɔkpɔ gɔme ɖó mɛ bí ɖò xó ɖɔ ɖò e wú ko kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 140,
+      "original": "Un má mɛ ɖévò sín sex toys kpɔ́n kpɔ́n",
+      "propuesta": "Un má mɛ ɖévò sín sex toys kpɔ́n kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 142,
+      "original": "Un má brothel mɛ yì kpɔ́n",
+      "propuesta": "Un má brothel mɛ yì kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 145,
+      "original": "Un ko sɛ́ xójlawema ɖé dó mɛ gbɔn alokan jí bo ɖó linlin e è sixu zán dó ɖexlɛ́ ɖò hwɛɖiɖɔ linu é ɖé kpɔ́n ǎ.",
+      "propuesta": "Un ma sɛ́ akwɛ ɖò MTN Mobile akwɛ́ jí kpóɖó wɛ̀n ɖé ye sɔ nu zã abe kpɔnɖe ɖi ɖò hwɛɖiɖɔ mɛ kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 146,
+      "original": "Un má sexual message ɖo na mɛ ɖé má nyi mɛ ɖé medii ǎ kpɔ́n",
+      "propuesta": "Un má sexual wɛ̀n ɖo na mɛ ɖé má nyi mɛ ɖé medii ǎ kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 148,
+      "original": "Un má belch ɖò mɛ ɖù nǔ ɖe enu mɛ kpɔ́n",
+      "propuesta": "Un ma belch hwenu un ɖò kísì nú mɛ ɖé wɛ kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 149,
+      "original": "Un má message ce ex hwenu meku ahan ɖò nu kpɔ́n",
+      "propuesta": "Un má wɛ̀n ce ex hwenu meku ahan ɖò nu kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 150,
+      "original": "Un má mɛ ɖé ɖò afí é blo sex sín gbe sɛ́ kpɔ́n",
+      "propuesta": "Un má mɛ ɖé ɖò afí é blo sex sín gbe sɛ́ kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 151,
+      "original": "Un má xɔntɔñ wè blo sex sín gbe sɛ́ kpɔ́n",
+      "propuesta": "Un má xɔntɔñ wè blo sex sín gbe sɛ́ kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 154,
+      "original": "Un má kpɔ́n mɛ ɖé ɖò shower mɛ ɖò adzame kpɔ́n",
+      "propuesta": "Un má kpɔ́n mɛ ɖé ɖò wŭlɛ̀xɔ́sá mɛ ɖò adzame kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 155,
+      "original": "Un má peek ɖe changing room ɖé ɖò gender ɖé doa ce dzidzɔ mɛ kpɔ́n",
+      "propuesta": "Un má peek ɖe changing room ɖé ɖò gender ɖé doa ce dzidzɔ mɛ kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 156,
+      "original": "Un má ski blo kpɔ́n",
+      "propuesta": "Un má ski blo kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 157,
+      "original": "Un má te ɖe ku nu ɖò party ze mɛ kpɔ́n",
+      "propuesta": "Un má te ɖe ku nu ɖò xwe ze mɛ kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 158,
+      "original": "Un má nɔ́ relationship kpóɖó mɛ ɖé sex addiction ɖò enu kpɔ́n",
+      "propuesta": "Un má nɔ́ relationship kpóɖó mɛ ɖé sex addiction ɖò enu kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 159,
+      "original": "Un má na friend zone mɛ kpɔ́n",
+      "propuesta": "Un má na friend zone mɛ kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 160,
+      "original": "Un má azǎn wè hú nɔ́ sìn manɔme kpɔ́n",
+      "propuesta": "Un ma nɔ azǎn wè hú mà lɛ wŭ kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 161,
+      "original": "Un má sín blibo nɔ́ sex manɔme ɖò hwenu mawɔ sex xoxo godo kpɔ́n",
+      "propuesta": "Un má sín blibo nɔ́ sex manɔme ɖò hwenu mawɔ sex xoxo godo kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 163,
+      "original": "Un má signature fake kpɔ́n",
+      "propuesta": "Un má signature fake kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 165,
+      "original": "Un má azɔ́ alo class nu sìn hangover wutu kpɔ́n",
+      "propuesta": "Un ma gɔn azɔ́ alo kílásì ɖó ta vɛ́ ce ɖó ahan wú kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 166,
+      "original": "Un má fantasy blo ɖɔ mawɔ sex ɖò lift mɛ kpɔ́n",
+      "propuesta": "Un má fantasy blo ɖɔ mawɔ sex ɖò lift mɛ kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 167,
+      "original": "Un má nǔ ɖé nyemewɔ ǎ nu fɔ nǔ ɖɔ Un má bloe kpɔ́n",
+      "propuesta": "Un má nǔ ɖé nyemewɔ ǎ nu fɔ nǔ ɖɔ Un má bloe kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 173,
+      "original": "Un má blo abe sober ɖi ɖò ce mɛjitɔ lɛ nkume hwenu meku ahan ɖò nu kpɔ́n",
+      "propuesta": "Un má blo abe sober ɖi ɖò ce mɛjitɔ lɛ nkume hwenu meku ahan ɖò nu kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 177,
+      "original": "Un má blo abe mɛ ɖé sín partner ɖi kpɔ́n",
+      "propuesta": "Un má blo abe mɛ ɖé sín partner ɖi kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 178,
+      "original": "Un má orgasm fake kpɔ́n",
+      "propuesta": "Un ma blo abe orgasm ɖò jí ce ɖi kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 179,
+      "original": "Un má sex blo kpóɖó mɛ ɖé ɖò srɔ̃ɖeɖe mɛ kpɔ́n",
+      "propuesta": "Un má sex blo kpóɖó mɛ ɖé ɖò srɔ̃ɖeɖe mɛ kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 180,
+      "original": "Un má sex blo kpóɖó mɛ ɖé sín gender sɔ kpóɖó ce tɔ kpɔ́n",
+      "propuesta": "Un má sex blo kpóɖó mɛ ɖé sín gender sɔ kpóɖó ce tɔ kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 181,
+      "original": "Un má sex blo kpóɖó mɛ ɖé menya azǎn ma jí ko kpɔ́n",
+      "propuesta": "Un má sex blo kpóɖó mɛ ɖé menya azǎn ma jí ko kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 182,
+      "original": "Un má sex blo kpóɖó mɛ ɖé blo viwo kpɔ́n",
+      "propuesta": "Un má sex blo kpóɖó mɛ ɖé blo viwo kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 183,
+      "original": "Un má sex blo kpóɖó mɛ ɖé player ɖévò ɖò afí é hã azɔ́ alɔ̃ kplii kpɔ́n",
+      "propuesta": "Un má sex blo kpóɖó mɛ ɖé ayihúntɔ́ ɖévò ɖò afí é hã azɔ́ alɔ̃ kplii kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 184,
+      "original": "Un má sex blo ɖò menstruation whemɛ kpɔ́n",
+      "propuesta": "Un ma sex blo hwenu ce alo ce partner ɖò menstruation mɛ kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 185,
+      "original": "Un má sex blo kpóɖó ex ɖò breakup godo kpɔ́n",
+      "propuesta": "Un má sex blo kpóɖó ex ɖò breakup godo kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 186,
+      "original": "Un má sex blo hwenu ce pet ɖò xwé ɔ́ mɛ kpɔ́n",
+      "propuesta": "Un má sex blo hwenu ce xwélàn ɖò xwé ɔ́ mɛ kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 187,
+      "original": "Un má sex blo kpóɖó colleague kpɔ́n",
+      "propuesta": "Un má sex blo kpóɖó colleague kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 188,
+      "original": "Un má sex blo kpóɖó family member kpɔ́n.",
+      "propuesta": "Un má sex blo kpóɖó family member kpɔ́n ǎ."
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 189,
+      "original": "Un má sex blo kpóɖó tourist kpɔ́n",
+      "propuesta": "Un má sex blo kpóɖó tourist kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 190,
+      "original": "Un má sex blo ɖò xɔntɔñ sín xwé kpɔ́n",
+      "propuesta": "Un má sex blo ɖò xɔntɔñ sín xwé kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 191,
+      "original": "Un má sex blo ɖò ave mɛ kpɔ́n",
+      "propuesta": "Un má sex blo ɖò ave mɛ kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 192,
+      "original": "Un má sex blo ɖò car bonnet jí kpɔ́n",
+      "propuesta": "Un má sex blo ɖò mɔ́tɔ́ bonnet jí kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 193,
+      "original": "Un má sex blo ɖò cinema kpɔ́n",
+      "propuesta": "Un má sex blo ɖò cinema kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 194,
+      "original": "Un má sex blo ɖò car mɛ kpɔ́n",
+      "propuesta": "Un má sex blo ɖò mɔ́tɔ́ mɛ kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 195,
+      "original": "Un má sex blo ɖò ce mɛjitɔ lɛ sín bedroom kpɔ́n",
+      "propuesta": "Un má sex blo ɖò ce mɛjitɔ lɛ sín bedroom kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 196,
+      "original": "Un má sex blo ɖò dɔwɔfe kpɔ́n",
+      "propuesta": "Un má sex blo ɖò dɔwɔfe kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 197,
+      "original": "Un má sex blo ɖò swimming pool kpɔ́n",
+      "propuesta": "Un má sex blo ɖò swimming pool kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 198,
+      "original": "Un má sex blo ɖò beach jí kpɔ́n",
+      "propuesta": "Un má sex blo ɖò xu to jí kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 199,
+      "original": "Un má sex blo ɖò public kpɔ́n",
+      "propuesta": "Un má sex blo ɖò public kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 200,
+      "original": "Un má sex blo ɖò tent mɛ kpɔ́n",
+      "propuesta": "Un má sex blo ɖò tent mɛ kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 201,
+      "original": "Un má sex blo ɖò table jí kpɔ́n",
+      "propuesta": "Un má sex blo ɖò tɛ́bù jí kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 202,
+      "original": "Un má sex blo hwenu mɛ ɖévò ɖò xwé ɔ́ mɛ kpɔ́n",
+      "propuesta": "Un má sex blo hwenu mɛ ɖévò ɖò xwé ɔ́ mɛ kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 203,
+      "original": "Un má sex blo hwenu Un má ɖò porn kpɔm kpɔ́n",
+      "propuesta": "Un má sex blo hwenu Un má ɖò porn kpɔm kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 204,
+      "original": "Un má sex blo hwenu nyemedi ɖɔ mawɔe ǎ kpɔ́n",
+      "propuesta": "Un má sex blo hwenu nyemedi ɖɔ mawɔe ǎ kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 205,
+      "original": "Un má shisha nù kpɔ́n",
+      "propuesta": "Un má shisha nù kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 206,
+      "original": "Un má smoke kpóɖó ce mɛjitɔ lɛ kpɔ́n",
+      "propuesta": "Un má smoke kpóɖó ce mɛjitɔ lɛ kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 207,
+      "original": "Un má smoke kpóɖó family member kpɔ́n",
+      "propuesta": "Un má smoke kpóɖó family member kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 208,
+      "original": "Un má cannabis smoke kpɔ́n",
+      "propuesta": "Un má cannabis smoke kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 210,
+      "original": "Un má akwɛ ɖé asɔ kpóɖó afeɖufe sín rent mois ɖokpo sín tɔ hú ze fle awu ɖò azǎn ɖokpo mɛ kpɔ́n",
+      "propuesta": "Un ma zã akwɛ 300 000 FCFA hú bo fle awù ɖò azǎn ɖokpo mɛ kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 211,
+      "original": "Un má akwɛ gègé hú ze fle alcohol hú nuɖuɖu ɖò mois ɖokpo mɛ kpɔ́n",
+      "propuesta": "Un má akwɛ gègé hú ze fle ahan hú nuɖuɖu ɖò sun ɖokpo mɛ kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 212,
+      "original": "Un má moan kpóɖó gbe sesẽ wutu ɖò sex mɛ kpɔ́n",
+      "propuesta": "Un má moan kpóɖó gbe sesẽ wutu ɖò sex mɛ kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 214,
+      "original": "Un má do gbe ɖe boss ce jí kpɔ́n",
+      "propuesta": "Un má do gbe ɖe gǎn ce jí kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 215,
+      "original": "Un má porn video save ɖò favourites kpɔ́n",
+      "propuesta": "Un má porn video save ɖò favourites kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 220,
+      "original": "Un má nǔ sexual ɖé blo ɖò school alo university kpɔ́n",
+      "propuesta": "Un má nǔ sexual ɖé blo ɖò sùkú alo university kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 221,
+      "original": "Un má xɔntɔñ yeye blo ɖò nightclub bathroom kpɔ́n",
+      "propuesta": "Un má xɔntɔñ yeye blo ɖò nightclub wŭlɛ̀xɔ́sá kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 222,
+      "original": "Un má he ɖokui ɖò mɛ ɖé sín kiss nu kpɔ́n",
+      "propuesta": "Un ma he ceɖéé ɖò mɛ ɖé jlo na kísì nú ce nu kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 223,
+      "original": "Un má class nu sìn kpɔ́n",
+      "propuesta": "Un má kílásì nu sìn kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 224,
+      "original": "Un má nɔ́ konkon ɖò beach kpɔ́n",
+      "propuesta": "Un ma nɔ amama ɖò xu to kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 225,
+      "original": "Un má titjob na mɛ alo xwé kpɔ́n",
+      "propuesta": "Un má titjob na mɛ alo xwé kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 226,
+      "original": "Un má skydiving blo kpɔ́n",
+      "propuesta": "Un má skydiving blo kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 227,
+      "original": "Un ko lɔn lɔn kpɔ́n ǎ .",
+      "propuesta": "Un ma lɔn sín fí gaga kpóɖó kàn ɖé nɔ he mɛ gɔ ɖi bungee jumping kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 228,
+      "original": "Un má sexting blo kpɔ́n",
+      "propuesta": "Un má sexting blo kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 229,
+      "original": "Un má snowboard blo kpɔ́n",
+      "propuesta": "Un má snowboard blo kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 230,
+      "original": "Un má surf blo kpɔ́n",
+      "propuesta": "Un má surf blo kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 231,
+      "original": "Un má topless blo kpɔ́n",
+      "propuesta": "Un ma zɔ ɖò mɛ bí nukɔn bo anɔ̆ ce lɛ ɖe go kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 232,
+      "original": "Un má 69 blo kpɔ́n",
+      "propuesta": "Un má 69 blo kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 233,
+      "original": "Un má na belch contest mɛ kpɔ́n",
+      "propuesta": "Un má na belch contest mɛ kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 234,
+      "original": "Un má livestream blo kpɔ́n",
+      "propuesta": "Un ma blo livestream ɖò Twitch jí kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 235,
+      "original": "Un má restaurant alo bar gblẽ ɖi hwenu nyemexe fe ǎ kpɔ́n",
+      "propuesta": "Un má restaurant alo bar gblẽ ɖi hwenu nyemexe fe ǎ kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 236,
+      "original": "Un má striptease blo kpɔ́n",
+      "propuesta": "Un má striptease blo kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 237,
+      "original": "Un má threesome blo kpɔ́n",
+      "propuesta": "Un má threesome blo kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 241,
+      "original": "Un má list blo ɖò mɛ ɖé lɛ kpóɖó mehook up nu kpɔ́n",
+      "propuesta": "Un ma kan mɛ ɖé lɛ un ko kísì nú lɛ sín nyìkɔ́ bí kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 242,
+      "original": "Un má blo ɖokui vomit ɖɔ mate nu agano kpɔ́n",
+      "propuesta": "Un má blo ɖokui vomit ɖɔ mate nu agano kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 243,
+      "original": "Un má ɖé ɖò police nkume kpɔ́n",
+      "propuesta": "Un má ɖé ɖò police nkume kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 244,
+      "original": "Un má yì class hwenu meku ahan ɖò nu kpɔ́n",
+      "propuesta": "Un má yì kílásì hwenu meku ahan ɖò nu kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 245,
+      "original": "Un má yì class hwenu mehigh kpɔ́n",
+      "propuesta": "Un má yì kílásì hwenu mehigh kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 247,
+      "original": "Un ko yì bló tuto ɖé kpɔ́n bo kudeji ɖɔ un ɖó wema lɛ bǐ ǎ, bɔ wema e sín hudo un ɖó é pɛ́pɛ́pɛ́pɛ́pɛ́ un ko ɖò hudo wɛ ǎ.",
+      "propuesta": "Un ma yì acɛkpikpa sín byùrò bo lin ɖɔ wema lɛ bí ɖò asì ce mɛ, amɔ wema ɖokpo e un hiã é ma ɖò asì ce mɛ ǎ kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 248,
+      "original": "Un má casino yì kpɔ́n",
+      "propuesta": "Un má casino yì kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 249,
+      "original": "Un má strip club yì kpɔ́n",
+      "propuesta": "Un má strip club yì kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 251,
+      "original": "Un má festival yì kpɔ́n",
+      "propuesta": "Un má festival yì kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 252,
+      "original": "Un má hotel room book sex ko wutu kpɔ́n",
+      "propuesta": "Un má hotel room book sex ko wutu kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 253,
+      "original": "Un má yì bathroom hwenu bill wá ɖɔ mɛ ɖévò axe ɖe ce te kpɔ́n",
+      "propuesta": "Un má yì wŭlɛ̀xɔ́sá hwenu bill wá ɖɔ mɛ ɖévò axe ɖe ce te kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 254,
+      "original": "Un má yì cinema kpóɖó mɛ ɖé hlavã ɖɔ maka asie ɖe enu kpɔ́n",
+      "propuesta": "Un má yì cinema kpóɖó mɛ ɖé hlavã ɖɔ maka asie ɖe enu kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 255,
+      "original": "Un má psychologist alo therapist gɔ yì kpɔ́n",
+      "propuesta": "Un má psychologist alo therapist gɔ yì kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 256,
+      "original": "Un má cemetery yì ɖò ze kpɔ́n",
+      "propuesta": "Un má cemetery yì ɖò ze kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 257,
+      "original": "Un má do go underwear manɔme kpɔ́n",
+      "propuesta": "Un má do go avɔ̀ ɖé ɖò awù te manɔme kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 258,
+      "original": "Un má mɛ ɖé dze agbagba ɖɔ toweagblẽ é sín partner ɖò ce nusẽ mɛ kpɔ́n",
+      "propuesta": "Un má mɛ ɖé dze agbagba ɖɔ toweagblẽ é sín partner ɖò ce nusẽ mɛ kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 259,
+      "original": "Un má ce mɛjitɔ lɛ busu ɖò gègé vɔ̃ mɛ kpɔ́n",
+      "propuesta": "Un má ce mɛjitɔ lɛ busu ɖò gègé vɔ̃ mɛ kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 261,
+      "original": "Un má dze agbagba ɖɔ mayɔ spirit ɖé kpɔ́n.",
+      "propuesta": "Un ma tɛn kpɔn bo yɔ yɛ̀ ɖé kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 262,
+      "original": "Un má dze agbagba ɖɔ mahoo kpóɖó famous person kpɔ́n",
+      "propuesta": "Un má dze agbagba ɖɔ mahoo kpóɖó famous person kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 263,
+      "original": "Un má dze agbagba ɖɔ mana xɔntɔñ ɖé sín sexual desire na do kpɔ́n",
+      "propuesta": "Un má dze agbagba ɖɔ mana xɔntɔñ ɖé sín sexual desire na do kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 264,
+      "original": "Un má dze agbagba ɖò anal sex nu bɔ̀ nǔ meyɔ ǎ kpɔ́n",
+      "propuesta": "Un má dze agbagba ɖò anal sex nu bɔ̀ nǔ meyɔ ǎ kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 265,
+      "original": "Un má blo roleplay personnage ɖé tɔn ɖò sex hwenu kpɔ́n",
+      "propuesta": "Un má blo roleplay personnage ɖé tɔn ɖò sex hwenu kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 266,
+      "original": "Un má ze role-playing/RPG game kpɔ́n",
+      "propuesta": "Un má ze role-playing/RPG ayihún kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 267,
+      "original": "Un má spin the bottle blo kpɔ́n",
+      "propuesta": "Un má spin the bottle blo kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 268,
+      "original": "Un má gross sexual dare game ɖé mɛ nuɖuɖu ɖò blo kpɔ́n",
+      "propuesta": "Un má gross sexual dare ayihún ɖé mɛ nuɖuɖu ɖò blo kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 269,
+      "original": "Un má Wombo Combo blo kpɔ́n",
+      "propuesta": "Un má Wombo Combo blo kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 270,
+      "original": "Hafi egbe ze wá ɔ́, Un má Wombo Combo blo kpɔ́n",
+      "propuesta": "Hafi egbe ze wá ɔ́, Un má Wombo Combo blo kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 271,
+      "original": "Un má beer pong jí kpɔ́n",
+      "propuesta": "Un má bia pong jí kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 272,
+      "original": "Un má paintball blo kpɔ́n",
+      "propuesta": "Un má paintball blo kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 273,
+      "original": "Un má strip poker blo kpɔ́n",
+      "propuesta": "Un má strip poker blo kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 274,
+      "original": "Un má video game ɖokpo blo hú hour 500 kpɔ́n",
+      "propuesta": "Un ma video ayihún ɖokpo blo hú ganxixo 500 kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 276,
+      "original": "Un má mɛ ɖé sín anus leme alo mɛ ɖò ce tɔ leme kpɔ́n",
+      "propuesta": "Un ma le mɛ ɖé sín yonu alo mɛ ɖé ma le ce tɔn kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 277,
+      "original": "Un má mɛ ɖévò sín phone xle ɖò adzame kpɔ́n",
+      "propuesta": "Un má mɛ ɖévò sín tɛ́lɛ́fɔ́nù xle ɖò adzame kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 279,
+      "original": "Un má ce phone do jí wutu ɖɔ makpɔ network kpɔ́n",
+      "propuesta": "Un má ce tɛ́lɛ́fɔ́nù do jí wutu ɖɔ makpɔ network kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 280,
+      "original": "Un má hook up kpóɖó mɛ ɖé ɖɔ mana mɛ ɖévò sín jealous ado kpɔ́n",
+      "propuesta": "Un má hook up kpóɖó mɛ ɖé ɖɔ mana mɛ ɖévò sín jealous ado kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 281,
+      "original": "Un má hook up kpóɖó mɛ ɖé hwenu Un má ɖò relationship mɛ kpɔ́n",
+      "propuesta": "Un má hook up kpóɖó mɛ ɖé hwenu Un má ɖò relationship mɛ kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 282,
+      "original": "Un má hook up kpóɖó bartender kpɔ́n",
+      "propuesta": "Un má hook up kpóɖó bartender kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 283,
+      "original": "Un má hook up kpóɖó mɛ ɖé ɖò online kpɔ́n",
+      "propuesta": "Un ma yi wan nú mɛ ɖé ɖò internet jí kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 284,
+      "original": "Un má female teacher ɖé yɔ 'Mama' ɖò faute mɛ kpɔ́n",
+      "propuesta": "Un ma yɔ sùtɔ́ ce ɖɔ 'Mama' kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 285,
+      "original": "Un má phone-sex number fo kpɔ́n",
+      "propuesta": "Un má tɛ́lɛ́fɔ́nù-sex number fo kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 286,
+      "original": "Un má wá pre-party hwenu meku ahan ɖò nu kpɔ́n",
+      "propuesta": "Un má wá pre-xwe hwenu meku ahan ɖò nu kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 287,
+      "original": "Un má wá dɔwɔfe hwenu meku ahan ɖò nu kpɔ́n",
+      "propuesta": "Un má wá dɔwɔfe hwenu meku ahan ɖò nu kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 288,
+      "original": "Un má braces do kpɔ́n",
+      "propuesta": "Un má gàn ɖé ɖò aɖu jí do kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 289,
+      "original": "Un má socks vovovo do ɖò àfɔ̀ wè mɛ kpɔ́n",
+      "propuesta": "Un má socks vovovo do ɖò àfɔ̀ wè mɛ kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 290,
+      "original": "Un má awu ɖokpo do azǎn wè egbe yome kpɔ́n",
+      "propuesta": "Un má awu ɖokpo do azǎn wè egbe yome kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 291,
+      "original": "Un má socks ɖokpo do hú azǎn wè egbe yome kpɔ́n",
+      "propuesta": "Un má socks ɖokpo do hú azǎn wè egbe yome kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 293,
+      "original": "Un má shapewear do kpɔ́n",
+      "propuesta": "Un má shapewear do kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 294,
+      "original": "Un má aɖatsi ɖò film wutu kpɔ́n",
+      "propuesta": "Un ma fa avi ɖò sinema ɖé kpɔkpɔ mɛ kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 295,
+      "original": "Un má ɖɔ na mɛ ɖé ɖɔ toweanɔ anye ɖò sex mɛ kpɔ́n",
+      "propuesta": "Un má ɖɔ na mɛ ɖé ɖɔ toweanɔ anye ɖò sex mɛ kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 296,
+      "original": "Un má ce do sín photo ɖo kpɔ́n",
+      "propuesta": "Un má ce do sín fɔtó ɖo kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 297,
+      "original": "Un má voice note ɖo hwenu Un má ɖò mi blo kpɔ́n",
+      "propuesta": "Un má voice note ɖo hwenu Un má ɖò mi blo kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 299,
+      "original": "Un má mɛ ɖé masturbate kpóɖó ce afɔwo kpɔ́n",
+      "propuesta": "Un má mɛ ɖé masturbate kpóɖó ce afɔwo kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 300,
+      "original": "Un má mɛ ɖé masturbate hwenu Un má ɖò car kum kpɔ́n",
+      "propuesta": "Un má mɛ ɖé masturbate hwenu Un má ɖò mɔ́tɔ́ kum kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 301,
+      "original": "Un má mɛ ɖé masturbate wá sɛ́ ɖe orgasm kpɔ́n",
+      "propuesta": "Un má mɛ ɖé masturbate wá sɛ́ ɖe orgasm kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 302,
+      "original": "Un má mi blo ɖò ali jí kpɔ́n",
+      "propuesta": "Un má mi blo ɖò ali jí kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 303,
+      "original": "Un má mi blo ɖò shower mɛ kpɔ́n",
+      "propuesta": "Un má mi blo ɖò wŭlɛ̀xɔ́sá mɛ kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 304,
+      "original": "Un má avatso na mɛ ɖé ɖò group é mɛ kpɔ́n",
+      "propuesta": "Un má avatso na mɛ ɖé ɖò kplékplé é mɛ kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 305,
+      "original": "Un má avatso ɖò Nwèr Have I Ever é mɛ kpɔ́n",
+      "propuesta": "Un ma gblɔ alakpa ɖò round é mɛ sín ayihún 'Un ma blo kpɔ́n ǎ' kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 306,
+      "original": "Un má avatso ɖò job interview mɛ kpɔ́n",
+      "propuesta": "Un má avatso ɖò job interview mɛ kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 307,
+      "original": "Un má avatso hwenu míele Nwèr Have I Ever blo kpɔ́n",
+      "propuesta": "Un ma gblɔ alakpa hwenu mǐ ɖò ayihún 'Un ma blo kpɔ́n ǎ' blo wɛ kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 308,
+      "original": "Un má avatso ɖò mɛ neni kpóɖó mehook up nu kpɔ́n",
+      "propuesta": "Un ma gblɔ alakpa ɖò mɛ nabí un ko kísì nú wú kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 309,
+      "original": "Un má ɖɔ ɖɔ family member ɖé ku ɖɔ mate nu àlɔ̀ ɖò nǔ ɖé nu kpɔ́n",
+      "propuesta": "Un má ɖɔ ɖɔ family member ɖé ku ɖɔ mate nu àlɔ̀ ɖò nǔ ɖé nu kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 310,
+      "original": "Un má avatso ɖɔ mehook up kpóɖó mɛ ɖé kpɔ́n",
+      "propuesta": "Un má avatso ɖɔ mehook up kpóɖó mɛ ɖé kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 311,
+      "original": "Un má avatso ɖò ce sín nu kpɔ́n",
+      "propuesta": "Un má avatso ɖò ce sín nu kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 312,
+      "original": "Un má avatso ɖò ce wutu nu ɖɔ mate nu ahoo kpóɖó mɛ kpɔ́n",
+      "propuesta": "Un má avatso ɖò ce wutu nu ɖɔ mate nu ahoo kpóɖó mɛ kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 313,
+      "original": "Un má avatso ɖɔ má nyi virgin kpɔ́n",
+      "propuesta": "Un má avatso ɖɔ má nyi virgin kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 314,
+      "original": "Un má finger hú 3 na ce mɛ alo mɛ ze na ce mɛ ɖò sex mɛ kpɔ́n",
+      "propuesta": "Un má alɔví hú 3 na ce mɛ alo mɛ ze na ce mɛ ɖò sex mɛ kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 315,
+      "original": "Un má finger na ce anus mɛ alo mɛ ze na mɛ ɖò sex mɛ kpɔ́n",
+      "propuesta": "Un ma ze alɔví ɖe mɛ ɖé sín adigwè mɛ alo mɛ ɖé ma ze alɔví ɖe ce tɔn mɛ ɖò sex mɛ kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 316,
+      "original": "Un ko kpɔ́n gan ɔ kpɔ́n ǎ bɔ cɛju ɖokpo gudo ɔ, un ɖó na lɛ́vɔ kpɔ́n.",
+      "propuesta": "Un ma kpɔ́n gan ɔ́ bo nukún hwihwe ɖokpo gudo kpɔn e ake kpɔ́n ǎ."
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 318,
+      "original": "Un má nipple ɖù kpɔ́n",
+      "propuesta": "Un má nipple ɖù kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 319,
+      "original": "Un má hiã ɖɔ mɛ ɖé naɖo nku mɛ ɖé kpóɖó mehook up nu nam elabena nyemesee ɖɔ ǎ kpɔ́n",
+      "propuesta": "Un ma hiã ɖɔ mɛ ɖé na flin ce ɖɔ mɛ tɛ́ un kísì nú ɖó un wɔn e wutu kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 320,
+      "original": "Un ko sè nǔɖuɖu sín wǎn kpɔ́n bo na wá gbeta ɔ kɔn ɖɔ é kpó ɖò sɛ́n linu ɖɔ è ni ɖu à jí ǎ.",
+      "propuesta": "Un ma hwɛn nǔɖuɖu bo ɖɔ é kpó nyɔ ɖɔ mɛ na ɖu à kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 321,
+      "original": "Un má ce socks sín vevẽ kpɔ́n ɖò hwenu meɖe ye ɖa godo kpɔ́n",
+      "propuesta": "Un má ce socks sín vevẽ kpɔ́n ɖò hwenu meɖe ye ɖa godo kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 322,
+      "original": "Un má ce underwear sín vevẽ kpɔ́n ɖò hwenu meɖee ɖa godo kpɔ́n",
+      "propuesta": "Un má ce avɔ̀ ɖé ɖò awù te sín vevẽ kpɔ́n ɖò hwenu meɖee ɖa godo kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 324,
+      "original": "Un má nlɔ ɖɔ exam ɖé ɖò asinye kpɔ́n",
+      "propuesta": "Un má nlɔ ɖɔ exam ɖé ɖò asinye kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 326,
+      "original": "Un ko su nuɖe kpɔn bo ɖɔ \"a na transfer mi din\" bo tuun ɖɔ un na ɖo mɛɖe nya wɛ nu aklunɔzangbe gbla gege a.",
+      "propuesta": "Un ma sú nǔ ɖé bo ɖɔ 'Mi na sɛ́ akwɛ nú mi gɔdo ɖò MTN Mobile akwɛ́ jí' bo tùn ɖɔ un na nya mɛ lɛ nu kwasiɖa gègé kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 327,
+      "original": "Un má premium porn site sín fee xe kpɔ́n",
+      "propuesta": "Un ma xe fe Pornhub Premium alo zã e kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 328,
+      "original": "Un má adult-content subscription sín fee xe kpɔ́n",
+      "propuesta": "Un ma xe fe abonnement OnlyFans tɔn kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 329,
+      "original": "Un má sex tɔ ɖɔ mayi bathroom kpɔ́n",
+      "propuesta": "Un má sex tɔ ɖɔ mayi wŭlɛ̀xɔ́sá kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 331,
+      "original": "Un má na protest alo demonstration mɛ kpɔ́n",
+      "propuesta": "Un má na protest alo demonstration mɛ kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 332,
+      "original": "Un má na orgy mɛ kpɔ́n",
+      "propuesta": "Un má na orgy mɛ kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 334,
+      "original": "Un má nɔ́ alɔ̃ made made ɖò horror movie wutu kpɔ́n",
+      "propuesta": "Un má nɔ́ alɔ̃ made made ɖò horror movie wutu kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 337,
+      "original": "Un má cigarette bia stranger ɖé kpɔ́n",
+      "propuesta": "Un má cigarette bia stranger ɖé kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 338,
+      "original": "Un má ha bia DJ kpɔ́n",
+      "propuesta": "Un má ha bia DJ kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 339,
+      "original": "Un má booger ze ɖo table te kpɔ́n",
+      "propuesta": "Un má booger ze ɖo tɛ́bù te kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 340,
+      "original": "Un má lìn menstruation sín taste nu kpɔ́n",
+      "propuesta": "Un má lìn menstruation sín taste nu kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 341,
+      "original": "Un má lìn nǔ ɖé lɛ má kpɔ́n sexy ǎ nu ɖɔ matso orgasm godo kpɔ́n",
+      "propuesta": "Un má lìn nǔ ɖé lɛ má kpɔ́n sexy ǎ nu ɖɔ matso orgasm godo kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 343,
+      "original": "Un má lìn ɖɔ mɛ ɖé ɖò kisser vɔ̃ wutu kpɔ́n",
+      "propuesta": "Un ma lin ɖɔ mɛ ɖé ma tùn kísì nú mɛ ganji ǎ kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 344,
+      "original": "Un má lìn ɖɔ sex nyuitɔ ɖé má kpɔ́n ɖò ce gbɛ mɛ ce kpóɖó ex kpɔ́n",
+      "propuesta": "Un má lìn ɖɔ sex nyuitɔ ɖé má kpɔ́n ɖò ce gbɛ mɛ ce kpóɖó ex kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 345,
+      "original": "Un má lìn ɖɔ mɛ ɖé ɖù nǔ ɖe ce nu ganji hú ɔ́ ɖò afí é kpɔ́n",
+      "propuesta": "Un ma lin ɖɔ mɛ ɖé kísì nú ce ganji hú ɔ́ ɖò afí é kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 346,
+      "original": "Un má lìn ɖɔ mɛ ɖé dance ganji ɔ́ blo sex ganji hã kpɔ́n",
+      "propuesta": "Un ma lin ɖɔ mɛ ɖé nɔ kɔ ɖù ganji ɔ́ blo sex ganji hã kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 347,
+      "original": "Un má lìn ɖɔ ɖewohĩ má nyi asexual kpɔ́n",
+      "propuesta": "Un má lìn ɖɔ ɖewohĩ má nyi asexual kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 349,
+      "original": "Un má lìn ɖɔ mɛ ɖé ɖò afí é ɖò kisser vɔ̃ wutu kpɔ́n",
+      "propuesta": "Un ma lin ɖɔ mɛ ɖé ɖò afí é ma tùn kisì nú mɛ ganji ǎ kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 350,
+      "original": "Un má lìn ɖɔ mɛ ɖé ɖò afí é sín vevẽ vɔ̃ kpɔ́n",
+      "propuesta": "Un má lìn ɖɔ mɛ ɖé ɖò afí é sín vevẽ vɔ̃ kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 352,
+      "original": "Un má virginity lìn ɖò te ɖé má nyi aba jí ǎ kpɔ́n",
+      "propuesta": "Un má virginity lìn ɖò te ɖé má nyi aba jí ǎ kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 353,
+      "original": "Un má akwɛ gègé hú ɖé mate nu axɔ ɔ́ lìn ɖò casino kpɔ́n",
+      "propuesta": "Un ma bu akwɛ 60 000 FCFA hú ɖò casino kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 354,
+      "original": "Un má traffic offence sín penalty xwé kpɔ́n",
+      "propuesta": "Un má traffic offence sín penalty xwé kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 355,
+      "original": "Un má mɛ ɖé kpɔ́n hwenu é ɖò masturbation blo kpɔ́n",
+      "propuesta": "Un má mɛ ɖé kpɔ́n hwenu é ɖò masturbation blo kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 356,
+      "original": "Un má mɛ ɖé kpɔ́n hwenu é ɖò ce breasts kpɔm kpɔ́n",
+      "propuesta": "Un má mɛ ɖé kpɔ́n hwenu é ɖò ce anɔ̆ lɛ kpɔm kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 357,
+      "original": "Un má mɛ ɖé kpɔ́n hwenu é ɖò sex blo kpɔ́n",
+      "propuesta": "Un má mɛ ɖé kpɔ́n hwenu é ɖò sex blo kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 358,
+      "original": "Un má ce mɛjitɔ lɛ kpɔ́n hwenu wole sex blo kpɔ́n",
+      "propuesta": "Un má ce mɛjitɔ lɛ kpɔ́n hwenu wole sex blo kpɔ́n ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 359,
+      "original": "Un má STI xwé kpɔ́n",
+      "propuesta": "Un má STI xwé kpɔ́n ǎ"
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    0
+    360
   ]
 }
 <!-- AUDIT-END -->
