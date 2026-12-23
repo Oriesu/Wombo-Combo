@@ -126,6 +126,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           413
         ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          133
+        ]
       ]
     },
     "non_ios": {
@@ -139,6 +145,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
         [
           0,
           413
+        ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          133
         ]
       ]
     }
@@ -2103,11 +2115,508 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 413,
       "original": "អ្នកត្រូវបានអញ្ជើញទៅ ជប់លៀង ហើយត្រូវយករបស់ 3 យ៉ាងដែលចាប់ផ្តើមដោយអក្សរដំបូងនៃឈ្មោះអ្នក។ តើអ្នកយកអ្វី?",
       "propuesta": "អ្នកត្រូវបានអញ្ជើញទៅពិធីជប់លៀង ហើយត្រូវយករបស់ 3 យ៉ាងដែលចាប់ផ្តើមដោយអក្សរដំបូងនៃឈ្មោះអ្នក។ តើអ្នកយកអ្វី?"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 5,
+      "original": "អ្នកណាអួតខ្លួនលើ បណ្ដាញសង្គម ច្រើនជាងគេ?",
+      "propuesta": "អ្នកណាអួតខ្លួនលើបណ្ដាញសង្គមច្រើនជាងគេ?"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 15,
+      "original": "អ្នកណាទំនងជាទៅធ្វើការនៅ សៀក?",
+      "propuesta": "អ្នកណាទំនងជាទៅធ្វើការនៅក្រុមសៀក?"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 16,
+      "original": "អ្នកណាទំនងជាគិតថាខ្លួន សិចស៊ី ជាងការពិត?",
+      "propuesta": "អ្នកណាទំនងជាគិតថាខ្លួនសិចស៊ីជាងការពិត?"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 17,
+      "original": "អ្នកណាទំនងជានិយាយ រឿងកំប្លែង ហើយគ្មានអ្នកណាសើច?",
+      "propuesta": "អ្នកណាទំនងជានិយាយរឿងកំប្លែង ហើយគ្មានអ្នកណាសើច?"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 23,
+      "original": "អ្នកណាទំនងជានៅតែ សិចស៊ី នៅអាយុ 70?",
+      "propuesta": "អ្នកណាទំនងជាសិចស៊ីជាងគេនៅអាយុ 70?"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 24,
+      "original": "អ្នកណាទំនងជាញៀន ឡៃក៍ លើ បណ្ដាញសង្គម?",
+      "propuesta": "អ្នកណាទំនងជាញៀនឡៃក៍លើបណ្ដាញសង្គម?"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 32,
+      "original": "អ្នកណាទំនងជាឈ្នះមេដាយ Olympic?",
+      "propuesta": "អ្នកណាទំនងជាឈ្នះមេដាយអូឡាំពិក?"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 33,
+      "original": "អ្នកណាទំនងជាឈ្នះមេដាយ Paralympic?",
+      "propuesta": "អ្នកណាទំនងជាឈ្នះមេដាយប៉ារ៉ាឡាំពិក?"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 36,
+      "original": "អ្នកណាទំនងជាធ្វើ ការរួមភេទតាមមាត់ ពូកែជាងគេ?",
+      "propuesta": "អ្នកណាទំនងជារួមភេទតាមមាត់ពូកែជាងគេ?"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 37,
+      "original": "អ្នកណាទំនងជាសួរសំណួរមិនឈប់ពេលមើលភាពយន្ត ឬ ស៊េរី?",
+      "propuesta": "អ្នកណាទំនងជាសួរសំណួរមិនឈប់ពេលមើលភាពយន្ត ឬរឿងភាគ?"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 49,
+      "original": "អ្នកណាទំនងជាយកអាវក្រៅ «ទុកការពារ» ទោះខាងក្រៅ 30°C?",
+      "propuesta": "អ្នកណាទំនងជាយកអាវក្រៅទុកក្រែងត្រជាក់ ទោះខាងក្រៅ 30°C?"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 52,
+      "original": "អ្នកណាទំនងជានិយាយពី អតីតសង្សារ របស់ខ្លួន?",
+      "propuesta": "អ្នកណាទំនងជានិយាយពីអតីតសង្សាររបស់ខ្លួន?"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 53,
+      "original": "អ្នកណាទំនងជាស្លាប់មុនគេក្នុង ខ្មោចស៊ីសាច់ ថ្ងៃអវសាន?",
+      "propuesta": "អ្នកណាទំនងជាស្លាប់មុនគេនៅថ្ងៃអវសានដែលមានខ្មោចឆៅពាសពេញពិភពលោក?"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 56,
+      "original": "អ្នកណាទំនងជាស្លាប់ទាំងនៅ ព្រហ្មចារី?",
+      "propuesta": "អ្នកណាទំនងជាស្លាប់ទាំងមិនធ្លាប់រួមភេទ?"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 57,
+      "original": "អ្នកណាទំនងជាត្រូវការស្រាមួយអឹកទៀត?",
+      "propuesta": "អ្នកណាទំនងជាត្រូវការស្រាមួយកែវទៀត?"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 66,
+      "original": "អ្នកណាទំនងជាបាត់ លិខិតឆ្លងដែន ពេលទៅលំហែ?",
+      "propuesta": "អ្នកណាទំនងជាបាត់លិខិតឆ្លងដែនពេលទៅវិស្សមកាល?"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 67,
+      "original": "អ្នកណាទំនងជាបាត់ ព្រហ្មចារីភាព យឺតជាងគេ?",
+      "propuesta": "អ្នកណាទំនងជារួមភេទលើកដំបូងយឺតជាងគេ?"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 69,
+      "original": "អ្នកណាទំនងជាដាក់ឈ្មោះកូនតាមតួអង្គពី ស៊េរី ភាពយន្ត ឬ វីដេអូ ហ្គេម?",
+      "propuesta": "អ្នកណាទំនងជាដាក់ឈ្មោះកូនតាមតួអង្គក្នុងរឿងភាគ ភាពយន្ត ឬវីដេអូហ្គេម?"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 71,
+      "original": "អ្នកណាទំនងជាដុត កាឡូរី ច្រើនជាងគេពេលរួមភេទ?",
+      "propuesta": "អ្នកណាទំនងជាដុតកាឡូរីច្រើនជាងគេពេលរួមភេទ?"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 78,
+      "original": "អ្នកណាទំនងជាក្លាយជា អ្នករាំដោះខោអាវ?",
+      "propuesta": "អ្នកណាទំនងជាក្លាយជាអ្នករាំដោះខោអាវ?"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 83,
+      "original": "អ្នកណាទំនងជាក្លាយជាអ្នកមាននៅ កាស៊ីណូ?",
+      "propuesta": "អ្នកណាទំនងជាក្លាយជាអ្នកមាននៅកាស៊ីណូ?"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 84,
+      "original": "អ្នកណាទំនងជាចោះ ការចោះរាងកាយ នៅប្រដាប់ភេទ?",
+      "propuesta": "អ្នកណាទំនងជាចោះប្រដាប់ភេទដើម្បីពាក់គ្រឿងអលង្ការ?"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 86,
+      "original": "អ្នកណាទំនងជាធ្វើឱ្យសម្ងាត់បែកដោយចៃដន្យ?",
+      "propuesta": "អ្នកណាទំនងជាជ្រុលមាត់និយាយរឿងសម្ងាត់?"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 107,
+      "original": "អ្នកណាទំនងជាក្លាយជា ដៃគូក្មេងដែលទទួលការឧបត្ថម្ភ?",
+      "propuesta": "អ្នកណាទំនងជាក្លាយជា sugar baby?"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 109,
+      "original": "អ្នកណាទំនងជាលាក់ខ្លួនថាជា មនុស្សកាមខុសធម្មតា ខ្លាំង?",
+      "propuesta": "អ្នកណាទំនងជាមានទម្លាប់ចម្លែកៗដោយលាក់លៀម?"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 110,
+      "original": "អ្នកណាទំនងជារស់រានពី Squid ហ្គេម?",
+      "propuesta": "អ្នកណាទំនងជារស់រានពី Squid Game?"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 114,
+      "original": "អ្នកណាទំនងជាជួយអ្នកពេលអ្នកអោបបង្គន់?",
+      "propuesta": "អ្នកណាទំនងជាជួយអ្នកពេលអ្នកកំពុងអោបចានបង្គន់ក្អួត?"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 115,
+      "original": "អ្នកណាទំនងជាមាន ដីលដូ ធំជាងគេ?",
+      "propuesta": "អ្នកណាទំនងជាមានដីលដូធំជាងគេ?"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 116,
+      "original": "អ្នកណាទំនងជាត្រូវហាមចូល ក្លឹបរាត្រី?",
+      "propuesta": "អ្នកណាទំនងជាត្រូវហាមចូលក្លឹបរាត្រី?"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 121,
+      "original": "អ្នកណាទំនងជាមានរសជាតិតន្ត្រីអាក្រក់ជាងគេ?",
+      "propuesta": "អ្នកណាទំនងជាមានចំណង់ចំណូលចិត្តតន្ត្រីអាក្រក់ជាងគេ?"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 125,
+      "original": "អ្នកណាទំនងជាមានផ្ទៃពោះដោយមិនបានគ្រោង?",
+      "propuesta": "អ្នកណាទំនងជាមានផ្ទៃពោះ ឬធ្វើឱ្យគេមានផ្ទៃពោះដោយមិនបានគ្រោង?"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 126,
+      "original": "អ្នកណាទំនងជាមាន រៀលីធី កម្មវិធី ផ្ទាល់ខ្លួន?",
+      "propuesta": "អ្នកណាទំនងជាមានកម្មវិធី reality show ផ្ទាល់ខ្លួន?"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 131,
+      "original": "អ្នកណាទំនងជាទៅ ក្លឹបរាត្រី ហើយមិនរាំ?",
+      "propuesta": "អ្នកណាទំនងជាទៅក្លឹបរាត្រីហើយមិនរាំ?"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 132,
+      "original": "អ្នកណាទំនងជាមើល អាសអាភាស ច្រើនជាងគេ?",
+      "propuesta": "អ្នកណាទំនងជាមើលរឿងអាសអាភាសច្រើនជាងគេ?"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 133,
+      "original": "អ្នកណាទំនងជាត្រឡប់ទៅជាមួយ អតីតសង្សារ?",
+      "propuesta": "អ្នកណាទំនងជាត្រឡប់ទៅរកអតីតសង្សារ?"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 5,
+      "original": "អ្នកណាអួតខ្លួនលើ បណ្ដាញសង្គម ច្រើនជាងគេ?",
+      "propuesta": "អ្នកណាអួតខ្លួនលើបណ្ដាញសង្គមច្រើនជាងគេ?"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 15,
+      "original": "អ្នកណាទំនងជាទៅធ្វើការនៅ សៀក?",
+      "propuesta": "អ្នកណាទំនងជាទៅធ្វើការនៅក្រុមសៀក?"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 16,
+      "original": "អ្នកណាទំនងជាគិតថាខ្លួន សិចស៊ី ជាងការពិត?",
+      "propuesta": "អ្នកណាទំនងជាគិតថាខ្លួនសិចស៊ីជាងការពិត?"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 17,
+      "original": "អ្នកណាទំនងជានិយាយ រឿងកំប្លែង ហើយគ្មានអ្នកណាសើច?",
+      "propuesta": "អ្នកណាទំនងជានិយាយរឿងកំប្លែង ហើយគ្មានអ្នកណាសើច?"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 23,
+      "original": "អ្នកណាទំនងជានៅតែ សិចស៊ី នៅអាយុ 70?",
+      "propuesta": "អ្នកណាទំនងជាសិចស៊ីជាងគេនៅអាយុ 70?"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 24,
+      "original": "អ្នកណាទំនងជាញៀន ឡៃក៍ លើ បណ្ដាញសង្គម?",
+      "propuesta": "អ្នកណាទំនងជាញៀនឡៃក៍លើបណ្ដាញសង្គម?"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 32,
+      "original": "អ្នកណាទំនងជាឈ្នះមេដាយ Olympic?",
+      "propuesta": "អ្នកណាទំនងជាឈ្នះមេដាយអូឡាំពិក?"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 33,
+      "original": "អ្នកណាទំនងជាឈ្នះមេដាយ Paralympic?",
+      "propuesta": "អ្នកណាទំនងជាឈ្នះមេដាយប៉ារ៉ាឡាំពិក?"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 36,
+      "original": "អ្នកណាទំនងជាធ្វើ ការរួមភេទតាមមាត់ ពូកែជាងគេ?",
+      "propuesta": "អ្នកណាទំនងជារួមភេទតាមមាត់ពូកែជាងគេ?"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 37,
+      "original": "អ្នកណាទំនងជាសួរសំណួរមិនឈប់ពេលមើលភាពយន្ត ឬ ស៊េរី?",
+      "propuesta": "អ្នកណាទំនងជាសួរសំណួរមិនឈប់ពេលមើលភាពយន្ត ឬរឿងភាគ?"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 49,
+      "original": "អ្នកណាទំនងជាយកអាវក្រៅ «ទុកការពារ» ទោះខាងក្រៅ 30°C?",
+      "propuesta": "អ្នកណាទំនងជាយកអាវក្រៅទុកក្រែងត្រជាក់ ទោះខាងក្រៅ 30°C?"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 52,
+      "original": "អ្នកណាទំនងជានិយាយពី អតីតសង្សារ របស់ខ្លួន?",
+      "propuesta": "អ្នកណាទំនងជានិយាយពីអតីតសង្សាររបស់ខ្លួន?"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 53,
+      "original": "អ្នកណាទំនងជាស្លាប់មុនគេក្នុង ខ្មោចស៊ីសាច់ ថ្ងៃអវសាន?",
+      "propuesta": "អ្នកណាទំនងជាស្លាប់មុនគេនៅថ្ងៃអវសានដែលមានខ្មោចឆៅពាសពេញពិភពលោក?"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 56,
+      "original": "អ្នកណាទំនងជាស្លាប់ទាំងនៅ ព្រហ្មចារី?",
+      "propuesta": "អ្នកណាទំនងជាស្លាប់ទាំងមិនធ្លាប់រួមភេទ?"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 57,
+      "original": "អ្នកណាទំនងជាត្រូវការស្រាមួយអឹកទៀត?",
+      "propuesta": "អ្នកណាទំនងជាត្រូវការស្រាមួយកែវទៀត?"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 66,
+      "original": "អ្នកណាទំនងជាបាត់ លិខិតឆ្លងដែន ពេលទៅលំហែ?",
+      "propuesta": "អ្នកណាទំនងជាបាត់លិខិតឆ្លងដែនពេលទៅវិស្សមកាល?"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 67,
+      "original": "អ្នកណាទំនងជាបាត់ ព្រហ្មចារីភាព យឺតជាងគេ?",
+      "propuesta": "អ្នកណាទំនងជារួមភេទលើកដំបូងយឺតជាងគេ?"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 69,
+      "original": "អ្នកណាទំនងជាដាក់ឈ្មោះកូនតាមតួអង្គពី ស៊េរី ភាពយន្ត ឬ វីដេអូ ហ្គេម?",
+      "propuesta": "អ្នកណាទំនងជាដាក់ឈ្មោះកូនតាមតួអង្គក្នុងរឿងភាគ ភាពយន្ត ឬវីដេអូហ្គេម?"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 71,
+      "original": "អ្នកណាទំនងជាដុត កាឡូរី ច្រើនជាងគេពេលរួមភេទ?",
+      "propuesta": "អ្នកណាទំនងជាដុតកាឡូរីច្រើនជាងគេពេលរួមភេទ?"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 78,
+      "original": "អ្នកណាទំនងជាក្លាយជា អ្នករាំដោះខោអាវ?",
+      "propuesta": "អ្នកណាទំនងជាក្លាយជាអ្នករាំដោះខោអាវ?"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 83,
+      "original": "អ្នកណាទំនងជាក្លាយជាអ្នកមាននៅ កាស៊ីណូ?",
+      "propuesta": "អ្នកណាទំនងជាក្លាយជាអ្នកមាននៅកាស៊ីណូ?"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 84,
+      "original": "អ្នកណាទំនងជាចោះ ការចោះរាងកាយ នៅប្រដាប់ភេទ?",
+      "propuesta": "អ្នកណាទំនងជាចោះប្រដាប់ភេទដើម្បីពាក់គ្រឿងអលង្ការ?"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 86,
+      "original": "អ្នកណាទំនងជាធ្វើឱ្យសម្ងាត់បែកដោយចៃដន្យ?",
+      "propuesta": "អ្នកណាទំនងជាជ្រុលមាត់និយាយរឿងសម្ងាត់?"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 87,
+      "original": "អ្នកណាទំនងជាជឿអ្វីក៏បាន? អ្នកនោះផឹក 3 អឹក។ បើគេជឿប្រយោគនេះដែរ ឱ្យផឹកទាំង 3 ។ បើមិនជឿ ផឹកតែ 1 ។",
+      "propuesta": "អ្នកណាទំនងជាជឿអ្វីក៏បាន? អ្នកនោះផឹក 3 អឹក។ បើគេជឿ ឱ្យគេផឹកទាំង 3 អឹក។ បើគេមិនជឿ ផឹកតែមួយអឹក។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 107,
+      "original": "អ្នកណាទំនងជាក្លាយជា ដៃគូក្មេងដែលទទួលការឧបត្ថម្ភ?",
+      "propuesta": "អ្នកណាទំនងជាក្លាយជា sugar baby?"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 109,
+      "original": "អ្នកណាទំនងជាលាក់ខ្លួនថាជា មនុស្សកាមខុសធម្មតា ខ្លាំង?",
+      "propuesta": "អ្នកណាទំនងជាមានទម្លាប់ចម្លែកៗដោយលាក់លៀម?"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 110,
+      "original": "អ្នកណាទំនងជារស់រានពី Squid ហ្គេម?",
+      "propuesta": "អ្នកណាទំនងជារស់រានពី Squid Game?"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 114,
+      "original": "អ្នកណាទំនងជាជួយអ្នកពេលអ្នកអោបបង្គន់? ទេវតានោះអាចផ្ទេរអឹករបស់ខ្លួនឱ្យអ្នកផ្សេងបាន។",
+      "propuesta": "អ្នកណាទំនងជាជួយអ្នកពេលអ្នកកំពុងអោបចានបង្គន់ក្អួត? អ្នកចិត្តល្អនោះអាចឱ្យអ្នកផ្សេងផឹកមួយអឹកជំនួសគេបាន។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 115,
+      "original": "អ្នកណាទំនងជាមាន ដីលដូ ធំជាងគេ?",
+      "propuesta": "អ្នកណាទំនងជាមានដីលដូធំជាងគេ?"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 116,
+      "original": "អ្នកណាទំនងជាត្រូវហាមចូល ក្លឹបរាត្រី?",
+      "propuesta": "អ្នកណាទំនងជាត្រូវហាមចូលក្លឹបរាត្រី?"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 121,
+      "original": "អ្នកណាទំនងជាមានរសជាតិតន្ត្រីអាក្រក់ជាងគេ?",
+      "propuesta": "អ្នកណាទំនងជាមានចំណង់ចំណូលចិត្តតន្ត្រីអាក្រក់ជាងគេ?"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 125,
+      "original": "អ្នកណាទំនងជាមានផ្ទៃពោះដោយមិនបានគ្រោង?",
+      "propuesta": "អ្នកណាទំនងជាមានផ្ទៃពោះ ឬធ្វើឱ្យគេមានផ្ទៃពោះដោយមិនបានគ្រោង?"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 126,
+      "original": "អ្នកណាទំនងជាមាន រៀលីធី កម្មវិធី ផ្ទាល់ខ្លួន?",
+      "propuesta": "អ្នកណាទំនងជាមានកម្មវិធី reality show ផ្ទាល់ខ្លួន?"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 131,
+      "original": "អ្នកណាទំនងជាទៅ ក្លឹបរាត្រី ហើយមិនរាំ?",
+      "propuesta": "អ្នកណាទំនងជាទៅក្លឹបរាត្រីហើយមិនរាំ?"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 132,
+      "original": "អ្នកណាទំនងជាមើល អាសអាភាស ច្រើនជាងគេ?",
+      "propuesta": "អ្នកណាទំនងជាមើលរឿងអាសអាភាសច្រើនជាងគេ?"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 133,
+      "original": "អ្នកណាទំនងជាត្រឡប់ទៅជាមួយ អតីតសង្សារ?",
+      "propuesta": "អ្នកណាទំនងជាត្រឡប់ទៅរកអតីតសង្សារ?"
     }
   ],
   "siguiente": [
     "ios",
-    "quienMasProbableFrases",
+    "preferencias",
     0
   ]
 }
