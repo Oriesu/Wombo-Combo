@@ -124,6 +124,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           179
         ]
+      ],
+      "retos": [
+        [
+          0,
+          124
+        ]
       ]
     },
     "non_ios": {}
@@ -1136,12 +1142,173 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 174,
       "original": "---- situr fyrir á tattúskissu. Myndirðu tattúvera andlit þessarar manneskju á þig fyrir 7.500.000 kr.?",
       "propuesta": "Myndirðu láta húðflúra andlitið á ---- á þig fyrir 6.400.000 kr.?"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "retos",
+      "indice": 1,
+      "original": "---- velur stað en ---- velur líkamsstöðu. Vertu á þeim stað og í þeirri stöðu í eina umferð með hverju sem hinir vilja setja á þig eða í kringum þig.",
+      "propuesta": "---- velur stað en ---- velur líkamsstöðu. Vertu á þeim stað og í þeirri stöðu í eina umferð, í þeim fötum og með því skrauti sem hinir velja."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "retos",
+      "indice": 3,
+      "original": "Þú og ---- sitjið bak í bak og leikið símasex. Hópurinn metur frammistöðu ykkar.",
+      "propuesta": "Þú og ---- standið bak í bak og leikið kynlíf í gegnum síma. Hópurinn metur frammistöðu ykkar."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "retos",
+      "indice": 10,
+      "original": "Giskaðu á skóstærð hvers leikmanns. Farðu í skóna hjá þeim sem þú giskaðir mest vitlaust á.",
+      "propuesta": "Giskaðu á skóstærð hvers leikmanns. Farðu í skóna hjá þeim sem þú varst lengst frá því að giska rétt á."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "retos",
+      "indice": 12,
+      "original": "---- stendur fyrir framan þig. Farðu á hnén og lofaðu þessa manneskju alla umferðina.",
+      "propuesta": "Farðu á hnén og lofaðu ---- alla umferðina."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "retos",
+      "indice": 17,
+      "original": "Dansaðu tangó við ----.",
+      "propuesta": "Dansaðu salsa við ----."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "retos",
+      "indice": 29,
+      "original": "Hver annar leikmaður bítur þig á líkamshluta að eigin vali (ekki ganga of langt).",
+      "propuesta": "Allir hinir leikmennirnir bíta þig á líkamshluta að eigin vali (ekki ganga of langt)."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "retos",
+      "indice": 30,
+      "original": "Hver annar leikmaður slær þig einu sinni á líkamshluta að eigin vali eða gerir eina hnébeygju fyrir hvern leikmann.",
+      "propuesta": "Hver hinna leikmannanna slær þig einu sinni á líkamshluta að eigin vali, eða þú gerir eina hnébeygju fyrir hvern hinna leikmannanna."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "retos",
+      "indice": 31,
+      "original": "Hver annar leikmaður sleikir þig á líkamshluta að eigin vali (ekki ganga of langt).",
+      "propuesta": "Allir hinir leikmennirnir sleikja þig á líkamshluta að eigin vali (ekki ganga of langt)."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "retos",
+      "indice": 41,
+      "original": "Svaraðu handahófskenndu Instagram-story nákvæmlega með því sem hópurinn segir þér.",
+      "propuesta": "Svaraðu af handahófi einni Instagram-sögu með því sem hópurinn ákveður."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "retos",
+      "indice": 44,
+      "original": "Segðu móðgandi brandara sem þú kannt.",
+      "propuesta": "Segðu móðgandi brandarann sem þú kannt og þér finnst allra grófastur."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "retos",
+      "indice": 45,
+      "original": "Segðu frá vandræðalegustu kynlífsreynslunni þinni.",
+      "propuesta": "Segðu öllum frá verstu kynlífsreynslunni þinni."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "retos",
+      "indice": 50,
+      "original": "Haltu meistaranámskeið fyrir vini þína í því hvernig á að finna snípinn.",
+      "propuesta": "Haltu meistaranámskeið fyrir vini þína um hvernig á að finna snípinn."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "retos",
+      "indice": 59,
+      "original": "Lækaðu fyrstu 5 færslurnar hjá fyrstu ófrægu manneskjunni sem Instagram sýnir þér.",
+      "propuesta": "Settu læk við 5 myndir hjá fyrstu óþekktu manneskjunni sem þú sérð á Instagram."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "retos",
+      "indice": 62,
+      "original": "Stattu upp, settu höndina undir hnéð og snertu nefið með henni. Haltu stöðunni í 6 sekúndur.",
+      "propuesta": "Stattu upprétt, settu höndina undir hnéð og snertu nefið með henni. Haltu stöðunni í 6 sekúndur."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "retos",
+      "indice": 67,
+      "original": "---- setur Instagram-story inn af reikningnum þínum. Það helst uppi til loka leiks.",
+      "propuesta": "Leyfðu ---- að birta sögu á Instagram-reikningnum þínum. Hafðu hana þar til leiknum lýkur."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "retos",
+      "indice": 79,
+      "original": "Skoraðu á einhvern í steinn–skæri–blað. Taparinn hermir eftir einhverju að vali sigurvegarans.",
+      "propuesta": "Skoraðu á einhvern í steinn–skæri–blað. Sá sem tapar hermir eftir einhverju að vali sigurvegarans."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "retos",
+      "indice": 84,
+      "original": "Segðu erfiða tungubrjótssetningu villulaust.",
+      "propuesta": "Segðu tungubrjót villulaust."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "retos",
+      "indice": 95,
+      "original": "Í eina umferð ert þú lýsandi leiksins. Lýstu öllu sem gerist.",
+      "propuesta": "Í eina umferð ert þú íþróttalýsandi. Lýstu öllu sem gerist."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "retos",
+      "indice": 100,
+      "original": "Í eina umferð skaltu enda hverja setningu á „og öll þjóðin veit það“.",
+      "propuesta": "Í eina umferð skaltu enda hverja setningu á „og meira að segja fólkið á Mars veit það“."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "retos",
+      "indice": 107,
+      "original": "Hópurinn velur mynd í story hjá þér. Hafðu hana þar til leiknum lýkur.",
+      "propuesta": "Hópurinn velur mynd í söguna þína á samfélagsmiðlum. Hafðu hana þar til leiknum lýkur."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "retos",
+      "indice": 109,
+      "original": "Leikmaðurinn hægra megin segir tölu en sá vinstra megin staf. Finndu tengiliði sem byrja á stafnum, teldu niður að tölunni og sendu: „Það er enginn annar heima. Kemurðu?“",
+      "propuesta": "Leikmaðurinn hægra megin segir tölu en sá vinstra megin staf. Opnaðu tengiliðalistann, finndu stafinn, teldu niður um töluna og sendu þeirri manneskju: „Ég er ein/einn heima. Kemurðu?“"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "retos",
+      "indice": 113,
+      "original": "Veldu tvær manneskjur fyrir þrefaldan koss.",
+      "propuesta": "Veldu tvær manneskjur til að kyssast við þig öll þrjú í einu."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "retos",
+      "indice": 121,
+      "original": "Sendu þriðju manneskjunni á WhatsApp-listanum: „Myndum við sofa saman?“.",
+      "propuesta": "Sendu þriðju manneskjunni á WhatsApp-spjalllistanum skilaboð þar sem þú stingur upp á kynlífi."
     }
   ],
   "siguiente": [
     "ios",
     "retos",
-    0
+    125
   ]
 }
 <!-- AUDIT-END -->
