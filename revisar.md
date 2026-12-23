@@ -107,13 +107,112 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     "non_ios/game_data_en_world.json": "2778c2026ffcbc49571c55f69042aae90f86c7ba"
   },
   "revisado": {
-    "ios": {},
-    "non_ios": {}
+    "ios": {
+      "frikiQuestions": [
+        [
+          0,
+          21
+        ]
+      ]
+    },
+    "non_ios": {
+      "frikiQuestions": [
+        [
+          0,
+          22
+        ]
+      ]
+    }
   },
-  "cambios": [],
+  "cambios": [
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "frikiQuestions",
+      "indice": 1,
+      "original": "Na ndonga, beno tuba bazina ya bambanza ya nene ya Eropa",
+      "propuesta": "Na ndonga, beno tuba bazina ya bambanza-capital ya Eropa"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "frikiQuestions",
+      "indice": 2,
+      "original": "Na ndonga, beno tuba bazina ya madia ya Espagne",
+      "propuesta": "Na ndonga, beno tuba bazina ya madia ya Kongo"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "frikiQuestions",
+      "indice": 7,
+      "original": "Na ndonga, beno tuba bazina ya bikuma ya kubuya kubasika",
+      "propuesta": "Na ndonga, beno tuba bikuma ya kubuya kubasika"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "frikiQuestions",
+      "indice": 8,
+      "original": "Na ndonga, beno tuba bazina ya bafraze ya kuzabana ya \"La que se avecina\"",
+      "propuesta": "Na ndonga, beno tuba bafraze ya kuzabana ya \"Bob l'éponge\""
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "frikiQuestions",
+      "indice": 9,
+      "original": "Na ndonga, beno tuba bazina ya basani ya football ya Espagne",
+      "propuesta": "Na ndonga, beno tuba bazina ya basani ya football ya Kongo"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "frikiQuestions",
+      "indice": 13,
+      "original": "Na ndonga, beno tuba bazina ya bima ya kusadila na mbeto",
+      "propuesta": "Na ndonga, beno tuba bima ya kusadila na mbeto"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "frikiQuestions",
+      "indice": 1,
+      "original": "Na ndonga, beno tuba bazina ya bambanza ya nene ya Eropa",
+      "propuesta": "Na ndonga, beno tuba bazina ya bambanza-capital ya Eropa"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "frikiQuestions",
+      "indice": 2,
+      "original": "Na ndonga, beno tuba bazina ya madia ya Espagne",
+      "propuesta": "Na ndonga, beno tuba bazina ya madia ya Kongo"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "frikiQuestions",
+      "indice": 7,
+      "original": "Na ndonga, beno tuba bazina ya bikuma ya kubuya kubasika",
+      "propuesta": "Na ndonga, beno tuba bikuma ya kubuya kubasika"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "frikiQuestions",
+      "indice": 8,
+      "original": "Na ndonga, beno tuba bazina ya bafraze ya kuzabana ya \"La que se avecina\"",
+      "propuesta": "Na ndonga, beno tuba bafraze ya kuzabana ya \"Bob l'éponge\""
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "frikiQuestions",
+      "indice": 9,
+      "original": "Na ndonga, beno tuba bazina ya basani ya football ya Espagne",
+      "propuesta": "Na ndonga, beno tuba bazina ya basani ya football ya Kongo"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "frikiQuestions",
+      "indice": 13,
+      "original": "Na ndonga, beno tuba bazina ya bima ya kusadila na mbeto",
+      "propuesta": "Na ndonga, beno tuba bima ya kusadila na mbeto"
+    }
+  ],
   "siguiente": [
     "ios",
-    "frikiQuestions",
+    "challenges123",
     0
   ]
 }
