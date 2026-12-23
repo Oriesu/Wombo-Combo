@@ -240,6 +240,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           87
         ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
       ]
     }
   },
@@ -4422,11 +4428,32 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 74,
       "original": "바닥은 용암이야. 제일 늦게 바닥에서 발을 뗀 사람이 자기 잔을 비워",
       "propuesta": "바닥은 용암이야. 제일 늦게 높은 곳에 올라간 사람이 자기 잔을 비워"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "impostorComunes",
+      "indice": 27,
+      "original": "후미",
+      "propuesta": "작은 만"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "impostorComunes",
+      "indice": 202,
+      "original": "곰",
+      "propuesta": "흑곰"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "impostorComunes",
+      "indice": 209,
+      "original": "화면",
+      "propuesta": "스크린"
     }
   ],
   "siguiente": [
     "non_ios",
-    "impostorComunes",
+    "impostorSimilares",
     0
   ]
 }
