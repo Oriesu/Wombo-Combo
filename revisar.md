@@ -151,7 +151,44 @@ No quedan dudas específicas documentadas que requieran una entrada independient
         ]
       ]
     },
-    "non_ios": {}
+    "non_ios": {
+      "rules": [
+        [
+          0,
+          32
+        ]
+      ],
+      "frikiQuestions": [
+        [
+          0,
+          22
+        ]
+      ],
+      "challenges123": [
+        [
+          0,
+          413
+        ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          133
+        ]
+      ],
+      "preferencias": [
+        [
+          0,
+          154
+        ]
+      ],
+      "verdades": [
+        [
+          0,
+          182
+        ]
+      ]
+    }
   },
   "cambios": [
     {
@@ -1931,11 +1968,746 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 278,
       "original": "Gyömbérsör",
       "propuesta": "Gyömbéres üdítő"
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "rules",
+      "indice": 1,
+      "original": "Most te vagy a csábító. Kacsints rá bármikor egy játékosra; neki bókkal kell válaszolnia. Ha nem teszi, iszik 1 kortyot.",
+      "propuesta": "Most te vagy a társaság hivatalos szívtiprója. Kacsints rá bármikor egy játékosra; neki bókkal kell válaszolnia. Ha nem teszi, iszik 1 kortyot."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "rules",
+      "indice": 4,
+      "original": "A következő 3 körben tilos hátrafordulni, ha valaki szólít. Aki mégis megteszi, iszik 1 kortyot.",
+      "propuesta": "A következő 3 körben tilos hátrafordulnod, ha valaki szólít. Ha mégis megteszed, igyál 1 kortyot."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "rules",
+      "indice": 7,
+      "original": "Aki sörre vált, mert nem bírja a töményebbet, kétszer annyit iszik.",
+      "propuesta": "A játék során minden nyuszi, aki sörre vált, mert nem bírja a töményebbet, kétszer annyit iszik."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "rules",
+      "indice": 12,
+      "original": "Te vagy Cupido: válassz ki két játékost szerelmespárnak. Ha az egyik iszik, a másik is.",
+      "propuesta": "Te vagy Ámor: válassz ki két játékost szerelmespárnak. Ha az egyik iszik, a másik is."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "rules",
+      "indice": 23,
+      "original": "Haladjatok sorban: mindenki küldjön 1 kortyot annak, akit választ.",
+      "propuesta": "Sorrendben mindenki osszon ki 1 kortyot egy általa választott játékosnak."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "rules",
+      "indice": 24,
+      "original": "Ha ma este jelen van Mary Jane, a következő 2 körben a kortyok helyett slukkok jönnek. Ha nincs jelen, vagy valaki nem dohányzik, a kortyok egyszerűen duplázódnak ☺️",
+      "propuesta": "Ha ma este van fű a buliban, a következő 2 körben a kortyok helyett slukkok jönnek. Ha nincs fű, vagy valaki nem dohányzik, a kortyai megduplázódnak ☺️"
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "rules",
+      "indice": 30,
+      "original": "Mindenkinek meg kell ismételnie minden mondat utolsó szavát. Szavát. Hibánként 1 korty. Korty. A szabály akkor ér véget, ha valaki teli pohárral húzza le egyben. Egyben.",
+      "propuesta": "Mindenkinek meg kell ismételnie minden mondat utolsó szavát. Szavát. Hibánként 1 korty. Korty. A szabály akkor ér véget, ha valaki egy hajtásra kiissza a teli poharát. Poharát."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "frikiQuestions",
+      "indice": 2,
+      "original": "Felváltva mondjatok hagyományos ételeket a magyar nyelvterületről.",
+      "propuesta": "Felváltva mondjatok híres ételeket különböző országokból."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "frikiQuestions",
+      "indice": 4,
+      "original": "Felváltva mondjatok a részegség vagy másnaposság tüneteit.",
+      "propuesta": "Felváltva mondjátok a részegség vagy másnaposság tüneteit."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "frikiQuestions",
+      "indice": 9,
+      "original": "Felváltva mondjatok ismert focistákat a régióból.",
+      "propuesta": "Felváltva mondjatok ismert focistákat különböző országokból."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "frikiQuestions",
+      "indice": 16,
+      "original": "Felváltva mondjatok Simpson család-szereplőket.",
+      "propuesta": "Felváltva mondjatok szereplőket a Simpson családból."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "frikiQuestions",
+      "indice": 20,
+      "original": "Felváltva mondjatok szinonimákat vagy kifejezéseket arra, hogy „inni”.",
+      "propuesta": "Felváltva mondjatok más kifejezéseket arra, hogy „inni”. A szleng is számít."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 0,
+      "original": "Idézd fel az előző 3 kör kérdéseit, mondatait vagy feladatait.",
+      "propuesta": "Idézd fel az előző 3 játékosforduló kérdéseit, mondatait vagy feladatait."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 13,
+      "original": "Mondj 3 hatalmas dolgot, ami már befért a szádba.",
+      "propuesta": "Mondj 3 hatalmas dolgot, ami már befért abba a kis szádba."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 17,
+      "original": "Mondj 3 dolgot, ami kamuabb egy instagramos telefonnyereménynél.",
+      "propuesta": "Mondj 3 dolgot, ami kamubb egy ingyen telefont ígérő Instagram-nyereményjátéknál."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 19,
+      "original": "Mondj 3 okot, amiért jobb szinglinek lenni.",
+      "propuesta": "Mondj 3 okot, amiért jobb egyedülállónak lenni."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 23,
+      "original": "Mondj 3 dolgot, amit szexshopban vennél.",
+      "propuesta": "Mondj 3 dolgot, amit egy erotikus boltban vennél."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 41,
+      "original": "Mondj 3 dolgot, amit nem mondanál a párodnak szex közben.",
+      "propuesta": "Mondj 3 dolgot, amit soha nem mondanál a párodnak szex közben."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 45,
+      "original": "Mondj 3 dolgot, amit el tudnál rejteni a fenekedben.",
+      "propuesta": "Mondj 3 dolgot, amit el tudnál rejteni a végbélnyílásodban."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 47,
+      "original": "Mondj 3 dolgot, ami Ouija-táblázás közben történhet.",
+      "propuesta": "Mondj 3 dolgot, ami egy Ouija-tábla használata közben történhet."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 51,
+      "original": "Mondj 3 dolgot, ami félremehet egy szexuális témájú élő közvetítésben.",
+      "propuesta": "Mondj 3 dolgot, ami félremehet egy szexuális fantáziákról szóló élő közvetítésben."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 60,
+      "original": "Mondj 3 dolgot, ami elbizonytalaníthat a szexualitásodban.",
+      "propuesta": "Mondj 3 dolgot, amitől megkérdőjeleznéd a szexuális irányultságodat."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 75,
+      "original": "Mondj 3 módot, ahogy leráznál valakit.",
+      "propuesta": "Mondj 3 módot, ahogy folyton hitegetnél valakit."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 85,
+      "original": "Mondj 3 módot, ahogy virálissá válnál.",
+      "propuesta": "Mondj 3 módot, ahogy felkaphatna az internet."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 93,
+      "original": "Mondj 3 jelet, amiből felismerhető egy srác, aki csak a szex kedvéért játszik szerelmest, vagy egy nőcsábász.",
+      "propuesta": "Mondj 3 módot, ahogy felismernél egy nőcsábász srácot, aki mindenkire ráhajt."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 96,
+      "original": "Mondj 3 módot, ahogy ideiglenesen betömnél egy lyukat a szélvédőn.",
+      "propuesta": "Mondj 3 módot, ahogy betömnél egy lyukat a szélvédőn."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 98,
+      "original": "Mondj 3 mondatot, amitől olyan boldog lennél, mint attól, hogy „ezt most én állom”.",
+      "propuesta": "Mondj 3 mondatot, amitől olyan boldog lennél, mint attól, hogy „a ház állja”."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 105,
+      "original": "Mondj 3 helyet, ahová ma este bedugnád a farkad.",
+      "propuesta": "Mondj 3 helyet, ahová ma este be fogod dugni a farkad."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 110,
+      "original": "Mondj 3 csodát, amit már láttál.",
+      "propuesta": "Mondj 3 elképesztő dolgot, amit már láttál."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 120,
+      "original": "Mondj 3 okot arra, hogy megnyald az ujjad.",
+      "propuesta": "Mondj 3 okot arra, hogy szopogasd az ujjad."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 121,
+      "original": "Mondj 3 okot arra, hogy tegyél egy kört a buliban és mutogasd magad.",
+      "propuesta": "Mondj 3 okot arra, hogy körbejárd a bulit, és felszedj valakit."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 146,
+      "original": "Mondj 3 okot, amiért törölnéd az exeddel közös fotókat.",
+      "propuesta": "Mondj 3 okot arra, hogy ne töröld az exeddel közös fotókat."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 152,
+      "original": "Mondj 3 okot arra, miért lenne nagy potenciál a bal oldali játékos OnlyFansében.",
+      "propuesta": "Mondj 3 okot arra, miért lenne sikeres a balra ülő játékos OnlyFans-fiókja."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "Mondj 3 okot, amiért megváltoztatnád a szexuális orientációdat.",
+      "propuesta": "Mondj 3 okot, amiért egy veled azonos nemű emberrel randiznál."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 158,
+      "original": "Mondj 3 red flaget, amikor ismerkedsz valakivel.",
+      "propuesta": "Mondj 3 intő jelet, amikor ismerkedsz valakivel."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 177,
+      "original": "Mondj 3 legnagyobb hibát a jobb oldali játékosban.",
+      "propuesta": "Mondd meg a jobbra ülő játékos 3 legnagyobb hibáját."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 197,
+      "original": "Mondj 3 okot arra, miért napoznál topless.",
+      "propuesta": "Mondj 3 okot arra, miért lennél félmeztelen."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 199,
+      "original": "Mondj 3 okot arra, miért nem posztolnál képet a pároddal.",
+      "propuesta": "Mondj 3 okot arra, miért nem tennél ki közös képet a pároddal a közösségi oldalakra."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 202,
+      "original": "Mondj 3 kifogást vagy magyarázatot egy merevedési kudarcra.",
+      "propuesta": "Mondj 3 okot, ami miatt megbocsátanád vagy megmagyaráznád, ha nem áll fel."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 215,
+      "original": "Mondj 3 okot arra, miért lennél nudista.",
+      "propuesta": "Mondj 3 okot arra, miért mutatkoznál meztelenül nyilvános helyen."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 221,
+      "original": "Mondj 3 okot arra, miért jelentkeznél a pároddal realitybe.",
+      "propuesta": "Mondj 3 okot arra, miért jelentkeznél a pároddal egy valóságshow-ba."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 222,
+      "original": "Mondj 3 okot arra, miért jelentkeznél szingliként realitybe.",
+      "propuesta": "Mondj 3 okot arra, miért jelentkeznél egy valóságshow-ba úgy, mintha szingli lennél."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 225,
+      "original": "Mondj 3 okot arra, miért feküdnél le az apával és a fiával, de a Szentlélekkel nem.",
+      "propuesta": "Mondj 3 okot arra, miért feküdnél le az apával és a fiával (de a Szentlélekkel nem)."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 230,
+      "original": "Mondj 3 appot, ami nélkülözhetetlen egy szinglinek.",
+      "propuesta": "Mondj 3 alkalmazást, ami nélkülözhetetlen egy szinglinek."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 271,
+      "original": "Mondj 3 tipikus proli becenevet.",
+      "propuesta": "Mondj 3 tipikus bulikirály- vagy bulikirálynőnevet."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 276,
+      "original": "Mondj 3 problémát, ami egy nimfomániás partnerrel járhat.",
+      "propuesta": "Mondj 3 problémát, ami egy szexfüggő partnerrel járhat."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 293,
+      "original": "Mondj vagy mutass be 3 pózt, amit ki szeretnél próbálni.",
+      "propuesta": "Mondj vagy mutass be 3 szexpózt, amit ki szeretnél próbálni."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 299,
+      "original": "Találj ki 3 magyarázatot arra, ha a farkaddal egy befőttesüvegben kapnak rajta.",
+      "propuesta": "Találj ki 3 magyarázatot arra, ha rajtakapnak, hogy a farkad egy lekvárosüvegben van."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 327,
+      "original": "Nevezz meg 3 barátot, aki biztosan nem bírná reggel 7-ig.",
+      "propuesta": "Nevezz meg 3 barátot, aki biztosan nem bírna reggel 7-ig bulizni."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 332,
+      "original": "Nevezz meg 3 appot, amit automatikusan megnyitsz ébredés után.",
+      "propuesta": "Nevezz meg 3 alkalmazást, amit automatikusan megnyitsz ébredés után."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 337,
+      "original": "Mondj 3 dolgot, amit realitynézésből tanulhatsz.",
+      "propuesta": "Mondj 3 dolgot, amit a valóságshow-k nézéséből tanulhatsz."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 344,
+      "original": "Mondj 3 dolgot, amit tennél, ha egy napra a másik nem testében lennél.",
+      "propuesta": "Mondj 3 dolgot, amit tennél, ha az ellenkező nem tagja lennél."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 354,
+      "original": "Mondj 3 dolgot, amitől azt gondolod, toxikus kapcsolatban vagy.",
+      "propuesta": "Mondj 3 dolgot, amitől azt gondolod, mérgező kapcsolatban vagy."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 373,
+      "original": "Mondj 3 országot, ahol az átlagos péniszméret állítólag nagyobb.",
+      "propuesta": "Mondj 3 országot, ahol a pénisz átlagos mérete állítólag meghaladja a világátlagot."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 378,
+      "original": "Mondj 3 RTL-es műsort, amit nem neveznél trash tévének.",
+      "propuesta": "Mondj 3 valóságshow-t, amiről megvédenéd, hogy nem gagyi műsor."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 390,
+      "original": "Mondj 3 reakciót arra, ha valaki csak szex után közli, hogy chlamydiája van.",
+      "propuesta": "Mondj 3 reakciót arra, ha valaki csak szex után közli, hogy klamídiája van."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 391,
+      "original": "Nevezz meg 3 magyar királyt.",
+      "propuesta": "Nevezz meg 3 különböző országban uralkodó királyt vagy királynőt."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 410,
+      "original": "Nevezd meg a 3 legerősebb fizikai adottságodat.",
+      "propuesta": "Nevezd meg 3 legvonzóbb külső tulajdonságodat."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 0,
+      "original": "Ki az, akinél a legvalószínűbb, hogy nincs ki mind a négy kereke?",
+      "propuesta": "Ki a legvalószínűbb, hogy kissé fogalmatlan?"
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 8,
+      "original": "Ki bírná legtovább egy lakatlan szigeten?",
+      "propuesta": "Ki élne túl a legnagyobb eséllyel éveket egy lakatlan szigeten?"
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 36,
+      "original": "Ki adja a legjobb orált?",
+      "propuesta": "Ki a legjobb az orális szexben?"
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 49,
+      "original": "Ki hozna magával „biztos, ami biztos” pulcsit 30 fokban is?",
+      "propuesta": "Ki hozna magával „biztos, ami biztos” alapon pulcsit 30 fokban is?"
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 107,
+      "original": "Ki lenne legnagyobb eséllyel sugar baby?",
+      "propuesta": "Kit tartana el legnagyobb eséllyel egy gazdag, idősebb szerető?"
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 109,
+      "original": "Ki rejteget valamilyen furcsa mániát?",
+      "propuesta": "Ki az, aki titokban mindenen megszállottan rágódik?"
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 115,
+      "original": "Kinek van a legnagyobb dildója?",
+      "propuesta": "Kinek van a legnagyobb műpénisze?"
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 125,
+      "original": "Kinél lenne legnagyobb eséllyel nem tervezett terhesség?",
+      "propuesta": "Ki esne teherbe vagy ejtene valakit teherbe a legnagyobb eséllyel véletlenül?"
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 126,
+      "original": "Kinek lenne saját realityje?",
+      "propuesta": "Kinek lenne saját valóságshow-ja?"
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "preferencias",
+      "indice": 19,
+      "original": "Inkább jól fizetett protekciós lennél, akit mindenki utál, vagy éhbérért dolgoznál emberéletek megmentésén úgy, hogy senki sem becsüli meg?",
+      "propuesta": "Inkább jól fizetett protekciós lennél, akit mindenki utál, vagy éhbérért dolgoznál éjt nappallá téve, hogy gyerekek életét mentsd, és senki sem becsülne meg?"
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "preferencias",
+      "indice": 20,
+      "original": "Zombiapokalipszis van: inkább csak úgy lehetne megölni a zombikat, ha megnyalod a fülüket, vagy nem támadnának rád, ha kielégíted őket?",
+      "propuesta": "Zombiapokalipszis van: inkább csak úgy lehetne megölni a zombikat, ha megnyalod a fülüket, vagy békén hagynának, ha kézzel kielégíted őket?"
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "preferencias",
+      "indice": 24,
+      "original": "Inkább kapnál 20 millió forintot, vagy a legjobb barátod kapna 400 milliót?",
+      "propuesta": "Inkább nyernél 17 millió forintot, vagy a legjobb barátod nyerne 340 milliót?"
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "preferencias",
+      "indice": 39,
+      "original": "Inkább bepisilnél minden nevetésnél, vagy beszarás lenne minden ijedtség vége?",
+      "propuesta": "Inkább bepisilnél, valahányszor nevetsz, vagy beszarnál, valahányszor megijedsz?"
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "preferencias",
+      "indice": 57,
+      "original": "Inkább aludnál nyolc órát tíz perc alatt, de úgy ébredsz fel, hogy \"Kipirító vagyok!\" megállás nélkül a következő harminc percben, vagy soha nem kell aludnod, de minden nap két órát kell mozdulatlanul feküdnöd, mint egy próbababa?",
+      "propuesta": "Inkább nyolc óra alvást letudnál tíz perc alatt, de ébredés után fél órán át azt ordítanád, hogy „Kenyérpirító vagyok!”, vagy sosem kellene aludnod, de naponta két órán át mozdulatlanul kellene állnod, mint egy próbababa?"
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "preferencias",
+      "indice": 58,
+      "original": "Tudsz láthatatlanná válni, amikor csak akarsz, de a ruháid továbbra is láthatóak, vagy képes vagy átmenni a falakon, de megszólalsz?",
+      "propuesta": "Inkább bármikor láthatatlanná válhatnál, de a ruháid látszanának, vagy átmehetnél a falakon, de mindig megszólalna egy riasztó?"
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "preferencias",
+      "indice": 59,
+      "original": "Naponta egyszer öt percet vissza tud menni az időben, de a következő 24 órában egy csirke üldöz, vagy napi öt percre meg tudja állítani az időt, de teljesen csupasz hajjal?",
+      "propuesta": "Inkább naponta egyszer öt percet visszatekerhetnél az időben, de utána 24 órán át egy tyúk üldözne, vagy naponta öt percre megállíthatnád az időt, de minden testszőrzeted kihullana?"
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "preferencias",
+      "indice": 60,
+      "original": "Képes repülni, de csak egy sétáló ember sebességével, vagy képes teleportálni, de mindig csirkének öltözve jelenik meg?",
+      "propuesta": "Inkább tudnál repülni, de csak gyalogtempóban, vagy bárhová teleportálhatnál, de mindig csirkejelmezben érkeznél?"
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "preferencias",
+      "indice": 61,
+      "original": "Hogy valahányszor belépsz egy terembe, cirkuszi zene szól, vagy amikor kilépsz, minden jelenlévő megkönnyebbülten tapsol?",
+      "propuesta": "Inkább cirkuszi zene szólna, valahányszor belépsz egy terembe, vagy mindenki megkönnyebbülten tapsolna, amikor kilépsz?"
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "preferencias",
+      "indice": 62,
+      "original": "Hogy valahányszor tüsszögsz, leesik a nadrágod, vagy minden alkalommal, amikor ásítasz, úgy sikoltozol, mint egy kecske?",
+      "propuesta": "Inkább minden tüsszentésnél leesne a nadrágod, vagy minden ásításnál úgy üvöltenél, mint egy kecske?"
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "preferencias",
+      "indice": 69,
+      "original": "Inkább csak teleshop létezne szórakozásként, vagy minden nyilvános helyen bömbölne a heavy metal?",
+      "propuesta": "Inkább csak tévés vásárlási műsorok léteznének szórakozásként, vagy minden nyilvános helyen bömbölne a heavy metal?"
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "preferencias",
+      "indice": 78,
+      "original": "Hogy az összes kisgyerek rád mutogat és sírni kezd, vagy hogy az összes idősebb ember összetéveszt téged valakivel, aki tartozik nekik?",
+      "propuesta": "Inkább minden kisgyerek rád mutatna és sírni kezdene, vagy minden idős ember összetévesztene valakivel, aki tartozik neki?"
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "preferencias",
+      "indice": 93,
+      "original": "Inkább a saját árnyékod próbálna megölni naponta háromszor, vagy magad is heretorziót szenvedne el?",
+      "propuesta": "Inkább a saját árnyékod próbálna megölni naponta háromszor, vagy herecsavarodásod lenne?"
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "preferencias",
+      "indice": 101,
+      "original": "Inkább hat hónap börtön vagy az, hogy egy azonos nemű biztonsági őrrel lefekszel, és még aznap kiengednek?",
+      "propuesta": "Inkább hat hónapot töltenél börtönben, vagy hagynád, hogy egy veled azonos nemű őr szexeljen veled, és még aznap kiengedjenek?"
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "preferencias",
+      "indice": 104,
+      "original": "Inkább tévedésből nyilvánosan cancellálnának, vagy soha többé nem kapnál orális szexet?",
+      "propuesta": "Inkább tévedésből nyilvánosan kiközösítenének, vagy soha többé nem kapnál orális szexet?"
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "preferencias",
+      "indice": 105,
+      "original": "Inkább egy jólelkű milliomos szolgája lennél vagy egy borzalmas ember párja?",
+      "propuesta": "Inkább egy jólelkű milliomos rabszolgája lennél vagy egy igazi seggfej párja?"
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "preferencias",
+      "indice": 115,
+      "original": "Inkább boldog hajléktalan lennél az USA középnyugati részének egy demokrata államában, vagy Hitler két évvel az öngyilkossága előtt?",
+      "propuesta": "Inkább boldog hajléktalan lennél egy nagyvárosban, vagy Hitler két évvel az öngyilkossága előtt?"
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "preferencias",
+      "indice": 128,
+      "original": "Inkább folyamatosan azt éreznéd, hogy bepisilsz, vagy hogy lezuhansz egy szakadékba?",
+      "propuesta": "Inkább folyamatosan azt éreznéd, hogy mindjárt bepisilsz, vagy hogy egy szakadékba zuhansz?"
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "preferencias",
+      "indice": 130,
+      "original": "Kizárólag kitalált közmondásokon keresztül kell kommunikálnia, vagy ha minden beszélgetése abszurd erkölcsiséggel végződik?",
+      "propuesta": "Inkább csak kitalált közmondásokkal kommunikálhatnál, vagy minden beszélgetést egy abszurd tanulsággal kellene lezárnod?"
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "preferencias",
+      "indice": 132,
+      "original": "Mindig meleg párnával kell aludnia, vagy olyan zuhanyfejjel kell zuhanyoznia, amely megsérti szappanozás közben?",
+      "propuesta": "Inkább mindig forró párnán aludnál, vagy olyan zuhanyfejjel zuhanyoznál, amely sérteget mosakodás közben?"
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "preferencias",
+      "indice": 135,
+      "original": "Minden állásinterjún dinoszaurusz jelmezt kell viselnie, vagy minden esküvőn bohócnak öltözve kell megjelennie?",
+      "propuesta": "Inkább dinoszauruszjelmezben mennél minden állásinterjúra, vagy bohócnak öltözve jelennél meg minden esküvőn?"
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "preferencias",
+      "indice": 149,
+      "original": "Inkább minden nap látnád a szüleidet szexelni, vagy egyszer csatlakoznál hozzájuk?",
+      "propuesta": "Inkább életed végéig minden nap látnád a szüleidet szexelni, vagy egyszer csatlakoznál hozzájuk?"
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "preferencias",
+      "indice": 152,
+      "original": "Inkább pornó nélküli világban élnél, vagy olyanban, ahol évente egyszer van egy „Purge” éjszaka?",
+      "propuesta": "Inkább pornó nélküli világban élnél, vagy olyanban, ahol évente egyszer van egy Bűn éjszakája?"
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "verdades",
+      "indice": 4,
+      "original": "Kit szoktál stalkolni?",
+      "propuesta": "Kinek szoktad titokban böngészni a közösségi oldalait?"
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "verdades",
+      "indice": 33,
+      "original": "Mi a kedvenc kevert italod?",
+      "propuesta": "Mi a kedvenc koktélod?"
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "verdades",
+      "indice": 49,
+      "original": "Melyik a 3 legjobb app a telefonodon?",
+      "propuesta": "Melyik a 3 legjobb alkalmazás a telefonodon?"
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "verdades",
+      "indice": 52,
+      "original": "Hány ital kellene ahhoz, hogy nyelvesen megcsókold ---- játékost?",
+      "propuesta": "Hány ital kellene ahhoz, hogy nyelves csókot válts ---- játékossal?"
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "verdades",
+      "indice": 79,
+      "original": "Találkoztál már olyannal, akit az interneten ismertél meg?",
+      "propuesta": "Randiztál már olyannal, akit az interneten ismertél meg?"
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "verdades",
+      "indice": 92,
+      "original": "Nyaltad már valakinek a lábát?",
+      "propuesta": "Szopogattad már valakinek a lábujjait?"
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "verdades",
+      "indice": 124,
+      "original": "Mit tennél, ha azzal zsarolnának, hogy elmondják a legnagyobb titkodat, ha nem fizetsz nekik 4 millió forintot?",
+      "propuesta": "Mit tennél, ha azzal zsarolnának, hogy elmondják a legnagyobb titkodat, ha nem fizetsz nekik 3,4 millió forintot?"
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "verdades",
+      "indice": 128,
+      "original": "Mit tennél, ha 2 millió forintért sztriptízt kellene adnod 100 ember előtt?",
+      "propuesta": "Mit tennél, ha 1,7 millió forintot ajánlanának azért, hogy sztriptízt adj 100 ember előtt?"
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "verdades",
+      "indice": 146,
+      "original": "Szakítanál a pároddal 1 millió dollárért?",
+      "propuesta": "Szakítanál a pároddal 340 millió forintért?"
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "verdades",
+      "indice": 163,
+      "original": "Ha minden ember után, akivel valaha kavartál, kapnál 400 forintot, mit tudnál most megvenni?",
+      "propuesta": "Ha minden ember után, akivel valaha csókolóztál, kapnál 340 forintot, mit tudnál most megvenni?"
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "verdades",
+      "indice": 165,
+      "original": "Megennél egy csótányt 120 000 forintért? Mennyiért tennéd meg?",
+      "propuesta": "Megennél egy csótányt 100 000 forintért? Mennyiért tennéd meg?"
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "verdades",
+      "indice": 167,
+      "original": "Köptetek már egymásra szex közben?",
+      "propuesta": "Köpött már rád valaki, vagy köptél már rá valakire szex közben?"
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "verdades",
+      "indice": 170,
+      "original": "Dugtál már fel magadnak valamit?",
+      "propuesta": "Dugtál már fel valamit a fenekedbe?"
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "verdades",
+      "indice": 176,
+      "original": "Magadra tetováltatnád ---- arcát 20 millió forintért?",
+      "propuesta": "Magadra tetováltatnád ---- arcát 17 millió forintért?"
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "verdades",
+      "indice": 177,
+      "original": "Lenyelnéd egy idegen spermáját 200 000 forintért? Mennyiért?",
+      "propuesta": "Lenyelnéd egy idegen spermáját 170 000 forintért? Mennyiért?"
     }
   ],
   "siguiente": [
     "non_ios",
-    "rules",
+    "retos",
     0
   ]
 }
