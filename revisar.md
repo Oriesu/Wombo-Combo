@@ -124,7 +124,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          159
+          255
         ]
       ]
     },
@@ -291,12 +291,152 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 159,
       "original": "ಬಾಧ್ಯತೆಯಿಲ್ಲದ ಆಪ್ತ ಸಂಬಂಧ ಸಂಬಂಧಕ್ಕೆ 3 ಮೂಲಭೂತ ನಿಯಮಗಳು ಹೇಳು",
       "propuesta": "ಫ್ರೆಂಡ್ಸ್ ವಿತ್ ಬೆನಿಫಿಟ್ಸ್ ಸಂಬಂಧ ಚೆನ್ನಾಗಿ ನಡೆಯಲು 3 ಮೂಲಭೂತ ನಿಯಮಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 168,
+      "original": "ಫಲಿತಾಂಶ ನೆಗಟಿವ್ ಬರಬೇಕಾದ 3 ಟೆಸ್ಟ್‌ಗಳು ಹೇಳು",
+      "propuesta": "ಫಲಿತಾಂಶ ನೆಗಟಿವ್ ಬರಬೇಕಾದ 3 ಟೆಸ್ಟ್‌ಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 169,
+      "original": "ನಿನ್ನನ್ನು ಉತ್ತೇಜಿಸುವ 3 ಶಿಕ್ಷೆಗಳು ಹೇಳು",
+      "propuesta": "ನಿನ್ನನ್ನು ಕಾಮೋದ್ರೇಕಗೊಳಿಸುವ 3 ತರಹದ ಶಿಕ್ಷೆಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 172,
+      "original": "ಬಿಡೆಟ್‌ನ 3 ಉಪಯೋಗಗಳನ್ನು ಹೇಳು",
+      "propuesta": "ಶವರ್ ಹೆಡ್‌ನ 3 ಉಪಯೋಗಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 173,
+      "original": "ಅಪ್ಪನ ಜೊತೆ ವೇಶ್ಯಾಗೃಹಗೆ ಹೋಗುವುದರ 3 ಲಾಭಗಳನ್ನು ಹೇಳು",
+      "propuesta": "ಅಪ್ಪನ ಜೊತೆ ವೇಶ್ಯಾಗೃಹಕ್ಕೆ ಹೋಗುವುದರ 3 ಲಾಭಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 185,
+      "original": "Virgin Mary ಅಷ್ಟು ಮುಗ್ಧ ಇರಲಿಕ್ಕಿಲ್ಲ ಎಂಬ 3 ವಾದಗಳನ್ನು ಕೊಡು",
+      "propuesta": "ಕನ್ಯೆ ಮೇರಿ ಅಷ್ಟು ಮುಗ್ಧಳಾಗಿರಲಿಕ್ಕಿಲ್ಲ ಎಂಬ 3 ವಾದಗಳನ್ನು ಕೊಡು"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 186,
+      "original": "ಎರಡೂ ವೃಷಣಗಳು ಅನ್ನು ಒಂದೇ ಸಲ ಬಾಯಿಗೆ ತೆಗೆದುಕೊಳ್ಳಲು 3 ಸಲಹೆಗಳು ಕೊಡು",
+      "propuesta": "ಎರಡೂ ವೃಷಣಗಳನ್ನು ಒಂದೇ ಸಲ ಬಾಯಿಗೆ ತೆಗೆದುಕೊಳ್ಳಲು 3 ಸಲಹೆಗಳನ್ನು ಕೊಡು"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 188,
+      "original": "ಮಗು ಬಾಗಿಲು ತೆರೆದಾಗ ನೋಡಿದ್ದು ಓರಲ್ ಸೆಕ್ಸ್ ಅಲ್ಲ ಎಂದು ಹೇಳಲು 3 ವಿವರಣೆಗಳು ಕೊಡು",
+      "propuesta": "ಮಗು ಬಾಗಿಲು ತೆರೆದಾಗ ನೋಡಿದ್ದು ಓರಲ್ ಸೆಕ್ಸ್ ಅಲ್ಲ ಎಂದು ನಂಬಿಸಲು 3 ನೆಪಗಳನ್ನು ಕೊಡು"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 200,
+      "original": "ಸಂಬಂಧ ಅನ್ನು ಮರೆಮಾಡಲು 3 ಕಾರಣಗಳನ್ನು ಹೇಳು",
+      "propuesta": "ನಿನಗೆ ಬಾಯ್‌ಫ್ರೆಂಡ್ ಅಥವಾ ಗರ್ಲ್‌ಫ್ರೆಂಡ್ ಇದ್ದಾರೆ ಅನ್ನೋದನ್ನು ಮರೆಮಾಡಲು 3 ಕಾರಣಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 202,
+      "original": "ಎರೆಕ್ಷನ್ ಸಮಸ್ಯೆಗೆ 3 ನೆಪಗಳು ಹೇಳು",
+      "propuesta": "ಸೆಕ್ಸ್ ಮಧ್ಯೆ ಎರೆಕ್ಷನ್ ಹೋದರೆ ಕೊಡಬಹುದಾದ 3 ನೆಪಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 203,
+      "original": "ಸ್ನೇಹಿತರ ಕಾಂಡೋಮ್‌ಗಳುಗೆ ರಂಧ್ರ ಹಾಕಲು 3 ಕಾರಣಗಳನ್ನು ಹೇಳು",
+      "propuesta": "ಸ್ನೇಹಿತರ ಕಾಂಡೋಮ್‌ಗಳಿಗೆ ರಂಧ್ರ ಹಾಕಲು 3 ಕಾರಣಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 210,
+      "original": "ನಿನ್ನ ನ್ಯೂಡ್ ಫೋಟೋಗಳುಗೆ ಆಲ್ಬಮ್ ಮಾಡಿಕೊಳ್ಳಲು 3 ಕಾರಣಗಳನ್ನು ಹೇಳು",
+      "propuesta": "ನಿನ್ನ ನ್ಯೂಡ್ ಫೋಟೋಗಳ ಆಲ್ಬಮ್ ಮಾಡಿಕೊಳ್ಳಲು 3 ಕಾರಣಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 225,
+      "original": "ತಂದೆ ಮತ್ತು ಮಗ ಇಬ್ಬರ ಜೊತೆಯೂ ಮಲಗಿ ಪವಿತ್ರ ಆತ್ಮ ಜೊತೆ ಮಾತ್ರ ಮಲಗದಿರಲು 3 ಕಾರಣಗಳನ್ನು ಹೇಳು",
+      "propuesta": "ಅಪ್ಪ ಮತ್ತು ಮಗ ಇಬ್ಬರ ಜೊತೆಯೂ ಮಲಗಲು 3 ಕಾರಣಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 227,
+      "original": "ಪಾರ್ಟ್ನರ್ ನಿನಗೆ ಸ್ಟ್ರಾಪ್‌ಆನ್ ಗಿಫ್ಟ್ ಕೊಟ್ಟರೆ ಕೊಡಬಹುದಾದ 3 ರಿಯಾಕ್ಷನ್‌ಗಳು ಹೇಳು",
+      "propuesta": "ಪಾರ್ಟ್ನರ್ ನಿನಗೆ ಸ್ಟ್ರಾಪ್‌ಆನ್ ಗಿಫ್ಟ್ ಕೊಟ್ಟರೆ ಕೊಡಬಹುದಾದ 3 ರಿಯಾಕ್ಷನ್‌ಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 229,
+      "original": "ಶ್ರೀಮಂತರ 3 ಹವ್ಯಾಸಗಳು ಹೇಳು",
+      "propuesta": "ಶ್ರೀಮಂತರ 3 ಹವ್ಯಾಸಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 230,
+      "original": "ಸಿಂಗಲ್ ವ್ಯಕ್ತಿಗೆ ಅಗತ್ಯವಾದ 3 ಆಪ್‌ಗಳು ಹೇಳು",
+      "propuesta": "ಸಿಂಗಲ್ ವ್ಯಕ್ತಿಗೆ ಅಗತ್ಯವಾದ 3 ಆಪ್‌ಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 231,
+      "original": "ಪೋರ್ನ್ ಕೆಳಗೆ ಬರೆಯಬಹುದಾದ 3 ಕಾಮೆಂಟ್‌ಗಳು ಹೇಳು",
+      "propuesta": "ಪೋರ್ನ್ ವಿಡಿಯೋದ ಕೆಳಗೆ ಬರೆಯಬಹುದಾದ 3 ಕಾಮೆಂಟ್‌ಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 234,
+      "original": "ರಿಯಾಲಿಟಿ ಶೋ ಸ್ಪರ್ಧಿಗಳುರ ದೇಹಗಳುಗಿಂತಲೂ ಹೆಚ್ಚು ನಿಜವಾದ ಆಗಿರುವ 3 ವಿಷಯಗಳನ್ನು ಹೇಳು",
+      "propuesta": "ರಿಯಾಲಿಟಿ ಶೋ ಸ್ಪರ್ಧಿಗಳ ನಕಲಿ ಸ್ತನಗಳಿಗಿಂತಲೂ ಹೆಚ್ಚು ಅಸಲಿಯಾದ 3 ವಿಷಯಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 238,
+      "original": "ಉತ್ತೇಜನೆಗೊಂಡಾಗ ಮಾಡುವ 3 ಕೆಲಸಗಳನ್ನು ಹೇಳು",
+      "propuesta": "ಕಾಮೋದ್ರೇಕ ಆದಾಗ ಮಾಡುವ 3 ಕೆಲಸಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 241,
+      "original": "ನಿನ್ನ ಅತ್ತೆ-ಮಾವ ಅಥವಾ ಮದುವೆಯ ಮನೆಯವರಿಗೆ ಎಂದಿಗೂ ಹೇಳದ 3 ಮಾತುಗಳನ್ನು ಹೇಳು",
+      "propuesta": "ನಿನ್ನ ಅತ್ತೆಗೆ ಯಾವತ್ತೂ ಹೇಳದ 3 ಮಾತುಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 245,
+      "original": "ಅಂತ್ಯಕ್ರಿಯೆನಲ್ಲಿ ಮಾಡಬಾರದ 3 ಕೆಲಸಗಳನ್ನು ಹೇಳು",
+      "propuesta": "ಅಂತ್ಯಕ್ರಿಯೆಯಲ್ಲಿ ಮಾಡಬಾರದ 3 ಕೆಲಸಗಳನ್ನು ಹೇಳು"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    160
+    256
   ]
 }
 <!-- AUDIT-END -->
