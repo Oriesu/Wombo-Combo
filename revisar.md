@@ -229,6 +229,18 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           299
         ]
+      ],
+      "rules": [
+        [
+          0,
+          32
+        ]
+      ],
+      "beber": [
+        [
+          0,
+          87
+        ]
       ]
     }
   },
@@ -17627,12 +17639,309 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 299,
       "original": "ditungulu yina",
       "propuesta": "Milkshake"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "rules",
+      "indice": 3,
+      "original": "Mbala zole na nsaka, nge lenda sala nde muntu ya nkaka nwa sambu na nge. Mbala mosi na nsaka, nge fwete nwa sambu na muntu ya nkaka. Kana nsaka me mana mpi nge me sala yo ve, sala hidalgo",
+      "propuesta": "Mbala zole na nsaka, nge lenda sala nde muntu ya nkaka nwa sambu na nge. Mbala mosi na nsaka, nge fwete nwa sambu na muntu ya nkaka. Kana nsaka me mana mpi nge me sala yo ve, manisa verre na nge mbala mosi"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "rules",
+      "indice": 5,
+      "original": "Na nsungi ya ba rond zole nge fwete tuba, na luzolo yonso nge fwete tuba na mutindu ya mbi mosi na kati ya makelele ya mpasi yina kele na ndinga na nge.",
+      "propuesta": "Na tours zole, tuba ti ludimi na kati ya meno bonso muntu yina ke zozoter"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "rules",
+      "indice": 6,
+      "original": "Na nsuka ya nsaka, konso ntangu yina nge ta nwa malafu, nwa mwa malafu ya nkaka. Konso ntangu yina nge ke kabula malafu, kabula yo mbala zole",
+      "propuesta": "Tii na nsuka ya nsaka, konso ntangu nge fwete nwa malafu, nwa diaka mbala mosi. Konso ntangu nge ke kabula malafu, kabula mbala zole ya ntalu yina"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "rules",
+      "indice": 7,
+      "original": "Sambu na nsaka yai, konso muntu ya mbi yina ke sadila malafu ya bira ta nwa mbala zole",
+      "propuesta": "Sambu na nsaka yai, bantu ya boma yina ke nwa bière ta nwa mbala zole"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "rules",
+      "indice": 17,
+      "original": "Bantu ya nsaka yina ke lwata tala-tala kele ti immunité na bakare ya 'Kunwa'. Bo lenda pesa malafu yina bo fwete nwa na bantu ya nkaka 😎",
+      "propuesta": "Bantu ya nsaka yina ke lwata maneti kele ti immunité na bakare ya 'Kunwa'. Bo lenda kabula malafu yina bo fwete nwa na bantu ya nkaka 😎"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "rules",
+      "indice": 19,
+      "original": "Ata muntu mosi ve lenda simba telefone na yandi, katula kaka sambu na Wombo Combo to kusala reto na yandi. Muntu ya ntete yina ke simba yo fwete nwa mwa malafu tatu",
+      "propuesta": "Ata muntu mosi ve lenda simba telefone na yandi, katula kaka sambu na Wombo Combo to défi. Muntu ya ntete yina me buka nsiku ta nwa malafu mbala tatu"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "rules",
+      "indice": 20,
+      "original": "Kukonda kutuba 'ee' to 've' na nsungi ya nsuka ya nsaka. Konso muntu yina ke tuba ngogo mosi to ya nkaka ya bo me buyisa kunwa malafu zole",
+      "propuesta": "Kutuba ve 'ee' to 've' tii na nsuka ya nsaka. Konso muntu yina ke tuba ngogo ya bo me buyisa ta nwa malafu mbala zole"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "rules",
+      "indice": 24,
+      "original": "Kana Virgen María-Juana kele na feti yai, na mbala zole ya nsaka yina ke landa, konso mwa malafu ke kuma mbala mosi ya nwa fumu. Kana yandi kele ve to muntu ke nwa fumu ve, malafu ke kuma kaka mbala zole ☺️",
+      "propuesta": "Kana Vierge Marie-Jeanne (cannabis) kele na feti yai, na tours zole konso mbala ya kunwa ta kuma taf ya fumu. Kana yo kele ve to muntu ke nwa fumu ve, malafu na yandi ta kuma mbala zole ☺️​"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "rules",
+      "indice": 30,
+      "original": "Bantu yonso ya nsaka fwete vutukila ngogo ya nsuka ya konso fraze. Fraze. Mwa malafu mosi sambu na konso kifu. Kifu. Nsaka yai ke suka ntangu muntu mosi sala hidalgo ti dikopa ya kufuluka. Kufuluka",
+      "propuesta": "Bantu yonso ya nsaka fwete vutukila ngogo ya nsuka ya konso fraze. Fraze. Nwa malafu mbala mosi sambu na konso kifu. Kifu. Nsiku yai ta suka kana muntu mosi manisa verre mosi ya kufuluka mbala mosi. Mosi"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "rules",
+      "indice": 32,
+      "original": "Na nsaka, mbala zole nge lenda lomba muntu ya nsaka ya nkaka na kusala reto na kisika na nge. Mbala mosi nge fwete sala reto na kisika ya muntu ya nsaka ya nkaka. Kana nsaka me mana mpi nge me sala yo ve, bo lenda vutula nge mbi.",
+      "propuesta": "Na nsaka, mbala zole nge lenda lomba nsadi ya nkaka na kusala défi na kisika na nge. Mbala mosi nge fwete sala défi na kisika ya nsadi ya nkaka. Kana nsaka me mana mpi nge me sala yo ve, bo lenda vengé nge."
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "beber",
+      "indice": 0,
+      "original": "----Mpi nge ke sala bonso nde nge ke balula dibungu. Muntu ya ntete yina ke nungaka ke pesaka muntu ya nkaka malafu",
+      "propuesta": "---- mpi nge beno sala bottle flip. Muntu ya ntete ya kununga ta sala nde ya nkaka nwa malafu"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "beber",
+      "indice": 2,
+      "original": "Beno nwa .####Bima ya fioti. Muntu yina kele na diboko na nge ya kitata ke nwa fioti, muntu yina ke landa ke nwa diaka fioti, mpi yo ke landa tii na 0",
+      "propuesta": "Nwa malafu mbala ####. Nsadi ya diboko na nge ya kibakala ta nwa mbala mosi fioti, muntu ya ke landa mbala mosi fioti diaka tii na 0"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "beber",
+      "indice": 5,
+      "original": "Beno nwa ndambu ya malafu sambanu. Muntu yina kele na diboko na nge ya kimama ke nwa fioti, muntu yina ke landa ke nwa diaka fioti, mpi yo ke landa tii na 0",
+      "propuesta": "Nwa malafu mbala sambanu. Nsadi ya diboko na nge ya kimama ta nwa mbala mosi fioti, muntu ya ke landa mbala mosi fioti diaka tii na 0"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "beber",
+      "indice": 9,
+      "original": "Muntu yina kele ti kikalulu ya kubaka ntinu mingi ke nwaka malafu",
+      "propuesta": "Muntu yina ke zolaka kununga bansaka kuluta ke nwa malafu"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "beber",
+      "indice": 10,
+      "original": "Muntu ya kuluta mvindu ke nwaka malafu",
+      "propuesta": "Muntu ya kitoko ve kuluta ke nwa malafu"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "beber",
+      "indice": 11,
+      "original": "Muntu ya kitoko ke nwaka",
+      "propuesta": "Muntu ya kitoko kuluta ke nwa malafu"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "beber",
+      "indice": 14,
+      "original": "Muntu yina ke diaka mingi ke nwaka mingi",
+      "propuesta": "Muntu yina ke diaka mingi kuluta ke nwa malafu"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "beber",
+      "indice": 21,
+      "original": "Muntu yina ke zolaka miziki mingi ke nwaka malafu",
+      "propuesta": "Muntu yina kele ti goût ya miziki ya kuluta mbote ke nwa malafu"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "beber",
+      "indice": 23,
+      "original": "Muntu ya nsuka yina me pesa nkwelani na yandi ya nkaka beze ke nwaka malafu",
+      "propuesta": "Muntu ya nsuka yina pesaka beze na muntu yina kele ve nkwelani na yandi ke nwa malafu"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "beber",
+      "indice": 24,
+      "original": "Muntu ya nsuka yina sumbaka préservatifs sambu na kunwa malafu",
+      "propuesta": "Muntu ya nsuka yina sumbaka préservatifs ke nwa malafu"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "beber",
+      "indice": 25,
+      "original": "Muntu ya nsuka yina tindilaka nge mesaje ke nwaka malafu",
+      "propuesta": "Muntu ya nsuka yina tindaka mesaje ke nwa malafu"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "beber",
+      "indice": 26,
+      "original": "Muntu ya nsuka yina vandaka kuvukisa nitu na kamio vandaka kunwa malafu",
+      "propuesta": "Muntu ya nsuka yina vukisaka nitu na motuka ke nwa malafu"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "beber",
+      "indice": 28,
+      "original": "Muntu ya nsuka yina nwaka bima ya kunwa yina bo vandaka kupesana beze na bantu tatu",
+      "propuesta": "Muntu ya nsuka yina salaka beze ya bantu tatu ke nwa malafu"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "beber",
+      "indice": 32,
+      "original": "Muntu yina ke waka nsudi ya mbi ya malafu",
+      "propuesta": "Muntu yina ke nuka mbi kuluta ke nwa malafu"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "beber",
+      "indice": 33,
+      "original": "Muntu yina ke liguer mingi ke nwa malafu",
+      "propuesta": "Muntu yina ke sala drague mingi kuluta ke nwa malafu"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "beber",
+      "indice": 38,
+      "original": "Muntu yina ke lwata bilele ya nsi ya nitu ya kuluta kitoko ke nwaka malafu",
+      "propuesta": "Muntu yina ke lwata bilele ya kati ya kuluta sexy ke nwa malafu"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "beber",
+      "indice": 43,
+      "original": "Muntu yina kele ti munoko ya kuluta kitoko ke nwaka malafu",
+      "propuesta": "Muntu yina kele ti munoko ya kuluta sexy ke nwa malafu"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "beber",
+      "indice": 44,
+      "original": "Muntu yina kele ti kielo ya nene ke nwaka malafu",
+      "propuesta": "Muntu yina kele ti mbunzu ya nene kuluta ke nwa malafu"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "beber",
+      "indice": 48,
+      "original": "Bantu ya ke zolaka nkweso ke nwaka malafu",
+      "propuesta": "Bantu yina ke zolaka football ke nwa malafu"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "beber",
+      "indice": 49,
+      "original": "Bantu ke nwaka makaya",
+      "propuesta": "Bantu yina ke nwa makaya ke nwa malafu"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "beber",
+      "indice": 50,
+      "original": "Malafu ya bampangi ya nzo-nkanda",
+      "propuesta": "Bantu yina ke zingaka mingi na gym ke nwa malafu"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "beber",
+      "indice": 51,
+      "original": "Bantu yina ke zola kulala bubu yai ke nwa malafu. Kana bo ke yindula kibeni nde bo ta manisa, bo ta nwa yo",
+      "propuesta": "Bansadi yina ke zola kuvukisa nitu bubu yai ke nwa malafu. Kana bo ke yindula nde bo ta nunga, bo nwa mbala zole"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "beber",
+      "indice": 54,
+      "original": "Bantu yina kele ti nda kuluta 1,75 m ke nwa malafu",
+      "propuesta": "Bantu yina kele ti nda fioti kuluta 1,75 m ke nwa malafu"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "beber",
+      "indice": 55,
+      "original": "Bantu yina kele ti nda fioti kuluta 1,75 m ke nwa malafu",
+      "propuesta": "Bantu yina kele ti mandefu ya konso mutindu ke nwa malafu"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "beber",
+      "indice": 56,
+      "original": "Konso muntu yina kele ti nswa ya ke tambusa kamio ke nwaka malafu",
+      "propuesta": "Bantu yina kele ti permis de conduire ke nwa malafu"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "beber",
+      "indice": 59,
+      "original": "Bantu yina kele ti écran ya telefone ya kubukana to ya kukangama ke nwaka malafu",
+      "propuesta": "Bantu yina kele ti écran ya telefone ya me pasuka to ya me rayé ke nwa malafu"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "beber",
+      "indice": 63,
+      "original": "Bantu ya me kwelaka ve ke nwaka",
+      "propuesta": "Bantu ya me zolana ve na muntu ke nwa malafu"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "beber",
+      "indice": 64,
+      "original": "Konso muntu yina kele ti bangwisana ya ntama ke nwaka malafu",
+      "propuesta": "Bantu yina me vandaka na relation ya zola na distance ke nwa malafu"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "beber",
+      "indice": 72,
+      "original": "Bantu yonso ke sala nkinsi yai ya kitoko",
+      "propuesta": "Beto yonso trinquer sambu na kusepela ti lukutakanu yai ya kitoko"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "beber",
+      "indice": 74,
+      "original": "Ntoto kele ti matadi ya tiya: muntu ya nsuka yina me katuka na ntoto me manisa kunwa malafu na yandi",
+      "propuesta": "Ntoto kele ti lave: muntu ya nsuka ya kumata na zulu ta manisa verre na yandi"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "beber",
+      "indice": 78,
+      "original": "Konso muntu yina kele na makwela ke nwaka malafu",
+      "propuesta": "Konso muntu yina kele ti nkwelani ke nwa malafu"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "beber",
+      "indice": 81,
+      "original": "Tubila bazina ya konso nsadi. Beno nwa dikopa mosi sambu na konso kifu yina beno salaka",
+      "propuesta": "Tuba bazina ya dibuta ya bantu yonso ya nsaka. Nwa malafu mbala mosi sambu na konso kifu"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "beber",
+      "indice": 83,
+      "original": "Konso muntu yina kele ti basapatu ya nda ke nwaka malafu",
+      "propuesta": "Konso muntu yina ke lwata sapatu ya talon ke nwa malafu"
     }
   ],
-  "siguiente": [
-    "non_ios",
-    "rules",
-    0
-  ]
+  "siguiente": null
 }
 <!-- AUDIT-END -->
