@@ -140,7 +140,44 @@ No quedan dudas específicas documentadas que requieran una entrada independient
         ]
       ]
     },
-    "non_ios": {}
+    "non_ios": {
+      "rules": [
+        [
+          0,
+          32
+        ]
+      ],
+      "frikiQuestions": [
+        [
+          0,
+          22
+        ]
+      ],
+      "challenges123": [
+        [
+          0,
+          413
+        ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          133
+        ]
+      ],
+      "preferencias": [
+        [
+          0,
+          154
+        ]
+      ],
+      "verdades": [
+        [
+          0,
+          182
+        ]
+      ]
+    }
   },
   "cambios": [
     {
@@ -1311,11 +1348,515 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 298,
       "original": "Sandal",
       "propuesta": "Flip-flop"
+    },
+    {
+      "ruta": "non_ios/game_data_en_SE_ASIA.json",
+      "lista": "rules",
+      "indice": 1,
+      "original": "You're now the group's official flirt. Wink at any player whenever you want, and they must answer with a pickup line. If they don't, they drink 1 sip",
+      "propuesta": "You're now the group's official flirt. Wink at any player whenever you want, and they must pay you a compliment. If they don't, they drink 1 sip"
+    },
+    {
+      "ruta": "non_ios/game_data_en_SE_ASIA.json",
+      "lista": "rules",
+      "indice": 7,
+      "original": "For this game, any wimp who switches to beer drinks double",
+      "propuesta": "For this game, any lightweight who switches to beer drinks double"
+    },
+    {
+      "ruta": "non_ios/game_data_en_SE_ASIA.json",
+      "lista": "rules",
+      "indice": 8,
+      "original": "The other players dress you as awkwardly and ridiculously as they can. Stay like that until the end of the game",
+      "propuesta": "The other players dress you as uncomfortably and awkwardly as they can. Stay like that until the end of the game"
+    },
+    {
+      "ruta": "non_ios/game_data_en_SE_ASIA.json",
+      "lista": "rules",
+      "indice": 19,
+      "original": "Nobody can touch their phone, except to play Wombo Combo or complete a challenge. The first person who does drinks 3 sips",
+      "propuesta": "Nobody can touch their phone except to play Wombo Combo or complete a challenge. The first person to break this rule drinks 3 sips"
+    },
+    {
+      "ruta": "non_ios/game_data_en_SE_ASIA.json",
+      "lista": "rules",
+      "indice": 23,
+      "original": "In turn order, each player gives 1 sip to any player they choose",
+      "propuesta": "In turn order, each player assigns 1 sip to any player they choose"
+    },
+    {
+      "ruta": "non_ios/game_data_en_SE_ASIA.json",
+      "lista": "frikiQuestions",
+      "indice": 8,
+      "original": "Take turns naming famous SpongeBob SquarePants quotes",
+      "propuesta": "Take turns naming famous quotes from SpongeBob SquarePants"
+    },
+    {
+      "ruta": "non_ios/game_data_en_SE_ASIA.json",
+      "lista": "challenges123",
+      "indice": 0,
+      "original": "Remember the questions, sentences or challenges from the last 3 turns",
+      "propuesta": "Recall the questions, statements or challenges from the last 3 turns"
+    },
+    {
+      "ruta": "non_ios/game_data_en_SE_ASIA.json",
+      "lista": "challenges123",
+      "indice": 17,
+      "original": "Name 3 things more fake than free-phone giveaways on Instagram",
+      "propuesta": "Name 3 things more fake than free-phone giveaways on social media"
+    },
+    {
+      "ruta": "non_ios/game_data_en_SE_ASIA.json",
+      "lista": "challenges123",
+      "indice": 24,
+      "original": "Name 3 things you hated as a child but love now",
+      "propuesta": "Name 3 things that disgusted you as a child but you love now"
+    },
+    {
+      "ruta": "non_ios/game_data_en_SE_ASIA.json",
+      "lista": "challenges123",
+      "indice": 38,
+      "original": "Name 3 things you would give to someone you're flirting with",
+      "propuesta": "Name 3 things you'd give someone you've been seeing"
+    },
+    {
+      "ruta": "non_ios/game_data_en_SE_ASIA.json",
+      "lista": "challenges123",
+      "indice": 59,
+      "original": "Name 3 things you love getting wet",
+      "propuesta": "Name 3 things you love to get wet"
+    },
+    {
+      "ruta": "non_ios/game_data_en_SE_ASIA.json",
+      "lista": "challenges123",
+      "indice": 67,
+      "original": "Name 3 excuses for not replying to your last WhatsApp message",
+      "propuesta": "Name 3 excuses for not replying to your last chat message"
+    },
+    {
+      "ruta": "non_ios/game_data_en_SE_ASIA.json",
+      "lista": "challenges123",
+      "indice": 70,
+      "original": "Name 3 ways to say you really need to poop",
+      "propuesta": "Name 3 ways to say you really need to take a shit"
+    },
+    {
+      "ruta": "non_ios/game_data_en_SE_ASIA.json",
+      "lista": "challenges123",
+      "indice": 84,
+      "original": "Name 3 ways to make last night's hookup leave your place",
+      "propuesta": "Name 3 ways to get last night's date to leave your place"
+    },
+    {
+      "ruta": "non_ios/game_data_en_SE_ASIA.json",
+      "lista": "challenges123",
+      "indice": 97,
+      "original": "Name 3 things a bartender might say while serving a beer",
+      "propuesta": "Name 3 typical pick-up lines a player would use"
+    },
+    {
+      "ruta": "non_ios/game_data_en_SE_ASIA.json",
+      "lista": "challenges123",
+      "indice": 114,
+      "original": "Name 3 moments when you would shout 'Long live my country!' or similar patriotic phrases",
+      "propuesta": "Name 3 moments when you'd shout 'Long live my country!'"
+    },
+    {
+      "ruta": "non_ios/game_data_en_SE_ASIA.json",
+      "lista": "challenges123",
+      "indice": 115,
+      "original": "Name 3 moments when you let your date pay",
+      "propuesta": "Name 3 times when you let your date pay"
+    },
+    {
+      "ruta": "non_ios/game_data_en_SE_ASIA.json",
+      "lista": "challenges123",
+      "indice": 128,
+      "original": "Name 3 reasons to have hemorrhoids",
+      "propuesta": "Name 3 reasons you might get haemorrhoids"
+    },
+    {
+      "ruta": "non_ios/game_data_en_SE_ASIA.json",
+      "lista": "challenges123",
+      "indice": 141,
+      "original": "Name 3 things as awful as pooping and finding there is no toilet paper",
+      "propuesta": "Name 3 things as awful as taking a shit and finding there's no toilet paper"
+    },
+    {
+      "ruta": "non_ios/game_data_en_SE_ASIA.json",
+      "lista": "challenges123",
+      "indice": 142,
+      "original": "Name 3 reasons to poop in your hand",
+      "propuesta": "Name 3 reasons to shit in your hand"
+    },
+    {
+      "ruta": "non_ios/game_data_en_SE_ASIA.json",
+      "lista": "challenges123",
+      "indice": 148,
+      "original": "Name 3 reasons to hide your Instagram stories from someone",
+      "propuesta": "Name 3 reasons to hide your social media stories from someone"
+    },
+    {
+      "ruta": "non_ios/game_data_en_SE_ASIA.json",
+      "lista": "challenges123",
+      "indice": 152,
+      "original": "Name 3 reasons why a paid adult-content page belonging to the player on your left would have huge potential",
+      "propuesta": "Name 3 reasons why the paid adult-content page of the player on your left would have huge potential"
+    },
+    {
+      "ruta": "non_ios/game_data_en_SE_ASIA.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "Name 3 reasons to cross to the other side of the street",
+      "propuesta": "Name 3 reasons you would date someone of your own gender"
+    },
+    {
+      "ruta": "non_ios/game_data_en_SE_ASIA.json",
+      "lista": "challenges123",
+      "indice": 194,
+      "original": "Give 3 reasons to use Telegram",
+      "propuesta": "Give 3 reasons to use a messaging app like Telegram"
+    },
+    {
+      "ruta": "non_ios/game_data_en_SE_ASIA.json",
+      "lista": "challenges123",
+      "indice": 208,
+      "original": "Give 3 reasons to meet your friend's ex",
+      "propuesta": "Give 3 reasons to meet up with your friend's ex"
+    },
+    {
+      "ruta": "non_ios/game_data_en_SE_ASIA.json",
+      "lista": "challenges123",
+      "indice": 225,
+      "original": "Give 3 reasons to sleep with both the father and the son, but not the Holy Spirit",
+      "propuesta": "Give 3 reasons to sleep with both the father and the son"
+    },
+    {
+      "ruta": "non_ios/game_data_en_SE_ASIA.json",
+      "lista": "challenges123",
+      "indice": 232,
+      "original": "Name 3 things you think about while pooping",
+      "propuesta": "Name 3 things you think about while taking a shit"
+    },
+    {
+      "ruta": "non_ios/game_data_en_SE_ASIA.json",
+      "lista": "challenges123",
+      "indice": 248,
+      "original": "Name 3 things you can do while pooping",
+      "propuesta": "Name 3 things you can do while taking a shit"
+    },
+    {
+      "ruta": "non_ios/game_data_en_SE_ASIA.json",
+      "lista": "challenges123",
+      "indice": 260,
+      "original": "Name 3 things your grandmother always says",
+      "propuesta": "Name 3 phrases your grandmother always says"
+    },
+    {
+      "ruta": "non_ios/game_data_en_SE_ASIA.json",
+      "lista": "challenges123",
+      "indice": 270,
+      "original": "Name 3 moments when you squeeze your butt",
+      "propuesta": "Name 3 moments when you clench your butt cheeks"
+    },
+    {
+      "ruta": "non_ios/game_data_en_SE_ASIA.json",
+      "lista": "challenges123",
+      "indice": 295,
+      "original": "List the 3 biggest things you have ever put in your mouth",
+      "propuesta": "List the 3 biggest things you have ever eaten"
+    },
+    {
+      "ruta": "non_ios/game_data_en_SE_ASIA.json",
+      "lista": "challenges123",
+      "indice": 319,
+      "original": "Name 3 places where you can get wet",
+      "propuesta": "Name 3 places where you could get your dick wet"
+    },
+    {
+      "ruta": "non_ios/game_data_en_SE_ASIA.json",
+      "lista": "challenges123",
+      "indice": 340,
+      "original": "Name 3 things to do when you realize it is very tight",
+      "propuesta": "Name 3 things to do when you realise it's very tight"
+    },
+    {
+      "ruta": "non_ios/game_data_en_SE_ASIA.json",
+      "lista": "challenges123",
+      "indice": 386,
+      "original": "Name 3 reasons to cover your private parts in Caesar dressing",
+      "propuesta": "Name 3 reasons to cover your dick in Caesar dressing"
+    },
+    {
+      "ruta": "non_ios/game_data_en_SE_ASIA.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 3,
+      "original": "Who are you least likely to include in a hypothetical robbery?",
+      "propuesta": "Who's least likely to be included in your imaginary robbery?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_SE_ASIA.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 9,
+      "original": "Who is most likely to end up on a reality show?",
+      "propuesta": "Who's most likely to appear on a reality show like Big Brother?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_SE_ASIA.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 20,
+      "original": "Who is most likely to say 'I am not racist, but...' ?",
+      "propuesta": "Who's most likely to say 'I'm not racist, but...'?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_SE_ASIA.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 23,
+      "original": "Who is most likely to still be hot at 70?",
+      "propuesta": "Who's most likely to be the hottest at 70?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_SE_ASIA.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 49,
+      "original": "Who is most likely to bring a jacket 'just in case' when it is 30°C outside?",
+      "propuesta": "Who's most likely to bring a jacket 'just in case' when it's 30°C outside?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_SE_ASIA.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 61,
+      "original": "Who is most likely to last no time in bed?",
+      "propuesta": "Who's most likely to last no time at all in bed?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_SE_ASIA.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 67,
+      "original": "Who is most likely to lose their virginity the latest?",
+      "propuesta": "Who's most likely to lose their virginity last?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_SE_ASIA.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 111,
+      "original": "Who is most likely to post a photo without caring whether everyone else looks terrible?",
+      "propuesta": "Who's most likely to post a photo on social media without caring whether everyone else looks good?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_SE_ASIA.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 114,
+      "original": "Who is most likely to help you while you hug the toilet? This angel may give their sip to someone else if they want",
+      "propuesta": "Who's most likely to help you while you're hugging the toilet? This angel may give their sip to someone else if they want"
+    },
+    {
+      "ruta": "non_ios/game_data_en_SE_ASIA.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 125,
+      "original": "Who is most likely to get pregnant unexpectedly or get someone else pregnant by accident?",
+      "propuesta": "Who's most likely to have an unplanned pregnancy or get someone else pregnant by accident?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_SE_ASIA.json",
+      "lista": "preferencias",
+      "indice": 5,
+      "original": "Only be able to walk while slipping around or only crawl?",
+      "propuesta": "Only be able to walk by slipping and sliding or only be able to crawl?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_SE_ASIA.json",
+      "lista": "preferencias",
+      "indice": 15,
+      "original": "Wake up in the boot of a car with no idea how you got there or open your own boot and find someone sleeping inside?",
+      "propuesta": "Wake up in the boot of a car with no idea how you got there or open the boot of your own car and find someone sleeping inside?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_SE_ASIA.json",
+      "lista": "preferencias",
+      "indice": 22,
+      "original": "Miss the final penalty in the World Cup final or work telling little kids that Santa Claus is actually their parents?",
+      "propuesta": "Miss the deciding penalty in the World Cup final or work telling little kids that Santa isn't real?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_SE_ASIA.json",
+      "lista": "preferencias",
+      "indice": 24,
+      "original": "Win €50,000 or have your best friend win €1 million?",
+      "propuesta": "Win US$50,000 or have your best friend win US$1 million?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_SE_ASIA.json",
+      "lista": "preferencias",
+      "indice": 38,
+      "original": "Pee out a grape or poop out a pineapple?",
+      "propuesta": "Pee out a grape or shit out a pineapple?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_SE_ASIA.json",
+      "lista": "preferencias",
+      "indice": 39,
+      "original": "Pee yourself whenever you laugh or poop yourself whenever you get scared?",
+      "propuesta": "Pee yourself whenever you laugh or shit yourself whenever you get scared?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_SE_ASIA.json",
+      "lista": "preferencias",
+      "indice": 63,
+      "original": "Get slapped hard by the nearest person every time your national football team scores, or live in a world where your team's star player helped their biggest rival win the World Cup?",
+      "propuesta": "Get slapped hard by the nearest person every time your national football team scores, or live in a world where your team's star player helped their biggest rival win the ASEAN Championship?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_SE_ASIA.json",
+      "lista": "preferencias",
+      "indice": 64,
+      "original": "Every message you send is copied to your partner, or every day your fate depends on a hamster deciding whether your day will be good or terrible?",
+      "propuesta": "Have every chat message you send copied to your partner, or have your fate each day decided by a hamster choosing whether you have a good or terrible day?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_SE_ASIA.json",
+      "lista": "preferencias",
+      "indice": 68,
+      "original": "Have your next head of government be a religious extremist or have your national football team never qualify for the World Cup again?",
+      "propuesta": "Have your next head of government be a religious extremist or have your national football team never qualify for the ASEAN Championship again?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_SE_ASIA.json",
+      "lista": "preferencias",
+      "indice": 80,
+      "original": "Have all your messaging app contacts get a notification every time you poop or every time you have sex?",
+      "propuesta": "Have all your messaging app contacts get a notification every time you take a shit, or every time you have sex?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_SE_ASIA.json",
+      "lista": "preferencias",
+      "indice": 105,
+      "original": "Be enslaved by a kind millionaire or be the partner of a complete asshole?",
+      "propuesta": "Be the slave of a kind millionaire or be the partner of a complete arsehole?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_SE_ASIA.json",
+      "lista": "preferencias",
+      "indice": 115,
+      "original": "Be a happy homeless person in a Democratic-leaning US Midwestern state or be Hitler two years before his suicide?",
+      "propuesta": "Be a happy homeless person in a major city or be Hitler two years before his suicide?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_SE_ASIA.json",
+      "lista": "preferencias",
+      "indice": 137,
+      "original": "Have a robotic arm that steals things or one that keeps grabbing people's butts?",
+      "propuesta": "Have a robotic arm that steals things or one that keeps grabbing people's arses?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_SE_ASIA.json",
+      "lista": "verdades",
+      "indice": 11,
+      "original": "Have you ever hooked up with several people in the same night?",
+      "propuesta": "Have you ever made out with several people in the same night?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_SE_ASIA.json",
+      "lista": "verdades",
+      "indice": 18,
+      "original": "How many people have you hooked up with?",
+      "propuesta": "How many people have you made out with?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_SE_ASIA.json",
+      "lista": "verdades",
+      "indice": 42,
+      "original": "What is the most uncomfortable place where you have had to poop?",
+      "propuesta": "What's the most uncomfortable place you've ever had to take a shit?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_SE_ASIA.json",
+      "lista": "verdades",
+      "indice": 66,
+      "original": "List every drug you have tried. If you can't name any, drink!",
+      "propuesta": "List every drug you have tried. If you don't name any, drink!"
+    },
+    {
+      "ruta": "non_ios/game_data_en_SE_ASIA.json",
+      "lista": "verdades",
+      "indice": 68,
+      "original": "You are in danger and call 2 players: who answers immediately and who replies a week later?",
+      "propuesta": "You're in danger and call 2 players: who picks up straight away and who gets back to you a week later?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_SE_ASIA.json",
+      "lista": "verdades",
+      "indice": 72,
+      "original": "Have you ever pooped somewhere that wasn't a bathroom? Where?",
+      "propuesta": "Have you ever taken a shit somewhere that wasn't a toilet? Where?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_SE_ASIA.json",
+      "lista": "verdades",
+      "indice": 103,
+      "original": "How old were you when you had your first kiss? Drink half that number in sips",
+      "propuesta": "At what age did you have your first kiss? Drink half that number in sips"
+    },
+    {
+      "ruta": "non_ios/game_data_en_SE_ASIA.json",
+      "lista": "verdades",
+      "indice": 119,
+      "original": "What would you do if you accidentally sent a nude to your class or work group and couldn't delete it?",
+      "propuesta": "What would you do if you accidentally sent a nude to your class or work group chat and couldn't delete it?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_SE_ASIA.json",
+      "lista": "verdades",
+      "indice": 124,
+      "original": "What would you do if someone threatened to reveal your biggest secret unless you paid them the equivalent of €10,000?",
+      "propuesta": "What would you do if someone threatened to reveal your biggest secret unless you paid them US$10,000?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_SE_ASIA.json",
+      "lista": "verdades",
+      "indice": 128,
+      "original": "What would you do if someone offered you €5,000 to perform a striptease in front of 100 people?",
+      "propuesta": "What would you do if someone offered you US$5,000 to perform a striptease in front of 100 people?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_SE_ASIA.json",
+      "lista": "verdades",
+      "indice": 146,
+      "original": "Would you break up with your partner for €1 million?",
+      "propuesta": "Would you break up with your partner for US$1 million?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_SE_ASIA.json",
+      "lista": "verdades",
+      "indice": 163,
+      "original": "If you got €1 for every person you've made out with, what could you buy right now?",
+      "propuesta": "If you got US$1 for every person you've made out with, what could you buy right now?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_SE_ASIA.json",
+      "lista": "verdades",
+      "indice": 165,
+      "original": "Would you eat a cockroach for €300? What is the lowest amount you would accept?",
+      "propuesta": "Would you eat a cockroach for US$300? How much would it take?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_SE_ASIA.json",
+      "lista": "verdades",
+      "indice": 176,
+      "original": "Would you tattoo ----'s face on yourself for €50,000?",
+      "propuesta": "Would you tattoo ----'s face on yourself for US$50,000?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_SE_ASIA.json",
+      "lista": "verdades",
+      "indice": 177,
+      "original": "Would you swallow a stranger's semen for €500? What is the lowest amount you would accept?",
+      "propuesta": "Would you swallow a stranger's semen for US$500? How much would it take?"
     }
   ],
   "siguiente": [
     "non_ios",
-    "rules",
+    "retos",
     0
   ]
 }
