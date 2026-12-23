@@ -99,7 +99,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          99
+          199
         ]
       ]
     },
@@ -266,12 +266,152 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 98,
       "original": "Navedi 3 rečenice koje bi te usrećile kao „ovo je na račun kuće“",
       "propuesta": "Navedi 3 rečenice koje bi te usrećile kao „časti kuća“"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 109,
+      "original": "Navedi 3 tipične navike profesora",
+      "propuesta": "Navedi 3 iritantne navike nastavnika"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 110,
+      "original": "Navedi 3 čuda koja si imao/imala priliku vidjeti",
+      "propuesta": "Navedi 3 nevjerojatne stvari koje si već vidio/vidjela"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 118,
+      "original": "Navedi 3 dobra trenutka da napraviš golu fotografiju",
+      "propuesta": "Navedi 3 dobra trenutka da se fotografiraš bez odjeće"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 119,
+      "original": "Navedi 3 stvarno neugodna trenutka koja smo doživjeli kao djeca",
+      "propuesta": "Navedi 3 stvarno neugodne stvari koje smo svi radili kao djeca"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 130,
+      "original": "Navedi 3 razloga za erekciju na sprovodu",
+      "propuesta": "Navedi 3 razloga za erekciju u mrtvačnici"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 134,
+      "original": "Navedi 3 poroka koja stalno ponavljaš",
+      "propuesta": "Navedi 3 grijeha koja stalno činiš"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 136,
+      "original": "Navedi 3 osobe kojima bi dobro došla transplantacija kose u Turskoj",
+      "propuesta": "Navedi 3 osobe kojima je stvarno potrebna transplantacija kose"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 144,
+      "original": "Navedi 3 razloga da poneseš puter na sljedeći Tinder dejt",
+      "propuesta": "Navedi 3 razloga da poneseš maslac na sljedeći dejt preko Tindera"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 146,
+      "original": "Navedi 3 razloga da izbrišeš fotografije s bivšim/bivšom",
+      "propuesta": "Navedi 3 razloga da ne izbrišeš fotografije s bivšim/bivšom"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 148,
+      "original": "Navedi 3 razloga da sakriješ Instagram priče od nekoga",
+      "propuesta": "Navedi 3 razloga da od nekoga sakriješ svoje priče na Instagramu"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 152,
+      "original": "Navedi 3 razloga zašto bi OnlyFans igrača do tebe imao ogroman potencijal",
+      "propuesta": "Navedi 3 razloga zašto bi OnlyFans račun igrača s tvoje lijeve strane imao ogroman potencijal"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "Navedi 3 razloga da promijeniš seksualnu orijentaciju",
+      "propuesta": "Navedi 3 razloga zašto bi izašao/izašla na spoj s osobom istog spola"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 156,
+      "original": "Navedi 3 razloga da koristiš kondom koji sija u mraku",
+      "propuesta": "Navedi 3 razloga da koristiš kondom koji svijetli u mraku"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 158,
+      "original": "Navedi 3 red flagova kada upoznaješ nekoga",
+      "propuesta": "Navedi 3 znakova za uzbunu kada upoznaješ nekoga"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 174,
+      "original": "Navedi 3 prednosti zabavljanja s niskom osobom",
+      "propuesta": "Navedi 3 prednosti veze s niskom osobom"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 175,
+      "original": "Navedi 3 prednosti zabavljanja s osobom koja ne vidi",
+      "propuesta": "Navedi 3 prednosti veze sa slijepom osobom"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 181,
+      "original": "Dovrši na 3 načina: Bolje mrtva nego...",
+      "propuesta": "Dovrši na 3 načina: Bolje biti mrtav/mrtva nego..."
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 186,
+      "original": "Daj 3 trika kako staviti obje kuglice u usta istovremeno",
+      "propuesta": "Daj 3 savjeta kako staviti oba jaja u usta istovremeno"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 190,
+      "original": "Navedi 3 trenutka kada voliš kad te vuku za kosu",
+      "propuesta": "Navedi 3 trenutka u kojima voliš da te vuku za kosu"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 196,
+      "original": "Daj 3 razloga da pošalješ golu fotografiju",
+      "propuesta": "Daj 3 razloga da pošalješ svoju golu fotografiju"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    100
+    200
   ]
 }
 <!-- AUDIT-END -->
