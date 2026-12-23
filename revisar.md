@@ -146,7 +146,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          79
+          179
         ]
       ]
     },
@@ -1583,12 +1583,82 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 76,
       "original": "Kialuunniit talinnit meqqui arlallit nusutsigit",
       "propuesta": "Allap talinni meqqunik arlalinnik nusussinissaa akueriuk"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "retos",
+      "indice": 101,
+      "original": "Rundi ataaseq oqaaseqatigiit tamaasa anersaartornermik nipilimmik naammassigit",
+      "propuesta": "Rundi ataaseq oqaaseqatigiit tamaasa moan-imik naammassigit"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "retos",
+      "indice": 106,
+      "original": "Eqimattap kina ‘Naapissaagut?’ nassiussaq-imik nassinneqassanersoq toqqassavaa",
+      "propuesta": "Eqimattap kina DM-ikkut ‘Naapissaagut?’-mik allaffigissanerit toqqassavaa"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "retos",
+      "indice": 120,
+      "original": "'Unnugu trekanteqartariaqarsimavunga' taavalu 'Ups, inuk kukkusoq' ---- toqqagaannut nassiukkit",
+      "propuesta": "'Isumaqarpunga unnugu trekanteqassallunga' aamma 'Ups, inuk kukkusoq' ---- toqqagaannut immikkut nassiukkit"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "retos",
+      "indice": 121,
+      "original": "Oqaloqatigineqartut allattorsimaffianni inuk pingajuusoq sex-imut qaaqquguk",
+      "propuesta": "WhatsApp-imi attaveqarfigisavit pingajuannut sex-imik siunnersuummik nassiussigit"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "retos",
+      "indice": 122,
+      "original": "Inoqatinut attaveqaatini konto privatimik allat toqqagaannik malinnaanissamik qinnuteqarfigiuk. Pinnguarneq naammassinnginnerani akuersippat pinnguartoq ataaseq ilaartitsisussaq toqqaruk",
+      "propuesta": "Instagram-imi konto privatimik allat toqqagaannik malinnaanissamik qinnuteqarfigiuk. Pinnguarneq naammassinnginnerani akuersippat pinnguartoq ataaseq ilaartitsisussaq toqqaruk"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "retos",
+      "indice": 143,
+      "original": "Assatit atornagit rassikkut kukkunissamut periaatsit pingasut takutikkit",
+      "propuesta": "Assatit atornagit rassit kumernissaannut periaatsit pingasut nipaqarnak takutikkit"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "retos",
+      "indice": 147,
+      "original": "---- talisi nukittunerpaajunersoq paasiniarlugu unammigiuk. Ajugaasup erinarsuut toqqassavaa, ajorsartup matusimasumik qarngoqarluni erinarsugassaa",
+      "propuesta": "---- talisi nukittunerpaajunersoq paasiniarlugu unammigiuk. Ajugaasup erinarsuut toqqassavaa, ajorsartup oqaasertaqartinnagu humming-erfigisassaa"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "retos",
+      "indice": 154,
+      "original": "Qingaq ataani marloriaammik ersersillugu assiliigit crush-innullu nassiullugu",
+      "propuesta": "Alleqqukkut marlunnik ersersitsillutit selfie-ruk crush-innullu nassiullugu"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "retos",
+      "indice": 170,
+      "original": "Suiaassutsip illuanik tujuuluk paarlaqatiguk",
+      "propuesta": "Inuk suiaassutsivit illuanik suiaassusilik tujuulummik paarlaaqatigiuk"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "retos",
+      "indice": 175,
+      "original": "Inuk umilik amerlanerpaanik umeqarnersoq umea alutiguk",
+      "propuesta": "Inuup umiginnerpaap umea alutiguk"
     }
   ],
   "siguiente": [
     "ios",
     "retos",
-    80
+    180
   ]
 }
 <!-- AUDIT-END -->
