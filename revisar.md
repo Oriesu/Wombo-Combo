@@ -138,6 +138,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           145
         ]
+      ],
+      "verdades": [
+        [
+          0,
+          79
+        ]
       ]
     },
     "non_ios": {
@@ -3597,12 +3603,173 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 154,
       "original": "អ្នកកំពប់តែក្តៅពុះមួយកែវ៖ ឱ្យវាធ្លាក់លើ កុំព្យូទ័រ ថ្មីរបស់អ្នក ឬលើប្រដាប់ភេទ?",
       "propuesta": "អ្នកកំពប់តែក្តៅពុះមួយកែវ៖ ឱ្យវាធ្លាក់លើកុំព្យូទ័រថ្មីរបស់អ្នក ឬលើប្រដាប់ភេទ?"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "verdades",
+      "indice": 1,
+      "original": "អ្នកនឹងរួមភេទជាមួយតួ គំនូរជីវចល មួយណា?",
+      "propuesta": "អ្នកនឹងរួមភេទជាមួយតួអង្គគំនូរជីវចលមួយណា?"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "verdades",
+      "indice": 2,
+      "original": "អ្នកបាត់ ព្រហ្មចារីភាព នៅអាយុប៉ុន្មាន ហើយជាមួយអ្នកណា?",
+      "propuesta": "អ្នករួមភេទលើកដំបូងនៅអាយុប៉ុន្មាន ហើយជាមួយអ្នកណា?"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "verdades",
+      "indice": 4,
+      "original": "តើអ្នកតែង តាមដានលួចលាក់ អ្នកណាតាម អនឡាញ?",
+      "propuesta": "តើអ្នកតែងលួចតាមដានអ្នកណាតាមអនឡាញ?"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "verdades",
+      "indice": 8,
+      "original": "អ្នកធ្លាប់ ការរួមភេទបីនាក់ ទេ?",
+      "propuesta": "អ្នកធ្លាប់រួមភេទបីនាក់ទេ?"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "verdades",
+      "indice": 9,
+      "original": "អ្នកធ្លាប់ សុបិនសើម ទេ? ប្រាប់ពួកយើងមក។",
+      "propuesta": "អ្នកធ្លាប់សុបិនរឿងផ្លូវភេទរហូតដល់ឈានដល់ចំណុចកំពូលពេលគេងទេ? ប្រាប់ពួកយើងមក។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "verdades",
+      "indice": 11,
+      "original": "អ្នកធ្លាប់ ស្និទ្ធស្នាលជាមួយមនុស្សច្រើននាក់ក្នុងយប់តែមួយទេ?",
+      "propuesta": "អ្នកធ្លាប់ស្និទ្ធស្នាលជាមួយមនុស្សច្រើននាក់ក្នុងយប់តែមួយទេ?"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "verdades",
+      "indice": 18,
+      "original": "អ្នកធ្លាប់ ស្និទ្ធស្នាលជាមួយមនុស្សប៉ុន្មាននាក់?",
+      "propuesta": "អ្នកធ្លាប់ស្និទ្ធស្នាលជាមួយមនុស្សប៉ុន្មាននាក់?"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "verdades",
+      "indice": 24,
+      "original": "គ្រប់គ្នារត់ ម៉ារ៉ាតុង ៖ អ្នកណាទៅដល់មុន អ្នកណាស្ទើរខ្សោះសួត ហើយអ្នកណាបោក?",
+      "propuesta": "គ្រប់គ្នារត់ម៉ារ៉ាតុង៖ អ្នកណាទៅដល់មុន អ្នកណាហត់ស្ទើរដាច់ខ្យល់ ហើយអ្នកណាបន្លំ?"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "verdades",
+      "indice": 27,
+      "original": "តើប៉ុន្មានដងដែលអ្នកសម្រេចកាមដោយខ្លួនឯងក្នុងមួយថ្ងៃ?",
+      "propuesta": "អ្នកធ្លាប់សម្រេចកាមដោយខ្លួនឯងច្រើនបំផុតប៉ុន្មានដងក្នុងមួយថ្ងៃ?"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "verdades",
+      "indice": 30,
+      "original": "វីដេអូ អាសអាភាស ចម្លែកបំផុតដែលអ្នកធ្លាប់មើលគឺអ្វី?",
+      "propuesta": "វីដេអូអាសអាភាសចម្លែកបំផុតដែលអ្នកធ្លាប់មើលគឺអ្វី?"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "verdades",
+      "indice": 33,
+      "original": "កុកតែល សំណព្វរបស់អ្នកគឺអ្វី?",
+      "propuesta": "កុកតែលសំណព្វរបស់អ្នកគឺអ្វី?"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "verdades",
+      "indice": 34,
+      "original": "ការស្រមើស្រមៃ ផ្លូវភេទរបស់អ្នកគឺអ្វី?",
+      "propuesta": "ការស្រមើស្រមៃផ្លូវភេទរបស់អ្នកគឺអ្វី?"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "verdades",
+      "indice": 40,
+      "original": "ចំណូលចិត្តលាក់លៀម សម្ងាត់របស់អ្នកគឺអ្វី?",
+      "propuesta": "តើទម្លាប់ញៀនដែលអ្នកមិនហ៊ានប្រាប់គេគឺអ្វី?"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "verdades",
+      "indice": 44,
+      "original": "ការណាត់ជួប អាក្រក់បំផុតរបស់អ្នកគឺអ្វី? ហេតុអ្វី?",
+      "propuesta": "ការណាត់ជួបអាក្រក់បំផុតរបស់អ្នកគឺអ្វី? ហេតុអ្វី?"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "verdades",
+      "indice": 48,
+      "original": "កម្មវិធី ល្អបំផុត 3 ក្នុងទូរស័ព្ទអ្នកមានអ្វីខ្លះ?",
+      "propuesta": "កម្មវិធីល្អបំផុត 3 ក្នុងទូរស័ព្ទអ្នកមានអ្វីខ្លះ?"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "verdades",
+      "indice": 49,
+      "original": "តើពេលណាដែលអ្នកសម្រេចកាមដោយខ្លួនឯង?",
+      "propuesta": "លើកចុងក្រោយដែលអ្នកសម្រេចកាមដោយខ្លួនឯងគឺពេលណា?"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "verdades",
+      "indice": 51,
+      "original": "អ្នកត្រូវផឹកប៉ុន្មានកែវ ទើបព្រម ថើបបែបបារាំង ----?",
+      "propuesta": "អ្នកត្រូវផឹកប៉ុន្មានកែវ ទើបព្រមថើប ---- ដោយប្រើអណ្តាត?"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "verdades",
+      "indice": 53,
+      "original": "តាំងពីបាត់ ព្រហ្មចារីភាព មក យូរបំផុតដែលអ្នកមិនបានរួមភេទគឺប៉ុន្មាន?",
+      "propuesta": "តាំងពីរួមភេទលើកដំបូងមក តើអ្នកធ្លាប់មិនបានរួមភេទយូរបំផុតប៉ុន្មាន?"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "verdades",
+      "indice": 54,
+      "original": "អ្នកមិនបានទៅមើល បណ្ដាញសង្គម របស់ អតីតសង្សារ អស់ប៉ុន្មានហើយ?",
+      "propuesta": "អ្នកមិនបានទៅមើលបណ្ដាញសង្គមរបស់អតីតសង្សារអស់ប៉ុន្មានហើយ?"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "verdades",
+      "indice": 69,
+      "original": "អ្នកព្រម ការរួមភេទបីនាក់ ជាមួយមនុស្ស 2 នាក់នៅទីនេះទេ?",
+      "propuesta": "អ្នកព្រមរួមភេទបីនាក់ជាមួយមនុស្ស 2 នាក់នៅទីនេះទេ?"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "verdades",
+      "indice": 73,
+      "original": "អ្នកធ្លាប់ទិញ ឧបករណ៍ផ្លូវភេទ ទេ? មួយណា?",
+      "propuesta": "អ្នកធ្លាប់ទិញឧបករណ៍ផ្លូវភេទទេ? មួយណា?"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "verdades",
+      "indice": 77,
+      "original": "អ្នកធ្លាប់ចូល ការរួមភេទជាក្រុម ទេ? បើមិនធ្លាប់ អ្នកព្រមទេ?",
+      "propuesta": "អ្នកធ្លាប់រួមភេទជាក្រុមទេ? បើមិនធ្លាប់ អ្នកព្រមទេ?"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "verdades",
+      "indice": 78,
+      "original": "អ្នកធ្លាប់ទៅ ការណាត់ជួប ជាមួយមនុស្សដែលស្គាល់តាម អនឡាញ ទេ?",
+      "propuesta": "អ្នកធ្លាប់ទៅណាត់ជួបជាមួយមនុស្សដែលស្គាល់តាមអនឡាញទេ?"
     }
   ],
   "siguiente": [
     "ios",
     "verdades",
-    0
+    80
   ]
 }
 <!-- AUDIT-END -->
