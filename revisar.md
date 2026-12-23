@@ -146,7 +146,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          379
+          413
         ]
       ]
     },
@@ -873,12 +873,89 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 377,
       "original": "Įvardyk 3 profesijas, kurios dažnai pasirodo pornografiniuose filmuose.",
       "propuesta": "Įvardyk 3 profesijas, kurias dažnai matai porno filmuose."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 381,
+      "original": "Įvardyk 3 priežastis užsiimti seksu tyliai.",
+      "propuesta": "Įvardyk 3 priežastis tyliai dulkintis."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 386,
+      "original": "Įvardyk 3 priežastis išsitepti penį „Caesar“ padažu.",
+      "propuesta": "Įvardyk 3 priežastis išsitepti penį Cezario padažu."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 390,
+      "original": "Įvardyk 3 reakcijas, jei žmogus po sekso pasakytų, kad serga chlamidioze.",
+      "propuesta": "Įvardyk 3 reakcijas, jei žmogus po dulkinimosi pasakytų, kad serga chlamidioze."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 391,
+      "original": "Įvardyk 3 Ispanijos karalius.",
+      "propuesta": "Įvardyk 3 Lietuvos didžiuosius kunigaikščius."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 393,
+      "original": "Įvardyk 3 ženklus, kad jo penis milžiniškas.",
+      "propuesta": "Įvardyk 3 ženklus, kad jo bybys milžiniškas."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 395,
+      "original": "Įvardyk 3 kitus būdus pasakyti „užsiimti seksu“.",
+      "propuesta": "Įvardyk 3 žodžio „dulkintis“ sinonimus."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 396,
+      "original": "Įvardyk 3 situacijas, kai automobilis jokiu būdu negali sugesti.",
+      "propuesta": "Įvardyk 3 situacijas, kai automobilis jokiu būdu negali tavęs pavesti."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 398,
+      "original": "Įvardyk 3 žinučių tipus, kuriuos gauni ir palieki perskaitytus.",
+      "propuesta": "Įvardyk 3 žinučių tipus, kurias perskaitęs palieki neatsakęs."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 403,
+      "original": "Įvardyk 3 keisčiausias pornografijos kategorijas.",
+      "propuesta": "Įvardyk 3 keisčiausias porno kategorijas."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 405,
+      "original": "Įvardyk 3 geriausias vietas namuose seksui.",
+      "propuesta": "Įvardyk 3 geriausias vietas namuose dulkintis."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 411,
+      "original": "Įvardyk miestą, vaisių ir gyvūną iš A raidės.",
+      "propuesta": "Įvardyk miestą, vaisių ir gyvūną, kurių pavadinimai prasideda raide A."
     }
   ],
   "siguiente": [
     "ios",
-    "challenges123",
-    380
+    "quienMasProbableFrases",
+    0
   ]
 }
 <!-- AUDIT-END -->
