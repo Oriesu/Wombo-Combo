@@ -166,6 +166,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           177
         ]
+      ],
+      "retos": [
+        [
+          0,
+          39
+        ]
       ]
     },
     "non_ios": {}
@@ -2263,12 +2269,82 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 177,
       "original": "ເຈົ້າເບິ່ງ ສື່ລາມົກ ບໍ?",
       "propuesta": "ເຈົ້າເບິ່ງໜັງໂປ້ບໍ?"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 5,
+      "original": "----, ---- ແລະເຈົ້າ ເຮັດ ສະຄວອດ 5 ຄັ້ງພ້ອມກັນ ແລະຈັບມືກັນ. ທຸກເທື່ອທີ່ລົງ ເວົ້າ «oh, yes».",
+      "propuesta": "----, ---- ແລະເຈົ້າເຮັດສະຄວອດ 5 ຄັ້ງພ້ອມກັນໂດຍຈັບມືກັນ. ທຸກເທື່ອທີ່ຍໍ່ລົງ ເວົ້າ «ໂອ້ ແມ່ນແລ້ວ»."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 12,
+      "original": "ຄຸເຂົ່າຊົມ ---- ຕະຫຼອດ 1 ຮອບ.",
+      "propuesta": "ຄຸເຂົ່າຍ້ອງຍໍແລະບູຊາ ---- ຕະຫຼອດ 1 ຮອບ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 14,
+      "original": "ເຕັ້ນ ເບຣກແດນຊ໌ ໜ້ອຍໜຶ່ງ.",
+      "propuesta": "ເຕັ້ນເບຣກແດນຊ໌."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 17,
+      "original": "ເຕັ້ນແທງໂກກັບ ----.",
+      "propuesta": "ເຕັ້ນແທງໂກກັບ ----"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 26,
+      "original": "ຈູບຫຼັງຂອງ ---- ພ້ອມວາດຮູບຫຍັງກໍໄດ້ ຈົນກວ່າເຂົາຈະທາຍຖືກ.",
+      "propuesta": "ໃຊ້ຮອຍຈູບວາດຮູບຫຍັງກໍໄດ້ເທິງຫຼັງຂອງ ---- ຈົນກວ່າລາວຈະທາຍຖືກ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 30,
+      "original": "ຜູ້ຫຼິ້ນຄົນອື່ນແຕ່ລະຄົນຕົບເຈົ້າ 1 ເທື່ອຢູ່ສ່ວນໃດກໍໄດ້ ຫຼືເຮັດສະຄວອດ 1 ຄັ້ງຕໍ່ຜູ້ຫຼິ້ນ 1 ຄົນ.",
+      "propuesta": "ຜູ້ຫຼິ້ນຄົນອື່ນແຕ່ລະຄົນຕ້ອງຕົບເຈົ້າ 1 ເທື່ອຢູ່ສ່ວນຂອງຮ່າງກາຍຕາມໃຈ ຫຼືເຈົ້າເອງຕ້ອງເຮັດສະຄວອດ 1 ຄັ້ງຕໍ່ຜູ້ຫຼິ້ນຄົນອື່ນແຕ່ລະຄົນ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 32,
+      "original": "ປ່ຽນ WhatsApp ຮູບໂປຣໄຟລ໌ ເປັນຮູບທີ່ຄົນອື່ນເລືອກຕະຫຼອດຄືນ.",
+      "propuesta": "ປ່ຽນຮູບໂປຣໄຟລ໌ WhatsApp ເປັນຮູບທີ່ຜູ້ຫຼິ້ນຄົນອື່ນເລືອກຕະຫຼອດຄືນ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 34,
+      "original": "ຮ້ອງ ໂອເປຣາ.",
+      "propuesta": "ຮ້ອງໂອເປຣາ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 37,
+      "original": "ເປີດ Instagram ແລ້ວ ຄອມເມັນ «Damn, HOT» ໃສ່ຮູບທຳອິດທີ່ເຫັນ.",
+      "propuesta": "ເປີດ Instagram ແລ້ວຄອມເມັນ «ໂອ້ຍ ເຊັກຊີຫຼາຍ» ໃສ່ຮູບທຳອິດທີ່ເຫັນ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 38,
+      "original": "ໄວລ໌ຄາດ! ຄຳທ້າທາຍ ໃຜກໍໄດ້ໃນກຸ່ມໃຫ້ເຮັດ ຄຳທ້າທາຍ ທີ່ເຈົ້າເລືອກ.",
+      "propuesta": "ບັດພິເສດ! ເລືອກຄົນໃດກໍໄດ້ໃນກຸ່ມແລ້ວທ້າໃຫ້ລາວເຮັດຫຍັງກໍໄດ້ຕາມໃຈເຈົ້າ."
     }
   ],
   "siguiente": [
     "ios",
     "retos",
-    0
+    40
   ]
 }
 <!-- AUDIT-END -->
