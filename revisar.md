@@ -216,6 +216,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           413
         ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          133
+        ]
       ]
     }
   },
@@ -5245,11 +5251,228 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 411,
       "original": "Įvardyk miestą, vaisių ir gyvūną iš A raidės.",
       "propuesta": "Įvardyk miestą, vaisių ir gyvūną, kurių pavadinimai prasideda raide A."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 0,
+      "original": "Kas greičiausiai būna truputį pasimetęs?",
+      "propuesta": "Kam čia greičiausiai vieno varžtelio trūksta?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 5,
+      "original": "Kas labiausiai demonstruojasi socialiniuose tinkluose?",
+      "propuesta": "Kas labiausiai mėgsta pasirodyti socialiniuose tinkluose?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 13,
+      "original": "Kas greičiausiai bučiuojasi geriausiai?",
+      "propuesta": "Kas geriausiai bučiuojasi?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 14,
+      "original": "Kas greičiausiai vairuoja blogiausiai?",
+      "propuesta": "Kas blogiausiai vairuoja?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 23,
+      "original": "Kas greičiausiai ir 70-ies atrodys karštai?",
+      "propuesta": "Kas, tikėtina, atrodys geriausiai sulaukęs 70-ies?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 24,
+      "original": "Kas greičiausiai labiausiai apsėstas patiktukų socialiniuose tinkluose?",
+      "propuesta": "Kas labiausiai apsėstas laikų socialiniuose tinkluose?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 25,
+      "original": "Kas greičiausiai šiąnakt turės sekso?",
+      "propuesta": "Kas greičiausiai šiąnakt dulkinsis?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 26,
+      "original": "Kas greičiausiai geriausias lovoje?",
+      "propuesta": "Kas greičiausiai geriausiai dulkinasi?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 27,
+      "original": "Kas greičiausiai blogiausias lovoje?",
+      "propuesta": "Kas greičiausiai blogiausiai dulkinasi?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 39,
+      "original": "Kas greičiausiai gyvenime yra daugiausia laižęs putę?",
+      "propuesta": "Kas greičiausiai gyvenime yra išlaižęs daugiausia pučių?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 42,
+      "original": "Kas greičiausiai šią savaitę turėjo daugiausia sekso?",
+      "propuesta": "Kas greičiausiai šią savaitę daugiausia dulkinosi?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 44,
+      "original": "Kas greičiausiai visiškai susimauna flirtuodamas? Jei šįvakar vis tiek pasiseks, reputacija išgelbėta.",
+      "propuesta": "Kas greičiausiai susimauna kabindamas žmones? Jei šįvakar pasiseks, turi teisę į revanšą."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 45,
+      "original": "Kas greičiausiai turi didžiausią?",
+      "propuesta": "Kas greičiausiai turi didžiausią penį?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 47,
+      "original": "Kam greičiausiai bus neištikimi?",
+      "propuesta": "Kam greičiausiai užaugins ragus?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 57,
+      "original": "Kam greičiausiai reikia dar vieno gėrimo?",
+      "propuesta": "Kam greičiausiai prireiks dar vieno gėrimo?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 61,
+      "original": "Kas greičiausiai lovoje baigia per akimirką?",
+      "propuesta": "Kas greičiausiai lovoje neištveria nė akimirkos?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 67,
+      "original": "Kas greičiausiai nekaltybę praras vėliausiai?",
+      "propuesta": "Kas greičiausiai pirmą kartą pasimylės vėliausiai?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 68,
+      "original": "Kas greičiausiai būtų neištikimas?",
+      "propuesta": "Kas greičiausiai užaugintų ragus?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 78,
+      "original": "Kas greičiausiai taptų striptizo šokėju?",
+      "propuesta": "Kas greičiausiai taptų striptizo šokėju ar šokėja?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 80,
+      "original": "Kas greičiausiai užmigtų paskaitoje?",
+      "propuesta": "Kas greičiausiai užmigtų per pamoką ar paskaitą?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 84,
+      "original": "Kas greičiausiai įsivertų auskarą į genitalijas?",
+      "propuesta": "Kas greičiausiai įsivertų auskarą į lytinius organus?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 105,
+      "original": "Kas greičiausiai liktų be pinigų?",
+      "propuesta": "Kas greičiausiai gyventų skurde?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 109,
+      "original": "Kas greičiausiai slapta yra visiškas iškrypėlis?",
+      "propuesta": "Kas greičiausiai slapta yra dėl ko nors visiškai pamišęs?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 111,
+      "original": "Kas greičiausiai įkeltų nuotrauką nė kiek nesirūpindamas, kad visi kiti joje atrodo tragiškai?",
+      "propuesta": "Kas greičiausiai įkeltų nuotrauką į socialinius tinklus, nekreipdamas dėmesio į tai, kaip joje atrodo kiti?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 114,
+      "original": "Kas greičiausiai laikytų tau plaukus, kol apsikabinęs tualetą vemi? Šis angelas savo gurkšnį gali atiduoti kitam.",
+      "propuesta": "Kas greičiausiai tau padėtų, kai apsikabinęs klozetą vemi? Šis angelas, jei nori, savo gurkšnį gali skirti kitam."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 117,
+      "original": "Kas greičiausiai per vieną dieną turėjo daugiausia sekso?",
+      "propuesta": "Kas greičiausiai per vieną dieną daugiausia kartų pasimylėtų?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 119,
+      "original": "Kas greičiausiai turi geriausią užpakalį?",
+      "propuesta": "Kas greičiausiai turi gražiausią užpakalį?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 122,
+      "original": "Kam greičiausiai kyla seksualinio pajėgumo problemų?",
+      "propuesta": "Kas greičiausiai turėtų seksualinės funkcijos sutrikimų?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 123,
+      "original": "Kas greičiausiai permiegotų su žmogumi, kurį visi laiko negražiu?",
+      "propuesta": "Kas greičiausiai permiegotų su negražiu žmogumi?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 125,
+      "original": "Kam greičiausiai nutiktų neplanuotas nėštumas?",
+      "propuesta": "Kas greičiausiai neplanuotai pastotų arba ką nors neplanuotai apvaisintų?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 132,
+      "original": "Kas greičiausiai žiūri daugiausia pornografijos?",
+      "propuesta": "Kas greičiausiai žiūri daugiausia porno?"
     }
   ],
   "siguiente": [
     "non_ios",
-    "quienMasProbableFrases",
+    "preferencias",
     0
   ]
 }
