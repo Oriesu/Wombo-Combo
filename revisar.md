@@ -108,6 +108,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           145
         ]
+      ],
+      "verdades": [
+        [
+          0,
+          179
+        ]
       ]
     },
     "non_ios": {}
@@ -1001,11 +1007,263 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 144,
       "original": "Spýggja hvørja ferð tú vaknar ella vera inkontinent/ur?",
       "propuesta": "Spýggja hvørja ferð tú vaknar ella ikki kunna halda upp á land ella skarn?"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "verdades",
+      "indice": 4,
+      "original": "Hvønn stalkar tú vanliga?",
+      "propuesta": "Hvønn njósnast tú vanliga eftir á netinum?"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "verdades",
+      "indice": 9,
+      "original": "Hevur tú nakrantíð havt ein erotiskan dreym? Fortel",
+      "propuesta": "Hevur tú nakrantíð fingið útloysing í einum erotiskum dreymi? Fortel!"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "verdades",
+      "indice": 11,
+      "original": "Hevur tú nakrantíð havt nakað koyrandi við fleiri persónum sama kvøld?",
+      "propuesta": "Hevur tú nakrantíð mussað fleiri fólk sama kvøld?"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "verdades",
+      "indice": 18,
+      "original": "Hvussu nógvum persónum hevur tú havt nakað koyrandi við?",
+      "propuesta": "Hvussu nógv fólk hevur tú mussað?"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "verdades",
+      "indice": 25,
+      "original": "Trýrt tú upp á andar?",
+      "propuesta": "Trýrt tú upp á spøkilsi?"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "verdades",
+      "indice": 31,
+      "original": "Hvat er tað býttasta, tú gjørdi sum barn?",
+      "propuesta": "Hvat er tað ringasta, tú gjørdi sum barn?"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "verdades",
+      "indice": 33,
+      "original": "Hvat er tín yndisdrykkur?",
+      "propuesta": "Hvat er tín yndisblandaði drykkur?"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "verdades",
+      "indice": 40,
+      "original": "Hvønn ringan vana hevði tú helst ikki viljað viðurkent?",
+      "propuesta": "Hvat dámar tær í loyndum, men skammast við at viðurkenna?"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "verdades",
+      "indice": 41,
+      "original": "Hvat er mest awkward staðið, tú hevur verið noydd/ur at skíta?",
+      "propuesta": "Hvat er mest óhøgliga staðið, tú hevur verið noydd/ur at skíta?"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "verdades",
+      "indice": 42,
+      "original": "Hvat er mest awkward staðið, tú hevur havt sex?",
+      "propuesta": "Hvat er mest óhøgliga staðið, tú hevur havt sex?"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "verdades",
+      "indice": 51,
+      "original": "Hvussu nógvar drinks krevjast, áðrenn tú snávar við ----?",
+      "propuesta": "Hvussu nógv skalt tú drekka, áðrenn tú kyssir ---- við tunguni?"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "verdades",
+      "indice": 56,
+      "original": "Fortel eina søgu, sum er hend tær... ella kanska ikki. Hini skulu gita, um hon er sonn ella fake.",
+      "propuesta": "Fortel eina søgu, sum er hend tær... ella kanska ikki. Hini skulu gita, um hon er sonn ella uppspunnin."
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "verdades",
+      "indice": 69,
+      "original": "Hevði tú havt ein trekant við tveimum persónum, sum eru her?",
+      "propuesta": "Hevði tú havt sex við tveimum persónum her í senn?"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "verdades",
+      "indice": 73,
+      "original": "Hevur tú nakrantíð keypt eitt sexleikutoy? Hvat?",
+      "propuesta": "Hevur tú nakrantíð keypt eitt sexleikutól? Hvat?"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "verdades",
+      "indice": 78,
+      "original": "Hevur tú nakrantíð deitað onkran, tú møtti online?",
+      "propuesta": "Hevur tú nakrantíð verið á deiti við onkrum, tú møtti á netinum?"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "verdades",
+      "indice": 85,
+      "original": "Hevur tú nakrantíð havt sex í songini hjá svigerforeldrunum?",
+      "propuesta": "Hevur tú nakrantíð havt sex í songini hjá verforeldrunum?"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "verdades",
+      "indice": 88,
+      "original": "Hevur tú nakrantíð havt ein erotiskan dreym um onkran, sum er her?",
+      "propuesta": "Hevur tú nakrantíð fingið útloysing í einum dreymi um onkran her?"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "verdades",
+      "indice": 101,
+      "original": "Hvussu gomul/gamal vart tú, tá tú kyssti onkran fyrstu ferð?",
+      "propuesta": "Í hvørjum aldri fekst tú tín fyrsta koss?"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "verdades",
+      "indice": 106,
+      "original": "Hvat er tað mest flóvisliga, vit kundu funnið í søguskránni hjá tær?",
+      "propuesta": "Hvat er tað mest pínliga, vit kundu funnið í leitarsøguni hjá tær?"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "verdades",
+      "indice": 115,
+      "original": "Hvat hevði tú gjørt, um tú fann ein vibrator á náttborðinum hjá mammu tíni?",
+      "propuesta": "Hvat hevði tú gjørt, um tú fann ein vibrator í náttborðinum hjá mammu tíni?"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "verdades",
+      "indice": 118,
+      "original": "Hvat hevði tú gjørt, um tú lá í songini um náttina og hoyrdi onkran bróta inn heima hjá tær?",
+      "propuesta": "Hvat hevði tú gjørt, um tú lá í songini um náttina og hoyrdi onkran stjala ting heima hjá tær?"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "verdades",
+      "indice": 120,
+      "original": "Hvat hevði tú gjørt, um makin hjá beiggja ella systur royndi at score teg?",
+      "propuesta": "Hvat hevði tú gjørt, um makin hjá beiggja ella systur tíni royndi at leggja eftir tær?"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "verdades",
+      "indice": 122,
+      "original": "Hvat hevði tú gjørt, um onkur hótti við at avdúka størsta loyndarmálið hjá tær, um tú ikki goldi 10.000 evrur?",
+      "propuesta": "Hvat hevði tú gjørt, um onkur hótti við at avdúka størsta loyndarmálið hjá tær, um tú ikki goldi 75.000 krónur?"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "verdades",
+      "indice": 124,
+      "original": "Hvat hevði tú gjørt, um tú varnaðist, at tú uttan at vita tað hevði havt sex við einum fjarskyldum systkinabarni?",
+      "propuesta": "Hvat hevði tú gjørt, um tú varnaðist, at tú uttan at vita tað hevði havt sex við einum trímenningi?"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "verdades",
+      "indice": 126,
+      "original": "Hvat hevði tú gjørt, um tú fekk bjóðað 5.000 evrur fyri at strippa framman fyri 100 fólkum?",
+      "propuesta": "Hvat hevði tú gjørt, um tú fekst bjóðað 37.500 krónur fyri at strippa framman fyri 100 fólkum?"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "verdades",
+      "indice": 129,
+      "original": "Hvat hevði tú gjørt, um tú vart hjá svigerforeldrunum fyrstu ferð og tættaði vesið?",
+      "propuesta": "Hvat hevði tú gjørt, um tú vart hjá verforeldrunum fyrstu ferð og tættaði vesið?"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "verdades",
+      "indice": 130,
+      "original": "Hvønn spælara hevði tú helst sett á mute eina løtu?",
+      "propuesta": "Hvønn spælara hevði tú helst fingið at tiga eina løtu?"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "verdades",
+      "indice": 134,
+      "original": "Hvat heldur tú um trekantar?",
+      "propuesta": "Hvat heldur tú um, at trý hava sex saman?"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "verdades",
+      "indice": 135,
+      "original": "Hvat heldur tú, at ---- heldur vildi: enda hvønn setning við einum skeldsorði ella ropa eftir hvønn setning?",
+      "propuesta": "Hvat heldur tú, at ---- heldur vildi: enda hvønn setning við einum skeldsorði ella ropa mitt í hvørjum setningi?"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "verdades",
+      "indice": 136,
+      "original": "Verða handtikin fyri nakað, tú ikki hevur gjørt, ella lata vin tín verða handtiknan fyri nakað, tú hevur gjørt?",
+      "propuesta": "Enda í fongsli fyri nakað, tú ikki hevur gjørt, ella lata vin tín enda í fongsli fyri nakað, tú hevur gjørt?"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "verdades",
+      "indice": 143,
+      "original": "Hvønn heldur tú doyr fyrst, og hvussu?",
+      "propuesta": "Hvør heldur tú doyr fyrst, og hvussu?"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "verdades",
+      "indice": 144,
+      "original": "Hevði tú gjørt tað liðugt við makan fyri eina millión dollarar?",
+      "propuesta": "Hevði tú gjørt tað liðugt við makan fyri 7,5 milliónir krónur?"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "verdades",
+      "indice": 161,
+      "original": "Um tú fekk 1 krónu fyri hvønn persón, tú hevur havt nakað koyrandi við, hvat hevði tú so ráð at keypa beint nú?",
+      "propuesta": "Um tú fekst 7,5 krónur fyri hvønn persón, tú hevur mussað, hvat hevði tú so ráð at keypa beint nú?"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "verdades",
+      "indice": 163,
+      "original": "Hevði tú etið ein kakkulakk fyri 300 evrur? Fyri hvussu nógv?",
+      "propuesta": "Hevði tú etið ein kakkulakk fyri 2.250 krónur? Fyri hvussu nógv?"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "verdades",
+      "indice": 164,
+      "original": "Dámar tær at fáa hana upp í rass?",
+      "propuesta": "Dámar tær at fáa analsex?"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "verdades",
+      "indice": 174,
+      "original": "Hevði tú tatoverað andlitið hjá ---- fyri 50.000 evrur?",
+      "propuesta": "Hevði tú tatoverað andlitið hjá ---- á teg sjálva/n fyri 375.000 krónur?"
     }
   ],
   "siguiente": [
     "ios",
-    "verdades",
+    "retos",
     0
   ]
 }
