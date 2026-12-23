@@ -88,7 +88,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          99
+          224
         ]
       ]
     },
@@ -143,12 +143,61 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 97,
       "original": "Name 3 things a bartender might say while serving a beer",
       "propuesta": "Name 3 typical pick-up lines a player would use"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "challenges123",
+      "indice": 115,
+      "original": "Name 3 moments when you let your date pay",
+      "propuesta": "Name 3 times when you let your date pay"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "challenges123",
+      "indice": 119,
+      "original": "Name 3 truly embarrassing moments you had as a kid",
+      "propuesta": "Name 3 truly embarrassing things we did as kids"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "challenges123",
+      "indice": 128,
+      "original": "Name 3 reasons to have haemorrhoids",
+      "propuesta": "Name 3 reasons you might get haemorrhoids"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "challenges123",
+      "indice": 143,
+      "original": "Name 3 reasons to go to church wearing a thong",
+      "propuesta": "Name 3 reasons to go to church wearing a G-string"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "Name 3 reasons to switch teams",
+      "propuesta": "Name 3 reasons you would date someone of your own gender"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "challenges123",
+      "indice": 185,
+      "original": "Give 3 reasons why the group's biggest goody-two-shoes might not be so innocent after all",
+      "propuesta": "Give 3 arguments that the Virgin Mary wasn't so innocent after all"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "challenges123",
+      "indice": 208,
+      "original": "Give 3 reasons to meet your friend's ex",
+      "propuesta": "Give 3 reasons to meet up with your friend's ex"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    100
+    225
   ]
 }
 <!-- AUDIT-END -->
