@@ -182,6 +182,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           22
         ]
+      ],
+      "rules": [
+        [
+          0,
+          32
+        ]
       ]
     }
   },
@@ -7752,11 +7758,81 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 299,
       "original": "스무디",
       "propuesta": "우유과일즙"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "rules",
+      "indice": 1,
+      "original": "이제 너는 공식 플러팅 담당이야. 아무 참가자한테나 윙크하면 상대는 작업 멘트로 받아쳐야 해. 못 하면 한 모금.",
+      "propuesta": "이제 너는 이성을 꼬시는 담당이야. 아무 참가자에게나 눈을 찡긋하면 상대가 네게 칭찬을 하나 해야 해. 못 하면 한 모금 마셔."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "rules",
+      "indice": 5,
+      "original": "두 라운드 동안 당신은 당신의 언어에서 어려운 소리 중 하나를 의도적으로 잘못 발음하여 말해야 합니다.",
+      "propuesta": "두 회전 동안 ‘ㅅ’ 발음을 일부러 ‘ㅆ’처럼 발음하면서 말해."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "rules",
+      "indice": 8,
+      "original": "다른 사람들이 널 최대한 촌스럽고 웃기게 꾸며. 놀이 끝날 때까지 그대로 있어.",
+      "propuesta": "다른 사람들이 널 최대한 불편하고 거슬리는 옷차림으로 꾸며. 놀이 끝날 때까지 그대로 있어."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "rules",
+      "indice": 14,
+      "original": "3분마다 현재 시간을 크게 외쳐. 다들 네가 해야 한다는 걸 잊거나 놀이이 끝날 때까지 계속. 네가 잊을 때마다 한 모금.",
+      "propuesta": "3분마다 현재 시간을 크게 외쳐. 다들 네가 해야 한다는 걸 잊거나 놀이가 끝날 때까지 계속해. 네가 잊을 때마다 한 모금 마셔."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "rules",
+      "indice": 19,
+      "original": "Wombo Combo를 하거나 미션을 수행할 때 빼고는 손전화기 금지. 제일 먼저 만진 사람 3모금.",
+      "propuesta": "Wombo Combo를 하거나 과제를 수행할 때 빼고는 손전화기 사용 금지. 제일 먼저 만진 사람이 3모금 마셔."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "rules",
+      "indice": 22,
+      "original": "몸 한쪽을 봉인해. 한쪽 눈을 가리고 같은 쪽 팔이나 다리를 놀이 끝날 때까지 쓰지 마.",
+      "propuesta": "몸 한쪽을 쓰지 마. 한쪽 눈을 가리고 같은 쪽 팔과 다리를 놀이 끝날 때까지 쓰지 마."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "rules",
+      "indice": 24,
+      "original": "오늘 파티에 대마가 있으면 앞으로 2회전 동안 한 모금이 한 번 피우기로 바뀐다. 없거나 안 피우는 사람은 그냥 술 두 배 ☺️",
+      "propuesta": "오늘 모임에 대마가 있으면 앞으로 2회전 동안 술 한 모금 대신 연기를 한 모금씩 들이마셔. 없거나 안 피우는 사람은 술을 두 배로 마셔 ☺️"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "rules",
+      "indice": 30,
+      "original": "모두가 매 문장의 마지막 단어를 반복해야 해. 단어. 틀릴 때마다 한 모금. 모금. 누군가 원샷하면 끝. 끝.",
+      "propuesta": "모두가 매 문장의 마지막 단어를 반복해야 해. 해. 틀릴 때마다 한 모금. 모금. 누군가 가득 찬 잔을 단번에 비우면 끝. 끝."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "rules",
+      "indice": 31,
+      "original": "너와 맞은편 참가자는 서로의 미션을 대신 수행해.",
+      "propuesta": "너와 맞은편 참가자는 두 사람에게 주어진 과제를 모두 수행해."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "rules",
+      "indice": 32,
+      "original": "놀이 중 두번은 다른 참가자에게 네 대신 도전을 하게 할 수 있어. 한번은 다른 참가자 대신 도전을 해야 해. 그렇게 하지 않고 놀이가 끝나면 다른 참가자들이 복수할 수 있어",
+      "propuesta": "놀이 중 두번은 다른 참가자에게 네 대신 도전을 하게 할 수 있어. 한번은 다른 참가자 대신 도전을 해야 해. 그렇게 하지 않고 놀이가 끝나면 다른 참가자들이 복쑤할 수 있어"
     }
   ],
   "siguiente": [
     "non_ios",
-    "rules",
+    "challenges123",
     0
   ]
 }
