@@ -99,7 +99,13 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          369
+          413
+        ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          59
         ]
       ]
     },
@@ -1288,12 +1294,299 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 366,
       "original": "पोर्न की 3 टिपिकल लाइन्स बताओ",
       "propuesta": "पोर्न फिल्मों के 3 आम जुमले बताओ"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 371,
+      "original": "लिंग जितनी साइज़ की 3 चीज़ें बताओ",
+      "propuesta": "3 कारण बताओ जिनके लिए तुम कोरोना होने का जोखिम उठाओगे"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 372,
+      "original": "लिंग जितनी साइज़ की 3 और चीज़ें बताओ",
+      "propuesta": "लिंग के आकार जैसी 3 चीज़ें बताओ"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 373,
+      "original": "अपने लिंग की साइज़ बढ़ा-चढ़ाकर बताने के 3 तरीके बताओ",
+      "propuesta": "3 ऐसे देश बताओ जहाँ लिंग का औसत आकार दुनिया के औसत से ज़्यादा है"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 377,
+      "original": "पोर्न में अक्सर दिखने वाली 3 प्रोफेशन्स बताओ",
+      "propuesta": "पोर्न फिल्मों में अक्सर दिखाए जाने वाले 3 पेशे बताओ"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 378,
+      "original": "3 रियलिटी शोज़ बताओ जिन्हें तुम «ये बेवकूफ़ टीवी नहीं है» कहकर डिफेंड करोगे",
+      "propuesta": "3 रियलिटी शो बताओ जिनकी तरफ़दारी करते हुए तुम कहोगे «ये घटिया टीवी नहीं है»"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 385,
+      "original": "फेक नाखून पहनने के 3 कारण बताओ",
+      "propuesta": "नकली नाखून लगाने के 3 कारण बताओ"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 386,
+      "original": "जननांग पर सीज़र सॉस लगाने के 3 कारण बताओ",
+      "propuesta": "लिंग पर सीज़र सलाद की ड्रेसिंग लगाने के 3 कारण बताओ"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 390,
+      "original": "सेक्स के बाद सामने वाला बताए कि उसे क्लैमाइडिया है तो 3 रिएक्शन्स बताओ",
+      "propuesta": "सेक्स के बाद सामने वाला बताए कि उसे क्लैमाइडिया है तो 3 प्रतिक्रियाएँ बताओ"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 391,
+      "original": "भारत के 3 ऐतिहासिक राजा या सम्राट बताओ",
+      "propuesta": "अलग-अलग देशों के 3 राजाओं या रानियों के नाम बताओ"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 392,
+      "original": "3 साइन्स बताओ कि उसका लिंग छोटा है",
+      "propuesta": "3 संकेत बताओ कि उसका लिंग छोटा है"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 393,
+      "original": "3 साइन्स बताओ कि उसका लिंग बहुत बड़ा है",
+      "propuesta": "3 संकेत बताओ कि उसका लिंग बहुत बड़ा है"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 396,
+      "original": "3 सिचुएशन्स बताओ जब गाड़ी का धोखा देना बिल्कुल नहीं चलेगा",
+      "propuesta": "3 हालात बताओ जब गाड़ी खराब होना बिल्कुल नहीं चलेगा"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 397,
+      "original": "3 सिचुएशन्स बताओ जब तुम चिल्लाओगे «वहां नहीं!»",
+      "propuesta": "3 हालात बताओ जब तुम चिल्लाओगे «वहाँ नहीं!»"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 398,
+      "original": "3 तरह के मैसेज बताओ जिन्हें पढ़कर भी रिप्लाई नहीं करते",
+      "propuesta": "3 तरह के संदेश बताओ जिन्हें पढ़कर भी जवाब नहीं देते"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 399,
+      "original": "पुलिस बैटन के 3 यूज़ बताओ",
+      "propuesta": "पुलिस की लाठी के 3 इस्तेमाल बताओ"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 400,
+      "original": "सबसे अच्छा दोस्त के साथ सेक्स के 3 फायदे बताओ",
+      "propuesta": "सबसे अच्छे दोस्त के साथ सेक्स के 3 फायदे बताओ"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 405,
+      "original": "घर में सेक्स करने की 3 बेस्ट जगहें बताओ",
+      "propuesta": "घर में सेक्स करने की 3 सबसे अच्छी जगहें बताओ"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 406,
+      "original": "बचपन के 3 बेस्ट टीवी शोज़ या कार्टून्स बताओ",
+      "propuesta": "बचपन के 3 सबसे अच्छे टीवी कार्यक्रम या कार्टून बताओ"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 407,
+      "original": "मिले हुए 3 सबसे खराब गिफ्ट्स बताओ",
+      "propuesta": "मिले हुए 3 सबसे खराब तोहफ़े बताओ"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 408,
+      "original": "3 सबसे खराब ज़ोडिएक साइन्स बताओ",
+      "propuesta": "3 सबसे खराब राशियाँ बताओ"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 410,
+      "original": "अपनी दिखावट की 3 बेस्ट बातें बताओ",
+      "propuesta": "अपनी शक्ल-सूरत की 3 सबसे अच्छी खूबियाँ बताओ"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 5,
+      "original": "सोशल मीडिया पर इन्फ्लुएंसर बनने का सबसे ज़्यादा नाटक कौन करता है?",
+      "propuesta": "सोशल मीडिया पर सबसे ज़्यादा दिखावा कौन करता है?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 8,
+      "original": "कौन किसी सुनसान आइलैंड पर कई साल सर्वाइव कर सकता है?",
+      "propuesta": "कौन किसी सुनसान द्वीप पर कई साल ज़िंदा रह सकता है?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 9,
+      "original": "कौन रियलिटी शो में पहुंचने की सबसे ज़्यादा संभावना रखता है?",
+      "propuesta": "बिग बॉस जैसे रियलिटी शो में किसके जाने की सबसे ज़्यादा संभावना है?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 10,
+      "original": "कौन अभी भी स्टफ्ड टॉय लेकर सोता होगा?",
+      "propuesta": "कौन अभी भी मुलायम खिलौना लेकर सोता होगा?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 12,
+      "original": "सुबह से अल्कोहल पीने वाला कौन हो सकता है?",
+      "propuesta": "सुबह से शराब पीने वाला कौन हो सकता है?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 15,
+      "original": "किसे सर्कस में जॉब मिलने की सबसे ज़्यादा संभावना है?",
+      "propuesta": "किसे सर्कस में नौकरी मिलने की सबसे ज़्यादा संभावना है?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 17,
+      "original": "कौन ऐसा जोक मारेगा जिस पर कोई नहीं हंसेगा?",
+      "propuesta": "कौन ऐसा चुटकुला सुनाएगा जिस पर कोई नहीं हँसेगा?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 20,
+      "original": "कौन सबसे पहले बोलेगा «मैं रेसिस्ट नहीं हूं, लेकिन...»?",
+      "propuesta": "कौन सबसे पहले बोलेगा «मैं नस्लभेदी नहीं हूँ, लेकिन...»?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 22,
+      "original": "अपने पार्टनर को सबसे ज़्यादा कौन मिस करेगा?",
+      "propuesta": "अपने पार्टनर की याद सबसे ज़्यादा किसे आएगी?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 28,
+      "original": "बचपन में सबसे डरावना दिखने वाला कौन रहा होगा?",
+      "propuesta": "बचपन में सबसे बदसूरत कौन रहा होगा?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 29,
+      "original": "80s में पैदा होता तो सबसे खुश कौन रहता?",
+      "propuesta": "1980 के दशक में सबसे खुश कौन रहता?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 31,
+      "original": "«The Hunger Games» कौन जीतेगा?",
+      "propuesta": "«द हंगर गेम्स» कौन जीतेगा?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 32,
+      "original": "ओलंपिक मेडल कौन जीत सकता है?",
+      "propuesta": "ओलंपिक पदक कौन जीत सकता है?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 33,
+      "original": "पैरालंपिक मेडल कौन जीत सकता है?",
+      "propuesta": "पैरालंपिक पदक कौन जीत सकता है?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 34,
+      "original": "सेक्स के दौरान स्टारफ़िश बनकर कौन पड़ा रहता होगा?",
+      "propuesta": "सेक्स के दौरान तारामछली की तरह हाथ-पैर फैलाकर कौन पड़ा रहता होगा?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 39,
+      "original": "अब तक सबसे ज़्यादा योनियाँ किसने लिक की होंगी?",
+      "propuesta": "अब तक सबसे ज़्यादा योनियाँ किसने चाटी होंगी?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 47,
+      "original": "चीट होने की सबसे ज़्यादा संभावना किसके साथ है?",
+      "propuesta": "किसके साथ बेवफ़ाई होने की सबसे ज़्यादा संभावना है?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 53,
+      "original": "ज़ॉम्बी अपॉकलिप्स में सबसे पहले कौन मरेगा?",
+      "propuesta": "ज़ॉम्बी प्रलय में सबसे पहले कौन मरेगा?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 58,
+      "original": "किसे जल्द नई लिवर की ज़रूरत पड़ सकती है?",
+      "propuesta": "किसे जल्द नए लिवर की ज़रूरत पड़ सकती है?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 59,
+      "original": "मैसेज का रिप्लाई सबसे कम कौन करता है?",
+      "propuesta": "संदेशों का जवाब सबसे कम कौन देता है?"
     }
   ],
   "siguiente": [
     "ios",
-    "challenges123",
-    370
+    "quienMasProbableFrases",
+    60
   ]
 }
 <!-- AUDIT-END -->
