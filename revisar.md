@@ -187,6 +187,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           182
         ]
+      ],
+      "retos": [
+        [
+          0,
+          283
+        ]
       ]
     }
   },
@@ -2815,11 +2821,312 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 179,
       "original": "Tu coucherais avec quelqu'un du même genre que toi ?",
       "propuesta": "Tu coucherais avec quelqu'un du même sexe que toi ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "retos",
+      "indice": 0,
+      "original": "---- doit te faire un suçon sur la partie du corps de son choix ou bois 3 gorgées",
+      "propuesta": "---- doit te faire un suçon à l'endroit de son choix. Si cette personne refuse, tu bois 3 gorgées"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "retos",
+      "indice": 4,
+      "original": "---- et toi vous tournez le dos et simulez du sexe au téléphone. Si le groupe n'est pas convaincu, vous buvez 3 gorgées",
+      "propuesta": "---- et toi vous tournez le dos et simulez du sexe au téléphone. Si le groupe n'est pas convaincu, vous buvez chacun 3 gorgées"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "retos",
+      "indice": 5,
+      "original": "----, ---- et ---- doivent chacun te donner une claque. Fais-leur boire 1, 2 ou 3 gorgées selon la qualité de leur claque",
+      "propuesta": "----, ---- et ---- doivent chacun te donner une claque. Fais-leur boire 1, 2 ou 3 gorgées chacun, comme tu le souhaites"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "retos",
+      "indice": 32,
+      "original": "Embrasse un joueur du même genre que toi ou bois 3 gorgées",
+      "propuesta": "Embrasse un joueur du même sexe que toi ou bois 3 gorgées"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "retos",
+      "indice": 34,
+      "original": "Chaque joueur choisit un ingrédient que devrait contenir votre prochaine boisson.",
+      "propuesta": "Chaque joueur choisit un ingrédient que devra contenir ta prochaine boisson."
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "retos",
+      "indice": 37,
+      "original": "Tous les autres joueurs doivent te donner une claque sur la partie du corps de leur choix, ou bois 1 gorgée par joueur",
+      "propuesta": "Tous les autres joueurs doivent te donner une claque sur la partie du corps de leur choix, ou tu bois 1 gorgée par autre joueur"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "retos",
+      "indice": 42,
+      "original": "Change ta photo de profil sur ta messagerie pour toute la soirée avec une photo choisie par les autres ou bois 4 gorgées",
+      "propuesta": "Pendant toute la soirée, remplace ta photo de profil WhatsApp par une photo choisie par les autres ou bois 4 gorgées"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "retos",
+      "indice": 48,
+      "original": "Commente « Ouh là, c'est HOT » sous la première photo qui apparaît quand tu ouvres ton réseau social préféré",
+      "propuesta": "Commente « Putain, trop sexy ! » sous la première photo que tu vois en ouvrant Instagram"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "retos",
+      "indice": 53,
+      "original": "La prochaine fois qu'une fille va aux toilettes, transporte-la sur ton dos à l'aller et au retour ou bois 3 gorgées",
+      "propuesta": "Chaque fois qu'une fille veut aller aux toilettes, porte-la sur ton dos à l'aller et au retour ou bois 3 gorgées"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "retos",
+      "indice": 55,
+      "original": "Raconte la blague la plus offensante que tu connais ou bois 2 gorgées",
+      "propuesta": "Raconte la blague la plus offensante que tu connaisses ou bois 2 gorgées"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "retos",
+      "indice": 59,
+      "original": "Raconte l'un de tes rêves érotiques",
+      "propuesta": "Raconte un rêve où tu as eu un orgasme en dormant"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "retos",
+      "indice": 68,
+      "original": "Fais un bisou à toutes les personnes du même genre que toi ou bois 3 gorgées",
+      "propuesta": "Fais un bisou à toutes les personnes du même sexe que toi ou bois 3 gorgées"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "retos",
+      "indice": 69,
+      "original": "Fais un bisou à toutes les personnes du genre opposé ou bois 3 gorgées",
+      "propuesta": "Fais un bisou à toutes les personnes du sexe opposé ou bois 3 gorgées"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "retos",
+      "indice": 71,
+      "original": "Like les 5 premières photos de la première personne non célèbre qui apparaît sur ton réseau social préféré ou bois 3 gorgées",
+      "propuesta": "Mets un « J'aime » sur 5 photos de la première personne non célèbre que tu vois sur Instagram ou bois 3 gorgées"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "retos",
+      "indice": 77,
+      "original": "Déclare ton amour au premier chat de ta messagerie, hors famille et groupes, ou bois 4 gorgées",
+      "propuesta": "Déclare ton amour à la première personne de ta liste de conversations WhatsApp, hors famille et groupes, ou bois 4 gorgées"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "retos",
+      "indice": 79,
+      "original": "Laisse ---- publier une story sur l'un de tes réseaux. Tu dois la laisser jusqu'à la fin de la partie",
+      "propuesta": "Laisse ---- publier une story sur ton compte Instagram. Tu dois la laisser jusqu'à la fin de la partie"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "retos",
+      "indice": 81,
+      "original": "Laisse ---- te tripoter les fesses pendant 7 secondes. Si l'un de vous refuse, bois 3 gorgées",
+      "propuesta": "Laisse ---- te tripoter les fesses pendant 7 secondes. Toute personne qui refuse boit 3 gorgées"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "retos",
+      "indice": 95,
+      "original": "Défie le joueur de ton choix à un concours de regard. Le premier qui cligne des yeux boit 3 gorgées",
+      "propuesta": "Défie le joueur de ton choix à un concours de regards. Le premier qui cligne des yeux boit 3 gorgées"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "retos",
+      "indice": 99,
+      "original": "Dessine le joueur de ton choix ! Si personne ne reconnaît qui c'est, tu bois. Si quelqu'un trouve, la personne dessinée est sauvée",
+      "propuesta": "Dessine le joueur de ton choix ! Si personne ne reconnaît qui c'est, tu bois. Si quelqu'un trouve, c'est la personne dessinée qui boit"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "retos",
+      "indice": 106,
+      "original": "Pendant un tour, ---- et toi devez rester enlacés ou boire 3 gorgées",
+      "propuesta": "Pendant un tour, ---- et toi devez rester enlacés ou boire 3 gorgées chacun"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "retos",
+      "indice": 113,
+      "original": "Pendant un tour, termine toutes tes phrases par « et même au bout du monde ils le savent ». Bois 1 gorgée à chaque oubli",
+      "propuesta": "Pendant un tour, termine toutes tes phrases par « et même les Martiens le savent ». Bois 1 gorgée à chaque oubli"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "retos",
+      "indice": 119,
+      "original": "Le groupe choisit à qui tu dois envoyer en DM « On se voit ? » ou bois 3 gorgées",
+      "propuesta": "Le groupe choisit à qui tu dois envoyer en message privé « On se voit ? » ou bois 3 gorgées"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "retos",
+      "indice": 120,
+      "original": "Le groupe choisit avec qui et dans quelle position sexuelle vous devez poser ou bois 3 gorgées",
+      "propuesta": "Mime une position sexuelle choisie par le groupe, avec la personne qu'il désigne, ou bois 3 gorgées"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "retos",
+      "indice": 135,
+      "original": "Envoie un message proposant du sexe à la troisième personne de ta messagerie ou bois 3 gorgées",
+      "propuesta": "Envoie un message proposant de faire l'amour à la troisième personne de ta liste de conversations WhatsApp ou bois 3 gorgées"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "retos",
+      "indice": 136,
+      "original": "Envoie une demande à un compte privé choisi par les autres sur un réseau social. Si le compte t'accepte avant la fin de la partie, distribue 3 gorgées",
+      "propuesta": "Envoie une demande d'abonnement à un compte Instagram privé choisi par les autres. Si le compte t'accepte avant la fin de la partie, distribue 3 gorgées"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "retos",
+      "indice": 142,
+      "original": "Écris à ton ex que tu lui manques ou bois 3 gorgées",
+      "propuesta": "Écris à ton ex que cette personne te manque ou bois 3 gorgées"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "retos",
+      "indice": 166,
+      "original": "Fais une battle de freestyle avec ----",
+      "propuesta": "Fais un duel de rap improvisé avec ----"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "retos",
+      "indice": 167,
+      "original": "Branle pendant 10 secondes le premier objet que tu trouves",
+      "propuesta": "Mime la masturbation du premier objet que tu trouves pendant 10 secondes"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "retos",
+      "indice": 168,
+      "original": "Fais un squat avec un objet en équilibre sur la tête. Si tu rates, bois 2 gorgées",
+      "propuesta": "Fais un squat avec un objet en équilibre sur la tête. Si l'objet tombe, bois 2 gorgées"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "retos",
+      "indice": 171,
+      "original": "Prends une photo en faisant ressortir ton double menton et envoie-la à ton crush ou bois 3 gorgées",
+      "propuesta": "Prends une photo en faisant ressortir ton double menton et envoie-la à la personne qui te plaît ou bois 3 gorgées"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "retos",
+      "indice": 187,
+      "original": "Échange ton t-shirt avec quelqu'un d'un autre genre ou bois 3 gorgées",
+      "propuesta": "Échange ton t-shirt avec quelqu'un du sexe opposé ou bois 3 gorgées"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "retos",
+      "indice": 200,
+      "original": "Lève-toi et imite Cupidon en lançant des flèches sur deux joueurs de ton choix. Ils doivent s'embrasser ou boire 3 gorgées",
+      "propuesta": "Lève-toi et imite Cupidon en lançant des flèches sur deux joueurs de ton choix. Ils doivent s'embrasser ou boire 3 gorgées chacun"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "retos",
+      "indice": 208,
+      "original": "Envoie un message vocal à quelqu'un en simulant ton meilleur orgasme",
+      "propuesta": "Envoie un message vocal WhatsApp à quelqu'un en simulant ton meilleur orgasme"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "retos",
+      "indice": 209,
+      "original": "Envoie une photo sexy à ---- sur ta messagerie",
+      "propuesta": "Envoie une photo sexy à ---- sur WhatsApp"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "retos",
+      "indice": 215,
+      "original": "Regarde ---- dans les yeux et dites chacun votre tour vos meilleures phrases de chanteur de reggaeton. Le premier qui rit ou sèche boit",
+      "propuesta": "Regarde ---- dans les yeux et citez chacun votre tour vos meilleures paroles de rap. Le premier qui rit ou sèche boit"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "retos",
+      "indice": 223,
+      "original": "On dirait que tu es allergique à l'alcool et que ta langue a gonflé. Joue tout un tour la langue sortie ou bois 5 gorgées",
+      "propuesta": "Fais semblant d'être allergique à l'alcool et d'avoir la langue gonflée. Joue tout un tour la langue sortie ou bois 5 gorgées"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "retos",
+      "indice": 237,
+      "original": "Publie la dernière photo de ta galerie sur un de tes réseaux",
+      "propuesta": "Publie la dernière photo de ta galerie sur Instagram"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "retos",
+      "indice": 249,
+      "original": "Sois solidaire et bois la même chose que les deux prochains joueurs",
+      "propuesta": "Sois solidaire et bois le même nombre de gorgées que les deux prochains joueurs"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "retos",
+      "indice": 251,
+      "original": "Choisis une story au hasard et publie une imitation aussi fidèle que possible. Est-ce que la personne s'en rendra compte ?",
+      "propuesta": "Choisis une story Instagram au hasard et publie la tienne en l'imitant le plus fidèlement possible. Est-ce que la personne s'en rendra compte ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "retos",
+      "indice": 258,
+      "original": "Publie sur un réseau social une vidéo où tu chantes une chanson choisie par le groupe. Elle doit rester jusqu'au prochain tour",
+      "propuesta": "Publie sur TikTok une vidéo où tu chantes « Macarena ». Elle doit rester jusqu'au prochain tour"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "retos",
+      "indice": 267,
+      "original": "Termine toutes tes phrases par « bite » pendant un tour. Si tu oublies, bois !",
+      "propuesta": "Termine toutes tes phrases par « mec » pendant un tour. Si tu oublies, bois !"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "retos",
+      "indice": 271,
+      "original": "Lance une pièce. Face : embrasse la personne en face de toi. Sinon, bois 3 gorgées",
+      "propuesta": "Lance une pièce. Si c'est face, embrasse la personne en face de toi ou bois 3 gorgées"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "retos",
+      "indice": 275,
+      "original": "Prends une gorgée, garde-la en bouche et chante une chanson. Si personne ne reconnaît la chanson, recrache-la dans ton verre. Pour plus tard",
+      "propuesta": "Prends une gorgée, garde-la en bouche et chante une chanson. Si personne ne la reconnaît, recrache la gorgée dans ton verre pour plus tard"
     }
   ],
   "siguiente": [
     "non_ios",
-    "retos",
+    "equipos",
     0
   ]
 }
