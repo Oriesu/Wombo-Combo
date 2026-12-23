@@ -118,6 +118,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           145
         ]
+      ],
+      "verdades": [
+        [
+          0,
+          179
+        ]
       ]
     },
     "non_ios": {}
@@ -906,11 +912,235 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 136,
       "original": "Hvort myndirðu frekar vera með hár í stað tanna eða tennur í stað skapahára?",
       "propuesta": "Hvort myndirðu frekar vera með skapahár í stað tanna eða tennur í stað skapahára?"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "verdades",
+      "indice": 2,
+      "original": "Hvenær misstirðu meydóminn og með hverjum?",
+      "propuesta": "Hvað varstu gömul/gamall þegar þú misstir meydóminn og með hverjum?"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "verdades",
+      "indice": 3,
+      "original": "Hvað kaustu í síðustu kosningum?",
+      "propuesta": "Hvaða flokk kaustu í síðustu kosningum?"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "verdades",
+      "indice": 4,
+      "original": "Hvern stalkarðu mest á samfélagsmiðlum?",
+      "propuesta": "Hvern njósnarðu helst um á netinu?"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "verdades",
+      "indice": 16,
+      "original": "Hvernig hefur kynlífið gengið hjá þér undanfarið?",
+      "propuesta": "Hvernig voru síðustu kynlífsreynslur þínar?"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "verdades",
+      "indice": 18,
+      "original": "Með hversu mörgum hefurðu kysst eða farið í alvöru sleik?",
+      "propuesta": "Við hversu margar manneskjur hefurðu farið í sleik?"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "verdades",
+      "indice": 20,
+      "original": "Með hvaða listamanni myndirðu eyða einni algjörlega villtri nótt?",
+      "propuesta": "Með hvaða listamanni myndirðu eiga eina villta nótt?"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "verdades",
+      "indice": 31,
+      "original": "Hvað er heimskulegasta sem þú gerðir sem barn?",
+      "propuesta": "Hvað er það versta sem þú gerðir sem barn?"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "verdades",
+      "indice": 38,
+      "original": "Hver er versti eiginleikinn þinn?",
+      "propuesta": "Hver er versti gallinn þinn?"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "verdades",
+      "indice": 40,
+      "original": "Hvaða leynilega vana skammastu þín fyrir að viðurkenna?",
+      "propuesta": "Hvað finnst þér leynilega gaman að gera en skammast þín fyrir að viðurkenna?"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "verdades",
+      "indice": 41,
+      "original": "Hver er vandræðalegasti staðurinn þar sem þú hefur þurft að kúka?",
+      "propuesta": "Hver er óþægilegasti staðurinn þar sem þú hefur þurft að kúka?"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "verdades",
+      "indice": 42,
+      "original": "Hver er vandræðalegasti staðurinn þar sem þú hefur stundað kynlíf?",
+      "propuesta": "Hver er óþægilegasti staðurinn þar sem þú hefur stundað kynlíf?"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "verdades",
+      "indice": 56,
+      "original": "Segðu eina sögu um þig sem má vera sönn eða uppspuni. Hinir giska.",
+      "propuesta": "Segðu sögu sem kom fyrir þig… eða kannski ekki. Hinir leikmennirnir eiga að giska á hvort hún sé sönn."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "verdades",
+      "indice": 59,
+      "original": "Hvaða leikmann myndirðu helst vilja sjá í XXX-myndbandi?",
+      "propuesta": "Hvaða leikmann myndirðu helst vilja sjá í klámmyndbandi?"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "verdades",
+      "indice": 61,
+      "original": "Segðu hvern af leikmönnunum þú myndir sofa hjá, giftast og drepa.",
+      "propuesta": "Segðu hjá hvaða leikmanni þú myndir sofa, hverjum þú myndir giftast og hvern þú myndir drepa."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "verdades",
+      "indice": 77,
+      "original": "Hefurðu einhvern tíma verið í orgíu? Myndirðu fara?",
+      "propuesta": "Hefurðu einhvern tíma tekið þátt í orgíu? Myndirðu gera það?"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "verdades",
+      "indice": 78,
+      "original": "Hefurðu einhvern tíma hitt í alvörunni manneskju sem þú kynntist á netinu?",
+      "propuesta": "Hefurðu einhvern tíma farið á stefnumót með manneskju sem þú kynntist á netinu?"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "verdades",
+      "indice": 81,
+      "original": "Hefurðu einhvern tíma stundað símasex? Ef já, segðu frá.",
+      "propuesta": "Hefurðu einhvern tíma stundað kynlíf í gegnum síma? Ef já, segðu frá."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "verdades",
+      "indice": 91,
+      "original": "Hefurðu einhvern tíma sleikt fætur á einhverjum?",
+      "propuesta": "Hefurðu einhvern tíma sogið á einhverjum fæturna?"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "verdades",
+      "indice": 97,
+      "original": "Hvað kynferðislegt myndirðu aldrei prófa?",
+      "propuesta": "Hvaða kynlífsathöfn heldurðu að þú myndir aldrei prófa?"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "verdades",
+      "indice": 113,
+      "original": "Hvað myndirðu gera ef þú kæmist að því að yfirmaðurinn hefði meiri áhuga á þér en bara vinnulega?",
+      "propuesta": "Hvað myndirðu gera ef þú kæmist að því að yfirmaðurinn girntist þig?"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "verdades",
+      "indice": 118,
+      "original": "Hvað myndirðu gera ef þú lægir í rúminu um nótt og heyrðir einhvern brjótast inn?",
+      "propuesta": "Hvað myndirðu gera ef þú lægir í rúminu um nótt og heyrðir einhvern stela hlutum á heimilinu þínu?"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "verdades",
+      "indice": 122,
+      "original": "Hvað myndirðu gera ef þér væri hótað: borgaðu 1.500.000 kr. eða stærsta leyndarmálið þitt verður opinbert?",
+      "propuesta": "Hvað myndirðu gera ef þér væri hótað: borgaðu 1.270.000 kr. eða stærsta leyndarmálið þitt verður opinbert?"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "verdades",
+      "indice": 126,
+      "original": "Hvað myndirðu gera ef þér væru boðnar 750.000 kr. fyrir stripp fyrir framan 100 manns?",
+      "propuesta": "Hvað myndirðu gera ef þér væru boðnar 635.000 kr. fyrir nektardans fyrir framan 100 manns?"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "verdades",
+      "indice": 128,
+      "original": "Hvað myndirðu gera ef makinn bæði þig að tattúvera nafnið sitt?",
+      "propuesta": "Hvað myndirðu gera ef makinn bæði þig að fá þér húðflúr með nafninu sínu?"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "verdades",
+      "indice": 133,
+      "original": "Hvern hér myndirðu fórna til að bjarga öllum hinum?",
+      "propuesta": "Hverjum hér myndirðu fórna til að bjarga öllum hinum?"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "verdades",
+      "indice": 135,
+      "original": "---- þarf að velja milli tveggja hörmunga: enda hverja setningu á blótsyrði eða ropa í miðri hverri setningu. Hvað heldurðu að verði valið?",
+      "propuesta": "Hvað heldurðu að ---- myndi frekar vilja: enda hverja setningu á móðgun eða ropa í hverri setningu?"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "verdades",
+      "indice": 144,
+      "original": "Myndirðu hætta með makanum fyrir 150.000.000 kr.?",
+      "propuesta": "Myndirðu hætta með makanum fyrir 127.000.000 kr.?"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "verdades",
+      "indice": 152,
+      "original": "Ef þú færir á eyðieyju í 3 daga, hvaða leikmann myndirðu taka með?",
+      "propuesta": "Ef þú strandaðir á eyðieyju í 3 daga, hvaða leikmann myndirðu taka með?"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "verdades",
+      "indice": 161,
+      "original": "Ef þú fengir 150 kr. fyrir hverja manneskju sem þú hefur farið í alvöru sleik við, hvað gætirðu keypt núna?",
+      "propuesta": "Ef þú fengir 125 kr. fyrir hverja manneskju sem þú hefur farið í sleik við, hvað gætirðu keypt núna?"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "verdades",
+      "indice": 163,
+      "original": "Myndirðu borða kakkalakka fyrir 45.000 kr.? Hvað þyrfti annars mikið til?",
+      "propuesta": "Myndirðu borða kakkalakka fyrir 38.000 kr.? Hvað þyrfti annars mikið til?"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "verdades",
+      "indice": 165,
+      "original": "Hafið þið einhvern tíma hrækt hvort á annað í kynlífi?",
+      "propuesta": "Hefur einhver einhvern tíma hrækt á þig eða hefurðu hrækt á einhvern í kynlífi?"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "verdades",
+      "indice": 174,
+      "original": "---- situr fyrir á tattúskissu. Myndirðu tattúvera andlit þessarar manneskju á þig fyrir 7.500.000 kr.?",
+      "propuesta": "Myndirðu láta húðflúra andlitið á ---- á þig fyrir 6.400.000 kr.?"
     }
   ],
   "siguiente": [
     "ios",
-    "verdades",
+    "retos",
     0
   ]
 }
