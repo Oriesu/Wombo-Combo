@@ -117,7 +117,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "verdades": [
         [
           0,
-          89
+          179
         ]
       ]
     },
@@ -1138,12 +1138,117 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 88,
       "original": "אי פעם היה לך חלום אירוטי על מישהו שנמצא כאן?",
       "propuesta": "אי פעם היה לך חלום רטוב על מישהו שנמצא כאן?"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "verdades",
+      "indice": 91,
+      "original": "אי פעם מצצת אצבעות רגליים של מישהו?",
+      "propuesta": "אי פעם מצצת למישהו את כפות הרגליים?"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "verdades",
+      "indice": 101,
+      "original": "באיזה גיל הייתה הנשיקה הראשונה שלך?",
+      "propuesta": "בן/בת כמה היית כשהתנשקת בפעם הראשונה?"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "verdades",
+      "indice": 104,
+      "original": "מה הדבר הכי מביך שעשית כשאת/ה שיכור/ה?",
+      "propuesta": "מה הדבר הכי מביך שעשית כשהיית שיכור/ה?"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "verdades",
+      "indice": 106,
+      "original": "מה הדבר הכי מביך שאפשר למצוא בהיסטוריית הדפדפן שלך?",
+      "propuesta": "מה הדבר הכי מביך שאפשר למצוא בהיסטוריית החיפושים שלך?"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "verdades",
+      "indice": 117,
+      "original": "מה תעשה/י אם תשלח/י בטעות ניוד לקבוצת הכיתה או העבודה ולא יהיה אפשר למחוק?",
+      "propuesta": "מה תעשה/י אם תשלח/י בטעות תמונת עירום שלך לקבוצת הכיתה או העבודה ולא תוכל/י למחוק אותה?"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "verdades",
+      "indice": 118,
+      "original": "מה תעשה/י אם תשמע/י בלילה פורץ נכנס הביתה?",
+      "propuesta": "מה תעשה/י אם תשכב/י במיטה בלילה ותשמע/י מישהו גונב דברים בתוך הבית שלך?"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "verdades",
+      "indice": 122,
+      "original": "מה תעשה/י אם מישהו יאיים לחשוף את הסוד הכי גדול שלך וידרוש 40,000 ₪?",
+      "propuesta": "מה תעשה/י אם מישהו יאיים לחשוף את הסוד הכי גדול שלך אם לא תשלם/י לו 33,000 ₪?"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "verdades",
+      "indice": 126,
+      "original": "מה תעשה/י אם יציעו לך 20,000 ₪ להתפשט מול 100 אנשים?",
+      "propuesta": "מה תעשה/י אם יציעו לך 17,000 ₪ לעשות סטריפטיז מול 100 אנשים?"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "verdades",
+      "indice": 136,
+      "original": "להיעצר על משהו שלא עשית או לתת לחבר/ה להיכנס לכלא על משהו שאת/ה עשית?",
+      "propuesta": "להיכנס לכלא על משהו שלא עשית או לתת לחבר/ה להיכנס לכלא על משהו שעשית?"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "verdades",
+      "indice": 144,
+      "original": "היית נפרד/ת מבן/בת הזוג תמורת 4,000,000 ₪?",
+      "propuesta": "היית נפרד/ת מבן/בת הזוג תמורת 3,400,000 ₪?"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "verdades",
+      "indice": 159,
+      "original": "אם היית יכול/ה לתת לילד כל שם, איזה שם היית בוחר/ת?",
+      "propuesta": "אם היית צריך/ה לקרוא לילד שלך על שם מקום בעולם, באיזה מקום היית בוחר/ת?"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "verdades",
+      "indice": 161,
+      "original": "אם היית מקבל/ת 5 ₪ על כל הוקאפ שהיה לך, מה היית יכול/ה לקנות עכשיו בכסף הזה?",
+      "propuesta": "אם היית מקבל/ת 3 ₪ על כל אדם שהתמזמזת איתו, מה היית יכול/ה לקנות עכשיו בכסף הזה?"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "verdades",
+      "indice": 163,
+      "original": "היית אוכל/ת ג׳וק תמורת 1,200 ₪? מה הסכום הכי נמוך?",
+      "propuesta": "היית אוכל/ת ג׳וק תמורת 1,000 ₪? תמורת כמה בדיוק היית מסכים/ה?"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "verdades",
+      "indice": 174,
+      "original": "היית מקעקע/ת את הפנים של ---- תמורת 200,000 ₪?",
+      "propuesta": "היית מקעקע/ת את הפנים של ---- על עצמך תמורת 170,000 ₪?"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "verdades",
+      "indice": 176,
+      "original": "היית עושה סקס עם אדם מאותו מגדר?",
+      "propuesta": "היית עושה סקס עם אדם מאותו המין שלך?"
     }
   ],
   "siguiente": [
     "ios",
-    "verdades",
-    90
+    "retos",
+    0
   ]
 }
 <!-- AUDIT-END -->
