@@ -182,7 +182,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          659
+          720
         ]
       ]
     },
@@ -4297,12 +4297,89 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 658,
       "original": "ຂ້ອຍບໍ່ເຄີຍ ມີຫຍັງກັນ ຫຼືນອນກັບ ແຟນເກົ່າ ຂອງໝູ່.",
       "propuesta": "ຂ້ອຍບໍ່ເຄີຍກອດຈູບຫຼືນອນກັບແຟນເກົ່າຂອງໝູ່."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 665,
+      "original": "ຂ້ອຍບໍ່ເຄີຍຊ່ວຍຕົວເອງໂດຍໃຊ້ສິ່ງຂອງບໍ່ມີຊີວິດ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍຊ່ວຍຕົວເອງໂດຍໃຊ້ຂອງທີ່ບໍ່ໄດ້ຜະລິດມາເພື່ອການນັ້ນ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 666,
+      "original": "ຂ້ອຍບໍ່ເຄີຍຊ່ວຍຕົວເອງຕອນເບິ່ງໜັງທີ່ບໍ່ແມ່ນ ສື່ລາມົກ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍຊ່ວຍຕົວເອງຕອນເບິ່ງໜັງທີ່ບໍ່ແມ່ນໜັງໂປ້."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 684,
+      "original": "ຂ້ອຍບໍ່ເຄີຍລືມຄົນທີ່ເຄີຍ ມີຫຍັງກັນ ກັນ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍລືມຄົນທີ່ເຄີຍກອດຈູບນຳ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 690,
+      "original": "ຂ້ອຍບໍ່ເຄີຍຄິດຈິງຈັງວ່າຈະກັບໄປຄົບກັບ ແຟນເກົ່າ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍຄິດຈິງຈັງວ່າຈະກັບໄປຄົບກັບແຟນເກົ່າ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 691,
+      "original": "ຂ້ອຍບໍ່ເຄີຍກັງວົນວ່າຈະໄດ້ໄລກ໌ເທົ່າໃດໃນໂຊຊຽວມີເດຍ",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍກັງວົນວ່າຈະໄດ້ຍອດໄລກ໌ເທົ່າໃດໃນໂຊຊຽວ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 697,
+      "original": "ຂ້ອຍບໍ່ເຄີຍຢາກ ມີຫຍັງກັນ ກັບຄົນຢູ່ນີ້.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍຢາກກອດຈູບກັບຄົນໃດຢູ່ນີ້."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 707,
+      "original": "ຂ້ອຍບໍ່ເຄີຍນອນກັບ ແຟນເກົ່າ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍນອນກັບແຟນເກົ່າ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 708,
+      "original": "ຕັ້ງແຕ່ເລີ່ມເກມ ຂ້ອຍຍັງບໍ່ໄດ້ເອີ້ ຫຼືຕົດ.",
+      "propuesta": "ຕັ້ງແຕ່ເລີ່ມເກມ ຂ້ອຍບໍ່ເຄີຍເອີ້ກຫຼືຕົດ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 716,
+      "original": "ຂ້ອຍບໍ່ມີທາງ ມີຫຍັງກັນ ກັບຄົນຢູ່ນີ້.",
+      "propuesta": "ຂ້ອຍບໍ່ມີທາງກອດຈູບກັບຄົນໃດຢູ່ນີ້."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 718,
+      "original": "ຕາມປົກກະຕິ ຂ້ອຍບໍ່ເລືອກອາຫານດີໆແທນເຊັກ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍມັກອາຫານແຊບໆຫຼາຍກວ່າການມີເຊັກ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 720,
+      "original": "ຕາມປົກກະຕິ ຂ້ອຍບໍ່ໃຊ້ ໂຊຊຽວມີເດຍ ເພື່ອອວດທຣິບຂອງຕົວເອງ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍໃຊ້ໂຊຊຽວເພື່ອອວດການໄປທ່ຽວຂອງຕົນເອງ."
     }
   ],
   "siguiente": [
     "ios",
-    "yoNuncaFrases",
-    660
+    "impostorComunes",
+    0
   ]
 }
 <!-- AUDIT-END -->
