@@ -113,6 +113,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           145
         ]
+      ],
+      "verdades": [
+        [
+          0,
+          79
+        ]
       ]
     },
     "non_ios": {}
@@ -677,12 +683,47 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 143,
       "original": "Inkább pornó nélküli világban élnél, vagy olyanban, ahol évente egyszer van egy „Purge” éjszaka?",
       "propuesta": "Inkább pornó nélküli világban élnél, vagy olyanban, ahol évente egyszer van egy Bűn éjszakája?"
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "verdades",
+      "indice": 4,
+      "original": "Kit szoktál stalkolni?",
+      "propuesta": "Kinek szoktad titokban böngészni a közösségi oldalait?"
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "verdades",
+      "indice": 33,
+      "original": "Mi a kedvenc kevert italod?",
+      "propuesta": "Mi a kedvenc koktélod?"
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "verdades",
+      "indice": 48,
+      "original": "Melyik a 3 legjobb app a telefonodon?",
+      "propuesta": "Melyik a 3 legjobb alkalmazás a telefonodon?"
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "verdades",
+      "indice": 51,
+      "original": "Hány ital kellene ahhoz, hogy nyelvesen megcsókold ---- játékost?",
+      "propuesta": "Hány ital kellene ahhoz, hogy nyelves csókot válts ---- játékossal?"
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "verdades",
+      "indice": 78,
+      "original": "Találkoztál már olyannal, akit az interneten ismertél meg?",
+      "propuesta": "Randiztál már olyannal, akit az interneten ismertél meg?"
     }
   ],
   "siguiente": [
     "ios",
     "verdades",
-    0
+    80
   ]
 }
 <!-- AUDIT-END -->
