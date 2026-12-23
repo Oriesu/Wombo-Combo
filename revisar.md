@@ -168,6 +168,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           299
         ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
+        ]
       ]
     },
     "non_ios": {
@@ -7690,11 +7696,67 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 209,
       "original": "화면",
       "propuesta": "영사막"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "impostorSimilares",
+      "indice": 27,
+      "original": "만",
+      "propuesta": "큰 만"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "impostorSimilares",
+      "indice": 75,
+      "original": "수납장",
+      "propuesta": "침대 옆 서랍장"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "impostorSimilares",
+      "indice": 78,
+      "original": "조종판",
+      "propuesta": "오락기 조종기"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "impostorSimilares",
+      "indice": 122,
+      "original": "추모식",
+      "propuesta": "빈소"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "impostorSimilares",
+      "indice": 167,
+      "original": "오렌지주스",
+      "propuesta": "오렌지탄산단물"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "impostorSimilares",
+      "indice": 263,
+      "original": "군함",
+      "propuesta": "대형선박"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "impostorSimilares",
+      "indice": 270,
+      "original": "호출자동차",
+      "propuesta": "예약 승용차"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "impostorSimilares",
+      "indice": 299,
+      "original": "스무디",
+      "propuesta": "우유과일즙"
     }
   ],
   "siguiente": [
-    "ios",
-    "impostorSimilares",
+    "non_ios",
+    "rules",
     0
   ]
 }
