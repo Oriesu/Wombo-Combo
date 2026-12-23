@@ -113,6 +113,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           145
         ]
+      ],
+      "verdades": [
+        [
+          0,
+          89
+        ]
       ]
     },
     "non_ios": {}
@@ -1685,12 +1691,201 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 143,
       "original": "Ka rayu a duniya babu batsa ko duniya da ake ba kowa damar aikata laifi sau ɗaya a shekara?",
       "propuesta": "Ka rayu a duniyar da babu batsa ko a duniyar da ake yi wa kowa izinin aikata laifi kwana ɗaya a shekara kamar a fim ɗin The Purge?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 1,
+      "original": "Wane jarumin cartoon za ka yi jima'i da shi?",
+      "propuesta": "Wane jarumin zanen barkwanci mai motsi za ka yi jima'i da shi?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 4,
+      "original": "Wa kake yawan stalk a intanet?",
+      "propuesta": "Wane mutum kake yawan bibiyar bayanansa a intanet a ɓoye?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 5,
+      "original": "Ka taɓa tambayar kanka wasa da sha'awarka ta jima'i?",
+      "propuesta": "Ka taɓa yin shakku kan irin mutanen da kake sha'awar jima'i da su?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 11,
+      "original": "Ka taɓa yin ɗan soyayya da mutane da yawa a dare ɗaya?",
+      "propuesta": "Ka taɓa sumbatar mutane da yawa a dare ɗaya?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 13,
+      "original": "Kana waƙa a shawa?",
+      "propuesta": "Kana waƙa yayin wanka?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 15,
+      "original": "Me kake tunanin ---- yake yi a gado?",
+      "propuesta": "Yaya kake tunanin ---- yake wajen yin jima'i?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 18,
+      "original": "Mutane nawa ka taɓa yin ɗan soyayya da su?",
+      "propuesta": "Mutane nawa ka taɓa sumbata ta soyayya?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 20,
+      "original": "Wane artist za ka yi dare na hauka tare da shi?",
+      "propuesta": "Wane mawaƙi ko ɗan fasaha za ka so ku yi dare na hauka tare?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 24,
+      "original": "Dukanku kuna marathon: wa zai gama na farko, wa zai kusa fitar da huhunsa da tari, wa kuma zai yi maguɗi?",
+      "propuesta": "Dukanku kuna tseren dogon zango: wa zai gama na farko, wa zai kusa fitar da huhunsa da tari, wa kuma zai yi maguɗi?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 27,
+      "original": "Menene mafi yawan lokutan da kuka yi al'aura a rana?",
+      "propuesta": "Sau nawa ka fi yawan yin wasa da al'aura a rana guda?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 28,
+      "original": "Menene mafi tsawon lokacin da ka taɓa yi ba wanka?",
+      "propuesta": "Mene ne mafi tsawon lokacin da ka taɓa yi ba tare da wanka ba?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 31,
+      "original": "Menene mafi munin abin da ka yi kana yaro?",
+      "propuesta": "Mene ne babban abin fitina da ka yi kana yaro?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 33,
+      "original": "Menene mixed drink da ka fi so?",
+      "propuesta": "Wane gaurayayyen abin sha ka fi so?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 34,
+      "original": "Menene fantasy ɗinka na jima'i?",
+      "propuesta": "Wane abu ne kake tunanin yi don jin daɗin jima'i?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 38,
+      "original": "Menene babban laifinka?",
+      "propuesta": "Mene ne babban aibinka?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 40,
+      "original": "Menene secret guilty pleasure ɗinka?",
+      "propuesta": "Wane abu kake jin daɗin sa a ɓoye duk da kana jin kunyarsa?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 43,
+      "original": "Menene abu mafi dirty da ka taɓa yi a gado?",
+      "propuesta": "Mene ne abu mafi ƙazanta da ka taɓa yi yayin jima'i?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 44,
+      "original": "Menene fitar soyayyarka mafi muni? Me ya sa?",
+      "propuesta": "Wace ganawar soyayya ce mafi muni da ka yi? Me ya sa?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 49,
+      "original": "Yaushe ne karo na ƙarshe da kuka yi al'aura?",
+      "propuesta": "Yaushe ne karo na ƙarshe da ka yi wasa da al'aurarka?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 51,
+      "original": "Kurɓa nawa za ka buƙata kafin ka yi sumbatar harshe da ----?",
+      "propuesta": "Gilashin abin sha nawa za ka buƙaci ka sha kafin ka yi sumbatar harshe da ----?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 55,
+      "original": "Gaya mana wani abu da ba mu sani wasa da kai ba",
+      "propuesta": "Gaya mana wani abu game da kai da ba mu sani ba"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 57,
+      "original": "Gaya mana wasa da lokacin ƙarshe da ka yi jima'i.",
+      "propuesta": "Gaya mana game da lokacin ƙarshe da ka yi jima'i."
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 61,
+      "original": "Faɗi ɗan wasan da za ka kwana da shi, wanda za ka aura, da wanda za ka kashe",
+      "propuesta": "Faɗi ɗan wasan da za ka yi jima'i da shi, wanda za ka aura, da wanda za ka kashe"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 69,
+      "original": "Za ka yi threesome da mutane biyu daga nan?",
+      "propuesta": "Za ka yi jima'i na mutum uku da mutane biyu daga nan?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 71,
+      "original": "Ka taɓa yin bayan gida a wurin da ba bayan gida ba? Ina?",
+      "propuesta": "Ka taɓa yin kashi a wurin da ba bandaki ba? Ina?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 77,
+      "original": "Ka taɓa shiga orgy? Za ka shiga?",
+      "propuesta": "Ka taɓa shiga jima'in rukuni? Za ka shiga?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 88,
+      "original": "Ka taɓa yin mafarkin jima'i wasa da wani a nan?",
+      "propuesta": "Ka taɓa yin mafarkin jima'i da ya sa maniyyi ya fito game da wani a nan?"
     }
   ],
   "siguiente": [
     "ios",
     "verdades",
-    0
+    90
   ]
 }
 <!-- AUDIT-END -->
