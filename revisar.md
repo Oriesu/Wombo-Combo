@@ -113,6 +113,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           21
         ]
+      ],
+      "challenges123": [
+        [
+          0,
+          99
+        ]
       ]
     },
     "non_ios": {
@@ -120,6 +126,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
         [
           0,
           22
+        ]
+      ],
+      "challenges123": [
+        [
+          0,
+          99
         ]
       ]
     }
@@ -208,12 +220,264 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 13,
       "original": "Na ndonga, beno tuba bazina ya bima ya kusadila na mbeto",
       "propuesta": "Na ndonga, beno tuba bima ya kusadila na mbeto"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "challenges123",
+      "indice": 6,
+      "original": "Pesa bazina ya banduku tatu yina nge lenda tala ti bo pornografi",
+      "propuesta": "Pesa bazina ya banduku tatu yina nge lenda tala porno ti bo"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "challenges123",
+      "indice": 9,
+      "original": "Pesa bazina ya bantu tatu ya lukumu yina me zabanaka sambu na...",
+      "propuesta": "Pesa bazina ya bantu tatu ya lukumu yina me zabanaka sambu na ... na bo ya nene"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "challenges123",
+      "indice": 25,
+      "original": "Tubila mambu tatu yina nge ke tuba ntangu nge ke kulumuka mpi yo ke nuka bonso mbisi",
+      "propuesta": "Tubila mambu tatu yina nge ke tuba ntangu nge ke sala sexe oral mpi yo ke nuka bonso mbisi"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "challenges123",
+      "indice": 26,
+      "original": "Pesa bazina ya mambu tatu yina nge ke tubaka ntangu nge ke waka mpasi na ntima sambu na bunene na yo",
+      "propuesta": "Pesa mambu tatu yina nge ke tuba kana bunene me pesa nge mpasi na ntima"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "challenges123",
+      "indice": 27,
+      "original": "Pesa bazina ya mambu tatu yina nge ke tuba ntangu nge ke telama na kilumbu ya hangover",
+      "propuesta": "Pesa mambu tatu yina nge ke tuba ntangu nge ke telama na nima ya kulauka malafu"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "challenges123",
+      "indice": 32,
+      "original": "Tubila mambu tatu yina nge ke sala kana nge me nwa Viagra mingi kansi rendez-vous na nge me katuka",
+      "propuesta": "Tubila mambu tatu yina nge ke sala kana nge me nwa Viagra mingi kansi rendez-vous na nge me annuler"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "challenges123",
+      "indice": 37,
+      "original": "Tubila mambu tatu yina nge ke songaka pusi na nge ntangu yandi ke mona nge ke kudikusa",
+      "propuesta": "Tubila mambu tatu yina nge ke songa pusi na nge ntangu yo ke mona nge ke masturber"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "challenges123",
+      "indice": 38,
+      "original": "Pesa bazina ya bima tatu yina nge ta pesa muntu yina nge ke solula ti yandi",
+      "propuesta": "Pesa bazina ya bima tatu yina nge ta pesa muntu yina nge ke sala drague ti yandi"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "challenges123",
+      "indice": 42,
+      "original": "Pesa bazina ya mambu tatu yina nge lenda sala ve ntangu nge ke fwa nsemo",
+      "propuesta": "Pesa mambu tatu yina nge lenda sala ve ntangu miinda me fwaka"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "challenges123",
+      "indice": 47,
+      "original": "Tubila mambu tatu yina lenda salama ntangu nge ke sadila board ya Ouija",
+      "propuesta": "Tubila mambu tatu yina lenda salama ntangu nge ke sadila planche ya Ouija"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "challenges123",
+      "indice": 49,
+      "original": "Tubila mambu tatu yina lenda salama ntangu nge ke vukisa nitu na makulu yonso iya",
+      "propuesta": "Tubila mambu tatu yina lenda kwenda mbi ntangu nge ke vukisa nitu na makulu yonso iya"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "challenges123",
+      "indice": 50,
+      "original": "Pesa bazina ya mambu tatu yina lenda kwenda mbi na facial mosi",
+      "propuesta": "Pesa mambu tatu yina lenda kwenda mbi kana bo me losa sperme na luse"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "challenges123",
+      "indice": 51,
+      "original": "Pesa bazina ya mambu tatu yina lenda kwenda mbi ntangu nge ke sala direct na 'Fantasías sexuales'",
+      "propuesta": "Pesa mambu tatu yina lenda kwenda mbi ntangu nge ke sala live sambu na ba fantasmes sexuels"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "challenges123",
+      "indice": 53,
+      "original": "Tubila mambu tatu yina nge lenda sala sambu na kukompanse micropene na nge",
+      "propuesta": "Tubila mambu tatu yina nge lenda sala sambu na kukompanse micropénis na nge"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "challenges123",
+      "indice": 59,
+      "original": "Tubila bima tatu yina nge ke zolaka kubondika",
+      "propuesta": "Tubila bima tatu yina nge ke zolaka kukumisa mazi"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "challenges123",
+      "indice": 69,
+      "original": "Pesa bantendula tatu yina nge ta pesa kana muntu mosi kumona nge ke kudikusa",
+      "propuesta": "Pesa bantendula tatu yina nge ta pesa kana muntu mosi kumona nge ke masturber"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "challenges123",
+      "indice": 77,
+      "original": "Pesa banzila tatu sambu na kuzabisa muntu nde zipper na yandi kele ya kukanguka",
+      "propuesta": "Pesa banzila tatu sambu na kuzabisa muntu nde braguette na yandi kele ya kukanguka"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "challenges123",
+      "indice": 95,
+      "original": "Pesa banzila tatu sambu na kuzaba kana yo kotaka na mudindu",
+      "propuesta": "Pesa banzila tatu ya kuzaba nde yo me kota na mudindu mpenza"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "challenges123",
+      "indice": 6,
+      "original": "Pesa bazina ya banduku tatu yina nge lenda tala ti bo pornografi",
+      "propuesta": "Pesa bazina ya banduku tatu yina nge lenda tala porno ti bo"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "challenges123",
+      "indice": 9,
+      "original": "Pesa bazina ya bantu tatu ya lukumu yina me zabanaka sambu na...",
+      "propuesta": "Pesa bazina ya bantu tatu ya lukumu yina me zabanaka sambu na ... na bo ya nene"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "challenges123",
+      "indice": 25,
+      "original": "Tubila mambu tatu yina nge ke tuba ntangu nge ke kulumuka mpi yo ke nuka bonso mbisi",
+      "propuesta": "Tubila mambu tatu yina nge ke tuba ntangu nge ke sala sexe oral mpi yo ke nuka bonso mbisi"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "challenges123",
+      "indice": 26,
+      "original": "Pesa bazina ya mambu tatu yina nge ke tubaka ntangu nge ke waka mpasi na ntima sambu na bunene na yo",
+      "propuesta": "Pesa mambu tatu yina nge ke tuba kana bunene me pesa nge mpasi na ntima"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "challenges123",
+      "indice": 27,
+      "original": "Pesa bazina ya mambu tatu yina nge ke tuba ntangu nge ke telama na kilumbu ya hangover",
+      "propuesta": "Pesa mambu tatu yina nge ke tuba ntangu nge ke telama na nima ya kulauka malafu"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "challenges123",
+      "indice": 32,
+      "original": "Tubila mambu tatu yina nge ke sala kana nge me nwa Viagra mingi kansi rendez-vous na nge me katuka",
+      "propuesta": "Tubila mambu tatu yina nge ke sala kana nge me nwa Viagra mingi kansi rendez-vous na nge me annuler"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "challenges123",
+      "indice": 37,
+      "original": "Tubila mambu tatu yina nge ke songaka pusi na nge ntangu yandi ke mona nge ke kudikusa",
+      "propuesta": "Tubila mambu tatu yina nge ke songa pusi na nge ntangu yo ke mona nge ke masturber"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "challenges123",
+      "indice": 38,
+      "original": "Pesa bazina ya bima tatu yina nge ta pesa muntu yina nge ke solula ti yandi",
+      "propuesta": "Pesa bazina ya bima tatu yina nge ta pesa muntu yina nge ke sala drague ti yandi"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "challenges123",
+      "indice": 42,
+      "original": "Pesa bazina ya mambu tatu yina nge lenda sala ve ntangu nge ke fwa nsemo",
+      "propuesta": "Pesa mambu tatu yina nge lenda sala ve ntangu miinda me fwaka"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "challenges123",
+      "indice": 47,
+      "original": "Tubila mambu tatu yina lenda salama ntangu nge ke sadila board ya Ouija",
+      "propuesta": "Tubila mambu tatu yina lenda salama ntangu nge ke sadila planche ya Ouija"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "challenges123",
+      "indice": 49,
+      "original": "Tubila mambu tatu yina lenda salama ntangu nge ke vukisa nitu na makulu yonso iya",
+      "propuesta": "Tubila mambu tatu yina lenda kwenda mbi ntangu nge ke vukisa nitu na makulu yonso iya"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "challenges123",
+      "indice": 50,
+      "original": "Pesa bazina ya mambu tatu yina lenda kwenda mbi na facial mosi",
+      "propuesta": "Pesa mambu tatu yina lenda kwenda mbi kana bo me losa sperme na luse"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "challenges123",
+      "indice": 51,
+      "original": "Pesa bazina ya mambu tatu yina lenda kwenda mbi ntangu nge ke sala direct na 'Fantasías sexuales'",
+      "propuesta": "Pesa mambu tatu yina lenda kwenda mbi ntangu nge ke sala live sambu na ba fantasmes sexuels"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "challenges123",
+      "indice": 53,
+      "original": "Tubila mambu tatu yina nge lenda sala sambu na kukompanse micropene na nge",
+      "propuesta": "Tubila mambu tatu yina nge lenda sala sambu na kukompanse micropénis na nge"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "challenges123",
+      "indice": 59,
+      "original": "Tubila bima tatu yina nge ke zolaka kubondika",
+      "propuesta": "Tubila bima tatu yina nge ke zolaka kukumisa mazi"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "challenges123",
+      "indice": 69,
+      "original": "Pesa bantendula tatu yina nge ta pesa kana muntu mosi kumona nge ke kudikusa",
+      "propuesta": "Pesa bantendula tatu yina nge ta pesa kana muntu mosi kumona nge ke masturber"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "challenges123",
+      "indice": 77,
+      "original": "Pesa banzila tatu sambu na kuzabisa muntu nde zipper na yandi kele ya kukanguka",
+      "propuesta": "Pesa banzila tatu sambu na kuzabisa muntu nde braguette na yandi kele ya kukanguka"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "challenges123",
+      "indice": 95,
+      "original": "Pesa banzila tatu sambu na kuzaba kana yo kotaka na mudindu",
+      "propuesta": "Pesa banzila tatu ya kuzaba nde yo me kota na mudindu mpenza"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    0
+    100
   ]
 }
 <!-- AUDIT-END -->
