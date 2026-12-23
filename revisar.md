@@ -172,6 +172,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           251
         ]
+      ],
+      "equipos": [
+        [
+          0,
+          113
+        ]
       ]
     },
     "non_ios": {}
@@ -2248,11 +2254,88 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 251,
       "original": "Nepasisekė: atlik #### burpių",
       "propuesta": "Šūdas: padaryk #### burpees."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "equipos",
+      "indice": 48,
+      "original": "Kiekviena komanda išrenka po žaidėją, kuris išeina iš kambario. Tada komandos ant savo narių kūnų paslepia po 3 daiktus. Užrištomis akimis atstovai turi 2 minutes surasti priešininkų daiktus.",
+      "propuesta": "Kiekviena komanda išrenka po žaidėją, kuris išeina iš kambario. Kai jie išeina, komandos ant savo narių kūnų paslepia po 3 daiktus. Užrištomis akimis atstovai turi 2 minutes surasti priešininkų daiktus. Laimi komanda, radusi daugiau daiktų."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "equipos",
+      "indice": 49,
+      "original": "Kiekviena komanda išrenka geriausias šlaunis turintį žaidėją. Per 20 sekundžių padarykite kuo daugiau pritūpimų.",
+      "propuesta": "Kiekviena komanda išrenka gražiausias šlaunis turintį žaidėją. Abu atstovai varžosi, kuris per 20 sekundžių padarys daugiau pritūpimų. Daugiau pritūpimų padaręs žaidėjas laimi."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "equipos",
+      "indice": 59,
+      "original": "Komanda, turinti daugiau vienišų žaidėjų, pralaimi raundą.",
+      "propuesta": "Komanda, kurioje daugiau poros neturinčių žaidėjų, pralaimi raundą."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "equipos",
+      "indice": 72,
+      "original": "Komanda, kurioje daugiau žaidėjų dėvi džinsus, pralaimi raundą.",
+      "propuesta": "Komanda su daugiau džinsus dėvinčių žaidėjų pralaimi raundą."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "equipos",
+      "indice": 76,
+      "original": "Daugiausia telefono atminties naudojantis žaidėjas atneša savo komandai pergalę.",
+      "propuesta": "Žaidėjas, kurio telefone užimta daugiausia gigabaitų, atneša savo komandai pergalę."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "equipos",
+      "indice": 81,
+      "original": "Paskutinį kartą seksą turėjęs žaidėjas atneša komandai pergalę.",
+      "propuesta": "Žaidėjas, kuris mylėjosi vėliausiai, atneša savo komandai pergalę."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "equipos",
+      "indice": 83,
+      "original": "Pirma komanda, pasidariusi grupinę asmenukę, kurioje visi rodo tą pačią veido išraišką ar gestą, laimi.",
+      "propuesta": "Pirma komanda, pasidariusi grupinį selfie, kuriame visi rodo tą patį gestą, laimi."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "equipos",
+      "indice": 93,
+      "original": "Komanda, lėčiausiai ir dramatiškiausiai sudainavusi „Happy Birthday“, laimi.",
+      "propuesta": "Komanda, lėčiausiai ir dramatiškiausiai sudainavusi „Su gimimo diena“, laimi."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "equipos",
+      "indice": 97,
+      "original": "Komanda, kartu mokanti daugiausia Lietuvos krepšinio rinktinės skanduočių ar dainų, laimi.",
+      "propuesta": "Laimi komanda, galinti choru sudainuoti daugiausia „Eurovizijos“ dainų priedainių."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "equipos",
+      "indice": 99,
+      "original": "Laimi komanda, kurios nariai iš viso turi daugiausiai laikrodžių ir žiedų",
+      "propuesta": "Laimi komanda, kurios nariai iš viso turi daugiausia laikrodžių ir žiedų."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "equipos",
+      "indice": 104,
+      "original": "Komandos paeiliui sugalvoja pasiteisinimus, kodėl atšaukia išėjimą. Pasikartojusi arba idėjų pritrūkusi komanda pralaimi raundą.",
+      "propuesta": "Komandos paeiliui sugalvoja pasiteisinimus, kodėl atšaukia planuotą susitikimą. Pasikartojusi arba idėjų pritrūkusi komanda pralaimi raundą."
     }
   ],
   "siguiente": [
     "ios",
-    "equipos",
+    "yoNuncaFrases",
     0
   ]
 }
