@@ -176,7 +176,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "equipos": [
         [
           0,
-          37
+          79
         ]
       ]
     },
@@ -2814,12 +2814,47 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 251,
       "original": "ຊວຍແລ້ວ: ເຮັດ burpee #### ເທື່ອ.",
       "propuesta": "ຊວຍແລ້ວ: ເຮັດບາພີ #### ເທື່ອ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "equipos",
+      "indice": 50,
+      "original": "ແຕ່ລະທີມເລືອກຕົວແທນ 1 ຄົນມາແຂ່ງດັນພື້ນ. ທີມຂອງຄົນທີ່ດັນພື້ນໄດ້ໜ້ອຍກວ່າເສຍຮອບນີ້.",
+      "propuesta": "ແຕ່ລະທີມເລືອກຕົວແທນ 1 ຄົນມາແຂ່ງວິດພື້ນ. ທີມຂອງຄົນທີ່ວິດພື້ນໄດ້ໜ້ອຍກວ່າເສຍຮອບນີ້."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "equipos",
+      "indice": 62,
+      "original": "ທີມທີ່ມີ ການເຈາະ ຫຼາຍທີ່ສຸດຊະນະ.",
+      "propuesta": "ທີມທີ່ມີຮູເຈາະຕາມຮ່າງກາຍລວມກັນຫຼາຍທີ່ສຸດຊະນະ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "equipos",
+      "indice": 73,
+      "original": "ທີມທຳອິດທີ່ຫາຂອງຂຶ້ນຕົ້ນດ້ວຍ C 1 ຢ່າງ, M 1 ຢ່າງ ແລະ T 1 ຢ່າງ ຊະນະ.",
+      "propuesta": "ທີມທຳອິດທີ່ຫາຂອງຂຶ້ນຕົ້ນດ້ວຍ ກ 1 ຢ່າງ, ມ 1 ຢ່າງ ແລະ ຕ 1 ຢ່າງ ຊະນະ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "equipos",
+      "indice": 75,
+      "original": "ທີມທີ່ມີຄົນຍັງ ຕິດຕາມ ແຟນເກົ່າ ໃນ Instagram ຫຼາຍທີ່ສຸດຊະນະ.",
+      "propuesta": "ທີມທີ່ມີຄົນຍັງຕິດຕາມແຟນເກົ່າໃນ Instagram ຫຼາຍທີ່ສຸດຊະນະ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "equipos",
+      "indice": 76,
+      "original": "ຄົນທີ່ໃຊ້ ພື້ນທີ່ເກັບຂໍ້ມູນ ໂທລະສັບຫຼາຍທີ່ສຸດ ເຮັດໃຫ້ທີມຕົນຊະນະ.",
+      "propuesta": "ຄົນທີ່ໃຊ້ພື້ນທີ່ເກັບຂໍ້ມູນໃນໂທລະສັບຫຼາຍ GB ທີ່ສຸດ ເຮັດໃຫ້ທີມຕົນຊະນະ."
     }
   ],
   "siguiente": [
     "ios",
     "equipos",
-    38
+    80
   ]
 }
 <!-- AUDIT-END -->
