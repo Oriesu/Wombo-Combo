@@ -158,7 +158,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          599
+          720
         ]
       ]
     },
@@ -2769,12 +2769,145 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 597,
       "original": "Aapparminik avinneq peqqissimissutiginnikuunngisaannarpara",
       "propuesta": "Aapparma qimannera peqqissimissutiginnikuunngisaannarpara"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "yoNuncaFrases",
+      "indice": 606,
+      "original": "Nutsakka qalipanneqareerlutik allanngorteqqinnikuunngisaannarpakka",
+      "propuesta": "Nutsama qalipaataa allanngortinnikuunngisaannarpara"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "yoNuncaFrases",
+      "indice": 607,
+      "original": "Igalaaminermik matumut toqqaannartumik pisunnikuunngisaannarpunga",
+      "propuesta": "Igalaaminermik matumut apornikuunngisaannarpunga"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "yoNuncaFrases",
+      "indice": 609,
+      "original": "Unnuk ataaseq pikat marluk sinnerlugit alunnikuunngisaannarpakka",
+      "propuesta": "Unnuk ataaseq pik ataaseq sinnerlugu alunnikuunngisaannarpara"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "yoNuncaFrases",
+      "indice": 610,
+      "original": "Penisit marluk ataatsikkut milluarnikuunngisaannarpakka",
+      "propuesta": "Penis ataaseq sinnerlugu ataatsikkut milluarnikuunngisaannarpara"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "yoNuncaFrases",
+      "indice": 615,
+      "original": "Oqarfiginagu orgasmiunikuunngisaannarpunga",
+      "propuesta": "Siutsiutereernanga orgasmiunikuunngisaannarpunga"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "yoNuncaFrases",
+      "indice": 621,
+      "original": "Sumiinnera nalullugu iternernikoqarnikuunngisaannarpunga",
+      "propuesta": "Sumiinnera nalullugu iternikuunngisaannarpunga"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "yoNuncaFrases",
+      "indice": 630,
+      "original": "Putumut kukkusumut eqqorsimanngisaannarpunga — imaluunniit kinaluunniit taamaaliornissaanut pisimanngisaannarlugu",
+      "propuesta": "Putumut kukkusumut ikkunikuunngisaannarpunga imaluunniit uannut kukkusumut ikkunneqarnikuunanga"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "yoNuncaFrases",
+      "indice": 641,
+      "original": "Inummik ukiut qulit sinnerlugit age gap-eqartumik score-rinikuunngisaannarpunga",
+      "propuesta": "Uannit ukiut qulit sinnerlugit ukioqqortunerusumik inuusuttunerusumilluunniit score-rinikuunngisaannarpunga"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "yoNuncaFrases",
+      "indice": 642,
+      "original": "Inummik ukiut tallimat sinnerlugit age gap-eqartumik score-rinikuunngisaannarpunga",
+      "propuesta": "Uannit ukiut tallimat sinnerlugit ukioqqortunerusumik inuusuttunerusumilluunniit score-rinikuunngisaannarpunga"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "yoNuncaFrases",
+      "indice": 676,
+      "original": "Keerkerluni masturbation-ernikuunngisaannarpunga",
+      "propuesta": "Eqianermit masturbation-ernikuunngisaannarpunga"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "yoNuncaFrases",
+      "indice": 677,
+      "original": "Masturbation-ereerlunga assannik asanninneq taama nuannaarutiginnikuunngisaannarpara",
+      "propuesta": "Masturbation-ereerlunga assakka asanngitsoornikuunngisaannarpakka"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "yoNuncaFrases",
+      "indice": 686,
+      "original": "Kigut ataaseq katatsinnikuunngisaannarpara",
+      "propuesta": "Kigut ataaseq napinikuunngisaannarpara"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "yoNuncaFrases",
+      "indice": 688,
+      "original": "Inummik saqitsaannikuunngisaannarpunga",
+      "propuesta": "Inummik persersoqateqarnikuunngisaannarpunga"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "yoNuncaFrases",
+      "indice": 689,
+      "original": "Perusuersariartunnginnermi kingorna oqimaassusera uuttornikuunngisaannarpara",
+      "propuesta": "Perusuersariartunnginnermi kingornalu oqimaassusera uuttornikuunngisaannarpara"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "yoNuncaFrases",
+      "indice": 696,
+      "original": "Nerisassiorlunga ikuallatsinnikuunngisaannarpunga",
+      "propuesta": "Nerisassiorlunga uunnikuunngisaannarpunga"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "yoNuncaFrases",
+      "indice": 698,
+      "original": "Rassikkut kukkussereerlunga inussakka naamasinikuunngisaannarpakka",
+      "propuesta": "Rassiga kukisereerlugu inussakka naamasinikuunngisaannarpakka"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "yoNuncaFrases",
+      "indice": 703,
+      "original": "Date-risama ikinngutaanik kajungerfiginnikuunngisaannarpunga",
+      "propuesta": "Aapparma ikinngutaanik kajungerfiginnikuunngisaannarpunga"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "yoNuncaFrases",
+      "indice": 708,
+      "original": "Pinnguarneq aallartimmat nillianikuunngilanga prump-ernikuunngilangalu",
+      "propuesta": "Pinnguarneq aallartimmat bøvsernikuunngilanga prump-ernikuunngilangalu"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "yoNuncaFrases",
+      "indice": 715,
+      "original": "Imminut qitserfiginikuunngisaannarpunga",
+      "propuesta": "Imminut qaavinnut meriarnikuunngisaannarpunga"
     }
   ],
   "siguiente": [
     "ios",
-    "yoNuncaFrases",
-    600
+    "impostorComunes",
+    0
   ]
 }
 <!-- AUDIT-END -->
