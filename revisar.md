@@ -89,13 +89,175 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     "ios/game_data_es_ES.json": "6eb32c076d894fddc44855ee4b3498508049ae0e"
   },
   "revisado": {
-    "ios": {},
+    "ios": {
+      "frikiQuestions": [
+        [
+          0,
+          21
+        ]
+      ]
+    },
     "non_ios": {}
   },
-  "cambios": [],
+  "cambios": [
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "frikiQuestions",
+      "indice": 0,
+      "original": "Unu na-atụgharị n’otu n’otu kpọọ anime",
+      "propuesta": "N’otu n’otu, onye ọ bụla kwuo aha ihe nkiri anime"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "frikiQuestions",
+      "indice": 1,
+      "original": "Unu na-atụgharị n’otu n’otu kpọọ music genres na styles ndị ewu ewu na Nigeria",
+      "propuesta": "N’otu n’otu, onye ọ bụla kwuo ụdị egwu ndị a ma ama na Naịjirịa"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "frikiQuestions",
+      "indice": 2,
+      "original": "Unu na-atụgharị n’otu n’otu kpọọ nri Naịjirịa ma ọ bụ street food",
+      "propuesta": "N’otu n’otu, onye ọ bụla kwuo aha nri Naịjirịa ma ọ bụ nri a na-ere n’okporo ụzọ"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "frikiQuestions",
+      "indice": 3,
+      "original": "Unu na-atụgharị n’otu n’otu kpọọ dictators",
+      "propuesta": "N’otu n’otu, onye ọ bụla kwuo aha onye ọchịchị aka ike"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "frikiQuestions",
+      "indice": 4,
+      "original": "Unu na-atụgharị n’otu n’otu kpọọ ihe na-eme mmadụ mgbe ọ ṅụbigara mmanya ókè ma ọ bụ mgbe hangover jidere ya",
+      "propuesta": "N’otu n’otu, onye ọ bụla kwuo ihe na-eme mmadụ mgbe mmanya na-egbu ya ma ọ bụ mgbe isi na-afụ ya n’ihi mmanya ọ ṅụrụ"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "frikiQuestions",
+      "indice": 5,
+      "original": "Unu na-atụgharị n’otu n’otu kpọọ advertising slogans",
+      "propuesta": "N’otu n’otu, onye ọ bụla kwuo okwu mkpọsa ahịa a ma ama"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "frikiQuestions",
+      "indice": 6,
+      "original": "Unu na-atụgharị n’otu n’otu kpọọ ụdị nnụnụ",
+      "propuesta": "N’otu n’otu, onye ọ bụla kwuo aha ụdị nnụnụ"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "frikiQuestions",
+      "indice": 7,
+      "original": "Unu na-atụgharị n’otu n’otu kpọọ excuses e ji cancel night out",
+      "propuesta": "N’otu n’otu, onye ọ bụla kwuo ngọpụ a ga-eji ghara ịga oriri n’abalị"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "frikiQuestions",
+      "indice": 8,
+      "original": "Unu na-atụgharị n’otu n’otu kpọọ ahịrịokwu ama ama sitere na fim Nollywood",
+      "propuesta": "N’otu n’otu, onye ọ bụla kwuo ahịrịokwu ama ama sitere na fim Nollywood"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "frikiQuestions",
+      "indice": 9,
+      "original": "Unu na-atụgharị n’otu n’otu kpọọ footballers Naịjirịa a ma ama",
+      "propuesta": "N’otu n’otu, onye ọ bụla kwuo aha onye egwuregwu bọọlụ Naịjirịa a ma ama"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "frikiQuestions",
+      "indice": 10,
+      "original": "Unu na-atụgharị n’otu n’otu kpọọ musical instruments",
+      "propuesta": "N’otu n’otu, onye ọ bụla kwuo aha ngwa egwu"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "frikiQuestions",
+      "indice": 11,
+      "original": "Unu na-atụgharị n’otu n’otu kpọọ board games",
+      "propuesta": "N’otu n’otu, onye ọ bụla kwuo aha egwuregwu a na-egwu n’elu tebụl"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "frikiQuestions",
+      "indice": 12,
+      "original": "Unu na-atụgharị n’otu n’otu kpọọ alcohol brands unu maara",
+      "propuesta": "N’otu n’otu, onye ọ bụla kwuo aha akara mmanya na-egbu egbu unu maara"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "frikiQuestions",
+      "indice": 13,
+      "original": "Unu na-atụgharị n’otu n’otu kpọọ ihe a pụrụ iji mee ihe n’elu akwa",
+      "propuesta": "N’otu n’otu, onye ọ bụla kwuo ihe a pụrụ iji mee ihe n’elu akwa"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "frikiQuestions",
+      "indice": 14,
+      "original": "Unu na-atụgharị n’otu n’otu kpọọ asụsụ ndị a na-asụ na Nigeria",
+      "propuesta": "N’otu n’otu, onye ọ bụla kwuo aha asụsụ a na-asụ na Naịjirịa"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "frikiQuestions",
+      "indice": 15,
+      "original": "Unu na-atụgharị n’otu n’otu kpọọ mba n’usoro alphabet",
+      "propuesta": "N’otu n’otu, onye ọ bụla kwuo aha mba n’usoro mkpụrụedemede"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "frikiQuestions",
+      "indice": 16,
+      "original": "Unu na-atụgharị n’otu n’otu kpọọ characters na The Simpsons",
+      "propuesta": "N’otu n’otu, onye ọ bụla kwuo aha onye agwa na The Simpsons"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "frikiQuestions",
+      "indice": 17,
+      "original": "Unu na-atụgharị n’otu n’otu kpọọ Asian dishes a ma ama",
+      "propuesta": "N’otu n’otu, onye ọ bụla kwuo aha nri Asia a ma ama"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "frikiQuestions",
+      "indice": 18,
+      "original": "Unu na-atụgharị n’otu n’otu kpọọ Kama Sutra positions",
+      "propuesta": "N’otu n’otu, onye ọ bụla kwuo ụzọ e si edo ahụ mgbe a na-enwe mmekọahụ na Kama Sutra"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "frikiQuestions",
+      "indice": 19,
+      "original": "Unu na-atụgharị n’otu n’otu kpọọ ụzọ ndị ọzọ e si asị 'ṅụọ'. Common slang so",
+      "propuesta": "N’otu n’otu, onye ọ bụla kwuo ụzọ ọzọ e si asị ‘ṅụọ’. Okwu ndị mmadụ na-asụ kwa ụbọchị sokwa"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "frikiQuestions",
+      "indice": 20,
+      "original": "Unu na-atụgharị n’otu n’otu kpọọ superheroes",
+      "propuesta": "N’otu n’otu, onye ọ bụla kwuo aha dike nwere ike pụrụ iche"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "frikiQuestions",
+      "indice": 21,
+      "original": "Unu na-atụgharị n’otu n’otu kpọọ movie villains",
+      "propuesta": "N’otu n’otu, onye ọ bụla kwuo aha onye ọjọọ n’ihe nkiri"
+    }
+  ],
   "siguiente": [
     "ios",
-    "frikiQuestions",
+    "challenges123",
     0
   ]
 }
