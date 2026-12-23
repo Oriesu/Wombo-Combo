@@ -138,13 +138,42 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     "non_ios/game_data_en_world.json": "442c4bc6e33d4b8663bbd7d4340e2fd42db11428"
   },
   "revisado": {
-    "ios": {},
+    "ios": {
+      "frikiQuestions": [
+        [
+          0,
+          21
+        ]
+      ]
+    },
     "non_ios": {}
   },
-  "cambios": [],
+  "cambios": [
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "frikiQuestions",
+      "indice": 7,
+      "original": "Mu musangu, ambayi ba excuses bua kuannuler sortie",
+      "propuesta": "Mu musangu, ambayi malu adi mua kuambibwa bua kuleja ne: katuena mua kuya kutambuka ne bakuetu to."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "frikiQuestions",
+      "indice": 13,
+      "original": "Mu musangu, ambayi bintu eu tshidi mua kusalelama na bulalu",
+      "propuesta": "Mu musangu, ambayi bintu bidi mua kusalelama mu bulalu."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "frikiQuestions",
+      "indice": 19,
+      "original": "Mu musangu, ambayi mushindu wa kuakula 'kunua'",
+      "propuesta": "Mu musangu, ambayi mishindu mishilangane ya kuamba «kunua» (meyi makuabo adi atabibua)."
+    }
+  ],
   "siguiente": [
     "ios",
-    "frikiQuestions",
+    "challenges123",
     0
   ]
 }
