@@ -101,6 +101,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           413
         ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          133
+        ]
       ]
     },
     "non_ios": {}
@@ -735,11 +741,186 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 410,
       "original": "Navedi svoja 3 najbolja fizička atributa",
       "propuesta": "Navedi svoja 3 najbolja tjelesna atributa"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 0,
+      "original": "Tko će biti malo tupav/tupava?",
+      "propuesta": "Tko je najčešće malo pogubljen/pogubljena?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 5,
+      "original": "Tko se najviše folira da je influenser na društvenim mrežama?",
+      "propuesta": "Tko se najviše hvali na društvenim mrežama?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 9,
+      "original": "Tko će završiti u reality showu?",
+      "propuesta": "Tko će završiti u reality emisiji poput Big Brothera?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 17,
+      "original": "Tko će ispričati vic koji nikoga neće zabaviti?",
+      "propuesta": "Tko će ispričati vic na koji se nitko neće nasmijati?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 20,
+      "original": "Tko će reći „nisam rasista, ali...“?",
+      "propuesta": "Tko će reći „nisam rasist, ali...“?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 23,
+      "original": "Tko će i sa 70 biti zgodan/zgodna?",
+      "propuesta": "Tko će biti najzgodniji/najzgodnija sa 70 godina?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 34,
+      "original": "Tko će tijekom seksa samo ležati potpuno nepomično?",
+      "propuesta": "Tko će tijekom seksa ležati kao morska zvijezda?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 35,
+      "original": "Tko pravi najviše buke u krevetu?",
+      "propuesta": "Tko je najglasniji/najglasnija u krevetu?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 60,
+      "original": "Tko stalno upada drugima u govor?",
+      "propuesta": "Tko nikome drugome ne da doći do riječi?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 72,
+      "original": "Tko bi ponovno upotrebio kondom?",
+      "propuesta": "Tko bi ponovno upotrijebio kondom?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 74,
+      "original": "Tko pristaje na svaki izlazak?",
+      "propuesta": "Tko pristaje na svaki plan?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 78,
+      "original": "Tko će postati striper/striptizeta?",
+      "propuesta": "Tko će postati striptizer/striptizeta?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 81,
+      "original": "Tko će tijekom izlaska postati najbolji prijatelj s potpunim neznancem?",
+      "propuesta": "Tko će se tijekom izlaska sprijateljiti s potpunim neznancem?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 85,
+      "original": "Tko će pustiti kondomima da isteknu?",
+      "propuesta": "Kome će isteći rok trajanja kondoma?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 86,
+      "original": "Tko će odati tajnu?",
+      "propuesta": "Tko će slučajno odati tajnu?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 91,
+      "original": "Tko će zaboraviti rođendan drugih?",
+      "propuesta": "Tko će zaboraviti tuđe rođendane?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 100,
+      "original": "Tko je posesivan/posesivna i kontrolira partnera/partnericu?",
+      "propuesta": "Tko najviše voli sve kontrolirati?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 107,
+      "original": "Tko će biti sugar baby?",
+      "propuesta": "Tko će ući u vezu s bogatim sponzorom ili sponzoricom?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 108,
+      "original": "Tko je submisivan/submisivna tijekom seksa?",
+      "propuesta": "Tko je najvjerojatnije pokoran/pokorna tijekom seksa?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 109,
+      "original": "Tko je tajni perverznjak/perverznjakinja?",
+      "propuesta": "Tko je potajno opsjednut/opsjednuta svime?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 110,
+      "original": "Tko će preživjeti Squid Game?",
+      "propuesta": "Tko će preživjeti Igru lignje?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 111,
+      "original": "Tko će objaviti fotografiju iako su svi ostali ispali katastrofalno?",
+      "propuesta": "Tko će objaviti fotografiju na društvenim mrežama iako su svi ostali ispali katastrofalno?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 124,
+      "original": "Tko će spavati s profesorom/profesoricom da popravi rezultat na ispitu?",
+      "propuesta": "Tko će spavati s profesorom/profesoricom za bolju ocjenu?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 125,
+      "original": "Tko će imati neplaniranu trudnoću?",
+      "propuesta": "Tko će najvjerojatnije neplanirano zatrudnjeti ili nekoga oploditi?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 126,
+      "original": "Tko će imati vlastiti reality?",
+      "propuesta": "Tko će dobiti vlastitu reality emisiju?"
     }
   ],
   "siguiente": [
     "ios",
-    "quienMasProbableFrases",
+    "preferencias",
     0
   ]
 }
