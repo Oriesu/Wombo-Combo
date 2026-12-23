@@ -105,7 +105,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "quienMasProbableFrases": [
         [
           0,
-          74
+          133
         ]
       ]
     },
@@ -496,12 +496,47 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 49,
       "original": "Ki hozna magával „biztos, ami biztos” pulcsit 30 fokban is?",
       "propuesta": "Ki hozna magával „biztos, ami biztos” alapon pulcsit 30 fokban is?"
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 107,
+      "original": "Ki lenne legnagyobb eséllyel sugar baby?",
+      "propuesta": "Kit tartana el legnagyobb eséllyel egy gazdag, idősebb szerető?"
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 109,
+      "original": "Ki rejteget valamilyen furcsa mániát?",
+      "propuesta": "Ki az, aki titokban mindenen megszállottan rágódik?"
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 115,
+      "original": "Kinek van a legnagyobb dildója?",
+      "propuesta": "Kinek van a legnagyobb műpénisze?"
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 125,
+      "original": "Kinél lenne legnagyobb eséllyel nem tervezett terhesség?",
+      "propuesta": "Ki esne teherbe vagy ejtene valakit teherbe a legnagyobb eséllyel véletlenül?"
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 126,
+      "original": "Kinek lenne saját realityje?",
+      "propuesta": "Kinek lenne saját valóságshow-ja?"
     }
   ],
   "siguiente": [
     "ios",
-    "quienMasProbableFrases",
-    75
+    "preferencias",
+    0
   ]
 }
 <!-- AUDIT-END -->
