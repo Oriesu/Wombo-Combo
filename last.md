@@ -1,1 +1,1 @@
-game_data_en_FK.json
+game_data_en_KIRIBATI_NAURU.json
