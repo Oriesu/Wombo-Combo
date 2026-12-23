@@ -168,7 +168,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "verdades": [
         [
           0,
-          119
+          177
         ]
       ]
     },
@@ -1462,12 +1462,117 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 119,
       "original": "अपन माँ-बाप में से एक के दोसरा के धोखा दे करते पकड़बऽ त का करबऽ?",
       "propuesta": "अपन माँ-बाप में से एक के दोसरा के धोखा देते पकड़बऽ त का करबऽ?"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 120,
+      "original": "केहू बोले ₹10 लाख दे, नइ त तोर सबसे बड़का राज बता देब—का करबऽ?",
+      "propuesta": "केहू बोले ₹3.25 लाख दे, नइ त तोर सबसे बड़का राज बता देब—का करबऽ?"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 121,
+      "original": "पता चले तीन बच्चा होवे वाला हइ त का करबऽ?",
+      "propuesta": "पता चले एके बेर में तीन गो बच्चा होवे वाला हइ त का करबऽ?"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 123,
+      "original": "सपना नौकरी बहुत दूर मिले आउर सब छोड़के जाए के पड़े त का करबऽ?",
+      "propuesta": "सपना के नौकरी बहुत दूर मिले आउ सब छोड़के जाए के पड़े त का करबऽ?"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 124,
+      "original": "100 लोग के सामने स्ट्रिपटीज़ खातिर ₹5 लाख मिले त का करबऽ?",
+      "propuesta": "100 लोग के सामने स्ट्रिपटीज करे खातिर ₹1.6 लाख मिले त का करबऽ?"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 139,
+      "original": "खिलाड़ी सब में केकर सबसे बड़का, सबसे छोट आउर सबसे बदसूरत होवे के अनुमान हइ?",
+      "propuesta": "खिलाड़ी सब में केकर लिंग सबसे बड़का, सबसे छोट आउ सबसे बदसूरत हइ, तोरा का लगऽ हइ?"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 142,
+      "original": "1 मिलियन डॉलर खातिर पार्टनर से ब्रेकअप करबऽ?",
+      "propuesta": "₹3.25 करोड़ खातिर पार्टनर से ब्रेकअप करबऽ?"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 159,
+      "original": "हर हुकअप पर ₹100 मिले हल त अब तक का खरीद सकऽ हलऽ?",
+      "propuesta": "जेकरा-जेकरा साथ चुम्मा-चाटी कइले हउ, हर आदमी पर ₹33 मिले हल त अब का खरीद सकऽ हलऽ?"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 160,
+      "original": "तोर Guinness रिकॉर्ड हो त किस चीज के?",
+      "propuesta": "तोर गिनीज रिकॉर्ड हो त किस चीज के?"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 161,
+      "original": "तिलचट्टा खाए खातिर ₹30,000 लेबऽ? नइ त कतेक?",
+      "propuesta": "₹10,000 खातिर तिलचट्टा खइबऽ? नइ त कतेक में?"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 162,
+      "original": "तोरा एनल मिल करना पसंद हइ?",
+      "propuesta": "तोरा अपन गांड़ में सेक्स करवाना पसंद हइ?"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 164,
+      "original": "कभी स्कूल/कॉलेज से निलंबित कि निकालल भइलऽ हउ?",
+      "propuesta": "कभी स्कूल से निकालल भइलऽ हउ?"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 167,
+      "original": "एक्स के फोटो देखके हस्तमैथुन कर कइले हउ?",
+      "propuesta": "एक्स के फोटो देखके हस्तमैथुन कइले हउ?"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 172,
+      "original": "---- के चेहरा टैटू करावे खातिर ₹50 लाख लेबऽ?",
+      "propuesta": "₹16 लाख खातिर अपन देह पर ---- के चेहरा के टैटू बनवइबऽ?"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 174,
+      "original": "अपन लिंग के केहू के साथ सेक्स करबऽ?",
+      "propuesta": "अपन जइसन लिंग वाला केहू के साथ सेक्स करबऽ?"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 176,
+      "original": "पार्टी में के पहिले सुततइ, के शराब जहर चढ़ना तक पी लेतइ आउर के मेजबान के साथ सेक्स करतइ?",
+      "propuesta": "सब पार्टी में गेलऽ: के पहिले सुततइ, के दारू पीके कोमा में चल जइतइ आउ के पार्टी करे वाला के साथ सेक्स करतइ?"
     }
   ],
   "siguiente": [
     "ios",
-    "verdades",
-    120
+    "retos",
+    0
   ]
 }
 <!-- AUDIT-END -->
