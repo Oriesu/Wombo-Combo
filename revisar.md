@@ -168,7 +168,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "verdades": [
         [
           0,
-          119
+          177
         ]
       ]
     },
@@ -1308,12 +1308,89 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 111,
       "original": "Ko darītu, ja uzzinātu, ka patīc savam priekšniekam?",
       "propuesta": "Ko darītu, ja uzzinātu, ka tavs priekšnieks ir tevī ieķēries?"
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "verdades",
+      "indice": 120,
+      "original": "Ko darītu, ja tevi šantažētu: samaksā 10 000 € vai tava lielākā slepenība kļūs publiska?",
+      "propuesta": "Ko darītu, ja tevi šantažētu: samaksā 9000 € vai tavs lielākais noslēpums kļūs publisks?"
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "verdades",
+      "indice": 124,
+      "original": "Ko darītu, ja tev piedāvātu 5 000 € par striptīzu 100 cilvēku priekšā?",
+      "propuesta": "Ko darītu, ja tev piedāvātu 4500 € par striptīzu 100 cilvēku priekšā?"
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "verdades",
+      "indice": 133,
+      "original": "---- izvēlas starp divām nelaimēm: beigt katru teikumu ar rupjību vai atraugāties katra teikuma vidū. Ko, tavuprāt, šis cilvēks izvēlēsies?",
+      "propuesta": "Kam ---- dotu priekšroku: beigt katru teikumu ar apvainojumu vai katrā teikumā atraudzīties?"
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "verdades",
+      "indice": 142,
+      "original": "Vai izšķirtos ar partneri par 1 000 000 dolāru?",
+      "propuesta": "Vai izšķirtos ar partneri par 900 000 €?"
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "verdades",
+      "indice": 150,
+      "original": "Ja uz 3 dienām dotos uz vientuļu salu, kuru spēlētāju ņemtu līdzi?",
+      "propuesta": "Ja uz 3 dienām iestrēgtu uz vientuļas salas, kuru spēlētāju ņemtu līdzi?"
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "verdades",
+      "indice": 159,
+      "original": "Ja par katru cilvēku, ar kuru tev ir gadījies kārtīgi bučoties, saņemtu 1 €, ko tu šobrīd varētu nopirkt?",
+      "propuesta": "Ja par katru cilvēku, ar kuru tev ir gadījies kārtīgi bučoties, saņemtu 90 centus, ko tu šobrīd varētu nopirkt?"
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "verdades",
+      "indice": 161,
+      "original": "Vai par 300 € apēstu prusaku? Par kādu summu tu to izdarītu?",
+      "propuesta": "Vai par 270 € apēstu prusaku? Par kādu summu tu to izdarītu?"
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "verdades",
+      "indice": 164,
+      "original": "Vai tevi kādreiz uz laiku ir izmetuši no skolas vai augstskolas?",
+      "propuesta": "Vai tevi kādreiz ir izslēguši no skolas?"
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "verdades",
+      "indice": 166,
+      "original": "Vai esi kādreiz kaut ko iebāzis sev anālajā atverē?",
+      "propuesta": "Vai esi kādreiz kaut ko sev iebāzis dirsā?"
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "verdades",
+      "indice": 172,
+      "original": "---- pozē tava tetovējuma skicei. Vai uztetovētu šī cilvēka seju sev par 50 000 €?",
+      "propuesta": "Vai par 45 000 € uztetovētu sev ---- seju?"
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "verdades",
+      "indice": 176,
+      "original": "Jūs ejat dzert: kurš aizmieg pirmais, kurš dabū saindēšanos ar alkoholu un kurš pārgulēs ar mājas saimnieku?",
+      "propuesta": "Jūs ejat uz ballīti: kurš aizmieg pirmais, kurš nonāk alkohola komā un kurš pārgulēs ar ballītes rīkotāju?"
     }
   ],
   "siguiente": [
     "ios",
-    "verdades",
-    120
+    "retos",
+    0
   ]
 }
 <!-- AUDIT-END -->
