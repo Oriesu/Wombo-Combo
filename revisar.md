@@ -104,7 +104,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          279
+          413
         ]
       ]
     },
@@ -355,12 +355,96 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 271,
       "original": "Di' 3 nomi da maranza",
       "propuesta": "Di' 3 nomi che ti fanno pensare a un tamarro o a una tamarra"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "challenges123",
+      "indice": 282,
+      "original": "Di' 3 motivi per avere una bambola gonfiabile",
+      "propuesta": "Di' 3 motivi per avere una bambola erotica gonfiabile"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "challenges123",
+      "indice": 295,
+      "original": "Elenca le 3 cose più grandi che ti sei mai messo/a in bocca",
+      "propuesta": "Elenca le 3 cose più grandi che tu abbia mai mangiato"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "challenges123",
+      "indice": 301,
+      "original": "Immagina 3 scherzi terribili da fare al tuo coinquilino/a",
+      "propuesta": "Immagina 3 scherzi terribili da fare al tuo coinquilino o alla tua coinquilina"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "challenges123",
+      "indice": 339,
+      "original": "Di' 3 cose che puoi fare contemporaneamente al sesso",
+      "propuesta": "Di' 3 cose che puoi fare mentre fai sesso"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "challenges123",
+      "indice": 340,
+      "original": "Di' 3 cose che fai quando ti accorgi che non entra",
+      "propuesta": "Di' 3 cose che fai quando ti accorgi che è molto stretto"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "challenges123",
+      "indice": 360,
+      "original": "Di' 3 modi facili per far incazzare il partner o un amico/a",
+      "propuesta": "Di' 3 modi facili per far incazzare il partner o un amico o un'amica"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "challenges123",
+      "indice": 378,
+      "original": "Di' 3 reality in lingua italiana che difenderesti dicendo che 'non sono poi così trash'",
+      "propuesta": "Di' 3 reality che difenderesti dicendo che 'non sono poi così trash'"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "challenges123",
+      "indice": 384,
+      "original": "Di' 3 motivi per rifiutare un threesome",
+      "propuesta": "Di' 3 motivi per rifiutare un rapporto a tre"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "challenges123",
+      "indice": 388,
+      "original": "Di' 3 motivi per cui dovresti andare a letto con la madre di un tuo amico/a",
+      "propuesta": "Di' 3 motivi per cui dovresti andare a letto con la madre di un tuo amico o di una tua amica"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "challenges123",
+      "indice": 391,
+      "original": "Di' 3 re d'Italia",
+      "propuesta": "Di' 3 re o regine di Paesi diversi"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "challenges123",
+      "indice": 398,
+      "original": "Di' 3 tipi di messaggi che ricevi, leggi e lasci in visualizzato",
+      "propuesta": "Di' 3 tipi di messaggi che ricevi, leggi e a cui non rispondi"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "challenges123",
+      "indice": 400,
+      "original": "Di' 3 vantaggi di andare a letto con il tuo migliore amico/a",
+      "propuesta": "Di' 3 vantaggi di andare a letto con il tuo migliore amico o la tua migliore amica"
     }
   ],
   "siguiente": [
     "ios",
-    "challenges123",
-    280
+    "quienMasProbableFrases",
+    0
   ]
 }
 <!-- AUDIT-END -->
