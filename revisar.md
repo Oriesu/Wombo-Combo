@@ -151,6 +151,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           179
         ]
+      ],
+      "retos": [
+        [
+          0,
+          79
+        ]
       ]
     },
     "non_ios": {
@@ -3816,12 +3822,292 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 178,
       "original": "Ka kele party su li: nuu ɓe a sleep first, nuu ɓe alcohol poisoning gɛ, da nuu ɓe a sex kɛ host da?",
       "propuesta": "Ka kele party su li: nuu ɓe a nyii file, nuu ɓe alcohol coma gɛ, da nuu ɓe a sex kɛ host da?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "retos",
+      "indice": 1,
+      "original": "---- place tɔŋ da ---- position tɔŋ. Nɔ place da position tɔnɔ ma turn 1, clothes da decoration ɓe gbɛtɛ-ŋai decide ma",
+      "propuesta": "---- place tɔŋ da ---- position tɔŋ. Nɔ place da position tɔnɔ ma turn 1, seye da decoration ɓe gbɛtɛ-ŋai decide ma"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "retos",
+      "indice": 2,
+      "original": "---- question tɔnɔ bɔ low e woli su. Answer kpɔ bɔ. Nuu ɓe a bɔ question kɔlɔŋ, a seye tɔnɔ gɔ; e question bɔ low a pɔɔ.",
+      "propuesta": "---- marê-kɛ e wóli su. Fâa kpɔ bɔ nɔ nuu kɛlee a maŋ. Nuu ɓe a bɔ marê kɔlɔŋ, a seye tɔnɔ gɔ; e marê bɔ low a pɔɔ."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "retos",
+      "indice": 6,
+      "original": "----, ----, ----, ---- da ---- kele edible mɛni tɔnɔ gɛ. Mixture-ŋai ɓe dí kɛ e lɛɛ li loo kpele.",
+      "propuesta": "----, ----, ----, ---- da ---- kele mii-sɛŋ tɔnɔ gɛ. Mixture-ŋai ɓe dí kɛ e lɛɛ mii loo kpele."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "retos",
+      "indice": 8,
+      "original": "Nuu gbɛtɛ-ŋai bag loo backpack mu mɛni 5 tɔŋ; dí kɔlɔŋ. E ma cɛɛ, e head wɔ back ma tap kele.",
+      "propuesta": "Nuu gbɛtɛ-ŋai bɔrɔ loo backpack mu mɛni 5 tɔŋ; dí kɔlɔŋ. E ma cɛɛ, e ŋwuŋ wɔ pôlu ma tap kele."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "retos",
+      "indice": 10,
+      "original": "Player kele wɔ shoe size kɔlɔŋ. Shoe ɓe e cɛɛ kɛtɛ, a maa-gba.",
+      "propuesta": "Player kele wɔ kɔɔ-na kɔlɔ size kɔlɔŋ. Kɔɔ-na kɔlɔ ɓe e cɛɛ kɛtɛ, a maa-gba."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "retos",
+      "indice": 13,
+      "original": "Nuu ɓe group tɔŋ wɔ butt ma tap kɛ",
+      "propuesta": "Nuu ɓe group tɔŋ wɔ kpála ma tap kɛ"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "retos",
+      "indice": 17,
+      "original": "Afro song tɔnɔ ma mala kɛ ---- da.",
+      "propuesta": "Tango mala kɛ ---- da."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "retos",
+      "indice": 19,
+      "original": "nyai 2 sips kpele nɔ e fe yee-ŋai zã, glass su.",
+      "propuesta": "Nyai 2 sips kpele nɔ e fe yee-ŋai zã, kɔpu su."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "retos",
+      "indice": 28,
+      "original": "Player kele woo tɔnɔ tɔŋ. Nuu tɔnɔ ma send message ɓe woo-ŋai kele a su",
+      "propuesta": "Player kele woo tɔnɔ tɔŋ. Nuu tɔnɔ ma tɛɛ wèlêê ɓe woo-ŋai kele a su."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "retos",
+      "indice": 30,
+      "original": "Nuu gbɛtɛ kele e kpete yaa ɓe dí tɔŋ ma slap tɔnɔ, loo squat tɔnɔ kɛ player kele pɔɔ.",
+      "propuesta": "Player gbɛtɛ kele lɛɛ e kpono part ɓe dí tɔŋ ma slap tɔnɔ kɛ, loo e lɛɛ squat tɔnɔ kɛ player gbɛtɛ kele pɔɔ."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "retos",
+      "indice": 32,
+      "original": "E main messaging profile-photo change photo ɓe gbɛtɛ-ŋai tɔŋ ma nɔ party gbɛli",
+      "propuesta": "WhatsApp profile-photo change photo ɓe gbɛtɛ-ŋai tɔŋ ma nɔ kpíni gbɛli."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "retos",
+      "indice": 34,
+      "original": "Opera song kɛ",
+      "propuesta": "Opera wúle too"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "retos",
+      "indice": 35,
+      "original": "Child wele tɔnɔ wele loud kɛtɛ",
+      "propuesta": "Lôlon wɔ wúle tɔnɔ too loud kɛtɛ"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "retos",
+      "indice": 37,
+      "original": "Instagram open, first photo ɓe e gɛ a mu comment « Ouf, HOT kpɔ ».",
+      "propuesta": "Instagram open, file photo ɓe e gɛ a mu comment « Ouf, HOT kpɔ »."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "retos",
+      "indice": 39,
+      "original": "Ice cube ɲa e pɛli taa e mouth su test",
+      "propuesta": "Ice cube ɲa e pɛli taa e la su test"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "retos",
+      "indice": 40,
+      "original": "Eyes kolo, player ɓe gbɛtɛ-ŋai tɔŋ wɔ butt ma taa da guess nuu ɓe;",
+      "propuesta": "E ɲɛɛ kolo, player ɓe gbɛtɛ-ŋai tɔŋ wɔ kpála ma taa da guess nuu ɓe."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "retos",
+      "indice": 41,
+      "original": "Random story tɔnɔ answer mɛni ɓe group decide ma",
+      "propuesta": "Random kwèlèŋ tɔnɔ fâa mɛni ɓe group decide ma"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "retos",
+      "indice": 42,
+      "original": "Siŋ girl tɔnɔ bɔ toilet su li, a carry e back ma nɔ toilet da pulu taa",
+      "propuesta": "Siŋ girl tɔnɔ bɔ kpó-pɛrɛ su li, a carry e pôlu ma nɔ kpó-pɛrɛ da pulu taa."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "retos",
+      "indice": 46,
+      "original": "Nuu ɓe a kaa e right ya ma secret tɔnɔ bɔ; a ma pɛli, nuu ɓe a kaa e left ya wɔ secret.",
+      "propuesta": "Nuu ɓe a kaa e laa mii-yée mei-pere ya ma secret tɔnɔ bɔ; a ma pɛli, nuu ɓe a kaa e kɔɔ-yée-mei-pere ya wɔ secret."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "retos",
+      "indice": 47,
+      "original": "E maa wɔ story tɔnɔ bɔ. Nuu gbɛtɛ-ŋai decide a tɛŋ loo lie. Dí ɓuri ma a kɔlɔŋ, dí pɛli question e ma tɔŋ. Otherwise e pɛli question tɔnɔ skip kɛ.",
+      "propuesta": "E maa wɔ kwèlèŋ tɔnɔ bɔ. Nuu gbɛtɛ-ŋai decide a tɛŋ loo lie. Dí ɓuri ma a kɔlɔŋ, dí pɛli marê-kɛ e ma. Otherwise e pɛli marê tɔnɔ skip kɛ."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "retos",
+      "indice": 49,
+      "original": "E self rotate #### siŋ, pulu run #### meter.",
+      "propuesta": "E kpɔɔ rotate #### siŋ, pulu run #### meter."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "retos",
+      "indice": 50,
+      "original": "Lecture tɛɛ e friend-ŋai ma nɔ clitoris gɛ.",
+      "propuesta": "Lecture tɛɛ e wɔ barâa ma nɔ clitoris gɛ."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "retos",
+      "indice": 52,
+      "original": "Player ɓe a kaa e right ya wɔ yee kolo nɔ e next turn.",
+      "propuesta": "Player ɓe a kaa e laa mii-yée mei-pere ya wɔ yee kolo nɔ e next turn, nɔ a fe lose."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "retos",
+      "indice": 53,
+      "original": "Table ya e gbo tɔnɔ ma leap. E ma fail, tɔɔ a ma nɔ game gbɛli.",
+      "propuesta": "Têebele ya e kɔɔ tɔnɔ ma leap. E ma fail, tɔɔ a ma nɔ pèle gbɛli."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "retos",
+      "indice": 55,
+      "original": "Massage second 15 tɛɛ player first ɓe a top gɔ. Nuu gbi ma fe, e self wɔ top gɔ.",
+      "propuesta": "Massage second 15 tɛɛ player file ɓe a yêke gɔ. Nuu gbi ma fe, e kpɔɔ wɔ yêke gɔ."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "retos",
+      "indice": 56,
+      "original": "Same gender abe e da nuu kele small kiss tɛɛ",
+      "propuesta": "Same gender abe e da nuu kele kuro-te kiss tɛɛ"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "retos",
+      "indice": 57,
+      "original": "Different gender nuu kele small kiss tɛɛ",
+      "propuesta": "Different gender nuu kele kuro-te kiss tɛɛ"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "retos",
+      "indice": 58,
+      "original": "E self rotate second 10",
+      "propuesta": "E kpɔɔ rotate second 10"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "retos",
+      "indice": 59,
+      "original": "Instagram ma first non-celebrity ɓe e gɛ a ma like 5 tɛɛ",
+      "propuesta": "Instagram ma file non-celebrity ɓe e gɛ a ma like 5 tɛɛ"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "retos",
+      "indice": 61,
+      "original": "Oldest player small kiss tɛɛ.",
+      "propuesta": "Oldest player kuro-te kiss tɛɛ."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "retos",
+      "indice": 62,
+      "original": "Stand, e yee tɔnɔ taa e knee mu da try e nose ma taa. Hold second 6.",
+      "propuesta": "Stand, e yee tɔnɔ taa e ŋwúngbe mu da e nose ma taa. Hold second 6."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "retos",
+      "indice": 63,
+      "original": "« kayak » spell backward. E ma fail, nyai glass kɛtɛ kpele; e ma win, nyai glass kɛtɛ kpele.",
+      "propuesta": "«kayak» spell backward. E ma fail, nyai kɔpu kɛtɛ kpele; e ma win, nyai kɔpu kɛtɛ kpele."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "retos",
+      "indice": 65,
+      "original": "E main messaging first private chat su love declare, family da group fe count",
+      "propuesta": "WhatsApp file private chat su love declare, family da group fe count."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "retos",
+      "indice": 66,
+      "original": "Lɛɛ ---- a yee-gbua tɔnɔ tɔŋ e woli su.",
+      "propuesta": "Lɛɛ ---- a yee-gbua tɔnɔ tɔŋ e wóli su."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "retos",
+      "indice": 67,
+      "original": "Lɛɛ ---- story post e Instagram ma. A nɔ online nɔ game gbɛli.",
+      "propuesta": "Lɛɛ ---- kwèlèŋ post e Instagram ma. A nɔ online nɔ pèle gbɛli."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "retos",
+      "indice": 69,
+      "original": "Lɛɛ ---- cold-nyai glass pour e maa ma.",
+      "propuesta": "Lɛɛ ---- cold-nyai kɔpu pour e maa ma."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "retos",
+      "indice": 71,
+      "original": "Lɛɛ nuu lipstick ma woo write e forehead ma. A nɔ a ma nɔ game gbɛli",
+      "propuesta": "Lɛɛ nuu lipstick ma woo pɔye e forehead ma. A nɔ a ma nɔ pèle gbɛli."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "retos",
+      "indice": 72,
+      "original": "Lɛɛ nuu egg break e head ma",
+      "propuesta": "Lɛɛ nuu egg yale e ŋwuŋ ma."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "retos",
+      "indice": 77,
+      "original": "E first laa spell backward. E ma wrong, start again.",
+      "propuesta": "E laa spell pôlu-pere. E ma wrong, pɛle again."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "retos",
+      "indice": 78,
+      "original": "Challenge ---- nɔ a shout « HELLOOOOO! » nɔ a pɛli. Nuu ɓe a stop first loses.",
+      "propuesta": "Challenge ---- nɔ a shout « HELLOOOOO! » nɔ a pɛli. Nuu ɓe a stop file loses."
     }
   ],
   "siguiente": [
     "ios",
     "retos",
-    0
+    80
   ]
 }
 <!-- AUDIT-END -->
