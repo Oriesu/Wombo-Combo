@@ -126,7 +126,14 @@ No quedan dudas específicas documentadas que requieran una entrada independient
         ]
       ]
     },
-    "non_ios": {}
+    "non_ios": {
+      "frikiQuestions": [
+        [
+          0,
+          22
+        ]
+      ]
+    }
   },
   "cambios": [
     {
@@ -238,6 +245,125 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "ruta": "ios/game_data_kok.json",
       "lista": "frikiQuestions",
       "indice": 21,
+      "original": "पाळीपाळीन चित्रपटांतल्या villains ची नांवां सांगात",
+      "propuesta": "पाळीपाळीन चित्रपटांतल्या खलनायकांचीं नांवां सांगात"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "frikiQuestions",
+      "indice": 0,
+      "original": "पाळीपाळीन anime ची नांवां सांगात",
+      "propuesta": "पाळीपाळीन अॅनिमेचीं नांवां सांगात"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "frikiQuestions",
+      "indice": 4,
+      "original": "पाळीपाळीन नशेचे वा hangover चे परिणाम सांगात",
+      "propuesta": "पाळीपाळीन दारूच्या नशेचे वा हँगओव्हराचे परिणाम सांगात"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "frikiQuestions",
+      "indice": 5,
+      "original": "पाळीपाळीन प्रसिद्ध advertising slogans सांगात",
+      "propuesta": "पाळीपाळीन जाहिरातींचीं प्रसिद्ध घोषवाक्यां सांगात"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "frikiQuestions",
+      "indice": 7,
+      "original": "पाळीपाळीन भायर वचपाचो plan cancel करपाची कारणां सांगात",
+      "propuesta": "पाळीपाळीन भायर वचपाचो बेत रद्द करपाचीं निमित्तां सांगात"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "frikiQuestions",
+      "indice": 8,
+      "original": "पाळीपाळीन प्रसिद्ध कोंकणी चित्रपट, नाटकां वा web series मधले iconic dialogues सांगात",
+      "propuesta": "पाळीपाळीन प्रसिद्ध कोंकणी चित्रपट, नाटकां वा वेब सिरीजांतले यादगार संवाद सांगात"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "frikiQuestions",
+      "indice": 10,
+      "original": "पाळीपाळीन musical instruments ची नांवां सांगात",
+      "propuesta": "पाळीपाळीन संगीत वाद्यांचीं नांवां सांगात"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "frikiQuestions",
+      "indice": 11,
+      "original": "पाळीपाळीन board games ची नांवां सांगात",
+      "propuesta": "पाळीपाळीन बोर्ड गेमांचीं नांवां सांगात"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "frikiQuestions",
+      "indice": 12,
+      "original": "पाळीपाळीन दारूच्या brands ची नांवां सांगात",
+      "propuesta": "पाळीपाळीन दारूच्या ब्रँडांचीं नांवां सांगात"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "frikiQuestions",
+      "indice": 13,
+      "original": "पाळीपाळीन bedांत वापरूंक येवपी वस्तू सांगात",
+      "propuesta": "पाळीपाळीन खाटेर वापरूंक येवपी वस्तू सांगात"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "frikiQuestions",
+      "indice": 15,
+      "original": "alphabetाच्या क्रमांत देशांची नांवां पाळीपाळीन सांगात",
+      "propuesta": "पाळीपाळीन वर्णमाळेच्या क्रमांत देशांचीं नांवां सांगात"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "frikiQuestions",
+      "indice": 16,
+      "original": "पाळीपाळीन «The Simpsons» मधल्या characters ची नांवां सांगात",
+      "propuesta": "पाळीपाळीन «The Simpsons» मधल्या पात्रांचीं नांवां सांगात"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "frikiQuestions",
+      "indice": 17,
+      "original": "पाळीपाळीन आशियांतले traditional dishes सांगात",
+      "propuesta": "पाळीपाळीन आशियांतले पारंपरिक पदार्थ सांगात"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "frikiQuestions",
+      "indice": 18,
+      "original": "पाळीपाळीन Kamasutra मधल्या positions ची नांवां सांगात",
+      "propuesta": "पाळीपाळीन कामसूत्रांतल्या आसनांचीं नांवां सांगात"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "frikiQuestions",
+      "indice": 19,
+      "original": "पाळीपाळीन video game series ची नांवां सांगात",
+      "propuesta": "पाळीपाळीन व्हिडिओ गेम सिरीजांचीं नांवां सांगात"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "frikiQuestions",
+      "indice": 20,
+      "original": "पाळीपाळीन «पिवप» ह्या खातीर वेगवेगळे उतर वा slang सांगात",
+      "propuesta": "पाळीपाळीन «पिवप» ह्या अर्थाचीं उतरां वा बोलींतले वाक्प्रचार सांगात"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "frikiQuestions",
+      "indice": 21,
+      "original": "पाळीपाळीन superheroes ची नांवां सांगात",
+      "propuesta": "पाळीपाळीन सुपरहीरोंचीं नांवां सांगात"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "frikiQuestions",
+      "indice": 22,
       "original": "पाळीपाळीन चित्रपटांतल्या villains ची नांवां सांगात",
       "propuesta": "पाळीपाळीन चित्रपटांतल्या खलनायकांचीं नांवां सांगात"
     }
