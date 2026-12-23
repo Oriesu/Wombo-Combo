@@ -99,7 +99,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          249
+          339
         ]
       ]
     },
@@ -399,12 +399,82 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 247,
       "original": "לציין 3 דברים שאפשר לנשוך",
       "propuesta": "לציין 3 דברים שאפשר לחתוך"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 269,
+      "original": "לציין שמות של 3 ימים בעולם",
+      "propuesta": "לציין שמות של 3 ימים על פני כדור הארץ"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 271,
+      "original": "לציין 3 שמות סטריאוטיפיים של ילדת עשירים שחיה על מסיבות",
+      "propuesta": "לציין 3 שמות סטריאוטיפיים של בחורים או בחורות שחיים על מסיבות ופוזה"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 276,
+      "original": "לציין 3 בעיות בזוגיות עם נימפומנית/ק",
+      "propuesta": "לציין 3 בעיות בזוגיות עם מישהו שמכור לסקס"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 295,
+      "original": "לציין 3 דברים הכי גדולים שהכנסת לפה עד היום",
+      "propuesta": "לציין את 3 הדברים הכי גדולים שאכלת אי פעם"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 297,
+      "original": "דמיין/י 3 דברים שעדיין תוכל/י לעשות בגיל 70",
+      "propuesta": "לדמיין 3 דברים שעדיין תוכל/י לעשות בגיל 70"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 298,
+      "original": "לדמיין 3 דברים שיקרו אחרי שנה בלי סקס",
+      "propuesta": "לדמיין 3 דברים שיכולים לקרות אחרי שנה בלי סקס"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 310,
+      "original": "לציין 3 שימושים לכפית חוץ מלאכול איתה",
+      "propuesta": "לציין 3 שימושים לכף חוץ מלאכול איתה"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 318,
+      "original": "לציין 3 מקומות שאפשר לטבול בהם מברשת",
+      "propuesta": "לציין 3 המצאות שהעולם זקוק להן בדחיפות"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 319,
+      "original": "לציין 3 מקומות שאפשר להירטב בהם",
+      "propuesta": "לציין 3 מקומות שאפשר להרטיב בהם את הזין"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 334,
+      "original": "לציין 3 יתרונות של גולדן שאוור",
+      "propuesta": "לציין 3 יתרונות של להשתין על מישהו כחלק מסקס"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    250
+    340
   ]
 }
 <!-- AUDIT-END -->
