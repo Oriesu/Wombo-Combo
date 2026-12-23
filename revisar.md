@@ -202,7 +202,14 @@ No quedan dudas específicas documentadas que requieran una entrada independient
         ]
       ]
     },
-    "non_ios": {}
+    "non_ios": {
+      "rules": [
+        [
+          0,
+          32
+        ]
+      ]
+    }
   },
   "cambios": [
     {
@@ -2528,11 +2535,53 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 255,
       "original": "Salami",
       "propuesta": "Pikantā čorizo desa"
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "rules",
+      "indice": 0,
+      "original": "No šī brīža tavs vārds ir “Katastrofa”. Kurš tevi tā nenosauc, par necieņu izdzer 1 malku.",
+      "propuesta": "No šī brīža tavs vārds ir «Idiots». Kurš tevi tā nenosauc, par necieņu izdzer 1 malku."
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "rules",
+      "indice": 1,
+      "original": "Tagad tu atbildi par flirtu kompānijā. Piemiedz kādam ar aci, un šim cilvēkam tev jāizsaka kompliments. Ja neizsaka, izdzer 1 malku.",
+      "propuesta": "Tagad tu esi kompānijas pavedinātājs. Piemiedz kādam ar aci, un šim cilvēkam tev jāizsaka kompliments. Ja neizsaka, izdzer 1 malku."
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "rules",
+      "indice": 13,
+      "original": "Tev ir kompānijas īpašais dzeršanas pienākums: katru reizi, kad pienāk tava kārta, izdzer 1 malku un piešķir 1 malku kādam citam.",
+      "propuesta": "Tu esi kompānijas oficiālais dzērājs: katru reizi, kad pienāk tava kārta, izdzer 1 malku un piešķir 1 malku kādam citam."
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "rules",
+      "indice": 21,
+      "original": "Šovakar žēlastības nebūs: visi izdzer 3 malkus.",
+      "propuesta": "Neliešiem miera nebūs: visi izdzer 3 malkus."
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "rules",
+      "indice": 24,
+      "original": "Ja šovakar apritē ir zālīte, nākamās 2 kārtas malki pārvēršas par dūmiem. Ja zālītes nav vai kāds nesmēķē, malku skaits vienkārši dubultojas ☺️",
+      "propuesta": "Ja šovakar apritē ir zālīte, nākamās 2 kārtas malki pārvēršas par dūmiem. Ja zālītes nav vai spēlētājs nesmēķē, malku skaits vienkārši dubultojas ☺️"
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "rules",
+      "indice": 32,
+      "original": "Divreiz spēles laikā vari likt citam spēlētājam izpildīt uzdevumu tavā vietā. Vienreiz spēles laikā tev jāizpilda uzdevums cita spēlētāja vietā. Ja spēle beidzas un tu to neesi izdarījis, pārējie var atriebties",
+      "propuesta": "Divreiz spēles laikā vari likt citam spēlētājam izpildīt uzdevumu tavā vietā. Vienreiz spēles laikā tev jāizpilda cita spēlētāja uzdevums. Ja spēle beidzas un tu to vēl neesi izdarījis, pārējie var tev atriebties."
     }
   ],
   "siguiente": [
     "non_ios",
-    "rules",
+    "frikiQuestions",
     0
   ]
 }
