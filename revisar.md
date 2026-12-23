@@ -154,7 +154,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "quienMasProbableFrases": [
         [
           0,
-          69
+          133
         ]
       ]
     },
@@ -2946,12 +2946,145 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 64,
       "original": "Nganyi udi mua kubala nansha umue kupita bakuabu?",
       "propuesta": "Nganyi udi mua kuikala kayi mua kusela anyi kuselama nansha musangu umue to?"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 72,
+      "original": "Nganyi udi mua kuenzesha capote umue musangu ibidi kupita bakuabu?",
+      "propuesta": "Nganyi udi mua kuenzesha capote umue misangu ibidi kupita bakuabu?"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 75,
+      "original": "Nganyi udi mua kushintulula dina ne kuya kushikama na buloba mukuabu kupita bakuabu?",
+      "propuesta": "Nganyi udi mua kushintulula dîna diende ne kusomba mu ditunga dikuabu kupita bakuabu?"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 76,
+      "original": "Nganyi udi mua kubala kumpala kupita bakuabu?",
+      "propuesta": "Nganyi udi mua kusela anyi kuselama kumpala kua bakuabu?"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 81,
+      "original": "Nganyi udi mua kufika mulunda wa muntu mmumanye to na bufuku ya soirée kupita bakuabu?",
+      "propuesta": "Nganyi udi mua kuikala mulunda wa muntu udiye kayi mumanye to mu butuku bua fête?"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 85,
+      "original": "Nganyi udi mua kulekela ba capotes nende yajika date kupita bakuabu?",
+      "propuesta": "Nganyi udi mua kulekela ba capotes bende kupita date ya expiration?"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 86,
+      "original": "Nganyi udi mua kubimisa secret na kupanga kumanya kupita bakuabu?",
+      "propuesta": "Nganyi udi mua kuamba bualu busokoka kayi mumanye to?"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 96,
+      "original": "Nganyi udi mua kuteka pet ne kuitaba to ete tshidi yeye kupita bakuabu?",
+      "propuesta": "Nganyi udi mua kwela musha ne kubenga kwitaba ne: ngwende?"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 97,
+      "original": "Nganyi udi mua kupingamu nzubu kumpala lelu kupita bakuabu?",
+      "propuesta": "Nganyi udi mua kupingana ku nzubu kumpala kua bakuabu lelu?"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 102,
+      "original": "Nganyi udi mua kwikala premier na kukuata bana kupita bakuabu?",
+      "propuesta": "Nganyi udi mua kuikala ne bana kumpala kua bakuabu?"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 104,
+      "original": "Nganyi udi mua kubatelama na argent ya partenaire nende kupita bakuabu?",
+      "propuesta": "Nganyi udi mua kusomba ne makuta a partenaire wende kupita bakuabu?"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 110,
+      "original": "Nganyi udi mua kubika na Squid Game kupita bakuabu?",
+      "propuesta": "Nganyi udi mua kupanda mu «Squid Game» kupita bakuabu?"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 112,
+      "original": "Nganyi udi mua kupesha baledi bende kanda bualu udi apa lelu na bufuku kupita bakuabu?",
+      "propuesta": "Nganyi udi mua kunyokibua kudi baledi bende bualu udi apa lelu butuku?"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 113,
+      "original": "Nganyi udi mua kukuata poso ibidi kumpala ya kuzongisela wewe message kupita bakuabu?",
+      "propuesta": "Nganyi udi mua kupitshisha milungu ibidi kumpala kua kukuandamuna message?"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 115,
+      "original": "Nganyi udi mua kwikala na dildo tshinene kupita kupita bakuabu?",
+      "propuesta": "Nganyi udi mua kwikala na dildo tshinene kupita bakuabu?"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 119,
+      "original": "Nganyi udi mua kwikala na matshi ya muimpe kupita kupita bakuabu?",
+      "propuesta": "Nganyi udi mua kuikala ne matako mimpe kupita bakuabu?"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 121,
+      "original": "Nganyi udi mua kwikala na goût ya musique ya bibi kupita kupita bakuabu?",
+      "propuesta": "Nganyi udi mua kwikala na goût ya musique ya bibi kupita bakuabu?"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 125,
+      "original": "Nganyi udi mua kukuata grossesse eu alingaki to kupita bakuabu?",
+      "propuesta": "Nganyi udi mua kuikala ne difu divuaye kayi musue to, anyi kupesha muntu difu kayi mulongolole to?"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 128,
+      "original": "Nganyi udi mua kujika lelu na bufuku udi kusanza kupita bakuabu?",
+      "propuesta": "Nganyi udi mua kumana butuku bua lelu usanza?"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 133,
+      "original": "Nganyi udi mua kuzongana na ex nende kupita bakuabu?",
+      "propuesta": "Nganyi udi mua kupingana kudi ex wende kupita bakuabu?"
     }
   ],
   "siguiente": [
     "ios",
-    "quienMasProbableFrases",
-    70
+    "preferencias",
+    0
   ]
 }
 <!-- AUDIT-END -->
