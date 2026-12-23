@@ -123,7 +123,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          79
+          159
         ]
       ]
     },
@@ -850,12 +850,68 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 76,
       "original": "Hagyj kitépni néhány szőrszálat a karodból.",
       "propuesta": "Hagyd, hogy kitépjenek néhány szőrszálat a karodból."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "retos",
+      "indice": 92,
+      "original": "A következő két körben mozogj és beszélj lassított felvételben.",
+      "propuesta": "A következő két körben mozogj és beszélj úgy, mintha lassított felvételen lennél."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "retos",
+      "indice": 93,
+      "original": "Egy körön át ---- és te ölelkezzetek folyamatosan.",
+      "propuesta": "Egy körön át ---- és te maradjatok egymás karjaiban."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "retos",
+      "indice": 109,
+      "original": "A jobb oldali játékos mondjon egy számot, a bal oldali egy betűt. A kontaktjaidban keresd meg a betűt, lépj le annyi találatot, amennyi a szám, és írd neki: „Egyedül vagyok otthon. Átjössz?”",
+      "propuesta": "A jobb oldali játékos mondjon egy számot, a bal oldali egy betűt. Keresd meg a névjegyzékedben az adott betűt, számolj le annyi nevet, ahányat mondtak, és írj annak az embernek: „Egyedül vagyok otthon. Átjössz?”"
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "retos",
+      "indice": 121,
+      "original": "Írj a WhatsAppod harmadik emberének, hogy szexelnétek-e.",
+      "propuesta": "Írj a WhatsApp beszélgetéslistáján szereplő harmadik embernek, hogy szexelnétek-e."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "retos",
+      "indice": 128,
+      "original": "Írd meg az exednek: „Chlamydiám van”.",
+      "propuesta": "Írd meg az exednek: „Klamídiám van”."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "retos",
+      "indice": 137,
+      "original": "Csinálj #### burpee-t.",
+      "propuesta": "Csinálj #### négyütemű fekvőtámaszt."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "retos",
+      "indice": 150,
+      "original": "10 másodpercig imitálj kézimunkát az első tárggyal, amit megtalálsz.",
+      "propuesta": "10 másodpercig imitáld a maszturbálást az első tárggyal, amit megtalálsz."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "retos",
+      "indice": 154,
+      "original": "Készíts magadról szándékosan tokás fotót, és küldd el a crushodnak.",
+      "propuesta": "Készíts magadról szándékosan tokás fotót, és küldd el annak, aki tetszik neked."
     }
   ],
   "siguiente": [
     "ios",
     "retos",
-    80
+    160
   ]
 }
 <!-- AUDIT-END -->
