@@ -127,6 +127,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           179
         ]
+      ],
+      "retos": [
+        [
+          0,
+          99
+        ]
       ]
     },
     "non_ios": {}
@@ -4079,12 +4085,635 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 178,
       "original": "Tessawḍem ɣer party: anwa ad yeṭṭes d amezwaru, anwa ad iɣli s alcool, u anwa ad iḍes d win yesɛan party?",
       "propuesta": "Tessawḍem ɣer tmeɣra: anwa ara yeṭṭsen d amezwaru, anwa ara yehelken s ccrab, u anwa ara yeṭṭsen akked win yesɛan tameɣra?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 0,
+      "original": "Yeǧǧ ---- ad k-yessu yiwen n récipient n waman ɣef-k.",
+      "propuesta": "Eǧǧ ---- ad d-issu yiwen n weḍref n waman ɣef-k."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 1,
+      "original": "---- ad yefren amkan, ---- ad yefren position. Yiwen round qqim deg umkan-nni d position-nni, s leḥwayej d accessoires i d-yennan wiyaḍ",
+      "propuesta": "---- ad yefren amkan, ---- ad yefren amek ara teqqimeḍ. Yiwen n nnuba qqim din akken-nni, s leḥwayej d ccbaḥa i d-fernen wiyaḍ."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 2,
+      "original": "---- ad k-yefk sual deg umeẓẓuɣ. Err-d s ṣṣut afellay iwakken ad slen akk. Win yebɣan ad yessin sual ad yesew 5 gorgées, sakin ini-as-t deg umeẓẓuɣ.",
+      "propuesta": "---- ad k-d-yini asteqsi s ṣṣut ameẓẓyan deg umeẓẓuɣ. Err-d s ṣṣut ɛlayen iwakken ad slen akk. Win yebɣan ad yessin asteqsi ad yekkes yiwen n lḥwayej-is, sakin ini-as-t deg umeẓẓuɣ."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 3,
+      "original": "Xdem scène n phone sex deffir ɣer deffir d ----. Ma ur tɛǧib ara i ugraw, kunwi sin sewet 3 gorgées.",
+      "propuesta": "Kečč d ---- bdeddem deffir ɣer deffir, skenet assaɣ n tuzzuft s tilifun. Agraw ad k-yefk azal."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 4,
+      "original": "----, ---- d ---- yal yiwen ad k-iḍreb yiwet n claquette. Sakin efk-asen 1, 2 neɣ 3 gorgées am tebɣiḍ.",
+      "propuesta": "----, ---- d ---- yal yiwen ad k-iḍreb yiwet n teẓdima."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 5,
+      "original": "----, ---- d kečč ṭṭfem ifassen u xedmem 5 squats f yiwet n tikelt. Yal ma tehḍrem, inimet «oh, ih».",
+      "propuesta": "----, ---- d kečč ṭṭfem ifassen, qqimet u kkeret 5 n tikkal f yiwet n tikkelt. Yal ma tessudrem, init «oh, ih»."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 7,
+      "original": "Seww akk boisson n ----.",
+      "propuesta": "Xdem tarmit i d-yusan i ---- deg nnuba-s i d-iteddun."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 8,
+      "original": "Ɛreḍ ad d-tafeḍ 5 n tɣawsiwin deg sac neɣ sac à dos i tfernen wiyaḍ. Yal tuccḍa, sew.",
+      "propuesta": "Ɛreḍ ad d-tafeḍ 5 n tɣawsiwin deg tacekkart i tfernen wiyaḍ. Yal tuccḍa, ad k-wten deffir uqerru."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 9,
+      "original": "Ini-d ini n sous-vêtement n yal amurar. Yal tuccḍa, sew. Ilaq ad d-skennen iwakken ad netbeyyen.",
+      "propuesta": "Ini-d ini n iceṭṭiḍen n ddaw n yal amurar. Ilaq ad ten-id-skennen iwakken ad netbeyyen."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 10,
+      "original": "Ini-d pointure n yal amurar. Yal tuccḍa, sew.",
+      "propuesta": "Ini-d lqedd n yisebbaḍen n yal amurar. Els isebbaḍen n win i teɣleḍeḍ ugar deg lqedd-is."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 11,
+      "original": "Ṭṭef nefs-ik 30 secondes",
+      "propuesta": "Ṭṭef nefs-ik 30 n tasinin."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 12,
+      "original": "Yiwen round, qqim ɣef iḍarren-ik zdat ---- u ini-as compliments",
+      "propuesta": "Yiwen n nnuba, brek zdat ---- u cekker-it."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 13,
+      "original": "Ḍreb yiwen seg wid i tfernen wiyaḍ ɣer derrière",
+      "propuesta": "Ḍreb aqerqur n win i tfernen wiyaḍ."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 17,
+      "original": "Rqeṣ tango d ----. Ma yiwen yugi, ad yesew 2 gorgées.",
+      "propuesta": "Rqeṣ tango akked ----."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 18,
+      "original": "Rqeṣ ɣef chanson i tfernen wiyaḍ.",
+      "propuesta": "Rqeṣ ɣef ccna i tfernen wiyaḍ."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 19,
+      "original": "Sew 2 gorgées bla ifassen. Ma ur tzemreḍ ara, 4 n jaza.",
+      "propuesta": "Sew sin n yizeǧǧuyen n waman seg lkas war ma tesqedceḍ ifassen."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 20,
+      "original": "Sew shot seg tmiḍt n ----, neɣ sew 3 gorgées.",
+      "propuesta": "Ečč kra n lmakla seg temmiṭ n ----."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 21,
+      "original": "Sew yiwen shot n vinaigre.",
+      "propuesta": "Sew yiwen n lkas ameẓẓyan n lxell."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 22,
+      "original": "Sew 1 gorgée bla ma tesqedceḍ ifassen.",
+      "propuesta": "Sew yiwen n yizeǧǧuy n waman seg yiwen n weḍref war ma tesqedceḍ ifassen."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 23,
+      "original": "Smeɣreḍ yiwen deg ugraw 5 secondes.",
+      "propuesta": "Suden yiwen deg ugraw 5 n tasinin."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 24,
+      "original": "Smeɣreḍ win i tfernen wiyaḍ",
+      "propuesta": "Suden win i tfernen wiyaḍ."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 25,
+      "original": "Smeɣreḍ yiwen amurar n sex-ik",
+      "propuesta": "Suden yiwen n umurar n ljins-ik."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 26,
+      "original": "Smeɣreḍ deffir n ---- u «aru» lḥaǧa. Ma ur d-yufi ara acu, neɣ ma ur txeddmeḍ ara, sew 3 gorgées.",
+      "propuesta": "Suden aɛrur n ---- u ṣṣwer s usuden ayen tebɣiḍ armi d-yufa acu i tṣewreḍ."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 27,
+      "original": "Yal amedyaṛ ad d-yeddem yiwen n usefru ara yesεu tasga-k i d-iteddun.",
+      "propuesta": "Yal amurar ad yefren yiwet n tɣawsa ara teččeḍ neɣ ara tesweḍ."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 28,
+      "original": "Yal amurar ad yefren yiwen n wawal. Azen i yiwen message i yesɛan akk awalen-nni",
+      "propuesta": "Yal amurar ad yefren awal. Azen i yiwen izen i yesɛan akk awalen-nni."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 29,
+      "original": "Yal amurar-nniḍen ad k-yeɣẓ deg umkan n tfekka i yefren yiwet n tikelt. Win yugin ad yesew 3 gorgées — ḥder i les limites.",
+      "propuesta": "Yal amurar-nniḍen ad k-yeɣẓ deg umkan n tfekka i yefren yiwet n tikkelt. Ur tɛeddim ara tilisa."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 30,
+      "original": "Yal amurar-nniḍen ad k-iḍreb yiwet n claquette deg umkan n tfekka i yefren. Yal win yugin, kečč sew 1 gorgée.",
+      "propuesta": "Yal amurar-nniḍen ad k-iḍreb yiwet n teẓdima deg umkan n tfekka i yefren, neɣ kečč qqim u kker yiwet n tikkelt i yal amurar-nniḍen."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 31,
+      "original": "Yal amurar-nniḍen ad yesleɣ yiwet n tikelt umkan n tfekka i yefren. Win yugin ad yesew 3 gorgées — ḥder i les limites.",
+      "propuesta": "Yal amurar-nniḍen ad yelles umkan n tfekka-k i yefren. Ur tɛeddim ara tilisa."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 32,
+      "original": "Bedel photo profil Telegram-ik s photo i tfernen wiyaḍ i yiḍ kamel",
+      "propuesta": "Beddel tugna n umiḍan Telegram-ik s tugna i tfernen wiyaḍ i yiḍ kamel."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 33,
+      "original": "Ini refrain n chanson. Ma wiyaḍ ur d-ufin ara, sew 3 gorgées.",
+      "propuesta": "Ini-d ayen yettuɣalen deg ccna. Ma wiyaḍ ur d-ufin ara ccna-nni, bedd sin n nnubat."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 35,
+      "original": "Ɣenni chanson n warrac s ṣṣut-ik akk",
+      "propuesta": "Ɣenni ccna n warrac s ṣṣut-ik akk."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 36,
+      "original": "Qqen allen-ik u yeǧǧ yiwen ad k-ismeɣreḍ. Ini-d d anwa, neɣ sew 3 gorgées.",
+      "propuesta": "Medel allen-ik u eǧǧ yiwen ad k-yesuden. Af-d d anwa."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 37,
+      "original": "Ldi Instagram u aru commentaire «Uff, très HOT» ɣef photo tamezwarut i d-iban.",
+      "propuesta": "Ldi Instagram u aru «Uff, acebḥan aṭas!» ɣef tugna tamezwarut i d-ibanen."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 38,
+      "original": "Joker! Efk ayen défi tebɣiḍ i ayen amdan deg ugraw.",
+      "propuesta": "Joker! Efk ayen n tarmit tebɣiḍ i yiwen n umurar deg ugraw."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 39,
+      "original": "Ɛreḍ ad d-tafeḍ acḥal n glaçons i yezmer uqemmum-ik ad yawi",
+      "propuesta": "Ɛreḍ ad d-tafeḍ acḥal n yeḥricen n ugres i yezmer uqemmum-ik ad yawi."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 40,
+      "original": "S allen-ik medlent, ṭṭef derrière n umurar i tfernen wiyaḍ u ini-d d anwa",
+      "propuesta": "S allen-ik medlent, ṭṭef aqerqur n umurar i tfernen wiyaḍ u ini-d d anwa."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 41,
+      "original": "Err ɣef story aléatoire s phrase i d-yennan ugraw",
+      "propuesta": "Err i yiwet n tugna n kra n wakud i tefrineḍ s zher s wayen i d-yefren ugraw."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 42,
+      "original": "Ma taqcict tebɣa ad truḥ toilette, awi-tt ɣef tuyat-ik ar din u d-rr",
+      "propuesta": "Ma taqcict tebɣa ad truḥ ɣer tazeqfaɣt, awi-tt ɣef weɛrur-ik ar din u d-rr-itt."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 43,
+      "original": "Ḥseb s 3 ar 66. Ma tuccḍeḍ, sew.",
+      "propuesta": "Ḥseb kraḍ kraḍ ar 99."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 44,
+      "original": "Ini blague/insulte i yellan d aqeḥḥar i tessneḍ",
+      "propuesta": "Ini-d taḍsa i iqesḥen akk i tessneḍ."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 45,
+      "original": "Ḥku-d pire expérience sexuelle-ik",
+      "propuesta": "Ḥku-d assaɣ-ik n tuzzuft diri akk."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 46,
+      "original": "Ini-d sir n umurar-nniḍen, neɣ sew 3 gorgées.",
+      "propuesta": "Ini-d yiwen n sser i umurar i yellan ɣer uyeffus-ik, axir ma d sser n win i yellan ɣer uzelmaḍ-ik."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 47,
+      "original": "Ḥku-d taḥkayt ɣef yiman-ik. Wiyaḍ ad ferneḍ tidet neɣ lekdeb. Ma majorité ufan-d, sew 2; ma ur d-ufin ara, nitni ad sewen.",
+      "propuesta": "Ḥku-d taḥkayt ɣef yiman-ik. Wiyaḍ ad fernen ma d tidet neɣ d lekdeb. Ma ufan-d tuget-nsen, zemren ad k-fken yiwen n usteqsi. Ma ulac, zemreḍ ad tagiḍ yiwen n usteqsi."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 48,
+      "original": "Ḥku-d yiwen seg rêves érotiques-ik.",
+      "propuesta": "Ḥku-d yiwen seg targiyin-ik n tuzzuft ideg tesɛiḍ orgasme."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 49,
+      "original": "Zzi ɣef yiman-ik #### n tikal, sakin azzel #### mètres.",
+      "propuesta": "Zzi ɣef yiman-ik #### n tikkal, sakin azzel #### n mitrat."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 50,
+      "original": "Xdem «master-class» i yimdukal-ik amek ara d-afen clitoris.",
+      "propuesta": "Sselmed i yimdukal-ik amek ara d-afen clitoris."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 51,
+      "original": "Yal 5 minutes ini-d waqt. Ma tettuḍ, sew 3 gorgées.",
+      "propuesta": "Yal 5 n ddqayeq ini-d lweqt. Ma tettuḍ, wiyaḍ zemren ad k-rgmen."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 52,
+      "original": "Armi d nnuba-k, ṭṭef afus n umurar ɣer uyeffus-ik, neɣ sew 4 gorgées.",
+      "propuesta": "Armi d-yas nnuba-k, ṭṭef afus n umurar ɣer uyeffus-ik iwakken ur yettruḥ ara."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 53,
+      "original": "Ddu ɣef yiwen uḍar s zzman ɣef ṭabla. Ma ur tzemreḍ ara, sew 3 gorgées.",
+      "propuesta": "Zzi i ṭṭabla s tsujjit ɣef yiwen uḍar. Ma ur tzemreḍ ara, qqim akka armi ifuk wurar."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 55,
+      "original": "Win yekkesen t-shirt-is d amezwaru, xdem-as massage 15 secondes. Ma ur yekkis ḥedd, kkes kečč.",
+      "propuesta": "Win yekkesen tafunart-is d amezwaru, xdem-as massage 15 n tasinin. Ma ur yekkis ḥedd, kkes tin-ik."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 56,
+      "original": "Efk baiser meẓẓiy i yal yiwen n sex-ik",
+      "propuesta": "Suden yal yiwen n ljins-ik s zzerb."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 57,
+      "original": "Efk baiser meẓẓiy i yal yiwen n sex-nniḍen",
+      "propuesta": "Suden yal yiwen n ljins-nniḍen s zzerb."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 58,
+      "original": "Zzi deg umkan-ik 10 secondes",
+      "propuesta": "Zzi deg umkan-ik 10 n tasinin."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 59,
+      "original": "Deg Instagram, efk like i 5 posts n umdan amezwaru ur nelli d célèbre i d-iban",
+      "propuesta": "Deg Instagram, smenyif 5 n tugniwin n umdan amezwaru ur nettwassen ara i d-iban."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 60,
+      "original": "Smeɣreḍ win d amezzyan deg leɛmer",
+      "propuesta": "Suden win d ameẓẓyan akk deg leɛmer."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 61,
+      "original": "Efk baiser meẓẓiy i umurar ameqqran deg leɛmer.",
+      "propuesta": "Suden amurar ameqqran akk deg leɛmer s zzerb."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 62,
+      "original": "Bed ɣef iḍarren-ik, sɛeddi afus ddaw n ugecrir u ɛreḍ ad tawḍeḍ anẓad-ik. Ma ur tezmireḍ ara 6 secondes, ur tsewweḍ ara 3 rounds.",
+      "propuesta": "Bedd ɣef yiḍarren-ik, sɛeddi afus-ik ddaw n tgecrirt sakin nal anzaren-ik. Qqim akka 6 n tasinin."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 63,
+      "original": "Ini «kayak» s les lettres deffir ɣer zdat. Ma ur tzemreḍ ara, sew verre ameqqran n waman; ma tzemreḍ, sew 3 gorgées.",
+      "propuesta": "Ini «kayak» s yisekkilen deffir ɣer zdat. Ma ur tzemreḍ ara, sew lkas n waman; ma tzemreḍ, sew lkas n waman daɣen."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 65,
+      "original": "Azen i premier chat privé deg Telegram message yellan am «ḥemmleɣ-k» — ur ttḥasab ara twacult d groupes —",
+      "propuesta": "Azen i umdan amezwaru deg tebdart n yiznan n Telegram «ḥemmleɣ-k», kkes twacult d yigrawen."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 66,
+      "original": "Yeǧǧ ---- ad yerr afus-is deg verre-ik, neɣ sew 4 gorgées.",
+      "propuesta": "Eǧǧ ---- ad yerr aḍad-is deg umeẓẓuɣ-ik."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 67,
+      "original": "Yeǧǧ ---- ad yerr story deg compte Instagram-ik. Ur tt-tekkes ara armi ifuk urar.",
+      "propuesta": "Eǧǧ ---- ad yessers tugna n kra n wakud deg umiḍan Instagram-ik. Ur tt-tekkes ara armi ifuk wurar."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 69,
+      "original": "Yeǧǧ ---- ad yessu verre n waman isemmiḍen ɣef-k.",
+      "propuesta": "Eǧǧ ---- ad d-issu lkas n waman isemmiḍen ɣef-k."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 70,
+      "original": "Agraw ad k-iqerreṣ u ad k-isseṭṭeḍ 20 secondes; neɣ qqim 30 secondes. Ur tettazaleḍ ara.",
+      "propuesta": "Agraw ad k-iqerreṣ u ad k-iqecceḍ 20 n tasinin, neɣ 30 n tasinin. Ur tezmireḍ ara ad terweleḍ."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 71,
+      "original": "Yeǧǧ ad arun yiwen n wawal ɣef tammi-ik s rouge à lèvres. Eǧǧ-it armi ifuk urar",
+      "propuesta": "Eǧǧ ad arun yiwen n wawal ɣef tenza-k s ddwa n usecbaḥ n yincucen. Eǧǧ-it armi ifuk wurar."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 74,
+      "original": "Efk téléphone-ik i ---- 30 secondes: ad ixdem ayen yebɣa",
+      "propuesta": "Efk tilifun-ik i ---- 30 n tasinin: ad ixdem ayen yebɣa."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 75,
+      "original": "Miaw am umcic u xdem purr, wiyaḍ ad k-sseḍmen",
+      "propuesta": "Ɛeyyeḍ am umcic u err ṣṣut-is mi yefreḥ, wiyaḍ ad k-ḥekken."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 76,
+      "original": "Yeǧǧ yiwen ad d-yekkes kra n ucebbub seg ufus-ik",
+      "propuesta": "Eǧǧ yiwen ad d-yekkes kra n ccɛer seg ufus-ik."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 77,
+      "original": "Ini isem-ik s les lettres deffir ɣer zdat. Ma tuccḍeḍ, sew.",
+      "propuesta": "Ini isem-ik s yisekkilen deffir ɣer zdat. Ma teɣleḍeḍ, ales seg tazwara."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 78,
+      "original": "Ɛreḍ ---- ɣer duel: anwa ara iɛeyyeḍ «PIVOOOOO!» s ugar n waqt. Win iḥebsen d amezwaru ad yesew 3 gorgées.",
+      "propuesta": "Ɛreḍ ---- ɣer umizwer: anwa ara iɛeyyeḍ «AZUUUUUL!» s ugar n wakud? Win iḥebsen d amezwaru ad ixser."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 79,
+      "original": "Ɛreḍ ayen amurar tebɣiḍ ɣer pierre-papier-ciseaux. Win ixesren ad yesew 3 gorgées.",
+      "propuesta": "Ɛreḍ ayen n umurar tebɣiḍ ɣer wurar n «aẓru, lkaɣeḍ, timeqraṣin». Win ixesren ad d-yesken ayen ara yefren win yerbeḥ."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 80,
+      "original": "Ɛreḍ ayen amurar tebɣiḍ ɣer duel n blagues mauvaises. Win iḍsan d amezwaru ad yesew 3 gorgées.",
+      "propuesta": "Ɛreḍ amurar tebɣiḍ ɣer umizwer n yir tiḍsa. Win iḍsan d amezwaru ad ixser."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 81,
+      "original": "Ɛreḍ ayen amurar tebɣiḍ ɣer duel ur neḍṣa ara. Win iḍsan d amezwaru ad isew verre-is akk.",
+      "propuesta": "Ɛreḍ amurar tebɣiḍ ɣer umizwer ur neḍṣa ara. Win iḍsan d amezwaru ad ixser."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 82,
+      "original": "Xdem staring contest d ayen amurar tebɣiḍ. Win iḥerrek allen d amezwaru ad yesew 3 gorgées.",
+      "propuesta": "Muqel deg wallen n umurar tebɣiḍ. Win yemmden allen-is d amezwaru ad ixser."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 83,
+      "original": "Ini ismawen n imawlan n ----. Yal isem i tuccḍeḍ, sew 1 gorgée.",
+      "propuesta": "Ini ismawen n yimawlan n ----. Yal isem i tuccḍeḍ, snulfu-d isem i yesseḍsayen."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 84,
+      "original": "Ini tongue twister bla tuccḍa",
+      "propuesta": "Ini-d tafyirt iweɛren i yiles bla tuccḍa."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 85,
+      "original": "Yal lettre n alphabet, ini-d yiwet n tmurt. Yal waḥed ur d-tufiḍ ara, sew 1 gorgée.",
+      "propuesta": "I yal asekkil n ugemmay, ini-d yiwet n tmurt i ibeddun s usekkil-nni. Acḥal ara d-tafeḍ?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 86,
+      "original": "Ṣṣwer yiwen amurar! Ma ur d-ufin ara d anwa, kečč sew; ma ufan-d, amurar i tṣewreḍ ad yesew.",
+      "propuesta": "Ṣṣwer yiwen n umurar! Wiyaḍ ad d-afen d anwa."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 87,
+      "original": "Ṣṣwer penis möglichst réaliste.",
+      "propuesta": "Ṣṣwer uzuf am tidet akken tzemreḍ."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 88,
+      "original": "Ini-d capitale n Lezzayer, neɣ sew 2 gorgées. Bonne chance.",
+      "propuesta": "Ini-d tamdint tagejdant n tmurt n Lezzayer. Ur muqel ara tilifun-ik."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 89,
+      "original": "2 rounds, kečč d umurar tegenover-ik txeddmem défis i d-yusan i kunwi sin.",
+      "propuesta": "2 n nnubat, kečč d umurar i yellan zdat-k, yal yiwen seg-wen ad ixdem snat n tirmitin i d-yusan i kunwi sin."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 90,
+      "original": "20 secondes, wiyaḍ zemren ad k-ḍerben s tɣawsiwin fessusen. Tzemreḍ ad tettazaleḍ, maca ur tzemreḍ ara ad tḍerbeḍ neɣ ad tferreḍ.",
+      "propuesta": "20 n tasinin, wiyaḍ zemren ad k-wten u ad k-ḍeggren s tɣawsiwin. Tzemreḍ ad terweleḍ, maca ur tzemreḍ ara ad ten-tewteḍ neɣ ad teffreḍ iman-ik."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 91,
+      "original": "20 secondes xdem exercice deg umkan u ɣenni. Agraw ad k-yer tɣawsiwin fessusen, neɣ sew 5 gorgées.",
+      "propuesta": "20 n tasinin xdem tigawin n waddal deg umkan-ik u ɣenni. Agraw ad yeɛreḍ ad k-yessufeɣ seg uxemmem."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 92,
+      "original": "2 rounds i d-iteddun, ḥerrek am vidéo en ralenti",
+      "propuesta": "2 n nnubat i d-iteddun, ḥerrek s leɛqel aṭas."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 93,
+      "original": "Yiwen round, qqim tḥeḍneḍ ----, neɣ kunwi sin sewet 3 gorgées.",
+      "propuesta": "Yiwen n nnuba, qqim tḥeḍneḍ ----."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 94,
+      "original": "Yiwen round, afus-ik ɣef tuyat n voisin ɣer uyeffus, aḍar-ik ad yennal voisin ɣer uzelmaḍ. Ma tserseḍ, sew 4 gorgées.",
+      "propuesta": "Yiwen n nnuba, afus-ik ɣef tuyat n umurar ɣer uyeffus, aḍar-ik ɣef umurar ɣer uzelmaḍ."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 95,
+      "original": "Yiwen round kečč d commentateur n urar: ḥku-d kullec i yeḍran",
+      "propuesta": "Yiwen n nnuba, kečč d win i d-iḥekkun ɣef wurar: ḥku-d akk ayen i d-yeḍran."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 97,
+      "original": "Yiwen round meslay s ṣṣut-ik le plus sexy.",
+      "propuesta": "Yiwen n nnuba meslay s ṣṣut i d-yettawin lebɣi n tuzzuft ugar akk."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 98,
+      "original": "Yiwen round ma tebɣiḍ ad tmeslayeḍ, rfed afus u rǧu permission. Ma tɛeddiḍ, sew 3 gorgées.",
+      "propuesta": "Yiwen n nnuba ma tebɣiḍ ad tmeslayeḍ, rfed afus u rǧu turagt."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 99,
+      "original": "Yiwen round, yal ma amurar ɣer uzelmaḍ-ik yesew, ssiwel isem-is deg umeẓẓuɣ-is s style sexy.",
+      "propuesta": "Yiwen n nnuba, yal ma amurar ɣer uzelmaḍ-ik yemmeslay, ini-as isem-is deg umeẓẓuɣ-is s ṣṣut n tuzzuft."
     }
   ],
   "siguiente": [
     "ios",
     "retos",
-    0
+    100
   ]
 }
 <!-- AUDIT-END -->
