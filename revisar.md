@@ -137,6 +137,18 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           720
         ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
+        ]
       ]
     },
     "non_ios": {}
@@ -5769,11 +5781,417 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 717,
       "original": "Ba zan taɓa mutuwa saboda wani mutum ba",
       "propuesta": "Ba zan taɓa sadaukar da raina saboda wani mutum ba"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "impostorComunes",
+      "indice": 2,
+      "original": "Dutsen tudu mai tsayi",
+      "propuesta": "Gefen dutse mai gangaren tsaye"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "impostorComunes",
+      "indice": 15,
+      "original": "Rukunin murjani",
+      "propuesta": "Tarin murjanin teku"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "impostorComunes",
+      "indice": 18,
+      "original": "Ɗan binciken sararin samaniya",
+      "propuesta": "Matafiyin sararin samaniya"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "impostorComunes",
+      "indice": 26,
+      "original": "Bakteriya",
+      "propuesta": "Ƙwayar bakteriya"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "impostorComunes",
+      "indice": 34,
+      "original": "Ƙwallon baseball",
+      "propuesta": "Wasan ƙwallon baseball"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "impostorComunes",
+      "indice": 44,
+      "original": "Kofi",
+      "propuesta": "Abin shan kofi"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "impostorComunes",
+      "indice": 51,
+      "original": "Kaguwa",
+      "propuesta": "Ƙaguwa"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "impostorComunes",
+      "indice": 57,
+      "original": "Ruwan faɗuwa",
+      "propuesta": "Magudanar ruwa daga dutse"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "impostorComunes",
+      "indice": 60,
+      "original": "Cakulan mai zafi",
+      "propuesta": "Abin shan cakulan mai zafi"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "impostorComunes",
+      "indice": 75,
+      "original": "Akwatin ɗebo na sutura",
+      "propuesta": "Akwatin tufafi mai ɗakunan ja"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "impostorComunes",
+      "indice": 87,
+      "original": "Dolfi",
+      "propuesta": "Dabbar dolphin"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "impostorComunes",
+      "indice": 94,
+      "original": "Dodannin maciji",
+      "propuesta": "Dodon maciji"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "impostorComunes",
+      "indice": 100,
+      "original": "Salad",
+      "propuesta": "Salatin ganyayyaki"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "impostorComunes",
+      "indice": 107,
+      "original": "Ski",
+      "propuesta": "Sulalewa a dusar ƙanƙara da dogayen takalma"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "impostorComunes",
+      "indice": 110,
+      "original": "Shiryayyen littattafai",
+      "propuesta": "Shiryayyen ajiye littattafai"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "impostorComunes",
+      "indice": 118,
+      "original": "Hoto",
+      "propuesta": "Ɗaukar hoto"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "impostorComunes",
+      "indice": 121,
+      "original": "Strawberry",
+      "propuesta": "Situroberi"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "impostorComunes",
+      "indice": 127,
+      "original": "Jatan lande",
+      "propuesta": "Jatanlande"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "impostorComunes",
+      "indice": 136,
+      "original": "Ƙwarin kriket",
+      "propuesta": "Gyare"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "impostorComunes",
+      "indice": 140,
+      "original": "Ayis kirim",
+      "propuesta": "Ais kirim"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "impostorComunes",
+      "indice": 151,
+      "original": "Alade daji",
+      "propuesta": "Aladen daji"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "impostorComunes",
+      "indice": 170,
+      "original": "Ƙwari mai haske",
+      "propuesta": "Ƙwaro mai haske"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "impostorComunes",
+      "indice": 182,
+      "original": "Madubin ƙara gani",
+      "propuesta": "Na'urar ganin ƙananan abubuwa"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "impostorComunes",
+      "indice": 185,
+      "original": "Tukunyar moka",
+      "propuesta": "Kofi mocha"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "impostorComunes",
+      "indice": 202,
+      "original": "Beyar",
+      "propuesta": "Beyar baƙa"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "impostorComunes",
+      "indice": 204,
+      "original": "Dabino",
+      "propuesta": "Bishiyar dabino"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "impostorComunes",
+      "indice": 215,
+      "original": "Kokumba",
+      "propuesta": "Kokwamba"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "impostorComunes",
+      "indice": 226,
+      "original": "Duniyar sararin samaniya",
+      "propuesta": "Tauraron da ke kewaya rana"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "impostorComunes",
+      "indice": 251,
+      "original": "Alkalamin felt",
+      "propuesta": "Alkalamin zane mai bakin laushi"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "impostorComunes",
+      "indice": 295,
+      "original": "Takalmi",
+      "propuesta": "Takalmin shiga ofis"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "impostorComunes",
+      "indice": 297,
+      "original": "Dila",
+      "propuesta": "Yanyawa"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "impostorSimilares",
+      "indice": 10,
+      "original": "Kafet ɗin bene",
+      "propuesta": "Kafet"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "impostorSimilares",
+      "indice": 26,
+      "original": "Virus",
+      "propuesta": "Ƙwayar cutar virus"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "impostorSimilares",
+      "indice": 51,
+      "original": "Lobsta",
+      "propuesta": "Ƙaguwar lobster"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "impostorSimilares",
+      "indice": 60,
+      "original": "Koko",
+      "propuesta": "Garin koko"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "impostorSimilares",
+      "indice": 75,
+      "original": "Kabinetin ɗebo",
+      "propuesta": "Ƙaramin teburin gefen gado"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "impostorSimilares",
+      "indice": 78,
+      "original": "Mai sarrafa wasa",
+      "propuesta": "Na'urar sarrafa wasa"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "impostorSimilares",
+      "indice": 80,
+      "original": "Saƙon tes",
+      "propuesta": "Saƙon rubutu"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "impostorSimilares",
+      "indice": 81,
+      "original": "Makafin taga",
+      "propuesta": "Labule mai sanduna"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "impostorSimilares",
+      "indice": 87,
+      "original": "Babban kifin whale",
+      "propuesta": "Dabbar whale"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "impostorSimilares",
+      "indice": 107,
+      "original": "Allon dusar ƙanƙara",
+      "propuesta": "Sulalewa a dusar ƙanƙara da allo"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "impostorSimilares",
+      "indice": 127,
+      "original": "Babban jatan lande",
+      "propuesta": "Jatanlanden ruwan kogi"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "impostorSimilares",
+      "indice": 154,
+      "original": "Zebra",
+      "propuesta": "Jakin dawa"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "impostorSimilares",
+      "indice": 162,
+      "original": "Yogurt",
+      "propuesta": "Madara mai ɗanɗanon tsami"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "impostorSimilares",
+      "indice": 175,
+      "original": "Nas",
+      "propuesta": "Ma'aikacin jinya"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "impostorSimilares",
+      "indice": 179,
+      "original": "Rumbun ajiya",
+      "propuesta": "Faifan ajiyar bayanai"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "impostorSimilares",
+      "indice": 182,
+      "original": "Teleskop",
+      "propuesta": "Na'urar hangen taurari"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "impostorSimilares",
+      "indice": 209,
+      "original": "Monitor",
+      "propuesta": "Allon kwamfuta"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "impostorSimilares",
+      "indice": 217,
+      "original": "Kerkeci",
+      "propuesta": "Ƙyarkeci"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "impostorSimilares",
+      "indice": 232,
+      "original": "Ɗalibi",
+      "propuesta": "Ɗalibin makaranta"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "impostorSimilares",
+      "indice": 236,
+      "original": "Kifin squid",
+      "propuesta": "Dodon koɗi"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "impostorSimilares",
+      "indice": 248,
+      "original": "Itacen oak mai ganye ko da yaushe",
+      "propuesta": "Itacen maɗaci"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "impostorSimilares",
+      "indice": 251,
+      "original": "Alkalamin nuna rubutu",
+      "propuesta": "Alkalamin alamar rubutu"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "impostorSimilares",
+      "indice": 260,
+      "original": "Kujerar hannu",
+      "propuesta": "Kujera mai mazaunin hannu"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "impostorSimilares",
+      "indice": 270,
+      "original": "Mota mai direba na haya",
+      "propuesta": "Motar haya ta manhaja"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "impostorSimilares",
+      "indice": 278,
+      "original": "Ruwan ginger ale",
+      "propuesta": "Ruwan sodar citta"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "impostorSimilares",
+      "indice": 295,
+      "original": "Takalmin wasa",
+      "propuesta": "Takalmin gudu"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "impostorSimilares",
+      "indice": 297,
+      "original": "Kura",
+      "propuesta": "Dila"
     }
   ],
   "siguiente": [
-    "ios",
-    "impostorComunes",
+    "non_ios",
+    "rules",
     0
   ]
 }
