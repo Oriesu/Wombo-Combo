@@ -124,6 +124,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           179
         ]
+      ],
+      "retos": [
+        [
+          0,
+          125
+        ]
       ]
     },
     "non_ios": {}
@@ -1003,12 +1009,117 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 166,
       "original": "学校を退学・停学になったことある？",
       "propuesta": "学校を退学させられたことある？"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "retos",
+      "indice": 0,
+      "original": "----に容器1杯の水を頭からかけてもらう",
+      "propuesta": "----に容器1杯分の水をかけてもらう"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "retos",
+      "indice": 18,
+      "original": "みんなが選んだ曲を1曲踊って",
+      "propuesta": "みんなが選んだ曲に合わせて踊って"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "retos",
+      "indice": 30,
+      "original": "他の全員から、それぞれ好きな体の場所を1回ずつ平手打ちしてもらう。やらない人はプレイヤーの人数分スクワットする",
+      "propuesta": "他の全員から、それぞれ好きな体の部位を1回ずつ平手で叩いてもらう。嫌なら自分が、他のプレイヤー1人につきスクワットを1回する"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "retos",
+      "indice": 34,
+      "original": "オペラっぽく歌う",
+      "propuesta": "オペラを歌う"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "retos",
+      "indice": 44,
+      "original": "知ってる中で一番攻めたジョークを言う",
+      "propuesta": "知ってる中で一番不謹慎なジョークを言って"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "retos",
+      "indice": 47,
+      "original": "自分の体験談を1つ話す。みんなは本当か嘘か投票。多数派が当てたら質問を1つ受ける。外したら質問を1つパスできる",
+      "propuesta": "自分の体験談を1つ話して。みんなは本当か嘘か投票する。過半数が正解したらみんなから質問を1つ受ける。そうでなければ質問を1つパスできる"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "retos",
+      "indice": 57,
+      "original": "自分と違う性別の人全員に軽くキスする",
+      "propuesta": "異性のプレイヤー全員に軽くキスする"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "retos",
+      "indice": 63,
+      "original": "「kayak」を逆から一文字ずつ言って。失敗したら大きなコップ1杯の水を飲んで。成功しても飲んで",
+      "propuesta": "「しんぶんし」を逆から一文字ずつ言って。失敗したらコップ1杯の水を飲む。成功しても飲む"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "retos",
+      "indice": 65,
+      "original": "LINEの一番上にある個人チャットへ愛を告白して（家族とグループは禁止）",
+      "propuesta": "LINEのトーク一覧で一番上の相手に愛を告白して（家族とグループは除く）"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "retos",
+      "indice": 69,
+      "original": "----に冷水をコップ1杯かけてもらう",
+      "propuesta": "----にコップ1杯の冷水をかけてもらう"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "retos",
+      "indice": 89,
+      "original": "2ラウンドの間、自分と向かいの人はお互いのチャレンジもやる",
+      "propuesta": "2ラウンドの間、自分と向かいの人はそれぞれ自分のチャレンジと相手のチャレンジの両方をやる"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "retos",
+      "indice": 105,
+      "original": "みんながキスする相手を決める",
+      "propuesta": "みんなに、自分が誰にキスするか決めてもらって"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "retos",
+      "indice": 106,
+      "original": "みんなが選んだ相手へDMで「今度会わない？」と送る",
+      "propuesta": "みんなが選んだ相手へ個別に「今度会わない？」とメッセージを送る"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "retos",
+      "indice": 112,
+      "original": "みんなが自分にエロいあだ名を付ける。これ以降はその名前で呼ばれる",
+      "propuesta": "みんなが自分にエロいあだ名を付ける。これ以降は全員がその名前で呼ぶこと"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "retos",
+      "indice": 113,
+      "original": "2人選んで3人キスをして",
+      "propuesta": "2人選んで、自分も含めた3人で同時にキスして"
     }
   ],
   "siguiente": [
     "ios",
     "retos",
-    0
+    126
   ]
 }
 <!-- AUDIT-END -->
