@@ -262,6 +262,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           87
         ]
+      ],
+      "yoNuncaFrases": [
+        [
+          0,
+          720
+        ]
       ]
     }
   },
@@ -19613,11 +19619,5023 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 81,
       "original": "Tuloŋkeelaa bee family name fo. Minni kiliŋ min filili bee la",
       "propuesta": "Tuloŋkeelaa bee ka kontoŋo fo. Minni kiliŋ min filili bee la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 0,
+      "original": "Tour la, ali bee ye feŋ kiliŋ fo ali ma a ke abada. Moo min ye a ke kaban, wo be min",
+      "propuesta": "Ali bee ye feŋ kiliŋ fo kiliŋ-kiliŋ, ali nenemaŋ a ke. Tuloŋkeelaalu minnu ye a ke, wo olu be min."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 1,
+      "original": "N maŋ moo doo men a be fo nte ma ko n ta ka misen nene",
+      "propuesta": "Moo si nenemaŋ a fo n ma ko nna jakaroo ka misen."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 2,
+      "original": "N maŋ moo doo men a be fo ko n be ronfler nene",
+      "propuesta": "Moo si nenemaŋ a fo n ma ko n be ronfler."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 3,
+      "original": "N maŋ moo doo men a be n ñini ka sumaya barisa n be taa teli kosebe nene",
+      "propuesta": "Moo si nenemaŋ a ñini n fe ka sumaya barisa n tun be taa teli kosebe."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 4,
+      "original": "N maŋ n telefonoo ben toilet kono nene",
+      "propuesta": "N telefonoo nenemaŋ ben kabinee kono."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 5,
+      "original": "N ka condom ma ci abada",
+      "propuesta": "N ka kondomoo nenemaŋ ci."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 8,
+      "original": "N buka moolu judge u la taste kosoo",
+      "propuesta": "N buka moolu jalay feŋ minnu ka di u ye kosoo."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 9,
+      "original": "N buka toilet daa to dayelelen n wara",
+      "propuesta": "N buka kabinee daa to dayelelen n wara."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 10,
+      "original": "N ma deli ka frigo da wuli siɲɛ caman ka dumuni kura makɔnɔ.",
+      "propuesta": "N nenemaŋ frigo daa wuli siñaa caman ka dumuni kura makono."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 11,
+      "original": "Ne ma deli ka laban ka dumuni kɛ sɔgɔmada joona fɛ waati min na mɔgɔ wɛrɛw tun bɛ tile daminɛ kaban.",
+      "propuesta": "N nenemaŋ ban ka beignet domo sogomada joona fe waati min na moolu toolu tun ye tile damine kaban."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 12,
+      "original": "N maŋ ban police poste la nene",
+      "propuesta": "N nenemaŋ ban police poste la"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 13,
+      "original": "N maŋ camping ke kulu kan nene",
+      "propuesta": "N nenemaŋ camping ke kulu kan"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 14,
+      "original": "Ne ma deli ka sɔn kukisɛw ma k’a sɔrɔ ne ma miiri hali dɔɔnin ne tun bɛ sɔn min na.",
+      "propuesta": "N nenemaŋ son cookies ma ni nte ma loŋ munne n be sonna."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 15,
+      "original": "N ma deli ka Sɔn saratiw ma k’a sɔrɔ n ma hali kumasen fɔlɔ kalan.",
+      "propuesta": "N nenemaŋ son saratiolu ma ni n ma hali kuma foloo kalan."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 16,
+      "original": "N maŋ moo were private parts kunsigi bo nene",
+      "propuesta": "N nenemaŋ moo were fari gundo yokolu siigolu bo."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 17,
+      "original": "N maŋ policier doo agresser nene",
+      "propuesta": "N nenemaŋ poliisoo doo gosi."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 18,
+      "original": "N ma deli ka \"literally\" fara fɛn kan min tun tɛ tiɲɛ ye tiɲɛ yɛrɛ la.",
+      "propuesta": "N nenemaŋ « tiñe la » fara kuma kaŋ min te tiñe ye."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 19,
+      "original": "Ne ma deli ka fɛn dɔ faga ani ka da a kan ni jigiya ye ko o bɛna a jira ko ne bɛ ɔridinatɛriw dɔn.",
+      "propuesta": "N nenemaŋ feŋ doo faga ka a dayele kokura, ka hakili ko o be jira n be ordinateur baara kecogo loŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 20,
+      "original": "N maŋ wari pari ke nene",
+      "propuesta": "N nenemaŋ wari pari ke"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 21,
+      "original": "N ma deli ka ekipu dɔ dɛmɛ dɔrɔn bawo a tun bɛ ka se sɔrɔ.",
+      "propuesta": "N nenemaŋ kafo doo deme barisa a tun be se la doroŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 22,
+      "original": "N maŋ moo doo griffer walima moo ma nte griffer sex tuma nene",
+      "propuesta": "N nenemaŋ moo doo ñaŋi walima moo ma n ñaŋi same tuma."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 23,
+      "original": "N maŋ n kun lamaga ka ke ko n be moo doo lamen ni n te a lamen tiñe na nene",
+      "propuesta": "N nenemaŋ n kun lamaga ka ke ko n be moo doo lamen ni n te a lamen tiñe na"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 24,
+      "original": "N ma deli ka n kunkolo wuli baro senfɛ barokun dɔ kan n tun tɛ ni hakilina fu ye min kan.",
+      "propuesta": "N nenemaŋ son ni n kuŋo ye kumakeli cema min ko n tun ma a loŋ hali doonin."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 25,
+      "original": "N maŋ n partner siri sex tuma nene",
+      "propuesta": "N nenemaŋ n kanuntee siri ni juroo ye same tuma."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 26,
+      "original": "N ma deli ka dɔ fara sɛbɛnnibolo hakɛ kan walima a dakunw kan walasa baara dɔ ka janya.",
+      "propuesta": "N nenemaŋ letralu walima marges bonya walasa baara doo ka janya."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 27,
+      "original": "N maŋ danse ke n farikolo bolen nene",
+      "propuesta": "N nenemaŋ doŋ n farikolo bolen."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 28,
+      "original": "N maŋ danse ke n farikolo bolen ñenalaje ñaa na nene",
+      "propuesta": "N nenemaŋ doŋ n farikolo bolen ñenalaje ñaa na."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 29,
+      "original": "N maŋ moo doo koppo min ni a ma a loŋ nene",
+      "propuesta": "N nenemaŋ moo doo koppo min ni a ma a loŋ"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 30,
+      "original": "N maŋ dolo koppo luulu ka ca min party kiliŋ na nene",
+      "propuesta": "N nenemaŋ dolo kopoo luulu ka ca min su kiliŋ kono."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 31,
+      "original": "N maŋ shot min min tasuma be a la nene",
+      "propuesta": "N nenemaŋ shot min min tasuma be a la"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 32,
+      "original": "N maŋ moo min appareil dentaire be a ñin na sumbu nene",
+      "propuesta": "N nenemaŋ moo min appareil dentaire be a ñin na sumbu"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 33,
+      "original": "N maŋ moo min n be koniya sumbu nene",
+      "propuesta": "N nenemaŋ moo min n be koniya sumbu"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 34,
+      "original": "N ma deli ka fɛn dɔ Google sɔsɔli cɛmancɛ la walasa k’a jira dɔrɔn ko n tun bɛ tiɲɛ fɔ.",
+      "propuesta": "N nenemaŋ feŋ doo ñini Google kaŋ ñoososo cema walasa ka jira n tun be tiñe fo."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 35,
+      "original": "N maŋ internet ñini ka moo draguer cogo kalan nene",
+      "propuesta": "N nenemaŋ Internet ka moo kanu cogo ñini."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 36,
+      "original": "N ma deli ka seri dɔ laban ɲini ka sɔrɔ k’a ban.",
+      "propuesta": "N nenemaŋ série doo labaŋ ñini sani n b'a laje ka ban."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 37,
+      "original": "Ne ma deli ka n ka telefɔni selilɛri ɲini k’a sɔrɔ a tun bɛ n bolo.",
+      "propuesta": "N nenemaŋ n telefonoo ñini a tun be n bulu."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 38,
+      "original": "N maŋ internet ñini ka sexe oral ke ka ñi cogo kalan nene",
+      "propuesta": "N nenemaŋ internet ñini ka sexe oral ke ka ñi cogo kalan"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 39,
+      "original": "N maŋ n yere too ñini Google kan nene",
+      "propuesta": "N nenemaŋ n yere too ñini Google kan"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 40,
+      "original": "N ma deli ka lunɛti ɲini k’a sɔrɔ n bɛ u don.",
+      "propuesta": "N nenemaŋ lunettes ñini n tun ye u don."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 41,
+      "original": "N maŋ boli ke kenema nene",
+      "propuesta": "N nenemaŋ n buu kenema."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 42,
+      "original": "N maŋ boli ke plage la nene",
+      "propuesta": "N nenemaŋ n buu plage la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 43,
+      "original": "Toilette ji ma bon n kan boli koola abada",
+      "propuesta": "N nenemaŋ n buu ka kabinee ji bon n kaŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 44,
+      "original": "N ma deli ka jate kɛ n tun ka kan ka jate minɛ min ka dɔgɔn sanni n k’a ɲini ka jate ɲuman sɔrɔ.",
+      "propuesta": "N nenemaŋ note misen min n mako be a la ka se jate ka bo note ñuma ñini la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 45,
+      "original": "N maŋ position yelema sex tuma crampe koson nene",
+      "propuesta": "N nenemaŋ position yelema same tuma crampe koson."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 46,
+      "original": "N maŋ contact too yelema ka a identité dogo nene",
+      "propuesta": "N nenemaŋ contact too yelema ka dogo jumaa don."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 47,
+      "original": "Mɔgɔ wɛrɛ tun ye dɔnkili minnu da, ne ma deli ka olu Changé bawo ne tun b’a jate ko ne ta ka fisa ni objectivement ye.",
+      "propuesta": "N nenemaŋ donkili min moo were bila yelema barisa n tun be hakili la ko n ta ka fisa."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 48,
+      "original": "N ma deli ka n hakilina Changé dɔɔnin n y’a ye ko mɔgɔ si ma sɔn n ka fɔta ma kulu kɔnɔ.",
+      "propuesta": "N nenemaŋ n hakili yelema doonin ka o loŋ ko kafoo kono moo si ma son nte ta ma."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 49,
+      "original": "N ma deli ka n ka profil ja Changé k’a jira ko mɔgɔ kɛrɛnkɛrɛnnen dɔ bɛna a ye.",
+      "propuesta": "N nenemaŋ n profil foto yelema ka hakili la ko moo doo be a je la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 50,
+      "original": "N maŋ plan min ni n terilu ye bo sex keli koson nene",
+      "propuesta": "N nenemaŋ n terilu ni n plan bila walasa n ka moo doo same."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 51,
+      "original": "N maŋ One Direction donkililu fo nene",
+      "propuesta": "N nenemaŋ One Direction donkililu fo"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 52,
+      "original": "N ma deli ka dɔnkili da min bɛ tɛmɛ a fɔcogo tilancɛ kan.",
+      "propuesta": "N nenemaŋ donkili doo fo ka kuma dadaa min ka ca a tilance kan."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 53,
+      "original": "Ne ma deli ka fɛn dɔ seli kɛ k’a sɔrɔ ne m’a dɔn tigitigi min kɛra.",
+      "propuesta": "N nenemaŋ feŋ doo tando ni n ma loŋ mun kera tiñe la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 54,
+      "original": "N maŋ but doo celebrate min tun te but ye nene",
+      "propuesta": "N nenemaŋ but min tun te but ye tando."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 55,
+      "original": "Ne ma deli ka fɛn dɔ sɔrɔ min ye bɔnɛba ye pewu sufɛdumuni na bawo ne tun ye sɛgɛnba ye ka tobili kɛ.",
+      "propuesta": "N nenemaŋ sufedumuni jaw kosebe domo barisa n tun ma fe ka tobi."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 56,
+      "original": "N maŋ tobi ke n farikolo bolen nene",
+      "propuesta": "N nenemaŋ tobi ke n farikolo bolen"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 57,
+      "original": "N maŋ vandalisme ke nene",
+      "propuesta": "N nenemaŋ vandalisme ke"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 58,
+      "original": "N maŋ dumuni min cannabis be a kono dun nene",
+      "propuesta": "N nenemaŋ dumuni min cannabis be a kono dun"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 59,
+      "original": "N ma deli ka fɛn dɔ dun min binna duguma ka sariya filanan duuru labato.",
+      "propuesta": "N nenemaŋ feŋ doo domo min benna duguma, sani sekondi luulu ka tembe."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 60,
+      "original": "N maŋ dumuni dun min bilara moo fari kan nene",
+      "propuesta": "N nenemaŋ dumuni dun min bilara moo fari kan"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 61,
+      "original": "N ma deli ka dumuni kɛ ka ɲɛ ka bɔ tigadɛgɛ la walasa n kana tasa ko.",
+      "propuesta": "N nenemaŋ dumuni domo ka bo pootoo kono walasa n kana tasa ko."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 62,
+      "original": "N maŋ n pénis walima n sinlu ni n terilu ta suman ñoo ma nene",
+      "propuesta": "N nenemaŋ n jakaroo walima n sinolu ni n terilu ta suman ñoo ma."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 63,
+      "original": "N maŋ compétition ke ni moo doo ye ka moo kiliŋ seduire nene",
+      "propuesta": "N nenemaŋ ñoopikisi ni moo doo ye ka moo kiliŋ kanu ñini."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 64,
+      "original": "N maŋ autocollant walima carte collection doo dafa nene",
+      "propuesta": "N nenemaŋ autocollant walima carte collection doo dafa"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 65,
+      "original": "N maŋ dolo san ni n tun ma se san hake ma nene",
+      "propuesta": "N nenemaŋ dolo san ni n tun ma se san hake ma"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 66,
+      "original": "N maŋ feŋ san sex-shop la nene",
+      "propuesta": "N nenemaŋ feŋ san sex-shop la"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 67,
+      "original": "N maŋ kannabis gramme 25 ka ca san siñaa kiliŋ na nene",
+      "propuesta": "N nenemaŋ kannabis gramme 25 ka ca san siñaa kiliŋ na"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 68,
+      "original": "N ma deli ka farikoloɲɛnajɛ finiw san ni laɲini ye k’u don nbɛda la ka tɛmɛ farikoloɲɛnajɛ kan.",
+      "propuesta": "N nenemaŋ sport finoolu san ka u don sira kaŋ ka teme sport ke kaŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 69,
+      "original": "N maŋ mobili boli n saouler don nene",
+      "propuesta": "N nenemaŋ motoo boli n caakiriŋ don."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 70,
+      "original": "Ne ma deli ka boli ka tugu mobili wɛrɛ kɔ bawo ne tun tɛ hakilina foyi sɔrɔ n bɛ se ka se yen cogo min na wa n siranna kosɛbɛ n’a tununna.",
+      "propuesta": "N nenemaŋ motoo boli ka tugu motoo were koo, n tun ma sira loŋ, n silata kosebe ni a tununna."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 71,
+      "original": "N maŋ strip-teaseur walima strip-teaseuse ñaa nene",
+      "propuesta": "N nenemaŋ strip-teaseur walima strip-teaseuse ñaa"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 72,
+      "original": "N maŋ moo minnu n ye sumbu u hake jate nene",
+      "propuesta": "N nenemaŋ moo minnu n ye sumbu u hake jate"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 73,
+      "original": "N ma deli ka nsiirin dɔ fɔ \"k'a sɔrɔ n ma tɔgɔw fɔ\" ka kunnafoni bɛrɛ di walasa k'a dɔn kosɛbɛ n tun bɛ kuma mɔgɔ min kan.",
+      "propuesta": "N nenemaŋ lakali doo fo « too si ma fo » nka ka ko dogolu bee fo fo bee ka loŋ jumaa n be kuma kaŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 74,
+      "original": "Ne ma deli ka maana fɔ ani a tilancɛ la ne y’a ye ko ne y’o fɔ o tigi ye kaban.",
+      "propuesta": "N nenemaŋ lakali doo fo ka o tilance la loŋ ko n ye o fo o tigi ma kaban."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 75,
+      "original": "Ne ma deli ka nanbara kɛ sɛgɛsɛgɛli la wa hali o waati la, ne ye jate jugu sɔrɔ ka tɛmɛ ne tun bɛ nanbara kɛ mɔgɔ min fɛ.",
+      "propuesta": "N nenemaŋ fan ke examen na ka note jaw soto ka teme moo min n tun be a ta kalan la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 76,
+      "original": "Ne ma deli ka mɔgɔ latilen ani kɔfɛ ne y’a ye ko ne tun ye mɔgɔ jugu ye.",
+      "propuesta": "N nenemaŋ moo doo lafiloo tilindi ka o koola loŋ ko nte tun filita."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 77,
+      "original": "N maŋ km 10 ka ca boli course doo la nene",
+      "propuesta": "N nenemaŋ km 10 ka ca boli course doo la"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 78,
+      "original": "N maŋ jinelu lafiñe nene",
+      "propuesta": "N nenemaŋ jinelu lafiñe"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 79,
+      "original": "N maŋ hakili ko IST doo be n na nene",
+      "propuesta": "N nenemaŋ hakili ko IST doo be n na"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 80,
+      "original": "N maŋ moo doo kritiker ka o koola loŋ ko a ye conversation bee men nene",
+      "propuesta": "N nenemaŋ moo doo kritiker ka o koola loŋ ko a ye conversation bee men"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 81,
+      "original": "N ma deli ka arbitre kɔrɔfɔ k’a sɔrɔ n ma tulon ye ka ɲɛ.",
+      "propuesta": "N nenemaŋ arbitre jalay ni n ma tuloŋo je ka ñi."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 82,
+      "original": "N ma deli ka mɔgɔ dɔ ka fɔli diya kɔrɔfɔ ni nɔgɔ lakika bɛ n ka fɔlisenw kan.",
+      "propuesta": "N nenemaŋ moo la donkili kanuya jalay, n ka playlists kono donkili jaw caman be yen."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 83,
+      "original": "N ma deli ka kumajugu kɔrɔfɔ, ka tila ka kunnafoni bɛɛ ɲini.",
+      "propuesta": "N nenemaŋ potins jalay ka a koo bo o ka kunnafoni bee ñini."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 84,
+      "original": "Ne ma deli ka nbɛda tigɛ k’a sɔrɔ ne ma boli ka taa mɔgɔ dɔ la min bɛ ne dɔn.",
+      "propuesta": "N nenemaŋ sira tigé walasa n kana beŋ moo min n b'a loŋ na."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 85,
+      "original": "N maŋ san kura ka décision ñuma doo mara fo labaŋ nene",
+      "propuesta": "N nenemaŋ san kura ka décision ñuma doo mara fo labaŋ"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 86,
+      "original": "N maŋ moo ka photo koro doo liker ni n b'a stalker nene",
+      "propuesta": "N nenemaŋ moo ka foto koro doo liker ni n be a profil juubee dogo la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 87,
+      "original": "N maŋ claque di koo la levrette tuma nene",
+      "propuesta": "N nenemaŋ moo doo juwo gosi same tuma wuloo position na."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 88,
+      "original": "N maŋ date doo bila a makono ka na bali nene",
+      "propuesta": "N nenemaŋ date doo bila a makono ka na bali"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 89,
+      "original": "N maŋ anulingus ke nene",
+      "propuesta": "N nenemaŋ moo juudaa new."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 90,
+      "original": "N maŋ sebennin doo di n telefonoo nimoro ye nene",
+      "propuesta": "N nenemaŋ sebennin doo di n telefonoo nimoro ye"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 91,
+      "original": "N ma deli ka yaala siɲɛ caman ka mobili jɔyɔrɔ ɲini bawo n ma ɛrɔ fila sara.",
+      "propuesta": "N nenemaŋ munumunu siñaa caman ka motoo jooda ñini walasa n kana 66 GMD / 12.000 GNF sara."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 92,
+      "original": "Ne ma deli ka juru min ka dɔgɔ ni ɛrɔ fila ye ani ne jigi tun b’a la gundo la ko tɔ kelen bɛna ɲinɛ o kɔ.",
+      "propuesta": "N nenemaŋ juru min ka dogo 66 GMD / 12.000 GNF ti, n jigi tun be a la gundo la ko moo min di n ma be ñine a koo."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 93,
+      "original": "N ma deli ka kakawo mugu suguya dɔ lafasa ka tɛmɛ dɔ wɛrɛ kan ni fanga ye min ka gɛlɛn ka jo di.",
+      "propuesta": "N nenemaŋ cacao mugu marque doo lakanta ka teme doo were kaŋ ni fanka belebele ye."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 94,
+      "original": "N ma deli ka laadala dumuni labɛncogo kɛrɛnkɛrɛnnen dɔ lafasa i n’a fɔ jamana ka ko don.",
+      "propuesta": "N nenemaŋ domoda labencogo doo lakanta i ko jamana la ko belebele don."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 95,
+      "original": "N maŋ moo doo bila sex nege be a la nene",
+      "propuesta": "N nenemaŋ moo doo bila same hawa be a la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 96,
+      "original": "Ne ma deli ka farikoloɲɛnajɛ dabila bawo fɛn dɔ ye ne tɔɔrɔ min ye ne dimi dabila cogo kabakoma na ni ne sera so.",
+      "propuesta": "N nenemaŋ sport bila barisa feŋ doo ye n tooro, dimi wo banna ni n sera so."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 97,
+      "original": "N maŋ wulu boli to sira kan nene",
+      "propuesta": "N nenemaŋ wuloo buuroo to sira kaŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 98,
+      "original": "Ne ma deli ka cikan to jaabibali la bawo waati caman tɛmɛna ani ne maloyara.",
+      "propuesta": "N nenemaŋ kuma doo to jaabibali la barisa waati caman temena, o ye n maloya."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 99,
+      "original": "N ma deli ka minɛn to frigo kɔnɔ kabini waati jan fo a dabɔli tun bɛ siran.",
+      "propuesta": "N nenemaŋ récipient to frigo kono waati jan fiŋ fo a dayelelo be n silandi."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 100,
+      "original": "N ma deli ka fili walima fiɲɛ dɔ to a ma ɲɛnabɔ kalo caman kɔnɔ bawo \"a bɛ baara kɛ hali bi.\"",
+      "propuesta": "N nenemaŋ feŋ tiñaa doo to a ma laben kalo caman kono barisa « a be baara ke hali bii »."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 101,
+      "original": "N ma deli ka application telechargé, n y’a da wuli siɲɛ kelen, n y’a da wuli tugun abada.",
+      "propuesta": "N nenemaŋ app download ke, ka a dayele siñaa kiliŋ, ka a dayele bali kokura."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 102,
+      "original": "N maŋ souhait ke ko couple doo ka bo ñoo na walasa n ka u kiliŋ draguer nene",
+      "propuesta": "N nenemaŋ lafita moo fila ka bo ñoo la walasa n ka u kiliŋ kanu ñini."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 103,
+      "original": "N maŋ moo doo virginity bo nene",
+      "propuesta": "N nenemaŋ ke moo foloo ye min ye moo doo same."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 104,
+      "original": "Ne ma deli ka foli segin min ma ɲɛsin ne ma tiɲɛ na.",
+      "propuesta": "N nenemaŋ kontongo jaabi min tun ma fo n ma."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 105,
+      "original": "N maŋ pénis dessin ke mobili nogolen kan nene",
+      "propuesta": "N nenemaŋ jakaroo dessin ke motoo nogolen kaŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 106,
+      "original": "N maŋ fo « n b'i kanu » ni n ma a hakili nene",
+      "propuesta": "N nenemaŋ fo « n b'i kanu » ni n ma a hakili"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 107,
+      "original": "N maŋ moo were too fo sex tuma nene",
+      "propuesta": "N nenemaŋ moo were too fo same tuma"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 108,
+      "original": "N maŋ fo « dolo te tugun abada » party belebele koola nene",
+      "propuesta": "N nenemaŋ a fo « n te dolo min na kokura muk » dolo minoo koola."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 109,
+      "original": "N ma deli k’a fɔ ko Nowɛli man di n ye o kɔfɛ n ye seliw ta kosɛbɛ.",
+      "propuesta": "N nenemaŋ a fo ko Salibaa ma di n ye, ka o koola saloo ke baake."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 110,
+      "original": "Ne ma deli k’a fɔ ko filimu dɔ ka di ne ye bawo ne tun t’a fɛ ka sɔsɔli kɛ ni mɔgɔ si ye.",
+      "propuesta": "N nenemaŋ a fo ko fiimoo doo ka di n ye barisa n tun ma fe ka ñoososo ke ni moo si ye."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 111,
+      "original": "N ma deli k'a Fɔ ko \"i n'a fɔ n jɛɲɔgɔn y'a ɲɛfɔ cogo min na\" bari n tun tɛ hakilina fu ye n bɛna min Fàra o kan.",
+      "propuesta": "N nenemaŋ a fo « i ko n teri ye a ñafo cogo min na » barisa n tun ma loŋ mun n bena fara wo kaŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 112,
+      "original": "N ma deli k'a fɔ ko \"n bɛ se\" k'a sɔrɔ n ma bɔ so fɔlɔ.",
+      "propuesta": "N nenemaŋ a fo « n be se la » n tun ma bo so foloo."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 113,
+      "original": "N ma deli k'a fɔ ko \"n bɛ daminɛ sini\" ka tɛmɛ tile saba kan ka tugu ɲɔgɔn na.",
+      "propuesta": "N nenemaŋ a fo « saama n be damine la » tile saba ka teme ka ñoo no taa."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 114,
+      "original": "N ma deli k'a fɔ ko \"n t'a fɛ\" fɛn dɔ la, a jɛlen don ko n tun t'a janto min na.",
+      "propuesta": "N nenemaŋ a fo « a te n ko ye » feŋ min tun be n ka ko ye tiñe la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 115,
+      "original": "N ma deli k'a fɔ ko \"Ne ka kan n'a ye\" sanni n ka wariko latigɛ min bɛ nimisa.",
+      "propuesta": "N nenemaŋ a fo « n ka kan niŋ o ye » sani n ka kodoo la suwaali jaw ke."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 116,
+      "original": "N ma deli k'a fɔ ko \"a tɛ ka kɔrɔfɔ\" k'a sɔrɔ n tun jɛlen don kosɛbɛ ko n bɛ taa kɔrɔfɔ kɛ.",
+      "propuesta": "N nenemaŋ a fo « n ma fe ka jalay » n ye a loŋ tiñe la ko n bena moo jalay."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 117,
+      "original": "N ma deli k'a fɔ ko \"o de y'a to n bɛ impositi sara\" fɛn dɔ la, n'a sɔrɔla o ni n ka impositi tɛ ɲɔgɔn ta.",
+      "propuesta": "N nenemaŋ a fo « o le koson n be impôt sara » feŋ min ni n ka impôtolu te ñoo ta la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 118,
+      "original": "N ma deli k'a fɔ ko \"what a shitty mobile phone\" k'a sɔrɔ gɛlɛya tun ye ne ta ye ka jɛya.",
+      "propuesta": "N nenemaŋ a fo « telefonoo jaw! » waati min na geleyaa tun mu nte ta le ti."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 119,
+      "original": "N ma deli k'a fɔ ko \"no offense\" ka sɔrɔ ka mɔgɔ dɔ dusu tiɲɛ.",
+      "propuesta": "N nenemaŋ a fo « kana dimi » sani n ka moo doo jusoo tiñe."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 120,
+      "original": "N ma deli k'a fɔ ko \"kelen ani an taara\" k'a dɔn kosɛbɛ ko nkalon tun don.",
+      "propuesta": "N nenemaŋ a fo « kopoo kiliŋ, an be taa la » n ye a loŋ ko ngalon don."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 121,
+      "original": "N ma deli k'a fɔ ko \"Ne y'o kɛ\" ka farikoloɲɛnajɛ profesɛriw lajɛ ka bɔ dilan kan.",
+      "propuesta": "N nenemaŋ a fo « nte tun b'a ke » ni n be sport professionnel juubee sofa kaŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 122,
+      "original": "N ma deli k'a fɔ ko \"Ne tɛ kiri tigɛ\" o yɔrɔnin bɛɛ ka sɔrɔ ka kiri tigɛ.",
+      "propuesta": "N nenemaŋ a fo « n buka moo jalay » sani n ka moo doo jalay."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 123,
+      "original": "N ma deli ka sɔsɔli kɛ ɲɛgɛn papiye kurulen ka kan ka bila cogo min na.",
+      "propuesta": "N nenemaŋ ñoososo ke papier kabinee bila cogo kan."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 124,
+      "original": "N ma deli ka sɔsɔli kɛ fiɲɛbɔlan funteni kan.",
+      "propuesta": "N nenemaŋ ñoososo ke climatiseur température kaŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 125,
+      "original": "N ma deli ka sɔsɔliba kɛ ni ananas piza ka kan ka kɛ yen.",
+      "propuesta": "N nenemaŋ ñoososo belebele ke ni pizza ni ananas ye ka kan ka ke."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 126,
+      "original": "N maŋ claque soto sex tuma ka a diya n ye nene",
+      "propuesta": "N nenemaŋ claque soto same tuma ka a diya n ye"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 127,
+      "original": "Dramu ma deli ka diya ne ye tiɲɛ na min ni ne tɛ ɲɔgɔn ta abada.",
+      "propuesta": "N nenemaŋ nisondiyaa belebele soto drama doo la min ni nte te ñoo ta la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 128,
+      "original": "N maŋ sperme don ke nene",
+      "propuesta": "N nenemaŋ maniyo di."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 129,
+      "original": "N maŋ sinoo plage la nene",
+      "propuesta": "N nenemaŋ sinoo plage la"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 130,
+      "original": "N maŋ moo doo min be yan ka orientation sexuelle sigiya nene",
+      "propuesta": "N nenemaŋ moo doo min be yan ka orientation sexuelle sigiya"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 131,
+      "original": "N maŋ n yere orientation sexuelle sigiya nene",
+      "propuesta": "N nenemaŋ n yere orientation sexuelle sigiya"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 132,
+      "original": "N maŋ sigiya ko n ye sex ke ni moo doo tiñe na nene",
+      "propuesta": "N nenemaŋ sigiya ni n ye moo doo same tiñe la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 133,
+      "original": "N maŋ sigiya ko a donna kaban wa nene",
+      "propuesta": "N nenemaŋ sigiya ko a donna kaban wa"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 134,
+      "original": "N maŋ relation ke min temena san fila kan nene",
+      "propuesta": "N nenemaŋ kanuya ke min temena san fila kaŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 135,
+      "original": "N maŋ nimisa sex keli la ni ex ye nene",
+      "propuesta": "N nenemaŋ hakiloo to ko n ni n ex ka same kokura."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 136,
+      "original": "N maŋ moo doo min walasa n ka a seduire nene",
+      "propuesta": "N nenemaŋ moo doo caakindi walasa n ka a kanu ñini."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 137,
+      "original": "Ne ma deli ka kalan daminɛ kosɛbɛ su fɛ ka kɔn o ɲɛ.",
+      "propuesta": "N nenemaŋ kalan damine tiñe la suwo min be examenoo foloo la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 138,
+      "original": "N ma deli ka dumunikɛcogo daminɛ jumadon na k’a bila jahanama la ka kɔn karidon ɲɛ.",
+      "propuesta": "N nenemaŋ régime damine lundi la ka a bila sani mercredi."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 139,
+      "original": "N ma deli ka seriyali daminɛ dɔrɔn bawo bɛɛ tun bɛ kuma o kan.",
+      "propuesta": "N nenemaŋ série doo damine barisa bee tun be kuma a kaŋ doroŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 140,
+      "original": "N maŋ moo were ka sex-toylu soto nene",
+      "propuesta": "N nenemaŋ moo were ka sex-toylu soto"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 141,
+      "original": "Ne ma deli ka sɔsɔli dɔ dege ne hakili la ani ka se sɔrɔ ni dugukolo yɛrɛyɛrɛ ye.",
+      "propuesta": "N nenemaŋ ñoososo doo ke n hakili la ka se belebele soto a la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 142,
+      "original": "N maŋ don bordel la nene",
+      "propuesta": "N nenemaŋ don bordel la"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 143,
+      "original": "Ne ma deli ka taama ka don so dɔ kɔnɔ ka ɲinɛ pewu ne tun bɛ taa min na.",
+      "propuesta": "N nenemaŋ don buŋo doo kono ka ñine pewu munne n tun be taa ke la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 144,
+      "original": "N ma deli ka papiye di n ma k’a sɔrɔ n ma segin k’a kalan bawo a ka fisa n ma n kana o dɔn.",
+      "propuesta": "N nenemaŋ baara di n karamoo ma ni n ma a kalan kokura barisa n tun ma fe ka a loŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 145,
+      "original": "N ma deli ka mobili transfer ci ni hakilina ye min bɛ se ka kɛ kiritigɛlaw ka dalilu ye.",
+      "propuesta": "N nenemaŋ kodoo ci mobile money fe ni kuma min be se ka ke tribunal la daliloo ye."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 146,
+      "original": "N maŋ message sexy ci moo fililen ma nene",
+      "propuesta": "N nenemaŋ message sexy ci moo fililen ma"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 147,
+      "original": "N ma deli ka \"hahahaha\" ci k'a sɔrɔ n ma 'ɲɔ̀gɔn 'ɲɔ̀gɔn Dòn hali dɔɔnin.",
+      "propuesta": "N nenemaŋ « hahahaha » ci n ma jele hali doonin."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 148,
+      "original": "N maŋ roter moo doo sumbu tuma nene",
+      "propuesta": "N nenemaŋ roter moo doo sumbu tuma"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 149,
+      "original": "N maŋ seben n ex ma n saouler don nene",
+      "propuesta": "N nenemaŋ seben n ex ma n caakiriŋ don."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 150,
+      "original": "N maŋ moo doo min be yan sex mankan men nene",
+      "propuesta": "N nenemaŋ moo doo min be yan men a be same la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 151,
+      "original": "N maŋ n teri fila sex mankan men nene",
+      "propuesta": "N nenemaŋ n teri fila men u be same la ñoo la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 152,
+      "original": "N ma deli ka dɔnkili kelen lamɛn siɲɛ caman fo n labanna k’a kɔniya.",
+      "propuesta": "N nenemaŋ donkili kiliŋ men siñaa caman fo n ye a koniya."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 153,
+      "original": "Ne ma deli ka sara don makɔnɔ i n’a fɔ Noɛli.",
+      "propuesta": "N nenemaŋ sara tile makono i ko Salibaa tile."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 154,
+      "original": "N maŋ moo doo espionner douche kono nene",
+      "propuesta": "N nenemaŋ moo doo juubee dogo la a be a ko kaŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 155,
+      "original": "N maŋ vestiaire espionner min sexe be n ta ka kanuya fe nene",
+      "propuesta": "N nenemaŋ vestiaire kono juubee dogo la sexe min ka di n ye."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 156,
+      "original": "N maŋ ski ke nene",
+      "propuesta": "N nenemaŋ ski ke"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 157,
+      "original": "N maŋ fa sa party la nene",
+      "propuesta": "N nenemaŋ sa surun feeto la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 158,
+      "original": "N maŋ relation ke ni moo min sex addiction be a la nene",
+      "propuesta": "N nenemaŋ kanuya la ni moo min be same ñini tuma bee ye."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 159,
+      "original": "N maŋ don friendzone la nene",
+      "propuesta": "N nenemaŋ don friendzone la"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 160,
+      "original": "N maŋ tile fila ka ca ke n ma ko nene",
+      "propuesta": "N nenemaŋ tile fila ka ca ke n ma ko"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 161,
+      "original": "N maŋ san kiliŋ ke sex ma ke kabini n ye sex damine nene",
+      "propuesta": "N nenemaŋ san kiliŋ ke n ma sameroo ke kabini n ka foloo."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 162,
+      "original": "N ma deli ka damatɛmɛ maana dɔ la fo n’a kɛra nsiirin ye fɛɛrɛko siratigɛ la.",
+      "propuesta": "N nenemaŋ lakali belebele bonya fo a kera ngalon ye."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 163,
+      "original": "N maŋ signature doo falsifier nene",
+      "propuesta": "N nenemaŋ signature fañima dadaa."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 164,
+      "original": "Ne ma deli ka bɔ kalan na, ka tila ka dimi bawo u ye fɛn nafama dɔ ɲɛfɔ.",
+      "propuesta": "N nenemaŋ kalan bila ka o koola dimi barisa u ye feŋ nafama doo ñafo."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 165,
+      "original": "N maŋ baara walima classe bo hangover koson nene",
+      "propuesta": "N nenemaŋ baara walima classe bila dolo minoo la tooroo koson."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 166,
+      "original": "N maŋ fantasmer ko n be sex ke ascenseur kono nene",
+      "propuesta": "N nenemaŋ hakili la ko n be sameroo ke ascenseur kono."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 167,
+      "original": "N maŋ ke ko n ye feŋ doo ke min n ma ke tiñe na nene",
+      "propuesta": "N nenemaŋ ke ko n ye feŋ doo ke min n ma ke tiñe na"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 168,
+      "original": "N ma deli k’a kɛ i n’a fɔ n bɛ dɔnkili dɔ dɔn walasa n kana kɛ i n’a fɔ bɛnbakɛ.",
+      "propuesta": "N nenemaŋ i yere ke i ko n be donkili doo loŋ walasa n kana ke i ko mamake."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 169,
+      "original": "N ma deli k’a kɛ i n’a fɔ n bɛ filimu laban faamu.",
+      "propuesta": "N nenemaŋ n yere ke i ko n ye fiimoo labaŋ faamu."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 170,
+      "original": "N ma deli k’a kɛ i n’a fɔ n y’a faamu mekanikinikɛla dɔ tun bɛ ka min ɲɛfɔ n ye walasa a kana kɛ i n’a fɔ u bɛ se ka n nanbara nɔgɔya la.",
+      "propuesta": "N nenemaŋ n yere ke i ko n ye a faamu min mécanicien be ñafo n ye walasa a kana hakili ko a be se ka n feere."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 171,
+      "original": "N ma deli k’a kɛ i n’a fɔ n hakili bɛ n ka telefɔni na walasa n kana foli kɛ mɔgɔ dɔ ye.",
+      "propuesta": "N nenemaŋ n yere ke i ko n hakiloo be n telefonoo kaŋ walasa n kana moo doo kontong."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 172,
+      "original": "Ne ma deli k’a kɛ i n’a fɔ ne bɛ fɛn dɔ kɛ tuma min na ne ka patɔrɔn walima ne karamɔgɔ tɛmɛna.",
+      "propuesta": "N nenemaŋ n yere ke i ko n be feŋ doo ke ni n kuntii walima n karamoo temena n koro."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 173,
+      "original": "N maŋ ke ko n sober don n baalu ñaa na nene",
+      "propuesta": "N nenemaŋ n yere ke i ko n ma caaki n baa ni n faa ñaa na."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 174,
+      "original": "N ma deli ka fɛɛrɛko gɛlɛyaw nkalontigɛ walasa ka jo di fɛn dɔ ma n tun ma min kɛ dɔrɔn.",
+      "propuesta": "N nenemaŋ geleya technique fañimalu ñini walasa ka fo sababu min na n ma feŋ doo ke."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 175,
+      "original": "N ma deli k'a Kɛ i n'a fɔ n bɛ mɔgɔ dɔ Dɔn min tùn bɛ n Dɔn k'a jɛya wa n tùn tɛ hakilina fu ye k'u ye jɔnw ye.",
+      "propuesta": "N nenemaŋ n yere ke i ko n be moo doo loŋ min ye n loŋ nka n tun ma loŋ jumaa don."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 176,
+      "original": "N ma deli k’a kɛ i n’a fɔ n bɛ ntolatan dɔn baro senfɛ.",
+      "propuesta": "N nenemaŋ n yere ke i ko n be futbol ko loŋ kumakeli cema."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 177,
+      "original": "N maŋ ke ko nte ye moo doo ka petit ami ye nene",
+      "propuesta": "N nenemaŋ n yere ke i ko n mu moo doo kanuntee le ti."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 178,
+      "original": "N maŋ orgasme imiter nene",
+      "propuesta": "N nenemaŋ orgasme sanka."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 179,
+      "original": "N maŋ sex ke ni moo furulen ye nene",
+      "propuesta": "N nenemaŋ moo furulen same."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 180,
+      "original": "N maŋ sex ke ni moo min sexe be n sexe kiliŋ ye nene",
+      "propuesta": "N nenemaŋ moo min sexe be n sexe kiliŋ ye same."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 181,
+      "original": "N maŋ sex ke ni moo min n ye loŋ tile kiliŋ na ye nene",
+      "propuesta": "N nenemaŋ moo min n ye loŋ tile kiliŋ na same."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 182,
+      "original": "N maŋ sex ke ni moo min ka dindingolu be yen ye nene",
+      "propuesta": "N nenemaŋ moo min ka dindingolu be yen same."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 183,
+      "original": "N maŋ sex ke ni moo kiliŋ min tuloŋkeelaa were fana ye sex ke a fe nene",
+      "propuesta": "N nenemaŋ moo min tuloŋkeelaa were fana ye same."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 184,
+      "original": "N maŋ sex ke muso ka kalo tuma nene",
+      "propuesta": "N nenemaŋ sameroo ke muso ka kalo tuma"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 185,
+      "original": "N maŋ sex ke kokura ni n ex ye an bolen ñoo na koola nene",
+      "propuesta": "N nenemaŋ n ex same kokura ni an bolen ñoo na koola."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 186,
+      "original": "N maŋ sex ke ni n ka bagan be room kono nene",
+      "propuesta": "N nenemaŋ sameroo ke n ka daafeño be laabuŋo kono."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 187,
+      "original": "N maŋ sex ke ni n baarakeñogon ye nene",
+      "propuesta": "N nenemaŋ n baarakeñogon same."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 188,
+      "original": "N maŋ sex ke ni n denbaya moo doo ye abada. +2 minni ni i bo dugu misen doo la",
+      "propuesta": "N nenemaŋ n denbaya moo doo same. +2 minni ni i bo dugu misen doo la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 189,
+      "original": "N maŋ sex ke ni touriste ye nene",
+      "propuesta": "N nenemaŋ touriste doo same."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 190,
+      "original": "N maŋ sex ke n teri wara nene",
+      "propuesta": "N nenemaŋ sameroo ke n teri wara"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 191,
+      "original": "N maŋ sex ke kungo kono nene",
+      "propuesta": "N nenemaŋ sameroo ke kungo kono"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 192,
+      "original": "N maŋ sex ke mobili capot kan nene",
+      "propuesta": "N nenemaŋ sameroo ke mobili capot kan"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 193,
+      "original": "N maŋ sex ke cinéma la nene",
+      "propuesta": "N nenemaŋ sameroo ke cinéma la"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 194,
+      "original": "N maŋ sex ke mobili kono nene",
+      "propuesta": "N nenemaŋ sameroo ke mobili kono"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 195,
+      "original": "N maŋ sex ke n baalu chambre kono nene",
+      "propuesta": "N nenemaŋ sameroo ke n baa ni n faa laabuŋo kono."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 196,
+      "original": "N maŋ sex ke baara yoro la nene",
+      "propuesta": "N nenemaŋ sameroo ke baara yoro la"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 197,
+      "original": "N maŋ sex ke piscine kono nene",
+      "propuesta": "N nenemaŋ sameroo ke piscine kono"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 198,
+      "original": "N maŋ sex ke plage la nene",
+      "propuesta": "N nenemaŋ sameroo ke plage la"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 199,
+      "original": "N maŋ sex ke yoro public la nene",
+      "propuesta": "N nenemaŋ sameroo ke yoro public la"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 200,
+      "original": "N maŋ sex ke tente kono nene",
+      "propuesta": "N nenemaŋ sameroo ke tente kono"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 201,
+      "original": "N maŋ sex ke table kan nene",
+      "propuesta": "N nenemaŋ sameroo ke table kan"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 202,
+      "original": "N maŋ sex ke ni moo were tun be so nene",
+      "propuesta": "N nenemaŋ sameroo ke ni moo were tun be so"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 203,
+      "original": "N maŋ sex ke ni n be porno film laje nene",
+      "propuesta": "N nenemaŋ sameroo ke ni n be porno fiimoo juubee."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 204,
+      "original": "N maŋ sex ke ni n yere ma a fe tiñe na nene",
+      "propuesta": "N nenemaŋ sameroo ke ni n yere ma a fe tiñe na"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 205,
+      "original": "N maŋ chicha min nene",
+      "propuesta": "N nenemaŋ chicha min"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 206,
+      "original": "N maŋ sigareti min n baalu fe nene",
+      "propuesta": "N nenemaŋ sigareti min n baa ni n faa fe."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 207,
+      "original": "N maŋ sigareti min n denbaya moo doo fe nene",
+      "propuesta": "N nenemaŋ sigareti min n denbaya moo doo fe"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 208,
+      "original": "N maŋ kannabis min nene",
+      "propuesta": "N nenemaŋ kannabis min"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 209,
+      "original": "Ne ma deli ka wari bɔ walasa ka n yɛrɛ kisi cɛsiri yelikɛbali dɔ la.",
+      "propuesta": "N nenemaŋ kodoo bo walasa n kana baara misen kosebe ke."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 210,
+      "original": "N maŋ wari nogoya temenen bo fini na tile kiliŋ doroŋ nene",
+      "propuesta": "N nenemaŋ 13.200 GMD / 2.400.000 GNF ka ca bo fini na tile kiliŋ doroŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 211,
+      "original": "N maŋ wari bo dolo la ka teme dumuni kan kalo kiliŋ nene",
+      "propuesta": "N nenemaŋ wari bo dolo la ka teme dumuni kan kalo kiliŋ"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 212,
+      "original": "N maŋ gémir kanba kosebe nene",
+      "propuesta": "N nenemaŋ gémir kanba kosebe"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 213,
+      "original": "N ma deli ka fɛn dɔ ta k’a jira ko a bɛna baara kɛ tugun.",
+      "propuesta": "N nenemaŋ feŋ doo gosi doonin ka hakili ko a bena baara ke kokura."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 214,
+      "original": "N maŋ n boss peren nene",
+      "propuesta": "N nenemaŋ n kuntii peren."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 215,
+      "original": "N maŋ porno video doo bila favoris la nene",
+      "propuesta": "N nenemaŋ porno video doo bila favoris la"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 216,
+      "original": "N ma deli ka dumunikɛminɛn dɔ mara dumunikɛminɛn wɛrɛ kɔnɔ.",
+      "propuesta": "N nenemaŋ supermarché ka saakoo doo mara saakoo were kono."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 217,
+      "original": "N ma deli ka kɛsu lankolon mara kalo caman kɔnɔ bawo \"a nafa ka bon fɛn dɔ la tiɲɛ na.\"",
+      "propuesta": "N nenemaŋ caisse lankolon doo mara kalo caman kono barisa « a bena nafaa don feŋ doo la »."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 218,
+      "original": "Ne ma deli ka kuma ni sokɔnɔbagan ye i n’a fɔ u ye ne ka gɛlɛyaw bɛɛ faamu cogo dafalen na.",
+      "propuesta": "N nenemaŋ kuma ni n ka so daafeño ye i ko a ye n ka geleyaalu bee faamu kosebe."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 219,
+      "original": "N ma deli ka foto 30 ta minnu bɛ ɲɔgɔn ta kosɛbɛ walasa ka laban ka fɔlɔ ta.",
+      "propuesta": "N nenemaŋ foto 30 ta minnu be ñoo ta la kosebe ka ban ka foto foloo bila Internet kaŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 220,
+      "original": "N maŋ feŋ sexuel doo ke école walima université la nene",
+      "propuesta": "N nenemaŋ feŋ sexuel doo ke école walima université la"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 221,
+      "original": "N maŋ teriya ke ni moo minnu n ma loŋ ye club toilet kono nene",
+      "propuesta": "N nenemaŋ teriyaa ke ni moo minnu n ma loŋ ye disco ka kabinee kono."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 222,
+      "original": "N maŋ sumbu doo kaçer waati labaŋ na nene",
+      "propuesta": "N nenemaŋ n kuŋo yelema ka sumbu bali a be ke la waati labaŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 223,
+      "original": "N maŋ classe skip nene",
+      "propuesta": "N nenemaŋ classe bila sababu te."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 224,
+      "original": "N maŋ naturisme ke plage la nene",
+      "propuesta": "N nenemaŋ naturisme ke plage la"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 225,
+      "original": "N maŋ branlette entre les seins ke walima soto nene",
+      "propuesta": "N nenemaŋ sameroo ke ni sinolu ce la walima a ke n la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 226,
+      "original": "N maŋ parachute jump ke nene",
+      "propuesta": "N nenemaŋ parachutisme ke."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 227,
+      "original": "N ma deli ka bungee jumping kɛ",
+      "propuesta": "N nenemaŋ bungee jumping ke."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 228,
+      "original": "N maŋ sexting ke nene",
+      "propuesta": "N nenemaŋ sexting ke"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 229,
+      "original": "N maŋ snowboard ke nene",
+      "propuesta": "N nenemaŋ snowboard ke"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 230,
+      "original": "N maŋ surf ke nene",
+      "propuesta": "N nenemaŋ surf ke"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 231,
+      "original": "N maŋ topless ke nene",
+      "propuesta": "N nenemaŋ topless ke"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 232,
+      "original": "N maŋ 69 ke nene",
+      "propuesta": "N nenemaŋ 69 ke"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 233,
+      "original": "N maŋ roter concours la nene",
+      "propuesta": "N nenemaŋ roter concours la"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 234,
+      "original": "N maŋ stream ke Twitch kan nene",
+      "propuesta": "N nenemaŋ direct ke Twitch kaŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 235,
+      "original": "N maŋ bo yoro doo ni n ma sara nene",
+      "propuesta": "N nenemaŋ bo yoro doo ni n ma sara"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 236,
+      "original": "N maŋ strip-tease ke nene",
+      "propuesta": "N nenemaŋ strip-tease ke"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 237,
+      "original": "N maŋ plan à trois ke nene",
+      "propuesta": "N nenemaŋ sameroo ke moo saba la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 238,
+      "original": "N ma deli ka ɲɛjirali kɛ k’a sɔrɔ n ma slide kalan fɔlɔ min dira n ma.",
+      "propuesta": "N nenemaŋ présentation ke ni n ma diapositivo min dira n ma kalan folo."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 239,
+      "original": "N ma deli ka dumuni foto ta wa n y’a ta ka ban tuma min na a tun bɛ nɛnɛ kaban.",
+      "propuesta": "N nenemaŋ dumuni foto ta, waati min n banna a tala a tun sumata kaban."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 240,
+      "original": "N ma deli ka foto ta degeliw kɔfɛ bawo miniti tan kɔnɔ a kɛra i n’a fɔ n barika ka bon.",
+      "propuesta": "N nenemaŋ foto ta sport koola barisa miniti taŋ kono n fanka tun ka bon ñaa na."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 241,
+      "original": "N maŋ moo minnu n ye sumbu liste ke nene",
+      "propuesta": "N nenemaŋ moo minnu n ye sumbu liste ke"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 242,
+      "original": "N maŋ foono n yere fe walasa n ka min too ke nene",
+      "propuesta": "N nenemaŋ foono n yere fe walasa n ka min too ke"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 243,
+      "original": "N maŋ boli police ñaa nene",
+      "propuesta": "N nenemaŋ boli police ñaa"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 244,
+      "original": "N maŋ taa classe la n saouler don nene",
+      "propuesta": "N nenemaŋ taa classe la n caakiriŋ don."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 245,
+      "original": "N maŋ taa classe la n défoncé don nene",
+      "propuesta": "N nenemaŋ taa classe la n ye drogue min."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 246,
+      "original": "N ma deli ka taa kalan na k’a sababu kɛ u ye tɔgɔla weleli ta dɔrɔn.",
+      "propuesta": "N nenemaŋ taa kalan na barisa u tun be moolu too wele doroŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 247,
+      "original": "Ne ma deli ka taa taabolo dɔ kɛ min dalen b’a la ko papiyew bɛɛ tun bɛ ne bolo ani ko ne mago tun bɛ papiye min na tigitigi, ne tununna o la.",
+      "propuesta": "N nenemaŋ taa démarche doo ke n dalen a la ko papiyoolu bee be n bulu, ka a je ko n mako be papiyoo min na, o tununna."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 248,
+      "original": "N maŋ don casino la nene",
+      "propuesta": "N nenemaŋ don casino la"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 249,
+      "original": "N maŋ don strip-tease club la nene",
+      "propuesta": "N nenemaŋ don strip-tease club la"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 250,
+      "original": "Ne ma deli ka taa ɛkizamɛn na min bɛ da dannaya kan ka tɛmɛ dɔnniya kan.",
+      "propuesta": "N nenemaŋ taa examen na ka da lafiñeroo kaŋ ka teme loŋeroo kaŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 251,
+      "original": "N maŋ taa festival la nene",
+      "propuesta": "N nenemaŋ taa festival la"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 252,
+      "original": "N maŋ hôtel chambre ta sex doroŋ koson nene",
+      "propuesta": "N nenemaŋ hôtel la buŋo ta sameroo doroŋ koson."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 253,
+      "original": "N maŋ taa toilet la sara waati ka moo were to a ka n ta sara nene",
+      "propuesta": "N nenemaŋ taa kabinee to sara waati ka moo were to a ka n ta sara."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 254,
+      "original": "N maŋ taa cinéma la ni n kuntilenna foloo ye moo doo maga ye nene",
+      "propuesta": "N nenemaŋ taa cinéma la ni moo doo ye walasa n ka a fari maga doroŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 255,
+      "original": "N maŋ taa psy fe nene",
+      "propuesta": "N nenemaŋ taa psy fe"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 256,
+      "original": "N maŋ kabristan laje su fe nene",
+      "propuesta": "N nenemaŋ kabristan laje su fe"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 257,
+      "original": "N maŋ bo so ni underwear te n na nene",
+      "propuesta": "N nenemaŋ bo so ni fanoo te n na."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 258,
+      "original": "N maŋ moo doo pousser ka a partner bila nene",
+      "propuesta": "N nenemaŋ moo doo lafiñe ka a kanuntee bila."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 259,
+      "original": "N maŋ n baalu toño cogo jugu la nene",
+      "propuesta": "N nenemaŋ n baa ni n faa toño cogo jaw la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 260,
+      "original": "N ma deli k’a ɲini ka fɛn dɔ labɛn so kɔnɔ, n y’a juguya ka sɔrɔ n y’a kɛ i n’a fɔ a tun bɛ ten kaban.",
+      "propuesta": "N nenemaŋ je ka feŋ doo laben so kono, ka a juguya, ka o koola n yere ke i ko a tun be ten kaban."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 261,
+      "original": "N maŋ jine doo wele essayer abada. +3 minni ni a kera",
+      "propuesta": "N nenemaŋ je ka jine doo wele. +3 minni ni a kera."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 262,
+      "original": "N maŋ celebrity doo draguer essayer nene",
+      "propuesta": "N nenemaŋ je ka moo loŋnen doo kanu ñini."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 263,
+      "original": "N maŋ n teri doo exciter essayer nene",
+      "propuesta": "N nenemaŋ je ka n teri doo la same hawa wuli."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 264,
+      "original": "N maŋ sexe anal essayer ka jo barisa a be taa jugu nene",
+      "propuesta": "N nenemaŋ je ka sexe anal ke nka a ma taa ñaa."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 265,
+      "original": "N maŋ role-play ke sex waato nene",
+      "propuesta": "N nenemaŋ moo were sanka same waati."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 266,
+      "original": "N maŋ role-play/RPG tuloŋ nene",
+      "propuesta": "N nenemaŋ role-play/RPG tuloŋ"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 267,
+      "original": "N maŋ kaboo tuloŋ nene",
+      "propuesta": "N nenemaŋ kaboo tuloŋ"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 268,
+      "original": "N maŋ biscuit tuloŋ nene",
+      "propuesta": "N nenemaŋ biscuit tuloŋ ke min kono moolu ka maniyo be bila biscuit kaŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 269,
+      "original": "N maŋ Wombo Combo tuloŋ nene",
+      "propuesta": "N nenemaŋ Wombo Combo tuloŋ"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 270,
+      "original": "N maŋ Wombo Combo tuloŋ sani bi su nene",
+      "propuesta": "N nenemaŋ Wombo Combo tuloŋ sani bi su"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 271,
+      "original": "N maŋ beer pong tuloŋ nene",
+      "propuesta": "N nenemaŋ beer pong tuloŋ"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 272,
+      "original": "N maŋ paintball tuloŋ nene",
+      "propuesta": "N nenemaŋ paintball tuloŋ"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 273,
+      "original": "N maŋ strip-poker tuloŋ nene",
+      "propuesta": "N nenemaŋ strip-poker tuloŋ"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 274,
+      "original": "N maŋ lere 500 ka ca ke video game kiliŋ na nene",
+      "propuesta": "N nenemaŋ lere 500 ka ca ke videojogo kiliŋ na."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 275,
+      "original": "N ma deli ka kiri tigɛ foroba bolifɛnw bɛɛ kan n makuntɔ.",
+      "propuesta": "N nenemaŋ moolu bee jalay n makuntuŋ transport public kono."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 276,
+      "original": "N maŋ moo anus yalayala walima moo ma n ta yalayala nene",
+      "propuesta": "N nenemaŋ moo juudaa new walima moo ye n ta new."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 277,
+      "original": "N maŋ moo doo telefonoo kalan gundo la nene",
+      "propuesta": "N nenemaŋ moo doo telefonoo kalan gundo la"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 278,
+      "original": "N ma deli ka kunnafoni kalan k’a sɔrɔ n ma cikan da wuli walasa n kana bɔ ɛntɛrinɛti kan.",
+      "propuesta": "N nenemaŋ notification kalan n ma kuma dayele walasa n kana bo online."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 279,
+      "original": "N maŋ n telefonoo korota sanfe bee ka social media soto essayer nene",
+      "propuesta": "N nenemaŋ n telefonoo korota sanfe bee ka réseau soto."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 280,
+      "original": "N maŋ moo doo draguer walasa moo were ka jalousie soto nene",
+      "propuesta": "N nenemaŋ moo doo sumbu walasa moo were ka jalousie soto."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 281,
+      "original": "N maŋ moo doo draguer ni n be relation kono nene",
+      "propuesta": "N nenemaŋ moo doo sumbu ni n be kanuntee soto."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 282,
+      "original": "N maŋ serveur walima serveuse draguer nene",
+      "propuesta": "N nenemaŋ serveur walima serveuse doo sumbu."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 283,
+      "original": "N maŋ moo doo draguer internet kan nene",
+      "propuesta": "N nenemaŋ moo doo kanu ñini Internet kaŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 284,
+      "original": "N maŋ teacher muso doo wele « maman » nene",
+      "propuesta": "N nenemaŋ karamoo musoo wele « baa » filili la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 285,
+      "original": "N maŋ nimoro érotique doo wele nene",
+      "propuesta": "N nenemaŋ nimoro érotique doo wele"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 286,
+      "original": "N maŋ se pré-party la n saouler don nene",
+      "propuesta": "N nenemaŋ se feeto ñaa la n caakiriŋ don."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 287,
+      "original": "N maŋ se baara la n saouler don nene",
+      "propuesta": "N nenemaŋ se baara la n caakiriŋ don."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 288,
+      "original": "N maŋ appareil dentaire don nene",
+      "propuesta": "N nenemaŋ appareil dentaire don"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 289,
+      "original": "N maŋ sock fila minnu te kiliŋ don nene",
+      "propuesta": "N nenemaŋ sokoo fila don minnu te kiliŋ don."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 290,
+      "original": "N maŋ fini kiliŋ don tile fila ñoo koo nene",
+      "propuesta": "N nenemaŋ fini kiliŋ don tile fila ñoo koo"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 291,
+      "original": "N maŋ sock kiliŋ don tile fila ka ca ñoo koo nene",
+      "propuesta": "N nenemaŋ sokoo kiliŋ don tile fila ka ca ñoo koo."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 292,
+      "original": "N ma deli ka na ni sanwiye ye min sirilen bɛ aliminiyɔmu na, n ba ye min labɛn, n si hakɛ min tɛ se ka jate.",
+      "propuesta": "N nenemaŋ na ni sandwich ye min sirilen be papier aluminium kono, n baa ye min laben, n tun korota kaban."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 293,
+      "original": "N maŋ gaine don nene",
+      "propuesta": "N nenemaŋ gaine don"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 294,
+      "original": "N maŋ kasi film ñaa na nene",
+      "propuesta": "N nenemaŋ kasi fiimoo ñaa na."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 295,
+      "original": "N maŋ moo doo ñini a ka da datugu sex tuma nene",
+      "propuesta": "N nenemaŋ moo doo ñini a ka da datugu same tuma"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 296,
+      "original": "N maŋ n boli photo ci nene",
+      "propuesta": "N nenemaŋ n buuroo foto ci."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 297,
+      "original": "N maŋ vocal ci ni n be pisser nene",
+      "propuesta": "N nenemaŋ audio ci ni n be suwo ke."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 298,
+      "original": "N ma deli ka baara bila miniti kelen ka kɔn waati dantigɛlen ɲɛ.",
+      "propuesta": "N nenemaŋ baara di miniti kiliŋ sani waati laban."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 299,
+      "original": "N maŋ moo doo masturber ni n senlu ye nene",
+      "propuesta": "N nenemaŋ moo doo masturber ni n siŋolu ye."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 300,
+      "original": "N maŋ moo doo masturber ni n be mobili boli nene",
+      "propuesta": "N nenemaŋ moo doo masturber waati min a be motoo boli."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 301,
+      "original": "N maŋ moo doo masturber fo a ye orgasme soto nene",
+      "propuesta": "N nenemaŋ moo doo masturber fo a ye orgasme soto"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 302,
+      "original": "N maŋ pisser sira kan nene",
+      "propuesta": "N nenemaŋ suwo ke sira kaŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 303,
+      "original": "N maŋ pisser douche kono nene",
+      "propuesta": "N nenemaŋ suwo ke n ko tuma."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 304,
+      "original": "N maŋ ngalon fo moo doo ma nin group kono nene",
+      "propuesta": "N nenemaŋ ngalon fo moo doo ma nin group kono"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 305,
+      "original": "N maŋ ngalon fo nin tuloŋ kono nene",
+      "propuesta": "N nenemaŋ ngalon fo nin tuloŋ kono"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 306,
+      "original": "N maŋ ngalon fo baara entretien na nene",
+      "propuesta": "N nenemaŋ ngalon fo baara entretien na"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 307,
+      "original": "N maŋ ngalon fo nin tuloŋ tuma nene",
+      "propuesta": "N nenemaŋ ngalon fo nin tuloŋ tuma"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 308,
+      "original": "N maŋ ngalon fo moo minnu n ye sumbu u hake kan nene",
+      "propuesta": "N nenemaŋ ngalon fo moo minnu n ye sumbu u hake kan"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 309,
+      "original": "N maŋ ngalon fo n ka moo doo saya kan walasa n ka feŋ doo bo nene",
+      "propuesta": "N nenemaŋ ngalon fo n ka moo doo saya kan walasa n ka feŋ doo bo"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 310,
+      "original": "N maŋ ngalon fo ko n ye moo doo sumbu nene",
+      "propuesta": "N nenemaŋ ngalon fo ko n ye moo doo sumbu"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 311,
+      "original": "N maŋ ngalon fo n si hake kan nene",
+      "propuesta": "N nenemaŋ ngalon fo n si hake kan"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 312,
+      "original": "N maŋ ngalon fo n yere kan walasa n ka moo doo seduire nene",
+      "propuesta": "N nenemaŋ ngalon fo n yere kaŋ walasa n ka moo doo kanu ñini."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 313,
+      "original": "N maŋ ngalon fo n virginya kan nene",
+      "propuesta": "N nenemaŋ ngalon fo n same foloo kan."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 314,
+      "original": "N maŋ bolo koni saba ka ca don walima soto sex tuma nene",
+      "propuesta": "N nenemaŋ bolo koni saba ka ca don walima soto same tuma"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 315,
+      "original": "N maŋ bolo koni don moo anus kono walima moo ma koni don n ta kono sex tuma nene",
+      "propuesta": "N nenemaŋ bulu konoo don moo juudaa kono walima moo ye a ta don nte ta kono same tuma."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 316,
+      "original": "Ne ma deli ka o waati lajɛ ani segin kelen o kɔfɛ ne tun ka kan k’a lajɛ tugun.",
+      "propuesta": "N nenemaŋ waati juubee, sekondi kiliŋ koola n ka kan ka a juubee kokura."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 317,
+      "original": "N ma deli ka n ka banki jatebɔsɛbɛn lajɛ ani n y’a latigɛ ko a ka fisa ka sɛbɛn in datugu.",
+      "propuesta": "N nenemaŋ n ka banki kontoo juubee ka suwaa ko a ka fisa ka app datugu."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 318,
+      "original": "N maŋ téton kin nene",
+      "propuesta": "N nenemaŋ téton kin"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 319,
+      "original": "N maŋ moo doo ka hakili bila n na jumaa n ye sumbu barisa n tun ñinena nene",
+      "propuesta": "N nenemaŋ moo doo ka n hakiloo bulata jumaa n ye sumbu barisa n tun ñinena."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 320,
+      "original": "Ne ma deli ka dumuni kasa mɛn walasa k’a latigɛ ni a tun bɛ sariya kɔnɔ hali bi ka a dun.",
+      "propuesta": "N nenemaŋ dumuni kasa men ka loŋ ni a ka kan ka domo foloo."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 321,
+      "original": "N maŋ n socklu kasa men u boli koola nene",
+      "propuesta": "N nenemaŋ n sokoolu kasa men u bo koola."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 322,
+      "original": "N maŋ n culotte kasa men a boli koola nene",
+      "propuesta": "N nenemaŋ n culotte kasa men a boli koola"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 323,
+      "original": "N ma ɲinɛ mɔgɔ dɔ tɔgɔ kɔ abada segin damadɔw a y’u yɛrɛ jira kɔfɛ.",
+      "propuesta": "N nenemaŋ moo doo too ñine sekondi doonin a ye a yere jira koola."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 324,
+      "original": "N maŋ ñine ko examen be n bolo nene",
+      "propuesta": "N nenemaŋ ñine ko examen be n bolo"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 325,
+      "original": "N ma ɲinɛ tɔgɔlasɛbɛn dɔ kɔ abada o yɔrɔnin bɛɛ n’a Changé (Yɛlɛma) kɔfɛ.",
+      "propuesta": "N nenemaŋ mot de passe ñine a yelema koola o yoronin bee."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 326,
+      "original": "N ma deli ka fɛn dɔ sara k'a fɔ ko \"i bɛna n bila sisan\" k'a dɔn ko n bɛna mɔgɔ dɔ nɔfɛ dɔgɔkun caman kɔnɔ.",
+      "propuesta": "N nenemaŋ feŋ doo sara ka fo « ali be kodoo ci n ma mobile money fe » ka a loŋ ko n be tugu moo doo koo dogokun caman."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 327,
+      "original": "N maŋ Pornhub Premium sara walima essayer nene",
+      "propuesta": "N nenemaŋ service porno premium sara walima a baara ke."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 328,
+      "original": "N maŋ abonnement sara contenu adulte plateforme la nene",
+      "propuesta": "N nenemaŋ abonnement sara contenu adulte plateforme la"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 329,
+      "original": "N maŋ sex jo ka taa toilet la nene",
+      "propuesta": "N nenemaŋ sameroo jo ka taa kabinee to."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 330,
+      "original": "I have never taken part in an aura battle",
+      "propuesta": "N nenemaŋ aura bataille ke."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 331,
+      "original": "N maŋ manifestation doo la nene",
+      "propuesta": "N nenemaŋ manifestation doo la"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 332,
+      "original": "N maŋ orgie doo la nene",
+      "propuesta": "N nenemaŋ orgie doo la"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 333,
+      "original": "Ne ma deli ka waati caman kɛ ka seriyali dɔ sugandi ka tɛmɛ a filɛli kan.",
+      "propuesta": "N nenemaŋ waati caman ke série doo sugandiroo la ka teme a juubee waati kaŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 334,
+      "original": "N maŋ sinoo se ke horreur film lajeli koola nene",
+      "propuesta": "N nenemaŋ su kiliŋ ke sinoo te fiimoo siranyatoo koson."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 335,
+      "original": "N ma deli ka dumuni komandi dɔrɔn bawo jigitigɛ tun bɛ yen.",
+      "propuesta": "N nenemaŋ dumuni commande ke barisa a da jigita doroŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 336,
+      "original": "N ma deli ka salati komandi ka sɔrɔ ka dumuni sonya mɔgɔ wɛrɛw fɛ.",
+      "propuesta": "N nenemaŋ salade commande ke ka o koola moo toolu ka dumuni son."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 337,
+      "original": "N maŋ sigareti ñini moo min n ma loŋ fe nene",
+      "propuesta": "N nenemaŋ sigareti ñini moo min n ma loŋ fe"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 338,
+      "original": "N maŋ donkili ñini DJ fe nene",
+      "propuesta": "N nenemaŋ donkili ñini DJ fe"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 339,
+      "original": "N maŋ nun nogo doo tugu table jukoro nene",
+      "propuesta": "N nenemaŋ nun nogo doo tugu table jukoro"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 340,
+      "original": "N maŋ hakili ke ka kalo joli go tege nene",
+      "propuesta": "N nenemaŋ hakili la musoo ka kalo jooloo kasa ka di ten."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 341,
+      "original": "N maŋ feŋ min be excitation bo hakili la walasa n ka orgasme kosege nene",
+      "propuesta": "N nenemaŋ feŋ min be same hawa bo hakili la walasa orgasme ka kosege."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 342,
+      "original": "Ne ma deli ka miiri lɛrɛ caman kɔfɛ, ne tun ka kan ka jaabi dafalen min di.",
+      "propuesta": "N nenemaŋ hakili la lere caman koola jaabi ñuma min n tun ka kan ka di."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 343,
+      "original": "N maŋ hakili ko moo doo be sumbu ka jugu kosebe nene",
+      "propuesta": "N nenemaŋ hakili ko moo doo be sumbu ka jugu kosebe"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 344,
+      "original": "N maŋ hakili ko n ka sex ñuma bee kera ni n ex ye nene",
+      "propuesta": "N nenemaŋ hakili la ko n ñenamaya la sameroo beteyaata bee kera ni n ex ye."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 345,
+      "original": "N maŋ hakili ko moo min ye n sumbu ka ñi bee be yan nene",
+      "propuesta": "N nenemaŋ hakili ko moo min ye n sumbu ka ñi bee be yan"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 346,
+      "original": "N maŋ hakili ko moo min be danse ka ñi be sex ke ka ñi fana nene",
+      "propuesta": "N nenemaŋ hakili la ko moo min be doŋ ka ñi be same ka ñi fana."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 347,
+      "original": "N maŋ hakili ko nte ye asexuel ye nene",
+      "propuesta": "N nenemaŋ hakili ko nte ye asexuel ye"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 348,
+      "original": "N ma deli k’a miiri ko odio min bɛ tɛmɛ miniti fila kan, o ka kan ka kɛ sariya sɔsɔli ye.",
+      "propuesta": "N nenemaŋ hakili la ko audio min ka jan ka teme miniti fila ka kan ka ke sariya tiñaa ye."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 349,
+      "original": "N maŋ hakili ko moo doo be yan min be sumbu ka jugu kosebe nene",
+      "propuesta": "N nenemaŋ hakili ko moo doo be yan min be sumbu ka jugu kosebe"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 350,
+      "original": "N maŋ hakili ko moo doo be yan kasa ka jugu nene",
+      "propuesta": "N nenemaŋ hakili ko moo doo be yan kasa ka jugu"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 351,
+      "original": "N ma deli ka miiri \"what a bunch of assholes\" n yɛrɛ ka teri kulu filɛli la.",
+      "propuesta": "N nenemaŋ hakili la « nin moolu ka nalomaya ka bon! » ni n be n terilu juubee."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 352,
+      "original": "N maŋ n virginity bo yoro min te sinoo yoro ye nene",
+      "propuesta": "N nenemaŋ sameroo foloo ke yoro min te laaraŋo kaŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 353,
+      "original": "N maŋ wari belebele tunun casino la nene",
+      "propuesta": "N nenemaŋ 3.300 GMD / 600.000 GNF ka ca tunun casino la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 354,
+      "original": "N maŋ permis de conduire sanction soto route infraction koson nene",
+      "propuesta": "N nenemaŋ permis de conduire sanction soto route infraction koson"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 355,
+      "original": "N maŋ moo doo soto masturbation na nene",
+      "propuesta": "N nenemaŋ moo doo soto masturbation na"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 356,
+      "original": "N maŋ moo doo soto a be n sinlu laje nene",
+      "propuesta": "N nenemaŋ moo doo soto a be n sinolu juubee."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 357,
+      "original": "N maŋ moo doo soto sex keli la nene",
+      "propuesta": "N nenemaŋ moo doo soto a be same la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 358,
+      "original": "N maŋ n baalu soto sex keli la nene",
+      "propuesta": "N nenemaŋ n baa ni n faa soto u be same la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 359,
+      "original": "N maŋ IST soto nene",
+      "propuesta": "N nenemaŋ IST soto"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 360,
+      "original": "Ne ma deli ka boon ci mobili wɛrɛ la tuma min na ne de tun bɛ ka sɔgɔsɔgɔ.",
+      "propuesta": "N nenemaŋ klaxon fo motoo were ma ni nte tun filita."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 361,
+      "original": "N maŋ bénévolat ke nene",
+      "propuesta": "N nenemaŋ bénévolat ke"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 362,
+      "original": "N maŋ fisting ke nene",
+      "propuesta": "N nenemaŋ fisting ke"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 363,
+      "original": "N maŋ sadomasochisme ke walima a accessoires baara ke nene",
+      "propuesta": "N nenemaŋ sadomasochisme ke walima a accessoires baara ke"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 364,
+      "original": "N maŋ sexe anal ke nene",
+      "propuesta": "N nenemaŋ sexe anal ke"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 365,
+      "original": "N maŋ sex ke ni moo luulu walima ka ca n ñenamaya kono nene",
+      "propuesta": "N nenemaŋ moo luulu walima ka ca same n ñenamaya kono."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 366,
+      "original": "N maŋ sex ke ni moo min ka koro n ye san 10 ye nene",
+      "propuesta": "N nenemaŋ moo min ka koro n ye san 10 ye same."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 367,
+      "original": "N maŋ sex ke ni moo min n ka koro a ye san 10 ye nene",
+      "propuesta": "N nenemaŋ moo min n ka koro a ye san 10 ye same."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 368,
+      "original": "N maŋ sex ke ñenalaje ñaa na nene",
+      "propuesta": "N nenemaŋ sameroo ke ñenalaje ñaa na"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 369,
+      "original": "N maŋ sex ke club toilet kono nene",
+      "propuesta": "N nenemaŋ sameroo ke disco ka kabinee kono."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 370,
+      "original": "N maŋ sex ke dugu kenema nene",
+      "propuesta": "N nenemaŋ sameroo ke dugu kenema"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 371,
+      "original": "N maŋ sex ke ascenseur kono nene",
+      "propuesta": "N nenemaŋ sameroo ke ascenseur kono"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 372,
+      "original": "N maŋ sexe oral ke moo min ma a kunsigi bo nene",
+      "propuesta": "N nenemaŋ sexe oral ke moo min ma a fari gundo yoro siigolu bo la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 373,
+      "original": "N maŋ sex ke condom te nene",
+      "propuesta": "N nenemaŋ sameroo ke kondomoo te."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 374,
+      "original": "Ne ma deli ka fɛn dɔ ɲininka ne tun bɛ min jaabi dɔn kaban walasa k’a lajɛ dɔrɔn ni tɔ kelen tun bɛ nkalon tigɛ.",
+      "propuesta": "N nenemaŋ ñininkali doo ke n ye jaabi loŋ kaban walasa ka a je ni too doo be ngalon fo la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 375,
+      "original": "Ne ma deli ka wari juru don k’a miiri ko n’a sɔrɔ ne tɛna o ye tugun abada.",
+      "propuesta": "N nenemaŋ kodoo juru di ka hakili la ko n te a je la kokura muk."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 376,
+      "original": "N maŋ segesege feŋ doo be se ka jigin fo yoro jumaa n da kono nene",
+      "propuesta": "N nenemaŋ segesege feŋ doo be se ka jigin fo yoro jumaa n da kono"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 377,
+      "original": "N maŋ cocaïne essayer nene",
+      "propuesta": "N nenemaŋ cocaïne essayer"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 378,
+      "original": "N maŋ bagan dumuni go tege nene",
+      "propuesta": "N nenemaŋ daafeño ka dumuni go tege."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 379,
+      "original": "N maŋ kalo joli go tege nene",
+      "propuesta": "N nenemaŋ musoo ka kalo jooloo go tege."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 380,
+      "original": "N maŋ n yere sperme go tege nene",
+      "propuesta": "N nenemaŋ n yere ka maniyo go tege."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 381,
+      "original": "N maŋ champignon hallucinogène essayer nene",
+      "propuesta": "N nenemaŋ champignon hallucinogène essayer"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 382,
+      "original": "N maŋ drogue dure essayer nene",
+      "propuesta": "N nenemaŋ drogue dure essayer"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 383,
+      "original": "Ne ma deli ka layidu ta ko ne bɛna gundo mara ani k'o fɔ mɔgɔ ye min \"dannalen don.\"",
+      "propuesta": "N nenemaŋ layidu ta ko n be gundo mara la ka ban ka o fo moo ma min n lafiñeta."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 384,
+      "original": "N maŋ tasuma bila feŋ doo la cuisine kono nene",
+      "propuesta": "N nenemaŋ tasuma bila feŋ doo la cuisine kono"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 385,
+      "original": "N maŋ bolo koni don vagina kono nene",
+      "propuesta": "N nenemaŋ bulu konoo don butoo kono."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 386,
+      "original": "N maŋ philosophie citation doo bila photo kan nene",
+      "propuesta": "N nenemaŋ philosophie kuma doo bila n fotolu kaŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 387,
+      "original": "N maŋ condom don ni n da ye nene",
+      "propuesta": "N nenemaŋ kondomoo don ni n da ye."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 388,
+      "original": "N maŋ naloma farce jugu doo ke moo doo la ni a be sinoo nene",
+      "propuesta": "N nenemaŋ naloma farce jugu doo ke moo doo la ni a be sinoo"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 389,
+      "original": "N ma deli ka fɛn jeni ani k'a ɲini ka mɔgɔ wɛrɛw lasun ko \"toast\" don.",
+      "propuesta": "N nenemaŋ feŋ doo jeni ka o koola je ka moo toolu lafiñe ko a mu toast le ti."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 390,
+      "original": "N maŋ a fe ka ke Pokémon dresseur ye nene",
+      "propuesta": "N nenemaŋ a fe ka ke Pokémon dresseur ye"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 391,
+      "original": "N maŋ a fe ka sex ke n teri balimake walima balimamuso fe nene",
+      "propuesta": "N nenemaŋ lafita ka n teri balimake walima balimamuso same."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 392,
+      "original": "N maŋ a fe ka sex ke n teri partner fe nene",
+      "propuesta": "N nenemaŋ lafita ka n teri kanuntee same."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 393,
+      "original": "N maŋ a fe ka sex ke n teri fa walima ba fe nene",
+      "propuesta": "N nenemaŋ lafita ka n teri faa walima baa same."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 394,
+      "original": "N ma deli ka nɔgɔ yɔrɔ dɔ bɔ ka a tɔ dun.",
+      "propuesta": "N nenemaŋ yoro min fuŋo be a la bo ka a too domo."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 395,
+      "original": "N maŋ n private parts gratter jama ñaa na nene",
+      "propuesta": "N nenemaŋ n fari gundo yoro ñaŋi jama ñaa na."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 396,
+      "original": "N maŋ moo were mobili çizir nene",
+      "propuesta": "N nenemaŋ moo were motoo ñaŋi."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 397,
+      "original": "N maŋ plan à trois bali nene",
+      "propuesta": "N nenemaŋ sameroo moo saba la bali."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 398,
+      "original": "N maŋ koppo konofen bee soto n ñaa kan nene",
+      "propuesta": "N nenemaŋ kopoo konofen bee soto n ñadaa kaŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 399,
+      "original": "N maŋ plainte soto sigiñogonlu fe party tuma nene",
+      "propuesta": "N nenemaŋ plainte soto sigiñogonlu fe feeto tuma."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 400,
+      "original": "N maŋ sexe oral soto nene",
+      "propuesta": "N nenemaŋ sexe oral soto"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 401,
+      "original": "N maŋ suçon soto nene",
+      "propuesta": "N nenemaŋ suçon soto"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 402,
+      "original": "N maŋ sexe oral soto ni n be video game tuloŋ nene",
+      "propuesta": "N nenemaŋ sexe oral soto n be videojogo tuloŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 403,
+      "original": "N maŋ claque soto sex tuma nene",
+      "propuesta": "N nenemaŋ claque soto same tuma"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 404,
+      "original": "N ma deli ka bataki sɔrɔ ka bɔ Administration fɛ, wa n y’a miiri ko n ye kojugu kɛ ka sɔrɔ k’a da wuli.",
+      "propuesta": "N nenemaŋ bataki soto Administration fe ka hakili la ko n ye kojugu ke sani n ka a dayele."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 405,
+      "original": "N maŋ claque soto moo doo draguer koson nene",
+      "propuesta": "N nenemaŋ claque soto moo doo kanu ñiniroolu koson."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 406,
+      "original": "N ma deli ka minɛnko labɛn kokura, mɔgɔ wɛrɛ y'a fa \"tiɲɛ jugu\" kɔfɛ.",
+      "propuesta": "N nenemaŋ machine ka minenlu ko laben kokura moo were ye a dafa cogo jaw la koola."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 407,
+      "original": "N maŋ hôtel chambre réserver sex doroŋ koson nene",
+      "propuesta": "N nenemaŋ hôtel buŋo réserver sameroo doroŋ koson."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 408,
+      "original": "I have never breathed",
+      "propuesta": "N nenemaŋ n niinoo ta."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 409,
+      "original": "N maŋ telefonoo jaabi sex tuma nene",
+      "propuesta": "N nenemaŋ telefonoo jaabi same tuma"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 410,
+      "original": "N maŋ photo retoucher sani n ka a publier social media kan nene",
+      "propuesta": "N nenemaŋ foto retoucher sani n ka a bila Internet kaŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 411,
+      "original": "Ne ma deli ka taa dɔgɔtɔrɔso/denso dɔgɔtɔrɔ fɛ fo n farikolo y’a jira k’a jɛya ko kumaɲɔgɔnya tun tɛ sugandi ye tugun.",
+      "propuesta": "N nenemaŋ taa dotooroo walima ñin dotooroo fe bali fo n farikolo ye a jira ko n te se ka makono kokura."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 412,
+      "original": "N maŋ n partner ka connexion labaŋ vérifié nene",
+      "propuesta": "N nenemaŋ n kanuntee connexion labaŋ juubee."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 413,
+      "original": "N ma deli ka tɔgɔ in lajɛ siɲɛ saba sanni ka mobili transfer ci siran fɛ ka wari di dunan dɔ ma.",
+      "propuesta": "N nenemaŋ moo too juubee siñaa saba sani n ka kodoo ci mobile money fe, n tun silata ka moo min n ma loŋ nafaa di."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 414,
+      "original": "Ne ma deli ka delili kɛ k’a sɔrɔ ne ma kɛ dannabaa ye sanni ne ka sɛbɛn dɔ ye dɔrɔn.",
+      "propuesta": "N nenemaŋ sali ni n te lafiñelaa ye sani n ka note je."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 415,
+      "original": "N maŋ feŋ son n baalu na nene",
+      "propuesta": "N nenemaŋ feŋ son n baa ni n faa la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 416,
+      "original": "N maŋ feŋ dafalenba doo son nene",
+      "propuesta": "N nenemaŋ feŋ son min da ka ca 1.650 GMD / 300.000 GNF ti."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 417,
+      "original": "N maŋ feŋ son boutique la nene",
+      "propuesta": "N nenemaŋ feŋ son boutique la"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 418,
+      "original": "N maŋ koppo doo son club la nene",
+      "propuesta": "N nenemaŋ kopoo doo son disco la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 419,
+      "original": "N maŋ feŋ min u ye juru ta n na ci walima tunun nene",
+      "propuesta": "N nenemaŋ feŋ min u ye juru ta n na ci walima tunun"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 420,
+      "original": "N maŋ condom doo ci nene",
+      "propuesta": "N nenemaŋ kondomoo doo ci."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 421,
+      "original": "N maŋ relation ban message fe nene",
+      "propuesta": "N nenemaŋ kanuya ban kuma ciirilaŋo fe."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 422,
+      "original": "N maŋ musique instrument doo tuloŋ loŋ nene",
+      "propuesta": "N nenemaŋ donkili baarakeminen doo tuloŋ kecogo loŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 423,
+      "original": "N maŋ fini bo linge sale panier kono ka a don kokura nene",
+      "propuesta": "N nenemaŋ fini bo linge sale panier kono ka a don kokura"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 424,
+      "original": "N maŋ bo so ni n ka fini donnen koola nene",
+      "propuesta": "N nenemaŋ bo so ni n ka fini donnen koola"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 425,
+      "original": "N maŋ ke ko toilet kasa ma di n ye walasa moolu ka hakili ko a bora moo were la nene",
+      "propuesta": "N nenemaŋ bo kabinee to ka ke i ko kasa jaw ma di n ye walasa moolu ka hakili ko a bora moo were la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 426,
+      "original": "N maŋ bo n jamana la nene",
+      "propuesta": "N nenemaŋ bo n jamana la"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 427,
+      "original": "N maŋ bo TV la nene",
+      "propuesta": "N nenemaŋ bo TV la"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 428,
+      "original": "N maŋ bo informations kono nene",
+      "propuesta": "N nenemaŋ bo informations kono"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 429,
+      "original": "N maŋ pan tasuma kunbenni sanfe nene",
+      "propuesta": "N nenemaŋ pan tasuma kunbenni sanfe"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 430,
+      "original": "Ne ma deli ka mɔgɔ fo k’a miiri ko mɔgɔ wɛrɛ don.",
+      "propuesta": "N nenemaŋ moo doo kontong n hakili la ko moo were don."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 431,
+      "original": "N maŋ moo doo érection men n fari la ni an be danse ke nene",
+      "propuesta": "N nenemaŋ moo doo jakaroo wulilen men n fari la ni an be doŋo ke."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 432,
+      "original": "N maŋ sympathie soto dictateur doo la nene",
+      "propuesta": "N nenemaŋ sympathie soto dictateur doo la"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 433,
+      "original": "N maŋ saya menace soto nene",
+      "propuesta": "N nenemaŋ saya menace soto"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 434,
+      "original": "N maŋ moo doo deme ka a partner tromper nene",
+      "propuesta": "N nenemaŋ moo doo deme ka a kanuntee janfaa."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 435,
+      "original": "N maŋ ke classe délégué ye nene",
+      "propuesta": "N nenemaŋ ke classe délégué ye"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 436,
+      "original": "Police ma n mine abada",
+      "propuesta": "Poliisoo nenemaŋ n mine."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 437,
+      "original": "N maŋ ke amant walima maîtresse ye nene",
+      "propuesta": "N nenemaŋ ke amant walima maîtresse ye"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 438,
+      "original": "U ma n siri sinoo yoro la abada",
+      "propuesta": "U nenemaŋ n siri ni menottes ye laaraŋo kaŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 439,
+      "original": "U ma n gen club la abada",
+      "propuesta": "U nenemaŋ n gen disco la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 441,
+      "original": "N maŋ moo tromper niŋ moo si ma nte tromper nene",
+      "propuesta": "N nenemaŋ n kanuntee janfaa, moo si nenemaŋ n janfaa fana."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 442,
+      "original": "N maŋ ke moo labaŋ ye min bora club la nene",
+      "propuesta": "N nenemaŋ ke moo labaŋ ye min bora disco la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 443,
+      "original": "N maŋ amende soto nene",
+      "propuesta": "N nenemaŋ amende soto"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 444,
+      "original": "N maŋ amende soto vitesse ka ca koson nene",
+      "propuesta": "N nenemaŋ amende soto vitesse ka ca koson"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 445,
+      "original": "Moo maŋ n laje sex tuma nene",
+      "propuesta": "Moo si nenemaŋ n juubee same tuma."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 446,
+      "original": "N maŋ opération ke nene",
+      "propuesta": "N nenemaŋ opération ke"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 447,
+      "original": "N baalu ma n soto n saouler don abada",
+      "propuesta": "N baa ni n faa nenemaŋ n soto n caakiriŋ don."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 448,
+      "original": "Moo maŋ n soto acte tuma nene",
+      "propuesta": "Moo si nenemaŋ n soto sameroo tuma."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 449,
+      "original": "Moo maŋ n soto n défoncé don ka segin so nene",
+      "propuesta": "Moo si nenemaŋ n soto n ye drogue min ka segin so."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 450,
+      "original": "N baalu ma n soto sigareti minni na abada",
+      "propuesta": "N baa ni n faa nenemaŋ n soto sigareti minoo la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 451,
+      "original": "N beau-parentlu ma n soto sex keli la abada",
+      "propuesta": "N bitankewo ni n bitanmusoo nenemaŋ n soto sameroo la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 452,
+      "original": "Moo maŋ n rejeter jama ñaa na nene",
+      "propuesta": "Moo si nenemaŋ n bali jama ñaa na."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 453,
+      "original": "Moo maŋ n rejeter siñaa fila walima ka ca party kiliŋ na nene",
+      "propuesta": "Moo fila walima ka ca nenemaŋ n bali su kiliŋ kono."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 454,
+      "original": "N maŋ voyeurisme ke nene",
+      "propuesta": "N nenemaŋ voyeurisme ke"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 455,
+      "original": "Ne ma deli ka kulu dɔ da tugu bawo a kɔnɔmɔgɔw tun bɛ iko u tɛ se ka muɲu ne bolo.",
+      "propuesta": "N nenemaŋ group doo mute ke barisa a kono moolu tun be n dimindi baake."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 456,
+      "original": "N maŋ sugun ke ko n tun bangera univers fictif doo kono nene",
+      "propuesta": "N nenemaŋ sugun ke ko n tun bangera univers fictif doo kono"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 457,
+      "original": "N ma deli ka fiɲɛ bila ɛntɛrinɛti minɛn kan i n’a fɔ dilancogo ofisiyali.",
+      "propuesta": "N nenemaŋ fiñoo bila appareil électronique kaŋ i ko a labencogo officiel don."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 458,
+      "original": "N maŋ n bama kiliŋ sigiya ko a ye too kiliŋ tromper nene",
+      "propuesta": "N nenemaŋ n baa walima n faa sigiya ko a ye too kiliŋ janfaa."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 459,
+      "original": "N maŋ moo doo min be yan stalker nene",
+      "propuesta": "N nenemaŋ moo doo min be yan ka profil juubee tuma bee."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 460,
+      "original": "N maŋ n ka koppo photo publier social media kan ni n be a min nene",
+      "propuesta": "N nenemaŋ n ka kopoo foto bila Instagram kaŋ ni n be a min."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 461,
+      "original": "N maŋ feŋ publier social media kan doroŋ walasa n crush ka n jaabi nene",
+      "propuesta": "N nenemaŋ feŋ bila Internet kaŋ doroŋ walasa n crush ka n jaabi."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 462,
+      "original": "N ma deli ka maana dɔ bila ani n ye a lajɛ siɲɛ caman jɔn de y’a ye.",
+      "propuesta": "N nenemaŋ story doo bila Internet kaŋ ka a juubee siñaa caman ka loŋ jumaa ye a je."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 463,
+      "original": "N maŋ coma éthylique ke nene",
+      "propuesta": "N nenemaŋ coma éthylique ke"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 464,
+      "original": "N maŋ n ex deli a ka segin n fe nene",
+      "propuesta": "N nenemaŋ n ex deli a ka segin n fe"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 465,
+      "original": "Ne ma deli ka waati jan ta ka warisɛbɛn tila ka tɛmɛ dumuni kan.",
+      "propuesta": "N nenemaŋ waati jan ta ka kontoo tila ka teme dumuni waati kaŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 466,
+      "original": "N maŋ casier judiciaire soto nene",
+      "propuesta": "N nenemaŋ casier judiciaire soto"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 467,
+      "original": "N maŋ jalousie soto moo doo la min be yan nene",
+      "propuesta": "N nenemaŋ jalousie soto moo doo la min be yan"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 468,
+      "original": "N maŋ fantasmer nin telefonoo tigi kan nene",
+      "propuesta": "N nenemaŋ fantasmer nin telefonoo tigi kan"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 469,
+      "original": "N maŋ fantasme sexuel ke group moo doo kan nene",
+      "propuesta": "N nenemaŋ fantasme sexuel ke group moo doo kan"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 470,
+      "original": "N ma deli ka tab 50 ni kɔ da wuli navigatɔrɔn kɔnɔ.",
+      "propuesta": "N nenemaŋ tab 50 ni a ka ca dayele navigateur kono."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 471,
+      "original": "N maŋ pénis santimetiri 15 ka ca soto walima sex ke ni moo min ta ka ca 15 cm ye nene",
+      "propuesta": "N nenemaŋ jakaroo santimetiri 15 ka ca soto walima moo min ta ka ca 15 cm ye same."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 472,
+      "original": "Soutien-gorge dayele ma n toro abada",
+      "propuesta": "Soutien-gorge dayele nenemaŋ n tooro."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 473,
+      "original": "U ma n bali club donni la abada",
+      "propuesta": "U nenemaŋ n bali disco donni la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 474,
+      "original": "N maŋ moo doo kalan soutien-gorge dayeleli la niŋ moo ma nte kalan a la nene",
+      "propuesta": "N nenemaŋ moo doo kalan soutien-gorge dayeleli la walima moo si nenemaŋ n kalan a la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 475,
+      "original": "N maŋ boli toilet la dumuni fereferema caman dun koola nene",
+      "propuesta": "N nenemaŋ boli kabinee to dumuni fereferema caman domo koola."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 476,
+      "original": "N maŋ n bolo don toilet ji kono nene",
+      "propuesta": "N nenemaŋ n buloo don kabinee ji kono."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 477,
+      "original": "N maŋ sex jo nege-juguba koson nene",
+      "propuesta": "N nenemaŋ sameroo jo jeloo kosebe koson."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 478,
+      "original": "N maŋ film kiliŋ laje siñaa fila barisa n ye foloo bee ke sex la nene",
+      "propuesta": "N nenemaŋ fiimoo kiliŋ laje siñaa fila barisa n ye foloo bee ke sameroo la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 479,
+      "original": "N maŋ film doo laje siñaa fila walasa n ka a faamu nene",
+      "propuesta": "N nenemaŋ film doo laje siñaa fila walasa n ka a faamu"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 480,
+      "original": "N maŋ hangover soto nene",
+      "propuesta": "N nenemaŋ dolo minoo la tooroo soto."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 481,
+      "original": "Sperme ma bon n ñaa kan abada",
+      "propuesta": "Maniyo nenemaŋ bon n ñadaa kaŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 482,
+      "original": "N maŋ sex ke ni moo min be relation kono ye nene",
+      "propuesta": "N nenemaŋ moo min be kanuntee soto same."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 483,
+      "original": "N maŋ sex ke ni n socklu be n sen na nene",
+      "propuesta": "N nenemaŋ sameroo ke n sokoolu donnen n siŋolu la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 484,
+      "original": "N maŋ sex ke ni n teri denbaya moo doo ye nene",
+      "propuesta": "N nenemaŋ n teri denbaya moo doo same."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 485,
+      "original": "N maŋ sex ke déguisé nene",
+      "propuesta": "N nenemaŋ sameroo ke déguisé"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 486,
+      "original": "N maŋ sex ke ji kono nene",
+      "propuesta": "N nenemaŋ sameroo ke ji kono"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 487,
+      "original": "N maŋ sex ke avion kono nene",
+      "propuesta": "N nenemaŋ sameroo ke avion kono"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 488,
+      "original": "N maŋ sex ke jacuzzi kono nene",
+      "propuesta": "N nenemaŋ sameroo ke jacuzzi kono"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 489,
+      "original": "N maŋ sex ke reggaeton lamenni la nene",
+      "propuesta": "N nenemaŋ sameroo ke reggaeton lamenni la"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 490,
+      "original": "N maŋ sex ke n défoncé don nene",
+      "propuesta": "N nenemaŋ sameroo ke n ye drogue min."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 491,
+      "original": "N maŋ sex ke ni n be sigareti min nene",
+      "propuesta": "N nenemaŋ sameroo ke ni n be sigareti min"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 492,
+      "original": "N maŋ rapport sexuel ke video call fe nene",
+      "propuesta": "N nenemaŋ sameroo ke videollamada fe."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 493,
+      "original": "N maŋ phone sex ke nene",
+      "propuesta": "N nenemaŋ sameroo ke telefonoo kaŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 494,
+      "original": "N maŋ accident de voiture soto nene",
+      "propuesta": "N nenemaŋ accident de voiture soto"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 495,
+      "original": "N maŋ sigareti min fo malaise belebele ye n mine nene",
+      "propuesta": "N nenemaŋ cannabis min fo malaise belebele ye n mine."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 496,
+      "original": "N maŋ suçon soto yoro kabakoma la nene",
+      "propuesta": "N nenemaŋ suçon soto yoro kabakoma la"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 497,
+      "original": "N maŋ suçon soto yoro were la n kan bo a la nene",
+      "propuesta": "N nenemaŋ suçon soto yoro were la n kan bo a la"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 498,
+      "original": "N maŋ gode mine n bolo la nene",
+      "propuesta": "N nenemaŋ gode mine n bolo la"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 499,
+      "original": "N maŋ crush soto n teri balimake walima balimamuso kan nene",
+      "propuesta": "N nenemaŋ crush soto n teri balimake walima balimamuso kan"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 500,
+      "original": "N maŋ crush soto teacher kan nene",
+      "propuesta": "N nenemaŋ crush soto karamoo kaŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 501,
+      "original": "N maŋ sex-friend soto nene",
+      "propuesta": "N nenemaŋ teri soto n ni min be same ñoo la, nka an te furulen."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 502,
+      "original": "N maŋ panne sexuelle soto nene",
+      "propuesta": "N nenemaŋ n jakaroo ma wuli waati min a mako be a la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 503,
+      "original": "N maŋ sugun érotique ke ni moo doo min be yan nene",
+      "propuesta": "N nenemaŋ sugun érotique ke ni moo doo min be yan"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 504,
+      "original": "N maŋ siranya soto grossesse min ma laben koson nene",
+      "propuesta": "N nenemaŋ siranya soto grossesse min ma laben koson"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 505,
+      "original": "N ma deli ka sigiɲɔgɔn sɔrɔ n tun bɛ min dɔn kosɛbɛ u mankanw fɛ nka n tun tɛ min dɔn u tɔgɔ fɛ.",
+      "propuesta": "N nenemaŋ sigiñogon doo soto n tun be min loŋ a mankaŋolu fe nka n tun ma a too loŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 506,
+      "original": "N maŋ date ke doroŋ walasa n ka moo were dimi nene",
+      "propuesta": "N nenemaŋ beŋ ni moo doo ye kanuya la doroŋ walasa n ka moo were dimi."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 507,
+      "original": "N ma deli ka sɔsɔli kɛ ɲɔgɔn fɛ, jɔn ka kan ka binkɛnɛ bɔ.",
+      "propuesta": "N nenemaŋ ñoososo ke n ni so moo fe jumaa ka kan ka nogoolu bo yen."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 508,
+      "original": "N maŋ fantasme sexuel ke teacher kan nene",
+      "propuesta": "N nenemaŋ fantasme sexuel ke karamoo kaŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 509,
+      "original": "N maŋ kele doo la nene",
+      "propuesta": "N nenemaŋ kele doo la"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 510,
+      "original": "N ma deli ka dɔnkilida-sɛbɛn sɔrɔ min tɔgɔ bɛna maloya k’a jira.",
+      "propuesta": "N nenemaŋ playlist soto min too be n maloya ka a jira."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 511,
+      "original": "N maŋ relation ouverte soto nene",
+      "propuesta": "N nenemaŋ relation ouverte soto"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 512,
+      "original": "N maŋ relation ke min temena san kiliŋ kan nene",
+      "propuesta": "N nenemaŋ kanuya ke min temena san kiliŋ kaŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 513,
+      "original": "N maŋ ban hôpital la party koola nene",
+      "propuesta": "N nenemaŋ ban lopitaanoo la feeto koola."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 514,
+      "original": "N maŋ gomme doo baara ke fo a banna nene",
+      "propuesta": "N nenemaŋ gomme doo baara ke fo a banna"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 515,
+      "original": "N maŋ moo kunsigi sama sex tuma nene",
+      "propuesta": "N nenemaŋ moo kunsigi sama same tuma"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 516,
+      "original": "N maŋ moo draguer nege koson ka ban ka succès soto ka teme n hakili kan nene",
+      "propuesta": "N nenemaŋ moo kanu ñini jeloo koson ka ban ni succès ye ka teme n hakili kaŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 517,
+      "original": "N maŋ ukulélé tuloŋ nene",
+      "propuesta": "N nenemaŋ ukulélé tuloŋ"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 518,
+      "original": "N maŋ musique group doo kono nene",
+      "propuesta": "N nenemaŋ donkili baarakeminen tuloŋ donkililaalu kafo doo kono."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 519,
+      "original": "N maŋ drogue dure ta nene",
+      "propuesta": "N nenemaŋ drogue dure ta"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 520,
+      "original": "N maŋ pilule du lendemain ta nene",
+      "propuesta": "N nenemaŋ pilule du lendemain ta"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 521,
+      "original": "N maŋ Viagra ta nene",
+      "propuesta": "N nenemaŋ Viagra ta"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 522,
+      "original": "N maŋ sogosogo ke ka fart mankan dogo nene",
+      "propuesta": "N nenemaŋ sogosogo ke ka fuusoo mankaŋo dogo."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 523,
+      "original": "N maŋ sperme yelen nene",
+      "propuesta": "N nenemaŋ maniyo kunuŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 524,
+      "original": "Ne ma deli ka sokɔnɔbagan minɛ ka ɲɛ ka tɛmɛ ne dɔnbaga kan.",
+      "propuesta": "N nenemaŋ n ka so daafeño mara ka ñi ka teme moo doo min n b'a loŋ kaŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 525,
+      "original": "N maŋ chocolat mun moo doo fari kan nene",
+      "propuesta": "N nenemaŋ chocolat mun moo doo fari kan"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 526,
+      "original": "N maŋ feŋ were baara ke n koo saniya la papier toilet bo a la nene",
+      "propuesta": "N nenemaŋ feŋ were baara ke n juwo saniya la papier kabinee bo a la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 527,
+      "original": "N maŋ dating app baara ke nene",
+      "propuesta": "N nenemaŋ kanuntee ñiniroolu app baara ke."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 528,
+      "original": "N maŋ condom aromatisé baara ke nene",
+      "propuesta": "N nenemaŋ kondomoo min ka nege ka di baara ke."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 529,
+      "original": "N maŋ lunettes de soleil don ka moo doo laje gundo la nene",
+      "propuesta": "N nenemaŋ lunettes de soleil don ka moo doo juubee dogo la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 530,
+      "original": "N maŋ glace baara ke sinoo yoro la nene",
+      "propuesta": "N nenemaŋ glace baara ke laaraŋo kaŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 531,
+      "original": "N maŋ « i te, nte de » kuma baara ke relation boli la nene",
+      "propuesta": "N nenemaŋ « i te, nte de » kuma baara ke kanuya boli la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 532,
+      "original": "N maŋ rembourrage baara ke ka volume bonya nene",
+      "propuesta": "N nenemaŋ rembourrage baara ke ka volume bonya"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 533,
+      "original": "N maŋ underwear min tun baarakera moo were fe don nene",
+      "propuesta": "N nenemaŋ fanoo min tun baarakera moo were fe don."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 534,
+      "original": "N maŋ Tinder soto nene",
+      "propuesta": "N nenemaŋ Tinder soto"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 535,
+      "original": "N maŋ condom min date temena baara ke nene",
+      "propuesta": "N nenemaŋ kondomoo min waati temena baara ke."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 536,
+      "original": "N maŋ condom baara ke ballon ye nene",
+      "propuesta": "N nenemaŋ kondomoo baara ke ballon ye."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 537,
+      "original": "N maŋ n baalu ka condom baara ke nene",
+      "propuesta": "N nenemaŋ n baa ni n faa ka kondomoo baara ke."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 538,
+      "original": "N maŋ stimulateur clitoridien aspiration baara ke nene",
+      "propuesta": "N nenemaŋ stimulateur clitoridien aspiration baara ke"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 539,
+      "original": "N maŋ tampon to lere 12 ka ca nene",
+      "propuesta": "N nenemaŋ tampon to lere 12 ka ca"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 540,
+      "original": "N maŋ test de grossesse baara ke nene",
+      "propuesta": "N nenemaŋ test de grossesse baara ke"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 541,
+      "original": "N maŋ serviette hygiénique kiliŋ to tile kiliŋ ka ca nene",
+      "propuesta": "N nenemaŋ serviette hygiénique kiliŋ to tile kiliŋ ka ca"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 542,
+      "original": "N ma deli ka baara kɛ ni foto kɔrɔ ye bawo bi bi in na, a kɛra ko jugu ye.",
+      "propuesta": "N nenemaŋ foto koro baara ke barisa n ñaa ma di foto kuraolu kono."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 543,
+      "original": "N ma deli ka baara kɛ ni foro ye i n’a fɔ fɛn marayɔrɔ.",
+      "propuesta": "N nenemaŋ furoo baara ke feŋ marayoro ye."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 544,
+      "original": "Ne ma deli ka sanbara juruw kɛ dalilu ye walasa ne kana wuli tile bɛɛ.",
+      "propuesta": "N nenemaŋ fari dimiroo sport koola ke sababu ye walasa n kana i maga tile bee."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 545,
+      "original": "N maŋ sex-toy baara ke nene",
+      "propuesta": "N nenemaŋ sex-toy baara ke"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 546,
+      "original": "N maŋ vibromasseur baara ke nene",
+      "propuesta": "N nenemaŋ vibromasseur baara ke"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 547,
+      "original": "N ma deli ka baara kɛ ni daɲɛ ye min kɔrɔ tun ma jɛya pewu walasa k’a ɲini ka kɛ i n’a fɔ hakilitigi ka bon.",
+      "propuesta": "N nenemaŋ kuma min koro n ma loŋ pewu baara ke walasa n ka ke hakilitigi ye ñaa na."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 548,
+      "original": "N maŋ drogue feere nene",
+      "propuesta": "N nenemaŋ drogue feere"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 549,
+      "original": "N maŋ voyage ke jamana 10 ka ca la nene",
+      "propuesta": "N nenemaŋ voyage ke jamana 10 ka ca la"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 550,
+      "original": "N maŋ voyage lere kiliŋ walima ka ca ke sex doroŋ koson nene",
+      "propuesta": "N nenemaŋ voyage lere kiliŋ walima ka ca ke sameroo doroŋ koson."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 551,
+      "original": "N maŋ group moo doo farikolo bolen ye nene",
+      "propuesta": "N nenemaŋ kafoo moo doo farikolo bolen je."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 552,
+      "original": "N maŋ n bama kiliŋ ye défoncé nene",
+      "propuesta": "N nenemaŋ n baa walima n faa je a ye drogue min."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 553,
+      "original": "N maŋ hentai laje nene",
+      "propuesta": "N nenemaŋ hentai laje"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 554,
+      "original": "N ma deli ka fɛn ye min tɛ i n’a fɔ a bɛ wele laadala dumuni dɔ tɔgɔ la wa n y’a miiri ko nin ka kan ka kɛ kojugu ye.",
+      "propuesta": "N nenemaŋ feŋ min u be wele « domoda » je min te domoda cogo la ka hakili la ko nin ka kan ka ke kojugu ye."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 555,
+      "original": "N maŋ porno gay laje nene",
+      "propuesta": "N nenemaŋ porno gay laje"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 556,
+      "original": "N maŋ Titanic laje nene",
+      "propuesta": "N nenemaŋ Titanic laje"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 557,
+      "original": "N ma deli ka filimu kuncɛlen ye bawo n tun ye sɛgɛnba ye fo n ma se k’a bɛɛ lajɛ.",
+      "propuesta": "N nenemaŋ fiimoo kunkutulen doo je barisa n ma fe ka a bee juubee."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 558,
+      "original": "N maŋ film kiliŋ laje siñaa 10 ka ca nene",
+      "propuesta": "N nenemaŋ film kiliŋ laje siñaa 10 ka ca"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 559,
+      "original": "N maŋ sigi jamana were la nene",
+      "propuesta": "N nenemaŋ sigi jamana were la"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 560,
+      "original": "N maŋ foono moo min n b'a fe ñaa na nene",
+      "propuesta": "N nenemaŋ foono moo min n b'a fe ñaa na"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 561,
+      "original": "N maŋ foono moo sumbu tuma nene",
+      "propuesta": "N nenemaŋ foono moo sumbu tuma"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 562,
+      "original": "N maŋ foono walima pisser n teri kan nene",
+      "propuesta": "N nenemaŋ foono walima suwo ke moo doo kaŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 563,
+      "original": "N maŋ foono moo were kan nene",
+      "propuesta": "N nenemaŋ foono moo were kan"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 564,
+      "original": "N maŋ relation segin n ex fe nene",
+      "propuesta": "N nenemaŋ kanuya segin n ex fe."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 565,
+      "original": "N maŋ n pénis bo nogolen sexe anal koola nene",
+      "propuesta": "N nenemaŋ n jakaroo bo nogolen sexe anal koola."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 567,
+      "original": "N maŋ n teri deme ka moo soto min ni a be sumbu walima sex ke nene",
+      "propuesta": "N nenemaŋ n teri deme ka moo soto min a be sumbu la walima same."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 568,
+      "original": "N maŋ telefonoo nimoro fake di moo doo ma nene",
+      "propuesta": "N nenemaŋ telefonoo nimoro fañima di moo doo ma."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 569,
+      "original": "N maŋ denmisen doo fo ko personnage imaginaire min a b'a kanu te tiñe na nene",
+      "propuesta": "N nenemaŋ denmisen doo lafo ko Papa Noël walima personnage min a b'a kanu te tiñe na."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 570,
+      "original": "N maŋ ngalon fo partner kura ma n ka sex expérience kan nene",
+      "propuesta": "N nenemaŋ ngalon fo n kanuntee kura ma n ka sameroo kokemalu kaŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 571,
+      "original": "N maŋ moo doo koo laje yan nene",
+      "propuesta": "N nenemaŋ moo doo min be yan juwo juubee."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 572,
+      "original": "N maŋ moo doo koo kin nene",
+      "propuesta": "N nenemaŋ moo doo juwo kin."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 573,
+      "original": "N maŋ dogo moo doo la ko n be sigareti min nene",
+      "propuesta": "N nenemaŋ dogo moo doo la ko n be sigareti min"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 574,
+      "original": "N maŋ orgasme di moo doo ma nene",
+      "propuesta": "N nenemaŋ orgasme di moo doo ma"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 575,
+      "original": "N maŋ « i fana » jaabi serveur ma ni a ko « dumuni ka di » nene",
+      "propuesta": "N nenemaŋ « i fana » jaabi serveur ma ni a ko « dumuni ka di »"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 576,
+      "original": "N maŋ moo min n teri tun be draguer ta a la nene",
+      "propuesta": "N nenemaŋ moo min n teri tun be kanu ñini ta a la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 577,
+      "original": "N maŋ moo doo kunsigi mine ni a be foono nene",
+      "propuesta": "N nenemaŋ moo doo kunsigi mine ni a be foono"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 578,
+      "original": "N maŋ moo doo pénis mine ni a be pisser nene",
+      "propuesta": "N nenemaŋ moo doo jakaroo mine ni a be suwo ke."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 579,
+      "original": "N maŋ moo doo exciter doroŋ walasa n ka feŋ doo soto nene",
+      "propuesta": "N nenemaŋ moo doo kanu ñini doroŋ walasa n ka feŋ doo soto."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 580,
+      "original": "N maŋ sex ke ni moo virgin ye nene",
+      "propuesta": "N nenemaŋ moo min nenemaŋ same same."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 581,
+      "original": "N maŋ sex ke ni moo kiliŋ ka ca tile kiliŋ na nene",
+      "propuesta": "N nenemaŋ sameroo ke ni moo kiliŋ ka ca tile kiliŋ na"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 582,
+      "original": "N maŋ sex ke ni moo werelu be lamini na nene",
+      "propuesta": "N nenemaŋ sameroo ke ni moo were olu be n lamini na (ñaaree fana)."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 583,
+      "original": "N maŋ sex ke douche kono nene",
+      "propuesta": "N nenemaŋ sameroo ke douche kono"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 584,
+      "original": "N maŋ sex ke missionnaire position na nene",
+      "propuesta": "N nenemaŋ sameroo ke missionnaire position na"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 585,
+      "original": "N maŋ sex ke transport public kono nene",
+      "propuesta": "N nenemaŋ sameroo ke transport public kono"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 586,
+      "original": "N maŋ sex ke ni n ma a fe nene",
+      "propuesta": "N nenemaŋ sameroo ke ni n ma a fe"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 587,
+      "original": "N maŋ sex ke ni moo doo ye date foloo la nene",
+      "propuesta": "N nenemaŋ sameroo ke ni moo doo ye an ka beŋoo foloo la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 588,
+      "original": "N maŋ sex ke ni moo min n ye loŋ dating app kan ye nene",
+      "propuesta": "N nenemaŋ moo min n ye loŋ Tinder kaŋ same."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 589,
+      "original": "N maŋ sex ke ni moo min n ma a too loŋ ye nene",
+      "propuesta": "N nenemaŋ moo min n ma a too loŋ same."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 590,
+      "original": "N maŋ sinoo n teri ñuma fe nene",
+      "propuesta": "N nenemaŋ n teri ñuma same."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 591,
+      "original": "N maŋ sinoo moo min n ma loŋ fe nene",
+      "propuesta": "N nenemaŋ moo min n ma loŋ same."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 592,
+      "original": "N maŋ fart mine ni moo be sexe oral ke n ma nene",
+      "propuesta": "N nenemaŋ fuusoo mine ni moo be sexe oral ke n ma."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 593,
+      "original": "N maŋ feŋ min u ye juru ta n na ta ka a mara n yere ye nene",
+      "propuesta": "N nenemaŋ feŋ min u ye juru ta n na ta ka a mara n yere ye"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 594,
+      "original": "N maŋ gym abonnement ta drague doroŋ koson nene",
+      "propuesta": "N nenemaŋ gym abonnement ta kanuntee ñini doroŋ koson."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 595,
+      "original": "Ne ma deli ka don farikoloɲɛnajɛ la ani ne ma taa siɲɛ duuru dɔrɔn.",
+      "propuesta": "N nenemaŋ gym abonnement ta ka taa jee siñaa luulu ka dogoya."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 596,
+      "original": "N maŋ nimisa moo min ni n ye n virginity bo la nene",
+      "propuesta": "N nenemaŋ nimisa moo min ni n ye sameroo foloo ke la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 597,
+      "original": "N maŋ nimisa n partner bila la nene",
+      "propuesta": "N nenemaŋ nimisa n kanuntee bila la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 598,
+      "original": "N maŋ nimisa message min n ye ci bi la. I telefonoo bila ka nalomaya jo nene",
+      "propuesta": "N nenemaŋ nimisa kuma min n ye ci bii la. I telefonoo bila ka nalomaya jo."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 599,
+      "original": "N maŋ nimisa tatouage doo la nene",
+      "propuesta": "N nenemaŋ nimisa tatouage doo la"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 600,
+      "original": "N maŋ maloya soto barisa n ye sex ke ni moo doo ye nene",
+      "propuesta": "N nenemaŋ maloya soto barisa n ye moo doo same."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 601,
+      "original": "N maŋ nage ke n farikolo bolen plage la nene",
+      "propuesta": "N nenemaŋ nage ke n farikolo bolen plage la"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 602,
+      "original": "N maŋ moo doo sumbu yan nene",
+      "propuesta": "N nenemaŋ moo doo sumbu yan"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 603,
+      "original": "N maŋ n teri ñuma sumbu nene",
+      "propuesta": "N nenemaŋ n teri ñuma sumbu"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 604,
+      "original": "N maŋ boli ke n pantalon kono nene",
+      "propuesta": "N nenemaŋ n buu n pantalonoo kono."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 605,
+      "original": "N maŋ ben negeso kan nene",
+      "propuesta": "N nenemaŋ ben negeso kan"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 606,
+      "original": "N maŋ n kunsigi couleur yelema nene",
+      "propuesta": "N nenemaŋ n kunsigi couleur yelema"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 607,
+      "original": "N maŋ boli ka maga da koppo la nene",
+      "propuesta": "N nenemaŋ boli ka maga da min kera verre ye la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 608,
+      "original": "N maŋ pénis fila ka ca sucer su kiliŋ na nene",
+      "propuesta": "N nenemaŋ jakaroolu fila ka ca boosi su kiliŋ na."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 609,
+      "original": "N maŋ vagina kiliŋ ka ca yalayala su kiliŋ na nene",
+      "propuesta": "N nenemaŋ butoo kiliŋ ka ca new su kiliŋ na."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 610,
+      "original": "N maŋ pénis kiliŋ ka ca sucer waati kiliŋ nene",
+      "propuesta": "N nenemaŋ jakaroo kiliŋ ka ca boosi waati kiliŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 611,
+      "original": "N maŋ nun nogo dun nene",
+      "propuesta": "N nenemaŋ nun nogo dun"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 612,
+      "original": "N maŋ pénis sucer ni condom be a la nene",
+      "propuesta": "N nenemaŋ jakaroo boosi ni kondomoo be a la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 613,
+      "original": "N maŋ pénis sucer ni condom aromatisé be a la nene",
+      "propuesta": "N nenemaŋ jakaroo boosi ni kondomoo min ka nege ka di be a la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 614,
+      "original": "N maŋ porno magazine san nene",
+      "propuesta": "N nenemaŋ porno revue san."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 615,
+      "original": "N maŋ orgasme soto ni n ma a fo sani nene",
+      "propuesta": "N nenemaŋ maniyo labo ni n ma a fo sani."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 616,
+      "original": "N maŋ n private parts tige n yere fari boli tuma nene",
+      "propuesta": "N nenemaŋ n fari gundo yokolu tige waati min n be a siigolu bo."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 617,
+      "original": "N maŋ compte fake da social media kan nene",
+      "propuesta": "N nenemaŋ compte fañima dadaa Internet kaŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 618,
+      "original": "N maŋ ngalon doo lafiñe barisa n ma a fe ka tiñe son nene",
+      "propuesta": "N nenemaŋ ngalon doo lafiñe barisa n ma a fe ka tiñe son"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 619,
+      "original": "N maŋ loŋ koola ko moo be n laje ni n be a ke. Jakuma fana be jate nene",
+      "propuesta": "N nenemaŋ loŋ koola ko moo be n juubee ni n be same (ñaaree fana be jate)."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 620,
+      "original": "N maŋ underwear ñine moo were wara nene",
+      "propuesta": "N nenemaŋ fanoo ñine moo were wara."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 621,
+      "original": "N maŋ n ñaa dayele ka loŋ bali n be min nene",
+      "propuesta": "N nenemaŋ n ñaa dayele ka loŋ bali n be min"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 622,
+      "original": "N maŋ costume walima déguisement don sex tuma nene",
+      "propuesta": "N nenemaŋ costume walima déguisement don same tuma"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 623,
+      "original": "N maŋ ban saouler n baalu fe minni la nene",
+      "propuesta": "N nenemaŋ caaki ni n baa ni n faa be yen."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 624,
+      "original": "N maŋ tile saba ka ca ke ñoo koo n be saouler nene",
+      "propuesta": "N nenemaŋ tile saba ka ca ke ñoo koo n caakiriŋ don."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 625,
+      "original": "N maŋ ke saouler ye kabini sogomada nene",
+      "propuesta": "N nenemaŋ caaki kabini sogomada."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 626,
+      "original": "N maŋ saouler n kiliŋ nene",
+      "propuesta": "N nenemaŋ caaki n kiliŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 627,
+      "original": "N maŋ érection soto classe kono nene",
+      "propuesta": "N jakaroo nenemaŋ wuli classe kono."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 628,
+      "original": "N maŋ kanuya soto moo kiliŋ ka ca fe waati kiliŋ nene",
+      "propuesta": "N nenemaŋ kanuya soto moo kiliŋ ka ca fe waati kiliŋ"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 629,
+      "original": "N maŋ n hakili tiñe tiñe na video game tuloŋ koson nene",
+      "propuesta": "N nenemaŋ n hakiloo tiñe video game tuloŋ koson."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 630,
+      "original": "N maŋ dinge fililen ta sex tuma niŋ moo ma filira n la nene",
+      "propuesta": "N nenemaŋ dinge fililen ta same tuma, walima moo si nenemaŋ fili n la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 631,
+      "original": "N maŋ sex ke ni n sigiñogon ye nene",
+      "propuesta": "N nenemaŋ n sigiñogon same."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 632,
+      "original": "N maŋ sigareti kofenkala min min bora cendrier kono nene",
+      "propuesta": "N nenemaŋ sigareti kofenkala min min bora cendrier kono"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 633,
+      "original": "N maŋ jolida soto masturbation keli la nene",
+      "propuesta": "N nenemaŋ jolida soto masturbation keli la"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 634,
+      "original": "N maŋ jolida soto sex tuma nene",
+      "propuesta": "N nenemaŋ jolida soto same tuma"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 635,
+      "original": "N maŋ branlette ke ka sinoo o koola nene",
+      "propuesta": "N nenemaŋ masturbation ke ka sinoo o koola."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 636,
+      "original": "N maŋ voyage ke n ex fe nene",
+      "propuesta": "N nenemaŋ voyage ke n ex fe"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 637,
+      "original": "N maŋ moo fila minnu be yan hakilila u be sex ke ñoo fe nene",
+      "propuesta": "N nenemaŋ hakili la ko moo fila minnu be yan be same la ñoo la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 638,
+      "original": "N maŋ n teri doo pénis bonya hakilila nene",
+      "propuesta": "N nenemaŋ n teri doo jakaroo bonya hakilila."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 639,
+      "original": "N maŋ n yere pénis sucer essayer nene",
+      "propuesta": "N nenemaŋ je ka n yere jakaroo boosi."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 640,
+      "original": "N maŋ ke ko n bana walasa n ka sex bali nene",
+      "propuesta": "N nenemaŋ n yere ke i ko n banata walasa n ka same bali."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 641,
+      "original": "N maŋ moo min ni n si be bo ñoo na san 10 ka ca sumbu nene",
+      "propuesta": "N nenemaŋ moo min ni n si be bo ñoo na san 10 ka ca sumbu"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 642,
+      "original": "N maŋ moo min ni n si be bo ñoo na san luulu ka ca sumbu nene",
+      "propuesta": "N nenemaŋ moo min ni n si be bo ñoo na san luulu ka ca sumbu"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 643,
+      "original": "N maŋ moo doo sumbu doroŋ walasa n ka moo sabanan dimi nene",
+      "propuesta": "N nenemaŋ moo doo sumbu doroŋ walasa n ka moo sabanan dimi"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 644,
+      "original": "N maŋ moo doo sumbu désespoir koson nene",
+      "propuesta": "N nenemaŋ moo doo sumbu désespoir koson"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 645,
+      "original": "N maŋ moo doo sumbu hine koson nene",
+      "propuesta": "N nenemaŋ moo doo sumbu hine koson"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 646,
+      "original": "N maŋ feŋ doo soto ni moo doo min be yan ye nene",
+      "propuesta": "N nenemaŋ moo doo min be yan sumbu."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 647,
+      "original": "N maŋ moo min bora foonoli la sumbu nene",
+      "propuesta": "N nenemaŋ moo min bora foonoli la sumbu"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 648,
+      "original": "N maŋ moo min ma n diya sumbu nene",
+      "propuesta": "N nenemaŋ moo min ma n diya sumbu"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 649,
+      "original": "N maŋ moo min be relation kono sumbu nene",
+      "propuesta": "N nenemaŋ moo min be kanuntee soto sumbu."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 650,
+      "original": "N maŋ moo doo sumbu ka nimisa o yoronin nene",
+      "propuesta": "N nenemaŋ moo doo sumbu ka nimisa o yoronin"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 651,
+      "original": "N maŋ moo fila walima ka ca minnu sexe te kiliŋ sumbu party kiliŋ na nene",
+      "propuesta": "N nenemaŋ moo fila walima ka ca minnu sexe te kiliŋ sumbu su kiliŋ na."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 652,
+      "original": "N maŋ moo fila walima ka ca sumbu party kiliŋ na nene",
+      "propuesta": "N nenemaŋ moo fila walima ka ca sumbu su kiliŋ na."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 653,
+      "original": "N maŋ moo fila sumbu waati kiliŋ nene",
+      "propuesta": "N nenemaŋ moo fila sumbu waati kiliŋ"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 654,
+      "original": "N maŋ moo kiliŋ min n teri ye sumbu fana sumbu nene",
+      "propuesta": "N nenemaŋ moo kiliŋ min n teri ye sumbu fana sumbu"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 655,
+      "original": "N maŋ feŋ doo soto n teri ñuma fe nene",
+      "propuesta": "N nenemaŋ n teri ñuma sumbu."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 656,
+      "original": "N maŋ moo min be nin kalan sumbu nene",
+      "propuesta": "N nenemaŋ moo min be nin kalan sumbu"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 657,
+      "original": "N maŋ moo jamana were doo sumbu walima sex ke a fe nene",
+      "propuesta": "N nenemaŋ moo jamana were doo sumbu walima a same."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 658,
+      "original": "N maŋ n teri ex sumbu walima sex ke a fe nene",
+      "propuesta": "N nenemaŋ n teri ex sumbu walima a same."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 659,
+      "original": "N maŋ papier ci n koo saniya la fo n bolo koni ye se n anus ma nene",
+      "propuesta": "N nenemaŋ n juwo saniya kosebe fo papier ci ka n bulu konoo maga n juudaa la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 660,
+      "original": "N maŋ sperme saniya drap kan nene",
+      "propuesta": "N nenemaŋ maniyo noo saniyaa drap kaŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 661,
+      "original": "N maŋ feŋ doo to moo wara n yere fe walasa n ka sababu soto ka segin nene",
+      "propuesta": "N nenemaŋ feŋ doo ta moo wara n yere fe walasa n ka sababu soto ka segin."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 662,
+      "original": "N te masturbation ke siñaa naani tile kiliŋ na abada",
+      "propuesta": "N nenemaŋ masturbation ke siñaa naani tile kiliŋ na."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 663,
+      "original": "N maŋ dumuni baara ke masturbation la nene",
+      "propuesta": "N nenemaŋ dumuni baara ke masturbation la"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 664,
+      "original": "N maŋ masturbation séance ke n teri fe nene",
+      "propuesta": "N nenemaŋ masturbation ke n teri fe."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 665,
+      "original": "N maŋ feŋ min te ñenama baara ke masturbation la nene",
+      "propuesta": "N nenemaŋ feŋ min ma laben ka masturbation ke ni a ye baara ke a la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 666,
+      "original": "N maŋ film min te porno ye baara ke masturbation la nene",
+      "propuesta": "N nenemaŋ fiimoo min te porno ye juubee masturbation tuma."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 667,
+      "original": "N maŋ n teri wara yoro baara ke masturbation la nene",
+      "propuesta": "N nenemaŋ masturbation ke n teri wara."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 668,
+      "original": "N maŋ classe walima baara waati baara ke masturbation la nene",
+      "propuesta": "N nenemaŋ masturbation ke classe walima baara waati."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 669,
+      "original": "N maŋ cinéma séance waati baara ke masturbation la nene",
+      "propuesta": "N nenemaŋ masturbation ke cinéma kono."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 670,
+      "original": "N maŋ masturbation ke mobili kono nene",
+      "propuesta": "N nenemaŋ masturbation ke motoo kono."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 671,
+      "original": "N maŋ masturbation group la nene",
+      "propuesta": "N nenemaŋ masturbation ke ni moo were olu ye."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 672,
+      "original": "N maŋ masturbation ke lere 24 temenen kono nene",
+      "propuesta": "N nenemaŋ masturbation ke lere 24 temenen kono"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 673,
+      "original": "N maŋ masturbation ke yoro public la nene",
+      "propuesta": "N nenemaŋ masturbation ke yoro public la"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 674,
+      "original": "N maŋ n tile damine masturbation na nene",
+      "propuesta": "N nenemaŋ masturbation ke n wuli tuma doroŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 675,
+      "original": "N maŋ moo doo min be yan hakilila masturbation tuma nene",
+      "propuesta": "N nenemaŋ moo doo min be yan hakilila masturbation tuma"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 676,
+      "original": "N maŋ n ka nogoya bo masturbation na nene",
+      "propuesta": "N nenemaŋ masturbation ke barisa n baloo diyata n ye."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 677,
+      "original": "N maŋ masturbation ban ka n bolo ko bali nene",
+      "propuesta": "N nenemaŋ masturbation ban ka n bolo ko bali"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 678,
+      "original": "N maŋ pisser n pantalon kono nene",
+      "propuesta": "N nenemaŋ suwo ke n pantalonoo kono."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 679,
+      "original": "N maŋ n pénis suma nene",
+      "propuesta": "N nenemaŋ n jakaroo suman."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 680,
+      "original": "N maŋ bolo koni don n yere anus kono nene",
+      "propuesta": "N nenemaŋ bulu konoo don n yere juudaa kono."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 681,
+      "original": "N maŋ feŋ min ma laben don n farikolo kono don nene",
+      "propuesta": "N nenemaŋ feŋ min ma laben o koson don n juudaa kono."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 682,
+      "original": "N maŋ n bolokonilu dun nene",
+      "propuesta": "N nenemaŋ n bulu ñegelu kin."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 683,
+      "original": "N maŋ déménager nene",
+      "propuesta": "N nenemaŋ déménager"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 684,
+      "original": "N maŋ moo min n ye sumbu ñine nene",
+      "propuesta": "N nenemaŋ moo min n ye sumbu ñine"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 685,
+      "original": "N maŋ ñine ko date be n ni moo doo tema nene",
+      "propuesta": "N nenemaŋ ñine ko n ni moo doo ye beŋoo laben."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 686,
+      "original": "N maŋ ñin ci soto nene",
+      "propuesta": "N nenemaŋ ñin ci soto"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 687,
+      "original": "N maŋ chewing-gum yelema da ni da ce ni moo doo ye nene",
+      "propuesta": "N nenemaŋ chewing-gum yelema da ni da ce ni moo doo ye."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 688,
+      "original": "N maŋ vraie kele ke ni poinglu ye nene",
+      "propuesta": "N nenemaŋ moo doo kele ni bulu mumulenlu ye."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 689,
+      "original": "N maŋ n girinya suman ñoo ma sani niŋ toilet koola nene",
+      "propuesta": "N nenemaŋ n girinya suman sani niŋ kabinee taa koola."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 690,
+      "original": "N maŋ hakili ka segin n ex fe nene",
+      "propuesta": "N nenemaŋ hakili ka segin n ex fe"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 691,
+      "original": "N maŋ importance di likes hake ma social media kan nene",
+      "propuesta": "N nenemaŋ importance di likes hake ma social media kan"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 692,
+      "original": "N maŋ érection dogo ka da n kono kan plage la nene",
+      "propuesta": "N nenemaŋ érection dogo ka da n kono kan plage la"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 693,
+      "original": "N ma deli ka n yɛrɛ siri alifanta kɔnɔ.",
+      "propuesta": "N nenemaŋ to ascenseur kono n te se ka bo."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 694,
+      "original": "N maŋ sinoo sex tuma nene",
+      "propuesta": "N nenemaŋ sinoo same tuma."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 695,
+      "original": "N maŋ ke mécontent sex koola nene",
+      "propuesta": "N nenemaŋ to n la hawa ma faa sameroo koola."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 696,
+      "original": "N maŋ tasuma jolida soto tobi tuma nene",
+      "propuesta": "N nenemaŋ tasuma jolida soto tobi tuma"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 697,
+      "original": "N maŋ moo doo min be yan sumbu nege soto nene",
+      "propuesta": "N nenemaŋ moo doo min be yan sumbu nege soto"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 698,
+      "original": "N maŋ n bolo konilu kasa men n koo gratter koola nene",
+      "propuesta": "N nenemaŋ n juwo ñaŋi ka n bulu konoolu kasa men."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 699,
+      "original": "N maŋ nege su don tuma nene",
+      "propuesta": "N nenemaŋ jele suu don tuma."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 700,
+      "original": "N maŋ n frein ci sex tuma nene",
+      "propuesta": "N nenemaŋ n jakaroo frenulum ci same tuma."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 701,
+      "original": "N maŋ n yere photo provocante ta nene",
+      "propuesta": "N nenemaŋ n yere foto provocante ta."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 702,
+      "original": "N maŋ çekono ta n teri doo la nene",
+      "propuesta": "N nenemaŋ hawa soto n teri doo ma."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 703,
+      "original": "N maŋ çekono ta n partner teri doo la nene",
+      "propuesta": "N nenemaŋ hawa soto n kanuntee teri doo ma."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 704,
+      "original": "N maŋ çekono ta n denbaya moo doo la nene",
+      "propuesta": "N nenemaŋ hawa soto n denbaya moo doo ma."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 705,
+      "original": "N maŋ çekono ta dessin animé personnage doo la nene",
+      "propuesta": "N nenemaŋ hawa soto dessin animé kono moo doo ma."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 706,
+      "original": "N maŋ çekono sexuel ta moo min be yan fa walima ba la nene",
+      "propuesta": "N nenemaŋ same hawa soto moo min be yan faa walima baa ma."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 707,
+      "original": "N maŋ sex ke kokura n ex fe nene",
+      "propuesta": "N nenemaŋ n ex same."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 708,
+      "original": "N maŋ roter walima fart bo kabini tuloŋ damine nene",
+      "propuesta": "N nenemaŋ roter walima fuusoo bo kabini tuloŋ damine."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 709,
+      "original": "N maŋ fart bo piscine kono nene",
+      "propuesta": "N nenemaŋ fuusoo bo piscine kono."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 710,
+      "original": "N maŋ fart bo dumuni tuma nene",
+      "propuesta": "N nenemaŋ fuusoo bo dumuni tuma."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 711,
+      "original": "N maŋ fart bo sport keli la nene",
+      "propuesta": "N nenemaŋ fuusoo bo sport keli la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 712,
+      "original": "N maŋ fart doo bo herekan te nene",
+      "propuesta": "N nenemaŋ fuusoo bo mankan te."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 713,
+      "original": "N maŋ fart bo ka moo were jalaki nene",
+      "propuesta": "N nenemaŋ fuusoo bo ka moo were jalay."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 714,
+      "original": "N maŋ fini sexy doo sugandi n yere fe baara entretien koson nene",
+      "propuesta": "N nenemaŋ fini sexy doo sugandi n yere fe baara entretien koson"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 715,
+      "original": "N maŋ foono n yere kan nene",
+      "propuesta": "N nenemaŋ foono n yere kan"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 716,
+      "original": "N tena feŋ doo tenter ni moo si min be yan abada",
+      "propuesta": "N tena moo si min be yan sumbu abada."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 718,
+      "original": "N buka dumuni ñuma sugandi ka teme sex kan",
+      "propuesta": "N buka dumuni ñuma sugandi ka teme sameroo kaŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 719,
+      "original": "N tena sex ke ni moo si min be yan abada",
+      "propuesta": "N tena moo si min be yan same abada."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "yoNuncaFrases",
+      "indice": 720,
+      "original": "N buka social media baara ke ka frime ke n na travelolu la",
+      "propuesta": "N buka Internet baara ke ka n yere jira n voyage olu la."
     }
   ],
   "siguiente": [
     "non_ios",
-    "yoNuncaFrases",
+    "impostorComunes",
     0
   ]
 }
