@@ -141,7 +141,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "quienMasProbableFrases": [
         [
           0,
-          59
+          109
         ]
       ]
     },
@@ -1064,12 +1064,103 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 53,
       "original": "Kî herî zêde dibe ku di apocalypse-a zombiyan de yekem bimire?",
       "propuesta": "Kî herî zêde dibe ku di dawîya cîhanê ya zombiyan de yekem bimire?"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 63,
+      "original": "Kî herî zêde dibe ku piştî şevek partyê tiştek bi bîr neyne?",
+      "propuesta": "Kî herî zêde dibe ku piştî şeveke şahiyê tiştek neyîne bîra xwe?"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 69,
+      "original": "Kî herî zêde dibe ku navê karakterek ji serial/fîlm/lîstikê li zarokê xwe bike?",
+      "propuesta": "Kî herî zêde dibe ku navê karakterekî ji serial, fîlm an lîstikeke vîdyoyê li zarokê xwe bike?"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 70,
+      "original": "Kî herî zêde dibe ku pêşniyara partyê bike û paşê tembel bibe?",
+      "propuesta": "Kî herî zêde dibe ku pêşniyara çûna şahiyê bike û paşê tembel bibe?"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 74,
+      "original": "Kî herî zêde dibe ku ji bo her planê 'ez jî tênim' bibêje?",
+      "propuesta": "Kî herî zêde dibe ku ji bo her planê 'ez jî têm' bibêje?"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 81,
+      "original": "Kî herî zêde dibe ku di şevek partyê de bi kesekî nenas re bibe heval?",
+      "propuesta": "Kî herî zêde dibe ku di şeveke şahiyê de bi kesekî nenas re bibe heval?"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 85,
+      "original": "Kî herî zêde dibe ku kondomên wî heta tarîxa qedandinê bêne?",
+      "propuesta": "Kî herî zêde dibe ku tarîxa bikaranîna kondomên wî/wê biqede?"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 86,
+      "original": "Kî herî zêde dibe ku sırrek ji devê wî derkeve?",
+      "propuesta": "Kî herî zêde dibe ku razek ji devê wî/wê derkeve?"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 93,
+      "original": "Kî herî zêde dibe ku kelek bibe?",
+      "propuesta": "Kî herî zêde dibe ku keleş be?"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 95,
+      "original": "Kî herî zêde dibe ku navê kesekî ku tenê hefteyek e nas dike tattoo bike?",
+      "propuesta": "Kî herî zêde dibe ku navê kesekî ku tenê hefteyek e nas dike li ser laşê xwe neqiş bike?"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 98,
+      "original": "Kî herî zêde dibe ku adopt bûbe?",
+      "propuesta": "Kî herî zêde dibe ku malbateke din ew wek zarok mezin kiribe?"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 99,
+      "original": "Kî herî zêde dibe ku müşteriyê VIP yê brothelekê be?",
+      "propuesta": "Kî herî zêde dibe ku xerîdarê VIP yê mala fuhûşê be?"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 108,
+      "original": "Kî herî zêde dibe ku di seksê de submissive be?",
+      "propuesta": "Kî herî zêde dibe ku di seksê de teslîmî partnerê xwe be?"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 109,
+      "original": "Kî herî zêde dibe ku bi veşartî obsesîf/manîak be?",
+      "propuesta": "Kî herî zêde dibe ku bi veşartî manîak be?"
     }
   ],
   "siguiente": [
     "ios",
     "quienMasProbableFrases",
-    60
+    110
   ]
 }
 <!-- AUDIT-END -->
