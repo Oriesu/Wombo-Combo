@@ -1,1 +1,1 @@
-game_data_id.json
+game_data_ig.json
