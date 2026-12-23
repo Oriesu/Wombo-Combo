@@ -3335,3 +3335,19 @@ Comprobar el sentido, el registro coloquial y la naturalidad regional antes de s
 - liké
 - streamé
 - battle de freestyle
+
+## Candidatos adicionales detectados en indonesio
+
+Revisar el contexto, especialmente en formas con prefijos o sufijos locales (`nge-like`, `ku-hook up`). Los tecnicismos y nombres de disciplinas conocidas pueden ser préstamos naturales.
+
+- e-wallet
+- flashdisk
+- grinding
+- hard disk
+- headset
+- live streaming
+- magic mushroom
+- pre-drinks
+- pre-party
+- smoothie
+- upload story
