@@ -151,7 +151,44 @@ No quedan dudas específicas documentadas que requieran una entrada independient
         ]
       ]
     },
-    "non_ios": {}
+    "non_ios": {
+      "rules": [
+        [
+          0,
+          32
+        ]
+      ],
+      "frikiQuestions": [
+        [
+          0,
+          22
+        ]
+      ],
+      "challenges123": [
+        [
+          0,
+          413
+        ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          133
+        ]
+      ],
+      "preferencias": [
+        [
+          0,
+          154
+        ]
+      ],
+      "verdades": [
+        [
+          0,
+          182
+        ]
+      ]
+    }
   },
   "cambios": [
     {
@@ -3940,11 +3977,1474 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 299,
       "original": "Frappé",
       "propuesta": "Mliječni shake"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "rules",
+      "indice": 1,
+      "original": "Sada si zavodnik/zavodnica. Namigni kome god želiš, a ta osoba mora uzvratiti nekom uletom. Ako ne smisli ništa, pije 1 gutljaj",
+      "propuesta": "Sada si službeni zavodnik/zavodnica ekipe. Namigni kome god želiš, a ta osoba mora ti uzvratiti komplimentom. Ako ne uzvrati, pije 1 gutljaj"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "rules",
+      "indice": 8,
+      "original": "Ostali igrači te oblače što neudobnije i iritantnije mogu. Ostani tako do kraja igre",
+      "propuesta": "Ostali igrači te oblače što neudobnije i smješnije mogu. Ostani tako do kraja igre"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "rules",
+      "indice": 11,
+      "original": "Izaberi jedan pojam. Zabranjeno je da ga izgovoriš do kraja igre",
+      "propuesta": "Izaberi riječ. Nitko je ne smije izgovoriti do kraja igre"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "rules",
+      "indice": 18,
+      "original": "Igrači koji te pogledaju u oči tijekom sljedeće 2 runde moraju popiti gutljaj zbog svoje drskosti",
+      "propuesta": "Igrači koji te pogledaju u oči tijekom sljedeće 2 runde moraju popiti 1 gutljaj zbog svoje hrabrosti"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "rules",
+      "indice": 19,
+      "original": "Mobitel je zabranjen, osim za Wombo Combo ili izvršavanje izazova. Prvi koji ga pipne pije 3 gutljaja",
+      "propuesta": "Mobitel je zabranjen, osim za Wombo Combo ili izvršavanje izazova. Prvi koji prekrši pravilo pije 3 gutljaja"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "rules",
+      "indice": 29,
+      "original": "Moraš piti svaki put kad netko kaže „Tko je na redu?“ ili „Jesam ja na redu?“",
+      "propuesta": "Popij 1 gutljaj svaki put kad netko kaže „Tko je na redu?“ ili „Jesam ja na redu?“"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "rules",
+      "indice": 31,
+      "original": "Ti i igrač preko puta izvršavate oba svoja izazova",
+      "propuesta": "Ti i igrač preko puta oboje izvršavate i svoj i tuđi izazov"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "rules",
+      "indice": 32,
+      "original": "Dvaput tijekom igre možeš tražiti od drugog igrača da izvrši izazov umjesto tebe. Jednom tijekom igre moraš izvršiti izazov umjesto drugog igrača. Ako igra završi, a ti to nisi učinio, ostali se mogu osvetiti",
+      "propuesta": "Dvaput tijekom igre možeš tražiti od drugog igrača da izvrši izazov umjesto tebe. Jednom tijekom igre moraš izvršiti izazov umjesto drugog igrača. Ako igra završi, a ti to nisi napravio/napravila, ostali se mogu osvetiti"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "frikiQuestions",
+      "indice": 2,
+      "original": "Redom nabrajajte tradicionalna hrvatska jela",
+      "propuesta": "Redom nabrajajte poznata jela iz različitih država"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "frikiQuestions",
+      "indice": 4,
+      "original": "Redom nabrajajte efekte pijanstva ili mamurluka",
+      "propuesta": "Redom nabrajajte posljedice pijanstva ili mamurluka"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "frikiQuestions",
+      "indice": 9,
+      "original": "Redom nabrajajte hrvatske nogometaše",
+      "propuesta": "Redom nabrajajte poznate nogometaše iz različitih država"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "frikiQuestions",
+      "indice": 12,
+      "original": "Redom nabrajajte brendove alkoholnih pića",
+      "propuesta": "Redom nabrajajte marke alkoholnih pića"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "frikiQuestions",
+      "indice": 16,
+      "original": "Redom nabrajajte likove iz Simpsonovih",
+      "propuesta": "Redom nabrajajte likove iz Simpsona"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "frikiQuestions",
+      "indice": 18,
+      "original": "Redom nabrajajte poze iz Kama Sutre",
+      "propuesta": "Redom nabrajajte poze iz Kamasutre"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "frikiQuestions",
+      "indice": 19,
+      "original": "Redom nabrajajte serijale video-igara",
+      "propuesta": "Redom nabrajajte serijale videoigara"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 9,
+      "original": "Navedi 3 poznate osobe poznate po svom ogromnom...",
+      "propuesta": "Navedi 3 slavne osobe poznate po svom ogromnom..."
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 19,
+      "original": "Navedi 3 razloga zašto je bolje biti singl",
+      "propuesta": "Navedi 3 razloga zašto je bolje biti bez partnera"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 25,
+      "original": "Navedi 3 stvari koje kažeš kad si dolje i osjetiš miris ribe",
+      "propuesta": "Navedi 3 stvari koje kažeš kad se spustiš dolje i osjetiš smrad ribe"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 40,
+      "original": "Navedi 3 stvari koje ne radiš češće od jednom mjesečno",
+      "propuesta": "Navedi 3 stvari koje radiš najviše jednom mjesečno"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 46,
+      "original": "Navedi 3 stvari koje se mogu dogoditi u dark roomu nekog kluba",
+      "propuesta": "Navedi 3 stvari koje se mogu dogoditi u mračnoj sobi nekog noćnog kluba"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 49,
+      "original": "Navedi 3 stvari koje mogu poći po zlu tijekom seksa straga",
+      "propuesta": "Navedi 3 stvari koje mogu poći po zlu tijekom seksa na sve četiri"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 57,
+      "original": "Navedi 3 stvari koje su čisto kurčenje po društvenim mrežama",
+      "propuesta": "Navedi 3 stvari koje su čisto kurčenje"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 58,
+      "original": "Navedi 3 reakcije koje bi imao/imala kada bi ti mama spavala s najboljim prijateljem/prijateljicom",
+      "propuesta": "Navedi 3 osjećaja koja bi imao/imala kad bi ti mama spavala s najboljim prijateljem ili prijateljicom"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 59,
+      "original": "Navedi 3 stvari koje obožavaš da pokvasiš",
+      "propuesta": "Navedi 3 stvari koje obožavaš smočiti"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 60,
+      "original": "Navedi 3 stvari zbog kojih bi posumnjao/posumnjala u svoju seksualnost",
+      "propuesta": "Navedi 3 stvari zbog kojih bi preispitao/preispitala svoju seksualnu orijentaciju"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 67,
+      "original": "Navedi 3 izgovora zašto nisi odgovorio/odgovorila na najnoviju poruku na WhatsAppu",
+      "propuesta": "Navedi 3 izgovora zašto nisi odgovorio/odgovorila na posljednju poruku na WhatsAppu"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 70,
+      "original": "Navedi 3 izraza kojima kažeš da ćeš se usratiti",
+      "propuesta": "Navedi 3 načina da kažeš da ti se užasno sere"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 87,
+      "original": "Navedi 3 načina da prepoznaš djevca/djevicu na tulumu",
+      "propuesta": "Navedi 3 načina da prepoznaš djevca ili djevicu na tulumu"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 92,
+      "original": "Navedi 3 načina da prepoznaš desničarskog reakcionara",
+      "propuesta": "Navedi 3 načina da prepoznaš pripadnika krajnje desnice"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 93,
+      "original": "Navedi 3 načina da prepoznaš tipa koji glumi zaljubljenost samo zbog seksa ili ženskaroša",
+      "propuesta": "Navedi 3 načina da prepoznaš ženskaroša ili tipa koji glumi zaljubljenost samo zbog seksa"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 97,
+      "original": "Navedi 3 rečenice napornog uletača",
+      "propuesta": "Navedi 3 tipične rečenice kojima se služi zavodnik"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 98,
+      "original": "Navedi 3 rečenice koje bi te usrećile kao „ovo je na račun kuće“",
+      "propuesta": "Navedi 3 rečenice koje bi te usrećile kao „časti kuća“"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 109,
+      "original": "Navedi 3 tipične navike profesora",
+      "propuesta": "Navedi 3 iritantne navike nastavnika"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 110,
+      "original": "Navedi 3 čuda koja si imao/imala priliku vidjeti",
+      "propuesta": "Navedi 3 nevjerojatne stvari koje si već vidio/vidjela"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 118,
+      "original": "Navedi 3 dobra trenutka da napraviš golu fotografiju",
+      "propuesta": "Navedi 3 dobra trenutka da se fotografiraš bez odjeće"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 119,
+      "original": "Navedi 3 stvarno neugodna trenutka koja smo doživjeli kao djeca",
+      "propuesta": "Navedi 3 stvarno neugodne stvari koje smo svi radili kao djeca"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 130,
+      "original": "Navedi 3 razloga za erekciju na sprovodu",
+      "propuesta": "Navedi 3 razloga za erekciju u mrtvačnici"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 134,
+      "original": "Navedi 3 poroka koja stalno ponavljaš",
+      "propuesta": "Navedi 3 grijeha koja stalno činiš"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 136,
+      "original": "Navedi 3 osobe kojima bi dobro došla transplantacija kose u Turskoj",
+      "propuesta": "Navedi 3 osobe kojima je stvarno potrebna transplantacija kose"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 144,
+      "original": "Navedi 3 razloga da poneseš puter na sljedeći Tinder dejt",
+      "propuesta": "Navedi 3 razloga da poneseš maslac na sljedeći dejt preko Tindera"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 146,
+      "original": "Navedi 3 razloga da izbrišeš fotografije s bivšim/bivšom",
+      "propuesta": "Navedi 3 razloga da ne izbrišeš fotografije s bivšim/bivšom"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 148,
+      "original": "Navedi 3 razloga da sakriješ Instagram priče od nekoga",
+      "propuesta": "Navedi 3 razloga da od nekoga sakriješ svoje priče na Instagramu"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 152,
+      "original": "Navedi 3 razloga zašto bi OnlyFans igrača do tebe imao ogroman potencijal",
+      "propuesta": "Navedi 3 razloga zašto bi OnlyFans račun igrača s tvoje lijeve strane imao ogroman potencijal"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "Navedi 3 razloga da promijeniš seksualnu orijentaciju",
+      "propuesta": "Navedi 3 razloga zašto bi izašao/izašla na spoj s osobom istog spola"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 156,
+      "original": "Navedi 3 razloga da koristiš kondom koji sija u mraku",
+      "propuesta": "Navedi 3 razloga da koristiš kondom koji svijetli u mraku"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 158,
+      "original": "Navedi 3 red flagova kada upoznaješ nekoga",
+      "propuesta": "Navedi 3 znakova za uzbunu kada upoznaješ nekoga"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 174,
+      "original": "Navedi 3 prednosti zabavljanja s niskom osobom",
+      "propuesta": "Navedi 3 prednosti veze s niskom osobom"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 175,
+      "original": "Navedi 3 prednosti zabavljanja s osobom koja ne vidi",
+      "propuesta": "Navedi 3 prednosti veze sa slijepom osobom"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 181,
+      "original": "Dovrši na 3 načina: Bolje mrtva nego...",
+      "propuesta": "Dovrši na 3 načina: Bolje biti mrtav/mrtva nego..."
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 186,
+      "original": "Daj 3 trika kako staviti obje kuglice u usta istovremeno",
+      "propuesta": "Daj 3 savjeta kako staviti oba jaja u usta istovremeno"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 190,
+      "original": "Navedi 3 trenutka kada voliš kad te vuku za kosu",
+      "propuesta": "Navedi 3 trenutka u kojima voliš da te vuku za kosu"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 196,
+      "original": "Daj 3 razloga da pošalješ golu fotografiju",
+      "propuesta": "Daj 3 razloga da pošalješ svoju golu fotografiju"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 215,
+      "original": "Daj 3 razloga da se baviš nudizmom",
+      "propuesta": "Daj 3 razloga da hodaš gol/gola u javnosti"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 221,
+      "original": "Daj 3 razloga da sudjeluješ u reality showu s partnerom/partnericom",
+      "propuesta": "Daj 3 razloga da sudjeluješ u reality emisiji s partnerom/partnericom"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 222,
+      "original": "Daj 3 razloga da se u reality showu predstaviš kao singl",
+      "propuesta": "Daj 3 razloga da se u reality emisiji praviš da nemaš partnera/partnericu"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 225,
+      "original": "Daj 3 razloga da se jebeš i s tatom i sa sinom, ali ne i sa Svetim Duhom",
+      "propuesta": "Daj 3 razloga da spavaš i s ocem i sa sinom (ali ne i s Duhom Svetim)"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 227,
+      "original": "Navedi 3 reakcije kada ti partner/partnerica pokloni strap-on",
+      "propuesta": "Navedi 3 reakcije kada ti partner/partnerica pokloni dildo s remenom"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 230,
+      "original": "Navedi 3 aplikacije bez kojih singl osoba ne može",
+      "propuesta": "Navedi 3 aplikacije bez kojih osoba bez partnera ne može"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 231,
+      "original": "Navedi 3 komentara koja bi napisao/napisala ispod porno-snimke",
+      "propuesta": "Navedi 3 komentara koje bi napisao/napisala ispod porno-snimke"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 233,
+      "original": "Navedi 3 gluposti koje si skoro napravio/napravila",
+      "propuesta": "Navedi 3 gluposti koje si nedavno napravio/napravila"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 234,
+      "original": "Navedi 3 stvari stvarnije od izgleda sudionika reality showa",
+      "propuesta": "Navedi 3 stvari stvarnije od lažnih sisa u reality emisiji za upoznavanje"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 236,
+      "original": "Navedi 3 stvari koje traju kraće od braka poznatih osobe",
+      "propuesta": "Navedi 3 stvari koje traju kraće od braka poznate osobe"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 249,
+      "original": "Navedi 3 stvari koje možeš staviti pod jastuk dok se spremaš za seks i izvadiš tijekom njega",
+      "propuesta": "Navedi 3 stvari koje bi mogao/mogla staviti pod jastuk prije seksa i izvaditi ih tijekom seksa"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 256,
+      "original": "Navedi 3 izgovora koja koristiš kad te uhvate u vlaku ili prijevozu bez karte",
+      "propuesta": "Navedi 3 izgovora koja koristiš kad te uhvate u vlaku bez karte"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 272,
+      "original": "Navedi 3 svakodnevna predmeta koja te pale",
+      "propuesta": "Navedi 3 svakodnevna predmeta koji te pale"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 276,
+      "original": "Navedi 3 problema zabavljanja s nimfomankom",
+      "propuesta": "Navedi 3 problema veze s osobom ovisnom o seksu"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 277,
+      "original": "Navedi 3 profesije koje u tebi bude fetiš",
+      "propuesta": "Navedi 3 zanimanja koja u tebi bude seksualne fantazije"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 281,
+      "original": "Navedi 3 razloga da ne upoznaš partnera/partnericu sa svojim prijateljima",
+      "propuesta": "Navedi 3 razloga da svog partnera/partnericu ne predstaviš prijateljima"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 282,
+      "original": "Navedi 3 razloga da imaš lutku na napuhavanje",
+      "propuesta": "Navedi 3 razloga da imaš seksualnu lutku na napuhavanje"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 285,
+      "original": "Navedi 3 znaka da osoba s kojom se dopisuješ želi seks",
+      "propuesta": "Navedi 3 znaka da osoba s kojom razgovaraš želi seks"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 293,
+      "original": "Navedi ili odglumi 3 poze koje bi rado probao/probala",
+      "propuesta": "Navedi ili odglumi 3 seksualne poze koje bi rado probao/probala"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 294,
+      "original": "Nabroj 3 stvari koje te je sramota da priznaš",
+      "propuesta": "Nabroj 3 stvari koje ti je neugodno priznati"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 295,
+      "original": "Nabroj 3 najveće stvari koje si ikad stavio/stavila u usta",
+      "propuesta": "Nabroj 3 najveće stvari koje si ikad pojeo/pojela"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 301,
+      "original": "Zamisli 3 spačke koje bi priredio/priredila cimeru/cimerki",
+      "propuesta": "Zamisli 3 grozne spačke koje bi priredio/priredila cimeru/cimerici"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 302,
+      "original": "Zamisli 3 najblamantnije situacije na dejtu",
+      "propuesta": "Zamisli 3 najneugodnije situacije na dejtu"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 306,
+      "original": "Navedi 3 stvari koje bi napravio/napravila kad bi mogao/mogla zamrznuti sve oko sebe",
+      "propuesta": "Navedi 3 stvari koje bi napravio/napravila kad bi mogao/mogla zaustaviti vrijeme"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 307,
+      "original": "Navedi 3 stvari koje bi napravio/napravila kada bi bio/bila potpuno siguran/sigurna da ti se ništa loše neće dogoditi",
+      "propuesta": "Navedi 3 stvari koje bi napravio/napravila kad bi znao/znala da neće biti baš nikakvih posljedica"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 316,
+      "original": "Navedi 3 beskorisna talenta koja imaš i na koja si ponosan/ponosna",
+      "propuesta": "Navedi 3 beskorisna talenta koja imaš i kojima se ponosiš"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 319,
+      "original": "Navedi 3 mjesta gdje je možeš smočiti",
+      "propuesta": "Navedi 3 mjesta na kojima možeš smočiti kitu"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 324,
+      "original": "Navedi 3 osobe čiji bi poziv prihvatio/prihvatila tijekom seksa",
+      "propuesta": "Navedi 3 osobe čiji bi poziv podigao/podigla tijekom seksa"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 326,
+      "original": "Navedi 3 zvuka koja nikako ne želiš čuti iz susjedne sobe",
+      "propuesta": "Navedi 3 zvuka koje nikako ne želiš čuti iz susjedne sobe"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 329,
+      "original": "Navedi 3 igrača kojima seks najviše fali",
+      "propuesta": "Navedi 3 igrača kojima najviše treba seks"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 330,
+      "original": "Navedi 3 aktualna porno-glumca/glumice",
+      "propuesta": "Navedi 3 aktualna porno-glumca ili glumice"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 333,
+      "original": "Navedi 3 nadimka koja bi dao/dala svojim sisama",
+      "propuesta": "Navedi 3 nadimka koje bi dao/dala svojim sisama"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 337,
+      "original": "Navedi 3 stvari koje naučiš gledajući reality",
+      "propuesta": "Navedi 3 stvari koje naučiš gledajući reality emisije"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 338,
+      "original": "Navedi 3 stvari koje novac ne može kupiti",
+      "propuesta": "Navedi 3 stvari koje novac ne može zamijeniti"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 369,
+      "original": "Navedi 3 vlažne lokacije",
+      "propuesta": "Navedi 3 mokra mjesta"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 370,
+      "original": "Navedi 3 mračne lokacije",
+      "propuesta": "Navedi 3 mračna mjesta"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 371,
+      "original": "Navedi 3 razloga zbog kojih bi dobio/dobila COVID-19",
+      "propuesta": "Navedi 3 razloga zbog kojih bi bio/bila spreman/spremna zaraziti se COVID-om"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 373,
+      "original": "Navedi 3 države s natprosječnom veličinom penisa",
+      "propuesta": "Navedi 3 države u kojima je prosječna veličina penisa iznad svjetskog prosjeka"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 374,
+      "original": "Navedi 3 područja na sebi koja nikad ne depiliraš",
+      "propuesta": "Navedi 3 dijela tijela koja nikad ne briješ"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 378,
+      "original": "Navedi 3 emisije s Nove TV ili RTL-a koje nisu televizijsko smeće",
+      "propuesta": "Navedi 3 reality emisije koje bi branio/branila kao nešto što nije televizijsko smeće"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 385,
+      "original": "Navedi 3 razloga da nosiš plastične nokte",
+      "propuesta": "Navedi 3 razloga da nosiš umjetne nokte"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 386,
+      "original": "Navedi 3 razloga da namažeš kitu Caesar sosom",
+      "propuesta": "Navedi 3 razloga da namažeš kitu Cezarovim preljevom za salatu"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 391,
+      "original": "Navedi 3 hrvatska kralja",
+      "propuesta": "Navedi 3 kralja ili kraljice iz različitih zemalja"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 404,
+      "original": "Navedi 3 područja na sebi koja najmanje pereš",
+      "propuesta": "Navedi 3 dijela tijela koja najmanje pereš"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 406,
+      "original": "Navedi 3 najbolje emisije ili crtaća koje si gledao/gledala dok si bio/bila mali/mala",
+      "propuesta": "Navedi 3 najbolje emisije ili crtića koje si gledao/gledala kao dijete"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 407,
+      "original": "Navedi 3 najgora poklona koja si ikad dobio/dobila",
+      "propuesta": "Navedi 3 najgora poklona koje si ikad dobio/dobila"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 410,
+      "original": "Navedi svoja 3 najbolja fizička atributa",
+      "propuesta": "Navedi svoja 3 najbolja tjelesna atributa"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 0,
+      "original": "Tko će biti malo tupav/tupava?",
+      "propuesta": "Tko je najčešće malo pogubljen/pogubljena?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 5,
+      "original": "Tko se najviše folira da je influenser na društvenim mrežama?",
+      "propuesta": "Tko se najviše hvali na društvenim mrežama?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 9,
+      "original": "Tko će završiti u reality showu?",
+      "propuesta": "Tko će završiti u reality emisiji poput Big Brothera?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 17,
+      "original": "Tko će ispričati vic koji nikoga neće zabaviti?",
+      "propuesta": "Tko će ispričati vic na koji se nitko neće nasmijati?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 20,
+      "original": "Tko će reći „nisam rasista, ali...“?",
+      "propuesta": "Tko će reći „nisam rasist, ali...“?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 23,
+      "original": "Tko će i sa 70 biti zgodan/zgodna?",
+      "propuesta": "Tko će biti najzgodniji/najzgodnija sa 70 godina?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 34,
+      "original": "Tko će tijekom seksa samo ležati potpuno nepomično?",
+      "propuesta": "Tko će tijekom seksa ležati kao morska zvijezda?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 35,
+      "original": "Tko pravi najviše buke u krevetu?",
+      "propuesta": "Tko je najglasniji/najglasnija u krevetu?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 60,
+      "original": "Tko stalno upada drugima u govor?",
+      "propuesta": "Tko nikome drugome ne da doći do riječi?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 72,
+      "original": "Tko bi ponovno upotrebio kondom?",
+      "propuesta": "Tko bi ponovno upotrijebio kondom?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 74,
+      "original": "Tko pristaje na svaki izlazak?",
+      "propuesta": "Tko pristaje na svaki plan?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 78,
+      "original": "Tko će postati striper/striptizeta?",
+      "propuesta": "Tko će postati striptizer/striptizeta?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 81,
+      "original": "Tko će tijekom izlaska postati najbolji prijatelj s potpunim neznancem?",
+      "propuesta": "Tko će se tijekom izlaska sprijateljiti s potpunim neznancem?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 85,
+      "original": "Tko će pustiti kondomima da isteknu?",
+      "propuesta": "Kome će isteći rok trajanja kondoma?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 86,
+      "original": "Tko će odati tajnu?",
+      "propuesta": "Tko će slučajno odati tajnu?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 87,
+      "original": "Tko će nasesti na bilo što? Taj igrač pije 3 gutljaja. Ako nasedne, pusti ga da popije sva 3. Ako ne nasedne, pije samo 1",
+      "propuesta": "Tko će nasjesti na bilo što? Taj igrač pije 3 gutljaja. Ako nasjedne i na to, pije sva 3. Ako ne, pije samo 1"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 91,
+      "original": "Tko će zaboraviti rođendan drugih?",
+      "propuesta": "Tko će zaboraviti tuđe rođendane?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 100,
+      "original": "Tko je posesivan/posesivna i kontrolira partnera/partnericu?",
+      "propuesta": "Tko najviše voli sve kontrolirati?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 107,
+      "original": "Tko će biti sugar baby?",
+      "propuesta": "Tko će ući u vezu s bogatim sponzorom ili sponzoricom?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 108,
+      "original": "Tko je submisivan/submisivna tijekom seksa?",
+      "propuesta": "Tko je najvjerojatnije pokoran/pokorna tijekom seksa?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 109,
+      "original": "Tko je tajni perverznjak/perverznjakinja?",
+      "propuesta": "Tko je potajno opsjednut/opsjednuta svime?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 110,
+      "original": "Tko će preživjeti Squid Game?",
+      "propuesta": "Tko će preživjeti Igru lignje?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 111,
+      "original": "Tko će objaviti fotografiju iako su svi ostali ispali katastrofalno?",
+      "propuesta": "Tko će objaviti fotografiju na društvenim mrežama iako su svi ostali ispali katastrofalno?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 124,
+      "original": "Tko će spavati s profesorom/profesoricom da popravi rezultat na ispitu?",
+      "propuesta": "Tko će spavati s profesorom/profesoricom za bolju ocjenu?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 125,
+      "original": "Tko će imati neplaniranu trudnoću?",
+      "propuesta": "Tko će najvjerojatnije neplanirano zatrudnjeti ili nekoga oploditi?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 126,
+      "original": "Tko će imati vlastiti reality?",
+      "propuesta": "Tko će dobiti vlastitu reality emisiju?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 3,
+      "original": "Popiti shot iz nečijeg dlakavog pupka ili se ljubiti jezikom s nekim tko nema zube?",
+      "propuesta": "Popiti čašicu žestice iz nečijeg dlakavog pupka ili se ljubiti jezikom s nekim tko nema zube?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 4,
+      "original": "Promijeniti spol svaki put kad kihneš ili ne moći razlikovati bebu od cupcakea?",
+      "propuesta": "Promijeniti spol svaki put kad kihneš ili ne moći razlikovati bebu od malog kolačića?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 10,
+      "original": "Svršiti svaki put kad netko pita „Kamo ideš?“ ili povratiti po sebi svaki put kad krene pjesma Miše Kovača?",
+      "propuesta": "Svršiti svaki put kad netko pita „Kamo ideš?“ ili povraćati po sebi svaki put kad krene Shakirina pjesma?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 17,
+      "original": "Dominirati ili biti submisivan/submisivna?",
+      "propuesta": "Dominirati ili biti pokoran/pokorna?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 18,
+      "original": "Saznati da tvoji roditelji svakog vikenda imaju orgije s više od 10 ljudi ili da prakticiraju sadomazohizam?",
+      "propuesta": "Saznati da tvoji roditelji svakog vikenda imaju orgije s više od 10 ljudi ili da prakticiraju BDSM?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 19,
+      "original": "Dobiti posao preko veze, zarađivati bogatstvo i biti omražen/omražena ili raditi do iznemoglosti spašavajući djecu u Africi za siću bez ikakvog priznanja?",
+      "propuesta": "Dobiti odlično plaćen posao samo preko veze i biti omražen/omražena ili raditi do iznemoglosti spašavajući djecu za siću bez ikakvog priznanja?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 21,
+      "original": "Imati zatvor godinu dana ili dijareju godinu dana?",
+      "propuesta": "Imati zatvor godinu dana ili proljev godinu dana?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 27,
+      "original": "Govoriti glasom Mikija Mausa ili svoje misli slušati glasom promuklog kamiondžije od 50 godina?",
+      "propuesta": "Govoriti glasom Mikija Mausa ili svoje misli slušati glasom 50-godišnjeg vozača kamiona koji puno puši?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 43,
+      "original": "Roditi se bogat i izgubiti sve sa 50 ili roditi se siromašan i dobiti na lutriji sa 50?",
+      "propuesta": "Roditi se bogat/bogata i izgubiti sve s 50 godina ili roditi se siromašan/siromašna i dobiti na lutriji s 50?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 44,
+      "original": "Za život ti treba baterija: 4 sata autonomije ili neograničena autonomija, ali ukupno trajanje od samo 50 godina?",
+      "propuesta": "Za život ti treba baterija: da traje 4 sata ili neograničeno, ali da živiš samo do 50. godine?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 49,
+      "original": "Nikad više ne pružiti ljubav ili je nikad više ne dobiti?",
+      "propuesta": "Nikad više ne voljeti ili nikad više ne biti voljen/voljena?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 56,
+      "original": "Nagaziti na špricu na gomili kreka ili provesti tjedan dana u skvotu?",
+      "propuesta": "Nagaziti na špricu na gomili kreka ili provesti tjedan dana u bespravno nastanjenoj napuštenoj zgradi?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 57,
+      "original": "Biste li radije spavali osam sati u deset minuta, ali se probudili vičući \"Ja sam toster!\" bez prestanka sljedećih trideset minuta, ili da uopće ne morate spavati, ali morate mirno ležati poput lutke dva sata svaki dan?",
+      "propuesta": "Odspavati osam sati u samo deset minuta, ali se probuditi vičući „Ja sam toster!“ još pola sata ili nikad ne morati spavati, ali svaki dan nepomično stajati poput lutke dva sata?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 58,
+      "original": "Biti u mogućnosti postati nevidljiv kad god poželite, ali vaša odjeća je i dalje vidljiva, ili moći hodati kroz zidove, ali pritom oglašavati alarm?",
+      "propuesta": "Moći postati nevidljiv/nevidljiva kad god želiš, ali da ti odjeća ostane vidljiva, ili moći prolaziti kroz zidove, ali svaki put aktivirati alarm?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 59,
+      "original": "Biti u mogućnosti vratiti se u prošlost pet minuta jednom dnevno, ali da vas kokoš progoni sljedeća 24 sata, ili moći zaustaviti vrijeme pet minuta dnevno, ali pritom ostati potpuno goli?",
+      "propuesta": "Moći vratiti vrijeme pet minuta unatrag jednom dnevno, ali da te kokoš progoni sljedeća 24 sata, ili moći zaustaviti vrijeme pet minuta dnevno, ali svaki put izgubiti sve dlake na tijelu?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 60,
+      "original": "Moći letjeti, ali samo brzinom hoda osobe, ili se moći teleportirati, ali se uvijek pojaviti odjeven kao kokoš?",
+      "propuesta": "Moći letjeti, ali samo brzinom hoda, ili se teleportirati kamo želiš, ali uvijek stići u kostimu kokoši?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 61,
+      "original": "Da svaki put kad uđete u sobu svira cirkuska glazba ili da svaki put kad izađete svi prisutni zaplješću s olakšanjem?",
+      "propuesta": "Da svaki put kad uđeš u sobu svira cirkuska glazba ili da ti svaki put kad izađeš svi prisutni zaplješću s olakšanjem?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 62,
+      "original": "Da ti svaki put kad kihneš hlače padnu ili da svaki put kad zijevaš dereš ko jarac?",
+      "propuesta": "Da ti svaki put kad kihneš padnu hlače ili da se svaki put kad zijevneš dereš kao jarac?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 66,
+      "original": "Svaki put kada šef ide u WC moraš ići s njim i praviti mu društvo ili mu nakon sumo mečeva staviti čistu pelenu?",
+      "propuesta": "Svaki put kad šef ide na WC otići s njim razgovarati ili mu nakon sumo mečeva mijenjati pelenu?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 73,
+      "original": "Stalno birati najsporiji red ili traku ili da WC bude zauzet svaki put baš kad ti treba?",
+      "propuesta": "Uvijek birati najsporiji red ili prometnu traku ili da WC bude zauzet svaki put baš kad ti treba?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 75,
+      "original": "Da te napadne morski pas, a za obranu imaš samo madrac na napuhavanje, ili medvjed, a imaš samo vodene balone?",
+      "propuesta": "Da te napadne morski pas, a za obranu imaš samo pjenasti štap za plivanje, ili medvjed, a imaš samo balone s vodom?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 80,
+      "original": "Da svi tvoji WhatsApp kontakti dobiju poruku svaki put kad sereš ili svaki put kad se jebeš?",
+      "propuesta": "Da svi tvoji kontakti na WhatsAppu dobiju obavijest svaki put kad sereš ili svaki put kad se jebeš?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 81,
+      "original": "Da ti dijete jednog dana završi u porno-industriji ili da mu moraš priznati da si ti nekad radio/radila u pornografiji?",
+      "propuesta": "Da ti dijete postane porno-zvijezda ili da mu moraš priznati da si to nekad bio/bila ti?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 82,
+      "original": "Da tvoja mama piše erotske priče u kojima si glavni lik ili da tvoji punac/punica ili svekar/svekrva u dnevnoj sobi imaju tvoju golu sliku?",
+      "propuesta": "Da tvoja mama piše erotske priče u kojima si glavni lik ili da roditelji tvog partnera/partnerice u blagovaonici imaju tvoju golu sliku?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 91,
+      "original": "Da partner/partnerica ima istetovirano ime bivšeg/bivše i odbija da ga ukloni ili da opsesivno insistira da ti istetoviraš njegovo/njeno ime?",
+      "propuesta": "Da partner/partnerica ima istetovirano ime bivšeg/bivše i odbija ga ukloniti ili da opsesivno inzistira na tome da ti tetoviraš njegovo/njezino ime?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 92,
+      "original": "Da partner/partnerica ima jednog ljubavnika kojeg voli ili MNOGO ljubavnika koje ne voli?",
+      "propuesta": "Da partner/partnerica ima jednog ljubavnika ili ljubavnicu koju voli ili mnogo, MNOGO njih koje ne voli?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 93,
+      "original": "Biste li radije da vas vlastita sjena pokuša ubiti tri puta dnevno ili da sami trpite torziju testisa?",
+      "propuesta": "Da te vlastita sjena pokuša ubiti tri puta dnevno ili da patiš od torzije testisa?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 104,
+      "original": "Biti javno cancelan/cancelana greškom ili nikad više ne dobiti oralni seks?",
+      "propuesta": "Da te javno prozovu i bojkotiraju greškom ili da nikad više ne dobiješ oralni seks?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 107,
+      "original": "Biti nevidljiv/a ili moći letjeti?",
+      "propuesta": "Biti nevidljiv/nevidljiva ili moći letjeti?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 108,
+      "original": "Biti zaštitno lice antivakserske kampanje ili kampanje koja negira klimatsku krizu?",
+      "propuesta": "Biti zaštitno lice antivakserske kampanje ili kampanje koja niječe klimatske promjene?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 109,
+      "original": "Biti osoba koju svi na poslu mrze ali stalno dobiva unapređenja ili osoba koju svi obožavaju ali nikad ne napreduje?",
+      "propuesta": "Biti osoba koju svi na poslu mrze, ali stalno dobiva promaknuća, ili osoba koju svi obožavaju, ali nikad ne napreduje?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 110,
+      "original": "Biti osrednji profesionalac ili osrednji ljubavnik?",
+      "propuesta": "Biti osrednji/osrednja na poslu ili osrednji ljubavnik/osrednja ljubavnica?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 112,
+      "original": "Biti genijalan glazbenik potpuno uništen drogom ili prosječan glazbenik savršenog zdravlja?",
+      "propuesta": "Biti genijalan glazbenik ili glazbenica potpuno uništena drogom ili prosječan glazbenik ili glazbenica savršenog zdravlja?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 115,
+      "original": "Biti sretan beskućnik u saveznoj državi američkog Srednjeg zapada kojom upravlja Demokratska stranka ili biti Hitler 2 godine prije samoubojstva?",
+      "propuesta": "Biti sretan beskućnik u velikom gradu ili biti Hitler 2 godine prije samoubojstva?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 116,
+      "original": "Biti vegan/veganka ili feminista/feministkinja?",
+      "propuesta": "Biti vegan/veganka ili feminist/feministica?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 118,
+      "original": "Moći hodati samo plešući ili sve izgovarati kao u mjuziklu?",
+      "propuesta": "Moći hodati samo plešući ili govoriti samo pjevajući?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 120,
+      "original": "Moći brisati guzicu samo lišćem ili morati gledati 10 sati trač-emisija tjedno?",
+      "propuesta": "Moći brisati guzicu samo lišćem ili morati gledati 10 sati emisija o tračevima slavnih tjedno?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 127,
+      "original": "Imati lice bivšeg/bivše ili njegovu/njenu građu?",
+      "propuesta": "Imati lice bivšeg/bivše ili njegovo/njezino tijelo?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 130,
+      "original": "Morate komunicirati isključivo putem izmišljenih poslovica ili vam svi razgovori završavaju apsurdnim moralom?",
+      "propuesta": "Moći razgovarati samo izmišljenim poslovicama ili svaki razgovor morati završiti besmislenom poukom?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 132,
+      "original": "Morate spavati s jastukom koji je uvijek topao ili se tuširati s glavom tuša koja vas vrijeđa dok se sapunate?",
+      "propuesta": "Spavati na uvijek vrućem jastuku ili se tuširati pod tušem koji te vrijeđa dok se pereš?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 133,
+      "original": "Morati otići u egzil ili nikad više ne moći napustiti svoju zemlju?",
+      "propuesta": "Biti prisiljen/prisiljena zauvijek napustiti svoju zemlju ili je više nikad ne moći napustiti?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 135,
+      "original": "Morate nositi kostim dinosaura na svakom razgovoru za posao ili se na svakom vjenčanju pojaviti odjeveni kao klaun?",
+      "propuesta": "Nositi kostim dinosaura na svakom razgovoru za posao ili na svako vjenčanje doći u kostimu klauna?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 137,
+      "original": "Imati robotsku ruku kleptomana ili ruku koja stalno štipa tuđe guzice?",
+      "propuesta": "Imati robotsku ruku koja krade stvari ili ruku koja stalno hvata tuđe guzice?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 138,
+      "original": "Imati jednu dlaku dugu 6 cm, debelu i neuništivu, koja raste iz nosa ili jesti samo picu s Nutellom?",
+      "propuesta": "Imati jednu dlaku dugu 6 cm, debelu i neuništivu, koja raste iz nosa ili jesti samo pizzu s Nutellom?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 140,
+      "original": "Imati vezu u kojoj nema sumnje, ali nema ni strasti, ili vezu punu strasti, ali stalno sumnjati jedno u drugo?",
+      "propuesta": "Imati vezu punu povjerenja, ali bez uzbuđenja, ili strastvenu vezu bez povjerenja?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 145,
+      "original": "Imaš dug: posuditi novac od mafije ili oteti poznanika i tražiti otkup?",
+      "propuesta": "Imaš dug: posuditi novac od mafije ili oteti poznanika i tražiti otkupninu?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 146,
+      "original": "Godinu dana čistiti zatvorske toalete ili greškom provesti 90 dana u psihijatrijskoj bolnici?",
+      "propuesta": "Godinu dana čistiti zatvorske toalete ili greškom provesti tri mjeseca u psihijatrijskoj bolnici?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 150,
+      "original": "Do kraja života imati bokserske rukavice na rukama ili peraja na nogama?",
+      "propuesta": "Do kraja života imati boksačke rukavice na rukama ili peraje na nogama?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 154,
+      "original": "Proliješ šalicu vrućeg čaja: radije po novom računalu ili po genitalijama?",
+      "propuesta": "Proliješ šalicu kipućeg čaja: radije po novom računalu ili po genitalijama?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "verdades",
+      "indice": 4,
+      "original": "Koga najčešće stalkaš?",
+      "propuesta": "Čiji profil na internetu najčešće potajno pregledavaš?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "verdades",
+      "indice": 5,
+      "original": "Jesi li ikad posumnjao/posumnjala u svoju seksualnost?",
+      "propuesta": "Jesi li ikad preispitivao/preispitivala svoju seksualnu orijentaciju?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "verdades",
+      "indice": 6,
+      "original": "Jesi li ikad slao/slala gole fotografije?",
+      "propuesta": "Jesi li ikad slao/slala svoje gole fotografije?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "verdades",
+      "indice": 11,
+      "original": "Jesi li se ikad spetljao/spetljala s više osoba iste večeri?",
+      "propuesta": "Jesi li se ikad ljubio/ljubila s više osoba iste večeri?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "verdades",
+      "indice": 16,
+      "original": "Kako su izgledali tvoji posljednji seksualni odnosi?",
+      "propuesta": "Kakva su bila tvoja posljednja seksualna iskustva?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "verdades",
+      "indice": 18,
+      "original": "S koliko ljudi si se spetljao/spetljala?",
+      "propuesta": "S koliko ljudi si se ljubio/ljubila?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "verdades",
+      "indice": 27,
+      "original": "Koliko si se najviše puta masturbirao/masturbirala u jednom danu?",
+      "propuesta": "Koliko si najviše puta masturbirao/masturbirala u jednom danu?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "verdades",
+      "indice": 33,
+      "original": "Koje ti je omiljeno piće?",
+      "propuesta": "Koji ti je omiljeni koktel?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "verdades",
+      "indice": 39,
+      "original": "Koja ti je omiljena seksualna poza? Demonstriraj!",
+      "propuesta": "Koja ti je omiljena seksualna poza? Pokaži je!"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "verdades",
+      "indice": 41,
+      "original": "Koji je tvoj porok koji ne želiš priznati?",
+      "propuesta": "U čemu potajno uživaš, a neugodno ti je to priznati?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "verdades",
+      "indice": 48,
+      "original": "Koje bi bilo tvoje prvo pitanje kada bi se probudio/probudila nakon 100 godina zamrznutosti?",
+      "propuesta": "Koje bi bilo tvoje prvo pitanje kad bi se probudio/probudila nakon 100 godina u zamrznutom stanju?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "verdades",
+      "indice": 59,
+      "original": "Tekst kojeg hita znaš od početka do kraja?",
+      "propuesta": "Tekst koje pjesme znaš od početka do kraja?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "verdades",
+      "indice": 60,
+      "original": "Čiju bi XXX snimku nekoga od prisutnih pogledao/pogledala?",
+      "propuesta": "Čiju bi porno-snimku od prisutnih igrača pogledao/pogledala?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "verdades",
+      "indice": 61,
+      "original": "Koliko bi sebi dao/dala od 1 do 10 u krevetu?",
+      "propuesta": "Koju bi si ocjenu od 1 do 10 dao/dala u krevetu?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "verdades",
+      "indice": 77,
+      "original": "Jesi li ikad napravio/napravila nešto zbog čega si požalio/požalila dok si bio/bila pijan/pijana?",
+      "propuesta": "Jesi li ikad u pijanom stanju napravio/napravila nešto zbog čega si poslije požalio/požalila?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "verdades",
+      "indice": 86,
+      "original": "Jesi li ikad imao/imala seks u krevetu svojih punca/punice ili svekra/svekrve?",
+      "propuesta": "Jesi li ikad imao/imala seks u krevetu roditelja svog partnera/partnerice?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "verdades",
+      "indice": 94,
+      "original": "Bi li platio/platila da se jebeš s nekim iz ove ekipe? Koliko? S kim?",
+      "propuesta": "Bi li platio/platila da se jebeš s nekim iz ove ekipe? Koliko? Kome?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "verdades",
+      "indice": 115,
+      "original": "Što bi napravio/napravila kada bi otkrio/otkrila da je šef zagrijan za tebe?",
+      "propuesta": "Što bi napravio/napravila kada bi otkrio/otkrila da je šef/šefica zagrijan/zagrijana za tebe?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "verdades",
+      "indice": 117,
+      "original": "Što bi napravio/napravila kada bi našao/našla vibrator na noćnom stočiću svoje mame?",
+      "propuesta": "Što bi napravio/napravila kada bi našao/našla vibrator u noćnom ormariću svoje mame?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "verdades",
+      "indice": 119,
+      "original": "Što bi napravio/napravila kad bi greškom poslao/poslala golu fotografiju u grupu s fakulteta ili posla i ne možeš je obrisati?",
+      "propuesta": "Što bi napravio/napravila kad bi greškom poslao/poslala svoju golu fotografiju u grupu s nastave ili posla, a ne bi je mogao/mogla obrisati?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "verdades",
+      "indice": 120,
+      "original": "Što bi napravio/napravila kada bi noću u krevetu čuo/čula da ti netko provaljuje u kuću?",
+      "propuesta": "Što bi napravio/napravila kada bi noću u krevetu čuo/čula da ti netko krade stvari u kući?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "verdades",
+      "indice": 130,
+      "original": "Što bi napravio/napravila kada bi partner/partnerica tražio/tražila da istetoviraš njegovo/njeno ime?",
+      "propuesta": "Što bi napravio/napravila kada bi partner/partnerica tražio/tražila da istetoviraš njegovo/njezino ime?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "verdades",
+      "indice": 131,
+      "original": "Što bi napravio/napravila kad bi prvi put bio/bila kod punca/punice ili svekra/svekrve i začepio/začepila WC?",
+      "propuesta": "Što bi napravio/napravila kad bi prvi put bio/bila kod roditelja svoga partnera/partnerice i začepio/začepila WC?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "verdades",
+      "indice": 132,
+      "original": "Kojem igraču bi rado začepio/začepila usta na kratko?",
+      "propuesta": "Kojeg bi igrača rado nakratko ušutkao/ušutkala?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "verdades",
+      "indice": 134,
+      "original": "Koja zona na tebi te najviše pali?",
+      "propuesta": "Koji te dio tijela najviše pali?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "verdades",
+      "indice": 137,
+      "original": "Što bi ---- radije: da svaku rečenicu završava uvredom ili podrigivanjem? Ako pogriješiš, piješ",
+      "propuesta": "Što bi ---- radije: da svaku rečenicu završava uvredom ili da podrigne usred svake rečenice? Ako pogriješiš, piješ"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "verdades",
+      "indice": 138,
+      "original": "Biti uhićen/uhićena zbog nečega što nisi napravio/napravila ili pustiti prijatelja da bude uhićen zbog nečega što si ti napravio/napravila?",
+      "propuesta": "Otići u zatvor za nešto što nisi napravio/napravila ili pustiti da prijatelj/prijateljica ode u zatvor za nešto što si napravio/napravila?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "verdades",
+      "indice": 139,
+      "original": "Kojeg pitanja se plašiš da će se pojaviti u ovoj igri?",
+      "propuesta": "Kojeg se pitanja bojiš u ovoj igri?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "verdades",
+      "indice": 146,
+      "original": "Bi li ostavio/ostavila partnera/partnericu za milijun dolara?",
+      "propuesta": "Bi li ostavio/ostavila partnera/partnericu za milijun eura?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "verdades",
+      "indice": 147,
+      "original": "Pokaži na igrača za kojeg misliš da ima najbolju građu ili pij 3 gutljaja",
+      "propuesta": "Pokaži na igrača za kojeg misliš da ima najbolje tijelo ili pij 3 gutljaja"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "verdades",
+      "indice": 154,
+      "original": "Kad bi bio/bila izoliran/izolirana na otoku 3 dana, kojeg bi igrača poveo/povela?",
+      "propuesta": "Kad bi zapeo/zapela na otoku 3 dana, kojeg bi igrača poveo/povela?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "verdades",
+      "indice": 156,
+      "original": "Kad bi imao/imala priliku da izađeš s jednim igračem, koga bi izabrao/izabrala?",
+      "propuesta": "Kad bi imao/imala priliku otići na spoj s jednim igračem, koga bi izabrao/izabrala?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "verdades",
+      "indice": 163,
+      "original": "Kad bi dobio/dobila 1 € za svaku osobu s kojom si se spetljao/spetljala, što bi sada mogao/mogla kupiti?",
+      "propuesta": "Kad bi dobio/dobila 1 € za svaku osobu s kojom si se ljubio/ljubila, što bi sada mogao/mogla kupiti?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "verdades",
+      "indice": 164,
+      "original": "Kad bi držao/držala Guinnessov rekord, u čemu bi bio?",
+      "propuesta": "Kad bi bio/bila Guinnessov rekorder/rekorderka, u čemu bi držao/držala rekord?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "verdades",
+      "indice": 166,
+      "original": "Voliš li primati analno?",
+      "propuesta": "Voliš li biti primatelj/primateljica u analnom seksu?"
     }
   ],
   "siguiente": [
     "non_ios",
-    "rules",
+    "retos",
     0
   ]
 }
