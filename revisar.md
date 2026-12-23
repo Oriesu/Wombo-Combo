@@ -238,6 +238,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           180
         ]
+      ],
+      "retos": [
+        [
+          0,
+          64
+        ]
       ]
     }
   },
@@ -3846,12 +3852,61 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 179,
       "original": "Jūs ejat dzert: kurš aizmieg pirmais, kurš dabū saindēšanos ar alkoholu un kurš pārgulēs ar mājas saimnieku?",
       "propuesta": "Jūs ejat uz ballīti: kurš aizmieg pirmais, kurš nonāk alkohola komā un kurš pārgulēs ar ballītes rīkotāju?"
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "retos",
+      "indice": 7,
+      "original": "----, ----, ----, ---- un ---- katrs atrod kaut ko ēdamu. Tev jāapēd maisījums vai jādzer.",
+      "propuesta": "----, ----, ----, ---- un ---- katrs atrod kaut ko ēdamu. Tev jāapēd vai jāizdzer iegūtais maisījums."
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "retos",
+      "indice": 25,
+      "original": "Izdzer 3 malkus — vienkārši tāpēc, ka tā vajag.",
+      "propuesta": "Izdzer 3 malkus, jo esi muļķis."
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "retos",
+      "indice": 33,
+      "original": "---- ir tavs audekls. Ar muti uzzīmē kaut ko uz šī cilvēka muguras. Ja zīmējumu neuzmin vai tu atsakies, izdzer 3 malkus.",
+      "propuesta": "Ar skūpstiem uzzīmē uz ---- muguras, ko vēlies. Ja zīmējumu neuzmin vai tu atsakies, izdzer 3 malkus."
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "retos",
+      "indice": 37,
+      "original": "Katrs pārējais spēlētājs iedod tev vienu pļauku pa paša izvēlētu ķermeņa vietu, vai tu izdzer 1 malku par katru spēlētāju.",
+      "propuesta": "Katrs pārējais spēlētājs iedod tev pa pļaukai paša izvēlētā ķermeņa vietā, vai arī tu izdzer 1 malku par katru no viņiem."
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "retos",
+      "indice": 48,
+      "original": "Pie pirmā Instagram ieraksta, ko redzi, ieraksti: “Ak dievs, cik karsti 🔥”.",
+      "propuesta": "Pie pirmās fotogrāfijas, ko redzi, atverot Instagram, ieraksti: «Uff, cik HOT!»"
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "retos",
+      "indice": 58,
+      "original": "Pastāsti par sevi vienu stāstu. Pārējie lemj, vai tas ir patiess. Ja vairākums uzmin pareizi, tu izdzer 2 malkus; ja ne, dzer tie, kuri kļūdījās.",
+      "propuesta": "Pastāsti par sevi vienu stāstu. Pārējie lemj, vai tas ir patiess vai izdomāts. Ja vairākums uzmin pareizi, tu izdzer 2 malkus; ja ne, dzer tie, kuri kļūdījās."
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "retos",
+      "indice": 64,
+      "original": "Apstaigā galdu uz vienas kājas. Ja nesanāk, izdzer 3 malkus.",
+      "propuesta": "Aplec apkārt galdam uz vienas kājas. Ja nesanāk, izdzer 3 malkus."
     }
   ],
   "siguiente": [
     "non_ios",
     "retos",
-    0
+    65
   ]
 }
 <!-- AUDIT-END -->
