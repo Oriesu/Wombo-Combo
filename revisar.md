@@ -120,13 +120,77 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     "non_ios/game_data_en_world.json": "442c4bc6e33d4b8663bbd7d4340e2fd42db11428"
   },
   "revisado": {
-    "ios": {},
+    "ios": {
+      "frikiQuestions": [
+        [
+          0,
+          21
+        ]
+      ]
+    },
     "non_ios": {}
   },
-  "cambios": [],
+  "cambios": [
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "frikiQuestions",
+      "indice": 0,
+      "original": "ب دۆرێ ناڤێن ئانمەیان ببێژن",
+      "propuesta": "ب دۆرێ ناڤێن ئانیمەیان ببێژن"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "frikiQuestions",
+      "indice": 1,
+      "original": "ب دۆرێ پایتەختێن ئەورۆپایێ ببێژن",
+      "propuesta": "ب دۆرێ پایتەختێن خاورمیانێ ببێژن"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "frikiQuestions",
+      "indice": 6,
+      "original": "ب دۆرێ جورەیێن چووکان ببێژن",
+      "propuesta": "ب دۆرێ جورێن چۆلان ببێژن"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "frikiQuestions",
+      "indice": 8,
+      "original": "ب دۆرێ گۆتنێن ناڤدار ئێن سەرالێن تەلەڤیزیۆنێ ببێژن",
+      "propuesta": "ب دۆرێ گۆتنێن ناڤدار ژ زنجیرەیێن کۆمیدی یێن تەلەڤیزیۆنێ ببێژن"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "frikiQuestions",
+      "indice": 16,
+      "original": "ب دۆرێ کاراکتەرێن تهە سمپسۆنس ببێژن",
+      "propuesta": "ب دۆرێ کاراکتەرێن سیمپسۆن ببێژن"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "frikiQuestions",
+      "indice": 17,
+      "original": "ب دۆرێ خوارنێن کەڤنەشۆپی یێن ئاسیایێ ببێژن",
+      "propuesta": "ب دۆرێ خوارنێن نەریتی یێن ئاسیایێ ببێژن"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "frikiQuestions",
+      "indice": 19,
+      "original": "ب دۆرێ پەیڤ ئوو گۆتنێن کو واتەیا 'ڤەخوارن' دکن ببێژن",
+      "propuesta": "ب دۆرێ پەیڤ و گۆتنێن هەمان واتەیا «ڤەخوارن» ببێژن"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "frikiQuestions",
+      "indice": 20,
+      "original": "ب دۆرێ سوپەرقەهرەمان ببێژن",
+      "propuesta": "ب دۆرێ ناڤێن پاڵەوانێن سوپەر ببێژن"
+    }
+  ],
   "siguiente": [
     "ios",
-    "frikiQuestions",
+    "challenges123",
     0
   ]
 }
