@@ -136,6 +136,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           133
         ]
+      ],
+      "preferencias": [
+        [
+          0,
+          79
+        ]
       ]
     },
     "non_ios": {
@@ -462,12 +468,152 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 109,
       "original": "겉으로는 멀쩡한데 사적으로는 완전 변태일 것 같은 사람은 누구야?",
       "propuesta": "겉으로는 멀쩡한데 몰래 별난 습관을 갖고 있을 것 같은 사람은 누구야?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "preferencias",
+      "indice": 8,
+      "original": "평생 음치랑 같이 살래, 아니면 요리는 엄청 좋아하지만 진짜 못하는 사람이랑 살래?",
+      "propuesta": "계속 음치로 노래하는 사람이랑 살래, 아니면 요리는 엄청 좋아하지만 진짜 못하는 사람이랑 살래?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "preferencias",
+      "indice": 10,
+      "original": "애인이 바람피우는 줄 평생 의심하지만 실제로는 충실하게 살래, 아니면 진짜 바람피우는데 넌 평생 모르게 할래?",
+      "propuesta": "애인이 바람을 안 피우는데도 평생 의심할래, 아니면 진짜 바람을 피우는데 넌 평생 모를래?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "preferencias",
+      "indice": 11,
+      "original": "실수로 전 애인의 몇 년 전 사진에 좋아요를 누를래, 아니면 누드 사진을 회사 단톡방에 잘못 보낼래?",
+      "propuesta": "실수로 전 애인의 몇 년 전 사진에 좋아요를 누를래, 아니면 누드 사진을 회사 카톡 단톡방에 잘못 보낼래?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "preferencias",
+      "indice": 18,
+      "original": "월드컵 결승 마지막 승부차기를 실축할래, 아니면 아이들에게 좋아하던 어린 시절 캐릭터가 실제로는 없다고 알려주는 일을 할래?",
+      "propuesta": "월드컵 결승 마지막 승부차기를 실축할래, 아니면 아이들에게 산타가 없다고 알려주는 일을 할래?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "preferencias",
+      "indice": 20,
+      "original": "인생이 바뀔 만큼 큰돈을 네가 받을래, 아니면 베프가 그 돈의 20배를 받게 할래?",
+      "propuesta": "네가 7천만 원을 받을래, 아니면 절친이 14억 원을 받게 할래?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "preferencias",
+      "indice": 24,
+      "original": "중·고등학교 시험을 전부 다시 볼래, 아니면 마지막 학년을 첫날부터 다시 다닐래?",
+      "propuesta": "중·고등학교 시험을 전부 다시 볼래, 아니면 코로나 때 격리 생활을 첫날부터 다시 할래?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "preferencias",
+      "indice": 34,
+      "original": "포도알만 한 걸 오줌으로 쌀래, 아니면 파인애플만 한 걸 똥으로 쌀래?",
+      "propuesta": "오줌으로 포도알을 내보낼래, 아니면 파인애플을 똥으로 내보낼래?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "preferencias",
+      "indice": 53,
+      "original": "10분 안에 8시간을 자고 일어나서 \"나는 토스터야!\"라고 외치며 일어나시겠습니까? 30분 동안 쉬지 않고 잠을 자지 않아도 되지만 매일 2시간 동안 마네킹처럼 가만히 누워 있어야 합니까?",
+      "propuesta": "10분 만에 8시간 동안 잔 효과를 보지만 깰 때마다 30분 동안 ‘난 토스터야!’라고 소리칠래, 아니면 잠은 전혀 필요 없지만 매일 2시간씩 마네킹처럼 꼼짝 않고 있을래?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "preferencias",
+      "indice": 54,
+      "original": "원할 때마다 투명화될 수 있지만 옷은 여전히 ​​보이거나, 벽을 통과할 수 있지만 그렇게 하면 경보가 울리나요?",
+      "propuesta": "언제든 투명인간이 될 수 있지만 옷은 그대로 보일래, 아니면 벽을 통과할 수 있지만 그때마다 경보가 울릴래?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "preferencias",
+      "indice": 55,
+      "original": "하루에 한 번 5분씩 시간을 되돌릴 수 있는데 닭이 24시간 동안 쫓아다니거나, 하루에 5분씩 시간을 멈출 수 있는데 머리카락이 완전히 벗겨진 채로 있는 것?",
+      "propuesta": "하루 한 번 5분 전으로 돌아갈 수 있지만 그 뒤 24시간 동안 닭이 쫓아올래, 아니면 하루 5분씩 시간을 멈출 수 있지만 그때마다 온몸의 털이 다 빠질래?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "preferencias",
+      "indice": 56,
+      "original": "날 수 있지만 사람이 걷는 속도로만 움직일 수 있다는 것, 아니면 순간이동이 가능하지만 항상 닭 옷을 입고 나타난다는 것?",
+      "propuesta": "날 수 있지만 걷는 속도로만 날래, 아니면 순간이동할 수 있지만 항상 닭 복장으로 나타날래?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "preferencias",
+      "indice": 57,
+      "original": "방에 들어갈 때마다 서커스 음악이 흘러나오고, 떠날 때마다 참석한 모든 사람들이 안도의 박수를 보낸다고요?",
+      "propuesta": "방에 들어갈 때마다 서커스 음악이 나올래, 아니면 방에서 나올 때마다 사람들이 안도하며 박수를 칠래?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "preferencias",
+      "indice": 58,
+      "original": "재채기를 할 때마다 바지가 흘러내린다거나 하품을 할 때마다 염소처럼 비명을 지른다고?",
+      "propuesta": "재채기할 때마다 바지가 벗겨질래, 아니면 하품할 때마다 염소처럼 소리를 지를래?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "preferencias",
+      "indice": 59,
+      "original": "네가 응원하는 팀이 골을 넣을 때마다 가장 가까운 사람이 있는 힘껏 널 때리게 할래, 아니면 최대 라이벌 팀이 앞으로 모든 큰 대회를 우승하게 할래?",
+      "propuesta": "한국 축구대표팀이 골을 넣을 때마다 가장 가까운 사람에게 한 대 세게 맞을래, 아니면 안정환이 이탈리아에서 태어나 이탈리아가 2002 월드컵에서 우승한 세상에서 살래?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "preferencias",
+      "indice": 60,
+      "original": "네가 보내는 모든 메시지가 애인에게 자동 복사될래, 아니면 매일 햄스터가 오늘이 초대박 날인지 최악의 날인지 결정하게 할래?",
+      "propuesta": "네가 보내는 모든 카톡 메시지가 애인에게 자동으로 복사될래, 아니면 매일 햄스터가 오늘이 초대박 날인지 최악의 날인지 결정하게 할래?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "preferencias",
+      "indice": 64,
+      "original": "극단적인 종교 정부가 다스리는 곳에 살래, 아니면 네 최애 팀이 앞으로 큰 대회를 한 번도 못 우승하게 할래?",
+      "propuesta": "다음 대통령이 극단적인 종교주의자일래, 아니면 한국 축구대표팀이 다시는 월드컵 본선에 진출하지 못하게 할래?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "preferencias",
+      "indice": 67,
+      "original": "모두가 널 멍청하다고 생각하게 할래, 아니면 모두가 네가 침대에서 최악이라고 생각하게 할래?",
+      "propuesta": "네가 멍청하다는 소문이 퍼질래, 아니면 네가 침대에서 최악이라는 소문이 퍼질래?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "preferencias",
+      "indice": 68,
+      "original": "유명 박물관에서 네 연애사를 전부 전시하게 할래, 아니면 한 달 동안 쓰레기차에서 잘래?",
+      "propuesta": "국립현대미술관에서 네 연애사를 전부 전시하게 할래, 아니면 한 달 동안 쓰레기차에서 잘래?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "preferencias",
+      "indice": 74,
+      "original": "어린 아이들이 모두 당신을 가리키며 울기 시작하거나, 나이 많은 사람들이 당신을 돈을 빚진 사람으로 오해하는 것인가요?",
+      "propuesta": "모든 어린애가 널 가리키며 울게 할래, 아니면 모든 노인이 널 자기한테 돈 빌린 사람으로 착각하게 할래?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "preferencias",
+      "indice": 76,
+      "original": "네가 제일 많이 쓰는 메신저의 모든 연락처에 네가 똥 쌀 때마다 알림이 갈래, 아니면 섹스할 때마다 알림이 갈래?",
+      "propuesta": "모든 카톡 연락처에 네가 똥 쌀 때마다 알림이 가게 할래, 아니면 섹스할 때마다 알림이 가게 할래?"
     }
   ],
   "siguiente": [
     "ios",
     "preferencias",
-    0
+    80
   ]
 }
 <!-- AUDIT-END -->
