@@ -128,7 +128,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          299
+          413
         ]
       ]
     },
@@ -379,12 +379,54 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 289,
       "original": "학교에서 컨닝하는 방법 3가지를 말해봐",
       "propuesta": "학교에서 커닝하는 방법 3가지를 말해봐"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "challenges123",
+      "indice": 319,
+      "original": "네가 흠뻑 젖을 수 있는 장소 3곳을 말해봐",
+      "propuesta": "네 성기를 적실 수 있는 장소 3곳을 말해봐"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "challenges123",
+      "indice": 346,
+      "original": "시간이 지나도 별로 좋아지지 않는 것 3가지를 말해봐",
+      "propuesta": "오래될수록 별로인 것 3가지를 말해봐"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "challenges123",
+      "indice": 371,
+      "original": "일주일 내내 집에 박혀 있어도 행복할 이유 3가지를 말해봐",
+      "propuesta": "코로나에 걸릴 만한 이유 3가지를 말해봐"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "challenges123",
+      "indice": 386,
+      "original": "은밀한 부위에 시저 샐러드 드레싱을 바를 이유 3가지를 말해봐",
+      "propuesta": "성기에 시저 샐러드 드레싱을 바를 이유 3가지를 말해봐"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "challenges123",
+      "indice": 391,
+      "original": "서로 다른 나라의 왕이나 여왕 3명을 말해봐",
+      "propuesta": "한국 역사에 나오는 왕 3명을 말해봐"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "challenges123",
+      "indice": 404,
+      "original": "몸에서 가장 대충 씻는 부위 3곳을 말해봐",
+      "propuesta": "몸에서 가장 덜 씻는 부위 3곳을 말해봐"
     }
   ],
   "siguiente": [
     "ios",
-    "challenges123",
-    300
+    "quienMasProbableFrases",
+    0
   ]
 }
 <!-- AUDIT-END -->
