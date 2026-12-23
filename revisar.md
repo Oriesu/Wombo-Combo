@@ -90,6 +90,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           413
         ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          133
+        ]
       ]
     },
     "non_ios": {}
@@ -220,11 +226,60 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 371,
       "original": "Name 3 reasons you might catch COVID-19",
       "propuesta": "Name 3 reasons you'd be willing to catch COVID-19"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 20,
+      "original": "Who is most likely to say 'I am not racist, but...' ?",
+      "propuesta": "Who is most likely to say 'I'm not racist, but...'?"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 23,
+      "original": "Who is most likely to still be hot at 70?",
+      "propuesta": "Who is most likely to be the hottest at 70?"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 61,
+      "original": "Who is most likely to last no time in bed?",
+      "propuesta": "Who is most likely to last no time at all in bed?"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 67,
+      "original": "Who is most likely to lose their virginity the latest?",
+      "propuesta": "Who is most likely to lose their virginity last?"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 109,
+      "original": "Who is most likely to secretly be obsessive about everything?",
+      "propuesta": "Who is most likely to be secretly obsessive?"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 111,
+      "original": "Who is most likely to post a photo without caring whether everyone else looks terrible?",
+      "propuesta": "Who is most likely to post a photo on social media without caring whether everyone else looks good?"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 114,
+      "original": "Who is most likely to help you while you hug the toilet?",
+      "propuesta": "Who is most likely to help you while you're hugging the toilet?"
     }
   ],
   "siguiente": [
     "ios",
-    "quienMasProbableFrases",
+    "preferencias",
     0
   ]
 }
