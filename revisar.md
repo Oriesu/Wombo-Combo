@@ -188,6 +188,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           720
         ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
       ]
     },
     "non_ios": {}
@@ -4000,11 +4006,270 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 716,
       "original": "हम एहिजा मौजूद केहू से कभी हुकअप ना करब",
       "propuesta": "हम एहिजा मौजूद केहू से कभी चुम्मा-चाटी ना करब"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "impostorComunes",
+      "indice": 5,
+      "original": "पानी के रंग से बनल चित्र",
+      "propuesta": "जलरंग चित्र"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "impostorComunes",
+      "indice": 17,
+      "original": "धूल खींचे वाली मशीन",
+      "propuesta": "वैक्यूम क्लीनर"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "impostorComunes",
+      "indice": 20,
+      "original": "दौड़-धूप के खेल",
+      "propuesta": "एथलेटिक्स"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "impostorComunes",
+      "indice": 22,
+      "original": "कान में लगावे वाला हेडफोन",
+      "propuesta": "हेडफोन"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "impostorComunes",
+      "indice": 28,
+      "original": "नचनिया",
+      "propuesta": "नाचे वाला"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "impostorComunes",
+      "indice": 32,
+      "original": "ढोल",
+      "propuesta": "ड्रम सेट"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "impostorComunes",
+      "indice": 33,
+      "original": "फेर से चार्ज होवे वाली बैटरी",
+      "propuesta": "रिचार्जेबल बैटरी"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "impostorComunes",
+      "indice": 35,
+      "original": "किताब घर",
+      "propuesta": "पुस्तकालय"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "impostorComunes",
+      "indice": 66,
+      "original": "पढ़ाई के कक्षा",
+      "propuesta": "क्लास"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "impostorComunes",
+      "indice": 75,
+      "original": "दराज वाला बक्सा",
+      "propuesta": "चेस्ट ऑफ ड्रॉअर"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "impostorComunes",
+      "indice": 76,
+      "original": "गोला बनावे के परकार",
+      "propuesta": "परकार"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "impostorComunes",
+      "indice": 95,
+      "original": "उड़न कैमरा",
+      "propuesta": "ड्रोन"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "impostorComunes",
+      "indice": 96,
+      "original": "फुहारा से नहाय",
+      "propuesta": "शावर"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "impostorComunes",
+      "indice": 101,
+      "original": "पहाड़ चढ़ल",
+      "propuesta": "चट्टान चढ़ाई"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "impostorComunes",
+      "indice": 119,
+      "original": "फोटो खींचे वाला",
+      "propuesta": "फोटोग्राफर"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "impostorComunes",
+      "indice": 130,
+      "original": "कसरत के घर",
+      "propuesta": "जिम"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "impostorComunes",
+      "indice": 148,
+      "original": "छापे के मशीन",
+      "propuesta": "प्रिंटर"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "impostorComunes",
+      "indice": 152,
+      "original": "लिट्टी",
+      "propuesta": "कबाब"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "impostorComunes",
+      "indice": 164,
+      "original": "पुस्तक",
+      "propuesta": "किताब"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "impostorComunes",
+      "indice": 177,
+      "original": "सीपी",
+      "propuesta": "मसल सीपी"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "impostorComunes",
+      "indice": 183,
+      "original": "मध",
+      "propuesta": "मधु"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "impostorComunes",
+      "indice": 185,
+      "original": "मोका कॉफ़ी",
+      "propuesta": "मोका कॉफी"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "impostorComunes",
+      "indice": 195,
+      "original": "छठ पूजा",
+      "propuesta": "दीवाली"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "impostorComunes",
+      "indice": 198,
+      "original": "हिम",
+      "propuesta": "हिमपात"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "impostorComunes",
+      "indice": 199,
+      "original": "बड़ समुंदर",
+      "propuesta": "महासागर"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "impostorComunes",
+      "indice": 204,
+      "original": "ताड़ का पेड़",
+      "propuesta": "ताड़ के पेड़"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "impostorComunes",
+      "indice": 207,
+      "original": "रोटी बनावे वाला",
+      "propuesta": "बेकरी वाला"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "impostorComunes",
+      "indice": 211,
+      "original": "दलदल",
+      "propuesta": "जलाशय"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "impostorComunes",
+      "indice": 216,
+      "original": "खबर लिखे वाला",
+      "propuesta": "पत्रकार"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "impostorComunes",
+      "indice": 236,
+      "original": "आठ बाँह वाला ऑक्टोपस",
+      "propuesta": "ऑक्टोपस"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "impostorComunes",
+      "indice": 240,
+      "original": "कंप्यूटर माउस",
+      "propuesta": "माउस"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "impostorComunes",
+      "indice": 241,
+      "original": "स्कूल के छुट्टी",
+      "propuesta": "इसकूल के दोपहरिया छुट्टी"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "impostorComunes",
+      "indice": 242,
+      "original": "पटरी",
+      "propuesta": "स्केल"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "impostorComunes",
+      "indice": 245,
+      "original": "चेहरा के चित्र",
+      "propuesta": "पोर्ट्रेट"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "impostorComunes",
+      "indice": 251,
+      "original": "रंग के पेन",
+      "propuesta": "स्केच पेन"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "impostorComunes",
+      "indice": 268,
+      "original": "सिंगाड़ा",
+      "propuesta": "समोसा"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "impostorComunes",
+      "indice": 291,
+      "original": "वीडियो खेल",
+      "propuesta": "वीडियो गेम"
     }
   ],
   "siguiente": [
     "ios",
-    "impostorComunes",
+    "impostorSimilares",
     0
   ]
 }
