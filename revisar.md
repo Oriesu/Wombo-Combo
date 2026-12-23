@@ -193,6 +193,36 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           283
         ]
+      ],
+      "equipos": [
+        [
+          0,
+          128
+        ]
+      ],
+      "beber": [
+        [
+          0,
+          87
+        ]
+      ],
+      "yoNuncaFrases": [
+        [
+          0,
+          720
+        ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
+        ]
       ]
     }
   },
@@ -3017,12 +3047,1065 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 283,
       "original": "Megszívtad: csinálj #### négyütemű fekvőtámaszt",
       "propuesta": "Megszívtad: csinálj #### négyütemű fekvőtámaszt."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "equipos",
+      "indice": 2,
+      "original": "----, a csapatodtól függsz: igyál 1 kortyot minden törött vagy repedt telefonkijelző után a csapatodban.",
+      "propuesta": "----, a csapatodtól függ a sorsod: igyál 1 kortyot minden törött vagy karcos telefonkijelző után a csapatodban."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "equipos",
+      "indice": 7,
+      "original": "----, egy percig figyeld meg jól az ellenfél ruháját. Ezután menj ki, miközben ők 6 kérdést készítenek a szettjükről. Ha legalább 3-ra jól válaszolsz, a csapatod nyer.",
+      "propuesta": "----, egy percig figyeld meg jól az ellenfél ruházatát. Ezután menj ki, miközben ők 6 kérdést készítenek a ruháikról. Ha legalább 3-ra jól válaszolsz, a csapatod nyer."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "equipos",
+      "indice": 17,
+      "original": "Mindkét csapat válasszon valakit, aki lehúz egy felest, majd fejjel lefelé teszi a poharat, ráteszi az ujját és ötször megkerüli.",
+      "propuesta": "Mindkét csapat válasszon valakit, aki lehúz egy felest, majd fejjel lefelé teszi a poharat, ráteszi az ujját és ötször megkerüli. A gyorsabb játékos nyer."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "equipos",
+      "indice": 52,
+      "original": "Mindkét csapat küldjön ki egy képviselőt a szobából. Ezután mindkét csapat rejtsen el 3 tárgyat a saját játékosain. A bekötött szemű képviselőknek 2 percük van megtalálni az ellenfél tárgyait.",
+      "propuesta": "Mindkét csapat küldjön ki egy képviselőt a szobából. Ezután mindkét csapat rejtsen el 3 tárgyat a saját játékosain. A bekötött szemű képviselőknek 2 percük van megtalálni az ellenfél tárgyait. Amelyik csapat többet talál, nyer."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "equipos",
+      "indice": 54,
+      "original": "Mindkét csapat válassza ki a legjobb combú játékost. 20 másodperces guggolóverseny következik.",
+      "propuesta": "Mindkét csapat válassza ki a legjobb combú játékost. Az a csapat nyer, amelyiknek a képviselője 20 másodperc alatt több guggolást végez."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "equipos",
+      "indice": 56,
+      "original": "Mindkét csapat válasszon egy képviselőt. Töltsék tele a poharukat, majd versenyezzenek: ki issza meg előbb és csinál sikeres flip cupot.",
+      "propuesta": "Mindkét csapat válasszon egy képviselőt. Töltsék tele a poharukat. Az nyer, aki előbb kiissza az italát, majd egy pöccintéssel fejjel lefelé fordítja a poharát."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "equipos",
+      "indice": 73,
+      "original": "Az a csapat, amelyikben többen használnak társkereső appot, koccintson és igyon a szerelemre.",
+      "propuesta": "Az a csapat, amelyikben több ember telefonjára van társkereső alkalmazás telepítve, koccintson és igyon a szerelemre."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "equipos",
+      "indice": 86,
+      "original": "Az a játékos nyeri meg a kört a csapatának, akinek a legtöbb tárhelyet foglalja a telefonja.",
+      "propuesta": "Az a játékos nyeri meg a kört a csapatának, aki a legtöbb tárhelyet használja a telefonján."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "equipos",
+      "indice": 92,
+      "original": "Aki a legtöbbet utazott, hogy ideérjen, osszon ki 5 kortyot az ellenfél játékosai között.",
+      "propuesta": "Aki a legmesszebbről érkezett, osszon ki 5 kortyot az ellenfél játékosai között."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "equipos",
+      "indice": 95,
+      "original": "Az első csapat, amelyik készít egy közös szelfit úgy, hogy mindenki ugyanazt a pózt csinálja, nyer.",
+      "propuesta": "Az első csapat, amelyik készít egy közös szelfit úgy, hogy mindenki ugyanazt az arckifejezést vagy mozdulatot mutatja, nyer."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "equipos",
+      "indice": 111,
+      "original": "Az a csapat nyer, amelynek tagjai összesen a legtöbb órával és gyűrűvel rendelkeznek",
+      "propuesta": "Az a csapat nyer, amelynek tagjai összesen a legtöbb karórát és gyűrűt viselik."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "equipos",
+      "indice": 114,
+      "original": "Emelje fel a kezét, aki már játszott Wombo Combót ma este előtt. A több kézzel rendelkező csapat nyer.",
+      "propuesta": "Emelje fel a kezét, aki már ma este előtt is játszott Wombo Combót! Az a csapat nyer, amelyikből többen jelentkeznek."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "beber",
+      "indice": 0,
+      "original": "---- és te csináljatok bottle flipet. Aki előbb sikerrel jár, megitatja a másikat.",
+      "propuesta": "---- és te próbáljatok úgy feldobni egy üveget, hogy talpra érkezzen. Aki előbb sikerrel jár, megitatja a másikat."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "beber",
+      "indice": 33,
+      "original": "Aki a legtöbbet csajozik vagy pasizik, iszik.",
+      "propuesta": "Aki a legsikeresebb a csajozásban vagy pasizásban, iszik."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "beber",
+      "indice": 49,
+      "original": "A dohányosok isznak",
+      "propuesta": "A dohányosok isznak."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "beber",
+      "indice": 50,
+      "original": "A gymbrok isznak.",
+      "propuesta": "Az edzőterem megszállottjai isznak."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "beber",
+      "indice": 52,
+      "original": "A Halak jegyű emberei isznak",
+      "propuesta": "A Halak csillagjegyűek isznak."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "beber",
+      "indice": 59,
+      "original": "Akinek eltört vagy karcos a mobil képernyője iszik",
+      "propuesta": "Akinek törött vagy karcos a telefonkijelzője, iszik."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "beber",
+      "indice": 63,
+      "original": "Egyedülálló emberek isznak",
+      "propuesta": "Az egyedülállók isznak."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "beber",
+      "indice": 74,
+      "original": "A padló láva: aki utoljára kerül a padlószint fölé, kiissza a poharát.",
+      "propuesta": "A padló láva: aki utolsóként hagyja el a padlót, kiissza a poharát."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "beber",
+      "indice": 75,
+      "original": "A barna hajúak isznak.",
+      "propuesta": "A sötét hajúak isznak."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "beber",
+      "indice": 81,
+      "original": "Mondd meg minden játékos vezetéknevét. Hibánként igyál.",
+      "propuesta": "Mondd meg minden játékos vezetéknevét. Minden hibáért igyál 1 kortyot."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 6,
+      "original": "Én még soha nem csókolnék meg valakit innen.",
+      "propuesta": "Soha nem csókolnék meg senkit az itt lévők közül."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 7,
+      "original": "Én még soha nem csókolnám meg a jobb oldali játékost.",
+      "propuesta": "Soha nem csókolnám meg a jobb oldali játékost."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 11,
+      "original": "Még soha nem reggeliztem olyan kora reggel, amikor mások már kezdték a napot.",
+      "propuesta": "Soha nem fejeztem be egy bulis éjszakát reggelizéssel, épp amikor mások elkezdték a napjukat."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 18,
+      "original": "Soha nem tettem hozzá \"szó szerint\" olyasmit, ami nem volt szó szerint igaz.",
+      "propuesta": "Soha nem mondtam valamire, hogy „szó szerint”, pedig nem volt szó szerint igaz."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 30,
+      "original": "Én még soha nem ittam meg 5-nél több erős italt egy este alatt.",
+      "propuesta": "Én még soha nem ittam 5-nél több koktélt egy este alatt."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 44,
+      "original": "Soha nem számoltam ki, hogy milyen minimum osztályzatot kell teljesítenem ahelyett, hogy jó jegyet akarnék szerezni.",
+      "propuesta": "Soha nem számoltam ki, milyen jeggyel mehetek át éppen, ahelyett, hogy jobb jegyre törekedtem volna."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 49,
+      "original": "Soha nem változtattam meg a profilképemet, és arra számítottam, hogy valaki látja.",
+      "propuesta": "Soha nem változtattam meg a profilképemet abban a reményben, hogy egy bizonyos ember meglátja."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 55,
+      "original": "Soha nem vacsoráztam valami nagyon nyomorultat, mert lusta voltam főzni.",
+      "propuesta": "Soha nem ettem valami igazán nyomorúságosat vacsorára, mert lusta voltam főzni."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 59,
+      "original": "Soha nem ettem olyat, ami az öt másodperces szabály szerint a földre esett.",
+      "propuesta": "Soha nem ettem fel a földről valamit az öt másodperces szabályra hivatkozva."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 72,
+      "original": "Én még soha nem számoltam össze, hány emberrel kavartam.",
+      "propuesta": "Én még soha nem számoltam össze, hány emberrel csókolóztam."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 74,
+      "original": "Soha nem meséltem el, és félúton rájöttem, hogy már elmondtam annak a személynek.",
+      "propuesta": "Soha nem jöttem rá egy történet közepén, hogy már elmeséltem annak, akinek éppen mesélem."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 83,
+      "original": "Soha nem kritizáltam a pletykát, és utána nem kérdeztem meg minden részletet.",
+      "propuesta": "Soha nem szidtam a pletykálkodást, hogy aztán minden részletre rákérdezzek."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 86,
+      "original": "Én még soha nem lájkoltam be valaki régi fotóját stalkolás közben.",
+      "propuesta": "Én még soha nem lájkoltam véletlenül valaki régi fotóját, miközben titokban böngésztem a profilját."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 89,
+      "original": "Én még soha nem csináltam anilingust.",
+      "propuesta": "Én még soha nem nyaltam ki senki fenekét."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 91,
+      "original": "Soha nem köröztem parkolóhelyet keresve csak azért, hogy ne kelljen 800 forintot fizetnem.",
+      "propuesta": "Soha nem köröztem ingyenes parkolóhelyet keresve csak azért, hogy ne kelljen 680 forintot fizetnem."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 92,
+      "original": "Soha nem tartoztam 800 forintnál kevesebbel úgy, hogy titokban reméltem, a másik elfelejti.",
+      "propuesta": "Soha nem tartoztam 680 forintnál kevesebbel úgy, hogy titokban reméltem, a másik elfelejti."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 101,
+      "original": "Soha nem töltöttem le egy appot, nyitottam meg egyszer, majd felejtettem el teljesen.",
+      "propuesta": "Soha nem töltöttem le olyan alkalmazást, amit csak egyszer nyitottam meg, majd teljesen elfelejtettem."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 104,
+      "original": "Soha nem viszonoztam olyan üdvözlést, amely valójában ne nekem szólt.",
+      "propuesta": "Soha nem köszöntem vissza valakinek, aki valójában másnak köszönt."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 111,
+      "original": "Soha nem mondtam azt, hogy „ahogy a kollégám már elmagyarázta”, mert fogalmam sem volt, mit tehetnék hozzá.",
+      "propuesta": "Soha nem mondtam azt, hogy „ahogy az osztálytársam már elmagyarázta”, mert rohadtul nem tudtam, mit tehetnék még hozzá."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 121,
+      "original": "Soha nem mondtam, hogy \"én ezt tettem\", miközben a kanapéról nézem a profi sportokat.",
+      "propuesta": "Soha nem mondtam azt, hogy „régen én is ezt csináltam”, miközben a kanapéról néztem a profi sportolókat."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 127,
+      "original": "Soha nem szerettem igazán olyan drámát, aminek semmi köze nem volt hozzám.",
+      "propuesta": "Soha nem élveztem túlságosan egy olyan balhét, amihez semmi közöm nem volt."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 136,
+      "original": "Én még soha nem itattam le valakit szándékosan azért, hogy felszedjem.",
+      "propuesta": "Én még soha nem itattam le valakit szándékosan azért, hogy összejöjjek vele."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 138,
+      "original": "Soha nem kezdtem el egy diétát hétfőn, és még szerda előtt elküldtem a pokolba.",
+      "propuesta": "Soha nem kezdtem el hétfőn egy diétát, hogy már szerda előtt azt mondjam: baszok rá."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 143,
+      "original": "Soha nem mentem be egy szobába, és teljesen elfelejtettem, hogy mire megyek.",
+      "propuesta": "Soha nem mentem be egy szobába, majd felejtettem el teljesen, miért mentem oda."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 157,
+      "original": "Én még soha nem voltam majdnem életveszélyben bulizás közben.",
+      "propuesta": "Én még soha nem kerültem közel a halálhoz egy bulis éjszakán."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 159,
+      "original": "Én még soha nem kerültem friendzone-ba.",
+      "propuesta": "Én még soha nem jártam úgy, hogy valaki, aki tetszett nekem, csak barátként tekintett rám."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 168,
+      "original": "Soha nem tettem úgy, mintha ismernék egy dalt, nehogy úgy nézzek ki, mint egy nagypapa.",
+      "propuesta": "Soha nem tettem úgy, mintha ismernék egy dalt, nehogy vén trottynak tűnjek."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 175,
+      "original": "Soha nem tettem úgy, mintha felismernék valakit, aki egyértelműen ismert engem, miközben fogalmam sem volt, ki volt.",
+      "propuesta": "Soha nem tettem úgy, mintha felismernék valakit, aki nyilvánvalóan ismert engem, miközben rohadtul nem tudtam, ki az."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 209,
+      "original": "Soha nem költöttem pénzt arra, hogy megkíméljem magam egy nevetséges mennyiségű erőfeszítéstől.",
+      "propuesta": "Soha nem költöttem pénzt azért, hogy egy nevetségesen kis erőfeszítést megspóroljak."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 210,
+      "original": "Én még soha nem költöttem 150 000 forintnál többet ruhára egyetlen nap alatt.",
+      "propuesta": "Én még soha nem költöttem 170 000 forintnál többet ruhára egyetlen nap alatt."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 225,
+      "original": "Én még soha nem csináltam vagy kaptam mellközötti szexet.",
+      "propuesta": "Én még soha nem csináltam vagy kaptam olyat, amikor a péniszt két mell között izgatják."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 227,
+      "original": "Soha nem ugrottam bungee jumpingot",
+      "propuesta": "Soha nem ugrottam gumikötéllel."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 228,
+      "original": "Én még soha nem sextingeltem.",
+      "propuesta": "Én még soha nem váltottam szexuális üzeneteket senkivel."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 231,
+      "original": "Én még soha nem napoztam topless.",
+      "propuesta": "Én még soha nem mutatkoztam félmeztelenül."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 234,
+      "original": "Én még soha nem streameltem Twitchen.",
+      "propuesta": "Én még soha nem közvetítettem élőben a Twitchen."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 239,
+      "original": "Soha nem fényképeztem ételt, és amikor befejeztem, már hideg volt.",
+      "propuesta": "Soha nem fotóztam olyan sokáig az ételemet, hogy mire végeztem, már kihűlt."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 240,
+      "original": "Soha nem fényképeztem edzés után, mert tíz percig úgy tűnt, hogy erős vagyok.",
+      "propuesta": "Soha nem készítettem edzés után fotót magamról csak azért, mert tíz percig izmosnak látszottam."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 241,
+      "original": "Én még soha nem készítettem listát azokról, akikkel kavartam.",
+      "propuesta": "Én még soha nem készítettem listát azokról, akikkel csókolóztam."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 273,
+      "original": "Én még soha nem játszottam strip pokert.",
+      "propuesta": "Én még soha nem játszottam vetkőzős pókert."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 278,
+      "original": "Soha nem olvastam el egy értesítést anélkül, hogy kinyitottam volna az üzenetet, hogy ne jelenjek meg az interneten.",
+      "propuesta": "Soha nem olvastam el egy üzenetet csak az értesítésben, hogy ne látszódjon, hogy online vagyok."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 283,
+      "original": "Én még soha nem hívtam erotikus telefonszámot.",
+      "propuesta": "Én még soha nem flörtöltem senkivel az interneten."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 284,
+      "original": "Soha nem jutottam el szilveszterkor a tizenkettedik szőlőszemig úgy, hogy még tele volt a szám az előzőkkel.",
+      "propuesta": "Én még soha nem szólítottam „anyának” egy tanárnőt."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 285,
+      "original": "Én még soha nem szólítottam „anyának” egy tanárnőt.",
+      "propuesta": "Én még soha nem hívtam szextelefonszámot."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 305,
+      "original": "Én még soha nem hazudtam ebben az „Én még soha” játékban.",
+      "propuesta": "Én még soha nem hazudtam az „Én még soha” mostani körében."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 308,
+      "original": "Én még soha nem hazudtam arról, hány emberrel kavartam.",
+      "propuesta": "Én még soha nem hazudtam arról, hány emberrel csókolóztam."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 315,
+      "original": "Én még soha nem dugtam be vagy kaptam ujjal a végbelembe szex közben.",
+      "propuesta": "Én még soha nem dugtam ujjat más fenekébe, és az enyémbe sem dugtak szex közben."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 319,
+      "original": "Nekem még soha nem kellett másnak elmondania, kivel kavartam, mert nem emlékeztem.",
+      "propuesta": "Soha nem kellett másnak emlékeztetnie arra, hogy kivel csókolóztam, mert elfelejtettem."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 320,
+      "original": "Soha nem éreztem az étel szagát, hogy eldöntsem, szabad-e még enni.",
+      "propuesta": "Soha nem szagolgattam ételt, hogy eldöntsem, ehető-e még."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 334,
+      "original": "Én még soha nem vesztettem el az álmomat egy horrorfilm miatt.",
+      "propuesta": "Én még soha nem maradtam ébren egy horrorfilm miatt."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 341,
+      "original": "Én még soha nem gondoltam szexromboló dolgokra azért, hogy később menjek el.",
+      "propuesta": "Én még soha nem gondoltam lohasztó dolgokra azért, hogy később menjek el."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 353,
+      "original": "Én még soha nem veszítettem 40 000 forintnál többet kaszinóban.",
+      "propuesta": "Én még soha nem veszítettem 34 000 forintnál többet kaszinóban."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 362,
+      "original": "Én még soha nem próbáltam fistinget.",
+      "propuesta": "Én még soha nem próbáltam ököllel való behatolást."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 370,
+      "original": "Én még soha nem szexeltem mezőn.",
+      "propuesta": "Én még soha nem szexeltem vidéken."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 375,
+      "original": "Soha nem adtam kölcsön pénzt úgy, hogy valószínűleg soha többé nem fogom látni.",
+      "propuesta": "Soha nem adtam kölcsön pénzt úgy, hogy arra gondoltam, valószínűleg sosem kapom vissza."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 376,
+      "original": "Én még soha nem teszteltem, milyen mélyre tudok lenyelni valamit.",
+      "propuesta": "Én még soha nem próbálgattam, milyen mélyre tudok valamit a torkomba venni."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 405,
+      "original": "Engem még soha nem ütöttek meg azért, mert ráhajtottam valakire.",
+      "propuesta": "Engem még soha nem pofoztak fel azért, mert ráhajtottam valakire."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 406,
+      "original": "Soha nem szerveztem át mosogatógépet, miután valaki más \"rosszul\" töltötte be.",
+      "propuesta": "Soha nem pakoltam át a mosogatógépet, miután valaki más „rosszul” pakolta be."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 411,
+      "original": "Soha nem halogattam az orvoshoz/fogorvoshoz menést addig, amíg a testem világossá nem tette, hogy a tárgyalás már nem lehetséges.",
+      "propuesta": "Soha nem halogattam addig az orvost vagy fogorvost, amíg a testem világossá nem tette, hogy már nincs alkudozás."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 416,
+      "original": "Én még soha nem loptam 20 000 forintnál értékesebb dolgot.",
+      "propuesta": "Én még soha nem loptam 17 000 forintnál értékesebb dolgot."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 433,
+      "original": "Engem még soha nem fenyegettek meg halálosan.",
+      "propuesta": "Engem még soha nem fenyegettek meg azzal, hogy megölnek."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 434,
+      "original": "Én még soha nem segítettem valakinek eltitkolni a megcsalását.",
+      "propuesta": "Én még soha nem segítettem senkinek megcsalni a párját."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 455,
+      "original": "Soha nem némítottam le egy csoportos chatet azért, mert elviselhetetlennek tartottam a tagjait.",
+      "propuesta": "Soha nem némítottam le egy csoportos beszélgetést azért, mert elviselhetetlennek tartottam a tagjait."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 456,
+      "original": "Én még soha nem álmodoztam arról, hogy egy fantasyvilágban születtem.",
+      "propuesta": "Én még soha nem álmodtam arról, hogy egy kitalált világban születtem."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 459,
+      "original": "Én még soha nem stalkoltam valakit a jelenlévők közül.",
+      "propuesta": "Én még soha nem böngésztem titokban valamelyik jelenlévő közösségi oldalait."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 461,
+      "original": "Én még soha nem posztoltam valamit csak azért, hátha válaszol rá a crushom.",
+      "propuesta": "Én még soha nem posztoltam valamit csak azért, hátha válaszol rá az, aki tetszik nekem."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 471,
+      "original": "Én még soha nem rendelkeztem 15 cm-nél nagyobb pénisszel, és nem is voltam együtt olyannal, akinek ekkora volt.",
+      "propuesta": "Én még soha nem voltam együtt olyannal, akinek 15 cm-nél hosszabb pénisze volt, és nekem sem volt ekkora."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 474,
+      "original": "Én még soha nem kértem segítséget melltartó kikapcsolásához, és nekem sem kellett megmutatnom másnak.",
+      "propuesta": "Én még soha nem tanítottam meg senkinek, hogyan kell kikapcsolni egy melltartót, és engem sem tanítottak erre."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 495,
+      "original": "Én még soha nem voltam teljes filmszakadásban ivás után.",
+      "propuesta": "Én még soha nem téptem be annyira, hogy komolyan rosszul legyek."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 498,
+      "original": "Én még soha nem fogtam dildót a kezemben.",
+      "propuesta": "Én még soha nem fogtam műpéniszt a kezemben."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 499,
+      "original": "Én még soha nem crusholtam rá egy barátom testvérére.",
+      "propuesta": "Én még soha nem zúgtam bele egy barátom testvérébe."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 500,
+      "original": "Én még soha nem crusholtam rá tanárra.",
+      "propuesta": "Én még soha nem zúgtam bele egy tanáromba."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 502,
+      "original": "Én még soha nem mondott csődöt a merevedésem pont akkor, amikor kellett volna.",
+      "propuesta": "Én még soha nem jártam úgy, hogy pont akkor nem állt fel, amikor szerettem volna."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 527,
+      "original": "Én még soha nem használtam társkereső appot.",
+      "propuesta": "Én még soha nem használtam társkereső alkalmazást."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 538,
+      "original": "Én még soha nem használtam csiklóizgató eszközt.",
+      "propuesta": "Én még soha nem használtam csiklószívó szexjátékot."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 542,
+      "original": "Soha nem használtam régi fotót, mert mostanában rosszabbul sikerült.",
+      "propuesta": "Soha nem használtam régi fotót magamról azért, mert az újabbakon rosszabbul néztem ki."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 554,
+      "original": "Soha nem láttam valamit „gulyásnak” nevezni, és gondoltam azt, hogy ennek büntetendőnek kellene lennie.",
+      "propuesta": "Soha nem gondoltam azt valamire, amit „gulyásnak” neveztek, hogy ezért büntetés járna."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 562,
+      "original": "Én még soha nem hánytam vagy pisiltem rá egy haveromra.",
+      "propuesta": "Én még soha nem hánytam vagy pisiltem rá senkire."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 566,
+      "original": "Én még soha nem smárolnék a bal oldali játékossal.",
+      "propuesta": "Soha nem smárolnék a bal oldali játékossal."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 567,
+      "original": "Én még soha nem hoztam össze egy barátomat valakivel.",
+      "propuesta": "Én még soha nem segítettem egy barátomnak találni valakit, akivel csókolózhat."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 586,
+      "original": "Én még soha nem szexeltem akaratom ellenére.",
+      "propuesta": "Én még soha nem szexeltem úgy, hogy igazából nem akartam."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 590,
+      "original": "Én még soha nem aludtam együtt a legjobb barátommal.",
+      "propuesta": "Én még soha nem feküdtem le a legjobb barátommal."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 591,
+      "original": "Én még soha nem aludtam együtt egy idegennel.",
+      "propuesta": "Én még soha nem feküdtem le egy idegennel."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 593,
+      "original": "Én még soha nem sajátítottam ki olyat, amit kölcsönadtak.",
+      "propuesta": "Én még soha nem tartottam meg olyat, amit kölcsönadtak nekem."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 609,
+      "original": "Én még soha nem nyaltam ki egynél több vaginát ugyanazon az estén.",
+      "propuesta": "Én még soha nem nyaltam ki egynél több nőt ugyanazon az estén."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 639,
+      "original": "Én még soha nem próbáltam orálisan kielégíteni saját magamat.",
+      "propuesta": "Én még soha nem próbáltam leszopni a saját farkamat."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 641,
+      "original": "Én még soha nem kavartam olyannal, akivel több mint 10 év korkülönbség volt köztünk.",
+      "propuesta": "Én még soha nem smároltam olyannal, akivel több mint 10 év korkülönbség volt köztünk."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 642,
+      "original": "Én még soha nem kavartam olyannal, akivel több mint 5 év korkülönbség volt köztünk.",
+      "propuesta": "Én még soha nem smároltam olyannal, akivel több mint 5 év korkülönbség volt köztünk."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 643,
+      "original": "Én még soha nem kavartam valakivel csak azért, hogy egy harmadik embert felbosszantsak.",
+      "propuesta": "Én még soha nem smároltam valakivel csak azért, hogy egy harmadik embert felbosszantsak."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 644,
+      "original": "Én még soha nem kavartam valakivel puszta kétségbeesésből.",
+      "propuesta": "Én még soha nem smároltam valakivel puszta kétségbeesésből."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 645,
+      "original": "Én még soha nem kavartam valakivel sajnálatból.",
+      "propuesta": "Én még soha nem smároltam valakivel sajnálatból."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 646,
+      "original": "Én még soha nem kavartam valakivel a jelenlévők közül.",
+      "propuesta": "Én még soha nem smároltam valakivel a jelenlévők közül."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 647,
+      "original": "Én még soha nem kavartam olyannal, aki épp előtte hányt.",
+      "propuesta": "Én még soha nem smároltam olyannal, aki épp előtte hányt."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 648,
+      "original": "Én még soha nem kavartam olyannal, aki nem is tetszett.",
+      "propuesta": "Én még soha nem smároltam olyannal, aki nem is tetszett."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 649,
+      "original": "Én még soha nem kavartam olyannal, akinek párja volt.",
+      "propuesta": "Én még soha nem smároltam olyannal, akinek párja volt."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 650,
+      "original": "Én még soha nem kavartam valakivel úgy, hogy rögtön utána megbántam.",
+      "propuesta": "Én még soha nem smároltam valakivel úgy, hogy rögtön utána megbántam."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 651,
+      "original": "Én még soha nem kavartam két vagy több különböző nemű emberrel egy este alatt.",
+      "propuesta": "Én még soha nem smároltam két vagy több különböző nemű emberrel egy este alatt."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 652,
+      "original": "Én még soha nem kavartam két vagy több emberrel egy este alatt.",
+      "propuesta": "Én még soha nem smároltam két vagy több emberrel egy este alatt."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 653,
+      "original": "Én még soha nem kavartam egyszerre két emberrel.",
+      "propuesta": "Én még soha nem smároltam egyszerre két emberrel."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 654,
+      "original": "Én még soha nem kavartam ugyanazzal az emberrel, mint egy barátom.",
+      "propuesta": "Én még soha nem smároltam ugyanazzal az emberrel, mint egy barátom."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 655,
+      "original": "Én még soha nem kavartam a legjobb barátommal.",
+      "propuesta": "Én még soha nem smároltam a legjobb barátommal."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 656,
+      "original": "Én még soha nem kavartam azzal, aki ezt olvassa.",
+      "propuesta": "Én még soha nem smároltam azzal, aki ezt olvassa."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 657,
+      "original": "Én még soha nem kavartam vagy feküdtem le külföldivel.",
+      "propuesta": "Én még soha nem csókolóztam vagy feküdtem le külföldivel."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 658,
+      "original": "Én még soha nem kavartam vagy feküdtem le egy barátom exével.",
+      "propuesta": "Én még soha nem csókolóztam vagy feküdtem le egy barátom exével."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 665,
+      "original": "Én még soha nem maszturbáltam élettelen tárggyal.",
+      "propuesta": "Én még soha nem maszturbáltam olyan tárggyal, amit nem szexre terveztek."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 684,
+      "original": "Én még soha nem felejtettem el valakit, akivel kavartam.",
+      "propuesta": "Én még soha nem felejtettem el valakit, akivel csókolóztam."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 697,
+      "original": "Én még soha nem akartam kavarni valakivel a jelenlévők közül.",
+      "propuesta": "Én még soha nem akartam csókolózni valakivel a jelenlévők közül."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 716,
+      "original": "Én még soha nem kavarnék valakivel innen.",
+      "propuesta": "Soha nem smárolnék senkivel az itt lévők közül."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 717,
+      "original": "Én még soha nem halnék meg más emberért.",
+      "propuesta": "Soha nem halnék meg más emberért."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 719,
+      "original": "Én még soha nem feküdnék le valakivel a jelenlévők közül.",
+      "propuesta": "Soha nem feküdnék le senkivel a jelenlévők közül."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "impostorComunes",
+      "indice": 27,
+      "original": "Öböl",
+      "propuesta": "Kis öböl"
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "impostorComunes",
+      "indice": 177,
+      "original": "Kagyló",
+      "propuesta": "Kékkagyló"
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "impostorComunes",
+      "indice": 202,
+      "original": "Medve",
+      "propuesta": "Fekete medve"
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "impostorComunes",
+      "indice": 204,
+      "original": "Pálmafa",
+      "propuesta": "Datolyapálma"
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "impostorComunes",
+      "indice": 209,
+      "original": "Képernyő",
+      "propuesta": "Vetítővászon"
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "impostorComunes",
+      "indice": 241,
+      "original": "Szünet",
+      "propuesta": "Iskolai szünet"
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "impostorComunes",
+      "indice": 257,
+      "original": "Szardínia",
+      "propuesta": "Szardíniahal"
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "impostorComunes",
+      "indice": 295,
+      "original": "Cipő",
+      "propuesta": "Alkalmi cipő"
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "impostorSimilares",
+      "indice": 74,
+      "original": "Képregényregény",
+      "propuesta": "Grafikus regény"
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "impostorSimilares",
+      "indice": 75,
+      "original": "Fiókos szekrény",
+      "propuesta": "Éjjeliszekrény"
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "impostorSimilares",
+      "indice": 113,
+      "original": "Patika",
+      "propuesta": "Drogéria"
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "impostorSimilares",
+      "indice": 123,
+      "original": "Pickup",
+      "propuesta": "Platós kisteherautó"
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "impostorSimilares",
+      "indice": 127,
+      "original": "Óriásgarnéla",
+      "propuesta": "Folyami rák"
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "impostorSimilares",
+      "indice": 146,
+      "original": "Hostel",
+      "propuesta": "Ifjúsági szállás"
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "impostorSimilares",
+      "indice": 167,
+      "original": "Narancslé",
+      "propuesta": "Narancsos üdítő"
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "impostorSimilares",
+      "indice": 219,
+      "original": "Billentyűzet",
+      "propuesta": "Szintetizátor"
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "impostorSimilares",
+      "indice": 241,
+      "original": "Pihenő",
+      "propuesta": "Munkaközi szünet"
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "impostorSimilares",
+      "indice": 265,
+      "original": "Széllovaglás",
+      "propuesta": "Vitorlás szörf"
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "impostorSimilares",
+      "indice": 270,
+      "original": "Bérautó",
+      "propuesta": "Alkalmazással rendelt autó"
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "impostorSimilares",
+      "indice": 278,
+      "original": "Gyömbérsör",
+      "propuesta": "Gyömbéres üdítő"
     }
   ],
-  "siguiente": [
-    "non_ios",
-    "equipos",
-    0
-  ]
+  "siguiente": null
 }
 <!-- AUDIT-END -->
