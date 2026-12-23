@@ -248,6 +248,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           283
         ]
+      ],
+      "equipos": [
+        [
+          0,
+          128
+        ]
       ]
     }
   },
@@ -19319,11 +19325,417 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 280,
       "original": "Mwiye toilette, mupake foto provocative ni murumihe wa ----.",
       "propuesta": "Mwiye exaworo, mpake foto ya ntthuno ni murumihe wa ----."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "equipos",
+      "indice": 0,
+      "original": "----, muwurye trago 1 wa player yotheene single mu team anyu.",
+      "propuesta": "----, muwurye trago 1 wa khula mutthu a nikhuuru nanyu ohirina parceiro."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "equipos",
+      "indice": 2,
+      "original": "----, team anyu onidepend: muwurye wa screen yotheene ya telefone yavunliwe/irayado mu team.",
+      "propuesta": "----, nikhuuru nanyu ninivaha: muwurye wa khula ecrã ya telefone yoopweya wala yookhwarhiwa mu nikhuuru."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "equipos",
+      "indice": 3,
+      "original": "----, mu sekundu 10 muhimye masina a inama 5 sinipacerya ni letra emosa. Mwaaweryaka, nikhuuru nikina ninxinttiwa. Muhiiweryaka, nanyu ninxinttiwa.",
+      "propuesta": "----, mu sekundu 10 muhimye masina a ilapo 5 sinipacerya ni letra emosa. Mwaaweryaka, nikhuuru nikina ninxinttiwa. Muhiiweryaka, nanyu ninxinttiwa."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "equipos",
+      "indice": 4,
+      "original": "----, muthanle mutthu mmosa a nikhuuru nanyu awurye shot emosa. Akottaka, nikhuuru nanyu ninxinttiwa ekwaha ela.",
+      "propuesta": "----, muthanle mutthu mmosa a nikhuuru nanyu awurye shot emosa. Akhoottaka, nikhuuru nanyu ninxinttiwa ekwaha ela."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "equipos",
+      "indice": 6,
+      "original": "----, vakhala wira nyuwo ni mutthu mmosa a nikhuuru nanyu muniphavela obeijana va milomo, nikhuuru nanyu ninxintta. Mwaphavela ohiya, nanyu ninxinttiwa mwa ekwaha ela.",
+      "propuesta": "----, vakhala wira nyuwo ni mutthu mmosa a nikhuuru nanyu muniphavela ophootana va iyano, nikhuuru nanyu ninxintta. Mwaphavela ohiya, nanyu ninxinttiwa mwa ekwaha ela."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "equipos",
+      "indice": 7,
+      "original": "----, muna minuto 1 wi mwehe roupa ya opponent team. Mutthara mwehe vaphandle awo epake mahiko 6.",
+      "propuesta": "----, muna minuto mmosa wa oweha saana ikuwo sa atthu a nikhuuru nikina. Voocharela, mukhume okathi awo anilokiherya aya makoho 6 voohimya sa ikuwo saya. Mwaakhula saana 3, nikhuuru nanyu ninxintta."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "equipos",
+      "indice": 8,
+      "original": "----, team anyu athanle: mumaliherye copo, wala teammate yotheene awurye 1. Apha achomi eparipari anoonela.",
+      "propuesta": "----, nikhuuru nanyu nithanle: mumalihe ekopho, wala khula mutthu a nikhuuru awurye trago 1. Vaava munoona apatthani a ekeekhai."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "equipos",
+      "indice": 12,
+      "original": "Mwalaka 3, atthu ootheene akhombe murima aya. Nikhuuru na mutthu oopacerya ophepa ninxinttiwa.",
+      "propuesta": "Mwalaka 3, atthu otheene akhombe epheyo aya. Nikhuuru na mutthu oopacerya ovula epheyo ninxinttiwa."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "equipos",
+      "indice": 17,
+      "original": "Team yotheene athanle player owurya shot, ohokolole copo, ahele munwe ophula ni acikile 5.",
+      "propuesta": "Khula nikhuuru nithanle mutthu mmosa awurye shot emosa, arukunuhe ekopho eyano yaya vathi, ahele mosapi vasulu ni arukurerye ikwaha 5. Ole onimala oopacerya onnxintta."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "equipos",
+      "indice": 52,
+      "original": "Representative mmosa wa team yotheene akhume mpa. Team evithe objetos 3 va erutthu/roupa. Representatives maitho aphuciwe ena minutos 2 wi ephwanye za opponent.",
+      "propuesta": "Khula nikhuuru nithanle mutthu mmosa wira akhume mpa. Voocharela, nivithe itthu 3 mwa irutthu aahiiso ikuwo sa atthu akina a nikhuuru. Atthu athanliwe maitho aya atthukiwe, aphwanye itthu sa nikhuuru nikina mu minutos 2. Nikhuuru niniphwanya itthu sinceene vanceene ninxintta."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "equipos",
+      "indice": 53,
+      "original": "Team yotheene athanle smoker vanceene. Awo 2 awurye trago 1 ntoko warning.",
+      "propuesta": "Khula nikhuuru nithanle mutthu onifuma vanceene. Awo anli awurye trago 1 ntoko malakihero."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "equipos",
+      "indice": 54,
+      "original": "Team yotheene athanle best thighs. Epake squats sekundu 20; oopaka vanceene iwina.",
+      "propuesta": "Khula nikhuuru nithanle mutthu ori ni mapeko ooreera vanceene. Awo anli apake agachamentos mu sekundu 20. Ole onipaka sinceene vanceene onnxintta."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "equipos",
+      "indice": 56,
+      "original": "Representatives etharihe copos, ewurye race ni flip cup.",
+      "propuesta": "Khula nikhuuru nithanle mutthu mmosa. Asarihe ikopho saya vahinatthi opikisana. Onixintta ole onimala ekopho oopacerya ni opaka flip cup."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "equipos",
+      "indice": 61,
+      "original": "Team taani yawurya yookiserya? Awurye tho.",
+      "propuesta": "Nikhuuru taani naawurya yookiserya? Niwurye-tho."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "equipos",
+      "indice": 65,
+      "original": "Team ori ni player birthday awe ori vakhaani iwina.",
+      "propuesta": "Nikhuuru na mutthu oophiyerya nihiku nawe nooyariwa moowaakuveya vanceene ninxintta."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "equipos",
+      "indice": 66,
+      "original": "Team ori ni singles vanceene awurye toast ya life.",
+      "propuesta": "Nikhuuru nikhalana atthu anceene ahirina parceiro niwurye mwa ohakalala."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "equipos",
+      "indice": 67,
+      "original": "Nikhuuru nikhalana atthu anceene aniitthara atthu aya mu redes sociais, esompwaka vamosa, ninxintta.",
+      "propuesta": "Nikhuuru nikhalana atthu anceene aniitthara atthu aya mu Instagram, esompwaka vamosa, ninxintta."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "equipos",
+      "indice": 69,
+      "original": "Team ori ni copos ittharihile vanceene imaliherye. Teammates pooti okhalihana.",
+      "propuesta": "Nikhuuru na ikopho soosariha vanceene nimaliherye. Atthu a nikhuuru aniwerya okhaliheryana."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "equipos",
+      "indice": 71,
+      "original": "Team ori ni piercings vanceene iwina.",
+      "propuesta": "Nikhuuru nikhalana ipiercings sinceene vanceene va irutthu ninxintta."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "equipos",
+      "indice": 73,
+      "original": "Team ori ni players ena dating app vanceene awurye toast ya love.",
+      "propuesta": "Nikhuuru nikhalana atthu anceene arina apps sa ophavela mutthu a ophenta mu telefone nipake brinde ni niwurye mwaha wa ophenta."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "equipos",
+      "indice": 75,
+      "original": "Nikhuuru nikhalana atthu anceene aavaha iviidiyu ikhuvi mu redes sociais ninxinttiwa.",
+      "propuesta": "Nikhuuru nikhalana atthu anceene aavaha iviidiyu mu TikTok ninxinttiwa."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "equipos",
+      "indice": 77,
+      "original": "Akhala team ena player opaceryiile job esya, otheene awurye mwaha awe. Parabéns!",
+      "propuesta": "Akhala nikhuuru nina mutthu opacenrye muteko musya, atthu otheene awurye mwaha awe. Parabéns!"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "equipos",
+      "indice": 78,
+      "original": "Nikhuuru nikina nlepe isipo 5. ----, muthanle mutthu mmosa a nikhuuru nanyu wira iipe isipo sootheene ohimyaka «woof» ntoko mwaalapwa. Muna minutos 2 wira musuwele isipo sootheene. Mwaaweryaka, nikhuuru nikina ninxinttiwa. Muhiiweryaka, nanyu ninxinttiwa.",
+      "propuesta": "Nikhuuru nikina nlepe isipo 5. ----, muthanle mutthu mmosa a nikhuuru nanyu wira iipe isipo sootheene ohimyaka «au au» ntoko mwaalapwa. Muna minutos 2 wira musuwele isipo sootheene. Mwaaweryaka, nikhuuru nikina ninxinttiwa. Muhiiweryaka, nanyu ninxinttiwa."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "equipos",
+      "indice": 79,
+      "original": "Nikhuuru nikina nlepe moovitheya masu 5 a malettera 4-5. ----, muthanle mutthu mmosa a nikhuuru nanyu wira alepe malettera murimani orumeelaka mathako. Muna minutos 2 wira musuwele masu ootheene. Mwaaweryaka, nikhuuru nikina ninxinttiwa. Muhiiweryaka, nanyu ninxinttiwa.",
+      "propuesta": "Nikhuuru nikina nlepe moovitheya moolumo 5 a malettera 4-5. ----, muthanle mutthu mmosa a nikhuuru nanyu wira alepe malettera orumeelaka nikhuttu. Muna minutos 2 wira musuwele moolumo otheene. Mwaaweryaka, nikhuuru nikina ninxinttiwa. Muhiiweryaka, nanyu ninxinttiwa."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "equipos",
+      "indice": 81,
+      "original": "Team ori ni player ena cash vanceene iwina.",
+      "propuesta": "Nikhuuru na mutthu ori ni ikhorowa sinceene vanceene matatanani vano ninxintta."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "equipos",
+      "indice": 82,
+      "original": "Team ori ni jeans vanceene ehule zip/button ni awurye toast ya comfort.",
+      "propuesta": "Nikhuuru nikhalana atthu anceene awarenle jeans ahule calças ni apake brinde mwaha wa okhala saana."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "equipos",
+      "indice": 83,
+      "original": "Team yoopacerya ophwanya etthu nipacerya ni C, M ni T iwina.",
+      "propuesta": "Nikhuuru noopacerya ophwanya etthu emosa enipacerya ni C, ekina ni M ni ekina ni T ninxintta."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "equipos",
+      "indice": 85,
+      "original": "Team ori ni players anifollow ex mu social media vanceene iwina.",
+      "propuesta": "Nikhuuru nikhalana atthu anceene aniitthara atthu a ophenta wa khalai mu Instagram ninxintta."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "equipos",
+      "indice": 86,
+      "original": "Player ori ni phone storage used vanceene anawiniha team awe.",
+      "propuesta": "Mutthu ori ni gigabytes sinceene sa itthu muttelefooni mwawe oniiriha nikhuuru nawe oxintta."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "equipos",
+      "indice": 87,
+      "original": "Nikhuuru na mutthu aavenhe ehapari mu redes sociais okathi woohipisa vanceene ninxinttiwa.",
+      "propuesta": "Nikhuuru na mutthu aavenhe foto wala vídeo mu Instagram okathi woohipisa vanceene ninxinttiwa."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "equipos",
+      "indice": 88,
+      "original": "Player ori ni shoe size yuulupale wa team yotheene awurye.",
+      "propuesta": "Mutthu ori ni tamanho ya exapatu yuulupale wa khula nikhuuru awurye."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "equipos",
+      "indice": 89,
+      "original": "Player yoopacerya okara pet ya mpa anawiniha team awe. Akhala khavo pet, mukare reader.",
+      "propuesta": "Mutthu oopacerya opapatta enama ya owopola ya empa oniiriha nikhuuru nawe oxintta. Vakhala wira khivo enama, mumpapatte ole onisoma."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "equipos",
+      "indice": 90,
+      "original": "Player onawerya okwara ephula ni ulimi anawiniha team awe.",
+      "propuesta": "Mutthu oniwerya orapaata ephula yawe ni nlumi nawe oniiriha nikhuuru nawe oxintta."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "equipos",
+      "indice": 92,
+      "original": "Player aapaka viagem woolap'a vanceene wi apwiye va avahererye 5 tragos opponent team.",
+      "propuesta": "Mutthu aapaka mukwaha woolap'a vanceene wi apwiye va avahererye 5 tragos wa atthu a nikhuuru nikina."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "equipos",
+      "indice": 93,
+      "original": "Player aapaka sexo recent vanceene anawiniha team awe.",
+      "propuesta": "Mutthu orupihanne okathi woohipisa vanceene oniiriha nikhuuru nawe oxintta."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "equipos",
+      "indice": 95,
+      "original": "Team yoopacerya opaka group selfie otheene epaka gesture emosa iwina.",
+      "propuesta": "Nikhuuru noopacerya opaka efootu ya atthu ootheene a nikhuuru, epakaka gesto emosa, ninxintta."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "equipos",
+      "indice": 96,
+      "original": "Team yoopacerya okhala ni players 2 ebeijana va milomo iwina.",
+      "propuesta": "Nikhuuru noopacerya weererya atthu anli a nikhuuru ophootana va iyano ninxintta."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "equipos",
+      "indice": 97,
+      "original": "Team yoopacerya opaka hair ya players otheene messy iwina.",
+      "propuesta": "Nikhuuru noopacerya okhalana atthu aya ootheene ni ikharari soohirikanya ninxintta."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "equipos",
+      "indice": 98,
+      "original": "Player yoopacerya wooniherya childhood photo cute anawiniha team awe.",
+      "propuesta": "Mutthu oopacerya wooniherya efootu yawe yooreera ya okathi aari awe mwana oniiriha nikhuuru nawe oxintta."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "equipos",
+      "indice": 101,
+      "original": "Team ori ni pets vanceene iwina.",
+      "propuesta": "Nikhuuru nikhalana inama sinceene vanceene sa mpa, esompwaka vamosa, ninxintta."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "equipos",
+      "indice": 102,
+      "original": "Team ori ni left-handed players vanceene iwina.",
+      "propuesta": "Nikhuuru nikhalana atthu anceene anirumeela ntata na moono wothiyana ninxintta."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "equipos",
+      "indice": 103,
+      "original": "Team ori ni lighters vanceene iwina.",
+      "propuesta": "Nikhuuru nikhalana isqueiros sinceene vanceene ninxintta."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "equipos",
+      "indice": 104,
+      "original": "Team ori ni sports ovirikana vanceene among players iwina.",
+      "propuesta": "Nikhuuru na atthu anipaka itthayo sa erutthu soohiyana sinceene vanceene ninxintta."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "equipos",
+      "indice": 105,
+      "original": "Team eniipa 'Happy Birthday' slow ni dramatic vanceene iwina.",
+      "propuesta": "Nikhuuru niniipa nsipo na nihiku nooyariwa moohiwaakuveya ni murima woolipa vanceene ninxintta."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "equipos",
+      "indice": 106,
+      "original": "Team enilaina players ni height order fast vanceene iwina.",
+      "propuesta": "Nikhuuru noopacerya owemela atthu aya mottharelana moota anilepa aya ninxintta."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "equipos",
+      "indice": 107,
+      "original": "Mu sekundu 30, team enahimya masipo wala artistas a norte de Moçambique vanceene iwina.",
+      "propuesta": "Nikhuuru ninilepa masina a isipo sinceene sa Mr Bow mu sekundu 30 ninxintta."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "equipos",
+      "indice": 108,
+      "original": "Mu minuto 1, team enahimya esipo siri ni nlove 'beber/owurya' vanceene iwina.",
+      "propuesta": "Mu minuto 1, nikhuuru ninilepa masina a isipo sina nuulumo 'owurya' sinceene vanceene ninxintta."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "equipos",
+      "indice": 109,
+      "original": "Team eniipa refrões sa hits africanos/moçambicanos vanceene iwina.",
+      "propuesta": "Nikhuuru niniwerya wiipa vamosa refrões sinceene sa isipo sa Eurovisão ninxintta."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "equipos",
+      "indice": 110,
+      "original": "Team enahimya surnames sa opponent players vanceene iwina.",
+      "propuesta": "Nikhuuru niniwerya ohimya masina a amusi a atthu a nikhuuru nikina manceene vanceene ninxintta."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "equipos",
+      "indice": 111,
+      "original": "The team whose members have the most watches and rings in total wins",
+      "propuesta": "Nikhuuru nikhalana relógios ni iphete sinceene vanceene, esompwaka vamosa, ninxintta."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "equipos",
+      "indice": 112,
+      "original": "Team ori ni outfit ya preço yuulupale iwina.",
+      "propuesta": "Nikhuuru na mutthu owarenle ikuwo sa mutengo muulupale vanceene ninxintta."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "equipos",
+      "indice": 113,
+      "original": "Team yoopacerya olaina mu alphabetical order ya surnames iwina.",
+      "propuesta": "Nikhuuru noopacerya owemela atthu aya mottharelana malettera a masina a amusi ninxintta."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "equipos",
+      "indice": 114,
+      "original": "Mwimise nloko akhala mwaatonko opaka Wombo Combo ohinatthi olelo.",
+      "propuesta": "Mwimise ntata vakhala wira mwaatthayiile Wombo Combo ohinaphiya ohiyu ola. Nikhuuru nikhalana matata oomiisiwa manceene ninxintta."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "equipos",
+      "indice": 115,
+      "original": "Players ena partners mu team emosa awurye.",
+      "propuesta": "Atthu arina parceiro mu nikhuuru nimosa ni awo awurye."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "equipos",
+      "indice": 117,
+      "original": "Makhuuru, nimosa ni nikina, ooniherye enamuna ya onthamwene wa erutthu ni atthu akina a nikhuuru aahiiso ootheene. Nikhuuru ninittikitherya enamuna aahiiso nihina enamuna esya ninxinttiwa.",
+      "propuesta": "Makhuuru, nimosa ni nikina, ooniherye posição sexual ni atthu akina a nikhuuru aahiiso ootheene. Nikhuuru ninittikitherya posição aahiiso nihina posição esya ninxinttiwa."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "equipos",
+      "indice": 122,
+      "original": "Nikhuuru na mutthu oronwe o banheiro voomalela ninxinttiwa.",
+      "propuesta": "Nikhuuru na mutthu oronwe exaworo voomalela ninxinttiwa."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "equipos",
+      "indice": 125,
+      "original": "Otheene muwurye 1 ni mupake group hug: enapakiwa mu game, enakhala mu game.",
+      "propuesta": "Otheene muwurye trago 1 ni mwaakhupaarelane: etthu enipakiwa mu othweela, enikhala mu othweela."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "equipos",
+      "indice": 128,
+      "original": "Valar Drinkghulis: muvirane teams 2, muemelane ni mupake relay ya omaliha copos. Team yoopacerya omala iwina game.",
+      "propuesta": "Valar Drinkghulis: muvirane makhuuru 2, mweemelane ni mpake corrida de estafetas ya omaliha ikopho. Nikhuuru noopacerya omala ninxintta othweela."
     }
   ],
   "siguiente": [
     "non_ios",
-    "equipos",
+    "beber",
     0
   ]
 }
