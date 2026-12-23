@@ -119,6 +119,18 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           179
         ]
+      ],
+      "retos": [
+        [
+          0,
+          251
+        ]
+      ],
+      "equipos": [
+        [
+          0,
+          113
+        ]
       ]
     },
     "non_ios": {}
@@ -746,11 +758,249 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 176,
       "original": "Coucherais-tu avec quelqu'un du même genre que toi ?",
       "propuesta": "Coucherais-tu avec quelqu'un du même sexe que toi ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_DJ.json",
+      "lista": "retos",
+      "indice": 17,
+      "original": "Danse un tango avec ----.",
+      "propuesta": "Danse la salsa avec ----."
+    },
+    {
+      "ruta": "ios/game_data_fr_DJ.json",
+      "lista": "retos",
+      "indice": 25,
+      "original": "Embrasse un joueur du même genre que toi",
+      "propuesta": "Embrasse un joueur du même sexe que toi"
+    },
+    {
+      "ruta": "ios/game_data_fr_DJ.json",
+      "lista": "retos",
+      "indice": 30,
+      "original": "Tous les autres joueurs doivent te donner une claque sur la partie du corps de leur choix ou faire un squat par joueur",
+      "propuesta": "Tous les autres joueurs doivent te donner une claque sur la partie du corps de leur choix, ou tu fais un squat par autre joueur"
+    },
+    {
+      "ruta": "ios/game_data_fr_DJ.json",
+      "lista": "retos",
+      "indice": 32,
+      "original": "Remplace ta photo de profil sur ta messagerie principale pour toute la soirée par une photo choisie par les autres",
+      "propuesta": "Remplace ta photo de profil WhatsApp pour toute la soirée par une photo choisie par les autres"
+    },
+    {
+      "ruta": "ios/game_data_fr_DJ.json",
+      "lista": "retos",
+      "indice": 37,
+      "original": "Commente « Ouf, c'est HOT » sous la première photo que tu vois en ouvrant Instagram",
+      "propuesta": "Commente « Putain, trop sexy ! » sous la première photo que tu vois en ouvrant Instagram"
+    },
+    {
+      "ruta": "ios/game_data_fr_DJ.json",
+      "lista": "retos",
+      "indice": 48,
+      "original": "Raconte l'un de tes rêves érotiques",
+      "propuesta": "Raconte un rêve où tu as eu un orgasme en dormant"
+    },
+    {
+      "ruta": "ios/game_data_fr_DJ.json",
+      "lista": "retos",
+      "indice": 56,
+      "original": "Fais un petit bisou à toutes les personnes du même genre que toi",
+      "propuesta": "Fais un petit bisou à toutes les personnes du même sexe que toi"
+    },
+    {
+      "ruta": "ios/game_data_fr_DJ.json",
+      "lista": "retos",
+      "indice": 57,
+      "original": "Fais un petit bisou à toutes les personnes d'un autre genre",
+      "propuesta": "Fais un petit bisou à toutes les personnes du sexe opposé"
+    },
+    {
+      "ruta": "ios/game_data_fr_DJ.json",
+      "lista": "retos",
+      "indice": 59,
+      "original": "Mets 5 likes à la première personne non célèbre que tu vois sur Instagram",
+      "propuesta": "Mets un « J'aime » sur 5 photos de la première personne non célèbre que tu vois sur Instagram"
+    },
+    {
+      "ruta": "ios/game_data_fr_DJ.json",
+      "lista": "retos",
+      "indice": 65,
+      "original": "Déclare ton amour dans ton premier chat privé sur ta messagerie principale, sans compter la famille ni les groupes",
+      "propuesta": "Déclare ton amour à la première personne de ta liste de conversations WhatsApp, hors famille et groupes"
+    },
+    {
+      "ruta": "ios/game_data_fr_DJ.json",
+      "lista": "retos",
+      "indice": 82,
+      "original": "Défie le joueur de ton choix à un concours de regard. Le premier qui cligne des yeux perd",
+      "propuesta": "Défie le joueur de ton choix à un concours de regards. Le premier qui cligne des yeux perd"
+    },
+    {
+      "ruta": "ios/game_data_fr_DJ.json",
+      "lista": "retos",
+      "indice": 89,
+      "original": "Pendant 2 tours, toi et la personne en face de toi devez faire les défis l'un de l'autre",
+      "propuesta": "Pendant 2 tours, toi et la personne en face de toi devez relever chacun vos deux défis"
+    },
+    {
+      "ruta": "ios/game_data_fr_DJ.json",
+      "lista": "retos",
+      "indice": 100,
+      "original": "Pendant un tour, termine toutes tes phrases par « et même quelqu'un à Obock le sait »",
+      "propuesta": "Pendant un tour, termine toutes tes phrases par « et même les Martiens le savent »"
+    },
+    {
+      "ruta": "ios/game_data_fr_DJ.json",
+      "lista": "retos",
+      "indice": 121,
+      "original": "Envoie une proposition de sexe à la troisième personne de tes chats récents",
+      "propuesta": "Envoie un message proposant de faire l'amour à la troisième personne de ta liste de conversations WhatsApp"
+    },
+    {
+      "ruta": "ios/game_data_fr_DJ.json",
+      "lista": "retos",
+      "indice": 122,
+      "original": "Envoie une demande à un compte Instagram privé choisi par les autres. Si le compte t'accepte avant la fin de la partie, choisis quelqu'un pour faire une imitation",
+      "propuesta": "Envoie une demande d'abonnement à un compte Instagram privé choisi par les autres. Si le compte t'accepte avant la fin de la partie, choisis quelqu'un pour faire une imitation"
+    },
+    {
+      "ruta": "ios/game_data_fr_DJ.json",
+      "lista": "retos",
+      "indice": 149,
+      "original": "Fais une battle de freestyle avec ----",
+      "propuesta": "Fais un duel de rap improvisé avec ----"
+    },
+    {
+      "ruta": "ios/game_data_fr_DJ.json",
+      "lista": "retos",
+      "indice": 154,
+      "original": "Prends une photo en faisant ressortir ton double menton et envoie-la à ton crush",
+      "propuesta": "Prends une photo en faisant ressortir ton double menton et envoie-la à la personne qui te plaît"
+    },
+    {
+      "ruta": "ios/game_data_fr_DJ.json",
+      "lista": "retos",
+      "indice": 170,
+      "original": "Échange ton haut avec quelqu'un d'un autre genre",
+      "propuesta": "Échange ton haut avec quelqu'un du sexe opposé"
+    },
+    {
+      "ruta": "ios/game_data_fr_DJ.json",
+      "lista": "retos",
+      "indice": 177,
+      "original": "Lance une pièce 3 fois. Enlève un vêtement à chaque fois que tu fais face",
+      "propuesta": "Lance une pièce 3 fois. Enlève un vêtement chaque fois que la pièce tombe sur face"
+    },
+    {
+      "ruta": "ios/game_data_fr_DJ.json",
+      "lista": "retos",
+      "indice": 182,
+      "original": "Appelle la personne de ton appel le plus récent",
+      "propuesta": "Appelle la dernière personne avec qui tu as eu un appel"
+    },
+    {
+      "ruta": "ios/game_data_fr_DJ.json",
+      "lista": "retos",
+      "indice": 188,
+      "original": "Envoie à quelqu'un un vocal en imitant ton meilleur orgasme",
+      "propuesta": "Envoie à quelqu'un un message vocal WhatsApp en imitant ton meilleur orgasme"
+    },
+    {
+      "ruta": "ios/game_data_fr_DJ.json",
+      "lista": "retos",
+      "indice": 191,
+      "original": "Regarde ---- dans les yeux et dites chacun votre tour vos meilleures phrases de chanteur de reggaeton. Le premier qui rit ou sèche perd",
+      "propuesta": "Regarde ---- dans les yeux et citez chacun votre tour vos meilleures paroles de rap. Le premier qui rit ou sèche perd"
+    },
+    {
+      "ruta": "ios/game_data_fr_DJ.json",
+      "lista": "retos",
+      "indice": 201,
+      "original": "Twerke contre le joueur à ta droite",
+      "propuesta": "Danse collé-serré avec le joueur à ta droite"
+    },
+    {
+      "ruta": "ios/game_data_fr_DJ.json",
+      "lista": "retos",
+      "indice": 237,
+      "original": "Termine toutes tes phrases par « bro » pendant un tour",
+      "propuesta": "Termine toutes tes phrases par « mec » pendant un tour"
+    },
+    {
+      "ruta": "ios/game_data_fr_DJ.json",
+      "lista": "equipos",
+      "indice": 4,
+      "original": "----, tu as une minute pour observer les vêtements de l'équipe adverse. Ensuite, sors pendant qu'ils préparent 6 questions sur leurs tenues. Si tu réponds juste à 3, ton équipe gagne.",
+      "propuesta": "----, tu as une minute pour observer les vêtements de l'équipe adverse. Ensuite, sors pendant qu'elle prépare 6 questions sur les tenues de ses joueurs. Si tu réponds juste à 3 d'entre elles, ton équipe gagne."
+    },
+    {
+      "ruta": "ios/game_data_fr_DJ.json",
+      "lista": "equipos",
+      "indice": 48,
+      "original": "Chaque équipe choisit un joueur qui sort de la pièce. Ensuite, chaque équipe cache 3 objets sur le corps de ses membres. Les yeux bandés, les représentants ont 2 minutes pour trouver les objets de l'autre équipe. Celui qui en trouve le plus gagne.",
+      "propuesta": "Chaque équipe choisit un joueur qui sort de la pièce. Ensuite, chaque équipe cache 3 objets sur le corps de ses membres. Les yeux bandés, les représentants ont 2 minutes pour trouver les objets de l'autre équipe. L'équipe qui en trouve le plus gagne."
+    },
+    {
+      "ruta": "ios/game_data_fr_DJ.json",
+      "lista": "equipos",
+      "indice": 49,
+      "original": "Chaque équipe choisit le joueur aux meilleures cuisses. Ils font le plus de squats possible en 20 secondes.",
+      "propuesta": "Chaque équipe choisit le joueur aux meilleures cuisses. Les deux représentants font le plus de squats possible en 20 secondes. Celui qui en fait le plus fait gagner son équipe."
+    },
+    {
+      "ruta": "ios/game_data_fr_DJ.json",
+      "lista": "equipos",
+      "indice": 69,
+      "original": "L'équipe adverse écrit 5 chansons. ----, choisis quelqu'un de ton équipe pour les fredonner en faisant « ouaf » comme un petit chien. Tu as 2 minutes pour toutes les deviner. Si tu les devines toutes, l'autre équipe perd. Sinon, la tienne perd.",
+      "propuesta": "L'équipe adverse note les titres de 5 chansons. ----, choisis quelqu'un de ton équipe pour les fredonner en faisant uniquement « ouaf » comme un petit chien. Tu as 2 minutes pour toutes les deviner. Si tu les devines toutes, l'autre équipe perd. Sinon, la tienne perd."
+    },
+    {
+      "ruta": "ios/game_data_fr_DJ.json",
+      "lista": "equipos",
+      "indice": 76,
+      "original": "Le joueur dont le téléphone a le plus de stockage occupé fait gagner son équipe.",
+      "propuesta": "Le joueur qui utilise le plus d'espace de stockage sur son téléphone fait gagner son équipe."
+    },
+    {
+      "ruta": "ios/game_data_fr_DJ.json",
+      "lista": "equipos",
+      "indice": 83,
+      "original": "La première équipe à prendre un selfie de groupe où tout le monde fait le même geste gagne.",
+      "propuesta": "La première équipe à prendre un selfie de groupe où tout le monde fait la même grimace ou le même geste gagne."
+    },
+    {
+      "ruta": "ios/game_data_fr_DJ.json",
+      "lista": "equipos",
+      "indice": 95,
+      "original": "L'équipe qui note le plus de chansons d'artistes de la Corne de l'Afrique en 30 secondes gagne.",
+      "propuesta": "L'équipe qui note le plus de titres de chansons d'artistes de la Corne de l'Afrique en 30 secondes gagne."
+    },
+    {
+      "ruta": "ios/game_data_fr_DJ.json",
+      "lista": "equipos",
+      "indice": 97,
+      "original": "L'équipe capable de chanter le plus de refrains de chansons de fête que tout le monde connaît gagne.",
+      "propuesta": "L'équipe capable de chanter ensemble le plus de refrains de chansons de fête que tout le monde connaît gagne."
+    },
+    {
+      "ruta": "ios/game_data_fr_DJ.json",
+      "lista": "equipos",
+      "indice": 99,
+      "original": "L'équipe dont les membres possèdent le plus de montres et de bagues au total gagne",
+      "propuesta": "L'équipe dont les membres possèdent le plus de montres et de bagues au total gagne."
+    },
+    {
+      "ruta": "ios/game_data_fr_DJ.json",
+      "lista": "equipos",
+      "indice": 113,
+      "original": "Relais final de mime ! Chaque équipe écrit trois animaux différents pour l'autre. À tour de rôle, chaque équipe a une minute pour les deviner. Changez de mime après chaque bonne réponse. L'équipe qui devine le plus d'animaux gagne la partie. En cas d'égalité, recommencez avec trois autres animaux.",
+      "propuesta": "Relais final de mime ! Chaque équipe note trois animaux différents pour l'autre. À tour de rôle, chaque équipe a une minute pour les deviner. Changez de personne chargée de mimer après chaque bonne réponse. L'équipe qui devine le plus d'animaux gagne la partie. En cas d'égalité, recommencez avec trois autres animaux."
     }
   ],
   "siguiente": [
     "ios",
-    "retos",
+    "yoNuncaFrases",
     0
   ]
 }
