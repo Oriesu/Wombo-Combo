@@ -234,6 +234,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           154
         ]
+      ],
+      "verdades": [
+        [
+          0,
+          180
+        ]
       ]
     }
   },
@@ -7881,11 +7887,571 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 154,
       "original": "उबलैत चाय/पानिक मग गिर रहल अछि: ओकरा नव लैपटॉप पर गिरए देब कि अपन गुप्तांग पर?",
       "propuesta": "उबलैत चायक कप खसि रहल अछि: नव लैपटॉप पर खसय कि अपन गुप्तांग पर?"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 3,
+      "original": "पछिला चुनाव मे कोन पार्टी केँ वोट देल छल?",
+      "propuesta": "पछिला चुनाव मे कोन पार्टी केँ वोट देने छलह?"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 4,
+      "original": "केकर प्रोफाइल सभसँ बेसी पीछा कर करैत छह?",
+      "propuesta": "केकर सोशल मीडिया प्रोफाइल चुपचाप सभसँ बेसी देखैत छह?"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 6,
+      "original": "की कहियो अपन नग्न फोटो भेजी अछि?",
+      "propuesta": "की कहियो अपन नग्न फोटो पठौने छह?"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 7,
+      "original": "की कहियो मौतक बहुत करीब पहुंचे हो? की भेल छल?",
+      "propuesta": "की कहियो मृत्यु केँ बहुत नजदीक सँ देखने छह? की भेल छल?"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 8,
+      "original": "की कहियो थ्रीसम केने छी? नहि केल तँ पिउ; शायद हिम्नहि आ जाय",
+      "propuesta": "की कहियो थ्रीसम कएने छह? नहि केलह तँ पीबू; ई शायद मदद करत"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 9,
+      "original": "की कहियो कामुक सपना आएल अछि? कहू",
+      "propuesta": "की कहियो कामुक सपना देखि नींद मे चरमसुख भेल अछि? पूरा कथा कहू"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 11,
+      "original": "की कहियो एक ही रात मे कई लोक संग हुकअप केने छी?",
+      "propuesta": "की कहियो एके राति मे कई लोकक संग चुम्मा-चाटी कएने छह?"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 12,
+      "original": "की कहियो रेस्तराँ कि बार सँ बिनु पैसा दे केल निकलल छह?",
+      "propuesta": "की कहियो बिल चुकौने बिनु निकलि गेल छह?"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 13,
+      "original": "की शावर मे गबैत हो?",
+      "propuesta": "की शावर मे गीत गबैत छह?"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 16,
+      "original": "तोहर पछिला सेक्स कैसा छल?",
+      "propuesta": "हालक यौन अनुभव केहन छल?"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 17,
+      "original": "कतेक लोक संग सेक्स केने छी?",
+      "propuesta": "कतेक लोक संग सेक्स कएने छह?"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 18,
+      "original": "कतेक लोक संग हुकअप केने छी?",
+      "propuesta": "कतेक लोक संग चुम्मा-चाटी कएने छह?"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 23,
+      "original": "तोँ सभ मैराथन दौड़ रहल हो: के पहिल आयत, के फेफड़ा बाहर निकाल देत, आ के धोखा करत?",
+      "propuesta": "सभ मैराथन दौड़ि रहल छी: के पहिने पहुँचत, केकर फेफड़ा बाहर आबि जायत, आ के बेईमानी करत?"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 27,
+      "original": "सभसँ खराब ठाम कोन अछि जतय हस्तमैथुन कर केने छी?",
+      "propuesta": "सभसँ खराब ठाम कोन अछि जतय हस्तमैथुन कएने छह?"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 29,
+      "original": "बचपन मे कएल गेल सभसँ पैघ बेवकूफ़ी की छल? किछु खास नहि तँ 1 घूँट पिउ!",
+      "propuesta": "बचपन मे कएल गेल सभसँ पैघ बेवकूफी की छल? किछु खास नहि तँ पीबू!"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 30,
+      "original": "सेक्स मे कोशिशक भेल सभसँ अजीब पोज़िशन कोन अछि?",
+      "propuesta": "सेक्स मे आजमाओल सभसँ अजीब पोज़िशन कोन अछि?"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 31,
+      "original": "तोहर पसंदीदा पेय की अछि?",
+      "propuesta": "तोहर पसंदीदा दारू वाला मिक्स ड्रिंक की अछि?"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 38,
+      "original": "एक दिन मे सभसँ बेसी कतेक बेर हस्तमैथुन कर केने छी?",
+      "propuesta": "एक दिन मे सभसँ बेसी कतेक बेर हस्तमैथुन कएने छह?"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 39,
+      "original": "तोहर राज खराब आदत की अछि?",
+      "propuesta": "तोहर एहन खराब लत की अछि जे केकरो नहि बतबैत छह?"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 40,
+      "original": "सभसँ असुविधाजनक ठाम कोन अछि जतय तोरा टॉयलेट करए पड़ल?",
+      "propuesta": "सभसँ असुविधाजनक ठाम कोन अछि जतय तोरा पाखाना करय पड़ल?"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 42,
+      "original": "बिस्तर मे केल भेल सभसँ घिनौना काम की अछि?",
+      "propuesta": "बिछौन पर अपन कएल सभसँ गंदा काज की अछि?"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 45,
+      "original": "तोरा संग एक रातक कीनहि कतेक अछि?",
+      "propuesta": "तोरा संग एक राति बितेबाक दाम कतेक होयत?"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 46,
+      "original": "100 साल जमल रहबाक बाद उठू तँ पहिल सवाल की पूछबह?",
+      "propuesta": "100 साल बर्फ मे जमल रहबाक बाद उठबह तँ पहिल सवाल की पूछबह?"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 48,
+      "original": "आखिरी बेर कहिया हस्तमैथुन केने रही?",
+      "propuesta": "आखिरी बेर कहिया हस्तमैथुन कएने छलह?"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 49,
+      "original": "अन्तिम बेर सेक्स कब केल?",
+      "propuesta": "आखिरी बेर कहिया सेक्स कएलह?"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 50,
+      "original": "---- केँ जीभ चुम्मा करबाक लेल तोरा कतेक पिअब पड़त?",
+      "propuesta": "---- केँ जीभ सँ चुम्मा देबाक लेल कतेक ड्रिंक पीबय पड़त?"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 52,
+      "original": "कौमार्य खोबाक बाद सभसँ लंबा कतेक समय बिनु सेक्सक रहल?",
+      "propuesta": "कौमार्य खोबाक बाद सभसँ नमहर कतेक समय बिनु सेक्सक रहलह?"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 55,
+      "original": "एक कहानी सुनाउ जे तोरा संग भेल छल... कि शायद नहि। बाकी लोक अंदाज करत सच अछि कि झूठ। पकड़ लेल गेल तँ तोँ पिबह!",
+      "propuesta": "एक कथा सुनाउ जे तोरा संग भेल छल... कि शायद नहि। बाकी लोक अंदाज करत सच अछि कि झूठ। सही अंदाज लगेलक तँ तोँ पीबू!"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 61,
+      "original": "पहली बेर सेक्स कतय केने छलहुँ?",
+      "propuesta": "पहिल बेर सेक्स कतय कएने छलह?"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 62,
+      "original": "ग्रुप तोरा एक सवाल पूछत। पूरी ईमानदारी सँ जवाब दू कि 2 घूँट पिउ",
+      "propuesta": "ग्रुप तोरा एक सवाल पूछत। पूरा ईमानदारी सँ जवाब दिअ कि 2 घूँट पीबू"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 63,
+      "original": "की आकार सच मे महत्त्व करैत अछि? किएक?",
+      "propuesta": "की आकारक सचमुच महत्व अछि? किएक?"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 64,
+      "original": "आब धरि कोशिश केल सारे नशे की चीज कहू। एक सेहो नहि तँ पिउ!",
+      "propuesta": "आब धरि जे-जे नशीला पदार्थ आजमौने छह सभक नाम कहू। एको नाम नहि कहलह तँ पीबू!"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 66,
+      "original": "तोँ खतरे मे हो आ खाली दू खेलाड़ी केँ फोन कऽ सकैत छह: के तुरंत उठाएगा आ के एक हफ्ते बाद?",
+      "propuesta": "तोँ खतरा मे छह आ दूटा खेलाड़ी केँ फोन करैत छह: के तुरन्त फोन उठाओत आ के एक हफ्ता बाद जवाब देत?"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 67,
+      "original": "की प्यार मे हो? केकरा सँ?",
+      "propuesta": "की प्यार मे छह? केकरा सँ?"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 69,
+      "original": "की कहियो एक्के लिंगक लोक केँ चुम्मा केने छी?",
+      "propuesta": "की कहियो अपन समान लिंगक लोक केँ चुम्मा कएने छह?"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 70,
+      "original": "की कहियो टॉयलेटक अलावा कहीं टॉयलेट केने छी? कतय?",
+      "propuesta": "की कहियो टॉयलेटक अलावा कतहु पाखाना कएने छह? कतय?"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 71,
+      "original": "की कहियो कोनोक गुदा चाट केने छी कि कोनो तोहर?",
+      "propuesta": "की कहियो केकरो गाँड़ चाटने छह वा केओ तोहर गाँड़ चाटने अछि?"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 72,
+      "original": "की कहियो सेक्स टॉय खरीदा अछि? कोन?",
+      "propuesta": "की कहियो सेक्स टॉय कीनने छह? कोन?"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 73,
+      "original": "की कहियो टेस्ट कि परीक्षा मे धोखा केने छी?",
+      "propuesta": "की कहियो परीक्षा मे नकल कएने छह?"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 75,
+      "original": "की नशे मे भऽ कहियो एहन किछु केल जे पर बाद मे पछतावा भेल?",
+      "propuesta": "शराबक नशा मे भऽ कहियो एहन किछु कएलह जाहि पर बाद मे पछतावा भेल?"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 77,
+      "original": "की कहियो इंटरनेट पर मिलय लोक संग डेट पर गेल हो?",
+      "propuesta": "की कहियो इंटरनेट पर चिन्हल लोक सँ वास्तविक जिनगी मे भेट कएने छह?"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 79,
+      "original": "की कहियो धोखा दे केने छी? केकरा संग?",
+      "propuesta": "की कहियो अपन पार्टनर केँ धोखा देने छह? केकरा संग?"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 81,
+      "original": "की कहियो एक्के लिंगक लोक संग सेक्स केने छी?",
+      "propuesta": "की कहियो अपन समान लिंगक लोक संग सेक्स कएने छह?"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 87,
+      "original": "की एतय कोनो लोकक बारे मे कामुक सपना आएल अछि?",
+      "propuesta": "की एतय उपस्थित कोनो लोकक बारे मे कामुक सपना देखि नींद मे चरमसुख भेल अछि?"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 89,
+      "original": "की अपन बारे मे कोनो झूठ अछि जे अक्सर बजैत हो?",
+      "propuesta": "की अपन बारे मे कोनो झूठ अछि जे तोँ अक्सर बजैत छह?"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 90,
+      "original": "की कहियो कोनो लोकक पैरक उँगली चूसे अछि?",
+      "propuesta": "की कहियो कोनो लोकक पएर चूसने छह?"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 94,
+      "original": "जँ पार्टनर तोहर सबसे घनिष्ठ दोस्त संग धोखा दे करय तँ माफ़ करबह?",
+      "propuesta": "जँ पार्टनर तोहर सभसँ घनिष्ठ दोस्त संग बेवफाई करय तँ माफ करबह?"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 106,
+      "original": "ब्राउज़र इतिहास मे मिलबाक वला सभसँ लज्जाजनक चीज की अछि?",
+      "propuesta": "तोहर ब्राउज़र हिस्ट्री मे मिलबाक वला सभसँ लज्जाजनक बात की अछि?"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 111,
+      "original": "फोन मे अन्तिम बेर की खोजने छलहुँ?",
+      "propuesta": "फोन मे आखिरी बेर की खोजने छलह?"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 113,
+      "original": "जँ पता चले बॉस तोरा पसिन करैत अछि तँ की करबह?",
+      "propuesta": "जँ पता चलय जे बॉस तोरा पर फिदा अछि तँ की करबह?"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 114,
+      "original": "जँ पता चले सामने वला पड़ोसी हर रात तोरा छिपकर देखैत अछि तँ की करबह?",
+      "propuesta": "जँ पता चलय जे सामने वला पड़ोसी हर राति तोरा नुका कऽ देखैत अछि तँ की करबह?"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 117,
+      "original": "गलती सँ नग्न फोटो क्लास कि नौकरी ग्रुप मे भेज दू आ हटाउ नहि कर सकह तँ की करबह?",
+      "propuesta": "गलती सँ नग्न फोटो क्लास वा नौकरीक ग्रुप मे पठा देबह आ मिटा नहि सकबह तँ की करबह?"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 118,
+      "original": "रात मे घर मे चोर घुसबाक आवाज सुनू तँ की करबह?",
+      "propuesta": "राति मे बिछौन पर रहिते घरक भीतर चोरी होयबाक आवाज सुनबह तँ की करबह?"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 121,
+      "original": "एक माय-बाप केँ दोसर केँ धोखा दे करैत पकड़ लिअ तँ की करबह?",
+      "propuesta": "माय-बाप मे सँ एक केँ दोसर सँ बेवफाई करैत पकड़बह तँ की करबह?"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 122,
+      "original": "कोनो तोहर सभसँ पैघ राज खोलबाक धमकी दऽ 10 लाख रुपैया मांगे तँ की करबह?",
+      "propuesta": "कोनो तोहर सभसँ पैघ राज खोलबाक धमकी दऽ 3.25 लाख भारतीय रुपैया (6 लाख नेपाली रुपैया) माँगय तँ की करबह?"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 124,
+      "original": "पता चले कि अनजाने मे अपन दूरक कजिन संग सूतू चुकल छह तँ की करबह?",
+      "propuesta": "पता चलय जे अनजाने मे अपन दोसर पीढ़ीक कजिन संग सेक्स कएने छह तँ की करबह?"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 125,
+      "original": "बहुत दूर सपना नौकरी मिलय आ ओकर लेल सभ छोड़ब पड़े तँ की करबह?",
+      "propuesta": "बहुत दूर अपन सपनाक नौकरी भेटय आ ओकर लेल सभ किछु छोड़य पड़य तँ की करबह?"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 126,
+      "original": "100 लोकक सामने स्ट्रिप करबाक लेल 5 लाख रुपैया मिलय तँ की करबह?",
+      "propuesta": "100 लोकक सामने स्ट्रिपटीज़ करबाक लेल 1.6 लाख भारतीय रुपैया (3 लाख नेपाली रुपैया) भेटय तँ की करबह?"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 129,
+      "original": "पार्टनरक माय-बापक घर पहिल बेर जाउ आ टॉयलेट जाम कर दू तँ की करबह?",
+      "propuesta": "पार्टनरक माय-बापक घर पहिल बेर जेबह आ टॉयलेट जाम कऽ देबह तँ की करबह?"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 135,
+      "original": "तोहर हिसाब सँ ---- की चुनत: हर वाक्य गाली सँ खत्म करब कि हर वाक्यक बाद डकार लेब? गलत अंदाज तँ पिउ",
+      "propuesta": "तोहर हिसाब सँ ---- की चुनत: हर वाक्य गारि सँ खत्म करब कि हर वाक्य मे डकार लेब? गलत अंदाज तँ पीबू"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 136,
+      "original": "जे काम तोँ नहि केल ओकर लेल गिरफ्तार होयब, कि जे तोँ केल ओकर लेल दोस्त केँ जेल जायबाक देब?",
+      "propuesta": "जे काज तोँ नहि कएलह ओकर लेल जेल जायब, कि जे काज तोँ कएलह ओकर लेल दोस्त केँ जेल जाय देब?"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 137,
+      "original": "एहि गेम मे कोन सवाल आयबाक सँ सभसँ बेसी डरैत हो?",
+      "propuesta": "एहि गेम मे कोन सवाल आयबाक तोरा सभसँ बेसी डर अछि?"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 144,
+      "original": "10 करोड़ रुपैया लेल पार्टनर सँ ब्रेकअप करबह?",
+      "propuesta": "3.25 करोड़ भारतीय रुपैया (6 करोड़ नेपाली रुपैया) लेल पार्टनर सँ ब्रेकअप करबह?"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 151,
+      "original": "ज़िंदगी भर खाली एक व्यंजन खानी हो तँ कोन?",
+      "propuesta": "जिनगी भर खाली एक व्यंजन खाय पड़य तँ कोन चुनबह?"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 152,
+      "original": "3 दिन द्वीप पर फंस जाउ तँ कोन खेलाड़ी केँ संग ले जेबह?",
+      "propuesta": "3 दिन एकटा सुनसान टापू पर फँसि जेबह तँ कोन खेलाड़ी केँ संग लऽ जेबह?"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 156,
+      "original": "पाँच इन्द्रिय मे सँ एक छोड़नी पड़े तँ कोन?",
+      "propuesta": "पाँच इन्द्रिय मे सँ एक छोड़य पड़य तँ कोन चुनबह?"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 158,
+      "original": "एतय कोनो एक खेलाड़ीक निप्पल चाट करब पड़े तँ केकर?",
+      "propuesta": "एतय कोनो एक खेलाड़ीक निप्पल चाटय पड़य तँ केकर?"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 159,
+      "original": "बच्चा केँ कोनो सेहो नाम दे सकह तँ की राखबह?",
+      "propuesta": "बच्चाक नाम दुनियाक कोनो जगहक नाम पर राखय पड़य तँ की राखबह?"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 161,
+      "original": "हर हुकअप लेल 100 रुपैयामिलय तँ एखन ओहि पैसा सँ की खरीद सकैत छह?",
+      "propuesta": "जतेक लोक संग चुम्मा-चाटी कएने छह, हर लोक लेल 33 भारतीय रुपैया (60 नेपाली रुपैया) भेटय तँ एखन की कीनि सकैत छह?"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 162,
+      "original": "तोहर Guinness World Record कोन चीज मे होयत?",
+      "propuesta": "तोहर गिनीज वर्ल्ड रिकॉर्ड कोन चीज मे होयत?"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 163,
+      "original": "की 30,000 रुपैया लेल तिलचट्टा खायबह? सभसँ कम कतेक चाही?",
+      "propuesta": "की 10,000 भारतीय रुपैया (18,000 नेपाली रुपैया) लेल तिलचट्टा खायबह? कतेक मे खायबह?"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 165,
+      "original": "की सेक्सक दौरान कोनो तोरा पर थूक केने छी कि तोँ कोनो पर?",
+      "propuesta": "की सेक्सक दौरान कोनो तोरा पर थूकने अछि वा तोँ केकरो पर?"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 166,
+      "original": "की कहियो स्कूल/कॉलेज सँ निकाल देल गेल हो?",
+      "propuesta": "की कहियो स्कूल सँ निकालल गेल छह?"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 167,
+      "original": "की कहियो पोर्न देखैत पकड़े गेल हो?",
+      "propuesta": "की कहियो पोर्न देखैत पकड़ल गेल छह?"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 168,
+      "original": "की कहियो अपन गुदा मे किछु डाला अछि?",
+      "propuesta": "की कहियो अपन गाँड़ मे किछु डालने छह?"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 169,
+      "original": "की कहियो एक्सक फोटो देखि हस्तमैथुन कर केने छी?",
+      "propuesta": "की कहियो एक्सक फोटो देखि हस्तमैथुन कएने छह?"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 174,
+      "original": "50 लाख रुपैया लेल ----क चेहरा टैटू कराओगे?",
+      "propuesta": "16 लाख भारतीय रुपैया (30 लाख नेपाली रुपैया) लेल अपन देह पर ----क चेहराक टैटू बनबायबह?"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 175,
+      "original": "50,000 रुपैया लेल अनजानक वीर्य निगलबह? सभसँ कम कतेक मे?",
+      "propuesta": "16,000 भारतीय रुपैया (30,000 नेपाली रुपैया) लेल अनजान लोकक वीर्य निगलबह? कतेक मे?"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 177,
+      "original": "की एक्के लिंगक लोक संग सेक्स करबह?",
+      "propuesta": "की अपन समान लिंगक लोक संग सेक्स करबह?"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "verdades",
+      "indice": 179,
+      "original": "तोँ सभ पार्टी जा रहल हो: के पहिने सोएत, केकरा शराबक जहर चढ़त आ के मेजबान संग सोएत?",
+      "propuesta": "सभ पार्टी जा रहल छी: के पहिने सूति जायत, के शराब पीबि कोमा मे चलि जायत आ के पार्टी देनिहार संग सेक्स करत?"
     }
   ],
   "siguiente": [
     "non_ios",
-    "verdades",
+    "retos",
     0
   ]
 }
