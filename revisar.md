@@ -148,7 +148,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          239
+          251
         ]
       ]
     },
@@ -2009,12 +2009,40 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 238,
       "original": "ಕೈ ಬಳಸದೆ ನಾಲಿಗೆನಿಂದ ಮೂಗು ಮುಟ್ಟಲು 8 ಸೆಕೆಂಡ್",
       "propuesta": "ಕೈ ಬಳಸದೆ ನಾಲಿಗೆಯಿಂದ ಮೂಗು ಮುಟ್ಟಲು 8 ಸೆಕೆಂಡ್ ಸಮಯವಿದೆ"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "retos",
+      "indice": 245,
+      "original": "ನೀನು ಮತ್ತು ---- 30 ಸೆಕೆಂಡ್ ಅಬ್ಸ್ ವ್ಯಾಯಾಮ ಮಾಡಿ. ವಿಜೇತ ಸೋತವನುಗೆ ಚಾಲೆಂಜ್ ಕೊಡಲಿ",
+      "propuesta": "ನೀನು ಮತ್ತು ---- 30 ಸೆಕೆಂಡ್ ಅಬ್ಸ್ ವ್ಯಾಯಾಮ ಮಾಡಿ. ಗೆದ್ದವರು ಸೋತವರಿಗೆ ಚಾಲೆಂಜ್ ಕೊಡಲಿ"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "retos",
+      "indice": 248,
+      "original": "ನೆಲ ಮೇಲೆ ಮಲಗಿ ಉಳಿದವರಿಗೆ ನಿನ್ನ ಮೇಲೆ/ದಾಟಿ ನಡೆಯಲು ಬಿಡು",
+      "propuesta": "ನೆಲದ ಮೇಲೆ ಮಲಗು. ಉಳಿದ ಆಟಗಾರರು ನಿನ್ನನ್ನು ದಾಟಿಕೊಂಡು ಹೋಗಬೇಕು"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "retos",
+      "indice": 249,
+      "original": "ಯಾರ ಜೊತೆ ಬೇಕಾದರೂ 5 ನಿಮಿಷಗಳು ಒಬ್ಬರೇ ಇರಿ—ಅಥವಾ ಎಷ್ಟು ಸಮಯ ಬೇಕೋ ಅಷ್ಟು",
+      "propuesta": "ನಿನಗೆ ಬೇಕಾದವರ ಜೊತೆ 5 ನಿಮಿಷ ಒಬ್ಬರೇ ಇರಿ (ಅಥವಾ ಎಷ್ಟು ಸಮಯ ಬೇಕೋ ಅಷ್ಟು)"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "retos",
+      "indice": 250,
+      "original": "ಗ್ರೂಪ್ ಆಯ್ಕೆ ಮಾಡುವ ವ್ಯಕ್ತಿ ಜೊತೆ 5 ನಿಮಿಷಗಳು ಒಬ್ಬರೇ ಇರು",
+      "propuesta": "ಗ್ರೂಪ್ ಆಯ್ಕೆ ಮಾಡುವ ವ್ಯಕ್ತಿ ಜೊತೆ 5 ನಿಮಿಷ ಒಬ್ಬರೇ ಇರು"
     }
   ],
   "siguiente": [
     "ios",
-    "retos",
-    240
+    "equipos",
+    0
   ]
 }
 <!-- AUDIT-END -->
