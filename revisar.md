@@ -99,7 +99,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          329
+          413
         ]
       ]
     },
@@ -399,12 +399,75 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 327,
       "original": "Nevezz meg 3 barátot, aki biztosan nem bírná reggel 7-ig.",
       "propuesta": "Nevezz meg 3 barátot, aki biztosan nem bírna reggel 7-ig bulizni."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 332,
+      "original": "Nevezz meg 3 appot, amit automatikusan megnyitsz ébredés után.",
+      "propuesta": "Nevezz meg 3 alkalmazást, amit automatikusan megnyitsz ébredés után."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 337,
+      "original": "Mondj 3 dolgot, amit realitynézésből tanulhatsz.",
+      "propuesta": "Mondj 3 dolgot, amit a valóságshow-k nézéséből tanulhatsz."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 344,
+      "original": "Mondj 3 dolgot, amit tennél, ha egy napra a másik nem testében lennél.",
+      "propuesta": "Mondj 3 dolgot, amit tennél, ha az ellenkező nem tagja lennél."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 354,
+      "original": "Mondj 3 dolgot, amitől azt gondolod, toxikus kapcsolatban vagy.",
+      "propuesta": "Mondj 3 dolgot, amitől azt gondolod, mérgező kapcsolatban vagy."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 373,
+      "original": "Mondj 3 országot, ahol az átlagos péniszméret állítólag nagyobb.",
+      "propuesta": "Mondj 3 országot, ahol a pénisz átlagos mérete állítólag meghaladja a világátlagot."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 378,
+      "original": "Mondj 3 RTL-es műsort, amit nem neveznél trash tévének.",
+      "propuesta": "Mondj 3 valóságshow-t, amiről megvédenéd, hogy nem gagyi műsor."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 390,
+      "original": "Mondj 3 reakciót arra, ha valaki csak szex után közli, hogy chlamydiája van.",
+      "propuesta": "Mondj 3 reakciót arra, ha valaki csak szex után közli, hogy klamídiája van."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 391,
+      "original": "Nevezz meg 3 magyar királyt.",
+      "propuesta": "Nevezz meg 3 különböző országban uralkodó királyt vagy királynőt."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 410,
+      "original": "Nevezd meg a 3 legerősebb fizikai adottságodat.",
+      "propuesta": "Nevezd meg 3 legvonzóbb külső tulajdonságodat."
     }
   ],
   "siguiente": [
     "ios",
-    "challenges123",
-    330
+    "quienMasProbableFrases",
+    0
   ]
 }
 <!-- AUDIT-END -->
