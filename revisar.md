@@ -94,14 +94,175 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     "ios/game_data_en_world.json": "bb566390b17bfa36ef9209cd6749656d570ad802"
   },
   "revisado": {
-    "ios": {},
+    "ios": {
+      "frikiQuestions": [
+        [
+          0,
+          21
+        ]
+      ],
+      "challenges123": [
+        [
+          0,
+          139
+        ]
+      ]
+    },
     "non_ios": {}
   },
-  "cambios": [],
+  "cambios": [
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "frikiQuestions",
+      "indice": 1,
+      "original": "A turno, dite capitali d'Europa.",
+      "propuesta": "A turno, dite capitali d'Europa"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "frikiQuestions",
+      "indice": 4,
+      "original": "A turno, dite effetti di una bella sbronza o dei postumi",
+      "propuesta": "A turno, dite effetti di una bella sbronza o dei postumi della sbornia"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "frikiQuestions",
+      "indice": 14,
+      "original": "A turno, dite paesi del Sud America.",
+      "propuesta": "A turno, dite Paesi del Sud America"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "frikiQuestions",
+      "indice": 15,
+      "original": "A turno, dite paesi in ordine alfabetico.",
+      "propuesta": "A turno, dite Paesi in ordine alfabetico"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "frikiQuestions",
+      "indice": 19,
+      "original": "A turno, dite modi diversi per dire 'bere'. Vale anche lo slang",
+      "propuesta": "A turno, dite modi diversi per dire 'bere'. Vale anche il gergo"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "challenges123",
+      "indice": 6,
+      "original": "Di' 3 amici con cui potresti guardare porno",
+      "propuesta": "Di' 3 amici con cui potresti guardare un porno"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "challenges123",
+      "indice": 17,
+      "original": "Di' 3 cose più false dei concorsi per smartphone su Instagram.",
+      "propuesta": "Di' 3 cose più false dei concorsi che promettono smartphone gratis su Instagram"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "challenges123",
+      "indice": 25,
+      "original": "Di' 3 cose che dici quando scendi e senti odore di pesce.",
+      "propuesta": "Di' 3 cose che dici quando scendi per fare sesso orale e senti odore di pesce"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "challenges123",
+      "indice": 32,
+      "original": "Di' 3 cose che faresti dopo aver preso troppo Viagra e poi ti annullano l'appuntamento",
+      "propuesta": "Di' 3 cose che faresti se, dopo aver preso troppo Viagra, la persona con cui hai un appuntamento lo annullasse"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "challenges123",
+      "indice": 39,
+      "original": "Di' 3 cose che non dovresti dire durante un threesome",
+      "propuesta": "Di' 3 cose che non dovresti dire durante un rapporto a tre"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "challenges123",
+      "indice": 51,
+      "original": "Di' 3 cose che possono andare storte durante una diretta hot",
+      "propuesta": "Di' 3 cose che possono andare storte durante una diretta sulle fantasie sessuali"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "challenges123",
+      "indice": 56,
+      "original": "Di' 3 cose che puoi dire in un Uber e a letto",
+      "propuesta": "Di' 3 cose che puoi dire in un taxi e a letto"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "challenges123",
+      "indice": 60,
+      "original": "Di' 3 cose che ti farebbero mettere in dubbio la tua sessualità",
+      "propuesta": "Di' 3 cose che ti farebbero mettere in dubbio il tuo orientamento sessuale"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "challenges123",
+      "indice": 74,
+      "original": "Di' 3 modi per creare una coda di 100 km sul Grande Raccordo Anulare di Roma.",
+      "propuesta": "Di' 3 modi per creare una coda di 100 km su un'autostrada trafficata"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "challenges123",
+      "indice": 75,
+      "original": "Di' 3 modi per continuare a rimandare qualcuno senza dirgli direttamente di no",
+      "propuesta": "Di' 3 modi per continuare a dare buca a qualcuno senza dirgli direttamente di no"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "challenges123",
+      "indice": 97,
+      "original": "Di' 3 cose che potrebbe dire un barman mentre serve una birra",
+      "propuesta": "Di' 3 frasi tipiche di chi ci prova con tutti"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "challenges123",
+      "indice": 99,
+      "original": "Di' 3 frasi che funzionano sia a un colloquio di lavoro sia a una festa di sex toy",
+      "propuesta": "Di' 3 frasi che funzionano sia a un colloquio di lavoro sia a una festa a tema giocattoli erotici"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "challenges123",
+      "indice": 105,
+      "original": "Di' 3 posti dove pensi di mettere le tue parti intime stasera",
+      "propuesta": "Di' 3 posti dove infilerai il cazzo stasera"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "challenges123",
+      "indice": 126,
+      "original": "Di' 3 motivi per partecipare a un dating show",
+      "propuesta": "Di' 3 motivi per partecipare a un programma televisivo di incontri"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "challenges123",
+      "indice": 129,
+      "original": "Di' 3 motivi per uscire con una persona di 85 anni",
+      "propuesta": "Di' 3 motivi per uscire con un uomo di 85 anni"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "challenges123",
+      "indice": 136,
+      "original": "Di' 3 persone che dovrebbero andare in Turchia a farsi un trapianto di capelli",
+      "propuesta": "Di' 3 persone che avrebbero proprio bisogno di un trapianto di capelli"
+    }
+  ],
   "siguiente": [
     "ios",
-    "frikiQuestions",
-    0
+    "challenges123",
+    140
   ]
 }
 <!-- AUDIT-END -->
