@@ -3210,6 +3210,34 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 278,
       "original": "Ginger ale",
       "propuesta": "Gaseosa de jengibre"
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "retos",
+      "indice": 237,
+      "original": "Termina todas las frases con 'picha' durante una ronda",
+      "propuesta": "Termina todas las frases con 'pana' durante una ronda"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "retos",
+      "indice": 267,
+      "original": "Termina todas las frases con 'bro' durante una ronda. Si se te olvida, tomas",
+      "propuesta": "Termina todas las frases con 'pana' durante una ronda. Si se te olvida, tomas"
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 413,
+      "original": "Yo nunca he revisado tres veces el nombre antes de mandar una transferencia móvil por miedo a financiar a un desconocido.",
+      "propuesta": "Yo nunca he revisado tres veces el nombre antes de mandar una transferencia móvil por miedo a enviarle el dinero a un desconocido."
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 413,
+      "original": "Yo nunca he revisado tres veces el nombre antes de mandar una transferencia móvil por miedo a financiar a un desconocido.",
+      "propuesta": "Yo nunca he revisado tres veces el nombre antes de mandar una transferencia móvil por miedo a enviarle el dinero a un desconocido."
     }
   ],
   "siguiente": null
