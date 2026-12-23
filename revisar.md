@@ -227,7 +227,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          65
+          125
         ]
       ]
     }
@@ -11061,12 +11061,117 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 61,
       "original": "Ji hevalên xwe re masterclass-ek bide ku klîtorîs çawa tê dîtin",
       "propuesta": "Ji hevalên xwe re dersekî pisporane bide ku klîtorîs çawa tê dîtin"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 71,
+      "original": "Ji yekem kesê ne-navdar ku li tora civakî derdikeve re 5 like bide yan 3 qurt vexwe",
+      "propuesta": "Ji yekem kesê ne-navdar ku li Instagramê derdikeve re 5 like bide yan 3 qurt vexwe"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 75,
+      "original": "Peyva 'kayak' paşverû spell bike. Heke nekare, qedehek mezin av vexwe; heke bikarî, 3 qurt vexwe",
+      "propuesta": "Peyva 'kayak' paşverû tîp bi tîp bibêje. Heke nikaribî, qedeheke mezin av vexwe; heke bikaribî, 3 qurt vexwe"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 77,
+      "original": "Ji chat-a yekem a messengerê xwe re evîna xwe îlan bike (ne xizm û ne grup) yan 4 qurt vexwe",
+      "propuesta": "Ji yekem sohbetê di WhatsAppa xwe de re evîna xwe îlan bike (ne xizm û ne kom) yan 4 qurt vexwe"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 78,
+      "original": "Bihêle ---- destê xwe têxe qedeha te yan 4 qurt vexwe",
+      "propuesta": "Bihêle ---- destê xwe têxe qedeha te an tu 4 qurt vexwe"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 79,
+      "original": "Bihêle ---- storyek li hesabê tora civakî ya te bike. Heta dawiyê nehêle jê bibe",
+      "propuesta": "Bihêle ---- storyeke li Instagramê ya te bike. Heta dawîya lîstikê wê jê nebe"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 84,
+      "original": "Bihêle bi lipstick peyvek li eniya te binivîsin û heta dawiyê bihêle yan 4 qurt vexwe",
+      "propuesta": "Bihêle bi boyaxa lêvan peyvekê li eniya te binivîsin û heta dawîya lîstikê bihêle yan 4 qurt vexwe"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 86,
+      "original": "Bihêle lîstikvanek makeupa te çawa bixwaze bike",
+      "propuesta": "Bihêle lîstikvanek rûyê te çawa bixwaze bixemilîne"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 88,
+      "original": "Bihêle lîstikvanên din te mest bikin, tu jî wek pisîk mîyaw û purr bike yan 3 qurt vexwe",
+      "propuesta": "Bihêle lîstikvanên din te bigirin dest, tu jî wek pisîkê mîyaw bike û bi dengê nerm bixurxurî yan 3 qurt vexwe"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 90,
+      "original": "Navê xwe paşverû spell bike. Heke şaş bikî, vexwe",
+      "propuesta": "Navê xwe paşverû tîp bi tîp bibêje. Heke şaş bikî, vexwe"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 95,
+      "original": "Kîjan lîstikvan bixwazî meydan bide; li çavên hev binêrin. Yê yekem ku çav bipirçikîne 3 qurt vedixwe",
+      "propuesta": "Kîjan lîstikvan bixwazî meydan bide; li çavên hev binêrin. Yê yekem ku çavê xwe bilivîne 3 qurt vedixwe"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 98,
+      "original": "Ji bo her tîpa alfabeyê welatek bibêje. Ji bo her tîpa ku nikarî, 1 qurt vexwe",
+      "propuesta": "Ji bo her tîpa alfabeyê welatek bibêje ku bi wê tîpê dest pê dike. Ji bo her tîpa ku nikarî, 1 qurt vexwe"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 99,
+      "original": "Lîstikvanek ku bixwazî xêz bike! Heke kes nas neke, tu vedixwî; heke nas bikin, ew lîstikvan vedixwe",
+      "propuesta": "Lîstikvanekî ku bixwazî xêz bike! Heke kes nas neke, tu vedixwî; heke nas bikin, lîstikvanê ku te xêz kiriye vedixwe"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 105,
+      "original": "Di 2 dorên pêş de her tişt bi slow motion bike yan 3 qurt vexwe",
+      "propuesta": "Di 2 dorên pêş de her tişt bi tevgerên hêdî bike yan 3 qurt vexwe"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 108,
+      "original": "Di yek dorê de tu casterê lîstikê yî; divê her tişt ku diqewime wek komentator bibêjî yan 2 qurt vexwe",
+      "propuesta": "Di yek dorê de tu komentatorê lîstikê yî; divê her tişt ku diqewime vegêjî yan 2 qurt vexwe"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 125,
+      "original": "Lîstikvanên din ji 2 heta #### tiştên li ser hev têne danîn hilbijêrin û tu divê tenê bi devê ji wan kulek çêkî. Heke têk biçî, vexwe",
+      "propuesta": "Lîstikvanên din ji 2 heta #### tiştên li ser hev têne danîn hilbijêrin û tu divê tenê bi devê ji wan bircekê çêkî. Heke têk biçî, vexwe"
     }
   ],
   "siguiente": [
     "non_ios",
     "retos",
-    66
+    126
   ]
 }
 <!-- AUDIT-END -->
