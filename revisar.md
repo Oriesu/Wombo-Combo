@@ -135,7 +135,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          299
+          399
         ]
       ]
     },
@@ -1317,12 +1317,96 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 285,
       "original": "Én még soha nem szólítottam „anyának” egy tanárnőt.",
       "propuesta": "Én még soha nem hívtam szextelefonszámot."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 305,
+      "original": "Én még soha nem hazudtam ebben az „Én még soha” játékban.",
+      "propuesta": "Én még soha nem hazudtam az „Én még soha” mostani körében."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 308,
+      "original": "Én még soha nem hazudtam arról, hány emberrel kavartam.",
+      "propuesta": "Én még soha nem hazudtam arról, hány emberrel csókolóztam."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 315,
+      "original": "Én még soha nem dugtam be vagy kaptam ujjal a végbelembe szex közben.",
+      "propuesta": "Én még soha nem dugtam ujjat más fenekébe, és az enyémbe sem dugtak szex közben."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 319,
+      "original": "Nekem még soha nem kellett másnak elmondania, kivel kavartam, mert nem emlékeztem.",
+      "propuesta": "Soha nem kellett másnak emlékeztetnie arra, hogy kivel csókolóztam, mert elfelejtettem."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 320,
+      "original": "Soha nem éreztem az étel szagát, hogy eldöntsem, szabad-e még enni.",
+      "propuesta": "Soha nem szagolgattam ételt, hogy eldöntsem, ehető-e még."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 334,
+      "original": "Én még soha nem vesztettem el az álmomat egy horrorfilm miatt.",
+      "propuesta": "Én még soha nem maradtam ébren egy horrorfilm miatt."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 341,
+      "original": "Én még soha nem gondoltam szexromboló dolgokra azért, hogy később menjek el.",
+      "propuesta": "Én még soha nem gondoltam lohasztó dolgokra azért, hogy később menjek el."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 353,
+      "original": "Én még soha nem veszítettem 40 000 forintnál többet kaszinóban.",
+      "propuesta": "Én még soha nem veszítettem 34 000 forintnál többet kaszinóban."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 362,
+      "original": "Én még soha nem próbáltam fistinget.",
+      "propuesta": "Én még soha nem próbáltam ököllel való behatolást."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 370,
+      "original": "Én még soha nem szexeltem mezőn.",
+      "propuesta": "Én még soha nem szexeltem vidéken."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 375,
+      "original": "Soha nem adtam kölcsön pénzt úgy, hogy valószínűleg soha többé nem fogom látni.",
+      "propuesta": "Soha nem adtam kölcsön pénzt úgy, hogy arra gondoltam, valószínűleg sosem kapom vissza."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 376,
+      "original": "Én még soha nem teszteltem, milyen mélyre tudok lenyelni valamit.",
+      "propuesta": "Én még soha nem próbálgattam, milyen mélyre tudok valamit a torkomba venni."
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    300
+    400
   ]
 }
 <!-- AUDIT-END -->
