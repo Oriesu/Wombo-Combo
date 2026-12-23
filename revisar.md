@@ -2356,7 +2356,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "quienMasProbableFrases",
       "indice": 1,
       "original": "Ame kae nàbu be woate ŋu axɔ adzoe wu?",
-      "propuesta": "Ame kae nàbu be woate ŋu abɔ abdu asi le eŋu?"
+      "propuesta": "Ame kae nàbu be woate ŋu awɔ afɔku ɖe eŋu eye woakplɔe ayi teƒe aɖe le sesẽ me?"
     },
     {
       "ruta": "ios/game_data_ee.json",
@@ -2370,7 +2370,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "quienMasProbableFrases",
       "indice": 3,
       "original": "Ame kae mèmalɔ̃ be nàtsɔ akpe ɖe pretend robbery me o?",
-      "propuesta": "Ame kae màtsɔ ade afi fiƒoƑo si nàbu be nàwɔ me o?"
+      "propuesta": "Ame kae màtsɔ ade afi fiƒi aɖe si nàbu be nàwɔ me o?"
     },
     {
       "ruta": "ios/game_data_ee.json",
@@ -2482,7 +2482,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "quienMasProbableFrases",
       "indice": 22,
       "original": "Ame kae nàbu be awɔ nublanui elabena eƒe partner meli egbɔ o?",
-      "propuesta": "Ame kae nàbu be ve wò be eƒe lɔlɔ̃tɔ meli egbɔ o?"
+      "propuesta": "Ame kae nàbu be eƒe lɔlɔ̃tɔ ƒe nɔnɔmeme hiãa e vevie?"
     },
     {
       "ruta": "ios/game_data_ee.json",
