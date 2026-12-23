@@ -3414,3 +3414,8 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 ### Macedonio (`mk`)
 
 - Revisar `сè`, `нè` (la è latina intrusa en texto cirílico) y usar `сѐ`, `нѐ`. Distinguir de las siglas y caracteres legítimos en marcas, unidades y préstamos asentados: `strip poker`, `golden shower`, `sugar baby`, `BDSM`, `°C`, `Instagram`, etc. No sustituir automáticamente anglicismos de uso juvenil por perífrasis formales.
+
+### Malayalam (`ml`): interferencia de traducción automática
+
+- `ചുറ്റിക്കുക the കുപ്പി`, `I പ്രേമം നീ`, `ജന്മദിനംs`: intrusiones inglesas y plural inglés adherido. Sustituir por formulación natural, no por eliminación automática de todo préstamo.
+- `ഉത്തേജിപ്പിക്കുക ഓൺ`, `സ്വയംഭോഗം ചെയ്യുക ചെയ്യുക`, `കത്ത്-ന്` (cuando significa letra), `കണ്ണട` cuando el objeto es vaso y no gafas: calcos o selección semántica equivocada. Revisar por contexto; no marcar préstamos juveniles asentados ni nombres propios.
