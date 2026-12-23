@@ -164,6 +164,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           133
         ]
+      ],
+      "preferencias": [
+        [
+          0,
+          79
+        ]
       ]
     },
     "non_ios": {}
@@ -2247,12 +2253,278 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 131,
       "original": "Jumaa de ka teli ka taa club la ka danse ke siñaa si?",
       "propuesta": "Jumaa de ka teli ka taa disco la ka doŋ siñaa si?"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "preferencias",
+      "indice": 0,
+      "original": "I b'a fe ka douche nene ke sanji tuma saba kono walima i ka kanuya nata moo saba ka i bali?",
+      "propuesta": "I b'a fe ka i ko ni ji sumalen ye nene tuma saba kono walima i ka kanuya nata moo saba ka i bali?"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "preferencias",
+      "indice": 2,
+      "original": "I b'a fe ka shot min moo koni kono min be kunsigi la walima ka moo min ñin te a la sumbu ni nen ye?",
+      "propuesta": "I b'a fe ka dolo koppomisen min moo baatiriroo kono min be siigolu la walima ka moo min ñin te a la sumbu ni neŋo ye?"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "preferencias",
+      "indice": 9,
+      "original": "I b'a fe ka orgasme soto ni moo ko « I be taa min? » o siñaa walima ka foono i yere kan ni hit doo bora min be bee loŋ?",
+      "propuesta": "I b'a fe ka orgasme soto ni moo ko « I be taa min? » o siñaa walima ka foono i yere kan ni Aya Nakamura donkiloo bora?"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "preferencias",
+      "indice": 10,
+      "original": "I b'a fe ka hakili ko i partner be i tromper ni o te tiñe ye walima a ka i tromper tiñe na nka i kana a loŋ abada?",
+      "propuesta": "I b'a fe ka hakili ko i kanuntee be i janfaa ni o te tiñe ye walima a ka i janfaa tiñe na nka i kana a loŋ abada?"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "preferencias",
+      "indice": 11,
+      "original": "I b'a fe ka i ex ka photo koro doo liker accident la walima ka nude doo ci baara group kono accident la?",
+      "propuesta": "I b'a fe ka i ex ka foto koro doo liker ni i ma a fe walima ka i fari bolen foto ci baara ka WhatsApp group kono ni i ma a fe?"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "preferencias",
+      "indice": 18,
+      "original": "I b'a fe ka Coupe du monde finale penalty labaŋ file walima ka baara ke ka denmisenlu fo ko u ka personnage kanulen te tiñe na?",
+      "propuesta": "I b'a fe ka Coupe du monde finale penalty labaŋ fili walima ka baara ke ka denmisenlu fo ko Papa Noël mu u baa ni u faa le ti?"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "preferencias",
+      "indice": 19,
+      "original": "I b'a fe ka sex ke waati o waati ni moo o moo i b'a fe walima ka feŋ o feŋ san waati o waati?",
+      "propuesta": "I b'a fe ka same waati o waati ni moo o moo i b'a fe walima ka feŋ o feŋ san waati o waati?"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "preferencias",
+      "indice": 20,
+      "original": "I b'a fe ka wari belebele soto walima ka i teri ñuma ye wari min soto a siñaa mugan soto?",
+      "propuesta": "I b'a fe ka 1.650.000 GMD / 300.000.000 GNF soto walima i teri ñuma ka 33.000.000 GMD / 6.000.000.000 GNF soto?"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "preferencias",
+      "indice": 21,
+      "original": "I b'a fe ka loto gagner walima ka i jugu ñaa i ka wari bee tunun?",
+      "propuesta": "I b'a fe ka loteriwo se walima i jugu belebele ka a kodoo bee tunun?"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "preferencias",
+      "indice": 25,
+      "original": "I b'a fe ka se ka sex ke ni da doroŋ ye walima ni bolo doroŋ ye?",
+      "propuesta": "I b'a fe ka se ka same ni da doroŋ ye walima ni bolo doroŋ ye?"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "preferencias",
+      "indice": 33,
+      "original": "I b'a fe ka pisser da fe walima ka dumuni ke anus fe?",
+      "propuesta": "I b'a fe ka suwo ke i da fe walima ka domo i juudaa fe?"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "preferencias",
+      "indice": 34,
+      "original": "I b'a fe ka raisin pisser walima ananas bo boli la?",
+      "propuesta": "I b'a fe ka raisin bo i ka suwo la walima ananas bo i buu la?"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "preferencias",
+      "indice": 35,
+      "original": "I b'a fe ka pisser i yere kan ni i negera walima ka boli ke i yere kan ni i siranna?",
+      "propuesta": "I b'a fe ka suwo ke i yere kaŋ ni i jeleta walima ka i buu i yere kaŋ ni i silata?"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "preferencias",
+      "indice": 37,
+      "original": "I b'a fe ka sa virgin ye walima ka sa tile kiliŋ i sex foloo koola ka loŋ ko i tun ye feŋ belebele doo bila i ñenamaya bee?",
+      "propuesta": "I b'a fe ka sa ni i ma deli ka same walima ka sa tile kiliŋ same foloo koola ka loŋ ko i ye i ñenamaya bee to fu la?"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "preferencias",
+      "indice": 39,
+      "original": "I b'a fe ka bange nafolotigi ye ka bee tunun san 50 la walima ka bange faantan ye ka loto gagner san 50 la?",
+      "propuesta": "I b'a fe ka bange nafolotigi ye ka bee tunun san 50 la walima ka bange faantan ye ka loteriwo se san 50 la?"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "preferencias",
+      "indice": 42,
+      "original": "I b'a fe kana fini yelema kalo kiliŋ walima kana douche ke kalo kiliŋ?",
+      "propuesta": "I b'a fe kana fini yelema kalo kiliŋ walima kana i ko kalo kiliŋ?"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "preferencias",
+      "indice": 44,
+      "original": "I b'a fe kana se ka i numasenlu goro walima ka Nazi salu ke tuma bee?",
+      "propuesta": "I b'a fe kana se ka i sumbolu goro walima ka Nazi salute ke tuma bee?"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "preferencias",
+      "indice": 48,
+      "original": "I b'a fe kana dolo min abada walima ka se baara entretien bee ma saouler?",
+      "propuesta": "I b'a fe kana dolo min abada walima ka se baara entretien bee ma caakiriŋ?"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "preferencias",
+      "indice": 53,
+      "original": "Would you rather sleep eight hours in just ten minutes but wake up screaming 'I'm a toaster!' for another thirty minutes, or never need to sleep but have to stand motionless like a mannequin for two hours every day?",
+      "propuesta": "I b'a fe ka sinoo lere seyiŋ ke miniti taŋ doroŋ kono, nka ka wuli ka peren « N mu tostadeeroo le ti! » miniti taŋ saba, walima sinoo mako kana i la abada nka tile bee i ka to i ma maga lere fila i ko mannequin?"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "preferencias",
+      "indice": 54,
+      "original": "Would you rather turn invisible whenever you want but your clothes remain visible, or walk through walls but trigger an alarm every time?",
+      "propuesta": "I b'a fe ka dogo ñaa la waati o waati i b'a fe nka i ka finoolu ka to moolu ñaa na, walima ka teme banku daŋolu kono nka alarme ka mankan bo tuma bee?"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "preferencias",
+      "indice": 55,
+      "original": "Would you rather rewind time five minutes once a day but be chased by a hen for the next 24 hours, or stop time for five minutes a day but lose all your body hair when you do?",
+      "propuesta": "I b'a fe ka waati segin miniti luulu tile bee siñaa kiliŋ, nka sii soo ka i noo bila lere 24, walima ka waati lajo miniti luulu tile bee nka i fari siigolu bee ka bo?"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "preferencias",
+      "indice": 56,
+      "original": "Would you rather be able to fly, but only at walking speed, or teleport anywhere but always arrive dressed as a chicken?",
+      "propuesta": "I b'a fe ka pan i ko moo taama teliya doroŋ, walima ka taa yoro o yoro joona kosebe nka i ka se tuma bee soosoo fini donnen?"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "preferencias",
+      "indice": 57,
+      "original": "Would you rather have circus music play every time you enter a room, or have everyone applaud with relief every time you leave?",
+      "propuesta": "I b'a fe cirque donkiloo ka bo ni i donna buŋo kono o siñaa, walima moo bee ka bulu fo ni i funtita u dusu diyaata?"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "preferencias",
+      "indice": 58,
+      "original": "Would you rather have your pants fall down whenever you sneeze, or scream like a goat whenever you yawn?",
+      "propuesta": "I b'a fe i pantalonoo ka bo ni i tisera, walima i ka peren i ko baa ni i daa wulita sinoo la?"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "preferencias",
+      "indice": 59,
+      "original": "I b'a fe ka claque belebele soto moo min ka surun i na fe ni i ka team nationale but doo donna, walima ka sigi diñe doo la min na Messi be Portugal fe niŋ Cristiano Ronaldo Argentina fe?",
+      "propuesta": "I b'a fe ka claque belebele soto moo min ka surun i na fe ni i ka équipe nationale but doo donna, walima ka sigi diñe doo la min na Sadio Mané bange Côte d'Ivoire la ni Sénégal ma Coupe d'Afrique 2021 soto?"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "preferencias",
+      "indice": 60,
+      "original": "I b'a fe i ka message bee ka copie taa i partner ma automatique walima i tile fate ka bo hamster doo bolo min be ke tile ka ñi walima ka jugu?",
+      "propuesta": "I b'a fe i ka WhatsApp kuma bee ka copie taa i kanuntee ma automatique walima i tile fate ka bo hamster doo bolo min be ke tile ka ñi walima ka jugu?"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "preferencias",
+      "indice": 62,
+      "original": "I b'a fe ka taa kuma i boss fe ni a taara toilet o siñaa walima ka a couche yelema sumo kelelu koola?",
+      "propuesta": "I b'a fe ka taa kuma i kuntii fe ni a taara kabinee o siñaa walima ka a couche yelema sumo kelelu koola?"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "preferencias",
+      "indice": 63,
+      "original": "I b'a fe ka san kiliŋ kono voice message doroŋ soto minnu ka jan ka teme minit 10 walima ka i ex ni a partner kura photo ye dogokun bee?",
+      "propuesta": "I b'a fe ka san kiliŋ kono audio doroŋ soto minnu ka jan ka teme minit 10 walima ka i ex ni a kanuntee kura foto je dogokun bee?"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "preferencias",
+      "indice": 67,
+      "original": "I b'a fe rumeur ka bo ko i naloma kosebe walima ko i ka jugu sinoo yoro la?",
+      "propuesta": "I b'a fe rumeur ka bo ko i naloma kosebe walima ko i be same ka jugu?"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "preferencias",
+      "indice": 69,
+      "original": "I b'a fe ka file walima voie sumalen de sugandi tuma bee walima ka toilet soto a donnan ka da ni i mako be a la o siñaa?",
+      "propuesta": "I b'a fe ka file walima voie sumalen de sugandi tuma bee walima ka kabinee soto a donnan ka da ni i mako be a la o siñaa?"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "preferencias",
+      "indice": 70,
+      "original": "I b'a fe ka ji doroŋ min walima i ka minni bee kono urines goutte kiliŋ ka ke tuma bee?",
+      "propuesta": "I b'a fe ka ji doroŋ min walima i ka minni bee kono suwo goutte kiliŋ ka ke tuma bee?"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "preferencias",
+      "indice": 72,
+      "original": "I b'a fe moo ka pisser i kan walima ka foono i kan?",
+      "propuesta": "I b'a fe moo ka suwo ke i kaŋ walima ka foono i kaŋ?"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "preferencias",
+      "indice": 73,
+      "original": "I b'a fe i partner ka reprochelu bee fo i ma su bee baara koola walima sexe oral min i be soto bee ka jugu fo a be i dimi?",
+      "propuesta": "I b'a fe i kanuntee ka reprochelu bee fo i ma su bee baara koola walima sexe oral min i be soto bee ka jugu fo a be i dimi?"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "preferencias",
+      "indice": 74,
+      "original": "Would you rather have every small child point at you and cry, or have every elderly person mistake you for someone who owes them money?",
+      "propuesta": "I b'a fe denmisenlu bee ka i jira u bulu konoo la ka kasi damine, walima moo korolu bee ka hakili ko i mu moo min be u ka kodoo sara la le ti?"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "preferencias",
+      "indice": 75,
+      "original": "I b'a fe bee ka diñe laje flat ye walima bee ka dumuni mugu da dayelelen?",
+      "propuesta": "I b'a fe bee ka diñe laje a ko a ma kuru walima bee ka dumuni mugu da dayelelen?"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "preferencias",
+      "indice": 76,
+      "original": "I b'a fe i contacts bee ka notification soto ni i be boli ke o siñaa walima ni i be sex ke o siñaa?",
+      "propuesta": "I b'a fe moo bee be i WhatsApp kono ka kuma soto ni i be i buu la o siñaa walima ni i be same o siñaa?"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "preferencias",
+      "indice": 77,
+      "original": "I b'a fe i ba ka histoire érotiquelu seben minnu na i ye personnage principal ye walima i beau-parentlu ka i portrait soto salon kono i farikolo bolen?",
+      "propuesta": "I b'a fe i baa ka histoire érotiquelu seben minnu na i ye moo foloo ye walima i bitankewo ni i bitanmusoo ka i portrait soto salon kono i farikolo bolen?"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "preferencias",
+      "indice": 79,
+      "original": "I b'a fe i boss kura ka ke i ex min be i koniya walima moo min i tun be harceler kalan yoro la niŋ o fana be i koniya?",
+      "propuesta": "I b'a fe i kuntii kura ka ke i ex min be i koniya walima moo min i tun be tooro kalan yoro la niŋ o fana be i koniya?"
     }
   ],
   "siguiente": [
     "ios",
     "preferencias",
-    0
+    80
   ]
 }
 <!-- AUDIT-END -->
