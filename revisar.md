@@ -84,13 +84,566 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     "non_ios/game_data_en_world.json": "e32758b303fea166cd403c6f2ef7ce9f354e5e2b"
   },
   "revisado": {
-    "ios": {},
+    "ios": {
+      "frikiQuestions": [
+        [
+          0,
+          21
+        ]
+      ],
+      "challenges123": [
+        [
+          0,
+          413
+        ]
+      ]
+    },
     "non_ios": {}
   },
-  "cambios": [],
+  "cambios": [
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "frikiQuestions",
+      "indice": 4,
+      "original": "Skiftist um at nevna avleiðingar av at vera full/ur ella hava timburmenn",
+      "propuesta": "Skiftist um at nevna fylgjur av at vera full/ur ella hava timburmenn"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "frikiQuestions",
+      "indice": 5,
+      "original": "Skiftist um at nevna lýsingarslogans",
+      "propuesta": "Skiftist um at nevna slagorð í lýsingum"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "frikiQuestions",
+      "indice": 8,
+      "original": "Skiftist um at nevna kendar replikkir úr føroyskum sjónvarpsrøðum",
+      "propuesta": "Skiftist um at nevna kendar replikkir úr SpongeBob SquarePants"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "frikiQuestions",
+      "indice": 9,
+      "original": "Skiftist um at nevna spælarar á føroyska fótbóltslandsliðnum",
+      "propuesta": "Skiftist um at nevna kendar fótbóltsspælarar úr ymiskum londum"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "frikiQuestions",
+      "indice": 19,
+      "original": "Skiftist um at siga ymisk orð fyri at 'drekka'",
+      "propuesta": "Skiftist um at siga ymisk orð og orðafelli, ið merkja at drekka"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "frikiQuestions",
+      "indice": 21,
+      "original": "Skiftist um at nevna filmsbølmenni",
+      "propuesta": "Skiftist um at nevna illmenni úr filmum"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 8,
+      "original": "Nevn 3 skitnar sangir, sum øll duga tekstin til",
+      "propuesta": "Nevn 3 vánaligar sangir, sum øll duga tekstin til"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 16,
+      "original": "Nevn 3 eyðmýkjandi ting, sum kunnu henda tær alment",
+      "propuesta": "Nevn 3 eyðmýkjandi ting, sum kunnu henda tær á almennum stað"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 17,
+      "original": "Nevn 3 ting, sum eru meira fake enn ein iPhone-kapping á Instagram",
+      "propuesta": "Nevn 3 ting, sum eru meira følsk enn ein kapping um ein ókeypis iPhone á Instagram"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 18,
+      "original": "Nevn 3 smáting, sum kortini fáa teg at tapa kjálkan",
+      "propuesta": "Nevn 3 smáting, sum framvegis undra teg"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 24,
+      "original": "Nevn 3 ting, tú helt vóru ólekkur sum barn, men elskar nú",
+      "propuesta": "Nevn 3 ting, tær vammast við sum barn, men sum tú elskar nú"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 25,
+      "original": "Nevn 3 ting, tú sigur, tá tú fert niður á onkran, og tað luktar av fiski",
+      "propuesta": "Nevn 3 ting, tú sigur, tá tú gevur oralsex og tað luktar av fiski"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 26,
+      "original": "Nevn 3 ting, tú sigur, tá støddin skuffar",
+      "propuesta": "Nevn 3 ting, tú sigur, tá støddin ikki er sum væntað"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 32,
+      "original": "Nevn 3 ting, tú hevði gjørt eftir at hava tikið ov nógv Viagra, og deitið avlýsir",
+      "propuesta": "Nevn 3 ting, tú hevði gjørt, um tú hevði tikið ov nógv Viagra og tann, tú skuldi hitt, avlýsti"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 39,
+      "original": "Nevn 3 ting, tú ikki eigur at siga undir einum trekanti",
+      "propuesta": "Nevn 3 ting, tú ikki eigur at siga, tá trý hava sex saman"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 46,
+      "original": "Nevn 3 ting, sum kunnu henda í einum dark room á einum náttklubba",
+      "propuesta": "Nevn 3 ting, sum kunnu henda í einum myrkum rúmi á einum náttklubba"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 51,
+      "original": "Nevn 3 ting, sum kunnu ganga galið undir einum livestreami um seksuellar fantasiir",
+      "propuesta": "Nevn 3 ting, sum kunnu ganga galið í eini beinleiðis sending um seksuellar fantasiir"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 53,
+      "original": "Nevn 3 ting, tú kanst gera fyri at kompensera fyri ein mikropenis",
+      "propuesta": "Nevn 3 ting, tú kanst gera fyri at viga upp ímóti einum mikropenis"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 57,
+      "original": "Nevn 3 ting, sum bara eru til at vísa seg fram við á sosialum miðlum",
+      "propuesta": "Nevn 3 ting, sum fólk bara gera fyri at vísa seg fram"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 69,
+      "original": "Nevn 3 frágreiðingar, tú hevði givið, um onkur kom fram á teg meðan tú onanerar",
+      "propuesta": "Nevn 3 frágreiðingar, tú hevði givið, um onkur kom fram á teg, meðan tú onaneraði"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 73,
+      "original": "Nevn 3 mátar at fáa ókeypis alkohol til eina veitslu",
+      "propuesta": "Nevn 3 mátar at fáa ókeypis drykkir í eini veitslu"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 75,
+      "original": "Nevn 3 mátar at drála við onkran",
+      "propuesta": "Nevn 3 mátar at útseta at hitta onkran ferð eftir ferð"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 83,
+      "original": "Nevn 3 mátar at fake eitt óhapp",
+      "propuesta": "Nevn 3 mátar at látast hava verið fyri einum óhappi"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 84,
+      "original": "Nevn 3 mátar at fáa scoreið frá í gjár at fara heim frá tær",
+      "propuesta": "Nevn 3 mátar at fáa tann, tú vart saman við í gjárkvøldið, at fara heim"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 85,
+      "original": "Nevn 3 mátar at fara viral",
+      "propuesta": "Nevn 3 mátar at fáa nakað at breiða seg á netinum"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 87,
+      "original": "Nevn 3 mátar at spotta jomfrúnna í veitsluni",
+      "propuesta": "Nevn 3 mátar at finna tann í veitsluni, sum ongantíð hevur havt sex"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 92,
+      "original": "Nevn 3 mátar at kenna aftur ein reaktioneran persón",
+      "propuesta": "Nevn 3 mátar at kenna aftur ein persón úr ytsta høgravongi"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 93,
+      "original": "Nevn 3 mátar at kenna aftur ein fuckboy ella kvinnubedára.",
+      "propuesta": "Nevn 3 mátar at kenna aftur ein, ið altíð leggur eftir øðrum"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 95,
+      "original": "Nevn 3 mátar at merkja, at hon fór ordiliga langt inn",
+      "propuesta": "Nevn 3 mátar at merkja, at tað fór ordiliga langt inn"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 96,
+      "original": "Nevn 3 mátar at dekka eitt hol í framrútinum",
+      "propuesta": "Nevn 3 mátar at fjala eitt hol í framrútinum"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 97,
+      "original": "Nevn 3 replikkir hjá einum ágangandi scorekalli.",
+      "propuesta": "Nevn 3 vanligar replikkir hjá einum, ið altíð roynir at fáa fatur á einum øðrum"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 98,
+      "original": "Nevn 3 setningar, sum høvdu gjørt teg líka glaða/n sum at hoyra 'tað er upp á hús'",
+      "propuesta": "Nevn 3 setningar, sum høvdu gjørt teg líka glaða/n sum at hoyra 'tað er fyri húsins rokning'"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 99,
+      "original": "Nevn 3 setningar, sum rigga bæði til eina starvssamrøðu og eina framløgu av sexleikutoyi.",
+      "propuesta": "Nevn 3 setningar, sum rigga bæði til eina starvssamrøðu og eina veitslu, har sexleikur verða sýndar fram"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 110,
+      "original": "Nevn 3 fantastisk ting, tú hevur sæð",
+      "propuesta": "Nevn 3 ótrúlig ting, tú hevur sæð"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 112,
+      "original": "Nevn 3 deilig løtur á vesinum",
+      "propuesta": "Nevn 3 góðar løtur á vesinum"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 119,
+      "original": "Nevn 3 veruliga flóvisligar løtur, sum vit upplivdu sum børn.",
+      "propuesta": "Nevn 3 veruliga pínlig ting, sum vit gjørdu sum børn"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 120,
+      "original": "Nevn 3 grundir til at súgva upp á tín egna fingur",
+      "propuesta": "Nevn 3 grundir til at súgva tín egna fingur"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 121,
+      "original": "Nevn 3 grundir til at ganga runt á klubbanum og leita eftir onkrum at score",
+      "propuesta": "Nevn 3 grundir til at ganga runt á klubbanum og leita eftir onkrum at vera saman við"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 131,
+      "original": "Nevn 3 ting, tú kundi koyrt niður í rassasprunguna hjá einum handverkara",
+      "propuesta": "Nevn 3 ting, tú kundi koyrt niður í rassasprunguna hjá einum rørleggjara"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 136,
+      "original": "Nevn 3 persónar, sum áttu at farið til Turkalands at fáa hártransplantatión.",
+      "propuesta": "Nevn 3 persónar, sum veruliga hava brúk fyri hártransplantatión"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 140,
+      "original": "Nevn 3 yvirlivingaravbjóðingar, tú hevði vunnið",
+      "propuesta": "Nevn 3 avbjóðingar um at hóra undan, sum tú hevði vunnið"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 141,
+      "original": "Nevn 3 ting, sum eru líka niðurdeyð sum at skíta og varnast, at eingin vesipappír er eftir",
+      "propuesta": "Nevn 3 ting, sum eru líka ring sum at skíta og varnast, at einki vesipappír er eftir"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 146,
+      "original": "Nevn 3 grundir til at strika myndirnar við eksinum.",
+      "propuesta": "Nevn 3 grundir til ikki at strika myndir av tær og eksinum"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "Nevn 3 grundir til at skifta seksuella orientering.",
+      "propuesta": "Nevn 3 grundir til at fara á deit við onkrum av sama kyni sum tú"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 158,
+      "original": "Nevn 3 red flags, tá tú lærir onkran at kenna",
+      "propuesta": "Nevn 3 vandatekin, tá tú lærir onkran at kenna"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 164,
+      "original": "Nevn 3 støður, har glíðikrem er eitt must",
+      "propuesta": "Nevn 3 støður, har glíðikrem er neyðugt"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 168,
+      "original": "Nevn 3 testir, sum helst skulu vera negativar",
+      "propuesta": "Nevn 3 kanningar, sum helst skulu geva negativt úrslit"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 185,
+      "original": "Gev 3 argument fyri, at Maria moy kanska ikki var heilt so puritansk kortini.",
+      "propuesta": "Gev 3 grundir fyri, at Maria moy kanska ikki var so ósek kortini"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 186,
+      "original": "Gev 3 ráð um, hvussu ein fær báðar pungarnar í munnin samstundis",
+      "propuesta": "Gev 3 ráð um, hvussu ein fær bæði eistuni í munnin samstundis"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 190,
+      "original": "Nevn 3 løtur, har tú dámar at verða togað/ur í hárið",
+      "propuesta": "Nevn 3 løtur, har tær dámar at verða togað/ur í hárið"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 195,
+      "original": "Gev 3 grundir til at lata onnur hyggja at tær hava sex",
+      "propuesta": "Gev 3 grundir til at lata onnur hyggja at, meðan tit hava sex"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 208,
+      "original": "Gev 3 grundir til at deita eksin hjá vini tínum",
+      "propuesta": "Gev 3 grundir til at hitta eksin hjá vini tínum"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 215,
+      "original": "Gev 3 grundir til at vera nudistur",
+      "propuesta": "Gev 3 grundir til at ganga nakin á almennum stað"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 225,
+      "original": "Gev 3 grundir til at hava sex bæði við pápan og sonin, men ikki Heilaga Andanum",
+      "propuesta": "Gev 3 grundir til at hava sex bæði við faðirin og sonin (men ikki heilaga andan)"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 228,
+      "original": "Gev 3 erligar grundir til at fara í fitness",
+      "propuesta": "Gev 3 veruligar grundir til at fara í venjingarmiðstøð"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 234,
+      "original": "Nevn 3 ting, sum eru meira verulig enn bróstini, tú sært í einum realityprogrammi.",
+      "propuesta": "Nevn 3 ting, sum eru meira verulig enn følsku bróstini í einum datingprogrammi"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 236,
+      "original": "Nevn 3 ting, sum vara styttri enn eitt kendisbrúdleyp",
+      "propuesta": "Nevn 3 ting, sum vara styttri enn eitt hjúnalag millum kend fólk"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 239,
+      "original": "Nevn 3 ting, tú ert pissalánaligur til",
+      "propuesta": "Nevn 3 ting, tú ert elendig/ur til"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 271,
+      "original": "Nevn 3 stereotypisk nøvn á einum kiksaðum smart-i-en-fart-persóni.",
+      "propuesta": "Nevn 3 nøvn, ið ljóða sum nøvn á fólki, sum altíð eru í veitslu"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 277,
+      "original": "Nevn 3 størv, tú hevur fetisj fyri",
+      "propuesta": "Nevn 3 størv, sum fáa teg at fantasera"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 281,
+      "original": "Nevn 3 grundir til ikki at vísa makan fyri vinunum",
+      "propuesta": "Nevn 3 grundir til ikki at kynna makan fyri vinunum"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 289,
+      "original": "Nevn 3 mátar at snýta til eina roynd",
+      "propuesta": "Nevn 3 mátar at snýta í skúlanum"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 308,
+      "original": "Nevn 3 ting, sum hendu, tí tú noktaði at viðurkenna, at tú ikki visti, hvussu ein gjørdi",
+      "propuesta": "Nevn 3 ting, sum hendu, tí tú noktaði at viðurkenna, at tú ikki visti, hvussu tað skuldi gerast"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 312,
+      "original": "Nevn 3 ting, sum eru meira awkward enn tøgn í eini lyftu",
+      "propuesta": "Nevn 3 ting, sum eru meira pínlig enn tøgn í eini lyftu"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 319,
+      "original": "Nevn 3 støð, har tú kanst fáa hana váta.",
+      "propuesta": "Nevn 3 støð, har tú kanst fáa kukkin vátan"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 321,
+      "original": "Nevn 3 støð, har onkur kann binda teg fastan",
+      "propuesta": "Nevn 3 støð, har onkur kann binda teg fasta/n"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 329,
+      "original": "Nevn teir 3 spælararnar, sum eru mest desperat eftir sex",
+      "propuesta": "Nevn teir 3 spælararnar, sum hava mest brúk fyri sex nú"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 331,
+      "original": "Nevn 3 vinir, tú longu hevur sæð ella hevði sæð naknar.",
+      "propuesta": "Nevn 3 vinir, tú longu hevur sæð naknar ella vilt síggja naknar"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 338,
+      "original": "Nevn 3 ting, pengar ikki kunnu erstatta",
+      "propuesta": "Nevn 3 ting, sum pengar ikki kunnu koma í staðin fyri"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 344,
+      "original": "Nevn 3 ting, tú hevði gjørt, um tú varð hitt kynið",
+      "propuesta": "Nevn 3 ting, tú hevði gjørt, um tú vart av hinum kyninum"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 356,
+      "original": "Nevn 3 seksutar búnar.",
+      "propuesta": "Nevn 3 seksuellar búnar"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 371,
+      "original": "Nevn 3 grundir til, at tú hevði fingið Covid-19.",
+      "propuesta": "Nevn 3 grundir til, at tú hevði verið til reiðar at fingið COVID-19"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 378,
+      "original": "Nevn 3 sendingar á kommersiellum sjónvarpi, sum ikki eru trash-tv.",
+      "propuesta": "Nevn 3 realitysendingar, sum tú heldur ikki eru rusk-sjónvarp"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 384,
+      "original": "Nevn 3 grundir til at siga nei til ein trekant",
+      "propuesta": "Nevn 3 grundir til at siga nei til sex við tveimum øðrum"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 391,
+      "original": "Nevn 3 danskar kongar.",
+      "propuesta": "Nevn 3 kongar ella drotningar úr ymiskum londum"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 409,
+      "original": "Nevn tínar 3 størstu óttir",
+      "propuesta": "Nevn 3 ting, tú ert mest bangin fyri"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 412,
+      "original": "Hvørji 3 ting hevði tú bjargað úr heiminum, um eldur var í?",
+      "propuesta": "Hvørji 3 ting hevði tú bjargað úr húsunum, um eldur kom í?"
+    }
+  ],
   "siguiente": [
     "ios",
-    "frikiQuestions",
+    "quienMasProbableFrases",
     0
   ]
 }
