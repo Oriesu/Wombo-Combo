@@ -128,7 +128,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          199
+          299
         ]
       ]
     },
@@ -323,12 +323,68 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 197,
       "original": "상의 탈의하고 있을 이유 3가지를 말해봐",
       "propuesta": "가슴을 드러낸 채 다닐 이유 3가지를 말해봐"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "challenges123",
+      "indice": 202,
+      "original": "발기가 안 된 걸 설명하거나 용서받을 핑계 3가지를 말해봐",
+      "propuesta": "섹스 도중 발기가 풀렸을 때 둘러댈 핑계 3가지를 말해봐"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "challenges123",
+      "indice": 215,
+      "original": "공공장소에서 알몸일 이유 3가지를 말해봐",
+      "propuesta": "알몸으로 지낼 이유 3가지를 말해봐"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "challenges123",
+      "indice": 225,
+      "original": "성부와 성자 둘 다와 잘 이유 3가지를 말해봐. 단, 성령은 제외.",
+      "propuesta": "아버지와 아들 둘 다와 잘 이유 3가지를 말해봐"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "challenges123",
+      "indice": 228,
+      "original": "진짜로 헬스장에 가게 만들 이유 3가지를 말해봐",
+      "propuesta": "헬스장에 가는 진짜 이유 3가지를 말해봐"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "challenges123",
+      "indice": 235,
+      "original": "세게 놀고 난 다음 먹는 해장 음식 3가지를 말해봐",
+      "propuesta": "실컷 놀고 난 뒤 먹는 음식 3가지를 말해봐"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "challenges123",
+      "indice": 242,
+      "original": "사람들이 네 뒤에서 할 법한 말 3가지를 말해봐",
+      "propuesta": "사람들이 네 뒤에서 하는 말 3가지를 말해봐"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "challenges123",
+      "indice": 243,
+      "original": "서울 사람들이 부산 사람들보다 더 잘하는 것 3가지를 말해봐",
+      "propuesta": "부산 사람들이 서울 사람들보다 더 잘하는 것 3가지를 말해봐"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "challenges123",
+      "indice": 289,
+      "original": "학교에서 컨닝하는 방법 3가지를 말해봐",
+      "propuesta": "학교에서 커닝하는 방법 3가지를 말해봐"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    200
+    300
   ]
 }
 <!-- AUDIT-END -->
