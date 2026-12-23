@@ -99,7 +99,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          299
+          413
         ]
       ]
     },
@@ -553,12 +553,152 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 295,
       "original": "Sebut 3 benda terbesar yang pernah kamu masukkan ke mulut",
       "propuesta": "Sebut 3 benda terbesar yang pernah kamu makan"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 301,
+      "original": "Bayangkan 3 prank keterlaluan untuk teman serumah",
+      "propuesta": "Bayangkan 3 keisengan keterlaluan untuk teman serumah"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 304,
+      "original": "Suruh seseorang pergi sana dalam 3 bahasa berbeda",
+      "propuesta": "Usir seseorang dengan makian dalam 3 bahasa berbeda"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 305,
+      "original": "Sebut 3 hal yang bakal kamu lakukan kalau bisa menghilang sehari",
+      "propuesta": "Sebut 3 hal yang bakal kamu lakukan kalau bisa jadi tak terlihat sehari"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 311,
+      "original": "Sebut 3 hal yang lebih susah dijelaskan daripada string theory",
+      "propuesta": "Sebut 3 hal yang lebih susah dijelaskan daripada teori dawai"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 316,
+      "original": "Sebut 3 skill nggak berguna yang tetap kamu banggakan",
+      "propuesta": "Sebut 3 keterampilan nggak berguna yang tetap kamu banggakan"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 319,
+      "original": "Sebut 3 tempat buat membasahinya",
+      "propuesta": "Sebut 3 tempat buat membasahi penismu"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 327,
+      "original": "Sebut 3 teman yang nggak akan kuat party sampai jam 7 pagi",
+      "propuesta": "Sebut 3 teman yang nggak akan kuat berpesta sampai jam 7 pagi"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 334,
+      "original": "Sebut 3 keuntungan golden shower",
+      "propuesta": "Sebut 3 keuntungan dikencingi saat berhubungan seks"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 337,
+      "original": "Sebut 3 hal yang kamu pelajari dari reality show",
+      "propuesta": "Sebut 3 hal yang kamu pelajari dari acara realitas"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 344,
+      "original": "Sebut 3 hal yang bakal kamu lakukan kalau sehari berubah jadi gender lain",
+      "propuesta": "Sebut 3 hal yang bakal kamu lakukan kalau sehari berubah jadi lawan jenis"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 346,
+      "original": "Sebut 3 hal yang nggak membaik seiring usia",
+      "propuesta": "Sebut 3 hal yang justru memburuk seiring waktu"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 351,
+      "original": "Sebut 3 hal yang bakal kamu lakukan supaya nggak kena tilang",
+      "propuesta": "Sebut 3 hal yang bakal kamu lakukan supaya nggak kena denda"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 354,
+      "original": "Sebut 3 tanda yang bikin kamu merasa sedang berada dalam hubungan toksik",
+      "propuesta": "Sebut 3 tanda yang bikin kamu merasa sedang berada dalam hubungan nggak sehat"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 373,
+      "original": "Sebut 3 negara yang rata-rata ukuran penisnya di atas rata-rata dunia",
+      "propuesta": "Sebut 3 negara yang konon punya ukuran penis rata-rata di atas rata-rata dunia"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 378,
+      "original": "Sebut 3 reality show yang akan kamu bela dengan bilang 'ini bukan tontonan sampah'",
+      "propuesta": "Sebut 3 acara realitas yang akan kamu bela dengan bilang 'ini bukan tontonan sampah'"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 382,
+      "original": "Sebut 3 alasan bleaching anus",
+      "propuesta": "Sebut 3 alasan memutihkan kulit di sekitar anus"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 384,
+      "original": "Sebut 3 alasan menolak threesome",
+      "propuesta": "Sebut 3 alasan menolak seks bertiga"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 395,
+      "original": "Sebut 3 istilah lain untuk 'seks'",
+      "propuesta": "Sebut 3 istilah lain untuk 'berhubungan seks'"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 398,
+      "original": "Sebut 3 jenis pesan yang akan langsung kamu read tanpa balas",
+      "propuesta": "Sebut 3 jenis pesan yang akan langsung kamu baca tanpa balas"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 413,
+      "original": "Kamu diundang ke party dan harus membawa 3 benda yang huruf depannya sama dengan huruf pertama namamu. Kamu bawa apa?",
+      "propuesta": "Kamu diundang ke pesta dan harus membawa 3 benda yang huruf depannya sama dengan huruf pertama namamu. Kamu bawa apa?"
     }
   ],
   "siguiente": [
     "ios",
-    "challenges123",
-    300
+    "quienMasProbableFrases",
+    0
   ]
 }
 <!-- AUDIT-END -->
