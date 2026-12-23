@@ -113,6 +113,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           145
         ]
+      ],
+      "verdades": [
+        [
+          0,
+          89
+        ]
       ]
     },
     "non_ios": {}
@@ -2182,12 +2188,292 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 145,
       "original": "ઉકળતી ચા/પાણીનો મગ પડી રહ્યો છે: નવા લૅપટોપ પર પડવા દેવો કે પોતાના જનનાંગો પર?",
       "propuesta": "ઉકળતી ચાનો કપ ઢોળાય તો ચા તારા નવા કમ્પ્યુટર પર પડે કે જનનાંગો પર પડે?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "verdades",
+      "indice": 2,
+      "original": "કઈ ઉંમરે વર્જિનિટી ગુમાવી અને કોની સાથે?",
+      "propuesta": "પહેલી વાર શારીરિક સંબંધ બાંધ્યો ત્યારે તારી ઉંમર કેટલી હતી અને કોની સાથે બાંધ્યો?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "verdades",
+      "indice": 4,
+      "original": "કોની પ્રોફાઇલ સૌથી વધારે સ્ટૉક કરે છે?",
+      "propuesta": "ઓનલાઇન કોની પ્રોફાઇલ પર તું સૌથી વધારે છૂપી નજર રાખે છે?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "verdades",
+      "indice": 5,
+      "original": "ક્યારેય પોતાની સેક્સ્યુઅલિટી વિશે શંકા થયો છે?",
+      "propuesta": "ક્યારેય પોતાના જાતીય આકર્ષણ વિશે શંકા થઈ છે?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "verdades",
+      "indice": 6,
+      "original": "ક્યારેય પોતાની નગ્ન ફોટા મોકલી છે?",
+      "propuesta": "ક્યારેય પોતાના નગ્ન ફોટા મોકલ્યા છે?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "verdades",
+      "indice": 8,
+      "original": "ક્યારેય થ્રીસમ કર્યું છે?",
+      "propuesta": "ક્યારેય ત્રણ જણ સાથે સેક્સ કર્યું છે?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "verdades",
+      "indice": 9,
+      "original": "ક્યારેય ઇરોટિક સપનું આવ્યો છે? કહો",
+      "propuesta": "ક્યારેય જાતીય સ્વપ્ન આવ્યું છે જેમાં સ્વપ્નદોષ થયો હોય? એના વિશે કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "verdades",
+      "indice": 10,
+      "original": "ક્યારેય તને બેડ સાથે બાંધી દેવામાં આવ્યો છે?",
+      "propuesta": "કોઈએ ક્યારેય તને પથારી સાથે બાંધી દીધો છે?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "verdades",
+      "indice": 11,
+      "original": "ક્યારેય એક જ રાતમાં ઘણા લોકો સાથે હૂક-અપ કર્યું છે?",
+      "propuesta": "ક્યારેય એક જ રાતમાં અનેક લોકોને ચુંબન કર્યું છે?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "verdades",
+      "indice": 13,
+      "original": "શાવરમાં ગાય છે?",
+      "propuesta": "નાહતી વખતે તું ગાય છે?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "verdades",
+      "indice": 15,
+      "original": "તારા પ્રમાણે ---- બેડમાં કેવો/કેવી હશે?",
+      "propuesta": "તારા મતે ---- સેક્સમાં કેવું હશે?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "verdades",
+      "indice": 18,
+      "original": "કેટલા લોકો સાથે હૂક-અપ કર્યું છે?",
+      "propuesta": "અત્યાર સુધી કેટલા લોકોને ચુંબન કર્યું છે?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "verdades",
+      "indice": 21,
+      "original": "પહેલી કિસ કઈ ઉંમરે થઈ?",
+      "propuesta": "પહેલું ચુંબન કર્યું ત્યારે તારી ઉંમર કેટલી હતી?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "verdades",
+      "indice": 22,
+      "original": "કયા સેલિબ્રિટી સાથે સેક્સ કરવું ગમે?",
+      "propuesta": "કઈ પ્રસિદ્ધ વ્યક્તિ સાથે તને સેક્સ કરવું ગમે?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "verdades",
+      "indice": 23,
+      "original": "જીવનનો બેસ્ટ સેક્સ કોની સાથે હતો? કહો!",
+      "propuesta": "જીવનનો સૌથી સારો જાતીય અનુભવ કોની સાથે હતો? કહો!"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "verdades",
+      "indice": 24,
+      "original": "તમે બધા મેરેથોન દોડી રહ્યા છો: કોણ પહેલો આવશે, કોણ ફેફસાં બહાર કાઢી દેશે અને કોણ દગો કરશે?",
+      "propuesta": "તમે બધા મૅરેથોન દોડી રહ્યા છો: કોણ પહેલું આવશે, કોનો દમ નીકળી જશે અને કોણ છેતરપિંડી કરશે?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "verdades",
+      "indice": 29,
+      "original": "સૌથી ખરાબ જગ્યા કઈ છે જ્યાં માસ્ટરબેટ કર્યું છે?",
+      "propuesta": "હસ્તમૈથુન કર્યું હોય એવી સૌથી ખરાબ જગ્યા કઈ હતી?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "verdades",
+      "indice": 32,
+      "original": "સેક્સમાં ટ્રાય કરેલી સૌથી અજીબ પોઝિશન કઈ છે?",
+      "propuesta": "સેક્સમાં અજમાવેલું સૌથી વિચિત્ર આસન કયું છે?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "verdades",
+      "indice": 33,
+      "original": "તારો મનપસંદ ડ્રિંક શું છે?",
+      "propuesta": "તારું મનપસંદ મિશ્ર પીણું કયું છે?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "verdades",
+      "indice": 34,
+      "original": "તારી સેક્સ્યુઅલ ફૅન્ટસી શું છે?",
+      "propuesta": "તારી જાતીય કલ્પના શું છે?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "verdades",
+      "indice": 39,
+      "original": "એક દિવસમાં સૌથી વધારે કેટલી વાર માસ્ટરબેટ કર્યું છે?",
+      "propuesta": "એક જ દિવસમાં સૌથી વધારે કેટલી વાર હસ્તમૈથુન કર્યું છે?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "verdades",
+      "indice": 40,
+      "original": "તારી રહસ્ય ખરાબ આદત શું છે?",
+      "propuesta": "તને ગમે છે પણ સ્વીકારવામાં શરમ આવે એવું તારું ગુપ્ત સુખ શું છે?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "verdades",
+      "indice": 43,
+      "original": "બેડમાં કરેલું સૌથી ઘૃણાસ્પદ કામ શું છે?",
+      "propuesta": "સેક્સ દરમિયાન કરેલું સૌથી ગંદું કામ શું છે?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "verdades",
+      "indice": 45,
+      "original": "જીવનનો સૌથી શરમજનક પળ કયો હતો?",
+      "propuesta": "જીવનની સૌથી શરમજનક પળ કઈ હતી?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "verdades",
+      "indice": 48,
+      "original": "તારા ફોનના 3 બેસ્ટ ઍપ્સ કયા છે?",
+      "propuesta": "તારા ફોનની 3 સૌથી સારી ઍપ્સ કઈ છે?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "verdades",
+      "indice": 51,
+      "original": "----ને જીભ કિસ કરવા માટે તારે કેટલું પીવું પડશે?",
+      "propuesta": "----ને જીભથી ચુંબન કરવા માટે તારે કેટલાં પીણાં પીવાં પડશે?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "verdades",
+      "indice": 53,
+      "original": "વર્જિનિટી ગુમાવ્યા પછી સૌથી લાંબો કેટલો સમય સેક્સ વગર રહ્યો?",
+      "propuesta": "પહેલી વાર સેક્સ કર્યા પછી સૌથી લાંબો કેટલો સમય સેક્સ વગર રહ્યો છે?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "verdades",
+      "indice": 54,
+      "original": "એક્સની સોશિયલ મીડિયા પ્રોફાઇલ ચેક કર્યા કેટલો સમય થયો?",
+      "propuesta": "ભૂતપૂર્વ પ્રેમીની સોશિયલ મીડિયા પ્રોફાઇલ છેલ્લે જોઈ એને કેટલો સમય થયો?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "verdades",
+      "indice": 60,
+      "original": "1થી 10 સુધી બેડમાં પોતાને કેટલા માર્ક્સ આપશે?",
+      "propuesta": "1થી 10 સુધી સેક્સમાં પોતાને કેટલા ગુણ આપશે?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "verdades",
+      "indice": 65,
+      "original": "હવે સુધી ટ્રાય કરેલા બધા ડ્રગ્સ કહો.",
+      "propuesta": "અત્યાર સુધી અજમાવેલા બધા માદક પદાર્થો જણાવો."
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "verdades",
+      "indice": 69,
+      "original": "અહીં હાજર બે લોકો સાથે થ્રીસમ કરશે?",
+      "propuesta": "અહીં હાજર બે લોકો સાથે સેક્સ કરીશ?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "verdades",
+      "indice": 70,
+      "original": "ક્યારેય સમાન જેન્ડરના માણસને કિસ કર્યું છે?",
+      "propuesta": "ક્યારેય પોતાના જ લિંગની વ્યક્તિને ચુંબન કર્યું છે?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "verdades",
+      "indice": 72,
+      "original": "ક્યારેય કોઈનું ગુદા ચાટ કર્યું છે અથવા કોઈએ તારું?",
+      "propuesta": "ક્યારેય કોઈની ગુદા ચાટી છે કે કોઈએ તારી ચાટી છે?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "verdades",
+      "indice": 73,
+      "original": "ક્યારેય સેક્સ ટોય ખરીદ્યું છે? કયું?",
+      "propuesta": "ક્યારેય જાતીય રમકડું ખરીદ્યું છે? કયું?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "verdades",
+      "indice": 74,
+      "original": "ક્યારેય ટેસ્ટ કે પરીક્ષામાં દગો કરી છે?",
+      "propuesta": "ક્યારેય પરીક્ષામાં નકલ કરી છે?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "verdades",
+      "indice": 77,
+      "original": "ક્યારેય ઓર્ગીમાં ગયો છે? જવું ગમે?",
+      "propuesta": "ક્યારેય સામૂહિક સેક્સમાં ભાગ લીધો છે? લેવો ગમે?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "verdades",
+      "indice": 80,
+      "original": "ક્યારેય દગો કર્યું છે? કોની સાથે?",
+      "propuesta": "ક્યારેય પ્રેમસંબંધમાં દગો કર્યો છે? કોની સાથે?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "verdades",
+      "indice": 82,
+      "original": "ક્યારેય સમાન જેન્ડરના માણસ સાથે સેક્સ કર્યું છે?",
+      "propuesta": "ક્યારેય પોતાના જ લિંગની વ્યક્તિ સાથે સેક્સ કર્યું છે?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "verdades",
+      "indice": 84,
+      "original": "ક્યારેય માતા-પિતાના બેડ પર સેક્સ કર્યું છે?",
+      "propuesta": "ક્યારેય માતા-પિતાની પથારીમાં સેક્સ કર્યું છે?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "verdades",
+      "indice": 85,
+      "original": "ક્યારેય પાર્ટનરના માતા-પિતાના બેડ પર સેક્સ કર્યું છે?",
+      "propuesta": "ક્યારેય સાસુ-સસરાની પથારીમાં સેક્સ કર્યું છે?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "verdades",
+      "indice": 88,
+      "original": "અહીં કોઈ વિશે ઇરોટિક સપનું આવ્યો છે?",
+      "propuesta": "અહીં હાજર કોઈ વ્યક્તિ વિશે ક્યારેય જાતીય સ્વપ્ન આવ્યું છે જેમાં સ્વપ્નદોષ થયો હોય?"
     }
   ],
   "siguiente": [
     "ios",
     "verdades",
-    0
+    90
   ]
 }
 <!-- AUDIT-END -->
