@@ -153,7 +153,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          499
+          599
         ]
       ]
     },
@@ -6754,12 +6754,187 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 499,
       "original": "Mono ke zolaka ve ata fioti mpangi-bakala to mpangi-nkento ya nduku na mono",
       "propuesta": "Mono me vandaka ntete ve ti crush na mpangi-bakala to mpangi-nkento ya nduku na mono"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "yoNuncaFrases",
+      "indice": 500,
+      "original": "Mono ke zolaka ntete ve longi",
+      "propuesta": "Mono me vandaka ntete ve ti crush na longi mosi"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "yoNuncaFrases",
+      "indice": 501,
+      "original": "Mono me zwaka ntete ve nduku mosi yina vandaka ti mambote",
+      "propuesta": "Mono me vandaka ntete ve ti nduku yina mono ke vukisaka nitu ti yandi kukonda relation ya zola"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "yoNuncaFrases",
+      "indice": 502,
+      "original": "Mono me vandaka ntete ve ti gatillazo",
+      "propuesta": "Mono me kutanaka ntete ve ti érection yina me katuka na ntangu ya sexe"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "yoNuncaFrases",
+      "indice": 508,
+      "original": "Mono me yindulaka ntete ve mambu ya me tala longi mosi",
+      "propuesta": "Mono me vandaka ntete ve ti fantasme sexuel na yina me tala longi mosi"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "yoNuncaFrases",
+      "indice": 518,
+      "original": "Mono me kotaka ntete ve na kimvuka mosi ya bantu",
+      "propuesta": "Mono me bulaka ntete ve miziki na groupe ya miziki"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "yoNuncaFrases",
+      "indice": 519,
+      "original": "Mono me sadilaka ntete ve bima yina ke lawusaka",
+      "propuesta": "Mono me sadilaka ntete ve drogue dure"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "yoNuncaFrases",
+      "indice": 522,
+      "original": "Mono me bumbaka ntete ve sambu na kubumba pete mosi",
+      "propuesta": "Mono me sukudilaka ntete ve sambu na kubumba nkusi mosi"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "yoNuncaFrases",
+      "indice": 527,
+      "original": "Mono me sadilaka ntete ve programe ya kusolula ti bantu",
+      "propuesta": "Mono me sadilaka ntete ve baapp ya rencontre"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "yoNuncaFrases",
+      "indice": 528,
+      "original": "Mono me sadilaka ntete ve bakondome yina bo me tulaka nsudi ya kitoko",
+      "propuesta": "Mono me sadilaka ntete ve bakondome ya ba goûts ya kuswaswana"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "yoNuncaFrases",
+      "indice": 529,
+      "original": "Mono me lwataka ntete ve ba lunettes ya ntangu sambu na kutala muntu mosi",
+      "propuesta": "Mono me lwataka ntete ve lunettes de soleil sambu na kutala muntu mosi na kinsweki"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "yoNuncaFrases",
+      "indice": 532,
+      "original": "Mono me sadilaka ntete ve kudinda sambu kima mosi kumonana nene",
+      "propuesta": "Mono me sadilaka ntete ve rembourrage sambu kima mosi na nitu kumonana nene"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "yoNuncaFrases",
+      "indice": 541,
+      "original": "Mono me sadilaka ntete ve compresa kuluta kilumbu mosi",
+      "propuesta": "Mono me sadilaka ntete ve serviette hygiénique kuluta kilumbu mosi"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "yoNuncaFrases",
+      "indice": 544,
+      "original": "Mono me sadilaka ntete ve bansinga ya basapatu bonso kikuma ya kukonda kunikana kilumbu ya mvimba.",
+      "propuesta": "Mono me sadilaka ntete ve mpasi ya misisa bonso kikuma ya kukonda kuningana kilumbu ya mvimba."
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "yoNuncaFrases",
+      "indice": 554,
+      "original": "Mono me monaka ntete ve kima mosi ya me fwanana ve ti yo bo ke bingaka yo na zina ya madia ya kinkulu mpi mono me yindulaka nde diambu yai fwete vanda diambu ya mbi.",
+      "propuesta": "Mono me monaka ntete ve bo ke binga kima mosi «fufu» mpi kuyindula nde yo fwete vanda crime."
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "yoNuncaFrases",
+      "indice": 560,
+      "original": "Mono me vwenzaka ntete ve na ntwala ya muntu yina mono vandaka kusepela ti yandi",
+      "propuesta": "Mono me lukaka ntete ve na ntwala ya muntu yina mono vandaka kuzola"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "yoNuncaFrases",
+      "indice": 561,
+      "original": "Mono me vwenzaka ntete ve ntangu mono vandaka kupesa muntu beze",
+      "propuesta": "Mono me lukaka ntete ve ntangu mono vandaka kupesa muntu beze"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "yoNuncaFrases",
+      "indice": 562,
+      "original": "Mono me vwenzaka to salaka pipi ntete ve na zulu ya nduku mosi",
+      "propuesta": "Mono me lukaka to kusalaka pipi ntete ve na zulu ya muntu mosi"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "yoNuncaFrases",
+      "indice": 563,
+      "original": "Mono me vwenzaka ntete ve na zulu ya muntu ya nkaka",
+      "propuesta": "Mono me lukaka ntete ve na zulu ya muntu ya nkaka"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "yoNuncaFrases",
+      "indice": 564,
+      "original": "Mono vutukaka ve na makwela ti bakala na mono ya ntama",
+      "propuesta": "Mono me vutukaka ntete ve ti ex na mono"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "yoNuncaFrases",
+      "indice": 577,
+      "original": "Mono me simbaka ntete ve nsuki ya muntu mosi ntangu yandi vandaka kuvwenza",
+      "propuesta": "Mono me simbaka ntete ve nsuki ya muntu mosi ntangu yandi vandaka kuluka"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "yoNuncaFrases",
+      "indice": 582,
+      "original": "Mono me vukisaka ntete ve nitu ti bantu ya nkaka yina vandaka pene-pene na mono",
+      "propuesta": "Mono me vukisaka ntete ve nitu ntangu bantu ya nkaka vandaka pene-pene (pusi mpi ke tangama)"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "yoNuncaFrases",
+      "indice": 587,
+      "original": "Mono me lalaka ntete ve ti muntu mosi na kilumbu ya ntete",
+      "propuesta": "Mono me lalaka ntete ve ti muntu mosi na rendez-vous ya ntete"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "yoNuncaFrases",
+      "indice": 592,
+      "original": "Mono me kangaka ntete ve pete ntangu bo vandaka kusala mono sexe oral",
+      "propuesta": "Mono me kangaka ntete ve nkusi ntangu bo vandaka kusala mono sexe oral"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "yoNuncaFrases",
+      "indice": 594,
+      "original": "Mono me kotaka ntete ve na gym sambu na kuliguer",
+      "propuesta": "Mono me kotaka ntete ve na gym sambu na kusala drague"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "yoNuncaFrases",
+      "indice": 598,
+      "original": "Mono me kudiyangisaka ve ata fioti sambu na nsangu yina mono tindilaka nge bubu yai. Katula telefone mpi bika kuvanda zoba.",
+      "propuesta": "Mono me kudiyangisaka ntete ve sambu na mesaje mosi yina mono tindaka bubu yai. Bika telefone mpi bika kuvanda zoba."
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    500
+    600
   ]
 }
 <!-- AUDIT-END -->
