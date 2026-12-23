@@ -151,7 +151,44 @@ No quedan dudas específicas documentadas que requieran una entrada independient
         ]
       ]
     },
-    "non_ios": {}
+    "non_ios": {
+      "rules": [
+        [
+          0,
+          32
+        ]
+      ],
+      "frikiQuestions": [
+        [
+          0,
+          22
+        ]
+      ],
+      "challenges123": [
+        [
+          0,
+          413
+        ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          133
+        ]
+      ],
+      "preferencias": [
+        [
+          0,
+          154
+        ]
+      ],
+      "verdades": [
+        [
+          0,
+          182
+        ]
+      ]
+    }
   },
   "cambios": [
     {
@@ -3842,11 +3879,1537 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 299,
       "original": "bwason fwi melanje",
       "propuesta": "bwason lèt ak krèm glase"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "rules",
+      "indice": 1,
+      "original": "Kounye a se ou ki sediktè a. Fè yon jwè ou vle yon siy ak je, epi li dwe reponn ou ak yon bèl ti pawòl pou file w. Si li pa fè sa, li bwè 1 gòje",
+      "propuesta": "Kounye a se ou ki sediktè ofisyèl gwoup la. Bat je w bay nenpòt jwè lè ou vle, epi li dwe fè w yon konpliman. Si li pa fè sa, li bwè 1 gòje"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "rules",
+      "indice": 5,
+      "original": "Pou de wonn ou dwe pale, fè espre mal pwononse youn nan son difisil yo nan lang ou.",
+      "propuesta": "Pandan de wonn, chak fwa ou pale, pwononse son 'r' tankou 'l'."
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "rules",
+      "indice": 10,
+      "original": "Chwazi yon bagay. Se cham chans ou. Ou pa gen dwa lage l jouk jwèt la fini",
+      "propuesta": "Chwazi yon bagay. Se pòtbonè ou. Ou pa gen dwa lage l jouk jwèt la fini"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "rules",
+      "indice": 15,
+      "original": "DGI vin chèche pa li: chak jwè retire yon rad epi rete san li pandan tout rès jwèt la",
+      "propuesta": "DGI envante yon nouvo taks: chak jwè retire yon rad epi rete san li pandan tout rès jwèt la"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "rules",
+      "indice": 19,
+      "original": "Pèsonn pa ka manyen telefòn li, sof pou jwe Wombo Combo oswa fè yon defi. Premye moun ki fè sa bwè 3 gòje",
+      "propuesta": "Pèsonn pa ka manyen telefòn li, sof pou jwe Wombo Combo oswa fè yon defi. Premye moun ki vyole règ la bwè 3 gòje"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "rules",
+      "indice": 29,
+      "original": "Ou dwe bwè chak fwa yon moun di 'Se tou pa kiyès?' oswa 'Se tou pa m?'",
+      "propuesta": "Ou dwe bwè 1 gòje chak fwa yon moun di 'Se tou pa kiyès?' oswa 'Se tou pa m?'"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "rules",
+      "indice": 31,
+      "original": "Ou menm ak jwè ki anfas ou a dwe fè toude defi yo ansanm",
+      "propuesta": "Ou menm ak jwè ki anfas ou a dwe chak fè pwòp defi pa nou ak defi lòt la"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "frikiQuestions",
+      "indice": 2,
+      "original": "Youn apre lòt, site manje ayisyen",
+      "propuesta": "Youn apre lòt, site manje popilè nan plizyè peyi"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "frikiQuestions",
+      "indice": 5,
+      "original": "Youn apre lòt, site pwovèb ayisyen",
+      "propuesta": "Youn apre lòt, site eslogan piblisite"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "frikiQuestions",
+      "indice": 13,
+      "original": "Youn apre lòt, site bagay ou ka sèvi avè l nan kabann",
+      "propuesta": "Youn apre lòt, site bagay ou ka sèvi avèk yo nan kabann"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "frikiQuestions",
+      "indice": 17,
+      "original": "Youn apre lòt, site manje tipik ann Azi",
+      "propuesta": "Youn apre lòt, site manje tradisyonèl ann Azi"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "frikiQuestions",
+      "indice": 20,
+      "original": "Youn apre lòt, site lòt fason pou di 'bwè'. Mo lari yo konte",
+      "propuesta": "Youn apre lòt, site lòt fason pou di 'bwè'. Mo jagon yo konte"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 5,
+      "original": "Site 3 altènativ pou Viagra",
+      "propuesta": "Site 3 lòt bagay ki ka ranplase Viagra"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 6,
+      "original": "Site 3 zanmi ou ta ka gade porno avèk yo",
+      "propuesta": "Site 3 zanmi ou ta ka gade pònografi avèk yo"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 17,
+      "original": "Site 3 bagay ki pi fo pase yon tiraj telefòn gratis sou Instagram",
+      "propuesta": "Site 3 bagay ki pi fo pase yon konkou sou Instagram pou genyen yon telefòn gratis"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 23,
+      "original": "Site 3 bagay ou ta achte nan yon sex shop",
+      "propuesta": "Site 3 bagay ou ta achte nan yon boutik jwèt seksyèl"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 24,
+      "original": "Site 3 bagay ou te rayi lè w te timoun men ou renmen kounye a",
+      "propuesta": "Site 3 bagay ki te bay ou degoutans lè w te timoun, men ou renmen yo kounye a"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 29,
+      "original": "Site 3 bagay ki difisil pou antre depi premye eseye a",
+      "propuesta": "Site 3 bagay ki difisil pou mete anndan depi premye tantativ la"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 35,
+      "original": "Site 3 bagay ou ta fè nan pwòp fim porno pa w",
+      "propuesta": "Site 3 bagay ou ta fè nan pwòp fim pònografi pa w"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 37,
+      "original": "Site 3 bagay ou ta di chat ou lè li bare w ap mastibe",
+      "propuesta": "Site 3 bagay ou ta di chat ou lè li kenbe w ap mastibe"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 38,
+      "original": "Site 3 bagay ou ta bay yon moun ou ap soti avè l",
+      "propuesta": "Site 3 bagay ou ta bay yon moun w ap frekante"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 39,
+      "original": "Site 3 bagay ou pa dwe di pandan yon sèks a twa",
+      "propuesta": "Site 3 bagay ou pa dwe di lè w ap fè sèks an twa"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 46,
+      "original": "Site 3 bagay ki ka rive nan chanm nwa yon klèb",
+      "propuesta": "Site 3 bagay ki ka rive nan yon chanm fènwa nan yon klèb"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 47,
+      "original": "Site 3 bagay ki ka rive pandan n ap jwe Ouija",
+      "propuesta": "Site 3 bagay ki ka rive lè w ap sèvi ak yon planch Ouija"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 51,
+      "original": "Site 3 bagay ki ka mal pase pandan yon livestream sou fantazi seksyèl",
+      "propuesta": "Site 3 bagay ki ka mal pase pandan yon emisyon an dirèk sou imajinasyon seksyèl"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 53,
+      "original": "Site 3 bagay ou ka fè pou konpanse yon mikwopenis",
+      "propuesta": "Site 3 bagay ou ka fè pou konpanse yon penis ki piti anpil"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 55,
+      "original": "Site 3 bagay ou ka peze pou fè ji soti ladan yo",
+      "propuesta": "Site 3 bagay ou ka peze"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 57,
+      "original": "Site 3 bagay ki se fè wè sèlman",
+      "propuesta": "Site 3 bagay moun fè jis pou fè wè"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 60,
+      "original": "Site 3 bagay ki ta fè w poze tèt ou kesyon sou seksyalite w",
+      "propuesta": "Site 3 bagay ki ta fè w gen dout sou oryantasyon seksyèl ou"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 61,
+      "original": "Site 3 bagay ki fè po w leve",
+      "propuesta": "Site 3 bagay ki fè po w fè chèdepoul"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 93,
+      "original": "Site 3 fason pou rekonèt yon moun k ap jwe ak santiman moun",
+      "propuesta": "Site 3 fason pou rekonèt yon gason k ap kouri dèyè tout moun pou l sedui yo"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 97,
+      "original": "Site 3 bagay yon bamann ka di pandan l ap sèvi yon byè",
+      "propuesta": "Site 3 fraz yon moun ki renmen flète konn itilize pou sedui lòt moun"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 98,
+      "original": "Site 3 fraz ki ta fè w kontan menm jan ak lè w tande 'Se kay la k ap peye'",
+      "propuesta": "Site 3 fraz ki ta fè w kontan menm jan ak lè w tande 'Se sou kont restoran an'"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 102,
+      "original": "Site 3 bagay fou ou ta fè pou jwenn sèks",
+      "propuesta": "Site 3 bagay fou ou ta fè pou rive fè sèks"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 105,
+      "original": "Site 3 kote ou pral mete pati prive w aswè a",
+      "propuesta": "Site 3 kote ou pral mete kòk ou aswè a"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 109,
+      "original": "Site 3 move abitid pwofesè genyen",
+      "propuesta": "Site 3 abitid pwofesè yo ki konn raz"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 116,
+      "original": "Site 3 moman kote ou pa dwe janm rele move non an",
+      "propuesta": "Site 3 moman kote ou pa dwe janm di yon move non"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 118,
+      "original": "Site 3 bon moman pou pran yon foto toutouni de tèt ou",
+      "propuesta": "Site 3 bon moman pou pran foto tèt ou toutouni"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 121,
+      "original": "Site 3 rezon pou mache nan klèb la ap chèche yon moun pou pase lannuit avè l",
+      "propuesta": "Site 3 rezon pou fè wonn klèb la ap chèche yon moun pou w bo"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 135,
+      "original": "Site 3 moun ou ta fè yon fim porno avèk yo",
+      "propuesta": "Site 3 moun ou ta fè yon fim pònografi avèk yo"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 136,
+      "original": "Site 3 moun ki ta dwe ale Latiki pou fè yon transplantasyon cheve",
+      "propuesta": "Site 3 moun ki bezwen fè yon transplantasyon cheve toutbon"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 141,
+      "original": "Site 3 malè ki rèd menm jan ak kaka epi dekouvri pa gen papye twalèt",
+      "propuesta": "Site 3 bagay ki rèd menm jan ak lè w fin kaka epi ou dekouvri pa gen papye twalèt"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 146,
+      "original": "Site 3 rezon pou efase foto ak ansyen mennaj ou",
+      "propuesta": "Site 3 rezon pou pa efase foto ou ak ansyen mennaj ou"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 148,
+      "original": "Site 3 rezon pou kache story Instagram ou pou yon moun",
+      "propuesta": "Site 3 rezon pou kache piblikasyon tanporè ou sou Instagram pou yon moun"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 153,
+      "original": "Site 3 rezon ki fè yon moun kite mesaj ou sou seen",
+      "propuesta": "Site 3 rezon ki fè yon moun li mesaj ou men li pa reponn ou"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "Site 3 rezon ki ta fè w chanje oryantasyon seksyèl ou",
+      "propuesta": "Site 3 rezon ki ta fè w soti nan yon randevou amoure ak yon moun menm sèks avè w"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 159,
+      "original": "Site 3 règ debaz pou yon relasyon zanmi ak avantaj mache",
+      "propuesta": "Site 3 règ debaz pou yon relasyon kote zanmi konn fè sèks ansanm san yo pa mennaj mache byen"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 167,
+      "original": "Site 3 fason pou pa leve ak kò w ap fè w mal apre sèks",
+      "propuesta": "Site 3 fason pou evite kò w fè w mal apre sèks"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 179,
+      "original": "Site 3 pi move kote pou filme porno",
+      "propuesta": "Site 3 pi move kote pou filme pònografi"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 186,
+      "original": "Bay 3 konsèy pou mete toude boul yo nan bouch an menm tan",
+      "propuesta": "Bay 3 konsèy pou mete toude grenn yo nan bouch an menm tan"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 187,
+      "original": "Bay 3 eskiz apre ou fini nan 2 segonn",
+      "propuesta": "Bay 3 eskiz lè w voye nan 2 segonn"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 191,
+      "original": "Bay 3 rezon pou fè yon rapid kounye a menm",
+      "propuesta": "Bay 3 rezon pou w fè yon ti sèks rapid la a menm"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 196,
+      "original": "Bay 3 rezon pou voye yon foto toutouni",
+      "propuesta": "Bay 3 rezon pou voye yon foto tèt ou toutouni"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 199,
+      "original": "Bay 3 rezon pou pa poste foto ak mennaj ou sou rezo sosyal",
+      "propuesta": "Bay 3 rezon pou pa mete foto ak mennaj ou sou rezo sosyal"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 200,
+      "original": "Bay 3 rezon pou kache ou gen mennaj",
+      "propuesta": "Bay 3 rezon pou kache lefètke ou gen mennaj"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 202,
+      "original": "Bay 3 rezon pou padone oswa esplike yon pwoblèm ereksyon",
+      "propuesta": "Bay 3 rezon pou eskize oswa esplike poukisa kòk ou pa kanpe"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 204,
+      "original": "Bay 3 rezon pou sèvi ak navigasyon prive sou telefòn ou",
+      "propuesta": "Bay 3 rezon pou navige sou entènèt an prive ak telefòn ou"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 213,
+      "original": "Bay 3 rezon pou kache nan twalèt yon bis",
+      "propuesta": "Bay 3 rezon pou kache nan twalèt yon bis ki fè vwayaj long"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 221,
+      "original": "Bay 3 rezon pou patisipe nan yon reality show ak mennaj ou",
+      "propuesta": "Bay 3 rezon pou patisipe nan yon emisyon reyalite ak mennaj ou"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 222,
+      "original": "Bay 3 rezon pou ale nan yon reality show pandan w ap fè kòm si ou selibatè",
+      "propuesta": "Bay 3 rezon pou patisipe nan yon emisyon reyalite pandan w ap pran pòz ou selibatè"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 225,
+      "original": "Bay 3 rezon pou kouche ak papa a ak pitit gason an, men pa ak Sentespri a",
+      "propuesta": "Bay 3 rezon pou kouche ni ak Papa a ni ak Pitit Gason an (men pa ak Sentespri a)"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 227,
+      "original": "Bay 3 reyaksyon si mennaj ou ba w yon strap-on",
+      "propuesta": "Bay 3 reyaksyon si mennaj ou ba w yon fo penis ki gen senti pou mare l nan ren"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 228,
+      "original": "Bay 3 vrè rezon pou ale nan jim",
+      "propuesta": "Bay 3 vrè rezon pou ale nan sal espò"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 231,
+      "original": "Site 3 kòmantè ou ta ekri anba yon videyo porno",
+      "propuesta": "Site 3 kòmantè ou ta ekri anba yon videyo pònografi"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 234,
+      "original": "Site 3 bagay ki pi reyèl pase reality TV",
+      "propuesta": "Site 3 bagay ki pi reyèl pase fo tete nan yon emisyon reyalite kote moun ap chèche mennaj"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 238,
+      "original": "Site 3 bagay ou fè lè w cho",
+      "propuesta": "Site 3 bagay ou fè lè w anvi fè sèks"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 239,
+      "original": "Site 3 bagay ou fè mal anpil",
+      "propuesta": "Site 3 bagay ou pa konn fè ditou"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 255,
+      "original": "Site 3 jou nan ane a kote ou konnen ou pap benyen",
+      "propuesta": "Site 3 jou nan ane a kote ou konnen ou p ap benyen"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 256,
+      "original": "Site 3 eskiz ou ta bay si yo bare w ap eseye pran transpò san peye",
+      "propuesta": "Site 3 eskiz ou ta bay si yo bare w nan transpò san tikè"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 271,
+      "original": "Site 3 non tipik pou yon moun ki toujou nan fèt",
+      "propuesta": "Site 3 non moun ou konn jwenn souvan kay fi oswa gason ki toujou nan fèt"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 280,
+      "original": "Site 3 rezon pou pa mete mennaj ou ak pitit ou kòm wallpaper telefòn ou",
+      "propuesta": "Site 3 rezon pou pa mete foto mennaj ou ak pitit ou kòm imaj fon ekran telefòn ou"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 284,
+      "original": "Site 3 kondisyon pou vin aktè oswa aktris porno",
+      "propuesta": "Site 3 kondisyon pou vin aktè oswa aktris nan fim pònografi"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 295,
+      "original": "Site 3 pi gwo bagay ou janm mete nan bouch ou",
+      "propuesta": "Site 3 pi gwo bagay ou janm manje"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 315,
+      "original": "Site 3 bagay ou di tèt ou apre ou fin gade porno",
+      "propuesta": "Site 3 bagay ou di tèt ou apre ou fin gade pònografi"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 317,
+      "original": "Site 3 envansyon ki montre limanite ap desann",
+      "propuesta": "Site 3 envansyon ki montre limanite ap vin pi mal"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 319,
+      "original": "Site 3 kote ou ka mouye",
+      "propuesta": "Site 3 kote ou ka mouye kòk ou"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 323,
+      "original": "Site 3 fim ou ta renmen wè nan vèsyon porno",
+      "propuesta": "Site 3 fim ou ta renmen wè nan yon vèsyon pònografi"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 324,
+      "original": "Site 3 moun ou ta reponn telefòn yo pandan w ap fè sèks",
+      "propuesta": "Site 3 moun ou ta reponn si yo rele w pandan w ap fè sèks"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 330,
+      "original": "Site 3 aktè oswa aktris porno aktyèl",
+      "propuesta": "Site 3 aktè oswa aktris nan fim pònografi k ap travay kounye a"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 334,
+      "original": "Site 3 avantaj yon golden shower",
+      "propuesta": "Site 3 avantaj lè yon moun pipi sou ou pandan sèks"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 337,
+      "original": "Site 3 bagay ou aprann lè w ap gade reality TV",
+      "propuesta": "Site 3 bagay ou aprann lè w ap gade emisyon reyalite"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 339,
+      "original": "Site 3 bagay ou ka fè pandan w ap fè sèks an menm tan",
+      "propuesta": "Site 3 bagay ou ka fè an menm tan w ap fè sèks"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 344,
+      "original": "Site 3 bagay ou ta fè si ou te vin sèks opoze a",
+      "propuesta": "Site 3 bagay ou ta fè si ou te gen sèks opoze a pandan yon jou"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 355,
+      "original": "Site 3 dezavantaj lè w se aktè oswa aktris porno",
+      "propuesta": "Site 3 dezavantaj lè w se aktè oswa aktris nan fim pònografi"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 356,
+      "original": "Site 3 degizman sexy",
+      "propuesta": "Site 3 degizman ki ka fè moun anvi fè sèks"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 357,
+      "original": "Site 3 emoji ki gen sans seksyèl",
+      "propuesta": "Site 3 ti senbòl mesaj ki gen sans seksyèl"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 366,
+      "original": "Site 3 fraz tipik nan porno",
+      "propuesta": "Site 3 fraz moun konn di nan fim pònografi"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 373,
+      "original": "Site 3 peyi kote gwosè penis an mwayèn pi wo pase mwayèn mondyal",
+      "propuesta": "Site 3 peyi kote gwosè mwayèn penis pi gwo pase mwayèn mondyal la"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 377,
+      "original": "Site 3 metye ki parèt souvan nan fim porno",
+      "propuesta": "Site 3 metye ki parèt souvan nan fim pònografi"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 378,
+      "original": "Site 3 reality show ou ta defann kòm 'sa pa fatra televizyon'",
+      "propuesta": "Site 3 emisyon reyalite ou ta defann lè yon moun di se fatra nan televizyon"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 384,
+      "original": "Site 3 rezon pou refize yon sèks a twa",
+      "propuesta": "Site 3 rezon pou refize fè sèks an twa"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 386,
+      "original": "Site 3 rezon pou kouvri pati prive w ak sòs Seza",
+      "propuesta": "Site 3 rezon pou kouvri kòk ou ak sòs salad Seza"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 387,
+      "original": "Site 3 rezon pou sèvi ak yon senti chastete",
+      "propuesta": "Site 3 rezon pou sèvi ak yon senti ki anpeche moun fè sèks"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 391,
+      "original": "Site 3 prezidan Ayiti",
+      "propuesta": "Site 3 wa oswa rèn nan diferan peyi"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 393,
+      "original": "Site 3 siy ki montre li gen yon gwo penis anpil",
+      "propuesta": "Site 3 siy ki montre li gen yon penis ki gwo anpil"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 402,
+      "original": "Site 3 moun popilè ki deja nan prizon",
+      "propuesta": "Site 3 moun popilè ki deja pase nan prizon"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 403,
+      "original": "Site 3 kategori porno ki pi dwòl",
+      "propuesta": "Site 3 kategori pònografi ki pi dwòl"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 408,
+      "original": "Site 3 pi move siy zodiac",
+      "propuesta": "Site 3 pi move siy zodyak"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 410,
+      "original": "Site 3 pi bon avantaj fizik ou",
+      "propuesta": "Site 3 pi bèl karakteristik fizik ou"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 0,
+      "original": "Kiyès ki gen plis chans pou l pa konprann anyen fasil?",
+      "propuesta": "Kiyès ki gen plis chans pou l pa fin konprann sa k ap pase?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 6,
+      "original": "Kiyès ki gen plis chans pou l fini sou nèt aswè a?",
+      "propuesta": "Kiyès ki gen plis chans pou l vin sou nèt aswè a?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 8,
+      "original": "Kiyès ki gen plis chans pou l siviv plizyè ane sou yon zile dezè?",
+      "propuesta": "Kiyès ki gen plis chans pou l siviv plizyè ane sou yon zile san moun?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 9,
+      "original": "Kiyès ki gen plis chans pou l parèt nan Big Brother?",
+      "propuesta": "Kiyès ki gen plis chans pou l parèt nan yon emisyon reyalite tankou Big Brother?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 10,
+      "original": "Kiyès ki gen plis chans pou l toujou dòmi ak yon jwèt pelich?",
+      "propuesta": "Kiyès ki gen plis chans pou l toujou dòmi ak yon nounous?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 16,
+      "original": "Kiyès ki gen plis chans pou l panse li pi sexy pase jan li ye vre a?",
+      "propuesta": "Kiyès ki gen plis chans pou l panse li pi bèl pase jan li ye vre a?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 19,
+      "original": "Kiyès ki gen plis chans pou l di 'Mwen pap bwè aswè a' epi fini sou?",
+      "propuesta": "Kiyès ki gen plis chans pou l di 'Mwen p ap bwè aswè a' epi fini sou?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 20,
+      "original": "Kiyès ki gen plis chans pou l di 'Mwen pa rasis, men...' ?",
+      "propuesta": "Kiyès ki gen plis chans pou l di 'Mwen pa rasis, men...'?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 22,
+      "original": "Kiyès ki gen plis chans pou l sonje mennaj li anpil?",
+      "propuesta": "Kiyès ki gen plis chans pou mennaj li manke l anpil?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 23,
+      "original": "Kiyès ki gen plis chans pou l toujou sexy a 70 an?",
+      "propuesta": "Kiyès ki gen plis chans pou l pi atiran pase tout moun lè li gen 70 an?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 24,
+      "original": "Kiyès ki gen plis chans pou l obsede ak like sou rezo sosyal?",
+      "propuesta": "Kiyès ki gen plis chans pou l obsede ak kantite moun ki renmen piblikasyon li sou rezo sosyal?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 39,
+      "original": "Kiyès ki gen plis chans pou l te fè plis sèks oral sou fanm nan lavi li?",
+      "propuesta": "Kiyès ki gen plis chans pou l te niche plis vajen nan lavi li?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 40,
+      "original": "Kiyès ki gen plis chans pou l te fè plis sèks oral sou gason nan lavi li?",
+      "propuesta": "Kiyès ki gen plis chans pou l te souse plis kòk nan lavi li?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 72,
+      "original": "Kiyès ki gen plis chans pou l sèvi ak yon kapòt ankò?",
+      "propuesta": "Kiyès ki gen plis chans pou l sèvi ankò ak yon kapòt li deja itilize?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 78,
+      "original": "Kiyès ki gen plis chans pou l vin stripper?",
+      "propuesta": "Kiyès ki gen plis chans pou l vin yon moun ki dezabiye l pandan l ap danse pou lajan?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 84,
+      "original": "Kiyès ki gen plis chans pou l fè piercing nan pati jenital li?",
+      "propuesta": "Kiyès ki gen plis chans pou l pèse pati jenital li pou mete bijou?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 85,
+      "original": "Kiyès ki gen plis chans pou kapòt li ekspire?",
+      "propuesta": "Kiyès ki gen plis chans pou l kite dat kapòt li yo pase?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 95,
+      "original": "Kiyès ki gen plis chans pou l tatoo non yon moun li fèk konnen depi yon semèn?",
+      "propuesta": "Kiyès ki gen plis chans pou l tatwe non yon moun li fèk konnen depi yon semèn?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 98,
+      "original": "Kiyès ki gen plis chans pou l adopte?",
+      "propuesta": "Kiyès ki gen plis chans pou yo te adopte l?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 100,
+      "original": "Kiyès ki gen plis chans pou l twò kontwolè?",
+      "propuesta": "Kiyès ki gen plis chans pou l vle kontwole tout bagay?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 107,
+      "original": "Kiyès ki gen plis chans pou l yon sugar baby?",
+      "propuesta": "Kiyès ki gen plis chans pou l gen yon mennaj rich k ap okipe l pou lajan?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 109,
+      "original": "Kiyès ki gen plis chans pou l yon gwo pervè an kachèt?",
+      "propuesta": "Kiyès ki gen plis chans pou l obsede ak tout bagay an kachèt?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 111,
+      "original": "Kiyès ki gen plis chans pou l poste yon foto san l pa pran swen si lòt moun yo soti mal?",
+      "propuesta": "Kiyès ki gen plis chans pou l mete yon foto sou rezo sosyal san l pa pran swen si lòt moun yo mal parèt?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 112,
+      "original": "Kiyès ki gen plis chans pou paran li mete l nan pwoblèm paske li la aswè a?",
+      "propuesta": "Kiyès ki gen plis chans pou l pran nan bouch paran l paske li la aswè a?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 115,
+      "original": "Kiyès ki gen plis chans pou l posede pi gwo dildo a?",
+      "propuesta": "Kiyès ki gen plis chans pou l posede pi gwo fo penis la?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 118,
+      "original": "Kiyès ki gen plis chans pou l gen plis plim nan pati prive?",
+      "propuesta": "Kiyès ki gen plis chans pou l gen plis pwal nan pati prive l?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 125,
+      "original": "Kiyès ki gen plis chans pou l gen yon gwosès li pa t planifye?",
+      "propuesta": "Kiyès ki gen plis chans pou l ansent san l pa t planifye sa, oswa pou l ansent yon lòt moun pa aksidan?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 126,
+      "original": "Kiyès ki gen plis chans pou l gen pwòp reality show pa li?",
+      "propuesta": "Kiyès ki gen plis chans pou l gen pwòp emisyon reyalite pa li?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 132,
+      "original": "Kiyès ki gen plis chans pou l gade plis porno?",
+      "propuesta": "Kiyès ki gen plis chans pou l gade plis pònografi?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 1,
+      "original": "Benyen ak dlo frèt pandan 3 sezon fredi oswa fè 3 pwochen moun ou tonbe damou pou yo rejte w?",
+      "propuesta": "Benyen ak dlo frèt pandan 3 sezon fredi oswa 3 pwochen moun ou tonbe damou pou yo rejte w?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 3,
+      "original": "Bwè yon ti vè alkòl nan lonbrit yon moun ki plen plim oswa bo ak lang yon moun ki pa gen dan?",
+      "propuesta": "Bwè yon ti vè alkòl nan lonbrit yon moun ki plen pwal oswa bo ak lang yon moun ki pa gen dan?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 4,
+      "original": "Chanje sèks chak fwa ou etènye oswa pa ka fè diferans ant yon tibebe ak yon cupcake?",
+      "propuesta": "Chanje sèks chak fwa ou etènye oswa pa ka fè diferans ant yon tibebe ak yon ti gato?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 9,
+      "original": "Viv ak yon moun ki pa janm sispann chante fo oswa ak yon moun ki renmen kwit manje men li kwit terib?",
+      "propuesta": "Viv ak yon moun ki pa janm sispann chante fo oswa ak yon moun ki renmen fè manje men li pa konn kwit manje ditou?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 12,
+      "original": "Bay like pa aksidan sou yon vye foto ansyen mennaj ou oswa voye yon nude pa aksidan nan gwoup WhatsApp travay la?",
+      "propuesta": "Peze bouton 'renmen' pa aksidan sou yon vye foto ansyen mennaj ou oswa voye yon foto tèt ou toutouni pa aksidan nan gwoup WhatsApp travay la?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 14,
+      "original": "Rache plim kò yon moun san kay ak dan w oswa kite yon goriy sou kokayin mastibe w ak tout fòs li?",
+      "propuesta": "Rache pwal kò yon moun san kay ak dan w oswa kite yon goriy anba enfliyans kokayin mastibe w ak tout fòs li?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 24,
+      "original": "Genyen 50 000 dola oswa pi bon zanmi w genyen 1 milyon dola?",
+      "propuesta": "Genyen 6,5 milyon goud oswa pi bon zanmi w genyen 131 milyon goud?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 30,
+      "original": "Ale kay dantis chak semèn oswa kay pwoktolog chak mwa?",
+      "propuesta": "Ale kay dantis chak semèn oswa kay doktè ki espesyalize nan pwoblèm rektòm ak anis chak mwa?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 39,
+      "original": "Pipi sou tèt ou chak fwa ou ri oswa kaka sou tèt ou chak fwa ou pè?",
+      "propuesta": "Pipi sou ou chak fwa ou ri oswa kaka sou ou chak fwa ou pè?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 56,
+      "original": "Pile sou yon sereng sou yon pil crack oswa pase yon semèn nan yon kay abandone kote moun pran posesyon l?",
+      "propuesta": "Pile sou yon sereng sou yon pil krak oswa pase yon semèn nan yon kay abandone kote moun al rete san pèmisyon?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 57,
+      "original": "Èske ou ta pito dòmi uit èdtan nan dis minit, men reveye t'ap rele byen fò \"Mwen se yon griye!\" san rete pou trant minit kap vini yo, oswa pa janm bezwen dòmi, men gen pou kouche toujou tankou yon mannequin pou de zè de tan chak jou?",
+      "propuesta": "Dòmi uit èdtan nan dis minit sèlman, men lè w leve, rele 'Mwen se yon griyadè pen!' pandan 30 minit san rete, oswa pa janm bezwen dòmi, men oblije kanpe san bouje tankou yon manken pandan de zè chak jou?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 58,
+      "original": "Lè w kapab vin envizib nenpòt lè ou vle, men rad ou toujou vizib, oswa ou kapab mache nan mi yo, men son yon alam lè w ap fè sa?",
+      "propuesta": "Vin envizib nenpòt lè ou vle, men rad ou toujou vizib, oswa travèse mi men fè yon alam sonnen chak fwa?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 59,
+      "original": "Lè ou kapab tounen nan tan senk minit yon fwa pa jou, men gen yon poul kouri dèyè ou pou pwochen 24 èdtan yo, oswa ke yo te kapab sispann tan senk minit yon jou, men yo te kite konplètman fè tout cheve nan tèt fè sa?",
+      "propuesta": "Tounen senk minit ann aryè nan tan an yon fwa pa jou, men yon poul ap kouri dèyè w pandan 24 èdtan, oswa kanpe tan pandan senk minit pa jou, men pèdi tout pwal sou kò w chak fwa?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 60,
+      "original": "Lè w kapab vole, men se sèlman nan vitès yon moun k ap mache, oswa lè w kapab telepòte, men toujou parèt abiye tankou yon poul?",
+      "propuesta": "Vole, men sèlman nan vitès yon moun k ap mache, oswa parèt nenpòt kote ou vle san vwayaje men toujou abiye tankou yon poul?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 61,
+      "original": "Ke chak fwa ou antre nan yon chanm sirk mizik jwe oswa ke chak fwa ou kite tout moun prezan bat bravo ak soulajman?",
+      "propuesta": "Chak fwa ou antre nan yon chanm, mizik sirk jwe, oswa chak fwa ou soti, tout moun bat bravo paske yo soulaje?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 62,
+      "original": "Ke chak fwa ou etènye pantalon ou tonbe atè oswa ke chak fwa ou baye ou rele tankou yon kabrit?",
+      "propuesta": "Chak fwa ou etènye, pantalon ou tonbe atè, oswa chak fwa ou baye, ou rele tankou yon kabrit?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 63,
+      "original": "Chak fwa seleksyon Ayiti fè yon gòl, moun ki pi pre w la ba w yon gwo kalòt, oswa seleksyon an pa janm kalifye pou Mondyal ankò?",
+      "propuesta": "Chak fwa seleksyon Ayiti make yon gòl, moun ki pi pre w la ba w yon gwo kalòt, oswa viv nan yon mond kote Manno Sanon te fèt an Frans epi Ayiti pa t janm make premye gòl li kont Itali nan Koup di Mond 1974 la?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 68,
+      "original": "Pwochen prezidan an se yon ekstrémis relijye oswa seleksyon foutbòl nasyonal la pa janm kalifye pou Mondyal ankò?",
+      "propuesta": "Pwochen chèf peyi a se yon ekstremis relijye oswa seleksyon foutbòl nasyonal la pa janm kalifye pou Mondyal ankò?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 69,
+      "original": "Sèl amizman nan mond lan se emisyon makèt televizyon oswa heavy metal jwe fò nan tout kote piblik?",
+      "propuesta": "Sèl amizman nan mond lan se emisyon teleacha oswa mizik metal jwe byen fò nan tout kote piblik?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 73,
+      "original": "Toujou chwazi liy ki pi dousman oswa toujou jwenn twalèt la okipe lè ou bezwen li?",
+      "propuesta": "Toujou chwazi liy machin oswa fil moun ki avanse pi dousman an, oswa toujou jwenn twalèt la okipe lè ou bezwen li?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 75,
+      "original": "Yon reken atake w epi sèl zam ou se yon noodle pisin, oswa yon lous atake w epi sèl zam ou se balon dlo?",
+      "propuesta": "Yon reken atake w epi sèl bagay ou gen pou defann tèt ou se yon tib kimen pou flote nan pisin, oswa yon lous atake w epi sèl zam ou se balon plen dlo?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 78,
+      "original": "Ke tout ti timoun yo lonje dwèt sou ou epi yo kòmanse kriye oswa ke tout moun ki pi gran yo konfonn ou ak yon moun ki dwe yo lajan?",
+      "propuesta": "Tout ti timoun lonje dwèt sou ou epi yo kòmanse kriye, oswa tout granmoun aje pran w pou yon moun ki dwe yo lajan?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 81,
+      "original": "Pitit ou vin yon vedèt porno oswa ou oblije di l ou te youn?",
+      "propuesta": "Pitit ou vin yon vedèt nan fim pònografi oswa ou oblije di l ou te youn?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 82,
+      "original": "Manman w ekri istwa erotik ak ou kòm pèsonaj prensipal oswa bèlparan w kenbe yon tablo ou toutouni nan sal manje yo?",
+      "propuesta": "Manman w ekri istwa erotik kote ou se pèsonaj prensipal la oswa paran mennaj ou gen yon penti ki montre w toutouni nan sal manje yo?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 83,
+      "original": "Manman w mennen w mache ak yon las oswa pote w nan bra l toutan?",
+      "propuesta": "Manman w mennen w mache ak yon kòd tankou yon chen oswa pote w nan bra l toutan?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 84,
+      "original": "Pi bon zanmi w fè yon sèks a twa ak mennaj ou ak youn nan paran w, oswa li twonpe w nan biznis nou te kreye ansanm epi li kite w san senk?",
+      "propuesta": "Pi bon zanmi w fè sèks an twa ak mennaj ou ak youn nan paran w, oswa li twonpe w nan biznis nou te kreye ansanm epi li kite w san senk?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 86,
+      "original": "Mennaj ou kriye pandan sèks oswa joure w, epi mwen vle di JOURe w seryezman?",
+      "propuesta": "Mennaj ou kriye pandan sèks oswa joure w, epi se JOURe w toutbon?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 91,
+      "original": "Mennaj ou kenbe non ansyen mennaj li tatoo sou kò li epi li refize retire l, oswa li obsede pou fè w tatoo non pa li?",
+      "propuesta": "Mennaj ou kenbe non ansyen mennaj li tatwe sou kò l epi li refize retire l, oswa li obsede pou fè w tatwe non pa l?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 93,
+      "original": "Èske ou ta pito gen pwòp lonbraj ou eseye touye ou twa fwa pa jou, oswa soufri torsion tèstikul tèt ou?",
+      "propuesta": "Pwòp lonbraj ou eseye touye w twa fwa pa jou oswa ou soufri paske youn nan grenn ou yo tòde?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 95,
+      "original": "Youn nan bèlparan w rayi w ak tout kè li oswa li vrèman atire avè w epi sa vizib anpil?",
+      "propuesta": "Youn nan paran mennaj ou rayi w ak tout kè l oswa li santi yon gwo atraksyon pou ou epi li montre sa klè?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 96,
+      "original": "Reenkane kòm tibebe ansyen mennaj ou oswa kòm chen ki pi kontan nan mond lan?",
+      "propuesta": "Refèt kòm tibebe ansyen mennaj ou oswa kòm chen ki pi kontan nan mond lan?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 105,
+      "original": "Sèvitè yon milyonè ki gen bon kè oswa mennaj yon moun ki se yon vrè salòp?",
+      "propuesta": "Esklav yon milyonè ki gen bon kè oswa mennaj yon moun ki se yon vrè salòp?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 108,
+      "original": "Figi yon kanpay antivaksen oswa figi yon kanpay ki di chanjman klimatik pa egziste?",
+      "propuesta": "Figi yon kanpay kont vaksen oswa figi yon kanpay ki di chanjman klimatik pa egziste?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 113,
+      "original": "Chèf yon sekt oswa chèf yon katèl dwòg? Esplike repons ou",
+      "propuesta": "Chèf yon sèk relijye oswa chèf yon katèl dwòg? Esplike repons ou"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 115,
+      "original": "Yon moun san kay men kontan nan yon eta Demokrat nan Midwès Etazini, oswa Hitler de zan anvan li touye tèt li?",
+      "propuesta": "Yon moun san kay ki kontan nan yon gwo vil, oswa Hitler de zan anvan li touye tèt li?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 116,
+      "original": "Vegan oswa feminis?",
+      "propuesta": "Pa manje okenn pwodui ki soti nan bèt oswa defann dwa fanm?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 123,
+      "original": "Tatoo bouda w oswa fè yon piercing nan lang ou? Poukisa?",
+      "propuesta": "Tatwe bouda w oswa pèse lang ou pou mete yon bijou ladan l? Poukisa?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 124,
+      "original": "Tatoo yon penis oswa non ansyen mennaj ou?",
+      "propuesta": "Fè yon tatouaj ki reprezante yon penis oswa youn ki gen non ansyen mennaj ou?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 129,
+      "original": "Dòmi chak swa ak yon moustik ap fè bzzz nan zòrèy ou oswa tande 'Choucoune' nan fon chak fwa yon moun pale avè w?",
+      "propuesta": "Dòmi chak swa ak yon moustik ap fè bzzz nan zòrèy ou oswa tande 'Baby Shark' ap jwe nan fon chak fwa yon moun pale avè w?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 130,
+      "original": "Èske w oblije kominike sèlman atravè pwovèb envante oswa fè tout konvèsasyon ou fini ak yon moral absid?",
+      "propuesta": "Pale sèlman ak pwovèb ou envante oswa oblije fini tout konvèsasyon ak yon leson moral ki pa gen sans?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 132,
+      "original": "Èske w oblije dòmi ak yon zòrye ki toujou cho oswa douch ak yon douch ki joure w pandan w ap savon?",
+      "propuesta": "Dòmi ak yon zòrye ki toujou cho oswa benyen anba yon tèt douch k ap joure w pandan w ap savon kò w?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 134,
+      "original": "Toujou pale atravè yon maryonèt nan men oswa gen yon poupe seksyèl silikon kòm sèl mennaj ou?",
+      "propuesta": "Toujou pale atravè yon maryonèt ou mete nan men w oswa gen yon poupe silikon kòm sèl patnè seksyèl ou?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 135,
+      "original": "Èske w oblije mete yon kostim dinozò nan chak entèvyou travay oswa parèt nan chak maryaj abiye tankou yon kloun?",
+      "propuesta": "Oblije mete yon kostim dinozò nan chak entèvyou travay oswa parèt nan chak maryaj abiye tankou yon kloun?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 138,
+      "original": "Gen yon sèl plim nen 6 cm, epè epi enposib pou kase, oswa sèlman manje pizza ak Nutella?",
+      "propuesta": "Gen yon sèl pwal nen 6 cm, epè epi enposib pou kase, oswa gen dwa manje pitza ak Nutella sèlman?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 142,
+      "original": "Gen move jwèt avan sèks ak zanmi w oswa jwèt avan sèks ekstraòdinè ak granparan w?",
+      "propuesta": "Fè yon move jwèt anvan sèks ak zanmi w oswa yon jwèt anvan sèks ekstraòdinè ak granparan w?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 143,
+      "original": "Gen plim pibyen nan plas dan oswa dan nan plas plim pibyen?",
+      "propuesta": "Gen pwal pati prive w nan plas dan oswa dan nan plas pwal pati prive w?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 152,
+      "original": "Viv nan yon mond san porno oswa nan yon mond kote The Purge fèt yon fwa pa ane?",
+      "propuesta": "Viv nan yon mond san pònografi oswa nan yon mond kote The Purge fèt yon fwa pa ane?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 153,
+      "original": "Vomi chak fwa ou leve oswa soufri enkontinans?",
+      "propuesta": "Vomi chak fwa ou leve oswa pa ka kontwole lè w pipi?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "verdades",
+      "indice": 4,
+      "original": "Kiyès ou konn stalk sou entènèt?",
+      "propuesta": "Pwofil kiyès ou konn fouye sou entènèt an kachèt?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "verdades",
+      "indice": 5,
+      "original": "Èske ou janm poze tèt ou kesyon sou seksyalite w?",
+      "propuesta": "Èske ou janm gen dout sou oryantasyon seksyèl ou?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "verdades",
+      "indice": 6,
+      "original": "Èske ou janm voye foto toutouni de tèt ou?",
+      "propuesta": "Èske ou janm voye foto tèt ou toutouni?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "verdades",
+      "indice": 8,
+      "original": "Èske ou janm fè sèks a twa? Si non, bwè. Sa ka ede w rive fè youn",
+      "propuesta": "Èske ou janm fè sèks an twa? Si non, bwè. Sa ka ede w rive fè youn"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "verdades",
+      "indice": 9,
+      "original": "Èske ou janm fè yon rèv mouye? Rakonte l",
+      "propuesta": "Èske ou janm fè yon rèv erotik? Rakonte l"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "verdades",
+      "indice": 11,
+      "original": "Èske ou janm fè bagay ak plizyè moun nan menm lannuit?",
+      "propuesta": "Èske ou janm bo plizyè moun nan menm lannuit?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "verdades",
+      "indice": 18,
+      "original": "Ak konbyen moun ou deja fè bagay?",
+      "propuesta": "Konbyen moun ou deja bo ak pasyon?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "verdades",
+      "indice": 24,
+      "original": "Nou tout ap kouri yon maraton: kiyès ki rive an premye, kiyès ki prèske touse poumon li, epi kiyès ki triche?",
+      "propuesta": "Nou tout ap kouri yon maraton: kiyès ki rive an premye, kiyès ki prèske pèdi souf li, epi kiyès ki triche?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "verdades",
+      "indice": 27,
+      "original": "Ki plis fwa ou te masturbe nan yon jounen?",
+      "propuesta": "Konbyen fwa maksimòm ou janm mastibe nan yon sèl jounen?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "verdades",
+      "indice": 30,
+      "original": "Ki videyo porno ki pi dwòl ou janm gade?",
+      "propuesta": "Ki videyo pònografi ki pi dwòl ou janm gade?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "verdades",
+      "indice": 39,
+      "original": "Ki pozisyon seksyèl ou pi renmen? Fè yon demonstrasyon!",
+      "propuesta": "Ki pozisyon seksyèl ou pi renmen? Montre nou!"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "verdades",
+      "indice": 50,
+      "original": "Ki dènye fwa ou te masturbe?",
+      "propuesta": "Kilè dènye fwa ou te mastibe?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "verdades",
+      "indice": 52,
+      "original": "Konbyen gòje ou ta bezwen anvan ou bo ---- ak lang?",
+      "propuesta": "Konbyen vè alkòl ou ta bezwen bwè anvan ou bo ---- ak lang?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "verdades",
+      "indice": 60,
+      "original": "Ki jwè ou ta gade nan yon videyo XXX?",
+      "propuesta": "Ki jwè ou ta renmen wè nan yon videyo pònografi?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "verdades",
+      "indice": 70,
+      "original": "Èske ou ta fè sèks a twa ak de moun ki la a?",
+      "propuesta": "Èske ou ta fè sèks an twa ak de moun ki la a?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "verdades",
+      "indice": 86,
+      "original": "Èske ou janm fè sèks nan kabann bèlparan w?",
+      "propuesta": "Èske ou janm fè sèks nan kabann paran mennaj ou?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "verdades",
+      "indice": 89,
+      "original": "Èske ou janm fè yon rèv mouye sou yon moun ki la a?",
+      "propuesta": "Èske ou janm fè yon rèv erotik sou yon moun ki la a?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "verdades",
+      "indice": 93,
+      "original": "Zonbi anvayi nou: ki jwè ki gen yon bunker, kiyès ki mouri an premye, epi kiyès ki fè sèks ak yon zonbi?",
+      "propuesta": "Zonbi anvayi nou: ki jwè ki gen yon abri anba tè, kiyès ki mouri an premye, epi kiyès ki fè sèks ak yon zonbi?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "verdades",
+      "indice": 94,
+      "original": "Èske ou ta peye pou kouche ak yon moun ki la a? Konbyen? Ak kiyès?",
+      "propuesta": "Èske ou ta peye pou fè sèks ak yon moun ki la a? Konbyen? Kiyès?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "verdades",
+      "indice": 100,
+      "original": "Ki ti non ou ta renmen genyen si ou te yon vedèt porno?",
+      "propuesta": "Ki ti non ou ta renmen genyen si ou te yon vedèt nan fim pònografi?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "verdades",
+      "indice": 103,
+      "original": "Ki laj ou te genyen lè ou bay premye bo w? Bwè mwatye kantite sa a an gòje",
+      "propuesta": "A ki laj ou te bo yon moun pou premye fwa? Bwè mwatye kantite sa a an gòje"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "verdades",
+      "indice": 108,
+      "original": "Ki bagay ki pi anbarasan nou ta ka jwenn nan istorik rechèch ou?",
+      "propuesta": "Ki bagay ki pi anbarasan nou ta ka jwenn nan lis sa ou te chèche sou entènèt?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "verdades",
+      "indice": 115,
+      "original": "Kisa ou ta fè si ou dekouvri bòs ou atire avè w?",
+      "propuesta": "Kisa ou ta fè si ou dekouvri bòs ou santi yon atraksyon pou ou?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "verdades",
+      "indice": 117,
+      "original": "Kisa ou ta fè si ou jwenn yon vibratè sou tab bò kabann manman w?",
+      "propuesta": "Kisa ou ta fè si ou jwenn yon vibratè nan ti mèb bò kabann manman w lan?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "verdades",
+      "indice": 119,
+      "original": "Kisa ou ta fè si ou voye yon nude pa erè nan gwoup klas oswa travay epi ou pa ka efase l?",
+      "propuesta": "Kisa ou ta fè si ou voye foto tèt ou toutouni pa erè nan gwoup klas oswa travay la epi ou pa ka efase l?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "verdades",
+      "indice": 121,
+      "original": "Kisa ou ta fè si ou te sèks opoze a pandan yon jou?",
+      "propuesta": "Kisa ou ta fè si ou te gen sèks opoze a pandan yon jou?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "verdades",
+      "indice": 124,
+      "original": "Kisa ou ta fè si yon moun menase pou revele pi gwo sekrè w si ou pa peye 10 000 dola?",
+      "propuesta": "Kisa ou ta fè si yon moun menase devwale pi gwo sekrè w si ou pa peye l 1,3 milyon goud?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "verdades",
+      "indice": 128,
+      "original": "Kisa ou ta fè si yon moun ofri w 5 000 dola pou fè yon striptease devan 100 moun?",
+      "propuesta": "Kisa ou ta fè si yon moun ofri w 650 000 goud pou w danse ap dezabiye w devan 100 moun?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "verdades",
+      "indice": 130,
+      "original": "Kisa ou ta fè si mennaj ou mande w tatoo non li?",
+      "propuesta": "Kisa ou ta fè si mennaj ou mande w tatwe non li?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "verdades",
+      "indice": 131,
+      "original": "Kisa ou ta fè si premye fwa ou ale lakay bèlparan w ou bouche twalèt la?",
+      "propuesta": "Kisa ou ta fè si ou bouche twalèt la premye fwa ou ale lakay paran mennaj ou?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "verdades",
+      "indice": 136,
+      "original": "Kisa ou panse de sèks a twa?",
+      "propuesta": "Kisa ou panse de sèks an twa?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "verdades",
+      "indice": 137,
+      "original": "Kisa ---- ta pito: fini chak fraz ak yon jouman oswa rann gaz nan bouch nan chak fraz? Si ou devine mal, bwè",
+      "propuesta": "Kisa ---- ta pito: fini chak fraz ak yon jouman oswa wete gaz nan bouch li nan chak fraz? Si ou devine mal, bwè"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "verdades",
+      "indice": 142,
+      "original": "Ki kalite porno ou renmen?",
+      "propuesta": "Ki kalite pònografi ou renmen?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "verdades",
+      "indice": 146,
+      "original": "Èske ou ta kite mennaj ou pou 1 milyon dola?",
+      "propuesta": "Èske ou ta kite mennaj ou pou 131 milyon goud?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "verdades",
+      "indice": 155,
+      "original": "Si ansyen mennaj ou te fè porno, èske ou ta gade l?",
+      "propuesta": "Si ansyen mennaj ou te fè fim pònografi, èske ou ta gade yo?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "verdades",
+      "indice": 163,
+      "original": "Si ou te jwenn 1 dola pou chak moun ou deja fè bagay ak li, kisa ou ta ka achte kounye a?",
+      "propuesta": "Si ou te jwenn 130 goud pou chak moun ou deja bo ak pasyon, kisa ou ta ka achte kounye a?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "verdades",
+      "indice": 165,
+      "original": "Èske ou ta manje yon ravèt pou 300 dola? Ki pri ki pi ba ou ta aksepte?",
+      "propuesta": "Èske ou ta manje yon ravèt pou 39 000 goud? Ki pri ki pi ba ou ta aksepte?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "verdades",
+      "indice": 169,
+      "original": "Èske yo janm bare w ap gade porno?",
+      "propuesta": "Èske yo janm bare w ap gade pònografi?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "verdades",
+      "indice": 172,
+      "original": "Èske sa ta deranje w si mennaj ou te yon aktè oswa aktris porno?",
+      "propuesta": "Èske sa ta deranje w si mennaj ou te yon aktè oswa aktris nan fim pònografi?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "verdades",
+      "indice": 176,
+      "original": "Èske ou ta tatoo figi ---- sou kò w pou 50 000 dola?",
+      "propuesta": "Èske ou ta tatwe figi ---- sou kò w pou 6,5 milyon goud?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "verdades",
+      "indice": 177,
+      "original": "Èske ou ta vale espèm yon moun ou pa konnen pou 500 dola? Ki pri ki pi ba ou ta aksepte?",
+      "propuesta": "Èske ou ta vale espèm yon moun ou pa konnen pou 65 000 goud? Ki pri ki pi ba ou ta aksepte?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "verdades",
+      "indice": 182,
+      "original": "Èske ou gade porno?",
+      "propuesta": "Èske ou gade pònografi?"
     }
   ],
   "siguiente": [
     "non_ios",
-    "rules",
+    "retos",
     0
   ]
 }
