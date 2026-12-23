@@ -164,7 +164,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          99
+          199
         ]
       ]
     },
@@ -1528,12 +1528,33 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 95,
       "original": "일부러 상대가 더 원하게 만든 채 끝낸 적 없어",
       "propuesta": "상대가 더 하고 싶어 하는데 끝낸 적 없어"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 102,
+      "original": "둘 중 한 명과 후크업하고 싶어서 커플이 헤어졌으면 좋겠다고 바란 적 없어",
+      "propuesta": "둘 중 한 명을 꼬시고 싶어서 커플이 헤어졌으면 좋겠다고 바란 적 없어"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 136,
+      "original": "후크업하려고 누군가를 일부러 취하게 만든 적 없어",
+      "propuesta": "누군가를 꼬시려고 일부러 취하게 만든 적 없어"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 173,
+      "original": "부모님 앞에서 멀쩡한 척해 본 적 없어",
+      "propuesta": "부모님 앞에서 술에 안 취한 척해 본 적 없어"
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    100
+    200
   ]
 }
 <!-- AUDIT-END -->
