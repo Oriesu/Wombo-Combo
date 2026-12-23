@@ -100,6 +100,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           21
         ]
+      ],
+      "challenges123": [
+        [
+          0,
+          99
+        ]
       ]
     },
     "non_ios": {}
@@ -125,12 +131,173 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 19,
       "original": "Gezek penen «ishiw» sóziniń sinonim yamasa slang variantların aytıńlar",
       "propuesta": "Gezek penen «ishiw» sóziniń mániles sózlerin yamasa awızeki sóz dizbeklerin aytıńlar"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 0,
+      "original": "Aqırǵı 3 gezektegi soraw, gáp yamasa tapsırmanı eslep ayt",
+      "propuesta": "Aqırǵı 3 gezektegi sorawlardı, gáplerdi yamasa tapsırmalardı eslep ayt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 1,
+      "original": "Qol kerek bolmaytuǵın 3 is-árketti ayt",
+      "propuesta": "Qolıńdı isletpegen halda orınlawǵa bolatuǵın 3 isti ayt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 8,
+      "original": "Barlıq sózin biletuǵın 3 uyatsız qosıqtı ayt",
+      "propuesta": "Sózlerin hámme biletuǵın 3 jaman qosıqtı ayt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 13,
+      "original": "Awzıńa kirgen 3 óte úlken nárseni ayt",
+      "propuesta": "Kishkene awzıńa kirip kórgen 3 úlken nárseni ayt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 17,
+      "original": "Instagramdaǵı «telefon utıp al» konkurslarınan da jalǵan 3 nárseni ayt",
+      "propuesta": "Instagramdaǵı «tegin telefon utıp al» degen oyınlardan da jalǵan 3 nárseni ayt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 22,
+      "original": "Táwekel etiw kerek bolatuǵın 3 nárseni ayt",
+      "propuesta": "Burın táwekel etip kóriwiń kerek bolǵan 3 nárseni ayt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 23,
+      "original": "Sex-shoptan satıp alatuǵın 3 nárseni ayt",
+      "propuesta": "Jınıslıq oyınshıqlar dúkanınan satıp alatuǵın 3 nárseni ayt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 25,
+      "original": "Tómen túskenińde balıq iyisi kelgende aytatuǵın 3 gápińdi ayt",
+      "propuesta": "Awız benen jınıslıq qatnas waqtında balıq iyisi kelgende aytatuǵın 3 gápińdi ayt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 38,
+      "original": "Crushıńa sawǵa etetuǵın 3 nárseni ayt",
+      "propuesta": "Ushırasıp júrgen adamıńa sawǵa etetuǵın 3 nárseni ayt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 49,
+      "original": "Doggy-style waqtında qáte ketiwi múmkin 3 nárseni ayt",
+      "propuesta": "Tórt ayaqlap turıp seks qılǵanda qáte ketiwi múmkin bolǵan 3 nárseni ayt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 53,
+      "original": "Mikropenisti «kompensatsiya» etiwdiń 3 usılın ayt",
+      "propuesta": "Jınıslıq aǵzańnıń óte kishkeneliginiń ornın toltırıwdıń 3 usılın ayt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 56,
+      "original": "Yandex Go-da da, tósekte de aytıwǵa bolatuǵın 3 gápti ayt",
+      "propuesta": "Taksida da, tósekte de aytıwǵa bolatuǵın 3 gápti ayt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 73,
+      "original": "Bayramda tegin ishimlik alıwdıń 3 usılın ayt",
+      "propuesta": "Otırısta tegin ishimlik alıwdıń 3 usılın ayt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 74,
+      "original": "Nókis jolında 100 km tıǵın jasawdıń 3 usılın ayt",
+      "propuesta": "Qatnawı kóp úlken jolda 100 km tıǵın payda etiwdiń 3 usılın ayt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 75,
+      "original": "Birewdi úmitlendire beriwdiń 3 usılın ayt",
+      "propuesta": "Birew menen ushırasıwdı qayta-qayta keyinge qaldırıwdıń 3 usılın ayt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 78,
+      "original": "Exińe iz qaldırıwdıń 3 usılın ayt",
+      "propuesta": "Burınǵı súyiklińe iz qaldırıwdıń 3 usılın ayt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 85,
+      "original": "Internette viral bolıwdıń 3 usılın ayt",
+      "propuesta": "Internette tez tanılıwdıń 3 usılın ayt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 88,
+      "original": "Klubqa alkogol alıp kiriwdiń 3 usılın ayt",
+      "propuesta": "Túngi klubqa alkogoldı jasırın alıp kiriwdiń 3 usılın ayt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 89,
+      "original": "Moyındaǵı zasostı jasırıwdıń 3 usılın ayt",
+      "propuesta": "Súyiwden qalǵan izdi jasırıwdıń 3 usılın ayt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 92,
+      "original": "Óte milliyetshi adamdı tanıwdıń 3 belgisin ayt",
+      "propuesta": "Shekten tıs ońshıl kózqarastaǵı adamdı tanıwdıń 3 usılın ayt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 93,
+      "original": "Fuckboy yamasa ayalqumar adamdı tanıwdıń 3 belgisin ayt",
+      "propuesta": "Ayalqumar adamdı tanıwdıń 3 usılın ayt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 97,
+      "original": "Barda klient ilindiretuǵın xızmetker aytıwı múmkin 3 gápti ayt",
+      "propuesta": "Ayalqumar adam birew menen tanısıw ushın aytatuǵın 3 ádettegi gápti ayt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 99,
+      "original": "Jumıs intervyusında da, erotik oyınshıq prezentatsiyasında da aytıwǵa bolatuǵın 3 gápti ayt",
+      "propuesta": "Jumısqa kiriw ushın sáwbetlesiwde de, jınıslıq oyınshıqlar otırısında da aytıwǵa bolatuǵın 3 gápti ayt"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    0
+    100
   ]
 }
 <!-- AUDIT-END -->
