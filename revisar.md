@@ -101,6 +101,36 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           413
         ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          133
+        ]
+      ],
+      "preferencias": [
+        [
+          0,
+          145
+        ]
+      ],
+      "verdades": [
+        [
+          0,
+          179
+        ]
+      ],
+      "retos": [
+        [
+          0,
+          251
+        ]
+      ],
+      "equipos": [
+        [
+          0,
+          113
+        ]
       ]
     },
     "non_ios": {}
@@ -287,11 +317,585 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 391,
       "original": "Nomme 3 personnalités politiques francophones",
       "propuesta": "Nomme 3 rois ou reines de pays différents"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 2,
+      "original": "Qui est le plus susceptible d'être la première personne que tu appellerais pour faire disparaître un cadavre ?",
+      "propuesta": "Qui appellerais-tu en premier pour t'aider à faire disparaître un cadavre ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 3,
+      "original": "Qui est le plus susceptible d'être exclu d'un vol imaginaire ?",
+      "propuesta": "Qui serait la dernière personne que tu prendrais dans ton équipe pour un vol imaginaire ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 4,
+      "original": "Qui est le plus susceptible d'être la dernière personne à qui tu confierais ton enfant ?",
+      "propuesta": "À qui serais-tu le moins susceptible de confier ton enfant ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 9,
+      "original": "Qui est le plus susceptible de participer à une émission de téléréalité ?",
+      "propuesta": "Qui est le plus susceptible de participer à une émission de téléréalité comme Secret Story ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 13,
+      "original": "Qui est le plus susceptible d'embrasser vraiment bien ?",
+      "propuesta": "Qui est le plus susceptible d'être la personne qui embrasse le mieux ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 14,
+      "original": "Qui est le plus susceptible de conduire vraiment mal ?",
+      "propuesta": "Qui est le plus susceptible d'être la personne qui conduit le plus mal ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 24,
+      "original": "Qui est le plus susceptible d'être obsédé par les likes sur les réseaux sociaux ?",
+      "propuesta": "Qui est le plus susceptible d'être obsédé par les mentions « J'aime » sur les réseaux sociaux ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 42,
+      "original": "Qui est le plus susceptible d'avoir couché avec le plus de monde cette semaine ?",
+      "propuesta": "Qui est le plus susceptible d'avoir couché le plus souvent cette semaine ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 61,
+      "original": "Qui est le plus susceptible de ne tenir absolument pas longtemps au lit ?",
+      "propuesta": "Qui est le plus susceptible de jouir en quelques secondes au lit ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 70,
+      "original": "Qui est le plus susceptible de proposer de sortir puis d'avoir la flemme ?",
+      "propuesta": "Qui est le plus susceptible de proposer de sortir puis de ne plus avoir envie de bouger ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 71,
+      "original": "Qui est le plus susceptible de brûler énormément de calories en faisant l'amour ?",
+      "propuesta": "Qui est le plus susceptible de brûler le plus de calories en faisant l'amour ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 89,
+      "original": "Qui est le plus susceptible de se masturber très souvent ?",
+      "propuesta": "Qui est le plus susceptible de se masturber le plus souvent ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 107,
+      "original": "Qui est le plus susceptible d'être un sugar baby ?",
+      "propuesta": "Qui est le plus susceptible de sortir avec quelqu'un de riche en échange d'argent ou de cadeaux ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 109,
+      "original": "Qui est le plus susceptible d'être secrètement obsédé par le sexe ?",
+      "propuesta": "Qui est le plus susceptible d'être secrètement obsessionnel à propos de tout ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 111,
+      "original": "Qui est le plus susceptible de poster une photo sans se soucier de savoir si les autres sont horribles dessus ?",
+      "propuesta": "Qui est le plus susceptible de publier une photo sur les réseaux sociaux sans se soucier de savoir si les autres sont horribles dessus ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 132,
+      "original": "Qui est le plus susceptible de regarder énormément de porno ?",
+      "propuesta": "Qui est le plus susceptible de regarder le plus de porno ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "preferencias",
+      "indice": 11,
+      "original": "Liker par accident une vieille photo de ton ex ou envoyer par erreur un nude dans le groupe de discussion de ta job ?",
+      "propuesta": "Mettre un « J'aime » par accident sur une vieille photo de ton ex ou envoyer par erreur une photo de toi à poil dans le groupe WhatsApp de ta job ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "preferencias",
+      "indice": 24,
+      "original": "Repasser tous les examens de ta scolarité ou recommencer depuis le début le confinement de la pandémie ?",
+      "propuesta": "Repasser tous tes examens du lycée ou recommencer le confinement de la pandémie depuis le premier jour ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "preferencias",
+      "indice": 53,
+      "original": "Préféreriez-vous dormir huit heures en dix minutes, mais vous réveiller en criant « Je suis un grille-pain ! » non-stop pendant les trente prochaines minutes, ou ne jamais avoir besoin de dormir, mais devoir rester allongé comme un mannequin pendant deux heures chaque jour ?",
+      "propuesta": "Dormir huit heures en dix minutes, mais te réveiller en criant « Je suis un grille-pain ! » pendant les trente minutes suivantes, ou ne plus jamais avoir besoin de dormir, mais devoir rester debout, immobile comme un mannequin, pendant deux heures chaque jour ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "preferencias",
+      "indice": 54,
+      "original": "Pouvoir devenir invisible quand vous le souhaitez, mais vos vêtements restent visibles, ou pouvoir traverser les murs, mais déclencher une alarme en le faisant ?",
+      "propuesta": "Pouvoir devenir invisible quand tu le souhaites, mais tes vêtements restent visibles, ou pouvoir traverser les murs en déclenchant une alarme à chaque fois ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "preferencias",
+      "indice": 55,
+      "original": "Être capable de remonter le temps cinq minutes une fois par jour, mais se laisser poursuivre par un poulet pendant les 24 heures suivantes, ou être capable d'arrêter le temps cinq minutes par jour, tout en restant complètement nu ?",
+      "propuesta": "Pouvoir remonter le temps de cinq minutes une fois par jour, mais te faire poursuivre par une poule pendant les 24 heures suivantes, ou pouvoir arrêter le temps cinq minutes par jour, mais perdre tous tes poils et tes cheveux à chaque fois ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "preferencias",
+      "indice": 57,
+      "original": "Qu'à chaque fois que vous entrez dans une pièce, une musique de cirque retentit ou qu'à chaque fois que vous en sortez, toutes les personnes présentes applaudissent avec soulagement ?",
+      "propuesta": "Qu'une musique de cirque retentisse chaque fois que tu entres dans une pièce ou que tout le monde applaudisse de soulagement chaque fois que tu en sors ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "preferencias",
+      "indice": 60,
+      "original": "Que chaque message que tu envoies soit automatiquement copié à ton ou ta partenaire, ou que ton destin quotidien dépende d'un hamster qui décide si ta journée sera bonne ou horrible ?",
+      "propuesta": "Que chaque message WhatsApp que tu envoies soit automatiquement transmis à ton ou ta partenaire, ou que ton destin quotidien dépende d'un hamster qui décide si ta journée sera bonne ou horrible ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "preferencias",
+      "indice": 68,
+      "original": "Qu'un grand musée de ton pays consacre une exposition entière à ta vie amoureuse ou dormir pendant un mois dans un camion-poubelle ?",
+      "propuesta": "Que le Musée des beaux-arts de Montréal consacre une exposition entière à ta vie amoureuse ou dormir pendant un mois dans un camion à ordures ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "preferencias",
+      "indice": 74,
+      "original": "Que tous les petits enfants vous montrent du doigt et se mettent à pleurer ou que toutes les personnes âgées vous prennent pour quelqu'un qui leur doit de l'argent ?",
+      "propuesta": "Que tous les petits enfants te montrent du doigt et se mettent à pleurer ou que toutes les personnes âgées te prennent pour quelqu'un qui leur doit de l'argent ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "preferencias",
+      "indice": 76,
+      "original": "Que tous tes contacts reçoivent une notification chaque fois que tu chies ou chaque fois que tu couches avec quelqu'un ?",
+      "propuesta": "Que tous tes contacts WhatsApp reçoivent une notification chaque fois que tu chies ou chaque fois que tu couches avec quelqu'un ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "preferencias",
+      "indice": 77,
+      "original": "Que ta mère écrive des histoires érotiques dont tu es le personnage principal ou que tes beaux-parents aient un portrait de toi à poil dans leur salon ?",
+      "propuesta": "Que ta mère écrive des histoires érotiques dont tu es le personnage principal ou que tes beaux-parents aient un portrait de toi à poil dans leur salle à manger ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "preferencias",
+      "indice": 87,
+      "original": "Préféreriez-vous que votre propre ombre essaie de vous tuer trois fois par jour, ou que vous subissiez vous-même une torsion testiculaire ?",
+      "propuesta": "Que ta propre ombre essaie de te tuer trois fois par jour ou subir une torsion testiculaire ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "preferencias",
+      "indice": 97,
+      "original": "Être victime d'un énorme bad buzz par erreur ou ne plus jamais recevoir de sexe oral ?",
+      "propuesta": "Te faire lyncher sur les réseaux à tort ou ne plus jamais recevoir de sexe oral ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "preferencias",
+      "indice": 108,
+      "original": "Être un sans-abri heureux ou être Hitler deux ans avant son suicide ?",
+      "propuesta": "Être un sans-abri heureux dans une grande ville ou être Hitler deux ans avant son suicide ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "preferencias",
+      "indice": 119,
+      "original": "Avoir les cheveux de Trump ou les sourcils d'un politicien de ton pays ?",
+      "propuesta": "Avoir les cheveux de Trump ou les sourcils de Frida Kahlo ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "preferencias",
+      "indice": 123,
+      "original": "Devoir communiquer exclusivement à travers des proverbes inventés ou voir toutes vos conversations se terminer par une morale absurde ?",
+      "propuesta": "Ne pouvoir communiquer qu'avec des proverbes inventés ou devoir terminer chacune de tes conversations par une morale absurde ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "preferencias",
+      "indice": 125,
+      "original": "Devoir dormir avec un oreiller toujours chaud ou se doucher avec un pommeau de douche qui vous insulte pendant que vous vous savonnez ?",
+      "propuesta": "Dormir avec un oreiller toujours chaud ou te doucher avec un pommeau de douche qui t'insulte pendant que tu te savonnes ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "preferencias",
+      "indice": 131,
+      "original": "Avoir un poil de nez de 6 cm, épais et indestructible, ou ne pouvoir manger des pizzas qu'avec de la pâte à tartiner au chocolat ?",
+      "propuesta": "Avoir un poil de nez de 6 cm, épais et indestructible, ou ne pouvoir manger des pizzas qu'avec du Nutella ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "verdades",
+      "indice": 4,
+      "original": "Tu stalkes qui le plus souvent ?",
+      "propuesta": "De qui scrutes-tu le plus souvent les profils sur Internet ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "verdades",
+      "indice": 6,
+      "original": "T'as déjà envoyé des nudes ?",
+      "propuesta": "T'as déjà envoyé des photos de toi à poil ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "verdades",
+      "indice": 9,
+      "original": "T'as déjà fait un rêve érotique ? Raconte",
+      "propuesta": "T'as déjà eu un orgasme en dormant ? Raconte"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "verdades",
+      "indice": 33,
+      "original": "C'est quoi ta boisson alcoolisée préférée ?",
+      "propuesta": "C'est quoi ton cocktail préféré ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "verdades",
+      "indice": 70,
+      "original": "T'as déjà embrassé quelqu'un du même genre que toi ?",
+      "propuesta": "T'as déjà embrassé quelqu'un du même sexe que toi ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "verdades",
+      "indice": 73,
+      "original": "T'as déjà acheté un sex-toy ? Lequel ?",
+      "propuesta": "T'as déjà acheté un sextoy ? Lequel ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "verdades",
+      "indice": 78,
+      "original": "T'as déjà rencontré quelqu'un connu sur Internet ?",
+      "propuesta": "T'as déjà eu un rendez-vous amoureux avec quelqu'un rencontré sur Internet ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "verdades",
+      "indice": 81,
+      "original": "T'as déjà eu du sexe par téléphone ? Si oui, raconte.",
+      "propuesta": "T'as déjà fait l'amour au téléphone ? Si oui, raconte."
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "verdades",
+      "indice": 82,
+      "original": "T'as déjà couché avec quelqu'un du même genre que toi ?",
+      "propuesta": "T'as déjà couché avec quelqu'un du même sexe que toi ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "verdades",
+      "indice": 88,
+      "original": "T'as déjà fait un rêve érotique avec quelqu'un ici ?",
+      "propuesta": "T'as déjà eu un orgasme en dormant en rêvant de quelqu'un ici ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "verdades",
+      "indice": 98,
+      "original": "Tu voudrais quel pseudo si t'étais une star du porno ?",
+      "propuesta": "Tu voudrais quel surnom si t'étais une star du porno ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "verdades",
+      "indice": 117,
+      "original": "Tu ferais quoi si tu envoyais par erreur un nude dans le groupe de ta classe ou de la job et que tu pouvais pas le supprimer ?",
+      "propuesta": "Tu ferais quoi si tu envoyais par erreur une photo de toi à poil dans le groupe de ta classe ou de la job et que tu pouvais pas la supprimer ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "verdades",
+      "indice": 119,
+      "original": "Tu ferais quoi si tu étais du genre opposé pendant une journée ?",
+      "propuesta": "Tu ferais quoi si tu étais du sexe opposé pendant une journée ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "verdades",
+      "indice": 124,
+      "original": "Tu ferais quoi si tu découvrais que tu as couché sans le savoir avec un cousin ou une cousine éloignée ?",
+      "propuesta": "Tu ferais quoi si tu découvrais que tu as couché sans le savoir avec un cousin issu de germains ou une cousine issue de germains ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "verdades",
+      "indice": 164,
+      "original": "Tu aimes te faire prendre par derrière ?",
+      "propuesta": "Tu aimes recevoir une pénétration anale ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "verdades",
+      "indice": 176,
+      "original": "Tu coucherais avec quelqu'un du même genre que toi ?",
+      "propuesta": "Tu coucherais avec quelqu'un du même sexe que toi ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "retos",
+      "indice": 17,
+      "original": "Danse un tango avec ----.",
+      "propuesta": "Danse la salsa avec ----."
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "retos",
+      "indice": 25,
+      "original": "Embrasse un joueur du même genre que toi",
+      "propuesta": "Embrasse un joueur du même sexe que toi"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "retos",
+      "indice": 30,
+      "original": "Tous les autres joueurs doivent te donner une claque sur la partie du corps de leur choix ou faire un squat par joueur",
+      "propuesta": "Tous les autres joueurs doivent te donner une claque sur la partie du corps de leur choix, ou tu fais un squat par autre joueur"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "retos",
+      "indice": 32,
+      "original": "Change ta photo de profil pour tout le party avec une photo choisie par les autres",
+      "propuesta": "Change ta photo de profil WhatsApp pour tout le party avec une photo choisie par les autres"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "retos",
+      "indice": 37,
+      "original": "Commente « Ouh là, c'est HOT » sous la première photo qui apparaît quand tu ouvres Instagram",
+      "propuesta": "Commente « Wow, c'est sexy ! » sous la première photo qui apparaît quand tu ouvres Instagram"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "retos",
+      "indice": 42,
+      "original": "La prochaine fois qu'une fille va aux toilettes, transporte-la sur ton dos à l'aller et au retour",
+      "propuesta": "Chaque fois qu'une fille veut aller aux toilettes, porte-la sur ton dos à l'aller et au retour"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "retos",
+      "indice": 44,
+      "original": "Raconte la blague la plus offensante que tu connais",
+      "propuesta": "Raconte la blague la plus offensante que tu connaisses"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "retos",
+      "indice": 48,
+      "original": "Raconte l'un de tes rêves érotiques",
+      "propuesta": "Raconte un rêve où tu as eu un orgasme en dormant"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "retos",
+      "indice": 56,
+      "original": "Fais un bisou à toutes les personnes du même genre que toi",
+      "propuesta": "Fais un bisou à toutes les personnes du même sexe que toi"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "retos",
+      "indice": 57,
+      "original": "Fais un bisou à toutes les personnes du genre opposé",
+      "propuesta": "Fais un bisou à toutes les personnes du sexe opposé"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "retos",
+      "indice": 59,
+      "original": "Like les 5 premières photos de la première personne non célèbre qui apparaît sur Instagram",
+      "propuesta": "Mets un « J'aime » sur 5 photos de la première personne non célèbre que tu vois sur Instagram"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "retos",
+      "indice": 82,
+      "original": "Défie le joueur de ton choix à un concours de regard. Le premier qui cligne des yeux perd",
+      "propuesta": "Défie le joueur de ton choix à un concours de regards. Le premier qui cligne des yeux perd"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "retos",
+      "indice": 100,
+      "original": "Pendant un tour, termine toutes tes phrases par « et même au bout du monde ils le savent »",
+      "propuesta": "Pendant un tour, termine toutes tes phrases par « et même les Martiens le savent »"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "retos",
+      "indice": 106,
+      "original": "Le groupe choisit à qui tu dois envoyer en DM « On se voit ? »",
+      "propuesta": "Le groupe choisit à qui tu dois envoyer en message privé « On se voit ? »"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "retos",
+      "indice": 121,
+      "original": "Envoie un message proposant du sexe à la troisième personne dans tes conversations WhatsApp",
+      "propuesta": "Envoie un message proposant de faire l'amour à la troisième personne dans tes conversations WhatsApp"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "retos",
+      "indice": 122,
+      "original": "Envoie une demande à un compte Instagram privé choisi par les autres. Si le compte t'accepte avant la fin de la partie, choisis quelqu'un pour faire une imitation",
+      "propuesta": "Envoie une demande d'abonnement à un compte Instagram privé choisi par les autres. Si le compte t'accepte avant la fin de la partie, choisis quelqu'un pour faire une imitation"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "retos",
+      "indice": 127,
+      "original": "Écris à ton ex que tu lui manques",
+      "propuesta": "Écris à ton ex que cette personne te manque"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "retos",
+      "indice": 149,
+      "original": "Fais une battle de freestyle avec ----",
+      "propuesta": "Fais un duel de rap improvisé avec ----"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "retos",
+      "indice": 150,
+      "original": "Branle pendant 10 secondes le premier objet que tu trouves",
+      "propuesta": "Mime la masturbation du premier objet que tu trouves pendant 10 secondes"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "retos",
+      "indice": 154,
+      "original": "Prends une photo en faisant ressortir ton double menton et envoie-la à ton crush",
+      "propuesta": "Prends une photo en faisant ressortir ton double menton et envoie-la à la personne qui te plaît"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "retos",
+      "indice": 170,
+      "original": "Échange ton t-shirt avec quelqu'un d'un autre genre",
+      "propuesta": "Échange ton t-shirt avec quelqu'un du sexe opposé"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "retos",
+      "indice": 188,
+      "original": "Envoie un message vocal à quelqu'un en simulant ton meilleur orgasme",
+      "propuesta": "Envoie un message vocal WhatsApp à quelqu'un en simulant ton meilleur orgasme"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "retos",
+      "indice": 191,
+      "original": "Regarde ---- dans les yeux et dites chacun votre tour vos meilleures phrases de chanteur de reggaeton. Le premier qui rit ou sèche perd",
+      "propuesta": "Regarde ---- dans les yeux et citez chacun votre tour vos meilleures paroles de rap. Le premier qui rit ou sèche perd"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "retos",
+      "indice": 222,
+      "original": "Choisis une story Instagram au hasard et publie une imitation aussi fidèle que possible. Est-ce que la personne s'en rendra compte ?",
+      "propuesta": "Choisis une story Instagram au hasard et publie la tienne en l'imitant le plus fidèlement possible. Est-ce que la personne s'en rendra compte ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "retos",
+      "indice": 237,
+      "original": "Termine toutes tes phrases par « queue » pendant un tour",
+      "propuesta": "Termine toutes tes phrases par « mon chum » pendant un tour"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "equipos",
+      "indice": 4,
+      "original": "----, tu as 1 minute pour bien observer les vêtements de l'équipe adverse. Ensuite, quitte la pièce pendant qu'elle prépare 6 questions sur ses tenues. Si tu réponds correctement à 3, ton équipe gagne.",
+      "propuesta": "----, tu as 1 minute pour bien observer les vêtements de l'équipe adverse. Ensuite, quitte la pièce pendant qu'elle prépare 6 questions sur ses tenues. Si tu réponds correctement à 3 d'entre elles, ton équipe gagne."
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "equipos",
+      "indice": 69,
+      "original": "L'équipe adverse écrit 5 tounes. ----, choisis quelqu'un de ton équipe pour les fredonner en faisant « ouaf » comme un petit chien. Tu as 2 minutes pour toutes les deviner. Si tu les devines toutes, l'autre équipe perd. Sinon, la tienne perd.",
+      "propuesta": "L'équipe adverse note les titres de 5 tounes. ----, choisis quelqu'un de ton équipe pour les fredonner en faisant uniquement « ouaf » comme un petit chien. Tu as 2 minutes pour toutes les deviner. Si tu les devines toutes, l'autre équipe perd. Sinon, la tienne perd."
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "equipos",
+      "indice": 76,
+      "original": "La personne dont le cellulaire contient le plus de gigaoctets utilisés fait gagner son équipe.",
+      "propuesta": "La personne qui utilise le plus d'espace de stockage sur son cellulaire fait gagner son équipe."
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "equipos",
+      "indice": 83,
+      "original": "La première équipe à prendre un selfie de groupe où tout le monde fait le même geste gagne.",
+      "propuesta": "La première équipe à prendre un selfie de groupe où tout le monde fait la même grimace ou le même geste gagne."
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "equipos",
+      "indice": 97,
+      "original": "L'équipe capable de chanter le plus de refrains de tounes francophones nord-américaines connues gagne.",
+      "propuesta": "L'équipe capable de chanter ensemble le plus de refrains de tounes francophones nord-américaines connues gagne."
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "equipos",
+      "indice": 99,
+      "original": "L'équipe dont les membres possèdent le plus de montres et de bagues au total gagne",
+      "propuesta": "L'équipe dont les membres possèdent le plus de montres et de bagues au total gagne."
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "equipos",
+      "indice": 113,
+      "original": "Relais final de mime ! Chaque équipe écrit trois animaux différents pour l'autre. À tour de rôle, chaque équipe a une minute pour les deviner. Changez de mime après chaque bonne réponse. L'équipe qui devine le plus d'animaux gagne la partie. En cas d'égalité, recommencez avec trois autres animaux.",
+      "propuesta": "Relais final de mime ! Chaque équipe note trois animaux différents pour l'autre. À tour de rôle, chaque équipe a une minute pour les deviner. Changez de personne chargée de mimer après chaque bonne réponse. L'équipe qui devine le plus d'animaux gagne la partie. En cas d'égalité, recommencez avec trois autres animaux."
     }
   ],
   "siguiente": [
     "ios",
-    "quienMasProbableFrases",
+    "yoNuncaFrases",
     0
   ]
 }
