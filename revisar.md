@@ -5100,6 +5100,34 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 299,
       "original": "Smoothie",
       "propuesta": "Pirtelö"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "challenges123",
+      "indice": 150,
+      "original": "Nimeä 3 syytä perustaa OnlyFans-tili",
+      "propuesta": "Nimeä 3 syytä perustaa maksullinen aikuisviihdesivu"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "challenges123",
+      "indice": 152,
+      "original": "Nimeä 3 syytä, miksi vasemmalla olevan pelaajan OnlyFans-tilistä voisi tulla jättimenestys",
+      "propuesta": "Nimeä 3 syytä, miksi vasemmalla olevan pelaajan maksullisesta aikuisviihdesivusta voisi tulla jättimenestys"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "challenges123",
+      "indice": 150,
+      "original": "Nimeä 3 syytä perustaa OnlyFans-tili",
+      "propuesta": "Nimeä 3 syytä perustaa maksullinen aikuisviihdesivu"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "challenges123",
+      "indice": 152,
+      "original": "Nimeä 3 syytä, miksi vasemmalla olevan pelaajan OnlyFans-tilistä voisi tulla jättimenestys",
+      "propuesta": "Nimeä 3 syytä, miksi vasemmalla olevan pelaajan maksullisesta aikuisviihdesivusta voisi tulla jättimenestys"
     }
   ],
   "siguiente": null
