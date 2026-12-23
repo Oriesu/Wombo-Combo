@@ -154,6 +154,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           133
         ]
+      ],
+      "preferencias": [
+        [
+          0,
+          59
+        ]
       ]
     },
     "non_ios": {}
@@ -1334,12 +1340,173 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 125,
       "original": "I ani ubwanya bininge kukwata grossesse uno alingaki ke?",
       "propuesta": "I ani ubwanya bininge kwikala na difu dyɔkadi musaka ke nansha kupana muntu difu pampikwa kubongolola?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "preferencias",
+      "indice": 0,
+      "original": "Le ukatonga bika: kusukula na mema ya malili na ba hivers 3 nansha bantu 3 uno okolinga na kupwa baboya abe?",
+      "propuesta": "Le ukatonga bika: kusukula na mema a malili mu bitatyi 3 bya malili, nansha bantu 3 b'okaswa bakuboya?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "preferencias",
+      "indice": 2,
+      "original": "Le ukatonga bika: kutoma shot na nombril ya nsuki bininge nansha kupa kiss ya ludimi na muntu ubulwa mino?",
+      "propuesta": "Le ukatonga bika: kutoma shot mu kifuka kya mukolo wa difu kidi na nsuki mivule, nansha kupopela muntu ubulwa mino na ludimi?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "preferencias",
+      "indice": 3,
+      "original": "Le ukatonga bika: kushinta sexe kitatyi kyonso osinze nansha kukoka kuyuka ke bébé na cupcake?",
+      "propuesta": "Le ukatonga bika: kushintulula sexe yobe kitatyi kyonso osinze, nansha kubulwa kuyuka bupusane bwa bébé ne cupcake?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "preferencias",
+      "indice": 4,
+      "original": "Le ukatonga bika: kwenda kitatyi yonso udi ko glisser nansha kwenda na quatre pattes?",
+      "propuesta": "Le ukatonga bika: kwenda ne kuselela kitatyi kyonso, nansha kwenda pa maboko ne mafukameno?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "preferencias",
+      "indice": 9,
+      "original": "Le ukatonga bika: kumanija kitatyi kyonso muntu atuni 'Udi kwenda wapi?' nansha kumisanza kitatyi kyonso lwimbo ya star umo uno uyukile ebɛti?",
+      "propuesta": "Le ukatonga bika: kukwata orgasme kitatyi kyonso muntu watuna «Udi kwenda wapi?», nansha kumisanza kitatyi kyonso lwimbo lwa Fally Ipupa lwaimbwa?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "preferencias",
+      "indice": 11,
+      "original": "Le ukatonga bika: kupa like na accident na photo ya kala ya ex nobe nansha kutuma nude na erreur na groupe ya mwingilo?",
+      "propuesta": "Le ukatonga bika: kupana like pampikwa diswa pa photo ya kala ya ex nobe, nansha kutuma nude pampikwa diswa mu groupe WhatsApp ya mwingilo?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "preferencias",
+      "indice": 14,
+      "original": "Le ukatonga bika: kunyangwa kitatyi kyonso mbula esimbi abe nansha kwikala elengi mwanda wa bambwa?",
+      "propuesta": "Le ukatonga bika: kunyanga kitatyi kyonso mbula yakukwata, nansha kuba byakudya bisakibwa na bambwa?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "preferencias",
+      "indice": 20,
+      "original": "Le ukatonga bika: kukwata 50 000 dollars nansha meilleur ami nobe ukwata million 1?",
+      "propuesta": "Le ukatonga bika: kunekena 45 000 dollars US, nansha mulunda obe mutambe bonso anekena 900 000 dollars US?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "preferencias",
+      "indice": 21,
+      "original": "Le ukatonga bika: kulonga loterie nansha monguna nobe ya kikatampe abungisa argent na aye yonso?",
+      "propuesta": "Le ukatonga bika: kunekena loterie nansha mulwani obe mukatampe ajimije makuta andi onso?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "preferencias",
+      "indice": 22,
+      "original": "Le ukatonga bika: kuganga 'Waka Waka' kitatyi kyonso osilisi nansha kumanija kitatyi kyonso Shakira ebɛti?",
+      "propuesta": "Le ukatonga bika: kuganga «Waka Waka» kitatyi kyonso wakwata orgasme, nansha kukwata orgasme kitatyi kyonso Shakira waimba?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "preferencias",
+      "indice": 23,
+      "original": "Le ukatonga bika: kunena na diwi ya Mickey nansha kwivwana makanisi nobe na diwi ya chauffeur ya camion molangi ya myaka 50?",
+      "propuesta": "Le ukatonga bika: kunena ne diwi dya Mickey, nansha kuyuka malango obe ne diwi dya chauffeur wa camion wa myaka 50 utoma fwanka?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "preferencias",
+      "indice": 27,
+      "original": "Le ukatonga bika: dijina nobe ikale Adolf Hitler nansha kwikala na inekenya na aye, moustache yonso?",
+      "propuesta": "Le ukatonga bika: dijina dyobe dyikale Adolf Hitler, nansha mpala yobe ikale bu yandi, ne moustache yandi?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "preferencias",
+      "indice": 34,
+      "original": "Le ukatonga bika: kusuba raisin nansha kulonga besoin ananas?",
+      "propuesta": "Le ukatonga bika: kusuba raisin nansha kukunya ananas?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "preferencias",
+      "indice": 35,
+      "original": "Le ukatonga bika: kumisuba kitatyi kyonso oseki nansha kumisala besoin kitatyi kyonso obangi?",
+      "propuesta": "Le ukatonga bika: kumisuba kitatyi kyonso oseka, nansha kumikunya kitatyi kyonso otyina?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "preferencias",
+      "indice": 39,
+      "original": "Le ukatonga bika: kubotama riche ne kujimija yonso na myaka 50, nansha kubotama pauvre ne kulonga loterie na myaka 50?",
+      "propuesta": "Le ukatonga bika: kubutuka muzwi ne kujimija byonso pa myaka 50, nansha kubutuka umpikwa makuta ne kunekena loterie pa myaka 50?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "preferencias",
+      "indice": 47,
+      "original": "Le ukatonga bika: kwikala monka na vacances ke nansha kwivwana discours ya heure umo ya dictateur umo lubanga yonso?",
+      "propuesta": "Le ukatonga bika: kubulwapo vacances kabidi, nansha kuyuka discours ya Fidel Castro ya ngonga umo lubanga lonso?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "preferencias",
+      "indice": 49,
+      "original": "Le ukatonga bika: kutampa kwivwana nyama bibi ngonga 3 kupwa ya kusukula nansha kusukula enka kumeso ya bantu?",
+      "propuesta": "Le ukatonga bika: kubununa mununka mubi ngonga 3 kupwa kusukula, nansha kusukula enka ku meso a bantu?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "preferencias",
+      "indice": 53,
+      "original": "Would you rather sleep eight hours in just ten minutes but wake up screaming 'I'm a toaster!' for another thirty minutes, or never need to sleep but have to stand motionless like a mannequin for two hours every day?",
+      "propuesta": "Le ukatonga bika: kulala ngonga 8 mu minutes 10, ino pa kulamuka ogange «Ndi grille-pain!» mu minutes 30, nansha kubulwapo mpusa ya kulala, ino dimina bu mannequin pampikwa kutengatenga ngonga 2 difuku dyonso?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "preferencias",
+      "indice": 54,
+      "original": "Would you rather turn invisible whenever you want but your clothes remain visible, or walk through walls but trigger an alarm every time?",
+      "propuesta": "Le ukatonga bika: kwifisha kitatyi kyonso osaka, ino bivwalwa byobe bikidi kumonika, nansha kutabuka bisaka bya njibo ino alarme ilila misunsa yonso?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "preferencias",
+      "indice": 55,
+      "original": "Would you rather rewind time five minutes once a day but be chased by a hen for the next 24 hours, or stop time for five minutes a day but lose all your body hair when you do?",
+      "propuesta": "Le ukatonga bika: kujokela kunyuma minutes 5 musunsa umo difuku dyonso, ino nkoko ikulondela ngonga 24, nansha kwimikila kitatyi minutes 5 difuku dyonso ino ujimije misuki yonso ya mubidi?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "preferencias",
+      "indice": 56,
+      "original": "Would you rather be able to fly, but only at walking speed, or teleport anywhere but always arrive dressed as a chicken?",
+      "propuesta": "Le ukatonga bika: kupuluka mu diulu enka na lubilo lwa muntu wenda pa maulu, nansha kufika ku kifuko kyonso bukidi ino kitatyi kyonso ufike uvwele bu nkoko?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "preferencias",
+      "indice": 57,
+      "original": "Would you rather have circus music play every time you enter a room, or have everyone applaud with relief every time you leave?",
+      "propuesta": "Le ukatonga bika: kitatyi kyonso otwela mu kisuku, nyimbo ya cirque ilile, nansha kitatyi kyonso ofuma, bantu bonso bakupile maboko na nsangaji ya kufumapo kwobe?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "preferencias",
+      "indice": 58,
+      "original": "Would you rather have your pants fall down whenever you sneeze, or scream like a goat whenever you yawn?",
+      "propuesta": "Le ukatonga bika: pantalon yobe igwe kitatyi kyonso osinze, nansha ogange bu mbuji kitatyi kyonso wafungula kanwa na tulo?"
     }
   ],
   "siguiente": [
     "ios",
     "preferencias",
-    0
+    60
   ]
 }
 <!-- AUDIT-END -->
