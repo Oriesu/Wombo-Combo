@@ -106,6 +106,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           413
         ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          133
+        ]
       ]
     },
     "non_ios": {}
@@ -439,11 +445,921 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 400,
       "original": "Di' 3 vantaggi di andare a letto con il tuo migliore amico/a",
       "propuesta": "Di' 3 vantaggi di andare a letto con il tuo migliore amico o la tua migliore amica"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 0,
+      "original": "Chi è più probabile che sia un po' rincoglionito/a?",
+      "propuesta": "Chi pensate che sia un po' sulle nuvole?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 1,
+      "original": "Chi è più probabile che venga rapito/a?",
+      "propuesta": "Chi pensate che venga rapito/a?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 6,
+      "original": "Chi è più probabile che si riduca uno straccio stasera?",
+      "propuesta": "Chi pensate che si sbronzerà di brutto stasera?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 7,
+      "original": "Chi è più probabile che finisca in galera?",
+      "propuesta": "Chi pensate che finisca in galera?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 8,
+      "original": "Chi è più probabile che resista per anni su un'isola deserta?",
+      "propuesta": "Chi pensate che resista per anni su un'isola deserta?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 9,
+      "original": "Chi è più probabile che finisca al Grande Fratello?",
+      "propuesta": "Chi pensate che finisca al Grande Fratello?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 10,
+      "original": "Chi è più probabile che dorma ancora con un peluche?",
+      "propuesta": "Chi pensate che dorma ancora con un peluche?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 11,
+      "original": "Chi è più probabile che viva ancora con i genitori a 40 anni?",
+      "propuesta": "Chi pensate che viva ancora con i genitori a 40 anni?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 12,
+      "original": "Chi è più probabile che stia già bevendo dalla mattina?",
+      "propuesta": "Chi pensate che inizi a bere alcolici già di mattina?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 13,
+      "original": "Chi è più probabile che baci meglio?",
+      "propuesta": "Chi pensate che baci meglio?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 14,
+      "original": "Chi è più probabile che guidi peggio?",
+      "propuesta": "Chi pensate che guidi peggio?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 15,
+      "original": "Chi è più probabile che trovi lavoro in un circo?",
+      "propuesta": "Chi pensate che trovi lavoro in un circo?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 16,
+      "original": "Chi è più probabile che si creda più figo/a di quanto sia davvero?",
+      "propuesta": "Chi pensate che si creda più figo/a di quanto sia davvero?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 17,
+      "original": "Chi è più probabile che racconti una battuta e non faccia ridere nessuno?",
+      "propuesta": "Chi pensate che racconti una battuta e non faccia ridere nessuno?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 18,
+      "original": "Chi è più probabile che sparisca nel nulla durante una serata?",
+      "propuesta": "Chi pensate che sparisca nel nulla durante una serata?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 19,
+      "original": "Chi è più probabile che dica 'Stasera non bevo' e finisca ubriaco/a?",
+      "propuesta": "Chi pensate che dica 'Stasera non bevo' e finisca ubriaco/a?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 20,
+      "original": "Chi è più probabile che dica 'Io non sono razzista, però...' ?",
+      "propuesta": "Chi pensate che dica 'Io non sono razzista, però...'?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 21,
+      "original": "Chi è più probabile che conquisti il mondo?",
+      "propuesta": "Chi pensate che sarebbe capace di governare il mondo?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 22,
+      "original": "Chi è più probabile che senta di più la mancanza del partner?",
+      "propuesta": "A chi pensate che manchi di più il partner?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 23,
+      "original": "Chi è più probabile che sia ancora sexy a 70 anni?",
+      "propuesta": "Chi pensate che sarà il più sexy a 70 anni?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 24,
+      "original": "Chi è più probabile che sia ossessionato/a dai like sui social?",
+      "propuesta": "Chi pensate che sia ossessionato/a dai like sui social?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 25,
+      "original": "Chi è più probabile che faccia sesso stasera?",
+      "propuesta": "Chi pensate che faccia sesso stasera?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 26,
+      "original": "Chi è più probabile che sia il migliore a letto?",
+      "propuesta": "Chi pensate che sia il migliore a letto?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 27,
+      "original": "Chi è più probabile che sia il peggiore a letto?",
+      "propuesta": "Chi pensate che sia il peggiore a letto?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 28,
+      "original": "Chi è più probabile che da bambino/a fosse il più brutto/a?",
+      "propuesta": "Chi pensate che da bambino/a fosse il più brutto/a?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 29,
+      "original": "Chi è più probabile che sarebbe stato più felice negli anni '80?",
+      "propuesta": "Chi pensate che sarebbe stato più felice negli anni '80?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 30,
+      "original": "Chi è più probabile che vinca alla lotteria e perda il biglietto?",
+      "propuesta": "Chi pensate che vinca alla lotteria e perda il biglietto?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 31,
+      "original": "Chi è più probabile che vinca Hunger Games?",
+      "propuesta": "Chi pensate che vinca Hunger Games?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 32,
+      "original": "Chi è più probabile che vinca una medaglia olimpica?",
+      "propuesta": "Chi pensate che vinca una medaglia olimpica?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 33,
+      "original": "Chi è più probabile che vinca una medaglia paralimpica?",
+      "propuesta": "Chi pensate che vinca una medaglia paralimpica?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 34,
+      "original": "Chi è più probabile che faccia la stella marina durante il sesso?",
+      "propuesta": "Chi pensate che se ne stia immobile come una stella marina durante il sesso?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 35,
+      "original": "Chi è più probabile che faccia più rumore a letto?",
+      "propuesta": "Chi pensate che faccia più rumore a letto?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 36,
+      "original": "Chi è più probabile che faccia il miglior sesso orale?",
+      "propuesta": "Chi pensate che faccia il miglior sesso orale?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 37,
+      "original": "Chi è più probabile che faccia domande in continuazione durante un film o una serie?",
+      "propuesta": "Chi pensate che faccia domande in continuazione durante un film o una serie?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 38,
+      "original": "Chi è più probabile che faccia una domanda stupida?",
+      "propuesta": "Chi pensate che faccia una domanda stupida?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 39,
+      "original": "Chi è più probabile che abbia leccato più fighe in vita sua?",
+      "propuesta": "Chi pensate che abbia leccato più fighe in vita sua?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 40,
+      "original": "Chi è più probabile che abbia succhiato più cazzi in vita sua?",
+      "propuesta": "Chi pensate che abbia succhiato più cazzi in vita sua?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 41,
+      "original": "Chi è più probabile che abbia fatto finta di bere dall'inizio della partita?",
+      "propuesta": "Chi pensate che abbia fatto finta di bere dall'inizio della partita?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 42,
+      "original": "Chi è più probabile che abbia fatto più sesso questa settimana?",
+      "propuesta": "Chi pensate che abbia fatto più sesso questa settimana?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 43,
+      "original": "Chi è più probabile che dia fuoco alla casa cucinando?",
+      "propuesta": "Chi pensate che dia fuoco alla casa cucinando?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 44,
+      "original": "Chi è più probabile che faccia schifo a rimorchiare? Se stasera combina qualcosa, ha diritto alla rivincita",
+      "propuesta": "Chi pensate che faccia più fatica a rimorchiare? Se stasera combina qualcosa, ha diritto alla rivincita"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 45,
+      "original": "Chi è più probabile che ce l'abbia più grosso?",
+      "propuesta": "Chi pensate che ce l'abbia più grosso?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 46,
+      "original": "Chi è più probabile che non abbia voglia di uscire e poi non voglia più tornare a casa?",
+      "propuesta": "Chi pensate che non abbia voglia di uscire e poi non voglia più tornare a casa?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 47,
+      "original": "Chi è più probabile che venga tradito/a?",
+      "propuesta": "Chi pensate che venga tradito/a?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 48,
+      "original": "Chi è più probabile che rubi il partner a un amico/a?",
+      "propuesta": "Chi pensate che rubi il partner a un amico o a un'amica?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 49,
+      "original": "Chi è più probabile che si porti una giacca 'per sicurezza' anche con 30 °C?",
+      "propuesta": "Chi pensate che si porti una giacca 'per sicurezza' anche con 30 °C?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 50,
+      "original": "Chi è più probabile che abbia un preservativo con sé?",
+      "propuesta": "Chi pensate che abbia un preservativo con sé?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 51,
+      "original": "Chi è più probabile che uccida qualcuno per sbaglio?",
+      "propuesta": "Chi pensate che uccida qualcuno per sbaglio?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 52,
+      "original": "Chi è più probabile che tiri fuori l'argomento ex?",
+      "propuesta": "Chi pensate che tiri fuori l'argomento ex?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 53,
+      "original": "Chi è più probabile che muoia per primo durante un'apocalisse zombie?",
+      "propuesta": "Chi pensate che muoia per primo durante un'apocalisse zombie?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 54,
+      "original": "Chi è più probabile che muoia per primo in un film horror?",
+      "propuesta": "Chi pensate che muoia per primo in un film horror?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 55,
+      "original": "Chi è più probabile che muoia facendo una cazzata?",
+      "propuesta": "Chi pensate che muoia facendo una cazzata?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 56,
+      "original": "Chi è più probabile che muoia vergine?",
+      "propuesta": "Chi pensate che muoia vergine?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 57,
+      "original": "Chi è più probabile che abbia già bisogno di un altro drink?",
+      "propuesta": "Chi pensate che abbia già bisogno di un altro drink?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 58,
+      "original": "Chi è più probabile che finisca per aver bisogno di un fegato nuovo?",
+      "propuesta": "Chi pensate che abbia più urgentemente bisogno di un fegato nuovo?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 59,
+      "original": "Chi è più probabile che non risponda ai messaggi?",
+      "propuesta": "Chi pensate che non risponda ai messaggi?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 60,
+      "original": "Chi è più probabile che non lasci parlare nessuno durante una conversazione?",
+      "propuesta": "Chi pensate che non lasci parlare nessuno durante una conversazione?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 61,
+      "original": "Chi è più probabile che duri pochissimo a letto?",
+      "propuesta": "Chi pensate che duri pochissimo a letto?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 62,
+      "original": "Chi è più probabile che non abbia le mutande?",
+      "propuesta": "Chi pensate che non abbia le mutande?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 63,
+      "original": "Chi è più probabile che non ricordi niente dopo una serata?",
+      "propuesta": "Chi pensate che non ricordi niente dopo una serata?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 64,
+      "original": "Chi è più probabile che non si sposi mai?",
+      "propuesta": "Chi pensate che non si sposi mai?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 65,
+      "original": "Chi è più probabile che perda il telefono?",
+      "propuesta": "Chi pensate che perda il telefono?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 66,
+      "original": "Chi è più probabile che perda il passaporto in vacanza?",
+      "propuesta": "Chi pensate che perda il passaporto in vacanza?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 67,
+      "original": "Chi è più probabile che perda la verginità più tardi?",
+      "propuesta": "Chi pensate che perderà la verginità per ultimo?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 68,
+      "original": "Chi è più probabile che tradisca?",
+      "propuesta": "Chi pensate che tradisca?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 69,
+      "original": "Chi è più probabile che dia a suo figlio il nome di un personaggio di una serie, un film o un videogioco?",
+      "propuesta": "Chi pensate che dia a suo figlio il nome di un personaggio di una serie, un film o un videogioco?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 70,
+      "original": "Chi è più probabile che proponga di uscire e poi non abbia più voglia?",
+      "propuesta": "Chi pensate che proponga di uscire e poi non abbia più voglia?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 71,
+      "original": "Chi è più probabile che bruci più calorie facendo sesso?",
+      "propuesta": "Chi pensate che bruci più calorie facendo sesso?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 72,
+      "original": "Chi è più probabile che riutilizzi un preservativo?",
+      "propuesta": "Chi pensate che riutilizzi un preservativo?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 73,
+      "original": "Chi è più probabile che si faccia la madre o il padre di qualcuno qui?",
+      "propuesta": "Chi pensate che si faccia la madre o il padre di qualcuno qui?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 74,
+      "original": "Chi è più probabile che accetti qualsiasi piano?",
+      "propuesta": "Chi pensate che dica sempre di sì a qualsiasi proposta di uscire?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 75,
+      "original": "Chi è più probabile che cambi nome e si trasferisca in un altro paese?",
+      "propuesta": "Chi pensate che cambi nome e si trasferisca in un altro paese?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 76,
+      "original": "Chi è più probabile che si sposi per primo?",
+      "propuesta": "Chi pensate che si sposi per primo?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 77,
+      "original": "Chi è più probabile che si faccia suora?",
+      "propuesta": "Chi pensate che si faccia suora?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 78,
+      "original": "Chi è più probabile che diventi stripper?",
+      "propuesta": "Chi pensate che diventi spogliarellista?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 79,
+      "original": "Chi è più probabile che si spogli in pubblico?",
+      "propuesta": "Chi pensate che si spogli in pubblico?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 80,
+      "original": "Chi è più probabile che si addormenti in classe?",
+      "propuesta": "Chi pensate che si addormenti in classe?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 81,
+      "original": "Chi è più probabile che faccia amicizia con uno sconosciuto durante una serata?",
+      "propuesta": "Chi pensate che faccia amicizia con uno sconosciuto durante una serata?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 82,
+      "original": "Chi è più probabile che diventi famoso/a?",
+      "propuesta": "Chi pensate che diventi famoso/a?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 83,
+      "original": "Chi è più probabile che diventi ricco/a al casinò?",
+      "propuesta": "Chi pensate che diventi ricco/a al casinò?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 84,
+      "original": "Chi è più probabile che si faccia un piercing ai genitali?",
+      "propuesta": "Chi pensate che si faccia un piercing ai genitali?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 85,
+      "original": "Chi è più probabile che lasci scadere i preservativi?",
+      "propuesta": "Chi pensate che lasci scadere i preservativi?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 86,
+      "original": "Chi è più probabile che si lasci scappare un segreto?",
+      "propuesta": "Chi pensate che si lasci scappare un segreto?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 87,
+      "original": "Chi è più probabile che creda a qualunque cosa?",
+      "propuesta": "Chi pensate che creda a qualunque cosa?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 88,
+      "original": "Chi è più probabile che si masturbi in pubblico?",
+      "propuesta": "Chi pensate che si masturbi in pubblico?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 89,
+      "original": "Chi è più probabile che si masturbi più spesso?",
+      "propuesta": "Chi pensate che si masturbi più spesso?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 90,
+      "original": "Chi è più probabile che finisca in una rissa?",
+      "propuesta": "Chi pensate che finisca in una rissa?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 91,
+      "original": "Chi è più probabile che dimentichi i compleanni degli altri?",
+      "propuesta": "Chi pensate che dimentichi i compleanni degli altri?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 92,
+      "original": "Chi è più probabile che dimentichi il compleanno del partner?",
+      "propuesta": "Chi pensate che dimentichi il compleanno del partner?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 93,
+      "original": "Chi è più probabile che diventi calvo/a?",
+      "propuesta": "Chi pensate che diventi calvo/a?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 94,
+      "original": "Chi è più probabile che rida nel momento peggiore possibile?",
+      "propuesta": "Chi pensate che rida nel momento peggiore possibile?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 95,
+      "original": "Chi è più probabile che si tatui il nome di una persona conosciuta una settimana fa?",
+      "propuesta": "Chi pensate che si tatui il nome di una persona conosciuta una settimana fa?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 96,
+      "original": "Chi è più probabile che molli una scoreggia e poi giuri di non essere stato lui/lei?",
+      "propuesta": "Chi pensate che molli una scoreggia e poi giuri di non essere stato lui/lei?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 97,
+      "original": "Chi è più probabile che se ne vada per primo stasera?",
+      "propuesta": "Chi pensate che se ne vada per primo stasera?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 98,
+      "original": "Chi è più probabile che sia stato/a adottato/a?",
+      "propuesta": "Chi pensate che sia stato/a adottato/a?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 99,
+      "original": "Chi è più probabile che sia cliente VIP di un bordello?",
+      "propuesta": "Chi pensate che sia cliente VIP di un bordello?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 100,
+      "original": "Chi è più probabile che sia possessivo/a e controllante?",
+      "propuesta": "Chi pensate che sia possessivo/a e controllante?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 101,
+      "original": "Chi è più probabile che venga arrestato/a?",
+      "propuesta": "Chi pensate che venga arrestato/a?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 102,
+      "original": "Chi è più probabile che sia il primo ad avere figli?",
+      "propuesta": "Chi pensate che sia il primo ad avere figli?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 103,
+      "original": "Chi è più probabile che sia infedele?",
+      "propuesta": "Chi pensate che sia infedele?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 104,
+      "original": "Chi è più probabile che si faccia mantenere dal partner?",
+      "propuesta": "Chi pensate che si faccia mantenere dal partner?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 105,
+      "original": "Chi è più probabile che finisca povero/a?",
+      "propuesta": "Chi pensate che finisca povero/a?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 106,
+      "original": "Chi è più probabile che sia un professionista nello schivare i baci?",
+      "propuesta": "Chi pensate che sia un asso nello schivare i baci?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 107,
+      "original": "Chi è più probabile che faccia il sugar baby?",
+      "propuesta": "Chi pensate che si metta con una persona più ricca in cambio di sostegno economico?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 108,
+      "original": "Chi è più probabile che sia sottomesso/a durante il sesso?",
+      "propuesta": "Chi pensate che sia sottomesso/a durante il sesso?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 109,
+      "original": "Chi è più probabile che sia un pervertito/a in segreto?",
+      "propuesta": "Chi pensate che sia ossessionato/a da tutto ma non lo dia a vedere?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 110,
+      "original": "Chi è più probabile che sopravviva a Squid Game?",
+      "propuesta": "Chi pensate che sopravviva a Squid Game?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 111,
+      "original": "Chi è più probabile che pubblichi una foto senza fregarsene se gli altri sono venuti malissimo?",
+      "propuesta": "Chi pensate che pubblichi una foto sui social senza fregarsene se gli altri sono venuti malissimo?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 112,
+      "original": "Chi è più probabile che si prenda una ramanzina dai genitori per essere qui stasera?",
+      "propuesta": "Chi pensate che si prenda una ramanzina dai genitori per essere qui stasera?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 113,
+      "original": "Chi è più probabile che ci metta due settimane a rispondere a un messaggio?",
+      "propuesta": "Chi pensate che ci metta due settimane a rispondere a un messaggio?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 114,
+      "original": "Chi è più probabile che ti aiuti mentre abbracci il water?",
+      "propuesta": "Chi pensate che ti aiuti mentre abbracci il water?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 115,
+      "original": "Chi è più probabile che abbia il dildo più grande?",
+      "propuesta": "Chi pensate che abbia il dildo più grande?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 116,
+      "original": "Chi è più probabile che abbia il divieto d'ingresso in una discoteca?",
+      "propuesta": "Chi pensate che abbia il divieto d'ingresso in una discoteca?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 117,
+      "original": "Chi è più probabile che faccia più sesso in un solo giorno?",
+      "propuesta": "Chi pensate che faccia più sesso in un solo giorno?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 118,
+      "original": "Chi è più probabile che abbia più peli pubici?",
+      "propuesta": "Chi pensate che abbia più peli pubici?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 119,
+      "original": "Chi è più probabile che abbia il culo più bello?",
+      "propuesta": "Chi pensate che abbia il culo più bello?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 120,
+      "original": "Chi è più probabile che abbia genitori che sono fratello e sorella?",
+      "propuesta": "Chi pensate che abbia genitori che sono fratello e sorella?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 121,
+      "original": "Chi è più probabile che abbia i gusti musicali peggiori?",
+      "propuesta": "Chi pensate che abbia i gusti musicali peggiori?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 122,
+      "original": "Chi è più probabile che abbia problemi di prestazione a letto?",
+      "propuesta": "Chi pensate che abbia problemi di prestazione a letto?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 123,
+      "original": "Chi è più probabile che faccia sesso con una persona brutta?",
+      "propuesta": "Chi pensate che faccia sesso con una persona brutta?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 124,
+      "original": "Chi è più probabile che si faccia un/una prof per farsi alzare il voto?",
+      "propuesta": "Chi pensate che si faccia un/una prof per farsi alzare il voto?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 125,
+      "original": "Chi è più probabile che abbia o causi una gravidanza indesiderata?",
+      "propuesta": "Chi pensate che abbia una gravidanza non programmata o metta incinta qualcuno per sbaglio?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 126,
+      "original": "Chi è più probabile che finisca in un reality tutto suo?",
+      "propuesta": "Chi pensate che finisca in un reality tutto suo?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 127,
+      "original": "Chi è più probabile che lasci per primo il partner?",
+      "propuesta": "Chi pensate che lasci per primo il partner?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 128,
+      "original": "Chi è più probabile che finisca la serata vomitando?",
+      "propuesta": "Chi pensate che finisca la serata vomitando?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 129,
+      "original": "Chi è più probabile che prenda il Viagra?",
+      "propuesta": "Chi pensate che prenda il Viagra?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 130,
+      "original": "Chi è più probabile che lavori in una fattoria?",
+      "propuesta": "Chi pensate che lavori in una fattoria?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 131,
+      "original": "Chi è più probabile che vada in discoteca e non balli per niente?",
+      "propuesta": "Chi pensate che vada in discoteca e non balli per niente?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 132,
+      "original": "Chi è più probabile che guardi più porno?",
+      "propuesta": "Chi pensate che guardi più porno?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 133,
+      "original": "Chi è più probabile che torni con l'ex?",
+      "propuesta": "Chi pensate che torni con l'ex?"
     }
   ],
   "siguiente": [
     "ios",
-    "quienMasProbableFrases",
+    "preferencias",
     0
   ]
 }
