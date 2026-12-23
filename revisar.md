@@ -95,6 +95,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           21
         ]
+      ],
+      "challenges123": [
+        [
+          0,
+          79
+        ]
       ]
     },
     "non_ios": {}
@@ -253,12 +259,432 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 21,
       "original": "Unu na-atụgharị n’otu n’otu kpọọ movie villains",
       "propuesta": "N’otu n’otu, onye ọ bụla kwuo aha onye ọjọọ n’ihe nkiri"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 0,
+      "original": "Kwuo ajụjụ, okwu ma ọ bụ challenges ndị pụtara na turns 3 gara aga",
+      "propuesta": "Cheta ajụjụ, okwu ma ọ bụ ihe ịma aka pụtara n’oge ndị egwuregwu 3 gara aga"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 1,
+      "original": "Kpọọ activities 3 ị na-achọghị aka gị ime",
+      "propuesta": "Kpọọ ihe 3 ị pụrụ ime n’ejighị aka gị"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 2,
+      "original": "Kpọọ physical activities 3 ị nwere ike ime n’ime ụlọ gị",
+      "propuesta": "Kpọọ mmega ahụ 3 ị pụrụ ime n’ime ụlọ gị"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 4,
+      "original": "Kpọọ nri 3 ị ga-eji mee ka mood ahụ dị hot",
+      "propuesta": "Kpọọ nri 3 ị ga-eji kpalie agụụ mmekọahụ"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 5,
+      "original": "Kpọọ alternatives 3 maka Viagra",
+      "propuesta": "Kpọọ ihe 3 a pụrụ iji dochie Viagra"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 6,
+      "original": "Kpọọ ndị enyi 3 ị nwere ike iso lee porn",
+      "propuesta": "Kpọọ ndị enyi 3 unu pụrụ ile ihe nkiri mmekọahụ ọnụ"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 7,
+      "original": "Kpọọ anụmanụ 3 ị nwere ike imitate n’elu akwa. Imitate ha",
+      "propuesta": "Kpọọ anụmanụ 3 ị pụrụ iṅomi n’elu akwa. Ṅomie ha"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 8,
+      "original": "Kpọọ egwu ọjọọ 3 onye ọ bụla maara lyrics ya",
+      "propuesta": "Kpọọ egwu ọjọọ 3 onye ọ bụla maara okwu egwu ha"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 9,
+      "original": "Kpọọ celebrities 3 a ma ama maka nnukwu…",
+      "propuesta": "Kpọọ ndị ama ama 3 a maara maka nnukwu ihe ha nwere…"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 10,
+      "original": "Kpọọ obodo 3 ebe i meela sex",
+      "propuesta": "Kpọọ obodo 3 ebe i meela mmekọahụ"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 12,
+      "original": "Kpọọ ihe 3 ị kwesịghị iche banyere ha mgbe ị na-eme sex",
+      "propuesta": "Kpọọ ihe 3 ị kwesịghị iche banyere ha mgbe ị na-enwe mmekọahụ"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 15,
+      "original": "Kpọọ ihe funny 3 nwere ike ime gị na beauty salon",
+      "propuesta": "Kpọọ ihe ọchị 3 nwere ike ime gị n’ụlọ a na-edozi ntutu na ahụ"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 17,
+      "original": "Kpọọ ihe 3 dị fake karịa free-phone giveaway na Instagram",
+      "propuesta": "Kpọọ ihe ụgha 3 karịrị asọmpi ịnata ekwentị n’efu na Instagram"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 18,
+      "original": "Kpọọ obere ihe 3 ka na-eme gị wow",
+      "propuesta": "Kpọọ obere ihe 3 ka na-eju gị anya"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 19,
+      "original": "Kwuo ihe 3 kpatara single life ji ka mma",
+      "propuesta": "Kwuo ihe 3 kpatara ndụ onye na-enweghị onye ọ hụrụ n’anya ji ka mma"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 22,
+      "original": "Kpọọ ihe 3 i kwesịrị inye chance ma i nyeghị",
+      "propuesta": "Kpọọ ihe 3 i kwesịrị ịnwale n’oge gara aga ma i nwaleghị"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 23,
+      "original": "Kpọọ ihe 3 ị ga-azụta na sex shop",
+      "propuesta": "Kpọọ ihe 3 ị ga-azụta n’ụlọ ahịa ihe eji enwe mmekọahụ"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 24,
+      "original": "Kpọọ ihe 3 ị kpọrọ asị mgbe ị bụ nwata ma ugbu a ị hụrụ ha n’anya",
+      "propuesta": "Kpọọ ihe 3 na-asọ gị oyi mgbe ị bụ nwata ma ugbu a ị hụrụ ha n’anya"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 25,
+      "original": "Kwuo ihe 3 ị ga-ekwu mgbe ị gara down ma ihe ahụ na-esi ka azụ",
+      "propuesta": "Kwuo ihe 3 ị ga-ekwu mgbe i rutere n’akụkụ amụ ma ọ bụ ikpu mmadụ iji ọnụ mee mmekọahụ, ma ebe ahụ na-esi isi azụ"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 26,
+      "original": "Kwuo ihe 3 ị ga-ekwu mgbe size ahụ disappoint gị",
+      "propuesta": "Kwuo ihe 3 ị ga-ekwu mgbe nha ya na-emechu gị ihu"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 27,
+      "original": "Kwuo ihe 3 ị ga-ekwu mgbe i tetara na hangover",
+      "propuesta": "Kwuo ihe 3 ị ga-ekwu mgbe i tetara, isi na-afụ gị n’ihi mmanya ị ṅụrụ"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 28,
+      "original": "Kwuo ihe 3 ị ga-ekwu ma mmadụ banye wrong hole",
+      "propuesta": "Kwuo ihe 3 ị ga-ekwu ma onye gị na ya na-enwe mmekọahụ banye n’oghere na-ezighi ezi"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 29,
+      "original": "Kpọọ ihe 3 siri ike ịbanye na first try",
+      "propuesta": "Kpọọ ihe 3 siri ike itinye na mbọ mbụ"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 32,
+      "original": "Kpọọ ihe 3 ị ga-eme ma i ṅụọla Viagra nke ukwuu, date gị wee cancel",
+      "propuesta": "Kpọọ ihe 3 ị ga-eme ma i ṅụọla Viagra nke ukwuu, onye ị na ya nwere oge ị ga-ezute wee kagbuo ya"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 33,
+      "original": "Kpọọ ihe 3 ị kwesịghị ime n’oge religious service",
+      "propuesta": "Kpọọ ihe 3 ị pụrụ ime n’ụlọ ụka e wezụga ikpe ekpere"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 35,
+      "original": "Kpọọ ihe 3 ị ga-eme n’ime porn movie nke gị",
+      "propuesta": "Kpọọ ihe 3 ị ga-eme n’ihe nkiri mmekọahụ nke gị"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 36,
+      "original": "Kpọọ ihe 3 i gbajiri mgbe ị na-eme sex",
+      "propuesta": "Kpọọ ihe 3 i gbajiri mgbe ị na-enwe mmekọahụ"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 37,
+      "original": "Kwuo ihe 3 ị ga-agwa cat gị ma ọ hụ gị ka ị na-masturbate",
+      "propuesta": "Kwuo ihe 3 ị ga-agwa nwamba gị ma ọ hụ gị ka ị na-egbo onwe gị agụụ mmekọahụ"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 38,
+      "original": "Kpọọ gifts 3 ị ga-enye onye ị na-date",
+      "propuesta": "Kpọọ onyinye 3 ị ga-enye onye gị na ya na-akpa"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 39,
+      "original": "Kpọọ ihe 3 ị kwesịghị ikwu n’oge threesome",
+      "propuesta": "Kpọọ ihe 3 ị kwesịghị ikwu mgbe mmadụ atọ na-enwe mmekọahụ ọnụ"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 41,
+      "original": "Kpọọ ihe 3 ị gaghị agwa partner gị mgbe ị na-eme sex",
+      "propuesta": "Kpọọ ihe 3 ị gaghị agwa onye gị na ya na-akpa mgbe unu na-enwe mmekọahụ"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 42,
+      "original": "Kpọọ ihe 3 ị gaghị enwe ike ime ma lights agbanyụọ",
+      "propuesta": "Kpọọ ihe 3 ị gaghị enwe ike ime ma agbanyụọ ọkụ"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 43,
+      "original": "Kpọọ ihe 3 nwere ike iziga gị prison",
+      "propuesta": "Kpọọ ihe 3 nwere ike iziga gị n’ụlọ mkpọrọ"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 44,
+      "original": "Kpọọ ihe 3 ị na-akwadebe tupu ịga date",
+      "propuesta": "Kpọọ ihe 3 ị na-akwadebe tupu gị na onye ị hụrụ n’anya ezute"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 45,
+      "original": "Kpọọ ihe 3 ị nwere ike zoo n’ime anus gị",
+      "propuesta": "Kpọọ ihe 3 ị nwere ike zoo n’ime oghere ike gị"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 46,
+      "original": "Kpọọ ihe 3 nwere ike ime n’ime dark room nke nightclub",
+      "propuesta": "Kpọọ ihe 3 nwere ike ime n’ụlọ gbara ọchịchịrị n’ebe a na-agba egwu n’abalị"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 47,
+      "original": "Kpọọ ihe 3 nwere ike ime mgbe unu na-eji Ouija board",
+      "propuesta": "Kpọọ ihe 3 nwere ike ime mgbe unu na-eji mbadamba Ouija"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 49,
+      "original": "Kpọọ ihe 3 nwere ike ịga wrong mgbe unu na-eme sex on all fours",
+      "propuesta": "Kpọọ ihe 3 nwere ike ịga nke ọmaghị mgbe unu na-enwe mmekọahụ n’aka na ikpere"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 50,
+      "original": "Kpọọ ihe 3 nwere ike ịga wrong n’oge facial cumshot",
+      "propuesta": "Kpọọ ihe 3 nwere ike ịga nke ọmaghị mgbe mmiri nwoke na-awụ n’ihu mmadụ"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 51,
+      "original": "Kpọọ ihe 3 nwere ike ịga wrong n’oge livestream gbasara sexual fantasies",
+      "propuesta": "Kpọọ ihe 3 nwere ike ịga nke ọmaghị mgbe a na-agbasa ozi ozugbo banyere echiche mmekọahụ"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 52,
+      "original": "Kpọọ ihe 3 ị nwere ike ịhụ na toilet nke nightclub",
+      "propuesta": "Kpọọ ihe 3 ị pụrụ ịhụ n’ụlọ mposi nke ebe a na-agba egwu n’abalị"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 53,
+      "original": "Kpọọ ụzọ 3 ị ga-eji compensate micropenis",
+      "propuesta": "Kpọọ ụzọ 3 ị pụrụ isi kwụọ ụgwọ na amụ gị pere mpe nke ukwuu"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 55,
+      "original": "Kpọọ ihe 3 a pụrụ ịpịa ma ọ bụ squeeze",
+      "propuesta": "Kpọọ ihe 3 a pụrụ ịpịkọta"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 57,
+      "original": "Kpọọ ihe 3 bụ naanị show-off",
+      "propuesta": "Kpọọ ihe 3 mmadụ na-eme naanị iji gosi onwe ya"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 58,
+      "original": "Kpọọ ihe 3 ị ga-enwe n’obi ma nne gị na best friend gị emee sex",
+      "propuesta": "Kpọọ mmetụta 3 ị ga-enwe ma nne gị na ezigbo enyi gị nwee mmekọahụ"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 60,
+      "original": "Kpọọ ihe 3 nwere ike ime ka ị jụọ onwe gị gbasara sexuality gị",
+      "propuesta": "Kpọọ ihe 3 nwere ike ime ka ị jụọ onwe gị ụdị onye agụụ mmekọahụ na-adọrọ gị n’ebe ọ nọ"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 61,
+      "original": "Kpọọ ihe 3 na-eme ka ahụ gị gbaa jijiji",
+      "propuesta": "Kpọọ ihe 3 na-eme ka ajị ahụ gị kwụrụ ọtọ"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 65,
+      "original": "Kpọọ ihe 3 ruru unyi dịka toilet nke nightclub",
+      "propuesta": "Kpọọ ihe 3 ruru unyi dịka ụlọ mposi nke ebe a na-agba egwu n’abalị"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 66,
+      "original": "Kpọọ mmejọ 3 i meela n’ihe gbasara love",
+      "propuesta": "Kpọọ mmejọ 3 i meela n’ihe gbasara ịhụnanya"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 67,
+      "original": "Kwuo excuses 3 maka ihe kpatara ị zaghachighị WhatsApp message ikpeazụ",
+      "propuesta": "Kwuo ngọpụ 3 maka ihe kpatara ị zaghị ozi WhatsApp ikpeazụ"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 68,
+      "original": "Kwuo excuses 3 ga-eme ka oral sex ghara ịgụ dị ka cheating",
+      "propuesta": "Kwuo ngọpụ 3 dị mma iji kwado na iji ọnụ nwee mmekọahụ abụghị ịghọgbu onye gị na ya na-akpa"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 69,
+      "original": "Kwuo explanations 3 ị ga-enye ma mmadụ hụ gị ka ị na-masturbate",
+      "propuesta": "Kwuo nkọwa 3 ị ga-enye ma mmadụ hụ gị ka ị na-egbo onwe gị agụụ mmekọahụ"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 70,
+      "original": "Kpọọ ụzọ 3 ị ga-esi kwuo na shit na-akpọ gị nke ukwuu",
+      "propuesta": "Kpọọ ụzọ 3 ị ga-esi kwuo na ị na-achọsi ike ịga nsị"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 71,
+      "original": "Kpọọ sexual fetishes 3",
+      "propuesta": "Kpọọ ihe 3 pụrụ iche na-akpali agụụ mmekọahụ mmadụ"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 72,
+      "original": "Kpọọ ụzọ 3 ị ga-esi mebie wedding gị",
+      "propuesta": "Kpọọ ụzọ 3 ị ga-esi mebie emume agbamakwụkwọ gị"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 73,
+      "original": "Kpọọ ụzọ 3 ị ga-esi nweta free drinks na party ma ọ bụ hangout",
+      "propuesta": "Kpọọ ụzọ 3 ị ga-esi nweta mmanya n’efu n’oriri"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 74,
+      "original": "Kpọọ ụzọ 3 ị ga-esi kpatara traffic jam dị 100 km ogologo",
+      "propuesta": "Kpọọ ụzọ 3 ị ga-esi kpatara mkpọchi ụgbọala dị 100 km n’okporo ụzọ ukwu"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 77,
+      "original": "Kpọọ ụzọ 3 ị ga-esi gwa mmadụ na zip ya meghere",
+      "propuesta": "Kpọọ ụzọ 3 ị ga-esi gwa mmadụ na zipa uwe ogologo ọkpa ya ghe oghe"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 78,
+      "original": "Kpọọ ụzọ 3 ị ga-esi hapụ mark n’ahụ ex gị",
+      "propuesta": "Kpọọ ụzọ 3 ị ga-esi hapụ akara n’ahụ onye gị na ya kpaburu"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 79,
+      "original": "Kpọọ ụzọ 3 ị ga-esi gbasaa anus gị",
+      "propuesta": "Kpọọ ụzọ 3 ị ga-esi gbasaa oghere ike gị"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    0
+    80
   ]
 }
 <!-- AUDIT-END -->
