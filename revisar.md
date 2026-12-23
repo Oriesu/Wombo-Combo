@@ -121,6 +121,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           145
         ]
+      ],
+      "verdades": [
+        [
+          0,
+          99
+        ]
       ]
     },
     "non_ios": {}
@@ -3100,12 +3106,551 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 145,
       "original": "Tferneḍ ma tesselqeḍ atay iḥman: ɣef ordinateur amaynut, neɣ ɣef parties intimes-ik?",
       "propuesta": "Tefsiḍ-d lkas n watay iḥman: tferneḍ ad yeɣli ɣef uselkim-ik amaynut, neɣ ɣef uzuf-ik?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "verdades",
+      "indice": 0,
+      "original": "---- ɣer wanwa n lḥayawan i yettemcabi?",
+      "propuesta": "---- ɣer wanwa n uɣersiw i yettemcabi?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "verdades",
+      "indice": 1,
+      "original": "Anwa personnage de dessin animé i tebɣiḍ ad teṭṭseḍ yid-s?",
+      "propuesta": "Anwa awadem n usaru n tugniwin yettḥerriken i tebɣiḍ ad teṭṭseḍ yid-s?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "verdades",
+      "indice": 2,
+      "original": "Acḥal n leɛmer i tesɛiḍ mi tṛuḥ virginity-ik, u d anwa?",
+      "propuesta": "Acḥal n leɛmer i tesɛiḍ mi tesɛiḍ assaɣ amezwaru n tuzzuft, u d anwa yid-k?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "verdades",
+      "indice": 3,
+      "original": "Deg l'élection taneggarut, anwa parti i tefkiḍ ṣṣut?",
+      "propuesta": "Deg tefrant taneggarut, anwa akabar i tefkiḍ ṣṣut?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "verdades",
+      "indice": 4,
+      "original": "Anwa i tetstalk-iḍ s waṭas?",
+      "propuesta": "Anwa i tettɛassaḍ s tuffra deg Internet?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "verdades",
+      "indice": 5,
+      "original": "Yella wass i tcukkeḍ deg orientation sexuelle-ik?",
+      "propuesta": "Yella wass i tcukkeḍ ɣef win tḥemmleḍ deg tuzzuft?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "verdades",
+      "indice": 6,
+      "original": "Tuzneḍ yakan photo nue?",
+      "propuesta": "Tuzneḍ yakan tugna n yiman-ik ɛaryan?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "verdades",
+      "indice": 8,
+      "original": "Txedmeḍ yakan threesome?",
+      "propuesta": "Tesɛiḍ yakan assaɣ n tuzzuft gar kraḍ n yimdanen?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "verdades",
+      "indice": 9,
+      "original": "Twalid yakan rêve érotique? Ḥku-d.",
+      "propuesta": "Twalaḍ yakan targit n tuzzuft ideg yesɛa-k orgasme? Ḥku-d."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "verdades",
+      "indice": 10,
+      "original": "Yella win i k-yerzan ɣer lit?",
+      "propuesta": "Yella win i k-yeqqnen ɣer wussu?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "verdades",
+      "indice": 11,
+      "original": "Yella yiḍ anda tesmeɣreḍ neɣ tqarbeḍ d waṭas n yimdanen?",
+      "propuesta": "Yella yiḍ anda tesudneḍ aṭas n yimdanen?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "verdades",
+      "indice": 12,
+      "original": "Tfeɣeḍ yakan bla ma txellṣeḍ compte?",
+      "propuesta": "Teffɣeḍ yakan bla ma txellṣeḍ lḥisab?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "verdades",
+      "indice": 14,
+      "original": "Acu n laqab i tefkeḍ i parties intimes-ik?",
+      "propuesta": "Acu n laqab ara tefkeḍ i yiḥricen-ik n tuzzuft?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "verdades",
+      "indice": 15,
+      "original": "Amek i tḥesbeḍ ---- deg lit?",
+      "propuesta": "Amek i tḥesbeḍ ---- deg wussu?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "verdades",
+      "indice": 16,
+      "original": "Amek i d-yella sex-ik aneggaru?",
+      "propuesta": "Amek i d-llan wassaɣen-ik ineggura n tuzzuft?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "verdades",
+      "indice": 18,
+      "original": "D acḥal n yimdanen i tesmeɣreḍ neɣ tqarbeḍ?",
+      "propuesta": "D acḥal n yimdanen i tesudneḍ?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "verdades",
+      "indice": 19,
+      "original": "Acḥal n leɛmer i tesɛiḍ mi txedmeḍ sex amezwaru?",
+      "propuesta": "Acḥal n leɛmer i tesɛiḍ mi tesɛiḍ assaɣ amezwaru n tuzzuft?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "verdades",
+      "indice": 20,
+      "original": "D anwa artiste i tebɣiḍ ad tesɛeddiḍ yid-s yiḍ n folie?",
+      "propuesta": "D anwa anaẓur i tebɣiḍ ad tesɛeddiḍ yid-s yiḍ n tkerkas?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "verdades",
+      "indice": 21,
+      "original": "Acḥal n leɛmer i tesɛiḍ deg premier baiser?",
+      "propuesta": "Acḥal n leɛmer i tesɛiḍ mi tesudneḍ i tikkelt tamezwarut?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "verdades",
+      "indice": 22,
+      "original": "D anwa célèbre i tebɣiḍ ad txedmeḍ yid-s sex?",
+      "propuesta": "D anwa amdan yettwassnen i tebɣiḍ ad teṭṭseḍ yid-s?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "verdades",
+      "indice": 23,
+      "original": "D anwa i txedmeḍ yid-s meilleur sex deg tudert-ik? Ḥku-d!",
+      "propuesta": "Akked wanwa i tesɛiḍ assaɣ n tuzzuft igerrzen akk deg tudert-ik? Ḥku-d!"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "verdades",
+      "indice": 25,
+      "original": "Tettamneḍ s leɛyunen/les esprits?",
+      "propuesta": "Tettamneḍ s leɛyunan?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "verdades",
+      "indice": 26,
+      "original": "Anda i txedmeḍ sex deg umkan i iɣawben akk?",
+      "propuesta": "Anda i tesɛiḍ assaɣ n tuzzuft deg umkan ur nelli d lɛada akk?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "verdades",
+      "indice": 27,
+      "original": "Acḥal n tikwal i d-teţţţemxelleḍ deg yiwen wass?",
+      "propuesta": "Acḥal n tikkal i tmasturbiḍ ugar akk deg yiwen wass?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "verdades",
+      "indice": 31,
+      "original": "Acu d plus gros problème i txedmeḍ mi tellaḍ d aqcic/taqcict?",
+      "propuesta": "Acu d tamxessart tameqqrant akk i txedmeḍ mi telliḍ d ameẓẓyan?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "verdades",
+      "indice": 32,
+      "original": "Acu n position sexuelle i tjerbeḍ i iɣawben akk?",
+      "propuesta": "Acu n usudus n tfekka deg wassaɣ n tuzzuft i tɛerḍeḍ i ur nelli d lɛada akk?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "verdades",
+      "indice": 33,
+      "original": "Acu d boisson alcoolisée i tḥemleḍ aṭas?",
+      "propuesta": "Acu d isem n cocktail i tḥemmleḍ aṭas?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "verdades",
+      "indice": 34,
+      "original": "Acu d fantasme sexuel-ik?",
+      "propuesta": "Acu n lebɣi n tuzzuft i tesɛiḍ deg uxemmem-ik?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "verdades",
+      "indice": 35,
+      "original": "Acḥal n swayeɛ i teqqimeḍ ur teṭṭiseḍ ara deg record-ik?",
+      "propuesta": "Acḥal n tsaɛtin ugar akk i teqqimeḍ war ma teṭṭseḍ?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "verdades",
+      "indice": 36,
+      "original": "Acu d lxiṛf ameqqran i tesɛiḍ?",
+      "propuesta": "D acu i tugadeḍ akk?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "verdades",
+      "indice": 37,
+      "original": "Acu d meilleure qualité deg-k?",
+      "propuesta": "Acu d lḥaǧa yelhan akk deg-k?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "verdades",
+      "indice": 38,
+      "original": "Acu d pire défaut deg-k?",
+      "propuesta": "Acu d lḥaǧa diri akk deg-k?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "verdades",
+      "indice": 40,
+      "original": "Acu d lɛada i ur tettiniḍ ara i ḥedd?",
+      "propuesta": "Acu i tḥemmleḍ ad txedmeḍ maca tettḥecmeḍ ad t-tiniḍ i ḥedd?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "verdades",
+      "indice": 41,
+      "original": "Anda d umkan i yeɛreq akk i txedmeḍ grand besoin?",
+      "propuesta": "Anda d umkan i yeɛreq akk i deg teḥwaǧeḍ ad txedmeḍ lḥaǧa-k tameqqrant?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "verdades",
+      "indice": 43,
+      "original": "Acu d lḥaǧa tamessxaṛt i txedmeḍ deg lit?",
+      "propuesta": "Acu d lḥaǧa ixemǧen akk i txedmeḍ deg wussu?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "verdades",
+      "indice": 44,
+      "original": "Acu d pire rendez-vous i tesɛiḍ? Acuɣer?",
+      "propuesta": "Anta d timlilit n tayri diri akk i tesɛiḍ? Acuɣer?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "verdades",
+      "indice": 45,
+      "original": "Acu d moment le plus gênant deg tudert-ik?",
+      "propuesta": "Melmi i teḥcemḍ ugar akk deg tudert-ik?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "verdades",
+      "indice": 46,
+      "original": "Acḥal i d-yili prix n yiḍ yid-k?",
+      "propuesta": "Acḥal n yidrimen i izmer ad yeswa yiḍ yid-k?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "verdades",
+      "indice": 47,
+      "original": "Ma tukiḍ mbaɛd 100 n yiseggasen d amsemmad, acu d sual amezwaru ara tefkeḍ?",
+      "propuesta": "Ma d-tukiḍ deffir 100 n yiseggasen d amsemmad, acu d asteqsi amezwaru ara d-tefkeḍ?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "verdades",
+      "indice": 48,
+      "original": "Anwa-tent 3 n apps i tḥemleḍ aṭas deg téléphone-ik?",
+      "propuesta": "Anta-tent 3 n yisnasen i tḥemmleḍ aṭas deg tilifun-ik?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "verdades",
+      "indice": 49,
+      "original": "Melmi i d-teεreḍ tikelt taneggarut?",
+      "propuesta": "Melmi i tmasturbiḍ i tikkelt taneggarut?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "verdades",
+      "indice": 50,
+      "original": "Melmi i txedmeḍ sex taneggarut?",
+      "propuesta": "Melmi i tesɛiḍ assaɣ n tuzzuft i tikkelt taneggarut?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "verdades",
+      "indice": 51,
+      "original": "Acḥal n verres ilaq ad tesweḍ iwakken ad tesmeɣreḍ ---- s yiles?",
+      "propuesta": "Acḥal n lkisan ilaq ad tesweḍ iwakken ad tsudneḍ ---- s yiles?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "verdades",
+      "indice": 52,
+      "original": "Acḥal d revenu mensuel-ik?",
+      "propuesta": "Acḥal n yidrimen i d-tettawiḍ?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "verdades",
+      "indice": 53,
+      "original": "Segmi tṛuḥ virginity-ik, acḥal d période tameqqrant i teqqimeḍ bla sex?",
+      "propuesta": "Segmi tesɛiḍ assaɣ n tuzzuft amezwaru, acḥal d akud aɣezfan akk i teqqimeḍ war assaɣ n tuzzuft?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "verdades",
+      "indice": 54,
+      "original": "Melmi i tɛasseḍ social media n ex-ik taneggarut?",
+      "propuesta": "Melmi i twalaḍ i tikkelt taneggarut amiḍan n win yid-k yellan zik deg iẓeḍwan inmettiyen?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "verdades",
+      "indice": 57,
+      "original": "Ḥku-d amek i d-yella sex-ik aneggaru.",
+      "propuesta": "Ḥku-d amek i d-yella wassaɣ-ik aneggaru n tuzzuft."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "verdades",
+      "indice": 58,
+      "original": "Anwa chanson i tessneḍ akk awal-is?",
+      "propuesta": "Anwa ccna i tessneḍ akk awalen-is?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "verdades",
+      "indice": 60,
+      "original": "Seg 1 ar 10, acḥal i tefkeḍ i yiman-ik deg sex?",
+      "propuesta": "Seg 1 ar 10, acḥal ara tefkeḍ i yiman-ik deg wussu?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "verdades",
+      "indice": 62,
+      "original": "Anda i txedmeḍ sex amezwaru?",
+      "propuesta": "Anda i tesɛiḍ assaɣ n tuzzuft i tikkelt tamezwarut?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "verdades",
+      "indice": 63,
+      "original": "Agraw ad k-yefk sual. Err-d s tidet kamel.",
+      "propuesta": "Agraw ad k-yefk asteqsi. Err-d s tidet akk."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "verdades",
+      "indice": 64,
+      "original": "Lqedd/size yesɛa vraiment lqima? Acuɣer?",
+      "propuesta": "Lqedd yesɛa s tidet azal? Acuɣer?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "verdades",
+      "indice": 66,
+      "original": "2040: anwa ad yili d aberkan n leflus, anwa ad isewweq voiture volante, u anwa ad iɛiš ddaw lqenṭra?",
+      "propuesta": "2040: anwa ara yilin d amerkanti, anwa ara yeddun s tomobil yettafgen, u anwa ara izedɣen ddaw n lqenṭra?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "verdades",
+      "indice": 67,
+      "original": "Tellaḍ deg danger u tettɛeṛḍeḍ i sin n yimurar: anwa ad d-yerr f lḥin, u anwa ad d-yerr mbaɛd semaine?",
+      "propuesta": "Telliḍ deg lxiṛf u tessiwleḍ i sin n yimurar: anwa ara d-yerren imir-nni, u anwa ara d-yerren deffir ddurt?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "verdades",
+      "indice": 68,
+      "original": "Tḥemleḍ yakan s tidet? D anwa?",
+      "propuesta": "Tḥemmleḍ yiwen tura? D anwa?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "verdades",
+      "indice": 69,
+      "original": "Txedmeḍ threesome d sin n yimdanen i yellan dagi?",
+      "propuesta": "Ad tesɛuḍ assaɣ n tuzzuft gar kraḍ akked sin n yimdanen i yellan dagi?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "verdades",
+      "indice": 70,
+      "original": "Tesmeɣreḍ yakan yiwen n sex-ik?",
+      "propuesta": "Tesudneḍ yakan yiwen n ljins-ik?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "verdades",
+      "indice": 71,
+      "original": "Txedmeḍ yakan grand besoin deg umkan ur nelli d toilette? Anda?",
+      "propuesta": "Txedmeḍ yakan lḥaǧa-k tameqqrant deg umkan ur nelli d tazeqfaɣt? Anda?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "verdades",
+      "indice": 72,
+      "original": "Tesluɣeḍ yakan anus n yiwen, neɣ yiwen yesleɣ anezzuɣ-ik?",
+      "propuesta": "Tlesseḍ yakan asekkun n yiwen, neɣ yiwen yelles asekkun-ik?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "verdades",
+      "indice": 73,
+      "original": "Taɣeḍ yakan sex toy? Anwa?",
+      "propuesta": "Tuɣeḍ yakan urar n tuzzuft? Anwa?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "verdades",
+      "indice": 74,
+      "original": "Tneqlḍeḍ yakan deg examen?",
+      "propuesta": "Tneqlḍeḍ yakan deg ukayad?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "verdades",
+      "indice": 78,
+      "original": "Tṛuḥeḍ yakan rendez-vous d yiwen i tessneḍ seg internet?",
+      "propuesta": "Truḥeḍ yakan ɣer temlilit n tayri akked yiwen i tessneḍ seg Internet?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "verdades",
+      "indice": 80,
+      "original": "Txedɛeḍ yakan partenaire? D anwa?",
+      "propuesta": "Txedmeḍ yakan lxiyana i win yid-k deg tayri? Akked wanwa?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "verdades",
+      "indice": 81,
+      "original": "Txedmeḍ yakan phone sex? Ma ih, ḥku-d.",
+      "propuesta": "Txedmeḍ yakan assaɣ n tuzzuft s tilifun? Ma ih, ḥku-d."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "verdades",
+      "indice": 82,
+      "original": "Txedmeḍ yakan sex d yiwen n sex-ik?",
+      "propuesta": "Tesɛiḍ yakan assaɣ n tuzzuft akked yiwen n ljins-ik?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "verdades",
+      "indice": 83,
+      "original": "Txedmeḍ yakan sex d yiwen seg wid i yellan dagi?",
+      "propuesta": "Tesɛiḍ yakan assaɣ n tuzzuft akked yiwen seg wid i yellan dagi?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "verdades",
+      "indice": 84,
+      "original": "Txedmeḍ yakan sex deg lit n imawlan-ik?",
+      "propuesta": "Tesɛiḍ yakan assaɣ n tuzzuft deg wussu n yimawlan-ik?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "verdades",
+      "indice": 85,
+      "original": "Txedmeḍ yakan sex deg lit n beaux-parents?",
+      "propuesta": "Tesɛiḍ yakan assaɣ n tuzzuft deg wussu n yimawlan n win yid-k deg tayri?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "verdades",
+      "indice": 86,
+      "original": "Deg semaine taneggarut, txedmeḍ sex ugar n sin n tikal?",
+      "propuesta": "Deg ddurt taneggarut, tesɛiḍ assaɣ n tuzzuft ugar n snat n tikkal?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "verdades",
+      "indice": 87,
+      "original": "Txedmeḍ yakan sex deg lieu public?",
+      "propuesta": "Tesɛiḍ yakan assaɣ n tuzzuft deg umkan amatu?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "verdades",
+      "indice": 88,
+      "original": "Twalid yakan rêve érotique ɣef yiwen seg wid i yellan dagi?",
+      "propuesta": "Twalaḍ yakan targit n tuzzuft ideg tesɛiḍ orgasme ɣef yiwen seg wid i yellan dagi?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "verdades",
+      "indice": 89,
+      "original": "Yella yiwen dagi i tḥesbeḍ ad txedmeḍ yid-s sex?",
+      "propuesta": "Yella yiwen dagi i tebɣiḍ ad tesɛuḍ assaɣ n tuzzuft yid-s?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "verdades",
+      "indice": 91,
+      "original": "Tesluɣeḍ yakan aḍar n yiwen?",
+      "propuesta": "Tesseḍḍeḍ yakan iḍarren n yiwen?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "verdades",
+      "indice": 93,
+      "original": "Txellṣeḍ iwakken ad tuɣaleḍ ɣer yiwen moment seg le passé? Acḥal, d anwa moment u acuɣer?",
+      "propuesta": "Ad txellṣeḍ iwakken ad tuɣaleḍ ɣer yiwet n tegnit n tudert-ik iɛeddan? Acḥal, anta tagnit u acuɣer?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "verdades",
+      "indice": 94,
+      "original": "Ma partenaire-ik ixdeɛ-k d aḥbib-ik ameqran, ad as-tsemmḥeḍ?",
+      "propuesta": "Ma win yid-k deg tayri yexdem-ak lxiyana akked umeddukel-ik aqerrab akk, ad as-tsemmḥeḍ?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "verdades",
+      "indice": 97,
+      "original": "Anwa acte sexuel i tḥesbeḍ ur tjerbeḍ ara i lebda?",
+      "propuesta": "Anta d tigawt n tuzzuft i ur tezmireḍ ara ad tɛerḍeḍ i lebda?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "verdades",
+      "indice": 98,
+      "original": "Ma tellaḍ porn star, acu d stage name i tferneḍ?",
+      "propuesta": "Ma telliḍ d amdan yettwassnen deg porno, acu d isem ara tferneḍ?"
     }
   ],
   "siguiente": [
     "ios",
     "verdades",
-    0
+    100
   ]
 }
 <!-- AUDIT-END -->
