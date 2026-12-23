@@ -99,7 +99,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          99
+          159
         ]
       ]
     },
@@ -245,12 +245,68 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 98,
       "original": "Mondj 3 mondatot, amitől olyan boldog lennél, mint attól, hogy „ezt most én állom”.",
       "propuesta": "Mondj 3 mondatot, amitől olyan boldog lennél, mint attól, hogy „a ház állja”."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 105,
+      "original": "Mondj 3 helyet, ahová ma este bedugnád a farkad.",
+      "propuesta": "Mondj 3 helyet, ahová ma este be fogod dugni a farkad."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 110,
+      "original": "Mondj 3 csodát, amit már láttál.",
+      "propuesta": "Mondj 3 elképesztő dolgot, amit már láttál."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 120,
+      "original": "Mondj 3 okot arra, hogy megnyald az ujjad.",
+      "propuesta": "Mondj 3 okot arra, hogy szopogasd az ujjad."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 121,
+      "original": "Mondj 3 okot arra, hogy tegyél egy kört a buliban és mutogasd magad.",
+      "propuesta": "Mondj 3 okot arra, hogy körbejárd a bulit, és felszedj valakit."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 146,
+      "original": "Mondj 3 okot, amiért törölnéd az exeddel közös fotókat.",
+      "propuesta": "Mondj 3 okot arra, hogy ne töröld az exeddel közös fotókat."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 152,
+      "original": "Mondj 3 okot arra, miért lenne nagy potenciál a bal oldali játékos OnlyFansében.",
+      "propuesta": "Mondj 3 okot arra, miért lenne sikeres a balra ülő játékos OnlyFans-fiókja."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "Mondj 3 okot, amiért megváltoztatnád a szexuális orientációdat.",
+      "propuesta": "Mondj 3 okot, amiért egy veled azonos nemű emberrel randiznál."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 158,
+      "original": "Mondj 3 red flaget, amikor ismerkedsz valakivel.",
+      "propuesta": "Mondj 3 intő jelet, amikor ismerkedsz valakivel."
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    100
+    160
   ]
 }
 <!-- AUDIT-END -->
