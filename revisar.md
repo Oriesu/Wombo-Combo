@@ -160,7 +160,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          99
+          199
         ]
       ]
     },
@@ -6033,12 +6033,159 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 94,
       "original": "ខ្ញុំមិនដែលការពារតូទីយ៉ាអេស្ប៉ាញថាគួរមានឬគ្មានខ្ទឹមបារាំង ដូចជាបញ្ហាថ្នាក់ជាតិទេ។",
       "propuesta": "ខ្ញុំមិនដែលការពារមតិថាអាម៉ុកត្រូវប្រើត្រី ឬសាច់មាន់ ដូចជាបញ្ហាថ្នាក់ជាតិទេ។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "yoNuncaFrases",
+      "indice": 102,
+      "original": "ខ្ញុំមិនដែលចង់ឱ្យទំនាក់ទំនងគូស្នេហ៍មួយបែក ដើម្បីខ្ញុំអាច ស្និទ្ធស្នាលជាមួយម្នាក់ក្នុងនោះទេ។",
+      "propuesta": "ខ្ញុំមិនដែលចង់ឱ្យគូស្នេហ៍មួយគូបែកគ្នា ដើម្បីខ្ញុំអាចញ៉ែម្នាក់ក្នុងចំណោមគេទេ។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "yoNuncaFrases",
+      "indice": 103,
+      "original": "ខ្ញុំមិនដែលយក ព្រហ្មចារីភាព របស់អ្នកណាម្នាក់ទេ។",
+      "propuesta": "ខ្ញុំមិនដែលជាមនុស្សដំបូងដែលរួមភេទជាមួយអ្នកណាម្នាក់ទេ។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "yoNuncaFrases",
+      "indice": 109,
+      "original": "ខ្ញុំមិនដែលនិយាយថាមិនសូវចូលចិត្តចូលឆ្នាំខ្មែរ ហើយបន្ទាប់មកយកពិធីបុណ្យនេះធ្ងន់ធ្ងរខ្លាំងទេ។",
+      "propuesta": "ខ្ញុំមិនដែលនិយាយថាមិនចូលចិត្តបុណ្យចូលឆ្នាំខ្មែរ ហើយចុងក្រោយបែរជាត្រៀមពិធីបុណ្យយ៉ាងសកម្មទេ។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "yoNuncaFrases",
+      "indice": 115,
+      "original": "ខ្ញុំមិនដែលនិយាយ «ខ្ញុំសមនឹងបានវា» មុនធ្វើសេចក្តីសម្រេចហិរញ្ញវត្ថុអាក្រក់មួយទេ។",
+      "propuesta": "ខ្ញុំមិនដែលនិយាយថា «ខ្ញុំសមនឹងទទួលបានវា» មុននឹងសម្រេចចិត្តចាយលុយខុសរឿងទេ។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "yoNuncaFrases",
+      "indice": 130,
+      "original": "ខ្ញុំមិនដែលសង្ស័យអំពី ទំនោរផ្លូវភេទ របស់អ្នកណាម្នាក់នៅទីនេះទេ។",
+      "propuesta": "ខ្ញុំមិនដែលសង្ស័យអំពីទំនោរផ្លូវភេទរបស់អ្នកណាម្នាក់នៅទីនេះទេ។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "yoNuncaFrases",
+      "indice": 131,
+      "original": "ខ្ញុំមិនដែលសង្ស័យ ទំនោរផ្លូវភេទ របស់ខ្លួនឯងទេ។",
+      "propuesta": "ខ្ញុំមិនដែលសង្ស័យអំពីទំនោរផ្លូវភេទរបស់ខ្លួនឯងទេ។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "yoNuncaFrases",
+      "indice": 135,
+      "original": "ខ្ញុំមិនដែលនឹក ការរួមភេទ ដែលធ្លាប់មានជាមួយ អតីតសង្សារ ទេ។",
+      "propuesta": "ខ្ញុំមិនដែលនឹកការរួមភេទដែលធ្លាប់មានជាមួយអតីតសង្សារទេ។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "yoNuncaFrases",
+      "indice": 136,
+      "original": "ខ្ញុំមិនដែលធ្វើឱ្យអ្នកណាម្នាក់ស្រវឹង ដើម្បីព្យាយាម ស្និទ្ធស្នាលជាមួយគេទេ។",
+      "propuesta": "ខ្ញុំមិនដែលធ្វើឱ្យអ្នកណាម្នាក់ស្រវឹង ដើម្បីព្យាយាមញ៉ែគេទេ។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "yoNuncaFrases",
+      "indice": 140,
+      "original": "ខ្ញុំមិនដែលរកឃើញ ឧបករណ៍ផ្លូវភេទ របស់អ្នកផ្សេងទេ។",
+      "propuesta": "ខ្ញុំមិនដែលរកឃើញឧបករណ៍ផ្លូវភេទរបស់អ្នកផ្សេងទេ។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "yoNuncaFrases",
+      "indice": 142,
+      "original": "ខ្ញុំមិនដែលចូលទៅក្នុង ផ្ទះបន ទេ។",
+      "propuesta": "ខ្ញុំមិនដែលចូលទៅក្នុងផ្ទះបនទេ។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "yoNuncaFrases",
+      "indice": 145,
+      "original": "ខ្ញុំមិនដែលផ្ញើ ABA PAY ជាមួយពាក្យពិពណ៌នាដែលអាចយកទៅធ្វើជាភស្តុតាងក្នុងតុលាការទេ។",
+      "propuesta": "ខ្ញុំមិនដែលផ្ទេរលុយតាម ABA ដោយសរសេរបញ្ជាក់មូលហេតុដែលអាចយកទៅធ្វើជាភស្តុតាងក្នុងតុលាការទេ។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "yoNuncaFrases",
+      "indice": 146,
+      "original": "ខ្ញុំមិនដែលផ្ញើសារ ផ្លូវភេទ ទៅមនុស្សខុសទេ។",
+      "propuesta": "ខ្ញុំមិនដែលផ្ញើសារសិចស៊ីទៅមនុស្សខុសទេ។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "yoNuncaFrases",
+      "indice": 149,
+      "original": "ខ្ញុំមិនដែល សារ ទៅ អតីតសង្សារ ពេលស្រវឹងទេ។",
+      "propuesta": "ខ្ញុំមិនដែលផ្ញើសារទៅអតីតសង្សារពេលស្រវឹងទេ។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "yoNuncaFrases",
+      "indice": 156,
+      "original": "ខ្ញុំមិនដែលទៅ ជិះស្គី ទេ។",
+      "propuesta": "ខ្ញុំមិនដែលជិះស្គីលើទឹកកកឬព្រិលទេ។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "yoNuncaFrases",
+      "indice": 158,
+      "original": "ខ្ញុំមិនដែលមានទំនាក់ទំនងជាមួយអ្នកញៀន ការរួមភេទ ទេ។",
+      "propuesta": "ខ្ញុំមិនដែលមានទំនាក់ទំនងជាមួយអ្នកញៀនការរួមភេទទេ។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "yoNuncaFrases",
+      "indice": 159,
+      "original": "ខ្ញុំមិនដែលជាប់ តំបន់មិត្ត ទេ។",
+      "propuesta": "ខ្ញុំមិនដែលជាប់ friendzone ទេ។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "yoNuncaFrases",
+      "indice": 161,
+      "original": "ខ្ញុំមិនដែលបន្ទាប់ពីធ្លាប់រួមភេទហើយ បន្តមួយឆ្នាំពេញដោយគ្មាន ការរួមភេទ ទេ។",
+      "propuesta": "ខ្ញុំមិនដែលអត់បានរួមភេទមួយឆ្នាំពេញ បន្ទាប់ពីរួមភេទលើកដំបូងរួចទេ។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "yoNuncaFrases",
+      "indice": 165,
+      "original": "ខ្ញុំមិនដែលខកការងារ ឬរៀន ព្រោះ អាការៈស្រវឹងសល់ ទេ។",
+      "propuesta": "ខ្ញុំមិនដែលខកការងារ ឬខានរៀន ព្រោះស្រវឹងសល់ទេ។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "yoNuncaFrases",
+      "indice": 178,
+      "original": "ខ្ញុំមិនដែលធ្វើពុតថាដល់ ដល់ចំណុចកំពូល ទេ។",
+      "propuesta": "ខ្ញុំមិនដែលធ្វើពុតថាឈានដល់ចំណុចកំពូលទេ។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "yoNuncaFrases",
+      "indice": 183,
+      "original": "ខ្ញុំមិនដែលរួមភេទជាមួយមនុស្សដូចគ្នានឹងអ្នកលេងផ្សេងម្នាក់ទេ។",
+      "propuesta": "ខ្ញុំមិនដែលរួមភេទជាមួយមនុស្សដែលអ្នកលេងផ្សេងម្នាក់ក៏ធ្លាប់រួមភេទជាមួយដែរ។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "yoNuncaFrases",
+      "indice": 185,
+      "original": "ខ្ញុំមិនដែលរួមភេទជាមួយ អតីតសង្សារ បន្ទាប់ពីបែកគ្នាទេ។",
+      "propuesta": "ខ្ញុំមិនដែលរួមភេទជាមួយអតីតសង្សារបន្ទាប់ពីបែកគ្នាទេ។"
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    100
+    200
   ]
 }
 <!-- AUDIT-END -->
