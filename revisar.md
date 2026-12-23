@@ -124,6 +124,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           21
         ]
+      ],
+      "challenges123": [
+        [
+          0,
+          99
+        ]
       ]
     },
     "non_ios": {
@@ -163,12 +169,68 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 7,
       "original": "차례대로 약속을 당일 취소할 핑계를 말해",
       "propuesta": "차례대로 약속을 취소할 핑계를 말해"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "challenges123",
+      "indice": 17,
+      "original": "SNS의 '무료 최신폰 증정' 이벤트보다 더 가짜 같은 것 3가지를 말해봐",
+      "propuesta": "인스타그램의 ‘최신폰 무료 증정’ 이벤트보다 더 가짜 같은 것 3가지를 말해봐"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "challenges123",
+      "indice": 33,
+      "original": "종교 행사나 예배 장소에서 절대 하면 안 되는 일 3가지를 말해봐",
+      "propuesta": "교회에서 기도 말고 할 수 있는 일 3가지를 말해봐"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "challenges123",
+      "indice": 67,
+      "original": "마지막 메시지에 답장 안 한 핑계 3가지를 말해봐",
+      "propuesta": "마지막 카톡에 답장 안 한 핑계 3가지를 말해봐"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "challenges123",
+      "indice": 70,
+      "original": "'지금 당장 화장실 가야 돼'를 다른 방식으로 3개 말해봐",
+      "propuesta": "‘똥 마려워 죽겠다’를 다른 방식으로 3개 말해봐"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "challenges123",
+      "indice": 75,
+      "original": "누군가를 계속 질질 끄는 방법 3가지를 말해봐",
+      "propuesta": "누군가를 계속 핑계 대면서 피하는 방법 3가지를 말해봐"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "challenges123",
+      "indice": 84,
+      "original": "어젯밤에 후크업한 사람을 집에서 빨리 내보내는 방법 3가지를 말해봐",
+      "propuesta": "어젯밤에 만난 상대를 집에서 빨리 내보내는 방법 3가지를 말해봐"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "challenges123",
+      "indice": 97,
+      "original": "술집 직원이 술을 가져오면서 할 법한 말 3가지를 말해봐",
+      "propuesta": "여기저기 작업 걸고 다니는 사람이 자주 할 법한 말 3가지를 말해봐"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "challenges123",
+      "indice": 98,
+      "original": "'오늘 내가 쏜다'만큼 기분 좋아지는 말 3가지를 말해봐",
+      "propuesta": "‘계산은 이미 끝났습니다’만큼 기분 좋아지는 말 3가지를 말해봐"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    0
+    100
   ]
 }
 <!-- AUDIT-END -->
