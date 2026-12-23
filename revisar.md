@@ -186,7 +186,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          439
+          519
         ]
       ]
     },
@@ -2117,12 +2117,110 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 422,
       "original": "Man nekad nav gadījies prast spēlēt nevienu mūzikas instrumentu.",
       "propuesta": "Es nekad neesmu pratis spēlēt kādu mūzikas instrumentu."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 449,
+      "original": "Mani vecāki nekad nav pieķēruši mani, pārnākot mājās apreibumā no zāles.",
+      "propuesta": "Mani nekad nav pieķēruši, pārnākot mājās zāles reibumā."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 454,
+      "original": "Man nekad nav gadījies slepus seksuāli vērot kādu.",
+      "propuesta": "Man nekad nav gadījies slepus vērot kailus cilvēkus vai citus seksa laikā seksuāla uzbudinājuma dēļ."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 455,
+      "original": "Es nekad neesmu apklusinājis grupu, jo tās dalībnieki man šķita nepanesami.",
+      "propuesta": "Es nekad neesmu izslēdzis grupas čata paziņojumus, jo tā dalībnieki šķita nepanesami."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 457,
+      "original": "Es nekad neesmu uzpūtis elektronisko ierīci kā oficiālu remonta metodi.",
+      "propuesta": "Es nekad neesmu izmantojis iepūšanu elektroniskā ierīcē kā oficiālu remonta metodi."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 459,
+      "original": "Nekad nav sanācis slepus izložņāt kāda no šeit esošajiem sociālos tīklus.",
+      "propuesta": "Man nekad nav gadījies stalkot kādu no šeit esošajiem."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 462,
+      "original": "Es nekad neesmu augšupielādējis stāstu un vairākas reizes esmu pārbaudījis, kurš to ir redzējis.",
+      "propuesta": "Man nekad nav gadījies ielikt storiju un vairākas reizes pārbaudīt, kurš to redzējis."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 463,
+      "original": "Nekad nav gadījies saindēties ar alkoholu.",
+      "propuesta": "Man nekad nav bijusi alkohola koma."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 465,
+      "original": "Man nekad nav bijis ilgāks laiks, lai sadalītu rēķinu nekā paēstu.",
+      "propuesta": "Man nekad nav gadījies tērēt vairāk laika rēķina sadalīšanai nekā ēšanai."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 467,
+      "original": "Nekad nav gadījies izjust greizsirdību pret kādu no šeit esošajiem.",
+      "propuesta": "Man nekad nav gadījies apskaust kādu no šeit esošajiem."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 471,
+      "original": "Man nekad nav sanācis būt kopā ar cilvēku, kura dzimumloceklis ir garāks par 15 cm.",
+      "propuesta": "Man nekad nav bijis krāna, kas garāks par 15 cm, vai seksa ar kādu, kam tāds ir."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 473,
+      "original": "Mani nekad nav izmetuši no kluba vai atteikuši ieeju.",
+      "propuesta": "Man nekad nav bijis aizliegts ieiet klubā."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 474,
+      "original": "Nekad nav gadījies lūgt palīdzību krūštura attaisīšanā vai kādam rādīt, kā to izdarīt.",
+      "propuesta": "Man nekad nav gadījies kādam mācīt, kā attaisīt krūšturi, vai pašam to mācīties no kāda cita."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 501,
+      "original": "Nekad nav gadījies būt attiecībās bez saistībām ar regulāru seksu.",
+      "propuesta": "Man nekad nav bijis seksa drauga bez romantiskām saistībām."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 510,
+      "original": "Man nekad nav bijis atskaņošanas saraksta, kura vārdu man būtu neērti rādīt.",
+      "propuesta": "Man nekad nav bijusi playliste, kuras nosaukumu man būtu kauns parādīt."
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    440
+    520
   ]
 }
 <!-- AUDIT-END -->
