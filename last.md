@@ -1,1 +1,1 @@
-game_data_fr_MAGHREB.json
+game_data_fr_MELANESIA.json
