@@ -181,6 +181,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           128
         ]
+      ],
+      "beber": [
+        [
+          0,
+          87
+        ]
       ]
     }
   },
@@ -20631,11 +20637,207 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 114,
       "original": "དོ་ནུབ་ཧེ་མ Wombo Combo རྩེ་མྱོང་པ་ཅིན་ལགཔ་ཡར་བཏེགས།",
       "propuesta": "དོ་ནུབ་ཧེ་མ Wombo Combo རྩེ་མྱོང་པ་ཅིན་ལགཔ་ཡར་བཏེགས། ལགཔ་ཡར་བཏེགས་མི་མང་ཤོས་ཡོད་པའི་སྡེ་ཚན་རྒྱལ།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "beber",
+      "indice": 0,
+      "original": "ཁྱོད་དང་ ---- གིས bottle flip འབད། དང་པ་འགྲུབ་མི་གིས་གཞན་དེ་འཐུང་བཅུག།",
+      "propuesta": "---- དང་ཁྱོད་གཉིས་ཀྱིས་ཆུ་དམ་གཡུགས་ཏེ་ཀྲོང་ཀྲོ་སྦེ་འབབ་བཅུག། དང་པ་འགྲུབ་མི་གིས་གཞན་མི་དེ་འཐུང་བཅུག།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "beber",
+      "indice": 4,
+      "original": "ནཱ་ཡོད་པའི་མི་ཅིག་གི་མིང་སྐྱོ་དྲགས་མནོ་པ་ཅིན་ཧུབ་3 འཐུང།",
+      "propuesta": "ནཱ་ཡོད་པའི་མི་ཅིག་གི་མིང་ངན་དྲགས་ཨིན་མནོ་བ་ཅིན་ཧུབ་3 འཐུང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "beber",
+      "indice": 8,
+      "original": "ཐུང་ཤོས་འཐུང། ཅ་ལ་ལེགས་ཤོམ་ཚུ་ཤེལ་དམ་ཆུང་ཀུ་ནང་འོང།",
+      "propuesta": "གཟུགས་ཐུང་ཤོས་འཐུང་། ཅ་ལ་ལེགས་ཤོམ་ཚུ་ཤེལ་དམ་ཆུང་ཀུ་ནང་འོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "beber",
+      "indice": 12,
+      "original": "ཧམ་སྐྱོ་ཤོས་འཐུང།",
+      "propuesta": "སེར་སྣ་ཆེ་ཤོས་འཐུང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "beber",
+      "indice": 27,
+      "original": "མཇུག་ལུ porn བལྟ་མི་འཐུང།",
+      "propuesta": "མཇུག་ལུ་འཁྲིག་པའི་གློག་བརྙན་བལྟ་མི་འཐུང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "beber",
+      "indice": 28,
+      "original": "མཇུག་ལུ་མི་གསུམ་གྱི་འོ་བྱིན་བྱེད་ནང་འཛུལ་མི་འཐུང།",
+      "propuesta": "མཇུག་ལུ་མི་གསུམ་གཅིག་ཁར་འོ་བྱིན་མི་འཐུང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "beber",
+      "indice": 31,
+      "original": "ཁ་པར་ནང་མ་བལྟ་བའི notification རེ་ལུ་ཧུབ་གཅིག་འཐུང།",
+      "propuesta": "ཁ་པར་ནང་མ་ལྷག་པའི་བརྡ་འཕྲིན་རེ་ལུ་ཧུབ་རེ་འཐུང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "beber",
+      "indice": 33,
+      "original": "date མང་ཤོས་ཐོབ་མི་འཐུང།",
+      "propuesta": "མི་གཞན་ལུ་དགའ་བཅུག་ཚུགས་མི་མང་ཤོས་དེ་འཐུང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "beber",
+      "indice": 35,
+      "original": "flip-flop བཀོན་མི་ག་ར་འཐུང།",
+      "propuesta": "ཞབས་གདན་ལྷམ་བཀོན་མི་ག་ར་འཐུང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "beber",
+      "indice": 46,
+      "original": "ex སྐྱོ་ཤོས་ཡོད་མི་འཐུང།",
+      "propuesta": "དགའ་རོགས་ཧེ་མམ་བལྟ་ནི་སྐྱོ་ཤོས་ཡོད་མི་འཐུང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "beber",
+      "indice": 49,
+      "original": "ཐ་མག་འཐུང་མི་ཚུ་གིས་འཐུང་།",
+      "propuesta": "དུ་བ་འཐེན་མི་ཚུ་གིས་འཐུང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "beber",
+      "indice": 50,
+      "original": "gym bro ཚུ་འཐུང།",
+      "propuesta": "ཤུགས་རྩལ་སྦྱོང་སར་ཨ་རྟག་ར་འགྱོ་སྟེ་གཟུགས་སྟོབས་སྦྱོང་མི་ཚུ་འཐུང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "beber",
+      "indice": 52,
+      "original": "མཚོ་བྱ་རྟགས་མཚན་གྱི་མི་ཚུ་གིས་འཐུང་།",
+      "propuesta": "སྐར་རྟགས་ཉ་ཨིན་མི་ཚུ་གིས་འཐུང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "beber",
+      "indice": 53,
+      "original": "1.75 m ལས་མཐོ་མི་ག་ར་འཐུང།",
+      "propuesta": "རིང་ཚད་མི་ཊར་1.75 ལས་མཐོ་མི་ག་ར་འཐུང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "beber",
+      "indice": 54,
+      "original": "1.75 m ལས་དམའ་མི་ག་ར་འཐུང།",
+      "propuesta": "རིང་ཚད་མི་ཊར་1.75 ལས་དམའ་མི་ག་ར་འཐུང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "beber",
+      "indice": 59,
+      "original": "འགྲུལ་འཕྲིན་གྱི་གསལ་གཞི་ཆག་པའམ་ཡང་ན་ རྨ་སྐྱོན་ཡོད་མི་ཚུ་གིས་ འཐུང་ཆུ་འཐུངམ་ཨིན།",
+      "propuesta": "ཁ་པར་གྱི་ཤེལ་གས་ཡོད་མི་ཡང་ན་ཤུལ་རྐྱབ་ཡོད་མི་ག་ར་འཐུང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "beber",
+      "indice": 61,
+      "original": "piercing ཡོད་མི་ག་ར་འཐུང།",
+      "propuesta": "གཟུགས་ཀྱི་ཆ་ཤས་ཕུག་སྟེ་བཏགས་པའི་རྒྱན་ཆ་ཡོད་མི་ག་ར་འཐུང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "beber",
+      "indice": 62,
+      "original": "tattoo ཡོད་མི་ག་ར་འཐུང།",
+      "propuesta": "པགས་ཀོ་གུ་རྒྱན་རིས་ཡོད་མི་ག་ར་འཐུང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "beber",
+      "indice": 63,
+      "original": "མི་རྐྱངམ་གཅིག་གིས་འཐུང་།",
+      "propuesta": "དགའ་རོགས་མེད་མི་ག་ར་འཐུང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "beber",
+      "indice": 65,
+      "original": "tattoo 3 ལས་མངམ་ཡོད་མི་ག་ར་འཐུང།",
+      "propuesta": "པགས་ཀོ་གུ་རྒྱན་རིས་3 ལས་མངམ་ཡོད་མི་ག་ར་འཐུང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "beber",
+      "indice": 66,
+      "original": "མིང་ནང A ཡོད་མི་ག་ར་འཐུང།",
+      "propuesta": "རང་གི་མིང་ནང་སྒྲ་ «ཨ» ཡོད་མི་ག་ར་འཐུང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "beber",
+      "indice": 67,
+      "original": "མིང་ནང E ཡོད་མི་ག་ར་འཐུང།",
+      "propuesta": "རང་གི་མིང་ནང་སྒྲ་ «ཨེ» ཡོད་མི་ག་ར་འཐུང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "beber",
+      "indice": 68,
+      "original": "མིང་ནང I ཡོད་མི་ག་ར་འཐུང།",
+      "propuesta": "རང་གི་མིང་ནང་སྒྲ་ «ཨི» ཡོད་མི་ག་ར་འཐུང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "beber",
+      "indice": 69,
+      "original": "མིང་ནང O ཡོད་མི་ག་ར་འཐུང།",
+      "propuesta": "རང་གི་མིང་ནང་སྒྲ་ «ཨོ» ཡོད་མི་ག་ར་འཐུང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "beber",
+      "indice": 70,
+      "original": "མིང་ནང U ཡོད་མི་ག་ར་འཐུང།",
+      "propuesta": "རང་གི་མིང་ནང་སྒྲ་ «ཨུ» ཡོད་མི་ག་ར་འཐུང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "beber",
+      "indice": 72,
+      "original": "འཛོམས་འདུ་ལེགས་ཤོམ་འདི་གི་དོན་ལུ་ག་ར་གིས་ཕོརཔ་བཏེགས།",
+      "propuesta": "འཛོམས་འདུ་ལེགས་ཤོམ་འདི་གི་དོན་ལུ་ག་ར་གིས་སྨོན་ཆང་ཕུལ་གེ།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "beber",
+      "indice": 74,
+      "original": "ས་གཞི lava ཨིན། ས་ཁར་ལས་མཇུག་ལུ་ཡར་ལོང་མི་གིས་ཕོརཔ་ཚར་རྫོགས་འཐུང།",
+      "propuesta": "ས་གཞི་འབར་བའི་རྡོ་ཞུན་མ་ཨིན། ས་ཁ་ལས་མཇུག་ལུ་ཡར་འཛེགས་མི་གིས་ཕོརཔ་ཚར་རྫོགས་འཐུང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "beber",
+      "indice": 81,
+      "original": "རྩེད་མི་ག་རའི་རུས་མིང་སླབ། འཛོལ་རེ་ལུ་ཧུབ་གཅིག་འཐུང།",
+      "propuesta": "རྩེད་མི་ག་རའི་མིང་ཆ་ཚང་སླབ། འཛོལ་རེ་ལུ་ཧུབ་གཅིག་འཐུང་།"
     }
   ],
   "siguiente": [
     "non_ios",
-    "beber",
+    "yoNuncaFrases",
     0
   ]
 }
