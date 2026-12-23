@@ -78,13 +78,659 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     "ios/game_data_es_ES.json": "6eb32c076d894fddc44855ee4b3498508049ae0e"
   },
   "revisado": {
-    "ios": {},
+    "ios": {
+      "frikiQuestions": [
+        [
+          0,
+          21
+        ]
+      ],
+      "challenges123": [
+        [
+          0,
+          413
+        ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          133
+        ]
+      ],
+      "preferencias": [
+        [
+          0,
+          145
+        ]
+      ],
+      "verdades": [
+        [
+          0,
+          179
+        ]
+      ],
+      "retos": [
+        [
+          0,
+          251
+        ]
+      ],
+      "equipos": [
+        [
+          0,
+          113
+        ]
+      ]
+    },
     "non_ios": {}
   },
-  "cambios": [],
+  "cambios": [
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "frikiQuestions",
+      "indice": 19,
+      "original": "Por turnos, digan formas de decir 'beber' o 'chupar'",
+      "propuesta": "Por turnos, digan distintas formas de decir 'beber alcohol'. También vale la jerga local"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "challenges123",
+      "indice": 19,
+      "original": "Decí 3 cosas por las que estar soltero/a es mejor",
+      "propuesta": "Decí 3 razones por las que es mejor estar soltero/a"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "challenges123",
+      "indice": 25,
+      "original": "Decí 3 cosas que decís cuando bajás y huele a pescado",
+      "propuesta": "Decí 3 cosas que dirías si estás haciendo sexo oral y de repente huele a pescado"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "challenges123",
+      "indice": 29,
+      "original": "Decí 3 cosas que entren difícilmente a la primera",
+      "propuesta": "Decí 3 cosas que cuesta meter al primer intento"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "challenges123",
+      "indice": 50,
+      "original": "Decí 3 cosas que pueden salir mal en un facial",
+      "propuesta": "Decí 3 cosas que pueden salir mal durante una eyaculación en la cara"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "challenges123",
+      "indice": 89,
+      "original": "Decí 3 formas de ocultar un chupetón",
+      "propuesta": "Decí 3 formas de esconder un chupón"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "challenges123",
+      "indice": 97,
+      "original": "Decí 3 frases típicas de alguien que intenta ligar",
+      "propuesta": "Decí 3 frases típicas de un coqueto o mujeriego"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "challenges123",
+      "indice": 98,
+      "original": "Decí 3 frases que te hagan tan feliz como escuchar 'va por cuenta de la casa'",
+      "propuesta": "Decí 3 frases que te hagan tan feliz como escuchar 'la casa invita'"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "challenges123",
+      "indice": 150,
+      "original": "Decí 3 razones por las que abrirte una cuenta de OnlyFans",
+      "propuesta": "Decí 3 razones para abrirte una cuenta de OnlyFans"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "Decí 3 razones por las que te plantearías salir con alguien de un género que normalmente no te atrae",
+      "propuesta": "Decí 3 razones por las que saldrías con alguien de tu mismo sexo"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "challenges123",
+      "indice": 168,
+      "original": "Decí 3 tests que deberían salir negativos",
+      "propuesta": "Decí 3 pruebas que deberían salir negativas"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "challenges123",
+      "indice": 197,
+      "original": "Da 3 razones para hacer topless",
+      "propuesta": "Da 3 razones para andar con el pecho descubierto"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "challenges123",
+      "indice": 221,
+      "original": "Da 3 razones por las que presentarse a un reality show con tu pareja",
+      "propuesta": "Da 3 razones para participar en un programa de telerrealidad con tu pareja"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "challenges123",
+      "indice": 222,
+      "original": "Da 3 razones por las que te presentarías como soltero a un reality show",
+      "propuesta": "Da 3 razones por las que te presentarías como soltero/a a un programa de telerrealidad"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "challenges123",
+      "indice": 225,
+      "original": "Da 3 razones para cogerte al papá y al hijo (pero no al Espíritu Santo)",
+      "propuesta": "Da 3 razones para acostarte con el padre y el hijo (pero no con el Espíritu Santo)"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "challenges123",
+      "indice": 228,
+      "original": "Da 3 verdaderas razones para ir al gym",
+      "propuesta": "Da 3 razones reales para ir al gimnasio"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "challenges123",
+      "indice": 230,
+      "original": "Decí 3 apps que son indispensables para un/a soltero/a",
+      "propuesta": "Decí 3 aplicaciones que son indispensables para un/a soltero/a"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "challenges123",
+      "indice": 234,
+      "original": "Decí 3 cosas más reales que los pechos que ves en 'La casa de los famosos'",
+      "propuesta": "Decí 3 cosas más reales que las tetas que ves en un programa de citas"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "challenges123",
+      "indice": 245,
+      "original": "Decí 3 cosas que no hacer en un entierro",
+      "propuesta": "Decí 3 cosas que no debés hacer en un entierro"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "challenges123",
+      "indice": 299,
+      "original": "Imaginá 3 explicaciones si te encuentran con el pene dentro de un bote de mermelada",
+      "propuesta": "Imaginá 3 explicaciones si te encuentran con el pene dentro de un frasco de mermelada"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "challenges123",
+      "indice": 310,
+      "original": "Decí 3 cosas que podés hacer con una cuchara que no sean comer",
+      "propuesta": "Decí 3 cosas que podés hacer con una cuchara que no sean comer con ella"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "challenges123",
+      "indice": 337,
+      "original": "Decí 3 cosas que aprendés viendo un reality show",
+      "propuesta": "Decí 3 cosas que aprendés viendo un programa de telerrealidad"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "challenges123",
+      "indice": 344,
+      "original": "Decí 3 cosas que harías si te convirtieras en tu sexo opuesto",
+      "propuesta": "Decí 3 cosas que harías si te convirtieras en una persona del sexo opuesto"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "challenges123",
+      "indice": 356,
+      "original": "Decí 3 disfraces que te parezcan bien sexys",
+      "propuesta": "Decí 3 disfraces que te parezcan muy sexis"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "challenges123",
+      "indice": 371,
+      "original": "Decí 3 motivos por los que te contagiarías de Covid-19",
+      "propuesta": "Decí 3 motivos por los que estarías dispuesto/a a contagiarte de COVID-19"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "challenges123",
+      "indice": 413,
+      "original": "Te invitan a una fiesta y tenés que llevar 3 cosas que empiecen por la primera letra de tu nombre ¿Qué llevás?",
+      "propuesta": "Te invitan a una fiesta y tenés que llevar 3 cosas que empiecen por la primera letra de tu nombre. ¿Qué llevás?"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 20,
+      "original": "¿Quién es más probable que diga 'yo no soy racista, pero...'",
+      "propuesta": "¿Quién es más probable que diga 'yo no soy racista, pero...'?"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 24,
+      "original": "¿Quién es más probable que esté obsesionado con los likes en redes sociales?",
+      "propuesta": "¿Quién es más probable que se obsesione con los 'me gusta' en redes sociales?"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 47,
+      "original": "¿Quién es más probable que le pongan los cuernos?",
+      "propuesta": "¿A quién es más probable que le pongan los cuernos?"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 53,
+      "original": "¿Quién es más probable que muera el primero en un apocalipsis zombie?",
+      "propuesta": "¿Quién es más probable que muera primero en un apocalipsis zombi?"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 85,
+      "original": "¿Quién es más probable que se le caduquen los condones?",
+      "propuesta": "¿A quién es más probable que se le venzan los condones?"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 86,
+      "original": "¿Quién es más probable que se le escape un secreto?",
+      "propuesta": "¿A quién es más probable que se le escape un secreto?"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 95,
+      "original": "¿Quién es más probable que se tatúe el nombre de una persona que ha conocido hace una semana?",
+      "propuesta": "¿Quién es más probable que se tatúe el nombre de una persona que conoció hace una semana?"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 109,
+      "original": "¿Quién es más probable que sea un/a maniático/a en secreto?",
+      "propuesta": "¿Quién es más probable que sea maniático/a en secreto?"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 112,
+      "original": "¿Quién es más probable que sus papás lo/la castiguen por estar aquí esta noche?",
+      "propuesta": "¿A quién es más probable que sus papás castiguen por estar aquí esta noche?"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 126,
+      "original": "¿Quién es más probable que tenga un reality show?",
+      "propuesta": "¿Quién es más probable que tenga su propio programa de telerrealidad?"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "preferencias",
+      "indice": 2,
+      "original": "¿Beber un shot de un ombligo peludo o darle un beso con lengua a alguien sin dientes?",
+      "propuesta": "¿Tomar un trago corto de un ombligo peludo o darle un beso con lengua a alguien sin dientes?"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "preferencias",
+      "indice": 3,
+      "original": "¿Cambiar de sexo cada vez que estornudés o no ser capaz de diferenciar entre un bebé y un cupcake?",
+      "propuesta": "¿Cambiar de sexo cada vez que estornudés o no ser capaz de diferenciar entre un bebé y un pastelito?"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "preferencias",
+      "indice": 11,
+      "original": "¿Dar like por accidente a una foto vieja de tu ex o mandar sin querer una nude al grupo de WhatsApp del trabajo?",
+      "propuesta": "¿Darle 'me gusta' por accidente a una foto vieja de tu ex o mandar sin querer una foto íntima al grupo de WhatsApp del trabajo?"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "preferencias",
+      "indice": 55,
+      "original": "¿Poder retroceder cinco minutos en el tiempo una vez al día, pero que una gallina te persiga durante las siguientes 24 horas, o poder detener el tiempo cinco minutos al día, pero quedarte completamente desnudo de pelo al hacerlo?",
+      "propuesta": "¿Poder retroceder cinco minutos en el tiempo una vez al día, pero que una gallina te persiga durante las siguientes 24 horas, o poder detener el tiempo cinco minutos al día, pero quedarte completamente sin pelo al hacerlo?"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "preferencias",
+      "indice": 124,
+      "original": "¿Tener que doblar 10 sábanas bajeras todos los días o desayunar 10 polvorones sin poder beber nada?",
+      "propuesta": "¿Tener que doblar 10 sábanas ajustables todos los días o desayunar 10 galletas de soda sin poder beber nada?"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "preferencias",
+      "indice": 125,
+      "original": "¿Tener que dormir con una almohada siempre caliente o ducharte con una alcachofa que te insulta mientras te enjabonas?",
+      "propuesta": "¿Tener que dormir con una almohada siempre caliente o bañarte con una ducha que te insulta mientras te enjabonás?"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "preferencias",
+      "indice": 132,
+      "original": "¿Tener una cara de culo pero un cuerpo increíble o un rostro sublime pero un cuerpo escombro?",
+      "propuesta": "¿Tener una cara horrible pero un cuerpo increíble o una cara hermosa pero un cuerpo horrible?"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "verdades",
+      "indice": 4,
+      "original": "¿A quién sueles stalkear?",
+      "propuesta": "¿A quién solés espiar en redes sociales?"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "verdades",
+      "indice": 21,
+      "original": "¿Con qué edad diste tu primer beso?",
+      "propuesta": "¿A qué edad diste tu primer beso?"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "verdades",
+      "indice": 48,
+      "original": "¿Cuáles son las 3 mejores apps que tenés en el celular?",
+      "propuesta": "¿Cuáles son las 3 mejores aplicaciones que tenés en el celular?"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "verdades",
+      "indice": 81,
+      "original": "¿Has tenido alguna vez sexo telefónico? Si es que sí, contalo.",
+      "propuesta": "¿Alguna vez has tenido sexo por teléfono? Si es así, contalo."
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "verdades",
+      "indice": 117,
+      "original": "¿Qué harías si mandaras un nude por error al grupo de clase o del trabajo y no pudieras borrarlo?",
+      "propuesta": "¿Qué harías si mandaras una foto íntima por error al grupo de clase o del trabajo y no pudieras borrarla?"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "verdades",
+      "indice": 147,
+      "original": "Si pudieras decirle cualquier cosa a tu jefe sin consecuencias ¿qué le dirías?",
+      "propuesta": "Si pudieras decirle cualquier cosa a tu jefe sin consecuencias, ¿qué le dirías?"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 8,
+      "original": "Adivina 5 cosas que contenga el bolso o mochila que elijan el resto de jugadores. Una coscorrón por fallo",
+      "propuesta": "Adiviná 5 cosas que contenga el bolso o mochila que elijan los demás jugadores. Un coscorrón por cada error"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 10,
+      "original": "Adivina la talla de zapato de cada jugador. Ponte aquellos con los que hayas fallado por más",
+      "propuesta": "Adiviná la talla de zapato de cada jugador. Ponete los zapatos de quien más lejos hayas estado de acertar"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 21,
+      "original": "Tomate un shot de vinagre",
+      "propuesta": "Tomate un trago corto de vinagre"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 30,
+      "original": "Cada uno de los demás jugadores debe darte una cachetada en la parte del cuerpo que elija o hará una sentadilla por jugador",
+      "propuesta": "Cada uno de los demás jugadores debe darte una cachetada en la parte del cuerpo que elija o vos hacés una sentadilla por cada uno de ellos"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 37,
+      "original": "Comentá 'Uff qué HOT' en la primera foto que te aparezca al abrir Instagram",
+      "propuesta": "Comentá 'Uff, ¡qué sexy!' en la primera foto que te aparezca al abrir Instagram"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 53,
+      "original": "Da la vuelta a la mesa a la pata coja. Si fallas, quédate así toda la partida",
+      "propuesta": "Da una vuelta a la mesa saltando en un solo pie. Si fallás, quedate así toda la partida"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 56,
+      "original": "Da un pico a todas las personas de tu mismo género",
+      "propuesta": "Dale un beso corto en la boca a todas las personas de tu mismo género"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 57,
+      "original": "Da un pico a todas las personas del género contrario",
+      "propuesta": "Dale un beso corto en la boca a todas las personas del género contrario"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 59,
+      "original": "Dale 5 likes a la primera persona no famosa que te aparezca en Instagram",
+      "propuesta": "Dale 'me gusta' a 5 fotos de la primera persona no famosa que te aparezca en Instagram"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 65,
+      "original": "Declarale tu amor al primer chat de WhatsApp (no cuentan familiares ni grupos)",
+      "propuesta": "Declarale tu amor a la primera persona de tu lista de chats de WhatsApp (no cuentan familiares ni grupos)"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 71,
+      "original": "Dejá que te escriban una palabra en la frente con pintalabios y dejala hasta que termine el juego",
+      "propuesta": "Dejá que te escriban una palabra en la frente con labial y dejala hasta que termine el juego"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 85,
+      "original": "Di un país que empiece con cada letra del abecedario. ¿Cuántas consigues?",
+      "propuesta": "Decí un país que empiece con cada letra del abecedario. ¿Cuántas acertás?"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 89,
+      "original": "Durante 2 rondas, vos y el jugador de enfrente harán los retos de ambos",
+      "propuesta": "Durante 2 rondas, vos y el jugador de enfrente deberán hacer ambos los retos de los dos"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 110,
+      "original": "El resto de jugadores elige un vídeo. Intenta verlo entero sin reírte",
+      "propuesta": "Los demás jugadores eligen un video. Intentá verlo completo sin reírte"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 118,
+      "original": "Enseñá tus últimas 3 fotos de tu galería",
+      "propuesta": "Mostrá las últimas 3 fotos de tu galería"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 121,
+      "original": "Enviá un mensaje proponiendo tener sexo a la tercera persona de tu WhatsApp",
+      "propuesta": "Mandá un mensaje proponiéndole tener sexo a la tercera persona de tu lista de chats de WhatsApp"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 123,
+      "original": "Mandale un selfie a tu ex",
+      "propuesta": "Mandale una foto tuya a tu ex"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 145,
+      "original": "Hacé twerk!",
+      "propuesta": "¡Perreá!"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 149,
+      "original": "Hacé una batalla de freestyle con ----",
+      "propuesta": "Hacé una batalla de rap improvisado con ----"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 152,
+      "original": "Hazte un selfie con el objeto más raro que encuentres y manda la foto a tu madre",
+      "propuesta": "Tomate una foto con el chunche más raro que encontrés y mandásela a tu mamá"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 154,
+      "original": "Hacete una foto enseñando papada y mándasela a tu crush",
+      "propuesta": "Hacete una foto sacando papada y mandásela a la persona que te gusta"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 191,
+      "original": "Mira a los ojos a ---- y digan uno por uno vuestras mejores frases de reggaetoneros. El primero en reírse o fallar, pierde",
+      "propuesta": "Mirá a ---- a los ojos y digan por turnos sus mejores frases de reggaetoneros. El primero en reírse o fallar pierde"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 204,
+      "original": "Pon el culo en pompa durante 30 segundos para que el grupo vote si tienes un culazo",
+      "propuesta": "Sacá el trasero durante 30 segundos para que el grupo vote si tenés un buen trasero"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 210,
+      "original": "Inventa un batido y preséntaselo al grupo como si fueras un camarero",
+      "propuesta": "Inventá un batido y presentáselo al grupo como si fueras un mesero"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 227,
+      "original": "Simulá que tenés un micro en la mano y retransmite lo que pase en esta ronda",
+      "propuesta": "Simulá que tenés un micrófono en la mano y narrá lo que pase en esta ronda"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 234,
+      "original": "Tápate los ojos y adivina qué zumo te da un jugador",
+      "propuesta": "Tapate los ojos y adiviná qué jugo te da un jugador"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 237,
+      "original": "Termina todas las frases con 'picha' durante una ronda",
+      "propuesta": "Terminá todas tus frases con 'maje' durante una ronda"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 247,
+      "original": "Túmbate en el suelo, ---- debe intentar dejar caer un objeto blando en un recipiente vacío desde una altura de ####0 cm",
+      "propuesta": "Acostate en el suelo. ---- debe intentar dejar caer un objeto blando en un recipiente vacío desde una altura de ####0 cm"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 249,
+      "original": "Andate 5 minutos a solas con quien vos querás (o lo que considerés necesario)",
+      "propuesta": "Andate 5 minutos a solas con quien vos querás (o el tiempo que considerés necesario)"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "equipos",
+      "indice": 2,
+      "original": "----, intentá lanzar una moneda a un vaso desde la altura de tu cabeza. tenés 3 intentos. Si acertás, pierde el otro equipo. Si fallás los tres, pierde el tuyo.",
+      "propuesta": "----, intentá lanzar una moneda a un vaso desde la altura de tu cabeza. Tenés 3 intentos. Si acertás, pierde el otro equipo. Si fallás los tres, pierde el tuyo."
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "equipos",
+      "indice": 49,
+      "original": "Cada equipo elige como representante al jugador con los mejores muslos. Ambos representantes se enfrentarán a un duelo de sentadillas. Gana el que sea capaz de hacer más sentadillas en 20 segundos.",
+      "propuesta": "Cada equipo elige como representante al jugador con los mejores muslos. Ambos representantes se enfrentan en un duelo de sentadillas. Gana quien haga más en 20 segundos."
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "equipos",
+      "indice": 64,
+      "original": "El equipo con más jugadores que tengan instalada una app de citas en el celular pierde la ronda.",
+      "propuesta": "El equipo con más jugadores que tengan instalada una aplicación de citas en el celular pierde la ronda."
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "equipos",
+      "indice": 83,
+      "original": "El primer equipo en sacarse un selfie grupal donde salgan todos haciendo el mismo gesto gana.",
+      "propuesta": "El primer equipo en tomarse una foto grupal donde todos hagan el mismo gesto gana."
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "equipos",
+      "indice": 86,
+      "original": "El primer jugador en mostrar una foto de su adorable niñez hace ganar a su equipo.",
+      "propuesta": "El primer jugador en mostrar una foto tierna de su infancia hace ganar a su equipo."
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "equipos",
+      "indice": 95,
+      "original": "Gana el equipo que pueda escribir más canciones de Bad Bunny en 30 segundos.",
+      "propuesta": "Gana el equipo que pueda anotar más títulos de canciones de Bad Bunny en 30 segundos."
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "equipos",
+      "indice": 100,
+      "original": "Gana el equipo que tenga al integrante con el outfit más caro.",
+      "propuesta": "Gana el equipo que tenga al integrante con la ropa más cara."
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "equipos",
+      "indice": 113,
+      "original": "¡Relevo final de mímica! Cada equipo escribe tres animales distintos para el otro. Por turnos, cada equipo tiene un minuto para adivinarlos. Cambien de mimo tras cada acierto. Gana la partida quien más animales adivine. Si empatan, repitan con otros tres.",
+      "propuesta": "¡Relevo final de mímica! Cada equipo escribe tres animales distintos para el otro. Por turnos, cada equipo tiene un minuto para adivinarlos. Cambien de representante tras cada acierto. Gana la partida quien más animales adivine. Si empatan, repitan con otros tres."
+    }
+  ],
   "siguiente": [
     "ios",
-    "frikiQuestions",
+    "yoNuncaFrases",
     0
   ]
 }
