@@ -132,6 +132,18 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           720
         ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
+        ]
       ]
     },
     "non_ios": {}
@@ -8151,11 +8163,4211 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 716,
       "original": "Un má na hook up kpóɖó mɛ ɖé ɖò fí ǎ",
       "propuesta": "Un ma na kísì nú mɛ ɖé ɖò afí é tawun gbeɖé ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 0,
+      "original": "hwe",
+      "propuesta": "wĭìn"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 1,
+      "original": "sin",
+      "propuesta": "awù xúxú"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 2,
+      "original": "awǐnnya",
+      "propuesta": "só sín ganmɛ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 3,
+      "original": "jì",
+      "propuesta": "akɔrdeɔ̃"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 4,
+      "original": "xù",
+      "propuesta": "sinema tɔ́"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 5,
+      "original": "nɔ",
+      "propuesta": "sìn sɛ̀n"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 6,
+      "original": "ta",
+      "propuesta": "ADN"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 7,
+      "original": "tó",
+      "propuesta": "sìn"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 8,
+      "original": "nu",
+      "propuesta": "hɔnsúhɔ́nsú"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 9,
+      "original": "alɔ",
+      "propuesta": "áyò"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 10,
+      "original": "avǔn",
+      "propuesta": "akɔ̀"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 11,
+      "original": "hweví",
+      "propuesta": "aplikasyɔ̃"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 12,
+      "original": "afluiflui",
+      "propuesta": "dɔ̀n"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 13,
+      "original": "tíi",
+      "propuesta": "harpe"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 14,
+      "original": "jɛ̀",
+      "propuesta": "xɔgbatɔ́"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 15,
+      "original": "gbǒ",
+      "propuesta": "tɔ̀ sín kpé"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 16,
+      "original": "ɔdinatɛ́ɛ",
+      "propuesta": "mɔ̌likún"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 17,
+      "original": "azin",
+      "propuesta": "màsínì ɖé nɔ xɔ likun"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 18,
+      "original": "atin",
+      "propuesta": "astronote"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 19,
+      "original": "flówà",
+      "propuesta": "sun kpɔntɔ́"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 20,
+      "original": "awǐnnya ɖàxó",
+      "propuesta": "wezùn"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 21,
+      "original": "awǐnnya yɔ̀yɔ́",
+      "propuesta": "atɔmu"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 22,
+      "original": "awǐnnya vɔ̀vɔ̀",
+      "propuesta": "casque sín tó"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 23,
+      "original": "awǐnnya wìwì",
+      "propuesta": "bɔsi"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 24,
+      "original": "awǐnnya fefe",
+      "propuesta": "autruche"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 25,
+      "original": "só ɖàxó",
+      "propuesta": "johɔnmɛhún"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 26,
+      "original": "só yɔ̀yɔ́",
+      "propuesta": "bakteri"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 27,
+      "original": "só vɔ̀vɔ̀",
+      "propuesta": "tɔ̀kpá"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 28,
+      "original": "só wìwì",
+      "propuesta": "kɔɖutɔ́"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 29,
+      "original": "só fefe",
+      "propuesta": "balɛ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 30,
+      "original": "xù ɖàxó",
+      "propuesta": "handball"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 31,
+      "original": "xù yɔ̀yɔ́",
+      "propuesta": "tɔjihún"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 32,
+      "original": "xù vɔ̀vɔ̀",
+      "propuesta": "hùn"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 33,
+      "original": "xù wìwì",
+      "propuesta": "pile ɖé sɔ nu xɔ courant"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 34,
+      "original": "xù fefe",
+      "propuesta": "baseball"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 35,
+      "original": "ayǐkúngban ɖàxó",
+      "propuesta": "wemasɛn xɔ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 36,
+      "original": "ayǐkúngban yɔ̀yɔ́",
+      "propuesta": "bìsíklɛ́tì"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 37,
+      "original": "ayǐkúngban vɔ̀vɔ̀",
+      "propuesta": "zohutɔ́"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 38,
+      "original": "ayǐkúngban wìwì",
+      "propuesta": "ave"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 39,
+      "original": "ayǐkúngban fefe",
+      "propuesta": "afɔkpà gaga"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 40,
+      "original": "atin ɖàxó",
+      "propuesta": "gusú"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 41,
+      "original": "atin yɔ̀yɔ́",
+      "propuesta": "avɔ̀ ɖò kɔ̀ nu"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 42,
+      "original": "atin vɔ̀vɔ̀",
+      "propuesta": "sɔ́"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 43,
+      "original": "atin wìwì",
+      "propuesta": "aklántì"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 44,
+      "original": "atin fefe",
+      "propuesta": "kàfɛ́"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 45,
+      "original": "avǔn ɖàxó",
+      "propuesta": "chosɛti"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 46,
+      "original": "avǔn yɔ̀yɔ́",
+      "propuesta": "aba"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 47,
+      "original": "avǔn vɔ̀vɔ̀",
+      "propuesta": "caméléon"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 48,
+      "original": "avǔn wìwì",
+      "propuesta": "fɔtówɛ̀"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 49,
+      "original": "avǔn fefe",
+      "propuesta": "kàmyɔ́"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 50,
+      "original": "asé ɖàxó",
+      "propuesta": "T-shirt"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 51,
+      "original": "asé yɔ̀yɔ́",
+      "propuesta": "asɔ́n"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 52,
+      "original": "asé vɔ̀vɔ̀",
+      "propuesta": "kangourou"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 53,
+      "original": "asé wìwì",
+      "propuesta": "akló"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 54,
+      "original": "asé fefe",
+      "propuesta": "kàfɛ́ kpó anɔ̌sin fún kpó"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 55,
+      "original": "hweví ɖàxó",
+      "propuesta": "akwete"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 56,
+      "original": "hweví yɔ̀yɔ́",
+      "propuesta": "atínzɔwátɔ́"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 57,
+      "original": "hweví vɔ̀vɔ̀",
+      "propuesta": "sìn ɖé nɔ jɛ sín só jí"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 58,
+      "original": "hweví wìwì",
+      "propuesta": "xɔ̀ gangan"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 59,
+      "original": "hweví fefe",
+      "propuesta": "chocolat"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 60,
+      "original": "xɛ ɖàxó",
+      "propuesta": "chocolat xúxú"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 61,
+      "original": "xɛ yɔ̀yɔ́",
+      "propuesta": "awù ɖé nɔ glɔ́n jì"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 62,
+      "original": "xɛ vɔ̀vɔ̀",
+      "propuesta": "kɛkɛ́kunkun"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 63,
+      "original": "xɛ wìwì",
+      "propuesta": "gběgbɔ́"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 64,
+      "original": "xɛ fefe",
+      "propuesta": "sinema xɔ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 65,
+      "original": "afluiflui ɖàxó",
+      "propuesta": "gŏ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 66,
+      "original": "afluiflui yɔ̀yɔ́",
+      "propuesta": "kílásì"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 67,
+      "original": "afluiflui vɔ̀vɔ̀",
+      "propuesta": "mɔ́tɔ́"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 68,
+      "original": "afluiflui wìwì",
+      "propuesta": "nǔɖatɔ́"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 69,
+      "original": "afluiflui fefe",
+      "propuesta": "agɔ́"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 70,
+      "original": "awɛwɛ ɖàxó",
+      "propuesta": "fusée"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 71,
+      "original": "awɛwɛ yɔ̀yɔ́",
+      "propuesta": "coussin"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 72,
+      "original": "awɛwɛ vɔ̀vɔ̀",
+      "propuesta": "Coca-Cola"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 73,
+      "original": "awɛwɛ wìwì",
+      "propuesta": "sùkú"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 74,
+      "original": "awɛwɛ fefe",
+      "propuesta": "wema aworan tɔn"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 75,
+      "original": "azin ɖàxó",
+      "propuesta": "xwénú ɖé ɖó tiroir lɛ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 76,
+      "original": "azin yɔ̀yɔ́",
+      "propuesta": "compas"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 77,
+      "original": "azin vɔ̀vɔ̀",
+      "propuesta": "hànxwe"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 78,
+      "original": "azin wìwì",
+      "propuesta": "console ayihún tɔn"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 79,
+      "original": "azin fefe",
+      "propuesta": "xókwín bebetɔ́"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 80,
+      "original": "sɔ́ ɖàxó",
+      "propuesta": "email"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 81,
+      "original": "sɔ́ yɔ̀yɔ́",
+      "propuesta": "avɔ̀ ɖò fɛnɛ́tì jí"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 82,
+      "original": "sɔ́ vɔ̀vɔ̀",
+      "propuesta": "croquette"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 83,
+      "original": "sɔ́ wìwì",
+      "propuesta": "wema nǔnlɔnlɔ tɔn"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 84,
+      "original": "sɔ́ fefe",
+      "propuesta": "agwlĭ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 85,
+      "original": "xwé ɖàxó",
+      "propuesta": "só sín do"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 86,
+      "original": "xwé yɔ̀yɔ́",
+      "propuesta": "xwekpéhwenu"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 87,
+      "original": "xwé vɔ̀vɔ̀",
+      "propuesta": "dauphin"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 88,
+      "original": "xwé wìwì",
+      "propuesta": "aɖudɔ̀ktɛ́rì"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 89,
+      "original": "xwé fefe",
+      "propuesta": "ayigba ma ɖó sìn"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 90,
+      "original": "anɔ̌sin ɖàxó",
+      "propuesta": "Bo yì"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 91,
+      "original": "anɔ̌sin yɔ̀yɔ́",
+      "propuesta": "xókwín wema"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 92,
+      "original": "anɔ̌sin vɔ̀vɔ̀",
+      "propuesta": "diplome"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 93,
+      "original": "anɔ̌sin wìwì",
+      "propuesta": "yovo-doko"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 94,
+      "original": "anɔ̌sin fefe",
+      "propuesta": "dàn gã tɔn"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 95,
+      "original": "wǐin ɖàxó",
+      "propuesta": "drone"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 96,
+      "original": "wǐin yɔ̀yɔ́",
+      "propuesta": "wùlɛ̀xɔ́sá"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 97,
+      "original": "wǐin vɔ̀vɔ̀",
+      "propuesta": "sán sín só"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 98,
+      "original": "wǐin wìwì",
+      "propuesta": "hwe sín viviti"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 99,
+      "original": "wǐin fefe",
+      "propuesta": "ajikanú"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 100,
+      "original": "jɛ̀ ɖàxó",
+      "propuesta": "salade"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 101,
+      "original": "jɛ̀ yɔ̀yɔ́",
+      "propuesta": "sófínfán"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 102,
+      "original": "jɛ̀ vɔ̀vɔ̀",
+      "propuesta": "scɔrpiɔ̃"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 103,
+      "original": "jɛ̀ wìwì",
+      "propuesta": "byùrò"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 104,
+      "original": "jɛ̀ fefe",
+      "propuesta": "escrime"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 105,
+      "original": "vɛ̌ɛn ɖàxó",
+      "propuesta": "spaghetti"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 106,
+      "original": "vɛ̌ɛn yɔ̀yɔ́",
+      "propuesta": "nukpɛ́n"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 107,
+      "original": "vɛ̌ɛn vɔ̀vɔ̀",
+      "propuesta": "ski"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 108,
+      "original": "vɛ̌ɛn wìwì",
+      "propuesta": "hunjɛtɛn"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 109,
+      "original": "vɛ̌ɛn fefe",
+      "propuesta": "football tɛn"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 110,
+      "original": "mɔ̌likún ɖàxó",
+      "propuesta": "wema dɛdɛnú"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 111,
+      "original": "mɔ̌likún yɔ̀yɔ́",
+      "propuesta": "tɛnkpɔn"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 112,
+      "original": "mɔ̌likún vɔ̀vɔ̀",
+      "propuesta": "yɛ̀"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 113,
+      "original": "mɔ̌likún wìwì",
+      "propuesta": "fàmasí"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 114,
+      "original": "mɔ̌likún fefe",
+      "propuesta": "axi xwe"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 115,
+      "original": "tíi ɖàxó",
+      "propuesta": "flamingo"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 116,
+      "original": "tíi yɔ̀yɔ́",
+      "propuesta": "flan"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 117,
+      "original": "tíi vɔ̀vɔ̀",
+      "propuesta": "kpɛn"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 118,
+      "original": "tíi wìwì",
+      "propuesta": "fɔtó"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 119,
+      "original": "tíi fefe",
+      "propuesta": "fɔtóɖetɔ́"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 120,
+      "original": "kafée ɖàxó",
+      "propuesta": "nǔklɔ́nú ɖò kúkuxɔ mɛ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 121,
+      "original": "kafée yɔ̀yɔ́",
+      "propuesta": "fraise"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 122,
+      "original": "kafée vɔ̀vɔ̀",
+      "propuesta": "cyɔ́nú"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 123,
+      "original": "kafée wìwì",
+      "propuesta": "agbanhún kpɛví"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 124,
+      "original": "kafée fefe",
+      "propuesta": "bɔluxixo"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 125,
+      "original": "suklè ɖàxó",
+      "propuesta": "biscuit"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 126,
+      "original": "suklè yɔ̀yɔ́",
+      "propuesta": "kokló"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 127,
+      "original": "suklè vɔ̀vɔ̀",
+      "propuesta": "degɔn"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 128,
+      "original": "suklè wìwì",
+      "propuesta": "awii"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 129,
+      "original": "suklè fefe",
+      "propuesta": "tòmáti sín nùsúnnú"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 130,
+      "original": "gbǒ ɖàxó",
+      "propuesta": "agbazazɔ́ tɛn"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 131,
+      "original": "gbǒ yɔ̀yɔ́",
+      "propuesta": "glacier"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 132,
+      "original": "gbǒ vɔ̀vɔ̀",
+      "propuesta": "diplome xɔxɔ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 133,
+      "original": "gbǒ wìwì",
+      "propuesta": "jus kpó glace kpó"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 134,
+      "original": "gbǒ fefe",
+      "propuesta": "jì ɖé nɔ dze glace"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 135,
+      "original": "timati ɖàxó",
+      "propuesta": "robinet"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 136,
+      "original": "timati yɔ̀yɔ́",
+      "propuesta": "grillon"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 137,
+      "original": "timati vɔ̀vɔ̀",
+      "propuesta": "gants alɔví tɔn"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 138,
+      "original": "timati wìwì",
+      "propuesta": "gítà"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 139,
+      "original": "timati fefe",
+      "propuesta": "hamburger"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 140,
+      "original": "gan ɖàxó",
+      "propuesta": "glace anɔ̌sin tɔn"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 141,
+      "original": "gan yɔ̀yɔ́",
+      "propuesta": "aklákú"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 142,
+      "original": "gan vɔ̀vɔ̀",
+      "propuesta": "hockey"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 143,
+      "original": "gan wìwì",
+      "propuesta": "zĭnzɛ̀n"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 144,
+      "original": "gan fefe",
+      "propuesta": "zokpó"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 145,
+      "original": "kɛkɛ́fɔ ɖàxó",
+      "propuesta": "ɔ̀pitá"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 146,
+      "original": "kɛkɛ́fɔ yɔ̀yɔ́",
+      "propuesta": "hotel"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 147,
+      "original": "kɛkɛ́fɔ vɔ̀vɔ̀",
+      "propuesta": "aimant"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 148,
+      "original": "kɛkɛ́fɔ wìwì",
+      "propuesta": "imprimante"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 149,
+      "original": "kɛkɛ́fɔ fefe",
+      "propuesta": "amà tíì"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 150,
+      "original": "sɛ́da ɖàxó",
+      "propuesta": "tɔ̀ dome anyigba"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 151,
+      "original": "sɛ́da yɔ̀yɔ́",
+      "propuesta": "han gbemɛ tɔn"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 152,
+      "original": "sɛ́da vɔ̀vɔ̀",
+      "propuesta": "jambon"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 153,
+      "original": "sɛ́da wìwì",
+      "propuesta": "atin kplɔntɔ́"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 154,
+      "original": "sɛ́da fefe",
+      "propuesta": "girafe"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 155,
+      "original": "wémà ɖàxó",
+      "propuesta": "judo"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 156,
+      "original": "wémà yɔ̀yɔ́",
+      "propuesta": "hwɛɖɔtɔ́"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 157,
+      "original": "wémà vɔ̀vɔ̀",
+      "propuesta": "kiwi"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 158,
+      "original": "wémà wìwì",
+      "propuesta": "laboratoire"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 159,
+      "original": "wémà fefe",
+      "propuesta": "lǎmpù"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 160,
+      "original": "ɔdinatɛ́ɛ ɖàxó",
+      "propuesta": "kírɛ́yɔ̀n"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 161,
+      "original": "ɔdinatɛ́ɛ yɔ̀yɔ́",
+      "propuesta": "avɔ̀klɔ́ màsínì"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 162,
+      "original": "ɔdinatɛ́ɛ vɔ̀vɔ̀",
+      "propuesta": "anɔ̌sin"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 163,
+      "original": "ɔdinatɛ́ɛ wìwì",
+      "propuesta": "kinikini"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 164,
+      "original": "ɔdinatɛ́ɛ fefe",
+      "propuesta": "lìvrì"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 165,
+      "original": "alɔkan ɖàxó",
+      "propuesta": "lièvre"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 166,
+      "original": "alɔkan yɔ̀yɔ́",
+      "propuesta": "yovóklé"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 167,
+      "original": "alɔkan vɔ̀vɔ̀",
+      "propuesta": "citron sín sìn"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 168,
+      "original": "alɔkan wìwì",
+      "propuesta": "jì"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 169,
+      "original": "alɔkan fefe",
+      "propuesta": "perroquet"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 170,
+      "original": "flówà ɖàxó",
+      "propuesta": "zoflɔ́nyɛ̀nyɛ́"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 171,
+      "original": "flówà yɔ̀yɔ́",
+      "propuesta": "sun"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 172,
+      "original": "flówà vɔ̀vɔ̀",
+      "propuesta": "pomme"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 173,
+      "original": "flówà wìwì",
+      "propuesta": "carte anyigba tɔn"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 174,
+      "original": "flówà fefe",
+      "propuesta": "papillon"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 175,
+      "original": "àmà ɖàxó",
+      "propuesta": "dɔ̀ktɛ́rì"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 176,
+      "original": "àmà yɔ̀yɔ́",
+      "propuesta": "méduse"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 177,
+      "original": "àmà vɔ̀vɔ̀",
+      "propuesta": "moule"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 178,
+      "original": "àmà wìwì",
+      "propuesta": "melon"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 179,
+      "original": "àmà fefe",
+      "propuesta": "clé USB"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 180,
+      "original": "ɖɔ̀ ɖàxó",
+      "propuesta": "axì"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 181,
+      "original": "ɖɔ̀ yɔ̀yɔ́",
+      "propuesta": "microphone"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 182,
+      "original": "ɖɔ̀ vɔ̀vɔ̀",
+      "propuesta": "microscope"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 183,
+      "original": "ɖɔ̀ wìwì",
+      "propuesta": "wììnmí"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 184,
+      "original": "ɖɔ̀ fefe",
+      "propuesta": "sákì ɖò gudo jí tɔn"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 185,
+      "original": "kwí ɖàxó",
+      "propuesta": "moka"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 186,
+      "original": "kwí yɔ̀yɔ́",
+      "propuesta": "skateboard"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 187,
+      "original": "kwí vɔ̀vɔ̀",
+      "propuesta": "só"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 188,
+      "original": "kwí wìwì",
+      "propuesta": "amŭ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 189,
+      "original": "kwí fefe",
+      "propuesta": "tɛ́lɛ́fɔ́nù"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 190,
+      "original": "àtín-sínsɛ́n ɖàxó",
+      "propuesta": "chauve-souris"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 191,
+      "original": "àtín-sínsɛ́n yɔ̀yɔ́",
+      "propuesta": "musée"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 192,
+      "original": "àtín-sínsɛ́n vɔ̀vɔ̀",
+      "propuesta": "yovózɛ̀n"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 193,
+      "original": "àtín-sínsɛ́n wìwì",
+      "propuesta": "tɔmɛzɔzɔ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 194,
+      "original": "àtín-sínsɛ́n fefe",
+      "propuesta": "vaisseau spatial"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 195,
+      "original": "làn ɖàxó",
+      "propuesta": "Natáaxwe"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 196,
+      "original": "làn yɔ̀yɔ́",
+      "propuesta": "frigo"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 197,
+      "original": "làn vɔ̀vɔ̀",
+      "propuesta": "brouillard"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 198,
+      "original": "làn wìwì",
+      "propuesta": "neige"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 199,
+      "original": "làn fefe",
+      "propuesta": "xu ɖàxó"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 200,
+      "original": "sí ɖàxó",
+      "propuesta": "opéra"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 201,
+      "original": "sí yɔ̀yɔ́",
+      "propuesta": "ɔdinatɛ́ɛ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 202,
+      "original": "sí vɔ̀vɔ̀",
+      "propuesta": "ours wiwi"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 203,
+      "original": "sí wìwì",
+      "propuesta": "atassi"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 204,
+      "original": "sí fefe",
+      "propuesta": "dattier"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 205,
+      "original": "fún ɖàxó",
+      "propuesta": "wɔ̀xúxú"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 206,
+      "original": "fún yɔ̀yɔ́",
+      "propuesta": "wɔ̀xúxú sín cɔfu"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 207,
+      "original": "fún vɔ̀vɔ̀",
+      "propuesta": "wɔ̀xúxúɖatɔ́"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 208,
+      "original": "fún wìwì",
+      "propuesta": "panda"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 209,
+      "original": "fún fefe",
+      "propuesta": "projection sín écran"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 210,
+      "original": "àwà ɖàxó",
+      "propuesta": "cokotò"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 211,
+      "original": "àwà yɔ̀yɔ́",
+      "propuesta": "sìn ɖò ayi mɛ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 212,
+      "original": "àwà vɔ̀vɔ̀",
+      "propuesta": "atin tɛn gbêmɛ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 213,
+      "original": "àwà wìwì",
+      "propuesta": "pomme de terre"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 214,
+      "original": "àwà fefe",
+      "propuesta": "tokɛ́"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 215,
+      "original": "dàn ɖàxó",
+      "propuesta": "concombre"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 216,
+      "original": "dàn yɔ̀yɔ́",
+      "propuesta": "zùná nlɔtɔ́"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 217,
+      "original": "dàn vɔ̀vɔ̀",
+      "propuesta": "avǔn"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 218,
+      "original": "dàn wìwì",
+      "propuesta": "poisson-clown"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 219,
+      "original": "dàn fefe",
+      "propuesta": "piano"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 220,
+      "original": "vɔ́n ɖàxó",
+      "propuesta": "manchot"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 221,
+      "original": "vɔ́n yɔ̀yɔ́",
+      "propuesta": "pin"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 222,
+      "original": "vɔ́n vɔ̀vɔ̀",
+      "propuesta": "sɛ̀ntɔ́"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 223,
+      "original": "vɔ́n wìwì",
+      "propuesta": "ajotɔ́ ɖò xu jí"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 224,
+      "original": "vɔ́n fefe",
+      "propuesta": "tableau noir"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 225,
+      "original": "jɔ́ ɖàxó",
+      "propuesta": "pizza"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 226,
+      "original": "jɔ́ yɔ̀yɔ́",
+      "propuesta": "planète"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 227,
+      "original": "jɔ́ vɔ̀vɔ̀",
+      "propuesta": "kókwé"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 228,
+      "original": "jɔ́ wìwì",
+      "propuesta": "xu to"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 229,
+      "original": "jɔ́ fefe",
+      "propuesta": "te ɖaxo ɖò du mɛ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 230,
+      "original": "tɔ̀ ɖàxó",
+      "propuesta": "police tɔ́"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 231,
+      "original": "tɔ̀ yɔ̀yɔ́",
+      "propuesta": "gbè ɖò anyigba jí"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 232,
+      "original": "tɔ̀ vɔ̀vɔ̀",
+      "propuesta": "sùtɔ́"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 233,
+      "original": "tɔ̀ wìwì",
+      "propuesta": "hɔ̀n"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 234,
+      "original": "tɔ̀ fefe",
+      "propuesta": "hùn jɛtɛn"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 235,
+      "original": "jì-xwé ɖàxó",
+      "propuesta": "puce"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 236,
+      "original": "jì-xwé yɔ̀yɔ́",
+      "propuesta": "pieuvre"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 237,
+      "original": "jì-xwé vɔ̀vɔ̀",
+      "propuesta": "alɔgàn"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 238,
+      "original": "jì-xwé wìwì",
+      "propuesta": "fromage"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 239,
+      "original": "jì-xwé fefe",
+      "propuesta": "atín sín kàn"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 240,
+      "original": "àkpókpó ɖàxó",
+      "propuesta": "souris ɔdinatɛ́ɛ tɔn"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 241,
+      "original": "àkpókpó yɔ̀yɔ́",
+      "propuesta": "pause ɖò sùkú"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 242,
+      "original": "àkpókpó vɔ̀vɔ̀",
+      "propuesta": "règle"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 243,
+      "original": "àkpókpó wìwì",
+      "propuesta": "gan"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 244,
+      "original": "àkpókpó fefe",
+      "propuesta": "nuɖuɖuxɔ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 245,
+      "original": "àhún ɖàxó",
+      "propuesta": "fɔtó nkume tɔn"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 246,
+      "original": "àhún yɔ̀yɔ́",
+      "propuesta": "axɔ́sú"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 247,
+      "original": "àhún vɔ̀vɔ̀",
+      "propuesta": "tɔ̀"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 248,
+      "original": "àhún wìwì",
+      "propuesta": "chêne"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 249,
+      "original": "àhún fefe",
+      "propuesta": "robot"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 250,
+      "original": "làglásì ɖàxó",
+      "propuesta": "rose"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 251,
+      "original": "làglásì yɔ̀yɔ́",
+      "propuesta": "feutre awɔ̀ tɔn"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 252,
+      "original": "làglásì vɔ̀vɔ̀",
+      "propuesta": "routeur"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 253,
+      "original": "làglásì wìwì",
+      "propuesta": "rugby"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 254,
+      "original": "làglásì fefe",
+      "propuesta": "avɔ̀ ɖò aba jí"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 255,
+      "original": "àzìzɔ̀ ɖàxó",
+      "propuesta": "saucisse"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 256,
+      "original": "àzìzɔ̀ yɔ̀yɔ́",
+      "propuesta": "saumon"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 257,
+      "original": "àzìzɔ̀ vɔ̀vɔ̀",
+      "propuesta": "sardine"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 258,
+      "original": "àzìzɔ̀ wìwì",
+      "propuesta": "gannú ɖé mɛ ye nɔ mɛ lan"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 259,
+      "original": "àzìzɔ̀ fefe",
+      "propuesta": "nùkún"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 260,
+      "original": "àfín ɖàxó",
+      "propuesta": "canapé"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 261,
+      "original": "àfín yɔ̀yɔ́",
+      "propuesta": "tablá"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 262,
+      "original": "àfín vɔ̀vɔ̀",
+      "propuesta": "nùsúnnú"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 263,
+      "original": "àfín wìwì",
+      "propuesta": "sous-marin"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 264,
+      "original": "àfín fefe",
+      "propuesta": "mɛ ɖé nɔ xwlɛ mɛ gan"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 265,
+      "original": "sin ɖàxó",
+      "propuesta": "surf"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 266,
+      "original": "sin yɔ̀yɔ́",
+      "propuesta": "sushi"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 267,
+      "original": "sin vɔ̀vɔ̀",
+      "propuesta": "tàbúrɛ́"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 268,
+      "original": "sin wìwì",
+      "propuesta": "akasa"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 269,
+      "original": "sin fefe",
+      "propuesta": "gâteau"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 270,
+      "original": "zo ɖàxó",
+      "propuesta": "tàksì"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 271,
+      "original": "zo yɔ̀yɔ́",
+      "propuesta": "téléphérique"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 272,
+      "original": "zo vɔ̀vɔ̀",
+      "propuesta": "avɔ̀kàn"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 273,
+      "original": "zo wìwì",
+      "propuesta": "tennis"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 274,
+      "original": "zo fefe",
+      "propuesta": "thermomètre"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 275,
+      "original": "hwe ɖàxó",
+      "propuesta": "akwɛ́ bebetɔ́"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 276,
+      "original": "hwe yɔ̀yɔ́",
+      "propuesta": "requin"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 277,
+      "original": "hwe vɔ̀vɔ̀",
+      "propuesta": "tòmáti"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 278,
+      "original": "hwe wìwì",
+      "propuesta": "tonic"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 279,
+      "original": "hwe fefe",
+      "propuesta": "azɔ̀n ɖé ye dan bo ɖà"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 280,
+      "original": "sun ɖàxó",
+      "propuesta": "logozo"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 281,
+      "original": "sun yɔ̀yɔ́",
+      "propuesta": "tracteur"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 282,
+      "original": "sun vɔ̀vɔ̀",
+      "propuesta": "trèfle"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 283,
+      "original": "sun wìwì",
+      "propuesta": "train"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 284,
+      "original": "sun fefe",
+      "propuesta": "trompette"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 285,
+      "original": "nɔ ɖàxó",
+      "propuesta": "raisin"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 286,
+      "original": "nɔ yɔ̀yɔ́",
+      "propuesta": "nyibú"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 287,
+      "original": "nɔ vɔ̀vɔ̀",
+      "propuesta": "hùn avɔ̀ tɔn"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 288,
+      "original": "nɔ wìwì",
+      "propuesta": "fɛnɛ́tì"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 289,
+      "original": "nɔ fefe",
+      "propuesta": "robe"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 290,
+      "original": "tɔ́ ɖàxó",
+      "propuesta": "kànlín dɔ̀ktɛ́rì"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 291,
+      "original": "tɔ́ yɔ̀yɔ́",
+      "propuesta": "ayihún ɔdinatɛ́ɛ tɔn"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 292,
+      "original": "tɔ́ vɔ̀vɔ̀",
+      "propuesta": "violon"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 293,
+      "original": "tɔ́ wìwì",
+      "propuesta": "volcan"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 294,
+      "original": "tɔ́ fefe",
+      "propuesta": "carotte"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 295,
+      "original": "hun ɖàxó",
+      "propuesta": "afɔkpà ɖagbe"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 296,
+      "original": "hun yɔ̀yɔ́",
+      "propuesta": "kànlínxɔ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 297,
+      "original": "hun vɔ̀vɔ̀",
+      "propuesta": "renard"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 298,
+      "original": "hun wìwì",
+      "propuesta": "afɔkpà atin tɔn"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorComunes",
+      "indice": 299,
+      "original": "hun fefe",
+      "propuesta": "kutsetse sín sìn"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 0,
+      "original": "sun",
+      "propuesta": "gbɔ̀nvɛ̀"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 1,
+      "original": "zo",
+      "propuesta": "jakɛti"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 2,
+      "original": "só",
+      "propuesta": "do gɔngɔn"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 3,
+      "original": "àkpókpó",
+      "propuesta": "armɔnika"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 4,
+      "original": "tɔ̀",
+      "propuesta": "hànjitɔ́"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 5,
+      "original": "tɔ́",
+      "propuesta": "amì sɛ̀n"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 6,
+      "original": "nukún",
+      "propuesta": "kromosɔmu"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 7,
+      "original": "awɔntín",
+      "propuesta": "sìn ɖé gaz ɖò mɛ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 8,
+      "original": "aɖǔ",
+      "propuesta": "nùwlíxɛ̀"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 9,
+      "original": "afɔ",
+      "propuesta": "ayomà"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 10,
+      "original": "asé",
+      "propuesta": "tapi"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 11,
+      "original": "xɛ",
+      "propuesta": "internet sín wema"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 12,
+      "original": "awɛwɛ",
+      "propuesta": "hamster"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 13,
+      "original": "kafée",
+      "propuesta": "lyre"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 14,
+      "original": "suklè",
+      "propuesta": "ingénieur"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 15,
+      "original": "timati",
+      "propuesta": "corail"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 16,
+      "original": "alɔkan",
+      "propuesta": "pâtes"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 17,
+      "original": "anɔ̌sin",
+      "propuesta": "akízà"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 18,
+      "original": "àmà",
+      "propuesta": "pilote"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 19,
+      "original": "àtín-sínsɛ́n",
+      "propuesta": "jɔhɔn kpɔntɔ́"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 20,
+      "original": "awǐnnya kpɛ̀ví",
+      "propuesta": "marathon"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 21,
+      "original": "awǐnnya kpò",
+      "propuesta": "mɔlekili"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 22,
+      "original": "awǐnnya wèwé",
+      "propuesta": "haut-parleur"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 23,
+      "original": "awǐnnya àmà-mú",
+      "propuesta": "tramway"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 24,
+      "original": "awǐnnya kòkló'jó",
+      "propuesta": "ému"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 25,
+      "original": "só kpɛ̀ví",
+      "propuesta": "hélicoptère"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 26,
+      "original": "só kpò",
+      "propuesta": "virusi"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 27,
+      "original": "só wèwé",
+      "propuesta": "xu sín to"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 28,
+      "original": "só àmà-mú",
+      "propuesta": "gymnaste"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 29,
+      "original": "só kòkló'jó",
+      "propuesta": "danse moderne"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 30,
+      "original": "xù kpɛ̀ví",
+      "propuesta": "volley-ball"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 31,
+      "original": "xù kpò",
+      "propuesta": "yate"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 32,
+      "original": "xù wèwé",
+      "propuesta": "gàn"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 33,
+      "original": "xù àmà-mú",
+      "propuesta": "pile ɖé mɛ zã zi ɖokpo"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 34,
+      "original": "xù kòkló'jó",
+      "propuesta": "cricket"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 35,
+      "original": "ayǐkúngban kpɛ̀ví",
+      "propuesta": "wemasatɔ́ sín cɔfu"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 36,
+      "original": "ayǐkúngban kpò",
+      "propuesta": "scooter"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 37,
+      "original": "ayǐkúngban wèwé",
+      "propuesta": "tɔmɛhlɛntɔ́"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 38,
+      "original": "ayǐkúngban àmà-mú",
+      "propuesta": "ave ɖàxó"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 39,
+      "original": "ayǐkúngban kòkló'jó",
+      "propuesta": "afɔkpà kpui"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 40,
+      "original": "atin kpɛ̀ví",
+      "propuesta": "karaté"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 41,
+      "original": "atin kpò",
+      "propuesta": "cravate"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 42,
+      "original": "atin wèwé",
+      "propuesta": "kɛtɛkɛ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 43,
+      "original": "atin àmà-mú",
+      "propuesta": "aloe vera"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 44,
+      "original": "atin kòkló'jó",
+      "propuesta": "tíì"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 45,
+      "original": "avǔn kpɛ̀ví",
+      "propuesta": "chosɛti gaga"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 46,
+      "original": "avǔn kpò",
+      "propuesta": "hamac"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 47,
+      "original": "avǔn wèwé",
+      "propuesta": "iguane"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 48,
+      "original": "avǔn àmà-mú",
+      "propuesta": "jumelle"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 49,
+      "original": "avǔn kòkló'jó",
+      "propuesta": "kàmyɔ́ kpó remorque"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 50,
+      "original": "asé kpɛ̀ví",
+      "propuesta": "polo"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 51,
+      "original": "asé kpò",
+      "propuesta": "xumɛdegɔ̀n"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 52,
+      "original": "asé wèwé",
+      "propuesta": "koala"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 53,
+      "original": "asé àmà-mú",
+      "propuesta": "kayak"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 54,
+      "original": "asé kòkló'jó",
+      "propuesta": "kàfɛ́ latté"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 55,
+      "original": "hweví kpɛ̀ví",
+      "propuesta": "limace"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 56,
+      "original": "hweví kpò",
+      "propuesta": "mɛ ɖé nɔ bla xwénú"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 57,
+      "original": "hweví wèwé",
+      "propuesta": "sìn ɖé nɔ tɔ́n sín ayi mɛ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 58,
+      "original": "hweví àmà-mú",
+      "propuesta": "axɔ́súxwé"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 59,
+      "original": "hweví kòkló'jó",
+      "propuesta": "bonbon"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 60,
+      "original": "xɛ kpɛ̀ví",
+      "propuesta": "cacao linfín"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 61,
+      "original": "xɛ kpò",
+      "propuesta": "pàràplí"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 62,
+      "original": "xɛ wèwé",
+      "propuesta": "triathlon"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 63,
+      "original": "xɛ àmà-mú",
+      "propuesta": "biche"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 64,
+      "original": "xɛ kòkló'jó",
+      "propuesta": "théâtre"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 65,
+      "original": "afluiflui kpɛ̀ví",
+      "propuesta": "bretelle"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 66,
+      "original": "afluiflui kpò",
+      "propuesta": "kplékplé nǔkplɔntɔn"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 67,
+      "original": "afluiflui wèwé",
+      "propuesta": "zokɛkɛ́"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 68,
+      "original": "afluiflui àmà-mú",
+      "propuesta": "tɛnɛri"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 69,
+      "original": "afluiflui kòkló'jó",
+      "propuesta": "avoka"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 70,
+      "original": "awɛwɛ kpɛ̀ví",
+      "propuesta": "satellite de recherche"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 71,
+      "original": "awɛwɛ kpò",
+      "propuesta": "kɔɖonú"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 72,
+      "original": "awɛwɛ wèwé",
+      "propuesta": "Sprite"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 73,
+      "original": "awɛwɛ àmà-mú",
+      "propuesta": "université"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 74,
+      "original": "awɛwɛ kòkló'jó",
+      "propuesta": "roman aworan tɔn"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 75,
+      "original": "azin kpɛ̀ví",
+      "propuesta": "tɛ́bù aba kɔ̀"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 76,
+      "original": "azin kpò",
+      "propuesta": "équerre"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 77,
+      "original": "azin wèwé",
+      "propuesta": "festival"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 78,
+      "original": "azin àmà-mú",
+      "propuesta": "manette"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 79,
+      "original": "azin kòkló'jó",
+      "propuesta": "code PIN"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 80,
+      "original": "sɔ́ kpɛ̀ví",
+      "propuesta": "SMS"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 81,
+      "original": "sɔ́ kpò",
+      "propuesta": "store"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 82,
+      "original": "sɔ́ wèwé",
+      "propuesta": "pastel"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 83,
+      "original": "sɔ́ àmà-mú",
+      "propuesta": "agenda"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 84,
+      "original": "sɔ́ kòkló'jó",
+      "propuesta": "găfù"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 85,
+      "original": "xwé kpɛ̀ví",
+      "propuesta": "xɔ́ ɖò só mɛ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 86,
+      "original": "xwé kpò",
+      "propuesta": "srɔ̃ɖeɖe"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 87,
+      "original": "xwé wèwé",
+      "propuesta": "baleine"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 88,
+      "original": "xwé àmà-mú",
+      "propuesta": "mɛ ɖé nɔ sɔgbe aɖu lɛ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 89,
+      "original": "xwé kòkló'jó",
+      "propuesta": "savane"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 90,
+      "original": "anɔ̌sin kpɛ̀ví",
+      "propuesta": "Kúabɔ̀"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 91,
+      "original": "anɔ̌sin kpò",
+      "propuesta": "nǔnyá wema"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 92,
+      "original": "anɔ̌sin wèwé",
+      "propuesta": "attestation"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 93,
+      "original": "anɔ̌sin àmà-mú",
+      "propuesta": "talé-talé"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 94,
+      "original": "anɔ̌sin kòkló'jó",
+      "propuesta": "dinosaure"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 95,
+      "original": "wǐin kpɛ̀ví",
+      "propuesta": "robot aspirateur"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 96,
+      "original": "wǐin kpò",
+      "propuesta": "wùlɛ̀klúbá"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 97,
+      "original": "wǐin wèwé",
+      "propuesta": "sìn tɛn ɖò ayigba gangan jí"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 98,
+      "original": "wǐin àmà-mú",
+      "propuesta": "aurore boréale"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 99,
+      "original": "wǐin kòkló'jó",
+      "propuesta": "rhinocéros"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 100,
+      "original": "jɛ̀ kpɛ̀ví",
+      "propuesta": "amà ɖé ye mɛ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 101,
+      "original": "jɛ̀ kpò",
+      "propuesta": "zɔnlìn didi"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 102,
+      "original": "jɛ̀ wèwé",
+      "propuesta": "yɛglétete"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 103,
+      "original": "jɛ̀ àmà-mú",
+      "propuesta": "nǔɖuɖu tɛ́bù"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 104,
+      "original": "jɛ̀ kòkló'jó",
+      "propuesta": "arc"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 105,
+      "original": "vɛ̌ɛn kpɛ̀ví",
+      "propuesta": "macaroni"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 106,
+      "original": "vɛ̌ɛn kpò",
+      "propuesta": "vɛ̀rɛ̀"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 107,
+      "original": "vɛ̌ɛn wèwé",
+      "propuesta": "snowboard"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 108,
+      "original": "vɛ̌ɛn àmà-mú",
+      "propuesta": "johɔnmɛhún jɛtɛn"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 109,
+      "original": "vɛ̌ɛn kòkló'jó",
+      "propuesta": "sport xɔ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 110,
+      "original": "mɔ̌likún kpɛ̀ví",
+      "propuesta": "awù dɛdɛnú"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 111,
+      "original": "mɔ̌likún kpò",
+      "propuesta": "azɔ́ xwégbe tɔn"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 112,
+      "original": "mɔ̌likún wèwé",
+      "propuesta": "zombi"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 113,
+      "original": "mɔ̌likún àmà-mú",
+      "propuesta": "amasinnɔ̀ sín cɔfu"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 114,
+      "original": "mɔ̌likún kòkló'jó",
+      "propuesta": "axi alito"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 115,
+      "original": "tíi kpɛ̀ví",
+      "propuesta": "aɖɔwé"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 116,
+      "original": "tíi kpò",
+      "propuesta": "crème vanille"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 117,
+      "original": "tíi wèwé",
+      "propuesta": "clarinette"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 118,
+      "original": "tíi àmà-mú",
+      "propuesta": "aworan"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 119,
+      "original": "tíi kòkló'jó",
+      "propuesta": "fidioɖetɔ́"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 120,
+      "original": "kafée kpɛ̀ví",
+      "propuesta": "àlɔ̀klɔ́nú ɖò wùlɛ̀xɔ́sá mɛ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 121,
+      "original": "kafée kpò",
+      "propuesta": "framboise"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 122,
+      "original": "kafée wèwé",
+      "propuesta": "cyɔ́ sín zǎn"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 123,
+      "original": "kafée àmà-mú",
+      "propuesta": "pickup"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 124,
+      "original": "kafée kòkló'jó",
+      "propuesta": "basketball"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 125,
+      "original": "suklè kpɛ̀ví",
+      "propuesta": "muffin"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 126,
+      "original": "suklè kpò",
+      "propuesta": "kpákpá"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 127,
+      "original": "suklè wèwé",
+      "propuesta": "écrevisse"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 128,
+      "original": "suklè àmà-mú",
+      "propuesta": "tigre"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 129,
+      "original": "suklè kòkló'jó",
+      "propuesta": "courge sín nùsúnnú"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 130,
+      "original": "gbǒ kpɛ̀ví",
+      "propuesta": "sport tɛn"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 131,
+      "original": "gbǒ kpò",
+      "propuesta": "iceberg"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 132,
+      "original": "gbǒ wèwé",
+      "propuesta": "ajɔ̀ xɔxɔ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 133,
+      "original": "gbǒ àmà-mú",
+      "propuesta": "tíì fífá"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 134,
+      "original": "gbǒ kòkló'jó",
+      "propuesta": "froid sín sin"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 135,
+      "original": "timati kpɛ̀ví",
+      "propuesta": "tuyau sìn tɔn"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 136,
+      "original": "timati kpò",
+      "propuesta": "klè"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 137,
+      "original": "timati wèwé",
+      "propuesta": "gants lɔ́kɔ́ tɔn"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 138,
+      "original": "timati àmà-mú",
+      "propuesta": "ukulele"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 139,
+      "original": "timati kòkló'jó",
+      "propuesta": "hot-dog"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 140,
+      "original": "gan kpɛ̀ví",
+      "propuesta": "sorbet"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 141,
+      "original": "gan kpò",
+      "propuesta": "agbò"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 142,
+      "original": "gan wèwé",
+      "propuesta": "lacrosse"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 143,
+      "original": "gan àmà-mú",
+      "propuesta": "kɔ́"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 144,
+      "original": "gan kòkló'jó",
+      "propuesta": "micro-onde"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 145,
+      "original": "kɛkɛ́fɔ kpɛ̀ví",
+      "propuesta": "dispensaire"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 146,
+      "original": "kɛkɛ́fɔ kpò",
+      "propuesta": "auberge"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 147,
+      "original": "kɛkɛ́fɔ wèwé",
+      "propuesta": "électroaimant"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 148,
+      "original": "kɛkɛ́fɔ àmà-mú",
+      "propuesta": "scanner"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 149,
+      "original": "kɛkɛ́fɔ kòkló'jó",
+      "propuesta": "camomille tíì"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 150,
+      "original": "sɛ́da kpɛ̀ví",
+      "propuesta": "anyigba ɖé tɔ̀ ɖò akpa atɔ̀n nu"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 151,
+      "original": "sɛ́da kpò",
+      "propuesta": "han xwégbe tɔn"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 152,
+      "original": "sɛ́da wèwé",
+      "propuesta": "dinde lan"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 153,
+      "original": "sɛ́da àmà-mú",
+      "propuesta": "glèzɔwatɔ́"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 154,
+      "original": "sɛ́da kòkló'jó",
+      "propuesta": "zèbre"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 155,
+      "original": "wémà kpɛ̀ví",
+      "propuesta": "taekwondo"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 156,
+      "original": "wémà kpò",
+      "propuesta": "avoka hwɛ tɔn"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 157,
+      "original": "wémà wèwé",
+      "propuesta": "mangolo"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 158,
+      "original": "wémà àmà-mú",
+      "propuesta": "observatoire"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 159,
+      "original": "wémà kòkló'jó",
+      "propuesta": "laternɛ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 160,
+      "original": "ɔdinatɛ́ɛ kpɛ̀ví",
+      "propuesta": "stílò"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 161,
+      "original": "ɔdinatɛ́ɛ kpò",
+      "propuesta": "gannúklɔ́ màsínì"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 162,
+      "original": "ɔdinatɛ́ɛ wèwé",
+      "propuesta": "yaourt"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 163,
+      "original": "ɔdinatɛ́ɛ àmà-mú",
+      "propuesta": "kpɔ̀"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 164,
+      "original": "ɔdinatɛ́ɛ kòkló'jó",
+      "propuesta": "magazine"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 165,
+      "original": "alɔkan kpɛ̀ví",
+      "propuesta": "lapin"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 166,
+      "original": "alɔkan kpò",
+      "propuesta": "citron vert"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 167,
+      "original": "alɔkan wèwé",
+      "propuesta": "orange soda"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 168,
+      "original": "alɔkan àmà-mú",
+      "propuesta": "jɔhɔn sesẽ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 169,
+      "original": "alɔkan kòkló'jó",
+      "propuesta": "perruche"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 170,
+      "original": "flówà kpɛ̀ví",
+      "propuesta": "scarabée"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 171,
+      "original": "flówà kpò",
+      "propuesta": "hwe"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 172,
+      "original": "flówà wèwé",
+      "propuesta": "poire"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 173,
+      "original": "flówà àmà-mú",
+      "propuesta": "boussole"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 174,
+      "original": "flówà kòkló'jó",
+      "propuesta": "libellule"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 175,
+      "original": "àmà kpɛ̀ví",
+      "propuesta": "infirmier"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 176,
+      "original": "àmà kpò",
+      "propuesta": "anémone de mer"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 177,
+      "original": "àmà wèwé",
+      "propuesta": "palourde"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 178,
+      "original": "àmà àmà-mú",
+      "propuesta": "pastèque"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 179,
+      "original": "àmà kòkló'jó",
+      "propuesta": "disque dur"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 180,
+      "original": "ɖɔ̀ kpɛ̀ví",
+      "propuesta": "supermarché"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 181,
+      "original": "ɖɔ̀ kpò",
+      "propuesta": "enregistreur de voix"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 182,
+      "original": "ɖɔ̀ wèwé",
+      "propuesta": "télescope"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 183,
+      "original": "ɖɔ̀ àmà-mú",
+      "propuesta": "confiture"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 184,
+      "original": "ɖɔ̀ kòkló'jó",
+      "propuesta": "agban"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 185,
+      "original": "kwí kpɛ̀ví",
+      "propuesta": "espresso"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 186,
+      "original": "kwí kpò",
+      "propuesta": "patins à roulettes"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 187,
+      "original": "kwí wèwé",
+      "propuesta": "só kpɛví"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 188,
+      "original": "kwí àmà-mú",
+      "propuesta": "sukpɔ̀"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 189,
+      "original": "kwí kòkló'jó",
+      "propuesta": "montre connectée"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 190,
+      "original": "àtín-sínsɛ́n kpɛ̀ví",
+      "propuesta": "klólwé"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 191,
+      "original": "àtín-sínsɛ́n kpò",
+      "propuesta": "galerie d'art"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 192,
+      "original": "àtín-sínsɛ́n wèwé",
+      "propuesta": "mandarine"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 193,
+      "original": "àtín-sínsɛ́n àmà-mú",
+      "propuesta": "plongée"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 194,
+      "original": "àtín-sínsɛ́n kòkló'jó",
+      "propuesta": "satellite"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 195,
+      "original": "làn kpɛ̀ví",
+      "propuesta": "xwè yɔyɔ́"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 196,
+      "original": "làn kpò",
+      "propuesta": "congélateur"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 197,
+      "original": "làn wèwé",
+      "propuesta": "brume"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 198,
+      "original": "làn àmà-mú",
+      "propuesta": "glace"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 199,
+      "original": "làn kòkló'jó",
+      "propuesta": "xu"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 200,
+      "original": "sí kpɛ̀ví",
+      "propuesta": "comédie musicale"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 201,
+      "original": "sí kpò",
+      "propuesta": "tablette"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 202,
+      "original": "sí wèwé",
+      "propuesta": "ours hɔ̀hɔ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 203,
+      "original": "sí àmà-mú",
+      "propuesta": "amiwo"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 204,
+      "original": "sí kòkló'jó",
+      "propuesta": "agɔtín"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 205,
+      "original": "fún kpɛ̀ví",
+      "propuesta": "wɔ̀xúxú ɖé ye rista"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 206,
+      "original": "fún kpò",
+      "propuesta": "gâteau sín cɔfu"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 207,
+      "original": "fún wèwé",
+      "propuesta": "gâteauɖatɔ́"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 208,
+      "original": "fún àmà-mú",
+      "propuesta": "ours wèwé"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 209,
+      "original": "fún kòkló'jó",
+      "propuesta": "ɔdinatɛ́ɛ sín écran"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 210,
+      "original": "àwà kpɛ̀ví",
+      "propuesta": "cokotò jeans"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 211,
+      "original": "àwà kpò",
+      "propuesta": "ayi ɖé sìn ɖò mɛ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 212,
+      "original": "àwà wèwé",
+      "propuesta": "jardin"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 213,
+      "original": "àwà àmà-mú",
+      "propuesta": "wɛlí"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 214,
+      "original": "àwà kòkló'jó",
+      "propuesta": "alɔkɛ́"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 215,
+      "original": "dàn kpɛ̀ví",
+      "propuesta": "courgette"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 216,
+      "original": "dàn kpò",
+      "propuesta": "wema nlɔtɔ́"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 217,
+      "original": "dàn wèwé",
+      "propuesta": "loup"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 218,
+      "original": "dàn àmà-mú",
+      "propuesta": "poisson-globe"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 219,
+      "original": "dàn kòkló'jó",
+      "propuesta": "clavier"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 220,
+      "original": "vɔ́n kpɛ̀ví",
+      "propuesta": "pingouin"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 221,
+      "original": "vɔ́n kpò",
+      "propuesta": "sapin"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 222,
+      "original": "vɔ́n wèwé",
+      "propuesta": "atínɖetɔ́"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 223,
+      "original": "vɔ́n àmà-mú",
+      "propuesta": "alixlέmεtɔ́"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 224,
+      "original": "vɔ́n kòkló'jó",
+      "propuesta": "projecteur"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 225,
+      "original": "jɔ́ kpɛ̀ví",
+      "propuesta": "calzone"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 226,
+      "original": "jɔ́ kpò",
+      "propuesta": "sunvi"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 227,
+      "original": "jɔ́ wèwé",
+      "propuesta": "agɔnkɛ́"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 228,
+      "original": "jɔ́ àmà-mú",
+      "propuesta": "piscine"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 229,
+      "original": "jɔ́ kòkló'jó",
+      "propuesta": "alì ɖàxó"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 230,
+      "original": "tɔ̀ kpɛ̀ví",
+      "propuesta": "nùxɔ́tɔ́"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 231,
+      "original": "tɔ̀ kpò",
+      "propuesta": "glè"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 232,
+      "original": "tɔ̀ wèwé",
+      "propuesta": "nùkplɔ́nví"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 233,
+      "original": "tɔ̀ àmà-mú",
+      "propuesta": "gankpátín hɔ̀n"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 234,
+      "original": "tɔ̀ kòkló'jó",
+      "propuesta": "pontɔn"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 235,
+      "original": "jì-xwé kpɛ̀ví",
+      "propuesta": "avùnkpáxɔ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 236,
+      "original": "jì-xwé kpò",
+      "propuesta": "calamar"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 237,
+      "original": "jì-xwé wèwé",
+      "propuesta": "kɔ̀kàn"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 238,
+      "original": "jì-xwé àmà-mú",
+      "propuesta": "beurre"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 239,
+      "original": "jì-xwé kòkló'jó",
+      "propuesta": "atín sín alà"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 240,
+      "original": "àkpókpó kpɛ̀ví",
+      "propuesta": "tapis souris tɔn"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 241,
+      "original": "àkpókpó kpò",
+      "propuesta": "gbɔjɛ́ ɖò azɔ́ mɛ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 242,
+      "original": "àkpókpó wèwé",
+      "propuesta": "rapporteur"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 243,
+      "original": "àkpókpó àmà-mú",
+      "propuesta": "chronomètre"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 244,
+      "original": "àkpókpó kòkló'jó",
+      "propuesta": "kàfɛ́xɔ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 245,
+      "original": "àhún kpɛ̀ví",
+      "propuesta": "fɔtó ceɖée tɔn"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 246,
+      "original": "àhún kpò",
+      "propuesta": "aɖaŋɔ́sú"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 247,
+      "original": "àhún wèwé",
+      "propuesta": "lac"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 248,
+      "original": "àhún àmà-mú",
+      "propuesta": "acajou"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 249,
+      "original": "àhún kòkló'jó",
+      "propuesta": "extraterrestre"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 250,
+      "original": "làglásì kpɛ̀ví",
+      "propuesta": "tulipe"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 251,
+      "original": "làglásì kpò",
+      "propuesta": "marqueur"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 252,
+      "original": "làglásì wèwé",
+      "propuesta": "modem"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 253,
+      "original": "làglásì àmà-mú",
+      "propuesta": "football américain"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 254,
+      "original": "làglásì kòkló'jó",
+      "propuesta": "avɔ̀ xuxú ɖò aba jí"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 255,
+      "original": "àzìzɔ̀ kpɛ̀ví",
+      "propuesta": "chorizo"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 256,
+      "original": "àzìzɔ̀ kpò",
+      "propuesta": "thon"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 257,
+      "original": "àzìzɔ̀ wèwé",
+      "propuesta": "anchois"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 258,
+      "original": "àzìzɔ̀ àmà-mú",
+      "propuesta": "zɛ̆n ɖé mɛ ye nɔ ɖa nǔ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 259,
+      "original": "àzìzɔ̀ kòkló'jó",
+      "propuesta": "nùkún ɖé dze"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 260,
+      "original": "àfín kpɛ̀ví",
+      "propuesta": "fauteuil"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 261,
+      "original": "àfín kpò",
+      "propuesta": "casquette"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 262,
+      "original": "àfín wèwé",
+      "propuesta": "soupe crème tɔn"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 263,
+      "original": "àfín àmà-mú",
+      "propuesta": "hùn ɖàxó ɖò xu jí"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 264,
+      "original": "àfín kòkló'jó",
+      "propuesta": "mɛ ɖé nɔ wa nǔ vɔ̃"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 265,
+      "original": "sin kpɛ̀ví",
+      "propuesta": "planche à voile"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 266,
+      "original": "sin kpò",
+      "propuesta": "sashimi"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 267,
+      "original": "sin wèwé",
+      "propuesta": "sɛ́zì"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 268,
+      "original": "sin àmà-mú",
+      "propuesta": "ablow"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 269,
+      "original": "sin kòkló'jó",
+      "propuesta": "pâtisserie"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 270,
+      "original": "zo kpɛ̀ví",
+      "propuesta": "mɔ́tɔ́ ɖé mɛ yɔ ɖò appli jí"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 271,
+      "original": "zo kpò",
+      "propuesta": "funiculaire"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 272,
+      "original": "zo wèwé",
+      "propuesta": "cintre"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 273,
+      "original": "zo àmà-mú",
+      "propuesta": "padel"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 274,
+      "original": "zo kòkló'jó",
+      "propuesta": "baromètre"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 275,
+      "original": "hwe kpɛ̀ví",
+      "propuesta": "acɔ́"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 276,
+      "original": "hwe kpò",
+      "propuesta": "raie"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 277,
+      "original": "hwe wèwé",
+      "propuesta": "piment doux"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 278,
+      "original": "hwe àmà-mú",
+      "propuesta": "gingembre soda tɔn"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 279,
+      "original": "hwe kòkló'jó",
+      "propuesta": "azɔ̀n ɖé ye ɖà dan dan"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 280,
+      "original": "sun kpɛ̀ví",
+      "propuesta": "agèló"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 281,
+      "original": "sun kpò",
+      "propuesta": "pelleteuse"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 282,
+      "original": "sun wèwé",
+      "propuesta": "fougère"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 283,
+      "original": "sun àmà-mú",
+      "propuesta": "métro"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 284,
+      "original": "sun kòkló'jó",
+      "propuesta": "saxophone"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 285,
+      "original": "nɔ kpɛ̀ví",
+      "propuesta": "cerise"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 286,
+      "original": "nɔ kpò",
+      "propuesta": "lɛngbɔ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 287,
+      "original": "nɔ wèwé",
+      "propuesta": "catamaran"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 288,
+      "original": "nɔ àmà-mú",
+      "propuesta": "balcon"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 289,
+      "original": "nɔ kòkló'jó",
+      "propuesta": "jupe"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 290,
+      "original": "tɔ́ kpɛ̀ví",
+      "propuesta": "gbɛ̀ sín nǔnyá tɔ́"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 291,
+      "original": "tɔ́ kpò",
+      "propuesta": "ayihún tɛ́bù jí tɔn"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 292,
+      "original": "tɔ́ wèwé",
+      "propuesta": "violoncelle"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 293,
+      "original": "tɔ́ àmà-mú",
+      "propuesta": "geyser"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 294,
+      "original": "tɔ́ kòkló'jó",
+      "propuesta": "courge"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 295,
+      "original": "hun kpɛ̀ví",
+      "propuesta": "afɔkpà wezùn tɔn"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 296,
+      "original": "hun kpò",
+      "propuesta": "aquarium"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 297,
+      "original": "hun wèwé",
+      "propuesta": "chacal"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 298,
+      "original": "hun àmà-mú",
+      "propuesta": "sandale"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "impostorSimilares",
+      "indice": 299,
+      "original": "hun kòkló'jó",
+      "propuesta": "milkshake"
     }
   ],
   "siguiente": [
-    "ios",
-    "impostorComunes",
+    "non_ios",
+    "rules",
     0
   ]
 }
