@@ -99,7 +99,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          169
+          269
         ]
       ]
     },
@@ -686,12 +686,299 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 169,
       "original": "3 पनिशमेंट्स बताओ जो तुम्हें टर्न ऑन करती हैं",
       "propuesta": "3 तरह की सजाएँ बताओ जो तुम्हें कामुक रूप से उत्तेजित करती हैं"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 170,
+      "original": "रस्सी के 3 यूज़ बताओ",
+      "propuesta": "रस्सी के 3 इस्तेमाल बताओ"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 171,
+      "original": "इलेक्ट्रिक टूथब्रश के 3 अनएक्सपेक्टेड यूज़ बताओ",
+      "propuesta": "इलेक्ट्रिक टूथब्रश के 3 अनोखे इस्तेमाल बताओ"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 172,
+      "original": "बिडेट के 3 यूज़ बताओ",
+      "propuesta": "शॉवर के नल के 3 इस्तेमाल बताओ"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 173,
+      "original": "पापा के साथ ब्रॉथल जाने के 3 फायदे बताओ",
+      "propuesta": "पापा के साथ वेश्यालय जाने के 3 फायदे बताओ"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 174,
+      "original": "कम हाइट वाले इंसान को डेट करने के 3 फायदे बताओ",
+      "propuesta": "कम कद वाले इंसान को डेट करने के 3 फायदे बताओ"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 175,
+      "original": "दृष्टिबाधित इंसान के साथ रिलेशनशिप के 3 फायदे बताओ",
+      "propuesta": "दृष्टिहीन इंसान के साथ रिश्ता रखने के 3 फायदे बताओ"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 176,
+      "original": "छोटे ब्रेस्ट्स के 3 फायदे बताओ",
+      "propuesta": "छोटे स्तनों के 3 फायदे बताओ"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 179,
+      "original": "पोर्न शूट करने की 3 सबसे खराब जगहें बताओ",
+      "propuesta": "पोर्न फिल्म बनाने की 3 सबसे खराब जगहें बताओ"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 180,
+      "original": "वैसलीन के 3 मेन यूज़ बताओ",
+      "propuesta": "वैसलीन के 3 मुख्य इस्तेमाल बताओ"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 185,
+      "original": "3 आर्ग्युमेंट्स दो कि Virgin Mary शायद उतनी भी इनोसेंट नहीं थीं",
+      "propuesta": "3 दलीलें दो कि कुंवारी मरियम शायद उतनी भी मासूम नहीं थीं"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 186,
+      "original": "एक साथ दोनों अंडकोष मुंह में लेने के 3 टिप्स दो",
+      "propuesta": "एक साथ दोनों अंडकोष मुँह में लेने के 3 सुझाव दो"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 187,
+      "original": "2 सेकंड में क्लाइमैक्स हो जाने के बाद देने वाले 3 बहाने बताओ",
+      "propuesta": "2 सेकंड में चरमसुख तक पहुँच जाने के बाद देने वाले 3 बहाने बताओ"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 188,
+      "original": "बच्चे को 3 एक्सप्लेनेशन्स दो कि दरवाज़ा खोलते समय जो देखा वह ओरल सेक्स नहीं था",
+      "propuesta": "बच्चे को यकीन दिलाने के 3 बहाने बताओ कि दरवाज़ा खोलते समय उसने जो देखा वह ओरल सेक्स नहीं था"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 190,
+      "original": "3 मोमेंट्स बताओ जब बाल खींचा जाना तुम्हें पसंद है",
+      "propuesta": "3 मौके बताओ जब बाल खींचा जाना तुम्हें पसंद है"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 191,
+      "original": "यहीं और अभी क्विकी करने के 3 कारण बताओ",
+      "propuesta": "यहीं और अभी जल्दी से सेक्स करने के 3 कारण बताओ"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 194,
+      "original": "Telegram पर चैट करने के 3 कारण बताओ",
+      "propuesta": "टेलीग्राम पर बातचीत करने के 3 कारण बताओ"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 196,
+      "original": "अपनी न्यूड फोटो भेजने के 3 कारण बताओ",
+      "propuesta": "अपनी नग्न तस्वीर भेजने के 3 कारण बताओ"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 200,
+      "original": "रिलेशनशिप छिपाने के 3 कारण बताओ",
+      "propuesta": "अपना प्रेम संबंध छिपाने के 3 कारण बताओ"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 202,
+      "original": "इरेक्शन प्रॉब्लम के लिए 3 एक्सक्यूज़ बताओ",
+      "propuesta": "लिंग में तनाव न आने पर देने के 3 बहाने बताओ"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 206,
+      "original": "वजाइना में दर्द होने के 3 कारण बताओ",
+      "propuesta": "योनि में दर्द होने के 3 कारण बताओ"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 210,
+      "original": "अपनी न्यूड फोटो का एल्बम बनाने के 3 कारण बताओ",
+      "propuesta": "अपनी नग्न तस्वीरों का एल्बम बनाने के 3 कारण बताओ"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 212,
+      "original": "गिफ्ट वापस करने के 3 कारण बताओ",
+      "propuesta": "तोहफ़ा वापस करने के 3 कारण बताओ"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 214,
+      "original": "पब्लिक ट्रांसपोर्ट में सेक्स करने के 3 कारण बताओ",
+      "propuesta": "सार्वजनिक परिवहन में सेक्स करने के 3 कारण बताओ"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 215,
+      "original": "न्यूडिज़्म करने के 3 कारण बताओ",
+      "propuesta": "सार्वजनिक जगह पर नग्न घूमने के 3 कारण बताओ"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 216,
+      "original": "वेटर या वेट्रेस को अपने घर ले जाने के 3 कारण बताओ",
+      "propuesta": "बार में पेय परोसने वाले को अपने घर ले जाने के 3 कारण बताओ"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 218,
+      "original": "बीच पर सेक्स न करने के 3 कारण बताओ",
+      "propuesta": "समुद्र किनारे सेक्स न करने के 3 कारण बताओ"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 220,
+      "original": "पार्टनर के साथ लाइव-in में न रहने के 3 कारण बताओ",
+      "propuesta": "पार्टनर के साथ न रहने के 3 कारण बताओ"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 225,
+      "original": "पिता और बेटे दोनों के साथ सोने, लेकिन पवित्र आत्मा के साथ नहीं, इसके 3 कारण बताओ",
+      "propuesta": "पिता और बेटे दोनों के साथ सोने के 3 कारण बताओ"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 227,
+      "original": "पार्टनर तुम्हें स्ट्रैप-ऑन गिफ्ट करे तो 3 रिएक्शन्स बताओ",
+      "propuesta": "पार्टनर तुम्हें स्ट्रैप-ऑन तोहफ़े में दे तो 3 प्रतिक्रियाएँ बताओ"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 231,
+      "original": "पोर्न के नीचे लिखने वाले 3 टिप्पणियाँ बताओ",
+      "propuesta": "पोर्न वीडियो के नीचे लिखने वाली 3 टिप्पणियाँ बताओ"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 234,
+      "original": "रियलिटी-शो कंटेस्टेंट्स के बॉडीज़ से भी ज़्यादा रियल 3 चीज़ें बताओ",
+      "propuesta": "डेटिंग वाले रियलिटी शो में नकली स्तनों से भी ज़्यादा असली 3 चीज़ें बताओ"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 238,
+      "original": "टर्न ऑन होने पर करने वाली 3 चीज़ें बताओ",
+      "propuesta": "कामुक उत्तेजना होने पर करने वाली 3 चीज़ें बताओ"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 241,
+      "original": "3 बातें बताओ जो अपनी सास या ससुराल वालों से कभी नहीं कहोगे",
+      "propuesta": "3 बातें बताओ जो अपनी सास से कभी नहीं कहोगे"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 243,
+      "original": "3 चीज़ें बताओ जो दिल्ली वाले मुंबई वालों से बेहतर करते हैं",
+      "propuesta": "3 चीज़ें बताओ जो दक्षिण भारत के लोग उत्तर भारत के लोगों से बेहतर करते हैं"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 255,
+      "original": "साल के 3 दिन बताओ जब तुम पक्का शॉवर नहीं लेते",
+      "propuesta": "साल के 3 दिन बताओ जब तुम पक्का नहीं नहाते"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 258,
+      "original": "रेस्टोरेंट से बिना पे किए निकलने के 3 तरीके बताओ",
+      "propuesta": "रेस्तराँ से बिना पैसे दिए निकलने के 3 तरीके बताओ"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 260,
+      "original": "3 लाइन्स बताओ जो तुम्हारी दादी/नानी बार-बार कहती हैं",
+      "propuesta": "3 बातें बताओ जो तुम्हारी दादी या नानी बार-बार कहती हैं"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 263,
+      "original": "सुबह 4 बजे तुम्हें मिलने की सबसे लाइकली 3 जगहें बताओ",
+      "propuesta": "3 जगहें बताओ जहाँ सुबह 4 बजे तुम्हारे मिलने की सबसे ज़्यादा संभावना है"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 264,
+      "original": "डेट की 3 परफेक्ट जगहें बताओ",
+      "propuesta": "डेट की 3 बढ़िया जगहें बताओ"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 267,
+      "original": "चीटिंग का बदला लेने के 3 तरीके बताओ",
+      "propuesta": "बेवफ़ाई का बदला लेने के 3 तरीके बताओ"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 268,
+      "original": "कंडोम के 3 ब्रांड्स बताओ",
+      "propuesta": "कंडोम के 3 ब्रांड बताओ"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    170
+    270
   ]
 }
 <!-- AUDIT-END -->
