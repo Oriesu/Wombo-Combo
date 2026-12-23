@@ -158,6 +158,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           177
         ]
+      ],
+      "retos": [
+        [
+          0,
+          59
+        ]
       ]
     },
     "non_ios": {}
@@ -1429,12 +1435,82 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 172,
       "original": "5 000 000 сом үчүн ---- жүзүн тату кылдырат белең?",
       "propuesta": "2 500 000 сом үчүн ---- жүзүн тату кылдырат белең?"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "retos",
+      "indice": 5,
+      "original": "----, ---- жана сен кол кармашып, бир убакта 5 squat жасагыла. Ар түшкөн сайын «ооба-а» дегиле",
+      "propuesta": "----, ---- жана сен кол кармашып, бир убакта 5 жолу отуруп-тургула. Ар отурган сайын «ооба-а» дегиле"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "retos",
+      "indice": 14,
+      "original": "Breakdance бийле",
+      "propuesta": "Брейк-данс бийле"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "retos",
+      "indice": 16,
+      "original": "Macarena бийле",
+      "propuesta": "Макаренаны бийле"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "retos",
+      "indice": 30,
+      "original": "Калган ар оюнчу сенин өзү тандаган дене бөлүгүңө бир чапсын же ар оюнчу үчүн бирден squat жаса",
+      "propuesta": "Калган ар оюнчу сенин өзү тандаган дене бөлүгүңө бир чаап койсун же сен ар бири үчүн бирден отуруп-тур"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "retos",
+      "indice": 32,
+      "original": "Бүгүн кечке WhatsApp профилиңдин сүрөтүн калгандар тандаган сүрөткө алмаштыр",
+      "propuesta": "Бүгүн кечке Ватсап профилиңдин сүрөтүн калгандар тандаган сүрөткө алмаштыр"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "retos",
+      "indice": 37,
+      "original": "Instagramды ачканда биринчи чыккан сүрөткө «Уфф, HOT экен 🔥» деп комментарий жаз",
+      "propuesta": "Инстаграмды ачканда биринчи чыккан сүрөткө «Уфф, кандай сексуалдуу» деп комментарий жаз"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "retos",
+      "indice": 42,
+      "original": "Кимдир бирөө дааратканага баргысы келгенде, аны аркаңа көтөрүп алып барып кайра алып кел",
+      "propuesta": "Кыздардын бири дааратканага баргысы келгенде, аны аркаңа көтөрүп алып барып кайра алып кел"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "retos",
+      "indice": 44,
+      "original": "Билген эң оор/офенсивдүү тамашаңды айт",
+      "propuesta": "Билген эң катуу тийчү тамашаңды айт"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "retos",
+      "indice": 48,
+      "original": "Эротикалык түштөрүңдүн бирин айтып бер",
+      "propuesta": "Түшүңдө оргазм болгон учурларыңдын бирин айтып бер"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "retos",
+      "indice": 59,
+      "original": "Instagramда биринчи чыккан атактуу эмес адамга 5 лайк бас",
+      "propuesta": "Инстаграмда биринчи чыккан атактуу эмес адамга 5 лайк бас"
     }
   ],
   "siguiente": [
     "ios",
     "retos",
-    0
+    60
   ]
 }
 <!-- AUDIT-END -->
