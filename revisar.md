@@ -136,6 +136,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           145
         ]
+      ],
+      "verdades": [
+        [
+          0,
+          79
+        ]
       ]
     },
     "non_ios": {
@@ -1201,12 +1207,75 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 132,
       "original": "Akissamik kissartumik imaluunniit dusjhoved-imik dusj-imik, qaqorsaarnermi illit qinngasaarisartumik, unnuisariaqarneq?",
       "propuesta": "Akisami kissartuinnartumi sinittassavit imaluunniit uffarnermi qaqorsaartillutit dusjhoved-ip illit qinngasaartassavaatit?"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "verdades",
+      "indice": 2,
+      "original": "Siullerpaamik sex-eqarlutit annaagakku qanoq ukioqarpit, kinalu peqatigalugu?",
+      "propuesta": "Siullerpaamik sex-eqaravit qanoq ukioqarpit, kinalu sex-eqatigiviuk?"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "verdades",
+      "indice": 9,
+      "original": "Erotiskimik sinnattornikuuit? Oqaluttuaruk",
+      "propuesta": "Sinnattorlutit orgasmiunikuuit? Oqaluttuaruk"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "verdades",
+      "indice": 33,
+      "original": "Imigassaq nuannarinerpaasat sunaava?",
+      "propuesta": "Drink-it nuannarinerpaasat sunaava?"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "verdades",
+      "indice": 38,
+      "original": "Pitsaassutsit ajornerpaasoq sunaava?",
+      "propuesta": "Ajoqutit annerpaaq sunaava?"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "verdades",
+      "indice": 41,
+      "original": "Sumi anartariaqarsimanerit kanngusuutiginarnerpaaq sumiippa?",
+      "propuesta": "Anartariaqarsimanerit sumiiffia ippinnarnerpaaq sunaava?"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "verdades",
+      "indice": 42,
+      "original": "Sumi sex-eqarsimanerit kanngusuutiginarnerpaaq sumiippa?",
+      "propuesta": "Sex-eqarfigisimasavit sumiiffia ippinnarnerpaaq sunaava?"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "verdades",
+      "indice": 51,
+      "original": "---- kunissagukku imigassat qassit pisariaqartippigit?",
+      "propuesta": "---- oqqat atorlugu kunissagukku imigassat qassit pisariaqartippigit?"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "verdades",
+      "indice": 53,
+      "original": "Siullerpaamik sex-eqarlutit annaagakkuli sex-eqarani sivisunerpaamik qanoq sivisutigisumik ingerlasimavit?",
+      "propuesta": "Siullerpaamik sex-eqaravilli sex-eqarani sivisunerpaamik qanoq sivisutigisumik ingerlasimavit?"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "verdades",
+      "indice": 58,
+      "original": "Erinarsuut sorleq oqaasertai tamakkerlugit nalunngiliuk?",
+      "propuesta": "Erinarsuut sorleq oqaasertai tamakkerlugit nalunngiligit?"
     }
   ],
   "siguiente": [
     "ios",
     "verdades",
-    0
+    80
   ]
 }
 <!-- AUDIT-END -->
