@@ -4,9 +4,9 @@ Este archivo es una lista de trabajo, no un historial. El avance de los bloques 
 
 Los índices son base cero. Salvo indicación contraria, comprobar las dos plataformas por separado contra sus referencias.
 
-**Criterio vinculante (23/12/2026):** determinar toda cantidad monetaria según su capacidad de compra real en el mercado local (paridad de poder adquisitivo o precios representativos), no mediante conversión nominal. Conservar el orden de magnitud y las proporciones que exige cada reto; redondear a importes naturales. En bloques multidivisa, usar la referencia de poder adquisitivo adecuada al conjunto.
+**Criterio vinculante (23/12/2026):** determinar toda cantidad monetaria según su capacidad de compra real en el mercado local (paridad de poder adquisitivo o precios representativos), no mediante conversión nominal. Conservar el orden de magnitud y las proporciones que exige cada reto; redondear a importes naturales. En bloques multidivisa, usar la referencia de poder adquisitivo adecuada al conjunto. Si el bloque está destinado a una diáspora sin mercado anfitrión único, como `ko_KP`, conservar las referencias generales de `en_world` (USD y servicios internacionales), sin adaptar a las restricciones de acceso del país de origen.
 
-- Pendiente de comprobación transversal: contrastar con este criterio los importes de los bloques ya auditados que se adaptaron por tipo de cambio nominal, incluidos kg, kac y ko_KP. Eliminar esta entrada cuando se hayan reevaluado.
+- Pendiente de comprobación transversal: contrastar con este criterio los importes de los bloques ya auditados que se adaptaron por tipo de cambio nominal, incluidos kg y kac. Eliminar esta entrada cuando se hayan reevaluado.
 
 
 ## Afar — game_data_aa.json
@@ -101,9 +101,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
 - Para RDC, se conserva Yango ([mercado oficial](https://yango.com/fr_cd/)), se usan dólares estadounidenses para grandes importes por su aceptación local y francos congoleños para importes pequeños, redondeados al [tipo de referencia BCC de 2.268,33 CDF/USD](https://www.bcc.cd/marche-des-changes/cours-de-change). Festival Amani verificado por su [archivo de artistas](https://www.amanifestival.com/fr/archives/artistes).
 
 - **kl (groenlandés)**: queda pendiente validar con hablante nativo la naturalidad de los préstamos daneses y las distinciones de vocabulario especializado en las parejas Impostor (p. ej., especies exóticas, instrumentos y tecnología); se ha reconstruido la baraja y comprobado su paridad, pero no todos los términos tienen una equivalencia kalaallisut atestiguada en el [diccionario oficial](https://daka.gl/).
-
-### ko_KP — adaptación de funciones digitales
-- Se han sustituido los retos dependientes de redes sociales extranjeras por acciones equivalentes con el teléfono, fotografías y contactos, porque el acceso general a Internet no está disponible. Queda por decidir si en una futura vuelta conviene retirar del bloque los retos cuya interacción social en línea no tenga equivalente directo. [Informe ONU A/81/346](https://digitallibrary.un.org/record/4129325/files/A_81_346-EN.pdf)
 
 ## Bloque activo de auditoría
 
