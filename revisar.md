@@ -166,6 +166,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           720
         ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
       ]
     },
     "non_ios": {
@@ -10208,11 +10214,2111 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 720,
       "original": "Ŋa fe social media zã nɔ ŋa trip-ŋai show off siŋ kele.",
       "propuesta": "Fa social media zã nɔ ŋa trip-ŋai show off."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 0,
+      "original": "ya",
+      "propuesta": "kɔ́muŋ"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 1,
+      "original": "pelei",
+      "propuesta": "Coat"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 2,
+      "original": "ɓɔ̀lɔ̀ŋ",
+      "propuesta": "kpéŋɛŋ"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 3,
+      "original": "túna",
+      "propuesta": "Accordion"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 4,
+      "original": "lɔii",
+      "propuesta": "Film-actor"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 5,
+      "original": "ngaa",
+      "propuesta": "Watercolour"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 6,
+      "original": "ngɛ",
+      "propuesta": "DNA"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 7,
+      "original": "nɛŋ",
+      "propuesta": "Nyai"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 8,
+      "original": "yee",
+      "propuesta": "kǔwo"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 9,
+      "original": "lii",
+      "propuesta": "Garlic"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 10,
+      "original": "woo",
+      "propuesta": "Floor-mat"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 11,
+      "original": "nyila",
+      "propuesta": "App"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 12,
+      "original": "nyɛ",
+      "propuesta": "lěle"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 13,
+      "original": "pere",
+      "propuesta": "Harp"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 14,
+      "original": "kpolo",
+      "propuesta": "Architect"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 15,
+      "original": "kofe",
+      "propuesta": "Reef"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 16,
+      "original": "pumu",
+      "propuesta": "Mɔlɔŋ"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 17,
+      "original": "yuɔ",
+      "propuesta": "Vacuum cleaner"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 18,
+      "original": "bɔrɔ",
+      "propuesta": "Astronaut"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 19,
+      "original": "gôi",
+      "propuesta": "Astronomer"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 20,
+      "original": "ya kete",
+      "propuesta": "Athletics"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 21,
+      "original": "ya lelee",
+      "propuesta": "Atom"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 22,
+      "original": "ya nina",
+      "propuesta": "Headphones"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 23,
+      "original": "ya fàa",
+      "propuesta": "Bus"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 24,
+      "original": "ya kpɔlu",
+      "propuesta": "Ostrich"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 25,
+      "original": "kɔ̃a kete",
+      "propuesta": "Kooŋ-keleŋ"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 26,
+      "original": "kɔ̃a lelee",
+      "propuesta": "Bacteria"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 27,
+      "original": "kɔ̃a nina",
+      "propuesta": "Bay"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 28,
+      "original": "kɔ̃a fàa",
+      "propuesta": "Mala-nuu"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 29,
+      "original": "kɔ̃a kpɔlu",
+      "propuesta": "Ballet"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 30,
+      "original": "pelei kete",
+      "propuesta": "Handball"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 31,
+      "original": "pelei lelee",
+      "propuesta": "Yá-kélen"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 32,
+      "original": "pelei nina",
+      "propuesta": "Drum kit"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 33,
+      "original": "pelei fàa",
+      "propuesta": "Rechargeable battery"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 34,
+      "original": "pelei kpɔlu",
+      "propuesta": "Baseball"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 35,
+      "original": "kɔŋɔ kete",
+      "propuesta": "Kɔlɔ lono-pɛrɛ"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 36,
+      "original": "kɔŋɔ lelee",
+      "propuesta": "Soo-kɔli"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 37,
+      "original": "kɔŋɔ nina",
+      "propuesta": "Ŋɔŋ ma-kpɛ-nuu"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 38,
+      "original": "kɔŋɔ fàa",
+      "propuesta": "Lɔɔ"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 39,
+      "original": "kɔŋɔ kpɔlu",
+      "propuesta": "Boots"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 40,
+      "original": "ɓɔ̀lɔ̀ŋ kete",
+      "propuesta": "Boxing"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 41,
+      "original": "ɓɔ̀lɔ̀ŋ lelee",
+      "propuesta": "Kpâ-saa"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 42,
+      "original": "ɓɔ̀lɔ̀ŋ nina",
+      "propuesta": "Soo"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 43,
+      "original": "ɓɔ̀lɔ̀ŋ fàa",
+      "propuesta": "Cactus"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 44,
+      "original": "ɓɔ̀lɔ̀ŋ kpɔlu",
+      "propuesta": "Káhwe"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 45,
+      "original": "kpini kete",
+      "propuesta": "Socks"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 46,
+      "original": "kpini lelee",
+      "propuesta": "Gbìŋ"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 47,
+      "original": "kpini nina",
+      "propuesta": "Chameleon"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 48,
+      "original": "kpini fàa",
+      "propuesta": "Camera"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 49,
+      "original": "kpini kpɔlu",
+      "propuesta": "Truck"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 50,
+      "original": "túna kete",
+      "propuesta": "T-shirt"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 51,
+      "original": "túna lelee",
+      "propuesta": "Ɲɔ́ŋ"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 52,
+      "original": "túna nina",
+      "propuesta": "Kangaroo"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 53,
+      "original": "túna fàa",
+      "propuesta": "Kélen"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 54,
+      "original": "túna kpɔlu",
+      "propuesta": "Cappuccino"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 55,
+      "original": "fǎa kete",
+      "propuesta": "Kwèléŋ"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 56,
+      "original": "fǎa lelee",
+      "propuesta": "Carpenter"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 57,
+      "original": "fǎa nina",
+      "propuesta": "Waterfall"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 58,
+      "original": "fǎa fàa",
+      "propuesta": "Castle"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 59,
+      "original": "fǎa kpɔlu",
+      "propuesta": "Chocolate"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 60,
+      "original": "lɔii kete",
+      "propuesta": "Hot chocolate"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 61,
+      "original": "lɔii lelee",
+      "propuesta": "Raincoat"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 62,
+      "original": "lɔii nina",
+      "propuesta": "Cycling"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 63,
+      "original": "lɔii fàa",
+      "propuesta": "Lôma"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 64,
+      "original": "lɔii kpɔlu",
+      "propuesta": "Cinema"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 65,
+      "original": "ngaa kete",
+      "propuesta": "Lɛ̀ɓɛlɛ́ɓɛ"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 66,
+      "original": "ngaa lelee",
+      "propuesta": "Class"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 67,
+      "original": "ngaa nina",
+      "propuesta": "Car"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 68,
+      "original": "ngaa fàa",
+      "propuesta": "Yili-nuu"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 69,
+      "original": "ngaa kpɔlu",
+      "propuesta": "Kwii-toli"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 70,
+      "original": "laai kete",
+      "propuesta": "Rocket"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 71,
+      "original": "laai lelee",
+      "propuesta": "Sofa cushion"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 72,
+      "original": "laai nina",
+      "propuesta": "Cola"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 73,
+      "original": "laai fàa",
+      "propuesta": "Làkwélî"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 74,
+      "original": "laai kpɔlu",
+      "propuesta": "Comic"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 75,
+      "original": "lóŋ-nɛni kete",
+      "propuesta": "Chest of drawers"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 76,
+      "original": "lóŋ-nɛni lelee",
+      "propuesta": "Drawing compass"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 77,
+      "original": "lóŋ-nɛni nina",
+      "propuesta": "Concert"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 78,
+      "original": "lóŋ-nɛni fàa",
+      "propuesta": "Game console"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 79,
+      "original": "lóŋ-nɛni kpɔlu",
+      "propuesta": "Password"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 80,
+      "original": "lâa kete",
+      "propuesta": "Email"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 81,
+      "original": "lâa lelee",
+      "propuesta": "Curtain"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 82,
+      "original": "lâa nina",
+      "propuesta": "Rice fritter"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 83,
+      "original": "lâa fàa",
+      "propuesta": "Notebook"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 84,
+      "original": "lâa kpɔlu",
+      "propuesta": "Mǐnɛ"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 85,
+      "original": "ngɛ kete",
+      "propuesta": "Cave"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 86,
+      "original": "ngɛ lelee",
+      "propuesta": "Birthday"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 87,
+      "original": "ngɛ nina",
+      "propuesta": "Dolphin"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 88,
+      "original": "ngɛ fàa",
+      "propuesta": "Dentist"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 89,
+      "original": "ngɛ kpɔlu",
+      "propuesta": "Lɔ̀ipûŋ"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 90,
+      "original": "nyiŋ kete",
+      "propuesta": "Farewell"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 91,
+      "original": "nyiŋ lelee",
+      "propuesta": "Dictionary"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 92,
+      "original": "nyiŋ nina",
+      "propuesta": "Diploma"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 93,
+      "original": "nyiŋ fàa",
+      "propuesta": "Doughnut"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 94,
+      "original": "nyiŋ kpɔlu",
+      "propuesta": "Dragon"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 95,
+      "original": "nɛŋ kete",
+      "propuesta": "Drone"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 96,
+      "original": "nɛŋ lelee",
+      "propuesta": "Shower"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 97,
+      "original": "nɛŋ nina",
+      "propuesta": "Sand dune"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 98,
+      "original": "nɛŋ fàa",
+      "propuesta": "Eclipse"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 99,
+      "original": "nɛŋ kpɔlu",
+      "propuesta": "Héle"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 100,
+      "original": "yee kete",
+      "propuesta": "Salad"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 101,
+      "original": "yee lelee",
+      "propuesta": "Rock climbing"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 102,
+      "original": "yee nina",
+      "propuesta": "Ɲɔ́ŋgaalè"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 103,
+      "original": "yee fàa",
+      "propuesta": "Writing table"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 104,
+      "original": "yee kpɔlu",
+      "propuesta": "Fencing"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 105,
+      "original": "kɔɔ kete",
+      "propuesta": "Spaghetti"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 106,
+      "original": "kɔɔ lelee",
+      "propuesta": "Pɛ́nɛŋ"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 107,
+      "original": "kɔɔ nina",
+      "propuesta": "Skiing"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 108,
+      "original": "kɔɔ fàa",
+      "propuesta": "Train station"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 109,
+      "original": "kɔɔ kpɔlu",
+      "propuesta": "Stadium"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 110,
+      "original": "lii kete",
+      "propuesta": "Book shelf"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 111,
+      "original": "lii lelee",
+      "propuesta": "Exam"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 112,
+      "original": "lii nina",
+      "propuesta": "Ghost"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 113,
+      "original": "lii fàa",
+      "propuesta": "Sale-yã-pɛrɛ"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 114,
+      "original": "lii kpɔlu",
+      "propuesta": "Fair"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 115,
+      "original": "kau kete",
+      "propuesta": "Flamingo"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 116,
+      "original": "kau lelee",
+      "propuesta": "Custard flan"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 117,
+      "original": "kau nina",
+      "propuesta": "Flute"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 118,
+      "original": "kau fàa",
+      "propuesta": "Photo"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 119,
+      "original": "kau kpɔlu",
+      "propuesta": "Photo kɛ-nuu"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 120,
+      "original": "ngama kete",
+      "propuesta": "Kitchen sink"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 121,
+      "original": "ngama lelee",
+      "propuesta": "Strawberry"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 122,
+      "original": "ngama nina",
+      "propuesta": "Funeral"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 123,
+      "original": "ngama fàa",
+      "propuesta": "Van"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 124,
+      "original": "ngama kpɔlu",
+      "propuesta": "Football"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 125,
+      "original": "gboma kete",
+      "propuesta": "Biscuit"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 126,
+      "original": "gboma lelee",
+      "propuesta": "Tɛɛ"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 127,
+      "original": "gboma nina",
+      "propuesta": "Dúgbɛ"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 128,
+      "original": "gboma fàa",
+      "propuesta": "Ɲàalee"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 129,
+      "original": "gboma kpɔlu",
+      "propuesta": "Cold tomato soup"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 130,
+      "original": "woo kete",
+      "propuesta": "Gym"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 131,
+      "original": "woo lelee",
+      "propuesta": "Glacier"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 132,
+      "original": "woo nina",
+      "propuesta": "Graduation"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 133,
+      "original": "woo fàa",
+      "propuesta": "Ice slush"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 134,
+      "original": "woo kpɔlu",
+      "propuesta": "Hail"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 135,
+      "original": "nyila kete",
+      "propuesta": "Water tap"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 136,
+      "original": "nyila lelee",
+      "propuesta": "Cricket insect"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 137,
+      "original": "nyila nina",
+      "propuesta": "Gloves"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 138,
+      "original": "nyila fàa",
+      "propuesta": "Guitar"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 139,
+      "original": "nyila kpɔlu",
+      "propuesta": "Hamburger"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 140,
+      "original": "gbele kete",
+      "propuesta": "Ice cream"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 141,
+      "original": "gbele lelee",
+      "propuesta": "Yàhélê"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 142,
+      "original": "gbele nina",
+      "propuesta": "Hockey"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 143,
+      "original": "gbele fàa",
+      "propuesta": "Hwǔmu"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 144,
+      "original": "gbele kpɔlu",
+      "propuesta": "Hùlúŋ"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 145,
+      "original": "nyɛ kete",
+      "propuesta": "Hospital"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 146,
+      "original": "nyɛ lelee",
+      "propuesta": "Hotel"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 147,
+      "original": "nyɛ nina",
+      "propuesta": "Magnet"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 148,
+      "original": "nyɛ fàa",
+      "propuesta": "Printer"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 149,
+      "original": "nyɛ kpɔlu",
+      "propuesta": "Herbal tea"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 150,
+      "original": "pere kete",
+      "propuesta": "Island"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 151,
+      "original": "pere lelee",
+      "propuesta": "Wild pig"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 152,
+      "original": "pere nina",
+      "propuesta": "Roasted pig meat"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 153,
+      "original": "pere fàa",
+      "propuesta": "Garden worker"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 154,
+      "original": "pere kpɔlu",
+      "propuesta": "Giraffe"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 155,
+      "original": "kpolo kete",
+      "propuesta": "Judo"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 156,
+      "original": "kpolo lelee",
+      "propuesta": "Judge"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 157,
+      "original": "kpolo nina",
+      "propuesta": "Kiwi"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 158,
+      "original": "kpolo fàa",
+      "propuesta": "Laboratory"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 159,
+      "original": "kpolo kpɔlu",
+      "propuesta": "Làbôŋ"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 160,
+      "original": "kwɛli kete",
+      "propuesta": "Pencil"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 161,
+      "original": "kwɛli lelee",
+      "propuesta": "Washing machine"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 162,
+      "original": "kwɛli nina",
+      "propuesta": "Niɔa-ya"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 163,
+      "original": "kwɛli fàa",
+      "propuesta": "Yǎla"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 164,
+      "original": "kwɛli kpɔlu",
+      "propuesta": "Kɔlɔ"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 165,
+      "original": "kofe kete",
+      "propuesta": "Hɔ̀uwǒlo"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 166,
+      "original": "kofe lelee",
+      "propuesta": "Gáanikpɔ́nâ"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 167,
+      "original": "kofe nina",
+      "propuesta": "Lemon juice"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 168,
+      "original": "kofe fàa",
+      "propuesta": "Tǔlo"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 169,
+      "original": "kofe kpɔlu",
+      "propuesta": "Kpâankpaan"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 170,
+      "original": "pumu kete",
+      "propuesta": "Firefly"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 171,
+      "original": "pumu lelee",
+      "propuesta": "Ɲániŋ"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 172,
+      "original": "pumu nina",
+      "propuesta": "Apple"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 173,
+      "original": "pumu fàa",
+      "propuesta": "Map"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 174,
+      "original": "pumu kpɔlu",
+      "propuesta": "Kùnúkǔnu"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 175,
+      "original": "sɔɔ kete",
+      "propuesta": "Kwii-zoo"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 176,
+      "original": "sɔɔ lelee",
+      "propuesta": "Jellyfish"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 177,
+      "original": "sɔɔ nina",
+      "propuesta": "Mussel"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 178,
+      "original": "sɔɔ fàa",
+      "propuesta": "Melon"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 179,
+      "original": "sɔɔ kpɔlu",
+      "propuesta": "USB drive"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 180,
+      "original": "yuɔ kete",
+      "propuesta": "Lɔ́ɠɔkpalâŋ"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 181,
+      "original": "yuɔ lelee",
+      "propuesta": "Microphone"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 182,
+      "original": "yuɔ nina",
+      "propuesta": "Microscope"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 183,
+      "original": "yuɔ fàa",
+      "propuesta": "Honey"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 184,
+      "original": "yuɔ kpɔlu",
+      "propuesta": "Backpack"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 185,
+      "original": "bɔrɔ kete",
+      "propuesta": "Mocha"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 186,
+      "original": "bɔrɔ lelee",
+      "propuesta": "Skateboard"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 187,
+      "original": "bɔrɔ nina",
+      "propuesta": "Yée"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 188,
+      "original": "bɔrɔ fàa",
+      "propuesta": "Hèélòŋ"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 189,
+      "original": "bɔrɔ kpɔlu",
+      "propuesta": "Phone"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 190,
+      "original": "gôi kete",
+      "propuesta": "Lɔ̌u"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 191,
+      "original": "gôi lelee",
+      "propuesta": "Museum"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 192,
+      "original": "gôi nina",
+      "propuesta": "Gáani"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 193,
+      "original": "gôi fàa",
+      "propuesta": "Nyai su swim"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 194,
+      "original": "gôi kpɔlu",
+      "propuesta": "Spacecraft"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 195,
+      "original": "kômo kete",
+      "propuesta": "Christmas"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 196,
+      "original": "kômo lelee",
+      "propuesta": "Refrigerator"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 197,
+      "original": "kômo nina",
+      "propuesta": "Lúu"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 198,
+      "original": "kômo fàa",
+      "propuesta": "Snow"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 199,
+      "original": "kômo kpɔlu",
+      "propuesta": "Yúo kɛtɛ"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 200,
+      "original": "tɔɔ kete",
+      "propuesta": "Opera"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 201,
+      "original": "tɔɔ lelee",
+      "propuesta": "Computer"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 202,
+      "original": "tɔɔ nina",
+      "propuesta": "Bear"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 203,
+      "original": "tɔɔ fàa",
+      "propuesta": "Rice stew"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 204,
+      "original": "tɔɔ kpɔlu",
+      "propuesta": "Tóu-wulù"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 205,
+      "original": "gbìŋ kete",
+      "propuesta": "Kpólo"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 206,
+      "original": "gbìŋ lelee",
+      "propuesta": "Bread shop"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 207,
+      "original": "gbìŋ nina",
+      "propuesta": "Bread baker"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 208,
+      "original": "gbìŋ fàa",
+      "propuesta": "Panda"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 209,
+      "original": "gbìŋ kpɔlu",
+      "propuesta": "Screen"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 210,
+      "original": "soo-kɔli kete",
+      "propuesta": "Bère"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 211,
+      "original": "soo-kɔli lelee",
+      "propuesta": "Para"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 212,
+      "original": "soo-kɔli nina",
+      "propuesta": "Park"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 213,
+      "original": "soo-kɔli fàa",
+      "propuesta": "Kùyen"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 214,
+      "original": "soo-kɔli kpɔlu",
+      "propuesta": "Wóli-kwɛyɛŋ"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 215,
+      "original": "pɔni kete",
+      "propuesta": "Cucumber"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 216,
+      "original": "pɔni lelee",
+      "propuesta": "News reporter"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 217,
+      "original": "pɔni nina",
+      "propuesta": "Yila"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 218,
+      "original": "pɔni fàa",
+      "propuesta": "Clownfish"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 219,
+      "original": "pɔni kpɔlu",
+      "propuesta": "Piano"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 220,
+      "original": "kɛlen kete",
+      "propuesta": "Penguin"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 221,
+      "original": "kɛlen lelee",
+      "propuesta": "Pine tree"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 222,
+      "original": "kɛlen nina",
+      "propuesta": "Painter"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 223,
+      "original": "kɛlen fàa",
+      "propuesta": "Pirate"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 224,
+      "original": "kɛlen kpɔlu",
+      "propuesta": "Blackboard"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 225,
+      "original": "kɔlɔ kete",
+      "propuesta": "Pizza"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 226,
+      "original": "kɔlɔ lelee",
+      "propuesta": "Planet"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 227,
+      "original": "kɔlɔ nina",
+      "propuesta": "Gôi"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 228,
+      "original": "kɔlɔ fàa",
+      "propuesta": "Beach"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 229,
+      "original": "kɔlɔ kpɔlu",
+      "propuesta": "Town square"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 230,
+      "original": "sane kete",
+      "propuesta": "Police"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 231,
+      "original": "sane lelee",
+      "propuesta": "Meadow"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 232,
+      "original": "sane nina",
+      "propuesta": "Sen-lé-nuu"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 233,
+      "original": "sane fàa",
+      "propuesta": "Kpôn"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 234,
+      "original": "sane kpɔlu",
+      "propuesta": "Harbour"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 235,
+      "original": "gāla kete",
+      "propuesta": "Kpékpe"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 236,
+      "original": "gāla lelee",
+      "propuesta": "Octopus"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 237,
+      "original": "gāla nina",
+      "propuesta": "Bracelet"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 238,
+      "original": "gāla fàa",
+      "propuesta": "Cheese"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 239,
+      "original": "gāla kpɔlu",
+      "propuesta": "Hǎmu"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 240,
+      "original": "bara kete",
+      "propuesta": "Computer mouse"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 241,
+      "original": "bara lelee",
+      "propuesta": "School break"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 242,
+      "original": "bara nina",
+      "propuesta": "Ruler"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 243,
+      "original": "bara fàa",
+      "propuesta": "Watch"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 244,
+      "original": "bara kpɔlu",
+      "propuesta": "Restaurant"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 245,
+      "original": "wāa kete",
+      "propuesta": "Portrait"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 246,
+      "original": "wāa lelee",
+      "propuesta": "Kâlɔn"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 247,
+      "original": "wāa nina",
+      "propuesta": "De"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 248,
+      "original": "wāa fàa",
+      "propuesta": "Oak"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 249,
+      "original": "wāa kpɔlu",
+      "propuesta": "Robot"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 250,
+      "original": "bɔ́ki kete",
+      "propuesta": "Rose"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 251,
+      "original": "bɔ́ki lelee",
+      "propuesta": "Felt-tip pen"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 252,
+      "original": "bɔ́ki nina",
+      "propuesta": "Router"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 253,
+      "original": "bɔ́ki fàa",
+      "propuesta": "Rugby"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 254,
+      "original": "bɔ́ki kpɔlu",
+      "propuesta": "Bed sheet"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 255,
+      "original": "lɔɔ kete",
+      "propuesta": "Sausage"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 256,
+      "original": "lɔɔ lelee",
+      "propuesta": "Salmon"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 257,
+      "original": "lɔɔ nina",
+      "propuesta": "Lìilɛ̂"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 258,
+      "original": "lɔɔ fàa",
+      "propuesta": "Frying pan"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 259,
+      "original": "lɔɔ kpɔlu",
+      "propuesta": "Wuru-ba-kao"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 260,
+      "original": "soo-faleŋ kete",
+      "propuesta": "Sofa"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 261,
+      "original": "soo-faleŋ lelee",
+      "propuesta": "Bɔrɔ"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 262,
+      "original": "soo-faleŋ nina",
+      "propuesta": "Nɔ́u"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 263,
+      "original": "soo-faleŋ fàa",
+      "propuesta": "Submarine"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 264,
+      "original": "soo-faleŋ kpɔlu",
+      "propuesta": "Superhero"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 265,
+      "original": "manaŋ kete",
+      "propuesta": "Surfing"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 266,
+      "original": "manaŋ lelee",
+      "propuesta": "Sushi"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 267,
+      "original": "manaŋ nina",
+      "propuesta": "Stool"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 268,
+      "original": "manaŋ fàa",
+      "propuesta": "Taco"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 269,
+      "original": "manaŋ kpɔlu",
+      "propuesta": "Cake"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 270,
+      "original": "siɛ kete",
+      "propuesta": "Taxi"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 271,
+      "original": "siɛ lelee",
+      "propuesta": "Cable car"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 272,
+      "original": "siɛ nina",
+      "propuesta": "Yɛli for drying seye"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 273,
+      "original": "siɛ fàa",
+      "propuesta": "Tennis"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 274,
+      "original": "siɛ kpɔlu",
+      "propuesta": "Thermometer"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 275,
+      "original": "tɛɛ kete",
+      "propuesta": "Treasure"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 276,
+      "original": "tɛɛ lelee",
+      "propuesta": "Shark"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 277,
+      "original": "tɛɛ nina",
+      "propuesta": "Tomato"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 278,
+      "original": "tɛɛ fàa",
+      "propuesta": "Tonic water"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 279,
+      "original": "tɛɛ kpɔlu",
+      "propuesta": "Omelette"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 280,
+      "original": "kálon kete",
+      "propuesta": "Tortoise"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 281,
+      "original": "kálon lelee",
+      "propuesta": "Tractor"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 282,
+      "original": "kálon nina",
+      "propuesta": "Clover"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 283,
+      "original": "kálon fàa",
+      "propuesta": "Kɔni seye kelen"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 284,
+      "original": "kálon kpɔlu",
+      "propuesta": "Trumpet"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 285,
+      "original": "pɔrɔ kete",
+      "propuesta": "Grape"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 286,
+      "original": "pɔrɔ lelee",
+      "propuesta": "Niŋɛ"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 287,
+      "original": "pɔrɔ nina",
+      "propuesta": "Sailboat"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 288,
+      "original": "pɔrɔ fàa",
+      "propuesta": "Hwíŋ↓ná"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 289,
+      "original": "pɔrɔ kpɔlu",
+      "propuesta": "Nɛni ma yêke"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 290,
+      "original": "seye kete",
+      "propuesta": "Animal doctor"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 291,
+      "original": "seye lelee",
+      "propuesta": "Video game"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 292,
+      "original": "seye nina",
+      "propuesta": "Violin"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 293,
+      "original": "seye fàa",
+      "propuesta": "Volcano"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 294,
+      "original": "seye kpɔlu",
+      "propuesta": "Carrot"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 295,
+      "original": "yele-kɔlɔŋ kete",
+      "propuesta": "Kɔɔ-na kɔlɔ"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 296,
+      "original": "yele-kɔlɔŋ lelee",
+      "propuesta": "Zoo"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 297,
+      "original": "yele-kɔlɔŋ nina",
+      "propuesta": "Kɛ̀lɛ̂ŋ"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 298,
+      "original": "yele-kɔlɔŋ fàa",
+      "propuesta": "Clogs"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "impostorComunes",
+      "indice": 299,
+      "original": "yele-kɔlɔŋ kpɔlu",
+      "propuesta": "Wuru-ba ya"
     }
   ],
   "siguiente": [
     "ios",
-    "impostorComunes",
+    "impostorSimilares",
     0
   ]
 }
