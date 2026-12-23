@@ -176,7 +176,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "equipos": [
         [
           0,
-          79
+          113
         ]
       ]
     },
@@ -2849,12 +2849,54 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 76,
       "original": "ຄົນທີ່ໃຊ້ ພື້ນທີ່ເກັບຂໍ້ມູນ ໂທລະສັບຫຼາຍທີ່ສຸດ ເຮັດໃຫ້ທີມຕົນຊະນະ.",
       "propuesta": "ຄົນທີ່ໃຊ້ພື້ນທີ່ເກັບຂໍ້ມູນໃນໂທລະສັບຫຼາຍ GB ທີ່ສຸດ ເຮັດໃຫ້ທີມຕົນຊະນະ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "equipos",
+      "indice": 83,
+      "original": "ທີມທຳອິດທີ່ຖ່າຍ ກຸ່ມ ເຊວຟີ ໂດຍທຸກຄົນເຮັດໜ້າ ຫຼືທ່າດຽວກັນ ຊະນະ.",
+      "propuesta": "ທີມທຳອິດທີ່ຖ່າຍເຊວຟີກຸ່ມໂດຍທຸກຄົນເຮັດໜ້າຫຼືທ່າດຽວກັນຊະນະ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "equipos",
+      "indice": 86,
+      "original": "ຄົນທຳອິດທີ່ສະແດງຮູບ ໜ້າຮັກ ຕອນເດັກ ເຮັດໃຫ້ທີມຕົນຊະນະ.",
+      "propuesta": "ຄົນທຳອິດທີ່ໂຊຮູບໜ້າຮັກຂອງຕົນເອງຕອນຍັງນ້ອຍ ເຮັດໃຫ້ທີມຕົນຊະນະ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "equipos",
+      "indice": 93,
+      "original": "ທີມທີ່ຮ້ອງ «ສຸກສັນວັນເກີດ» ຊ້າ ແລະ ດຣາມ່າ ທີ່ສຸດຊະນະ.",
+      "propuesta": "ທີມທີ່ຮ້ອງເພງ «ສຸກສັນວັນເກີດ» ຊ້າໆແລະດຣາມ່າທີ່ສຸດຊະນະ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "equipos",
+      "indice": 97,
+      "original": "ທີມທີ່ຮ້ອງ ທ່ອນຮຸກ ເພງ World Cup ໄດ້ຫຼາຍທີ່ສຸດຮ່ວມກັນຊະນະ.",
+      "propuesta": "ທີມທີ່ຮ້ອງທ່ອນຮຸກຂອງເພງບານໂລກຮ່ວມກັນໄດ້ຫຼາຍເພງທີ່ສຸດຊະນະ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "equipos",
+      "indice": 100,
+      "original": "ທີມທີ່ມີຄົນໃສ່ ຊຸດ ແພງທີ່ສຸດຊະນະ.",
+      "propuesta": "ທີມທີ່ມີຄົນໃສ່ຊຸດແພງທີ່ສຸດຊະນະ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "equipos",
+      "indice": 103,
+      "original": "ທັງສອງທີມຜັດກັນຄິດຄຳແຊວແບບສ້າງສັນເພື່ອແຊວທີມອື່ນ ໂດຍຫ້າມເວົ້າຊ້ຳ. ທີມທີ່ຄິດບໍ່ອອກກ່ອນເສຍຮອບນີ້.",
+      "propuesta": "ທັງສອງທີມຜັດກັນຄິດຄຳດ່າແບບສ້າງສັນເພື່ອດ່າທີມອື່ນໂດຍຫ້າມເວົ້າຊ້ຳ. ທີມທີ່ຄິດບໍ່ອອກກ່ອນເສຍຮອບນີ້."
     }
   ],
   "siguiente": [
     "ios",
-    "equipos",
-    80
+    "yoNuncaFrases",
+    0
   ]
 }
 <!-- AUDIT-END -->
