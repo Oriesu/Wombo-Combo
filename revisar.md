@@ -152,7 +152,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "quienMasProbableFrases": [
         [
           0,
-          119
+          133
         ]
       ]
     },
@@ -1145,12 +1145,40 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 119,
       "original": "Kas greičiausiai turi geriausią užpakalį?",
       "propuesta": "Kas greičiausiai turi gražiausią užpakalį?"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 122,
+      "original": "Kam greičiausiai kyla seksualinio pajėgumo problemų?",
+      "propuesta": "Kas greičiausiai turėtų seksualinės funkcijos sutrikimų?"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 123,
+      "original": "Kas greičiausiai permiegotų su žmogumi, kurį visi laiko negražiu?",
+      "propuesta": "Kas greičiausiai permiegotų su negražiu žmogumi?"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 125,
+      "original": "Kam greičiausiai nutiktų neplanuotas nėštumas?",
+      "propuesta": "Kas greičiausiai neplanuotai pastotų arba ką nors neplanuotai apvaisintų?"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 132,
+      "original": "Kas greičiausiai žiūri daugiausia pornografijos?",
+      "propuesta": "Kas greičiausiai žiūri daugiausia porno?"
     }
   ],
   "siguiente": [
     "ios",
-    "quienMasProbableFrases",
-    120
+    "preferencias",
+    0
   ]
 }
 <!-- AUDIT-END -->
