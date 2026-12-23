@@ -140,26 +140,5 @@ No quedan dudas específicas documentadas que requieran una entrada independient
 
 ## Bloque activo de auditoría
 <!-- AUDIT-START -->
-{
-  "archivo": "game_data_mk.json",
-  "base": "2b42014fbd3afe1086d03caeae776b708bc02d6e",
-  "blobs": {
-    "ios/game_data_mk.json": "dd0a31f158c32a890c1cb59e9104837f6aaeabea",
-    "ios/game_data_es_ES.json": "59b6522e478f749c901a185f8d4273f6ec9a7d83",
-    "ios/game_data_en_world.json": "a9780386ab3008332f2f17dcdad957b80a311204",
-    "non_ios/game_data_mk.json": "bf0f617b3c1bb2651b2c248a35036dbd0d5be157",
-    "non_ios/game_data_es_ES.json": "753fb3522df5815761c127a0180a432e18a55575",
-    "non_ios/game_data_en_world.json": "442c4bc6e33d4b8663bbd7d4340e2fd42db11428"
-  },
-  "revisado": {
-    "ios": {},
-    "non_ios": {}
-  },
-  "cambios": [],
-  "siguiente": [
-    "ios",
-    "frikiQuestions",
-    0
-  ]
-}
+{"archivo":"game_data_mk.json","base":"2b42014fbd3afe1086d03caeae776b708bc02d6e","blobs":{"ios/game_data_mk.json":"dd0a31f158c32a890c1cb59e9104837f6aaeabea","ios/game_data_es_ES.json":"59b6522e478f749c901a185f8d4273f6ec9a7d83","ios/game_data_en_world.json":"a9780386ab3008332f2f17dcdad957b80a311204","non_ios/game_data_mk.json":"bf0f617b3c1bb2651b2c248a35036dbd0d5be157","non_ios/game_data_es_ES.json":"753fb3522df5815761c127a0180a432e18a55575","non_ios/game_data_en_world.json":"442c4bc6e33d4b8663bbd7d4340e2fd42db11428"},"revisado":{"ios":{"frikiQuestions":[[0,21]]},"non_ios":{}},"cambios":[{"ruta":"ios/game_data_mk.json","lista":"frikiQuestions","indice":8,"original":"По ред кажувајте ликови или познати сцени од „Преспав“","propuesta":"По ред кажувајте познати реплики од „Преспав“"},{"ruta":"ios/game_data_mk.json","lista":"frikiQuestions","indice":16,"original":"По ред кажувајте ликови од The Simpsons","propuesta":"По ред кажувајте ликови од „Симпсонови“"},{"ruta":"ios/game_data_mk.json","lista":"frikiQuestions","indice":19,"original":"По ред кажувајте зборови или изрази за „да се напиеш“","propuesta":"По ред кажувајте синоними на „пие“ (важат и изрази)"}],"siguiente":["ios","challenges123",0]}
 <!-- AUDIT-END -->
