@@ -1,1 +1,1 @@
-game_data_ff_WEST.json
+game_data_fi.json
