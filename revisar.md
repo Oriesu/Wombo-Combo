@@ -188,6 +188,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           720
         ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
       ]
     },
     "non_ios": {}
@@ -2383,11 +2389,67 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 713,
       "original": "Man nekad nav sanācis nopirsties un pēc tam vainojis kādu citu.",
       "propuesta": "Man nekad nav gadījies nopirsties un pēc tam novelt vainu uz kādu citu."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "impostorComunes",
+      "indice": 27,
+      "original": "Līcis",
+      "propuesta": "Jūras līcis"
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "impostorComunes",
+      "indice": 58,
+      "original": "Pils",
+      "propuesta": "Cietoksnis"
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "impostorComunes",
+      "indice": 177,
+      "original": "Gliemene",
+      "propuesta": "Mīdija"
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "impostorComunes",
+      "indice": 185,
+      "original": "Mokas kanna",
+      "propuesta": "Mokas kafija"
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "impostorComunes",
+      "indice": 203,
+      "original": "Pelēkie zirņi",
+      "propuesta": "Plovs"
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "impostorComunes",
+      "indice": 211,
+      "original": "Purvs",
+      "propuesta": "Ūdenskrātuve"
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "impostorComunes",
+      "indice": 271,
+      "original": "Trošu vagoniņš",
+      "propuesta": "Trošu ceļš"
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "impostorComunes",
+      "indice": 272,
+      "original": "Veļas žāvētājs",
+      "propuesta": "Veļas žāvēšanas statīvs"
     }
   ],
   "siguiente": [
     "ios",
-    "impostorComunes",
+    "impostorSimilares",
     0
   ]
 }
