@@ -106,6 +106,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           413
         ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          133
+        ]
       ]
     },
     "non_ios": {}
@@ -502,11 +508,116 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 400,
       "original": "親友と寝るメリットを3つ挙げて",
       "propuesta": "親友とセックスするメリットを3つ挙げて"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 0,
+      "original": "誰が一番ちょっと抜けてそう？",
+      "propuesta": "この中で一番抜けてそうなのは誰？"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 5,
+      "original": "誰が一番SNSで盛ってそう？",
+      "propuesta": "SNSで一番自慢ばかりしてそうなのは誰？"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 20,
+      "original": "誰が一番「差別する気はないけど…」と言いそう？",
+      "propuesta": "誰が一番「人種差別主義者じゃないけど…」と言いそう？"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 22,
+      "original": "誰が一番、恋人がいないと寂しがりそう？",
+      "propuesta": "誰が一番、恋人に会いたくて寂しがりそう？"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 29,
+      "original": "誰が一番、80年代に生まれてたら幸せそう？",
+      "propuesta": "誰が一番、80年代を生きていた方が幸せだったと思う？"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 36,
+      "original": "誰が一番オーラルが上手そう？",
+      "propuesta": "誰が一番オーラルセックスが上手そう？"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 45,
+      "original": "誰が一番デカそう？",
+      "propuesta": "誰が一番アレがデカそう？"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 51,
+      "original": "誰が一番、事故で人を殺してしまいそう？",
+      "propuesta": "誰が一番、はずみで人を殺してしまいそう？"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 58,
+      "original": "誰が一番、今すぐ新しい肝臓が必要そう？",
+      "propuesta": "誰が一番、今すぐ肝移植が必要そう？"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 98,
+      "original": "誰が一番「実は養子かも」と言われても納得できそう？",
+      "propuesta": "誰が一番、実は養子だった可能性が高そう？"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 109,
+      "original": "誰が一番、実は隠れ変態そう？",
+      "propuesta": "誰が一番、実は何事にもこだわりが強そう？"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 116,
+      "original": "誰が一番、出禁になってる店がありそう？",
+      "propuesta": "誰が一番、クラブを出禁になってそう？"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 120,
+      "original": "誰が一番、両親がきょうだいでも驚かなそう？",
+      "propuesta": "誰が一番、両親がきょうだいだったとしても驚かない？"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 126,
+      "original": "誰が一番、自分のリアリティ番組を持ちそう？",
+      "propuesta": "誰が一番、自分が主役のリアリティ番組を持ちそう？"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 132,
+      "original": "誰が一番AVを見る量が多そう？",
+      "propuesta": "誰が一番AVをたくさん見てそう？"
     }
   ],
   "siguiente": [
     "ios",
-    "quienMasProbableFrases",
+    "preferencias",
     0
   ]
 }
