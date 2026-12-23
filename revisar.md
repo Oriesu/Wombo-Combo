@@ -256,6 +256,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           128
         ]
+      ],
+      "beber": [
+        [
+          0,
+          87
+        ]
       ]
     }
   },
@@ -19362,11 +19368,256 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 128,
       "original": "Valar Drinkghulis: teamlu ka u yere jo sirala ñoo ñefe ka relais course ke, tuloŋkeelaa bee ka a koppo ban. Team foloo min banna gagner tuloŋ",
       "propuesta": "Valar Drinkghulis: kafo olu fila ka u yere jo sirala ñoo ñefe ka relais course ke, tuloŋkeelaa bee ka a kopoo ban. Kafoo foloo min banna be tuloŋo se la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "beber",
+      "indice": 0,
+      "original": "---- ni i bottle flip ke. Moo foloo min sera be too kiliŋ min",
+      "propuesta": "---- ni i bottle flip ke. Moo foloo min sera, o ka too kiliŋ to a ka min."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "beber",
+      "indice": 3,
+      "original": "Minni fila min koppo min te i ta la",
+      "propuesta": "Minni fila min kopoo min te i ta ye kono."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "beber",
+      "indice": 6,
+      "original": "Moo min telefonoo addiction ka bon bee be min",
+      "propuesta": "Moo min be a telefonoo baara ke ka ca bee be min."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "beber",
+      "indice": 15,
+      "original": "Moo min sex mako ka bon bee be min",
+      "propuesta": "Moo min same hawa ka bon bee be min."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "beber",
+      "indice": 16,
+      "original": "Moo min ye rupture ke koronin bee be min",
+      "propuesta": "Moo min ni a kanuntee ye ñoo bila koronin bee be min."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "beber",
+      "indice": 17,
+      "original": "Moo min musique goût ka jugu bee be min",
+      "propuesta": "Moo min be donkili jawolu kanu bee be min."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "beber",
+      "indice": 18,
+      "original": "Moo min be nege nogoya bee be min",
+      "propuesta": "Moo min be jele nogoya bee be min."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "beber",
+      "indice": 21,
+      "original": "Moo min musique goût ka ñi bee be min",
+      "propuesta": "Moo min be donkili ñumanlu kanu bee be min."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "beber",
+      "indice": 23,
+      "original": "Moo labaŋ min ye moo min te a partner ye sumbu, o be min",
+      "propuesta": "Moo labaŋ min ye moo min te a kanuntee ye sumbu, o be min."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "beber",
+      "indice": 24,
+      "original": "Moo labaŋ min ye condom san be min",
+      "propuesta": "Moo labaŋ min ye kondomoo san be min."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "beber",
+      "indice": 26,
+      "original": "Moo labaŋ min ye sex ke mobili kono be min",
+      "propuesta": "Moo labaŋ min ye sameroo ke motoo kono be min."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "beber",
+      "indice": 28,
+      "original": "Moo labaŋ min ye sumbu saba kiliŋ ke be min",
+      "propuesta": "Moo labaŋ min ye moo fila sumbu waati kiliŋ be min."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "beber",
+      "indice": 29,
+      "original": "Moo min saouler ka ca bee be min",
+      "propuesta": "Moo min caakiriŋ ka ca bee be min."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "beber",
+      "indice": 30,
+      "original": "Moo min saouler dogoya bee be min",
+      "propuesta": "Moo min caakiriŋ dogoya bee be min."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "beber",
+      "indice": 33,
+      "original": "Moo min be draguer ka ca bee be min",
+      "propuesta": "Moo min be kanunteelu ñini ka ca bee be min."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "beber",
+      "indice": 34,
+      "original": "Moo min sock gbe be a sen na be min",
+      "propuesta": "Moo min sokoo gbe be a siŋo la be min."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "beber",
+      "indice": 35,
+      "original": "Moo min tong be a sen na be min",
+      "propuesta": "Moo min sandale be a siŋo la be min."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "beber",
+      "indice": 37,
+      "original": "Moo min underwear ka nyagami bee be min",
+      "propuesta": "Moo min fanoo ka nyagami bee be min."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "beber",
+      "indice": 38,
+      "original": "Moo min underwear ka sexy bee be min",
+      "propuesta": "Moo min fanoo ka sexy bee be min."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "beber",
+      "indice": 39,
+      "original": "Moo min waati jan temena sex ma ke be min",
+      "propuesta": "Moo min waati jan temena ni a nenemaŋ same be min."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "beber",
+      "indice": 44,
+      "original": "Moo min tulu koro ka bon bee be min",
+      "propuesta": "Moo min tinna ka bon bee be min."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "beber",
+      "indice": 48,
+      "original": "Football fanlu ka min",
+      "propuesta": "Katadamoo kanulaalu ka min."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "beber",
+      "indice": 49,
+      "original": "Smokers drink",
+      "propuesta": "Moo minnu be sigareti min ka min."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "beber",
+      "indice": 51,
+      "original": "Moo minnu b'a fe ka sex ke bi ka min. Ni u hakili la u bena plan soto tiñe na, minni fila",
+      "propuesta": "Moo minnu b'a fe ka same bii ka min. Ni u hakili la u bena moo soto tiñe na, minni fila."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "beber",
+      "indice": 52,
+      "original": "Pisces drink",
+      "propuesta": "Moo minnu la zodiyaki signe ye Poissons ye ka min."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "beber",
+      "indice": 59,
+      "original": "Anyone with a cracked or scratched phone screen drinks",
+      "propuesta": "Moo minnu la telefonoo écran cita walima ñaŋirinta ka min."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "beber",
+      "indice": 60,
+      "original": "Moo minnu ka so bagan be yen ka min",
+      "propuesta": "Moo minnu ka so daafeño be yen ka min."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "beber",
+      "indice": 63,
+      "original": "Single people drink",
+      "propuesta": "Moo minnu te kanuntee soto ka min."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "beber",
+      "indice": 64,
+      "original": "Moo o moo min ye relation à distance ke kaban ka min",
+      "propuesta": "Moo o moo min ye kanuya ke ni moo min be yoro jan na kaban ka min."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "beber",
+      "indice": 72,
+      "original": "An bee ka toast ke nin ñogonye diya la",
+      "propuesta": "An bee ka brinde ke nin ñogonye diya la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "beber",
+      "indice": 73,
+      "original": "Tour nata kono, moo min be nege walima be moo doo nege, o be min",
+      "propuesta": "Tour nata kono, moo min be jele walima be moo doo jelendi, o be min."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "beber",
+      "indice": 75,
+      "original": "Moo minnu kunsigi ye neremuguma ye ka min",
+      "propuesta": "Moo minnu kuŋ siigolu fiŋinta walima ka buusaa ka min."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "beber",
+      "indice": 78,
+      "original": "Moo minnu be relation kono ka min",
+      "propuesta": "Moo minnu be kanuntee soto ka min."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "beber",
+      "indice": 80,
+      "original": "Blondlu ka min",
+      "propuesta": "Moo minnu kuŋ siigolu blond ye ka min."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "beber",
+      "indice": 81,
+      "original": "Tuloŋkeelaa bee family name fo. Minni kiliŋ min filili bee la",
+      "propuesta": "Tuloŋkeelaa bee ka kontoŋo fo. Minni kiliŋ min filili bee la."
     }
   ],
   "siguiente": [
     "non_ios",
-    "beber",
+    "yoNuncaFrases",
     0
   ]
 }
