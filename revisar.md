@@ -118,6 +118,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           145
         ]
+      ],
+      "verdades": [
+        [
+          0,
+          179
+        ]
       ]
     },
     "non_ios": {}
@@ -808,11 +814,200 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 131,
       "original": "鼻の中に太さ6cmで絶対切れない毛が1本生えるのと、ピザにチョコスプレッドを塗らないと食べられないの、どっち？",
       "propuesta": "鼻から長さ6cmで太くて絶対切れない毛が1本生えるのと、ヌテラを塗ったピザしか食べられないの、どっち？"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "verdades",
+      "indice": 5,
+      "original": "自分のセクシュアリティに迷ったことある？",
+      "propuesta": "自分の性的指向に迷ったことある？"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "verdades",
+      "indice": 6,
+      "original": "裸の写真を送ったことある？",
+      "propuesta": "自分の裸の写真を送ったことある？"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "verdades",
+      "indice": 18,
+      "original": "今まで何人とキスしたりいい感じになった？",
+      "propuesta": "今まで何人とディープキスした？"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "verdades",
+      "indice": 27,
+      "original": "一日にマスターベーションをした回数は何回ですか?",
+      "propuesta": "1日にオナニーした回数で一番多いのは何回？"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "verdades",
+      "indice": 28,
+      "original": "最長で何日風呂に入らなかった？",
+      "propuesta": "最長でどれくらいシャワーを浴びなかった？"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "verdades",
+      "indice": 33,
+      "original": "一番好きなお酒は？",
+      "propuesta": "一番好きなカクテルや割りものは？"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "verdades",
+      "indice": 34,
+      "original": "一番の性的ファンタジーは？",
+      "propuesta": "一番してみたいエッチな妄想は？"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "verdades",
+      "indice": 49,
+      "original": "最後に自慰行為をしたのはいつですか?",
+      "propuesta": "最後にオナニーしたのはいつ？"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "verdades",
+      "indice": 75,
+      "original": "親がセックスしてるところを聞いたり見たりしたことある？",
+      "propuesta": "親がセックスしているところを見たり、声を聞いたりしたことある？"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "verdades",
+      "indice": 78,
+      "original": "ネットで知り合った人と実際に会ったことある？",
+      "propuesta": "ネットで知り合った人とデートしたことある？"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "verdades",
+      "indice": 85,
+      "original": "恋人の実家のベッドでセックスしたことある？",
+      "propuesta": "義理の親のベッドでセックスしたことある？"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "verdades",
+      "indice": 93,
+      "original": "過去のある瞬間に戻るためならお金を払う？ いくらで、いつに戻って何する？",
+      "propuesta": "過去のある瞬間に戻るためならお金を払う？ いくら払って、いつに戻りたい？ それはなぜ？"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "verdades",
+      "indice": 101,
+      "original": "初キスは何歳？",
+      "propuesta": "初めてキスした時は何歳だった？"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "verdades",
+      "indice": 106,
+      "original": "スマホの履歴で見つかったら一番恥ずかしいものは？",
+      "propuesta": "検索履歴で見つかったら一番恥ずかしいものは？"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "verdades",
+      "indice": 110,
+      "original": "最近最後に盗んだものは？ どうやった？",
+      "propuesta": "最後に盗んだものは何？ どうやった？"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "verdades",
+      "indice": 115,
+      "original": "母親のベッド脇からバイブを見つけたらどうする？",
+      "propuesta": "母親のベッド脇の引き出しからバイブを見つけたらどうする？"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "verdades",
+      "indice": 117,
+      "original": "学校・職場のグループに間違えて裸写真を送って、削除できなかったらどうする？",
+      "propuesta": "クラスや職場のグループチャットに間違えて自分の裸写真を送り、削除できなかったらどうする？"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "verdades",
+      "indice": 121,
+      "original": "親の片方がもう片方に浮気してるところを見つけたらどうする？",
+      "propuesta": "両親のどちらかが浮気しているところを見つけたらどうする？"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "verdades",
+      "indice": 122,
+      "original": "一番の秘密をバラされたくなければ150万円払えと脅されたらどうする？",
+      "propuesta": "一番の秘密をバラされたくなければ160万円払えと脅されたらどうする？"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "verdades",
+      "indice": 129,
+      "original": "初めて恋人の実家に行ってトイレを詰まらせたらどうする？",
+      "propuesta": "初めて義理の親の家に行ってトイレを詰まらせたらどうする？"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "verdades",
+      "indice": 138,
+      "original": "スーパーパワーを1つ持てるなら何？",
+      "propuesta": "超能力を1つ持てるなら何がいい？"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "verdades",
+      "indice": 144,
+      "original": "1億円もらえるなら恋人と別れる？",
+      "propuesta": "1億6000万円もらえるなら恋人と別れる？"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "verdades",
+      "indice": 147,
+      "original": "絶対に怒られないなら上司に何て言う？",
+      "propuesta": "何を言っても一切おとがめがないなら上司に何て言う？"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "verdades",
+      "indice": 160,
+      "original": "この中の誰かと絶対に寝ないといけないなら誰？ なんで？",
+      "propuesta": "この中の誰かとセックスしないといけないなら誰を選ぶ？ なんで？"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "verdades",
+      "indice": 161,
+      "original": "今までキスしたりイチャついた相手1人につき100円もらえるなら、今何を買える？",
+      "propuesta": "今までディープキスした相手1人につき160円もらえるなら、今何を買える？"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "verdades",
+      "indice": 164,
+      "original": "アナルを攻められるのは好き？",
+      "propuesta": "アナルセックスで挿入される側になるのは好き？"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "verdades",
+      "indice": 166,
+      "original": "学校を退学・停学になったことある？",
+      "propuesta": "学校を退学させられたことある？"
     }
   ],
   "siguiente": [
     "ios",
-    "verdades",
+    "retos",
     0
   ]
 }
