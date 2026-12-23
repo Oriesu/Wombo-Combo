@@ -187,6 +187,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           182
         ]
+      ],
+      "retos": [
+        [
+          0,
+          91
+        ]
       ]
     }
   },
@@ -5440,12 +5446,222 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 166,
       "original": "Voliš li primati analno?",
       "propuesta": "Voliš li biti primatelj/primateljica u analnom seksu?"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 1,
+      "original": "---- ti mora proliti posudu vode preko glave",
+      "propuesta": "---- mora izliti posudu vode po tebi"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 4,
+      "original": "---- i ti stanite leđima jedno uz drugo i glumite telefonski seks. Ako grupa nije zadovoljna, pijete 3 gutljaja",
+      "propuesta": "Ti i ---- stanite leđima jedno prema drugome i glumite telefonski seks. Ako grupa nije zadovoljna, oboje pijete po 3 gutljaja"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 5,
+      "original": "----, ---- i ---- moraju te svaki po jednom ošamariti. Zatim svakome od njih dodijeli 1, 2 ili 3 gutljaja po svom izboru",
+      "propuesta": "----, ---- i ---- moraju te svaki po jednom ošamariti. Zatim im podijeli kazne od 1, 2 i 3 gutljaja kako želiš"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 6,
+      "original": "----, ---- i ti napravite 5 usklađenih čučnjeva držeći se za ruke. Svaki put kad se spustite recite „oh, da“",
+      "propuesta": "----, ---- i ti napravite 5 usklađenih čučnjeva držeći se za ruke. Svaki put kad se spustite recite „o, da“"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 9,
+      "original": "Jebi se: eksiraj čašu",
+      "propuesta": "Na eks: popij cijelu čašu"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 12,
+      "original": "Pogodi boju donjeg rublja svakog igrača. Pij 1 gutljaj za svaku pogrešku. Za potvrdu moraju pokazati",
+      "propuesta": "Pogodi boju donjeg rublja svakog igrača. Pij 1 gutljaj za svaku pogrešku. Za potvrdu ti ga moraju pokazati"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 13,
+      "original": "Pogodi broj obuće svakog igrača. Pij za svaku grešku",
+      "propuesta": "Pogodi broj obuće svakog igrača. Pij 1 gutljaj za svaku grešku"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 17,
+      "original": "Napravi breakdance ili pij 2 gutljaja",
+      "propuesta": "Zapleši breakdance ili pij 2 gutljaja"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 19,
+      "original": "Pleši Macarenu ili pij 2 gutljaja",
+      "propuesta": "Pleši makarenu ili pij 2 gutljaja"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 20,
+      "original": "Pleši tango sa ----. Ako netko od vas odbije, pije 2 gutljaja",
+      "propuesta": "Pleši tango s ----. Tko od vas odbije, pije 2 gutljaja"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 27,
+      "original": "Popij shot iz pupka od ---- ili pij 3 gutljaja",
+      "propuesta": "Popij čašicu žestice iz pupka igrača ---- ili pij 3 gutljaja"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 28,
+      "original": "Popij shot octa",
+      "propuesta": "Popij čašicu octa"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 33,
+      "original": "Ljubeći leđa od ---- nacrtaj što hoćeš. Ako odbiješ ili osoba ne pogodi crtež, pij 3 gutljaja",
+      "propuesta": "Ljubeći leđa igrača ---- nacrtaj što hoćeš. Ako ti odbiješ ili ta osoba ne pogodi crtež, ti piješ 3 gutljaja"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 37,
+      "original": "Svaki drugi igrač mora te udariti po dijelu tijela koji sam izabere ili piješ po 1 gutljaj za svakog igrača",
+      "propuesta": "Svaki drugi igrač neka te jednom pljesne po dijelu tijela koji izabere ili ti popij 1 gutljaj za svakog drugog igrača"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 40,
+      "original": "Daj svoju čašu ---- i uzmi njegovu/njenu",
+      "propuesta": "Zamijeni piće s ----"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 41,
+      "original": "Daj svoju čašu kome želiš i uzmi njegovu/njenu",
+      "propuesta": "Zamijeni piće s kim god želiš"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 43,
+      "original": "Izvedi refren nekog hita. Ako ga ostali ne prepoznaju, piješ 3 gutljaja",
+      "propuesta": "Otpjevaj refren neke pjesme. Ako je ostali ne prepoznaju, piješ 3 gutljaja"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 45,
+      "original": "Izvedi neku numeru za klince iz sveg glasa ili pij 3 gutljaja",
+      "propuesta": "Pjevaj dječju pjesmicu iz sveg glasa ili pij 3 gutljaja"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 49,
+      "original": "Džoker! Izazovi bilo koga iz grupe da napravi izazov koji ti smisliš",
+      "propuesta": "Džoker! Zadaj bilo kome iz grupe izazov po svom izboru"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 56,
+      "original": "Ispričaj svoje najjadnije seksualno iskustvo ili pij 5 gutljaja",
+      "propuesta": "Ispričaj svoje najgore seksualno iskustvo ili pij 5 gutljaja"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 58,
+      "original": "Ispričaj priču o sebi. Ostali odlučuju je li istinita ili izmišljena. Ako većina pogodi, piješ 2 gutljaja; ako ne, piju oni koji su pogriješili",
+      "propuesta": "Ispričaj priču o sebi. Ostali pogađaju je li istinita ili izmišljena. Ako većina pogodi, piješ 2 gutljaja; ako ne, piju svi koji su pogriješili"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 61,
+      "original": "Održi prijateljima predavanje o tome kako pronaći klitoris",
+      "propuesta": "Održi prijateljima vrhunski tečaj o tome kako pronaći klitoris"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 68,
+      "original": "Daj brz poljubac u usta svim osobama svog spola ili pij 3 gutljaja",
+      "propuesta": "Na brzinu poljubi u usta sve osobe svog spola ili pij 3 gutljaja"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 69,
+      "original": "Daj brz poljubac u usta svim osobama suprotnog spola ili pij 3 gutljaja",
+      "propuesta": "Na brzinu poljubi u usta sve osobe suprotnog spola ili pij 3 gutljaja"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 71,
+      "original": "Lajkaj 5 fotografija prve osobe koja nije poznata, a pojavi ti se na Instagramu, ili pij 3 gutljaja",
+      "propuesta": "Lajkaj 5 fotografija prve osobe koja nije slavna, a pojavi ti se na Instagramu, ili pij 3 gutljaja"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 73,
+      "original": "Daj brz poljubac u usta najstarijem igraču",
+      "propuesta": "Na brzinu poljubi najstarijeg igrača u usta"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 75,
+      "original": "Moraš slovkati riječ „kajak“ unatrag. Ako pogriješiš, popij dobru čašu vode; ako uspiješ bez greške, popij 3 gutljaja",
+      "propuesta": "Slovkaj riječ „kajak“ unatrag. Ako pogriješiš, popij punu čašu vode; ako uspiješ, popij 3 gutljaja"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 77,
+      "original": "Pošalji izjavu ljubavi u prvi WhatsApp razgovor; ne računa se obitelj ni grupa. Ili pij 4 gutljaja",
+      "propuesta": "Izjavi ljubav prvoj osobi na popisu razgovora u WhatsAppu (ne računa se obitelj ni grupni razgovori) ili pij 4 gutljaja"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 81,
+      "original": "Pusti ---- da ti pipa guzicu 7 sekundi. Ako se bilo tko od vas protivi, pij 3 gutljaja",
+      "propuesta": "Pusti ---- da te primi za guzicu na 7 sekundi. Tko od vas odbije, pije 3 gutljaja"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 84,
+      "original": "Pusti da ti ružem napišu nešto na čelu i drži to do kraja igre ili pij 4 gutljaja",
+      "propuesta": "Pusti da ti ružem napišu riječ na čelu i ostavi je do kraja igre ili pij 4 gutljaja"
     }
   ],
   "siguiente": [
     "non_ios",
     "retos",
-    0
+    92
   ]
 }
 <!-- AUDIT-END -->
