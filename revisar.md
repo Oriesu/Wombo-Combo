@@ -94,13 +94,42 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     "non_ios/game_data_es_ES.json": "6af8abfc2b418c6e98224d2965d9332f891def49"
   },
   "revisado": {
-    "ios": {},
+    "ios": {
+      "frikiQuestions": [
+        [
+          0,
+          21
+        ]
+      ]
+    },
     "non_ios": {}
   },
-  "cambios": [],
+  "cambios": [
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "frikiQuestions",
+      "indice": 4,
+      "original": "Gezek penen más bolıw yamasa pohmel saldarların aytıńlar",
+      "propuesta": "Gezek penen más bolıwdıń yamasa keyingi kúni bas awırıwınıń saldarların aytıńlar"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "frikiQuestions",
+      "indice": 7,
+      "original": "Gezek penen ushırasıwdı yamasa seruendi biykar etiw ushın baháneler aytıńlar",
+      "propuesta": "Gezek penen keshki seyilge shıǵıwdı biykar etiw ushın baháneler aytıńlar"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "frikiQuestions",
+      "indice": 19,
+      "original": "Gezek penen «ishiw» sóziniń sinonim yamasa slang variantların aytıńlar",
+      "propuesta": "Gezek penen «ishiw» sóziniń mániles sózlerin yamasa awızeki sóz dizbeklerin aytıńlar"
+    }
+  ],
   "siguiente": [
     "ios",
-    "frikiQuestions",
+    "challenges123",
     0
   ]
 }
