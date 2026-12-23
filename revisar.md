@@ -89,14 +89,189 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     "ios/game_data_es_ES.json": "6eb32c076d894fddc44855ee4b3498508049ae0e"
   },
   "revisado": {
-    "ios": {},
+    "ios": {
+      "frikiQuestions": [
+        [
+          0,
+          21
+        ]
+      ],
+      "challenges123": [
+        [
+          0,
+          99
+        ]
+      ]
+    },
     "non_ios": {}
   },
-  "cambios": [],
+  "cambios": [
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "frikiQuestions",
+      "indice": 2,
+      "original": "Redom nabrajajte tradicionalna hrvatska jela",
+      "propuesta": "Redom nabrajajte poznata jela iz različitih država"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "frikiQuestions",
+      "indice": 4,
+      "original": "Redom nabrajajte efekte pijanstva ili mamurluka",
+      "propuesta": "Redom nabrajajte posljedice pijanstva ili mamurluka"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "frikiQuestions",
+      "indice": 9,
+      "original": "Redom nabrajajte hrvatske nogometaše",
+      "propuesta": "Redom nabrajajte poznate nogometaše iz različitih država"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "frikiQuestions",
+      "indice": 12,
+      "original": "Redom nabrajajte brendove alkoholnih pića",
+      "propuesta": "Redom nabrajajte marke alkoholnih pića"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "frikiQuestions",
+      "indice": 16,
+      "original": "Redom nabrajajte likove iz Simpsonovih",
+      "propuesta": "Redom nabrajajte likove iz Simpsona"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "frikiQuestions",
+      "indice": 18,
+      "original": "Redom nabrajajte poze iz Kama Sutre",
+      "propuesta": "Redom nabrajajte poze iz Kamasutre"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 9,
+      "original": "Navedi 3 poznate osobe poznate po svom ogromnom...",
+      "propuesta": "Navedi 3 slavne osobe poznate po svom ogromnom..."
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 19,
+      "original": "Navedi 3 razloga zašto je bolje biti singl",
+      "propuesta": "Navedi 3 razloga zašto je bolje biti bez partnera"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 25,
+      "original": "Navedi 3 stvari koje kažeš kad si dolje i osjetiš miris ribe",
+      "propuesta": "Navedi 3 stvari koje kažeš kad se spustiš dolje i osjetiš smrad ribe"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 40,
+      "original": "Navedi 3 stvari koje ne radiš češće od jednom mjesečno",
+      "propuesta": "Navedi 3 stvari koje radiš najviše jednom mjesečno"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 46,
+      "original": "Navedi 3 stvari koje se mogu dogoditi u dark roomu nekog kluba",
+      "propuesta": "Navedi 3 stvari koje se mogu dogoditi u mračnoj sobi nekog noćnog kluba"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 49,
+      "original": "Navedi 3 stvari koje mogu poći po zlu tijekom seksa straga",
+      "propuesta": "Navedi 3 stvari koje mogu poći po zlu tijekom seksa na sve četiri"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 57,
+      "original": "Navedi 3 stvari koje su čisto kurčenje po društvenim mrežama",
+      "propuesta": "Navedi 3 stvari koje su čisto kurčenje"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 58,
+      "original": "Navedi 3 reakcije koje bi imao/imala kada bi ti mama spavala s najboljim prijateljem/prijateljicom",
+      "propuesta": "Navedi 3 osjećaja koja bi imao/imala kad bi ti mama spavala s najboljim prijateljem ili prijateljicom"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 59,
+      "original": "Navedi 3 stvari koje obožavaš da pokvasiš",
+      "propuesta": "Navedi 3 stvari koje obožavaš smočiti"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 60,
+      "original": "Navedi 3 stvari zbog kojih bi posumnjao/posumnjala u svoju seksualnost",
+      "propuesta": "Navedi 3 stvari zbog kojih bi preispitao/preispitala svoju seksualnu orijentaciju"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 67,
+      "original": "Navedi 3 izgovora zašto nisi odgovorio/odgovorila na najnoviju poruku na WhatsAppu",
+      "propuesta": "Navedi 3 izgovora zašto nisi odgovorio/odgovorila na posljednju poruku na WhatsAppu"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 70,
+      "original": "Navedi 3 izraza kojima kažeš da ćeš se usratiti",
+      "propuesta": "Navedi 3 načina da kažeš da ti se užasno sere"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 87,
+      "original": "Navedi 3 načina da prepoznaš djevca/djevicu na tulumu",
+      "propuesta": "Navedi 3 načina da prepoznaš djevca ili djevicu na tulumu"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 92,
+      "original": "Navedi 3 načina da prepoznaš desničarskog reakcionara",
+      "propuesta": "Navedi 3 načina da prepoznaš pripadnika krajnje desnice"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 93,
+      "original": "Navedi 3 načina da prepoznaš tipa koji glumi zaljubljenost samo zbog seksa ili ženskaroša",
+      "propuesta": "Navedi 3 načina da prepoznaš ženskaroša ili tipa koji glumi zaljubljenost samo zbog seksa"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 97,
+      "original": "Navedi 3 rečenice napornog uletača",
+      "propuesta": "Navedi 3 tipične rečenice kojima se služi zavodnik"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 98,
+      "original": "Navedi 3 rečenice koje bi te usrećile kao „ovo je na račun kuće“",
+      "propuesta": "Navedi 3 rečenice koje bi te usrećile kao „časti kuća“"
+    }
+  ],
   "siguiente": [
     "ios",
-    "frikiQuestions",
-    0
+    "challenges123",
+    100
   ]
 }
 <!-- AUDIT-END -->
