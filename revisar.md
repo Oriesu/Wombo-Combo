@@ -146,7 +146,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          324
+          379
         ]
       ]
     },
@@ -796,12 +796,89 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 324,
       "original": "Įvardyk 3 žmones, kurių skambutį atsilieptum net sekso metu.",
       "propuesta": "Įvardyk 3 žmones, kuriems atsilieptum net dulkindamasis."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 330,
+      "original": "Įvardyk 3 šiuo metu žinomus pornografijos aktorius.",
+      "propuesta": "Įvardyk 3 šiuo metu žinomus porno aktorius ar aktores."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 331,
+      "original": "Įvardyk 3 draugus, kuriuos jau matei nuogus arba kuriuos galėtum pamatyti nuogus.",
+      "propuesta": "Įvardyk 3 draugus, kuriuos jau matei arba norėtum pamatyti nuogus."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 333,
+      "original": "Įvardyk 3 pravardes, kurias duotum savo krūtims.",
+      "propuesta": "Įvardyk 3 pravardes, kurias duotum savo papams."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 339,
+      "original": "Įvardyk 3 dalykus, kuriuos galima daryti tuo pat metu užsiimant seksu.",
+      "propuesta": "Įvardyk 3 dalykus, kuriuos galima daryti dulkinantis."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 343,
+      "original": "Įvardyk 3 dalykus, kuriuos darai sužinojęs, kad tau buvo neištikimi.",
+      "propuesta": "Įvardyk 3 dalykus, kuriuos darytum sužinojęs, kad partneris tau neištikimas."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 353,
+      "original": "Įvardyk 3 dalykus, kuriuos mėgsti, kai kiti tau daro.",
+      "propuesta": "Įvardyk 3 dalykus, kuriuos mėgsti, kai tau juos daro kiti."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 355,
+      "original": "Įvardyk 3 pornografijos aktoriaus darbo minusus.",
+      "propuesta": "Įvardyk 3 minusus, kurių turi porno aktoriaus ar aktorės darbas."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 360,
+      "original": "Įvardyk 3 paprastus būdus sunervinti partnerį ar draugą.",
+      "propuesta": "Įvardyk 3 būdus, kaip lengvai užknisti savo antrąją pusę ar draugą."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 366,
+      "original": "Įvardyk 3 tipiškas pornografinių filmų frazes.",
+      "propuesta": "Įvardyk 3 tipiškas porno filmų frazes."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 367,
+      "original": "Įvardyk 3 sekso prisigėrus minusus.",
+      "propuesta": "Įvardyk 3 dulkinimosi prisigėrus minusus."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 377,
+      "original": "Įvardyk 3 profesijas, kurios dažnai pasirodo pornografiniuose filmuose.",
+      "propuesta": "Įvardyk 3 profesijas, kurias dažnai matai porno filmuose."
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    325
+    380
   ]
 }
 <!-- AUDIT-END -->
