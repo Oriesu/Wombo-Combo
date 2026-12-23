@@ -99,7 +99,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "verdades": [
         [
           0,
-          129
+          179
         ]
       ]
     },
@@ -4487,12 +4487,362 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 129,
       "original": "རྩེད་མི་ག་ཅིག་ཨ་ཙི་ཁ་རོག་སྦེ་སྡོད་དགོ་མནོཝ་སྨོ?",
       "propuesta": "གཉེན་ཚང་གི་ཁྱིམ་ནང་དང་པ་འགྱོ་སྟེ་ཆབ་གསང་བཀག་པ་ཅིན་ག་ཅི་འབད་འོང?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "verdades",
+      "indice": 130,
+      "original": "རྩེད་མི་ག་ཅིག་སེམས་ཅན་གསོ་ཁང་ནང་བཀག་དགོ་མནོཝ་སྨོ?",
+      "propuesta": "རྩེད་མི་ག་ཅིག་ཨ་ཙི་ཁ་རོག་སྦེ་སྡོད་དགོ་མནོཝ་སྨོ?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "verdades",
+      "indice": 131,
+      "original": "གཟུགས་ཀྱི་ཆ་ཤས་ག་ཅི་གིས་ཁྱོད་ཀྱི་འདོད་པ་སྐྱེ་བཅུག་ཤོས?",
+      "propuesta": "རྩེད་མི་ག་ཅིག་སེམས་ཅན་གསོ་ཁང་ནང་བཀག་དགོ་མནོཝ་སྨོ?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "verdades",
+      "indice": 132,
+      "original": "ནཱ་ཡོད་པའི་མི་ག་ལུ་ག་ར་སྐྱོབ་ནི་དོན་ལུ་བློས་གཏང་འོང?",
+      "propuesta": "གཟུགས་ཀྱི་ཆ་ཤས་ག་ཅི་གིས་ཁྱོད་ཀྱི་འདོད་པ་སྐྱེ་བཅུག་ཤོས?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "verdades",
+      "indice": 133,
+      "original": "མི་གཞན་གྱིས་ཁྱོད་ཀྱི་སྐོར་བདེན་པ་མེན་རུང་ཡིད་ཆེས་ཡོད་མི་ག་ཅི?",
+      "propuesta": "ནཱ་ཡོད་པའི་མི་ག་ལུ་ག་ར་སྐྱོབ་ནི་དོན་ལུ་བློས་གཏང་འོང?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "verdades",
+      "indice": 134,
+      "original": "---- གིས་ག་ཅི་དགའ་འོང: ཚིག་རེའི་མཇུག་ལུ་ངན་ཚིག་བཙུགས་ནི་ཡང་ན་ཚིག་རེ་ནང་སྐྱུག་རླུང་བཏོན་ནི?",
+      "propuesta": "མི་གསུམ་གཅིག་ཁར་འཁྲིག་པ་འབད་ནིའི་སྐོར་ལས་རང་གི་བསམ་པ་ག་ཅི་སྨོ?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "verdades",
+      "indice": 135,
+      "original": "རྩེདམོ་འདི་ནང་དྲི་བ་ག་ཅི་འཐོན་ནི་ལུ་འདྲོག་དོ?",
+      "propuesta": "---- གིས་ག་ཅི་གདམ་འོང་: ཚིག་རེའི་མཇུག་ལུ་ངན་ཚིག་སླབ་དགོ་ནི་ ཡང་ན་ ཚིག་རེ་ནང་སྒྲེགས་པ་བཏང་དགོ་ནི?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "verdades",
+      "indice": 136,
+      "original": "porn ག་བཟུམ་བལྟ་ནི་དགའ?",
+      "propuesta": "རང་གིས་མ་འབད་བའི་ཉེས་པ་ལུ་བཙོན་ཁང་འགྱོ་ནི་ཡང་ན་རང་གིས་འབད་བའི་ཉེས་པ་ལུ་ཆ་རོགས་འགྱོ་ནི — ག་དེ་གདམ?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "verdades",
+      "indice": 137,
+      "original": "superpower ག་ཅི་གདམ་འོང?",
+      "propuesta": "རྩེདམོ་འདི་ནང་དྲི་བ་ག་ཅི་འཐོན་ནི་ལུ་འདྲོག་དོ?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "verdades",
+      "indice": 138,
+      "original": "ཉལ་ཁྲི་གུ་མི་གིས་ཁྱོད་ལུ་ག་ཅི་སླབ་ནི་དགའ?",
+      "propuesta": "ནུས་པ་ངོ་མཚར་ཅན་ག་ཅི་རང་ལུ་ཡོད་ན་དགའ?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "verdades",
+      "indice": 139,
+      "original": "རང་གིས་མ་འབད་བའི་ཉེས་པ་ལུ་བཙོན་ཁང་འགྱོ་ནི་ཡང་ན་རང་གིས་འབད་བའི་ཉེས་པ་ལུ་ཆ་རོགས་འགྱོ་ནི — ག་དེ་གདམ?",
+      "propuesta": "ཉལ་ཁྲི་གུ་མི་གིས་ཁྱོད་ལུ་ག་ཅི་སླབ་ནི་དགའ?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "verdades",
+      "indice": 140,
+      "original": "རྩེད་མི་ཚུ་ལས་ག་གི་མཚན་མ་སྦོམ་ཤོས་ ཆུང་ཤོས་ སྐྱོ་ཤོས་ཨིན་མནོ?",
+      "propuesta": "འཁྲིག་པའི་པར་བརྙན་རིགས་ག་བཟུམ་བལྟ་ནི་དགའ?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "verdades",
+      "indice": 141,
+      "original": "སྡེ་ཚན་ནང་རིག་པ་ཅན་ སྒེག་ཆེ་ཤོས་ དགོད་བྲོ་ཅན་ག་ཨིན?",
+      "propuesta": "རྩེད་མི་ཚུ་ལས་ག་གི་མཚན་མ་སྦོམ་ཤོས་ ཆུང་ཤོས་ སྐྱོ་ཤོས་ཨིན་མནོ?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "verdades",
+      "indice": 142,
+      "original": "ག་དང་པ་ཤི་འོང་ ག་དེ་སྦེ?",
+      "propuesta": "སྡེ་ཚན་ནང་རིག་པ་ཅན་ སྒེག་ཆེ་ཤོས་ དགོད་བྲོ་ཅན་ག་ཨིན?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "verdades",
+      "indice": 143,
+      "original": "Nu. 80,000,000 དོན་ལུ་དགའ་རོགས་དང་ཁ་བྱལ་འོང་ག?",
+      "propuesta": "ག་དང་པ་ཤི་འོང་ ག་དེ་སྦེ?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "verdades",
+      "indice": 144,
+      "original": "གཟུགས་ལེགས་ཤོས་ཀྱི་རྩེད་མི་ལུ་མཛུབ་མོ་སྟོན།",
+      "propuesta": "Nu. 80,000,000 དོན་ལུ་དགའ་རོགས་དང་ཁ་བྱལ་འོང་ག?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "verdades",
+      "indice": 145,
+      "original": "སྣུམ་འཁོར་ག་ཅི་རང་ཉོ་ཚུགས་པ་ཅིན་ག་ཅི་གདམ་འོང?",
+      "propuesta": "གཟུགས་ལེགས་ཤོས་ཀྱི་རྩེད་མི་ལུ་མཛུབ་མོ་སྟོན།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "verdades",
+      "indice": 146,
+      "original": "ཉེས་པ་མེད་པར་ལཱ་དཔོན་ལུ་ག་ཅི་རང་སླབ་ཆོག་པ་ཅིན་ག་ཅི་སླབ་འོང?",
+      "propuesta": "སྣུམ་འཁོར་ག་ཅི་རང་ཉོ་ཚུགས་པ་ཅིན་ག་ཅི་གདམ་འོང?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "verdades",
+      "indice": 147,
+      "original": "ཉིནམ་གཅིག་རྩེད་མི་གཞན་ཅིག་འགྱོ་ཚུགས་པ་ཅིན་ག་འགྱོ་འོང?",
+      "propuesta": "ཉེས་པ་མེད་པར་ལཱ་དཔོན་ལུ་ག་ཅི་རང་སླབ་ཆོག་པ་ཅིན་ག་ཅི་སླབ་འོང?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "verdades",
+      "indice": 148,
+      "original": "སེམས་ཅན་དངོས་གནས་ག་ཅི་རང་གསོ་ཚུགས་པ་ཅིན་ག་ཅི་གདམ་འོང་ ག་ཅི་འབད?",
+      "propuesta": "ཉིནམ་གཅིག་རྩེད་མི་གཞན་ཅིག་འགྱོ་ཚུགས་པ་ཅིན་ག་འགྱོ་འོང?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "verdades",
+      "indice": 149,
+      "original": "ཁྱོད་ཀྱིས date འགྱོ་དགའ་ཤོས་ཀྱི་སྐད་གྲགས་ཅན་ག་ཨིན?",
+      "propuesta": "སེམས་ཅན་དངོས་གནས་ག་ཅི་རང་གསོ་ཚུགས་པ་ཅིན་ག་ཅི་གདམ་འོང་ ག་ཅི་འབད?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "verdades",
+      "indice": 150,
+      "original": "མི་ཚེ་གང་ར་ཟ་ཆས་གཅིག་རྐྱངམ་ཅིག་ཟ་དགོ་པ་ཅིན་ག་ཅི་གདམ?",
+      "propuesta": "མི་སྐད་གྲགས་ཅན་ཅིག་དང་འཁྲིག་པ་འབད་ཚུགས་པ་ཅིན་ག་གདམ་འོང?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "verdades",
+      "indice": 151,
+      "original": "མཚོ་གླིང་གུ་ཉིནམ་3 བཀག་པ་ཅིན་རྩེད་མི་ག་འཁྱིད་འོང?",
+      "propuesta": "མི་ཚེ་གང་ར་ཟ་ཆས་གཅིག་རྐྱངམ་ཅིག་ཟ་དགོ་པ་ཅིན་ག་ཅི་གདམ?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "verdades",
+      "indice": 152,
+      "original": "ex གིས porn བཟོ་བ་ཅིན་བལྟ་འོང་ག?",
+      "propuesta": "མཚོ་གླིང་གུ་ཉིནམ་3 བཀག་པ་ཅིན་རྩེད་མི་ག་འཁྱིད་འོང?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "verdades",
+      "indice": 153,
+      "original": "རྩེད་མི་གཅིག་དང date འགྱོ་དགོ་པ་ཅིན་ག་གདམ?",
+      "propuesta": "དགའ་རོགས་ཧེ་མམ་གྱིས་འཁྲིག་པའི་པར་བརྙན་བཟོ་བ་ཅིན་བལྟ་འོང་ག?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "verdades",
+      "indice": 154,
+      "original": "ཚོང་ཁང་གཅིག་ཕྱེ་དགོ་པ་ཅིན་ག་ཅི་བཙོང་འོང?",
+      "propuesta": "རྩེད་མི་ཅིག་དང་དགའ་རོགས་འབད་ཚུགས་པ་ཅིན་ག་གདམ་འོང?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "verdades",
+      "indice": 155,
+      "original": "དབང་པོ་ལྔ་ལས་གཅིག་མེདཔ་བཟོ་དགོ་པ་ཅིན་ག་ཅི་གདམ?",
+      "propuesta": "ཚོང་ཁང་གཅིག་ཕྱེ་དགོ་པ་ཅིན་ག་ཅི་བཙོང་འོང?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "verdades",
+      "indice": 156,
+      "original": "ཁྲིམས་འགལ་སྦེ་དངུལ་བཟོ་དགོ་པ་ཅིན་ག་དེ་སྦེ?",
+      "propuesta": "དབང་པོ་ལྔ་ལས་གཅིག་མེདཔ་བཟོ་དགོ་པ་ཅིན་ག་ཅི་གདམ?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "verdades",
+      "indice": 157,
+      "original": "རྩེད་མི་གཅིག་གི་ནུ་མ་ལྕེ་གིས་བལྡག་དགོ་པ་ཅིན་ག་གདམ?",
+      "propuesta": "ཁྲིམས་འགལ་སྦེ་དངུལ་བཟོ་དགོ་པ་ཅིན་ག་དེ་སྦེ?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "verdades",
+      "indice": 158,
+      "original": "རང་གི་ཨ་ལུ་ལུ་མིང་ག་ཅི་རང་བཏགས་ཆོག་པ་ཅིན་ག་ཅི་བཏགས?",
+      "propuesta": "རྩེད་མི་ཅིག་གི་ནུ་མའི་ཏོ་ལྕེ་གིས་ལྡག་དགོ་པ་ཅིན་ག་གདམ་འོང?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "verdades",
+      "indice": 159,
+      "original": "རྩེད་མི་གཅིག་དང་ཉལ་དགོ་པ་ཅིན་ག་དང་ ག་ཅི་འབད?",
+      "propuesta": "རང་གི་ཨ་ལུ་ལུ་འཛམ་གླིང་ནང་གི་ས་གནས་ཅིག་གི་མིང་བཏགས་དགོ་པ་ཅིན་མིང་ག་ཅི་བཏགས་འོང?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "verdades",
+      "indice": 160,
+      "original": "འོ་བྱིན་མྱོང་བའི་མི་རེ་ལུ Nu. 80 ཐོབ་པ་ཅིན་ད་ལྟོ་ག་ཅི་ཉོ་ཚུགས?",
+      "propuesta": "རྩེད་མི་གཅིག་དང་ཉལ་དགོ་པ་ཅིན་ག་དང་ ག་ཅི་འབད?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "verdades",
+      "indice": 161,
+      "original": "Guinness World Record ཐོབ་པ་ཅིན་ག་ཅི་གི་དོན་ལུ?",
+      "propuesta": "འོ་བྱིན་མྱོང་བའི་མི་རེ་ལུ Nu. 80 ཐོབ་པ་ཅིན་ད་ལྟོ་ག་ཅི་ཉོ་ཚུགས?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "verdades",
+      "indice": 162,
+      "original": "cockroach གཅིག Nu. 24,000 ལུ་ཟ་འོང་ག? གོང་དམའ་ཤོས་ག་དེམ་ཅིག?",
+      "propuesta": "Guinness World Record ཐོབ་པ་ཅིན་ག་ཅི་གི་དོན་ལུ?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "verdades",
+      "indice": 163,
+      "original": "རྐུབ་ཁུང་གི་འཁྲིག་པ་ཐོབ་ནི་དགའ་ན?",
+      "propuesta": "འབུཔ་གཤོག་སྒྲོ་ཅན་ཀོ་ཀི་རོཆ་ཅིག་Nu. 24,000 བྱིན་པ་ཅིན་ཟ་འོང་ག? གོང་དམའ་ཤོས་ག་དེམ་ཅིག་དགོ?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "verdades",
+      "indice": 164,
+      "original": "འཁྲིག་པའི་སྐབས་མི་གིས་ཁྱོད་གུ་མཆིལམ་བཏབ་མྱོང་ཡོད་ག? ཡང་ན་ཁྱོད་ཀྱིས་གཞན་གུ?",
+      "propuesta": "རྐུབ་ཁུང་གི་འཁྲིག་པ་ཐོབ་ནི་དགའ་ན?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "verdades",
+      "indice": 165,
+      "original": "སློབ་གྲྭ་ལས་ཕྱིར་བཏོན་མྱོང་ཡོད་ག?",
+      "propuesta": "འཁྲིག་པའི་སྐབས་མི་གིས་ཁྱོད་གུ་མཆིལམ་བཏབ་མྱོང་ཡོད་ག? ཡང་ན་ཁྱོད་ཀྱིས་གཞན་གུ?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "verdades",
+      "indice": 166,
+      "original": "porn བལྟ་ས་བཟུང་མྱོང་ཡོད་ག?",
+      "propuesta": "སློབ་གྲྭ་ལས་ཕྱིར་བཏོན་མྱོང་ཡོད་ག?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "verdades",
+      "indice": 167,
+      "original": "རང་གི་རྐུབ་ཁུང་ནང་ཅ་ལ་ག་ཅི་རང་བཙུགས་མྱོང་ཡོད་ག?",
+      "propuesta": "འཁྲིག་པའི་པར་བརྙན་བལྟ་ས་བཟུང་མྱོང་ཡོད་ག?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "verdades",
+      "indice": 168,
+      "original": "ex གི་པར་སྤྱད་དེ་རང་གི་མཚན་མ་སྤྱད་མྱོང་ཡོད་ག?",
+      "propuesta": "རང་གི་རྐུབ་ཁུང་ནང་ཅ་ལ་ག་ཅི་ཅིག་བཙུགས་མྱོང་ཡོད་ག?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "verdades",
+      "indice": 169,
+      "original": "དགའ་རོགས porn actor ཨིན་པ་ཅིན་དཀའ་ངལ་ཡོད་ག?",
+      "propuesta": "དགའ་རོགས་ཧེ་མམ་གྱི་པར་བལྟ་སྟེ་རང་གི་མཚན་མ་སྤྱད་མྱོང་ཡོད་ག?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "verdades",
+      "indice": 170,
+      "original": "ཆབ་གསང་ལས་ཐོན་ཧེ་མ་ལགཔ་ཨ་རྟག་ར་འཁྱུ་ན?",
+      "propuesta": "རང་གི་དགའ་རོགས་འཁྲིག་པའི་པར་བརྙན་གྱི་འཁྲབ་སྟོན་པ་ཨིན་པ་ཅིན་རང་ལུ་དཀའ་ངལ་ཡོད་ག?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "verdades",
+      "indice": 171,
+      "original": "ཁྲུས་འབད་དུས་གཅིན་པ་བཏང་ན?",
+      "propuesta": "ཆབ་གསང་ལས་ཐོན་ཧེ་མ་ལགཔ་ཨ་རྟག་ར་འཁྱུ་ན?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "verdades",
+      "indice": 172,
+      "original": "མི་མང་གི་གདོང་ཁར་འཁྲིག་པ་འབད་ནི་གིས་འདོད་པ་སྐྱེཝ་ཨིན་ན?",
+      "propuesta": "ཁྲུས་འབད་དུས་གཅིན་པ་བཏང་ན?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "verdades",
+      "indice": 173,
+      "original": "---- གི་གདོང tattoo བརྐྱབ་ནི་ལུ Nu. 4,000,000 བྱིན་པ་ཅིན་བརྐྱབ་འོང་ག?",
+      "propuesta": "མི་མང་གི་གདོང་ཁར་འཁྲིག་པ་འབད་ནི་གིས་འདོད་པ་སྐྱེཝ་ཨིན་ན?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "verdades",
+      "indice": 174,
+      "original": "མི་ངོ་མ་ཤེསཔ་གི་ཁུ་བ་མིད་ནི་ལུ Nu. 40,000 བྱིན་པ་ཅིན་འབད་འོང་ག? གོང་དམའ་ཤོས་ག་དེམ་ཅིག?",
+      "propuesta": "Nu. 4,000,000 བྱིན་པ་ཅིན་ ---- གི་གདོང་རང་གི་པགས་ཀོ་གུ་རྒྱན་རིས་སྦེ་བརྐྱབ་འོང་ག?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "verdades",
+      "indice": 175,
+      "original": "རང་དང་ཕོ་མོ་ཅོག་འཐད་ཀྱི་མི་དང་འཁྲིག་པ་འབད་འོང་ག?",
+      "propuesta": "རང་གི་ཆ་རོགས་ཚུ་གི་དགའ་རོགས་ཅིག་དང་འཁྲིག་པ་འབད་འོང་ག?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "verdades",
+      "indice": 176,
+      "original": "ག་གིས་ཡང་མ་ཤེས་པའི་གསང་བ་ཁྱོད་ལུ་ཡོད་ག?",
+      "propuesta": "རང་དང་ཕོ་མོ་ཅོག་འཐད་ཀྱི་མི་དང་འཁྲིག་པ་འབད་འོང་ག?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "verdades",
+      "indice": 177,
+      "original": "ག་ར་སྤྲོ་སྟོན་ལུ་འགྱོ་བ་ཅིན་ ག་དང་པ་གཉིད་ཐལ་ ག་ལུ་ཆང་དུག་ཐོབ་ ག་གིས་ཁྱིམ་བདག་དང་ཉལ?",
+      "propuesta": "ག་གིས་ཡང་མ་ཤེས་པའི་གསང་བ་ཁྱོད་ལུ་ཡོད་ག?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "verdades",
+      "indice": 178,
+      "original": "porn བལྟ་ན?",
+      "propuesta": "ག་ར་སྤྲོ་སྟོན་ལུ་འགྱོ་བ་ཅིན་ ག་དང་པ་གཉིད་ཐལ་ ག་ལུ་ཆང་དུག་ཐོབ་ ག་གིས་ཁྱིམ་བདག་དང་ཉལ?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "verdades",
+      "indice": 179,
+      "original": "ཁྱོད་རའི་དངུལ་སྐོར་གྱི་གསང་བ ག་ཅི་ཨིན?",
+      "propuesta": "འཁྲིག་པའི་པར་བརྙན་བལྟཝ་ཨིན་ན?"
     }
   ],
   "siguiente": [
     "ios",
-    "verdades",
-    130
+    "retos",
+    0
   ]
 }
 <!-- AUDIT-END -->
