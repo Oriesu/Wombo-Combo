@@ -146,7 +146,44 @@ No quedan dudas específicas documentadas que requieran una entrada independient
         ]
       ]
     },
-    "non_ios": {}
+    "non_ios": {
+      "rules": [
+        [
+          0,
+          32
+        ]
+      ],
+      "frikiQuestions": [
+        [
+          0,
+          22
+        ]
+      ],
+      "challenges123": [
+        [
+          0,
+          413
+        ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          133
+        ]
+      ],
+      "preferencias": [
+        [
+          0,
+          154
+        ]
+      ],
+      "verdades": [
+        [
+          0,
+          182
+        ]
+      ]
+    }
   },
   "cambios": [
     {
@@ -659,11 +696,256 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 719,
       "original": "Yo nunca tendría sexo con alguien de aquí",
       "propuesta": "Yo nunca he deseado tener sexo con alguien de aquí"
+    },
+    {
+      "ruta": "non_ios/game_data_es_GQ.json",
+      "lista": "rules",
+      "indice": 7,
+      "original": "Durante esta partida, quien recurra a la cerveza bebe el doble",
+      "propuesta": "Durante esta partida, los cobardes que recurran a la cerveza beben el doble"
+    },
+    {
+      "ruta": "non_ios/game_data_es_GQ.json",
+      "lista": "rules",
+      "indice": 24,
+      "original": "Si hay marihuana en la fiesta, durante 2 rondas cada trago se convierte en una calada. Si no hay, o alguien no fuma, sus tragos simplemente se duplican ☺️",
+      "propuesta": "Si la Virgen María-Juana está presente en esta fiesta, durante 2 rondas cada trago se convierte en una calada. Si no está presente o alguien no fuma, sus tragos se duplican ☺️"
+    },
+    {
+      "ruta": "non_ios/game_data_es_GQ.json",
+      "lista": "rules",
+      "indice": 31,
+      "original": "Tú y el jugador de enfrente deben hacer los retos de ambos",
+      "propuesta": "Tú y el jugador de enfrente deberán hacer los retos de ambos"
+    },
+    {
+      "ruta": "non_ios/game_data_es_GQ.json",
+      "lista": "challenges123",
+      "indice": 8,
+      "original": "Cita 3 canciones horribles cuya letra se sepa todo el mundo",
+      "propuesta": "Cita 3 canciones de mierda cuya letra se sepa todo el mundo"
+    },
+    {
+      "ruta": "non_ios/game_data_es_GQ.json",
+      "lista": "challenges123",
+      "indice": 18,
+      "original": "Cita 3 cosas minúsculas que todavía te sorprendan",
+      "propuesta": "Cita 3 cosas minúsculas que te dejen alucinado/a"
+    },
+    {
+      "ruta": "non_ios/game_data_es_GQ.json",
+      "lista": "challenges123",
+      "indice": 50,
+      "original": "Cita 3 cosas que pueden salir mal durante un facial",
+      "propuesta": "Cita 3 cosas que pueden salir mal cuando alguien eyacula en tu cara"
+    },
+    {
+      "ruta": "non_ios/game_data_es_GQ.json",
+      "lista": "challenges123",
+      "indice": 93,
+      "original": "Cita 3 formas de reconocer a un tipo que finge interés solo para acostarse con alguien o a un mujeriego",
+      "propuesta": "Cita 3 formas de reconocer a un ligón o mujeriego"
+    },
+    {
+      "ruta": "non_ios/game_data_es_GQ.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "Cita 3 razones por las que cruzarías a la otra acera",
+      "propuesta": "Cita 3 razones por las que saldrías con alguien de tu mismo sexo"
+    },
+    {
+      "ruta": "non_ios/game_data_es_GQ.json",
+      "lista": "challenges123",
+      "indice": 186,
+      "original": "Da 3 consejos para comerte las dos bolas al mismo tiempo",
+      "propuesta": "Da 3 consejos para meterte los dos testículos en la boca al mismo tiempo"
+    },
+    {
+      "ruta": "non_ios/game_data_es_GQ.json",
+      "lista": "challenges123",
+      "indice": 221,
+      "original": "Da 3 razones para presentarte a un reality show con tu pareja",
+      "propuesta": "Da 3 razones para presentarte a un programa de telerrealidad con tu pareja"
+    },
+    {
+      "ruta": "non_ios/game_data_es_GQ.json",
+      "lista": "challenges123",
+      "indice": 222,
+      "original": "Da 3 razones para presentarte a un reality show fingiendo estar soltero",
+      "propuesta": "Da 3 razones para presentarte a un programa de telerrealidad fingiendo estar soltero/a"
+    },
+    {
+      "ruta": "non_ios/game_data_es_GQ.json",
+      "lista": "challenges123",
+      "indice": 227,
+      "original": "Da 3 reacciones cuando tu pareja te regala un arnés con pene",
+      "propuesta": "Da 3 reacciones cuando tu pareja te regala un arnés con un pene artificial"
+    },
+    {
+      "ruta": "non_ios/game_data_es_GQ.json",
+      "lista": "challenges123",
+      "indice": 230,
+      "original": "Di 3 apps indispensables para una persona soltera",
+      "propuesta": "Di 3 aplicaciones indispensables para una persona soltera"
+    },
+    {
+      "ruta": "non_ios/game_data_es_GQ.json",
+      "lista": "challenges123",
+      "indice": 294,
+      "original": "Enumera 3 cosas que dé vergüenza admitir",
+      "propuesta": "Enumera 3 cosas que den vergüenza admitir"
+    },
+    {
+      "ruta": "non_ios/game_data_es_GQ.json",
+      "lista": "challenges123",
+      "indice": 337,
+      "original": "Nombra 3 cosas que aprendes viendo un reality show",
+      "propuesta": "Nombra 3 cosas que aprendes viendo un programa de telerrealidad"
+    },
+    {
+      "ruta": "non_ios/game_data_es_GQ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 5,
+      "original": "¿Quién posturea más en redes sociales?",
+      "propuesta": "¿Quién presume más en redes sociales?"
+    },
+    {
+      "ruta": "non_ios/game_data_es_GQ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 9,
+      "original": "¿Quién es más probable que aparezca en Gran Hermano?",
+      "propuesta": "¿Quién es más probable que aparezca en un programa como Gran Hermano?"
+    },
+    {
+      "ruta": "non_ios/game_data_es_GQ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 24,
+      "original": "¿Quién es más probable que esté obsesionado con los likes en redes sociales?",
+      "propuesta": "¿Quién es más probable que se obsesione con los 'me gusta' en redes sociales?"
+    },
+    {
+      "ruta": "non_ios/game_data_es_GQ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 78,
+      "original": "¿Quién es más probable que se convierta en stripper?",
+      "propuesta": "¿Quién es más probable que se dedique al estriptis?"
+    },
+    {
+      "ruta": "non_ios/game_data_es_GQ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 107,
+      "original": "¿Quién es más probable que sea sugar baby?",
+      "propuesta": "¿Quién es más probable que tenga una pareja adinerada que le mantenga a cambio de compañía?"
+    },
+    {
+      "ruta": "non_ios/game_data_es_GQ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 126,
+      "original": "¿Quién es más probable que tenga su propio reality show?",
+      "propuesta": "¿Quién es más probable que tenga su propio programa de telerrealidad?"
+    },
+    {
+      "ruta": "non_ios/game_data_es_GQ.json",
+      "lista": "preferencias",
+      "indice": 4,
+      "original": "¿Cambiar de sexo cada vez que estornudes o no ser capaz de diferenciar entre un bebé y un cupcake?",
+      "propuesta": "¿Cambiar de sexo cada vez que estornudes o no ser capaz de diferenciar entre un bebé y un pastelito?"
+    },
+    {
+      "ruta": "non_ios/game_data_es_GQ.json",
+      "lista": "preferencias",
+      "indice": 12,
+      "original": "¿Dar like por accidente a una foto vieja de tu ex o mandar sin querer una nude al grupo de WhatsApp del trabajo?",
+      "propuesta": "¿Darle 'me gusta' por accidente a una foto vieja de tu ex o mandar sin querer una foto íntima al grupo de WhatsApp del trabajo?"
+    },
+    {
+      "ruta": "non_ios/game_data_es_GQ.json",
+      "lista": "preferencias",
+      "indice": 56,
+      "original": "¿Pisar una jeringuilla encima de una montaña de crack o pasar una semana en una casa ocupada por desconocidos?",
+      "propuesta": "¿Pisar una jeringuilla encima de una montaña de crack o pasar una semana en una casa ocupada ilegalmente?"
+    },
+    {
+      "ruta": "non_ios/game_data_es_GQ.json",
+      "lista": "preferencias",
+      "indice": 59,
+      "original": "¿Poder retroceder cinco minutos en el tiempo una vez al día, pero que una gallina te persiga durante las siguientes 24 horas, o poder detener el tiempo cinco minutos al día, pero quedarte completamente desnudo de pelo al hacerlo?",
+      "propuesta": "¿Poder retroceder cinco minutos en el tiempo una vez al día, pero que una gallina te persiga durante las siguientes 24 horas, o poder detener el tiempo cinco minutos al día, pero quedarte completamente sin pelo al hacerlo?"
+    },
+    {
+      "ruta": "non_ios/game_data_es_GQ.json",
+      "lista": "preferencias",
+      "indice": 63,
+      "original": "¿Que cada vez que el Nzalang Nacional meta un gol la persona más cercana te dé una bofetada tremenda o vivir en un mundo en el que el Nzalang nunca llegó a semifinales de la CAN 2015?",
+      "propuesta": "¿Que cada vez que el Nzalang Nacional meta un gol la persona más cercana te dé una bofetada tremenda o vivir en un mundo en el que el Nzalang nunca llegó a semifinales de la Copa Africana de Naciones de 2015?"
+    },
+    {
+      "ruta": "non_ios/game_data_es_GQ.json",
+      "lista": "preferencias",
+      "indice": 64,
+      "original": "¿Que cada mensaje que envíes le llegue también a tu pareja o que tu destino diario dependa de un hámster que decide si tu día será bueno o horrible?",
+      "propuesta": "¿Que cada mensaje que envíes por WhatsApp le llegue también a tu pareja o que tu destino diario dependa de un hámster que decide si tu día será bueno o horrible?"
+    },
+    {
+      "ruta": "non_ios/game_data_es_GQ.json",
+      "lista": "preferencias",
+      "indice": 89,
+      "original": "¿Que tu pareja te llame 'bichito de amor' delante de todo el mundo o que tenga un muñeco vudú tuyo y lo use cada vez que discuten?",
+      "propuesta": "¿Que tu pareja te llame 'bichito de amor' delante de todo el mundo o que tenga un muñeco vudú tuyo y lo use cada vez que discutan?"
+    },
+    {
+      "ruta": "non_ios/game_data_es_GQ.json",
+      "lista": "preferencias",
+      "indice": 105,
+      "original": "¿Ser esclavo de un millonario bondadoso o pareja de una persona muy cruel?",
+      "propuesta": "¿Ser esclavo de un millonario bondadoso o pareja de una persona muy hija de puta?"
+    },
+    {
+      "ruta": "non_ios/game_data_es_GQ.json",
+      "lista": "preferencias",
+      "indice": 132,
+      "original": "¿Tener que dormir con una almohada siempre caliente o ducharte con una alcachofa que te insulta mientras te enjabonas?",
+      "propuesta": "¿Tener que dormir con una almohada siempre caliente o ducharte con una ducha que te insulta mientras te enjabonas?"
+    },
+    {
+      "ruta": "non_ios/game_data_es_GQ.json",
+      "lista": "preferencias",
+      "indice": 139,
+      "original": "¿Tener una cara horrible y un cuerpo increíble o una cara preciosa y un cuerpo desastroso?",
+      "propuesta": "¿Tener una cara de culo y un cuerpo increíble o una cara preciosa y un cuerpo desastroso?"
+    },
+    {
+      "ruta": "non_ios/game_data_es_GQ.json",
+      "lista": "verdades",
+      "indice": 4,
+      "original": "¿A quién sueles stalkear en internet?",
+      "propuesta": "¿A quién sueles espiar en redes sociales?"
+    },
+    {
+      "ruta": "non_ios/game_data_es_GQ.json",
+      "lista": "verdades",
+      "indice": 21,
+      "original": "¿Qué edad tenías cuando diste tu primer beso?",
+      "propuesta": "¿A qué edad diste tu primer beso?"
+    },
+    {
+      "ruta": "non_ios/game_data_es_GQ.json",
+      "lista": "verdades",
+      "indice": 33,
+      "original": "¿Cuál es tu bebida mezclada favorita?",
+      "propuesta": "¿Cuál es tu combinación de licor y refresco favorita?"
+    },
+    {
+      "ruta": "non_ios/game_data_es_GQ.json",
+      "lista": "verdades",
+      "indice": 119,
+      "original": "¿Qué harías si enviaras una nude por error al grupo de clase o trabajo y no pudieras borrarla?",
+      "propuesta": "¿Qué harías si enviaras una foto íntima por error al grupo de clase o trabajo y no pudieras borrarla?"
     }
   ],
   "siguiente": [
     "non_ios",
-    "rules",
+    "retos",
     0
   ]
 }
