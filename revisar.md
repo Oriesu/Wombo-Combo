@@ -102,6 +102,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           145
         ]
+      ],
+      "verdades": [
+        [
+          0,
+          179
+        ]
       ]
     },
     "non_ios": {}
@@ -351,11 +357,46 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 130,
       "original": "Have a robotic arm that steals things or one that keeps grabbing people's butts?",
       "propuesta": "Have a robotic arm that steals things or one that keeps grabbing people's arses?"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "verdades",
+      "indice": 67,
+      "original": "You are in danger and call 2 players: who answers immediately and who replies a week later?",
+      "propuesta": "You're in danger and call 2 players: who picks up straight away and who gets back to you a week later?"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "verdades",
+      "indice": 101,
+      "original": "How old were you when you had your first kiss?",
+      "propuesta": "At what age did you have your first kiss?"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "verdades",
+      "indice": 117,
+      "original": "What would you do if you accidentally sent a nude to your class or work group and could not delete it?",
+      "propuesta": "What would you do if you accidentally sent a nude to your class or work group chat and couldn't delete it?"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "verdades",
+      "indice": 152,
+      "original": "If you were stuck on an island for 3 days, which player would you take with you?",
+      "propuesta": "If you were stranded on an island for 3 days, which player would you take with you?"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "verdades",
+      "indice": 174,
+      "original": "Would you tattoo ----'s face on yourself for 50 grand?",
+      "propuesta": "Would you tattoo ----'s face on yourself for $50,000?"
     }
   ],
   "siguiente": [
     "ios",
-    "verdades",
+    "retos",
     0
   ]
 }
