@@ -135,7 +135,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          324
+          369
         ]
       ]
     },
@@ -820,12 +820,54 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 324,
       "original": "3 kes bibêje ku dema seksê jî dikarî telefona wan vebikî",
       "propuesta": "3 kes bibêje ku dema seksê jî dikarî bersiva telefona wan bidî"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 327,
+      "original": "3 heval bibêje ku heta 7ê sibehê nikarin bisekinin",
+      "propuesta": "3 heval bibêje ku heta 7ê sibehê nikarin şiyar bimînin"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 331,
+      "original": "3 heval bibêje ku te tazî dîtine an dikarî tazî bibînî",
+      "propuesta": "3 heval bibêje ku te tazî dîtine an tu amade yî wan tazî bibînî"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 332,
+      "original": "3 app bibêje ku piştî şiyarbûnê bêfikir vedikî",
+      "propuesta": "3 sepan bibêje ku piştî şiyarbûnê bêfikir vedikî"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 334,
+      "original": "3 feydeyên golden shower bibêje",
+      "propuesta": "3 feydeyên duşa bi mîzê bibêje"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 344,
+      "original": "3 tişt bibêje ku heke bibe cinsê dijber bikî",
+      "propuesta": "3 tişt bibêje ku heke tu bibî cinsê din bikî"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 359,
+      "original": "3 rê bibêje ku bê vekirina şûşeyê bîrayek vekî",
+      "propuesta": "3 rê bibêje ku bê amûra vekirinê şûşeya bîrayê vekî"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    325
+    370
   ]
 }
 <!-- AUDIT-END -->
