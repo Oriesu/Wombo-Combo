@@ -227,7 +227,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          242
+          283
         ]
       ]
     }
@@ -11383,12 +11383,82 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 237,
       "original": "Wêneyê dawî yê gallerya xwe li tora civakî parve bike",
       "propuesta": "Wêneyê dawî yê galeriya xwe li Instagramê parve bike"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 251,
+      "original": "Storyek random li tora civakî hilbijêre û storyek qasî ku dikarî mîna wê çêbike. Ma ê fêm bikin?",
+      "propuesta": "Storyeke tesadufî li Instagramê hilbijêre û storyeke qasî ku dikarî mîna wê çêbike. Ma wê fêm bikin?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 257,
+      "original": "Li min bibore… lê ez ne poşman im! Qedeha xwe yekcarî biqedîne",
+      "propuesta": "Li min bibore… lê ez ne poşman im! Qedeha xwe yekcarî biqedîne."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 258,
+      "original": "Vîdyoyek li tora civakî parve bike ku 'Macarena' dibêjî. Heta dora pêş nehêle jê bibe",
+      "propuesta": "Vîdyoyekê li TikTokê parve bike ku 'Macarena' dibêjî. Heta dora pêş vîdyoyê jê nebe"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 264,
+      "original": "Çavên xwe bigire û vexwarina ku lîstikvanek dide te texmîn bike. Heta rast bibêjî dubare bike",
+      "propuesta": "Çavên xwe veşêre û vexwarina ku lîstikvanek dide te texmîn bike. Heta rast bibêjî dubare bike"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 265,
+      "original": "Çavên xwe bigire û bi destdana rûyê wan texmîn bike her lîstikvan kî ye. Ji bo her xeletiyê vexwe",
+      "propuesta": "Çavên xwe veşêre û bi destdana rûyê wan texmîn bike her lîstikvan kî ye. Ji bo her şaşiyê vexwe"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 266,
+      "original": "Stranek ku bixwazî tenê bi dengê 'ka' ji cîranê li rastê xwe re hum bike. Heke texmîn bike, 3 qurt belav bike; heke na, tu 3an vexwe",
+      "propuesta": "Straneke ku bixwazî tenê bi dengê 'ka' ji cîranê li rastê xwe re bêje. Heke texmîn bike, 3 qurt belav bike; heke na, tu her 3an vexwe"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 269,
+      "original": "Sê hewl te hene ku tiştek têxî qedeha lîstikvanê herî dûr ji te; heke nekare, 3 qurt vexwe",
+      "propuesta": "Sê hewlên te hene ku tiştekî bavêjî qedeha lîstikvanê herî dûr ji te, yan 3 qurt vexwe"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 273,
+      "original": "Eruktasyonek pir dengdar bike yan 2 qurt vexwe",
+      "propuesta": "Bi dengekî pir bilind bigêre yan 2 qurt vexwe"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 276,
+      "original": "Tu û ---- 30 saniyeyan sit-up bikin. Yê ku qezenc dike meydanek dide yê din",
+      "propuesta": "Tu û ---- 30 saniyeyan werzîşa zikê bikin. Yê ku biqezence meydanekê dide yê din"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 277,
+      "original": "Tu û ---- fashion show bikin. Yê ku xerabtir dike meydana ku kom hilbijêre dike",
+      "propuesta": "Tu û ---- wek modelan pêşandana modayê bikin. Yê ku xerabtir dike meydana ku kom hilbijêre dike"
     }
   ],
   "siguiente": [
     "non_ios",
-    "retos",
-    243
+    "equipos",
+    0
   ]
 }
 <!-- AUDIT-END -->
