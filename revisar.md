@@ -239,6 +239,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           720
         ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
       ]
     }
   },
@@ -24399,11 +24405,46 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 720,
       "original": "بہٕ پننہِ سفرن ہُنٛد show off کرنہٕ خٲطرٕ کَدہِ social media استعمال نہٕ کَران چھُس",
       "propuesta": "بہٕ پننہِ سفرَن ہُنٛد دکھاوٕ کرنہٕ خٲطرٕ کَدہِ سوشل میڈیا استعمال نہٕ کَران چھُس"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "impostorComunes",
+      "indice": 37,
+      "original": "فائر فائٹر",
+      "propuesta": "نار بجھاون وول"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "impostorComunes",
+      "indice": 128,
+      "original": "پُوش",
+      "propuesta": "برور"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "impostorComunes",
+      "indice": 177,
+      "original": "سمندری سیپ",
+      "propuesta": "مسل سیپ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "impostorComunes",
+      "indice": 187,
+      "original": "بال",
+      "propuesta": "پہاڑ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "impostorComunes",
+      "indice": 241,
+      "original": "تفریحُک وقفہ",
+      "propuesta": "سکولُک وقفہٕ"
     }
   ],
   "siguiente": [
     "non_ios",
-    "impostorComunes",
+    "impostorSimilares",
     0
   ]
 }
