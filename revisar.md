@@ -89,14 +89,189 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     "ios/game_data_en_world.json": "bb566390b17bfa36ef9209cd6749656d570ad802"
   },
   "revisado": {
-    "ios": {},
+    "ios": {
+      "frikiQuestions": [
+        [
+          0,
+          21
+        ]
+      ],
+      "challenges123": [
+        [
+          0,
+          79
+        ]
+      ]
+    },
     "non_ios": {}
   },
-  "cambios": [],
+  "cambios": [
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "frikiQuestions",
+      "indice": 1,
+      "original": "Ku bi juna kuna faɗin manyan biranen Turai",
+      "propuesta": "Ku bi juna kuna faɗin sunayen manyan biranen ƙasashen Turai (birnin tarayyar kowace ƙasa)"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "frikiQuestions",
+      "indice": 3,
+      "original": "Ku bi juna kuna faɗin sunayen kama-karya",
+      "propuesta": "Ku bi juna kuna faɗin sunayen masu mulkin kama-karya"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "frikiQuestions",
+      "indice": 4,
+      "original": "Ku bi juna kuna faɗin abubuwan da maye ko buguwa bayan dare ke jawo wa",
+      "propuesta": "Ku bi juna kuna faɗin illolin buguwa da kuma na shan giya da yawa washegari"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "frikiQuestions",
+      "indice": 7,
+      "original": "Ku bi juna kuna faɗin uzurin fasa fita dare",
+      "propuesta": "Ku bi juna kuna faɗin uzuran fasa fita da dare"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "frikiQuestions",
+      "indice": 19,
+      "original": "Ku bi juna kuna faɗin wasu hanyoyin cewa 'sha'. Har da kalmomin slang",
+      "propuesta": "Ku bi juna kuna faɗin wasu hanyoyin cewa 'sha', har da kalmomin da ake amfani da su a hira"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 9,
+      "original": "Faɗi shahararru 3 da aka san su da babban...",
+      "propuesta": "Faɗi sunayen shahararrun mutane 3 da aka san su da babban..."
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 17,
+      "original": "Faɗi abubuwa 3 da suka fi kyautar waya ta Instagram ta bogi zama ƙarya",
+      "propuesta": "Faɗi abubuwa 3 da suka fi tallan ƙaryar ba da waya kyauta a Instagram zama yaudara"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 19,
+      "original": "Ba da dalilai 3 da zama ba tare da masoyi ba ya fi",
+      "propuesta": "Faɗi dalilai 3 da suka sa zaman rashin masoyi ya fi daɗi"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 24,
+      "original": "Faɗi abubuwa 3 da ka ƙi tun kana yaro amma yanzu kana so",
+      "propuesta": "Faɗi abubuwa 3 da suke ba ka ƙyama sa'ad da kake yaro amma yanzu kana son su"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 25,
+      "original": "Faɗi abubuwa 3 da za ka ce idan ka sauka ƙasa ka ji wari kamar kifi",
+      "propuesta": "Faɗi abubuwa 3 da za ka ce idan kana shirin yin jima'i ta baki ka ji wari kamar na kifi"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 26,
+      "original": "Faɗi abubuwa 3 da za ka ce idan girman ya ba ka kunya",
+      "propuesta": "Faɗi abubuwa 3 da za ka ce idan girman ya ba ka takaici"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 29,
+      "original": "Faɗi abubuwa 3 da suke da wuya su shiga ko su yi nasara a ƙoƙarin farko",
+      "propuesta": "Faɗi abubuwa 3 da suke da wahalar shiga a ƙoƙarin farko"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 51,
+      "original": "Faɗi abubuwa 3 da za su iya lalacewa yayin livestream wasa da sha'awar jima'i",
+      "propuesta": "Faɗi abubuwa 3 da za su iya lalacewa yayin watsa shirye-shirye kai tsaye game da sha'awar jima'i ta ƙirƙira"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 52,
+      "original": "Faɗi abubuwa 3 da za ka iya samu a bayan gidan wani gidan rawa",
+      "propuesta": "Faɗi abubuwa 3 da za ka iya samu a bandakin gidan rawa"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 56,
+      "original": "Faɗi abubuwa 3 da za ka iya cewa a taxi da kuma a gado",
+      "propuesta": "Faɗi maganganu 3 da za ka iya yi a taksi da kuma a gado"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 57,
+      "original": "Faɗi abubuwa 3 da suke nuna kwaikwayo ko nuna isa kawai",
+      "propuesta": "Faɗi abubuwa 3 da ake yi kawai don nuna isa"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 58,
+      "original": "Faɗi abubuwa 3 da za ka ji idan mahaifiyarka ta kwana da babban abokinka",
+      "propuesta": "Faɗi abubuwa 3 da za ka ji idan mahaifiyarka ta yi jima'i da babban abokinka"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 60,
+      "original": "Faɗi abubuwa 3 da za su sa ka tambayi kanka wasa da sha'awarka ta jima'i",
+      "propuesta": "Faɗi abubuwa 3 da za su sa ka yi shakku kan irin mutanen da kake sha'awar jima'i da su"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 61,
+      "original": "Faɗi abubuwa 3 da suke sa fatar jikinka ta miƙe saboda tsoro ko jin daɗi",
+      "propuesta": "Faɗi abubuwa 3 da suke sa gashin jikinka ya miƙe"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 65,
+      "original": "Faɗi abubuwa 3 masu datti kamar bayan gidan gidan rawa",
+      "propuesta": "Faɗi abubuwa 3 masu datti kamar bandakin gidan rawa"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 68,
+      "original": "Ba da uzuri 3 da za su sa jima'i ta baki bai ƙidaya a matsayin cin amana ba",
+      "propuesta": "Ba da uzurai 3 masu gamsarwa na cewa jima'i ta baki ba cin amana ba ne"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 69,
+      "original": "Ba da bayani 3 da za ka yi idan aka kama ka kana wasa da al'aura",
+      "propuesta": "Ba da uzurai 3 da za ka bayar idan aka kama ka kana wasa da al'aura"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 74,
+      "original": "Faɗi hanyoyi 3 na jawo cunkoson kilomita 100 a wani babban birni",
+      "propuesta": "Faɗi hanyoyi 3 na jawo cunkoson ababen hawa na tsawon kilomita 100 a kan babbar hanya"
+    }
+  ],
   "siguiente": [
     "ios",
-    "frikiQuestions",
-    0
+    "challenges123",
+    80
   ]
 }
 <!-- AUDIT-END -->
