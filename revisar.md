@@ -192,6 +192,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           283
         ]
+      ],
+      "equipos": [
+        [
+          0,
+          128
+        ]
       ]
     }
   },
@@ -2092,6 +2098,69 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 99,
       "original": "Holdi nalunaaquttanik assammiornik assammiunillu katillugit amerlanerpaanik peqartoq ajugaassaaq.",
       "propuesta": "Holdi nalunaaquttanik assammiornik ring-inillu katillugit amerlanerpaanik peqartoq ajugaassaaq."
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "equipos",
+      "indice": 54,
+      "original": "Holdit tamarmik niuginnerpaamik toqqassapput. Squats unammissapput. Sekundini 20-ni amerlanerpaat ajugaassapput.",
+      "propuesta": "Holdit tamarmik pinnguartoq quttoriminnerpaaq toqqassavaat. Sinniisut squat-inik unammissapput. Sekundit 20-t iluanni amerlanerpaanik squat-ertoq ajugaassaaq."
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "equipos",
+      "indice": 67,
+      "original": "Holdit tamarmik inuit attaveqatigiittarfiini malinnaasortik katissavaat. Holdi katillugit amerlanerpaanik malinnaasulik ajugaassaaq.",
+      "propuesta": "Holdit tamarmik Instagram-imi malinnaasortik katissavaat. Holdi katillugit amerlanerpaanik malinnaasulik ajugaassaaq."
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "equipos",
+      "indice": 70,
+      "original": "Holdi imerfiini imigassanik assigiinngitsunik amerlanerpaanik peqartoq ajugaassaaq.",
+      "propuesta": "Holdi imerfiini imigassanik assigiinngitsunik amerlanerpaanik peqartoq ajugaassaaq. Ajorsartut tulliani nutaaliorsinnaanerussapput."
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "equipos",
+      "indice": 75,
+      "original": "Holdi inuit attaveqatigiittarfiinut videomik saqqummiussisimasunik amerlanerpaanik ilaasortalik ajorsassaaq.",
+      "propuesta": "Holdi TikTok-imut saqqummiussisimasunik amerlanerpaanik ilaasortalik ajorsassaaq."
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "equipos",
+      "indice": 85,
+      "original": "Holdi ex-iminik inoqatinut attaveqaatini suli malinnaasunik amerlanerpaanik peqartoq ajugaassaaq.",
+      "propuesta": "Holdi ex-iminik Instagram-imi suli malinnaasunik amerlanerpaanik peqartoq ajugaassaaq."
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "equipos",
+      "indice": 87,
+      "original": "Kina kingulliulluni inuit attaveqatigiittarfiinut saqqummiussiva? Taassuma holdia ajorsassaaq.",
+      "propuesta": "Kina kingulliulluni Instagram-imut saqqummiussiva? Taassuma holdia ajorsassaaq."
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "equipos",
+      "indice": 105,
+      "original": "Holdi ullorsiornermi erinarsuutimik kingullerpaamik pissanganarnerpaamillu erinarsortoq ajugaassaaq.",
+      "propuesta": "Holdi inuuissiornermi erinarsuutimik kigaannerpaamik misigissuseqangaarnersaamillu erinarsortoq ajugaassaaq."
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "equipos",
+      "indice": 107,
+      "original": "Holdi sekundit 30-t iluanni Tarrap erinarsuutaanik amerlanerpaanik taasisinnaasoq ajugaassaaq.",
+      "propuesta": "Holdi sekundit 30-t iluanni Tarrap erinarsuutaasa aqqinik amerlanerpaanik allattoq ajugaassaaq."
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "equipos",
+      "indice": 108,
+      "original": "Holdi minutsi ataaseq iluani oqaaseq 'imerneq' ilanngullugu erinarsuutinik amerlanerpaanik taasisinnaasoq ajugaassaaq.",
+      "propuesta": "Holdi minutsi ataaseq iluani oqaaseq 'imerneq' ilanngullugu erinarsuutinik amerlanerpaanik aqqinik allattoq ajugaassaaq."
     }
   ],
   "siguiente": [
