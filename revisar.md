@@ -99,7 +99,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          339
+          413
         ]
       ]
     },
@@ -469,12 +469,96 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 334,
       "original": "לציין 3 יתרונות של גולדן שאוור",
       "propuesta": "לציין 3 יתרונות של להשתין על מישהו כחלק מסקס"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 345,
+      "original": "לציין 3 דברים שעשית כדי לשגע את ההורים",
+      "propuesta": "לציין 3 דברים שעשית שהרגיזו את ההורים שלך"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 356,
+      "original": "לציין 3 פנטזיות מיניות",
+      "propuesta": "לציין 3 תחפושות סקסיות"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 359,
+      "original": "ציין/י 3 דרכים לפתוח בקבוק בירה בלי פותחן",
+      "propuesta": "לציין 3 דרכים לפתוח בקבוק בירה בלי פותחן"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 371,
+      "original": "לציין 3 דברים בערך בגודל של פין",
+      "propuesta": "לציין 3 סיבות שבגללן היית מוכן/ה להידבק בקורונה"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 372,
+      "original": "לציין עוד 3 דברים בערך בגודל של פין",
+      "propuesta": "לציין 3 דברים בערך בגודל של פין"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 373,
+      "original": "לציין 3 דרכים להגזים כשמספרים על גודל הפין שלך",
+      "propuesta": "לציין 3 מדינות שבהן אורך הפין הממוצע נחשב לגבוה מהממוצע העולמי"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 375,
+      "original": "לציין 3 אנשים שהשחקן משמאלך היה רוצה לעשות איתם משהו שובב",
+      "propuesta": "לציין 3 אנשים שהשחקן/ית משמאלך היה רוצה לעשות איתם דברים מיניים"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 378,
+      "original": "לציין 3 תוכניות ריאליטי שתגן/י עליהן עם «זה לא טלוויזיה מטומטמת»",
+      "propuesta": "לציין 3 תוכניות ריאליטי שעליהן תגן/י ותגיד/י «זו לא טלוויזיית זבל»"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 382,
+      "original": "לציין 3 סיבות לעשות הבהרה לפי הטבעת",
+      "propuesta": "לציין 3 סיבות להבהיר את העור סביב פי הטבעת"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 385,
+      "original": "לציין 3 סיבות ללבוש ציפורניים מלאכותיות",
+      "propuesta": "לציין 3 סיבות לשים ציפורניים מלאכותיות"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 386,
+      "original": "לציין 3 סיבות למרוח רוטב קיסר על איברי המין",
+      "propuesta": "לציין 3 סיבות למרוח רוטב קיסר על הזין"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 391,
+      "original": "לציין 3 מלכים או שליטים מההיסטוריה היהודית",
+      "propuesta": "לציין 3 מלכים, מלכות או שליטים מההיסטוריה היהודית"
     }
   ],
   "siguiente": [
     "ios",
-    "challenges123",
-    340
+    "quienMasProbableFrases",
+    0
   ]
 }
 <!-- AUDIT-END -->
