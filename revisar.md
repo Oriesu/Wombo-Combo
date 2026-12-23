@@ -236,6 +236,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           87
         ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
       ]
     }
   },
@@ -6728,11 +6734,39 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 79,
       "original": "피부 제일 밝은 사람 마셔.",
       "propuesta": "피부가 밝은 사람은 다 마셔."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "impostorComunes",
+      "indice": 27,
+      "original": "후미",
+      "propuesta": "작은 만"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "impostorComunes",
+      "indice": 69,
+      "original": "야자열매",
+      "propuesta": "코코넛"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "impostorComunes",
+      "indice": 202,
+      "original": "곰",
+      "propuesta": "흑곰"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "impostorComunes",
+      "indice": 209,
+      "original": "화면",
+      "propuesta": "스크린"
     }
   ],
   "siguiente": [
     "non_ios",
-    "impostorComunes",
+    "impostorSimilares",
     0
   ]
 }
