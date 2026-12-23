@@ -149,6 +149,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           145
         ]
+      ],
+      "verdades": [
+        [
+          0,
+          49
+        ]
       ]
     },
     "non_ios": {}
@@ -1567,12 +1573,82 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 144,
       "original": "Tu tercîh dikî her car ji xew radibî vereşînî yan incontinence hebî?",
       "propuesta": "Tu tercîh dikî her car ji xew radibî vereşînî yan nikaribî mîza xwe bigirî?"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "verdades",
+      "indice": 4,
+      "original": "Tu bi gelemperî kê stalk dikî?",
+      "propuesta": "Tu bi gelemperî li torên civakî bi dizî hesabê kê dişopînî?"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "verdades",
+      "indice": 9,
+      "original": "Te qet wet dream dîtiye? Çîrokê bibêje",
+      "propuesta": "Te qet xewneke şil dîtiye? Çîrokê bibêje"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "verdades",
+      "indice": 11,
+      "original": "Te qet di heman şevê de bi çend kesan re maç/hook up kiriye?",
+      "propuesta": "Te qet di heman şevê de bi çend kesan re maç kiriye?"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "verdades",
+      "indice": 23,
+      "original": "Heke hûn maraton bezin: kî yekem digihîje, kî ê nêzîkê mirinê bibe û kî hîle dike?",
+      "propuesta": "Hûn hemû maratonê dibezin: kî yekem digihîje, kî ji bêhna xwe dikeve û kî hîle dike?"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "verdades",
+      "indice": 31,
+      "original": "Vexwarina mixed a te ya herî hezkirî kîjan e?",
+      "propuesta": "Vexwarina te ya alkolî ya tevlihev a herî hezkirî kîjan e?"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "verdades",
+      "indice": 39,
+      "original": "Cihê herî nerehet ku te mecbûr bû destşoyî bikî kû bû?",
+      "propuesta": "Cihê herî nerehet ku tu mecbûr bûyî lê qeş bikî kû bû?"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "verdades",
+      "indice": 42,
+      "original": "Date-a herî xerab ku te hebû kîjan bû? Çima?",
+      "propuesta": "Hevdîtina te ya evînî ya herî xerab kîjan bû? Çima?"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "verdades",
+      "indice": 45,
+      "original": "Heke piştî 100 salan ji donê hişyar bibî, pirsa yekem a te çi be?",
+      "propuesta": "Heke piştî ku 100 salan cemidî mayî şiyar bibî, pirsa yekem a te çi be?"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "verdades",
+      "indice": 46,
+      "original": "3 appên herî baş ên telefonê te kîjan in?",
+      "propuesta": "3 sepanên herî baş ên telefona te kîjan in?"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "verdades",
+      "indice": 47,
+      "original": "We cara dawî kengê masturbasyon kir?",
+      "propuesta": "Te cara dawî kengê masturbasyon kir?"
     }
   ],
   "siguiente": [
     "ios",
     "verdades",
-    0
+    50
   ]
 }
 <!-- AUDIT-END -->
