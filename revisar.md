@@ -135,6 +135,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           133
         ]
+      ],
+      "preferencias": [
+        [
+          0,
+          49
+        ]
       ]
     },
     "non_ios": {
@@ -3331,12 +3337,292 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 133,
       "original": "پَننِس ex سۭتۍ واپس گژھنُک ساروٕے زیادٕ chance کَس چھُ؟",
       "propuesta": "پَننِس پرانِس ساتھی سۭتۍ واپس گژھنُک ساروٕے زیادٕ امکان کَس چھُ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "preferencias",
+      "indice": 0,
+      "original": "3 ؤنتر ٹھنڈٕ آبَس سۭتۍ شاور یا اَگلہِ 3 آدمۍ یِمَن ژٕ محبت کَرِکھ تِم ژےٚ reject کَرَن؟",
+      "propuesta": "3 ؤنتر ٹھنڈٕ آبَس سۭتۍ شاور یا اَگلہِ 3 آدمۍ یِمَن ژٕ محبت کَرِکھ تِم ژےٚ رد کَرَن؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "preferencias",
+      "indice": 1,
+      "original": "public pool ہُنٛد آب چُن یا dustbin پٮ۪ٹھ نیرمُت croissant کھٮ۪ن؟",
+      "propuesta": "عوامی تالابُک آب چُن یا کوڑا دانَس پٮ۪ٹھ نیرمُت کروسان کھٮ۪ن؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "preferencias",
+      "indice": 2,
+      "original": "بالدار نافہٕ مَنٛز shot چُن یا دانٛد بغیر شخصَس زبردست kiss کرُن؟",
+      "propuesta": "بالدار نافہٕ مَنٛز شرابُک شاٹ چُن یا دانٛد بغیر شخصَس زِبان سۭتۍ چُمہٕ دِن؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "preferencias",
+      "indice": 3,
+      "original": "ہر چھینک پٮ۪ٹھ sex بدلُن یا baby تہٕ cupcake مَنٛز فرق کَرُن بند گژھُن؟",
+      "propuesta": "ہر چھینک پٮ۪ٹھ جنس بدلُن یا بچہٕ تہٕ کپ کیک مَنٛز فرق کَرُن بند گژھُن؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "preferencias",
+      "indice": 4,
+      "original": "صرف slide کٔرِتھ پَکُن یا صرف چار پادَن پٮ۪ٹھ پَکُن؟",
+      "propuesta": "صرف پھسلِتھ پَکُن یا صرف چار پادَن پٮ۪ٹھ پَکُن؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "preferencias",
+      "indice": 5,
+      "original": "اَکھ وُہُر porridge کھٮ۪ن یا 3 مہینٕ ہر دۄہ پَنُن نٔنۍ پادُن انگلی furniture سۭتۍ ٹکراوُن؟",
+      "propuesta": "اَکھ وُہُر دلیہٕ کھٮ۪ن یا 3 مہینٕ ہر دۄہ پَنُن نٔنۍ پادُن انگلی فرنیچر سۭتۍ ٹکراوُن؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "preferencias",
+      "indice": 6,
+      "original": "زندگی بھر صرف salad کھٮ۪ن یا صرف اَکھ لَٹہِ human flesh کھٮ۪ن؟",
+      "propuesta": "زندگی بھر صرف سلاد کھٮ۪ن یا صرف اَکھ لَٹہِ انسانُک ماس کھٮ۪ن؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "preferencias",
+      "indice": 7,
+      "original": "پَنُن pet کھٮ۪ن یا pet ژےٚ کھٮ۪ی؟",
+      "propuesta": "پَنُن پالِتھ تھوٚومُت جانور کھٮ۪ن یا سُہ ژےٚ کھٮ۪ی؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "preferencias",
+      "indice": 8,
+      "original": "اَمہِ شخص سۭتۍ روزُن یُس ہمیشہ بے سُرٕ گاوِ، یا اَمہِ شخص سۭتۍ یُس cooking پسند کَرِ مگر کھٮ۪نہٕ بہت خراب بناوِ؟",
+      "propuesta": "اَمہِ شخص سۭتۍ روزُن یُس ہمیشہ بے سُرٕ گاوِ، یا اَمہِ شخص سۭتۍ یُس کھٮ۪نہٕ پَکاوُن پسند کَرِ مگر کھٮ۪نہٕ بہت خراب بناوِ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "preferencias",
+      "indice": 9,
+      "original": "ہر لَٹہِ ییلہِ کانٛہہ پٔرژھِ «کَتھ گژھان چھُکھ؟» orgasm گژھُن، یا ہر لَٹہِ Shakira گانٕ لگِہ تہٕ پَننِس آپَس پٮ۪ٹھ vomit کرُن؟",
+      "propuesta": "ہر لَٹہِ ییلہِ کانٛہہ پٔرژھِ «کَتھ گژھان چھُکھ؟» جنسی عروج گژھُن، یا ہر لَٹہِ Shakira ہُنٛد گانٕ لگِہ تہٕ پَننِس آپَس پٮ۪ٹھ اُلٹی کرُن؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "preferencias",
+      "indice": 10,
+      "original": "یِہ سمجھُن زِ partner cheat کَران چھُ حالانکہ نہٕ کَران، یا واقعی cheat گژھُن مگر کَدہِ خبر نہٕ گژھُن؟",
+      "propuesta": "یِہ سمجھُن زِ ساتھی بے وفٲیی کَران چھُ حالانکہ نہٕ کَران، یا واقعی بے وفٲیی گژھُن مگر کَدہِ خبر نہٕ گژھُن؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "preferencias",
+      "indice": 11,
+      "original": "غلطی سۭتۍ ex سُنٛد پرٲنۍ photo like کرُن یا work WhatsApp group مَنٛز غلطی سۭتۍ nude سوزُن؟",
+      "propuesta": "غلطی سۭتۍ پرانِس ساتھی سٕنٛز پرٲنۍ فوٹو لائک کرُن یا نوکرِ ہِنٛدِ WhatsApp گروپَس مَنٛز غلطی سۭتۍ ننگُ فوٹو سوزُن؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "preferencias",
+      "indice": 12,
+      "original": "بے گھر آدمۍ دانٛدن سۭتۍ wax کرُن یا cocaine پٮ۪ٹھ gorilla ژےٚ پوری طاقتہٕ masturbation کَرِ؟",
+      "propuesta": "بے گھر آدمۍ دانٛدن سۭتۍ بال کَڈُن یا کوکینَکِس عادی گوریلا ژےٚ پوری طاقتہٕ مشت زنی کَرِ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "preferencias",
+      "indice": 13,
+      "original": "گاڑی ہٕنٛد trunk مَنٛز جاگرُن تہٕ پتہٕ نہٕ زِ کِتھ پٲٹھۍ آوُکھ، یا پنُن trunk کھولِتھ اندر کانٛہہ نیٖندر کَران لَبُن؟",
+      "propuesta": "گاڑی ہٕنٛدِ ڈِکِی مَنٛز جاگرُن تہٕ پتہٕ نہٕ زِ کِتھ پٲٹھۍ آوُکھ، یا پننِہ گاڑِ ہِنٛز ڈِکِی کھولِتھ اندر کانٛہہ نیٖندر کَران لَبُن؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "preferencias",
+      "indice": 15,
+      "original": "dominate کرُن یا submissive آسُن؟",
+      "propuesta": "قابو کَرُن یا فرمانبردار آسُن؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "preferencias",
+      "indice": 16,
+      "original": "صرف contact وجہہٕ سۭتۍ مِلمِتۍ high-paid job کَرُن تہٕ سارِے نفرت کَرَن، یا بچہٕ بچاونہٕ خٲطرٕ جان مارِتھ کام کَرُن مگر پیسہٕ تہٕ تعریف تقریباً نہٕ؟",
+      "propuesta": "صرف سفارشہٕ سۭتۍ مِلمِتۍ زیادٕ تنخواہ وٲلۍ نوکری کَرُن تہٕ سارِے نفرت کَرَن، یا افریقاہَس مَنٛز بچہٕ بچاونہٕ خٲطرٕ جان مارِتھ کام کَرُن مگر پیسہٕ تہٕ تعریف تقریباً نہٕ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "preferencias",
+      "indice": 17,
+      "original": "1 وُہُر constipation یا 1 وُہُر diarrhea؟",
+      "propuesta": "1 وُہُر قبض یا 1 وُہُر دست؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "preferencias",
+      "indice": 18,
+      "original": "World Cup final ہُنٛد آخری penalty miss کرُن یا نوکری کرُن یِتھ بچَن وَنُن پَیہِ زِ تِمُن favorite character واقعی چھُ نہٕ؟",
+      "propuesta": "عالمی کپ فائنلَک آخری پنالٹی ژھاڈُن یا نوکری کرُن یِتھ بچَن وَنُن پَیہِ زِ کرسمس بابا حقیقتَس مَنٛز تِہندۍ ماجہٕ باب چھِ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "preferencias",
+      "indice": 19,
+      "original": "ییلہِ یَس سۭتۍ یژھ sex کرُن ہیکُن، یا ییلہِ یُس یژھ خریٖد کَرُن ہیکُن؟",
+      "propuesta": "ییلہِ یَس سۭتۍ یژھ سیکس کرُن ہیکُن، یا ییلہِ یُس یژھ خریٖد کَرُن ہیکُن؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "preferencias",
+      "indice": 20,
+      "original": "زندگی بدلَن والی رقم زِیٖتُن یا best friend ژےٚ کھۄتہٕ 20 گُنہٕ زیادٕ زِیٖتِہ؟",
+      "propuesta": "₹16 لاکھ زِیٖتُن یا پَنُن ساروٕے قریبی دوست ₹3.2 کروڑ زِیٖتِہ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "preferencias",
+      "indice": 21,
+      "original": "lottery زِیٖتُن یا ساروٕے بٔڈ دشمن سُنٛد ساروٕے پیسہٕ ضائع کَرٲوُن؟",
+      "propuesta": "لاٹری زِیٖتُن یا ساروٕے بٔڈ دشمن سُنٛد سارُے پیسہٕ ضائع گژھُن؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "preferencias",
+      "indice": 22,
+      "original": "ہر orgasm پٮ۪ٹھ «Waka Waka» چیخُن یا ہر Shakira song پٮ۪ٹھ orgasm گژھُن؟",
+      "propuesta": "ہر جنسی عروج پٮ۪ٹھ «Waka Waka» چیخُن یا ہر Shakira ہٕنٛدِ گانَس پٮ۪ٹھ جنسی عروج گژھُن؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "preferencias",
+      "indice": 23,
+      "original": "Mickey Mouse ہِش آوازَس مَنٛز بات کرُن یا پَننہٕ ساری سوچ 50 ؤرۍ سگریٹ چَیِمِتۍ truck driver ہٕنٛز آوازَس مَنٛز بوزُن؟",
+      "propuesta": "Mickey Mouse ہِش آوازَس مَنٛز کتھ کرُن یا پَننہٕ سوچ 50 ؤرۍ عمرِ سگریٹ چاون وٲلِس ٹرک ڈرائیور سٕنٛز آوازَس مَنٛز بوزُن؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "preferencias",
+      "indice": 24,
+      "original": "school ہٕنٛد ساروٕے exam دوبارٕ دِن یا آخری study year گوڈٕ دۄہَس پٮ۪ٹھ پورٕ دوبارٕ کرُن؟",
+      "propuesta": "سکولَکۍ سارۍ امتحان دوبارٕ دِن یا وباہِ ہُنٛد قرنطینہٕ گوڈٕ پٮ۪ٹھ شروع کَرُن؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "preferencias",
+      "indice": 26,
+      "original": "ہر ہفتہٕ dentist یا ہر مہینٕ proctologist؟",
+      "propuesta": "ہر ہفتہٕ دانٛدن ہُنٛد ڈاکٹر یا ہر مہینٕ مقعدُک ڈاکٹر؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "preferencias",
+      "indice": 30,
+      "original": "ہر orgasm پٮ۪ٹھ رُن یا ہر لَٹہِ ییلہِ ژٕ رُوکھ orgasm گژھُن؟",
+      "propuesta": "ہر جنسی عروجَس پٮ۪ٹھ رُن یا ہر لَٹہِ ییلہِ ژٕ رُوکھ جنسی عروج گژھُن؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "preferencias",
+      "indice": 31,
+      "original": "50 bull یِم chihuahua ہٕنٛد size ہِش آسن تِمَن سۭتۍ fight، یا اَکھ chihuahua یُس bull ہٕنٛد size ہِش آسِہ؟",
+      "propuesta": "50 داند یِم چیہواہوا کُتہٕ ہٕنٛدِ قدِ ہِش آسن تِمَن سۭتۍ لڑُن، یا اَکھ چیہواہوا یُس داندَس برابر قدِ آسِہ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "preferencias",
+      "indice": 32,
+      "original": "آخری panda مارُن تہٕ کٲنٛسہِ خبر نہٕ، یا ہر دۄہ boss colleague ہٕنٛد برونٛہہ ژےٚ ذلیل کَرِ؟",
+      "propuesta": "آخری پانڈا مارُن تہٕ کٲنٛسہِ خبر نہٕ، یا ہر دۄہ افسر نوکری ساتھیُن برونٛہہ ژےٚ ذلیل کَرِ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "preferencias",
+      "indice": 33,
+      "original": "بوٚٹھ پٮ۪ٹھ urine نیرُن یا butt پٮ۪ٹھ کھٮ۪نہٕ؟",
+      "propuesta": "بوٚٹھ پٮ۪ٹھ پیشاب کرُن یا گاٹھ پٮ۪ٹھ کھٮ۪نہٕ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "preferencias",
+      "indice": 34,
+      "original": "انگور piss کرُن یا pineapple پاخانہٕ کرُن؟",
+      "propuesta": "انگور پیشابَس سۭتۍ کَڈُن یا انناس پاخانہٕ کرُن؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "preferencias",
+      "indice": 35,
+      "original": "ہر لَٹہِ ہنسِتھ پَننِس آپَس پٮ۪ٹھ piss کرُن یا ہر لَٹہِ ڈرِتھ پاخانہٕ کرُن؟",
+      "propuesta": "ہر لَٹہِ ہنسِتھ پَننِس آپَس پٮ۪ٹھ پیشاب کرُن یا ہر لَٹہِ ڈرِتھ پاخانہٕ کرُن؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "preferencias",
+      "indice": 37,
+      "original": "virgin مرُن یا مرنہٕ برونٛہہ دۄہ گوڈنِچ sex گژھُن تہٕ پتہٕ چَلُن زِ زندگی ضائع کٔر؟",
+      "propuesta": "کنوارٕ مرُن یا مرنہٕ برونٛہہ دۄہ گوڈنِچ سیکس گژھُن تہٕ پتہٕ چَلُن زِ زندگی ضائع کٔر؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "preferencias",
+      "indice": 39,
+      "original": "امیر زامُن تہٕ 50 ؤرۍ عمرِ سب ہارُن، یا غریب زامُن تہٕ 50 ؤرۍ عمرِ lottery زِیٖتُن؟",
+      "propuesta": "امیر زامُن تہٕ 50 ؤرۍ عمرِ سب ہارُن، یا غریب زامُن تہٕ 50 ؤرۍ عمرِ لاٹری زِیٖتُن؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "preferencias",
+      "indice": 40,
+      "original": "زندگی خٲطرٕ battery پَیہِ: 4 گھنٹہٕ charge، یا unlimited charge مگر 50 ؤرۍ عمرِ مرُن؟",
+      "propuesta": "زندگی خٲطرٕ بیٹری پَیہِ: 4 گھنٹہٕ چارج، یا لامحدود چارج مگر 50 ؤرۍ عمرِ مرُن؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "preferencias",
+      "indice": 41,
+      "original": "کَدہِ نہٕ نہاوُن یا کَدہِ نہٕ masturbation کرُن؟",
+      "propuesta": "کَدہِ نہٕ نہاوُن یا کَدہِ نہٕ مشت زنی کرُن؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "preferencias",
+      "indice": 44,
+      "original": "کۄہن کَدہِ نہٕ موڑِتھ ہیکُن یا ہر سلام خٲطرٕ Nazi salute کرُن؟",
+      "propuesta": "کۄہن کَدہِ نہٕ موڑِتھ ہیکُن یا ہر سلام خٲطرٕ نازی سلام کرُن؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "preferencias",
+      "indice": 46,
+      "original": "کَدہِ love مَنٛز نہٕ گژھُن یا taste ہُنٛد sense ختم گژھُن؟",
+      "propuesta": "کَدہِ عاشق نہٕ گژھُن یا ذائقُک حس ختم گژھُن؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "preferencias",
+      "indice": 47,
+      "original": "کَدہِ vacation نہٕ مِلُن یا ہر صُبح 1 گھنٹہٕ political speech بوزُن؟",
+      "propuesta": "کَدہِ چھٹی نہٕ مِلُن یا ہر صُبح 1 گھنٹہٕ سیاسی تقریر بوزُن؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "preferencias",
+      "indice": 48,
+      "original": "کَدہِ alcohol نہٕ چُن یا زندگی ہٕنٛد ہر job interview مَنٛز drunk پہنچُن؟",
+      "propuesta": "کَدہِ شراب نہٕ چُن یا زندگی ہٕنٛدِ ہر نوکری ہِنٛدِ انٹرویو مَنٛز نشہٕ حالتہٕ پہنچُن؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "preferencias",
+      "indice": 49,
+      "original": "ہر شاور پَتہٕ 3 گھنٹہٕ مَنٛز بوٚے شروع گژھُن، یا صرف public مَنٛز shower کرنہٕ ہیکُن؟",
+      "propuesta": "ہر شاور پَتہٕ 3 گھنٹہٕ مَنٛز بوٚے شروع گژھُن، یا صرف لوکَن برونٛہہ نہاونہٕ ہیکُن؟"
     }
   ],
   "siguiente": [
     "ios",
     "preferencias",
-    0
+    50
   ]
 }
 <!-- AUDIT-END -->
