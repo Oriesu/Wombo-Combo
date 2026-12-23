@@ -166,7 +166,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          179
+          251
         ]
       ]
     },
@@ -3224,12 +3224,250 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 173,
       "original": "Moto ya loboko na yo ya mobali apona elamba moko oyo okolongola",
       "propuesta": "Mosani oyo azali na droite na yo apona elamba moko oyo okolongola"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 180,
+      "original": "Telemá mpe mekola Cupidon azali kobwaka ba flèches na basani mibale oyo oponi. Basengeli kopesana kiss to komela ba gorgées 3",
+      "propuesta": "Telemá mpe mekola Cupidon azali kobwaka ba flèches na basani mibale oyo oponi. Basengeli kopesana lipwepwe"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 185,
+      "original": "Benga numéro ya hasard mpe senga pizza. Koba ata soki balobi ozangi numéro",
+      "propuesta": "Benga numéro moko ya hasard mpe senga pizza. Koba ata soki balobi ete obungi numéro"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 186,
+      "original": "Benga contact ya liboso oyo ebandi na M, longola Mama, mpe yembela ye 'Joyeux anniversaire'. Soki osali yango, pona mosani moko asilisa verre na ye",
+      "propuesta": "Benga contact ya liboso oyo ebandi na M, longola Mama, mpe yembela ye 'Joyeux anniversaire'. Soki osali yango, pona mosani moko ayemba nzembo mosusu"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 187,
+      "original": "Tondisa monoko na liquide moko; okoki komela to kobwaka nsɔi te tii tour na yo ekoya lisusu",
+      "propuesta": "Tondisa monoko na liquide moko; okoki komela to kobwaka nsɔi te tii ngala na yo ezonga"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 191,
+      "original": "Talana na miso na ---- mpe, moto na moto, boloba ba phrases ya rumba to ndombolo ya séduction. Moto ya liboso koseka to kozanga idée amela",
+      "propuesta": "Talana na miso na ---- mpe, na ngala na ngala, boloba bafraze na bino ya malamu koleka ya rumba to ndombolo ya séduction. Moto ya liboso koseka to kobunga abungi"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 192,
+      "original": "Talá likolo, tia carte na front mpe salá ete ekóma na monoko sans maboko. Soki ekweyi, mela",
+      "propuesta": "Talá likolo, tia carte na elongi ya likolo mpe salá ete ekóma na monoko kozanga kosalela maboko"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 198,
+      "original": "Lokola ozali allergique na alcool mpe lolemo na yo evimbi: jouer tour moko na lolemo libanda, to mela ba gorgées 5",
+      "propuesta": "Kanisa ete lolemo na yo ezangi mayoki. Sakana ngala moko na lolemo libanda"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 201,
+      "original": "Bina ndombolo très proche na mosani ya mopanzi na yo ya mobali",
+      "propuesta": "Bina ndombolo ya kosukola nzoto mpenza pene na mosani oyo azali na droite na yo"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 204,
+      "original": "Telemisa masoko secondes 30 mpo groupe epesa vote soki ozali na masoko kitoko. Soki te, mela ba gorgées 2; soki ee, mela 3",
+      "propuesta": "Bimisa masoko na yo secondes 30 mpo groupe epesa vote soki ozali na masoko ya kitoko mpenza"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 205,
+      "original": "Kota na quatre pattes mpe mela mai oyo mosani apesi yo na maboko na ye, to mela ba gorgées 5",
+      "propuesta": "Kita na maboko mpe na mabɔlɔngɔ mpe mekola mbwa oyo ezali komela mai"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 206,
+      "original": "Kota na quatre pattes mpe ganga lokola mbwa",
+      "propuesta": "Kita na maboko mpe na mabɔlɔngɔ mpe ganga lokola mbwa ya moke"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 208,
+      "original": "Tia verre likolo ya motó. Soki ekweyi liboso secondes 8, mela",
+      "propuesta": "Tia verre ya pamba likolo ya motó mpe bomba yango na équilibre secondes 8"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 209,
+      "original": "Tia sapato likolo ya motó tour moko. Soki ekweyi, mela ba gorgées 4",
+      "propuesta": "Tia sapato likolo ya motó ngala moko mpe meka ete ekweya te"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 210,
+      "original": "Salela moto oyo verre na ye ezali vide koleka boisson lokola barman",
+      "propuesta": "Bimisa idée ya milk-shake moko mpe lakisa yango na groupe lokola ozali serveur"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 213,
+      "original": "Longola elamba ya mosani mosusu sans kosalela maboko",
+      "propuesta": "Longola elamba ya mosani mosusu kozanga kosalela maboko"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 215,
+      "original": "Longola chemise na yo tour moko",
+      "propuesta": "Longola T-shirt na yo ngala moko"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 218,
+      "original": "Basani mosusu bakobeta yo ba tapes na motó ####; gorgée nyonso omeli elongoli tape moko",
+      "propuesta": "Senga groupe esala bilongi ya kosɛkisa ####. Meka koseka te"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 219,
+      "original": "Tondisa verre ya ---- ndenge olingi",
+      "propuesta": "Bongisela ---- verre moko ya mai mpe pesa ye yango lokola ozali na restaurant ya luxe"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 221,
+      "original": "Zala solidaire mpe sala ba défis ya mosani ya mwasi mpe ya mobali na yo mpo na bango",
+      "propuesta": "Salisa baninga: sala bamekano oyo ekómeli mosani oyo azali na gauche mpe mosani oyo azali na droite na yo na esika na bango"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 223,
+      "original": "Soki otiki basani mosusu batia photo nyonso oyo balingi na réseaux sociaux na yo, pesa ba gorgées 10; soki te, mela 2",
+      "propuesta": "Tika basani mosusu bapona photo moko na réseaux sociaux na yo mpe bakomela yango légende"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 224,
+      "original": "Soki malili ezali, longola elamba moko. Soki molunge ezali, longola mibale. Soki oboyi, mela ba gorgées 3",
+      "propuesta": "Soki malili ezali, longola elamba moko. Soki molunge ezali, longola mibale"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 225,
+      "original": "Soki lumière epeli, kufa yango; soki ekufi, pelisa yango. Tikala bongo tour moko",
+      "propuesta": "Soki pole epeli, boma yango; soki ekufi, pelisa yango. Tikala bongo ngala moko"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 230,
+      "original": "Simba biloko #### na tour oyo sans moko ekweya",
+      "propuesta": "Simba biloko #### na ngala oyo kozanga ete moko ekweya"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 231,
+      "original": "Loba mikolo ya poso na litoyi ya mosani ya mopanzi na yo ya mwasi na mongongo ya se mpe na ndenge sexy",
+      "propuesta": "Loba mikolo ya poso na litoyi ya mosani oyo azali na gauche na yo na mongongo ya se mpe na ndenge sexy"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 232,
+      "original": "Loba basanza ya mobu na litoyi ya mosani ya mopanzi na yo ya mobali na mongongo ya se mpe na ndenge sexy",
+      "propuesta": "Loba basanza ya mobu na litoyi ya mosani oyo azali na droite na yo na mongongo ya se mpe na ndenge sexy"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 234,
+      "original": "Zipa miso mpe kanisa boisson oyo mosani apesi yo. Zongela tii oyebi",
+      "propuesta": "Zipa miso mpe kanisa jus ya mbuma nini mosani apesi yo"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 235,
+      "original": "Zipa miso mpe kanisa nani azali mosani nyonso na kosimba elongi. Mela mpo na faute nyonso",
+      "propuesta": "Zipa miso mpe kanisa nani azali mosani mokomoko na kosimba elongi na ye"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 236,
+      "original": "Zongela mélodie ya nzembo oyo olingi kaka na son 'ka' epai ya voisin ya mopanzi na yo ya mobali. Soki ayebi, pesa ba gorgées 3; soki te, yo mela yango",
+      "propuesta": "Yemba mélodie ya nzembo oyo olingi kaka na son 'ka' epai ya mosani oyo azali na droite na yo. Soki ayebi yango, ngala ekómi ya ye mpo ayemba mélodie"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 237,
+      "original": "Silisa fraze nyonso na 'goro' tour moko. Soki obosani, mela",
+      "propuesta": "Silisa fraze nyonso na 'ndeko' ngala moko"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 239,
+      "original": "Ozali na ba essais 3 mpo na kobwaka eloko na verre ya mosani oyo azali mosika koleka. Soki okosi, mela ba gorgées 3",
+      "propuesta": "Ozali na ba essais 3 mpo na kobwaka eloko na verre ya pamba oyo ezali pembeni ya mosani oyo azali mosika koleka"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 240,
+      "original": "Ozali na tour moko mpo na kozwa ba photos ya mosani moko sans ayeba. Soki olongi, ye amela ba gorgées 2; soki akangi yo, yo omela",
+      "propuesta": "Ozali na ngala moko mpo na kozwa photo ya kosɛkisa elongo na mosani moko. Groupe ekokata soki photo esengeli na mbano"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 241,
+      "original": "Bwaka coin. Soki face ebimi, pesa mosani ya face na yo kiss",
+      "propuesta": "Bwaka pièce ya mbongo. Soki face ebimi, pesa mosani ya face na yo lipwepwe"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 244,
+      "original": "Zwa gorgée, kanga yango na monoko mpe yemba nzembo. Soki moto moko te ayebi nzembo, bwaka yango lokola nsɔi lisusu na verre na yo. Mbala ya nsima",
+      "propuesta": "Yemba mélodie ya nzembo moko kozanga kofungola mbɛbu. Basusu basengeli koyeba nzembo nini ezali"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 247,
+      "original": "Lalá na se; ---- asopa boisson na monoko na yo uta na hauteur ya ####0 cm",
+      "propuesta": "Lalá na se; ---- asengeli komeka kobwaka eloko ya pɛtɛɛ na récipient ya pamba uta na hauteur ya ####0 cm"
     }
   ],
   "siguiente": [
     "ios",
-    "retos",
-    180
+    "equipos",
+    0
   ]
 }
 <!-- AUDIT-END -->
