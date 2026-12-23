@@ -3419,3 +3419,8 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 
 - `ചുറ്റിക്കുക the കുപ്പി`, `I പ്രേമം നീ`, `ജന്മദിനംs`: intrusiones inglesas y plural inglés adherido. Sustituir por formulación natural, no por eliminación automática de todo préstamo.
 - `ഉത്തേജിപ്പിക്കുക ഓൺ`, `സ്വയംഭോഗം ചെയ്യുക ചെയ്യുക`, `കത്ത്-ന്` (cuando significa letra), `കണ്ണട` cuando el objeto es vaso y no gafas: calcos o selección semántica equivocada. Revisar por contexto; no marcar préstamos juveniles asentados ni nombres propios.
+
+### Mongol tradicional (`mn_CN`)
+
+- Detectar cirílico ajeno al bloque, incluidos enunciados completos, y transliteración fonética artificial como `ᠡᠡᠯᠵᠡᠡᠷ`, `ᠽᠦᠢᠯ`, `ᠤᠤᠬ`, `ᠰᠶᠡᠺᠰ`; contrastar con escritura tradicional genuina, no aplicar estos patrones al bloque cirílico.
+- Expresiones inglesas a revisar en contexto: `private account`, `follow request`, `accept`, `voice message`, `gallery`, `submissive`, `roleplay`, `browser history`, `dating app`, `notification`, `outfit`, `slow motion`, `surprise shot`, `group hug`, `clitoral suction toy`, `video call`, `trainer`, `padding`, `fake account`. No marcar como error marcas, siglas, nombres de obras o préstamos asentados.
