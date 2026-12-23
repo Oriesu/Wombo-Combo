@@ -151,7 +151,44 @@ No quedan dudas específicas documentadas que requieran una entrada independient
         ]
       ]
     },
-    "non_ios": {}
+    "non_ios": {
+      "rules": [
+        [
+          0,
+          32
+        ]
+      ],
+      "frikiQuestions": [
+        [
+          0,
+          22
+        ]
+      ],
+      "challenges123": [
+        [
+          0,
+          413
+        ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          133
+        ]
+      ],
+      "preferencias": [
+        [
+          0,
+          154
+        ]
+      ],
+      "verdades": [
+        [
+          0,
+          182
+        ]
+      ]
+    }
   },
   "cambios": [
     {
@@ -12333,11 +12370,5947 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 289,
       "original": "ịkpọ asị",
       "propuesta": "obi ọjọọ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "rules",
+      "indice": 0,
+      "original": "Site ugbu a, aha gị bụ 'Onye nzuzu'. Onye ọ bụla na-akpọghị gị aha ahụ ga-aṅụ sip 1 maka enweghị nkwanye ùgwù",
+      "propuesta": "Site ugbu a, aha gị bụ 'Onye nzuzu'. Onye ọ bụla na-akpọghị gị aha ahụ ga-aṅụ otu ntakịrị mmanya maka enweghị nkwanye ùgwù"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "rules",
+      "indice": 1,
+      "original": "Ugbu a ị bụ flirt master nke group. Kpee player ọ bụla anya mgbe ọ bụla ịchọrọ; onye ahụ ga-eji pickup line zaghachi gị. Ọ bụrụ na o meghị, ọ ga-aṅụ sip 1",
+      "propuesta": "Ị bụ onye ligide ndị ọzọ n’ụzọ ịhụnanya n’otu a. Kpee onye egwuregwu ọ bụla anya mgbe ọ bụla ịchọrọ; onye ahụ ga-eto gị. Ọ bụrụ na o meghị, ọ ga-aṅụ otu ntakịrị mmanya"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "rules",
+      "indice": 2,
+      "original": "Player ọ bụla họrọ otu okwu mkparị ka ọ bụrụ nickname ya. Unu niile ga-eji nickname ndị ahụ ruo mgbe game kwụsịrị",
+      "propuesta": "Onye egwuregwu ọ bụla họrọ otu okwu mkparị ka ọ bụrụ aha otutu ya. Unu niile ga-eji aha otutu ndị ahụ ruo mgbe egwuregwu gwụsịrị"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "rules",
+      "indice": 3,
+      "original": "Ugboro abụọ n’ime game, ị nwere ike ime ka player ọzọ ṅụọ n’ọnọdụ gị. Otu ugboro, ị ga-aṅụ n’ọnọdụ player ọzọ. Ọ bụrụ na game agwụ ma i mebeghị ya, ṅụọ drink gị niile otu mgbe",
+      "propuesta": "Ugboro abụọ n’ime egwuregwu, ị nwere ike ime ka onye egwuregwu ọzọ ṅụọ n’ọnọdụ gị. Otu ugboro, ị ga-aṅụ n’ọnọdụ onye ọzọ. Ọ bụrụ na egwuregwu agwụ ma i mebeghị ya, ṅụọ ihe ọṅụṅụ gị niile otu mgbe"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "rules",
+      "indice": 4,
+      "original": "N’ime rounds 3 na-abịa, a naghị ekwe ka ị tụgharịa mgbe mmadụ kpọrọ gị. Ọ bụrụ na ị tụgharịa, ṅụọ sip 1",
+      "propuesta": "N’agba atọ na-abịa, atụgharịla mgbe mmadụ kpọrọ gị. Ọ bụrụ na ị tụgharịa, ṅụọ otu ntakịrị mmanya"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "rules",
+      "indice": 5,
+      "original": "Maka agba abụọ ị ga-asụrịrị, na-ama ụma na-asụhie otu n'ime ụda siri ike n'asụsụ gị.",
+      "propuesta": "Maka agba abụọ, na-ama ụma na-asụhie otu n’ime ụda siri ike n’asụsụ gị."
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "rules",
+      "indice": 6,
+      "original": "Ruo mgbe game ga-agwụ, mgbe ọ bụla ị ṅụrụ, tinye sip 1 ọzọ. Mgbe ọ bụla i nyere mmadụ sips, mee ha okpukpu abụọ",
+      "propuesta": "Ruo mgbe egwuregwu ga-agwụ, mgbe ọ bụla ị ṅụrụ, tinye otu ntakịrị ọzọ. Mgbe ọ bụla i nyere mmadụ iwu ịṅụ ihe, mee ọnụ ọgụgụ ahụ okpukpu abụọ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "rules",
+      "indice": 7,
+      "original": "N’ime game a, onye ọ bụla na-eme soft wee switch gaa beer ga-aṅụ okpukpu abụọ",
+      "propuesta": "N’egwuregwu a, onye ọ bụla na-atụ ụjọ ma gbanwee gaa n’ịṅụ biya ga-aṅụ okpukpu abụọ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "rules",
+      "indice": 8,
+      "original": "Players ndị ọzọ ga-eyi gị uwe n’ụzọ kacha awkward na ridiculous ha nwere ike. Nọgide otu ahụ ruo mgbe game ga-agwụ",
+      "propuesta": "Ndị egwuregwu ndị ọzọ ga-eyi gị uwe n’ụzọ kacha eme ahụ erughị gị ala ma yie ihe ọchị. Nọgide otu ahụ ruo mgbe egwuregwu ga-agwụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "rules",
+      "indice": 9,
+      "original": "Họrọ elbows ma ọ bụ knees. A naghị ekwe ka ị gbajie nke ị họọrọ ruo mgbe game ga-agwụ",
+      "propuesta": "Họrọ ikpere aka ma ọ bụ ikpere ụkwụ. Ekwela ka nke ị họọrọ gbadaa ruo mgbe egwuregwu ga-agwụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "rules",
+      "indice": 10,
+      "original": "Họrọ otu ihe ka ọ bụrụ lucky charm gị. Ekwela ka ọ pụọ n’aka gị ruo mgbe game ga-agwụ",
+      "propuesta": "Họrọ otu ihe ka ọ bụrụ ihe na-ewetara gị chi ọma. Ekwela ka ọ pụọ n’aka gị ruo mgbe egwuregwu ga-agwụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "rules",
+      "indice": 11,
+      "original": "Họrọ otu okwu. A naghị ekwe ka onye ọ bụla kwuo ya ruo mgbe game ga-agwụ",
+      "propuesta": "Họrọ otu okwu. A naghị ekwe ka onye ọ bụla kwuo ya ruo mgbe egwuregwu ga-agwụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "rules",
+      "indice": 12,
+      "original": "Ị bụ Cupid: họrọ players abụọ ka ha bụrụ lovebirds. Mgbe otu n’ime ha ṅụrụ, nke ọzọ ga-aṅụkwa",
+      "propuesta": "Ị bụ Cupid: họrọ ndị egwuregwu abụọ ka ha bụrụ ndị hụrụ ibe ha n’anya. Mgbe otu n’ime ha ṅụrụ, nke ọzọ ga-aṅụkwa"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "rules",
+      "indice": 13,
+      "original": "Ị bụ official drunk nke group. Mgbe ọ bụla turn gị ruru, ṅụọ sip 1 ma nye onye ọzọ sip 1",
+      "propuesta": "Ị bụ onye aṅụrụma nke otu a. Mgbe ọ bụla oge gị ruru, ṅụọ otu ntakịrị mmanya ma nye onye ọzọ iwu ka ọ ṅụọ otu"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "rules",
+      "indice": 14,
+      "original": "Kpọọ oge ahụ n’olu dara ụda kwa nkeji 3 ruo mgbe group chefuru na ị kwesịrị ime ya ma ọ bụ ruo mgbe game ga-agwụ. Mgbe ọ bụla i chefuru, ṅụọ sip 1",
+      "propuesta": "Kpọọ oge n’olu dara ụda kwa nkeji atọ ruo mgbe ndị otu chefuru na ị kwesịrị ime ya ma ọ bụ ruo mgbe egwuregwu ga-agwụ. Mgbe ọ bụla i chefuru, ṅụọ otu ntakịrị mmanya"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "rules",
+      "indice": 15,
+      "original": "Tax office ewepụtala fee ọhụrụ: player ọ bụla yipụ otu uwe, ahapụkwa ya ruo mgbe game ga-agwụ",
+      "propuesta": "Ụlọ ọrụ ụtụ isi ewepụtala ụgwọ ọhụrụ: onye egwuregwu ọ bụla yipụ otu uwe, ahapụkwa ya ruo mgbe egwuregwu ga-agwụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "rules",
+      "indice": 16,
+      "original": "Ruo mgbe game ga-agwụ, onye ọ bụla chọrọ ịga toilet ga-ebu ụzọ mechaa drink ya",
+      "propuesta": "Ruo mgbe egwuregwu ga-agwụ, onye ọ bụla chọrọ ịga ụlọ mposi ga-ebu ụzọ mechaa ihe ọṅụṅụ ya"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "rules",
+      "indice": 17,
+      "original": "Players yi glasses anaghị aṅụ maka 'Drink' squares. Ha nwere ike inye players ndị ọzọ sips e nyere ha 😎",
+      "propuesta": "Ndị egwuregwu yi enyo anya anaghị aṅụ maka igbe «Ṅụọ». Ha nwere ike ikenye ndị egwuregwu ọzọ ihe ọṅụṅụ e kenyere ha 😎"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "rules",
+      "indice": 18,
+      "original": "N’ime rounds 2 na-abịa, player ọ bụla lere gị anya n’anya ga-aṅụ sip 1 maka obi ike ya",
+      "propuesta": "N’agba abụọ na-abịa, onye egwuregwu ọ bụla lere gị anya n’anya ga-aṅụ otu ntakịrị mmanya maka obi ike ya"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "rules",
+      "indice": 19,
+      "original": "Onye ọ bụla emetụla phone ya aka, ewezuga iji kpọọ Wombo Combo ma ọ bụ mee challenge. Onye mbụ metụrụ ya aka ga-aṅụ sips 3",
+      "propuesta": "Onye ọ bụla emetụla ekwentị ya aka, ewezuga iji gwuo Wombo Combo ma ọ bụ mee ihe ịma aka. Onye mbụ metụrụ ya aka ga-aṅụ ntakịrị ugboro atọ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "rules",
+      "indice": 20,
+      "original": "Ruo mgbe game ga-agwụ, ekwula 'Ee' ma ọ bụ 'Mba'. Onye ọ bụla kwuru otu n’ime okwu ndị ahụ ga-aṅụ sips 2",
+      "propuesta": "Ruo mgbe egwuregwu ga-agwụ, ekwula 'Ee' ma ọ bụ 'Mba'. Onye ọ bụla kwuru otu n’ime okwu ndị ahụ ga-aṅụ ntakịrị ugboro abụọ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "rules",
+      "indice": 21,
+      "original": "Enweghị ezumike n’abalị a: onye ọ bụla ṅụọ sips 3",
+      "propuesta": "Enweghị ezumike n’abalị a: onye ọ bụla ṅụọ ntakịrị ugboro atọ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "rules",
+      "indice": 22,
+      "original": "Ị gaghị eji otu akụkụ ahụ gị: mechie otu anya, ejikwala aka na ụkwụ dị n’otu akụkụ ahụ ruo mgbe game ga-agwụ",
+      "propuesta": "Ị gaghị eji otu akụkụ ahụ gị: kpuchie otu anya, ejikwala aka na ụkwụ dị n’otu akụkụ ahụ ruo mgbe egwuregwu ga-agwụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "rules",
+      "indice": 23,
+      "original": "Ka turn na-aga, player ọ bụla nye player ọ họọrọ sip 1",
+      "propuesta": "Ka oge onye ọ bụla ruru, ka onye egwuregwu họrọ onye ọzọ ọ ga-enye iwu ka ọ ṅụọ otu ntakịrị mmanya"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "rules",
+      "indice": 24,
+      "original": "Ọ bụrụ na weed dị na party n’abalị a, n’ime rounds 2 sip ọ bụla ga-abụ puff. Ọ bụrụ na weed adịghị, ma ọ bụ onye anaghị smoke, sips ya ga-abụ okpukpu abụọ ☺️",
+      "propuesta": "Ọ bụrụ na igbo dị n’oriri n’abalị a, n’agba abụọ na-abịa, ntakịrị mmanya ọ bụla ga-aghọ otu mmịpụta anwụrụ. Ọ bụrụ na igbo adịghị ma ọ bụ onye ahụ anaghị ese anwụrụ, ọ ga-aṅụ okpukpu abụọ ☺️"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "rules",
+      "indice": 25,
+      "original": "Ọ bụrụ na a mụrụ gị n’ọnwa nwere even number, ị gaghị eji otu aka ruo mgbe game ga-agwụ. Ma ọ bụghị ya, ị gaghị eji aka abụọ gị",
+      "propuesta": "Ọ bụrụ na a mụrụ gị n’ọnwa nke abụọ, nke anọ, nke isii, nke asatọ, nke iri ma ọ bụ nke iri na abụọ, ejila otu aka ruo mgbe egwuregwu ga-agwụ. Ma ọ bụghị ya, ejila aka abụọ gị"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "rules",
+      "indice": 26,
+      "original": "Kwadebe otu drink ma tinye ihe ọ bụla ịchọrọ n’ime glass. Ruo mgbe ọ ga-agwụ, onye ọ bụla ga-aṅụ n’otu glass ahụ",
+      "propuesta": "Kwadebe ihe ọṅụṅụ ma tinye ihe ọ bụla ịchọrọ n’ime iko. Ruo mgbe ọ ga-agwụ, onye ọ bụla ga-aṅụ n’otu iko ahụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "rules",
+      "indice": 27,
+      "original": "Naanị ala ka ị ga-ele n’ime otu round",
+      "propuesta": "Naanị ala ka ị ga-ele n’ime otu agba egwuregwu"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "rules",
+      "indice": 28,
+      "original": "A naghị ekwe ka ị tụgharịa mgbe mmadụ kpọrọ gị. Ọ bụrụ na ị tụgharịa, ṅụọ sip 1",
+      "propuesta": "Atụgharịla mgbe mmadụ kpọrọ gị. Ọ bụrụ na ị tụgharịa, ṅụọ otu ntakịrị mmanya"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "rules",
+      "indice": 29,
+      "original": "Mgbe ọ bụla mmadụ kwuru 'Turn onye ka ọ bụ?' ma ọ bụ 'Ọ bụ turn m?', ị ga-aṅụ",
+      "propuesta": "Mgbe ọ bụla mmadụ jụrụ 'Oge onye ka ọ bụ?' ma ọ bụ 'Ọ bụ oge m?', ị ga-aṅụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "rules",
+      "indice": 30,
+      "original": "Onye ọ bụla ga-ekwughachi okwu ikpeazụ n’ahịrịokwu. Ahịrịokwu. Mmejọ ọ bụla bụ sip 1. Otu. Kwụsị mgbe mmadụ mechara drink ya niile otu mgbe. Mgbe",
+      "propuesta": "Onye ọ bụla ga-ekwughachi okwu ikpeazụ n’ahịrịokwu. Ahịrịokwu. Mmejọ ọ bụla bụ otu ntakịrị mmanya. Mmanya. Kwụsị mgbe mmadụ mechara ihe ọṅụṅụ ya niile otu mgbe. Mgbe"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "rules",
+      "indice": 31,
+      "original": "Gị na player nọ n’ihu gị ga-eme challenges ibe unu",
+      "propuesta": "Gị na onye egwuregwu nọ n’ihu gị ga-eme ihe ịma aka nke unu abụọ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "rules",
+      "indice": 32,
+      "original": "Ugboro abụọ n’ime game, ị nwere ike ime ka player ọzọ mee challenge n’ọnọdụ gị. Otu ugboro, ị ga-eme challenge n’ọnọdụ player ọzọ. Ọ bụrụ na game agwụ ma i mebeghị ya, ha nwere ike ịbọ ọbọ n’ahụ gị",
+      "propuesta": "Ugboro abụọ n’ime egwuregwu, ị nwere ike ime ka onye egwuregwu ọzọ mee ihe ịma aka n’ọnọdụ gị. Otu ugboro, ị ga-eme ihe ịma aka n’ọnọdụ onye ọzọ. Ọ bụrụ na egwuregwu agwụ ma i mebeghị ya, ha nwere ike ịbọ ọbọ n’ahụ gị"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "frikiQuestions",
+      "indice": 0,
+      "original": "Unu na-atụgharị n’otu n’otu kpọọ anime",
+      "propuesta": "N’otu n’otu, onye ọ bụla kwuo aha ihe nkiri anime"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "frikiQuestions",
+      "indice": 1,
+      "original": "Unu na-atụgharị n’otu n’otu kpọọ music genres na styles ndị ewu ewu na Nigeria",
+      "propuesta": "N’otu n’otu, onye ọ bụla kwuo ụdị egwu ndị a ma ama na Naịjirịa"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "frikiQuestions",
+      "indice": 2,
+      "original": "Unu na-atụgharị n’otu n’otu kpọọ nri Naịjirịa ma ọ bụ street food",
+      "propuesta": "N’otu n’otu, onye ọ bụla kwuo aha nri Naịjirịa ma ọ bụ nri a na-ere n’okporo ụzọ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "frikiQuestions",
+      "indice": 3,
+      "original": "Unu na-atụgharị n’otu n’otu kpọọ dictators",
+      "propuesta": "N’otu n’otu, onye ọ bụla kwuo aha onye ọchịchị aka ike"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "frikiQuestions",
+      "indice": 4,
+      "original": "Unu na-atụgharị n’otu n’otu kpọọ ihe na-eme mmadụ mgbe ọ ṅụbigara mmanya ókè ma ọ bụ mgbe hangover jidere ya",
+      "propuesta": "N’otu n’otu, onye ọ bụla kwuo ihe na-eme mmadụ mgbe mmanya na-egbu ya ma ọ bụ mgbe isi na-afụ ya n’ihi mmanya ọ ṅụrụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "frikiQuestions",
+      "indice": 5,
+      "original": "Unu na-atụgharị n’otu n’otu kpọọ advertising slogans",
+      "propuesta": "N’otu n’otu, onye ọ bụla kwuo okwu mkpọsa ahịa a ma ama"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "frikiQuestions",
+      "indice": 6,
+      "original": "Unu na-atụgharị n’otu n’otu kpọọ ụdị nnụnụ",
+      "propuesta": "N’otu n’otu, onye ọ bụla kwuo aha ụdị nnụnụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "frikiQuestions",
+      "indice": 7,
+      "original": "Unu na-atụgharị n’otu n’otu kpọọ excuses e ji cancel night out",
+      "propuesta": "N’otu n’otu, onye ọ bụla kwuo ngọpụ a ga-eji ghara ịga oriri n’abalị"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "frikiQuestions",
+      "indice": 8,
+      "original": "Unu na-atụgharị n’otu n’otu kpọọ ahịrịokwu ama ama sitere na fim Nollywood",
+      "propuesta": "N’otu n’otu, onye ọ bụla kwuo ahịrịokwu ama ama sitere na fim Nollywood"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "frikiQuestions",
+      "indice": 9,
+      "original": "Unu na-atụgharị n’otu n’otu kpọọ footballers Naịjirịa a ma ama",
+      "propuesta": "N’otu n’otu, onye ọ bụla kwuo aha onye egwuregwu bọọlụ Naịjirịa a ma ama"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "frikiQuestions",
+      "indice": 10,
+      "original": "Unu na-atụgharị n’otu n’otu kpọọ musical instruments",
+      "propuesta": "N’otu n’otu, onye ọ bụla kwuo aha ngwa egwu"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "frikiQuestions",
+      "indice": 11,
+      "original": "Unu na-atụgharị n’otu n’otu kpọọ board games",
+      "propuesta": "N’otu n’otu, onye ọ bụla kwuo aha egwuregwu a na-egwu n’elu tebụl"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "frikiQuestions",
+      "indice": 12,
+      "original": "Unu na-atụgharị n’otu n’otu kpọọ alcohol brands unu maara",
+      "propuesta": "N’otu n’otu, onye ọ bụla kwuo aha akara mmanya na-egbu egbu unu maara"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "frikiQuestions",
+      "indice": 13,
+      "original": "Unu na-atụgharị n’otu n’otu kpọọ ihe a pụrụ iji mee ihe n’elu akwa",
+      "propuesta": "N’otu n’otu, onye ọ bụla kwuo ihe a pụrụ iji mee ihe n’elu akwa"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "frikiQuestions",
+      "indice": 14,
+      "original": "Unu na-atụgharị n’otu n’otu kpọọ asụsụ ndị a na-asụ na Nigeria",
+      "propuesta": "N’otu n’otu, onye ọ bụla kwuo aha asụsụ a na-asụ na Naịjirịa"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "frikiQuestions",
+      "indice": 15,
+      "original": "Unu na-atụgharị n’otu n’otu kpọọ mba n’usoro alphabet",
+      "propuesta": "N’otu n’otu, onye ọ bụla kwuo aha mba n’usoro mkpụrụedemede"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "frikiQuestions",
+      "indice": 16,
+      "original": "Unu na-atụgharị n’otu n’otu kpọọ characters na The Simpsons",
+      "propuesta": "N’otu n’otu, onye ọ bụla kwuo aha onye agwa na The Simpsons"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "frikiQuestions",
+      "indice": 17,
+      "original": "Unu na-atụgharị n’otu n’otu kpọọ Asian dishes a ma ama",
+      "propuesta": "N’otu n’otu, onye ọ bụla kwuo aha nri Asia a ma ama"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "frikiQuestions",
+      "indice": 18,
+      "original": "Unu na-atụgharị n’otu n’otu kpọọ Kama Sutra positions",
+      "propuesta": "N’otu n’otu, onye ọ bụla kwuo ụzọ e si edo ahụ mgbe a na-enwe mmekọahụ na Kama Sutra"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "frikiQuestions",
+      "indice": 19,
+      "original": "Unu na-atụgharị n’otu n’otu kpọọ video game series",
+      "propuesta": "Unu na-atụgharị n’otu n’otu kpọọ aha usoro egwuregwu vidio"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "frikiQuestions",
+      "indice": 20,
+      "original": "Unu na-atụgharị n’otu n’otu kpọọ ụzọ ndị ọzọ e si asị 'ṅụọ'. Common slang so",
+      "propuesta": "N’otu n’otu, onye ọ bụla kwuo ụzọ ọzọ e si asị ‘ṅụọ’. Okwu ndị mmadụ na-asụ kwa ụbọchị sokwa"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "frikiQuestions",
+      "indice": 21,
+      "original": "Unu na-atụgharị n’otu n’otu kpọọ superheroes",
+      "propuesta": "N’otu n’otu, onye ọ bụla kwuo aha dike nwere ike pụrụ iche"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "frikiQuestions",
+      "indice": 22,
+      "original": "Unu na-atụgharị n’otu n’otu kpọọ movie villains",
+      "propuesta": "N’otu n’otu, onye ọ bụla kwuo aha onye ọjọọ n’ihe nkiri"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 0,
+      "original": "Kwuo ajụjụ, okwu ma ọ bụ challenges ndị pụtara na turns 3 gara aga",
+      "propuesta": "Cheta ajụjụ, okwu ma ọ bụ ihe ịma aka pụtara n’oge ndị egwuregwu 3 gara aga"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 1,
+      "original": "Kpọọ activities 3 ị na-achọghị aka gị ime",
+      "propuesta": "Kpọọ ihe 3 ị pụrụ ime n’ejighị aka gị"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 2,
+      "original": "Kpọọ physical activities 3 ị nwere ike ime n’ime ụlọ gị",
+      "propuesta": "Kpọọ mmega ahụ 3 ị pụrụ ime n’ime ụlọ gị"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 4,
+      "original": "Kpọọ nri 3 ị ga-eji mee ka mood ahụ dị hot",
+      "propuesta": "Kpọọ nri 3 ị ga-eji kpalie agụụ mmekọahụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 5,
+      "original": "Kpọọ alternatives 3 maka Viagra",
+      "propuesta": "Kpọọ ihe 3 a pụrụ iji dochie Viagra"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 6,
+      "original": "Kpọọ ndị enyi 3 ị nwere ike iso lee porn",
+      "propuesta": "Kpọọ ndị enyi 3 unu pụrụ ile ihe nkiri mmekọahụ ọnụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 7,
+      "original": "Kpọọ anụmanụ 3 ị nwere ike imitate n’elu akwa. Imitate ha",
+      "propuesta": "Kpọọ anụmanụ 3 ị pụrụ iṅomi n’elu akwa. Ṅomie ha"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 8,
+      "original": "Kpọọ egwu ọjọọ 3 onye ọ bụla maara lyrics ya",
+      "propuesta": "Kpọọ egwu ọjọọ 3 onye ọ bụla maara okwu egwu ha"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 9,
+      "original": "Kpọọ celebrities 3 a ma ama maka nnukwu…",
+      "propuesta": "Kpọọ ndị ama ama 3 a maara maka nnukwu ihe ha nwere…"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 10,
+      "original": "Kpọọ obodo 3 ebe i meela sex",
+      "propuesta": "Kpọọ obodo 3 ebe i meela mmekọahụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 12,
+      "original": "Kpọọ ihe 3 ị kwesịghị iche banyere ha mgbe ị na-eme sex",
+      "propuesta": "Kpọọ ihe 3 ị kwesịghị iche banyere ha mgbe ị na-enwe mmekọahụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 15,
+      "original": "Kpọọ ihe funny 3 nwere ike ime gị na beauty salon",
+      "propuesta": "Kpọọ ihe ọchị 3 nwere ike ime gị n’ụlọ a na-edozi ntutu na ahụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 17,
+      "original": "Kpọọ ihe 3 dị fake karịa free-phone giveaway na Instagram",
+      "propuesta": "Kpọọ ihe ụgha 3 karịrị asọmpi ịnata ekwentị n’efu na Instagram"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 18,
+      "original": "Kpọọ obere ihe 3 ka na-eme gị wow",
+      "propuesta": "Kpọọ obere ihe 3 ka na-eju gị anya"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 19,
+      "original": "Kwuo ihe 3 kpatara single life ji ka mma",
+      "propuesta": "Kwuo ihe 3 kpatara ndụ onye na-enweghị onye ọ hụrụ n’anya ji ka mma"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 22,
+      "original": "Kpọọ ihe 3 i kwesịrị inye chance ma i nyeghị",
+      "propuesta": "Kpọọ ihe 3 i kwesịrị ịnwale n’oge gara aga ma i nwaleghị"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 23,
+      "original": "Kpọọ ihe 3 ị ga-azụta na sex shop",
+      "propuesta": "Kpọọ ihe 3 ị ga-azụta n’ụlọ ahịa ihe eji enwe mmekọahụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 24,
+      "original": "Kpọọ ihe 3 ị kpọrọ asị mgbe ị bụ nwata ma ugbu a ị hụrụ ha n’anya",
+      "propuesta": "Kpọọ ihe 3 na-asọ gị oyi mgbe ị bụ nwata ma ugbu a ị hụrụ ha n’anya"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 25,
+      "original": "Kwuo ihe 3 ị ga-ekwu mgbe ị gara down ma ihe ahụ na-esi ka azụ",
+      "propuesta": "Kwuo ihe 3 ị ga-ekwu mgbe i rutere n’akụkụ amụ ma ọ bụ ikpu mmadụ iji ọnụ mee mmekọahụ, ma ebe ahụ na-esi isi azụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 26,
+      "original": "Kwuo ihe 3 ị ga-ekwu mgbe size ahụ disappoint gị",
+      "propuesta": "Kwuo ihe 3 ị ga-ekwu mgbe nha ya na-emechu gị ihu"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 27,
+      "original": "Kwuo ihe 3 ị ga-ekwu mgbe i tetara na hangover",
+      "propuesta": "Kwuo ihe 3 ị ga-ekwu mgbe i tetara, isi na-afụ gị n’ihi mmanya ị ṅụrụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 28,
+      "original": "Kwuo ihe 3 ị ga-ekwu ma mmadụ banye wrong hole",
+      "propuesta": "Kwuo ihe 3 ị ga-ekwu ma onye gị na ya na-enwe mmekọahụ banye n’oghere na-ezighi ezi"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 29,
+      "original": "Kpọọ ihe 3 siri ike ịbanye na first try",
+      "propuesta": "Kpọọ ihe 3 siri ike itinye na mbọ mbụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 32,
+      "original": "Kpọọ ihe 3 ị ga-eme ma i ṅụọla Viagra nke ukwuu, date gị wee cancel",
+      "propuesta": "Kpọọ ihe 3 ị ga-eme ma i ṅụọla Viagra nke ukwuu, onye ị na ya nwere oge ị ga-ezute wee kagbuo ya"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 33,
+      "original": "Kpọọ ihe 3 ị kwesịghị ime n’oge religious service",
+      "propuesta": "Kpọọ ihe 3 ị pụrụ ime n’ụlọ ụka e wezụga ikpe ekpere"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 35,
+      "original": "Kpọọ ihe 3 ị ga-eme n’ime porn movie nke gị",
+      "propuesta": "Kpọọ ihe 3 ị ga-eme n’ihe nkiri mmekọahụ nke gị"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 36,
+      "original": "Kpọọ ihe 3 i gbajiri mgbe ị na-eme sex",
+      "propuesta": "Kpọọ ihe 3 i gbajiri mgbe ị na-enwe mmekọahụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 37,
+      "original": "Kwuo ihe 3 ị ga-agwa cat gị ma ọ hụ gị ka ị na-masturbate",
+      "propuesta": "Kwuo ihe 3 ị ga-agwa nwamba gị ma ọ hụ gị ka ị na-egbo onwe gị agụụ mmekọahụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 38,
+      "original": "Kpọọ gifts 3 ị ga-enye onye ị na-date",
+      "propuesta": "Kpọọ onyinye 3 ị ga-enye onye gị na ya na-akpa"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 39,
+      "original": "Kpọọ ihe 3 ị kwesịghị ikwu n’oge threesome",
+      "propuesta": "Kpọọ ihe 3 ị kwesịghị ikwu mgbe mmadụ atọ na-enwe mmekọahụ ọnụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 41,
+      "original": "Kpọọ ihe 3 ị gaghị agwa partner gị mgbe ị na-eme sex",
+      "propuesta": "Kpọọ ihe 3 ị gaghị agwa onye gị na ya na-akpa mgbe unu na-enwe mmekọahụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 42,
+      "original": "Kpọọ ihe 3 ị gaghị enwe ike ime ma lights agbanyụọ",
+      "propuesta": "Kpọọ ihe 3 ị gaghị enwe ike ime ma agbanyụọ ọkụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 43,
+      "original": "Kpọọ ihe 3 nwere ike iziga gị prison",
+      "propuesta": "Kpọọ ihe 3 nwere ike iziga gị n’ụlọ mkpọrọ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 44,
+      "original": "Kpọọ ihe 3 ị na-akwadebe tupu ịga date",
+      "propuesta": "Kpọọ ihe 3 ị na-akwadebe tupu gị na onye ị hụrụ n’anya ezute"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 45,
+      "original": "Kpọọ ihe 3 ị nwere ike zoo n’ime anus gị",
+      "propuesta": "Kpọọ ihe 3 ị nwere ike zoo n’ime oghere ike gị"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 46,
+      "original": "Kpọọ ihe 3 nwere ike ime n’ime dark room nke nightclub",
+      "propuesta": "Kpọọ ihe 3 nwere ike ime n’ụlọ gbara ọchịchịrị n’ebe a na-agba egwu n’abalị"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 47,
+      "original": "Kpọọ ihe 3 nwere ike ime mgbe unu na-eji Ouija board",
+      "propuesta": "Kpọọ ihe 3 nwere ike ime mgbe unu na-eji mbadamba Ouija"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 49,
+      "original": "Kpọọ ihe 3 nwere ike ịga wrong mgbe unu na-eme sex on all fours",
+      "propuesta": "Kpọọ ihe 3 nwere ike ịga nke ọmaghị mgbe unu na-enwe mmekọahụ n’aka na ikpere"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 50,
+      "original": "Kpọọ ihe 3 nwere ike ịga wrong n’oge facial cumshot",
+      "propuesta": "Kpọọ ihe 3 nwere ike ịga nke ọmaghị mgbe mmiri nwoke na-awụ n’ihu mmadụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 51,
+      "original": "Kpọọ ihe 3 nwere ike ịga wrong n’oge livestream gbasara sexual fantasies",
+      "propuesta": "Kpọọ ihe 3 nwere ike ịga nke ọmaghị mgbe a na-agbasa ozi ozugbo banyere echiche mmekọahụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 52,
+      "original": "Kpọọ ihe 3 ị nwere ike ịhụ na toilet nke nightclub",
+      "propuesta": "Kpọọ ihe 3 ị pụrụ ịhụ n’ụlọ mposi nke ebe a na-agba egwu n’abalị"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 53,
+      "original": "Kpọọ ụzọ 3 ị ga-eji compensate micropenis",
+      "propuesta": "Kpọọ ụzọ 3 ị pụrụ isi kwụọ ụgwọ na amụ gị pere mpe nke ukwuu"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 55,
+      "original": "Kpọọ ihe 3 a pụrụ ịpịa ma ọ bụ squeeze",
+      "propuesta": "Kpọọ ihe 3 a pụrụ ịpịkọta"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 57,
+      "original": "Kpọọ ihe 3 bụ naanị show-off",
+      "propuesta": "Kpọọ ihe 3 mmadụ na-eme naanị iji gosi onwe ya"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 58,
+      "original": "Kpọọ ihe 3 ị ga-enwe n’obi ma nne gị na best friend gị emee sex",
+      "propuesta": "Kpọọ mmetụta 3 ị ga-enwe ma nne gị na ezigbo enyi gị nwee mmekọahụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 60,
+      "original": "Kpọọ ihe 3 nwere ike ime ka ị jụọ onwe gị gbasara sexuality gị",
+      "propuesta": "Kpọọ ihe 3 nwere ike ime ka ị jụọ onwe gị ụdị onye agụụ mmekọahụ na-adọrọ gị n’ebe ọ nọ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 61,
+      "original": "Kpọọ ihe 3 na-eme ka ahụ gị gbaa jijiji",
+      "propuesta": "Kpọọ ihe 3 na-eme ka ajị ahụ gị kwụrụ ọtọ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 65,
+      "original": "Kpọọ ihe 3 ruru unyi dịka toilet nke nightclub",
+      "propuesta": "Kpọọ ihe 3 ruru unyi dịka ụlọ mposi nke ebe a na-agba egwu n’abalị"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 66,
+      "original": "Kpọọ mmejọ 3 i meela n’ihe gbasara love",
+      "propuesta": "Kpọọ mmejọ 3 i meela n’ihe gbasara ịhụnanya"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 67,
+      "original": "Kwuo excuses 3 maka ihe kpatara ị zaghachighị WhatsApp message ikpeazụ",
+      "propuesta": "Kwuo ngọpụ 3 maka ihe kpatara ị zaghị ozi WhatsApp ikpeazụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 68,
+      "original": "Kwuo excuses 3 ga-eme ka oral sex ghara ịgụ dị ka cheating",
+      "propuesta": "Kwuo ngọpụ 3 dị mma iji kwado na iji ọnụ nwee mmekọahụ abụghị ịghọgbu onye gị na ya na-akpa"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 69,
+      "original": "Kwuo explanations 3 ị ga-enye ma mmadụ hụ gị ka ị na-masturbate",
+      "propuesta": "Kwuo nkọwa 3 ị ga-enye ma mmadụ hụ gị ka ị na-egbo onwe gị agụụ mmekọahụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 70,
+      "original": "Kpọọ ụzọ 3 ị ga-esi kwuo na shit na-akpọ gị nke ukwuu",
+      "propuesta": "Kpọọ ụzọ 3 ị ga-esi kwuo na ị na-achọsi ike ịga nsị"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 71,
+      "original": "Kpọọ sexual fetishes 3",
+      "propuesta": "Kpọọ ihe 3 pụrụ iche na-akpali agụụ mmekọahụ mmadụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 72,
+      "original": "Kpọọ ụzọ 3 ị ga-esi mebie wedding gị",
+      "propuesta": "Kpọọ ụzọ 3 ị ga-esi mebie emume agbamakwụkwọ gị"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 73,
+      "original": "Kpọọ ụzọ 3 ị ga-esi nweta free drinks na party ma ọ bụ hangout",
+      "propuesta": "Kpọọ ụzọ 3 ị ga-esi nweta mmanya n’efu n’oriri"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 74,
+      "original": "Kpọọ ụzọ 3 ị ga-esi kpatara traffic jam dị 100 km ogologo",
+      "propuesta": "Kpọọ ụzọ 3 ị ga-esi kpatara mkpọchi ụgbọala dị 100 km n’okporo ụzọ ukwu"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 77,
+      "original": "Kpọọ ụzọ 3 ị ga-esi gwa mmadụ na zip ya meghere",
+      "propuesta": "Kpọọ ụzọ 3 ị ga-esi gwa mmadụ na zipa uwe ogologo ọkpa ya ghe oghe"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 78,
+      "original": "Kpọọ ụzọ 3 ị ga-esi hapụ mark n’ahụ ex gị",
+      "propuesta": "Kpọọ ụzọ 3 ị ga-esi hapụ akara n’ahụ onye gị na ya kpaburu"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 79,
+      "original": "Kpọọ ụzọ 3 ị ga-esi gbasaa anus gị",
+      "propuesta": "Kpọọ ụzọ 3 ị ga-esi gbasaa oghere ike gị"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 81,
+      "original": "Kpọọ ụzọ 3 ị ga-esi zoo fart",
+      "propuesta": "Kpọọ ụzọ 3 ị ga-esi zoo na ị gbara ike"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 82,
+      "original": "Kpọọ ụzọ 3 ị ga-esi gbapụ prison",
+      "propuesta": "Kpọọ ụzọ 3 ị ga-esi gbapụ n’ụlọ mkpọrọ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 83,
+      "original": "Kpọọ ụzọ 3 ị ga-esi mee ka accident yiri nke mere n’ezie",
+      "propuesta": "Kpọọ ụzọ 3 ị ga-esi mee ka ihe mberede yiri nke mere n’ezie"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 84,
+      "original": "Kpọọ ụzọ 3 ị ga-esi mee ka last-night hookup pụọ n’ụlọ gị",
+      "propuesta": "Kpọọ ụzọ 3 ị ga-esi mee ka onye gị na ya nọ n’abalị ụnyaahụ pụọ n’ụlọ gị"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 85,
+      "original": "Kpọọ ụzọ 3 ị ga-esi bụrụ viral",
+      "propuesta": "Kpọọ ụzọ 3 ị ga-esi mee ka ozi gị gbasaa ngwa ngwa n’ịntanetị"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 86,
+      "original": "Kpọọ ụzọ 3 ị ga-esi buru drugs n’enweghị onye na-achọpụta",
+      "propuesta": "Kpọọ ụzọ 3 ị ga-esi buru ọgwụ ọjọọ n’enweghị onye na-achọpụta"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 87,
+      "original": "Kpọọ ụzọ 3 ị ga-esi mata virgin nọ na party",
+      "propuesta": "Kpọọ ụzọ 3 ị ga-esi mata onye na-enwebeghị mmekọahụ nọ n’oriri"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 88,
+      "original": "Kpọọ ụzọ 3 ị ga-esi zoo alcohol banye nightclub",
+      "propuesta": "Kpọọ ụzọ 3 ị ga-esi zoo mmanya na-egbu egbu banye n’ebe a na-agba egwu n’abalị"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 89,
+      "original": "Kpọọ ụzọ 3 ị ga-esi zoo hickey",
+      "propuesta": "Kpọọ ụzọ 3 ị ga-esi zoo akara nsusu ọnụ n’olu gị"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 90,
+      "original": "Kpọọ ihe 3 nwere ike ịga wrong ma i transfer ego gaa wrong account",
+      "propuesta": "Kpọọ ụzọ 3 ị ga-esi kwụọ ụgwọ ma ị nweghị kaadị ma ọ bụ ego nkịtị"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 91,
+      "original": "Kpọọ ụzọ 3 mmadụ nwere ike isi tufuo virginity ya",
+      "propuesta": "Kpọọ ụzọ 3 mmadụ nwere ike isi nwee mmekọahụ nke mbụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 92,
+      "original": "Kpọọ ụzọ 3 ị ga-esi mata onye dị far right",
+      "propuesta": "Kpọọ ụzọ 3 ị ga-esi mata onye kwenyere n’echiche ndọrọ ndọrọ ọchịchị aka nri gabigara ókè"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 93,
+      "original": "Kpọọ ụzọ 3 ị ga-esi mata fuckboy ma ọ bụ player",
+      "propuesta": "Kpọọ ụzọ 3 ị ga-esi mata nwoke na-eme ka ọ hụrụ mmadụ n’anya naanị ka ha nwee mmekọahụ, ma ọ bụ onye na-akpa ọtụtụ ụmụ nwanyị"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 94,
+      "original": "Kpọọ ụzọ 3 ị ga-esi zuo ihe na supermarket",
+      "propuesta": "Kpọọ ụzọ 3 ị ga-esi zuo ihe n’ụlọ ahịa ukwu"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 95,
+      "original": "Kpọọ signs 3 na-egosi na ọ gara deep nke ukwuu",
+      "propuesta": "Kpọọ akara 3 na-egosi na ọ banyere n’ime nke ukwuu"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 96,
+      "original": "Kpọọ ụzọ 3 ị ga-esi kpuchie hole dị na windscreen",
+      "propuesta": "Kpọọ ụzọ 3 ị ga-esi kpuchie oghere dị n’enyo ihu ụgbọala"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 97,
+      "original": "Kwuo ahịrịokwu 3 bartender nwere ike ikwu mgbe ọ na-enye beer",
+      "propuesta": "Kwuo ahịrịokwu 3 onye na-achọ ịdọta ịhụnanya mmadụ na-ekwukarị"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 98,
+      "original": "Kwuo ahịrịokwu 3 ga-eme gị obi ụtọ dịka ịnụ 'Ọ bụ free!'",
+      "propuesta": "Kwuo ahịrịokwu 3 ga-eme gị obi ụtọ dịka ịnụ ‘Nke a bụ n’efu!’"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 99,
+      "original": "Kwuo ahịrịokwu 3 na-arụ ọrụ ma na job interview ma na sex-toy party",
+      "propuesta": "Kwuo ahịrịokwu 3 ị pụrụ ikwu ma n’ajụjụ ọnụ maka inweta ọrụ ma n’oriri ebe a na-egosi ihe egwuregwu mmekọahụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 100,
+      "original": "Kpọọ disadvantages 3 nke ime sex n’ime car",
+      "propuesta": "Kpọọ ọghọm 3 nke inwe mmekọahụ n’ime ụgbọala"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 101,
+      "original": "Kpọọ liquids 3 ị nwere ike ịsa ahụ n’ime ha",
+      "propuesta": "Kpọọ mmiri dị iche iche 3 ị nwere ike ịsa ahụ n’ime ha"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 102,
+      "original": "Kpọọ crazy things 3 ị ga-eme iji nweta sex",
+      "propuesta": "Kpọọ ihe ara 3 ị ga-eme ka i nwee mmekọahụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 103,
+      "original": "Kpọọ ebe 3 ị ga-ezo condoms ka nne gị ghara ịhụ ha",
+      "propuesta": "Kpọọ ebe 3 ị ga-ezo kondọm ka nne gị ghara ịhụ ha"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 104,
+      "original": "Kpọọ ebe 3 i vomitela",
+      "propuesta": "Kpọọ ebe 3 i gbọrọ agbọ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 105,
+      "original": "Kpọọ ebe 3 ị na-atụ anya itinye private parts gị n’abalị a",
+      "propuesta": "Kpọọ ebe 3 ị ga-etinye amụ gị n’abalị a"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 106,
+      "original": "Kpọọ ebe weird 3 mmadụ nwere ike masturbate",
+      "propuesta": "Kpọọ ebe 3 pụrụ iche mmadụ nwere ike igbo onwe ya agụụ mmekọahụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 107,
+      "original": "Kpọọ ụzọ 3 e si enye blowjob",
+      "propuesta": "Kpọọ ụzọ 3 e si eji ọnụ aṅụ amụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 108,
+      "original": "Kpọọ ụzọ 3 ị ga-esi handle morning wood",
+      "propuesta": "Kpọọ ụzọ 3 ị ga-esi mee ihe gbasara amụ gị guzoro ọtọ mgbe i tetara"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 109,
+      "original": "Kpọọ annoying habits 3 teachers na-emekarị",
+      "propuesta": "Kpọọ omume 3 ndị nkuzi na-emekarị nke na-ewe gị iwe"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 110,
+      "original": "Kpọọ amazing things 3 ị hụla",
+      "propuesta": "Kpọọ ihe ịtụnanya 3 ị hụla"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 112,
+      "original": "Kpọọ moments 3 dị mma n’ime toilet",
+      "propuesta": "Kpọọ oge 3 obi dị gị ụtọ n’ime ụlọ mposi"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 113,
+      "original": "Kpọọ moments 3 ka mma ị kee ntutu gị",
+      "propuesta": "Kpọọ oge 3 ka mma ị kee ntutu gị"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 114,
+      "original": "Kpọọ moments 3 ị ga-eti mkpu 'Nigeria forever!' ma ọ bụ patriotic phrase yiri ya",
+      "propuesta": "Kpọọ oge 3 ị ga-eti mkpu ‘Naịjirịa dịrị ndụ!’ ma ọ bụ okwu yiri ya"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 115,
+      "original": "Kpọọ ugboro 3 i mere ka date gị kwụọ bill",
+      "propuesta": "Kpọọ ugboro 3 i kwere ka onye gị na ya zutere kwụọ ụgwọ ihe unu riri"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 116,
+      "original": "Kpọọ moments 3 ị gaghị akpọ wrong name",
+      "propuesta": "Kpọọ oge 3 ị gaghị akpọ aha na-ezighi ezi"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 117,
+      "original": "Kpọọ moments 3 zuru oke maka masturbation",
+      "propuesta": "Kpọọ oge 3 kacha mma iji gboo onwe gị agụụ mmekọahụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 118,
+      "original": "Kpọọ moments 3 dị mma ị ga-eji were naked photo nke onwe gị",
+      "propuesta": "Kpọọ oge 3 dị mma iji see foto onwe gị n’agba ọtọ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 120,
+      "original": "Kwuo ihe 3 kpatara ị ga-eji rachaa mkpịsị aka gị",
+      "propuesta": "Kwuo ihe 3 kpatara ị ga-eji aṅụ mkpịsị aka gị"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 121,
+      "original": "Kwuo ihe 3 kpatara ị ga-eji gagharịa nightclub na-achọ hookup",
+      "propuesta": "Kwuo ihe 3 kpatara ị ga-eji gagharịa ebe a na-agba egwu n’abalị na-achọ onye gị na ya ga-enwe mmekọahụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 122,
+      "original": "Kwuo ihe 3 kpatara ị ga-eji gba ọtọ na museum",
+      "propuesta": "Kwuo ihe 3 kpatara ị ga-eji gba ọtọ n’ụlọ ngosi ihe ochie"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 123,
+      "original": "Kwuo ihe 3 kpatara ị ga-eji ṅụọ bleach",
+      "propuesta": "Kwuo ihe 3 kpatara ị ga-eji ṅụọ mmiri ọgwụ e ji eme ka uwe chaa ọcha"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 124,
+      "original": "Kwuo ihe 3 kpatara ị ga-eji soro nne nne gị mee orgy",
+      "propuesta": "Kwuo ihe 3 kpatara gị na nne nne gị ga-eji sonyere ndị ọzọ nwee mmekọahụ ọnụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 125,
+      "original": "Kwuo ihe 3 kpatara ị ga-eji gaa TV game show",
+      "propuesta": "Kwuo ihe 3 kpatara ị ga-eji sonyere asọmpi telivishọn"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 126,
+      "original": "Kwuo ihe 3 kpatara ị ga-eji gaa dating show",
+      "propuesta": "Kwuo ihe 3 kpatara ị ga-eji gaa mmemme telivishọn a na-achọ onye ịhụnanya"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 128,
+      "original": "Kwuo ihe 3 nwere ike ime ka ị nwee hemorrhoids",
+      "propuesta": "Kwuo ihe 3 nwere ike ime ka akpụ bilie n’oghere ike gị"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 129,
+      "original": "Kwuo ihe 3 kpatara ị ga-eji gaa date na nwoke dị afọ 85",
+      "propuesta": "Kwuo ihe 3 kpatara gị na nwoke dị afọ 85 ga-eji nwee nzute ịhụnanya"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 130,
+      "original": "Kwuo ihe 3 nwere ike ime ka ị nweta erection na funeral home",
+      "propuesta": "Kwuo ihe 3 nwere ike ime ka amụ gị guzo ọtọ n’ụlọ olili ozu"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 131,
+      "original": "Kpọọ ihe 3 ị nwere ike itinye n’ime plumber's crack",
+      "propuesta": "Kpọọ ihe 3 ị nwere ike itinye n’etiti ike onye na-arụ paịpụ mmiri mgbe uwe ogologo ọkpa ya gbadara"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 132,
+      "original": "Kpọọ ihe 3 ị ga-achọ iji mgbe ị na-eme sex",
+      "propuesta": "Kpọọ ihe 3 ị ga-achọ iji mgbe ị na-enwe mmekọahụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 135,
+      "original": "Kpọọ mmadụ 3 ị ga-eji mee porn movie",
+      "propuesta": "Kpọọ mmadụ 3 gị na ha ga-esekọ ihe nkiri mmekọahụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 136,
+      "original": "Kpọọ mmadụ 3 kwesịrị ịgbanwe hairstyle ha kpamkpam",
+      "propuesta": "Kpọọ mmadụ 3 chọrọ ka a kụọ ha ntutu ọhụrụ n’isi nke ukwuu"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 137,
+      "original": "Kpọọ dishes 3 ị na-esikarị ma Gordon Ramsay ga-atụpụ",
+      "propuesta": "Kpọọ nri 3 ị na-esikarị ma Gordon Ramsay ga-agbụpụ n’ọnụ ya"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 139,
+      "original": "Kpọọ offers 3 ị ga-aza 'ee' ozugbo",
+      "propuesta": "Kpọọ onyinye 3 ị ga-aza ‘ee’ ozugbo"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 140,
+      "original": "Kpọọ survival challenges 3 ị ga-emeri",
+      "propuesta": "Kpọọ ihe ịma aka 3 maka ịlanarị nke ị ga-emeri"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 141,
+      "original": "Kpọọ ihe 3 jọgburu dịka ị shit ma chọpụta na toilet paper adịghị",
+      "propuesta": "Kpọọ ihe 3 jọgburu dịka ị ga nsị chọpụta na akwụkwọ mposi adịghị"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 142,
+      "original": "Kwuo ihe 3 kpatara ị ga-eji shit n’aka gị",
+      "propuesta": "Kwuo ihe 3 kpatara ị ga-eji gaa nsị n’aka gị"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 143,
+      "original": "Kwuo ihe 3 kpatara ị ga-eji gaa family gathering yi naanị thong",
+      "propuesta": "Kwuo ihe 3 kpatara ị ga-eji gaa nnọkọ ezinụlọ yi naanị uwe ime nke eriri ya na-agafe n’etiti ike"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 144,
+      "original": "Kwuo ihe 3 kpatara ị ga-eji buru butter gaa Tinder date gị ọzọ",
+      "propuesta": "Kwuo ihe 3 kpatara ị ga-eji buru bọta gaa nzute ịhụnanya gị ọzọ na Tinder"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 145,
+      "original": "Kwuo ihe 3 kpatara ị ga-eji tinye penis gị n’ime chocolate fountain",
+      "propuesta": "Kwuo ihe 3 kpatara ị ga-eji tinye amụ gị n’ime mmiri chọkọleti na-asọ elu"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 146,
+      "original": "Kwuo ihe 3 kpatara ị ga-eji debe photos gị na ex gị",
+      "propuesta": "Kwuo ihe 3 kpatara ị gaghị eji hichapụ foto gị na onye gị na ya kpaburu"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 147,
+      "original": "Kwuo ihe 3 kpatara ị gaghị rachaa nipple",
+      "propuesta": "Kwuo ihe 3 kpatara ị gaghị aracha ọnụ ara"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 148,
+      "original": "Kwuo ihe 3 kpatara ị ga-eji zoo Instagram stories gị n’aka mmadụ",
+      "propuesta": "Kwuo ihe 3 kpatara ị ga-eji zoo akụkọ Instagram gị n’aka mmadụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 149,
+      "original": "Kwuo ihe 3 kpatara ị ga-eji nuo aka gị mgbe ị kpụchara butt gị",
+      "propuesta": "Kwuo ihe 3 kpatara ị ga-eji nụ ísì aka gị mgbe ị kpụchara ike gị"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 150,
+      "original": "Kwuo ihe 3 kpatara ị ga-eji mepee OnlyFans account",
+      "propuesta": "Kwuo ihe 3 kpatara ị ga-eji mepee akaụntụ OnlyFans"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 151,
+      "original": "Kwuo ihe 3 kpatara ị ga-eji nabata temporary job n’ebe tourist spot na-ejupụta mmadụ",
+      "propuesta": "Kwuo ihe 3 kpatara ị ga-eji nabata ọrụ nwa oge nke ire ọla aka n’ahịa dị n’akụkụ mmiri"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 152,
+      "original": "Kwuo ihe 3 kpatara OnlyFans account nke player nọ n’aka ekpe gị ga-eji nwee nnukwu potential",
+      "propuesta": "Kwuo ihe 3 kpatara akaụntụ OnlyFans nke onye egwuregwu nọ n’aka ekpe gị ga-eji nwee nnukwu ihe ịga nke ọma"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 153,
+      "original": "Kwuo ihe 3 kpatara mmadụ ji hapụ message gị na seen",
+      "propuesta": "Kwuo ihe 3 kpatara mmadụ ji gụọ ozi gị ma ghara ịza ya"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "Kwuo ihe 3 kpatara ị ga-eji gafee n’akụkụ road ọzọ mgbe ị hụrụ mmadụ na-abịa",
+      "propuesta": "Kwuo ihe 3 kpatara gị na onye bụ otu nwoke ma ọ bụ nwanyị dị ka gị ga-eji nwee nzute ịhụnanya"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 155,
+      "original": "Kwuo ihe 3 kpatara ị ga-eji sonyere orgy",
+      "propuesta": "Kwuo ihe 3 kpatara ị ga-eji sonyere ọtụtụ mmadụ nwee mmekọahụ ọnụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 156,
+      "original": "Kwuo ihe 3 kpatara ị ga-eji jiri glow-in-the-dark condom",
+      "propuesta": "Kwuo ihe 3 kpatara ị ga-eji jiri kondọm na-enwu n’ọchịchịrị"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 157,
+      "original": "Kpọọ reactions 3 ị ga-eme ma ejide gị ka ị na-cheat partner gị",
+      "propuesta": "Kpọọ mmeghachi omume 3 ị ga-eme ma ejide gị ka ị na-aghọgbu onye gị na ya na-akpa"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 158,
+      "original": "Kpọọ red flags 3 ị na-ele mgbe ị na-amalite ịmata mmadụ ọhụrụ",
+      "propuesta": "Kpọọ akara ịdọ aka ná ntị 3 ị na-achọ mgbe ị malitere ịmata mmadụ ọhụrụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 159,
+      "original": "Kpọọ basic rules 3 ga-eme ka friends-with-benefits rụọ ọrụ",
+      "propuesta": "Kpọọ iwu 3 dị mkpa ga-eme ka mmekọrịta enyi abụọ na-enwe mmekọahụ n’enweghị nkwa ịhụnanya na-aga nke ọma"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 160,
+      "original": "Kwuo answers 3 ị ga-enye ma bartender jụọ 'Gịnị ka m nye gị?'",
+      "propuesta": "Kwuo azịza 3 ị ga-enye ma onye na-ere mmanya jụọ, ‘Gịnị ka m nye gị?’"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 161,
+      "original": "Kpọọ series 3 i chere na ha kwesịrị seasons ọzọ",
+      "propuesta": "Kpọọ usoro ihe nkiri 3 i chere na ha kwesịrị inwe oge mgbasa ọhụrụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 162,
+      "original": "Kpọọ situations 3 ebe ire gị nwere ike ịba uru",
+      "propuesta": "Kpọọ ọnọdụ 3 ebe ire gị nwere ike ịba uru"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 163,
+      "original": "Kpọọ situations 3 ebe ịgha ụgha ka mma karịa ikwu eziokwu",
+      "propuesta": "Kpọọ ọnọdụ 3 ebe ịgha ụgha ka mma karịa ikwu eziokwu"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 164,
+      "original": "Kpọọ situations 3 ebe lubricant dị ezigbo mkpa",
+      "propuesta": "Kpọọ ọnọdụ 3 ebe mmanụ e ji eme ka ihe sụọ nke ọma n’oge mmekọahụ dị ezigbo mkpa"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 165,
+      "original": "Kpọọ ụzọ 3 ị ga-esi banye nightclub n’akwụghị entry fee",
+      "propuesta": "Kpọọ ụzọ 3 ị ga-esi banye n’ebe a na-agba egwu n’abalị n’akwụghị ụgwọ mbata"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 166,
+      "original": "Kpọọ techniques 3 e ji eme penis ka ọ buru ibu",
+      "propuesta": "Kpọọ ụzọ 3 e si eme ka amụ buru ibu"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 167,
+      "original": "Kpọọ ụzọ 3 ị ga-esi zere body pain mgbe sex gasịrị",
+      "propuesta": "Kpọọ ụzọ 3 ị ga-esi zere mgbu akwara mgbe mmekọahụ gasịrị"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 168,
+      "original": "Kpọọ tests 3 ị chọrọ ka result ha bụrụ negative",
+      "propuesta": "Kpọọ nyocha 3 ị chọrọ ka nsonaazụ ha gosi na ihe a na-achọ adịghị"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 169,
+      "original": "Kpọọ punishment types 3 na-turn gị on",
+      "propuesta": "Kpọọ ụdị ntaramahụhụ 3 na-akpali agụụ mmekọahụ gị"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 170,
+      "original": "Kpọọ ụzọ 3 ị nwere ike iji rope",
+      "propuesta": "Kpọọ ụzọ 3 ị nwere ike iji eriri"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 171,
+      "original": "Kpọọ weird ways 3 ị nwere ike iji electric toothbrush",
+      "propuesta": "Kpọọ ụzọ 3 a na-atụghị anya ya ị pụrụ iji brọsh eze na-eji ọkụ eletrik arụ ọrụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 172,
+      "original": "Kpọọ ụzọ 3 ị nwere ike iji shower head",
+      "propuesta": "Kpọọ ụzọ 3 ị pụrụ iji isi ọkpọ mmiri ịsa ahụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 173,
+      "original": "Kpọọ advantages 3 nke ịga brothel na nna gị",
+      "propuesta": "Kpọọ uru 3 nke gị na nna gị ịga ụlọ ndị akwụna"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 174,
+      "original": "Kpọọ advantages 3 nke date onye dị short",
+      "propuesta": "Kpọọ uru 3 nke gị na onye dị mkpụmkpụ ịkpa ịhụnanya"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 175,
+      "original": "Kpọọ advantages 3 nke date onye kpuru ìsì",
+      "propuesta": "Kpọọ uru 3 nke gị na onye kpuru ìsì ịkpa ịhụnanya"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 176,
+      "original": "Kpọọ advantages 3 nke inwe small breasts",
+      "propuesta": "Kpọọ uru 3 nke inwe obere ara"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 177,
+      "original": "Kpọọ flaws 3 kacha ibu nke player nọ n’aka nri gị",
+      "propuesta": "Kpọọ adịghị mma 3 kacha ibu nke onye egwuregwu nọ n’aka nri gị"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 178,
+      "original": "Kpọọ ebe 3 kacha njọ mmadụ nwere ike ịnọ drunk",
+      "propuesta": "Kpọọ ebe 3 kacha njọ mmadụ nwere ike ịnọ mgbe mmanya na-egbu ya"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 179,
+      "original": "Kpọọ ebe 3 kacha njọ e nwere ike ime porn movie",
+      "propuesta": "Kpọọ ebe 3 kacha njọ e nwere ike ịse ihe nkiri mmekọahụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 180,
+      "original": "Kpọọ main uses 3 nke petroleum jelly",
+      "propuesta": "Kpọọ ụzọ 3 bụ isi a na-eji mmanụ Vaseline"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 181,
+      "original": "Mechie ahịrịokwu a n’ụzọ 3: Kama m ga…",
+      "propuesta": "Mechie ahịrịokwu a n’ụzọ 3: Ọ ka mma ka m nwụọ karịa ka m…"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 182,
+      "original": "Mechie ahịrịokwu a n’ụzọ 3: Otu ụbọchị m gara family gathering ka m…",
+      "propuesta": "Mechie ahịrịokwu a n’ụzọ 3: Otu ụbọchị m gara ụka ka m…"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 184,
+      "original": "Kpọọ messes 3 i tinyere onwe gị n’ime ha ma mechaa kwaa ụta",
+      "propuesta": "Kwupụta nsogbu 3 i tinyere onwe gị n’ime ha ma mechaa kwaa ụta"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 185,
+      "original": "Nye arguments 3 na-egosi na onye yiri innocent nke ukwuu abụghị innocent otu ahụ",
+      "propuesta": "Nye arụmụka 3 na-egosi na Meri Nwaanyị na-amaghị nwoke adịghị ọcha otu a na-eche"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 186,
+      "original": "Nye tips 3 ga-enyere gị itinye balls abụọ n’ọnụ gị otu mgbe",
+      "propuesta": "Nye ndụmọdụ 3 ga-enyere gị itinye mkpụrụ amụ abụọ n’ọnụ gị otu mgbe"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 187,
+      "original": "Nye excuses 3 mgbe i finish n’ime seconds 2",
+      "propuesta": "Nye ngọpụ 3 mgbe mmiri nwoke ma ọ bụ obi ụtọ mmekọahụ gị pụtara n’ime sekọnd 2"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 188,
+      "original": "Nye excuses 3 ga-eme ka nwa gị kwenye na unu anaghị eme oral sex mgbe o meghere ụzọ",
+      "propuesta": "Nye ngọpụ 3 ga-eme ka nwa gị kwenye na unu ejighị ọnụ nwee mmekọahụ mgbe o meghere ụzọ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 189,
+      "original": "Nye excuses 3 dị mma iji jụ 'otu drink ikpeazụ ka anyị gawa'",
+      "propuesta": "Nye ngọpụ 3 dị mma iji jụ ‘otu iko mmanya ikpeazụ ka anyị lawa’"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 190,
+      "original": "Kpọọ moments 3 ị na-enwe mmasị ka a dọkpụọ ntutu gị",
+      "propuesta": "Kpọọ oge 3 ị na-enwe mmasị ka a dọkpụrụ ntutu gị"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 191,
+      "original": "Nye ihe 3 kpatara ị ga-eji mee quickie ebe a ugbu a",
+      "propuesta": "Nye ihe 3 kpatara ị ga-eji nwee mmekọahụ ngwa ngwa ebe a ugbu a"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 192,
+      "original": "Nye ihe 3 kpatara ị ga-eji kiss enyi gị",
+      "propuesta": "Nye ihe 3 kpatara ị ga-eji susuo enyi gị ọnụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 193,
+      "original": "Nye ihe 3 kpatara ị ga-eji mechie anya mgbe ị na-eme sex",
+      "propuesta": "Nye ihe 3 kpatara ị ga-eji mechie anya mgbe ị na-enwe mmekọahụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 194,
+      "original": "Nye ihe 3 kpatara ị ga-eji chat na Telegram",
+      "propuesta": "Nye ihe 3 kpatara ị ga-eji kparịta ụka na Telegram"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 195,
+      "original": "Nye ihe 3 kpatara ị ga-eji hapụ mmadụ lee gị ka ị na-eme sex",
+      "propuesta": "Nye ihe 3 kpatara ị ga-eji hapụ mmadụ lee gị ka ị na-enwe mmekọahụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 196,
+      "original": "Nye ihe 3 kpatara ị ga-eji send naked photo",
+      "propuesta": "Nye ihe 3 kpatara ị ga-eji zipụ foto ị gba ọtọ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 197,
+      "original": "Nye ihe 3 kpatara ị ga-eji gaa topless",
+      "propuesta": "Nye ihe 3 kpatara ị ga-eji hapụ ara gị ghe oghe"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 198,
+      "original": "Nye ihe 3 kpatara ị ga-eji gaa toilet na enyi gị",
+      "propuesta": "Nye ihe 3 kpatara gị na enyi gị ga-eji gaa ụlọ mposi ọnụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 199,
+      "original": "Nye ihe 3 kpatara ị gaghị post photos gị na partner gị na social media",
+      "propuesta": "Nye ihe 3 kpatara ị gaghị ebipụta foto gị na onye gị na ya na-akpa n’elu mgbasa ozi mmekọrịta mmadụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 200,
+      "original": "Nye ihe 3 kpatara ị ga-eji zoo na i nwere partner",
+      "propuesta": "Nye ihe 3 kpatara ị ga-eji zoo na i nwere onye gị na ya na-akpa"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 201,
+      "original": "Nye ihe 3 kpatara ị ga-eji gagharịa naked na retirement home",
+      "propuesta": "Nye ihe 3 kpatara ị ga-eji gagharịa gba ọtọ n’ụlọ ndị agadi"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 202,
+      "original": "Nye ihe 3 kpatara ị ga-eji explain na erection abịaghị",
+      "propuesta": "Nye ihe 3 kpatara ị ga-eji gbaghara ma ọ bụ kọwaa na amụ eguzoghị ọtọ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 203,
+      "original": "Nye ihe 3 kpatara ị ga-eji poke holes n’ime condoms ndị enyi gị",
+      "propuesta": "Nye ihe 3 kpatara ị ga-eji dupuo oghere n’ime kondọm ndị enyi gị"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 204,
+      "original": "Nye ihe 3 kpatara ị ga-eji private browsing na phone gị",
+      "propuesta": "Nye ihe 3 kpatara ị ga-eji chọgharịa n’ịntanetị n’ekwentị gị n’enweghị idekọ akụkọ ọchụchọ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 205,
+      "original": "Nye ihe 3 kpatara ị ga-eji tinye bag n’isi mmadụ mgbe unu na-eme sex",
+      "propuesta": "Nye ihe 3 kpatara ị ga-eji tinye akpa n’isi mmadụ mgbe unu na-enwe mmekọahụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 206,
+      "original": "Nye ihe 3 nwere ike ime ka vagina gị mgbu",
+      "propuesta": "Nye ihe 3 nwere ike ime ka ikpu gị na-afụ ụfụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 207,
+      "original": "Nye ihe 3 nwere ike ime ka penis gị mgbu",
+      "propuesta": "Nye ihe 3 nwere ike ime ka amụ gị na-afụ ụfụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 208,
+      "original": "Nye ihe 3 kpatara ị ga-eji zute ex nke enyi gị",
+      "propuesta": "Nye ihe 3 kpatara ị ga-eji zute onye enyi gị na ya kpaburu"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 209,
+      "original": "Nye ihe 3 kpatara ị ga-eji nwee friends ndị na-adịghị attractive",
+      "propuesta": "Nye ihe 3 kpatara ị ga-eji nwee ndị enyi na-adịghị mma n’anya"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 210,
+      "original": "Nye ihe 3 kpatara ị ga-eji nwee album jupụtara na naked photos",
+      "propuesta": "Nye ihe 3 kpatara ị ga-eji nwee akwụkwọ foto jupụtara na foto ndị gba ọtọ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 211,
+      "original": "Nye ihe 3 kpatara ị ga-eji hapụ note n’ime lift",
+      "propuesta": "Nye ihe 3 kpatara ị ga-eji hapụ obere akwụkwọ ozi n’ime igwe na-ebuli mmadụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 212,
+      "original": "Nye ihe 3 kpatara ị ga-eji return gift",
+      "propuesta": "Nye ihe 3 kpatara ị ga-eji weghachite onyinye"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 213,
+      "original": "Nye ihe 3 kpatara ị ga-eji zoo n’ime public toilet mgbe ị na-travel",
+      "propuesta": "Nye ihe 3 kpatara ị ga-eji zoo n’ime ụlọ mposi nke ụgbọ oloko"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 214,
+      "original": "Nye ihe 3 kpatara ị ga-eji mee sex n’ime public transport",
+      "propuesta": "Nye ihe 3 kpatara ị ga-eji nwee mmekọahụ n’ime ụgbọ njem ọha"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 215,
+      "original": "Nye ihe 3 kpatara ị ga-eji gaa nude n’ihu ọha",
+      "propuesta": "Nye ihe 3 kpatara ị ga-eji gba ọtọ n’ihu ọha"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 216,
+      "original": "Nye ihe 3 kpatara ị ga-eji kpọrọ bartender laa n’ụlọ gị",
+      "propuesta": "Nye ihe 3 kpatara ị ga-eji kpọrọ onye na-ere mmanya laa n’ụlọ gị"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 217,
+      "original": "Nye ihe 3 kpatara ụmụ nwoke ji eyi caps",
+      "propuesta": "Nye ihe 3 kpatara ụmụ nwoke ji eyi okpu"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 218,
+      "original": "Nye ihe 3 kpatara ị gaghị eme ya na beach",
+      "propuesta": "Nye ihe 3 kpatara ị gaghị enwe mmekọahụ n’akụkụ osimiri"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 220,
+      "original": "Nye ihe 3 kpatara ị gaghị ebi otu ebe na partner gị",
+      "propuesta": "Nye ihe 3 kpatara ị gaghị ebi otu ebe na onye gị na ya na-akpa"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 221,
+      "original": "Nye ihe 3 kpatara ị ga-eji gaa reality show na partner gị",
+      "propuesta": "Nye ihe 3 kpatara gị na onye gị na ya na-akpa ga-eji sonyere mmemme telivishọn gbasara ndụ n’ezie"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 222,
+      "original": "Nye ihe 3 kpatara ị ga-eji gaa reality show ma kwuo na ị bụ single",
+      "propuesta": "Nye ihe 3 kpatara ị ga-eji sonyere mmemme telivishọn gbasara ndụ n’ezie mee ka à ga-asị na i nweghị onye gị na ya na-akpa"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 224,
+      "original": "Nye ihe 3 kpatara ị ga-eji mee sex na nwanne nwoke ma ọ bụ nwanne nwanyị partner gị",
+      "propuesta": "Nye ihe 3 kpatara gị na nwanne nwoke ma ọ bụ nwanne nwanyị onye gị na ya na-akpa ga-eji nwee mmekọahụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 225,
+      "original": "Nye ihe 3 kpatara ị ga-eji mee sex na mmadụ abụọ si otu family",
+      "propuesta": "Nye ihe 3 kpatara gị na nna na nwa ya nwoke ga-eji nwee mmekọahụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 226,
+      "original": "Nye ihe 3 kpatara ị ga-eji malite ikwu okwu na ex gị ọzọ",
+      "propuesta": "Nye ihe 3 kpatara ị ga-eji malite ikwu okwu na onye gị na ya kpaburu ọzọ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 227,
+      "original": "Kpọọ reactions 3 ma partner gị nye gị strap-on",
+      "propuesta": "Kpọọ mmeghachi omume 3 ma onye gị na ya na-akpa nye gị amụ e mere eme nke nwere eriri e ji kee ya n’úkwù"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 228,
+      "original": "Nye real reasons 3 ị ga-eji gaa gym",
+      "propuesta": "Nye ezigbo ihe 3 kpatara ị ga-eji gaa ebe a na-emega ahụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 229,
+      "original": "Kpọọ hobbies 3 rich people na-emekarị",
+      "propuesta": "Kpọọ ihe ntụrụndụ 3 ndị ọgaranya na-emekarị"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 230,
+      "original": "Kpọọ apps 3 single person enweghị ike ịhapụ",
+      "propuesta": "Kpọọ ngwa ekwentị 3 dị mkpa maka onye na-enweghị onye ya na ya na-akpa"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 231,
+      "original": "Kpọọ comments 3 ị ga-ede n’okpuru porn video",
+      "propuesta": "Kpọọ okwu 3 ị ga-ede n’okpuru vidio mmekọahụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 232,
+      "original": "Kpọọ ihe 3 ị na-eche maka ha mgbe ị na-shit",
+      "propuesta": "Kpọọ ihe 3 ị na-eche maka ha mgbe ị na-aga nsị"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 233,
+      "original": "Kpọọ stupid things 3 i mere n’oge na-adịbeghị anya",
+      "propuesta": "Kpọọ ihe nzuzu 3 i mere n’oge na-adịbeghị anya"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 234,
+      "original": "Kpọọ ihe 3 dị real karịa reality TV",
+      "propuesta": "Kpọọ ihe 3 dị adị karịa ara e mere eme nke ndị na-egosi ịhụnanya na telivishọn"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 235,
+      "original": "Kpọọ ihe 3 ị na-eri mgbe good party gasịrị",
+      "propuesta": "Kpọọ ihe 3 ị na-eri mgbe ezigbo oriri gasịrị"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 236,
+      "original": "Kpọọ ihe 3 na-adị mkpụmkpụ karịa celebrity marriage",
+      "propuesta": "Kpọọ ihe 3 na-adị mkpụmkpụ karịa alụmdi na nwunye ndị ama ama"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 237,
+      "original": "Kpọọ ihe 3 a ga-ede na gold letters n’elu ili gị",
+      "propuesta": "Kpọọ ihe 3 a ga-ede na mkpụrụedemede ọlaedo n’elu ili gị"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 238,
+      "original": "Kpọọ ihe 3 ị na-eme mgbe horny jidere gị",
+      "propuesta": "Kpọọ ihe 3 ị na-eme mgbe agụụ mmekọahụ jidere gị"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 239,
+      "original": "Kpọọ ihe 3 ị na-eme terribly",
+      "propuesta": "Kpọọ ihe 3 ị na-eme nke jọgburu onwe ya"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 240,
+      "original": "Kpọọ ihe 3 ị ga-eme ma ịnụ nne na nna gị ka ha na-eme sex",
+      "propuesta": "Kpọọ ihe 3 ị ga-eme ma ịnụ nne na nna gị ka ha na-enwe mmekọahụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 241,
+      "original": "Kpọọ ihe 3 ị gaghị agwa mother-in-law gị ma ọlị",
+      "propuesta": "Kpọọ ihe 3 ị gaghị agwa nne di gị ma ọ bụ nne nwunye gị ma ọlị"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 243,
+      "original": "Kpọọ ihe 3 ndị Naịjirịa ma ọ bụ locals maara karịa tourists",
+      "propuesta": "Kpọọ ihe 3 ndị bi na ndịda Naịjirịa na-eme nke ọma karịa ndị bi n’ugwu"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 245,
+      "original": "Kpọọ ihe 3 ị gaghị eme na funeral",
+      "propuesta": "Kpọọ ihe 3 ị gaghị eme n’emume olili ozu"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 246,
+      "original": "Kpọọ ihe 3 nwere ike ime n’oge anal sex",
+      "propuesta": "Kpọọ ihe 3 nwere ike ime n’oge mmekọahụ n’oghere ike"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 248,
+      "original": "Kpọọ ihe 3 ị nwere ike ime mgbe ị na-shit",
+      "propuesta": "Kpọọ ihe 3 ị nwere ike ime mgbe ị na-aga nsị"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 249,
+      "original": "Kpọọ ihe 3 ị nwere ike zoo n’okpuru pillow tupu sex, wepụta ya n’etiti act",
+      "propuesta": "Kpọọ ihe 3 ị nwere ike zoo n’okpuru ohiri isi tupu mmekọahụ, wepụta ha n’etiti ya"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 250,
+      "original": "Kpọọ ihe 3 ị bụ expert n’izobe",
+      "propuesta": "Kpọọ ihe 3 ị maara nke ọma izobe"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 253,
+      "original": "Kpọọ ihe 3 robot ga-eme nke ọma karịa partner gị",
+      "propuesta": "Kpọọ ihe 3 igwe robot ga-eme nke ọma karịa onye gị na ya na-akpa"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 254,
+      "original": "Kpọọ study-abroad destinations 3 ebe ị maara na sex na party ga-abụ real agenda gị",
+      "propuesta": "Kpọọ ebe 3 ị ga-aga ịmụ akwụkwọ na mba ọzọ ebe ị maara na i ga-enwe mmekọahụ karịa"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 256,
+      "original": "Kwuo excuses 3 ma ejide gị n’ime public transport n’akwụghị fare",
+      "propuesta": "Kwuo ngọpụ 3 ma ejide gị n’ụgbọ oloko n’akwụghị ụgwọ njem"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 259,
+      "original": "Kpọọ ụzọ 3 ị ga-esi sachapụ semen stain",
+      "propuesta": "Kpọọ ụzọ 3 ị ga-esi sachapụ ntụpọ mmiri nwoke"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 261,
+      "original": "Kpọọ nnukwu stupid things 3 i mere mgbe ị bụ teenager",
+      "propuesta": "Kpọọ ihe nzuzu 3 i mere mgbe ị dị afọ iri na ụma"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 262,
+      "original": "Kpọọ insults 3 n’asụsụ ọzọ",
+      "propuesta": "Kpọọ okwu mkparị 3 n’asụsụ ọzọ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 263,
+      "original": "Kpọọ ebe 3 anyị nwere ike ịhụ gị na 4 a.m.",
+      "propuesta": "Kpọọ ebe 3 anyị nwere ike ịhụ gị n’elekere 4 nke ụtụtụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 264,
+      "original": "Kpọọ ebe 3 zuru oke maka date",
+      "propuesta": "Kpọọ ebe 3 zuru oke maka nzute ịhụnanya"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 265,
+      "original": "Kpọọ ụzọ 3 ị ga-esi wepụ dead body",
+      "propuesta": "Kpọọ ụzọ 3 ị ga-esi wepụ ozu mmadụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 266,
+      "original": "Kpọọ ụzọ 3 ị ga-esi gwa best friend gị na ị chọrọ ime sex na ya",
+      "propuesta": "Kpọọ ụzọ 3 ị ga-esi gwa ezigbo enyi gị na ị chọrọ ka unu nwee mmekọahụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 267,
+      "original": "Kpọọ ụzọ 3 ị ga-esi revenge mgbe someone cheat gị",
+      "propuesta": "Kpọọ ụzọ 3 ị ga-esi megwara mgbe onye gị na ya na-akpa ghọgburu gị"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 268,
+      "original": "Kpọọ condom brands 3",
+      "propuesta": "Kpọọ aha akara kondọm 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 269,
+      "original": "Kpọọ seas 3 n’ụwa",
+      "propuesta": "Kpọọ aha oke osimiri 3 n’ụwa"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 270,
+      "original": "Kpọọ moments 3 ị na-ekesa butt gị",
+      "propuesta": "Kpọọ oge 3 ị na-apịkọta ike gị"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 271,
+      "original": "Kpọọ party-girl ma ọ bụ party-boy names 3 a na-ahụ dị stereotype",
+      "propuesta": "Kpọọ aha 3 a na-echekarị na ọ bụ nke nwaanyị ma ọ bụ nwoke na-enwe mmasị ịga oriri"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 272,
+      "original": "Kpọọ everyday objects 3 na-turn gị on",
+      "propuesta": "Kpọọ ihe 3 a na-eji kwa ụbọchị na-akpali agụụ mmekọahụ gị"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 273,
+      "original": "Kpọọ okwu 3 enweghị relation ọ bụla",
+      "propuesta": "Kpọọ okwu 3 na-enweghị njikọ ọ bụla"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 274,
+      "original": "Kpọọ body parts gị 3 ị chọrọ ka ha buru ibu",
+      "propuesta": "Kpọọ akụkụ ahụ gị 3 ị chọrọ ka ha buru ibu"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 275,
+      "original": "Kpọọ ajụjụ 3 ị ga-ajụ sexologist",
+      "propuesta": "Kpọọ ajụjụ 3 ị ga-ajụ ọkachamara n’ihe gbasara mmekọahụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 276,
+      "original": "Kpọọ problems 3 nke date sex addict",
+      "propuesta": "Kpọọ nsogbu 3 nke ịkpa ịhụnanya na onye mmekọahụ jidere nke ukwuu"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 277,
+      "original": "Kpọọ jobs 3 na-akpalite sexual fantasies gị",
+      "propuesta": "Kpọọ ọrụ 3 na-akpali echiche mmekọahụ gị"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 278,
+      "original": "Kwuo ihe 3 kpatara ị ga-eji rie toenails mmadụ",
+      "propuesta": "Kwuo ihe 3 kpatara ị ga-eji rie mbọ ụkwụ mmadụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 279,
+      "original": "Kwuo ihe 3 kpatara ị ga-eji họrọ friends gị karịa partner gị",
+      "propuesta": "Kwuo ihe 3 kpatara ị ga-eji họrọ ndị enyi gị karịa onye gị na ya na-akpa"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 280,
+      "original": "Kwuo ihe 3 kpatara ị gaghị eji partner gị na ụmụ gị mee phone wallpaper",
+      "propuesta": "Kwuo ihe 3 kpatara ị gaghị eji foto onye gị na ya na-akpa na ụmụ gị mee foto ndabere ekwentị gị"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 281,
+      "original": "Kwuo ihe 3 kpatara ị gaghị introduce partner gị nye friends gị",
+      "propuesta": "Kwuo ihe 3 kpatara ị gaghị eme ka ndị enyi gị mata onye gị na ya na-akpa"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 282,
+      "original": "Kwuo ihe 3 kpatara ị ga-eji nwee inflatable sex doll",
+      "propuesta": "Kwuo ihe 3 kpatara ị ga-eji nwee ihe oyiyi mmadụ e ji enwe mmekọahụ nke a na-afụ ikuku n’ime ya"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 283,
+      "original": "Kwuo ihe 3 kpatara partner gị ekwesịghị ịhapụ gị",
+      "propuesta": "Kwuo ihe 3 kpatara onye gị na ya na-akpa ekwesịghị ịhapụ gị"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 284,
+      "original": "Kpọọ qualities 3 dị mkpa iji bụrụ porn actor",
+      "propuesta": "Kpọọ àgwà 3 dị mkpa iji bụrụ onye na-eme ihe nkiri mmekọahụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 285,
+      "original": "Kpọọ signs 3 na-egosi na onye ị na-agwa okwu chọrọ sex na gị",
+      "propuesta": "Kpọọ akara 3 na-egosi na onye ị na-agwa okwu chọrọ ka unu nwee mmekọahụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 286,
+      "original": "Kpọọ situations 3 ebe ka mma ị pretend na ị na-ehi ụra",
+      "propuesta": "Kpọọ ọnọdụ 3 ebe ọ ka mma ime ka à ga-asị na ị na-ehi ụra"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 287,
+      "original": "Kpọọ monthly subscriptions 3 ị gaghị ebi nke ọma na-enweghị ha",
+      "propuesta": "Kpọọ ọrụ 3 ị na-akwụ ụgwọ kwa ọnwa nke ị gaghị enwe ike ibi na-enweghị ha"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 288,
+      "original": "Kpọọ ụzọ 3 ị ga-esi zoo alcohol banye party",
+      "propuesta": "Kpọọ ụzọ 3 ị ga-esi zoo mmanya na-egbu egbu banye n’oriri"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 289,
+      "original": "Kpọọ ụzọ 3 ị ga-esi cheat na school",
+      "propuesta": "Kpọọ ụzọ 3 ị ga-esi wayo n’ụlọ akwụkwọ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 290,
+      "original": "Kpọọ advantages 3 nke masturbating n’ime shower",
+      "propuesta": "Kpọọ uru 3 nke igbo onwe gị agụụ mmekọahụ mgbe ị na-asa ahụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 291,
+      "original": "Kpọọ advantages 3 nke inwe nnukwu nose",
+      "propuesta": "Kpọọ uru 3 nke inwe nnukwu imi"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 292,
+      "original": "Kpọọ advantages 3 nke long-distance relationship",
+      "propuesta": "Kpọọ uru 3 nke mmekọrịta ịhụnanya nke mmadụ abụọ nọ ebe dị anya n’ebe ibe ha nọ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 293,
+      "original": "Kpọọ ma ọ bụ mime sex positions 3 ị ga-achọ ịtry",
+      "propuesta": "Kpọọ ma ọ bụ gosi ọnọdụ ahụ 3 n’oge mmekọahụ nke ị ga-achọ ịnwale"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 295,
+      "original": "Kpọọ nnukwu ihe 3 i tinyela n’ọnụ gị",
+      "propuesta": "Kpọọ ihe 3 kacha ibu i riela"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 296,
+      "original": "Chepụta ihe 3 ị ga-eme ma anyị swap bodies",
+      "propuesta": "Chepụta ihe 3 ị ga-eme ma anyị gbanwee ahụ anyị"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 298,
+      "original": "Chepụta ihe 3 nwere ike ime mgbe otu afọ na-enweghị sex",
+      "propuesta": "Chepụta ihe 3 nwere ike ime mgbe otu afọ gafere n’enweghị mmekọahụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 299,
+      "original": "Chepụta explanations 3 ma mmadụ hụ penis gị n’ime jam jar",
+      "propuesta": "Chepụta nkọwa 3 ma mmadụ jide gị ka amụ gị dị n’ime ite jam"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 300,
+      "original": "Chepụta extreme ways 3 ị ga-esi mebie ihe niile n’ọrụ",
+      "propuesta": "Chepụta ụzọ dị egwu 3 ị ga-esi mebie ihe niile n’ọrụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 301,
+      "original": "Chepụta bad pranks 3 ị ga-eme roommate gị",
+      "propuesta": "Chepụta njakịrị ọjọọ 3 ị ga-eme onye gị na ya bi n’otu ụlọ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 302,
+      "original": "Chepụta situations 3 kacha embarrassing nwere ike ime na date",
+      "propuesta": "Chepụta ọnọdụ 3 kacha enye ihere nwere ike ime n’oge nzute ịhụnanya"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 303,
+      "original": "Kpọọ ebe 3 kwesịrị inwe sign 'Do Not Enter'",
+      "propuesta": "Kpọọ ebe 3 kwesịrị inwe akara ‘Abanyela’"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 304,
+      "original": "Gwa mmadụ 'fuck off' n’asụsụ 3 dị iche iche",
+      "propuesta": "Gwa mmadụ ka ọ pụọ n’ụzọ mkparị n’asụsụ 3 dị iche iche"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 305,
+      "original": "Kpọọ ihe 3 ị ga-eme ma ị bụrụ invisible otu ụbọchị",
+      "propuesta": "Kpọọ ihe 3 ị ga-eme ma mmadụ ghara ịhụ gị anya otu ụbọchị"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 306,
+      "original": "Kpọọ ihe 3 ị ga-eme ma i nwee ike ịkwụsị time",
+      "propuesta": "Kpọọ ihe 3 ị ga-eme ma i nwee ike ịkwụsị oge"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 307,
+      "original": "Kpọọ ihe 3 ị ga-eme ma ị mara na consequence ọ bụla agaghị abịa",
+      "propuesta": "Kpọọ ihe 3 ị ga-eme ma ị mara na nsonaazụ ọ bụla agaghị abịa"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 309,
+      "original": "Kpọọ ihe 3 ị nwere ike iji cucumber mee ewezuga iri ya",
+      "propuesta": "Kpọọ ihe 3 ị nwere ike iji kukumba mee ewezuga iri ya"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 310,
+      "original": "Kpọọ ihe 3 ị nwere ike iji spoon mee ewezuga iri nri",
+      "propuesta": "Kpọọ ihe 3 ị nwere ike iji ngaji mee ewezuga iri nri"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 311,
+      "original": "Kpọọ ihe 3 siri ike ịkọwa karịa string theory",
+      "propuesta": "Kpọọ ihe 3 siri ike ịkọwa karịa echiche sayensị banyere eriri pere mpe nke ụwa ji dị"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 312,
+      "original": "Kpọọ ihe 3 awkward karịa silence n’ime lift",
+      "propuesta": "Kpọọ ihe 3 na-enye ihere karịa ịnọ jụụ n’ime igwe na-ebuli mmadụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 313,
+      "original": "Kpọọ ihe 3 slow karịa mobile data mgbe network jọgburu",
+      "propuesta": "Kpọọ ihe 3 na-aga nwayọ karịa Wi-Fi ọha"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 314,
+      "original": "Kpọọ ihe 3 predictable karịa ending nke soap opera",
+      "propuesta": "Kpọọ ihe 3 dị mfe ibu amụma banyere ha karịa njedebe nke ihe nkiri telivishọn ịhụnanya"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 315,
+      "original": "Kpọọ ihe 3 ị na-agwa onwe gị mgbe i lechara porn",
+      "propuesta": "Kpọọ ihe 3 ị na-agwa onwe gị mgbe i lechara ihe nkiri mmekọahụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 316,
+      "original": "Kpọọ useless skills 3 i nwere ma ị na-anya isi na ha",
+      "propuesta": "Kpọọ nkà 3 na-abaghị uru i nwere ma ị na-anya isi na ha"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 317,
+      "original": "Kpọọ inventions 3 na-egosi na humanity na-aga downhill",
+      "propuesta": "Kpọọ ihe ọhụrụ 3 mmadụ mepụtara na-egosi na ụmụ mmadụ na-akawanye njọ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 318,
+      "original": "Kpọọ inventions 3 ụwa chọrọ urgently",
+      "propuesta": "Kpọọ ihe ọhụrụ 3 ụwa chọrọ ngwa ngwa"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 319,
+      "original": "Kpọọ ebe 3 ị nwere ike ime ka ọ dị wet",
+      "propuesta": "Kpọọ ebe 3 ị nwere ike ime ka amụ gị nwee mmiri"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 320,
+      "original": "Kpọọ ebe 3 ị nwere ike itinye fist gị",
+      "propuesta": "Kpọọ ebe 3 ị nwere ike itinye aka gị akpọchiri akpọchi"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 322,
+      "original": "Kpọọ moments 3 ị na-ejedebe on all fours",
+      "propuesta": "Kpọọ oge 3 ị na-ejedebe n’aka na ikpere"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 323,
+      "original": "Kpọọ movies 3 ị ga-achọ ịhụ porn version ha",
+      "propuesta": "Kpọọ ihe nkiri 3 ị ga-achọ ịhụ ụdị ihe nkiri mmekọahụ ha"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 324,
+      "original": "Kpọọ mmadụ 3 ị nwere ike bulie call ha mgbe ị na-eme sex",
+      "propuesta": "Kpọọ mmadụ 3 ị ga-aza oku ekwentị ha mgbe ị na-enwe mmekọahụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 325,
+      "original": "Kpọọ mmadụ 3 ịhụ ha na-eme gị ka ị chọọ ịvomit",
+      "propuesta": "Kpọọ mmadụ 3 ịhụ ha na-eme gị ka ị chọọ ịgbọ agbọ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 326,
+      "original": "Kpọọ sounds 3 ị gaghị achọ ịnụ site n’ụlọ dị gị nso",
+      "propuesta": "Kpọọ ụda 3 ị gaghị achọ ịnụ site n’ụlọ dị gị nso"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 327,
+      "original": "Kpọọ friends 3 enweghị ike ịnọ party ruo 7 a.m.",
+      "propuesta": "Kpọọ ndị enyi 3 na-enweghị ike ịnọ oriri ruo elekere 7 nke ụtụtụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 329,
+      "original": "Kpọọ players 3 kacha chọọ sex",
+      "propuesta": "Kpọọ ndị egwuregwu 3 kacha chọọ mmekọahụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 330,
+      "original": "Kpọọ current porn actors 3",
+      "propuesta": "Kpọọ aha ndị na-eme ihe nkiri mmekọahụ 3 n’oge a"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 331,
+      "original": "Kpọọ friends 3 ị hụla naked ma ọ bụ ị ga-achọ ịhụ naked",
+      "propuesta": "Kpọọ ndị enyi 3 ị hụla gba ọtọ ma ọ bụ ị ga-achọ ịhụ gba ọtọ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 332,
+      "original": "Kpọọ apps 3 ị na-emeghe automatically mgbe i tetara",
+      "propuesta": "Kpọọ ngwa ekwentị 3 ị na-emeghe ozugbo i tetara"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 333,
+      "original": "Kpọọ nicknames 3 ị ga-enye breasts gị",
+      "propuesta": "Kpọọ aha otutu 3 ị ga-enye ara gị"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 334,
+      "original": "Kpọọ advantages 3 nke golden shower",
+      "propuesta": "Kpọọ uru 3 nke mmadụ ịmamịrị gị n’ahụ n’oge mmekọahụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 335,
+      "original": "Kpọọ impulse purchases 3",
+      "propuesta": "Kpọọ ihe 3 ị zụtara n’echeghị echọ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 337,
+      "original": "Kpọọ ihe 3 ị na-amụta site na reality TV",
+      "propuesta": "Kpọọ ihe 3 ị na-amụta site n’ikiri mmemme telivishọn gbasara ndụ n’ezie"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 338,
+      "original": "Kpọọ ihe 3 ego enweghị ike idozi",
+      "propuesta": "Kpọọ ihe 3 ego enweghị ike dochie"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 339,
+      "original": "Kpọọ ihe 3 ị nwere ike ime n’otu oge ị na-eme sex",
+      "propuesta": "Kpọọ ihe 3 ị nwere ike ime n’otu oge ị na-enwe mmekọahụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 340,
+      "original": "Kpọọ ihe 3 ị ga-eme mgbe ị chọpụtara na ọ tight nke ukwuu",
+      "propuesta": "Kpọọ ihe 3 ị ga-eme mgbe ị chọpụtara na oghere ahụ pere mpe nke ukwuu"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 341,
+      "original": "Kpọọ ihe 3 ị na-eme mgbe nnukwu smile dị n’ihu gị",
+      "propuesta": "Kpọọ ihe 3 ị na-eme mgbe ị na-amụmụ ọnụ ọchị nke ukwuu"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 342,
+      "original": "Kpọọ ihe 3 ị na-eme nke ọma karịa friends gị",
+      "propuesta": "Kpọọ ihe 3 ị na-eme nke ọma karịa ndị enyi gị"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 343,
+      "original": "Kpọọ ihe 3 ị na-eme mgbe ị chọpụtara na partner gị cheat gị",
+      "propuesta": "Kpọọ ihe 3 ị na-eme mgbe ị chọpụtara na onye gị na ya na-akpa ghọgburu gị"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 344,
+      "original": "Kpọọ ihe 3 ị ga-eme ma ị ghọọ opposite sex",
+      "propuesta": "Kpọọ ihe 3 ị ga-eme ma ị ghọọ onye nwere mmekọahụ nke ọzọ otu ụbọchị"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 346,
+      "original": "Kpọọ ihe 3 na-adịghị age well",
+      "propuesta": "Kpọọ ihe 3 na-akawanye njọ ka oge na-aga"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 348,
+      "original": "Kpọọ ihe 3 ị nwere ike ikwu na class nakwa mgbe ị na-eme sex",
+      "propuesta": "Kpọọ ihe 3 ị nwere ike ikwu n’ụlọ akwụkwọ nakwa mgbe ị na-enwe mmekọahụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 349,
+      "original": "Kpọọ ihe 3 nwere ike dochie vibrator",
+      "propuesta": "Kpọọ ihe 3 nwere ike dochie ngwa mmekọahụ na-ama jijiji"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 351,
+      "original": "Kpọọ ihe 3 ị ga-eme ka ị ghara inweta fine",
+      "propuesta": "Kpọọ ihe 3 ị ga-eme ka ị ghara ịkwụ ụgwọ ntaramahụhụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 352,
+      "original": "Kpọọ ihe 3 fragile",
+      "propuesta": "Kpọọ ihe 3 dị mfe ịgbaji"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 354,
+      "original": "Kpọọ ihe 3 na-eme ka ị chee na ị nọ na toxic relationship",
+      "propuesta": "Kpọọ ihe 3 na-eme ka ị chee na ị nọ na mmekọrịta ịhụnanya na-emerụ gị ahụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 355,
+      "original": "Kpọọ disadvantages 3 nke ịbụ porn actor",
+      "propuesta": "Kpọọ ọghọm 3 nke ịbụ onye na-eme ihe nkiri mmekọahụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 356,
+      "original": "Kpọọ sexy costumes 3",
+      "propuesta": "Kpọọ uwe ngosi 3 na-akpali agụụ mmekọahụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 357,
+      "original": "Kpọọ emojis 3 nwere sexual meaning",
+      "propuesta": "Kpọọ akara ihu na ihe oyiyi ekwentị 3 nwere ihe gbasara mmekọahụ ọ pụtara"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 358,
+      "original": "Kpọọ expressions 3 nne nne gị agaghị aghọta",
+      "propuesta": "Kpọọ okwu 3 nne nne gị agaghị aghọta"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 359,
+      "original": "Kpọọ ụzọ 3 ị ga-esi meghee beer na-enweghị bottle opener",
+      "propuesta": "Kpọọ ụzọ 3 ị ga-esi meghee karama biya n’enweghị ihe eji emepe karama"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 360,
+      "original": "Kpọọ easy ways 3 ị ga-esi kpasuo partner ma ọ bụ friend gị iwe",
+      "propuesta": "Kpọọ ụzọ dị mfe 3 ị ga-esi kpasuo onye gị na ya na-akpa ma ọ bụ enyi gị iwe"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 361,
+      "original": "Kpọọ ụzọ 3 ị ga-esi mee homemade handcuffs",
+      "propuesta": "Kpọọ ụzọ 3 ị ga-esi mee ihe eji ejide aka mmadụ n’ụlọ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 362,
+      "original": "Kpọọ ụzọ 3 ị ga-esi clear mind gị",
+      "propuesta": "Kpọọ ụzọ 3 ị ga-esi mee ka uche gị dị jụụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 363,
+      "original": "Kpọọ ụzọ 3 ị ga-esi kpọtee neighbours gị",
+      "propuesta": "Kpọọ ụzọ 3 ị ga-esi kpọtee ndị agbata obi gị"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 364,
+      "original": "Kpọọ ụzọ 3 ị ga-esi dọta attention",
+      "propuesta": "Kpọọ ụzọ 3 ị ga-esi dọta uche mmadụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 365,
+      "original": "Kpọọ ihe 3 teachers na-ekwukarị",
+      "propuesta": "Kpọọ okwu 3 ndị nkuzi na-ekwukarị"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 366,
+      "original": "Kpọọ lines 3 a na-ekwukarị na porn",
+      "propuesta": "Kpọọ okwu 3 a na-ekwukarị n’ihe nkiri mmekọahụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 367,
+      "original": "Kpọọ disadvantages 3 nke ime sex mgbe ị drunk",
+      "propuesta": "Kpọọ ọghọm 3 nke inwe mmekọahụ mgbe mmanya na-egbu gị"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 368,
+      "original": "Kpọọ ebe 3 ị gaghị achọ izute boss gị",
+      "propuesta": "Kpọọ ebe 3 ị gaghị achọ izute onye isi gị n’ọrụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 369,
+      "original": "Kpọọ ebe 3 dị wet",
+      "propuesta": "Kpọọ ebe 3 nwere mmiri"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 370,
+      "original": "Kpọọ ebe 3 dị dark",
+      "propuesta": "Kpọọ ebe 3 gbara ọchịchịrị"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 372,
+      "original": "Kpọọ objects 3 size ha yiri penis",
+      "propuesta": "Kpọọ ihe 3 nha ha yiri nha amụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 373,
+      "original": "Kpọọ mba 3 average penis size ha karịrị world average",
+      "propuesta": "Kpọọ mba 3 ndị mmadụ na-ekwu na nha amụ nke ndị nwoke ha karịrị nha nkịtị n’ụwa"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 374,
+      "original": "Kpọọ body parts gị 3 ị naghị shave",
+      "propuesta": "Kpọọ akụkụ ahụ gị 3 ị naghị akpụ ajị ha"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 375,
+      "original": "Kpọọ mmadụ 3 player nọ n’aka ekpe gị ga-achọ ime dirty things na ha",
+      "propuesta": "Kpọọ mmadụ 3 onye egwuregwu nọ n’aka ekpe gị ga-achọ ime ihe ruru unyi n’ihe gbasara mmekọahụ na ha"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 377,
+      "original": "Kpọọ jobs 3 a na-ahụkarị na porn movies",
+      "propuesta": "Kpọọ ọrụ 3 a na-ahụkarị n’ihe nkiri mmekọahụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 378,
+      "original": "Kpọọ reality shows 3 ị ga-defend na 'ọ bụghị trash TV'",
+      "propuesta": "Kpọọ mmemme telivishọn 3 gbasara ndụ n’ezie ị ga-agbachitere, kwuo na ha abụghị ihe efu"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 379,
+      "original": "Kwuo ihe 3 kpatara ị ga-eji nye mmadụ fake phone number",
+      "propuesta": "Kwuo ihe 3 kpatara ị ga-eji nye mmadụ nọmba ekwentị ụgha"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 380,
+      "original": "Kwuo ihe 3 kpatara ị ga-eji hapụ socks gị n’ụkwụ mgbe ị na-eme sex",
+      "propuesta": "Kwuo ihe 3 kpatara ị ga-eji hapụ sọks gị n’ụkwụ mgbe ị na-enwe mmekọahụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 381,
+      "original": "Kwuo ihe 3 kpatara ị ga-eji mee sex n’udo",
+      "propuesta": "Kwuo ihe 3 kpatara ị ga-eji nwee mmekọahụ n’enweghị mkpọtụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 382,
+      "original": "Kwuo ihe 3 kpatara ị ga-eji mee anal bleaching",
+      "propuesta": "Kwuo ihe 3 kpatara ị ga-eji mee ka akpụkpọ ahụ gbara oghere ike gị gburugburu chaa ọkụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 383,
+      "original": "Kwuo ihe 3 kpatara ị gaghị eme sex n’ime shower",
+      "propuesta": "Kwuo ihe 3 kpatara ị gaghị enwe mmekọahụ mgbe ị na-asa ahụ n’okpuru mmiri na-asọ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 384,
+      "original": "Kwuo ihe 3 kpatara ị ga-eji jụ threesome",
+      "propuesta": "Kwuo ihe 3 kpatara ị ga-eji jụ ka mmadụ atọ nwee mmekọahụ ọnụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 385,
+      "original": "Kwuo ihe 3 kpatara ị ga-eji nwee fake nails",
+      "propuesta": "Kwuo ihe 3 kpatara ị ga-eji tinye mbọ aka e mere eme"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 386,
+      "original": "Kwuo ihe 3 kpatara ị ga-eji tee Caesar dressing n’elu private parts gị",
+      "propuesta": "Kwuo ihe 3 kpatara ị ga-eji tee ihendori Caesar n’elu amụ gị"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 387,
+      "original": "Kwuo ihe 3 kpatara ị ga-eji jiri chastity belt",
+      "propuesta": "Kwuo ihe 3 kpatara ị ga-eji yiri eriri nche na-egbochi mmekọahụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 388,
+      "original": "Kwuo ihe 3 kpatara i kwesịrị ime sex na nne friend gị",
+      "propuesta": "Kwuo ihe 3 kpatara gị na nne enyi gị ji kwesị inwe mmekọahụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 390,
+      "original": "Kpọọ reactions 3 ma mmadụ gwa gị na o nwere chlamydia mgbe unu mechara sex",
+      "propuesta": "Kpọọ mmeghachi omume 3 ma mmadụ gwa gị na o nwere ọrịa chlamydia mgbe unu mechara nwee mmekọahụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 391,
+      "original": "Kpọọ kings ma ọ bụ queens 3 si mba dị iche iche",
+      "propuesta": "Kpọọ aha ndị eze nwoke ma ọ bụ ndị eze nwanyị 3 si mba dị iche iche"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 392,
+      "original": "Kpọọ signs 3 na-egosi na penis ya pere mpe",
+      "propuesta": "Kpọọ akara 3 na-egosi na amụ ya pere mpe"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 393,
+      "original": "Kpọọ signs 3 na-egosi na penis ya buru nnukwu ibu",
+      "propuesta": "Kpọọ akara 3 na-egosi na amụ ya buru nnukwu ibu"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 394,
+      "original": "Kpọọ series 3 ị ga-achọ ibi n’ime world ha",
+      "propuesta": "Kpọọ usoro ihe nkiri 3 ị ga-achọ ibi n’ime ụwa ha"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 395,
+      "original": "Kpọọ ụzọ 3 ndị ọzọ e si asị 'mee sex'",
+      "propuesta": "Kpọọ ụzọ okwu 3 ndị ọzọ e si asị ‘nwee mmekọahụ’"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 396,
+      "original": "Kpọọ situations 3 car gị ekwesịghị break down ma ọlị",
+      "propuesta": "Kpọọ ọnọdụ 3 ebe ụgbọala gị ekwesịghị imebi ma ọlị"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 397,
+      "original": "Kpọọ situations 3 ị ga-eti mkpu 'Ọ bụghị ebe ahụ!'",
+      "propuesta": "Kpọọ ọnọdụ 3 ị ga-eti mkpu ‘Ọ bụghị ebe ahụ!’"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 398,
+      "original": "Kpọọ message types 3 ị na-enweta, gụọ, ma hapụ na-enweghị reply",
+      "propuesta": "Kpọọ ụdị ozi 3 ị na-enweta, gụọ, ma hapụ n’enweghị azịza"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 399,
+      "original": "Kpọọ uses 3 nke police baton",
+      "propuesta": "Kpọọ ụzọ 3 a pụrụ iji osisi ndị uwe ojii"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 400,
+      "original": "Kpọọ advantages 3 nke ime sex na best friend gị",
+      "propuesta": "Kpọọ uru 3 nke gị na ezigbo enyi gị inwe mmekọahụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 401,
+      "original": "Kpọọ advantages 3 nke ịbụ under 18",
+      "propuesta": "Kpọọ uru 3 nke ịbụ onye na-erubeghị afọ 18"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 402,
+      "original": "Kpọọ famous people 3 gara prison",
+      "propuesta": "Kpọọ ndị ama ama 3 gara ụlọ mkpọrọ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 403,
+      "original": "Kpọọ porn categories 3 kacha weird",
+      "propuesta": "Kpọọ ụdị ihe nkiri mmekọahụ 3 kacha dị iche"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 404,
+      "original": "Kpọọ body parts gị 3 ị na-asa obere karịa ndị ọzọ",
+      "propuesta": "Kpọọ akụkụ ahụ gị 3 ị na-asacha obere karịa ndị ọzọ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 405,
+      "original": "Kpọọ ebe 3 kacha mma n’ụlọ iji mee sex",
+      "propuesta": "Kpọọ ebe 3 kacha mma n’ụlọ iji nwee mmekọahụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 406,
+      "original": "Kpọọ shows 3 kacha mma ị na-ele mgbe ị bụ nwata",
+      "propuesta": "Kpọọ mmemme telivishọn 3 kacha mma ị na-ekiri mgbe ị bụ nwata"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 407,
+      "original": "Kpọọ gifts 3 kacha njọ i nwetala",
+      "propuesta": "Kpọọ onyinye 3 kacha njọ i nwetala"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 408,
+      "original": "Kpọọ zodiac signs 3 kacha njọ",
+      "propuesta": "Kpọọ akara kpakpando ọmụmụ 3 kacha njọ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 409,
+      "original": "Kpọọ fears gị 3 kacha ibu",
+      "propuesta": "Kpọọ ihe 3 kacha atụ gị egwu"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 410,
+      "original": "Kpọọ physical features gị 3 kacha mma",
+      "propuesta": "Kpọọ àgwà mma ahụ gị 3 kacha mma"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 413,
+      "original": "A kpọrọ gị party, ị ga-eburu ihe 3 aha ha ji first letter nke aha gị amalite. Gịnị ka ị ga-eburu?",
+      "propuesta": "A kpọrọ gị oriri, ị ga-eburu ihe 3 aha ha ji mkpụrụedemede mbụ nke aha gị amalite. Gịnị ka ị ga-eburu?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 0,
+      "original": "Onye ka o yikarịrị ka ọ na-adị clueless ntakịrị?",
+      "propuesta": "Onye ka o yikarịrị ka ọ naghị aghọta ihe ntakịrị?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 1,
+      "original": "Onye ka o yikarịrị ka a ga-kidnap?",
+      "propuesta": "Onye ka o yikarịrị ka a ga-atọrọ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 2,
+      "original": "Onye ka ị ga-akpọ first ma ọ bụrụ na unu chọrọ iwepụ dead body?",
+      "propuesta": "Onye ka ị ga-akpọ ozugbo ma ọ bụrụ na unu chọrọ iwepụ ozu mmadụ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 3,
+      "original": "Onye ka ị gaghị include n’ime imaginary robbery?",
+      "propuesta": "Onye ka ị gaghị etinye n’atụmatụ izu ohi unu na-eche n’echiche?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 5,
+      "original": "Onye kacha show off na social media?",
+      "propuesta": "Onye kacha egosi onwe ya n’elu mgbasa ozi mmekọrịta mmadụ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 7,
+      "original": "Onye ka o yikarịrị ka ọ ga-ejedebe na prison?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-ejedebe n’ụlọ mkpọrọ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 8,
+      "original": "Onye ka o yikarịrị ka ọ ga-anọ ọtụtụ afọ na desert island?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-adị ndụ ọtụtụ afọ n’àgwàetiti mmadụ na-ebighị?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 9,
+      "original": "Onye ka o yikarịrị ka ọ ga-abanye reality show dịka Big Brother Naija?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-eso na mmemme telivishọn gbasara ndụ n’ezie dịka Big Brother Naija?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 10,
+      "original": "Onye ka o yikarịrị ka ọ ka na-eji stuffed toy ehi ụra?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ka na-ejide anụmanụ e mere eme dị nro ehi ụra?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 12,
+      "original": "Onye ka o yikarịrị ka ọ ga-aṅụ alcohol n’ụtụtụ?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-aṅụ mmanya na-egbu egbu n’ụtụtụ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 13,
+      "original": "Onye kacha kiss nke ọma?",
+      "propuesta": "Onye kacha asusu ọnụ nke ọma?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 14,
+      "original": "Onye kacha drive badly?",
+      "propuesta": "Onye kacha anya ụgbọala nke jọgburu onwe ya?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 15,
+      "original": "Onye ka o yikarịrị ka ọ ga-enweta ọrụ na circus?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-enweta ọrụ n’ebe ngosi acrobat na ihe ọchị?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 16,
+      "original": "Onye kacha eche na ọ hot karịa ka ọ dị n’ezie?",
+      "propuesta": "Onye kacha eche na ọ na-adọrọ mmasị n’ihe gbasara mmekọahụ karịa ka ọ dị n’ezie?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 17,
+      "original": "Onye ka o yikarịrị ka ọ ga-ekwu joke ma onye ọ bụla agaghị achị ọchị?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-ekwu njakịrị ma onye ọ bụla agaghị achị ọchị?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 18,
+      "original": "Onye ka o yikarịrị ka ọ ga-apụ n’anya n’etiti night out?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-apụ n’anya n’etiti oriri n’abalị?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 19,
+      "original": "Onye ka o yikarịrị ka ọ ga-asị 'anaghị m aṅụ n’abalị a' ma mechaa drunk?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-asị ‘anaghị m aṅụ mmanya n’abalị a’ ma mmanya mechaa gbuo ya?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 20,
+      "original": "Onye ka o yikarịrị ka ọ ga-asị 'abụghị m racist, mana…'?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-asị ‘anaghị m akpa ókè agbụrụ, mana…’?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 22,
+      "original": "Onye kacha miss partner ya mgbe partner ahụ anọghị?",
+      "propuesta": "Onye kacha atụ uche onye ya na ya na-akpa mgbe onye ahụ anọghị?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 23,
+      "original": "Onye ka o yikarịrị ka ọ ka ga-adị hot mgbe ọ dị afọ 70?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-akacha adọrọ mmasị n’ihe gbasara mmekọahụ mgbe ọ dị afọ 70?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 24,
+      "original": "Onye ka o yikarịrị ka likes na social media ga-ejide isi ya?",
+      "propuesta": "Onye ka o yikarịrị ka ọnụọgụ ndị gosiri na ha hụrụ ozi ya n’anya n’elu mgbasa ozi ga-ejide isi ya?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 25,
+      "original": "Onye ka o yikarịrị ka ọ ga-eme sex n’abalị a?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-enwe mmekọahụ n’abalị a?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 28,
+      "original": "Onye ka o yikarịrị ka ọ bụ nwa kacha ugly mgbe ọ bụ nwata?",
+      "propuesta": "Onye ka o yikarịrị ka ọ bụ nwa kacha njọ n’anya mgbe ọ bụ nwata?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 29,
+      "original": "Onye ka o yikarịrị ka ọ ga-enwe obi ụtọ karịa ma ọ biri na 1980s?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-enwe obi ụtọ karịa ma ọ biri n’afọ 1980 ruo 1989?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 30,
+      "original": "Onye ka o yikarịrị ka ọ ga-emeri lottery ma tufuo ticket?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-emeri lọtrị ma tụfuo tiketi ya?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 31,
+      "original": "Onye ka o yikarịrị ka ọ ga-emeri Hunger Games?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-emeri The Hunger Games?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 32,
+      "original": "Onye ka o yikarịrị ka ọ ga-enweta Olympic medal?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-enweta ihe nrite n’egwuregwu Olympic?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 33,
+      "original": "Onye ka o yikarịrị ka ọ ga-enweta Paralympic medal?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-enweta ihe nrite n’egwuregwu Paralympic?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 34,
+      "original": "Onye ka o yikarịrị ka ọ ga-edina dịka starfish n’oge sex?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-edina dị ka kpakpando oké osimiri n’oge mmekọahụ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 35,
+      "original": "Onye kacha eme noise n’elu akwa?",
+      "propuesta": "Onye kacha eme mkpọtụ n’elu akwa?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 36,
+      "original": "Onye kacha mma na oral sex?",
+      "propuesta": "Onye kacha mma n’iji ọnụ nwee mmekọahụ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 37,
+      "original": "Onye kacha ajụ ọtụtụ ajụjụ mgbe movie ma ọ bụ series na-aga?",
+      "propuesta": "Onye kacha ajụ ọtụtụ ajụjụ mgbe ihe nkiri ma ọ bụ usoro ihe nkiri na-aga?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 38,
+      "original": "Onye ka o yikarịrị ka ọ ga-ajụ question dị ezigbo stupid?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-ajụ ajụjụ nzuzu?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 39,
+      "original": "Onye ka o yikarịrị ka ọ lickela pussy kacha ọtụtụ n’ime ndụ ya?",
+      "propuesta": "Onye ka o yikarịrị ka ọ rachala ikpu kacha ọtụtụ n’ime ndụ ya?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 40,
+      "original": "Onye ka o yikarịrị ka ọ suckela dicks kacha ọtụtụ n’ime ndụ ya?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ṅụọla amụ kacha ọtụtụ n’ime ndụ ya?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 41,
+      "original": "Onye ka o yikarịrị ka ọ na-pretend na ọ na-aṅụ kemgbe game malitere?",
+      "propuesta": "Onye ka o yikarịrị ka ọ na-eme ka à ga-asị na ọ na-aṅụ mmanya kemgbe egwuregwu malitere?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 42,
+      "original": "Onye ka o yikarịrị ka ọ meela sex kacha ọtụtụ n’izu a?",
+      "propuesta": "Onye ka o yikarịrị ka ọ nweela mmekọahụ ugboro kacha ọtụtụ n’izu a?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 43,
+      "original": "Onye ka o yikarịrị ka ọ ga-agba kitchen ọkụ mgbe ọ na-esi nri?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-agba ụlọ ọkụ mgbe ọ na-esi nri?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 44,
+      "original": "Onye ka o yikarịrị ka ọ ga-mess up flirting? Ọ bụrụ na ọ nweta hookup n’abalị a, nye ya rematch",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-emejọ ihe mgbe ọ na-agbalị ịdọta ịhụnanya mmadụ? Ọ bụrụ na o merie n’abalị a, nye ya ohere ọzọ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 47,
+      "original": "Onye ka o yikarịrị ka partner ya ga-cheat ya?",
+      "propuesta": "Onye ka o yikarịrị ka onye ya na ya na-akpa ga-aghọgbu ya?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 48,
+      "original": "Onye ka o yikarịrị ka ọ ga-ezuru friend ya partner?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-anapụ enyi ya onye enyi ahụ na ya na-akpa?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 49,
+      "original": "Onye ka o yikarịrị ka ọ ga-ewere jacket 'just in case' mgbe mmadụ niile kwuru na ọkụ dị?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-ewere jaketị sị ‘ka m nwee ya ma ọ bụrụ na achọrọ ya’, mgbe okpomọkụ dị 30°C?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 50,
+      "original": "Onye ka o yikarịrị ka ọ nwere condom n’ahụ ya?",
+      "propuesta": "Onye ka o yikarịrị ka o ji kondọm?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 51,
+      "original": "Onye ka o yikarịrị ka ọ ga-egbu mmadụ by accident?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-egbu mmadụ n’amaghị ama?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 52,
+      "original": "Onye kacha ekwu maka ex ya?",
+      "propuesta": "Onye kacha ekwu maka onye ya na ya kpaburu?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 53,
+      "original": "Onye ka o yikarịrị ka ọ ga-anwụ first na zombie apocalypse?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-anwụ mbụ mgbe ndị nwụrụ anwụ bilitere ịwakpo mmadụ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 54,
+      "original": "Onye ka o yikarịrị ka ọ ga-anwụ first na horror movie?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-anwụ mbụ n’ihe nkiri egwu?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 55,
+      "original": "Onye ka o yikarịrị ka ọ ga-anwụ n’ihi stupid thing o mere?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-anwụ n’ihi ihe nzuzu o mere?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 56,
+      "original": "Onye ka o yikarịrị ka ọ ga-anwụ virgin?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-anwụ n’enweghị mmekọahụ ọ bụla?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 57,
+      "original": "Onye kacha chọọ drink ọzọ ugbu a?",
+      "propuesta": "Onye kacha chọọ iko mmanya ọzọ ugbu a?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 58,
+      "original": "Onye ka o yikarịrị ka ọ chọrọ new liver urgently?",
+      "propuesta": "Onye ka o yikarịrị ka ọ chọrọ imeju ọhụrụ ngwa ngwa?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 59,
+      "original": "Onye kacha anaghị aza messages?",
+      "propuesta": "Onye kacha anaghị aza ozi?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 60,
+      "original": "Onye kacha anaghị ekwe ka ndị ọzọ kwuo okwu n’ime conversation?",
+      "propuesta": "Onye kacha anaghị ekwe ka ndị ọzọ kwuo okwu n’oge mkparịta ụka?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 61,
+      "original": "Onye ka o yikarịrị ka ọ gaghị adị ogologo n’elu akwa?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-emecha ngwa ngwa n’oge mmekọahụ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 62,
+      "original": "Onye ka o yikarịrị ka underwear adịghị ya ugbu a?",
+      "propuesta": "Onye ka o yikarịrị ka uwe ime adịghị ya ugbu a?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 63,
+      "original": "Onye ka o yikarịrị ka ọ gaghị echeta ihe ọ bụla mgbe night out gasịrị?",
+      "propuesta": "Onye ka o yikarịrị ka ọ gaghị echeta ihe ọ bụla mgbe oriri abalị gasịrị?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 65,
+      "original": "Onye ka o yikarịrị ka ọ ga-atụfu phone ya?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-atụfu ekwentị ya?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 66,
+      "original": "Onye ka o yikarịrị ka ọ ga-atụfu passport ya na holiday?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-atụfu paspọtụ ya n’oge ezumike?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 67,
+      "original": "Onye ka o yikarịrị ka ọ ga-abụ last person ga-atụfu virginity?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-enwe mmekọahụ nke mbụ mgbe ndị ọzọ niile nwela ya?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 68,
+      "original": "Onye ka o yikarịrị ka ọ ga-cheat partner ya?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-aghọgbu onye ya na ya na-akpa?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 69,
+      "original": "Onye ka o yikarịrị ka ọ ga-enye nwa ya aha character sitere na series, movie ma ọ bụ video game?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-enye nwa ya aha onye agwa sitere n’usoro ihe nkiri, ihe nkiri ma ọ bụ egwuregwu vidio?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 71,
+      "original": "Onye ka o yikarịrị ka ọ ga-burn calories kacha ọtụtụ n’oge sex?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-eji ike ahụ ya kacha ọtụtụ n’oge mmekọahụ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 72,
+      "original": "Onye ka o yikarịrị ka ọ ga-eji condom e jirila eme ihe ọzọ?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-eji kondọm e jirila eme ihe ọzọ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 73,
+      "original": "Onye ka o yikarịrị ka ọ ga-eme sex na nne ma ọ bụ nna nke onye nọ ebe a?",
+      "propuesta": "Onye ka o yikarịrị ka ya na nne ma ọ bụ nna nke onye nọ ebe a ga-enwe mmekọahụ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 74,
+      "original": "Onye kacha asị 'ee' nye plan ọ bụla?",
+      "propuesta": "Onye kacha asị ‘ee’ n’atụmatụ ọ bụla?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 75,
+      "original": "Onye ka o yikarịrị ka ọ ga-agbanwe aha ya ma kwaga country ọzọ?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-agbanwe aha ya ma kwaga mba ọzọ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 76,
+      "original": "Onye ka o yikarịrị ka ọ ga-alụ first?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-alụ di ma ọ bụ nwunye mbụ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 77,
+      "original": "Onye ka o yikarịrị ka ọ ga-ahapụ ihe niile gaa religious life?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-abụ sista n’ụlọ ụka?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 78,
+      "original": "Onye ka o yikarịrị ka ọ ga-abụ stripper?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-abụ onye na-eyipụ uwe ya mgbe ọ na-agba egwu?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 79,
+      "original": "Onye ka o yikarịrị ka ọ ga-yipụ naked n’ihu ọha?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-eyipụ uwe gba ọtọ n’ihu ọha?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 80,
+      "original": "Onye ka o yikarịrị ka ọ ga-ehi ụra na class?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-ehi ụra n’ụlọ akwụkwọ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 81,
+      "original": "Onye ka o yikarịrị ka ọ ga-abụ friend na stranger n’ime night out?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-eme enyi na onye ọ na-amaghị n’oriri abalị?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 82,
+      "original": "Onye ka o yikarịrị ka ọ ga-abụ famous?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-abụ onye ama ama?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 83,
+      "original": "Onye ka o yikarịrị ka ọ ga-abụ rich na casino?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-aba ọgaranya n’ụlọ ịgba chaa chaa?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 84,
+      "original": "Onye ka o yikarịrị ka ọ ga-pierce private parts ya?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-amapu akụkụ ahụ ya nke mmekọahụ iji tinye ihe ịchọ mma?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 85,
+      "original": "Onye ka o yikarịrị ka condoms ya ga-expire?",
+      "propuesta": "Onye ka o yikarịrị ka oge eji kondọm ya ga-agwụ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 86,
+      "original": "Onye ka o yikarịrị ka ọ ga-ekpughe secret by mistake?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-ekpughe ihe nzuzo n’amaghị ama?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 87,
+      "original": "Onye kacha ekwere ihe ọ bụla? Player ahụ ṅụọ sips 3. Ọ bụrụ na o kwere nke a kwa, hapụ ya ṅụọ 3 niile. Ọ bụrụ na o kwenyeghị, ṅụọ naanị 1",
+      "propuesta": "Onye kacha ekwere ihe ọ bụla? Onye egwuregwu ahụ ṅụọ ntakịrị ugboro atọ. Ọ bụrụ na o kwere nke a kwa, hapụ ya ka ọ ṅụọ atọ niile. Ọ bụrụ na o kwenyeghị, ka ọ ṅụọ naanị otu"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 88,
+      "original": "Onye ka o yikarịrị ka ọ ga-masturbate n’ihu ọha?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-egbo onwe ya agụụ mmekọahụ n’ihu ọha?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 89,
+      "original": "Onye kacha masturbate?",
+      "propuesta": "Onye kacha egbo onwe ya agụụ mmekọahụ ugboro ugboro?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 90,
+      "original": "Onye ka o yikarịrị ka ọ ga-abanye fight?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-abanye n’agha ọgụ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 91,
+      "original": "Onye kacha echefu birthdays ndị mmadụ?",
+      "propuesta": "Onye kacha echefu ụbọchị ọmụmụ ndị mmadụ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 92,
+      "original": "Onye ka o yikarịrị ka ọ ga-echefu birthday partner ya?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-echefu ụbọchị ọmụmụ onye ya na ya na-akpa?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 93,
+      "original": "Onye ka o yikarịrị ka isi ya ga-apụ?",
+      "propuesta": "Onye ka o yikarịrị ka ntutu isi ya ga-apụ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 95,
+      "original": "Onye ka o yikarịrị ka ọ ga-tattoo aha onye ọ zutere naanị otu izu gara aga?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-egbu akara aha onye ọ zutere naanị otu izu gara aga n’akpụkpọ ahụ ya?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 96,
+      "original": "Onye ka o yikarịrị ka ọ ga-fart ma gọnahụ ruo ọgwụgwụ?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-agba ike ma gọnahụ ya?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 97,
+      "original": "Onye ka o yikarịrị ka ọ ga-ala first n’abalị a?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-ala mbụ n’abalị a?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 98,
+      "original": "Onye ka o yikarịrị ka a adoptela?",
+      "propuesta": "Onye ka o yikarịrị ka a kuchiri dịka nwa?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 99,
+      "original": "Onye ka o yikarịrị ka ọ ga-abụ VIP customer na brothel?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-abụ onye ahịa a na-asọpụrụ n’ụlọ ndị akwụna?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 100,
+      "original": "Onye kacha controlling?",
+      "propuesta": "Onye kacha achọ ịchịkwa ndị ọzọ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 101,
+      "original": "Onye ka o yikarịrị ka police ga-ejide?",
+      "propuesta": "Onye ka o yikarịrị ka ndị uwe ojii ga-ejide?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 102,
+      "original": "Onye ka o yikarịrị ka ọ ga-abụ first person ga-enwe ụmụaka?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-enwe ụmụaka mbụ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 103,
+      "original": "Onye ka o yikarịrị ka ọ ga-abụ unfaithful?",
+      "propuesta": "Onye ka o yikarịrị ka ọ gaghị akwụwa aka ọtọ n’ebe onye ya na ya na-akpa nọ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 104,
+      "original": "Onye ka o yikarịrị ka partner ya ga-support financially?",
+      "propuesta": "Onye ka o yikarịrị ka onye ya na ya na-akpa ga na-enye ya ego maka ndụ ya?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 105,
+      "original": "Onye ka o yikarịrị ka ọ ga-abụ poor?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-abụ ogbenye?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 106,
+      "original": "Onye ka o yikarịrị ka ọ ga-dodge kiss dịka pro?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-abụ ọkachamara n’izere nsusu ọnụ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 107,
+      "original": "Onye ka o yikarịrị ka ọ ga-abụ sugar baby?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-akpa onye ọgaranya tọrọ ya nke na-enye ya ego?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 108,
+      "original": "Onye ka o yikarịrị ka ọ ga-abụ submissive n’oge sex?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-ekwe ka onye nke ọzọ chịkwaa ya n’oge mmekọahụ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 109,
+      "original": "Onye ka o yikarịrị ka o nwere sex obsession na nzuzo?",
+      "propuesta": "Onye kacha nwee mmasị gabigara ókè n’ihe niile na nzuzo?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 110,
+      "original": "Onye ka o yikarịrị ka ọ ga-survive Squid Game?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-alanarị Squid Game?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 111,
+      "original": "Onye ka o yikarịrị ka ọ ga-post photo n’enweghị mmasị ma ndị ọzọ dị ugly n’ime ya?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-ebipụta foto n’elu mgbasa ozi n’echeghị ma ndị ọzọ dị njọ n’anya n’ime ya?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 113,
+      "original": "Onye ka o yikarịrị ka ọ ga-ewe izu abụọ tupu o zaa message?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-ewe izu abụọ tupu o zaa ozi?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 114,
+      "original": "Onye ka o yikarịrị ka ọ ga-enyere gị mgbe ị na-vomit n’elu toilet? Angel a nwere ike inye sip ya onye ọzọ ma ọ chọọ",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-enyere gị aka mgbe ị na-agbọ agbọ n’elu ụlọ mposi? Mmụọ ozi a nwere ike ikenye onye ọzọ ihe ọ ga-aṅụ ma ọ chọọ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 115,
+      "original": "Onye ka o yikarịrị ka ọ nwere dildo kacha ibu?",
+      "propuesta": "Onye ka o yikarịrị ka o nwere amụ e mere eme kacha ibu?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 116,
+      "original": "Onye ka o yikarịrị ka a ga-ban ya na nightclub?",
+      "propuesta": "Onye ka o yikarịrị ka a ga-amachibido ya ịbanye n’ebe a na-agba egwu n’abalị?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 117,
+      "original": "Onye ka o yikarịrị ka o meela sex ọtụtụ ugboro n’otu ụbọchị karịa ndị ọzọ?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-enwe mmekọahụ ugboro kacha ọtụtụ n’otu ụbọchị?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 118,
+      "original": "Onye ka o yikarịrị ka o nwere pubic hair kacha ọtụtụ?",
+      "propuesta": "Onye ka o yikarịrị ka o nwere ajị amụ ma ọ bụ ikpu kacha ọtụtụ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 119,
+      "original": "Onye ka o yikarịrị ka butt ya kacha mma?",
+      "propuesta": "Onye ka o yikarịrị ka ike ya kacha mma?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 120,
+      "original": "Onye ka o yikarịrị ka nne na nna ya bụ brother na sister?",
+      "propuesta": "Onye ka o yikarịrị ka nne na nna ya bụ nwanne nwoke na nwanne nwanyị?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 121,
+      "original": "Onye ka o yikarịrị ka music taste ya kacha njọ?",
+      "propuesta": "Onye ka o yikarịrị ka nhọrọ egwu ya kacha njọ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 122,
+      "original": "Onye ka o yikarịrị ka o nwere sexual performance problems?",
+      "propuesta": "Onye ka o yikarịrị ka o nwere nsogbu inwe mmekọahụ nke ọma?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 123,
+      "original": "Onye ka o yikarịrị ka ọ ga-eme sex na onye ọ na-eche na ọ dị ugly?",
+      "propuesta": "Onye ka o yikarịrị ka ya na onye na-adịghị mma n’anya ga-enwe mmekọahụ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 124,
+      "original": "Onye ka o yikarịrị ka ọ ga-eme sex na teacher iji nweta mark ka mma?",
+      "propuesta": "Onye ka o yikarịrị ka ya na onye nkuzi ga-enwe mmekọahụ iji nweta akara ule ka mma?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 125,
+      "original": "Onye ka o yikarịrị ka ọ ga-enwe unplanned pregnancy ma ọ bụ mee ka onye ọzọ nwee ya?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-atụrụ ime n’atụghị anya ya ma ọ bụ mee ka onye ọzọ tụụrụ ime n’amaghị ama?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 126,
+      "original": "Onye ka o yikarịrị ka ọ ga-enweta reality show nke ya?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-enweta mmemme telivishọn gbasara ndụ ya?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 127,
+      "original": "Onye ka o yikarịrị ka ọ ga-ahapụ partner ya first?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-ahapụ onye ya na ya na-akpa mbụ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 128,
+      "original": "Onye ka o yikarịrị ka ọ ga-ejedebe n’abalị a na-vomit?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-agbọ agbọ tupu abalị a agwụ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 130,
+      "original": "Onye ka o yikarịrị ka ọ ga-arụ ọrụ na farm?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-arụ ọrụ n’ugbo?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 131,
+      "original": "Onye ka o yikarịrị ka ọ ga-aga nightclub ma ghara ịdance otu ugboro?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-aga ebe a na-agba egwu n’abalị ma ghara ịgba egwu otu ugboro?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 132,
+      "original": "Onye kacha ele porn?",
+      "propuesta": "Onye kacha ekiri ihe nkiri mmekọahụ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 133,
+      "original": "Onye ka o yikarịrị ka ọ ga-alaghachi na ex ya?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-alaghachi n’ebe onye ya na ya kpaburu nọ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 0,
+      "original": "Ị ga-ahọrọ ime sex na nkịta ma ọ bụ na nna gị?",
+      "propuesta": "Ị ga-ahọrọ inwe mmekọahụ na nkịta ma ọ bụ na nna gị?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 1,
+      "original": "Ị ga-ahọrọ ịsa cold shower n’ime winters 3 ma ọ bụ ka mmadụ 3 ọzọ ị ga-ahụ n’anya reject gị niile?",
+      "propuesta": "Ị ga-ahọrọ iji mmiri oyi saa ahụ n’oge oyi 3, ka ọ bụ ka mmadụ 3 ọzọ ị ga-ahụ n’anya jụ gị?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 2,
+      "original": "Ị ga-ahọrọ ṅụọ mmiri public swimming pool ma ọ bụ rie puff-puff i wetara site na dustbin?",
+      "propuesta": "Ị ga-ahọrọ ịṅụ mmiri ọdọ mmiri ọha a na-egwu mmiri na ya, ka ọ bụ iri puff-puff i wepụtara n’ebe a na-ekpofu ahịhịa?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 3,
+      "original": "Ị ga-ahọrọ ṅụọ shot site na belly button nwere ntutu ma ọ bụ French-kiss onye enweghị ezé?",
+      "propuesta": "Ị ga-ahọrọ ịṅụ obere iko mmanya site n’otubo nwere ajị, ka ọ bụ iji ire susuo onye na-enweghị ezé ọnụ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 4,
+      "original": "Ị ga-ahọrọ ka sex gị gbanwee mgbe ọ bụla i sneeze ma ọ bụ ka ị ghara ịmata ọdịiche dị n’etiti baby na cupcake?",
+      "propuesta": "Ị ga-ahọrọ ịgbanwe ịbụ nwoke ma ọ bụ nwanyị mgbe ọ bụla ị zere ọnụ, ka ọ bụ ghara ịmata ọdịiche dị n’etiti nwa ọhụrụ na obere achịcha?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 5,
+      "original": "Ị ga-ahọrọ ka ị na-slip mgbe ọ bụla ị na-eje ije ma ọ bụ ka naanị all fours ka ị na-eji aga?",
+      "propuesta": "Ị ga-ahọrọ ka ị na-amị amị mgbe ọ bụla ị na-eje ije, ka ọ bụ ka ị na-aga naanị n’aka na ikpere?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 6,
+      "original": "Ị ga-ahọrọ iri porridge kwa ụbọchị otu afọ ma ọ bụ ka little toe gị kụọ furniture kwa ụbọchị ọnwa 3?",
+      "propuesta": "Ị ga-ahọrọ iri ofe ọka kwa ụbọchị otu afọ, ka ọ bụ ka mkpịsị ụkwụ gị kacha nta na-akụ arịa ụlọ kwa ụbọchị ọnwa 3?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 7,
+      "original": "Ị ga-ahọrọ iri naanị salad ruo ọnwụ gị ma ọ bụ rie human flesh otu ugboro?",
+      "propuesta": "Ị ga-ahọrọ iri naanị salad ruo ọnwụ gị, ka ọ bụ iri anụ mmadụ otu ugboro?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 8,
+      "original": "Ị ga-ahọrọ iri pet gị ma ọ bụ ka pet gị rie gị?",
+      "propuesta": "Ị ga-ahọrọ iri anụ ụlọ gị, ka ọ bụ ka anụ ụlọ gị rie gị?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 9,
+      "original": "Ị ga-ahọrọ ibi na onye na-abụ abụ off-key mgbe niile ma ọ bụ onye hụrụ cooking n’anya mana nri ya jọgburu?",
+      "propuesta": "Ị ga-ahọrọ ibi na onye na-abụ abụ na-enweghị ụda ziri ezi mgbe niile, ka ọ bụ onye hụrụ isi nri n’anya mana nri ya jọgburu?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 10,
+      "original": "Ị ga-ahọrọ orgasm mgbe ọ bụla mmadụ jụrụ 'Ebee ka ị na-aga?' ma ọ bụ vomit n’ahụ gị mgbe ọ bụla Shakira song kpọrọ?",
+      "propuesta": "Ị ga-ahọrọ iru oke ụtọ mmekọahụ mgbe ọ bụla mmadụ jụrụ ‘Ebee ka ị na-aga?’, ka ọ bụ ịgbọ agbọ n’ahụ gị mgbe ọ bụla egwu Shakira dara?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 11,
+      "original": "Ị ga-ahọrọ iche na partner gị na-cheat gị mgbe ọ naghị eme ya ma ọ bụ ka ọ cheat gị n’ezie ma ị ghara ịmata?",
+      "propuesta": "Ị ga-ahọrọ iche na onye gị na ya na-akpa na-aghọgbu gị mgbe ọ naghị eme ya, ka ọ bụ ka ọ ghọgbuo gị n’ezie ma ị ghara ịmata?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 12,
+      "original": "Ị ga-ahọrọ accidentally like old photo nke ex gị ma ọ bụ mistakenly send nude gaa work WhatsApp group?",
+      "propuesta": "Ị ga-ahọrọ igosi n’amaghị ama na ị hụrụ foto ochie onye gị na ya kpaburu n’anya, ka ọ bụ izipụ foto ị gba ọtọ n’amaghị ama n’otu WhatsApp nke ọrụ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 13,
+      "original": "Ị ga-ahọrọ ime anal sex na goat ma onye ọ bụla ghara ịma, ma ọ bụ ghara ime ihe ọ bụla mana onye ọ bụla kwenye na i mere ya? N’etiti anyị, sex bụ sex…",
+      "propuesta": "Ị ga-ahọrọ inwe mmekọahụ site n’oghere ike nke ewu ma onye ọ bụla ghara ịma, ma ọ bụ ghara ime ya mana onye ọ bụla kwenye na i mere ya? N’etiti anyị, mmekọahụ bụ mmekọahụ…"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 14,
+      "original": "Ị ga-ahọrọ iji ezé wepụ body hair nke homeless person ma ọ bụ ka gorilla high on cocaine masturbate gị n’ike niile?",
+      "propuesta": "Ị ga-ahọrọ iji ezé wepụ ajị ahụ onye na-enweghị ebe obibi, ka ọ bụ ka gorilla ṅụrụ kokain nye gị ụtọ mmekọahụ n’aka ya n’ike niile?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 15,
+      "original": "Ị ga-ahọrọ iteta n’ime car boot n’amaghị otu i si ruo ebe ahụ ma ọ bụ mepee car boot gị hụ mmadụ na-ehi ụra n’ime ya?",
+      "propuesta": "Ị ga-ahọrọ iteta n’ime akpa azụ ụgbọala n’amaghị otu i si ruo ebe ahụ, ka ọ bụ imepee akpa azụ ụgbọala gị hụ mmadụ na-ehi ụra n’ime ya?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 17,
+      "original": "Ị ga-ahọrọ ịbụ dominant ma ọ bụ submissive?",
+      "propuesta": "Ị ga-ahọrọ ịchịkwa onye nke ọzọ, ka ọ bụ ikwe ka onye nke ọzọ chịkwaa gị?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 18,
+      "original": "Ị ga-ahọrọ ịchọpụta na nne na nna gị na-eme orgy na mmadụ karịa 10 kwa weekend ma ọ bụ na ha na-eme BDSM?",
+      "propuesta": "Ị ga-ahọrọ ịchọpụta na nne na nna gị na-esonye n’emume ọtụtụ ndị na-enwe mmekọahụ ọnụ na mmadụ karịrị iri kwa ngwụsị izu, ma ọ bụ na ha na-eme BDSM?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 19,
+      "original": "Ị ga-ahọrọ ọrụ akwụ ụgwọ nke ọma n’ihi connections, mana onye ọ bụla kpọọ gị asị, ma ọ bụ rụọ ọrụ siri ike ịzọpụta ụmụaka maka obere ego na-enweghị recognition?",
+      "propuesta": "Ị ga-ahọrọ inweta ọrụ a na-akwụ ezigbo ụgwọ naanị n’ihi ndị ị maara ma onye ọ bụla kpọọ gị asị, ka ọ bụ rụọ ọrụ ruo ike ọgwụgwụ ịzọpụta ụmụaka maka obere ego n’enweghị onye na-asọpụrụ gị?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 20,
+      "original": "N’ime zombie apocalypse, ị ga-ahọrọ ka zombies nwụọ naanị ma ị rachaa ntị ha, ma ọ bụ ka ha hapụ gị naanị ma ị masturbate ha?",
+      "propuesta": "N’ọgwụgwụ ụwa nke ndị nwụrụ anwụ bilitere, ị ga-ahọrọ na ha ga-anwụ naanị ma ị rachaa ntị ha, ma ọ bụ na ha ga-ahapụ gị naanị ma i jiri aka mee ha ụtọ mmekọahụ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 21,
+      "original": "Ị ga-ahọrọ constipation otu afọ ma ọ bụ diarrhoea otu afọ?",
+      "propuesta": "Ị ga-ahọrọ ka nsị ghara ịpụta nke ọma otu afọ, ka ọ bụ ka afọ ọsịsa jide gị otu afọ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 22,
+      "original": "Ị ga-ahọrọ miss final penalty na World Cup final ma ọ bụ nwee ọrụ ịgwa ụmụaka na favourite childhood character ha adịghị n’ezie?",
+      "propuesta": "Ị ga-ahọrọ ịda ụkwụ n’ịkụ bọọlụ ntaramahụhụ ikpeazụ n’egwuregwu ikpeazụ iko mba ụwa, ka ọ bụ nwee ọrụ ịgwa ụmụaka na Santa Claus adịghị n’ezie?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 23,
+      "original": "Ị ga-ahọrọ inwe sex mgbe ọ bụla na onye ọ bụla ịchọrọ ma ọ bụ zụta ihe ọ bụla ịchọrọ mgbe ọ bụla?",
+      "propuesta": "Ị ga-ahọrọ inwe mmekọahụ mgbe ọ bụla gị na onye ọ bụla ịchọrọ, ka ọ bụ ịzụta ihe ọ bụla ịchọrọ mgbe ọ bụla?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 24,
+      "original": "Ị ga-ahọrọ inweta ego ga-agbanwe ndụ gị ma ọ bụ ka best friend gị nweta okpukpu 20 ya?",
+      "propuesta": "Ị ga-ahọrọ imeri naịra nde 70, ka ọ bụ ka ezigbo enyi gị merie naịra ijeri 1.4?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 25,
+      "original": "Ị ga-ahọrọ imeri lottery ma ọ bụ ka worst enemy gị tufuo ego ya niile?",
+      "propuesta": "Ị ga-ahọrọ imeri lọtrị, ka ọ bụ ka onye iro gị kacha njọ tụfuo ego ya niile?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 26,
+      "original": "Ị ga-ahọrọ iti mkpu 'Waka Waka' mgbe ọ bụla i orgasm ma ọ bụ orgasm mgbe ọ bụla Shakira kpọrọ?",
+      "propuesta": "Ị ga-ahọrọ iti mkpu ‘Waka Waka’ mgbe ọ bụla i ruru oke ụtọ mmekọahụ, ka ọ bụ iru oke ụtọ mmekọahụ mgbe ọ bụla egwu Shakira dara?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 27,
+      "original": "Ị ga-ahọrọ ikwu okwu na Mickey Mouse voice ma ọ bụ ịnụ thoughts gị na voice nke truck driver dị afọ 50 na-smoke?",
+      "propuesta": "Ị ga-ahọrọ ikwu okwu n’olu Mickey Mouse, ka ọ bụ ịnụ echiche gị n’olu onye ọkwọ ụgbọala ibu dị afọ 50 na-aṅụ sịga?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 28,
+      "original": "Ị ga-ahọrọ ime secondary-school exams gị niile ọzọ ma ọ bụ malite final school year gị site na day one ọzọ?",
+      "propuesta": "Ị ga-ahọrọ ime nyocha ụlọ akwụkwọ sekọndrị gị niile ọzọ, ka ọ bụ malite oge mkpọchi n’ihi ọrịa zuru ụwa ọnụ site n’ụbọchị mbụ ọzọ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 29,
+      "original": "Ị ga-ahọrọ iji naanị mouth mee ya ma ọ bụ naanị hands?",
+      "propuesta": "Ị ga-ahọrọ iji naanị ọnụ nwee mmekọahụ, ka ọ bụ iji naanị aka?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 30,
+      "original": "Ị ga-ahọrọ ịga dentist kwa izu ma ọ bụ proctologist kwa ọnwa?",
+      "propuesta": "Ị ga-ahọrọ ịga dọkịta eze kwa izu, ka ọ bụ ịga dọkịta nke oghere ike kwa ọnwa?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 31,
+      "original": "Ị ga-ahọrọ ka aha gị bụrụ Adolf Hitler ma ọ bụ inwe ihu ya, moustache niile?",
+      "propuesta": "Ị ga-ahọrọ ka aha gị bụrụ Adolf Hitler, ka ọ bụ inwe ihu ya na ajị dị n’elu ọnụ ya niile?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 32,
+      "original": "Ị ga-ahọrọ iru afọ 40 na income dị ala karịa friends gị niile, ma ọ bụ inweta karịa ha niile mana hụ ha naanị otu ugboro n’afọ?",
+      "propuesta": "Ị ga-ahọrọ iru afọ 40 na ego ị na-akpata dị ala karịa nke ndị enyi gị niile, ka ọ bụ inweta karịa ha niile mana hụ ha naanị otu ugboro n’afọ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 33,
+      "original": "Ị ga-ahọrọ ịbịarute ebe otu hour early mgbe niile ma ọ bụ otu hour late mgbe niile?",
+      "propuesta": "Ị ga-ahọrọ ịbịarute ebe otu awa tupu oge mgbe niile, ka ọ bụ otu awa ka oge gafere mgbe niile?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 34,
+      "original": "Ị ga-ahọrọ ịkwa ákwá mgbe ọ bụla i orgasm ma ọ bụ orgasm mgbe ọ bụla ị na-akwa ákwá?",
+      "propuesta": "Ị ga-ahọrọ ịkwa ákwá mgbe ọ bụla i ruru oke ụtọ mmekọahụ, ka ọ bụ iru oke ụtọ mmekọahụ mgbe ọ bụla ị na-akwa ákwá?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 35,
+      "original": "Ị ga-ahọrọ ịlụ ọgụ na bulls 50 size ha dịka chihuahua ma ọ bụ otu chihuahua size ya dịka bull?",
+      "propuesta": "Ị ga-ahọrọ ịlụ ọgụ na oke ehi 50 nha ha dịka nkịta Chihuahua, ka ọ bụ otu Chihuahua nha ya dịka oke ehi?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 36,
+      "original": "Ị ga-ahọrọ igbu pandas ikpeazụ n’enweghị onye maara, ma ọ bụ ka boss gị humiliate gị n’ihu colleagues kwa ụbọchị?",
+      "propuesta": "Ị ga-ahọrọ igbu panda ikpeazụ n’enweghị onye maara, ka ọ bụ ka onye isi gị n’ọrụ meu gị ihere n’ihu ndị ọrụ ibe gị kwa ụbọchị?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 37,
+      "original": "Ị ga-ahọrọ piss site n’ọnụ gị ma ọ bụ rie nri site na butt gị?",
+      "propuesta": "Ị ga-ahọrọ ịmamịrị site n’ọnụ gị, ka ọ bụ iri nri site n’oghere ike gị?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 38,
+      "original": "Ị ga-ahọrọ piss grape ma ọ bụ poop pineapple?",
+      "propuesta": "Ị ga-ahọrọ ka mkpụrụ grape si n’mmamịrị gị pụta, ka ọ bụ ka painiapulu si n’nsị gị pụta?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 39,
+      "original": "Ị ga-ahọrọ piss n’ahụ gị mgbe ọ bụla ị chịrị ọchị ma ọ bụ shit n’ahụ gị mgbe ọ bụla egwu tụrụ gị?",
+      "propuesta": "Ị ga-ahọrọ ịmamịrị n’uwe gị mgbe ọ bụla ị chịrị ọchị, ka ọ bụ ịga nsị n’uwe gị mgbe ọ bụla egwu tụrụ gị?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 41,
+      "original": "Ị ga-ahọrọ ịnwụ virgin ma ọ bụ nwee first sex otu ụbọchị tupu ị nwụọ ma chọpụta na i wasted ndụ gị niile?",
+      "propuesta": "Ị ga-ahọrọ ịnwụ n’enweghị mmekọahụ ọ bụla, ka ọ bụ inwe mmekọahụ nke mbụ otu ụbọchị tupu ị nwụọ ma chọpụta na i mefusịrị ndụ gị niile?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 42,
+      "original": "Ị ga-ahọrọ ịnwụ n’oke pain mana onye ọ bụla chee na ị nwụrụ peacefully, ma ọ bụ ịnwụ peacefully mana onye ọ bụla chee na ị tara nnukwu ahụhụ?",
+      "propuesta": "Ị ga-ahọrọ ịnwụ n’oke mgbu mana onye ọ bụla chee na ị nwụrụ n’udo, ka ọ bụ ịnwụ n’udo mana onye ọ bụla chee na ị tara nnukwu ahụhụ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 43,
+      "original": "Ị ga-ahọrọ ka a mụọ gị rich, tufuo ihe niile na 50, ma ọ bụ ka a mụọ gị poor wee merie lottery na 50?",
+      "propuesta": "Ị ga-ahọrọ ka a mụọ gị n’ezinụlọ ọgaranya ma tufuo ihe niile mgbe ị dị afọ 50, ka ọ bụ ka a mụọ gị ogbenye wee merie lọtrị mgbe ị dị afọ 50?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 44,
+      "original": "Ọ bụrụ na battery na-eme ka ị dị ndụ, ị ga-ahọrọ 4 hours battery life ma ọ bụ unlimited battery mana ị ga-anwụ na 50?",
+      "propuesta": "Ọ bụrụ na batrị na-eme ka ị dị ndụ, ị ga-ahọrọ batrị na-adị awa 4, ka ọ bụ batrị na-adịghị agwụ agwụ mana ị ga-anwụ mgbe ị dị afọ 50?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 45,
+      "original": "Ị ga-ahọrọ ịghara ịsa ahụ ọzọ ma ọlị ma ọ bụ ịghara masturbate ọzọ ma ọlị?",
+      "propuesta": "Ị ga-ahọrọ ịghara ịsa ahụ ọzọ ma ọlị, ka ọ bụ ịghara igbo onwe gị agụụ mmekọahụ ọzọ ma ọlị?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 48,
+      "original": "Ị ga-ahọrọ ịghara inwe ike gbajie elbows gị ma ọ bụ ka ị ga-eji Nazi salute kelee mmadụ mgbe niile?",
+      "propuesta": "Ị ga-ahọrọ ịghara inwe ike ịgbagọ ikpere aka gị, ka ọ bụ ka ị ga-eji ekele Nazi kelee mmadụ mgbe niile?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 50,
+      "original": "Ị ga-ahọrọ ịghara ịda n’ịhụnanya ọzọ ma ọ bụ tufuo sense of taste?",
+      "propuesta": "Ị ga-ahọrọ ịghara ịda n’ịhụnanya ọzọ, ka ọ bụ tufuo ike ịnụ ụtọ nri?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 51,
+      "original": "Ị ga-ahọrọ ịghara inwe holiday ọzọ ma ọ bụ gee political speech otu hour kwa ụtụtụ?",
+      "propuesta": "Ị ga-ahọrọ ịghara inwe ezumike ọzọ, ka ọ bụ ige okwu ndọrọ ndọrọ ọchịchị Fidel Castro otu awa kwa ụtụtụ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 52,
+      "original": "Ị ga-ahọrọ ịghara ṅụọ alcohol ọzọ ma ọ bụ gaa job interview ọ bụla drunk ruo ndụ gị niile?",
+      "propuesta": "Ị ga-ahọrọ ịghara ịṅụ mmanya ọzọ, ka ọ bụ ịga ajụjụ ọnụ ọrụ ọ bụla mgbe mmanya na-egbu gị ruo ndụ gị niile?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 54,
+      "original": "Ị ga-ahọrọ ịnọ n’agha otu afọ ma ọ bụ prison otu afọ?",
+      "propuesta": "Ị ga-ahọrọ ịnọ n’agha otu afọ, ka ọ bụ n’ụlọ mkpọrọ otu afọ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 56,
+      "original": "Ị ga-ahọrọ ịzọ syringe n’elu pile of crack ma ọ bụ nọrọ otu izu n’ime abandoned squat?",
+      "propuesta": "Ị ga-ahọrọ ịzọ agịga ọgwụ n’elu ọgwụ ọjọọ crack, ka ọ bụ ịnọ otu izu n’ụlọ a gbahapụrụ agbahapụ nke mmadụ bi n’enweghị ikike?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 57,
+      "original": "Ọ ga-aka mma ịrahụ ụra awa asatọ n'ime nkeji iri, mana bilie na-eti mkpu \"Abụ m onye toaster!\" anaghị akwụsị maka nkeji iri atọ na-esote, ma ọ bụ na ọ dịghị mkpa ịrahụ ụra, mana ị ga-edinakwa dị ka mannequin maka awa abụọ kwa ụbọchị?",
+      "propuesta": "Ị ga-ahọrọ ịrahụ ụra awa 8 n’ime nkeji 10, ma mgbe i tetara na-eti mkpu ‘Abụ m igwe na-ekpo achịcha!’ nkeji 30 n’esepụghị aka, ka ọ bụ ghara ịchọ ụra ma ị ga-eguzo nkịtị dịka ihe oyiyi a na-egosi uwe awa 2 kwa ụbọchị?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 58,
+      "original": "Inwe ike ịghọ ihe a na-adịghị ahụ anya mgbe ọ bụla ịchọrọ, mana uwe gị ka na-ahụ anya, ma ọ bụ inwe ike ịgafe mgbidi, ma na-eti mkpu mgbe ị na-eme ya?",
+      "propuesta": "Ị ga-ahọrọ ka mmadụ ghara ịhụ gị anya mgbe ọ bụla ịchọrọ mana a ka na-ahụ uwe gị, ka ọ bụ ịgafe mgbidi ma mgbịrịgba mkpu daa mgbe ọ bụla ị mere ya?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 59,
+      "original": "Inwe ike ịlaghachi n'oge nkeji ise otu ugboro n'ụbọchị, mana inwe ọkụkọ na-achụ gị maka awa 24 na-esote, ma ọ bụ inwe ike ịkwụsị oge nkeji ise kwa ụbọchị, mana ịhapụ ntutu kpamkpam na-eme ya?",
+      "propuesta": "Ị ga-ahọrọ iweghachi oge azụ nkeji 5 otu ugboro n’ụbọchị mana ọkụkọ nwanyị na-achụ gị awa 24 na-esote, ka ọ bụ ịkwụsị oge nkeji 5 kwa ụbọchị ma ajị ahụ gị niile dapụ mgbe i mere ya?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 60,
+      "original": "Inwe ike ofufe, ma ọ bụ naanị na ọsọ nke onye na-eje ije, ma ọ bụ na-enwe ike teleport, ma na-egosi mgbe niile yi uwe dị ka ọkụkọ?",
+      "propuesta": "Ị ga-ahọrọ inwe ike ife efe naanị n’ọsọ onye na-eje ije, ka ọ bụ ịpụta ebe ọ bụla ozugbo mana ị ga na-eyi uwe ọkụkọ mgbe niile?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 61,
+      "original": "Na mgbe ọ bụla ị banyere n'ime ụlọ na-egwu egwuregwu egwuregwu ma ọ bụ na mgbe ọ bụla ị hapụrụ onye ọ bụla bịara na-eto eto na ahụ efe?",
+      "propuesta": "Ị ga-ahọrọ ka egwu ngosi egwuregwu na ihe ọchị daa mgbe ọ bụla ị banyere n’ụlọ, ka ọ bụ ka ndị niile nọ n’ụlọ kụọ aka n’obi ụtọ mgbe ọ bụla ị pụtara?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 62,
+      "original": "Na oge ọ bụla ị na-asụ ude uwe ogologo ọkpa gị na-ada ka ọ bụ na oge ọ bụla ị na-asụ ude ị na-eti mkpu ka ewu?",
+      "propuesta": "Ị ga-ahọrọ ka uwe ogologo ọkpa gị daa mgbe ọ bụla ị zere ọnụ, ka ọ bụ ka ị tie mkpu dịka ewu mgbe ọ bụla i meghere ọnụ n’ihi ụra?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 63,
+      "original": "Mgbe ọ bụla Super Eagles score, ị ga-ahọrọ ka onye kacha nso tie gị ezigbo slap, ma ọ bụ ka biggest sporting rival gị merie major tournament ọ bụla?",
+      "propuesta": "Ị ga-ahọrọ ka onye kacha nso maa gị ụra ike mgbe ọ bụla Super Eagles tinyere bọọlụ n’ime goolu, ka ọ bụ ibi n’ụwa ebe a mụrụ Messi na France ma France merie iko mba ụwa 2022?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 64,
+      "original": "Ị ga-ahọrọ ka WhatsApp message ọ bụla i send gaa partner gị automatically, ma ọ bụ ka hamster kpebie kwa ụbọchị ma ụbọchị gị ga-adị mma ma ọ bụ ọjọọ?",
+      "propuesta": "Ị ga-ahọrọ ka e zigara onye gị na ya na-akpa ozi WhatsApp ọ bụla i zipụrụ ozugbo, ka ọ bụ ka obere anụ hamster kpebie kwa ụbọchị ma ụbọchị gị ga-adị mma ma ọ bụ ọjọọ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 65,
+      "original": "Ị ga-ahọrọ ka strangers dọkpụrụ gị banye conga line mgbe ọ bụla i si n’ụlọ pụta, ma ọ bụ teta kwa ụtụtụ ka 'YMCA' na-akpọ?",
+      "propuesta": "Ị ga-ahọrọ ka ndị ị na-amaghị dọkpụrụ gị banye n’ahịrị ndị na-agba egwu conga mgbe ọ bụla i si n’ụlọ pụta, ka ọ bụ teta kwa ụtụtụ ka ‘YMCA’ na-akpọ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 66,
+      "original": "Ị ga-ahọrọ ịga kparịta ụka na boss gị mgbe ọ bụla ọ gara toilet, ma ọ bụ ka ọrụ gị bụrụ ịgbanwe nappy ya mgbe sumo fights gasịrị?",
+      "propuesta": "Ị ga-ahọrọ iso onye isi gị gaa ụlọ mposi kparịta ụka mgbe ọ bụla ọ gara ebe ahụ, ka ọ bụ ka ọrụ gị bụrụ ịgbanwe akwa nsị ya mgbe ọgụ sumo gasịrị?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 67,
+      "original": "Ị ga-ahọrọ ka voice note ọ bụla ị na-enweta otu afọ dum dị karịa minutes 10, ma ọ bụ hụ photo ex gị na new partner ya kwa izu?",
+      "propuesta": "Ị ga-ahọrọ ka ozi olu ọ bụla ị na-enweta otu afọ dum dị karịa nkeji 10, ka ọ bụ ịhụ foto onye gị na ya kpaburu na onye ọhụrụ ya kwa izu?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 68,
+      "original": "Ị ga-ahọrọ ka next leader nke Nigeria bụrụ religious extremist ma ọ bụ ka favourite team/sportsperson gị ghara imeri major competition ọzọ?",
+      "propuesta": "Ị ga-ahọrọ ka onye ọchịchị ọzọ nke Naịjirịa bụrụ onye okpukperechi ya gafere oke, ka ọ bụ ka otu bọọlụ mba gị ghara iru iko mba ụwa ọzọ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 69,
+      "original": "Ị ga-ahọrọ ka shopping adverts bụrụ naanị entertainment n’ụwa ma ọ bụ ka heavy metal na-akpọ full volume n’ebe ọha niile?",
+      "propuesta": "Ị ga-ahọrọ ka mmemme ahịa telivishọn bụrụ naanị ntụrụndụ n’ụwa, ka ọ bụ ka egwu heavy metal na-ada n’olu kacha elu n’ebe ọha niile?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 70,
+      "original": "Ị ga-ahọrọ ka achọta drugs 20 kg n’ime suitcase gị ma ọ bụ dead body n’ime car boot gị?",
+      "propuesta": "Ị ga-ahọrọ ka achọta ọgwụ ọjọọ 20 kg n’ime akpa njem gị, ka ọ bụ ozu mmadụ n’ime akpa azụ ụgbọala gị?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 71,
+      "original": "Ị ga-ahọrọ ka rumour gbasaa na ị bụ nnukwu idiot ma ọ bụ na ị dị bad n’elu akwa?",
+      "propuesta": "Ị ga-ahọrọ ka mmadụ niile kwenye na ị bụ onye nzuzu, ka ọ bụ na ị dị njọ n’elu akwa?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 72,
+      "original": "Ị ga-ahọrọ ka famous museum mepee exhibition gbasara love life gị niile ma ọ bụ rahụ n’ime rubbish truck otu ọnwa?",
+      "propuesta": "Ị ga-ahọrọ ka nnukwu ụlọ ngosi nka nke mba mepee ngosi gbasara mmekọrịta ịhụnanya gị niile, ma ọ bụ rahụ ụra n’ime ụgbọ ihe mkpofu otu ọnwa?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 73,
+      "original": "Ị ga-ahọrọ ka ị na-ahọrọ slowest queue/lane mgbe niile ma ọ bụ ka toilet ọ bụla ị chọrọ bụrụ occupied?",
+      "propuesta": "Ị ga-ahọrọ ka ị na-ahọrọ ahịrị ma ọ bụ ụzọ ụgbọala kacha aga nwayọ mgbe niile, ka ọ bụ ka ụlọ mposi ọ bụla ị chọrọ nwee onye nọ n’ime ya?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 74,
+      "original": "Ị ga-ahọrọ ṅụọ naanị mmiri ma ọ bụ ka drink ọ bụla nwee otu drop urine n’ime ya?",
+      "propuesta": "Ị ga-ahọrọ ịṅụ naanị mmiri, ka ọ bụ ka ihe ọṅụṅụ ọ bụla nwee otu ntapụ mmamịrị n’ime ya?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 75,
+      "original": "Ị ga-ahọrọ shark attack gị na naanị pool noodle iji chebe onwe gị, ma ọ bụ bear attack gị na naanị water balloons?",
+      "propuesta": "Ị ga-ahọrọ ka azụ shark wakpo gị ma i nwee naanị eriri ụfụfụ a na-eji egwuri egwu n’ọdọ mmiri chebe onwe gị, ka ọ bụ ka anụ ọhịa bear wakpo gị ma i nwee naanị balọn mmiri?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 76,
+      "original": "Ị ga-ahọrọ ka mmadụ piss gị n’ahụ ma ọ bụ vomit gị n’ahụ?",
+      "propuesta": "Ị ga-ahọrọ ka mmadụ mamịrị gị n’ahụ, ka ọ bụ ka o gbọọ agbọ n’ahụ gị?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 77,
+      "original": "Ị ga-ahọrọ ka partner gị nọdụ gị ala kwa ụbọchị mgbe ọrụ gasịrị kọwa complaints ogologo, ma ọ bụ ka oral sex ọ bụla ị na-enweta jọgburu ruo na ọ na-afụ gị ụfụ?",
+      "propuesta": "Ị ga-ahọrọ ka onye gị na ya na-akpa mee ka ị nọdụ ala kwa ụbọchị mgbe ọrụ gasịrị gee ọtịta ya niile ntị, ka ọ bụ ka mmekọahụ ọnụ ọ bụla ị na-enweta jọgbuo ruo na ọ na-afụ gị ụfụ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 78,
+      "original": "Na ụmụntakịrị niile na-atụ gị aka wee malite ibe ákwá ka ọ bụ na ndị okenye niile na-eme ka ị bụrụ onye ji ha ụgwọ?",
+      "propuesta": "Ị ga-ahọrọ ka ụmụntakịrị niile tụọ gị aka malite ibe ákwá, ka ọ bụ ka ndị agadi niile chee n’amaghị ama na ị bụ onye ji ha ego?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 79,
+      "original": "Ị ga-ahọrọ ka onye ọ bụla kwenye na Earth flat ma ọ bụ ka onye ọ bụla na-ata nri ọnụ meghere?",
+      "propuesta": "Ị ga-ahọrọ ka onye ọ bụla kwenye na ụwa dị larịị, ka ọ bụ ka onye ọ bụla na-ata nri ọnụ meghere?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 80,
+      "original": "Ị ga-ahọrọ ka WhatsApp contacts gị niile nweta notification mgbe ọ bụla ị shit ma ọ bụ mgbe ọ bụla ị na-eme sex?",
+      "propuesta": "Ị ga-ahọrọ ka ndị niile nọ na kọntaktị WhatsApp gị nweta ozi ọkwa mgbe ọ bụla ị na-aga nsị, ka ọ bụ mgbe ọ bụla ị na-enwe mmekọahụ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 81,
+      "original": "Ị ga-ahọrọ ka nwa gị bụrụ porn star ma ọ bụ ka ị gwa ya na gị onwe gị bụbu porn star?",
+      "propuesta": "Ị ga-ahọrọ ka nwa gị bụrụ kpakpando n’ihe nkiri mmekọahụ ma ọ bụ ka ị gwa ya na gị onwe gị bụbu kpakpando n’ụdị ihe nkiri ahụ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 82,
+      "original": "Ị ga-ahọrọ ka nne gị dee erotic stories ebe gị bụ main character, ma ọ bụ ka in-laws gị tinye naked portrait gị n’ime dining room?",
+      "propuesta": "Ị ga-ahọrọ ka nne gị dee akụkọ mmekọahụ ebe gị bụ onye isi n’akụkọ ahụ, ka ọ bụ ka nne na nna di ma ọ bụ nwunye gị kwụnye ihe osise ị gba ọtọ n’ụlọ iri nri ha?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 83,
+      "original": "Ị ga-ahọrọ ka nne gị jiri leash na-ejegharị gị ma ọ bụ buru gị n’aka mgbe niile?",
+      "propuesta": "Ị ga-ahọrọ ka nne gị jiri eriri kee gị na-ejegharị gị, ka ọ bụ ka ọ buru gị n’aka mgbe niile?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 84,
+      "original": "Ị ga-ahọrọ ka best friend gị mee threesome na partner gị na otu n’ime nne na nna gị, ma ọ bụ scam gị n’ime business unu malitere hapụ gị broke?",
+      "propuesta": "Ị ga-ahọrọ ka ezigbo enyi gị, onye gị na ya na-akpa na otu n’ime nne na nna gị nwee mmekọahụ ọnụ, ma ọ bụ ka enyi ahụ ghọgbuo gị n’azụmahịa unu malitere hapụ gị n’enweghị ego?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 85,
+      "original": "Ị ga-ahọrọ ka new boss gị bụrụ ex kpọrọ gị asị, ma ọ bụ onye i bully mgbe school nke kpọrọ gị asị kwa?",
+      "propuesta": "Ị ga-ahọrọ ka onye isi ọrụ ọhụrụ gị bụrụ onye gị na ya kpaburu nke kpọrọ gị asị, ka ọ bụ onye i megburu n’ụlọ akwụkwọ nke kpọkwara gị asị?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 86,
+      "original": "Ị ga-ahọrọ ka partner gị kwaa ákwá n’oge sex ma ọ bụ insult gị nke ukwuu?",
+      "propuesta": "Ị ga-ahọrọ ka onye gị na ya na-akpa kwaa ákwá n’oge mmekọahụ, ka ọ bụ kparịa gị nke ukwuu?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 87,
+      "original": "Ị ga-ahọrọ ka partner gị mee sex na best friend gị ma ọ bụ onye dị n’ezinụlọ gị?",
+      "propuesta": "Ị ga-ahọrọ ka onye gị na ya na-akpa nwee mmekọahụ na ezigbo enyi gị, ka ọ bụ onye dị n’ezinụlọ gị?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 88,
+      "original": "Ị ga-ahọrọ ka partner gị hapụ gị gaa onye same sex ma ọ bụ opposite sex?",
+      "propuesta": "Ị ga-ahọrọ ka onye gị na ya na-akpa hapụ gị gaa onye bụ otu nwoke ma ọ bụ nwanyị dị ka ya, ka ọ bụ onye nke ọzọ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 89,
+      "original": "Ị ga-ahọrọ ka partner gị na-akpọ gị 'obere love m' n’ihu onye ọ bụla mgbe niile, ma ọ bụ ka o nwee voodoo doll gị ma jiri ya mgbe unu na-argue?",
+      "propuesta": "Ị ga-ahọrọ ka onye gị na ya na-akpa na-akpọ gị ‘obere ịhụnanya m’ n’ihu onye ọ bụla mgbe niile, ka ọ bụ ka o nwee ihe oyiyi voodoo nke gị ma jiri ya mee ihe mgbe unu na-arụ ụka?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 90,
+      "original": "Ị ga-ahọrọ ka partner gị tinye bag n’isi gị mgbe ọ bụla unu na-eme sex, ma ọ bụ nye gị performance review mgbe ọ bụla gasịrị?",
+      "propuesta": "Ị ga-ahọrọ ka onye gị na ya na-akpa tinye akpa n’isi gị mgbe ọ bụla unu na-enwe mmekọahụ, ka ọ bụ ka o nye gị nyocha etu i mere mgbe ọ bụla gasịrị?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 91,
+      "original": "Ị ga-ahọrọ ka partner gị ka nwee tattoo aha ex ya ma jụ iwepụ ya, ma ọ bụ ka o na-achọsi ike ka ị tattoo aha ya?",
+      "propuesta": "Ị ga-ahọrọ ka onye gị na ya na-akpa ka nwee akara aha onye ya na ya kpaburu n’akpụkpọ ahụ ya ma jụ iwepụ ya, ka ọ bụ ka ọ na-achọsi ike ka i gbuo akara aha ya n’akpụkpọ ahụ gị?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 92,
+      "original": "Ị ga-ahọrọ ka partner gị nwee otu lover ọ hụrụ n’anya, ma ọ bụ ọtụtụ lovers ọ naghị ahụ n’anya?",
+      "propuesta": "Ị ga-ahọrọ ka onye gị na ya na-akpa nwee otu onye ọzọ ọ hụrụ n’anya, ka ọ bụ ọtụtụ ndị ọzọ nke ọ naghị ahụ n’anya?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 93,
+      "original": "Ọ ga-amasị gị ka onyinyo nke gị nwaa igbu gị ugboro atọ n'ụbọchị, ma ọ bụ na-ata ahụhụ n'onwe gị?",
+      "propuesta": "Ị ga-ahọrọ ka onyinyo gị nwaa igbu gị ugboro atọ kwa ụbọchị, ka ọ bụ ka mkpụrụ amụ gị tụgharịa n’ime akpa amụ gị?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 94,
+      "original": "Ị ga-ahọrọ ka farts gị na-ada dịka car horn, ma ọ bụ ka ị na-eti Tarzan yell mgbe ọ bụla ị piss?",
+      "propuesta": "Ị ga-ahọrọ ka ikuku ị na-agba site n’ike gị na-ada dịka opi ụgbọala, ka ọ bụ ka ị na-eti mkpu dịka Tarzan mgbe ọ bụla ị na-amamịrị?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 95,
+      "original": "Ị ga-ahọrọ ka otu in-law gị kpọọ gị asị site n’obi ya niile, ma ọ bụ nwee sexual attraction siri ike n’ebe gị nọ ma mee ka ọ pụta ìhè?",
+      "propuesta": "Ị ga-ahọrọ ka otu nne ma ọ bụ nna di ma ọ bụ nwunye gị kpọọ gị asị site n’obi ya niile, ka ọ bụ ka onye ahụ nwee agụụ mmekọahụ siri ike n’ebe gị nọ ma mee ka ọ pụta ìhè?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 96,
+      "original": "Ị ga-ahọrọ ka a mụọ gị ọzọ dịka baby nke ex gị ma ọ bụ dịka nkịta kacha happy n’ụwa?",
+      "propuesta": "Ị ga-ahọrọ ka a mụọ gị ọzọ dịka nwa onye gị na ya kpaburu, ka ọ bụ dịka nkịta kacha nwee obi ụtọ n’ụwa?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 97,
+      "original": "Ị ga-ahọrọ ịmata mgbe ọ bụla nne na nna gị na-eme sex, ma ọ bụ ka ha mara mgbe ọ bụla gị na-eme ya?",
+      "propuesta": "Ị ga-ahọrọ ịmata mgbe ọ bụla nne na nna gị na-enwe mmekọahụ, ka ọ bụ ka ha mata mgbe ọ bụla gị na-eme ya?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 100,
+      "original": "Ị ga-ahọrọ date neighbour gị na-adịghị wow mana ọ na-asa ahụ ma nwee car, ma ọ bụ were transports dị iche iche were ọtụtụ hours gaa hụ love of your life?",
+      "propuesta": "Ị ga-ahọrọ ịkpa ịhụnanya na onye agbata obi gị na-adịghị adọrọ mmasị nke ukwuu mana ọ na-asa ahụ ma nwee ụgbọala, ka ọ bụ ịbanye bọs abụọ, ụgbọ oloko dị n’okpuru ala na ụgbọ oloko ọzọ ka ị hụ onye ị kacha hụ n’anya?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 101,
+      "original": "Ị ga-ahọrọ prison ọnwa 6 ma ọ bụ ka security guard same gender gị mee sex na gị wee hapụ gị ụbọchị ahụ?",
+      "propuesta": "Ị ga-ahọrọ ịnọ n’ụlọ mkpọrọ ọnwa isii ma ọ bụ ikwe ka onye nche nke otu okike gị nwee mmekọahụ na gị ka ị pụọ n’otu ụbọchị ahụ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 102,
+      "original": "Ị ga-ahọrọ ịnọdụ n’elu cake ma ọ bụ iri cake?",
+      "propuesta": "Ị ga-ahọrọ ịnọdụ n’elu achịcha emume, ka ọ bụ iri ya?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 103,
+      "original": "Ị ga-ahọrọ inwe mmetụta na mmadụ na-ele gị mgbe ọ bụla ị gara toilet ma ọ bụ mgbe ọ bụla ị masturbate?",
+      "propuesta": "Ị ga-ahọrọ inwe mmetụta na mmadụ na-ele gị mgbe ọ bụla ị gara ụlọ mposi, ka ọ bụ mgbe ọ bụla ị na-egbo onwe gị agụụ mmekọahụ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 104,
+      "original": "Ị ga-ahọrọ nnukwu bad buzz/cancel culture by mistake ma ọ bụ ghara inweta oral sex ọzọ?",
+      "propuesta": "Ị ga-ahọrọ ka ndị mmadụ n’ihu ọha jụ ma katọọ gị n’amaghị ama, ka ọ bụ ghara inweta mmekọahụ ọnụ ọzọ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 105,
+      "original": "Ị ga-ahọrọ ịbụ servant nke millionaire dị nice ma ọ bụ partner nke complete asshole?",
+      "propuesta": "Ị ga-ahọrọ ịbụ ohu onye ọgaranya nwere ezi obi, ka ọ bụ onye na-akpa ịhụnanya na onye jọgburu onwe ya?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 106,
+      "original": "Ị ga-ahọrọ inwe bad luck n’ezie ma onye ọ bụla ghara ịma, ma ọ bụ ka onye ọ bụla chee na ị na-eweta bad luck mgbe ọ bụghị eziokwu?",
+      "propuesta": "Ị ga-ahọrọ iweta ọdachi n’ezie ma onye ọ bụla ghara ịma, ka ọ bụ ka onye ọ bụla chee na ị na-eweta ọdachi mgbe ọ bụghị eziokwu?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 107,
+      "original": "Ị ga-ahọrọ ịbụ invisible ma ọ bụ nwee ike ife efe?",
+      "propuesta": "Ị ga-ahọrọ ka mmadụ ghara ịhụ gị anya, ka ọ bụ inwe ike ife efe?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 108,
+      "original": "Ị ga-ahọrọ ịbụ face of anti-vaccine campaign ma ọ bụ climate-change denial campaign?",
+      "propuesta": "Ị ga-ahọrọ ịbụ ihu mkpọsa megide ọgwụ mgbochi ọrịa, ka ọ bụ mkpọsa na-agọnahụ mgbanwe ihu igwe?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 109,
+      "original": "Ị ga-ahọrọ ịbụ onye onye ọ bụla kpọrọ asị n’ọrụ mana a na-promote ya mgbe niile, ma ọ bụ onye onye ọ bụla hụrụ n’anya mana ọ naghị aga n’ihu?",
+      "propuesta": "Ị ga-ahọrọ ịbụ onye onye ọ bụla kpọrọ asị n’ọrụ mana a na-ebuli ya n'ọkwa mgbe niile, ka ọ bụ onye onye ọ bụla hụrụ n’anya mana ọ naghị aga n’ihu?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 110,
+      "original": "Ị ga-ahọrọ ịdị average n’ọrụ gị ma ọ bụ average n’elu akwa?",
+      "propuesta": "Ị ga-ahọrọ ịdị n’etiti n’ọrụ gị, ka ọ bụ ịdị n’etiti n’elu akwa?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 111,
+      "original": "Ị ga-ahọrọ ịbụ racist ma ọ bụ homophobic?",
+      "propuesta": "Ị ga-ahọrọ ịbụ onye na-akpa ókè agbụrụ, ka ọ bụ onye kpọrọ ndị nwere ịhụnanya n’ebe onye otu nwoke ma ọ bụ nwanyị dị ka ha nọ asị?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 112,
+      "original": "Ị ga-ahọrọ ịbụ brilliant musician drugs bibiri kpamkpam ma ọ bụ average musician nwere perfect health?",
+      "propuesta": "Ị ga-ahọrọ ịbụ onye egwu nwere amamihe pụrụ iche ọgwụ ọjọọ bibiri kpamkpam, ka ọ bụ onye egwu nkịtị nwere ahụike zuru oke?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 113,
+      "original": "Ị ga-ahọrọ ịbụ cult leader ma ọ bụ drug cartel boss? Kọwaa ihe kpatara",
+      "propuesta": "Ị ga-ahọrọ ịbụ onye isi otu nzuzo okpukperechi, ka ọ bụ onye isi òtù na-ere ọgwụ ọjọọ? Kọwaa ihe kpatara"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 114,
+      "original": "Ị ga-ahọrọ ịbụ suppository ma ọ bụ toilet brush?",
+      "propuesta": "Ị ga-ahọrọ ịbụ ọgwụ a na-etinye n’oghere ike, ka ọ bụ brọsh ụlọ mposi?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 115,
+      "original": "Ị ga-ahọrọ ịbụ happy homeless person na Lagos ma ọ bụ Hitler afọ 2 tupu suicide ya?",
+      "propuesta": "Ị ga-ahọrọ ịbụ onye na-enweghị ebe obibi nwere obi ụtọ na Lagos, ka ọ bụ ịbụ Hitler afọ 2 tupu o gbuo onwe ya?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 116,
+      "original": "Ị ga-ahọrọ ịbụ vegan ma ọ bụ feminist?",
+      "propuesta": "Ị ga-ahọrọ ịbụ onye na-adịghị eri ihe ọ bụla sitere n’anụmanụ, ka ọ bụ onye na-akwado nha anya ụmụ nwanyị na ụmụ nwoke?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 117,
+      "original": "Ị ga-ahọrọ ịnọ virgin ndụ gị niile ma ọ bụ nweta cancer?",
+      "propuesta": "Ị ga-ahọrọ ịnọ n’enweghị mmekọahụ ọ bụla ndụ gị niile, ka ọ bụ inweta ọrịa kansa?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 118,
+      "original": "Ị ga-ahọrọ naanị ije mgbe ị na-dance ma ọ bụ naanị ikwu okwu mgbe ị na-abụ abụ?",
+      "propuesta": "Ị ga-ahọrọ naanị ije mgbe ị na-agba egwu, ka ọ bụ naanị ikwu okwu mgbe ị na-abụ abụ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 119,
+      "original": "Ị ga-ahọrọ naanị ikwu okwu mgbe ị na-eti mkpu ma ọ bụ naanị whisper?",
+      "propuesta": "Ị ga-ahọrọ naanị ikwu okwu mgbe ị na-eti mkpu, ka ọ bụ naanị ikwu okwu nwayọ nwayọ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 120,
+      "original": "Ị ga-ahọrọ iji naanị akwụkwọ osisi hichaa butt gị ma ọ bụ lee celebrity gossip/reality TV awa 10 kwa izu?",
+      "propuesta": "Ị ga-ahọrọ iji naanị akwụkwọ osisi hichaa ike gị, ka ọ bụ ikiri mmemme asịrị banyere ndị ama ama awa 10 kwa izu?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 121,
+      "original": "Ị ga-ahọrọ naanị piss mgbe ị dina ala, ma ọ bụ mgbe ọ bụla ị chọrọ sex, jupụta form ma nọrọ government office otu hour?",
+      "propuesta": "Ị ga-ahọrọ naanị ịmamịrị mgbe ị dina ala, ka ọ bụ mgbe ọ bụla ị chọrọ mmekọahụ, dee akwụkwọ ma nọrọ n’ụlọ ọrụ gọọmenti otu awa?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 122,
+      "original": "Ị ga-ahọrọ ka orgasm were hours 3 ma ọ bụ naanị seconds 40?",
+      "propuesta": "Ị ga-ahọrọ ka iru oke ụtọ mmekọahụ were awa 3, ka ọ bụ naanị sekọnd 40?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 123,
+      "original": "Ị ga-ahọrọ tattoo butt gị ma ọ bụ pierce tongue gị? Gịnị mere?",
+      "propuesta": "Ị ga-ahọrọ igbu akara n’akpụkpọ ike gị, ka ọ bụ ịmịpu ire gị iji tinye ihe ịchọ mma? Gịnị mere?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 124,
+      "original": "Ị ga-ahọrọ penis tattoo ma ọ bụ tattoo aha ex gị?",
+      "propuesta": "Ị ga-ahọrọ igbu ihe osise amụ n’akpụkpọ ahụ gị, ka ọ bụ igbu akara aha onye gị na ya kpaburu?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 125,
+      "original": "Ị ga-ahọrọ inwe ọnụ abụọ ma ọ bụ anus abụọ?",
+      "propuesta": "Ị ga-ahọrọ inwe ọnụ abụọ, ka ọ bụ oghere ike abụọ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 126,
+      "original": "Ị ga-ahọrọ Donald Trump hair ma ọ bụ eyebrows nke politician Naịjirịa ị họọrọ?",
+      "propuesta": "Ị ga-ahọrọ ntutu Donald Trump, ka ọ bụ ajị nku anya Frida Kahlo?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 127,
+      "original": "Ị ga-ahọrọ inwe ihu ex gị ma ọ bụ body ya?",
+      "propuesta": "Ị ga-ahọrọ inwe ihu onye gị na ya kpaburu, ka ọ bụ ahụ ya?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 128,
+      "original": "Ị ga-ahọrọ inwe feeling mgbe niile na piss na-abịa, ma ọ bụ na ị na-ada site na cliff?",
+      "propuesta": "Ị ga-ahọrọ inwe mmetụta mgbe niile na ị chọrọ ịmamịrị n’uwe gị, ka ọ bụ na ị na-ada site n’elu ugwu dị elu?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 129,
+      "original": "Ị ga-ahọrọ ka mosquito na-eti mkpu n’akụkụ ntị gị kwa abalị mgbe ị na-ehi ụra, ma ọ bụ ịnụ 'Baby Shark' na background mgbe mmadụ na-agwa gị okwu?",
+      "propuesta": "Ị ga-ahọrọ ka anwụnta na-ada ụda n’akụkụ ntị gị kwa abalị mgbe ị na-ehi ụra, ka ọ bụ ịnụ ‘Baby Shark’ mgbe ọ bụla mmadụ na-agwa gị okwu?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 130,
+      "original": "Inwe ịkparịta ụka naanị site n'ilu chepụtara echepụta ma ọ bụ ime ka mkparịta ụka gị niile kwụsị na omume nzuzu?",
+      "propuesta": "Ị ga-ahọrọ ịkparịta ụka naanị site n’ilu i chepụtara, ka ọ bụ ka mkparịta ụka gị niile kwụsị na ndụmọdụ nzuzu?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 131,
+      "original": "Ị ga-ahọrọ fold fitted sheets 10 kwa ụbọchị ma ọ bụ rie dry crackers 10 n’ụtụtụ n’enweghị drink?",
+      "propuesta": "Ị ga-ahọrọ ịpịaji akwa ndina nwere eriri roba 10 kwa ụbọchị, ka ọ bụ iri biskit kpọrọ nkụ 10 n’ụtụtụ n’enweghị ihe ọṅụṅụ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 132,
+      "original": "Inwe ịrahụ ụra na ohiri isi na-ekpo ọkụ mgbe niile ma ọ bụ ịsa ahụ na isi mmiri ịsa ahụ na-akparị gị mgbe ị na-eji ncha?",
+      "propuesta": "Ị ga-ahọrọ ịrahụ ụra n’ohiri isi na-ekpo ọkụ mgbe niile, ka ọ bụ ịsa ahụ n’okpuru isi ọkpọ mmiri na-akparị gị mgbe ị na-asa ahụ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 133,
+      "original": "Ị ga-ahọrọ ka a chụpụ gị na Nigeria forever ma ọ bụ ka ị ghara ịpụ na Nigeria ọzọ ruo ndụ gị niile?",
+      "propuesta": "Ị ga-ahọrọ ka a chụpụ gị na Naịjirịa ruo mgbe ebighị ebi, ka ọ bụ ka ị ghara ịpụ na Naịjirịa ọzọ ruo ndụ gị niile?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 134,
+      "original": "Ị ga-ahọrọ ka hand puppet na-ekwu okwu n’ọnọdụ gị mgbe niile ma ọ bụ ka silicone sex doll bụrụ naanị partner gị?",
+      "propuesta": "Ị ga-ahọrọ ikwu okwu site n’aka ihe oyiyi a na-etinye n’aka mgbe niile, ka ọ bụ ka ihe oyiyi mmadụ e ji silikọn mee maka mmekọahụ bụrụ naanị onye gị na ya na-akpa?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 135,
+      "original": "Inwe iyi uwe dinosaur maka ajụjụ ọnụ ọrụ ọ bụla ma ọ bụ gosipụta agbamakwụkwọ ọ bụla yi uwe dị ka ome ome?",
+      "propuesta": "Ị ga-ahọrọ iyi uwe dinosaur maka ajụjụ ọnụ ọrụ ọ bụla, ka ọ bụ ịga agbamakwụkwọ ọ bụla yi uwe onye na-eme ndị mmadụ ọchị?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 136,
+      "original": "Ị ga-ahọrọ ka nnukwu beetle na-agba gị gburugburu dịka Moon mgbe niile, ma ọ bụ wepụta house keys gị n’ime anus nke horse mgbe ọ bụla ị chọrọ ịpụ?",
+      "propuesta": "Ị ga-ahọrọ ka nnukwu aṅụ na-agba gị gburugburu dịka ọnwa mgbe niile, ka ọ bụ iwepụta mkpịsị ugodi ụlọ gị n’oghere ike ịnyịnya mgbe ọ bụla ị chọrọ ịpụ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 137,
+      "original": "Ị ga-ahọrọ robotic arm na-ezu ihe ma ọ bụ robotic arm na-grab butt ndị mmadụ mgbe niile?",
+      "propuesta": "Ị ga-ahọrọ ogwe aka igwe na-ezu ihe, ka ọ bụ ogwe aka igwe na-ejide ike ndị mmadụ mgbe niile?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 138,
+      "original": "Ị ga-ahọrọ otu nose hair 6 cm, thick na unbreakable, ma ọ bụ ka pizza ọ bụla ị na-eri nwee Nutella n’elu?",
+      "propuesta": "Ị ga-ahọrọ ka otu ajị imi gị dị 6 cm, buru ibu ma ghara inwe ike ịgbaji, ka ọ bụ ka naanị pizza nwere Nutella ka i nwere ike iri?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 139,
+      "original": "Ị ga-ahọrọ ugly face na amazing body ma ọ bụ beautiful face na terrible body?",
+      "propuesta": "Ị ga-ahọrọ ihu na-adịghị mma na ahụ mara mma nke ukwuu, ka ọ bụ ihu mara mma na ahụ jọgburu?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 140,
+      "original": "Ị ga-ahọrọ relationship jupụtara na trust mana passion adịghị, ma ọ bụ passion jupụtara mana trust adịghị?",
+      "propuesta": "Ị ga-ahọrọ mmekọrịta ịhụnanya jupụtara na ntụkwasị obi mana enweghị agụụ ịhụnanya, ka ọ bụ mmekọrịta jupụtara n’agụụ ịhụnanya mana enweghị ntụkwasị obi?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 141,
+      "original": "Ị ga-ahọrọ ka sugar nye gị terrible allergy ma ọ bụ oral sex?",
+      "propuesta": "Ị ga-ahọrọ ka shuga na-eme gị nnukwu nsogbu nfụkasị, ka ọ bụ mmekọahụ ọnụ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 142,
+      "original": "Ị ga-ahọrọ terrible foreplay na friends gị ma ọ bụ amazing foreplay na grandparents gị?",
+      "propuesta": "Ị ga-ahọrọ iso ndị enyi gị mee ihe na-akpali agụụ tupu mmekọahụ nke na-adịghị mma, ka ọ bụ iso nne nne na nna nna gị mee nke dị ezigbo mma?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 143,
+      "original": "Ị ga-ahọrọ pubic hair n’ọnọdụ ezé ma ọ bụ ezé n’ọnọdụ pubic hair?",
+      "propuesta": "Ị ga-ahọrọ ajị amụ ma ọ bụ ikpu n’ọnọdụ ezé, ka ọ bụ ezé n’ọnọdụ ajị amụ ma ọ bụ ikpu?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 144,
+      "original": "Ị ga-ahọrọ baby voice ndụ gị niile ma ọ bụ old-person voice ndụ gị niile?",
+      "propuesta": "Ị ga-ahọrọ olu nwa ọhụrụ ndụ gị niile, ka ọ bụ olu onye agadi ndụ gị niile?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 145,
+      "original": "I nwere debt ị ga-akwụ. Ị ga-ahọrọ borrow ego n’aka mafia ma ọ bụ kidnap onye ị maara ma demand ransom?",
+      "propuesta": "I nwere ụgwọ ị ga-akwụ. Ị ga-ahọrọ ịgbaziri ego n’aka òtù omempụ, ka ọ bụ ịtọrọ onye ị maara rịọ ego mgbapụta?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 146,
+      "original": "Ị ga-ahọrọ ịsa prison toilets otu afọ ma ọ bụ ka a tinye gị psychiatric hospital by mistake ọnwa 3?",
+      "propuesta": "Ị ga-ahọrọ ihicha ụlọ mposi nke ụlọ mkpọrọ otu afọ, ka ọ bụ ka a tinye gị n’ụlọ ọgwụ uche n’amaghị ama ọnwa 3?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 147,
+      "original": "Partner gị na otu n’ime nne na nna gị swap bodies, naanị ụzọ isi gbanwee ha azụ bụ ime sex na otu n’ime ha. Ị ga-eme sex na partner gị n’ahụ nne/nna gị, ma ọ bụ nne/nna gị n’ahụ partner gị?",
+      "propuesta": "Onye gị na ya na-akpa na otu n’ime nne na nna gị gbanwere ahụ ha. Naanị ụzọ ha ga-esi laghachi n’ahụ nke ha bụ ka gị na otu n’ime ha nwee mmekọahụ. Gị na onye gị na ya na-akpa nọ n’ahụ nne ma ọ bụ nna gị, ka ọ bụ nne ma ọ bụ nna gị nọ n’ahụ onye gị na ya na-akpa?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 148,
+      "original": "Ị ga-ahọrọ ile mmadụ ka ọ na-eme sex ma ọ bụ ka mmadụ lee gị mgbe ị na-eme?",
+      "propuesta": "Ị ga-ahọrọ ile mmadụ ka ọ na-enwe mmekọahụ, ka ọ bụ ka mmadụ lee gị mgbe ị na-enwe mmekọahụ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 149,
+      "original": "Ị ga-ahọrọ ile nne na nna gị ka ha na-eme sex kwa ụbọchị ndụ gị niile ma ọ bụ join ha otu ugboro?",
+      "propuesta": "Ị ga-ahọrọ ile nne na nna gị ka ha na-enwe mmekọahụ kwa ụbọchị nke ndụ gị fọdụrụ ma ọ bụ isonyere ha otu ugboro?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 150,
+      "original": "Ị ga-ahọrọ ịnwe boxing gloves n’aka gị mgbe niile ma ọ bụ swim fins n’ụkwụ gị?",
+      "propuesta": "Ị ga-ahọrọ ịnwe uwe aka nke ịkụ ọkpọ n’aka gị mgbe niile, ka ọ bụ akpụkpọ ụkwụ a na-eji egwu mmiri n’ụkwụ gị?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 151,
+      "original": "Ị ga-ahọrọ ibi n’ime society nke '1984' ma ọ bụ total anarchy?",
+      "propuesta": "Ị ga-ahọrọ ibi n’obodo e kwuru maka ya na ‘1984’, ka ọ bụ ebe enweghị ọchịchị ọ bụla?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 152,
+      "original": "Ị ga-ahọrọ ụwa na-enweghị porn ma ọ bụ ụwa ebe Purge na-eme otu ugboro kwa afọ?",
+      "propuesta": "Ị ga-ahọrọ ụwa na-enweghị ihe nkiri mmekọahụ, ka ọ bụ ụwa ebe ihe a na-akpọ The Purge na-eme otu ugboro kwa afọ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 153,
+      "original": "Ị ga-ahọrọ vomit mgbe ọ bụla i tetara ma ọ bụ inwe incontinence?",
+      "propuesta": "Ị ga-ahọrọ ịgbọ agbọ mgbe ọ bụla i tetara, ka ọ bụ ghara inwe ike ijide mmamịrị gị?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 154,
+      "original": "Ị wụsara tea na-ekpo ọkụ. Ị ga-ahọrọ ka ọ daa n’elu new computer gị ma ọ bụ private parts gị?",
+      "propuesta": "Ị wụsara otu iko tii na-ekpo ọkụ nke ukwuu. Ị ga-ahọrọ ka ọ daa n’elu kọmputa ọhụrụ gị, ka ọ bụ n’elu akụkụ ahụ gị nke mmekọahụ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 1,
+      "original": "Cartoon character gịnị ka ị ga-achọ ime sex na ya?",
+      "propuesta": "Kedu onye agwa n’ihe nkiri eserese ị ga-achọ ka unu nwee mmekọahụ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 2,
+      "original": "Afọ ole ka ị dị mgbe virginity gị furu, ọ bụ onye ka i mere ya na ya?",
+      "propuesta": "Afọ ole ka ị dị mgbe i nwere mmekọahụ nke mbụ, ònye ka i mere ya na ya?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 3,
+      "original": "Party/party political nke i voteere na election ikpeazụ bụ nke gịnị?",
+      "propuesta": "Kedu pati ndọrọ ndọrọ ọchịchị i nyere votu na ntuli aka ikpeazụ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 4,
+      "original": "Onye ka ị na-stalk online kacha?",
+      "propuesta": "Onye ka ị na-enyocha n’ịntanetị na nzuzo ugboro ugboro?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 5,
+      "original": "Ị tụleela sexuality gị mgbe ọ bụla?",
+      "propuesta": "Ị jụọla onwe gị ụdị onye agụụ mmekọahụ gị na-adọta gị n’ebe ọ nọ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 6,
+      "original": "Ị sendela naked photos nke onwe gị?",
+      "propuesta": "Ị zipụla foto onwe gị ị gba ọtọ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 8,
+      "original": "Ị meela threesome? Ọ bụrụ na mba, ṅụọ; eleghị anya ọ ga-enyere gị",
+      "propuesta": "Gị na mmadụ abụọ enweela mmekọahụ ọnụ? Ọ bụrụ na mba, ṅụọ; eleghị anya ọ ga-enyere gị"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 9,
+      "original": "Ị nweela wet dream? Kọwaa ya",
+      "propuesta": "Ị rọọla nrọ mmiri nke mmekọahụ? Kọwaa ya"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 11,
+      "original": "Ị hook upela na ọtụtụ mmadụ n’otu abalị?",
+      "propuesta": "Ị susula ọtụtụ mmadụ ọnụ n’otu abalị?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 12,
+      "original": "Ị hapụla ebe n’akwụghị bill?",
+      "propuesta": "Ị hapụla ebe n’akwụghị ụgwọ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 13,
+      "original": "Ị na-abụ abụ n’ime shower?",
+      "propuesta": "Ị na-abụ abụ mgbe ị na-asa ahụ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 14,
+      "original": "Nickname gịnị ka ị ga-enye private parts gị?",
+      "propuesta": "Kedu aha otutu ị ga-enye akụkụ ahụ gị nke mmekọahụ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 16,
+      "original": "Kedu ka sexual experience gị ikpeazụ siri gaa?",
+      "propuesta": "Kedu ka ahụmịhe mmekọahụ gị ikpeazụ siri gaa?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 17,
+      "original": "Mmadụ ole ka i meela sex na ha?",
+      "propuesta": "Mmadụ ole ka gị na ha nweela mmekọahụ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 18,
+      "original": "Mmadụ ole ka i hook upela na ha?",
+      "propuesta": "Mmadụ ole ka ị susula ọnụ n’ụzọ ịhụnanya?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 19,
+      "original": "Afọ ole ka ị dị mgbe i mere sex first?",
+      "propuesta": "Afọ ole ka ị dị mgbe i nwere mmekọahụ nke mbụ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 20,
+      "original": "Artist gịnị ka ị ga-achọ iso nwee wild night?",
+      "propuesta": "Kedu onye nka ị ga-achọ iso nọrọ abalị ara?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 21,
+      "original": "Afọ ole ka ị dị mgbe i kiss first?",
+      "propuesta": "Afọ ole ka ị dị mgbe i susuru mmadụ ọnụ nke mbụ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 22,
+      "original": "Famous person gịnị ka ị ga-achọ ime sex na ya?",
+      "propuesta": "Kedu onye ama ama ị ga-achọ ka unu nwee mmekọahụ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 23,
+      "original": "Onye ka best sex experience gị bụ na ya? Kọọrọ anyị!",
+      "propuesta": "Onye ka gị na ya nwere mmekọahụ kacha atọ gị ụtọ? Kọọrọ anyị!"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 24,
+      "original": "Unu niile na-agba marathon: onye ga-finish first, onye ga-adị ka akpa ume ya na-apụta, onye kwa ga-cheat?",
+      "propuesta": "Unu niile na-agba ọsọ marathon: onye ga-eru njedebe mbụ, onye ga-afụ ụfụ ka akpa ume ya na-apụta, ònye ga-eme wayo?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 25,
+      "original": "Ị kwenyere na ghosts?",
+      "propuesta": "Ị kwenyere na mmụọ ndị nwụrụ anwụ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 26,
+      "original": "Ebee bụ ebe kacha weird i meela sex?",
+      "propuesta": "Ebee bụ ebe kacha dị iche gị na mmadụ nwere mmekọahụ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 27,
+      "original": "Kedu oge kacha emecha onwe gị n'otu ụbọchị?",
+      "propuesta": "Ugboro ole kacha ọtụtụ ị gbooro onwe gị agụụ mmekọahụ n’otu ụbọchị?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 29,
+      "original": "Ebee bụ ebe kacha njọ i masturbatela?",
+      "propuesta": "Ebee bụ ebe kacha njọ ị gbooro onwe gị agụụ mmekọahụ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 30,
+      "original": "Porn video kacha weird i leela bụ nke gịnị?",
+      "propuesta": "Kedu vidio mmekọahụ kacha dị iche ị kirila?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 31,
+      "original": "Gịnị bụ stupid thing kacha ibu i mere mgbe ị bụ nwata? Ọ bụrụ na ọ bụghị serious, ṅụọ!",
+      "propuesta": "Kedu ihe ọjọọ kacha njọ i mere mgbe ị bụ nwata? Ọ bụrụ na ọ dịghị njọ nke ukwuu, ṅụọ!"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 32,
+      "original": "Sex position kacha weird i tryla bụ nke gịnị?",
+      "propuesta": "Kedu ọnọdụ ahụ kacha dị iche ị nwara mgbe ị na-enwe mmekọahụ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 33,
+      "original": "Mixed drink gịnị ka ị kacha amasị?",
+      "propuesta": "Kedu mmanya e gwakọtara agwakọta kacha amasị gị?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 34,
+      "original": "Gịnị bụ sexual fantasy gị?",
+      "propuesta": "Gịnị bụ echiche mmekọahụ ị na-enwe?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 35,
+      "original": "Hours ole bụ record gị ịnọ na-ehi ụraghị?",
+      "propuesta": "Awa ole kacha ogologo i nọrọ n’ehighị ụra?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 36,
+      "original": "Gịnị bụ fear gị kacha ibu?",
+      "propuesta": "Gịnị bụ ihe kacha atụ gị egwu?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 37,
+      "original": "Gịnị bụ quality gị kacha mma?",
+      "propuesta": "Gịnị bụ àgwà gị kacha mma?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 38,
+      "original": "Gịnị bụ flaw gị kacha njọ?",
+      "propuesta": "Gịnị bụ adịghị mma gị kacha njọ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 39,
+      "original": "Sex position gịnị ka ị kacha amasị? Mee demonstration!",
+      "propuesta": "Kedu ọnọdụ ahụ n’oge mmekọahụ kacha amasị gị? Gosi otú e si eme ya!"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 40,
+      "original": "Ugboro ole bụ masturbation record gị n’otu ụbọchị?",
+      "propuesta": "Ugboro ole kacha ọtụtụ ị gbooro onwe gị agụụ mmekọahụ n’ime otu ụbọchị?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 41,
+      "original": "Gịnị bụ secret guilty pleasure gị?",
+      "propuesta": "Gịnị bụ ihe ụtọ nzuzo ị na-enwe ma ihere na-eme gị ikweta ya?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 42,
+      "original": "Ebee bụ ebe kacha uncomfortable i shitela?",
+      "propuesta": "Ebee bụ ebe kacha enye gị nsogbu ị gara nsị?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 43,
+      "original": "Ebee bụ ebe kacha uncomfortable i meela sex?",
+      "propuesta": "Ebee bụ ebe kacha enye gị nsogbu gị na mmadụ nwere mmekọahụ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 44,
+      "original": "Gịnị bụ dirtiest thing i meela n’elu akwa?",
+      "propuesta": "Gịnị bụ ihe kacha ruru unyi i meela n’elu akwa?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 45,
+      "original": "Gịnị bụ worst date gị? Gịnị mere?",
+      "propuesta": "Kedu nzute ịhụnanya gị kacha njọ? Gịnị mere?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 46,
+      "original": "Gịnị bụ most embarrassing moment gị?",
+      "propuesta": "Kedu oge kacha enye gị ihere n’ime ndụ gị?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 48,
+      "original": "Ọ bụrụ na i tetara mgbe a freezechara gị afọ 100, ajụjụ mbụ gị ga-abụ gịnị?",
+      "propuesta": "Ọ bụrụ na i tetara mgbe oyi jidere gị afọ 100, ajụjụ mbụ gị ga-abụ gịnị?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 49,
+      "original": "Kedu apps 3 kacha mma dị na phone gị?",
+      "propuesta": "Kedu ngwa 3 kacha mma dị n’ekwentị gị?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 50,
+      "original": "Kedu mgbe ikpeazụ ị na-emetọ onwe gị?",
+      "propuesta": "Kedu mgbe ikpeazụ ị gbooro onwe gị agụụ mmekọahụ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 51,
+      "original": "Olee mgbe ikpeazụ i mere sex?",
+      "propuesta": "Olee mgbe ikpeazụ i nwere mmekọahụ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 52,
+      "original": "Drinks ole ka ị ga-achọ tupu i French-kiss ----?",
+      "propuesta": "Iko mmanya ole ka ị ga-aṅụ tupu iji ire susuo ---- ọnụ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 54,
+      "original": "Kedu oge kacha ogologo i nọrọ na-enweghị sex kemgbe first time gị?",
+      "propuesta": "Kedu oge kacha ogologo i nọrọ n’enweghị mmekọahụ kemgbe oge mbụ gị?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 55,
+      "original": "Ogologo oge ole ka ọ dị kemgbe i lechara social media nke ex gị?",
+      "propuesta": "Ogologo oge ole ka ọ dị kemgbe i lechara mgbasa ozi mmekọrịta mmadụ nke onye gị na ya kpaburu?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 56,
+      "original": "Kọọrọ anyị ihe anyị na-amaghị gbasara gị ma ọ bụ ṅụọ sips 2",
+      "propuesta": "Kọọrọ anyị ihe anyị na-amaghị banyere gị ma ọ bụ ṅụọ ntakịrị ugboro abụọ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 57,
+      "original": "Kọọrọ anyị story mere gị… ma ọ bụ eleghị anya o meghị. Players ndị ọzọ ga-guess ma ọ bụ eziokwu. Ọ bụrụ na ha nweta ya, ị ṅụọ!",
+      "propuesta": "Kọọrọ anyị akụkọ mere gị… ma ọ bụ eleghị anya o meghị. Ndị egwuregwu ndị ọzọ ga-anwa ịchọpụta ma ọ bụ eziokwu. Ọ bụrụ na ha mata ya nke ọma, ị ṅụọ!"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 58,
+      "original": "Kọọrọ anyị gbasara last time i mere sex.",
+      "propuesta": "Kọọrọ anyị gbasara oge ikpeazụ i nwere mmekọahụ."
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 59,
+      "original": "Song gịnị ka ị maara lyrics ya niile?",
+      "propuesta": "Kedu egwu ị maara okwu ya niile?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 60,
+      "original": "XXX video nke player gịnị ka ị ga-ele?",
+      "propuesta": "Kedu onye egwuregwu ị ga-achọ ịhụ ya na vidio XXX?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 61,
+      "original": "Site na 1 ruo 10, score ole ka ị ga-enye onwe gị n’elu akwa?",
+      "propuesta": "Site na 1 ruo 10, akara ole ka ị ga-enye onwe gị n’elu akwa?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 62,
+      "original": "Kwuo player ị ga-eme sex na ya, onye ị ga-alụ, na onye ị ga-egbu, ma ọ bụ ṅụọ sips 3",
+      "propuesta": "Kwuo onye egwuregwu gị na ya ga-enwe mmekọahụ, onye ị ga-alụ na onye ị ga-egbu, ma ọ bụ ṅụọ ntakịrị ugboro atọ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 63,
+      "original": "Ebee ka first time gị mere?",
+      "propuesta": "Ebee ka i nwere mmekọahụ nke mbụ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 64,
+      "original": "Group ga-ajụ gị question. Zaa eziokwu kpamkpam ma ọ bụ ṅụọ sips 2",
+      "propuesta": "Otu a ga-ajụ gị ajụjụ. Zaa n’eziokwu kpamkpam ma ọ bụ ṅụọ ntakịrị ugboro abụọ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 65,
+      "original": "Size dị important n’ezie? Gịnị mere?",
+      "propuesta": "Nha ahụ dị mkpa n’ezie? Gịnị mere?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 66,
+      "original": "Kpọọ drugs niile i tryla. Ọ bụrụ na ị nweghị otu ị ga-akpọ, ṅụọ!",
+      "propuesta": "Kpọọ ọgwụ ọjọọ niile ị nwalerela. Ọ bụrụ na ị nweghị otu ị ga-akpọ, ṅụọ!"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 67,
+      "original": "Anyị nọ na 2040: onye bụ rich, onye na-drive flying car, onye bi n’okpuru bridge?",
+      "propuesta": "Anyị nọ n’afọ 2040: onye bụ ọgaranya, onye na-anya ụgbọala na-efe efe, onye bi n’okpuru akwa mmiri?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 68,
+      "original": "Ị nọ na danger ma kpọọ players 2: onye ga-aza immediately, onye ga-reply otu izu mgbe e mesịrị?",
+      "propuesta": "Ị nọ n’ihe ize ndụ ma kpọọ ndị egwuregwu 2: onye ga-aza ozugbo, ònye ga-aza gị otu izu mgbe e mesịrị?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 70,
+      "original": "Ị ga-eme threesome na mmadụ abụọ nọ ebe a?",
+      "propuesta": "Gị na mmadụ abụọ nọ ebe a ga-enwe mmekọahụ ọnụ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 71,
+      "original": "Ị kissela onye same gender gị?",
+      "propuesta": "Ị susula onye bụ otu nwoke ma ọ bụ nwanyị dị ka gị ọnụ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 72,
+      "original": "Ị shitela ebe na-abụghị toilet? Ebee?",
+      "propuesta": "Ị gaala nsị n’ebe na-abụghị ụlọ mposi? Ebee?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 73,
+      "original": "Ị lickela ass mmadụ ma ọ bụ onye lickela nke gị?",
+      "propuesta": "Ị rachala oghere ike mmadụ ma ọ bụ mmadụ rachala nke gị?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 74,
+      "original": "Ị zụtala sex toy? Nke gịnị?",
+      "propuesta": "Ị zụtala ihe egwuregwu mmekọahụ? Kedu nke?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 75,
+      "original": "Ị cheatela na test/exam?",
+      "propuesta": "Ị meela wayo n’ule?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 76,
+      "original": "Ị nụla ma ọ bụ hụ nne na nna gị ka ha na-eme sex?",
+      "propuesta": "Ị nụla ma ọ bụ hụ nne na nna gị mgbe ha na-enwe mmekọahụ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 77,
+      "original": "Ị meela ihe mgbe drunk jidere gị nke i mechara kwaa ụta?",
+      "propuesta": "Ị meela ihe mgbe mmanya na-egbu gị nke i mechara kwaa ụta?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 78,
+      "original": "Ị sonyela orgy? Ị ga-eme ya ọzọ?",
+      "propuesta": "Ị sonyela n’otu ọtụtụ mmadụ na-enwe mmekọahụ ọnụ? Ị ga-esonye?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 79,
+      "original": "Ị gara date na onye i zutere online?",
+      "propuesta": "Ị gara nzute ịhụnanya na onye i zutere n’ịntanetị?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 81,
+      "original": "Ị cheatela partner gị? Na onye?",
+      "propuesta": "Ị ghọgbula onye gị na ya na-akpa? Na onye?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 82,
+      "original": "Ị meela phone sex? Ọ bụrụ na ee, kọwaa. Ọ bụrụ na mba, ṅụọ!",
+      "propuesta": "Ị nwetụla mmekọahụ site n’ekwentị? Ọ bụrụ na ee, kọwaa. Ọ bụrụ na mba, ṅụọ!"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 83,
+      "original": "Ị meela sex na onye same gender gị?",
+      "propuesta": "Gị na onye bụ otu nwoke ma ọ bụ nwanyị dị ka gị enweela mmekọahụ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 84,
+      "original": "Ị meela sex na onye nọ ebe a?",
+      "propuesta": "Gị na onye nọ ebe a enweela mmekọahụ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 85,
+      "original": "Ị meela sex n’elu akwa nne na nna gị?",
+      "propuesta": "Ị nweela mmekọahụ n’elu akwa nne na nna gị?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 86,
+      "original": "Ị meela sex n’elu akwa in-laws gị?",
+      "propuesta": "Ị nweela mmekọahụ n’elu akwa nne na nna di ma ọ bụ nwunye gị?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 87,
+      "original": "Ị meela sex karịa ugboro 2 n’izu gara aga?",
+      "propuesta": "Ị nweela mmekọahụ karịa ugboro 2 n’izu gara aga?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 88,
+      "original": "Ị meela sex n’ebe public?",
+      "propuesta": "Ị nweela mmekọahụ n’ebe ọha?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 89,
+      "original": "Ị nweela wet dream gbasara onye nọ ebe a?",
+      "propuesta": "Ị rọọla nrọ mmiri nke mmekọahụ gbasara onye nọ ebe a?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 90,
+      "original": "Ọ nwere onye nọ ebe a ị ga-achọ ime sex na ya?",
+      "propuesta": "Ọ nwere onye nọ ebe a ị ga-achọ ka unu nwee mmekọahụ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 92,
+      "original": "Ị suckela ụkwụ mmadụ?",
+      "propuesta": "Ị ṅụọla ụkwụ mmadụ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 93,
+      "original": "Zombies abịala: onye nwere bunker, onye ga-anwụ first, onye kwa ga-eme sex na zombie?",
+      "propuesta": "Ndị nwụrụ anwụ ebiliela ịwakpo unu: onye nwere ụlọ mgbaba, onye ga-anwụ mbụ, ònye ga-enwe mmekọahụ na onye nwụrụ anwụ ahụ bilitere?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 94,
+      "original": "Ị ga-akwụ ego ka i mee sex na onye nọ ebe a? Ego ole? Onye?",
+      "propuesta": "Ị ga-akwụ ego ka gị na onye nọ ebe a nwee mmekọahụ? Ego ole? Onye?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 95,
+      "original": "Ị ga-akwụ ego ka ị laghachi n’otu moment n’oge gara aga? Ego ole, moment gịnị, gịnị mere?",
+      "propuesta": "Ị ga-akwụ ego ka ị laghachi n’otu oge n’oge gara aga? Ego ole, oge gịnị, gịnị mere?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 96,
+      "original": "Ị ga-agbaghara partner gị ma ọ cheat gị na best friend gị?",
+      "propuesta": "Ị ga-agbaghara onye gị na ya na-akpa ma ya na ezigbo enyi gị nwee mmekọahụ n’azụ gị?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 97,
+      "original": "Ego ole ga-eme ka ị gbuo complete stranger?",
+      "propuesta": "Ego ole ga-eme ka ị gbuo onye ị na-amaghị ma ọlị?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 98,
+      "original": "Ego ole ga-eme ka ị shave eyebrows gị?",
+      "propuesta": "Ego ole ga-eme ka ị kpụcha ajị nku anya gị?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 99,
+      "original": "Sexual activity gịnị ka i chere na ị gaghị try ma ọlị?",
+      "propuesta": "Kedu omume mmekọahụ i chere na ị gaghị anwale ma ọlị?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 100,
+      "original": "Nickname gịnị ka ị ga-achọ ma ị bụrụ porn star?",
+      "propuesta": "Kedu aha otutu ị ga-achọ ma ị bụrụ onye ama ama n’ihe nkiri mmekọahụ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 103,
+      "original": "Afọ ole ka ị dị mgbe i kiss first? Ṅụọ half nke number ahụ na sips",
+      "propuesta": "Afọ ole ka ị dị mgbe ị susuru mmadụ ọnụ nke mbụ? Ṅụọ ntakịrị ugboro ọkara afọ ahụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 104,
+      "original": "Gịnị bụ boldest thing i meela na party?",
+      "propuesta": "Gịnị bụ ihe kacha nwee obi ike i meela n’oriri?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 105,
+      "original": "Gịnị bụ most disgusting thing i meela n’ihu ọha?",
+      "propuesta": "Gịnị bụ ihe kacha asọ oyi i meela n’ihu ọha?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 106,
+      "original": "Gịnị bụ most embarrassing thing i meela mgbe drunk?",
+      "propuesta": "Gịnị bụ ihe kacha enye ihere i meela mgbe mmanya na-egbu gị?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 107,
+      "original": "Gịnị bụ weirdest request mmadụ gwara gị n’elu akwa?",
+      "propuesta": "Kedu ihe kacha dị iche mmadụ rịọrọ ka i mee n’elu akwa?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 108,
+      "original": "Gịnị ga-abụ most embarrassing ma anyị hụ ya na search history gị?",
+      "propuesta": "Gịnị ga-abụ ihe kacha enye ihere ma anyị hụ ya n’akụkọ ọchụchọ gị n’ịntanetị?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 109,
+      "original": "Gịnị bụ most embarrassing thing mere gị n’oge sex?",
+      "propuesta": "Gịnị bụ ihe kacha enye ihere mere gị n’oge mmekọahụ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 110,
+      "original": "Gịnị ka ị ga-eme first ma i merie lottery?",
+      "propuesta": "Gịnị ka ị ga-eme mbụ ma i merie lọtrị?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 111,
+      "original": "Gịnị kacha turn gị on?",
+      "propuesta": "Gịnị kacha akpali agụụ mmekọahụ gị?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 113,
+      "original": "Gịnị ka i searchere last na phone gị?",
+      "propuesta": "Gịnị bụ ihe ikpeazụ i nyochara n’ekwentị gị?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 115,
+      "original": "Gịnị ka ị ga-eme ma i chọpụta na boss gị nwere mmasị n’ebe gị nọ?",
+      "propuesta": "Gịnị ka ị ga-eme ma i chọpụta na onye isi gị n’ọrụ nwere mmasị ịhụnanya n’ebe gị nọ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 116,
+      "original": "Gịnị ka ị ga-eme ma i chọpụta na neighbour nọ n’ihu ụlọ na-ele gị kwa abalị?",
+      "propuesta": "Gịnị ka ị ga-eme ma i chọpụta na onye agbata obi bi n’akụkụ okporo ụzọ nke ọzọ na-ele gị kwa abalị?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 117,
+      "original": "Gịnị ka ị ga-eme ma i hụ vibrator na bedside table nke nne gị?",
+      "propuesta": "Gịnị ka ị ga-eme ma i hụ ihe egwuregwu mmekọahụ na-ama jijiji n’elu tebụl dị n’akụkụ akwa nne gị?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 118,
+      "original": "Gịnị ka ị ga-eme ma i zute nne gị na nightclub?",
+      "propuesta": "Gịnị ka ị ga-eme ma i zute nne gị n’ebe a na-agba egwu n’abalị?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 119,
+      "original": "Gịnị ka ị ga-eme ma i mistakenly send nude gaa class/work group ma ghara inwe ike delete ya?",
+      "propuesta": "Gịnị ka ị ga-eme ma i zipụ foto ị gba ọtọ n’amaghị ama n’otu mkparịta ụka ụlọ akwụkwọ ma ọ bụ ọrụ, ma ghara inwe ike ihichapụ ya?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 121,
+      "original": "Gịnị ka ị ga-eme ma ị bụrụ opposite gender otu ụbọchị?",
+      "propuesta": "Gịnị ka ị ga-eme ma ị ghọọ onye nwere mmekọahụ nke ọzọ otu ụbọchị?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 122,
+      "original": "Gịnị ka ị ga-eme ma partner nke sibling gị try flirt gị?",
+      "propuesta": "Gịnị ka ị ga-eme ma onye nwanne gị na ya na-akpa nwaa ịdọta ịhụnanya gị?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 123,
+      "original": "Gịnị ka ị ga-eme ma i hụ otu n’ime nne na nna gị ka ọ na-cheat nke ọzọ?",
+      "propuesta": "Gịnị ka ị ga-eme ma i hụ otu n’ime nne na nna gị ka ọ na-aghọgbu nke ọzọ n’ihe ịhụnanya?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 124,
+      "original": "Gịnị ka ị ga-eme ma mmadụ threaten ikpughe biggest secret gị ma ọ bụrụ na ị naghị akwụ nnukwu ego?",
+      "propuesta": "Gịnị ka ị ga-eme ma mmadụ yie gị egwu na ọ ga-ekpughe ihe nzuzo gị kacha ibu ma ọ bụrụ na ị kwụghị naịra nde 14?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 125,
+      "original": "Gịnị ka ị ga-eme ma a gwa gị na ị ga-amụ triplets?",
+      "propuesta": "Gịnị ka ị ga-eme ma a gwa gị na ị ga-amụ ụmụ atọ otu mgbe?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 126,
+      "original": "Gịnị ka ị ga-eme ma i chọpụta na i meela sex n’amaghị ama na distant cousin gị?",
+      "propuesta": "Gịnị ka ị ga-eme ma i chọpụta na gị na nwa nwa nwanne nne ma ọ bụ nna nne gị nweela mmekọahụ n’amaghị ama?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 127,
+      "original": "Gịnị ka ị ga-eme ma dream job gị dị ezigbo anya ma ị ga-ahapụ ihe niile gaa?",
+      "propuesta": "Gịnị ka ị ga-eme ma i nweta ọrụ ị na-arọ nrọ ya n’ebe dị ezigbo anya ma ị ga-ahapụ ihe niile gaa?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 128,
+      "original": "Gịnị ka ị ga-eme ma mmadụ nye gị ego dịka one-month salary ka i mee striptease n’ihu mmadụ 100?",
+      "propuesta": "Gịnị ka ị ga-eme ma mmadụ nye gị naịra nde 7 ka ị gbaa egwu na-eyipụ uwe gị n’ihu mmadụ 100?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 129,
+      "original": "Gịnị ka ị ga-eme ma best friend gị gwa gị na ọ hụrụ gị n’anya?",
+      "propuesta": "Gịnị ka ị ga-eme ma ezigbo enyi gị kwupụta na ọ hụrụ gị n’anya?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 130,
+      "original": "Gịnị ka ị ga-eme ma partner gị sị ka ị tattoo aha ya?",
+      "propuesta": "Gịnị ka ị ga-eme ma onye gị na ya na-akpa sị ka i gbuo akara aha ya n’akpụkpọ ahụ gị?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 131,
+      "original": "Gịnị ka ị ga-eme ma ị gaa ụlọ in-laws gị first time wee block toilet ha?",
+      "propuesta": "Gịnị ka ị ga-eme ma ị gaa ụlọ nne na nna di ma ọ bụ nwunye gị nke mbụ wee gbochie ụzọ mmiri ụlọ mposi ha?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 132,
+      "original": "Player gịnị ka ị ga-achọ ka ọ mechie ọnụ ntakịrị?",
+      "propuesta": "Kedu onye egwuregwu ị ga-achọ ka ọ mechie ọnụ ntakịrị?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 133,
+      "original": "Player gịnị ka e kwesịrị ịtụba n’ime zoo?",
+      "propuesta": "Kedu onye egwuregwu e kwesịrị ịkpọchi n’ogige ụmụ anụmanụ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 134,
+      "original": "Body part gịnị kacha turn gị on?",
+      "propuesta": "Kedu akụkụ ahụ kacha akpali agụụ mmekọahụ gị?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 135,
+      "original": "Onye nọ ebe a ka ị ga-sacrifice iji zọpụta ndị ọzọ?",
+      "propuesta": "Onye nọ ebe a ka ị ga-achụ n’àjà iji zọpụta ndị ọzọ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 136,
+      "original": "Kedu ihe i chere gbasara threesome?",
+      "propuesta": "Kedu ihe i chere gbasara mmadụ atọ inwe mmekọahụ ọnụ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 137,
+      "original": "Kedu ihe i chere ---- ga-ahọrọ: ịkwụsị ahịrịokwu ọ bụla na insult ma ọ bụ burp n’ime ahịrịokwu ọ bụla? Ọ bụrụ na i guess wrong, ṅụọ",
+      "propuesta": "Kedu ihe i chere ---- ga-ahọrọ: iji okwu mkparị mechie ahịrịokwu ọ bụla ma ọ bụ ikwe ka ikuku si n’afọ pụta n’ọnụ n’ahịrịokwu ọ bụla? Ọ bụrụ na ị zaa n’ụzọ na-ezighị ezi, ṅụọ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 138,
+      "original": "Ị ga-ahọrọ ịga prison maka ihe i meghị ma ọ bụ ka friend gị gaa prison maka ihe i mere?",
+      "propuesta": "Ị ga-ahọrọ ịga ụlọ mkpọrọ maka ihe i meghị, ka ọ bụ ka enyi gị gaa ụlọ mkpọrọ maka ihe i mere?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 139,
+      "original": "Question gịnị ka egwu na-atụ gị na ọ ga-apụta n’ime game a?",
+      "propuesta": "Kedu ajụjụ ka egwu na-atụ gị na ọ ga-apụta n’egwuregwu a?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 140,
+      "original": "Superpower gịnị ka ị ga-ahọrọ?",
+      "propuesta": "Kedu ike pụrụ iche ị ga-ahọrọ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 142,
+      "original": "Porn type gịnị ka ị na-amasị?",
+      "propuesta": "Kedu ụdị ihe nkiri mmekọahụ na-amasị gị?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 143,
+      "original": "N’etiti players, onye ka i chere nke ya kacha ibu, kacha nta, na kacha ugly?",
+      "propuesta": "N’etiti ndị egwuregwu, onye ka i chere nke ya kacha ibu, kacha nta, na kacha njọ n’anya?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 144,
+      "original": "N’ime group, onye bụ smart one, hot one na funny one?",
+      "propuesta": "N’ime ndị egwuregwu, onye bụ onye kacha nwere amamihe, kacha adọrọ mmasị n’ihe gbasara mmekọahụ na onye kacha akpa ọchị?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 145,
+      "original": "Onye nwere chance kacha ukwuu ịnwụ first, kedu ka ọ ga-anwụ?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-anwụ mbụ, kedu ka ọ ga-anwụ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 146,
+      "original": "Ị ga-ahapụ partner gị ma e nye gị ego ga-agbanwe ndụ gị?",
+      "propuesta": "Ị ga-ahapụ onye gị na ya na-akpa ma e nye gị naịra ijeri 1.4?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 147,
+      "original": "Tụ aka na player i chere na body ya kacha mma ma ọ bụ ṅụọ sips 3",
+      "propuesta": "Tụọ aka na onye egwuregwu i chere na ahụ ya kacha mma ma ọ bụ ṅụọ ntakịrị ugboro atọ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 148,
+      "original": "Ọ bụrụ na i nwere ike ịzụta car ọ bụla, gịnị ka ị ga-ahọrọ?",
+      "propuesta": "Ọ bụrụ na i nwere ike ịzụta ụgbọala ọ bụla, gịnị ka ị ga-ahọrọ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 149,
+      "original": "Ọ bụrụ na i nwere ike ịgwa boss gị ihe ọ bụla na-enweghị consequence, gịnị ka ị ga-ekwu?",
+      "propuesta": "Ọ bụrụ na i nwere ike ịgwa onye isi gị n’ọrụ ihe ọ bụla na-enweghị nsonaazụ, gịnị ka ị ga-ekwu?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 150,
+      "original": "Ọ bụrụ na i nwere ike ịbụ player ọzọ otu ụbọchị, onye ka ị ga-ahọrọ?",
+      "propuesta": "Ọ bụrụ na i nwere ike ịbụ onye egwuregwu ọzọ otu ụbọchị, onye ka ị ga-ahọrọ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 151,
+      "original": "Ọ bụrụ na i nwere ike inwe real animal ọ bụla dịka pet, gịnị ka ị ga-ahọrọ, gịnị mere?",
+      "propuesta": "Ọ bụrụ na i nwere ike ilekọta anụmanụ ọ bụla dị adị dịka anụ ụlọ, nke gịnị ka ị ga-ahọrọ, gịnị mere?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 152,
+      "original": "Ọ bụrụ na i nwere ike ime sex na famous person ọ bụla, onye?",
+      "propuesta": "Ọ bụrụ na gị na onye ama ama ọ bụla nwere ike inwe mmekọahụ, onye ka ị ga-ahọrọ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 154,
+      "original": "Ọ bụrụ na ị nọ island ụbọchị 3, player gịnị ka ị ga-akpọrọ?",
+      "propuesta": "Ọ bụrụ na ị tọrọ n’àgwàetiti ụbọchị 3, kedu onye egwuregwu ị ga-akpọrọ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 155,
+      "original": "Ọ bụrụ na ex gị mee porn, ị ga-ele ya?",
+      "propuesta": "Ọ bụrụ na onye gị na ya kpaburu mee ihe nkiri mmekọahụ, ị ga-ekiri ya?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 156,
+      "original": "Ọ bụrụ na i nwere ike date otu player, onye ka ị ga-ahọrọ?",
+      "propuesta": "Ọ bụrụ na gị na otu onye egwuregwu nwere ike inwe nzute ịhụnanya, onye ka ị ga-ahọrọ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 157,
+      "original": "Ọ bụrụ na ị ga-emepe shop, gịnị ka ị ga-ere?",
+      "propuesta": "Ọ bụrụ na ị ga-emepe ụlọ ahịa, gịnị ka ị ga-ere?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 158,
+      "original": "Ọ bụrụ na ị ga-ebi n’enweghị otu n’ime senses 5 gị, nke gịnị ka ị ga-sacrifice?",
+      "propuesta": "Ọ bụrụ na ị ga-ebi n’enweghị otu n’ime ikike 5 gị nke ịnụ mmetụta, kedu nke ị ga-ahọrọ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 159,
+      "original": "Ọ bụrụ na ị ga-enweta ego illegally, kedu ka ị ga-eme ya?",
+      "propuesta": "Ọ bụrụ na ị ga-enweta ego n’ụzọ megidere iwu, kedu ka ị ga-eme ya?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 160,
+      "original": "Ọ bụrụ na ị ga-lick nipple otu player, nke onye?",
+      "propuesta": "Ọ bụrụ na ị ga-ara ọnụ ara otu onye egwuregwu, nke onye?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 161,
+      "original": "Ọ bụrụ na ị ga-enye nwa gị aha ọ bụla n’ụwa, gịnị ka ị ga-ahọrọ?",
+      "propuesta": "Ọ bụrụ na ị ga-enye nwa gị aha otu ebe n’ụwa, kedu ebe ị ga-ahọrọ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 162,
+      "original": "Ọ bụrụ na ị ga-eme sex na otu player, onye ka ị ga-ahọrọ, gịnị mere?",
+      "propuesta": "Ọ bụrụ na gị na otu onye egwuregwu ga-enwe mmekọahụ, onye ka ị ga-ahọrọ, gịnị mere?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 163,
+      "original": "Ọ bụrụ na hookup ọ bụla i meela na-enye gị ego dịka price nke otu drink, gịnị ka i nwere ike ịzụta ugbu a?",
+      "propuesta": "Ọ bụrụ na i nweta naịra 1,400 maka onye ọ bụla i susuru ọnụ n’ụzọ ịhụnanya, gịnị ka i nwere ike ịzụta ugbu a?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 165,
+      "original": "Ị ga-eri cockroach maka ego? Kedu ego kacha nta ị ga-anabata?",
+      "propuesta": "Ị ga-eri ọchịcha maka naịra 420,000? Kedu ego kacha nta ị ga-anabata?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 166,
+      "original": "Ị na-amasị receiving anal sex?",
+      "propuesta": "Ọ na-amasị gị ka mmadụ si n’oghere ike nwee mmekọahụ na gị?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 167,
+      "original": "Mmadu spitela gị n’ahụ ma ọ bụ i spitela mmadụ n’ahụ n’oge sex?",
+      "propuesta": "Mmadụ agbụpụla ọnụ mmiri n’ahụ gị ma ọ bụ i gbụpụla ọnụ mmiri n’ahụ mmadụ n’oge mmekọahụ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 168,
+      "original": "A chụpụla gị na school?",
+      "propuesta": "A chụpụla gị n’ụlọ akwụkwọ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 169,
+      "original": "Ejidela gị ka ị na-ele porn?",
+      "propuesta": "Ejidela gị ka ị na-ekiri ihe nkiri mmekọahụ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 170,
+      "original": "Ị tinyela ihe n’ime butt gị?",
+      "propuesta": "Ị tinyela ihe n’ime oghere ike gị?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 171,
+      "original": "Ị masturbatela site na photo ex gị?",
+      "propuesta": "Ị gboorola onwe gị agụụ mmekọahụ site na foto onye gị na ya kpaburu?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 172,
+      "original": "Ọ ga-ewute gị ma partner gị bụrụ porn actor?",
+      "propuesta": "Ọ ga-ewute gị ma onye gị na ya na-akpa bụrụ onye na-eme ihe nkiri mmekọahụ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 173,
+      "original": "Ị na-asa aka gị mgbe niile tupu ị pụọ toilet?",
+      "propuesta": "Ị na-asa aka gị mgbe niile tupu ị pụọ n’ụlọ mposi?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 174,
+      "original": "Ị na-piss n’ime shower?",
+      "propuesta": "Ị na-amamịrị mgbe ị na-asa ahụ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 175,
+      "original": "Idea nke sex n’ihu ọha na-turn gị on?",
+      "propuesta": "Ịche echiche banyere mmekọahụ n’ihu ọha na-akpali agụụ mmekọahụ gị?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 176,
+      "original": "Ị ga-tattoo ihu ---- n’ahụ gị maka ego dịka one-year salary?",
+      "propuesta": "Ị ga-egbu akara ihu ---- n’akpụkpọ ahụ gị maka naịra nde 70?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 177,
+      "original": "Ị ga-swallow semen stranger maka ego dịka one-week salary? Kedu ego kacha nta ị ga-anabata?",
+      "propuesta": "Ị ga-eloda mmiri nwoke nke onye ị na-amaghị maka naịra 700,000? Kedu ego kacha nta ị ga-anabata?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 178,
+      "original": "Ị ga-eme sex na partner nke otu n’ime friends gị?",
+      "propuesta": "Gị na onye otu n’ime ndị enyi gị na ya na-akpa ga-enwe mmekọahụ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 179,
+      "original": "Ị ga-eme sex na onye same gender gị?",
+      "propuesta": "Gị na onye bụ otu nwoke ma ọ bụ nwanyị dị ka gị ga-enwe mmekọahụ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 180,
+      "original": "I nwere secret onye ọ bụla amaghị?",
+      "propuesta": "I nwere ihe nzuzo nke onye ọ bụla amaghị?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 181,
+      "original": "Unu niile gara party: onye ga-ehi ụra first, onye ga-enweta alcohol poisoning, onye kwa ga-eme sex na host?",
+      "propuesta": "Unu niile gara oriri: onye ga-ehi ụra mbụ, onye mmanya ga-egbu nke ukwuu, ònye ga-enwe mmekọahụ na onye nabatara unu?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 182,
+      "original": "Ị na-ele porn?",
+      "propuesta": "Ị na-ekiri ihe nkiri mmekọahụ?"
     }
   ],
   "siguiente": [
     "non_ios",
-    "rules",
+    "retos",
     0
   ]
 }
