@@ -204,6 +204,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           32
         ]
+      ],
+      "frikiQuestions": [
+        [
+          0,
+          22
+        ]
       ]
     }
   },
@@ -4603,11 +4609,67 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 31,
       "original": "ເຈົ້າກັບຄົນທີ່ນັ່ງກົງຂ້າມ ຕ້ອງເຮັດ ຄຳທ້າທາຍ ແທນກັນ.",
       "propuesta": "ເຈົ້າກັບຜູ້ຫຼິ້ນທີ່ນັ່ງກົງກັນຂ້າມຕ້ອງເຮັດຄຳທ້າທາຍຂອງທັງສອງຄົນນຳກັນ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "frikiQuestions",
+      "indice": 1,
+      "original": "ຜັດກັນບອກຊື່ນະຄອນຫຼວງໃນເອີຣົບ",
+      "propuesta": "ຜັດກັນບອກຊື່ນະຄອນຫຼວງໃນອາຊີ"
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "frikiQuestions",
+      "indice": 4,
+      "original": "ຜັດກັນບອກຊື່ອາການເມົາຫຼືອາການເມົາຄ້າງ",
+      "propuesta": "ຜັດກັນບອກອາການຂ້າງຄຽງຈາກການເມົາ ຫຼື ເມົາຄ້າງ"
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "frikiQuestions",
+      "indice": 7,
+      "original": "ຜັດກັນບອກຊື່ຂໍ້ອ້າງເພື່ອຍົກເລີກນັດອອກທ່ຽວ",
+      "propuesta": "ຜັດກັນບອກຂໍ້ອ້າງເພື່ອຍົກເລີກນັດອອກທ່ຽວ"
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "frikiQuestions",
+      "indice": 8,
+      "original": "ຜັດກັນບອກຊື່ຄຳເວົ້າດັງໆຈາກ SpongeBob SquarePants",
+      "propuesta": "ຜັດກັນເວົ້າຄຳເວົ້າດັງໆຈາກກາຕູນສະປອນບັອບ"
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "frikiQuestions",
+      "indice": 16,
+      "original": "ຜັດກັນບອກຊື່ຕົວລະຄອນຈາກ The Simpsons",
+      "propuesta": "ຜັດກັນບອກຊື່ຕົວລະຄອນຈາກເດິ ຊິມສັນ"
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "frikiQuestions",
+      "indice": 18,
+      "original": "ຜັດກັນບອກຊື່ທ່າ Kama Sutra",
+      "propuesta": "ຜັດກັນບອກທ່າຮ່ວມເພດໃນກາມະສູດ"
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "frikiQuestions",
+      "indice": 19,
+      "original": "ຜັດກັນບອກຊື່ຊີຣີເກມວິດີໂອ",
+      "propuesta": "ຜັດກັນບອກຊື່ຊຸດເກມທີ່ມີຫຼາຍພາກ"
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "frikiQuestions",
+      "indice": 20,
+      "original": "ຜັດກັນບອກຊື່ຄຳອື່ນທີ່ໃຊ້ແທນ ‘ດື່ມ’. ຄຳສະແລງທົ່ວໄປນັບໄດ້ນຳ.",
+      "propuesta": "ຜັດກັນເວົ້າຄຳອື່ນທີ່ໃຊ້ແທນ ‘ດື່ມ’ (ສຳນວນກໍນັບໄດ້)"
     }
   ],
   "siguiente": [
     "non_ios",
-    "frikiQuestions",
+    "challenges123",
     0
   ]
 }
