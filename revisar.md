@@ -434,7 +434,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "challenges123",
       "indice": 53,
       "original": "Tanga makambo 3 oyo okoki kosala mpo na ko compenser micropénis",
-      "propuesta": "Tanga makambo 3 oyo okoki kosala mpo na kofuta litomba oyo ozangi mpo na libolo ya moke mpenza"
+      "propuesta": "Tanga makambo 3 oyo okoki kosala mpo na kofuta litomba oyo ozangi mpo na goro ya moke mpenza"
     },
     {
       "ruta": "ios/game_data_ln.json",
@@ -525,7 +525,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "challenges123",
       "indice": 95,
       "original": "Tanga ndenge 3 ya koyeba ete ekoti mozindo",
-      "propuesta": "Tanga ndenge 3 ya koyeba ete akotisi libolo na ye tii na nsuka"
+      "propuesta": "Tanga ndenge 3 ya koyeba ete akotisi goro na ye tii na nsuka"
     },
     {
       "ruta": "ios/game_data_ln.json",
@@ -553,14 +553,14 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "challenges123",
       "indice": 105,
       "original": "Tanga bisika 3 oyo okotia membre na yo lelo na butu",
-      "propuesta": "Tanga bisika 3 oyo okotisa libolo na yo lelo na butu"
+      "propuesta": "Tanga bisika 3 oyo okotisa goro na yo lelo na butu"
     },
     {
       "ruta": "ios/game_data_ln.json",
       "lista": "challenges123",
       "indice": 107,
       "original": "Tanga ndenge 3 ya kosala fellation",
-      "propuesta": "Tanga ndenge 3 ya komela libolo ya moto"
+      "propuesta": "Tanga ndenge 3 ya komela goro ya moto"
     },
     {
       "ruta": "ios/game_data_ln.json",
@@ -644,7 +644,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "challenges123",
       "indice": 145,
       "original": "Tanga bantina 3 ya kotia goro na fontaine ya chocolat",
-      "propuesta": "Tanga bantina 3 ya kotia libolo na fontaine ya chocolat"
+      "propuesta": "Tanga bantina 3 ya kotia goro na fontaine ya chocolat"
     },
     {
       "ruta": "ios/game_data_ln.json",
