@@ -140,7 +140,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          539
+          720
         ]
       ]
     },
@@ -2806,12 +2806,166 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 539,
       "original": "Non ho mai tenuto un tampone per più di 12 ore",
       "propuesta": "Non ho mai tenuto un assorbente interno per più di 12 ore"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "yoNuncaFrases",
+      "indice": 547,
+      "original": "Non ho mai usato una parola il cui significato non fosse del tutto chiaro nel tentativo di apparire più intelligente.",
+      "propuesta": "Non ho mai usato una parola di cui non conoscevo bene il significato per sembrare più intelligente."
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "yoNuncaFrases",
+      "indice": 554,
+      "original": "Non ho mai visto chiamare «carbonara» qualcosa che non le assomigliava per niente e pensato che dovrebbe essere un reato.",
+      "propuesta": "Non ho mai visto spacciare per carbonara qualcosa che non le assomigliava affatto e pensato che dovrebbe essere un reato."
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "yoNuncaFrases",
+      "indice": 557,
+      "original": "Non ho mai visto il riassunto di un film perché ero troppo pigro per guardarlo per intero.",
+      "propuesta": "Non ho mai guardato il riassunto di un film perché non avevo voglia di guardarlo per intero."
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "yoNuncaFrases",
+      "indice": 565,
+      "original": "Non l'ho mai tirato fuori sporco dopo del sesso anale",
+      "propuesta": "Non l'ho mai tirato fuori sporco dopo aver fatto sesso anale"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "yoNuncaFrases",
+      "indice": 566,
+      "original": "Non bacerei mai il giocatore alla mia sinistra",
+      "propuesta": "Non limonerei mai con il giocatore alla mia sinistra"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "yoNuncaFrases",
+      "indice": 569,
+      "original": "Non ho mai raccontato a un bambino la verità su Babbo Natale, la Fatina dei denti o qualcosa di simile",
+      "propuesta": "Non ho mai raccontato a un bambino la verità su Babbo Natale, il topolino dei denti o qualcosa di simile"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "yoNuncaFrases",
+      "indice": 576,
+      "original": "Non ho mai soffiato a un amico/a qualcuno con cui stava flirtando",
+      "propuesta": "Non ho mai soffiato a un amico o a un'amica qualcuno con cui stava cercando di rimorchiare"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "yoNuncaFrases",
+      "indice": 579,
+      "original": "Non ho mai flirtato con qualcuno solo per ottenere qualcosa",
+      "propuesta": "Non ho mai flirtato con qualcuno solo per ottenere qualcosa da quella persona"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "yoNuncaFrases",
+      "indice": 590,
+      "original": "Non sono mai andato/a a letto con il mio migliore amico/a",
+      "propuesta": "Non sono mai andato/a a letto con il mio migliore amico o la mia migliore amica"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "yoNuncaFrases",
+      "indice": 603,
+      "original": "Non ho mai baciato il mio migliore amico/a",
+      "propuesta": "Non ho mai baciato il mio migliore amico o la mia migliore amica"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "yoNuncaFrases",
+      "indice": 622,
+      "original": "Non ho mai indossato un costume durante il sesso",
+      "propuesta": "Non mi sono mai travestito/a mentre facevo sesso"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "yoNuncaFrases",
+      "indice": 654,
+      "original": "Non ho mai limonato con la stessa persona di un amico/a",
+      "propuesta": "Non ho mai limonato con una persona con cui aveva limonato anche un mio amico o una mia amica"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "yoNuncaFrases",
+      "indice": 655,
+      "original": "Non ho mai limonato con il mio migliore amico/a",
+      "propuesta": "Non ho mai limonato con il mio migliore amico o la mia migliore amica"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "yoNuncaFrases",
+      "indice": 658,
+      "original": "Non ho mai limonato né sono mai andato/a a letto con l'ex di un amico/a",
+      "propuesta": "Non ho mai limonato né sono mai andato/a a letto con l'ex di un amico o di un'amica"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "yoNuncaFrases",
+      "indice": 664,
+      "original": "Non mi sono mai masturbato/a con un amico/a",
+      "propuesta": "Non mi sono mai masturbato/a con un amico o un'amica"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "yoNuncaFrases",
+      "indice": 667,
+      "original": "Non mi sono mai masturbato/a a casa di un amico/a",
+      "propuesta": "Non mi sono mai masturbato/a a casa di un amico o di un'amica"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "yoNuncaFrases",
+      "indice": 681,
+      "original": "Non mi sono mai infilato/a dentro un oggetto che non fosse fatto per quello",
+      "propuesta": "Non mi sono mai infilato/a un oggetto nel corpo che non fosse fatto per quello"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "yoNuncaFrases",
+      "indice": 693,
+      "original": "Non sono mai rimasto bloccato in un ascensore.",
+      "propuesta": "Non sono mai rimasto/a bloccato/a in un ascensore."
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "yoNuncaFrases",
+      "indice": 700,
+      "original": "Non mi sono mai rotto il frenulo durante il sesso",
+      "propuesta": "Non mi sono mai lacerato il frenulo (la pelle sotto il glande) durante il sesso"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "yoNuncaFrases",
+      "indice": 702,
+      "original": "Non sono mai stato/a attratto/a da un amico/a",
+      "propuesta": "Non sono mai stato/a attratto/a da un amico o un'amica"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "yoNuncaFrases",
+      "indice": 703,
+      "original": "Non sono mai stato/a attratto/a da un amico/a del partner",
+      "propuesta": "Non sono mai stato/a attratto/a da un amico o un'amica del partner"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "yoNuncaFrases",
+      "indice": 718,
+      "original": "Non ho mai preferito una cena fantastica al sesso",
+      "propuesta": "Non scelgo mai un ottimo pasto al posto del sesso"
     }
   ],
   "siguiente": [
     "ios",
-    "yoNuncaFrases",
-    540
+    "impostorComunes",
+    0
   ]
 }
 <!-- AUDIT-END -->
