@@ -184,6 +184,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           720
         ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
       ]
     },
     "non_ios": {}
@@ -4374,11 +4380,88 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 720,
       "original": "ຕາມປົກກະຕິ ຂ້ອຍບໍ່ໃຊ້ ໂຊຊຽວມີເດຍ ເພື່ອອວດທຣິບຂອງຕົວເອງ.",
       "propuesta": "ຂ້ອຍບໍ່ເຄີຍໃຊ້ໂຊຊຽວເພື່ອອວດການໄປທ່ຽວຂອງຕົນເອງ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "impostorComunes",
+      "indice": 2,
+      "original": "ໜ້າຜາແຄມທະເລ",
+      "propuesta": "ໜ້າຜາສູງຊັນ"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "impostorComunes",
+      "indice": 11,
+      "original": "ແອັບພລິເຄຊັນ",
+      "propuesta": "ແອັບ"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "impostorComunes",
+      "indice": 32,
+      "original": "ກອງ",
+      "propuesta": "ຊຸດກອງ"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "impostorComunes",
+      "indice": 66,
+      "original": "ຫ້ອງຮຽນ",
+      "propuesta": "ຄາບຮຽນ"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "impostorComunes",
+      "indice": 75,
+      "original": "ຕູ້ລິ້ນຊັກ",
+      "propuesta": "ຕູ້ເສື້ອຜ້າແບບລິ້ນຊັກ"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "impostorComunes",
+      "indice": 93,
+      "original": "ປາທ່ອງໂກ໋",
+      "propuesta": "ໂດນັດ"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "impostorComunes",
+      "indice": 131,
+      "original": "ທານນ້ຳແຂງ",
+      "propuesta": "ທານນ້ຳກ້ອນ"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "impostorComunes",
+      "indice": 179,
+      "original": "ແຟລັດໄດຣຟ",
+      "propuesta": "ແຟລດໄດຣຟ໌ USB"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "impostorComunes",
+      "indice": 195,
+      "original": "ຄຣິສມາສ",
+      "propuesta": "ບຸນຄຣິສມາສ"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "impostorComunes",
+      "indice": 240,
+      "original": "ເມົາສ໌",
+      "propuesta": "ເມົາສ໌ຄອມພິວເຕີ"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "impostorComunes",
+      "indice": 274,
+      "original": "ເທີໂມມິເຕີ",
+      "propuesta": "ເຄື່ອງວັດອຸນຫະພູມ"
     }
   ],
   "siguiente": [
     "ios",
-    "impostorComunes",
+    "impostorSimilares",
     0
   ]
 }
