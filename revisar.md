@@ -165,7 +165,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "equipos": [
         [
           0,
-          59
+          113
         ]
       ]
     },
@@ -2810,12 +2810,89 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 59,
       "original": "Tîma ku lîstikvanên tenê tê de zêdetir in vê dorê winda dike.",
       "propuesta": "Tîma ku lîstikvanên bê evîndar tê de zêdetir in vê dorê winda dike."
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "equipos",
+      "indice": 64,
+      "original": "Tîma ku zêdetir lîstikvanên wê di telefona xwe de sepaneke naskirinê hene vê dorê winda dike.",
+      "propuesta": "Tîma ku zêdetir lîstikvanên wê di telefona xwe de sepaneke hevdîtinên evînî hene vê dorê winda dike."
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "equipos",
+      "indice": 69,
+      "original": "Tîma din pênc stranan dinivîse. ----, yekî ji tîma xwe hilbijêre ku awazên stranan tenê bi «hew hew» wek kûçikan derxe. Du deqe hene ku tu her pêncan bibînî. Heke her pêncan bizanibî, tîma din winda dike. Heke na, tîma te winda dike.",
+      "propuesta": "Tîma din pênc stranan dinivîse. ----, yekî ji tîma xwe hilbijêre ku awazên stranan tenê bi «hew hew» wek kûçikan derxe. Du deqe hene ku tu her pêncan texmîn bikî. Heke her pêncan bizanibî, tîma din winda dike. Heke na, tîma te winda dike."
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "equipos",
+      "indice": 70,
+      "original": "Tîma din bi dizî pênc peyvên çar an pênc tîpî dinivîse. ----, yekî ji tîma xwe hilbijêre ku bi quna xwe tîpan di hewayê de xêz bike. Du deqe hene ku tu van peyvan bibînî. Heke her pêncan bibînî, tîma din winda dike. Heke na, tîma te winda dike.",
+      "propuesta": "Tîma din bi dizî pênc peyvên çar an pênc tîpî dinivîse. ----, yekî ji tîma xwe hilbijêre ku bi qûna xwe tîpan di hewayê de xêz bike. Du deqe hene ku tu van peyvan texmîn bikî. Heke her pêncan texmîn bikî, tîma din winda dike. Heke na, tîma te winda dike."
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "equipos",
+      "indice": 75,
+      "original": "Tîma ku zêdetir lîstikvanên wê hîn ex-a xwe li torên civakî dişopînin qezenc dike.",
+      "propuesta": "Tîma ku zêdetir lîstikvanên wê hîn evîndarê xwe yê berê li Instagramê dişopînin qezenc dike."
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "equipos",
+      "indice": 78,
+      "original": "Lîstikvanê ku yekem heywanê malê nerm bike tîma xwe dide qezenc. Heke heywan tune be, kesê ku vê dixwîne jî qebûl e.",
+      "propuesta": "Lîstikvanê ku yekem heywanê malê bi destê xwe naz bike tîma xwe dide qezenc. Heke heywan tune be, kesê ku vê dixwîne jî qebûl e."
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "equipos",
+      "indice": 84,
+      "original": "Tîma ku yekem du endamên xwe bide hevdu bi devê bibînin qezenc dike.",
+      "propuesta": "Tîma ku yekem du endamên xwe bide hevdu li ser lêvan maç bikin qezenc dike."
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "equipos",
+      "indice": 95,
+      "original": "Tîma ku di 30 çirkeyan de di notan de zêdetir stranên hunermendekî navdar binivîse qezenc dike.",
+      "propuesta": "Tîma ku di 30 çirkeyan de di notan de zêdetir stranên hunermendekî navdar binivîse bi ser dikeve."
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "equipos",
+      "indice": 97,
+      "original": "Tîma ku bi hev re zêdetir refrenên stranên navdar bistirê qezenc dike.",
+      "propuesta": "Tîma ku bi hev re zêdetir refrenên stranên Eurovîzyonê bistirê qezenc dike."
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "equipos",
+      "indice": 98,
+      "original": "Tîma ku zêdetir paşnavên lîstikvanên tîma din nav bide qezenc dike.",
+      "propuesta": "Tîma ku zêdetir navên malbatê yên lîstikvanên tîma din bibêje qezenc dike."
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "equipos",
+      "indice": 100,
+      "original": "Tîma ku endamê bi outfitê herî biha heye qezenc dike.",
+      "propuesta": "Tîma ku endamê bi cil û bergên herî biha heye qezenc dike."
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "equipos",
+      "indice": 105,
+      "original": "Di du doran de bila lîstikvanên heman tîmê destê xwe nedin hev. Heke du lîstikvan destê xwe bidin hev, tîma wan wê dorê winda dike.",
+      "propuesta": "Di du doran de bila lîstikvanên heman tîmê hevdu nedin dest. Heke du lîstikvan hevdu bidin dest, tîma wan wê dorê winda dike."
     }
   ],
   "siguiente": [
     "ios",
-    "equipos",
-    60
+    "yoNuncaFrases",
+    0
   ]
 }
 <!-- AUDIT-END -->
