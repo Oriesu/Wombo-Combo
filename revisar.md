@@ -146,7 +146,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          59
+          119
         ]
       ]
     },
@@ -327,12 +327,145 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 53,
       "original": "ບອກ 3 ຢ່າງທີ່ຊ່ວຍຊົດເຊີຍ ອະໄວຍະວະເພດນ້ອຍຫຼາຍ ໄດ້.",
       "propuesta": "ບອກ 3 ຢ່າງທີ່ຊ່ວຍຊົດເຊີຍອະໄວຍະວະເພດຊາຍທີ່ນ້ອຍຫຼາຍໄດ້."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 65,
+      "original": "ບອກ 3 ຢ່າງທີ່ເປື້ອນພໍໆກັບຫ້ອງນ້ຳ ຜັບ.",
+      "propuesta": "ບອກ 3 ຢ່າງທີ່ເປື້ອນພໍໆກັບຫ້ອງນ້ຳຂອງຜັບ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 68,
+      "original": "ໃຫ້ 3 ຂໍ້ອ້າງທີ່ຟັງຂຶ້ນວ່າ ຮ່ວມເພດທາງປາກ ບໍ່ນັບເປັນການນອກໃຈ.",
+      "propuesta": "ໃຫ້ 3 ຂໍ້ອ້າງທີ່ຟັງຂຶ້ນວ່າການມີເຊັກທາງປາກບໍ່ນັບເປັນການນອກໃຈ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 71,
+      "original": "ບອກ 3 ເຟຕິຊ ທາງເພດ.",
+      "propuesta": "ບອກ 3 ລົດນິຍົມທາງເພດແບບສະເພາະ (ເຟຕິຊ)."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 74,
+      "original": "ບອກ 3 ວິທີເຮັດໃຫ້ລົດຕິດ 100 km ເທິງຖະໜົນໄກສອນ ພົມວິຫານ ໃນວຽງຈັນ",
+      "propuesta": "ບອກ 3 ວິທີເຮັດໃຫ້ລົດຕິດຍາວ 100 ກິໂລແມັດ ເທິງຖະໜົນໄກສອນ ພົມວິຫານ ໃນວຽງຈັນ"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 77,
+      "original": "ບອກ 3 ວິທີບອກຄົນວ່າ ຊິບ ເປີດຢູ່.",
+      "propuesta": "ບອກ 3 ວິທີບອກຄົນວ່າຊິບໂສ້ງເປີດຢູ່."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 78,
+      "original": "ບອກ 3 ວິທີຝາກຮອຍໄວ້ກັບ ແຟນເກົ່າ.",
+      "propuesta": "ບອກ 3 ວິທີຝາກຮອຍໄວ້ກັບແຟນເກົ່າ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 81,
+      "original": "ບອກ 3 ວິທີຊ່ອນຕອດ.",
+      "propuesta": "ບອກ 3 ວິທີຕົບຕາຄົນບໍ່ໃຫ້ຮູ້ວ່າເຈົ້າຕົດ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 84,
+      "original": "ບອກ 3 ວິທີໄລ່ຄົນທີ່ ມີຫຍັງກັນ ກັນຄືນກ່ອນອອກຈາກຫ້ອງ.",
+      "propuesta": "ບອກ 3 ວິທີໃຫ້ຄົນທີ່ເຈົ້າຈີບໄດ້ເມື່ອຄືນອອກຈາກບ້ານເຈົ້າ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 85,
+      "original": "ບອກ 3 ວິທີເຮັດໃຫ້ຕົນເອງ ໄວຣັລ.",
+      "propuesta": "ບອກ 3 ວິທີເຮັດໃຫ້ຕົນເອງດັງໄວຣັລໃນໂຊຊຽວ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 87,
+      "original": "ບອກ 3 ວິທີຊອກຫາຄົນຍັງບໍລິສຸດໃນງານປາຕີ້.",
+      "propuesta": "ບອກ 3 ວິທີຊອກຫາຄົນທີ່ຍັງບໍ່ເຄີຍມີເຊັກໃນງານປາຕີ້."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 93,
+      "original": "ບອກ 3 ວິທີເບິ່ງອອກວ່າໃຜເປັນ ຜູ້ຊາຍເຈົ້າຊູ້ ຫຼື ນັກຫຼິ້ນ.",
+      "propuesta": "ບອກ 3 ວິທີເບິ່ງອອກວ່າໃຜເປັນຜູ້ຊາຍເຈົ້າຊູ້ ຫຼື ມັກຫຼິ້ນກັບໃຈຜູ້ສາວ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 95,
+      "original": "ບອກ 3 ວິທີຮູ້ວ່າເຂົ້າໄປເລິກແລ້ວ.",
+      "propuesta": "ບອກ 3 ວິທີຮູ້ວ່າເຂົາເອົາອະໄວຍະວະເຂົ້າໄປຈົນສຸດແລ້ວ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 97,
+      "original": "ບອກ 3 ປະໂຫຍກທີ່ ບາເທນເດີ ອາດເວົ້າຕອນເສີບເບຍ.",
+      "propuesta": "ບອກ 3 ປະໂຫຍກທີ່ຄົນມັກຈີບຄົນອື່ນເວົ້າເປັນປະຈຳ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 98,
+      "original": "ບອກ 3 ປະໂຫຍກທີ່ຟັງແລ້ວດີໃຈພໍໆກັບ ‘ຮ້ານລ້ຽງ’.",
+      "propuesta": "ບອກ 3 ປະໂຫຍກທີ່ຟັງແລ້ວດີໃຈພໍໆກັບ ‘ຈ່າຍໝົດແລ້ວ’."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 99,
+      "original": "ບອກ 3 ປະໂຫຍກທີ່ໃຊ້ໄດ້ທັງຕອນສຳພາດວຽກ ແລະງານ ເຊັກ-ຂອງຫຼິ້ນ.",
+      "propuesta": "ບອກ 3 ປະໂຫຍກທີ່ໃຊ້ໄດ້ທັງຕອນສຳພາດວຽກ ແລະງານສາທິດຂອງຫຼິ້ນທາງເພດ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 105,
+      "original": "ບອກ 3 ບ່ອນທີ່ຈະເອົາອະໄວຍະວະສ່ວນຕົວຂອງເຈົ້າໄປຄືນນີ້.",
+      "propuesta": "ບອກ 3 ບ່ອນທີ່ຈະສອດອະໄວຍະວະເພດຂອງເຈົ້າເຂົ້າໄປຄືນນີ້."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 107,
+      "original": "ບອກ 3 ວິທີເຮັດ ອົມອະໄວຍະວະເພດ.",
+      "propuesta": "ບອກ 3 ວິທີອົມອະໄວຍະວະເພດຊາຍ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 114,
+      "original": "ບອກ 3 ຊ່ວງເວລາທີ່ເຈົ້າຈະຕະໂກນ ‘ລາວສູ້ໆ!’ ຫຼືຄຳຮັກຊາດຄ້າຍໆກັນ.",
+      "propuesta": "ບອກ 3 ຊ່ວງເວລາທີ່ເຈົ້າຈະຕະໂກນ ‘ລາວສູ້ໆ!’"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 115,
+      "original": "ບອກ 3 ຊ່ວງເວລາທີ່ເຈົ້າປ່ອຍໃຫ້ ນັດພົບ ເປັນຄົນຈ່າຍ.",
+      "propuesta": "ບອກ 3 ຊ່ວງເວລາທີ່ເຈົ້າປ່ອຍໃຫ້ຄົນທີ່ມານັດນຳເຈົ້າເປັນຄົນຈ່າຍ."
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    60
+    120
   ]
 }
 <!-- AUDIT-END -->
