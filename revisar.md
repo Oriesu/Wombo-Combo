@@ -112,7 +112,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          204
+          309
         ]
       ]
     },
@@ -1553,12 +1553,726 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 204,
       "original": "Na phone hta incognito mode hpaw na reason 3 hpe tsun u",
       "propuesta": "Na phone hta internet hti ai lam hpe makoi na dawng 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 205,
+      "original": "Sex galaw ai aten wa mi a baw hta bag hpun na reason 3 hpe tsun u",
+      "propuesta": "Sex galaw ai aten masha langai a baw hta hkumhprawng hpun na dawng 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 206,
+      "original": "Na vagina pain byin na reason 3 hpe tsun u",
+      "propuesta": "Na vagina machyi na dawng 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 207,
+      "original": "Na penis pain byin na reason 3 hpe tsun u",
+      "propuesta": "Na penis machyi na dawng 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 208,
+      "original": "Na friend a ex hte date galaw na reason 3 hpe tsun u",
+      "propuesta": "Na manang hte tsawra lai wa sai wa hte bai hkrum na dawng 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 209,
+      "original": "N tsawm ai friend ni nga na reason 3 hpe tsun u",
+      "propuesta": "N tsawm ai manang ni nga na dawng 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 210,
+      "original": "Nude-photo album nga na reason 3 hpe tsun u",
+      "propuesta": "Hkum bu n bu ai sumla laika buk nga na dawng 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 211,
+      "original": "Lift hta message ka da na reason 3 hpe tsun u",
+      "propuesta": "Lift hta laika ka da na dawng 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 212,
+      "original": "Gift hpe return galaw na reason 3 hpe tsun u",
+      "propuesta": "Pahtau hpe bai jaw na dawng 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 213,
+      "original": "City train toilet hta makoi nga na reason 3 hpe tsun u",
+      "propuesta": "Mawda rit hta na toilet kata kaw makoi nga na dawng 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 214,
+      "original": "Public transport hta sex galaw na reason 3 hpe tsun u",
+      "propuesta": "Masha law law sa ai mawda kaw sex galaw na dawng 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 215,
+      "original": "Nudism galaw na reason 3 hpe tsun u",
+      "propuesta": "Masha ni a shawng kaw bu n bu ai hku sa na dawng 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 216,
+      "original": "Waiter hpe nta la sa na reason 3 hpe tsun u",
+      "propuesta": "Yi jaw ai wa hpe na nta de la sa na dawng 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 217,
+      "original": "Man ni cap hpun na reason 3 hpe tsun u",
+      "propuesta": "La ni baw lukup hpun na dawng 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 218,
+      "original": "Beach hta sex n galaw na reason 3 hpe tsun u",
+      "propuesta": "Panglai yan kaw sex n galaw na dawng 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 219,
+      "original": "Kasha n lu na reason 3 hpe tsun u",
+      "propuesta": "Kasha n lu na dawng 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 220,
+      "original": "Na partner hte rau n nga na reason 3 hpe tsun u",
+      "propuesta": "Na tsawra ai wa hte rau n nga na dawng 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 221,
+      "original": "Na partner hte reality show hta sa na reason 3 hpe tsun u",
+      "propuesta": "Na tsawra ai wa hte TV reality show kaw shang na dawng 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 222,
+      "original": "Reality show hta single rai ngu pretend galaw na reason 3 hpe tsun u",
+      "propuesta": "TV reality show kaw tsawra ai wa n nga ai zawn masu na dawng 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 223,
+      "original": "Kasha 5 hta grau lu na reason 3 hpe tsun u",
+      "propuesta": "Kasha 5 hta grau lu na dawng 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 224,
+      "original": "Na partner a brother shing n rai sister hte yup na reason 3 hpe tsun u",
+      "propuesta": "Na tsawra ai wa a kanau la shing n rai num hte sex galaw na dawng 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 225,
+      "original": "Father hte mung son hte mung yup na reason 3 hpe tsun u",
+      "propuesta": "Wa hte mung, shi a kasha la hte mung sex galaw na dawng 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 226,
+      "original": "Na ex hte bai ga tsun na reason 3 hpe tsun u",
+      "propuesta": "Moi nang hte tsawra lai wa sai wa hte bai ga tsun na dawng 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 227,
+      "original": "Na partner nang hpe strap-on gift jaw yang reaction 3 hpe tsun u",
+      "propuesta": "Na tsawra ai wa nang hpe strap-on (hkum hta hkrat da mai ai penis hpan) pahtau jaw yang bai galaw na lam 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 228,
+      "original": "Gym sa ai a real reason 3 hpe tsun u",
+      "propuesta": "Hkum hkring hpe n-gun jaw ai shara kaw sa na dawng teng 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 229,
+      "original": "Rich people ni galaw ai hobby 3 hpe tsun u",
+      "propuesta": "Sut masa kaba ai masha ni pyaw hkra galaw ai lam 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 230,
+      "original": "Single person hpe ra ai app 3 hpe tsun u",
+      "propuesta": "Tsawra ai wa n nga ai masha hpe ra ai app 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 231,
+      "original": "Porno video hta ka na comment 3 hpe tsun u",
+      "propuesta": "Porno sumla hpe yu nna lawu kaw ka na ga 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 232,
+      "original": "Toilet hta nga ai ten nang myit ai hpan 3 hpe tsun u",
+      "propuesta": "Toilet kaw shat hprawng nga ai aten nang myit ai lam 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 233,
+      "original": "Recently nang galaw sai stupid hpan 3 hpe tsun u",
+      "propuesta": "Yaning nang galaw sai chyeju n rawng ai lam 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 234,
+      "original": "Reality-show a silicone breast ni hta grau «real» ai hpan 3 hpe tsun u",
+      "propuesta": "TV reality show kaw nu hpe silicone hte galaw da ai hpan ni hta grau teng rai ai hpan 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 235,
+      "original": "Party kaja ngut ai hpang sha na hpan 3 hpe tsun u",
+      "propuesta": "Pyaw ai poi kaja ngak ai hpang sha na lusha 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 236,
+      "original": "Gra short sha hkrat wa ai hpan 3 hpe tsun u",
+      "propuesta": "Mying kaba ai masha ni a num la rai ai aten hta grau na n lu ai hpan 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 237,
+      "original": "Na grave stone hta gold letter hte ka na ga 3 hpe tsun u",
+      "propuesta": "Na lup kaw ja hte ka da na ga 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 238,
+      "original": "Turn-on rai ai ten nang galaw ai hpan 3 hpe tsun u",
+      "propuesta": "Sex myit shang ai aten nang galaw ai lam 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 239,
+      "original": "Nang gra bad hku galaw ai hpan 3 hpe tsun u",
+      "propuesta": "Nang grai n kaja hku galaw ai lam 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 241,
+      "original": "Na mother-in-law shing n rai future mother-in-law hpe hpa ten mung n tsun na ga 3 hpe tsun u",
+      "propuesta": "Na mayu nu shing n rai hku na mayu nu hpe hpa ten mung n tsun na ga 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 242,
+      "original": "People ni nang a hpang kaw tsun ai ga 3 hpe tsun u",
+      "propuesta": "Masha ni nang a hpang kaw tsun ai ga 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 243,
+      "original": "Mungdan south maga people ni north maga people ni hta grau kaja hku galaw ai hpan 3 hpe tsun u",
+      "propuesta": "Mungdan a ntsa lawu maga na masha ni gaw ntsa maga na masha ni hta grau kaja hku galaw ai lam 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 245,
+      "original": "Funeral hta n galaw ging ai hpan 3 hpe tsun u",
+      "propuesta": "Si ai masha hpe lup shaman ai aten galaw n ging ai lam 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 246,
+      "original": "Anal sex galaw ai aten byin mai ai hpan 3 hpe tsun u",
+      "propuesta": "Dang hku hte sex galaw ai aten byin mai ai lam 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 247,
+      "original": "Cut kau mai ai hpan 3 hpe tsun u",
+      "propuesta": "Dat kau mai ai hpan 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 248,
+      "original": "Toilet hta nga ai ten galaw mai ai hpan 3 hpe tsun u",
+      "propuesta": "Toilet kaw shat hprawng nga ai aten galaw mai ai lam 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 249,
+      "original": "Sex shawng pillow a kata hta da nna aten du jang la jai mai ai hpan 3 hpe tsun u",
+      "propuesta": "Sex n galaw shi ai aten hkumhpra kata kaw da nna sex galaw nga ai aten la lang mai ai hpan 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 251,
+      "original": "Nang always na hte rau carried galaw ai hpan 3 hpe tsun u",
+      "propuesta": "Nang aten shagu na hte rau la sa ai hpan 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 252,
+      "original": "Nang hpe gra annoy shangun ai hpan 3 hpe tsun u",
+      "propuesta": "Nang hpe grai myit rawng shangun ai hpan 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 253,
+      "original": "Robot gaw na partner hta grau kaja hku galaw mai ai hpan 3 hpe tsun u",
+      "propuesta": "Robot gaw na tsawra ai wa hta grau kaja hku galaw mai ai lam 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 254,
+      "original": "Student exchange hte sa yang sex gra byin na ngu nang hkring chye ai city 3 hpe tsun u",
+      "propuesta": "Kaga mungdan de laika sa sharin yang sex grai galaw lu na ngu nang chye ai mare 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 255,
+      "original": "Ning langai laman shower n lu na ngu hkring chye ai shani 3 hpe tsun u",
+      "propuesta": "Ning langai laman hka n su na ngu nang chye ai shani 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 256,
+      "original": "Transport hta ticket n nga ai hta caught rai yang tsun na excuse 3 hpe tsun u",
+      "propuesta": "Mawda rit hta ticket n nga ai hpe mu mat yang tsun na dawng 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 257,
+      "original": "Wa mi hpe na nta kaw na shachyut na lam 3 hpe tsun u",
+      "propuesta": "Masha langai hpe na nta kaw na shachyut na lam 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 258,
+      "original": "Cafe hta bill n pay ai hku pru sa na lam 3 hpe tsun u",
+      "propuesta": "Sha lu shara kaw sha ngut nna gumhpraw n jaw ai hku pru sa na lam 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 259,
+      "original": "Semen stain hpe clean galaw na lam 3 hpe tsun u",
+      "propuesta": "Semen hte shang ai masat hpe shatsawm na lam 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 260,
+      "original": "Na grandmother always tsun ai ga 3 hpe tsun u",
+      "propuesta": "Na ji nu aten shagu tsun ai ga 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 261,
+      "original": "Teenager aten nang galaw sai stupid hpan 3 hpe tsun u",
+      "propuesta": "Asak shangai rai nga ai aten nang galaw yu ai n chye ai lam 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 262,
+      "original": "Kaga language hte insult 3 hpe tsun u",
+      "propuesta": "Kaga ga hte shaga ai ga hkrap 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 263,
+      "original": "Shana 4:00 hta anhte nang hpe tam lu mai ai place 3 hpe tsun u",
+      "propuesta": "Shana 4:00 hta anhte nang hpe tam lu mai ai shara 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 264,
+      "original": "Date a matu ideal place 3 hpe tsun u",
+      "propuesta": "Tsawra ai wa hte hkrum na kaja ai shara 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 265,
+      "original": "Dead body hpe disappear shangun na lam 3 hpe tsun u",
+      "propuesta": "Si ai masha a hkum hpe n mu shangun na lam 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 266,
+      "original": "Na best friend hpe shi hte yup mayu ai hpe chye shangun na lam 3 hpe tsun u",
+      "propuesta": "Na grau tsawra ai manang hpe shi hte sex galaw mayu ai hpe tsun na lam 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 267,
+      "original": "Nang hpe cheat galaw yang revenge la na lam 3 hpe tsun u",
+      "propuesta": "Na tsawra ai wa kaga hte makoi sex galaw yang sha hku bai jaw na lam 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 268,
+      "original": "Condom brand 3 hpe tsun u",
+      "propuesta": "Condom a amyu mying 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 269,
+      "original": "World a sea 3 hpe tsun u",
+      "propuesta": "Mungkan na panglai 3 a mying tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 270,
+      "original": "Na ass hpe tight hku squeeze shangun ai situation 3 hpe tsun u",
+      "propuesta": "Na dang a sha lahkawng hpe ni shangun ra ai aten 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 271,
+      "original": "Neighborhood a «bad boy» hpe hkrak ai mying 3 hpe tsun u",
+      "propuesta": "Pyaw ai poi hta daini lang shagu sa ai la num ni ngu myit shangun ai mying 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 272,
+      "original": "Daily life hta nang hpe turn-on shangun ai object 3 hpe tsun u",
+      "propuesta": "Shani shagu jai lang ai hpan ni kaw na nang hpe sex myit shanglawt shangun ai 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 273,
+      "original": "Shada hpa relation n nga ai ga 3 hpe tsun u",
+      "propuesta": "Shada hpa mung n seng ai ga si 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 274,
+      "original": "Na hkum hta grau kaba rai mayu ai part 3 hpe tsun u",
+      "propuesta": "Na hkum hkring hta grau kaba shangun mayu ai ahkyak 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 275,
+      "original": "Sexologist hpe san na question 3 hpe tsun u",
+      "propuesta": "Sex lam chye ai sara hpe san na ga san 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 276,
+      "original": "Nymphomaniac hte dating galaw ai a problem 3 hpe tsun u",
+      "propuesta": "Sex hpe n hpraw lu ai wa hte tsawra lam nga ai aten hkrum na yak hkak 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 277,
+      "original": "Nang hta fantasy byin shangun ai job 3 hpe tsun u",
+      "propuesta": "Nang hpe sex myit shawn shangun ai bungli 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 278,
+      "original": "Wa mi a lagaw nail hpe bite galaw na reason 3 hpe tsun u",
+      "propuesta": "Masha langai a lagaw nhtau hpe hkrap sha na dawng 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 279,
+      "original": "Na partner hta na friend ni hpe lata na reason 3 hpe tsun u",
+      "propuesta": "Na tsawra ai wa hta na manang ni hpe lata na dawng 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 280,
+      "original": "Phone wallpaper hta na partner hte kasha ni a photo n da na reason 3 hpe tsun u",
+      "propuesta": "Phone shawng hta na tsawra ai wa hte kasha ni a sumla n da na dawng 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 281,
+      "original": "Na partner hpe na friend ni hte n introduce galaw na reason 3 hpe tsun u",
+      "propuesta": "Na tsawra ai wa hpe na manang ni hte n machye shangun na dawng 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 282,
+      "original": "Inflatable sex doll nga na reason 3 hpe tsun u",
+      "propuesta": "Hparaw bang nna kaba shangun mai ai sex doll nga na dawng 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 283,
+      "original": "Na partner nang hpe n kau ging ai reason 3 hpe tsun u",
+      "propuesta": "Na tsawra ai wa nang hpe n kau ging ai dawng 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 284,
+      "original": "Porno actor shing n rai actress rai na requirement 3 hpe tsun u",
+      "propuesta": "Porno sumla la ai wa tai na matu ra ai hpan 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 285,
+      "original": "Nang hte ga tsun nga ai wa gaw nang hte yup mayu ai sign 3 hpe tsun u",
+      "propuesta": "Nang hte ga tsun nga ai wa gaw nang hte sex galaw mayu ai ngu chye na masat 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 286,
+      "original": "Yup nga zawn pretend galaw ai gaw grau kaja ai situation 3 hpe tsun u",
+      "propuesta": "Yup nga ai zawn masu da ai gaw grau kaja ai aten 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 287,
+      "original": "Na life hta ra ai monthly subscription 3 hpe tsun u",
+      "propuesta": "Shata shagu gumhpraw jaw nna n nga yang n mai ai amu 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 288,
+      "original": "Party hta alcohol makoi bang na lam 3 hpe tsun u",
+      "propuesta": "Pyaw ai poi kaw charu makoi bang na lam 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 289,
+      "original": "School hta cheat galaw na lam 3 hpe tsun u",
+      "propuesta": "Jawng kaw ga masu galaw na lam 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 290,
+      "original": "Shower hta masturbate galaw ai a advantage 3 hpe tsun u",
+      "propuesta": "Hka su nga ai aten masturbate galaw ai a kaja ai lam 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 291,
+      "original": "Gra kaba ai nose nga ai a advantage 3 hpe tsun u",
+      "propuesta": "Grai kaba ai nawt nga ai a kaja ai lam 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 292,
+      "original": "Long-distance relationship a advantage 3 hpe tsun u",
+      "propuesta": "Grai tsan ai shara ni kaw nga ai tsawra lam a kaja ai lam 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 293,
+      "original": "Nang try mayu ai sex position 3 hpe tsun u shing n rai show galaw u",
+      "propuesta": "Nang chyam yu mayu ai sex hkum hkrang 3 hpe tsun u shing n rai galaw madun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 294,
+      "original": "Admit galaw na shame ai hpan 3 hpe tsun u",
+      "propuesta": "Ga teng tsun na shara hkum lu ai lam 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 295,
+      "original": "Nang sha yu sai biggest hpan 3 hpe tsun u",
+      "propuesta": "Nang sha yu sai grau kaba ai lusha 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 296,
+      "original": "Anhte a hkum hkrang shada galai wa yang nang galaw na hpan 3 hpe imagine galaw u",
+      "propuesta": "Anhte a hkum hkring shada galai wa yang nang galaw na lam 3 hpe myit shawn u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 297,
+      "original": "70 ning hta nang galaw mai na hpan 3 hpe imagine galaw u",
+      "propuesta": "70 ning hta nang galaw mai na lam 3 hpe myit shawn u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 298,
+      "original": "Ning langai sex n galaw ai hpang byin mai ai hpan 3 hpe imagine galaw u",
+      "propuesta": "Ning langai sex n galaw ai hpang byin mai ai lam 3 hpe myit shawn u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 299,
+      "original": "Na penis jam jar hta hkyep nga ai hta caught rai yang explanation 3 hpe imagine galaw u",
+      "propuesta": "Na penis hpe jam bang ai palang kaw bang nga ai hpe masha langai mu mat yang tsun na dawng 3 hpe myit shawn u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 300,
+      "original": "Job hta gra shame rai na extreme lam 3 hpe imagine galaw u",
+      "propuesta": "Bungli kaw grai kaba ai mara hkrum na lam 3 hpe myit shawn u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 301,
+      "original": "Na roommate hpe galaw mai ai bad prank 3 hpe imagine galaw u",
+      "propuesta": "Na hte hkrung langai kaw rau nga ai wa hpe n kaja ai ngwi lam 3 hpe myit shawn u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 302,
+      "original": "Date hta gra embarrassing situation 3 hpe imagine galaw u",
+      "propuesta": "Tsawra ai wa hte hkrum ai aten shara hkum lu ai lam 3 hpe myit shawn u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 303,
+      "original": "«N shang na» sign da ging ai place 3 hpe tsun u",
+      "propuesta": "«Hkum shang» ngu ka da ging ai shara 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 304,
+      "original": "Language 3 hte wa mi hpe hell sa ngu tsun u",
+      "propuesta": "Kaga ga 3 hte masha langai hpe «Sa mat!» ngu tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 305,
+      "original": "Shani langai invisible rai yang nang galaw na hpan 3 hpe tsun u",
+      "propuesta": "Shani langai masha ni nang hpe n mu lu yang nang galaw na lam 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 306,
+      "original": "Time hpe stop galaw lu yang nang galaw na hpan 3 hpe tsun u",
+      "propuesta": "Aten hpe shadang lu yang nang galaw na lam 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 307,
+      "original": "Consequence n nga ai hpe 100% believe yang nang galaw na hpan 3 hpe tsun u",
+      "propuesta": "Galaw ai majaw hpa mung n byin na gaw 100% chye yang nang galaw na lam 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 308,
+      "original": "Hpan langai n chye ai hpe n admit ai majaw byin sai event 3 hpe tsun u",
+      "propuesta": "Hpan langai hpe galaw n chye ai hpe tsun n mayu ai majaw byin sai lam 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 309,
+      "original": "Cucumber hpe sha ai hta kaga galaw mai ai hpan 3 hpe tsun u",
+      "propuesta": "Cucumber hpe sha ai hta kaga galaw mai ai lam 3 hpe tsun u."
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    205
+    310
   ]
 }
 <!-- AUDIT-END -->
