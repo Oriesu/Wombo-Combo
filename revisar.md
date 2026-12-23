@@ -158,7 +158,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          199
+          299
         ]
       ]
     },
@@ -2328,12 +2328,110 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 186,
       "original": "Uumasuutit ini ataatsimiittoq sex-eqarnikuunngisaannarpunga",
       "propuesta": "Uumasuutiga isiginnaartillugu sex-eqarnikuunngisaannarpunga"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "yoNuncaFrases",
+      "indice": 212,
+      "original": "Nipituumik anersaarulunnikuunngisaannarpunga nipituallaartumik",
+      "propuesta": "Sex-ernerup nalaani nipituallaamik stynersimanngisaannarpunga"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "yoNuncaFrases",
+      "indice": 216,
+      "original": "Pisiniarfimmi puu ataaseq puup allap iluani toqqornikuunngisaannarpara.",
+      "propuesta": "Pisiffiup puua Pisiffiup puuanut allamut ilillugu toqqornikuunngisaannarpara."
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "yoNuncaFrases",
+      "indice": 224,
+      "original": "Sissami atisaqarnanga uffarnikuunngisaannarpunga",
+      "propuesta": "Sissami atisaqarnanga angalaarnikuunngisaannarpunga"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "yoNuncaFrases",
+      "indice": 225,
+      "original": "Iviangit akornanni sex-imik tunniussimanngisaannarpara imaluunniit pissarsiarisimanngisaannarpara",
+      "propuesta": "Ivinngit akornanni penis atorlugu sex-eqarnikuunngisaannarpunga, nammineq taamatut pineqarnikuunanilu"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "yoNuncaFrases",
+      "indice": 231,
+      "original": "Topless-imik seqinertartinnikuunngisaannarpunga",
+      "propuesta": "Topless-inikuunngisaannarpunga"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "yoNuncaFrases",
+      "indice": 233,
+      "original": "Rapbattle-mi peqataasimuunngisaannarpunga",
+      "propuesta": "Bøvse-rnermik unamminermi peqataasimanngisaannarpunga"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "yoNuncaFrases",
+      "indice": 242,
+      "original": "Imernerup nanginnissaanut taktiskimik merianngulernikuunngisaannarpunga",
+      "propuesta": "Imerneq nangikkumallugu piaaralunga meriarnikuunngisaannarpunga"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "yoNuncaFrases",
+      "indice": 244,
+      "original": "Atuarfimmi imaluunniit ilinniarfimmi aalakoornikuunikuunngisaannarpunga",
+      "propuesta": "Atuarfimmut aalakoornikuullunga takkunnikuunngisaannarpunga"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "yoNuncaFrases",
+      "indice": 245,
+      "original": "Atuarfimmi imaluunniit ilinniarfimmi high-ernikuunngisaannarpunga",
+      "propuesta": "Cannabis pujortareerlugu atuariartornikuunngisaannarpunga"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "yoNuncaFrases",
+      "indice": 252,
+      "original": "Sex-erniarlugu hotellimut inniminniinikuunngisaannarpunga",
+      "propuesta": "Sex-erniarlugu hotelliliarniarnikuunngisaannarpunga"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "yoNuncaFrases",
+      "indice": 265,
+      "original": "Sex-ernerup nalaani role character-ernikuunngisaannarpunga",
+      "propuesta": "Sex-ernerup nalaani inuttaasumik isiginnaartitsisarnikuunngisaannarpunga"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "yoNuncaFrases",
+      "indice": 268,
+      "original": "Keksespillet pinngornikuunngisaannarpara",
+      "propuesta": "Keksespillet spermitalik pinnguarnikuunngisaannarpara"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "yoNuncaFrases",
+      "indice": 277,
+      "original": "Inuup allap oqarasuaataani nassiussat isertortumik atuarneqarnikuunngisaannarpakka",
+      "propuesta": "Inuup allap oqarasuaataani nassiussat isertortumik atuarnikuunngisaannarpakka"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "yoNuncaFrases",
+      "indice": 290,
+      "original": "Atisat taakku marluk ullut tulleriit atornikuunngisaannarpakka",
+      "propuesta": "Atisat taakkuusut ullut marluk tulleriillugit atornikuunngisaannarpakka"
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    200
+    300
   ]
 }
 <!-- AUDIT-END -->
