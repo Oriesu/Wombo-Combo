@@ -162,7 +162,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          59
+          119
         ]
       ]
     },
@@ -1505,12 +1505,75 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 59,
       "original": "Instagramда биринчи чыккан атактуу эмес адамга 5 лайк бас",
       "propuesta": "Инстаграмда биринчи чыккан атактуу эмес адамга 5 лайк бас"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "retos",
+      "indice": 63,
+      "original": "«kayak» сөзүн тескерисинен тамгалап айт. Кыла албасаң, чоң стакан суу ич; кыла алсаң, дагы чоң стакан суу ич",
+      "propuesta": "«Каяк» сөзүн тескерисинен тамгалап айт. Кыла албасаң, чоң стакан суу ич; кыла алсаң, дагы чоң стакан суу ич"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "retos",
+      "indice": 64,
+      "original": "---- сага болгон сүйүүңдү жарыяла",
+      "propuesta": "---- сүйөрүңдү айт"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "retos",
+      "indice": 65,
+      "original": "WhatsAppтагы биринчи чатка сүйүүңдү жарыяла — тууган жана группа болбосун —",
+      "propuesta": "Ватсаптагы биринчи чатта сүйүүңдү жарыяла (туугандар жана топтор эсептелбейт)"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "retos",
+      "indice": 67,
+      "original": "---- сенин Instagram аккаунтуңа стори салсын. Оюн бүткөнгө чейин өчүрбө",
+      "propuesta": "---- сенин Инстаграм аккаунтуңа стори салсын. Оюн бүткөнгө чейин өчүрбө"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "retos",
+      "indice": 74,
+      "original": "Телефонуңду ---- 30 секунд каалаганын кылыш үчүн бер",
+      "propuesta": "Телефонуңду ---- 30 секундга бер, каалаганын кылсын"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "retos",
+      "indice": 75,
+      "original": "Калгандар сени сылап турсун, сен мышыктай мяулап, пырылда",
+      "propuesta": "Калгандар сени сылап турсун, сен мышыктай мыёолоп, пырылда"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "retos",
+      "indice": 92,
+      "original": "Кийинки 2 раундда баарын slow motion менен кыл",
+      "propuesta": "Кийинки 2 раундда баарын жай кыймыл менен жаса"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "retos",
+      "indice": 106,
+      "original": "Кимге директтен «Жолугалыбы?» деп жазарыңды топ тандайт",
+      "propuesta": "Кимге жеке билдирүү аркылуу «Жолугалыбы?» деп жазарыңды топ тандайт"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "retos",
+      "indice": 115,
+      "original": "Бир оюнчу танда: ал сенин бир кийимиңди чечсин",
+      "propuesta": "Бир оюнчу танда: ал сенин бир кийимиңди чечсин."
     }
   ],
   "siguiente": [
     "ios",
     "retos",
-    60
+    120
   ]
 }
 <!-- AUDIT-END -->
