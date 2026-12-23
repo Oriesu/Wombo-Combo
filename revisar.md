@@ -146,7 +146,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          179
+          239
         ]
       ]
     },
@@ -565,12 +565,103 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 177,
       "original": "Tela ba défauts minene 3 ya muntu uno udi na kuboko nobe ya mwana-mulume",
       "propuesta": "Tela bilema 3 bikatampe bya muntu udi ku lumu lobe lwa balume."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "challenges123",
+      "indice": 181,
+      "original": "Manija mu muswelo 3: 'Nsaka nkafwa kumeso ya...'",
+      "propuesta": "Manija mu miswelo 3: «Nanswa kufwa kutabuka...»"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "challenges123",
+      "indice": 184,
+      "original": "Confesser myanda 3 uno okotaki bukata ne wamanija kwivwana regret",
+      "propuesta": "Nena myanda 3 ya malwa yokotamo ne kupwa wayukila bulanda."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "challenges123",
+      "indice": 186,
+      "original": "Pana batoli 3 ya kutoma ba boules ibidi na musunsa umo",
+      "propuesta": "Pana batoli 3 ya kutula ba testicules bonso babidi mu kanwa pa musunsa umo."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "challenges123",
+      "indice": 192,
+      "original": "Pana bubinga 3 ya kupa mulunda nobe kiss",
+      "propuesta": "Pana bubinga 3 bwa kupopela mulunda obe pa kanwa."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "challenges123",
+      "indice": 193,
+      "original": "Pana bubinga 3 ya kukwata meso kitatyi udi kusambakena",
+      "propuesta": "Pana bubinga 3 bwa kushinda meso kitatyi udi kulala na muntu."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "challenges123",
+      "indice": 202,
+      "original": "Pana bubinga 3 ya kulimbisa to kupa excuse mwanda wa panne sexuelle",
+      "propuesta": "Pana bubinga 3 bwa kulimbisa muntu nansha kwipela excuse shi goro yaboya kwimana."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "challenges123",
+      "indice": 213,
+      "original": "Pana bubinga 3 ya kwifyama na toilette ya transport public",
+      "propuesta": "Pana bubinga 3 bwa kwififya mu WC ya train ya bantu."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "challenges123",
+      "indice": 225,
+      "original": "Pana bubinga 3 ya kusambakena na tata ne mwana na aye, ino Molimo Mosantu ke",
+      "propuesta": "Pana bubinga 3 bwa kulala na tata ne mwana wandi (ino ke na Mwanda Muzumu)."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "challenges123",
+      "indice": 232,
+      "original": "Nena myanda 3 uno okanisaka kitatyi udi kulonga besoin",
+      "propuesta": "Nena myanda 3 yolangulukanga kitatyi udi kukunya."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "challenges123",
+      "indice": 233,
+      "original": "Nena myanda ya buzoba 3 uno wālongele kala bininge ke",
+      "propuesta": "Nena myanda 3 ya buzoba yolonga ino mafuku."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "challenges123",
+      "indice": 234,
+      "original": "Nena bintu ya solo 3 kutabuka panshi ya plastique uno omonaka na reality show",
+      "propuesta": "Nena bintu 3 bya binebine kutabuka mabele a plastique omonanga mu téléréalité."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "challenges123",
+      "indice": 235,
+      "original": "Nena byakudya 3 uno oliaka kupwa ya soirée biyampe",
+      "propuesta": "Nena byakudya 3 byodyanga kupwa kwa fête mukatampe."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "challenges123",
+      "indice": 239,
+      "original": "Nena myanda 3 uno ulonganga bibi bya binebine",
+      "propuesta": "Nena myanda 3 yolonganga bibi bya binebine."
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    180
+    240
   ]
 }
 <!-- AUDIT-END -->
