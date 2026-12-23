@@ -123,7 +123,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          79
+          159
         ]
       ]
     },
@@ -1718,12 +1718,194 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 76,
       "original": "Kite yon moun rache kèk plim sou bra w",
       "propuesta": "Kite yon moun rache kèk pwal sou bra w"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "retos",
+      "indice": 80,
+      "original": "Defye nenpòt jwè nan yon batay blag move. Premye moun ki ri a pèdi",
+      "propuesta": "Defye nenpòt jwè nan yon konkou blag ki pa komik. Premye moun ki ri a pèdi"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "retos",
+      "indice": 82,
+      "original": "Defye nenpòt jwè nan yon konkou gade je. Premye moun ki bat je a pèdi",
+      "propuesta": "Defye nenpòt jwè nan yon konkou kote youn gade lòt san bat je. Premye moun ki bat je a pèdi"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "retos",
+      "indice": 88,
+      "original": "Di nou kapital Kyrgyzstan san gade telefòn ou",
+      "propuesta": "Di nou kapital Kigizistan san gade telefòn ou"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "retos",
+      "indice": 89,
+      "original": "Pandan 2 wonn, ou menm ak jwè ki anfas ou a dwe fè toude defi yo ansanm",
+      "propuesta": "Pandan 2 wonn, ou menm ak jwè ki anfas ou a dwe chak fè pwòp defi pa nou ak defi lòt la"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "retos",
+      "indice": 92,
+      "original": "Pandan 2 pwochen wonn yo, deplase tankou nan slow motion",
+      "propuesta": "Pandan 2 pwochen wonn yo, fè tout mouvman ou byen dousman"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "retos",
+      "indice": 97,
+      "original": "Pandan yon wonn, pale ak vwa ki pi sexy ou genyen",
+      "propuesta": "Pandan yon wonn, pale ak vwa ki pi seduisan ou genyen"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "retos",
+      "indice": 99,
+      "original": "Pandan yon wonn, chichote non jwè ki sou bò goch ou a ak yon vwa sexy chak fwa li pale",
+      "propuesta": "Pandan yon wonn, chichote non jwè ki sou bò goch ou a ak yon vwa seduisan chak fwa li pale"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "retos",
+      "indice": 106,
+      "original": "Gwoup la chwazi kiyès ou dwe voye DM 'Nou ka wè?'",
+      "propuesta": "Gwoup la chwazi moun ou dwe voye mesaj prive sa a ba li: 'Nou ka wè?'"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "retos",
+      "indice": 107,
+      "original": "Gwoup la chwazi yon foto pou story ou. Kite l la jouk jwèt la fini",
+      "propuesta": "Gwoup la chwazi yon foto pou piblikasyon tanporè ou. Kite l la jouk jwèt la fini"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "retos",
+      "indice": 110,
+      "original": "Lòt jwè yo chwazi yon videyo. Eseye gade l nèt san ri",
+      "propuesta": "Lòt jwè yo chwazi yon videyo. Eseye gade l nèt san w pa ri"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "retos",
+      "indice": 111,
+      "original": "Lòt jwè yo chwazi ant 2 ak #### objè ki ka anpile. Fè yon tou ak yo sèlman ak bouch ou",
+      "propuesta": "Lòt jwè yo chwazi ant 2 ak #### objè ki ka anpile. Bati yon gwo tou avèk yo pandan w ap sèvi ak bouch ou sèlman"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "retos",
+      "indice": 113,
+      "original": "Chwazi de moun pou fè yon bo a twa",
+      "propuesta": "Chwazi de moun pou nou twa bo ansanm"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "retos",
+      "indice": 120,
+      "original": "Voye 'Mwen kwè m ap fè sèks a twa aswè a' epi apre sa 'Oops, move moun' bay moun ---- chwazi a",
+      "propuesta": "Voye 'Mwen kwè m ap fè sèks an twa aswè a' epi apre sa 'Oups, se pa ou m te vle voye sa' bay moun ---- chwazi a"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "retos",
+      "indice": 121,
+      "original": "Voye yon mesaj bay twazyèm moun nan lis WhatsApp ou pou pwopoze l fè sèks",
+      "propuesta": "Voye yon mesaj bay twazyèm moun nan lis konvèsasyon WhatsApp ou pou pwopoze l fè sèks"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "retos",
+      "indice": 123,
+      "original": "Voye yon selfie bay ansyen mennaj ou",
+      "propuesta": "Voye yon foto ou pran tèt ou bay ansyen mennaj ou"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "retos",
+      "indice": 130,
+      "original": "Pran pòz ou ap jwi",
+      "propuesta": "Pran pòz w ap jwi"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "retos",
+      "indice": 134,
+      "original": "Pale pandan w ap chante pandan 1 wonn",
+      "propuesta": "Pandan 1 wonn, ou ka pale sèlman lè w ap chante"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "retos",
+      "indice": 136,
+      "original": "Pale ak vwa yon GPS pandan yon wonn",
+      "propuesta": "Pandan yon wonn, pale tankou aplikasyon ki bay direksyon sou wout la"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "retos",
+      "indice": 137,
+      "original": "Fè #### burpees",
+      "propuesta": "Fè #### bèpi (desann atè, fè ponp, leve epi sote)"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "retos",
+      "indice": 138,
+      "original": "Fè 5 push-up",
+      "propuesta": "Fè 5 ponp"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "retos",
+      "indice": 139,
+      "original": "Fè senk push-up ak yon lòt jwè kouche anba w. Bo li chak fwa ou desann",
+      "propuesta": "Fè senk ponp ak yon lòt jwè kouche anba w. Bo li chak fwa ou desann"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "retos",
+      "indice": 145,
+      "original": "Fè twerk!",
+      "propuesta": "Danse pandan w ap souke bouda w byen vit!"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "retos",
+      "indice": 149,
+      "original": "Fè yon batay freestyle ak ----",
+      "propuesta": "Fè yon batay rap kote nou envante pawòl yo sou plas ak ----"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "retos",
+      "indice": 151,
+      "original": "Fè yon squat ak yon objè an ekilib sou tèt ou",
+      "propuesta": "Fè yon akoupi ak yon objè an ekilib sou tèt ou"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "retos",
+      "indice": 152,
+      "original": "Pran yon selfie ak objè ki pi dwòl ou jwenn epi voye l bay manman w",
+      "propuesta": "Pran yon foto tèt ou ak objè ki pi dwòl ou jwenn epi voye l bay manman w"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "retos",
+      "indice": 155,
+      "original": "Pran sant souf tout moun epi di kiyès ki gen pi move a",
+      "propuesta": "Pran sant souf tout moun epi di kiyès ki gen souf ki pi santi"
     }
   ],
   "siguiente": [
     "ios",
     "retos",
-    80
+    160
   ]
 }
 <!-- AUDIT-END -->
