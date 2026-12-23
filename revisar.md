@@ -153,7 +153,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "verdades": [
         [
           0,
-          149
+          177
         ]
       ]
     },
@@ -1797,12 +1797,82 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 142,
       "original": "Tu ji bo 1 milyon dollar ji partnerê xwe veqetî?",
       "propuesta": "Tu ji bo 30 milyon lîreyên Tirkî ji partnerê xwe veqetî?"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "verdades",
+      "indice": 151,
+      "original": "Heke exa te porno bike, tu temaşe dikî?",
+      "propuesta": "Heke evîndarê te yê berê porno bike, tu temaşe dikî?"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "verdades",
+      "indice": 152,
+      "original": "Heke dikarî bi yek ji lîstikvanan date bikî, bi kê re?",
+      "propuesta": "Heke şansa te hebû bi yek ji lîstikvanan re derkevî, bi kê re derdiketî?"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "verdades",
+      "indice": 156,
+      "original": "Heke divê nipple-ê yek ji lîstikvanan lêlîsî, kê hilbijêrî?",
+      "propuesta": "Heke divê serê memikê yek ji lîstikvanan bilîsî, yê kê dilîsî?"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "verdades",
+      "indice": 159,
+      "original": "Heke ji bo her kesê ku te pê re maç/hook up kiriye 1 dollar te hebû, niha çi dikarî bikirî?",
+      "propuesta": "Heke ji bo her kesê ku te pê re maç kiriye 30 lîreyên Tirkî te hebû, niha çi dikarî bikirî?"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "verdades",
+      "indice": 161,
+      "original": "Tu ji bo 300 dollar cockroach-ek bixwî? Bi çend pereyî?",
+      "propuesta": "Tu ji bo 9 hezar lîreyên Tirkî kêzikeke hamamê bixwî? Bi çend pereyî?"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "verdades",
+      "indice": 167,
+      "original": "Te qet bi wêneyek exa xwe masturbasyon kiriye?",
+      "propuesta": "Te qet bi wêneyê evîndarê xwe yê berê masturbasyon kiriye?"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "verdades",
+      "indice": 171,
+      "original": "Seksa li cihê giştî te seksî dike?",
+      "propuesta": "Seksa li cihê giştî şehweta te radike?"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "verdades",
+      "indice": 172,
+      "original": "Tu ji bo 50,000 dollar rûyê ---- tattoo bikî?",
+      "propuesta": "Tu ji bo 1,5 milyon lîreyên Tirkî rûyê ---- li ser laşê xwe neqiş bikî?"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "verdades",
+      "indice": 175,
+      "original": "Sırrek te heye ku kes nizanibe?",
+      "propuesta": "Razek te heye ku kes nizanibe?"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "verdades",
+      "indice": 176,
+      "original": "Hûn diçin partyekê: kî yekem radizê, kî dibe coma alkolê û kî bi organîzatorê partyê re seks dike?",
+      "propuesta": "Hûn hemû diçin şahiyekê: kî yekem radizê, kî ji ber alkolê dikeve komayê û kî bi organîzatorê şahiyê re seks dike?"
     }
   ],
   "siguiente": [
     "ios",
-    "verdades",
-    150
+    "retos",
+    0
   ]
 }
 <!-- AUDIT-END -->
