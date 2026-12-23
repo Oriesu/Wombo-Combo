@@ -196,7 +196,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          141
+          283
         ]
       ]
     }
@@ -3918,12 +3918,292 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 141,
       "original": "Skrifaðu í fjölskyldugrúppuna: „Þið verðið amma og afi.“",
       "propuesta": "Skrifaðu í fjölskylduhópinn: „Þið verðið amma og afi.“"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "retos",
+      "indice": 144,
+      "original": "Reyndu að æsa leikmanninn hægra megin upp í 10 sekúndur.",
+      "propuesta": "Æstu leikmanninn hægra megin kynferðislega á 10 sekúndum."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "retos",
+      "indice": 154,
+      "original": "Gerðu #### burpees eða drekktu helming þess fjölda í sopum, námundað upp.",
+      "propuesta": "Gerðu #### burpee-æfingar eða drekktu helming þess fjölda í sopum, námundað upp."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "retos",
+      "indice": 161,
+      "original": "Spilaðu steinn–skæri–blað við leikmanninn vinstra megin. Taparinn drekkur.",
+      "propuesta": "Spilaðu steinn–skæri–blað við leikmanninn vinstra megin. Sá sem tapar drekkur!"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "retos",
+      "indice": 165,
+      "original": "Spunaðu rapp með 5 orðum sem hinir gefa þér. Þeir ákveða hvort þú sleppir við að drekka.",
+      "propuesta": "Spunaðu rapp með 5 orðum sem hinir gefa þér. Þeir ákveða hvort þú sleppir við að drekka eða þurfir að drekka."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "retos",
+      "indice": 166,
+      "original": "---- keppir við þig í spunarappbardaga.",
+      "propuesta": "Skoraðu á ---- í spunarappkeppni."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "retos",
+      "indice": 169,
+      "original": "Taktu sjálfu með kokteilnum þínum og sendu mömmu eða drekktu 3 sopa.",
+      "propuesta": "Taktu sjálfu með drykknum þínum og sendu mömmu eða drekktu 3 sopa."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "retos",
+      "indice": 171,
+      "original": "Taktu viljandi eins ljóta sjálfu og mögulegt er með tvöfaldri höku og sendu manneskjunni sem þú fílar, eða drekktu 3 sopa.",
+      "propuesta": "Taktu sjálfu þar sem tvöfalda hakan sést og sendu manneskjunni sem þú fílar, eða drekktu 3 sopa."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "retos",
+      "indice": 174,
+      "original": "Hermdu eftir einhverjum í hópnum. Ef hinir giska ekki rétt, drekktu 2 sopa.",
+      "propuesta": "Hermdu eftir einhverjum í hópnum og láttu hina giska á hver það er, eða drekktu 2 sopa."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "retos",
+      "indice": 183,
+      "original": "Hermdu eftir þýskri fullnægingu.",
+      "propuesta": "Hermdu eftir fullnægingu á þýsku."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "retos",
+      "indice": 185,
+      "original": "Hermdu eftir frægri kvikmynd. Sá fyrsti sem giskar rétt úthlutar 3 sopum.",
+      "propuesta": "Leiktu fræga kvikmynd. Sá fyrsti sem giskar rétt úthlutar 3 sopum."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "retos",
+      "indice": 188,
+      "original": "---- tekur þátt með þér. Sýnið uppáhalds kynlífsstellinguna ykkar eða drekktu 3 sopa.",
+      "propuesta": "Sýndu uppáhaldskynlífsstellinguna þína með ---- eða drekktu 3 sopa."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "retos",
+      "indice": 196,
+      "original": "Kastaðu pening 3 sinnum. Fyrir hvern skjaldarmerkjamegin sem kemur upp tekurðu af þér eina flík.",
+      "propuesta": "Kastaðu peningi 3 sinnum. Í hvert skipti sem skjaldarmerkishliðin kemur upp tekurðu af þér eina flík."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "retos",
+      "indice": 197,
+      "original": "Kastaðu pening. Skjaldarmerki: taktu af þér eina flík. Töluhlið: láttu leikmann að eigin vali taka eina af sér.",
+      "propuesta": "Kastaðu peningi. Skjaldarmerki: taktu af þér eina flík. Töluhlið: taktu eina flík af leikmanni að eigin vali."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "retos",
+      "indice": 198,
+      "original": "Kastaðu pening. Töluhlið: drekktu 4 sopa. Skjaldarmerki: 5 sopa. Óheppni.",
+      "propuesta": "Kastaðu peningi. Töluhlið: drekktu 4 sopa. Skjaldarmerki: 5 sopa. Óheppni."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "retos",
+      "indice": 200,
+      "original": "Stattu upp, breyttu þér í Amor og skjóttu ímyndaðri ör á tvo leikmenn. Þeir kyssast eða drekka 3 sopa.",
+      "propuesta": "Stattu upp, leiktu Amor og skjóttu ímynduðum örvum á tvo leikmenn að eigin vali. Þeir verða að kyssast eða drekka 3 sopa hvor."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "retos",
+      "indice": 206,
+      "original": "Finndu fyrsta tengiliðinn sem byrjar á M — mamma telst ekki — og syngdu „Hann á afmæli í dag“. Ef þú gerir það máttu velja einhvern sem klárar drykkinn sinn.",
+      "propuesta": "Hringdu í fyrsta tengiliðinn sem byrjar á M, nema mömmu, og syngdu „Hann á afmæli í dag“. Ef þú gerir það velurðu einhvern sem klárar drykkinn sinn."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "retos",
+      "indice": 212,
+      "original": "Leiktu án orða: þú vaknar með morgunstinningu.",
+      "propuesta": "Leiktu án orða fyrir hina til að giska á: að vakna með morgunstinningu."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "retos",
+      "indice": 213,
+      "original": "Leiktu án orða: þú sleikir eistu.",
+      "propuesta": "Leiktu án orða fyrir hina til að giska á: að sleikja eista."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "retos",
+      "indice": 214,
+      "original": "Leiktu án orða: þú setur á smokk.",
+      "propuesta": "Leiktu án orða fyrir hina til að giska á: að setja á smokk."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "retos",
+      "indice": 215,
+      "original": "Horfðu í augun á ---- og skiptist á að segja bestu reggaeton-línurnar ykkar. Sá sem hlær fyrst eða festist drekkur.",
+      "propuesta": "Horfðu í augun á ---- og skiptist á að fara með bestu rapplínurnar ykkar. Sá sem hlær fyrst eða festist drekkur."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "retos",
+      "indice": 216,
+      "original": "Horfðu upp, settu blað á ennið og reyndu að koma því í munninn án handa. Ef það dettur, drekkurðu.",
+      "propuesta": "Horfðu upp, settu spil á ennið og reyndu að koma því í munninn án handa. Ef það dettur drekkurðu."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "retos",
+      "indice": 223,
+      "original": "Þú virðist vera með ofnæmi fyrir áfengi og tungan er bólgin. Hafðu tunguna úti alla umferðina eða drekktu 5 sopa.",
+      "propuesta": "Þykstu vera með ofnæmi fyrir áfengi og bólgna tungu. Hafðu tunguna úti alla umferðina eða drekktu 5 sopa."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "retos",
+      "indice": 225,
+      "original": "Settu handlegginn undir hnéð og snertu nefið. Haltu í 10 sekúndur á meðan hinir gera grín að þér.",
+      "propuesta": "Settu höndina undir hnéð og snertu nefið með henni. Haltu stöðunni í 10 sekúndur á meðan allir hlæja að þér."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "retos",
+      "indice": 227,
+      "original": "Dansaðu perreo með leikmanninum hægra megin eða drekktu 3 sopa.",
+      "propuesta": "Dansaðu þétt upp við leikmanninn hægra megin og nuddið mjöðmunum hvort við annað eða drekktu 3 sopa."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "retos",
+      "indice": 228,
+      "original": "Óskaðu þér einnar raunhæfrar óskar. Fram að leikslokum verða hinir leikmennirnir að láta hana rætast.",
+      "propuesta": "Berðu fram eina raunhæfa ósk. Fram að leikslokum verða hinir leikmennirnir að reyna að láta hana rætast."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "retos",
+      "indice": 230,
+      "original": "Sýndu rassinn í 30 sekúndur svo hópurinn geti metið hann. Ef svarið er „nei“, drekktu 2 sopa; ef „já“, 3.",
+      "propuesta": "Rektu rassinn út í 30 sekúndur svo hópurinn geti kosið um hvort þú sért með flottan rass. Ef svarið er nei drekkurðu 2 sopa; ef já, 3."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "retos",
+      "indice": 241,
+      "original": "Taktu bolinn af þér í eina umferð eða drekktu 3 sopa.",
+      "propuesta": "Taktu bolinn af þér þar til röðin kemur aftur að þér eða drekktu 3 sopa."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "retos",
+      "indice": 245,
+      "original": "Hinir gefa þér saman #### smelli aftan á höfuðið. Hver sopi sem þú drekkur fellir einn niður.",
+      "propuesta": "Hinir gefa þér saman #### létta smelli aftan á höfuðið. Hver sopi sem þú drekkur fellir einn niður."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "retos",
+      "indice": 246,
+      "original": "Helltu áfengi í glasið þitt á 2 sekúndum.",
+      "propuesta": "Helltu áfengi í glasið þitt í 2 sekúndur."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "retos",
+      "indice": 251,
+      "original": "Veldu handahófskennt Instagram-story og settu í þitt story útgáfu sem hermir eins nákvæmlega eftir því og hægt er. Mun manneskjan fatta það?",
+      "propuesta": "Veldu Instagram-sögu af handahófi og birtu þína eigin sögu þar sem þú hermir eftir henni eins nákvæmlega og hægt er. Mun manneskjan fatta það?"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "retos",
+      "indice": 253,
+      "original": "Ef þér er kalt tekurðu af þér eina flík. Ef þér er heitt tekurðu tvær. Ef þú neitar, drekktu 3 sopa.",
+      "propuesta": "Ef það er kalt tekurðu af þér eina flík. Ef það er heitt tekurðu tvær. Ef þú neitar drekkurðu 3 sopa."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "retos",
+      "indice": 256,
+      "original": "Þykistu halda á hljóðnema og lýstu öllu sem gerist í eina umferð.",
+      "propuesta": "Þykstu halda á hljóðnema og lýstu öllu sem gerist í þessari umferð."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "retos",
+      "indice": 261,
+      "original": "Hvíslaðu vikudögunum með sexí rödd í eyrað á leikmanninum vinstra megin við þig eða drekktu 3 sopa",
+      "propuesta": "Hvíslaðu vikudögunum með kynþokkafullri rödd í eyrað á leikmanninum vinstra megin við þig eða drekktu 3 sopa."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "retos",
+      "indice": 262,
+      "original": "Hvíslaðu mánuðum ársins með sexí rödd í eyrað á leikmanninum hægra megin við þig eða drekktu 3 sopa",
+      "propuesta": "Hvíslaðu mánuðum ársins með kynþokkafullri rödd í eyrað á leikmanninum hægra megin við þig eða drekktu 3 sopa."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "retos",
+      "indice": 266,
+      "original": "Humm-aðu lag fyrir leikmanninn hægra megin með bara „la-la“. Ef giskað er rétt máttu úthluta 3 sopum; annars drekkurðu 3.",
+      "propuesta": "Raulaðu lag fyrir leikmanninn hægra megin með því að segja bara „ka“. Ef viðkomandi giskar rétt úthlutarðu 3 sopum; annars drekkurðu þá sjálf/ur."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "retos",
+      "indice": 267,
+      "original": "Í eina umferð endarðu hverja setningu á „djöfull“. Gleymirðu því, drekkurðu.",
+      "propuesta": "Í eina umferð endarðu hverja setningu á „maður“. Gleymirðu því drekkurðu!"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "retos",
+      "indice": 269,
+      "original": "Þú hefur 3 tilraunir til að kasta hlut í glas leikmannsins lengst frá þér. Missirðu, drekktu 3 sopa.",
+      "propuesta": "Þú hefur 3 tilraunir til að kasta hlut í glas leikmannsins lengst frá þér. Ef engin tilraun tekst drekkurðu 3 sopa."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "retos",
+      "indice": 274,
+      "original": "Káfaðu á rassinum á öllum eða drekktu 3 sopa.",
+      "propuesta": "Snertu rassinn á öllum í hópnum eða drekktu 3 sopa."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "retos",
+      "indice": 276,
+      "original": "Þú og ---- gerið magaæfingar í 30 sekúndur. Sigurvegarinn gefur taparanum verkefni.",
+      "propuesta": "Þú og ---- gerið uppsetur í 30 sekúndur. Sigurvegarinn gefur þeim sem tapar verkefni."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "retos",
+      "indice": 283,
+      "original": "Þú ert óheppin/n: gerðu #### burpees",
+      "propuesta": "Hertu upp hugann: gerðu #### burpee-æfingar."
     }
   ],
   "siguiente": [
     "non_ios",
-    "retos",
-    142
+    "equipos",
+    0
   ]
 }
 <!-- AUDIT-END -->
