@@ -210,6 +210,24 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           87
         ]
+      ],
+      "yoNuncaFrases": [
+        [
+          0,
+          720
+        ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
+        ]
       ]
     }
   },
@@ -9936,12 +9954,5839 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 81,
       "original": "Barlıq oyınshınıń familiyasın ayt. Hár qáte ushın ish",
       "propuesta": "Barlıq oyınshınıń familiyasın ayt. Hár qáte ushın 1 jutım ish"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 10,
+      "original": "Men hech qachon muzlatgichni bir necha marta ochmaganman va yangi ovqat paydo bo'lishini kutganman.",
+      "propuesta": "Men hesh qashan jańa awqat payda bolar dep úmitlenip, muzlatqıshtı qayta-qayta ashpaǵanman."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 11,
+      "original": "Erta tongda boshqa odamlar kunni boshlagan paytda men hech qachon nonushta qilishni tugatmaganman.",
+      "propuesta": "Men hesh qashan basqalar óz kúnin baslap atırǵanda keshki seyildi azanǵı awqat penen juwmaqlamaǵanman."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 14,
+      "original": "Men hech qachon cookie-fayllarni qabul qilganim haqida zarracha tasavvurga ega bo'lmagan holda qabul qilmaganman.",
+      "propuesta": "Men hesh qashan nege razı bolıp atırǵanımdı bilmey turıp, sayt cookie faylların qabıl etpegenmen."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 15,
+      "original": "Men hech qachon birinchi jumlani o'qimasdan shartlarni qabul qilmaganman.",
+      "propuesta": "Men hesh qashan birinshi gápti de oqımay turıp, shártlerge razı bolmaǵanman."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 18,
+      "original": "Men hech qachon to'g'ri bo'lmagan narsaga \"so'zma-so'z\" qo'shmaganman.",
+      "propuesta": "Men hesh qashan sózbe-sóz tuwrı bolmaǵan gápke «sózbe-sóz» dep qospaǵanman."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 19,
+      "original": "Men hech qachon biror narsani o'chirmaganman va bu mening kompyuterlar haqida bilishimni isbotlaydi deb umid qilganman.",
+      "propuesta": "Men hesh qashan kompyuterdı biletuǵınımdı kórsetiw ushın bir nárseni óshirip, qayta jaǵıp kórmegenmen."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 21,
+      "original": "Men hech qachon jamoani faqat g'alaba qozongani uchun qo'llab-quvvatlamaganman.",
+      "propuesta": "Men hesh qashan tek jeńip atırǵanı ushın bir komandanı qollap-quwatlamaǵanman."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 24,
+      "original": "Men hech qachon tasavvurga ega bo'lmagan mavzu bo'yicha suhbat davomida boshimni qimirlatib qo'ymaganman.",
+      "propuesta": "Men hesh qashan ulıwma túsinbeytuǵın tema haqqındaǵı sáwbet waqtında basımdı iymegenmen."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 26,
+      "original": "Asar uzoqroq ko'rinishi uchun men hech qachon shrift hajmini yoki chetlarini oshirmaganman.",
+      "propuesta": "Men hesh qashan jumısım uzınıraq kórinsin dep háriplerdi yamasa bet shetlerin úlkeytpegenmen."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 34,
+      "original": "Men haqligimni isbotlash uchun hech qachon janjal o'rtasida biror narsani Google'da qidirmaganman.",
+      "propuesta": "Men hesh qashan ózimniń haqlı ekenimdi dálillew ushın tartıs ortasında Google-dan bir nárse izlemegenmen."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 36,
+      "original": "Men hech qachon seriyani tugatmasdan oxirini qidirmaganman.",
+      "propuesta": "Men hesh qashan serialdı aqırına shekem kórmey turıp, qanday pitkenin izlemegenmen."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 37,
+      "original": "Men qo'limda bo'lgan mobil telefonimni hech qachon qidirmaganman.",
+      "propuesta": "Men hesh qashan telefonım qolımda turǵanda onı izlemegenmen."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 40,
+      "original": "Men hech qachon ko'zoynak taqib yurmaganman.",
+      "propuesta": "Men hesh qashan kózáynegim taǵılıp turǵanda onı izlemegenmen."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 44,
+      "original": "Men hech qachon yaxshi baho olish o'rniga qaysi minimal ballni topshirishim kerakligini hisoblab chiqmaganman.",
+      "propuesta": "Men hesh qashan jaqsı baha alıwǵa urınıw ornına, ótiw ushın eń az neshe bal kerek ekenin esaplamaǵanman."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 47,
+      "original": "Men boshqa birov ijro etgan musiqani hech qachon o'zgartirmaganman, chunki men o'zimnikini ob'ektiv ravishda yaxshiroq deb bildim.",
+      "propuesta": "Men hesh qashan ózimniki jaqsıraq dep oylap, basqa adamnıń muzıkasın almastırmaǵanman."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 48,
+      "original": "Guruhdagi hech kim men bilan rozi emasligini bilib, men o'z fikrimni hech qachon o'zgartirmaganman.",
+      "propuesta": "Men hesh qashan toparda hesh kim men menen kelispeytuǵının bilip, pikirimdi biraz ózgertpegenmen."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 49,
+      "original": "Men profil rasmimni hech qachon o'zgartirmaganman va kimdir uni ko'rishini kutganman.",
+      "propuesta": "Men hesh qashan belgili bir adam kórer dep úmitlenip, profil súwretimdi almastırmaǵanman."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 52,
+      "original": "Men hech qachon matnning yarmidan ko'pini tashkil etadigan qo'shiq aytmaganman.",
+      "propuesta": "Men hesh qashan sózleriniń yarımınan kóbiregin ózim oylap tawıp, qosıq aytpaǵanman."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 53,
+      "original": "Men hech qachon nima bo'lganini aniq bilmasdan nishonlaganim yo'q.",
+      "propuesta": "Men hesh qashan ne bolǵanın anıq bilmey turıp, bayramlamaǵanman."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 55,
+      "original": "Men hech qachon kechki ovqat uchun juda achinarli narsaga ega bo'lmaganman, chunki men pishirishga juda dangasa edim.",
+      "propuesta": "Men hesh qashan awqat pisiriwge erinip, keshki awqatqa óte jaman bir nárse jemegenmen."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 59,
+      "original": "Men hech qachon besh soniya qoidasini qo'llagan holda erga yiqilgan narsani yemaganman.",
+      "propuesta": "Men hesh qashan «bes sekund qaǵıydası»na súyenip, jerge túsken awqattı jemegenmen."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 61,
+      "original": "Tovoq yuvmaslik uchun men hech qachon tovadan to'g'ridan-to'g'ri ovqatlanmadim.",
+      "propuesta": "Men hesh qashan tarelkanı juwmaw ushın awqattı qazannan tuwrı jemegenmen."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 66,
+      "original": "Men hesh qashan sex-shoptan nárse satıp almaǵanman",
+      "propuesta": "Men hesh qashan jınıslıq oyınshıqlar dúkanınan hesh nárse satıp almaǵanman"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 68,
+      "original": "Men hech qachon sport kiyimini sport o'ynashdan ko'ra ko'chada kiyish niyatida sotib olmaganman.",
+      "propuesta": "Men hesh qashan sport kiyimin sport ushın emes, kóshede kiyiw ushın satıp almaǵanman."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 70,
+      "original": "Men hech qachon boshqa mashina ortidan haydamaganman, chunki u erga qanday borishni bilmasdim va uni yo'qotib qo'yganimda vahimaga tushdim.",
+      "propuesta": "Men hesh qashan joldı bilmegenim ushın basqa mashınaǵa erip, onı joǵaltıp alǵanda abıdırap qalmaǵanman."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 73,
+      "original": "Men hech qachon \"ismlarsiz\" latifani aytmaganman, kim haqida gapirayotganimni juda yaxshi bilish uchun etarli ma'lumot.",
+      "propuesta": "Men hesh qashan atlardı atamay turıp, aytqan tafsilatlarımdan hámme kim haqqında gáp ketip atırǵanın biletuǵın waqıyanı aytpaǵanman."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 74,
+      "original": "Men hech qachon hikoya qilmaganman va yarim yo'lda buni o'sha odamga aytib berganimni tushundim.",
+      "propuesta": "Men hesh qashan waqıya aytıp atırǵanda, bul adamǵa onı burın aytıp bergenimdi sezbegenmen."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 75,
+      "original": "Men hech qachon imtihonda aldamaganman va hatto o'zimni aldagan odamdan ham yomonroq baho olganman.",
+      "propuesta": "Men hesh qashan imtixanda kóshirip, kóshirgen adamımnan da tómen baha almaǵanman."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 76,
+      "original": "Men hech qachon kimnidir tuzatmaganman va keyin noto'g'ri ekanligimni aniqladim.",
+      "propuesta": "Men hesh qashan birewdiń qátesin dúzetip, keyin ózimniń qáteleskenimdi bilmegenmen."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 81,
+      "original": "O'yinni yaxshi ko'rmay turib, hech qachon hakamni tanqid qilmaganman.",
+      "propuesta": "Men hesh qashan ne bolǵanın jaqsı kórmey turıp, sport hákimin sınamaǵanman."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 82,
+      "original": "Men hech qachon pleylistlarimda haqiqiy axlat bo'lib, birovning musiqiy didini tanqid qilmaganman.",
+      "propuesta": "Men hesh qashan ózimniń qosıqlar dizimim jaman qosıqlarǵa tolı bolsa da, birewdiń muzıka talǵamın sınamaǵanman."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 83,
+      "original": "Men hech qachon g'iybatni tanqid qilmaganman va keyin barcha tafsilotlarni so'ramaganman.",
+      "propuesta": "Men hesh qashan ósekti sınap, keyin onıń barlıq tafsilatların soramaǵanman."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 84,
+      "original": "Men hech qachon ko'chani kesib o'tmaganman, o'zim bilgan odamga duch kelmadim.",
+      "propuesta": "Men hesh qashan tanıs adam menen ushıraspaw ushın kóshe arqalı ótpegenmen."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 86,
+      "original": "Men hesh qashan birewdi stalk qılıp turıp eski súwretine tosattan layk baspaǵanman",
+      "propuesta": "Men hesh qashan internette birewdi jasırın baqlap turıp, eski súwretin tosattan unatpaǵanman"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 87,
+      "original": "Men hesh qashan doggy pozasında birewdiń artına shapalaq urmaǵanman",
+      "propuesta": "Men hesh qashan arttan seks qılǵanda birewdiń artına shapalaq urmaǵanman"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 89,
+      "original": "Men hesh qashan rimming qılmaǵanman",
+      "propuesta": "Men hesh qashan birewdiń anusın jalamaǵanman"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 91,
+      "original": "Men hech qachon to'xtash joyini topish uchun bir necha marta aylanmadim, chunki men ikki evro to'lamaganman.",
+      "propuesta": "Men hesh qashan 2 dollarǵa teń puldı tólemew ushın tegin mashına qoyatuǵın jer izlep aylanbaǵanman."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 92,
+      "original": "Men hech qachon ikki evrodan kam qarz bo'lmaganman va boshqa odam buni unutadi deb yashirincha umid qilganman.",
+      "propuesta": "Men hesh qashan birewge 2 dollardan az qarız bolıp, ol umıtar dep jasırın úmitlenbegenmen."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 93,
+      "original": "Men hech qachon bir tovar kakao kukunini boshqasiga nisbatan himoya qilmaganman, uni oqlash qiyin.",
+      "propuesta": "Men hesh qashan bir kakao brendin basqasınan artıq dep kerekten tıs qorǵamaǵanman."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 94,
+      "original": "Men hech qachon an'anaviy taom tayyorlashning o'ziga xos usulini himoya qilmaganman, chunki bu davlat masalasidir.",
+      "propuesta": "Men hesh qashan palawdı pisiriw usılın mámleketlik másele sıyaqlı qorǵamaǵanman."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 96,
+      "original": "Men hech qachon mashq qilishni to'xtatganim yo'q, chunki uyga kelganimda sehrli tarzda og'riydigan narsa meni xafa qildi.",
+      "propuesta": "Men hesh qashan denemniń bir jeri awırıp shınıǵıwdı toqtatıp, úyge jetkende sol awırıwdıń ózinen-ózi joǵalǵanın kórmegenmen."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 98,
+      "original": "Men hech qachon xabarni javobsiz qoldirmaganman, chunki juda ko'p vaqt o'tdi va men xijolat bo'ldim.",
+      "propuesta": "Men hesh qashan óte kóp waqıt ótip ketip, uyalǵanım ushın xabarǵa juwap bermey qoymaǵanman."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 99,
+      "original": "Men hech qachon muzlatgichda shunchalik uzoq vaqt davomida idish qoldirmaganman, uni ochish qo'rqinchli edi.",
+      "propuesta": "Men hesh qashan muzlatqıshta bir ıdıstı ashıwǵa qorqatuǵın dárejede uzaq waqıt qaldırmaǵanman."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 100,
+      "original": "Men hech qachon xato yoki nuqsonni bir necha oy davomida tuzatmagan holda qoldirmadim, chunki \"u hali ham ishlaydi\".",
+      "propuesta": "Men hesh qashan «ele islep tur» dep buzılǵan bir nárseni aylar boyı ońlamay qaldırmaǵanman."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 101,
+      "original": "Men hech qachon dasturni yuklab olmaganman, uni bir marta ochganman va boshqa hech qachon ochmaganman.",
+      "propuesta": "Men hesh qashan qosımshanı júklep, bir ret ashıp, keyin ulıwma isletpegenmen."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 104,
+      "original": "Men hech qachon menga aytilmagan salomni qaytarmaganman.",
+      "propuesta": "Men hesh qashan basqa adamǵa sálem bergen birewge tosattan juwap qaytarmaǵanman."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 109,
+      "original": "Men hech qachon Rojdestvoni yoqtirmasligimni aytmaganman va keyin bayramlarni jiddiy qabul qilganman.",
+      "propuesta": "Men hesh qashan Jańa jıldı unatpayman dep aytıp, keyin bayramǵa óte jiddiy tayarlanbaǵanman."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 110,
+      "original": "Men hech qachon filmni yoqtiraman deb aytmaganman, chunki men hech kim bilan bahslashmoqchi emasman.",
+      "propuesta": "Men hesh qashan birew menen tartıspaw ushın filmdi unattım dep aytpaǵanman."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 111,
+      "original": "Men hech qachon \"sherizim tushuntirganidek\" demaganman, chunki nima qo'shishni bilmasdim.",
+      "propuesta": "Men hesh qashan jáne ne aytıwdı bilmegenim ushın «klaslasım túsindirgendey» dep aytpaǵanman."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 112,
+      "original": "Men hech qachon uydan chiqmasdan turib “kelaman” demaganman.",
+      "propuesta": "Men hesh qashan ele úyden shıqpay turıp «jetip qaldım» dep aytpaǵanman."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 113,
+      "original": "Ketma-ket uch kundan ortiq “ertaga boshlayman” demadim.",
+      "propuesta": "Men hesh qashan izbe-iz úsh kúnnen artıq «erteń baslayman» dep aytpaǵanman."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 114,
+      "original": "Men hech qachon o'zimni qiziqtirmagan narsa haqida \"Menga ahamiyat bermayman\" demaganman.",
+      "propuesta": "Men hesh qashan óte qızıǵatuǵın nársem haqqında «maǵan bári bir» dep aytpaǵanman."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 115,
+      "original": "Men hech qachon afsuslanarli moliyaviy qaror qabul qilishdan oldin \"men bunga loyiqman\" demaganman.",
+      "propuesta": "Men hesh qashan keyin ókinetuǵın aqsha jumsaw aldınan «men buǵan ılayıqpan» dep aytpaǵanman."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 116,
+      "original": "Men tanqid qilmoqchi ekanligimni aniq bilganimda, hech qachon \"tanqid qilish uchun emas\" demaganman.",
+      "propuesta": "Men hesh qashan birewdi sınaw aldınan «sınamaqshı emespen, biraq...» dep aytpaǵanman."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 117,
+      "original": "Men hech qachon soliqlarimga hech qanday aloqasi bo'lmagan narsa uchun \"shuning uchun soliq to'layman\" demaganman.",
+      "propuesta": "Men hesh qashan salıqlarımǵa baylanısı bolmaǵan nárse haqqında «sonıń ushın salıq tóleymen» dep aytpaǵanman."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 118,
+      "original": "Muammo aniq meniki bo'lganida, men hech qachon \"qanday axloqsiz mobil telefon\" demaganman.",
+      "propuesta": "Men hesh qashan qáte ózimnen bolǵanda «qanday jaman telefon» dep aytpaǵanman."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 119,
+      "original": "Men hech qachon kimnidir xafa qilishdan oldin \"hafa emas\" demaganman.",
+      "propuesta": "Men hesh qashan birewdi renjitiw aldınan «renjime» dep aytpaǵanman."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 120,
+      "original": "Men hech qachon \"bir va biz ketdik\" demaganman, bu yolg'on ekanligini juda yaxshi bilaman.",
+      "propuesta": "Men hesh qashan jalǵan ekenin bilip turıp «jáne birew, keyin ketemiz» dep aytpaǵanman."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 121,
+      "original": "Men hech qachon divanda turib professional sport o‘yinlarini tomosha qilib, “men shunday qildim” demaganman.",
+      "propuesta": "Men hesh qashan divanda otırıp professional sporttı kórgende «men de burın solay qılǵanman» dep aytpaǵanman."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 122,
+      "original": "Men hech qachon hukm qilishdan oldin \"men hukm qilmayman\" demaganman.",
+      "propuesta": "Men hesh qashan birewdi sınawdan burın «men hesh kimdi sınamayman» dep aytpaǵanman."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 123,
+      "original": "Men hojatxona qog'ozi rulosini qanday joylashtirish kerakligi haqida hech qachon bahslashmaganman.",
+      "propuesta": "Men hesh qashan hájetxana qaǵazınıń rulonın qalay ilip qoyıw kerek ekeni haqqında tartıspaǵanman."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 124,
+      "original": "Men konditsionerning harorati haqida hech qachon bahslashmaganman.",
+      "propuesta": "Men hesh qashan konditsioner temperaturasına bola tartıspaǵanman."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 125,
+      "original": "Men hech qachon ananasli pizza mavjud bo'lishi kerakligi haqida jiddiy bahslashmaganman.",
+      "propuesta": "Men hesh qashan ananaslı pitsa bolıwı kerek pe dep jiddiy tartıspaǵanman."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 127,
+      "original": "Menga umuman aloqasi bo'lmagan dramani hech qachon yoqtirmaganman.",
+      "propuesta": "Men hesh qashan maǵan hesh qatısı joq daw-janjaldan kerekten tıs lázzetlenbegenmen."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 135,
+      "original": "Men hesh qashan eks partnerim menen bolǵan seksti saǵınbaǵanman",
+      "propuesta": "Men hesh qashan burınǵı súyiklim menen bolǵan seksti saǵınbaǵanman"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 137,
+      "original": "Men hech qachon kechasi jiddiy o'rganishni boshlamaganman.",
+      "propuesta": "Men hesh qashan imtixannan aldınǵı túnde ǵana jiddiy oqıwdı baslamaǵanman."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 138,
+      "original": "Men hech qachon dushanba kuni parhezni boshlamaganman va chorshanbadan oldin uni do'zaxga yuborganman.",
+      "propuesta": "Men hesh qashan dúyshembide dieta baslap, sárshembige jetpey taslap ketpegenmen."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 139,
+      "original": "Men hech qachon serialni hamma gapirgani uchun boshlamaganman.",
+      "propuesta": "Men hesh qashan hámme ol haqqında sóylegeni ushın ǵana serialdı kóre baslamaǵanman."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 141,
+      "original": "Men xayolimda hech qachon bahsni mashq qilmaganman va ustunlik bilan g'alaba qozonganman.",
+      "propuesta": "Men hesh qashan óz qıyalımda tartıstı qaytalap, úlken ayırma menen jeńip shıqpaǵanman."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 143,
+      "original": "Men hech qachon xonaga kirmaganman va nima uchun ketayotganimni butunlay unutganman.",
+      "propuesta": "Men hesh qashan bólmege kirip, ne ushın kirgenimdi pútkilley umıtpaǵanman."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 144,
+      "original": "Men hech qachon qog'ozni qayta o'qimasdan topshirmaganman, chunki bilmaslikni afzal ko'rdim.",
+      "propuesta": "Men hesh qashan qátelerimdi bilgim kelmegeni ushın jumısımdı qayta oqımay tapsırmaǵanman."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 145,
+      "original": "Men hech qachon sud dalillari sifatida ishlatilishi mumkin bo'lgan kontseptsiya bilan mobil o'tkazmani yubormaganman.",
+      "propuesta": "Men hesh qashan sudta dálil bolıp qalıwı múmkin bolǵan túsinik jazıp, telefon arqalı pul ótkermegenmen."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 147,
+      "original": "Men hech qachon zarracha kulmasdan \"hahahaha\" yubormaganman.",
+      "propuesta": "Men hesh qashan kúlmey turıp «hahahaha» dep xabar jibermegenmen."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 149,
+      "original": "Men hesh qashan más halda eksime jazbaǵanman",
+      "propuesta": "Men hesh qashan más halda burınǵı súyiklime jazbaǵanman"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 152,
+      "original": "Men hech qachon bir xil qo'shiqni shunchalik ko'p tinglamadimki, men uni yomon ko'rardim.",
+      "propuesta": "Men hesh qashan bir qosıqtı sonsha kóp tıńlap, aqırında onı jek kórip qalmaǵanman."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 153,
+      "original": "Men hech qachon Rojdestvo kabi ish haqi kunini kutmaganman.",
+      "propuesta": "Men hesh qashan aylıq alatuǵın kúndi Jańa jılday kútpegenmen."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 159,
+      "original": "Men hesh qashan friendzone'da qalmaǵanman",
+      "propuesta": "Men hesh qashan unatqan adamım meni tek dos dep qabıl etken jaǵdayda qalmaǵanman"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 162,
+      "original": "Men hech qachon anekdotni texnik fantastika bo'lgunga qadar bo'rttirib ko'rsatmaganman.",
+      "propuesta": "Men hesh qashan waqıyanı sonsha asırıp aytıp, onı tolıq oylap tabılǵan gúrrińge aylandırmaǵanman."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 164,
+      "original": "Men hech qachon dars qoldirmaganman va keyin g'azablanganman, chunki ular muhim narsani tushuntirdilar.",
+      "propuesta": "Men hesh qashan sabaqqa barmay qalıp, sol kúni áhmiyetli nárseni túsindirgeni ushın ashıwlanbaǵanman."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 165,
+      "original": "Men hesh qashan pohmel sebepli jumısqa yamasa sabaqqa barmaǵanman",
+      "propuesta": "Men hesh qashan ishkenimnen keyingi bas awırıwı sebepli jumısqa yamasa sabaqqa barmaǵanman"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 168,
+      "original": "Boboga o‘xshamaslik uchun hech qachon qo‘shiq bilaman, deb o‘zini tutmaganman.",
+      "propuesta": "Men hesh qashan qart adamday kórinbew ushın qosıqtı biletuǵınday bolıp kórinbegenmen."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 169,
+      "original": "Men hech qachon filmning oxirini tushungandek ko'rsatmaganman.",
+      "propuesta": "Men hesh qashan filmniń aqırın túsingendey bolıp kórinbegenmen."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 170,
+      "original": "Men hech qachon mexanik menga nimani tushuntirayotganini tushungandek ko'rsatmaganman, shunda ular meni osonlikcha aldashlari mumkin emas.",
+      "propuesta": "Men hesh qashan mexanik meni ańsat alday almasın dep, ol aytqan nárseni túsingendey bolıp kórinbegenmen."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 171,
+      "original": "Men hech qachon kimgadir salom aytmaslik uchun o'zimni telefonimga qaratganimni ko'rsatmaganman.",
+      "propuesta": "Men hesh qashan birewge sálem bermew ushın telefonıma berilip ketkendey bolıp kórinbegenmen."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 172,
+      "original": "Hech qachon xo'jayinim yoki o'qituvchim o'tib ketsa, o'zimni biror narsa qilyapman deb ko'rsatmaganman.",
+      "propuesta": "Men hesh qashan basshım yamasa muǵallimim janımnan ótip atırǵanda bir jumıs qılıp atırǵanday bolıp kórinbegenmen."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 174,
+      "original": "Men hech qachon qilmagan narsamni oqlash uchun texnik muammolarni soxtalashtirmaganman.",
+      "propuesta": "Men hesh qashan ózim qılmaǵan isti aqlaw ushın texnikalıq mashqala oylap tappaǵanman."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 175,
+      "original": "Men hech qachon meni aniq tanigan odamni taniyman deb da'vo qilmaganman va ularning kimligini bilmasdim.",
+      "propuesta": "Men hesh qashan meni jaqsı tanıytuǵın, biraq kim ekenin bilmeytuǵın adamdı tanıǵanday bolıp kórinbegenmen."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 176,
+      "original": "Suhbat chog'ida men hech qachon futbol haqida bilaman deb da'vo qilmaganman.",
+      "propuesta": "Men hesh qashan sáwbet waqtında futbol haqqında biletuǵınday bolıp kórinbegenmen."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 184,
+      "original": "Men hesh qashan hayız waqtında seks qılmaǵanman",
+      "propuesta": "Men hesh qashan ózim yamasa jupım hayız kórgen waqıtta seks qılmaǵanman"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 185,
+      "original": "Men hesh qashan ayrılǵannan keyin eksim menen seks qılmaǵanman",
+      "propuesta": "Men hesh qashan ayrılǵannan keyin burınǵı súyiklim menen seks qılmaǵanman"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 186,
+      "original": "Men hesh qashan úy haywanım qarap turǵanda seks qılmaǵanman",
+      "propuesta": "Men hesh qashan úy haywanım sol bólmede bolǵanda seks qılmaǵanman"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 188,
+      "original": "Men hesh qashan tuwısqanım menen seks qılmaǵanman. Qılǵan bolsań, jáne 2 jutım",
+      "propuesta": "Men hesh qashan tuwısqanım menen seks qılmaǵanman. Kishkene qaladan bolsań, jáne 2 jutım"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 209,
+      "original": "Men hech qachon o'zimni bema'ni kuch sarflash uchun pul sarflamaganman.",
+      "propuesta": "Men hesh qashan óte az miynetti únemlew ushın pul jumsamaǵanman."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 213,
+      "original": "Men hech qachon yana ishlashini kutgan narsaga tegmaganman.",
+      "propuesta": "Men hesh qashan qayta islep keter dep bir nárseni jeńil urıp kórmegenmen."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 216,
+      "original": "Men hech qachon oziq-ovqat sumkasini boshqa oziq-ovqat sumkasida saqlamaganman.",
+      "propuesta": "Men hesh qashan bir dúkan paketiniń ishine basqa dúkan paketlerin salıp saqlamaǵanman."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 217,
+      "original": "Men hech qachon bo'sh qutini bir necha oy davomida saqlamaganman, chunki \"bu biror narsa uchun foydali bo'lishi aniq\".",
+      "propuesta": "Men hesh qashan «bir nársege kerek bolar» dep bos qutını aylar boyı saqlamaǵanman."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 218,
+      "original": "Men hech qachon uy hayvonlari bilan gaplashmaganman, go'yo ular mening barcha muammolarimni yaxshi tushungan.",
+      "propuesta": "Men hesh qashan úy haywanım barlıq mashqalamdı tolıq túsinetuǵınday onıń menen sóylespegenmen."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 219,
+      "original": "Birinchisini yuklash uchun men hech qachon 30 ta deyarli bir xil suratga tushmaganman.",
+      "propuesta": "Men hesh qashan bir-birine derlik uqsas 30 súwret túsirip, aqırında birinshisin járiyalamaǵanman."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 224,
+      "original": "Men hesh qashan plyajda nudizm qılmaǵanman",
+      "propuesta": "Men hesh qashan plyajda jalańash bolmaǵanman"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 225,
+      "original": "Men hesh qashan titjob qılmaǵanman yamasa maǵan qılmaǵan",
+      "propuesta": "Men hesh qashan emishekler arasına alıp jınıslıq qanaatlandırmaǵanman yamasa maǵan solay etpegen."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 227,
+      "original": "Men hech qachon bungee jumping bilan shug'ullanmaganman",
+      "propuesta": "Men hesh qashan sozılatuǵın arqanǵa baylanıp biyiklikten sekirmegenmen."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 228,
+      "original": "Men hesh qashan sexting qılmaǵanman",
+      "propuesta": "Men hesh qashan jınıslıq mazmundaǵı xabarlar alıspaǵanman"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 230,
+      "original": "Men hesh qashan surfing qılmaǵanman",
+      "propuesta": "Men hesh qashan tolqın ústinde taqta menen sırǵanamaǵanman"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 231,
+      "original": "Men hesh qashan topless júrmegenmen",
+      "propuesta": "Men hesh qashan belimnen joqarı jalańash júrmegenmen"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 237,
+      "original": "Men hesh qashan úshlik qılmaǵanman",
+      "propuesta": "Men hesh qashan úsh adamlıq seks qılmaǵanman"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 238,
+      "original": "Men hech qachon menga topshirilgan slaydni o'qimasdan taqdimot o'tkazmaganman.",
+      "propuesta": "Men hesh qashan ózime berilgen slaydtı aldın ala oqımay tanıstırıw ótkermegenmen."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 239,
+      "original": "Men hech qachon ovqatni suratga olmaganman va uni olib bo'lgach, allaqachon sovuq edi.",
+      "propuesta": "Men hesh qashan awqattı sonsha uzaq súwretke túsirip, aqırında onı suwıtıp qoymaǵanman."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 240,
+      "original": "Men mashg'ulotdan keyin hech qachon suratga tushmaganman, chunki o'n daqiqa davomida men kuchli bo'lib tuyuldim.",
+      "propuesta": "Men hesh qashan shınıǵıwdan keyin on minutqa kúshli bulshıq etlerim kórinedi dep súwretke túspegenmen."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 245,
+      "original": "Men hesh qashan sabaqqa kayf halda barmaǵanman",
+      "propuesta": "Men hesh qashan esirtki tásirinde sabaqqa barmaǵanman"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 246,
+      "original": "Men hech qachon darsga bormaganman, chunki ular qo'ng'iroq qilishgan.",
+      "propuesta": "Men hesh qashan tek qatnasıw tekseriletuǵını ushın sabaqqa barmaǵanman."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 247,
+      "original": "Men hech qachon protseduraga bormaganman, chunki menda barcha hujjatlar bor edi va menga kerakli qog'oz yetishmayapti.",
+      "propuesta": "Men hesh qashan barlıq hújjetlerim bar dep isenip, mámleketlik mákemege barıp, eń kerek hújjetim jetispey turǵanın bilmegenmen."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 250,
+      "original": "Men hech qachon bilimdan ko'ra iymonga bog'liq holda imtihonga bormaganman.",
+      "propuesta": "Men hesh qashan bilimimnen góri isenimge súyenip imtixanǵa barmaǵanman."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 260,
+      "original": "Men hech qachon uyda biror narsani tuzatishga harakat qilmaganman, men uni yomonlashtirdim va keyin allaqachon shunday bo'lgandek ko'rsatdim.",
+      "propuesta": "Men hesh qashan úyde bir nárseni ońlawǵa urınıp, onı jamanlaw qılıp, keyin aldınnan solay bolǵanday kórsetpegenmen."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 261,
+      "original": "Men hesh qashan arwaq shaqırıwǵa urınbaǵanman. Islegen bolsa, jáne 3 jutım",
+      "propuesta": "Men hesh qashan arwaq shaqırıwǵa urınbaǵanman. Eger nátiyjeli bolǵan bolsa, jáne 3 jutım"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 265,
+      "original": "Men hesh qashan seks waqtında obrazǵa kirip roleplay qılmaǵanman",
+      "propuesta": "Men hesh qashan seks waqtında basqa bir qaharmannıń rolin oynamaǵanman"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 275,
+      "original": "Men hech qachon jamoat transportida hammani indamay hukm qilmaganman.",
+      "propuesta": "Men hesh qashan jámiyetlik transportta hámmeni ishimnen sınamaǵanman."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 276,
+      "original": "Men hesh qashan birewge rimming qılmaǵanman yamasa maǵan qılmaǵan",
+      "propuesta": "Men hesh qashan birewdiń anusın jalamaǵanman yamasa menińkin jalamaǵan."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 278,
+      "original": "Men hech qachon xabarni Internetda ko'rinmaslik uchun ochmasdan o'qimaganman.",
+      "propuesta": "Men hesh qashan internette ekenim kórinbesin dep xabardı ashpay, bildiriwden oqımaǵanman."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 280,
+      "original": "Men hesh qashan birewdi qızǵanıw ushın basqa adam menen flirt qılmaǵanman",
+      "propuesta": "Men hesh qashan birewdi qızǵandırıw ushın basqa adam menen súyisip-jaqınlaspaǵanman"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 281,
+      "original": "Men hesh qashan qatnasta bola turıp basqa adam menen flirt qılmaǵanman",
+      "propuesta": "Men hesh qashan jupım bar bolıp turıp, basqa adam menen súyisip-jaqınlaspaǵanman"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 282,
+      "original": "Men hesh qashan oficianttı ilindirmegenmen",
+      "propuesta": "Men hesh qashan ofitsiant yamasa barmen menen súyisip-jaqınlaspaǵanman"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 286,
+      "original": "Men hesh qashan pre-partyge álleqashan más bolıp kelmegenmen",
+      "propuesta": "Men hesh qashan keshki otırıstan aldınǵı jıynalısqa más bolıp kelmegenmen"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 292,
+      "original": "Men onamning oqlab bo'lmaydigan yoshida tayyorlagan alyuminiy folga bilan o'ralgan sendvichni hech qachon olib kelmaganman.",
+      "propuesta": "Men hesh qashan erjetkenime qaramastan, anam folgaǵa oraǵan sendvishti alıp júrmegenmen."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 298,
+      "original": "Men hech qachon belgilangan muddatdan bir daqiqa oldin ishni topshirmaganman.",
+      "propuesta": "Men hesh qashan jumıstı belgili múddettiń pitiwine bir minut qalǵanda tapsırmaǵanman."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 305,
+      "original": "Men hesh qashan usı «Men hesh qashan» oyınında ótirik aytpaǵanman",
+      "propuesta": "Men hesh qashan «Men hesh qashan» oyınınıń usı raundında ótirik aytpaǵanman"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 306,
+      "original": "Men hesh qashan jumıs intervyusında ótirik aytpaǵanman",
+      "propuesta": "Men hesh qashan jumısqa kiriw ushın sáwbetlesiwde ótirik aytpaǵanman"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 316,
+      "original": "Men hech qachon vaqtga qaramaganman va bir soniyadan keyin yana qarashga majbur bo'ldim.",
+      "propuesta": "Men hesh qashan saatqa qarap, bir sekundtan keyin jáne qarawǵa májbúr bolmaǵanman."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 317,
+      "original": "Men hech qachon bank hisobimga qaramaganman va arizani yopish yaxshiroq deb qaror qildim.",
+      "propuesta": "Men hesh qashan bank esabımdı kórip, qosımshanı jabıw jaqsıraq dep sheshpegenmen."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 320,
+      "original": "Men uni iste'mol qilish hali ham qonuniy yoki yo'qligini aniqlash uchun hech qachon ovqat hidini sezmaganman.",
+      "propuesta": "Men hesh qashan awqattı ele jewge boladı ma dep biliw ushın iyiskemegenmen."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 323,
+      "original": "Kimdir o'zini tanishtirgandan bir necha soniya o'tib ismini unutganim yo'q.",
+      "propuesta": "Men hesh qashan birew ózin tanıstırǵannan birneshe sekund ótkennen keyin atın umıtpaǵanman."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 325,
+      "original": "Men parolni o'zgartirgandan so'ng darhol uni hech qachon unutganim yo'q.",
+      "propuesta": "Men hesh qashan paroldı almastırǵan boyda umıtpaǵanman."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 326,
+      "original": "Men hech qachon biror narsa to'lamaganman va bir necha hafta davomida kimnidir quvishim kerakligini bilib, \"meni hozir o'tkazasan\" demaganman.",
+      "propuesta": "Men hesh qashan bir nárse ushın pul tólep, aptalap aqshamdı sorap júretuǵınımdı bilip turıp «keyin ótkerip bereseń» dep aytpaǵanman."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 330,
+      "original": "I have never taken part in an aura battle",
+      "propuesta": "Men hesh qashan kimniń áseri kúshlirek ekenin anıqlaw ushın aura jarısına qatnaspaǵanman"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 333,
+      "original": "Men hech qachon serial tanlashga uni tomosha qilishdan ko'ra ko'proq vaqt sarflamaganman.",
+      "propuesta": "Men hesh qashan serial tańlawǵa onı kóriwden kóbirek waqıt jumsamaǵanman."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 335,
+      "original": "Men hech qachon chegirma bo'lgani uchun ovqat buyurtma qilmaganman.",
+      "propuesta": "Men hesh qashan tek shegirme bar bolǵanı ushın awqat buyırtpa etpegenmen."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 336,
+      "original": "Men hech qachon salat buyurtma qilmaganman va keyin boshqalardan ovqat o'g'irlamaganman.",
+      "propuesta": "Men hesh qashan salat buyırtpa etip, keyin basqalardıń awqatın urlamaǵanman."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 342,
+      "original": "Men berishi kerak bo'lgan mukammal javob haqida bir necha soatdan keyin hech qachon o'ylamaganman.",
+      "propuesta": "Men hesh qashan birneshe saattan keyin aytıwım kerek bolǵan eń jaqsı juwaptı oylap tappaǵanman."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 344,
+      "original": "Men hesh qashan ómirimdegi eń jaqsı seks eksim menen bolǵan dep oylamaǵanman",
+      "propuesta": "Men hesh qashan ómirimdegi eń jaqsı seks burınǵı súyiklim menen bolǵan dep oylamaǵanman"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 348,
+      "original": "Men hech qachon ikki daqiqadan ortiq audio noqonuniy bo'lishi kerak deb o'ylamaganman.",
+      "propuesta": "Men hesh qashan eki minuttan uzın dawıslı xabarlarǵa nızam menen tıyım salıw kerek dep oylamaǵanman."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 351,
+      "original": "Men hech qachon o'z do'stlarimga qarab \"qanday ahmoqlar\" deb o'ylamaganman.",
+      "propuesta": "Men hesh qashan óz doslarıma qarap «qanday aqmaqlar» dep oylamaǵanman."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 353,
+      "original": "Men hesh qashan kazinoda 150 dollardan kóp utqızbaǵanman",
+      "propuesta": "Men hesh qashan kazinoda 100 dollardan kóp utqızbaǵanman"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 354,
+      "original": "Men hesh qashan jol háreketi qaǵıydasın buzǵanım ushın jiddiy jarıma yamasa jaza almaǵanman",
+      "propuesta": "Men hesh qashan aydawshılıq guwalıǵıma jaza upayların almaǵanman"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 360,
+      "original": "Men hech qachon boshqa mashinaga signal bermaganman.",
+      "propuesta": "Men hesh qashan qáte ózimnen bolǵanda basqa mashınaǵa signal bermegenmen."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 361,
+      "original": "Men hesh qashan volontyorlıq jumıs qılmaǵanman",
+      "propuesta": "Men hesh qashan ıqtıyarlı túrde jámiyetke paydalı jumıs qılmaǵanman"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 362,
+      "original": "Men hesh qashan fisting qılmaǵanman",
+      "propuesta": "Men hesh qashan jınıslıq qatnasta jumırıqtı kirgiziwdi sınap kórmegenmen"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 374,
+      "original": "Boshqa odam yolg'on gapiryaptimi yoki yo'qligini bilish uchun men hech qachon javobini bilgan narsani so'ramaganman.",
+      "propuesta": "Men hesh qashan birew ótirik aytıp atır ma dep biliw ushın juwabın burınnan biletuǵın sorawdı bermegenmen."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 375,
+      "original": "Men hech qachon qarzga pul bermaganman, ehtimol uni boshqa ko'rmayman.",
+      "propuesta": "Men hesh qashan puldı qayta kórmeymen dep oylap turıp qarızǵa pul bermegenmen."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 383,
+      "original": "Men hech qachon sir saqlashga va'da bermaganman va buni \"ishonchli\" odamga aytmaganman.",
+      "propuesta": "Men hesh qashan sırdı saqlawǵa wáde berip, keyin onı isenetuǵın adamıma aytpaǵanman."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 388,
+      "original": "Men hesh qashan uyıqlap atırǵan adamǵa prikol ushın tiyisip ketpegenmen",
+      "propuesta": "Men hesh qashan uyıqlap atırǵan adamǵa házil qılıw ushın tiyismegenmen"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 389,
+      "original": "Men hech qachon biror narsani kuydirmaganman va boshqalarni \"tost qilingan\" deb ishontirishga harakat qildim.",
+      "propuesta": "Men hesh qashan bir nárseni kúydirip alıp, basqalardı «tek qızartqanman» dep isendiriwge urınbaǵanman."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 394,
+      "original": "Men hech qachon mog'orlangan qismini olib tashlamaganman va qolganini yemaganman.",
+      "propuesta": "Men hesh qashan awqattıń kógergen bólegin alıp taslap, qalǵanın jemegenmen."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 397,
+      "original": "Men hesh qashan úshlikten bas tartpaǵanman",
+      "propuesta": "Men hesh qashan úsh adamlıq seksten bas tartpaǵanman"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 401,
+      "original": "Men hesh qashan zasos almaǵanman",
+      "propuesta": "Men hesh qashan súyiwden qalǵan iz almaǵanman"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 404,
+      "original": "Men hech qachon ma'muriyatdan xat olmaganman va uni ochishdan oldin noto'g'ri ish qilganman deb o'ylaganman.",
+      "propuesta": "Men hesh qashan mámleketlik mákemeden xat alıp, onı ashpastan burın qáte is qılıppan dep oylamaǵanman."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 405,
+      "original": "Men hesh qashan birewge súykelgenim ushın tayaq jemegenmen",
+      "propuesta": "Men hesh qashan birewdi ilindiriwge urınǵanım ushın shapalaq jemegenmen"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 406,
+      "original": "Men hech qachon idish yuvish mashinasini boshqa birov \"noto'g'ri\" to'ldirgandan keyin qayta tashkil qilmaganman.",
+      "propuesta": "Men hesh qashan basqa adam ıdıs juwıw mashınasın qáte toltırdı dep, ıdıslardı qayta jaylastırmaǵanman."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 408,
+      "original": "I have never breathed",
+      "propuesta": "Men hesh qashan dem almaǵanman"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 410,
+      "original": "Men hesh qashan social tarmaqqa qoyǵan súwretimdi retush qılmaǵanman",
+      "propuesta": "Men hesh qashan sociallıq tarmaqqa qoymastan burın súwretimdi dúzetpegenmen"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 411,
+      "original": "Mening tanam muzokara qilish endi variant emasligini aniq ko'rsatmaguncha, men hech qachon shifokor/tish shifokoriga borishni kechiktirmaganman.",
+      "propuesta": "Men hesh qashan denem endi shıday almaytuǵının bildirmeyinshe, shıpakerge yamasa tis shıpakerine barıwdı keyinge qaldırmaǵanman."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 412,
+      "original": "Men hesh qashan partnerimniń sońǵı online waqıtın teksermegenmen",
+      "propuesta": "Men hesh qashan jupımnıń internette aqırǵı ret bolǵan waqıtın teksermegenmen"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 413,
+      "original": "Men notanish odamni moliyalashdan qo'rqib, mobil pul o'tkazmasini yuborishdan oldin ismni hech qachon uch marta tekshirmaganman.",
+      "propuesta": "Men hesh qashan tanımaytuǵın adamǵa pul jiberip qoyıwdan qorqıp, telefon arqalı pul ótkeriwden burın alıwshınıń atın úsh ret teksermegenmen."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 414,
+      "original": "Men hech qachon eslatmani ko'rishdan oldin mo'min bo'lmasdan namoz o'qimaganman.",
+      "propuesta": "Men hesh qashan dindar bolmasam da, imtixan bahamdı kóriwden burın dua etpegenmen."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 416,
+      "original": "Men hesh qashan 75 dollardan qımbat nárseni urlamaǵanman",
+      "propuesta": "Men hesh qashan 50 dollardan qımbat nárseni urlamaǵanman"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 430,
+      "original": "Men hech qachon birovga salom bermaganman, bu boshqa birovdir.",
+      "propuesta": "Men hesh qashan birewdi basqa adam dep oylap, oǵan sálem bermegenmen."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 445,
+      "original": "Men hesh qashan seks qılıp atırǵanımda meni baqılamaǵan",
+      "propuesta": "Men seks qılıp atırǵanımda meni hesh qashan baqlamaǵan."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 447,
+      "original": "Men hesh qashan más ekenimdi ata-anama bildirmegenmen",
+      "propuesta": "Ata-anam meni hesh qashan más halda uslap almaǵan."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 449,
+      "original": "Men hesh qashan úyge kayf kelip, sol halımda uslanbaǵanman",
+      "propuesta": "Men hesh qashan esirtki tásirinde úyge kelgenimde uslanbaǵanman"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 450,
+      "original": "Men hesh qashan shegetuǵınımdı ata-anama bildirmegenmen",
+      "propuesta": "Ata-anam meni hesh qashan shegip atırǵanımda uslap almaǵan."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 454,
+      "original": "Men hesh qashan voyeur bolmaǵanman",
+      "propuesta": "Men hesh qashan basqalardı jasırın jalańash yamasa seks waqtında kórip, jınıslıq lázzat almaǵanman"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 455,
+      "original": "Men hech qachon guruhning ovozini o'chirmaganman, chunki uning a'zolari menga chidab bo'lmas tuyulardi.",
+      "propuesta": "Men hesh qashan topar aǵzalarına shıday almaǵanım ushın onıń bildiriwleriniń dawısın óshirmegenmen."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 457,
+      "original": "Men hech qachon elektron qurilmani rasmiy ta'mirlash usuli sifatida puflamaganman.",
+      "propuesta": "Men hesh qashan elektron qurılmanı ońlaw usılı retinde oǵan úrmegenmen."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 459,
+      "original": "Men hesh qashan bul jerdegilerdiń birewin stalk qılmaǵanman",
+      "propuesta": "Men hesh qashan bul jerdegilerdiń birewin internette jasırın baqlamaǵanman"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 461,
+      "original": "Men hesh qashan crushım juwap bersin dep social tarmaqqa ádeyi bir nárse qoymaǵanman",
+      "propuesta": "Men hesh qashan unatqan adamım juwap bersin dep sociallıq tarmaqqa ádeyi bir nárse qoymaǵanman"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 462,
+      "original": "Men hech qachon hikoya yuklamaganman va uni kim ko'rganligini bir necha bor tekshirganman.",
+      "propuesta": "Men hesh qashan qısqa múddetli súwret járiyalap, onı kim kórgenin birneshe ret teksermegenmen."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 463,
+      "original": "Men hesh qashan alkogoldan esimdi joǵaltıp, awırxanaǵa túspegenmen",
+      "propuesta": "Men hesh qashan alkogolden záhárlenbegenmen"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 464,
+      "original": "Men hesh qashan eksimnen qaytıwdı jalınıp soramaǵanman",
+      "propuesta": "Men hesh qashan burınǵı súyiklimnen qaytıwdı jalınıp soramaǵanman"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 465,
+      "original": "Men hech qachon ovqatlanishdan ko'ra hisob-kitobni bo'lishmaganman.",
+      "propuesta": "Men hesh qashan awqat jewden góri esaptı bólistiriwge kóbirek waqıt jumsamaǵanman."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 470,
+      "original": "Men hech qachon brauzerda 50 dan ortiq yorliqlarni ochmaganman.",
+      "propuesta": "Men hesh qashan brauzerde bir waqıtta 50-den kóp bet ashpaǵanman."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 471,
+      "original": "Men hesh qashan 15 sm-den úlken jınıslıq aǵzası bar adam bolmaǵanman yamasa sonday adam menen bolmaǵanman",
+      "propuesta": "Men hesh qashan 15 sm-den uzın penisli bolmaǵanman yamasa sonday adam menen bolmaǵanman"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 478,
+      "original": "Men hesh qashan film kórip atırıp seks penen bánt bolıp, filmni ekinshi ret kóriwge májbúr bolmaǵanman",
+      "propuesta": "Men hesh qashan birinshi ret film kórip atırǵanda seks penen bánt bolıp, filmdi ekinshi ret kóriwge májbúr bolmaǵanman"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 480,
+      "original": "Men hesh qashan pohmel bolmaǵanman",
+      "propuesta": "Men hesh qashan ishkenimnen keyingi kúni bas awırıwınan azaplanbaǵanman"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 490,
+      "original": "Men hesh qashan kayf halda seks qılmaǵanman",
+      "propuesta": "Men hesh qashan esirtki tásirinde seks qılmaǵanman"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 495,
+      "original": "Men hesh qashan marixuanadan álsirep, aǵarıp ketetuǵın «whitey» halına túspegenmen",
+      "propuesta": "Men hesh qashan esirtkiden sonsha más bolıp, ózimdi óte jaman sezbegenmen"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 496,
+      "original": "Men hesh qashan ádetten tıs jerime zasos almaǵanman",
+      "propuesta": "Men hesh qashan denemniń ádetten tıs jerine súyiwden qalǵan iz almaǵanman"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 497,
+      "original": "Men hesh qashan moynımnan basqa jerge zasos almaǵanman",
+      "propuesta": "Men hesh qashan moynımnan basqa jerge súyiwden qalǵan iz almaǵanman"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 499,
+      "original": "Men hesh qashan dosımnıń aǵa-inisi yamasa apa-sińlisine crush bolmaǵanman",
+      "propuesta": "Men hesh qashan dosımnıń aǵa-inisin yamasa apa-sińlisin unatpaǵanman"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 500,
+      "original": "Men hesh qashan muǵallimime crush bolmaǵanman",
+      "propuesta": "Men hesh qashan muǵallimimdi súyip qalmaǵanman"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 501,
+      "original": "Men hesh qashan tek seks ushın ushırasatuǵın dosım bolmaǵan",
+      "propuesta": "Men hesh qashan dosım menen súyispenshilik qatnasısız seks qılmaǵanman"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 502,
+      "original": "Men hesh qashan erekciya bolmay qalıw jaǵdayına túspegenmen",
+      "propuesta": "Men hesh qashan erekciya bolıwın qálegende erekciya bolmay qalǵan jaǵdayǵa túspegenmen"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 503,
+      "original": "Men hesh qashan bul jerdegi birew haqqında ıǵal tús kórmegenmen",
+      "propuesta": "Men hesh qashan bul jerdegi birew haqqında erotik tús kórip, orgazm bolmaǵanman"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 504,
+      "original": "Men hesh qashan júklilikten qorqıp ketetuǵın jaǵdayǵa túspegenmen",
+      "propuesta": "Men hesh qashan ózim yamasa basqa birewdi tosattan júkli etip qoyǵanman dep qorqıp ketpegenmen"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 505,
+      "original": "Hech qachon ismini emas, shovqinidan yaxshi biladigan qo'shnim bo'lmagan.",
+      "propuesta": "Men hesh qashan atınan góri shıǵaratuǵın dawısların jaqsıraq biletuǵın qosnım bolmaǵan."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 507,
+      "original": "Men hech qachon axlatni kim olib tashlashi kerakligi haqida birgalikda yashash uchun bahslashmaganman.",
+      "propuesta": "Men hesh qashan birge jasaytuǵın adamım menen shıǵındını kim shıǵarıwı kerek ekeni haqqında tartıspaǵanman."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 510,
+      "original": "Menda hech qachon ismini ko'rsatishdan uyaladigan pleylistim bo'lmagan.",
+      "propuesta": "Men hesh qashan atın birewge kórsetiwge uyalatuǵın qosıqlar dizimim bolmaǵan."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 516,
+      "original": "Men hesh qashan prikol ushın flirt qılıp, kútilgennen de jaqsı nátiyje almaǵanman",
+      "propuesta": "Men hesh qashan házil ushın birewdi ilindiriwge urınıp, kútilgennen de jaqsı nátiyje almaǵanman"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 522,
+      "original": "Men hesh qashan farttı jasırıw ushın jótelmegenmen",
+      "propuesta": "Men hesh qashan gaz shıǵarǵanımdı jasırıw ushın jótelmegenmen"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 524,
+      "original": "Men hech qachon uy hayvoniga o'zim bilgan odamdan yaxshiroq munosabatda bo'lmaganman.",
+      "propuesta": "Men hesh qashan úy haywanına ózim tanıytuǵın adamnan jaqsıraq qatnas jasamaǵanman."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 527,
+      "original": "Men hesh qashan tanısıw app'ların isletpegenmen",
+      "propuesta": "Men hesh qashan tanısıw ushın mobil qosımshanı isletpegenmen"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 532,
+      "original": "Men hesh qashan kiyim ishine kólem beretuǵın pad salmaǵanman",
+      "propuesta": "Men hesh qashan bir nárse úlkenirek kórinsin dep kiyinim ishine qosımsha material salmaǵanman"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 542,
+      "original": "Men hech qachon eski fotosuratni ishlatmaganman, chunki bugungi kunda u yomonroq bo'lib chiqdi.",
+      "propuesta": "Men hesh qashan jańa súwretlerde jamanıraq kóringenim ushın eski súwretimdi isletpegenmen."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 543,
+      "original": "Men pechni hech qachon ombor sifatida ishlatmaganman.",
+      "propuesta": "Men hesh qashan peshti zat saqlaytuǵın jer retinde isletpegenmen."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 544,
+      "original": "Men hech qachon oyoq kiyimining bog'ichini kun bo'yi qimirlamaslik uchun bahona sifatida ishlatmaganman.",
+      "propuesta": "Men hesh qashan bulshıq etlerimniń awırıwın kún boyı qıymıldamay otırıwǵa baháne etpegenmen."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 547,
+      "original": "Men hech qachon aqlliroq ko'rinish uchun ma'nosi aniq bo'lmagan so'zni ishlatmaganman.",
+      "propuesta": "Men hesh qashan aqıllıraq kóriniw ushın mánisin tolıq bilmegen sózdi isletpegenmen."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 552,
+      "original": "Men hesh qashan ata-anamnıń birewin kayf halda kórmegenmen",
+      "propuesta": "Men hesh qashan ata-anamnıń birewin esirtki tásirinde kórmegenmen"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 554,
+      "original": "Men hech qachon unga o'xshamaydigan narsani an'anaviy taom nomi bilan ataganini ko'rmaganman va bu jinoyat bo'lishi kerak deb o'yladim.",
+      "propuesta": "Men hesh qashan dástúriy taǵam dep atap, biraq oǵan uqsamaǵan nárseni kórip, «bul jınayat bolıwı kerek» dep oylamaǵanman."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 557,
+      "original": "Men hech qachon filmning qisqacha mazmunini ko'rmaganman, chunki uni to'liq ko'rishga dangasa bo'ldim.",
+      "propuesta": "Men hesh qashan filmdi tolıq kóriwge erinip, onıń qısqa mazmunın kórmegenmen."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 562,
+      "original": "Men hesh qashan dosımnıń ústine quspaǵanman yamasa siymegenmen",
+      "propuesta": "Men hesh qashan birewdiń ústine quspaǵanman yamasa siymegenmen"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 564,
+      "original": "Men hesh qashan eksim menen jarasıp qaytpaǵanman",
+      "propuesta": "Men hesh qashan burınǵı súyiklim menen qayta jaraspaǵanman"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 579,
+      "original": "Men hesh qashan bir nárse alıw ushın birewge ádeyi súykelmegenmen",
+      "propuesta": "Men hesh qashan bir nárse alıw ushın birewdi ilindiriwge urınbaǵanman"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 590,
+      "original": "Men hesh qashan eń jaqın dosım menen bir tósekte uyıqlamaǵanman",
+      "propuesta": "Men hesh qashan eń jaqın dosım menen seks qılmaǵanman"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 591,
+      "original": "Men hesh qashan tanımaytuǵın adam menen birge uyıqlamaǵanman",
+      "propuesta": "Men hesh qashan tanımaytuǵın adam menen seks qılmaǵanman"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 592,
+      "original": "Men hesh qashan maǵan oral seks qılıp atırǵanda farttı ishimde uslap turmaǵanman",
+      "propuesta": "Men hesh qashan maǵan oral seks qılıp atırǵanda gaz shıǵarmaw ushın ózimdi uslap turmaǵanman"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 595,
+      "original": "Men hech qachon sport zaliga qatnashmaganman va besh martadan kamroq borganman.",
+      "propuesta": "Men hesh qashan sport zalına jazılıp, bes retten az barmaǵanman."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 617,
+      "original": "Men hesh qashan social tarmaqta jalǵan akkaunt ashpaǵanman",
+      "propuesta": "Men hesh qashan sociallıq tarmaqta jalǵan jeke bet ashpaǵanman"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 635,
+      "original": "Men hesh qashan «bir ret masturbaciya qılıp, uyıqlap qalıw» qılmaǵanman",
+      "propuesta": "Men hesh qashan masturbatsiya qılıp, dárhal uyıqlap qalmaǵanman"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 636,
+      "original": "Men hesh qashan eksim menen sayaxatqa shıqpaǵanman",
+      "propuesta": "Men hesh qashan burınǵı súyiklim menen sayaxatqa shıqpaǵanman"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 658,
+      "original": "Men hesh qashan dosımnıń eksi menen súyisip-jaqınlaspaǵanman yamasa seks qılmaǵanman",
+      "propuesta": "Men hesh qashan dosımnıń burınǵı súyiklisi menen súyisip-jaqınlaspaǵanman yamasa seks qılmaǵanman"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 660,
+      "original": "Men hesh qashan spermamdı prostınyaǵa súrtpegenmen",
+      "propuesta": "Men hesh qashan tósek jaymasındaǵı spermanı tazalamaǵanman"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 665,
+      "original": "Men hesh qashan jansız buyım menen masturbaciya qılmaǵanman",
+      "propuesta": "Men hesh qashan seks ushın arnalmaǵan buyım menen masturbatsiya qılmaǵanman"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 686,
+      "original": "Men hesh qashan tisimi sındırmaǵanman",
+      "propuesta": "Men hesh qashan tisimdi sındırmaǵanman"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 690,
+      "original": "Men hesh qashan eksim menen qaytıwdı oylap kórmegenmen",
+      "propuesta": "Men hesh qashan burınǵı súyiklim menen qayta jarasıwdı jiddiy oylap kórmegenmen"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 691,
+      "original": "Men hesh qashan social tarmaqtaǵı layklar sanınan qáweterlenbegenmen",
+      "propuesta": "Men hesh qashan sociallıq tarmaqtaǵı unatıw belgileriniń sanı ushın qáweterlenbegenmen"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 693,
+      "original": "Men hech qachon liftda qolmaganman.",
+      "propuesta": "Men hesh qashan liftte qamalıp qalmaǵanman."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 700,
+      "original": "Men hesh qashan seks waqtında uzengishemdi jırtıp almaǵanman",
+      "propuesta": "Men hesh qashan seks waqtında penis basınıń astındaǵı júka teri baylamın jırtıp almaǵanman"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 707,
+      "original": "Men hesh qashan eksim menen seks qılmaǵanman",
+      "propuesta": "Men hesh qashan burınǵı súyiklim menen seks qılmaǵanman"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 708,
+      "original": "Men hesh qashan oyın baslanǵannan beri kekirmegenmen de, fart qılmaǵanman da",
+      "propuesta": "Oyın baslanǵannan beri kekirmegenmen de, gaz shıǵarmaǵanman da"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 709,
+      "original": "Men hesh qashan basseynda fart qılmaǵanman",
+      "propuesta": "Men hesh qashan basseynda gaz shıǵarmaǵanman"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 710,
+      "original": "Men hesh qashan tamaq jep atırǵanda fart qılmaǵanman",
+      "propuesta": "Men hesh qashan tamaq jep atırǵanda gaz shıǵarmaǵanman"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 711,
+      "original": "Men hesh qashan shınıǵıp atırǵanda fart qılmaǵanman",
+      "propuesta": "Men hesh qashan shınıǵıp atırǵanda gaz shıǵarmaǵanman"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 712,
+      "original": "Men hesh qashan dawıssız fart qılmaǵanman",
+      "propuesta": "Men hesh qashan dawıssız gaz shıǵarmaǵanman"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 713,
+      "original": "Men hesh qashan fart qılıp, ayıptı birewge awdarmaǵanman",
+      "propuesta": "Men hesh qashan gaz shıǵarıp, ayıptı birewge awdarmaǵanman"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 714,
+      "original": "Men hesh qashan jumıs intervyusına ádeyi seksi kiyim kiymegenmen",
+      "propuesta": "Men hesh qashan jumısqa kiriw ushın sáwbetlesiwge ádeyi seksual kiyim kiymegenmen"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 720,
+      "original": "Men hesh qashan sayaxatlarım menen maqtanıw ushın social tarmaqlardı isletpeymen",
+      "propuesta": "Men hesh qashan sayaxatlarım menen maqtanıw ushın sociallıq tarmaqlardı isletpeymen"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 0,
+      "original": "ana",
+      "propuesta": "pal hárresi"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 1,
+      "original": "erkek",
+      "propuesta": "palto"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 2,
+      "original": "bala",
+      "propuesta": "tik jar"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 3,
+      "original": "balıq",
+      "propuesta": "akkordeon"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 4,
+      "original": "iyt",
+      "propuesta": "aktyor"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 5,
+      "original": "jılan",
+      "propuesta": "akvarel"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 6,
+      "original": "aǵash",
+      "propuesta": "DNK"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 7,
+      "original": "tuqım",
+      "propuesta": "suw"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 8,
+      "original": "tamır",
+      "propuesta": "búrkit"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 9,
+      "original": "teri",
+      "propuesta": "sarǵımsaq"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 10,
+      "original": "qan",
+      "propuesta": "gilem"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 11,
+      "original": "bas",
+      "propuesta": "mobil qosımsha"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 12,
+      "original": "qulaq",
+      "propuesta": "tiyin"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 13,
+      "original": "murın",
+      "propuesta": "arfa"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 14,
+      "original": "tis",
+      "propuesta": "arxitektor"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 15,
+      "original": "qol",
+      "propuesta": "rif"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 16,
+      "original": "qarın",
+      "propuesta": "gúrish"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 17,
+      "original": "moyın",
+      "propuesta": "shań sorǵısh"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 18,
+      "original": "kún",
+      "propuesta": "kosmonavt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 19,
+      "original": "bult",
+      "propuesta": "astronom"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 20,
+      "original": "úlken alma",
+      "propuesta": "jeńil atletika"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 21,
+      "original": "jańa alma",
+      "propuesta": "atom"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 22,
+      "original": "aq alma",
+      "propuesta": "qulaqshın"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 23,
+      "original": "jaqsı alma",
+      "propuesta": "avtobus"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 24,
+      "original": "bul alma",
+      "propuesta": "túyequs"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 25,
+      "original": "úlken altın",
+      "propuesta": "samolyot"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 26,
+      "original": "jańa altın",
+      "propuesta": "bakteriya"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 27,
+      "original": "aq altın",
+      "propuesta": "qoltıq"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 28,
+      "original": "jaqsı altın",
+      "propuesta": "biyshi"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 29,
+      "original": "bul altın",
+      "propuesta": "balet"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 30,
+      "original": "úlken ayaq",
+      "propuesta": "qol tobı"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 31,
+      "original": "jańa ayaq",
+      "propuesta": "qayıq"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 32,
+      "original": "aq ayaq",
+      "propuesta": "baraban"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 33,
+      "original": "jaqsı ayaq",
+      "propuesta": "akkumulyator"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 34,
+      "original": "bul ayaq",
+      "propuesta": "beysbol"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 35,
+      "original": "úlken barmaq",
+      "propuesta": "kitapxana"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 36,
+      "original": "jańa barmaq",
+      "propuesta": "velosiped"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 37,
+      "original": "aq barmaq",
+      "propuesta": "órt óshiriwshi"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 38,
+      "original": "jaqsı barmaq",
+      "propuesta": "toǵay"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 39,
+      "original": "bul barmaq",
+      "propuesta": "etik"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 40,
+      "original": "úlken bas",
+      "propuesta": "boks"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 41,
+      "original": "jańa bas",
+      "propuesta": "sharf"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 42,
+      "original": "aq bas",
+      "propuesta": "at"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 43,
+      "original": "jaqsı bas",
+      "propuesta": "kaktus"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 44,
+      "original": "bul bas",
+      "propuesta": "kofe"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 45,
+      "original": "úlken bet",
+      "propuesta": "paypaq"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 46,
+      "original": "jańa bet",
+      "propuesta": "tósek"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 47,
+      "original": "aq bet",
+      "propuesta": "xameleon"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 48,
+      "original": "jaqsı bet",
+      "propuesta": "fotoapparat"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 49,
+      "original": "bul bet",
+      "propuesta": "júk mashınası"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 50,
+      "original": "úlken bult",
+      "propuesta": "futbolka"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 51,
+      "original": "jańa bult",
+      "propuesta": "krab"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 52,
+      "original": "aq bult",
+      "propuesta": "kenguru"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 53,
+      "original": "jaqsı bult",
+      "propuesta": "kanoe"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 54,
+      "original": "bul bult",
+      "propuesta": "kapuchino"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 55,
+      "original": "úlken eshek",
+      "propuesta": "shilli qurt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 56,
+      "original": "jańa eshek",
+      "propuesta": "aǵash ustası"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 57,
+      "original": "aq eshek",
+      "propuesta": "sarqırama"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 58,
+      "original": "jaqsı eshek",
+      "propuesta": "qala qorǵanı"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 59,
+      "original": "bul eshek",
+      "propuesta": "shokolad"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 60,
+      "original": "úlken gesirtke",
+      "propuesta": "ıssı shokolad"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 61,
+      "original": "jańa gesirtke",
+      "propuesta": "jawınlıq"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 62,
+      "original": "aq gesirtke",
+      "propuesta": "velosiped jarısı"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 63,
+      "original": "jaqsı gesirtke",
+      "propuesta": "kiyik"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 64,
+      "original": "bul gesirtke",
+      "propuesta": "kino"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 65,
+      "original": "úlken haywan",
+      "propuesta": "belbew"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 66,
+      "original": "jańa haywan",
+      "propuesta": "sabaq"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 67,
+      "original": "aq haywan",
+      "propuesta": "mashına"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 68,
+      "original": "jaqsı haywan",
+      "propuesta": "aspaz"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 69,
+      "original": "bul haywan",
+      "propuesta": "kokos"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 70,
+      "original": "úlken iyne",
+      "propuesta": "raketa"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 71,
+      "original": "jańa iyne",
+      "propuesta": "jumsaq tósenish"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 72,
+      "original": "aq iyne",
+      "propuesta": "kola"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 73,
+      "original": "jaqsı iyne",
+      "propuesta": "mektep"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 74,
+      "original": "bul iyne",
+      "propuesta": "komiks"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 75,
+      "original": "úlken iyt",
+      "propuesta": "tartpalı shkaf"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 76,
+      "original": "jańa iyt",
+      "propuesta": "tsirkul"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 77,
+      "original": "aq iyt",
+      "propuesta": "kontsert"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 78,
+      "original": "jaqsı iyt",
+      "propuesta": "oyın konsolı"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 79,
+      "original": "bul iyt",
+      "propuesta": "parol"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 80,
+      "original": "úlken jawın",
+      "propuesta": "elektron xat"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 81,
+      "original": "jańa jawın",
+      "propuesta": "perde"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 82,
+      "original": "aq jawın",
+      "propuesta": "kotlet"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 83,
+      "original": "jaqsı jawın",
+      "propuesta": "dápter"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 84,
+      "original": "bul jawın",
+      "propuesta": "qasıq"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 85,
+      "original": "úlken juldız",
+      "propuesta": "úńgir"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 86,
+      "original": "jańa juldız",
+      "propuesta": "tuwılǵan kún"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 87,
+      "original": "aq juldız",
+      "propuesta": "delfin"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 88,
+      "original": "jaqsı juldız",
+      "propuesta": "tis shıpakeri"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 89,
+      "original": "bul juldız",
+      "propuesta": "shól"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 90,
+      "original": "úlken kendir",
+      "propuesta": "xoshlasıw"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 91,
+      "original": "jańa kendir",
+      "propuesta": "sózlik"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 92,
+      "original": "aq kendir",
+      "propuesta": "diplom"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 93,
+      "original": "jaqsı kendir",
+      "propuesta": "ponchik"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 94,
+      "original": "bul kendir",
+      "propuesta": "aydahar"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 95,
+      "original": "úlken kitap",
+      "propuesta": "dron"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 96,
+      "original": "jańa kitap",
+      "propuesta": "dush"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 97,
+      "original": "aq kitap",
+      "propuesta": "qum tóbe"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 98,
+      "original": "jaqsı kitap",
+      "propuesta": "kún tutılıwı"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 99,
+      "original": "bul kitap",
+      "propuesta": "pil"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 100,
+      "original": "úlken kól",
+      "propuesta": "salat"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 101,
+      "original": "jańa kól",
+      "propuesta": "tawǵa shıǵıw"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 102,
+      "original": "aq kól",
+      "propuesta": "shayan"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 103,
+      "original": "jaqsı kól",
+      "propuesta": "jazıw stolı"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 104,
+      "original": "bul kól",
+      "propuesta": "qılıshlasıw"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 105,
+      "original": "úlken kóz",
+      "propuesta": "spagetti"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 106,
+      "original": "jańa kóz",
+      "propuesta": "ayna"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 107,
+      "original": "aq kóz",
+      "propuesta": "shańǵı"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 108,
+      "original": "jaqsı kóz",
+      "propuesta": "temir jol vokzalı"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 109,
+      "original": "bul kóz",
+      "propuesta": "stadion"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 110,
+      "original": "úlken kún",
+      "propuesta": "kitap tekshesi"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 111,
+      "original": "jańa kún",
+      "propuesta": "imtixan"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 112,
+      "original": "aq kún",
+      "propuesta": "arwaq"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 113,
+      "original": "jaqsı kún",
+      "propuesta": "dárıxana"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 114,
+      "original": "bul kún",
+      "propuesta": "jarmarka"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 115,
+      "original": "úlken maqala",
+      "propuesta": "flamingo"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 116,
+      "original": "jańa maqala",
+      "propuesta": "puding"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 117,
+      "original": "aq maqala",
+      "propuesta": "fleyta"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 118,
+      "original": "jaqsı maqala",
+      "propuesta": "fotografiya"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 119,
+      "original": "bul maqala",
+      "propuesta": "fotograf"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 120,
+      "original": "úlken murın",
+      "propuesta": "asxana rakovinası"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 121,
+      "original": "jańa murın",
+      "propuesta": "qulpinay"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 122,
+      "original": "aq murın",
+      "propuesta": "jerlew"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 123,
+      "original": "jaqsı murın",
+      "propuesta": "furgon"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 124,
+      "original": "bul murın",
+      "propuesta": "futbol"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 125,
+      "original": "úlken muz",
+      "propuesta": "pechenye"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 126,
+      "original": "jańa muz",
+      "propuesta": "tawıq"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 127,
+      "original": "aq muz",
+      "propuesta": "krevetka"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 128,
+      "original": "jaqsı muz",
+      "propuesta": "pıshıq"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 129,
+      "original": "bul muz",
+      "propuesta": "pomidor sorpası"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 130,
+      "original": "úlken okean",
+      "propuesta": "sport zalı"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 131,
+      "original": "jańa okean",
+      "propuesta": "muzlıq"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 132,
+      "original": "aq okean",
+      "propuesta": "oqıwdı pitiriw"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 133,
+      "original": "jaqsı okean",
+      "propuesta": "muzlı shire"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 134,
+      "original": "bul okean",
+      "propuesta": "burshaq jawın"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 135,
+      "original": "úlken oq",
+      "propuesta": "suw kranı"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 136,
+      "original": "jańa oq",
+      "propuesta": "shırıldawıq"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 137,
+      "original": "aq oq",
+      "propuesta": "qolǵap"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 138,
+      "original": "jaqsı oq",
+      "propuesta": "gitara"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 139,
+      "original": "bul oq",
+      "propuesta": "gamburger"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 140,
+      "original": "úlken ot",
+      "propuesta": "balmuzdaq"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 141,
+      "original": "jańa ot",
+      "propuesta": "begemot"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 142,
+      "original": "aq ot",
+      "propuesta": "xokkey"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 143,
+      "original": "jaqsı ot",
+      "propuesta": "qumırsqa"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 144,
+      "original": "bul ot",
+      "propuesta": "pech"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 145,
+      "original": "úlken pil",
+      "propuesta": "awırıwxana"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 146,
+      "original": "jańa pil",
+      "propuesta": "miymanxana"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 147,
+      "original": "aq pil",
+      "propuesta": "magnit"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 148,
+      "original": "jaqsı pil",
+      "propuesta": "printer"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 149,
+      "original": "bul pil",
+      "propuesta": "shóp shayı"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 150,
+      "original": "úlken planeta",
+      "propuesta": "ataw"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 151,
+      "original": "jańa planeta",
+      "propuesta": "jabayı dońız"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 152,
+      "original": "aq planeta",
+      "propuesta": "vetçina"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 153,
+      "original": "jaqsı planeta",
+      "propuesta": "baǵman"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 154,
+      "original": "bul planeta",
+      "propuesta": "jiraf"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 155,
+      "original": "úlken pomidor",
+      "propuesta": "dzyudo"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 156,
+      "original": "jańa pomidor",
+      "propuesta": "sudya"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 157,
+      "original": "aq pomidor",
+      "propuesta": "kivi"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 158,
+      "original": "jaqsı pomidor",
+      "propuesta": "laboratoriya"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 159,
+      "original": "bul pomidor",
+      "propuesta": "lampa"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 160,
+      "original": "úlken pıshaq",
+      "propuesta": "qálem"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 161,
+      "original": "jańa pıshaq",
+      "propuesta": "kir juwıw mashınası"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 162,
+      "original": "aq pıshaq",
+      "propuesta": "sút"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 163,
+      "original": "jaqsı pıshaq",
+      "propuesta": "arıslan"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 164,
+      "original": "bul pıshaq",
+      "propuesta": "kitap"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 165,
+      "original": "úlken qan",
+      "propuesta": "qoyan"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 166,
+      "original": "jańa qan",
+      "propuesta": "limon"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 167,
+      "original": "aq qan",
+      "propuesta": "limonad"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 168,
+      "original": "jaqsı qan",
+      "propuesta": "jawın"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 169,
+      "original": "bul qan",
+      "propuesta": "totıqus"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 170,
+      "original": "úlken qant",
+      "propuesta": "jarıq beretuǵın qońız"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 171,
+      "original": "jańa qant",
+      "propuesta": "ay"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 172,
+      "original": "aq qant",
+      "propuesta": "alma"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 173,
+      "original": "jaqsı qant",
+      "propuesta": "karta"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 174,
+      "original": "bul qant",
+      "propuesta": "gúbelek"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 175,
+      "original": "úlken qar",
+      "propuesta": "shıpaker"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 176,
+      "original": "jańa qar",
+      "propuesta": "meduza"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 177,
+      "original": "aq qar",
+      "propuesta": "midiya"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 178,
+      "original": "jaqsı qar",
+      "propuesta": "qawın"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 179,
+      "original": "bul qar",
+      "propuesta": "fleshka"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 180,
+      "original": "úlken qasıq",
+      "propuesta": "bazar"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 181,
+      "original": "jańa qasıq",
+      "propuesta": "mikrofon"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 182,
+      "original": "aq qasıq",
+      "propuesta": "mikroskop"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 183,
+      "original": "jaqsı qasıq",
+      "propuesta": "pal"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 184,
+      "original": "bul qasıq",
+      "propuesta": "ryukzak"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 185,
+      "original": "úlken qol",
+      "propuesta": "mokko"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 186,
+      "original": "jańa qol",
+      "propuesta": "skeytbord"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 187,
+      "original": "aq qol",
+      "propuesta": "taw"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 188,
+      "original": "jaqsı qol",
+      "propuesta": "masa"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 189,
+      "original": "bul qol",
+      "propuesta": "telefon"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 190,
+      "original": "úlken qulaq",
+      "propuesta": "yarqanat"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 191,
+      "original": "jańa qulaq",
+      "propuesta": "muzey"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 192,
+      "original": "aq qulaq",
+      "propuesta": "apelsin"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 193,
+      "original": "jaqsı qulaq",
+      "propuesta": "júziw"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 194,
+      "original": "bul qulaq",
+      "propuesta": "kosmos kemesi"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 195,
+      "original": "úlken qum",
+      "propuesta": "Rojdestvo"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 196,
+      "original": "jańa qum",
+      "propuesta": "muzlatqısh"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 197,
+      "original": "aq qum",
+      "propuesta": "tuman"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 198,
+      "original": "jaqsı qum",
+      "propuesta": "qar"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 199,
+      "original": "bul qum",
+      "propuesta": "okean"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 200,
+      "original": "úlken qurt",
+      "propuesta": "opera"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 201,
+      "original": "jańa qurt",
+      "propuesta": "kompyuter"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 202,
+      "original": "aq qurt",
+      "propuesta": "qara ayıw"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 203,
+      "original": "jaqsı qurt",
+      "propuesta": "palaw"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 204,
+      "original": "bul qurt",
+      "propuesta": "qurma palması"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 205,
+      "original": "úlken qus",
+      "propuesta": "nan"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 206,
+      "original": "jańa qus",
+      "propuesta": "nanbayxana"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 207,
+      "original": "aq qus",
+      "propuesta": "nanbay"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 208,
+      "original": "jaqsı qus",
+      "propuesta": "panda"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 209,
+      "original": "bul qus",
+      "propuesta": "proyektor ekranı"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 210,
+      "original": "úlken qıyar",
+      "propuesta": "shim"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 211,
+      "original": "jańa qıyar",
+      "propuesta": "batpaq"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 212,
+      "original": "aq qıyar",
+      "propuesta": "park"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 213,
+      "original": "jaqsı qıyar",
+      "propuesta": "kartoshka"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 214,
+      "original": "bul qıyar",
+      "propuesta": "sırǵa"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 215,
+      "original": "úlken sabın",
+      "propuesta": "qıyar"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 216,
+      "original": "jańa sabın",
+      "propuesta": "jurnalist"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 217,
+      "original": "aq sabın",
+      "propuesta": "iyt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 218,
+      "original": "jaqsı sabın",
+      "propuesta": "kloun balıq"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 219,
+      "original": "bul sabın",
+      "propuesta": "pianino"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 220,
+      "original": "úlken samal",
+      "propuesta": "pingvin"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 221,
+      "original": "jańa samal",
+      "propuesta": "qaraǵay"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 222,
+      "original": "aq samal",
+      "propuesta": "súwretshi"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 223,
+      "original": "jaqsı samal",
+      "propuesta": "teńiz qaraqshısı"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 224,
+      "original": "bul samal",
+      "propuesta": "taxta"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 225,
+      "original": "úlken saqal",
+      "propuesta": "pitsa"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 226,
+      "original": "jańa saqal",
+      "propuesta": "planeta"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 227,
+      "original": "aq saqal",
+      "propuesta": "banan"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 228,
+      "original": "jaqsı saqal",
+      "propuesta": "plyaj"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 229,
+      "original": "bul saqal",
+      "propuesta": "maydan"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 230,
+      "original": "úlken saray",
+      "propuesta": "policiya xızmetkeri"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 231,
+      "original": "jańa saray",
+      "propuesta": "otlaq"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 232,
+      "original": "aq saray",
+      "propuesta": "muǵallim"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 233,
+      "original": "jaqsı saray",
+      "propuesta": "esik"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 234,
+      "original": "bul saray",
+      "propuesta": "port"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 235,
+      "original": "úlken sarımsaq",
+      "propuesta": "búrge"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 236,
+      "original": "jańa sarımsaq",
+      "propuesta": "segizayaq"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 237,
+      "original": "aq sarımsaq",
+      "propuesta": "bilezik"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 238,
+      "original": "jaqsı sarımsaq",
+      "propuesta": "pishlaq"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 239,
+      "original": "bul sarımsaq",
+      "propuesta": "tamır"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 240,
+      "original": "úlken sham",
+      "propuesta": "tıshqan"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 241,
+      "original": "jańa sham",
+      "propuesta": "sabaq aralıǵı"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 242,
+      "original": "aq sham",
+      "propuesta": "sızǵısh"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 243,
+      "original": "jaqsı sham",
+      "propuesta": "saat"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 244,
+      "original": "bul sham",
+      "propuesta": "restoran"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 245,
+      "original": "úlken suw",
+      "propuesta": "portret"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 246,
+      "original": "jańa suw",
+      "propuesta": "patsha"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 247,
+      "original": "aq suw",
+      "propuesta": "dárya"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 248,
+      "original": "jaqsı suw",
+      "propuesta": "eman"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 249,
+      "original": "bul suw",
+      "propuesta": "robot"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 250,
+      "original": "úlken sıyır",
+      "propuesta": "raushan"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 251,
+      "original": "jańa sıyır",
+      "propuesta": "flomaster"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 252,
+      "original": "aq sıyır",
+      "propuesta": "router"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 253,
+      "original": "jaqsı sıyır",
+      "propuesta": "regbi"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 254,
+      "original": "bul sıyır",
+      "propuesta": "jayma"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 255,
+      "original": "úlken tamshı",
+      "propuesta": "kolbasa"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 256,
+      "original": "jańa tamshı",
+      "propuesta": "losos"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 257,
+      "original": "aq tamshı",
+      "propuesta": "sardina"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 258,
+      "original": "jaqsı tamshı",
+      "propuesta": "taba"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 259,
+      "original": "bul tamshı",
+      "propuesta": "tuqım"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 260,
+      "original": "úlken taw",
+      "propuesta": "divan"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 261,
+      "original": "jańa taw",
+      "propuesta": "qalpaq"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 262,
+      "original": "aq taw",
+      "propuesta": "sorpa"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 263,
+      "original": "jaqsı taw",
+      "propuesta": "suw astı kemesi"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 264,
+      "original": "bul taw",
+      "propuesta": "superqaharman"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 265,
+      "original": "úlken temir",
+      "propuesta": "serfing"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 266,
+      "original": "jańa temir",
+      "propuesta": "sushi"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 267,
+      "original": "aq temir",
+      "propuesta": "taburetka"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 268,
+      "original": "jaqsı temir",
+      "propuesta": "tako"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 269,
+      "original": "bul temir",
+      "propuesta": "tort"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 270,
+      "original": "úlken terek",
+      "propuesta": "taksi"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 271,
+      "original": "jańa terek",
+      "propuesta": "aspa jol"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 272,
+      "original": "aq terek",
+      "propuesta": "kir arqanı"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 273,
+      "original": "jaqsı terek",
+      "propuesta": "tennis"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 274,
+      "original": "bul terek",
+      "propuesta": "termometr"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 275,
+      "original": "úlken teri",
+      "propuesta": "ǵáziyne"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 276,
+      "original": "jańa teri",
+      "propuesta": "akula"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 277,
+      "original": "aq teri",
+      "propuesta": "pomidor"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 278,
+      "original": "jaqsı teri",
+      "propuesta": "tonik"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 279,
+      "original": "bul teri",
+      "propuesta": "omlet"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 280,
+      "original": "úlken teńiz",
+      "propuesta": "tasbaqa"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 281,
+      "original": "jańa teńiz",
+      "propuesta": "traktor"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 282,
+      "original": "aq teńiz",
+      "propuesta": "bede"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 283,
+      "original": "jaqsı teńiz",
+      "propuesta": "poyezd"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 284,
+      "original": "bul teńiz",
+      "propuesta": "truba"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 285,
+      "original": "úlken til",
+      "propuesta": "júzim"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 286,
+      "original": "jańa til",
+      "propuesta": "sıyır"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 287,
+      "original": "aq til",
+      "propuesta": "jelkenli qayıq"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 288,
+      "original": "jaqsı til",
+      "propuesta": "tereze"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 289,
+      "original": "bul til",
+      "propuesta": "kóylek"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 290,
+      "original": "úlken tırnaq",
+      "propuesta": "veterinar"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 291,
+      "original": "jańa tırnaq",
+      "propuesta": "videooyın"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 292,
+      "original": "aq tırnaq",
+      "propuesta": "skripka"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 293,
+      "original": "jaqsı tırnaq",
+      "propuesta": "vulkan"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 294,
+      "original": "bul tırnaq",
+      "propuesta": "geshir"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 295,
+      "original": "úlken vertolyot",
+      "propuesta": "tufli"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 296,
+      "original": "jańa vertolyot",
+      "propuesta": "haywanat baǵı"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 297,
+      "original": "aq vertolyot",
+      "propuesta": "túlki"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 298,
+      "original": "jaqsı vertolyot",
+      "propuesta": "sabo"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 299,
+      "original": "bul vertolyot",
+      "propuesta": "shire"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 0,
+      "original": "ata",
+      "propuesta": "jabayı hárre"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 1,
+      "original": "hayal",
+      "propuesta": "kurtka"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 2,
+      "original": "kisi",
+      "propuesta": "say"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 3,
+      "original": "qus",
+      "propuesta": "awız garmoshkası"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 4,
+      "original": "eshek",
+      "propuesta": "qosıqshı"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 5,
+      "original": "qurt",
+      "propuesta": "maylı boyaw"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 6,
+      "original": "gúl",
+      "propuesta": "xromosoma"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 7,
+      "original": "japıraq",
+      "propuesta": "gazlı suw"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 8,
+      "original": "qabıq",
+      "propuesta": "lashın"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 9,
+      "original": "súyek",
+      "propuesta": "piyaz"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 10,
+      "original": "júrek",
+      "propuesta": "tósenish"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 11,
+      "original": "ayaq",
+      "propuesta": "veb-sayt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 12,
+      "original": "kóz",
+      "propuesta": "xomyak"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 13,
+      "original": "awız",
+      "propuesta": "lira"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 14,
+      "original": "til",
+      "propuesta": "injener"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 15,
+      "original": "tırnaq",
+      "propuesta": "marjan"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 16,
+      "original": "ishek",
+      "propuesta": "makaron"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 17,
+      "original": "arqa",
+      "propuesta": "sıpırǵı"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 18,
+      "original": "ay",
+      "propuesta": "ushıwshı"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 19,
+      "original": "jawın",
+      "propuesta": "meteorolog"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 20,
+      "original": "kishkene alma",
+      "propuesta": "marafon"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 21,
+      "original": "eski alma",
+      "propuesta": "molekula"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 22,
+      "original": "qara alma",
+      "propuesta": "dawıs kolonkası"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 23,
+      "original": "jaman alma",
+      "propuesta": "tramvay"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 24,
+      "original": "sol alma",
+      "propuesta": "emu"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 25,
+      "original": "kishkene altın",
+      "propuesta": "vertolyot"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 26,
+      "original": "eski altın",
+      "propuesta": "virus"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 27,
+      "original": "qara altın",
+      "propuesta": "kórfez"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 28,
+      "original": "jaman altın",
+      "propuesta": "gimnast"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 29,
+      "original": "sol altın",
+      "propuesta": "zamanaǵóy biy"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 30,
+      "original": "kishkene ayaq",
+      "propuesta": "voleybol"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 31,
+      "original": "eski ayaq",
+      "propuesta": "yaxta"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 32,
+      "original": "qara ayaq",
+      "propuesta": "saz urǵısh"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 33,
+      "original": "jaman ayaq",
+      "propuesta": "batareyka"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 34,
+      "original": "sol ayaq",
+      "propuesta": "kriket"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 35,
+      "original": "kishkene barmaq",
+      "propuesta": "kitap dúkanı"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 36,
+      "original": "eski barmaq",
+      "propuesta": "samokat"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 37,
+      "original": "qara barmaq",
+      "propuesta": "qutqarıwshı"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 38,
+      "original": "jaman barmaq",
+      "propuesta": "tropikalıq toǵay"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 39,
+      "original": "sol barmaq",
+      "propuesta": "qısqa etik"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 40,
+      "original": "kishkene bas",
+      "propuesta": "karate"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 41,
+      "original": "eski bas",
+      "propuesta": "galstuk"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 42,
+      "original": "qara bas",
+      "propuesta": "eshek"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 43,
+      "original": "jaman bas",
+      "propuesta": "aloe"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 44,
+      "original": "sol bas",
+      "propuesta": "shay"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 45,
+      "original": "kishkene bet",
+      "propuesta": "shulıq"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 46,
+      "original": "eski bet",
+      "propuesta": "asılma tósek"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 47,
+      "original": "qara bet",
+      "propuesta": "iguana"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 48,
+      "original": "jaman bet",
+      "propuesta": "binokl"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 49,
+      "original": "sol bet",
+      "propuesta": "tirkemeli júk mashınası"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 50,
+      "original": "kishkene bult",
+      "propuesta": "polo kóylegi"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 51,
+      "original": "eski bult",
+      "propuesta": "omar"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 52,
+      "original": "qara bult",
+      "propuesta": "koala"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 53,
+      "original": "jaman bult",
+      "propuesta": "kayak"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 54,
+      "original": "sol bult",
+      "propuesta": "latte"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 55,
+      "original": "kishkene eshek",
+      "propuesta": "qabıqsız shilli qurt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 56,
+      "original": "eski eshek",
+      "propuesta": "mebel ustası"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 57,
+      "original": "qara eshek",
+      "propuesta": "bulaq"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 58,
+      "original": "jaman eshek",
+      "propuesta": "saray"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 59,
+      "original": "sol eshek",
+      "propuesta": "konfet"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 60,
+      "original": "kishkene gesirtke",
+      "propuesta": "kakao"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 61,
+      "original": "eski gesirtke",
+      "propuesta": "qol shatırı"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 62,
+      "original": "qara gesirtke",
+      "propuesta": "triatlon"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 63,
+      "original": "jaman gesirtke",
+      "propuesta": "arqa buǵısı"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 64,
+      "original": "sol gesirtke",
+      "propuesta": "teatr"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 65,
+      "original": "kishkene haywan",
+      "propuesta": "aspa belbew"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 66,
+      "original": "eski haywan",
+      "propuesta": "seminar"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 67,
+      "original": "qara haywan",
+      "propuesta": "mototsikl"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 68,
+      "original": "jaman haywan",
+      "propuesta": "ofitsiant"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 69,
+      "original": "sol haywan",
+      "propuesta": "avokado"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 70,
+      "original": "kishkene iyne",
+      "propuesta": "kosmos zondı"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 71,
+      "original": "eski iyne",
+      "propuesta": "jastıq"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 72,
+      "original": "qara iyne",
+      "propuesta": "limon gazlı ishimligi"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 73,
+      "original": "jaman iyne",
+      "propuesta": "universitet"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 74,
+      "original": "sol iyne",
+      "propuesta": "súwretli roman"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 75,
+      "original": "kishkene iyt",
+      "propuesta": "tósek janındaǵı stol"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 76,
+      "original": "eski iyt",
+      "propuesta": "úshmúyeshli sızǵısh"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 77,
+      "original": "qara iyt",
+      "propuesta": "festival"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 78,
+      "original": "jaman iyt",
+      "propuesta": "oyın pulti"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 79,
+      "original": "sol iyt",
+      "propuesta": "PIN kod"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 80,
+      "original": "kishkene jawın",
+      "propuesta": "xabar"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 81,
+      "original": "eski jawın",
+      "propuesta": "jalyuzi"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 82,
+      "original": "qara jawın",
+      "propuesta": "bálish"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 83,
+      "original": "jaman jawın",
+      "propuesta": "kúndelik"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 84,
+      "original": "sol jawın",
+      "propuesta": "shánishqi"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 85,
+      "original": "kishkene juldız",
+      "propuesta": "tas úńgiri"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 86,
+      "original": "eski juldız",
+      "propuesta": "toy"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 87,
+      "original": "qara juldız",
+      "propuesta": "kit"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 88,
+      "original": "jaman juldız",
+      "propuesta": "ortodont"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 89,
+      "original": "sol juldız",
+      "propuesta": "savanna"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 90,
+      "original": "kishkene kendir",
+      "propuesta": "sálemlesiw"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 91,
+      "original": "eski kendir",
+      "propuesta": "entsiklopediya"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 92,
+      "original": "qara kendir",
+      "propuesta": "sertifikat"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 93,
+      "original": "jaman kendir",
+      "propuesta": "churros"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 94,
+      "original": "sol kendir",
+      "propuesta": "dinozavr"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 95,
+      "original": "kishkene kitap",
+      "propuesta": "robot shań sorǵısh"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 96,
+      "original": "eski kitap",
+      "propuesta": "vanna"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 97,
+      "original": "qara kitap",
+      "propuesta": "oazis"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 98,
+      "original": "jaman kitap",
+      "propuesta": "arqa polyus jarıǵı"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 99,
+      "original": "sol kitap",
+      "propuesta": "múyiztumsıq"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 100,
+      "original": "kishkene kól",
+      "propuesta": "pisirilgen kókónis"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 101,
+      "original": "eski kól",
+      "propuesta": "piyada seyil"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 102,
+      "original": "qara kól",
+      "propuesta": "órmekshi"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 103,
+      "original": "jaman kól",
+      "propuesta": "awqatlanıw stolı"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 104,
+      "original": "sol kól",
+      "propuesta": "oq-jay atıw"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 105,
+      "original": "kishkene kóz",
+      "propuesta": "kespe"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 106,
+      "original": "eski kóz",
+      "propuesta": "shiyshe"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 107,
+      "original": "qara kóz",
+      "propuesta": "snoubord"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 108,
+      "original": "jaman kóz",
+      "propuesta": "aeroport"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 109,
+      "original": "sol kóz",
+      "propuesta": "arena"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 110,
+      "original": "kishkene kún",
+      "propuesta": "kiyim shkafı"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 111,
+      "original": "eski kún",
+      "propuesta": "úy tapsırması"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 112,
+      "original": "qara kún",
+      "propuesta": "zombi"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 113,
+      "original": "jaman kún",
+      "propuesta": "dárı-dármaq dúkanı"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 114,
+      "original": "sol kún",
+      "propuesta": "kóshe bazarı"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 115,
+      "original": "kishkene maqala",
+      "propuesta": "qutan"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 116,
+      "original": "eski maqala",
+      "propuesta": "qaymaq kremi"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 117,
+      "original": "qara maqala",
+      "propuesta": "klarnet"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 118,
+      "original": "jaman maqala",
+      "propuesta": "illyustratsiya"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 119,
+      "original": "sol maqala",
+      "propuesta": "operator"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 120,
+      "original": "kishkene murın",
+      "propuesta": "juwınıw rakovinası"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 121,
+      "original": "eski murın",
+      "propuesta": "malina"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 122,
+      "original": "qara murın",
+      "propuesta": "janaza"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 123,
+      "original": "jaman murın",
+      "propuesta": "pikap"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 124,
+      "original": "sol murın",
+      "propuesta": "basketbol"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 125,
+      "original": "kishkene muz",
+      "propuesta": "keks"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 126,
+      "original": "eski muz",
+      "propuesta": "úyrek"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 127,
+      "original": "qara muz",
+      "propuesta": "suw shayanı"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 128,
+      "original": "jaman muz",
+      "propuesta": "jolbarıs"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 129,
+      "original": "sol muz",
+      "propuesta": "asqabaq sorpası"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 130,
+      "original": "kishkene okean",
+      "propuesta": "sport orayı"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 131,
+      "original": "eski okean",
+      "propuesta": "aysberg"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 132,
+      "original": "qara okean",
+      "propuesta": "sıylıqlaw máresimi"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 133,
+      "original": "jaman okean",
+      "propuesta": "muzlı shay"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 134,
+      "original": "sol okean",
+      "propuesta": "qıraw"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 135,
+      "original": "kishkene oq",
+      "propuesta": "shlang"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 136,
+      "original": "eski oq",
+      "propuesta": "shegirtke"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 137,
+      "original": "qara oq",
+      "propuesta": "barmaqsız qolǵap"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 138,
+      "original": "jaman oq",
+      "propuesta": "ukulele"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 139,
+      "original": "sol oq",
+      "propuesta": "xot-dog"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 140,
+      "original": "kishkene ot",
+      "propuesta": "sorbet"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 141,
+      "original": "eski ot",
+      "propuesta": "buyvol"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 142,
+      "original": "qara ot",
+      "propuesta": "lakross"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 143,
+      "original": "jaman ot",
+      "propuesta": "termit"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 144,
+      "original": "sol ot",
+      "propuesta": "mikrotolqınlı pech"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 145,
+      "original": "kishkene pil",
+      "propuesta": "poliklinika"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 146,
+      "original": "eski pil",
+      "propuesta": "xostel"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 147,
+      "original": "qara pil",
+      "propuesta": "elektromagnit"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 148,
+      "original": "jaman pil",
+      "propuesta": "skaner"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 149,
+      "original": "sol pil",
+      "propuesta": "romashka shayı"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 150,
+      "original": "kishkene planeta",
+      "propuesta": "yarım ataw"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 151,
+      "original": "eski planeta",
+      "propuesta": "dońız"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 152,
+      "original": "qara planeta",
+      "propuesta": "kúrketawıq"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 153,
+      "original": "jaman planeta",
+      "propuesta": "diyqan"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 154,
+      "original": "sol planeta",
+      "propuesta": "zebra"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 155,
+      "original": "kishkene pomidor",
+      "propuesta": "taekvondo"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 156,
+      "original": "eski pomidor",
+      "propuesta": "advokat"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 157,
+      "original": "qara pomidor",
+      "propuesta": "mango"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 158,
+      "original": "jaman pomidor",
+      "propuesta": "observatoriya"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 159,
+      "original": "sol pomidor",
+      "propuesta": "fonar"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 160,
+      "original": "kishkene pıshaq",
+      "propuesta": "ruchka"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 161,
+      "original": "eski pıshaq",
+      "propuesta": "ıdıs juwıw mashınası"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 162,
+      "original": "qara pıshaq",
+      "propuesta": "yogurt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 163,
+      "original": "jaman pıshaq",
+      "propuesta": "leopard"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 164,
+      "original": "sol pıshaq",
+      "propuesta": "jurnal"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 165,
+      "original": "kishkene qan",
+      "propuesta": "úy qoyanı"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 166,
+      "original": "eski qan",
+      "propuesta": "laym"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 167,
+      "original": "qara qan",
+      "propuesta": "apelsin gazlı ishimligi"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 168,
+      "original": "jaman qan",
+      "propuesta": "dawıl"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 169,
+      "original": "sol qan",
+      "propuesta": "tolqınlı totıqus"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 170,
+      "original": "kishkene qant",
+      "propuesta": "qońız"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 171,
+      "original": "eski qant",
+      "propuesta": "quyash"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 172,
+      "original": "qara qant",
+      "propuesta": "almurt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 173,
+      "original": "jaman qant",
+      "propuesta": "kompas"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 174,
+      "original": "sol qant",
+      "propuesta": "iynelik"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 175,
+      "original": "kishkene qar",
+      "propuesta": "meditsina miyirbike"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 176,
+      "original": "eski qar",
+      "propuesta": "aktiniya"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 177,
+      "original": "qara qar",
+      "propuesta": "mollyusk"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 178,
+      "original": "jaman qar",
+      "propuesta": "ǵarbız"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 179,
+      "original": "sol qar",
+      "propuesta": "qattı disk"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 180,
+      "original": "kishkene qasıq",
+      "propuesta": "supermarket"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 181,
+      "original": "eski qasıq",
+      "propuesta": "diktofon"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 182,
+      "original": "qara qasıq",
+      "propuesta": "teleskop"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 183,
+      "original": "jaman qasıq",
+      "propuesta": "murabba"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 184,
+      "original": "sol qasıq",
+      "propuesta": "chamodan"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 185,
+      "original": "kishkene qol",
+      "propuesta": "espresso"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 186,
+      "original": "eski qol",
+      "propuesta": "rolikli konki"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 187,
+      "original": "qara qol",
+      "propuesta": "tóbe"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 188,
+      "original": "jaman qol",
+      "propuesta": "shıbın"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 189,
+      "original": "sol qol",
+      "propuesta": "aqıllı saat"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 190,
+      "original": "kishkene qulaq",
+      "propuesta": "úki"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 191,
+      "original": "eski qulaq",
+      "propuesta": "galereya"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 192,
+      "original": "qara qulaq",
+      "propuesta": "mandarin"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 193,
+      "original": "jaman qulaq",
+      "propuesta": "suwǵa súńgiw"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 194,
+      "original": "sol qulaq",
+      "propuesta": "jasalma joldas"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 195,
+      "original": "kishkene qum",
+      "propuesta": "Jańa jıl"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 196,
+      "original": "eski qum",
+      "propuesta": "muzxana"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 197,
+      "original": "qara qum",
+      "propuesta": "jeńil tuman"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 198,
+      "original": "jaman qum",
+      "propuesta": "muz"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 199,
+      "original": "sol qum",
+      "propuesta": "teńiz"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 200,
+      "original": "kishkene qurt",
+      "propuesta": "myuzikl"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 201,
+      "original": "eski qurt",
+      "propuesta": "planshet"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 202,
+      "original": "qara qurt",
+      "propuesta": "qońır ayıw"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 203,
+      "original": "jaman qurt",
+      "propuesta": "rizotto"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 204,
+      "original": "sol qurt",
+      "propuesta": "kokos palması"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 205,
+      "original": "kishkene qus",
+      "propuesta": "tost"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 206,
+      "original": "eski qus",
+      "propuesta": "tort dúkanı"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 207,
+      "original": "qara qus",
+      "propuesta": "konditer"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 208,
+      "original": "jaman qus",
+      "propuesta": "aq ayıw"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 209,
+      "original": "sol qus",
+      "propuesta": "monitor"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 210,
+      "original": "kishkene qıyar",
+      "propuesta": "jinsı"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 211,
+      "original": "eski qıyar",
+      "propuesta": "sazlıq"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 212,
+      "original": "qara qıyar",
+      "propuesta": "baǵ"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 213,
+      "original": "jaman qıyar",
+      "propuesta": "tátli kartoshka"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 214,
+      "original": "sol qıyar",
+      "propuesta": "júzik"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 215,
+      "original": "kishkene sabın",
+      "propuesta": "kabachok"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 216,
+      "original": "eski sabın",
+      "propuesta": "jazıwshı"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 217,
+      "original": "qara sabın",
+      "propuesta": "qasqır"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 218,
+      "original": "jaman sabın",
+      "propuesta": "shar balıq"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 219,
+      "original": "sol sabın",
+      "propuesta": "sintezator"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 220,
+      "original": "kishkene samal",
+      "propuesta": "tupik"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 221,
+      "original": "eski samal",
+      "propuesta": "shırsha"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 222,
+      "original": "qara samal",
+      "propuesta": "músinshi"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 223,
+      "original": "jaman samal",
+      "propuesta": "izertlewshi"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 224,
+      "original": "sol samal",
+      "propuesta": "proyektor"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 225,
+      "original": "kishkene saqal",
+      "propuesta": "kaltzone"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 226,
+      "original": "eski saqal",
+      "propuesta": "juldız"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 227,
+      "original": "qara saqal",
+      "propuesta": "ananas"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 228,
+      "original": "jaman saqal",
+      "propuesta": "basseyn"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 229,
+      "original": "sol saqal",
+      "propuesta": "prospekt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 230,
+      "original": "kishkene saray",
+      "propuesta": "detektiv"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 231,
+      "original": "eski saray",
+      "propuesta": "dala"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 232,
+      "original": "qara saray",
+      "propuesta": "oqıwshı"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 233,
+      "original": "jaman saray",
+      "propuesta": "dárwaza"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 234,
+      "original": "sol saray",
+      "propuesta": "pristan"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 235,
+      "original": "kishkene sarımsaq",
+      "propuesta": "kene"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 236,
+      "original": "eski sarımsaq",
+      "propuesta": "kalmar"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 237,
+      "original": "qara sarımsaq",
+      "propuesta": "monshaq"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 238,
+      "original": "jaman sarımsaq",
+      "propuesta": "sarı may"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 239,
+      "original": "sol sarımsaq",
+      "propuesta": "shaqa"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 240,
+      "original": "kishkene sham",
+      "propuesta": "tıshqan tósenishi"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 241,
+      "original": "eski sham",
+      "propuesta": "dem alıs"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 242,
+      "original": "qara sham",
+      "propuesta": "transportir"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 243,
+      "original": "jaman sham",
+      "propuesta": "sekundomer"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 244,
+      "original": "sol sham",
+      "propuesta": "kafe"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 245,
+      "original": "kishkene suw",
+      "propuesta": "avtoportret"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 246,
+      "original": "eski suw",
+      "propuesta": "imperator"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 247,
+      "original": "qara suw",
+      "propuesta": "kól"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 248,
+      "original": "jaman suw",
+      "propuesta": "qızıl aǵash"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 249,
+      "original": "sol suw",
+      "propuesta": "basqa planeta turǵını"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 250,
+      "original": "kishkene sıyır",
+      "propuesta": "lála"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 251,
+      "original": "eski sıyır",
+      "propuesta": "marker"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 252,
+      "original": "qara sıyır",
+      "propuesta": "modem"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 253,
+      "original": "jaman sıyır",
+      "propuesta": "Amerika futbolı"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 254,
+      "original": "sol sıyır",
+      "propuesta": "kórpe"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 255,
+      "original": "kishkene tamshı",
+      "propuesta": "ashshı kolbasa"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 256,
+      "original": "eski tamshı",
+      "propuesta": "tunets"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 257,
+      "original": "qara tamshı",
+      "propuesta": "anchous"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 258,
+      "original": "jaman tamshı",
+      "propuesta": "qazan"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 259,
+      "original": "sol tamshı",
+      "propuesta": "náwshe"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 260,
+      "original": "kishkene taw",
+      "propuesta": "kreslo"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 261,
+      "original": "eski taw",
+      "propuesta": "kepka"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 262,
+      "original": "qara taw",
+      "propuesta": "krem sorpa"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 263,
+      "original": "jaman taw",
+      "propuesta": "keme"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 264,
+      "original": "sol taw",
+      "propuesta": "jawız qaharman"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 265,
+      "original": "kishkene temir",
+      "propuesta": "vindserfing"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 266,
+      "original": "eski temir",
+      "propuesta": "sashimi"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 267,
+      "original": "qara temir",
+      "propuesta": "stul"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 268,
+      "original": "jaman temir",
+      "propuesta": "burrito"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 269,
+      "original": "sol temir",
+      "propuesta": "pirojnoe"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 270,
+      "original": "kishkene terek",
+      "propuesta": "buyırtpalı mashına"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 271,
+      "original": "eski terek",
+      "propuesta": "funikulyor"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 272,
+      "original": "qara terek",
+      "propuesta": "kiyim ilgishi"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 273,
+      "original": "jaman terek",
+      "propuesta": "padel"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 274,
+      "original": "sol terek",
+      "propuesta": "barometr"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 275,
+      "original": "kishkene teri",
+      "propuesta": "jawhar"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 276,
+      "original": "eski teri",
+      "propuesta": "skat"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 277,
+      "original": "qara teri",
+      "propuesta": "bolgar burıshı"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 278,
+      "original": "jaman teri",
+      "propuesta": "zanjabil limonadı"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 279,
+      "original": "sol teri",
+      "propuesta": "quwırılǵan máyek"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 280,
+      "original": "kishkene teńiz",
+      "propuesta": "krokodil"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 281,
+      "original": "eski teńiz",
+      "propuesta": "ekskavator"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 282,
+      "original": "qara teńiz",
+      "propuesta": "paporotnik"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 283,
+      "original": "jaman teńiz",
+      "propuesta": "metro"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 284,
+      "original": "sol teńiz",
+      "propuesta": "saksofon"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 285,
+      "original": "kishkene til",
+      "propuesta": "shıye"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 286,
+      "original": "eski til",
+      "propuesta": "qoy"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 287,
+      "original": "qara til",
+      "propuesta": "katamaran"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 288,
+      "original": "jaman til",
+      "propuesta": "balkon"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 289,
+      "original": "sol til",
+      "propuesta": "yubka"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 290,
+      "original": "kishkene tırnaq",
+      "propuesta": "biolog"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 291,
+      "original": "eski tırnaq",
+      "propuesta": "stol oyını"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 292,
+      "original": "qara tırnaq",
+      "propuesta": "violonchel"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 293,
+      "original": "jaman tırnaq",
+      "propuesta": "geyzer"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 294,
+      "original": "sol tırnaq",
+      "propuesta": "asqabaq"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 295,
+      "original": "kishkene vertolyot",
+      "propuesta": "sport ayaq kiyimi"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 296,
+      "original": "eski vertolyot",
+      "propuesta": "akvarium"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 297,
+      "original": "qara vertolyot",
+      "propuesta": "shakal"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 298,
+      "original": "jaman vertolyot",
+      "propuesta": "sandal"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 299,
+      "original": "sol vertolyot",
+      "propuesta": "sútli kokteyl"
     }
   ],
-  "siguiente": [
-    "non_ios",
-    "yoNuncaFrases",
-    0
-  ]
+  "siguiente": null
 }
 <!-- AUDIT-END -->
