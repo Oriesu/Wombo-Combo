@@ -151,7 +151,44 @@ No quedan dudas específicas documentadas que requieran una entrada independient
         ]
       ]
     },
-    "non_ios": {}
+    "non_ios": {
+      "rules": [
+        [
+          0,
+          32
+        ]
+      ],
+      "frikiQuestions": [
+        [
+          0,
+          22
+        ]
+      ],
+      "challenges123": [
+        [
+          0,
+          413
+        ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          133
+        ]
+      ],
+      "preferencias": [
+        [
+          0,
+          154
+        ]
+      ],
+      "verdades": [
+        [
+          0,
+          182
+        ]
+      ]
+    }
   },
   "cambios": [
     {
@@ -3233,11 +3270,1159 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 248,
       "original": "אלה אטלנטית",
       "propuesta": "מהגוני"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "rules",
+      "indice": 1,
+      "original": "מהרגע הזה את/ה הפלרטטן/ית הרשמי/ת של החבורה. אפשר לקרוץ למישהו מתי שבא לך; הוא חייב להחזיר במחמאה פלרטטנית. לא עשה את זה? שלוק אחד",
+      "propuesta": "מהרגע הזה את/ה הפלרטטן/ית הרשמי/ת של החבורה. אפשר לקרוץ לכל שחקן מתי שבא לך; הוא חייב להחמיא לך. אם לא, הוא שותה שלוק אחד"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "rules",
+      "indice": 18,
+      "original": "שחקנים שיסתכלו לך בעיניים במהלך 2 הסיבובים הבאים חייבים לשתות לגימה אחת על החוצפה שלהם",
+      "propuesta": "שחקנים שייצרו איתך קשר עין במהלך 2 הסיבובים הבאים שותים שלוק אחד על האומץ שלהם"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "rules",
+      "indice": 30,
+      "original": "כל שחקן חייב לחזור על המילה האחרונה בכל משפט. משפט. טעות = שלוק אחד. אחד. ממשיכים עד שמישהו מחסל כוס מלאה בשלוק אחד. אחד",
+      "propuesta": "כל שחקן חייב לחזור על המילה האחרונה בכל משפט. משפט. שלוק אחד על כל טעות. טעות. ממשיכים עד שמישהו מחסל כוס מלאה בשלוק אחד. אחד"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "frikiQuestions",
+      "indice": 16,
+      "original": "בתורות, להגיד דמויות מ-The Simpsons",
+      "propuesta": "בתורות, להגיד שמות של דמויות ממשפחת סימפסון"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 9,
+      "original": "לציין 3 מפורסמים שמוכרים בזכות ה... המאוד גדול שלהם...",
+      "propuesta": "לציין 3 מפורסמים שמוכרים בזכות ה... הענק שלהם"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 13,
+      "original": "לציין 3 דברים ענקיים שכבר נכנסו לך לפה",
+      "propuesta": "לציין 3 דברים ענקיים שכבר נכנסו לך לפה הקטן"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 17,
+      "original": "לציין 3 דברים יותר מזויפים מהגרלת אייפון חינם ברשתות החברתיות",
+      "propuesta": "לציין 3 דברים מזויפים יותר מהגרלה של טלפון חינם באינסטגרם"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 18,
+      "original": "ציין/י 3 דברים ממש קטנים שעדיין מעיפים לך את המוח",
+      "propuesta": "לציין 3 דברים ממש קטנים שעדיין מעיפים לך את המוח"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 24,
+      "original": "לציין 3 דברים שפעם הגעילו אותך והיום מתים עליהם",
+      "propuesta": "לציין 3 דברים שהגעילו אותך בילדות והיום מתים עליהם"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 38,
+      "original": "לציין 3 מתנות שהיית נותן/ת לסטוץ",
+      "propuesta": "לציין 3 מתנות שהיית נותן/ת למישהו שאת/ה יוצא/ת איתו"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 49,
+      "original": "ציין/י 3 דברים שיכולים להשתבש בסקס על ארבע",
+      "propuesta": "לציין 3 דברים שיכולים להשתבש בסקס על ארבע"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 50,
+      "original": "לציין 3 דברים שיכולים להשתבש בפיישל",
+      "propuesta": "לציין 3 דברים שיכולים להשתבש כשגומרים על הפנים"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 51,
+      "original": "לציין 3 דברים שיכולים להשתבש בלייב על פנטזיות מיניות",
+      "propuesta": "לציין 3 דברים שיכולים להשתבש בשידור חי על פנטזיות מיניות"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 56,
+      "original": "לציין 3 משפטים שאפשר להגיד גם ב־Gett וגם במיטה",
+      "propuesta": "לציין 3 משפטים שאפשר להגיד גם במונית וגם במיטה"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 68,
+      "original": "לציין 3 סיבות משכנעות למה אוראלי לא נחשב בגידה",
+      "propuesta": "לציין 3 סיבות משכנעות למה סקס אוראלי לא נחשב בגידה"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 95,
+      "original": "לציין 3 דרכים לדעת שזה נכנס עמוק מדי",
+      "propuesta": "לציין 3 דרכים לדעת שזה נכנס ממש עמוק"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 97,
+      "original": "לציין 3 משפטים טיפוסיים של ברמן שמוזג בירה",
+      "propuesta": "לציין 3 משפטי פתיחה טיפוסיים של פלרטטן/ית"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 105,
+      "original": "לציין 3 מקומות שאליהם היית מכניס/ה את הפין שלך הלילה",
+      "propuesta": "לציין 3 מקומות שבהם בכוונתך להכניס את הזין שלך הלילה"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 118,
+      "original": "לציין 3 רגעים מתאימים לצלם בהם ניוד שלך",
+      "propuesta": "לציין 3 רגעים מתאימים לצלם בהם תמונת עירום שלך"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 133,
+      "original": "לציין 3 מותגים שמתחילים באות ג׳",
+      "propuesta": "לציין 3 מדינות שמתחילות באות ג׳"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 141,
+      "original": "ציינו 3 דברים נוראים כמו לעשות קקי ואז לגלות שאין נייר טואלט",
+      "propuesta": "לציין 3 דברים נוראים כמו לחרבן ואז לגלות שאין נייר טואלט"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 144,
+      "original": "לציין 3 סיבות לקחת חמאה לדייט הבא מאפליקציית היכרויות",
+      "propuesta": "לציין 3 סיבות לקחת חמאה לדייט הבא שלך מטינדר"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 148,
+      "original": "לציין 3 סיבות להסתיר ממישהו את הסטוריז שלך",
+      "propuesta": "לציין 3 סיבות להסתיר ממישהו את הסטוריז שלך באינסטגרם"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 150,
+      "original": "לציין 3 סיבות לפתוח חשבון OnlyFans",
+      "propuesta": "לציין 3 סיבות לפתוח חשבון אונליפאנס"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 151,
+      "original": "לציין 3 סיבות להפוך למוכר/ת צמידים זמניים בחוף",
+      "propuesta": "לציין 3 סיבות לעבוד באופן זמני במכירת צמידים בשוק על החוף"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 152,
+      "original": "לציין 3 סיבות שה-OnlyFans של השחקן משמאלך יעוף",
+      "propuesta": "לציין 3 סיבות שחשבון האונליפאנס של השחקן/ית משמאלך יכול להצליח בגדול"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 153,
+      "original": "לציין 3 סיבות להשאיר את ההודעה שלך על seen",
+      "propuesta": "לציין 3 סיבות שמישהו יקרא את ההודעה שלך ולא יענה"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "לציין 3 סיבות לחצות את הכביש לצד השני",
+      "propuesta": "לציין 3 סיבות לצאת עם מישהו או מישהי מאותו המין שלך"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 160,
+      "original": "לציין 3 תשובות למלצר ששואל «מה תרצו?»",
+      "propuesta": "לציין 3 תשובות לברמן ששואל «מה תרצו לשתות?»"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 172,
+      "original": "לציין 3 שימושים לבידה",
+      "propuesta": "לציין 3 שימושים לראש המקלחת"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 177,
+      "original": "לציין את 3 החסרונות הכי גדולים של האדם שמימינך",
+      "propuesta": "לציין את 3 הפגמים הכי גדולים של האדם שמימינך"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 188,
+      "original": "לתת לילד 3 הסברים למה מה שהוא ראה כשפתח את הדלת לא היה סקס אוראלי",
+      "propuesta": "לתת לילד שלך 3 תירוצים שישכנעו אותו שמה שראה כשפתח את הדלת לא היה סקס אוראלי"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 196,
+      "original": "לציין 3 סיבות לשלוח ניוד שלך",
+      "propuesta": "לציין 3 סיבות לשלוח תמונת עירום שלך"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 201,
+      "original": "תן/י 3 סיבות להסתובב עירום/ה בבית אבות",
+      "propuesta": "לציין 3 סיבות להסתובב עירום/ה בבית אבות"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 208,
+      "original": "לציין 3 סיבות לצאת עם האקס/ית של חבר/ה",
+      "propuesta": "לציין 3 סיבות להיפגש עם האקס/ית של חבר/ה"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 209,
+      "original": "לציין 3 סיבות להחזיק חבר מכוער",
+      "propuesta": "לציין 3 סיבות שיהיו לך חברים מכוערים"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 210,
+      "original": "לציין 3 סיבות להכין אלבום של הניודים שלך",
+      "propuesta": "לציין 3 סיבות להכין אלבום תמונות עירום שלך"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 213,
+      "original": "לציין 3 סיבות להתחבא בשירותים של רכבת או רכבת קלה",
+      "propuesta": "לציין 3 סיבות להתחבא בשירותים של רכבת או של תחנת רכבת"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 215,
+      "original": "לציין 3 סיבות להיות נודיסט/ית",
+      "propuesta": "לציין 3 סיבות להסתובב עירום/ה בפומבי"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 216,
+      "original": "לציין 3 סיבות לקחת מלצר/ית הביתה",
+      "propuesta": "לציין 3 סיבות לקחת ברמן/ית הביתה"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 225,
+      "original": "לציין 3 סיבות לשכב גם עם האב וגם עם הבן, אבל לא עם רוח הקודש",
+      "propuesta": "לציין 3 סיבות לשכב גם עם האב וגם עם הבן"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 234,
+      "original": "לציין 3 דברים יותר אמיתיים מהגוף של משתתפי ריאליטי",
+      "propuesta": "לציין 3 דברים יותר אמיתיים מהציצים המזויפים של משתתפות בריאליטי דייטים"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 241,
+      "original": "לציין 3 דברים שבחיים לא תגיד/י לחמות או לחם",
+      "propuesta": "לציין 3 דברים שבחיים לא תגיד/י לחמותך"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 244,
+      "original": "לציין 3 דברים שבלעדיהם קשה לך להירדם",
+      "propuesta": "לציין 3 דברים שבלעדיהם לא ישנים טוב"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 247,
+      "original": "לציין 3 דברים שאפשר לנשוך",
+      "propuesta": "לציין 3 דברים שאפשר לחתוך"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 269,
+      "original": "לציין שמות של 3 ימים בעולם",
+      "propuesta": "לציין שמות של 3 ימים על פני כדור הארץ"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 271,
+      "original": "לציין 3 שמות סטריאוטיפיים של ילדת עשירים שחיה על מסיבות",
+      "propuesta": "לציין 3 שמות סטריאוטיפיים של בחורים או בחורות שחיים על מסיבות ופוזה"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 276,
+      "original": "לציין 3 בעיות בזוגיות עם נימפומנית/ק",
+      "propuesta": "לציין 3 בעיות בזוגיות עם מישהו שמכור לסקס"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 295,
+      "original": "לציין 3 דברים הכי גדולים שהכנסת לפה עד היום",
+      "propuesta": "לציין את 3 הדברים הכי גדולים שאכלת אי פעם"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 297,
+      "original": "דמיין/י 3 דברים שעדיין תוכל/י לעשות בגיל 70",
+      "propuesta": "לדמיין 3 דברים שעדיין תוכל/י לעשות בגיל 70"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 298,
+      "original": "לדמיין 3 דברים שיקרו אחרי שנה בלי סקס",
+      "propuesta": "לדמיין 3 דברים שיכולים לקרות אחרי שנה בלי סקס"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 310,
+      "original": "לציין 3 שימושים לכפית חוץ מלאכול איתה",
+      "propuesta": "לציין 3 שימושים לכף חוץ מלאכול איתה"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 318,
+      "original": "לציין 3 מקומות שאפשר לטבול בהם מברשת",
+      "propuesta": "לציין 3 המצאות שהעולם זקוק להן בדחיפות"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 319,
+      "original": "לציין 3 מקומות שאפשר להירטב בהם",
+      "propuesta": "לציין 3 מקומות שאפשר להרטיב בהם את הזין"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 334,
+      "original": "לציין 3 יתרונות של גולדן שאוור",
+      "propuesta": "לציין 3 יתרונות של להשתין על מישהו כחלק מסקס"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 345,
+      "original": "לציין 3 דברים שעשית כדי לשגע את ההורים",
+      "propuesta": "לציין 3 דברים שעשית שהרגיזו את ההורים שלך"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 356,
+      "original": "לציין 3 פנטזיות מיניות",
+      "propuesta": "לציין 3 תחפושות סקסיות"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 359,
+      "original": "ציין/י 3 דרכים לפתוח בקבוק בירה בלי פותחן",
+      "propuesta": "לציין 3 דרכים לפתוח בקבוק בירה בלי פותחן"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 371,
+      "original": "לציין 3 דברים בערך בגודל של פין",
+      "propuesta": "לציין 3 סיבות שבגללן היית מוכן/ה להידבק בקורונה"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 372,
+      "original": "לציין עוד 3 דברים בערך בגודל של פין",
+      "propuesta": "לציין 3 דברים בערך בגודל של פין"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 373,
+      "original": "לציין 3 דרכים להגזים כשמספרים על גודל הפין שלך",
+      "propuesta": "לציין 3 מדינות שבהן אורך הפין הממוצע נחשב לגבוה מהממוצע העולמי"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 375,
+      "original": "לציין 3 אנשים שהשחקן משמאלך היה רוצה לעשות איתם משהו שובב",
+      "propuesta": "לציין 3 אנשים שהשחקן/ית משמאלך היה רוצה לעשות איתם דברים מיניים"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 378,
+      "original": "לציין 3 תוכניות ריאליטי שתגן/י עליהן עם «זה לא טלוויזיה מטומטמת»",
+      "propuesta": "לציין 3 תוכניות ריאליטי שעליהן תגן/י ותגיד/י «זו לא טלוויזיית זבל»"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 382,
+      "original": "לציין 3 סיבות לעשות הבהרה לפי הטבעת",
+      "propuesta": "לציין 3 סיבות להבהיר את העור סביב פי הטבעת"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 385,
+      "original": "לציין 3 סיבות ללבוש ציפורניים מלאכותיות",
+      "propuesta": "לציין 3 סיבות לשים ציפורניים מלאכותיות"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 386,
+      "original": "לציין 3 סיבות למרוח רוטב קיסר על איברי המין",
+      "propuesta": "לציין 3 סיבות למרוח רוטב קיסר על הזין"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 391,
+      "original": "לציין 3 מלכים או שליטים מההיסטוריה היהודית",
+      "propuesta": "לציין 3 מלכים, מלכות או שליטים מההיסטוריה היהודית"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 4,
+      "original": "למי הכי פחות היית סומך/ת על תינוק?",
+      "propuesta": "על מי הכי פחות היית סומך/ת לשמור על הילד שלך?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 5,
+      "original": "מי הכי מתאמץ/ת להיראות כמו אינפלואנסר/ית ברשת?",
+      "propuesta": "מי הכי משוויץ/ה ברשתות החברתיות?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 9,
+      "original": "מי הכי סביר שיגיע לריאליטי?",
+      "propuesta": "מי הכי סביר שיגיע לתוכנית ריאליטי כמו האח הגדול?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 23,
+      "original": "מי עדיין ייראה/תיראה טוב בגיל 70?",
+      "propuesta": "מי עדיין יהיה/תהיה הכי סקסי/ת בגיל 70?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 28,
+      "original": "מי בטח היה/הייתה הילד/ה הכי מפחיד/ה למראה?",
+      "propuesta": "מי כנראה היה/הייתה הילד/ה הכי מכוער/ת?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 29,
+      "original": "מי היה/הייתה הכי מאושר/ת אם נולד/ה בשנות ה-80?",
+      "propuesta": "מי היה/הייתה הכי מאושר/ת אילו חי/ה בשנות ה־80?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 31,
+      "original": "מי ינצח/תנצח ב-The Hunger Games?",
+      "propuesta": "מי ינצח/תנצח במשחקי הרעב?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 39,
+      "original": "מי כנראה ליקק/ה הכי הרבה וגינות בחיים?",
+      "propuesta": "מי כנראה ליקק/ה הכי הרבה כוסים בחיים?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 40,
+      "original": "מי כנראה מצץ/ה הכי הרבה פינים בחיים?",
+      "propuesta": "מי כנראה מצץ/ה הכי הרבה זינים בחיים?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 44,
+      "original": "מי יהרוס/תהרוס הכול כשהוא/היא מנסה לפלרטט? אם יצא מזה משהו הערב — מגיע לו/ה רימאץ׳",
+      "propuesta": "מי יהרוס/תהרוס הכול כשהוא/היא מנסה להתחיל עם מישהו? אם יצליח לו/ה הערב, מגיע לו/ה סיבוב נוסף"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 46,
+      "original": "מי יעשה/תעשה סצנה לפני שיוצאים למסיבה ואז יסרב/תסרב ללכת הביתה?",
+      "propuesta": "מי יתעצל/תתעצל לצאת מהבית ואז יסרב/תסרב לחזור הביתה?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 87,
+      "original": "מי מאמין/ה לכל דבר? השחקן הזה שותה 3 שלוקים. אם באמת האמין/ה — את כל השלושה, אם לא — רק אחד",
+      "propuesta": "מי מאמין/ה לכל דבר? השחקן הזה שותה 3 שלוקים. אם האמין/ה גם לזה, שישתה/תשתה את כל השלושה; אם לא, רק אחד"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 100,
+      "original": "מי הכי קונטרול פריק?",
+      "propuesta": "מי הכי אוהב/ת לשלוט בכל דבר?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 109,
+      "original": "מי הכי קינקי בסתר?",
+      "propuesta": "מי הכי סביר שיש לו/ה אובססיה נסתרת לכל דבר?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 110,
+      "original": "מי ישרוד/תשרוד את Squid Game?",
+      "propuesta": "מי ישרוד/תשרוד את משחק הדיונון?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 120,
+      "original": "למי יש וייב שההורים שלו קרובי משפחה?",
+      "propuesta": "למי נראה שההורים שלו/ה אחים?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 123,
+      "original": "מי מסוגל/ת לשכב עם מישהו שהוא/היא ממש לא נמשך/ת אליו?",
+      "propuesta": "מי מסוגל/ת לשכב עם מישהו מכוער?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 125,
+      "original": "למי הכי סביר שיקרה היריון לא מתוכנן?",
+      "propuesta": "למי הכי סביר שיקרה היריון לא מתוכנן או שיכניס מישהי להיריון בלי להתכוון?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "preferencias",
+      "indice": 6,
+      "original": "לאכול רק מג׳דרה במשך שנה שלמה או לדפוק את הזרת ברהיט כל יום במשך 3 חודשים?",
+      "propuesta": "לאכול רק דייסה במשך שנה שלמה או לדפוק את הזרת של הרגל ברהיט כל יום במשך 3 חודשים?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "preferencias",
+      "indice": 12,
+      "original": "לעשות בטעות לייק לתמונה ממש ישנה של האקס/ית או לשלוח ניוד לקבוצת העבודה?",
+      "propuesta": "לעשות בטעות לייק לתמונה ממש ישנה של האקס/ית או לשלוח בטעות תמונת עירום שלך לקבוצת הוואטסאפ של העבודה?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "preferencias",
+      "indice": 13,
+      "original": "לעשות סקס עם עז ואף אחד לעולם לא ידע, או לא לעשות אבל שכולם יהיו בטוחים שעשית? סקס זה סקס...",
+      "propuesta": "לעשות סקס אנאלי עם עז ואף אחד לעולם לא ידע, או לא לעשות אבל שכולם יהיו בטוחים שעשית? בינינו, סקס זה סקס..."
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "preferencias",
+      "indice": 14,
+      "original": "לתלוש בשיניים שערות של הומלס או לקבל ביד בכל הכוח מגורילה על קוקאין?",
+      "propuesta": "לתלוש בשיניים שערות מגופו של חסר בית או שגורילה על קוקאין תאונן לך בכל הכוח?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "preferencias",
+      "indice": 16,
+      "original": "להתמוסס ברגע שגשם נוגע בך או להיראות לכלבים ממש טעימ/ה?",
+      "propuesta": "להתמוסס ברגע שגשם נוגע בך או להיראות ממש טעים/ה לכלבים?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "preferencias",
+      "indice": 19,
+      "original": "לקבל עבודה עם משכורת מטורפת בזכות קשרים אבל שכולם במשרד ישנאו אותך, או לעבוד קשה בשביל ילדים בשכר נמוך ובלי שום הכרה?",
+      "propuesta": "לקבל עבודה עם משכורת מטורפת בזכות קשרים אבל שכולם ישנאו אותך, או לקרוע את עצמך בעבודה כדי להציל ילדים בשכר זעום ובלי שום הכרה?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "preferencias",
+      "indice": 24,
+      "original": "לקבל 200,000 ₪ או שהחבר/ה הכי טוב/ה יקבלו 4,000,000 ₪?",
+      "propuesta": "לזכות ב־170,000 ₪ או שהחבר/ה הכי טוב/ה שלך יזכה/תזכה ב־3,400,000 ₪?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "preferencias",
+      "indice": 26,
+      "original": "לצעוק «Waka Waka» בכל אורגזמה או לקבל אורגזמה בכל פעם ששומעים את שאקירה?",
+      "propuesta": "לצעוק «וואקה וואקה» בכל אורגזמה או לקבל אורגזמה בכל פעם ששומעים את שאקירה?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "preferencias",
+      "indice": 28,
+      "original": "לעשות שוב את כל מבחני בית הספר או לחיות מחדש את כל תקופת הסגר של הקורונה?",
+      "propuesta": "לעשות שוב את כל מבחני התיכון או לחיות מחדש את כל תקופת הסגר של הקורונה מהיום הראשון?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "preferencias",
+      "indice": 31,
+      "original": "להיקרא אדולף היטלר או להיראות עם הפנים והשפם שלו?",
+      "propuesta": "להיקרא אדולף היטלר או שיהיו לך הפנים והשפם שלו?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "preferencias",
+      "indice": 38,
+      "original": "להשתין ענבים או לחרבן אננס?",
+      "propuesta": "להשתין ענב או לחרבן אננס?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "preferencias",
+      "indice": 41,
+      "original": "למות בתול/ה או לעשות סקס בפעם הראשונה יום לפני המוות ולהבין שפספסת את זה כל החיים?",
+      "propuesta": "למות בתול/ה או לעשות סקס בפעם הראשונה יום לפני המוות ולהבין שבזבזת את כל החיים?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "preferencias",
+      "indice": 44,
+      "original": "שהחיים יעבדו על סוללה של 4 שעות או סוללה אינסופית אבל תוחלת החיים תהיה רק 50 שנה?",
+      "propuesta": "להיות תלוי/ה בסוללה שמחזיקה 4 שעות כדי לחיות או שתהיה לך סוללה אינסופית אבל תחיה/י רק עד גיל 50?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "preferencias",
+      "indice": 49,
+      "original": "לעולם לא להתאהב שוב או שאף אחד לעולם לא יאהב אותך?",
+      "propuesta": "לא לאהוב אף אחד שוב או שאף אחד לעולם לא יאהב אותך?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "preferencias",
+      "indice": 57,
+      "original": "האם אתה מעדיף לישון שמונה שעות בעשר דקות, אבל להתעורר בצעקות \"אני טוסטר!\" בלי הפסקה במשך שלושים הדקות הבאות, או אף פעם לא צריך לישון, אבל צריך לשכב בשקט כמו בובה במשך שעתיים כל יום?",
+      "propuesta": "לישון שמונה שעות תוך עשר דקות אבל להתעורר בצעקות «אני טוסטר!» במשך חצי שעה בלי הפסקה, או לא להזדקק לשינה בכלל אבל לעמוד בלי לזוז כמו בובת ראווה במשך שעתיים כל יום?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "preferencias",
+      "indice": 58,
+      "original": "להיות מסוגל להפוך לבלתי נראה מתי שאתה רוצה, אבל הבגדים שלך עדיין גלויים, או להיות מסוגל לעבור דרך קירות, אבל להפעיל אזעקה כאשר אתה עושה זאת?",
+      "propuesta": "להיעלם מתי שרוצים אבל שהבגדים שלך יישארו גלויים, או לעבור דרך קירות אבל להפעיל אזעקה בכל פעם?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "preferencias",
+      "indice": 59,
+      "original": "להיות מסוגל לחזור בזמן חמש דקות פעם ביום, אבל עוף רודף אחריך ב-24 השעות הבאות, או להיות מסוגל לעצור את הזמן חמש דקות ביום, אבל להישאר חשוף לחלוטין משיער לעשות זאת?",
+      "propuesta": "לחזור בזמן חמש דקות פעם ביום אבל שתרנגולת תרדוף אחריך ב־24 השעות הבאות, או לעצור את הזמן לחמש דקות בכל יום אבל לאבד את כל שיער הגוף כשעושים את זה?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "preferencias",
+      "indice": 60,
+      "original": "להיות מסוגל לעוף, אבל רק במהירות של אדם הולך, או להיות מסוגל טלפורט, אבל תמיד להופיע לבוש כמו תרנגולת?",
+      "propuesta": "לעוף אבל רק במהירות הליכה, או להשתגר לכל מקום אבל תמיד להגיע מחופש/ת לתרנגולת?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "preferencias",
+      "indice": 61,
+      "original": "שבכל פעם שנכנסים לחדר מתנגנת מוזיקת ​​קרקס או שבכל פעם שאתה יוצא כל הנוכחים מוחאים כפיים בהקלה?",
+      "propuesta": "שתתנגן מוזיקת קרקס בכל פעם שנכנסים לחדר או שכל הנוכחים ימחאו כפיים בהקלה בכל פעם שיוצאים?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "preferencias",
+      "indice": 62,
+      "original": "שבכל פעם שאתה מתעטש המכנסיים שלך נופלים או שבכל פעם שאתה מפהק אתה צורח כמו עז?",
+      "propuesta": "שהמכנסיים שלך ייפלו בכל עיטוש או שתצעק/י כמו עז בכל פיהוק?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "preferencias",
+      "indice": 63,
+      "original": "לקבל סטירה מהאדם שלידך בכל פעם שנבחרת ישראל בכדורגל מבקיעה, או לחיות בעולם שבו ערן זהבי משחק בנבחרת אחרת וישראל אף פעם לא מגיעה לטורניר גדול?",
+      "propuesta": "לקבל סטירה חזקה מהאדם שלידך בכל פעם שנבחרת ישראל בכדורגל מבקיעה, או לחיות בעולם שבו ערן זהבי משחק בנבחרת אחרת וישראל אף פעם לא מגיעה לטורניר גדול?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "preferencias",
+      "indice": 64,
+      "original": "שכל הודעה שלך תישלח אוטומטית גם לבן/בת הזוג או שאוגר יחליט כל בוקר אם יהיה לך יום טוב או גרוע?",
+      "propuesta": "שכל הודעת וואטסאפ שתשלח/י תועבר אוטומטית גם לבן/בת הזוג או שאוגר יחליט כל בוקר אם יהיה לך יום טוב או נוראי?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "preferencias",
+      "indice": 66,
+      "original": "ללוות את הבוס לשירותים בכל פעם שהוא הולך או להחליף לו חיתול אחרי קרב סומו?",
+      "propuesta": "ללוות את הבוס לשירותים ולדבר איתו בכל פעם שהוא הולך, או שהעבודה שלך תהיה להחליף לו חיתול אחרי קרבות סומו?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "preferencias",
+      "indice": 68,
+      "original": "שהראש הבא של הממשלה יהיה קיצוני דתי או שנבחרת ישראל לעולם לא תעפיל למונדיאל?",
+      "propuesta": "שראש הממשלה הבא יהיה קיצוני דתי או שנבחרת ישראל לעולם לא תעפיל למונדיאל?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "preferencias",
+      "indice": 71,
+      "original": "שכולם יפיצו שמועה שאת/ה טיפש/ה או שאת/ה גרוע/ה בסקס?",
+      "propuesta": "שכולם יאמינו שאת/ה טיפש/ה או שכולם יאמינו שאת/ה גרוע/ה במיטה?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "preferencias",
+      "indice": 75,
+      "original": "להיות מותקף/ת בידי כריש כשיש לך רק גלגל ים מספוג או בידי דוב כשיש לך רק בלוני מים?",
+      "propuesta": "שכריש יתקוף אותך ויש לך רק מצוף ספוג ארוך להתגונן בעזרתו, או שדוב יתקוף אותך ויש לך רק בלוני מים?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "preferencias",
+      "indice": 78,
+      "original": "שכל הילדים הקטנים מצביעים עליך ומתחילים לבכות או שכל האנשים המבוגרים בטעות בך כמישהו שחייב להם כסף?",
+      "propuesta": "שכל ילד קטן יצביע עליך ויתחיל לבכות או שכל אדם קשיש יחשוב בטעות שאת/ה חייב/ת לו כסף?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "preferencias",
+      "indice": 80,
+      "original": "שבכל פעם שאת/ה מחרבן/ת או עושה סקס כל אנשי הקשר בוואטסאפ יקבלו התראה?",
+      "propuesta": "שכל אנשי הקשר שלך בוואטסאפ יקבלו התראה בכל פעם שאת/ה מחרבן/ת או בכל פעם שאת/ה עושה סקס?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "preferencias",
+      "indice": 82,
+      "original": "שאמא שלך תכתוב סיפורים אירוטיים שבהם את/ה הדמות הראשית או שבסלון של הורי בן/בת הזוג יהיה תלוי דיוקן עירום שלך?",
+      "propuesta": "שאמא שלך תכתוב סיפורים אירוטיים שבהם את/ה הדמות הראשית או שבחדר האוכל של חמותך וחמיך יהיה תלוי ציור עירום שלך?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "preferencias",
+      "indice": 88,
+      "original": "שבן/בת הזוג יעזבו אותך בשביל מישהו מאותו מגדר או ממגדר אחר?",
+      "propuesta": "שבן/בת הזוג יעזבו אותך בשביל מישהו מאותו המין שלהם או ממין אחר?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "preferencias",
+      "indice": 93,
+      "original": "האם אתה מעדיף שהצל שלך ינסה להרוג אותך שלוש פעמים ביום, או שתסבול מפיתול אשכים בעצמך?",
+      "propuesta": "שהצל שלך ינסה להרוג אותך שלוש פעמים ביום או לסבול מפיתול אשך?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "preferencias",
+      "indice": 96,
+      "original": "להיוולד מחדש כילד של האקס/ית או להיות הכלב הכי מאושר בעולם?",
+      "propuesta": "להיוולד מחדש כתינוק/ת של האקס/ית או ככלב הכי מאושר בעולם?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "preferencias",
+      "indice": 104,
+      "original": "להיות מבוטל/ת בפומבי בטעות או לעולם לא לקבל שוב סקס אוראלי?",
+      "propuesta": "שיחרימו אותך בפומבי בטעות או לעולם לא לקבל שוב סקס אוראלי?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "preferencias",
+      "indice": 105,
+      "original": "להיות משרת/ת של מיליונר נחמד או לצאת עם בן אדם עשיר שהוא חרא מוחלט?",
+      "propuesta": "להיות עבד/שפחה של מיליונר נחמד או לצאת עם בן אדם שהוא חרא מוחלט?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "preferencias",
+      "indice": 121,
+      "original": "להיות מסוגל/ת לכתוב רק בשכיבה או למלא טפסים ולשבת שעה אצל נוטריון לפני כל סקס?",
+      "propuesta": "להיות מסוגל/ת להשתין רק בשכיבה או למלא טופס ולשבת שעה במשרד ממשלתי בכל פעם שבא לך סקס?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "preferencias",
+      "indice": 129,
+      "original": "יתוש מזמזם ליד האוזן כל לילה או Baby Shark ברקע של כל שיחה?",
+      "propuesta": "לישון כל לילה עם יתוש שמזמזם ליד האוזן או לשמוע את «בייבי שארק» ברקע בכל פעם שמישהו מדבר איתך?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "preferencias",
+      "indice": 130,
+      "original": "צריך לתקשר אך ורק באמצעות פתגמים מומצאים או שכל השיחות שלך מסתיימות במוסר אבסורדי?",
+      "propuesta": "לתקשר רק באמצעות פתגמים מומצאים או לסיים כל שיחה במוסר השכל אבסורדי?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "preferencias",
+      "indice": 131,
+      "original": "לקפל כל יום 10 סדינים עם גומי או לאכול 10 בורקסים לארוחת בוקר בלי לשתות?",
+      "propuesta": "לקפל כל יום 10 סדינים עם גומי או לאכול 10 קרקרים יבשים במיוחד לארוחת בוקר בלי לשתות כלום?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "preferencias",
+      "indice": 132,
+      "original": "צריך לישון עם כרית שתמיד חמה או להתקלח עם ראש מקלחת שמעליב אותך בזמן שאתה מסתבן?",
+      "propuesta": "לישון על כרית שתמיד חמה או להתקלח מתחת לראש מקלחת שמעליב אותך בזמן השטיפה?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "preferencias",
+      "indice": 133,
+      "original": "לעזוב את ישראל לנצח או לעולם לא להיות מסוגל/ת לצאת ממנה?",
+      "propuesta": "להיאלץ לעזוב את ישראל לנצח או שאסור יהיה לך לצאת ממנה עד סוף החיים?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "preferencias",
+      "indice": 134,
+      "original": "לדבר תמיד דרך בובת יד או שבן/בת הזוג היחיד/ה למין יהיה בובת סיליקון?",
+      "propuesta": "לדבר תמיד דרך בובת יד או שבובת מין מסיליקון תהיה הפרטנרית היחידה שלך?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "preferencias",
+      "indice": 135,
+      "original": "צריך ללבוש תחפושת של דינוזאור לכל ראיון עבודה או להופיע לכל חתונה לבוש כמו ליצן?",
+      "propuesta": "ללבוש תחפושת של דינוזאור לכל ראיון עבודה או להגיע לכל חתונה מחופש/ת לליצן?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "preferencias",
+      "indice": 136,
+      "original": "חרק ענק שיקיף אותך תמיד כמו ירח או להוציא את המפתחות מפי הטבעת של סוס לפני כל יציאה מהבית?",
+      "propuesta": "שדבורת בומבוס תקיף אותך כל הזמן כמו הירח או להוציא את מפתחות הבית מפי הטבעת של סוס לפני כל יציאה?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "preferencias",
+      "indice": 138,
+      "original": "שערה אחת עבה באורך 6 ס״מ שיוצאת מהאף ואי אפשר לתלוש, או לאכול פיצה רק עם נוטלה?",
+      "propuesta": "שתצמח לך מהאף שערה אחת עבה באורך 6 ס״מ שאי אפשר לקרוע, או לאכול פיצה רק עם נוטלה?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "preferencias",
+      "indice": 142,
+      "original": "פורפליי נורא עם החברים או פורפליי מדהים עם סבא וסבתא?",
+      "propuesta": "משחק מקדים נורא עם החברים או משחק מקדים מדהים עם סבא וסבתא?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "preferencias",
+      "indice": 149,
+      "original": "לראות את ההורים עושים סקס כל יום או להצטרף אליהם פעם אחת?",
+      "propuesta": "לראות את ההורים עושים סקס כל יום למשך שארית חייך או להצטרף אליהם פעם אחת?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "preferencias",
+      "indice": 152,
+      "original": "עולם בלי פורנו או עולם שבו פעם בשנה יש יום כמו The Purge?",
+      "propuesta": "לחיות בעולם בלי פורנו או בעולם שבו פעם בשנה מתרחש «הטיהור»?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "preferencias",
+      "indice": 154,
+      "original": "ספל תה או מים רותחים נופל: לתת לו ליפול על הלפטופ החדש או על איברי המין?",
+      "propuesta": "כוס תה רותח נשפכת. מה עדיף: שתישפך על המחשב החדש שלך או על איברי המין שלך?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "verdades",
+      "indice": 3,
+      "original": "למי הצבעת בבחירות האחרונות?",
+      "propuesta": "לאיזו מפלגה הצבעת בבחירות האחרונות?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "verdades",
+      "indice": 4,
+      "original": "של מי הפרופיל שאת/ה הכי עושה לו סטוקינג?",
+      "propuesta": "אחרי הפרופיל של מי את/ה עוקב/ת באובססיביות?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "verdades",
+      "indice": 6,
+      "original": "אי פעם שלחת ניודים שלך?",
+      "propuesta": "אי פעם שלחת תמונות עירום שלך?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "verdades",
+      "indice": 9,
+      "original": "אי פעם היה לך חלום אירוטי? לספר",
+      "propuesta": "אי פעם היה לך חלום רטוב? לספר עליו"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "verdades",
+      "indice": 11,
+      "original": "אי פעם היה לך הוקאפ עם כמה אנשים באותו לילה?",
+      "propuesta": "אי פעם התמזמזת עם כמה אנשים באותו לילה?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "verdades",
+      "indice": 18,
+      "original": "עם כמה אנשים היה לך הוקאפ?",
+      "propuesta": "עם כמה אנשים התמזמזת?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "verdades",
+      "indice": 24,
+      "original": "כולכם רצים מרתון: מי מגיע ראשון, מי מקיא את הריאות ומי מרמה?",
+      "propuesta": "כולכם רצים מרתון: מי מגיע ראשון, מי כמעט משתעל את הריאות החוצה ומי מרמה?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "verdades",
+      "indice": 33,
+      "original": "מה המשקה האהוב עליך?",
+      "propuesta": "מה הקוקטייל האהוב עליך?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "verdades",
+      "indice": 41,
+      "original": "מה ההרגל הרע הסודי שלך?",
+      "propuesta": "מה התענוג הסודי שלך שקצת מביך אותך להודות בו?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "verdades",
+      "indice": 52,
+      "original": "כמה היית צריך/ה לשתות כדי להתנשק עם ---- עם לשון?",
+      "propuesta": "כמה משקאות היית צריך/ה לשתות כדי להתנשק עם ---- עם לשון?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "verdades",
+      "indice": 55,
+      "original": "כמה זמן עבר מאז שבדקת את הפרופיל של האקס/ית?",
+      "propuesta": "כמה זמן עבר מאז שבדקת את הרשתות החברתיות של האקס/ית?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "verdades",
+      "indice": 60,
+      "original": "של איזה שחקן כאן היית רוצה לראות סרטון XXX?",
+      "propuesta": "של איזה שחקן/ית כאן היית רוצה לראות סרטון פורנו?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "verdades",
+      "indice": 71,
+      "original": "אי פעם התנשקת עם מישהו מאותו מגדר?",
+      "propuesta": "אי פעם התנשקת עם מישהו או מישהי מאותו המין שלך?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "verdades",
+      "indice": 77,
+      "original": "אי פעם עשית משהו כששתית ואחר כך ממש התחרטת?",
+      "propuesta": "אי פעם עשית משהו כשהיית שיכור/ה ואחר כך התחרטת עליו?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "verdades",
+      "indice": 83,
+      "original": "אי פעם עשית סקס עם מישהו מאותו מגדר?",
+      "propuesta": "אי פעם עשית סקס עם מישהו או מישהי מאותו המין שלך?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "verdades",
+      "indice": 89,
+      "original": "אי פעם היה לך חלום אירוטי על מישהו שנמצא כאן?",
+      "propuesta": "אי פעם היה לך חלום רטוב על מישהו שנמצא כאן?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "verdades",
+      "indice": 92,
+      "original": "אי פעם מצצת אצבעות רגליים של מישהו?",
+      "propuesta": "אי פעם מצצת למישהו את כפות הרגליים?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "verdades",
+      "indice": 106,
+      "original": "מה הדבר הכי מביך שעשית כשאת/ה שיכור/ה?",
+      "propuesta": "מה הדבר הכי מביך שעשית כשהיית שיכור/ה?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "verdades",
+      "indice": 108,
+      "original": "מה הדבר הכי מביך שאפשר למצוא בהיסטוריית הדפדפן שלך?",
+      "propuesta": "מה הדבר הכי מביך שאפשר למצוא בהיסטוריית החיפושים שלך?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "verdades",
+      "indice": 119,
+      "original": "מה תעשה/י אם תשלח/י בטעות ניוד לקבוצת הכיתה או העבודה ולא יהיה אפשר למחוק?",
+      "propuesta": "מה תעשה/י אם תשלח/י בטעות תמונת עירום שלך לקבוצת הכיתה או העבודה ולא תוכל/י למחוק אותה?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "verdades",
+      "indice": 120,
+      "original": "מה תעשה/י אם תשמע/י בלילה פורץ נכנס הביתה?",
+      "propuesta": "מה תעשה/י אם תשכב/י במיטה בלילה ותשמע/י מישהו גונב דברים בתוך הבית שלך?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "verdades",
+      "indice": 124,
+      "original": "מה תעשה/י אם מישהו יאיים לחשוף את הסוד הכי גדול שלך וידרוש 40,000 ₪?",
+      "propuesta": "מה תעשה/י אם מישהו יאיים לחשוף את הסוד הכי גדול שלך אם לא תשלם/י לו 33,000 ₪?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "verdades",
+      "indice": 128,
+      "original": "מה תעשה/י אם יציעו לך 20,000 ₪ להתפשט מול 100 אנשים?",
+      "propuesta": "מה תעשה/י אם יציעו לך 17,000 ₪ לעשות סטריפטיז מול 100 אנשים?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "verdades",
+      "indice": 138,
+      "original": "להיעצר על משהו שלא עשית או לתת לחבר/ה להיכנס לכלא על משהו שאת/ה עשית?",
+      "propuesta": "להיכנס לכלא על משהו שלא עשית או לתת לחבר/ה להיכנס לכלא על משהו שעשית?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "verdades",
+      "indice": 146,
+      "original": "היית נפרד/ת מבן/בת הזוג תמורת 4,000,000 ₪?",
+      "propuesta": "היית נפרד/ת מבן/בת הזוג תמורת 3,400,000 ₪?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "verdades",
+      "indice": 161,
+      "original": "אם היית יכול/ה לתת לילד כל שם, איזה שם היית בוחר/ת?",
+      "propuesta": "אם היית צריך/ה לקרוא לילד שלך על שם מקום בעולם, באיזה מקום היית בוחר/ת?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "verdades",
+      "indice": 163,
+      "original": "אם היית מקבל/ת 5 ₪ על כל הוקאפ שהיה לך, מה היית יכול/ה לקנות עכשיו בכסף הזה?",
+      "propuesta": "אם היית מקבל/ת 3 ₪ על כל אדם שהתמזמזת איתו, מה היית יכול/ה לקנות עכשיו בכסף הזה?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "verdades",
+      "indice": 165,
+      "original": "היית אוכל/ת ג׳וק תמורת 1,200 ₪? מה הסכום הכי נמוך?",
+      "propuesta": "היית אוכל/ת ג׳וק תמורת 1,000 ₪? תמורת כמה בדיוק היית מסכים/ה?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "verdades",
+      "indice": 176,
+      "original": "היית מקעקע/ת את הפנים של ---- תמורת 200,000 ₪?",
+      "propuesta": "היית מקעקע/ת את הפנים של ---- על עצמך תמורת 170,000 ₪?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "verdades",
+      "indice": 177,
+      "original": "היית בולע/ת זרע של זר תמורת 2,000 ₪? מה הסכום הכי נמוך?",
+      "propuesta": "היית בולע/ת זרע של זר תמורת 1,700 ₪? מה הסכום הכי נמוך?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "verdades",
+      "indice": 179,
+      "original": "היית עושה סקס עם אדם מאותו מגדר?",
+      "propuesta": "היית עושה סקס עם אדם מאותו המין שלך?"
     }
   ],
   "siguiente": [
     "non_ios",
-    "rules",
+    "retos",
     0
   ]
 }
