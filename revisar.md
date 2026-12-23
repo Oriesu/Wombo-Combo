@@ -240,6 +240,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           283
         ]
+      ],
+      "equipos": [
+        [
+          0,
+          128
+        ]
       ]
     }
   },
@@ -6725,11 +6731,130 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 283,
       "original": "Nepasisekė: atlik #### burpių",
       "propuesta": "Šūdas: padaryk #### burpees."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "equipos",
+      "indice": 0,
+      "original": "----, išgerk po 1 gurkšnį už kiekvieną vienišą žmogų savo komandoje.",
+      "propuesta": "----, išgerk po 1 gurkšnį už kiekvieną poros neturintį žmogų savo komandoje."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "equipos",
+      "indice": 2,
+      "original": "----, tavo komanda sprendžia tavo likimą: išgerk po 1 gurkšnį už kiekvieną suskilusį ar sudaužytą telefono ekraną savo komandoje.",
+      "propuesta": "----, tavo likimas priklauso nuo komandos: išgerk po 1 gurkšnį už kiekvieną sudaužytą ar subraižytą telefono ekraną savo komandoje."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "equipos",
+      "indice": 4,
+      "original": "----, išrink savo komandos žmogų šotui. Jei atsisako – tavo komanda pralaimi raundą.",
+      "propuesta": "----, išrink komandos narį, kuris turi išgerti šotą. Jei atsisako, tavo komanda pralaimi raundą."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "equipos",
+      "indice": 52,
+      "original": "Kiekviena komanda išrenka po žaidėją, kuris išeina iš kambario. Tada komandos ant savo narių kūnų paslepia po 3 daiktus. Užrištomis akimis atstovai turi 2 minutes surasti priešininkų daiktus.",
+      "propuesta": "Kiekviena komanda išrenka po žaidėją, kuris išeina iš kambario. Kai jie išeina, komandos ant savo narių kūnų paslepia po 3 daiktus. Užrištomis akimis atstovai turi 2 minutes surasti priešininkų daiktus. Laimi komanda, radusi daugiau daiktų."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "equipos",
+      "indice": 54,
+      "original": "Kiekviena komanda išrenka geriausias šlaunis turintį žaidėją. Per 20 sekundžių padarykite kuo daugiau pritūpimų.",
+      "propuesta": "Kiekviena komanda išrenka gražiausias šlaunis turintį žaidėją. Abu atstovai varžosi, kuris per 20 sekundžių padarys daugiau pritūpimų. Daugiau pritūpimų padaręs žaidėjas laimi."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "equipos",
+      "indice": 56,
+      "original": "Kiekviena komanda išrenka po atstovą ir abu prisipildo taures. Pirmas išgėręs ir sėkmingai atlikęs flip cup laimi.",
+      "propuesta": "Kiekviena komanda išrenka po atstovą, abu prisipildo taures. Pirmas išgėręs ir sėkmingai atlikęs flip cup (pirštu apvertęs puodelį ant stalo) laimi."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "equipos",
+      "indice": 66,
+      "original": "Daugiausia vienišų žmonių turinti komanda kelia tostą už gerą gyvenimą.",
+      "propuesta": "Daugiausia poros neturinčių žmonių turinti komanda kelia tostą už gerą gyvenimą."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "equipos",
+      "indice": 69,
+      "original": "Komanda su pilniausiomis taurėmis jas išgeria. Komandos nariai gali padėti vieni kitiems.",
+      "propuesta": "Komanda, kurios taurės pilniausios, išgeria jų turinį iki galo. Komandos nariai gali padėti vieni kitiems."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "equipos",
+      "indice": 86,
+      "original": "Daugiausia telefono atminties naudojantis žaidėjas atneša savo komandai pergalę.",
+      "propuesta": "Žaidėjas, kurio telefone užimta daugiausia gigabaitų, atneša savo komandai pergalę."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "equipos",
+      "indice": 92,
+      "original": "Toliausiai iki čia keliavęs žaidėjas paskiria kitai komandai 5 gurkšnius.",
+      "propuesta": "Toliausiai iki čia keliavęs žaidėjas paskirsto 5 gurkšnius kitos komandos nariams."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "equipos",
+      "indice": 93,
+      "original": "Paskutinį kartą seksą turėjęs žaidėjas atneša komandai pergalę.",
+      "propuesta": "Žaidėjas, kuris mylėjosi vėliausiai, atneša savo komandai pergalę."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "equipos",
+      "indice": 95,
+      "original": "Pirma komanda, pasidariusi grupinę asmenukę, kurioje visi rodo tą pačią veido išraišką ar gestą, laimi.",
+      "propuesta": "Pirma komanda, pasidariusi grupinį selfie, kuriame visi rodo tą patį gestą, laimi."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "equipos",
+      "indice": 105,
+      "original": "Komanda, lėčiausiai ir dramatiškiausiai sudainavusi „Happy Birthday“, laimi.",
+      "propuesta": "Komanda, lėčiausiai ir dramatiškiausiai sudainavusi „Su gimimo diena“, laimi."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "equipos",
+      "indice": 109,
+      "original": "Komanda, kartu mokanti daugiausia Lietuvos krepšinio rinktinės skanduočių ar dainų, laimi.",
+      "propuesta": "Laimi komanda, galinti choru sudainuoti daugiausia „Eurovizijos“ dainų priedainių."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "equipos",
+      "indice": 111,
+      "original": "Laimi komanda, kurios nariai iš viso turi daugiausiai laikrodžių ir žiedų",
+      "propuesta": "Laimi komanda, kurios nariai iš viso turi daugiausia laikrodžių ir žiedų."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "equipos",
+      "indice": 118,
+      "original": "Komandos paeiliui sugalvoja pasiteisinimus, kodėl atšaukia išėjimą. Pasikartojusi arba idėjų pritrūkusi komanda pralaimi raundą.",
+      "propuesta": "Komandos paeiliui sugalvoja pasiteisinimus, kodėl atšaukia planuotą susitikimą. Pasikartojusi arba idėjų pritrūkusi komanda pralaimi raundą."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "equipos",
+      "indice": 128,
+      "original": "Valar Drinkghulis: atsistokite komandomis vieni prieš kitus ir estafetės principu kuo greičiau baikite savo gėrimus. Pirma baigusi komanda laimi žaidimą.",
+      "propuesta": "Valar Drinkghulis: pasidalykite į dvi komandas ir atsistokite vieni prieš kitus. Surenkite estafetę — kuo greičiau iki galo išgerkite savo gėrimus. Pirma baigusi komanda laimi žaidimą."
     }
   ],
   "siguiente": [
     "non_ios",
-    "equipos",
+    "beber",
     0
   ]
 }
