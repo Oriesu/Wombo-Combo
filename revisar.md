@@ -238,7 +238,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          179
+          239
         ]
       ]
     }
@@ -6564,12 +6564,110 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 174,
       "original": "Pamėgdžiok ką nors iš grupės ir leisk kitiems atspėti. Jei neatspėja – gerk 2 gurkšnius.",
       "propuesta": "Pamėgdžiok ką nors iš grupės ir leisk kitiems atspėti, kas tai, arba gerk 2 gurkšnius."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 183,
+      "original": "Pamėgdžiok orgazmą vokiškai.",
+      "propuesta": "Suvaidink orgazmą vokiškai."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 185,
+      "original": "Suvaidink garsų filmą. Pirmas atspėjęs paskiria 3 gurkšnius.",
+      "propuesta": "Suvaidink garsų filmą. Pirmas atspėjęs kitiems paskiria 3 gurkšnius."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 198,
+      "original": "Mesk monetą. Skaičius – 4 gurkšniai. Herbas – 5. Nepasisekė.",
+      "propuesta": "Mesk monetą. Skaičius — gerk 4 gurkšnius. Herbas — gerk 5 gurkšnius. Nepasisekė."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 201,
+      "original": "Paskambink atsitiktiniam žmogui ir pamėgdžiok orgazmą patiriantį senuką arba gerk 5 gurkšnius.",
+      "propuesta": "Paskambink atsitiktiniam žmogui ir pamėgdžiok senyvo žmogaus orgazmą arba gerk 5 gurkšnius."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 206,
+      "original": "Paskambink pirmam kontaktui iš M raidės, išskyrus mamą, ir padainuok „Happy Birthday“. Jei padarai – išrink žaidėją, kuris išgers visą savo gėrimą.",
+      "propuesta": "Paskambink pirmam kontaktui, kurio vardas prasideda raide M (mama nesiskaito), ir padainuok „Su gimimo diena“. Jei padarysi, išrink žaidėją, kuris iki galo išgers savo gėrimą."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 208,
+      "original": "Nusiųsk kam nors „WhatsApp“ balso žinutę ir apsimesk, kad patiri geriausią savo orgazmą.",
+      "propuesta": "Nusiųsk kam nors „WhatsApp“ balso žinutę, kurioje suvaidini geriausią savo orgazmą."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 209,
+      "original": "Nusiųsk pikantišką nuotrauką žaidėjui, kurio vardas ----, per „WhatsApp“.",
+      "propuesta": "Per „WhatsApp“ nusiųsk sexy nuotrauką žaidėjui, kurio vardas ----."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 212,
+      "original": "Pantomima parodyk kitiems: pabusti su erekcija.",
+      "propuesta": "Šarados! Suvaidink, kaip atsibundi su erekcija, kad kiti atspėtų."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 213,
+      "original": "Pantomima parodyk kitiems: laižyti sėklidę.",
+      "propuesta": "Šarados! Suvaidink, kaip laižai kiaušą, kad kiti atspėtų."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 214,
+      "original": "Pantomima parodyk kitiems: užsidėti prezervatyvą.",
+      "propuesta": "Šarados! Suvaidink, kaip užsimauni prezervatyvą, kad kiti atspėtų."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 223,
+      "original": "Apsimesk alergišku alkoholiui ir kad ištino liežuvis. Vieną raundą laikyk iškištą liežuvį arba gerk 5 gurkšnius.",
+      "propuesta": "Apsimesk, kad esi alergiškas alkoholiui ir tau ištino liežuvis. Vieną raundą žaisk iškišęs liežuvį arba gerk 5 gurkšnius."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 227,
+      "original": "Prisiglaudęs pašok su žaidėju iš dešinės arba gerk 3 gurkšnius.",
+      "propuesta": "Pasitrindamas užpakaliu pašok su žaidėju iš dešinės arba gerk 3 gurkšnius."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 230,
+      "original": "30 sekundžių atkišk užpakalį, o grupė nubalsuoja, ar jis geras. Jei ne – gerk 2 gurkšnius. Jei taip – 3.",
+      "propuesta": "30 sekundžių atkišk užpakalį, kad grupė nubalsuotų, ar turi puikią šikną. Jei ne — gerk 2 gurkšnius, jei taip — 3."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 239,
+      "original": "Nenaudodamas rankų nurenk vieną drabužį nuo kito žaidėjo arba gerk 3 gurkšnius.",
+      "propuesta": "Nenaudodamas rankų nuvilk kitam žaidėjui vieną drabužį arba gerk 3 gurkšnius."
     }
   ],
   "siguiente": [
     "non_ios",
     "retos",
-    180
+    240
   ]
 }
 <!-- AUDIT-END -->
