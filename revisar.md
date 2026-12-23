@@ -256,6 +256,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           720
         ]
+      ],
+      "beber": [
+        [
+          0,
+          87
+        ]
       ]
     }
   },
@@ -8337,11 +8343,193 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 716,
       "original": "हम एहिजा मौजूद केहू से कभी हुकअप ना करब",
       "propuesta": "हम एहिजा मौजूद केहू से कभी चुम्मा-चाटी ना करब"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "beber",
+      "indice": 0,
+      "original": "---- आउर तू बोतल पलट करऽ। जे पहिले सफल होई ऊ दोसरा के पिलइतइ",
+      "propuesta": "---- आउ तू बोतल फ्लिप करऽ: बोतल उछालके सीधा खड़ा करऽ। जे पहिले सफल होई ऊ दोसरा के पिलइतइ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "beber",
+      "indice": 8,
+      "original": "सबसे छोट खिलाड़ी पीतइ—शायद इत्र बन जाए",
+      "propuesta": "सबसे छोट कद वाला खिलाड़ी पीतइ—शायद थोड़ा लमहर हो जाए"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "beber",
+      "indice": 16,
+      "original": "सबसे हाल में ब्रेकअप वाला पीतइ",
+      "propuesta": "जेकर सबसे हाल में ब्रेकअप भइल हइ ऊ पीतइ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "beber",
+      "indice": 17,
+      "original": "सबसे खराब संगीत स्वाद वाला पीतइ",
+      "propuesta": "जेकर गाना के पसंद सबसे खराब हइ ऊ पीतइ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "beber",
+      "indice": 21,
+      "original": "सबसे अच्छा संगीत स्वाद वाला पीतइ",
+      "propuesta": "जेकर गाना के पसंद सबसे बढ़िया हइ ऊ पीतइ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "beber",
+      "indice": 25,
+      "original": "सबसे हाल में मेसेज मेसेज भेजे वाला पीतइ",
+      "propuesta": "सबसे हाल में मेसेज भेजे वाला पीतइ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "beber",
+      "indice": 33,
+      "original": "सबसे जादे फ्लर्ट/हुकअप करे वाला पीतइ",
+      "propuesta": "सबसे जादे लोग के पटावे वाला पीतइ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "beber",
+      "indice": 35,
+      "original": "चप्पल/फ्लिप-फ्लॉप पहिनल खिलाड़ी पीतइ",
+      "propuesta": "चप्पल पहिनल खिलाड़ी पीतइ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "beber",
+      "indice": 49,
+      "original": "Smokers drink",
+      "propuesta": "सिगरेट पीए वाला सब पीतइ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "beber",
+      "indice": 52,
+      "original": "Pisces drink",
+      "propuesta": "मीन राशि वाला सब पीतइ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "beber",
+      "indice": 53,
+      "original": "1.75 m से लंबा सब पीतइ",
+      "propuesta": "1.75 मीटर से लमहर सब पीतइ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "beber",
+      "indice": 54,
+      "original": "1.75 m से छोट सब पीतइ",
+      "propuesta": "1.75 मीटर से छोट सब पीतइ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "beber",
+      "indice": 56,
+      "original": "गाड़ी चलाना लाइसेंस वाला सब पीतइ",
+      "propuesta": "ड्राइविंग लाइसेंस वाला सब पीतइ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "beber",
+      "indice": 59,
+      "original": "जेकर फोन के परदा चटक गेल हइ भा ओकरा पर खरौंच हइ, ऊ पियइ।",
+      "propuesta": "जेकर फोन के स्क्रीन फाटल कि खरोंचल हइ ऊ पीतइ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "beber",
+      "indice": 60,
+      "original": "पालतू वाला सब पीतइ",
+      "propuesta": "जेकरा पालतू जानवर हइ ऊ पीतइ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "beber",
+      "indice": 63,
+      "original": "Single people drink",
+      "propuesta": "जे सिंगल हइ ऊ पीतइ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "beber",
+      "indice": 66,
+      "original": "जेकर नाम में A हइ ऊ पीतइ",
+      "propuesta": "जेकर नाम में अ कि आ के आवाज हइ ऊ पीतइ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "beber",
+      "indice": 67,
+      "original": "जेकर नाम में E हइ ऊ पीतइ",
+      "propuesta": "जेकर नाम में ए के आवाज हइ ऊ पीतइ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "beber",
+      "indice": 68,
+      "original": "जेकर नाम में I हइ ऊ पीतइ",
+      "propuesta": "जेकर नाम में इ कि ई के आवाज हइ ऊ पीतइ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "beber",
+      "indice": 69,
+      "original": "जेकर नाम में O हइ ऊ पीतइ",
+      "propuesta": "जेकर नाम में ओ के आवाज हइ ऊ पीतइ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "beber",
+      "indice": 70,
+      "original": "जेकर नाम में U हइ ऊ पीतइ",
+      "propuesta": "जेकर नाम में उ कि ऊ के आवाज हइ ऊ पीतइ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "beber",
+      "indice": 75,
+      "original": "अन्हार बाल वाला सब पीतइ",
+      "propuesta": "करिया कि गाढ़ रंग के बाल वाला सब पीतइ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "beber",
+      "indice": 76,
+      "original": "80 kg से जादे वजन वाला अपन पेय खतम करे",
+      "propuesta": "80 किलो से जादे वजन वाला अपन पेय खतम करे"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "beber",
+      "indice": 77,
+      "original": "70 kg से कम वजन वाला पीतइ",
+      "propuesta": "70 किलो से कम वजन वाला पीतइ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "beber",
+      "indice": 79,
+      "original": "हल्का त्वचा रंग वाला सब पीतइ",
+      "propuesta": "गोर रंग के चमड़ी वाला सब पीतइ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "beber",
+      "indice": 81,
+      "original": "सब खिलाड़ी के उपनाम बोलऽ। हर गलती पर 1 घूँट",
+      "propuesta": "सब खिलाड़ी के सरनेम बोलऽ। हर गलत जवाब पर 1 घूँट पीऽ"
     }
   ],
   "siguiente": [
     "non_ios",
-    "beber",
+    "impostorComunes",
     0
   ]
 }
