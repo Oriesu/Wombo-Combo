@@ -1,1 +1,1 @@
-game_data_en_POLYNESIA.json
+game_data_en_SAMOA.json
