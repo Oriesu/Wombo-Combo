@@ -139,6 +139,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           133
         ]
+      ],
+      "preferencias": [
+        [
+          0,
+          79
+        ]
       ]
     },
     "non_ios": {
@@ -2600,12 +2606,369 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 130,
       "original": "Nuu ɓe a pɛli work kɛ farm ma?",
       "propuesta": "Nuu ɓe a pɛli tii kɛ kpâlan ma?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "preferencias",
+      "indice": 1,
+      "original": "Public pool wɔ ya kpele loo croissant ɓe a gɔ garbage su li?",
+      "propuesta": "Public pool wɔ ya kpele loo croissant ɓe a gɔ garbage su mii?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "preferencias",
+      "indice": 2,
+      "original": "Shot kpele hairy navel su loo kiss kɛ nuu da ɓe teeth gbi fe a ya?",
+      "propuesta": "Shot kpele hairy navel su loo kiss kɛ nuu da ɓe nyiiŋ gbi fe a ya?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "preferencias",
+      "indice": 3,
+      "original": "E sex change siŋ kele e sneeze loo e fe baby da cupcake distinguish?",
+      "propuesta": "E sex change siŋ kele e sneeze loo e fe lôkuro da cupcake distinguish?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "preferencias",
+      "indice": 5,
+      "original": "Porridge li year 1 loo e little toe hit furniture ma day kele month 3?",
+      "propuesta": "Porridge mii káraŋ 1 loo e little kɔɔ-gbua hit furniture ma yele kele yálɔŋ 3?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "preferencias",
+      "indice": 6,
+      "original": "Salad tɔnɔ li nɔ e life gbɛli loo human flesh li siŋ 1?",
+      "propuesta": "Salad tɔnɔ mii nɔ e life gbɛli loo human flesh mii siŋ 1?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "preferencias",
+      "indice": 7,
+      "original": "E pet li loo e lɛɛ a e li?",
+      "propuesta": "E pet mii loo e lɛɛ a e mii?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "preferencias",
+      "indice": 8,
+      "original": "Live nuu da ɓe a song kɛ off-key always loo nuu ɓe a wɛli cooking ma kɛɛ a cooking nyɔ kpɔ?",
+      "propuesta": "Live nuu da ɓe a wúle kɛ off-key always loo nuu ɓe a wɛli yili ma kɛɛ a yili nyɔ kpɔ?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "preferencias",
+      "indice": 11,
+      "original": "E ex wɔ old photo like accidentally loo nude send accidentally work WhatsApp group su?",
+      "propuesta": "E ex wɔ old photo like accidentally loo nude send accidentally tii WhatsApp group su?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "preferencias",
+      "indice": 12,
+      "original": "Homeless-nuu hair gɔ teeth ma loo cocaine-gorilla lɛɛ e masturbate force kpɔ ma?",
+      "propuesta": "Homeless-nuu hair gɔ nyiiŋ ma loo cocaine-gorilla lɛɛ e masturbate force kpɔ ma?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "preferencias",
+      "indice": 13,
+      "original": "Wake car trunk su nɔ e fe kɔlɔŋ e li a su ɲa loo e car trunk open da gɛ nuu sleep a su?",
+      "propuesta": "Wake kélen trunk su nɔ e fe kɔlɔŋ e li a su ɲa loo e kélen trunk open da gɛ nuu sleep a su?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "preferencias",
+      "indice": 14,
+      "original": "Dissolve siŋ rain e ma taa loo dog-ŋai lìn e kaa li-mɛni lɛlɛ?",
+      "propuesta": "Dissolve siŋ tina e ma taa loo yila-ŋai lìn e kaa mii-sɛŋ lɛlɛ?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "preferencias",
+      "indice": 16,
+      "original": "Work ɓe a pay lɛlɛ kpɔ kula contact tɔnɔ da nuu kele e nyɔ, loo child-ŋai save work kɛ hard nɔ pay kɛdɛ da praise fe?",
+      "propuesta": "Tii ɓe a pay lɛlɛ kpɔ kula contact tɔnɔ da nuu kele e nyɔ, loo Africa nia-pelee save tii kɛ hard nɔ pay kɛdɛ da praise fe?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "preferencias",
+      "indice": 17,
+      "original": "Constipation year 1 loo diarrhea year 1?",
+      "propuesta": "Constipation káraŋ 1 loo diarrhea káraŋ 1?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "preferencias",
+      "indice": 18,
+      "original": "World Cup final wɔ last penalty miss loo work ɓe e lono child-ŋai ma gɛɛ dí favorite character fe exist?",
+      "propuesta": "World Cup final wɔ last penalty miss loo tii ɓe e lono nia-pelee ma gɛɛ Santa Claus fe exist?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "preferencias",
+      "indice": 20,
+      "original": "Money kɛtɛ gɛ ɓe a change e life loo gɛ e best friend win 20 siŋ a ɓuri?",
+      "propuesta": "Sɛŋ-kau gɛ US$45,000 (GNF 300,000,000) loo gɛ e wɔ barân lɛlɛ kpɔ win US$900,000 (GNF 6,000,000,000)?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "preferencias",
+      "indice": 21,
+      "original": "Lottery win loo e worst enemy e seo-kau kele lose?",
+      "propuesta": "Lottery win loo e worst enemy a sɛŋ-kau kele lose?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "preferencias",
+      "indice": 22,
+      "original": "« Waka Waka » kpɔ bɔ orgasm kele ma loo orgasm gɛ Shakira song kele ma?",
+      "propuesta": "« Waka Waka » kpɔ bɔ orgasm kele ma loo orgasm gɛ Shakira wúle kele ma?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "preferencias",
+      "indice": 23,
+      "original": "Lono Mickey Mouse wɔ voice ma loo e thought kele maŋ 50-year smoker truck-driver voice ma?",
+      "propuesta": "Lono Mickey Mouse wɔ woo ma loo e thought kele maŋ káraŋ 50 smoker truck-driver woo ma?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "preferencias",
+      "indice": 24,
+      "original": "E secondary-school exam kele kɛ pulu loo e last study-year tɔnɔ kɛ pulu tɔŋ first day ma?",
+      "propuesta": "E secondary-school exam kele kɛ pulu loo COVID-19 quarantine tɔŋ pulu first yele ma?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "preferencias",
+      "indice": 26,
+      "original": "Dentist ma li week kele loo proctologist ma li month kele?",
+      "propuesta": "Dentist ma li week kele loo proctologist ma li yálɔŋ kele?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "preferencias",
+      "indice": 27,
+      "original": "E daa nɔ Adolf Hitler loo e face kaa a wɔ, moustache da?",
+      "propuesta": "E laa nɔ Adolf Hitler loo e neyen kaa a wɔ, moustache da?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "preferencias",
+      "indice": 28,
+      "original": "Age 40 ma e income nɔ mu ɓuri e friend kele loo e income nɔ ŋu ɓuri dí kele kɛɛ e gɛ dí year su siŋ 1?",
+      "propuesta": "Káraŋ 40 ma e income nɔ mu ɓuri e wɔ barâa kele loo e income nɔ ŋu ɓuri dí kele kɛɛ e gɛ dí káraŋ su siŋ 1?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "preferencias",
+      "indice": 30,
+      "original": "Cry orgasm kele ma loo orgasm gɛ siŋ kele e cry?",
+      "propuesta": "Wɔlo orgasm kele ma loo orgasm gɛ siŋ kele e wɔlo?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "preferencias",
+      "indice": 32,
+      "original": "Last panda-ŋai kill nɔ nuu fe kɔlɔŋ loo e boss e shame kɛ day kele workmate-ŋai yala?",
+      "propuesta": "Last panda-ŋai kill nɔ nuu fe kɔlɔŋ loo e boss e shame kɛ yele kele workmate-ŋai yala?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "preferencias",
+      "indice": 33,
+      "original": "Urine gɔ mouth ma loo li-mɛni li butt ma?",
+      "propuesta": "Urine gɔ e la ma loo mii-sɛŋ mii kpála ma?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "preferencias",
+      "indice": 34,
+      "original": "Grape pee loo pineapple shit?",
+      "propuesta": "Grape pee loo kwí-tou shit?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "preferencias",
+      "indice": 35,
+      "original": "Pee e maa ma siŋ kele e laugh loo shit e maa ma siŋ kele e fear?",
+      "propuesta": "Pee e maa ma siŋ kele e yɛle loo shit e maa ma siŋ kele e fear?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "preferencias",
+      "indice": 37,
+      "original": "Ku virgin loo first sex kɛ day 1 nɔ e ku da gɛ gɛɛ e life tɔnɔ waste?",
+      "propuesta": "Ku virgin loo file sex kɛ yele 1 nɔ e ku da gɛ gɛɛ e life tɔnɔ waste?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "preferencias",
+      "indice": 41,
+      "original": "E fe wash e maa gbɛɣɛ loo e fe masturbate gbɛɣɛ?",
+      "propuesta": "E fe waa e maa gbɛɣɛ loo e fe masturbate gbɛɣɛ?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "preferencias",
+      "indice": 42,
+      "original": "seye same maa-gba month 1 loo shower fe month 1?",
+      "propuesta": "seye same maa-gba yálɔŋ 1 loo shower fe yálɔŋ 1?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "preferencias",
+      "indice": 47,
+      "original": "Vacation fe gbɛɣɛ loo political speech hour 1 maŋ morning kele?",
+      "propuesta": "Vacation fe gbɛɣɛ loo Fidel Castro wɔ speech hour 1 maŋ yele-waa kele?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "preferencias",
+      "indice": 50,
+      "original": "War su nɔ year 1 loo prison su nɔ year 1?",
+      "propuesta": "War su nɔ káraŋ 1 loo prison su nɔ káraŋ 1?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "preferencias",
+      "indice": 51,
+      "original": "Year tɔnɔ nɔ 40°C su loo -10°C su?",
+      "propuesta": "Káraŋ tɔnɔ nɔ 40°C su loo -10°C su?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "preferencias",
+      "indice": 53,
+      "original": "E bɔ hour 8 nyii minute 10 su, kɛɛ e wake kpɔ bɔ « Ŋa toaster kaa! » minute 30 su, loo nyii maakpaa fe gbɛɣɛ kɛɛ day kele hour 2 tɔɔ abe mannequin, move fe?",
+      "propuesta": "E bɔ hour 8 nyii minute 10 su, kɛɛ e wake kpɔ bɔ « Ŋa toaster kaa! » minute 30 su, loo nyii maakpaa fe gbɛɣɛ kɛɛ yele kele hour 2 tɔɔ abe mannequin, move fe?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "preferencias",
+      "indice": 55,
+      "original": "Day kele time minute 5 wɛɛ back kɛɛ tee e chase hour 24 su, loo day kele time minute 5 stop kɛɛ e body hair kele lose?",
+      "propuesta": "Yele kele tãi minute 5 wɛɛ back kɛɛ tɛɛ e chase hour 24 su, loo yele kele tãi minute 5 stop kɛɛ e kpono hair kele lose?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "preferencias",
+      "indice": 57,
+      "original": "Room kele e su li, circus wele too, loo nuu kele relief da hands clap siŋ kele e gɔ?",
+      "propuesta": "Lôm po kele e su li, circus wúle too, loo nuu kele relief da hands clap siŋ kele e gɔ?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "preferencias",
+      "indice": 58,
+      "original": "E trousers pulu siŋ kele e sneeze, loo kpɔ bɔ abe goat siŋ kele e yawn?",
+      "propuesta": "E trousers pulu siŋ kele e sneeze, loo kpɔ bɔ abe boli siŋ kele e yawn?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "preferencias",
+      "indice": 59,
+      "original": "Siŋ team ɓe e support score, nuu ɓe a nɔ e yala e hit kɛtɛ, loo e biggest rival win tournament kɛtɛ kele?",
+      "propuesta": "Siŋ e country wɔ football team score, nuu ɓe a nɔ e yala e hit kɛtɛ, loo e country's team-best-player nɔ rival country ma da rival team World Cup win?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "preferencias",
+      "indice": 60,
+      "original": "Message kele e send lɛɛ e partner ma gbɛlimaŋ loo hamster tɔnɔ decide e day lɛlɛ loo nyɔ day kele?",
+      "propuesta": "WhatsApp wèlêê kele e send lɛɛ e partner ma gbɛlimaŋ loo hamster tɔnɔ decide e yele lɛlɛ loo nyɔ yele kele?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "preferencias",
+      "indice": 61,
+      "original": "Stranger-ŋai e taa conga-dance su siŋ kele e gɔ e pɛrɛ loo wake « YMCA » ma day kele?",
+      "propuesta": "Stranger-ŋai e taa conga-dance su siŋ kele e gɔ e pɛrɛ loo wake « YMCA » ma yele kele?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "preferencias",
+      "indice": 62,
+      "original": "Li e boss da lono siŋ kele a toilet su li loo work nɔ e diaper change sumo-fight pulu?",
+      "propuesta": "Li e boss da lono siŋ kele a kpó-pɛrɛ su li loo tii nɔ e diaper change sumo-fight pulu?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "preferencias",
+      "indice": 63,
+      "original": "Year 1 su voice-message kele 10 minute ɓuri loo week kele e ex wɔ photo gɛ a new partner da?",
+      "propuesta": "Káraŋ 1 su voice-wèlêê kele 10 minute ɓuri loo week kele e ex wɔ photo gɛ a new partner da?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "preferencias",
+      "indice": 64,
+      "original": "Next political leader nɔ religious extremist loo team ɓe e support fe qualify tournament kɛtɛ ma gbɛɣɛ?",
+      "propuesta": "Next president nɔ religious extremist loo e country wɔ football team fe qualify World Cup ma gbɛɣɛ?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "preferencias",
+      "indice": 66,
+      "original": "Drug 20 kg gɛ e bag su loo corpse gɛ e car trunk su?",
+      "propuesta": "Drug 20 kg gɛ e bɔrɔ su loo corpse gɛ e kélen trunk su?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "preferencias",
+      "indice": 67,
+      "original": "Nuu kele lìn gɛɛ e idiot loo nuu kele lìn gɛɛ e bad bed su?",
+      "propuesta": "Nuu kele lìn gɛɛ e idiot loo nuu kele lìn gɛɛ e sex kɛ nyɔ?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "preferencias",
+      "indice": 68,
+      "original": "Museum kɛ exhibition e love-life tɔnɔ pɔɔ loo sleep month 1 garbage truck su?",
+      "propuesta": "National museum kɛ exhibition e love-life tɔnɔ pɔɔ loo nyii yálɔŋ 1 garbage truck su?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "preferencias",
+      "indice": 69,
+      "original": "Always slowest queue/road tɔŋ loo always toilet occupied siŋ e maakpaa a?",
+      "propuesta": "Always slowest queue/peré tɔŋ loo always kpó-pɛrɛ occupied siŋ e maakpaa a?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "preferencias",
+      "indice": 74,
+      "original": "Child small kele e ma finger tɔŋ da cry, loo nuu old kele lìn gɛɛ e dí wɔ sɛŋ-kau debt ya?",
+      "propuesta": "Lôlon kuro-te kele e ma finger tɔŋ da wɔlo, loo nuu pɔlɔ kele lìn gɛɛ e dí wɔ sɛŋ-kau debt ya?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "preferencias",
+      "indice": 75,
+      "original": "Nuu kele lìn gɛɛ Earth flat loo nuu kele eat mouth open?",
+      "propuesta": "Nuu kele lìn gɛɛ Earth flat loo nuu kele mii e la open?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "preferencias",
+      "indice": 77,
+      "original": "E mother erotic story write ɓe e kaa main character loo e in-law-ŋai e nude portrait lɛɛ living-room su?",
+      "propuesta": "E lee erotic kwèlèŋ pɔye ɓe e kaa main character loo e in-law-ŋai e nude portrait lɛɛ living-room su?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "preferencias",
+      "indice": 78,
+      "original": "E mother e kpɛlɛ leash ma loo a e carry e yee su always?",
+      "propuesta": "E lee e kpɛlɛ leash ma loo a e carry e yee su always?"
     }
   ],
   "siguiente": [
     "ios",
     "preferencias",
-    0
+    80
   ]
 }
 <!-- AUDIT-END -->
