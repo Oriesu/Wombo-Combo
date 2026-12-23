@@ -181,6 +181,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           128
         ]
+      ],
+      "beber": [
+        [
+          0,
+          87
+        ]
       ]
     }
   },
@@ -11384,11 +11390,221 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 128,
       "original": "Valar Drinkghulis: ދެ ޓީމް އަށް ބަހާ، ކުރިމަތި ކުރާފައި ރިލޭ ރޭސް އެއްގައި ބުއިން ނިމާލާ. ފުރަތަމަ ނިމާލާ ޓީމް ކުޅިވަރު މޮޅު",
       "propuesta": "Valar Drinkghulis: ދެ ޓީމަކަށް ބަހައި މޫނަށް މޫނު ވާގޮތަށް ތިބޭ. އެކަކު ފަހުން އަނެކަކު ތަށި ހުސްކުރުމުގެ މުބާރާތެއް ކުރޭ. ފުރަތަމަ ނިމާލާ ޓީމް ކުޅިވަރު މޮޅު"
+    },
+    {
+      "ruta": "non_ios/game_data_dv.json",
+      "lista": "beber",
+      "indice": 0,
+      "original": "---- އާ ތިބާ ބޮޓަލް ފްލިޕް ކުރޭ. ފުރަތަމަ ކާމިޔާބުވާ މީހާ އަނެއް މީހާ ބުއިން ހަދާ",
+      "propuesta": "---- އާ ތިބާ ބޮޓަލެއް އުކާ ދަމަހަލައި ތެދުކޮށް ބަހައްޓަން މުބާރާތް ކުރޭ. ފުރަތަމަ ކާމިޔާބުވާ މީހާ އަނެއް މީހަށް ބޯން ބުނާނެ"
+    },
+    {
+      "ruta": "non_ios/game_data_dv.json",
+      "lista": "beber",
+      "indice": 6,
+      "original": "ފޯނު އަށް އެންމެ އާދަވެފައި މީހާ ބޯ",
+      "propuesta": "ފޯނު ބެލުމާ އެންމެ އާދަވެފައިވާ މީހާ ބޯ"
+    },
+    {
+      "ruta": "non_ios/game_data_dv.json",
+      "lista": "beber",
+      "indice": 8,
+      "original": "އެންމެ ކުރު މީހާ ބޯ، ޕަރފިއުމް ވާން",
+      "propuesta": "އެންމެ ކުރު މީހާ ބޯ، އަތަރަކަށް ވާން"
+    },
+    {
+      "ruta": "non_ios/game_data_dv.json",
+      "lista": "beber",
+      "indice": 12,
+      "original": "އެންމެ އަގުހެޔޮ މީހާ ބޯ",
+      "propuesta": "ފައިސާ ހޭދަކުރަން އެންމެ ހިތްނުރުހޭ މީހާ ބޯ"
+    },
+    {
+      "ruta": "non_ios/game_data_dv.json",
+      "lista": "beber",
+      "indice": 15,
+      "original": "ޖިންސީ ގުޅުން އަށް އެންމެ މަޖުބޫރު މީހާ ބޯ",
+      "propuesta": "ޖިންސީ ގުޅުން ކުރަން އެންމެ ބޭނުންވެ ހިތްއެދޭ މީހާ ބޯ"
+    },
+    {
+      "ruta": "non_ios/game_data_dv.json",
+      "lista": "beber",
+      "indice": 17,
+      "original": "މިއުޒިކް ކަމުދާ ގޮތް އެންމެ ނުބައި މީހާ ބޯ",
+      "propuesta": "ލަވަ ހޮވާ ގޮތް އެންމެ ނުބައި މީހާ ބޯ"
+    },
+    {
+      "ruta": "non_ios/game_data_dv.json",
+      "lista": "beber",
+      "indice": 21,
+      "original": "މިއުޒިކް ކަމުދާ ގޮތް އެންމެ މޮޅު މީހާ ބޯ",
+      "propuesta": "ލަވަ ހޮވާ ގޮތް އެންމެ މޮޅު މީހާ ބޯ"
+    },
+    {
+      "ruta": "non_ios/game_data_dv.json",
+      "lista": "beber",
+      "indice": 23,
+      "original": "ޕާޓްނަރު ނޫން މީހަކު ފަހުންމެ ބޮސް ކުރި މީހާ ބޯ",
+      "propuesta": "އަމިއްލަ ލޯބިވެރިޔާ ނޫން މީހަކު އެންމެ ފަހުން ބޮސްކުރި މީހާ ބޯ"
+    },
+    {
+      "ruta": "non_ios/game_data_dv.json",
+      "lista": "beber",
+      "indice": 25,
+      "original": "ފަހުންމެ ލިޔުން މެސެޖް ފޮނުވި މީހާ ބޯ",
+      "propuesta": "އެންމެ ފަހުން ލިޔުމެއް ފޮނުވި މީހާ ބޯ"
+    },
+    {
+      "ruta": "non_ios/game_data_dv.json",
+      "lista": "beber",
+      "indice": 27,
+      "original": "ފަހުންމެ ޕޯން ބެލި މީހާ ބޯ",
+      "propuesta": "ޖިންސީ މަންޒަރުތައް ހިމެނޭ ވީޑިއޯއެއް އެންމެ ފަހުން ބެލި މީހާ ބޯ"
+    },
+    {
+      "ruta": "non_ios/game_data_dv.json",
+      "lista": "beber",
+      "indice": 28,
+      "original": "ފަހުންމެ ތިންމީހުންގެ ބޮސް ކުރި މީހާ ބޯ",
+      "propuesta": "ތިން މީހުން އެއްކޮށް ބޮސްކުރި ކަމެއްގައި އެންމެ ފަހުން ބައިވެރިވި މީހާ ބޯ"
+    },
+    {
+      "ruta": "non_ios/game_data_dv.json",
+      "lista": "beber",
+      "indice": 31,
+      "original": "ފޯނު ގައި ނުކިޔާ ނޮޓިފިކޭޝަން ކޮންމެ އެއްޗަކަށް 1 ސިޕް ބޯ",
+      "propuesta": "ފޯނުގައި އަދި ނުކިޔާ ހުރި ކޮންމެ އެންގުމަކަށް 1 ސިޕް ބޯ"
+    },
+    {
+      "ruta": "non_ios/game_data_dv.json",
+      "lista": "beber",
+      "indice": 33,
+      "original": "އެންމެ ގިނަ ފްލާޓް ކުރާ މީހާ ބޯ",
+      "propuesta": "ލޯބީގެ ބަސް އެންމެ ގިނައިން ބުނެ މީހުން އެދޭގޮތް ހަދާ މީހާ ބޯ"
+    },
+    {
+      "ruta": "non_ios/game_data_dv.json",
+      "lista": "beber",
+      "indice": 35,
+      "original": "އުޅުވާލުން-ފޭލް ލާ މީހުން ބޯ",
+      "propuesta": "ގޯތި ފައިވާން ލާފައިހުރި މީހުން ބޯ"
+    },
+    {
+      "ruta": "non_ios/game_data_dv.json",
+      "lista": "beber",
+      "indice": 38,
+      "original": "ތިރީ ހެދުން އެންމެ ސެކްސީ މީހާ ބޯ",
+      "propuesta": "ޖިންސީ ގޮތުން އެންމެ ހިތްގައިވާ ތިރީ ހެދުން ލާ މީހާ ބޯ"
+    },
+    {
+      "ruta": "non_ios/game_data_dv.json",
+      "lista": "beber",
+      "indice": 43,
+      "original": "އެންމެ ސެކްސީ އަނގަ ހުރި މީހާ ބޯ",
+      "propuesta": "ޖިންސީ ގޮތުން އެންމެ ހިތްގައިވާ އަނގަ ހުރި މީހާ ބޯ"
+    },
+    {
+      "ruta": "non_ios/game_data_dv.json",
+      "lista": "beber",
+      "indice": 46,
+      "original": "ކުރީގެ ޕާޓްނަރު ތައް އެންމެ ނުބައި ފެންނަ މީހާ ބޯ",
+      "propuesta": "ކުރީގެ ލޯބިވެރިން އެންމެ ނުރީތި މީހާ ބޯ"
+    },
+    {
+      "ruta": "non_ios/game_data_dv.json",
+      "lista": "beber",
+      "indice": 48,
+      "original": "ފުޓްބޯޅަ ފޭން ތައް ބޯ",
+      "propuesta": "ފުޓްބޯޅައަށް ލޯބިކުރާ މީހުން ބޯ"
+    },
+    {
+      "ruta": "non_ios/game_data_dv.json",
+      "lista": "beber",
+      "indice": 49,
+      "original": "ދުންފަތުގެ އިސްތިއުމާލުކުރާ މީހުން ބުއިން",
+      "propuesta": "ސިނގިރޭޓް ބޯ މީހުން ބޯ"
+    },
+    {
+      "ruta": "non_ios/game_data_dv.json",
+      "lista": "beber",
+      "indice": 50,
+      "original": "ޖިމް ބްރޯ ތައް ބޯ",
+      "propuesta": "ޖިމަށް ދިއުމަށް ލޯބިކުރާ މީހުން ބޯ"
+    },
+    {
+      "ruta": "non_ios/game_data_dv.json",
+      "lista": "beber",
+      "indice": 52,
+      "original": "މީރު ރަސްގެފާނުގެ މީހުން ބުއިން",
+      "propuesta": "މަސް ދެކެއްގެ ބުރޫޖުގައި (Pisces) އުފަންވި މީހުން ބޯ"
+    },
+    {
+      "ruta": "non_ios/game_data_dv.json",
+      "lista": "beber",
+      "indice": 56,
+      "original": "ޑްރައިވިންގް ލައިސަންސް ހުރި މީހުން ބޯ",
+      "propuesta": "އުޅަނދު ދުއްވުމުގެ ލައިސަންސް ހުރި މީހުން ބޯ"
+    },
+    {
+      "ruta": "non_ios/game_data_dv.json",
+      "lista": "beber",
+      "indice": 59,
+      "original": "މޯބައިލް ސްކްރީން ފަޅައިގެން ގޮސްފައިވާ ނުވަތަ ރިއްސާފައިވާ މީހުން ބުއިން",
+      "propuesta": "ފޯނުގެ ސްކްރީން ބިނދިފައިވާ ނުވަތަ ހިރަފައިވާ މީހުން ބޯ"
+    },
+    {
+      "ruta": "non_ios/game_data_dv.json",
+      "lista": "beber",
+      "indice": 61,
+      "original": "ޕިއަސިންގް ހުރި މީހުން ބޯ",
+      "propuesta": "ހަށިގަނޑުގައި ހިލަ ހަދައި ޒީނަތްތަކެތި ލާފައިހުރި މީހުން ބޯ"
+    },
+    {
+      "ruta": "non_ios/game_data_dv.json",
+      "lista": "beber",
+      "indice": 63,
+      "original": "އެކަނިވެރި މީހުން ބުއިން",
+      "propuesta": "ލޯބީގެ ގުޅުމެއް ނެތް މީހުން ބޯ"
+    },
+    {
+      "ruta": "non_ios/game_data_dv.json",
+      "lista": "beber",
+      "indice": 72,
+      "original": "މި ރީތި ޖަމާވުމަށް ހުރިހާ މީހުން ޓޯސްޓް ކުރޭ",
+      "propuesta": "މި ރީތި ޖަމާވުން ފާހަގަކުރަން ހުރިހާ މީހުން ތަށި އުފުލާ ބޯ"
+    },
+    {
+      "ruta": "non_ios/game_data_dv.json",
+      "lista": "beber",
+      "indice": 73,
+      "original": "ދެން އޮތް ޓާން ގައި ހީލާ މީހުން އަދި މީހަކު ހީލުވާ މީހުން ބޯ",
+      "propuesta": "ދެން އޮތް ބުރުގައި ހީލާ މީހުންނާއި މީހުން ހީލުވާ މީހުން ބޯ"
+    },
+    {
+      "ruta": "non_ios/game_data_dv.json",
+      "lista": "beber",
+      "indice": 75,
+      "original": "ކަޅު ނުވަތަ އަނދިރި ބޯ ހުރި މީހުން ބޯ",
+      "propuesta": "ކަޅު ނުވަތަ އަނދިރި ބޯކެސް ހުރި މީހުން ބޯ"
+    },
+    {
+      "ruta": "non_ios/game_data_dv.json",
+      "lista": "beber",
+      "indice": 81,
+      "original": "ހުރިހާ ކުޅުންތެރި ގެ ފެމިލީ ނަން ބުނޭ. ކޮންމެ ކުށަކަށް 1 ސިޕް ބޯ",
+      "propuesta": "ހުރިހާ ކުޅުންތެރިންގެ އާއިލާގެ ނަން ބުނޭ. ކޮންމެ ކުށަކަށް 1 ސިޕް ބޯ"
+    },
+    {
+      "ruta": "non_ios/game_data_dv.json",
+      "lista": "beber",
+      "indice": 83,
+      "original": "ހައި ހީލް ލާ މީހުން ބޯ",
+      "propuesta": "އުސް ފިޔަންތަ ހުރި ފައިވާން ލާ މީހުން ބޯ"
     }
   ],
   "siguiente": [
     "non_ios",
-    "beber",
+    "yoNuncaFrases",
     0
   ]
 }
