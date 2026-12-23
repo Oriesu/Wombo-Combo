@@ -154,6 +154,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           251
         ]
+      ],
+      "equipos": [
+        [
+          0,
+          113
+        ]
       ]
     },
     "non_ios": {
@@ -6892,11 +6898,186 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 251,
       "original": "आतां पडलोय गोत्यांत: #### burpees कर",
       "propuesta": "आतां पडलोय गोत्यांत: #### बर्पीज कर"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "equipos",
+      "indice": 0,
+      "original": "----, चार-चार वाडयत शंबर मेरेन मेज. चुकल्यार तुजो पंगड हो फेरी हारतलो. चुकनासतना शंबर मेरेन पावल्यार दुसरो पंगड हारतलो.",
+      "propuesta": "----, चार-चार वाडयत शंबर मेरेन मेज. चुकल्यार तुजो पंगड ही फेरी हारतलो. चुकनासतना शंबर मेरेन पावल्यार दुसरो पंगड हारतलो."
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "equipos",
+      "indice": 58,
+      "original": "ज्या playerाचो birthday सगळ्यांत लागीं आसा ताची team जिंकतली.",
+      "propuesta": "ज्या खेळगड्याचो वाडदीस सगळ्यांत लागीं आसा ताचो पंगड जिखतलो."
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "equipos",
+      "indice": 60,
+      "original": "दरेक पंगडाच्या खेळगड्यांचे समाज माध्यमांचेर आशिल्ले अनुयायी एकठांय मेजचे. चड अनुयायी आशिल्लो पंगड जिखतलो.",
+      "propuesta": "दरेक पंगडाच्या खेळगड्यांचे Instagram चेर आशिल्ले फॉलोअर्स एकठांय मेजचे. चड फॉलोअर्स आशिल्लो पंगड जिखतलो."
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "equipos",
+      "indice": 62,
+      "original": "चड piercings आशिल्ली team जिंकतली.",
+      "propuesta": "चड पिअर्सिंग आशिल्लो पंगड जिखतलो."
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "equipos",
+      "indice": 66,
+      "original": "समाज माध्यमांचेर ल्हान व्हिडिओ घातिल्ले खेळगडे चड आशिल्लो पंगड ही फेरी हारतलो.",
+      "propuesta": "Instagram Reels चेर व्हिडिओ घातिल्ले खेळगडे चड आशिल्लो पंगड ही फेरी हारतलो."
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "equipos",
+      "indice": 71,
+      "original": "ज्या playerाकडेन सगळ्यांत चड cash आसा ताची team जिंकतली.",
+      "propuesta": "ज्या खेळगड्याकडेन सगळ्यांत चड रोख पयशे आसात ताचो पंगड जिखतलो."
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "equipos",
+      "indice": 75,
+      "original": "समाज माध्यमांचेर आपल्या आदल्या मोगाच्या जोडिदाराक अजूनय फॉलो करपी खेळगडे चड आशिल्लो पंगड जिखतलो.",
+      "propuesta": "Instagram चेर आपल्या एक्साक अजूनय फॉलो करपी खेळगडे चड आशिल्लो पंगड जिखतलो."
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "equipos",
+      "indice": 76,
+      "original": "ज्या playerाच्या phone storageांत सगळ्यांत चड space used आसा ताची team जिंकतली.",
+      "propuesta": "ज्या खेळगड्याच्या फोनांत सगळ्यांत चड GB वापरल्यात ताचो पंगड जिखतलो."
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "equipos",
+      "indice": 77,
+      "original": "समाज माध्यमांचेर सगळ्यांत निमाणें पोस्ट घातिल्ल्या खेळगड्याचो पंगड ही फेरी हारतलो.",
+      "propuesta": "Instagram चेर सगळ्यांत निमाणें पोस्ट घातिल्ल्या खेळगड्याचो पंगड ही फेरी हारतलो."
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "equipos",
+      "indice": 78,
+      "original": "घरांतल्या petाक सगळ्यांत पयलीं touch/pet करपी playerाची team जिंकतली. pet नासल्यार card वाचप्याक pet करूं शकतात.",
+      "propuesta": "घरांतल्या पाळीव जनावराक सगळ्यांत पयलीं हात फिरोवपी खेळगड्याचो पंगड जिखतलो. जनावर नासल्यार हें वाचप्याक हात फिरयात."
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "equipos",
+      "indice": 79,
+      "original": "जो player tongueान नाकाक स्पर्श करूं शकता ताची team जिंकतली.",
+      "propuesta": "जो खेळगडो जिबेन नाकाक स्पर्श करूं शकता ताचो पंगड जिखतलो."
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "equipos",
+      "indice": 81,
+      "original": "ज्या playerान सगळ्यांत recently sex केलो आसा ताची team जिंकतली.",
+      "propuesta": "सगळ्यांत हालयच्या काळांत सेक्स केल्ल्या खेळगड्याचो पंगड जिखतलो."
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "equipos",
+      "indice": 83,
+      "original": "जी team पयलीं group selfie घेता ज्या photoांत सगळे same gesture करतात ती जिंकतली.",
+      "propuesta": "सगळे एकूच हावभाव करतात असो ग्रुप सेल्फी पयलीं काडपी पंगड जिखतलो."
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "equipos",
+      "indice": 84,
+      "original": "ज्या teamांतले दोन players पयलीं lipsार kiss करतात ती जिंकतली.",
+      "propuesta": "ज्या पंगडांतले दोन खेळगडे पयलीं ओंठांचेर किस करतात तो जिखतलो."
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "equipos",
+      "indice": 85,
+      "original": "जी team सगळ्या playersांचे केस पयलीं पुरे messy करता ती जिंकतली.",
+      "propuesta": "जो पंगड सगळ्या खेळगड्यांचे केंस पयलीं पुराय विस्कळीत करता तो जिखतलो."
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "equipos",
+      "indice": 86,
+      "original": "सगळ्यांत पयलीं cute childhood photo दाखोवपी playerाची team जिंकतली.",
+      "propuesta": "आपल्या गोड भुरगेपणाचो फोटो पयलीं दाखोवपी खेळगड्याचो पंगड जिखतलो."
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "equipos",
+      "indice": 89,
+      "original": "ज्या teamाचे एकूण pets चड आसात ती जिंकतली.",
+      "propuesta": "ज्या पंगडाचीं पाळीव जनावरां एकठांय चड आसात तो जिखतलो."
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "equipos",
+      "indice": 90,
+      "original": "चड left-handed players आशिल्ली team जिंकतली.",
+      "propuesta": "चड दाव्या हातान काम करपी खेळगडे आशिल्लो पंगड जिखतलो."
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "equipos",
+      "indice": 91,
+      "original": "चड lighters आशिल्ली team जिंकतली.",
+      "propuesta": "चड लायटर आशिल्लो पंगड जिखतलो."
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "equipos",
+      "indice": 92,
+      "original": "ज्या teamाचे players मेळून चड different sports खेळतात ती जिंकतली.",
+      "propuesta": "चड वेगवेगळे खेळ खेळपी खेळगडे आशिल्लो पंगड जिखतलो."
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "equipos",
+      "indice": 93,
+      "original": "«Happy Birthday» सगळ्यांत slow आनी dramatic तऱ्हेन गावपी team जिंकतली.",
+      "propuesta": "«Happy Birthday» सगळ्यांत सावकाश आनी नाट्यमय तऱ्हेन गावपी पंगड जिखतलो."
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "equipos",
+      "indice": 94,
+      "original": "heightाच्या orderांत सगळ्यांत बेगीन line करपी team जिंकतली.",
+      "propuesta": "उंचायेच्या क्रमांत सगळ्यांत बेगीन ओळींत उबो रावपी पंगड जिखतलो."
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "equipos",
+      "indice": 98,
+      "original": "opponent teamांतल्या चड surnames सांगपी team जिंकतली.",
+      "propuesta": "दुसऱ्या पंगडांतल्या चड खेळगड्यांचीं आडनांवां सांगपी पंगड जिखतलो."
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "equipos",
+      "indice": 100,
+      "original": "सगळ्यांत expensive outfit आशिल्ल्या playerाची team जिंकतली.",
+      "propuesta": "सगळ्यांत मोलादीक कपडे घातिल्लो खेळगडो ज्या पंगडांत आसा तो जिखतलो."
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "equipos",
+      "indice": 101,
+      "original": "surnameाच्या alphabetic orderांत पयलीं line करपी team जिंकतली.",
+      "propuesta": "आडनांवांच्या वर्णक्रमान पयलीं ओळींत उबो रावपी पंगड जिखतलो."
     }
   ],
   "siguiente": [
     "ios",
-    "equipos",
+    "yoNuncaFrases",
     0
   ]
 }
