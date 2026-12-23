@@ -164,7 +164,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "verdades": [
         [
           0,
-          59
+          119
         ]
       ]
     },
@@ -1619,12 +1619,117 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 55,
       "original": "Papasak, kaip praėjo paskutinis kartas, kai mylėjaisi.",
       "propuesta": "Papasakok, kaip praėjo paskutinis kartas, kai mylėjaisi."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "verdades",
+      "indice": 60,
+      "original": "Kur turėjai pirmą seksą?",
+      "propuesta": "Kur pirmą kartą pasimylėjai?"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "verdades",
+      "indice": 65,
+      "original": "Esi pavojuje ir skambini 2 žaidėjams: kas atsiliepia iškart, o kas atrašo po savaitės?",
+      "propuesta": "Esi pavojuje ir skambini 2 žaidėjams: kas atsilieptų iškart, o kas atsakytų tik po savaitės?"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "verdades",
+      "indice": 66,
+      "original": "Ar dabar ką nors myli? Ką?",
+      "propuesta": "Ar dabar esi ką nors įsimylėjęs? Ką?"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "verdades",
+      "indice": 67,
+      "original": "Ar sutiktum su seksu trise su dviem čia esančiais žmonėmis?",
+      "propuesta": "Ar sutiktum pasimylėti trise su dviem čia esančiais žmonėmis?"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "verdades",
+      "indice": 69,
+      "original": "Ar kada nors tuštinaisi ne tualete? Kur?",
+      "propuesta": "Ar kada nors šikai ne tualete? Kur?"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "verdades",
+      "indice": 72,
+      "original": "Ar kada nors nusirašinėjai per testą?",
+      "propuesta": "Ar kada nors nusirašinėjai per egzaminą?"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "verdades",
+      "indice": 73,
+      "original": "Ar kada nors girdėjai arba matei savo tėvus užsiimant seksu?",
+      "propuesta": "Ar kada nors girdėjai arba matei savo tėvus besidulkinant?"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "verdades",
+      "indice": 76,
+      "original": "Ar kada nors ėjai į pasimatymą su žmogumi, kurį sutikai internete?",
+      "propuesta": "Ar kada nors susitikai su žmogumi, su kuriuo susipažinai internete?"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "verdades",
+      "indice": 79,
+      "original": "Ar kada nors turėjai seksą telefonu? Jei taip – papasakok.",
+      "propuesta": "Ar kada nors užsiėmei seksu telefonu? Jei taip – papasakok."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "verdades",
+      "indice": 90,
+      "original": "Puola zombiai: kuris žaidėjas turi bunkerį, kas miršta pirmas, o kas permiega su zombiu?",
+      "propuesta": "Puola zombiai: kuris žaidėjas turi bunkerį, kas miršta pirmas, o kas dulkinasi su zombiu?"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "verdades",
+      "indice": 96,
+      "original": "Koks būtų tavo pornografinis sceninis vardas?",
+      "propuesta": "Kokią pravardę pasirinktum, jei būtum porno žvaigždė?"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "verdades",
+      "indice": 98,
+      "original": "Kuo žmonės apie tave tiki, nors tai netiesa?",
+      "propuesta": "Ką žmonės apie tave mano, nors tai netiesa?"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "verdades",
+      "indice": 104,
+      "original": "Koks gėdingiausias dalykas, kurį rastume tavo paieškų istorijoje?",
+      "propuesta": "Koks gėdingiausias dalykas, kurį rastume tavo naršymo istorijoje?"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "verdades",
+      "indice": 107,
+      "original": "Kas tave labiausiai jaudina?",
+      "propuesta": "Kas tave labiausiai seksualiai jaudina?"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "verdades",
+      "indice": 110,
+      "original": "Ką darytum, jei žaidėjas, kurio vardas ----, blogai kvepėtų?",
+      "propuesta": "Ką darytum, jei ---- smirdėtų?"
     }
   ],
   "siguiente": [
     "ios",
     "verdades",
-    60
+    120
   ]
 }
 <!-- AUDIT-END -->
