@@ -135,7 +135,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          539
+          720
         ]
       ]
     },
@@ -1779,12 +1779,180 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 534,
       "original": "Je n'ai jamais eu Tinder installé sur mon téléphone",
       "propuesta": "Je n'ai jamais utilisé Tinder"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "yoNuncaFrases",
+      "indice": 542,
+      "original": "Je n'ai jamais utilisé de vieille photo car aujourd'hui, c'est pire.",
+      "propuesta": "Je n'ai jamais utilisé une vieille photo parce que je me trouvais moins à mon avantage sur les photos récentes."
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "yoNuncaFrases",
+      "indice": 544,
+      "original": "Je n’ai jamais utilisé les lacets comme excuse pour ne pas bouger toute la journée.",
+      "propuesta": "Je n'ai jamais utilisé mes courbatures comme excuse pour ne pas bouger de la journée."
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "yoNuncaFrases",
+      "indice": 545,
+      "original": "Je n'ai jamais utilisé de sex-toy",
+      "propuesta": "Je n'ai jamais utilisé de sextoy"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "yoNuncaFrases",
+      "indice": 554,
+      "original": "Je n'ai jamais vu quelque chose qui ne lui ressemblait pas appelé par le nom d'un plat traditionnel et j'ai pensé que cela devrait être un crime.",
+      "propuesta": "Je n'ai jamais vu un plat qui n'avait rien à voir avec un plat traditionnel être présenté comme tel et pensé que ça devrait être un crime."
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "yoNuncaFrases",
+      "indice": 562,
+      "original": "Je n'ai jamais vomi ou pissé sur un ami",
+      "propuesta": "Je n'ai jamais vomi ni pissé sur quelqu'un"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "yoNuncaFrases",
+      "indice": 567,
+      "original": "Je n'ai jamais aidé un ami à trouver quelqu'un avec qui embrasser ou coucher",
+      "propuesta": "Je n'ai jamais aidé un ami à trouver quelqu'un à embrasser"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "yoNuncaFrases",
+      "indice": 569,
+      "original": "Je n'ai jamais révélé à un enfant qu'un personnage imaginaire qu'il adore n'existe pas",
+      "propuesta": "Je n'ai jamais révélé à un enfant la vérité sur le père Noël, la petite souris ou un autre personnage imaginaire"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "yoNuncaFrases",
+      "indice": 582,
+      "original": "Je n'ai jamais fait l'amour alors que d'autres personnes étaient autour",
+      "propuesta": "Je n'ai jamais fait l'amour alors que d'autres personnes étaient à proximité. Le chat compte"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "yoNuncaFrases",
+      "indice": 595,
+      "original": "Je n'ai jamais rejoint le gymnase et j'y suis allé moins de cinq fois.",
+      "propuesta": "Je ne me suis jamais inscrit à la salle de sport pour y aller moins de cinq fois."
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "yoNuncaFrases",
+      "indice": 619,
+      "original": "Je n'ai jamais réalisé qu'on me regardait pendant que je le faisais. Le chat compte",
+      "propuesta": "Je n'ai jamais réalisé qu'on me regardait pendant que je baisais. Le chat compte"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "yoNuncaFrases",
+      "indice": 639,
+      "original": "Je n'ai jamais essayé de me sucer moi-même",
+      "propuesta": "Je n'ai jamais essayé de me sucer la bite moi-même"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "yoNuncaFrases",
+      "indice": 646,
+      "original": "Je n'ai jamais eu un truc avec quelqu'un ici",
+      "propuesta": "Je n'ai jamais embrassé quelqu'un ici avec la langue"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "yoNuncaFrases",
+      "indice": 655,
+      "original": "Je n'ai jamais eu un truc avec mon meilleur ami",
+      "propuesta": "Je n'ai jamais embrassé mon meilleur ami avec la langue"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "yoNuncaFrases",
+      "indice": 661,
+      "original": "Je n'ai jamais laissé quelque chose chez quelqu'un exprès pour avoir une excuse pour revenir",
+      "propuesta": "Je n'ai jamais emporté volontairement un objet de chez quelqu'un pour avoir une excuse pour y retourner"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "yoNuncaFrases",
+      "indice": 665,
+      "original": "Je n'ai jamais utilisé un objet inanimé pour me masturber",
+      "propuesta": "Je n'ai jamais utilisé un objet qui n'était pas fait pour le sexe pour me masturber"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "yoNuncaFrases",
+      "indice": 685,
+      "original": "Je n'ai jamais oublié que j'avais rendez-vous avec quelqu'un",
+      "propuesta": "Je n'ai jamais oublié que j'avais prévu de voir quelqu'un"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "yoNuncaFrases",
+      "indice": 688,
+      "original": "Je n'ai jamais participé à une vraie bagarre à coups de poing",
+      "propuesta": "Je n'ai jamais participé à une véritable bagarre physique"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "yoNuncaFrases",
+      "indice": 690,
+      "original": "Je n'ai jamais envisagé de me remettre avec un ex",
+      "propuesta": "Je n'ai jamais sérieusement envisagé de me remettre avec un ex"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "yoNuncaFrases",
+      "indice": 691,
+      "original": "Je n'ai jamais accordé d'importance au nombre de likes sur un réseau social",
+      "propuesta": "Je n'ai jamais stressé à cause du nombre de mentions « J'aime » sur les réseaux sociaux"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "yoNuncaFrases",
+      "indice": 694,
+      "original": "Je n'ai jamais dormi pendant le sexe",
+      "propuesta": "Je ne me suis jamais endormi pendant le sexe"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "yoNuncaFrases",
+      "indice": 700,
+      "original": "Je n'ai jamais déchiré mon frein pendant le sexe",
+      "propuesta": "Je n'ai jamais déchiré le frein de mon pénis pendant le sexe"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "yoNuncaFrases",
+      "indice": 707,
+      "original": "Je n'ai jamais recouché avec mon ex",
+      "propuesta": "Je n'ai jamais couché avec mon ex"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "yoNuncaFrases",
+      "indice": 716,
+      "original": "Je ne tenterais jamais un truc avec quelqu'un ici",
+      "propuesta": "Je n'embrasserais jamais quelqu'un ici avec la langue"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "yoNuncaFrases",
+      "indice": 718,
+      "original": "Je ne préfère jamais un bon repas au sexe",
+      "propuesta": "Je ne choisis jamais un bon repas plutôt que le sexe"
     }
   ],
   "siguiente": [
     "ios",
-    "yoNuncaFrases",
-    540
+    "impostorComunes",
+    0
   ]
 }
 <!-- AUDIT-END -->
