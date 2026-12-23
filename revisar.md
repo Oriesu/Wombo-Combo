@@ -166,7 +166,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          539
+          599
         ]
       ]
     },
@@ -5639,12 +5639,285 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 538,
       "original": "من قەت جلتۆرال سوجتۆن تۆی بکار نەانیە",
       "propuesta": "من قەت ئاموورێ مژاندنا کلیتۆریسێ بکار نەانیە"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "yoNuncaFrases",
+      "indice": 541,
+      "original": "من قەت پادەک مەنسترواسیۆنێ ژ رۆژەکێ زێدەتر بکار نەانیە",
+      "propuesta": "من قەت پەدێ مەنسترواسیۆنێ ژ رۆژەکێ زێدەتر بکار نەانیە"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "yoNuncaFrases",
+      "indice": 542,
+      "original": "من هەرگیز وێنەیەکی کۆنم بەکارنەهێناوە چونکە لەم سەردەمەدا خراپتر دەرچووە.",
+      "propuesta": "من قەت وێنەیەکا کەڤن بکار نەانیە ژ بەر کو د وێنەیێن نوو دە خرابتر خویا دکم."
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "yoNuncaFrases",
+      "indice": 543,
+      "original": "من هەرگیز فڕنەکەم وەک هەڵگرتن بەکارنەهێناوە.",
+      "propuesta": "من قەت فرنێ وەک جهێ هەڵانینێ بکار نەانیە."
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "yoNuncaFrases",
+      "indice": 544,
+      "original": "من هەرگیز پەڕۆی پێڵاوم نەکردووە بە بیانوو بۆ ئەوەی بە درێژایی ڕۆژ نەجووڵێم.",
+      "propuesta": "من قەت ئێشا ماسولکان پشتی وەرزشێ وەک باهانە بکار نەانیە دا کو هەموو رۆژێ نەجوولم."
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "yoNuncaFrases",
+      "indice": 545,
+      "original": "من قەت سەکس تۆی بکار نەانیە",
+      "propuesta": "من قەت یاریچەکا سەکسی بکار نەانیە"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "yoNuncaFrases",
+      "indice": 546,
+      "original": "من قەت ڤبراتۆر بکار نەانیە",
+      "propuesta": "من قەت ڤیبراتۆر بکار نەانیە"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "yoNuncaFrases",
+      "indice": 547,
+      "original": "من هەرگیز وشەیەکم بەکارنەهێناوە کە ماناکەی بە تەواوی ڕوون نەبووبێتەوە لە هەوڵێکدا بۆ دەرکەوتنی زیرەکتر.",
+      "propuesta": "من قەت پەیڤەکێ کو واتەیا وێ باش نەدزانیم بکار نەانیە دا کو زیرەکتر خویا بکەم."
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "yoNuncaFrases",
+      "indice": 548,
+      "original": "من قەت درۆگا نەفرۆتیە",
+      "propuesta": "من قەت مادەیێن هشبر نەفرۆتینە"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "yoNuncaFrases",
+      "indice": 552,
+      "original": "من قەت یەک ژ دێ ئان باڤێ خوە هگه نەدیتیە",
+      "propuesta": "من قەت یەک ژ دێ ئان باڤێ خوە د باندۆرا مادەیێن هشبر دە نەدیتیە"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "yoNuncaFrases",
+      "indice": 554,
+      "original": "من هەرگیز شتێکم نەبینیوە کە لە خۆی نەچێت بە ناوی خواردنێکی تەقلیدی بانگی بکرێت و بیرم لەوە کردۆتەوە کە ئەمە دەبێ تاوان بێت.",
+      "propuesta": "من قەت نەدیتیە کو کەسەک ناڤێ خوارنەکا نەریتی ل تشتەکێ دن بکە و نەفکریە کو ئەڤ دڤێ تاوان بە."
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "yoNuncaFrases",
+      "indice": 555,
+      "original": "من قەت گای پۆرن نەدیتیە",
+      "propuesta": "من قەت پۆرنۆیا هەڤرەگەزخوازان نەدیتیە"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "yoNuncaFrases",
+      "indice": 557,
+      "original": "من هەرگیز پوختەی فیلمێکم نەبینیوە، چونکە زۆر تەمبەڵی بووم بۆ ئەوەی بە تەواوی سەیری بکەم.",
+      "propuesta": "من قەت کورتییا فیلمەکی نەدیتیە ژ بەر کو تەمبەلی دکر من تەواو تەماشە بکەم."
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "yoNuncaFrases",
+      "indice": 560,
+      "original": "من قەت ل بەر کەسێ کو پێ دلخوەش بووم ڤەنەقەتیە",
+      "propuesta": "من قەت ل بەر کەسێ کو حەز ژێ دکر ڤەنەڕشاندیە"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "yoNuncaFrases",
+      "indice": 561,
+      "original": "من قەت دەما ماچکرنا کەسەکی ڤەنەقەتیە",
+      "propuesta": "من قەت دەما کەسەک ماچ دکر ڤەنەڕشاندیە"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "yoNuncaFrases",
+      "indice": 562,
+      "original": "من قەت ل سەر هەڤالەکی ڤەنەقەتیە ئان میز نەکریە",
+      "propuesta": "من قەت ل سەر کەسەکی ڤەنەڕشاندیە ئان میز نەکریە"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "yoNuncaFrases",
+      "indice": 563,
+      "original": "من قەت ل سەر کەسەکی دن ڤەنەقەتیە",
+      "propuesta": "من قەت ل سەر کەسەکی دن ڤەنەڕشاندیە"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "yoNuncaFrases",
+      "indice": 564,
+      "original": "من قەت ب ئەخ-ئا خوە رە ڤەنەگەریا",
+      "propuesta": "ئەز قەت ب هەڤژینێ خوە یێ بەرێ رە ڤەنەگەڕیامە"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "yoNuncaFrases",
+      "indice": 565,
+      "original": "من قەت پشتی ئانال سەکس پەنسێ خوە قرێژ دەرنەخستیە",
+      "propuesta": "من قەت پشتی سەکسا ئانال ئەندامێ خوە یێ نێرینە قرێژ دەرنەخستیە"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "yoNuncaFrases",
+      "indice": 566,
+      "original": "ئەز قەت لیستکڤانێ ل چەپێ خوە ب دەڤێ ماچ ناکم",
+      "propuesta": "ئەز قەت لیستکڤانێ ل چەپێ خوە ب زمان ماچ ناکم"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "yoNuncaFrases",
+      "indice": 567,
+      "original": "من قەت ژ هەڤالەکی رە هۆۆک-ئوپ پەیدا نەکریە",
+      "propuesta": "من قەت ژ هەڤالەکی رە کەسەکێ عاشقانە پەیدا نەکریە"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "yoNuncaFrases",
+      "indice": 570,
+      "original": "من قەت ژ پارتنەرێ خوە یێ نوو رە ل سەر تەجروبەیێن جنسی یێن خوە دەرەو نەکریە",
+      "propuesta": "من قەت ژ هەڤژینێ خوە یێ نوو رە ل سەر تەجروبەیێن سەکسی یێن خوە دەرەو نەگۆتیە"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "yoNuncaFrases",
+      "indice": 573,
+      "original": "من قەت ڤەشارتیە کو ئەز جخارە دکشینم",
+      "propuesta": "من قەت ژ کەسەکی ڤەنەشارتیە کو ئەز جخارە دکشینم"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "yoNuncaFrases",
+      "indice": 576,
+      "original": "من قەت هۆۆک-ئوپ-ئا هەڤالەکی ژ دەستێ وی/وێ نەگرتیە",
+      "propuesta": "من قەت کەسێ کو هەڤالەکێ من پێ رە فلرت دکر ژ دەستێ وی نەگرتیە"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "yoNuncaFrases",
+      "indice": 577,
+      "original": "من قەت دەما کەسەک ڤەنەقەتی پۆرێ وی/وێ نەگرتیە",
+      "propuesta": "من قەت دەما کەسەک ڤەدرشاند پۆرێ وی نەگرتیە"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "yoNuncaFrases",
+      "indice": 578,
+      "original": "من قەت دەما کەسەک میز دکر پەنسێ وی نەگرتیە",
+      "propuesta": "من قەت دەما کەسەک میز دکر ئەندامێ وی یێ نێرینە نەگرتیە"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "yoNuncaFrases",
+      "indice": 579,
+      "original": "من قەت ژ بۆ ب دەستخستنا تشتەکی ب قەسدی سەخی/فلرتی تەڤناگەریایە",
+      "propuesta": "من قەت تەنێ ژ بۆ ب دەستخستنا تشتەکی ب کەسەکی رە فلرت نەکریە"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "yoNuncaFrases",
+      "indice": 580,
+      "original": "من قەت ب کەسەکی کو بیکار بوو رە سەکس نەکریە",
+      "propuesta": "من قەت ب کەسەکی کو باکر بوو رە سەکس نەکریە"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "yoNuncaFrases",
+      "indice": 584,
+      "original": "من قەت د پۆزیسیۆنا مسسۆناری دە سەکس نەکریە",
+      "propuesta": "من قەت د پۆزیسیۆنا میسیۆنەرێ دە سەکس نەکریە"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "yoNuncaFrases",
+      "indice": 587,
+      "original": "من قەت د داتەیا یەکەم دە ب کەسەکی رە نەخەوتیە",
+      "propuesta": "من قەت د هەڤدیتنا عاشقانە یا یەکەم دە ب کەسەکی رە سەکس نەکریە"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "yoNuncaFrases",
+      "indice": 588,
+      "original": "من قەت ب کەسەکی کو ل Tinder ناس کر رە نەخەوتیە",
+      "propuesta": "من قەت ب کەسەکی کو ل ئەپەکا هەڤدیتنێ ناس کریە رە سەکس نەکریە"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "yoNuncaFrases",
+      "indice": 589,
+      "original": "من قەت بێیی زانینا ناڤێ کەسەکی ب وی/وێ رە نەخەوتیە",
+      "propuesta": "من قەت بێیی زانینا ناڤێ کەسەکی پێ رە سەکس نەکریە"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "yoNuncaFrases",
+      "indice": 590,
+      "original": "من قەت ب هەڤالێ خوە یێ هەری باش رە نەخەوتیە",
+      "propuesta": "من قەت ب هەڤالێ خوە یێ هەری باش رە سەکس نەکریە"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "yoNuncaFrases",
+      "indice": 591,
+      "original": "من قەت ب کەسەکی نەناس رە نەخەوتیە",
+      "propuesta": "من قەت ب کەسەکی نەناس رە سەکس نەکریە"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "yoNuncaFrases",
+      "indice": 592,
+      "original": "من قەت دەما ئۆرال سەکس ژ من رە دکرن فسەک نەگرتیە",
+      "propuesta": "من قەت دەما سەکسا دەڤکی ژ من رە دکرن فسەک نەگرتیە"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "yoNuncaFrases",
+      "indice": 594,
+      "original": "من قەت تەنێ ژ بۆ فلرتکرنێ قەیدێ گیمێ نەکریە",
+      "propuesta": "من قەت تەنێ ژ بۆ فلرتکرنێ خوە ل سالۆنا وەرزشێ نەنووساندیە"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "yoNuncaFrases",
+      "indice": 595,
+      "original": "من هەرگیز پەیوەندیم بە هۆڵی وەرزشەوە نەکردووە و کەمتر لە پێنج جار چوومەتە.",
+      "propuesta": "من قەت خوە ل سالۆنا وەرزشێ نەنووساندیە و ژ پێنج جاران کێمتر نەچوومە."
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "yoNuncaFrases",
+      "indice": 596,
+      "original": "من قەت پۆشمان نەبوویە کو بیکاریا خوە ب کێ رە وندا کر",
+      "propuesta": "من قەت ژ کەسێ کو من باکیرەتیا خوە پێ رە وندا کریە پۆشمان نەبوویم"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "yoNuncaFrases",
+      "indice": 597,
+      "original": "من قەت پۆشمان نەبوویە کو ژ پارتنەرێ خوە ڤەقەتیام",
+      "propuesta": "من قەت ژ ڤەقەتینا ژ هەڤژینێ خوە پۆشمان نەبوویم"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "yoNuncaFrases",
+      "indice": 599,
+      "original": "من قەت ژ تاتتۆۆ-یەکێ پۆشمان نەبوویە",
+      "propuesta": "من قەت ژ تاتۆیەکێ پۆشمان نەبوویم"
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    540
+    600
   ]
 }
 <!-- AUDIT-END -->
