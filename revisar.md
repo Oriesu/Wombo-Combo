@@ -135,7 +135,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          299
+          399
         ]
       ]
     },
@@ -4278,12 +4278,418 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 299,
       "original": "Ban taɓa yi wa wani al'aura da ƙafafuna ba",
       "propuesta": "Ban taɓa yi wa wani wasa da al'aurarsa da ƙafafuna ba"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "yoNuncaFrases",
+      "indice": 300,
+      "original": "Ban taɓa yi wa wani al'aura ina tuƙi ba",
+      "propuesta": "Ban taɓa yi wa wani wasa da al'aurarsa yayin tuƙi ba"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "yoNuncaFrases",
+      "indice": 301,
+      "original": "Ban taɓa yi wa wani al'aura har ya gama ba",
+      "propuesta": "Ban taɓa yi wa wani wasa da al'aurarsa har ya kai kololuwar jin daɗin jima'i ba"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "yoNuncaFrases",
+      "indice": 303,
+      "original": "Ban taɓa yin fitsari a shawa ba",
+      "propuesta": "Ban taɓa yin fitsari lokacin wanka ba"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "yoNuncaFrases",
+      "indice": 308,
+      "original": "Ban taɓa yin ƙarya wasa da yawan mutanen da na yi ɗan soyayya da su ba",
+      "propuesta": "Ban taɓa yin ƙarya game da yawan mutanen da na sumbata ta soyayya ba"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "yoNuncaFrases",
+      "indice": 310,
+      "original": "Ban taɓa yin ƙarya cewa na yi ɗan soyayya da wani ba",
+      "propuesta": "Ban taɓa yin ƙarya game da ko na sumbaci wani ta soyayya ba"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "yoNuncaFrases",
+      "indice": 311,
+      "original": "Ban taɓa yin ƙarya wasa da shekaruna ba",
+      "propuesta": "Ban taɓa yin ƙarya game da shekaruna ba"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "yoNuncaFrases",
+      "indice": 312,
+      "original": "Ban taɓa yin ƙarya wasa da kaina don in yi ɗan soyayya da wani ba",
+      "propuesta": "Ban taɓa yin ƙarya game da kaina don in jawo hankalin wani ya so ni ba"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "yoNuncaFrases",
+      "indice": 313,
+      "original": "Ban taɓa yin ƙarya cewa ni virgin ne ba",
+      "propuesta": "Ban taɓa yin ƙarya game da ko na taɓa yin jima'i ba"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "yoNuncaFrases",
+      "indice": 315,
+      "original": "Ban taɓa saka yatsa ko a saka mini yatsa a ɗuwawu yayin jima'i ba",
+      "propuesta": "Ban taɓa saka yatsa a duburar wani ko a saka mini yatsa a duburata yayin jima'i ba"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "yoNuncaFrases",
+      "indice": 316,
+      "original": "Ban taba kallon lokacin ba sai dakika daya sai na sake kallonsa.",
+      "propuesta": "Ban taɓa duba lokaci sannan daƙiƙa ɗaya daga baya na sake duba shi ba."
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "yoNuncaFrases",
+      "indice": 317,
+      "original": "Ban taba duba asusun banki na ba kuma na yanke shawarar cewa ya fi kyau in rufe aikace-aikacen.",
+      "propuesta": "Ban taɓa duba asusun bankina sannan na yanke shawarar cewa ya fi kyau in rufe manhajar bankin ba."
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "yoNuncaFrases",
+      "indice": 318,
+      "original": "Ban taɓa cizon nono ba",
+      "propuesta": "Ban taɓa cizon kan nono ba"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "yoNuncaFrases",
+      "indice": 319,
+      "original": "Ba a taɓa tunatar da ni wanda na yi ɗan soyayya da shi saboda ban tuna ba",
+      "propuesta": "Ba a taɓa buƙatar tunatar da ni wanda na sumbata ta soyayya saboda na manta ba"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "yoNuncaFrases",
+      "indice": 320,
+      "original": "Ban taɓa jin warin abinci ba don yanke shawara ko har yanzu halal ne in ci shi.",
+      "propuesta": "Ban taɓa shinshinar abinci don gane ko har yanzu yana da lafiya a ci shi ba."
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "yoNuncaFrases",
+      "indice": 321,
+      "original": "Ban taɓa jin ƙamshin safa bayan cirewa ba",
+      "propuesta": "Ban taɓa shinshinar safata bayan na cire ta ba"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "yoNuncaFrases",
+      "indice": 322,
+      "original": "Ban taɓa jin ƙamshin kayan ciki bayan cirewa ba",
+      "propuesta": "Ban taɓa shinshinar kayana na ciki bayan na cire su ba"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "yoNuncaFrases",
+      "indice": 323,
+      "original": "Ban taba manta sunan wani ba bayan da suka gabatar da kansu.",
+      "propuesta": "Ban taɓa manta sunan wani ba daƙiƙu kaɗan bayan ya gabatar da kansa."
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "yoNuncaFrases",
+      "indice": 325,
+      "original": "Ban taba manta kalmar sirri ba nan da nan bayan canza shi.",
+      "propuesta": "Ban taɓa manta kalmar sirri nan da nan bayan na canja ta ba."
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "yoNuncaFrases",
+      "indice": 326,
+      "original": "Ban taba biyan wani abu ba na ce \"zaku yi min transfer yanzu\" da sanin cewa zan kori wani na tsawon makonni.",
+      "propuesta": "Ban taɓa biyan kuɗi a madadin wasu na ce 'Za ku tura mini kuɗin ta waya daga baya' ina sane cewa zan bi su makonni don su biya ni ba."
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "yoNuncaFrases",
+      "indice": 327,
+      "original": "Ban taɓa biya ko gwada Pornhub Premium ba",
+      "propuesta": "Ban taɓa biyan kuɗin ko gwada zama memba mai biyan kuɗi a shafin bidiyon batsa ba"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "yoNuncaFrases",
+      "indice": 328,
+      "original": "Ban taɓa biyan biyan kuɗin wata-wata na OnlyFans ba",
+      "propuesta": "Ban taɓa biyan kuɗin bin asusun hotuna ko bidiyoyin batsa ba"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "yoNuncaFrases",
+      "indice": 330,
+      "original": "Ban taba shiga yakin aura ba",
+      "propuesta": "Ban taɓa shiga gasar nuna wanda ya fi kwarjini ba"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "yoNuncaFrases",
+      "indice": 332,
+      "original": "Ban taɓa shiga orgy ba",
+      "propuesta": "Ban taɓa shiga jima'in rukuni ba"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "yoNuncaFrases",
+      "indice": 333,
+      "original": "Ban taba ɓata lokaci fiye da zaɓar jerin abubuwa fiye da kallon sa ba.",
+      "propuesta": "Ban taɓa ɓata lokaci wajen zaɓar shirye-shiryen talabijin fiye da lokacin da na yi ina kallonsu ba."
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "yoNuncaFrases",
+      "indice": 335,
+      "original": "Ban taba yin odar abinci ba saboda an yi rangwame.",
+      "propuesta": "Ban taɓa oda abinci don kawai an yi rangwame ba."
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "yoNuncaFrases",
+      "indice": 336,
+      "original": "Ban taba yin odar salati ba sannan na sace abinci a wajen wasu.",
+      "propuesta": "Ban taɓa oda salatin ganyayyaki sannan na ɗauki abincin wasu ba."
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "yoNuncaFrases",
+      "indice": 337,
+      "original": "Ban taɓa roƙon baƙo cigarette ba",
+      "propuesta": "Ban taɓa roƙon baƙo sigari ba"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "yoNuncaFrases",
+      "indice": 338,
+      "original": "Ban taɓa neman waƙa daga DJ ba",
+      "propuesta": "Ban taɓa roƙon mai kunna waƙoƙi ya kunna mini wata waƙa ba"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "yoNuncaFrases",
+      "indice": 342,
+      "original": "Ban taba tunanin bayan sa'o'i ba game da cikakkiyar amsar da ya kamata in bayar.",
+      "propuesta": "Ban taɓa tuna amsar da ta fi dacewa da zan bayar ba sai bayan awanni da yawa."
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "yoNuncaFrases",
+      "indice": 347,
+      "original": "Ban taɓa tunanin wataƙila ni asexual ne ba",
+      "propuesta": "Ban taɓa tunanin cewa wataƙila ba na jin sha'awar jima'i ga kowa ba"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "yoNuncaFrases",
+      "indice": 348,
+      "original": "Ban taba tunanin cewa audio na fiye da minti biyu ya kamata a haramta.",
+      "propuesta": "Ban taɓa tunanin cewa ya kamata a hana saƙonnin murya masu tsawon fiye da minti biyu ba."
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "yoNuncaFrases",
+      "indice": 351,
+      "original": "Ban taba tunanin \"wane gungun 'yan iska\" suna kallon rukunin abokai na ba.",
+      "propuesta": "Ban taɓa kallon rukunin abokaina ina tunanin 'Wannan gungun 'yan iska ne!' ba."
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "yoNuncaFrases",
+      "indice": 352,
+      "original": "Ban taɓa rasa budurci a wuri da ba gado ba",
+      "propuesta": "Ban taɓa yin jima'i a karon farko a wani wuri da ba gado ba"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "yoNuncaFrases",
+      "indice": 353,
+      "original": "Ban taɓa rasa fiye da $100 a gidan caca ba",
+      "propuesta": "Ban taɓa rasa kuɗi fiye da kwatankwacin dala 100 na Amurka a gidan caca ba"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "yoNuncaFrases",
+      "indice": 354,
+      "original": "Ban taɓa samun hukunci saboda traffic offence ba",
+      "propuesta": "Ban taɓa samun maki na hukunci a lasisin tuƙina saboda karya dokar hanya ba"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "yoNuncaFrases",
+      "indice": 359,
+      "original": "Ban taɓa kamuwa da STI ba",
+      "propuesta": "Ban taɓa kamuwa da cutar da ake ɗauka ta jima'i ba"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "yoNuncaFrases",
+      "indice": 360,
+      "original": "Ban ta6a yi wa wata mota kirari ba lokacin da ni ke lankwashewa.",
+      "propuesta": "Ban taɓa yi wa wata mota ƙahon mota ba alhali ni ne mai kuskuren tuƙi ba."
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "yoNuncaFrases",
+      "indice": 361,
+      "original": "Ban taɓa aikin volunteer ba",
+      "propuesta": "Ban taɓa yin aikin sa kai ba"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "yoNuncaFrases",
+      "indice": 362,
+      "original": "Ban taɓa gwada fisting ba",
+      "propuesta": "Ban taɓa gwada shigar da dunƙulen hannu yayin jima'i ba"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "yoNuncaFrases",
+      "indice": 363,
+      "original": "Ban taɓa gwada BDSM ko kayan da ake amfani da su ba",
+      "propuesta": "Ban taɓa gwada wasannin jima'i na ɗauri, rinjaye da azaba ko amfani da kayan da suka dace da su ba"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "yoNuncaFrases",
+      "indice": 369,
+      "original": "Ban taɓa yin jima'i a bayan gidan gidan rawa ba",
+      "propuesta": "Ban taɓa yin jima'i a bandakin gidan rawa ba"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "yoNuncaFrases",
+      "indice": 371,
+      "original": "Ban taɓa yin jima'i a lif ba",
+      "propuesta": "Ban taɓa yin jima'i a injin ɗagawa tsakanin bene-bene ba"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "yoNuncaFrases",
+      "indice": 372,
+      "original": "Ban taɓa yi wa wanda bai aske ba jima'i ta baki ba",
+      "propuesta": "Ban taɓa yi wa wanda bai aske gashin al'aurarsa ba jima'i ta baki ba"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "yoNuncaFrases",
+      "indice": 374,
+      "original": "Ban taba tambayar wani abu da na riga na san amsar ba don kawai in ga ko dayan ya yi karya.",
+      "propuesta": "Ban taɓa yin tambayar da na riga na san amsarta don kawai in ga ko ɗayan mutumin yana ƙarya ba."
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "yoNuncaFrases",
+      "indice": 375,
+      "original": "Ban taba rancen kudi ba ina tunanin watakila ba zan sake ganinta ba.",
+      "propuesta": "Ban taɓa ba da bashi ina tunanin wataƙila ba zan sake ganin kuɗin ba."
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "yoNuncaFrases",
+      "indice": 376,
+      "original": "Ban taɓa gwada nisan da zan iya haɗiye wani abu ba",
+      "propuesta": "Ban taɓa gwada yadda zan iya shigar da wani abu zurfi cikin maƙogwaro ba"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "yoNuncaFrases",
+      "indice": 377,
+      "original": "Ban taɓa gwada cocaine ba",
+      "propuesta": "Ban taɓa gwada hodar iblis ba"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "yoNuncaFrases",
+      "indice": 378,
+      "original": "Ban taɓa gwada abincin dabbar gida ba",
+      "propuesta": "Ban taɓa ɗanɗanar abincin dabbar gida ba"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "yoNuncaFrases",
+      "indice": 381,
+      "original": "Ban taɓa gwada magic mushrooms ba",
+      "propuesta": "Ban taɓa gwada nau'in naman gwari da ke haddasa ganin abubuwan da ba su wanzu ba"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "yoNuncaFrases",
+      "indice": 382,
+      "original": "Ban taɓa gwada hard drug ba",
+      "propuesta": "Ban taɓa gwada wata ƙwayar maye mai tsananin ƙarfi ba"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "yoNuncaFrases",
+      "indice": 383,
+      "original": "Ban taba yin alkawarin rufawa asiri ba in gaya wa wani \"amintaccen.\"",
+      "propuesta": "Ban taɓa yin alkawarin rufe wani sirri ba sannan na gaya wa wani da na aminta da shi."
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "yoNuncaFrases",
+      "indice": 384,
+      "original": "Ban taɓa kunna wuta a kitchen bisa kuskure ba",
+      "propuesta": "Ban taɓa jawo gobara a ɗakin girki ba"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "yoNuncaFrases",
+      "indice": 386,
+      "original": "Ban taɓa saka philosophical quotes a hotuna na ba",
+      "propuesta": "Ban taɓa haɗa hotunana da zantukan hikima na falsafa ba"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "yoNuncaFrases",
+      "indice": 389,
+      "original": "Ban taba kona wani abu ba kuma na yi ƙoƙarin shawo kan wasu cewa an \"toasted.\"",
+      "propuesta": "Ban taɓa ƙona wani abinci sannan na yi ƙoƙarin gamsar da wasu cewa kawai na gasa shi ba."
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "yoNuncaFrases",
+      "indice": 390,
+      "original": "Ban taɓa son zama Pokémon trainer ba",
+      "propuesta": "Ban taɓa son zama mai horar da Pokémon ba"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "yoNuncaFrases",
+      "indice": 394,
+      "original": "Ban ta6a cire gyale na ci sauran ba.",
+      "propuesta": "Ban taɓa cire ɓangaren abincin da ya yi fumfuna sannan na ci ragowar ba."
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "yoNuncaFrases",
+      "indice": 396,
+      "original": "Ban taɓa sosa motar wani ba",
+      "propuesta": "Ban taɓa yin ƙwarƙwata a jikin motar wani ba"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "yoNuncaFrases",
+      "indice": 397,
+      "original": "Ban taɓa ƙin threesome ba",
+      "propuesta": "Ban taɓa ƙin yin jima'i na mutum uku ba"
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    300
+    400
   ]
 }
 <!-- AUDIT-END -->
