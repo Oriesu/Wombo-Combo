@@ -124,6 +124,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           413
         ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          133
+        ]
       ]
     },
     "non_ios": {
@@ -137,6 +143,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
         [
           0,
           413
+        ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          133
         ]
       ]
     }
@@ -645,11 +657,165 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 385,
       "original": "Kunstige negle atornissaannut pissutaasut pingasut taakkit",
       "propuesta": "Kukiusaasanik atuinermut pissutaasut pingasut taakkit"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 12,
+      "original": "Kina ullaakkut alkohol-imik imertareersimassava?",
+      "propuesta": "Kina ullaakkut imigassamik imernissaa ilimanarnerpaava?"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 23,
+      "original": "Kina 70-nik ukioqarluni suli sexy-ussanersoq ilimanarnerpaava?",
+      "propuesta": "Kina 70-inik ukioqaleruni maannamit sexy-nerunissaa ilimanarnerpaava?"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 29,
+      "original": "Kina 80-ikkunni naleqqunnerusumik inuusimassagaluarpa?",
+      "propuesta": "Kina 80-ikkunni inuusimagaluaruni pilluarnerusimassagaluarpa?"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 45,
+      "original": "Kina anginersaqarpa?",
+      "propuesta": "Kina penis-eqarnerpaava?"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 60,
+      "original": "Kina allanut periarfissiinnginnerpaava?",
+      "propuesta": "Kina oqaloqatigiinnermi allanut oqaaseqarnissamut periarfissiinnginnerpaava?"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 74,
+      "original": "Kina illoqarfimmukarnissamut peqataajuaannarnissaa ilimanarnerpaava?",
+      "propuesta": "Kina pilersaarutinut sunulluunniit peqataajuaannarnissaa ilimanarnerpaava?"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 85,
+      "original": "Kina kondomini utipparlugit qaangiussimanissaat ilimanarnerpaava?",
+      "propuesta": "Kina kondomiisa atorneqarsinnaanerisa ullui qaangiunnissaat ilimanarnerpaava?"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 109,
+      "original": "Kina isertortumik perverse-nerpaava?",
+      "propuesta": "Kina isertortumik ileqqorissaarniartaqisoq imaluunniit ingasaattunik ileqqueqartoq ilimanarnerpaava?"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 117,
+      "original": "Kina ulloq ataaseq keessatti sex-eqarnerpaamik periarfissaqarpa?",
+      "propuesta": "Kina ulloq ataaseq ingerlanerani sex-eqarnerpaassava?"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 125,
+      "original": "Kina pilersaarutaanngitsumik naartulernermik naammassissalluni ilimanarnerpaava?",
+      "propuesta": "Kina pilersaarutaanngitsumik naartulernissaa imaluunniit allamik naartulersitsinissaa ilimanarnerpaava?"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 127,
+      "original": "Kina siullersaalluni anissava?",
+      "propuesta": "Kina siullersaalluni aappaminik qimatsissava?"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 12,
+      "original": "Kina ullaakkut alkohol-imik imertareersimassava?",
+      "propuesta": "Kina ullaakkut imigassamik imernissaa ilimanarnerpaava?"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 23,
+      "original": "Kina 70-nik ukioqarluni suli sexy-ussanersoq ilimanarnerpaava?",
+      "propuesta": "Kina 70-inik ukioqaleruni maannamit sexy-nerunissaa ilimanarnerpaava?"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 29,
+      "original": "Kina 80-ikkunni naleqqunnerusumik inuusimassagaluarpa?",
+      "propuesta": "Kina 80-ikkunni inuusimagaluaruni pilluarnerusimassagaluarpa?"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 45,
+      "original": "Kina anginersaqarpa?",
+      "propuesta": "Kina penis-eqarnerpaava?"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 60,
+      "original": "Kina allanut periarfissiinnginnerpaava?",
+      "propuesta": "Kina oqaloqatigiinnermi allanut oqaaseqarnissamut periarfissiinnginnerpaava?"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 74,
+      "original": "Kina illoqarfimmukarnissamut peqataajuaannarnissaa ilimanarnerpaava?",
+      "propuesta": "Kina pilersaarutinut sunulluunniit peqataajuaannarnissaa ilimanarnerpaava?"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 85,
+      "original": "Kina kondomini utipparlugit qaangiussimanissaat ilimanarnerpaava?",
+      "propuesta": "Kina kondomiisa atorneqarsinnaanerisa ullui qaangiunnissaat ilimanarnerpaava?"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 109,
+      "original": "Kina isertortumik perverse-nerpaava?",
+      "propuesta": "Kina isertortumik ileqqorissaarniartaqisoq imaluunniit ingasaattunik ileqqueqartoq ilimanarnerpaava?"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 117,
+      "original": "Kina ulloq ataaseq keessatti sex-eqarnerpaamik periarfissaqarpa?",
+      "propuesta": "Kina ulloq ataaseq ingerlanerani sex-eqarnerpaassava?"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 125,
+      "original": "Kina pilersaarutaanngitsumik naartulernermik naammassissalluni ilimanarnerpaava?",
+      "propuesta": "Kina pilersaarutaanngitsumik naartulernissaa imaluunniit allamik naartulersitsinissaa ilimanarnerpaava?"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 127,
+      "original": "Kina siullersaalluni anissava?",
+      "propuesta": "Kina siullersaalluni aappaminik qimatsissava?"
     }
   ],
   "siguiente": [
     "ios",
-    "quienMasProbableFrases",
+    "preferencias",
     0
   ]
 }
