@@ -210,6 +210,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           154
         ]
+      ],
+      "verdades": [
+        [
+          0,
+          182
+        ]
       ]
     }
   },
@@ -2803,11 +2809,186 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 154,
       "original": "끓는 차 한 잔을 떨어뜨려야 해. 새 컴퓨터 위에 쏟을래, 아니면 중요 부위에 쏟을래?",
       "propuesta": "끓는 차 한 잔을 떨어뜨려야 해. 새 컴퓨터 위에 쏟을래, 아니면 성기에 쏟을래?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "verdades",
+      "indice": 0,
+      "original": "----은/는 어떤 동물을 닮았어?",
+      "propuesta": "----의 얼굴은 어떤 동물을 닮았어?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "verdades",
+      "indice": 3,
+      "original": "평소 남들에게 숨기는 정치적 의견 하나를 말해봐",
+      "propuesta": "지난 선거에서 어느 정당에 투표했어?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "verdades",
+      "indice": 11,
+      "original": "하룻밤에 여러 명과 후크업해 본 적 있어?",
+      "propuesta": "하룻밤에 여러 명과 키스하거나 진한 스킨십을 해 본 적 있어?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "verdades",
+      "indice": 18,
+      "original": "지금까지 몇 명과 후크업했어?",
+      "propuesta": "지금까지 몇 명과 키스하거나 진한 스킨십을 해봤어?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "verdades",
+      "indice": 24,
+      "original": "다 같이 마라톤을 뛴다면 누가 제일 먼저 완주하고, 누가 폐 튀어나올 만큼 기침하고, 누가 꼼수 쓸까?",
+      "propuesta": "다 같이 마라톤을 뛴다면 누가 제일 먼저 완주하고, 누가 숨 넘어갈 지경이 되고, 누가 반칙할까?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "verdades",
+      "indice": 42,
+      "original": "똥이 너무 마려웠던 곳 중 제일 최악은 어디야?",
+      "propuesta": "똥을 싸야 했던 곳 중 제일 곤란했던 곳은 어디야?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "verdades",
+      "indice": 44,
+      "original": "침대에서 해본 것 중 제일 야한 건 뭐야?",
+      "propuesta": "침대에서 해본 것 중 제일 더러운 짓은 뭐야?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "verdades",
+      "indice": 50,
+      "original": "마지막으로 자위한 게 언제였나요?",
+      "propuesta": "마지막으로 자위한 게 언제야?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "verdades",
+      "indice": 52,
+      "original": "----과/와 프렌치 키스하려면 술 몇 잔 필요해?",
+      "propuesta": "----에게 프렌치 키스를 하려면 술 몇 잔이 필요해?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "verdades",
+      "indice": 56,
+      "original": "우리가 모르는 네 비밀 하나 말해. 싫으면 2모금 마셔",
+      "propuesta": "우리가 모르는 네 얘기 하나 말해. 싫으면 2모금 마셔"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "verdades",
+      "indice": 70,
+      "original": "여기서 두 명을 골라 쓰리섬한다면 누구야?",
+      "propuesta": "여기 있는 두 사람과 쓰리섬 할 수 있어?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "verdades",
+      "indice": 72,
+      "original": "변기 말고 다른 곳에 똥 싸본 적 있어? 어디?",
+      "propuesta": "화장실이 아닌 곳에서 똥 싸본 적 있어? 어디?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "verdades",
+      "indice": 75,
+      "original": "시험에서 컨닝해 본 적 있어?",
+      "propuesta": "시험에서 커닝해 본 적 있어?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "verdades",
+      "indice": 91,
+      "original": "남들에게 자주 하는 자기 관련 거짓말이 있어?",
+      "propuesta": "자신에 대해 자주 하는 거짓말이 있어?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "verdades",
+      "indice": 124,
+      "original": "누가 네 최대 비밀을 폭로하겠다며 한 달 월급을 요구하면 어떻게 할 거야?",
+      "propuesta": "누가 네 최대 비밀을 폭로하겠다며 1,400만 원을 요구하면 어떻게 할 거야?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "verdades",
+      "indice": 128,
+      "original": "사람 100명 앞에서 스트립쇼 하면 한 달 월급을 준다고 하면 할 거야?",
+      "propuesta": "사람 100명 앞에서 스트립쇼를 하면 700만 원을 준다는 제안을 받으면 어떻게 할 거야?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "verdades",
+      "indice": 137,
+      "original": "----은/는 매 문장 끝에 욕을 붙이는 것과 매 문장마다 트림하는 것 중 뭘 고를 것 같아? 틀리면 마셔",
+      "propuesta": "----에게 물어봐. 매 문장 끝에 욕을 붙이기와 매 문장마다 트림하기 중 뭘 고를 것 같아? 틀리면 마셔"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "verdades",
+      "indice": 146,
+      "original": "인생이 바뀔 만큼 큰돈을 받는다면 애인과 헤어질 수 있어?",
+      "propuesta": "14억 원을 준다면 애인과 헤어질 수 있어?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "verdades",
+      "indice": 161,
+      "original": "아이 이름을 세상 어떤 이름으로든 지을 수 있다면 뭐로 할래?",
+      "propuesta": "아이 이름을 세계 어딘가의 지명으로 지어야 한다면 어떤 이름을 고를래?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "verdades",
+      "indice": 163,
+      "original": "후크업한 사람 한 명당 1,000원씩 받았다면 지금 뭘 살 수 있어?",
+      "propuesta": "키스하거나 진한 스킨십을 한 사람 한 명당 1,500원씩 받았다면 지금 뭘 살 수 있어?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "verdades",
+      "indice": 165,
+      "original": "바퀴벌레 한 마리를 먹으면 일주일치 월급을 준다고 하면 먹을래? 최소 얼마면 가능해?",
+      "propuesta": "바퀴벌레 한 마리를 먹으면 40만 원을 준다고 하면 먹을래? 얼마면 가능해?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "verdades",
+      "indice": 170,
+      "original": "엉덩이 안에 뭔가 넣어 본 적 있어?",
+      "propuesta": "항문에 뭔가 넣어 본 적 있어?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "verdades",
+      "indice": 176,
+      "original": "1년치 월급을 준다면 ----의 얼굴을 네 몸에 문신할래?",
+      "propuesta": "7천만 원을 준다면 ----의 얼굴을 네 몸에 문신할래?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "verdades",
+      "indice": 177,
+      "original": "모르는 사람의 정액을 삼키면 일주일치 월급을 준다고 하면 할래? 최소 얼마면 가능해?",
+      "propuesta": "70만 원을 준다면 모르는 사람의 정액을 삼킬래? 얼마면 할 수 있어?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "verdades",
+      "indice": 181,
+      "original": "다 같이 파티에 갔다고 해보자. 누가 제일 먼저 잠들고, 누가 급성 알코올 중독에 걸리고, 누가 파티 주최자와 잘까?",
+      "propuesta": "다 같이 파티에 갔다고 해보자. 누가 제일 먼저 잠들고, 누가 급성 알코올 중독으로 혼수상태에 빠지고, 누가 파티 주최자와 잘까?"
     }
   ],
   "siguiente": [
     "non_ios",
-    "verdades",
+    "retos",
     0
   ]
 }
