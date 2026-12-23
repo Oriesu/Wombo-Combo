@@ -270,7 +270,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "challenges123",
       "indice": 74,
       "original": "Name 3 ways to cause a 100 km traffic jam on an island's main road",
-      "propuesta": "Name 3 ways to cause a massive traffic jam on your island's main road"
+      "propuesta": "Name 3 ways to cause a 100 km (62-mile) traffic jam on your island's main road"
     },
     {
       "ruta": "ios/game_data_en_CAROLINE_MARSHALL.json",
@@ -1516,7 +1516,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "challenges123",
       "indice": 74,
       "original": "Name 3 ways to cause a 100 km traffic jam on an island's main road",
-      "propuesta": "Name 3 ways to cause a massive traffic jam on your island's main road"
+      "propuesta": "Name 3 ways to cause a 100 km (62-mile) traffic jam on your island's main road"
     },
     {
       "ruta": "non_ios/game_data_en_CAROLINE_MARSHALL.json",
