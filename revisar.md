@@ -2978,7 +2978,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 538,
       "original": "هیچ‌وقت از ساکشن کلیتوریس استفاده نکردم",
-      "propuesta": "هیچ‌وقت از وسیلهٔ لذت جنسی که چوچوله را با مکش تحریک می‌کند استفاده نکرده‌ام"
+      "propuesta": "هیچ‌وقت از وسیلهٔ لذت جنسی با مکش کلیتوریس استفاده نکرده‌ام"
     },
     {
       "ruta": "ios/game_data_fa_AF.json",
@@ -3125,7 +3125,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 622,
       "original": "هیچ‌وقت با کاستوم یا لباس مبدل سکس نداشتم",
-      "propuesta": "هیچ‌وقت با لباس مبدل سکس نکرده‌ام"
+      "propuesta": "هیچ‌وقت برای رابطهٔ جنسی لباس مبدل نپوشیده‌ام"
     },
     {
       "ruta": "ios/game_data_fa_AF.json",
@@ -3287,13 +3287,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 233,
       "original": "دروازه",
       "propuesta": "درِ اتاق"
-    },
-    {
-      "ruta": "ios/game_data_fa_AF.json",
-      "lista": "impostorComunes",
-      "indice": 240,
-      "original": "موس کمپیوتر",
-      "propuesta": "موشک کمپیوتر"
     },
     {
       "ruta": "ios/game_data_fa_AF.json",
@@ -3532,13 +3525,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 233,
       "original": "دروازه بزرگ",
       "propuesta": "دروازهٔ حویلی"
-    },
-    {
-      "ruta": "ios/game_data_fa_AF.json",
-      "lista": "impostorSimilares",
-      "indice": 240,
-      "original": "موس‌پد",
-      "propuesta": "زیرموشی"
     },
     {
       "ruta": "ios/game_data_fa_AF.json",
@@ -6534,7 +6520,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 538,
       "original": "هیچ‌وقت از ساکشن کلیتوریس استفاده نکردم",
-      "propuesta": "هیچ‌وقت از وسیلهٔ لذت جنسی که چوچوله را با مکش تحریک می‌کند استفاده نکرده‌ام"
+      "propuesta": "هیچ‌وقت از وسیلهٔ لذت جنسی با مکش کلیتوریس استفاده نکرده‌ام"
     },
     {
       "ruta": "non_ios/game_data_fa_AF.json",
@@ -6681,7 +6667,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 622,
       "original": "هیچ‌وقت با کاستوم یا لباس مبدل سکس نداشتم",
-      "propuesta": "هیچ‌وقت با لباس مبدل سکس نکرده‌ام"
+      "propuesta": "هیچ‌وقت برای رابطهٔ جنسی لباس مبدل نپوشیده‌ام"
     },
     {
       "ruta": "non_ios/game_data_fa_AF.json",
@@ -6843,13 +6829,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 233,
       "original": "دروازه",
       "propuesta": "درِ اتاق"
-    },
-    {
-      "ruta": "non_ios/game_data_fa_AF.json",
-      "lista": "impostorComunes",
-      "indice": 240,
-      "original": "موس کمپیوتر",
-      "propuesta": "موشک کمپیوتر"
     },
     {
       "ruta": "non_ios/game_data_fa_AF.json",
@@ -7092,13 +7071,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "non_ios/game_data_fa_AF.json",
       "lista": "impostorSimilares",
-      "indice": 240,
-      "original": "موس‌پد",
-      "propuesta": "زیرموشی"
-    },
-    {
-      "ruta": "non_ios/game_data_fa_AF.json",
-      "lista": "impostorSimilares",
       "indice": 248,
       "original": "بلوط همیشه‌سبز",
       "propuesta": "درخت چهارمغز"
@@ -7165,6 +7137,41 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 299,
       "original": "میلک‌شیک",
       "propuesta": "شیر و میوهٔ مخلوط"
+    },
+    {
+      "ruta": "ios/game_data_fa_AF.json",
+      "lista": "retos",
+      "indice": 193,
+      "original": "۳ عکس آخر گالریت را نشون بده",
+      "propuesta": "بگذار بقیهٔ بازیکن‌ها سه عکس آخر گالری موبایلت را ببینند"
+    },
+    {
+      "ruta": "ios/game_data_fa_AF.json",
+      "lista": "yoNuncaFrases",
+      "indice": 455,
+      "original": "هیچ‌وقت یک گروه چت را فقط چون اعضاش غیرقابل‌تحمل بودن بی‌صدا نکردم",
+      "propuesta": "هیچ‌وقت یک گروه گفت‌وگو را تنها به خاطر تحمل‌ناپذیر بودن اعضایش بی‌صدا نکرده‌ام"
+    },
+    {
+      "ruta": "ios/game_data_fa_AF.json",
+      "lista": "challenges123",
+      "indice": 231,
+      "original": "۳ تا کامنت بگو که زیر یک ویدیوی پورن می‌نویسی",
+      "propuesta": "۳ نظر بگو که زیر یک ویدیوی پورن می‌نویسی"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "yoNuncaFrases",
+      "indice": 455,
+      "original": "هیچ‌وقت یک گروه چت را فقط چون اعضاش غیرقابل‌تحمل بودن بی‌صدا نکردم",
+      "propuesta": "هیچ‌وقت یک گروه گفت‌وگو را تنها به خاطر تحمل‌ناپذیر بودن اعضایش بی‌صدا نکرده‌ام"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "challenges123",
+      "indice": 231,
+      "original": "۳ تا کامنت بگو که زیر یک ویدیوی پورن می‌نویسی",
+      "propuesta": "۳ نظر بگو که زیر یک ویدیوی پورن می‌نویسی"
     }
   ],
   "siguiente": null
