@@ -204,7 +204,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "impostorSimilares": [
         [
           0,
-          149
+          299
         ]
       ]
     },
@@ -13307,12 +13307,1062 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 149,
       "original": "ali la siirano",
       "propuesta": "camomille"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 150,
+      "original": "wo siirano",
+      "propuesta": "péninsule"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 151,
+      "original": "siirano fula",
+      "propuesta": "kusoo"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 152,
+      "original": "i la laaronjo",
+      "propuesta": "dinde"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 153,
+      "original": "ali la laaronjo",
+      "propuesta": "senelaa"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 154,
+      "original": "wo laaronjo",
+      "propuesta": "zèbre"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 155,
+      "original": "laaronjo fula",
+      "propuesta": "taekwondo"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 156,
+      "original": "i la pajaasoo",
+      "propuesta": "looyaa"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 157,
+      "original": "ali la pajaasoo",
+      "propuesta": "duutoo"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 158,
+      "original": "wo pajaasoo",
+      "propuesta": "observatoire"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 159,
+      "original": "pajaasoo fula",
+      "propuesta": "lanterne"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 160,
+      "original": "i la kunlaarano",
+      "propuesta": "kalaa"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 161,
+      "original": "ali la kunlaarano",
+      "propuesta": "lave-vaisselle"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 162,
+      "original": "wo kunlaarano",
+      "propuesta": "yaourt"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 163,
+      "original": "kunlaarano fula",
+      "propuesta": "soloo"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 164,
+      "original": "i la daraboo",
+      "propuesta": "revue"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 165,
+      "original": "ali la daraboo",
+      "propuesta": "lapin"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 166,
+      "original": "wo daraboo",
+      "propuesta": "lasoo"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 167,
+      "original": "daraboo fula",
+      "propuesta": "saraasoo soda"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 168,
+      "original": "i la dendikoo",
+      "propuesta": "turubaadoo"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 169,
+      "original": "ali la dendikoo",
+      "propuesta": "perruche"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 170,
+      "original": "wo dendikoo",
+      "propuesta": "kuburuñkuburuño"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 171,
+      "original": "dendikoo fula",
+      "propuesta": "tiloo"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 172,
+      "original": "i la kurutoo",
+      "propuesta": "poire"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 173,
+      "original": "ali la kurutoo",
+      "propuesta": "boussole"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 174,
+      "original": "wo kurutoo",
+      "propuesta": "libellule"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 175,
+      "original": "kurutoo fula",
+      "propuesta": "noosoo"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 176,
+      "original": "i la samatoo",
+      "propuesta": "anémone"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 177,
+      "original": "ali la samatoo",
+      "propuesta": "palourde"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 178,
+      "original": "wo samatoo",
+      "propuesta": "pastèque"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 179,
+      "original": "samatoo fula",
+      "propuesta": "disque dur"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 180,
+      "original": "i la naafoo",
+      "propuesta": "supermarché"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 181,
+      "original": "ali la naafoo",
+      "propuesta": "enregistreur"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 182,
+      "original": "wo naafoo",
+      "propuesta": "lonkoroo"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 183,
+      "original": "naafoo fula",
+      "propuesta": "tubaabuliyo"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 184,
+      "original": "i la doorosoo",
+      "propuesta": "woliisoo"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 185,
+      "original": "ali la doorosoo",
+      "propuesta": "espresso"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 186,
+      "original": "wo doorosoo",
+      "propuesta": "patins"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 187,
+      "original": "doorosoo fula",
+      "propuesta": "colline"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 188,
+      "original": "i la kawaasoo",
+      "propuesta": "tuŋo"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 189,
+      "original": "ali la kawaasoo",
+      "propuesta": "montre connectée"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 190,
+      "original": "wo kawaasoo",
+      "propuesta": "kiikiyo"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 191,
+      "original": "kawaasoo fula",
+      "propuesta": "galerie"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 192,
+      "original": "i la faanoo",
+      "propuesta": "mandarine"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 193,
+      "original": "ali la faanoo",
+      "propuesta": "plongée"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 194,
+      "original": "wo faanoo",
+      "propuesta": "satellite"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 195,
+      "original": "faanoo fula",
+      "propuesta": "san kura"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 196,
+      "original": "i la santiranjo",
+      "propuesta": "congélateur"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 197,
+      "original": "ali la santiranjo",
+      "propuesta": "brume"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 198,
+      "original": "wo santiranjo",
+      "propuesta": "glace"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 199,
+      "original": "santiranjo fula",
+      "propuesta": "baajiyo"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 200,
+      "original": "i la muroo",
+      "propuesta": "comédie musicale"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 201,
+      "original": "ali la muroo",
+      "propuesta": "tablette"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 202,
+      "original": "wo muroo",
+      "propuesta": "ours brun"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 203,
+      "original": "muroo fula",
+      "propuesta": "risotto"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 204,
+      "original": "i la koojaaroo",
+      "propuesta": "kokoyiroo"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 205,
+      "original": "ali la koojaaroo",
+      "propuesta": "pain grillé"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 206,
+      "original": "wo koojaaroo",
+      "propuesta": "pâtisserie"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 207,
+      "original": "koojaaroo fula",
+      "propuesta": "pâtissier"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 208,
+      "original": "i la miranjo",
+      "propuesta": "ours polaire"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 209,
+      "original": "ali la miranjo",
+      "propuesta": "moniteur"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 210,
+      "original": "wo miranjo",
+      "propuesta": "jeans"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 211,
+      "original": "miranjo fula",
+      "propuesta": "zone humide"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 212,
+      "original": "i la kunanjo",
+      "propuesta": "kaadiinoo"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 213,
+      "original": "ali la kunanjo",
+      "propuesta": "pataatoo"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 214,
+      "original": "wo kunanjo",
+      "propuesta": "bulu siirangoo"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 215,
+      "original": "kunanjo fula",
+      "propuesta": "courgette"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 216,
+      "original": "i la booloo",
+      "propuesta": "safeerilaa"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 217,
+      "original": "ali la booloo",
+      "propuesta": "suluwo"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 218,
+      "original": "wo booloo",
+      "propuesta": "poisson-ballon"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 219,
+      "original": "booloo fula",
+      "propuesta": "clavier"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 220,
+      "original": "i la palaatoo",
+      "propuesta": "macareux"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 221,
+      "original": "ali la palaatoo",
+      "propuesta": "sapin"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 222,
+      "original": "wo palaatoo",
+      "propuesta": "sculpteur"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 223,
+      "original": "palaatoo fula",
+      "propuesta": "explorateur"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 224,
+      "original": "i la kaleroo",
+      "propuesta": "projecteur"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 225,
+      "original": "ali la kaleroo",
+      "propuesta": "calzone"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 226,
+      "original": "wo kaleroo",
+      "propuesta": "looloo"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 227,
+      "original": "kaleroo fula",
+      "propuesta": "sanaanoo"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 228,
+      "original": "i la kaasoo",
+      "propuesta": "piscine"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 229,
+      "original": "ali la kaasoo",
+      "propuesta": "avenue"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 230,
+      "original": "wo kaasoo",
+      "propuesta": "détective"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 231,
+      "original": "kaasoo fula",
+      "propuesta": "fiiloo"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 232,
+      "original": "i la siipaanoo",
+      "propuesta": "karandiŋo"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 233,
+      "original": "ali la siipaanoo",
+      "propuesta": "portail"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 234,
+      "original": "wo siipaanoo",
+      "propuesta": "embarcadère"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 235,
+      "original": "siipaanoo fula",
+      "propuesta": "metoo"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 236,
+      "original": "i la pootoo",
+      "propuesta": "calmar"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 237,
+      "original": "ali la pootoo",
+      "propuesta": "kantotaa"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 238,
+      "original": "wo pootoo",
+      "propuesta": "boota"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 239,
+      "original": "pootoo fula",
+      "propuesta": "yiriboloo"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 240,
+      "original": "i la feeroo",
+      "propuesta": "tapis souris"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 241,
+      "original": "ali la feeroo",
+      "propuesta": "pause"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 242,
+      "original": "wo feeroo",
+      "propuesta": "rapporteur"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 243,
+      "original": "feeroo fula",
+      "propuesta": "chronomètre"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 244,
+      "original": "i la kandiyoo",
+      "propuesta": "café"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 245,
+      "original": "ali la kandiyoo",
+      "propuesta": "autoportrait"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 246,
+      "original": "wo kandiyoo",
+      "propuesta": "empereur"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 247,
+      "original": "kandiyoo fula",
+      "propuesta": "lac"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 248,
+      "original": "i la juloo",
+      "propuesta": "acajou"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 249,
+      "original": "ali la juloo",
+      "propuesta": "extraterrestre"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 250,
+      "original": "wo juloo",
+      "propuesta": "tulipe"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 251,
+      "original": "juloo fula",
+      "propuesta": "marqueur"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 252,
+      "original": "i la sitoo",
+      "propuesta": "modem"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 253,
+      "original": "ali la sitoo",
+      "propuesta": "football américain"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 254,
+      "original": "wo sitoo",
+      "propuesta": "tiifaanoo"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 255,
+      "original": "sitoo fula",
+      "propuesta": "chorizo"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 256,
+      "original": "i la bootoo",
+      "propuesta": "thon"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 257,
+      "original": "ali la bootoo",
+      "propuesta": "anchois"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 258,
+      "original": "wo bootoo",
+      "propuesta": "kaleeroo"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 259,
+      "original": "bootoo fula",
+      "propuesta": "dooroo"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 260,
+      "original": "i la mbuusoo",
+      "propuesta": "fauteuil"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 261,
+      "original": "ali la mbuusoo",
+      "propuesta": "casquette"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 262,
+      "original": "wo mbuusoo",
+      "propuesta": "soupe crémeuse"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 263,
+      "original": "mbuusoo fula",
+      "propuesta": "batoño"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 264,
+      "original": "i la sinsinjo",
+      "propuesta": "méchant"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 265,
+      "original": "ali la sinsinjo",
+      "propuesta": "windsurf"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 266,
+      "original": "wo sinsinjo",
+      "propuesta": "sashimi"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 267,
+      "original": "sinsinjo fula",
+      "propuesta": "sigi laŋo"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 268,
+      "original": "i la keesoo",
+      "propuesta": "burrito"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 269,
+      "original": "ali la keesoo",
+      "propuesta": "pâtisserie gâteau"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 270,
+      "original": "wo keesoo",
+      "propuesta": "taxi app"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 271,
+      "original": "keesoo fula",
+      "propuesta": "funiculaire"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 272,
+      "original": "i la kaboo",
+      "propuesta": "cintre"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 273,
+      "original": "ali la kaboo",
+      "propuesta": "padel"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 274,
+      "original": "wo kaboo",
+      "propuesta": "baromètre"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 275,
+      "original": "kaboo fula",
+      "propuesta": "bijou"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 276,
+      "original": "i la barigoo",
+      "propuesta": "koteree"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 277,
+      "original": "ali la barigoo",
+      "propuesta": "kaanoolu"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 278,
+      "original": "wo barigoo",
+      "propuesta": "jinjanbeeroo"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 279,
+      "original": "barigoo fula",
+      "propuesta": "œufs brouillés"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 280,
+      "original": "i la pakeetoo",
+      "propuesta": "bamboo"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 281,
+      "original": "ali la pakeetoo",
+      "propuesta": "excavateur"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 282,
+      "original": "wo pakeetoo",
+      "propuesta": "fougère"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 283,
+      "original": "pakeetoo fula",
+      "propuesta": "métro"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 284,
+      "original": "i la kartonjo",
+      "propuesta": "saxophone"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 285,
+      "original": "ali la kartonjo",
+      "propuesta": "cerise"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 286,
+      "original": "wo kartonjo",
+      "propuesta": "saajiyo"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 287,
+      "original": "kartonjo fula",
+      "propuesta": "catamaran"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 288,
+      "original": "i la dumboo",
+      "propuesta": "balcon"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 289,
+      "original": "ali la dumboo",
+      "propuesta": "sipa"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 290,
+      "original": "wo dumboo",
+      "propuesta": "biologiste"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 291,
+      "original": "dumboo fula",
+      "propuesta": "tabuloo tuloŋ"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 292,
+      "original": "i la balootoo",
+      "propuesta": "violoncelle"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 293,
+      "original": "ali la balootoo",
+      "propuesta": "geyser"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 294,
+      "original": "wo balootoo",
+      "propuesta": "bambaroo"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 295,
+      "original": "balootoo fula",
+      "propuesta": "basket sankoo"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 296,
+      "original": "i la peesariranjoo",
+      "propuesta": "aquarium"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 297,
+      "original": "ali la peesariranjoo",
+      "propuesta": "chacal"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 298,
+      "original": "wo peesariranjoo",
+      "propuesta": "sandale"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorSimilares",
+      "indice": 299,
+      "original": "peesariranjoo fula",
+      "propuesta": "milkshake"
     }
   ],
   "siguiente": [
-    "ios",
-    "impostorSimilares",
-    150
+    "non_ios",
+    "rules",
+    0
   ]
 }
 <!-- AUDIT-END -->
