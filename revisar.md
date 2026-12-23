@@ -160,7 +160,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          419
+          499
         ]
       ]
     },
@@ -2966,12 +2966,131 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 416,
       "original": "2,000위안 넘는 물건을 훔쳐본 적 없어.",
       "propuesta": "350위안이 넘는 물건을 훔쳐본 적 없어."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 422,
+      "original": "악기를 연주할 줄 알아본 적 없어.",
+      "propuesta": "악기를 연주할 줄 알았던 적 없어."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 430,
+      "original": "나는 다른 사람이라고 생각하고 인사한 적이 없습니다.",
+      "propuesta": "다른 사람인 줄 알고 아는 척 인사한 적 없어."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 432,
+      "original": "독재자를 불쌍하다고 생각한 적 없어.",
+      "propuesta": "독재자에게 호감을 느낀 적 없어."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 449,
+      "original": "약에 취한 채 집에 들어오다 들킨 적 없어.",
+      "propuesta": "대마에 취한 채 집에 들어오다 들킨 적 없어."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 451,
+      "original": "섹스하다 애인 가족에게 들킨 적 없어.",
+      "propuesta": "섹스하다 애인의 부모에게 들킨 적 없어."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 455,
+      "original": "나는 그 구성원이 참을 수 없어 보였기 때문에 그룹을 침묵시킨 적이 없습니다.",
+      "propuesta": "단톡방에 있는 사람들이 너무 짜증나서 알림을 꺼 버린 적 없어."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 457,
+      "original": "저는 공식적인 수리 방법으로 전자기기를 날려본 적이 없습니다.",
+      "propuesta": "전자기기를 고치려고 입으로 바람을 불어 넣은 적 없어."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 458,
+      "original": "부모 중 한 명이 다른 한 명에게 바람핀다고 의심한 적 없어.",
+      "propuesta": "부모 중 한 명이 바람피운다고 의심한 적 없어."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 460,
+      "original": "술 사진을 SNS에 올린 적 없어.",
+      "propuesta": "마시고 있는 술 사진을 더우인에 올린 적 없어."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 462,
+      "original": "저는 스토리를 올린 적도 없고, 누가 봤는지 몇 번이나 확인했어요.",
+      "propuesta": "모멘트를 올린 뒤 누가 봤는지 몇 번이고 확인한 적 없어."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 463,
+      "original": "알코올중독 수준으로 취해 도움받은 적 없어.",
+      "propuesta": "급성 알코올 중독으로 혼수상태에 빠진 적 없어."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 465,
+      "original": "나는 식사하는 것보다 계산서를 나누는 데 더 오랜 시간이 걸린 적이 없습니다.",
+      "propuesta": "먹는 데 걸린 시간보다 더치페이하는 데 더 오래 걸린 적 없어."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 468,
+      "original": "이 휴대폰 주인을 상상하며 판타지한 적 없어.",
+      "propuesta": "이 휴대폰 주인에 대한 성적인 상상을 해본 적 없어."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 470,
+      "original": "브라우저에서 50개 이상의 탭을 열어 본 적이 없습니다.",
+      "propuesta": "브라우저에 탭을 50개 넘게 띄운 적 없어."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 471,
+      "original": "15cm 넘는 성기를 가진 사람과 있어본 적 없어.",
+      "propuesta": "내 성기가 15cm를 넘거나 15cm 넘는 성기를 가진 사람과 자 본 적 없어."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 490,
+      "original": "약에 취한 채 섹스한 적 없어.",
+      "propuesta": "대마에 취한 채 섹스한 적 없어."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 495,
+      "original": "너무 취하거나 약에 취해 심하게 아픈 적 없어.",
+      "propuesta": "대마에 취해 얼굴이 창백해지고 심하게 몸이 안 좋아진 적 없어."
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    420
+    500
   ]
 }
 <!-- AUDIT-END -->
