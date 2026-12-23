@@ -162,7 +162,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          119
+          179
         ]
       ]
     },
@@ -1568,12 +1568,117 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 115,
       "original": "Бир оюнчу танда: ал сенин бир кийимиңди чечсин",
       "propuesta": "Бир оюнчу танда: ал сенин бир кийимиңди чечсин."
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "retos",
+      "indice": 121,
+      "original": "WhatsAppтагы үчүнчү адамга секс сунуштап билдирүү жөнөт",
+      "propuesta": "Ватсаптагы үчүнчү адамга секс сунуштап билдирүү жөнөт"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "retos",
+      "indice": 122,
+      "original": "Калгандар тандаган жабык Instagram аккаунтуна жазылуу өтүнүчүн жөнөт. Оюн бүткөнгө чейин кабыл алса, бир оюнчуну туурап көрсөтүүгө танда",
+      "propuesta": "Калгандар тандаган жабык Инстаграм аккаунтуна жазылуу өтүнүчүн жөнөт. Оюн бүткөнгө чейин кабыл алса, бир оюнчуну туурап көрсөтүүгө танда"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "retos",
+      "indice": 123,
+      "original": "Эксиңе селфи жөнөт",
+      "propuesta": "Мурунку сүйүктүүңө селфи жөнөт"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "retos",
+      "indice": 126,
+      "original": "Үй-бүлөлүк группага «Силер чоң ата-чоң эне болосуңар» деп жаз",
+      "propuesta": "Үй-бүлөлүк топко «Силер чоң ата-чоң эне болосуңар» деп жаз"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "retos",
+      "indice": 127,
+      "original": "Эксиңе аны сагынганыңды жаз",
+      "propuesta": "Мурунку сүйүктүүңө аны сагынганыңды жаз"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "retos",
+      "indice": 128,
+      "original": "Эксиңе «Менде хламидиоз бар» деп жаз",
+      "propuesta": "Мурунку сүйүктүүңө «Менде хламидиоз бар» деп жаз"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "retos",
+      "indice": 137,
+      "original": "#### burpee жаса",
+      "propuesta": "#### жолу бёрпи жаса"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "retos",
+      "indice": 138,
+      "original": "5 жолу отжимание жаса",
+      "propuesta": "5 жолу колго таянып, жерден өйдө түртүлүп көнүгүү жаса"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "retos",
+      "indice": 139,
+      "original": "Бир оюнчу астыңда жатканда 5 отжимание жаса. Ар түшкөн сайын аны өп",
+      "propuesta": "Бир оюнчу астыңда жатканда 5 жолу колго таянып, өйдө түртүлүп көнүгүү жаса. Ар түшкөн сайын аны өп"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "retos",
+      "indice": 145,
+      "original": "Twerk кыл!",
+      "propuesta": "Тверк бийле!"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "retos",
+      "indice": 149,
+      "original": "---- менен freestyle battle жаса",
+      "propuesta": "---- менен фристайл рэп жарышын өткөр"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "retos",
+      "indice": 150,
+      "original": "Алдыңа биринчи туш келген буюмга 10 секунд кол менен секс кылып жаткандай кыймыл жаса",
+      "propuesta": "Алдыңа биринчи туш келген буюмду 10 секунд кол менен мастурбация кылгандай кыймыл жаса"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "retos",
+      "indice": 151,
+      "original": "Башыңа бир буюм коюп, баланс менен бир squat жаса",
+      "propuesta": "Башыңа бир буюм коюп, кулатпай бир жолу отуруп-тур"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "retos",
+      "indice": 154,
+      "original": "Кош ээгиң көрүнгөн сүрөт тартып, крашыңа жөнөт",
+      "propuesta": "Кош ээгиң көрүнгөн сүрөт тартып, көңүлүң түшкөн адамга жөнөт"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "retos",
+      "indice": 167,
+      "original": "Фильмден бир сценаны туурап бер. Калгандар кайсы фильм экенин тапсын",
+      "propuesta": "Фильмден бир көрүнүштү туурап бер. Калгандар кайсы фильм экенин тапсын"
     }
   ],
   "siguiente": [
     "ios",
     "retos",
-    120
+    180
   ]
 }
 <!-- AUDIT-END -->
