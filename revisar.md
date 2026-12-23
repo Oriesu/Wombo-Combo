@@ -156,7 +156,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          79
+          159
         ]
       ]
     },
@@ -617,12 +617,306 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 79,
       "original": "Cogo saba fo ka i anus bonya",
       "propuesta": "Cogo saba fo ka i juudaa bonya."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "challenges123",
+      "indice": 80,
+      "original": "Cogo saba fo ka i sen kasa dogo ni i ye shoes bo",
+      "propuesta": "Cogo saba fo ka i siŋolu kasa dogo ni i ye sankolu bo."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "challenges123",
+      "indice": 81,
+      "original": "Cogo saba fo ka i ka fart dogo",
+      "propuesta": "Cogo saba fo ka i ka fuusoo dogo."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "challenges123",
+      "indice": 84,
+      "original": "Cogo saba fo ka i ka coup d'un soir ma se ko a ka wa i wara",
+      "propuesta": "Cogo saba fo ka moo min ni i sameta kunuŋ suwo la di yamaroo a ye funti i wara."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "challenges123",
+      "indice": 85,
+      "original": "Cogo saba fo ka i too bo social media kan",
+      "propuesta": "Cogo saba fo ka i too bo Internet kaŋ fo moo siyaama ye a loŋ."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "challenges123",
+      "indice": 87,
+      "original": "Cogo saba fo ka moo min ma sex ke foloo loŋ party la",
+      "propuesta": "Cogo saba fo ka moo min ma same foloo loŋ feeto la."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "challenges123",
+      "indice": 90,
+      "original": "Sara cogo saba fo ni carte ni cash te i bolo",
+      "propuesta": "Sara cogo saba fo ni kartoo ni kodoo te i bulu."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "challenges123",
+      "indice": 91,
+      "original": "Cogo saba fo ka virginity bo",
+      "propuesta": "Cogo saba fo ka same siñaa folo."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "challenges123",
+      "indice": 92,
+      "original": "Cogo saba fo ka facho loŋ",
+      "propuesta": "Cogo saba fo ka moo min be politique kininfanka jaw la loŋ."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "challenges123",
+      "indice": 93,
+      "original": "Cogo saba fo ka fuckboy walima draguerba loŋ",
+      "propuesta": "Cogo saba fo ka moo min be musoolu la kanuya folo-folo la ñini loŋ."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "challenges123",
+      "indice": 95,
+      "original": "Taamasiyen saba fo minnu be jira ko a b'a fe ka taa dunun kono kosebe",
+      "propuesta": "Taamasiyen saba fo minnu be jira ko a la jakaroo donna fo a labanoolu la."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "challenges123",
+      "indice": 97,
+      "original": "Kuma saba fo minnu draguerba be fo bar la",
+      "propuesta": "Kuma saba fo minnu moo min be kanunteelu ñini tuma bee ka fo."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "challenges123",
+      "indice": 99,
+      "original": "Kuma saba fo minnu be se ka fo travail entretien na fana sex-toys party la",
+      "propuesta": "Kuma saba fo minnu be se ka fo baara la ñininkali la fana sexo tulonfeŋolu la feeto la."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "challenges123",
+      "indice": 100,
+      "original": "Geleya saba fo sex keli la mobili kono",
+      "propuesta": "Geleya saba fo sameroo la motoo kono."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "challenges123",
+      "indice": 102,
+      "original": "Naloma baarakeli saba fo minnu i be se ka ke ka sex soto",
+      "propuesta": "Naloma baarakeli saba fo minnu i be se ka ke ka same."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "challenges123",
+      "indice": 103,
+      "original": "Yoro saba fo ka condomlu dogo walasa i ba kana u ye",
+      "propuesta": "Yoro saba fo ka kondomolu dogo walasa i baa kana u je."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "challenges123",
+      "indice": 105,
+      "original": "Yoro saba fo minnu na i bena i pénis don bi su",
+      "propuesta": "Yoro saba fo minnu na i bena i jakaroo don bi su."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "challenges123",
+      "indice": 107,
+      "original": "Cogo saba fo ka fellation ke",
+      "propuesta": "Cogo saba fo ka jakaroo boosi."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "challenges123",
+      "indice": 109,
+      "original": "Teacherlu ka mani saba fo",
+      "propuesta": "Karamoolu la aadoo saba fo."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "challenges123",
+      "indice": 112,
+      "original": "Waati diya saba fo toilet la",
+      "propuesta": "Waati diya saba fo kabinee to."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "challenges123",
+      "indice": 114,
+      "original": "Waati saba fo minnu na i bena « Manden ka here! » walima jamana kanuya kuma doo peren",
+      "propuesta": "Waati saba fo minnu na i bena « Gine ni Gambia ka here! » peren."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "challenges123",
+      "indice": 115,
+      "original": "Siñaa saba fo minnu na i ye i date bila a ka sara",
+      "propuesta": "Siñaa saba fo minnu na i ye moo min ni i be benna kanuya la bila a ye sara."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "challenges123",
+      "indice": 118,
+      "original": "Waati ñuma saba fo minnu na i be se ka i yere photo ta i farikolo bolen",
+      "propuesta": "Waati ñuma saba fo minnu na i be se ka i yere foto ta i farikolo bolen."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "challenges123",
+      "indice": 120,
+      "original": "Sababu saba fo ka i bolo koni yalayala",
+      "propuesta": "Sababu saba fo ka i bulu konoo boosi."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "challenges123",
+      "indice": 121,
+      "original": "Sababu saba fo ka munu doroŋ ka plan cul doo soto",
+      "propuesta": "Sababu saba fo ka munumunu doroŋ ka moo doo ñini i ni a same."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "challenges123",
+      "indice": 126,
+      "original": "Sababu saba fo ka taa dating émission doo la",
+      "propuesta": "Sababu saba fo ka taa televizyon ka kanuntee ñiniroolu la tuloŋ doo la."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "challenges123",
+      "indice": 129,
+      "original": "Sababu saba fo ka date ke ce san 85 ma",
+      "propuesta": "Sababu saba fo ka beŋ kanuya la kee san 85 ma."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "challenges123",
+      "indice": 130,
+      "original": "Sababu saba fo ka ereksiyon soto su don tuma",
+      "propuesta": "Sababu saba fo ka jakaroo wuli suu marayoro la."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "challenges123",
+      "indice": 132,
+      "original": "Feŋ saba fo minnu i b'a fe ka baara ke sex tuma",
+      "propuesta": "Feŋ saba fo minnu i b'a fe ka baara ke same tuma"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "challenges123",
+      "indice": 135,
+      "original": "Moo saba fo minnu ni i bena porno film ke",
+      "propuesta": "Moo saba fo minnu ni i bena porno fiimoo ke"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "challenges123",
+      "indice": 140,
+      "original": "Survie épreuve saba fo minnu na i bena foloo soto",
+      "propuesta": "Siran baloo karandiroo saba fo minnu na i bena folo soto."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "challenges123",
+      "indice": 141,
+      "original": "Geleya jugu saba fo minnu ka jugu i ko ka boli ke papier toilet te yen",
+      "propuesta": "Geleya jugu saba fo minnu ka jugu i ko ka buu, ka a ye ko papier kabinee te jee."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "challenges123",
+      "indice": 142,
+      "original": "Sababu saba fo ka boli ke i bolo kono",
+      "propuesta": "Sababu saba fo ka buu i bulu kono."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "challenges123",
+      "indice": 143,
+      "original": "Sababu saba fo ka se denbaya cérémonie ma ni string doroŋ be i la",
+      "propuesta": "Sababu saba fo ka taa sali yoro la ni tanga doroŋ be i la."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "challenges123",
+      "indice": 144,
+      "original": "Sababu saba fo ka beurre ta i ka date nata ma",
+      "propuesta": "Sababu saba fo ka beurre ta ni i ni moo min i ye loŋ Tinder kan be benna."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "challenges123",
+      "indice": 145,
+      "original": "Sababu saba fo ka i pénis don chocolat fontaine kono",
+      "propuesta": "Sababu saba fo ka i jakaroo don chocolat fontaine kono."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "challenges123",
+      "indice": 147,
+      "original": "Sababu saba fo ka téton yalayala bali",
+      "propuesta": "Sababu saba fo ka téton newoo bali."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "challenges123",
+      "indice": 148,
+      "original": "Sababu saba fo ka i ka stories dogo moo doo la",
+      "propuesta": "Sababu saba fo ka i ka stories Instagram kaŋ dogo moo doo la."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "challenges123",
+      "indice": 149,
+      "original": "Sababu saba fo ka i bolo kasa laje i koo bo i ye i kokun gratter",
+      "propuesta": "Sababu saba fo ka i buloo kasa laje i ye i juwo ñaŋi koo bo."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "Sababu saba fo ka trottoir yelema ni i ye moo doo nato ye",
+      "propuesta": "Sababu saba fo ka kanuya la moo min ni i ye kee-kee walima musoo-musoo."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "challenges123",
+      "indice": 156,
+      "original": "Sababu saba fo ka condom min be ye dibi la baara ke",
+      "propuesta": "Sababu saba fo ka kondomoo min be ye dibi la baara ke."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "challenges123",
+      "indice": 157,
+      "original": "Jaabi saba fo ni moo ye i soto i be i partner tromper",
+      "propuesta": "Jaabi saba fo ni moo ye i soto i be i kanuntee janfaa la."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "challenges123",
+      "indice": 159,
+      "original": "Sariya saba fo walasa sex-friends ka ñogonya ka taa ñaa",
+      "propuesta": "Sariya saba fo walasa i ni i teri min ni i be same la, nka ali te futuurindolu ti, ka teriyaa taa ñaa."
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    80
+    160
   ]
 }
 <!-- AUDIT-END -->
