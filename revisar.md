@@ -142,7 +142,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          199
+          249
         ]
       ]
     },
@@ -834,12 +834,103 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 192,
       "original": "Pesa bantina 3 ya kopesa moninga na yo kiss",
       "propuesta": "Pesa bantina 3 ya kopesa moninga na yo lipwepwe"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 202,
+      "original": "Pesa bantina 3 ya kolimbisa to kopesa excuse mpo na panne sexuelle",
+      "propuesta": "Pesa bantina 3 ya kolimbisa to komilimbisa soki goro esili kokita na kati ya sexe"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 208,
+      "original": "Pesa bantina 3 ya kokutana na ex ya moninga na yo",
+      "propuesta": "Pesa bantina 3 ya kokutana na ex ya moninga na yo mpo na bolingo"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 213,
+      "original": "Pesa bantina 3 ya kobombama na toilette ya transport public",
+      "propuesta": "Pesa bantina 3 ya kobombama na toilette ya engbunduka"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 218,
+      "original": "Pesa bantina 3 ya kosala yango te na plage",
+      "propuesta": "Pesa bantina 3 ya kosiba te na plage"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 219,
+      "original": "Pesa bantina 3 ya kozanga bana",
+      "propuesta": "Pesa bantina 3 ya kozwa bana te"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 221,
+      "original": "Pesa bantina 3 ya kokende na reality show elongo na partenaire na yo",
+      "propuesta": "Pesa bantina 3 ya kokende na émission ya téléréalité elongo na partenaire na yo"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 222,
+      "original": "Pesa bantina 3 oyo okomilakisa célibataire na reality show",
+      "propuesta": "Pesa bantina 3 oyo okomilakisa célibataire na émission ya téléréalité"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 228,
+      "original": "Pesa bantina ya solo 3 ya kokende gym",
+      "propuesta": "Pesa bantina 3 ya solo ya kokende na salle ya sport"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 229,
+      "original": "Loba ba loisirs ya bazwi 3",
+      "propuesta": "Loba makambo 3 oyo bazwi balingaka kosala mpo na kominanola"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 230,
+      "original": "Loba ba apps 3 oyo célibataire akoki kozanga te",
+      "propuesta": "Loba ba applications 3 oyo célibataire akoki kozanga te"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 234,
+      "original": "Loba biloko ya solo 3 koleka mabele ya plastique oyo omonaka na reality show",
+      "propuesta": "Loba biloko 3 oyo ezali ya solo koleka mabele oyo omonaka na téléréalité"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 238,
+      "original": "Loba makambo 3 oyo osalaka soki posa esimbi yo",
+      "propuesta": "Loba makambo 3 oyo osalaka ntango ozali na posa makasi ya kosiba"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 243,
+      "original": "Loba makambo 3 oyo bato ya sud basalaka malamu koleka bato ya nord",
+      "propuesta": "Loba makambo 3 oyo bato ya sudi basalaka malamu koleka bato ya nɔrdi"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    200
+    250
   ]
 }
 <!-- AUDIT-END -->
