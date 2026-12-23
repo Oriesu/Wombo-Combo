@@ -99,7 +99,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          199
+          299
         ]
       ]
     },
@@ -406,12 +406,159 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 196,
       "original": "Daj 3 razloga da pošalješ golu fotografiju",
       "propuesta": "Daj 3 razloga da pošalješ svoju golu fotografiju"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 215,
+      "original": "Daj 3 razloga da se baviš nudizmom",
+      "propuesta": "Daj 3 razloga da hodaš gol/gola u javnosti"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 221,
+      "original": "Daj 3 razloga da sudjeluješ u reality showu s partnerom/partnericom",
+      "propuesta": "Daj 3 razloga da sudjeluješ u reality emisiji s partnerom/partnericom"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 222,
+      "original": "Daj 3 razloga da se u reality showu predstaviš kao singl",
+      "propuesta": "Daj 3 razloga da se u reality emisiji praviš da nemaš partnera/partnericu"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 225,
+      "original": "Daj 3 razloga da se jebeš i s tatom i sa sinom, ali ne i sa Svetim Duhom",
+      "propuesta": "Daj 3 razloga da spavaš i s ocem i sa sinom (ali ne i s Duhom Svetim)"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 227,
+      "original": "Navedi 3 reakcije kada ti partner/partnerica pokloni strap-on",
+      "propuesta": "Navedi 3 reakcije kada ti partner/partnerica pokloni dildo s remenom"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 230,
+      "original": "Navedi 3 aplikacije bez kojih singl osoba ne može",
+      "propuesta": "Navedi 3 aplikacije bez kojih osoba bez partnera ne može"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 231,
+      "original": "Navedi 3 komentara koja bi napisao/napisala ispod porno-snimke",
+      "propuesta": "Navedi 3 komentara koje bi napisao/napisala ispod porno-snimke"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 233,
+      "original": "Navedi 3 gluposti koje si skoro napravio/napravila",
+      "propuesta": "Navedi 3 gluposti koje si nedavno napravio/napravila"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 234,
+      "original": "Navedi 3 stvari stvarnije od izgleda sudionika reality showa",
+      "propuesta": "Navedi 3 stvari stvarnije od lažnih sisa u reality emisiji za upoznavanje"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 236,
+      "original": "Navedi 3 stvari koje traju kraće od braka poznatih osobe",
+      "propuesta": "Navedi 3 stvari koje traju kraće od braka poznate osobe"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 249,
+      "original": "Navedi 3 stvari koje možeš staviti pod jastuk dok se spremaš za seks i izvadiš tijekom njega",
+      "propuesta": "Navedi 3 stvari koje bi mogao/mogla staviti pod jastuk prije seksa i izvaditi ih tijekom seksa"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 256,
+      "original": "Navedi 3 izgovora koja koristiš kad te uhvate u vlaku ili prijevozu bez karte",
+      "propuesta": "Navedi 3 izgovora koja koristiš kad te uhvate u vlaku bez karte"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 272,
+      "original": "Navedi 3 svakodnevna predmeta koja te pale",
+      "propuesta": "Navedi 3 svakodnevna predmeta koji te pale"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 276,
+      "original": "Navedi 3 problema zabavljanja s nimfomankom",
+      "propuesta": "Navedi 3 problema veze s osobom ovisnom o seksu"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 277,
+      "original": "Navedi 3 profesije koje u tebi bude fetiš",
+      "propuesta": "Navedi 3 zanimanja koja u tebi bude seksualne fantazije"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 281,
+      "original": "Navedi 3 razloga da ne upoznaš partnera/partnericu sa svojim prijateljima",
+      "propuesta": "Navedi 3 razloga da svog partnera/partnericu ne predstaviš prijateljima"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 282,
+      "original": "Navedi 3 razloga da imaš lutku na napuhavanje",
+      "propuesta": "Navedi 3 razloga da imaš seksualnu lutku na napuhavanje"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 285,
+      "original": "Navedi 3 znaka da osoba s kojom se dopisuješ želi seks",
+      "propuesta": "Navedi 3 znaka da osoba s kojom razgovaraš želi seks"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 293,
+      "original": "Navedi ili odglumi 3 poze koje bi rado probao/probala",
+      "propuesta": "Navedi ili odglumi 3 seksualne poze koje bi rado probao/probala"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 294,
+      "original": "Nabroj 3 stvari koje te je sramota da priznaš",
+      "propuesta": "Nabroj 3 stvari koje ti je neugodno priznati"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 295,
+      "original": "Nabroj 3 najveće stvari koje si ikad stavio/stavila u usta",
+      "propuesta": "Nabroj 3 najveće stvari koje si ikad pojeo/pojela"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    200
+    300
   ]
 }
 <!-- AUDIT-END -->
