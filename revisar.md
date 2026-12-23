@@ -78,13 +78,49 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     "non_ios/game_data_el.json": "db2b6bd678f7e9202475a205fd399a4994cdeb87"
   },
   "revisado": {
-    "ios": {},
+    "ios": {
+      "frikiQuestions": [
+        [
+          0,
+          21
+        ]
+      ]
+    },
     "non_ios": {}
   },
-  "cambios": [],
+  "cambios": [
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "frikiQuestions",
+      "indice": 0,
+      "original": "Με τη σειρά λέτε anime.",
+      "propuesta": "Με τη σειρά λέτε τίτλους άνιμε."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "frikiQuestions",
+      "indice": 2,
+      "original": "Με τη σειρά λέτε παραδοσιακά πιάτα που θα έβρισκες σε καλή ταβέρνα.",
+      "propuesta": "Με τη σειρά λέτε παραδοσιακά ελληνικά φαγητά."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "frikiQuestions",
+      "indice": 7,
+      "original": "Με τη σειρά λέτε δικαιολογίες για να ακυρώσεις έξοδο.",
+      "propuesta": "Με τη σειρά λέτε δικαιολογίες για να ακυρώσετε μια έξοδο."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "frikiQuestions",
+      "indice": 9,
+      "original": "Με τη σειρά λέτε γνωστούς ποδοσφαιριστές από ντόπιες ομάδες.",
+      "propuesta": "Με τη σειρά λέτε Έλληνες ποδοσφαιριστές."
+    }
+  ],
   "siguiente": [
     "ios",
-    "frikiQuestions",
+    "challenges123",
     0
   ]
 }
