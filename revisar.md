@@ -234,6 +234,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           180
         ]
+      ],
+      "retos": [
+        [
+          0,
+          64
+        ]
       ]
     }
   },
@@ -11696,12 +11702,208 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 178,
       "original": "Le udi na secret uno Kutupu muntu nansha umo uyukile?",
       "propuesta": "Le udi na mwanda wa bufyame uyukile muntu nansha umo ke?"
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 0,
+      "original": "---- ufwaninwe kulonga abe suçon na eteni ya ngitu uno watonga, to toma ba gorgées 3",
+      "propuesta": "---- akulonge suçon ku kitene kya mubidi kyatonga. Shi kalongelepo, abe toma ba gorgées 3."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 2,
+      "original": "---- watonga zone umo ne ---- watonga position umo. Tikala na zone ne position wana tour mobimba, balatisa ne babongisa abe muswelo groupe elingi, to toma ba gorgées 4",
+      "propuesta": "---- watonge kifuko kimo ne ---- watonge position umo. Tikala mu kifuko ne mu position wana tour mobimba, bakuvwalike ne bakubongolole muswelo usaka bashani bakwabo, nansha toma ba gorgées 4."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 3,
+      "original": "---- atuna abe kipangujo na litoyi. Yanola na diwi bikomo mwanda Bantu bonso bayoka réponse. Muntu uno usaka kuyuka kipangujo atoma ba gorgées 5; londolola aye na litoyi",
+      "propuesta": "---- ukutune kipangujo mu ditwi. Andamuna na diwi dikatampe mwanda bantu bonso bayuke diandamuna. Mushani usaka kuyuka kipangujo atome ba gorgées 5. Mulondolole mu ditwi."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 4,
+      "original": "---- ne abe bozongisana mokongo ne bosala bu mudi kulonga sexe par téléphone. Shi groupe endimi ke, bomela ba gorgées 3",
+      "propuesta": "---- ne abe bozongajane mikongo ne milombole bu mudi kulonga sexe pa téléphone. Shi groupe kayitabije ke, tomai ba gorgées 3."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 5,
+      "original": "----, ---- ne ---- bafwaninwe kututa abe mbata umo na umo. Pana abo 1, 2 to 3 gorgées muswelo usaka",
+      "propuesta": "----, ---- ne ---- bakupe mbata umo umo. Pana bashani bano ba gorgées 1, 2 nansha 3 muswelo otonga."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 11,
+      "original": "Languluka bintu 5 uno idi na sac to sac à dos uno bashani bakwabo batonga. Toma mwanda wa faute yonso",
+      "propuesta": "Tongola bintu 5 bidi mu sac nansha sac à dos itonge bashani bakwabo. Toma pa faute yonso."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 12,
+      "original": "Languluka couleur ya sous-vêtement ya Mushani yense. Toma mwanda wa faute yonso. Mwanda wa ko vérifier, bafwaninwe kulakisa abe",
+      "propuesta": "Tongola couleur ya sous-vêtement ya mushani ense. Toma pa faute yonso. Bakulombole mwanda wa kuyuka shi watongola biyampe."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 13,
+      "original": "Languluka pointure ya sapato ya Mushani yense. Toma mwanda wa faute yonso",
+      "propuesta": "Tongola pointure ya sapato ya mushani ense. Toma pa faute yonso."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 14,
+      "original": "Kwata mpema secondes 30 to toma ba gorgées 2",
+      "propuesta": "Kwata mpema masegonde 30 nansha toma ba gorgées 2."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 15,
+      "original": "Fukama ne kumisa ---- tour mobimba to toma ba gorgées 4",
+      "propuesta": "Fukama ne utumbije ---- tour mobimba nansha toma ba gorgées 4."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 18,
+      "original": "Vina mu muswelo ya buzoba kutabuka uno ubwanya kulanguluka to toma ba gorgées 3",
+      "propuesta": "Vina mu muswelo wa buzoba kupita yonso yobwanya kulanguluka nansha toma ba gorgées 3."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 29,
+      "original": "Toma gorgée umo pampikwa maboko",
+      "propuesta": "Toma gorgée umo pampikwa maboko."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 31,
+      "original": "Pana muntu uno groupe itonga kiss to toma ba gorgées 4",
+      "propuesta": "Popela muntu utongelwe na groupe nansha toma ba gorgées 4."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 32,
+      "original": "Pana mushani ya genre umo nobe kiss to toma ba gorgées 3",
+      "propuesta": "Popela mushani wa sexe umo nobe nansha toma ba gorgées 3."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 33,
+      "original": "Pana ---- kiss na mokongo ne longa dessin na kanwa. Shi wālongele ke to ubwanya kuyuka dessin ke, toma ba gorgées 3",
+      "propuesta": "Popela ---- pa mokongo, longa dessin na kanwa. Shi waboya nansha aye katongolapo dessin, toma ba gorgées 3."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 34,
+      "original": "Muntu yonso udi usungula tshintu tshidiye ne bua kuikala natshi mu tshinunu tshiende tshidi tshilonda",
+      "propuesta": "Mushani ense watonge ingrédient imo ikatwelanga mu boisson yobe ilonda."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 36,
+      "original": "Bashani bakwabo yonso bafwaninwe kuswa abe na eteni ya ngitu uno batonga; muntu yonso uno wapela atoma ba gorgées 3. Kulekisa ndelo ke",
+      "propuesta": "Bashani bakwabo bonso bafwaninwe kukuluma ku kitene kya mubidi kyabo batonga. Muntu uboya atome ba gorgées 3 (kutabula ndelo ke)."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 37,
+      "original": "Bashani bakwabo yonso bafwaninwe kututa abe mbata na eteni ya ngitu uno batonga, to toma gorgée 1 mwanda wa Mushani yense",
+      "propuesta": "Bashani bakwabo bonso bakukume ku kitene kya mubidi kyabo batonga, nansha abe toma gorgée umo mwanda wa mushani ense."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 38,
+      "original": "Bashani bakwabo yonso bafwaninwe kulembola abe na eteni ya ngitu uno batonga; muntu yonso uno wapela atoma ba gorgées 3. Kulekisa ndelo ke",
+      "propuesta": "Bashani bakwabo bonso bafwaninwe kukulembola ku kitene kya mubidi kyabo batonga. Muntu uboya atome ba gorgées 3 (kutabula ndelo ke)."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 42,
+      "original": "Bobongola photo ya profil na messagerie nobe mwanda wa bufuku mobimba na photo uno bashani bakwabo batonga, to toma ba gorgées 4",
+      "propuesta": "Shintulula photo ya profil ya WhatsApp bufuku bonso na photo itonge bashani bakwabo nansha toma ba gorgées 4."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 47,
+      "original": "Kwata meso ne leka muntu upana abe kiss. Languluka nani wadi, to toma ba gorgées 3",
+      "propuesta": "Shinda meso ne leka muntu akupopele; tongola i nani nansha toma ba gorgées 3."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 48,
+      "original": "Na photo ya kumeso uno emonani kitatyi ofungoli réseau social, koma 'Uff, HOT!'",
+      "propuesta": "Koma «Uff, HOT!» pa photo ya kumpala imonikanga shi wafungula Instagram."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 51,
+      "original": "Na meso ikwatwe, kwata masoko ya mushani uno bakwabo batonga ne languluka nani, to toma ba gorgées 3",
+      "propuesta": "Na meso meshinde, simba misoko ya mushani utongelwe na bakwabo ne tongola i nani nansha toma ba gorgées 3."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 52,
+      "original": "Zongisa story umo ya hasard na message uno groupe itonga, to toma ba gorgées 3",
+      "propuesta": "Andamuna story imo itongelwe na hasard na message itonge groupe nansha toma ba gorgées 3."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 53,
+      "original": "Kitatyi mwana-mukaji umo usaka kwenda toilette, mema aye na mokongo kwenda ne kujokela, to toma ba gorgées 3",
+      "propuesta": "Kitatyi mukaji umo usaka kwenda ku WC, mumeme pa mokongo kwenda ne kujoka nansha toma ba gorgées 3."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 58,
+      "original": "Londolola anecdote umo mwanda nobe. Bashani bafwaninwe kutyiba shi idi solo to bubela. Shi majorité ezwi, toma ba gorgées 2; shi ke, baoyo bakosa batoma",
+      "propuesta": "Londolola muyuki umo padi abe. Bashani batonge shi udi wa bine nansha wa bubela. Shi bavule batongola biyampe, toma ba gorgées 2. Shi ke, muntu ense wakosa atome."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 63,
+      "original": "Kwata kuboko ya mushani ya mutamba nobe ya mwana-mulume kufika tour nobe ikaiya monka, to toma ba gorgées 4",
+      "propuesta": "Simba kuboko kwa mushani udi ku lumu lwa balume kufika tour yobe ijoke, nansha toma ba gorgées 4."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 64,
+      "original": "Zinga mesa na lokolo umo. Shi wakosa, toma ba gorgées 3",
+      "propuesta": "Zinga mesa pa lukolo lumo. Shi wakosa, toma ba gorgées 3."
     }
   ],
   "siguiente": [
     "non_ios",
     "retos",
-    0
+    65
   ]
 }
 <!-- AUDIT-END -->
