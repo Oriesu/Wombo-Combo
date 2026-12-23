@@ -150,7 +150,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          119
+          179
         ]
       ]
     },
@@ -324,12 +324,124 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 116,
       "original": "Nosauc 3 brīžus, kad pateikt nepareizu vārdu būtu īpaši neveikli.",
       "propuesta": "Nosauc 3 brīžus, kad sajaukt cilvēku vārdus būtu īpaši neveikli."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "challenges123",
+      "indice": 121,
+      "original": "Nosauc 3 iemeslus ballītē iziet goda apli, lai visi tevi pamanītu.",
+      "propuesta": "Nosauc 3 iemeslus izmest līkumu pa ballīti, lai noskatītu kādu, ar ko paflirtēt."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "challenges123",
+      "indice": 124,
+      "original": "Nosauc 3 iemeslus doties uz orģiju kopā ar vecmāmiņu.",
+      "propuesta": "Nosauc 3 iemeslus piedalīties orģijā ar savu vecmāmiņu."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "challenges123",
+      "indice": 129,
+      "original": "Nosauc 3 iemeslus iet uz randiņu ar 85 gadus vecu cilvēku.",
+      "propuesta": "Nosauc 3 iemeslus iet uz randiņu ar 85 gadus vecu vīrieti."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "challenges123",
+      "indice": 130,
+      "original": "Nosauc 3 iemeslus, kāpēc bērēs varētu sacelties.",
+      "propuesta": "Nosauc 3 iemeslus, kāpēc atvadīšanās zālē varētu sacelties."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "challenges123",
+      "indice": 131,
+      "original": "Nosauc 3 priekšmetus, ko varētu iebāzt starp dibena vaigiem.",
+      "propuesta": "Nosauc 3 priekšmetus, ko varētu iebāzt santehniķa dibena spraugā, kas redzama, kad viņš pieliecas."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "challenges123",
+      "indice": 143,
+      "original": "Nosauc 3 iemeslus aiziet uz baznīcu stringos.",
+      "propuesta": "Nosauc 3 iemeslus aiziet uz dievkalpojumu stringos."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "challenges123",
+      "indice": 146,
+      "original": "Nosauc 3 iemeslus izdzēst kopīgās bildes ar bijušo.",
+      "propuesta": "Nosauc 3 iemeslus neizdzēst kopīgās bildes ar bijušo."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "challenges123",
+      "indice": 151,
+      "original": "Nosauc 3 iemeslus vasarā strādāt, pārdodot aproces tūristiem.",
+      "propuesta": "Nosauc 3 iemeslus uz laiku pieņemt darbu, pārdodot aproces Jūrmalas promenādē."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "challenges123",
+      "indice": 152,
+      "original": "Nosauc 3 iemeslus, kāpēc cilvēka pa kreisi no tevis OnlyFans būtu nenormāli populārs.",
+      "propuesta": "Nosauc 3 iemeslus, kāpēc spēlētāja pa kreisi no tevis OnlyFans kontam būtu liels potenciāls."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "Nosauc 3 iemeslus, kuru dēļ tu mainītu savu seksuālo orientāciju.",
+      "propuesta": "Nosauc 3 iemeslus, kāpēc tu ietu uz randiņu ar sava dzimuma cilvēku."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "challenges123",
+      "indice": 155,
+      "original": "Nosauc 3 iemeslus doties uz orģiju.",
+      "propuesta": "Nosauc 3 iemeslus, kāpēc pievienotos orģijai."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "challenges123",
+      "indice": 158,
+      "original": "Nosauc 3 brīdinājuma zīmes, ko pamani, iepazīstoties ar jaunu cilvēku.",
+      "propuesta": "Nosauc 3 red flags, ko pamani, iepazīstoties ar jaunu cilvēku."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "challenges123",
+      "indice": 159,
+      "original": "Nosauc 3 pamatnoteikumus, lai attiecības bez saistībām darbotos.",
+      "propuesta": "Nosauc 3 pamatnoteikumus, lai draudzība ar priekšrocībām darbotos."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "challenges123",
+      "indice": 160,
+      "original": "Nosauc 3 atbildes, kad bārmenis jautā: “Ko tev liet?”.",
+      "propuesta": "Nosauc 3 atbildes, kad viesmīlis jautā: “Ko tev atnest?”"
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "challenges123",
+      "indice": 168,
+      "original": "Nosauc 3 testus, kuru negatīvs rezultāts tevi iepriecinātu.",
+      "propuesta": "Nosauc 3 testus, kuru rezultātiem vajadzētu būt negatīviem."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "challenges123",
+      "indice": 171,
+      "original": "Nosauc 3 maz ticamus elektriskās zobu birstes izmantošanas veidus.",
+      "propuesta": "Nosauc 3 neparastus elektriskās zobu birstes izmantošanas veidus."
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    120
+    180
   ]
 }
 <!-- AUDIT-END -->
