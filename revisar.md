@@ -137,6 +137,18 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           720
         ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
+        ]
       ]
     },
     "non_ios": {}
@@ -3956,11 +3968,151 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 716,
       "original": "Ես երբեք այստեղ գտնվող մեկի հետ չէի կապվի",
       "propuesta": "Ես երբեք այստեղ գտնվող մեկի հետ կրքոտ չէի համբուրվի"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "impostorComunes",
+      "indice": 46,
+      "original": "կինո",
+      "propuesta": "կինոթատրոն"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "impostorComunes",
+      "indice": 164,
+      "original": "մեքենա",
+      "propuesta": "գեներատոր"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "impostorComunes",
+      "indice": 165,
+      "original": "վառելիք",
+      "propuesta": "դիզելային վառելիք"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "impostorComunes",
+      "indice": 167,
+      "original": "շոգի",
+      "propuesta": "գոլորշի"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "impostorComunes",
+      "indice": 194,
+      "original": "ֆերմա",
+      "propuesta": "ագարակ"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "impostorComunes",
+      "indice": 209,
+      "original": "կոդ",
+      "propuesta": "ծրագրային կոդ"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "impostorComunes",
+      "indice": 215,
+      "original": "կապ",
+      "propuesta": "հեռախոսազանգ"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "impostorComunes",
+      "indice": 221,
+      "original": "մրգահյութ",
+      "propuesta": "մրգային կոկտեյլ"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "impostorComunes",
+      "indice": 270,
+      "original": "ժողովուրդ",
+      "propuesta": "բնակչություն"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "impostorComunes",
+      "indice": 279,
+      "original": "փորձ",
+      "propuesta": "լաբորատոր փորձ"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "impostorComunes",
+      "indice": 284,
+      "original": "թերթ",
+      "propuesta": "օրաթերթ"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "impostorComunes",
+      "indice": 286,
+      "original": "գաղափար",
+      "propuesta": "գյուտ"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "impostorComunes",
+      "indice": 288,
+      "original": "պատկերացում",
+      "propuesta": "տեսիլք"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "impostorSimilares",
+      "indice": 5,
+      "original": "մանուկ",
+      "propuesta": "նորածին"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "impostorSimilares",
+      "indice": 70,
+      "original": "համեմունք",
+      "propuesta": "դարչին"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "impostorSimilares",
+      "indice": 210,
+      "original": "ֆայլ",
+      "propuesta": "փաստաթուղթ"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "impostorSimilares",
+      "indice": 221,
+      "original": "ըմպելիք",
+      "propuesta": "գազավորված ըմպելիք"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "impostorSimilares",
+      "indice": 278,
+      "original": "հետազոտող",
+      "propuesta": "դասախոս"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "impostorSimilares",
+      "indice": 279,
+      "original": "փորձարկում",
+      "propuesta": "դաշտային փորձարկում"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "impostorSimilares",
+      "indice": 284,
+      "original": "լրագիր",
+      "propuesta": "շաբաթաթերթ"
     }
   ],
   "siguiente": [
-    "ios",
-    "impostorComunes",
+    "non_ios",
+    "rules",
     0
   ]
 }
