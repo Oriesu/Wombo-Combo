@@ -6229,49 +6229,49 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "retos",
       "indice": 193,
       "original": "Mostra le ultime 3 foto della galleria",
-      "proposta": "Fai vedere agli altri giocatori le ultime 3 foto nella galleria del telefono"
+      "propuesta": "Fai vedere agli altri giocatori le ultime 3 foto nella galleria del telefono"
     },
     {
       "ruta": "ios/game_data_it.json",
       "lista": "equipos",
       "indice": 88,
       "original": "Congratulazioni al genio che ha proposto di giocare. La tua squadra vince automaticamente questo turno.",
-      "proposta": "Congratulazioni al genio che ha proposto di giocare! La sua squadra vince automaticamente questo turno."
+      "propuesta": "Congratulazioni al genio che ha proposto di giocare! La sua squadra vince automaticamente questo turno."
     },
     {
       "ruta": "ios/game_data_it.json",
       "lista": "verdades",
       "indice": 101,
       "original": "Quanti anni avevi quando hai dato il primo bacio?",
-      "proposta": "A che età hai dato il tuo primo bacio?"
+      "propuesta": "A che età hai dato il tuo primo bacio?"
     },
     {
       "ruta": "ios/game_data_it.json",
       "lista": "yoNuncaFrases",
       "indice": 146,
       "original": "Non ho mai mandato un messaggio hot alla persona sbagliata",
-      "proposta": "Non ho mai mandato un messaggio piccante alla persona sbagliata"
+      "propuesta": "Non ho mai mandato un messaggio piccante alla persona sbagliata"
     },
     {
       "ruta": "non_ios/game_data_it.json",
       "lista": "equipos",
       "indice": 100,
       "original": "Congratulazioni al genio che ha proposto di giocare. La tua squadra vince automaticamente questo turno.",
-      "proposta": "Congratulazioni al genio che ha proposto di giocare! La sua squadra vince automaticamente questo turno."
+      "propuesta": "Congratulazioni al genio che ha proposto di giocare! La sua squadra vince automaticamente questo turno."
     },
     {
       "ruta": "non_ios/game_data_it.json",
       "lista": "retos",
       "indice": 218,
       "original": "Mostra le ultime 3 foto della galleria",
-      "proposta": "Fai vedere agli altri giocatori le ultime 3 foto nella galleria del telefono"
+      "propuesta": "Fai vedere agli altri giocatori le ultime 3 foto nella galleria del telefono"
     },
     {
       "ruta": "non_ios/game_data_it.json",
       "lista": "yoNuncaFrases",
       "indice": 146,
       "original": "Non ho mai mandato un messaggio hot alla persona sbagliata",
-      "proposta": "Non ho mai mandato un messaggio piccante alla persona sbagliata"
+      "propuesta": "Non ho mai mandato un messaggio piccante alla persona sbagliata"
     }
   ],
   "siguiente": null
