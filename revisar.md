@@ -811,6 +811,13 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 127,
       "original": "Kina siullersaalluni anissava?",
       "propuesta": "Kina siullersaalluni aappaminik qimatsissava?"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 87,
+      "original": "Kina sumilluunniit upperinninnerpaava? Pinnguartoq taanna pingasoriarluni imissaaq. Narrujuummat tamarmik pingasut imissavai; taamaanngippat ataasiinnaq",
+      "propuesta": "Kina sumilluunniit upperinninnerpaava? Pinnguartoq taanna pingasoriarluni imissaaq. Upperippagu pingasoriarluni imertissiuk. Upperinngippagu ataasiarluni imissaaq"
     }
   ],
   "siguiente": [
