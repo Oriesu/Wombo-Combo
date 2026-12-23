@@ -126,6 +126,24 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           113
         ]
+      ],
+      "yoNuncaFrases": [
+        [
+          0,
+          720
+        ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
+        ]
       ]
     },
     "non_ios": {}
@@ -480,11 +498,172 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 113,
       "original": "¡Relevo final de mímica! Cada equipo escribe tres animales distintos para el otro. Por turnos, cada equipo tiene un minuto para adivinarlos. Cambien de mimo tras cada acierto. Gana la partida quien más animales adivine. Si empatan, repitan con otros tres.",
       "propuesta": "¡Relevo final de mímica! Cada equipo escribe tres animales distintos para el otro. Por turnos, cada equipo tiene un minuto para adivinarlos. Cambien de representante tras cada acierto. Gana la partida quien más animales adivine. Si empatan, repitan con otros tres."
+    },
+    {
+      "ruta": "ios/game_data_es_GQ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 71,
+      "original": "Yo nunca he conocido a un/a stripper",
+      "propuesta": "Yo nunca he conocido personalmente a alguien que hace striptease"
+    },
+    {
+      "ruta": "ios/game_data_es_GQ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 86,
+      "original": "Yo nunca he dado like a una foto antigua mientras stalkeaba a alguien",
+      "propuesta": "Yo nunca le he dado 'me gusta' a una foto antigua mientras espiaba el perfil de alguien"
+    },
+    {
+      "ruta": "ios/game_data_es_GQ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 145,
+      "original": "Yo nunca he enviado una transferencia móvil con un concepto que podría utilizarse como prueba judicial.",
+      "propuesta": "Yo nunca he enviado dinero por Muni Dinero con un concepto que podría utilizarse como prueba judicial."
+    },
+    {
+      "ruta": "ios/game_data_es_GQ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 159,
+      "original": "Yo nunca he estado en la friendzone",
+      "propuesta": "Yo nunca me he quedado en la zona de amigos"
+    },
+    {
+      "ruta": "ios/game_data_es_GQ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 205,
+      "original": "Yo nunca he fumado shisha",
+      "propuesta": "Yo nunca he fumado en una cachimba"
+    },
+    {
+      "ruta": "ios/game_data_es_GQ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 227,
+      "original": "Yo nunca he hecho bungee jumping",
+      "propuesta": "Yo nunca he hecho puenting"
+    },
+    {
+      "ruta": "ios/game_data_es_GQ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 228,
+      "original": "Yo nunca he hecho sexting",
+      "propuesta": "Yo nunca he intercambiado mensajes o fotos sexuales"
+    },
+    {
+      "ruta": "ios/game_data_es_GQ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 231,
+      "original": "Yo nunca he hecho topless",
+      "propuesta": "Yo nunca he estado en público con los pechos al descubierto"
+    },
+    {
+      "ruta": "ios/game_data_es_GQ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 266,
+      "original": "Yo nunca he jugado a un juego de rol/RPG",
+      "propuesta": "Yo nunca he jugado a un juego de rol"
+    },
+    {
+      "ruta": "ios/game_data_es_GQ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 273,
+      "original": "Yo nunca he jugado al strip poker",
+      "propuesta": "Yo nunca he jugado al póquer de prendas"
+    },
+    {
+      "ruta": "ios/game_data_es_GQ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 326,
+      "original": "Yo nunca he pagado algo y he dicho «ya me lo mandan por Muni Dinero» sabiendo que tendría que perseguir a alguien durante semanas.",
+      "propuesta": "Yo nunca he pagado algo y he dicho «después me mandan el dinero por Muni Dinero» sabiendo que tendría que perseguir a alguien durante semanas."
+    },
+    {
+      "ruta": "ios/game_data_es_GQ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 348,
+      "original": "Yo nunca he pensado que un audio de más de dos minutos debería ser ilegal.",
+      "propuesta": "Yo nunca he pensado que un mensaje de voz de más de dos minutos debería ser ilegal."
+    },
+    {
+      "ruta": "ios/game_data_es_GQ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 362,
+      "original": "Yo nunca he practicado fisting",
+      "propuesta": "Yo nunca he practicado la penetración con el puño (fisting)"
+    },
+    {
+      "ruta": "ios/game_data_es_GQ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 398,
+      "original": "Yo nunca he recibido el contenido de un vaso en la cara",
+      "propuesta": "Yo nunca he recibido una bebida en la cara"
+    },
+    {
+      "ruta": "ios/game_data_es_GQ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 413,
+      "original": "Yo nunca he revisado tres veces el nombre antes de mandar dinero por Muni Dinero por miedo a financiar a un desconocido.",
+      "propuesta": "Yo nunca he revisado tres veces el nombre antes de mandar dinero por Muni Dinero por miedo a enviárselo a un desconocido."
+    },
+    {
+      "ruta": "ios/game_data_es_GQ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 441,
+      "original": "Yo nunca he sido infiel ni me han sido infiel",
+      "propuesta": "Yo nunca he sido infiel ni me han sido infieles"
+    },
+    {
+      "ruta": "ios/game_data_es_GQ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 459,
+      "original": "Yo nunca he stalkeado a alguien aquí presente",
+      "propuesta": "Yo nunca he espiado el perfil de alguien aquí presente en redes sociales"
+    },
+    {
+      "ruta": "ios/game_data_es_GQ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 461,
+      "original": "Yo nunca he subido algo a las redes sociales solo para que me respondiera mi crush",
+      "propuesta": "Yo nunca he subido algo a las redes sociales solo para que me respondiera la persona que me gusta"
+    },
+    {
+      "ruta": "ios/game_data_es_GQ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 510,
+      "original": "Yo nunca he tenido una playlist cuyo nombre me daría vergüenza enseñar.",
+      "propuesta": "Yo nunca he tenido una lista de reproducción cuyo nombre me daría vergüenza mostrar."
+    },
+    {
+      "ruta": "ios/game_data_es_GQ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 527,
+      "original": "Yo nunca he usado una app de citas",
+      "propuesta": "Yo nunca he usado una aplicación de citas"
+    },
+    {
+      "ruta": "ios/game_data_es_GQ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 540,
+      "original": "Yo nunca he usado un test de embarazo",
+      "propuesta": "Yo nunca he usado una prueba de embarazo"
+    },
+    {
+      "ruta": "ios/game_data_es_GQ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 718,
+      "original": "Yo nunca elijo una buena comida antes que el sexo",
+      "propuesta": "Yo nunca he preferido una buena comida antes que el sexo"
+    },
+    {
+      "ruta": "ios/game_data_es_GQ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 719,
+      "original": "Yo nunca tendría sexo con alguien de aquí",
+      "propuesta": "Yo nunca he deseado tener sexo con alguien de aquí"
     }
   ],
   "siguiente": [
-    "ios",
-    "yoNuncaFrases",
+    "non_ios",
+    "rules",
     0
   ]
 }
