@@ -230,6 +230,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           720
         ]
+      ],
+      "beber": [
+        [
+          0,
+          87
+        ]
       ]
     }
   },
@@ -6589,11 +6595,144 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 714,
       "original": "취업면접에 야하게 입고 간 적 없어.",
       "propuesta": "취업 면접에 야하게 입고 간 적 없어."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "beber",
+      "indice": 0,
+      "original": "너와 ----가 병 세우기 대결. 먼저 성공한 사람이 이기고, 진 사람이 마셔.",
+      "propuesta": "----에게 물병 뒤집기 대결을 신청해. 먼저 성공한 사람이 이기고, 진 사람이 마셔."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "beber",
+      "indice": 10,
+      "original": "오늘 제일 폐인처럼 보이는 사람 마셔.",
+      "propuesta": "제일 못생긴 사람 마셔."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "beber",
+      "indice": 11,
+      "original": "오늘 제일 멀쩡해 보이는 사람 마셔.",
+      "propuesta": "제일 잘생겼거나 예쁜 사람 마셔."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "beber",
+      "indice": 18,
+      "original": "질투 제일 많은 사람 마셔.",
+      "propuesta": "웃음이 제일 많은 사람 마셔."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "beber",
+      "indice": 28,
+      "original": "한밤에 세 명과 키스한 적이 가장 최근인 사람 마셔.",
+      "propuesta": "세 명이 함께 키스하는 걸 가장 최근에 해본 사람 마셔."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "beber",
+      "indice": 30,
+      "original": "제일 멀쩡한 사람 마셔.",
+      "propuesta": "제일 덜 취한 사람 마셔."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "beber",
+      "indice": 33,
+      "original": "데이트 제일 많이 하는 사람 마셔.",
+      "propuesta": "이성을 제일 잘 꼬시는 사람 마셔."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "beber",
+      "indice": 46,
+      "original": "최악의 전 애인이 있는 사람 마셔.",
+      "propuesta": "전 애인들이 제일 못생긴 사람 마셔."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "beber",
+      "indice": 49,
+      "original": "흡연자는 마신다",
+      "propuesta": "흡연자는 마셔."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "beber",
+      "indice": 52,
+      "original": "물고기자리인 사람은 마신다",
+      "propuesta": "물고기자리인 사람 마셔."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "beber",
+      "indice": 59,
+      "original": "휴대폰 화면이 깨지거나 긁힌 사람은 마신다",
+      "propuesta": "휴대폰 화면이 깨지거나 긁힌 사람 마셔."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "beber",
+      "indice": 63,
+      "original": "솔로인 사람은 마신다",
+      "propuesta": "솔로인 사람 마셔."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "beber",
+      "indice": 66,
+      "original": "이름에 A가 들어가는 사람 마셔.",
+      "propuesta": "이름에 ‘ㅏ’가 들어가는 사람 마셔."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "beber",
+      "indice": 67,
+      "original": "이름에 E가 들어가는 사람 마셔.",
+      "propuesta": "이름에 ‘ㅓ’가 들어가는 사람 마셔."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "beber",
+      "indice": 68,
+      "original": "이름에 I가 들어가는 사람 마셔.",
+      "propuesta": "이름에 ‘ㅣ’가 들어가는 사람 마셔."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "beber",
+      "indice": 69,
+      "original": "이름에 O가 들어가는 사람 마셔.",
+      "propuesta": "이름에 ‘ㅗ’가 들어가는 사람 마셔."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "beber",
+      "indice": 70,
+      "original": "이름에 U가 들어가는 사람 마셔.",
+      "propuesta": "이름에 ‘ㅜ’가 들어가는 사람 마셔."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "beber",
+      "indice": 73,
+      "original": "다음 라운드에는 웃는 사람도, 남을 웃긴 사람도 마셔.",
+      "propuesta": "다음 턴에는 웃는 사람도, 남을 웃긴 사람도 마셔."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "beber",
+      "indice": 79,
+      "original": "피부 제일 밝은 사람 마셔.",
+      "propuesta": "피부가 밝은 사람은 다 마셔."
     }
   ],
   "siguiente": [
     "non_ios",
-    "beber",
+    "impostorComunes",
     0
   ]
 }
