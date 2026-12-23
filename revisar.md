@@ -104,7 +104,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          139
+          279
         ]
       ]
     },
@@ -257,12 +257,110 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 136,
       "original": "Di' 3 persone che dovrebbero andare in Turchia a farsi un trapianto di capelli",
       "propuesta": "Di' 3 persone che avrebbero proprio bisogno di un trapianto di capelli"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "challenges123",
+      "indice": 146,
+      "original": "Di' 3 motivi per cancellare le foto con il tuo ex",
+      "propuesta": "Di' 3 motivi per non cancellare le foto con il tuo ex"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "challenges123",
+      "indice": 153,
+      "original": "Di' 3 motivi per cui qualcuno ti ha lasciato in visualizzato",
+      "propuesta": "Di' 3 motivi per cui qualcuno ha visualizzato il tuo messaggio senza rispondere"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "Di' 3 motivi per passare all'altra sponda",
+      "propuesta": "Di' 3 motivi per cui usciresti con una persona del tuo stesso sesso"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "challenges123",
+      "indice": 181,
+      "original": "Completa in 3 modi: Meglio morta che...",
+      "propuesta": "Completa in 3 modi: Meglio morto/a che..."
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "challenges123",
+      "indice": 187,
+      "original": "Dai 3 scuse dopo essere venuto in 2 secondi",
+      "propuesta": "Dai 3 scuse dopo essere venuto/a in 2 secondi"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "challenges123",
+      "indice": 192,
+      "original": "Dai 3 motivi per baciare un tuo amico/a",
+      "propuesta": "Dai 3 motivi per baciare un tuo amico o una tua amica"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "challenges123",
+      "indice": 198,
+      "original": "Dai 3 motivi per andare in bagno con un amico/a",
+      "propuesta": "Dai 3 motivi per andare in bagno con un amico o un'amica"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "challenges123",
+      "indice": 202,
+      "original": "Dai 3 motivi per perdonare o spiegare il fatto di non riuscire ad averlo duro",
+      "propuesta": "Dai 3 motivi per giustificare o spiegare la difficoltà ad avere un'erezione"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "challenges123",
+      "indice": 208,
+      "original": "Dai 3 motivi per vederti con l'ex di un tuo amico/a",
+      "propuesta": "Dai 3 motivi per vederti con l'ex di un tuo amico o di una tua amica"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "challenges123",
+      "indice": 234,
+      "original": "Di' 3 cose più vere delle tette che vedi in un reality show",
+      "propuesta": "Di' 3 cose più vere delle tette rifatte che vedi in un reality di incontri"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "challenges123",
+      "indice": 249,
+      "original": "Di' 3 cose che potresti mettere sotto il cuscino prima di fare sesso e tirare fuori durante",
+      "propuesta": "Di' 3 cose che potresti mettere sotto il cuscino prima di fare sesso e tirare fuori mentre lo fai"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "challenges123",
+      "indice": 255,
+      "original": "Di' 3 giorni dell'anno in cui sai che non ti laverai",
+      "propuesta": "Di' 3 giorni dell'anno in cui sai che non farai la doccia"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "challenges123",
+      "indice": 266,
+      "original": "Di' 3 modi per far capire al tuo migliore amico/a che vuoi andarci a letto",
+      "propuesta": "Di' 3 modi per dire al tuo migliore amico o alla tua migliore amica che vuoi andarci a letto"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "challenges123",
+      "indice": 271,
+      "original": "Di' 3 nomi da maranza",
+      "propuesta": "Di' 3 nomi che ti fanno pensare a un tamarro o a una tamarra"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    140
+    280
   ]
 }
 <!-- AUDIT-END -->
