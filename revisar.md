@@ -135,7 +135,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          199
+          239
         ]
       ]
     },
@@ -575,12 +575,110 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 196,
       "original": "3 sedem bide ku wêneyek tazî bişînî",
       "propuesta": "3 sedem bide ku wêneyê xwe yê tazî bişînî"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 202,
+      "original": "3 sedem bide ku gatilazgo/ereksiyona ku têk diçe biborînî an jê re bahane bibînî",
+      "propuesta": "3 sedem bide ku rabûna kêrê ku ji nişka ve winda dibe biborînî an jê re behaneyek bibînî"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 204,
+      "original": "3 sedem bide ku browsera taybet li telefonê xwe bikar bînî",
+      "propuesta": "3 sedem bide ku li telefona xwe navîgasyona nepenî bikar bînî"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 208,
+      "original": "3 sedem bide ku bi exa hevala/hevalê xwe re date bikî",
+      "propuesta": "3 sedem bide ku bi evîndarê berê yê hevala/hevalê xwe re hevdîtinê bikî"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 210,
+      "original": "3 sedem bide ku albûmek ji wêneyên tazî yên xwe hebin",
+      "propuesta": "3 sedem bide ku albûmek ji wêneyên xwe yên tazî hebin"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 216,
+      "original": "3 sedem bide ku garsonê/garsonê jin bi xwe re bibî malê",
+      "propuesta": "3 sedem bide ku garsonê mêr an jin bi xwe re bibî malê"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 222,
+      "original": "3 sedem bide ku di reality showekê de xwe single nîşan bidî",
+      "propuesta": "3 sedem bide ku di reality showekê de xwe bê evîndar nîşan bidî"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 225,
+      "original": "3 sedem bide ku hem bi bav hem bi kur re seks bikî (lê ne bi Ruhê Pîroz)",
+      "propuesta": "3 sedem bide ku hem bi bav hem bi kur re seks bikî"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 226,
+      "original": "3 sedem bide ku dîsa bi exa xwe re biaxivî",
+      "propuesta": "3 sedem bide ku dîsa bi evîndarê xwe yê berê re biaxivî"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 227,
+      "original": "3 reaksiyon bide dema partnerê te strap-on dide te",
+      "propuesta": "3 bertekên xwe bibêje dema partnerê te kîrekî sexte yê bi kemer dide te"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 228,
+      "original": "3 sedemên rastîn bibêje ji bo çûna gymê",
+      "propuesta": "3 sedemên rastîn bibêje ji bo çûna salona sporê"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 230,
+      "original": "3 app bibêje ku ji bo kesekî single pêwîst in",
+      "propuesta": "3 sepan bibêje ku ji bo kesê bê evîndar pêwîst in"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 234,
+      "original": "3 tişt bibêje ku ji pêsîrên di reality TV de jî rasttir in",
+      "propuesta": "3 tişt bibêje ku ji pêsîrên di bernameyên reality show de jî rasttir in"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 235,
+      "original": "3 tişt bibêje ku piştî partyek baş dixwî",
+      "propuesta": "3 tişt bibêje ku piştî şahiyeke baş dixwî"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 238,
+      "original": "3 tişt bibêje ku dema tu têkçûyî/seksî hîs dikî dikî",
+      "propuesta": "3 tişt bibêje ku dema ku şehweta te rabe dikî"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    200
+    240
   ]
 }
 <!-- AUDIT-END -->
