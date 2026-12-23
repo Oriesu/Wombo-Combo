@@ -242,7 +242,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          124
+          184
         ]
       ]
     }
@@ -3964,12 +3964,61 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 124,
       "original": "Pārējie izvēlas vienu video. Ja noskaties līdz galam nesmejoties, dzer visi pārējie. Ja iesmejies, dzer tu.",
       "propuesta": "Pārējie izvēlas vienu video. Ja noskaties līdz galam nesmejoties, dzer visi. Ja iesmejies, dzer tu."
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "retos",
+      "indice": 125,
+      "original": "Pārējie izvēlas 2 līdz #### priekšmetus, ko var kraut vienu uz otra. Uzbūvē torni, izmantojot tikai muti. Ja tornis sagāžas, dzer.",
+      "propuesta": "Pārējie izvēlas 2 līdz #### priekšmetus, ko var kraut vienu uz otra. Uzbūvē torni, izmantojot tikai muti. Ja nesanāk, dzer."
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "retos",
+      "indice": 134,
+      "original": "---- izvēlas cilvēku. Nosūti šim cilvēkam “Man šķiet, ka šovakar būšu trijatā” un uzreiz pēc tam “Ups, nepareizais cilvēks”, vai izdzer 3 malkus.",
+      "propuesta": "---- izvēlas cilvēku. Nosūti šim cilvēkam «Man šķiet, ka šovakar man būs sekss trijatā» un uzreiz pēc tam «Ups, nepareizais cilvēks», vai izdzer 3 malkus."
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "retos",
+      "indice": 135,
+      "original": "Nosūti trešajam cilvēkam savā WhatsApp sarakstā: “Vai mēs pārgulētu?” vai izdzer 3 malkus.",
+      "propuesta": "Nosūti trešajam cilvēkam savā WhatsApp sarakstā ziņu ar piedāvājumu pārgulēt vai izdzer 3 malkus."
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "retos",
+      "indice": 160,
+      "original": "Parādi 3 veidus, kā pakasīt dibenu, neizmantojot rokas.",
+      "propuesta": "Ar pantomīmu parādi 3 veidus, kā pakasīt dibenu, neizmantojot rokas."
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "retos",
+      "indice": 167,
+      "original": "10 sekundes ar pirmo priekšmetu, kas pagadās, atdarini rokas darbiņu.",
+      "propuesta": "10 sekundes imitē masturbēšanu ar pirmo priekšmetu, kas pagadās."
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "retos",
+      "indice": 174,
+      "original": "Atdarini kādu no kompānijas. Ja viņi neuzmin, izdzer 2 malkus.",
+      "propuesta": "Atdarini kādu no kompānijas un ļauj pārējiem uzminēt, kurš tas ir, vai izdzer 2 malkus."
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "retos",
+      "indice": 183,
+      "original": "Atdarini vācu orgasmu.",
+      "propuesta": "Atdarini orgasmu vācu valodā."
     }
   ],
   "siguiente": [
     "non_ios",
     "retos",
-    125
+    185
   ]
 }
 <!-- AUDIT-END -->
