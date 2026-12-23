@@ -132,6 +132,18 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           720
         ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
+        ]
       ]
     },
     "non_ios": {}
@@ -3076,11 +3088,277 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 707,
       "original": "هیچ‌وقت با اکسم نخوابیدم",
       "propuesta": "هیچ‌وقت با شریک قبلیم نخوابیدم"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "impostorComunes",
+      "indice": 11,
+      "original": "اپلیکیشن",
+      "propuesta": "برنامهٔ گوشی"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "impostorComunes",
+      "indice": 27,
+      "original": "خلیج",
+      "propuesta": "خلیج کوچک"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "impostorComunes",
+      "indice": 32,
+      "original": "درامز",
+      "propuesta": "طبل"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "impostorComunes",
+      "indice": 74,
+      "original": "کتاب مصور",
+      "propuesta": "داستان مصور"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "impostorComunes",
+      "indice": 110,
+      "original": "قفسه",
+      "propuesta": "قفسهٔ کتاب"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "impostorComunes",
+      "indice": 177,
+      "original": "صدف خوراکی",
+      "propuesta": "صدف سیاه"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "impostorComunes",
+      "indice": 179,
+      "original": "فلش مموری",
+      "propuesta": "حافظهٔ فلش"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "impostorComunes",
+      "indice": 197,
+      "original": "مه",
+      "propuesta": "مه غلیظ"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "impostorComunes",
+      "indice": 202,
+      "original": "خرس",
+      "propuesta": "خرس سیاه"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "impostorComunes",
+      "indice": 209,
+      "original": "نمایشگر",
+      "propuesta": "پردهٔ نمایش"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "impostorComunes",
+      "indice": 240,
+      "original": "موس رایانه",
+      "propuesta": "ماوس رایانه"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "impostorComunes",
+      "indice": 251,
+      "original": "ماژیک",
+      "propuesta": "ماژیک رنگ‌آمیزی"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "impostorComunes",
+      "indice": 278,
+      "original": "تونیک",
+      "propuesta": "نوشابهٔ تلخ"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "impostorComunes",
+      "indice": 295,
+      "original": "کفش",
+      "propuesta": "کفش رسمی"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "impostorSimilares",
+      "indice": 13,
+      "original": "لیر",
+      "propuesta": "چنگ رومی"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "impostorSimilares",
+      "indice": 27,
+      "original": "آبگیر ساحلی",
+      "propuesta": "خلیج بزرگ"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "impostorSimilares",
+      "indice": 33,
+      "original": "باتری قلمی",
+      "propuesta": "باتری یک‌بارمصرف"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "impostorSimilares",
+      "indice": 38,
+      "original": "بیشه",
+      "propuesta": "جنگل انبوه"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "impostorSimilares",
+      "indice": 45,
+      "original": "جوراب‌شلواری",
+      "propuesta": "جوراب بلند"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "impostorSimilares",
+      "indice": 75,
+      "original": "فایل کشویی",
+      "propuesta": "میز کنار تخت"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "impostorSimilares",
+      "indice": 85,
+      "original": "غار سنگی",
+      "propuesta": "غار کوچک طبیعی"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "impostorSimilares",
+      "indice": 89,
+      "original": "ساوانا",
+      "propuesta": "دشت گرمسیری"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "impostorSimilares",
+      "indice": 107,
+      "original": "اسنوبرد",
+      "propuesta": "تخته‌برفی"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "impostorSimilares",
+      "indice": 125,
+      "original": "کلوچه",
+      "propuesta": "کیک فنجانی"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "impostorSimilares",
+      "indice": 127,
+      "original": "میگوی صورتی",
+      "propuesta": "خرچنگ آب شیرین"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "impostorSimilares",
+      "indice": 134,
+      "original": "یخک",
+      "propuesta": "شبنم یخ‌زده"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "impostorSimilares",
+      "indice": 137,
+      "original": "دستکش یک‌انگشتی",
+      "propuesta": "دستکش دو‌انگشتی"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "impostorSimilares",
+      "indice": 166,
+      "original": "لیمو عمانی",
+      "propuesta": "لیمو سبز"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "impostorSimilares",
+      "indice": 197,
+      "original": "غبار",
+      "propuesta": "مه رقیق"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "impostorSimilares",
+      "indice": 219,
+      "original": "کیبورد",
+      "propuesta": "کیبورد موسیقی"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "impostorSimilares",
+      "indice": 240,
+      "original": "پد موس",
+      "propuesta": "زیرماوسی"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "impostorSimilares",
+      "indice": 248,
+      "original": "بلوط همیشه‌سبز",
+      "propuesta": "درخت گردو"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "impostorSimilares",
+      "indice": 251,
+      "original": "هایلایتر",
+      "propuesta": "ماژیک علامت‌زن"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "impostorSimilares",
+      "indice": 260,
+      "original": "مبل راحتی",
+      "propuesta": "مبل تک‌نفره"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "impostorSimilares",
+      "indice": 278,
+      "original": "نوشابه زنجبیلی",
+      "propuesta": "نوشابهٔ زنجبیلی"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "impostorSimilares",
+      "indice": 279,
+      "original": "نیمرو",
+      "propuesta": "تخم‌مرغ هم‌زده"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "impostorSimilares",
+      "indice": 287,
+      "original": "کاتاماران",
+      "propuesta": "قایق دو بدنه"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "impostorSimilares",
+      "indice": 295,
+      "original": "کتانی",
+      "propuesta": "کفش ورزشی"
     }
   ],
   "siguiente": [
-    "ios",
-    "impostorComunes",
+    "non_ios",
+    "rules",
     0
   ]
 }
