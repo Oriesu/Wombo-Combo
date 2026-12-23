@@ -186,7 +186,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          619
+          720
         ]
       ]
     },
@@ -2306,12 +2306,89 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 619,
       "original": "Es nekad neesmu pamanījis/pamanījusi, ka kāds uz mani skatās seksa laikā. Kaķis arī skaitās.",
       "propuesta": "Man nekad nav gadījies seksa laikā pamanīt, ka kāds uz mani skatās. Kaķis arī skaitās."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 624,
+      "original": "Nekad nav sanācis palikt reibumā ilgāk par trim dienām pēc kārtas.",
+      "propuesta": "Man nekad nav gadījies piedzerties vairāk nekā trīs dienas pēc kārtas."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 630,
+      "original": "Man nekad nav gadījies trāpīt nepareizajā caurumā un ļaut kādam tur trāpīt.",
+      "propuesta": "Man nekad nav gadījies trāpīt nepareizajā caurumā vai piedzīvot, ka tur trāpa kāds cits."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 665,
+      "original": "Man nekad nav gadījies masturbēt ar nedzīvu priekšmetu.",
+      "propuesta": "Man nekad nav gadījies masturbēt ar priekšmetu, kas tam nebija paredzēts."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 671,
+      "original": "Nekad nav gadījies masturbēt citu cilvēku klātbūtnē.",
+      "propuesta": "Man nekad nav gadījies masturbēt kopā ar vairākiem cilvēkiem."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 691,
+      "original": "Nekad nav sanācis uztraukties par to, cik laikus saņēma mans ieraksts sociālajos tīklos.",
+      "propuesta": "Man nekad nav gadījies uztraukties par to, cik daudz like'u saņēmis mans ieraksts sociālajos tīklos."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 698,
+      "original": "Nekad nav gadījies pakasīt dibenu un pēc tam apostījis pirkstus.",
+      "propuesta": "Man nekad nav gadījies pakasīt dibenu un pēc tam apostīt pirkstus."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 702,
+      "original": "Nekad nav gadījies seksuāli iekārot kādu no saviem draugiem.",
+      "propuesta": "Man nekad nav gadījies just pievilcību pret kādu no saviem draugiem."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 703,
+      "original": "Nekad nav gadījies seksuāli iekārot sava partnera draugu.",
+      "propuesta": "Man nekad nav gadījies just pievilcību pret sava partnera draugu."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 704,
+      "original": "Nekad nav gadījies seksuāli iekārot radinieku.",
+      "propuesta": "Man nekad nav gadījies just pievilcību pret kādu radinieku."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 705,
+      "original": "Nekad nav gadījies seksuāli iekārot multfilmas tēlu.",
+      "propuesta": "Man nekad nav gadījies just pievilcību pret multfilmas tēlu."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 713,
+      "original": "Man nekad nav sanācis nopirsties un pēc tam vainojis kādu citu.",
+      "propuesta": "Man nekad nav gadījies nopirsties un pēc tam novelt vainu uz kādu citu."
     }
   ],
   "siguiente": [
     "ios",
-    "yoNuncaFrases",
-    620
+    "impostorComunes",
+    0
   ]
 }
 <!-- AUDIT-END -->
