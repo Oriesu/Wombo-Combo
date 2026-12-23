@@ -101,6 +101,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           413
         ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          74
+        ]
       ]
     },
     "non_ios": {}
@@ -462,12 +468,40 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 410,
       "original": "Nevezd meg a 3 legerősebb fizikai adottságodat.",
       "propuesta": "Nevezd meg 3 legvonzóbb külső tulajdonságodat."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 0,
+      "original": "Ki az, akinél a legvalószínűbb, hogy nincs ki mind a négy kereke?",
+      "propuesta": "Ki a legvalószínűbb, hogy kissé fogalmatlan?"
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 8,
+      "original": "Ki bírná legtovább egy lakatlan szigeten?",
+      "propuesta": "Ki élne túl a legnagyobb eséllyel éveket egy lakatlan szigeten?"
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 36,
+      "original": "Ki adja a legjobb orált?",
+      "propuesta": "Ki a legjobb az orális szexben?"
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 49,
+      "original": "Ki hozna magával „biztos, ami biztos” pulcsit 30 fokban is?",
+      "propuesta": "Ki hozna magával „biztos, ami biztos” alapon pulcsit 30 fokban is?"
     }
   ],
   "siguiente": [
     "ios",
     "quienMasProbableFrases",
-    0
+    75
   ]
 }
 <!-- AUDIT-END -->
