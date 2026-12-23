@@ -137,6 +137,18 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           720
         ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
+        ]
       ]
     },
     "non_ios": {}
@@ -1779,11 +1791,151 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 719,
       "original": "Én még soha nem feküdnék le valakivel a jelenlévők közül.",
       "propuesta": "Soha nem feküdnék le senkivel a jelenlévők közül."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "impostorComunes",
+      "indice": 27,
+      "original": "Öböl",
+      "propuesta": "Kis öböl"
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "impostorComunes",
+      "indice": 177,
+      "original": "Kagyló",
+      "propuesta": "Kékkagyló"
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "impostorComunes",
+      "indice": 202,
+      "original": "Medve",
+      "propuesta": "Fekete medve"
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "impostorComunes",
+      "indice": 204,
+      "original": "Pálmafa",
+      "propuesta": "Datolyapálma"
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "impostorComunes",
+      "indice": 209,
+      "original": "Képernyő",
+      "propuesta": "Vetítővászon"
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "impostorComunes",
+      "indice": 241,
+      "original": "Szünet",
+      "propuesta": "Iskolai szünet"
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "impostorComunes",
+      "indice": 257,
+      "original": "Szardínia",
+      "propuesta": "Szardíniahal"
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "impostorComunes",
+      "indice": 295,
+      "original": "Cipő",
+      "propuesta": "Alkalmi cipő"
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "impostorSimilares",
+      "indice": 74,
+      "original": "Képregényregény",
+      "propuesta": "Grafikus regény"
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "impostorSimilares",
+      "indice": 75,
+      "original": "Fiókos szekrény",
+      "propuesta": "Éjjeliszekrény"
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "impostorSimilares",
+      "indice": 113,
+      "original": "Patika",
+      "propuesta": "Drogéria"
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "impostorSimilares",
+      "indice": 123,
+      "original": "Pickup",
+      "propuesta": "Platós kisteherautó"
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "impostorSimilares",
+      "indice": 127,
+      "original": "Óriásgarnéla",
+      "propuesta": "Folyami rák"
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "impostorSimilares",
+      "indice": 146,
+      "original": "Hostel",
+      "propuesta": "Ifjúsági szállás"
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "impostorSimilares",
+      "indice": 167,
+      "original": "Narancslé",
+      "propuesta": "Narancsos üdítő"
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "impostorSimilares",
+      "indice": 219,
+      "original": "Billentyűzet",
+      "propuesta": "Szintetizátor"
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "impostorSimilares",
+      "indice": 241,
+      "original": "Pihenő",
+      "propuesta": "Munkaközi szünet"
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "impostorSimilares",
+      "indice": 265,
+      "original": "Széllovaglás",
+      "propuesta": "Vitorlás szörf"
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "impostorSimilares",
+      "indice": 270,
+      "original": "Bérautó",
+      "propuesta": "Alkalmazással rendelt autó"
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "impostorSimilares",
+      "indice": 278,
+      "original": "Gyömbérsör",
+      "propuesta": "Gyömbéres üdítő"
     }
   ],
   "siguiente": [
-    "ios",
-    "impostorComunes",
+    "non_ios",
+    "rules",
     0
   ]
 }
