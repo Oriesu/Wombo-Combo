@@ -1,1 +1,1 @@
-game_data_kk_KZ.json
+game_data_kk_MN.json
