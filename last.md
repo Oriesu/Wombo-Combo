@@ -1,1 +1,1 @@
-game_data_ku_KURMANJI.json
+game_data_ky.json
