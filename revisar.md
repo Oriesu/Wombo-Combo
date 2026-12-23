@@ -148,7 +148,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          119
+          179
         ]
       ]
     },
@@ -1015,12 +1015,432 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 119,
       "original": "Ambula ba moments ya kumvua bia menemene 3 eu tokutanaki na tshio diba twadi bana",
       "propuesta": "Amba malu 3 a bundu bunene atuakafikila patuvua bana."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 120,
+      "original": "Ambula bua 3 ya kunua munu nebe",
+      "propuesta": "Amba malu 3 ya kunua munu nebe"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 121,
+      "original": "Ambula bua 3 ya kuenza tour ya kukeba bantu ya ko draguer",
+      "propuesta": "Amba malu 3 ya kuenza tour ya kukeba bantu ya ko draguer"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 122,
+      "original": "Ambula bua 3 ya kwikala butaka na musée",
+      "propuesta": "Amba malu 3 ya kwikala butaka na musée"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 123,
+      "original": "Ambula bua 3 ya kunua Javel",
+      "propuesta": "Amba malu 3 ya kunua Javel"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 124,
+      "original": "Ambula bua 3 ya kuenza orgie na nkoko nebe",
+      "propuesta": "Amba malu 3 ya kuenza orgie na nkoko nebe"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 125,
+      "original": "Ambula bua 3 ya kuya na concours ya télévision",
+      "propuesta": "Amba malu 3 ya kuya na concours ya télévision"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 126,
+      "original": "Ambula bua 3 ya kuya na émission ya dating",
+      "propuesta": "Amba malu 3 a kuya mu émission wa kukeba mulunda wa dinanga."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 127,
+      "original": "Ambula bua 3 eu tshidi mua kutuma wewe olongolama na mudimu",
+      "propuesta": "Amba malu 3 adi mua kutuma bakupate ku mudimu."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 128,
+      "original": "Ambula bua 3 ya kwikala na hémorroïdes",
+      "propuesta": "Amba malu 3 ya kwikala na hémorroïdes"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 129,
+      "original": "Ambula bua 3 ya kuya rendez-vous na mulume ya bidimu 85",
+      "propuesta": "Amba malu 3 ya kuya rendez-vous na mulume ya bidimu 85"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 130,
+      "original": "Ambula bua 3 ya kukuata érection na morgue",
+      "propuesta": "Amba malu 3 ya kukuata érection na morgue"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 131,
+      "original": "Ambula bintu 3 eu udi mua kuteka na tirelire ya plombier",
+      "propuesta": "Amba bintu 3 biudi mua kuteka mu dibulu didi dimueneka pa matako a plombier padi ufukama."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 132,
+      "original": "Ambula bintu 3 eu udi musue kuenzesha diba udi kuenza sexe",
+      "propuesta": "Amba bintu 3 eu udi musue kuenzesha diba udi kuenza sexe"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 133,
+      "original": "Ambula matunga 3 eu yatuadija na G",
+      "propuesta": "Amba matunga 3 eu yatuadija na G"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 134,
+      "original": "Ambula masumu 3 eu utu wenza musangu na musangu",
+      "propuesta": "Amba masumu 3 eu utu wenza musangu na musangu"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 135,
+      "original": "Ambula bantu 3 eu neuenze bua kuenza film porno",
+      "propuesta": "Amba bantu 3 eu neuenze bua kuenza film porno"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 136,
+      "original": "Ambula bantu 3 eu badi ne bua kuya kuenza greffe ya nsuki",
+      "propuesta": "Amba bantu 3 badi ne bua kuya ku Turquie bua kuteka nsuki."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 137,
+      "original": "Ambula biakudia 3 eu olambaka diba dionso kadi chef umue akobwaka tshio na mukana",
+      "propuesta": "Amba biakudia 3 bitu ulamba misangu yonso kadi chef wa cuisine ukabikweta mu mukana ne kubiela."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 138,
+      "original": "Ambula nkonko 3 eu neandamune nansha umue 'ee'",
+      "propuesta": "Amba nkonko 3 iudi mua kuandamuna «ee» nansha musangu umue to."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 139,
+      "original": "Ambula ba propositions 3 eu neandamune 'ee' musangu umue",
+      "propuesta": "Amba ba propositions 3 eu neandamune 'ee' musangu umue"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 140,
+      "original": "Ambula ba épreuves de survie 3 eu unanga ukekala premier",
+      "propuesta": "Amba ba épreuves de survie 3 eu unanga ukekala premier"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 141,
+      "original": "Ambula malu bibi 3 bu kuenza besoin ne papier toilette ikale to",
+      "propuesta": "Amba malu mabi 3 bu kuya ku kabine ne kupangila papier toilette."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 142,
+      "original": "Ambula bua 3 ya kuenza besoin na tshianza",
+      "propuesta": "Amba malu 3 ya kuenza besoin na tshianza"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 143,
+      "original": "Ambula bua 3 ya kuya messe na string",
+      "propuesta": "Amba malu 3 ya kuya messe na string"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 144,
+      "original": "Ambula bua 3 ya kulua natshi beurre na rendez-vous nebe ya Tinder eu ikaiya",
+      "propuesta": "Amba malu 3 ya kulua natshi beurre na rendez-vous nebe ya Tinder eu ikaiya"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 145,
+      "original": "Ambula bua 3 ya kuteka mukoshi na fontaine ya chocolat",
+      "propuesta": "Amba malu 3 a kuteka pénis mu fontaine ya chocolat."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 146,
+      "original": "Ambula bua 3 ya ko supprimer photos na ex webe",
+      "propuesta": "Amba malu 3 a kuleka kujimija ba photos ebe ne ex webe."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 147,
+      "original": "Ambula bua 3 ya kulemba kobɛta mukana na libele",
+      "propuesta": "Amba malu 3 ya kulemba kobɛta mukana na libele"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 148,
+      "original": "Ambula bua 3 ya kubombela muntu ba stories nebe na réseau social",
+      "propuesta": "Amba malu 3 a kubombela muntu ba stories ebe pa Instagram."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 149,
+      "original": "Ambula bua 3 ya kumvua nyama ya tshianza kupwa ya komikɔta na lisoko",
+      "propuesta": "Amba malu 3 a kununkisha tshianza tshiebe pashishe padikosa ku matako."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 150,
+      "original": "Ambula bua 3 ya kukangula compte OnlyFans",
+      "propuesta": "Amba malu 3 a kukangula compte pa plateforme wa kuteka ba photos ne ba vidéos a bantu bakulu."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 151,
+      "original": "Ambula bua 3 ya kuitaba mudimu ya mwa diba ya kuteka bracelets na muaba ya promenade",
+      "propuesta": "Amba malu 3 a kuitaba mudimu wa tshitupa tshia diba wa kuteka bracelets mu muaba wa kutambuka."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 152,
+      "original": "Ambula bua 3 eu compte OnlyFans wa munayi na tshianza tshiebe wa mukaji tshidi mua kwikala na succès bikole",
+      "propuesta": "Amba malu 3 adi mua kuenza compte ya photos ne vidéos a bantu bakulu ya munayi udi ku luseke luebe lua bakaji ikale ne succès."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 153,
+      "original": "Ambula bua 3 eu basundolaki message nebe kayi ne réponse",
+      "propuesta": "Amba malu 3 eu basundolaki message nebe kayi ne réponse"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "Ambula bua 3 eu okoleka na ngambo mukuabu ya njila",
+      "propuesta": "Amba malu 3 a kuikala ne dinanga ne muntu wa sexe umue nebe."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 155,
+      "original": "Ambula bua 3 eu okokota na orgie",
+      "propuesta": "Amba malu 3 eu okokota na orgie"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 156,
+      "original": "Ambula bua 3 ya kuenzesha capote eu engengaka na molili",
+      "propuesta": "Amba malu 3 ya kuenzesha capote eu engengaka na molili"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 157,
+      "original": "Ambula ba réactions 3 biwikala bakuata wewe na infidélité",
+      "propuesta": "Amba ba réactions 3 biwikala bakuata wewe na infidélité"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 158,
+      "original": "Ambula ba red flags 3 diba udi kumanwa muntu",
+      "propuesta": "Amba ba red flags 3 diba udi kumanwa muntu"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 159,
+      "original": "Ambula mibeko ya base 3 bualu relation ya sex-friend esimba",
+      "propuesta": "Amba mibeko ya base 3 bualu relation ya sex-friend esimba"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 160,
+      "original": "Ambula biyano 3 biudi mua kupa serveur padi ukonka: 'Vous prenez quoi ?'",
+      "propuesta": "Amba biyano 3 biudi mua kupa serveur padi ukonka: 'Vous prenez quoi ?'"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 161,
+      "original": "Ambula ba séries 3 eu wamona tshidi ne bua kwikala na ba saisons mukuabu",
+      "propuesta": "Amba ba séries 3 eu wamona tshidi ne bua kwikala na ba saisons mukuabu"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 162,
+      "original": "Ambula situations 3 eu ludimi nebe tshidi mua kwikala utile",
+      "propuesta": "Amba malu 3 mu adi ludimi luebe mua kukuambuluisha."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 163,
+      "original": "Ambula situations 3 eu bubela tshidi bimpe kupita vérité",
+      "propuesta": "Amba malu 3 mu adi bimpe kubepa dipita kuamba bulelela."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 164,
+      "original": "Ambula situations 3 eu lubrifiant tshidi ne bua kupanga to",
+      "propuesta": "Amba malu 3 mu adi lubrifiant ne mushinga wa bungi."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 165,
+      "original": "Ambula ba tactiques 3 ya kubuela mu club kayi ne kufuta",
+      "propuesta": "Amba ba tactiques 3 ya kubuela mu club kayi ne kufuta"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 166,
+      "original": "Ambula ba techniques 3 ya kukomisa mukoshi tshinene",
+      "propuesta": "Amba mishindu 3 ya kukatamisha pénis."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 167,
+      "original": "Ambula ba techniques 3 bualu mubidi epasi wewe to kupwa ya kuenza sexe",
+      "propuesta": "Amba ba techniques 3 bualu mubidi epasi wewe to kupwa ya kuenza sexe"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 168,
+      "original": "Ambula ba tests 3 eu tshidi ne bua kupatuka négatif",
+      "propuesta": "Amba ba tests 3 eu tshidi ne bua kupatuka négatif"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 169,
+      "original": "Ambula mitindo ya punition 3 eu ipesha wewe mpusa",
+      "propuesta": "Amba mitindo ya punition 3 eu ipesha wewe mpusa"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 170,
+      "original": "Ambula mushindu 3 ya kuenzesha nsinga",
+      "propuesta": "Amba mishindu 3 ya kuenzesha nsinga"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 171,
+      "original": "Ambula mushindu wa kukamwa 3 ya kuenzesha brosse à dents électrique",
+      "propuesta": "Amba mushindu wa kukamwa 3 ya kuenzesha brosse à dents électrique"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 172,
+      "original": "Ambula mushindu 3 ya kuenzesha pommeau de douche",
+      "propuesta": "Amba mishindu 3 ya kuenzesha pommeau de douche"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 173,
+      "original": "Ambula ba avantages 3 ya kuya na bordel pamo na tatu webe",
+      "propuesta": "Amba ba avantages 3 ya kuya na bordel pamo na tatu webe"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 174,
+      "original": "Ambula ba avantages 3 ya kwikala na relation na muntu mokuse",
+      "propuesta": "Amba ba avantages 3 ya kwikala na relation na muntu mokuse"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 175,
+      "original": "Ambula ba avantages 3 ya kwikala na relation na muntu akufá mesu",
+      "propuesta": "Amba ba avantages 3 ya kwikala na relation na muntu akufá mesu"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 176,
+      "original": "Ambula ba avantages 3 ya kwikala na panshi mike",
+      "propuesta": "Amba malu 3 mimpe a kwikala ne mabele makese."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 177,
+      "original": "Ambula ba défauts minene 3 wa muntu eu udi na tshianza tshiebe wa mulume",
+      "propuesta": "Amba bilema 3 binene bia muntu udi ku luseke luebe lua balume."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 178,
+      "original": "Ambula miaba 3 ya bibi kupita bua kwikala munui",
+      "propuesta": "Amba miaba 3 ya bibi kupita bua kwikala munui"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 179,
+      "original": "Ambula miaba 3 ya bibi kupita bua kukuata film porno",
+      "propuesta": "Amba miaba 3 ya bibi kupita bua kukuata film porno"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    120
+    180
   ]
 }
 <!-- AUDIT-END -->
