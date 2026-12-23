@@ -144,6 +144,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           179
         ]
+      ],
+      "retos": [
+        [
+          0,
+          79
+        ]
       ]
     },
     "non_ios": {
@@ -4421,12 +4427,82 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 182,
       "original": "អ្នកមើល អាសអាភាស ទេ?",
       "propuesta": "អ្នកមើលរឿងអាសអាភាសទេ?"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "retos",
+      "indice": 14,
+      "original": "រាំបែបប៊្រេកដាន់ស៍។",
+      "propuesta": "រាំបែប breakdance។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "retos",
+      "indice": 30,
+      "original": "អ្នកលេងផ្សេងទៀតម្នាក់ៗទះផ្នែករាងកាយរបស់អ្នកដែលគេចង់ ឬធ្វើលំហាត់អង្គុយចុះឡើងមួយដងសម្រាប់អ្នកលេងម្នាក់ៗ។",
+      "propuesta": "អ្នកលេងផ្សេងទៀតម្នាក់ៗទះផ្នែករាងកាយរបស់អ្នកដែលគេចង់ ឬអ្នកត្រូវធ្វើលំហាត់អង្គុយចុះឡើងមួយដងសម្រាប់អ្នកលេងម្នាក់ៗនោះ។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "retos",
+      "indice": 38,
+      "original": "សិទ្ធិពិសេស! បេសកកម្ម អ្នកណាម្នាក់ក្នុងក្រុមឱ្យធ្វើ បេសកកម្ម អ្វីក៏បានដែលអ្នកជ្រើស។",
+      "propuesta": "សិទ្ធិពិសេស! ជ្រើសអ្នកណាម្នាក់ក្នុងក្រុម ហើយឱ្យគេធ្វើបេសកកម្មតាមចិត្តអ្នក។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "retos",
+      "indice": 48,
+      "original": "ប្រាប់គ្រប់គ្នាពី សុបិនសើម មួយរបស់អ្នក។",
+      "propuesta": "ប្រាប់គ្រប់គ្នាពីសុបិនផ្លូវភេទមួយដែលធ្វើឱ្យអ្នកឈានដល់ចំណុចកំពូលពេលគេង។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "retos",
+      "indice": 50,
+      "original": "បង្រៀនមិត្តៗ មេរៀនជំនាញ ស្តីពីរបៀបរក គ្លីតូរីស ។",
+      "propuesta": "បង្រៀនមិត្តៗឱ្យចេះរកគ្លីតូរីសឱ្យឃើញដូចអ្នកជំនាញ។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "retos",
+      "indice": 56,
+      "original": "ថើបលឿនៗអ្នកលេងភេទដូចអ្នកគ្រប់គ្នា។",
+      "propuesta": "ថើបបបូរមាត់មួយភ្លែតជាមួយអ្នកលេងភេទដូចអ្នកគ្រប់គ្នា។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "retos",
+      "indice": 57,
+      "original": "ថើបលឿនៗអ្នកលេងភេទផ្ទុយគ្រប់គ្នា។",
+      "propuesta": "ថើបបបូរមាត់មួយភ្លែតជាមួយអ្នកលេងភេទផ្ទុយគ្រប់គ្នា។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "retos",
+      "indice": 61,
+      "original": "ថើបលឿនៗអ្នកលេងអាយុច្រើនជាងគេ។",
+      "propuesta": "ថើបបបូរមាត់អ្នកលេងអាយុច្រើនជាងគេមួយភ្លែត។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "retos",
+      "indice": 67,
+      "original": "ឱ្យ ---- បង្ហោះ ស្តូរី លើ Instagram របស់អ្នក។ ទុករហូតដល់ចប់ហ្គេម។",
+      "propuesta": "ឱ្យ ---- បង្ហោះស្តូរីលើ Instagram របស់អ្នក។ ទុករហូតដល់ចប់ហ្គេម។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "retos",
+      "indice": 73,
+      "original": "ឱ្យអ្នកលេងម្នាក់ទៀត តុបតែងមុខ មុខអ្នកតាមចិត្ត។",
+      "propuesta": "ឱ្យអ្នកលេងម្នាក់ផាត់មុខអ្នកតាមចិត្ត។"
     }
   ],
   "siguiente": [
     "ios",
     "retos",
-    0
+    80
   ]
 }
 <!-- AUDIT-END -->
