@@ -104,7 +104,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          309
+          413
         ]
       ]
     },
@@ -593,12 +593,152 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 301,
       "original": "Kvartiralasıńa qılıwǵa bolatuǵın 3 jaman prikoldı oylap tap",
       "propuesta": "Birge turatuǵın adamıńa qılıwǵa bolatuǵın 3 jaman házildi oylap tap"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 311,
+      "original": "String teoriyasınan da túsindiriw qıyın 3 nárseni ayt",
+      "propuesta": "Jipler teoriyasınan da túsindiriw qıyın 3 nárseni ayt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 319,
+      "original": "Onı suwlantırıwǵa bolatuǵın 3 jerdi ayt",
+      "propuesta": "Jınıslıq aǵzańdı suwlantırıwǵa bolatuǵın 3 jerdi ayt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 327,
+      "original": "Azanǵı saat 7-ge shekem shıday almaytuǵın 3 dosıńdı ayt",
+      "propuesta": "Azanǵı saat 7-ge shekem sırtında kewil asha almaytuǵın 3 dosıńdı ayt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 328,
+      "original": "Iyttey silekeyi aǵatuǵın 3 adamdı ayt",
+      "propuesta": "Iytten de kóp silekeyi aǵatuǵın 3 adamdı ayt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 332,
+      "original": "Oyǵanǵanıń menen avtomat túrde ashatuǵın 3 app-tı ayt",
+      "propuesta": "Oyǵanǵanıń menen óz-ózinen ashatuǵın 3 mobil qosımshanı ayt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 334,
+      "original": "Golden showerdıń 3 «paydasın» ayt",
+      "propuesta": "«Altın dush»tıń, yaǵnıy birewdiń ústine siyip beriwdiń 3 paydasın ayt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 335,
+      "original": "Impuls penen qılǵan 3 satıp alıwıńdı ayt",
+      "propuesta": "Oylamay turıp satıp alǵan 3 nárseńdi ayt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 337,
+      "original": "Reality-shou kórip úyrenetuǵın 3 nárseni ayt",
+      "propuesta": "Haqıyqıy turmıs haqqında telekórsetiwlerden úyrenetuǵın 3 nárseni ayt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 346,
+      "original": "Waqıt ótiwi menen jaqsı «qartaymaytuǵın» 3 nárseni ayt",
+      "propuesta": "Waqıt ótiwi menen kórki yamasa sapası tómenleytuǵın 3 nárseni ayt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 359,
+      "original": "Opener bolmastan pivo ashıwdıń 3 usılın ayt",
+      "propuesta": "Bótelke ashqıshsız pivo ashıwdıń 3 usılın ayt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 371,
+      "original": "COVID-19 juqtırıwıń múmkin bolǵan 3 sebepti ayt",
+      "propuesta": "COVID-19 juqtırıwǵa razı bolatuǵın 3 sebepti ayt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 378,
+      "original": "Kóriwge arziytuǵın 3 Orta Aziya kórsetiwin ayt",
+      "propuesta": "«Jaman televidenie emes» dep qorǵaytuǵın haqıyqıy turmıs haqqında 3 telekórsetiwdi ayt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 380,
+      "original": "Seks waqtında noskini sheshpewge 3 sebep ayt",
+      "propuesta": "Seks waqtında shulıǵıńdı sheshpewge 3 sebep ayt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 386,
+      "original": "Aǵzańdı sousqa batırıwǵa 3 sebep ayt",
+      "propuesta": "Jınıslıq aǵzańdı Sezar sousına batırıwǵa 3 sebep ayt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 387,
+      "original": "Sadıqlıq belbewin isletiwge 3 sebep ayt",
+      "propuesta": "Jınıslıq qatnastı boldırmaytuǵın belbewdi isletiwge 3 sebep ayt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 392,
+      "original": "Onıń kishkene ekenin kórsetetuǵın 3 belgini ayt",
+      "propuesta": "Onıń jınıslıq aǵzası kishkene ekenin kórsetetuǵın 3 belgini ayt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 393,
+      "original": "Onıń óte úlken ekenin kórsetetuǵın 3 belgini ayt",
+      "propuesta": "Onıń jınıslıq aǵzası óte úlken ekenin kórsetetuǵın 3 belgini ayt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 395,
+      "original": "«Seks qılıw»dıń 3 sinonim yamasa slang variantın ayt",
+      "propuesta": "«Seks qılıw» sóziniń 3 mániles yamasa awızeki variantın ayt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 399,
+      "original": "Dubinkanı paydalanıwdıń 3 usılın ayt",
+      "propuesta": "Politsiya tayaǵın paydalanıwdıń 3 usılın ayt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 413,
+      "original": "Partyge shaqırıwdı hám atıńnıń birinshi háribi menen baslanatuǵın 3 nárse alıp barıwıń kerek. Ne alıp barasań?",
+      "propuesta": "Seni otırısqa shaqırdı, atıńnıń birinshi háribinen baslanatuǵın 3 nárse alıp barıwıń kerek. Ne alıp barasań?"
     }
   ],
   "siguiente": [
     "ios",
-    "challenges123",
-    310
+    "quienMasProbableFrases",
+    0
   ]
 }
 <!-- AUDIT-END -->
