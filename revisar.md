@@ -106,6 +106,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           413
         ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          119
+        ]
       ]
     },
     "non_ios": {}
@@ -663,12 +669,110 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 413,
       "original": "გეპატიჟებიან ფართიზე და უნდა წაიღო 3 ნივთი, რომელიც შენი სახელის პირველ ასოზე იწყება. რას წაიღებ?",
       "propuesta": "გეპატიჟებიან წვეულებაზე და უნდა წაიღო 3 ნივთი, რომელთა სახელები შენი სახელის პირველ ასოზე იწყება. რას წაიღებ?"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 21,
+      "original": "ვის აქვს ყველაზე დიდი შანსი, რომ მსოფლიო დაიპყროს?",
+      "propuesta": "ვის აქვს ყველაზე დიდი შანსი, რომ მსოფლიოს მართავდეს?"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 34,
+      "original": "ვინ იწვება სექსის დროს გაუნძრევლად, ვარსკვლავივით?",
+      "propuesta": "ვინ წევს სექსის დროს გაუნძრევლად, ზღვის ვარსკვლავივით?"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 41,
+      "original": "ვინ აჩვენებს თამაშის დაწყებიდან, თითქოს სვამს?",
+      "propuesta": "ვინ აჩვენებს თავს, თითქოს თამაშის დაწყებიდან სვამს?"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 44,
+      "original": "ვინ ფეილდება ყველაზე ხშირად ვინმეს შებმისას? თუ ამაღამ გაუმართლებს, რემატჩი ექნება",
+      "propuesta": "ვინ განიცდის ყველაზე ხშირად მარცხს ვინმეს შებმისას? თუ ამაღამ გაუმართლებს, მეორე შანსი ექნება"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 52,
+      "original": "ვინ ახსენებს ყველაზე ხშირად თავის ექსს?",
+      "propuesta": "ვინ ახსენებს ყველაზე ხშირად თავის ყოფილ შეყვარებულს?"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 59,
+      "original": "ვინ არ პასუხობს ყველაზე ხშირად მესიჯებს?",
+      "propuesta": "ვინ არ პასუხობს ყველაზე ხშირად შეტყობინებებს?"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 86,
+      "original": "ვინ წამოსცდება საიდუმლოს ყველაზე მარტივად?",
+      "propuesta": "ვის წამოსცდება ყველაზე მარტივად საიდუმლო?"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 105,
+      "original": "ვის აქვს ყველაზე დიდი შანსი, რომ გაღარიბდეს?",
+      "propuesta": "ვის აქვს ყველაზე დიდი შანსი, რომ სიღარიბეში იცხოვროს?"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 106,
+      "original": "ვინ არის პროფესიონალი კოცნისგან თავის არიდებაში?",
+      "propuesta": "ვინ არის კოცნისგან თავის არიდების ოსტატი?"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 107,
+      "original": "ვის აქვს ყველაზე დიდი შანსი, რომ შუგარ ბეიბი იყოს?",
+      "propuesta": "ვინ დაიწყებდა ყველაზე მეტად ურთიერთობას მდიდარ ადამიანთან ფინანსური სარგებლისთვის?"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 109,
+      "original": "ვინ არის ჩუმად ყველაზე დიდი გარყვნილი?",
+      "propuesta": "ვინ არის ფარულად ყველაფრით ყველაზე მეტად შეპყრობილი?"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 110,
+      "original": "ვის აქვს ყველაზე დიდი შანსი, რომ „Squid Game“-ს გადაურჩეს?",
+      "propuesta": "ვის აქვს ყველაზე დიდი შანსი, რომ „კალმარის თამაშს“ გადაურჩეს?"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 111,
+      "original": "ვინ დადებს სოციალურ ქსელში ფოტოს ისე, რომ არ აინტერესებდეს, სხვები საშინლად გამოვიდნენ თუ არა?",
+      "propuesta": "ვინ დადებდა სოციალურ ქსელში ფოტოს იმის მიუხედავად, როგორ გამოვიდნენ მასზე სხვები?"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 113,
+      "original": "ვინ პასუხობს მესიჯებს ორი კვირის დაგვიანებით?",
+      "propuesta": "ვინ პასუხობს შეტყობინებებს ორი კვირის დაგვიანებით?"
     }
   ],
   "siguiente": [
     "ios",
     "quienMasProbableFrases",
-    0
+    120
   ]
 }
 <!-- AUDIT-END -->
