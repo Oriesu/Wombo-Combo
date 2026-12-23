@@ -118,13 +118,35 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     "non_ios/game_data_en_world.json": "2778c2026ffcbc49571c55f69042aae90f86c7ba"
   },
   "revisado": {
-    "ios": {},
+    "ios": {
+      "frikiQuestions": [
+        [
+          0,
+          21
+        ]
+      ]
+    },
     "non_ios": {}
   },
-  "cambios": [],
+  "cambios": [
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "frikiQuestions",
+      "indice": 1,
+      "original": "차례대로 한국 도시 이름을 말해",
+      "propuesta": "차례대로 아시아 나라의 수도를 말해"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "frikiQuestions",
+      "indice": 7,
+      "original": "차례대로 약속을 당일 취소할 핑계를 말해",
+      "propuesta": "차례대로 약속을 취소할 핑계를 말해"
+    }
+  ],
   "siguiente": [
     "ios",
-    "frikiQuestions",
+    "challenges123",
     0
   ]
 }
