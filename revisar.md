@@ -123,7 +123,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          169
+          251
         ]
       ]
     },
@@ -2544,12 +2544,229 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 167,
       "original": "Kwaikwayi scene daga fim. Sauran su gane fim ɗin",
       "propuesta": "Kwaikwayi wani sashe daga fim. Sauran su gane fim ɗin"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 171,
+      "original": "Ƙirƙiri labari wasa da ɗan wasan da ke damanka",
+      "propuesta": "Ƙirƙiri labari game da ɗan wasan da ke damanka"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 177,
+      "original": "Jefa coin sau uku. Duk lokacin da ya faɗi heads, cire kaya guda 1",
+      "propuesta": "Jefa tsabar kuɗi sau uku. Duk lokacin da gefen kai ya fito sama, cire kaya guda 1"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 178,
+      "original": "Jefa coin. Heads: cire kaya guda 1 naka. Tails: cire kaya guda 1 daga duk ɗan wasan da ka zaɓa",
+      "propuesta": "Jefa tsabar kuɗi. Idan gefen kai ya fito sama, cire kaya guda 1 naka. Idan ɗayan gefen ya fito, cire kaya guda 1 daga duk ɗan wasan da ka zaɓa"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 180,
+      "original": "Tashi ka yi kamar Cupid kana harbin kibiyoyi ga 'yan wasa biyu da ka zaɓa. Dole su sumbaci juna",
+      "propuesta": "Tashi ka kwaikwayi Cupid mai haɗa masoya kana harbin kibiyoyi ga 'yan wasa biyu da ka zaɓa. Dole su sumbaci juna"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 185,
+      "original": "Kira bazata number ka order pizza. Ka ci gaba da nacewa ko da sun ce lambar ba daidai ba ce",
+      "propuesta": "Kira wata lambar waya da ka zaɓa bazata ka nemi a kawo maka pizza. Ka ci gaba da nacewa ko sun ce lambar ba daidai ba ce"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 186,
+      "original": "Kira lambar tuntuɓa na farko da sunansa ya fara da M, ban da Mama, ka rera 'Happy Birthday'. Idan ka yi, zaɓi ɗan wasa ya rera wata waƙa",
+      "propuesta": "Kira mutum na farko a jerin lambobin wayarka da sunansa ya fara da M, ban da Mama, ka rera 'Happy Birthday'. Idan ka yi nasara, zaɓi ɗan wasa ya rera wata waƙa"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 188,
+      "original": "Aika wa wani WhatsApp saƙon murya kana kwaikwayon inzali mafi kyau",
+      "propuesta": "Aika wa wani saƙon murya ta WhatsApp kana kwaikwayon inzali mafi daɗi da ka taɓa yi"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 190,
+      "original": "Saka ice cube cikin rigarka ka bar shi har ya narke",
+      "propuesta": "Saka ƙwayar kankara cikin rigarka ka bar ta har ta narke"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 191,
+      "original": "Kalli ---- cikin ido ku yi alternating da mafi kyawun layukan rap ɗinku. Wanda ya fara dariya ko ya makale ya faɗi",
+      "propuesta": "Kalli ---- cikin ido ku yi bi da bi kuna faɗin fitattun baitocin waƙoƙin rap da kuka fi so. Wanda ya fara dariya ko ya rasa abin faɗa ya sha kashi"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 193,
+      "original": "Nuna hotuna 3 na ƙarshe a kundin hotuna",
+      "propuesta": "Nuna wa sauran 'yan wasa hotuna 3 na ƙarshe a kundin hotunan wayarka"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 201,
+      "original": "Yi grind da ɗan wasan da ke damanka",
+      "propuesta": "Yi rawa kana goga jikinka da na ɗan wasan da ke damanka"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 203,
+      "original": "Nemi auren ---- ta hanya mafi romantic",
+      "propuesta": "Nemi auren ---- ta hanya mafi nuna soyayya"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 204,
+      "original": "Fitar da ɗuwawunka na daƙiƙa 30 don rukuni ya yi vote ko kana da ɗuwawu mai kyau",
+      "propuesta": "Fitar da ɗuwawunka na daƙiƙa 30 don rukuni ya jefa ƙuri'a ko kana da ɗuwawu mai kyau"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 206,
+      "original": "Durƙusa a kan hannu da gwiwa ka yi haushi kamar ɗan kare",
+      "propuesta": "Durƙusa a kan hannuwa da gwiwoyi ka yi kuka kamar ɗan kare"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 207,
+      "original": "Kwanta ƙarƙashin duk ɗan wasan da ya yi ƙarfin halin yin ɗaga jiki 5",
+      "propuesta": "Kwanta ƙarƙashin duk ɗan wasan da ya yi ƙarfin halin ɗaga jikinsa da hannuwa sau 5"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 211,
+      "original": "wallafa hoton ƙarshe a kundin hotunanka a Instagram",
+      "propuesta": "Wallafa hoton ƙarshe a kundin hotunanka a Instagram"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 212,
+      "original": "Zauna da kayan ciki kawai ka GUDU!",
+      "propuesta": "Ka kasance sanye da kayan ciki kawai ka GUDU!"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 215,
+      "original": "Cire rigarka na zagaye ɗaya",
+      "propuesta": "Cire rigarka har sai lokacin wasanka na gaba"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 222,
+      "original": "Zaɓi bazata Instagram labarin wucin gadi ka saka naka labarin wucin gadi kana kwaikwayonsa daidai gwargwado. Za su gane?",
+      "propuesta": "Zaɓi wani labarin ɗan lokaci a Instagram ba tare da wani tsari ba, ka wallafa naka labarin kana kwaikwayonsa daidai gwargwado. Za su gane?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 228,
+      "original": "wallafa bidiyon TikTok kana rera 'Macarena'. Bar shi har zagaye na gaba",
+      "propuesta": "Wallafa ɗan gajeren bidiyo a Instagram Reels kana rera 'Macarena'. Bar shi har zagaye na gaba"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 233,
+      "original": "Rufe idanunka na zagaye ɗaya",
+      "propuesta": "Rufe idanunka da wani abu na zagaye ɗaya"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 236,
+      "original": "Hum wata waƙa da sautin 'ka' kawai ga ɗan wasan da ke damanka. Idan ya gane, lokacinsa ne ya yi hum",
+      "propuesta": "Rera wata waƙa da sautin 'ka' kawai ga ɗan wasan da ke damanka. Idan ya gane ta, lokacinsa ne ya rera"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 237,
+      "original": "Ƙare kowace jimla da 'bro' na zagaye ɗaya",
+      "propuesta": "Ƙare kowace jimla da 'ɗan'uwa' na zagaye ɗaya"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 241,
+      "original": "Jefa coin. Idan heads, sumbaci ɗan wasan da ke gabanka",
+      "propuesta": "Jefa tsabar kuɗi. Idan gefen kai ya fito sama, sumbaci ɗan wasan da ke gabanka"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 242,
+      "original": "Faɗi ƙasa ka yi kamar kifi ya fita daga ruwa kana ihu 'MAGIKAAAARP!'",
+      "propuesta": "Faɗi ƙasa ka kwaikwayi kifin da ya fita daga ruwa kana ihu 'MAGIKAAAARP!'"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 245,
+      "original": "Kai da ---- ku yi sit-ups na daƙiƙa 30. Wanda ya ci ya ba wanda ya faɗi ƙalubale",
+      "propuesta": "Kai da ---- ku yi motsa jikin tashi daga kwance zuwa zaune na daƙiƙa 30. Wanda ya ci ya ba wanda ya sha kashi ƙalubale"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 247,
+      "original": "Kwanta a ƙasa. ---- ya yi ƙoƙarin jefa abu mai laushi cikin kwano fanko daga tsayin ####0 cm",
+      "propuesta": "Kwanta a ƙasa. ---- ya yi ƙoƙarin jefa abu mai laushi cikin kwano fanko daga tsayin ####0 santimita"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 248,
+      "original": "Kwanta a ƙasa ka bari sauran su taka su tsallake ka",
+      "propuesta": "Kwanta a ƙasa ka bari sauran su tsallake ka"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 249,
+      "original": "Yi minti 5 kai kaɗai da duk wanda ka zaɓa, ko tsawon lokacin da kake ganin kana buƙata",
+      "propuesta": "Yi minti 5 ku kaɗai da duk wanda ka zaɓa, ko tsawon lokacin da kake ganin kana buƙata"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 250,
+      "original": "Yi minti 5 kai kaɗai da wanda Ƙungiyar ta zaɓa",
+      "propuesta": "Yi minti 5 ku kaɗai da wanda ƙungiyar ta zaɓa"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 251,
+      "original": "Ka shiga uku: yi burpees ####",
+      "propuesta": "Ka daure: yi motsa jikin burpee ####"
     }
   ],
   "siguiente": [
     "ios",
-    "retos",
-    170
+    "equipos",
+    0
   ]
 }
 <!-- AUDIT-END -->
