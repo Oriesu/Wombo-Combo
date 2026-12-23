@@ -142,6 +142,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           21
         ]
+      ],
+      "challenges123": [
+        [
+          0,
+          59
+        ]
       ]
     },
     "non_ios": {}
@@ -160,12 +166,145 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 19,
       "original": "Mu tour, telai muswelo wa kunena 'kutoma'",
       "propuesta": "Mu tour, telai miswelo mishilashilangane ya kunena «kutoma» (mineneno nayo idi miyampe)."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "challenges123",
+      "indice": 2,
+      "original": "Tela ba activités physiques 3 uno ubwanya kulonga na chambre nobe",
+      "propuesta": "Tela misala 3 ya mubidi yobwanya kulonga mu kisuku kyobe."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "challenges123",
+      "indice": 4,
+      "original": "Tela byakudya 3 uno okosalela mwanda wa kupelisa ambiance",
+      "propuesta": "Tela byakudya 3 byobwanya kwingidija pa kusangaja bantu pa bulunda."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "challenges123",
+      "indice": 8,
+      "original": "Tela nimbo ya bibi 3 uno Bantu bonso bayukile binenwa",
+      "propuesta": "Tela nyimbo 3 ya bibi ya bubi, bantu bonso bayukile binenwa byayo."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "challenges123",
+      "indice": 10,
+      "original": "Tela bingumba 3 uno wālongele kala kusambakena na kyo",
+      "propuesta": "Tela bingumba 3 mwālonge makonde a bulalelale."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "challenges123",
+      "indice": 12,
+      "original": "Tela bintu 3 uno ufwaninwe ke kulanguluka kitatyi udi kusambakena",
+      "propuesta": "Tela bintu 3 byokafwaninwe kulanguluka po kitatyi udi kulala na muntu."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "challenges123",
+      "indice": 17,
+      "original": "Tela bintu ya bubela 3 kutabuka ba concours ya téléphone na réseaux sociaux",
+      "propuesta": "Tela bintu 3 bya bubela kupita ba concours ya téléphone pa Instagram."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "challenges123",
+      "indice": 20,
+      "original": "Tela bintu 3 uno okofuta nansha argent ke mwanda wa kyo",
+      "propuesta": "Tela bintu 3 byokafutapo nansha dimo."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "challenges123",
+      "indice": 25,
+      "original": "Tela myanda 3 uno unenanga shi okei na se ne eyoki nyama ya mbisi",
+      "propuesta": "Tela myanda 3 yonena kitatyi udi kukita ku nshi ne uyuka mununka wa mbisi."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "challenges123",
+      "indice": 27,
+      "original": "Tela myanda 3 uno unenanga kitatyi walamuka na difuku elandi soirée bikomo",
+      "propuesta": "Tela myanda 3 yonena shi walamuka na difuku dilonda ne mutwe ukuseka mwanda wa masanga."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "challenges123",
+      "indice": 28,
+      "original": "Tela myanda 3 uno ukanena shi bakosa nzela ya kukotisa",
+      "propuesta": "Tela myanda 3 yōkanena shi muntu wakosa dibulu."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "challenges123",
+      "indice": 30,
+      "original": "Tela bintu 3 uno idi biyampe kwela na kuswa",
+      "propuesta": "Tela bintu 3 bidi biyampe kufwisha ku kanwa kupita kumina."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "challenges123",
+      "indice": 32,
+      "original": "Tela myanda 3 uno ukalonga shi watoma Viagra bininge ne rendez-vous nobe e annulé",
+      "propuesta": "Tela myanda 3 yōkalonga shi watoma Viagra bininge, ino muntu wa rendez-vous nobe waboya kwiya."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "challenges123",
+      "indice": 36,
+      "original": "Tela bintu 3 uno wālongele kala kubuka kitatyi wadi kusambakena",
+      "propuesta": "Tela bintu 3 byowavunanga kitatyi wadi kulala na muntu."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "challenges123",
+      "indice": 37,
+      "original": "Tela myanda 3 uno ukanena na paka nobe shi akangi abe udi kumasturber",
+      "propuesta": "Tela myanda 3 yōkanena na paka nobe shi wakumona udi kumasturber."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "challenges123",
+      "indice": 41,
+      "original": "Tela myanda 3 uno ukanena ke na partenaire nobe kitatyi mudi kusambakena",
+      "propuesta": "Tela myanda 3 yōkanenapo na partenaire nobe kitatyi mudi kulala pamo."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "challenges123",
+      "indice": 42,
+      "original": "Tela myanda 3 uno ubwanya kulonga ke shi ba lumières ekufá",
+      "propuesta": "Tela myanda 3 yobwanya kulonga ke shi mwinda wazima."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "challenges123",
+      "indice": 49,
+      "original": "Tela myanda 3 uno ibwanya kubeba kitatyi udi kusambakena na quatre pattes",
+      "propuesta": "Tela myanda 3 ibwanya kubeba kitatyi udi kulala na muntu pa maboko ne mafukameno."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "challenges123",
+      "indice": 50,
+      "original": "Tela myanda 3 uno ibwanya kubeba na facial",
+      "propuesta": "Tela myanda 3 ibwanya kubeba shi muntu wamwanga sperme pa mpala."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "challenges123",
+      "indice": 58,
+      "original": "Tela myanda 3 uno okoyoka shi mama nobe asibi na meilleur ami nobe",
+      "propuesta": "Tela myanda 3 yōkayuka mu mutshima shi mama nobe walala na mulunda nobe mutambe bonso."
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    0
+    60
   ]
 }
 <!-- AUDIT-END -->
