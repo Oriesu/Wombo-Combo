@@ -135,7 +135,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          369
+          413
         ]
       ]
     },
@@ -862,12 +862,110 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 359,
       "original": "3 rê bibêje ku bê vekirina şûşeyê bîrayek vekî",
       "propuesta": "3 rê bibêje ku bê amûra vekirinê şûşeya bîrayê vekî"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 373,
+      "original": "3 welat bibêje ku tê gotin navînîya mezinahiya penisê li wan bilind e",
+      "propuesta": "3 welat bibêje ku navîniya mezinahiya penisê li wan ji navîniya cîhanê bilindtir e"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 378,
+      "original": "3 bernameyên televîzyonê bibêje ku li gorî te 'trash TV' nînin",
+      "propuesta": "3 bernameyên televîzyonê bibêje ku li gorî te ne bernameyên bêqîmet in"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 382,
+      "original": "3 sedem bibêje ku anal bleaching bikî",
+      "propuesta": "3 sedem bibêje ku rengê derûdora kunê xwe spî bikî"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 386,
+      "original": "3 sedemên pûç bibêje ku organê xwe bi sosê Caesarê bixemilînî",
+      "propuesta": "3 sedem bibêje ku kîrê xwe bi sosa Caesarê bixemilînî"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 387,
+      "original": "3 sedem bibêje ku kemera pakîtî/chastity belt bikar bînî",
+      "propuesta": "3 sedem bibêje ku kemera pakîtiyê bikar bînî"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 388,
+      "original": "3 sedemên pûç bibêje ku bi diya hevala/hevalê xwe re seks bikî",
+      "propuesta": "3 sedem bibêje ku çima divê bi diya hevala/hevalê xwe re seks bikî"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 390,
+      "original": "3 reaksiyon bibêje dema piştî seksê ji te re dibêje klamîdya heye",
+      "propuesta": "3 bertekên xwe bibêje dema kesek piştî ku we seks kir ji te re dibêje ku klamîdya wî/wê heye"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 391,
+      "original": "3 padîşah/monarkên dîrokî bibêje",
+      "propuesta": "3 padîşahên dîrokî bibêje"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 398,
+      "original": "3 cureyên peyaman bibêje ku distînî û tenê 'seen' dihêlî",
+      "propuesta": "3 cureyên peyaman bibêje ku dixwînî lê bersiv nadî"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 400,
+      "original": "3 avantaj bibêje ku bi hevala/hevalê herî baş ê xwe re razê",
+      "propuesta": "3 feyde bibêje ku bi hevala/hevalê herî baş ê xwe re seks bikî"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 401,
+      "original": "3 avantaj bibêje ku ji 18 salî biçûktir bî",
+      "propuesta": "3 feyde bibêje ku ji 18 salî biçûktir bî"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 408,
+      "original": "3 nîşanên zodiacê yên herî xerab bibêje",
+      "propuesta": "3 burcên herî xerab bibêje"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 409,
+      "original": "3 tirsa xwe yên herî mezin bibêje",
+      "propuesta": "3 tirsên xwe yên herî mezin bibêje"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 413,
+      "original": "Te vexwendine partyekê û divê 3 tişt ku bi tîpa yekem a navê te dest pê dikin bi xwe re bibî. Çi dibî?",
+      "propuesta": "Te vexwendine şahiyekê û divê 3 tişt ku bi tîpa yekem a navê te dest pê dikin bi xwe re bibî. Çi dibî?"
     }
   ],
   "siguiente": [
     "ios",
-    "challenges123",
-    370
+    "quienMasProbableFrases",
+    0
   ]
 }
 <!-- AUDIT-END -->
