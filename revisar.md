@@ -250,7 +250,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "beber": [
         [
           0,
-          44
+          87
         ]
       ]
     }
@@ -8144,12 +8144,124 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 43,
       "original": "ຄົນທີ່ປາກ ເຊັກຊີ ທີ່ສຸດ ດື່ມ.",
       "propuesta": "ຄົນທີ່ມີປາກເຊັກຊີທີ່ສຸດດື່ມ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "beber",
+      "indice": 46,
+      "original": "ຄົນທີ່ມີ ແຟນເກົ່າ ຫ່ວຍທີ່ສຸດ ດື່ມ.",
+      "propuesta": "ຄົນທີ່ມີແຟນເກົ່າໜ້າຕາບໍ່ດີທີ່ສຸດຕ້ອງດື່ມ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "beber",
+      "indice": 50,
+      "original": "ພວກ ຟິດເນສ bro ດື່ມ.",
+      "propuesta": "ພວກທີ່ມັກເຂົ້າຟິດເນສຕ້ອງດື່ມ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "beber",
+      "indice": 52,
+      "original": "ຄົນຂອງ Pisces sign ດື່ມ",
+      "propuesta": "ຄົນເກີດລາສີມີນຕ້ອງດື່ມ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "beber",
+      "indice": 53,
+      "original": "ໃຜສູງກວ່າ 1.75 m ດື່ມ.",
+      "propuesta": "ໃຜສູງກວ່າ 1.75 ແມັດ ດື່ມ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "beber",
+      "indice": 54,
+      "original": "ໃຜເຕ້ຍກວ່າ 1.75 m ດື່ມ.",
+      "propuesta": "ໃຜເຕ້ຍກວ່າ 1.75 ແມັດ ດື່ມ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "beber",
+      "indice": 59,
+      "original": "ຜູ້​ທີ່​ມີ​ເຄື່ອງ​ດື່ມ​ທີ່​ແຕກ​ຫຼື​ຮອຍ​ຂອງ​ຫນ້າ​ຈໍ​ໂທລະ​ສັບ​ມື​ຖື​",
+      "propuesta": "ໃຜມີໜ້າຈໍໂທລະສັບແຕກຫຼືມີຮອຍຂີດ ຕ້ອງດື່ມ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "beber",
+      "indice": 61,
+      "original": "ໃຜມີ ການເຈາະ ດື່ມ.",
+      "propuesta": "ໃຜເຈາະຕາມຮ່າງກາຍ ດື່ມ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "beber",
+      "indice": 62,
+      "original": "ໃຜມີ ຮອຍສັກ ດື່ມ.",
+      "propuesta": "ໃຜມີຮອຍສັກ ດື່ມ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "beber",
+      "indice": 65,
+      "original": "ໃຜມີ ຮອຍສັກ ຫຼາຍກວ່າ 3 ອັນ ດື່ມ.",
+      "propuesta": "ໃຜມີຮອຍສັກຫຼາຍກວ່າ 3 ອັນ ດື່ມ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "beber",
+      "indice": 66,
+      "original": "ໃຜມີຕົວ A ໃນຊື່ ດື່ມ.",
+      "propuesta": "ໃຜມີສະຫຼະ າ ໃນຊື່ ດື່ມ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "beber",
+      "indice": 67,
+      "original": "ໃຜມີຕົວ E ໃນຊື່ ດື່ມ.",
+      "propuesta": "ໃຜມີສະຫຼະ ເ ໃນຊື່ ດື່ມ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "beber",
+      "indice": 68,
+      "original": "ໃຜມີຕົວ I ໃນຊື່ ດື່ມ.",
+      "propuesta": "ໃຜມີສະຫຼະ ີ ໃນຊື່ ດື່ມ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "beber",
+      "indice": 69,
+      "original": "ໃຜມີຕົວ O ໃນຊື່ ດື່ມ.",
+      "propuesta": "ໃຜມີສະຫຼະ ໂ ໃນຊື່ ດື່ມ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "beber",
+      "indice": 70,
+      "original": "ໃຜມີຕົວ U ໃນຊື່ ດື່ມ.",
+      "propuesta": "ໃຜມີສະຫຼະ ູ ໃນຊື່ ດື່ມ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "beber",
+      "indice": 76,
+      "original": "ໃຜໜັກກວ່າ 80 kg ດື່ມໃຫ້ໝົດແກ້ວ.",
+      "propuesta": "ໃຜໜັກກວ່າ 80 ກິໂລກຣາມ ດື່ມໃຫ້ໝົດແກ້ວ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "beber",
+      "indice": 77,
+      "original": "ໃຜໜັກນ້ອຍກວ່າ 70 kg ດື່ມ.",
+      "propuesta": "ໃຜໜັກໜ້ອຍກວ່າ 70 ກິໂລກຣາມ ດື່ມ."
     }
   ],
   "siguiente": [
     "non_ios",
-    "beber",
-    45
+    "yoNuncaFrases",
+    0
   ]
 }
 <!-- AUDIT-END -->
