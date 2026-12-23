@@ -156,7 +156,44 @@ No quedan dudas específicas documentadas que requieran una entrada independient
         ]
       ]
     },
-    "non_ios": {}
+    "non_ios": {
+      "rules": [
+        [
+          0,
+          32
+        ]
+      ],
+      "frikiQuestions": [
+        [
+          0,
+          22
+        ]
+      ],
+      "challenges123": [
+        [
+          0,
+          413
+        ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          133
+        ]
+      ],
+      "preferencias": [
+        [
+          0,
+          154
+        ]
+      ],
+      "verdades": [
+        [
+          0,
+          182
+        ]
+      ]
+    }
   },
   "cambios": [
     {
@@ -7746,11 +7783,1376 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 299,
       "original": "sol vertolyot",
       "propuesta": "sútli kokteyl"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "rules",
+      "indice": 1,
+      "original": "Endi sen topardıń flirt ustasısan. Qálegen waqıtta bir oyınshıǵa kóz qıs; ol saǵan kompliment penen juwap beriwi kerek. Bermese, 1 jutım ishedi",
+      "propuesta": "Endi sen toparda adamlar menen tanısıwdıń ustasısan. Qálegen waqıtta bir oyınshıǵa kóz qıs; ol saǵan maqtaw sózin aytıwı kerek. Aytpasa, 1 jutım ishedi"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "rules",
+      "indice": 5,
+      "original": "Ikki tur davomida siz tilingizdagi qiyin tovushlardan birini ataylab noto'g'ri talaffuz qilib, gapirishingiz kerak.",
+      "propuesta": "Eki raund dawamında sóylegenińde hár «r» dawısın ádeyi sozıp ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "rules",
+      "indice": 15,
+      "original": "«Salıq» kóterildi: hár bir oyınshı oyın aqırına shekem ústindegi bir kiyimin sheshedi",
+      "propuesta": "Salıq mekemesi jańa salıq oylap taptı: hár oyınshı bir kiyimin sheshedi hám oyın aqırına shekem onı kiymeydi"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "rules",
+      "indice": 23,
+      "original": "Gezek penen qálegen oyınshıǵa 1 jutımdı «jiberińler»",
+      "propuesta": "Gezek penen hár oyınshı qálegen basqa oyınshıǵa 1 jutım ishtirsin"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "rules",
+      "indice": 31,
+      "original": "Sen hám qarama-qarsıńdaǵı oyınshı bir-birińe túsken barlıq tapsırmalardı birge orınlaysız",
+      "propuesta": "Sen de, qarama-qarsıńdaǵı oyınshı da ekińizge túsken hár eki tapsırmanı orınlaysız"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "frikiQuestions",
+      "indice": 4,
+      "original": "Gezek penen más bolıw yamasa pohmel saldarların aytıńlar",
+      "propuesta": "Gezek penen más bolıwdıń yamasa keyingi kúni bas awırıwınıń saldarların aytıńlar"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "frikiQuestions",
+      "indice": 7,
+      "original": "Gezek penen ushırasıwdı yamasa seruendi biykar etiw ushın baháneler aytıńlar",
+      "propuesta": "Gezek penen keshki seyilge shıǵıwdı biykar etiw ushın baháneler aytıńlar"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "frikiQuestions",
+      "indice": 20,
+      "original": "Gezek penen «ishiw» sóziniń sinonim yamasa slang variantların aytıńlar",
+      "propuesta": "Gezek penen «ishiw» sóziniń mániles sózlerin yamasa awızeki sóz dizbeklerin aytıńlar"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 0,
+      "original": "Aqırǵı 3 gezektegi soraw, gáp yamasa tapsırmanı eslep ayt",
+      "propuesta": "Aqırǵı 3 gezektegi sorawlardı, gáplerdi yamasa tapsırmalardı eslep ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 1,
+      "original": "Qol kerek bolmaytuǵın 3 is-árketti ayt",
+      "propuesta": "Qolıńdı isletpegen halda orınlawǵa bolatuǵın 3 isti ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 8,
+      "original": "Barlıq sózin biletuǵın 3 uyatsız qosıqtı ayt",
+      "propuesta": "Sózlerin hámme biletuǵın 3 jaman qosıqtı ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 13,
+      "original": "Awzıńa kirgen 3 óte úlken nárseni ayt",
+      "propuesta": "Kishkene awzıńa kirip kórgen 3 úlken nárseni ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 17,
+      "original": "Instagramdaǵı «telefon utıp al» konkurslarınan da jalǵan 3 nárseni ayt",
+      "propuesta": "Instagramdaǵı «tegin telefon utıp al» degen oyınlardan da jalǵan 3 nárseni ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 22,
+      "original": "Táwekel etiw kerek bolatuǵın 3 nárseni ayt",
+      "propuesta": "Burın táwekel etip kóriwiń kerek bolǵan 3 nárseni ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 23,
+      "original": "Sex-shoptan satıp alatuǵın 3 nárseni ayt",
+      "propuesta": "Jınıslıq oyınshıqlar dúkanınan satıp alatuǵın 3 nárseni ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 25,
+      "original": "Tómen túskenińde balıq iyisi kelgende aytatuǵın 3 gápińdi ayt",
+      "propuesta": "Awız benen jınıslıq qatnas waqtında balıq iyisi kelgende aytatuǵın 3 gápińdi ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 38,
+      "original": "Crushıńa sawǵa etetuǵın 3 nárseni ayt",
+      "propuesta": "Ushırasıp júrgen adamıńa sawǵa etetuǵın 3 nárseni ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 49,
+      "original": "Doggy-style waqtında qáte ketiwi múmkin 3 nárseni ayt",
+      "propuesta": "Tórt ayaqlap turıp seks qılǵanda qáte ketiwi múmkin bolǵan 3 nárseni ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 53,
+      "original": "Mikropenisti «kompensatsiya» etiwdiń 3 usılın ayt",
+      "propuesta": "Jınıslıq aǵzańnıń óte kishkeneliginiń ornın toltırıwdıń 3 usılın ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 56,
+      "original": "Yandex Go-da da, tósekte de aytıwǵa bolatuǵın 3 gápti ayt",
+      "propuesta": "Taksida da, tósekte de aytıwǵa bolatuǵın 3 gápti ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 73,
+      "original": "Bayramda tegin ishimlik alıwdıń 3 usılın ayt",
+      "propuesta": "Otırısta tegin ishimlik alıwdıń 3 usılın ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 74,
+      "original": "Nókis jolında 100 km tıǵın jasawdıń 3 usılın ayt",
+      "propuesta": "Qatnawı kóp úlken jolda 100 km tıǵın payda etiwdiń 3 usılın ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 75,
+      "original": "Birewdi úmitlendire beriwdiń 3 usılın ayt",
+      "propuesta": "Birew menen ushırasıwdı qayta-qayta keyinge qaldırıwdıń 3 usılın ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 78,
+      "original": "Exińe iz qaldırıwdıń 3 usılın ayt",
+      "propuesta": "Burınǵı súyiklińe iz qaldırıwdıń 3 usılın ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 85,
+      "original": "Internette viral bolıwdıń 3 usılın ayt",
+      "propuesta": "Internette tez tanılıwdıń 3 usılın ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 88,
+      "original": "Klubqa alkogol alıp kiriwdiń 3 usılın ayt",
+      "propuesta": "Túngi klubqa alkogoldı jasırın alıp kiriwdiń 3 usılın ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 89,
+      "original": "Moyındaǵı zasostı jasırıwdıń 3 usılın ayt",
+      "propuesta": "Súyiwden qalǵan izdi jasırıwdıń 3 usılın ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 92,
+      "original": "Óte milliyetshi adamdı tanıwdıń 3 belgisin ayt",
+      "propuesta": "Shekten tıs ońshıl kózqarastaǵı adamdı tanıwdıń 3 usılın ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 93,
+      "original": "Fuckboy yamasa ayalqumar adamdı tanıwdıń 3 belgisin ayt",
+      "propuesta": "Ayalqumar adamdı tanıwdıń 3 usılın ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 97,
+      "original": "Barda klient ilindiretuǵın xızmetker aytıwı múmkin 3 gápti ayt",
+      "propuesta": "Ayalqumar adam birew menen tanısıw ushın aytatuǵın 3 ádettegi gápti ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 99,
+      "original": "Jumıs intervyusında da, erotik oyınshıq prezentatsiyasında da aytıwǵa bolatuǵın 3 gápti ayt",
+      "propuesta": "Jumısqa kiriw ushın sáwbetlesiwde de, jınıslıq oyınshıqlar otırısında da aytıwǵa bolatuǵın 3 gápti ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 107,
+      "original": "Oral qanaatlandırıwdıń 3 usılın ayt",
+      "propuesta": "Er adamnıń jınıslıq aǵzasın awız benen qanaatlandırıwdıń 3 usılın ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 109,
+      "original": "Muǵallimlerdiń 3 ǵalati ádetin ayt",
+      "propuesta": "Muǵallimlerdiń ashıwıńdı keltiretuǵın 3 ádetin ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 110,
+      "original": "Óziń kórgen 3 ájayıp jer yamasa kórinisti ayt",
+      "propuesta": "Óziń kórgen 3 ájayıp nárseni ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 114,
+      "original": "«Qaraqalpaqstan, alǵa!» dep baqıratuǵın 3 jaǵdaydı ayt",
+      "propuesta": "«Mámleketim jasasın!» yamasa soǵan uqsas gápti baqırıp aytatuǵın 3 jaǵdaydı ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 119,
+      "original": "Balalıqta basıńnan ótken 3 shın uyatlı jaǵdaydı ayt",
+      "propuesta": "Balalıqta hámmemiz qılǵan 3 shın uyatlı isti ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 121,
+      "original": "Kóshede «awǵa shıǵıwdıń» 3 sebebin ayt",
+      "propuesta": "Túngi klubta tanısatuǵın adam izlep aylanıp júriwdiń 3 sebebin ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 131,
+      "original": "Santexniktiń «kassasına» tıǵıwǵa bolatuǵın 3 nárseni ayt",
+      "propuesta": "Santexniktiń ashılıp qalǵan quyrıq arasına salıwǵa bolatuǵın 3 nárseni ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 140,
+      "original": "Tirik qalıw boyınsha birinshi bolıp túsken 3 sınawdı ayt",
+      "propuesta": "Tirik qalıw boyınsha jeńip shıǵatuǵın 3 sınawdı ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 143,
+      "original": "Tańda meshitke barıwıńa 3 sebep ayt",
+      "propuesta": "String ish kiyim menen ibadatxanaǵa barıw ushın 3 sebep ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 146,
+      "original": "Exiń menen súwretlerdi óshiriwge 3 sebep ayt",
+      "propuesta": "Burınǵı súyikliń menen túsken súwretlerdi óshirmewge 3 sebep ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 148,
+      "original": "Instagram storiyalarıńdı birewden jasırıwǵa 3 sebep ayt",
+      "propuesta": "Instagramdaǵı qısqa múddetli súwretlerińdi birewden jasırıwǵa 3 sebep ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 150,
+      "original": "OnlyFans akkauntı ashıwǵa 3 sebep ayt",
+      "propuesta": "OnlyFans-ta jeke bet ashıwǵa 3 sebep ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 152,
+      "original": "Shepińdegi oyınshınıń OnlyFans akkauntı óte tabıslı bolıwına 3 sebep ayt",
+      "propuesta": "Shepińdegi oyınshınıń OnlyFans-taǵı jeke beti tabıslı bolıwına 3 sebep ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "Kósheńniń arǵı betine ótip ketiwińe 3 sebep ayt",
+      "propuesta": "Óz jınısıńdaǵı adam menen ushırasıwǵa 3 sebep ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 158,
+      "original": "Birew menen tanısıp atırǵanda kórinetuǵın 3 red flagti ayt",
+      "propuesta": "Birew menen tanısıp atırǵanda saq bolıw kerekligin bildiretuǵın 3 belgini ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 159,
+      "original": "Turaqlı seks-sherik penen qatnas islewi ushın 3 tiykarǵı qaǵıydanı ayt",
+      "propuesta": "Dosıń menen jınıslıq qatnastı dawam ettiriw ushın 3 tiykarǵı qaǵıydanı ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 160,
+      "original": "Ofitsiant «Ne ákeleyin?» dep sorasa beretuǵın 3 juwaptı ayt",
+      "propuesta": "Barmen «Ne ákeleyin?» dep sorasa beretuǵın 3 juwaptı ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 167,
+      "original": "Seksten keyingi bulshıq et awırıwın azaytıwdıń 3 usılın ayt",
+      "propuesta": "Seksten keyin bulshıq etleriń awırmawı ushın 3 usıldı ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 191,
+      "original": "Quickie ushın 3 sebep ayt",
+      "propuesta": "Usı jerde, usı waqıtta tez seks qılıwǵa 3 sebep ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 197,
+      "original": "Topless júriwge 3 sebep ayt",
+      "propuesta": "Belińnen joqarı jalańash júriwge 3 sebep ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 199,
+      "original": "Social tarmaqlarǵa jupıń menen súwret qoymawǵa 3 sebep ayt",
+      "propuesta": "Sociallıq tarmaqlarǵa jupıń menen túsken súwretlerdi qoymawǵa 3 sebep ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 208,
+      "original": "Dosıńnıń exi menen ushırasıwǵa 3 sebep ayt",
+      "propuesta": "Dosıńnıń burınǵı súyiklisi menen ushırasıwǵa 3 sebep ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 213,
+      "original": "Qala elektrichkasınıń hájetxanasında jasırınıwǵa 3 sebep ayt",
+      "propuesta": "Poyız yamasa metro hájetxanasında jasırınıwǵa 3 sebep ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 215,
+      "original": "Nudizm menen shuǵıllanıwǵa 3 sebep ayt",
+      "propuesta": "Jámiyetlik jerde jalańash júriwge 3 sebep ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 216,
+      "original": "Ofitsianttı úyge alıp ketiwge 3 sebep ayt",
+      "propuesta": "Barmendi úyge alıp ketiwge 3 sebep ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 221,
+      "original": "Jupıń menen reality-shouǵa barıwǵa 3 sebep ayt",
+      "propuesta": "Jupıń menen haqıyqıy turmıs haqqında telekórsetiwge qatnasıwǵa 3 sebep ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 222,
+      "original": "Reality-shouǵa ózińdi boydaq dep kórsetip barıwǵa 3 sebep ayt",
+      "propuesta": "Ózińdi boydaq dep kórsetip, haqıyqıy turmıs haqqında telekórsetiwge qatnasıwǵa 3 sebep ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 226,
+      "original": "Exiń menen jáne sóylesiwge 3 sebep ayt",
+      "propuesta": "Burınǵı súyikliń menen jáne sóylesiwge 3 sebep ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 227,
+      "original": "Jupıń saǵan strap-on sawǵa etse kórsetetuǵın 3 reaktsiyańdı ayt",
+      "propuesta": "Jupıń saǵan belge taǵılatuǵın jasalma jınıslıq aǵzanı sawǵa etse kórsetetuǵın 3 reaktsiyańdı ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 229,
+      "original": "Baylarǵa tán 3 hobbidi ayt",
+      "propuesta": "Bay adamlarǵa tán bos waqıtta shuǵıllanatuǵın 3 isti ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 230,
+      "original": "Boydaq adamǵa kerek 3 app-tı ayt",
+      "propuesta": "Boydaq adamǵa kerek 3 mobil qosımshanı ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 231,
+      "original": "Porno videoǵa jazatuǵın 3 kommentti ayt",
+      "propuesta": "Porno videonıń astına jazatuǵın 3 pikirińdi ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 234,
+      "original": "Reality-shoulardaǵı silikon kókireklerden de «shınıraq» 3 nárseni ayt",
+      "propuesta": "Tanısıw haqqında telekórsetiwdegi jasalma kókireklerden de shın 3 nárseni ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 235,
+      "original": "Jaqsı partyden keyin jeytuǵın 3 nárseńdi ayt",
+      "propuesta": "Jaqsı otırıstan keyin jeytuǵın 3 nárseńdi ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 236,
+      "original": "Óte qısqa dawam etetuǵın 3 nárseni ayt",
+      "propuesta": "Tanımalı adamnıń nekesinen de qısqa dawam etetuǵın 3 nárseni ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 254,
+      "original": "Student almastırıw menen barıp, kóp seks boların aldınnan biletuǵın 3 qalanı ayt",
+      "propuesta": "Oqıwshılar almasımı menen barıp, kóbirek seks qılatuǵınıńdı biletuǵın 3 jerdi ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 271,
+      "original": "Máhalledegi «bezori»ge kelisetuǵın 3 attı ayt",
+      "propuesta": "Otırıslardı jaqsı kóretuǵın qız yamasa jigitke stereotip boyınsha sáykes keletuǵın 3 attı ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 276,
+      "original": "Nimfoman adam menen júriwdiń 3 mashqalasın ayt",
+      "propuesta": "Sekske ǵárezli adam menen júriwdiń 3 mashqalasın ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 278,
+      "original": "Birewdiń ayaq tırnaǵın tislewge 3 sebep ayt",
+      "propuesta": "Birewdiń ayaq tırnaqların jewge 3 sebep ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 287,
+      "original": "Ómirińde kerek bolǵan 3 aylıq obunanı ayt",
+      "propuesta": "Onsız jasay almaytuǵın 3 aylıq jazılıwıńdı ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 288,
+      "original": "Partyge alkogoldı bildirmey alıp kiriwdiń 3 usılın ayt",
+      "propuesta": "Otırısqa alkogoldı bildirmey alıp kiriwdiń 3 usılın ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 293,
+      "original": "Sınap kórgiń keletuǵın 3 pozanı ayt yamasa kórset",
+      "propuesta": "Sınap kórgiń keletuǵın 3 jınıslıq pozanı ayt yamasa kórset"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 301,
+      "original": "Kvartiralasıńa qılıwǵa bolatuǵın 3 jaman prikoldı oylap tap",
+      "propuesta": "Birge turatuǵın adamıńa qılıwǵa bolatuǵın 3 jaman házildi oylap tap"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 311,
+      "original": "String teoriyasınan da túsindiriw qıyın 3 nárseni ayt",
+      "propuesta": "Jipler teoriyasınan da túsindiriw qıyın 3 nárseni ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 319,
+      "original": "Onı suwlantırıwǵa bolatuǵın 3 jerdi ayt",
+      "propuesta": "Jınıslıq aǵzańdı suwlantırıwǵa bolatuǵın 3 jerdi ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 327,
+      "original": "Azanǵı saat 7-ge shekem shıday almaytuǵın 3 dosıńdı ayt",
+      "propuesta": "Azanǵı saat 7-ge shekem sırtında kewil asha almaytuǵın 3 dosıńdı ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 328,
+      "original": "Iyttey silekeyi aǵatuǵın 3 adamdı ayt",
+      "propuesta": "Iytten de kóp silekeyi aǵatuǵın 3 adamdı ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 332,
+      "original": "Oyǵanǵanıń menen avtomat túrde ashatuǵın 3 app-tı ayt",
+      "propuesta": "Oyǵanǵanıń menen óz-ózinen ashatuǵın 3 mobil qosımshanı ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 334,
+      "original": "Golden showerdıń 3 «paydasın» ayt",
+      "propuesta": "«Altın dush»tıń, yaǵnıy birewdiń ústine siyip beriwdiń 3 paydasın ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 335,
+      "original": "Impuls penen qılǵan 3 satıp alıwıńdı ayt",
+      "propuesta": "Oylamay turıp satıp alǵan 3 nárseńdi ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 337,
+      "original": "Reality-shou kórip úyrenetuǵın 3 nárseni ayt",
+      "propuesta": "Haqıyqıy turmıs haqqında telekórsetiwlerden úyrenetuǵın 3 nárseni ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 346,
+      "original": "Waqıt ótiwi menen jaqsı «qartaymaytuǵın» 3 nárseni ayt",
+      "propuesta": "Waqıt ótiwi menen kórki yamasa sapası tómenleytuǵın 3 nárseni ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 359,
+      "original": "Opener bolmastan pivo ashıwdıń 3 usılın ayt",
+      "propuesta": "Bótelke ashqıshsız pivo ashıwdıń 3 usılın ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 371,
+      "original": "COVID-19 juqtırıwıń múmkin bolǵan 3 sebepti ayt",
+      "propuesta": "COVID-19 juqtırıwǵa razı bolatuǵın 3 sebepti ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 378,
+      "original": "Kóriwge arziytuǵın 3 Orta Aziya kórsetiwin ayt",
+      "propuesta": "«Jaman televidenie emes» dep qorǵaytuǵın haqıyqıy turmıs haqqında 3 telekórsetiwdi ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 380,
+      "original": "Seks waqtında noskini sheshpewge 3 sebep ayt",
+      "propuesta": "Seks waqtında shulıǵıńdı sheshpewge 3 sebep ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 386,
+      "original": "Aǵzańdı sousqa batırıwǵa 3 sebep ayt",
+      "propuesta": "Jınıslıq aǵzańdı Sezar sousına batırıwǵa 3 sebep ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 387,
+      "original": "Sadıqlıq belbewin isletiwge 3 sebep ayt",
+      "propuesta": "Jınıslıq qatnastı boldırmaytuǵın belbewdi isletiwge 3 sebep ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 392,
+      "original": "Onıń kishkene ekenin kórsetetuǵın 3 belgini ayt",
+      "propuesta": "Onıń jınıslıq aǵzası kishkene ekenin kórsetetuǵın 3 belgini ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 393,
+      "original": "Onıń óte úlken ekenin kórsetetuǵın 3 belgini ayt",
+      "propuesta": "Onıń jınıslıq aǵzası óte úlken ekenin kórsetetuǵın 3 belgini ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 395,
+      "original": "«Seks qılıw»dıń 3 sinonim yamasa slang variantın ayt",
+      "propuesta": "«Seks qılıw» sóziniń 3 mániles yamasa awızeki variantın ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 399,
+      "original": "Dubinkanı paydalanıwdıń 3 usılın ayt",
+      "propuesta": "Politsiya tayaǵın paydalanıwdıń 3 usılın ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 413,
+      "original": "Partyge shaqırıwdı hám atıńnıń birinshi háribi menen baslanatuǵın 3 nárse alıp barıwıń kerek. Ne alıp barasań?",
+      "propuesta": "Seni otırısqa shaqırdı, atıńnıń birinshi háribinen baslanatuǵın 3 nárse alıp barıwıń kerek. Ne alıp barasań?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 3,
+      "original": "Gipotetikalıq urlıqqa kimdi hesh qashan qospas ediń?",
+      "propuesta": "Oylap tabılǵan urlıq rejesine kimdi hesh qashan qospas ediń?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 5,
+      "original": "Social tarmaqlarda kim eń kóp kóz-kóz etedi?",
+      "propuesta": "Sociallıq tarmaqlarda kim eń kóp ózin kóz-kóz etedi?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 9,
+      "original": "Kim reality-shouǵa shıǵıwı múmkin?",
+      "propuesta": "Kim haqıyqıy turmıs haqqında «Big Brother» sıyaqlı telekórsetiwge qatnasıwı múmkin?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 17,
+      "original": "Kim prikol aytıp, hesh kimdi kúldire almaydı?",
+      "propuesta": "Kim házil aytıp, hesh kimdi kúldire almaydı?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 18,
+      "original": "Kim party waqtında joǵalıp ketiwi múmkin?",
+      "propuesta": "Kim keshki otırıs waqtında joǵalıp ketiwi múmkin?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 21,
+      "original": "Kim dúnyanı iyelewı múmkin?",
+      "propuesta": "Kim dúnyanı basqarıwı múmkin?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 24,
+      "original": "Kim social tarmaqlardaǵı layklarǵa eń kóp berilip ketedi?",
+      "propuesta": "Kim sociallıq tarmaqlardaǵı unatıw belgilerine eń kóp berilip ketedi?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 31,
+      "original": "Kim «Hunger Games»te jeńiwi múmkin?",
+      "propuesta": "Kim «Ashlıq oyınları»nda jeńip shıǵıwı múmkin?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 44,
+      "original": "Kim tanısıwda eń tez uyatqa qaladı? Eger búgin jolı bolsa, revanj alıwǵa haqılı",
+      "propuesta": "Kim tanısıwda eń tez uyatqa qaladı? Eger búgin jolı bolsa, jáne bir márte sınap kóriwge haqılı"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 46,
+      "original": "Kim partyge shıǵıwǵa erinip, shıqqannan keyin úyine qaytqısı kelmey qalıwı múmkin?",
+      "propuesta": "Kim kewil ashıwǵa shıǵıwǵa erinip, shıqqannan keyin úyine qaytqısı kelmey qalıwı múmkin?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 52,
+      "original": "Kim exin hár gáptiń arasına tıǵıwı múmkin?",
+      "propuesta": "Kim burınǵı súyiklisin eń kóp eske aladı?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 56,
+      "original": "Kim bokira halda óliwi múmkin?",
+      "propuesta": "Kim hesh qashan seks qılmastan ólip ketiwi múmkin?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 63,
+      "original": "Kim partyden keyin hesh nárseni esley almay qalıwı múmkin?",
+      "propuesta": "Kim keshki otırıstan keyin hesh nárseni esley almay qalıwı múmkin?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 67,
+      "original": "Kim bokiralıǵın eń kesh joǵaltıwı múmkin?",
+      "propuesta": "Kim birinshi seksti eń kesh qılıwı múmkin?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 70,
+      "original": "Kim partyge shıǵıwdı ózi usınıp, keyin ózi erinip qalıwı múmkin?",
+      "propuesta": "Kim keshki seyilge shıǵıwdı ózi usınıp, keyin ózi erinip qalıwı múmkin?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 81,
+      "original": "Kim partyde tanımaytuǵın adam menen dárhal doslasıp ketiwi múmkin?",
+      "propuesta": "Kim keshki otırısta tanımaytuǵın adam menen dárhal doslasıp ketiwi múmkin?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 100,
+      "original": "Kim jupın eń kóp kontrol etedi?",
+      "propuesta": "Kim basqalardı eń kóp basqarıwǵa tırısadı?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 107,
+      "original": "Kim sugar baby bolıwı múmkin?",
+      "propuesta": "Kim pul yamasa sawǵa ushın bay adam menen qatnas jasawı múmkin?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 109,
+      "original": "Kim jasırın obsesiv manyak bolıwı múmkin?",
+      "propuesta": "Kim jasırın túrde hár nársege óte berilip ketiwi múmkin?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 110,
+      "original": "Kim «Squid Game»nen tiri shıǵıwı múmkin?",
+      "propuesta": "Kim «Kalmar oyını»nan tiri shıǵıwı múmkin?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 111,
+      "original": "Kim basqalar súwrette jaman shıqqanına qaramay, onı social tarmaqqa sala beriwı múmkin?",
+      "propuesta": "Kim basqalar súwrette jaman shıqqanına qaramay, onı sociallıq tarmaqqa sala beriwi múmkin?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 120,
+      "original": "Kimniń ata-anası bir-birine tuwısqan bolıwı múmkin?",
+      "propuesta": "Kimniń ata-anası aǵa-qarındas bolıwı múmkin?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 125,
+      "original": "Kimde rejelestirilmegen júklilik bolıwı múmkin?",
+      "propuesta": "Kim tosattan júkli bolıp qalıwı yamasa birewdi tosattan júkli etip qoyıwı múmkin?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 126,
+      "original": "Kimniń óz reality-shouwı bolıwı múmkin?",
+      "propuesta": "Kimniń óz turmısı haqqında telekórsetiwi bolıwı múmkin?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 133,
+      "original": "Kim exine qaytıwı múmkin?",
+      "propuesta": "Kim burınǵı súyiklisine qaytıwı múmkin?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "preferencias",
+      "indice": 0,
+      "original": "Iyt penen jatıwdı tańlaysań ba, ya atań menen be?",
+      "propuesta": "Iyt penen seks qılıwdı tańlaysań ba, ya atań menen be?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "preferencias",
+      "indice": 4,
+      "original": "Hár túskírgenińde jınısıń ózgerip qalıwı ma, ya náriste menen kekse adamdı ajırata almaw ma?",
+      "propuesta": "Hár túshkirgenińde jınısıń ózgerip qalıwı ma, ya náriste menen kishkene keksti ajırata almaw ma?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "preferencias",
+      "indice": 10,
+      "original": "Birew «Qay jaqqa bara atırsań?» dese dárhal bosanıw ma, ya qálegen toy hiti shalınǵanda ústińe qusıw ma?",
+      "propuesta": "Birew «Qay jaqqa bara atırsań?» dep sorasa dárhal bosanıw ma, ya Shakira qosıǵı shalınǵanda ústińe qusıw ma?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "preferencias",
+      "indice": 12,
+      "original": "Exińniń eski súwretine tosattan layk basıw ma, ya jumıstaǵı Telegram toparına jalańash súwretińdi qáte jiberiw me?",
+      "propuesta": "Burınǵı súyiklińniń eski súwretin tosattan unatıw ma, ya jumıstaǵı Telegram toparına jalańash súwretińdi qáte jiberiw me?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "preferencias",
+      "indice": 13,
+      "original": "Eshkige anal seks qılıp, hesh kim bilmey qalıwı ma, ya qılmasań da hámme qılǵan dep oylawı ma? Aramızda qalsın, seks — seks...",
+      "propuesta": "Eshki menen anal seks qılıp, hesh kim bilmey qalıwı ma, ya qılmasań da hámme qılǵan dep oylawı ma? Aramızda qalsın, seks — seks..."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "preferencias",
+      "indice": 19,
+      "original": "Jaqsı aylıqlı tanıs arqalı kirgen jumısta hámme seni jek kóriw me, ya balalardı qutqarıp az pulǵa tinbay isleseń de hesh kim qádirlemewi me?",
+      "propuesta": "Tek tanıslarıń arqalı jaqsı aylıqlı jumısqa kirip, sol sebepli hámmeniń seni jek kóriwi me, ya balalardı qutqarıw ushın derlik pulsız tınbay islew hám hesh kimniń miynetińdi qádirlemewi me?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "preferencias",
+      "indice": 20,
+      "original": "Zombi apokalipsisi: olardı tek qulaǵın jalap óltiriw múmkin bolıwı ma, ya seni jemewi ushın olardı masturbatsiya qılıwıń ba?",
+      "propuesta": "Zombi apokalipsisi: olardı tek qulaǵın jalap óltiriw múmkin bolıwı ma, ya olardı masturbatsiya qılsań seni tınısh qoyıwı ma?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "preferencias",
+      "indice": 22,
+      "original": "Dúnya kubogi finalında sheshiwshi penaltídi ótkerip jiberiw me, ya kishkene balalarǵa hár kúni «Qorbobo — ata-anań» dep aytatuǵın jumısta islew me?",
+      "propuesta": "Dúnya kubogi finalında sheshiwshi penaltini kirgize almaw ma, ya kishkene balalarǵa «Qorbobo joq» dep aytatuǵın jumısta islew me?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "preferencias",
+      "indice": 38,
+      "original": "Júzim dánesindey nárseni siyip shıǵarıw ma, ya ananastay nárseni ulı hájet penen shıǵarıw ma?",
+      "propuesta": "Bir júzim dánesin siyip shıǵarıw ma, ya bir ananastı ulı hájet penen shıǵarıw ma?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "preferencias",
+      "indice": 41,
+      "original": "Bokira halda óliw me, ya ólimnen bir kún aldın birinshi seks qılıp, pútkil ómirińdi bosqa ótkerip qoyǵanıńdı túsiniw me?",
+      "propuesta": "Hesh qashan seks qılmastan óliw me, ya ólimnen bir kún aldın birinshi seks qılıp, pútkil ómirińdi bosqa ótkerip qoyǵanıńdı túsiniw me?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "preferencias",
+      "indice": 52,
+      "original": "Endi hesh qashan alkogol ishpew me, ya ómir boyı hár jumıs intervyusına más barıw ma?",
+      "propuesta": "Endi hesh qashan alkogol ishpew me, ya ómir boyı jumısqa kiriw ushın hár sáwbetlesiwge más barıw ma?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "preferencias",
+      "indice": 57,
+      "original": "Would you rather sleep eight hours in just ten minutes but wake up screaming 'I'm a toaster!' for another thirty minutes, or never need to sleep but have to stand motionless like a mannequin for two hours every day?",
+      "propuesta": "On minutta segiz saat uyıqlap alıw, biraq oyǵanǵannan keyin otız minut «Men toster men!» dep baqırıw ma, ya hesh qashan uyqı kerek bolmay, biraq hár kúni eki saat manekendey qıymıldamay turıw ma?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "preferencias",
+      "indice": 58,
+      "original": "Would you rather turn invisible whenever you want but your clothes remain visible, or walk through walls but trigger an alarm every time?",
+      "propuesta": "Qálegen waqıtta kórinbey qalıw, biraq kiyimleriń kórinip turıwı ma, ya diywallardan óte alıw, biraq hár saparı signalizatsiya iske túsiwi me?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "preferencias",
+      "indice": 59,
+      "original": "Would you rather rewind time five minutes once a day but be chased by a hen for the next 24 hours, or stop time for five minutes a day but lose all your body hair when you do?",
+      "propuesta": "Kúnine bir ret waqıttı bes minutqa keyinge burıw, biraq keyingi 24 saat tawıq seni quwıp júriwi me, ya kúnine bes minutqa waqıttı toqtatıw, biraq sol waqıtta deneńdegi barlıq túkti joǵaltıw ma?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "preferencias",
+      "indice": 60,
+      "original": "Would you rather be able to fly, but only at walking speed, or teleport anywhere but always arrive dressed as a chicken?",
+      "propuesta": "Usha alıw, biraq tek piyada adamnıń tezliginde ushıw ma, ya qálegen jerge birden jetip barıw, biraq hár saparı tawıq kiyiminde bolıw ma?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "preferencias",
+      "indice": 61,
+      "original": "Would you rather have circus music play every time you enter a room, or have everyone applaud with relief every time you leave?",
+      "propuesta": "Hár bólmege kirgenińde sirk muzıkası shalınıwı ma, ya hár shıqqanıńda hámme jeńil dem alıp, qol shappatlawı ma?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "preferencias",
+      "indice": 62,
+      "original": "Would you rather have your pants fall down whenever you sneeze, or scream like a goat whenever you yawn?",
+      "propuesta": "Hár túshkirgenińde shımıń túsip ketiwi me, ya hár esinegenińde eshki sıyaqlı baqırıw ma?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "preferencias",
+      "indice": 63,
+      "original": "Súyikli milliy futbol quramań hár gol urǵanda janıńdaǵı adam seni qattı urıwı ma, ya quramań hesh qashan Dúnya kubogına shıǵa almaytuǵın dúnyada jasaw ma?",
+      "propuesta": "Milliy futbol quramań hár gol urǵanda janıńdaǵı adam seni qattı urıwı ma, ya Messi Franciyada tuwılıp, Franciya 2022-jılǵı Dúnya kubogın utqan dúnyada jasaw ma?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "preferencias",
+      "indice": 67,
+      "original": "Bir jıl dawamında kelgen hár dawıslı xabarıń 10 minuttan uzın bolıwı ma, ya hár hápte exińdi jańa jupı menen súwrette kóriw me?",
+      "propuesta": "Bir jıl dawamında kelgen hár dawıslı xabarıń 10 minuttan uzın bolıwı ma, ya hár hápte burınǵı súyiklińdi jańa jupı menen súwrette kóriw me?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "preferencias",
+      "indice": 78,
+      "original": "Would you rather have every small child point at you and cry, or have every elderly person mistake you for someone who owes them money?",
+      "propuesta": "Hár kishkene bala seni kórsetip jılawı ma, ya hár qart adam seni ózine qarız adam dep oylawı ma?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "preferencias",
+      "indice": 82,
+      "original": "Anań bas qaharmanı sen bolǵan erotik hikayalar jazıwı ma, ya qayın ata-anańnıń qonaq bólmesinde seniń jalańash portretiń turıwı ma?",
+      "propuesta": "Anań bas qaharmanı sen bolǵan erotik gúrrińler jazıwı ma, ya qayın ata-anańnıń awqatlanıw bólmesinde seniń jalańash portretiń turıwı ma?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "preferencias",
+      "indice": 84,
+      "original": "Eń jaqın dosıń jupıń hám ata-anańnıń biri menen úsh adamlıq seks qılıwı ma, ya birge ashqan biznesińde seni aldap, kóshesinde qaldırıwı ma?",
+      "propuesta": "Eń jaqın dosıń jupıń hám ata-anańnıń biri menen úsh adamlıq seks qılıwı ma, ya birge ashqan biznesińde seni aldap, pulsız qaldırıwı ma?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "preferencias",
+      "indice": 85,
+      "original": "Jańa baslıǵıń seni jek kóretuǵın exiń bolıwı ma, ya mektepte seni mazaxlaǵan, házir de jek kóretuǵın adam bolıwı ma?",
+      "propuesta": "Jańa baslıǵıń seni jek kóretuǵın burınǵı súyikliń bolıwı ma, ya mektepte sen mazaxlaǵan, seni jek kóretuǵın adam bolıwı ma?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "preferencias",
+      "indice": 89,
+      "original": "Jupıń seni hámmeniń aldında hár dayım «janıwarshaǵım» dep atawı ma, ya seniń vudu quwırshaǵıńdı saqlap, janjalda isletiwı me?",
+      "propuesta": "Jupıń seni hámmeniń aldında hár dayım «janım» dep atawı ma, ya seniń vudu quwırshaǵıńdı saqlap, janjalda isletiwi me?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "preferencias",
+      "indice": 91,
+      "original": "Jupıń exiniń atın tatu qıldırıp, óshiriwdi qálemeýi me, ya seni de óz atın tatu qıldırıwǵa obsesiv túrde májbúrlewi me?",
+      "propuesta": "Jupıń burınǵı súyiklisiniń atın tatu qıldırıp, óshiriwdi qálemewi me, ya seni de óz atın tatu qıldırıwǵa tınbay májbúrlewi me?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "preferencias",
+      "indice": 93,
+      "original": "Would you rather have your shadow try to murder you three times a day, or suffer testicular torsion?",
+      "propuesta": "Óz sayań kúnine úsh ret seni óltiriwge urınıwı ma, ya mayshiq beziniń buralıp qalıwı ma?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "preferencias",
+      "indice": 96,
+      "original": "Exińniń balası bolıp qayta tuwılıw ma, ya dúnyadaǵı eń baxtlı iyt bolıw ma?",
+      "propuesta": "Burınǵı súyiklińniń balası bolıp qayta tuwılıw ma, ya dúnyadaǵı eń baxtlı iyt bolıw ma?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "preferencias",
+      "indice": 104,
+      "original": "Qáteń ushın social tarmaqta «cancel» bolıw ma, ya endi hesh qashan oral seks qılmaw ma?",
+      "propuesta": "Qátelik penen jámiyet aldında boykotqa ushıraw ma, ya endi hesh qashan basqalardan oral seks almaw ma?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "preferencias",
+      "indice": 105,
+      "original": "Jaqsı milliarderdıń qulı bolıw ma, ya óte jaman adamnıń jupı bolıw ma?",
+      "propuesta": "Jaqsı millionerdıń qulı bolıw ma, ya óte jaman adamnıń jupı bolıw ma?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "preferencias",
+      "indice": 106,
+      "original": "Sátsiz bolıp, hesh kim bilmey qalıwı ma, ya sátsiz bolmasań da hámme solay dep oylawı ma?",
+      "propuesta": "Basqalarǵa sátsizlik alıp kelip, hesh kim bilmey qalıwı ma, ya sátsizlik alıp kelmeseń de hámme solay dep oylawı ma?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "preferencias",
+      "indice": 115,
+      "original": "Baxtlı úysiz bolıp jasaw ma, ya Hitler bolıp ózin óltiriwinen eki jıl aldınǵı dáwirde jasaw ma?",
+      "propuesta": "Úlken qalada baxtlı úysiz bolıp jasaw ma, ya ózin óltiriwinen eki jıl aldınǵı Hitler bolıw ma?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "preferencias",
+      "indice": 117,
+      "original": "Ómir boyı bokira qalıw ma, ya rak bolıw ma?",
+      "propuesta": "Ómir boyı seks qılmaw ma, ya rak keseline shalınıw ma?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "preferencias",
+      "indice": 120,
+      "original": "Artıńdı tek terek japıraǵı menen súrtiw me, ya háptesine 10 saat gossip-shou kóriw me?",
+      "propuesta": "Artıńdı tek terek japıraǵı menen súrtiw me, ya háptesine tanımalı adamlar haqqında ósek aytatuǵın kórsetiwlerdi 10 saat kóriw me?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "preferencias",
+      "indice": 121,
+      "original": "Tek jatıp siyew me, ya hár seks aldınan bir saatlıq notarial forma hám rásmiy qaǵaz toltırıw ma?",
+      "propuesta": "Tek jatıp siyew me, ya hár seks qılǵıń kelgende bir arzanı toltırıp, mámleketlik mákemede bir saat ótkeriw me?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "preferencias",
+      "indice": 124,
+      "original": "Penis súwretin tatu qıldırıw ma, ya exińniń atın ba?",
+      "propuesta": "Penis súwretin tatu qıldırıw ma, ya burınǵı súyiklińniń atın ba?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "preferencias",
+      "indice": 127,
+      "original": "Exińniń júzi sende bolıwı ma, ya onıń denesi me?",
+      "propuesta": "Burınǵı súyiklińniń júzi sende bolıwı ma, ya onıń denesi me?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "preferencias",
+      "indice": 130,
+      "original": "Would you rather only communicate through made-up proverbs, or have to end every conversation with an absurd moral?",
+      "propuesta": "Tek óziń oylap tapqan naqıl-maqallar menen sóylesiw me, ya hár sáwbetti aqılǵa sıymaytuǵın sabaq penen juwmaqlaw ma?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "preferencias",
+      "indice": 132,
+      "original": "Would you rather sleep on an always-hot pillow, or shower under a showerhead that insults you while you wash?",
+      "propuesta": "Hár dayım ıssı jastıqta uyıqlaw ma, ya shomılıp atırǵanıńda seni haqaretleytuǵın dush astında shomılıw ma?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "preferencias",
+      "indice": 135,
+      "original": "Would you rather wear a dinosaur costume to every job interview, or show up dressed as a clown at every wedding?",
+      "propuesta": "Jumısqa kiriw ushın hár sáwbetlesiwge dinozavr kiyiminde barıw ma, ya hár toyǵa kloun kiyiminde barıw ma?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "preferencias",
+      "indice": 138,
+      "original": "Murnıńda 6 sm qalıń, úzilmeýtuǵın bir tal túk bolıw ma, ya pitsanı tek shokolad kremi menen jew me?",
+      "propuesta": "Murnıńda 6 sm qalıń, úzilmeytuǵın bir tal túk bolıwı ma, ya pitsanı tek shokolad kremi menen jew me?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "preferencias",
+      "indice": 142,
+      "original": "Doslarıń menen qorqınıshlı preliminariyalar ma, ya ata-ájeń menen ájayıp preliminariyalar ma?",
+      "propuesta": "Doslarıń menen jaman seks aldınǵı erkelewler me, ya ata-ájeń menen ájayıp seks aldınǵı erkelewler me?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "preferencias",
+      "indice": 148,
+      "original": "Basqalardı seks qılıp atırǵanda kóriw me, ya olardıń seni kóriwi me?",
+      "propuesta": "Basqalardıń seks qılıp atırǵanın kóriw me, ya sen seks qılıp atırǵanda olardıń seni kóriwi me?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "verdades",
+      "indice": 4,
+      "original": "Ádette kimdi stalk eteseń?",
+      "propuesta": "Ádette internette kimdi jasırın baqlaysań?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "verdades",
+      "indice": 9,
+      "original": "Erotik tús kórip kórdiń be? Ayıp ber",
+      "propuesta": "Túsińde jınıslıq lazzat alıp, orgazm bolǵan ba? Aytıp ber"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "verdades",
+      "indice": 17,
+      "original": "Neshe adam menen jattıń?",
+      "propuesta": "Neshe adam menen seks qıldıń?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "verdades",
+      "indice": 23,
+      "original": "Eń jaqsı seksiń kim menen bolǵan? Ayıp ber!",
+      "propuesta": "Eń jaqsı seksiń kim menen bolǵan? Aytıp ber!"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "verdades",
+      "indice": 24,
+      "original": "Marafon juwırıp atırsızlar: kim birinshi keledi, kimniń demı birinshi tawsıladı, kim jolın qısqartıp aldaydı?",
+      "propuesta": "Marafon juwırıp atırsızlar: kim birinshi keledi, kimniń demi tawsılıwǵa jaqın boladı, kim aldap ketedi?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "verdades",
+      "indice": 27,
+      "original": "Bir kunda eng ko'p necha marta onanizm qildingiz?",
+      "propuesta": "Bir kúnde eń kóp neshe ret masturbatsiya qılıp kórdiń?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "verdades",
+      "indice": 33,
+      "original": "Súyikli alkogollı ishimligiń qaysı?",
+      "propuesta": "Eń jaqsı kóretuǵın alkogollı kokteyliń qaysı?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "verdades",
+      "indice": 41,
+      "original": "Hesh kimge aytpaytuǵın ádetiń ne?",
+      "propuesta": "Óziń jaqsı kóretuǵın, biraq moyınlawǵa uyalatuǵın nárseń ne?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "verdades",
+      "indice": 49,
+      "original": "Telefonıńdaǵı eń jaqsı 3 app qaysılar?",
+      "propuesta": "Telefonıńdaǵı eń jaqsı 3 qosımsha qaysılar?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "verdades",
+      "indice": 50,
+      "original": "Oxirgi marta qachon onanizm qilgansiz?",
+      "propuesta": "Aqırǵı ret qashan masturbatsiya qıldıń?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "verdades",
+      "indice": 55,
+      "original": "Exińniń social tarmaqların aqırǵı ret qashan qaradıń?",
+      "propuesta": "Burınǵı súyiklińniń sociallıq tarmaqların aqırǵı ret qashan qaradıń?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "verdades",
+      "indice": 58,
+      "original": "Aqırǵı seksiń qalay bolǵanın ayıp ber",
+      "propuesta": "Aqırǵı seksiń qalay bolǵanın aytıp ber"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "verdades",
+      "indice": 59,
+      "original": "Qaysı qosıqtıń barlıq sózin bilesen?",
+      "propuesta": "Qaysı qosıqtıń barlıq sózin bileseń?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "verdades",
+      "indice": 69,
+      "original": "Súyip qalǵan waqıtıń bolǵan ba? Kimge?",
+      "propuesta": "Házir birewdi súyeseń be? Kimdi?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "verdades",
+      "indice": 82,
+      "original": "Telefon arqalı seks qılǵan ba? Awa bolsa, ayıp ber; joq bolsa, ish!",
+      "propuesta": "Telefon arqalı seks qılǵan ba? Awa bolsa, aytıp ber; joq bolsa, ish!"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "verdades",
+      "indice": 89,
+      "original": "Bul jerde otırǵanlardan biri haqqında erotik tús kórgen ba?",
+      "propuesta": "Bul jerdegi birew haqqında erotik tús kórip, orgazm bolǵan ba?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "verdades",
+      "indice": 92,
+      "original": "Birewdiń ayaǵın jalap kórdiń be?",
+      "propuesta": "Birewdiń ayaǵın sorıp kórdiń be?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "verdades",
+      "indice": 94,
+      "original": "Bul jerde otırǵanlardan biri menen jatıw ushın pul berer ediń be? Qanşa hám kimge?",
+      "propuesta": "Bul jerdegi birew menen seks qılıw ushın pul berer ediń be? Qanşa hám kimge?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "verdades",
+      "indice": 104,
+      "original": "Partyde qılǵan eń batıl isiń ne?",
+      "propuesta": "Otırısta qılǵan eń batıl isiń ne?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "verdades",
+      "indice": 108,
+      "original": "Brauzer tariyxıńnan tabıwımız múmkin bolǵan eń uyatlı nárse ne?",
+      "propuesta": "Internette izlegenlerimiz tariyxınan tabıwımız múmkin bolǵan eń uyatlı nárse ne?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "verdades",
+      "indice": 112,
+      "original": "Jaqında urlagan aqırǵı nárseń ne? Qalay qıldıń?",
+      "propuesta": "Aqırǵı ret urlaǵan nárseń ne? Qalay urlań?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "verdades",
+      "indice": 115,
+      "original": "Baslıǵıń seni jaqsı kóretuǵının bilseń ne qılar ediń?",
+      "propuesta": "Baslıǵıń saǵan jınıslıq qızıǵıw bildiretuǵının bilseń ne qılar ediń?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "verdades",
+      "indice": 119,
+      "original": "Jalańash súwretińdi qáte etip klas yamasa jumıstaǵı Telegram toparına jiberip, óshire almasañ ne qılar ediń?",
+      "propuesta": "Jalańash súwretińdi tosattan klassıńnıń yamasa jumısıńnıń Telegram toparına jiberip, óshire almasań ne qılar ediń?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "verdades",
+      "indice": 120,
+      "original": "Túnde tóseginde jatıp, úyińe urı kirgenin esitseń ne qılar ediń?",
+      "propuesta": "Túnde tósegińde jatıp, úyińde birew nárse urlaǵanın esitseń ne qılar ediń?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "verdades",
+      "indice": 124,
+      "original": "Eń úlken sırdı ashıp qoyamız dep qorqıtıp, 15 000 dollar talap etse ne qılar ediń?",
+      "propuesta": "Eń úlken sırdı ashıp qoyamız dep qorqıtıp, 10 000 dollar talap etse ne qılar ediń?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "verdades",
+      "indice": 128,
+      "original": "100 adam aldında striptiz qılıw ushın 7 500 dollar usınılsa ne qılar ediń?",
+      "propuesta": "100 adam aldında striptiz qılıw ushın 5 000 dollar usınılsa ne qılar ediń?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "verdades",
+      "indice": 155,
+      "original": "Exiń porno túsirse, kórer ma ediń?",
+      "propuesta": "Burınǵı súyikliń porno túsirse, kórer me ediń?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "verdades",
+      "indice": 160,
+      "original": "Oyınshılardıń biriniń emishegin jalawıń kerek bolsa, kimdi tańlar ediń?",
+      "propuesta": "Oyınshılardıń biriniń emishek ushın jalawıń kerek bolsa, kimdi tańlar ediń?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "verdades",
+      "indice": 165,
+      "original": "500 dollar ushın tarakan jer ma ediń? Qanşa pulǵa keliser ediń?",
+      "propuesta": "300 dollar ushın tarakan jer me ediń? Qanşa pulǵa keliser ediń?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "verdades",
+      "indice": 166,
+      "original": "Anal seksti jaqsı kóreseń be?",
+      "propuesta": "Saǵan anal seks qılǵanda jaqsı kóreseń be?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "verdades",
+      "indice": 171,
+      "original": "Exińniń súwretine qarap masturbatsiya qılǵan ba?",
+      "propuesta": "Burınǵı súyiklińniń súwretine qarap masturbatsiya qılǵan ba?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "verdades",
+      "indice": 176,
+      "original": "75 000 dollar ushın ---- niń júzin tatu qıldırar ma ediń?",
+      "propuesta": "50 000 dollar ushın ---- niń júzin tatu qıldırar ma ediń?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "verdades",
+      "indice": 177,
+      "original": "800 dollar ushın tanımaytuǵın adamnıń spermasın jutar ma ediń? Qanşa pulǵa?",
+      "propuesta": "500 dollar ushın tanımaytuǵın adamnıń spermasın jutar ma ediń? Qanşa pulǵa?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "verdades",
+      "indice": 181,
+      "original": "Partyge keldińler: kim birinshi uyıqlap qaladı, kim alkogolden esinen tanadı hám kim party iyesi menen jatadı?",
+      "propuesta": "Bárińiz otırısqa keldińler: kim birinshi uyıqlap qaladı, kim alkogolden záhárlenedi hám kim otırıs iyesi menen jatadı?"
     }
   ],
   "siguiente": [
     "non_ios",
-    "rules",
+    "retos",
     0
   ]
 }
