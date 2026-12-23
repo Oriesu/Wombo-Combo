@@ -105,7 +105,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "quienMasProbableFrases": [
         [
           0,
-          69
+          133
         ]
       ]
     },
@@ -3541,12 +3541,460 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 69,
       "original": "ꈀꂷ TV/movie/ꌩꏪ character ꂓꌌꌺꇖꂓꄻꄎ？",
       "propuesta": "ꈀꄸꒌꉜꏸꄆꑳ、ꄆꑳꌋꆀꃷꁨꈩꅍꇬꊿꂓꌌꅽꀉꑳꂓꄻꄎ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 70,
+      "original": "ꈀꂷꅐꁧꉌꊒꄷꉙꄉꊁꆏꇉꄀꄉꀋꁧꄎ？",
+      "propuesta": "ꈀꄸꉈꏭꅐꁧꎭꄷꉉꄉꊁꆏꁧꀋꏾꄎ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 71,
+      "original": "ꈀꂷ ꉌꂵꃅꄮ calorie ꀉꑌꀕꎭꄎ？",
+      "propuesta": "ꈀꄸꉻꊿꐊꄉꂣꄮꇭꀧꋚꀉꑌꌬꎭꄎ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 72,
+      "original": "ꈀꂷ condom ꌠꋍꄐꄿꄎ？",
+      "propuesta": "ꈀꄸꁜꆭꏣꌠꀱꄉꌬꄎ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 73,
+      "original": "ꈀꂷꋋꅉꇬꊿꋍꂷꀉꄉ/ꀉꂿꌋꆀ ꉌꂵꃅꄎ？",
+      "propuesta": "ꈀꄸꋋꅉꇬꊿꋍꂷꀿꃀꑍꂷꇬꈀꄸꌋꆀꐊꄉꂣꄎ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 74,
+      "original": "ꈀꂷ plan ꈀꑌ ‘ꉬ’ ꄷꉙꄎ？",
+      "propuesta": "ꈀꄸꏤꄉꌠꈀꐥ «ꄿ» ꄷꉉꄎ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 75,
+      "original": "ꈀꂷꂓꊂꏬꄉꑴꇬꋍꂷꇬꀀꁧꄎ？",
+      "propuesta": "ꈀꄸꂓꄺꀱꄉꃅꄷꉻꉻꋍꂷꇬꀁꇬꐥꁧꄎ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 76,
+      "original": "ꈀꂷꂴꐯ marriage ꃅꄎ？",
+      "propuesta": "ꈀꄸꇬꂾꃌꒆꃅꄎ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 77,
+      "original": "ꈀꂷ nun ꐛꄎ？",
+      "propuesta": "ꈀꄸꁱꑳꇬꃌꒆꀋꃅꄉꈼꌠꌋꅪꐛꄎ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 78,
+      "original": "ꈀꂷ stripper ꐛꄎ？",
+      "propuesta": "ꈀꄸꃢꈜꁌꄉꀛꐂꌠꊿꐛꄎ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 79,
+      "original": "ꈀꂷꊿꐥꌠꂴꆽꁯꋒꀋꈯꄎ？",
+      "propuesta": "ꈀꄸꊿꈀꐥꂴꆽꀠꅪꄉꐥꄎ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 80,
+      "original": "ꈀꂷ class ꇬꈨꄠꄎ？",
+      "propuesta": "ꈀꄸꌷꅉꇬꏀꄎ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 81,
+      "original": "ꈀꂷꋋꋐꊿꀋꌧꌠꌋꆀꐋꀨꐛꄎ？",
+      "propuesta": "ꈀꄸꀃꂰꉈꏭꈩꀜꄮꊽꌋꆀꐋꀨꐛꄎ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 82,
+      "original": "ꈀꂷꂓꄻꄎ？",
+      "propuesta": "ꈀꄸꂓꅑꄎ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 83,
+      "original": "ꈀꂷ casino ꇬꎆꀕꐛꄎ？",
+      "propuesta": "ꈀꄸꎆꅰꃅꈩꀜꅉꇬꎆꀉꑌꑌꄎ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 84,
+      "original": "ꈀꂷ genital piercing ꃅꄎ？",
+      "propuesta": "ꈀꄸꁜꌋꆀꌠꇭꀧꉻꊿꀋꉜꄎꌠꅉꇬꐬꂿꄎ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 85,
+      "original": "ꈀꂷ condom ꌠ expiry ꑟꄻꄎ？",
+      "propuesta": "ꈀꄸꁜꆭꏣꌠꌬꄎꌠꄮꑟꄻꄎ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 86,
+      "original": "ꈀꂷ secret ꀋꉌꊒꄉꉙꄎ？",
+      "propuesta": "ꈀꄸꅇꂷꉘꌠꀋꉪꄉꉉꄎ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 87,
+      "original": "ꈀꂷꑞꑌꌧꉌꀕ？",
+      "propuesta": "ꈀꄸꑞꑌꅇꑇꄎ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 88,
+      "original": "ꈀꂷꊿꐥꌠꂴꆽ自慰ꃅꄎ？",
+      "propuesta": "ꈀꄸꊿꈀꐥꂴꆽꀋꏭꇇꌌꈬꆹꄻꄎ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 89,
+      "original": "ꈀꂷ自慰ꃅꄐꀉꑌꌠꉬ？",
+      "propuesta": "ꈀꄸꀋꏭꇇꌌꈬꆹꄻꄐꀉꑌꃅ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 90,
+      "original": "ꈀꂷꊿꌋꆀꎛꐯꄎ？",
+      "propuesta": "ꈀꄸꊿꌋꆀꈠꐊꄎ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 91,
+      "original": "ꈀꂷꊿ ꒆꑍ ꎼꄎ？",
+      "propuesta": "ꈀꄸꉻꊿꒆꑍꀋꉪꐛꄎ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 92,
+      "original": "ꈀꂷ partner ꒆꑍ ꎼꄎ？",
+      "propuesta": "ꈀꄸꅽꉂꌠꊿꒆꑍꀋꉪꐛꄎ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 93,
+      "original": "ꈀꂷ bald ꐛꄎ？",
+      "propuesta": "ꈀꄸꀍꑐꀋꐥꌠꐛꄎ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 94,
+      "original": "ꈀꂷꀋꇬꄹꎭꄮꇬꄹꄎ？",
+      "propuesta": "ꈀꄸꒉꀋꒉꄎꌠꄮꒉꄎ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 95,
+      "original": "ꈀꂷꊿꋍꈨꑭꌧꌠꌠꂓ tattoo ꃅꄎ？",
+      "propuesta": "ꈀꄸꆏꊂꋍꆏꄮꌥꌠꊿꂓꌠꌐꇭꀧꇬꁱꄎ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 96,
+      "original": "ꈀꂷ ꃷ ꄻꄉꀋꉬꄷꉙꄎ？",
+      "propuesta": "ꈀꄸꌧꌠꆏꀋꉬꄷꉉꄎ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 97,
+      "original": "ꈀꂷꋋꋐꂴꐯꅐꁧꄎ？",
+      "propuesta": "ꈀꄸꀃꂰꇬꂾꅐꁧꄎ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 98,
+      "original": "ꈀꂷ adopted ꉬꄎ？",
+      "propuesta": "ꈀꄸꉻꊿꌋꆀꀉꑳꂟꌠꉬꄎ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 99,
+      "original": "ꈀꂷ brothel VIP ꉬꄎ？",
+      "propuesta": "ꈀꄸꎆꎭꄉꉻꊿꂣꌠꑳꇬꄹꃥꀋꉬꀋꄿꌠꐛꄎ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 100,
+      "original": "ꈀꂷ control desire ꌧꀕ？",
+      "propuesta": "ꈀꄸꊿꈜꏾꀉꑌ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 101,
+      "original": "ꈀꂷ police ꎹꄎ？",
+      "propuesta": "ꈀꄸꏦꑳꊿꈧꌠꋇꄎ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 102,
+      "original": "ꈀꂷꂴꐯꌺꇖꐥꄎ？",
+      "propuesta": "ꈀꄸꇬꂾꀉꑳꐥꄎ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 103,
+      "original": "ꈀꂷ partner ꏭ faithful ꀋꉬꄎ？",
+      "propuesta": "ꈀꄸꉂꌠꊿꏭꅇꈱꌠꃅꄎ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 104,
+      "original": "ꈀꂷ partner ꌠꎆꇬꄉꐥꄎ？",
+      "propuesta": "ꈀꄸꉂꌠꊿꎆꌌꐥꄎ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 105,
+      "original": "ꈀꂷꎆꀋꐥꀕ？",
+      "propuesta": "ꈀꄸꎭꌺꐛꄎ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 106,
+      "original": "ꈀꂷ ꁬ ꀋꑌꄎꌧꀕ？",
+      "propuesta": "ꈀꄸꊿꁬꏶꌠꈭꅐꌧꀉꑌ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 107,
+      "original": "ꈀꂷ sugar daddy/mommy ꑌꄎ？",
+      "propuesta": "ꈀꄸꎆꀉꑌꐥꌠꊿꌋꆀꉂꄉꎆꑌꄎ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 108,
+      "original": "ꈀꂷ ꉌꂵꃅꄮ submissive ꐥꄎ？",
+      "propuesta": "ꈀꄸꉻꊿꐊꄉꂣꄮꉻꊿꅇꉈꊪꄎ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 109,
+      "original": "ꈀꂷꂴꆽ normal ꐥꄉꇖꌠ fetish ꀉꑌꐥꄎ？",
+      "propuesta": "ꈀꄸꂴꆽꐥꌠꐯꌠꎴꃅꄉꑞꑌꉌꂵꇬꉪꀉꑌꄎ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 110,
+      "original": "ꈀꂷ《鱿鱼游戏》ꇬꐥꄎ？",
+      "propuesta": "ꈀꄸ Squid Game ꇬꃅꅲꄎ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 111,
+      "original": "ꈀꂷ ꁰꒌ ꄻꄮꊿꈁꂷꀋꎆꀕꇬꑌꀋꉌꊒꄎ？",
+      "propuesta": "ꈀꄸꃷꁨꇬꁰꒌꎭꄮꉻꊿꉜꌒꀋꉜꌒꑞꑌꀋꉪꄎ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 112,
+      "original": "ꈀꂷꋋꋐꋋꅉꇁꌠꁈꂷꃅꀉꂿꀉꄉꎛꄎ？",
+      "propuesta": "ꈀꄸꀃꂰꋋꅉꇁꌠꒉꄸꀿꃀꑍꂷꏿꉉꄎ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 113,
+      "original": "ꈀꂷ2ꈨꑭꊁ ꅇꆠ ꄾꄎ？",
+      "propuesta": "ꈀꄸꆏꊂꑍꆏꊁꅇꂷꅇꀱꉉꄎ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 114,
+      "original": "ꈀꂷꆏ ꉜꊰꅉ ꁯꄉꇁꈴꄮꆏꈁꌌꄎ？",
+      "propuesta": "ꈀꄸꆏꅊꁧꒉꅉꇬꐷꄮꆏꇤꀨꄎ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 115,
+      "original": "ꈀꂷ dildo ꀉꑌꀕꌠꐥꄎ？",
+      "propuesta": "ꈀꄸꁜꎴꄻꌠꂣꌠꏦꌤꀉꒉꀉꑌꌠꐥꄎ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 116,
+      "original": "ꈀꂷ nightclub blacklist ꇬꎺꄎ？",
+      "propuesta": "ꈀꄸꌋꎧꅝꀛꐂꌠꑳꇬꃹꄻꀋꎭꌠꐛꄎ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 117,
+      "original": "ꈀꂷꋍꑍ ꉌꂵꃅꄐꀉꑌꌠꉬ？",
+      "propuesta": "ꈀꄸꋍꑍꇬꉻꊿꐊꄉꂣꄐꀉꑌꉬ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 118,
+      "original": "ꈀꂷ pubic ꀍꑐ ꀉꑌꀕ？",
+      "propuesta": "ꈀꄸꇭꀧꉻꊿꀋꉜꄎꌠꅉꇬꑐꀉꑌꐥ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 119,
+      "original": "ꈀꂷꈁꁧꎆꀕ？",
+      "propuesta": "ꈀꄸꁓꅔꉜꌒꀉꑌ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 120,
+      "original": "ꈀꂷꀉꂿꀉꄉꌠꂷꇬꌌꑍꂷꉬꄎ？",
+      "propuesta": "ꈀꄸꀿꃀꑍꂷꄂꆏꄂꃀꑍꂷꉬꄎ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 121,
+      "original": "ꈀꂷ music taste ꀋꎆꀕ？",
+      "propuesta": "ꈀꄸꑵꉙꉂꎺꌠꄸꀉꑌ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 122,
+      "original": "ꈀꂷ sexual function problem ꐥꄎ？",
+      "propuesta": "ꈀꄸꉻꊿꐊꄉꂣꄮꃅꎭꌠꃅꀋꄎꌠꌤꐥꄎ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 123,
+      "original": "ꈀꂷꊿꀋꎆꀕꌠꌋꆀ ꉌꂵꃅꄎ？",
+      "propuesta": "ꈀꄸꊿꃠꌠꌋꆀꐊꄉꂣꄎ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 124,
+      "original": "ꈀꂷ grade ꎆꃅ ꂘꃀ ꌋꆀ ꉌꂵꃅꄎ？",
+      "propuesta": "ꈀꄸꌷꌠꌐꈻꑌꎆꃅꂘꌋꌋꆀꐊꄉꂣꄎ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 125,
+      "original": "ꈀꂷ unplanned pregnancy ꐛꈍꄮꊿꈁꂷꄻꄎ？",
+      "propuesta": "ꈀꄸꀋꉪꄉꌺꑌꄎ，ꀋꉬꆏꉻꊿꌺꑌꄻꄎ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 126,
+      "original": "ꈀꂷꅽꀋꄿ reality show ꐥꄎ？",
+      "propuesta": "ꈀꄸꅽꀋꏭꒌꉜꏸꇬꊿꐥꌠꌤꉜꄎꌠꅇꂷꄻꄎ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 127,
+      "original": "ꈀꂷꂴꐯ partner ꌋꆀ break up ꉙꄎ？",
+      "propuesta": "ꈀꄸꇬꂾꉂꌠꊿꌋꆀꐊꄉꎼꄎ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 128,
+      "original": "ꈀꂷꋋꋐꇁꈴꄉꅲꄎ？",
+      "propuesta": "ꈀꄸꀃꂰꐷꄉꌬꄎ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 129,
+      "original": "ꈀꂷ Viagra ꋩꄎ？",
+      "propuesta": "ꈀꄸ Viagra ꋠꄎ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 130,
+      "original": "ꈀꂷ farm ꇬꌤꃅꄎ？",
+      "propuesta": "ꈀꄸꆫꃅꂿꏿꃅꄎ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 131,
+      "original": "ꈀꂷ nightclub ꁧꄉꑌ ꀛꐂ ꀋꃅꄎ？",
+      "propuesta": "ꈀꄸꌋꎧꅝꀛꐂꌠꑳꇬꁧꄉꀛꐂꀋꃅꄎ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 132,
+      "original": "ꈀꂷ porno ꂿꄐꀉꑌꌠꉬ？",
+      "propuesta": "ꈀꄸꉻꊿꂣꌠꄆꑳꉜꄐꀉꑌꉬ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 133,
+      "original": "ꈀꂷ ex ꌋꆀꈁꄿꐯꇯꐥꄎ？",
+      "propuesta": "ꈀꄸꉻꉂꌠꊿꌋꆀꐊꄉꉂꊂꄎ？"
     }
   ],
   "siguiente": [
     "ios",
-    "quienMasProbableFrases",
-    70
+    "preferencias",
+    0
   ]
 }
 <!-- AUDIT-END -->
