@@ -124,7 +124,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          599
+          720
         ]
       ]
     },
@@ -3014,12 +3014,159 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 596,
       "original": "Ποτέ δεν έχω μετανιώσει με ποιον έχασα την παρθενιά μου.",
       "propuesta": "Ποτέ δεν έχω μετανιώσει για το άτομο με το οποίο έχασα την παρθενιά μου."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "yoNuncaFrases",
+      "indice": 603,
+      "original": "Ποτέ δεν έχω φιλήσει τον/την καλύτερό/ή μου φίλο/η.",
+      "propuesta": "Ποτέ δεν έχω φιλήσει τον κολλητό ή την κολλητή μου."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "yoNuncaFrases",
+      "indice": 605,
+      "original": "Ποτέ δεν έχω πέσει με ποδήλατο.",
+      "propuesta": "Ποτέ δεν έχω πέσει από ποδήλατο."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "yoNuncaFrases",
+      "indice": 608,
+      "original": "Ποτέ δεν έχω κάνει πίπα σε πάνω από δύο πέη την ίδια βραδιά.",
+      "propuesta": "Ποτέ δεν έχω κάνει πίπα σε πάνω από δύο άτομα την ίδια βραδιά."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "yoNuncaFrases",
+      "indice": 609,
+      "original": "Ποτέ δεν έχω γλείψει πάνω από ένα αιδοίο την ίδια βραδιά.",
+      "propuesta": "Ποτέ δεν έχω κάνει στοματικό σε πάνω από ένα αιδοίο την ίδια βραδιά."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "yoNuncaFrases",
+      "indice": 616,
+      "original": "Ποτέ δεν έχω κοπεί κάνοντας αποτρίχωση στα απόκρυφά μου.",
+      "propuesta": "Ποτέ δεν έχω κοπεί ενώ αποτρίχωνα τα γεννητικά μου όργανα."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "yoNuncaFrases",
+      "indice": 619,
+      "original": "Ποτέ δεν έχω καταλάβει την ώρα του σεξ ότι κάποιος με κοιτάζει — η γάτα μετράει.",
+      "propuesta": "Ποτέ δεν έχω καταλάβει την ώρα του σεξ ότι κάποιος με κοιτάζει (η γάτα μετράει)."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "yoNuncaFrases",
+      "indice": 628,
+      "original": "Ποτέ δεν έχω υπάρξει ερωτευμένος/η με πάνω από ένα άτομο ταυτόχρονα.",
+      "propuesta": "Ποτέ δεν έχω ερωτευτεί πάνω από ένα άτομο ταυτόχρονα."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "yoNuncaFrases",
+      "indice": 630,
+      "original": "Ποτέ δεν έχω μπερδέψει — ούτε μου έχουν μπερδέψει — την τρύπα.",
+      "propuesta": "Ποτέ δεν έχω μπερδέψει την τρύπα (ούτε την έχουν μπερδέψει άλλοι μαζί μου)."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "yoNuncaFrases",
+      "indice": 635,
+      "original": "Ποτέ δεν έχω κάνει «μια γρήγορη μαλακία και ύπνο».",
+      "propuesta": "Ποτέ δεν έχω κάνει «μια μαλακία και κατευθείαν για ύπνο»."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "yoNuncaFrases",
+      "indice": 641,
+      "original": "Ποτέ δεν έχω φασωθεί με άτομο που είχαμε πάνω από 10 χρόνια διαφορά.",
+      "propuesta": "Ποτέ δεν έχω φασωθεί με άτομο με το οποίο έχουμε πάνω από 10 χρόνια διαφορά ηλικίας."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "yoNuncaFrases",
+      "indice": 642,
+      "original": "Ποτέ δεν έχω φασωθεί με άτομο που είχαμε πάνω από 5 χρόνια διαφορά.",
+      "propuesta": "Ποτέ δεν έχω φασωθεί με άτομο με το οποίο έχουμε πάνω από 5 χρόνια διαφορά ηλικίας."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "yoNuncaFrases",
+      "indice": 650,
+      "original": "Ποτέ δεν έχω φασωθεί με κάποιον και το μετάνιωσα αμέσως.",
+      "propuesta": "Ποτέ δεν έχω φασωθεί με κάποιον και αμέσως μετά μετανιώσει."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "yoNuncaFrases",
+      "indice": 654,
+      "original": "Ποτέ δεν έχω φασωθεί με το ίδιο άτομο που είχε φασωθεί φίλος μου.",
+      "propuesta": "Ποτέ δεν έχω φασωθεί με άτομο με το οποίο έχει φασωθεί και ένας φίλος μου."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "yoNuncaFrases",
+      "indice": 655,
+      "original": "Ποτέ δεν έχω φασωθεί με τον/την καλύτερό/ή μου φίλο/η.",
+      "propuesta": "Ποτέ δεν έχω φασωθεί με τον κολλητό ή την κολλητή μου."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "yoNuncaFrases",
+      "indice": 659,
+      "original": "Ποτέ δεν έχω σκουπίσει τόσο δυνατά τον κώλο μου ώστε να σκιστεί το χαρτί και να ακουμπήσει το δάχτυλό μου τον πρωκτό.",
+      "propuesta": "Ποτέ δεν έχω σκουπίσει τόσο δυνατά τον κώλο μου ώστε να σκιστεί το χαρτί και το δάχτυλό μου να ακουμπήσει τον πρωκτό μου."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "yoNuncaFrases",
+      "indice": 675,
+      "original": "Ποτέ δεν έχω αυνανιστεί σκεπτόμενος κάποιον από εδώ.",
+      "propuesta": "Ποτέ δεν έχω αυνανιστεί σκεπτόμενος ή σκεπτόμενη κάποιον από εδώ."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "yoNuncaFrases",
+      "indice": 677,
+      "original": "Ποτέ δεν έχω αυνανιστεί και μετά δεν έπλυνα τα χέρια μου.",
+      "propuesta": "Ποτέ δεν έχω αυνανιστεί χωρίς να πλύνω μετά τα χέρια μου."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "yoNuncaFrases",
+      "indice": 691,
+      "original": "Ποτέ δεν έχω αγχωθεί για το πόσα likes πήρα στα social.",
+      "propuesta": "Ποτέ δεν έχω αγχωθεί για τα λάικ που πήρα σε ένα κοινωνικό δίκτυο."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "yoNuncaFrases",
+      "indice": 703,
+      "original": "Ποτέ δεν με έχει τραβήξει φίλος ή φίλη του/της συντρόφου μου.",
+      "propuesta": "Ποτέ δεν έχω νιώσει έλξη για φίλο ή φίλη του ή της συντρόφου μου."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "yoNuncaFrases",
+      "indice": 713,
+      "original": "Ποτέ δεν έχω κλάσει και μετά το φόρτωσα σε άλλον.",
+      "propuesta": "Ποτέ δεν έχω κλάσει και μετά ρίξει το φταίξιμο σε άλλον."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "yoNuncaFrases",
+      "indice": 720,
+      "original": "Ποτέ δεν χρησιμοποιώ τα social για να κάνω επίδειξη με τα ταξίδια μου.",
+      "propuesta": "Ποτέ δεν χρησιμοποιώ τα κοινωνικά δίκτυα για να κάνω επίδειξη με τα ταξίδια μου."
     }
   ],
   "siguiente": [
     "ios",
-    "yoNuncaFrases",
-    600
+    "impostorComunes",
+    0
   ]
 }
 <!-- AUDIT-END -->
