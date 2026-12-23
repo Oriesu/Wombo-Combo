@@ -3368,3 +3368,8 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 
 - Buscar `tegenover`, `möglichst`, `zodra`, `sobald`, `gymbros`, `staring contest`, `phone sex`, `whitey`, `threesome kiss`, `Sorry not sorry`, `Smokers drink`, `Single people drink`, y frases enteras copiadas de otra lengua. Detectar asimismo combinaciones mecánicas de sufijos posesivos/demostrativos (`-iw`, `-ik`, `-nneɣ`, `-nnwen`, `-is`, `-nsen`, `-agi`, `-inna`) en Impostor; no constituyen conceptos distintos.
 - En contacto con francés, comprobar los giros `le plus`, `récemment`, `faux compte`, `pire expérience`, `double menton`, `position sexuelle`, `numéro inconnu`, `en ralenti`, `en direct` y `gorgée(s)` en contexto. No prohibir préstamos asentados ni sustituir marcas accesibles arbitrariamente.
+
+## Interferencia de inglés detectada en jinghpaw (`kac`)
+
+- Buscar combinaciones de palabras inglesas con auxiliares locales (`guess galaw`, `flirt galaw`, `kick out hkrum`, `hookup yu`, `hold galaw`, `reject galaw`, `turn-on shangun`, `n try yu`, `n play yu`, `drink sip`, `fake account`, `wrong person`, `whitey`, `gymbro`, `performance review`). Distinguir términos técnicos reconocibles y nombres comerciales disponibles de traducciones incompletas.
+- En Impostor, detectar las plantillas `ndai/dai` y `kaba/kaji`, `nnan/dingsa`, `hkyeng/hpraw`, `chyang/tsit` aplicadas repetidamente a un mismo sustantivo. No confundir unicidad gráfica con conceptos distintos.
