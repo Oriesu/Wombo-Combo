@@ -78,13 +78,554 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     "non_ios/game_data_en_world.json": "35ac90ff82b0203beaaf5e403ca6b6bba2249d2b"
   },
   "revisado": {
-    "ios": {},
+    "ios": {
+      "frikiQuestions": [
+        [
+          0,
+          21
+        ]
+      ],
+      "challenges123": [
+        [
+          0,
+          413
+        ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          133
+        ]
+      ],
+      "preferencias": [
+        [
+          0,
+          145
+        ]
+      ],
+      "verdades": [
+        [
+          0,
+          179
+        ]
+      ],
+      "retos": [
+        [
+          0,
+          251
+        ]
+      ],
+      "equipos": [
+        [
+          0,
+          113
+        ]
+      ]
+    },
     "non_ios": {}
   },
-  "cambios": [],
+  "cambios": [
+    {
+      "ruta": "ios/game_data_en_UK_IE.json",
+      "lista": "frikiQuestions",
+      "indice": 8,
+      "original": "Take turns naming famous SpongeBob SquarePants quotes",
+      "propuesta": "Take turns naming famous quotes from SpongeBob SquarePants"
+    },
+    {
+      "ruta": "ios/game_data_en_UK_IE.json",
+      "lista": "challenges123",
+      "indice": 0,
+      "original": "Remember the questions, sentences or challenges from the last 3 turns",
+      "propuesta": "Recall the questions, statements or challenges from the last 3 turns"
+    },
+    {
+      "ruta": "ios/game_data_en_UK_IE.json",
+      "lista": "challenges123",
+      "indice": 24,
+      "original": "Name 3 things you hated as a child but love now",
+      "propuesta": "Name 3 things that disgusted you as a child but you love now"
+    },
+    {
+      "ruta": "ios/game_data_en_UK_IE.json",
+      "lista": "challenges123",
+      "indice": 38,
+      "original": "Name 3 things you would give to someone you are dating",
+      "propuesta": "Name 3 things you'd give someone you've been seeing"
+    },
+    {
+      "ruta": "ios/game_data_en_UK_IE.json",
+      "lista": "challenges123",
+      "indice": 84,
+      "original": "Name 3 ways to make last night's hookup leave your place",
+      "propuesta": "Name 3 ways to get last night's date to leave your place"
+    },
+    {
+      "ruta": "ios/game_data_en_UK_IE.json",
+      "lista": "challenges123",
+      "indice": 97,
+      "original": "Name 3 things a bartender might say while serving a beer",
+      "propuesta": "Name 3 typical pick-up lines a player would use"
+    },
+    {
+      "ruta": "ios/game_data_en_UK_IE.json",
+      "lista": "challenges123",
+      "indice": 98,
+      "original": "Name 3 sentences that would make you as happy as hearing 'It’s on the house'",
+      "propuesta": "Name 3 things that would make you as happy as hearing 'It's all paid for'"
+    },
+    {
+      "ruta": "ios/game_data_en_UK_IE.json",
+      "lista": "challenges123",
+      "indice": 105,
+      "original": "Name 3 places where you are going to put your private parts tonight",
+      "propuesta": "Name 3 places you're going to put your dick tonight"
+    },
+    {
+      "ruta": "ios/game_data_en_UK_IE.json",
+      "lista": "challenges123",
+      "indice": 115,
+      "original": "Name 3 moments when you let your date pay",
+      "propuesta": "Name 3 times when you let your date pay"
+    },
+    {
+      "ruta": "ios/game_data_en_UK_IE.json",
+      "lista": "challenges123",
+      "indice": 128,
+      "original": "Name 3 reasons to have haemorrhoids",
+      "propuesta": "Name 3 reasons you might get haemorrhoids"
+    },
+    {
+      "ruta": "ios/game_data_en_UK_IE.json",
+      "lista": "challenges123",
+      "indice": 143,
+      "original": "Name 3 reasons to go to church wearing a thong",
+      "propuesta": "Name 3 reasons to go to church wearing a G-string"
+    },
+    {
+      "ruta": "ios/game_data_en_UK_IE.json",
+      "lista": "challenges123",
+      "indice": 146,
+      "original": "Name 3 reasons to delete photos of you and your ex",
+      "propuesta": "Name 3 reasons not to delete photos of you and your ex"
+    },
+    {
+      "ruta": "ios/game_data_en_UK_IE.json",
+      "lista": "challenges123",
+      "indice": 151,
+      "original": "Name 3 reasons to take a temporary job selling bracelets on the beach",
+      "propuesta": "Name 3 reasons to take a temporary job selling bracelets at the seaside"
+    },
+    {
+      "ruta": "ios/game_data_en_UK_IE.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "Name 3 reasons to start playing for the other team",
+      "propuesta": "Name 3 reasons you'd date someone of your own gender"
+    },
+    {
+      "ruta": "ios/game_data_en_UK_IE.json",
+      "lista": "challenges123",
+      "indice": 208,
+      "original": "Give 3 reasons to meet your friend's ex",
+      "propuesta": "Give 3 reasons to meet up with your friend's ex"
+    },
+    {
+      "ruta": "ios/game_data_en_UK_IE.json",
+      "lista": "challenges123",
+      "indice": 225,
+      "original": "Give 3 reasons to sleep with both the father and the son, but not the Holy Spirit",
+      "propuesta": "Give 3 reasons to sleep with both the father and the son"
+    },
+    {
+      "ruta": "ios/game_data_en_UK_IE.json",
+      "lista": "challenges123",
+      "indice": 234,
+      "original": "Name 3 things more real than the love on a reality dating show",
+      "propuesta": "Name 3 things more real than the fake boobs on Love Island"
+    },
+    {
+      "ruta": "ios/game_data_en_UK_IE.json",
+      "lista": "challenges123",
+      "indice": 260,
+      "original": "Name 3 things your grandmother always says",
+      "propuesta": "Name 3 phrases your grandmother always says"
+    },
+    {
+      "ruta": "ios/game_data_en_UK_IE.json",
+      "lista": "challenges123",
+      "indice": 270,
+      "original": "Name 3 moments when you squeeze your arse",
+      "propuesta": "Name 3 moments when you clench your arse cheeks"
+    },
+    {
+      "ruta": "ios/game_data_en_UK_IE.json",
+      "lista": "challenges123",
+      "indice": 295,
+      "original": "List the 3 biggest things you have ever put in your mouth",
+      "propuesta": "List the 3 biggest things you've ever eaten"
+    },
+    {
+      "ruta": "ios/game_data_en_UK_IE.json",
+      "lista": "challenges123",
+      "indice": 319,
+      "original": "Name 3 places where you can get wet",
+      "propuesta": "Name 3 places where you could get your dick wet"
+    },
+    {
+      "ruta": "ios/game_data_en_UK_IE.json",
+      "lista": "challenges123",
+      "indice": 371,
+      "original": "Name 3 reasons why you would be willing to catch Covid-19",
+      "propuesta": "Name 3 reasons you'd be willing to catch COVID-19"
+    },
+    {
+      "ruta": "ios/game_data_en_UK_IE.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 3,
+      "original": "Who are you least likely to include in a pretend robbery?",
+      "propuesta": "Who's least likely to be included in your imaginary robbery?"
+    },
+    {
+      "ruta": "ios/game_data_en_UK_IE.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 9,
+      "original": "Who is most likely to end up on Love Island?",
+      "propuesta": "Who is most likely to end up on Big Brother?"
+    },
+    {
+      "ruta": "ios/game_data_en_UK_IE.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 20,
+      "original": "Who is most likely to say 'I am not racist, but...' ?",
+      "propuesta": "Who is most likely to say 'I'm not racist, but...'?"
+    },
+    {
+      "ruta": "ios/game_data_en_UK_IE.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 23,
+      "original": "Who is most likely to still be hot at 70?",
+      "propuesta": "Who is most likely to be the hottest at 70?"
+    },
+    {
+      "ruta": "ios/game_data_en_UK_IE.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 61,
+      "original": "Who is most likely to last no time in bed?",
+      "propuesta": "Who is most likely to last no time at all in bed?"
+    },
+    {
+      "ruta": "ios/game_data_en_UK_IE.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 67,
+      "original": "Who is most likely to lose their virginity the latest?",
+      "propuesta": "Who is most likely to lose their virginity last?"
+    },
+    {
+      "ruta": "ios/game_data_en_UK_IE.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 109,
+      "original": "Who is most likely to secretly be a total pervert?",
+      "propuesta": "Who's most likely to secretly be obsessive about everything?"
+    },
+    {
+      "ruta": "ios/game_data_en_UK_IE.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 111,
+      "original": "Who is most likely to post a photo without caring whether everyone else looks terrible?",
+      "propuesta": "Who is most likely to post a photo on social media without caring whether everyone else looks good?"
+    },
+    {
+      "ruta": "ios/game_data_en_UK_IE.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 114,
+      "original": "Who is most likely to help you while you hug the toilet?",
+      "propuesta": "Who is most likely to help you while you're hugging the toilet?"
+    },
+    {
+      "ruta": "ios/game_data_en_UK_IE.json",
+      "lista": "preferencias",
+      "indice": 4,
+      "original": "Only be able to walk while slipping around or only crawl?",
+      "propuesta": "Only be able to walk by slipping and sliding or only be able to crawl?"
+    },
+    {
+      "ruta": "ios/game_data_en_UK_IE.json",
+      "lista": "preferencias",
+      "indice": 13,
+      "original": "Wake up in the boot of a car with no idea how you got there or open your own boot and find someone sleeping inside?",
+      "propuesta": "Wake up in the boot of a car with no idea how you got there or open the boot of your own car and find someone sleeping inside?"
+    },
+    {
+      "ruta": "ios/game_data_en_UK_IE.json",
+      "lista": "preferencias",
+      "indice": 20,
+      "original": "Win 50 grand or have your best mate win a million?",
+      "propuesta": "Win £50,000/€50,000 or have your best mate win £1 million/€1 million?"
+    },
+    {
+      "ruta": "ios/game_data_en_UK_IE.json",
+      "lista": "preferencias",
+      "indice": 52,
+      "original": "Step on a syringe on top of a pile of crack or spend a week in an abandoned occupied building?",
+      "propuesta": "Step on a syringe on top of a pile of crack or spend a week in a squat?"
+    },
+    {
+      "ruta": "ios/game_data_en_UK_IE.json",
+      "lista": "preferencias",
+      "indice": 59,
+      "original": "Every time your national team scores, the nearest person hits you hard, or live in a world where its biggest rival beats it in the World Cup final?",
+      "propuesta": "Get slapped hard by the nearest person every time your national football team scores, or live in a world where their biggest rival beats them in the World Cup final?"
+    },
+    {
+      "ruta": "ios/game_data_en_UK_IE.json",
+      "lista": "preferencias",
+      "indice": 98,
+      "original": "Be the servant of a kind millionaire or be the partner of a complete asshole?",
+      "propuesta": "Be the slave of a kind millionaire or be the partner of a complete arsehole?"
+    },
+    {
+      "ruta": "ios/game_data_en_UK_IE.json",
+      "lista": "preferencias",
+      "indice": 108,
+      "original": "Be a happy homeless person in New York or be Hitler two years before his suicide?",
+      "propuesta": "Be a happy homeless person in a major city or be Hitler two years before his suicide?"
+    },
+    {
+      "ruta": "ios/game_data_en_UK_IE.json",
+      "lista": "preferencias",
+      "indice": 124,
+      "original": "Fold 10 fitted sheets every day or eat 10 very dry crackers for breakfast without drinking anything?",
+      "propuesta": "Fold 10 fitted sheets every day or eat 10 dry shortbread biscuits for breakfast without drinking anything?"
+    },
+    {
+      "ruta": "ios/game_data_en_UK_IE.json",
+      "lista": "preferencias",
+      "indice": 129,
+      "original": "Have a giant beetle orbit you like the Moon all the time or pull your house keys out of a horse's anus every time you want to go out?",
+      "propuesta": "Have a bumblebee orbit you like the Moon all the time or pull your house keys out of a horse's anus every time you want to go out?"
+    },
+    {
+      "ruta": "ios/game_data_en_UK_IE.json",
+      "lista": "verdades",
+      "indice": 11,
+      "original": "Have you ever hooked up with several people in the same night?",
+      "propuesta": "Have you ever made out with several people in the same night?"
+    },
+    {
+      "ruta": "ios/game_data_en_UK_IE.json",
+      "lista": "verdades",
+      "indice": 18,
+      "original": "How many people have you hooked up with?",
+      "propuesta": "How many people have you made out with?"
+    },
+    {
+      "ruta": "ios/game_data_en_UK_IE.json",
+      "lista": "verdades",
+      "indice": 31,
+      "original": "What is the worst thing you did as a child?",
+      "propuesta": "What's the naughtiest thing you did as a child?"
+    },
+    {
+      "ruta": "ios/game_data_en_UK_IE.json",
+      "lista": "verdades",
+      "indice": 67,
+      "original": "You are in danger and call 2 players: who answers immediately and who replies a week later?",
+      "propuesta": "You're in danger and call 2 players: who picks up straight away and who gets back to you a week later?"
+    },
+    {
+      "ruta": "ios/game_data_en_UK_IE.json",
+      "lista": "verdades",
+      "indice": 101,
+      "original": "How old were you when you had your first kiss?",
+      "propuesta": "At what age did you have your first kiss?"
+    },
+    {
+      "ruta": "ios/game_data_en_UK_IE.json",
+      "lista": "verdades",
+      "indice": 117,
+      "original": "What would you do if you accidentally sent a nude to your class or work group and could not delete it?",
+      "propuesta": "What would you do if you accidentally sent a nude to your class or work group chat and couldn't delete it?"
+    },
+    {
+      "ruta": "ios/game_data_en_UK_IE.json",
+      "lista": "verdades",
+      "indice": 122,
+      "original": "What would you do if someone threatened to reveal your biggest secret unless you paid them ten grand?",
+      "propuesta": "What would you do if someone threatened to reveal your biggest secret unless you paid them £10,000/€10,000?"
+    },
+    {
+      "ruta": "ios/game_data_en_UK_IE.json",
+      "lista": "verdades",
+      "indice": 126,
+      "original": "What would you do if someone offered you five grand to perform a striptease in front of 100 people?",
+      "propuesta": "What would you do if someone offered you £5,000/€5,000 to perform a striptease in front of 100 people?"
+    },
+    {
+      "ruta": "ios/game_data_en_UK_IE.json",
+      "lista": "verdades",
+      "indice": 152,
+      "original": "If you were stuck on an island for 3 days, which player would you take with you?",
+      "propuesta": "If you were stranded on an island for 3 days, which player would you take with you?"
+    },
+    {
+      "ruta": "ios/game_data_en_UK_IE.json",
+      "lista": "verdades",
+      "indice": 161,
+      "original": "If you got £1/€1 for every person you have hooked up with, what could you buy right now?",
+      "propuesta": "If you got £1/€1 for every person you've made out with, what could you buy right now?"
+    },
+    {
+      "ruta": "ios/game_data_en_UK_IE.json",
+      "lista": "verdades",
+      "indice": 163,
+      "original": "Would you eat a cockroach for £300/€300? What is the lowest price you would accept?",
+      "propuesta": "Would you eat a cockroach for £300/€300? How much would it take?"
+    },
+    {
+      "ruta": "ios/game_data_en_UK_IE.json",
+      "lista": "verdades",
+      "indice": 174,
+      "original": "Would you tattoo ----'s face on yourself for 50 grand?",
+      "propuesta": "Would you tattoo ----'s face on yourself for £50,000/€50,000?"
+    },
+    {
+      "ruta": "ios/game_data_en_UK_IE.json",
+      "lista": "retos",
+      "indice": 8,
+      "original": "Guess 5 things inside a bag or backpack chosen by the other players. One light tap on the back of your head for every wrong guess",
+      "propuesta": "Guess 5 things inside a bag or backpack chosen by the other players. Get a slap on the back of your head for every wrong guess"
+    },
+    {
+      "ruta": "ios/game_data_en_UK_IE.json",
+      "lista": "retos",
+      "indice": 9,
+      "original": "Guess the color of every player's underwear. They must show you so you can check",
+      "propuesta": "Guess the colour of every player's underwear. They must show you so you can check"
+    },
+    {
+      "ruta": "ios/game_data_en_UK_IE.json",
+      "lista": "retos",
+      "indice": 30,
+      "original": "Every other player gives you one slap on any body part they choose or does a squat for each player",
+      "propuesta": "Every other player gives you one slap on a body part of their choice, or you do one squat per other player."
+    },
+    {
+      "ruta": "ios/game_data_en_UK_IE.json",
+      "lista": "retos",
+      "indice": 33,
+      "original": "Sing the chorus of a song. If the others do not recognize it, stay standing for 2 rounds",
+      "propuesta": "Sing the chorus of a song. If the others don't recognise it, stay standing for 2 rounds"
+    },
+    {
+      "ruta": "ios/game_data_en_UK_IE.json",
+      "lista": "retos",
+      "indice": 42,
+      "original": "Whenever a girl wants to go to the toilet, carry her there and back on your back",
+      "propuesta": "Whenever a girl wants to go to the toilet, give her a piggyback ride there and back"
+    },
+    {
+      "ruta": "ios/game_data_en_UK_IE.json",
+      "lista": "retos",
+      "indice": 92,
+      "original": "For the next 2 rounds, move in slow motion",
+      "propuesta": "For the next 2 rounds, act in slow motion"
+    },
+    {
+      "ruta": "ios/game_data_en_UK_IE.json",
+      "lista": "retos",
+      "indice": 93,
+      "original": "For one round, you and ---- must stay hugging",
+      "propuesta": "For one round, you and ---- must stay in each other's arms"
+    },
+    {
+      "ruta": "ios/game_data_en_UK_IE.json",
+      "lista": "retos",
+      "indice": 106,
+      "original": "The group chooses who you must DM 'Want to meet?'",
+      "propuesta": "The group chooses who you must DM 'Want to catch up?'"
+    },
+    {
+      "ruta": "ios/game_data_en_UK_IE.json",
+      "lista": "retos",
+      "indice": 121,
+      "original": "Send a message proposing sex to the third person in your WhatsApp list",
+      "propuesta": "Send a message proposing sex to the third person in your WhatsApp chat list"
+    },
+    {
+      "ruta": "ios/game_data_en_UK_IE.json",
+      "lista": "retos",
+      "indice": 167,
+      "original": "Act out a scene from a movie. The others must guess which one",
+      "propuesta": "Act out a scene from a film. The others must guess which one"
+    },
+    {
+      "ruta": "ios/game_data_en_UK_IE.json",
+      "lista": "retos",
+      "indice": 168,
+      "original": "Act out a famous movie. The first person to guess it chooses the next movie",
+      "propuesta": "Act out a famous film. The first person to guess it chooses the next film"
+    },
+    {
+      "ruta": "ios/game_data_en_UK_IE.json",
+      "lista": "retos",
+      "indice": 186,
+      "original": "Call the first contact whose name starts with M, except Mom, and sing 'Happy Birthday'. If you do it, choose someone to sing another song",
+      "propuesta": "Call the first contact whose name starts with M (Mum doesn't count) and sing 'Happy Birthday'. If you do it, choose someone to sing another song"
+    },
+    {
+      "ruta": "ios/game_data_en_UK_IE.json",
+      "lista": "retos",
+      "indice": 191,
+      "original": "Look ---- in the eyes and take turns saying your best rapper lines. The first to laugh or get stuck loses",
+      "propuesta": "Look ---- in the eyes and take turns quoting your best rap lyrics. The first to laugh or get stuck loses"
+    },
+    {
+      "ruta": "ios/game_data_en_UK_IE.json",
+      "lista": "retos",
+      "indice": 193,
+      "original": "Show the last 3 photos in your gallery",
+      "propuesta": "Let the other players see the last 3 photos in your phone's gallery"
+    },
+    {
+      "ruta": "ios/game_data_en_UK_IE.json",
+      "lista": "retos",
+      "indice": 204,
+      "original": "Stick your butt out for 30 seconds while the group votes on whether you have a great butt",
+      "propuesta": "Stick your arse out for 30 seconds while the group votes on whether you have a great arse"
+    },
+    {
+      "ruta": "ios/game_data_en_UK_IE.json",
+      "lista": "retos",
+      "indice": 237,
+      "original": "End every sentence with 'bro' for one round",
+      "propuesta": "End every sentence with 'mate' for one round"
+    },
+    {
+      "ruta": "ios/game_data_en_UK_IE.json",
+      "lista": "retos",
+      "indice": 251,
+      "original": "Suck it: do #### burpees",
+      "propuesta": "Suck it up: do #### burpees"
+    },
+    {
+      "ruta": "ios/game_data_en_UK_IE.json",
+      "lista": "equipos",
+      "indice": 49,
+      "original": "Each team chooses the player with the best thighs. They compete to do the most squats in 20 seconds.",
+      "propuesta": "Each team chooses the player with the best thighs. The representative who does the most squats in 20 seconds wins."
+    },
+    {
+      "ruta": "ios/game_data_en_UK_IE.json",
+      "lista": "equipos",
+      "indice": 107,
+      "original": "Who has the earliest alarm tomorrow morning? Their team loses the round.",
+      "propuesta": "Who has the earliest alarm set for tomorrow morning? Their team loses the round."
+    }
+  ],
   "siguiente": [
     "ios",
-    "frikiQuestions",
+    "yoNuncaFrases",
     0
   ]
 }
