@@ -89,13 +89,175 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     "ios/game_data_en_world.json": "bb566390b17bfa36ef9209cd6749656d570ad802"
   },
   "revisado": {
-    "ios": {},
+    "ios": {
+      "frikiQuestions": [
+        [
+          0,
+          21
+        ]
+      ]
+    },
     "non_ios": {}
   },
-  "cambios": [],
+  "cambios": [
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "frikiQuestions",
+      "indice": 0,
+      "original": "ꈊꊁꐯꇯ anime ꂓꉙ",
+      "propuesta": "ꋴꑌꁮꃅꏝꀪꑴꁱꄆꑳꂓꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "frikiQuestions",
+      "indice": 1,
+      "original": "ꉪꊇꐯꇯꀒꁨꇩꏤꇬꉎꇓꈓꀉꒉꂶꌠꉉ",
+      "propuesta": "ꋴꑌꁮꃅꉩꍏꃅꄷꈧꌠꇓꀋꉬꀋꄿꌠꂓꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "frikiQuestions",
+      "indice": 2,
+      "original": "ꈊꊁꐯꇯꌧꇐꌋꆀꉌꅉꇬꊬꌦꌠꃅꋩꅉꂓꉙ",
+      "propuesta": "ꋴꑌꁮꃅꃅꄷꂱꑱꌠꋚꑌꂓꅑꌠꂓꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "frikiQuestions",
+      "indice": 3,
+      "original": "ꈊꊁꐯꇯꊿꀋꂿꑘꅉꈭꐨꌠꂓꉙ",
+      "propuesta": "ꋴꑌꁮꃅꃅꄷꋍꂷꀋꎪꄉꏦꃤꃅꌠꊥꃀꂓꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "frikiQuestions",
+      "indice": 4,
+      "original": "ꈊꊁꐯꇯꎧꉆꄉꃅꄉꎧꊁꉌꌒꀋꐥꌠꑌꑞꑵꐥꌠꉙ",
+      "propuesta": "ꋴꑌꁮꃅꎧꑱꌠꌋꆀꎧꀽꌠꒉꄸꑞꐥꌠꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "frikiQuestions",
+      "indice": 5,
+      "original": "ꈊꊁꐯꇯꃅꆳꁻꅇꐯꇯꉙ",
+      "propuesta": "ꋴꑌꁮꃅꊵꑵꃼꄎꌠꅇꂷꂓꅑꌠꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "frikiQuestions",
+      "indice": 6,
+      "original": "ꈊꊁꐯꇯꃆꃀꋋꈨꂓꉙ",
+      "propuesta": "ꋴꑌꁮꃅꉌꊭꑵꂓꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "frikiQuestions",
+      "indice": 7,
+      "original": "ꈊꊁꐯꇯꋋꑍꑌꇬꇉꀋꁧꌠꁈꂷꉙ",
+      "propuesta": "ꋴꑌꁮꃅꌋꈊꃀꁧꈩꀜꀋꁧꌠꎳꅉꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "frikiQuestions",
+      "indice": 8,
+      "original": "ꈊꊁꐯꇯ SpongeBob SquarePants ꅇꐯꇯꉙ",
+      "propuesta": "ꋴꑌꁮꃅ SpongeBob SquarePants ꄆꑳꇬꅇꂷꂓꅑꌠꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "frikiQuestions",
+      "indice": 9,
+      "original": "ꈊꊁꐯꇯꄇꐟꈭꁧꏦꈜꊿꂓꉙ",
+      "propuesta": "ꋴꑌꁮꃅꃅꄷꂱꑱꌠꐋꅥꂓꅑꌠꊿꂓꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "frikiQuestions",
+      "indice": 10,
+      "original": "ꈊꊁꐯꇯꉙꑟꅉꀕꂓꉙ",
+      "propuesta": "ꋴꑌꁮꃅꑵꉙꏦꌤꑵꂓꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "frikiQuestions",
+      "indice": 11,
+      "original": "ꈊꊁꐯꇯꌩꏪꋍꈭꂓꉙ",
+      "propuesta": "ꋴꑌꁮꃅꍌꊪꁧꇬꈩꀜꌠꂓꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "frikiQuestions",
+      "indice": 12,
+      "original": "ꈊꊁꐯꇯꆈꌠꌧꃪꅉꀕꇬꄉꏦꈜꄎꌠꋍꑵꂓꉙ",
+      "propuesta": "ꋴꑌꁮꃅꎧꑵꂓꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "frikiQuestions",
+      "indice": 13,
+      "original": "ꈊꊁꐯꇯꇖꀕꇬꄉꄿꄎꌠꀋꂿꂓꉙ",
+      "propuesta": "ꋴꑌꁮꃅꀀꈤꇬꌬꎭꌠꊵꑵꂓꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "frikiQuestions",
+      "indice": 14,
+      "original": "ꈊꊁꐯꇯꅉꀕꃅꆏꈨꅉꇬꊬꌦꌠꉙꋋꈨꂓꉙ",
+      "propuesta": "ꋴꑌꁮꃅꆆꂰꍏꃅꄷꂓꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "frikiQuestions",
+      "indice": 15,
+      "original": "ꈊꊁꐯꇯꀃꑍꂓꀃꏦꌦꊂꋓꏦꃅꉙ",
+      "propuesta": "ꇁꄂꁱꂷꋴꑌꁮꃅꃅꄷꂓꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "frikiQuestions",
+      "indice": 16,
+      "original": "ꈊꊁꐯꇯ The Simpsons ꇬꊿꂓꉙ",
+      "propuesta": "ꋴꑌꁮꃅ The Simpsons ꄆꑳꇬꊿꂓꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "frikiQuestions",
+      "indice": 17,
+      "original": "ꈊꊁꐯꇯꑸꁧꋩꅉꊬꌦꌠꂓꉙ",
+      "propuesta": "ꋴꑌꁮꃅꑸꍏꋚꑌꂓꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "frikiQuestions",
+      "indice": 18,
+      "original": "ꈊꊁꐯꇯ Kama Sutra ꇬꉌꂵꃅꌠꁱꂷꂓꉙ",
+      "propuesta": "ꋴꑌꁮꃅ Kama Sutra ꇬꉌꂵꃅꌠꑵꂓꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "frikiQuestions",
+      "indice": 19,
+      "original": "ꈊꊁꐯꇯ ‘ꎧꅝ’ ꄷꌠꅇꋍꄐꀋꉬꌠꉙ。ꈍꃅꉙꌠꑌꉬ",
+      "propuesta": "ꋴꑌꁮꃅ «ꎧꅝ» ꄷꌠꅇꂷꀋꉬꌠꈍꃅꉉꎭꌠꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "frikiQuestions",
+      "indice": 20,
+      "original": "ꈊꊁꐯꇯꄉꅇꀋꉬꌠꊿꂓꉙ",
+      "propuesta": "ꋴꑌꁮꃅꊋꑌꀋꂿꐥꌠꌳꈄꂓꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "frikiQuestions",
+      "indice": 21,
+      "original": "ꈊꊁꐯꇯꃅꇐꇬꊿꀋꉬꌠꂓꉙ",
+      "propuesta": "ꋴꑌꁮꃅꄆꑳꇬꊿꄸꂓꉉ"
+    }
+  ],
   "siguiente": [
     "ios",
-    "frikiQuestions",
+    "challenges123",
     0
   ]
 }
