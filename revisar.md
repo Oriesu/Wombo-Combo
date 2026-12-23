@@ -172,6 +172,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           251
         ]
+      ],
+      "equipos": [
+        [
+          0,
+          59
+        ]
       ]
     },
     "non_ios": {}
@@ -3522,12 +3528,47 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 251,
       "original": "Waponena mu malwa: sala #### burpees",
       "propuesta": "Wadi na malwa! Longa #### burpees."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "equipos",
+      "indice": 2,
+      "original": "----, meka kwela kapeto mu bilulu bya gilasi tamba ku būla bwa mutwe wobe. Udi na misunsa 3. Shi kapeto katwela, kibumbo kikwabo kikanekenibwa. Shi wakosa misunsa yonso 3, kyobe kikanekenibwa.",
+      "propuesta": "----, meka kwela pièce de monnaie mu gilasi kufuma ku bilele bya mutwe obe. Udi na misunsa 3. Shi pièce dyatwela, kibumbo kikwabo kikanekenibwa. Shi wakosa misunsa yonso 3, kyobe kikanekenibwa."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "equipos",
+      "indice": 3,
+      "original": "----, shi abe ne muntu wa mu kibumbo kyobe bonso basaka kwififya pa kanwa, kibumbo kyenu kinekenya. Shi musaka kuleka, kibumbo kyenu kikanekenibwa mu uno mukando.",
+      "propuesta": "----, shi abe ne muntu umo wa mu kibumbo kyobe musaka kupopelana pa kanwa, kibumbo kyenu kinekenya. Shi muboya, kibumbo kyenu kikanekenibwa mu uno mukando."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "equipos",
+      "indice": 48,
+      "original": "Kibumbo kyonso kitonge muntu umo alupuke mu njibo. Kupwa, kibumbo kyonso kibombe bintu 3 pa ngitu nansha mu bivwalwa bya bantu bakyo. Batongwe bakwatwe meso, bakimbe bintu bya kibumbo kikwabo mu miniti 2. Kibumbo kikwata bintu bivule kutabuka kinekenya.",
+      "propuesta": "Kibumbo kyonso kitonge muntu umo afume mu kisuku. Kupwa, kibumbo kyonso kibombe bintu 3 pa ngitu nansha mu bivwalwa bya bantu bakyo. Batongwe bakwatwe meso, bakimbe bintu bya kibumbo kikwabo mu miniti 2. Kibumbo kikwata bintu bivule kutabuka kinekenya."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "equipos",
+      "indice": 49,
+      "original": "Kibumbo kyonso kitonge mushani udi na mabaya a ngitu biyampe kutabuka. Bonso babidi bafukame ne batomboke misunsa mivule mu masegonde 20. Wa kulonga misunsa mivule kutabuka unekenya.",
+      "propuesta": "Kibumbo kyonso kitonge mushani udi na mabaka a ngitu biyampe kutabuka. Bonso babidi balonge ba squats mu masegonde 20. Wa kulonga misunsa mivule kutabuka unekenya."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "equipos",
+      "indice": 53,
+      "original": "Kibumbo kyonso kisonge mu masegonde 30 majina a ñimbo idi na kinenwa «kukina». Kibumbo kisoneka ñimbo mikese kikanekenibwa.",
+      "propuesta": "Kibumbo kyonso kisoneke mu masegonde 30 majina a nyimbo idi na kinenwa «kuvina». Kibumbo kisoneka nyimbo mikese kikanekenibwa."
     }
   ],
   "siguiente": [
     "ios",
     "equipos",
-    0
+    60
   ]
 }
 <!-- AUDIT-END -->
