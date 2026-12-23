@@ -128,7 +128,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          239
+          319
         ]
       ]
     },
@@ -1576,12 +1576,425 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 238,
       "original": "turn on जाल्यार तूं करपी 3 गजाली सांग",
       "propuesta": "लैंगिक उत्तेजना जाल्यार तूं करपी 3 गजाली सांग"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "challenges123",
+      "indice": 240,
+      "original": "parentsाक sex करतना आयकल्यार तूं करतलो अशा 3 गजाली सांग",
+      "propuesta": "आवय-बापूय सेक्स करतना आयकल्यार तूं करतलो अशा 3 गजाली सांग"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "challenges123",
+      "indice": 241,
+      "original": "तुज्या सासू-सासऱ्यांक केन्नाच म्हणचो ना अशा 3 गजाली सांग",
+      "propuesta": "तुज्या सासूक केन्नाच म्हणचो ना अशा 3 गजाली सांग"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "challenges123",
+      "indice": 243,
+      "original": "उत्तर गोयचे लोक दक्षिण गोयच्या लोकांपरस बरे करतात अशा 3 गजाली सांग",
+      "propuesta": "दक्षिण गोयचे लोक उत्तर गोयच्या लोकांपरस बरे करतात अशा 3 गजाली सांग"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "challenges123",
+      "indice": 245,
+      "original": "funeralांत करूं नये अशा 3 गजाली सांग",
+      "propuesta": "अंत्यसंस्कारांत करूं नये अशा 3 गजाली सांग"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "challenges123",
+      "indice": 246,
+      "original": "anal sex करतना घडूंक येवपी 3 गजाली सांग",
+      "propuesta": "गुदमैथुन करतना घडूंक येवपी 3 गजाली सांग"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "challenges123",
+      "indice": 253,
+      "original": "robot तुज्या partnerापरस बरें करता अशा 3 गजाली सांग",
+      "propuesta": "रोबोट तुज्या पार्टनारापरस बरें करता अशा 3 गजाली सांग"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "challenges123",
+      "indice": 254,
+      "original": "exchange study खातीर अशा 3 जागो सांग जंय तुका दिसता तूं चड sex करतलो",
+      "propuesta": "एक्सचेंज स्टडी खातीर अशा 3 जागो सांग जंय तुका दिसता तूं चड सेक्स करतलो"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "challenges123",
+      "indice": 255,
+      "original": "वर्सांतले 3 दीस सांग जेंव्हा तूं नक्की shower घेना",
+      "propuesta": "वर्सांतले 3 दीस सांग जेन्ना तूं नक्की न्हायना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "challenges123",
+      "indice": 256,
+      "original": "train वा metroांत ticket नासतना धरल्यार दिवपी 3 कारणां सांग",
+      "propuesta": "ट्रेन वा मेट्रोंत तिकेट नासतना धरल्यार दिवपी 3 निमित्तां सांग"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "challenges123",
+      "indice": 258,
+      "original": "restaurantांतल्यान pay न करता भायर सरपाचे 3 मार्ग सांग",
+      "propuesta": "रेस्टॉरंटांतल्यान पैसे न दिता भायर सरपाचे 3 मार्ग सांग"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "challenges123",
+      "indice": 259,
+      "original": "semenाचो डाग साफ करपाचे 3 मार्ग सांग",
+      "propuesta": "वीर्याचो डाग साफ करपाचे 3 मार्ग सांग"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "challenges123",
+      "indice": 260,
+      "original": "तुजी आजी वारंवार म्हणता अशा 3 lines सांग",
+      "propuesta": "तुजी आजी वारंवार म्हणटा अशीं 3 वाक्यां सांग"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "challenges123",
+      "indice": 261,
+      "original": "teenageांत केल्ले 3 मूर्खपण सांग",
+      "propuesta": "किशोरवयांत केल्ले 3 मूर्खपण सांग"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "challenges123",
+      "indice": 263,
+      "original": "फांतोडेर 4 वरांचेर तूं मेळपाचीं सगळ्यांत likely 3 जागो सांग",
+      "propuesta": "फांतोडेर 4 वरांचेर तूं मेळपाची शक्यताय चड आशिल्ल्यो 3 जागो सांग"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "challenges123",
+      "indice": 264,
+      "original": "date खातीर 3 perfect जागो सांग",
+      "propuesta": "डेट खातीर 3 एकदम बऱ्यो जागो सांग"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "challenges123",
+      "indice": 266,
+      "original": "best friendाक तुका ताच्याबरोबर/तिच्याबरोबर निजपाचें आसा हो hint दिवपाचे 3 मार्ग सांग",
+      "propuesta": "सगळ्यांत लागींच्या इश्टाक तुका ताच्याबरोबर/तिच्याबरोबर निजपाचें आसा हो इशारो दिवपाचे 3 मार्ग सांग"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "challenges123",
+      "indice": 267,
+      "original": "cheatingाचो बदला घेवपाचे 3 मार्ग सांग",
+      "propuesta": "पार्टनारान फटोयल्यार बदला घेवपाचे 3 मार्ग सांग"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "challenges123",
+      "indice": 268,
+      "original": "condoms चे 3 brands सांग",
+      "propuesta": "कंडोमांचे 3 ब्रँड सांग"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "challenges123",
+      "indice": 270,
+      "original": "तूं butt आवळता अशे 3 moments सांग",
+      "propuesta": "तूं गांड आवळटा अशे 3 क्षण सांग"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "challenges123",
+      "indice": 271,
+      "original": "गिरेस्त party girlाचीं 3 stereotypical नांवां सांग",
+      "propuesta": "फुकट दिखावो करपी पार्टीबाज चलो वा चलीक फावपी 3 नांवां सांग"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "challenges123",
+      "indice": 272,
+      "original": "रोजच्या 3 गजाली सांग ज्यो तुका turn on करतात",
+      "propuesta": "रोजच्यो 3 वस्तू सांग ज्यो तुका लैंगिक उत्तेजना दितात"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "challenges123",
+      "indice": 273,
+      "original": "एकामेकांक कांयच relation नाशिल्ले 3 उतर सांग",
+      "propuesta": "एकामेकांक कांयच संबंद नाशिल्लीं 3 उतरां सांग"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "challenges123",
+      "indice": 275,
+      "original": "sexologistाक विचारतलो असे 3 प्रस्न सांग",
+      "propuesta": "लैंगिक विशयाच्या तज्ञाक विचारतलो अशे 3 प्रस्न सांग"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "challenges123",
+      "indice": 276,
+      "original": "nymphomaniacाबरोबर relationshipांतल्या 3 problems सांग",
+      "propuesta": "सेक्साचें व्यसन आशिल्ल्या मनशाबरोबर डेट करतना येवपी 3 अडचणी सांग"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "challenges123",
+      "indice": 277,
+      "original": "ज्यामुळे तुका sexual fantasies येतात अशा 3 professions सांग",
+      "propuesta": "ज्यामुळे तुका लैंगिक कल्पना येतात अशे 3 व्यवसाय सांग"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "challenges123",
+      "indice": 279,
+      "original": "partnerापरस इश्टांक निवडपाचीं 3 कारणां सांग",
+      "propuesta": "पार्टनारापरस इश्टांक निवडपाचीं 3 कारणां सांग"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "challenges123",
+      "indice": 280,
+      "original": "फोनाच्या wallpaperार partner आनी भुरग्यांचो photo न दवरपाचीं 3 कारणां सांग",
+      "propuesta": "फोनाच्या वॉलपेपरार पार्टनार आनी भुरग्यांचो फोटो न दवरपाचीं 3 कारणां सांग"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "challenges123",
+      "indice": 281,
+      "original": "partnerाची इश्टांबरोबर वळख न करून दिवपाचीं 3 कारणां सांग",
+      "propuesta": "पार्टनाराची इश्टांबरोबर वळख न करून दिवपाचीं 3 कारणां सांग"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "challenges123",
+      "indice": 282,
+      "original": "inflatable sex doll दवरपाचीं 3 कारणां सांग",
+      "propuesta": "हवा भरपी सेक्स डॉल दवरपाचीं 3 कारणां सांग"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "challenges123",
+      "indice": 283,
+      "original": "partnerान तुज्याबरोबर breakup कित्याक करूं नये हाचीं 3 कारणां सांग",
+      "propuesta": "पार्टनारान तुज्याबरोबर ब्रेकअप कित्याक करूं नये हाचीं 3 कारणां सांग"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "challenges123",
+      "indice": 284,
+      "original": "porn actor/actress खातीर 3 requirements सांग",
+      "propuesta": "पॉर्न अभिनेता वा अभिनेत्री जावपाखातीर 3 गरजो सांग"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "challenges123",
+      "indice": 285,
+      "original": "सामकारचो मनीस तुज्याबरोबर निजपाक तयार आसा हाचीं 3 signs सांग",
+      "propuesta": "सामकारचो मनीस तुज्याबरोबर निजपाक तयार आसा हाचीं 3 लक्षणां सांग"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "challenges123",
+      "indice": 286,
+      "original": "न्हीद आयल्या सारकें नाटक करप बरें अशा 3 situations सांग",
+      "propuesta": "न्हीद आयल्या सारकें नाटक करप बरें अशे 3 प्रसंग सांग"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "challenges123",
+      "indice": 287,
+      "original": "ज्यांशिवाय तुजें चलना अशा 3 monthly subscriptions सांग",
+      "propuesta": "ज्यांशिवाय तुजें चलना अशा 3 म्हयन्याच्या सबस्क्रिप्शन सांग"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "challenges123",
+      "indice": 288,
+      "original": "partyंत लिपोवन दारू व्हरपाचे 3 मार्ग सांग",
+      "propuesta": "पार्टींत लिपोवन दारू व्हरपाचे 3 मार्ग सांग"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "challenges123",
+      "indice": 289,
+      "original": "examांत cheating करपाचे 3 मार्ग सांग",
+      "propuesta": "परिक्षेंत कॉपी करपाचे 3 मार्ग सांग"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "challenges123",
+      "indice": 290,
+      "original": "showerांत masturbate करपाचे 3 फायदे सांग",
+      "propuesta": "शॉवरांत हस्तमैथुन करपाचे 3 फायदे सांग"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "challenges123",
+      "indice": 292,
+      "original": "long-distance relationshipाचे 3 फायदे सांग",
+      "propuesta": "लॉन्ग डिस्टन्स नात्याचे 3 फायदे सांग"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "challenges123",
+      "indice": 293,
+      "original": "तुका try करपाच्यो आसात अशा 3 sex positions सांग वा करून दाखय",
+      "propuesta": "तुका करून पळोवपाचीं आसात अशीं 3 सेक्साचीं आसनां सांग वा करून दाखय"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "challenges123",
+      "indice": 296,
+      "original": "आमी body swap केल्यार तूं करतलो अशा 3 गजाली सांग",
+      "propuesta": "आमचीं शरीरां एकामेकां कडेन बदललीं तर तूं करतलो अशा 3 गजाली सांग"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "challenges123",
+      "indice": 297,
+      "original": "70 वर्सांचो/वर्सांची आसतना लेगीत करूं शकतलो अशा 3 गजाली imagine कर",
+      "propuesta": "70 वर्सांचो/वर्सांची आसतना करूं शकतलो अशा 3 गजालींची कल्पना कर"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "challenges123",
+      "indice": 298,
+      "original": "एक वर्स sex न करता रावल्यार घडूंक येवपी 3 गजाली imagine कर",
+      "propuesta": "एक वर्स सेक्स न करता रावल्यार घडूंक येवपी 3 गजालींची कल्पना कर"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "challenges123",
+      "indice": 299,
+      "original": "jamाच्या jarांत penis घाल्ल्या स्थितींत धरलो/धरली गेल्यार 3 explanations कर",
+      "propuesta": "जॅमाच्या बाटलेंत लिंग घालतना धरलो/धरली गेल्यार दिवपाचीं 3 निमित्तां सांग"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "challenges123",
+      "indice": 300,
+      "original": "कामार व्हड mess-up करपाचे 3 extreme मार्ग सांग",
+      "propuesta": "कामार प्रचंड घोळ करपाचे 3 मार्ग सांग"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "challenges123",
+      "indice": 301,
+      "original": "flatmateार करपाखातीर 3 brutal pranks सांग",
+      "propuesta": "रूममेटाक करपाखातीर 3 वायट खोड्यो सांग"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "challenges123",
+      "indice": 302,
+      "original": "date वयल्या 3 सगळ्यांत awkward situations imagine कर",
+      "propuesta": "डेट वयले 3 सगळ्यांत लाजिरवाणे प्रसंग सांग"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "challenges123",
+      "indice": 305,
+      "original": "एक दीस invisible जाल्यार करतलो अशा 3 गजाली सांग",
+      "propuesta": "एक दीस अदृश्य जाल्यार करतलो अशा 3 गजाली सांग"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "challenges123",
+      "indice": 307,
+      "original": "कसलोच consequence जावचो ना हें पक्कें आसल्यार करतलो अशा 3 गजाली सांग",
+      "propuesta": "कसलोच परिणाम जावचो ना हें पक्कें आसल्यार करतलो अशा 3 गजाली सांग"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "challenges123",
+      "indice": 309,
+      "original": "काकडी खावपाशिवाय तिचे 3 uses सांग",
+      "propuesta": "काकडी खावपाशिवाय तिचे 3 वापर सांग"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "challenges123",
+      "indice": 310,
+      "original": "चमचो खावपाशिवाय वापरपाचे 3 मार्ग सांग",
+      "propuesta": "जेवपाशिवाय चमचो वापरपाचे 3 मार्ग सांग"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "challenges123",
+      "indice": 311,
+      "original": "string theory परसय समजोवप कठीण अशा 3 गजाली सांग",
+      "propuesta": "स्ट्रिंग थियरी परस समजोवप कठीण अशा 3 गजाली सांग"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "challenges123",
+      "indice": 312,
+      "original": "liftांतल्या awkward silence परसय awkward अशा 3 गजाली सांग",
+      "propuesta": "लिफ्टांतल्या लाजिरवाण्या शांततायेपरस चड अवघड अशा 3 गजाली सांग"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "challenges123",
+      "indice": 313,
+      "original": "public Wi-Fi परसय slow अशा 3 गजाली सांग",
+      "propuesta": "भौशीक Wi-Fi परस सावकाश अशा 3 गजाली सांग"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "challenges123",
+      "indice": 314,
+      "original": "daily soapाच्या ending परसय predictable अशा 3 गजाली सांग",
+      "propuesta": "टीव्ही सिरीयलाच्या शेवटापरस चड अंदाज करूं येवपी 3 गजाली सांग"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "challenges123",
+      "indice": 315,
+      "original": "porn पळोवन उपरांत स्वताक म्हणटलो अशा 3 गजाली सांग",
+      "propuesta": "पॉर्न पळोवन उपरांत स्वताक म्हणटलो अशा 3 गजाली सांग"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "challenges123",
+      "indice": 316,
+      "original": "कांयच उपयोग नासूनय तुका अभिमान दिसता अशा 3 skills सांग",
+      "propuesta": "कांयच उपयोग नासूनय तुका अभिमान दिसता अशा 3 कुशळटाय सांग"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "challenges123",
+      "indice": 317,
+      "original": "मानवजात अधोगतीक वता हें सिद्ध करपी 3 inventions सांग",
+      "propuesta": "मानवजात अधोगतीक वता हें सिद्ध करपी 3 सोद सांग"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "challenges123",
+      "indice": 318,
+      "original": "brush बुडोवंक येवपी 3 जागो सांग",
+      "propuesta": "ह्या संवसाराक आतांच खूब गरज आसा अशे 3 नव्या गजालींचे सोद सांग"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "challenges123",
+      "indice": 319,
+      "original": "तूं भिजूंक शकतलो अशा 3 जागो सांग",
+      "propuesta": "तुजें लिंग ओलें करूं येवपी 3 जागो सांग"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    240
+    320
   ]
 }
 <!-- AUDIT-END -->
