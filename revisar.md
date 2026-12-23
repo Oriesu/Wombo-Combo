@@ -2527,7 +2527,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "quienMasProbableFrases",
       "indice": 63,
       "original": "party दे बाद केह् होया किश बी याद नेईं रहने दे chances किसदे ज्यादा न?",
-      "propuesta": "party दे बाद केह् होया किश बी याद नेईं रहने दी सभनें शा मती गुंजैश किसदी ऐ?"
+      "propuesta": "पार्टी दे बाद केह् होया किश बी याद नेईं रहने दी सभनें शा मती गुंजैश किसदी ऐ?"
     },
     {
       "ruta": "ios/game_data_doi.json",
@@ -2660,7 +2660,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "quienMasProbableFrases",
       "indice": 83,
       "original": "casino च अमीर बनने दे chances किसदे ज्यादा न?",
-      "propuesta": "casino च अमीर बनने दी सभनें शा मती गुंजैश किसदी ऐ?"
+      "propuesta": "कैसीनो च अमीर बनने दी सभनें शा मती गुंजैश किसदी ऐ?"
     },
     {
       "ruta": "ios/game_data_doi.json",
@@ -5096,7 +5096,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "retos",
       "indice": 29,
       "original": "बाकी हर खिलाड़ी तेरे शरीर दी अपनी पसंद दी थाह्र ते इक bite करै। जेह्ड़ा मना करै 3 घूंट पीए। हद च रहो",
-      "propuesta": "बाकी हर खिलाड़ी तेरे शरीर दी अपनी पसंद दी थाह्र पर इक बड्डी मारै। हद च रौहो।"
+      "propuesta": "बाकी हर खिलाड़ी तेरे शरीर दी अपनी पसंद दी थाह्र पर इक बारी दंद मारै। हद च रौहो।"
     },
     {
       "ruta": "ios/game_data_doi.json",
@@ -8428,7 +8428,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 327,
       "original": "मैं कदें Pornhub Premium आस्तै pay जां try नेईं कीता",
-      "propuesta": "मैं कदें Pornhub Premium आस्तै पैसे नेईं दित्ते ते न उसी आजमाएआ।"
+      "propuesta": "मैं कदें अश्लील वीडियो दी पैसे आह्ली सेवा आस्तै पैसे नेईं दित्ते ते न उसी आजमाएआ।"
     },
     {
       "ruta": "ios/game_data_doi.json",
@@ -13909,7 +13909,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "quienMasProbableFrases",
       "indice": 63,
       "original": "party दे बाद केह् होया किश बी याद नेईं रहने दे chances किसदे ज्यादा न?",
-      "propuesta": "party दे बाद केह् होया किश बी याद नेईं रहने दी सभनें शा मती गुंजैश किसदी ऐ?"
+      "propuesta": "पार्टी दे बाद केह् होया किश बी याद नेईं रहने दी सभनें शा मती गुंजैश किसदी ऐ?"
     },
     {
       "ruta": "non_ios/game_data_doi.json",
@@ -14042,7 +14042,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "quienMasProbableFrases",
       "indice": 83,
       "original": "casino च अमीर बनने दे chances किसदे ज्यादा न?",
-      "propuesta": "casino च अमीर बनने दी सभनें शा मती गुंजैश किसदी ऐ?"
+      "propuesta": "कैसीनो च अमीर बनने दी सभनें शा मती गुंजैश किसदी ऐ?"
     },
     {
       "ruta": "non_ios/game_data_doi.json",
@@ -18053,7 +18053,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 327,
       "original": "मैं कदें Pornhub Premium आस्तै pay जां try नेईं कीता",
-      "propuesta": "मैं कदें Pornhub Premium आस्तै पैसे नेईं दित्ते ते न उसी आजमाएआ।"
+      "propuesta": "मैं कदें अश्लील वीडियो दी पैसे आह्ली सेवा आस्तै पैसे नेईं दित्ते ते न उसी आजमाएआ।"
     },
     {
       "ruta": "non_ios/game_data_doi.json",
@@ -23444,6 +23444,90 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 87,
       "original": "सारे ओन्ने गै घूंट पीन जिन्ने पिछले राउंड च पीते हे",
       "propuesta": "सारे उन्ने गै घूंट पीन जिन्ने पिछली बारी पीते हे।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 59,
+      "original": "किस खिलाड़ी दा XXX video तूं दिक्खेंगा?",
+      "propuesta": "किस खिलाड़ी दा XXX वीडियो तूं दिक्खेंगा?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 157,
+      "original": "मैं party च कदें मौत दे नेड़े नेईं पुज्जेआ",
+      "propuesta": "मैं पार्टी च कदें मौत दे नेड़े नेईं पुज्जेआ"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 248,
+      "original": "मैं कदें casino नेईं गेआ",
+      "propuesta": "मैं कदें कैसीनो नेईं गेआ"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 326,
+      "original": "मैं कदें कुसै दा bill भरियै ‘PhonePe ते पैसे भेजी देओ’ नेईं आखेआ जदूं पता हा जे हफ्तें तगर पैसे मंगने पैन गे",
+      "propuesta": "मैं कदें कुसै दा बिल भरियै ‘PhonePe ते पैसे भेजी देओ’ नेईं आखेआ जदूं पता हा जे हफ्तें तगर पैसे मंगने पैन गे"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 353,
+      "original": "मैं कदें casino च ₹10,000 थमां ज्यादा नेईं हारे",
+      "propuesta": "मैं कदें कैसीनो च ₹10,000 थमां ज्यादा नेईं हारे"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 360,
+      "original": "मैं कदें अपनी गलती होंदे होई कुसै होर गड्डी ते horn नेईं बजाया",
+      "propuesta": "मैं कदें अपनी गलती होंदे होई कुसै होर गड्डी ते हार्न नेईं बजाया"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 60,
+      "original": "किस खिलाड़ी दा XXX video तूं दिक्खेंगा?",
+      "propuesta": "किस खिलाड़ी दा XXX वीडियो तूं दिक्खेंगा?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 157,
+      "original": "मैं party च कदें मौत दे नेड़े नेईं पुज्जेआ",
+      "propuesta": "मैं पार्टी च कदें मौत दे नेड़े नेईं पुज्जेआ"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 248,
+      "original": "मैं कदें casino नेईं गेआ",
+      "propuesta": "मैं कदें कैसीनो नेईं गेआ"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 326,
+      "original": "मैं कदें कुसै दा bill भरियै ‘PhonePe ते पैसे भेजी देओ’ नेईं आखेआ जदूं पता हा जे हफ्तें तगर पैसे मंगने पैन गे",
+      "propuesta": "मैं कदें कुसै दा बिल भरियै ‘PhonePe ते पैसे भेजी देओ’ नेईं आखेआ जदूं पता हा जे हफ्तें तगर पैसे मंगने पैन गे"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 353,
+      "original": "मैं कदें casino च ₹10,000 थमां ज्यादा नेईं हारे",
+      "propuesta": "मैं कदें कैसीनो च ₹10,000 थमां ज्यादा नेईं हारे"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 360,
+      "original": "मैं कदें अपनी गलती होंदे होई कुसै होर गड्डी ते horn नेईं बजाया",
+      "propuesta": "मैं कदें अपनी गलती होंदे होई कुसै होर गड्डी ते हार्न नेईं बजाया"
     }
   ],
   "siguiente": null
