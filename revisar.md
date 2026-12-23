@@ -135,7 +135,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          299
+          399
         ]
       ]
     },
@@ -2507,12 +2507,166 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 298,
       "original": "Aku nggak pernah mengumpulkan tugas satu menit sebelum deadline",
       "propuesta": "Aku nggak pernah mengumpulkan tugas satu menit sebelum tenggat"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 308,
+      "original": "Aku belum pernah bohong soal berapa orang yang pernah ku-hook up",
+      "propuesta": "Aku belum pernah bohong soal berapa orang yang pernah bermesraan denganku"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 310,
+      "original": "Aku belum pernah bohong bilang pernah hook up dengan seseorang",
+      "propuesta": "Aku belum pernah bohong bilang pernah bermesraan dengan seseorang"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 312,
+      "original": "Aku belum pernah mengarang cerita tentang diriku supaya bisa hook up dengan seseorang",
+      "propuesta": "Aku belum pernah mengarang cerita tentang diriku supaya bisa merayu seseorang"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 315,
+      "original": "Aku belum pernah memasukkan atau membiarkan orang memasukkan jari ke anus saat seks",
+      "propuesta": "Aku belum pernah memasukkan jari ke anus seseorang atau membiarkan orang memasukkan jari ke anusku saat seks"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 319,
+      "original": "Aku belum pernah harus diingatkan orang lain soal siapa yang pernah ku-hook up karena aku sendiri lupa",
+      "propuesta": "Aku belum pernah harus diingatkan orang lain soal siapa yang pernah bermesraan denganku karena aku sendiri lupa"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 325,
+      "original": "Aku nggak pernah ganti password lalu langsung lupa password barunya",
+      "propuesta": "Aku nggak pernah ganti kata sandi lalu langsung lupa kata sandi barunya"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 332,
+      "original": "Aku belum pernah ikut orgy",
+      "propuesta": "Aku belum pernah ikut pesta seks"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 338,
+      "original": "Aku belum pernah request lagu ke DJ",
+      "propuesta": "Aku belum pernah minta lagu ke DJ"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 341,
+      "original": "Aku belum pernah memikirkan hal yang nggak seksi supaya orgasme lebih lama",
+      "propuesta": "Aku belum pernah memikirkan hal yang nggak seksi supaya orgasmenya tertunda"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 345,
+      "original": "Aku belum pernah merasa pencium terbaik yang pernah kudapat adalah seseorang yang ada di sini",
+      "propuesta": "Aku belum pernah merasa orang yang ciumannya paling jago adalah seseorang yang ada di sini"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 353,
+      "original": "Aku belum pernah kalah lebih dari Rp2 juta di kasino",
+      "propuesta": "Aku belum pernah kalah lebih dari Rp1,84 juta di kasino"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 359,
+      "original": "Aku belum pernah kena IMS",
+      "propuesta": "Aku belum pernah kena infeksi menular seksual"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 362,
+      "original": "Aku belum pernah mencoba fisting",
+      "propuesta": "Aku belum pernah mencoba memasukkan kepalan tangan saat seks"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 363,
+      "original": "Aku belum pernah mencoba BDSM atau alat terkait",
+      "propuesta": "Aku belum pernah mencoba permainan seksual yang melibatkan ikatan, dominasi, atau sadomasokisme maupun perlengkapannya"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 369,
+      "original": "Aku belum pernah seks di toilet klub atau tempat party",
+      "propuesta": "Aku belum pernah seks di toilet klub malam"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 372,
+      "original": "Aku belum pernah memberi oral ke orang yang bulu kemaluannya nggak dicukur",
+      "propuesta": "Aku belum pernah melakukan seks oral pada orang yang bulu kemaluannya nggak dicukur"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 376,
+      "original": "Aku belum pernah menguji seberapa dalam aku bisa menelan sesuatu",
+      "propuesta": "Aku belum pernah menguji seberapa dalam sesuatu bisa masuk ke tenggorokanku"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 381,
+      "original": "Aku belum pernah mencoba magic mushroom",
+      "propuesta": "Aku belum pernah mencoba jamur halusinogen"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 389,
+      "original": "Aku nggak pernah gosongin makanan lalu mencoba meyakinkan orang lain bahwa itu \"toasted\"",
+      "propuesta": "Aku nggak pernah bikin makanan sampai gosong lalu mencoba meyakinkan orang lain bahwa itu 'cuma dipanggang'"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 390,
+      "original": "Aku belum pernah ingin jadi Pokémon Trainer",
+      "propuesta": "Aku belum pernah ingin jadi pelatih Pokémon"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 397,
+      "original": "Aku belum pernah menolak threesome",
+      "propuesta": "Aku belum pernah menolak seks bertiga"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 399,
+      "original": "Aku belum pernah dapat komplain tetangga saat bikin party",
+      "propuesta": "Aku belum pernah dapat keluhan tetangga saat bikin pesta"
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    300
+    400
   ]
 }
 <!-- AUDIT-END -->
