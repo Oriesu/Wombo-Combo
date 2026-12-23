@@ -123,7 +123,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          84
+          169
         ]
       ]
     },
@@ -1389,12 +1389,117 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 84,
       "original": "להגיד שובר שיניים בלי לטעות",
       "propuesta": "להגיד משפט שובר לשון בלי לטעות"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "retos",
+      "indice": 88,
+      "original": "לציין בירה של מדינה אסייתית שאינה ישראל בלי להסתכל בטלפון",
+      "propuesta": "לציין את עיר הבירה של קירגיזסטן בלי להסתכל בטלפון"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "retos",
+      "indice": 96,
+      "original": "במשך סיבוב להיות T-Rex. אסור להרחיק את המרפקים מהגוף",
+      "propuesta": "במשך סיבוב להיות טי־רקס. אסור להרחיק את המרפקים מהגוף"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "retos",
+      "indice": 100,
+      "original": "במשך סיבוב לסיים כל משפט ב«וכולם יודעים את זה»",
+      "propuesta": "במשך סיבוב לסיים כל משפט ב«ואפילו במאדים יודעים את זה»"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "retos",
+      "indice": 106,
+      "original": "הקבוצה מחליטה למי לשלוח בפרטי «מתי נפגשים?»",
+      "propuesta": "הקבוצה בוחרת למי לשלוח הודעה פרטית: «רוצה להיפגש?»"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "retos",
+      "indice": 109,
+      "original": "השחקן מימין בוחר מספר והשחקן משמאל אות. למצוא אנשי קשר באות הזאת, לספור לפי המספר ולשלוח לאיש הקשר: «אני לבד בבית. בא/ה?»",
+      "propuesta": "השחקן מימין בוחר מספר והשחקן משמאל אות. לפתוח את אנשי הקשר, למצוא את האות, לספור ממנה למטה לפי המספר שנבחר ולשלוח לאיש הקשר: «אני לבד בבית. בא/ה?»"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "retos",
+      "indice": 120,
+      "original": "לשלוח למי ש---- בוחר/ת קודם «נראה לי שתהיה הערב שלישייה» ואז «אוי, שלחתי לאדם הלא נכון»",
+      "propuesta": "לשלוח למי ש---- בוחר/ת קודם «נראה לי שאני אעשה שלישייה הערב» ואז «אוי, שלחתי לאדם הלא נכון»"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "retos",
+      "indice": 121,
+      "original": "לשלוח הצעה לסקס לאיש הקשר השלישי בוואטסאפ",
+      "propuesta": "לשלוח הצעה לסקס לאדם השלישי ברשימת הצ׳אטים בוואטסאפ"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "retos",
+      "indice": 122,
+      "original": "האחרים בוחרים חשבון פרטי ברשת חברתית; לשלוח בקשת מעקב. אם מאשרים לפני סוף המשחק, לבחור מישהו שיעשה חיקוי",
+      "propuesta": "האחרים בוחרים חשבון פרטי באינסטגרם; לשלוח בקשת מעקב. אם הבקשה תאושר לפני סוף המשחק, לבחור מישהו שיעשה חיקוי"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "retos",
+      "indice": 127,
+      "original": "כתוב/י לאקס/ית שהתגעגעת",
+      "propuesta": "לכתוב לאקס/ית שאת/ה מתגעגע/ת"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "retos",
+      "indice": 130,
+      "original": "להמחיז אורגזמה",
+      "propuesta": "לזייף אורגזמה"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "retos",
+      "indice": 136,
+      "original": "במשך סיבוב לדבר בקול של GPS",
+      "propuesta": "במשך סיבוב לדבר כמו אפליקציית ניווט"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "retos",
+      "indice": 150,
+      "original": "להמחיז אוננות במשך 10 שניות על החפץ הראשון שמוצאים",
+      "propuesta": "להעמיד פנים שמאוננים לחפץ הראשון שמוצאים במשך 10 שניות"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "retos",
+      "indice": 154,
+      "original": "לצלם סלפי עם סנטר כפול ולשלוח לקראש",
+      "propuesta": "לצלם סלפי עם סנטר כפול ולשלוח למי שאת/ה דלוק/ה עליו/ה"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "retos",
+      "indice": 159,
+      "original": "להיות חתול/ה ולתת לאדם שבא לך ללטף אותך",
+      "propuesta": "לחקות חתול/ה ולבחור בעלים שילטפו אותך"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "retos",
+      "indice": 166,
+      "original": "להמחיז אורגזמה בסגנון גרמני",
+      "propuesta": "לחקות אורגזמה בגרמנית"
     }
   ],
   "siguiente": [
     "ios",
     "retos",
-    85
+    170
   ]
 }
 <!-- AUDIT-END -->
