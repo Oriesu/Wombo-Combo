@@ -132,6 +132,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           133
         ]
+      ],
+      "preferencias": [
+        [
+          0,
+          79
+        ]
       ]
     },
     "non_ios": {
@@ -920,12 +926,131 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 125,
       "original": "계획에 없던 임신을 할 것 같은 사람은?",
       "propuesta": "계획에 없던 임신을 하거나 상대를 임신시킬 것 같은 사람은?"
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "preferencias",
+      "indice": 5,
+      "original": "1년 내내 매일 죽 먹기 vs 3개월 동안 매일 새끼발가락 찧기?",
+      "propuesta": "1년 내내 매일 죽 먹기 vs 3개월 동안 매일 가구에 새끼발가락 찧기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "preferencias",
+      "indice": 10,
+      "original": "애인이 안 바람펴도 항상 의심하기 vs 실제로 바람피지만 평생 모르게 살기?",
+      "propuesta": "애인이 바람을 안 피워도 항상 의심하기 vs 실제로 바람을 피우지만 모르고 살기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "preferencias",
+      "indice": 20,
+      "original": "100만 위안 받기 vs 베프가 2,000만 위안 받기?",
+      "propuesta": "35만 위안 받기 vs 베프가 700만 위안 받기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "preferencias",
+      "indice": 34,
+      "original": "포도알 크기로 오줌 누기 vs 파인애플 크기로 똥 싸기?",
+      "propuesta": "오줌으로 포도알 내보내기 vs 파인애플을 똥으로 내보내기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "preferencias",
+      "indice": 52,
+      "original": "마약 소굴에서 주사기 밟기 vs 점거된 폐건물에서 일주일 살기?",
+      "propuesta": "크랙 더미에 놓인 주사기를 밟기 vs 무단으로 점거된 집에서 일주일 살기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "preferencias",
+      "indice": 53,
+      "original": "10분 안에 8시간을 자고 일어나서 \"나는 토스터야!\"라고 외치며 일어나시겠습니까? 30분 동안 쉬지 않고 잠을 자지 않아도 되지만 매일 2시간 동안 마네킹처럼 가만히 누워 있어야 합니까?",
+      "propuesta": "10분 만에 8시간 동안 잔 효과를 보지만 깰 때마다 30분 동안 ‘난 토스터야!’라고 소리치기 vs 잠이 전혀 필요 없지만 매일 2시간씩 마네킹처럼 꼼짝 않고 있기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "preferencias",
+      "indice": 54,
+      "original": "원할 때마다 투명화될 수 있지만 옷은 여전히 ​​보이거나, 벽을 통과할 수 있지만 그렇게 하면 경보가 울리나요?",
+      "propuesta": "언제든 투명인간이 될 수 있지만 옷은 그대로 보이기 vs 벽을 통과할 수 있지만 그때마다 경보가 울리기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "preferencias",
+      "indice": 55,
+      "original": "하루에 한 번 5분씩 시간을 되돌릴 수 있는데 닭이 24시간 동안 쫓아다니거나, 하루에 5분씩 시간을 멈출 수 있는데 머리카락이 완전히 벗겨진 채로 있는 것?",
+      "propuesta": "하루 한 번 5분 전으로 돌아갈 수 있지만 그 뒤 24시간 동안 닭이 쫓아오기 vs 하루 5분씩 시간을 멈출 수 있지만 그때마다 온몸의 털이 다 빠지기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "preferencias",
+      "indice": 56,
+      "original": "날 수 있지만 사람이 걷는 속도로만 움직일 수 있다는 것, 아니면 순간이동이 가능하지만 항상 닭 옷을 입고 나타난다는 것?",
+      "propuesta": "날 수 있지만 걷는 속도로만 날기 vs 순간이동할 수 있지만 항상 닭 복장으로 나타나기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "preferencias",
+      "indice": 57,
+      "original": "방에 들어갈 때마다 서커스 음악이 흘러나오고, 떠날 때마다 참석한 모든 사람들이 안도의 박수를 보낸다고요?",
+      "propuesta": "방에 들어갈 때마다 서커스 음악 나오기 vs 방에서 나올 때마다 사람들이 안도하며 박수 치기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "preferencias",
+      "indice": 58,
+      "original": "재채기를 할 때마다 바지가 흘러내린다거나 하품을 할 때마다 염소처럼 비명을 지른다고?",
+      "propuesta": "재채기할 때마다 바지가 벗겨지기 vs 하품할 때마다 염소처럼 소리 지르기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "preferencias",
+      "indice": 59,
+      "original": "중국 축구대표팀이 골 넣을 때마다 가장 가까운 사람이 세게 한 대 때리기 vs 메시가 프랑스 태생이고 프랑스가 2022 월드컵 우승한 세계에서 살기?",
+      "propuesta": "중국 축구대표팀이 골을 넣을 때마다 가장 가까운 사람에게 세게 한 대 맞기 vs 류샹이 미국에서 태어나 미국 대표로 2004년 올림픽 금메달을 딴 세계에서 살기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "preferencias",
+      "indice": 62,
+      "original": "상사가 화장실 갈 때마다 따라가 대화하기 vs 스모선수 경기 후 기저귀 갈아주는 직업?",
+      "propuesta": "상사가 화장실 갈 때마다 따라가 대화해 주기 vs 상사가 스모 경기 끝날 때마다 기저귀 갈아주는 걸 직업으로 삼기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "preferencias",
+      "indice": 67,
+      "original": "모두가 널 바보라고 생각하기 vs 모두가 널 침대에서 못한다고 생각하기?",
+      "propuesta": "네가 바보라는 소문 퍼지기 vs 침대에서 못한다는 소문 퍼지기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "preferencias",
+      "indice": 68,
+      "original": "루브르에서 네 연애·성생활 전체를 전시하기 vs 쓰레기차에서 한 달 자기?",
+      "propuesta": "중국미술관에서 네 연애 이력 전체를 전시하기 vs 쓰레기차에서 한 달 자기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "preferencias",
+      "indice": 71,
+      "original": "상어한테 공격받는데 수영장 튜브만 무기이기 vs 곰한테 공격받는데 물풍선만 있기?",
+      "propuesta": "상어한테 공격받는데 수영용 폼 막대만으로 방어하기 vs 곰한테 공격받는데 물풍선으로만 방어하기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "preferencias",
+      "indice": 74,
+      "original": "어린 아이들이 모두 당신을 가리키며 울기 시작하거나, 나이 많은 사람들이 당신을 돈을 빚진 사람으로 오해하는 것인가요?",
+      "propuesta": "모든 어린애가 널 가리키며 울기 vs 모든 노인이 널 자기한테 돈 빌린 사람으로 착각하기?"
     }
   ],
   "siguiente": [
     "ios",
     "preferencias",
-    0
+    80
   ]
 }
 <!-- AUDIT-END -->
