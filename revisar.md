@@ -192,6 +192,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           182
         ]
+      ],
+      "retos": [
+        [
+          0,
+          141
+        ]
       ]
     }
   },
@@ -4710,12 +4716,145 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 181,
       "original": "Andate tutti a una festa: chi si addormenta per primo, chi finisce in intossicazione alcolica e chi si fa la persona che ha organizzato la festa?",
       "propuesta": "Andate tutti a una festa: chi si addormenta per primo, chi si prende un'intossicazione da alcol e chi va a letto con chi ha organizzato la festa?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "retos",
+      "indice": 1,
+      "original": "---- ti rovescia addosso un contenitore pieno d'acqua",
+      "propuesta": "---- ti rovescia addosso l'acqua di un recipiente"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "retos",
+      "indice": 34,
+      "original": "Ogni giocatore sceglie un ingrediente che dovrebbe contenere la sua prossima bevanda.",
+      "propuesta": "Ogni giocatore sceglie un ingrediente che dovrà contenere il tuo prossimo drink."
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "retos",
+      "indice": 37,
+      "original": "Tutti gli altri giocatori ti danno uno schiaffo sulla parte del corpo che vogliono, oppure bevi 1 sorso per ogni giocatore",
+      "propuesta": "Tutti gli altri giocatori ti danno uno schiaffo a testa sulla parte del corpo che preferiscono, oppure bevi 1 sorso per ogni altro giocatore"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "retos",
+      "indice": 48,
+      "original": "Commenta 'Madonna che HOT' sotto la prima foto che vedi aprendo Instagram",
+      "propuesta": "Commenta 'Madonna, che schianto!' sotto la prima foto che vedi aprendo Instagram"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "retos",
+      "indice": 61,
+      "original": "Fai ai tuoi amici una masterclass su come trovare il clitoride",
+      "propuesta": "Fai ai tuoi amici una lezione su come trovare il clitoride"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "retos",
+      "indice": 73,
+      "original": "Dai un bacio veloce alla persona più grande",
+      "propuesta": "Dai un bacio veloce alla persona più anziana"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "retos",
+      "indice": 75,
+      "original": "Fai lo spelling della parola 'kayak' al contrario. Se fallisci, bevi un bicchiere pieno d'acqua; se ci riesci, bevi 3 sorsi",
+      "propuesta": "Scandisci le lettere della parola 'kayak' al contrario. Se fallisci, bevi un bicchiere pieno d'acqua; se ci riesci, bevi 3 sorsi"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "retos",
+      "indice": 77,
+      "original": "Dichiara il tuo amore alla prima chat WhatsApp della lista, esclusi familiari e gruppi, o bevi 4 sorsi",
+      "propuesta": "Dichiara il tuo amore alla prima persona nella lista delle chat di WhatsApp, esclusi familiari e gruppi, o bevi 4 sorsi"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "retos",
+      "indice": 81,
+      "original": "Lascia che ---- ti palpi il culo per 7 secondi. Se uno dei due si rifiuta, bevi 3 sorsi",
+      "propuesta": "Lascia che ---- ti palpi il culo per 7 secondi. Chi si rifiuta beve 3 sorsi"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "retos",
+      "indice": 90,
+      "original": "Fai lo spelling del tuo nome al contrario. Se sbagli, bevi",
+      "propuesta": "Scandisci le lettere del tuo nome al contrario. Se sbagli, bevi"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "retos",
+      "indice": 102,
+      "original": "Per 2 turni, tu e il giocatore di fronte fate le sfide l'uno dell'altro",
+      "propuesta": "Per 2 turni, tu e il giocatore di fronte a te dovete fare entrambe le sfide, sia la tua sia la sua"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "retos",
+      "indice": 107,
+      "original": "Per un turno, tieni una mano sulla spalla del giocatore alla tua destra e un piede sul giocatore alla tua sinistra. Se smetti, bevi 4 sorsi",
+      "propuesta": "Per un turno, tieni una mano sulla spalla del giocatore alla tua destra e un piede sul giocatore alla tua sinistra. Se non lo fai o se sposti la mano o il piede, bevi 4 sorsi"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "retos",
+      "indice": 119,
+      "original": "Il gruppo sceglie a chi devi mandare in DM 'Ci vediamo?' oppure bevi 3 sorsi",
+      "propuesta": "Il gruppo sceglie a chi devi mandare un messaggio privato con scritto 'Ci vediamo?', oppure bevi 3 sorsi"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "retos",
+      "indice": 124,
+      "original": "Gli altri scelgono un video. Se riesci a guardarlo senza ridere, bevono tutti gli altri. Se ridi, bevi tu",
+      "propuesta": "Gli altri scelgono un video. Se riesci a guardarlo fino in fondo senza ridere, bevono tutti gli altri. Se ridi, bevi tu"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "retos",
+      "indice": 125,
+      "original": "Gli altri scelgono da 2 a #### oggetti impilabili. Costruisci una torre usando solo la bocca. Se cade, bevi",
+      "propuesta": "Gli altri scelgono da 2 a #### oggetti impilabili. Costruisci una torre usando solo la bocca. Se non ci riesci, bevi"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "retos",
+      "indice": 127,
+      "original": "Scegli due persone per un bacio a tre",
+      "propuesta": "Scegli due persone per darvi un bacio a tre"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "retos",
+      "indice": 134,
+      "original": "Manda 'Credo che stasera farò un threesome' e poi 'Ops, persona sbagliata' alla persona scelta da ----, oppure bevi 3 sorsi",
+      "propuesta": "Manda 'Credo che stasera farò sesso a tre' e poi 'Ops, persona sbagliata' alla persona scelta da ----, oppure bevi 3 sorsi"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "retos",
+      "indice": 135,
+      "original": "Manda un messaggio proponendo di fare sesso alla terza persona nella tua lista WhatsApp o bevi 3 sorsi",
+      "propuesta": "Manda alla terza persona nella lista delle chat di WhatsApp un messaggio in cui proponi di fare sesso, oppure bevi 3 sorsi"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "retos",
+      "indice": 136,
+      "original": "Manda una richiesta di follow a un profilo Instagram privato scelto dagli altri. Se ti accetta prima della fine della partita, distribuisci 3 sorsi",
+      "propuesta": "Manda una richiesta per seguire un profilo privato su Instagram scelto dagli altri. Se ti accetta prima della fine della partita, distribuisci 3 sorsi"
     }
   ],
   "siguiente": [
     "non_ios",
     "retos",
-    0
+    142
   ]
 }
 <!-- AUDIT-END -->
