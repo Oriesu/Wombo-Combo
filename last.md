@@ -1,1 +1,1 @@
-game_data_fr_POLYNESIA.json
+game_data_fr_WEST_AFRICA.json
