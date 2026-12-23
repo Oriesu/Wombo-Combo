@@ -1026,7 +1026,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 326,
       "original": "I have never paid for something and said 'just transfer me the money later' knowing I would have to chase someone for weeks.",
-      "propuesta": "I have never paid for something and said 'just send me the money later on mobile money' knowing I would have to chase someone for weeks."
+      "propuesta": "I have never paid for something and said 'just send me mobile money later' knowing I would have to chase someone for weeks."
     },
     {
       "ruta": "ios/game_data_en_EAST_AFRICA.json",
@@ -2524,7 +2524,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 326,
       "original": "I have never paid for something and said 'just transfer me the money later' knowing I would have to chase someone for weeks.",
-      "propuesta": "I have never paid for something and said 'just send me the money later on mobile money' knowing I would have to chase someone for weeks."
+      "propuesta": "I have never paid for something and said 'just send me mobile money later' knowing I would have to chase someone for weeks."
     },
     {
       "ruta": "non_ios/game_data_en_EAST_AFRICA.json",
