@@ -198,6 +198,18 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           283
         ]
+      ],
+      "equipos": [
+        [
+          0,
+          128
+        ]
+      ],
+      "beber": [
+        [
+          0,
+          87
+        ]
       ]
     }
   },
@@ -4198,11 +4210,501 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 283,
       "original": "Þú ert óheppin/n: gerðu #### burpees",
       "propuesta": "Hertu upp hugann: gerðu #### burpee-æfingar."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "equipos",
+      "indice": 0,
+      "original": "---- drekkur 1 sopa fyrir hverja einhleypa manneskju í sínu liði.",
+      "propuesta": "----, drekktu 1 sopa fyrir hverja manneskju í liðinu þínu sem er ekki í sambandi."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "equipos",
+      "indice": 1,
+      "original": "---- telur upp í hundrað, fjóra í einu. Ef það tekst villulaust tapar hitt liðið. Ef ekki tapar eigið lið umferðinni og mótherjarnir gefa þér verkefni.",
+      "propuesta": "----, teldu upp í 100 með því að telja fjóra í einu. Ef það tekst villulaust tapar hitt liðið umferðinni. Ef ekki tapar þitt lið og mótherjarnir gefa þér verkefni."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "equipos",
+      "indice": 2,
+      "original": "---- spilar fyrir liðið sitt: fyrir hvern brotinn eða sprunginn símaskjá í liðinu þarf að drekka 1 sopa.",
+      "propuesta": "----, liðið þitt ræður örlögum þínum: drekktu 1 sopa fyrir hvern sprunginn eða rispaðan símaskjá í liðinu þínu."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "equipos",
+      "indice": 3,
+      "original": "---- hefur 10 sekúndur til að nefna 5 lönd sem byrja á sama staf. Ef það tekst tapar hitt liðið; annars eigið lið.",
+      "propuesta": "----, nefndu 5 lönd sem byrja á sama staf á 10 sekúndum. Ef það tekst tapar hitt liðið. Annars tapar þitt lið."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "equipos",
+      "indice": 5,
+      "original": "---- kastar pening úr höfuðhæð í glas. Það eru 3 tilraunir. Ef hann fer ofan í tapar hitt liðið; annars eigið lið.",
+      "propuesta": "----, reyndu að kasta pening ofan í glas úr höfuðhæð. Þú hefur 3 tilraunir. Ef peningurinn fer ofan í tapar hitt liðið. Ef allar þrjár mistakast tapar þitt lið."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "equipos",
+      "indice": 6,
+      "original": "---- ef þú og liðsfélagi þinn viljið kyssast á munninn vinnur ykkar lið. Ef þið kjósið að sleppa því tapar liðið umferðinni.",
+      "propuesta": "----, ef þú og liðsfélagi þinn viljið báðir kyssast á munninn vinnur liðið ykkar. Ef þið kjósið að sleppa áskoruninni tapar liðið ykkar umferðinni."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "equipos",
+      "indice": 7,
+      "original": "---- skoðar föt mótherjanna vandlega í eina mínútu. Svo fer þessi leikmaður út á meðan hitt liðið býr til 6 spurningar um fötin sín. Ef að minnsta kosti 3 svör eru rétt vinnur þitt lið.",
+      "propuesta": "----, skoðaðu föt mótherjanna vandlega í eina mínútu. Farðu svo út á meðan hitt liðið býr til 6 spurningar um fötin sín. Ef þú svarar að minnsta kosti 3 rétt vinnur þitt lið."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "equipos",
+      "indice": 8,
+      "original": "---- stendur frammi fyrir vali fyrir liðið: annaðhvort klárar þessi leikmaður allt glasið einn eða allir liðsfélagar drekka 1 sopa. Nú kemur í ljós hverjir eru alvöru vinir.",
+      "propuesta": "----, liðið þitt þarf að velja hvort þú klárar glasið þitt eða allir liðsfélagarnir drekka 1 sopa hver. Nú kemur í ljós hverjir eru alvöru vinir."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "equipos",
+      "indice": 9,
+      "original": "---- byrjar að segja stafrófið aftur á bak og liðsfélagarnir halda áfram, einn staf hver. Ef einhver klikkar tapar ykkar lið. Ef það tekst tapar hitt liðið.",
+      "propuesta": "----, liðið þitt þarf að þylja stafrófið aftur á bak, einn staf á mann. Ef einhver gerir mistök tapið þið umferðinni. Ef þið komist að A tapar hitt liðið."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "equipos",
+      "indice": 10,
+      "original": "---- byrjar þögn í sínu liði. Í eina mínútu má enginn liðsfélagi gefa frá sér hljóð. Ef einhver talar tapar liðið; annars tapar hitt liðið.",
+      "propuesta": "----, liðið þitt þarf að þegja í eina mínútu. Ef einhver talar tapið þið umferðinni. Ef enginn talar tapar hitt liðið."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "equipos",
+      "indice": 11,
+      "original": "---- velur einn mótherja sem lokar augunum. Sá leikmaður þarf að þekkja 3 hluti bara með snertingu. Ef eitt svar er rangt tapar lið hans. Ef öll svörin eru rétt tapar þitt lið.",
+      "propuesta": "----, veldu leikmann úr hinu liðinu. Með lokuð augu þarf leikmaðurinn að þekkja 3 hluti sem þú réttir honum með því einu að þreifa á þeim. Ef einn hlutur er rangur tapar lið hans. Ef allir þrír eru réttir tapar þitt lið."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "equipos",
+      "indice": 13,
+      "original": "Liðin skiptast á að spyrja hitt liðið ópersónulegra spurninga. Fyrsta liðið sem veit ekki svarið tapar umferðinni.",
+      "propuesta": "Liðin skiptast á að spyrja hvort annað ópersónulegra spurninga. Fyrsta liðið sem veit ekki svarið tapar umferðinni."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "equipos",
+      "indice": 14,
+      "original": "Liðin skiptast á að spyrja persónulegra spurninga. Liðið með óþægilegustu spurninguna vinnur. Það verður að svara spurningunum.",
+      "propuesta": "Liðin skiptast á að spyrja hvort annað persónulegra spurninga og svara þeim. Liðið sem spyr óþægilegustu spurningarinnar vinnur umferðina."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "equipos",
+      "indice": 15,
+      "original": "Lið þess sem verslaði síðast á netinu tapar umferðinni.",
+      "propuesta": "Lið leikmannsins sem keypti síðast eitthvað á netinu tapar umferðinni."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "equipos",
+      "indice": 16,
+      "original": "Liðið með lægsta leikmanninn tapar.",
+      "propuesta": "Liðið með lágvaxnasta leikmanninn tapar umferðinni."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "equipos",
+      "indice": 17,
+      "original": "Hvort lið velur leikmann sem tekur skot, setur glasið á hvolf, leggur fingur á það og fer 5 hringi í kringum það.",
+      "propuesta": "Hvort lið velur leikmann sem tekur skot, setur glasið á hvolf, leggur fingur á það og fer 5 hringi í kringum það. Sá sem klárar fyrst vinnur."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "equipos",
+      "indice": 51,
+      "original": "Hvort lið velur fulltrúa í tískusýningu. Liðið með lakari frammistöðu á tískupallinum tapar.",
+      "propuesta": "Hvort lið velur fulltrúa í tískusýningu. Lið leikmannsins með versta stílinn á sýningarpallinum tapar umferðinni."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "equipos",
+      "indice": 52,
+      "original": "Hvort lið sendir einn fulltrúa út. Svo felur hvort lið 3 hluti á liðsfélögum sínum. Fulltrúarnir fá bundið fyrir augun og 2 mínútur til að finna hluti mótherjanna.",
+      "propuesta": "Hvort lið velur fulltrúa sem fer út úr herberginu. Hinir fela 3 hluti í fötum eða á líkama liðsfélaga sinna. Fulltrúarnir hafa 2 mínútur með bundið fyrir augun til að finna hluti mótherjanna. Liðið sem finnur flesta hluti vinnur."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "equipos",
+      "indice": 54,
+      "original": "Hvort lið velur leikmanninn með bestu lærin. Fulltrúarnir keppa í hnébeygjum í 20 sekúndur.",
+      "propuesta": "Hvort lið velur leikmanninn með bestu lærin. Fulltrúarnir keppa í hnébeygjum í 20 sekúndur. Sá sem gerir flestar vinnur."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "equipos",
+      "indice": 55,
+      "original": "Hvort lið velur fulltrúa í armbeygjukeppni. Lið þess sem gerir færri armbeygjur tapar.",
+      "propuesta": "Hvort lið velur fulltrúa í armbeygjukeppni. Lið þess sem gerir færri armbeygjur tapar umferðinni."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "equipos",
+      "indice": 56,
+      "original": "Hvort lið velur einn fulltrúa. Þeir fylla glas, klára það og spila Flip Cup.",
+      "propuesta": "Hvort lið velur einn fulltrúa. Báðir fylla plastbolla af drykk. Sá sem fyrst klárar drykkinn og nær að láta bollann lenda á hvolfi með einu fingurslagi vinnur."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "equipos",
+      "indice": 58,
+      "original": "Hvort lið velur manneskjuna með dramatískustu söguna um fyrrverandi. Sögurnar eru sagðar með smáatriðum. Sorglegri sagan vinnur.",
+      "propuesta": "Hvort lið velur þann leikmann sem á dramatískustu söguna um fyrrverandi maka. Báðir segja sögurnar ítarlega. Sorglegasta sagan vinnur."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "equipos",
+      "indice": 60,
+      "original": "Allir segja stjörnumerkið sitt. Liðið með fleiri mismunandi stjörnumerki vinnur.",
+      "propuesta": "Allir leikmenn nefna stjörnumerkið sitt. Liðið með flest ólík stjörnumerki vinnur."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "equipos",
+      "indice": 61,
+      "original": "Hvaða lið drakk síðast? Frábært, drekkið aftur.",
+      "propuesta": "Hvaða lið drakk síðast? Frábært. Það lið drekkur aftur."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "equipos",
+      "indice": 62,
+      "original": "Liðið með leikmanninn sem á flest ólesin skilaboð tapar.",
+      "propuesta": "Lið leikmannsins með flest ólesin skilaboð tapar umferðinni."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "equipos",
+      "indice": 63,
+      "original": "Liðið með elsta leikmanninn vinnur.",
+      "propuesta": "Liðið með elsta leikmanninn vinnur umferðina."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "equipos",
+      "indice": 64,
+      "original": "Lið þess leikmanns sem hefur sofið minnst þessa vikuna tapar.",
+      "propuesta": "Lið leikmannsins sem hefur sofið minnst í þessari viku tapar umferðinni."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "equipos",
+      "indice": 65,
+      "original": "Liðið sem á næsta afmælisbarn vinnur.",
+      "propuesta": "Lið leikmannsins sem á afmæli næst vinnur."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "equipos",
+      "indice": 68,
+      "original": "Liðið sem er í fleiri mismunandi litum vinnur.",
+      "propuesta": "Liðið með mesta litafjölbreytni í klæðnaði vinnur."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "equipos",
+      "indice": 71,
+      "original": "Liðið með fleiri göt í líkamanum vinnur.",
+      "propuesta": "Liðið sem er með flest göt í líkamanum samanlagt vinnur."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "equipos",
+      "indice": 72,
+      "original": "Liðið sem á samanlagt fleiri fyrrverandi tapar.",
+      "propuesta": "Liðið með fleiri fyrrverandi maka samanlagt tapar umferðinni."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "equipos",
+      "indice": 73,
+      "original": "Liðið þar sem fleiri nota stefnumótaapp skálar fyrir ástinni og drekkur.",
+      "propuesta": "Liðið þar sem fleiri leikmenn eru með stefnumótaforrit uppsett skálar fyrir ástinni og drekkur."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "equipos",
+      "indice": 74,
+      "original": "Liðið þar sem fleiri nota gleraugu eða linsur tapar.",
+      "propuesta": "Liðið þar sem fleiri leikmenn nota gleraugu eða augnlinsur tapar umferðinni."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "equipos",
+      "indice": 75,
+      "original": "Liðið þar sem fleiri hafa birt eitthvað á TikTok tapar.",
+      "propuesta": "Liðið þar sem fleiri hafa birt eitthvað á TikTok tapar umferðinni."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "equipos",
+      "indice": 76,
+      "original": "Liðið með fleiri dýratattú tapar. Ef fjöldinn er sá sami verður jafntefli.",
+      "propuesta": "Liðið með fleiri húðflúr af dýrum samanlagt tapar umferðinni. Ef fjöldinn er jafn lýkur umferðinni með jafntefli."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "equipos",
+      "indice": 78,
+      "original": "Mótherjarnir skrifa niður 5 lög. ---- velur liðsfélaga sem „syngur“ þau með gelti. Þú hefur 2 mínútur til að giska á öll 5. Ef það tekst tapar hitt liðið; annars þitt lið.",
+      "propuesta": "Mótherjarnir skrifa niður 5 lög. ----, veldu liðsfélaga sem raular lögin eingöngu með „voff voff“ eins og hundur. Þú hefur 2 mínútur til að giska á öll lögin. Ef þú giskar rétt á öll tapar hitt liðið. Annars tapar þitt lið."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "equipos",
+      "indice": 79,
+      "original": "Mótherjarnir skrifa leynilega 5 orð með 4 eða 5 stöfum. ---- velur liðsfélaga sem teiknar stafina með rassinum. Þú hefur 2 mínútur til að giska á öll. Ef það tekst tapar hitt liðið; annars þitt lið.",
+      "propuesta": "Mótherjarnir skrifa leynilega 5 orð með 4 eða 5 stöfum. ----, veldu liðsfélaga sem teiknar stafina í loftið með rassinum. Þú hefur 2 mínútur til að giska á öll orðin. Ef þú giskar rétt á öll tapar hitt liðið. Annars tapar þitt lið."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "equipos",
+      "indice": 81,
+      "original": "Liðið sem á leikmanninn með mest reiðufé á sér vinnur.",
+      "propuesta": "Lið leikmannsins sem er með mest reiðufé á sér vinnur."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "equipos",
+      "indice": 84,
+      "original": "Liðið sem giskar nær útihitanum vinnur.",
+      "propuesta": "Liðið sem giskar næst núverandi útihita vinnur."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "equipos",
+      "indice": 87,
+      "original": "Lið þess leikmanns sem birti síðast eitthvað á Instagram tapar.",
+      "propuesta": "Lið leikmannsins sem birti síðast eitthvað á Instagram tapar umferðinni."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "equipos",
+      "indice": 91,
+      "original": "Sá sem dreymdi skrýtnasta draum vikunnar segir frá honum. Lið þeirrar manneskju vinnur.",
+      "propuesta": "Leikmaðurinn sem dreymdi skrýtnasta draum vikunnar segir frá honum. Lið hans vinnur."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "equipos",
+      "indice": 94,
+      "original": "Sá sem hefur verið lengst í fjarsambandi vinnur fyrir sitt lið.",
+      "propuesta": "Leikmaðurinn sem hefur verið lengst í fjarsambandi tryggir sínu liði sigur."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "equipos",
+      "indice": 95,
+      "original": "Fyrsta liðið sem tekur hópsjálfu þar sem allir eru í sömu stellingu vinnur.",
+      "propuesta": "Fyrsta liðið sem tekur hópsjálfu þar sem allir gera sömu grettu eða hreyfingu vinnur."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "equipos",
+      "indice": 99,
+      "original": "Fyrsti leikmaðurinn sem nær myndsímtali við einhvern sem er ekki hér vinnur fyrir sitt lið.",
+      "propuesta": "Fyrsti leikmaðurinn sem nær myndsímtali við einhvern sem er ekki á staðnum tryggir sínu liði sigur."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "equipos",
+      "indice": 100,
+      "original": "Til hamingju með snillinginn sem stakk upp á þessum leik. Lið þessarar manneskju vinnur sjálfkrafa umferðina.",
+      "propuesta": "Til hamingju með snillinginn sem stakk upp á þessum leik. Lið viðkomandi vinnur umferðina sjálfkrafa."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "equipos",
+      "indice": 111,
+      "original": "Liðið sem hefur flest úr og hringir samtals vinnur",
+      "propuesta": "Liðið sem er með flest úr og hringa samanlagt vinnur."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "equipos",
+      "indice": 116,
+      "original": "Skiptist á að móðga hitt liðið eins skapandi og mögulegt er án endurtekninga. Fyrsta liðið sem verður uppiskroppa með hugmyndir tapar.",
+      "propuesta": "Liðin skiptast á að móðga hvort annað á skapandi hátt án endurtekninga. Fyrsta liðið sem verður uppiskroppa með hugmyndir tapar umferðinni."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "equipos",
+      "indice": 118,
+      "original": "Skiptist á að nefna afsakanir til að hætta við djamm. Fyrsta liðið sem endurtekur sig eða festist tapar.",
+      "propuesta": "Liðin skiptast á að nefna afsakanir fyrir að hætta við að fara út. Liðið sem endurtekur afsökun eða verður uppiskroppa með hugmyndir tapar umferðinni."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "equipos",
+      "indice": 119,
+      "original": "Næstu 2 umferðir má enginn snerta liðsfélaga sinn. Ef tveir liðsfélagar snertast tapar lið þeirra þeirri umferð.",
+      "propuesta": "Næstu 2 umferðir mega liðsfélagar ekki snerta hver annan. Ef tveir liðsfélagar snertast tapar lið þeirra þeirri umferð."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "equipos",
+      "indice": 121,
+      "original": "Hver þarf að vakna fyrst á morgnana? Lið þeirrar manneskju tapar.",
+      "propuesta": "Hver er með vekjaraklukkuna stillta á allra fyrsta tímann á morgun? Lið viðkomandi tapar umferðinni."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "equipos",
+      "indice": 122,
+      "original": "Lið þess leikmanns sem fór síðast á klósettið tapar.",
+      "propuesta": "Lið leikmannsins sem fór síðast á klósettið tapar umferðinni."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "equipos",
+      "indice": 123,
+      "original": "Ef annað liðið er fjölmennara tapar það umferðinni til að jafna forskotið. Ef liðin eru jafn fjölmenn verður jafntefli.",
+      "propuesta": "Ef annað liðið hefur fleiri leikmenn tapar stærra liðið þessari umferð til að jafna forskotið. Ef liðin eru jafnstór lýkur umferðinni með jafntefli."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "equipos",
+      "indice": 126,
+      "original": "Hver leikmaður sem er í einhverju rauðu fær eitt stig fyrir sitt lið. Liðið með færri stig tapar.",
+      "propuesta": "Hver leikmaður sem klæðist einhverju rauðu fær 1 stig fyrir sitt lið. Liðið með færri stig tapar umferðinni."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "equipos",
+      "indice": 127,
+      "original": "Einn fulltrúi úr hvoru liði heldur ísmola í hnefanum þar til hann bráðnar. Lið þess sem gefst upp fyrst tapar.",
+      "propuesta": "Einn fulltrúi úr hvoru liði heldur á ísmola í krepptum hnefa þar til hann bráðnar. Lið þess sem sleppir fyrst tapar umferðinni."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "beber",
+      "indice": 8,
+      "original": "Lægsti leikmaðurinn drekkur — kannski hjálpar það við vöxtinn.",
+      "propuesta": "Lágvaxnasti leikmaðurinn drekkur: það besta kemur í litlum umbúðum."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "beber",
+      "indice": 19,
+      "original": "Sá sem segir alltaf „ég mæti eftir 5 mínútur“ en kemur miklu seinna drekkur.",
+      "propuesta": "Sá sem segir alltaf „ég er fimm mínútur í burtu“ drekkur."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "beber",
+      "indice": 28,
+      "original": "Sá sem tók síðast þátt í þreföldum kossi drekkur.",
+      "propuesta": "Sá sem tók síðast þátt í kossi þriggja manneskja samtímis drekkur."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "beber",
+      "indice": 29,
+      "original": "Sá sem hefur drukkið mest drekkur.",
+      "propuesta": "Sá sem er fullastur drekkur."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "beber",
+      "indice": 30,
+      "original": "Sá sem hefur drukkið minnst drekkur.",
+      "propuesta": "Sá sem er edrúastur drekkur."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "beber",
+      "indice": 31,
+      "original": "Drekktu 1 sopa fyrir hverja ólesna tilkynningu.",
+      "propuesta": "Drekktu 1 sopa fyrir hverja ólesna tilkynningu í símanum þínum."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "beber",
+      "indice": 33,
+      "original": "Sá sem daðrar mest drekkur.",
+      "propuesta": "Sá sem er heppnastur í að næla sér í einhvern drekkur."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "beber",
+      "indice": 35,
+      "original": "Allir í inniskóm eða sandölum drekka.",
+      "propuesta": "Allir í tábergssandölum drekka."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "beber",
+      "indice": 49,
+      "original": "Reykingamenn drekka",
+      "propuesta": "Allir sem reykja drekka."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "beber",
+      "indice": 51,
+      "original": "Allir sem vilja fá að ríða í kvöld drekka; 2 sopa ef þeir halda líka að það muni gerast.",
+      "propuesta": "Allir sem vilja stunda kynlíf í dag drekka. Drekktu 2 sopa ef þú heldur að það muni í raun gerast."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "beber",
+      "indice": 52,
+      "original": "Fólk af Fiskunum merki drykkur",
+      "propuesta": "Allir í stjörnumerkinu Fiskunum drekka."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "beber",
+      "indice": 59,
+      "original": "Þeir sem eru með bilaðan eða rispaðan farsímaskjá drekka",
+      "propuesta": "Allir með sprunginn eða rispaðan símaskjá drekka."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "beber",
+      "indice": 62,
+      "original": "Allir með tattú drekka.",
+      "propuesta": "Allir með húðflúr drekka."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "beber",
+      "indice": 63,
+      "original": "Einstæðir drekka",
+      "propuesta": "Allir einhleypir drekka."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "beber",
+      "indice": 65,
+      "original": "Allir með fleiri en 3 tattú drekka.",
+      "propuesta": "Allir með fleiri en 3 húðflúr drekka."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "beber",
+      "indice": 81,
+      "original": "Nefndu fullt nafn hvers leikmanns. Drekktu fyrir hver mistök.",
+      "propuesta": "Nefndu eftirnafn hvers leikmanns. Drekktu 1 sopa fyrir hvert rangt svar."
     }
   ],
   "siguiente": [
     "non_ios",
-    "equipos",
+    "yoNuncaFrases",
     0
   ]
 }
