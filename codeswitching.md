@@ -3433,3 +3433,8 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 
 - Detectar transliteraciones latinas de vocabulario local pegadas a texto bengalí: `nakoŋ`, `nok-honba`, `thakpa pamliba`, `thugaihon-u`, `heijill-o`, `tai-hon-ganu`, `koir-o`, `chur-o`, `piro`. No son necesariamente préstamos ingleses; corregir la escritura y la expresión en contexto.
 - Revisar la mezcla de Meitei Mayek y escritura bengalí en una misma oración o baraja, además de intrusiones puntuales de otros alfabetos (p. ej. malayalam). No confundir una escritura válida de la lengua con un error universal: esta decisión se refiere al catálogo bengalí existente. Conservar marcas, siglas, títulos y préstamos técnicos genuinos.
+
+### Mon (`mnw`)
+
+- Detectar intrusiones de escrituras ajenas (han, tailandés, jemer, devanagari, bengalí), y secuencias enteras en chino (p. ej. `我从来没有`, `每个玩家`) o inglés.
+- Revisar interferencia birmana en el mismo alfabeto, p. ej. `မေးခွန်း`, `ခေါင်း`, `ကြောင်`, `ဖွင့်`, `ပိုက်ဆံ`; comprobar contexto y uso real antes de sustituir. No trasladar automáticamente el criterio a catálogos birmanos.
