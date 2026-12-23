@@ -208,6 +208,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           32
         ]
+      ],
+      "frikiQuestions": [
+        [
+          0,
+          22
+        ]
       ]
     }
   },
@@ -4684,11 +4690,60 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 32,
       "original": "गेम में दू बेर तू दोसरा खिलाड़ी से अपना बदले चुनौती पूरा करवा सकऽ हई। एक बेर तोरा दोसरा खिलाड़ी के बदले चुनौती पूरा करे पड़तउ। अगर ई कइले बिना गेम खतम हो गेल, त ऊ सब बदला ले सकऽ हथ",
       "propuesta": "गेम में दू बेर तू दोसरा खिलाड़ी से अपना बदले चुनौती पूरा करवा सकऽ हउ। एक बेर तोरा दोसरा खिलाड़ी के चुनौती पूरा करे पड़तउ। अगर ई कइले बिना गेम खतम हो गेल, त बाकी खिलाड़ी तोरा से बदला ले सकऽ हइ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "frikiQuestions",
+      "indice": 1,
+      "original": "बारी-बारी यूरोप के राजधानी के नाम बोलऽ",
+      "propuesta": "बारी-बारी यूरोप के राजधानी सभ के नाम बोलऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "frikiQuestions",
+      "indice": 2,
+      "original": "बारी-बारी बिहार-झारखंड के मशहूर खाना के नाम बोलऽ",
+      "propuesta": "बारी-बारी बिहार-झारखंड के मशहूर पकवान के नाम बोलऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "frikiQuestions",
+      "indice": 8,
+      "original": "बारी-बारी «The Simpsons» के मशहूर डायलॉग बोलऽ",
+      "propuesta": "बारी-बारी «पंचायत» वेब सीरीज के मशहूर डायलॉग बोलऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "frikiQuestions",
+      "indice": 9,
+      "original": "बारी-बारी बिहार-झारखंड से जुड़ल भारतीय फुटबॉल खिलाड़ी के नाम बोलऽ",
+      "propuesta": "बारी-बारी भारतीय फुटबॉल खिलाड़ी के नाम बोलऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "frikiQuestions",
+      "indice": 16,
+      "original": "बारी-बारी «The Simpsons» के पात्र के नाम बोलऽ",
+      "propuesta": "बारी-बारी «द सिम्पसन्स» के किरदार के नाम बोलऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "frikiQuestions",
+      "indice": 18,
+      "original": "बारी-बारी Kama Sutra के पोज़िशन के नाम बोलऽ",
+      "propuesta": "बारी-बारी कामसूत्र के आसन के नाम बोलऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "frikiQuestions",
+      "indice": 20,
+      "original": "बारी-बारी «पीए» के अलग-अलग चलताऊ शब्द बोलऽ। अभिव्यक्ति भी चलेतइ",
+      "propuesta": "बारी-बारी «पीए» के पर्यायवाची शब्द बोलऽ। मुहावरा भी चलतइ"
     }
   ],
   "siguiente": [
     "non_ios",
-    "frikiQuestions",
+    "challenges123",
     0
   ]
 }
