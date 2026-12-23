@@ -230,13 +230,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_ha.json",
       "lista": "frikiQuestions",
-      "indice": 1,
-      "original": "Ku bi juna kuna faɗin manyan biranen Turai",
-      "propuesta": "Ku bi juna kuna faɗin sunayen manyan biranen ƙasashen Turai (birnin tarayyar kowace ƙasa)"
-    },
-    {
-      "ruta": "ios/game_data_ha.json",
-      "lista": "frikiQuestions",
       "indice": 3,
       "original": "Ku bi juna kuna faɗin sunayen kama-karya",
       "propuesta": "Ku bi juna kuna faɗin sunayen masu mulkin kama-karya"
@@ -1304,13 +1297,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 12,
       "original": "Ka cire gashin jikin marar gida da haƙoranka, ko gorilla da cocaine ya hau kansa ya yi maka al'aura da duk ƙarfinsa?",
       "propuesta": "Ka cire gashin jikin marar gida da haƙoranka, ko gorilla da ke cikin mayen hodar iblis ya yi maka wasa da al'aura da duk ƙarfinsa?"
-    },
-    {
-      "ruta": "ios/game_data_ha.json",
-      "lista": "preferencias",
-      "indice": 13,
-      "original": "Ka farka a boot ɗin mota ba ka san yadda ka isa ba, ko ka buɗe boot ɗinka ka ga wani yana barci a ciki?",
-      "propuesta": "Ka farka a ɗakin kaya na bayan mota ba ka san yadda ka isa wurin ba, ko ka buɗe nakan motarka ka ga wani yana barci a ciki?"
     },
     {
       "ruta": "ios/game_data_ha.json",
@@ -3530,13 +3516,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 91,
       "original": "Ban taɓa zagayawa sau da yawa don samun filin ajiye motoci ba saboda ban biya Yuro biyu ba.",
       "propuesta": "Ban taɓa zagayawa da mota ina neman wurin ajiye mota kyauta don kawai in guje wa biyan kuɗin da ya kai dala 2 na Amurka ba."
-    },
-    {
-      "ruta": "ios/game_data_ha.json",
-      "lista": "yoNuncaFrases",
-      "indice": 92,
-      "original": "Ban taba cin bashin kasa da Yuro biyu ba kuma na yi fatan a asirce cewa wani zai manta da shi.",
-      "propuesta": "Ban taɓa bin bashi na kuɗin da bai kai dala 2 na Amurka ba ina fatan wanda yake bina zai manta da bashin ba."
     },
     {
       "ruta": "ios/game_data_ha.json",
@@ -6390,13 +6369,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "non_ios/game_data_ha.json",
       "lista": "frikiQuestions",
-      "indice": 1,
-      "original": "Ku bi juna kuna faɗin manyan biranen Turai",
-      "propuesta": "Ku bi juna kuna faɗin sunayen manyan biranen ƙasashen Turai (birnin tarayyar kowace ƙasa)"
-    },
-    {
-      "ruta": "non_ios/game_data_ha.json",
-      "lista": "frikiQuestions",
       "indice": 3,
       "original": "Ku bi juna kuna faɗin sunayen kama-karya",
       "propuesta": "Ku bi juna kuna faɗin sunayen masu mulkin kama-karya"
@@ -7471,13 +7443,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 14,
       "original": "Ka cire gashin jikin marar gida da haƙoranka, ko gorilla da cocaine ya hau kansa ya yi maka al'aura da duk ƙarfinsa?",
       "propuesta": "Ka cire gashin jikin marar gida da haƙoranka, ko gorilla da ke cikin mayen hodar iblis ya yi maka wasa da al'aura da duk ƙarfinsa?"
-    },
-    {
-      "ruta": "non_ios/game_data_ha.json",
-      "lista": "preferencias",
-      "indice": 15,
-      "original": "Ka farka a boot ɗin mota ba ka san yadda ka isa ba, ko ka buɗe boot ɗinka ka ga wani yana barci a ciki?",
-      "propuesta": "Ka farka a ɗakin kaya na bayan mota ba ka san yadda ka isa wurin ba, ko ka buɗe nakan motarka ka ga wani yana barci a ciki?"
     },
     {
       "ruta": "non_ios/game_data_ha.json",
@@ -10180,13 +10145,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 91,
       "original": "Ban taɓa zagayawa sau da yawa don samun filin ajiye motoci ba saboda ban biya Yuro biyu ba.",
       "propuesta": "Ban taɓa zagayawa da mota ina neman wurin ajiye mota kyauta don kawai in guje wa biyan kuɗin da ya kai dala 2 na Amurka ba."
-    },
-    {
-      "ruta": "non_ios/game_data_ha.json",
-      "lista": "yoNuncaFrases",
-      "indice": 92,
-      "original": "Ban taba cin bashin kasa da Yuro biyu ba kuma na yi fatan a asirce cewa wani zai manta da shi.",
-      "propuesta": "Ban taɓa bin bashi na kuɗin da bai kai dala 2 na Amurka ba ina fatan wanda yake bina zai manta da bashin ba."
     },
     {
       "ruta": "non_ios/game_data_ha.json",
@@ -12910,6 +12868,62 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 297,
       "original": "Kura",
       "propuesta": "Dila"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "frikiQuestions",
+      "indice": 1,
+      "original": "Ku bi juna kuna faɗin manyan biranen Turai",
+      "propuesta": "Ku bi juna kuna faɗin sunayen manyan biranen kowace ƙasa ta Turai"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 35,
+      "original": "Faɗi abubuwa 3 da za ka yi a fim ɗin batsarka",
+      "propuesta": "Faɗi abubuwa 3 da za ka yi a fim ɗinka na batsa"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 13,
+      "original": "Ka farka a boot ɗin mota ba ka san yadda ka isa ba, ko ka buɗe boot ɗinka ka ga wani yana barci a ciki?",
+      "propuesta": "Ka farka a ɗakin kaya na bayan mota ba ka san yadda ka isa wurin ba, ko ka buɗe ɗakin kaya na bayan motarka ka ga wani yana barci a ciki?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "yoNuncaFrases",
+      "indice": 92,
+      "original": "Ban taba cin bashin kasa da Yuro biyu ba kuma na yi fatan a asirce cewa wani zai manta da shi.",
+      "propuesta": "Ban taɓa kasancewa ina da bashin wani na kuɗin da bai kai dala 2 na Amurka ba ina fatan zai manta da bashin a ɓoye."
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "frikiQuestions",
+      "indice": 1,
+      "original": "Ku bi juna kuna faɗin manyan biranen Turai",
+      "propuesta": "Ku bi juna kuna faɗin sunayen manyan biranen kowace ƙasa ta Turai"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 35,
+      "original": "Faɗi abubuwa 3 da za ka yi a fim ɗin batsarka",
+      "propuesta": "Faɗi abubuwa 3 da za ka yi a fim ɗinka na batsa"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 15,
+      "original": "Ka farka a boot ɗin mota ba ka san yadda ka isa ba, ko ka buɗe boot ɗinka ka ga wani yana barci a ciki?",
+      "propuesta": "Ka farka a ɗakin kaya na bayan mota ba ka san yadda ka isa wurin ba, ko ka buɗe ɗakin kaya na bayan motarka ka ga wani yana barci a ciki?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "yoNuncaFrases",
+      "indice": 92,
+      "original": "Ban taba cin bashin kasa da Yuro biyu ba kuma na yi fatan a asirce cewa wani zai manta da shi.",
+      "propuesta": "Ban taɓa kasancewa ina da bashin wani na kuɗin da bai kai dala 2 na Amurka ba ina fatan zai manta da bashin a ɓoye."
     }
   ],
   "siguiente": null
