@@ -135,7 +135,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          99
+          199
         ]
       ]
     },
@@ -2010,12 +2010,299 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 99,
       "original": "מעולם לא השארתי מיכל במקרר כל כך הרבה זמן שהיה מפחיד לפתוח אותו.",
       "propuesta": "מעולם לא השארתי קופסה במקרר כל כך הרבה זמן שכבר פחדתי לפתוח אותה."
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 100,
+      "original": "מעולם לא השארתי תקלה או פגם ללא תיקון במשך חודשים כי \"זה עדיין עובד\".",
+      "propuesta": "מעולם לא השארתי משהו מקולקל במשך חודשים בלי לתקן אותו כי «זה עדיין עובד»."
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 101,
+      "original": "מעולם לא הורדתי אפליקציה, פתחתי אותה פעם אחת ולעולם לא שוב.",
+      "propuesta": "מעולם לא הורדתי אפליקציה, פתחתי אותה פעם אחת ולא השתמשתי בה שוב."
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 104,
+      "original": "מעולם לא החזרתי ברכה שלא הופנתה אלי בפועל.",
+      "propuesta": "מעולם לא נופפתי לשלום או אמרתי שלום בחזרה למישהו שבעצם בירך מישהו אחר."
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 109,
+      "original": "מעולם לא אמרתי שאני לא אוהב את חג המולד ואז לקחתי את החגים די ברצינות.",
+      "propuesta": "מעולם לא אמרתי שאני לא אוהב/ת את פסח ואז לקחתי את כל ענייני החג ממש ברצינות."
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 110,
+      "original": "אף פעם לא אמרתי שאני אוהב סרט כי לא רציתי להתווכח עם אף אחד.",
+      "propuesta": "מעולם לא אמרתי שאהבתי סרט רק כי לא רציתי להתווכח עם אף אחד."
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 111,
+      "original": "מעולם לא אמרתי \"כפי שהסביר בן זוגי\" כי לא היה לי מושג מה להוסיף.",
+      "propuesta": "מעולם לא אמרתי «כמו שהחבר/ה שלי לכיתה הסביר/ה» כי לא היה לי מושג מה להוסיף."
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 112,
+      "original": "מעולם לא אמרתי \"אני מגיע\" מבלי שעדיין יצאתי מהבית.",
+      "propuesta": "מעולם לא אמרתי «אני כמעט מגיע/ה» כשעוד בכלל לא יצאתי מהבית."
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 114,
+      "original": "מעולם לא אמרתי \"לא אכפת לי\" על משהו שברור שלא היה אכפת לי ממנו.",
+      "propuesta": "מעולם לא אמרתי «לא אכפת לי» על משהו שברור שהיה לי אכפת ממנו."
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 115,
+      "original": "מעולם לא אמרתי \"מגיע לי\" לפני קבלת החלטה פיננסית מצערת.",
+      "propuesta": "מעולם לא אמרתי «מגיע לי» רגע לפני החלטה כספית שהתחרטתי עליה."
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 116,
+      "original": "מעולם לא אמרתי \"זה לא לבקר\" כשהייתי מאוד ברור שאני הולך לבקר.",
+      "propuesta": "מעולם לא אמרתי «לא בקטע שיפוטי, אבל...» רגע לפני ששפטתי מישהו."
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 117,
+      "original": "מעולם לא אמרתי \"בגלל זה אני משלם מיסים\" על משהו שכנראה לא היה קשור למיסים שלי.",
+      "propuesta": "מעולם לא אמרתי «בשביל זה אני משלם/ת מיסים» על משהו שכנראה לא היה קשור למיסים שלי."
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 118,
+      "original": "מעולם לא אמרתי \"איזה טלפון נייד מחורבן\" כשהבעיה הייתה ברורה שלי.",
+      "propuesta": "מעולם לא אמרתי «איזה טלפון מחורבן» כשהיה ברור שהבעיה הייתה אצלי."
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 120,
+      "original": "מעולם לא אמרתי \"אחד והלכנו\" בידיעה מצוינת שזה היה שקר.",
+      "propuesta": "מעולם לא אמרתי «עוד דרינק אחד והולכים» כשידעתי מצוין שזה שקר."
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 121,
+      "original": "מעולם לא אמרתי \"עשיתי את זה\" כשצפיתי בספורט מקצועי מהספה.",
+      "propuesta": "מעולם לא אמרתי «פעם גם אני הייתי עושה את זה» כשצפיתי בספורט מקצועי מהספה."
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 122,
+      "original": "מעולם לא אמרתי \"אני לא שופט\" מיד לפני השיפוט.",
+      "propuesta": "מעולם לא אמרתי «אני לא שופט/ת» רגע לפני ששפטתי מישהו."
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 123,
+      "original": "מעולם לא התווכחתי על איך יש להניח את גליל נייר הטואלט.",
+      "propuesta": "מעולם לא התווכחתי על הכיוון שבו צריך לתלות את גליל נייר הטואלט."
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 124,
+      "original": "מעולם לא התווכחתי על הטמפרטורה של מיזוג האוויר.",
+      "propuesta": "מעולם לא התווכחתי על הטמפרטורה של המזגן."
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 125,
+      "original": "מעולם לא התווכחתי ברצינות אם פיצה אננס צריכה להתקיים.",
+      "propuesta": "מעולם לא התווכחתי ברצינות אם בכלל צריך להיות דבר כזה פיצה עם אננס."
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 127,
+      "original": "אף פעם לא ממש נהניתי מדרמה שממש לא הייתה קשורה אליי.",
+      "propuesta": "מעולם לא נהניתי קצת יותר מדי מדרמה שלא הייתה קשורה אליי בכלל."
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 129,
+      "original": "מעולם לא ביליתי לילה בחוף",
+      "propuesta": "מעולם לא ישנתי בחוף הים"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 137,
+      "original": "מעולם לא התחלתי ללמוד ברצינות בלילה הקודם.",
+      "propuesta": "מעולם לא התחלתי ללמוד ברצינות רק בלילה שלפני המבחן."
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 138,
+      "original": "מעולם לא התחלתי דיאטה ביום שני ושלחתי אותה לעזאזל לפני יום רביעי.",
+      "propuesta": "מעולם לא התחלתי דיאטה ביום ראשון וזרקתי אותה לעזאזל לפני יום שלישי."
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 141,
+      "original": "מעולם לא חזרתי על ויכוח בדמיוני וניצחתי בגדול.",
+      "propuesta": "מעולם לא ערכתי ויכוח שלם בדמיון וניצחתי בו בענק."
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 143,
+      "original": "מעולם לא נכנסתי לחדר ושכחתי לגמרי למה אני הולך.",
+      "propuesta": "מעולם לא נכנסתי לחדר ושכחתי לגמרי בשביל מה נכנסתי."
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 144,
+      "original": "מעולם לא הגשתי מאמר מבלי לקרוא אותו מחדש כי העדפתי לא לדעת.",
+      "propuesta": "מעולם לא הגשתי עבודה בלי לקרוא אותה שוב כי העדפתי לא לדעת מה יצא."
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 145,
+      "original": "מעולם לא שלחתי העברה ניידת עם קונספט שיכול לשמש כראיה שיפוטית.",
+      "propuesta": "מעולם לא העברתי כסף בביט עם תיאור תשלום שיכול לשמש ראיה בבית משפט."
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 148,
+      "original": "מעולם לא הקאתי בזמן נשיקה",
+      "propuesta": "מעולם לא עשיתי גרעפס באמצע נשיקה"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 153,
+      "original": "מעולם לא חיכיתי ליום התשלום כאילו היה חג המולד.",
+      "propuesta": "מעולם לא חיכיתי ליום המשכורת כאילו הוא חג."
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 155,
+      "original": "מעולם לא הצצתי לחדר הלבשה של המגדר שאני נמשך/ת אליו",
+      "propuesta": "מעולם לא הצצתי לחדר ההלבשה של בני או בנות המין שאליו אני נמשך/ת"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 159,
+      "original": "מעולם לא נכנסתי לפרנדזון",
+      "propuesta": "מעולם לא התייחסו אליי רק כידיד/ה כשהייתי מעוניין/ת ביותר מזה"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 162,
+      "original": "מעולם לא הגזמתי באנקדוטה עד שזו הייתה בדיה טכנית.",
+      "propuesta": "מעולם לא הגזמתי בסיפור עד שכמעט כולו הפך למומצא."
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 164,
+      "original": "מעולם לא החמצתי שיעור ואז כעסתי כי הם הסבירו משהו חשוב.",
+      "propuesta": "מעולם לא הברזתי משיעור ואז התעצבנתי כי דווקא בו הסבירו משהו חשוב."
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 168,
+      "original": "מעולם לא העמדתי פנים שאני מכירה שיר כדי לא להיראות כמו סבא.",
+      "propuesta": "מעולם לא העמדתי פנים שאני מכיר/ה שיר כדי לא להיראות זקן/ה."
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 169,
+      "original": "מעולם לא התיימרתי להבין את הסוף של סרט.",
+      "propuesta": "מעולם לא העמדתי פנים שהבנתי את הסוף של סרט."
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 170,
+      "original": "מעולם לא התיימרתי להבין מה מוסכניק הסביר לי כדי שלא ייראה שהם יכולים בקלות להונות אותי.",
+      "propuesta": "מעולם לא העמדתי פנים שאני מבין/ה את מה שהמוסכניק מסביר כדי שלא יחשוב שקל לעבוד עליי."
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 171,
+      "original": "מעולם לא התיימרתי להיות מרוכז בטלפון שלי כדי להימנע מלומר שלום למישהו.",
+      "propuesta": "מעולם לא העמדתי פנים שאני מרוכז/ת בטלפון כדי להימנע מלהגיד שלום למישהו."
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 174,
+      "original": "מעולם לא זייפתי בעיות טכניות כדי להצדיק משהו שפשוט לא עשיתי.",
+      "propuesta": "מעולם לא המצאתי תקלה טכנית כדי לתרץ משהו שפשוט לא עשיתי."
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 175,
+      "original": "מעולם לא העמדתי פנים שאני מזהה מישהו שהכיר אותי בבירור ולא היה לי מושג מי הם.",
+      "propuesta": "מעולם לא העמדתי פנים שאני מזהה מישהו שמכיר אותי בבירור כשלא היה לי שמץ של מושג מי זה."
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 176,
+      "original": "מעולם לא העמדתי פנים שאני יודע על כדורגל במהלך שיחה.",
+      "propuesta": "מעולם לא העמדתי פנים שאני מבין/ה בכדורגל במהלך שיחה."
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 180,
+      "original": "מעולם לא עשיתי סקס עם אדם מאותו מגדר",
+      "propuesta": "מעולם לא עשיתי סקס עם מישהו או מישהי מאותו המין שלי"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 191,
+      "original": "מעולם לא עשיתי סקס בחוץ",
+      "propuesta": "מעולם לא עשיתי סקס ביער"
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    100
+    200
   ]
 }
 <!-- AUDIT-END -->
