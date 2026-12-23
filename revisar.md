@@ -130,7 +130,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          359
+          720
         ]
       ]
     },
@@ -2453,12 +2453,530 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 353,
       "original": "Eg havi ongantíð mist meira enn 100 evrur í einum kasino.",
       "propuesta": "Eg havi ongantíð tapt meira enn 750 krónur í einum kasino."
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 395,
+      "original": "Eg havi ongantíð klórað mær í kloyvuni alment",
+      "propuesta": "Eg havi ongantíð klórað mær við kynsgøgnini á almennum stað"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 397,
+      "original": "Eg havi ongantíð sagt nei til ein trekant",
+      "propuesta": "Eg havi ongantíð sagt nei til at hava sex við tveimum øðrum"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 398,
+      "original": "Eingin hevur nakrantíð kastað innihaldið úr einum glasi í høvdið á mær",
+      "propuesta": "Eingin hevur nakrantíð kastað ein drykk í andlitið á mær"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 405,
+      "original": "Eg havi ongantíð fingið ein lúsing fyri at royna at score onkran",
+      "propuesta": "Eg havi ongantíð fingið ein lúsing fyri at leggja eftir onkrum"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 413,
+      "original": "Eg havi ongantíð kannað navnið tríggjar ferðir áðrenn eina peningaflyting av ótta fyri at senda pengar til ein fremmandan.",
+      "propuesta": "Eg havi ongantíð kannað navnið tríggjar ferðir áðrenn eina MobilePay-flyting av ótta fyri at senda pengar til ein fremmandan."
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 416,
+      "original": "Eg havi ongantíð stolið nakað, sum var meira enn 50 evrur vert.",
+      "propuesta": "Eg havi ongantíð stolið nakað, sum var meira enn 375 krónur vert."
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 420,
+      "original": "Eg havi ongantíð oyðilagt eitt kondom",
+      "propuesta": "Eg havi ongantíð skrætt eitt kondom sundur"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 426,
+      "original": "Eg havi ongantíð ferðast uttanlands",
+      "propuesta": "Eg eri ongantíð farin úr mínum egna landi"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 437,
+      "original": "Eg havi ongantíð verið tann triði persónurin í einum ótrúskaparsambandi",
+      "propuesta": "Eg havi ongantíð verið loyniligi elskarin hjá onkrum"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 449,
+      "original": "Eg eri ongantíð vorðin tikin high, tá eg kom heim",
+      "propuesta": "Eg eri ongantíð vorðin tikin ávirkað/ur av rúsevnum, tá eg kom heim"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 451,
+      "original": "Eg eri ongantíð vorðin tikin í at hava sex av svigerforeldrunum",
+      "propuesta": "Eg eri ongantíð vorðin tikin í at hava sex av verforeldrunum"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 454,
+      "original": "Eg havi ongantíð verið voyeur",
+      "propuesta": "Eg havi ongantíð lúrt eftir øðrum naknum ella havandi sex"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 459,
+      "original": "Eg havi ongantíð stalkerað onkran, sum er her",
+      "propuesta": "Eg havi ongantíð njósnast eftir onkrum her á netinum"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 461,
+      "original": "Eg havi ongantíð lagt nakað á sosialar miðlar bara fyri at fáa crushið at svara",
+      "propuesta": "Eg havi ongantíð lagt nakað út á sosialar miðlar bara fyri at fáa tann, mær dámdi, at svara"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 463,
+      "original": "Eg havi ongantíð havt alkoholforgiftning so álvarsama, at eg endaði í koma",
+      "propuesta": "Eg havi ongantíð fingið alkoholforgiftning"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 467,
+      "original": "Eg havi ongantíð verið jaloux upp á onkran, sum er her",
+      "propuesta": "Eg havi ongantíð verið øvundsjúk/ur upp á onkran, sum er her"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 490,
+      "original": "Eg havi ongantíð havt sex, meðan eg var high",
+      "propuesta": "Eg havi ongantíð havt sex, meðan eg var ávirkað/ur av rúsevnum"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 501,
+      "original": "Eg havi ongantíð havt ein vin við fyrimunum",
+      "propuesta": "Eg havi ongantíð havt ein vin, sum eg eisini havi havt sex við"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 503,
+      "original": "Eg havi ongantíð havt ein erotiskan dreym um onkran, sum er her",
+      "propuesta": "Eg havi ongantíð fingið útloysing í einum dreymi um onkran her"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 504,
+      "original": "Eg havi ongantíð hildið, at eg var við barn, uttan at vera tað",
+      "propuesta": "Eg havi ongantíð verið bangin fyri, at ein óætlað viðgonga var í umbúnað"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 510,
+      "original": "Eg havi ongantíð havt eina playlistu við einum navni, eg hevði skammast við at vísa.",
+      "propuesta": "Eg havi ongantíð havt ein spælingarlista við einum navni, eg hevði skammast við at vísa."
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 513,
+      "original": "Eg eri ongantíð endað/ur á sjúkrahúsinum eftir eina veitslu",
+      "propuesta": "Eg eri ongantíð endað/ur á sjúkrahúsinum eftir ein túr í býin"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 516,
+      "original": "Eg havi ongantíð roynt at score fyri stuttleika og fingið betri úrslit enn væntað",
+      "propuesta": "Eg havi ongantíð lagt eftir onkrum fyri stuttleika, har tað riggaði betur enn væntað"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 525,
+      "original": "Eg havi ongantíð smurt sjokolátu á onkran",
+      "propuesta": "Eg havi ongantíð smurt sjokolátu um allan kroppin á onkrum"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 532,
+      "original": "Eg havi ongantíð brúkt innlegg fyri at síggja størri út",
+      "propuesta": "Eg havi ongantíð brúkt innlegg fyri at fáa ein kroppspart at síggja størri út"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 545,
+      "original": "Eg havi ongantíð brúkt sexleikutoy",
+      "propuesta": "Eg havi ongantíð brúkt sexleikutól"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 552,
+      "original": "Eg havi ongantíð sæð eitt av foreldrunum high",
+      "propuesta": "Eg havi ongantíð sæð eitt av foreldrunum ávirkað av rúsevnum"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 555,
+      "original": "Eg havi ongantíð sæð gayporno",
+      "propuesta": "Eg havi ongantíð sæð porno við samkyndum"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 560,
+      "original": "Eg havi ongantíð spýtt framman fyri persóninum, eg var forelskað/ur í",
+      "propuesta": "Eg havi ongantíð spýð framman fyri persóninum, mær dámdi"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 562,
+      "original": "Eg havi ongantíð spýð ella pissað á ein vin",
+      "propuesta": "Eg havi ongantíð spýð ella pissað á nakran annan"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 563,
+      "original": "Eg havi ongantíð spýtt á ein annan",
+      "propuesta": "Eg havi ongantíð spýð á ein annan"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 566,
+      "original": "Eg hevði ongantíð snávað við spælaranum vinstrumegin",
+      "propuesta": "Eg hevði ongantíð mussað spælaran vinstrumegin"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 567,
+      "original": "Eg havi ongantíð hjálpt einum vini at score onkran",
+      "propuesta": "Eg havi ongantíð hjálpt einum vini at finna ein at mussa"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 576,
+      "original": "Eg havi ongantíð stolið scoreið hjá einum vini",
+      "propuesta": "Eg havi ongantíð stolið tann, sum ein vinur royndi at fáa fatur á"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 579,
+      "original": "Eg havi ongantíð tølt onkran bara fyri at fáa nakað",
+      "propuesta": "Eg havi ongantíð lagt eftir onkrum bara fyri at fáa nakað frá viðkomandi"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 590,
+      "original": "Eg havi ongantíð sovið í somu song sum besti vinur mín.",
+      "propuesta": "Eg havi ongantíð havt sex við besta vini mínum"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 591,
+      "original": "Eg havi ongantíð sovið í somu song sum ein fremmandur.",
+      "propuesta": "Eg havi ongantíð havt sex við einum fremmandum"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 594,
+      "original": "Eg havi ongantíð meldað meg inn í fitness bara fyri at score",
+      "propuesta": "Eg havi ongantíð meldað meg inn í eina venjingarmiðstøð bara fyri at finna onkran at vera saman við"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 595,
+      "original": "Eg havi ongantíð teknað meg í fitness og síðani verið har færri enn fimm ferðir.",
+      "propuesta": "Eg havi ongantíð teknað meg í eini venjingarmiðstøð og síðani verið har færri enn fimm ferðir."
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 601,
+      "original": "Eg havi ongantíð baðað nakin í sjónum",
+      "propuesta": "Eg havi ongantíð svomið nakin við eina strond"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 606,
+      "original": "Eg havi ongantíð litað hárið umaftur",
+      "propuesta": "Eg havi ongantíð broytt hárlitin"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 615,
+      "original": "Eg havi ongantíð komið uttan at siga frá",
+      "propuesta": "Eg havi ongantíð fingið orgasmu uttan fyrst at siga hinum frá"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 616,
+      "original": "Eg havi ongantíð skorið meg, meðan eg rakaði intimøkið",
+      "propuesta": "Eg havi ongantíð skorið meg, meðan eg rakaði kynshárini"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 622,
+      "original": "Eg havi ongantíð latið meg í útklæðing undir sex",
+      "propuesta": "Eg havi ongantíð klætt meg út sum ein annar persónur undir sex"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 630,
+      "original": "Eg havi ongantíð rakt skeiva holið — ella fingið onkran at gera tað",
+      "propuesta": "Eg havi ongantíð rakt skeiva holið ella upplivað, at onkur rakti skeiva holið hjá mær"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 635,
+      "original": "Eg havi ongantíð runkað og síðani sovnað beinanvegin",
+      "propuesta": "Eg havi ongantíð onanerað og síðani sovnað beinanvegin"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 641,
+      "original": "Eg havi ongantíð havt nakað koyrandi við onkrum, har aldursmunurin var meira enn 10 ár",
+      "propuesta": "Eg havi ongantíð mussað onkran, har aldursmunurin var meira enn 10 ár"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 642,
+      "original": "Eg havi ongantíð havt nakað koyrandi við onkrum, har aldursmunurin var meira enn 5 ár",
+      "propuesta": "Eg havi ongantíð mussað onkran, har aldursmunurin var meira enn 5 ár"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 643,
+      "original": "Eg havi ongantíð havt nakað koyrandi við onkrum bara fyri at særa ein triðja persón",
+      "propuesta": "Eg havi ongantíð mussað onkran bara fyri at særa ein annan"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 644,
+      "original": "Eg havi ongantíð havt nakað koyrandi við onkrum av desperation",
+      "propuesta": "Eg havi ongantíð mussað onkran av vónloysi"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 645,
+      "original": "Eg havi ongantíð havt nakað koyrandi við onkrum av samkenslu",
+      "propuesta": "Eg havi ongantíð mussað onkran bara tí, mær var synd í viðkomandi"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 646,
+      "original": "Eg havi ongantíð havt nakað koyrandi við onkrum, sum er her",
+      "propuesta": "Eg havi ongantíð mussað onkran, sum er her"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 647,
+      "original": "Eg havi ongantíð havt nakað koyrandi við onkrum, sum júst hevði spýtt",
+      "propuesta": "Eg havi ongantíð mussað onkran, sum júst hevði spýð"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 648,
+      "original": "Eg havi ongantíð havt nakað koyrandi við onkrum, eg í veruleikanum ikki dámdi",
+      "propuesta": "Eg havi ongantíð mussað onkran, sum mær ikki dámdi"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 649,
+      "original": "Eg havi ongantíð havt nakað koyrandi við onkrum, sum var í einum sambandi",
+      "propuesta": "Eg havi ongantíð mussað onkran, sum var í einum sambandi"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 650,
+      "original": "Eg havi ongantíð havt nakað koyrandi við onkrum og angrað tað beinanvegin aftaná",
+      "propuesta": "Eg havi ongantíð mussað onkran og angrað tað beinanvegin aftaná"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 651,
+      "original": "Eg havi ongantíð havt nakað koyrandi við tveimum ella fleiri persónum av ymiskum kyni sama kvøld",
+      "propuesta": "Eg havi ongantíð mussað tveir ella fleiri persónar av ymiskum kyni sama kvøld"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 652,
+      "original": "Eg havi ongantíð havt nakað koyrandi við tveimum ella fleiri persónum sama kvøld",
+      "propuesta": "Eg havi ongantíð mussað tveir ella fleiri persónar sama kvøld"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 653,
+      "original": "Eg havi ongantíð havt nakað koyrandi við tveimum persónum samstundis",
+      "propuesta": "Eg havi ongantíð mussað tveir persónar í senn"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 654,
+      "original": "Eg havi ongantíð havt nakað koyrandi við sama persóni sum ein vinur",
+      "propuesta": "Eg havi ongantíð mussað sama persón sum ein vinur"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 655,
+      "original": "Eg havi ongantíð havt nakað koyrandi við besta vini mínum",
+      "propuesta": "Eg havi ongantíð mussað besta vin mín"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 656,
+      "original": "Eg havi ongantíð havt nakað koyrandi við persóninum, sum lesur hetta",
+      "propuesta": "Eg havi ongantíð mussað tann, sum lesur hetta"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 657,
+      "original": "Eg havi ongantíð havt nakað koyrandi við ella havt sex við onkrum úr einum øðrum landi",
+      "propuesta": "Eg havi ongantíð mussað ella havt sex við onkrum úr einum øðrum landi"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 658,
+      "original": "Eg havi ongantíð havt nakað koyrandi við ella havt sex við eksinum hjá einum vini",
+      "propuesta": "Eg havi ongantíð mussað ella havt sex við eksinum hjá einum vini"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 665,
+      "original": "Eg havi ongantíð onanerað við einum luti, sum ikki var sexleikutoy",
+      "propuesta": "Eg havi ongantíð onanerað við einum luti, sum ikki var gjørdur til sex"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 679,
+      "original": "Eg havi ongantíð mátað penis hjá mær",
+      "propuesta": "Eg havi ongantíð mátað mín egna penis"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 684,
+      "original": "Eg havi ongantíð gloymt onkran, eg fyrr hevði nakað koyrandi við",
+      "propuesta": "Eg havi ongantíð gloymt onkran, eg havi mussað"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 686,
+      "original": "Eg havi ongantíð sligið eina tonn út",
+      "propuesta": "Eg havi ongantíð brotið eina tonn"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 691,
+      "original": "Eg havi ongantíð stúrt fyri, hvussu nógv likes eg fái á sosialum miðlum",
+      "propuesta": "Eg havi ongantíð stúrt fyri, hvussu nógv dáma tað, eg leggi út á sosialar miðlar"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 697,
+      "original": "Eg havi ongantíð havt hug at score onkran, sum er her",
+      "propuesta": "Eg havi ongantíð havt hug at mussa onkran, sum er her"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 700,
+      "original": "Eg havi ongantíð rivið frenulum undir penis undir sex",
+      "propuesta": "Eg havi ongantíð rivið húðbandið undir høvdinum á kukkinum undir sex"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 703,
+      "original": "Eg havi ongantíð verið tiltrekt/ur av einum vini hjá einum, eg deitaði",
+      "propuesta": "Eg havi ongantíð verið tiltrekt/ur av einum vini hjá makanum"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 715,
+      "original": "Eg havi ongantíð spýtt á meg sjálva/n",
+      "propuesta": "Eg havi ongantíð spýð á meg sjálva/n"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 716,
+      "original": "Eg hevði ongantíð havt nakað koyrandi við onkrum her",
+      "propuesta": "Eg hevði ongantíð mussað onkran her"
     }
   ],
   "siguiente": [
     "ios",
-    "yoNuncaFrases",
-    360
+    "impostorComunes",
+    0
   ]
 }
 <!-- AUDIT-END -->
