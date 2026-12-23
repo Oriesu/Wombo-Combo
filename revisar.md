@@ -187,6 +187,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           283
         ]
+      ],
+      "equipos": [
+        [
+          0,
+          128
+        ]
       ]
     }
   },
@@ -5433,6 +5439,188 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 97,
       "original": "Ekipi yina ta yimba kumosi bitini ya ke vutukilaka ya bankunga mingi kuluta ya kizunga ya Mazanga ya Nene ta nunga.",
       "propuesta": "Ekipi yina ta yimba kintwadi refrains mingi kuluta ya bankunga ya ba artistes ya Festival Amani ta nunga."
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "equipos",
+      "indice": 2,
+      "original": "----, ekipi na nge ke bakaka desizio ya luzingu na nge: nwa nzungu mosi sambu na konso disque ya telefone yina kele ya kupasuka to ya kufwa na ekipi na nge",
+      "propuesta": "----, ekipi na nge ke bakaka desizio ya luzingu na nge: nwa malafu mbala mosi sambu na konso écran ya telefone ya me pasuka to ya me rayé na ekipi na nge"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "equipos",
+      "indice": 7,
+      "original": "----Ntangu yai, nge kele ti minuta mosi sambu na kutala mbote-mbote bilele ya ekipi ya nzenza. Na nima, yandi me katuka na suku mpi me yilama sambu na kuyula bangiufula sambanu na yina me tala bilele na yandi. Kana nge pesa mvutu ya mbote na 3, kimvuka na nge ta nunga.",
+      "propuesta": "----, nge kele na minuta mosi sambu na kutala bilele ya ekipi ya nkaka. Na nima basika ntangu bo ke yidika bangiufula sambanu na yina me tala bilele na bo. Kana nge pesa bamvutu tatu ya mbote, ekipi na nge ta nunga."
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "equipos",
+      "indice": 17,
+      "original": "Konso ekipi ke pona nsadi mosi sambu na chupito; na nima yandi tula dikopa na nsi, musapi na zulu, mpi baluka mbala tanu.",
+      "propuesta": "Konso ekipi ke pona nsadi mosi sambu na kunwa shot mosi. Na nima yandi tula verre munoko na nsi, musapi mosi na zulu mpi baluka yo mbala tanu. Muntu ya ntete ya kumanisa ta nunga."
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "equipos",
+      "indice": 55,
+      "original": "Konso ekipi ta pona muntu mosi. Bo ta tula maboko na ntoto, kukulumusa mpi kunangula nitu na ngolo ya maboko. Ekipi ya muntu yina ta sala yo mbala fioti ta vidisa.",
+      "propuesta": "Konso ekipi ta pona muntu mosi sambu na compétition ya flexions. Ekipi ya muntu yina ta sala flexions fioti kuluta ta vidisa."
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "equipos",
+      "indice": 66,
+      "original": "Kimvuka yina kele ti bantu mingi ya mekwelaka ntete ve kesalaka nkinsi sambu na luzingu ya mbote",
+      "propuesta": "Ekipi yina kele ti célibataires mingi kuluta ke trinquer sambu na luzingu ya mbote"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "equipos",
+      "indice": 69,
+      "original": "Kimvuka yina kele ti bakopa ya nene ke manisaka yo. Bampangi ya kimvuka lenda sadisana",
+      "propuesta": "Ekipi yina kele na bakopa ya kufuluka mingi kuluta ke manisa yo. Beno lenda sadisana na kati ya ekipi"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "equipos",
+      "indice": 71,
+      "original": "Kimvuka yina me baka bapikro ya kuluta mingi ke nungaka.",
+      "propuesta": "Ekipi yina kele na piercings mingi kuluta ta nunga."
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "equipos",
+      "indice": 73,
+      "original": "Kimvuka yina kele ti bantu mingi ya kele ti app ya kusolula ti bantu na telefone na bo ke nwaka malafu mpi ke nwa malafu sambu na zola",
+      "propuesta": "Ekipi yina kele ti bantu mingi kuluta ya me tula app ya rencontre na telefone na bo ke trinquer mpi ke nwa malafu sambu na zola"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "equipos",
+      "indice": 76,
+      "original": "Beno tanga bitatu ya bambisi na nitu ya bantu ya konso ekipi. Ekipi yina kele na yo mingi ta vidisa. Kana ntalu kele kiteso mosi, ata ekipi mosi ve ta nunga.",
+      "propuesta": "Beno tanga tatouages yonso ya bambisi na nitu ya bantu ya konso ekipi. Ekipi yina kele na yo mingi ta vidisa. Kana ntalu kele kiteso mosi, kele égalité."
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "equipos",
+      "indice": 81,
+      "original": "Kimvuka yina ke tangaka muntu yina kele ti mbongo mingi ke nungaka.",
+      "propuesta": "Ekipi yina kele na muntu yina kele ti mbongo mingi kuluta en espèces ta nunga."
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "equipos",
+      "indice": 89,
+      "original": "Muntu ya ntete ya kesimba mbisi ya nzo kenunga kimvuka na yandi. Kana yo kele ve ti mbisi, pesa muntu yina ke tanga mbote-mbote.",
+      "propuesta": "Ekipi ya muntu ya ntete na kusimba mbisi ya nzo na mawete ta nunga. Kana mbisi kele ve, simba muntu yina ke tanga na mawete."
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "equipos",
+      "indice": 90,
+      "original": "Muntu ya ntete yina kesimba ntulu na yandi ti ludimi na yandi kenunga ekipi na yandi.",
+      "propuesta": "Muntu ya ntete yina ke simba mbombo na yandi ti ludimi na yandi ta nungisa ekipi na yandi."
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "equipos",
+      "indice": 92,
+      "original": "Muntu yina salaka nzyetelo ya kuluta nda sambu na kukuma awa ke pesaka ekipi ya nkaka bima tanu",
+      "propuesta": "Muntu yina salaka voyage ya kuluta nda sambu na kukuma awa ta kabula malafu mbala tanu na bantu ya ekipi ya nkaka"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "equipos",
+      "indice": 93,
+      "original": "Muntu yina me sala kinduku ya ngolo ti nkento na yandi na bilumbu me luta ke nungaka kimvuka na yandi.",
+      "propuesta": "Muntu yina me vukisa nitu na ntangu ya kuluta pene ta nungisa ekipi na yandi."
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "equipos",
+      "indice": 95,
+      "original": "Kimvuka ya ntete yina ta baka foto ya kimvuka mpi bantu yonso ta sala kitambi ya mutindu mosi ta nunga.",
+      "propuesta": "Ekipi ya ntete na kubaka selfie ya groupe ntangu bantu yonso ya ekipi ke sala kidimbu mosi to luse ya mutindu mosi ta nunga."
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "equipos",
+      "indice": 98,
+      "original": "Muntu ya ntete yina ke monisa kifwanisu ya kitoko ya kileke na yandi ta nunga.",
+      "propuesta": "Muntu ya ntete na kumonisa foto na yandi ya kitoko ya kimwana ta nungisa ekipi na yandi."
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "equipos",
+      "indice": 101,
+      "original": "Kimvuka yina kele ti bambisi mingi ke nungaka.",
+      "propuesta": "Ekipi yina kele na bambisi mingi kuluta ya bo ke sansaka na nzo ta nunga."
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "equipos",
+      "indice": 102,
+      "original": "Kimvuka yina kele ti bantu mingi na diboko ya kimama ke nungaka.",
+      "propuesta": "Ekipi yina kele na bantu mingi ya ke sadilaka diboko ya kimama ta nunga."
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "equipos",
+      "indice": 103,
+      "original": "Kimvuka yina kele ti bansinga mingi ke nungaka.",
+      "propuesta": "Ekipi yina kele na ba briquets mingi kuluta ta nunga."
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "equipos",
+      "indice": 104,
+      "original": "Bantu yina kesalaka bansaka ya mutindu na mutindu ya kuluta mingi kebutaka.",
+      "propuesta": "Ekipi yina bantu na yo ke salaka sports ya mitindu mingi kuluta ta nunga."
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "equipos",
+      "indice": 105,
+      "original": "Kimvuka yina ke yimba nkunga ya kiese ya kilumbu ya kubutuka na nima ya bamvula mingi ke nungaka.",
+      "propuesta": "Ekipi yina ta yimba 'Joyeux anniversaire' na mutindu ya kuluta malembemalembe mpi dramatique ta nunga."
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "equipos",
+      "indice": 106,
+      "original": "Kimvuka ya ntete yina ta vanda na ndonga ya nene ta nunga.",
+      "propuesta": "Ekipi ya ntete na kutelama na ndonga katuka na muntu ya kuluta nkufi tii na muntu ya kuluta nda ta nunga."
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "equipos",
+      "indice": 108,
+      "original": "Kimvuka yina ta baka baverse ya kuluta mingi ya bangogo  kunwa  na minuta mosi ta nunga.",
+      "propuesta": "Ekipi yina ta sonika bazina mingi kuluta ya bankunga yina kele na ngogo 'kunwa' na minuta mosi ta nunga."
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "equipos",
+      "indice": 109,
+      "original": "Kimvuka yina me zaba kuyimba miziki ya kuluta mbote na babwala ya nene ya ba-Lake ta nunga.",
+      "propuesta": "Ekipi yina ta yimba kintwadi refrains mingi kuluta ya bankunga ya ba artistes ya Festival Amani ta nunga."
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "equipos",
+      "indice": 125,
+      "original": "Konso muntu ke nwaka mwa dikopa mosi mpi na nima bo ke yambaka yandi na kimvuka sambu na kuyibusa yandi nde mambu yina ke salama na nsaka kele kaka nsaka",
+      "propuesta": "Beno yonso nwa malafu mbala mosi mpi beno yonso kuyambana. Mambu yina ke salama na nsaka ke bikala kaka na nsaka"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "equipos",
+      "indice": 128,
+      "original": "Valar Drinkghulis: Beno kabwana na bimvuka mpi beno sala nzyetelo sambu na kumanisa kunwa. Kimvuka ya ntete yina ta manisa kisalu ta nunga",
+      "propuesta": "Valar Drinkghulis: Beno kabwana na ba équipes zole mpi beno telema ntwala ya ekipi ya nkaka. Beno sala course de relais sambu na kumanisa bakopa na beno. Ekipi ya ntete ya kumanisa ta nunga nsaka."
     }
   ],
   "siguiente": [
