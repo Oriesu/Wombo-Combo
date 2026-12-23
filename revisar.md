@@ -114,13 +114,112 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     "non_ios/game_data_es_ES.json": "6af8abfc2b418c6e98224d2965d9332f891def49"
   },
   "revisado": {
-    "ios": {},
-    "non_ios": {}
+    "ios": {
+      "frikiQuestions": [
+        [
+          0,
+          21
+        ]
+      ]
+    },
+    "non_ios": {
+      "frikiQuestions": [
+        [
+          0,
+          22
+        ]
+      ]
+    }
   },
-  "cambios": [],
+  "cambios": [
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "frikiQuestions",
+      "indice": 4,
+      "original": "ប្ដូរវេនគ្នារាប់ឈ្មោះរោគសញ្ញាស្រវឹង ឬ អាការៈស្រវឹងសល់",
+      "propuesta": "ប្ដូរវេនគ្នារាប់អាការៈស្រវឹង ឬអាការៈឈឺក្បាលក្រោយផឹកស្រា"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "frikiQuestions",
+      "indice": 5,
+      "original": "ប្ដូរវេនគ្នារាប់ឈ្មោះស្លោកផ្សាយពាណិជ្ជកម្ម",
+      "propuesta": "ប្ដូរវេនគ្នានិយាយពាក្យស្លោកផ្សាយពាណិជ្ជកម្ម"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "frikiQuestions",
+      "indice": 7,
+      "original": "ប្ដូរវេនគ្នារាប់ឈ្មោះលេសសម្រាប់លុបចោលការចេញលេងយប់",
+      "propuesta": "ប្ដូរវេនគ្នានិយាយលេសសម្រាប់លុបចោលគម្រោងចេញដើរលេង"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "frikiQuestions",
+      "indice": 8,
+      "original": "ប្ដូរវេនគ្នារាប់ឈ្មោះសម្រង់ល្បីៗពី SpongeBob SquarePants",
+      "propuesta": "ប្ដូរវេនគ្នានិយាយឃ្លាល្បីៗពី SpongeBob SquarePants"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "frikiQuestions",
+      "indice": 19,
+      "original": "ប្ដូរវេនគ្នារាប់ឈ្មោះពាក្យផ្សេងៗសម្រាប់និយាយថា «ផឹក»",
+      "propuesta": "ប្ដូរវេនគ្នានិយាយពាក្យ ឬឃ្លាផ្សេងៗដែលមានន័យថា «ផឹក»"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "frikiQuestions",
+      "indice": 20,
+      "original": "ប្ដូរវេនគ្នារាប់ឈ្មោះ វីរបុរសមានអំណាច",
+      "propuesta": "ប្ដូរវេនគ្នារាប់ឈ្មោះវីរបុរសដែលមានអំណាចពិសេស"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "frikiQuestions",
+      "indice": 4,
+      "original": "ប្ដូរវេនគ្នារាប់ឈ្មោះរោគសញ្ញាស្រវឹង ឬ អាការៈស្រវឹងសល់",
+      "propuesta": "ប្ដូរវេនគ្នារាប់អាការៈស្រវឹង ឬអាការៈឈឺក្បាលក្រោយផឹកស្រា"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "frikiQuestions",
+      "indice": 5,
+      "original": "ប្ដូរវេនគ្នារាប់ឈ្មោះស្លោកផ្សាយពាណិជ្ជកម្ម",
+      "propuesta": "ប្ដូរវេនគ្នានិយាយពាក្យស្លោកផ្សាយពាណិជ្ជកម្ម"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "frikiQuestions",
+      "indice": 7,
+      "original": "ប្ដូរវេនគ្នារាប់ឈ្មោះលេសសម្រាប់លុបចោលការចេញលេងយប់",
+      "propuesta": "ប្ដូរវេនគ្នានិយាយលេសសម្រាប់លុបចោលគម្រោងចេញដើរលេង"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "frikiQuestions",
+      "indice": 8,
+      "original": "ប្ដូរវេនគ្នារាប់ឈ្មោះសម្រង់ល្បីៗពី SpongeBob SquarePants",
+      "propuesta": "ប្ដូរវេនគ្នានិយាយឃ្លាល្បីៗពី SpongeBob SquarePants"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "frikiQuestions",
+      "indice": 20,
+      "original": "ប្ដូរវេនគ្នារាប់ឈ្មោះពាក្យផ្សេងៗសម្រាប់និយាយថា «ផឹក»",
+      "propuesta": "ប្ដូរវេនគ្នានិយាយពាក្យ ឬឃ្លាផ្សេងៗដែលមានន័យថា «ផឹក»"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "frikiQuestions",
+      "indice": 21,
+      "original": "ប្ដូរវេនគ្នារាប់ឈ្មោះ វីរបុរសមានអំណាច",
+      "propuesta": "ប្ដូរវេនគ្នារាប់ឈ្មោះវីរបុរសដែលមានអំណាចពិសេស"
+    }
+  ],
   "siguiente": [
     "ios",
-    "frikiQuestions",
+    "challenges123",
     0
   ]
 }
