@@ -123,7 +123,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          159
+          251
         ]
       ]
     },
@@ -1774,12 +1774,194 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 156,
       "original": "Pomiriši pazuh osobe koju grupa izabere",
       "propuesta": "Pomiriši pazuhe osobe koju grupa izabere"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 164,
+      "original": "Dočaraj melodiju nekog hita udarajući dlanovima po svojoj guzici dok netko ne pogodi",
+      "propuesta": "Odsviraj melodiju neke pjesme udarajući dlanovima po svojoj guzici dok netko ne pogodi"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 169,
+      "original": "Improviziraj rap 10 sekundi",
+      "propuesta": "Repaj improvizirajući 10 sekundi"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 174,
+      "original": "Poliži lakat od ----",
+      "propuesta": "Poliži lakat igrača ----"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 175,
+      "original": "Poliži bradu osobe s najvećom bradom",
+      "propuesta": "Poliži bradu osobe s najdužom bradom"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 178,
+      "original": "Baci novčić. Glava: skini jedan svoj komad odjeće. Naličje: skini jedan komad kome hoćeš",
+      "propuesta": "Baci novčić. Glava: skini jedan svoj komad odjeće. Pismo: skini jedan komad odjeće kome hoćeš"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 180,
+      "original": "Ustani i imitiraj Kupidona dok gađaš strijelama dva igrača po izboru. Moraju se poljubiti",
+      "propuesta": "Ustani i glumi Kupidona koji ispaljuje zamišljene strijele prema dvama igračima po izboru. Moraju se poljubiti"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 181,
+      "original": "Pozovi nasumičnu osobu i imitiraj starca/staricu koji doživljava orgazam",
+      "propuesta": "Nazovi nasumičnu osobu i imitiraj starca/staricu koji doživljava orgazam"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 182,
+      "original": "Pozovi osobu iz zadnjeg poziva",
+      "propuesta": "Nazovi osobu s kojom si zadnji put razgovarao/razgovarala telefonom"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 183,
+      "original": "Pozovi nepoznatu osobu i potpuno ozbiljno reci: „Ubili smo ga. Što da radimo s lešom?“",
+      "propuesta": "Nazovi nepoznatu osobu i potpuno ozbiljno reci: „Ubili smo ga. Što da radimo s lešom?“"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 184,
+      "original": "Pozovi nekog iz obitelji i uvjeri ga da si trudna ili da si nekoga oplodio",
+      "propuesta": "Nazovi nekoga iz obitelji i uvjeri ga da si trudna ili da si nekoga oplodio"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 185,
+      "original": "Pozovi nasumičan broj i naruči pizzu. Inzistiraj čak i kad ti kažu da si pogriješio/pogriješila broj",
+      "propuesta": "Nazovi nasumičan broj i naruči pizzu. Inzistiraj čak i kad ti kažu da si pogriješio/pogriješila broj"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 191,
+      "original": "Gledaj ---- u oči i naizmjenično bacajte najgore cajkaške ulete. Prvi koji se nasmije ili ostane bez ideja gubi",
+      "propuesta": "Gledaj ---- u oči i naizmjenično govorite najbolje stihove rap pjesama koje znate. Prvi koji se nasmije ili zapne gubi"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 193,
+      "original": "Pokaži zadnje 3 fotografije iz galerije",
+      "propuesta": "Pusti ostale igrače da pogledaju zadnje 3 fotografije iz galerije tvog mobitela"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 202,
+      "original": "Poželi nešto realno. Do kraja igre ostali ti moraju ispuniti želju",
+      "propuesta": "Poželi nešto ostvarivo. Do kraja igre ostali ti moraju pokušati ispuniti želju"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 210,
+      "original": "Izmisli milkshake i predstavi ga grupi kao da si konobar",
+      "propuesta": "Izmisli voćni napitak i predstavi ga grupi kao da si konobar"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 215,
+      "original": "Skini svoju majicu tijekom jednog poteza",
+      "propuesta": "Skini svoju majicu do sljedećeg poteza"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 221,
+      "original": "Budi solidaran/solidarna i odradi izazov igrača s tvoje lijeve i igrača s tvoje desne strane umjesto njih",
+      "propuesta": "Budi solidaran/solidarna i odradi izazove igrača s tvoje lijeve i desne strane umjesto njih"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 226,
+      "original": "Provedi 2 runde u krilu kod ----",
+      "propuesta": "Sjedni u krilo igrača ---- tijekom 2 runde"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 228,
+      "original": "Objavi na TikToku video u kojem izvodiš „Macarenu“. Ostavi ga do sljedeće runde",
+      "propuesta": "Objavi na TikToku video u kojem pjevaš „Macarenu“. Ostavi ga do sljedeće runde"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 236,
+      "original": "Otpjevuši melodiju nekog hita igraču s tvoje desne strane koristeći samo slog „ka“. Ako pogodi, na njemu je red da pjevuši",
+      "propuesta": "Otpjevuši melodiju neke pjesme igraču s tvoje desne strane koristeći samo slog „ka“. Ako pogodi, na njemu je red da pjevuši"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 237,
+      "original": "Svaku rečenicu tijekom jedne runde završi riječju „jebote“",
+      "propuesta": "Svaku rečenicu tijekom jedne runde završi riječju „brate“"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 242,
+      "original": "Baci se na pod i imitiraj ribu na suhom dok urlaš „MAGIKAAAARP“",
+      "propuesta": "Baci se na pod i imitiraj ribu na suhom dok urlaš „MAGIKAAAARP!“"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 243,
+      "original": "Podriguj što glasnije možeš",
+      "propuesta": "Podriguni što glasnije možeš"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 246,
+      "original": "Ti i ---- pravite modnu reviju. Tko lošije prošeta radi izazov koji grupa izabere",
+      "propuesta": "Ti i ---- održite modnu reviju. Tko lošije prošeta, radi izazov koji grupa izabere"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 248,
+      "original": "Lezi na pod; ostali igrači moraju prijeći preko tebe",
+      "propuesta": "Lezi na pod i pusti ostale igrače da te prekorače"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 251,
+      "original": "E, baš nemaš sreće: napravi #### burpeeja",
+      "propuesta": "E, baš nemaš sreće: napravi #### marinaca"
     }
   ],
   "siguiente": [
     "ios",
-    "retos",
-    160
+    "equipos",
+    0
   ]
 }
 <!-- AUDIT-END -->
