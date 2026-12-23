@@ -196,7 +196,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          141
+          283
         ]
       ]
     }
@@ -4849,12 +4849,96 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 136,
       "original": "Manda una richiesta di follow a un profilo Instagram privato scelto dagli altri. Se ti accetta prima della fine della partita, distribuisci 3 sorsi",
       "propuesta": "Manda una richiesta per seguire un profilo privato su Instagram scelto dagli altri. Se ti accetta prima della fine della partita, distribuisci 3 sorsi"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "retos",
+      "indice": 166,
+      "original": "Fai una sfida freestyle con ----",
+      "propuesta": "Sfida ---- a una gara di rap improvvisato"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "retos",
+      "indice": 169,
+      "original": "Fatti un selfie con il tuo cocktail e mandalo a tua madre o bevi 3 sorsi",
+      "propuesta": "Fatti un selfie con il tuo drink e mandalo a tua madre o bevi 3 sorsi"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "retos",
+      "indice": 171,
+      "original": "Fatti una foto facendo il doppio mento e mandala alla persona che ti piace o bevi 3 sorsi",
+      "propuesta": "Fatti una foto mettendo in mostra il doppio mento e mandala alla persona che ti piace o bevi 3 sorsi"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "retos",
+      "indice": 189,
+      "original": "Inventati la storia di 'Cappuccetto Rosso erotica'. Gli altri decidono se devi bere",
+      "propuesta": "Inventati la storia di 'Cappuccetto Rosso in versione erotica'. Gli altri decidono se devi bere"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "retos",
+      "indice": 200,
+      "original": "Alzati e imita Cupido che scocca frecce verso due giocatori a tua scelta. Devono baciarsi o bere 3 sorsi",
+      "propuesta": "Alzati e imita Cupido che scocca frecce verso due giocatori a tua scelta. Devono baciarsi o bere 3 sorsi a testa"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "retos",
+      "indice": 215,
+      "original": "Guarda ---- negli occhi e dite a turno le vostre migliori frasi da reggaeton. Il primo che ride o resta senza idee beve",
+      "propuesta": "Guarda ---- negli occhi e dite a turno i vostri migliori versi di reggaeton. Il primo che ride o resta senza idee beve"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "retos",
+      "indice": 227,
+      "original": "Balla il reggaeton in modo provocante con il giocatore alla tua destra o bevi 3 sorsi",
+      "propuesta": "Balla il reggaeton strusciandoti contro il giocatore alla tua destra o bevi 3 sorsi"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "retos",
+      "indice": 230,
+      "original": "Tieni il culo in fuori per 30 secondi mentre il gruppo vota se hai davvero un bel culo. Se no, bevi 2 sorsi; se sì, bevine 3",
+      "propuesta": "Tieni il culo in fuori per 30 secondi mentre il gruppo vota per decidere se hai davvero un bel culo. Se no, bevi 2 sorsi; se sì, bevine 3"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "retos",
+      "indice": 241,
+      "original": "Togliti la maglietta per un turno o bevi 3 sorsi",
+      "propuesta": "Togliti la maglietta fino al tuo prossimo turno o bevi 3 sorsi"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "retos",
+      "indice": 249,
+      "original": "Sii solidale: bevi la stessa quantità dei prossimi due giocatori",
+      "propuesta": "Sii solidale: bevi quanto berranno i prossimi due giocatori"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "retos",
+      "indice": 257,
+      "original": "Quel che è bevuto è bevuto! Finisci il bicchiere tutto d'un fiato",
+      "propuesta": "Mi dispiace, anzi no: finisci il bicchiere tutto d'un fiato"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "retos",
+      "indice": 267,
+      "original": "Finisci ogni frase con 'cazzo' per un turno. Se te ne dimentichi, bevi!",
+      "propuesta": "Finisci ogni frase con 'fra' per un turno. Se te ne dimentichi, bevi!"
     }
   ],
   "siguiente": [
     "non_ios",
-    "retos",
-    142
+    "equipos",
+    0
   ]
 }
 <!-- AUDIT-END -->
