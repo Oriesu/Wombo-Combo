@@ -217,6 +217,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           154
         ]
+      ],
+      "verdades": [
+        [
+          0,
+          180
+        ]
       ]
     }
   },
@@ -10608,11 +10614,319 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 153,
       "original": "Tu tercîh dikî her car ji xew radibî vereşînî yan incontinence hebî?",
       "propuesta": "Tu tercîh dikî her car ji xew radibî vereşînî yan nikaribî mîza xwe bigirî?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "verdades",
+      "indice": 4,
+      "original": "Tu bi gelemperî kê stalk dikî?",
+      "propuesta": "Tu bi gelemperî li torên civakî bi dizî hesabê kê dişopînî?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "verdades",
+      "indice": 9,
+      "original": "Te qet wet dream dîtiye? Çîrokê bibêje",
+      "propuesta": "Te qet xewneke şil dîtiye? Çîrokê bibêje"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "verdades",
+      "indice": 11,
+      "original": "Te qet di heman şevê de bi çend kesan re maç/hook up kiriye?",
+      "propuesta": "Te qet di heman şevê de bi çend kesan re maç kiriye?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "verdades",
+      "indice": 23,
+      "original": "Heke hûn maraton bezin: kî yekem digihîje, kî ê nêzîkê mirinê bibe û kî hîle dike?",
+      "propuesta": "Hûn hemû maratonê dibezin: kî yekem digihîje, kî ji bêhna xwe dikeve û kî hîle dike?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "verdades",
+      "indice": 29,
+      "original": "Di zaroktiyê de karê herî xerab ku te kiriye çi bû? Heke pir nebaş nabe, vexwe!",
+      "propuesta": "Di zaroktiyê de karê herî xerab ku te kiriye çi bû? Heke ewqas nebaş nebe, vexwe!"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "verdades",
+      "indice": 31,
+      "original": "Vexwarina mixed a te ya herî hezkirî kîjan e?",
+      "propuesta": "Vexwarina te ya alkolî ya tevlihev a herî hezkirî kîjan e?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "verdades",
+      "indice": 40,
+      "original": "Cihê herî nerehet ku te mecbûr bû destşoyî bikî kû bû?",
+      "propuesta": "Cihê herî nerehet ku tu mecbûr bûyî lê qeş bikî kû bû?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "verdades",
+      "indice": 43,
+      "original": "Date-a herî xerab ku te hebû kîjan bû? Çima?",
+      "propuesta": "Hevdîtina te ya evînî ya herî xerab kîjan bû? Çima?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "verdades",
+      "indice": 46,
+      "original": "Heke piştî 100 salan ji donê hişyar bibî, pirsa yekem a te çi be?",
+      "propuesta": "Heke piştî ku 100 salan cemidî mayî şiyar bibî, pirsa yekem a te çi be?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "verdades",
+      "indice": 47,
+      "original": "3 appên herî baş ên telefonê te kîjan in?",
+      "propuesta": "3 sepanên herî baş ên telefona te kîjan in?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "verdades",
+      "indice": 48,
+      "original": "We cara dawî kengê masturbasyon kir?",
+      "propuesta": "Te cara dawî kengê masturbasyon kir?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "verdades",
+      "indice": 53,
+      "original": "Çend e ku tu li torên civakî yên exa xwe nenêrî?",
+      "propuesta": "Çiqas dem e ku tu li torên civakî yên evîndarê xwe yê berê nenêrî?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "verdades",
+      "indice": 55,
+      "original": "Çîrokek bibêje; dikare rast be an derew. Lîstikvan divê texmîn bikin. Heke rast texmîn bikin, tu vedixwî!",
+      "propuesta": "Çîrokek bibêje; dikare bi te qewimîbe an na. Lîstikvan divê texmîn bikin ka rast e an derew. Heke rast texmîn bikin, tu vedixwî!"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "verdades",
+      "indice": 59,
+      "original": "Ji 1 heta 10, tu ji bo performansa xwe ya seksî çend puan dide xwe?",
+      "propuesta": "Ji 1 heta 10, dema seks dikî tu çend puanan didî xwe?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "verdades",
+      "indice": 70,
+      "original": "Te qet li cihê ku destşoyî nebû destşoyî kiriye? Li ku?",
+      "propuesta": "Te qet li cihê ku destşoyî nebû qeş kiriye? Li ku?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "verdades",
+      "indice": 72,
+      "original": "Te qet seks toy kirî? Kîjan?",
+      "propuesta": "Te qet pêlîstokeke seksî kirîye? Kîjan?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "verdades",
+      "indice": 87,
+      "original": "Te qet wet dream bi kesekî li vir re dîtiye?",
+      "propuesta": "Te qet xewneke şil bi kesekî li vir re dîtiye?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "verdades",
+      "indice": 92,
+      "original": "Tu pere bidî da ku bi kesekî li vir re razê? Çiqas? Bi kê re?",
+      "propuesta": "Tu pere bidî da ku bi kesekî li vir re seks bikî? Çiqas? Bi kê re?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "verdades",
+      "indice": 102,
+      "original": "Tiştê herî cesaretane ku te di partyê de kiriye çi ye?",
+      "propuesta": "Tiştê herî cesaretane ku te di şahiyê de kiriye çi ye?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "verdades",
+      "indice": 106,
+      "original": "Tiştê herî şermdar ku em dikarin di historya browserê te de bibînin çi ye?",
+      "propuesta": "Tiştê herî şermdar ku em dikarin di dîroka lêgerînên te yên li internetê de bibînin çi ye?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "verdades",
+      "indice": 109,
+      "original": "Çi tişt te herî zêde seksî dike?",
+      "propuesta": "Çi tişt şehweta te herî zêde radike?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "verdades",
+      "indice": 113,
+      "original": "Heke fêm bikî patronê te ji te hez dike, çi dikî?",
+      "propuesta": "Heke fêm bikî ku bala patronê te bi te ve tê kişandin, çi dikî?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "verdades",
+      "indice": 117,
+      "original": "Heke bi xeletî nude-eke xwe bişînî grupa klasê/karê û nikarî jê bibî, çi dikî?",
+      "propuesta": "Heke bi xeletî wêneyê xwe yê tazî bişînî koma polê an karê û nikaribî jê bibî, çi dikî?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "verdades",
+      "indice": 120,
+      "original": "Heke partnerê xwişk/birayê te bi te re flirt bike, çi dikî?",
+      "propuesta": "Heke partnerê xwişk an birayê te hewl bide dilê te bi dest bixe, çi dikî?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "verdades",
+      "indice": 122,
+      "original": "Heke kesek bi eşkerekirina sırra te ya herî mezin te şantaj bike û 10,000 dollar bixwaze, çi dikî?",
+      "propuesta": "Heke kesek bi eşkerekirina raza te ya herî mezin te şantaj bike û 300 hezar lîreyên Tirkî bixwaze, çi dikî?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "verdades",
+      "indice": 126,
+      "original": "Heke ji te bixwazin li ber 100 kesan striptease bikî ji bo 5,000 dollar, çi dikî?",
+      "propuesta": "Heke ji te bixwazin li ber 100 kesan striptease bikî ji bo 150 hezar lîre, çi dikî?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "verdades",
+      "indice": 127,
+      "original": "Heke hevala/hevalê herî baş ê te qebûl bike ku ji te hez dike, çi dikî?",
+      "propuesta": "Heke hevala/hevalê herî baş ê te eşkere bike ku evîndarê te ye, çi dikî?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "verdades",
+      "indice": 128,
+      "original": "Heke partnerê te bixwaze navê wî/wê tattoo bikî, çi dikî?",
+      "propuesta": "Heke partnerê te bixwaze navê wî/wê li laşê xwe neqiş bikî, çi dikî?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "verdades",
+      "indice": 132,
+      "original": "Kîjan beşê laşê te herî zêde te seksî dike?",
+      "propuesta": "Kîjan beşê laşê mirov şehweta te herî zêde radike?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "verdades",
+      "indice": 135,
+      "original": "Li gorî te ---- kîjan tercîh dike: her hevok bi fêşekê biqedîne yan di her hevokê de eruktasyon bike? Heke şaş texmîn bikî, vexwe",
+      "propuesta": "Li gorî te ---- kîjan tercîh dike: her hevok bi heqaretekê biqedîne yan di her hevokê de bi gêr bike? Heke şaş texmîn bikî, vexwe"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "verdades",
+      "indice": 138,
+      "original": "Heke superpower-ek te hebû, çi bû?",
+      "propuesta": "Heke hêzeke super a te hebû, ew çi bû?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "verdades",
+      "indice": 142,
+      "original": "Di komê de kesê zîrek, bedew û qeşmer kî ne?",
+      "propuesta": "Di komê de kesê zîrek, bedew û henekbaz kî ne?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "verdades",
+      "indice": 144,
+      "original": "Tu ji bo 1 milyon dollar ji partnerê xwe veqetî?",
+      "propuesta": "Tu ji bo 30 milyon lîreyên Tirkî ji partnerê xwe veqetî?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "verdades",
+      "indice": 153,
+      "original": "Heke exa te porno bike, tu temaşe dikî?",
+      "propuesta": "Heke evîndarê te yê berê porno bike, tu temaşe dikî?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "verdades",
+      "indice": 154,
+      "original": "Heke dikarî bi yek ji lîstikvanan date bikî, bi kê re?",
+      "propuesta": "Heke şansa te hebû bi yek ji lîstikvanan re derkevî, bi kê re derdiketî?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "verdades",
+      "indice": 158,
+      "original": "Heke divê nipple-ê yek ji lîstikvanan lêlîsî, kê hilbijêrî?",
+      "propuesta": "Heke divê serê memikê yek ji lîstikvanan bilîsî, yê kê dilîsî?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "verdades",
+      "indice": 161,
+      "original": "Heke ji bo her kesê ku te pê re maç/hook up kiriye 1 dollar te hebû, niha çi dikarî bikirî?",
+      "propuesta": "Heke ji bo her kesê ku te pê re maç kiriye 30 lîreyên Tirkî te hebû, niha çi dikarî bikirî?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "verdades",
+      "indice": 163,
+      "original": "Tu ji bo 300 dollar cockroach-ek bixwî? Bi çend pereyî?",
+      "propuesta": "Tu ji bo 9 hezar lîreyên Tirkî kêzikeke hamamê bixwî? Bi çend pereyî?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "verdades",
+      "indice": 169,
+      "original": "Te qet bi wêneyek exa xwe masturbasyon kiriye?",
+      "propuesta": "Te qet bi wêneyê evîndarê xwe yê berê masturbasyon kiriye?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "verdades",
+      "indice": 173,
+      "original": "Seksa li cihê giştî te seksî dike?",
+      "propuesta": "Seksa li cihê giştî şehweta te radike?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "verdades",
+      "indice": 174,
+      "original": "Tu ji bo 50,000 dollar rûyê ---- tattoo bikî?",
+      "propuesta": "Tu ji bo 1,5 milyon lîreyên Tirkî rûyê ---- li ser laşê xwe neqiş bikî?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "verdades",
+      "indice": 175,
+      "original": "Tu ji bo 500 dollar spermê kesekî nenas qurt bikî? Bi çend pereyî?",
+      "propuesta": "Tu ji bo 15 hezar lîreyên Tirkî spermê kesekî nenas biqurtînî? Bi çend pereyî?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "verdades",
+      "indice": 178,
+      "original": "Sırrek te heye ku kes nizanibe?",
+      "propuesta": "Razek te heye ku kes nizanibe?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "verdades",
+      "indice": 179,
+      "original": "Hûn diçin partyekê: kî yekem radizê, kî dibe coma alkolê û kî bi organîzatorê partyê re seks dike?",
+      "propuesta": "Hûn hemû diçin şahiyekê: kî yekem radizê, kî ji ber alkolê dikeve komayê û kî bi organîzatorê şahiyê re seks dike?"
     }
   ],
   "siguiente": [
     "non_ios",
-    "verdades",
+    "retos",
     0
   ]
 }
