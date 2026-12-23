@@ -130,7 +130,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "quienMasProbableFrases": [
         [
           0,
-          79
+          133
         ]
       ]
     },
@@ -955,12 +955,96 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 75,
       "original": "ಹೆಸರು ಬದಲಿಸಿ ಬೇರೆ ದೇಶದಲ್ಲಿ ನೆಲೆಸು ಆಗುವವರು ಯಾರು?",
       "propuesta": "ಹೆಸರು ಬದಲಾಯಿಸಿಕೊಂಡು ಬೇರೆ ದೇಶದಲ್ಲಿ ನೆಲೆಸುವವರು ಯಾರು?"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 81,
+      "original": "ಒಂದು ರಾತ್ರಿ ಪಾರ್ಟಿಯಲ್ಲಿ ಅಪರಿಚಿತ ಜೊತೆ ಬೆಸ್ಟ್ ಫ್ರೆಂಡ್ ಆಗುವವರು ಯಾರು?",
+      "propuesta": "ಒಂದೇ ರಾತ್ರಿ ಪಾರ್ಟಿಯಲ್ಲಿ ಅಪರಿಚಿತರ ಜೊತೆ ಬೆಸ್ಟ್ ಫ್ರೆಂಡ್ ಆಗುವವರು ಯಾರು?"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 82,
+      "original": "ಪ್ರಸಿದ್ಧ ಆಗುವವರು ಯಾರು?",
+      "propuesta": "ಪ್ರಸಿದ್ಧರಾಗುವವರು ಯಾರು?"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 83,
+      "original": "ಕ್ಯಾಸಿನೊನಲ್ಲಿ ಶ್ರೀಮಂತರಾಗಲು ಪ್ರಯತ್ನಿಸುವವರು ಯಾರು?",
+      "propuesta": "ಕ್ಯಾಸಿನೊನಲ್ಲಿ ಶ್ರೀಮಂತರಾಗುವ ಸಾಧ್ಯತೆ ಹೆಚ್ಚು ಇರುವವರು ಯಾರು?"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 98,
+      "original": "ದತ್ತು ಪಡೆದ ಆಗಿರಬಹುದು ಅನ್ನಿಸುವವರು ಯಾರು?",
+      "propuesta": "ದತ್ತು ಪಡೆದ ಮಗುವಾಗಿರಬಹುದು ಅನ್ನಿಸುವವರು ಯಾರು?"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 99,
+      "original": "ವೇಶ್ಯಾಗೃಹನ VIP ಗ್ರಾಹಕ ಆಗಬಹುದಾದವರು ಯಾರು?",
+      "propuesta": "ವೇಶ್ಯಾಗೃಹದ VIP ಗ್ರಾಹಕರಾಗಬಹುದಾದವರು ಯಾರು?"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 102,
+      "original": "ಮೊದಲು ಮಗು ಆಗುವವರು ಯಾರು?",
+      "propuesta": "ಮೊದಲು ಮಕ್ಕಳನ್ನು ಮಾಡಿಕೊಳ್ಳುವವರು ಯಾರು?"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 107,
+      "original": "ಸಕ್ಕರೆ ಮಗು ಆಗುವವರು ಯಾರು?",
+      "propuesta": "ಶುಗರ್ ಬೇಬಿ ಆಗುವವರು ಯಾರು?"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 109,
+      "original": "ರಹಸ್ಯವಾಗಿ ಅತಿ ಕಿಂಕಿ ಯಾರು?",
+      "propuesta": "ರಹಸ್ಯವಾಗಿ ಅತಿ ವಿಚಿತ್ರ ಅಭ್ಯಾಸಗಳಿರುವವರು ಯಾರು?"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 111,
+      "original": "ಫೋಟೋ ಅಪ್‌ಲೋಡ್ ಮಾಡುವಾಗ ಉಳಿದವರು ಎಲ್ಲರೂ ಕೆಟ್ಟದಾಗಿ ಕಾಣುತ್ತಿದ್ದಾರೆ ಎಂಬುದನ್ನು ಗಮನಿಸದವರು ಯಾರು?",
+      "propuesta": "ಉಳಿದವರು ಚೆನ್ನಾಗಿ ಕಾಣುತ್ತಿದ್ದಾರೋ ಇಲ್ಲವೋ ಎನ್ನುವುದನ್ನು ಲೆಕ್ಕಿಸದೆ ಸೋಶಿಯಲ್ ಮೀಡಿಯಾದಲ್ಲಿ ಫೋಟೋ ಹಾಕುವವರು ಯಾರು?"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 120,
+      "original": "ಯಾರ ಪೋಷಕರು ಅಣ್ಣ-ತಂಗಿ ಇದ್ದಂತೆ ವೈಬ್ ಕೊಡುತ್ತಾರೆ?",
+      "propuesta": "ಯಾರ ಅಪ್ಪ ಅಮ್ಮ ಅಕ್ಕತಮ್ಮ ಅಥವಾ ಅಣ್ಣತಂಗಿಯರಾಗಿರಬಹುದು ಅನ್ನಿಸುತ್ತದೆ?"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 124,
+      "original": "ಉತ್ತಮ ಗುರುತುಗಳುಗಾಗಿ ಶಿಕ್ಷಕ ಜೊತೆ ಮಲಗುವವರು ಯಾರು?",
+      "propuesta": "ಹೆಚ್ಚು ಮಾರ್ಕ್ಸ್‌ಗಾಗಿ ಟೀಚರ್ ಜೊತೆ ಮಲಗುವವರು ಯಾರು?"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 125,
+      "original": "ಯೋಜನೆಯಿಲ್ಲದ ಗರ್ಭಧಾರಣೆ ಆಗುವ ಸಾಧ್ಯತೆ ಹೆಚ್ಚು ಯಾರಿಗೆ?",
+      "propuesta": "ಯೋಜಿಸದೆ ಗರ್ಭಿಣಿಯಾಗುವ ಅಥವಾ ಯಾರನ್ನಾದರೂ ಗರ್ಭಿಣಿಯಾಗಿಸುವ ಸಾಧ್ಯತೆ ಹೆಚ್ಚು ಯಾರಿಗೆ?"
     }
   ],
   "siguiente": [
     "ios",
-    "quienMasProbableFrases",
-    80
+    "preferencias",
+    0
   ]
 }
 <!-- AUDIT-END -->
