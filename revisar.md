@@ -174,6 +174,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           177
         ]
+      ],
+      "retos": [
+        [
+          0,
+          84
+        ]
       ]
     },
     "non_ios": {}
@@ -3321,12 +3327,488 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 176,
       "original": "Mwathiyana party: pani onarupa yoopacerya, pani onakhala ni coma etílico, ni pani onapaka sexo ni host?",
       "propuesta": "Mwanrowa otheene festa: pani onarupa yoopacerya, pani onakhala ni coma etílico, ni pani onarupihana ni mutthu olokihenrye festa?"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "retos",
+      "indice": 1,
+      "original": "---- athanle zona ni ---- athanle posição. Mukhaleke mwenemo round yotheene, grupo avarekeke roupa/decor sai anaphenta aya, wala muwurye 4.",
+      "propuesta": "---- athanle nipuro ni ---- athanle makhalelo a erutthu. Mukhaleke mwenemo round yotheene, muwarenle ni mulokihenrye ntoko atthu akina aniphavela aya."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "retos",
+      "indice": 2,
+      "original": "---- akukoheni nikoho va nikutu. Mukhule ni voz yuulupale. Mutthu aniphenta nikoho awurye 5, mutthara mwahimye va nikutu.",
+      "propuesta": "---- akukoheni nikoho vattwi. Mwaakhule ni nsu nuulupale wira atthu otheene yiiwe. Mutthu oniphavela osuwela nikoho arule ekuwo emosa. Mmuleele vattwi."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "retos",
+      "indice": 3,
+      "original": "Nyu ni ---- mukhaleke back-to-back ni mutakihe phone sex. Akhala grupo ahirumeela, otheene muwurye 3.",
+      "propuesta": "Nyu ni ---- mukhaleke mirukuruwale nikukutu ni mutakihe sexo va telefone. Atthu akina athanle moota mwaapanke anyu."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "retos",
+      "indice": 4,
+      "original": "----, ---- ni ---- akutapeni emosa-emosa. Mutthara muvahererye 1, 2 ni 3 tragos sai munaphentaanyu.",
+      "propuesta": "----, ---- ni ---- akutapeni emosa-emosa."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "retos",
+      "indice": 5,
+      "original": "----, ---- ni nyu mukhomane maboko ni mupake squats 5 synchronized. Ikwaha yotheene munakhala vathi, mwahimye 'oh, eyo'.",
+      "propuesta": "----, ---- ni nyu mukhomane mata ni mupake squats 5 vamosa. Ikwaha yotheene munakhala vathi, mwahimye 'oh, eyo'."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "retos",
+      "indice": 7,
+      "original": "Mumaliherye drink ya ----.",
+      "propuesta": "Mpake yoottara enrowa okhumela ----."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "retos",
+      "indice": 8,
+      "original": "Mupuwelele itthu 5 siri mu bolsa/sacola yaathanliwe ni grupo. Muwurye trago 1 wa erro yotheene.",
+      "propuesta": "Mupuwelele itthu 5 siri mu bolsa/sacola yaathanliwe ni grupo. Mutthu otapeni va muru wa erro yotheene."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "retos",
+      "indice": 9,
+      "original": "Mupuwelele cor ya underwear ya player yotheene. Muwurye wa erro yotheene; akina awooniherye wi mverify.",
+      "propuesta": "Mupuwelele cor ya ikuwo sa vathi sa khula mutthu. Akina awooniherye wira musuwele."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "retos",
+      "indice": 10,
+      "original": "Mupuwelele shoe size ya player yotheene. Muwurye wa erro yotheene.",
+      "propuesta": "Mupuwelele tamanho ya ixapatu sa khula mutthu. Mware ixapatu sa mutthu mwaavonyenle anyu vanceene."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "retos",
+      "indice": 11,
+      "original": "Mukhombe murima sekundu 30",
+      "propuesta": "Mukhombe epheyo anyu sekundu 30."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "retos",
+      "indice": 13,
+      "original": "Mtap butt ya mutthu aathanliwe ni grupo",
+      "propuesta": "Mtap nikhuttu na mutthu aathanliwe ni grupo."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "retos",
+      "indice": 15,
+      "original": "Mwiine dance yoopwete vanceene mwaaweryaanyu",
+      "propuesta": "Mwiine moota wootikhiniha vanceene mwaaweryaanyu."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "retos",
+      "indice": 17,
+      "original": "Mwiine tango ni ----. Ohiwerya emosa, awurye 2 tragos.",
+      "propuesta": "Mwiine tango ni ----."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "retos",
+      "indice": 19,
+      "original": "Muwurye 2 tragos ahiri maboko. Akhala mwaahipaka, muwurye 4.",
+      "propuesta": "Muwurye tragos 2 sa maasi mu ekopho moohirumeela mata."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "retos",
+      "indice": 20,
+      "original": "Muwurye shot okhuma va umbigo wa ----, wala 3 tragos.",
+      "propuesta": "Mlye etthu okhuma va umbigo wa ----."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "retos",
+      "indice": 21,
+      "original": "Muwurye shot ya vinagre.",
+      "propuesta": "Muwurye ekopho ekhaani ya vinagre."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "retos",
+      "indice": 22,
+      "original": "Muwurye trago 1 ahiri maboko.",
+      "propuesta": "Muwurye trago 1 ya maasi mu ekopho moohirumeela mata."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "retos",
+      "indice": 23,
+      "original": "Mubeije mutthu mmosa wa grupo sekundu 5.",
+      "propuesta": "Muphootane ni mutthu mmosa wa grupo sekundu 5."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "retos",
+      "indice": 24,
+      "original": "Mubeije mutthu aathanliwe ni grupo",
+      "propuesta": "Muphootane ni mutthu aathanliwe ni grupo."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "retos",
+      "indice": 25,
+      "original": "Mubeije player a gênero emosa ni nyu",
+      "propuesta": "Muphootane ni mutthu ori othweela a género emosa ni nyu."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "retos",
+      "indice": 26,
+      "original": "Mubeije ---- va muteko, mupake desenho ni milomo. Akhala mwaahipaka wala yena ahichuwile desenho, muwurye 3 tragos.",
+      "propuesta": "Muphoote nikukutu na ----, mupake desenho ni iyano mpaka asuwele desenho."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "retos",
+      "indice": 27,
+      "original": "Each player chooses an ingredient that your next drink should contain.",
+      "propuesta": "Khula mutthu ori othweela athanle etthu emosa ya olya wala owurya, mulyeke wala muwuryeke mistura."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "retos",
+      "indice": 28,
+      "original": "Player yotheene athanle nlove nimosa. Murumihele mutthu mmosa message erina malove otheene",
+      "propuesta": "Khula mutthu athanle nuulumo nimosa. Murumihele mutthu mmosa mensagem erina moolumo otheene."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "retos",
+      "indice": 29,
+      "original": "Players akina pooti okukurani va nikhuuru na erutthu naathanla aya; mutthu ohiphenta awurye 3 tragos. Limites tthiri.",
+      "propuesta": "Atthu akina otheene akukureni va nikhuuru na erutthu naathanla aya. Ahivire malakihero."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "retos",
+      "indice": 30,
+      "original": "Players akina pooti okutapani va nikhuuru na erutthu naathanla aya; akhala nyu moohiphenta, muwurye trago 1 wa player.",
+      "propuesta": "Atthu akina otheene akutapeni va nikhuuru na erutthu naathanla aya, wala nyuwo mpake squat emosa wa khula mutthu."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "retos",
+      "indice": 31,
+      "original": "Players akina pooti olambelani va nikhuuru na erutthu naathanla aya; ohiphenta awurye 3 tragos. Limites tthiri.",
+      "propuesta": "Atthu akina otheene alateni va nikhuuru na erutthu naathanla aya. Ahivire malakihero."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "retos",
+      "indice": 32,
+      "original": "Muhele profile photo ya messagerie anyu ni photo yaathanliwe ni grupo ohiyu wotheene",
+      "propuesta": "Muhele foto ya perfil ya WhatsApp anyu yaathanliwe ni grupo ohiyu wotheene."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "retos",
+      "indice": 33,
+      "original": "Mwiiphe refrão ya esipo. Akhala grupo ahichuwile, muwurye 3 tragos.",
+      "propuesta": "Mwiiphe refrão ya esipo. Akhala atthu akina ahisuwela esipo, mweemele rounds 2."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "retos",
+      "indice": 36,
+      "original": "Mphuce maitho ni mutthu mmosa obeijeni. Mupuwelele ti pani; akhala nna, muwurye 3 tragos.",
+      "propuesta": "Mphuce maitho ni mutthu mmosa ophooteni. Mupuwelele ti pani."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "retos",
+      "indice": 37,
+      "original": "Mu rede social, post yoopacerya mwawehaanyu, mukomente 'Uff, HOT!'.",
+      "propuesta": "Va Instagram, komente 'Uff, HOT!' va foto yoopacerya mwawehaanyu."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "retos",
+      "indice": 38,
+      "original": "Joker! Muvahere player mwaathanlaanyu challenge yotheene.",
+      "propuesta": "Joker! Muvahere mutthu mwaathanlaanyu reto yotheene muniphavela."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "retos",
+      "indice": 39,
+      "original": "Muwehe gelo cubes sikavi pooti okela mu murima anyu",
+      "propuesta": "Muwehe cubos sa gelo sikavi sinwerya okela mwaano mwanyu."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "retos",
+      "indice": 40,
+      "original": "Maitho aphuciwe, mukware butt ya player aathanliwe ni grupo ni mupuwelele ti pani; akhala nna, muwurye 3 tragos.",
+      "propuesta": "Maitho aphuciwe, mukware nikhuttu na mutthu aathanliwe ni grupo ni mupuwelele ti pani."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "retos",
+      "indice": 41,
+      "original": "Mukhule story ya random ni message yaathanliwe ni grupo",
+      "propuesta": "Mwaakhule story yoothanliwa moohisuwela ni mensagem yaathanliwe ni grupo."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "retos",
+      "indice": 42,
+      "original": "Mutthiyana akhala onatthuna toilet, mutthare va muteko oya ni ohokolola",
+      "propuesta": "Mutthiyana akhala oniphavela orowa exaworo, mmukuxe nikukutu oya ni otthika."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "retos",
+      "indice": 43,
+      "original": "Mwaalake 3-3 mpakha 66. Erro emosa, muwurye.",
+      "propuesta": "Mwaalake 3-3 mpakha 99."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "retos",
+      "indice": 44,
+      "original": "Mwahimye piada yooffensa vanceene munchuwanyu",
+      "propuesta": "Mwahimye piada yootakhaliha vanceene munchuwanyu."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "retos",
+      "indice": 46,
+      "original": "Mwahimye secret ya player mukina, wala muwurye 3 tragos.",
+      "propuesta": "Muleele segredo mutthu ori moono woolopwana, eakhala ya mutthu ori moono wothiyana ti yaphaama."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "retos",
+      "indice": 47,
+      "original": "Mwahimye história emosa ya nyu. Grupo athanle eparipari wala othamwene. Akhala maioria aoopola, muwurye 2; akhala nna, apwile awurye.",
+      "propuesta": "Mwahimye história emosa ya nyu. Atthu akina athanle ekeekhai wala wootha. Akhala othepa wenu asuwela, aniwerya wookohani nikoho. Akhala nna, munwerya ohakhula nikoho nimosa."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "retos",
+      "indice": 50,
+      "original": "Muvahere amigos masterclass yo ophwanya clitóris.",
+      "propuesta": "Mwaasomihe apatthani anyu moota wa ophwanya clitóris."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "retos",
+      "indice": 51,
+      "original": "Ikwaha 5 minutos ivira, mwahimye hora. Mwaaluvaka, muwurye 3 tragos.",
+      "propuesta": "Ikwaha 5 minutos ivira, mwahimye hora. Mwaaluvaka, aniwerya wootakhani."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "retos",
+      "indice": 52,
+      "original": "Mukhombe nloko wa player a direita mpakha turno anyu ettharaka, wala muwurye 4 tragos.",
+      "propuesta": "Mukhombe ntata na mutthu a moono woolopwana mpakha turno anyu ettharaka wira ahirimeele."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "retos",
+      "indice": 53,
+      "original": "Mwiicawire mesa ni mwetto mmosa. Akhala mwaahipaka, muwurye 3 tragos.",
+      "propuesta": "Mwiicawire mesa ni nnawu nimosa. Akhala mwaahipaka, mukhaleke siiso othweela wotheene."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "retos",
+      "indice": 54,
+      "original": "Muhug player yotheene",
+      "propuesta": "Mwaakhupaarele atthu otheene ari othweela."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "retos",
+      "indice": 55,
+      "original": "Muvahere massage sekundu 15 player yoopacerya onrula camiseta. Akhala khavo, murule anyu.",
+      "propuesta": "Muvahere massagem sekundu 15 mutthu yoopacerya onrula camiseta. Akhala khavo, murule anyu."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "retos",
+      "indice": 56,
+      "original": "Mubeije va milomo atthu otheene a gênero emosa ni nyu",
+      "propuesta": "Muphootane va iyano atthu otheene a género emosa ni nyu."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "retos",
+      "indice": 57,
+      "original": "Mubeije va milomo atthu otheene a gênero outro",
+      "propuesta": "Muphootane va iyano atthu otheene a género outro."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "retos",
+      "indice": 59,
+      "original": "Mu rede social, mulike fotos 5 ya mutthu yoopacerya ahiri celebridade",
+      "propuesta": "Va Instagram, muvahe likes 5 wa mutthu yoopacerya ohiri celebridade."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "retos",
+      "indice": 60,
+      "original": "Mubeije mutthu ori mwana vanceene mu grupo",
+      "propuesta": "Muphootane ni mutthu ori mwaana vanceene mu grupo."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "retos",
+      "indice": 61,
+      "original": "Mubeije va milomo player ori mukuru vanceene.",
+      "propuesta": "Muphootane va iyano ni mutthu ori muulupale vanceene."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "retos",
+      "indice": 62,
+      "original": "Muemele, mpittihe nloko vathi va nikokhola ni mkwarye ephula. Akhala munakhomela sekundu 6, immunity ya owurya rounds 3.",
+      "propuesta": "Mweemele, mpittihe ntata vathi va nikokhola ni mkwarye ephula. Mukhale sekundu 6."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "retos",
+      "indice": 63,
+      "original": "Mwahimye 'kayak' okhuma omaliha oya opacerya. Akhala nna, muwurye copo yuulupale ya maasi; akhala eyo, muwurye 3 tragos.",
+      "propuesta": "Mwahimye 'kayak' okhuma omaliha oya opacerya. Akhala nna, muwurye ekopho yuulupale ya maasi; akhala eyo, muwurye-tho ekopho ya maasi."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "retos",
+      "indice": 65,
+      "original": "Mu chat yoopacerya privado ya messagerie, mwahimye wi muniphenta mutthu owo; family/grupos nna. Wala muwurye 4 tragos.",
+      "propuesta": "Mu chat yoopacerya privado ya WhatsApp, mwahimye wi muniphenta mutthu owo; atthu a emusi ni grupos nna."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "retos",
+      "indice": 66,
+      "original": "Mutthikele ---- ahele nloko mu copo anyu, wala muwurye 4 tragos.",
+      "propuesta": "Mutthikele ---- ahele mosapi vattwini mwanyu."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "retos",
+      "indice": 67,
+      "original": "Mutthikele ---- ahele story mu conta anyu; nikhaleke mpakha game omala.",
+      "propuesta": "Mutthikele ---- ahele story mu conta anyu ya Instagram; nikhaleke mpakha othweela omala."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "retos",
+      "indice": 69,
+      "original": "Mutthikele ---- akumweleni copo ya maasi oviha.",
+      "propuesta": "Mutthikele ---- akumweleni ekopho ya maasi ooriirya."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "retos",
+      "indice": 70,
+      "original": "Mutthikele grupo akupinchani ni akutickleni sekundu 20, wala thanlani sekundu 30. Ohicawa.",
+      "propuesta": "Mutthikele grupo akutapule vakhaani ni akutickleni sekundu 20, wala thanlani sekundu 30. Khamunwerya otthyawa."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "retos",
+      "indice": 71,
+      "original": "Mutthikele atthu ekomeleni nlove va erutthu ni batom, nikhaleke mpakha game omala",
+      "propuesta": "Mutthikele atthu ekomeleni nuulumo va ehipa ni batom, nikhaleke mpakha othweela omala."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "retos",
+      "indice": 73,
+      "original": "Mutthikele player mmosa akupakeleni maquilhagem sai anaphenta awe.",
+      "propuesta": "Mutthikele mutthu mmosa ari othweela akupakeleni maquilhagem sai anaphenta awe."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "retos",
+      "indice": 75,
+      "original": "Mutthikele grupo akukareni mwinoona paka ni mwiitthana 'miau'",
+      "propuesta": "Mutthikele grupo akukareni mwinoona kwaatu ni mwiitthana 'miau'."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "retos",
+      "indice": 77,
+      "original": "Mwahimye nsina anyu okhuma omaliha oya opacerya. Erro, muwurye.",
+      "propuesta": "Mwahimye nsina anyu okhuma omaliha oya opacerya. Mwaavonya, mpacerye-tho."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "retos",
+      "indice": 78,
+      "original": "Muchallenge ----: pani onawerya wiitthana 'BEEEER!' mutthenkeso woolap'a? Yoopacerya omala awurye 3.",
+      "propuesta": "Muthanle ----: pani onawerya wiitthana 'OLÁÁÁÁÁÁ!' okathi woolap'a? Yoopacerya omala onalusa."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "retos",
+      "indice": 79,
+      "original": "Muchallenge player mmosa pedra-papel-tesoura. Loser awurye 3.",
+      "propuesta": "Muthanle mutthu mmosa othweela pedra-papel-tesoura. Onalusa atakihe etthu enithanliwa ni onixintta."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "retos",
+      "indice": 80,
+      "original": "Muchallenge player mmosa duelo ya piadas ruins. Yoopacerya oseka awurye 3.",
+      "propuesta": "Muthanle mutthu mmosa opaka piadas sootakhala. Yoopacerya ottheya onalusa."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "retos",
+      "indice": 81,
+      "original": "Muchallenge player mmosa wi ahiseke. Yoopacerya oseka amaliherye copo.",
+      "propuesta": "Muthanle mutthu mmosa wira ahittheye. Yoopacerya ottheya onalusa."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "retos",
+      "indice": 82,
+      "original": "Muchallenge player mmosa staring contest. Yoopacerya oblink awurye 3.",
+      "propuesta": "Muthanle mutthu mmosa owehana maitho. Yoopacerya othipa maitho onalusa."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "retos",
+      "indice": 83,
+      "original": "Mwahimye masina a apapa a ----. Muwurye trago 1 wa erro yotheene.",
+      "propuesta": "Mwahimye masina a asitiithi a ----. Mwaavonya nsina, mpake nsina nootheyiha."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "retos",
+      "indice": 84,
+      "original": "Mwahimye tongue twister ahivonya",
+      "propuesta": "Mwahimye trava-línguas moohivonya."
     }
   ],
   "siguiente": [
     "ios",
     "retos",
-    0
+    85
   ]
 }
 <!-- AUDIT-END -->
