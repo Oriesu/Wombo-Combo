@@ -146,7 +146,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          359
+          413
         ]
       ]
     },
@@ -922,12 +922,138 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 358,
       "original": "Tela ba expressions 3 uno nkoko nobe akoyeba ke",
       "propuesta": "Tela mineneno 3 nkambo obe wa mukaji akalulaukanya ke."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "challenges123",
+      "indice": 360,
+      "original": "Tela muswelo 3 ya kupa partenaire to mulunda nobe kanda facilement",
+      "propuesta": "Tela miswelo 3 ya kufikisha partenaire obe nansha mulunda obe ku bukaisi bukidi."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "challenges123",
+      "indice": 362,
+      "original": "Tela muswelo 3 ya kupemisa mutwe",
+      "propuesta": "Tela miswelo 3 ya kupumbija mutwe no kuleka kulanguluka myanda ya malwa."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "challenges123",
+      "indice": 363,
+      "original": "Tela muswelo 3 ya kulamusa ba voisins",
+      "propuesta": "Tela miswelo 3 ya kulamusa bantu bafunda pa mbavu yobe."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "challenges123",
+      "indice": 364,
+      "original": "Tela muswelo 3 ya kubenda attention",
+      "propuesta": "Tela miswelo 3 ya kulonga bantu bakutale."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "challenges123",
+      "indice": 375,
+      "original": "Tela bantu 3 uno mushani ya mutamba nobe ya mwana-mukaji ubwanya kusaka kulonga myanda ya salité nabo",
+      "propuesta": "Tela bantu 3 mushani udi ku lumu lobe lwa monde usaka kulonga nabo myanda ya salité."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "challenges123",
+      "indice": 376,
+      "original": "Tela bantu 3 uno babimaka bininge na ba ndoto nobe",
+      "propuesta": "Tela bantu 3 bamonikanga kitatyi kyonso mu miloto yobe."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "challenges123",
+      "indice": 378,
+      "original": "Tela ba émissions ya télévision 3 uno udi kwitabija ete idi qualité",
+      "propuesta": "Tela ba émissions 3 a télévision ya Congo adi a qualité, ke téléréalité ya pamba."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "challenges123",
+      "indice": 389,
+      "original": "Tela bubinga 3 ya kujokela mwana",
+      "propuesta": "Tela bubinga 3 bwa kujokela kwikala mwana."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "challenges123",
+      "indice": 391,
+      "original": "Tela bakonzi ya kala 3",
+      "propuesta": "Tela ba mfumu 3 bakatampe ba kala ba Congo."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "challenges123",
+      "indice": 392,
+      "original": "Tela bilembo 3 uno yalombola ete idi kityetye",
+      "propuesta": "Tela bilembo 3 bilombola ete goro yandi idi kityetye."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "challenges123",
+      "indice": 394,
+      "original": "Tela ba séries 3 uno usaka kushikata na ntanda na kyo",
+      "propuesta": "Tela ba séries 3 mu byosaka kufunda mu ntanda yabyo."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "challenges123",
+      "indice": 395,
+      "original": "Tela ba synonymes 3 ya kusambakena",
+      "propuesta": "Tela mineneno 3 ya kulombola «kulala na muntu»."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "challenges123",
+      "indice": 396,
+      "original": "Tela situations 3 uno motoka kifwaninwe ke kuleka abe na nzela",
+      "propuesta": "Tela myanda 3 mu motoka yobe kayifwaninwe kukuleka pa nzela."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "challenges123",
+      "indice": 397,
+      "original": "Tela situations 3 uno okoganga 'Kuna ke!'",
+      "propuesta": "Tela myanda 3 mu mokoganga «Ke kuko!»"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "challenges123",
+      "indice": 400,
+      "original": "Tela ba avantages 3 ya kusambakena na meilleur ami nobe",
+      "propuesta": "Tela biyampe 3 bya kulala na mulunda obe mutambe bonso."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "challenges123",
+      "indice": 409,
+      "original": "Tela bobangi nobe ya minene 3",
+      "propuesta": "Tela bintu 3 byotyinanga kutabuka byonso."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "challenges123",
+      "indice": 412,
+      "original": "Shi muntu epeli na njibo nobe, bintu bika 3 okobikisa?",
+      "propuesta": "Shi mudilo wapele mu njibo yobe, bintu bika 3 byokopandija?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "challenges123",
+      "indice": 413,
+      "original": "Babengi abe na soirée ne ufwaninwe kumema bintu 3 uno yatampa na lettre ya kumeso ya dijina nobe. Okomema bika?",
+      "propuesta": "Bakubikila ku fête, ufwaninwe kumema bintu 3 bitamba na kilembo kya kumpala kya dijina dyobe. Omema bika?"
     }
   ],
   "siguiente": [
     "ios",
-    "challenges123",
-    360
+    "quienMasProbableFrases",
+    0
   ]
 }
 <!-- AUDIT-END -->
