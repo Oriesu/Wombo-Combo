@@ -170,7 +170,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          39
+          79
         ]
       ]
     },
@@ -2339,12 +2339,103 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 38,
       "original": "ໄວລ໌ຄາດ! ຄຳທ້າທາຍ ໃຜກໍໄດ້ໃນກຸ່ມໃຫ້ເຮັດ ຄຳທ້າທາຍ ທີ່ເຈົ້າເລືອກ.",
       "propuesta": "ບັດພິເສດ! ເລືອກຄົນໃດກໍໄດ້ໃນກຸ່ມແລ້ວທ້າໃຫ້ລາວເຮັດຫຍັງກໍໄດ້ຕາມໃຈເຈົ້າ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 41,
+      "original": "ຕອບ ສະຕໍຣີ ແບບສຸ່ມ 1 ອັນດ້ວຍສິ່ງທີ່ກຸ່ມເລືອກ.",
+      "propuesta": "ຕອບສະຕໍຣີແບບສຸ່ມ 1 ອັນດ້ວຍຂໍ້ຄວາມທີ່ກຸ່ມເລືອກ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 42,
+      "original": "ທຸກເທື່ອທີ່ຜູ້ຍິງຄົນໜຶ່ງຢາກໄປຫ້ອງນ້ຳ ໃຫ້ເຈົ້າຂີ່ຫຼັງພາໄປ-ກັບ.",
+      "propuesta": "ທຸກເທື່ອທີ່ຜູ້ຍິງຄົນໜຶ່ງຢາກໄປຫ້ອງນ້ຳ ເຈົ້າຕ້ອງໃຫ້ລາວຂີ່ຫຼັງເຈົ້າທັງຂາໄປແລະຂາກັບ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 44,
+      "original": "ເລົ່າ ມຸກ ທີ່ແຮງທີ່ສຸດທີ່ຮູ້.",
+      "propuesta": "ເລົ່າມຸກທີ່ກະທົບຄົນອື່ນແຮງທີ່ສຸດທີ່ເຈົ້າຮູ້."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 48,
+      "original": "ເລົ່າ ຝັນປຽກ ຂອງເຈົ້າສັກເລື່ອງ.",
+      "propuesta": "ເລົ່າເລື່ອງຝັນປຽກຂອງເຈົ້າສັກເລື່ອງ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 50,
+      "original": "ສອນໝູ່ໆແບບ ບົດຮຽນຂັ້ນເທບ ວ່າຈະຫາ ຄລິຕໍຣິສ ແນວໃດ.",
+      "propuesta": "ສອນໝູ່ໆແບບມືອາຊີບວ່າຈະຫາຄລິຕໍຣິສໄດ້ແນວໃດ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 59,
+      "original": "ກົດ ໄລກ໌ 5 ຮູບຂອງຄົນທຳອິດທີ່ບໍ່ດັງທີ່ເຈົ້າເຫັນໃນ Instagram.",
+      "propuesta": "ກົດໄລກ໌ 5 ຮູບຂອງຄົນທຳອິດທີ່ບໍ່ແມ່ນຄົນດັງທີ່ເຈົ້າເຫັນໃນ Instagram."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 63,
+      "original": "ສະກົດ «kayak» ຈາກຫຼັງມາໜ້າ. ຖ້າສະກົດຜິດ ດື່ມນ້ຳ 1 ແກ້ວເຕັມ; ຖ້າຖືກ ກໍດື່ມນ້ຳ 1 ແກ້ວຄືກັນ.",
+      "propuesta": "ສະກົດຄຳວ່າ «ກົກ» ຈາກຫຼັງມາໜ້າ. ຖ້າສະກົດຜິດ ດື່ມນ້ຳ 1 ແກ້ວເຕັມ; ຖ້າຖືກ ກໍດື່ມນ້ຳ 1 ແກ້ວຄືກັນ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 65,
+      "original": "ສາລະພາບຮັກກັບ ແຊັດ WhatsApp ທຳອິດໃນລາຍການ ທີ່ບໍ່ແມ່ນຄອບຄົວ ແລະບໍ່ແມ່ນ ກຸ່ມ.",
+      "propuesta": "ສາລະພາບຮັກກັບຄົນທຳອິດໃນລາຍການແຊັດ WhatsApp ທີ່ບໍ່ແມ່ນຍາດແລະບໍ່ແມ່ນແຊັດກຸ່ມ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 67,
+      "original": "ໃຫ້ ---- ໂພສ ສະຕໍຣີ ໃນ Instagram ຂອງເຈົ້າ. ປະໄວ້ຈົນເກມຈົບ.",
+      "propuesta": "ໃຫ້ ---- ລົງສະຕໍຣີໃນ Instagram ຂອງເຈົ້າ. ປະໄວ້ຈົນເກມຈົບ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 71,
+      "original": "ໃຫ້ໃຜສັກຄົນຂຽນຄຳໜຶ່ງໃສ່ໜ້າຜາກດ້ວຍ ລິບສະຕິກ. ປະໄວ້ຈົນເກມຈົບ.",
+      "propuesta": "ໃຫ້ໃຜສັກຄົນຂຽນຄຳໜຶ່ງໃສ່ໜ້າຜາກເຈົ້າດ້ວຍລິບສະຕິກ. ປະໄວ້ຈົນເກມຈົບ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 73,
+      "original": "ໃຫ້ຜູ້ຫຼິ້ນຄົນອື່ນ ແຕ່ງໜ້າ ໜ້າເຈົ້າຕາມໃຈ.",
+      "propuesta": "ໃຫ້ຜູ້ຫຼິ້ນຄົນອື່ນແຕ່ງໜ້າໃຫ້ເຈົ້າຕາມໃຈ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 74,
+      "original": "ໃຫ້ໂທລະສັບກັບ ---- ແລ້ວປ່ອຍໃຫ້ເຂົາເຮັດຫຍັງກໍໄດ້ 30 ວິນາທີ.",
+      "propuesta": "ຍື່ນໂທລະສັບຂອງເຈົ້າໃຫ້ ---- ແລ້ວປ່ອຍໃຫ້ລາວເຮັດຫຍັງກໍໄດ້ 30 ວິນາທີ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 75,
+      "original": "ໃຫ້ຄົນອື່ນລູບເຈົ້າ ໃນຂະນະທີ່ເຈົ້າ ຮ້ອງມຽວ ແລະ ຮ້ອງຄຣືໆ ຄືແມວ.",
+      "propuesta": "ໃຫ້ຜູ້ຫຼິ້ນຄົນອື່ນລູບໂຕເຈົ້າ ຂະນະທີ່ເຈົ້າຮ້ອງມຽວແລະຮ້ອງຄຣືໆຄືແມວ."
     }
   ],
   "siguiente": [
     "ios",
     "retos",
-    40
+    80
   ]
 }
 <!-- AUDIT-END -->
