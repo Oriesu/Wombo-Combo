@@ -124,6 +124,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           413
         ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          133
+        ]
       ]
     },
     "non_ios": {
@@ -6000,11 +6006,865 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 413,
       "original": "Партйге шақырыуды және атыңның бірінші әрібі және басланатуғын 3 нәрсе алып барыуың керек. Не алып барасаң?",
       "propuesta": "Кешке шақырылдың және есіміңнің бірінші әрпінен басталатын 3 нәрсе алып келуің керек. Не алып барасың?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 3,
+      "original": "Гіпотетікалық урлыққа кімді ешқашан қоспас едің?",
+      "propuesta": "Ойдан шығарылған тонау жоспарына кімді қоспас едің?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 4,
+      "original": "Балаңды қарап турыуға кімге ісенбес едің?",
+      "propuesta": "Балаңды қарауға кімге сеніп тапсырмас едің?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 5,
+      "original": "Сосіал желілерда кім ең көп көзге түсу етеді?",
+      "propuesta": "Әлеуметтік желілерде өзін ең көп көрсететін кім?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 6,
+      "original": "Бүгін кеште кімнің өте мас болып қалыуы мүмкін?",
+      "propuesta": "Бүгін кеште кімнің қатты мас болып қалуы ықтимал?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 7,
+      "original": "Кімнің қамаққа түсіп қалыуы мүмкін?",
+      "propuesta": "Кімнің түрмеге түсіп қалуы ықтимал?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 8,
+      "original": "Кім адам жоқ атауда жыллап жасап кете алады?",
+      "propuesta": "Елсіз аралда кім жылдар бойы өмір сүре алады?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 9,
+      "original": "Кім реалітй-шоуға шығыуы мүмкін?",
+      "propuesta": "Кім реалити-шоуға шығуы мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 10,
+      "original": "Кім әлі де жұмсақ ойыншықты қушақлап уйықлайтуғын шығар?",
+      "propuesta": "Кім әлі де жұмсақ ойыншықты құшақтап ұйықтайтын шығар?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 11,
+      "original": "Кім 40 жасына келгенде де ата-анасы және жасауы мүмкін?",
+      "propuesta": "Кім 40 жасында да ата-анасымен бірге тұруы мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 12,
+      "original": "Кім азаннан бері алкогол ішіп жүрген болуы мүмкін?",
+      "propuesta": "Кім таңертең алкоголь ішуі мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 14,
+      "original": "Кім ең жаман машына айдауы мүмкін?",
+      "propuesta": "Кім көлікті ең нашар жүргізеді?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 15,
+      "original": "Кім сіркте жұмыс тауып алыуы мүмкін?",
+      "propuesta": "Кім циркте жұмыс табуы мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 16,
+      "original": "Кім өзін шынындағыдан әдеуір сулыу деп ойлайды?",
+      "propuesta": "Кім өзін шын мәніндегіден әлдеқайда сұлу деп ойлайды?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 17,
+      "original": "Кім прікол айтып, ешкімді күлдіре алмайды?",
+      "propuesta": "Кім әзіл айтып, ешкімді күлдіре алмай қалуы мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 18,
+      "original": "Кім партй уақытында жоғалып кетуі мүмкін?",
+      "propuesta": "Кім кеш кезінде жоғалып кетуі мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 19,
+      "original": "Кім «бүгін ішпеймен» деп, ақырында мас болып қалыуы мүмкін?",
+      "propuesta": "Кім «бүгін ішпеймін» деп, ақырында мас болып қалады?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 20,
+      "original": "Кім «мен ірқшыл емеспен, бірақ...» деп сөзті баслауы мүмкін?",
+      "propuesta": "Кім «Мен нәсілшіл емеспін, бірақ...» деуі мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 21,
+      "original": "Кім дүнәлдены ійелеуы мүмкін?",
+      "propuesta": "Кім әлемді жаулап алуы мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 22,
+      "original": "Кім жупын ең көп сағынады?",
+      "propuesta": "Кім жұбын ең көп сағынады?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 23,
+      "original": "Кім 70 жасында да ең тартымлы болуы мүмкін?",
+      "propuesta": "Кім 70 жасында ең тартымды болады?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 24,
+      "original": "Кім әлеуметтік желілердағы лайктарға ең көп беріліп кетеді?",
+      "propuesta": "Кім әлеуметтік желідегі лайктарға қатты беріліп кетуі мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 26,
+      "original": "Кім ең жақсы секс жасауы мүмкін?",
+      "propuesta": "Кім төсекте ең жақсы болуы мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 27,
+      "original": "Кім ең жаман секс жасауы мүмкін?",
+      "propuesta": "Кім төсекте ең нашар болуы мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 28,
+      "original": "Кім балалығында ең сықымсыз болған шығар?",
+      "propuesta": "Бала кезінде кімнің ең ұсқынсыз болғаны ықтимал?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 29,
+      "original": "Кім 80-жылларда бахтлырақ жасар еді?",
+      "propuesta": "Кім 80-жылдары бақыттырақ өмір сүрер еді?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 30,
+      "original": "Кім лотереәлдедан утып, білетін жоғалтып қойыуы мүмкін?",
+      "propuesta": "Кім лотереядан ұтып, билетін жоғалтып қоюы мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 31,
+      "original": "Кім «Хунгер Гамес»те жеңіуі мүмкін?",
+      "propuesta": "Кім «Аштық ойындарында» жеңуі мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 32,
+      "original": "Кім Олімпіада медалын утыуы мүмкін?",
+      "propuesta": "Кім Олимпиада медалін ұтып алуы мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 33,
+      "original": "Кім Паралімпіада медалын утыуы мүмкін?",
+      "propuesta": "Кім Паралимпиада медалін ұтып алуы мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 34,
+      "original": "Кім секс уақытында «теңіз жулдызы» болып жата беріуы мүмкін?",
+      "propuesta": "Кім секс кезінде «теңіз жұлдызы» болып қимылсыз жатуы мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 35,
+      "original": "Кім төсекте ең көп дауыс шығарыуы мүмкін?",
+      "propuesta": "Кім төсекте ең көп дыбыс шығарады?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 36,
+      "original": "Кім орал сексті ең жақсы істеуы мүмкін?",
+      "propuesta": "Кім орал сексті ең жақсы жасайды?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 37,
+      "original": "Кім серіал немесе філм көргенде тынбай сұрақ бере береді?",
+      "propuesta": "Кім сериал немесе фильм көргенде сұрақ қоя беруі мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 38,
+      "original": "Кім ең ақмақ сұрақды беріуы мүмкін?",
+      "propuesta": "Кім ақымақ сұрақ қоюы мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 39,
+      "original": "Кім өмірінде ең көп вагіна жалаған болуы мүмкін?",
+      "propuesta": "Кім өмірінде ең көп вагина жалаған болуы мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 41,
+      "original": "Кім ойын басланғаннан бері ішіп жатқандай көрсеткен болуы мүмкін?",
+      "propuesta": "Кім ойын басталғалы ішіп жатқандай көрініп жүрген болуы мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 42,
+      "original": "Бұл хәптеде кім ең көп секс істеген болуы мүмкін?",
+      "propuesta": "Осы аптада кім ең көп секс жасаған болуы мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 43,
+      "original": "Кім тамақ пісіріп, үйді өртеп жіберіуы мүмкін?",
+      "propuesta": "Кім тамақ пісіріп жатып үйді өртеп жіберуі мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 44,
+      "original": "Кім танысыуда ең тез уәлдетқа қалады? Егер бүгін жолы болса, реванж алыуға хаістеы",
+      "propuesta": "Кім флирт кезінде ең көп масқара болады? Бүгін жолы болса, реванш алуға құқылы"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 45,
+      "original": "Кімнің ағзасы ең үлкен болуы мүмкін?",
+      "propuesta": "Кімнің пенисі ең үлкен болуы мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 46,
+      "original": "Кім партйге шығыуға ерініп, шыққаннан кейін үйіне қайтқысы келмей қалыуы мүмкін?",
+      "propuesta": "Кім кешке баруға ерініп, барған соң үйіне қайтқысы келмей қалуы мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 47,
+      "original": "Кімге сатқынлық етіліуі мүмкін?",
+      "propuesta": "Кімнің көзіне шөп салуы ықтимал?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 48,
+      "original": "Кім досының жупын тартып алыуы мүмкін?",
+      "propuesta": "Кім досының жұбын тартып алуы мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 49,
+      "original": "Кім +30°С-та да «ехтіәлдет үшін» деп куртка алып шығыуы мүмкін?",
+      "propuesta": "Кім +30°C-та да «сақтық үшін» күртеше алып шығады?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 50,
+      "original": "Кім жанында презерватів алып жүріуі мүмкін?",
+      "propuesta": "Кім өзімен презерватив алып жүреді?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 51,
+      "original": "Кім кездейсоқ адам өлтіріп қойыуы мүмкін?",
+      "propuesta": "Кім байқаусызда адам өлтіріп қоюы мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 52,
+      "original": "Кім ехін әр сөзтің арасына тығыуы мүмкін?",
+      "propuesta": "Кім эксін айтып қалуы мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 53,
+      "original": "Зомбі апокаліпсісінде бірінші болып кім өліуі мүмкін?",
+      "propuesta": "Зомби апокалипсисінде бірінші болып кім өлуі мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 54,
+      "original": "Қорқынышлы філмде бірінші болып кім өліуі мүмкін?",
+      "propuesta": "Қорқынышты фильмде кім бірінші өлуі мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 55,
+      "original": "Кім ақмақлықтан өліп кетуі мүмкін?",
+      "propuesta": "Кім ақымақтық жасап жүріп өлуі мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 56,
+      "original": "Кім пәк күйде өліуі мүмкін?",
+      "propuesta": "Кім пәк күйінде өлуі мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 57,
+      "original": "Кімге және бір ішімдік ең көп керек?",
+      "propuesta": "Кімге тағы бір бокал керек болуы мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 59,
+      "original": "Кім хабарларға жауап бермей қойыуы мүмкін?",
+      "propuesta": "Кім хабарламаларға жауап бермей қоюы мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 60,
+      "original": "Кім сөйлесіуде басқаларға сөз бермейді?",
+      "propuesta": "Кім әңгіме кезінде басқаларға сөз бермейді?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 61,
+      "original": "Кім төсекте өте тез таусыуы мүмкін?",
+      "propuesta": "Кім төсекте тым тез бітіреді?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 62,
+      "original": "Кім ішкі кійімсіз жүріуі мүмкін?",
+      "propuesta": "Кім ішкиімсіз жүруі мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 63,
+      "original": "Кім партйден кейін хеш нәрсені еслей алмай қалыуы мүмкін?",
+      "propuesta": "Кім кештен кейін ештеңені есіне түсіре алмауы мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 64,
+      "original": "Кім ешқашан үйленбеуі/турға шықпауы мүмкін?",
+      "propuesta": "Кім ешқашан отбасын құрмауы мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 65,
+      "original": "Кім телефонын жоғалтып қойыуы мүмкін?",
+      "propuesta": "Кім телефонын жоғалтып қоюы мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 66,
+      "original": "Кім сапарда паспортын жоғалтып қойыуы мүмкін?",
+      "propuesta": "Кім демалыста төлқұжатын жоғалтып қоюы мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 67,
+      "original": "Кім пәклығын ең кеш жоғалтыуы мүмкін?",
+      "propuesta": "Кім пәктігін ең кеш жоғалтуы мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 68,
+      "original": "Кім сатқынлық етіуы мүмкін?",
+      "propuesta": "Кім көзге шөп салуы мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 69,
+      "original": "Кім баласына серіал, філм немесе видеоойын қахарманының атын қойыуы мүмкін?",
+      "propuesta": "Кім баласына сериал, фильм немесе бейнеойын кейіпкерінің атын қоюы мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 70,
+      "original": "Кім партйге шығыуды өзі усынып, кейін өзі ерініп қалыуы мүмкін?",
+      "propuesta": "Кім кешке баруды өзі ұсынып, кейін өзі ерініп қалуы мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 71,
+      "original": "Кім секс уақытында ең көп калоріәлде жағыуы мүмкін?",
+      "propuesta": "Кім секс кезінде ең көп калория жағуы мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 72,
+      "original": "Кім презерватівті қайта қолдануы мүмкін?",
+      "propuesta": "Кім бір презервативті қайта қолдануы мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 73,
+      "original": "Кім бұл жерде отырған біреудің анасы немесе әкесі және жатыуы мүмкін?",
+      "propuesta": "Кім осында отырған біреудің анасымен не әкесімен жатуы мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 74,
+      "original": "Кім әр қандай режаға «бараман» деуі мүмкін?",
+      "propuesta": "Кім кез келген жоспарға «барамын» деуі мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 75,
+      "original": "Кім атын өзгертіп, басқа мемлекетке көшіп кетуі мүмкін?",
+      "propuesta": "Кім атын өзгертіп, басқа елге көшіп кетуі мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 76,
+      "original": "Кім бірінші болып үйленіуы/турға шығыуы мүмкін?",
+      "propuesta": "Кім бірінші болып отбасын құруы мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 77,
+      "original": "Кім монахінәлде болып кетуі мүмкін?",
+      "propuesta": "Кім монахиня болып кетуі мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 78,
+      "original": "Кім стріптізші болып кетуі мүмкін?",
+      "propuesta": "Кім стриптизші болуы мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 79,
+      "original": "Кім адамлар алдында шешініуі мүмкін?",
+      "propuesta": "Кім көпшілік алдында шешініп кетуі мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 80,
+      "original": "Кім сабақта уйықлап қалыуы мүмкін?",
+      "propuesta": "Кім сабақта ұйықтап қалуы мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 81,
+      "original": "Кім партйде танымайтуғын адам және дәрхал досласып кетуі мүмкін?",
+      "propuesta": "Кім кеште бейтаныс адаммен достасып кетуі мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 82,
+      "original": "Кім белгілі болып кетуі мүмкін?",
+      "propuesta": "Кім танымал болып кетуі мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 83,
+      "original": "Кім казінода байып кетуі мүмкін?",
+      "propuesta": "Кім казинода байып кетуі мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 84,
+      "original": "Кім жыныстық ағзасына пірсінг жасатыуы мүмкін?",
+      "propuesta": "Кім жыныс мүшесіне пирсинг жасатуы мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 85,
+      "original": "Кімнің презерватівлері іслетілместен мерзімі өтіп кетуі мүмкін?",
+      "propuesta": "Кімнің презервативтерінің мерзімі қолданылмай жатып өтіп кетуі мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 86,
+      "original": "Кім кездейсоқ сырды айтып қойыуы мүмкін?",
+      "propuesta": "Кім абайсызда құпияны айтып қоюы мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 87,
+      "original": "Кім әр нәрсеге ісеніп кетуі мүмкін?",
+      "propuesta": "Кім кез келген нәрсеге сене береді?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 88,
+      "original": "Кім адамлар алдында мастурбатсіәлде істеуы мүмкін?",
+      "propuesta": "Кім көпшілік алдында мастурбация жасауы мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 89,
+      "original": "Кім ең көп мастурбатсіәлде істеуы мүмкін?",
+      "propuesta": "Кім ең жиі мастурбация жасауы мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 90,
+      "original": "Кім урысқа араласыуы мүмкін?",
+      "propuesta": "Кім төбелеске араласуы мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 91,
+      "original": "Кім басқалардың тууылған күнін ұмытыуы мүмкін?",
+      "propuesta": "Кім басқалардың туған күнін ұмытып кетуі мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 92,
+      "original": "Кім жупының тууылған күнін ұмытыуы мүмкін?",
+      "propuesta": "Кім жұбының туған күнін ұмытып кетуі мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 93,
+      "original": "Кімнің шашы ең ерте түсіп баслауы мүмкін?",
+      "propuesta": "Кімнің басы таз болуы мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 94,
+      "original": "Кім орынсыз уақытта күліп жіберіуы мүмкін?",
+      "propuesta": "Кім орынсыз сәтте күліп жіберуі мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 95,
+      "original": "Кім бір хәпте алдын танысқан адамының атын тату істедырыуы мүмкін?",
+      "propuesta": "Кім бір апта бұрын танысқан адамының атын тату етіп салдыруы мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 96,
+      "original": "Кім газ шығарып, кейін «мен емес» деуі мүмкін?",
+      "propuesta": "Кім ішінен жел шығарып, кейін «мен емес» деуі мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 98,
+      "original": "Кім асрап алынған болуы мүмкін?",
+      "propuesta": "Кім асырап алынған болуы мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 99,
+      "original": "Кім борделдің ВІП кліенті болуы мүмкін?",
+      "propuesta": "Кім жезөкшелер үйінің VIP-клиенті болуы мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 100,
+      "original": "Кім жупын ең көп контрол етеді?",
+      "propuesta": "Кім жұбын барынша бақылауда ұстауы мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 101,
+      "original": "Кімнің қамалыуы мүмкін?",
+      "propuesta": "Кімді полиция ұстап алуы мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 103,
+      "original": "Кім сатқын болуы мүмкін?",
+      "propuesta": "Кім көзіне шөп салуы мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 104,
+      "original": "Кім жупының есабынан жасауы мүмкін?",
+      "propuesta": "Кім жұбының есебінен өмір сүруі мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 106,
+      "original": "Кім сүйісіуден соңғы секундта қашыу бойынша профессіонал болуы мүмкін?",
+      "propuesta": "Кім сүйісер соңғы сәтте бұрылып кетудің маманы болуы мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 107,
+      "original": "Кім сугар бабй болуы мүмкін?",
+      "propuesta": "Кім sugar baby болуы мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 108,
+      "original": "Кім секс уақытында бағыныушы болуы мүмкін?",
+      "propuesta": "Кім секс кезінде бағынышты болар еді?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 109,
+      "original": "Кім жасырын обсесів манәлдек болуы мүмкін?",
+      "propuesta": "Кім жасырын түрде бір нәрсеге қатты әуес болуы мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 110,
+      "original": "Кім «Сқуід Гаме»нен тірі шығыуы мүмкін?",
+      "propuesta": "Кім «Кальмар ойынынан» тірі шығуы мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 111,
+      "original": "Кім басқалар суретте жаман шыққанына қарамай, оны әлеуметтік тармаққа сала беріуы мүмкін?",
+      "propuesta": "Кім басқалардың фотода қалай шыққанына қарамай, оны әлеуметтік желіге сала беруі мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 112,
+      "original": "Бүгін бұл жерде болғаны үшін кімді ата-анасы ең көп урысыуы мүмкін?",
+      "propuesta": "Осы кеште осында болғаны үшін кімді ата-анасы жазалауы мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 113,
+      "original": "Кім хабарға екі хәптеден кейін жауап беруі мүмкін?",
+      "propuesta": "Кім хабарламаға екі аптадан кейін жауап беруі мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 114,
+      "original": "Кім сен унітазды қушақлап турғаныңда саған жәрдем береді?",
+      "propuesta": "Кім унитазды құшақтап құсып жатқаныңда көмектесер еді?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 115,
+      "original": "Кімнің ділдосы ең үлкен болуы мүмкін?",
+      "propuesta": "Кімнің дилдосы ең үлкен болуы мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 116,
+      "original": "Кімге қандай да бір клубқа кіріуге тыйым салынған болуы мүмкін?",
+      "propuesta": "Кімге клубқа кіруге тыйым салынған болуы мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 118,
+      "original": "Кімде ең көп қау түгі болуы мүмкін?",
+      "propuesta": "Кімнің қасаға түгі ең көп болуы мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 119,
+      "original": "Кімнің арты ең сулыу болуы мүмкін?",
+      "propuesta": "Кімнің бөксесі ең әдемі?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 120,
+      "original": "Кімнің ата-анасы бір-біріне тууысқан болуы мүмкін?",
+      "propuesta": "Кімнің ата-анасы туған бауыр болуы мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 122,
+      "original": "Кімде жыныстық дісфунктсіәлде машқаласы болуы мүмкін?",
+      "propuesta": "Кімде сексуалдық дисфункция болуы мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 123,
+      "original": "Кім сықымсыз адам және жатыуы мүмкін?",
+      "propuesta": "Кім ұсқынсыз адаммен жатуы мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 124,
+      "original": "Кім бахасын көтеріу үшін муғалім және жатыуы мүмкін?",
+      "propuesta": "Кім бағасын көтеру үшін мұғаліммен жатуы мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 125,
+      "original": "Кімде режелестірілмеген жүклілік болуы мүмкін?",
+      "propuesta": "Кім жоспарсыз жүкті болуы немесе біреуді жүкті қылып қоюы мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 126,
+      "original": "Кімнің өз реалітй-шоууы болуы мүмкін?",
+      "propuesta": "Кімнің өз реалити-шоуы болуы мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 127,
+      "original": "Кім жупы және бірінші болып айрылысыуы мүмкін?",
+      "propuesta": "Кім жұбымен бірінші болып айырылысуы мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 128,
+      "original": "Бүгін кеште кім қусып жуумақлауы мүмкін?",
+      "propuesta": "Бүгін кеште кім құсып қалуы мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 129,
+      "original": "Кім Viagra ішуі мүмкін?",
+      "propuesta": "Кім Виагра ішуі мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 130,
+      "original": "Кім фермада іслеуі мүмкін?",
+      "propuesta": "Кім фермада жұмыс істеуі мүмкін?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 131,
+      "original": "Кім клубқа барып, улыума билемеуі мүмкін?",
+      "propuesta": "Кім клубқа барып, мүлдем билемейді?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 132,
+      "original": "Кім ең көп порно көріуі мүмкін?",
+      "propuesta": "Кім ең көп порно көреді?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 133,
+      "original": "Кім ехіне қайтыуы мүмкін?",
+      "propuesta": "Кім эксіне қайта оралуы мүмкін?"
     }
   ],
   "siguiente": [
     "ios",
-    "quienMasProbableFrases",
+    "preferencias",
     0
   ]
 }
