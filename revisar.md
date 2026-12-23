@@ -2624,13 +2624,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_gu.json",
       "lista": "verdades",
-      "indice": 101,
-      "original": "પહેલી કિસ કઈ ઉંમરે થઈ હતી?",
-      "propuesta": "પહેલું ચુંબન કર્યું ત્યારે તારી ઉંમર કેટલી હતી?"
-    },
-    {
-      "ruta": "ios/game_data_gu.json",
-      "lista": "verdades",
       "indice": 105,
       "original": "બેડમાં કરવા માટે તારી પાસે માંગવામાં આવેલી સૌથી અજીબ વસ્તુ શું હતી?",
       "propuesta": "સેક્સ દરમિયાન તારી પાસે કરવાની માંગ કરવામાં આવી હોય એવી સૌથી વિચિત્ર બાબત કઈ હતી?"
@@ -4276,13 +4269,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_gu.json",
       "lista": "yoNuncaFrases",
-      "indice": 71,
-      "original": "મેં ક્યારેય stripper સાથે ઓળખાણ કરી નથી",
-      "propuesta": "મેં ક્યારેય કપડાં ઉતારીને નૃત્ય કરનાર કલાકારને મળ્યો નથી"
-    },
-    {
-      "ruta": "ios/game_data_gu.json",
-      "lista": "yoNuncaFrases",
       "indice": 72,
       "original": "મેં ક્યારેય ગણાય નથી કર્યું કે કેટલા લોકો સાથે હૂક-અપ કર્યું છે",
       "propuesta": "અત્યાર સુધી કેટલા લોકોને ચુંબન કર્યું છે એ મેં ક્યારેય ગણ્યું નથી"
@@ -5396,13 +5382,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_gu.json",
       "lista": "yoNuncaFrases",
-      "indice": 313,
-      "original": "મેં ક્યારેય વર્જિન હોવા કે ન હોવા વિશે ખોટું બોલ્યું નથી",
-      "propuesta": "મેં પહેલી વાર સેક્સ કર્યું છે કે નહીં એ વિશે મેં ક્યારેય ખોટું કહ્યું નથી"
-    },
-    {
-      "ruta": "ios/game_data_gu.json",
-      "lista": "yoNuncaFrases",
       "indice": 314,
       "original": "મેં ક્યારેય 3થી વધારે fingers અંદર નાખી નથી અને મારી સાથે આવું થવા દીધું નથી",
       "propuesta": "મેં ક્યારેય 3થી વધારે આંગળીઓ અંદર નાખી નથી કે કોઈને મારા શરીરમાં એમ કરવા દીધું નથી"
@@ -6054,13 +6033,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_gu.json",
       "lista": "yoNuncaFrases",
-      "indice": 446,
-      "original": "મારી ક્યારેય surgery થઈ નથી",
-      "propuesta": "મારું ક્યારેય શસ્ત્રક્રિયા દ્વારા ઑપરેશન થયું નથી"
-    },
-    {
-      "ruta": "ios/game_data_gu.json",
-      "lista": "yoNuncaFrases",
       "indice": 449,
       "original": "માતા-પિતાએ મને ક્યારેય હાઈ થઈને ઘરે આવતાં પકડ્યો નથી",
       "propuesta": "માદક પદાર્થોના નશામાં ઘરે આવતાં મને ક્યારેય પકડવામાં આવ્યો નથી"
@@ -6456,13 +6428,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 522,
       "original": "મેં ક્યારેય પાદ છુપાવવા cough કર્યું નથી",
       "propuesta": "પાદ છુપાવવા મેં ક્યારેય ઉધરસ ખાધી નથી"
-    },
-    {
-      "ruta": "ios/game_data_gu.json",
-      "lista": "yoNuncaFrases",
-      "indice": 524,
-      "original": "હું જાણું છું તેના કરતાં મેં ક્યારેય પાળતુ પ્રાણીની સારવાર કરી નથી.",
-      "propuesta": "મેં ક્યારેય કોઈ ઓળખીતી વ્યક્તિ કરતાં પાલતુ પ્રાણીને સારી રીતે વર્તાવ નથી આપ્યો."
     },
     {
       "ruta": "ios/game_data_gu.json",
@@ -6894,13 +6859,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_gu.json",
       "lista": "yoNuncaFrases",
-      "indice": 622,
-      "original": "મેં ક્યારેય સેક્સ કરતી વખતે કોઈ કોસ્ચ્યુમ પહેર્યો નથી",
-      "propuesta": "મેં ક્યારેય કોઈ ખાસ વેશ પહેરીને સેક્સ કર્યું નથી"
-    },
-    {
-      "ruta": "ios/game_data_gu.json",
-      "lista": "yoNuncaFrases",
       "indice": 627,
       "original": "ક્લાસમાં મને ક્યારેય ઇરેકશન થયું નથી",
       "propuesta": "વર્ગમાં મને ક્યારેય શિશ્નોત્થાન થયું નથી"
@@ -7044,13 +7002,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 654,
       "original": "મેં ક્યારેય એવા જ માણસ સાથે હૂક-અપ કર્યું નથી જેના સાથે મારો કોઈ મિત્ર પણ કરી ચૂક્યો હોય",
       "propuesta": "મારા કોઈ મિત્રે ચુંબન કર્યું હોય એ જ વ્યક્તિને મેં ક્યારેય ચુંબન કર્યું નથી"
-    },
-    {
-      "ruta": "ios/game_data_gu.json",
-      "lista": "yoNuncaFrases",
-      "indice": 655,
-      "original": "મેં ક્યારેય મારા બેસ્ટ ફ્રેન્ડ સાથે હૂક-અપ કર્યું નથી",
-      "propuesta": "મેં ક્યારેય મારા સૌથી નજીકના મિત્રને ચુંબન કર્યું નથી"
     },
     {
       "ruta": "ios/game_data_gu.json",
@@ -12431,13 +12382,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "non_ios/game_data_gu.json",
       "lista": "yoNuncaFrases",
-      "indice": 71,
-      "original": "મેં ક્યારેય stripper સાથે ઓળખાણ કરી નથી",
-      "propuesta": "મેં ક્યારેય કપડાં ઉતારીને નૃત્ય કરનાર કલાકારને મળ્યો નથી"
-    },
-    {
-      "ruta": "non_ios/game_data_gu.json",
-      "lista": "yoNuncaFrases",
       "indice": 72,
       "original": "મેં ક્યારેય ગણાય નથી કર્યું કે કેટલા લોકો સાથે હૂક-અપ કર્યું છે",
       "propuesta": "અત્યાર સુધી કેટલા લોકોને ચુંબન કર્યું છે એ મેં ક્યારેય ગણ્યું નથી"
@@ -13558,13 +13502,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "non_ios/game_data_gu.json",
       "lista": "yoNuncaFrases",
-      "indice": 313,
-      "original": "મેં ક્યારેય વર્જિન હોવા કે ન હોવા વિશે ખોટું બોલ્યું નથી",
-      "propuesta": "મેં પહેલી વાર સેક્સ કર્યું છે કે નહીં એ વિશે મેં ક્યારેય ખોટું કહ્યું નથી"
-    },
-    {
-      "ruta": "non_ios/game_data_gu.json",
-      "lista": "yoNuncaFrases",
       "indice": 314,
       "original": "મેં ક્યારેય 3થી વધારે fingers અંદર નાખી નથી અને મારી સાથે આવું થવા દીધું નથી",
       "propuesta": "મેં ક્યારેય 3થી વધારે આંગળીઓ અંદર નાખી નથી કે કોઈને મારા શરીરમાં એમ કરવા દીધું નથી"
@@ -14216,13 +14153,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "non_ios/game_data_gu.json",
       "lista": "yoNuncaFrases",
-      "indice": 446,
-      "original": "મારી ક્યારેય surgery થઈ નથી",
-      "propuesta": "મારું ક્યારેય શસ્ત્રક્રિયા દ્વારા ઑપરેશન થયું નથી"
-    },
-    {
-      "ruta": "non_ios/game_data_gu.json",
-      "lista": "yoNuncaFrases",
       "indice": 449,
       "original": "માતા-પિતાએ મને ક્યારેય હાઈ થઈને ઘરે આવતાં પકડ્યો નથી",
       "propuesta": "માદક પદાર્થોના નશામાં ઘરે આવતાં મને ક્યારેય પકડવામાં આવ્યો નથી"
@@ -14618,13 +14548,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 522,
       "original": "મેં ક્યારેય પાદ છુપાવવા cough કર્યું નથી",
       "propuesta": "પાદ છુપાવવા મેં ક્યારેય ઉધરસ ખાધી નથી"
-    },
-    {
-      "ruta": "non_ios/game_data_gu.json",
-      "lista": "yoNuncaFrases",
-      "indice": 524,
-      "original": "હું જાણું છું તેના કરતાં મેં ક્યારેય પાળતુ પ્રાણીની સારવાર કરી નથી.",
-      "propuesta": "મેં ક્યારેય કોઈ ઓળખીતી વ્યક્તિ કરતાં પાલતુ પ્રાણીને સારી રીતે વર્તાવ નથી આપ્યો."
     },
     {
       "ruta": "non_ios/game_data_gu.json",
@@ -15056,13 +14979,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "non_ios/game_data_gu.json",
       "lista": "yoNuncaFrases",
-      "indice": 622,
-      "original": "મેં ક્યારેય સેક્સ કરતી વખતે કોઈ કોસ્ચ્યુમ પહેર્યો નથી",
-      "propuesta": "મેં ક્યારેય કોઈ ખાસ વેશ પહેરીને સેક્સ કર્યું નથી"
-    },
-    {
-      "ruta": "non_ios/game_data_gu.json",
-      "lista": "yoNuncaFrases",
       "indice": 627,
       "original": "ક્લાસમાં મને ક્યારેય ઇરેકશન થયું નથી",
       "propuesta": "વર્ગમાં મને ક્યારેય શિશ્નોત્થાન થયું નથી"
@@ -15206,13 +15122,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 654,
       "original": "મેં ક્યારેય એવા જ માણસ સાથે હૂક-અપ કર્યું નથી જેના સાથે મારો કોઈ મિત્ર પણ કરી ચૂક્યો હોય",
       "propuesta": "મારા કોઈ મિત્રે ચુંબન કર્યું હોય એ જ વ્યક્તિને મેં ક્યારેય ચુંબન કર્યું નથી"
-    },
-    {
-      "ruta": "non_ios/game_data_gu.json",
-      "lista": "yoNuncaFrases",
-      "indice": 655,
-      "original": "મેં ક્યારેય મારા બેસ્ટ ફ્રેન્ડ સાથે હૂક-અપ કર્યું નથી",
-      "propuesta": "મેં ક્યારેય મારા સૌથી નજીકના મિત્રને ચુંબન કર્યું નથી"
     },
     {
       "ruta": "non_ios/game_data_gu.json",
@@ -15654,6 +15563,146 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 297,
       "original": "જંગલી શિયાળ",
       "propuesta": "શિયાળ"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 17,
+      "original": "Instagram પર મોબાઇલના નકલી ઇનામી ડ્રૉ કરતાં પણ વધારે નકલી 3 વસ્તુઓ કહો",
+      "propuesta": "ઇન્સ્ટાગ્રામ પર મોબાઇલના નકલી ઇનામી ડ્રૉ કરતાં પણ વધારે નકલી 3 વસ્તુઓ કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 74,
+      "original": "અમદાવાદના SG Highway પર 100 કિમી લાંબો ટ્રાફિક જામ લગાડવાની 3 રીત કહો",
+      "propuesta": "અમદાવાદના એસજી હાઇવે પર 100 કિલોમીટર લાંબો ટ્રાફિક જામ લગાડવાની 3 રીત કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "verdades",
+      "indice": 101,
+      "original": "પહેલી કિસ કઈ ઉંમરે થઈ હતી?",
+      "propuesta": "તારું પહેલું ચુંબન કેટલાં વર્ષે થયું હતું?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "retos",
+      "indice": 81,
+      "original": "કોઈ ખેલાડીને ચેલેન્જ કર. જે પહેલાં હસે એ હારે",
+      "propuesta": "કોઈ ખેલાડી સાથે પડકાર કર. જે પહેલાં હસે એ હારે"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "retos",
+      "indice": 233,
+      "original": "એક રાઉન્ડ આંખો બંધ રાખ",
+      "propuesta": "એક રાઉન્ડ સુધી પોતાની આંખો ઢાંકીને રાખ"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 71,
+      "original": "મેં ક્યારેય stripper સાથે ઓળખાણ કરી નથી",
+      "propuesta": "હું ક્યારેય કપડાં ઉતારીને નૃત્ય કરનાર કલાકારને મળ્યો નથી"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 313,
+      "original": "મેં ક્યારેય વર્જિન હોવા કે ન હોવા વિશે ખોટું બોલ્યું નથી",
+      "propuesta": "હું ક્યારેય સેક્સ કર્યો છે કે નહીં એ વિશે ખોટું બોલ્યો નથી"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 446,
+      "original": "મારી ક્યારેય surgery થઈ નથી",
+      "propuesta": "મારી ક્યારેય શસ્ત્રક્રિયા થઈ નથી"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 524,
+      "original": "હું જાણું છું તેના કરતાં મેં ક્યારેય પાળતુ પ્રાણીની સારવાર કરી નથી.",
+      "propuesta": "કોઈ ઓળખીતી વ્યક્તિ કરતાં પાલતુ પ્રાણી સાથે મેં ક્યારેય વધારે સારી રીતે વર્તન કર્યું નથી"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 622,
+      "original": "મેં ક્યારેય સેક્સ કરતી વખતે કોઈ કોસ્ચ્યુમ પહેર્યો નથી",
+      "propuesta": "મેં ક્યારેય સેક્સ કરતી વખતે વેશ ધારણ કર્યો નથી"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 655,
+      "original": "મેં ક્યારેય મારા બેસ્ટ ફ્રેન્ડ સાથે હૂક-અપ કર્યું નથી",
+      "propuesta": "મેં ક્યારેય મારા સૌથી નજીકના મિત્ર સાથે કામુક ચુંબન કર્યું નથી"
+    },
+    {
+      "ruta": "non_ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 17,
+      "original": "Instagram પર મોબાઇલના નકલી ઇનામી ડ્રૉ કરતાં પણ વધારે નકલી 3 વસ્તુઓ કહો",
+      "propuesta": "ઇન્સ્ટાગ્રામ પર મોબાઇલના નકલી ઇનામી ડ્રૉ કરતાં પણ વધારે નકલી 3 વસ્તુઓ કહો"
+    },
+    {
+      "ruta": "non_ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 74,
+      "original": "અમદાવાદના SG Highway પર 100 કિમી લાંબો ટ્રાફિક જામ લગાડવાની 3 રીત કહો",
+      "propuesta": "અમદાવાદના એસજી હાઇવે પર 100 કિલોમીટર લાંબો ટ્રાફિક જામ લગાડવાની 3 રીત કહો"
+    },
+    {
+      "ruta": "non_ios/game_data_gu.json",
+      "lista": "retos",
+      "indice": 263,
+      "original": "એક રાઉન્ડ આંખો બંધ રાખ",
+      "propuesta": "એક રાઉન્ડ સુધી પોતાની આંખો ઢાંકીને રાખ"
+    },
+    {
+      "ruta": "non_ios/game_data_gu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 71,
+      "original": "મેં ક્યારેય stripper સાથે ઓળખાણ કરી નથી",
+      "propuesta": "હું ક્યારેય કપડાં ઉતારીને નૃત્ય કરનાર કલાકારને મળ્યો નથી"
+    },
+    {
+      "ruta": "non_ios/game_data_gu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 313,
+      "original": "મેં ક્યારેય વર્જિન હોવા કે ન હોવા વિશે ખોટું બોલ્યું નથી",
+      "propuesta": "હું ક્યારેય સેક્સ કર્યો છે કે નહીં એ વિશે ખોટું બોલ્યો નથી"
+    },
+    {
+      "ruta": "non_ios/game_data_gu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 446,
+      "original": "મારી ક્યારેય surgery થઈ નથી",
+      "propuesta": "મારી ક્યારેય શસ્ત્રક્રિયા થઈ નથી"
+    },
+    {
+      "ruta": "non_ios/game_data_gu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 524,
+      "original": "હું જાણું છું તેના કરતાં મેં ક્યારેય પાળતુ પ્રાણીની સારવાર કરી નથી.",
+      "propuesta": "કોઈ ઓળખીતી વ્યક્તિ કરતાં પાલતુ પ્રાણી સાથે મેં ક્યારેય વધારે સારી રીતે વર્તન કર્યું નથી"
+    },
+    {
+      "ruta": "non_ios/game_data_gu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 622,
+      "original": "મેં ક્યારેય સેક્સ કરતી વખતે કોઈ કોસ્ચ્યુમ પહેર્યો નથી",
+      "propuesta": "મેં ક્યારેય સેક્સ કરતી વખતે વેશ ધારણ કર્યો નથી"
+    },
+    {
+      "ruta": "non_ios/game_data_gu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 655,
+      "original": "મેં ક્યારેય મારા બેસ્ટ ફ્રેન્ડ સાથે હૂક-અપ કર્યું નથી",
+      "propuesta": "મેં ક્યારેય મારા સૌથી નજીકના મિત્ર સાથે કામુક ચુંબન કર્યું નથી"
     }
   ],
   "siguiente": null
