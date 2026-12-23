@@ -140,7 +140,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          179
+          359
         ]
       ]
     },
@@ -1700,12 +1700,159 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 170,
       "original": "ナメられたくなくて、整備士の説明を分かったふりしたことない",
       "propuesta": "簡単にぼったくられると思われたくなくて、整備士の説明を分かったふりしたことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 184,
+      "original": "生理中にセックスしたことない",
+      "propuesta": "自分か相手が生理中にセックスしたことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 186,
+      "original": "ペットが見ている前でセックスしたことない",
+      "propuesta": "ペットが同じ部屋にいる時にセックスしたことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 195,
+      "original": "親の部屋でセックスしたことない",
+      "propuesta": "親の寝室でセックスしたことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 210,
+      "original": "1日で服に6万円超使ったことない",
+      "propuesta": "1日で服に8万円超使ったことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 223,
+      "original": "学校をサボったことない",
+      "propuesta": "授業をサボったことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 228,
+      "original": "セクスティングしたことない",
+      "propuesta": "エッチなメッセージや写真をやり取りしたことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 232,
+      "original": "69したことない",
+      "propuesta": "シックスナインをしたことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 241,
+      "original": "いい感じになった相手のリストを作ったことない",
+      "propuesta": "今までディープキスした相手のリストを作ったことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 245,
+      "original": "ハイになった状態で授業に行ったことない",
+      "propuesta": "薬物でハイになったまま授業に行ったことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 267,
+      "original": "王様ゲームや瓶回しみたいなキスゲームをしたことない",
+      "propuesta": "瓶を回してキスするゲームをしたことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 268,
+      "original": "精液を使う罰ゲームをしたことない",
+      "propuesta": "食べ物を使う下品なエロい罰ゲームをしたことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 280,
+      "original": "誰かを嫉妬させるため別の人を口説いたことない",
+      "propuesta": "誰かを嫉妬させるために別の人とイチャついたことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 281,
+      "original": "恋人がいるのに他の人を口説いたことない",
+      "propuesta": "恋人がいるのに他の人とイチャついたことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 282,
+      "original": "店員を口説き落としたことない",
+      "propuesta": "飲食店のスタッフやバーテンダーを口説き落としたことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 305,
+      "original": "この『やったことない』で嘘をついたことない",
+      "propuesta": "今回の『やったことない』のラウンドで嘘をついたことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 308,
+      "original": "今までいい感じになった人数をサバ読んだことない",
+      "propuesta": "今までディープキスした人数をサバ読んだことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 309,
+      "original": "何かを避けるため、家族が亡くなったと嘘をついたことない",
+      "propuesta": "何かを避けるため、親戚が亡くなったと嘘をついたことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 319,
+      "original": "誰とイチャついたか覚えてなくて、誰かに教えてもらったことない",
+      "propuesta": "誰とディープキスしたか覚えてなくて、誰かに教えてもらったことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 330,
+      "original": "オーラバトルに参加したことがない",
+      "propuesta": "オーラの強さを競う対決に参加したことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 349,
+      "original": "この中の誰かを「キス下手そう」と思ったことない",
+      "propuesta": "この中の誰かを「キス下手だな」と思ったことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 353,
+      "original": "パチンコ・パチスロで1万5000円超負けたことない",
+      "propuesta": "パチンコ・パチスロで1万6000円超負けたことない"
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    180
+    360
   ]
 }
 <!-- AUDIT-END -->
