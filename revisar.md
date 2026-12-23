@@ -3863,13 +3863,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_ht.json",
       "lista": "impostorSimilares",
-      "indice": 252,
-      "original": "modèm",
-      "propuesta": "woutè"
-    },
-    {
-      "ruta": "ios/game_data_ht.json",
-      "lista": "impostorSimilares",
       "indice": 263,
       "original": "bato lagè",
       "propuesta": "bato"
@@ -7870,13 +7863,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 248,
       "original": "chenn vèt",
       "propuesta": "pye akajou"
-    },
-    {
-      "ruta": "non_ios/game_data_ht.json",
-      "lista": "impostorSimilares",
-      "indice": 252,
-      "original": "modèm",
-      "propuesta": "woutè"
     },
     {
       "ruta": "non_ios/game_data_ht.json",
