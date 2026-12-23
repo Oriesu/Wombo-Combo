@@ -164,7 +164,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "verdades": [
         [
           0,
-          44
+          89
         ]
       ]
     },
@@ -1948,12 +1948,96 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 42,
       "original": "ນັດພົບ ທີ່ຫ່ວຍທີ່ສຸດຂອງເຈົ້າເປັນແນວໃດ? ເປັນຫຍັງ?",
       "propuesta": "ການເດດທີ່ຫ່ວຍທີ່ສຸດຂອງເຈົ້າເປັນແນວໃດ? ເປັນຫຍັງ?"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "verdades",
+      "indice": 46,
+      "original": "3 ແອັບ ທີ່ດີທີ່ສຸດໃນໂທລະສັບເຈົ້າມີຫຍັງແດ່?",
+      "propuesta": "3 ແອັບທີ່ດີທີ່ສຸດໃນໂທລະສັບເຈົ້າມີຫຍັງແດ່?"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "verdades",
+      "indice": 47,
+      "original": "ເມື່ອໃດເປັນຄັ້ງສຸດທ້າຍທີ່ທ່ານ ຊ່ວຍຕົວເອງ?",
+      "propuesta": "ເຈົ້າຊ່ວຍຕົວເອງຄັ້ງຫຼ້າສຸດຕອນໃດ?"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "verdades",
+      "indice": 49,
+      "original": "ຕ້ອງດື່ມຈັກແກ້ວ ເຈົ້າຈຶ່ງຍອມ ຈູບແບບໃຊ້ລີ້ນ ----?",
+      "propuesta": "ເຈົ້າຕ້ອງດື່ມຈັກແກ້ວຈຶ່ງຈະຍອມຈູບແບບໃຊ້ລີ້ນກັບ ----?"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "verdades",
+      "indice": 51,
+      "original": "ຫຼັງຈາກເສຍ ການບໍ່ເຄີຍມີເຊັກ ແລ້ວ ດົນທີ່ສຸດທີ່ບໍ່ໄດ້ມີເຊັກແມ່ນເທົ່າໃດ?",
+      "propuesta": "ນັບຕັ້ງແຕ່ມີເຊັກຄັ້ງທຳອິດ ເຈົ້າເຄີຍບໍ່ໄດ້ມີເຊັກດົນທີ່ສຸດເທົ່າໃດ?"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "verdades",
+      "indice": 52,
+      "original": "ເຈົ້າບໍ່ໄດ້ໄປສ່ອງ ໂຊຊຽວມີເດຍ ຂອງ ແຟນເກົ່າ ດົນເທົ່າໃດແລ້ວ?",
+      "propuesta": "ເຈົ້າບໍ່ໄດ້ໄປສ່ອງໂຊຊຽວຂອງແຟນເກົ່າດົນເທົ່າໃດແລ້ວ?"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "verdades",
+      "indice": 54,
+      "original": "ເລົ່າເລື່ອງໜຶ່ງທີ່ເກີດກັບເຈົ້າ... ຫຼືອາດບໍ່ເກີດ. ຄົນອື່ນຕ້ອງທາຍວ່າຈິງຫຼືປອມ.",
+      "propuesta": "ເລົ່າເລື່ອງໜຶ່ງທີ່ເກີດກັບເຈົ້າ... ຫຼືອາດບໍ່ເກີດ. ຜູ້ຫຼິ້ນຄົນອື່ນຕ້ອງທາຍວ່າຈິງຫຼືຕົວະ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "verdades",
+      "indice": 67,
+      "original": "ເຈົ້າຍອມ ເຊັກສາມຄົນ ກັບ 2 ຄົນຢູ່ນີ້ບໍ?",
+      "propuesta": "ເຈົ້າຈະຍອມມີເຊັກສາມຄົນກັບ 2 ຄົນຢູ່ນີ້ບໍ?"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "verdades",
+      "indice": 71,
+      "original": "ເຈົ້າເຄີຍຊື້ ຂອງຫຼິ້ນທາງເພດ ບໍ? ອັນໃດ?",
+      "propuesta": "ເຈົ້າເຄີຍຊື້ຂອງຫຼິ້ນທາງເພດບໍ? ອັນໃດ?"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "verdades",
+      "indice": 75,
+      "original": "ເຈົ້າເຄີຍເຂົ້າ ເຊັກເປັນກຸ່ມ ບໍ? ຖ້າບໍ່ເຄີຍ ຈະຍອມບໍ?",
+      "propuesta": "ເຈົ້າເຄີຍມີເຊັກເປັນກຸ່ມບໍ? ຖ້າບໍ່ເຄີຍ ຈະຍອມບໍ?"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "verdades",
+      "indice": 76,
+      "original": "ເຈົ້າເຄີຍໄປ ນັດພົບ ກັບຄົນທີ່ຮູ້ຈັກທາງ ອອນລາຍ ບໍ?",
+      "propuesta": "ເຈົ້າເຄີຍນັດເຈີຄົນທີ່ຮູ້ຈັກກັນທາງອິນເຕີເນັດບໍ?"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "verdades",
+      "indice": 79,
+      "original": "ເຈົ້າເຄີຍ ເຊັກທາງໂທລະສັບ ບໍ? ຖ້າເຄີຍ ເລົ່າມາ.",
+      "propuesta": "ເຈົ້າເຄີຍມີເຊັກທາງໂທລະສັບບໍ? ຖ້າເຄີຍ ເລົ່າມາ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "verdades",
+      "indice": 86,
+      "original": "ເຈົ້າເຄີຍ ຝັນປຽກ ກ່ຽວກັບຄົນໃດຄົນໜຶ່ງຢູ່ນີ້ບໍ?",
+      "propuesta": "ເຈົ້າເຄີຍຝັນປຽກກ່ຽວກັບຄົນໃດຄົນໜຶ່ງຢູ່ນີ້ບໍ?"
     }
   ],
   "siguiente": [
     "ios",
     "verdades",
-    45
+    90
   ]
 }
 <!-- AUDIT-END -->
