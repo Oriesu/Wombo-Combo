@@ -186,6 +186,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           22
         ]
+      ],
+      "rules": [
+        [
+          0,
+          32
+        ]
       ]
     }
   },
@@ -2205,11 +2211,46 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 299,
       "original": "스무디",
       "propuesta": "밀크셰이크"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "rules",
+      "indice": 1,
+      "original": "이제부터 네가 이 모임의 공식 플러팅 담당이야. 아무 때나 한 명에게 윙크해. 상대는 바로 작업 멘트 하나를 날려야 하고, 못 하면 1모금 마셔",
+      "propuesta": "이제부터 네가 이 모임의 공식 플러팅 담당이야. 아무 때나 한 명에게 윙크해. 상대는 바로 네게 칭찬 하나를 해야 하고, 못 하면 1모금 마셔"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "rules",
+      "indice": 8,
+      "original": "다른 사람들이 너를 최대한 불편하고 웃기게 꾸며 주게 해. 게임 끝날 때까지 그대로 있어",
+      "propuesta": "다른 사람들이 너를 최대한 불편하고 거슬리는 옷차림으로 꾸미게 해. 게임 끝날 때까지 그대로 있어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "rules",
+      "indice": 24,
+      "original": "오늘 자리에 담배나 전자담배가 있으면 다음 2라운드 동안 술 1모금 대신 한 번 피워도 돼. 안 피우는 사람은 원래 마실 양을 두 배로 마셔 ☺️",
+      "propuesta": "오늘 자리에 대마가 있으면 다음 2라운드 동안 술 1모금 대신 연기를 한 모금씩 들이마셔. 대마가 없거나 안 피우는 사람은 원래 마실 양을 두 배로 마셔 ☺️"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "rules",
+      "indice": 30,
+      "original": "모두가 매 문장의 마지막 단어를 따라 말해야 해. 말해야 해. 틀리면 1모금. 1모금. 누군가 가득 찬 잔을 원샷하면 끝. 끝",
+      "propuesta": "모두가 매 문장의 마지막 단어를 따라 말해야 해. 해. 틀리면 1모금. 모금. 누군가 가득 찬 잔을 원샷하면 끝. 끝"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "rules",
+      "indice": 31,
+      "original": "너와 맞은편 사람은 서로에게 나온 도전을 대신 수행해",
+      "propuesta": "너와 맞은편 사람은 두 사람에게 나온 도전을 모두 수행해"
     }
   ],
   "siguiente": [
     "non_ios",
-    "rules",
+    "challenges123",
     0
   ]
 }
