@@ -182,7 +182,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          119
+          179
         ]
       ]
     },
@@ -3163,12 +3163,131 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 109,
       "original": "ຂ້ອຍບໍ່ເຄີຍເວົ້າວ່າບໍ່ມັກຄຣິດສະມາດ ແລ້ວກັບຈິງຈັງກັບຊ່ວງວັນພັກຫຼາຍ",
       "propuesta": "ຂ້ອຍບໍ່ເຄີຍເວົ້າວ່າບໍ່ມັກບຸນປີໃໝ່ລາວ ແລ້ວກັບຈິງຈັງກັບການສະຫຼອງບຸນ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 130,
+      "original": "ຂ້ອຍບໍ່ເຄີຍສົງໄສ ລົດນິຍົມທາງເພດ ຂອງໃຜຢູ່ນີ້.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍສົງໄສວ່າຄົນໃດຄົນໜຶ່ງຢູ່ນີ້ມັກຄົນເພດໃດ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 131,
+      "original": "ຂ້ອຍບໍ່ເຄີຍສົງໄສ ລົດນິຍົມທາງເພດ ຂອງຕົນເອງ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍສົງໄສວ່າຕົນເອງມັກຄົນເພດໃດ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 135,
+      "original": "ຂ້ອຍບໍ່ເຄີຍຄິດຮອດ ເຊັກ ທີ່ເຄີຍມີກັບ ແຟນເກົ່າ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍຄິດຮອດການມີເຊັກກັບແຟນເກົ່າ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 136,
+      "original": "ຂ້ອຍບໍ່ເຄີຍເຮັດໃຫ້ໃຜເມົາເພື່ອຫວັງ ມີຫຍັງກັນ ກັບເຂົາ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍເຮັດໃຫ້ໃຜເມົາເພື່ອຫວັງຈີບລາວ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 140,
+      "original": "ຂ້ອຍບໍ່ເຄີຍເຫັນ ຂອງຫຼິ້ນທາງເພດ ຂອງຄົນອື່ນ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍເຫັນຂອງຫຼິ້ນທາງເພດຂອງຄົນອື່ນ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 142,
+      "original": "ຂ້ອຍບໍ່ເຄີຍເຂົ້າ ຊ່ອງໂສເພນີ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍເຂົ້າຮ້ານໂສເພນີ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 146,
+      "original": "ຂ້ອຍບໍ່ເຄີຍສົ່ງຂໍ້ຄວາມ ທາງເພດ ຜິດຄົນ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍສົ່ງຂໍ້ຄວາມແນວເຊັກຊີຜິດຄົນ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 148,
+      "original": "ຂ້ອຍບໍ່ເຄີຍ ເອີ້ກ ຕອນຈູບໃຜ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍເອີ້ກຕອນຈູບໃຜ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 149,
+      "original": "ຂ້ອຍບໍ່ເຄີຍ ຂໍ້ຄວາມ ແຟນເກົ່າ ຕອນເມົາ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍສົ່ງຂໍ້ຄວາມຫາແຟນເກົ່າຕອນເມົາ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 153,
+      "original": "ຂ້ອຍບໍ່ເຄີຍລໍຖ້າມື້ເງິນເດືອນອອກຄືລໍຖ້າຄຣິດສະມາດ",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍລໍຖ້າມື້ເງິນເດືອນອອກຄືກັບລໍຖ້າບຸນປີໃໝ່ລາວ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 156,
+      "original": "ຂ້ອຍບໍ່ເຄີຍໄປ ສະກີ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍຫຼິ້ນສະກີ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 158,
+      "original": "ຂ້ອຍບໍ່ເຄີຍຢູ່ກັບຄົນທີ່ຕິດ ເຊັກ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍຄົບກັບຄົນຕິດເຊັກ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 159,
+      "original": "ຂ້ອຍບໍ່ເຄີຍຕິດ ເຟຣນໂຊນ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍຕົກຢູ່ໃນເຟຣນໂຊນ (ຄົນທີ່ມັກເຫັນເຮົາເປັນແຕ່ໝູ່)."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 161,
+      "original": "ຫຼັງຈາກເຄີຍມີເຊັກແລ້ວ ຂ້ອຍບໍ່ເຄີຍຜ່ານ 1 ປີເຕັມໂດຍບໍ່ມີ ເຊັກ.",
+      "propuesta": "ນັບຕັ້ງແຕ່ມີເຊັກຄັ້ງທຳອິດ ຂ້ອຍບໍ່ເຄີຍບໍ່ໄດ້ມີເຊັກດົນເຖິງ 1 ປີ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 165,
+      "original": "ຂ້ອຍບໍ່ເຄີຍຂາດວຽກ ຫຼືຂາດຮຽນເພາະ ອາການເມົາຄ້າງ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍຂາດວຽກຫຼືຂາດຮຽນເພາະເມົາຄ້າງ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 166,
+      "original": "ຂ້ອຍບໍ່ເຄີຍ ຈິນຕະນາການ ຢາກມີເຊັກໃນ ລິບ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍຈິນຕະນາການວ່າຢາກມີເຊັກໃນລິບ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 178,
+      "original": "ຂ້ອຍບໍ່ເຄີຍແກ້ງ ຈຸດສຸດຍອດ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍແກ້ງເຮັດທ່າເຖິງຈຸດສຸດຍອດ."
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    120
+    180
   ]
 }
 <!-- AUDIT-END -->
