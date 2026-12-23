@@ -99,7 +99,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          299
+          413
         ]
       ]
     },
@@ -553,12 +553,194 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 295,
       "original": "Nabroj 3 najveće stvari koje si ikad stavio/stavila u usta",
       "propuesta": "Nabroj 3 najveće stvari koje si ikad pojeo/pojela"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 301,
+      "original": "Zamisli 3 spačke koje bi priredio/priredila cimeru/cimerki",
+      "propuesta": "Zamisli 3 grozne spačke koje bi priredio/priredila cimeru/cimerici"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 302,
+      "original": "Zamisli 3 najblamantnije situacije na dejtu",
+      "propuesta": "Zamisli 3 najneugodnije situacije na dejtu"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 306,
+      "original": "Navedi 3 stvari koje bi napravio/napravila kad bi mogao/mogla zamrznuti sve oko sebe",
+      "propuesta": "Navedi 3 stvari koje bi napravio/napravila kad bi mogao/mogla zaustaviti vrijeme"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 307,
+      "original": "Navedi 3 stvari koje bi napravio/napravila kada bi bio/bila potpuno siguran/sigurna da ti se ništa loše neće dogoditi",
+      "propuesta": "Navedi 3 stvari koje bi napravio/napravila kad bi znao/znala da neće biti baš nikakvih posljedica"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 316,
+      "original": "Navedi 3 beskorisna talenta koja imaš i na koja si ponosan/ponosna",
+      "propuesta": "Navedi 3 beskorisna talenta koja imaš i kojima se ponosiš"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 319,
+      "original": "Navedi 3 mjesta gdje je možeš smočiti",
+      "propuesta": "Navedi 3 mjesta na kojima možeš smočiti kitu"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 324,
+      "original": "Navedi 3 osobe čiji bi poziv prihvatio/prihvatila tijekom seksa",
+      "propuesta": "Navedi 3 osobe čiji bi poziv podigao/podigla tijekom seksa"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 326,
+      "original": "Navedi 3 zvuka koja nikako ne želiš čuti iz susjedne sobe",
+      "propuesta": "Navedi 3 zvuka koje nikako ne želiš čuti iz susjedne sobe"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 329,
+      "original": "Navedi 3 igrača kojima seks najviše fali",
+      "propuesta": "Navedi 3 igrača kojima najviše treba seks"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 330,
+      "original": "Navedi 3 aktualna porno-glumca/glumice",
+      "propuesta": "Navedi 3 aktualna porno-glumca ili glumice"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 333,
+      "original": "Navedi 3 nadimka koja bi dao/dala svojim sisama",
+      "propuesta": "Navedi 3 nadimka koje bi dao/dala svojim sisama"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 337,
+      "original": "Navedi 3 stvari koje naučiš gledajući reality",
+      "propuesta": "Navedi 3 stvari koje naučiš gledajući reality emisije"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 338,
+      "original": "Navedi 3 stvari koje novac ne može kupiti",
+      "propuesta": "Navedi 3 stvari koje novac ne može zamijeniti"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 369,
+      "original": "Navedi 3 vlažne lokacije",
+      "propuesta": "Navedi 3 mokra mjesta"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 370,
+      "original": "Navedi 3 mračne lokacije",
+      "propuesta": "Navedi 3 mračna mjesta"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 371,
+      "original": "Navedi 3 razloga zbog kojih bi dobio/dobila COVID-19",
+      "propuesta": "Navedi 3 razloga zbog kojih bi bio/bila spreman/spremna zaraziti se COVID-om"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 373,
+      "original": "Navedi 3 države s natprosječnom veličinom penisa",
+      "propuesta": "Navedi 3 države u kojima je prosječna veličina penisa iznad svjetskog prosjeka"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 374,
+      "original": "Navedi 3 područja na sebi koja nikad ne depiliraš",
+      "propuesta": "Navedi 3 dijela tijela koja nikad ne briješ"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 378,
+      "original": "Navedi 3 emisije s Nove TV ili RTL-a koje nisu televizijsko smeće",
+      "propuesta": "Navedi 3 reality emisije koje bi branio/branila kao nešto što nije televizijsko smeće"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 385,
+      "original": "Navedi 3 razloga da nosiš plastične nokte",
+      "propuesta": "Navedi 3 razloga da nosiš umjetne nokte"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 386,
+      "original": "Navedi 3 razloga da namažeš kitu Caesar sosom",
+      "propuesta": "Navedi 3 razloga da namažeš kitu Cezarovim preljevom za salatu"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 391,
+      "original": "Navedi 3 hrvatska kralja",
+      "propuesta": "Navedi 3 kralja ili kraljice iz različitih zemalja"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 404,
+      "original": "Navedi 3 područja na sebi koja najmanje pereš",
+      "propuesta": "Navedi 3 dijela tijela koja najmanje pereš"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 406,
+      "original": "Navedi 3 najbolje emisije ili crtaća koje si gledao/gledala dok si bio/bila mali/mala",
+      "propuesta": "Navedi 3 najbolje emisije ili crtića koje si gledao/gledala kao dijete"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 407,
+      "original": "Navedi 3 najgora poklona koja si ikad dobio/dobila",
+      "propuesta": "Navedi 3 najgora poklona koje si ikad dobio/dobila"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 410,
+      "original": "Navedi svoja 3 najbolja fizička atributa",
+      "propuesta": "Navedi svoja 3 najbolja tjelesna atributa"
     }
   ],
   "siguiente": [
     "ios",
-    "challenges123",
-    300
+    "quienMasProbableFrases",
+    0
   ]
 }
 <!-- AUDIT-END -->
