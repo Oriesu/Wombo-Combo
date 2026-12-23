@@ -2448,6 +2448,650 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 278,
       "original": "Ginger ale",
       "propuesta": "Gaseosa de jengibre"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 7,
+      "original": "Haz lo siguiente que le toque a ----",
+      "propuesta": "Hacé lo siguiente que le toque a ----"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 9,
+      "original": "Adivina de qué color es la ropa interior de cada uno. Para asegurarse, tendrán que enseñártela",
+      "propuesta": "Adiviná de qué color es la ropa interior de cada uno. Para asegurarse, tendrán que enseñártela"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 17,
+      "original": "Baila tango con ----.",
+      "propuesta": "Bailá tango con ----."
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 19,
+      "original": "Bebe 2 tragos de agua de un vaso sin usar las manos.",
+      "propuesta": "Tomá 2 tragos de agua de un vaso sin usar las manos."
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 20,
+      "original": "Come algo del ombligo de ----",
+      "propuesta": "Comé algo del ombligo de ----"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 22,
+      "original": "Bebe un trago de agua de un recipiente sin manos",
+      "propuesta": "Tomá un trago de agua de un recipiente sin manos"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 26,
+      "original": "Besa la espalda de ---- dibujando lo que quieras hasta que lo adivine",
+      "propuesta": "Besá la espalda de ---- dibujando lo que querás hasta que lo adivine"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 32,
+      "original": "Cámbiate la foto de WhatsApp durante toda la noche por una que escojan los demás jugadores",
+      "propuesta": "Cambiate la foto de WhatsApp durante toda la noche por una que escojan los demás jugadores"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 33,
+      "original": "Canta el estribillo de una canción, si los otros jugadores no reconocen la canción, quédate 2 rondas de pie",
+      "propuesta": "Cantá el estribillo de una canción. Si los demás no la reconocen, quedate 2 rondas de pie"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 36,
+      "original": "Cierra los ojos y deja que te den un beso y adivina quién es",
+      "propuesta": "Cerrá los ojos, dejá que te den un beso y adiviná quién es"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 41,
+      "original": "Contesta una historia al azar con lo que el grupo decida",
+      "propuesta": "Contestá una historia al azar con lo que el grupo decida"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 43,
+      "original": "Cuenta de 3 en 3 hasta llegar a 99",
+      "propuesta": "Contá de 3 en 3 hasta llegar a 99"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 46,
+      "original": "Cuenta un secreto al jugador de tu derecha, si es del de tu izquierda mejor",
+      "propuesta": "Contá un secreto al jugador de tu derecha, si es del de tu izquierda mejor"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 47,
+      "original": "Cuenta una anécdota sobre ti. Los jugadores deben decidir si es verdad o mentira. Si la mayoría acierta, te puede hacer una pregunta. De lo contrario, te puedes librar de una",
+      "propuesta": "Contá una anécdota sobre vos. Los demás deben decidir si es verdad o mentira. Si la mayoría acierta, te pueden hacer una pregunta. Si no, te podés librar de una"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 63,
+      "original": "Debes deletrear la palabra kayak al revés. Si no lo logras, bebe un buen vaso de agua, de lo contrario, también",
+      "propuesta": "Debés deletrear la palabra kayak al revés. Si no lo lográs, tomá un buen vaso de agua; si lo lográs, también"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 66,
+      "original": "Deja que ---- meta un dedo en tu oreja",
+      "propuesta": "Dejá que ---- meta un dedo en tu oreja"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 77,
+      "original": "Deletrea tu nombre al revés. Si te equivocas, vuelve a empezar",
+      "propuesta": "Deletreá tu nombre al revés. Si te equivocás, volvé a empezar"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 78,
+      "original": "Desafía a ---- a decir 'HOLAAAAAA' el máximo tiempo posible. El primero en parar pierde",
+      "propuesta": "Desafiá a ---- a decir 'HOLAAAAAA' el máximo tiempo posible. El primero en parar pierde"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 79,
+      "original": "Desafía al jugador que quieras a piedra, papel o tijeras. El perdedor hará una imitación elegida por el ganador",
+      "propuesta": "Desafiá al jugador que querás a piedra, papel o tijeras. El perdedor hará una imitación elegida por el ganador"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 80,
+      "original": "Desafía al jugador que quieras a un duelo de chistes malos. El primero que se ría pierde",
+      "propuesta": "Desafiá al jugador que querás a un duelo de chistes malos. El primero que se ría pierde"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 81,
+      "original": "Desafía al jugador que quieras, el primero en reírse pierde",
+      "propuesta": "Desafiá al jugador que querás. El primero en reírse pierde"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 82,
+      "original": "Desafía al jugador que quieras, mírense fijamente. El primero que parpadee pierde",
+      "propuesta": "Desafiá al jugador que querás y mírense fijamente. El primero en parpadear pierde"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 83,
+      "original": "Di los nombres de los padres de ----. Inventa un nombre gracioso por cada nombre que falles",
+      "propuesta": "Decí los nombres de los padres de ----. Inventá un nombre gracioso por cada nombre que fallés"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 86,
+      "original": "¡Dibuja al jugador que quieras! El resto tiene que adivinar quién es",
+      "propuesta": "¡Dibujá al jugador que querás! Los demás tienen que adivinar quién es"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 88,
+      "original": "Dinos cuál es la capital de Kirguistán. Sin mirar el celular",
+      "propuesta": "Decinos cuál es la capital de Kirguistán. Sin mirar el celular"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 91,
+      "original": "Durante 20 segundos, haz algún ejercicio en el sitio mientras cantas y el grupo intenta distraerte",
+      "propuesta": "Durante 20 segundos, hacé algún ejercicio en el sitio mientras cantás y el grupo intenta distraerte"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 94,
+      "original": "Durante una ronda deja tu mano sobre el hombro de tu vecino de la derecha y tu pie sobre tu vecino de la izquierda",
+      "propuesta": "Durante una ronda, dejá tu mano sobre el hombro del jugador de tu derecha y tu pie sobre el de tu izquierda"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 99,
+      "original": "Durante una ronda susurra sensualmente el nombre del jugador de tu izquierda cada vez que hable",
+      "propuesta": "Durante una ronda, susurrá sensualmente el nombre del jugador de tu izquierda cada vez que hable"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 100,
+      "original": "Durante una ronda termina todas tus frases con 'y esto lo saben hasta en la China popular'",
+      "propuesta": "Durante una ronda, terminá todas tus frases con 'y eso lo saben hasta en Marte'"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 114,
+      "original": "Elige a dos personas para que se den un beso",
+      "propuesta": "Elegí a dos personas para que se den un beso"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 116,
+      "original": "Elige a un jugador que hará tus pruebas por ti durante 2 rondas",
+      "propuesta": "Elegí a un jugador que hará tus pruebas por vos durante 2 rondas"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 117,
+      "original": "Empieza cantando una canción. ---- tiene que seguirla",
+      "propuesta": "Empezá cantando una canción. ---- tiene que seguirla"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 122,
+      "original": "Envía una solicitud a una cuenta privada de Instagram que el resto de jugadores elija. Si te acepta en lo que dura la partida, elige a alguien para que haga una imitación",
+      "propuesta": "Enviá una solicitud a una cuenta privada de Instagram que los demás jugadores elijan. Si te acepta antes de que termine el juego, elegí a alguien para que haga una imitación"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 124,
+      "original": "Eructa tu propio nombre",
+      "propuesta": "Eructá tu propio nombre"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 127,
+      "original": "Escríbele a tu ex y dile que lo/la extrañas",
+      "propuesta": "Escribile a tu ex y decile que lo/la extrañás"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 131,
+      "original": "Gira sobre ti mismo 10 segundos e intenta llenar un vaso de agua sin derramar nada",
+      "propuesta": "Girá sobre vos mismo/a durante 10 segundos e intentá llenar un vaso de agua sin derramar nada"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 133,
+      "original": "Grita GRANADA cuando quieras antes de que te vuelva a tocar. El último en cubrirse la cabeza pierde",
+      "propuesta": "Gritá GRANADA cuando querás antes de que te vuelva a tocar. El último en cubrirse la cabeza pierde"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 135,
+      "original": "Habla con acento extranjero durante una ronda",
+      "propuesta": "Hablá con acento extranjero durante una ronda"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 136,
+      "original": "Habla con voz de GPS durante una ronda",
+      "propuesta": "Hablá con voz de GPS durante una ronda"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 142,
+      "original": "Haz equipo con el jugador que elijas. Durante una ronda harán juntos los retos que les toquen",
+      "propuesta": "Hacé equipo con el jugador que elijas. Durante una ronda harán juntos los retos que les toquen"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 144,
+      "original": "Haz piedra, papel o tijeras con el/la jugador de la izquierda. El que pierda hace una imitación elegida por el ganador",
+      "propuesta": "Hacé piedra, papel o tijeras con el/la jugador de la izquierda. El que pierda hace una imitación elegida por el ganador"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 147,
+      "original": "Haz un pulso con ----. El ganador elige una canción que el perdedor deberá tararear",
+      "propuesta": "Hacé un pulso con ----. El ganador elige una canción que el perdedor deberá tararear"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 148,
+      "original": "Haz un rap con cinco palabras que te digan el resto de jugadores. Ellos decidirán qué nota ponerte",
+      "propuesta": "Hacé un rap con cinco palabras que te digan el resto de jugadores. Ellos decidirán qué nota ponerte"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 151,
+      "original": "Haz una sentadilla con un objeto en equilibrio sobre tu cabeza",
+      "propuesta": "Hacé una sentadilla con un objeto en equilibrio sobre tu cabeza"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 158,
+      "original": "Imita a dos animales. El grupo debe adivinar cuáles son",
+      "propuesta": "Imitá a dos animales. El grupo debe adivinar cuáles son"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 160,
+      "original": "Imita a un jugador que el grupo elija. Los jugadores evaluarán tu actuación",
+      "propuesta": "Imitá a un jugador que el grupo elija. Los jugadores evaluarán tu actuación"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 167,
+      "original": "Imita una escena de una película. El resto debe adivinar cuál es",
+      "propuesta": "Imitá una escena de una película. El resto debe adivinar cuál es"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 168,
+      "original": "Imita una película famosa. El primero en adivinarla elige la siguiente película",
+      "propuesta": "Imitá una película famosa. El primero en adivinarla elige la siguiente película"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 169,
+      "original": "Improvisa un rap de 10 segundos",
+      "propuesta": "Improvisá un rap de 10 segundos"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 170,
+      "original": "Intercambia tu camiseta con alguien de otro género",
+      "propuesta": "Intercambiá tu camiseta con alguien de otro género"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 172,
+      "original": "Invita a un amigo a la fiesta. Intenta convencerlo para que venga",
+      "propuesta": "Invitá a un amigo a la fiesta. Intentá convencerlo para que venga"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 176,
+      "original": "Lámete el pie",
+      "propuesta": "Lamete el pie"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 186,
+      "original": "Llama al primer contacto que empiece por M (mamá no cuenta) y cántale 'Cumpleaños feliz'. Si lo haces, elige a alguien para que cante otra canción",
+      "propuesta": "Llamá al primer contacto que empiece por M (mamá no cuenta) y cantale 'Cumpleaños feliz'. Si lo hacés, elegí a alguien para que cante otra canción"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 190,
+      "original": "Métete un hielo por la camisa hasta que se derrita",
+      "propuesta": "Metete un hielo por la camisa hasta que se derrita"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 192,
+      "original": "Mira hacia arriba, ponte una tarjeta en la frente y consigue que acabe en tu boca sin usar las manos",
+      "propuesta": "Mirá hacia arriba, ponete una tarjeta en la frente y conseguí que termine en tu boca sin usar las manos"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 198,
+      "original": "Imagina que se te durmió la lengua. Juega durante una ronda con la lengua fuera",
+      "propuesta": "Imaginá que se te durmió la lengua. Jugá durante una ronda con la lengua afuera"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 200,
+      "original": "Permanece de pie durante las próximas 3 rondas",
+      "propuesta": "Permanecé de pie durante las próximas 3 rondas"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 201,
+      "original": "Perrea con el jugador de tu derecha",
+      "propuesta": "Perreá con el jugador de tu derecha"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 203,
+      "original": "Pídele matrimonio románticamente a ----",
+      "propuesta": "Pedile matrimonio románticamente a ----"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 205,
+      "original": "Ponte a 4 patas e imita a un perro bebiendo agua",
+      "propuesta": "Ponete a cuatro patas e imitá a un perro bebiendo agua"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 208,
+      "original": "Ponte un vaso vacío en la cabeza y mantenlo en equilibrio durante 8 segundos",
+      "propuesta": "Ponete un vaso vacío en la cabeza y mantenelo en equilibrio durante 8 segundos"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 209,
+      "original": "Ponte un zapato en la cabeza durante una ronda e intenta que no se caiga",
+      "propuesta": "Ponete un zapato en la cabeza durante una ronda e intentá que no se caiga"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 214,
+      "original": "Quítale la camiseta a otro jugador",
+      "propuesta": "Quitale la camiseta a otro jugador"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 217,
+      "original": "Recibe una cachetada de otro jugador",
+      "propuesta": "Recibí una cachetada de otro jugador"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 218,
+      "original": "Desafía al grupo a hacer #### caras graciosas. Intenta no reírte",
+      "propuesta": "Desafiá al grupo a hacer #### caras graciosas. Intentá no reírte"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 219,
+      "original": "Prepara un vaso de agua para ---- y preséntaselo como si estuvieras en un restaurante de lujo",
+      "propuesta": "Prepará un vaso de agua para ---- y presentáselo como si estuvieras en un restaurante de lujo"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 220,
+      "original": "Revuélcate por el suelo para ensuciarte, si no es suficiente, los demás jugadores pueden ayudarte",
+      "propuesta": "Revolcate por el suelo para ensuciarte, si no es suficiente, los demás jugadores pueden ayudarte"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 223,
+      "original": "Deja que los demás jugadores elijan una foto de tus redes sociales e inventen un pie de foto para ella",
+      "propuesta": "Dejá que los demás jugadores elijan una foto de tus redes sociales e inventen un pie de foto para ella"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 235,
+      "original": "Tápate los ojos y adivina quién es cada jugador tocándole la cara",
+      "propuesta": "Tapate los ojos y adiviná quién es cada jugador tocándole la cara"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 236,
+      "original": "Tararea con el sonido 'ka' la canción que quieras a tu vecino de la derecha. Si la adivina, será su turno de tararear",
+      "propuesta": "Tarareá con el sonido 'ka' la canción que querás al jugador de tu derecha. Si la adivina, será su turno de tararear"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 239,
+      "original": "Tienes tres intentos para meter un objeto en un vaso vacío situado junto al jugador más alejado de ti",
+      "propuesta": "Tenés tres intentos para meter un objeto en un vaso vacío situado junto al jugador más alejado de vos"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 240,
+      "original": "Tienes una ronda para hacer una foto graciosa con algún jugador. El grupo decidirá si merece un premio",
+      "propuesta": "Tenés una ronda para hacer una foto graciosa con algún jugador. El grupo decidirá si merece un premio"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 244,
+      "original": "Tararea una canción sin separar los labios. El resto debe adivinar cuál es",
+      "propuesta": "Tarareá una canción sin separar los labios. El resto debe adivinar cuál es"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 42,
+      "original": "Cámbiate la foto de WhatsApp durante toda la noche por una que escojan los demás jugadores o tomá 4 tragos",
+      "propuesta": "Cambiate la foto de WhatsApp durante toda la noche por una que escojan los demás jugadores o tomá 4 tragos"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 46,
+      "original": "Chúpate el dedo de forma sensual",
+      "propuesta": "Chupate el dedo de forma sensual"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 52,
+      "original": "Contesta una historia al azar con lo que el grupo decida o tomá 3 tragos",
+      "propuesta": "Contestá una historia al azar con lo que el grupo decida o tomá 3 tragos"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 112,
+      "original": "Durante una ronda susurra sensualmente el nombre del jugador de tu izquierda cada vez que beba",
+      "propuesta": "Durante una ronda, susurrá sensualmente el nombre del jugador de tu izquierda cada vez que beba"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 138,
+      "original": "Eructa tu propio nombre o tomá 2 tragos",
+      "propuesta": "Eructá tu propio nombre o tomá 2 tragos"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 142,
+      "original": "Escríbele a tu ex y dile que lo/la extrañas o tomá 3 tragos",
+      "propuesta": "Escribile a tu ex y decile que lo/la extrañás o tomá 3 tragos"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 144,
+      "original": "Excita en 10 segundos al jugador de tu derecha",
+      "propuesta": "Excitá en 10 segundos al jugador de tu derecha"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 186,
+      "original": "Improvisa un rap de 10 segundos",
+      "propuesta": "Improvisá un rap de 10 segundos"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 187,
+      "original": "Intercambia tu camiseta con alguien de otro género o tomá 3 tragos",
+      "propuesta": "Intercambiá tu camiseta con alguien de otro género o tomá 3 tragos"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 188,
+      "original": "Interpreta tu postura sexual favorita con ---- o tomá 3 tragos",
+      "propuesta": "Interpretá tu postura sexual favorita con ---- o tomá 3 tragos"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 195,
+      "original": "Lámete el pie o tomá 3 tragos",
+      "propuesta": "Lamete el pie o tomá 3 tragos"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 211,
+      "original": "Métete un hielo por la camisa hasta que se derrita",
+      "propuesta": "Metete un hielo por la camisa hasta que se derrita"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 226,
+      "original": "Permanece de pie durante las próximas 3 rondas o tomá 3 tragos",
+      "propuesta": "Permanecé de pie durante las próximas 3 rondas o tomá 3 tragos"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 227,
+      "original": "Perrea con el jugador de tu derecha o tomá 3 tragos",
+      "propuesta": "Perreá con el jugador de tu derecha o tomá 3 tragos"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 229,
+      "original": "Pídele matrimonio románticamente a ---- o tomá 3 tragos",
+      "propuesta": "Pedile matrimonio románticamente a ---- o tomá 3 tragos"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 240,
+      "original": "Quítale la camiseta a otro jugador o tomá 3 tragos",
+      "propuesta": "Quitale la camiseta a otro jugador o tomá 3 tragos"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 244,
+      "original": "Recibe una cachetada de otro jugador o tomá 3 tragos",
+      "propuesta": "Recibí una cachetada de otro jugador o tomá 3 tragos"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 247,
+      "original": "Rellénale el vaso a ---- a tu gusto",
+      "propuesta": "Rellenale el vaso a ---- a tu gusto"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CENTROAMERICA.json",
+      "lista": "retos",
+      "indice": 248,
+      "original": "Revuélcate por el suelo para ensuciarte, si no es suficiente, los demás jugadores pueden ayudarte",
+      "propuesta": "Revolcate por el suelo para ensuciarte, si no es suficiente, los demás jugadores pueden ayudarte"
     }
   ],
   "siguiente": null
