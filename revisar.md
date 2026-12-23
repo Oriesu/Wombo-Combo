@@ -192,6 +192,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           32
         ]
+      ],
+      "challenges123": [
+        [
+          0,
+          413
+        ]
       ]
     }
   },
@@ -2246,11 +2252,263 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 31,
       "original": "너와 맞은편 사람은 서로에게 나온 도전을 대신 수행해",
       "propuesta": "너와 맞은편 사람은 두 사람에게 나온 도전을 모두 수행해"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "challenges123",
+      "indice": 17,
+      "original": "SNS의 '무료 최신폰 증정' 이벤트보다 더 가짜 같은 것 3가지를 말해봐",
+      "propuesta": "인스타그램의 ‘최신폰 무료 증정’ 이벤트보다 더 가짜 같은 것 3가지를 말해봐"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "challenges123",
+      "indice": 33,
+      "original": "종교 행사나 예배 장소에서 절대 하면 안 되는 일 3가지를 말해봐",
+      "propuesta": "교회에서 기도 말고 할 수 있는 일 3가지를 말해봐"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "challenges123",
+      "indice": 67,
+      "original": "마지막 메시지에 답장 안 한 핑계 3가지를 말해봐",
+      "propuesta": "마지막 카톡에 답장 안 한 핑계 3가지를 말해봐"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "challenges123",
+      "indice": 70,
+      "original": "'지금 당장 화장실 가야 돼'를 다른 방식으로 3개 말해봐",
+      "propuesta": "‘똥 마려워 죽겠다’를 다른 방식으로 3개 말해봐"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "challenges123",
+      "indice": 75,
+      "original": "누군가를 계속 질질 끄는 방법 3가지를 말해봐",
+      "propuesta": "누군가를 계속 핑계 대면서 피하는 방법 3가지를 말해봐"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "challenges123",
+      "indice": 84,
+      "original": "어젯밤에 후크업한 사람을 집에서 빨리 내보내는 방법 3가지를 말해봐",
+      "propuesta": "어젯밤에 만난 상대를 집에서 빨리 내보내는 방법 3가지를 말해봐"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "challenges123",
+      "indice": 97,
+      "original": "술집 직원이 술을 가져오면서 할 법한 말 3가지를 말해봐",
+      "propuesta": "여기저기 작업 걸고 다니는 사람이 자주 할 법한 말 3가지를 말해봐"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "challenges123",
+      "indice": 98,
+      "original": "'오늘 내가 쏜다'만큼 기분 좋아지는 말 3가지를 말해봐",
+      "propuesta": "‘계산은 이미 끝났습니다’만큼 기분 좋아지는 말 3가지를 말해봐"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "challenges123",
+      "indice": 105,
+      "original": "오늘 밤 네 은밀한 부위를 넣고 싶은 곳 3군데를 말해봐",
+      "propuesta": "오늘 밤 네 성기를 넣을 곳 3군데를 말해봐"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "challenges123",
+      "indice": 115,
+      "original": "데이트 상대가 계산하게 두는 순간 3가지를 말해봐",
+      "propuesta": "데이트 상대가 계산하게 뒀던 순간 3가지를 말해봐"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "challenges123",
+      "indice": 121,
+      "original": "클럽에서 후크업 상대를 찾아 헤맬 이유 3가지를 말해봐",
+      "propuesta": "클럽을 돌아다니며 밤을 함께 보낼 상대를 찾을 이유 3가지를 말해봐"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "challenges123",
+      "indice": 143,
+      "original": "가족 모임에 티팬티만 입고 갈 이유 3가지를 말해봐",
+      "propuesta": "티팬티만 입고 미사에 갈 이유 3가지를 말해봐"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "challenges123",
+      "indice": 144,
+      "original": "다음 데이트에 버터를 챙겨갈 이유 3가지를 말해봐",
+      "propuesta": "다음 틴더 데이트에 버터를 챙겨갈 이유 3가지를 말해봐"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "challenges123",
+      "indice": 146,
+      "original": "전 애인과 찍은 사진을 지울 이유 3가지를 말해봐",
+      "propuesta": "전 애인과 찍은 사진을 지우지 않을 이유 3가지를 말해봐"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "challenges123",
+      "indice": 148,
+      "original": "특정 사람에게 SNS 스토리를 숨길 이유 3가지를 말해봐",
+      "propuesta": "특정 사람에게 인스타 스토리를 숨길 이유 3가지를 말해봐"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "challenges123",
+      "indice": 151,
+      "original": "잠깐 해변에서 장사하는 단기 알바를 할 이유 3가지를 말해봐",
+      "propuesta": "해변 산책로에서 팔찌를 파는 단기 알바를 할 이유 3가지를 말해봐"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "동성도 괜찮을 것 같다고 느끼는 이유 3가지를 말해봐",
+      "propuesta": "동성과 데이트할 이유 3가지를 말해봐"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "challenges123",
+      "indice": 159,
+      "original": "섹스 파트너 관계를 깔끔하게 유지할 기본 규칙 3가지를 말해봐",
+      "propuesta": "섹스도 하는 친구 사이를 잘 유지할 기본 규칙 3가지를 말해봐"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "challenges123",
+      "indice": 182,
+      "original": "이 문장을 3가지로 완성해: '며칠 전에 가족 모임에 간 이유는...'",
+      "propuesta": "이 문장을 3가지로 완성해: '며칠 전에 미사에 간 이유는...'"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "challenges123",
+      "indice": 187,
+      "original": "2초 만에 끝났을 때 둘러댈 핑계 3가지를 말해봐",
+      "propuesta": "2초 만에 사정했을 때 둘러댈 핑계 3가지를 말해봐"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "challenges123",
+      "indice": 194,
+      "original": "카카오톡을 쓸 이유 3가지를 말해봐",
+      "propuesta": "텔레그램을 쓸 이유 3가지를 말해봐"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "challenges123",
+      "indice": 197,
+      "original": "상의 탈의하고 있을 이유 3가지를 말해봐",
+      "propuesta": "가슴을 드러낸 채 다닐 이유 3가지를 말해봐"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "challenges123",
+      "indice": 202,
+      "original": "발기가 안 된 걸 설명하거나 용서받을 핑계 3가지를 말해봐",
+      "propuesta": "섹스 도중 발기가 풀렸을 때 둘러댈 핑계 3가지를 말해봐"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "challenges123",
+      "indice": 215,
+      "original": "공공장소에서 알몸일 이유 3가지를 말해봐",
+      "propuesta": "알몸으로 지낼 이유 3가지를 말해봐"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "challenges123",
+      "indice": 225,
+      "original": "성부와 성자 둘 다와 잘 이유 3가지를 말해봐. 단, 성령은 제외.",
+      "propuesta": "아버지와 아들 둘 다와 잘 이유 3가지를 말해봐"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "challenges123",
+      "indice": 228,
+      "original": "진짜로 헬스장에 가게 만들 이유 3가지를 말해봐",
+      "propuesta": "헬스장에 가는 진짜 이유 3가지를 말해봐"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "challenges123",
+      "indice": 235,
+      "original": "세게 놀고 난 다음 먹는 해장 음식 3가지를 말해봐",
+      "propuesta": "실컷 놀고 난 뒤 먹는 음식 3가지를 말해봐"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "challenges123",
+      "indice": 242,
+      "original": "사람들이 네 뒤에서 할 법한 말 3가지를 말해봐",
+      "propuesta": "사람들이 네 뒤에서 하는 말 3가지를 말해봐"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "challenges123",
+      "indice": 243,
+      "original": "서울 사람들이 부산 사람들보다 더 잘하는 것 3가지를 말해봐",
+      "propuesta": "부산 사람들이 서울 사람들보다 더 잘하는 것 3가지를 말해봐"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "challenges123",
+      "indice": 289,
+      "original": "학교에서 컨닝하는 방법 3가지를 말해봐",
+      "propuesta": "학교에서 커닝하는 방법 3가지를 말해봐"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "challenges123",
+      "indice": 319,
+      "original": "네가 흠뻑 젖을 수 있는 장소 3곳을 말해봐",
+      "propuesta": "네 성기를 적실 수 있는 장소 3곳을 말해봐"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "challenges123",
+      "indice": 346,
+      "original": "시간이 지나도 별로 좋아지지 않는 것 3가지를 말해봐",
+      "propuesta": "오래될수록 별로인 것 3가지를 말해봐"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "challenges123",
+      "indice": 371,
+      "original": "일주일 내내 집에 박혀 있어도 행복할 이유 3가지를 말해봐",
+      "propuesta": "코로나에 걸릴 만한 이유 3가지를 말해봐"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "challenges123",
+      "indice": 386,
+      "original": "은밀한 부위에 시저 샐러드 드레싱을 바를 이유 3가지를 말해봐",
+      "propuesta": "성기에 시저 샐러드 드레싱을 바를 이유 3가지를 말해봐"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "challenges123",
+      "indice": 391,
+      "original": "서로 다른 나라의 왕이나 여왕 3명을 말해봐",
+      "propuesta": "한국 역사에 나오는 왕 3명을 말해봐"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "challenges123",
+      "indice": 404,
+      "original": "몸에서 가장 대충 씻는 부위 3곳을 말해봐",
+      "propuesta": "몸에서 가장 덜 씻는 부위 3곳을 말해봐"
     }
   ],
   "siguiente": [
     "non_ios",
-    "challenges123",
+    "quienMasProbableFrases",
     0
   ]
 }
