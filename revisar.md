@@ -119,6 +119,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           179
         ]
+      ],
+      "retos": [
+        [
+          0,
+          79
+        ]
       ]
     },
     "non_ios": {}
@@ -1488,12 +1494,159 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 164,
       "original": "Voliš li primati analno?",
       "propuesta": "Voliš li biti primatelj/primateljica u analnom seksu?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 0,
+      "original": "---- ti mora proliti posudu vode preko glave",
+      "propuesta": "---- mora izliti posudu vode po tebi"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 3,
+      "original": "---- i ti stanite leđima jedno uz drugo i glumite telefonski seks. Grupa će ocijeniti vašu izvedbu",
+      "propuesta": "Ti i ---- stanite leđima jedno prema drugome i glumite telefonski seks. Grupa će ocijeniti vašu izvedbu"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 5,
+      "original": "----, ---- i ti napravite 5 usklađenih čučnjeva držeći se za ruke. Svaki put kad se spustite recite „oh, da“",
+      "propuesta": "----, ---- i ti napravite 5 usklađenih čučnjeva držeći se za ruke. Svaki put kad se spustite recite „o, da“"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 8,
+      "original": "Pogodi 5 stvari koje se nalaze u torbi ili ruksaku koji izaberu ostali. Za svaku grešku dobiješ laganu čvrgu",
+      "propuesta": "Pogodi 5 stvari koje se nalaze u torbi ili ruksaku koji izaberu ostali. Za svaku grešku dobiješ pljusku po zatiljku"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 14,
+      "original": "Napravi breakdance",
+      "propuesta": "Zapleši breakdance"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 16,
+      "original": "Pleši Macarenu",
+      "propuesta": "Pleši makarenu"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 17,
+      "original": "Pleši tango sa ----.",
+      "propuesta": "Pleši salsu s ----."
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 21,
+      "original": "Popij shot octa",
+      "propuesta": "Popij čašicu octa"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 30,
+      "original": "Svaki drugi igrač mora te udariti po dijelu tijela koji sam izabere ili napraviti jedan čučanj za svakog igrača",
+      "propuesta": "Svaki drugi igrač neka te jednom pljesne po dijelu tijela koji izabere ili ti napravi jedan čučanj za svakog drugog igrača"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 33,
+      "original": "Izvedi refren nekog hita. Ako ga ostali ne prepoznaju, ostani stajati 2 runde",
+      "propuesta": "Otpjevaj refren neke pjesme. Ako je ostali ne prepoznaju, ostani stajati 2 runde"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 35,
+      "original": "Izvedi neku numeru za klince iz sveg glasa",
+      "propuesta": "Pjevaj dječju pjesmicu iz sveg glasa"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 38,
+      "original": "Džoker! Izazovi bilo koga iz grupe da napravi izazov koji ti smisliš",
+      "propuesta": "Džoker! Zadaj bilo kome iz grupe izazov po svom izboru"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 45,
+      "original": "Ispričaj svoje najjadnije seksualno iskustvo",
+      "propuesta": "Ispričaj svoje najgore seksualno iskustvo"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 47,
+      "original": "Ispričaj priču o sebi. Ostali odlučuju je li istinita ili izmišljena. Ako većina pogodi, mogu ti postaviti pitanje. Ako ne, možeš preskočiti jedno pitanje",
+      "propuesta": "Ispričaj priču o sebi. Ostali pogađaju je li istinita ili izmišljena. Ako većina pogodi, mogu ti postaviti pitanje. Ako ne, možeš preskočiti jedno pitanje"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 50,
+      "original": "Održi prijateljima predavanje o tome kako pronaći klitoris",
+      "propuesta": "Održi prijateljima vrhunski tečaj o tome kako pronaći klitoris"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 56,
+      "original": "Daj brz poljubac u usta svim osobama svog spola",
+      "propuesta": "Na brzinu poljubi u usta sve osobe svog spola"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 57,
+      "original": "Daj brz poljubac u usta svim osobama suprotnog spola",
+      "propuesta": "Na brzinu poljubi u usta sve osobe suprotnog spola"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 59,
+      "original": "Lajkaj 5 fotografija prve osobe koja nije poznata, a pojavi ti se na Instagramu",
+      "propuesta": "Lajkaj 5 fotografija prve osobe koja nije slavna, a pojavi ti se na Instagramu"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 61,
+      "original": "Daj brz poljubac u usta najstarijem igraču",
+      "propuesta": "Na brzinu poljubi najstarijeg igrača u usta"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 65,
+      "original": "Pošalji izjavu ljubavi u prvi WhatsApp razgovor (ne računa se obitelj ni grupa)",
+      "propuesta": "Izjavi ljubav prvoj osobi na popisu razgovora u WhatsAppu (ne računa se obitelj ni grupni razgovori)"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 71,
+      "original": "Pusti da ti ružem napišu nešto na čelu i drži to do kraja igre",
+      "propuesta": "Pusti da ti ružem napišu riječ na čelu i ostavi je do kraja igre"
     }
   ],
   "siguiente": [
     "ios",
     "retos",
-    0
+    80
   ]
 }
 <!-- AUDIT-END -->
