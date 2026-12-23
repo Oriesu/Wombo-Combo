@@ -186,7 +186,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          279
+          359
         ]
       ]
     },
@@ -1956,12 +1956,103 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 278,
       "original": "Es nekad neesmu lasījis paziņojumu, neatverot ziņojumu, lai netiktu parādīts tiešsaistē.",
       "propuesta": "Es nekad neesmu izlasījis ziņu paziņojumā, to neatverot, lai citi neredzētu, ka esmu tiešsaistē."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 284,
+      "original": "Es nekad neesmu sasniedzis Vecgada vakara laika atskaites beigas ar vēl pilnu muti ar ēdienu.",
+      "propuesta": "Man nekad nav gadījies nejauši nosaukt skolotāju par mammu."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 285,
+      "original": "Man nekad nav gadījies nejauši nosaukt skolotāju par mammu.",
+      "propuesta": "Man nekad nav gadījies zvanīt uz erotiskās sarunu līnijas numuru."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 313,
+      "original": "Nekad nav nācies melot, ka man vēl nav bijis seksa.",
+      "propuesta": "Es nekad neesmu melojis par to, vai vēl esmu nevainīgs."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 314,
+      "original": "Nekad nav sanācis vienlaikus ielikt vai saņemt vairāk par 3 pirkstiem.",
+      "propuesta": "Man nekad nav gadījies seksa laikā kādam ievadīt vairāk nekā 3 pirkstus vai ļaut to darīt sev."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 315,
+      "original": "Man nekad nav gadījies seksa laikā likt pirkstu anālajā atverē vai ļāvis to darīt man.",
+      "propuesta": "Man nekad nav gadījies seksa laikā kādam iebāzt pirkstu dibenā vai ļaut to darīt sev."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 317,
+      "original": "Es nekad neesmu skatījies savā bankas kontā un nolēmu, ka labāk ir slēgt pieteikumu.",
+      "propuesta": "Man nekad nav gadījies paskatīties bankas kontā un izlemt, ka labāk aizvērt aplikāciju."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 320,
+      "original": "Es nekad neesmu smaržojusi ēdienu, lai izlemtu, vai to ēst joprojām ir likumīgi.",
+      "propuesta": "Es nekad neesmu ostījis ēdienu, lai saprastu, vai to vēl drīkstētu ēst."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 326,
+      "original": "Es nekad neesmu kaut ko apmaksājis un teicis «atsūtiet man ar zibmaksājumu uz tālruņa numuru», zinot, ka pēc tam kāds būs jāmedī nedēļām.",
+      "propuesta": "Es nekad neesmu par kaut ko samaksājis un teicis «pārskaitīsiet man uz telefonu», zinot, ka pēc tam kādam būs jāskrien pakaļ nedēļām."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 339,
+      "original": "Man nekad nav sanācis bērnībā līmēt puņķus zem galda.",
+      "propuesta": "Man nekad nav sanācis pielipināt puņķi zem galda."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 347,
+      "original": "Man nekad nav gadījies domāt, vai mani vispār kāds seksuāli pievelk.",
+      "propuesta": "Man nekad nav gadījies domāt, ka esmu aseksuāls."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 348,
+      "original": "Es nekad neesmu domājis, ka audio, kas ir ilgāks par divām minūtēm, ir nelikumīgs.",
+      "propuesta": "Es nekad neesmu domājis, ka balss ziņām, kas garākas par divām minūtēm, vajadzētu būt nelegālām."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 351,
+      "original": "Es nekad neesmu domājis, \"kas par dupšu baru\", skatoties uz savu draugu grupu.",
+      "propuesta": "Es nekad neesmu domājis «kāds idiotu bars», skatoties uz saviem draugiem."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 353,
+      "original": "Man nekad nav gadījies kazino zaudēt vairāk par 100 €.",
+      "propuesta": "Man nekad nav gadījies kazino zaudēt vairāk par 90 €."
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    280
+    360
   ]
 }
 <!-- AUDIT-END -->
