@@ -140,7 +140,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          359
+          539
         ]
       ]
     },
@@ -2624,12 +2624,194 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 359,
       "original": "Non ho mai preso un'IST",
       "propuesta": "Non ho mai preso una malattia sessualmente trasmissibile"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "yoNuncaFrases",
+      "indice": 360,
+      "original": "Non ho mai suonato il clacson a un'altra macchina quando ero io a fare un pasticcio.",
+      "propuesta": "Non ho mai suonato il clacson a un'altra macchina quando ero io a sbagliare."
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "yoNuncaFrases",
+      "indice": 372,
+      "original": "Non ho mai fatto sesso orale a qualcuno che non fosse depilato/a",
+      "propuesta": "Non ho mai fatto sesso orale a qualcuno che non si fosse depilato/a le parti intime"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "yoNuncaFrases",
+      "indice": 375,
+      "original": "Non ho mai prestato soldi pensando che probabilmente non l'avrei mai più rivisto.",
+      "propuesta": "Non ho mai prestato soldi pensando che probabilmente non li avrei mai più rivisti."
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "yoNuncaFrases",
+      "indice": 376,
+      "original": "Non ho mai provato fin dove riuscivo a ingoiare qualcosa",
+      "propuesta": "Non ho mai provato a vedere quanto in profondità riuscissi a infilare qualcosa in gola"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "yoNuncaFrases",
+      "indice": 384,
+      "original": "Non ho mai appiccato un incendio in cucina",
+      "propuesta": "Non ho mai fatto scoppiare un incendio in cucina"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "yoNuncaFrases",
+      "indice": 391,
+      "original": "Non ho mai voluto andare a letto con il fratello o la sorella di un amico/a",
+      "propuesta": "Non ho mai desiderato andare a letto con il fratello o la sorella di un amico o di un'amica"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "yoNuncaFrases",
+      "indice": 392,
+      "original": "Non ho mai voluto andare a letto con il partner di un amico/a",
+      "propuesta": "Non ho mai desiderato andare a letto con il partner di un amico o di un'amica"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "yoNuncaFrases",
+      "indice": 393,
+      "original": "Non ho mai voluto andare a letto con la madre o il padre di un amico/a",
+      "propuesta": "Non ho mai desiderato andare a letto con la madre o il padre di un amico o di un'amica"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "yoNuncaFrases",
+      "indice": 397,
+      "original": "Non ho mai rifiutato un threesome",
+      "propuesta": "Non ho mai rifiutato di fare sesso a tre"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "yoNuncaFrases",
+      "indice": 406,
+      "original": "Non ho mai riorganizzato una lavastoviglie dopo che qualcun altro l'ha riempita \"in modo sbagliato\".",
+      "propuesta": "Non ho mai sistemato i piatti nella lavastoviglie dopo che qualcun altro l'aveva caricata 'male'."
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "yoNuncaFrases",
+      "indice": 411,
+      "original": "Non ho mai rimandato l’andare dal medico/dentista fino a quando il mio corpo non ha chiarito che negoziare non era più un’opzione.",
+      "propuesta": "Non ho mai rimandato una visita dal medico o dal dentista finché il mio corpo non mi ha fatto capire che non potevo più aspettare."
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "yoNuncaFrases",
+      "indice": 413,
+      "original": "Non ho mai controllato tre volte il nome prima di inviare un bonifico per paura di mandare soldi a uno sconosciuto.",
+      "propuesta": "Non ho mai controllato tre volte il nome del destinatario prima di fare un bonifico dal telefono per paura di mandare soldi a uno sconosciuto."
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "yoNuncaFrases",
+      "indice": 414,
+      "original": "Non ho mai pregato senza essere credente subito prima di vedere un voto.",
+      "propuesta": "Non ho mai pregato, pur non essendo credente, subito prima di controllare il voto di un esame."
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "yoNuncaFrases",
+      "indice": 428,
+      "original": "Non sono mai finito/a al telegiornale",
+      "propuesta": "Non sono mai finito/a sui notiziari"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "yoNuncaFrases",
+      "indice": 446,
+      "original": "Non mi sono mai operato/a",
+      "propuesta": "Non ho mai subito un intervento chirurgico"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "yoNuncaFrases",
+      "indice": 455,
+      "original": "Non ho mai messo a tacere un gruppo perché i suoi membri mi sembravano insopportabili.",
+      "propuesta": "Non ho mai silenziato una chat di gruppo perché non sopportavo i suoi membri."
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "yoNuncaFrases",
+      "indice": 480,
+      "original": "Non ho mai avuto dei postumi terribili",
+      "propuesta": "Non ho mai avuto i postumi di una sbronza"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "yoNuncaFrases",
+      "indice": 484,
+      "original": "Non ho mai fatto sesso con un parente di un amico/a",
+      "propuesta": "Non ho mai fatto sesso con un parente di un amico o di un'amica"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "yoNuncaFrases",
+      "indice": 485,
+      "original": "Non ho mai fatto sesso in costume o travestito/a",
+      "propuesta": "Non ho mai fatto sesso mentre ero travestito/a"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "yoNuncaFrases",
+      "indice": 493,
+      "original": "Non ho mai fatto sesso telefonico",
+      "propuesta": "Non ho mai fatto sesso al telefono"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "yoNuncaFrases",
+      "indice": 499,
+      "original": "Non ho mai avuto una cotta per il fratello o la sorella di un amico/a",
+      "propuesta": "Non ho mai avuto una cotta per il fratello o la sorella di un amico o di un'amica"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "yoNuncaFrases",
+      "indice": 505,
+      "original": "Non ho mai avuto un vicino che conoscessi perfettamente dai rumori ma non per nome.",
+      "propuesta": "Non ho mai avuto un vicino di cui conoscessi più i rumori che il nome."
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "yoNuncaFrases",
+      "indice": 507,
+      "original": "Non ho mai avuto una discussione di convivenza su chi dovrebbe portare fuori la spazzatura.",
+      "propuesta": "Non ho mai litigato con chi viveva con me su chi dovesse portare fuori la spazzatura."
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "yoNuncaFrases",
+      "indice": 516,
+      "original": "Non ho mai flirtato per scherzo finendo per ottenere più del previsto",
+      "propuesta": "Non mi è mai capitato di provarci con qualcuno per scherzo e ottenere risultati migliori del previsto."
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "yoNuncaFrases",
+      "indice": 518,
+      "original": "Non ho mai fatto parte di una band",
+      "propuesta": "Non ho mai fatto parte di un gruppo musicale"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "yoNuncaFrases",
+      "indice": 539,
+      "original": "Non ho mai tenuto un tampone per più di 12 ore",
+      "propuesta": "Non ho mai tenuto un assorbente interno per più di 12 ore"
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    360
+    540
   ]
 }
 <!-- AUDIT-END -->
