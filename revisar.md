@@ -160,6 +160,18 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           720
         ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
+        ]
       ]
     },
     "non_ios": {
@@ -209,6 +221,18 @@ No quedan dudas específicas documentadas que requieran una entrada independient
         [
           0,
           720
+        ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
         ]
       ]
     }
@@ -3636,11 +3660,8411 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 715,
       "original": "Imminut qitserfiginikuunngisaannarpunga",
       "propuesta": "Imminut qaavinnut meriarnikuunngisaannarpunga"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 0,
+      "original": "seqineq",
+      "propuesta": "Igutsak"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 1,
+      "original": "imeq",
+      "propuesta": "Qaatiguujooq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 2,
+      "original": "ujarak",
+      "propuesta": "Innarsuaq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 3,
+      "original": "sialuk",
+      "propuesta": "Harmonika"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 4,
+      "original": "imaq",
+      "propuesta": "Isiginnaartitsisartoq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 5,
+      "original": "anaana",
+      "propuesta": "Akvareli"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 6,
+      "original": "niaqoq",
+      "propuesta": "DNA"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 7,
+      "original": "siut",
+      "propuesta": "Imeq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 8,
+      "original": "qaneq",
+      "propuesta": "Nattoralik"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 9,
+      "original": "assak",
+      "propuesta": "Hvidløgi"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 10,
+      "original": "qimmeq",
+      "propuesta": "Tæppe"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 11,
+      "original": "aalisagaq",
+      "propuesta": "Appi"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 12,
+      "original": "imangertaq",
+      "propuesta": "Egern"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 13,
+      "original": "nanoq",
+      "propuesta": "Harpi"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 14,
+      "original": "tii",
+      "propuesta": "Illussanik titartaasartoq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 15,
+      "original": "taratsut",
+      "propuesta": "Ujaqqat imaaniittut"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 16,
+      "original": "appelsiina",
+      "propuesta": "Ris"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 17,
+      "original": "naatsiiaq",
+      "propuesta": "Støvsugeri"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 18,
+      "original": "qarasaasiaq",
+      "propuesta": "Astronauti"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 19,
+      "original": "tungusunnitsuut",
+      "propuesta": "Ullorissarsiortoq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 20,
+      "original": "ujarak angisooq",
+      "propuesta": "Atletik"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 21,
+      "original": "ujarak nutaaq",
+      "propuesta": "Atomi"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 22,
+      "original": "ujarak qaqortoq",
+      "propuesta": "Headphones"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 23,
+      "original": "ujarak aappaluttoq",
+      "propuesta": "Bussi"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 24,
+      "original": "una ujarak",
+      "propuesta": "Struds"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 25,
+      "original": "qaqqaq angisooq",
+      "propuesta": "Timmisartoq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 26,
+      "original": "qaqqaq nutaaq",
+      "propuesta": "Bakteria"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 27,
+      "original": "qaqqaq qaqortoq",
+      "propuesta": "Kangerliumanersaq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 28,
+      "original": "qaqqaq aappaluttoq",
+      "propuesta": "Qitittartoq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 29,
+      "original": "una qaqqaq",
+      "propuesta": "Ballet"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 30,
+      "original": "imaq angisooq",
+      "propuesta": "Assammik arsarneq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 31,
+      "original": "imaq nutaaq",
+      "propuesta": "Umiarsuaq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 32,
+      "original": "imaq qaqortoq",
+      "propuesta": "Trommesæt"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 33,
+      "original": "imaq aappaluttoq",
+      "propuesta": "Akummulatori"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 34,
+      "original": "una imaq",
+      "propuesta": "Baseball"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 35,
+      "original": "orpik angisooq",
+      "propuesta": "Atuakkanik atorniartarfik"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 36,
+      "original": "orpik nutaaq",
+      "propuesta": "Cykeli"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 37,
+      "original": "orpik qaqortoq",
+      "propuesta": "Qatserisartoq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 38,
+      "original": "orpik aappaluttoq",
+      "propuesta": "Orpippassuaqarfik"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 39,
+      "original": "una orpik",
+      "propuesta": "Kamik"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 40,
+      "original": "qimmeq angisooq",
+      "propuesta": "Boksning"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 41,
+      "original": "qimmeq nutaaq",
+      "propuesta": "Halstørklæde"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 42,
+      "original": "qimmeq qaqortoq",
+      "propuesta": "Hiisti"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 43,
+      "original": "qimmeq aappaluttoq",
+      "propuesta": "Kaktusi"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 44,
+      "original": "una qimmeq",
+      "propuesta": "Kaffi"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 45,
+      "original": "qitsuk angisooq",
+      "propuesta": "Alersik"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 46,
+      "original": "qitsuk nutaaq",
+      "propuesta": "Siniffik"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 47,
+      "original": "qitsuk qaqortoq",
+      "propuesta": "Kamæleoni"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 48,
+      "original": "qitsuk aappaluttoq",
+      "propuesta": "Assiliivik"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 49,
+      "original": "una qitsuk",
+      "propuesta": "Lastbiili"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 50,
+      "original": "aalisagaq angisooq",
+      "propuesta": "Tujuuluk"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 51,
+      "original": "aalisagaq nutaaq",
+      "propuesta": "Saattuaq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 52,
+      "original": "aalisagaq qaqortoq",
+      "propuesta": "Kænguru"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 53,
+      "original": "aalisagaq aappaluttoq",
+      "propuesta": "Kano"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 54,
+      "original": "una aalisagaq",
+      "propuesta": "Cappuccino"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 55,
+      "original": "timmiaq angisooq",
+      "propuesta": "Snegl qalerualik"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 56,
+      "original": "timmiaq nutaaq",
+      "propuesta": "Sanasoq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 57,
+      "original": "timmiaq qaqortoq",
+      "propuesta": "Kussineq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 58,
+      "original": "timmiaq aappaluttoq",
+      "propuesta": "Illussaarsuaq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 59,
+      "original": "una timmiaq",
+      "propuesta": "Sukkulaat"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 60,
+      "original": "imangertaq angisooq",
+      "propuesta": "Kakao kissartoq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 61,
+      "original": "imangertaq nutaaq",
+      "propuesta": "Sialussiut"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 62,
+      "original": "imangertaq qaqortoq",
+      "propuesta": "Cykel unammineq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 63,
+      "original": "imangertaq aappaluttoq",
+      "propuesta": "Hjorti"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 64,
+      "original": "una imangertaq",
+      "propuesta": "Biografi"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 65,
+      "original": "pakkaluaq angisooq",
+      "propuesta": "Qitequt"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 66,
+      "original": "pakkaluaq nutaaq",
+      "propuesta": "Atuarneq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 67,
+      "original": "pakkaluaq qaqortoq",
+      "propuesta": "Biili"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 68,
+      "original": "pakkaluaq aappaluttoq",
+      "propuesta": "Igaffimmi sulisoq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 69,
+      "original": "una pakkaluaq",
+      "propuesta": "Kokosnøddi"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 70,
+      "original": "mannik angisooq",
+      "propuesta": "Raketti"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 71,
+      "original": "mannik nutaaq",
+      "propuesta": "Akisaarusaq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 72,
+      "original": "mannik qaqortoq",
+      "propuesta": "Cola"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 73,
+      "original": "mannik aappaluttoq",
+      "propuesta": "Atuarfik"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 74,
+      "original": "una mannik",
+      "propuesta": "Tegneserie"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 75,
+      "original": "nanoq angisooq",
+      "propuesta": "Kommode"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 76,
+      "original": "nanoq nutaaq",
+      "propuesta": "Passeri"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 77,
+      "original": "nanoq qaqortoq",
+      "propuesta": "Koncerti"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 78,
+      "original": "nanoq aappaluttoq",
+      "propuesta": "Spillekonsoli"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 79,
+      "original": "una nanoq",
+      "propuesta": "Isissutissaq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 80,
+      "original": "hiisti angisooq",
+      "propuesta": "E-maili"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 81,
+      "original": "hiisti nutaaq",
+      "propuesta": "Saagut"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 82,
+      "original": "hiisti qaqortoq",
+      "propuesta": "Krokette"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 83,
+      "original": "hiisti aappaluttoq",
+      "propuesta": "Allattuivik"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 84,
+      "original": "una hiisti",
+      "propuesta": "Alussaat"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 85,
+      "original": "qingalissuaq angisooq",
+      "propuesta": "Qaarusuk"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 86,
+      "original": "qingalissuaq nutaaq",
+      "propuesta": "Inuuissiorneq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 87,
+      "original": "qingalissuaq qaqortoq",
+      "propuesta": "Delfini"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 88,
+      "original": "qingalissuaq aappaluttoq",
+      "propuesta": "Kigutit nakorsaat"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 89,
+      "original": "una qingalissuaq",
+      "propuesta": "Inuilaarsuaq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 90,
+      "original": "aamanganiaq angisooq",
+      "propuesta": "Inuulluaqquneq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 91,
+      "original": "aamanganiaq nutaaq",
+      "propuesta": "Oqaatsit allattukkat"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 92,
+      "original": "aamanganiaq qaqortoq",
+      "propuesta": "Diplomi"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 93,
+      "original": "aamanganiaq aappaluttoq",
+      "propuesta": "Donuti"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 94,
+      "original": "una aamanganiaq",
+      "propuesta": "Dragi"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 95,
+      "original": "arfeq angisooq",
+      "propuesta": "Droni"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 96,
+      "original": "arfeq nutaaq",
+      "propuesta": "Uffarfik"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 97,
+      "original": "arfeq qaqortoq",
+      "propuesta": "Siorsuit"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 98,
+      "original": "arfeq aappaluttoq",
+      "propuesta": "Seqerngup taarsiornera"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 99,
+      "original": "una arfeq",
+      "propuesta": "Elefanti"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 100,
+      "original": "illu angisooq",
+      "propuesta": "Salati"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 101,
+      "original": "illu nutaaq",
+      "propuesta": "Qaqqasiarneq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 102,
+      "original": "illu qaqortoq",
+      "propuesta": "Skorpioni"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 103,
+      "original": "illu aappaluttoq",
+      "propuesta": "Allaffimmi nerrivik"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 104,
+      "original": "una illu",
+      "propuesta": "Fægtning"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 105,
+      "original": "immuk angisooq",
+      "propuesta": "Spaghetti"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 106,
+      "original": "immuk nutaaq",
+      "propuesta": "Tarrarsuut"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 107,
+      "original": "immuk qaqortoq",
+      "propuesta": "Ski"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 108,
+      "original": "immuk aappaluttoq",
+      "propuesta": "Togstationi"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 109,
+      "original": "una immuk",
+      "propuesta": "Stadioni"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 110,
+      "original": "tungusunnitsuut angisooq",
+      "propuesta": "Ilitsivik"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 111,
+      "original": "tungusunnitsuut nutaaq",
+      "propuesta": "Misilitsinneq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 112,
+      "original": "tungusunnitsuut qaqortoq",
+      "propuesta": "Anersaaq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 113,
+      "original": "tungusunnitsuut aappaluttoq",
+      "propuesta": "Nakorsaatinik pisiniarfik"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 114,
+      "original": "una tungusunnitsuut",
+      "propuesta": "Markedi"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 115,
+      "original": "taratsut angisooq",
+      "propuesta": "Flamingo"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 116,
+      "original": "taratsut nutaaq",
+      "propuesta": "Flani"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 117,
+      "original": "taratsut qaqortoq",
+      "propuesta": "Fløjti"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 118,
+      "original": "taratsut aappaluttoq",
+      "propuesta": "Assiliisaq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 119,
+      "original": "una taratsut",
+      "propuesta": "Assiliisartoq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 120,
+      "original": "viinni angisooq",
+      "propuesta": "Igaffimmi erruivik"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 121,
+      "original": "viinni nutaaq",
+      "propuesta": "Jordbæri"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 122,
+      "original": "viinni qaqortoq",
+      "propuesta": "Ilisineqarneq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 123,
+      "original": "viinni aappaluttoq",
+      "propuesta": "Varevogni"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 124,
+      "original": "una viinni",
+      "propuesta": "Isikkamik arsarneq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 125,
+      "original": "qaqorteqqasut angisooq",
+      "propuesta": "Keksi"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 126,
+      "original": "qaqorteqqasut nutaaq",
+      "propuesta": "Kukkukooq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 127,
+      "original": "qaqorteqqasut qaqortoq",
+      "propuesta": "Raaja"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 128,
+      "original": "qaqorteqqasut aappaluttoq",
+      "propuesta": "Qitsuk"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 129,
+      "original": "una qaqorteqqasut",
+      "propuesta": "Gazpacho"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 130,
+      "original": "sukkulaat angisooq",
+      "propuesta": "Fitnessi"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 131,
+      "original": "sukkulaat nutaaq",
+      "propuesta": "Sermersuaq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 132,
+      "original": "sukkulaat qaqortoq",
+      "propuesta": "Soraarummeerneq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 133,
+      "original": "sukkulaat aappaluttoq",
+      "propuesta": "Slushice"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 134,
+      "original": "una sukkulaat",
+      "propuesta": "Haglit"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 135,
+      "original": "sushi angisooq",
+      "propuesta": "Imermut kuuffik"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 136,
+      "original": "sushi nutaaq",
+      "propuesta": "Faarekylling"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 137,
+      "original": "sushi qaqortoq",
+      "propuesta": "Aaqqat"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 138,
+      "original": "sushi aappaluttoq",
+      "propuesta": "Guitari"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 139,
+      "original": "una sushi",
+      "propuesta": "Hamburgeri"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 140,
+      "original": "tii angisooq",
+      "propuesta": "Is desserti"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 141,
+      "original": "tii nutaaq",
+      "propuesta": "Flodhesti"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 142,
+      "original": "tii qaqortoq",
+      "propuesta": "Hockey"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 143,
+      "original": "tii aappaluttoq",
+      "propuesta": "Myrer"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 144,
+      "original": "una tii",
+      "propuesta": "Ovni"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 145,
+      "original": "kaffi angisooq",
+      "propuesta": "Napparsimmavik"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 146,
+      "original": "kaffi nutaaq",
+      "propuesta": "Hoteli"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 147,
+      "original": "kaffi qaqortoq",
+      "propuesta": "Magneti"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 148,
+      "original": "kaffi aappaluttoq",
+      "propuesta": "Printeri"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 149,
+      "original": "una kaffi",
+      "propuesta": "Urtete"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 150,
+      "original": "sukkut angisooq",
+      "propuesta": "Qeqertaq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 151,
+      "original": "sukkut nutaaq",
+      "propuesta": "Vildsvini"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 152,
+      "original": "sukkut qaqortoq",
+      "propuesta": "Skinki"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 153,
+      "original": "sukkut aappaluttoq",
+      "propuesta": "Naatsiivilerisoq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 154,
+      "original": "una sukkut",
+      "propuesta": "Girafi"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 155,
+      "original": "appelsiina angisooq",
+      "propuesta": "Judo"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 156,
+      "original": "appelsiina nutaaq",
+      "propuesta": "Eqqartuussisoq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 157,
+      "original": "appelsiina qaqortoq",
+      "propuesta": "Kiwi"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 158,
+      "original": "appelsiina aappaluttoq",
+      "propuesta": "Laboratoria"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 159,
+      "original": "una appelsiina",
+      "propuesta": "Qulliq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 160,
+      "original": "naatsiiaq angisooq",
+      "propuesta": "Aqerluusaq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 161,
+      "original": "naatsiiaq nutaaq",
+      "propuesta": "Errortuut"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 162,
+      "original": "naatsiiaq qaqortoq",
+      "propuesta": "Immuk"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 163,
+      "original": "naatsiiaq aappaluttoq",
+      "propuesta": "Løve"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 164,
+      "original": "una naatsiiaq",
+      "propuesta": "Atuagaq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 165,
+      "original": "tomati angisooq",
+      "propuesta": "Ukaleq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 166,
+      "original": "tomati nutaaq",
+      "propuesta": "Citroni"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 167,
+      "original": "tomati qaqortoq",
+      "propuesta": "Citronimineq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 168,
+      "original": "tomati aappaluttoq",
+      "propuesta": "Sialuk"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 169,
+      "original": "una tomati",
+      "propuesta": "Papegøje"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 170,
+      "original": "ananassi angisooq",
+      "propuesta": "Ildflue"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 171,
+      "original": "ananassi nutaaq",
+      "propuesta": "Qaammat"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 172,
+      "original": "ananassi qaqortoq",
+      "propuesta": "Iipili"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 173,
+      "original": "ananassi aappaluttoq",
+      "propuesta": "Nunap assinga"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 174,
+      "original": "una ananassi",
+      "propuesta": "Pakkaluaq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 175,
+      "original": "savimineq angisooq",
+      "propuesta": "Nakorsaq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 176,
+      "original": "savimineq nutaaq",
+      "propuesta": "Jellyfishi"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 177,
+      "original": "savimineq qaqortoq",
+      "propuesta": "Uillut"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 178,
+      "original": "savimineq aappaluttoq",
+      "propuesta": "Meloni"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 179,
+      "original": "una savimineq",
+      "propuesta": "USB-sticki"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 180,
+      "original": "assakaasoq angisooq",
+      "propuesta": "Niuerfik"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 181,
+      "original": "assakaasoq nutaaq",
+      "propuesta": "Mikrofoni"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 182,
+      "original": "assakaasoq qaqortoq",
+      "propuesta": "Mikroskopi"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 183,
+      "original": "assakaasoq aappaluttoq",
+      "propuesta": "Honningi"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 184,
+      "original": "una assakaasoq",
+      "propuesta": "Nammattagaq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 185,
+      "original": "siiliki angisooq",
+      "propuesta": "Mokka"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 186,
+      "original": "siiliki nutaaq",
+      "propuesta": "Skateboardi"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 187,
+      "original": "siiliki qaqortoq",
+      "propuesta": "Qaqqaq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 188,
+      "original": "siiliki aappaluttoq",
+      "propuesta": "Ippernaq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 189,
+      "original": "una siiliki",
+      "propuesta": "Oqarasuaat angallattagaq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 190,
+      "original": "atuagaq angisooq",
+      "propuesta": "Flagermusi"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 191,
+      "original": "atuagaq nutaaq",
+      "propuesta": "Katersugaasivik"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 192,
+      "original": "atuagaq qaqortoq",
+      "propuesta": "Appelsiina"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 193,
+      "original": "atuagaq aappaluttoq",
+      "propuesta": "Nalunneq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 194,
+      "original": "una atuagaq",
+      "propuesta": "Avataarsualiartartoq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 195,
+      "original": "qarasaasiaq angisooq",
+      "propuesta": "Juulli"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 196,
+      "original": "qarasaasiaq nutaaq",
+      "propuesta": "Nillataartitsivik"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 197,
+      "original": "qarasaasiaq qaqortoq",
+      "propuesta": "Pujoq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 198,
+      "original": "qarasaasiaq aappaluttoq",
+      "propuesta": "Aput"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 199,
+      "original": "una qarasaasiaq",
+      "propuesta": "Imaq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 200,
+      "original": "mobili angisooq",
+      "propuesta": "Opera"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 201,
+      "original": "mobili nutaaq",
+      "propuesta": "Qarasaasiaq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 202,
+      "original": "mobili qaqortoq",
+      "propuesta": "Bjørni"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 203,
+      "original": "mobili aappaluttoq",
+      "propuesta": "Paella"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 204,
+      "original": "una mobili",
+      "propuesta": "Palmi"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 205,
+      "original": "nerrivik angisooq",
+      "propuesta": "Iffiaq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 206,
+      "original": "nerrivik nutaaq",
+      "propuesta": "Iffiorfik"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 207,
+      "original": "nerrivik qaqortoq",
+      "propuesta": "Iffiortoq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 208,
+      "original": "nerrivik aappaluttoq",
+      "propuesta": "Panda"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 209,
+      "original": "una nerrivik",
+      "propuesta": "Skærmi"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 210,
+      "original": "savik angisooq",
+      "propuesta": "Qarlik"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 211,
+      "original": "savik nutaaq",
+      "propuesta": "Masarsoq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 212,
+      "original": "savik qaqortoq",
+      "propuesta": "Parki"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 213,
+      "original": "savik aappaluttoq",
+      "propuesta": "Naatsiiaq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 214,
+      "original": "una savik",
+      "propuesta": "Siutimi pinnersaat"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 215,
+      "original": "matu angisooq",
+      "propuesta": "Agurki"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 216,
+      "original": "matu nutaaq",
+      "propuesta": "Tusagassiortoq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 217,
+      "original": "matu qaqortoq",
+      "propuesta": "Qimmeq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 218,
+      "original": "matu aappaluttoq",
+      "propuesta": "Klovnefiski"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 219,
+      "original": "una matu",
+      "propuesta": "Piano"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 220,
+      "original": "umiaq angisooq",
+      "propuesta": "Pingvini"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 221,
+      "original": "umiaq nutaaq",
+      "propuesta": "Orpik fyr"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 222,
+      "original": "umiaq qaqortoq",
+      "propuesta": "Qalipaasoq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 223,
+      "original": "umiaq aappaluttoq",
+      "propuesta": "Piratti"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 224,
+      "original": "una umiaq",
+      "propuesta": "Allattarfik"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 225,
+      "original": "issiavik angisooq",
+      "propuesta": "Pizza"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 226,
+      "original": "issiavik nutaaq",
+      "propuesta": "Ulloriaasaq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 227,
+      "original": "issiavik qaqortoq",
+      "propuesta": "Banani"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 228,
+      "original": "issiavik aappaluttoq",
+      "propuesta": "Sissaq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 229,
+      "original": "una issiavik",
+      "propuesta": "Illoqarfiup qeqqa"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 230,
+      "original": "igalaaq angisooq",
+      "propuesta": "Politi"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 231,
+      "original": "igalaaq nutaaq",
+      "propuesta": "Ivigaqarfik"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 232,
+      "original": "igalaaq qaqortoq",
+      "propuesta": "Ilinniartitsisoq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 233,
+      "original": "igalaaq aappaluttoq",
+      "propuesta": "Matu"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 234,
+      "original": "una igalaaq",
+      "propuesta": "Umiarsualivik"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 235,
+      "original": "kaataq angisooq",
+      "propuesta": "Loppi"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 236,
+      "original": "kaataq nutaaq",
+      "propuesta": "Blæksprutte"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 237,
+      "original": "kaataq qaqortoq",
+      "propuesta": "Assammioq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 238,
+      "original": "kaataq aappaluttoq",
+      "propuesta": "Osti"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 239,
+      "original": "una kaataq",
+      "propuesta": "Sorlaq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 240,
+      "original": "puugutaq angisooq",
+      "propuesta": "Mus"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 241,
+      "original": "puugutaq nutaaq",
+      "propuesta": "Atuarnerup unitsiarnera"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 242,
+      "original": "puugutaq qaqortoq",
+      "propuesta": "Lineali"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 243,
+      "original": "puugutaq aappaluttoq",
+      "propuesta": "Nalunaaqutaq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 244,
+      "original": "una puugutaq",
+      "propuesta": "Neriniartarfik"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 245,
+      "original": "inissiaq angisooq",
+      "propuesta": "Inummik assiliagaq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 246,
+      "original": "inissiaq nutaaq",
+      "propuesta": "Kunngi"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 247,
+      "original": "inissiaq qaqortoq",
+      "propuesta": "Kuuq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 248,
+      "original": "inissiaq aappaluttoq",
+      "propuesta": "Egetræ"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 249,
+      "original": "una inissiaq",
+      "propuesta": "Roboti"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 250,
+      "original": "illuusaq angisooq",
+      "propuesta": "Ruusa"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 251,
+      "original": "illuusaq nutaaq",
+      "propuesta": "Tuschi"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 252,
+      "original": "illuusaq qaqortoq",
+      "propuesta": "Routeri"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 253,
+      "original": "illuusaq aappaluttoq",
+      "propuesta": "Rugby"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 254,
+      "original": "una illuusaq",
+      "propuesta": "Lageneq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 255,
+      "original": "atisaasivik angisooq",
+      "propuesta": "Pølse"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 256,
+      "original": "atisaasivik nutaaq",
+      "propuesta": "Kapisilik"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 257,
+      "original": "atisaasivik qaqortoq",
+      "propuesta": "Sardini"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 258,
+      "original": "atisaasivik aappaluttoq",
+      "propuesta": "Panna"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 259,
+      "original": "una atisaasivik",
+      "propuesta": "Kingunissaq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 260,
+      "original": "atisaq angisooq",
+      "propuesta": "Sofa"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 261,
+      "original": "atisaq nutaaq",
+      "propuesta": "Nasaq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 262,
+      "original": "atisaq qaqortoq",
+      "propuesta": "Suaasat"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 263,
+      "original": "atisaq aappaluttoq",
+      "propuesta": "Umiarsuup aqqartartua"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 264,
+      "original": "una atisaq",
+      "propuesta": "Superhelti"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 265,
+      "original": "ilitsivik angisooq",
+      "propuesta": "Surfing"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 266,
+      "original": "ilitsivik nutaaq",
+      "propuesta": "Sushi"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 267,
+      "original": "ilitsivik qaqortoq",
+      "propuesta": "Tabureti"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 268,
+      "original": "ilitsivik aappaluttoq",
+      "propuesta": "Taco"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 269,
+      "original": "una ilitsivik",
+      "propuesta": "Kage"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 270,
+      "original": "imeq angisooq",
+      "propuesta": "Taxa"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 271,
+      "original": "imeq nutaaq",
+      "propuesta": "Svævebane"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 272,
+      "original": "imeq qaqortoq",
+      "propuesta": "Atisanik panersiivik"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 273,
+      "original": "imeq aappaluttoq",
+      "propuesta": "Tennisi"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 274,
+      "original": "una imeq",
+      "propuesta": "Kiassusermut uuttuut"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 275,
+      "original": "inneq angisooq",
+      "propuesta": "Pisuussutit"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 276,
+      "original": "inneq nutaaq",
+      "propuesta": "Haji"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 277,
+      "original": "inneq qaqortoq",
+      "propuesta": "Tomati"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 278,
+      "original": "inneq aappaluttoq",
+      "propuesta": "Tonici"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 279,
+      "original": "una inneq",
+      "propuesta": "Omeleti"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 280,
+      "original": "seqineq angisooq",
+      "propuesta": "Skildpadde"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 281,
+      "original": "seqineq nutaaq",
+      "propuesta": "Traktori"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 282,
+      "original": "seqineq qaqortoq",
+      "propuesta": "Kløveri"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 283,
+      "original": "seqineq aappaluttoq",
+      "propuesta": "Togi"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 284,
+      "original": "una seqineq",
+      "propuesta": "Trompeti"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 285,
+      "original": "qaammat angisooq",
+      "propuesta": "Viinnequtaq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 286,
+      "original": "qaammat nutaaq",
+      "propuesta": "Nersussuaq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 287,
+      "original": "qaammat qaqortoq",
+      "propuesta": "Tingerlaataatilik"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 288,
+      "original": "qaammat aappaluttoq",
+      "propuesta": "Igalaaq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 289,
+      "original": "una qaammat",
+      "propuesta": "Kjoli"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 290,
+      "original": "ulloriaq angisooq",
+      "propuesta": "Uumasut nakorsaat"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 291,
+      "original": "ulloriaq nutaaq",
+      "propuesta": "Videospili"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 292,
+      "original": "ulloriaq qaqortoq",
+      "propuesta": "Violoni"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 293,
+      "original": "ulloriaq aappaluttoq",
+      "propuesta": "Innermik anitsisartoq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 294,
+      "original": "una ulloriaq",
+      "propuesta": "Gulerøddi"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 295,
+      "original": "aput angisooq",
+      "propuesta": "Sko"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 296,
+      "original": "aput nutaaq",
+      "propuesta": "Uumasuusivik"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 297,
+      "original": "aput qaqortoq",
+      "propuesta": "Terianniaq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 298,
+      "original": "aput aappaluttoq",
+      "propuesta": "Træsko"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 299,
+      "original": "una aput",
+      "propuesta": "Paarnat issera"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 0,
+      "original": "qaammat",
+      "propuesta": "Hvepsi"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 1,
+      "original": "inneq",
+      "propuesta": "Kavaajaq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 2,
+      "original": "qaqqaq",
+      "propuesta": "Qooroq itisooq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 3,
+      "original": "aput",
+      "propuesta": "Mundharmonika"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 4,
+      "original": "nuna",
+      "propuesta": "Erinarsortartoq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 5,
+      "original": "ataata",
+      "propuesta": "Oliamik qalipagaq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 6,
+      "original": "isi",
+      "propuesta": "Kromosomi"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 7,
+      "original": "qingaq",
+      "propuesta": "Imeq kulsyrilik"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 8,
+      "original": "kigut",
+      "propuesta": "Kissaviarsuk"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 9,
+      "original": "isigak",
+      "propuesta": "Løg"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 10,
+      "original": "qitsuk",
+      "propuesta": "Natermi tæppe"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 11,
+      "original": "timmiaq",
+      "propuesta": "Nittartagaq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 12,
+      "original": "pakkaluaq",
+      "propuesta": "Hamsteri"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 13,
+      "original": "hiisti",
+      "propuesta": "Lyra"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 14,
+      "original": "kaffi",
+      "propuesta": "Ingeniøri"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 15,
+      "original": "sukkut",
+      "propuesta": "Korali"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 16,
+      "original": "ananassi",
+      "propuesta": "Pasta"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 17,
+      "original": "tomati",
+      "propuesta": "Sanerut"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 18,
+      "original": "mobili",
+      "propuesta": "Timmisartortartoq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 19,
+      "original": "sukkulaat",
+      "propuesta": "Silasiortoq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 20,
+      "original": "ujarak mikisoq",
+      "propuesta": "Marathon"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 21,
+      "original": "ujarak pisoqaq",
+      "propuesta": "Molekyle"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 22,
+      "original": "ujarak qernertoq",
+      "propuesta": "Højttaleri"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 23,
+      "original": "ujarak tungujortoq",
+      "propuesta": "Sporvogn"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 24,
+      "original": "taanna ujarak",
+      "propuesta": "Emu"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 25,
+      "original": "qaqqaq mikisoq",
+      "propuesta": "Helikopteri"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 26,
+      "original": "qaqqaq pisoqaq",
+      "propuesta": "Virusi"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 27,
+      "original": "qaqqaq qernertoq",
+      "propuesta": "Kangerluk"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 28,
+      "original": "qaqqaq tungujortoq",
+      "propuesta": "Gymnasti"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 29,
+      "original": "taanna qaqqaq",
+      "propuesta": "Qitinneq nutaaliaasoq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 30,
+      "original": "imaq mikisoq",
+      "propuesta": "Volleyball"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 31,
+      "original": "imaq pisoqaq",
+      "propuesta": "Yacht"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 32,
+      "original": "imaq qernertoq",
+      "propuesta": "Slagtøj"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 33,
+      "original": "imaq tungujortoq",
+      "propuesta": "Batteri"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 34,
+      "original": "taanna imaq",
+      "propuesta": "Cricket"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 35,
+      "original": "orpik mikisoq",
+      "propuesta": "Atuakkanik pisiniarfik"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 36,
+      "original": "orpik pisoqaq",
+      "propuesta": "Løbehjuli"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 37,
+      "original": "orpik qernertoq",
+      "propuesta": "Annaassiniartartoq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 38,
+      "original": "orpik tungujortoq",
+      "propuesta": "Jungle"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 39,
+      "original": "taanna orpik",
+      "propuesta": "Støvle naatsoq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 40,
+      "original": "qimmeq mikisoq",
+      "propuesta": "Karate"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 41,
+      "original": "qimmeq pisoqaq",
+      "propuesta": "Slipsi"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 42,
+      "original": "qimmeq qernertoq",
+      "propuesta": "Siutitooq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 43,
+      "original": "qimmeq tungujortoq",
+      "propuesta": "Aloe vera"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 44,
+      "original": "taanna qimmeq",
+      "propuesta": "Tii"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 45,
+      "original": "qitsuk mikisoq",
+      "propuesta": "Alersik takisooq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 46,
+      "original": "qitsuk pisoqaq",
+      "propuesta": "Hængekøje"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 47,
+      "original": "qitsuk qernertoq",
+      "propuesta": "Iguana"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 48,
+      "original": "qitsuk tungujortoq",
+      "propuesta": "Qinngutit"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 49,
+      "original": "taanna qitsuk",
+      "propuesta": "Trailer"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 50,
+      "original": "aalisagaq mikisoq",
+      "propuesta": "Polo"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 51,
+      "original": "aalisagaq pisoqaq",
+      "propuesta": "Hummeri"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 52,
+      "original": "aalisagaq qernertoq",
+      "propuesta": "Koala"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 53,
+      "original": "aalisagaq tungujortoq",
+      "propuesta": "Qajaq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 54,
+      "original": "taanna aalisagaq",
+      "propuesta": "Latte"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 55,
+      "original": "timmiaq mikisoq",
+      "propuesta": "Snegl qaleruaqanngitsoq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 56,
+      "original": "timmiaq pisoqaq",
+      "propuesta": "Pequtinik sanasoq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 57,
+      "original": "timmiaq qernertoq",
+      "propuesta": "Puilasoq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 58,
+      "original": "timmiaq tungujortoq",
+      "propuesta": "Kunngip illorsua"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 59,
+      "original": "taanna timmiaq",
+      "propuesta": "Mamakujuq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 60,
+      "original": "imangertaq mikisoq",
+      "propuesta": "Kakaopulveri"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 61,
+      "original": "imangertaq pisoqaq",
+      "propuesta": "Paraply"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 62,
+      "original": "imangertaq qernertoq",
+      "propuesta": "Triatlon"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 63,
+      "original": "imangertaq tungujortoq",
+      "propuesta": "Tuttu"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 64,
+      "original": "taanna imangertaq",
+      "propuesta": "Isiginnaartitsisarfik"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 65,
+      "original": "pakkaluaq mikisoq",
+      "propuesta": "Selerit"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 66,
+      "original": "pakkaluaq pisoqaq",
+      "propuesta": "Seminari"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 67,
+      "original": "pakkaluaq qernertoq",
+      "propuesta": "Motorcykeli"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 68,
+      "original": "pakkaluaq tungujortoq",
+      "propuesta": "Sassaalliisoq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 69,
+      "original": "taanna pakkaluaq",
+      "propuesta": "Avocado"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 70,
+      "original": "mannik mikisoq",
+      "propuesta": "Avataarsualiartaat"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 71,
+      "original": "mannik pisoqaq",
+      "propuesta": "Akisaq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 72,
+      "original": "mannik qernertoq",
+      "propuesta": "Citronvand"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 73,
+      "original": "mannik tungujortoq",
+      "propuesta": "Universiteti"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 74,
+      "original": "taanna mannik",
+      "propuesta": "Tegneseriatut atuagaq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 75,
+      "original": "nanoq mikisoq",
+      "propuesta": "Skuffeskab"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 76,
+      "original": "nanoq pisoqaq",
+      "propuesta": "Trekantlineali"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 77,
+      "original": "nanoq qernertoq",
+      "propuesta": "Festivali"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 78,
+      "original": "nanoq tungujortoq",
+      "propuesta": "Controlleri"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 79,
+      "original": "taanna nanoq",
+      "propuesta": "PIN-kode"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 80,
+      "original": "hiisti mikisoq",
+      "propuesta": "SMS"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 81,
+      "original": "hiisti pisoqaq",
+      "propuesta": "Persiennet"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 82,
+      "original": "hiisti qernertoq",
+      "propuesta": "Empanada"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 83,
+      "original": "hiisti tungujortoq",
+      "propuesta": "Agenda"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 84,
+      "original": "taanna hiisti",
+      "propuesta": "Ajassaat"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 85,
+      "original": "qingalissuaq mikisoq",
+      "propuesta": "Grotte"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 86,
+      "original": "qingalissuaq pisoqaq",
+      "propuesta": "Katinneq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 87,
+      "original": "qingalissuaq qernertoq",
+      "propuesta": "Arfeq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 88,
+      "original": "qingalissuaq tungujortoq",
+      "propuesta": "Kigutinik iluarsaasartoq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 89,
+      "original": "taanna qingalissuaq",
+      "propuesta": "Savanna"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 90,
+      "original": "aamanganiaq mikisoq",
+      "propuesta": "Tikilluaqquneq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 91,
+      "original": "aamanganiaq pisoqaq",
+      "propuesta": "Leksikoni"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 92,
+      "original": "aamanganiaq qernertoq",
+      "propuesta": "Certifikati"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 93,
+      "original": "aamanganiaq tungujortoq",
+      "propuesta": "Kanelsnegli"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 94,
+      "original": "taanna aamanganiaq",
+      "propuesta": "Dinosauri"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 95,
+      "original": "arfeq mikisoq",
+      "propuesta": "Robotstøvsugeri"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 96,
+      "original": "arfeq pisoqaq",
+      "propuesta": "Badekar"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 97,
+      "original": "arfeq qernertoq",
+      "propuesta": "Oase"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 98,
+      "original": "arfeq tungujortoq",
+      "propuesta": "Arsarnerit"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 99,
+      "original": "taanna arfeq",
+      "propuesta": "Næsehorn"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 100,
+      "original": "illu mikisoq",
+      "propuesta": "Naasut grillikkat"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 101,
+      "original": "illu pisoqaq",
+      "propuesta": "Pisuttuarluni angalaneq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 102,
+      "original": "illu qernertoq",
+      "propuesta": "Aasiak"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 103,
+      "original": "illu tungujortoq",
+      "propuesta": "Nerisarfimmi nerrivik"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 104,
+      "original": "taanna illu",
+      "propuesta": "Qarsunik eqqaanneq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 105,
+      "original": "immuk mikisoq",
+      "propuesta": "Makroni"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 106,
+      "original": "immuk pisoqaq",
+      "propuesta": "Igalaamineq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 107,
+      "original": "immuk qernertoq",
+      "propuesta": "Snowboard"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 108,
+      "original": "immuk tungujortoq",
+      "propuesta": "Mittarfik"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 109,
+      "original": "taanna immuk",
+      "propuesta": "Timersortarfik"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 110,
+      "original": "tungusunnitsuut mikisoq",
+      "propuesta": "Skabi"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 111,
+      "original": "tungusunnitsuut pisoqaq",
+      "propuesta": "Illumi suliassaq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 112,
+      "original": "tungusunnitsuut qernertoq",
+      "propuesta": "Zombie"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 113,
+      "original": "tungusunnitsuut tungujortoq",
+      "propuesta": "Nakorsaatinik toqqorsivik"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 114,
+      "original": "taanna tungusunnitsuut",
+      "propuesta": "Atornikunik tuniniaaffik"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 115,
+      "original": "taratsut mikisoq",
+      "propuesta": "Hejre"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 116,
+      "original": "taratsut pisoqaq",
+      "propuesta": "Vaniljecreme"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 117,
+      "original": "taratsut qernertoq",
+      "propuesta": "Klarineti"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 118,
+      "original": "taratsut tungujortoq",
+      "propuesta": "Titartagaq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 119,
+      "original": "taanna taratsut",
+      "propuesta": "Video-liortartoq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 120,
+      "original": "viinni mikisoq",
+      "propuesta": "Assannik asaffik"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 121,
+      "original": "viinni pisoqaq",
+      "propuesta": "Hindbæri"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 122,
+      "original": "viinni qernertoq",
+      "propuesta": "Toqungasumik takusaaniarneq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 123,
+      "original": "viinni tungujortoq",
+      "propuesta": "Pickupi"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 124,
+      "original": "taanna viinni",
+      "propuesta": "Basketball"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 125,
+      "original": "qaqorteqqasut mikisoq",
+      "propuesta": "Muffini"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 126,
+      "original": "qaqorteqqasut pisoqaq",
+      "propuesta": "Qeerlutooq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 127,
+      "original": "qaqorteqqasut qernertoq",
+      "propuesta": "Raaja angisooq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 128,
+      "original": "qaqorteqqasut tungujortoq",
+      "propuesta": "Tigeri"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 129,
+      "original": "taanna qaqorteqqasut",
+      "propuesta": "Salmorejo"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 130,
+      "original": "sukkulaat mikisoq",
+      "propuesta": "Timersornermut centeri"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 131,
+      "original": "sukkulaat pisoqaq",
+      "propuesta": "Iluliaq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 132,
+      "original": "sukkulaat qernertoq",
+      "propuesta": "Akissarsititsineq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 133,
+      "original": "sukkulaat tungujortoq",
+      "propuesta": "Milkshaki"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 134,
+      "original": "taanna sukkulaat",
+      "propuesta": "Rimfrost"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 135,
+      "original": "sushi mikisoq",
+      "propuesta": "Imilersuut"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 136,
+      "original": "sushi pisoqaq",
+      "propuesta": "Græshoppe"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 137,
+      "original": "sushi qernertoq",
+      "propuesta": "Aaqqat inussamik ataatsimik avissaarsimasut"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 138,
+      "original": "sushi tungujortoq",
+      "propuesta": "Ukuleli"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 139,
+      "original": "taanna sushi",
+      "propuesta": "Hotdogi"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 140,
+      "original": "tii mikisoq",
+      "propuesta": "Sorbeti"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 141,
+      "original": "tii pisoqaq",
+      "propuesta": "Buffalo"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 142,
+      "original": "tii qernertoq",
+      "propuesta": "Lacrosse"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 143,
+      "original": "tii tungujortoq",
+      "propuesta": "Termitit"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 144,
+      "original": "taanna tii",
+      "propuesta": "Mikrobølgeovni"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 145,
+      "original": "kaffi mikisoq",
+      "propuesta": "Nakorsiartarfik"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 146,
+      "original": "kaffi pisoqaq",
+      "propuesta": "Vandrerhjemmi"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 147,
+      "original": "kaffi qernertoq",
+      "propuesta": "Elektromagneti"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 148,
+      "original": "kaffi tungujortoq",
+      "propuesta": "Scanneri"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 149,
+      "original": "taanna kaffi",
+      "propuesta": "Kamillati"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 150,
+      "original": "sukkut mikisoq",
+      "propuesta": "Qeqertaasaq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 151,
+      "original": "sukkut pisoqaq",
+      "propuesta": "Puuluki"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 152,
+      "original": "sukkut qernertoq",
+      "propuesta": "Kalkunip neqaa"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 153,
+      "original": "sukkut tungujortoq",
+      "propuesta": "Nunaatilik"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 154,
+      "original": "taanna sukkut",
+      "propuesta": "Zebra"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 155,
+      "original": "appelsiina mikisoq",
+      "propuesta": "Taekwondo"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 156,
+      "original": "appelsiina pisoqaq",
+      "propuesta": "Advokati"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 157,
+      "original": "appelsiina qernertoq",
+      "propuesta": "Mango"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 158,
+      "original": "appelsiina tungujortoq",
+      "propuesta": "Ullorissarsiorfik"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 159,
+      "original": "taanna appelsiina",
+      "propuesta": "Nanoqqusersuut"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 160,
+      "original": "naatsiiaq mikisoq",
+      "propuesta": "Kuglepenni"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 161,
+      "original": "naatsiiaq pisoqaq",
+      "propuesta": "Opvaskemaskine"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 162,
+      "original": "naatsiiaq qernertoq",
+      "propuesta": "Yoghurt"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 163,
+      "original": "naatsiiaq tungujortoq",
+      "propuesta": "Leopardi"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 164,
+      "original": "taanna naatsiiaq",
+      "propuesta": "Atuagassiaq periodisk"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 165,
+      "original": "tomati mikisoq",
+      "propuesta": "Kaniina"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 166,
+      "original": "tomati pisoqaq",
+      "propuesta": "Lime"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 167,
+      "original": "tomati qernertoq",
+      "propuesta": "Appelsinvand"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 168,
+      "original": "tomati tungujortoq",
+      "propuesta": "Anorersuaq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 169,
+      "original": "taanna tomati",
+      "propuesta": "Undulat"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 170,
+      "original": "ananassi mikisoq",
+      "propuesta": "Bille"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 171,
+      "original": "ananassi pisoqaq",
+      "propuesta": "Seqineq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 172,
+      "original": "ananassi qernertoq",
+      "propuesta": "Pæri"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 173,
+      "original": "ananassi tungujortoq",
+      "propuesta": "Kompasi"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 174,
+      "original": "taanna ananassi",
+      "propuesta": "Guldsmed"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 175,
+      "original": "savimineq mikisoq",
+      "propuesta": "Peqqissaasoq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 176,
+      "original": "savimineq pisoqaq",
+      "propuesta": "Søanemone"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 177,
+      "original": "savimineq qernertoq",
+      "propuesta": "Muslingit"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 178,
+      "original": "savimineq tungujortoq",
+      "propuesta": "Vandmeloni"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 179,
+      "original": "taanna savimineq",
+      "propuesta": "Harddiski"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 180,
+      "original": "assakaasoq mikisoq",
+      "propuesta": "Supermarkedi"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 181,
+      "original": "assakaasoq pisoqaq",
+      "propuesta": "Diktafoni"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 182,
+      "original": "assakaasoq qernertoq",
+      "propuesta": "Teleskopi"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 183,
+      "original": "assakaasoq tungujortoq",
+      "propuesta": "Marmeladi"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 184,
+      "original": "taanna assakaasoq",
+      "propuesta": "Kufferti"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 185,
+      "original": "siiliki mikisoq",
+      "propuesta": "Espresso"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 186,
+      "original": "siiliki pisoqaq",
+      "propuesta": "Rulleskøjter"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 187,
+      "original": "siiliki qernertoq",
+      "propuesta": "Qattunikkajaaq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 188,
+      "original": "siiliki tungujortoq",
+      "propuesta": "Niviugaq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 189,
+      "original": "taanna siiliki",
+      "propuesta": "Smartwatchi"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 190,
+      "original": "atuagaq mikisoq",
+      "propuesta": "Ukpik"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 191,
+      "original": "atuagaq pisoqaq",
+      "propuesta": "Galleri"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 192,
+      "original": "atuagaq qernertoq",
+      "propuesta": "Mandarini"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 193,
+      "original": "atuagaq tungujortoq",
+      "propuesta": "Nakkaaneq imermut"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 194,
+      "original": "taanna atuagaq",
+      "propuesta": "Satellitti"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 195,
+      "original": "qarasaasiaq mikisoq",
+      "propuesta": "Ukioq nutaaq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 196,
+      "original": "qarasaasiaq pisoqaq",
+      "propuesta": "Qerititsivik"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 197,
+      "original": "qarasaasiaq qernertoq",
+      "propuesta": "Pujoq saattunnguaq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 198,
+      "original": "qarasaasiaq tungujortoq",
+      "propuesta": "Siku"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 199,
+      "original": "taanna qarasaasiaq",
+      "propuesta": "Imartaq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 200,
+      "original": "mobili mikisoq",
+      "propuesta": "Musicali"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 201,
+      "original": "mobili pisoqaq",
+      "propuesta": "Tableti"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 202,
+      "original": "mobili qernertoq",
+      "propuesta": "Bjørni kajortoq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 203,
+      "original": "mobili tungujortoq",
+      "propuesta": "Risotto"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 204,
+      "original": "taanna mobili",
+      "propuesta": "Kokosipalmi"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 205,
+      "original": "nerrivik mikisoq",
+      "propuesta": "Toast"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 206,
+      "original": "nerrivik pisoqaq",
+      "propuesta": "Kagilianik pisiniarfik"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 207,
+      "original": "nerrivik qernertoq",
+      "propuesta": "Konditori"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 208,
+      "original": "nerrivik tungujortoq",
+      "propuesta": "Nanoq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 209,
+      "original": "taanna nerrivik",
+      "propuesta": "Monitori"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 210,
+      "original": "savik mikisoq",
+      "propuesta": "Jeansit"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 211,
+      "original": "savik pisoqaq",
+      "propuesta": "Masarsuit imillit"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 212,
+      "original": "savik qernertoq",
+      "propuesta": "Naatsiivik"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 213,
+      "original": "savik tungujortoq",
+      "propuesta": "Naatsiiaq tungusunnitsoq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 214,
+      "original": "taanna savik",
+      "propuesta": "Ring"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 215,
+      "original": "matu mikisoq",
+      "propuesta": "Squashi"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 216,
+      "original": "matu pisoqaq",
+      "propuesta": "Atuakkiortoq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 217,
+      "original": "matu qernertoq",
+      "propuesta": "Amaroq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 218,
+      "original": "matu tungujortoq",
+      "propuesta": "Kuglefiski"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 219,
+      "original": "taanna matu",
+      "propuesta": "Keyboardi"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 220,
+      "original": "umiaq mikisoq",
+      "propuesta": "Lunde"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 221,
+      "original": "umiaq pisoqaq",
+      "propuesta": "Orpik granni"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 222,
+      "original": "umiaq qernertoq",
+      "propuesta": "Qiperuisartoq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 223,
+      "original": "umiaq tungujortoq",
+      "propuesta": "Ilisimassarsiorluni angalasartoq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 224,
+      "original": "taanna umiaq",
+      "propuesta": "Projektori"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 225,
+      "original": "issiavik mikisoq",
+      "propuesta": "Calzone"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 226,
+      "original": "issiavik pisoqaq",
+      "propuesta": "Ulloriaq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 227,
+      "original": "issiavik qernertoq",
+      "propuesta": "Ananassi"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 228,
+      "original": "issiavik tungujortoq",
+      "propuesta": "Naluttarfik"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 229,
+      "original": "taanna issiavik",
+      "propuesta": "Aqqusineq angisooq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 230,
+      "original": "igalaaq mikisoq",
+      "propuesta": "Detektivi"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 231,
+      "original": "igalaaq pisoqaq",
+      "propuesta": "Narsaq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 232,
+      "original": "igalaaq qernertoq",
+      "propuesta": "Atuartoq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 233,
+      "original": "igalaaq tungujortoq",
+      "propuesta": "Porti"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 234,
+      "original": "taanna igalaaq",
+      "propuesta": "Talittarfik"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 235,
+      "original": "kaataq mikisoq",
+      "propuesta": "Flåt"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 236,
+      "original": "kaataq pisoqaq",
+      "propuesta": "Kalmari"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 237,
+      "original": "kaataq qernertoq",
+      "propuesta": "Ujammiut"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 238,
+      "original": "kaataq tungujortoq",
+      "propuesta": "Punneq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 239,
+      "original": "taanna kaataq",
+      "propuesta": "Avalequt"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 240,
+      "original": "puugutaq mikisoq",
+      "propuesta": "Musemåtte"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 241,
+      "original": "puugutaq pisoqaq",
+      "propuesta": "Qasuersaarneq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 242,
+      "original": "puugutaq qernertoq",
+      "propuesta": "Gradskivi"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 243,
+      "original": "puugutaq tungujortoq",
+      "propuesta": "Stopuri"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 244,
+      "original": "taanna puugutaq",
+      "propuesta": "Café"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 245,
+      "original": "inissiaq mikisoq",
+      "propuesta": "Imminut assiliagaq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 246,
+      "original": "inissiaq pisoqaq",
+      "propuesta": "Imperatori"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 247,
+      "original": "inissiaq qernertoq",
+      "propuesta": "Taseq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 248,
+      "original": "inissiaq tungujortoq",
+      "propuesta": "Steneg"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 249,
+      "original": "taanna inissiaq",
+      "propuesta": "Avataarsualersoq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 250,
+      "original": "illuusaq mikisoq",
+      "propuesta": "Tulipani"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 251,
+      "original": "illuusaq pisoqaq",
+      "propuesta": "Markeri"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 252,
+      "original": "illuusaq qernertoq",
+      "propuesta": "Modemi"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 253,
+      "original": "illuusaq tungujortoq",
+      "propuesta": "Amerikamiut arsaannerat"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 254,
+      "original": "taanna illuusaq",
+      "propuesta": "Qipi"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 255,
+      "original": "atisaasivik mikisoq",
+      "propuesta": "Chorizo"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 256,
+      "original": "atisaasivik pisoqaq",
+      "propuesta": "Tunfiski"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 257,
+      "original": "atisaasivik qernertoq",
+      "propuesta": "Ansjos"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 258,
+      "original": "atisaasivik tungujortoq",
+      "propuesta": "Igaq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 259,
+      "original": "taanna atisaasivik",
+      "propuesta": "Naasoq nutaaq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 260,
+      "original": "atisaq mikisoq",
+      "propuesta": "Issiavik aqitsoq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 261,
+      "original": "atisaq pisoqaq",
+      "propuesta": "Kasketi"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 262,
+      "original": "atisaq qernertoq",
+      "propuesta": "Suaasat nerumaasat"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 263,
+      "original": "atisaq tungujortoq",
+      "propuesta": "Umiarsuaq sorsuut"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 264,
+      "original": "taanna atisaq",
+      "propuesta": "Ajortuliortoq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 265,
+      "original": "ilitsivik mikisoq",
+      "propuesta": "Windsurfing"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 266,
+      "original": "ilitsivik pisoqaq",
+      "propuesta": "Sashimi"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 267,
+      "original": "ilitsivik qernertoq",
+      "propuesta": "Issiavik"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 268,
+      "original": "ilitsivik tungujortoq",
+      "propuesta": "Burrito"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 269,
+      "original": "taanna ilitsivik",
+      "propuesta": "Kagiliaq mikisoq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 270,
+      "original": "imeq mikisoq",
+      "propuesta": "Biilertartoq attartugaq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 271,
+      "original": "imeq pisoqaq",
+      "propuesta": "Kabelbane"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 272,
+      "original": "imeq qernertoq",
+      "propuesta": "Kavaajanut nivinngaat"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 273,
+      "original": "imeq tungujortoq",
+      "propuesta": "Padel"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 274,
+      "original": "taanna imeq",
+      "propuesta": "Barometeri"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 275,
+      "original": "inneq mikisoq",
+      "propuesta": "Pinnersaat"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 276,
+      "original": "inneq pisoqaq",
+      "propuesta": "Rokki"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 277,
+      "original": "inneq qernertoq",
+      "propuesta": "Peberfrugti"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 278,
+      "original": "inneq tungujortoq",
+      "propuesta": "Ginger ale"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 279,
+      "original": "taanna inneq",
+      "propuesta": "Mannit akusat"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 280,
+      "original": "seqineq mikisoq",
+      "propuesta": "Krokodili"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 281,
+      "original": "seqineq pisoqaq",
+      "propuesta": "Gravemaskine"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 282,
+      "original": "seqineq qernertoq",
+      "propuesta": "Bregne"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 283,
+      "original": "seqineq tungujortoq",
+      "propuesta": "Metro"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 284,
+      "original": "taanna seqineq",
+      "propuesta": "Saxofoni"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 285,
+      "original": "qaammat mikisoq",
+      "propuesta": "Kirsebæri"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 286,
+      "original": "qaammat pisoqaq",
+      "propuesta": "Sava"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 287,
+      "original": "qaammat qernertoq",
+      "propuesta": "Katamarani"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 288,
+      "original": "qaammat tungujortoq",
+      "propuesta": "Balkoni"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 289,
+      "original": "taanna qaammat",
+      "propuesta": "Nederdeli"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 290,
+      "original": "ulloriaq mikisoq",
+      "propuesta": "Biologi"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 291,
+      "original": "ulloriaq pisoqaq",
+      "propuesta": "Nerrivimmi pinnguaat"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 292,
+      "original": "ulloriaq qernertoq",
+      "propuesta": "Cello"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 293,
+      "original": "ulloriaq tungujortoq",
+      "propuesta": "Geyseri"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 294,
+      "original": "taanna ulloriaq",
+      "propuesta": "Græskari"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 295,
+      "original": "aput mikisoq",
+      "propuesta": "Kondisko"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 296,
+      "original": "aput pisoqaq",
+      "propuesta": "Akvaria"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 297,
+      "original": "aput qernertoq",
+      "propuesta": "Sjakali"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 298,
+      "original": "aput tungujortoq",
+      "propuesta": "Sandali"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 299,
+      "original": "taanna aput",
+      "propuesta": "Smoothie"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 0,
+      "original": "seqineq",
+      "propuesta": "Igutsak"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 1,
+      "original": "imeq",
+      "propuesta": "Qaatiguujooq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 2,
+      "original": "ujarak",
+      "propuesta": "Innarsuaq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 3,
+      "original": "sialuk",
+      "propuesta": "Harmonika"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 4,
+      "original": "imaq",
+      "propuesta": "Isiginnaartitsisartoq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 5,
+      "original": "anaana",
+      "propuesta": "Akvareli"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 6,
+      "original": "niaqoq",
+      "propuesta": "DNA"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 7,
+      "original": "siut",
+      "propuesta": "Imeq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 8,
+      "original": "qaneq",
+      "propuesta": "Nattoralik"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 9,
+      "original": "assak",
+      "propuesta": "Hvidløgi"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 10,
+      "original": "qimmeq",
+      "propuesta": "Tæppe"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 11,
+      "original": "aalisagaq",
+      "propuesta": "Appi"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 12,
+      "original": "imangertaq",
+      "propuesta": "Egern"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 13,
+      "original": "nanoq",
+      "propuesta": "Harpi"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 14,
+      "original": "tii",
+      "propuesta": "Illussanik titartaasartoq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 15,
+      "original": "taratsut",
+      "propuesta": "Ujaqqat imaaniittut"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 16,
+      "original": "appelsiina",
+      "propuesta": "Ris"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 17,
+      "original": "naatsiiaq",
+      "propuesta": "Støvsugeri"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 18,
+      "original": "qarasaasiaq",
+      "propuesta": "Astronauti"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 19,
+      "original": "tungusunnitsuut",
+      "propuesta": "Ullorissarsiortoq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 20,
+      "original": "ujarak angisooq",
+      "propuesta": "Atletik"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 21,
+      "original": "ujarak nutaaq",
+      "propuesta": "Atomi"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 22,
+      "original": "ujarak qaqortoq",
+      "propuesta": "Headphones"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 23,
+      "original": "ujarak aappaluttoq",
+      "propuesta": "Bussi"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 24,
+      "original": "una ujarak",
+      "propuesta": "Struds"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 25,
+      "original": "qaqqaq angisooq",
+      "propuesta": "Timmisartoq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 26,
+      "original": "qaqqaq nutaaq",
+      "propuesta": "Bakteria"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 27,
+      "original": "qaqqaq qaqortoq",
+      "propuesta": "Kangerliumanersaq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 28,
+      "original": "qaqqaq aappaluttoq",
+      "propuesta": "Qitittartoq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 29,
+      "original": "una qaqqaq",
+      "propuesta": "Ballet"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 30,
+      "original": "imaq angisooq",
+      "propuesta": "Assammik arsarneq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 31,
+      "original": "imaq nutaaq",
+      "propuesta": "Umiarsuaq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 32,
+      "original": "imaq qaqortoq",
+      "propuesta": "Trommesæt"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 33,
+      "original": "imaq aappaluttoq",
+      "propuesta": "Akummulatori"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 34,
+      "original": "una imaq",
+      "propuesta": "Baseball"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 35,
+      "original": "orpik angisooq",
+      "propuesta": "Atuakkanik atorniartarfik"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 36,
+      "original": "orpik nutaaq",
+      "propuesta": "Cykeli"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 37,
+      "original": "orpik qaqortoq",
+      "propuesta": "Qatserisartoq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 38,
+      "original": "orpik aappaluttoq",
+      "propuesta": "Orpippassuaqarfik"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 39,
+      "original": "una orpik",
+      "propuesta": "Kamik"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 40,
+      "original": "qimmeq angisooq",
+      "propuesta": "Boksning"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 41,
+      "original": "qimmeq nutaaq",
+      "propuesta": "Halstørklæde"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 42,
+      "original": "qimmeq qaqortoq",
+      "propuesta": "Hiisti"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 43,
+      "original": "qimmeq aappaluttoq",
+      "propuesta": "Kaktusi"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 44,
+      "original": "una qimmeq",
+      "propuesta": "Kaffi"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 45,
+      "original": "qitsuk angisooq",
+      "propuesta": "Alersik"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 46,
+      "original": "qitsuk nutaaq",
+      "propuesta": "Siniffik"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 47,
+      "original": "qitsuk qaqortoq",
+      "propuesta": "Kamæleoni"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 48,
+      "original": "qitsuk aappaluttoq",
+      "propuesta": "Assiliivik"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 49,
+      "original": "una qitsuk",
+      "propuesta": "Lastbiili"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 50,
+      "original": "aalisagaq angisooq",
+      "propuesta": "Tujuuluk"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 51,
+      "original": "aalisagaq nutaaq",
+      "propuesta": "Saattuaq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 52,
+      "original": "aalisagaq qaqortoq",
+      "propuesta": "Kænguru"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 53,
+      "original": "aalisagaq aappaluttoq",
+      "propuesta": "Kano"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 54,
+      "original": "una aalisagaq",
+      "propuesta": "Cappuccino"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 55,
+      "original": "timmiaq angisooq",
+      "propuesta": "Snegl qalerualik"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 56,
+      "original": "timmiaq nutaaq",
+      "propuesta": "Sanasoq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 57,
+      "original": "timmiaq qaqortoq",
+      "propuesta": "Kussineq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 58,
+      "original": "timmiaq aappaluttoq",
+      "propuesta": "Illussaarsuaq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 59,
+      "original": "una timmiaq",
+      "propuesta": "Sukkulaat"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 60,
+      "original": "imangertaq angisooq",
+      "propuesta": "Kakao kissartoq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 61,
+      "original": "imangertaq nutaaq",
+      "propuesta": "Sialussiut"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 62,
+      "original": "imangertaq qaqortoq",
+      "propuesta": "Cykel unammineq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 63,
+      "original": "imangertaq aappaluttoq",
+      "propuesta": "Hjorti"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 64,
+      "original": "una imangertaq",
+      "propuesta": "Biografi"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 65,
+      "original": "pakkaluaq angisooq",
+      "propuesta": "Qitequt"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 66,
+      "original": "pakkaluaq nutaaq",
+      "propuesta": "Atuarneq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 67,
+      "original": "pakkaluaq qaqortoq",
+      "propuesta": "Biili"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 68,
+      "original": "pakkaluaq aappaluttoq",
+      "propuesta": "Igaffimmi sulisoq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 69,
+      "original": "una pakkaluaq",
+      "propuesta": "Kokosnøddi"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 70,
+      "original": "mannik angisooq",
+      "propuesta": "Raketti"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 71,
+      "original": "mannik nutaaq",
+      "propuesta": "Akisaarusaq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 72,
+      "original": "mannik qaqortoq",
+      "propuesta": "Cola"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 73,
+      "original": "mannik aappaluttoq",
+      "propuesta": "Atuarfik"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 74,
+      "original": "una mannik",
+      "propuesta": "Tegneserie"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 75,
+      "original": "nanoq angisooq",
+      "propuesta": "Kommode"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 76,
+      "original": "nanoq nutaaq",
+      "propuesta": "Passeri"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 77,
+      "original": "nanoq qaqortoq",
+      "propuesta": "Koncerti"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 78,
+      "original": "nanoq aappaluttoq",
+      "propuesta": "Spillekonsoli"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 79,
+      "original": "una nanoq",
+      "propuesta": "Isissutissaq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 80,
+      "original": "hiisti angisooq",
+      "propuesta": "E-maili"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 81,
+      "original": "hiisti nutaaq",
+      "propuesta": "Saagut"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 82,
+      "original": "hiisti qaqortoq",
+      "propuesta": "Krokette"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 83,
+      "original": "hiisti aappaluttoq",
+      "propuesta": "Allattuivik"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 84,
+      "original": "una hiisti",
+      "propuesta": "Alussaat"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 85,
+      "original": "qingalissuaq angisooq",
+      "propuesta": "Qaarusuk"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 86,
+      "original": "qingalissuaq nutaaq",
+      "propuesta": "Inuuissiorneq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 87,
+      "original": "qingalissuaq qaqortoq",
+      "propuesta": "Delfini"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 88,
+      "original": "qingalissuaq aappaluttoq",
+      "propuesta": "Kigutit nakorsaat"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 89,
+      "original": "una qingalissuaq",
+      "propuesta": "Inuilaarsuaq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 90,
+      "original": "aamanganiaq angisooq",
+      "propuesta": "Inuulluaqquneq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 91,
+      "original": "aamanganiaq nutaaq",
+      "propuesta": "Oqaatsit allattukkat"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 92,
+      "original": "aamanganiaq qaqortoq",
+      "propuesta": "Diplomi"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 93,
+      "original": "aamanganiaq aappaluttoq",
+      "propuesta": "Donuti"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 94,
+      "original": "una aamanganiaq",
+      "propuesta": "Dragi"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 95,
+      "original": "arfeq angisooq",
+      "propuesta": "Droni"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 96,
+      "original": "arfeq nutaaq",
+      "propuesta": "Uffarfik"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 97,
+      "original": "arfeq qaqortoq",
+      "propuesta": "Siorsuit"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 98,
+      "original": "arfeq aappaluttoq",
+      "propuesta": "Seqerngup taarsiornera"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 99,
+      "original": "una arfeq",
+      "propuesta": "Elefanti"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 100,
+      "original": "illu angisooq",
+      "propuesta": "Salati"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 101,
+      "original": "illu nutaaq",
+      "propuesta": "Qaqqasiarneq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 102,
+      "original": "illu qaqortoq",
+      "propuesta": "Skorpioni"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 103,
+      "original": "illu aappaluttoq",
+      "propuesta": "Allaffimmi nerrivik"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 104,
+      "original": "una illu",
+      "propuesta": "Fægtning"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 105,
+      "original": "immuk angisooq",
+      "propuesta": "Spaghetti"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 106,
+      "original": "immuk nutaaq",
+      "propuesta": "Tarrarsuut"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 107,
+      "original": "immuk qaqortoq",
+      "propuesta": "Ski"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 108,
+      "original": "immuk aappaluttoq",
+      "propuesta": "Togstationi"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 109,
+      "original": "una immuk",
+      "propuesta": "Stadioni"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 110,
+      "original": "tungusunnitsuut angisooq",
+      "propuesta": "Ilitsivik"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 111,
+      "original": "tungusunnitsuut nutaaq",
+      "propuesta": "Misilitsinneq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 112,
+      "original": "tungusunnitsuut qaqortoq",
+      "propuesta": "Anersaaq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 113,
+      "original": "tungusunnitsuut aappaluttoq",
+      "propuesta": "Nakorsaatinik pisiniarfik"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 114,
+      "original": "una tungusunnitsuut",
+      "propuesta": "Markedi"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 115,
+      "original": "taratsut angisooq",
+      "propuesta": "Flamingo"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 116,
+      "original": "taratsut nutaaq",
+      "propuesta": "Flani"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 117,
+      "original": "taratsut qaqortoq",
+      "propuesta": "Fløjti"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 118,
+      "original": "taratsut aappaluttoq",
+      "propuesta": "Assiliisaq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 119,
+      "original": "una taratsut",
+      "propuesta": "Assiliisartoq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 120,
+      "original": "viinni angisooq",
+      "propuesta": "Igaffimmi erruivik"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 121,
+      "original": "viinni nutaaq",
+      "propuesta": "Jordbæri"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 122,
+      "original": "viinni qaqortoq",
+      "propuesta": "Ilisineqarneq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 123,
+      "original": "viinni aappaluttoq",
+      "propuesta": "Varevogni"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 124,
+      "original": "una viinni",
+      "propuesta": "Isikkamik arsarneq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 125,
+      "original": "qaqorteqqasut angisooq",
+      "propuesta": "Keksi"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 126,
+      "original": "qaqorteqqasut nutaaq",
+      "propuesta": "Kukkukooq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 127,
+      "original": "qaqorteqqasut qaqortoq",
+      "propuesta": "Raaja"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 128,
+      "original": "qaqorteqqasut aappaluttoq",
+      "propuesta": "Qitsuk"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 129,
+      "original": "una qaqorteqqasut",
+      "propuesta": "Gazpacho"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 130,
+      "original": "sukkulaat angisooq",
+      "propuesta": "Fitnessi"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 131,
+      "original": "sukkulaat nutaaq",
+      "propuesta": "Sermersuaq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 132,
+      "original": "sukkulaat qaqortoq",
+      "propuesta": "Soraarummeerneq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 133,
+      "original": "sukkulaat aappaluttoq",
+      "propuesta": "Slushice"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 134,
+      "original": "una sukkulaat",
+      "propuesta": "Haglit"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 135,
+      "original": "sushi angisooq",
+      "propuesta": "Imermut kuuffik"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 136,
+      "original": "sushi nutaaq",
+      "propuesta": "Faarekylling"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 137,
+      "original": "sushi qaqortoq",
+      "propuesta": "Aaqqat"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 138,
+      "original": "sushi aappaluttoq",
+      "propuesta": "Guitari"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 139,
+      "original": "una sushi",
+      "propuesta": "Hamburgeri"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 140,
+      "original": "tii angisooq",
+      "propuesta": "Is desserti"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 141,
+      "original": "tii nutaaq",
+      "propuesta": "Flodhesti"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 142,
+      "original": "tii qaqortoq",
+      "propuesta": "Hockey"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 143,
+      "original": "tii aappaluttoq",
+      "propuesta": "Myrer"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 144,
+      "original": "una tii",
+      "propuesta": "Ovni"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 145,
+      "original": "kaffi angisooq",
+      "propuesta": "Napparsimmavik"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 146,
+      "original": "kaffi nutaaq",
+      "propuesta": "Hoteli"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 147,
+      "original": "kaffi qaqortoq",
+      "propuesta": "Magneti"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 148,
+      "original": "kaffi aappaluttoq",
+      "propuesta": "Printeri"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 149,
+      "original": "una kaffi",
+      "propuesta": "Urtete"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 150,
+      "original": "sukkut angisooq",
+      "propuesta": "Qeqertaq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 151,
+      "original": "sukkut nutaaq",
+      "propuesta": "Vildsvini"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 152,
+      "original": "sukkut qaqortoq",
+      "propuesta": "Skinki"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 153,
+      "original": "sukkut aappaluttoq",
+      "propuesta": "Naatsiivilerisoq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 154,
+      "original": "una sukkut",
+      "propuesta": "Girafi"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 155,
+      "original": "appelsiina angisooq",
+      "propuesta": "Judo"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 156,
+      "original": "appelsiina nutaaq",
+      "propuesta": "Eqqartuussisoq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 157,
+      "original": "appelsiina qaqortoq",
+      "propuesta": "Kiwi"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 158,
+      "original": "appelsiina aappaluttoq",
+      "propuesta": "Laboratoria"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 159,
+      "original": "una appelsiina",
+      "propuesta": "Qulliq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 160,
+      "original": "naatsiiaq angisooq",
+      "propuesta": "Aqerluusaq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 161,
+      "original": "naatsiiaq nutaaq",
+      "propuesta": "Errortuut"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 162,
+      "original": "naatsiiaq qaqortoq",
+      "propuesta": "Immuk"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 163,
+      "original": "naatsiiaq aappaluttoq",
+      "propuesta": "Løve"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 164,
+      "original": "una naatsiiaq",
+      "propuesta": "Atuagaq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 165,
+      "original": "tomati angisooq",
+      "propuesta": "Ukaleq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 166,
+      "original": "tomati nutaaq",
+      "propuesta": "Citroni"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 167,
+      "original": "tomati qaqortoq",
+      "propuesta": "Citronimineq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 168,
+      "original": "tomati aappaluttoq",
+      "propuesta": "Sialuk"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 169,
+      "original": "una tomati",
+      "propuesta": "Papegøje"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 170,
+      "original": "ananassi angisooq",
+      "propuesta": "Ildflue"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 171,
+      "original": "ananassi nutaaq",
+      "propuesta": "Qaammat"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 172,
+      "original": "ananassi qaqortoq",
+      "propuesta": "Iipili"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 173,
+      "original": "ananassi aappaluttoq",
+      "propuesta": "Nunap assinga"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 174,
+      "original": "una ananassi",
+      "propuesta": "Pakkaluaq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 175,
+      "original": "savimineq angisooq",
+      "propuesta": "Nakorsaq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 176,
+      "original": "savimineq nutaaq",
+      "propuesta": "Jellyfishi"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 177,
+      "original": "savimineq qaqortoq",
+      "propuesta": "Uillut"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 178,
+      "original": "savimineq aappaluttoq",
+      "propuesta": "Meloni"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 179,
+      "original": "una savimineq",
+      "propuesta": "USB-sticki"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 180,
+      "original": "assakaasoq angisooq",
+      "propuesta": "Niuerfik"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 181,
+      "original": "assakaasoq nutaaq",
+      "propuesta": "Mikrofoni"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 182,
+      "original": "assakaasoq qaqortoq",
+      "propuesta": "Mikroskopi"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 183,
+      "original": "assakaasoq aappaluttoq",
+      "propuesta": "Honningi"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 184,
+      "original": "una assakaasoq",
+      "propuesta": "Nammattagaq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 185,
+      "original": "siiliki angisooq",
+      "propuesta": "Mokka"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 186,
+      "original": "siiliki nutaaq",
+      "propuesta": "Skateboardi"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 187,
+      "original": "siiliki qaqortoq",
+      "propuesta": "Qaqqaq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 188,
+      "original": "siiliki aappaluttoq",
+      "propuesta": "Ippernaq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 189,
+      "original": "una siiliki",
+      "propuesta": "Oqarasuaat angallattagaq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 190,
+      "original": "atuagaq angisooq",
+      "propuesta": "Flagermusi"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 191,
+      "original": "atuagaq nutaaq",
+      "propuesta": "Katersugaasivik"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 192,
+      "original": "atuagaq qaqortoq",
+      "propuesta": "Appelsiina"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 193,
+      "original": "atuagaq aappaluttoq",
+      "propuesta": "Nalunneq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 194,
+      "original": "una atuagaq",
+      "propuesta": "Avataarsualiartartoq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 195,
+      "original": "qarasaasiaq angisooq",
+      "propuesta": "Juulli"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 196,
+      "original": "qarasaasiaq nutaaq",
+      "propuesta": "Nillataartitsivik"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 197,
+      "original": "qarasaasiaq qaqortoq",
+      "propuesta": "Pujoq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 198,
+      "original": "qarasaasiaq aappaluttoq",
+      "propuesta": "Aput"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 199,
+      "original": "una qarasaasiaq",
+      "propuesta": "Imaq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 200,
+      "original": "mobili angisooq",
+      "propuesta": "Opera"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 201,
+      "original": "mobili nutaaq",
+      "propuesta": "Qarasaasiaq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 202,
+      "original": "mobili qaqortoq",
+      "propuesta": "Bjørni"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 203,
+      "original": "mobili aappaluttoq",
+      "propuesta": "Paella"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 204,
+      "original": "una mobili",
+      "propuesta": "Palmi"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 205,
+      "original": "nerrivik angisooq",
+      "propuesta": "Iffiaq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 206,
+      "original": "nerrivik nutaaq",
+      "propuesta": "Iffiorfik"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 207,
+      "original": "nerrivik qaqortoq",
+      "propuesta": "Iffiortoq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 208,
+      "original": "nerrivik aappaluttoq",
+      "propuesta": "Panda"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 209,
+      "original": "una nerrivik",
+      "propuesta": "Skærmi"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 210,
+      "original": "savik angisooq",
+      "propuesta": "Qarlik"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 211,
+      "original": "savik nutaaq",
+      "propuesta": "Masarsoq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 212,
+      "original": "savik qaqortoq",
+      "propuesta": "Parki"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 213,
+      "original": "savik aappaluttoq",
+      "propuesta": "Naatsiiaq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 214,
+      "original": "una savik",
+      "propuesta": "Siutimi pinnersaat"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 215,
+      "original": "matu angisooq",
+      "propuesta": "Agurki"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 216,
+      "original": "matu nutaaq",
+      "propuesta": "Tusagassiortoq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 217,
+      "original": "matu qaqortoq",
+      "propuesta": "Qimmeq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 218,
+      "original": "matu aappaluttoq",
+      "propuesta": "Klovnefiski"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 219,
+      "original": "una matu",
+      "propuesta": "Piano"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 220,
+      "original": "umiaq angisooq",
+      "propuesta": "Pingvini"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 221,
+      "original": "umiaq nutaaq",
+      "propuesta": "Orpik fyr"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 222,
+      "original": "umiaq qaqortoq",
+      "propuesta": "Qalipaasoq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 223,
+      "original": "umiaq aappaluttoq",
+      "propuesta": "Piratti"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 224,
+      "original": "una umiaq",
+      "propuesta": "Allattarfik"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 225,
+      "original": "issiavik angisooq",
+      "propuesta": "Pizza"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 226,
+      "original": "issiavik nutaaq",
+      "propuesta": "Ulloriaasaq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 227,
+      "original": "issiavik qaqortoq",
+      "propuesta": "Banani"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 228,
+      "original": "issiavik aappaluttoq",
+      "propuesta": "Sissaq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 229,
+      "original": "una issiavik",
+      "propuesta": "Illoqarfiup qeqqa"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 230,
+      "original": "igalaaq angisooq",
+      "propuesta": "Politi"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 231,
+      "original": "igalaaq nutaaq",
+      "propuesta": "Ivigaqarfik"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 232,
+      "original": "igalaaq qaqortoq",
+      "propuesta": "Ilinniartitsisoq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 233,
+      "original": "igalaaq aappaluttoq",
+      "propuesta": "Matu"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 234,
+      "original": "una igalaaq",
+      "propuesta": "Umiarsualivik"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 235,
+      "original": "kaataq angisooq",
+      "propuesta": "Loppi"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 236,
+      "original": "kaataq nutaaq",
+      "propuesta": "Blæksprutte"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 237,
+      "original": "kaataq qaqortoq",
+      "propuesta": "Assammioq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 238,
+      "original": "kaataq aappaluttoq",
+      "propuesta": "Osti"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 239,
+      "original": "una kaataq",
+      "propuesta": "Sorlaq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 240,
+      "original": "puugutaq angisooq",
+      "propuesta": "Mus"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 241,
+      "original": "puugutaq nutaaq",
+      "propuesta": "Atuarnerup unitsiarnera"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 242,
+      "original": "puugutaq qaqortoq",
+      "propuesta": "Lineali"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 243,
+      "original": "puugutaq aappaluttoq",
+      "propuesta": "Nalunaaqutaq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 244,
+      "original": "una puugutaq",
+      "propuesta": "Neriniartarfik"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 245,
+      "original": "inissiaq angisooq",
+      "propuesta": "Inummik assiliagaq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 246,
+      "original": "inissiaq nutaaq",
+      "propuesta": "Kunngi"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 247,
+      "original": "inissiaq qaqortoq",
+      "propuesta": "Kuuq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 248,
+      "original": "inissiaq aappaluttoq",
+      "propuesta": "Egetræ"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 249,
+      "original": "una inissiaq",
+      "propuesta": "Roboti"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 250,
+      "original": "illuusaq angisooq",
+      "propuesta": "Ruusa"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 251,
+      "original": "illuusaq nutaaq",
+      "propuesta": "Tuschi"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 252,
+      "original": "illuusaq qaqortoq",
+      "propuesta": "Routeri"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 253,
+      "original": "illuusaq aappaluttoq",
+      "propuesta": "Rugby"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 254,
+      "original": "una illuusaq",
+      "propuesta": "Lageneq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 255,
+      "original": "atisaasivik angisooq",
+      "propuesta": "Pølse"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 256,
+      "original": "atisaasivik nutaaq",
+      "propuesta": "Kapisilik"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 257,
+      "original": "atisaasivik qaqortoq",
+      "propuesta": "Sardini"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 258,
+      "original": "atisaasivik aappaluttoq",
+      "propuesta": "Panna"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 259,
+      "original": "una atisaasivik",
+      "propuesta": "Kingunissaq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 260,
+      "original": "atisaq angisooq",
+      "propuesta": "Sofa"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 261,
+      "original": "atisaq nutaaq",
+      "propuesta": "Nasaq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 262,
+      "original": "atisaq qaqortoq",
+      "propuesta": "Suaasat"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 263,
+      "original": "atisaq aappaluttoq",
+      "propuesta": "Umiarsuup aqqartartua"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 264,
+      "original": "una atisaq",
+      "propuesta": "Superhelti"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 265,
+      "original": "ilitsivik angisooq",
+      "propuesta": "Surfing"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 266,
+      "original": "ilitsivik nutaaq",
+      "propuesta": "Sushi"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 267,
+      "original": "ilitsivik qaqortoq",
+      "propuesta": "Tabureti"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 268,
+      "original": "ilitsivik aappaluttoq",
+      "propuesta": "Taco"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 269,
+      "original": "una ilitsivik",
+      "propuesta": "Kage"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 270,
+      "original": "imeq angisooq",
+      "propuesta": "Taxa"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 271,
+      "original": "imeq nutaaq",
+      "propuesta": "Svævebane"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 272,
+      "original": "imeq qaqortoq",
+      "propuesta": "Atisanik panersiivik"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 273,
+      "original": "imeq aappaluttoq",
+      "propuesta": "Tennisi"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 274,
+      "original": "una imeq",
+      "propuesta": "Kiassusermut uuttuut"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 275,
+      "original": "inneq angisooq",
+      "propuesta": "Pisuussutit"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 276,
+      "original": "inneq nutaaq",
+      "propuesta": "Haji"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 277,
+      "original": "inneq qaqortoq",
+      "propuesta": "Tomati"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 278,
+      "original": "inneq aappaluttoq",
+      "propuesta": "Tonici"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 279,
+      "original": "una inneq",
+      "propuesta": "Omeleti"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 280,
+      "original": "seqineq angisooq",
+      "propuesta": "Skildpadde"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 281,
+      "original": "seqineq nutaaq",
+      "propuesta": "Traktori"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 282,
+      "original": "seqineq qaqortoq",
+      "propuesta": "Kløveri"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 283,
+      "original": "seqineq aappaluttoq",
+      "propuesta": "Togi"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 284,
+      "original": "una seqineq",
+      "propuesta": "Trompeti"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 285,
+      "original": "qaammat angisooq",
+      "propuesta": "Viinnequtaq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 286,
+      "original": "qaammat nutaaq",
+      "propuesta": "Nersussuaq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 287,
+      "original": "qaammat qaqortoq",
+      "propuesta": "Tingerlaataatilik"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 288,
+      "original": "qaammat aappaluttoq",
+      "propuesta": "Igalaaq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 289,
+      "original": "una qaammat",
+      "propuesta": "Kjoli"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 290,
+      "original": "ulloriaq angisooq",
+      "propuesta": "Uumasut nakorsaat"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 291,
+      "original": "ulloriaq nutaaq",
+      "propuesta": "Videospili"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 292,
+      "original": "ulloriaq qaqortoq",
+      "propuesta": "Violoni"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 293,
+      "original": "ulloriaq aappaluttoq",
+      "propuesta": "Innermik anitsisartoq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 294,
+      "original": "una ulloriaq",
+      "propuesta": "Gulerøddi"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 295,
+      "original": "aput angisooq",
+      "propuesta": "Sko"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 296,
+      "original": "aput nutaaq",
+      "propuesta": "Uumasuusivik"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 297,
+      "original": "aput qaqortoq",
+      "propuesta": "Terianniaq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 298,
+      "original": "aput aappaluttoq",
+      "propuesta": "Træsko"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorComunes",
+      "indice": 299,
+      "original": "una aput",
+      "propuesta": "Paarnat issera"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 0,
+      "original": "qaammat",
+      "propuesta": "Hvepsi"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 1,
+      "original": "inneq",
+      "propuesta": "Kavaajaq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 2,
+      "original": "qaqqaq",
+      "propuesta": "Qooroq itisooq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 3,
+      "original": "aput",
+      "propuesta": "Mundharmonika"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 4,
+      "original": "nuna",
+      "propuesta": "Erinarsortartoq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 5,
+      "original": "ataata",
+      "propuesta": "Oliamik qalipagaq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 6,
+      "original": "isi",
+      "propuesta": "Kromosomi"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 7,
+      "original": "qingaq",
+      "propuesta": "Imeq kulsyrilik"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 8,
+      "original": "kigut",
+      "propuesta": "Kissaviarsuk"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 9,
+      "original": "isigak",
+      "propuesta": "Løg"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 10,
+      "original": "qitsuk",
+      "propuesta": "Natermi tæppe"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 11,
+      "original": "timmiaq",
+      "propuesta": "Nittartagaq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 12,
+      "original": "pakkaluaq",
+      "propuesta": "Hamsteri"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 13,
+      "original": "hiisti",
+      "propuesta": "Lyra"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 14,
+      "original": "kaffi",
+      "propuesta": "Ingeniøri"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 15,
+      "original": "sukkut",
+      "propuesta": "Korali"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 16,
+      "original": "ananassi",
+      "propuesta": "Pasta"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 17,
+      "original": "tomati",
+      "propuesta": "Sanerut"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 18,
+      "original": "mobili",
+      "propuesta": "Timmisartortartoq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 19,
+      "original": "sukkulaat",
+      "propuesta": "Silasiortoq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 20,
+      "original": "ujarak mikisoq",
+      "propuesta": "Marathon"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 21,
+      "original": "ujarak pisoqaq",
+      "propuesta": "Molekyle"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 22,
+      "original": "ujarak qernertoq",
+      "propuesta": "Højttaleri"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 23,
+      "original": "ujarak tungujortoq",
+      "propuesta": "Sporvogn"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 24,
+      "original": "taanna ujarak",
+      "propuesta": "Emu"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 25,
+      "original": "qaqqaq mikisoq",
+      "propuesta": "Helikopteri"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 26,
+      "original": "qaqqaq pisoqaq",
+      "propuesta": "Virusi"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 27,
+      "original": "qaqqaq qernertoq",
+      "propuesta": "Kangerluk"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 28,
+      "original": "qaqqaq tungujortoq",
+      "propuesta": "Gymnasti"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 29,
+      "original": "taanna qaqqaq",
+      "propuesta": "Qitinneq nutaaliaasoq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 30,
+      "original": "imaq mikisoq",
+      "propuesta": "Volleyball"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 31,
+      "original": "imaq pisoqaq",
+      "propuesta": "Yacht"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 32,
+      "original": "imaq qernertoq",
+      "propuesta": "Slagtøj"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 33,
+      "original": "imaq tungujortoq",
+      "propuesta": "Batteri"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 34,
+      "original": "taanna imaq",
+      "propuesta": "Cricket"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 35,
+      "original": "orpik mikisoq",
+      "propuesta": "Atuakkanik pisiniarfik"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 36,
+      "original": "orpik pisoqaq",
+      "propuesta": "Løbehjuli"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 37,
+      "original": "orpik qernertoq",
+      "propuesta": "Annaassiniartartoq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 38,
+      "original": "orpik tungujortoq",
+      "propuesta": "Jungle"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 39,
+      "original": "taanna orpik",
+      "propuesta": "Støvle naatsoq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 40,
+      "original": "qimmeq mikisoq",
+      "propuesta": "Karate"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 41,
+      "original": "qimmeq pisoqaq",
+      "propuesta": "Slipsi"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 42,
+      "original": "qimmeq qernertoq",
+      "propuesta": "Siutitooq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 43,
+      "original": "qimmeq tungujortoq",
+      "propuesta": "Aloe vera"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 44,
+      "original": "taanna qimmeq",
+      "propuesta": "Tii"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 45,
+      "original": "qitsuk mikisoq",
+      "propuesta": "Alersik takisooq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 46,
+      "original": "qitsuk pisoqaq",
+      "propuesta": "Hængekøje"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 47,
+      "original": "qitsuk qernertoq",
+      "propuesta": "Iguana"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 48,
+      "original": "qitsuk tungujortoq",
+      "propuesta": "Qinngutit"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 49,
+      "original": "taanna qitsuk",
+      "propuesta": "Trailer"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 50,
+      "original": "aalisagaq mikisoq",
+      "propuesta": "Polo"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 51,
+      "original": "aalisagaq pisoqaq",
+      "propuesta": "Hummeri"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 52,
+      "original": "aalisagaq qernertoq",
+      "propuesta": "Koala"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 53,
+      "original": "aalisagaq tungujortoq",
+      "propuesta": "Qajaq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 54,
+      "original": "taanna aalisagaq",
+      "propuesta": "Latte"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 55,
+      "original": "timmiaq mikisoq",
+      "propuesta": "Snegl qaleruaqanngitsoq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 56,
+      "original": "timmiaq pisoqaq",
+      "propuesta": "Pequtinik sanasoq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 57,
+      "original": "timmiaq qernertoq",
+      "propuesta": "Puilasoq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 58,
+      "original": "timmiaq tungujortoq",
+      "propuesta": "Kunngip illorsua"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 59,
+      "original": "taanna timmiaq",
+      "propuesta": "Mamakujuq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 60,
+      "original": "imangertaq mikisoq",
+      "propuesta": "Kakaopulveri"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 61,
+      "original": "imangertaq pisoqaq",
+      "propuesta": "Paraply"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 62,
+      "original": "imangertaq qernertoq",
+      "propuesta": "Triatlon"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 63,
+      "original": "imangertaq tungujortoq",
+      "propuesta": "Tuttu"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 64,
+      "original": "taanna imangertaq",
+      "propuesta": "Isiginnaartitsisarfik"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 65,
+      "original": "pakkaluaq mikisoq",
+      "propuesta": "Selerit"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 66,
+      "original": "pakkaluaq pisoqaq",
+      "propuesta": "Seminari"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 67,
+      "original": "pakkaluaq qernertoq",
+      "propuesta": "Motorcykeli"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 68,
+      "original": "pakkaluaq tungujortoq",
+      "propuesta": "Sassaalliisoq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 69,
+      "original": "taanna pakkaluaq",
+      "propuesta": "Avocado"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 70,
+      "original": "mannik mikisoq",
+      "propuesta": "Avataarsualiartaat"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 71,
+      "original": "mannik pisoqaq",
+      "propuesta": "Akisaq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 72,
+      "original": "mannik qernertoq",
+      "propuesta": "Citronvand"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 73,
+      "original": "mannik tungujortoq",
+      "propuesta": "Universiteti"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 74,
+      "original": "taanna mannik",
+      "propuesta": "Tegneseriatut atuagaq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 75,
+      "original": "nanoq mikisoq",
+      "propuesta": "Skuffeskab"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 76,
+      "original": "nanoq pisoqaq",
+      "propuesta": "Trekantlineali"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 77,
+      "original": "nanoq qernertoq",
+      "propuesta": "Festivali"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 78,
+      "original": "nanoq tungujortoq",
+      "propuesta": "Controlleri"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 79,
+      "original": "taanna nanoq",
+      "propuesta": "PIN-kode"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 80,
+      "original": "hiisti mikisoq",
+      "propuesta": "SMS"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 81,
+      "original": "hiisti pisoqaq",
+      "propuesta": "Persiennet"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 82,
+      "original": "hiisti qernertoq",
+      "propuesta": "Empanada"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 83,
+      "original": "hiisti tungujortoq",
+      "propuesta": "Agenda"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 84,
+      "original": "taanna hiisti",
+      "propuesta": "Ajassaat"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 85,
+      "original": "qingalissuaq mikisoq",
+      "propuesta": "Grotte"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 86,
+      "original": "qingalissuaq pisoqaq",
+      "propuesta": "Katinneq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 87,
+      "original": "qingalissuaq qernertoq",
+      "propuesta": "Arfeq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 88,
+      "original": "qingalissuaq tungujortoq",
+      "propuesta": "Kigutinik iluarsaasartoq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 89,
+      "original": "taanna qingalissuaq",
+      "propuesta": "Savanna"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 90,
+      "original": "aamanganiaq mikisoq",
+      "propuesta": "Tikilluaqquneq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 91,
+      "original": "aamanganiaq pisoqaq",
+      "propuesta": "Leksikoni"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 92,
+      "original": "aamanganiaq qernertoq",
+      "propuesta": "Certifikati"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 93,
+      "original": "aamanganiaq tungujortoq",
+      "propuesta": "Kanelsnegli"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 94,
+      "original": "taanna aamanganiaq",
+      "propuesta": "Dinosauri"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 95,
+      "original": "arfeq mikisoq",
+      "propuesta": "Robotstøvsugeri"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 96,
+      "original": "arfeq pisoqaq",
+      "propuesta": "Badekar"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 97,
+      "original": "arfeq qernertoq",
+      "propuesta": "Oase"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 98,
+      "original": "arfeq tungujortoq",
+      "propuesta": "Arsarnerit"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 99,
+      "original": "taanna arfeq",
+      "propuesta": "Næsehorn"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 100,
+      "original": "illu mikisoq",
+      "propuesta": "Naasut grillikkat"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 101,
+      "original": "illu pisoqaq",
+      "propuesta": "Pisuttuarluni angalaneq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 102,
+      "original": "illu qernertoq",
+      "propuesta": "Aasiak"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 103,
+      "original": "illu tungujortoq",
+      "propuesta": "Nerisarfimmi nerrivik"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 104,
+      "original": "taanna illu",
+      "propuesta": "Qarsunik eqqaanneq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 105,
+      "original": "immuk mikisoq",
+      "propuesta": "Makroni"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 106,
+      "original": "immuk pisoqaq",
+      "propuesta": "Igalaamineq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 107,
+      "original": "immuk qernertoq",
+      "propuesta": "Snowboard"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 108,
+      "original": "immuk tungujortoq",
+      "propuesta": "Mittarfik"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 109,
+      "original": "taanna immuk",
+      "propuesta": "Timersortarfik"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 110,
+      "original": "tungusunnitsuut mikisoq",
+      "propuesta": "Skabi"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 111,
+      "original": "tungusunnitsuut pisoqaq",
+      "propuesta": "Illumi suliassaq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 112,
+      "original": "tungusunnitsuut qernertoq",
+      "propuesta": "Zombie"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 113,
+      "original": "tungusunnitsuut tungujortoq",
+      "propuesta": "Nakorsaatinik toqqorsivik"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 114,
+      "original": "taanna tungusunnitsuut",
+      "propuesta": "Atornikunik tuniniaaffik"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 115,
+      "original": "taratsut mikisoq",
+      "propuesta": "Hejre"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 116,
+      "original": "taratsut pisoqaq",
+      "propuesta": "Vaniljecreme"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 117,
+      "original": "taratsut qernertoq",
+      "propuesta": "Klarineti"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 118,
+      "original": "taratsut tungujortoq",
+      "propuesta": "Titartagaq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 119,
+      "original": "taanna taratsut",
+      "propuesta": "Video-liortartoq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 120,
+      "original": "viinni mikisoq",
+      "propuesta": "Assannik asaffik"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 121,
+      "original": "viinni pisoqaq",
+      "propuesta": "Hindbæri"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 122,
+      "original": "viinni qernertoq",
+      "propuesta": "Toqungasumik takusaaniarneq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 123,
+      "original": "viinni tungujortoq",
+      "propuesta": "Pickupi"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 124,
+      "original": "taanna viinni",
+      "propuesta": "Basketball"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 125,
+      "original": "qaqorteqqasut mikisoq",
+      "propuesta": "Muffini"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 126,
+      "original": "qaqorteqqasut pisoqaq",
+      "propuesta": "Qeerlutooq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 127,
+      "original": "qaqorteqqasut qernertoq",
+      "propuesta": "Raaja angisooq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 128,
+      "original": "qaqorteqqasut tungujortoq",
+      "propuesta": "Tigeri"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 129,
+      "original": "taanna qaqorteqqasut",
+      "propuesta": "Salmorejo"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 130,
+      "original": "sukkulaat mikisoq",
+      "propuesta": "Timersornermut centeri"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 131,
+      "original": "sukkulaat pisoqaq",
+      "propuesta": "Iluliaq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 132,
+      "original": "sukkulaat qernertoq",
+      "propuesta": "Akissarsititsineq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 133,
+      "original": "sukkulaat tungujortoq",
+      "propuesta": "Milkshaki"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 134,
+      "original": "taanna sukkulaat",
+      "propuesta": "Rimfrost"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 135,
+      "original": "sushi mikisoq",
+      "propuesta": "Imilersuut"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 136,
+      "original": "sushi pisoqaq",
+      "propuesta": "Græshoppe"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 137,
+      "original": "sushi qernertoq",
+      "propuesta": "Aaqqat inussamik ataatsimik avissaarsimasut"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 138,
+      "original": "sushi tungujortoq",
+      "propuesta": "Ukuleli"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 139,
+      "original": "taanna sushi",
+      "propuesta": "Hotdogi"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 140,
+      "original": "tii mikisoq",
+      "propuesta": "Sorbeti"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 141,
+      "original": "tii pisoqaq",
+      "propuesta": "Buffalo"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 142,
+      "original": "tii qernertoq",
+      "propuesta": "Lacrosse"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 143,
+      "original": "tii tungujortoq",
+      "propuesta": "Termitit"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 144,
+      "original": "taanna tii",
+      "propuesta": "Mikrobølgeovni"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 145,
+      "original": "kaffi mikisoq",
+      "propuesta": "Nakorsiartarfik"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 146,
+      "original": "kaffi pisoqaq",
+      "propuesta": "Vandrerhjemmi"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 147,
+      "original": "kaffi qernertoq",
+      "propuesta": "Elektromagneti"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 148,
+      "original": "kaffi tungujortoq",
+      "propuesta": "Scanneri"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 149,
+      "original": "taanna kaffi",
+      "propuesta": "Kamillati"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 150,
+      "original": "sukkut mikisoq",
+      "propuesta": "Qeqertaasaq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 151,
+      "original": "sukkut pisoqaq",
+      "propuesta": "Puuluki"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 152,
+      "original": "sukkut qernertoq",
+      "propuesta": "Kalkunip neqaa"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 153,
+      "original": "sukkut tungujortoq",
+      "propuesta": "Nunaatilik"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 154,
+      "original": "taanna sukkut",
+      "propuesta": "Zebra"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 155,
+      "original": "appelsiina mikisoq",
+      "propuesta": "Taekwondo"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 156,
+      "original": "appelsiina pisoqaq",
+      "propuesta": "Advokati"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 157,
+      "original": "appelsiina qernertoq",
+      "propuesta": "Mango"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 158,
+      "original": "appelsiina tungujortoq",
+      "propuesta": "Ullorissarsiorfik"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 159,
+      "original": "taanna appelsiina",
+      "propuesta": "Nanoqqusersuut"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 160,
+      "original": "naatsiiaq mikisoq",
+      "propuesta": "Kuglepenni"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 161,
+      "original": "naatsiiaq pisoqaq",
+      "propuesta": "Opvaskemaskine"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 162,
+      "original": "naatsiiaq qernertoq",
+      "propuesta": "Yoghurt"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 163,
+      "original": "naatsiiaq tungujortoq",
+      "propuesta": "Leopardi"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 164,
+      "original": "taanna naatsiiaq",
+      "propuesta": "Atuagassiaq periodisk"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 165,
+      "original": "tomati mikisoq",
+      "propuesta": "Kaniina"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 166,
+      "original": "tomati pisoqaq",
+      "propuesta": "Lime"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 167,
+      "original": "tomati qernertoq",
+      "propuesta": "Appelsinvand"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 168,
+      "original": "tomati tungujortoq",
+      "propuesta": "Anorersuaq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 169,
+      "original": "taanna tomati",
+      "propuesta": "Undulat"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 170,
+      "original": "ananassi mikisoq",
+      "propuesta": "Bille"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 171,
+      "original": "ananassi pisoqaq",
+      "propuesta": "Seqineq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 172,
+      "original": "ananassi qernertoq",
+      "propuesta": "Pæri"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 173,
+      "original": "ananassi tungujortoq",
+      "propuesta": "Kompasi"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 174,
+      "original": "taanna ananassi",
+      "propuesta": "Guldsmed"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 175,
+      "original": "savimineq mikisoq",
+      "propuesta": "Peqqissaasoq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 176,
+      "original": "savimineq pisoqaq",
+      "propuesta": "Søanemone"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 177,
+      "original": "savimineq qernertoq",
+      "propuesta": "Muslingit"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 178,
+      "original": "savimineq tungujortoq",
+      "propuesta": "Vandmeloni"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 179,
+      "original": "taanna savimineq",
+      "propuesta": "Harddiski"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 180,
+      "original": "assakaasoq mikisoq",
+      "propuesta": "Supermarkedi"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 181,
+      "original": "assakaasoq pisoqaq",
+      "propuesta": "Diktafoni"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 182,
+      "original": "assakaasoq qernertoq",
+      "propuesta": "Teleskopi"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 183,
+      "original": "assakaasoq tungujortoq",
+      "propuesta": "Marmeladi"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 184,
+      "original": "taanna assakaasoq",
+      "propuesta": "Kufferti"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 185,
+      "original": "siiliki mikisoq",
+      "propuesta": "Espresso"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 186,
+      "original": "siiliki pisoqaq",
+      "propuesta": "Rulleskøjter"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 187,
+      "original": "siiliki qernertoq",
+      "propuesta": "Qattunikkajaaq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 188,
+      "original": "siiliki tungujortoq",
+      "propuesta": "Niviugaq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 189,
+      "original": "taanna siiliki",
+      "propuesta": "Smartwatchi"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 190,
+      "original": "atuagaq mikisoq",
+      "propuesta": "Ukpik"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 191,
+      "original": "atuagaq pisoqaq",
+      "propuesta": "Galleri"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 192,
+      "original": "atuagaq qernertoq",
+      "propuesta": "Mandarini"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 193,
+      "original": "atuagaq tungujortoq",
+      "propuesta": "Nakkaaneq imermut"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 194,
+      "original": "taanna atuagaq",
+      "propuesta": "Satellitti"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 195,
+      "original": "qarasaasiaq mikisoq",
+      "propuesta": "Ukioq nutaaq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 196,
+      "original": "qarasaasiaq pisoqaq",
+      "propuesta": "Qerititsivik"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 197,
+      "original": "qarasaasiaq qernertoq",
+      "propuesta": "Pujoq saattunnguaq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 198,
+      "original": "qarasaasiaq tungujortoq",
+      "propuesta": "Siku"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 199,
+      "original": "taanna qarasaasiaq",
+      "propuesta": "Imartaq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 200,
+      "original": "mobili mikisoq",
+      "propuesta": "Musicali"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 201,
+      "original": "mobili pisoqaq",
+      "propuesta": "Tableti"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 202,
+      "original": "mobili qernertoq",
+      "propuesta": "Bjørni kajortoq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 203,
+      "original": "mobili tungujortoq",
+      "propuesta": "Risotto"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 204,
+      "original": "taanna mobili",
+      "propuesta": "Kokosipalmi"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 205,
+      "original": "nerrivik mikisoq",
+      "propuesta": "Toast"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 206,
+      "original": "nerrivik pisoqaq",
+      "propuesta": "Kagilianik pisiniarfik"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 207,
+      "original": "nerrivik qernertoq",
+      "propuesta": "Konditori"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 208,
+      "original": "nerrivik tungujortoq",
+      "propuesta": "Nanoq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 209,
+      "original": "taanna nerrivik",
+      "propuesta": "Monitori"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 210,
+      "original": "savik mikisoq",
+      "propuesta": "Jeansit"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 211,
+      "original": "savik pisoqaq",
+      "propuesta": "Masarsuit imillit"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 212,
+      "original": "savik qernertoq",
+      "propuesta": "Naatsiivik"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 213,
+      "original": "savik tungujortoq",
+      "propuesta": "Naatsiiaq tungusunnitsoq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 214,
+      "original": "taanna savik",
+      "propuesta": "Ring"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 215,
+      "original": "matu mikisoq",
+      "propuesta": "Squashi"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 216,
+      "original": "matu pisoqaq",
+      "propuesta": "Atuakkiortoq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 217,
+      "original": "matu qernertoq",
+      "propuesta": "Amaroq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 218,
+      "original": "matu tungujortoq",
+      "propuesta": "Kuglefiski"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 219,
+      "original": "taanna matu",
+      "propuesta": "Keyboardi"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 220,
+      "original": "umiaq mikisoq",
+      "propuesta": "Lunde"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 221,
+      "original": "umiaq pisoqaq",
+      "propuesta": "Orpik granni"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 222,
+      "original": "umiaq qernertoq",
+      "propuesta": "Qiperuisartoq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 223,
+      "original": "umiaq tungujortoq",
+      "propuesta": "Ilisimassarsiorluni angalasartoq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 224,
+      "original": "taanna umiaq",
+      "propuesta": "Projektori"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 225,
+      "original": "issiavik mikisoq",
+      "propuesta": "Calzone"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 226,
+      "original": "issiavik pisoqaq",
+      "propuesta": "Ulloriaq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 227,
+      "original": "issiavik qernertoq",
+      "propuesta": "Ananassi"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 228,
+      "original": "issiavik tungujortoq",
+      "propuesta": "Naluttarfik"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 229,
+      "original": "taanna issiavik",
+      "propuesta": "Aqqusineq angisooq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 230,
+      "original": "igalaaq mikisoq",
+      "propuesta": "Detektivi"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 231,
+      "original": "igalaaq pisoqaq",
+      "propuesta": "Narsaq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 232,
+      "original": "igalaaq qernertoq",
+      "propuesta": "Atuartoq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 233,
+      "original": "igalaaq tungujortoq",
+      "propuesta": "Porti"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 234,
+      "original": "taanna igalaaq",
+      "propuesta": "Talittarfik"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 235,
+      "original": "kaataq mikisoq",
+      "propuesta": "Flåt"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 236,
+      "original": "kaataq pisoqaq",
+      "propuesta": "Kalmari"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 237,
+      "original": "kaataq qernertoq",
+      "propuesta": "Ujammiut"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 238,
+      "original": "kaataq tungujortoq",
+      "propuesta": "Punneq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 239,
+      "original": "taanna kaataq",
+      "propuesta": "Avalequt"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 240,
+      "original": "puugutaq mikisoq",
+      "propuesta": "Musemåtte"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 241,
+      "original": "puugutaq pisoqaq",
+      "propuesta": "Qasuersaarneq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 242,
+      "original": "puugutaq qernertoq",
+      "propuesta": "Gradskivi"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 243,
+      "original": "puugutaq tungujortoq",
+      "propuesta": "Stopuri"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 244,
+      "original": "taanna puugutaq",
+      "propuesta": "Café"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 245,
+      "original": "inissiaq mikisoq",
+      "propuesta": "Imminut assiliagaq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 246,
+      "original": "inissiaq pisoqaq",
+      "propuesta": "Imperatori"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 247,
+      "original": "inissiaq qernertoq",
+      "propuesta": "Taseq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 248,
+      "original": "inissiaq tungujortoq",
+      "propuesta": "Steneg"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 249,
+      "original": "taanna inissiaq",
+      "propuesta": "Avataarsualersoq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 250,
+      "original": "illuusaq mikisoq",
+      "propuesta": "Tulipani"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 251,
+      "original": "illuusaq pisoqaq",
+      "propuesta": "Markeri"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 252,
+      "original": "illuusaq qernertoq",
+      "propuesta": "Modemi"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 253,
+      "original": "illuusaq tungujortoq",
+      "propuesta": "Amerikamiut arsaannerat"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 254,
+      "original": "taanna illuusaq",
+      "propuesta": "Qipi"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 255,
+      "original": "atisaasivik mikisoq",
+      "propuesta": "Chorizo"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 256,
+      "original": "atisaasivik pisoqaq",
+      "propuesta": "Tunfiski"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 257,
+      "original": "atisaasivik qernertoq",
+      "propuesta": "Ansjos"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 258,
+      "original": "atisaasivik tungujortoq",
+      "propuesta": "Igaq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 259,
+      "original": "taanna atisaasivik",
+      "propuesta": "Naasoq nutaaq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 260,
+      "original": "atisaq mikisoq",
+      "propuesta": "Issiavik aqitsoq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 261,
+      "original": "atisaq pisoqaq",
+      "propuesta": "Kasketi"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 262,
+      "original": "atisaq qernertoq",
+      "propuesta": "Suaasat nerumaasat"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 263,
+      "original": "atisaq tungujortoq",
+      "propuesta": "Umiarsuaq sorsuut"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 264,
+      "original": "taanna atisaq",
+      "propuesta": "Ajortuliortoq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 265,
+      "original": "ilitsivik mikisoq",
+      "propuesta": "Windsurfing"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 266,
+      "original": "ilitsivik pisoqaq",
+      "propuesta": "Sashimi"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 267,
+      "original": "ilitsivik qernertoq",
+      "propuesta": "Issiavik"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 268,
+      "original": "ilitsivik tungujortoq",
+      "propuesta": "Burrito"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 269,
+      "original": "taanna ilitsivik",
+      "propuesta": "Kagiliaq mikisoq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 270,
+      "original": "imeq mikisoq",
+      "propuesta": "Biilertartoq attartugaq"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 271,
+      "original": "imeq pisoqaq",
+      "propuesta": "Kabelbane"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 272,
+      "original": "imeq qernertoq",
+      "propuesta": "Kavaajanut nivinngaat"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 273,
+      "original": "imeq tungujortoq",
+      "propuesta": "Padel"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 274,
+      "original": "taanna imeq",
+      "propuesta": "Barometeri"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 275,
+      "original": "inneq mikisoq",
+      "propuesta": "Pinnersaat"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 276,
+      "original": "inneq pisoqaq",
+      "propuesta": "Rokki"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 277,
+      "original": "inneq qernertoq",
+      "propuesta": "Peberfrugti"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 278,
+      "original": "inneq tungujortoq",
+      "propuesta": "Ginger ale"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 279,
+      "original": "taanna inneq",
+      "propuesta": "Mannit akusat"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 280,
+      "original": "seqineq mikisoq",
+      "propuesta": "Krokodili"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 281,
+      "original": "seqineq pisoqaq",
+      "propuesta": "Gravemaskine"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 282,
+      "original": "seqineq qernertoq",
+      "propuesta": "Bregne"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 283,
+      "original": "seqineq tungujortoq",
+      "propuesta": "Metro"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 284,
+      "original": "taanna seqineq",
+      "propuesta": "Saxofoni"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 285,
+      "original": "qaammat mikisoq",
+      "propuesta": "Kirsebæri"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 286,
+      "original": "qaammat pisoqaq",
+      "propuesta": "Sava"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 287,
+      "original": "qaammat qernertoq",
+      "propuesta": "Katamarani"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 288,
+      "original": "qaammat tungujortoq",
+      "propuesta": "Balkoni"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 289,
+      "original": "taanna qaammat",
+      "propuesta": "Nederdeli"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 290,
+      "original": "ulloriaq mikisoq",
+      "propuesta": "Biologi"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 291,
+      "original": "ulloriaq pisoqaq",
+      "propuesta": "Nerrivimmi pinnguaat"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 292,
+      "original": "ulloriaq qernertoq",
+      "propuesta": "Cello"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 293,
+      "original": "ulloriaq tungujortoq",
+      "propuesta": "Geyseri"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 294,
+      "original": "taanna ulloriaq",
+      "propuesta": "Græskari"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 295,
+      "original": "aput mikisoq",
+      "propuesta": "Kondisko"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 296,
+      "original": "aput pisoqaq",
+      "propuesta": "Akvaria"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 297,
+      "original": "aput qernertoq",
+      "propuesta": "Sjakali"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 298,
+      "original": "aput tungujortoq",
+      "propuesta": "Sandali"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "impostorSimilares",
+      "indice": 299,
+      "original": "taanna aput",
+      "propuesta": "Smoothie"
     }
   ],
   "siguiente": [
-    "ios",
-    "impostorComunes",
+    "non_ios",
+    "rules",
     0
   ]
 }
