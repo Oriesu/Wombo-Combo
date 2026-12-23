@@ -140,7 +140,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          179
+          359
         ]
       ]
     },
@@ -2428,12 +2428,208 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 170,
       "original": "Non ho mai finto di capire cosa mi spiegava un meccanico per non sembrare che potessero truffarmi facilmente.",
       "propuesta": "Non ho mai finto di capire le spiegazioni del meccanico perché non pensasse di potermi fregare facilmente."
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "yoNuncaFrases",
+      "indice": 183,
+      "original": "Non ho mai fatto sesso con la stessa persona di un altro giocatore",
+      "propuesta": "Non ho mai fatto sesso con una persona con cui ha fatto sesso anche un altro giocatore"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "yoNuncaFrases",
+      "indice": 184,
+      "original": "Non ho mai fatto sesso durante il ciclo",
+      "propuesta": "Non ho mai fatto sesso mentre io o il partner avevamo le mestruazioni"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "yoNuncaFrases",
+      "indice": 186,
+      "original": "Non ho mai fatto sesso con il mio animale domestico nella stanza",
+      "propuesta": "Non ho mai fatto sesso mentre il mio animale domestico era nella stessa stanza"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "yoNuncaFrases",
+      "indice": 209,
+      "original": "Non ho mai speso soldi per risparmiarmi una quantità ridicola di fatica.",
+      "propuesta": "Non ho mai speso soldi per risparmiarmi una fatica ridicola."
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "yoNuncaFrases",
+      "indice": 213,
+      "original": "Non ho mai toccato qualcosa aspettandomi che funzionasse di nuovo.",
+      "propuesta": "Non ho mai dato dei colpetti a qualcosa sperando che riprendesse a funzionare."
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "yoNuncaFrases",
+      "indice": 228,
+      "original": "Non ho mai fatto sexting",
+      "propuesta": "Non ho mai scambiato messaggi a sfondo sessuale"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "yoNuncaFrases",
+      "indice": 234,
+      "original": "Non ho mai fatto streaming su Twitch",
+      "propuesta": "Non ho mai fatto una diretta su Twitch"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "yoNuncaFrases",
+      "indice": 236,
+      "original": "Non ho mai fatto uno striptease",
+      "propuesta": "Non ho mai fatto uno spogliarello"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "yoNuncaFrases",
+      "indice": 237,
+      "original": "Non ho mai fatto un threesome",
+      "propuesta": "Non ho mai fatto sesso a tre"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "yoNuncaFrases",
+      "indice": 239,
+      "original": "Non ho mai fatto una foto al cibo e quando ho finito di scattarla era già freddo.",
+      "propuesta": "Non ci ho mai messo così tanto a fotografare il cibo da farlo diventare freddo."
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "yoNuncaFrases",
+      "indice": 250,
+      "original": "Non sono mai andato a un esame basandomi più sulla fede che sulla conoscenza.",
+      "propuesta": "Non sono mai andato/a a un esame contando più sulla fede che sulla preparazione."
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "yoNuncaFrases",
+      "indice": 254,
+      "original": "Non sono mai andato/a al cinema con qualcuno soprattutto per poterci mettere le mani addosso",
+      "propuesta": "Non sono mai andato/a al cinema con qualcuno soprattutto per poterlo palpare"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "yoNuncaFrases",
+      "indice": 260,
+      "original": "Non ho mai provato a sistemare qualcosa in casa, ho peggiorato la situazione e poi ho fatto finta che fosse già così.",
+      "propuesta": "Non ho mai provato a riparare qualcosa in casa peggiorando la situazione per poi fare finta che fosse già così."
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "yoNuncaFrases",
+      "indice": 263,
+      "original": "Non ho mai provato a eccitare un amico/a",
+      "propuesta": "Non ho mai provato a eccitare un amico o un'amica"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "yoNuncaFrases",
+      "indice": 264,
+      "original": "Non ho mai provato il sesso anale e visto andare tutto storto",
+      "propuesta": "Non mi è mai capitato di provare il sesso anale e che andasse tutto storto"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "yoNuncaFrases",
+      "indice": 275,
+      "original": "Non ho mai giudicato silenziosamente tutti sui mezzi pubblici.",
+      "propuesta": "Non ho mai giudicato mentalmente tutti sui mezzi pubblici."
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "yoNuncaFrases",
+      "indice": 277,
+      "original": "Non ho mai letto di nascosto il telefono di qualcun altro",
+      "propuesta": "Non ho mai letto di nascosto i messaggi sul telefono di qualcun altro"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "yoNuncaFrases",
+      "indice": 282,
+      "original": "Non ho mai rimorchiato un barman",
+      "propuesta": "Non ho mai rimorchiato un cameriere o un barista"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "yoNuncaFrases",
+      "indice": 283,
+      "original": "Non ho mai rimorchiato qualcuno online",
+      "propuesta": "Non ho mai flirtato con qualcuno su Internet"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "yoNuncaFrases",
+      "indice": 285,
+      "original": "Non ho mai chiamato un numero erotico",
+      "propuesta": "Non ho mai chiamato un numero di sesso telefonico"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "yoNuncaFrases",
+      "indice": 286,
+      "original": "Non sono mai arrivato/a già ubriaco/a prima ancora di uscire",
+      "propuesta": "Non sono mai arrivato/a già ubriaco/a all'aperitivo prima di una serata"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "yoNuncaFrases",
+      "indice": 292,
+      "original": "Non ho mai portato un panino avvolto nella carta stagnola preparato da mia madre ad un'età ingiustificabile.",
+      "propuesta": "Non ho mai portato un panino avvolto nella carta stagnola preparato da mia madre quando ormai ero troppo grande per quelle cose."
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "yoNuncaFrases",
+      "indice": 316,
+      "original": "Non ho mai guardato l'ora e un secondo dopo ho dovuto guardarla di nuovo.",
+      "propuesta": "Non mi è mai capitato di guardare l'ora e doverla riguardare un secondo dopo."
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "yoNuncaFrases",
+      "indice": 326,
+      "original": "Non ho mai pagato qualcosa dicendo «mi fate subito un bonifico» sapendo che avrei dovuto rincorrere qualcuno per settimane.",
+      "propuesta": "Non ho mai pagato qualcosa dicendo 'mi fate un bonifico dopo' sapendo che avrei dovuto rincorrere la gente per settimane."
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "yoNuncaFrases",
+      "indice": 330,
+      "original": "Non ho mai partecipato a una battaglia di aura",
+      "propuesta": "Non ho mai partecipato a una gara a chi ha più aura"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "yoNuncaFrases",
+      "indice": 341,
+      "original": "Non ho mai pensato a cose anti-sexy per ritardare l'orgasmo",
+      "propuesta": "Non ho mai pensato a cose per nulla eccitanti per ritardare l'orgasmo"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "yoNuncaFrases",
+      "indice": 345,
+      "original": "Non ho mai pensato che la persona che bacia meglio tra quelle che ho avuto fosse qualcuno qui",
+      "propuesta": "Non ho mai pensato che la persona che bacia meglio tra tutte quelle che ho baciato fosse qui presente"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "yoNuncaFrases",
+      "indice": 359,
+      "original": "Non ho mai preso un'IST",
+      "propuesta": "Non ho mai preso una malattia sessualmente trasmissibile"
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    180
+    360
   ]
 }
 <!-- AUDIT-END -->
