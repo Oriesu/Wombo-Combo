@@ -227,7 +227,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          125
+          185
         ]
       ]
     }
@@ -11166,12 +11166,117 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 125,
       "original": "Lîstikvanên din ji 2 heta #### tiştên li ser hev têne danîn hilbijêrin û tu divê tenê bi devê ji wan kulek çêkî. Heke têk biçî, vexwe",
       "propuesta": "Lîstikvanên din ji 2 heta #### tiştên li ser hev têne danîn hilbijêrin û tu divê tenê bi devê ji wan bircekê çêkî. Heke têk biçî, vexwe"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 135,
+      "original": "Ji kesê sêyem ê di messengerê xwe de re peyamek bişîne û pêşniyara seksê bike yan 3 qurt vexwe",
+      "propuesta": "Ji kesê sêyem ê di WhatsAppa xwe de re peyamek bişîne û pêşniyara seksê bike yan 3 qurt vexwe"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 136,
+      "original": "Ji hesabek taybet a tora civakî ku lîstikvanên din hilbijêrin re request bişîne. Heke heta dawiyê qebûl bike, 3 qurt belav bike",
+      "propuesta": "Ji hesabekî taybet ê Instagramê ku lîstikvanên din hilbijêrin re daxwaz bişîne. Heke heta dawîya lîstikê te qebûl bike, 3 qurt belav bike"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 137,
+      "original": "Selfieyek ji exa xwe re bişîne yan 3 qurt vexwe",
+      "propuesta": "Selfieyekê ji evîndarê xwe yê berê re bişîne yan 3 qurt vexwe"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 138,
+      "original": "Navê xwe bi eruktasyonê bibêje yan 2 qurt vexwe",
+      "propuesta": "Navê xwe bi gêrbûnê bibêje yan 2 qurt vexwe"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 142,
+      "original": "Ji exa xwe re binivîse ku bêriya wî/wê dikî yan 3 qurt vexwe",
+      "propuesta": "Ji evîndarê xwe yê berê re binivîse ku bêriya wî/wê dikî yan 3 qurt vexwe"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 143,
+      "original": "Ji exa xwe re binivîse: 'Klamîdyayê min heye' yan 3 qurt vexwe",
+      "propuesta": "Ji evîndarê xwe yê berê re binivîse: 'Klamîdyayê min heye' yan 3 qurt vexwe"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 144,
+      "original": "Di 10 saniyeyan de lîstikvanê li rastê xwe seksî bike",
+      "propuesta": "Di 10 saniyeyan de şehweta lîstikvanê li rastê xwe rabike"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 154,
+      "original": "#### burpee bike yan nîvê wê hejmarê qurt vexwe (ber bi jor girover bike)",
+      "propuesta": "#### burpee bike yan nîvê wê hejmarê qurt vexwe (hejmarê ber bi jor girt bike)"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 155,
+      "original": "5 push-up bike yan 3 qurt vexwe",
+      "propuesta": "5 şinav bike yan 3 qurt vexwe"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 156,
+      "original": "5 push-up bike bi lîstikvanek li bin te. Her car ku dadikevî, ew maç bike",
+      "propuesta": "5 şinav bike bi lîstikvanekî li bin te. Her car ku dadikevî, wî/wê maç bike"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 164,
+      "original": "Bi ---- re arm-wrestling bike. Yê ku winda dike 3 qurt vedixwe",
+      "propuesta": "Bi ---- re milê xwe biceribîne. Yê ku winda dike 3 qurt vedixwe"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 167,
+      "original": "10 saniyeyan li yekem tiştê ku dibînî wek ku handjob didî hereket bike",
+      "propuesta": "10 saniyeyan li yekem tiştê ku dibînî bi destê xwe hereketên masturbasyonê bike"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 168,
+      "original": "Squat-ek bike bi tiştek di balansê de li serê xwe. Heke bikeve, 2 qurt vexwe",
+      "propuesta": "Carekê rûnê û rabe bi tiştekî ku li serê te di balansê de ye. Heke bikeve, 2 qurt vexwe"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 171,
+      "original": "Wêneyek bi double-chin ji xwe bigire û ji crush-a xwe re bişîne yan 3 qurt vexwe",
+      "propuesta": "Wêneyekî xwe bigire ku çeneya duqat a te xuya be û ji kesê ku tu jê hez dikî re bişîne yan 3 qurt vexwe"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 176,
+      "original": "Wek pisîk teqlîd bike û bihêle 'xwediyê' ku hilbijêrî te mest bike",
+      "propuesta": "Pisîkekê teqlîd bike û bihêle xwediyê ku tu hilbijêrî destê xwe li te bide"
     }
   ],
   "siguiente": [
     "non_ios",
     "retos",
-    126
+    186
   ]
 }
 <!-- AUDIT-END -->
