@@ -236,6 +236,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           283
         ]
+      ],
+      "equipos": [
+        [
+          0,
+          128
+        ]
       ]
     }
   },
@@ -13133,11 +13139,578 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 275,
       "original": "Zwa gorgée, kanga yango na monoko mpe yemba nzembo. Soki moto moko te ayebi nzembo, bwaka yango lokola nsɔi lisusu na verre na yo. Mbala ya nsima",
       "propuesta": "Zwa gorgée, kanga yango na monoko mpe yemba nzembo. Soki moto moko te ayebi nzembo, bwaka yango lokola nsɔi lisusu na verre na yo mpo na mbala ya nsima"
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 0,
+      "original": "----, mela gorgée 1 mpo na mosani nyonso ya équipe na yo oyo azali célibataire",
+      "propuesta": "----, mela gorgée 1 mpo na mosani mokomoko ya ekipi na yo oyo azali célibataire"
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 2,
+      "original": "----, équipe na yo ekotambwisa destin na yo: mela mpo na écran ya téléphone nyonso ya équipe oyo ebuká to e rayé",
+      "propuesta": "----, ekipi na yo ekotambwisa destin na yo: mela mpo na écran ya téléphone mokomoko ya ekipi oyo ebuká to e rayé"
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 6,
+      "original": "----, soki yo ná moto moko ya ekipi na yo bolingi kopesana beze na monɔkɔ, ekipi na bino elongi. Soki boponi kosala yango te, ekipi na bino ebungisi manche.",
+      "propuesta": "----, soki yo ná moto moko ya ekipi na yo bolingi kopesana lipwepwe na monɔkɔ, ekipi na bino elongi. Soki boponi kosala yango te, ekipi na bino ebungisi manche."
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 7,
+      "original": "----, ozali na minute 1 ya kotala malamu bilamba ya équipe mosusu. Sima, bima ntango bango babongisa mituna 6 mpo na tenues na bango.",
+      "propuesta": "----, ozali na miniti moko ya kotala malamu bilamba ya ekipi mosusu. Na nsima, bimá wana bazali kobongisa mituna motoba na ntina na bilamba na bango. Soki opesi biyano misato ya malamu, ekipi na yo elongi."
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 8,
+      "original": "----, équipe na yo epona: yo osilisa verre na yo, to moto nyonso na équipe amela gorgée 1. Awa nde baninga ya solo bamonanaka",
+      "propuesta": "----, ekipi na yo epona: yo osilisa verre na yo, to moto nyonso na ekipi amela gorgée 1. Awa nde baninga ya solo bamonanaka"
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 17,
+      "original": "Équipe nyonso epona mosani moko mpo na komela shot. Nsima, atia verre na se, atia mosapi likolo mpe azinga yango mbala 5.",
+      "propuesta": "Ekipi moko na moko epona mosani moko mpo na komela shot. Nsima ya kosilisa yango, atia verre monoko na se, atia mosapi likolo mpe azinga yango mbala 5. Moto ya liboso kosilisa alongi."
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 18,
+      "original": "Ekipi nyonso eponaka momonisi moko mpo na komekana na ****.",
+      "propuesta": "Ekipi moko na moko epona momonisi moko mpo na komekana na ****."
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 19,
+      "original": "Ekipi nyonso eponaka momonisi moko mpo na komekana na ****.",
+      "propuesta": "Ekipi moko na moko epona momonisi moko mpo na komekana na ****."
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 20,
+      "original": "Ekipi nyonso eponaka momonisi moko mpo na komekana na ****.",
+      "propuesta": "Ekipi moko na moko epona momonisi moko mpo na komekana na ****."
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 21,
+      "original": "Ekipi nyonso eponaka momonisi moko mpo na komekana na ****.",
+      "propuesta": "Ekipi moko na moko epona momonisi moko mpo na komekana na ****."
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 22,
+      "original": "Ekipi nyonso eponaka momonisi moko mpo na komekana na ****.",
+      "propuesta": "Ekipi moko na moko epona momonisi moko mpo na komekana na ****."
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 23,
+      "original": "Ekipi nyonso eponaka momonisi moko mpo na komekana na ****.",
+      "propuesta": "Ekipi moko na moko epona momonisi moko mpo na komekana na ****."
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 24,
+      "original": "Ekipi nyonso eponaka momonisi moko mpo na komekana na ****.",
+      "propuesta": "Ekipi moko na moko epona momonisi moko mpo na komekana na ****."
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 25,
+      "original": "Ekipi nyonso eponaka momonisi moko mpo na komekana na ****.",
+      "propuesta": "Ekipi moko na moko epona momonisi moko mpo na komekana na ****."
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 26,
+      "original": "Ekipi nyonso eponaka momonisi moko mpo na komekana na ****.",
+      "propuesta": "Ekipi moko na moko epona momonisi moko mpo na komekana na ****."
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 27,
+      "original": "Ekipi nyonso eponaka momonisi moko mpo na komekana na ****.",
+      "propuesta": "Ekipi moko na moko epona momonisi moko mpo na komekana na ****."
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 28,
+      "original": "Ekipi nyonso eponaka momonisi moko mpo na komekana na ****.",
+      "propuesta": "Ekipi moko na moko epona momonisi moko mpo na komekana na ****."
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 29,
+      "original": "Ekipi nyonso eponaka momonisi moko mpo na komekana na ****.",
+      "propuesta": "Ekipi moko na moko epona momonisi moko mpo na komekana na ****."
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 30,
+      "original": "Ekipi nyonso eponaka momonisi moko mpo na komekana na ****.",
+      "propuesta": "Ekipi moko na moko epona momonisi moko mpo na komekana na ****."
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 31,
+      "original": "Ekipi nyonso eponaka momonisi moko mpo na komekana na ****.",
+      "propuesta": "Ekipi moko na moko epona momonisi moko mpo na komekana na ****."
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 32,
+      "original": "Ekipi nyonso eponaka momonisi moko mpo na komekana na ****.",
+      "propuesta": "Ekipi moko na moko epona momonisi moko mpo na komekana na ****."
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 33,
+      "original": "Ekipi nyonso eponaka momonisi moko mpo na komekana na ****.",
+      "propuesta": "Ekipi moko na moko epona momonisi moko mpo na komekana na ****."
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 34,
+      "original": "Ekipi nyonso eponaka momonisi moko mpo na komekana na ****.",
+      "propuesta": "Ekipi moko na moko epona momonisi moko mpo na komekana na ****."
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 35,
+      "original": "Ekipi nyonso eponaka momonisi moko mpo na komekana na ****.",
+      "propuesta": "Ekipi moko na moko epona momonisi moko mpo na komekana na ****."
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 36,
+      "original": "Ekipi nyonso eponaka momonisi moko mpo na komekana na ****.",
+      "propuesta": "Ekipi moko na moko epona momonisi moko mpo na komekana na ****."
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 37,
+      "original": "Ekipi nyonso eponaka momonisi moko mpo na komekana na ****.",
+      "propuesta": "Ekipi moko na moko epona momonisi moko mpo na komekana na ****."
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 38,
+      "original": "Ekipi nyonso eponaka momonisi moko mpo na komekana na ****.",
+      "propuesta": "Ekipi moko na moko epona momonisi moko mpo na komekana na ****."
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 39,
+      "original": "Ekipi nyonso eponaka momonisi moko mpo na komekana na ****.",
+      "propuesta": "Ekipi moko na moko epona momonisi moko mpo na komekana na ****."
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 40,
+      "original": "Ekipi nyonso eponaka momonisi moko mpo na komekana na ****.",
+      "propuesta": "Ekipi moko na moko epona momonisi moko mpo na komekana na ****."
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 41,
+      "original": "Ekipi nyonso eponaka momonisi moko mpo na komekana na ****.",
+      "propuesta": "Ekipi moko na moko epona momonisi moko mpo na komekana na ****."
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 42,
+      "original": "Ekipi nyonso eponaka momonisi moko mpo na komekana na ****.",
+      "propuesta": "Ekipi moko na moko epona momonisi moko mpo na komekana na ****."
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 43,
+      "original": "Ekipi nyonso eponaka momonisi moko mpo na komekana na ****.",
+      "propuesta": "Ekipi moko na moko epona momonisi moko mpo na komekana na ****."
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 44,
+      "original": "Ekipi nyonso eponaka momonisi moko mpo na komekana na ****.",
+      "propuesta": "Ekipi moko na moko epona momonisi moko mpo na komekana na ****."
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 45,
+      "original": "Ekipi nyonso eponaka momonisi moko mpo na komekana na ****.",
+      "propuesta": "Ekipi moko na moko epona momonisi moko mpo na komekana na ****."
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 46,
+      "original": "Ekipi nyonso eponaka momonisi moko mpo na komekana na ****.",
+      "propuesta": "Ekipi moko na moko epona momonisi moko mpo na komekana na ****."
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 47,
+      "original": "Ekipi nyonso eponaka momonisi moko mpo na komekana na ****.",
+      "propuesta": "Ekipi moko na moko epona momonisi moko mpo na komekana na ****."
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 48,
+      "original": "Ekipi nyonso eponaka momonisi moko mpo na komekana na ****.",
+      "propuesta": "Ekipi moko na moko epona momonisi moko mpo na komekana na ****."
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 49,
+      "original": "Ekipi nyonso eponaka momonisi moko mpo na komekana na ****.",
+      "propuesta": "Ekipi moko na moko epona momonisi moko mpo na komekana na ****."
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 50,
+      "original": "Ekipi nyonso eponaka momonisi moko mpo na komekana na ****.",
+      "propuesta": "Ekipi moko na moko epona momonisi moko mpo na komekana na ****."
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 52,
+      "original": "Équipe nyonso epona représentant moko abima na chambre. Sima, équipe moko na moko ebomba biloko 3 na nzoto ya basani. Ba représentants, miso ekangami, basengeli koluka biloko ya équipe mosusu na miniti 2.",
+      "propuesta": "Ekipi moko na moko epona momonisi oyo akobima na chambre. Ntango babimi, ekipi moko na moko ebomba biloko misato na nzoto ya ndambo ya basani na yango. Bakanga bamomonisi miso na elamba. Baluka biloko nyonso ya ekipi mosusu liboso miniti mibale esila. Ekipi oyo ekuti biloko mingi koleka elongi."
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 53,
+      "original": "Équipe nyonso epona mosani oyo abendaka likaya mingi. Bango mibale bamela gorgée 1 lokola avertissement",
+      "propuesta": "Ekipi moko na moko epona mosani oyo abendaka likaya mingi koleka. Bango mibale bamela gorgée 1 lokola avertissement"
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 54,
+      "original": "Équipe nyonso epona mosani na ba cuisses ya makasi koleka. Basala duel ya squats secondes 20; oyo asali mingi alongi.",
+      "propuesta": "Ekipi moko na moko epona mosani oyo azali na mipende ya malamu koleka mpo amonisa yango. Bamomonisi yango mibale bamekana kofanda mpe kotelema mbala mingi. Oyo asali yango mbala mingi koleka na basegɔnde 20 alongi."
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 56,
+      "original": "Équipe nyonso epona représentant. Ba représentants batondisa ba verres, bamelana course mpe basala flip cup.",
+      "propuesta": "Ekipi moko na moko epona momonisi. Bamomonisi batondisa ba verres liboso ya compétition. Moto ya liboso kosilisa verre mpe kobalola verre na mopɛpɛ mpo ekita monoko na se na flip cup alongi."
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 61,
+      "original": "Équipe nini emelaki na suka? Emela lisusu",
+      "propuesta": "Ekipi nini emelaki na suka? Emela lisusu"
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 65,
+      "original": "Équipe oyo ezali na mosani oyo anniversaire na ye ezali pene koleka elongi.",
+      "propuesta": "Ekipi oyo ezali na mosani oyo anniversaire na ye ezali pene koleka elongi."
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 66,
+      "original": "Équipe oyo ezali na ba célibataires mingi esala toast mpo na bomoi malamu",
+      "propuesta": "Ekipi oyo ezali na ba célibataires mingi koleka etombola ba verres mpo na bomoi malamu"
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 69,
+      "original": "Équipe oyo ezali na ba verres oyo etondi mingi esilisa yango. Bokoki kosalisana na équipe",
+      "propuesta": "Ekipi oyo ezali na ba verres oyo etondi koleka esilisa yango. Bokoki kosalisana na ekipi"
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 71,
+      "original": "Équipe oyo ezali na piercings mingi elongi.",
+      "propuesta": "Ekipi oyo ezali na piercings mingi elongi."
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 73,
+      "original": "Équipe oyo ezali na basani mingi oyo bazali na application ya dating na téléphone esala toast mpe emela mpo na bolingo",
+      "propuesta": "Ekipi oyo ezali na basani mingi koleka oyo bazali na application ya koluka partenaire na téléphone etombola ba verres mpe emela mpo na bolingo"
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 75,
+      "original": "Ekipi oyo ezali na basani mingi koleka oyo batyá video na TikTok ebungisi manche.",
+      "propuesta": "Ekipi oyo ezali na basani mingi koleka oyo basilá kotya eloko moko na TikTok ebungisi manche."
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 77,
+      "original": "Soki équipe moko ezali na mosani oyo abandi mosala ya sika, basala toast mpo na ye mpe bamela. Félicitations!",
+      "propuesta": "Ekipi oyo ezali na mosani oyo abandi mosala ya sika etombola ba verres mpo na ye mpe emela. Longonya mpo na mosala ya sika!"
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 81,
+      "original": "Équipe oyo ezali na mosani na cash mingi koleka elongi.",
+      "propuesta": "Ekipi oyo ezali na mosani oyo azali na mbongo ya cash mingi koleka elongi."
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 82,
+      "original": "Équipe oyo ezali na jeans mingi elongola ba boutons mpe esala toast mpo na confort",
+      "propuesta": "Ekipi oyo ezali na basani mingi koleka oyo balati jeans bafungola ba boutons mpe batombola ba verres mpo na confort"
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 83,
+      "original": "Équipe ya liboso kokuta eloko ebandi na C, mosusu na M mpe mosusu na T elongi.",
+      "propuesta": "Ekipi ya liboso kokuta eloko ebandi na C, mosusu na M mpe mosusu na T elongi."
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 85,
+      "original": "Équipe oyo ezali na basani mingi oyo balandaka ex na bango na Instagram elongi.",
+      "propuesta": "Ekipi oyo ezali na basani mingi oyo balandaka ex na bango na Instagram elongi."
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 86,
+      "original": "Mosani oyo téléphone na ye ezali na GB mingi ya espace occupé atinda équipe na ye elongi.",
+      "propuesta": "Mosani oyo mémoire ya téléphone na ye etondi na ba gigas mingi koleka alongiseli ekipi na ye."
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 88,
+      "original": "Mosani ya équipe nyonso oyo azali na pointure ya sapato monene koleka amela",
+      "propuesta": "Mosani ya ekipi moko na moko oyo azali na pointure ya sapato monene koleka amela"
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 89,
+      "original": "Mosani ya liboso kosimba animal de compagnie ya ndako atinda équipe na ye elongi. Soki nyama ezali te, bosimba moto oyo azali kotanga.",
+      "propuesta": "Mosani ya liboso kosimba mpe kopangusa nyama ya ndako na loboko alongiseli ekipi na ye. Soki nyama ezali te, bosimba moto oyo azali kotanga."
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 90,
+      "original": "Mosani oyo akoki kosimba zolo na lolemo atinda équipe na ye elongi.",
+      "propuesta": "Mosani oyo akoki kosimba zolo na lolemo alongiseli ekipi na ye."
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 92,
+      "original": "Mosani oyo asalaki voyage molai koleka mpo na kokoma awa apesa ba gorgées 5 na basani ya équipe mosusu",
+      "propuesta": "Mosani oyo asalaki voyage molai koleka mpo na kokoma awa apesa ba gorgées 5 na basani ya ekipi mosusu"
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 93,
+      "original": "Mosani oyo asalaki sexe kala mingi te atinda équipe na ye elongi.",
+      "propuesta": "Mosani oyo asibaki kala mingi te alongiseli ekipi na ye."
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 95,
+      "original": "Équipe ya liboso kozwa selfie ya groupe oyo moto nyonso asali signe moko elongi.",
+      "propuesta": "Ekipi ya liboso kozwa selfie ya groupe oyo moto nyonso asali signe moko elongi."
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 96,
+      "original": "Équipe ya liboso kosala ete basani mibale na yango bapesana kiss na monoko elongi.",
+      "propuesta": "Ekipi ya liboso kosala ete basani mibale na yango bapesana lipwepwe na monoko elongi."
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 97,
+      "original": "Équipe ya liboso kosala ete basani nyonso bazala na suki mobulu mpenza elongi.",
+      "propuesta": "Ekipi ya liboso kosala ete basani nyonso bazala na suki mobulu mpenza elongi."
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 101,
+      "original": "Équipe oyo ezali na total ya ba animaux de compagnie mingi elongi.",
+      "propuesta": "Ekipi oyo ezali na total ya ba animaux de compagnie mingi elongi."
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 102,
+      "original": "Équipe oyo ezali na ba gauchers mingi elongi.",
+      "propuesta": "Ekipi oyo ezali na bato mingi koleka oyo basalelaka loboko ya gauche elongi."
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 103,
+      "original": "Équipe oyo ezali na ba briquets mingi elongi.",
+      "propuesta": "Ekipi oyo ezali na ba briquets mingi elongi."
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 104,
+      "original": "Équipe oyo basani na yango basalaka mitindo ya sports mingi elongi.",
+      "propuesta": "Ekipi oyo basani na yango basalaka mitindo ya sports mingi elongi."
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 105,
+      "original": "Équipe oyo eyembi 'Joyeux anniversaire' lent mpe dramatique koleka elongi.",
+      "propuesta": "Ekipi oyo eyembi 'Joyeux anniversaire' lent mpe dramatique koleka elongi."
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 106,
+      "original": "Équipe oyo etandi basani na ordre ya taille noki koleka elongi.",
+      "propuesta": "Ekipi oyo etandi basani na ordre ya taille noki koleka elongi."
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 107,
+      "original": "Équipe oyo ekoki kokoma na notes banzembo mingi ya rumba congolaise na secondes 30 elongi.",
+      "propuesta": "Ekipi oyo ekoki kokoma na notes banzembo mingi koleka ya Fally Ipupa na secondes 30 elongi."
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 108,
+      "original": "Équipe oyo ekoki kokoma na notes banzembo mingi oyo ezali na liloba 'komela' na minute 1 elongi.",
+      "propuesta": "Ekipi oyo ekoki kokoma na notes banzembo mingi oyo ezali na liloba 'komela' na miniti 1 elongi."
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 109,
+      "original": "Équipe oyo ekoki koyemba ba refrains mingi ya ba hits africains elongi.",
+      "propuesta": "Ekipi oyo ekoki koyemba elongo ba refrains mingi koleka ya ba hits africains elongi."
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 110,
+      "original": "Équipe oyo ekoki kotanga ba noms de famille ya basani ya équipe mosusu mingi elongi.",
+      "propuesta": "Ekipi oyo ekoki kotanga ba noms de famille ya basani ya ekipi mosusu mingi elongi."
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 111,
+      "original": "Equipe oyo ba membres na yango baza na ba montres na ba rings mingi na total nde elongi",
+      "propuesta": "Bosangisa motángo ya bamɔntɔ mpe bapɛtɛ ya basani ya ekipi moko na moko. Ekipi oyo ezali na motángo ya monene koleka elongi."
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 112,
+      "original": "Équipe oyo ezali na mosani na tenue ya ntalo mingi koleka elongi.",
+      "propuesta": "Ekipi oyo ezali na mosani oyo alati bilamba ya ntalo mingi koleka elongi."
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 113,
+      "original": "Équipe ya liboso kotandama na ordre alphabétique ya noms de famille elongi.",
+      "propuesta": "Ekipi ya liboso kotandama na molɔngɔ ya balɛtrɛ ya bankombo ya libota elongi."
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 114,
+      "original": "Tombola loboko soki osila kosakana Wombo Combo liboso ya lelo.",
+      "propuesta": "Tombolá lobɔkɔ soki osilá kosakana Wombo Combo liboso ya butu ya lelo. Ekipi oyo etomboli mabɔkɔ mingi koleka elongi."
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 115,
+      "original": "Basani oyo partenaire na bango azali na équipe moko na bango bamela",
+      "propuesta": "Basani oyo partenaire na bango azali na ekipi moko na bango bamela"
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 125,
+      "original": "Bino nyonso mela gorgée 1 mpe bosala câlin ya groupe mpo na kolakisa ete oyo esalemi na lisano etikali na lisano",
+      "propuesta": "Bino nyonso bomela gorgée 1 mpe boyambana mpo na kolakisa ete oyo esalemi na lisano etikali na lisano"
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 128,
+      "original": "Valar Drinkghulis: Bokabwana na ba équipes mibale mpe botelema face à face. Bosala course de relais ya kosilisa ba verres. Équipe ya liboso kosilisa elongi lisano",
+      "propuesta": "Valar Drinkghulis: Bokabwana na ba ekipi mibale mpe botelema miso na miso. Bosala course de relais ya kosilisa ba verres. Ekipi ya liboso kosilisa elongi lisano"
     }
   ],
   "siguiente": [
     "non_ios",
-    "equipos",
+    "beber",
     0
   ]
 }
