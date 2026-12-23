@@ -172,6 +172,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           299
         ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
+        ]
       ]
     },
     "non_ios": {
@@ -2143,11 +2149,67 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 209,
       "original": "화면",
       "propuesta": "스크린"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "impostorSimilares",
+      "indice": 27,
+      "original": "만",
+      "propuesta": "큰 만"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "impostorSimilares",
+      "indice": 75,
+      "original": "수납장",
+      "propuesta": "침대 옆 협탁"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "impostorSimilares",
+      "indice": 78,
+      "original": "조종기",
+      "propuesta": "게임 컨트롤러"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "impostorSimilares",
+      "indice": 122,
+      "original": "추모식",
+      "propuesta": "빈소"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "impostorSimilares",
+      "indice": 167,
+      "original": "오렌지주스",
+      "propuesta": "오렌지소다"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "impostorSimilares",
+      "indice": 263,
+      "original": "군함",
+      "propuesta": "대형 선박"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "impostorSimilares",
+      "indice": 268,
+      "original": "충무김밥",
+      "propuesta": "주먹밥"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "impostorSimilares",
+      "indice": 299,
+      "original": "스무디",
+      "propuesta": "밀크셰이크"
     }
   ],
   "siguiente": [
-    "ios",
-    "impostorSimilares",
+    "non_ios",
+    "rules",
     0
   ]
 }
