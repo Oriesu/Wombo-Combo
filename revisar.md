@@ -142,7 +142,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "verdades": [
         [
           0,
-          79
+          159
         ]
       ]
     },
@@ -1212,12 +1212,82 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 77,
       "original": "오르지에 참가해본 적 있어? 없다면 해보고 싶어?",
       "propuesta": "집단 섹스에 참가해 본 적 있어? 해 보고 싶어?"
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "verdades",
+      "indice": 80,
+      "original": "바람핀 적 있어? 누구와?",
+      "propuesta": "바람피운 적 있어? 누구와?"
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "verdades",
+      "indice": 88,
+      "original": "여기 누군가에 대한 몽정해본 적 있어?",
+      "propuesta": "여기 있는 누군가가 나오는 야한 꿈을 꾸다가 몽정한 적 있어?"
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "verdades",
+      "indice": 90,
+      "original": "자기소개할 때 자주 하는 거짓말 있어?",
+      "propuesta": "자신에 대해 자주 하는 거짓말이 있어?"
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "verdades",
+      "indice": 121,
+      "original": "부모 중 한 명이 바람피는 걸 목격하면?",
+      "propuesta": "부모 중 한 명이 바람피우는 걸 목격하면?"
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "verdades",
+      "indice": 122,
+      "original": "누군가 네 가장 큰 비밀을 폭로하겠다며 10만 위안을 요구하면?",
+      "propuesta": "누군가 네 가장 큰 비밀을 폭로하겠다며 7만 위안을 요구하면?"
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "verdades",
+      "indice": 124,
+      "original": "예전에 실수로 먼 친척과 잤다는 걸 알게 되면?",
+      "propuesta": "모르고 육촌과 잤다는 걸 나중에 알게 되면?"
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "verdades",
+      "indice": 126,
+      "original": "100명 앞에서 스트립쇼하면 5만 위안을 준다면 할래?",
+      "propuesta": "100명 앞에서 스트립쇼를 하면 3만 5천 위안을 준다는 제안을 받으면 어떻게 할래?"
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "verdades",
+      "indice": 141,
+      "original": "여기서 누가 제일 크고, 제일 작고, 제일 못생겼을 것 같아?",
+      "propuesta": "여기서 누가 자지가 제일 크고, 제일 작고, 제일 못생겼을 것 같아?"
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "verdades",
+      "indice": 144,
+      "original": "애인과 헤어지면 1,000만 위안을 준다면 헤어질래?",
+      "propuesta": "애인과 헤어지면 700만 위안을 준다면 헤어질래?"
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "verdades",
+      "indice": 159,
+      "original": "아이 이름을 세상 아무 이름으로 지어야 한다면?",
+      "propuesta": "아이 이름을 세계 어딘가의 지명으로 지어야 한다면 어떤 이름을 고를래?"
     }
   ],
   "siguiente": [
     "ios",
     "verdades",
-    80
+    160
   ]
 }
 <!-- AUDIT-END -->
