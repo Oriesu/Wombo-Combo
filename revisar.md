@@ -78,14 +78,77 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     "non_ios/game_data_es_ES.json": "6af8abfc2b418c6e98224d2965d9332f891def49"
   },
   "revisado": {
-    "ios": {},
+    "ios": {
+      "frikiQuestions": [
+        [
+          0,
+          21
+        ]
+      ],
+      "challenges123": [
+        [
+          0,
+          99
+        ]
+      ]
+    },
     "non_ios": {}
   },
-  "cambios": [],
+  "cambios": [
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "frikiQuestions",
+      "indice": 8,
+      "original": "Take turns naming famous SpongeBob SquarePants quotes",
+      "propuesta": "Take turns naming famous quotes from SpongeBob SquarePants"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "frikiQuestions",
+      "indice": 9,
+      "original": "Take turns naming rugby union players",
+      "propuesta": "Take turns naming Australian or New Zealand rugby union players"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "challenges123",
+      "indice": 0,
+      "original": "Remember the questions, sentences or challenges from the last 3 turns",
+      "propuesta": "Recall the questions, statements or challenges from the last 3 turns"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "challenges123",
+      "indice": 24,
+      "original": "Name 3 things you hated as a child but love now",
+      "propuesta": "Name 3 things that disgusted you as a child but you love now"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "challenges123",
+      "indice": 38,
+      "original": "Name 3 things you would give to someone you're flirting with",
+      "propuesta": "Name 3 things you would give someone you've hooked up with"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "challenges123",
+      "indice": 59,
+      "original": "Name 3 things you love getting wet",
+      "propuesta": "Name 3 things you love to get wet"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "challenges123",
+      "indice": 97,
+      "original": "Name 3 things a bartender might say while serving a beer",
+      "propuesta": "Name 3 typical pick-up lines a player would use"
+    }
+  ],
   "siguiente": [
     "ios",
-    "frikiQuestions",
-    0
+    "challenges123",
+    100
   ]
 }
 <!-- AUDIT-END -->
