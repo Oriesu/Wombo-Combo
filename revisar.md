@@ -118,6 +118,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           145
         ]
+      ],
+      "verdades": [
+        [
+          0,
+          109
+        ]
       ]
     },
     "non_ios": {}
@@ -1032,12 +1038,103 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 144,
       "original": "რა გირჩევნია: ყოველ გაღვიძებაზე არწყევდე თუ შარდის შეუკავებლობა გჭირდეს?",
       "propuesta": "რა გირჩევნია: ყოველ გაღვიძებაზე გული გერეოდეს და აღებინებდე თუ შარდის შეუკავებლობა გაწუხებდეს?"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "verdades",
+      "indice": 1,
+      "original": "რომელ მულტფილმის პერსონაჟთან გექნებოდა სექსი?",
+      "propuesta": "რომელი მულტფილმის პერსონაჟთან გექნებოდა სექსი?"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "verdades",
+      "indice": 4,
+      "original": "ვის სტალკავ ყველაზე ხშირად ინტერნეტში?",
+      "propuesta": "ვის უთვალთვალებ ყველაზე ხშირად ინტერნეტში?"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "verdades",
+      "indice": 8,
+      "original": "ოდესმე გქონია სამეული?",
+      "propuesta": "ოდესმე გქონია სექსი სამ ადამიანად?"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "verdades",
+      "indice": 9,
+      "original": "ოდესმე გქონია სველი სიზმარი? მოგვიყევი",
+      "propuesta": "ოდესმე გქონია ეროტიკული სიზმარი ორგაზმით? მოგვიყევი"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "verdades",
+      "indice": 24,
+      "original": "ყველანი მარათონს გარბიხართ: ვინ მივა პირველი, ვინ ამოიღებს ფილტვებს და ვინ ითაღლითებს?",
+      "propuesta": "ყველანი მარათონს გარბიხართ: ვინ მივა პირველი, ვინ დაიხრჩობა ხველებით და ვინ ითაღლითებს?"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "verdades",
+      "indice": 26,
+      "original": "ყველაზე უცნაური სად გქონია სექსი?",
+      "propuesta": "ყველაზე უცნაურ რომელ ადგილას გქონია სექსი?"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "verdades",
+      "indice": 29,
+      "original": "ყველაზე ცუდი სად გიმასტურბირია?",
+      "propuesta": "ყველაზე ცუდ რომელ ადგილას გიმასტურბირია?"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "verdades",
+      "indice": 54,
+      "original": "რამდენი ხანია, რაც ექსის სოციალური ქსელები არ შეგიმოწმებია?",
+      "propuesta": "რამდენი ხანია, რაც ყოფილი შეყვარებულის სოციალური ქსელები არ შეგიმოწმებია?"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "verdades",
+      "indice": 56,
+      "original": "მოყევი ამბავი, რომელიც შეიძლება მართალია, შეიძლება არა. სხვებმა უნდა გამოიცნონ.",
+      "propuesta": "მოყევი ამბავი, რომელიც შეიძლება გადაგხდა, შეიძლება არა. სხვა მოთამაშეებმა უნდა გამოიცნონ, მართალია თუ არა."
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "verdades",
+      "indice": 69,
+      "original": "აქ მყოფ ორ ადამიანთან სამეულს მოაწყობდი?",
+      "propuesta": "აქ მყოფ ორ ადამიანთან ერთად გექნებოდა სექსი?"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "verdades",
+      "indice": 85,
+      "original": "ოდესმე გქონია სექსი სიმამრის ან სიდედრის საწოლში?",
+      "propuesta": "ოდესმე გქონია სექსი პარტნიორის მშობლების საწოლში?"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "verdades",
+      "indice": 88,
+      "original": "ოდესმე გქონია სველი სიზმარი აქ მყოფზე?",
+      "propuesta": "ოდესმე გქონია ეროტიკული სიზმარი ორგაზმით აქ მყოფ ვინმეზე?"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "verdades",
+      "indice": 102,
+      "original": "რა არის ყველაზე გაბედული რამ, რაც ფართიზე გაგიკეთებია?",
+      "propuesta": "რა არის ყველაზე გაბედული რამ, რაც წვეულებაზე გაგიკეთებია?"
     }
   ],
   "siguiente": [
     "ios",
     "verdades",
-    0
+    110
   ]
 }
 <!-- AUDIT-END -->
