@@ -146,7 +146,44 @@ No quedan dudas específicas documentadas que requieran una entrada independient
         ]
       ]
     },
-    "non_ios": {}
+    "non_ios": {
+      "rules": [
+        [
+          0,
+          32
+        ]
+      ],
+      "frikiQuestions": [
+        [
+          0,
+          22
+        ]
+      ],
+      "challenges123": [
+        [
+          0,
+          413
+        ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          133
+        ]
+      ],
+      "preferencias": [
+        [
+          0,
+          154
+        ]
+      ],
+      "verdades": [
+        [
+          0,
+          182
+        ]
+      ]
+    }
   },
   "cambios": [
     {
@@ -3186,11 +3223,1250 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 299,
       "original": "Smoothie",
       "propuesta": "Milkshake"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "rules",
+      "indice": 1,
+      "original": "Nú skalt tú tøla. Blunka til ein spælara, tú sjálv/ur velur, og viðkomandi skal svara við eini tølandi replikku. Ger viðkomandi tað ikki, drekkur hann/hon 1 sop",
+      "propuesta": "Tú ert nú tann, sum altíð leggur eftir øðrum í bólkinum. Blunka til ein spælara, tá tú vilt, og viðkomandi skal rósa tær. Ger viðkomandi tað ikki, drekkur viðkomandi 1 sop"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "rules",
+      "indice": 3,
+      "original": "Tvær ferðir í spælinum kanst tú lata ein annan spælara drekka fyri teg. Eina ferð skalt tú drekka fyri ein annan. Endar spælið, áðrenn tú hevur gjørt tað, tømir tú glasið",
+      "propuesta": "Tvær ferðir í spælinum kanst tú lata ein annan spælara drekka fyri teg. Eina ferð skalt tú drekka fyri ein annan. Endar spælið, áðrenn tú hevur gjørt tað, tømir tú glasið í einum"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "rules",
+      "indice": 8,
+      "original": "Hinir spælararnir lata teg í so óbehagilig og irriterandi klæði sum gjørligt. Ver í teimum restina av spælinum",
+      "propuesta": "Hinir spælararnir lata teg í so óhøglig og pínlig klæði sum gjørligt. Ver í teimum restina av spælinum"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "rules",
+      "indice": 13,
+      "original": "Tú ert almenni fyllibyttan í bólkinum: hvørja ferð tað verður tín túrur, drekkur tú 1 sop og gevur 1 sop víðari",
+      "propuesta": "Tú ert útnevnd/ur til fyllibyttuna í bólkinum: hvørja ferð tað verður tín túrur, drekkur tú 1 sop og gevur 1 sop víðari"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "rules",
+      "indice": 19,
+      "original": "Eingin má røra fartelefonina, uttan fyri at spæla Wombo Combo ella gera eina avbjóðing. Tann fyrsti, sum ger tað, drekkur 3 sopar",
+      "propuesta": "Eingin má røra fartelefonina, uttan fyri at spæla Wombo Combo ella gera eina avbjóðing. Tann fyrsti, sum brýtur regluna, drekkur 3 sopar"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "rules",
+      "indice": 22,
+      "original": "Tú mást bara brúka aðra síðuna av kroppinum: dekka annað eygað og brúka ikki armin ella beinið somu megin, fyrr enn spælið er liðugt",
+      "propuesta": "Tú mást bara brúka aðra síðuna av kroppinum: fjala annað eygað og brúka hvørki armin ella beinið somu megin, fyrr enn spælið er liðugt"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "rules",
+      "indice": 23,
+      "original": "Eftir hvønn tørn velur hvør spælari ein annan, sum skal drekka 1 sop",
+      "propuesta": "Í teirri raðfylgju, tit spæla í, gevur hvør spælari einum øðrum spælara 1 sop, sum viðkomandi skal drekka"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "rules",
+      "indice": 30,
+      "original": "Øll skulu endurtaka síðsta orðið í hvørjum setningi. Setningi. 1 sopur fyri hvønn feil. Feil. Reglan steðgar, tá onkur tømir eitt heilt glas. Glas",
+      "propuesta": "Øll skulu endurtaka síðsta orðið í hvørjum setningi. Setningi. 1 sopur fyri hvønn feil. Feil. Reglan steðgar, tá onkur tømir eitt heilt glas í einum. Einum"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "rules",
+      "indice": 31,
+      "original": "Tú og spælarin beint yvir av tær gera báðar avbjóðingarnar.",
+      "propuesta": "Tú og spælarin beint yvir av tær skulu bæði gera báðar avbjóðingarnar."
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "frikiQuestions",
+      "indice": 4,
+      "original": "Skiftist um at nevna avleiðingar av at vera full/ur ella hava timburmenn",
+      "propuesta": "Skiftist um at nevna fylgjur av at vera full/ur ella hava timburmenn"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "frikiQuestions",
+      "indice": 5,
+      "original": "Skiftist um at nevna lýsingarslogans",
+      "propuesta": "Skiftist um at nevna slagorð í lýsingum"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "frikiQuestions",
+      "indice": 8,
+      "original": "Skiftist um at nevna kendar replikkir úr føroyskum sjónvarpsrøðum",
+      "propuesta": "Skiftist um at nevna kendar replikkir úr SpongeBob SquarePants"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "frikiQuestions",
+      "indice": 9,
+      "original": "Skiftist um at nevna spælarar á føroyska fótbóltslandsliðnum",
+      "propuesta": "Skiftist um at nevna kendar fótbóltsspælarar úr ymiskum londum"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "frikiQuestions",
+      "indice": 20,
+      "original": "Skiftist um at siga ymisk orð fyri at 'drekka'",
+      "propuesta": "Skiftist um at siga ymisk orð og orðafelli, ið merkja at drekka"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "frikiQuestions",
+      "indice": 22,
+      "original": "Skiftist um at nevna filmsbølmenni",
+      "propuesta": "Skiftist um at nevna illmenni úr filmum"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 8,
+      "original": "Nevn 3 skitnar sangir, sum øll duga tekstin til",
+      "propuesta": "Nevn 3 vánaligar sangir, sum øll duga tekstin til"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 16,
+      "original": "Nevn 3 eyðmýkjandi ting, sum kunnu henda tær alment",
+      "propuesta": "Nevn 3 eyðmýkjandi ting, sum kunnu henda tær á almennum stað"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 17,
+      "original": "Nevn 3 ting, sum eru meira fake enn ein iPhone-kapping á Instagram",
+      "propuesta": "Nevn 3 ting, sum eru meira følsk enn ein kapping um ein ókeypis iPhone á Instagram"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 18,
+      "original": "Nevn 3 smáting, sum kortini fáa teg at tapa kjálkan",
+      "propuesta": "Nevn 3 smáting, sum framvegis undra teg"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 24,
+      "original": "Nevn 3 ting, tú helt vóru ólekkur sum barn, men elskar nú",
+      "propuesta": "Nevn 3 ting, tær vammast við sum barn, men sum tú elskar nú"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 25,
+      "original": "Nevn 3 ting, tú sigur, tá tú fert niður á onkran, og tað luktar av fiski",
+      "propuesta": "Nevn 3 ting, tú sigur, tá tú gevur oralsex og tað luktar av fiski"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 26,
+      "original": "Nevn 3 ting, tú sigur, tá støddin skuffar",
+      "propuesta": "Nevn 3 ting, tú sigur, tá støddin ikki er sum væntað"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 32,
+      "original": "Nevn 3 ting, tú hevði gjørt eftir at hava tikið ov nógv Viagra, og deitið avlýsir",
+      "propuesta": "Nevn 3 ting, tú hevði gjørt, um tú hevði tikið ov nógv Viagra og tann, tú skuldi hitt, avlýsti"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 39,
+      "original": "Nevn 3 ting, tú ikki eigur at siga undir einum trekanti",
+      "propuesta": "Nevn 3 ting, tú ikki eigur at siga, tá trý hava sex saman"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 46,
+      "original": "Nevn 3 ting, sum kunnu henda í einum dark room á einum náttklubba",
+      "propuesta": "Nevn 3 ting, sum kunnu henda í einum myrkum rúmi á einum náttklubba"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 51,
+      "original": "Nevn 3 ting, sum kunnu ganga galið undir einum livestreami um seksuellar fantasiir",
+      "propuesta": "Nevn 3 ting, sum kunnu ganga galið í eini beinleiðis sending um seksuellar fantasiir"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 53,
+      "original": "Nevn 3 ting, tú kanst gera fyri at kompensera fyri ein mikropenis",
+      "propuesta": "Nevn 3 ting, tú kanst gera fyri at viga upp ímóti einum mikropenis"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 57,
+      "original": "Nevn 3 ting, sum bara eru til at vísa seg fram við á sosialum miðlum",
+      "propuesta": "Nevn 3 ting, sum fólk bara gera fyri at vísa seg fram"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 69,
+      "original": "Nevn 3 frágreiðingar, tú hevði givið, um onkur kom fram á teg meðan tú onanerar",
+      "propuesta": "Nevn 3 frágreiðingar, tú hevði givið, um onkur kom fram á teg, meðan tú onaneraði"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 73,
+      "original": "Nevn 3 mátar at fáa ókeypis alkohol til eina veitslu",
+      "propuesta": "Nevn 3 mátar at fáa ókeypis drykkir í eini veitslu"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 75,
+      "original": "Nevn 3 mátar at drála við onkran",
+      "propuesta": "Nevn 3 mátar at útseta at hitta onkran ferð eftir ferð"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 83,
+      "original": "Nevn 3 mátar at fake eitt óhapp",
+      "propuesta": "Nevn 3 mátar at látast hava verið fyri einum óhappi"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 84,
+      "original": "Nevn 3 mátar at fáa scoreið frá í gjár at fara heim frá tær",
+      "propuesta": "Nevn 3 mátar at fáa tann, tú vart saman við í gjárkvøldið, at fara heim"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 85,
+      "original": "Nevn 3 mátar at fara viral",
+      "propuesta": "Nevn 3 mátar at fáa nakað at breiða seg á netinum"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 87,
+      "original": "Nevn 3 mátar at spotta jomfrúnna í veitsluni",
+      "propuesta": "Nevn 3 mátar at finna tann í veitsluni, sum ongantíð hevur havt sex"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 92,
+      "original": "Nevn 3 mátar at kenna aftur ein reaktioneran persón",
+      "propuesta": "Nevn 3 mátar at kenna aftur ein persón úr ytsta høgravongi"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 93,
+      "original": "Nevn 3 mátar at kenna aftur ein fuckboy ella kvinnubedára.",
+      "propuesta": "Nevn 3 mátar at kenna aftur ein, ið altíð leggur eftir øðrum"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 95,
+      "original": "Nevn 3 mátar at merkja, at hon fór ordiliga langt inn",
+      "propuesta": "Nevn 3 mátar at merkja, at tað fór ordiliga langt inn"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 96,
+      "original": "Nevn 3 mátar at dekka eitt hol í framrútinum",
+      "propuesta": "Nevn 3 mátar at fjala eitt hol í framrútinum"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 97,
+      "original": "Nevn 3 replikkir hjá einum ágangandi scorekalli.",
+      "propuesta": "Nevn 3 vanligar replikkir hjá einum, ið altíð roynir at fáa fatur á einum øðrum"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 98,
+      "original": "Nevn 3 setningar, sum høvdu gjørt teg líka glaða/n sum at hoyra 'tað er upp á hús'",
+      "propuesta": "Nevn 3 setningar, sum høvdu gjørt teg líka glaða/n sum at hoyra 'tað er fyri húsins rokning'"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 99,
+      "original": "Nevn 3 setningar, sum rigga bæði til eina starvssamrøðu og eina framløgu av sexleikutoyi.",
+      "propuesta": "Nevn 3 setningar, sum rigga bæði til eina starvssamrøðu og eina veitslu, har sexleikur verða sýndar fram"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 110,
+      "original": "Nevn 3 fantastisk ting, tú hevur sæð",
+      "propuesta": "Nevn 3 ótrúlig ting, tú hevur sæð"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 112,
+      "original": "Nevn 3 deilig løtur á vesinum",
+      "propuesta": "Nevn 3 góðar løtur á vesinum"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 119,
+      "original": "Nevn 3 veruliga flóvisligar løtur, sum vit upplivdu sum børn.",
+      "propuesta": "Nevn 3 veruliga pínlig ting, sum vit gjørdu sum børn"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 120,
+      "original": "Nevn 3 grundir til at súgva upp á tín egna fingur",
+      "propuesta": "Nevn 3 grundir til at súgva tín egna fingur"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 121,
+      "original": "Nevn 3 grundir til at ganga runt á klubbanum og leita eftir onkrum at score",
+      "propuesta": "Nevn 3 grundir til at ganga runt á klubbanum og leita eftir onkrum at vera saman við"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 131,
+      "original": "Nevn 3 ting, tú kundi koyrt niður í rassasprunguna hjá einum handverkara",
+      "propuesta": "Nevn 3 ting, tú kundi koyrt niður í rassasprunguna hjá einum rørleggjara"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 136,
+      "original": "Nevn 3 persónar, sum áttu at farið til Turkalands at fáa hártransplantatión.",
+      "propuesta": "Nevn 3 persónar, sum veruliga hava brúk fyri hártransplantatión"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 140,
+      "original": "Nevn 3 yvirlivingaravbjóðingar, tú hevði vunnið",
+      "propuesta": "Nevn 3 avbjóðingar um at hóra undan, sum tú hevði vunnið"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 141,
+      "original": "Nevn 3 ting, sum eru líka niðurdeyð sum at skíta og varnast, at eingin vesipappír er eftir",
+      "propuesta": "Nevn 3 ting, sum eru líka ring sum at skíta og varnast, at einki vesipappír er eftir"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 146,
+      "original": "Nevn 3 grundir til at strika myndirnar við eksinum.",
+      "propuesta": "Nevn 3 grundir til ikki at strika myndir av tær og eksinum"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "Nevn 3 grundir til at skifta seksuella orientering.",
+      "propuesta": "Nevn 3 grundir til at fara á deit við onkrum av sama kyni sum tú"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 158,
+      "original": "Nevn 3 red flags, tá tú lærir onkran at kenna",
+      "propuesta": "Nevn 3 vandatekin, tá tú lærir onkran at kenna"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 164,
+      "original": "Nevn 3 støður, har glíðikrem er eitt must",
+      "propuesta": "Nevn 3 støður, har glíðikrem er neyðugt"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 168,
+      "original": "Nevn 3 testir, sum helst skulu vera negativar",
+      "propuesta": "Nevn 3 kanningar, sum helst skulu geva negativt úrslit"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 185,
+      "original": "Gev 3 argument fyri, at Maria moy kanska ikki var heilt so puritansk kortini.",
+      "propuesta": "Gev 3 grundir fyri, at Maria moy kanska ikki var so ósek kortini"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 186,
+      "original": "Gev 3 ráð um, hvussu ein fær báðar pungarnar í munnin samstundis",
+      "propuesta": "Gev 3 ráð um, hvussu ein fær bæði eistuni í munnin samstundis"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 190,
+      "original": "Nevn 3 løtur, har tú dámar at verða togað/ur í hárið",
+      "propuesta": "Nevn 3 løtur, har tær dámar at verða togað/ur í hárið"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 195,
+      "original": "Gev 3 grundir til at lata onnur hyggja at tær hava sex",
+      "propuesta": "Gev 3 grundir til at lata onnur hyggja at, meðan tit hava sex"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 208,
+      "original": "Gev 3 grundir til at deita eksin hjá vini tínum",
+      "propuesta": "Gev 3 grundir til at hitta eksin hjá vini tínum"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 215,
+      "original": "Gev 3 grundir til at vera nudistur",
+      "propuesta": "Gev 3 grundir til at ganga nakin á almennum stað"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 225,
+      "original": "Gev 3 grundir til at hava sex bæði við pápan og sonin, men ikki Heilaga Andanum",
+      "propuesta": "Gev 3 grundir til at hava sex bæði við faðirin og sonin (men ikki heilaga andan)"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 228,
+      "original": "Gev 3 erligar grundir til at fara í fitness",
+      "propuesta": "Gev 3 veruligar grundir til at fara í venjingarmiðstøð"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 234,
+      "original": "Nevn 3 ting, sum eru meira verulig enn bróstini, tú sært í einum realityprogrammi.",
+      "propuesta": "Nevn 3 ting, sum eru meira verulig enn følsku bróstini í einum datingprogrammi"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 236,
+      "original": "Nevn 3 ting, sum vara styttri enn eitt kendisbrúdleyp",
+      "propuesta": "Nevn 3 ting, sum vara styttri enn eitt hjúnalag millum kend fólk"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 239,
+      "original": "Nevn 3 ting, tú ert pissalánaligur til",
+      "propuesta": "Nevn 3 ting, tú ert elendig/ur til"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 271,
+      "original": "Nevn 3 stereotypisk nøvn á einum kiksaðum smart-i-en-fart-persóni.",
+      "propuesta": "Nevn 3 nøvn, ið ljóða sum nøvn á fólki, sum altíð eru í veitslu"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 277,
+      "original": "Nevn 3 størv, tú hevur fetisj fyri",
+      "propuesta": "Nevn 3 størv, sum fáa teg at fantasera"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 281,
+      "original": "Nevn 3 grundir til ikki at vísa makan fyri vinunum",
+      "propuesta": "Nevn 3 grundir til ikki at kynna makan fyri vinunum"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 289,
+      "original": "Nevn 3 mátar at snýta til eina roynd",
+      "propuesta": "Nevn 3 mátar at snýta í skúlanum"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 308,
+      "original": "Nevn 3 ting, sum hendu, tí tú noktaði at viðurkenna, at tú ikki visti, hvussu ein gjørdi",
+      "propuesta": "Nevn 3 ting, sum hendu, tí tú noktaði at viðurkenna, at tú ikki visti, hvussu tað skuldi gerast"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 312,
+      "original": "Nevn 3 ting, sum eru meira awkward enn tøgn í eini lyftu",
+      "propuesta": "Nevn 3 ting, sum eru meira pínlig enn tøgn í eini lyftu"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 319,
+      "original": "Nevn 3 støð, har tú kanst fáa hana váta.",
+      "propuesta": "Nevn 3 støð, har tú kanst fáa kukkin vátan"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 321,
+      "original": "Nevn 3 støð, har onkur kann binda teg fastan",
+      "propuesta": "Nevn 3 støð, har onkur kann binda teg fasta/n"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 329,
+      "original": "Nevn teir 3 spælararnar, sum eru mest desperat eftir sex",
+      "propuesta": "Nevn teir 3 spælararnar, sum hava mest brúk fyri sex nú"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 331,
+      "original": "Nevn 3 vinir, tú longu hevur sæð ella hevði sæð naknar.",
+      "propuesta": "Nevn 3 vinir, tú longu hevur sæð naknar ella vilt síggja naknar"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 338,
+      "original": "Nevn 3 ting, pengar ikki kunnu erstatta",
+      "propuesta": "Nevn 3 ting, sum pengar ikki kunnu koma í staðin fyri"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 344,
+      "original": "Nevn 3 ting, tú hevði gjørt, um tú varð hitt kynið",
+      "propuesta": "Nevn 3 ting, tú hevði gjørt, um tú vart av hinum kyninum"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 356,
+      "original": "Nevn 3 seksutar búnar.",
+      "propuesta": "Nevn 3 seksuellar búnar"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 371,
+      "original": "Nevn 3 grundir til, at tú hevði fingið Covid-19.",
+      "propuesta": "Nevn 3 grundir til, at tú hevði verið til reiðar at fingið COVID-19"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 378,
+      "original": "Nevn 3 sendingar á kommersiellum sjónvarpi, sum ikki eru trash-tv.",
+      "propuesta": "Nevn 3 realitysendingar, sum tú heldur ikki eru rusk-sjónvarp"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 384,
+      "original": "Nevn 3 grundir til at siga nei til ein trekant",
+      "propuesta": "Nevn 3 grundir til at siga nei til sex við tveimum øðrum"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 391,
+      "original": "Nevn 3 danskar kongar.",
+      "propuesta": "Nevn 3 kongar ella drotningar úr ymiskum londum"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 409,
+      "original": "Nevn tínar 3 størstu óttir",
+      "propuesta": "Nevn 3 ting, tú ert mest bangin fyri"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "challenges123",
+      "indice": 412,
+      "original": "Hvørji 3 ting hevði tú bjargað úr heiminum, um eldur var í?",
+      "propuesta": "Hvørji 3 ting hevði tú bjargað úr húsunum, um eldur kom í?"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 3,
+      "original": "Hvønn hevði tú hildið uttanfyri, um bólkurin ætlaði at gera eitt rán?",
+      "propuesta": "Hvønn hevði tú helst ikki tikið við í eitt hugsað rán?"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 4,
+      "original": "Hvønn hevði tú ongantíð litið á við barninum hjá tær?",
+      "propuesta": "Hvønn hevði tú minst av øllum litið á at ansa barni tínum?"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 5,
+      "original": "Hvør spælar mest influencer á sosialum miðlum?",
+      "propuesta": "Hvør vísir seg mest fram á sosialum miðlum?"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 6,
+      "original": "Hvør er mest sannlíkur at verða mest full/ur í kvøld?",
+      "propuesta": "Hvør er mest sannlíkur at verða dýrandi full/ur í kvøld?"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 23,
+      "original": "Hvør er mest sannlíkur framvegis at vera lekkur sum 70 ára gamal/gomul?",
+      "propuesta": "Hvør er mest sannlíkur at vera tann lekkrasti sum 70 ára gamal/gomul?"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 24,
+      "original": "Hvør er mest besett/ur av likes á sosialum miðlum?",
+      "propuesta": "Hvør gongur mest upp í, hvussu nógv dáma myndirnar á sosialum miðlum?"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 29,
+      "original": "Hvør er mest sannlíkur at hava passa betri inn í 80'unum?",
+      "propuesta": "Hvør hevði helst trivist betur í 80-unum?"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 44,
+      "original": "Hvør er mest sannlíkur at gera seg til láturs, tá viðkomandi roynir at score? Um viðkomandi scorer í kvøld, fær hann/hon revanche",
+      "propuesta": "Hvør er mest sannlíkur at gera seg til láturs, tá viðkomandi roynir at fáa fatur á einum øðrum? Um viðkomandi fær hepni í kvøld, fær hann/hon ein møguleika afturat."
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 74,
+      "original": "Hvør er mest sannlíkur altíð at vera við upp á ein túr í býin?",
+      "propuesta": "Hvør er mest sannlíkur altíð at siga ja til allar ætlanir?"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 86,
+      "original": "Hvør er mest sannlíkur at avdúka eitt loyndarmál?",
+      "propuesta": "Hvør er mest sannlíkur at avdúka eitt loyndarmál av óvart?"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 93,
+      "original": "Hvør er mest sannlíkur at gerast skallaður?",
+      "propuesta": "Hvør er mest sannlíkur at gerast skallað/ur?"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 109,
+      "original": "Hvør er mest sannlíkur at vera ein loyniligur pervertur?",
+      "propuesta": "Hvør er mest sannlíkur í loyndum at ganga sjúkliga nógv upp í øllum?"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 110,
+      "original": "Hvør er mest sannlíkur at yvirliva Squid Game?",
+      "propuesta": "Hvør er mest sannlíkur at koma livandi úr Squid Game?"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 122,
+      "original": "Hvør er mest sannlíkur at hava trupulleikar við seksuellari dysfunktión?",
+      "propuesta": "Hvør er mest sannlíkur at hava trupulleikar í songini?"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 125,
+      "original": "Hvør er mest sannlíkur at enda við eini óætlaðari viðgongu?",
+      "propuesta": "Hvør er mest sannlíkur at verða upp á vegin óætlað ella gera onkran annan við barn óætlað?"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 127,
+      "original": "Hvør er mest sannlíkur at gera tað liðugt fyrst?",
+      "propuesta": "Hvør er mest sannlíkur fyrst at gera tað liðugt við makan?"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "preferencias",
+      "indice": 3,
+      "original": "Taka eitt skot úr hárutu nalvuni hjá onkrum ella snáva við einum uttan tenn?",
+      "propuesta": "Taka eitt shot úr eini hárutari nalva ella kyssa við tunguni ein, sum ongar tenn hevur?"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "preferencias",
+      "indice": 12,
+      "original": "Av óvart like'a eina gamla mynd av eksinum ella senda eina nakinmynd í arbeiðsbólkin hjá tær?",
+      "propuesta": "Av óvart dáma eina gamla mynd av eksinum ella senda eina nakinmynd í WhatsApp-bólkin hjá starvsfeløgunum?"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "preferencias",
+      "indice": 18,
+      "original": "Finna út av, at foreldrini hjá tær hava orgiur við meira enn tíggju fólkum hvørt vikuskifti, ella at tey fáast við sadomasokismu?",
+      "propuesta": "Finna út av, at foreldrini hjá tær hava orgiur við meira enn tíggju fólkum hvørt vikuskifti, ella at tey fáast við BDSM?"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "preferencias",
+      "indice": 19,
+      "original": "Fáa eitt toppstarv gjøgnum sambond, verða stinkandi rík/ur og hatað/ur av øllum, ella arbeiða teg í hel við at bjarga børnum í Afrika fyri næstan ongar pengar og uttan viðurkenning?",
+      "propuesta": "Fáa eitt væl lønt starv bara vegna sambond og verða hatað/ur av øllum, ella arbeiða teg í hel við at bjarga børnum fyri næstan ongar pengar og uttan viðurkenning?"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "preferencias",
+      "indice": 20,
+      "original": "Í eini zombie-apokalipsu: bara kunna drepa zombiar við at sleikja teir í oyrað ella sleppa undan álopi, so leingi tú gevur teimum handjob?",
+      "propuesta": "Í einum heimi við zombium: bara kunna drepa zombiar við at sleikja teir í oyrað ella sleppa undan álopi, so leingi tú runkar teir?"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "preferencias",
+      "indice": 24,
+      "original": "Vinna 50.000 evrur ella lata besta vin tín vinna 1 millión evrur?",
+      "propuesta": "Vinna 350.000 krónur ella lata besta vin tín vinna 7 milliónir krónur?"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "preferencias",
+      "indice": 28,
+      "original": "Taka allar endaligu miðnámsroyndirnar umaftur ella byrja lockdown undir pandemiinum umaftur frá fyrsta degi?",
+      "propuesta": "Taka allar endaligu miðnámsroyndirnar umaftur ella byrja afturlatingina undir farsóttini umaftur frá fyrsta degi?"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "preferencias",
+      "indice": 37,
+      "original": "Pissa gjøgnum munnin ella eta gjøgnum rassinum?",
+      "propuesta": "Pissa gjøgnum munnin ella eta gjøgnum rassin?"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "preferencias",
+      "indice": 56,
+      "original": "Stíga á eina nál omaná einum fjalli av crack ella vera eina viku í einum forlatnum bygningi fullum av fremmandum?",
+      "propuesta": "Stíga á eina sproytu á einum rúgvi av crack ella vera eina viku í einum tómum bygningi, sum fólk hava tikið sær bústað í?"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "preferencias",
+      "indice": 57,
+      "original": "Vilt tú heldur sova átta tímar uppá tíggju minuttir, men vakna og rópa \"Eg eri ein breyðristari!\" non-stop næstu tríati minuttirnar, ella ongantíð hava brúk fyri at sova, men skula liggja still sum ein mannequin í tveir tímar hvønn dag?",
+      "propuesta": "Sova átta tímar upp á tíggju minuttir, men vakna og rópa 'Eg eri ein breyðristari!' uttan steðg í 30 minuttir, ella ongantíð hava tørv á svøvni, men noyðast at standa púra still/ur sum ein sýnisdukka í tveir tímar hvønn dag?"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "preferencias",
+      "indice": 58,
+      "original": "At kunna gerast ósjónligur, tá tú vilt, men klæðini eru framvegis sjónlig, ella at kunna ganga ígjøgnum veggir, men ljóða alarm, tá tú gert tað?",
+      "propuesta": "Kunna gerast ósjónlig/ur, tá tú vilt, men klæðini síggjast framvegis, ella kunna ganga ígjøgnum veggir, men seta eina ávaring í gongd hvørja ferð?"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "preferencias",
+      "indice": 59,
+      "original": "At kunna fara aftur í tíðina fimm minuttir eina ferð um dagin, men hava eina hønu at elta teg næstu 24 tímarnar, ella at kunna steðga tíðini fimm minuttir um dagin, men vera eftir heilt berur av hári at gera tað?",
+      "propuesta": "Kunna skrúva tíðina fimm minuttir aftur eina ferð um dagin, men verða elt/ur av eini hønu næstu 24 tímarnar, ella steðga tíðini fimm minuttir um dagin, men missa alt hárið á kroppinum hvørja ferð?"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "preferencias",
+      "indice": 60,
+      "original": "At kunna flúgva, men bert við ferðini hjá einum persóni, sum gongur, ella at kunna teleportera, men altíð síggjast ílatin sum ein høna?",
+      "propuesta": "Kunna flúgva, men bara so skjótt sum ein gongur, ella kunna flyta teg í einum eygnabragdi allastaðni, men altíð koma fram ílatin sum ein høna?"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "preferencias",
+      "indice": 61,
+      "original": "At hvørja ferð tú kemur inn í eitt kamar spælir sirkustónleikur ella at hvørja ferð tú fert úr, klappa øll til staðar av lætta?",
+      "propuesta": "Fáa sirkustónleik at spæla hvørja ferð tú kemur inn í eitt rúm, ella fáa øll at klappa av lætta hvørja ferð tú fert út?"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "preferencias",
+      "indice": 62,
+      "original": "At hvørja ferð tú nýsir detta buksurnar niður ella at hvørja ferð tú geispar rópar tú sum ein geit?",
+      "propuesta": "At buksurnar detta niður hvørja ferð tú nýsur, ella at tú rópar sum ein geit hvørja ferð tú geispar?"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "preferencias",
+      "indice": 63,
+      "original": "Fáa ein lúsing av persóninum nærmast tær hvørja ferð landsliðið skorar ella liva í einum heimi, har Messi varð føddur franskur og Frakland vann HM 2022?",
+      "propuesta": "Fáa ein harðan lúsing av persóninum nærmast tær hvørja ferð landsliðið skorar, ella liva í einum heimi, har Messi varð føddur í Fraklandi og Frakland vann HM 2022?"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "preferencias",
+      "indice": 64,
+      "original": "Lata makan fáa avrit av hvørjum boði, tú sendir, ella lata ein hamster avgera hvønn morgun, um dagurin verður góður ella skitin?",
+      "propuesta": "Lata makan fáa avrit av øllum WhatsApp-boðum, tú sendir, ella lata ein hamster avgera hvønn dag, um hann verður góður ella skitin?"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "preferencias",
+      "indice": 66,
+      "original": "Fylgja stjóranum á vesið hvørja einastu ferð ella skifta blæu á stjóranum eftir sumobrest?",
+      "propuesta": "Fylgja stjóranum á vesið og práta við viðkomandi hvørja ferð, ella hava til arbeiðis at skifta blæur á sumoglímumonnum eftir dystin?"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "preferencias",
+      "indice": 68,
+      "original": "Fáa ein víðgongdan trúarpolitikkara sum næsta løgmann ella at landsliðið ongantíð sleppur til HM aftur?",
+      "propuesta": "Fáa ein víðgongdan átrúnaðarligan persón sum næsta leiðara í landinum ella at fótbóltslandsliðið ongantíð sleppur til HM?"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "preferencias",
+      "indice": 72,
+      "original": "Fáa alt kærleikslívið sýnt fram á Louvre ella noyðast at sova í einum ruskbili í ein mánað?",
+      "propuesta": "Fáa alt kærleikslívið sýnt fram í einum stórum listasavni ella noyðast at sova í einum ruskbili í ein mánað?"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "preferencias",
+      "indice": 73,
+      "original": "Altíð velja seinastu køina ella bana ella altíð finna vesið upptikið, tá tú veruliga hevur brúk fyri tí?",
+      "propuesta": "Altíð velja seinastu bíðirøðina ella koyribreytina, ella altíð finna vesið upptikið, tá tú hevur brúk fyri tí?"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "preferencias",
+      "indice": 78,
+      "original": "At øll tey smáu børnini peika á teg og byrja at gráta ella at øll tey eldru mistaka teg fyri onkran, sum skyldar teimum pengar?",
+      "propuesta": "At øll smá børn peika á teg og gráta, ella at øll gomul fólk halda, at tú ert ein, sum skyldar teimum pengar?"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "preferencias",
+      "indice": 80,
+      "original": "Lata øll í kontaktlistanum hjá tær fáa eina fráboðan hvørja ferð tú skítur ella hvørja ferð tú hevur sex?",
+      "propuesta": "Lata øll í WhatsApp-kontaktlistanum hjá tær fáa fráboðan hvørja ferð tú skítur ella hvørja ferð tú hevur sex?"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "preferencias",
+      "indice": 82,
+      "original": "Hava eina mammu, sum skrivar erotiskar søgur við tær sum høvuðspersóni, ella svigerforeldur, sum hava eitt nakinmálning av tær í stovuni?",
+      "propuesta": "Hava eina mammu, sum skrivar erotiskar søgur við tær sum høvuðspersóni, ella verforeldur, sum hava eitt nakinmálverk av tær í matarstovuni?"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "preferencias",
+      "indice": 84,
+      "original": "Lata besta vin tín hava trekant við makanum og einum av foreldrunum ella lata vin tín snýta teg í fyritøkuni, tit stovnaðu saman, og gera teg konkurs?",
+      "propuesta": "Lata besta vin tín hava sex við makanum og einum av foreldrunum í senn ella lata vin tín snýta teg í fyritøkuni, tit stovnaðu saman, og gera teg konkurs?"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "preferencias",
+      "indice": 88,
+      "original": "Verða farin frá av makanum fyri ein av sama kyni ella øðrum kyni?",
+      "propuesta": "At makin fer frá tær til ein av sama kyni sum makin ella ein av øðrum kyni?"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "preferencias",
+      "indice": 95,
+      "original": "Hava eitt svigerforeldur, sum hatar teg av øllum hjarta, ella eitt, sum er ekstremt dragið at tær og ger tað pinligt týðiligt?",
+      "propuesta": "Hava eitt verforeldur, sum hatar teg av øllum hjarta, ella eitt, sum er sera hugtikið av tær og greitt vísir tað?"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "preferencias",
+      "indice": 105,
+      "original": "Vera trælur hjá einum fittum millióningi ella kjæreste við einum risastórum rassholi?",
+      "propuesta": "Vera trælur hjá einum fittum millióningi ella maki hjá einum ordiligum rassholi?"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "preferencias",
+      "indice": 115,
+      "original": "Vera eydnurík/ur heimleysur í einum stat í miðvestur-USA, har Demokratarnir ráða, ella vera Hitler tvey ár áðrenn sjálvmorðið?",
+      "propuesta": "Vera ein eydnurík/ur heimleysur í einum stórbýi ella vera Hitler tvey ár áðrenn sjálvmorðið?"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "preferencias",
+      "indice": 121,
+      "original": "Bara sleppa at pissa liggjandi ella noyðast at fylla skjøl út og brúka ein tíma hjá einum notari hvørja ferð tú skalt hava sex?",
+      "propuesta": "Bara sleppa at pissa liggjandi ella noyðast at fylla eitt oyðublað út og brúka ein tíma á eini almennari skrivstovu hvørja ferð tú vilt hava sex?"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "preferencias",
+      "indice": 129,
+      "original": "Sova hvørja nátt við einum mýggi, sum surrrar við oyrað, ella hoyra 'Baby Shark' í bakgrundini hvørja ferð onkur tosar við teg?",
+      "propuesta": "Sova hvørja nátt við einum mýggi, sum surrar við oyrað, ella hoyra 'Baby Shark' hvørja ferð onkur tosar við teg?"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "preferencias",
+      "indice": 130,
+      "original": "At skula samskifta einans gjøgnum uppfunnin orðtøk ella at fáa allar tínar samrøður at enda við einum absurdum morali?",
+      "propuesta": "Bara kunna samskifta við uppfunninum orðtøkum ella noyðast at enda allar samrøður við einum løgnum lærdómi?"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "preferencias",
+      "indice": 132,
+      "original": "At skula sova við einum kodda, sum altíð er heitur ella brúsa við einum brúsuhøvdi, sum háðar teg, meðan tú sápar upp?",
+      "propuesta": "Noyðast at sova við einum kodda, sum altíð er heitur, ella fara í brúsubað við einum brúsuhøvdi, sum háðar teg, meðan tú sápar teg inn?"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "preferencias",
+      "indice": 134,
+      "original": "Altíð noyðast at tosa gjøgnum eina honddukku ella hava eina silikondukku sum einasta sexpartnara?",
+      "propuesta": "Altíð tosa gjøgnum eina honddukku ella hava eina silikondukku sum einasta maka?"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "preferencias",
+      "indice": 135,
+      "original": "Skal vera í dinosaurbúna til hvørja starvssamrøðu ella møta upp til hvørt brúdleyp ílatin sum klovnur?",
+      "propuesta": "Vera í dinosaurbúna til hvørja starvssamrøðu ella møta upp til hvørt brúdleyp ílatin sum klovnur?"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "preferencias",
+      "indice": 136,
+      "original": "Hava eina risastóra bjallu, sum fer runt um teg sum mánin, ella noyðast at taka húslyklarnar úr anusinum á einum hesti hvørja ferð tú skalt út?",
+      "propuesta": "Hava eina humlu, sum ferðast runt um teg sum mánin, ella noyðast at taka húslyklarnar úr anusinum á einum hesti hvørja ferð tú skalt út?"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "preferencias",
+      "indice": 144,
+      "original": "Hava barnarødd alt lívið ella rødd sum ein gamal maður alt lívið?",
+      "propuesta": "Hava barnarødd restina av lívinum ella rødd sum eitt gamalt fólk restina av lívinum?"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "preferencias",
+      "indice": 153,
+      "original": "Spýggja hvørja ferð tú vaknar ella vera inkontinent/ur?",
+      "propuesta": "Spýggja hvørja ferð tú vaknar ella ikki kunna halda upp á land ella skarn?"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "verdades",
+      "indice": 4,
+      "original": "Hvønn stalkar tú vanliga?",
+      "propuesta": "Hvønn njósnast tú vanliga eftir á netinum?"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "verdades",
+      "indice": 8,
+      "original": "Hevur tú nakrantíð havt ein trekant? Um ikki, drekk; kanska hjálpir tað tær at fáa ein",
+      "propuesta": "Hevur tú nakrantíð havt sex við tveimum øðrum í senn? Um ikki, drekk; kanska hjálpir tað tær at royna tað"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "verdades",
+      "indice": 9,
+      "original": "Hevur tú nakrantíð havt ein erotiskan dreym? Fortel",
+      "propuesta": "Hevur tú nakrantíð fingið útloysing í einum erotiskum dreymi? Fortel!"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "verdades",
+      "indice": 11,
+      "original": "Hevur tú nakrantíð havt nakað koyrandi við fleiri persónum sama kvøld?",
+      "propuesta": "Hevur tú nakrantíð mussað fleiri fólk sama kvøld?"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "verdades",
+      "indice": 18,
+      "original": "Hvussu nógvum persónum hevur tú havt nakað koyrandi við?",
+      "propuesta": "Hvussu nógv fólk hevur tú mussað?"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "verdades",
+      "indice": 25,
+      "original": "Trýrt tú upp á andar?",
+      "propuesta": "Trýrt tú upp á spøkilsi?"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "verdades",
+      "indice": 31,
+      "original": "Hvat er tað býttasta, tú gjørdi sum barn? Er tað ikki serliga imponerandi, drekk 1 sop!",
+      "propuesta": "Hvat er tað ringasta, tú gjørdi sum barn? Er tað ikki so galið, drekk!"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "verdades",
+      "indice": 33,
+      "original": "Hvat er tín yndisdrykkur?",
+      "propuesta": "Hvat er tín yndisblandaði drykkur?"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "verdades",
+      "indice": 41,
+      "original": "Hvønn ringan vana hevði tú helst ikki viljað viðurkent?",
+      "propuesta": "Hvat dámar tær í loyndum, men skammast við at viðurkenna?"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "verdades",
+      "indice": 42,
+      "original": "Hvat er mest awkward staðið, tú hevur verið noydd/ur at skíta?",
+      "propuesta": "Hvat er mest óhøgliga staðið, tú hevur verið noydd/ur at skíta?"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "verdades",
+      "indice": 43,
+      "original": "Hvat er mest awkward staðið, tú hevur havt sex?",
+      "propuesta": "Hvat er mest óhøgliga staðið, tú hevur havt sex?"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "verdades",
+      "indice": 52,
+      "original": "Hvussu nógvar drinks krevjast, áðrenn tú snávar við ----?",
+      "propuesta": "Hvussu nógv skalt tú drekka, áðrenn tú kyssir ---- við tunguni?"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "verdades",
+      "indice": 57,
+      "original": "Fortel eina søgu, sum er hend tær... ella kanska ikki. Hini skulu gita, um hon er sonn ella fake. Gita tey rætt, drekkur tú!",
+      "propuesta": "Fortel eina søgu, sum er hend tær... ella kanska ikki. Hini skulu gita, um hon er sonn ella uppspunnin. Gita tey rætt, drekkur tú!"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "verdades",
+      "indice": 70,
+      "original": "Hevði tú havt ein trekant við tveimum persónum, sum eru her?",
+      "propuesta": "Hevði tú havt sex við tveimum persónum her í senn?"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "verdades",
+      "indice": 74,
+      "original": "Hevur tú nakrantíð keypt eitt sexleikutoy? Hvat?",
+      "propuesta": "Hevur tú nakrantíð keypt eitt sexleikutól? Hvat?"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "verdades",
+      "indice": 79,
+      "original": "Hevur tú nakrantíð deitað onkran, tú møtti online?",
+      "propuesta": "Hevur tú nakrantíð verið á deiti við onkrum, tú møtti á netinum?"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "verdades",
+      "indice": 86,
+      "original": "Hevur tú nakrantíð havt sex í songini hjá svigerforeldrunum?",
+      "propuesta": "Hevur tú nakrantíð havt sex í songini hjá verforeldrunum?"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "verdades",
+      "indice": 89,
+      "original": "Hevur tú nakrantíð havt ein erotiskan dreym um onkran, sum er her?",
+      "propuesta": "Hevur tú nakrantíð fingið útloysing í einum dreymi um onkran her?"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "verdades",
+      "indice": 108,
+      "original": "Hvat er tað mest flóvisliga, vit kundu funnið í søguskránni hjá tær?",
+      "propuesta": "Hvat er tað mest pínliga, vit kundu funnið í leitarsøguni hjá tær?"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "verdades",
+      "indice": 117,
+      "original": "Hvat hevði tú gjørt, um tú fann ein vibrator á náttborðinum hjá mammu tíni?",
+      "propuesta": "Hvat hevði tú gjørt, um tú fann ein vibrator í náttborðinum hjá mammu tíni?"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "verdades",
+      "indice": 120,
+      "original": "Hvat hevði tú gjørt, um tú lá í songini um náttina og hoyrdi onkran bróta inn heima hjá tær?",
+      "propuesta": "Hvat hevði tú gjørt, um tú lá í songini um náttina og hoyrdi onkran stjala ting heima hjá tær?"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "verdades",
+      "indice": 122,
+      "original": "Hvat hevði tú gjørt, um makin hjá beiggja ella systur royndi at score teg?",
+      "propuesta": "Hvat hevði tú gjørt, um makin hjá beiggja ella systur tíni royndi at leggja eftir tær?"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "verdades",
+      "indice": 124,
+      "original": "Hvat hevði tú gjørt, um onkur hótti við at avdúka størsta loyndarmálið hjá tær, um tú ikki goldi 10.000 evrur?",
+      "propuesta": "Hvat hevði tú gjørt, um onkur hótti við at avdúka størsta loyndarmálið hjá tær, um tú ikki goldi 75.000 krónur?"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "verdades",
+      "indice": 126,
+      "original": "Hvat hevði tú gjørt, um tú varnaðist, at tú uttan at vita tað hevði havt sex við einum fjarskyldum systkinabarni?",
+      "propuesta": "Hvat hevði tú gjørt, um tú varnaðist, at tú uttan at vita tað hevði havt sex við einum trímenningi?"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "verdades",
+      "indice": 128,
+      "original": "Hvat hevði tú gjørt, um tú fekk bjóðað 5.000 evrur fyri at strippa framman fyri 100 fólkum?",
+      "propuesta": "Hvat hevði tú gjørt, um tú fekst bjóðað 37.500 krónur fyri at strippa framman fyri 100 fólkum?"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "verdades",
+      "indice": 131,
+      "original": "Hvat hevði tú gjørt, um tú vart hjá svigerforeldrunum fyrstu ferð og tættaði vesið?",
+      "propuesta": "Hvat hevði tú gjørt, um tú vart hjá verforeldrunum fyrstu ferð og tættaði vesið?"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "verdades",
+      "indice": 132,
+      "original": "Hvønn spælara hevði tú helst sett á mute eina løtu?",
+      "propuesta": "Hvønn spælara hevði tú helst fingið at tiga eina løtu?"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "verdades",
+      "indice": 136,
+      "original": "Hvat heldur tú um trekantar?",
+      "propuesta": "Hvat heldur tú um, at trý hava sex saman?"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "verdades",
+      "indice": 137,
+      "original": "Hvat heldur tú, at ---- heldur vildi: enda hvønn setning við einum skeldsorði ella ropa eftir hvønn setning? Gitar tú skeivt, drekkur tú",
+      "propuesta": "Hvat heldur tú, at ---- heldur vildi: enda hvønn setning við einum skeldsorði ella ropa mitt í hvørjum setningi? Gitar tú skeivt, drekkur tú"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "verdades",
+      "indice": 138,
+      "original": "Verða handtikin fyri nakað, tú ikki hevur gjørt, ella lata vin tín verða handtiknan fyri nakað, tú hevur gjørt?",
+      "propuesta": "Enda í fongsli fyri nakað, tú ikki hevur gjørt, ella lata vin tín enda í fongsli fyri nakað, tú hevur gjørt?"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "verdades",
+      "indice": 145,
+      "original": "Hvønn heldur tú doyr fyrst, og hvussu?",
+      "propuesta": "Hvør heldur tú doyr fyrst, og hvussu?"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "verdades",
+      "indice": 146,
+      "original": "Hevði tú gjørt tað liðugt við makan fyri eina millión dollarar?",
+      "propuesta": "Hevði tú gjørt tað liðugt við makan fyri 7,5 milliónir krónur?"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "verdades",
+      "indice": 163,
+      "original": "Um tú fekk 1 krónu fyri hvønn persón, tú hevur havt nakað koyrandi við, hvat hevði tú so ráð at keypa beint nú?",
+      "propuesta": "Um tú fekst 7,5 krónur fyri hvønn persón, tú hevur mussað, hvat hevði tú so ráð at keypa beint nú?"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "verdades",
+      "indice": 165,
+      "original": "Hevði tú etið ein kakkulakk fyri 300 evrur? Fyri hvussu nógv?",
+      "propuesta": "Hevði tú etið ein kakkulakk fyri 2.250 krónur? Fyri hvussu nógv?"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "verdades",
+      "indice": 166,
+      "original": "Dámar tær at fáa hana upp í rass?",
+      "propuesta": "Dámar tær at fáa analsex?"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "verdades",
+      "indice": 176,
+      "original": "Hevði tú tatoverað andlitið hjá ---- fyri 50.000 evrur?",
+      "propuesta": "Hevði tú tatoverað andlitið hjá ---- á teg sjálva/n fyri 375.000 krónur?"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "verdades",
+      "indice": 177,
+      "original": "Hevði tú svølgt sáð frá einum fremmandum fyri 500 evrur? Fyri hvussu nógv?",
+      "propuesta": "Hevði tú svølgt sáð frá einum fremmandum fyri 3.750 krónur? Fyri hvussu nógv?"
     }
   ],
   "siguiente": [
     "non_ios",
-    "rules",
+    "retos",
     0
   ]
 }
