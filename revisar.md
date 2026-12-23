@@ -124,7 +124,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          333
+          413
         ]
       ]
     },
@@ -641,12 +641,194 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 333,
       "original": "ನಿನ್ನ ಸ್ತನಗಳುಗೆ 3 ಅಡ್ಡಹೆಸರುಗಳು ಹೇಳು",
       "propuesta": "ನಿನ್ನ ಸ್ತನಗಳಿಗೆ 3 ಅಡ್ಡಹೆಸರುಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 337,
+      "original": "ರಿಯಾಲಿಟಿ ಶೋಗಳುನಿಂದ ಕಲಿಯಬಹುದಾದ 3 ವಿಷಯಗಳನ್ನು ಹೇಳು",
+      "propuesta": "ರಿಯಾಲಿಟಿ ಶೋಗಳಿಂದ ಕಲಿಯಬಹುದಾದ 3 ವಿಷಯಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 338,
+      "original": "ಹಣ ರಿಪ್ಲೇಸ್ ಮಾಡಲಾಗದ 3 ವಿಷಯಗಳನ್ನು ಹೇಳು",
+      "propuesta": "ಹಣದಿಂದ ಬದಲಾಯಿಸಲಾಗದ 3 ವಿಷಯಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 345,
+      "original": "ಪೋಷಕರನ್ನು ಹುಚ್ಚರನ್ನಾಗಿಸಿದ ನಿನ್ನ 3 ಕೆಲಸಗಳನ್ನು ಹೇಳು",
+      "propuesta": "ಪೋಷಕರಿಗೆ ಕೋಪ ತರಿಸಿದ ನಿನ್ನ 3 ಕೆಲಸಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 348,
+      "original": "ಕ್ಲಾಸ್ಲ್ಲೂ ಸೆಕ್ಸ್ ಮಾಡುವಾಗಲೂ ಹೇಳಬಹುದಾದ 3 ಮಾತುಗಳನ್ನು ಹೇಳು",
+      "propuesta": "ಕ್ಲಾಸ್‌ನಲ್ಲೂ ಸೆಕ್ಸ್ ಮಾಡುವಾಗಲೂ ಹೇಳಬಹುದಾದ 3 ಮಾತುಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 354,
+      "original": "ಟಾಕ್ಸಿಕ್ ಸಂಬಂಧನ 3 ಲಕ್ಷಣಗಳು ಹೇಳು",
+      "propuesta": "ನಿನ್ನದು ಟಾಕ್ಸಿಕ್ ಸಂಬಂಧ ಎಂದು ಅನಿಸುವ 3 ಲಕ್ಷಣಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 356,
+      "original": "3 ಲೈಂಗಿಕ ಕಲ್ಪನೆಗಳು ಹೇಳು",
+      "propuesta": "3 ಸೆಕ್ಸಿ ಕಾಸ್ಟ್ಯೂಮ್‌ಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 357,
+      "original": "ಲೈಂಗಿಕ ಅರ್ಥ ಇರುವ 3 ಇಮೋಜಿಗಳು ಹೇಳು",
+      "propuesta": "ಲೈಂಗಿಕ ಅರ್ಥವಿರುವ 3 ಇಮೋಜಿಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 358,
+      "original": "ನಿನ್ನ ಅಜ್ಜಿ/ಅಜ್ಜ ಅರ್ಥಮಾಡಿಕೊಳ್ಳದ 3 ಅಭಿವ್ಯಕ್ತಿಗಳು ಹೇಳು",
+      "propuesta": "ನಿನ್ನ ಅಜ್ಜಿ ಅರ್ಥಮಾಡಿಕೊಳ್ಳದ 3 ಮಾತುಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 359,
+      "original": "ಬಾಟಲಿ ಆರಂಭದ ಮಾತು ಇಲ್ಲದೆ ಬಿಯರ್ ತೆಗೆಯುವ 3 ವಿಧಾನಗಳನ್ನು ಹೇಳು",
+      "propuesta": "ಓಪನರ್ ಇಲ್ಲದೆ ಬಿಯರ್ ಬಾಟಲಿ ತೆಗೆಯುವ 3 ವಿಧಾನಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 365,
+      "original": "ಶಿಕ್ಷಕ ಹೇಳುವ 3 ಟಿಪಿಕಲ್ ಲೈನ್‌ಗಳು ಹೇಳು",
+      "propuesta": "ಟೀಚರ್ ಯಾವಾಗಲೂ ಹೇಳುವ 3 ಮಾತುಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 366,
+      "original": "ಪೋರ್ನ್ನಲ್ಲಿ ಕೇಳಿಬರುವ 3 ಟಿಪಿಕಲ್ ಲೈನ್‌ಗಳು ಹೇಳು",
+      "propuesta": "ಪೋರ್ನ್‌ನಲ್ಲಿ ಆಗಾಗ ಕೇಳಿಬರುವ 3 ಮಾತುಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 371,
+      "original": "ಲಿಂಗದಷ್ಟು ಸೈಸ್ ಇರುವ 3 ವಸ್ತುಗಳನ್ನು ಹೇಳು",
+      "propuesta": "ನಿನಗೆ ಕೋವಿಡ್-19 ಬರಲು 3 ಕಾರಣಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 372,
+      "original": "ಲಿಂಗದಷ್ಟು ಸೈಸ್ ಇರುವ ಇನ್ನೂ 3 ವಸ್ತುಗಳನ್ನು ಹೇಳು",
+      "propuesta": "ಲಿಂಗದಷ್ಟು ಸೈಸ್ ಇರುವ 3 ವಸ್ತುಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 373,
+      "original": "ನಿನ್ನ ಲಿಂಗದ ಸೈಸ್ ಅನ್ನು ಹೆಚ್ಚಾಗಿ ಹೇಳುವ 3 ವಿಧಾನಗಳನ್ನು ಹೇಳು",
+      "propuesta": "ಲಿಂಗದ ಸರಾಸರಿ ಗಾತ್ರ ವಿಶ್ವದ ಸರಾಸರಿಗಿಂತ ಹೆಚ್ಚಿರುವ 3 ದೇಶಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 377,
+      "original": "ಪೋರ್ನ್ನಲ್ಲಿ ಆಗಾಗ ಕಾಣಿಸುವ 3 ವೃತ್ತಿಗಳು ಹೇಳು",
+      "propuesta": "ಪೋರ್ನ್ ಸಿನಿಮಾಗಳಲ್ಲಿ ಆಗಾಗ ಕಾಣಿಸುವ 3 ವೃತ್ತಿಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 386,
+      "original": "ಜನನಾಂಗಗಳು ಮೇಲೆ Caesar ಸಾಸ್ ಹಚ್ಚಲು 3 ಕಾರಣಗಳನ್ನು ಹೇಳು",
+      "propuesta": "ಲಿಂಗದ ಮೇಲೆ Caesar ಸಾಸ್ ಹಚ್ಚಲು 3 ಕಾರಣಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 390,
+      "original": "ಸೆಕ್ಸ್ ನಂತರ ಎದುರಿನವರು ಅವರಿಗೆ ಕ್ಲಮೈಡಿಯಾ ಇದೆ ಎಂದರೆ ಕೊಡಬಹುದಾದ 3 ರಿಯಾಕ್ಷನ್‌ಗಳು ಹೇಳು",
+      "propuesta": "ಸೆಕ್ಸ್ ನಂತರ ಎದುರಿನವರು ತಮಗೆ ಕ್ಲಮೈಡಿಯಾ ಇದೆ ಎಂದರೆ ಕೊಡಬಹುದಾದ 3 ರಿಯಾಕ್ಷನ್‌ಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 392,
+      "original": "ಅವನ ಲಿಂಗ ಚಿಕ್ಕದು ಎಂಬ 3 ಲಕ್ಷಣಗಳು ಹೇಳು",
+      "propuesta": "ಅವನ ಲಿಂಗ ಚಿಕ್ಕದು ಎಂಬ 3 ಲಕ್ಷಣಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 393,
+      "original": "ಅವನ ಲಿಂಗ ತುಂಬಾ ದೊಡ್ಡದು ಎಂಬ 3 ಲಕ್ಷಣಗಳು ಹೇಳು",
+      "propuesta": "ಅವನ ಲಿಂಗ ತುಂಬಾ ದೊಡ್ಡದು ಎಂಬ 3 ಲಕ್ಷಣಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 398,
+      "original": "ಓದಿದರೂ ರಿಪ್ಲೈ ಮಾಡದ 3 ತರದ ಮೆಸೇಜ್‌ಗಳು ಹೇಳು",
+      "propuesta": "ಓದಿದರೂ ರಿಪ್ಲೈ ಮಾಡದ 3 ತರಹದ ಮೆಸೇಜ್‌ಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 403,
+      "original": "ಪೋರ್ನ್‌ನ 3 ಅತ್ಯಂತ ವಿಚಿತ್ರ ವರ್ಗಗಳು ಹೇಳು",
+      "propuesta": "ಪೋರ್ನ್‌ನ 3 ಅತ್ಯಂತ ವಿಚಿತ್ರ ಕ್ಯಾಟಗರಿಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 404,
+      "original": "ದೇಹದ ನೀನು ಕಡಿಮೆ ತೊಳೆಯುವ 3 ಭಾಗಗಳನ್ನು ಹೇಳು",
+      "propuesta": "ನಿನ್ನ ದೇಹದಲ್ಲಿ ನೀನು ಅತಿ ಕಡಿಮೆ ತೊಳೆಯುವ 3 ಭಾಗಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 406,
+      "original": "ಬಾಲ್ಯದ 3 ಬೆಸ್ಟ್ ಟಿವಿ ಶೋಗಳು ಅಥವಾ ಕಾರ್ಟೂನ್‌ಗಳು ಹೇಳು",
+      "propuesta": "ಬಾಲ್ಯದ 3 ಬೆಸ್ಟ್ ಟಿವಿ ಶೋ ಅಥವಾ ಕಾರ್ಟೂನ್‌ಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 407,
+      "original": "ನಿನಗೆ ಸಿಕ್ಕಿರುವ 3 ಅತ್ಯಂತ ಕೆಟ್ಟ ಉಡುಗೊರೆಗಳು ಹೇಳು",
+      "propuesta": "ನಿನಗೆ ಸಿಕ್ಕಿರುವ 3 ಅತ್ಯಂತ ಕೆಟ್ಟ ಉಡುಗೊರೆಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 408,
+      "original": "ಅತ್ಯಂತ ಕೆಟ್ಟ 3 ರಾಶಿಚಕ್ರ ಲಕ್ಷಣಗಳು ಹೇಳು",
+      "propuesta": "ಅತ್ಯಂತ ಕೆಟ್ಟ 3 ರಾಶಿಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 410,
+      "original": "ನಿನ್ನ ನೋಟನಲ್ಲಿ ನಿನಗೆ ಇಷ್ಟವಾದ 3 ವಿಷಯಗಳನ್ನು ಹೇಳು",
+      "propuesta": "ನಿನ್ನ ದೇಹದಲ್ಲಿ ನಿನಗೆ ಇಷ್ಟವಾದ 3 ಭಾಗಗಳನ್ನು ಹೇಳು"
     }
   ],
   "siguiente": [
     "ios",
-    "challenges123",
-    334
+    "quienMasProbableFrases",
+    0
   ]
 }
 <!-- AUDIT-END -->
