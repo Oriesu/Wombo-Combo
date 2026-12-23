@@ -154,6 +154,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           133
         ]
+      ],
+      "preferencias": [
+        [
+          0,
+          49
+        ]
       ]
     },
     "non_ios": {}
@@ -1173,12 +1179,89 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 132,
       "original": "Kas greičiausiai žiūri daugiausia pornografijos?",
       "propuesta": "Kas greičiausiai žiūri daugiausia porno?"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 0,
+      "original": "3 žiemas praustumeisi tik šaltu dušu ar būtum atstumtas kitų 3 žmonių, kuriuos įsimylėsi?",
+      "propuesta": "3 žiemas praustumeisi tik šaltu vandeniu ar būtum atstumtas kitų 3 žmonių, kuriuos įsimylėsi?"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 18,
+      "original": "Neįmuštum lemiamo baudinio pasaulio čempionato finale ar dirbtum pasakodamas mažiems vaikams, kad Kalėdų Senelio nėra?",
+      "propuesta": "Neįmuštum lemiamo baudinio pasaulio čempionato finale ar dirbtum pasakodamas mažiems vaikams, kad Kalėdų Senelis iš tiesų yra jų tėvai?"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 19,
+      "original": "Turėtum sekso kada nori ir su kuo nori ar galėtum kada nori nusipirkti ką tik nori?",
+      "propuesta": "Galėtum dulkintis kada nori ir su kuo nori ar galėtum kada nori nusipirkti ką tik nori?"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 20,
+      "original": "Laimėtum 50 000 € ar tavo geriausias draugas laimėtų 1 milijoną €?",
+      "propuesta": "Laimėtum 45 000 € ar tavo geriausias draugas laimėtų 900 000 €?"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 22,
+      "original": "Kaskart per orgazmą sušuktum „Waka Waka“ ar patirtum orgazmą kaskart suskambus Shakirai?",
+      "propuesta": "Kaskart baigdamas sušuktum „Waka Waka“ ar baigtum kaskart suskambus Shakiros dainai?"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 31,
+      "original": "Kautumeisi su 50 jaučių čihuahua dydžio ar su viena čihuahua jaučio dydžio?",
+      "propuesta": "Kautumeisi su 50 čihuahua dydžio jaučių ar vienu jaučio dydžio čihuahua?"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 33,
+      "original": "Šlapintumeisi per burną ar valgytum per užpakalį?",
+      "propuesta": "Myžtum per burną ar valgytum per šikną?"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 34,
+      "original": "Išsišlapintum vynuogę ar išsituštintum ananasą?",
+      "propuesta": "Išmyžtum vynuogę ar iššiktum ananasą?"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 35,
+      "original": "Apsišlapintum kaskart juokdamasis ar apsikakotum kaskart išsigandęs?",
+      "propuesta": "Apsimyžtum kaskart juokdamasis ar apsišiktum kaskart išsigandęs?"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 37,
+      "original": "Mirtum dar iki pirmojo sekso ar pirmą kartą pasimylėtum dieną prieš mirtį ir suprastum, kiek daug praleidai?",
+      "propuesta": "Mirtum dar nepatyręs sekso ar pirmą kartą pasidulkintum dieną prieš mirtį ir suprastum, kad iššvaistei savo gyvenimą?"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 40,
+      "original": "Gyvybei palaikyti tau reikia baterijos: rinktumeisi 4 valandų bateriją ar neribotą bateriją, bet gyventum tik iki 50-ies?",
+      "propuesta": "Gyvybei palaikyti tau reikia baterijos: rinktumeisi bateriją, kurios užtenka 4 valandoms, ar neišsenkančią bateriją, bet gyventum tik iki 50-ies?"
     }
   ],
   "siguiente": [
     "ios",
     "preferencias",
-    0
+    50
   ]
 }
 <!-- AUDIT-END -->
