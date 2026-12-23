@@ -113,6 +113,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           145
         ]
+      ],
+      "verdades": [
+        [
+          0,
+          89
+        ]
       ]
     },
     "non_ios": {}
@@ -1286,12 +1292,124 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 144,
       "original": "Vomi chak fwa ou leve oswa soufri enkontinans?",
       "propuesta": "Vomi chak fwa ou leve oswa pa ka kontwole lè w pipi?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "verdades",
+      "indice": 4,
+      "original": "Kiyès ou konn stalk sou entènèt?",
+      "propuesta": "Pwofil kiyès ou konn fouye sou entènèt an kachèt?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "verdades",
+      "indice": 5,
+      "original": "Èske ou janm poze tèt ou kesyon sou seksyalite w?",
+      "propuesta": "Èske ou janm gen dout sou oryantasyon seksyèl ou?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "verdades",
+      "indice": 6,
+      "original": "Èske ou janm voye foto toutouni de tèt ou?",
+      "propuesta": "Èske ou janm voye foto tèt ou toutouni?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "verdades",
+      "indice": 8,
+      "original": "Èske ou janm fè sèks a twa?",
+      "propuesta": "Èske ou janm fè sèks an twa?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "verdades",
+      "indice": 9,
+      "original": "Èske ou janm fè yon rèv mouye? Rakonte l",
+      "propuesta": "Èske ou janm fè yon rèv erotik? Rakonte l"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "verdades",
+      "indice": 11,
+      "original": "Èske ou janm fè bagay ak plizyè moun nan menm lannuit?",
+      "propuesta": "Èske ou janm bo plizyè moun nan menm lannuit?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "verdades",
+      "indice": 18,
+      "original": "Ak konbyen moun ou deja fè bagay?",
+      "propuesta": "Konbyen moun ou deja bo ak pasyon?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "verdades",
+      "indice": 24,
+      "original": "Nou tout ap kouri yon maraton: kiyès ki rive an premye, kiyès ki prèske touse poumon li, epi kiyès ki triche?",
+      "propuesta": "Nou tout ap kouri yon maraton: kiyès ki rive an premye, kiyès ki prèske pèdi souf li, epi kiyès ki triche?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "verdades",
+      "indice": 27,
+      "original": "Ki plis fwa ou te masturbe nan yon jounen?",
+      "propuesta": "Konbyen fwa maksimòm ou janm mastibe nan yon sèl jounen?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "verdades",
+      "indice": 30,
+      "original": "Ki videyo porno ki pi dwòl ou janm gade?",
+      "propuesta": "Ki videyo pònografi ki pi dwòl ou janm gade?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "verdades",
+      "indice": 49,
+      "original": "Ki dènye fwa ou te masturbe?",
+      "propuesta": "Kilè dènye fwa ou te mastibe?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "verdades",
+      "indice": 51,
+      "original": "Konbyen gòje ou ta bezwen anvan ou bo ---- ak lang?",
+      "propuesta": "Konbyen vè alkòl ou ta bezwen bwè anvan ou bo ---- ak lang?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "verdades",
+      "indice": 59,
+      "original": "Ki jwè ou ta gade nan yon videyo XXX?",
+      "propuesta": "Ki jwè ou ta renmen wè nan yon videyo pònografi?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "verdades",
+      "indice": 69,
+      "original": "Èske ou ta fè sèks a twa ak de moun ki la a?",
+      "propuesta": "Èske ou ta fè sèks an twa ak de moun ki la a?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "verdades",
+      "indice": 85,
+      "original": "Èske ou janm fè sèks nan kabann bèlparan w?",
+      "propuesta": "Èske ou janm fè sèks nan kabann paran mennaj ou?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "verdades",
+      "indice": 88,
+      "original": "Èske ou janm fè yon rèv mouye sou yon moun ki la a?",
+      "propuesta": "Èske ou janm fè yon rèv erotik sou yon moun ki la a?"
     }
   ],
   "siguiente": [
     "ios",
     "verdades",
-    0
+    90
   ]
 }
 <!-- AUDIT-END -->
