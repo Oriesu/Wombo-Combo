@@ -88,7 +88,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          199
+          299
         ]
       ]
     },
@@ -374,12 +374,138 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 199,
       "original": "Πες 3 λόγους να μην ανεβάσεις φωτογραφία με τον/τη σύντροφό σου.",
       "propuesta": "Πες 3 λόγους να μην ανεβάζεις φωτογραφίες με τον ή τη σύντροφό σου στα κοινωνικά δίκτυα."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "challenges123",
+      "indice": 202,
+      "original": "Πες 3 δικαιολογίες ή εξηγήσεις για αποτυχημένη στύση.",
+      "propuesta": "Πες 3 λόγους να συγχωρήσεις ή να δικαιολογήσεις ένα αποτυχημένο σήκωμα."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "challenges123",
+      "indice": 213,
+      "original": "Πες 3 λόγους να κρυφτείς στην τουαλέτα ενός πλοίου.",
+      "propuesta": "Πες 3 λόγους να κρυφτείς στην τουαλέτα του Προαστιακού."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "challenges123",
+      "indice": 216,
+      "original": "Πες 3 λόγους να πάρεις σπίτι τον/την μπάρμαν.",
+      "propuesta": "Πες 3 λόγους να πάρεις στο σπίτι σου κάποιον ή κάποια που σε σέρβιρε."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "challenges123",
+      "indice": 221,
+      "original": "Πες 3 λόγους να μπεις με τον/τη σύντροφό σου σε reality.",
+      "propuesta": "Πες 3 λόγους να μπεις σε ριάλιτι με τον ή τη σύντροφό σου."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "challenges123",
+      "indice": 222,
+      "original": "Πες 3 λόγους να μπεις single σε reality.",
+      "propuesta": "Πες 3 λόγους να παρουσιαστείς ως ελεύθερος ή ελεύθερη σε ριάλιτι."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "challenges123",
+      "indice": 225,
+      "original": "Πες 3 λόγους να κοιμηθείς και με τον πατέρα και με τον γιο, αλλά όχι με το Άγιο Πνεύμα.",
+      "propuesta": "Πες 3 λόγους να πηδηχτείς και με τον πατέρα και με τον γιο (αλλά όχι με το Άγιο Πνεύμα)."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "challenges123",
+      "indice": 227,
+      "original": "Πες 3 αντιδράσεις αν ο/η σύντροφός σου σου κάνει δώρο strap-on.",
+      "propuesta": "Πες 3 αντιδράσεις αν ο ή η σύντροφός σου σού κάνει δώρο έναν δονητή ή ψεύτικο πέος με ζώνη."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "challenges123",
+      "indice": 230,
+      "original": "Πες 3 apps που είναι απαραίτητα για έναν single.",
+      "propuesta": "Πες 3 εφαρμογές που είναι απαραίτητες όταν δεν έχεις σχέση."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "challenges123",
+      "indice": 234,
+      "original": "Πες 3 πράγματα πιο αληθινά από τα στήθη που βλέπεις στα reality.",
+      "propuesta": "Πες 3 πράγματα πιο αληθινά από τα στήθη που βλέπεις στα ριάλιτι γνωριμιών."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "challenges123",
+      "indice": 237,
+      "original": "Πες 3 πράγματα που θα ήθελες να γράφει με χρυσά γράμματα η ταφόπλακά σου.",
+      "propuesta": "Πες 3 πράγματα που θα γράφονται με χρυσά γράμματα στον τάφο σου."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "challenges123",
+      "indice": 255,
+      "original": "Πες 3 μέρες του χρόνου που αποκλείεται να έκανες ντους.",
+      "propuesta": "Πες 3 μέρες του χρόνου που ξέρεις ότι δεν θα κάνεις ντους."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "challenges123",
+      "indice": 256,
+      "original": "Πες 3 δικαιολογίες αν σε πιάσουν στο λεωφορείο χωρίς εισιτήριο.",
+      "propuesta": "Πες 3 δικαιολογίες που θα χρησιμοποιούσες αν σε έπιαναν στο τρένο χωρίς εισιτήριο."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "challenges123",
+      "indice": 266,
+      "original": "Πες 3 τρόπους να δείξεις στον/στην καλύτερό/ή σου φίλο/η ότι θα έκανες σεξ μαζί του/της.",
+      "propuesta": "Πες 3 τρόπους να δείξεις στον κολλητό ή την κολλητή σου ότι θέλεις να κάνετε σεξ."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "challenges123",
+      "indice": 278,
+      "original": "Πες 3 λόγους να φας το νύχι του ποδιού κάποιου.",
+      "propuesta": "Πες 3 λόγους να φας τα νύχια των ποδιών κάποιου."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "challenges123",
+      "indice": 280,
+      "original": "Πες 3 λόγους να μη βάλεις τον/τη σύντροφό σου και τα παιδιά σου για φόντο.",
+      "propuesta": "Πες 3 λόγους να μη βάλεις τον ή τη σύντροφό σου και τα παιδιά σου ως φόντο στο κινητό."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "challenges123",
+      "indice": 285,
+      "original": "Πες 3 σημάδια ότι το άτομο που μιλάς θέλει να κοιμηθεί μαζί σου.",
+      "propuesta": "Πες 3 σημάδια ότι το άτομο με το οποίο μιλάς θέλει να κάνει σεξ μαζί σου."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "challenges123",
+      "indice": 293,
+      "original": "Πες ή δείξε 3 στάσεις που θα ήθελες να δοκιμάσεις.",
+      "propuesta": "Πες ή μιμήσου 3 στάσεις του σεξ που θα ήθελες να δοκιμάσεις."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "challenges123",
+      "indice": 297,
+      "original": "Φαντάσου 3 πράγματα που μπορείς ακόμα να κάνεις στα 70.",
+      "propuesta": "Φαντάσου 3 πράγματα που θα μπορείς να κάνεις στα 70 σου."
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    200
+    300
   ]
 }
 <!-- AUDIT-END -->
