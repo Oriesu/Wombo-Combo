@@ -150,26 +150,5 @@ No quedan dudas específicas documentadas que requieran una entrada independient
 
 ## Bloque activo de auditoría
 <!-- AUDIT-START -->
-{
-  "archivo": "game_data_ms_MY_SG_BN.json",
-  "base": "3b01bbfe10d8d41c955f8746a24e3d59c1790e1a",
-  "blobs": {
-    "ios/game_data_ms_MY_SG_BN.json": "fd1c19768a2a21888969a086a7eb20f0a6e60478",
-    "ios/game_data_es_ES.json": "59b6522e478f749c901a185f8d4273f6ec9a7d83",
-    "ios/game_data_en_world.json": "a9780386ab3008332f2f17dcdad957b80a311204",
-    "non_ios/game_data_ms_MY_SG_BN.json": "1de07d0d2d607bff66fa772afaebfeea239cabd8",
-    "non_ios/game_data_es_ES.json": "753fb3522df5815761c127a0180a432e18a55575",
-    "non_ios/game_data_en_world.json": "442c4bc6e33d4b8663bbd7d4340e2fd42db11428"
-  },
-  "revisado": {
-    "ios": {},
-    "non_ios": {}
-  },
-  "cambios": [],
-  "siguiente": [
-    "ios",
-    "frikiQuestions",
-    0
-  ]
-}
+{"archivo":"game_data_ms_MY_SG_BN.json","base":"3b01bbfe10d8d41c955f8746a24e3d59c1790e1a","blobs":{"ios/game_data_ms_MY_SG_BN.json":"fd1c19768a2a21888969a086a7eb20f0a6e60478","ios/game_data_es_ES.json":"59b6522e478f749c901a185f8d4273f6ec9a7d83","ios/game_data_en_world.json":"a9780386ab3008332f2f17dcdad957b80a311204","non_ios/game_data_ms_MY_SG_BN.json":"1de07d0d2d607bff66fa772afaebfeea239cabd8","non_ios/game_data_es_ES.json":"753fb3522df5815761c127a0180a432e18a55575","non_ios/game_data_en_world.json":"442c4bc6e33d4b8663bbd7d4340e2fd42db11428"},"revisado":{"ios":{"frikiQuestions":[[0,21]]},"non_ios":{}},"cambios":[{"ruta":"ios/game_data_ms_MY_SG_BN.json","lista":"frikiQuestions","indice":1,"original":"Bergilir-gilir sebut genre dan gaya muzik yang popular di Asia Tenggara","propuesta":"Bergilir-gilir sebut ibu kota negara-negara Asia"},{"ruta":"ios/game_data_ms_MY_SG_BN.json","lista":"frikiQuestions","indice":2,"original":"Bergilir-gilir sebut hidangan atau snek tempatan","propuesta":"Bergilir-gilir sebut makanan khas Malaysia, Singapura atau Brunei"},{"ruta":"ios/game_data_ms_MY_SG_BN.json","lista":"frikiQuestions","indice":7,"original":"Bergilir-gilir beri alasan untuk batalkan rancangan keluar","propuesta":"Bergilir-gilir bagi alasan untuk batalkan rancangan keluar"},{"ruta":"ios/game_data_ms_MY_SG_BN.json","lista":"frikiQuestions","indice":9,"original":"Bergilir-gilir sebut pemain badminton terkenal atau atlet lain dari Asia Tenggara","propuesta":"Bergilir-gilir sebut pemain bola sepak Asia Tenggara"},{"ruta":"ios/game_data_ms_MY_SG_BN.json","lista":"frikiQuestions","indice":12,"original":"Bergilir-gilir sebut benda yang boleh dipesan di kafe, gerai atau medan selera","propuesta":"Bergilir-gilir sebut jenama minuman beralkohol"},{"ruta":"ios/game_data_ms_MY_SG_BN.json","lista":"frikiQuestions","indice":14,"original":"Bergilir-gilir sebut bahasa yang biasa didengar di tempat kau tinggal","propuesta":"Bergilir-gilir sebut negara di Amerika Selatan"},{"ruta":"ios/game_data_ms_MY_SG_BN.json","lista":"frikiQuestions","indice":19,"original":"Bergilir-gilir sebut cara lain untuk kata 'minum'. Slanga biasa pun dikira","propuesta":"Bergilir-gilir sebut cara lain untuk kata 'minum'. Bahasa slanga pun boleh"}],"siguiente":["ios","challenges123",0]}
 <!-- AUDIT-END -->
