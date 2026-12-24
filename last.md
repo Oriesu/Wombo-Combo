@@ -1,1 +1,1 @@
-game_data_ms_MY_SG_BN.json
+game_data_mt.json

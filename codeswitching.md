@@ -3454,3 +3454,7 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 ### Malayo compartido (`ms_MY_SG_BN`)
 
 - Corregir `anda`, `Saya tidak pernah` cuando rompen el registro `aku/kau`, `kelulusan panggilan` y equivalentes literales de pasar lista, `deringan` por anillos, `tali kasut` por agujetas musculares, `bakteri` → `bakteria` y `aki` → `bateri kereta`. Retener préstamos naturales (`crush`, `dating app`, `hickey`, `strip poker`, `topless`, `game`, `story`, `voice note`), según contexto y disponibilidad regional.
+
+### Maltés (`mt`)
+
+- Interferencia innecesaria: `single person`, `objects`, `unread messages`, `forehead`, `surname`, `curly hair`, `light skin`, `opponents`, `minutes silence`, `shoe size`, `group hug`; usar expresión maltesa natural en contexto. Préstamos juveniles y nombres de servicios no se sustituyen automáticamente.
