@@ -3478,3 +3478,7 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 ### Newar (`new`)
 
 - Detectados segmentos ingleses completos en `yoNuncaFrases`, `retos`, `beber`, etc.: `hookup`, `give/receive`, `get caught`, `take`, `sex with`, `during`, `worst`, `turn`, `sip`, `drink`, `challenge`, `player`, `group`, `guess`, `fail`, `receive`, `family member`, `same gender`, `swallow`, `masturbate`, `flirt`, `relationship`, `friendzone`, `stalk`, `voice note`, `game`, `race`, `first`, `last`, `shot`, `team`, `winner`, `loser`, `after`, `before`. Examinar en contexto; no eliminar marcas ni préstamos naturales. Detectar también secuencias tailandesas, cingalesas, birmanas o cualquier alfabeto ajeno al devanagari/latino, y parejas artificiales por adjetivos de color.
+
+### Neerlandés caribeño (`nl_CARIBE`)
+
+- No tratar como contaminación el inglés integrado en el habla juvenil neerlandesa y caribeña: `outfit`, `crush`, `datingapp`, `like`, `story`, `DM`, `twerk`, `striptease`, `strippoker`, `topless`, `friendzone`, `friends with benefits`, `beerpong`, `freestyle`, `bottle flip`, `flip cup`, `push-up`, `squat`, `slow motion`. Priorizar expresiones naturales frente a calcos literales como `schoenveters` para agujetas, `aanvraag` para app, `concept` para descripción bancaria y `andere kant van de straat` para atracción homosexual.
