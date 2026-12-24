@@ -3458,3 +3458,7 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 ### Maltés (`mt`)
 
 - Interferencia innecesaria: `single person`, `objects`, `unread messages`, `forehead`, `surname`, `curly hair`, `light skin`, `opponents`, `minutes silence`, `shoe size`, `group hug`; usar expresión maltesa natural en contexto. Préstamos juveniles y nombres de servicios no se sustituyen automáticamente.
+
+### Birmano (`my`)
+
+- Interferencia de otras escrituras: `ဒిలဒို` (telugu incrustado) → `လိင်တံတု`. Calcos de traducción: `စို အိပ်မက်`, `ဟွတ်ကပ်`, `လှိမ့် ဖုန်းခေါ်`, `ပန်းချီဘောလုံး`, `စီးကရက် တင်ပါး`, `ဖိနပ်ကြိုးတွေ` (agujetas musculares) → expresiones birmanas contextualizadas. No sustituir automáticamente marcas, títulos y préstamos habituales.
