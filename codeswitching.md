@@ -3442,3 +3442,7 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 ### Mooré (`mos`)
 
 - Candidatos detectados en contexto: `player`, `challenge`, `round`, `drunk`, `hookup`, `partner`, `best friend`, `guess`, `loser`, `winner`, `gorgées`, `underwear`, `hangover`, `flirt`, `masturbate`, `poop`, `piss`, `screen`, `story`, `first`, `last`, `Would you rather`, `I have never`, `smokers drink`. Revisar préstamos en contexto, no suprimir nombres propios ni anglicismos de uso juvenil reconocible. Se corrigieron también secuencias patológicas repetidas (`paam n paam…`, `wa n wa…`, `dɩk n dɩk…`, `ko-ko-ko…`).
+
+### Maratí (`mr`)
+
+- Revisar calcos como `पेट` (acariciar), `लिक` (चाटणे), `व्हिस्पर` (कानात सांगणे / कुजबुजणे), `ब्लिंक` (पापणी लवणे), `फेशियल केस` (दाढी), `जिम विचित्र लोक` (जिमचे वेडे), `म्युझिक चव` (संगीताची आवड), además de separación errónea de posposiciones. Mantener préstamos juveniles asentados y nombres propios, no traducirlos mecánicamente.

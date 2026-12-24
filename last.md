@@ -1,1 +1,1 @@
-game_data_mos.json
+game_data_mr.json
