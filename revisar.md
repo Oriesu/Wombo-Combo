@@ -148,26 +148,5 @@ No quedan dudas específicas documentadas que requieran una entrada independient
 
 ## Bloque activo de auditoría
 <!-- AUDIT-START -->
-{
-  "archivo": "game_data_ms_CC.json",
-  "base": "530bca877805f18afbef565926c47d0330535b61",
-  "blobs": {
-    "ios/game_data_ms_CC.json": "b0a8efc578f716cc719b5bea10cdc85b48eed5f5",
-    "ios/game_data_es_ES.json": "59b6522e478f749c901a185f8d4273f6ec9a7d83",
-    "ios/game_data_en_world.json": "a9780386ab3008332f2f17dcdad957b80a311204",
-    "non_ios/game_data_ms_CC.json": "5320065d08ff2c51f826016cdcae7be2f1eaa89b",
-    "non_ios/game_data_es_ES.json": "753fb3522df5815761c127a0180a432e18a55575",
-    "non_ios/game_data_en_world.json": "442c4bc6e33d4b8663bbd7d4340e2fd42db11428"
-  },
-  "revisado": {
-    "ios": {},
-    "non_ios": {}
-  },
-  "cambios": [],
-  "siguiente": [
-    "ios",
-    "frikiQuestions",
-    0
-  ]
-}
+{"archivo":"game_data_ms_CC.json","base":"530bca877805f18afbef565926c47d0330535b61","blobs":{"ios/game_data_ms_CC.json":"b0a8efc578f716cc719b5bea10cdc85b48eed5f5","ios/game_data_es_ES.json":"59b6522e478f749c901a185f8d4273f6ec9a7d83","ios/game_data_en_world.json":"a9780386ab3008332f2f17dcdad957b80a311204","non_ios/game_data_ms_CC.json":"5320065d08ff2c51f826016cdcae7be2f1eaa89b","non_ios/game_data_es_ES.json":"753fb3522df5815761c127a0180a432e18a55575","non_ios/game_data_en_world.json":"442c4bc6e33d4b8663bbd7d4340e2fd42db11428"},"revisado":{"ios":{"frikiQuestions":[[0,21]]},"non_ios":{}},"cambios":[{"ruta":"ios/game_data_ms_CC.json","lista":"frikiQuestions","indice":1,"original":"Bergilir-gilir sebut genre atau gaya muzik yang biasa orang Pulu Kokos dengar","propuesta":"Bergilir-gilir sebut ibu kota negara-negara Eropah"},{"ruta":"ios/game_data_ms_CC.json","lista":"frikiQuestions","indice":2,"original":"Bergilir-gilir sebut makanan atau snek yang biasa ada di Pulu Kokos","propuesta":"Bergilir-gilir sebut makanan khas Pulu Kokos atau Australia"},{"ruta":"ios/game_data_ms_CC.json","lista":"frikiQuestions","indice":7,"original":"Bergilir-gilir beri alasan untuk batalkan rancangan keluar","propuesta":"Bergilir-gilir sebut alasan nak batalkan rancangan keluar"},{"ruta":"ios/game_data_ms_CC.json","lista":"frikiQuestions","indice":9,"original":"Bergilir-gilir sebut atlet terkenal dari Australia atau Pulu Kokos","propuesta":"Bergilir-gilir sebut pemain bola sepak Australia"},{"ruta":"ios/game_data_ms_CC.json","lista":"frikiQuestions","indice":12,"original":"Bergilir-gilir sebut benda yang boleh dipesan di kedai, café atau tempat makan","propuesta":"Bergilir-gilir sebut jenama minuman beralkohol"},{"ruta":"ios/game_data_ms_CC.json","lista":"frikiQuestions","indice":14,"original":"Bergilir-gilir sebut bahasa yang biasa lu dengar di Pulu Kokos","propuesta":"Bergilir-gilir sebut negara di Amerika Selatan"},{"ruta":"ios/game_data_ms_CC.json","lista":"frikiQuestions","indice":19,"original":"Bergilir-gilir sebut cara lain untuk kata 'minum'. Slanga biasa pun dikira","propuesta":"Bergilir-gilir sebut cara lain nak kata 'minum'. Bahasa slanga pun boleh"}],"siguiente":["ios","challenges123",0]}
 <!-- AUDIT-END -->
