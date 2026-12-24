@@ -145,3 +145,29 @@ No quedan dudas específicas documentadas que requieran una entrada independient
 - **Mon (`mnw`)**: falta validación nativa del registro juvenil y de los tecnicismos del Impostor, especialmente zoología, deportes y términos sexuales menos documentados. El original mezclaba frases en chino, birmano e inglés con mon, además de las parejas artificiales. La PPA de Myanmar es una estimación 2021–2025 por IPC; actualizar al publicarse una observación oficial reciente. La disponibilidad de redes varía con la red y el momento; se generalizaron los retos que requerían una plataforma restringida.
 
 - **Mooré (`mos`)**: falta validación nativa del registro juvenil y de los préstamos franceses de términos sexuales y técnicos del Impostor (especialmente fauna marina, instrumentos extranjeros, deportes y tecnología). Las 300 parejas previas eran etiquetas frecuentemente ajenas al concepto; se reconstruyeron desde la referencia con apoyo del léxico de Urs Niggli y se verificó su distinción. La revisión semántica y estructural no certifica naturalidad nativa. [Diccionario mooré-francés-inglés](https://www.kusaal-bf.com/sites/www.kusaal-bf.com/files/uploads/Moore%20Lexique%20comprim%C3%A9.pdf).
+
+## Bloque activo de auditoría
+<!-- AUDIT-START -->
+{
+  "archivo": "game_data_ms_CC.json",
+  "base": "530bca877805f18afbef565926c47d0330535b61",
+  "blobs": {
+    "ios/game_data_ms_CC.json": "b0a8efc578f716cc719b5bea10cdc85b48eed5f5",
+    "ios/game_data_es_ES.json": "59b6522e478f749c901a185f8d4273f6ec9a7d83",
+    "ios/game_data_en_world.json": "a9780386ab3008332f2f17dcdad957b80a311204",
+    "non_ios/game_data_ms_CC.json": "5320065d08ff2c51f826016cdcae7be2f1eaa89b",
+    "non_ios/game_data_es_ES.json": "753fb3522df5815761c127a0180a432e18a55575",
+    "non_ios/game_data_en_world.json": "442c4bc6e33d4b8663bbd7d4340e2fd42db11428"
+  },
+  "revisado": {
+    "ios": {},
+    "non_ios": {}
+  },
+  "cambios": [],
+  "siguiente": [
+    "ios",
+    "frikiQuestions",
+    0
+  ]
+}
+<!-- AUDIT-END -->
