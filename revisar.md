@@ -150,26 +150,5 @@ No quedan dudas específicas documentadas que requieran una entrada independient
 
 ## Bloque activo de auditoría
 <!-- AUDIT-START -->
-{
-  "archivo": "game_data_mt.json",
-  "base": "020bd9f49f5c093335a54fb4d84d37cb90c9e533",
-  "blobs": {
-    "ios/game_data_mt.json": "a32145df34b41e0b9979c9fb28203a0ccebfc018",
-    "ios/game_data_es_ES.json": "59b6522e478f749c901a185f8d4273f6ec9a7d83",
-    "ios/game_data_en_world.json": "a9780386ab3008332f2f17dcdad957b80a311204",
-    "non_ios/game_data_mt.json": "fe4ff20bd458c92eaa6cdc01489defb2ee6ed985",
-    "non_ios/game_data_es_ES.json": "753fb3522df5815761c127a0180a432e18a55575",
-    "non_ios/game_data_en_world.json": "442c4bc6e33d4b8663bbd7d4340e2fd42db11428"
-  },
-  "revisado": {
-    "ios": {},
-    "non_ios": {}
-  },
-  "cambios": [],
-  "siguiente": [
-    "ios",
-    "frikiQuestions",
-    0
-  ]
-}
+{"archivo":"game_data_mt.json","base":"020bd9f49f5c093335a54fb4d84d37cb90c9e533","blobs":{"ios/game_data_mt.json":"a32145df34b41e0b9979c9fb28203a0ccebfc018","ios/game_data_es_ES.json":"59b6522e478f749c901a185f8d4273f6ec9a7d83","ios/game_data_en_world.json":"a9780386ab3008332f2f17dcdad957b80a311204","non_ios/game_data_mt.json":"fe4ff20bd458c92eaa6cdc01489defb2ee6ed985","non_ios/game_data_es_ES.json":"753fb3522df5815761c127a0180a432e18a55575","non_ios/game_data_en_world.json":"442c4bc6e33d4b8663bbd7d4340e2fd42db11428"},"revisado":{"ios":{"frikiQuestions":[[0,21]]},"non_ios":{}},"cambios":[{"ruta":"ios/game_data_mt.json","lista":"frikiQuestions","indice":4,"original":"Wieħed wieħed semmu effetti ta’ lejl ta’ xorb jew hangover","propuesta":"Wieħed wieħed semmu effetti sekondarji tas-sokor jew tal-hangover"},{"ruta":"ios/game_data_mt.json","lista":"frikiQuestions","indice":9,"original":"Wieħed wieħed semmu plejers tat-tim nazzjonali Malti tal-football","propuesta":"Wieħed wieħed semmu plejers Maltin tal-futbol"},{"ruta":"ios/game_data_mt.json","lista":"frikiQuestions","indice":13,"original":"Wieħed wieħed semmu affarijiet li tista’ tuża wkoll fis-sodda","propuesta":"Wieħed wieħed semmu affarijiet li tista’ tuża fis-sodda"},{"ruta":"ios/game_data_mt.json","lista":"frikiQuestions","indice":19,"original":"Wieħed wieħed semmu kliem jew espressjonijiet għal “tisker”","propuesta":"Wieħed wieħed semmu sinonimi ta’ «tixrob» (jgħoddu wkoll l-espressjonijiet)."}],"siguiente":["ios","challenges123",0]}
 <!-- AUDIT-END -->
