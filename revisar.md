@@ -150,26 +150,5 @@ No quedan dudas específicas documentadas que requieran una entrada independient
 
 ## Bloque activo de auditoría
 <!-- AUDIT-START -->
-{
-  "archivo": "game_data_nb.json",
-  "base": "dd40ca03203bfbd1fb1d780e9334f0abb5e735d9",
-  "blobs": {
-    "ios/game_data_nb.json": "bf60b03732d10e698d6ccd14099299c6902baaed",
-    "ios/game_data_es_ES.json": "59b6522e478f749c901a185f8d4273f6ec9a7d83",
-    "ios/game_data_en_world.json": "a9780386ab3008332f2f17dcdad957b80a311204",
-    "non_ios/game_data_nb.json": "39d99b6c892807460e134e4d6f252dc41eee6e74",
-    "non_ios/game_data_es_ES.json": "753fb3522df5815761c127a0180a432e18a55575",
-    "non_ios/game_data_en_world.json": "442c4bc6e33d4b8663bbd7d4340e2fd42db11428"
-  },
-  "revisado": {
-    "ios": {},
-    "non_ios": {}
-  },
-  "cambios": [],
-  "siguiente": [
-    "ios",
-    "frikiQuestions",
-    0
-  ]
-}
+{"archivo":"game_data_nb.json","base":"dd40ca03203bfbd1fb1d780e9334f0abb5e735d9","blobs":{"ios/game_data_nb.json":"bf60b03732d10e698d6ccd14099299c6902baaed","ios/game_data_es_ES.json":"59b6522e478f749c901a185f8d4273f6ec9a7d83","ios/game_data_en_world.json":"a9780386ab3008332f2f17dcdad957b80a311204","non_ios/game_data_nb.json":"39d99b6c892807460e134e4d6f252dc41eee6e74","non_ios/game_data_es_ES.json":"753fb3522df5815761c127a0180a432e18a55575","non_ios/game_data_en_world.json":"442c4bc6e33d4b8663bbd7d4340e2fd42db11428"},"revisado":{"ios":{"frikiQuestions":[[0,21]]},"non_ios":{}},"cambios":[{"ruta":"ios/game_data_nb.json","lista":"frikiQuestions","indice":4,"original":"Bytt på å nevne konsekvenser av å være full eller bakfull","propuesta":"Bytt på å nevne symptomer på fyll eller fyllesyke"},{"ruta":"ios/game_data_nb.json","lista":"frikiQuestions","indice":8,"original":"Bytt på å nevne norske rappere eller rapgrupper","propuesta":"Bytt på å nevne kjente replikker fra Side om side"},{"ruta":"ios/game_data_nb.json","lista":"frikiQuestions","indice":19,"original":"Bytt på å si forskjellige ord for å «drikke»","propuesta":"Bytt på å nevne synonymer for «drikke» (uttrykk teller også)"}],"siguiente":["ios","challenges123",0]}
 <!-- AUDIT-END -->
