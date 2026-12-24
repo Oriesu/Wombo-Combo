@@ -3438,3 +3438,7 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 
 - Detectar intrusiones de escrituras ajenas (han, tailandés, jemer, devanagari, bengalí), y secuencias enteras en chino (p. ej. `我从来没有`, `每个玩家`) o inglés.
 - Revisar interferencia birmana en el mismo alfabeto, p. ej. `မေးခွန်း`, `ခေါင်း`, `ကြောင်`, `ဖွင့်`, `ပိုက်ဆံ`; comprobar contexto y uso real antes de sustituir. No trasladar automáticamente el criterio a catálogos birmanos.
+
+### Mooré (`mos`)
+
+- Candidatos detectados en contexto: `player`, `challenge`, `round`, `drunk`, `hookup`, `partner`, `best friend`, `guess`, `loser`, `winner`, `gorgées`, `underwear`, `hangover`, `flirt`, `masturbate`, `poop`, `piss`, `screen`, `story`, `first`, `last`, `Would you rather`, `I have never`, `smokers drink`. Revisar préstamos en contexto, no suprimir nombres propios ni anglicismos de uso juvenil reconocible. Se corrigieron también secuencias patológicas repetidas (`paam n paam…`, `wa n wa…`, `dɩk n dɩk…`, `ko-ko-ko…`).
