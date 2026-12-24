@@ -3474,3 +3474,7 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 ### Nepalí (`ne`)
 
 - Los préstamos naturalizados y sus transliteraciones devanagari (`हुकअप`, `फ्लर्ट`, `क्रश`, `राउन्ड`, `स्क्वाट`, `थ्रीसम`, `सेक्स`, `टपलेस`, `स्ट्रिप पोकर`, `डबल चिन`, `लभ बाइट`, `प्लेयर`, `अन्डरवेयर`) requieren análisis de sentido, no borrado automático. `हुकअप` puede connotar sexo, por lo que se diferencia de `किस र अंगालो` para liarse y `पट्याउने` para ligar. No confundir `पालो` (turno) con `राउन्ड` (ronda). Corregir transliteraciones defectuosas y antinaturales (`स्टक` / stalk, `स्क्रिन अप`, `मोबाइल स्थानान्तरण`, `गम्भीरतापूर्वक तर्क`, traducciones literales de 'agujetas' y 'juzgar'). Se conservan marcas, unidades y préstamos juveniles funcionales.
+
+### Newar (`new`)
+
+- Detectados segmentos ingleses completos en `yoNuncaFrases`, `retos`, `beber`, etc.: `hookup`, `give/receive`, `get caught`, `take`, `sex with`, `during`, `worst`, `turn`, `sip`, `drink`, `challenge`, `player`, `group`, `guess`, `fail`, `receive`, `family member`, `same gender`, `swallow`, `masturbate`, `flirt`, `relationship`, `friendzone`, `stalk`, `voice note`, `game`, `race`, `first`, `last`, `shot`, `team`, `winner`, `loser`, `after`, `before`. Examinar en contexto; no eliminar marcas ni préstamos naturales. Detectar también secuencias tailandesas, cingalesas, birmanas o cualquier alfabeto ajeno al devanagari/latino, y parejas artificiales por adjetivos de color.
