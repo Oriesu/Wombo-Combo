@@ -156,26 +156,5 @@ No quedan dudas específicas documentadas que requieran una entrada independient
 
 ## Bloque activo de auditoría
 <!-- AUDIT-START -->
-{
-  "archivo": "game_data_ny.json",
-  "base": "1b35fa8e31a28ace8538592bd9fa14560deaa915",
-  "blobs": {
-    "ios/game_data_ny.json": "262503429c707f589b7475603099864b1b470a18",
-    "ios/game_data_es_ES.json": "59b6522e478f749c901a185f8d4273f6ec9a7d83",
-    "ios/game_data_en_world.json": "a9780386ab3008332f2f17dcdad957b80a311204",
-    "non_ios/game_data_ny.json": "7a900ca50e0c9cdd0939e53bbfba0eaa17d23cec",
-    "non_ios/game_data_es_ES.json": "753fb3522df5815761c127a0180a432e18a55575",
-    "non_ios/game_data_en_world.json": "442c4bc6e33d4b8663bbd7d4340e2fd42db11428"
-  },
-  "revisado": {
-    "ios": {},
-    "non_ios": {}
-  },
-  "cambios": [],
-  "siguiente": [
-    "ios",
-    "frikiQuestions",
-    0
-  ]
-}
+{"archivo":"game_data_ny.json","base":"1b35fa8e31a28ace8538592bd9fa14560deaa915","blobs":{"ios/game_data_ny.json":"262503429c707f589b7475603099864b1b470a18","ios/game_data_es_ES.json":"59b6522e478f749c901a185f8d4273f6ec9a7d83","ios/game_data_en_world.json":"a9780386ab3008332f2f17dcdad957b80a311204","non_ios/game_data_ny.json":"7a900ca50e0c9cdd0939e53bbfba0eaa17d23cec","non_ios/game_data_es_ES.json":"753fb3522df5815761c127a0180a432e18a55575","non_ios/game_data_en_world.json":"442c4bc6e33d4b8663bbd7d4340e2fd42db11428"},"revisado":{"ios":{"frikiQuestions":[[0,21]]},"non_ios":{}},"cambios":[{"ruta":"ios/game_data_ny.json","lista":"frikiQuestions","indice":1,"original":"Mosinthana, tchulani ma national football team a Malawi ndi Southern Africa","propuesta":"Mosinthana, tchulani matimu a dziko lonse a mpira wa miyendo ku Africa"},{"ruta":"ios/game_data_ny.json","lista":"frikiQuestions","indice":2,"original":"Mosinthana, tchulani zakudya za Malawi ndi Southern Africa","propuesta":"Mosinthana, tchulani zakudya za ku Malawi ndi kum'mwera kwa Africa"},{"ruta":"ios/game_data_ny.json","lista":"frikiQuestions","indice":3,"original":"Mosinthana, tchulani ma dictator","propuesta":"Mosinthana, tchulani olamulira mwankhanza"},{"ruta":"ios/game_data_ny.json","lista":"frikiQuestions","indice":4,"original":"Mosinthana, tchulani zotsatira za kuledzera kwambiri kapena hangover","propuesta":"Mosinthana, tchulani zotsatira za kuledzera kapena kumva kuipa mowa utatha"},{"ruta":"ios/game_data_ny.json","lista":"frikiQuestions","indice":5,"original":"Mosinthana, tchulani advertising slogans","propuesta":"Mosinthana, tchulani mawu otsatsa malonda"},{"ruta":"ios/game_data_ny.json","lista":"frikiQuestions","indice":7,"original":"Mosinthana, tchulani zifukwa zoletsa plan yotuluka","propuesta":"Mosinthana, tchulani zifukwa zolepheretsera kupita kokasangalala"},{"ruta":"ios/game_data_ny.json","lista":"frikiQuestions","indice":8,"original":"Mosinthana, tchulani music kapena dance styles zotchuka ku Malawi ndi Southern Africa","propuesta":"Mosinthana, tchulani mitundu ya nyimbo ndi magule otchuka kum'mwera kwa Africa"},{"ruta":"ios/game_data_ny.json","lista":"frikiQuestions","indice":9,"original":"Mosinthana, tchulani ma footballer a Malawi kapena Southern Africa","propuesta":"Mosinthana, tchulani osewera mpira wotchuka ku Malawi, Zambia kapena kum'mwera kwa Africa"},{"ruta":"ios/game_data_ny.json","lista":"frikiQuestions","indice":11,"original":"Mosinthana, tchulani board games","propuesta":"Mosinthana, tchulani masewera a patebulo"},{"ruta":"ios/game_data_ny.json","lista":"frikiQuestions","indice":12,"original":"Mosinthana, tchulani ma brand a mowa","propuesta":"Mosinthana, tchulani mayina a mitundu ya mowa"},{"ruta":"ios/game_data_ny.json","lista":"frikiQuestions","indice":14,"original":"Mosinthana, tchulani mayiko a South America","propuesta":"Mosinthana, tchulani mayiko a ku South America"},{"ruta":"ios/game_data_ny.json","lista":"frikiQuestions","indice":15,"original":"Mosinthana, tchulani mayiko motsatira alphabetical order","propuesta":"Mosinthana, tchulani mayiko motsatira dongosolo la zilembo"},{"ruta":"ios/game_data_ny.json","lista":"frikiQuestions","indice":16,"original":"Mosinthana, tchulani ma character a The Simpsons","propuesta":"Mosinthana, tchulani anthu a mu The Simpsons"},{"ruta":"ios/game_data_ny.json","lista":"frikiQuestions","indice":18,"original":"Mosinthana, tchulani ma position a Kamasutra","propuesta":"Mosinthana, tchulani njira zogonanirana za Kamasutra"},{"ruta":"ios/game_data_ny.json","lista":"frikiQuestions","indice":19,"original":"Mosinthana, tchulani mawu kapena expressions otanthauza ‘kumwa’","propuesta":"Mosinthana, tchulani mawu ena otanthauza kumwa (ngakhale mawu a achinyamata)"},{"ruta":"ios/game_data_ny.json","lista":"frikiQuestions","indice":20,"original":"Mosinthana, tchulani superheroes","propuesta":"Mosinthana, tchulani ngwazi za mphamvu zapadera"},{"ruta":"ios/game_data_ny.json","lista":"frikiQuestions","indice":21,"original":"Mosinthana, tchulani movie villains","propuesta":"Mosinthana, tchulani anthu oipa a m'mafilimu"}],"siguiente":["ios","challenges123",0]}
 <!-- AUDIT-END -->
