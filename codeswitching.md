@@ -3482,3 +3482,7 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 ### Neerlandés caribeño (`nl_CARIBE`)
 
 - No tratar como contaminación el inglés integrado en el habla juvenil neerlandesa y caribeña: `outfit`, `crush`, `datingapp`, `like`, `story`, `DM`, `twerk`, `striptease`, `strippoker`, `topless`, `friendzone`, `friends with benefits`, `beerpong`, `freestyle`, `bottle flip`, `flip cup`, `push-up`, `squat`, `slow motion`. Priorizar expresiones naturales frente a calcos literales como `schoenveters` para agujetas, `aanvraag` para app, `concept` para descripción bancaria y `andere kant van de straat` para atracción homosexual.
+
+### Neerlandés europeo (`nl_NL_BE`)
+
+- Comparte el criterio de préstamos naturales de `nl_CARIBE`; preferir el significado y registro sobre la eliminación mecánica. Correcciones específicas: `van team wisselen` no transmite atracción hacia el mismo sexo; `foto's verwijderen` invertía el sentido; `lul` como vocativo traducía literalmente «picha», se usa `bro`. Conservar `pre-party`, `adje`, `like`, `crush`, `outfit` y otros usos juveniles en contexto.
