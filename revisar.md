@@ -148,26 +148,5 @@ No quedan dudas específicas documentadas que requieran una entrada independient
 
 ## Bloque activo de auditoría
 <!-- AUDIT-START -->
-{
-  "archivo": "game_data_mr.json",
-  "base": "388c33aa4a75a40fd10a3b1d76ebd73deee8fb51",
-  "blobs": {
-    "ios/game_data_mr.json": "d5c413044e5d31a5a0d59eaf0cb36611a93803b8",
-    "ios/game_data_es_ES.json": "59b6522e478f749c901a185f8d4273f6ec9a7d83",
-    "ios/game_data_en_world.json": "a9780386ab3008332f2f17dcdad957b80a311204",
-    "non_ios/game_data_mr.json": "8edc0a781d8b81b5722e1858e98febf017c0b00e",
-    "non_ios/game_data_es_ES.json": "753fb3522df5815761c127a0180a432e18a55575",
-    "non_ios/game_data_en_world.json": "442c4bc6e33d4b8663bbd7d4340e2fd42db11428"
-  },
-  "revisado": {
-    "ios": {},
-    "non_ios": {}
-  },
-  "cambios": [],
-  "siguiente": [
-    "ios",
-    "frikiQuestions",
-    0
-  ]
-}
+{"archivo":"game_data_mr.json","base":"388c33aa4a75a40fd10a3b1d76ebd73deee8fb51","blobs":{"ios/game_data_mr.json":"d5c413044e5d31a5a0d59eaf0cb36611a93803b8","ios/game_data_es_ES.json":"59b6522e478f749c901a185f8d4273f6ec9a7d83","ios/game_data_en_world.json":"a9780386ab3008332f2f17dcdad957b80a311204","non_ios/game_data_mr.json":"8edc0a781d8b81b5722e1858e98febf017c0b00e","non_ios/game_data_es_ES.json":"753fb3522df5815761c127a0180a432e18a55575","non_ios/game_data_en_world.json":"442c4bc6e33d4b8663bbd7d4340e2fd42db11428"},"revisado":{"ios":{"frikiQuestions":[[0,21]]},"non_ios":{}},"cambios":[{"ruta":"ios/game_data_mr.json","lista":"frikiQuestions","indice":0,"original":"पाळीपाळीने अ‍ॅनिमे ची नावं सांगा","propuesta":"पाळीपाळीने ॲनिमेची नावं सांगा"},{"ruta":"ios/game_data_mr.json","lista":"frikiQuestions","indice":2,"original":"पाळीपाळीने महाराष्ट्रीय किंवा भारतीय पदार्थांची नावं सांगा","propuesta":"पाळीपाळीने भारतीय पदार्थांची नावं सांगा"},{"ruta":"ios/game_data_mr.json","lista":"frikiQuestions","indice":4,"original":"पाळीपाळीने नशा किंवा हँगओव्हर चे परिणाम सांगा","propuesta":"पाळीपाळीने दारूच्या नशेचे किंवा हँगओव्हरचे दुष्परिणाम सांगा"},{"ruta":"ios/game_data_mr.json","lista":"frikiQuestions","indice":8,"original":"पाळीपाळीने प्रसिद्ध मराठी चित्रपट, मालिका किंवा वेब सिरीज मधले प्रसिद्ध संवाद सांगा","propuesta":"पाळीपाळीने प्रसिद्ध मराठी चित्रपट किंवा मालिकांमधले गाजलेले संवाद सांगा"},{"ruta":"ios/game_data_mr.json","lista":"frikiQuestions","indice":10,"original":"पाळीपाळीने संगीत वाद्यं ची नावं सांगा","propuesta":"पाळीपाळीने वाद्यांची नावं सांगा"},{"ruta":"ios/game_data_mr.json","lista":"frikiQuestions","indice":11,"original":"पाळीपाळीने बोर्ड खेळ ची नावं सांगा","propuesta":"पाळीपाळीने बोर्ड गेम्सची नावं सांगा"},{"ruta":"ios/game_data_mr.json","lista":"frikiQuestions","indice":12,"original":"पाळीपाळीने दारूच्या ब्रँड ची नावं सांगा","propuesta":"पाळीपाळीने दारूच्या ब्रँडची नावं सांगा"},{"ruta":"ios/game_data_mr.json","lista":"frikiQuestions","indice":15,"original":"वर्णमाला च्या क्रमाने देशांची नावं पाळीपाळीने सांगा","propuesta":"वर्णमालेच्या क्रमाने देशांची नावं पाळीपाळीने सांगा"},{"ruta":"ios/game_data_mr.json","lista":"frikiQuestions","indice":16,"original":"पाळीपाळीने «The Simpsons» मधल्या पात्रं ची नावं सांगा","propuesta":"पाळीपाळीने «द सिम्पसन्स»मधल्या पात्रांची नावं सांगा"},{"ruta":"ios/game_data_mr.json","lista":"frikiQuestions","indice":18,"original":"पाळीपाळीने कामसूत्र मधल्या आसनं ची नावं सांगा","propuesta":"पाळीपाळीने कामसूत्रातल्या आसनांची नावं सांगा"},{"ruta":"ios/game_data_mr.json","lista":"frikiQuestions","indice":19,"original":"पाळीपाळीने «पिणे» यासाठी वेगवेगळे शब्द किंवा बोलीतले शब्द सांगा","propuesta":"पाळीपाळीने «पिणं» यासाठी समानार्थी शब्द किंवा बोलीतले वाक्प्रचार सांगा"},{"ruta":"ios/game_data_mr.json","lista":"frikiQuestions","indice":20,"original":"पाळीपाळीने सुपरहिरो ची नावं सांगा","propuesta":"पाळीपाळीने सुपरहिरोंची नावं सांगा"},{"ruta":"ios/game_data_mr.json","lista":"frikiQuestions","indice":21,"original":"पाळीपाळीने चित्रपटांमधल्या खलनायक ची नावं सांगा","propuesta":"पाळीपाळीने चित्रपटांमधल्या खलनायकांची नावं सांगा"}],"siguiente":["ios","challenges123",0]}
 <!-- AUDIT-END -->
