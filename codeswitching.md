@@ -3446,3 +3446,7 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 ### Maratí (`mr`)
 
 - Revisar calcos como `पेट` (acariciar), `लिक` (चाटणे), `व्हिस्पर` (कानात सांगणे / कुजबुजणे), `ब्लिंक` (पापणी लवणे), `फेशियल केस` (दाढी), `जिम विचित्र लोक` (जिमचे वेडे), `म्युझिक चव` (संगीताची आवड), además de separación errónea de posposiciones. Mantener préstamos juveniles asentados y nombres propios, no traducirlos mecánicamente.
+
+### Malayo Cocos (`ms_CC`)
+
+- Evitar interferencia de traducción formal (`Saya tidak pernah`, `anda`, `permohonan` por app, `tali kasut` por agujetas musculares); normalizar coherentemente `Gua tak pernah`, `lu`. Préstamos juveniles y locales como `crush`, `story`, `hickey`, `strip poker`, `topless`, `voice note`, `game` son compatibles con un registro bilingüe de Australia; corregir por significado y naturalidad, no por origen inglés automáticamente.
