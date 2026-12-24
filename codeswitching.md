@@ -3466,3 +3466,7 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 ### Noruego bokmål (`nb`)
 
 - Calcos sintácticos: `mest sannsynlig til å`, `et verk` para una entrega académica, `gå til` sin destino, `tatt på fersken` en lugar de ser observado, `sovet i samme seng` en lugar de tener sexo. Corregir en contexto; preservar préstamos juveniles establecidos (`crush`, `story`, `fuckboy`, `beer pong`, etc.).
+
+### Ndau (`ndc`)
+
+- Interferencia de cláusulas inglesas completas y raíces desnudas: `Would you rather`, `I have never`, `Anyone with`, `team`, `player`, `round`, `sip`, `mistake`, `sex position`, `same gender`, `opposite gender`, `underwear`, `phone`, `guess`, `relationship`, `break-up`, `crush`, `flirt`, `masturbate`, `orgasm`, `farta`, `burpa`, `suck`, `kiss`, `high`, `hangover`, `stalk`, `post`, `follow`, `voice note`, `score`, `selfie` y mezclas en oraciones. No contar `selfie`, `app`, `Like`, `condom`, `tattoo`, `striptease`, `strip poker`, `topless`, nombres propios ni etiquetas técnicas reconocibles como errores automáticos; decidir por naturalidad y función. Sustituciones verificadas: `chikwata`, `mutambi`, `kutenderera`, `mugwasho`, `nhare`, `ronza`, `kutsvoda`, `kuzvifadza pamuiri`, `urume`, `kudzvoka`, `kusvura`. No inferir que el inglés está eliminado sólo por transliteración.
