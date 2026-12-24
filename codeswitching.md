@@ -3486,3 +3486,7 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 ### Neerlandés europeo (`nl_NL_BE`)
 
 - Comparte el criterio de préstamos naturales de `nl_CARIBE`; preferir el significado y registro sobre la eliminación mecánica. Correcciones específicas: `van team wisselen` no transmite atracción hacia el mismo sexo; `foto's verwijderen` invertía el sentido; `lul` como vocativo traducía literalmente «picha», se usa `bro`. Conservar `pre-party`, `adje`, `like`, `crush`, `outfit` y otros usos juveniles en contexto.
+
+### Neerlandés surinamés (`nl_SR`)
+
+- Préstamos propios asentados de sranan, sarnami e inglés, además de anglicismos juveniles comunes: `bara`, `doks`, `roti`, `pom`, `schaafijs`, `soft`, `kankantri`, `bojo`, `fiadoe`, `kaseko`, `dawet`. No suprimir estos términos ni sustituirlos por localismos europeos. `Van seksuele geaardheid veranderen` cambia el sentido; debe expresarse salir con alguien del mismo sexo. Verificar que cantidades en `dollar` se identifiquen explícitamente como SRD y reflejen PPA.
