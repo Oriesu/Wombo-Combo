@@ -156,26 +156,5 @@ No quedan dudas específicas documentadas que requieran una entrada independient
 
 ## Bloque activo de auditoría
 <!-- AUDIT-START -->
-{
-  "archivo": "game_data_nl_NL_BE.json",
-  "base": "83aba2389efeb3ed4d4bbbff7ec525a26b708622",
-  "blobs": {
-    "ios/game_data_nl_NL_BE.json": "9de31a2afd024b4b1b37d9d874c80de7415c5e3b",
-    "ios/game_data_es_ES.json": "59b6522e478f749c901a185f8d4273f6ec9a7d83",
-    "ios/game_data_en_world.json": "a9780386ab3008332f2f17dcdad957b80a311204",
-    "non_ios/game_data_nl_NL_BE.json": "bf4194025da20290f0f02453bc0c44405a6fe552",
-    "non_ios/game_data_es_ES.json": "753fb3522df5815761c127a0180a432e18a55575",
-    "non_ios/game_data_en_world.json": "442c4bc6e33d4b8663bbd7d4340e2fd42db11428"
-  },
-  "revisado": {
-    "ios": {},
-    "non_ios": {}
-  },
-  "cambios": [],
-  "siguiente": [
-    "ios",
-    "frikiQuestions",
-    0
-  ]
-}
+{"archivo":"game_data_nl_NL_BE.json","base":"83aba2389efeb3ed4d4bbbff7ec525a26b708622","blobs":{"ios/game_data_nl_NL_BE.json":"9de31a2afd024b4b1b37d9d874c80de7415c5e3b","ios/game_data_es_ES.json":"59b6522e478f749c901a185f8d4273f6ec9a7d83","ios/game_data_en_world.json":"a9780386ab3008332f2f17dcdad957b80a311204","non_ios/game_data_nl_NL_BE.json":"bf4194025da20290f0f02453bc0c44405a6fe552","non_ios/game_data_es_ES.json":"753fb3522df5815761c127a0180a432e18a55575","non_ios/game_data_en_world.json":"442c4bc6e33d4b8663bbd7d4340e2fd42db11428"},"revisado":{"ios":{"frikiQuestions":[[0,21]]},"non_ios":{}},"cambios":[{"ruta":"ios/game_data_nl_NL_BE.json","lista":"frikiQuestions","indice":2,"original":"Noem om de beurt Spaanse gerechten","propuesta":"Noem om de beurt Nederlandse of Belgische gerechten"},{"ruta":"ios/game_data_nl_NL_BE.json","lista":"frikiQuestions","indice":9,"original":"Noem om de beurt Spaanse voetballers","propuesta":"Noem om de beurt Nederlandse of Belgische voetballers"}],"siguiente":["ios","challenges123",0]}
 <!-- AUDIT-END -->
