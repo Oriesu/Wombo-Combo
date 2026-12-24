@@ -3450,3 +3450,7 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 ### Malayo Cocos (`ms_CC`)
 
 - Evitar interferencia de traducción formal (`Saya tidak pernah`, `anda`, `permohonan` por app, `tali kasut` por agujetas musculares); normalizar coherentemente `Gua tak pernah`, `lu`. Préstamos juveniles y locales como `crush`, `story`, `hickey`, `strip poker`, `topless`, `voice note`, `game` son compatibles con un registro bilingüe de Australia; corregir por significado y naturalidad, no por origen inglés automáticamente.
+
+### Malayo compartido (`ms_MY_SG_BN`)
+
+- Corregir `anda`, `Saya tidak pernah` cuando rompen el registro `aku/kau`, `kelulusan panggilan` y equivalentes literales de pasar lista, `deringan` por anillos, `tali kasut` por agujetas musculares, `bakteri` → `bakteria` y `aki` → `bateri kereta`. Retener préstamos naturales (`crush`, `dating app`, `hickey`, `strip poker`, `topless`, `game`, `story`, `voice note`), según contexto y disponibilidad regional.
