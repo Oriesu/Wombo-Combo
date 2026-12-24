@@ -3462,3 +3462,7 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 ### Birmano (`my`)
 
 - Interferencia de otras escrituras: `ဒిలဒို` (telugu incrustado) → `လိင်တံတု`. Calcos de traducción: `စို အိပ်မက်`, `ဟွတ်ကပ်`, `လှိမ့် ဖုန်းခေါ်`, `ပန်းချီဘောလုံး`, `စီးကရက် တင်ပါး`, `ဖိနပ်ကြိုးတွေ` (agujetas musculares) → expresiones birmanas contextualizadas. No sustituir automáticamente marcas, títulos y préstamos habituales.
+
+### Noruego bokmål (`nb`)
+
+- Calcos sintácticos: `mest sannsynlig til å`, `et verk` para una entrega académica, `gå til` sin destino, `tatt på fersken` en lugar de ser observado, `sovet i samme seng` en lugar de tener sexo. Corregir en contexto; preservar préstamos juveniles establecidos (`crush`, `story`, `fuckboy`, `beer pong`, etc.).
