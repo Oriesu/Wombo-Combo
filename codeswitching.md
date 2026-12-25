@@ -3666,3 +3666,7 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 ### Tamil de Sri Lanka (`ta_LK`)
 
 - Se aplica la revisión del tamil indio a cadenas de origen y referencias idénticas, verificando los préstamos compartidos. Diferencias: `dickey`, `wicket`, `baila`, `court evidence`, `parking fee`, `chef`, `garbage truck`, `bailar`, `choruses`, `phone transfer`, `cheese`, `cookie/cookie game`; sustituir los híbridos no naturales respetando préstamos locales reconocibles (cricket, baila, nombres propios) y adapción monetaria en LKR. No trasladar marcas o servicios indios automáticamente.
+
+### Tamil de Mauricio y Reunión (`ta_MU_RE`)
+
+- Interferencia híbrida inglesa no natural detectada: `drop`, `cancer`, `national issue`, `tough`, `twister`, `blur`, `breakdown`, `store`, `outfit`, `fate`, `retire`, `nonsense`, `inside-வெளியே`, `நெரிசல் jar` (mermelada), `கார் காலணி` (maletero), `விநாடி cousin` (primo segundo), `சிப்ஸ்`/`சிப்` para tragos. Sustituida por equivalentes naturales, con préstamos consolidados, marcas y nombres propios contextualizados. Evitar extrapolar regionalismos de India.
