@@ -3552,3 +3552,7 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 ### Rohinyá (`rhg`)
 
 - Detectar bengalí completo en escritura bengalí, `Would you rather`, `I have never`, `Each team chooses`, `Smokers drink`, `Single people drink`, y mezclas hindi/inglés con `player`, `group`, `sip`, `round`, `turn`, `thppdd`, `gddbdd`, `ttik`, `bcpn`, `khrc`, `phnsl`, `mhsuus`, `vishvaas`, `rkhnaa`, `hotom`, `juab`; los últimos dos pueden ser préstamos/variantes aceptables, no sustituir automáticamente. Mantener términos internacionales juveniles asentados (`crush`, `sexting`, `strip poker`, `topless`, `tattoo`, `app`) y nombres comerciales, usando formulaciones en rohinyá en el resto.
+
+### Rifeño (`rif_MA`)
+
+- Interferencias contextuales detectadas: `hookup`, `make-out`, `threesome`, `wet dream`, `best friend`, `wrong person`, `guess`, `sip`, `sips`, `drink`, `challenge`, `player`, `team`, `body part`, `private parts`, `underwear`, `phone sex`, `voice message`, `last seen`, `gender`, `hangover`, `fart`, `burp`, `flirt`, `brag`, `fake`, `high`, `sleep`, `forehead`, `belly button`, `stare`, `wimp`, `your`, `someone`, `each team`. Importante: conservar préstamos asentados como `story`, `crush`, `tattoo`, `piercing`, `topless`, `strip poker`, `freestyle`, `Tinder`, `TikTok`, `WhatsApp`, `GPS`, tecnicismos franceses efectivamente reconocibles; no sustituir automáticamente.

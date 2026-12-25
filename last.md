@@ -1,1 +1,1 @@
-game_data_rhg.json
+game_data_rif_MA.json
