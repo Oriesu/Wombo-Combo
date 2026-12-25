@@ -174,26 +174,5 @@ No quedan dudas específicas documentadas que requieran una entrada independient
 
 ## Bloque activo de auditoría
 <!-- AUDIT-START -->
-{
-  "archivo": "game_data_ru_POSTSOVIET.json",
-  "base": "6dba36d163b50580cf50733ee3fe0fe6221c4893",
-  "blobs": {
-    "ios/game_data_ru_POSTSOVIET.json": "891de32467bbc4c736e27cffa47cd5dba27abd74",
-    "ios/game_data_es_ES.json": "59b6522e478f749c901a185f8d4273f6ec9a7d83",
-    "ios/game_data_en_world.json": "a9780386ab3008332f2f17dcdad957b80a311204",
-    "non_ios/game_data_ru_POSTSOVIET.json": "9b161f9e9b07346e87a808b6ab47e37c5583b621",
-    "non_ios/game_data_es_ES.json": "753fb3522df5815761c127a0180a432e18a55575",
-    "non_ios/game_data_en_world.json": "442c4bc6e33d4b8663bbd7d4340e2fd42db11428"
-  },
-  "revisado": {
-    "ios": {},
-    "non_ios": {}
-  },
-  "cambios": [],
-  "siguiente": [
-    "ios",
-    "frikiQuestions",
-    0
-  ]
-}
+{"archivo":"game_data_ru_POSTSOVIET.json","base":"6dba36d163b50580cf50733ee3fe0fe6221c4893","blobs":{"ios/game_data_ru_POSTSOVIET.json":"891de32467bbc4c736e27cffa47cd5dba27abd74","ios/game_data_es_ES.json":"59b6522e478f749c901a185f8d4273f6ec9a7d83","ios/game_data_en_world.json":"a9780386ab3008332f2f17dcdad957b80a311204","non_ios/game_data_ru_POSTSOVIET.json":"9b161f9e9b07346e87a808b6ab47e37c5583b621","non_ios/game_data_es_ES.json":"753fb3522df5815761c127a0180a432e18a55575","non_ios/game_data_en_world.json":"442c4bc6e33d4b8663bbd7d4340e2fd42db11428"},"revisado":{"ios":{"frikiQuestions":[[0,21]]},"non_ios":{}},"cambios":[{"ruta":"ios/game_data_ru_POSTSOVIET.json","lista":"frikiQuestions","indice":7,"original":"По очереди придумывайте отмазки, чтобы отменить тусовку","propuesta":"По очереди называйте отмазки, чтобы отменить встречу с друзьями"},{"ruta":"ios/game_data_ru_POSTSOVIET.json","lista":"frikiQuestions","indice":19,"original":"По очереди называйте другие способы сказать «выпить». Сленг считается","propuesta":"По очереди называйте синонимы слова «пить» (выражения тоже считаются)"}],"siguiente":["ios","challenges123",0]}
 <!-- AUDIT-END -->
