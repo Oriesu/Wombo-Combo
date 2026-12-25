@@ -208,26 +208,5 @@ No quedan dudas específicas documentadas que requieran una entrada independient
 
 ## Bloque activo de auditoría
 <!-- AUDIT-START -->
-{
-  "archivo": "game_data_tig.json",
-  "base": "1021d20cb99199956d2d27280334b33331fdaafa",
-  "blobs": {
-    "ios/game_data_tig.json": "a885c83a6f91290fd7fa737f818e4dde6b7de4b1",
-    "ios/game_data_es_ES.json": "59b6522e478f749c901a185f8d4273f6ec9a7d83",
-    "ios/game_data_en_world.json": "a9780386ab3008332f2f17dcdad957b80a311204",
-    "non_ios/game_data_tig.json": "15604fccdf801ccbdb7dad96f9694c44d4e7eaec",
-    "non_ios/game_data_es_ES.json": "753fb3522df5815761c127a0180a432e18a55575",
-    "non_ios/game_data_en_world.json": "442c4bc6e33d4b8663bbd7d4340e2fd42db11428"
-  },
-  "revisado": {
-    "ios": {},
-    "non_ios": {}
-  },
-  "cambios": [],
-  "siguiente": [
-    "ios",
-    "frikiQuestions",
-    0
-  ]
-}
+{"archivo":"game_data_tig.json","base":"1021d20cb99199956d2d27280334b33331fdaafa","blobs":{"ios/game_data_tig.json":"a885c83a6f91290fd7fa737f818e4dde6b7de4b1","ios/game_data_es_ES.json":"59b6522e478f749c901a185f8d4273f6ec9a7d83","ios/game_data_en_world.json":"a9780386ab3008332f2f17dcdad957b80a311204","non_ios/game_data_tig.json":"15604fccdf801ccbdb7dad96f9694c44d4e7eaec","non_ios/game_data_es_ES.json":"753fb3522df5815761c127a0180a432e18a55575","non_ios/game_data_en_world.json":"442c4bc6e33d4b8663bbd7d4340e2fd42db11428"},"revisado":{"ios":{"frikiQuestions":[[0,21]]},"non_ios":{}},"cambios":[{"ruta":"ios/game_data_tig.json","lista":"frikiQuestions","indice":0,"original":"በተራ anime ስማት በሉ","propuesta":"በተራ ስማት ኣኒመ በሉ"},{"ruta":"ios/game_data_tig.json","lista":"frikiQuestions","indice":2,"original":"በተራ ኤርትራዊ ምግቢ አው snack ስማት በሉ","propuesta":"በተራ ስማት ኤርትራዊ ምግቢ በሉ"},{"ruta":"ios/game_data_tig.json","lista":"frikiQuestions","indice":4,"original":"በተራ ምን ስኽራን አው hangover ለልገብኡ ነገራት በሉ","propuesta":"በተራ ምን ስኽራን ወምን ደሓሪት ስኽራን ለልገብኡ ነገራት በሉ"},{"ruta":"ios/game_data_tig.json","lista":"frikiQuestions","indice":5,"original":"በተራ የማስታወቂያ slogan በሉ","propuesta":"በተራ ናይ መወዓውዒ አባሃህላት በሉ"},{"ruta":"ios/game_data_tig.json","lista":"frikiQuestions","indice":7,"original":"በተራ ምስል ዓርከት እግል ትወጽእ ለplan እግል ትሰርዝ ምኽንያታት በሉ","propuesta":"በተራ ምስል ዓርከት እግል ትወጽእ ለዕቅድ እግል ትሰርዝ ምኽንያታት በሉ"},{"ruta":"ios/game_data_tig.json","lista":"frikiQuestions","indice":11,"original":"በተራ board game ስማት በሉ","propuesta":"በተራ እት ሰደቓ ለልትለዓቦ ለዓብ ስማት በሉ"},{"ruta":"ios/game_data_tig.json","lista":"frikiQuestions","indice":15,"original":"በተራ ሃገራት በalphabet ስርዓት በሉ","propuesta":"በተራ ሃገራት በስርዓት ፊደላት በሉ"},{"ruta":"ios/game_data_tig.json","lista":"frikiQuestions","indice":16,"original":"በተራ The Simpsons characters ስማት በሉ","propuesta":"በተራ ስማት ምን The Simpsons ለሀለዉ ገጸ ሰብ በሉ"},{"ruta":"ios/game_data_tig.json","lista":"frikiQuestions","indice":18,"original":"በተራ Kama Sutra sex positions በሉ","propuesta":"በተራ ምን ካማ ሱትራ አቐማምጣ ጾታዊ ርክብ በሉ"},{"ruta":"ios/game_data_tig.json","lista":"frikiQuestions","indice":19,"original":"በተራ «ስተ» እግል ትብሉ ካልኦት አባሃህላት በሉ። slang ድማ ልከውን","propuesta":"በተራ «ስተ» እግል ትብሉ ካልኦት አባሃህላት በሉ። ለለትትሓገዩሁ አባሃህላት ድማ ልከውን"},{"ruta":"ios/game_data_tig.json","lista":"frikiQuestions","indice":20,"original":"በተራ superhero ስማት በሉ","propuesta":"በተራ ስማት ልዕል ሓይል ለቦም ጀጋኑ በሉ"},{"ruta":"ios/game_data_tig.json","lista":"frikiQuestions","indice":21,"original":"በተራ ምን ፊልም ለክፉኣት characters ስማት በሉ","propuesta":"በተራ ስማት ምን ፊልም ለክፉኣት ገጸ ሰብ በሉ"}],"siguiente":["ios","challenges123",0]}
 <!-- AUDIT-END -->
