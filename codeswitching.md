@@ -3641,3 +3641,7 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 ### Serbio (`sr`)
 
 - Corregir mezclas de cirílico y latino en el catálogo, calcos largos y formas croatas aisladas cuando no encajan con el registro principal (*žlica*, *dupīn*, *klokan*, *kava*, *zvijezda*). Conservar los préstamos integrados al habla juvenil: *dejt, stori/story, lajkovati, seen, red flag, selfi, strip poker, toples, freestyle, rep, outfit, friendzone, pirsing*, marcas y acrónimos. Recuperar el significado de *tiracañas* como persona que flirtea; la galleta no es un reto de comida genérico.
+
+### Susu (`sus`)
+
+- Interferencia inglesa detectada: `hookup`, `relationship`, `underwear`, `butt`, `drunk`, `sober`, `masturbate`, `hangover`, `crush` (aceptable si el registro lo pide), `player`, `challenge`, `party`, `phone`, `semen donation`, `flavoured condom`, `changing room`, `pregnancy scare`, `bungee jumping`, `strip club`, `birthday`, `boyfriend`, `fake account`, `same gender`. Se sustituyen por formulaciones susu y préstamos franceses de uso comprensible, preservando nombres propios, tecnicismos y expresiones juveniles cuando proceda.
