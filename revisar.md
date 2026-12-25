@@ -162,26 +162,5 @@ No quedan dudas específicas documentadas que requieran una entrada independient
 
 ## Bloque activo de auditoría
 <!-- AUDIT-START -->
-{
-  "archivo": "game_data_pl.json",
-  "base": "4f53653f15ce679a3f76fd1344378fe59022a4b8",
-  "blobs": {
-    "ios/game_data_pl.json": "72ae1616e078bfc44f149f12a2d196c50bc7e104",
-    "ios/game_data_es_ES.json": "59b6522e478f749c901a185f8d4273f6ec9a7d83",
-    "ios/game_data_en_world.json": "a9780386ab3008332f2f17dcdad957b80a311204",
-    "non_ios/game_data_pl.json": "6bb71e9e029f84a5dde48635956574b9641aa85e",
-    "non_ios/game_data_es_ES.json": "753fb3522df5815761c127a0180a432e18a55575",
-    "non_ios/game_data_en_world.json": "442c4bc6e33d4b8663bbd7d4340e2fd42db11428"
-  },
-  "revisado": {
-    "ios": {},
-    "non_ios": {}
-  },
-  "cambios": [],
-  "siguiente": [
-    "ios",
-    "frikiQuestions",
-    0
-  ]
-}
+{"archivo":"game_data_pl.json","base":"4f53653f15ce679a3f76fd1344378fe59022a4b8","blobs":{"ios/game_data_pl.json":"72ae1616e078bfc44f149f12a2d196c50bc7e104","ios/game_data_es_ES.json":"59b6522e478f749c901a185f8d4273f6ec9a7d83","ios/game_data_en_world.json":"a9780386ab3008332f2f17dcdad957b80a311204","non_ios/game_data_pl.json":"6bb71e9e029f84a5dde48635956574b9641aa85e","non_ios/game_data_es_ES.json":"753fb3522df5815761c127a0180a432e18a55575","non_ios/game_data_en_world.json":"442c4bc6e33d4b8663bbd7d4340e2fd42db11428"},"revisado":{"ios":{"frikiQuestions":[[0,21]]},"non_ios":{}},"cambios":[{"ruta":"ios/game_data_pl.json","lista":"frikiQuestions","indice":4,"original":"Po kolei wymieniajcie skutki ostrego picia albo kaca","propuesta":"Po kolei wymieniajcie skutki upicia się albo kaca"},{"ruta":"ios/game_data_pl.json","lista":"frikiQuestions","indice":7,"original":"Po kolei wymieniajcie wymówki na odwołanie wyjścia","propuesta":"Po kolei wymieniajcie wymówki, żeby odwołać wyjście na imprezę"},{"ruta":"ios/game_data_pl.json","lista":"frikiQuestions","indice":9,"original":"Po kolei wymieniajcie piłkarzy Ekstraklasy","propuesta":"Po kolei wymieniajcie polskich piłkarzy"},{"ruta":"ios/game_data_pl.json","lista":"frikiQuestions","indice":19,"original":"Po kolei wymieniajcie inne określenia na „picie”; slang się liczy","propuesta":"Po kolei wymieniajcie synonimy słowa „pić” (potoczne zwroty też się liczą)"}],"siguiente":["ios","challenges123",0]}
 <!-- AUDIT-END -->
