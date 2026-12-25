@@ -192,26 +192,5 @@ No quedan dudas específicas documentadas que requieran una entrada independient
 
 ## Bloque activo de auditoría
 <!-- AUDIT-START -->
-{
-  "archivo": "game_data_skr.json",
-  "base": "8e5d62c38b96e16bf5986d4b7b1f6aacdb27bb1c",
-  "blobs": {
-    "ios/game_data_skr.json": "2bb7f0b3bb85a5876aceb5491079a62657d282a0",
-    "ios/game_data_es_ES.json": "59b6522e478f749c901a185f8d4273f6ec9a7d83",
-    "ios/game_data_en_world.json": "a9780386ab3008332f2f17dcdad957b80a311204",
-    "non_ios/game_data_skr.json": "b48d6efb3663ac24485f907190b79d5131693bb2",
-    "non_ios/game_data_es_ES.json": "753fb3522df5815761c127a0180a432e18a55575",
-    "non_ios/game_data_en_world.json": "442c4bc6e33d4b8663bbd7d4340e2fd42db11428"
-  },
-  "revisado": {
-    "ios": {},
-    "non_ios": {}
-  },
-  "cambios": [],
-  "siguiente": [
-    "ios",
-    "frikiQuestions",
-    0
-  ]
-}
+{"archivo":"game_data_skr.json","base":"8e5d62c38b96e16bf5986d4b7b1f6aacdb27bb1c","blobs":{"ios/game_data_skr.json":"2bb7f0b3bb85a5876aceb5491079a62657d282a0","ios/game_data_es_ES.json":"59b6522e478f749c901a185f8d4273f6ec9a7d83","ios/game_data_en_world.json":"a9780386ab3008332f2f17dcdad957b80a311204","non_ios/game_data_skr.json":"b48d6efb3663ac24485f907190b79d5131693bb2","non_ios/game_data_es_ES.json":"753fb3522df5815761c127a0180a432e18a55575","non_ios/game_data_en_world.json":"442c4bc6e33d4b8663bbd7d4340e2fd42db11428"},"revisado":{"ios":{"frikiQuestions":[[0,21]]},"non_ios":{}},"cambios":[{"ruta":"ios/game_data_skr.json","lista":"frikiQuestions","indice":0,"original":"واری-واری anime دے ناں ٻولو","propuesta":"واری واری اینیمے دے ناں ݙسو"},{"ruta":"ios/game_data_skr.json","lista":"frikiQuestions","indice":4,"original":"واری-واری نشے یا hangover دے اسر ݙسو","propuesta":"واری واری نشے یا نشہ لَہݨ دے اثر ݙسو"},{"ruta":"ios/game_data_skr.json","lista":"frikiQuestions","indice":5,"original":"واری-واری مشہور advertising slogans ٻولو","propuesta":"واری واری مشہور اشتہاراں دے نعرے ݙسو"},{"ruta":"ios/game_data_skr.json","lista":"frikiQuestions","indice":7,"original":"واری-واری باہر جان دا plan cancel کرݨ دے بہانے ݙسو","propuesta":"واری واری باہر ونڄݨ دا پروگرام رد کرݨ دے بہانے ݙسو"},{"ruta":"ios/game_data_skr.json","lista":"frikiQuestions","indice":8,"original":"واری-واری کسے مشہور سرائیکی فلم یا web series دے iconic dialogues ٻولو","propuesta":"واری واری مشہور سرائیکی ڈرامیاں یا فلماں دے مشہور ڈائیلاگ ݙسو"},{"ruta":"ios/game_data_skr.json","lista":"frikiQuestions","indice":10,"original":"واری-واری musical instruments دے ناں ٻولو","propuesta":"واری واری موسیقی دے سازاں دے ناں ݙسو"},{"ruta":"ios/game_data_skr.json","lista":"frikiQuestions","indice":11,"original":"واری-واری board games دے ناں ٻولو","propuesta":"واری واری تختے اُتے کھیڈیاں ویندیاں کھیڈاں دے ناں ݙسو"},{"ruta":"ios/game_data_skr.json","lista":"frikiQuestions","indice":12,"original":"واری-واری شراب دے brands دے ناں ٻولو","propuesta":"واری واری شراب دے برانڈاں دے ناں ݙسو"},{"ruta":"ios/game_data_skr.json","lista":"frikiQuestions","indice":15,"original":"واری-واری alphabet دے کرم اَچ دےشاں دے ناں ٻولو","propuesta":"واری واری حروفِ تہجی دی ترتیب نال ملکاں دے ناں ݙسو"},{"ruta":"ios/game_data_skr.json","lista":"frikiQuestions","indice":16,"original":"واری-واری «The Simpsons» دے characters دے ناں ٻولو","propuesta":"واری واری «The Simpsons» دے کرداراں دے ناں ݙسو"},{"ruta":"ios/game_data_skr.json","lista":"frikiQuestions","indice":17,"original":"واری-واری اےشیا دے traditional dishes دے ناں ٻولو","propuesta":"واری واری ایشیا دے روایتی کھاݨیاں دے ناں ݙسو"},{"ruta":"ios/game_data_skr.json","lista":"frikiQuestions","indice":18,"original":"واری-واری Kamasutra دیاں positions دے ناں ٻولو","propuesta":"واری واری کام سوترا دیاں جنسی وضعاں دے ناں ݙسو"},{"ruta":"ios/game_data_skr.json","lista":"frikiQuestions","indice":19,"original":"واری-واری «پیوݨ» کہن دے وکھ-وکھ طریقے یا slang ٻولو","propuesta":"واری واری «پیݨ» دے وکھرے لفظ یا عام بول چال دیاں ڳالھیں ݙسو"},{"ruta":"ios/game_data_skr.json","lista":"frikiQuestions","indice":20,"original":"واری-واری superheroes دے ناں ٻولو","propuesta":"واری واری سپر ہیروآں دے ناں ݙسو"},{"ruta":"ios/game_data_skr.json","lista":"frikiQuestions","indice":21,"original":"واری-واری فلماں دے villains دے ناں ٻولو","propuesta":"واری واری فلماں دے ولن دے ناں ݙسو"}],"siguiente":["ios","challenges123",0]}
 <!-- AUDIT-END -->
