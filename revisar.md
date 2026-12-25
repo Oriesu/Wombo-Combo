@@ -188,26 +188,5 @@ No quedan dudas específicas documentadas que requieran una entrada independient
 
 ## Bloque activo de auditoría
 <!-- AUDIT-START -->
-{
-  "archivo": "game_data_shi_MA.json",
-  "base": "cad7948d5a7e9db35f45fbf73d75c7d6fc81b3c1",
-  "blobs": {
-    "ios/game_data_shi_MA.json": "fef6ed5b3c5cf8725a9f60ce05f16f4ecaac432e",
-    "ios/game_data_es_ES.json": "59b6522e478f749c901a185f8d4273f6ec9a7d83",
-    "ios/game_data_en_world.json": "a9780386ab3008332f2f17dcdad957b80a311204",
-    "non_ios/game_data_shi_MA.json": "f37ab325422dbd44220ea12ea62e19452fa697ca",
-    "non_ios/game_data_es_ES.json": "753fb3522df5815761c127a0180a432e18a55575",
-    "non_ios/game_data_en_world.json": "442c4bc6e33d4b8663bbd7d4340e2fd42db11428"
-  },
-  "revisado": {
-    "ios": {},
-    "non_ios": {}
-  },
-  "cambios": [],
-  "siguiente": [
-    "ios",
-    "frikiQuestions",
-    0
-  ]
-}
+{"archivo":"game_data_shi_MA.json","base":"cad7948d5a7e9db35f45fbf73d75c7d6fc81b3c1","blobs":{"ios/game_data_shi_MA.json":"fef6ed5b3c5cf8725a9f60ce05f16f4ecaac432e","ios/game_data_es_ES.json":"59b6522e478f749c901a185f8d4273f6ec9a7d83","ios/game_data_en_world.json":"a9780386ab3008332f2f17dcdad957b80a311204","non_ios/game_data_shi_MA.json":"f37ab325422dbd44220ea12ea62e19452fa697ca","non_ios/game_data_es_ES.json":"753fb3522df5815761c127a0180a432e18a55575","non_ios/game_data_en_world.json":"442c4bc6e33d4b8663bbd7d4340e2fd42db11428"},"revisado":{"ios":{"frikiQuestions":[[0,21]]},"non_ios":{}},"cambios":[{"ruta":"ios/game_data_shi_MA.json","lista":"frikiQuestions","indice":0,"original":"ⵙ ⵏⵓⴱⴰ, ⵙⵎⵎⵉ ⴰⵏⵉⵎⴻ","propuesta":"ⵙ ⵏⵓⴱⴰ, ⵜⵉⵏⵉⵎ ⵉⵙⵎⵡⴰⵏ ⵏ ⴰⵏⵉⵎⵉ."},{"ruta":"ios/game_data_shi_MA.json","lista":"frikiQuestions","indice":1,"original":"ⵙ ⵏⵓⴱⴰ, ⵙⵎⵎⵉ ⵛⴰⵒⵉⵜⴰⵍⵙ ⵏ ⴻⵓⵔⵧⵒⴻ","propuesta":"ⴽⵔⴰ ⵢⴰⵏ ⵙ ⵏⵏⵓⴱⵜ ⵏⵏⵙ, ⵉⵏⵉ ⵍⵄⴰⵚⵉⵎⴰⵜ ⵏ ⵓⵔⵓⴱⴱⴰ."},{"ruta":"ios/game_data_shi_MA.json","lista":"frikiQuestions","indice":2,"original":"ⵙ ⵏⵓⴱⴰ, ⵙⵎⵎⵉ ⵎⴰⴽⵍⴰ ⵎⴰⵄⵔⵓⴼⵏ ⵙⴳ ⵜⵎⵓⵔⴰ ⵉⵎⴳⴰⵔⵔⴰⴷⵏ","propuesta":"ⵙ ⵏⵓⴱⴰ, ⵜⵉⵏⵉⵎ ⵉⵙⵎⵡⴰⵏ ⵏ ⵡⵓⵛⵛⵉⵡⴻⵏ ⵏ ⵙⵓⵙ ⴷ ⵍⵎⵖⵔⵉⴱ."},{"ruta":"ios/game_data_shi_MA.json","lista":"frikiQuestions","indice":3,"original":"ⵙ ⵏⵓⴱⴰ, ⵙⵎⵎⵉ ⴷⵉⵛⵜⴰⵜⵧⵔⵙ","propuesta":"ⴽⵔⴰ ⵢⴰⵏ ⵙ ⵏⵏⵓⴱⵜ ⵏⵏⵙ, ⵉⵏⵉ ⵉⵙⵎⵡⴰⵏ ⵏ ⴷⵉⴽⵜⴰⵜⵓⵔ."},{"ruta":"ios/game_data_shi_MA.json","lista":"frikiQuestions","indice":4,"original":"ⵙ ⵏⵓⴱⴰ, ⵙⵎⵎⵉ ⴻⴼⴼⴻⵛⵜⵙ ⵏ ⵙⴽⴰⵔ ⵏⵖ ⵀⴰⵏⴳⵧⵠⴻⵔ","propuesta":"ⴽⵔⴰ ⵢⴰⵏ ⵙ ⵏⵏⵓⴱⵜ ⵏⵏⵙ, ⵉⵏⵉ ⵍ'ⴰⵄⵔⴰⴹ ⵏ ⵍⵙⴽⵕ ⵏⵖ ⵍⵇⵔⵉⵃ ⵍⵍⵉ ⴷ-ⵉⵜⵜⴰⵙⴻⵏ ⴷⴼⴼⵉⵔ ⵏ ⵜⵉⵙⵙⵉⵜ ⵏ ⵛⵛⵔⴰⴱ."},{"ruta":"ios/game_data_shi_MA.json","lista":"frikiQuestions","indice":5,"original":"ⵙ ⵏⵓⴱⴰ, ⵙⵎⵎⵉ ⵙⵍⵧⴳⴰⵏⵙ ⵏ ⵒⵓⴱ","propuesta":"ⵙ ⵏⵓⴱⴰ, ⵜⵉⵏⵉⵎ ⵉⵏⴰⵡⴻⵏ ⵏ ⵍ'ⵉⵄⵍⴰⵏⴰⵜ."},{"ruta":"ios/game_data_shi_MA.json","lista":"frikiQuestions","indice":6,"original":"ⵙ ⵏⵓⴱⴰ, ⵙⵎⵎⵉ ⴰⵏⴰⵡⵏ ⵏ ⵉⴼⵔⴰⵅ","propuesta":"ⵙ ⵏⵓⴱⴰ, ⵜⵉⵏⵉⵎ ⴰⵏⴰⵡⵏ ⵏ ⵉⴼⵔⴰⵅ."},{"ruta":"ios/game_data_shi_MA.json","lista":"frikiQuestions","indice":7,"original":"ⵙ ⵏⵓⴱⴰ, ⵙⵎⵎⵉ ⴻⵅⵛⵓⵙⴻⵙ ⵉ ⵛⴰⵏⵛⴻⵍ ⵙⵧⵔⵜⵉⴻ","propuesta":"ⵙ ⵏⵓⴱⴰ, ⵜⵉⵏⵉⵎ ⵍⵄⴷⵕⴰⵜ ⵉ ⵓⵔ ⵔⴰⴷ ⵜⴼⴼⵖⵎ."},{"ruta":"ios/game_data_shi_MA.json","lista":"frikiQuestions","indice":8,"original":"ⵙ ⵏⵓⴱⴰ, ⵙⵎⵎⵉ ⵇⵓⵧⵜⴻⵙ ⵎⴰⵄⵔⵓⴼⵏ ⵏ ⵙⵒⵧⵏⴳⴻⴱⵧⴱ","propuesta":"ⵙ ⵏⵓⴱⴰ, ⵜⵉⵏⵉⵎ ⴰⵡⴰⵍ ⵎⴰⵄⵔⵓⴼ ⵏ SpongeBob."},{"ruta":"ios/game_data_shi_MA.json","lista":"frikiQuestions","indice":9,"original":"ⵙ ⵏⵓⴱⴰ, ⵙⵎⵎⵉ ⴼⵧⵧⵜⴱⴰⵍⵍⴻⵔⵙ ⵎⴰⵄⵔⵓⴼⵏ ⵙⴳ ⵜⵎⵓⵔⴰ ⵉⵎⴳⴰⵔⵔⴰⴷⵏ","propuesta":"ⴽⵔⴰ ⵢⴰⵏ ⵙ ⵏⵏⵓⴱⵜ ⵏⵏⵙ, ⵉⵏⵉ ⵉⵙⵎⵡⴰⵏ ⵏ ⵉⵎⵓⵔⴰⵔⵏ ⵏ ⵜⴰⴽⵓⵔⵜ ⵏ ⵓⴹⴰⵔ ⵏ ⵍⵎⵖⵔⵉⴱ."},{"ruta":"ios/game_data_shi_MA.json","lista":"frikiQuestions","indice":10,"original":"ⵙ ⵏⵓⴱⴰ, ⵙⵎⵎⵉ ⵉⵏⵙⵜⵔⵓⵎⴻⵏⵜⵙ ⵏ ⵎⵓⵙⵉⵇⵓⴻ","propuesta":"ⵙ ⵏⵓⴱⴰ, ⵜⵉⵏⵉⵎ ⵉⵙⵎⵡⴰⵏ ⵏ ⵡⴰⵍⵍⴰⵍⴻⵏ ⵏ ⵓⵥⴰⵡⴰⵏ."},{"ruta":"ios/game_data_shi_MA.json","lista":"frikiQuestions","indice":11,"original":"ⵙ ⵏⵓⴱⴰ, ⵙⵎⵎⵉ ⵊⴻⵓⵅ ⴷⴻ ⵙⵧⵛⵉⴻⵜⴻ","propuesta":"ⵙ ⵏⵓⴱⴰ, ⵜⵉⵏⵉⵎ ⵉⵙⵎⵡⴰⵏ ⵏ ⵡⵓⵔⴰⵔⴻⵏ ⵏ ⵟⵟⴰⴱⵍⴰ."},{"ruta":"ios/game_data_shi_MA.json","lista":"frikiQuestions","indice":12,"original":"ⵙ ⵏⵓⴱⴰ, ⵙⵎⵎⵉ ⵎⴰⵔⵇⵓⴻⵙ ⵏ ⴰⵍⵛⵧⵀⵧⵍ","propuesta":"ⴽⵔⴰ ⵢⴰⵏ ⵙ ⵏⵏⵓⴱⵜ ⵏⵏⵙ, ⵉⵏⵉ ⵎⴰⵔⴽⵉⵡⵉⵏ ⵏ ⵛⵛⵔⴰⴱ."},{"ruta":"ios/game_data_shi_MA.json","lista":"frikiQuestions","indice":13,"original":"ⵙ ⵏⵓⴱⴰ, ⵙⵎⵎⵉ ⵜⵉⵖⴰⵡⵙⵉⵡⵉⵏ ⵜⵥⴹⴰⵔⵜ ⴰⴷ ⵜⵙⵙⵎⵔⵙⵜ ⵖ ⵙⵙⵔⵉⵔ","propuesta":"ⵙ ⵏⵓⴱⴰ, ⵜⵉⵏⵉⵎ ⵜⵉⵖⴰⵡⵙⵉⵡⵉⵏ ⵉ ⵜⵥⴹⴰⵔⵎ ⴰⴷ ⵜⵙⵙⵎⵔⵙⵜⵎ ⵖ ⵙⵙⵔⵉⵔ."},{"ruta":"ios/game_data_shi_MA.json","lista":"frikiQuestions","indice":14,"original":"ⵙ ⵏⵓⴱⴰ, ⵙⵎⵎⵉ ⵜⵎⵓⵔⴰ ⵏ ⵙⵧⵓⵜⵀ ⴰⵎⴻⵔⵉⵛⴰ","propuesta":"ⵙ ⵏⵓⴱⴰ, ⵜⵉⵏⵉⵎ ⵜⵉⵎⵉⵣⴰⵔ ⵏ ⴰⵎⵉⵔⵉⴽⴰ ⵏ ⵓⵏⵥⵓⵍ."},{"ruta":"ios/game_data_shi_MA.json","lista":"frikiQuestions","indice":15,"original":"ⵙ ⵏⵓⴱⴰ, ⵙⵎⵎⵉ ⵜⵎⵓⵔⴰ ⵙ ⵧⵔⴷⵔⴻ ⴰⵍⵒⵀⴰⴱⴻⵜⵉⵇⵓⴻ","propuesta":"ⵙ ⵏⵓⴱⴰ, ⵜⵉⵏⵉⵎ ⵜⵉⵎⵉⵣⴰⵔ ⵙ ⵓⵙⴽⴽⵉⵍ ⴷ ⵓⵙⴽⴽⵉⵍ."},{"ruta":"ios/game_data_shi_MA.json","lista":"frikiQuestions","indice":16,"original":"ⵙ ⵏⵓⴱⴰ, ⵙⵎⵎⵉ ⵒⴻⵔⵙⵧⵏⵏⴰⴳⴻⵙ ⵏ The Simpsons","propuesta":"ⵙ ⵏⵓⴱⴰ, ⵜⵉⵏⵉⵎ ⵉⵙⵎⵡⴰⵏ ⵏ ⵎⵉⴷⴷⵏ ⵏ The Simpsons."},{"ruta":"ios/game_data_shi_MA.json","lista":"frikiQuestions","indice":17,"original":"ⵙ ⵏⵓⴱⴰ, ⵙⵎⵎⵉ ⵒⵍⴰⵜⵙ ⴰⵙⵉⴰⵜⵉⵇⵓⴻⵙ ⵎⴰⵄⵔⵓⴼⵏ","propuesta":"ⵙ ⵏⵓⴱⴰ, ⵜⵉⵏⵉⵎ ⵓⵛⵛⵉ ⴰⵎⵄⵔⵓⴼ ⵏ ⴰⵙⵢⴰ."},{"ruta":"ios/game_data_shi_MA.json","lista":"frikiQuestions","indice":18,"original":"ⵙ ⵏⵓⴱⴰ, ⵙⵎⵎⵉ ⵒⵧⵙⵉⵜⵉⵧⵏⵙ ⵏ Kama Sutra","propuesta":"ⵙ ⵏⵓⴱⴰ, ⵜⵉⵏⵉⵎ ⵍⵃⴰⵍⴰⵜ ⵏ ⵍⴷⵊⵉⵏⵙ ⵖ Kama Sutra."},{"ruta":"ios/game_data_shi_MA.json","lista":"frikiQuestions","indice":19,"original":"ⵙ ⵏⵓⴱⴰ, ⵉⵏⵉ ⵎⴰⵏⵉⴽ ⵢⴰⴹⵏ ⵜⵥⴹⴰⵔⵜ ⴰⴷ ⵜⵉⵏⵉⵜ «ⵙⵓ». ⵙⵍⴰⵏⴳ ⵓⵍⴰ ⵏⵜⵜⴰ ⵉⴷⴷⴰ","propuesta":"ⵙ ⵏⵓⴱⴰ, ⵜⵉⵏⵉⵎ ⵎⴰⵏⵉⴽ ⵢⴰⴹⵏ ⵜⵥⴹⴰⵔⵎ ⴰⴷ ⵜⵉⵏⵉⵎ «ⵙⵓ»; ⵓⵍⴰ ⴰⵡⴰⵍ ⵏ ⵜⵓⴷⴻⵔⵜ ⵏ ⴽⵓⵍⵍ ⴰⵙⵙ."},{"ruta":"ios/game_data_shi_MA.json","lista":"frikiQuestions","indice":20,"original":"ⵙ ⵏⵓⴱⴰ, ⵙⵎⵎⵉ ⵙⵓⵒⴻⵔⵀⴻⵔⵧⴻⵙ","propuesta":"ⵙ ⵏⵓⴱⴰ, ⵜⵉⵏⵉⵎ ⵉⵙⵎⵡⴰⵏ ⵏ ⵉⴱⵟⵟⴰⵍⴻⵏ ⵏ ⴽⵓⵎⵉⴽⵙ."},{"ruta":"ios/game_data_shi_MA.json","lista":"frikiQuestions","indice":21,"original":"ⵙ ⵏⵓⴱⴰ, ⵙⵎⵎⵉ ⵠⵉⵍⵍⴰⵉⵏⵙ ⵏ ⴼⵉⵍⵎⵙ","propuesta":"ⵙ ⵏⵓⴱⴰ, ⵜⵉⵏⵉⵎ ⵉⵙⵎⵡⴰⵏ ⵏ ⵉⵎⵛⵓⵎⴻⵏ ⵏ ⴼⵉⵍⵎ."}],"siguiente":["ios","challenges123",0]}
 <!-- AUDIT-END -->
