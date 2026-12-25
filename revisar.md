@@ -184,26 +184,5 @@ No quedan dudas específicas documentadas que requieran una entrada independient
 
 ## Bloque activo de auditoría
 <!-- AUDIT-START -->
-{
-  "archivo": "game_data_sg.json",
-  "base": "92de716fcb2f356464046dbd42760e9ba7af8bd3",
-  "blobs": {
-    "ios/game_data_sg.json": "cba00191478614d73affd8d590e8eed53d1f6c5e",
-    "ios/game_data_es_ES.json": "59b6522e478f749c901a185f8d4273f6ec9a7d83",
-    "ios/game_data_en_world.json": "a9780386ab3008332f2f17dcdad957b80a311204",
-    "non_ios/game_data_sg.json": "2d580e0b506793e0799cfd3b1009c78ad0a749a7",
-    "non_ios/game_data_es_ES.json": "753fb3522df5815761c127a0180a432e18a55575",
-    "non_ios/game_data_en_world.json": "442c4bc6e33d4b8663bbd7d4340e2fd42db11428"
-  },
-  "revisado": {
-    "ios": {},
-    "non_ios": {}
-  },
-  "cambios": [],
-  "siguiente": [
-    "ios",
-    "frikiQuestions",
-    0
-  ]
-}
+{"archivo":"game_data_sg.json","base":"92de716fcb2f356464046dbd42760e9ba7af8bd3","blobs":{"ios/game_data_sg.json":"cba00191478614d73affd8d590e8eed53d1f6c5e","ios/game_data_es_ES.json":"59b6522e478f749c901a185f8d4273f6ec9a7d83","ios/game_data_en_world.json":"a9780386ab3008332f2f17dcdad957b80a311204","non_ios/game_data_sg.json":"2d580e0b506793e0799cfd3b1009c78ad0a749a7","non_ios/game_data_es_ES.json":"753fb3522df5815761c127a0180a432e18a55575","non_ios/game_data_en_world.json":"442c4bc6e33d4b8663bbd7d4340e2fd42db11428"},"revisado":{"ios":{"frikiQuestions":[[0,21]]},"non_ios":{}},"cambios":[{"ruta":"ios/game_data_sg.json","lista":"frikiQuestions","indice":1,"original":"Na tour ti i, tene capital ti Europe","propuesta":"Na tour ti i, tene iri ti akota gbata ti Europe."},{"ruta":"ios/game_data_sg.json","lista":"frikiQuestions","indice":3,"original":"Na tour ti i, tene adictateur","propuesta":"Na tour ti i, tene iri ti adictateur."},{"ruta":"ios/game_data_sg.json","lista":"frikiQuestions","indice":4,"original":"Na tour ti i, tene ye so alcool wala gueule de bois asala na tere","propuesta":"Na tour ti i, tene aye so anyon ti mingi wala mal de tête ti peko asala na tere."},{"ruta":"ios/game_data_sg.json","lista":"frikiQuestions","indice":6,"original":"Na tour ti i, tene adiki nde nde","propuesta":"Na tour ti i, tene akobe ti andeke nde nde."},{"ruta":"ios/game_data_sg.json","lista":"frikiQuestions","indice":7,"original":"Na tour ti i, tene aexcuse ti annuler sortie","propuesta":"Na tour ti i, tene aye so mo lingbi tene ti gue na ndo oko pepe."},{"ruta":"ios/game_data_sg.json","lista":"frikiQuestions","indice":8,"original":"Na tour ti i, tene artiste wala chanson ti Beafrika so azo mingi ahinga","propuesta":"Na tour ti i, tene atene so azo ahinga na afilm wala série ti Beafrika."},{"ruta":"ios/game_data_sg.json","lista":"frikiQuestions","indice":9,"original":"Na tour ti i, tene joueurs ti equipe nationale ti football ti Beafrika","propuesta":"Na tour ti i, tene iri ti azo so asala football na équipe nationale ti Beafrika."},{"ruta":"ios/game_data_sg.json","lista":"frikiQuestions","indice":10,"original":"Na tour ti i, tene ainstrument ti musique","propuesta":"Na tour ti i, tene aye so azo asara kua na ni ti sala musique."},{"ruta":"ios/game_data_sg.json","lista":"frikiQuestions","indice":14,"original":"Na tour ti i, tene afestival ti musique so azo ahinga","propuesta":"Na tour ti i, tene iri ti akodro ti Amérique du Sud."},{"ruta":"ios/game_data_sg.json","lista":"frikiQuestions","indice":15,"original":"Na tour ti i, tene airi ti azo na ordre alphabetique","propuesta":"Na tour ti i, tene iri ti akodro na ordre alphabétique."},{"ruta":"ios/game_data_sg.json","lista":"frikiQuestions","indice":19,"original":"Na tour ti i, tene afacon nde nde ti tene «nyon»","propuesta":"Na tour ti i, tene afacon nde nde ti tene «nyon» (même na atene)."}],"siguiente":["ios","challenges123",0]}
 <!-- AUDIT-END -->
