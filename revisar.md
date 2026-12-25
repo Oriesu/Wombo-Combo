@@ -166,26 +166,5 @@ No quedan dudas específicas documentadas que requieran una entrada independient
 
 ## Bloque activo de auditoría
 <!-- AUDIT-START -->
-{
-  "archivo": "game_data_pt_BR.json",
-  "base": "d0b78a6643769d6f2ec383730587d30b025b7282",
-  "blobs": {
-    "ios/game_data_pt_BR.json": "251c80f7d19f5d996fc56da93e60b3834d27bbb4",
-    "ios/game_data_es_ES.json": "59b6522e478f749c901a185f8d4273f6ec9a7d83",
-    "ios/game_data_en_world.json": "a9780386ab3008332f2f17dcdad957b80a311204",
-    "non_ios/game_data_pt_BR.json": "fac44915f1743ca2e8480caa9e4b95d18f7067db",
-    "non_ios/game_data_es_ES.json": "753fb3522df5815761c127a0180a432e18a55575",
-    "non_ios/game_data_en_world.json": "442c4bc6e33d4b8663bbd7d4340e2fd42db11428"
-  },
-  "revisado": {
-    "ios": {},
-    "non_ios": {}
-  },
-  "cambios": [],
-  "siguiente": [
-    "ios",
-    "frikiQuestions",
-    0
-  ]
-}
+{"archivo":"game_data_pt_BR.json","base":"d0b78a6643769d6f2ec383730587d30b025b7282","blobs":{"ios/game_data_pt_BR.json":"251c80f7d19f5d996fc56da93e60b3834d27bbb4","ios/game_data_es_ES.json":"59b6522e478f749c901a185f8d4273f6ec9a7d83","ios/game_data_en_world.json":"a9780386ab3008332f2f17dcdad957b80a311204","non_ios/game_data_pt_BR.json":"fac44915f1743ca2e8480caa9e4b95d18f7067db","non_ios/game_data_es_ES.json":"753fb3522df5815761c127a0180a432e18a55575","non_ios/game_data_en_world.json":"442c4bc6e33d4b8663bbd7d4340e2fd42db11428"},"revisado":{"ios":{"frikiQuestions":[[0,21]]},"non_ios":{}},"cambios":[{"ruta":"ios/game_data_pt_BR.json","lista":"frikiQuestions","indice":1,"original":"Em turnos, falem capitais da Europa","propuesta":"Em turnos, falem nomes de capitais da Europa"},{"ruta":"ios/game_data_pt_BR.json","lista":"frikiQuestions","indice":13,"original":"Em turnos, falem objetos para usar na cama","propuesta":"Em turnos, falem nomes de objetos para usar na cama"},{"ruta":"ios/game_data_pt_BR.json","lista":"frikiQuestions","indice":15,"original":"Em turnos, falem países em ordem alfabética","propuesta":"Em turnos, falem nomes de países em ordem alfabética"},{"ruta":"ios/game_data_pt_BR.json","lista":"frikiQuestions","indice":16,"original":"Em turnos, falem personagens de Os Simpsons","propuesta":"Em turnos, falem nomes de personagens de Os Simpsons"}],"siguiente":["ios","challenges123",0]}
 <!-- AUDIT-END -->
