@@ -3722,3 +3722,7 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 ### Turco (`tr`)
 
 - Corregir `Mime zamanı` → `Sessiz sinema`/`pandomim`; mantener los anglicismos juveniles asentados (`stalk`, `shot`, `nude`, `squat`, `selfie`, `strip poker`, `friendzone`, `red flag`, `twerk`, `fuckboy`) y nombres comerciales disponibles. No confundir préstamo natural con texto en otro idioma.
+
+### Tsonga (`ts`)
+
+- Interferencias contextuales revisadas: `swig`, `masturbate-a`, `hook-up`, `partner`, `sexual orientation`, `wet dream`, `threesome`, `porn movie`, `job interview`, `body part`, `drive licence`, `profile photo`, `rhombus` y otras mezclas flexionadas. No convertir esta lista en prohibición de préstamos juveniles establecidos (`strip poker`, `topless`, `crush`, `selfie`, `app`, etc.). Se compararon además los originales no latinos/coincidencias y términos técnicos; los nombres propios y las marcas no son interferencias por sí mismos.
