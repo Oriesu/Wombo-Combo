@@ -3612,4 +3612,8 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 ### Shan (`shn`)
 
 - Intrusiones de signos tailandeses en palabras shan: `ยี่`, `ี`, `่` (p. ej. `ယี่ႁေႃႈ` → `ယီႈႁေႃႈ`); revisar por escritura/Unicode. Evitar frases inglesas literales y pares Impostor artificiales por adjetivos de tamaño, color, edad; preservar marcas, tecnicismos y préstamos reconocibles cuando aportan naturalidad.
-- `တူတ်ႈ` (pedo), no confundir con `ဢိူဝ်ႇဢွၵ်ႇ` (eructo); `ၵူၼ်းၽႃႇလဝ်ႈ` es camarero/barista, no ligón. Revisar `ၵဝ်ၶႃႈ` formal frente a `ၵဝ်` coloquial según voz. 
+- `တူတ်ႈ` (pedo), no confundir con `ဢိူဝ်ႇဢွၵ်ႇ` (eructo); `ၵူၼ်းၽႃႇလဝ်ႈ` es camarero/barista, no ligón. Revisar `ၵဝ်ၶႃႈ` formal frente a `ၵဝ်` coloquial según voz.
+
+### Cingalés (`si`)
+
+- Falsos calcos: `සාදය` (fiesta, no partido político), `උස්සන්න එක` (ascensor → `ලිෆ්ට් එක`), `කට්ටලය කරගන්න` (ligar → `සෙට් කරගන්න`), `වාක්‍යය දාන්න`, `මිරිස් වැඩි පණිවිඩය` (mensaje picante → `සරාගී මැසේජ් එක`), `උගුරෙන් වාතය පිටවීම` (eructo → `ගුඩුස් යවන්න`), `වාතය පිටවීම` (pedo → `පඩයක් ඇරලා`). Evitar construcciones redundantes como `කරන්න කරන`, `...ය එකක්`, `... කිරීම කරලා` y el cambio abrupto de `මම කවදාවත් ... නැහැ` juvenil a `මම කිසි විටෙකත් ... නැත` formal. No eliminar los préstamos habituales del público objetivo. Pares ficticios por tamaño/edad/limpieza reconstruidos.
