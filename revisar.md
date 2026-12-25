@@ -200,26 +200,5 @@ No quedan dudas específicas documentadas que requieran una entrada independient
 
 ## Bloque activo de auditoría
 <!-- AUDIT-START -->
-{
-  "archivo": "game_data_sw.json",
-  "base": "cf351d844894714478ece9631da51d4d17ea77b9",
-  "blobs": {
-    "ios/game_data_sw.json": "c6925acac62d5b0ce039d912690a7c0adb528f0c",
-    "ios/game_data_es_ES.json": "59b6522e478f749c901a185f8d4273f6ec9a7d83",
-    "ios/game_data_en_world.json": "a9780386ab3008332f2f17dcdad957b80a311204",
-    "non_ios/game_data_sw.json": "e968d0cb82ec6197d8110de1adb41c9888b09e91",
-    "non_ios/game_data_es_ES.json": "753fb3522df5815761c127a0180a432e18a55575",
-    "non_ios/game_data_en_world.json": "442c4bc6e33d4b8663bbd7d4340e2fd42db11428"
-  },
-  "revisado": {
-    "ios": {},
-    "non_ios": {}
-  },
-  "cambios": [],
-  "siguiente": [
-    "ios",
-    "frikiQuestions",
-    0
-  ]
-}
+{"archivo":"game_data_sw.json","base":"cf351d844894714478ece9631da51d4d17ea77b9","blobs":{"ios/game_data_sw.json":"c6925acac62d5b0ce039d912690a7c0adb528f0c","ios/game_data_es_ES.json":"59b6522e478f749c901a185f8d4273f6ec9a7d83","ios/game_data_en_world.json":"a9780386ab3008332f2f17dcdad957b80a311204","non_ios/game_data_sw.json":"e968d0cb82ec6197d8110de1adb41c9888b09e91","non_ios/game_data_es_ES.json":"753fb3522df5815761c127a0180a432e18a55575","non_ios/game_data_en_world.json":"442c4bc6e33d4b8663bbd7d4340e2fd42db11428"},"revisado":{"ios":{"frikiQuestions":[[0,21]]},"non_ios":{}},"cambios":[{"ruta":"ios/game_data_sw.json","lista":"frikiQuestions","indice":4,"original":"Kwa zamu, tajeni madhara ya kulewa au hali ya baada ya ulevi","propuesta":"Kwa zamu, tajeni athari za ulevi au hangover"},{"ruta":"ios/game_data_sw.json","lista":"frikiQuestions","indice":7,"original":"Kwa zamu, tajeni visingizio vya kufuta mpango wa kutoka","propuesta":"Kwa zamu, tajeni visingizio vya kufuta mipango ya kutoka"},{"ruta":"ios/game_data_sw.json","lista":"frikiQuestions","indice":9,"original":"Kwa zamu, tajeni wachezaji maarufu wa soka kutoka Afrika Mashariki na eneo la Maziwa Makuu","propuesta":"Kwa zamu, tajeni wanasoka kutoka Afrika Mashariki na eneo la Maziwa Makuu"},{"ruta":"ios/game_data_sw.json","lista":"frikiQuestions","indice":17,"original":"Kwa zamu, tajeni vyakula maarufu vya Asia","propuesta":"Kwa zamu, tajeni vyakula vya jadi vya Asia"},{"ruta":"ios/game_data_sw.json","lista":"frikiQuestions","indice":18,"original":"Kwa zamu, tajeni mikao ya Kama Sutra","propuesta":"Kwa zamu, tajeni mikao ya ngono ya Kama Sutra"},{"ruta":"ios/game_data_sw.json","lista":"frikiQuestions","indice":21,"original":"Kwa zamu, tajeni wabaya wa filamu","propuesta":"Kwa zamu, tajeni wahalifu maarufu wa kwenye filamu"}],"siguiente":["ios","challenges123",0]}
 <!-- AUDIT-END -->
