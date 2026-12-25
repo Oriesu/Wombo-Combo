@@ -3686,3 +3686,7 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 ### Tayiko (`tg`)
 
 - Contaminación uzbeka (`Мен ҳеч қачон`, `жамоани`, `қўллаб-қувватламаганман`); préstamos contextuales poco naturales `slow motion`, `friendzone`, `sex-friend`, `crush`, `сталк`, `краш`, `фоллов`, `догги`, `войс`, `пуш-ап`, `slow`, `апп`, `ред-флаг`. Se retienen `лайк`, `сторис`, `селфи`, `чат`, `рэп` y otros préstamos realmente utilizables por jóvenes, así como las marcas. No reemplazar palabras automáticamente sin contexto.
+
+### Tailandés (`th`)
+
+- Comprobar `porn`, `sex toy`, `sex shop`, `oral sex`, `phone sex`, `anal sex`, `threesome`, `hook up`, `guilty pleasure`, `flaming shot`, `French kiss`, `micropenis`, `surprise shot`, `clitoris`, `burpee`, `shapewear`, `titjob`, `orgy`, `clitoral suction toy`, `magic mushrooms`, `high`, `flip cup`, `bottle flip`, `pre-party`, `New Year's resolution`, `subscription`, `string theory`, `reality TV`, `bro`. Conservar grafía de marcas y extranjerismos con uso juvenil probado (por ejemplo, Tinder, LINE, TikTok, Wi-Fi, GPS, BDSM), además de préstamos tailandeses naturales como เซ็กซ์, สตอรี่, ไลก์, ดราม่า y เซลฟี่.
