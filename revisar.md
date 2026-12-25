@@ -200,26 +200,5 @@ No quedan dudas específicas documentadas que requieran una entrada independient
 
 ## Bloque activo de auditoría
 <!-- AUDIT-START -->
-{
-  "archivo": "game_data_swb.json",
-  "base": "a0b40a02f35d38d8014ddccdf4596159ce69cf39",
-  "blobs": {
-    "ios/game_data_swb.json": "1805836b962b167b5dc2bd2db3c33c5fa0ddebb1",
-    "ios/game_data_es_ES.json": "59b6522e478f749c901a185f8d4273f6ec9a7d83",
-    "ios/game_data_en_world.json": "a9780386ab3008332f2f17dcdad957b80a311204",
-    "non_ios/game_data_swb.json": "85bf42ec24a1c139a763d4f51a412e5404f8c556",
-    "non_ios/game_data_es_ES.json": "753fb3522df5815761c127a0180a432e18a55575",
-    "non_ios/game_data_en_world.json": "442c4bc6e33d4b8663bbd7d4340e2fd42db11428"
-  },
-  "revisado": {
-    "ios": {},
-    "non_ios": {}
-  },
-  "cambios": [],
-  "siguiente": [
-    "ios",
-    "frikiQuestions",
-    0
-  ]
-}
+{"archivo":"game_data_swb.json","base":"a0b40a02f35d38d8014ddccdf4596159ce69cf39","blobs":{"ios/game_data_swb.json":"1805836b962b167b5dc2bd2db3c33c5fa0ddebb1","ios/game_data_es_ES.json":"59b6522e478f749c901a185f8d4273f6ec9a7d83","ios/game_data_en_world.json":"a9780386ab3008332f2f17dcdad957b80a311204","non_ios/game_data_swb.json":"85bf42ec24a1c139a763d4f51a412e5404f8c556","non_ios/game_data_es_ES.json":"753fb3522df5815761c127a0180a432e18a55575","non_ios/game_data_en_world.json":"442c4bc6e33d4b8663bbd7d4340e2fd42db11428"},"revisado":{"ios":{"frikiQuestions":[[0,21]]},"non_ios":{}},"cambios":[{"ruta":"ios/game_data_swb.json","lista":"frikiQuestions","indice":1,"original":"Ha zamu, namurongoe masiwa au makundi ya masiwa ya Bahari Hindi","propuesta":"Ha zamu, namurongoe miji mikuu ya Ulaya"},{"ruta":"ios/game_data_swb.json","lista":"frikiQuestions","indice":2,"original":"Ha zamu, namurongoe zahahula au snacks za Masiwa ya Komori","propuesta":"Ha zamu, namurongoe zahahula za jadi za Masiwa ya Komori"},{"ruta":"ios/game_data_swb.json","lista":"frikiQuestions","indice":4,"original":"Ha zamu, namurongoe madhara ya kulewa au hangover","propuesta":"Ha zamu, namurongoe madhara ya ulewa au gueule de bois"},{"ruta":"ios/game_data_swb.json","lista":"frikiQuestions","indice":6,"original":"Ha zamu, namurongoe aina za ndege","propuesta":"Ha zamu, namurongoe aina za nyuni"},{"ruta":"ios/game_data_swb.json","lista":"frikiQuestions","indice":7,"original":"Ha zamu, namurongoe visingizio vya kufuta mpango wa uroha","propuesta":"Ha zamu, namurongoe excuses za ufuta mpango wa uroha"},{"ruta":"ios/game_data_swb.json","lista":"frikiQuestions","indice":8,"original":"Ha zamu, namurongoe mitindo ya musiki au mzino isikilikanao Masiwa ya Komori","propuesta":"Ha zamu, namurongoe maneno maarufu ya série za TV za Komori"},{"ruta":"ios/game_data_swb.json","lista":"frikiQuestions","indice":9,"original":"Ha zamu, namurongoe wasanii wajulikanao Masiwa ya Komori","propuesta":"Ha zamu, namurongoe wachezaji wa foot wa Masiwa ya Komori"},{"ruta":"ios/game_data_swb.json","lista":"frikiQuestions","indice":10,"original":"Ha zamu, namurongoe ala za muziki","propuesta":"Ha zamu, namurongoe instruments za musiki"},{"ruta":"ios/game_data_swb.json","lista":"frikiQuestions","indice":12,"original":"Ha zamu, namurongoe zahunwa zajulikanao Masiwa ya Komori","propuesta":"Ha zamu, namurongoe marques za pombe"},{"ruta":"ios/game_data_swb.json","lista":"frikiQuestions","indice":13,"original":"Ha zamu, namurongoe zintru vinavyoweza kutumika kitandani","propuesta":"Ha zamu, namurongoe zintru za urumia shitandrani"},{"ruta":"ios/game_data_swb.json","lista":"frikiQuestions","indice":14,"original":"Ha zamu, namurongoe nchi za Amerika ya Kusini","propuesta":"Ha zamu, namurongoe ntsi za Amerika ya Kusini"},{"ruta":"ios/game_data_swb.json","lista":"frikiQuestions","indice":15,"original":"Ha zamu, namurongoe nchi kwa mpangilio wa alfabeti","propuesta":"Ha zamu, namurongoe ntsi ha ordre alphabétique"},{"ruta":"ios/game_data_swb.json","lista":"frikiQuestions","indice":17,"original":"Ha zamu, namurongoe zahahula maarufu vya Asia","propuesta":"Ha zamu, namurongoe zahahula za jadi za Asia"},{"ruta":"ios/game_data_swb.json","lista":"frikiQuestions","indice":19,"original":"Ha zamu, namurongoe njia nyingine za urongoa “hunwa”. Misimu ya kawaida inaruhusiwa","propuesta":"Ha zamu, namurongoe namna nyingine za urongoa “hunwa”. Misimu inaruhusiwa"},{"ruta":"ios/game_data_swb.json","lista":"frikiQuestions","indice":20,"original":"Ha zamu, namurongoe mashujaa wenye nguvu za ajabu","propuesta":"Ha zamu, namurongoe super-héros"},{"ruta":"ios/game_data_swb.json","lista":"frikiQuestions","indice":21,"original":"Ha zamu, namurongoe wabaya wa filamu","propuesta":"Ha zamu, namurongoe méchants za filamu"}],"siguiente":["ios","challenges123",0]}
 <!-- AUDIT-END -->
