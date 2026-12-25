@@ -3510,3 +3510,7 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 ### Panyabí de Pakistán (`pa_PK`)
 
 - Buscar intrusiones de devanagari/gurmukhi y calcos o transliteraciones hindi: کانک/کاںک، دکھاای، واکتی، شبد، دےش، ارتھ، بدھیمان، سپشٹ، اپرادھ، آلسی، پڑوسیوں، پھلم. Sustituir en contexto por panyabí natural (ملک، لفظ، گوانڈھی, etc.). No confundir préstamo habitual con interferencia. Préstamos juveniles naturales como سیکس، کس، فلرٹ، پارٹنر، ایکس، ڈیٹ، کرش، سٹوری، لائیک، شاٹ، سٹرپ پوکر y ٹاپ لیس se conservan; marcas/títulos internacionales pueden mantener grafía oficial.
+
+### Pidgin nigeriano (`pcm`)
+
+- Un término inglés compartido no es por sí mismo codeswitching: las etiquetas breves del Impostor pueden conservar nombres comunes ingleses y préstamos naturales. En frases revisar la morfosintaxis pidgin, calcos (e.g. 'take turns' reiterado, 'I dey get threesome', 'Dem invite you party'), términos hispanos accidentales (foto/fotos → photo/photos en este bloque), y distinguir toast de kiss/hook up y knack. Se admiten strip poker, topless, DM, crush, selfie, twerk, marcas y títulos.
