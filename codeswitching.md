@@ -3592,3 +3592,7 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 ### Sindhi de Pakistán (`sd_PK`)
 
 - Se corrigieron intrusiones inglesas recurrentes: `guess`, `fail`, `success`, `backward`, `whisper`, `staring contest`, `position`, `underwear`, `hookup`, `cheat`, `stalk`, `masturbate`, `virginity`, `turn on`, `private parts`, `drink`, `shot`, `partner`, `boss`, `photo`, `upload`, `story`, `message`, `breakup`, `birthday`, `weekday`, `push-ups`, `burpees`, `flip cup`, `toast`, `member`, `team`; conservar únicamente préstamos integrados o nombres propios fiables, principalmente en escritura árabe, y revisar el significado contextual. No sustituir automáticamente marcas ni tecnicismos populares.
+
+### Sami septentrional (`se`)
+
+- Detectar cadenas enteras de inglés (`I have never`, `Each player chooses...`, `For two rounds...`), falsos pares posesivos, intrusiones ajenas como `pysttis`, `spittet`, `fallschirmmain`, `coin` y `fremmefámus`. Distinguir préstamos naturales juveniles e internacionales de interferencia; revisar las formas negativas perfectivas `In leat goassege` y no aplicar sustituciones a condicionales.
