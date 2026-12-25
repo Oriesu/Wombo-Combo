@@ -202,26 +202,5 @@ No quedan dudas específicas documentadas que requieran una entrada independient
 
 ## Bloque activo de auditoría
 <!-- AUDIT-START -->
-{
-  "archivo": "game_data_tet.json",
-  "base": "9546daa610fe8f68c72b0ac1af687c999a1cfb7e",
-  "blobs": {
-    "ios/game_data_tet.json": "8e86cc56758cacef07181b067db58d1010c2aac4",
-    "ios/game_data_es_ES.json": "59b6522e478f749c901a185f8d4273f6ec9a7d83",
-    "ios/game_data_en_world.json": "a9780386ab3008332f2f17dcdad957b80a311204",
-    "non_ios/game_data_tet.json": "eb901b81d260a0ad80a7eb31af2f9f5da002cdea",
-    "non_ios/game_data_es_ES.json": "753fb3522df5815761c127a0180a432e18a55575",
-    "non_ios/game_data_en_world.json": "442c4bc6e33d4b8663bbd7d4340e2fd42db11428"
-  },
-  "revisado": {
-    "ios": {},
-    "non_ios": {}
-  },
-  "cambios": [],
-  "siguiente": [
-    "ios",
-    "frikiQuestions",
-    0
-  ]
-}
+{"archivo":"game_data_tet.json","base":"9546daa610fe8f68c72b0ac1af687c999a1cfb7e","blobs":{"ios/game_data_tet.json":"8e86cc56758cacef07181b067db58d1010c2aac4","ios/game_data_es_ES.json":"59b6522e478f749c901a185f8d4273f6ec9a7d83","ios/game_data_en_world.json":"a9780386ab3008332f2f17dcdad957b80a311204","non_ios/game_data_tet.json":"eb901b81d260a0ad80a7eb31af2f9f5da002cdea","non_ios/game_data_es_ES.json":"753fb3522df5815761c127a0180a432e18a55575","non_ios/game_data_en_world.json":"442c4bc6e33d4b8663bbd7d4340e2fd42db11428"},"revisado":{"ios":{"frikiQuestions":[[0,21]]},"non_ios":{}},"cambios":[{"ruta":"ios/game_data_tet.json","lista":"frikiQuestions","indice":1,"original":"Tuir malu, temi kapitál nasaun sira iha Ázia Sudeste","propuesta":"Tuir malu, temi kapitál nasaun sira iha Ázia"},{"ruta":"ios/game_data_tet.json","lista":"frikiQuestions","indice":4,"original":"Tuir malu, temi efeitu husi lanu ka ressaca","propuesta":"Tuir malu, temi efeitu sira husi lanu ka ressaka"},{"ruta":"ios/game_data_tet.json","lista":"frikiQuestions","indice":6,"original":"Tuir malu, temi espésie manu-fulun sira","propuesta":"Tuir malu, temi tipu manu fuik sira"},{"ruta":"ios/game_data_tet.json","lista":"frikiQuestions","indice":7,"original":"Tuir malu, temi deskulpa atu kansela plan sai","propuesta":"Tuir malu, temi deskulpa atu kansela planu atu sai kalan"},{"ruta":"ios/game_data_tet.json","lista":"frikiQuestions","indice":11,"original":"Tuir malu, temi jogu tabuleiru sira","propuesta":"Tuir malu, temi jogu tabuleiru sira-nia naran"},{"ruta":"ios/game_data_tet.json","lista":"frikiQuestions","indice":14,"original":"Tuir malu, temi festa no festivál Timor-Leste nian","propuesta":"Tuir malu, temi nasaun sira iha Amérika Súl"},{"ruta":"ios/game_data_tet.json","lista":"frikiQuestions","indice":15,"original":"Tuir malu, temi naran ema tuir orden alfabetiku","propuesta":"Tuir malu, temi naran nasaun sira tuir orden alfabétika"},{"ruta":"ios/game_data_tet.json","lista":"frikiQuestions","indice":19,"original":"Tuir malu, temi dalan seluk atu dehan \"hemu\"; jíria mos vale","propuesta":"Tuir malu, temi liafuan seluk atu dehan «hemu»; liafuan kolokial mós bele"}],"siguiente":["ios","challenges123",0]}
 <!-- AUDIT-END -->
