@@ -3514,3 +3514,7 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 ### Pidgin nigeriano (`pcm`)
 
 - Un término inglés compartido no es por sí mismo codeswitching: las etiquetas breves del Impostor pueden conservar nombres comunes ingleses y préstamos naturales. En frases revisar la morfosintaxis pidgin, calcos (e.g. 'take turns' reiterado, 'I dey get threesome', 'Dem invite you party'), términos hispanos accidentales (foto/fotos → photo/photos en este bloque), y distinguir toast de kiss/hook up y knack. Se admiten strip poker, topless, DM, crush, selfie, twerk, marcas y títulos.
+
+### Polaco (`pl`)
+
+- Revisar calcos como 'niesławna osoba' (no famosa, no infame), 'kierowca tira-palacz', 'zabieg' por trámite administrativo, 'ocena, którą muszę zdać', 'technicznie fikcją', 'przedmiot nieożywiony' por objeto no diseñado para ello. Evitar masculino o femenino único por error y desdoblamientos farragosos cuando una construcción neutra natural funciona. No eliminar automáticamente préstamos vivos (lajk, fejk, crush, outfit, story, selfie, DM, FWB, darkroom, strip poker, topless, burpees, twerk, streamer/stream, BLIK, hubieran de flexionarse según uso polaco).
