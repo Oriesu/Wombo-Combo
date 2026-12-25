@@ -3604,3 +3604,7 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 ### Tashelhit latino (`shi_Latn_MA`)
 
 - Señales de interferencia cabilia: `ara` posverbal, `deg`, `neɣ`; comprobar contexto y sustituir por formas del Souss. Detectar frases completas `I have never`, `Would you rather`, `Who is most likely`, así como etiquetas Impostor artificiales por posesivos. Francés/dariya asentados y nombres propios pueden ser naturales; no eliminar mecánicamente.
+
+### Tashelhit tifinagh (`shi_MA`)
+
+- Detectar interferencia inglesa/francesa escrita en tifinagh: `ⵇⵓⴻⵙⵜⵉⵧⵏⵙ`, `ⵙⴻⵏⵜⴻⵏⵛⴻⵙ`, `ⵛⵀⴰⵍⵍⴻⵏⴳⴻⵙ`, `ⵒⵔⴻⵎⵉⴻⵔⴻ`, `ⴻⵇⵓⵉⵒⴻ`, `ⵍⵉⴳⵀⵜ`, `ⵒⴰⵔⵜⵏⴻⵔ`, `ⵙⴻⵅⵓⴰⵍ`, `ⵀⴰⵏⴳⵧⵠⴻⵔ`, `ⵊⵧⵓⴻⵓⵔ` y cadenas inglesas completas de equipos. No confundir transliteración mecánica con localización natural; mantener marcas y préstamos verdaderamente reconocibles.
