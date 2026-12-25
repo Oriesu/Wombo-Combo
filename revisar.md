@@ -204,26 +204,5 @@ No quedan dudas específicas documentadas que requieran una entrada independient
 
 ## Bloque activo de auditoría
 <!-- AUDIT-START -->
-{
-  "archivo": "game_data_th.json",
-  "base": "77a7f166fda0433851242723d28ca2c08329452b",
-  "blobs": {
-    "ios/game_data_th.json": "817146b971adaf527dc68e9f4af411df9b9a26c9",
-    "ios/game_data_es_ES.json": "59b6522e478f749c901a185f8d4273f6ec9a7d83",
-    "ios/game_data_en_world.json": "a9780386ab3008332f2f17dcdad957b80a311204",
-    "non_ios/game_data_th.json": "28bd0a2af905e9d37297a22171fc954711766308",
-    "non_ios/game_data_es_ES.json": "753fb3522df5815761c127a0180a432e18a55575",
-    "non_ios/game_data_en_world.json": "442c4bc6e33d4b8663bbd7d4340e2fd42db11428"
-  },
-  "revisado": {
-    "ios": {},
-    "non_ios": {}
-  },
-  "cambios": [],
-  "siguiente": [
-    "ios",
-    "frikiQuestions",
-    0
-  ]
-}
+{"archivo":"game_data_th.json","base":"77a7f166fda0433851242723d28ca2c08329452b","blobs":{"ios/game_data_th.json":"817146b971adaf527dc68e9f4af411df9b9a26c9","ios/game_data_es_ES.json":"59b6522e478f749c901a185f8d4273f6ec9a7d83","ios/game_data_en_world.json":"a9780386ab3008332f2f17dcdad957b80a311204","non_ios/game_data_th.json":"28bd0a2af905e9d37297a22171fc954711766308","non_ios/game_data_es_ES.json":"753fb3522df5815761c127a0180a432e18a55575","non_ios/game_data_en_world.json":"442c4bc6e33d4b8663bbd7d4340e2fd42db11428"},"revisado":{"ios":{"frikiQuestions":[[0,21]]},"non_ios":{}},"cambios":[{"ruta":"ios/game_data_th.json","lista":"frikiQuestions","indice":1,"original":"ผลัดกันบอกชื่อเมืองหลวงในยุโรป","propuesta":"ผลัดกันบอกชื่อเมืองหลวงในเอเชีย"},{"ruta":"ios/game_data_th.json","lista":"frikiQuestions","indice":2,"original":"ผลัดกันบอกชื่ออาหารดังจากประเทศต่าง ๆ","propuesta":"ผลัดกันบอกชื่ออาหารไทย"},{"ruta":"ios/game_data_th.json","lista":"frikiQuestions","indice":8,"original":"ผลัดกันบอกชื่อประโยคดังจาก SpongeBob SquarePants","propuesta":"ผลัดกันพูดประโยคดัง ๆ จากซิตคอม «เป็นต่อ»"},{"ruta":"ios/game_data_th.json","lista":"frikiQuestions","indice":9,"original":"ผลัดกันบอกชื่อนักฟุตบอลดังจากหลายประเทศ","propuesta":"ผลัดกันบอกชื่อนักฟุตบอลไทย"},{"ruta":"ios/game_data_th.json","lista":"frikiQuestions","indice":16,"original":"ผลัดกันบอกชื่อตัวละครจาก The Simpsons","propuesta":"ผลัดกันบอกชื่อตัวละครจากเดอะซิมป์สันส์"},{"ruta":"ios/game_data_th.json","lista":"frikiQuestions","indice":18,"original":"ผลัดกันบอกชื่อท่าจาก Kama Sutra","propuesta":"ผลัดกันบอกชื่อท่าเซ็กซ์จากกามสูตร"},{"ruta":"ios/game_data_th.json","lista":"frikiQuestions","indice":19,"original":"ผลัดกันบอกชื่อคำอื่นที่ใช้แทนคำว่า ‘ดื่ม’ คำสแลงทั่วไปก็นับ","propuesta":"ผลัดกันบอกคำอื่นที่ใช้แทนคำว่า «ดื่ม» จะเป็นสำนวนหรือคำสแลงก็ได้"}],"siguiente":["ios","challenges123",0]}
 <!-- AUDIT-END -->
