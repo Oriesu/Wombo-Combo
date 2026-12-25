@@ -162,26 +162,5 @@ No quedan dudas específicas documentadas que requieran una entrada independient
 
 ## Bloque activo de auditoría
 <!-- AUDIT-START -->
-{
-  "archivo": "game_data_ps_AF.json",
-  "base": "ad9de9d8744d81414e8a5d7f1d7208d34b6992c5",
-  "blobs": {
-    "ios/game_data_ps_AF.json": "43a661f5205afe4347db4bd3599ee4b0f5ae5834",
-    "ios/game_data_es_ES.json": "59b6522e478f749c901a185f8d4273f6ec9a7d83",
-    "ios/game_data_en_world.json": "a9780386ab3008332f2f17dcdad957b80a311204",
-    "non_ios/game_data_ps_AF.json": "0dd8ba0ecf25e5a546ec52404fa6a61a41822cd5",
-    "non_ios/game_data_es_ES.json": "753fb3522df5815761c127a0180a432e18a55575",
-    "non_ios/game_data_en_world.json": "442c4bc6e33d4b8663bbd7d4340e2fd42db11428"
-  },
-  "revisado": {
-    "ios": {},
-    "non_ios": {}
-  },
-  "cambios": [],
-  "siguiente": [
-    "ios",
-    "frikiQuestions",
-    0
-  ]
-}
+{"archivo":"game_data_ps_AF.json","base":"ad9de9d8744d81414e8a5d7f1d7208d34b6992c5","blobs":{"ios/game_data_ps_AF.json":"43a661f5205afe4347db4bd3599ee4b0f5ae5834","ios/game_data_es_ES.json":"59b6522e478f749c901a185f8d4273f6ec9a7d83","ios/game_data_en_world.json":"a9780386ab3008332f2f17dcdad957b80a311204","non_ios/game_data_ps_AF.json":"0dd8ba0ecf25e5a546ec52404fa6a61a41822cd5","non_ios/game_data_es_ES.json":"753fb3522df5815761c127a0180a432e18a55575","non_ios/game_data_en_world.json":"442c4bc6e33d4b8663bbd7d4340e2fd42db11428"},"revisado":{"ios":{"frikiQuestions":[[0,21]]},"non_ios":{}},"cambios":[{"ruta":"ios/game_data_ps_AF.json","lista":"frikiQuestions","indice":3,"original":"نههغهبهت سره دیکتهتارلهرینگ هتلهرینی هغههغهایئ","propuesta":"په وار سره د دیکتاتورانو نومونه ووایئ"},{"ruta":"ios/game_data_ps_AF.json","lista":"frikiQuestions","indice":4,"original":"نههغهبهت سره مستلیکنینگ یا ههنگااېرینگ تېسیرلېرینی هغههغهایئ","propuesta":"په وار سره د ډېر شراب څښلو یا د سبا ورځې د خمار اغېزې یادې کړئ"},{"ruta":"ios/game_data_ps_AF.json","lista":"frikiQuestions","indice":5,"original":"نههغهبهت سره مهههبهت شیگهرلهرینی هغههغهایئ","propuesta":"په وار سره د سوداګریزو اعلانونو شعارونه ووایئ"},{"ruta":"ios/game_data_ps_AF.json","lista":"frikiQuestions","indice":6,"original":"نههغهبهت سره گهغهش گارنهغهشلېرینی هغههغهایئ","propuesta":"په وار سره د مرغانو ډولونه یاد کړئ"},{"ruta":"ios/game_data_ps_AF.json","lista":"frikiQuestions","indice":7,"original":"نههغهبهت سره دهغههمداشیگی یهتیرمهک لپاره بهههنهلهری هغههغهایئ","propuesta":"په وار سره د ماښام د چکر د لغوه کولو پلمې ووایئ"},{"ruta":"ios/game_data_ps_AF.json","lista":"frikiQuestions","indice":8,"original":"نههغهبهت سره هفغان فیلملېریندېن یا سېریهللهریندهن مهشههغهر سازلېری هغههغهایئ","propuesta":"په وار سره د افغاني فلمونو او سریالونو مشهورې جملې ووایئ"},{"ruta":"ios/game_data_ps_AF.json","lista":"frikiQuestions","indice":9,"original":"نههغهبهت سره هفغان فهغهتبالچیلهرینینگ هتلهرینی هغههغهایئ","propuesta":"په وار سره د افغانستان د فوټبال لوبغاړو نومونه ووایئ"},{"ruta":"ios/game_data_ps_AF.json","lista":"frikiQuestions","indice":10,"original":"نههغهبهت سره سهز گهغهرهللهرینی هغههغهایئ","propuesta":"په وار سره د موسیقۍ د وسایلو نومونه ووایئ"},{"ruta":"ios/game_data_ps_AF.json","lista":"frikiQuestions","indice":11,"original":"نههغهبهت سره ستال ایهغهنلهرینی هغههغهایئ","propuesta":"په وار سره د مېز پر سر د لوبو نومونه ووایئ"},{"ruta":"ios/game_data_ps_AF.json","lista":"frikiQuestions","indice":12,"original":"نههغهبهت سره هلکاگال مهرکهلهرینی هغههغهایئ","propuesta":"په وار سره د شرابو د برانډونو نومونه ووایئ"},{"ruta":"ios/game_data_ps_AF.json","lista":"frikiQuestions","indice":13,"original":"نههغهبهت سره په بستر کې هغهلهنیپ کېدای شي زهتلهری هغههغهایئ","propuesta":"په وار سره هغه شیان یاد کړئ چې په بستر کې یې کارولی شئ"},{"ruta":"ios/game_data_ps_AF.json","lista":"frikiQuestions","indice":14,"original":"نههغهبهت سره گهغهنارته همېریکهنینگ یهغهرتلهرینی هغههغهایئ","propuesta":"په وار سره د جنوبي امریکا د هېوادونو نومونه ووایئ"},{"ruta":"ios/game_data_ps_AF.json","lista":"frikiQuestions","indice":15,"original":"نههغهبهت سره یهغهرتلهری ېلیپبیی تېرتیبیندې هغههغهایئ","propuesta":"په وار سره د الفبا په ترتیب د هېوادونو نومونه ووایئ"},{"ruta":"ios/game_data_ps_AF.json","lista":"frikiQuestions","indice":16,"original":"نههغهبهت سره سیمپسانلهر گهریمهنلهرینی هغههغهایئ","propuesta":"په وار سره د سمپسونز د کارټون د کرکټرونو نومونه ووایئ"},{"ruta":"ios/game_data_ps_AF.json","lista":"frikiQuestions","indice":17,"original":"نههغهبهت سره هزییهنینگ هدهتی نههرلهرینی هغههغهایئ","propuesta":"په وار سره د آسیا د دودیزو خوړو نومونه ووایئ"},{"ruta":"ios/game_data_ps_AF.json","lista":"frikiQuestions","indice":18,"original":"نههغهبهت سره کمهسهغهتره پازهلهرینی هغههغهایئ","propuesta":"په وار سره د کاماسوترا جنسي حالتونه یاد کړئ"},{"ruta":"ios/game_data_ps_AF.json","lista":"frikiQuestions","indice":19,"original":"نههغهبهت سره «هغهڅښهمېک» سازد هغه سینانیملېرینی یا دېگیشلی هنگلهتمهلهری هغههغهایئ","propuesta":"په وار سره د «څښلو» مترادفې کلمې او عامیانه اصطلاحات ووایئ"},{"ruta":"ios/game_data_ps_AF.json","lista":"frikiQuestions","indice":20,"original":"نههغهبهت سره سهغهپېرگهریمهنلهرینگ هتلهرینی هغههغهایئ","propuesta":"په وار سره د سوپر هیروګانو نومونه ووایئ"},{"ruta":"ios/game_data_ps_AF.json","lista":"frikiQuestions","indice":21,"original":"نههغهبهت سره فیلملېردېکی بد گهریمهنلهرینگ هتلهرینی هغههغهایئ","propuesta":"په وار سره د فلمونو د بدو کرکټرونو نومونه ووایئ"}],"siguiente":["ios","challenges123",0]}
 <!-- AUDIT-END -->
