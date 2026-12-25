@@ -3576,3 +3576,7 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 ### Ruso de Ucrania (`ru_UA`)
 
 - Los calcos del inglés `sugar baby`, `kayak`, `bottle flip` se transliteran o explican; se conservan anglicismos juveniles asentados (краш, сторис, лайк, дедлайн), marcas y artistas con sus nombres habituales.
+
+### Kiñaruanda (`rw`)
+
+- Candidatos revisados: `sex`, `partner`, `gender`, `threesome`, `oral sex`, `virginity`, `date`, `challenge`, `hangover`, `fart`, `burp`, `crush`, `story`, `selfie`, `shot`, `underwear`, `phone`, `social media`, `boss`, `club`, `party`, `random`, `relationship`, `profile photo`, `toilette`, `douche`, `condom`, `faux`, `excuses`, `flirt`, `fantasy`, `drugs`, `waiter`, `delivery`, `cash`, `screen`, `birthday`, `gym`, `anniversary`. Se sustituyen por equivalentes naturales, salvo nombres propios y préstamos de uso asentado; se evitan las traducciones literales de mecánicas o referencias culturales.
