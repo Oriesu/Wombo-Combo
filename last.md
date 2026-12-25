@@ -1,1 +1,1 @@
-game_data_sg.json
+game_data_shi_Latn_MA.json

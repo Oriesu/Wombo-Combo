@@ -3600,3 +3600,7 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 ### Sango (`sg`)
 
 - Cadenas completas `I have never`, `Each player chooses...`, `For two rounds...`; intrusiones `fake`, `drunk`, `high`, `whisper`, `shapewear`, `moon`, `clitoris sucker`, `dating app` según contexto. Evitar confundir `oko` (uno) con `okè` (cuánto); conservar préstamos francófonos comprensibles e internacionales y revisar el registro juvenil sin purismo. No copiar penalizaciones de non_ios a iOS.
+
+### Tashelhit latino (`shi_Latn_MA`)
+
+- Señales de interferencia cabilia: `ara` posverbal, `deg`, `neɣ`; comprobar contexto y sustituir por formas del Souss. Detectar frases completas `I have never`, `Would you rather`, `Who is most likely`, así como etiquetas Impostor artificiales por posesivos. Francés/dariya asentados y nombres propios pueden ser naturales; no eliminar mecánicamente.
