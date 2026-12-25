@@ -1,1 +1,1 @@
-game_data_ta_MY_SG.json
+game_data_te.json

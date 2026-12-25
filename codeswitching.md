@@ -3674,3 +3674,7 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 ### Tamil de Malasia y Singapur (`ta_MY_SG`)
 
 - Revisión de préstamos híbridos de `ta_MU_RE` y variantes locales: `parking fee`, `court evidence`, `reference-ோட`, `offence`, `demerit points`, `karaoke choruses`, `badminton`, `curry puff` (nombre del alimento, transliterado), `national issue`; conservar `Grab`, `DuitNow`, `PayNow`, `Milo`, `Ovaltine`, MRT y nombres propios, así como préstamos juveniles asentados con sentido y gramática adecuados.
+
+### Telugu (`te`)
+
+- Corrección de falsos sentidos y calcos: `ఒకటి దిశ` (One Direction, nombre propio), `చక్కెర పాప` (sugar baby), `ఎరుపు జెండాలు` (red flags), `కారు బానెట్పై`, `పుస్తకం చేయలేదు` (reserva), `బ్రష్ ముంచగల` (invenciones), `నో నేరం` (no offense), `సిప్` (tragos, usar గుటక/గుటకలు), `షూలేస్` (agujetas musculares) y conjugaciones híbridas redundantes. Mantener anglicismos juveniles naturales y marcas según disponibilidad, no sustituir todo préstamo por vocabulario artificial.
