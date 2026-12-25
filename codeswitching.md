@@ -3528,3 +3528,7 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 
 - Interferencia inglesa innecesaria detectada: `challenges`, `physical activities`, `beauty salon`, `hookup`, `sexual fantasies`, `main messenger`, `follow request`, `spelling`, `group selfie`, `drunk`, `unread notification`, `shoe size`, `same gender`, `stalk`, `runway`, `spot exercise`, `slap`, `nickname`, `dating app`, `performance rating`, `twerk`; traducir función y contexto, con préstamos consolidados en escritura pastún cuando aporten naturalidad. `بھوسڑیکے` (insulto urdu) se sustituye por `یاره` para conservar el vocativo coloquial de `picha`, no un insulto grave.
 - Mantener marcas y títulos pertinentes (`Wombo Combo`, `Muzz`, `GPS`, `Baby Shark`, `One Direction`, `The Purge`) y formas integradas como `فلرټ`, `موبایل`, `ټیک‌ټاک`, `انسټاګرام`, `واټس‌اپ`, `پوزیشن`. Reconstruir pares artificiales, no confundir uso de alfabeto árabe con naturalidad pashtún.
+
+### Portugués africano (`pt_AFRICA`)
+
+- Detectar discordancias de registro como você/tu, gerundios brasileños de traducción automática (estava aceitando), se comunicar, travesseiro y calcos de inglés; no sustituir automáticamente variantes regionales ni préstamos juveniles asentados (crush, likes, story, topless, strip poker, striptease, sex shop, ménage, gymbro). Preferir vocabulario común a los cinco mercados.

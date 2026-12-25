@@ -1,1 +1,1 @@
-game_data_ps_PK.json
+game_data_pt_AFRICA.json
