@@ -202,26 +202,5 @@ No quedan dudas específicas documentadas que requieran una entrada independient
 
 ## Bloque activo de auditoría
 <!-- AUDIT-START -->
-{
-  "archivo": "game_data_te.json",
-  "base": "28d7eae34fb074da8e99725e8d7ab0cc216b155d",
-  "blobs": {
-    "ios/game_data_te.json": "ab080e0769587947db9277ea15ce21bd31a80055",
-    "ios/game_data_es_ES.json": "59b6522e478f749c901a185f8d4273f6ec9a7d83",
-    "ios/game_data_en_world.json": "a9780386ab3008332f2f17dcdad957b80a311204",
-    "non_ios/game_data_te.json": "25b0df0bb60256c1f772b537fb0dc22458da9c2e",
-    "non_ios/game_data_es_ES.json": "753fb3522df5815761c127a0180a432e18a55575",
-    "non_ios/game_data_en_world.json": "442c4bc6e33d4b8663bbd7d4340e2fd42db11428"
-  },
-  "revisado": {
-    "ios": {},
-    "non_ios": {}
-  },
-  "cambios": [],
-  "siguiente": [
-    "ios",
-    "frikiQuestions",
-    0
-  ]
-}
+{"archivo":"game_data_te.json","base":"28d7eae34fb074da8e99725e8d7ab0cc216b155d","blobs":{"ios/game_data_te.json":"ab080e0769587947db9277ea15ce21bd31a80055","ios/game_data_es_ES.json":"59b6522e478f749c901a185f8d4273f6ec9a7d83","ios/game_data_en_world.json":"a9780386ab3008332f2f17dcdad957b80a311204","non_ios/game_data_te.json":"25b0df0bb60256c1f772b537fb0dc22458da9c2e","non_ios/game_data_es_ES.json":"753fb3522df5815761c127a0180a432e18a55575","non_ios/game_data_en_world.json":"442c4bc6e33d4b8663bbd7d4340e2fd42db11428"},"revisado":{"ios":{"frikiQuestions":[[0,21]]},"non_ios":{}},"cambios":[{"ruta":"ios/game_data_te.json","lista":"frikiQuestions","indice":2,"original":"వరుసగా ఆంధ్ర–తెలంగాణ వంటకాల పేర్లు చెప్పండి","propuesta":"వంతులవారీగా ఆంధ్రా, తెలంగాణ వంటకాల పేర్లు చెప్పండి"},{"ruta":"ios/game_data_te.json","lista":"frikiQuestions","indice":4,"original":"వరుసగా మత్తు లేదా హ్యాంగోవర్ వల్ల వచ్చే ప్రభావాలు చెప్పండి","propuesta":"తాగినప్పుడు లేదా హ్యాంగోవర్ ఉన్నప్పుడు కలిగే ప్రభావాలను వంతులవారీగా చెప్పండి"},{"ruta":"ios/game_data_te.json","lista":"frikiQuestions","indice":8,"original":"వరుసగా ప్రసిద్ధ తెలుగు సినిమా లేదా వెబ్ సిరీస్ గుర్తుండిపోయే సంభాషణలు చెప్పండి","propuesta":"వంతులవారీగా తెలుగు సినిమాలు లేదా వెబ్ సిరీస్‌లలోని పాపులర్ డైలాగులు చెప్పండి"},{"ruta":"ios/game_data_te.json","lista":"frikiQuestions","indice":10,"original":"వరుసగా సంగీత వాయిద్యాలు పేర్లు చెప్పండి","propuesta":"వరుసగా సంగీత వాయిద్యాల పేర్లు చెప్పండి"},{"ruta":"ios/game_data_te.json","lista":"frikiQuestions","indice":11,"original":"వరుసగా బోర్డు ఆటలు పేర్లు చెప్పండి","propuesta":"వరుసగా బోర్డు ఆటల పేర్లు చెప్పండి"},{"ruta":"ios/game_data_te.json","lista":"frikiQuestions","indice":12,"original":"వరుసగా మద్యం బ్రాండ్లు పేర్లు చెప్పండి","propuesta":"వరుసగా మద్యం బ్రాండ్ల పేర్లు చెప్పండి"},{"ruta":"ios/game_data_te.json","lista":"frikiQuestions","indice":16,"original":"వరుసగా «The Simpsons» పాత్రలు పేర్లు చెప్పండి","propuesta":"వరుసగా «The Simpsons» పాత్రల పేర్లు చెప్పండి"},{"ruta":"ios/game_data_te.json","lista":"frikiQuestions","indice":17,"original":"వరుసగా ఆసియా సంప్రదాయ వంటకాలు పేర్లు చెప్పండి","propuesta":"వరుసగా ఆసియా సంప్రదాయ వంటకాల పేర్లు చెప్పండి"},{"ruta":"ios/game_data_te.json","lista":"frikiQuestions","indice":18,"original":"వరుసగా కామసూత్రం భంగిమలు పేర్లు చెప్పండి","propuesta":"వరుసగా కామసూత్రంలోని సెక్స్ భంగిమల పేర్లు చెప్పండి"},{"ruta":"ios/game_data_te.json","lista":"frikiQuestions","indice":19,"original":"వరుసగా «తాగడం»కి వేరే మాటలు లేదా వాడుక మాటలు చెప్పండి","propuesta":"వంతులవారీగా «తాగడం»కి పర్యాయపదాలు లేదా వాడుక మాటలు చెప్పండి"},{"ruta":"ios/game_data_te.json","lista":"frikiQuestions","indice":20,"original":"వరుసగా సూపర్‌హీరోలు పేర్లు చెప్పండి","propuesta":"వరుసగా సూపర్‌హీరోల పేర్లు చెప్పండి"}],"siguiente":["ios","challenges123",0]}
 <!-- AUDIT-END -->
