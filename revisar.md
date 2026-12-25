@@ -202,26 +202,5 @@ No quedan dudas específicas documentadas que requieran una entrada independient
 
 ## Bloque activo de auditoría
 <!-- AUDIT-START -->
-{
-  "archivo": "game_data_ta_IN.json",
-  "base": "a7fe28ab58e7206e49480f637d20e7e7059316c8",
-  "blobs": {
-    "ios/game_data_ta_IN.json": "f7c0a4b5b65c7af491d74011934c02d71f9a64fd",
-    "ios/game_data_es_ES.json": "59b6522e478f749c901a185f8d4273f6ec9a7d83",
-    "ios/game_data_en_world.json": "a9780386ab3008332f2f17dcdad957b80a311204",
-    "non_ios/game_data_ta_IN.json": "e5da13c477ab7b8f7d56b1d71960ac78ddd29289",
-    "non_ios/game_data_es_ES.json": "753fb3522df5815761c127a0180a432e18a55575",
-    "non_ios/game_data_en_world.json": "442c4bc6e33d4b8663bbd7d4340e2fd42db11428"
-  },
-  "revisado": {
-    "ios": {},
-    "non_ios": {}
-  },
-  "cambios": [],
-  "siguiente": [
-    "ios",
-    "frikiQuestions",
-    0
-  ]
-}
+{"archivo":"game_data_ta_IN.json","base":"a7fe28ab58e7206e49480f637d20e7e7059316c8","blobs":{"ios/game_data_ta_IN.json":"f7c0a4b5b65c7af491d74011934c02d71f9a64fd","ios/game_data_es_ES.json":"59b6522e478f749c901a185f8d4273f6ec9a7d83","ios/game_data_en_world.json":"a9780386ab3008332f2f17dcdad957b80a311204","non_ios/game_data_ta_IN.json":"e5da13c477ab7b8f7d56b1d71960ac78ddd29289","non_ios/game_data_es_ES.json":"753fb3522df5815761c127a0180a432e18a55575","non_ios/game_data_en_world.json":"442c4bc6e33d4b8663bbd7d4340e2fd42db11428"},"revisado":{"ios":{"frikiQuestions":[[0,21]]},"non_ios":{}},"cambios":[{"ruta":"ios/game_data_ta_IN.json","lista":"frikiQuestions","indice":4,"original":"மாறிமாறி போதை அல்லது குடித்த மறுநாள் சோர்வால் வரும் விளைவுகள் சொல்லுங்கள்","propuesta":"மாறிமாறி அதிகமாகக் குடித்தாலோ மறுநாள் ஹேங்கோவரிலோ ஏற்படும் பாதிப்புகளைச் சொல்லுங்கள்"},{"ruta":"ios/game_data_ta_IN.json","lista":"frikiQuestions","indice":7,"original":"வெளியே போகும் திட்டத்தை ரத்து செய்ய மாறிமாறி காரணங்கள் சொல்லுங்கள்","propuesta":"வெளியே போகும் திட்டத்தை ரத்து செய்ய மாறிமாறி சாக்குப்போக்குகளைச் சொல்லுங்கள்"},{"ruta":"ios/game_data_ta_IN.json","lista":"frikiQuestions","indice":8,"original":"மாறிமாறி «பாட்ஷா» திரைப்படத்தின் பிரபலமான வசனங்கள் சொல்லுங்கள்","propuesta":"மாறிமாறி «பாட்ஷா» படத்தின் பிரபலமான வசனங்களைச் சொல்லுங்கள்"},{"ruta":"ios/game_data_ta_IN.json","lista":"frikiQuestions","indice":10,"original":"மாறிமாறி இசை இசைக்கருவிகள் பெயர்கள் சொல்லுங்கள்","propuesta":"மாறிமாறி இசைக்கருவிகளின் பெயர்களைச் சொல்லுங்கள்"},{"ruta":"ios/game_data_ta_IN.json","lista":"frikiQuestions","indice":15,"original":"எழுத்துமுறை வரிசையில் நாடுகளின் பெயர்களை மாறிமாறி சொல்லுங்கள்","propuesta":"அகரவரிசைப்படி மாறிமாறி நாடுகளின் பெயர்களைச் சொல்லுங்கள்"},{"ruta":"ios/game_data_ta_IN.json","lista":"frikiQuestions","indice":16,"original":"மாறிமாறி «The Simpsons» characters பெயர்கள் சொல்லுங்கள்","propuesta":"மாறிமாறி «தி சிம்ப்சன்ஸ்» கதாபாத்திரங்களின் பெயர்களைச் சொல்லுங்கள்"},{"ruta":"ios/game_data_ta_IN.json","lista":"frikiQuestions","indice":18,"original":"மாறிமாறி Kamasutra நிலைகள் பெயர்கள் சொல்லுங்கள்","propuesta":"மாறிமாறி காமசூத்திரத்தின் பாலுறவு நிலைகளைச் சொல்லுங்கள்"},{"ruta":"ios/game_data_ta_IN.json","lista":"frikiQuestions","indice":19,"original":"மாறிமாறி «குடிப்பது» என்பதற்கான வேறு சொற்கள் அல்லது பேச்சுவழக்கு சொல்லுங்கள்","propuesta":"மாறிமாறி «குடிப்பது» என்பதற்கு வேறு வார்த்தைகளைச் சொல்லுங்கள் (பேச்சுவழக்குச் சொற்களும் ஓகே)"}],"siguiente":["ios","challenges123",0]}
 <!-- AUDIT-END -->
