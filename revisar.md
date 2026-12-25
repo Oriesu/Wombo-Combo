@@ -226,26 +226,5 @@ No quedan dudas específicas documentadas que requieran una entrada independient
 
 ## Bloque activo de auditoría
 <!-- AUDIT-START -->
-{
-  "archivo": "game_data_tzm.json",
-  "base": "abb9838ec96cb9469ce830435c92b1f456d3073a",
-  "blobs": {
-    "ios/game_data_tzm.json": "60f0eebe2ae4b33fcaf8a43904aed18e2ab512cc",
-    "ios/game_data_es_ES.json": "59b6522e478f749c901a185f8d4273f6ec9a7d83",
-    "ios/game_data_en_world.json": "a9780386ab3008332f2f17dcdad957b80a311204",
-    "non_ios/game_data_tzm.json": "16e8c1d6515006ae20edff51427ac64fb14d694d",
-    "non_ios/game_data_es_ES.json": "753fb3522df5815761c127a0180a432e18a55575",
-    "non_ios/game_data_en_world.json": "442c4bc6e33d4b8663bbd7d4340e2fd42db11428"
-  },
-  "revisado": {
-    "ios": {},
-    "non_ios": {}
-  },
-  "cambios": [],
-  "siguiente": [
-    "ios",
-    "frikiQuestions",
-    0
-  ]
-}
+{"archivo":"game_data_tzm.json","base":"abb9838ec96cb9469ce830435c92b1f456d3073a","blobs":{"ios/game_data_tzm.json":"60f0eebe2ae4b33fcaf8a43904aed18e2ab512cc","ios/game_data_es_ES.json":"59b6522e478f749c901a185f8d4273f6ec9a7d83","ios/game_data_en_world.json":"a9780386ab3008332f2f17dcdad957b80a311204","non_ios/game_data_tzm.json":"16e8c1d6515006ae20edff51427ac64fb14d694d","non_ios/game_data_es_ES.json":"753fb3522df5815761c127a0180a432e18a55575","non_ios/game_data_en_world.json":"442c4bc6e33d4b8663bbd7d4340e2fd42db11428"},"revisado":{"ios":{"frikiQuestions":[[0,21]]},"non_ios":{}},"cambios":[{"ruta":"ios/game_data_tzm.json","lista":"frikiQuestions","indice":0,"original":"S nuba, smmi anime","propuesta":"S nuba, smmit anime"},{"ruta":"ios/game_data_tzm.json","lista":"frikiQuestions","indice":1,"original":"S nuba, smmi capitals n Europe","propuesta":"S nuba, smmit timdinin tameqranin n Urupa"},{"ruta":"ios/game_data_tzm.json","lista":"frikiQuestions","indice":2,"original":"S nuba, smmi makla maɛrufn n Atlas Anammass d lmɣrib","propuesta":"S nuba, smmit makla maɛrufn n Atlas Anammass d Lmɣrib"},{"ruta":"ios/game_data_tzm.json","lista":"frikiQuestions","indice":3,"original":"S nuba, smmi dictators","propuesta":"S nuba, smmit iḥekkamen imɛessaben"},{"ruta":"ios/game_data_tzm.json","lista":"frikiQuestions","indice":4,"original":"S nuba, smmi effects n skkr nɣ lḥala mbaɛd skkr","propuesta":"S nuba, smmit may tga i lǧetta mi isker bunadm nɣ ass ddufer skkr"},{"ruta":"ios/game_data_tzm.json","lista":"frikiQuestions","indice":5,"original":"S nuba, smmi slogans n pub","propuesta":"S nuba, smmit tifyar n reklamat"},{"ruta":"ios/game_data_tzm.json","lista":"frikiQuestions","indice":6,"original":"S nuba, smmi anawn n igḍaḍ","propuesta":"S nuba, smmit anawn n igḍaḍ"},{"ruta":"ios/game_data_tzm.json","lista":"frikiQuestions","indice":7,"original":"S nuba, smmi aɛdar i annuli sortie","propuesta":"S nuba, smmit aɛdar bach ur teddum ša ɣ yun umyagar"},{"ruta":"ios/game_data_tzm.json","lista":"frikiQuestions","indice":8,"original":"S nuba, smmi aqwal maɛrufn n SpongeBob","propuesta":"S nuba, smmit tiwtilin timšhurin n SpongeBob"},{"ruta":"ios/game_data_tzm.json","lista":"frikiQuestions","indice":9,"original":"S nuba, smmi footballers maɛrufn","propuesta":"S nuba, smmit wuraren n lkurra n Lmɣrib"},{"ruta":"ios/game_data_tzm.json","lista":"frikiQuestions","indice":10,"original":"S nuba, smmi instruments n musique","propuesta":"S nuba, smmit tiɣawsiwin n uẓawan"},{"ruta":"ios/game_data_tzm.json","lista":"frikiQuestions","indice":11,"original":"S nuba, smmi uraren n lmida","propuesta":"S nuba, smmit uraren n lmida"},{"ruta":"ios/game_data_tzm.json","lista":"frikiQuestions","indice":12,"original":"S nuba, smmi marques n alcohol","propuesta":"S nuba, smmit marques n ccrab"},{"ruta":"ios/game_data_tzm.json","lista":"frikiQuestions","indice":13,"original":"S nuba, smmi tiɣawsiwin tẓḍart ad tssmrst ɣ ssrir","propuesta":"S nuba, smmit tiɣawsiwin tẓḍarm ad tssmrm ɣ ssrir"},{"ruta":"ios/game_data_tzm.json","lista":"frikiQuestions","indice":14,"original":"S nuba, smmi tmura n South America","propuesta":"S nuba, smmit tmura n Amirika n Unẓul"},{"ruta":"ios/game_data_tzm.json","lista":"frikiQuestions","indice":15,"original":"S nuba, smmi tmura s ordre alphabetique","propuesta":"S nuba, smmit tmura s tartib n isekkilen"},{"ruta":"ios/game_data_tzm.json","lista":"frikiQuestions","indice":16,"original":"S nuba, smmi personnages n The Simpsons","propuesta":"S nuba, smmit iwudam n The Simpsons"},{"ruta":"ios/game_data_tzm.json","lista":"frikiQuestions","indice":17,"original":"S nuba, smmi plats asiatiques maɛrufn","propuesta":"S nuba, smmit makla timšhurin n Asya"},{"ruta":"ios/game_data_tzm.json","lista":"frikiQuestions","indice":18,"original":"S nuba, smmi positions n Kama Sutra","propuesta":"S nuba, smmit lpozi n Kama Sutra"},{"ruta":"ios/game_data_tzm.json","lista":"frikiQuestions","indice":19,"original":"S nuba, ini mimk yaḍn tẓḍart ad tinit «sw». Slang ula ntta idda","propuesta":"S nuba, init awal yaḍn i «sw», ula d tifyar n tutlayt n ššariɛ"},{"ruta":"ios/game_data_tzm.json","lista":"frikiQuestions","indice":20,"original":"S nuba, smmi super-héros","propuesta":"S nuba, smmit super-héros"},{"ruta":"ios/game_data_tzm.json","lista":"frikiQuestions","indice":21,"original":"S nuba, smmi aswaḍ n films","propuesta":"S nuba, smmit iwudam iqbiḥen n lfilm"}],"siguiente":["ios","challenges123",0]}
 <!-- AUDIT-END -->
