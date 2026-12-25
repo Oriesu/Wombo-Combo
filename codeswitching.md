@@ -3690,3 +3690,7 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 ### Tailandés (`th`)
 
 - Comprobar `porn`, `sex toy`, `sex shop`, `oral sex`, `phone sex`, `anal sex`, `threesome`, `hook up`, `guilty pleasure`, `flaming shot`, `French kiss`, `micropenis`, `surprise shot`, `clitoris`, `burpee`, `shapewear`, `titjob`, `orgy`, `clitoral suction toy`, `magic mushrooms`, `high`, `flip cup`, `bottle flip`, `pre-party`, `New Year's resolution`, `subscription`, `string theory`, `reality TV`, `bro`. Conservar grafía de marcas y extranjerismos con uso juvenil probado (por ejemplo, Tinder, LINE, TikTok, Wi-Fi, GPS, BDSM), además de préstamos tailandeses naturales como เซ็กซ์, สตอรี่, ไลก์, ดราม่า y เซลฟี่.
+
+### Tharu (`tharu`)
+
+- Contaminación inglesa generalizada: player, round, challenge, turn, team, representative, guess, gender, hookup, crush, masturbate, sex, orgasm, underwear, drink, story, body, outfit, party, notification, group, relationship, breakup, fake, spell, swipe, discount, password y fragmentos completos. Sustituir por expresiones del registro local; se admiten nombres de plataformas, títulos y préstamos técnicos asentados en devanagari. Mantener distinción de atracción, beso, ligue, sexo, orgasmo y semen.
