@@ -3548,3 +3548,7 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 ### Rayastaní (`raj`)
 
 - Detectar incrustaciones inglesas como `player`, `challenge`, `game`, `round`, `team`, `shot`, `drink`, `body`, `nickname`, `guess`, `outfit`, `gathering`, `official drunk`, `Single people drink`, `Smokers drink`. Interferencia de hindi, bhojpuri/magahi: `मैंने कभी`, `कइसे`, `गइल`, `चुकल`, `हमर`, `देब`, `जइब`, `करोगे`, `रह्योा`, `दूजाा`, `कर्योा`; revisar en contexto, no sustitución indiscriminada. Conservar anglicismos juveniles en devanagari cuando naturales y letras exigidas por mecánicas (A/G/M, kayak palíndromo).
+
+### Rohinyá (`rhg`)
+
+- Detectar bengalí completo en escritura bengalí, `Would you rather`, `I have never`, `Each team chooses`, `Smokers drink`, `Single people drink`, y mezclas hindi/inglés con `player`, `group`, `sip`, `round`, `turn`, `thppdd`, `gddbdd`, `ttik`, `bcpn`, `khrc`, `phnsl`, `mhsuus`, `vishvaas`, `rkhnaa`, `hotom`, `juab`; los últimos dos pueden ser préstamos/variantes aceptables, no sustituir automáticamente. Mantener términos internacionales juveniles asentados (`crush`, `sexting`, `strip poker`, `topless`, `tattoo`, `app`) y nombres comerciales, usando formulaciones en rohinyá en el resto.
