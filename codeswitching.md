@@ -3702,3 +3702,7 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 ### Tigre (`tig`)
 
 - Interferencia inglesa extensa (p. ej. hook up, job interview, sex, braces, staring contest, body, contact, hangover), múltiples frases completas en inglés, y morfología de tigriña en Yo Nunca. Conservación de nombres propios, títulos y marcas disponibles. Los 300 pares de Impostor consistían en etiquetas repetitivas artificiales; se reconstruyeron y verificaron entre plataformas.
+
+### Turcomano afgano (`tk_AF`)
+
+- Cadenas completas en turcomano latino (`Men hiç haçan…`, `Çilim çekýänler içýärler`, `Agzalarynyň…`, `Jübi ekrany…`, `Balakly adamlar…`, `leeke adamlar…`) y fórmulas completas en inglés de equipos: corregir al alfabeto árabe y recuperar el significado real. Revisar `bottle flip`, `flip cup`, `slow motion`, `crush` y `story` en contexto; marcas, siglas, títulos y préstamos deportivos consolidados no se eliminan por su origen extranjero.
