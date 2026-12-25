@@ -1,1 +1,1 @@
-game_data_tet.json
+game_data_tg.json

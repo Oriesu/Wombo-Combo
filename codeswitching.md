@@ -3682,3 +3682,7 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 ### Tétum (`tet`)
 
 - Interferencias contextuales: `burp`, `fart`, `flirt`, `make out`, `threesome`, `pickup line`, `stalk`, `follow`, `crush`, `dating app`, `random`, `slow motion`, `storage`, `double chin`, `high/drogadu`, `squat`, `T-shirt`, `group hug`; lusismos no necesariamente naturales como `beijo`, `mija`, `vomita` en lugar de `rei`, `mii`, `muta`. Mantener nombres de marcas y préstamos deportivos/digitales de uso habitual cuando resulten adecuados. No sustituir automáticamente sin leer contexto.
+
+### Tayiko (`tg`)
+
+- Contaminación uzbeka (`Мен ҳеч қачон`, `жамоани`, `қўллаб-қувватламаганман`); préstamos contextuales poco naturales `slow motion`, `friendzone`, `sex-friend`, `crush`, `сталк`, `краш`, `фоллов`, `догги`, `войс`, `пуш-ап`, `slow`, `апп`, `ред-флаг`. Se retienen `лайк`, `сторис`, `селфи`, `чат`, `рэп` y otros préstamos realmente utilizables por jóvenes, así como las marcas. No reemplazar palabras automáticamente sin contexto.
