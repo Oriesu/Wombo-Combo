@@ -182,26 +182,5 @@ No quedan dudas específicas documentadas que requieran una entrada independient
 
 ## Bloque activo de auditoría
 <!-- AUDIT-START -->
-{
-  "archivo": "game_data_se.json",
-  "base": "515bb341cf61800bafd3f2e44a909aafdaecf429",
-  "blobs": {
-    "ios/game_data_se.json": "430b2f5e2f9ae0ae114b8a26d39f8e90d978bbaf",
-    "ios/game_data_es_ES.json": "59b6522e478f749c901a185f8d4273f6ec9a7d83",
-    "ios/game_data_en_world.json": "a9780386ab3008332f2f17dcdad957b80a311204",
-    "non_ios/game_data_se.json": "81547d8c91233c760fe4e8b41a215344e3695660",
-    "non_ios/game_data_es_ES.json": "753fb3522df5815761c127a0180a432e18a55575",
-    "non_ios/game_data_en_world.json": "442c4bc6e33d4b8663bbd7d4340e2fd42db11428"
-  },
-  "revisado": {
-    "ios": {},
-    "non_ios": {}
-  },
-  "cambios": [],
-  "siguiente": [
-    "ios",
-    "frikiQuestions",
-    0
-  ]
-}
+{"archivo":"game_data_se.json","base":"515bb341cf61800bafd3f2e44a909aafdaecf429","blobs":{"ios/game_data_se.json":"430b2f5e2f9ae0ae114b8a26d39f8e90d978bbaf","ios/game_data_es_ES.json":"59b6522e478f749c901a185f8d4273f6ec9a7d83","ios/game_data_en_world.json":"a9780386ab3008332f2f17dcdad957b80a311204","non_ios/game_data_se.json":"81547d8c91233c760fe4e8b41a215344e3695660","non_ios/game_data_es_ES.json":"753fb3522df5815761c127a0180a432e18a55575","non_ios/game_data_en_world.json":"442c4bc6e33d4b8663bbd7d4340e2fd42db11428"},"revisado":{"ios":{"frikiQuestions":[[0,21]]},"non_ios":{}},"cambios":[{"ruta":"ios/game_data_se.json","lista":"frikiQuestions","indice":1,"original":"Vuoru mielde namahallet Champions League-joavkkuid","propuesta":"Vuoru mielde namahallet Eurohpá oaivegávpogiid"},{"ruta":"ios/game_data_se.json","lista":"frikiQuestions","indice":8,"original":"Vuoru mielde namahallet sámi rappara dahje rap-joavkkuid","propuesta":"Vuoru mielde namahallet dovddus dajaldagaid sámi filmmaiguin ja TV-ráidduiguin"},{"ruta":"ios/game_data_se.json","lista":"frikiQuestions","indice":9,"original":"Vuoru mielde namahallet Sámi Grand Prix-artistaid","propuesta":"Vuoru mielde namahallet Davviriikkaid spábbačiekčiid"},{"ruta":"ios/game_data_se.json","lista":"frikiQuestions","indice":14,"original":"Vuoru mielde namahallet dovddus musihkkafestiválaid","propuesta":"Vuoru mielde namahallet Mátta-Amerihká riikkaid"},{"ruta":"ios/game_data_se.json","lista":"frikiQuestions","indice":15,"original":"Vuoru mielde dadjet ovdanamaid alfabehta ortnegis","propuesta":"Vuoru mielde namahallet riikkaid alfabehtalaš ortnegis"}],"siguiente":["ios","challenges123",0]}
 <!-- AUDIT-END -->
