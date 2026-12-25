@@ -160,26 +160,5 @@ No quedan dudas específicas documentadas que requieran una entrada independient
 
 ## Bloque activo de auditoría
 <!-- AUDIT-START -->
-{
-  "archivo": "game_data_or.json",
-  "base": "50fa4888ab4ac119d882aa2ff89af05f37552d10",
-  "blobs": {
-    "ios/game_data_or.json": "044caf0c805da8b64fce96bdc0ba24ad65eb6a7f",
-    "ios/game_data_es_ES.json": "59b6522e478f749c901a185f8d4273f6ec9a7d83",
-    "ios/game_data_en_world.json": "a9780386ab3008332f2f17dcdad957b80a311204",
-    "non_ios/game_data_or.json": "ceb6804eb22d57a9280836c53dfcc9a2273b88d8",
-    "non_ios/game_data_es_ES.json": "753fb3522df5815761c127a0180a432e18a55575",
-    "non_ios/game_data_en_world.json": "442c4bc6e33d4b8663bbd7d4340e2fd42db11428"
-  },
-  "revisado": {
-    "ios": {},
-    "non_ios": {}
-  },
-  "cambios": [],
-  "siguiente": [
-    "ios",
-    "frikiQuestions",
-    0
-  ]
-}
+{"archivo":"game_data_or.json","base":"50fa4888ab4ac119d882aa2ff89af05f37552d10","blobs":{"ios/game_data_or.json":"044caf0c805da8b64fce96bdc0ba24ad65eb6a7f","ios/game_data_es_ES.json":"59b6522e478f749c901a185f8d4273f6ec9a7d83","ios/game_data_en_world.json":"a9780386ab3008332f2f17dcdad957b80a311204","non_ios/game_data_or.json":"ceb6804eb22d57a9280836c53dfcc9a2273b88d8","non_ios/game_data_es_ES.json":"753fb3522df5815761c127a0180a432e18a55575","non_ios/game_data_en_world.json":"442c4bc6e33d4b8663bbd7d4340e2fd42db11428"},"revisado":{"ios":{"frikiQuestions":[[0,21]]},"non_ios":{}},"cambios":[{"ruta":"ios/game_data_or.json","lista":"frikiQuestions","indice":0,"original":"ପାଳିକ୍ରମେ anime-ର ନାମ କୁହ","propuesta":"ପାଳିକ୍ରମେ ଆନିମେର ନାମ କୁହ।"},{"ruta":"ios/game_data_or.json","lista":"frikiQuestions","indice":3,"original":"ପାଳିକ୍ରମେ dictator-ମାନଙ୍କ ନାମ କୁହ","propuesta":"ପାଳିକ୍ରମେ ଏକଛତ୍ର ଶାସକଙ୍କ ନାମ କୁହ।"},{"ruta":"ios/game_data_or.json","lista":"frikiQuestions","indice":4,"original":"ପାଳିକ୍ରମେ ଅଧିକ ପିଇବା କିମ୍ବା hangover-ର side effect କୁହ","propuesta":"ପାଳିକ୍ରମେ ଅଧିକ ମଦ ପିଇବା କିମ୍ବା ହ୍ୟାଙ୍ଗଓଭର୍‌ର ପାର୍ଶ୍ୱପ୍ରତିକ୍ରିୟା କୁହ।"},{"ruta":"ios/game_data_or.json","lista":"frikiQuestions","indice":5,"original":"ପାଳିକ୍ରମେ ପ୍ରସିଦ୍ଧ advertising slogan କୁହ","propuesta":"ପାଳିକ୍ରମେ ପ୍ରସିଦ୍ଧ ବିଜ୍ଞାପନର ସ୍ଲୋଗାନ୍ କୁହ।"},{"ruta":"ios/game_data_or.json","lista":"frikiQuestions","indice":7,"original":"ପାଳିକ୍ରମେ ବାହାରକୁ ଯିବା plan cancel କରିବାର ବାହାନା କୁହ","propuesta":"ପାଳିକ୍ରମେ ବାହାରକୁ ଯିବାର ପ୍ଲାନ୍ ବାତିଲ କରିବାର ବାହାନା କୁହ।"},{"ruta":"ios/game_data_or.json","lista":"frikiQuestions","indice":8,"original":"ପାଳିକ୍ରମେ ପ୍ରସିଦ୍ଧ ଓଡ଼ିଆ film କିମ୍ବା web series-ର iconic dialogue କୁହ","propuesta":"ପାଳିକ୍ରମେ ପ୍ରସିଦ୍ଧ ଓଡ଼ିଆ ଫିଲ୍ମ କିମ୍ବା ୱେବ୍ ସିରିଜ୍‌ର ଲୋକପ୍ରିୟ ସଂଳାପ କୁହ।"},{"ruta":"ios/game_data_or.json","lista":"frikiQuestions","indice":9,"original":"ପାଳିକ୍ରମେ ଭାରତୀୟ cricket player-ଙ୍କ ନାମ କୁହ","propuesta":"ପାଳିକ୍ରମେ ଭାରତୀୟ ଫୁଟବଲ ଖେଳାଳିଙ୍କ ନାମ କୁହ।"},{"ruta":"ios/game_data_or.json","lista":"frikiQuestions","indice":10,"original":"ପାଳିକ୍ରମେ musical instrument-ର ନାମ କୁହ","propuesta":"ପାଳିକ୍ରମେ ବାଦ୍ୟଯନ୍ତ୍ରର ନାମ କୁହ।"},{"ruta":"ios/game_data_or.json","lista":"frikiQuestions","indice":11,"original":"ପାଳିକ୍ରମେ board game-ର ନାମ କୁହ","propuesta":"ପାଳିକ୍ରମେ ବୋର୍ଡ୍ ଗେମ୍‌ର ନାମ କୁହ।"},{"ruta":"ios/game_data_or.json","lista":"frikiQuestions","indice":12,"original":"ପାଳିକ୍ରମେ alcohol brand-ର ନାମ କୁହ","propuesta":"ପାଳିକ୍ରମେ ମଦର ବ୍ରାଣ୍ଡ୍‌ର ନାମ କୁହ।"},{"ruta":"ios/game_data_or.json","lista":"frikiQuestions","indice":15,"original":"ପାଳିକ୍ରମେ alphabet ଅନୁସାରେ ଦେଶର ନାମ କୁହ","propuesta":"ପାଳିକ୍ରମେ ବର୍ଣ୍ଣମାଳା ଅନୁସାରେ ଦେଶର ନାମ କୁହ।"},{"ruta":"ios/game_data_or.json","lista":"frikiQuestions","indice":16,"original":"ପାଳିକ୍ରମେ «The Simpsons»-ର character-ମାନଙ୍କ ନାମ କୁହ","propuesta":"ପାଳିକ୍ରମେ «The Simpsons»ର ଚରିତ୍ରମାନଙ୍କ ନାମ କୁହ।"},{"ruta":"ios/game_data_or.json","lista":"frikiQuestions","indice":17,"original":"ପାଳିକ୍ରମେ ଏସିଆର traditional dish-ର ନାମ କୁହ","propuesta":"ପାଳିକ୍ରମେ ଏସିଆର ପାରମ୍ପରିକ ଖାଦ୍ୟର ନାମ କୁହ।"},{"ruta":"ios/game_data_or.json","lista":"frikiQuestions","indice":18,"original":"ପାଳିକ୍ରମେ Kamasutra position-ର ନାମ କୁହ","propuesta":"ପାଳିକ୍ରମେ କାମସୂତ୍ରର ଯୌନ ଆସନର ନାମ କୁହ।"},{"ruta":"ios/game_data_or.json","lista":"frikiQuestions","indice":19,"original":"ପାଳିକ୍ରମେ «ପିଇବା» କହିବାର ଭିନ୍ନ slang କିମ୍ବା expression କୁହ","propuesta":"ପାଳିକ୍ରମେ «ପିଇବା»ର ସମାନ ଅର୍ଥ ଥିବା ଶବ୍ଦ କିମ୍ବା କଥାବାର୍ତ୍ତାର ପ୍ରଚଳିତ ଅଭିବ୍ୟକ୍ତି କୁହ।"},{"ruta":"ios/game_data_or.json","lista":"frikiQuestions","indice":20,"original":"ପାଳିକ୍ରମେ superhero-ଙ୍କ ନାମ କୁହ","propuesta":"ପାଳିକ୍ରମେ ସୁପରହିରୋଙ୍କ ନାମ କୁହ।"},{"ruta":"ios/game_data_or.json","lista":"frikiQuestions","indice":21,"original":"ପାଳିକ୍ରମେ film villain-ଙ୍କ ନାମ କୁହ","propuesta":"ପାଳିକ୍ରମେ ଫିଲ୍ମର ଖଳନାୟକମାନଙ୍କ ନାମ କୁହ।"}],"siguiente":["ios","challenges123",0]}
 <!-- AUDIT-END -->
