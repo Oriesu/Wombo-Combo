@@ -3698,3 +3698,7 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 ### Tigriña (`ti`)
 
 - Se corrigieron frases inglesas, negaciones calcadas y etiquetas artificiales; se mantienen marcas, títulos y préstamos reconocibles en el registro local. No convertir unidades, acrónimos o nombres propios en falsos positivos.
+
+### Tigre (`tig`)
+
+- Interferencia inglesa extensa (p. ej. hook up, job interview, sex, braces, staring contest, body, contact, hangover), múltiples frases completas en inglés, y morfología de tigriña en Yo Nunca. Conservación de nombres propios, títulos y marcas disponibles. Los 300 pares de Impostor consistían en etiquetas repetitivas artificiales; se reconstruyeron y verificaron entre plataformas.
