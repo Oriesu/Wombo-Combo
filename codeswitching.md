@@ -3568,3 +3568,7 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 ### Ruso de Bulgaria (`ru_BG`)
 
 - Conservar préstamos juveniles asentados en cirílico (`краш`, `лайк`, `сторис`, `френдзона`, `стрим`, `фристайл`, `секстинг`, `кринж`) y marcas/siglas. Corregir anglicismos crudos cuando no resulten naturales o expliquen peor la mecánica, y calcos semánticos (ligón≠бармен; agujetas≠шнурки; seno cristiano `Святой Дух` no se omite para Bulgaria).
+
+### Ruso postsoviético (`ru_POSTSOVIET`)
+
+- Revisar `bottle flip`, `kayak` y calcos de género; se sustituyen por instrucciones naturales o transliteración. Se mantienen nombres propios y préstamos juveniles asentados (краш, лайк, сторис, дедлайн), siglas de moneda y marcas en los contextos en que tienen sentido.
