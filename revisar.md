@@ -176,26 +176,5 @@ No quedan dudas específicas documentadas que requieran una entrada independient
 
 ## Bloque activo de auditoría
 <!-- AUDIT-START -->
-{
-  "archivo": "game_data_rw.json",
-  "base": "a7359b3593c909362f08859fab9d99f807f5cdd9",
-  "blobs": {
-    "ios/game_data_rw.json": "0edcd38e9a074153c97876904c3eb71a17adff71",
-    "ios/game_data_es_ES.json": "59b6522e478f749c901a185f8d4273f6ec9a7d83",
-    "ios/game_data_en_world.json": "a9780386ab3008332f2f17dcdad957b80a311204",
-    "non_ios/game_data_rw.json": "e02c3d6dbce2dc86bc2ff53293d3bb1159560a1d",
-    "non_ios/game_data_es_ES.json": "753fb3522df5815761c127a0180a432e18a55575",
-    "non_ios/game_data_en_world.json": "442c4bc6e33d4b8663bbd7d4340e2fd42db11428"
-  },
-  "revisado": {
-    "ios": {},
-    "non_ios": {}
-  },
-  "cambios": [],
-  "siguiente": [
-    "ios",
-    "frikiQuestions",
-    0
-  ]
-}
+{"archivo":"game_data_rw.json","base":"a7359b3593c909362f08859fab9d99f807f5cdd9","blobs":{"ios/game_data_rw.json":"0edcd38e9a074153c97876904c3eb71a17adff71","ios/game_data_es_ES.json":"59b6522e478f749c901a185f8d4273f6ec9a7d83","ios/game_data_en_world.json":"a9780386ab3008332f2f17dcdad957b80a311204","non_ios/game_data_rw.json":"e02c3d6dbce2dc86bc2ff53293d3bb1159560a1d","non_ios/game_data_es_ES.json":"753fb3522df5815761c127a0180a432e18a55575","non_ios/game_data_en_world.json":"442c4bc6e33d4b8663bbd7d4340e2fd42db11428"},"revisado":{"ios":{"frikiQuestions":[[0,21]]},"non_ios":{}},"cambios":[{"ruta":"ios/game_data_rw.json","lista":"frikiQuestions","indice":0,"original":"Mukuranwe muvuge anime","propuesta":"Mukuranwe muvuge amazina ya anime"},{"ruta":"ios/game_data_rw.json","lista":"frikiQuestions","indice":1,"original":"Mukuranwe muvuge imijyi cyangwa uturere two mu Rwanda","propuesta":"Mukuranwe muvuge imurwa mikuru y'ibihugu bya Afurika"},{"ruta":"ios/game_data_rw.json","lista":"frikiQuestions","indice":2,"original":"Mukuranwe muvuge ibiryo cyangwa street food byo mu Rwanda","propuesta":"Mukuranwe muvuge ibiryo gakondo byo mu Rwanda"},{"ruta":"ios/game_data_rw.json","lista":"frikiQuestions","indice":4,"original":"Mukuranwe muvuge ingaruka zo gusinda cyangwa hangover","propuesta":"Mukuranwe muvuge ingaruka zo gusinda no kumva nabi bukeye bwaho"},{"ruta":"ios/game_data_rw.json","lista":"frikiQuestions","indice":5,"original":"Mukuranwe muvuge slogans z’amatangazo","propuesta":"Mukuranwe muvuge amagambo yamamaza ibicuruzwa"},{"ruta":"ios/game_data_rw.json","lista":"frikiQuestions","indice":6,"original":"Mukuranwe muvuge amoko y’inyoni","propuesta":"Mukuranwe muvuge amoko y'inyoni"},{"ruta":"ios/game_data_rw.json","lista":"frikiQuestions","indice":7,"original":"Mukuranwe muvuge excuses zo gusiba gahunda yo gusohoka","propuesta":"Mukuranwe muvuge urwitwazo rwo kureka gahunda yo gusohokana"},{"ruta":"ios/game_data_rw.json","lista":"frikiQuestions","indice":8,"original":"Mukuranwe muvuge styles za muzika cyangwa imbyino zo mu Rwanda, harimo na Kinyatrap","propuesta":"Mukuranwe muvuge amagambo azwi yo muri filime n'uruhererekane rwa filime nyarwanda"},{"ruta":"ios/game_data_rw.json","lista":"frikiQuestions","indice":9,"original":"Mukuranwe muvuge abahanzi b’Abanyarwanda bazwi","propuesta":"Mukuranwe muvuge abakinnyi b'umupira w'amaguru b'Abanyarwanda"},{"ruta":"ios/game_data_rw.json","lista":"frikiQuestions","indice":11,"original":"Mukuranwe muvuge board games","propuesta":"Mukuranwe muvuge imikino ikinirwa ku meza"},{"ruta":"ios/game_data_rw.json","lista":"frikiQuestions","indice":12,"original":"Mukuranwe muvuge ibinyobwa cyangwa brands zizwi mu Rwanda","propuesta":"Mukuranwe muvuge amazina y'ibinyobwa bisindisha"},{"ruta":"ios/game_data_rw.json","lista":"frikiQuestions","indice":13,"original":"Mukuranwe muvuge ibintu bishobora gukoreshwa mu buriri","propuesta":"Mukuranwe muvuge ibintu byakoreshwa mu buriri"},{"ruta":"ios/game_data_rw.json","lista":"frikiQuestions","indice":14,"original":"Mukuranwe muvuge indimi zivugwa mu Rwanda no mu karere","propuesta":"Mukuranwe muvuge ibihugu byo muri Amerika y'Epfo"},{"ruta":"ios/game_data_rw.json","lista":"frikiQuestions","indice":15,"original":"Mukuranwe muvuge ibihugu mu buryo bukurikirana inyuguti","propuesta":"Mukuranwe muvuge ibihugu mukurikije uko inyuguti zikurikirana"},{"ruta":"ios/game_data_rw.json","lista":"frikiQuestions","indice":16,"original":"Mukuranwe muvuge characters zo muri The Simpsons","propuesta":"Mukuranwe muvuge amazina y'abantu bavugwa muri The Simpsons"},{"ruta":"ios/game_data_rw.json","lista":"frikiQuestions","indice":17,"original":"Mukuranwe muvuge ibiryo bizwi byo muri Aziya","propuesta":"Mukuranwe muvuge ibiryo gakondo byo muri Aziya"},{"ruta":"ios/game_data_rw.json","lista":"frikiQuestions","indice":18,"original":"Mukuranwe muvuge positions za Kama Sutra","propuesta":"Mukuranwe muvuge uburyo bwo kuryamana bwo muri Kama Sutra"},{"ruta":"ios/game_data_rw.json","lista":"frikiQuestions","indice":19,"original":"Mukuranwe muvuge andi magambo cyangwa slang bisobanura «kunywa»","propuesta":"Mukuranwe muvuge amagambo atandukanye asobanura kunywa, n'amvugo y'urubyiruko ibarwa"},{"ruta":"ios/game_data_rw.json","lista":"frikiQuestions","indice":20,"original":"Mukuranwe muvuge superheroes","propuesta":"Mukuranwe muvuge intwari zifite imbaraga zidasanzwe zo muri filime"},{"ruta":"ios/game_data_rw.json","lista":"frikiQuestions","indice":21,"original":"Mukuranwe muvuge villains bo muri films","propuesta":"Mukuranwe muvuge abagome bo muri filime"}],"siguiente":["ios","challenges123",0]}
 <!-- AUDIT-END -->
