@@ -3532,3 +3532,7 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 ### Portugués africano (`pt_AFRICA`)
 
 - Detectar discordancias de registro como você/tu, gerundios brasileños de traducción automática (estava aceitando), se comunicar, travesseiro y calcos de inglés; no sustituir automáticamente variantes regionales ni préstamos juveniles asentados (crush, likes, story, topless, strip poker, striptease, sex shop, ménage, gymbro). Preferir vocabulario común a los cinco mercados.
+
+### Portugués brasileño (`pt_BR`)
+
+- Intrusiones de portugués europeo: equipa→time, ronda→rodada, alcatifa→carpete, ADN→DNA, cromossoma→cromossomo, banda desenhada→história em quadrinhos, consola/comando→console/controle, duche→chuveiro, carrinha/camioneta→van/caminhonete, loiça→louça, candeeiro→abajur, pirilampo→vaga-lume, carraça→carrapato, curgete→abobrinha, router→roteador, pimento→pimentão, feto (planta)→samambaia, videojogo→videogame. Evaluar contexto; no aplicar como reemplazo ciego a otras variantes portuguesas. Anglicismos juveniles habituales conservados.
