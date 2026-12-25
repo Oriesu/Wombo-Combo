@@ -392,3 +392,8 @@ Trabajar directamente en `audit-tr`; no tocar `main`, ARB, la hoja, otras ramas 
 
 - Mismo mercado y PPA que `rif_MA`: 6,5 MAD por euro de consumo español, mismos importes y adaptaciones marroquíes, plataformas accesibles y omisión del inciso cristiano en `challenges123[225]`. Contraste semántico de ambas escrituras y de las variantes iOS/non_iOS por separado.
 - Grafía tifinag con criterio fonético y préstamos adaptados; se conservan nombres propios comerciales, títulos y siglas reconocibles. No basta convertir letras inglesas a tifinag: se recuperan primero las expresiones y significados en tarifit, incluidos los 300 pares de Impostor. Se usa la tabla de [IRCAM](https://biblio.ircam.ma/pmb/uploads/publications/8.pdf) como referencia de escritura; requiere contraste nativo de rasgos dialectales y préstamos.
+
+## Rumano (`ro`), Rumanía y Moldavia
+
+- Registro juvenil rumano común, preservando préstamos asentados como `story`, `crush`, `like`, `sexting`, `strip poker`, `topless`, `breakdance`, `red flags` y `hickey`; corregir calcos sintácticos y pérdidas de sentido, no sustituir anglicismos de modo automático. Conservar referencias compartidas (O-Zone, Smiley, Las Fierbinți, Eurovision, Moș Crăciun), servicios utilizables y expresiones coloquiales; `Bizum` se adapta a transferencia de pago instantáneo genérica. Se mantiene el inciso de la Trinidad por mayoría cristiana en ambos mercados.
+- PPA de consumo de hogares 2025 según [Banco Mundial, PA.NUS.PRVT.PP](https://data.worldbank.org/indicator/PA.NUS.PRVT.PP): Rumanía 2,18 RON, Moldavia 8,77 MDL y España 0,61 EUR por dólar internacional; redondeo operativo 3,6 RON y 14,4 MDL por euro español. Mostrar ambas cantidades con códigos de moneda inequívocos.

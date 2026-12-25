@@ -3560,3 +3560,7 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 ### Rifeño tifinag (`rif_Tfng_MA`)
 
 - Detectar además intrusiones inglesas transcritas letra a letra en alfabetos no latinos: `ⵛⵀⴰⵍⵍⴻⵏⴳⴻ`, `ⵙⵉⵒⵙ`, `ⴷⵔⵉⵏⴽ`, `ⴱⵧⴷⵢ`, `ⵙⴻⵅ`, `ⵀⵧⵧⴽⵓⵒ`, `ⵒⵔⵉⵠⴰⵜⴻ`, `ⵡⵔⵧⵏⴳ`, `ⴱⵔⴻⴰⵙⵜⵙ`, `ⴳⵓⴻⵙⵙ`, `ⴷⴰⵜⴻ`, `ⵙⵧⵛⵉⴰⵍ ⵎⴻⴷⵉⴰ`, `ⵛⵀⴻⴰⵜⵉ`, `ⵙⴻⵏⵜⴻⵏⵛⴻⵙ`, `ⵙⵜⵔⴰⵏⴳⴻⵔ`, `ⵏⵉⴳⵀⵜⵛⵍⵓⴱ`, `ⵠⵉⵔⴳⵉⵏⵉⵜⵢ`, `ⵡⴻⵜ ⴷⵔⴻⴰⵎ`. Comprobar contexto y préstamos asentados antes de corregir: la detección por escritura Unicode no detecta estas calcas.
+
+### Rumano (`ro`)
+
+- No tratar como intrusiones automáticas `story`, `crush`, `like`, `red flags`, `friendzone`, `strip poker`, `topless`, `sexting`, `breakdance`, `hickey` ni `playlist`. Revisar uso, flexión rumana y calcos (por ejemplo, «la jumătatea drumului» por «a mitad» de una narración, «a redus la tăcere un grup» por silenciar un chat).
