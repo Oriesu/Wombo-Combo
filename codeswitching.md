@@ -3544,3 +3544,7 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 ### Portugués de Timor Oriental (`pt_TL`)
 
 - Detectar segmentos brasileños introducidos en bloques europeos: você/sua, geladeira, celular, esportes, baixei, assistindo, cadarços, academia, aplicativo, papel alumínio, não tinha ideia do que estava aceitando. Distinguir calcos semánticos (explodi en lugar de soprei, cadarços en lugar de dores musculares, bilhete en lugar de nota de examen); conservar préstamos del tétum y referencias locales genuinas, anglicismos juveniles habituales y gramática portuguesa coherente.
+
+### Rayastaní (`raj`)
+
+- Detectar incrustaciones inglesas como `player`, `challenge`, `game`, `round`, `team`, `shot`, `drink`, `body`, `nickname`, `guess`, `outfit`, `gathering`, `official drunk`, `Single people drink`, `Smokers drink`. Interferencia de hindi, bhojpuri/magahi: `मैंने कभी`, `कइसे`, `गइल`, `चुकल`, `हमर`, `देब`, `जइब`, `करोगे`, `रह्योा`, `दूजाा`, `कर्योा`; revisar en contexto, no sustitución indiscriminada. Conservar anglicismos juveniles en devanagari cuando naturales y letras exigidas por mecánicas (A/G/M, kayak palíndromo).
