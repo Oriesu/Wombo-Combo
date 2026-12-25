@@ -3662,3 +3662,7 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 ### Tamil de India (`ta_IN`)
 
 - Interferencia inglesa y calcos detectados: `quality`, `flaw`, `rehearse`, `booger`, `gambler`, `hickey`, `safety guard`, `king`, `banned`, `unfaithful`, `role-playing`, `gym freaks`, `greet`, `moustache`, `cliff`, `meme`, `thighs`, `secretly`, `cramp`, `identity`, `shapewear`, `flatmate`, `rent`, `incognito mode`, `pass`, `argue`, `bad trip`, `body`, `tasty`, `singer`, `purr`, `grind`, `hotline`, `drag`, `triplets`. Se corrigen anglicismos crudos no naturales y sintaxis traducida literalmente; conservar préstamos realmente habituales y nombres propios, títulos y marcas, preferiblemente escritura tamil cuando no afecte reconocimiento.
+
+### Tamil de Sri Lanka (`ta_LK`)
+
+- Se aplica la revisión del tamil indio a cadenas de origen y referencias idénticas, verificando los préstamos compartidos. Diferencias: `dickey`, `wicket`, `baila`, `court evidence`, `parking fee`, `chef`, `garbage truck`, `bailar`, `choruses`, `phone transfer`, `cheese`, `cookie/cookie game`; sustituir los híbridos no naturales respetando préstamos locales reconocibles (cricket, baila, nombres propios) y adapción monetaria en LKR. No trasladar marcas o servicios indios automáticamente.

@@ -1,1 +1,1 @@
-game_data_ta_IN.json
+game_data_ta_LK.json
