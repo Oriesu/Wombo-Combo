@@ -3629,3 +3629,7 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 ### Esloveno (`sl`)
 
 - Sin bloques ingleses completos detectados; revisar calcos, palabras fuera de lugar y cambios de significado en traducciones recientes. Mantener préstamos de uso juvenil (`story`, `crush`, `lajkati`, `topless`, `strip poker`, `freestyle`, `bottle flip`, `flip cup`), marcas y títulos reconocibles.
+
+### Somalí (`so`)
+
+- Evitar frases enteras en inglés y calcos de *orgasm*, *tattoo*, *app*, *spicy*, *provocative*, *romantic*, *grind*, *DM* si hay formulación somalí clara; mantener préstamos juveniles funcionales como *rap*, *selfie*, *story*, *like* y marcas/acrónimos donde se reconocen y aportan naturalidad. No confundir *ligón* con cantinero ni nombres de padre con apellidos heredados.
