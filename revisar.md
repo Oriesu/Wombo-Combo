@@ -205,3 +205,29 @@ No quedan dudas específicas documentadas que requieran una entrada independient
 - **Tharu (`tharu`):** el mismo catálogo sirve a `thl_NP`, `thq_NP`, `thr_NP`. La inteligibilidad entre Dangaura, madhya-purbiya y Rana no puede darse por garantizada; conviene decidir si separar variantes tras validación con hablantes (especialmente Rana). Se ha mantenido el registro terai del catálogo sin sustituir el idioma por nepalí o hindi. Revisión nativa pendiente de léxico técnico y naturalidad. [SIL](https://nepal.sil.org/resources/archives/68057), [Rana Tharu](https://link.springer.com/article/10.1007/s11159-025-10217-7).
 
 - **Tigriña (`ti`):** contraste nativo de registro coloquial, terminología específica de Impostor y diferencias dialectales Eritrea/Tigray; PPA eritrea provisional (último dato disponible 2021).
+
+## Bloque activo de auditoría
+<!-- AUDIT-START -->
+{
+  "archivo": "game_data_tig.json",
+  "base": "1021d20cb99199956d2d27280334b33331fdaafa",
+  "blobs": {
+    "ios/game_data_tig.json": "a885c83a6f91290fd7fa737f818e4dde6b7de4b1",
+    "ios/game_data_es_ES.json": "59b6522e478f749c901a185f8d4273f6ec9a7d83",
+    "ios/game_data_en_world.json": "a9780386ab3008332f2f17dcdad957b80a311204",
+    "non_ios/game_data_tig.json": "15604fccdf801ccbdb7dad96f9694c44d4e7eaec",
+    "non_ios/game_data_es_ES.json": "753fb3522df5815761c127a0180a432e18a55575",
+    "non_ios/game_data_en_world.json": "442c4bc6e33d4b8663bbd7d4340e2fd42db11428"
+  },
+  "revisado": {
+    "ios": {},
+    "non_ios": {}
+  },
+  "cambios": [],
+  "siguiente": [
+    "ios",
+    "frikiQuestions",
+    0
+  ]
+}
+<!-- AUDIT-END -->
