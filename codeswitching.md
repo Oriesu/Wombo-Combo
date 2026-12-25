@@ -3637,3 +3637,7 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 ### Albanés (`sq`)
 
 - Evitar calcos automáticos en frases largas (*rrëshqitje dheu* para victoria aplastante, *listë për luajtje*, *ngarkuar një histori* para story, *koncept* de transferencia), y anglicismos poco naturales como *cash*, *hangover*, *hickey* cuando hay expresión clara; conservar el léxico juvenil asentado o reconocible: *crush, like, story, selfie, strip poker, topless, sex shop, rap, freestyle, shot, squat, online, piercing, friendzone* y nombres de marcas. No confundir *sombra* (hija) con hija de una persona, ni convertir referencia sexual explícita en reto vago.
+
+### Serbio (`sr`)
+
+- Corregir mezclas de cirílico y latino en el catálogo, calcos largos y formas croatas aisladas cuando no encajan con el registro principal (*žlica*, *dupīn*, *klokan*, *kava*, *zvijezda*). Conservar los préstamos integrados al habla juvenil: *dejt, stori/story, lajkovati, seen, red flag, selfi, strip poker, toples, freestyle, rep, outfit, friendzone, pirsing*, marcas y acrónimos. Recuperar el significado de *tiracañas* como persona que flirtea; la galleta no es un reto de comida genérico.
