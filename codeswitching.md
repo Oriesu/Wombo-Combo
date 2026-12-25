@@ -3713,4 +3713,8 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 
 ### Talysh (`tly`)
 
-- Detectar cadenas completas en inglés («Each team chooses», «Smokers drink», «Pisces drink», «Single people drink», «Anyone with a cracked or scratched phone screen drinks») y frases íntegramente en azerí. No confundir préstamos azeríes asentados del talysh septentrional con interferencia automática. Contrastar la gramática y léxico talysh, «sıpə» (perro), «pıə» (padre), «zoə» (hijo). 
+- Detectar cadenas completas en inglés («Each team chooses», «Smokers drink», «Pisces drink», «Single people drink», «Anyone with a cracked or scratched phone screen drinks») y frases íntegramente en azerí. No confundir préstamos azeríes asentados del talysh septentrional con interferencia automática. Contrastar la gramática y léxico talysh, «sıpə» (perro), «pıə» (padre), «zoə» (hijo).
+
+### Tuareg (`tmh`)
+
+- Detectar frases completas en inglés («Would you rather», «I have never», «Each team chooses», «Smokers drink», «Pisces drink», «Single people drink»), palabras inglesas incrustadas (`hookup`, `kiss`, `drink`, `money`, `chance`, `place`, `face`, `size`, `body`, `parents`, `children`, `reason`, `challenge`, `question`, `probability`), y falsos transliterados del cirílico (`ә` → `ə`). Contrastar términos nativos como `anăbay`, `amǎlli`, `aẓrəf`, `akal`, `turăft`, `tăkrakiṭ`, `tănẓurt`, `marawăn`, `amudăr`, `asahəɣ`; conservar préstamos asentados y nombres propios, no sustituirlos automáticamente.
