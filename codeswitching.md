@@ -3694,3 +3694,7 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 ### Tharu (`tharu`)
 
 - Contaminación inglesa generalizada: player, round, challenge, turn, team, representative, guess, gender, hookup, crush, masturbate, sex, orgasm, underwear, drink, story, body, outfit, party, notification, group, relationship, breakup, fake, spell, swipe, discount, password y fragmentos completos. Sustituir por expresiones del registro local; se admiten nombres de plataformas, títulos y préstamos técnicos asentados en devanagari. Mantener distinción de atracción, beso, ligue, sexo, orgasmo y semen.
+
+### Tigriña (`ti`)
+
+- Se corrigieron frases inglesas, negaciones calcadas y etiquetas artificiales; se mantienen marcas, títulos y préstamos reconocibles en el registro local. No convertir unidades, acrónimos o nombres propios en falsos positivos.

@@ -1,1 +1,1 @@
-game_data_tharu.json
+game_data_ti.json

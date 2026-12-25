@@ -589,3 +589,8 @@ Trabajar directamente en `audit-tr`; no tocar `main`, ARB, la hoja, otras ramas 
 - Nepal exclusivamente: coherencia con `ne`, NPR por PPA de consumo de hogares 2025 (35,2703/0,607856 ≈ 58 NPR por euro español). Ejemplos: 50.000→2.900.000 NPR; 1.000.000→58.000.000; 10.000→580.000; 5.000→290.000; 2→116; 400→23.200.
 - Mayoría no cristiana: omitir únicamente el inciso cristiano en `challenges123[225]`. Referencias al Terai y Nepal; conservar marcas disponibles, Viber en lugar de Telegram, eSewa para transferencias, Pathao para VTC; suscripciones adultas generalizadas por bloqueo local. Mantener términos internacionales reconocibles sin insertar frases inglesas.
 - Compatibilidad lingüística de las tres rutas en `revisar.md`; no modificar el enrutado ni `main`. Recuperar mecánicas iOS sin alcohol, penalizaciones non_ios, 300 pares Impostor semánticamente relacionados y 600 etiquetas únicas idénticas.
+
+## Tigriña (`ti`)
+
+- Bloque común de Eritrea y Tigray (Etiopía), ortografía ge'ez y préstamos asentados. Se conservan las marcas compartidas y usables en parte del bloque, sin presuponer acceso universal en Eritrea; taxi genérico, transferencia de dinero sin exigir una plataforma concreta. Pregunta electoral hipotética y patronímico en vez de apellido hereditario. Se conserva la alusión cristiana de challenges123[225].
+- PPA consumo privado WDI: Etiopía 2025 27,0057 ETB frente a España 0,607856 EUR, redondeo 44 ETB/EUR español; Eritrea último dato disponible 2021 5,20 ERN frente a España 0,654523 EUR del mismo año, redondeo 8 ERN/EUR español (provisional por antigüedad). Importes duales en ambas plataformas. [Indicador WDI](https://data.worldbank.org/indicator/PA.NUS.PRVT.PP?locations=ER-ES-ET).
