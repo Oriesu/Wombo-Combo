@@ -3633,3 +3633,7 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 ### Somalí (`so`)
 
 - Evitar frases enteras en inglés y calcos de *orgasm*, *tattoo*, *app*, *spicy*, *provocative*, *romantic*, *grind*, *DM* si hay formulación somalí clara; mantener préstamos juveniles funcionales como *rap*, *selfie*, *story*, *like* y marcas/acrónimos donde se reconocen y aportan naturalidad. No confundir *ligón* con cantinero ni nombres de padre con apellidos heredados.
+
+### Albanés (`sq`)
+
+- Evitar calcos automáticos en frases largas (*rrëshqitje dheu* para victoria aplastante, *listë për luajtje*, *ngarkuar një histori* para story, *koncept* de transferencia), y anglicismos poco naturales como *cash*, *hangover*, *hickey* cuando hay expresión clara; conservar el léxico juvenil asentado o reconocible: *crush, like, story, selfie, strip poker, topless, sex shop, rap, freestyle, shot, squat, online, piercing, friendzone* y nombres de marcas. No confundir *sombra* (hija) con hija de una persona, ni convertir referencia sexual explícita en reto vago.
