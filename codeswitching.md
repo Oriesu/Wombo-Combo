@@ -3726,3 +3726,7 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 ### Tsonga (`ts`)
 
 - Interferencias contextuales revisadas: `swig`, `masturbate-a`, `hook-up`, `partner`, `sexual orientation`, `wet dream`, `threesome`, `porn movie`, `job interview`, `body part`, `drive licence`, `profile photo`, `rhombus` y otras mezclas flexionadas. No convertir esta lista en prohibición de préstamos juveniles establecidos (`strip poker`, `topless`, `crush`, `selfie`, `app`, etc.). Se compararon además los originales no latinos/coincidencias y términos técnicos; los nombres propios y las marcas no son interferencias por sí mismos.
+
+### Tshangla (`tsj`)
+
+- Revisar interferencias de inglés y dzongkha en plantillas como `Jang never … cho tshar`, `likely`, `sip`, `ming lap sho`, `any`, `earlier/later` y `partner`; adaptar según contexto y no por sustitución ciega. Mantener marcas, préstamos modernos inteligibles y anglicismos juveniles cuando sean naturales; la elección léxica de recursos escasos requiere validación nativa.

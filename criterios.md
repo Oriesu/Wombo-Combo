@@ -646,3 +646,8 @@ Trabajar directamente en `audit-tr`; no tocar `main`, ARB, la hoja, otras ramas 
 ## Tshangla (`tsj`): alcance vinculante
 
 - Decisión explícita del usuario (26/12/2026, 00:10 CET): el catálogo `tsj` se destina **exclusivamente a Bután**. No incorporar los mercados de India o China por sus comunidades autóctonas minoritarias ni adaptar a sus restricciones; conservar el bloque en tshangla romanizado, el contexto butanés y el ngultrum. No modificar rutas ni `main`.
+
+### Verificación V1 de tshangla (`tsj`)
+
+- Exclusivamente Bután, según decisión vinculante del usuario. Mantener el tshangla romanizado de uso informal; contraste con el [léxico oficial](https://www.dzongkha.gov.bt/uploads/files/publications/Tshangla-Dzongkha-English_Lexicon_Design_e91e7a04ab74d0de63855082ce7f541b.pdf) y [Andvik, 1993](https://sealang.net/sala/archives/pdf8/andvik1993tshangla.pdf). No sustituir por dzongkha ni adaptar a India o China.
+- PPA de consumo privado 2025 ([Banco Mundial](https://api.worldbank.org/v2/country/BTN;ESP/indicator/PA.NUS.PRVT.PP?format=json&date=2025&per_page=100)): 21,052320263116 BTN frente a 0,607856 EUR; 34,6337 Nu por euro español, redondeo coherente a 35 Nu. Referencias culturales de Bután, sin la coletilla del Espíritu Santo. Bizum → [mBoB](https://www.bob.bt/personal-banking/digital-banking/mbob/); Uber → [DrukRide](https://www.drukride.com/). Conservar las marcas internacionales cuando no se ha acreditado indisponibilidad. [Regulación de contenidos](https://nab.parliament.gov.bt/news/v474jfz0y5x5q4m4bwdoknpu): no demuestra por sí sola el bloqueo de una marca específica.

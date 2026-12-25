@@ -1,1 +1,1 @@
-game_data_ts.json
+game_data_tsj.json
