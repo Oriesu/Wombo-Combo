@@ -3653,3 +3653,8 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 ### Suajili (`sw`)
 
 - Eliminar calcos y mezclas accidentales como `fungua uhusiano`, `ujauzito kipimo`, `bandia mitandao ya kijamii akaunti`, `upendeleo ya kulipia access ya porno site`, `roboti dansi`, `ice michezo ya kete`, `mwendo polepole mwendo`, `kupurr`, `zungusha the chupa`, `sip hutokea`, `mavazis`. Conservar préstamos juveniles funcionales como app, likes, crush, playlist, selfie, gym, strip poker, twerk, DJ, tattoo, poker, red flags y stori cuando no sacrifiquen comprensión entre países.
+
+### Comorense oriental (`swb`)
+
+- Interferencia suajili: `Sijawahi`, `ambavyo`, `ambaye`, `vinavyoweza`, `unavyofanya`, `wewe`, `yeye`, `mchezaji`, `wachezaji`, `miaka`, `mguu`, `mdomo`, `kitovu`, `mbele ya ...` en construcciones importadas. Contrastar cada uso con el comorense (Tsaparo-, wawe/waye, mwangadzaji/wangadzaji, myaha, mundru, hanyo, trutru, potroni/kumeni); no sustituir cognados válidos automáticamente.
+- Préstamos no naturales detectados: `would you rather`, `I have never`, `underwear`, `shoe size`, `night out`, `flaming shot`, `hangover`, `hook up`, `threesome`, `driving licence`, `shapewear`, `pool noodle`, `hand puppet`, `fitted sheets`, `clitoral suction toy`, `safety guard`, `booth`, `gym bros`, `single people drink`, `smokers drink`. Preferir el equivalente local o préstamo francés de uso comprensible y mantener marcas y tecnicismos realmente habituales. Revisión nativa pendiente de especialización y proporción de préstamos.
