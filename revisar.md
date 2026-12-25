@@ -226,26 +226,5 @@ No quedan dudas específicas documentadas que requieran una entrada independient
 
 ## Bloque activo de auditoría
 <!-- AUDIT-START -->
-{
-  "archivo": "game_data_tt.json",
-  "base": "9af7b81f47e5521125da3289da2267b10ead3f7a",
-  "blobs": {
-    "ios/game_data_tt.json": "861008614d65ee6d750fdb925117a9cbcfe678d1",
-    "ios/game_data_es_ES.json": "59b6522e478f749c901a185f8d4273f6ec9a7d83",
-    "ios/game_data_en_world.json": "a9780386ab3008332f2f17dcdad957b80a311204",
-    "non_ios/game_data_tt.json": "d7f7b211f2daeaeecdeb9dcf6a43bd783057eac1",
-    "non_ios/game_data_es_ES.json": "753fb3522df5815761c127a0180a432e18a55575",
-    "non_ios/game_data_en_world.json": "442c4bc6e33d4b8663bbd7d4340e2fd42db11428"
-  },
-  "revisado": {
-    "ios": {},
-    "non_ios": {}
-  },
-  "cambios": [],
-  "siguiente": [
-    "ios",
-    "frikiQuestions",
-    0
-  ]
-}
+{"archivo":"game_data_tt.json","base":"9af7b81f47e5521125da3289da2267b10ead3f7a","blobs":{"ios/game_data_tt.json":"861008614d65ee6d750fdb925117a9cbcfe678d1","ios/game_data_es_ES.json":"59b6522e478f749c901a185f8d4273f6ec9a7d83","ios/game_data_en_world.json":"a9780386ab3008332f2f17dcdad957b80a311204","non_ios/game_data_tt.json":"d7f7b211f2daeaeecdeb9dcf6a43bd783057eac1","non_ios/game_data_es_ES.json":"753fb3522df5815761c127a0180a432e18a55575","non_ios/game_data_en_world.json":"442c4bc6e33d4b8663bbd7d4340e2fd42db11428"},"revisado":{"ios":{"frikiQuestions":[[0,21]]},"non_ios":{}},"cambios":[{"ruta":"ios/game_data_tt.json","lista":"frikiQuestions","indice":4,"original":"Чиратлап исерү яки похмельедән соң була торган эффектларны әйтегез","propuesta":"Чиратлап исерүнең яки махмырның тискәре нәтиҗәләрен атагыз"},{"ruta":"ios/game_data_tt.json","lista":"frikiQuestions","indice":7,"original":"Чиратлап очрашуга бармас өчен сылтаулар уйлап әйтегез","propuesta":"Чиратлап очрашуга бармас өчен сылтаулар әйтегез"}],"siguiente":["ios","challenges123",0]}
 <!-- AUDIT-END -->
