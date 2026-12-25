@@ -218,26 +218,5 @@ No quedan dudas específicas documentadas que requieran una entrada independient
 
 ## Bloque activo de auditoría
 <!-- AUDIT-START -->
-{
-  "archivo": "game_data_tly.json",
-  "base": "4360d60d9f5be6585584fbab938f29c269f5d1d4",
-  "blobs": {
-    "ios/game_data_tly.json": "4b2aa0f66774efe934d9d438fe1f8a12ff920b6e",
-    "ios/game_data_es_ES.json": "59b6522e478f749c901a185f8d4273f6ec9a7d83",
-    "ios/game_data_en_world.json": "a9780386ab3008332f2f17dcdad957b80a311204",
-    "non_ios/game_data_tly.json": "bdd913f1115a47c0c78e145a63a280ab33126b49",
-    "non_ios/game_data_es_ES.json": "753fb3522df5815761c127a0180a432e18a55575",
-    "non_ios/game_data_en_world.json": "442c4bc6e33d4b8663bbd7d4340e2fd42db11428"
-  },
-  "revisado": {
-    "ios": {},
-    "non_ios": {}
-  },
-  "cambios": [],
-  "siguiente": [
-    "ios",
-    "frikiQuestions",
-    0
-  ]
-}
+{"archivo":"game_data_tly.json","base":"4360d60d9f5be6585584fbab938f29c269f5d1d4","blobs":{"ios/game_data_tly.json":"4b2aa0f66774efe934d9d438fe1f8a12ff920b6e","ios/game_data_es_ES.json":"59b6522e478f749c901a185f8d4273f6ec9a7d83","ios/game_data_en_world.json":"a9780386ab3008332f2f17dcdad957b80a311204","non_ios/game_data_tly.json":"bdd913f1115a47c0c78e145a63a280ab33126b49","non_ios/game_data_es_ES.json":"753fb3522df5815761c127a0180a432e18a55575","non_ios/game_data_en_world.json":"442c4bc6e33d4b8663bbd7d4340e2fd42db11428"},"revisado":{"ios":{"frikiQuestions":[[0,21]]},"non_ios":{}},"cambios":[{"ruta":"ios/game_data_tly.json","lista":"frikiQuestions","indice":2,"original":"Növbə-növbə Azərbaycan iyən Talış mətbəxədə məşhur xurakon vot","propuesta":"Növbə-növbə Ozorboycon iyən Tolış mətbəxədə məşhur xurakon vot"},{"ruta":"ios/game_data_tly.json","lista":"frikiQuestions","indice":6,"original":"Növbə-növbə quş növon vot","propuesta":"Növbə-növbə mərğon növon vot"},{"ruta":"ios/game_data_tly.json","lista":"frikiQuestions","indice":9,"original":"Növbə-növbə azərbaycanlı futbolçiyon nom vot","propuesta":"Növbə-növbə Ozorboyconi futbolçiyon nomon vot"},{"ruta":"ios/game_data_tly.json","lista":"frikiQuestions","indice":16,"original":"Növbə-növbə Simpsonlar personajon vot","propuesta":"Növbə-növbə «Simpsonlar» multfilmi qəhrəmanon vot"},{"ruta":"ios/game_data_tly.json","lista":"frikiQuestions","indice":19,"original":"Növbə-növbə «içmək» ro diyə sıxanon iyən slang vot","propuesta":"Növbə-növbə «hardə» (içmə) ro diyə sıxanon iyən ifadəvon vot"},{"ruta":"ios/game_data_tly.json","lista":"frikiQuestions","indice":21,"original":"Növbə-növbə film canivon vot","propuesta":"Növbə-növbə filmon pis qəhrəmanon nomon vot"}],"siguiente":["ios","challenges123",0]}
 <!-- AUDIT-END -->
