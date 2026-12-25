@@ -1,1 +1,1 @@
-game_data_si.json
+game_data_sk.json
