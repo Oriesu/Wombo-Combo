@@ -212,7 +212,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
 
 ## V2: revisión intensiva de naturalidad y precisión del diff
 
-- Casos comunicados por el usuario (pendientes de comprobar y corregir en V2): `fr_EUROPE`, desaparición injustificada de OnlyFans en tres cartas si el servicio está disponible; `fr_EUROPE`, cambio de emborrachar para ligar a emborrachar para acostarse con alguien, que intensifica el significado; italiano, pérdida del coloquial «lasciato in visualizzato» al traducir «dejar en visto».
 - Revisar sistemáticamente los diffs de V1 frente al original, en todas las variantes, buscando explicaciones innecesarias, pérdida de naturalidad juvenil, desplazamiento de intensidad y sustitución genérica de referencias accesibles. Restaurar la formulación idiomática si mantiene semántica y mecánica. No empezar V2 hasta cerrar V1.
 
 ## Bloque activo de auditoría
