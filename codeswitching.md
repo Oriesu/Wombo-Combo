@@ -3678,3 +3678,7 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 ### Telugu (`te`)
 
 - Corrección de falsos sentidos y calcos: `ఒకటి దిశ` (One Direction, nombre propio), `చక్కెర పాప` (sugar baby), `ఎరుపు జెండాలు` (red flags), `కారు బానెట్పై`, `పుస్తకం చేయలేదు` (reserva), `బ్రష్ ముంచగల` (invenciones), `నో నేరం` (no offense), `సిప్` (tragos, usar గుటక/గుటకలు), `షూలేస్` (agujetas musculares) y conjugaciones híbridas redundantes. Mantener anglicismos juveniles naturales y marcas según disponibilidad, no sustituir todo préstamo por vocabulario artificial.
+
+### Tétum (`tet`)
+
+- Interferencias contextuales: `burp`, `fart`, `flirt`, `make out`, `threesome`, `pickup line`, `stalk`, `follow`, `crush`, `dating app`, `random`, `slow motion`, `storage`, `double chin`, `high/drogadu`, `squat`, `T-shirt`, `group hug`; lusismos no necesariamente naturales como `beijo`, `mija`, `vomita` en lugar de `rei`, `mii`, `muta`. Mantener nombres de marcas y préstamos deportivos/digitales de uso habitual cuando resulten adecuados. No sustituir automáticamente sin leer contexto.
