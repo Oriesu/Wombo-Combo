@@ -3564,3 +3564,7 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 ### Rumano (`ro`)
 
 - No tratar como intrusiones automáticas `story`, `crush`, `like`, `red flags`, `friendzone`, `strip poker`, `topless`, `sexting`, `breakdance`, `hickey` ni `playlist`. Revisar uso, flexión rumana y calcos (por ejemplo, «la jumătatea drumului» por «a mitad» de una narración, «a redus la tăcere un grup» por silenciar un chat).
+
+### Ruso de Bulgaria (`ru_BG`)
+
+- Conservar préstamos juveniles asentados en cirílico (`краш`, `лайк`, `сторис`, `френдзона`, `стрим`, `фристайл`, `секстинг`, `кринж`) y marcas/siglas. Corregir anglicismos crudos cuando no resulten naturales o expliquen peor la mecánica, y calcos semánticos (ligón≠бармен; agujetas≠шнурки; seno cristiano `Святой Дух` no se omite para Bulgaria).
