@@ -3670,3 +3670,7 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 ### Tamil de Mauricio y Reunión (`ta_MU_RE`)
 
 - Interferencia híbrida inglesa no natural detectada: `drop`, `cancer`, `national issue`, `tough`, `twister`, `blur`, `breakdown`, `store`, `outfit`, `fate`, `retire`, `nonsense`, `inside-வெளியே`, `நெரிசல் jar` (mermelada), `கார் காலணி` (maletero), `விநாடி cousin` (primo segundo), `சிப்ஸ்`/`சிப்` para tragos. Sustituida por equivalentes naturales, con préstamos consolidados, marcas y nombres propios contextualizados. Evitar extrapolar regionalismos de India.
+
+### Tamil de Malasia y Singapur (`ta_MY_SG`)
+
+- Revisión de préstamos híbridos de `ta_MU_RE` y variantes locales: `parking fee`, `court evidence`, `reference-ோட`, `offence`, `demerit points`, `karaoke choruses`, `badminton`, `curry puff` (nombre del alimento, transliterado), `national issue`; conservar `Grab`, `DuitNow`, `PayNow`, `Milo`, `Ovaltine`, MRT y nombres propios, así como préstamos juveniles asentados con sentido y gramática adecuados.
