@@ -3621,3 +3621,7 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 ### Eslovaco (`sk`)
 
 - Bohemismos y erratas detectados: `kufr`→`kufor`, `reakcionáre`→`fašouna`, `kšiltovky`→`šiltovky`, `odpovíš`→`odpovieš`, `stydel`→`hanbil`, `líbal`→`bozkával`, `nejlepšího`→`najlepšieho`, `nelíbil`→`nepáčil`, `netrefíš`→`netrafíš`, `po trech`→`po troch`, `mrkne`→`žmurkne`, `metry/metrô`→`metrov`, `očichej`→`oňuchaj`, `spodné prádlo`→`spodná bielizeň`, `ote k l`/`otekl`→`opuchol`, `hotovosťi`→`hotovosti`, `sexuálny fantázie`→`sexuálne fantázie`. Revisar formalismo artificial y cambios de género en Yo Nunca; préstamos juveniles establecidos no son errores.
+
+### Saraiki (`skr`)
+
+- Detectada contaminación en gurmukhi en Yo Nunca y otras categorías, frases inglesas completas y préstamos sin integrar de `sex`, `partner`, `hookup`, `cheat`, `porn`, `masturbate`, `date`, `player`, `challenge`, `round`, `secret`, `cemetery`, `watch`, `rings`, `guess`, `story`, `crush`. Revisar semántica y conservar préstamos juveniles transcritos y marcas reconocibles según contexto (سیکس، ڈیٹ، فون، کنڈوم، سٹوری، ٹیٹو).
