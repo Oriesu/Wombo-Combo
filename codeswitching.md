@@ -3580,3 +3580,7 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 ### Kiñaruanda (`rw`)
 
 - Candidatos revisados: `sex`, `partner`, `gender`, `threesome`, `oral sex`, `virginity`, `date`, `challenge`, `hangover`, `fart`, `burp`, `crush`, `story`, `selfie`, `shot`, `underwear`, `phone`, `social media`, `boss`, `club`, `party`, `random`, `relationship`, `profile photo`, `toilette`, `douche`, `condom`, `faux`, `excuses`, `flirt`, `fantasy`, `drugs`, `waiter`, `delivery`, `cash`, `screen`, `birthday`, `gym`, `anniversary`. Se sustituyen por equivalentes naturales, salvo nombres propios y préstamos de uso asentado; se evitan las traducciones literales de mecánicas o referencias culturales.
+
+### Santali (`sat`)
+
+- Detectar interferencias inglesas y portuguesas incluso en frases con prefijos, sufijos o negación Ol Chiki: `would`, `if`, `when`, `player`, `group`, `challenge`, `sex`, `partner`, `hooked up`, `threesome`, `sip`, `shot`, `phone`, `drink`, `while`, `talk`, `story`, `shower`, `toilet`, `copo`, `bebida`, `fodeu`, `deixei`, `comia`, `fazemos`, `gabei`, `arranhei`, `desviei`, `cogumelos`, `cena`, `chinelos`, `loiros`, `morenos`, `comprido`, `encaracolado`, `cuecas`, `pastilha`, `fales`, `acabei`, `proposto`, `apaga-a`, `tirar`, `chegue`, `juntares`. Revisar el significado de la frase completa; no basta con transliterar. Se admiten nombres de plataformas, artistas y títulos, monedas INR/BDT/NPR y siglas técnicas asentadas.

@@ -1,1 +1,1 @@
-game_data_rw.json
+game_data_sat.json
