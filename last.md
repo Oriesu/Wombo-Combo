@@ -1,1 +1,1 @@
-game_data_swb.json
+game_data_ta_IN.json
