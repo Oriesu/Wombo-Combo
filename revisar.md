@@ -204,26 +204,5 @@ No quedan dudas específicas documentadas que requieran una entrada independient
 
 ## Bloque activo de auditoría
 <!-- AUDIT-START -->
-{
-  "archivo": "game_data_tharu.json",
-  "base": "b688828fe0d1f8afa4548e54916473aa25217aa1",
-  "blobs": {
-    "ios/game_data_tharu.json": "80983afb6997fb78cec749303ac2cb05f211e4e4",
-    "ios/game_data_es_ES.json": "59b6522e478f749c901a185f8d4273f6ec9a7d83",
-    "ios/game_data_en_world.json": "a9780386ab3008332f2f17dcdad957b80a311204",
-    "non_ios/game_data_tharu.json": "30649663016a297e96ada958be4cdc9382824cd7",
-    "non_ios/game_data_es_ES.json": "753fb3522df5815761c127a0180a432e18a55575",
-    "non_ios/game_data_en_world.json": "442c4bc6e33d4b8663bbd7d4340e2fd42db11428"
-  },
-  "revisado": {
-    "ios": {},
-    "non_ios": {}
-  },
-  "cambios": [],
-  "siguiente": [
-    "ios",
-    "frikiQuestions",
-    0
-  ]
-}
+{"archivo":"game_data_tharu.json","base":"b688828fe0d1f8afa4548e54916473aa25217aa1","blobs":{"ios/game_data_tharu.json":"80983afb6997fb78cec749303ac2cb05f211e4e4","ios/game_data_es_ES.json":"59b6522e478f749c901a185f8d4273f6ec9a7d83","ios/game_data_en_world.json":"a9780386ab3008332f2f17dcdad957b80a311204","non_ios/game_data_tharu.json":"30649663016a297e96ada958be4cdc9382824cd7","non_ios/game_data_es_ES.json":"753fb3522df5815761c127a0180a432e18a55575","non_ios/game_data_en_world.json":"442c4bc6e33d4b8663bbd7d4340e2fd42db11428"},"revisado":{"ios":{"frikiQuestions":[[0,21]]},"non_ios":{}},"cambios":[{"ruta":"ios/game_data_tharu.json","lista":"frikiQuestions","indice":0,"original":"पालै-पाल anime के नाम बोल","propuesta":"पालै-पाल एनिमेके नाम बोल"},{"ruta":"ios/game_data_tharu.json","lista":"frikiQuestions","indice":1,"original":"पालै-पाल युरोपके राजधानी बोल","propuesta":"पालै-पाल एसियाके राजधानी बोल"},{"ruta":"ios/game_data_tharu.json","lista":"frikiQuestions","indice":2,"original":"पालै-पाल Tharu वा तराईके चर्चित खाना बोल—ढिकरी, घोंघी, अनदी चामल जइसन","propuesta":"पालै-पाल थारू आ तराईके चर्चित खानाके नाम बोल"},{"ruta":"ios/game_data_tharu.json","lista":"frikiQuestions","indice":4,"original":"पालै-पाल नशा वा hangover के असर बोल","propuesta":"पालै-पाल दारूके नशा आ बिहानके नशाके असर बोल"},{"ruta":"ios/game_data_tharu.json","lista":"frikiQuestions","indice":5,"original":"पालै-पाल चर्चित advertising slogan बोल","propuesta":"पालै-पाल चर्चित बिज्ञापनके नारा बोल"},{"ruta":"ios/game_data_tharu.json","lista":"frikiQuestions","indice":7,"original":"पालै-पाल outing cancel करेके बहाना बोल","propuesta":"पालै-पाल घुमेके योजना रद्द करेके बहाना बोल"},{"ruta":"ios/game_data_tharu.json","lista":"frikiQuestions","indice":8,"original":"पालै-पाल SpongeBob SquarePants के चर्चित line बोल","propuesta":"पालै-पाल «मेरी बास्सै» के चर्चित संवाद बोल"},{"ruta":"ios/game_data_tharu.json","lista":"frikiQuestions","indice":9,"original":"पालै-पाल नेपाल वा दुनिया के चर्चित football player के नाम बोल","propuesta":"पालै-पाल नेपालके चर्चित फुटबल खेलाडीके नाम बोल"},{"ruta":"ios/game_data_tharu.json","lista":"frikiQuestions","indice":11,"original":"पालै-पाल board game के नाम बोल","propuesta":"पालै-पाल मेजमे खेलल जाएवाला खेलके नाम बोल"},{"ruta":"ios/game_data_tharu.json","lista":"frikiQuestions","indice":12,"original":"पालै-पाल alcohol brand के नाम बोल","propuesta":"पालै-पाल दारूके ब्रान्डके नाम बोल"},{"ruta":"ios/game_data_tharu.json","lista":"frikiQuestions","indice":13,"original":"पालै-पाल bed मे use होएवाला चीज बोल","propuesta":"पालै-पाल ओछ्यानमे काम आवेवाला चीज बोल"},{"ruta":"ios/game_data_tharu.json","lista":"frikiQuestions","indice":14,"original":"पालै-पाल South America के देश बोल","propuesta":"पालै-पाल दक्षिण अमेरिकाके देश बोल"},{"ruta":"ios/game_data_tharu.json","lista":"frikiQuestions","indice":15,"original":"पालै-पाल alphabet order मे देश बोल","propuesta":"पालै-पाल अक्षरके क्रममे देशके नाम बोल"},{"ruta":"ios/game_data_tharu.json","lista":"frikiQuestions","indice":16,"original":"पालै-पाल The Simpsons के character बोल","propuesta":"पालै-पाल «द सिम्प्सन्स» के पात्रके नाम बोल"},{"ruta":"ios/game_data_tharu.json","lista":"frikiQuestions","indice":17,"original":"पालै-पाल Asia के popular dish बोल","propuesta":"पालै-पाल एसियाके चर्चित पकवान बोल"},{"ruta":"ios/game_data_tharu.json","lista":"frikiQuestions","indice":18,"original":"पालै-पाल Kama Sutra position बोल","propuesta":"पालै-पाल कामसूत्रके आसन बोल"},{"ruta":"ios/game_data_tharu.json","lista":"frikiQuestions","indice":19,"original":"पालै-पाल «पिय» कहेके अलग slang बोल","propuesta":"पालै-पाल «पिय» के समान अर्थवाला शब्द आ कहावत बोल"},{"ruta":"ios/game_data_tharu.json","lista":"frikiQuestions","indice":20,"original":"पालै-पाल superhero के नाम बोल","propuesta":"पालै-पाल सुपरहिरोके नाम बोल"},{"ruta":"ios/game_data_tharu.json","lista":"frikiQuestions","indice":21,"original":"पालै-पाल movie villain के नाम बोल","propuesta":"पालै-पाल फिलिमके खलनायकके नाम बोल"}],"siguiente":["ios","challenges123",0]}
 <!-- AUDIT-END -->
