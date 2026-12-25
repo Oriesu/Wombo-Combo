@@ -3649,3 +3649,7 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 ### Sueco (`sv`)
 
 - Evitar calcos como `vän med förmåner` (kk), `graviditetsskräck`, `trevägskyss`, `stripper` cuando `strippa` resulta natural; `friendzone` → `friendzonen` cuando se usa con artículo definido sueco. En preguntas se prefiere sintaxis sueca juvenil y natural antes que fórmulas rígidas. No tratar los préstamos establecidos (crush, fuckboy, outfit, likes, DM, topless, strip poker, beer pong) como errores automáticamente.
+
+### Suajili (`sw`)
+
+- Eliminar calcos y mezclas accidentales como `fungua uhusiano`, `ujauzito kipimo`, `bandia mitandao ya kijamii akaunti`, `upendeleo ya kulipia access ya porno site`, `roboti dansi`, `ice michezo ya kete`, `mwendo polepole mwendo`, `kupurr`, `zungusha the chupa`, `sip hutokea`, `mavazis`. Conservar préstamos juveniles funcionales como app, likes, crush, playlist, selfie, gym, strip poker, twerk, DJ, tattoo, poker, red flags y stori cuando no sacrifiquen comprensión entre países.
