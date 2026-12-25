@@ -162,26 +162,5 @@ No quedan dudas específicas documentadas que requieran una entrada independient
 
 ## Bloque activo de auditoría
 <!-- AUDIT-START -->
-{
-  "archivo": "game_data_pa_PK.json",
-  "base": "9de7c0bc3f54a55a3926368bf216776067ae3648",
-  "blobs": {
-    "ios/game_data_pa_PK.json": "e1cfad930fefbc95daf211f073c81a62f3296411",
-    "ios/game_data_es_ES.json": "59b6522e478f749c901a185f8d4273f6ec9a7d83",
-    "ios/game_data_en_world.json": "a9780386ab3008332f2f17dcdad957b80a311204",
-    "non_ios/game_data_pa_PK.json": "350b72cc215261ed2c34eff5b9031da745f16be8",
-    "non_ios/game_data_es_ES.json": "753fb3522df5815761c127a0180a432e18a55575",
-    "non_ios/game_data_en_world.json": "442c4bc6e33d4b8663bbd7d4340e2fd42db11428"
-  },
-  "revisado": {
-    "ios": {},
-    "non_ios": {}
-  },
-  "cambios": [],
-  "siguiente": [
-    "ios",
-    "frikiQuestions",
-    0
-  ]
-}
+{"archivo":"game_data_pa_PK.json","base":"9de7c0bc3f54a55a3926368bf216776067ae3648","blobs":{"ios/game_data_pa_PK.json":"e1cfad930fefbc95daf211f073c81a62f3296411","ios/game_data_es_ES.json":"59b6522e478f749c901a185f8d4273f6ec9a7d83","ios/game_data_en_world.json":"a9780386ab3008332f2f17dcdad957b80a311204","non_ios/game_data_pa_PK.json":"350b72cc215261ed2c34eff5b9031da745f16be8","non_ios/game_data_es_ES.json":"753fb3522df5815761c127a0180a432e18a55575","non_ios/game_data_en_world.json":"442c4bc6e33d4b8663bbd7d4340e2fd42db11428"},"revisado":{"ios":{"frikiQuestions":[[0,21]]},"non_ios":{}},"cambios":[{"ruta":"ios/game_data_pa_PK.json","lista":"frikiQuestions","indice":1,"original":"واری-واری یورپ دیاں دارالحکومتاں دے ناں بولو","propuesta":"واری واری ایشیا دیاں دارالحکومتاں دے ناں دسو۔"},{"ruta":"ios/game_data_pa_PK.json","lista":"frikiQuestions","indice":3,"original":"واری-واری تاناشاہاں دے ناں بولو","propuesta":"واری واری آمر حکمراناں دے ناں دسو۔"},{"ruta":"ios/game_data_pa_PK.json","lista":"frikiQuestions","indice":4,"original":"واری-واری نشے یا نشہ اترن دے اسر دسو","propuesta":"واری واری شراب دے نشے یا ہینگ اوور دے اثر دسو۔"},{"ruta":"ios/game_data_pa_PK.json","lista":"frikiQuestions","indice":9,"original":"واری واری پاکستانی کرکٹ کھڈاریاں دے ناں دسو","propuesta":"واری واری پاکستانی فٹبال کھڈاریاں دے ناں دسو۔"},{"ruta":"ios/game_data_pa_PK.json","lista":"frikiQuestions","indice":13,"original":"واری-واری ایہوجیاں چیزاں دسو جو بسترے وچ ورتیاں جا سکدیاں نیں","propuesta":"واری واری سیکس ویلے بسترے وچ ورت سکّن والیاں چیزاں دے ناں دسو۔"},{"ruta":"ios/game_data_pa_PK.json","lista":"frikiQuestions","indice":14,"original":"واری-واری دکھنی امریکا دے دےشاں دے ناں بولو","propuesta":"واری واری جنوبی امریکا دے ملکاں دے ناں دسو۔"},{"ruta":"ios/game_data_pa_PK.json","lista":"frikiQuestions","indice":15,"original":"واری-واری حروف تہجی دی ترتیب وچ دےشاں دے ناں بولو","propuesta":"واری واری حروف تہجی دی ترتیب وچ ملکاں دے ناں دسو۔"},{"ruta":"ios/game_data_pa_PK.json","lista":"frikiQuestions","indice":17,"original":"واری-واری اےشیا دے روایتی پکواناں دے ناں بولو","propuesta":"واری واری ایشیا دے روایتی کھانیاں دے ناں دسو۔"},{"ruta":"ios/game_data_pa_PK.json","lista":"frikiQuestions","indice":18,"original":"واری-واری Kamasutra دے اندازاں دے ناں بولو","propuesta":"واری واری کام سوترا دیاں سیکس پوزیشنز دے ناں دسو۔"},{"ruta":"ios/game_data_pa_PK.json","lista":"frikiQuestions","indice":20,"original":"واری-واری غیر معمولی طاقتاں والے ہیروواں دے ناں بولو","propuesta":"واری واری سپر ہیروز دے ناں دسو۔"}],"siguiente":["ios","challenges123",0]}
 <!-- AUDIT-END -->
