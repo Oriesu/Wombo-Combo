@@ -178,26 +178,5 @@ No quedan dudas específicas documentadas que requieran una entrada independient
 
 ## Bloque activo de auditoría
 <!-- AUDIT-START -->
-{
-  "archivo": "game_data_sat.json",
-  "base": "053636220852c10951ec9ccc33414604fbe438f8",
-  "blobs": {
-    "ios/game_data_sat.json": "7e23d51de2bf165ad3cab2db604985882cb1ad41",
-    "ios/game_data_es_ES.json": "59b6522e478f749c901a185f8d4273f6ec9a7d83",
-    "ios/game_data_en_world.json": "a9780386ab3008332f2f17dcdad957b80a311204",
-    "non_ios/game_data_sat.json": "aa5a43a55653609f1e2e815fde8c940eeb275682",
-    "non_ios/game_data_es_ES.json": "753fb3522df5815761c127a0180a432e18a55575",
-    "non_ios/game_data_en_world.json": "442c4bc6e33d4b8663bbd7d4340e2fd42db11428"
-  },
-  "revisado": {
-    "ios": {},
-    "non_ios": {}
-  },
-  "cambios": [],
-  "siguiente": [
-    "ios",
-    "frikiQuestions",
-    0
-  ]
-}
+{"archivo":"game_data_sat.json","base":"053636220852c10951ec9ccc33414604fbe438f8","blobs":{"ios/game_data_sat.json":"7e23d51de2bf165ad3cab2db604985882cb1ad41","ios/game_data_es_ES.json":"59b6522e478f749c901a185f8d4273f6ec9a7d83","ios/game_data_en_world.json":"a9780386ab3008332f2f17dcdad957b80a311204","non_ios/game_data_sat.json":"aa5a43a55653609f1e2e815fde8c940eeb275682","non_ios/game_data_es_ES.json":"753fb3522df5815761c127a0180a432e18a55575","non_ios/game_data_en_world.json":"442c4bc6e33d4b8663bbd7d4340e2fd42db11428"},"revisado":{"ios":{"frikiQuestions":[[0,21]]},"non_ios":{}},"cambios":[{"ruta":"ios/game_data_sat.json","lista":"frikiQuestions","indice":0,"original":"ᱯᱟᱞᱟ ᱯᱟᱞᱟ anime ᱧᱩᱛᱩᱢ ᱢᱮᱱ ᱢᱮ","propuesta":"ᱯᱟᱞᱟ ᱯᱟᱞᱟ ᱮᱱᱤᱢᱮ ᱨᱮᱭᱟᱜ ᱧᱩᱛᱩᱢ ᱢᱮᱱ ᱢᱮ"},{"ruta":"ios/game_data_sat.json","lista":"frikiQuestions","indice":1,"original":"ᱯᱟᱞᱟ ᱯᱟᱞᱟ Asian football club ᱠᱚᱣᱟᱜ ᱧᱩᱛᱩᱢ ᱢᱮᱱ ᱢᱮ","propuesta":"ᱯᱟᱞᱟ ᱯᱟᱞᱟ ᱮᱥᱤᱭᱟ ᱨᱤᱱ ᱫᱤᱥᱚᱢ ᱠᱚᱨᱮᱱ ᱢᱩᱲ ᱥᱟᱦᱟᱨ ᱠᱚᱨᱮᱭᱟᱜ ᱧᱩᱛᱩᱢ ᱢᱮᱱ ᱢᱮ"},{"ruta":"ios/game_data_sat.json","lista":"frikiQuestions","indice":3,"original":"ᱯᱟᱞᱟ ᱯᱟᱞᱟ dictator ᱠᱚᱣᱟᱜ ᱧᱩᱛᱩᱢ ᱢᱮᱱ ᱢᱮ","propuesta":"ᱯᱟᱞᱟ ᱯᱟᱞᱟ ᱮᱠᱞᱟ ᱨᱟᱡᱽ ᱪᱟᱞᱟᱣᱤᱡ ᱠᱚᱣᱟᱜ ᱧᱩᱛᱩᱢ ᱢᱮᱱ ᱢᱮ"},{"ruta":"ios/game_data_sat.json","lista":"frikiQuestions","indice":4,"original":"ᱯᱟᱞᱟ ᱯᱟᱞᱟ drunk ᱥᱮ hangover ᱨᱮᱭᱟᱜ effect ᱢᱮᱱ ᱢᱮ","propuesta":"ᱯᱟᱞᱟ ᱯᱟᱞᱟ ᱵᱩᱞ ᱞᱮᱱ ᱛᱟᱭᱚᱢ ᱦᱩᱭᱩᱜ ᱦᱟᱥᱚ ᱠᱚ ᱢᱮᱱ ᱢᱮ"},{"ruta":"ios/game_data_sat.json","lista":"frikiQuestions","indice":5,"original":"ᱯᱟᱞᱟ ᱯᱟᱞᱟ advertising slogan ᱢᱮᱱ ᱢᱮ","propuesta":"ᱯᱟᱞᱟ ᱯᱟᱞᱟ ᱵᱤᱜᱽᱭᱟᱯᱚᱱ ᱨᱮᱭᱟᱜ ᱨᱚᱲ ᱠᱚ ᱢᱮᱱ ᱢᱮ"},{"ruta":"ios/game_data_sat.json","lista":"frikiQuestions","indice":6,"original":"ᱯᱟᱞᱟ ᱯᱟᱞᱟ bird species ᱧᱩᱛᱩᱢ ᱢᱮᱱ ᱢᱮ","propuesta":"ᱯᱟᱞᱟ ᱯᱟᱞᱟ ᱪᱮᱬᱮ ᱠᱚᱨᱮᱭᱟᱜ ᱧᱩᱛᱩᱢ ᱢᱮᱱ ᱢᱮ"},{"ruta":"ios/game_data_sat.json","lista":"frikiQuestions","indice":7,"original":"ᱯᱟᱞᱟ ᱯᱟᱞᱟ night out cancel ᱞᱟᱹᱜᱤᱫ excuse ᱢᱮᱱ ᱢᱮ","propuesta":"ᱯᱟᱞᱟ ᱯᱟᱞᱟ ᱵᱟᱦᱨᱮ ᱥᱮᱱ ᱵᱟᱫᱽ ᱞᱟᱹᱜᱤᱫ ᱩᱪᱷᱩᱢ ᱠᱚ ᱢᱮᱱ ᱢᱮ"},{"ruta":"ios/game_data_sat.json","lista":"frikiQuestions","indice":8,"original":"ᱯᱟᱞᱟ ᱯᱟᱞᱟ ᱢᱟᱨᱟᱝ ᱥᱟᱱᱛᱟᱲᱤ ᱥᱮᱨᱮᱧ ᱥᱮ film dialogue ᱢᱮᱱ ᱢᱮ","propuesta":"ᱯᱟᱞᱟ ᱯᱟᱞᱟ ᱥᱟᱱᱛᱟᱲᱤ ᱪᱤᱛᱟᱹᱨ ᱨᱮᱭᱟᱜ ᱧᱩᱛᱩᱢᱟᱱ ᱨᱚᱲ ᱠᱚ ᱢᱮᱱ ᱢᱮ"},{"ruta":"ios/game_data_sat.json","lista":"frikiQuestions","indice":9,"original":"ᱯᱟᱞᱟ ᱯᱟᱞᱟ ᱥᱟᱱᱛᱟᱲ ᱥᱮ ᱤᱧᱰᱤᱭᱟᱹ ᱨᱮᱱ ᱧᱩᱛᱩᱢᱟᱱ athlete ᱠᱚᱣᱟᱜ ᱧᱩᱛᱩᱢ ᱢᱮᱱ ᱢᱮ","propuesta":"ᱯᱟᱞᱟ ᱯᱟᱞᱟ ᱵᱷᱟᱨᱚᱛ ᱨᱮᱱ ᱯᱷᱩᱴᱵᱚᱞ ᱠᱷᱮᱞᱚᱰᱤᱭᱟᱹ ᱠᱚᱣᱟᱜ ᱧᱩᱛᱩᱢ ᱢᱮᱱ ᱢᱮ"},{"ruta":"ios/game_data_sat.json","lista":"frikiQuestions","indice":10,"original":"ᱯᱟᱞᱟ ᱯᱟᱞᱟ musical instrument ᱧᱩᱛᱩᱢ ᱢᱮᱱ ᱢᱮ","propuesta":"ᱯᱟᱞᱟ ᱯᱟᱞᱟ ᱨᱟᱹᱦᱤ ᱟᱲᱟᱝ ᱥᱟᱯᱟᱵᱽ ᱠᱚᱨᱮᱭᱟᱜ ᱧᱩᱛᱩᱢ ᱢᱮᱱ ᱢᱮ"},{"ruta":"ios/game_data_sat.json","lista":"frikiQuestions","indice":11,"original":"ᱯᱟᱞᱟ ᱯᱟᱞᱟ board game ᱧᱩᱛᱩᱢ ᱢᱮᱱ ᱢᱮ","propuesta":"ᱯᱟᱞᱟ ᱯᱟᱞᱟ ᱢᱮᱡᱽ ᱪᱮᱛᱟᱱ ᱠᱷᱮᱞᱚᱰ ᱠᱚᱨᱮᱭᱟᱜ ᱧᱩᱛᱩᱢ ᱢᱮᱱ ᱢᱮ"},{"ruta":"ios/game_data_sat.json","lista":"frikiQuestions","indice":12,"original":"ᱯᱟᱞᱟ ᱯᱟᱞᱟ alcohol brand ᱧᱩᱛᱩᱢ ᱢᱮᱱ ᱢᱮ","propuesta":"ᱯᱟᱞᱟ ᱯᱟᱞᱟ ᱵᱩᱞ ᱨᱟᱯᱟᱜ ᱠᱚᱨᱮᱭᱟᱜ ᱵᱨᱟᱱᱰ ᱧᱩᱛᱩᱢ ᱢᱮᱱ ᱢᱮ"},{"ruta":"ios/game_data_sat.json","lista":"frikiQuestions","indice":13,"original":"ᱯᱟᱞᱟ ᱯᱟᱞᱟ bed ᱨᱮ ᱵᱮᱵᱷᱟᱨ ᱫᱟᱲᱮ ᱡᱤᱱᱤᱥ ᱢᱮᱱ ᱢᱮ","propuesta":"ᱯᱟᱞᱟ ᱯᱟᱞᱟ ᱯᱟᱹᱨᱠᱚᱢ ᱨᱮ ᱵᱮᱵᱷᱟᱨ ᱫᱟᱲᱮ ᱡᱤᱱᱤᱥ ᱢᱮᱱ ᱢᱮ"},{"ruta":"ios/game_data_sat.json","lista":"frikiQuestions","indice":14,"original":"ᱯᱟᱞᱟ ᱯᱟᱞᱟ Baha, Sohrai, Karam ᱞᱮᱠᱟ ᱥᱟᱱᱛᱟᱲ ᱯᱚᱨᱚᱵᱽ ᱠᱚᱣᱟᱜ ᱧᱩᱛᱩᱢ ᱢᱮᱱ ᱢᱮ","propuesta":"ᱯᱟᱞᱟ ᱯᱟᱞᱟ ᱫᱟᱠᱷᱤᱱ ᱟᱢᱮᱨᱤᱠᱟ ᱨᱮᱭᱟᱜ ᱫᱤᱥᱚᱢ ᱠᱚᱨᱮᱭᱟᱜ ᱧᱩᱛᱩᱢ ᱢᱮᱱ ᱢᱮ"},{"ruta":"ios/game_data_sat.json","lista":"frikiQuestions","indice":15,"original":"ᱯᱟᱞᱟ ᱯᱟᱞᱟ country ᱠᱚ alphabet order ᱛᱮ ᱢᱮᱱ ᱢᱮ","propuesta":"ᱯᱟᱞᱟ ᱯᱟᱞᱟ ᱚᱞ ᱪᱤᱠᱤ ᱟᱠᱷᱚᱨ ᱛᱷᱟᱹᱨ ᱛᱮ ᱫᱤᱥᱚᱢ ᱠᱚ ᱢᱮᱱ ᱢᱮ"},{"ruta":"ios/game_data_sat.json","lista":"frikiQuestions","indice":16,"original":"ᱯᱟᱞᱟ ᱯᱟᱞᱟ The Simpsons character ᱧᱩᱛᱩᱢ ᱢᱮᱱ ᱢᱮ","propuesta":"ᱯᱟᱞᱟ ᱯᱟᱞᱟ The Simpsons ᱨᱮᱱ ᱦᱚᱲ ᱠᱚᱣᱟᱜ ᱧᱩᱛᱩᱢ ᱢᱮᱱ ᱢᱮ"},{"ruta":"ios/game_data_sat.json","lista":"frikiQuestions","indice":17,"original":"ᱯᱟᱞᱟ ᱯᱟᱞᱟ Asian dish ᱧᱩᱛᱩᱢ ᱢᱮᱱ ᱢᱮ","propuesta":"ᱯᱟᱞᱟ ᱯᱟᱞᱟ ᱮᱥᱤᱭᱟ ᱨᱮᱭᱟᱜ ᱧᱩᱛᱩᱢᱟᱱ ᱡᱚᱢᱟᱜ ᱠᱚ ᱢᱮᱱ ᱢᱮ"},{"ruta":"ios/game_data_sat.json","lista":"frikiQuestions","indice":18,"original":"ᱯᱟᱞᱟ ᱯᱟᱞᱟ Kama Sutra position ᱧᱩᱛᱩᱢ ᱢᱮᱱ ᱢᱮ","propuesta":"ᱯᱟᱞᱟ ᱯᱟᱞᱟ ᱠᱟᱢᱥᱩᱛᱨᱚ ᱨᱮᱭᱟᱜ ᱢᱮᱥᱟ ᱨᱮᱭᱟᱜ ᱜᱚᱴᱷᱚᱱ ᱠᱚ ᱢᱮᱱ ᱢᱮ"},{"ruta":"ios/game_data_sat.json","lista":"frikiQuestions","indice":19,"original":"ᱯᱟᱞᱟ ᱯᱟᱞᱟ 'drink' ᱢᱮᱱ ᱨᱮᱭᱟᱜ ᱮᱴᱟᱜ way/slang ᱢᱮᱱ ᱢᱮ","propuesta":"ᱯᱟᱞᱟ ᱯᱟᱞᱟ ᱧᱩ ᱢᱮᱱ ᱨᱮᱭᱟᱜ ᱮᱴᱟᱜ ᱟᱹᱲᱟᱹ ᱠᱚ ᱟᱨ ᱨᱚᱲ ᱠᱚ ᱢᱮᱱ ᱢᱮ"},{"ruta":"ios/game_data_sat.json","lista":"frikiQuestions","indice":20,"original":"ᱯᱟᱞᱟ ᱯᱟᱞᱟ superhero ᱧᱩᱛᱩᱢ ᱢᱮᱱ ᱢᱮ","propuesta":"ᱯᱟᱞᱟ ᱯᱟᱞᱟ ᱢᱟᱨᱟᱝ ᱫᱟᱲᱮ ᱢᱮᱱᱟᱜ ᱦᱤᱨᱳ ᱠᱚᱣᱟᱜ ᱧᱩᱛᱩᱢ ᱢᱮᱱ ᱢᱮ"},{"ruta":"ios/game_data_sat.json","lista":"frikiQuestions","indice":21,"original":"ᱯᱟᱞᱟ ᱯᱟᱞᱟ movie villain ᱧᱩᱛᱩᱢ ᱢᱮᱱ ᱢᱮ","propuesta":"ᱯᱟᱞᱟ ᱯᱟᱞᱟ ᱪᱤᱛᱟᱹᱨ ᱨᱮᱱ ᱵᱟᱹᱲᱤᱡ ᱦᱚᱲ ᱠᱚᱣᱟᱜ ᱧᱩᱛᱩᱢ ᱢᱮᱱ ᱢᱮ"}],"siguiente":["ios","challenges123",0]}
 <!-- AUDIT-END -->
