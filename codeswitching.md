@@ -3518,3 +3518,8 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 ### Polaco (`pl`)
 
 - Revisar calcos como 'niesławna osoba' (no famosa, no infame), 'kierowca tira-palacz', 'zabieg' por trámite administrativo, 'ocena, którą muszę zdać', 'technicznie fikcją', 'przedmiot nieożywiony' por objeto no diseñado para ello. Evitar masculino o femenino único por error y desdoblamientos farragosos cuando una construcción neutra natural funciona. No eliminar automáticamente préstamos vivos (lajk, fejk, crush, outfit, story, selfie, DM, FWB, darkroom, strip poker, topless, burpees, twerk, streamer/stream, BLIK, hubieran de flexionarse según uso polaco).
+
+### Pastún de Afganistán (`ps_AF`)
+
+- Corrupción artificial/transliteración turca: `هغههغهایه`, `نههغهبهت`, `څهغهک`, `ګېپلې`, `چیکهری`, `سایگهغهل`, `تهغهتهغه`, `ګارمې`, `ېتمېگ`, `گېلې`, `ۉ` y secuencias de `گ` ajenas a la ortografía afgana. Revisar contexto completo, no sustituir por transliteración mecánica; las palabras legítimas que contengan fragmentos similares se analizan individualmente.
+- Préstamos con grafía integrada y función clara: `واټس‌اپ`, `موبایل`, `اپلېکېشن`, `لایک`, `سټېټس`, `کنډوم`, `سکس`, `پوزیشن`. Mantener marcas/nombres propios cuando sean accesibles y naturales; no usar la detección de caracteres como sustituto de la revisión lingüística.
