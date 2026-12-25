@@ -3588,3 +3588,7 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 ### Sindhi de India (`sd_IN`)
 
 - Interferencia de konkani: `हांवें`, `तुवें`, `केन्नाच`, `म्हाका`, `सगळ्यांत`, `खंयच्या`, `जाल्यार`, `पिवचे`, `घोट`, `ताका`, `आसता`, `भुरग्य`, `गोयकार`, `पयलीं`, `करचें`; corregir según contexto, no mediante reemplazos ciegos. Se sustituyeron además oraciones completas en escritura árabe y cadenas inglesas. Préstamos juveniles admitidos en devanagari según contexto: डेट, फ्लर्ट, क्रश, ऐप, सेक्स, टॉपलेस, स्ट्रिप पोकर, वीडियो, रैप; conservar marcas y títulos reconocibles.
+
+### Sindhi de Pakistán (`sd_PK`)
+
+- Se corrigieron intrusiones inglesas recurrentes: `guess`, `fail`, `success`, `backward`, `whisper`, `staring contest`, `position`, `underwear`, `hookup`, `cheat`, `stalk`, `masturbate`, `virginity`, `turn on`, `private parts`, `drink`, `shot`, `partner`, `boss`, `photo`, `upload`, `story`, `message`, `breakup`, `birthday`, `weekday`, `push-ups`, `burpees`, `flip cup`, `toast`, `member`, `team`; conservar únicamente préstamos integrados o nombres propios fiables, principalmente en escritura árabe, y revisar el significado contextual. No sustituir automáticamente marcas ni tecnicismos populares.
