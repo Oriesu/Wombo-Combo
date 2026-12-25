@@ -194,26 +194,5 @@ No quedan dudas específicas documentadas que requieran una entrada independient
 
 ## Bloque activo de auditoría
 <!-- AUDIT-START -->
-{
-  "archivo": "game_data_so.json",
-  "base": "3e85486070af5fb0651d97d04f25a9d2deeb8ad8",
-  "blobs": {
-    "ios/game_data_so.json": "391b0bfdc45bc62b66270c8ce31a6a9f82d4cdb0",
-    "ios/game_data_es_ES.json": "59b6522e478f749c901a185f8d4273f6ec9a7d83",
-    "ios/game_data_en_world.json": "a9780386ab3008332f2f17dcdad957b80a311204",
-    "non_ios/game_data_so.json": "d0832eca4f41dc3db286d717a668dcbab3b0590f",
-    "non_ios/game_data_es_ES.json": "753fb3522df5815761c127a0180a432e18a55575",
-    "non_ios/game_data_en_world.json": "442c4bc6e33d4b8663bbd7d4340e2fd42db11428"
-  },
-  "revisado": {
-    "ios": {},
-    "non_ios": {}
-  },
-  "cambios": [],
-  "siguiente": [
-    "ios",
-    "frikiQuestions",
-    0
-  ]
-}
+{"archivo":"game_data_so.json","base":"3e85486070af5fb0651d97d04f25a9d2deeb8ad8","blobs":{"ios/game_data_so.json":"391b0bfdc45bc62b66270c8ce31a6a9f82d4cdb0","ios/game_data_es_ES.json":"59b6522e478f749c901a185f8d4273f6ec9a7d83","ios/game_data_en_world.json":"a9780386ab3008332f2f17dcdad957b80a311204","non_ios/game_data_so.json":"d0832eca4f41dc3db286d717a668dcbab3b0590f","non_ios/game_data_es_ES.json":"753fb3522df5815761c127a0180a432e18a55575","non_ios/game_data_en_world.json":"442c4bc6e33d4b8663bbd7d4340e2fd42db11428"},"revisado":{"ios":{"frikiQuestions":[[0,21]]},"non_ios":{}},"cambios":[{"ruta":"ios/game_data_so.json","lista":"frikiQuestions","indice":1,"original":"Midba mar ha magacaabo nooc muusig ama ciyaar dhaqameed Soomaali ah","propuesta":"Midba mar ha magacaabo caasimad Yurub ku taal"},{"ruta":"ios/game_data_so.json","lista":"frikiQuestions","indice":2,"original":"Midba mar ha magacaabo cunto Soomaali ah ama cunto fudud oo la yaqaan","propuesta":"Midba mar ha magacaabo cunto dhaqameed Soomaaliyeed"},{"ruta":"ios/game_data_so.json","lista":"frikiQuestions","indice":4,"original":"Midba mar ha magacaabo saameynta sakhraanka ama xaaladda xun ee maalinta xigta","propuesta":"Midba mar ha sheego dhibaato ka dhalata sakhraanka ama daalka khamriga maalinta xigta"},{"ruta":"ios/game_data_so.json","lista":"frikiQuestions","indice":6,"original":"Midba mar ha magacaabo xayawaan laga yaqaan Geeska Afrika","propuesta":"Midba mar ha magacaabo nooc shimbir ah"},{"ruta":"ios/game_data_so.json","lista":"frikiQuestions","indice":8,"original":"Midba mar ha sheego oraah caan ah oo SpongeBob SquarePants ah","propuesta":"Midba mar ha sheego oraah caan ka ah SpongeBob SquarePants"},{"ruta":"ios/game_data_so.json","lista":"frikiQuestions","indice":9,"original":"Midba mar ha magacaabo ciyaartoy Soomaali ah ama ciyaartoy caan ka ah Geeska Afrika","propuesta":"Midba mar ha magacaabo ciyaaryahan kubbadda cagta oo Soomaali ah ama ka soo jeeda Geeska Afrika"},{"ruta":"ios/game_data_so.json","lista":"frikiQuestions","indice":14,"original":"Midba mar ha sheego maahmaah, oraah ama eray Soomaali ah oo qof dibadda ahi laga yaabo inuusan aqoon","propuesta":"Midba mar ha magacaabo dal ku yaal Koonfurta Ameerika"},{"ruta":"ios/game_data_so.json","lista":"frikiQuestions","indice":15,"original":"Midba mar ha magacaabo heeso qof walba ka yaqaan aroosyada","propuesta":"Midba mar ha magacaabo dal iyadoo la raacayo sida ay xarfuhu u kala horreeyaan"},{"ruta":"ios/game_data_so.json","lista":"frikiQuestions","indice":19,"original":"Midba mar ha sheego siyaabo kale oo loo yiraahdo 'cab'. Hadalka suuquna waa la oggol yahay","propuesta":"Midba mar ha sheego eray la macne ah 'cab'; oraahaha caadiga ahna waa la oggol yahay"}],"siguiente":["ios","challenges123",0]}
 <!-- AUDIT-END -->
