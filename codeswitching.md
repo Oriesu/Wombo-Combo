@@ -3540,3 +3540,7 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 ### Portugués europeo (`pt_PT`)
 
 - Detectar segmentos enteros brasileños (você prefere, gerundios, suas roupas, travesseiro, toda vez, balada, Jogos Vorazes, assinatura de servicios, surfe), sin eliminar anglicismos juveniles consolidados. Preferir tu, a + infinitivo, almofada, sempre que, discoteca, Jogos da Fome, subscrição y surf en su contexto. Mantener TVDE, MB WAY y referencias culturales portuguesas.
+
+### Portugués de Timor Oriental (`pt_TL`)
+
+- Detectar segmentos brasileños introducidos en bloques europeos: você/sua, geladeira, celular, esportes, baixei, assistindo, cadarços, academia, aplicativo, papel alumínio, não tinha ideia do que estava aceitando. Distinguir calcos semánticos (explodi en lugar de soprei, cadarços en lugar de dores musculares, bilhete en lugar de nota de examen); conservar préstamos del tétum y referencias locales genuinas, anglicismos juveniles habituales y gramática portuguesa coherente.

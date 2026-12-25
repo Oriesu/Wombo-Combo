@@ -1,1 +1,1 @@
-game_data_pt_PT.json
+game_data_pt_TL.json
