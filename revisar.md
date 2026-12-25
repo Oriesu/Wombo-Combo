@@ -166,26 +166,5 @@ No quedan dudas específicas documentadas que requieran una entrada independient
 
 ## Bloque activo de auditoría
 <!-- AUDIT-START -->
-{
-  "archivo": "game_data_pt_AFRICA.json",
-  "base": "308fd046b1bedbfd170e41c307e6353f22b7a5f2",
-  "blobs": {
-    "ios/game_data_pt_AFRICA.json": "f38e6ac9f88667eb03a153281f531f46ac4c3c39",
-    "ios/game_data_es_ES.json": "59b6522e478f749c901a185f8d4273f6ec9a7d83",
-    "ios/game_data_en_world.json": "a9780386ab3008332f2f17dcdad957b80a311204",
-    "non_ios/game_data_pt_AFRICA.json": "d7e93c0015e00b5f67955515cbcada68d0abca32",
-    "non_ios/game_data_es_ES.json": "753fb3522df5815761c127a0180a432e18a55575",
-    "non_ios/game_data_en_world.json": "442c4bc6e33d4b8663bbd7d4340e2fd42db11428"
-  },
-  "revisado": {
-    "ios": {},
-    "non_ios": {}
-  },
-  "cambios": [],
-  "siguiente": [
-    "ios",
-    "frikiQuestions",
-    0
-  ]
-}
+{"archivo":"game_data_pt_AFRICA.json","base":"308fd046b1bedbfd170e41c307e6353f22b7a5f2","blobs":{"ios/game_data_pt_AFRICA.json":"f38e6ac9f88667eb03a153281f531f46ac4c3c39","ios/game_data_es_ES.json":"59b6522e478f749c901a185f8d4273f6ec9a7d83","ios/game_data_en_world.json":"a9780386ab3008332f2f17dcdad957b80a311204","non_ios/game_data_pt_AFRICA.json":"d7e93c0015e00b5f67955515cbcada68d0abca32","non_ios/game_data_es_ES.json":"753fb3522df5815761c127a0180a432e18a55575","non_ios/game_data_en_world.json":"442c4bc6e33d4b8663bbd7d4340e2fd42db11428"},"revisado":{"ios":{"frikiQuestions":[[0,21]]},"non_ios":{}},"cambios":[{"ruta":"ios/game_data_pt_AFRICA.json","lista":"frikiQuestions","indice":8,"original":"À vez, digam frases célebres de 'La que se avecina'","propuesta":"À vez, digam frases famosas de séries de comédia dos países lusófonos de África"},{"ruta":"ios/game_data_pt_AFRICA.json","lista":"frikiQuestions","indice":12,"original":"À vez, digam marcas de bebida alcoólica","propuesta":"À vez, digam marcas de bebidas alcoólicas"}],"siguiente":["ios","challenges123",0]}
 <!-- AUDIT-END -->
