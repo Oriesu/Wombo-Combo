@@ -190,26 +190,5 @@ No quedan dudas específicas documentadas que requieran una entrada independient
 
 ## Bloque activo de auditoría
 <!-- AUDIT-START -->
-{
-  "archivo": "game_data_shn.json",
-  "base": "c3ce1560cd7c5dc7a4636bcfca9c3636dd720205",
-  "blobs": {
-    "ios/game_data_shn.json": "2f855205d671a79fb5c1f6ebddb83876a1a7e663",
-    "ios/game_data_es_ES.json": "59b6522e478f749c901a185f8d4273f6ec9a7d83",
-    "ios/game_data_en_world.json": "a9780386ab3008332f2f17dcdad957b80a311204",
-    "non_ios/game_data_shn.json": "c3a72812aaf43f877a117ce054b3c86307ee2f36",
-    "non_ios/game_data_es_ES.json": "753fb3522df5815761c127a0180a432e18a55575",
-    "non_ios/game_data_en_world.json": "442c4bc6e33d4b8663bbd7d4340e2fd42db11428"
-  },
-  "revisado": {
-    "ios": {},
-    "non_ios": {}
-  },
-  "cambios": [],
-  "siguiente": [
-    "ios",
-    "frikiQuestions",
-    0
-  ]
-}
+{"archivo":"game_data_shn.json","base":"c3ce1560cd7c5dc7a4636bcfca9c3636dd720205","blobs":{"ios/game_data_shn.json":"2f855205d671a79fb5c1f6ebddb83876a1a7e663","ios/game_data_es_ES.json":"59b6522e478f749c901a185f8d4273f6ec9a7d83","ios/game_data_en_world.json":"a9780386ab3008332f2f17dcdad957b80a311204","non_ios/game_data_shn.json":"c3a72812aaf43f877a117ce054b3c86307ee2f36","non_ios/game_data_es_ES.json":"753fb3522df5815761c127a0180a432e18a55575","non_ios/game_data_en_world.json":"442c4bc6e33d4b8663bbd7d4340e2fd42db11428"},"revisado":{"ios":{"frikiQuestions":[[0,21]]},"non_ios":{}},"cambios":[{"ruta":"ios/game_data_shn.json","lista":"frikiQuestions","indice":1,"original":"လဵၼ်ႈၵၼ်ပွၵ်ႈလႂ်ပွၵ်ႈၼၼ်ႉသေ လၢတ်ႈၸိုဝ်ႈဝဵင်းလူင်ၼႂ်းယူးရူပ်ႉ","propuesta":"လဵၼ်ႈၵၼ်ပွၵ်ႈလႂ်ပွၵ်ႈၼၼ်ႉသေ လၢတ်ႈၸိုဝ်ႈဝဵင်းငဝ်ႈၸိုင်ႈမိူင်းၼႂ်းယူးရူပ်ႉ"},{"ruta":"ios/game_data_shn.json","lista":"frikiQuestions","indice":2,"original":"လဵၼ်ႈၵၼ်ပွၵ်ႈလႂ်ပွၵ်ႈၼၼ်ႉသေ လၢတ်ႈၸိုဝ်ႈတၢင်းၵိၼ်ၸိုဝ်ႈသဵင်ယႂ်ႇလုၵ်ႉတီႈလၢႆမိူင်း","propuesta":"လဵၼ်ႈၵၼ်ပွၵ်ႈလႂ်ပွၵ်ႈၼၼ်ႉသေ လၢတ်ႈၸိုဝ်ႈတၢင်းၵိၼ်တႆးဢၼ်ၵူၼ်းႁူႉၸၵ်းၼမ်"},{"ruta":"ios/game_data_shn.json","lista":"frikiQuestions","indice":3,"original":"လဵၼ်ႈၵၼ်ပွၵ်ႈလႂ်ပွၵ်ႈၼၼ်ႉသေ လၢတ်ႈၸိုဝ်ႈၽူႈဢုပ်ႉပိူင်ႇၵႅၼ်ႇၶႅင်","propuesta":"လဵၼ်ႈၵၼ်ပွၵ်ႈလႂ်ပွၵ်ႈၼၼ်ႉသေ လၢတ်ႈၸိုဝ်ႈၽူႈဢုပ်ႉပိူင်ႇလူၺ်ႈဢၢမ်းၼၢတ်ႈၵေႃႉလဵဝ်"},{"ruta":"ios/game_data_shn.json","lista":"frikiQuestions","indice":4,"original":"လဵၼ်ႈၵၼ်ပွၵ်ႈလႂ်ပွၵ်ႈၼၼ်ႉသေ လၢတ်ႈလွင်ႈဢၼ်ပဵၼ်မိူဝ်ႈမဝ်းလဝ်ႈ ဢမ်ႇၼၼ်မဝ်းၶမ်","propuesta":"လဵၼ်ႈၵၼ်ပွၵ်ႈလႂ်ပွၵ်ႈၼၼ်ႉသေ လၢတ်ႈဢႃႇၵၢၼ်ဢၼ်ပဵၼ်မိူဝ်ႈမဝ်းလဝ်ႈ ဢမ်ႇၼၼ်ဝၢႆးမဝ်းလဝ်ႈ"},{"ruta":"ios/game_data_shn.json","lista":"frikiQuestions","indice":9,"original":"လဵၼ်ႈၵၼ်ပွၵ်ႈလႂ်ပွၵ်ႈၼၼ်ႉသေ လၢတ်ႈၸိုဝ်ႈၽူႈလဵၼ်ႈမၢၵ်ႇၼင်ၸိုဝ်ႈသဵင်ယႂ်ႇလုၵ်ႉတီႈလၢႆမိူင်း","propuesta":"လဵၼ်ႈၵၼ်ပွၵ်ႈလႂ်ပွၵ်ႈၼၼ်ႉသေ လၢတ်ႈၸိုဝ်ႈၽူႈတႅဝ်းမၢၵ်ႇၼင်မိူင်းမၢၼ်ႈလႄႈမိူင်းထႆး"},{"ruta":"ios/game_data_shn.json","lista":"frikiQuestions","indice":11,"original":"လဵၼ်ႈၵၼ်ပွၵ်ႈလႂ်ပွၵ်ႈၼၼ်ႉသေ လၢတ်ႈၸိုဝ်ႈပၢင်လဵၼ်ႈၼိူဝ်တူင်ႇ","propuesta":"လဵၼ်ႈၵၼ်ပွၵ်ႈလႂ်ပွၵ်ႈၼၼ်ႉသေ လၢတ်ႈၸိုဝ်ႈၵဵမ်းဢၼ်လဵၼ်ႈၼိူဝ်ၽိူၼ်"},{"ruta":"ios/game_data_shn.json","lista":"frikiQuestions","indice":12,"original":"လဵၼ်ႈၵၼ်ပွၵ်ႈလႂ်ပွၵ်ႈၼၼ်ႉသေ လၢတ်ႈၸိုဝ်ႈ မၢၵ်ႈၵၢၼ်ၶၢႆ လဝ်ႈ","propuesta":"လဵၼ်ႈၵၼ်ပွၵ်ႈလႂ်ပွၵ်ႈၼၼ်ႉသေ လၢတ်ႈၸိုဝ်ႈယี่ႁေႃႈလဝ်ႈ"},{"ruta":"ios/game_data_shn.json","lista":"frikiQuestions","indice":15,"original":"လဵၼ်ႈၵၼ်ပွၵ်ႈလႂ်ပွၵ်ႈၼၼ်ႉသေ လၢတ်ႈၸိုဝ်ႈမိူင်းၸွမ်းလၢႆးတူဝ်လိၵ်ႈ A-Z","propuesta":"လဵၼ်ႈၵၼ်ပွၵ်ႈလႂ်ပွၵ်ႈၼၼ်ႉသေ လၢတ်ႈၸိုဝ်ႈမိူင်းၸွမ်းလၢႆးတူဝ်လိၵ်ႈတႆး ၵ-ႁ"}],"siguiente":["ios","challenges123",0]}
 <!-- AUDIT-END -->
