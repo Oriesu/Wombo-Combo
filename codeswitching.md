@@ -3645,3 +3645,7 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 ### Susu (`sus`)
 
 - Interferencia inglesa detectada: `hookup`, `relationship`, `underwear`, `butt`, `drunk`, `sober`, `masturbate`, `hangover`, `crush` (aceptable si el registro lo pide), `player`, `challenge`, `party`, `phone`, `semen donation`, `flavoured condom`, `changing room`, `pregnancy scare`, `bungee jumping`, `strip club`, `birthday`, `boyfriend`, `fake account`, `same gender`. Se sustituyen por formulaciones susu y préstamos franceses de uso comprensible, preservando nombres propios, tecnicismos y expresiones juveniles cuando proceda.
+
+### Sueco (`sv`)
+
+- Evitar calcos como `vän med förmåner` (kk), `graviditetsskräck`, `trevägskyss`, `stripper` cuando `strippa` resulta natural; `friendzone` → `friendzonen` cuando se usa con artículo definido sueco. En preguntas se prefiere sintaxis sueca juvenil y natural antes que fórmulas rígidas. No tratar los préstamos establecidos (crush, fuckboy, outfit, likes, DM, topless, strip poker, beer pong) como errores automáticamente.
