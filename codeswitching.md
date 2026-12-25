@@ -3596,3 +3596,7 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 ### Sami septentrional (`se`)
 
 - Detectar cadenas enteras de inglés (`I have never`, `Each player chooses...`, `For two rounds...`), falsos pares posesivos, intrusiones ajenas como `pysttis`, `spittet`, `fallschirmmain`, `coin` y `fremmefámus`. Distinguir préstamos naturales juveniles e internacionales de interferencia; revisar las formas negativas perfectivas `In leat goassege` y no aplicar sustituciones a condicionales.
+
+### Sango (`sg`)
+
+- Cadenas completas `I have never`, `Each player chooses...`, `For two rounds...`; intrusiones `fake`, `drunk`, `high`, `whisper`, `shapewear`, `moon`, `clitoris sucker`, `dating app` según contexto. Evitar confundir `oko` (uno) con `okè` (cuánto); conservar préstamos francófonos comprensibles e internacionales y revisar el registro juvenil sin purismo. No copiar penalizaciones de non_ios a iOS.
