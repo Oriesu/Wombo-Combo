@@ -1,1 +1,1 @@
-game_data_ru_POSTSOVIET.json
+game_data_ru_UA.json

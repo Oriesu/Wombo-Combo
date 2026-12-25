@@ -3572,3 +3572,7 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 ### Ruso postsoviético (`ru_POSTSOVIET`)
 
 - Revisar `bottle flip`, `kayak` y calcos de género; se sustituyen por instrucciones naturales o transliteración. Se mantienen nombres propios y préstamos juveniles asentados (краш, лайк, сторис, дедлайн), siglas de moneda y marcas en los contextos en que tienen sentido.
+
+### Ruso de Ucrania (`ru_UA`)
+
+- Los calcos del inglés `sugar baby`, `kayak`, `bottle flip` se transliteran o explican; se conservan anglicismos juveniles asentados (краш, сторис, лайк, дедлайн), marcas y artistas con sus nombres habituales.
