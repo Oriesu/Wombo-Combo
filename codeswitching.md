@@ -3706,3 +3706,7 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 ### Turcomano afgano (`tk_AF`)
 
 - Cadenas completas en turcomano latino (`Men hiç haçan…`, `Çilim çekýänler içýärler`, `Agzalarynyň…`, `Jübi ekrany…`, `Balakly adamlar…`, `leeke adamlar…`) y fórmulas completas en inglés de equipos: corregir al alfabeto árabe y recuperar el significado real. Revisar `bottle flip`, `flip cup`, `slow motion`, `crush` y `story` en contexto; marcas, siglas, títulos y préstamos deportivos consolidados no se eliminan por su origen extranjero.
+
+### Turcomano latino (`tk_TM`)
+
+- Revisar calcos y mezclas: `hangower`, `pohmel`, `hickey`, `crush`, `slow-motion`, `otjimaniýa`, `skuat`, `flip-jup`, `balakly adamlar içgä gol çekýärler` (Piscis, no pantalones), `leeke`. Distinguir traducción explicativa necesaria de la innecesaria: préstamos deportivos/juegos (`twerk`, `burpee`, `strip poker`, `freestyle`, `story`, `laýk`) y nombres comerciales útiles se mantienen cuando el público los entiende; no sustituir de forma mecánica.
