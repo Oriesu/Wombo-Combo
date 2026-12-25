@@ -3584,3 +3584,7 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 ### Santali (`sat`)
 
 - Detectar interferencias inglesas y portuguesas incluso en frases con prefijos, sufijos o negación Ol Chiki: `would`, `if`, `when`, `player`, `group`, `challenge`, `sex`, `partner`, `hooked up`, `threesome`, `sip`, `shot`, `phone`, `drink`, `while`, `talk`, `story`, `shower`, `toilet`, `copo`, `bebida`, `fodeu`, `deixei`, `comia`, `fazemos`, `gabei`, `arranhei`, `desviei`, `cogumelos`, `cena`, `chinelos`, `loiros`, `morenos`, `comprido`, `encaracolado`, `cuecas`, `pastilha`, `fales`, `acabei`, `proposto`, `apaga-a`, `tirar`, `chegue`, `juntares`. Revisar el significado de la frase completa; no basta con transliterar. Se admiten nombres de plataformas, artistas y títulos, monedas INR/BDT/NPR y siglas técnicas asentadas.
+
+### Sindhi de India (`sd_IN`)
+
+- Interferencia de konkani: `हांवें`, `तुवें`, `केन्नाच`, `म्हाका`, `सगळ्यांत`, `खंयच्या`, `जाल्यार`, `पिवचे`, `घोट`, `ताका`, `आसता`, `भुरग्य`, `गोयकार`, `पयलीं`, `करचें`; corregir según contexto, no mediante reemplazos ciegos. Se sustituyeron además oraciones completas en escritura árabe y cadenas inglesas. Préstamos juveniles admitidos en devanagari según contexto: डेट, फ्लर्ट, क्रश, ऐप, सेक्स, टॉपलेस, स्ट्रिप पोकर, वीडियो, रैप; conservar marcas y títulos reconocibles.
