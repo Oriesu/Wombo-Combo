@@ -212,26 +212,5 @@ No quedan dudas específicas documentadas que requieran una entrada independient
 
 ## Bloque activo de auditoría
 <!-- AUDIT-START -->
-{
-  "archivo": "game_data_tk_TM.json",
-  "base": "68f67b74908191ce4ff614503a01cd85da025717",
-  "blobs": {
-    "ios/game_data_tk_TM.json": "cf41f1f8b8fad478a4d5c87aec5f472015977be5",
-    "ios/game_data_es_ES.json": "59b6522e478f749c901a185f8d4273f6ec9a7d83",
-    "ios/game_data_en_world.json": "a9780386ab3008332f2f17dcdad957b80a311204",
-    "non_ios/game_data_tk_TM.json": "faaf23908127826e697ca4f5eed53b56d899f66c",
-    "non_ios/game_data_es_ES.json": "753fb3522df5815761c127a0180a432e18a55575",
-    "non_ios/game_data_en_world.json": "442c4bc6e33d4b8663bbd7d4340e2fd42db11428"
-  },
-  "revisado": {
-    "ios": {},
-    "non_ios": {}
-  },
-  "cambios": [],
-  "siguiente": [
-    "ios",
-    "frikiQuestions",
-    0
-  ]
-}
+{"archivo":"game_data_tk_TM.json","base":"68f67b74908191ce4ff614503a01cd85da025717","blobs":{"ios/game_data_tk_TM.json":"cf41f1f8b8fad478a4d5c87aec5f472015977be5","ios/game_data_es_ES.json":"59b6522e478f749c901a185f8d4273f6ec9a7d83","ios/game_data_en_world.json":"a9780386ab3008332f2f17dcdad957b80a311204","non_ios/game_data_tk_TM.json":"faaf23908127826e697ca4f5eed53b56d899f66c","non_ios/game_data_es_ES.json":"753fb3522df5815761c127a0180a432e18a55575","non_ios/game_data_en_world.json":"442c4bc6e33d4b8663bbd7d4340e2fd42db11428"},"revisado":{"ios":{"frikiQuestions":[[0,21]]},"non_ios":{}},"cambios":[{"ruta":"ios/game_data_tk_TM.json","lista":"frikiQuestions","indice":1,"original":"Gezekleşip Ýewropanyň paýtagtlaryny aýdyň","propuesta":"Gezekleşip Aziýanyň paýtagtlaryny aýdyň"},{"ruta":"ios/game_data_tk_TM.json","lista":"frikiQuestions","indice":4,"original":"Gezekleşip serhoşlygyň ýa-da hangoweriň täsirlerini aýdyň","propuesta":"Gezekleşip serhoşlygyň ýa-da içginiň ertesi günki täsirlerini aýdyň"},{"ruta":"ios/game_data_tk_TM.json","lista":"frikiQuestions","indice":14,"original":"Gezekleşip günorta amerikanyň ýurtlaryny aýdyň","propuesta":"Gezekleşip Günorta Amerikanyň ýurtlaryny aýdyň"},{"ruta":"ios/game_data_tk_TM.json","lista":"frikiQuestions","indice":16,"original":"Gezekleşip simpsonlar gahrymanlaryny aýdyň","propuesta":"Gezekleşip «Simpsonlar» multserialynyň gahrymanlaryny aýdyň"},{"ruta":"ios/game_data_tk_TM.json","lista":"frikiQuestions","indice":18,"original":"Gezekleşip kamasutra pozalaryny aýdyň","propuesta":"Gezekleşip Kamasutranyň pozalaryny aýdyň"}],"siguiente":["ios","challenges123",0]}
 <!-- AUDIT-END -->
