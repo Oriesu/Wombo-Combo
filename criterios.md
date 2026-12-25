@@ -484,3 +484,10 @@ Trabajar directamente en `audit-tr`; no tocar `main`, ARB, la hoja, otras ramas 
 - Pakistan, lengua saraiki en alfabeto árabe con implosivas propias y registro coloquial; distinguirla de panyabí y urdu. Se revisó cada cadena, incluidas las diferencias entre plataformas, la referencia homosexual, las mecánicas de jugador activo y dibujo y el juego de la galleta.
 - PPA consumo de hogares 2025: 65,3961 PKR / 0,607856 EUR España ≈ 107,58 PKR por euro español; redondeo natural 108, 50.000→54 lakh, 1.000.000→10 crore 80 lakh (relación 20:1), 25 cadenas monetarias. WhatsApp, Instagram, TikTok, Muzz, inDrive, Raast; servicios de contenido adulto de pago generalizados. Multán, Bahawalpur, Atif Aslam, Attaullah Khan Esakhelvi, Tamasha, cricket 1992, Imtiaz, comidas del país; se elimina solo el inciso cristiano en `challenges123[225]`.
 - 300 parejas Impostor contrastadas y 600 etiquetas únicas idénticas entre ambas plataformas.
+
+## Esloveno (`sl`)
+
+- Eslovenia: registro juvenil, conservar préstamos naturales como crush, story, red flag, lajki, topless, strip poker, freestyle, lockdown. Se corrige el desplazamiento de `yoNuncaFrases[277–285]`, referentes sexuales, y sanciones diferenciadas entre plataformas, incluyendo el jugador activo y el dibujado.
+- PPA consumo de hogares 2025: 0,592804 EUR Eslovenia / 0,607856 EUR España ≈ 0,975; importes redondeados según magnitud (49.000/980.000 EUR, 9.750, 4.900, 390, 290, 490; importes pequeños prácticamente iguales), 25 cadenas monetarias contrastadas. Datos WDI PA.NUS.PRVT.PP.
+- Flik para Bizum, Uber disponible en Ljubljana, WhatsApp, Instagram, TikTok, Tinder, Telegram, Twitch. Sistema esloveno acumula puntos de sanción («kazenske točke»), no se pierden puntos preasignados. Referencias: Naša mala klinika, Big Brother, Sanjski moški, POP TV, Joker Out, Mercator, BenQuick/Nesquik, debate del burek con queso/carne, Moderna galerija. Se mantiene la alusión cristiana en [225].
+- 300 parejas Impostor revisadas semánticamente; 600 etiquetas únicas idénticas entre ambas plataformas.

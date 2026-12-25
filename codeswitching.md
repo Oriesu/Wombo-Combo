@@ -3625,3 +3625,7 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 ### Saraiki (`skr`)
 
 - Detectada contaminación en gurmukhi en Yo Nunca y otras categorías, frases inglesas completas y préstamos sin integrar de `sex`, `partner`, `hookup`, `cheat`, `porn`, `masturbate`, `date`, `player`, `challenge`, `round`, `secret`, `cemetery`, `watch`, `rings`, `guess`, `story`, `crush`. Revisar semántica y conservar préstamos juveniles transcritos y marcas reconocibles según contexto (سیکس، ڈیٹ، فون، کنڈوم، سٹوری، ٹیٹو).
+
+### Esloveno (`sl`)
+
+- Sin bloques ingleses completos detectados; revisar calcos, palabras fuera de lugar y cambios de significado en traducciones recientes. Mantener préstamos de uso juvenil (`story`, `crush`, `lajkati`, `topless`, `strip poker`, `freestyle`, `bottle flip`, `flip cup`), marcas y títulos reconocibles.
