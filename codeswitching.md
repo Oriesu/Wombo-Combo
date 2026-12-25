@@ -3506,3 +3506,7 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 ### Panyabí de India (`pa_IN`)
 
 - No se eliminan indiscriminadamente préstamos juveniles establecidos: ਫਲਰਟ, ਕਰਸ਼, ਫ੍ਰੈਂਡਜ਼ੋਨ, ਡੇਟ, ਸੈਕਸ, ਥ੍ਰੀਸਮ, ਟੌਪਲੈੱਸ, ਸਟ੍ਰਿਪ ਪੋਕਰ, ਲਵ ਬਾਈਟ, ਫੋਨ, ਲਾਈਕ, ਸਟੋਰੀ, ਟੈਟੂ, ਪੀਅਰਸਿੰਗ, ਜਿਮ y otros transcritos. Se reparan calcos del hindi y de traducción automática (ਪਹਾੜੋਂ, ਬਾਰੇ ਵਿੱਚ, ਖਾਧਾ/ਕੀਤੇ sin concordancia, ਰਖਤੇ, ਪੜੋਸਿਯੋਂ, ਸੁਪਨੋਂ, ਆਵਾਜ਼ੇਂ, ਟਪਕਾਤੇ, ਗਾਂਵ; también traducciones literales de ‘bajar’, ‘aguja’, ‘fingir’, ‘rematar’ o ‘ligar’); se mantienen marcas, unidades y nombres propios en latín cuando resulte natural. No se hallaron fragmentos de otros alfabetos en el resultado.
+
+### Panyabí de Pakistán (`pa_PK`)
+
+- Buscar intrusiones de devanagari/gurmukhi y calcos o transliteraciones hindi: کانک/کاںک، دکھاای، واکتی، شبد، دےش، ارتھ، بدھیمان، سپشٹ، اپرادھ، آلسی، پڑوسیوں، پھلم. Sustituir en contexto por panyabí natural (ملک، لفظ، گوانڈھی, etc.). No confundir préstamo habitual con interferencia. Préstamos juveniles naturales como سیکس، کس، فلرٹ، پارٹنر، ایکس، ڈیٹ، کرش، سٹوری، لائیک، شاٹ، سٹرپ پوکر y ٹاپ لیس se conservan; marcas/títulos internacionales pueden mantener grafía oficial.
