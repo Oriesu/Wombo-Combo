@@ -1,1 +1,1 @@
-game_data_or.json
+game_data_pa_IN.json

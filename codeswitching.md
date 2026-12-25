@@ -3502,3 +3502,7 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 ### Odia (`or`)
 
 - Interferencia: `player`, `team`, `round`, `challenge`, `hookup`, `sex`, `kiss`, `drink`, `guess`, `body`, `partner`, `parents`, `relative`, `friend`, `message`, `toilet`, `group`, `smoke`, `porn`, `handjob`, `climax`, `orgasm`, `nipple`, `semen`, `condom`, `fart`, `breast`, `underwear`, `voice`, `story`, `crush`, `dating app`, `last seen`, `fine`, `job interview`, `flip cup`, `single`, `birthday`, `loser`, `shoplifting`, `stalk`, `surgery`, `screenshot` cuando se incrustan sin adaptar. Secuencias corruptas frecuentes: `କ never ଣସି`, `କ a ଣସି`, `ପ read ି`, `ent ଣ`, `ପୁନ organ ସଂଗଠିତ`, `କ fuck ଣସି`, `ବିଶ୍ ver ାସୀ`, `କ series ଣସି`, `removed`, `ବୁ negoti ାମଣା`; revisar el sentido de la frase completa, nunca sustituir ciegamente por una lista. Mantener siglas, nombres de apps, títulos y términos juveniles naturales en escritura odia.
+
+### Panyabí de India (`pa_IN`)
+
+- No se eliminan indiscriminadamente préstamos juveniles establecidos: ਫਲਰਟ, ਕਰਸ਼, ਫ੍ਰੈਂਡਜ਼ੋਨ, ਡੇਟ, ਸੈਕਸ, ਥ੍ਰੀਸਮ, ਟੌਪਲੈੱਸ, ਸਟ੍ਰਿਪ ਪੋਕਰ, ਲਵ ਬਾਈਟ, ਫੋਨ, ਲਾਈਕ, ਸਟੋਰੀ, ਟੈਟੂ, ਪੀਅਰਸਿੰਗ, ਜਿਮ y otros transcritos. Se reparan calcos del hindi y de traducción automática (ਪਹਾੜੋਂ, ਬਾਰੇ ਵਿੱਚ, ਖਾਧਾ/ਕੀਤੇ sin concordancia, ਰਖਤੇ, ਪੜੋਸਿਯੋਂ, ਸੁਪਨੋਂ, ਆਵਾਜ਼ੇਂ, ਟਪਕਾਤੇ, ਗਾਂਵ; también traducciones literales de ‘bajar’, ‘aguja’, ‘fingir’, ‘rematar’ o ‘ligar’); se mantienen marcas, unidades y nombres propios en latín cuando resulte natural. No se hallaron fragmentos de otros alfabetos en el resultado.
