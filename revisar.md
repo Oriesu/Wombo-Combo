@@ -219,3 +219,29 @@ No quedan dudas específicas documentadas que requieran una entrada independient
 - **Talysh (`tly`):** el catálogo latino existente apunta al talysh septentrional de Azerbaiyán; no consta ruta de mercado para la variante de Irán. Confirmar si el bloque debe cubrir también la población iraní (ortografía y mercado diferentes). Validación nativa del registro juvenil y léxico poco frecuente de Impostor pendiente.
 
 - **Tuareg (`tmh`):** se mantiene provisionalmente el bloque saheliano (Mali, Níger, Burkina Faso), ya que sus referencias y moneda son XOF y no se encontró ruta explícita en la app. Confirmar si el macrocódigo debe abarcar comunidades de Argelia/Libia con otras variedades y monedas. Es necesaria validación nativa del registro juvenil y de los préstamos franceses de Impostor, especialmente conceptos modernos sin equivalente documentado.
+
+## Bloque activo de auditoría
+<!-- AUDIT-START -->
+{
+  "archivo": "game_data_ts.json",
+  "base": "5fd7eb9e1f74e7ca861247f8e8dc98467132ca5a",
+  "blobs": {
+    "ios/game_data_ts.json": "8e7b31cdf89aa425936dad17fbee2ac44d887315",
+    "ios/game_data_es_ES.json": "59b6522e478f749c901a185f8d4273f6ec9a7d83",
+    "ios/game_data_en_world.json": "a9780386ab3008332f2f17dcdad957b80a311204",
+    "non_ios/game_data_ts.json": "285f5c649f12b2a477bebf9ff49fd04d5be35fdf",
+    "non_ios/game_data_es_ES.json": "753fb3522df5815761c127a0180a432e18a55575",
+    "non_ios/game_data_en_world.json": "442c4bc6e33d4b8663bbd7d4340e2fd42db11428"
+  },
+  "revisado": {
+    "ios": {},
+    "non_ios": {}
+  },
+  "cambios": [],
+  "siguiente": [
+    "ios",
+    "frikiQuestions",
+    0
+  ]
+}
+<!-- AUDIT-END -->
