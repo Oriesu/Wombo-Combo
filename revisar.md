@@ -192,26 +192,5 @@ No quedan dudas específicas documentadas que requieran una entrada independient
 
 ## Bloque activo de auditoría
 <!-- AUDIT-START -->
-{
-  "archivo": "game_data_si.json",
-  "base": "71360dfb95ef9873255e1cc8097d7c308dfda8c1",
-  "blobs": {
-    "ios/game_data_si.json": "4795f680b642be7d04b68ccdcea7f2391b69aaab",
-    "ios/game_data_es_ES.json": "59b6522e478f749c901a185f8d4273f6ec9a7d83",
-    "ios/game_data_en_world.json": "a9780386ab3008332f2f17dcdad957b80a311204",
-    "non_ios/game_data_si.json": "5c433c7a89207efa718b592275c08f4dfd12be12",
-    "non_ios/game_data_es_ES.json": "753fb3522df5815761c127a0180a432e18a55575",
-    "non_ios/game_data_en_world.json": "442c4bc6e33d4b8663bbd7d4340e2fd42db11428"
-  },
-  "revisado": {
-    "ios": {},
-    "non_ios": {}
-  },
-  "cambios": [],
-  "siguiente": [
-    "ios",
-    "frikiQuestions",
-    0
-  ]
-}
+{"archivo":"game_data_si.json","base":"71360dfb95ef9873255e1cc8097d7c308dfda8c1","blobs":{"ios/game_data_si.json":"4795f680b642be7d04b68ccdcea7f2391b69aaab","ios/game_data_es_ES.json":"59b6522e478f749c901a185f8d4273f6ec9a7d83","ios/game_data_en_world.json":"a9780386ab3008332f2f17dcdad957b80a311204","non_ios/game_data_si.json":"5c433c7a89207efa718b592275c08f4dfd12be12","non_ios/game_data_es_ES.json":"753fb3522df5815761c127a0180a432e18a55575","non_ios/game_data_en_world.json":"442c4bc6e33d4b8663bbd7d4340e2fd42db11428"},"revisado":{"ios":{"frikiQuestions":[[0,21]]},"non_ios":{}},"cambios":[{"ruta":"ios/game_data_si.json","lista":"frikiQuestions","indice":8,"original":"ප්‍රසිද්ධ සිංහල චිත්‍රපට හෝ මාලාව වල ප්‍රසිද්ධ දෙබස් වාරයෙන් වාරය කියන්න","propuesta":"වාරයෙන් වාරය ජනප්‍රිය සිංහල ටෙලිනාට්‍යවල ප්‍රසිද්ධ දෙබස් කියන්න"},{"ruta":"ios/game_data_si.json","lista":"frikiQuestions","indice":19,"original":"«බොනවා» කියන එකට වෙන වචන හෝ ජනප්‍රිය කතාබහ වාරයෙන් වාරය කියන්න","propuesta":"වාරයෙන් වාරය «බොනවා» කියන එකට සමාන වචන කියන්න (කටවහරේ යෙදුම් වුණත් කමක් නෑ)"}],"siguiente":["ios","challenges123",0]}
 <!-- AUDIT-END -->
