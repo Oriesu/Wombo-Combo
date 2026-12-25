@@ -1,1 +1,1 @@
-game_data_shi_MA.json
+game_data_shn.json

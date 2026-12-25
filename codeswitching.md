@@ -3608,3 +3608,8 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 ### Tashelhit tifinagh (`shi_MA`)
 
 - Detectar interferencia inglesa/francesa escrita en tifinagh: `ⵇⵓⴻⵙⵜⵉⵧⵏⵙ`, `ⵙⴻⵏⵜⴻⵏⵛⴻⵙ`, `ⵛⵀⴰⵍⵍⴻⵏⴳⴻⵙ`, `ⵒⵔⴻⵎⵉⴻⵔⴻ`, `ⴻⵇⵓⵉⵒⴻ`, `ⵍⵉⴳⵀⵜ`, `ⵒⴰⵔⵜⵏⴻⵔ`, `ⵙⴻⵅⵓⴰⵍ`, `ⵀⴰⵏⴳⵧⵠⴻⵔ`, `ⵊⵧⵓⴻⵓⵔ` y cadenas inglesas completas de equipos. No confundir transliteración mecánica con localización natural; mantener marcas y préstamos verdaderamente reconocibles.
+
+### Shan (`shn`)
+
+- Intrusiones de signos tailandeses en palabras shan: `ยี่`, `ี`, `่` (p. ej. `ယี่ႁေႃႈ` → `ယီႈႁေႃႈ`); revisar por escritura/Unicode. Evitar frases inglesas literales y pares Impostor artificiales por adjetivos de tamaño, color, edad; preservar marcas, tecnicismos y préstamos reconocibles cuando aportan naturalidad.
+- `တူတ်ႈ` (pedo), no confundir con `ဢိူဝ်ႇဢွၵ်ႇ` (eructo); `ၵူၼ်းၽႃႇလဝ်ႈ` es camarero/barista, no ligón. Revisar `ၵဝ်ၶႃႈ` formal frente a `ၵဝ်` coloquial según voz. 
