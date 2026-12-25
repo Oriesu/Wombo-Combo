@@ -166,26 +166,5 @@ No quedan dudas específicas documentadas que requieran una entrada independient
 
 ## Bloque activo de auditoría
 <!-- AUDIT-START -->
-{
-  "archivo": "game_data_raj.json",
-  "base": "9370d70239b78a1bfc0d82ba7e7f93abf0b09131",
-  "blobs": {
-    "ios/game_data_raj.json": "93b3d61bd2bc4a42eb00f1fb56cb4d0f354ebe37",
-    "ios/game_data_es_ES.json": "59b6522e478f749c901a185f8d4273f6ec9a7d83",
-    "ios/game_data_en_world.json": "a9780386ab3008332f2f17dcdad957b80a311204",
-    "non_ios/game_data_raj.json": "a325df834083c427cbd66a98602ba32a0d8709ca",
-    "non_ios/game_data_es_ES.json": "753fb3522df5815761c127a0180a432e18a55575",
-    "non_ios/game_data_en_world.json": "442c4bc6e33d4b8663bbd7d4340e2fd42db11428"
-  },
-  "revisado": {
-    "ios": {},
-    "non_ios": {}
-  },
-  "cambios": [],
-  "siguiente": [
-    "ios",
-    "frikiQuestions",
-    0
-  ]
-}
+{"archivo":"game_data_raj.json","base":"9370d70239b78a1bfc0d82ba7e7f93abf0b09131","blobs":{"ios/game_data_raj.json":"93b3d61bd2bc4a42eb00f1fb56cb4d0f354ebe37","ios/game_data_es_ES.json":"59b6522e478f749c901a185f8d4273f6ec9a7d83","ios/game_data_en_world.json":"a9780386ab3008332f2f17dcdad957b80a311204","non_ios/game_data_raj.json":"a325df834083c427cbd66a98602ba32a0d8709ca","non_ios/game_data_es_ES.json":"753fb3522df5815761c127a0180a432e18a55575","non_ios/game_data_en_world.json":"442c4bc6e33d4b8663bbd7d4340e2fd42db11428"},"revisado":{"ios":{"frikiQuestions":[[0,21]]},"non_ios":{}},"cambios":[{"ruta":"ios/game_data_raj.json","lista":"frikiQuestions","indice":0,"original":"बारी-बारी anime के नाम बोलो","propuesta":"बारी-बारी ऐनिमे रा नाम बोलो"},{"ruta":"ios/game_data_raj.json","lista":"frikiQuestions","indice":1,"original":"बारी-बारी Europe के राजधानी के नाम बोलो","propuesta":"बारी-बारी यूरोप री राजधानियां रा नाम बोलो"},{"ruta":"ios/game_data_raj.json","lista":"frikiQuestions","indice":3,"original":"बारी-बारी तानाशाह के नाम बोलो","propuesta":"बारी-बारी तानाशाहां रा नाम बोलो"},{"ruta":"ios/game_data_raj.json","lista":"frikiQuestions","indice":4,"original":"बारी-बारी नशा कि hangover के side effect बोलो","propuesta":"बारी-बारी दारू रा नसा अर खुमार रा बुरा असर बताओ"},{"ruta":"ios/game_data_raj.json","lista":"frikiQuestions","indice":5,"original":"बारी-बारी famous advertising slogan बोलो","propuesta":"बारी-बारी मशहूर इश्तिहारां री नारा-पंक्तियां बोलो"},{"ruta":"ios/game_data_raj.json","lista":"frikiQuestions","indice":6,"original":"बारी-बारी चिरयो के प्रजाति के नाम बोलो","propuesta":"बारी-बारी पंछियां री किसमां रा नाम बोलो"},{"ruta":"ios/game_data_raj.json","lista":"frikiQuestions","indice":7,"original":"बारी-बारी बाहर जाणो plan cancel करणो बहाना बोलो","propuesta":"बारी-बारी बाहर जावण रो कार्यक्रम रद्द करण रा बहाना बताओ"},{"ruta":"ios/game_data_raj.json","lista":"frikiQuestions","indice":8,"original":"बारी-बारी famous Hindi film कि web series के iconic dialogue बोलो","propuesta":"बारी-बारी मशहूर राजस्थानी अर हिंदी फिलमां री यादगार बातां बोलो"},{"ruta":"ios/game_data_raj.json","lista":"frikiQuestions","indice":9,"original":"बारी-बारी Indian cricketer के नाम बोलो","propuesta":"बारी-बारी भारतीय क्रिकेट खेलाड़ियां रा नाम बोलो"},{"ruta":"ios/game_data_raj.json","lista":"frikiQuestions","indice":10,"original":"बारी-बारी musical instrument के नाम बोलो","propuesta":"बारी-बारी बाजां रा नाम बोलो"},{"ruta":"ios/game_data_raj.json","lista":"frikiQuestions","indice":11,"original":"बारी-बारी board game के नाम बोलो","propuesta":"बारी-बारी चौपड़-पट पे खेले जावण आळा खेलां रा नाम बोलो"},{"ruta":"ios/game_data_raj.json","lista":"frikiQuestions","indice":12,"original":"बारी-बारी alcohol brand के नाम बोलो","propuesta":"बारी-बारी दारू री कंपनियां रा नाम बोलो"},{"ruta":"ios/game_data_raj.json","lista":"frikiQuestions","indice":13,"original":"बारी-बारी ऐसो चीज के नाम बोलो जो bed में इस्तेमाल हो सके","propuesta":"बारी-बारी खाट पर काम आवण आळी चीजां रा नाम बोलो"},{"ruta":"ios/game_data_raj.json","lista":"frikiQuestions","indice":14,"original":"बारी-बारी South America के देश के नाम बोलो","propuesta":"बारी-बारी दक्षिण अमेरिका रा देसां रा नाम बोलो"},{"ruta":"ios/game_data_raj.json","lista":"frikiQuestions","indice":15,"original":"बारी-बारी alphabet के order में देश के नाम बोलो","propuesta":"बारी-बारी आखरां रै क्रम सूं देसां रा नाम बोलो"},{"ruta":"ios/game_data_raj.json","lista":"frikiQuestions","indice":16,"original":"बारी-बारी The Simpsons के character के नाम बोलो","propuesta":"बारी-बारी 'द सिम्पसन्स' रा किरदारां रा नाम बोलो"},{"ruta":"ios/game_data_raj.json","lista":"frikiQuestions","indice":17,"original":"बारी-बारी Asia के traditional dish के नाम बोलो","propuesta":"बारी-बारी एशिया रा खास खाणां रा नाम बोलो"},{"ruta":"ios/game_data_raj.json","lista":"frikiQuestions","indice":18,"original":"बारी-बारी Kama Sutra के position के नाम बोलो","propuesta":"बारी-बारी कामसूत्र री आसनां रा नाम बोलो"},{"ruta":"ios/game_data_raj.json","lista":"frikiQuestions","indice":19,"original":"बारी-बारी «पीए» के slang शब्द बोलो। expression भी चलेतइ","propuesta":"बारी-बारी पीवण रा अलग-अलग सबद बोलो, बोलचाल री कहावत भी चालै"},{"ruta":"ios/game_data_raj.json","lista":"frikiQuestions","indice":20,"original":"बारी-बारी superhero के नाम बोलो","propuesta":"बारी-बारी सुपरहीरो रा नाम बोलो"},{"ruta":"ios/game_data_raj.json","lista":"frikiQuestions","indice":21,"original":"बारी-बारी film villain के नाम बोलो","propuesta":"बारी-बारी फिलमां रा खलनायकां रा नाम बोलो"}],"siguiente":["ios","challenges123",0]}
 <!-- AUDIT-END -->
