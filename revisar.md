@@ -222,26 +222,5 @@ No quedan dudas específicas documentadas que requieran una entrada independient
 
 ## Bloque activo de auditoría
 <!-- AUDIT-START -->
-{
-  "archivo": "game_data_ts.json",
-  "base": "5fd7eb9e1f74e7ca861247f8e8dc98467132ca5a",
-  "blobs": {
-    "ios/game_data_ts.json": "8e7b31cdf89aa425936dad17fbee2ac44d887315",
-    "ios/game_data_es_ES.json": "59b6522e478f749c901a185f8d4273f6ec9a7d83",
-    "ios/game_data_en_world.json": "a9780386ab3008332f2f17dcdad957b80a311204",
-    "non_ios/game_data_ts.json": "285f5c649f12b2a477bebf9ff49fd04d5be35fdf",
-    "non_ios/game_data_es_ES.json": "753fb3522df5815761c127a0180a432e18a55575",
-    "non_ios/game_data_en_world.json": "442c4bc6e33d4b8663bbd7d4340e2fd42db11428"
-  },
-  "revisado": {
-    "ios": {},
-    "non_ios": {}
-  },
-  "cambios": [],
-  "siguiente": [
-    "ios",
-    "frikiQuestions",
-    0
-  ]
-}
+{"archivo":"game_data_ts.json","base":"5fd7eb9e1f74e7ca861247f8e8dc98467132ca5a","blobs":{"ios/game_data_ts.json":"8e7b31cdf89aa425936dad17fbee2ac44d887315","ios/game_data_es_ES.json":"59b6522e478f749c901a185f8d4273f6ec9a7d83","ios/game_data_en_world.json":"a9780386ab3008332f2f17dcdad957b80a311204","non_ios/game_data_ts.json":"285f5c649f12b2a477bebf9ff49fd04d5be35fdf","non_ios/game_data_es_ES.json":"753fb3522df5815761c127a0180a432e18a55575","non_ios/game_data_en_world.json":"442c4bc6e33d4b8663bbd7d4340e2fd42db11428"},"revisado":{"ios":{"frikiQuestions":[[0,21]]},"non_ios":{}},"cambios":[{"ruta":"ios/game_data_ts.json","lista":"frikiQuestions","indice":4,"original":"Hi ku cincana, boxani swilo leswi humelelaka loko munhu a dakwile kumbe a ri na hangover","propuesta":"Hi ku cincana, boxani leswi humelelaka loko munhu a dakwile kumbe a karhatiwa hi byala bya tolo"},{"ruta":"ios/game_data_ts.json","lista":"frikiQuestions","indice":11,"original":"Hi ku cincana, boxani board games","propuesta":"Hi ku cincana, boxani mintlangu ya le tafuleni"},{"ruta":"ios/game_data_ts.json","lista":"frikiQuestions","indice":12,"original":"Hi ku cincana, boxani tibrand ta byala","propuesta":"Hi ku cincana, boxani mavito ya swikumiwa swa byala"},{"ruta":"ios/game_data_ts.json","lista":"frikiQuestions","indice":16,"original":"Hi ku cincana, boxani vatlangi va The Simpsons","propuesta":"Hi ku cincana, boxani swimunhuhatwa swa The Simpsons"},{"ruta":"ios/game_data_ts.json","lista":"frikiQuestions","indice":18,"original":"Hi ku cincana, boxani ti-position ta Kama Sutra","propuesta":"Hi ku cincana, boxani maendlelo ya masangu ya Kama Sutra"},{"ruta":"ios/game_data_ts.json","lista":"frikiQuestions","indice":19,"original":"Hi ku cincana, boxani tindlela tin’wana to vula ‘nwa’; slang leyi tolovelekeke ya pfumeleriwa","propuesta":"Hi ku cincana, boxani tindlela tin’wana to vula ‘nwa’; ni mavulavulelo ya siku ni siku ma pfumeleriwa"},{"ruta":"ios/game_data_ts.json","lista":"frikiQuestions","indice":20,"original":"Hi ku cincana, boxani ti-superhero","propuesta":"Hi ku cincana, boxani tingwazi leti nga ni vuswikoti byo hlawuleka"}],"siguiente":["ios","challenges123",0]}
 <!-- AUDIT-END -->
