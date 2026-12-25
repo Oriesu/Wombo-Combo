@@ -3710,3 +3710,7 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 ### Turcomano latino (`tk_TM`)
 
 - Revisar calcos y mezclas: `hangower`, `pohmel`, `hickey`, `crush`, `slow-motion`, `otjimaniýa`, `skuat`, `flip-jup`, `balakly adamlar içgä gol çekýärler` (Piscis, no pantalones), `leeke`. Distinguir traducción explicativa necesaria de la innecesaria: préstamos deportivos/juegos (`twerk`, `burpee`, `strip poker`, `freestyle`, `story`, `laýk`) y nombres comerciales útiles se mantienen cuando el público los entiende; no sustituir de forma mecánica.
+
+### Talysh (`tly`)
+
+- Detectar cadenas completas en inglés («Each team chooses», «Smokers drink», «Pisces drink», «Single people drink», «Anyone with a cracked or scratched phone screen drinks») y frases íntegramente en azerí. No confundir préstamos azeríes asentados del talysh septentrional con interferencia automática. Contrastar la gramática y léxico talysh, «sıpə» (perro), «pıə» (padre), «zoə» (hijo). 
