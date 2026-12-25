@@ -3556,3 +3556,7 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 ### Rifeño (`rif_MA`)
 
 - Interferencias contextuales detectadas: `hookup`, `make-out`, `threesome`, `wet dream`, `best friend`, `wrong person`, `guess`, `sip`, `sips`, `drink`, `challenge`, `player`, `team`, `body part`, `private parts`, `underwear`, `phone sex`, `voice message`, `last seen`, `gender`, `hangover`, `fart`, `burp`, `flirt`, `brag`, `fake`, `high`, `sleep`, `forehead`, `belly button`, `stare`, `wimp`, `your`, `someone`, `each team`. Importante: conservar préstamos asentados como `story`, `crush`, `tattoo`, `piercing`, `topless`, `strip poker`, `freestyle`, `Tinder`, `TikTok`, `WhatsApp`, `GPS`, tecnicismos franceses efectivamente reconocibles; no sustituir automáticamente.
+
+### Rifeño tifinag (`rif_Tfng_MA`)
+
+- Detectar además intrusiones inglesas transcritas letra a letra en alfabetos no latinos: `ⵛⵀⴰⵍⵍⴻⵏⴳⴻ`, `ⵙⵉⵒⵙ`, `ⴷⵔⵉⵏⴽ`, `ⴱⵧⴷⵢ`, `ⵙⴻⵅ`, `ⵀⵧⵧⴽⵓⵒ`, `ⵒⵔⵉⵠⴰⵜⴻ`, `ⵡⵔⵧⵏⴳ`, `ⴱⵔⴻⴰⵙⵜⵙ`, `ⴳⵓⴻⵙⵙ`, `ⴷⴰⵜⴻ`, `ⵙⵧⵛⵉⴰⵍ ⵎⴻⴷⵉⴰ`, `ⵛⵀⴻⴰⵜⵉ`, `ⵙⴻⵏⵜⴻⵏⵛⴻⵙ`, `ⵙⵜⵔⴰⵏⴳⴻⵔ`, `ⵏⵉⴳⵀⵜⵛⵍⵓⴱ`, `ⵠⵉⵔⴳⵉⵏⵉⵜⵢ`, `ⵡⴻⵜ ⴷⵔⴻⴰⵎ`. Comprobar contexto y préstamos asentados antes de corregir: la detección por escritura Unicode no detecta estas calcas.
