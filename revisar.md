@@ -166,26 +166,5 @@ No quedan dudas específicas documentadas que requieran una entrada independient
 
 ## Bloque activo de auditoría
 <!-- AUDIT-START -->
-{
-  "archivo": "game_data_pt_TL.json",
-  "base": "3428cf479fc70f83bdb841e65726cc21651c16a2",
-  "blobs": {
-    "ios/game_data_pt_TL.json": "6f8fdd3071f4fe24442af1af3af2a2f1e55ae5c5",
-    "ios/game_data_es_ES.json": "59b6522e478f749c901a185f8d4273f6ec9a7d83",
-    "ios/game_data_en_world.json": "a9780386ab3008332f2f17dcdad957b80a311204",
-    "non_ios/game_data_pt_TL.json": "d89d2bf488d2045d790a7adc343d0b02a810c458",
-    "non_ios/game_data_es_ES.json": "753fb3522df5815761c127a0180a432e18a55575",
-    "non_ios/game_data_en_world.json": "442c4bc6e33d4b8663bbd7d4340e2fd42db11428"
-  },
-  "revisado": {
-    "ios": {},
-    "non_ios": {}
-  },
-  "cambios": [],
-  "siguiente": [
-    "ios",
-    "frikiQuestions",
-    0
-  ]
-}
+{"archivo":"game_data_pt_TL.json","base":"3428cf479fc70f83bdb841e65726cc21651c16a2","blobs":{"ios/game_data_pt_TL.json":"6f8fdd3071f4fe24442af1af3af2a2f1e55ae5c5","ios/game_data_es_ES.json":"59b6522e478f749c901a185f8d4273f6ec9a7d83","ios/game_data_en_world.json":"a9780386ab3008332f2f17dcdad957b80a311204","non_ios/game_data_pt_TL.json":"d89d2bf488d2045d790a7adc343d0b02a810c458","non_ios/game_data_es_ES.json":"753fb3522df5815761c127a0180a432e18a55575","non_ios/game_data_en_world.json":"442c4bc6e33d4b8663bbd7d4340e2fd42db11428"},"revisado":{"ios":{"frikiQuestions":[[0,21]]},"non_ios":{}},"cambios":[{"ruta":"ios/game_data_pt_TL.json","lista":"frikiQuestions","indice":1,"original":"À vez, digam clubes de futebol asiáticos","propuesta":"À vez, digam capitais asiáticas"},{"ruta":"ios/game_data_pt_TL.json","lista":"frikiQuestions","indice":14,"original":"À vez, digam festas e festivais de Timor-Leste","propuesta":"À vez, digam países da América do Sul"},{"ruta":"ios/game_data_pt_TL.json","lista":"frikiQuestions","indice":15,"original":"À vez, digam nomes próprios por ordem alfabética","propuesta":"À vez, digam países por ordem alfabética"}],"siguiente":["ios","challenges123",0]}
 <!-- AUDIT-END -->
