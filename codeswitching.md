@@ -3718,3 +3718,7 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 ### Tuareg (`tmh`)
 
 - Detectar frases completas en inglés («Would you rather», «I have never», «Each team chooses», «Smokers drink», «Pisces drink», «Single people drink»), palabras inglesas incrustadas (`hookup`, `kiss`, `drink`, `money`, `chance`, `place`, `face`, `size`, `body`, `parents`, `children`, `reason`, `challenge`, `question`, `probability`), y falsos transliterados del cirílico (`ә` → `ə`). Contrastar términos nativos como `anăbay`, `amǎlli`, `aẓrəf`, `akal`, `turăft`, `tăkrakiṭ`, `tănẓurt`, `marawăn`, `amudăr`, `asahəɣ`; conservar préstamos asentados y nombres propios, no sustituirlos automáticamente.
+
+### Turco (`tr`)
+
+- Corregir `Mime zamanı` → `Sessiz sinema`/`pandomim`; mantener los anglicismos juveniles asentados (`stalk`, `shot`, `nude`, `squat`, `selfie`, `strip poker`, `friendzone`, `red flag`, `twerk`, `fuckboy`) y nombres comerciales disponibles. No confundir préstamo natural con texto en otro idioma.
