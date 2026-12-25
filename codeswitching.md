@@ -3536,3 +3536,7 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 ### Portugués brasileño (`pt_BR`)
 
 - Intrusiones de portugués europeo: equipa→time, ronda→rodada, alcatifa→carpete, ADN→DNA, cromossoma→cromossomo, banda desenhada→história em quadrinhos, consola/comando→console/controle, duche→chuveiro, carrinha/camioneta→van/caminhonete, loiça→louça, candeeiro→abajur, pirilampo→vaga-lume, carraça→carrapato, curgete→abobrinha, router→roteador, pimento→pimentão, feto (planta)→samambaia, videojogo→videogame. Evaluar contexto; no aplicar como reemplazo ciego a otras variantes portuguesas. Anglicismos juveniles habituales conservados.
+
+### Portugués europeo (`pt_PT`)
+
+- Detectar segmentos enteros brasileños (você prefere, gerundios, suas roupas, travesseiro, toda vez, balada, Jogos Vorazes, assinatura de servicios, surfe), sin eliminar anglicismos juveniles consolidados. Preferir tu, a + infinitivo, almofada, sempre que, discoteca, Jogos da Fome, subscrição y surf en su contexto. Mantener TVDE, MB WAY y referencias culturales portuguesas.
