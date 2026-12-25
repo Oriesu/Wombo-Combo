@@ -220,26 +220,5 @@ No quedan dudas específicas documentadas que requieran una entrada independient
 
 ## Bloque activo de auditoría
 <!-- AUDIT-START -->
-{
-  "archivo": "game_data_tmh.json",
-  "base": "88ed63c6867ce0c1b5245f87d24090d0fdf3eae1",
-  "blobs": {
-    "ios/game_data_tmh.json": "d85a4cf21dc97b32ef1b01e08b6f47b7763fda5d",
-    "ios/game_data_es_ES.json": "59b6522e478f749c901a185f8d4273f6ec9a7d83",
-    "ios/game_data_en_world.json": "a9780386ab3008332f2f17dcdad957b80a311204",
-    "non_ios/game_data_tmh.json": "2aa19abed1a7c54a2cb443c3d93f3d0a87ab3b84",
-    "non_ios/game_data_es_ES.json": "753fb3522df5815761c127a0180a432e18a55575",
-    "non_ios/game_data_en_world.json": "442c4bc6e33d4b8663bbd7d4340e2fd42db11428"
-  },
-  "revisado": {
-    "ios": {},
-    "non_ios": {}
-  },
-  "cambios": [],
-  "siguiente": [
-    "ios",
-    "frikiQuestions",
-    0
-  ]
-}
+{"archivo":"game_data_tmh.json","base":"88ed63c6867ce0c1b5245f87d24090d0fdf3eae1","blobs":{"ios/game_data_tmh.json":"d85a4cf21dc97b32ef1b01e08b6f47b7763fda5d","ios/game_data_es_ES.json":"59b6522e478f749c901a185f8d4273f6ec9a7d83","ios/game_data_en_world.json":"a9780386ab3008332f2f17dcdad957b80a311204","non_ios/game_data_tmh.json":"2aa19abed1a7c54a2cb443c3d93f3d0a87ab3b84","non_ios/game_data_es_ES.json":"753fb3522df5815761c127a0180a432e18a55575","non_ios/game_data_en_world.json":"442c4bc6e33d4b8663bbd7d4340e2fd42db11428"},"revisado":{"ios":{"frikiQuestions":[[0,21]]},"non_ios":{}},"cambios":[{"ruta":"ios/game_data_tmh.json","lista":"frikiQuestions","indice":1,"original":"S-tour, ənnăt capitales n-Afrique","propuesta":"S-tour, ənnăt ismawăn n-iɣərman imәqqarăn n-ikalăn n-Afrique."},{"ruta":"ios/game_data_tmh.json","lista":"frikiQuestions","indice":2,"original":"S-tour, ənnăt imensiwin n-Sahel: tagella, couscous, enăle d wiyyăḍ","propuesta":"S-tour, ənnăt imətšan n-Sahel."},{"ruta":"ios/game_data_tmh.json","lista":"frikiQuestions","indice":4,"original":"S-tour, ənnăt ma d-ittăwăɣ dăɣ soirée n-asmăd meɣ hangover","propuesta":"S-tour, ənnăt iratăn win d-ittăwăɣ dăɣ əhăḍ n-aməswi meɣ tufat dəffər aməswi."},{"ruta":"ios/game_data_tmh.json","lista":"frikiQuestions","indice":6,"original":"S-tour, ənnăt types n-igḍaḍ","propuesta":"S-tour, ənnăt tulaten n-igḍaḍ."},{"ruta":"ios/game_data_tmh.json","lista":"frikiQuestions","indice":7,"original":"S-tour, ənnăt excuses i-cancel n-ăhu","propuesta":"S-tour, ənnăt timəntal i-măwăt n-ăhu."},{"ruta":"ios/game_data_tmh.json","lista":"frikiQuestions","indice":8,"original":"S-tour, ənnăt phrases célèbres n-films meɣ séries win ttəwəssănăn dăɣ Sahel","propuesta":"S-tour, ənnăt tənnawen timəssnen n-films meɣ séries win ttəwəssănăn dăɣ Sahel."},{"ruta":"ios/game_data_tmh.json","lista":"frikiQuestions","indice":9,"original":"S-tour, ənnăt footballeurs n-Sahel meɣ Afrique de l'Ouest","propuesta":"S-tour, ənnăt ismawăn n-iməddalăn n-football n-Sahel meɣ Afrique de l'Ouest."},{"ruta":"ios/game_data_tmh.json","lista":"frikiQuestions","indice":11,"original":"S-tour, ənnăt jeux de société","propuesta":"S-tour, ənnăt ăddălăn n-ṭabăla."},{"ruta":"ios/game_data_tmh.json","lista":"frikiQuestions","indice":13,"original":"S-tour, ənnăt iratăn win tăddobăd ad tăseqdăd dăɣ lit","propuesta":"S-tour, ənnăt iratăn win tăddobăd ad tăseqdăd dăɣ teṣṣat."},{"ruta":"ios/game_data_tmh.json","lista":"frikiQuestions","indice":14,"original":"S-tour, ənnăt countries n-Amérique du Sud","propuesta":"S-tour, ənnăt ikalăn n-Amérique du Sud."},{"ruta":"ios/game_data_tmh.json","lista":"frikiQuestions","indice":15,"original":"S-tour, ənnăt countries s-order alphabétique","propuesta":"S-tour, ənnăt ikalăn s-ordre n-tagămke."},{"ruta":"ios/game_data_tmh.json","lista":"frikiQuestions","indice":17,"original":"S-tour, ənnăt plats n-Asia","propuesta":"S-tour, ənnăt imətšan n-Asia."},{"ruta":"ios/game_data_tmh.json","lista":"frikiQuestions","indice":19,"original":"S-tour, ənnăt awalen meɣ expressions win immalăn «ašwu»","propuesta":"S-tour, ənnăt awalen meɣ tənnawen win immalăn «ašwu»."}],"siguiente":["ios","challenges123",0]}
 <!-- AUDIT-END -->
