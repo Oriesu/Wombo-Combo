@@ -166,26 +166,5 @@ No quedan dudas específicas documentadas que requieran una entrada independient
 
 ## Bloque activo de auditoría
 <!-- AUDIT-START -->
-{
-  "archivo": "game_data_pt_PT.json",
-  "base": "aadc3e0885a51175064375211f14f5dde4af09ea",
-  "blobs": {
-    "ios/game_data_pt_PT.json": "3873ae0dd0fbeb24983ffaf454d738fb26dfedd2",
-    "ios/game_data_es_ES.json": "59b6522e478f749c901a185f8d4273f6ec9a7d83",
-    "ios/game_data_en_world.json": "a9780386ab3008332f2f17dcdad957b80a311204",
-    "non_ios/game_data_pt_PT.json": "7e8f86aae0b9dddb6ea5e78f69f93fbf4070b674",
-    "non_ios/game_data_es_ES.json": "753fb3522df5815761c127a0180a432e18a55575",
-    "non_ios/game_data_en_world.json": "442c4bc6e33d4b8663bbd7d4340e2fd42db11428"
-  },
-  "revisado": {
-    "ios": {},
-    "non_ios": {}
-  },
-  "cambios": [],
-  "siguiente": [
-    "ios",
-    "frikiQuestions",
-    0
-  ]
-}
+{"archivo":"game_data_pt_PT.json","base":"aadc3e0885a51175064375211f14f5dde4af09ea","blobs":{"ios/game_data_pt_PT.json":"3873ae0dd0fbeb24983ffaf454d738fb26dfedd2","ios/game_data_es_ES.json":"59b6522e478f749c901a185f8d4273f6ec9a7d83","ios/game_data_en_world.json":"a9780386ab3008332f2f17dcdad957b80a311204","non_ios/game_data_pt_PT.json":"7e8f86aae0b9dddb6ea5e78f69f93fbf4070b674","non_ios/game_data_es_ES.json":"753fb3522df5815761c127a0180a432e18a55575","non_ios/game_data_en_world.json":"442c4bc6e33d4b8663bbd7d4340e2fd42db11428"},"revisado":{"ios":{"frikiQuestions":[[0,21]]},"non_ios":{}},"cambios":[{"ruta":"ios/game_data_pt_PT.json","lista":"frikiQuestions","indice":1,"original":"À vez, digam clubes de futebol europeus","propuesta":"À vez, digam capitais europeias"},{"ruta":"ios/game_data_pt_PT.json","lista":"frikiQuestions","indice":9,"original":"À vez, digam jogadores da Liga Portugal","propuesta":"À vez, digam nomes de futebolistas portugueses"},{"ruta":"ios/game_data_pt_PT.json","lista":"frikiQuestions","indice":14,"original":"À vez, digam festivais de música famosos","propuesta":"À vez, digam países da América do Sul"},{"ruta":"ios/game_data_pt_PT.json","lista":"frikiQuestions","indice":15,"original":"À vez, digam nomes próprios por ordem alfabética","propuesta":"À vez, digam países por ordem alfabética"}],"siguiente":["ios","challenges123",0]}
 <!-- AUDIT-END -->
