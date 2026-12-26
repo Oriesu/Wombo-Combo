@@ -286,6 +286,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           251
         ]
+      ],
+      "equipos": [
+        [
+          0,
+          59
+        ]
       ]
     },
     "non_ios": {}
@@ -8207,12 +8213,432 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 250,
       "original": "ka nyinyi mbili mndru ye groupe iyo tsaua 5 minutes",
       "propuesta": "Kaa nyinyi wawili na mndru kundi litsaua kwa dakika 5"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 0,
+      "original": "----, hesabu 4-4 ba 100. Eka we juumewul, équipe opposée nge perdre tour yinu; eka we ukosa, équipe yaho nge perdre tour yinu",
+      "propuesta": "----, hesabu 4-4 ba 100. Eka ukosa, kipu shaho shitsoshindwa zamu yinu. Eka ufika 100 bila kosa, kipu shingine shitsoshindwa."
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 1,
+      "original": "----, ho 10 secondes Wamba 5 ntsi za wandisa moja lettre. Eka we réussitee, équipe opposée nge perdre tour yinu; eka we ukosa, équipe yaho nge perdre tour yinu",
+      "propuesta": "----, kwa sekunde 10 wamba 5 ntsi za wandisa herufi moja. Eka ushinda, kipu shingine shitsoshindwa zamu yinu; eka ukosa, kipu shaho shitsoshindwa."
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 2,
+      "original": "----, ka we 3 essais ili tupa pièce ho verre depuis ho hauteur ya wewe pvaho. Eka we yo ingiza, équipe opposée nge perdre tour yinu; eka we ukosa, équipe yaho nge perdre tour yinu",
+      "propuesta": "----, tupa sarafu ho glasi kutoka juu ya boppu laho. Una majaribio 3. Eka ingia, kipu shingine shitsoshindwa zamu yinu; eka ukosa zontsi, kipu shaho shitsoshindwa."
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 3,
+      "original": "----, eka wewe na mndru ho équipe yaho wontsi wawili wandza embrasser hanywa, équipe yaho nge gagné. Eka mwasua passer, équipe yaho nge perdre tour yinu.",
+      "propuesta": "----, eka wewe na mndru ho kipu shaho mwawili mwandza busana hanywa, kipu shanyu shitsoshinda. Eka mutsaua pita, shitsoshindwa zamu yinu."
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 4,
+      "original": "----, xoolal mavazi ya équipe yingine dakika moja. Baâda roha, wo tayarisha maswali sita kuhusu mavazi yawo. Eka we djibu matatu sawa, équipe yaho nge gagné.",
+      "propuesta": "----, angalia nguo za kipu shingine dakika moja. Tshe roha, wo watayarisha maswali 6 kuhusu nguo zao. Eka djibu 3 sawa, kipu shaho shitsoshinda."
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 5,
+      "original": "----, équipe yaho alazimu wamba alphabet ho baâda, haina mndru moja lettre. Eka mndru ukosa, équipe yaho nge perdre tour yinu; eka we réussir, équipe opposée nge perdre tour yinu",
+      "propuesta": "----, kipu shaho lazima kiwambe alfabeti kwa nyuma, kila mchezi herufi moja. Eka mndru ukosa, mutso shindwa zamu yinu. Eka mufika A, kipu shingine shitsoshindwa."
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 6,
+      "original": "----, équipe yaho maliza complètement 1 minute. Eka mndru wamba, équipe yaho nge perdre tour yinu; eka mndru waxul, équipe opposée nge perdre tour yinu",
+      "propuesta": "----, kipu shaho kikae kimya dakika moja. Eka mndru wamba, kipu shaho shitsoshindwa zamu yinu; eka mndru atsuwamba, kipu shingine shitsoshindwa."
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 7,
+      "original": "----, funika dzitso za moja joueur ho équipe opposée. Hupva yo 3 objets ye deviner. Eka ye ukosa objet moja, équipe yahe nge perdre. Eka ye deviner objets 3 zontsi, équipe yaho nge perdre.",
+      "propuesta": "----, tsaua mchezi wa kipu shingine. Funika matso yahe na humpe 3 zintru adjuwe kwa kuzisua. Eka akosa moja, kipu shahe shitsoshindwa. Eka adjua zontsi 3, kipu shaho shitsoshindwa."
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 8,
+      "original": "Ho hesabu ya 3, wontsi funga midomo na puliza mashavu. Mndru iyo mwanzo a tseha, équipe yahe nge perdre tour yinu.",
+      "propuesta": "Ho hesabu ya 3, wontsi funga midomo na puliza mashavu. Mndru wa mwanzo atseha, kipu shahe shitsoshindwa zamu yinu."
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 9,
+      "original": "Équipes zo uzisana questions za tsi personnels. Équipe iyo mwanzo a kosa djibu nge perdre tour yinu",
+      "propuesta": "Kipu kila moja huwuzisa shingine swali lisi la nafsi. Kipu sha mwanzo shisidjua djibu shitsoshindwa zamu yinu."
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 10,
+      "original": "Équipes zo uzisana questions personnels. Équipe iyo wuzisa question iyo zaidi a gênant nde gagné. Questions zo walazimu wao djibu",
+      "propuesta": "Kipu kila moja huwuzisa na kudjibu maswali ya nafsi. Kipu shiwuzisacho swali la aibu zaidi shitsoshinda zamu."
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 11,
+      "original": "Équipe iyo ka joueur iyo zaidi a récemment hula shintru online nge perdre tour yinu",
+      "propuesta": "Kipu sha mchezi ye paro a nunua shindru ho internet karibuni zaidi shitsoshindwa zamu yinu."
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 12,
+      "original": "Équipe iyo ka joueur iyo zaidi a mpbapvi nge perdre tour yinu",
+      "propuesta": "Kipu sha mchezi mfupi zaidi shitsoshindwa zamu yinu."
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 13,
+      "original": "Haina équipe tsaua moja joueur. Weka verre iyo ho table ho ntsini, weka shaya ho djuu zunguka yo 5 mara. Ki mwanzo a maliza nge gagné.",
+      "propuesta": "Haina kipu shitsauze mwakilishi. Weka glasi ho meza uso chini. Kaza shaya moja juu yake, zungulia yo mara 5. Wa mwanzo amaliza ashinda."
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 14,
+      "original": "Haina équipe itsaue mndru mmoja ashindane ho ****.",
+      "propuesta": "Haina kipu shitsauze mndru mmoja ashindane ho ****"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 15,
+      "original": "Haina équipe itsaue mndru mmoja ashindane ho ****.",
+      "propuesta": "Haina kipu shitsauze mndru mmoja ashindane ho ****"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 16,
+      "original": "Haina équipe itsaue mndru mmoja ashindane ho ****.",
+      "propuesta": "Haina kipu shitsauze mndru mmoja ashindane ho ****"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 17,
+      "original": "Haina équipe itsaue mndru mmoja ashindane ho ****.",
+      "propuesta": "Haina kipu shitsauze mndru mmoja ashindane ho ****"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 18,
+      "original": "Haina équipe itsaue mndru mmoja ashindane ho ****.",
+      "propuesta": "Haina kipu shitsauze mndru mmoja ashindane ho ****"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 19,
+      "original": "Haina équipe itsaue mndru mmoja ashindane ho ****.",
+      "propuesta": "Haina kipu shitsauze mndru mmoja ashindane ho ****"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 20,
+      "original": "Haina équipe itsaue mndru mmoja ashindane ho ****.",
+      "propuesta": "Haina kipu shitsauze mndru mmoja ashindane ho ****"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 21,
+      "original": "Haina équipe itsaue mndru mmoja ashindane ho ****.",
+      "propuesta": "Haina kipu shitsauze mndru mmoja ashindane ho ****"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 22,
+      "original": "Haina équipe itsaue mndru mmoja ashindane ho ****.",
+      "propuesta": "Haina kipu shitsauze mndru mmoja ashindane ho ****"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 23,
+      "original": "Haina équipe itsaue mndru mmoja ashindane ho ****.",
+      "propuesta": "Haina kipu shitsauze mndru mmoja ashindane ho ****"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 24,
+      "original": "Haina équipe itsaue mndru mmoja ashindane ho ****.",
+      "propuesta": "Haina kipu shitsauze mndru mmoja ashindane ho ****"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 25,
+      "original": "Haina équipe itsaue mndru mmoja ashindane ho ****.",
+      "propuesta": "Haina kipu shitsauze mndru mmoja ashindane ho ****"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 26,
+      "original": "Haina équipe itsaue mndru mmoja ashindane ho ****.",
+      "propuesta": "Haina kipu shitsauze mndru mmoja ashindane ho ****"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 27,
+      "original": "Haina équipe itsaue mndru mmoja ashindane ho ****.",
+      "propuesta": "Haina kipu shitsauze mndru mmoja ashindane ho ****"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 28,
+      "original": "Haina équipe itsaue mndru mmoja ashindane ho ****.",
+      "propuesta": "Haina kipu shitsauze mndru mmoja ashindane ho ****"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 29,
+      "original": "Haina équipe itsaue mndru mmoja ashindane ho ****.",
+      "propuesta": "Haina kipu shitsauze mndru mmoja ashindane ho ****"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 30,
+      "original": "Haina équipe itsaue mndru mmoja ashindane ho ****.",
+      "propuesta": "Haina kipu shitsauze mndru mmoja ashindane ho ****"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 31,
+      "original": "Haina équipe itsaue mndru mmoja ashindane ho ****.",
+      "propuesta": "Haina kipu shitsauze mndru mmoja ashindane ho ****"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 32,
+      "original": "Haina équipe itsaue mndru mmoja ashindane ho ****.",
+      "propuesta": "Haina kipu shitsauze mndru mmoja ashindane ho ****"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 33,
+      "original": "Haina équipe itsaue mndru mmoja ashindane ho ****.",
+      "propuesta": "Haina kipu shitsauze mndru mmoja ashindane ho ****"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 34,
+      "original": "Haina équipe itsaue mndru mmoja ashindane ho ****.",
+      "propuesta": "Haina kipu shitsauze mndru mmoja ashindane ho ****"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 35,
+      "original": "Haina équipe itsaue mndru mmoja ashindane ho ****.",
+      "propuesta": "Haina kipu shitsauze mndru mmoja ashindane ho ****"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 36,
+      "original": "Haina équipe itsaue mndru mmoja ashindane ho ****.",
+      "propuesta": "Haina kipu shitsauze mndru mmoja ashindane ho ****"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 37,
+      "original": "Haina équipe itsaue mndru mmoja ashindane ho ****.",
+      "propuesta": "Haina kipu shitsauze mndru mmoja ashindane ho ****"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 38,
+      "original": "Haina équipe itsaue mndru mmoja ashindane ho ****.",
+      "propuesta": "Haina kipu shitsauze mndru mmoja ashindane ho ****"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 39,
+      "original": "Haina équipe itsaue mndru mmoja ashindane ho ****.",
+      "propuesta": "Haina kipu shitsauze mndru mmoja ashindane ho ****"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 40,
+      "original": "Haina équipe itsaue mndru mmoja ashindane ho ****.",
+      "propuesta": "Haina kipu shitsauze mndru mmoja ashindane ho ****"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 41,
+      "original": "Haina équipe itsaue mndru mmoja ashindane ho ****.",
+      "propuesta": "Haina kipu shitsauze mndru mmoja ashindane ho ****"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 42,
+      "original": "Haina équipe itsaue mndru mmoja ashindane ho ****.",
+      "propuesta": "Haina kipu shitsauze mndru mmoja ashindane ho ****"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 43,
+      "original": "Haina équipe itsaue mndru mmoja ashindane ho ****.",
+      "propuesta": "Haina kipu shitsauze mndru mmoja ashindane ho ****"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 44,
+      "original": "Haina équipe itsaue mndru mmoja ashindane ho ****.",
+      "propuesta": "Haina kipu shitsauze mndru mmoja ashindane ho ****"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 45,
+      "original": "Haina équipe itsaue mndru mmoja ashindane ho ****.",
+      "propuesta": "Haina kipu shitsauze mndru mmoja ashindane ho ****"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 46,
+      "original": "Haina équipe itsaue mndru mmoja ashindane ho ****.",
+      "propuesta": "Haina kipu shitsauze mndru mmoja ashindane ho ****"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 47,
+      "original": "Haina équipe tsaua représentant ili défilé de mode. Joueur iyo zaidi a nai ho podium sababu équipe yaho nge perdre tour yinu",
+      "propuesta": "Haina kipu shitsauze mwakilishi kwa défilé de mode. Mchezi wa style mbi zaidi ho podium atsofanya kipu shahe kishindwe zamu yinu."
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 48,
+      "original": "Haina équipe tsaua représentant ye roha chambre iyo. Wengine wandru wo ficha 3 objets ho mwili wa des membres. Représentants zo, zao dzitso funika, ka wo 2 minutes ili hwana objets za équipe opposée. Équipe iyo a hwana objets zaidi nge gagné.",
+      "propuesta": "Haina kipu shitsauze mwakilishi arohe shumbani. Wo waroha, kila kipu kificha zintru 3 ho miwili ya wandru wa kipu shao. Wawakilishi, matso yao yafunikwa, wana dakika 2 za hwana zintru za kipu shingine. Kipu shihwanacho nyingi zaidi shitsoshinda."
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 49,
+      "original": "Haina équipe tsaua joueur iyo ka cuisses zaidi. Wo fanya compétition de squats 20 secondes. Mndru iyo a fanya squats zaidi nge gagné.",
+      "propuesta": "Haina kipu shitsauze mchezi wa mapaja mendjema zaidi. Wo wawili washindane fanya sentadilla. Wa sentadilla nyingi zaidi kwa sekunde 20 ashinda."
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 50,
+      "original": "Haina équipe tsaua représentant ili compétition de pompes. Joueur iyo fanya shintru zaidi a mpbapvi sababu équipe yaho nge perdre tour yinu",
+      "propuesta": "Haina kipu shitsauze mwakilishi kwa mashindano ya pompes. Mchezi afanyaye pompes chache zaidi atsofanya kipu shahe kishindwe zamu yinu."
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 51,
+      "original": "Haina équipe tsaua représentant na weka gobelet ya plastique vide ho bord ya table. Hupva yo pichenette ili yo retourne. Ki mwanzo a poser gobelet tête en bas nge gagné.",
+      "propuesta": "Haina kipu shitsauze mwakilishi na kiweke glasi ya plastique tupu ho ukingo wa meza. Wa mwanzo aipe pichenette, izunguke hewani na ikae uso chini ashinda."
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 52,
+      "original": "Haina équipe tsaua joueur iyo ka histoire ya ex iyo zaidi a dramatique. Wo hadisi détails yontsi. Histoire iyo zaidi a trist nde gagné",
+      "propuesta": "Haina kipu shitsauze mchezi mwenye hadithi ya huzuni zaidi na mpenzi wahe wa zamani. Wo wahadisi hadithi zao zontsi. Hadithi ya huzuni zaidi ishinda."
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 53,
+      "original": "Haina équipe ka 30 secondes ili andziha ho notes chansons za ka kalima ‘danse’. Équipe iyo andziha shintru zaidi a mpbapvi nge perdre tour yinu",
+      "propuesta": "Haina kipu kina sekunde 30 za wandziha nyimbo zenye kalima «zina». Kipu shiandzihasho nyimbo chache zaidi shitsoshindwa zamu yinu."
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 54,
+      "original": "Ku ka wamba yaho signe tsi zodiaque. Équipe iyo ka signes zaidi a mendji nge gagné",
+      "propuesta": "Kila mchezi awambe alama yahe ya zodiaque. Kipu shina aina nyingi zaidi za alama shitsoshinda."
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 55,
+      "original": "Équipe iyo ka joueur iyo ka messages non lus zaidi nge perdre tour yinu",
+      "propuesta": "Kipu sha mchezi ana ujumbe mwingi zaidi asiousoma shitsoshindwa zamu yinu."
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 56,
+      "original": "Équipe iyo ka joueur iyo zaidi a mle nge gagné",
+      "propuesta": "Kipu sha mchezi mzee zaidi shitsoshinda zamu."
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 57,
+      "original": "Équipe iyo ka joueur iyo zaidi a mpbapvi a lala ho ayu-wusiku yinu nge perdre tour yinu",
+      "propuesta": "Kipu sha mchezi ye paro a lala muda mfupi zaidi ho wiki yinu shitsoshindwa zamu yinu."
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 58,
+      "original": "Équipe iyo ka joueur iyo anniversaire-ka zaidi a karibu nge gagné.",
+      "propuesta": "Kipu sha mchezi ana ndahu ya kuzaliwa karibu zaidi shitsoshinda."
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 59,
+      "original": "Équipe iyo ka célibataires zaidi nge perdre tour yinu.",
+      "propuesta": "Kipu kina wandru wengi zaidi wasina mpenzi shitsoshindwa zamu yinu."
     }
   ],
   "siguiente": [
     "ios",
     "equipos",
-    0
+    60
   ]
 }
 <!-- AUDIT-END -->
