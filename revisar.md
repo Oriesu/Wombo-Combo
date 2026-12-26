@@ -282,7 +282,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          89
+          174
         ]
       ]
     },
@@ -1646,12 +1646,166 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 89,
       "original": "接下嚟2輪，你同正對面嘅玩家互相幫對方做挑戰",
       "propuesta": "接下嚟2輪，你同正對面嘅玩家都要做晒你哋兩個嘅挑戰"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 92,
+      "original": "接下嚟2輪只可以慢動作移動",
+      "propuesta": "接下嚟2輪，所有動作都要好似慢鏡咁"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 95,
+      "original": "呢一輪你係現場解講員。發生咩都要解講",
+      "propuesta": "呢一輪你係現場評述員，發生咩都要講畀大家聽"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 97,
+      "original": "呢一輪用你最性感嘅聲音講話",
+      "propuesta": "呢一輪用你最性感嘅聲講嘢"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 104,
+      "original": "呢一輪只要有人叫你吐，你都要吐進同一個容器入面",
+      "propuesta": "呢一輪只要有人叫你吐口水，你都要吐落同一個容器"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 106,
+      "original": "大家揀一個人，你一定要發訊息問對方「想唔想見面？」",
+      "propuesta": "大家揀一個人，你一定要 DM 對方「出嚟見面？」"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 107,
+      "original": "大家揀一張相放喺你嘅限時動態，留到遊戲結束",
+      "propuesta": "大家揀張相放喺你嘅 IG story 或朋友圈，留到遊戲結束"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 109,
+      "original": "右邊玩家揀一個數字，左邊玩家揀一個字母。打開聯繫人，搵到嗰個字母，再按揀定數字向下數，發畀嗰個人：「我一個人喺家。要唔要過嚟？」",
+      "propuesta": "右邊玩家揀一個數字，左邊玩家揀一個英文字母。打開聯絡人列表，搵到嗰個字母，再按揀定數字向下數，send 畀嗰個人：「我一個人喺屋企，過唔過嚟？」"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 118,
+      "original": "展示相冊最後3張照片",
+      "propuesta": "畀大家睇相簿最後3張相"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 120,
+      "original": "發「我覺得我今晚要玩三人行」畀 ---- 指定嘅人，同埋再發「哎呀，發錯人咗」",
+      "propuesta": "Send「我諗我今晚會玩三人行」畀 ---- 指定嘅人，再 send「哎呀，send 錯人」"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 121,
+      "original": "喺微信最近聊天列表搵第3個人，發訊息約佢做愛",
+      "propuesta": "喺 WhatsApp 或微信最近聊天列表搵第3個人，send 訊息約佢做愛"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 122,
+      "original": "畀其他人揀一個私人社交平台帳號，你發關注請求。遊戲結束前對方接受嘅話，揀一個人表演模仿",
+      "propuesta": "畀其他人揀一個 IG 私人帳號或者其他平台嘅私人帳號，你 send follow request。遊戲結束前對方接受嘅話，揀一個人表演模仿"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 124,
+      "original": "用打嗝嘅方式講出自己嘅名字",
+      "propuesta": "一路打嗝一路講自己個名"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 128,
+      "original": "畀前任發「我得衣原體咗」",
+      "propuesta": "Send「我有衣原體感染」畀前任"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 138,
+      "original": "做5個俯臥撐",
+      "propuesta": "做5個掌上壓"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 139,
+      "original": "另一名玩家瞓喺你下面，你做5個俯臥撐。每次下去都要親對方",
+      "propuesta": "另一名玩家瞓喺你下面，你做5個掌上壓。每次落去都要錫佢"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 140,
+      "original": "跳機器人舞",
+      "propuesta": "跳機械人舞"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 142,
+      "original": "同任何玩家組隊。呢一輪一齊完成各自嘅挑戰",
+      "propuesta": "同任何玩家組隊。呢一輪你哋要一齊完成晒兩個人嘅挑戰"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 143,
+      "original": "唔使手，演出3種抓屎忽嘅方法",
+      "propuesta": "唔使手，演出3種 R 屎忽嘅方法"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 150,
+      "original": "拎你搵到嘅第一個物品，假裝對它自慰10秒",
+      "propuesta": "拎你搵到嘅第一樣嘢，扮幫佢打飛機10秒"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 154,
+      "original": "拍一張雙下巴照片發畀暗戀對象",
+      "propuesta": "影張見到雙下巴嘅相，send 畀你個 crush"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 161,
+      "original": "模仿狗，只可以用嘴將人哋扔出去嘅嘢叼返嚟",
+      "propuesta": "扮狗，只可以用個口將人哋掟出去嘅嘢叼返嚟"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 172,
+      "original": "邀請一個朋友嚟聚會，試吓說服佢過嚟",
+      "propuesta": "邀請一個朋友嚟 party，試吓氹佢過嚟"
     }
   ],
   "siguiente": [
     "ios",
     "retos",
-    90
+    175
   ]
 }
 <!-- AUDIT-END -->
