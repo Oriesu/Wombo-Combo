@@ -282,6 +282,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           251
         ]
+      ],
+      "equipos": [
+        [
+          0,
+          113
+        ]
       ]
     },
     "non_ios": {}
@@ -2442,11 +2448,333 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 250,
       "original": "Lo ìṣẹ́jú márùn-ún nìkan pẹ̀lú ẹni tí ẹgbẹ́ yan",
       "propuesta": "Lo ìṣẹ́jú márùn-ún ní ìkọ̀kọ̀ pẹ̀lú ẹni tí ẹgbẹ́ yan"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "equipos",
+      "indice": 4,
+      "original": "----, o ní ìṣẹ́jú kan láti wo aṣọ ẹgbẹ́ kejì dáadáa. Lẹ́yìn náà jáde nígbà tí wọ́n ń pèsè ìbéèrè mẹ́fà nípa aṣọ wọn. Tí o bá dá mẹ́ta tó, ẹgbẹ́ rẹ borí.",
+      "propuesta": "----, o ní ìṣẹ́jú kan láti wo aṣọ ẹgbẹ́ kejì dáadáa. Lẹ́yìn náà jáde nígbà tí wọ́n ń pèsè ìbéèrè mẹ́fà nípa aṣọ wọn. Tí o bá dá mẹ́ta lóhùn lọ́nà tó tọ́, ẹgbẹ́ rẹ borí."
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "equipos",
+      "indice": 14,
+      "original": "Ẹgbẹ kọọkan yan aṣoju kan lati dije ni ****",
+      "propuesta": "Kí ẹgbẹ́ kọ̀ọ̀kan yan aṣojú kan láti díje nínú ****"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "equipos",
+      "indice": 15,
+      "original": "Ẹgbẹ kọọkan yan aṣoju kan lati dije ni ****",
+      "propuesta": "Kí ẹgbẹ́ kọ̀ọ̀kan yan aṣojú kan láti díje nínú ****"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "equipos",
+      "indice": 16,
+      "original": "Ẹgbẹ kọọkan yan aṣoju kan lati dije ni ****",
+      "propuesta": "Kí ẹgbẹ́ kọ̀ọ̀kan yan aṣojú kan láti díje nínú ****"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "equipos",
+      "indice": 17,
+      "original": "Ẹgbẹ kọọkan yan aṣoju kan lati dije ni ****",
+      "propuesta": "Kí ẹgbẹ́ kọ̀ọ̀kan yan aṣojú kan láti díje nínú ****"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "equipos",
+      "indice": 18,
+      "original": "Ẹgbẹ kọọkan yan aṣoju kan lati dije ni ****",
+      "propuesta": "Kí ẹgbẹ́ kọ̀ọ̀kan yan aṣojú kan láti díje nínú ****"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "equipos",
+      "indice": 19,
+      "original": "Ẹgbẹ kọọkan yan aṣoju kan lati dije ni ****",
+      "propuesta": "Kí ẹgbẹ́ kọ̀ọ̀kan yan aṣojú kan láti díje nínú ****"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "equipos",
+      "indice": 20,
+      "original": "Ẹgbẹ kọọkan yan aṣoju kan lati dije ni ****",
+      "propuesta": "Kí ẹgbẹ́ kọ̀ọ̀kan yan aṣojú kan láti díje nínú ****"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "equipos",
+      "indice": 21,
+      "original": "Ẹgbẹ kọọkan yan aṣoju kan lati dije ni ****",
+      "propuesta": "Kí ẹgbẹ́ kọ̀ọ̀kan yan aṣojú kan láti díje nínú ****"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "equipos",
+      "indice": 22,
+      "original": "Ẹgbẹ kọọkan yan aṣoju kan lati dije ni ****",
+      "propuesta": "Kí ẹgbẹ́ kọ̀ọ̀kan yan aṣojú kan láti díje nínú ****"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "equipos",
+      "indice": 23,
+      "original": "Ẹgbẹ kọọkan yan aṣoju kan lati dije ni ****",
+      "propuesta": "Kí ẹgbẹ́ kọ̀ọ̀kan yan aṣojú kan láti díje nínú ****"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "equipos",
+      "indice": 24,
+      "original": "Ẹgbẹ kọọkan yan aṣoju kan lati dije ni ****",
+      "propuesta": "Kí ẹgbẹ́ kọ̀ọ̀kan yan aṣojú kan láti díje nínú ****"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "equipos",
+      "indice": 25,
+      "original": "Ẹgbẹ kọọkan yan aṣoju kan lati dije ni ****",
+      "propuesta": "Kí ẹgbẹ́ kọ̀ọ̀kan yan aṣojú kan láti díje nínú ****"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "equipos",
+      "indice": 26,
+      "original": "Ẹgbẹ kọọkan yan aṣoju kan lati dije ni ****",
+      "propuesta": "Kí ẹgbẹ́ kọ̀ọ̀kan yan aṣojú kan láti díje nínú ****"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "equipos",
+      "indice": 27,
+      "original": "Ẹgbẹ kọọkan yan aṣoju kan lati dije ni ****",
+      "propuesta": "Kí ẹgbẹ́ kọ̀ọ̀kan yan aṣojú kan láti díje nínú ****"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "equipos",
+      "indice": 28,
+      "original": "Ẹgbẹ kọọkan yan aṣoju kan lati dije ni ****",
+      "propuesta": "Kí ẹgbẹ́ kọ̀ọ̀kan yan aṣojú kan láti díje nínú ****"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "equipos",
+      "indice": 29,
+      "original": "Ẹgbẹ kọọkan yan aṣoju kan lati dije ni ****",
+      "propuesta": "Kí ẹgbẹ́ kọ̀ọ̀kan yan aṣojú kan láti díje nínú ****"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "equipos",
+      "indice": 30,
+      "original": "Ẹgbẹ kọọkan yan aṣoju kan lati dije ni ****",
+      "propuesta": "Kí ẹgbẹ́ kọ̀ọ̀kan yan aṣojú kan láti díje nínú ****"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "equipos",
+      "indice": 31,
+      "original": "Ẹgbẹ kọọkan yan aṣoju kan lati dije ni ****",
+      "propuesta": "Kí ẹgbẹ́ kọ̀ọ̀kan yan aṣojú kan láti díje nínú ****"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "equipos",
+      "indice": 32,
+      "original": "Ẹgbẹ kọọkan yan aṣoju kan lati dije ni ****",
+      "propuesta": "Kí ẹgbẹ́ kọ̀ọ̀kan yan aṣojú kan láti díje nínú ****"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "equipos",
+      "indice": 33,
+      "original": "Ẹgbẹ kọọkan yan aṣoju kan lati dije ni ****",
+      "propuesta": "Kí ẹgbẹ́ kọ̀ọ̀kan yan aṣojú kan láti díje nínú ****"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "equipos",
+      "indice": 34,
+      "original": "Ẹgbẹ kọọkan yan aṣoju kan lati dije ni ****",
+      "propuesta": "Kí ẹgbẹ́ kọ̀ọ̀kan yan aṣojú kan láti díje nínú ****"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "equipos",
+      "indice": 35,
+      "original": "Ẹgbẹ kọọkan yan aṣoju kan lati dije ni ****",
+      "propuesta": "Kí ẹgbẹ́ kọ̀ọ̀kan yan aṣojú kan láti díje nínú ****"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "equipos",
+      "indice": 36,
+      "original": "Ẹgbẹ kọọkan yan aṣoju kan lati dije ni ****",
+      "propuesta": "Kí ẹgbẹ́ kọ̀ọ̀kan yan aṣojú kan láti díje nínú ****"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "equipos",
+      "indice": 37,
+      "original": "Ẹgbẹ kọọkan yan aṣoju kan lati dije ni ****",
+      "propuesta": "Kí ẹgbẹ́ kọ̀ọ̀kan yan aṣojú kan láti díje nínú ****"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "equipos",
+      "indice": 38,
+      "original": "Ẹgbẹ kọọkan yan aṣoju kan lati dije ni ****",
+      "propuesta": "Kí ẹgbẹ́ kọ̀ọ̀kan yan aṣojú kan láti díje nínú ****"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "equipos",
+      "indice": 39,
+      "original": "Ẹgbẹ kọọkan yan aṣoju kan lati dije ni ****",
+      "propuesta": "Kí ẹgbẹ́ kọ̀ọ̀kan yan aṣojú kan láti díje nínú ****"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "equipos",
+      "indice": 40,
+      "original": "Ẹgbẹ kọọkan yan aṣoju kan lati dije ni ****",
+      "propuesta": "Kí ẹgbẹ́ kọ̀ọ̀kan yan aṣojú kan láti díje nínú ****"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "equipos",
+      "indice": 41,
+      "original": "Ẹgbẹ kọọkan yan aṣoju kan lati dije ni ****",
+      "propuesta": "Kí ẹgbẹ́ kọ̀ọ̀kan yan aṣojú kan láti díje nínú ****"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "equipos",
+      "indice": 42,
+      "original": "Ẹgbẹ kọọkan yan aṣoju kan lati dije ni ****",
+      "propuesta": "Kí ẹgbẹ́ kọ̀ọ̀kan yan aṣojú kan láti díje nínú ****"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "equipos",
+      "indice": 43,
+      "original": "Ẹgbẹ kọọkan yan aṣoju kan lati dije ni ****",
+      "propuesta": "Kí ẹgbẹ́ kọ̀ọ̀kan yan aṣojú kan láti díje nínú ****"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "equipos",
+      "indice": 44,
+      "original": "Ẹgbẹ kọọkan yan aṣoju kan lati dije ni ****",
+      "propuesta": "Kí ẹgbẹ́ kọ̀ọ̀kan yan aṣojú kan láti díje nínú ****"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "equipos",
+      "indice": 45,
+      "original": "Ẹgbẹ kọọkan yan aṣoju kan lati dije ni ****",
+      "propuesta": "Kí ẹgbẹ́ kọ̀ọ̀kan yan aṣojú kan láti díje nínú ****"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "equipos",
+      "indice": 46,
+      "original": "Ẹgbẹ kọọkan yan aṣoju kan lati dije ni ****",
+      "propuesta": "Kí ẹgbẹ́ kọ̀ọ̀kan yan aṣojú kan láti díje nínú ****"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "equipos",
+      "indice": 49,
+      "original": "Kí ẹgbẹ́ kọ̀ọ̀kan yan olùṣeré tí itan rẹ̀ rẹwà jù gẹ́gẹ́ bí aṣojú. Kí àwọn aṣojú méjèèjì dije nínú fífún eékún wọn kí wọ́n rẹlẹ̀, kí wọ́n sì dìde. Ẹni tó ṣe é ní iye tó pọ̀ jù láàárín ìṣẹ́jú-àáyá 20 borí.",
+      "propuesta": "Kí ẹgbẹ́ kọ̀ọ̀kan yan olùṣeré tí itan rẹ̀ rẹwà jù gẹ́gẹ́ bí aṣojú. Kí àwọn aṣojú méjèèjì díje squat. Ẹni tó ṣe squat púpọ̀ jù láàárín ìṣẹ́jú-àáyá 20 borí."
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "equipos",
+      "indice": 50,
+      "original": "Kí ẹgbẹ́ kọ̀ọ̀kan yan aṣojú kan fún ìdíje fífi ọwọ́ gbé ara sókè láti ilẹ̀. Ẹni tó ṣe é ní iye tó kéré jù mú kí ẹgbẹ́ rẹ̀ pàdánù ìyípo náà.",
+      "propuesta": "Kí ẹgbẹ́ kọ̀ọ̀kan yan aṣojú kan fún ìdíje push-up. Ẹni tó ṣe push-up díẹ̀ jù mú kí ẹgbẹ́ rẹ̀ pàdánù ìyípo náà."
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "equipos",
+      "indice": 62,
+      "original": "Ẹgbẹ́ tó ní ihò ọ̀ṣọ́ ara púpọ̀ jù borí.",
+      "propuesta": "Ẹgbẹ́ tó ní piercing púpọ̀ jù borí."
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "equipos",
+      "indice": 63,
+      "original": "Ẹgbẹ́ tó ní àpapọ̀ àwọn olólùfẹ́ àtijọ́ tó pọ̀ jù pàdánù ìyípo náà.",
+      "propuesta": "Ẹgbẹ́ tó ní àpapọ̀ àwọn ex tó pọ̀ jù pàdánù ìyípo náà."
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "equipos",
+      "indice": 64,
+      "original": "Ẹgbẹ́ tó ní olùṣeré tó pọ̀ jù tí wọ́n ti fi àpù ìpàdé olólùfẹ́ sórí fóònù wọn pàdánù ìyípo náà.",
+      "propuesta": "Ẹgbẹ́ tó ní olùṣeré tó pọ̀ jù tí wọ́n ti fi dating app sórí fóònù wọn pàdánù ìyípo náà."
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "equipos",
+      "indice": 75,
+      "original": "Ẹgbẹ́ tó ní olùṣeré púpọ̀ jù tí wọ́n ṣì ń tẹ̀lé ẹni tí wọ́n ti yapa pẹ̀lú lórí Instagram borí.",
+      "propuesta": "Ẹgbẹ́ tó ní olùṣeré púpọ̀ jù tí wọ́n ṣì ń tẹ̀lé ex wọn lórí Instagram borí."
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "equipos",
+      "indice": 78,
+      "original": "Olùṣeré àkọ́kọ́ tó fi ọwọ́ bo ẹranko ilé mú ẹgbẹ́ rẹ borí. Tí kò bá sí ẹranko ilé, fi ọwọ́ bo ẹni tó ń ka èyí.",
+      "propuesta": "Olùṣeré àkọ́kọ́ tó fi ọwọ́ rọ ara ẹranko tí a ń tọ́jú nínú ilé mú ẹgbẹ́ rẹ borí. Tí kò bá sí ẹranko ilé, ẹ fi ọwọ́ rọ ara ẹni tó ń ka èyí."
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "equipos",
+      "indice": 83,
+      "original": "Ẹgbẹ́ àkọ́kọ́ tó ya fọ́tò ẹgbẹ́ pẹ̀lú gbogbo ènìyàn tó ṣe ojú tàbí àmì kan náà borí.",
+      "propuesta": "Ẹgbẹ́ àkọ́kọ́ tó ya selfie ẹgbẹ́ pẹ̀lú gbogbo ènìyàn tó ṣe ojú tàbí àmì kan náà borí."
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "equipos",
+      "indice": 86,
+      "original": "Olùṣeré àkọ́kọ́ tó fi fọ́tò ọmọde tó wuyi hàn mú ẹgbẹ́ rẹ borí.",
+      "propuesta": "Olùṣeré àkọ́kọ́ tó fi fọ́tò tirẹ̀ tó wuyi nígbà tó wà ní kékeré hàn mú ẹgbẹ́ rẹ borí."
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "equipos",
+      "indice": 90,
+      "original": "Ẹgbẹ́ tó ní ẹni olówó òsì púpọ̀ jù borí.",
+      "propuesta": "Ẹgbẹ́ tó ní àwọn ẹni tó ń lo ọwọ́ òsì púpọ̀ jù borí."
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "equipos",
+      "indice": 99,
+      "original": "Ẹgbẹ́ tó ní àpapọ̀ aago tàbí òrùka tó pọ̀ jù láàárín àwọn ọmọ ẹgbẹ́ rẹ̀ borí.",
+      "propuesta": "Ẹgbẹ́ tó ní àpapọ̀ aago àti òrùka tó pọ̀ jù láàárín àwọn ọmọ ẹgbẹ́ rẹ̀ borí."
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "equipos",
+      "indice": 107,
+      "original": "Ta ló ti ṣètò ìtanijí rẹ̀ fún àsìkò tó tètè jù lọ lọ́la? Ẹgbẹ́ ẹni náà pàdánù ìyípo náà.",
+      "propuesta": "Ta ló ti ṣètò alarm láti jí ní àsìkò tó tètè jù lọ lọ́la? Ẹgbẹ́ ẹni náà pàdánù ìyípo náà."
     }
   ],
   "siguiente": [
     "ios",
-    "equipos",
+    "yoNuncaFrases",
     0
   ]
 }
