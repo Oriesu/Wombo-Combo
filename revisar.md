@@ -300,7 +300,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          99
+          199
         ]
       ]
     },
@@ -1706,12 +1706,159 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 97,
       "original": "我从来没有看到狗大便在路上却不捡",
       "propuesta": "我从来没有遛狗时把狗屎留在路上不捡"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 102,
+      "original": "我从来没有希望一对情侣快点分手，好让我跟其中一个搞上",
+      "propuesta": "我从来没有盼着一对情侣分手，好去撩其中一个"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 103,
+      "original": "我从来没有拿走过别人的第一次",
+      "propuesta": "我从来没有成为过别人的初次性伴侣"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 107,
+      "original": "我从来没有在做爱时叫错成别人的名字",
+      "propuesta": "我从来没有做爱时叫过另一个人的名字"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 109,
+      "original": "我从来没有说过自己不喜欢圣诞节，结果过起来又比谁都认真。",
+      "propuesta": "我从来没有嘴上说不喜欢过年，结果过年比谁都认真。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 113,
+      "original": "我从来没有连续三​​天以上说过“我明天开始”。",
+      "propuesta": "我从来没有连续三天以上说过‘我明天开始’。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 115,
+      "original": "在做出令人遗憾的财务决定之前，我从未说过“我应得的”。",
+      "propuesta": "我从来没有刚说完‘我值得拥有它’，就做了个让自己后悔的花钱决定。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 116,
+      "original": "当我很清楚我要批评时，我从来没有说过“这不是批评”。",
+      "propuesta": "我从来没有明明准备吐槽别人，却先来一句‘不是我说啊’。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 122,
+      "original": "我从来没有刚说完“我不评判别人”，下一秒就开始评判。",
+      "propuesta": "我从来没有刚说完‘我不评价别人’，下一秒就开始评价别人。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 123,
+      "original": "我从来没有争论过卫生纸卷应该如何放置。",
+      "propuesta": "我从来没有为了卷纸应该正着装还是反着装吵起来。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 136,
+      "original": "我从来没有故意把别人灌醉想跟他搞上",
+      "propuesta": "我从来没有为了撩人而故意把对方灌醉"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 137,
+      "original": "我从来没有在前一天晚上开始认真学习。",
+      "propuesta": "我从来没有直到考试前一晚才开始认真复习。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 141,
+      "original": "我从来没有在想象中演练过一场辩论并以压倒性优势获胜。",
+      "propuesta": "我从来没有在脑子里预演过一场吵架，还把对方怼得哑口无言。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 145,
+      "original": "我从来没有转账时写过一个看起来能当呈堂证供的备注。",
+      "propuesta": "我从来没有用微信转账时写过一个能当呈堂证供的备注。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 146,
+      "original": "我从来没有把色情消息发错人",
+      "propuesta": "我从来没有把撩人的暧昧消息发错人"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 148,
+      "original": "我从来没有亲人的时候打嗝",
+      "propuesta": "我从来没有和别人接吻时打嗝"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 155,
+      "original": "我从来没有偷看过自己喜欢的性别的更衣室里面",
+      "propuesta": "我从来没有偷看过自己感兴趣的那个性别的更衣室里面"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 158,
+      "original": "我从来没有跟性成瘾的人交往或搞过",
+      "propuesta": "我从来没有和性成瘾的人交往过"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 175,
+      "original": "我从来没有遇到一个明显认识我的人时，假装也认识对方，其实我根本想不起他是谁。",
+      "propuesta": "我从来没有遇到明显认识我的人时假装也认识对方，其实我他妈根本不知道这人是谁。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 183,
+      "original": "我从来没有跟现场另一个玩家睡过同一个人",
+      "propuesta": "我从来没有和另一个玩家上过同一个人的床"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 186,
+      "original": "我从来没有宠物在房间里时做爱",
+      "propuesta": "我从来没有当着自家宠物的面做爱"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 192,
+      "original": "我从来没有在车头盖上做爱",
+      "propuesta": "我从来没有在汽车引擎盖上做爱"
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    100
+    200
   ]
 }
 <!-- AUDIT-END -->
