@@ -3734,3 +3734,7 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 ### Tártaro (`tt`)
 
 - Interferencias y cadenas corruptas: `Alwaysәрвакыт`, `Jobәрбер`, `Eachәр`, `справиться итү`, `отмена итү`, `облажается`, `корректирующий`, `Gymbroлар`. No confundir con préstamos juveniles habituales ni nombres de marcas; revisar especialmente frases de opciones generadas con pérdida de sujeto/negación.
+
+### Tamazight Atlas Central (`tzm`)
+
+- Patrones a revisar: `Would you rather`, `I have never`, `Each team`, `Smokers drink`, `Pisces drink`, `Single people drink`, `stacken`, `excitin`, `kidnapped`, `tliaisoned`, `turn`, `foreign accent`, `glace cubes`, `hairs`, `arm`, `chicken`, `pregnant`, `bzzaf motion`, `tissit tameẓyant happens`, `lɛa2ila`. Mantener préstamos franceses o árabes asentados y términos juveniles reconocibles, no reemplazar por traducciones demasiado explicativas ni inventar equivalencias no atestiguadas.
