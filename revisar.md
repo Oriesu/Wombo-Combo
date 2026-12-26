@@ -286,6 +286,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           177
         ]
+      ],
+      "retos": [
+        [
+          0,
+          251
+        ]
       ]
     },
     "non_ios": {}
@@ -934,11 +940,207 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 176,
       "original": "你們一起去派對：誰最先睡著，誰會酒精中毒，誰會和主人上床？",
       "propuesta": "你們一起去派對：誰最先睡著，誰會喝到酒精中毒昏迷，誰會跟主辦派對的人上床？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "retos",
+      "indice": 4,
+      "original": "----、---- 和 ---- 各打你一下。",
+      "propuesta": "----、---- 和 ---- 各賞你一巴掌。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "retos",
+      "indice": 8,
+      "original": "其他玩家選一個袋子或背包，你猜裡面5樣東西。每猜錯一樣就輕拍一下後腦勺",
+      "propuesta": "其他玩家選一個袋子或背包，你猜裡面5樣東西。每猜錯一樣，你就挨一下後腦勺的輕拍"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "retos",
+      "indice": 21,
+      "original": "喝一 shot醋",
+      "propuesta": "一口乾掉一小杯醋"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "retos",
+      "indice": 29,
+      "original": "其他每位玩家都可以任選你身體一個部位咬一下（別玩過頭）",
+      "propuesta": "其他每位玩家都要任選你身體一個部位咬一下（別玩過頭）"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "retos",
+      "indice": 30,
+      "original": "其他每位玩家都可以任選你身體一個部位拍一下，否則每人做與玩家人數相同數量的深蹲",
+      "propuesta": "其他每位玩家都要任選你身體一個部位拍一下，否則由你做深蹲，其他玩家有幾個人，你就做幾個。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "retos",
+      "indice": 31,
+      "original": "其他每位玩家都可以任選你身體一個部位舔一下（別玩過頭）",
+      "propuesta": "其他每位玩家都要任選你身體一個部位舔一下（別玩過頭）"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "retos",
+      "indice": 65,
+      "original": "在 LINE 聊天列表第一個私人對話裡告白，不能是家人也不能是群聊",
+      "propuesta": "向 LINE 聊天列表裡的第一位聯絡人告白，家人和群組不算"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "retos",
+      "indice": 70,
+      "original": "讓大家掐你、撓你癢20秒，或者乾脆30秒。別想逃",
+      "propuesta": "讓大家捏你、搔你癢20秒，或者乾脆30秒。別想逃"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "retos",
+      "indice": 77,
+      "original": "把自己的名字倒著拼。出錯就重新開始",
+      "propuesta": "從最後一個英文字母倒著拼出自己的名字。出錯就重新開始"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "retos",
+      "indice": 89,
+      "original": "接下來2輪，你和正對面的玩家互相替對方做挑戰",
+      "propuesta": "接下來2輪，你和正對面的玩家都要完成兩個人抽到的所有挑戰"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "retos",
+      "indice": 104,
+      "original": "這一輪只要有人叫你吐，你都要吐進同一個容器裡",
+      "propuesta": "這一輪只要有玩家叫你吐口水，你都必須吐在同一個容器裡"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "retos",
+      "indice": 107,
+      "original": "大家選一張照片發到你的限時動態，保留到遊戲結束",
+      "propuesta": "大家選一張照片發到你的 IG 限時動態，保留到遊戲結束"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "retos",
+      "indice": 113,
+      "original": "選兩個人來一個三人吻",
+      "propuesta": "選兩個人，和他們來一個三人吻"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "retos",
+      "indice": 127,
+      "original": "發訊息給前任說你想他",
+      "propuesta": "傳訊息給前任，說你很想念對方"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "retos",
+      "indice": 128,
+      "original": "給前任發「我得衣原體了」",
+      "propuesta": "傳訊息給前任：「我感染了披衣菌。」"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "retos",
+      "indice": 150,
+      "original": "拿你找到的第一個物品，假裝對它自慰10秒",
+      "propuesta": "拿你找到的第一個物品，假裝幫它打手槍10秒"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "retos",
+      "indice": 163,
+      "original": "模仿雞",
+      "propuesta": "模仿母雞"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "retos",
+      "indice": 178,
+      "original": "拋硬幣。正面：你脫一件。反面：你指定任意玩家脫一件",
+      "propuesta": "拋硬幣。正面：你脫一件。反面：你幫任意一名玩家脫一件"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "retos",
+      "indice": 180,
+      "original": "站起來扮邱比特，向你選的兩名玩家射箭。他們必須親一下",
+      "propuesta": "站起來扮邱比特，向你選的兩名玩家射箭。他們必須互相親一下"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "retos",
+      "indice": 186,
+      "original": "打給聯絡人裡第一個名字羅馬拼音以 M 開頭的人（媽媽不算），然後唱《Happy Birthday》。完成的話指定一名玩家唱另一首歌",
+      "propuesta": "打給聯絡人裡第一個名字羅馬拼音以 M 開頭的人（媽媽不算），然後給對方唱《Happy Birthday》。完成的話指定一名玩家唱另一首歌"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "retos",
+      "indice": 191,
+      "original": "和 ---- 對視，輪流講自己最騷的拉丁雷鬼歌詞。先笑或卡住的人輸",
+      "propuesta": "和 ---- 對視，輪流講自己最帥的饒舌歌詞。先笑或卡住的人輸"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "retos",
+      "indice": 201,
+      "original": "和右邊玩家貼身磨蹭",
+      "propuesta": "和右邊玩家貼著身體扭屁股跳舞"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "retos",
+      "indice": 212,
+      "original": "只穿內褲，跑",
+      "propuesta": "只穿內衣褲，跑！"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "retos",
+      "indice": 217,
+      "original": "讓另一名玩家打你一下",
+      "propuesta": "挨另一名玩家一巴掌"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "retos",
+      "indice": 228,
+      "original": "發一段自己唱《Macarena》的短影音，到下一輪前都不能刪",
+      "propuesta": "在 TikTok 發一段自己唱《Macarena》的影片，到下一輪前都不能刪"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "retos",
+      "indice": 237,
+      "original": "這一輪每句話結尾都加「雞巴」",
+      "propuesta": "這一輪每句話結尾都加「欸兄弟」"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "retos",
+      "indice": 247,
+      "original": "躺在地上。---- 試著從 ####0 公分高的地方把一個柔軟的物品放落空容器裡",
+      "propuesta": "躺在地上。---- 試著從 ####0 公分高的地方把一個柔軟的物品丟進空容器裡"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "retos",
+      "indice": 251,
+      "original": "倒楣了吧：做####個波比跳",
+      "propuesta": "倒楣了吧：做 #### 個波比跳"
     }
   ],
   "siguiente": [
     "ios",
-    "retos",
+    "equipos",
     0
   ]
 }
