@@ -268,6 +268,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           413
         ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          133
+        ]
       ]
     },
     "non_ios": {}
@@ -475,11 +481,102 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 375,
       "original": "讲出你左边玩家最想做坏事的3个人",
       "propuesta": "讲出你左边玩家最想一起做羞羞的事的3个人"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 0,
+      "original": "谁最 blur？",
+      "propuesta": "谁最 blur（迷糊）？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 3,
+      "original": "如果是假装抢劫，你最不想把谁拉进来？",
+      "propuesta": "如果计划一场假想的抢劫，你最不想让谁加入？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 13,
+      "original": "谁最有可能最会接吻？",
+      "propuesta": "谁最会接吻？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 22,
+      "original": "谁最有可能最想念自己的伴侣？",
+      "propuesta": "谁最有可能想念自己的伴侣？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 23,
+      "original": "谁最有可能70岁了还很辣？",
+      "propuesta": "谁最有可能到了70岁还是最性感的那个？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 24,
+      "original": "谁最有可能最在意社交媒体的赞？",
+      "propuesta": "谁最有可能对社交平台上的点赞数着迷？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 56,
+      "original": "谁最有可能处男/处女到死？",
+      "propuesta": "谁最有可能到死都还是处男或处女？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 60,
+      "original": "谁最有可能聊天时完全不给别人说话？",
+      "propuesta": "谁最有可能聊天时完全不给别人说话的机会？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 77,
+      "original": "谁最有可能出家当修女？",
+      "propuesta": "谁最有可能去当修女？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 106,
+      "original": "谁最有可能最会闪躲别人的吻？",
+      "propuesta": "谁最有可能是闪躲别人亲吻的高手？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 109,
+      "original": "谁最有可能表面正常、私下其实超级变态？",
+      "propuesta": "谁最有可能表面看不出来，私下里什么事都特别较真？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 120,
+      "original": "谁的父母最有可能其实是兄妹？",
+      "propuesta": "谁的父母最有可能其实是亲兄妹或姐弟？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 124,
+      "original": "谁最有可能为了更好的成绩和老师上床？",
+      "propuesta": "谁最有可能为了更高的成绩和大学老师上床？"
     }
   ],
   "siguiente": [
     "ios",
-    "quienMasProbableFrases",
+    "preferencias",
     0
   ]
 }
