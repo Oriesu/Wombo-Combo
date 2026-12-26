@@ -378,6 +378,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           299
         ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
+        ]
       ]
     }
   },
@@ -35234,12 +35240,2108 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 299,
       "original": "nye endji",
       "propuesta": "jus"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 0,
+      "original": "mme",
+      "propuesta": "guêpe"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 1,
+      "original": "motro",
+      "propuesta": "veste"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 2,
+      "original": "mndru mme",
+      "propuesta": "ravin"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 3,
+      "original": "mbaba",
+      "propuesta": "harmonica"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 4,
+      "original": "nyunyi",
+      "propuesta": "mwimbaji"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 5,
+      "original": "nyoha",
+      "propuesta": "peinture à l'huile"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 6,
+      "original": "djiva",
+      "propuesta": "chromosome"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 7,
+      "original": "hamba",
+      "propuesta": "madji ya gaz"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 8,
+      "original": "mbeu",
+      "propuesta": "faucon"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 9,
+      "original": "mwizi",
+      "propuesta": "itrunguu"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 10,
+      "original": "fulweri",
+      "propuesta": "moquette"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 11,
+      "original": "ireo",
+      "propuesta": "site internet"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 12,
+      "original": "shiba",
+      "propuesta": "hamster"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 13,
+      "original": "djwai",
+      "propuesta": "lyre"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 14,
+      "original": "utsungo",
+      "propuesta": "ingénieur"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 15,
+      "original": "manyile",
+      "propuesta": "corail"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 16,
+      "original": "dzitso",
+      "propuesta": "pâtes"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 17,
+      "original": "mbua",
+      "propuesta": "ufagio"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 18,
+      "original": "dzinyo",
+      "propuesta": "pilote"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 19,
+      "original": "mhono",
+      "propuesta": "météorologue"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 20,
+      "original": "mshe tutu",
+      "propuesta": "marathon"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 21,
+      "original": "mshe fupvi",
+      "propuesta": "molécule"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 22,
+      "original": "mshe samivu",
+      "propuesta": "enceinte"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 23,
+      "original": "mshe tsala",
+      "propuesta": "tramway"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 24,
+      "original": "mshe shashi",
+      "propuesta": "émeu"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 25,
+      "original": "mme tutu",
+      "propuesta": "hélicoptère"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 26,
+      "original": "mme fupvi",
+      "propuesta": "virus"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 27,
+      "original": "mme samivu",
+      "propuesta": "golfe"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 28,
+      "original": "mme tsala",
+      "propuesta": "gymnaste"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 29,
+      "original": "mme shashi",
+      "propuesta": "danse contemporaine"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 30,
+      "original": "mdru tutu",
+      "propuesta": "volley"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 31,
+      "original": "mdru fupvi",
+      "propuesta": "yacht"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 32,
+      "original": "mdru samivu",
+      "propuesta": "percussion"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 33,
+      "original": "mdru tsala",
+      "propuesta": "pile"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 34,
+      "original": "mdru shashi",
+      "propuesta": "cricket"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 35,
+      "original": "motro tutu",
+      "propuesta": "librairie"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 36,
+      "original": "motro fupvi",
+      "propuesta": "trottinette"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 37,
+      "original": "motro samivu",
+      "propuesta": "secouriste"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 38,
+      "original": "motro tsala",
+      "propuesta": "jungle"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 39,
+      "original": "motro shashi",
+      "propuesta": "bottine"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 40,
+      "original": "mhazie tutu",
+      "propuesta": "karaté"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 41,
+      "original": "mhazie fupvi",
+      "propuesta": "cravate"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 42,
+      "original": "mhazie samivu",
+      "propuesta": "pundra"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 43,
+      "original": "mhazie tsala",
+      "propuesta": "aloe vera"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 44,
+      "original": "mhazie shashi",
+      "propuesta": "tshai"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 45,
+      "original": "mndru mme tutu",
+      "propuesta": "bas"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 46,
+      "original": "mndru mme fupvi",
+      "propuesta": "hamac"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 47,
+      "original": "mndru mme samivu",
+      "propuesta": "iguane"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 48,
+      "original": "mndru mme tsala",
+      "propuesta": "jumelles"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 49,
+      "original": "mndru mme shashi",
+      "propuesta": "remorque"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 50,
+      "original": "mama tutu",
+      "propuesta": "polo"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 51,
+      "original": "mama fupvi",
+      "propuesta": "langouste"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 52,
+      "original": "mama samivu",
+      "propuesta": "koala"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 53,
+      "original": "mama tsala",
+      "propuesta": "kayak"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 54,
+      "original": "mama shashi",
+      "propuesta": "café au lait"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 55,
+      "original": "mbaba tutu",
+      "propuesta": "limace"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 56,
+      "original": "mbaba fupvi",
+      "propuesta": "ébéniste"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 57,
+      "original": "mbaba samivu",
+      "propuesta": "source"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 58,
+      "original": "mbaba tsala",
+      "propuesta": "palais"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 59,
+      "original": "mbaba shashi",
+      "propuesta": "bonbon"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 60,
+      "original": "inyama tutu",
+      "propuesta": "cacao"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 61,
+      "original": "inyama fupvi",
+      "propuesta": "parapluie"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 62,
+      "original": "inyama samivu",
+      "propuesta": "triathlon"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 63,
+      "original": "inyama tsala",
+      "propuesta": "renne"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 64,
+      "original": "inyama shashi",
+      "propuesta": "théâtre"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 65,
+      "original": "nfi tutu",
+      "propuesta": "bretelles"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 66,
+      "original": "nfi fupvi",
+      "propuesta": "séminaire"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 67,
+      "original": "nfi samivu",
+      "propuesta": "moto"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 68,
+      "original": "nfi tsala",
+      "propuesta": "serveur"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 69,
+      "original": "nfi shashi",
+      "propuesta": "mbonobo"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 70,
+      "original": "nyunyi tutu",
+      "propuesta": "sonde spatiale"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 71,
+      "original": "nyunyi fupvi",
+      "propuesta": "mtao"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 72,
+      "original": "nyunyi samivu",
+      "propuesta": "limonade"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 73,
+      "original": "nyunyi tsala",
+      "propuesta": "université"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 74,
+      "original": "nyunyi shashi",
+      "propuesta": "roman graphique"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 75,
+      "original": "mbwa tutu",
+      "propuesta": "tiroirs"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 76,
+      "original": "mbwa fupvi",
+      "propuesta": "équerre"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 77,
+      "original": "mbwa samivu",
+      "propuesta": "festival"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 78,
+      "original": "mbwa tsala",
+      "propuesta": "manette"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 79,
+      "original": "mbwa shashi",
+      "propuesta": "code PIN"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 80,
+      "original": "nda tutu",
+      "propuesta": "SMS"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 81,
+      "original": "nda fupvi",
+      "propuesta": "store"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 82,
+      "original": "nda samivu",
+      "propuesta": "samoussa"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 83,
+      "original": "nda tsala",
+      "propuesta": "agenda"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 84,
+      "original": "nda shashi",
+      "propuesta": "fourchette"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 85,
+      "original": "nyoha tutu",
+      "propuesta": "grotte marine"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 86,
+      "original": "nyoha fupvi",
+      "propuesta": "umɓizo"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 87,
+      "original": "nyoha samivu",
+      "propuesta": "baleine"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 88,
+      "original": "nyoha tsala",
+      "propuesta": "orthodontiste"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 89,
+      "original": "nyoha shashi",
+      "propuesta": "savane"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 90,
+      "original": "bungu tutu",
+      "propuesta": "bienvenue"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 91,
+      "original": "bungu fupvi",
+      "propuesta": "encyclopédie"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 92,
+      "original": "bungu samivu",
+      "propuesta": "certificat"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 93,
+      "original": "bungu tsala",
+      "propuesta": "beignet"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 94,
+      "original": "bungu shashi",
+      "propuesta": "dinosaure"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 95,
+      "original": "mri tutu",
+      "propuesta": "robot aspirateur"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 96,
+      "original": "mri fupvi",
+      "propuesta": "baignoire"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 97,
+      "original": "mri samivu",
+      "propuesta": "oasis"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 98,
+      "original": "mri tsala",
+      "propuesta": "aurore boréale"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 99,
+      "original": "mri shashi",
+      "propuesta": "rhinocéros"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 100,
+      "original": "djiva tutu",
+      "propuesta": "mboga za grillé"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 101,
+      "original": "djiva fupvi",
+      "propuesta": "randonnée"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 102,
+      "original": "djiva samivu",
+      "propuesta": "ɓwiɓwi"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 103,
+      "original": "djiva tsala",
+      "propuesta": "meza ya shahula"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 104,
+      "original": "djiva shashi",
+      "propuesta": "tir à l'arc"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 105,
+      "original": "mbuda tutu",
+      "propuesta": "macaroni"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 106,
+      "original": "mbuda fupvi",
+      "propuesta": "vitre"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 107,
+      "original": "mbuda samivu",
+      "propuesta": "snowboard"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 108,
+      "original": "mbuda tsala",
+      "propuesta": "aéroport"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 109,
+      "original": "mbuda shashi",
+      "propuesta": "gymnase"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 110,
+      "original": "trunda tutu",
+      "propuesta": "armoire"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 111,
+      "original": "trunda fupvi",
+      "propuesta": "devoir"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 112,
+      "original": "trunda samivu",
+      "propuesta": "zombie"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 113,
+      "original": "trunda tsala",
+      "propuesta": "remède traditionnel"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 114,
+      "original": "trunda shashi",
+      "propuesta": "bazari ya barabara"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 115,
+      "original": "mbeu tutu",
+      "propuesta": "héron"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 116,
+      "original": "mbeu fupvi",
+      "propuesta": "crème dessert"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 117,
+      "original": "mbeu samivu",
+      "propuesta": "clarinette"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 118,
+      "original": "mbeu tsala",
+      "propuesta": "illustration"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 119,
+      "original": "mbeu shashi",
+      "propuesta": "caméraman"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 120,
+      "original": "wani tutu",
+      "propuesta": "lavabo"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 121,
+      "original": "wani fupvi",
+      "propuesta": "framboise"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 122,
+      "original": "wani samivu",
+      "propuesta": "veillée funèbre"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 123,
+      "original": "wani tsala",
+      "propuesta": "pick-up"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 124,
+      "original": "wani shashi",
+      "propuesta": "basket"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 125,
+      "original": "mwizi tutu",
+      "propuesta": "madeleine"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 126,
+      "original": "mwizi fupvi",
+      "propuesta": "bata"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 127,
+      "original": "mwizi samivu",
+      "propuesta": "grosse crevette"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 128,
+      "original": "mwizi tsala",
+      "propuesta": "tigre"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 129,
+      "original": "mwizi shashi",
+      "propuesta": "soupe ya courge"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 130,
+      "original": "gamba tutu",
+      "propuesta": "complexe sportif"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 131,
+      "original": "gamba fupvi",
+      "propuesta": "iceberg"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 132,
+      "original": "gamba samivu",
+      "propuesta": "remise de prix"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 133,
+      "original": "gamba tsala",
+      "propuesta": "tshai ya baridi"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 134,
+      "original": "gamba shashi",
+      "propuesta": "givre"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 135,
+      "original": "fulweri tutu",
+      "propuesta": "tuyau d'arrosage"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 136,
+      "original": "fulweri fupvi",
+      "propuesta": "sauterelle"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 137,
+      "original": "fulweri samivu",
+      "propuesta": "moufle"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 138,
+      "original": "fulweri tsala",
+      "propuesta": "ukulélé"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 139,
+      "original": "fulweri shashi",
+      "propuesta": "hot-dog"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 140,
+      "original": "nkunu tutu",
+      "propuesta": "sorbet"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 141,
+      "original": "nkunu fupvi",
+      "propuesta": "nyatri"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 142,
+      "original": "nkunu samivu",
+      "propuesta": "lacrosse"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 143,
+      "original": "nkunu tsala",
+      "propuesta": "vomizi"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 144,
+      "original": "nkunu shashi",
+      "propuesta": "micro-ondes"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 145,
+      "original": "hamba tutu",
+      "propuesta": "clinique"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 146,
+      "original": "hamba fupvi",
+      "propuesta": "auberge"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 147,
+      "original": "hamba samivu",
+      "propuesta": "électroaimant"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 148,
+      "original": "hamba tsala",
+      "propuesta": "scanner"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 149,
+      "original": "hamba shashi",
+      "propuesta": "camomille"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 150,
+      "original": "ngozi tutu",
+      "propuesta": "péninsule"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 151,
+      "original": "ngozi fupvi",
+      "propuesta": "nguruwe"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 152,
+      "original": "ngozi samivu",
+      "propuesta": "dinde"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 153,
+      "original": "ngozi tsala",
+      "propuesta": "mulimizi"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 154,
+      "original": "ngozi shashi",
+      "propuesta": "zèbre"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 155,
+      "original": "ireo tutu",
+      "propuesta": "taekwondo"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 156,
+      "original": "ireo fupvi",
+      "propuesta": "avocat"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 157,
+      "original": "ireo samivu",
+      "propuesta": "emɓe"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 158,
+      "original": "ireo tsala",
+      "propuesta": "observatoire"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 159,
+      "original": "ireo shashi",
+      "propuesta": "lanterne"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 160,
+      "original": "damu tutu",
+      "propuesta": "stilo"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 161,
+      "original": "damu fupvi",
+      "propuesta": "lave-vaisselle"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 162,
+      "original": "damu samivu",
+      "propuesta": "yaourt"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 163,
+      "original": "damu tsala",
+      "propuesta": "léopard"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 164,
+      "original": "damu shashi",
+      "propuesta": "revue"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 165,
+      "original": "shiba tutu",
+      "propuesta": "lapin"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 166,
+      "original": "shiba fupvi",
+      "propuesta": "citron vert"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 167,
+      "original": "shiba samivu",
+      "propuesta": "orangeade"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 168,
+      "original": "shiba tsala",
+      "propuesta": "orage"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 169,
+      "original": "shiba shashi",
+      "propuesta": "perruche"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 170,
+      "original": "mafura tutu",
+      "propuesta": "scarabée"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 171,
+      "original": "mafura fupvi",
+      "propuesta": "juwa"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 172,
+      "original": "mafura samivu",
+      "propuesta": "poire"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 173,
+      "original": "mafura tsala",
+      "propuesta": "boussole"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 174,
+      "original": "mafura shashi",
+      "propuesta": "libellule"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 175,
+      "original": "djwai tutu",
+      "propuesta": "infirmier"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 176,
+      "original": "djwai fupvi",
+      "propuesta": "anémone"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 177,
+      "original": "djwai samivu",
+      "propuesta": "palourde"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 178,
+      "original": "djwai tsala",
+      "propuesta": "trango maji"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 179,
+      "original": "djwai shashi",
+      "propuesta": "disque dur"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 180,
+      "original": "nyonga tutu",
+      "propuesta": "supermarché"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 181,
+      "original": "nyonga fupvi",
+      "propuesta": "enregistreur"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 182,
+      "original": "nyonga samivu",
+      "propuesta": "télescope"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 183,
+      "original": "nyonga tsala",
+      "propuesta": "confiture"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 184,
+      "original": "nyonga shashi",
+      "propuesta": "valizi"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 185,
+      "original": "utsungo tutu",
+      "propuesta": "espresso"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 186,
+      "original": "utsungo fupvi",
+      "propuesta": "rollers"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 187,
+      "original": "utsungo samivu",
+      "propuesta": "colline"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 188,
+      "original": "utsungo tsala",
+      "propuesta": "ndzi"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 189,
+      "original": "utsungo shashi",
+      "propuesta": "montre connectée"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 190,
+      "original": "upvuzi tutu",
+      "propuesta": "ɓundukudju"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 191,
+      "original": "upvuzi fupvi",
+      "propuesta": "galerie"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 192,
+      "original": "upvuzi samivu",
+      "propuesta": "balandzi"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 193,
+      "original": "upvuzi tsala",
+      "propuesta": "plongée"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 194,
+      "original": "upvuzi shashi",
+      "propuesta": "satellite"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 195,
+      "original": "manyile tutu",
+      "propuesta": "mwaha mpya"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 196,
+      "original": "manyile fupvi",
+      "propuesta": "congélateur"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 197,
+      "original": "manyile samivu",
+      "propuesta": "brume"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 198,
+      "original": "manyile tsala",
+      "propuesta": "barafu"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 199,
+      "original": "manyile shashi",
+      "propuesta": "ɓahari"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 200,
+      "original": "hitswa tutu",
+      "propuesta": "comédie musicale"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 201,
+      "original": "hitswa fupvi",
+      "propuesta": "tablette"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 202,
+      "original": "hitswa samivu",
+      "propuesta": "ours brun"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 203,
+      "original": "hitswa tsala",
+      "propuesta": "risotto"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 204,
+      "original": "hitswa shashi",
+      "propuesta": "mnazi"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 205,
+      "original": "shishio tutu",
+      "propuesta": "dipe grillé"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 206,
+      "original": "shishio fupvi",
+      "propuesta": "pâtisserie"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 207,
+      "original": "shishio samivu",
+      "propuesta": "pâtissier"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 208,
+      "original": "shishio tsala",
+      "propuesta": "ours polaire"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 209,
+      "original": "shishio shashi",
+      "propuesta": "moniteur"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 210,
+      "original": "dzitso tutu",
+      "propuesta": "jean"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 211,
+      "original": "dzitso fupvi",
+      "propuesta": "zone humide"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 212,
+      "original": "dzitso samivu",
+      "propuesta": "jardin"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 213,
+      "original": "dzitso tsala",
+      "propuesta": "batata"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 214,
+      "original": "dzitso shashi",
+      "propuesta": "mɓere"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 215,
+      "original": "mbua tutu",
+      "propuesta": "curgeti"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 216,
+      "original": "mbua fupvi",
+      "propuesta": "écrivain"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 217,
+      "original": "mbua samivu",
+      "propuesta": "loup"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 218,
+      "original": "mbua tsala",
+      "propuesta": "poisson-globe"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 219,
+      "original": "mbua shashi",
+      "propuesta": "clavier"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 220,
+      "original": "hanwa tutu",
+      "propuesta": "macareux"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 221,
+      "original": "hanwa fupvi",
+      "propuesta": "sapin"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 222,
+      "original": "hanwa samivu",
+      "propuesta": "sculpteur"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 223,
+      "original": "hanwa tsala",
+      "propuesta": "explorateur"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 224,
+      "original": "hanwa shashi",
+      "propuesta": "projecteur"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 225,
+      "original": "dzinyo tutu",
+      "propuesta": "calzone"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 226,
+      "original": "dzinyo fupvi",
+      "propuesta": "nyora"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 227,
+      "original": "dzinyo samivu",
+      "propuesta": "nanasi"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 228,
+      "original": "dzinyo tsala",
+      "propuesta": "piscine"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 229,
+      "original": "dzinyo shashi",
+      "propuesta": "avenue"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 230,
+      "original": "luha tutu",
+      "propuesta": "détective"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 231,
+      "original": "luha fupvi",
+      "propuesta": "shamɓa"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 232,
+      "original": "luha samivu",
+      "propuesta": "mwanashoni"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 233,
+      "original": "luha tsala",
+      "propuesta": "portail"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 234,
+      "original": "luha shashi",
+      "propuesta": "embarcadère"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 235,
+      "original": "nkofu tutu",
+      "propuesta": "tique"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 236,
+      "original": "nkofu fupvi",
+      "propuesta": "calamar"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 237,
+      "original": "nkofu samivu",
+      "propuesta": "collier"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 238,
+      "original": "nkofu tsala",
+      "propuesta": "beurre"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 239,
+      "original": "nkofu shashi",
+      "propuesta": "tawi"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 240,
+      "original": "dondo tutu",
+      "propuesta": "tapis de souris"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 241,
+      "original": "dondo fupvi",
+      "propuesta": "pause"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 242,
+      "original": "dondo samivu",
+      "propuesta": "rapporteur"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 243,
+      "original": "dondo tsala",
+      "propuesta": "chronomètre"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 244,
+      "original": "dondo shashi",
+      "propuesta": "cafétéria"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 245,
+      "original": "mndu tutu",
+      "propuesta": "autoportrait"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 246,
+      "original": "mndu fupvi",
+      "propuesta": "empereur"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 247,
+      "original": "mndu samivu",
+      "propuesta": "ziva"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 248,
+      "original": "mndu tsala",
+      "propuesta": "acajou"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 249,
+      "original": "mndu shashi",
+      "propuesta": "extraterrestre"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 250,
+      "original": "gunguno tutu",
+      "propuesta": "tulipe"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 251,
+      "original": "gunguno fupvi",
+      "propuesta": "marqueur"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 252,
+      "original": "gunguno samivu",
+      "propuesta": "modem"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 253,
+      "original": "gunguno tsala",
+      "propuesta": "football américain"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 254,
+      "original": "gunguno shashi",
+      "propuesta": "couverture"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 255,
+      "original": "mhono tutu",
+      "propuesta": "chorizo"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 256,
+      "original": "mhono fupvi",
+      "propuesta": "thon"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 257,
+      "original": "mhono samivu",
+      "propuesta": "anchois"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 258,
+      "original": "mhono tsala",
+      "propuesta": "sufuria"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 259,
+      "original": "mhono shashi",
+      "propuesta": "germe"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 260,
+      "original": "mbiho tutu",
+      "propuesta": "fauteuil"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 261,
+      "original": "mbiho fupvi",
+      "propuesta": "casquette"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 262,
+      "original": "mbiho samivu",
+      "propuesta": "velouté"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 263,
+      "original": "mbiho tsala",
+      "propuesta": "navire"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 264,
+      "original": "mbiho shashi",
+      "propuesta": "méchant"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 265,
+      "original": "mba tutu",
+      "propuesta": "planche à voile"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 266,
+      "original": "mba fupvi",
+      "propuesta": "sashimi"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 267,
+      "original": "mba samivu",
+      "propuesta": "shitsumbi"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 268,
+      "original": "mba tsala",
+      "propuesta": "burrito"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 269,
+      "original": "mba shashi",
+      "propuesta": "gâteau"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 270,
+      "original": "trumbo tutu",
+      "propuesta": "voiture avec chauffeur"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 271,
+      "original": "trumbo fupvi",
+      "propuesta": "funiculaire"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 272,
+      "original": "trumbo samivu",
+      "propuesta": "cintre"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 273,
+      "original": "trumbo tsala",
+      "propuesta": "padel"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 274,
+      "original": "trumbo shashi",
+      "propuesta": "baromètre"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 275,
+      "original": "ntsingo tutu",
+      "propuesta": "bijou"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 276,
+      "original": "ntsingo fupvi",
+      "propuesta": "raie"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 277,
+      "original": "ntsingo samivu",
+      "propuesta": "putu la shizungu"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 278,
+      "original": "ntsingo tsala",
+      "propuesta": "ginger ale"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 279,
+      "original": "ntsingo shashi",
+      "propuesta": "œufs brouillés"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 280,
+      "original": "dingo tutu",
+      "propuesta": "vwai"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 281,
+      "original": "dingo fupvi",
+      "propuesta": "pelleteuse"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 282,
+      "original": "dingo samivu",
+      "propuesta": "fougère"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 283,
+      "original": "dingo tsala",
+      "propuesta": "métro"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 284,
+      "original": "dingo shashi",
+      "propuesta": "saxophone"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 285,
+      "original": "idari tutu",
+      "propuesta": "cerise"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 286,
+      "original": "idari fupvi",
+      "propuesta": "kondoo"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 287,
+      "original": "idari samivu",
+      "propuesta": "catamaran"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 288,
+      "original": "idari tsala",
+      "propuesta": "balcon"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 289,
+      "original": "idari shashi",
+      "propuesta": "jupe"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 290,
+      "original": "moyo tutu",
+      "propuesta": "biologiste"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 291,
+      "original": "moyo fupvi",
+      "propuesta": "mitsezo ya mezani"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 292,
+      "original": "moyo samivu",
+      "propuesta": "violoncelle"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 293,
+      "original": "moyo tsala",
+      "propuesta": "geyser"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 294,
+      "original": "moyo shashi",
+      "propuesta": "citrouille"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 295,
+      "original": "nye tutu",
+      "propuesta": "basket chaussure"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 296,
+      "original": "nye fupvi",
+      "propuesta": "aquarium"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 297,
+      "original": "nye samivu",
+      "propuesta": "chacal"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 298,
+      "original": "nye tsala",
+      "propuesta": "sandale"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "impostorSimilares",
+      "indice": 299,
+      "original": "nye shashi",
+      "propuesta": "milkshake"
     }
   ],
-  "siguiente": [
-    "non_ios",
-    "impostorSimilares",
-    0
-  ]
+  "siguiente": null
 }
 <!-- AUDIT-END -->
