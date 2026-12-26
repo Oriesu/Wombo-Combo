@@ -266,7 +266,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "preferencias": [
         [
           0,
-          59
+          119
         ]
       ]
     },
@@ -874,12 +874,96 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 59,
       "original": "O‘zbekiston terma jamoasi har gol urganda yoningdagi odam seni qattiq urishimi yoki Iniesta Niderlandiyada tug‘ilib, 2010-yilgi Jahon chempionatini Niderlandiya yutgan dunyoda yashashmi?",
       "propuesta": "O‘zbekiston terma jamoasi har gol urganda yoningdagi odam seni qattiq urishimi yoki Messi Fransiyada tug‘ilib, 2022-yilgi jahon chempionatini Fransiya yutgan dunyoda yashashmi?"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "preferencias",
+      "indice": 60,
+      "original": "Har Telegram xabaring nusxasi juftingga borishimi yoki har kuni kayfiyatingni yaxshi-yomon qilishni bitta hamster hal qilishi?",
+      "propuesta": "Yuborgan har bir Telegram xabaring nusxasi juftingga borishimi yoki har kuni yaxshi yoki yomon kun o‘tkazishingni bitta hamster hal qilishimi?"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "preferencias",
+      "indice": 62,
+      "original": "Rahbaring har hojatxonaga borganda unga suhbatdosh bo‘lib kirishmi yoki sumo jangidan keyin tagligini almashtirishmi?",
+      "propuesta": "Rahbaring har hojatxonaga borganda unga suhbatdosh bo‘lib kirishmi yoki sumo janglaridan keyin uning tagligini almashtirib ishlashmi?"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "preferencias",
+      "indice": 63,
+      "original": "Bir yil davomida oladigan har bir ovozli xabaring 10 daqiqadan uzun bo‘lishimi yoki har hafta ex’ingni yangi jufti bilan suratini ko‘rishmi?",
+      "propuesta": "Bir yil davomida oladigan har bir ovozli xabaring 10 daqiqadan uzun bo‘lishimi yoki har hafta sobiq sevgilingning yangi jufti bilan suratini ko‘rishmi?"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "preferencias",
+      "indice": 74,
+      "original": "Kichkina bolalarning hammasi senga ishora qilib, yig'lay boshlaydilarmi yoki barcha keksalar sizni qarzdor deb adashadimi?",
+      "propuesta": "Hamma kichkina bola seni ko‘rsatib yig‘lay boshlashimi yoki hamma keksa odam seni o‘zidan qarzdor odam deb o‘ylashimi?"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "preferencias",
+      "indice": 79,
+      "original": "Yangi rahbaring seni yomon ko‘radigan ex’ing bo‘lishimi yoki maktabda masxara qilgan odaming bo‘lib, u ham seni yomon ko‘rishimi?",
+      "propuesta": "Yangi rahbaring seni yomon ko‘radigan sobiq sevgiling bo‘lishimi yoki maktabda xo‘rlagan odaming bo‘lib, u ham seni yomon ko‘rishimi?"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "preferencias",
+      "indice": 85,
+      "original": "Jufting ex’ining ismini tatuirovka qilib yurib, o‘chirishni xohlamasligi yoki sen ham uning ismini tatuirovka qilishingni obsesiv talab qilishi?",
+      "propuesta": "Jufting sobiq sevgilisining ismini tatuirovka qilib yurib, o‘chirishni xohlamasligimi yoki sen uning ismini tatuirovka qilishingni tinmay talab qilishimi?"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "preferencias",
+      "indice": 87,
+      "original": "O'z soyangiz sizni kuniga uch marta o'ldirishni yoki o'zingiz moyak buralib qolishini afzal ko'rasizmi?",
+      "propuesta": "Soyang seni kuniga 3 marta o‘ldirmoqchi bo‘lishimi yoki moyaging buralib qolishimi?"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "preferencias",
+      "indice": 90,
+      "original": "Ex’ingning chaqalog‘i bo‘lib qayta tug‘ilishmi yoki dunyodagi eng baxtli it bo‘lib?",
+      "propuesta": "Sobiq sevgilingning chaqalog‘i bo‘lib qayta tug‘ilishmi yoki dunyodagi eng baxtli it bo‘lib?"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "preferencias",
+      "indice": 97,
+      "original": "Xato tufayli omma oldida «cancel» bo‘lishmi yoki endi hech qachon oral seks qilmaslikmi?",
+      "propuesta": "Yanglish ayblov tufayli omma oldida «cancel» bo‘lishmi yoki endi hech qachon oral seksdan bahramand bo‘lmaslikmi?"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "preferencias",
+      "indice": 99,
+      "original": "Omadsiz bo‘lib, hech kim bilmasligi yoki omadsiz bo‘lmasang ham hamma shunday deb o‘ylashimi?",
+      "propuesta": "Omadsizlik keltirib, hech kim bilmasligimi yoki omadsizlik keltirmasang ham hamma shunday deb o‘ylashimi?"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "preferencias",
+      "indice": 108,
+      "original": "AQSHning O‘rta G‘arbidagi Demokratlarni qo‘llaydigan bir shtatda baxtli uysiz bo‘lib yashashmi yoki Hitler bo‘lib, o‘z joniga qasd qilishidan ikki yil oldingi davrni yashashmi?",
+      "propuesta": "Katta shaharda baxtli uysiz odam bo‘lishmi yoki Hitlerning o‘limidan ikki yil oldingi holatida bo‘lishmi?"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "preferencias",
+      "indice": 117,
+      "original": "Penis rasmini tatuirovka qildirishmi yoki ex’ing ismini?",
+      "propuesta": "Penis rasmini tatuirovka qildirishmi yoki sobiq sevgilingning ismini?"
     }
   ],
   "siguiente": [
     "ios",
     "preferencias",
-    60
+    120
   ]
 }
 <!-- AUDIT-END -->
