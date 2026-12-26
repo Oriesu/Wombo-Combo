@@ -264,6 +264,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           133
         ]
+      ],
+      "preferencias": [
+        [
+          0,
+          74
+        ]
       ]
     },
     "non_ios": {}
@@ -1199,12 +1205,222 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 133,
       "original": "Ta ló ṣeé ṣe jù láti padà sí ọ̀dọ̀ ẹni tí o ti yapa pẹ̀lú?",
       "propuesta": "Ta ló ṣeé ṣe jù láti padà sí ọ̀dọ̀ ex rẹ̀?"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "preferencias",
+      "indice": 0,
+      "original": "Ṣé o fẹ́ máa wẹ̀ pẹ̀lú omi tútù fún ìgbà òtútù mẹ́ta tàbí kí àwọn ènìyàn mẹ́ta tó ń bọ̀ tí o fẹ́ràn kọ ọ?",
+      "propuesta": "Ṣé o fẹ́ máa wẹ̀ pẹ̀lú omi tútù fún àsìkò harmattan mẹ́ta tàbí kí àwọn ènìyàn mẹ́ta tó tẹ̀lé tí o bá nífẹ̀ẹ́ sí kọ̀ ọ́?"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "preferencias",
+      "indice": 2,
+      "original": "Ṣé o fẹ́ mu ìwọ̀n kékeré ohun mímu láti inú ihò ikùn tó ní irun tàbí fẹnuko ẹni tí kò ní eyín rárá pẹ̀lú ahọ́n?",
+      "propuesta": "Ṣé o fẹ́ mu shot kan láti inú ihò ìdodo tó ní irun tàbí fẹnuko ẹni tí kò ní eyín rárá pẹ̀lú ahọ́n?"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "preferencias",
+      "indice": 3,
+      "original": "Ṣé o fẹ́ máa yí abo/akọ padà ní gbogbo ìgbà tí o bá sún tàbí kí o má lè yà ọmọ kékeré sí cupcake?",
+      "propuesta": "Ṣé o fẹ́ máa yí láti akọ sí abo tàbí láti abo sí akọ ní gbogbo ìgbà tí o bá sín, tàbí kí o má lè yà ọmọ kékeré sí cupcake?"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "preferencias",
+      "indice": 5,
+      "original": "Ṣé o fẹ́ jẹ ẹ̀kọ fún ọdún kan tàbí kí ika ẹsẹ̀ kékeré rẹ máa kọlu ohun-ọṣọ́ ilé lójoojúmọ́ fún oṣù mẹ́ta?",
+      "propuesta": "Ṣé o fẹ́ jẹ ẹ̀kọ fún ọdún kan tàbí kí ìka ẹsẹ̀ rẹ tó kéré jù máa kọlu ohun-ọṣọ́ ilé lójoojúmọ́ fún oṣù mẹ́ta?"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "preferencias",
+      "indice": 8,
+      "original": "Ṣé o fẹ́ gbé pẹ̀lú ẹni tí kò dá orin búburú dúró tàbí pẹ̀lú ẹni tó fẹ́ràn sísè ṣùgbọ́n tó burú ní sísè?",
+      "propuesta": "Ṣé o fẹ́ gbé pẹ̀lú ẹni tí kò dá orin tí kò dún mọ́ etí dúró tàbí pẹ̀lú ẹni tó fẹ́ràn sísè ṣùgbọ́n tí kò mọ̀ ọ́n ṣe?"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "preferencias",
+      "indice": 9,
+      "original": "Ṣé o fẹ́ máa dé òpin ìgbádùn ní gbogbo ìgbà tí ẹnikan bá bi 'Níbo lo ń lọ?' tàbí kí o máa gbé èébì sí ara rẹ ní gbogbo ìgbà tí orin Shakira bá dun?",
+      "propuesta": "Ṣé o fẹ́ máa dé òpin ìgbádùn ní gbogbo ìgbà tí ẹnikan bá bi ọ pé ‘Níbo lo ń lọ?’ tàbí kí o máa bì sí ara rẹ ní gbogbo ìgbà tí orin Shakira bá dún?"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "preferencias",
+      "indice": 11,
+      "original": "Ṣé o fẹ́ fi àmì ìfẹ́ sí fọ́tò àtijọ́ ẹni tí o ti yapa pẹ̀lú láìmọ̀ọ́mọ̀ tàbí fi fọ́tò ìhòòhò rẹ ránṣẹ́ sí ẹgbẹ́ WhatsApp iṣẹ́ láìmọ̀ọ́mọ̀?",
+      "propuesta": "Ṣé o fẹ́ ṣe like sí fọ́tò àtijọ́ ex rẹ láìmọ̀ọ́mọ̀ tàbí fi nude rẹ ránṣẹ́ sí group WhatsApp iṣẹ́ láìmọ̀ọ́mọ̀?"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "preferencias",
+      "indice": 18,
+      "original": "Ṣé o fẹ́ pàdánù ìgbá bọ́ọ̀lù ìjìyà ìkẹyìn nínú ìdíje ìkẹyìn World Cup tàbí ṣiṣẹ́ ní sisọ fún àwọn ọmọ kékeré pé Santa Claus tàbí ẹ̀dá ìtàn tí wọ́n fẹ́ràn kò sí gidi?",
+      "propuesta": "Ṣé o fẹ́ pàdánù penalty tó kẹ́yìn nínú final World Cup tàbí ṣiṣẹ́ ní sísọ fún àwọn ọmọ kékeré pé Santa Claus kò sí gidi?"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "preferencias",
+      "indice": 20,
+      "original": "Ṣé o fẹ́ gba $50,000 tàbí kí ọ̀rẹ́ rẹ tímọ́tímọ́ gba $1,000,000?",
+      "propuesta": "Ṣé o fẹ́ gba ₦26 mílíọ̀nù (16,5 mílíọ̀nù FCFA) tàbí kí ọ̀rẹ́ rẹ tímọ́tímọ́ gba ₦520 mílíọ̀nù (330 mílíọ̀nù FCFA)?"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "preferencias",
+      "indice": 24,
+      "original": "Ṣé o fẹ́ tún gbogbo ìdánwò ilé ẹ̀kọ́ gíga rẹ ṣe tàbí tún ìdènà ilé àjàkálẹ̀-àrùn bẹ̀rẹ̀ láti ọjọ́ kìíní?",
+      "propuesta": "Ṣé o fẹ́ tún gbogbo ìdánwò secondary school rẹ ṣe tàbí tún ìdènà ilé àjàkálẹ̀-àrùn bẹ̀rẹ̀ láti ọjọ́ kìíní?"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "preferencias",
+      "indice": 27,
+      "original": "Ṣé o fẹ́ kí orúkọ rẹ jẹ Adolf Hitler tàbí kí ojú àti ìrùngbọ̀n rẹ dàbí tirẹ?",
+      "propuesta": "Ṣé o fẹ́ kí orúkọ rẹ jẹ́ Adolf Hitler tàbí kí ojú rẹ, títí kan irùngbọ̀n abẹ́ imú rẹ, dàbí tirẹ̀?"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "preferencias",
+      "indice": 32,
+      "original": "Ṣé o fẹ́ pa panda tó kẹ́yìn láìsí ẹni tó mọ̀ tàbí kí olórí iṣẹ́ rẹ máa dójú tì ọ níwájú àwọn ẹlẹgbẹ́ rẹ lójoojúmọ́?",
+      "propuesta": "Ṣé o fẹ́ pa àwọn panda tó kẹ́yìn láìsí ẹni tó mọ̀ tàbí kí olórí iṣẹ́ rẹ máa dójú tì ọ́ níwájú àwọn ẹlẹgbẹ́ rẹ lójoojúmọ́?"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "preferencias",
+      "indice": 39,
+      "original": "Ṣé o fẹ́ bí sí ilé olówó kí o pàdánù gbogbo rẹ ní 50, tàbí bí sí ilé talakà kí o borí lótìrì ní 50?",
+      "propuesta": "Ṣé o fẹ́ kí wọ́n bí ọ sí ilé olówó kí o pàdánù gbogbo nǹkan ní ẹni ọdún 50, tàbí kí wọ́n bí ọ sí ilé talakà kí o borí lótìrì ní ẹni ọdún 50?"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "preferencias",
+      "indice": 46,
+      "original": "Ṣé o fẹ́ má tún ṣubú sínú ìfẹ́ láé tàbí pàdánù ìtọ́wo?",
+      "propuesta": "Ṣé o fẹ́ má tún nífẹ̀ẹ́ ẹnikan láé tàbí pàdánù agbára láti mọ adùn oúnjẹ?"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "preferencias",
+      "indice": 47,
+      "original": "Ṣé o fẹ́ má ní ìsinmi mọ́ láé tàbí gbọ́ àsọyé olóṣèlú gígùn wákàtí kan ní gbogbo òwúrọ̀?",
+      "propuesta": "Ṣé o fẹ́ má ní ìsinmi mọ́ láé tàbí gbọ́ àsọyé Fidel Castro tó gùn wákàtí kan ní gbogbo òwúrọ̀?"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "preferencias",
+      "indice": 52,
+      "original": "Ṣé o fẹ́ tẹ abẹ́rẹ́ lórí òkìtì crack tàbí lo ọ̀sẹ̀ kan nínú ilé tí a kọ̀ sílẹ̀ tí àwọn ènìyàn gba?",
+      "propuesta": "Ṣé o fẹ́ tẹ sirinji lórí òkìtì crack tàbí lo ọ̀sẹ̀ kan nínú ilé tí a kọ̀ sílẹ̀ tí àwọn ènìyàn ti gba láìní àṣẹ?"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "preferencias",
+      "indice": 53,
+      "original": "Ṣe iwọ yoo kuku sun fun wakati mẹjọ ni iṣẹju mẹwa, ṣugbọn ji dide ni ariwo “Mo jẹ toaster!” ti kii ṣe iduro fun ọgbọn iṣẹju to nbọ, tabi ko nilo lati sun, ṣugbọn nini lati dubulẹ sibẹ bi mannequin fun wakati meji ni gbogbo ọjọ?",
+      "propuesta": "Ṣé o fẹ́ lè sun oorun wákàtí mẹ́jọ láàárín ìṣẹ́jú mẹ́wàá, ṣùgbọ́n kí o máa jí tí o ń kígbe ‘Toaster ni mí!’ fún ìṣẹ́jú ọgbọ̀n míì, tàbí kí o má nílò oorun mọ́ láé, ṣùgbọ́n kí o dúró láìyí ara bí mannequin fún wákàtí méjì lójoojúmọ́?"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "preferencias",
+      "indice": 54,
+      "original": "Ni anfani lati di alaihan nigbakugba ti o ba fẹ, ṣugbọn awọn aṣọ rẹ ṣi han, tabi ni anfani lati rin nipasẹ awọn odi, ṣugbọn dun itaniji nigbati o ṣe bẹ?",
+      "propuesta": "Ṣé o fẹ́ lè di aláìrí nígbàkigbà tí o bá fẹ́, ṣùgbọ́n kí aṣọ rẹ ṣì hàn, tàbí kí o lè rìn gba ògiri kọjá, ṣùgbọ́n kí alarm máa dún ní gbogbo ìgbà tí o bá ṣe bẹ́ẹ̀?"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "preferencias",
+      "indice": 55,
+      "original": "Ni anfani lati pada si akoko iṣẹju marun lẹẹkan lojoojumọ, ṣugbọn nini adie kan lepa ọ fun awọn wakati 24 to nbọ, tabi ni anfani lati da akoko iṣẹju iṣẹju marun lojumọ, ṣugbọn ti o jẹ ki irun patapata ni igboro ṣe bẹ?",
+      "propuesta": "Ṣé o fẹ́ lè dá àkókò padà sẹ́yìn ní ìṣẹ́jú márùn-ún lẹ́ẹ̀kan lójoojúmọ́, ṣùgbọ́n kí adìẹ máa lé ọ ká fún wákàtí 24 lẹ́yìn náà, tàbí kí o lè dá àkókò dúró fún ìṣẹ́jú márùn-ún lójoojúmọ́, ṣùgbọ́n kí gbogbo irun ara rẹ já bọ́ ní gbogbo ìgbà tí o bá ṣe bẹ́ẹ̀?"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "preferencias",
+      "indice": 56,
+      "original": "Ni anfani lati fo, ṣugbọn nikan ni iyara eniyan ti nrin, tabi ni anfani lati teleport, ṣugbọn nigbagbogbo han laísì bi adie?",
+      "propuesta": "Ṣé o fẹ́ lè fò, ṣùgbọ́n kí o máa fò ní ìyára ẹni tó ń rìn nìkan, tàbí kí o lè farahàn ní ibikíbi lójijì, ṣùgbọ́n kí o máa wọ aṣọ adìẹ ní gbogbo ìgbà?"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "preferencias",
+      "indice": 57,
+      "original": "Wipe ni gbogbo igba ti o ba wọ yara kan Sakosi orin ìtàgé tabi pe ni gbogbo igba ti o ba fi gbogbo eniyan bayi applauds pẹlu iderun?",
+      "propuesta": "Ṣé o fẹ́ kí orin circus máa dún ní gbogbo ìgbà tí o bá wọ yàrá kan, tàbí kí gbogbo ẹni tó wà níbẹ̀ máa pàtẹ́wọ́ nítorí inú wọn dùn pé o ti jáde?"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "preferencias",
+      "indice": 58,
+      "original": "Wipe ni gbogbo igba ti o ba sin sokoto rẹ ṣubu si isalẹ tabi pe ni gbogbo igba ti o yan o pariwo bi ewurẹ?",
+      "propuesta": "Ṣé o fẹ́ kí ṣòkòtò rẹ máa já bọ́ ní gbogbo ìgbà tí o bá sín, tàbí kí o máa kígbe bí ewúrẹ́ ní gbogbo ìgbà tí o bá ya ẹnu?"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "preferencias",
+      "indice": 61,
+      "original": "Ṣé o fẹ́ kí àjèjì máa fa ọ sínú ìjó ẹgbẹ́ ní gbogbo ìgbà tí o bá jáde, tàbí kí orin kan tó ń bíni nínú máa jí ọ lójoojúmọ́?",
+      "propuesta": "Ṣé o fẹ́ kí àjèjì máa fà ọ́ sínú ìlà ìjó conga ní gbogbo ìgbà tí o bá jáde, tàbí kí orin ‘YMCA’ máa jí ọ lójoojúmọ́?"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "preferencias",
+      "indice": 63,
+      "original": "Fún ọdún kan, ṣé o fẹ́ kí gbogbo ìfiranṣẹ́ ohùn tí o gba gùn ju ìṣẹ́jú mẹ́wàá lọ, tàbí kí o rí fọ́tò ẹni tí o ti yapa pẹ̀lú àti olólùfẹ́ tuntun rẹ lọ́sẹ̀ kọ̀ọ̀kan?",
+      "propuesta": "Fún ọdún kan, ṣé o fẹ́ kí gbogbo ìfiranṣẹ́ ohùn tí o gba gùn ju ìṣẹ́jú mẹ́wàá lọ, tàbí kí o rí fọ́tò ex rẹ àti olólùfẹ́ tuntun rẹ̀ lọ́sẹ̀ kọ̀ọ̀kan?"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "preferencias",
+      "indice": 65,
+      "original": "Ṣé o fẹ́ kí ikanni ìtajà nìkan ni eré ìdárayá tó wà lágbàáyé, tàbí kí orin heavy metal máa dun gan-an ní gbogbo ibi gbangba?",
+      "propuesta": "Ṣé o fẹ́ kí ikanni ìtajà lórí tẹlifíṣọ̀n nìkan ni ohun ìdárayá tó wà lágbàáyé, tàbí kí orin heavy metal máa dún sókè gan-an ní gbogbo ibi gbangba?"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "preferencias",
+      "indice": 68,
+      "original": "Ṣé o fẹ́ kí ilé ọnọ̀ olókìkí kan ṣe àfihàn gbogbo ìtàn ìfẹ́ rẹ tàbí sun nínú ọkọ̀ ìdọ̀tí fún oṣù kan?",
+      "propuesta": "Ṣé o fẹ́ kí ilé ọnọ̀ olókìkí kan ní orílẹ̀-èdè rẹ ṣe àfihàn gbogbo ìtàn ìfẹ́ rẹ tàbí sun nínú ọkọ̀ ìdọ̀tí fún oṣù kan?"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "preferencias",
+      "indice": 69,
+      "original": "Ṣé o fẹ́ máa yan ìlà tó lọra jù nígbà gbogbo tàbí kí ilé ìgbọ̀nsẹ̀ máa kún ní gbogbo ìgbà tí o bá nílò rẹ?",
+      "propuesta": "Ṣé o fẹ́ máa yan ìlà tó lọra jù nígbà gbogbo tàbí kí ẹnikan máa wà nínú ilé ìgbọ̀nsẹ̀ ní gbogbo ìgbà tí o bá nílò rẹ̀?"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "preferencias",
+      "indice": 70,
+      "original": "Ṣé o fẹ́ mu omi nìkan tàbí kí gbogbo ohun mímu ní ẹyọ omi tọ̀ kan nínú?",
+      "propuesta": "Ṣé o fẹ́ mu omi nìkan tàbí kí gbogbo ohun mímu rẹ ní ìsẹ̀ omi ìtọ̀ kan nínú?"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "preferencias",
+      "indice": 71,
+      "original": "Ṣé o fẹ́ kí yányàn kọlu ọ tí fóòmù adágún nìkan ni o ní láti dáàbò bo ara rẹ, tàbí kí òfàfà kọlu ọ tí bálúù omi nìkan ni o ní?",
+      "propuesta": "Ṣé o fẹ́ kí yányàn kọlu ọ tí ọ̀pá foomu ìwẹ̀ nìkan ni o ní láti dáàbò bo ara rẹ, tàbí kí béárì kọlu ọ tí bálúù omi nìkan ni o ní?"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "preferencias",
+      "indice": 74,
+      "original": "Pe gbogbo awọn ọmọ kekere n tọka si ọ ki wọn bẹrẹ si sọkun tabi pe gbogbo awọn agbalagba ṣe aṣiṣe rẹ fun ẹnikan ti o jẹ wọn ni owo?",
+      "propuesta": "Ṣé o fẹ́ kí gbogbo àwọn ọmọ kékeré máa tọ́ka sí ọ́ kí wọ́n sì bẹ̀rẹ̀ sí í sunkún, tàbí kí gbogbo àwọn àgbàlagbà máa rò pé ìwọ ni ẹni tó jẹ wọ́n ní gbèsè?"
     }
   ],
   "siguiente": [
     "ios",
     "preferencias",
-    0
+    75
   ]
 }
 <!-- AUDIT-END -->
