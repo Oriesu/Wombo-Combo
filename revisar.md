@@ -318,6 +318,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           32
         ]
+      ],
+      "frikiQuestions": [
+        [
+          0,
+          22
+        ]
       ]
     }
   },
@@ -18388,11 +18394,172 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 32,
       "original": "Mara mbili ho partie, we ushinda kumfanya joueur mwingine afanye défi badala yaho. Mara moja we lazima ufanye défi badala ya joueur mwingine. Partie ikimaliza we hujafanya iyo, wao washinda kulipa kisasi",
       "propuesta": "Mara mbili ho mtezo, we ushinda kumfanya mchezi mwingine afanye tereo kwa niaba yaho. Mara moja lazima ufanye tereo la mchezi mwingine. Eka mtezo umalize na we bado hujafanya tereo hilo la lazima, wachezi wengine washinda kulipa kisasi kwaho."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "frikiQuestions",
+      "indice": 0,
+      "original": "Haina mndru ha tour ambe madzina ya anime",
+      "propuesta": "Haina mndru ha zamu ambe madzina ya anime"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "frikiQuestions",
+      "indice": 1,
+      "original": "Haina mndru ha tour ambe capitales za Europe",
+      "propuesta": "Haina mndru ha zamu ambe midji mikuu ya Europa"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "frikiQuestions",
+      "indice": 2,
+      "original": "Haina mndru ha tour ambe plats comoriens",
+      "propuesta": "Haina mndru ha zamu ambe zahula za asili za Komori"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "frikiQuestions",
+      "indice": 3,
+      "original": "Haina mndru ha tour ambe madzina ya dictateurs",
+      "propuesta": "Haina mndru ha zamu ambe madzina ya madikteta"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "frikiQuestions",
+      "indice": 4,
+      "original": "Haina mndru ha tour ambe effets za nolowa au gueule de bois",
+      "propuesta": "Haina mndru ha zamu ambe madhara ya ulewa au hungwa he pombe"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "frikiQuestions",
+      "indice": 5,
+      "original": "Haina mndru ha tour ambe slogans publicitaires",
+      "propuesta": "Haina mndru ha zamu ambe misemo ya matangazo"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "frikiQuestions",
+      "indice": 6,
+      "original": "Haina mndru ha tour ambe aina ya ndege",
+      "propuesta": "Haina mndru ha zamu ambe aina za nyunyi"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "frikiQuestions",
+      "indice": 7,
+      "original": "Haina mndru ha tour ambe excuses ili annuler sortie",
+      "propuesta": "Haina mndru ha zamu ambe sababu za uacha urende ntsini"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "frikiQuestions",
+      "indice": 8,
+      "original": "Haina mndru ha tour ambe phrases célèbres za Sisbro",
+      "propuesta": "Haina mndru ha zamu ambe maneno maarufu ya Sisbro"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "frikiQuestions",
+      "indice": 9,
+      "original": "Haina mndru ha tour ambe footballeurs comorien",
+      "propuesta": "Haina mndru ha zamu ambe madzina ya wachezaji wa foot wa Komori"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "frikiQuestions",
+      "indice": 10,
+      "original": "Haina mndru ha tour ambe instruments de musique",
+      "propuesta": "Haina mndru ha zamu ambe zintru za ura muziki"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "frikiQuestions",
+      "indice": 11,
+      "original": "Haina mndru ha tour ambe jeux de société",
+      "propuesta": "Haina mndru ha zamu ambe mitsezo ya mezani"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "frikiQuestions",
+      "indice": 12,
+      "original": "Haina mndru ha tour ambe marques d’alcool",
+      "propuesta": "Haina mndru ha zamu ambe madzina ya pombe (marques)"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "frikiQuestions",
+      "indice": 13,
+      "original": "Haina mndru ha tour ambe des shintru za wo ushinda rumia ho kitanda",
+      "propuesta": "Haina mndru ha zamu ambe zintru za urumia ho shitanda"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "frikiQuestions",
+      "indice": 14,
+      "original": "Haina mndru ha tour ambe ntsi za Amérique tsi Sud",
+      "propuesta": "Haina mndru ha zamu ambe ntsi za Amerika ya Kusini"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "frikiQuestions",
+      "indice": 15,
+      "original": "Haina mndru ha tour ambe ntsi zo ho ordre alphabétique",
+      "propuesta": "Haina mndru ha zamu ambe ntsi ha mpango wa herufi za alfabeti"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "frikiQuestions",
+      "indice": 16,
+      "original": "Haina mndru ha tour ambe personnages za Simpsons",
+      "propuesta": "Haina mndru ha zamu ambe madzina ya wahusika wa The Simpsons"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "frikiQuestions",
+      "indice": 17,
+      "original": "Haina mndru ha tour ambe hula za Asi",
+      "propuesta": "Haina mndru ha zamu ambe zahula za asili za Asia"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "frikiQuestions",
+      "indice": 18,
+      "original": "Haina mndru ha tour ambe positions za Kamasutra",
+      "propuesta": "Haina mndru ha zamu ambe mikao ya Kamasutra"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "frikiQuestions",
+      "indice": 19,
+      "original": "Haina mndru ha tour ambe sagas de jeux vidéo",
+      "propuesta": "Haina mndru ha zamu ambe sagas za jeux vidéo"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "frikiQuestions",
+      "indice": 20,
+      "original": "Haina mndru ha tour ambe wengine manière de parler za ‘nwa’. expressions pvaho ndjema na",
+      "propuesta": "Haina mndru ha zamu ambe maneno mengine ya uamba «unwa» (misemo nayo)"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "frikiQuestions",
+      "indice": 21,
+      "original": "Haina mndru ha tour ambe super-héros",
+      "propuesta": "Haina mndru ha zamu ambe super-héros"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "frikiQuestions",
+      "indice": 22,
+      "original": "Haina mndru ha tour ambe méchants de films",
+      "propuesta": "Haina mndru ha zamu ambe watu wabaya wa filamu"
     }
   ],
   "siguiente": [
     "non_ios",
-    "frikiQuestions",
+    "challenges123",
     0
   ]
 }
