@@ -1,3 +1,6 @@
+import 'dart:convert';
+import 'dart:io';
+
 import 'package:flutter_test/flutter_test.dart';
 
 import 'package:wombo_combo_test_target/data/game_data.dart';
@@ -94,6 +97,24 @@ void main() {
       final game = GameData.catalogForLocale(locale, catalogs);
       expect(ui.languageCode, game?.split('_').first, reason: tag);
     }
+  });
+
+  test('reviewed minority and diaspora locale routes resolve through the application', () async {
+    final catalogs = await GameData.availableCatalogs();
+    final review = jsonDecode(File('../../scripts/localization/locale_route_review.json').readAsStringSync()) as Map<String, dynamic>;
+    final rows = [...review['cases'] as List, review['extra_explicit_user_example']];
+    expect(rows.length, 347);
+    for (final raw in rows) {
+      final row = raw as Map<String, dynamic>;
+      final tag = row['locale'] as String;
+      final locale = SystemLocaleResolver.localeFromTag(tag);
+      final ui = SystemLocaleResolver.resolve([locale], AppLocalizations.supportedLocales);
+      expect(ui, SystemLocaleResolver.localeFromTag(row['arb'] as String), reason: tag);
+      expect(GameData.catalogForLocale(locale, catalogs), row['json'], reason: tag);
+    }
+    final eligible = eligibleLocaleSignatures(catalogs);
+    expect(eligible['it_CA'], eligible['it']);
+    expect(eligible['gag_MD'], eligible['ru_MD']);
   });
 
   test('Tharu, Serbian and Manipuri variants have distinct menu selections', () async {

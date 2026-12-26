@@ -1,0 +1,3599 @@
+{
+  "scope": "346 detected locale tags without a dedicated interface ARB that previously used a different interface language from a game catalog with an ARB",
+  "cases": [
+    {
+      "locale": "ady_RU",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "ru_POSTSOVIET",
+      "json": "ru_POSTSOVIET",
+      "arb": "ru",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "ady_TR",
+      "case": "diaspora_without_catalog",
+      "status": "fallback_local",
+      "previous_ui_language": "en",
+      "previous_json": "tr",
+      "json": "tr",
+      "arb": "tr",
+      "note": "No distinct generic game catalog for this diaspora language; retain the host common-language game and align interface."
+    },
+    {
+      "locale": "aeb_TN",
+      "case": "common_language_variety",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "ar_MAGHREB",
+      "json": "ar_MAGHREB",
+      "arb": "ar",
+      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block."
+    },
+    {
+      "locale": "alt_RU",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "ru_POSTSOVIET",
+      "json": "ru_POSTSOVIET",
+      "arb": "ru",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "an_ES",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "es_ES",
+      "json": "es_ES",
+      "arb": "es_ES",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "aoz_ID",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "id",
+      "json": "id",
+      "arb": "id",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "apc_IL",
+      "case": "common_language_variety",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "ar_MASHREQ",
+      "json": "ar_MASHREQ",
+      "arb": "ar",
+      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block."
+    },
+    {
+      "locale": "apc_JO",
+      "case": "common_language_variety",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "ar_MASHREQ",
+      "json": "ar_MASHREQ",
+      "arb": "ar",
+      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block."
+    },
+    {
+      "locale": "apc_LB",
+      "case": "common_language_variety",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "ar_MASHREQ",
+      "json": "ar_MASHREQ",
+      "arb": "ar",
+      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block."
+    },
+    {
+      "locale": "apc_PS",
+      "case": "common_language_variety",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "ar_MASHREQ",
+      "json": "ar_MASHREQ",
+      "arb": "ar",
+      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block."
+    },
+    {
+      "locale": "apc_SY",
+      "case": "common_language_variety",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "ar_MASHREQ",
+      "json": "ar_MASHREQ",
+      "arb": "ar",
+      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block."
+    },
+    {
+      "locale": "apc_TR",
+      "case": "common_language_variety",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "ar_MASHREQ",
+      "json": "ar_MASHREQ",
+      "arb": "ar",
+      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block."
+    },
+    {
+      "locale": "apd_SD",
+      "case": "common_language_variety",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "ar_NILE",
+      "json": "ar_NILE",
+      "arb": "ar",
+      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block."
+    },
+    {
+      "locale": "arn_CL",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "es_CL",
+      "json": "es_CL",
+      "arb": "es_CL",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "aro_BO",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "es_ANDINO",
+      "json": "es_ANDINO",
+      "arb": "es",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "arq_DZ",
+      "case": "common_language_variety",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "ar_MAGHREB",
+      "json": "ar_MAGHREB",
+      "arb": "ar",
+      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block."
+    },
+    {
+      "locale": "ars_SA",
+      "case": "common_language_variety",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "ar_PENINSULA",
+      "json": "ar_PENINSULA",
+      "arb": "ar",
+      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block."
+    },
+    {
+      "locale": "ary_MA",
+      "case": "common_language_variety",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "ar_MAGHREB",
+      "json": "ar_MAGHREB",
+      "arb": "ar",
+      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block."
+    },
+    {
+      "locale": "arz_EG",
+      "case": "common_language_variety",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "ar_NILE",
+      "json": "ar_NILE",
+      "arb": "ar",
+      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block."
+    },
+    {
+      "locale": "ast_ES",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "es_ES",
+      "json": "es_ES",
+      "arb": "es_ES",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "av_RU",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "ru_POSTSOVIET",
+      "json": "ru_POSTSOVIET",
+      "arb": "ru",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "ay_BO",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "es_ANDINO",
+      "json": "es_ANDINO",
+      "arb": "es",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "ay_PE",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "es_ANDINO",
+      "json": "es_ANDINO",
+      "arb": "es",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "ban_Bali_ID",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "id",
+      "json": "id",
+      "arb": "id",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "ban_ID",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "id",
+      "json": "id",
+      "arb": "id",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "bap_NP",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "ne",
+      "json": "ne",
+      "arb": "ne",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "bar_AT",
+      "case": "common_language_variety",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "de",
+      "json": "de",
+      "arb": "de",
+      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block."
+    },
+    {
+      "locale": "bar_DE",
+      "case": "common_language_variety",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "de",
+      "json": "de",
+      "arb": "de",
+      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block."
+    },
+    {
+      "locale": "bbc_ID",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "id",
+      "json": "id",
+      "arb": "id",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "bci_CI",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "fr_WEST_AFRICA",
+      "json": "fr_WEST_AFRICA",
+      "arb": "fr",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "bej_SD",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "ar_NILE",
+      "json": "ar_NILE",
+      "arb": "ar",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "bew_ID",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "id",
+      "json": "id",
+      "arb": "id",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "bft_PK",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "ur",
+      "json": "ur",
+      "arb": "ur",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "bfy_IN",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "hi",
+      "json": "hi",
+      "arb": "hi",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "bfy_NP",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "ne",
+      "json": "ne",
+      "arb": "ne",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "bgc_IN",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "hi",
+      "json": "hi",
+      "arb": "hi",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "bgx_TR",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "tr",
+      "json": "tr",
+      "arb": "tr",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "bhb_IN",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "hi",
+      "json": "hi",
+      "arb": "hi",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "bhi_IN",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "hi",
+      "json": "hi",
+      "arb": "hi",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "bik_PH",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "fil",
+      "json": "fil",
+      "arb": "fil",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "bjj_IN",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "hi",
+      "json": "hi",
+      "arb": "hi",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "bjn_ID",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "id",
+      "json": "id",
+      "arb": "id",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "bjn_MY",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "ms_MY_SG_BN",
+      "json": "ms_MY_SG_BN",
+      "arb": "ms",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "bku_PH",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "fil",
+      "json": "fil",
+      "arb": "fil",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "blo_BJ",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "fr_WEST_AFRICA",
+      "json": "fr_WEST_AFRICA",
+      "arb": "fr",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "blo_TG",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "fr_WEST_AFRICA",
+      "json": "fr_WEST_AFRICA",
+      "arb": "fr",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "blt_VN",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "vi",
+      "json": "vi",
+      "arb": "vi",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "bpy_IN",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "bn",
+      "json": "bn",
+      "arb": "bn",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "bqi_IR",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "fa_IR",
+      "json": "fa_IR",
+      "arb": "fa",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "bqv_CI",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "fr_WEST_AFRICA",
+      "json": "fr_WEST_AFRICA",
+      "arb": "fr",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "br_FR",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "fr_EUROPE",
+      "json": "fr_EUROPE",
+      "arb": "fr",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "bra_IN",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "hi",
+      "json": "hi",
+      "arb": "hi",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "brh_PK",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "ur",
+      "json": "ur",
+      "arb": "ur",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "bto_PH",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "fil",
+      "json": "fil",
+      "arb": "fil",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "btv_PK",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "ur",
+      "json": "ur",
+      "arb": "ur",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "bua_RU",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "ru_POSTSOVIET",
+      "json": "ru_POSTSOVIET",
+      "arb": "ru",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "buc_YT",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "fr_KM_YT",
+      "json": "fr_KM_YT",
+      "arb": "fr",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "bug_ID",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "id",
+      "json": "id",
+      "arb": "id",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "bug_MY",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "ms_MY_SG_BN",
+      "json": "ms_MY_SG_BN",
+      "arb": "ms",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "bvb_GQ",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "es_GQ",
+      "json": "es_GQ",
+      "arb": "es_ES",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "ccp_BD",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "bn",
+      "json": "bn",
+      "arb": "bn",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "ccp_IN",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "bn",
+      "json": "bn",
+      "arb": "bn",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "ccr_SV",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "es_CENTROAMERICA",
+      "json": "es_CENTROAMERICA",
+      "arb": "es_MX",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "ce_RU",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "ru_POSTSOVIET",
+      "json": "ru_POSTSOVIET",
+      "arb": "ru",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "ceb_PH",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "fil",
+      "json": "fil",
+      "arb": "fil",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "chm_RU",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "ru_POSTSOVIET",
+      "json": "ru_POSTSOVIET",
+      "arb": "ru",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "cja_KH",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "km",
+      "json": "km",
+      "arb": "km",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "cjm_VN",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "vi",
+      "json": "vi",
+      "arb": "vi",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "co_FR",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "fr_EUROPE",
+      "json": "fr_EUROPE",
+      "arb": "fr",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "cop_EG",
+      "case": "outside_literal_cases",
+      "status": "fallback_local",
+      "previous_ui_language": "en",
+      "previous_json": "ar_NILE",
+      "json": "ar_NILE",
+      "arb": "ar",
+      "note": "Classical/liturgical Coptic, not a current community vernacular for gameplay; Egyptian Arabic common. Existing game retained temporarily."
+    },
+    {
+      "locale": "cps_PH",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "fil",
+      "json": "fil",
+      "arb": "fil",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "crh_UA",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "uk",
+      "json": "uk",
+      "arb": "uk",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "crs_SC",
+      "case": "outside_literal_cases",
+      "status": "decision_required",
+      "previous_ui_language": "en",
+      "previous_json": "fr_MU_RE_SC",
+      "json": "fr_MU_RE_SC",
+      "arb": "fr",
+      "note": "Seychellois Creole is the main vernacular; no own game block. English is more widely used as second language than French, but existing fr_MU_RE_SC specifically covers Seychelles. Existing game retained temporarily."
+    },
+    {
+      "locale": "csb_PL",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "pl",
+      "json": "pl",
+      "arb": "pl",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "cu_RU",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "ru_POSTSOVIET",
+      "json": "ru_POSTSOVIET",
+      "arb": "ru",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "dar_RU",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "ru_POSTSOVIET",
+      "json": "ru_POSTSOVIET",
+      "arb": "ru",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "dnj_CI",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "fr_WEST_AFRICA",
+      "json": "fr_WEST_AFRICA",
+      "arb": "fr",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "dtp_MY",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "ms_MY_SG_BN",
+      "json": "ms_MY_SG_BN",
+      "arb": "ms",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "dty_NP",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "ne",
+      "json": "ne",
+      "arb": "ne",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "egl_IT",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "it",
+      "json": "it",
+      "arb": "it",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "ext_ES",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "es_ES",
+      "json": "es_ES",
+      "arb": "es_ES",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "fan_GQ",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "es_GQ",
+      "json": "es_GQ",
+      "arb": "es_ES",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "fbl_PH",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "fil",
+      "json": "fil",
+      "arb": "fil",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "fia_SD",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "ar_NILE",
+      "json": "ar_NILE",
+      "arb": "ar",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "fit_SE",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "fi",
+      "json": "sv",
+      "arb": "sv",
+      "note": "Meänkieli is a recognized minority language of Sweden; use the common Swedish block rather than Finnish."
+    },
+    {
+      "locale": "frp_FR",
+      "case": "common_language_variety",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "fr_EUROPE",
+      "json": "fr_EUROPE",
+      "arb": "fr",
+      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block."
+    },
+    {
+      "locale": "frr_DE",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "de",
+      "json": "de",
+      "arb": "de",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "frs_DE",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "de",
+      "json": "de",
+      "arb": "de",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "fud_WF",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "fr_POLYNESIA",
+      "json": "fr_POLYNESIA",
+      "arb": "fr",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "fur_IT",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "it",
+      "json": "it",
+      "arb": "it",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "fvr_SD",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "ar_NILE",
+      "json": "ar_NILE",
+      "arb": "ar",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "fy_NL",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "nl_NL_BE",
+      "json": "nl_NL_BE",
+      "arb": "nl",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "gag_MD",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "tr",
+      "json": "ru_POSTSOVIET",
+      "arb": "ru",
+      "note": "Gagauz minority: Russian is the prevalent regional lingua franca; use Russian post-Soviet block instead of Turkish."
+    },
+    {
+      "locale": "gan_CN",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "zh_Hans_CN",
+      "json": "zh_Hans_CN",
+      "arb": "zh",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "gay_ID",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "id",
+      "json": "id",
+      "arb": "id",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "gbm_IN",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "hi",
+      "json": "hi",
+      "arb": "hi",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "gbz_IR",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "fa_IR",
+      "json": "fa_IR",
+      "arb": "fa",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "gcr_GF",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "fr_GF",
+      "json": "fr_GF",
+      "arb": "fr",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "gez_ET",
+      "case": "outside_literal_cases",
+      "status": "fallback_local",
+      "previous_ui_language": "en",
+      "previous_json": "am",
+      "json": "am",
+      "arb": "am",
+      "note": "Classical/liturgical Ge’ez; Amharic common in the intended Ethiopian context. Existing game retained temporarily."
+    },
+    {
+      "locale": "gjk_PK",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "ur",
+      "json": "ur",
+      "arb": "ur",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "gju_PK",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "ur",
+      "json": "ur",
+      "arb": "ur",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "glk_IR",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "fa_IR",
+      "json": "fa_IR",
+      "arb": "fa",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "gor_ID",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "id",
+      "json": "id",
+      "arb": "id",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "gos_NL",
+      "case": "common_language_variety",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "nl_NL_BE",
+      "json": "nl_NL_BE",
+      "arb": "nl",
+      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block."
+    },
+    {
+      "locale": "grt_BD",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "bn",
+      "json": "bn",
+      "arb": "bn",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "gsw_CH",
+      "case": "common_language_variety",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "de",
+      "json": "de",
+      "arb": "de",
+      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block."
+    },
+    {
+      "locale": "gsw_DE",
+      "case": "common_language_variety",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "de",
+      "json": "de",
+      "arb": "de",
+      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block."
+    },
+    {
+      "locale": "gsw_FR",
+      "case": "common_language_variety",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "fr_EUROPE",
+      "json": "fr_EUROPE",
+      "arb": "fr",
+      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block."
+    },
+    {
+      "locale": "gsw_LI",
+      "case": "common_language_variety",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "de",
+      "json": "de",
+      "arb": "de",
+      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block."
+    },
+    {
+      "locale": "guc_CO",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "es_NORANDINO",
+      "json": "es_NORANDINO",
+      "arb": "es_CO",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "gvr_NP",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "ne",
+      "json": "ne",
+      "arb": "ne",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "hak_CN",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "zh_Hans_CN",
+      "json": "zh_Hans_CN",
+      "arb": "zh",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "hak_Hant_TW",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "zh_Hant_TW",
+      "json": "zh_Hant_TW",
+      "arb": "zh_Hant",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "haz_AF",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "fa_AF",
+      "json": "fa_AF",
+      "arb": "fa",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "hil_PH",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "fil",
+      "json": "fil",
+      "arb": "fil",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "hnd_PK",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "ur",
+      "json": "ur",
+      "arb": "ur",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "hne_IN",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "hi",
+      "json": "hi",
+      "arb": "hi",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "hnj_CN",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "zh_Hans_CN",
+      "json": "zh_Hans_CN",
+      "arb": "zh",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "hnj_FR",
+      "case": "diaspora_without_catalog",
+      "status": "fallback_local",
+      "previous_ui_language": "en",
+      "previous_json": "fr_EUROPE",
+      "json": "fr_EUROPE",
+      "arb": "fr",
+      "note": "No distinct generic game catalog for this diaspora language; retain the host common-language game and align interface."
+    },
+    {
+      "locale": "hnj_GF",
+      "case": "diaspora_without_catalog",
+      "status": "fallback_local",
+      "previous_ui_language": "en",
+      "previous_json": "fr_GF",
+      "json": "fr_GF",
+      "arb": "fr",
+      "note": "No distinct generic game catalog for this diaspora language; retain the host common-language game and align interface."
+    },
+    {
+      "locale": "hnj_LA",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "lo",
+      "json": "lo",
+      "arb": "lo",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "hnj_MM",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "my",
+      "json": "my",
+      "arb": "my",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "hnj_SR",
+      "case": "diaspora_without_catalog",
+      "status": "fallback_local",
+      "previous_ui_language": "en",
+      "previous_json": "nl_SR",
+      "json": "nl_SR",
+      "arb": "nl",
+      "note": "No distinct generic game catalog for this diaspora language; retain the host common-language game and align interface."
+    },
+    {
+      "locale": "hnj_TH",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "th",
+      "json": "th",
+      "arb": "th",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "hnj_VN",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "vi",
+      "json": "vi",
+      "arb": "vi",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "hnn_PH",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "fil",
+      "json": "fil",
+      "arb": "fil",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "hno_PK",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "ur",
+      "json": "ur",
+      "arb": "ur",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "hsn_CN",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "zh_Hans_CN",
+      "json": "zh_Hans_CN",
+      "arb": "zh",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "iba_MY",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "ms_MY_SG_BN",
+      "json": "ms_MY_SG_BN",
+      "arb": "ms",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "ife_TG",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "fr_WEST_AFRICA",
+      "json": "fr_WEST_AFRICA",
+      "arb": "fr",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "ilo_PH",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "fil",
+      "json": "fil",
+      "arb": "fil",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "inh_RU",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "ru_POSTSOVIET",
+      "json": "ru_POSTSOVIET",
+      "arb": "ru",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "izh_RU",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "ru_POSTSOVIET",
+      "json": "ru_POSTSOVIET",
+      "arb": "ru",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "jml_NP",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "ne",
+      "json": "ne",
+      "arb": "ne",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "jut_DK",
+      "case": "common_language_variety",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "da",
+      "json": "da",
+      "arb": "da",
+      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block."
+    },
+    {
+      "locale": "kaa_AF",
+      "case": "scope_or_script_pending",
+      "status": "decision_required",
+      "previous_ui_language": "en",
+      "previous_json": "fa_AF",
+      "json": "fa_AF",
+      "arb": "fa",
+      "note": "Karakalpak community outside Uzbekistan; verify Latin literacy before using kaa. Persian-script context and market differ. Existing local common-language game retained temporarily."
+    },
+    {
+      "locale": "kaa_IR",
+      "case": "scope_or_script_pending",
+      "status": "decision_required",
+      "previous_ui_language": "en",
+      "previous_json": "fa_IR",
+      "json": "fa_IR",
+      "arb": "fa",
+      "note": "Karakalpak community outside Uzbekistan; verify Latin literacy before using kaa. Persian-script context and market differ. Existing local common-language game retained temporarily."
+    },
+    {
+      "locale": "kaa_TR",
+      "case": "diaspora_own_catalog",
+      "status": "arb_required",
+      "previous_ui_language": "en",
+      "previous_json": "tr",
+      "json": "kaa",
+      "arb": "tr",
+      "note": "Karakalpak diaspora; Latin catalog kaa. New Karakalpak ARB required."
+    },
+    {
+      "locale": "kaw_ID",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "id",
+      "json": "id",
+      "arb": "id",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "kbd_RU",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "ru_POSTSOVIET",
+      "json": "ru_POSTSOVIET",
+      "arb": "ru",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "kbd_TR",
+      "case": "diaspora_without_catalog",
+      "status": "fallback_local",
+      "previous_ui_language": "en",
+      "previous_json": "tr",
+      "json": "tr",
+      "arb": "tr",
+      "note": "No distinct generic game catalog for this diaspora language; retain the host common-language game and align interface."
+    },
+    {
+      "locale": "kdt_KH",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "km",
+      "json": "km",
+      "arb": "km",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "kdt_LA",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "lo",
+      "json": "lo",
+      "arb": "lo",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "kdt_TH",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "th",
+      "json": "th",
+      "arb": "th",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "kea_CV",
+      "case": "outside_literal_cases",
+      "status": "fallback_local",
+      "previous_ui_language": "en",
+      "previous_json": "pt_AFRICA",
+      "json": "pt_AFRICA",
+      "arb": "pt",
+      "note": "Cape Verdean Creole is a majority vernacular, not a minority language; no own game block; Portuguese school/official fallback. Existing game retained temporarily."
+    },
+    {
+      "locale": "kfo_CI",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "fr_WEST_AFRICA",
+      "json": "fr_WEST_AFRICA",
+      "arb": "fr",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "kfr_IN",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "gu",
+      "json": "gu",
+      "arb": "gu",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "kfy_IN",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "hi",
+      "json": "hi",
+      "arb": "hi",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "kge_ID",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "id",
+      "json": "id",
+      "arb": "id",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "khb_CN",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "zh_Hans_CN",
+      "json": "zh_Hans_CN",
+      "arb": "zh",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "kht_MM",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "my",
+      "json": "my",
+      "arb": "my",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "khw_PK",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "ur",
+      "json": "ur",
+      "arb": "ur",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "kiu_TR",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "tr",
+      "json": "tr",
+      "arb": "tr",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "kjg_LA",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "lo",
+      "json": "lo",
+      "arb": "lo",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "kmb_AO",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "pt_AFRICA",
+      "json": "pt_AFRICA",
+      "arb": "pt",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "knn_IN",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "kok",
+      "json": "kok",
+      "arb": "kok",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "koi_RU",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "ru_POSTSOVIET",
+      "json": "ru_POSTSOVIET",
+      "arb": "ru",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "krc_RU",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "ru_POSTSOVIET",
+      "json": "ru_POSTSOVIET",
+      "arb": "ru",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "krj_PH",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "fil",
+      "json": "fil",
+      "arb": "fil",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "krl_RU",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "ru_POSTSOVIET",
+      "json": "ru_POSTSOVIET",
+      "arb": "ru",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "ks_PK",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "ur",
+      "json": "ur",
+      "arb": "ur",
+      "note": "Kashmiri is a minority language in Pakistan; ks currently targets India, Urdu is the common official fallback."
+    },
+    {
+      "locale": "ksh_DE",
+      "case": "common_language_variety",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "de",
+      "json": "de",
+      "arb": "de",
+      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block."
+    },
+    {
+      "locale": "kum_RU",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "ru_POSTSOVIET",
+      "json": "ru_POSTSOVIET",
+      "arb": "ru",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "kv_RU",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "ru_POSTSOVIET",
+      "json": "ru_POSTSOVIET",
+      "arb": "ru",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "kvr_ID",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "id",
+      "json": "id",
+      "arb": "id",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "kvx_PK",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "ur",
+      "json": "ur",
+      "arb": "ur",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "kxm_TH",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "th",
+      "json": "th",
+      "arb": "th",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "kxp_PK",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "ur",
+      "json": "ur",
+      "arb": "ur",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "la_VA",
+      "case": "outside_literal_cases",
+      "status": "fallback_local",
+      "previous_ui_language": "en",
+      "previous_json": "it",
+      "json": "it",
+      "arb": "it",
+      "note": "Latin is an institutional/liturgical locale rather than an ordinary vernacular; Italian everyday fallback. Existing game retained temporarily."
+    },
+    {
+      "locale": "lad_IL",
+      "case": "diaspora_without_catalog",
+      "status": "fallback_local",
+      "previous_ui_language": "en",
+      "previous_json": "he",
+      "json": "he",
+      "arb": "he",
+      "note": "No distinct generic game catalog for this diaspora language; retain the host common-language game and align interface."
+    },
+    {
+      "locale": "lah_IN",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "pa_IN",
+      "json": "pa_IN",
+      "arb": "pa",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "lah_PK",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "pa_PK",
+      "json": "pa_PK",
+      "arb": "pa_Arab_PK",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "lb_LU",
+      "case": "outside_literal_cases",
+      "status": "decision_required",
+      "previous_ui_language": "en",
+      "previous_json": "de",
+      "json": "de",
+      "arb": "de",
+      "note": "Luxembourgish is the national language, not a minority language; no own game block. German currently chosen, French more widespread as lingua franca. Existing game retained temporarily."
+    },
+    {
+      "locale": "lbe_RU",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "ru_POSTSOVIET",
+      "json": "ru_POSTSOVIET",
+      "arb": "ru",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "lbw_ID",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "id",
+      "json": "id",
+      "arb": "id",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "lcp_CN",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "zh_Hans_CN",
+      "json": "zh_Hans_CN",
+      "arb": "zh",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "lcp_TH",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "th",
+      "json": "th",
+      "arb": "th",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "len_SV",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "es_CENTROAMERICA",
+      "json": "es_CENTROAMERICA",
+      "arb": "es_MX",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "lep_IN",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "ne",
+      "json": "ne",
+      "arb": "ne",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "lep_NP",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "ne",
+      "json": "ne",
+      "arb": "ne",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "lez_RU",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "ru_POSTSOVIET",
+      "json": "ru_POSTSOVIET",
+      "arb": "ru",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "li_NL",
+      "case": "common_language_variety",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "nl_NL_BE",
+      "json": "nl_NL_BE",
+      "arb": "nl",
+      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block."
+    },
+    {
+      "locale": "lif_IN",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "ne",
+      "json": "ne",
+      "arb": "ne",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "lif_NP",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "ne",
+      "json": "ne",
+      "arb": "ne",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "lij_IT",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "it",
+      "json": "it",
+      "arb": "it",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "lis_CN",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "zh_Hans_CN",
+      "json": "zh_Hans_CN",
+      "arb": "zh",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "ljp_ID",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "id",
+      "json": "id",
+      "arb": "id",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "lki_IR",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "fa_IR",
+      "json": "fa_IR",
+      "arb": "fa",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "lld_IT",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "it",
+      "json": "it",
+      "arb": "it",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "lmn_IN",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "hi",
+      "json": "hi",
+      "arb": "hi",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "lmo_CH",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "it",
+      "json": "it",
+      "arb": "it",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "lmo_IT",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "it",
+      "json": "it",
+      "arb": "it",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "ln_AO",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "pt_AFRICA",
+      "json": "pt_AFRICA",
+      "arb": "pt",
+      "note": "Lingala is a minority/secondary lingua franca in northern Angola; existing ln is Congo-specific, while Portuguese is Angola’s country-wide language."
+    },
+    {
+      "locale": "lrc_IR",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "fa_IR",
+      "json": "fa_IR",
+      "arb": "fa",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "ltg_LV",
+      "case": "common_language_variety",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "lv",
+      "json": "lv",
+      "arb": "lv",
+      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block."
+    },
+    {
+      "locale": "luz_IR",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "fa_IR",
+      "json": "fa_IR",
+      "arb": "fa",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "lwl_TH",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "th",
+      "json": "th",
+      "arb": "th",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "lzh_CN",
+      "case": "outside_literal_cases",
+      "status": "fallback_local",
+      "previous_ui_language": "en",
+      "previous_json": "zh_Hans_CN",
+      "json": "zh_Hans_CN",
+      "arb": "zh",
+      "note": "Classical written Chinese, not a contemporary minority spoken language; standard Mandarin common. Existing game retained temporarily."
+    },
+    {
+      "locale": "lzz_Geor_GE",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "ka",
+      "json": "ka",
+      "arb": "ka",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "lzz_TR",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "tr",
+      "json": "tr",
+      "arb": "tr",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "mad_ID",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "id",
+      "json": "id",
+      "arb": "id",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "mak_ID",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "id",
+      "json": "id",
+      "arb": "id",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "maz_MX",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "es_MX",
+      "json": "es_MX",
+      "arb": "es_MX",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "mdf_RU",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "ru_POSTSOVIET",
+      "json": "ru_POSTSOVIET",
+      "arb": "ru",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "mdh_PH",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "fil",
+      "json": "fil",
+      "arb": "fil",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "mdr_ID",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "id",
+      "json": "id",
+      "arb": "id",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "mfa_TH",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "th",
+      "json": "th",
+      "arb": "th",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "mfe_MU",
+      "case": "outside_literal_cases",
+      "status": "fallback_local",
+      "previous_ui_language": "en",
+      "previous_json": "fr_MU_RE_SC",
+      "json": "fr_MU_RE_SC",
+      "arb": "fr",
+      "note": "Mauritian Creole is the main vernacular, not a minority language; French widely used as second language; no own game block. Existing game retained temporarily."
+    },
+    {
+      "locale": "mgp_NP",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "ne",
+      "json": "ne",
+      "arb": "ne",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "mhn_IT",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "it",
+      "json": "it",
+      "arb": "it",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "min_ID",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "id",
+      "json": "id",
+      "arb": "id",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "mls_SD",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "ar_NILE",
+      "json": "ar_NILE",
+      "arb": "ar",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "mni_BD",
+      "case": "diaspora_own_catalog",
+      "status": "arb_required",
+      "previous_ui_language": "en",
+      "previous_json": "bn",
+      "json": "mni",
+      "arb": "bn",
+      "note": "Historical Meitei migration; Bengali-script mni. New Meitei ARB required."
+    },
+    {
+      "locale": "mnw_TH",
+      "case": "scope_or_script_pending",
+      "status": "decision_required",
+      "previous_ui_language": "en",
+      "previous_json": "th",
+      "json": "th",
+      "arb": "th",
+      "note": "Historic Thai Mon and recent Burmese diaspora overlap in this locale; mnw targets Myanmar. Retain Thai until scope and literacy are decided. Existing local common-language game retained temporarily."
+    },
+    {
+      "locale": "mrd_NP",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "ne",
+      "json": "ne",
+      "arb": "ne",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "mrj_RU",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "ru_POSTSOVIET",
+      "json": "ru_POSTSOVIET",
+      "arb": "ru",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "mro_BD",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "bn",
+      "json": "bn",
+      "arb": "bn",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "mtr_IN",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "hi",
+      "json": "hi",
+      "arb": "hi",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "mvy_PK",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "ur",
+      "json": "ur",
+      "arb": "ur",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "mwv_ID",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "id",
+      "json": "id",
+      "arb": "id",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "myv_RU",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "ru_POSTSOVIET",
+      "json": "ru_POSTSOVIET",
+      "arb": "ru",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "mzn_IR",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "fa_IR",
+      "json": "fa_IR",
+      "arb": "fa",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "nan_CN",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "zh_Hans_CN",
+      "json": "zh_Hans_CN",
+      "arb": "zh",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "nan_Hant_TW",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "zh_Hant_TW",
+      "json": "zh_Hant_TW",
+      "arb": "zh_Hant",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "nan_MO",
+      "case": "diaspora_without_catalog",
+      "status": "fallback_local",
+      "previous_ui_language": "en",
+      "previous_json": "yue",
+      "json": "yue",
+      "arb": "yue",
+      "note": "No distinct generic game catalog for this diaspora language; retain the host common-language game and align interface."
+    },
+    {
+      "locale": "nap_IT",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "it",
+      "json": "it",
+      "arb": "it",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "nch_MX",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "es_MX",
+      "json": "es_MX",
+      "arb": "es_MX",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "nds_DE",
+      "case": "common_language_variety",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "de",
+      "json": "de",
+      "arb": "de",
+      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block."
+    },
+    {
+      "locale": "nds_NL",
+      "case": "common_language_variety",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "nl_NL_BE",
+      "json": "nl_NL_BE",
+      "arb": "nl",
+      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block."
+    },
+    {
+      "locale": "nhe_MX",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "es_MX",
+      "json": "es_MX",
+      "arb": "es_MX",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "nhw_MX",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "es_MX",
+      "json": "es_MX",
+      "arb": "es_MX",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "nij_ID",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "id",
+      "json": "id",
+      "arb": "id",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "no",
+      "case": "language_alias",
+      "status": "applied",
+      "previous_ui_language": "nb",
+      "previous_json": "en_world",
+      "json": "nb",
+      "arb": "nb",
+      "note": "Generic Norwegian macrolanguage alias; same Bokmål content and ARB, no country required."
+    },
+    {
+      "locale": "nod_TH",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "th",
+      "json": "th",
+      "arb": "th",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "noe_IN",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "hi",
+      "json": "hi",
+      "arb": "hi",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "nxq_CN",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "zh_Hans_CN",
+      "json": "zh_Hans_CN",
+      "arb": "zh",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "oc_ES",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "es_ES",
+      "json": "es_ES",
+      "arb": "es_ES",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "oc_FR",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "fr_EUROPE",
+      "json": "fr_EUROPE",
+      "arb": "fr",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "os_RU",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "ru_POSTSOVIET",
+      "json": "ru_POSTSOVIET",
+      "arb": "ru",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "pag_PH",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "fil",
+      "json": "fil",
+      "arb": "fil",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "pam_PH",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "fil",
+      "json": "fil",
+      "arb": "fil",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "pcd_FR",
+      "case": "common_language_variety",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "fr_EUROPE",
+      "json": "fr_EUROPE",
+      "arb": "fr",
+      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block."
+    },
+    {
+      "locale": "pfl_DE",
+      "case": "common_language_variety",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "de",
+      "json": "de",
+      "arb": "de",
+      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block."
+    },
+    {
+      "locale": "pms_IT",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "it",
+      "json": "it",
+      "arb": "it",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "pnt_Cyrl_RU",
+      "case": "diaspora_without_catalog",
+      "status": "fallback_local",
+      "previous_ui_language": "en",
+      "previous_json": "ru_POSTSOVIET",
+      "json": "ru_POSTSOVIET",
+      "arb": "ru",
+      "note": "No distinct generic game catalog for this diaspora language; retain the host common-language game and align interface."
+    },
+    {
+      "locale": "pnt_GR",
+      "case": "common_language_variety",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "el",
+      "json": "el",
+      "arb": "el",
+      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block."
+    },
+    {
+      "locale": "pnt_Latn_TR",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "tr",
+      "json": "tr",
+      "arb": "tr",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "ppl_SV",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "es_CENTROAMERICA",
+      "json": "es_CENTROAMERICA",
+      "arb": "es_MX",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "prd_AF",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "fa_AF",
+      "json": "fa_AF",
+      "arb": "fa",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "prd_IR",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "fa_IR",
+      "json": "fa_IR",
+      "arb": "fa",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "puu_GA",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "fr_CENTRAL_AFRICA",
+      "json": "fr_CENTRAL_AFRICA",
+      "arb": "fr",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "quc_GT",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "es_CENTROAMERICA",
+      "json": "es_CENTROAMERICA",
+      "arb": "es_MX",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "qug_EC",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "es_ANDINO",
+      "json": "es_ANDINO",
+      "arb": "es",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "rcf_RE",
+      "case": "outside_literal_cases",
+      "status": "fallback_local",
+      "previous_ui_language": "en",
+      "previous_json": "fr_MU_RE_SC",
+      "json": "fr_MU_RE_SC",
+      "arb": "fr",
+      "note": "Réunion Creole is a widespread vernacular; French official/school language; no own game block. Existing game retained temporarily."
+    },
+    {
+      "locale": "rej_ID",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "id",
+      "json": "id",
+      "arb": "id",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "rgn_IT",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "it",
+      "json": "it",
+      "arb": "it",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "rif_NL",
+      "case": "diaspora_own_catalog",
+      "status": "arb_required",
+      "previous_ui_language": "en",
+      "previous_json": "nl_NL_BE",
+      "json": "rif_MA",
+      "arb": "nl",
+      "note": "Riffian Moroccan diaspora; Latin rif_MA. New Tarifit ARB required."
+    },
+    {
+      "locale": "rjs_NP",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "ne",
+      "json": "ne",
+      "arb": "ne",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "rkt_BD",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "bn",
+      "json": "bn",
+      "arb": "bn",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "rkt_IN",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "bn",
+      "json": "bn",
+      "arb": "bn",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "rmf_FI",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "fi",
+      "json": "fi",
+      "arb": "fi",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "rmo_CH",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "de",
+      "json": "de",
+      "arb": "de",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "rmt_IR",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "fa_IR",
+      "json": "fa_IR",
+      "arb": "fa",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "rmu_SE",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "sv",
+      "json": "sv",
+      "arb": "sv",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "rob_ID",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "id",
+      "json": "id",
+      "arb": "id",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "rue_UA",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "uk",
+      "json": "uk",
+      "arb": "uk",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "ryu_JP",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "ja",
+      "json": "ja",
+      "arb": "ja",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "sa_IN",
+      "case": "outside_literal_cases",
+      "status": "fallback_local",
+      "previous_ui_language": "en",
+      "previous_json": "hi",
+      "json": "hi",
+      "arb": "hi",
+      "note": "Classical/liturgical Sanskrit with no own cultural block; Hindi existing common fallback. Existing game retained temporarily."
+    },
+    {
+      "locale": "sah_RU",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "ru_POSTSOVIET",
+      "json": "ru_POSTSOVIET",
+      "arb": "ru",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "sas_ID",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "id",
+      "json": "id",
+      "arb": "id",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "sc_IT",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "it",
+      "json": "it",
+      "arb": "it",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "scn_IT",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "it",
+      "json": "it",
+      "arb": "it",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "sdc_IT",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "it",
+      "json": "it",
+      "arb": "it",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "sdh_IR",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "fa_IR",
+      "json": "fa_IR",
+      "arb": "fa",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "sef_CI",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "fr_WEST_AFRICA",
+      "json": "fr_WEST_AFRICA",
+      "arb": "fr",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "sei_MX",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "es_MX",
+      "json": "es_MX",
+      "arb": "es_MX",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "sgs_LT",
+      "case": "common_language_variety",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "lt",
+      "json": "lt",
+      "arb": "lt",
+      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block."
+    },
+    {
+      "locale": "sid_ET",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "am",
+      "json": "am",
+      "arb": "am",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "sly_ID",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "id",
+      "json": "id",
+      "arb": "id",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "sma_SE",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "sv",
+      "json": "sv",
+      "arb": "sv",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "smj_SE",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "sv",
+      "json": "sv",
+      "arb": "sv",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "smn_FI",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "fi",
+      "json": "fi",
+      "arb": "fi",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "sms_FI",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "fi",
+      "json": "fi",
+      "arb": "fi",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "sou_TH",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "th",
+      "json": "th",
+      "arb": "th",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "srn_SR",
+      "case": "outside_literal_cases",
+      "status": "fallback_local",
+      "previous_ui_language": "en",
+      "previous_json": "nl_SR",
+      "json": "nl_SR",
+      "arb": "nl",
+      "note": "Sranan Tongo functions as a national lingua franca; no own game block; Dutch official/school fallback. Existing game retained temporarily."
+    },
+    {
+      "locale": "stq_DE",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "de",
+      "json": "de",
+      "arb": "de",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "su_ID",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "id",
+      "json": "id",
+      "arb": "id",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "swg_DE",
+      "case": "common_language_variety",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "de",
+      "json": "de",
+      "arb": "de",
+      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block."
+    },
+    {
+      "locale": "sxn_ID",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "id",
+      "json": "id",
+      "arb": "id",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "syl_BD",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "bn",
+      "json": "bn",
+      "arb": "bn",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "syr_IQ",
+      "case": "outside_literal_cases",
+      "status": "fallback_local",
+      "previous_ui_language": "en",
+      "previous_json": "ar_MASHREQ",
+      "json": "ar_MASHREQ",
+      "arb": "ar",
+      "note": "Syriac is a liturgical/classical designation, with modern Neo-Aramaic varieties distinct; Arabic existing common fallback. Existing game retained temporarily."
+    },
+    {
+      "locale": "syr_SY",
+      "case": "outside_literal_cases",
+      "status": "fallback_local",
+      "previous_ui_language": "en",
+      "previous_json": "ar_MASHREQ",
+      "json": "ar_MASHREQ",
+      "arb": "ar",
+      "note": "Syriac is a liturgical/classical designation, with modern Neo-Aramaic varieties distinct; Arabic existing common fallback. Existing game retained temporarily."
+    },
+    {
+      "locale": "szl_PL",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "pl",
+      "json": "pl",
+      "arb": "pl",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "taj_NP",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "ne",
+      "json": "ne",
+      "arb": "ne",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "tbw_PH",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "fil",
+      "json": "fil",
+      "arb": "fil",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "tcy_IN",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "kn",
+      "json": "kn",
+      "arb": "kn",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "tdd_CN",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "zh_Hans_CN",
+      "json": "zh_Hans_CN",
+      "arb": "zh",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "tdg_NP",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "ne",
+      "json": "ne",
+      "arb": "ne",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "tdh_NP",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "ne",
+      "json": "ne",
+      "arb": "ne",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "tkr_AZ",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "az",
+      "json": "az",
+      "arb": "az",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "tkt_NP",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "ne",
+      "json": "ne",
+      "arb": "ne",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "tru_TR",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "tr",
+      "json": "tr",
+      "arb": "tr",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "trv_TW",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "zh_Hant_TW",
+      "json": "zh_Hant_TW",
+      "arb": "zh_Hant",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "trw_PK",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "ur",
+      "json": "ur",
+      "arb": "ur",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "tsg_PH",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "fil",
+      "json": "fil",
+      "arb": "fil",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "tts_TH",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "th",
+      "json": "th",
+      "arb": "th",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "ttt_AZ",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "az",
+      "json": "az",
+      "arb": "az",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "ty_PF",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "fr_POLYNESIA",
+      "json": "fr_POLYNESIA",
+      "arb": "fr",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "tyv_RU",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "ru_POSTSOVIET",
+      "json": "ru_POSTSOVIET",
+      "arb": "ru",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "udm_RU",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "ru_POSTSOVIET",
+      "json": "ru_POSTSOVIET",
+      "arb": "ru",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "ug_AF",
+      "case": "scope_or_script_pending",
+      "status": "decision_required",
+      "previous_ui_language": "en",
+      "previous_json": "fa_AF",
+      "json": "fa_AF",
+      "arb": "fa",
+      "note": "Uyghur diaspora; ug is specific to Xinjiang, with China-market platforms. Need a generic diaspora block/ARB scope decision. Existing local common-language game retained temporarily."
+    },
+    {
+      "locale": "ug_Cyrl_KZ",
+      "case": "scope_or_script_pending",
+      "status": "decision_required",
+      "previous_ui_language": "en",
+      "previous_json": "ru_POSTSOVIET",
+      "json": "ru_POSTSOVIET",
+      "arb": "ru",
+      "note": "Uyghur diaspora with explicitly Cyrillic locale; existing ug is Arabic-script Xinjiang-specific. Existing local common-language game retained temporarily."
+    },
+    {
+      "locale": "ug_Cyrl_MN",
+      "case": "scope_or_script_pending",
+      "status": "decision_required",
+      "previous_ui_language": "en",
+      "previous_json": "mn_MN",
+      "json": "mn_MN",
+      "arb": "mn",
+      "note": "Uyghur explicitly Cyrillic locale; existing ug is Arabic-script Xinjiang-specific. Local community scope uncertain. Existing local common-language game retained temporarily."
+    },
+    {
+      "locale": "umb_AO",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "pt_AFRICA",
+      "json": "pt_AFRICA",
+      "arb": "pt",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "unr_Deva_NP",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "ne",
+      "json": "ne",
+      "arb": "ne",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "vec_BR",
+      "case": "diaspora_generic",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "it",
+      "json": "it",
+      "arb": "it",
+      "note": "Venetian diaspora: existing generic Italian game retained; Italian interface."
+    },
+    {
+      "locale": "vec_HR",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "it",
+      "json": "it",
+      "arb": "it",
+      "note": "Historic Istrian Italian community; Italian co-official regionally, existing generic Italian content preserved."
+    },
+    {
+      "locale": "vec_IT",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "it",
+      "json": "it",
+      "arb": "it",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "vec_MX",
+      "case": "diaspora_generic",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "it",
+      "json": "it",
+      "arb": "it",
+      "note": "Venetian diaspora: existing generic Italian game retained; Italian interface."
+    },
+    {
+      "locale": "vec_SI",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "it",
+      "json": "it",
+      "arb": "it",
+      "note": "Historic Istrian Italian community; Italian co-official regionally, existing generic Italian content preserved."
+    },
+    {
+      "locale": "vep_RU",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "ru_POSTSOVIET",
+      "json": "ru_POSTSOVIET",
+      "arb": "ru",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "vls_BE",
+      "case": "common_language_variety",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "nl_NL_BE",
+      "json": "nl_NL_BE",
+      "arb": "nl_BE",
+      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block."
+    },
+    {
+      "locale": "vmf_DE",
+      "case": "common_language_variety",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "de",
+      "json": "de",
+      "arb": "de",
+      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block."
+    },
+    {
+      "locale": "vot_RU",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "ru_POSTSOVIET",
+      "json": "ru_POSTSOVIET",
+      "arb": "ru",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "vro_EE",
+      "case": "common_language_variety",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "et",
+      "json": "et",
+      "arb": "et",
+      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block."
+    },
+    {
+      "locale": "wa_BE",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "fr_EUROPE",
+      "json": "fr_EUROPE",
+      "arb": "fr",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "wae_CH",
+      "case": "common_language_variety",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "de",
+      "json": "de",
+      "arb": "de",
+      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block."
+    },
+    {
+      "locale": "wae_LI",
+      "case": "common_language_variety",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "de",
+      "json": "de",
+      "arb": "de",
+      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block."
+    },
+    {
+      "locale": "wal_ET",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "am",
+      "json": "am",
+      "arb": "am",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "war_PH",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "fil",
+      "json": "fil",
+      "arb": "fil",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "wls_WF",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "fr_POLYNESIA",
+      "json": "fr_POLYNESIA",
+      "arb": "fr",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "wuu_CN",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "zh_Hans_CN",
+      "json": "zh_Hans_CN",
+      "arb": "zh",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "xmf_GE",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "ka",
+      "json": "ka",
+      "arb": "ka",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "xnr_IN",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "hi",
+      "json": "hi",
+      "arb": "hi",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "xsr_NP",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "ne",
+      "json": "ne",
+      "arb": "ne",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "yi_IL",
+      "case": "diaspora_without_catalog",
+      "status": "fallback_local",
+      "previous_ui_language": "en",
+      "previous_json": "he",
+      "json": "he",
+      "arb": "he",
+      "note": "No distinct generic game catalog for this diaspora language; retain the host common-language game and align interface."
+    },
+    {
+      "locale": "yi_SE",
+      "case": "diaspora_without_catalog",
+      "status": "fallback_local",
+      "previous_ui_language": "en",
+      "previous_json": "sv",
+      "json": "sv",
+      "arb": "sv",
+      "note": "No distinct generic game catalog for this diaspora language; retain the host common-language game and align interface."
+    },
+    {
+      "locale": "yi_UA",
+      "case": "diaspora_without_catalog",
+      "status": "fallback_local",
+      "previous_ui_language": "en",
+      "previous_json": "uk",
+      "json": "uk",
+      "arb": "uk",
+      "note": "No distinct generic game catalog for this diaspora language; retain the host common-language game and align interface."
+    },
+    {
+      "locale": "yrl_BR",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "pt_BR",
+      "json": "pt_BR",
+      "arb": "pt_BR",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "yrl_CO",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "es_NORANDINO",
+      "json": "es_NORANDINO",
+      "arb": "es_CO",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "yrl_VE",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "es_NORANDINO",
+      "json": "es_NORANDINO",
+      "arb": "es_CO",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "yua_MX",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "es_MX",
+      "json": "es_MX",
+      "arb": "es_MX",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "zag_SD",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "ar_NILE",
+      "json": "ar_NILE",
+      "arb": "ar",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "zea_NL",
+      "case": "common_language_variety",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "nl_NL_BE",
+      "json": "nl_NL_BE",
+      "arb": "nl",
+      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block."
+    },
+    {
+      "locale": "zmi_MY",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "ms_MY_SG_BN",
+      "json": "ms_MY_SG_BN",
+      "arb": "ms",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    },
+    {
+      "locale": "zza_TR",
+      "case": "minority_common",
+      "status": "applied",
+      "previous_ui_language": "en",
+      "previous_json": "tr",
+      "json": "tr",
+      "arb": "tr",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+    }
+  ],
+  "extra_explicit_user_example": {
+    "locale": "it_CA",
+    "previous_json": "en_NA",
+    "json": "it",
+    "arb": "it",
+    "case": "diaspora_generic"
+  },
+  "game_languages_without_arb": [
+    "aa",
+    "ace",
+    "awa",
+    "bal",
+    "bho",
+    "bm",
+    "bo",
+    "brx",
+    "ckb",
+    "dje",
+    "doi",
+    "dv",
+    "ee",
+    "ff",
+    "fon",
+    "ii",
+    "kaa",
+    "kab",
+    "kac",
+    "kg",
+    "kpe",
+    "ks",
+    "ku",
+    "ln",
+    "lu",
+    "lua",
+    "mag",
+    "mai",
+    "makhuwa",
+    "man",
+    "mg",
+    "mni",
+    "mnw",
+    "mos",
+    "ndc",
+    "new",
+    "ny",
+    "om",
+    "raj",
+    "rhg",
+    "rif",
+    "sat",
+    "se",
+    "sg",
+    "shi",
+    "skr",
+    "sus",
+    "swb",
+    "tet",
+    "tharu",
+    "thr",
+    "tig",
+    "tly",
+    "tmh",
+    "ts",
+    "tsj",
+    "tt",
+    "tzm",
+    "ug",
+    "wo",
+    "zdj",
+    "zgh"
+  ],
+  "catalog_identifier_aliases": {
+    "tharu": [
+      "thl",
+      "thq"
+    ],
+    "makhuwa": [
+      "vmw"
+    ]
+  },
+  "sources": [
+    {
+      "scope": "Gagauzia: Russian common usage",
+      "url": "https://www.edu.gov.md/sites/default/files/lingobarometru_moldova_2024_en.pdf"
+    },
+    {
+      "scope": "Meänkieli recognised Swedish minority language",
+      "url": "https://www.isof.se/nationella-minoritetssprak/meankieli/lar-dig-mer-om-meankieli/meankieli-nu-och-da"
+    },
+    {
+      "scope": "Italian co-official in Istria",
+      "url": "https://rm.coe.int/0900001680b003e4#page=28"
+    },
+    {
+      "scope": "Meitei migration to Bangladesh",
+      "url": "https://en.banglapedia.org/index.php?lang=en&title=Manipuri%2C_The"
+    },
+    {
+      "scope": "Uyghur diaspora and geography",
+      "url": "https://ealc.fas.harvard.edu/uyghur"
+    },
+    {
+      "scope": "Uyghur writing",
+      "url": "https://assets.publishing.service.gov.uk/media/65f317e99d99de001d03df0c/Uyghur_romanization.pdf"
+    },
+    {
+      "scope": "Karakalpak language geographic distribution",
+      "url": "https://lingweb.eva.mpg.de/channumerals/Karakalpak.htm"
+    },
+    {
+      "scope": "Lingala in Angola",
+      "url": "https://apics-online.info/surveys/60"
+    },
+    {
+      "scope": "Thailand Mon historic and recent communities",
+      "url": "https://murex.mahidol.ac.th/en/publications/losing-language-is-a-loss-of-nation-transnational-movement-to-pre/"
+    },
+    {
+      "scope": "Pakistan Kashmir language situation",
+      "url": "https://www.pndajk.gov.pk/uploadfiles/downloads/AJK%20at%20A%20Glance%202015.pdf#page=9"
+    },
+    {
+      "scope": "Luxembourg national language and lingua franca",
+      "url": "https://luxembourg.public.lu/en/society-and-culture/languages/languages-spoken-luxembourg.html"
+    },
+    {
+      "scope": "French second/third language in Mauritius/Seychelles",
+      "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783110628869-033/html"
+    },
+    {
+      "scope": "Hmong diaspora in French Guiana and Suriname",
+      "url": "https://www.sciencedirect.com/org/science/article/pii/S1382237324000199"
+    }
+  ]
+}

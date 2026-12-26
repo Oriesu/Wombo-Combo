@@ -104,9 +104,8 @@ python3 -m scripts.localization.audit_yo_nunca_locales --out /tmp/never-have-i-e
 The asset layout verifier checks directory and file declarations in the asset packages and the selected local dependencies of each application. Use a full Git checkout and stage canonical resources under `app/assets/`; maintain the relevant package manifests when adding directories or individual exceptions. The media audit is read-only; inspect dynamic asset paths before removing candidates. For interface editing, use the canonical ARB workflow described in [UI localization](ui-localization.md). The root entry point `dart scripts/generate_ui_localizations.dart` is an alias for the generator.
 
 ```sh
-python3 -m scripts.impostor.verify_impostor_game_data
+python3 -m scripts.impostor.verify_impostor_game_data --regional-report /tmp/impostor-regional.json
 python3 -m scripts.impostor.audit_impostor_coverage
-python3 -m scripts.impostor.report_impostor_coverage
 ```
 
 Impostor draft review CSVs use `scripts/impostor_review/`. See [Game localization](game-localization.md) for linguistic review requirements.

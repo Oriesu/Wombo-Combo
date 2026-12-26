@@ -56,7 +56,7 @@ Each locale uses 300 app/similar word pairs. A pair must meet all three linguist
 - The terms have a clear, playable semantic association while remaining distinguishable.
 - The combined 600 terms contain no normalized collisions, with 300 distinct pairs.
 
-Unlike ordinary translated prompts, independent Impostor vocabularies need not be literal translations of the Spanish pair at each index. Preserve the semantic slot and regional substitution contracts where the validator requires them. Keep corresponding pairs aligned across the two canonical content sets and do not reorder a locale independently.
+Unlike ordinary translated prompts, independent Impostor vocabularies need not be literal translations of the Spanish pair at each index. Keep the semantic slot and use culturally appropriate equivalents when regional food, personalities, cultural objects or colloquial terminology differ. Regional adaptations are not confined to a fixed list of indices. Keep corresponding pairs aligned across the two canonical content sets and do not reorder a locale independently.
 
 Do not treat an automatically generated combination, affix or grammatical construction as a valid pair solely because it passes uniqueness checks. Verify spelling, morphology, agreement, regional usage, meanings and association for every pair. For languages with noun classes or complex inflection, verify the complete construction in context. Keep uncertain pairs pending until supported by reliable evidence.
 
@@ -65,11 +65,10 @@ Do not treat an automatically generated combination, affix or grammatical constr
 ```sh
 python3 -m scripts.impostor.verify_impostor_game_data
 python3 -m scripts.impostor.audit_impostor_coverage
-python3 -m scripts.impostor.report_impostor_coverage
 python3 -m unittest discover -s scripts/impostor -t .
 ```
 
-The structural validator checks required catalogs, 300-pair cardinality, normalized uniqueness, Spanish ordering, reviewed regional positions and platform parity. Missing vocabularies can use the English fallback at runtime. Coverage and structural correctness do not certify linguistic quality.
+The shared coverage checks require all catalogs, 300 pairs, 600 normalized distinct terms and identical lists between platforms. The validator also checks Spanish ordering and detects exact pairs moved to another semantic position. Use `--regional-report /tmp/impostor-regional.json` to record the exact original and regional pair at each changed position. A reviewed JSON record may be supplied using `--reviews FILE` with the pair, locale, reference locale, index, `kind` (lexical or cultural) and `reason`; `--require-reviewed-regional` fails if any change lacks such review. Structural correctness is not a guarantee of linguistic or cultural appropriateness, and regional equivalences are not restricted by a historical index whitelist.
 
 For manual review, retain the exact common and similar terms, index, lexical source, meaning, grammatical evidence, regional usage, association and review status. Approve a pair only when all requirements are supported. Use NFKC normalization, trimming and case-folding when checking collisions. Review the entire locale before declaring it approved.
 
