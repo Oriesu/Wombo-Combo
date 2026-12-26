@@ -254,7 +254,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          239
+          299
         ]
       ]
     },
@@ -470,12 +470,61 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 236,
       "original": "2017-yilgi Kataloniya Respublikasidan ham qisqa davom etadigan 3 ta narsani ayt",
       "propuesta": "Mashhurlarning nikohidan ham qisqa davom etadigan 3 ta narsani ayt"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 254,
+      "original": "Erasmusga borib, ko‘proq seks qilishing aniq bo‘lgan 3 ta manzilni ayt",
+      "propuesta": "Talaba almashinuvi dasturida ko‘proq seks qilishing aniq bo‘lgan 3 ta manzilni ayt"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 256,
+      "original": "Transportda biletsiz ushlansang aytadigan 3 ta bahonangni ayt",
+      "propuesta": "Poyezdda chiptasiz ushlansang aytadigan 3 ta bahonani ayt"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 270,
+      "original": "Dumbani qattiq qisadigan 3 ta vaziyatni ayt",
+      "propuesta": "Dumbangni qattiq qisadigan 3 ta vaziyatni ayt"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 271,
+      "original": "Mahalladagi «bezori»ga mos 3 ta ismni ayt",
+      "propuesta": "Kecha-yu kunduz bazmda yuradigan qiz yoki yigitga mos 3 ta ism ayt"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 276,
+      "original": "Nimfoman odam bilan yurishning 3 ta muammosini ayt",
+      "propuesta": "Seksga qaram odam bilan yurishning 3 ta muammosini ayt"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 289,
+      "original": "Maktabda ko‘chirishning 3 ta usulini ayt",
+      "propuesta": "Maktabda imtihon yoki nazoratda aldashning 3 ta usulini ayt"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 298,
+      "original": "Bir yil jinsiy aloqasiz yashagandan keyin yuz berishi mumkin bo‘lgan 3 ta narsani tasavvur qil",
+      "propuesta": "Bir yil sekssiz yashagandan keyin yuz berishi mumkin bo‘lgan 3 ta narsani tasavvur qil"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    240
+    300
   ]
 }
 <!-- AUDIT-END -->
