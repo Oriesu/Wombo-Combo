@@ -262,7 +262,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          79
+          159
         ]
       ]
     },
@@ -814,12 +814,446 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 79,
       "original": "ⵉⵏⵉ 3 ⵏ ⵜⵎⵙⴰⵔⵉⵏ ⵃⵎⴰ ⴰⴷ ⵜⵙⵙⵉⵡⵙⵄⴷ anus",
       "propuesta": "ⵉⵏⵉ 3 ⵏ ⵉⴱⴻⵔⴷⴰⵏ ⵃⵎⴰ ⴰⴷ ⵜⵙⵙⵉⵡⵙⵄⴷ ⵜⵇⴱⴰ ⵏ ⵓⵛⴻⴼⴼⴰⵔ ⵏⵏⴽ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "challenges123",
+      "indice": 81,
+      "original": "ⵉⵏⵉ 3 ⵏ ⵜⵎⵙⴰⵔⵉⵏ ⵃⵎⴰ ⴰⴷ ⵜⴼⴼⵔⴷ fart",
+      "propuesta": "ⵉⵏⵉ 3 ⵏ ⵉⴱⴻⵔⴷⴰⵏ ⵃⵎⴰ ⴰⴷ ⵜⴼⴼⵔⴷ ⵢⴰⵏ ⵓⴼⴻⵟⵟⵓ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "challenges123",
+      "indice": 82,
+      "original": "ⵉⵏⵉ 3 ⵏ ⵜⵎⵙⴰⵔⵉⵏ ⵃⵎⴰ ⴰⴷ ⵜⵔⵡⵍⴷ ⵙⴳ prison",
+      "propuesta": "ⵉⵏⵉ 3 ⵏ ⵉⴱⴻⵔⴷⴰⵏ ⵃⵎⴰ ⴰⴷ ⵜⵔⵡⵍⴷ ⵙⴳ ⵍⵃⴱⵙ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "challenges123",
+      "indice": 83,
+      "original": "ⵉⵏⵉ 3 ⵏ ⵜⵎⵙⴰⵔⵉⵏ ⵃⵎⴰ ⴰⴷ ⵜⵙⵙⵉⴷⵔⵉⵙⴷ accident",
+      "propuesta": "ⵉⵏⵉ 3 ⵏ ⵉⴱⴻⵔⴷⴰⵏ ⵃⵎⴰ ⴰⴷ ⵜⴳⵉⴷ ⴰⵎⵣⵓⵏ ⵜⵍⵍⴰ ⵃⴰⴷⵉⵜⴰ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "challenges123",
+      "indice": 84,
+      "original": "ⵉⵏⵉ 3 ⵏ ⵜⵎⵙⴰⵔⵉⵏ ⵃⵎⴰ ⴰⴷ ⵜⵙⵙⵓⴼⵖⴷ hookup ⵏ ⵉⴹ ⵉⵣⵔⵉⵏ ⵙⴳ ⵓⵅⵅⴰⵎ ⵏⵏⴽ",
+      "propuesta": "ⵉⵏⵉ 3 ⵏ ⵉⴱⴻⵔⴷⴰⵏ ⵃⵎⴰ ⴰⴷ ⵜⵙⵙⵓⴼⵖⴷ ⵙⴳ ⵓⵅⵅⴰⵎ ⵏⵏⴽ ⵢⴰⵏ ⵍⵍⵉ ⵜⵎⵍⵉⵍⵉⴷ ⴷ ⵉⴹ ⵉⵣⵔⵉⵏ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "challenges123",
+      "indice": 85,
+      "original": "ⵉⵏⵉ 3 ⵏ ⵜⵎⵙⴰⵔⵉⵏ ⵃⵎⴰ ⴰⴷ ⵜⵓⵖⴰⵍⴷ viral",
+      "propuesta": "ⵉⵏⵉ 3 ⵏ ⵉⴱⴻⵔⴷⴰⵏ ⵃⵎⴰ ⴰⴷ ⵜⵎⵛⴰⵀⵕⴷ ⵖ ⵜⵏⴻⵣⴷⴰⵢⵉⵏ ⵜⵉⵏⴰⵎⵓⵏⵉⵏ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "challenges123",
+      "indice": 86,
+      "original": "ⵉⵏⵉ 3 ⵏ ⵜⵎⵙⴰⵔⵉⵏ ⵃⵎⴰ ⴰⴷ ⵜⴰⵡⵉⴷ drogue ⵙ ⵓⴼⴼⵉⵔ",
+      "propuesta": "ⵉⵏⵉ 3 ⵏ ⵉⴱⴻⵔⴷⴰⵏ ⵃⵎⴰ ⴰⴷ ⵜⴰⵡⵉⴷ ⴷⵔⵓⴳⴰⵜ ⵙ ⵓⴼⴼⵉⵔ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "challenges123",
+      "indice": 87,
+      "original": "ⵉⵏⵉ 3 ⵏ ⵜⵎⵙⴰⵔⵉⵏ ⵃⵎⴰ ⴰⴷ ⵜⴰⴼⴷ virgin ⵏ soirée",
+      "propuesta": "ⵉⵏⵉ 3 ⵏ ⵉⴱⴻⵔⴷⴰⵏ ⵃⵎⴰ ⴰⴷ ⵜⴰⴼⴷ ⵢⴰⵏ ⵍⵍⵉ ⵓⵔ ⵉⵙⴽⴻⵔ ⵊⵊⵉⵏ ⵍⵄⴰⵍⴰⵇⴰ ⵏ ⵍⵊⵉⵏⵙ ⵖ ⵍⴼⵉⵙⵀⵜⴰ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "challenges123",
+      "indice": 88,
+      "original": "ⵉⵏⵉ 3 ⵏ ⵜⵎⵙⴰⵔⵉⵏ ⵃⵎⴰ ⴰⴷ ⵜⵙⵙⴽⵛⵎⴷ alcohol ⵙ nightclub ⴱⵍⴰ ⵎⴰ ⴽ ⵥⵕⴰⵏ",
+      "propuesta": "ⵉⵏⵉ 3 ⵏ ⵉⴱⴻⵔⴷⴰⵏ ⵃⵎⴰ ⴰⴷ ⵜⵙⵙⴽⵛⵎⴷ ⵛⵛⵔⴰⴱ ⵙ ⴷⵉⵙⵛⵓⵜⵀèⵇⵓⴻ ⵙ ⵙⵙⵉⵔ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "challenges123",
+      "indice": 89,
+      "original": "ⵉⵏⵉ 3 ⵏ ⵜⵎⵙⴰⵔⵉⵏ ⵃⵎⴰ ⴰⴷ ⵜⴼⴼⵔⴷ hickey",
+      "propuesta": "ⵉⵏⵉ 3 ⵏ ⵉⴱⴻⵔⴷⴰⵏ ⵃⵎⴰ ⴰⴷ ⵜⴼⴼⵔⴷ ⵙⵓçⵓⵏ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "challenges123",
+      "indice": 90,
+      "original": "ⵉⵏⵉ 3 ⵏ ⵜⵎⵙⴰⵔⵉⵏ ⵏ paiement ⵉⵖ ⵓⵔ ⴷⴰⵔⴽ carte ⵓⵍⴰ cash",
+      "propuesta": "ⵉⵏⵉ 3 ⵏ ⵉⴱⴻⵔⴷⴰⵏ ⵏ ⵓⵅⵍⵍⴰⵚ ⵉⵖ ⵓⵔ ⴷⴰⵔⴽ ⵛⴰⵔⵜⴻ ⵓⵍⴰ ⴼⵍⵓⵙ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "challenges123",
+      "indice": 91,
+      "original": "ⵉⵏⵉ 3 ⵏ ⵜⵎⵙⴰⵔⵉⵏ ⵏ ⵓⴼⵙⴰⵔ ⵏ virginité",
+      "propuesta": "ⵉⵏⵉ 3 ⵏ ⵉⴱⴻⵔⴷⴰⵏ ⵃⵎⴰ ⴰⴷ ⵜⴹⴻⵢⵢⵄⴷ ⵍⵄⵓⴷⵔⵉⵢⴰ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "challenges123",
+      "indice": 92,
+      "original": "ⵉⵏⵉ 3 ⵏ ⵜⵎⴰⵜⴰⵔⵉⵏ ⵉ ⵜⵙⵙⵏⴷ ⵙⵉⵙⵏⵜ far-right/fascist",
+      "propuesta": "ⵉⵏⵉ 3 ⵏ ⵜⵎⴰⵜⴰⵔⵉⵏ ⵉ ⵜⵙⵙⵏⴷ ⵙⵉⵙⵏⵜ ⵢⴰⵏ ⵏ ⵍⵢⴻⵎⵉⵏ ⵍⵎⵓⵜⴻⵜⴰⵔⵔⵉⴼ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "challenges123",
+      "indice": 93,
+      "original": "ⵉⵏⵉ 3 ⵏ ⵜⵎⴰⵜⴰⵔⵉⵏ ⵉ ⵜⵙⵙⵏⴷ ⵙⵉⵙⵏⵜ fuckboy/mujeriego",
+      "propuesta": "ⵉⵏⵉ 3 ⵏ ⵜⵎⴰⵜⴰⵔⵉⵏ ⵉ ⵜⵙⵙⵏⴷ ⵙⵉⵙⵏⵜ fuckboy ⵏⵖ ⵢⴰⵏ ⵍⵍⵉ ⵉⴼⵍⵉⵔⵜⵉ ⴷ ⵜⵎⵖⴰⵔⵉⵏ ⴰⴽⴽ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "challenges123",
+      "indice": 94,
+      "original": "ⵉⵏⵉ 3 ⵏ ⵜⵎⵙⴰⵔⵉⵏ ⵏ ⵜⵓⴽⴽⵯⵙⴰ ⴳ supermarché",
+      "propuesta": "ⵉⵏⵉ 3 ⵏ ⵉⴱⴻⵔⴷⴰⵏ ⵏ ⵜⵓⴽⴽⵯⵙⴰ ⵖ ⵙⵓⵒⴻⵔⵎⴰⵔⵛⵀé"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "challenges123",
+      "indice": 95,
+      "original": "ⵉⵏⵉ 3 ⵏ ⵜⵎⴰⵜⴰⵔⵉⵏ ⵉ ⵜⵙⵙⵏⴷ ⵙⵉⵙⵏⵜ ⵎⴰⵙ ⵉⴽⵛⵎ ⵙ ⵓⴳⴰⴷⵉⵔ",
+      "propuesta": "ⵉⵏⵉ 3 ⵏ ⵜⵎⴰⵜⴰⵔⵉⵏ ⵉ ⵜⵙⵙⵏⴷ ⵙⵉⵙⵏⵜ ⵎⴰⵙ ⵉⴽⵛⵎ ⴰⵔ ⵍⵇⴰⵄ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "challenges123",
+      "indice": 96,
+      "original": "ⵉⵏⵉ 3 ⵏ ⵜⵎⵙⴰⵔⵉⵏ ⵃⵎⴰ ⴰⴷ ⵜⵙⵙⵔⵙⴷ ⵢⴰⵏ ⵓⵎⵉ ⴳ pare-brise",
+      "propuesta": "ⵉⵏⵉ 3 ⵏ ⵉⴱⴻⵔⴷⴰⵏ ⵃⵎⴰ ⴰⴷ ⵜⵖⵓⵎⴷ ⵢⴰⵏ ⵜⵇⴱⴰ ⵖ ⵒⴰⵔⴻ-ⴱⵔⵉⵙⴻ ⵏ ⵟⵟⵓⵎⵓⴱⵉⵍ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "challenges123",
+      "indice": 97,
+      "original": "ⵉⵏⵉ 3 ⵏ ⵜⵉⵏⴰⵡⵉⵏ ⵏ barman",
+      "propuesta": "ⵉⵏⵉ 3 ⵏ ⵜⵉⴼⵢⴰⵔ ⵉ ⴷ ⵢⴻⵜⵜⵉⵏⵉ ⵢⴰⵏ ⵍⵍⵉ ⵉⵙⵙⵏ ⴰⴷ ⵉⴼⵍⵉⵔⵜⵉ ⴷ ⵎⵉⴷⴷⵏ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "challenges123",
+      "indice": 99,
+      "original": "ⵉⵏⵉ 3 ⵏ ⵜⵉⵏⴰⵡⵉⵏ ⵉⵙⵙⵓⵙⵏ ⴳ entretien d'embauche ⴷ ⴳ soirée sex-toys",
+      "propuesta": "ⵉⵏⵉ 3 ⵏ ⵜⵉⴼⵢⴰⵔ ⵉⵣⵎⵔⵏ ⴰⴷ ⵜⵏⵜ ⵜⵉⵏⵉⴷ ⵖ ⴻⵏⵜⵔⴻⵜⵉⴻⵏ ⵏ ⵜⵡⵓⵔⵉ ⴷ ⵖ ⵍⴼⵉⵙⵀⵜⴰ ⵏ ⵙⴻⵅ-ⵜⵓⵢⵙ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "challenges123",
+      "indice": 100,
+      "original": "ⵉⵏⵉ 3 ⵏ ⵉⵎⵓⴽⵔⵉⵙⵏ ⵏ sex ⴳ ⵟⵟⵓⵎⵓⴱⵉⵍ",
+      "propuesta": "ⵉⵏⵉ 3 ⵏ ⵉⵎⵓⴽⵔⵉⵙⵏ ⵏ ⵍⵄⴰⵍⴰⵇⴰ ⵏ ⵍⵊⵉⵏⵙ ⵖ ⵟⵟⵓⵎⵓⴱⵉⵍ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "challenges123",
+      "indice": 101,
+      "original": "ⵉⵏⵉ 3 ⵏ liquides ⵉ ⵜⵣⵎⵔⴷ ⴰⴷ ⴳⵉⵙⵏ ⵜⵙⵙⵉⵔⴷⴷ",
+      "propuesta": "ⵉⵏⵉ 3 ⵏ ⵜⵖⴰⵡⵙⵉⵡⵉⵏ ⵉⵙⵍⴰⵏ ⵉ ⵜⵣⵎⵔⴷ ⴰⴷ ⴳⵉⵙⵏ ⵜⵙⵙⵉⵔⴷⴷ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "challenges123",
+      "indice": 102,
+      "original": "ⵉⵏⵉ 3 ⵏ ⵜⵎⵙⴰⵔⵉⵏ ⵜⵉⵔⵎⵉⵜⵉⵏ ⵉ ⵜⵙⴽⵔⴷ ⵃⵎⴰ ⴰⴷ ⵜⴰⴼⴷ sex",
+      "propuesta": "ⵉⵏⵉ 3 ⵏ ⵜⵎⵙⴰⵔⵉⵏ ⵏ ⵍⵃⵎⴰⵇⵜ ⵉ ⵜⵙⴽⵔⴷ ⵃⵎⴰ ⴰⴷ ⵜⴰⴼⴷ ⵍⵄⴰⵍⴰⵇⴰ ⵏ ⵍⵊⵉⵏⵙ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "challenges123",
+      "indice": 103,
+      "original": "ⵉⵏⵉ 3 ⵏ ⵉⵎⴽⴰⵏ ⵉ ⵜⴼⴼⵔⴷ condoms ⵃⵎⴰ ⵓⵔ ⵜⵏ ⵜⵥⵕⵔ ⵉⵎⵎⴰ ⵏⵏⴽ",
+      "propuesta": "ⵉⵏⵉ 3 ⵏ ⵉⵎⴽⴰⵏ ⵉ ⵜⴼⴼⵔⴷ ⵒⵔéⵙⴻⵔⵠⴰⵜⵉⴼⵙ ⵃⵎⴰ ⵓⵔ ⵜⵏ ⵜⵥⵕⵔ ⵉⵎⵎⴰ ⵏⵏⴽ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "challenges123",
+      "indice": 104,
+      "original": "ⵉⵏⵉ 3 ⵏ ⵉⵎⴽⴰⵏ ⴳ ⵜⵙⵙⵓⴼⵖⴷ vomi",
+      "propuesta": "ⵉⵏⵉ 3 ⵏ ⵉⵎⴽⴰⵏ ⵉ ⴳ ⵜⵇⵢⵉⴹ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "challenges123",
+      "indice": 105,
+      "original": "ⵉⵏⵉ 3 ⵏ ⵉⵎⴽⴰⵏ ⵉ ⵜⵔⵉⴷ ⴰⴷ ⴳⵉⵙⵏ ⵜⵙⴽⵛⵎⴷ membre ⵏⵏⴽ ⵉⴹ ⴰⴷ",
+      "propuesta": "ⵉⵏⵉ 3 ⵏ ⵉⵎⴽⴰⵏ ⵉ ⵜⵔⵉⴷ ⴰⴷ ⴳⵉⵙⵏ ⵜⵙⴽⵛⵎⴷ ⵍⵄⴰⵡⵔⴰ ⵏⵏⴽ ⵉⴹ ⴰⴷ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "challenges123",
+      "indice": 106,
+      "original": "ⵉⵏⵉ 3 ⵏ ⵉⵎⴽⴰⵏ ⵉⵙⵙⵡⵀⴰⵎⵏ ⵉ masturbation",
+      "propuesta": "ⵉⵏⵉ 3 ⵏ ⵉⵎⴽⴰⵏ ⵉⵙⵙⵡⵀⴰⵎⵏ ⵃⵎⴰ ⴰⴷ ⵜⵙⴽⵔⴷ ⵍⵎⵓⵜⵄⴰ ⵉ ⵢⵉⵅⴼ ⵏⵏⴽ ⵙ ⵓⴼⵓⵙ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "challenges123",
+      "indice": 107,
+      "original": "ⵉⵏⵉ 3 ⵏ ⵜⵎⵙⴰⵔⵉⵏ ⵏ blowjob/oral",
+      "propuesta": "ⵉⵏⵉ 3 ⵏ ⵉⴱⴻⵔⴷⴰⵏ ⵏ ⵍⵄⴰⵍⴰⵇⴰ ⵏ ⵍⵊⵉⵏⵙ ⵙ ⵉⵎⵉ ⵉ ⵓⵔⴳⴰⵣ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "challenges123",
+      "indice": 108,
+      "original": "ⵉⵏⵉ 3 ⵏ ⵜⵎⵙⴰⵔⵉⵏ ⵃⵎⴰ ⴰⴷ ⵜⵙⵙⵓⵔⴼⴷ érection ⵏ ⵜⵉⴼⴰⵡⵜ",
+      "propuesta": "ⵉⵏⵉ 3 ⵏ ⵉⴱⴻⵔⴷⴰⵏ ⵃⵎⴰ ⴰⴷ ⵜⵅⴷⵎⴷ ⴷ ⵍⵉⵏⵜⵉⵚⴰⴱ ⵏ ⵚⵚⴱⴻⵃ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "challenges123",
+      "indice": 112,
+      "original": "ⵉⵏⵉ 3 ⵏ ⵜⵉⵣⵉⵡⵉⵏ ⵉⴼⵓⵍⴽⵉⵏ ⴳ WC",
+      "propuesta": "ⵉⵏⵉ 3 ⵏ ⵜⵉⵣⵉⵡⵉⵏ ⵉⴼⵓⵍⴽⵉⵏ ⵖ ⵜⵓⵉⵍⴻⵜⵜⴻ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "challenges123",
+      "indice": 114,
+      "original": "ⵉⵏⵉ 3 ⵏ ⵜⵉⵣⵉⵡⵉⵏ ⵉ ⵜⵙⵙⵉⵡⵍⴷ ‘Dima Maghrib!’",
+      "propuesta": "ⵉⵏⵉ 3 ⵏ ⵜⵉⵣⵉⵡⵉⵏ ⵉ ⵜⵄⴻⵢⵢⴻⴹ «Dima Maghrib!»"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "challenges123",
+      "indice": 115,
+      "original": "ⵉⵏⵉ 3 ⵏ ⵜⵉⵣⵉⵡⵉⵏ ⵉ ⵜⵙⵙⵔⴳⴷ date ⵏⵏⴽ ⴰⴷ ⵉⵅⵍⵍⵚ",
+      "propuesta": "ⵉⵏⵉ 3 ⵏ ⵜⵉⵣⵉⵡⵉⵏ ⵉ ⵜⵊⵊⵉⴷ ⵢⴰⵏ ⵍⵍⵉ ⵜⵎⵍⵉⵍⵉⴷ ⴰⴷ ⵉⵅⵍⵍⵚ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "challenges123",
+      "indice": 117,
+      "original": "ⵉⵏⵉ 3 ⵏ ⵜⵉⵣⵉⵡⵉⵏ ⵉⴼⵓⵍⴽⵉⵏ ⵉ masturbation",
+      "propuesta": "ⵉⵏⵉ 3 ⵏ ⵜⵉⵣⵉⵡⵉⵏ ⵉⴼⵓⵍⴽⵉⵏ ⵃⵎⴰ ⴰⴷ ⵜⵙⴽⵔⴷ ⵍⵎⵓⵜⵄⴰ ⵉ ⵢⵉⵅⴼ ⵏⵏⴽ ⵙ ⵓⴼⵓⵙ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "challenges123",
+      "indice": 118,
+      "original": "ⵉⵏⵉ 3 ⵏ ⵜⵉⵣⵉⵡⵉⵏ ⵉⴼⵓⵍⴽⵉⵏ ⵉ selfie ⴰⵔⵔⴰⵡ",
+      "propuesta": "ⵉⵏⵉ 3 ⵏ ⵜⵉⵣⵉⵡⵉⵏ ⵉⴼⵓⵍⴽⵉⵏ ⵃⵎⴰ ⴰⴷ ⵜⵙⴽⵔⴷ ⵜⴰⵡⵍⴰⴼⵜ ⵏ ⵢⵉⵅⴼ ⵏⵏⴽ ⴱⵍⴰ ⵍⵃⵡⴰⵢⴻⵊ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "challenges123",
+      "indice": 120,
+      "original": "ⵉⵏⵉ 3 ⵏ ⵙⵙⴱⴰⴱ ⵃⵎⴰ ⴰⴷ ⵜⵙⵓⵎⴷ ⴰⴹⴰⴹ ⵏⵏⴽ",
+      "propuesta": "ⵉⵏⵉ 3 ⵏ ⵙⵙⴱⴰⴱ ⵃⵎⴰ ⴰⴷ ⵜⵙⵙⵓⴷⴷ ⴰⴹⴰⴹ ⵏⵏⴽ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "challenges123",
+      "indice": 121,
+      "original": "ⵉⵏⵉ 3 ⵏ ⵙⵙⴱⴰⴱ ⵃⵎⴰ ⴰⴷ ⵜⴷⴷⵓⴷ ⵙ nightclub ⵜⵔⵣⵣⵓⴷ hookup",
+      "propuesta": "ⵉⵏⵉ 3 ⵏ ⵙⵙⴱⴰⴱ ⵃⵎⴰ ⴰⴷ ⵜⴷⵓⵔⴷ ⵖ ⴷⵉⵙⵛⵓⵜⵀèⵇⵓⴻ, ⵜⵔⵣⵣⵓⴷ ⵖⴼ ⵢⴰⵏ ⴰⴷ ⵜⵎⵓⵛⵓⵜ ⴷ ⵉⴷ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "challenges123",
+      "indice": 122,
+      "original": "ⵉⵏⵉ 3 ⵏ ⵙⵙⴱⴰⴱ ⵃⵎⴰ ⴰⴷ ⵜⴳⴷ ⴰⵔⵔⴰⵡ ⴳ musée",
+      "propuesta": "ⵉⵏⵉ 3 ⵏ ⵙⵙⴱⴰⴱ ⵃⵎⴰ ⴰⴷ ⵜⵉⵍⵍⵉⴷ ⵄⵔⵢⴰⵏ ⵖ ⵎⵓⵙéⴻ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "challenges123",
+      "indice": 125,
+      "original": "ⵉⵏⵉ 3 ⵏ ⵙⵙⴱⴰⴱ ⵃⵎⴰ ⴰⴷ ⵜⵙⵎⵓⵔⴷ ⴳ concours TV",
+      "propuesta": "ⵉⵏⵉ 3 ⵏ ⵙⵙⴱⴰⴱ ⵃⵎⴰ ⴰⴷ ⵜⵙⵎⵓⵔⴷ ⵖ ⵒⵔⵓⴳⵔⴰⵎⵎⴻ ⵏ ⵓⵔⴰⵔ ⵖ TV"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "challenges123",
+      "indice": 126,
+      "original": "ⵉⵏⵉ 3 ⵏ ⵙⵙⴱⴰⴱ ⵃⵎⴰ ⴰⴷ ⵜⵙⵎⵓⵔⴷ ⴳ dating show",
+      "propuesta": "ⵉⵏⵉ 3 ⵏ ⵙⵙⴱⴰⴱ ⵃⵎⴰ ⴰⴷ ⵜⵙⵎⵓⵔⴷ ⵖ ⵒⵔⵓⴳⵔⴰⵎⵎⴻ ⵏ ⵔⴻⵏⴷⴻⵣ-ⵠⵓⵓⵙ ⵏ ⵜⴰⵢⵔⵉ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "challenges123",
+      "indice": 128,
+      "original": "ⵉⵏⵉ 3 ⵏ ⵙⵙⴱⴰⴱ ⵏ hémorroïdes",
+      "propuesta": "ⵉⵏⵉ 3 ⵏ ⵙⵙⴱⴰⴱ ⵉⵎⵉ ⴷⴰⵔⴽ ⵍⴱⵡⴰⵙⵉⵔ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "challenges123",
+      "indice": 129,
+      "original": "ⵉⵏⵉ 3 ⵏ ⵙⵙⴱⴰⴱ ⵃⵎⴰ ⴰⴷ ⵜⴷⴷⵓⴷ ⵙ date ⴷ ⵢⴰⵏ ⵓⵔⴳⴰⵣ ⵏ 85 ⵏ ⵉⵙⴳⴳⵯⴰⵙⵏ",
+      "propuesta": "ⵉⵏⵉ 3 ⵏ ⵙⵙⴱⴰⴱ ⵃⵎⴰ ⴰⴷ ⵜⵎⵍⵉⵍⵉⴷ ⵙ ⵏⵉⵢⵢⴻⵜ ⵏ ⵜⴰⵄⴰⵔⵓⴼ ⴷ ⵢⴰⵏ ⵓⵔⴳⴰⵣ ⵏ 85 ⵏ ⵉⵙⴳⴳⵯⴰⵙⵏ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "challenges123",
+      "indice": 130,
+      "original": "ⵉⵏⵉ 3 ⵏ ⵙⵙⴱⴰⴱ ⵏ érection ⴳ ⵓⵎⴽⴰⵏ ⵏ funérailles",
+      "propuesta": "ⵉⵏⵉ 3 ⵏ ⵙⵙⴱⴰⴱ ⵏ ⵍⵉⵏⵜⵉⵚⴰⴱ ⵖ ⴷⴰⵔ ⵏ ⵍⵊⴰⵏⴰⵣⴰ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "challenges123",
+      "indice": 131,
+      "original": "ⵉⵏⵉ 3 ⵏ ⵉⵎⵎⵓⵖⵏ ⵉ ⵜⵣⵎⵔⴷ ⴰⴷ ⵜⵙⵙⴽⵛⵎⴷ ⴳ ‘fente du plombier’",
+      "propuesta": "ⵉⵏⵉ 3 ⵏ ⵜⵖⴰⵡⵙⵉⵡⵉⵏ ⵉ ⵜⵣⵎⵔⴷ ⴰⴷ ⵜⵙⵙⴽⵛⵎⴷ ⵖ ⵜⵇⴱⴰ ⵏ ⵜⴻⵔⵎⴰ ⵏ ⵒⵍⵓⵎⴱⵉⴻⵔ ⵉ ⵉⴽⵏⴰ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "challenges123",
+      "indice": 132,
+      "original": "ⵉⵏⵉ 3 ⵏ ⵉⵎⵎⵓⵖⵏ ⵉ ⵜⵔⵉⴷ ⴰⴷ ⵜⵙⵎⵔⵙⴷ ⴳ sex",
+      "propuesta": "ⵉⵏⵉ 3 ⵏ ⵜⵖⴰⵡⵙⵉⵡⵉⵏ ⵉ ⵜⵔⵉⴷ ⴰⴷ ⵜⵙⵎⵔⵙⴷ ⵖ ⵍⵄⴰⵍⴰⵇⴰ ⵏ ⵍⵊⵉⵏⵙ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "challenges123",
+      "indice": 133,
+      "original": "ⵉⵏⵉ 3 ⵏ ⵜⵎⵓⵔⴰ ⵉⴱⴷⴰⵏ ⵉⵙⵎ ⵏⵏⵙⵏⵜ ⵙ G",
+      "propuesta": "ⵉⵏⵉ 3 ⵏ ⵜⵎⵓⵔⴰ ⵉⴱⴷⴰⵏ ⵉⵙⵎ ⵏⵏⵙⵏⵜ ⵙ ⴳ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "challenges123",
+      "indice": 136,
+      "original": "ⵉⵏⵉ 3 ⵏ ⵉⵎⴷⴷⴰⵏ ⵉ ⵉⵅⵚⵚⴰ ⴰⴷ ⴷⴷⵓⵏ ⵉ Turkey ⵉ greffe de cheveux",
+      "propuesta": "ⵉⵏⵉ 3 ⵏ ⵎⵉⴷⴷⵏ ⵉ ⵉⵅⵚⵚⴰ ⴰⴷ ⴷⴷⵓⵏ ⵖⵔ ⵜⵓⵔⴽⵉⵢⴰ ⵃⵎⴰ ⴰⴷ ⵙⵔⵙⵏ ⴰⵣⵣⴰⵔ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "challenges123",
+      "indice": 139,
+      "original": "ⵉⵏⵉ 3 ⵏ propositions ⵉ ⵜⵔⴰⵔⴰⴷ ⴼⴽⴰ ⵙ ‘ⵢⴰⵀ’",
+      "propuesta": "ⵉⵏⵉ 3 ⵏ ⵉⵇⵜⵉⵔⴰⵃⴰⵜ ⵉ ⵜⵔⴰⵔⴰⴷ ⴼⴽⴰ ⵙ «ⵢⴰⵀ»"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "challenges123",
+      "indice": 140,
+      "original": "ⵉⵏⵉ 3 ⵏ survival challenges ⵉ ⵜⵙⵙⵏⴷ ⵎⴰⵙ ⵜⵔⵏⵓⴷ ⴳⵉⵙⵏ",
+      "propuesta": "ⵉⵏⵉ 3 ⵏ ⵜⵉⵎⵙⵉⵣⵣⵉⵔⵉⵏ ⵏ ⵍⴱⵇⴰ ⵖ ⵜⵓⴷⵔⵜ ⵉ ⵜⵣⵎⵔⴷ ⴰⴷ ⵜⵔⴱⵃⴷ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "challenges123",
+      "indice": 141,
+      "original": "ⵉⵏⵉ 3 ⵏ ⵜⵎⵙⴰⵔⵉⵏ ⵜⵉⵅⵛⵏⵉⵏ ⴰⵎ ⴰⴷ ⵜⵙⴽⵔⴷ kaka ⴷ ⵓⵔ ⵜⴰⴼⴷ papier toilette",
+      "propuesta": "ⵉⵏⵉ 3 ⵏ ⵜⵎⵙⴰⵔⵉⵏ ⵜⵉⵅⵛⵏⵉⵏ ⴰⵎ ⴰⴷ ⵜⴹⴻⵃⵃⴷ ⴷ ⵓⵔ ⵜⴰⴼⴷ ⵒⴰⵒⵉⴻⵔ ⵜⵓⵉⵍⴻⵜⵜⴻ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "challenges123",
+      "indice": 142,
+      "original": "ⵉⵏⵉ 3 ⵏ ⵙⵙⴱⴰⴱ ⵃⵎⴰ ⴰⴷ ⵜⵙⴽⵔⴷ kaka ⴳ ⵓⴼⵓⵙ ⵏⵏⴽ",
+      "propuesta": "ⵉⵏⵉ 3 ⵏ ⵙⵙⴱⴰⴱ ⵃⵎⴰ ⴰⴷ ⵜⴹⴻⵃⵃⴷ ⵖ ⵓⴼⵓⵙ ⵏⵏⴽ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "challenges123",
+      "indice": 144,
+      "original": "ⵉⵏⵉ 3 ⵏ ⵙⵙⴱⴰⴱ ⵃⵎⴰ ⴰⴷ ⵜⴰⵡⵉⴷ beurre ⵉ date ⵏⵏⴽ ⴳ Tinder",
+      "propuesta": "ⵉⵏⵉ 3 ⵏ ⵙⵙⴱⴰⴱ ⵃⵎⴰ ⴰⴷ ⵜⴰⵡⵉⴷ ⵣⴻⴱⴷⴰ ⵉ ⵔⴻⵏⴷⴻⵣ-ⵠⵓⵓⵙ ⵏⵏⴽ ⵖ Tinder"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "challenges123",
+      "indice": 145,
+      "original": "ⵉⵏⵉ 3 ⵏ ⵙⵙⴱⴰⴱ ⵃⵎⴰ ⴰⴷ ⵜⵙⵙⴽⵛⵎⴷ pénis ⴳ fontaine de chocolat",
+      "propuesta": "ⵉⵏⵉ 3 ⵏ ⵙⵙⴱⴰⴱ ⵃⵎⴰ ⴰⴷ ⵜⵙⵙⴽⵛⵎⴷ ⵍⵄⴰⵡⵔⴰ ⵏⵏⴽ ⵖ ⴼⵓⵏⵜⴰⵉⵏⴻ ⵏ ⵛⵀⵓⵛⵓⵍⴰⵜ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "challenges123",
+      "indice": 146,
+      "original": "ⵉⵏⵉ 3 ⵏ ⵙⵙⴱⴰⴱ ⵃⵎⴰ ⴰⴷ ⵜⴽⴽⵙⴷ ⵜⵉⵡⵍⴰⴼⵉⵏ ⴷ ex ⵏⵏⴽ",
+      "propuesta": "ⵉⵏⵉ 3 ⵏ ⵙⵙⴱⴰⴱ ⵃⵎⴰ ⵓⵔ ⵜⴽⴽⵙⴷ ⵜⵉⵡⵍⴰⴼⵉⵏ ⴷ ⵓⵎⴷⴷⴰⴽⴽⵯⵍ ⵏⵏⴽ ⴰⵇⴱⵓⵔ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "challenges123",
+      "indice": 147,
+      "original": "ⵉⵏⵉ 3 ⵏ ⵙⵙⴱⴰⴱ ⵃⵎⴰ ⵓⵔ ⵜⵙⵍⵍⵉⵎⴷ mamelon",
+      "propuesta": "ⵉⵏⵉ 3 ⵏ ⵙⵙⴱⴰⴱ ⵃⵎⴰ ⵓⵔ ⵜⵍⵉⵇⵇⴷ ⵎⴰⵎⴻⵍⵓⵏ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "challenges123",
+      "indice": 148,
+      "original": "ⵉⵏⵉ 3 ⵏ ⵙⵙⴱⴰⴱ ⵃⵎⴰ ⴰⴷ ⵜⴼⴼⵔⴷ stories ⵏ Instagram ⵉ ⵢⴰⵏ",
+      "propuesta": "ⵉⵏⵉ 3 ⵏ ⵙⵙⴱⴰⴱ ⵃⵎⴰ ⴰⴷ ⵜⴼⴼⵔⴷ ⵙⵜⵓⵔⵉⴻⵙ ⵏ Instagram ⵉ ⵢⴰⵏ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "challenges123",
+      "indice": 149,
+      "original": "ⵉⵏⵉ 3 ⵏ ⵙⵙⴱⴰⴱ ⵃⵎⴰ ⴰⴷ ⵜⵙⵙⵉⵙⵙⵉⴷ ⴰⴼⵓⵙ ⵏⵏⴽ ⴷⴼⴼⵉⵔ ⵎⴰ ⵜⴽⵔⵛⴷ ⴰⴷⴷⴰⵔ",
+      "propuesta": "ⵉⵏⵉ 3 ⵏ ⵙⵙⴱⴰⴱ ⵃⵎⴰ ⴰⴷ ⵜⵙⴻⵎⵎⴹⴷ ⴰⴼⵓⵙ ⵏⵏⴽ ⴷⴼⴼⵉⵔ ⵏ ⵃⴻⴽⴽ ⵏ ⵜⴻⵔⵎⴰ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "challenges123",
+      "indice": 150,
+      "original": "ⵉⵏⵉ 3 ⵏ ⵙⵙⴱⴰⴱ ⵃⵎⴰ ⴰⴷ ⵜⵔⵣⵎⴷ compte OnlyFans",
+      "propuesta": "ⵉⵏⵉ 3 ⵏ ⵙⵙⴱⴰⴱ ⵃⵎⴰ ⴰⴷ ⵜⵔⵣⵎⴷ ⵛⵓⵎⵒⵜⴻ ⵏ OnlyFans"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "challenges123",
+      "indice": 152,
+      "original": "ⵉⵏⵉ 3 ⵏ ⵙⵙⴱⴰⴱ ⵉⵎⵉ compte OnlyFans ⵏ ⵓⵎⵓⵔⴰⵔ ⵉⵍⵍⴰⵏ ⵙ ⵓⵣⵍⵎⴰⴹ ⵏⵏⴽ ⵉⵍⴰ potentiel ⴰⵎⵇⵇⵔⴰⵏ",
+      "propuesta": "ⵉⵏⵉ 3 ⵏ ⵙⵙⴱⴰⴱ ⵉⵎⵉ ⵛⵓⵎⵒⵜⴻ ⵏ OnlyFans ⵏ ⵓⵎⵓⵔⴰⵔ ⵉⵍⵍⴰⵏ ⵙ ⵓⵣⵍⵎⴰⴹ ⵏⵏⴽ ⵉⵍⴰ ⵉⵎⴽⴰⵏ ⴰⵎⵇⵇⵔⴰⵏ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "challenges123",
+      "indice": 153,
+      "original": "ⵉⵏⵉ 3 ⵏ ⵙⵙⴱⴰⴱ ⵉⵎⵉ ⴽ ⴳⴰⵏ vu ⴱⵍⴰ réponse",
+      "propuesta": "ⵉⵏⵉ 3 ⵏ ⵙⵙⴱⴰⴱ ⵉⵎⵉ ⴽ ⴳⴰⵏ «ⵠⵓ» ⴱⵍⴰ ⵎⴰ ⴷ ⵔⵔⴰⵏ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "ⵉⵏⵉ 3 ⵏ ⵙⵙⴱⴰⴱ ⵃⵎⴰ ⴰⴷ ⵜⴱⴷⴷⵍⴷ sexual side/orientation",
+      "propuesta": "ⵉⵏⵉ 3 ⵏ ⵙⵙⴱⴰⴱ ⵃⵎⴰ ⴰⴷ ⵜⵎⵍⵉⵍⵉⴷ ⵙ ⵢⴰⵏ ⵏ ⵊⵉⵏⵙ ⵏⵏⴽ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "challenges123",
+      "indice": 156,
+      "original": "ⵉⵏⵉ 3 ⵏ ⵙⵙⴱⴰⴱ ⵃⵎⴰ ⴰⴷ ⵜⵙⵎⵔⵙⴷ ⵛⵧⵏⴷⵧⵎ ⵉⵜⵜⴰⵔⴰⵏ ⴳ ⵉⴹ",
+      "propuesta": "ⵉⵏⵉ 3 ⵏ ⵙⵙⴱⴰⴱ ⵃⵎⴰ ⴰⴷ ⵜⵙⵎⵔⵙⴷ ⵒⵔéⵙⴻⵔⵠⴰⵜⵉⴼ ⵍⵍⵉ ⵉⵜⵜⴰⵔⴰⵏ ⵜⴰⴼⴰⵡⵜ ⵖ ⵉⴹ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "challenges123",
+      "indice": 157,
+      "original": "ⵉⵏⵉ 3 ⵏ réactions ⵉⵖ ⴽ ⴰⴼⵏ ⵜⵅⴷⵄⴷ partner ⵏⵏⴽ",
+      "propuesta": "ⵉⵏⵉ 3 ⵏ ⵜⵉⵔⵉⵔⵉⵢⵉⵏ ⵉⵖ ⴽ ⴰⴼⵏ ⵜⵅⴷⵄⴷ ⴰⵎⴷⴷⴰⴽⴽⵯⵍ ⵏⵏⴽ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "challenges123",
+      "indice": 158,
+      "original": "ⵉⵏⵉ 3 ⵏ red flags ⵎⴽⴰⵏⵏⴰ ⵜⵙⵙⵏⴰⴷ ⵢⴰⵏ",
+      "propuesta": "ⵉⵏⵉ 3 ⵏ ⵜⵎⴰⵜⴰⵔⵉⵏ ⵏ ⵍⵅⴻⵜⴻⵔ ⵎⴽⴰⵏⵏⴰ ⵜⵙⵙⵏⴰⴷ ⵢⴰⵏ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "challenges123",
+      "indice": 159,
+      "original": "ⵉⵏⵉ 3 ⵏ ⵉⵍⵓⴳⵏ ⵉⵙⵙⵓⵖⴷⵏ ⵃⵎⴰ fuckbuddy ⴰⴷ ⵉⴷⴷⵓ ⵎⵍⵉⵃ",
+      "propuesta": "ⵉⵏⵉ 3 ⵏ ⵉⵍⵓⴳⵏ ⵉⵎⵣⵡⵓⵔⴰ ⵃⵎⴰ ⴰⴷ ⵜⴽⴻⵎⵎⴻⵍ ⵍⵄⴰⵍⴰⵇⴰ ⵏ ⵍⵊⵉⵏⵙ ⴱⵍⴰ ⵜⴰⵢⵔⵉ ⴳⴰⵔ ⵙⵉⵏ ⵉⵎⴷⴷⵓⴽⴽⴰⵍ"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    80
+    160
   ]
 }
 <!-- AUDIT-END -->
