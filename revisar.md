@@ -352,6 +352,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           180
         ]
+      ],
+      "retos": [
+        [
+          0,
+          94
+        ]
       ]
     }
   },
@@ -3624,12 +3630,131 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 179,
       "original": "你们一起去派对：谁最先睡着，谁会酒精中毒，谁会和主人上床？",
       "propuesta": "你们一起去派对：谁最先睡着，谁会喝到酒精中毒昏迷，谁会跟派对的组织者上床？"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "retos",
+      "indice": 0,
+      "original": "让 ---- 在你任何地方留下吻痕，不然喝3口",
+      "propuesta": "---- 要在你身上任选一个地方种草莓。如果对方不做，你喝3口。"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "retos",
+      "indice": 5,
+      "original": "----、---- 和 ---- 各打你一下。你决定让他们分别喝1、2或3口",
+      "propuesta": "----、---- 和 ---- 各扇你一巴掌。你决定让他们分别喝1、2或3口"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "retos",
+      "indice": 9,
+      "original": "干杯到底：把自己的酒一口喝完",
+      "propuesta": "倒霉了吧：把自己的酒一口气喝完"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "retos",
+      "indice": 28,
+      "original": "喝一杯醋 shot",
+      "propuesta": "一口干掉一小杯醋"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "retos",
+      "indice": 34,
+      "original": "每个玩家选择你的下一杯饮料应该包含的成分。",
+      "propuesta": "每位玩家各选一种配料，必须加进你下一杯酒里。"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "retos",
+      "indice": 36,
+      "original": "其他每位玩家都可以任选你身体一个部位咬一下。谁拒绝谁喝3口，别玩过头",
+      "propuesta": "其他每位玩家都要任选你身体一个部位咬一下。谁拒绝谁喝3口，别玩过头"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "retos",
+      "indice": 37,
+      "original": "其他每位玩家都可以任选你身体一个部位打一下。你也可以选择每人喝1口来代替",
+      "propuesta": "其他每位玩家都要任选你身体一个部位拍一下，否则由你喝酒，其他玩家有几个人，你就喝几口。"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "retos",
+      "indice": 38,
+      "original": "其他每位玩家都可以任选你身体一个部位舔一下。谁拒绝谁喝3口，别玩过头",
+      "propuesta": "其他每位玩家都要任选你身体一个部位舔一下。谁拒绝谁喝3口，别玩过头"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "retos",
+      "indice": 42,
+      "original": "把你最常用的聊天软件头像换成其他玩家选的照片，整晚不准换回去，不然喝4口",
+      "propuesta": "把微信头像换成其他玩家选的照片，整晚不准换回去，不然喝4口"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "retos",
+      "indice": 48,
+      "original": "打开社交平台，给刷到的第一张照片留言“太辣了🔥”",
+      "propuesta": "打开抖音，给刷到的第一条图文留言“太辣了🔥”"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "retos",
+      "indice": 52,
+      "original": "随机选一条社交平台动态，按大家指定的内容回复，不然喝3口",
+      "propuesta": "随机选一条微信朋友圈动态，按大家指定的内容评论，不然喝3口"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "retos",
+      "indice": 58,
+      "original": "讲一个关于自己的故事。其他人判断真假。多数人猜对，你喝2口；猜错的人各自喝",
+      "propuesta": "讲一个关于自己的故事。其他人判断真假。多数人猜对，你喝2口；否则猜错的玩家各自喝"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "retos",
+      "indice": 71,
+      "original": "打开社交媒体，给你看到的第一个非名人连续点赞5张照片，不然喝3口",
+      "propuesta": "打开抖音，给刷到的第一个非名人的5条作品点赞，不然喝3口"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "retos",
+      "indice": 77,
+      "original": "在聊天列表第一个私人对话里告白，不能是家人也不能是群聊，不然喝4口",
+      "propuesta": "向微信聊天列表里的第一个联系人告白，家人和群聊不算，不然喝4口"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "retos",
+      "indice": 79,
+      "original": "让 ---- 用你的社交账号发一条动态，直到游戏结束都不能删",
+      "propuesta": "让 ---- 用你的微信发一条朋友圈，直到游戏结束都不能删"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "retos",
+      "indice": 83,
+      "original": "让大家掐你、挠你痒20秒，或者干脆30秒。没得逃",
+      "propuesta": "让大家捏你、挠你痒20秒，或者干脆30秒。没得逃"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "retos",
+      "indice": 90,
+      "original": "把自己的名字倒着拼。出错就喝",
+      "propuesta": "从最后一个字母开始倒着拼出你名字的拼音。出错就喝"
     }
   ],
   "siguiente": [
     "non_ios",
     "retos",
-    0
+    95
   ],
   "paresImpostor": [
     [
