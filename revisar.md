@@ -282,7 +282,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          89
+          174
         ]
       ]
     },
@@ -4824,12 +4824,579 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 89,
       "original": "Song round, mwngz caeuq player baihnaj aeu guh challenge lawz cungj",
       "propuesta": "Song loen laeng neix, mwngz caeuq boux baihnaj mwngz cungj aeu guh gij daezmuengh song boux"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "retos",
+      "indice": 90,
+      "original": "20 second, gyoengq dangj ndaej boz doxgaiq caeuq daj mwngz. Mwngz ndaej dod, hoeng mbouj ndaej doiq roxnaeuz roengz giz gyungz",
+      "propuesta": "Ndaw 20 miuj, boux cawz youzgiq dangj ndaej boz doxgaiq caeuq daj mwngz. Mwngz ndaej buet liz, hoeng mbouj ndaej daj dauq roxnaeuz comz ndang"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "retos",
+      "indice": 91,
+      "original": "20 second, youq gizneix guh sport itdingz rwix fwen, gyoengq cungj boz doxgaiq; roxnaeuz gwn 5 ca",
+      "propuesta": "Ndaw 20 miuj, youq gizneix guh yindung caeuq rwix fwen, gyoengq vunz sawq hawj mwngz faen sim"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "retos",
+      "indice": 92,
+      "original": "Song round laeng, mwngz aeu guh gijmaz cungj slow-motion",
+      "propuesta": "Song loen laeng neix, mwngz guh gijmaz cungj aeu menhmenh"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "retos",
+      "indice": 93,
+      "original": "Cienz round, ---- caeuq mwngz aeu om bae, roxnaeuz faex song gwn 3 ca",
+      "propuesta": "Daengx loen, ---- caeuq mwngz aeu doxgot"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "retos",
+      "indice": 94,
+      "original": "Cienz round, fwngz mwngz youq gwnz gaenj boux baihgvaz, ga mwngz youq gwnz boux baihswix. Mbouj guh roxnaeuz ceng, gwn 4 ca",
+      "propuesta": "Daengx loen, fwngz mwngz youq gwnz gaenj boux baihgvaz, din mwngz youq gwnz boux baihswix"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "retos",
+      "indice": 95,
+      "original": "Cienz round, mwngz dwg commentator game; gangj sojmiz saeh fat seng",
+      "propuesta": "Daengx loen, mwngz dwg boux gangjcing youzgiq. Gangj sojmiz saeh fat sang"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "retos",
+      "indice": 96,
+      "original": "Cienz round, mwngz dwg T-Rex. Mbouj ndaej daj elbow liz ndang",
+      "propuesta": "Daengx loen, mwngz dwg duz T-Rex. Gaej hawj goekfwngz song baih liz ndang"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "retos",
+      "indice": 97,
+      "original": "Cienz round, gangj vah caeuq sing sexiest mwngz",
+      "propuesta": "Daengx loen, gangj vah caeuq sing hawj vunz miz singq sim ceiq lai"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "retos",
+      "indice": 98,
+      "original": "Cienz round, meiz baez siengj gangj aeu daj fwngz hwnj caeuq dangj hawj gienz",
+      "propuesta": "Daengx loen, moix baez siengj gangjvah aeu yiengj fwngz hwnj caeuq dangj vunz hawj gienz"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "retos",
+      "indice": 99,
+      "original": "Cienz round, meiz baez player baihswix gwn, guenj gij mingz de caeuq sing sexy",
+      "propuesta": "Daengx loen, moix baez boux baihswix gangjvah, mwngz gangj gwnj coh de henz rwz caeuq sing hawj vunz miz singq sim"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "retos",
+      "indice": 100,
+      "original": "Cienz round, meiz gawq vah cungj end caeuq «gij neix daengz vunz youq gyae couh rox». Meiz lumz baez gwn ca ndeu",
+      "propuesta": "Daengx loen, moix gawq vah cungj aeu sat caeuq «gij neix vunz youq gwnz Fouxsingh cungj rox»"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "retos",
+      "indice": 101,
+      "original": "Cienz round, meiz baez gwn mwngz aeu guh aen moan ceiqlaeng; lumz couh gwn hix baez ndeu",
+      "propuesta": "Daengx loen, moix gawq vah sat cungj aeu hemq nangz sing ndeu"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "retos",
+      "indice": 102,
+      "original": "Cienz round, meiz baez gwn aeu gangj «Gou gyaez sex»",
+      "propuesta": "Daengx loen, moix baez daengz mwngz cungj aeu gangj «Gou gyaez doxej»"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "retos",
+      "indice": 103,
+      "original": "Cienz round, meiz baez mwngz aeu gwn, player baihgvaz aeu yiemh hawj mwngz gwn",
+      "propuesta": "Daengx loen, boux baihgvaz aeu doeg sing hung sojmiz daezmuengh mwngz ndaej"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "retos",
+      "indice": 104,
+      "original": "Cienz round, meiz baez player gangj «sput», mwngz aeu sput haeuj doengz aen daemz",
+      "propuesta": "Daengx loen, moix baez boux cawz youzgiq naeuz hawj mwngz fuiq myaiz, mwngz aeu fuiq haeuj doengz aen daemz"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "retos",
+      "indice": 105,
+      "original": "Gyoengq cawj mwngz aeu cup bouxlawz, roxnaeuz gwn 3 ca",
+      "propuesta": "Gyoengq senj mwngz aeu homq bouxlawz"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "retos",
+      "indice": 106,
+      "original": "Gyoengq cawj bouxlawz mwngz aeu DM gangj «Raen gyoengq?» roxnaeuz gwn 3 ca",
+      "propuesta": "Gyoengq senj bouxlawz mwngz aeu fat sinhsik hawj de «Doxraen mbouj?»"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "retos",
+      "indice": 107,
+      "original": "Gyoengq aeu hwnj foto de cawj daengz story mwngz. Danghnaeuz mwngz mbouj goj roxnaeuz delete, cijlaeuj aen buj mwngz gwn gyahaeuj",
+      "propuesta": "Gyoengq senj aen duab fat youq Douyin Daily mwngz. Louz daengz youzgiq sat"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "retos",
+      "indice": 108,
+      "original": "Gyoengq guh aen surprise shot hawj mwngz. Gaenj da caiz gijmaz; loek couh gwn gyahaeuj aen buj",
+      "propuesta": "Gyoengq vunz gaenx aen gijgwn ndeu mbouj hawj mwngz rox. Daemj da, lum hoiq daj cai dwg gijmaz"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "retos",
+      "indice": 109,
+      "original": "Player baihgvaz cawj aen so, baihswix cawj aen cihsaw. Bae contact ra cih de, roengz daengz so de cawj, fat «Gou doeggo youq ranz. Mwngz daeuj?»",
+      "propuesta": "Boux baihgvaz senj aen suq, boux baihswix senj aen cihmeh. Hai lijbuj coh ndaw dinhvah ra cihmeh haenx, suenq roengz daengz aen suq de senj, fat «Gou doeggo youq ranz. Mwngz daeuj mbouj?» hawj boux haenx"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "retos",
+      "indice": 110,
+      "original": "Gyoengq cawj aen video. Danghnaeuz yawj gyahaeuj mbouj siu, gyoengq gwn; danghnaeuz siu, mwngz gwn",
+      "propuesta": "Gyoengq vunzwnq senj aen vidijoz. Sawq yawj sat mbouj riu"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "retos",
+      "indice": 111,
+      "original": "Gyoengq cawj daj 2 daengz #### cungj doxgaiq ndaej laeuj gwnz; mwngz cij yungh bak guh aen tower. Loek couh gwn",
+      "propuesta": "Gyoengq vunz senj daj 2 daengz #### cungj doxgaiq ndaej laep gwnz. Mwngz cij yungh bak guh aen dap"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "retos",
+      "indice": 112,
+      "original": "Gyoengq hawj mwngz aen erotic nickname. Daj seizneix aeu goj mwngz baenz de",
+      "propuesta": "Gyoengq hawj mwngz aen coh iq miz eiqsei singq. Daj seizneix aeu heuh mwngz ciuq coh haenx"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "retos",
+      "indice": 113,
+      "original": "Cawj song boux guh three-way kiss",
+      "propuesta": "Senj song boux daih sam boux caez doxcup"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "retos",
+      "indice": 114,
+      "original": "Cawj song boux cup. Boux mbouj goj gwn",
+      "propuesta": "Senj song boux hawj de doxcup"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "retos",
+      "indice": 115,
+      "original": "Cawj player ndeu ceng buh ndeu mwngz",
+      "propuesta": "Senj boux cawz youzgiq ndeu cuet doxgaiq daenj ndeu mwngz"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "retos",
+      "indice": 116,
+      "original": "Cawj player ndeu 2 round gwn roxnaeuz guh challenge doiq mwngz",
+      "propuesta": "Senj boux cawz youzgiq ndeu hawj de guh gij daezmuengh doiq mwngz song loen"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "retos",
+      "indice": 117,
+      "original": "Hoij rwix aen fwen; ---- aeu rwix daengz. Danghnaeuz mbouj rox fwen, gwn 3 ca",
+      "propuesta": "Hwnjdaeuj rwix aen fwen. ---- aeu rwix daengz"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "retos",
+      "indice": 118,
+      "original": "Hawj gyoengq yawj 3 foto ceiqlaeng ndaw gallery",
+      "propuesta": "Hawj gyoengq yawj sam aen duab ceiqlaeng ndaw dinhvah"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "retos",
+      "indice": 119,
+      "original": "Hawj gyoengq yawj naenghndaw mwngz",
+      "propuesta": "Hawj gyoengq yawj vaqndaw mwngz"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "retos",
+      "indice": 120,
+      "original": "Fat «Gou nyinhnaeuz cawj neix gou guh threesome» caeuq «Oops, fat loek boux» hawj boux ---- cawj",
+      "propuesta": "Fat «Gou nyinhnaeuz haemhneix gou yaek sam boux doxej» caeuq «Aiya, fat loek boux lo» hawj boux ---- senj"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "retos",
+      "indice": 121,
+      "original": "Fat saehsing ask sex hawj boux daihsam ndaw WeChat",
+      "propuesta": "Fat sinhsik hawj boux daihsam ndaw lijbuj WeChat cam de siengj caeuq mwngz doxej mbouj"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "retos",
+      "indice": 122,
+      "original": "Follow aen private account Douyin gyoengq cawj. Danghnaeuz de accept ndaw seiz game, mwngz faen 3 ca",
+      "propuesta": "Fat daezcingj yaep yawj aen hauhmaj Douyin mbouj gunggungh gyoengq senj. Danghnaeuz de daemqndaej gonq youzgiq sat, senj boux ndeu guh lumj vunz"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "retos",
+      "indice": 123,
+      "original": "Fat selfie hawj ex",
+      "propuesta": "Fat selfie hawj doiqceij gaeuq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "retos",
+      "indice": 124,
+      "original": "Burp mingz bonjfaenh",
+      "propuesta": "Ek heiq daj bak gangj coh bonjfaenh"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "retos",
+      "indice": 125,
+      "original": "Cawj boux ndeu ndaw gyoengq biaujyienj gwnz wedding caeuq de",
+      "propuesta": "Senj boux ndeu ndaw gyoengq, biaujyienj aen hunleix song boux"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "retos",
+      "indice": 127,
+      "original": "Sij hawj ex gangj mwngz siengj de",
+      "propuesta": "Fat sinhsik hawj doiqceij gaeuq naeuz mwngz siengj de"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "retos",
+      "indice": 128,
+      "original": "Sij hawj ex: «Gou miz chlamydia»",
+      "propuesta": "Sij hawj doiqceij gaeuq «Gou miz bingh chlamydia»"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "retos",
+      "indice": 129,
+      "original": "Gangj aen sex story caengz fat seng caeuq mwngz",
+      "propuesta": "Gangj aen gojsaeh singq fat sang caeuq mwngz"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "retos",
+      "indice": 130,
+      "original": "Geijnaeuz orgasm",
+      "propuesta": "Guh gyaj lumj daengz gauhcauz singq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "retos",
+      "indice": 131,
+      "original": "Raq 10 second raenlaeng serve aen drink mbouj hawj luet. Ndaej couh sojmiz gwn ceng mwngz; loek couh mwngz gwn",
+      "propuesta": "Raunh bonjfaenh cib miuj, raenlaeng sawq gaenq aen buj raemx maenz mbouj hawj raemx oenq ok"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "retos",
+      "indice": 132,
+      "original": "Raq aen bottle roxnaeuz doxgaiq lumj de, cup boux de cij",
+      "propuesta": "Raunh aen binz roxnaeuz doxgaiq lumj de, homq boux de cij"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "retos",
+      "indice": 133,
+      "original": "Gonq daengz hix daengz mwngz, meiz seiz siengj hemq «GRENADE!». Boux ceiqlaeng caet gyaeuj gwn",
+      "propuesta": "Gonq daengz mwngz hix, seizlawz siengj cungj hemq «GRENADE!». Boux ceiqlaeng gaenj gyaeuj caemh"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "retos",
+      "indice": 134,
+      "original": "Cienz round gangj vah faenh fwen",
+      "propuesta": "Daengx loen gangj vah faenh rwix fwen"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "retos",
+      "indice": 135,
+      "original": "Cienz round gangj vah caeuq foreign accent. Mbouj guh roxnaeuz lumz couh gwn",
+      "propuesta": "Daengx loen gangj vah caeuq sing vah rog guek"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "retos",
+      "indice": 136,
+      "original": "Cienz round gangj vah caeuq sing GPS. Lumz couh gwn 3 ca",
+      "propuesta": "Daengx loen gangj vah lumj GPS"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "retos",
+      "indice": 137,
+      "original": "Guh #### burpee roxnaeuz gwn ca beng daemz so (round up)",
+      "propuesta": "Guh #### burpee"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "retos",
+      "indice": 138,
+      "original": "Guh 5 push-up",
+      "propuesta": "Guh haj baez fwngz dingj ndang hwnj"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "retos",
+      "indice": 139,
+      "original": "Guh 5 push-up, player ndeu youq laj mwngz; meiz baez roengz cup de",
+      "propuesta": "Guh haj baez fwngz dingj ndang hwnj, miz boux ndeu ninz youq laj mwngz. Moix baez roengz homq de"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "retos",
+      "indice": 140,
+      "original": "Guh robot dance",
+      "propuesta": "Diuqfoux lumj gihgivaiz"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "retos",
+      "indice": 141,
+      "original": "Guh challenge gyoengq hawj mwngz",
+      "propuesta": "Guh aen daezmuengh gyoengq vunz hawj mwngz"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "retos",
+      "indice": 142,
+      "original": "Caeuq player mwngz cawj baenz team. Bouxlawz gwn, boux dangj hix gwn",
+      "propuesta": "Caeuq boux mwngz senj guh doih. Daengx loen, song boux caez guh gij daezmuengh song boux ndaej"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "retos",
+      "indice": 143,
+      "original": "Yungh mime biaujyienj sam cungj hong gyaeu daengzndaet mbouj yungh fwngz",
+      "propuesta": "Guh guh lumj sam cungj fap gaeuj caekhaex mbouj yungh fwngz"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "retos",
+      "indice": 144,
+      "original": "Caeuq player baihswix guh rock-paper-scissors. Boux caemh gwn!",
+      "propuesta": "Caeuq boux baihswix beij hin, saw, gyenjdau. Boux caemh guh lumj gij boux hingz senj"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "retos",
+      "indice": 146,
+      "original": "Massaj ----",
+      "propuesta": "Daeb fwngz gvaq ndang hawj ----"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "retos",
+      "indice": 147,
+      "original": "Caeuq ---- arm wrestle. Boux caemh gwn 3 ca",
+      "propuesta": "Caeuq ---- beij gaenj fwngz roengz. Boux hingz senj aen fwen hawj boux caemh rwix sinj"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "retos",
+      "indice": 148,
+      "original": "Guh rap yungh haj aen vah gyoengq hawj mwngz. Gyoengq cawj mwngz baenz roxnaeuz gwn",
+      "propuesta": "Guh rap yungh haj coenzvah gyoengq hawj mwngz. Gyoengq dingh mwngz ndaej geij faen"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "retos",
+      "indice": 150,
+      "original": "10 second guh handjob hawj doxgaiq gyaeuj ndeu mwngz raen",
+      "propuesta": "Cib miuj guh gyaj naeuz yungh fwngz guh singq hawj doxgaiq gyaeuj ndeu mwngz raen"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "retos",
+      "indice": 151,
+      "original": "Guh aen squat caeuq aen doxgaiq balance gwnz gyaeuj. Loek couh gwn 2 ca",
+      "propuesta": "Guh ngaenz roengz hwnj ndeu baez, gwnz gyaeuj miz doxgaiq ndeu, gaej hawj de doek"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "retos",
+      "indice": 152,
+      "original": "Selfie caeuq drink mwngz, fat foto hawj meh, roxnaeuz gwn 3 ca",
+      "propuesta": "Ciuq selfie caeuq doxgaiq ceiq geizgvaiq mwngz raen, fat aen duab hawj meh"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "retos",
+      "indice": 153,
+      "original": "Caeuq moix player foto baez ndeu",
+      "propuesta": "Caeuq moix boux cawz youzgiq ciuq aen duab"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "retos",
+      "indice": 154,
+      "original": "Foto cix double chin, fat hawj crush",
+      "propuesta": "Ciuq aen duab hawj raen song daengz naj mwngz, fat hawj boux mwngz gyaez"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "retos",
+      "indice": 156,
+      "original": "Haeuj oxter player gyoengq cawj",
+      "propuesta": "Lum hoiq laj gaenjfwngz boux gyoengq senj"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "retos",
+      "indice": 157,
+      "original": "Imitate boux ndeu ndaw gyoengq, hawj gyoengq caiz; caiz mbouj ndaej roxnaeuz mwngz guh mbouj lumj couh gwn 2 ca",
+      "propuesta": "Guh lumj boux ndeu ndaw gyoengq hawj gyoengq cai bouxlawz"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "retos",
+      "indice": 158,
+      "original": "Imitate song duz sat. Danghnaeuz mbouj miz vunz rox, gwn 2 ca",
+      "propuesta": "Guh lumj song duz doenghduz. Gyoengq aeu cai dwg song duzlawz"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "retos",
+      "indice": 159,
+      "original": "Imitate duz meuz, hawj boux gyaeuj mwngz cawj caemh",
+      "propuesta": "Guh lumj duz meuz, hawj bouxcawj mwngz senj lumj ndang"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "retos",
+      "indice": 160,
+      "original": "Imitate player gyoengq cawj. Danghnaeuz gyoengq nyinhnaeuz mbouj lumj, gwn 2 ca",
+      "propuesta": "Guh lumj boux gyoengq senj. Gyoengq beij yawj gij biujyienh mwngz"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "retos",
+      "indice": 161,
+      "original": "Imitate duz ma, daj bak cam doxgaiq vunz boz hawj mwngz",
+      "propuesta": "Guh lumj duz ma, yungh bak gaem doxgaiq vunz boz ma dauqma"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "retos",
+      "indice": 162,
+      "original": "Imitate zombie",
+      "propuesta": "Guh lumj duz seihaiz dauqlix"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "retos",
+      "indice": 163,
+      "original": "Imitate duz gaeqmeh",
+      "propuesta": "Guh lumj duz gaeqmeh"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "retos",
+      "indice": 164,
+      "original": "Daj daengzndaet bonjfaenh guh sing aen fwen daengz bouxlawz caiz ndaej",
+      "propuesta": "Daj caekhaex bonjfaenh guh sing aen fwen daengz bouxlawz cai ndaej"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "retos",
+      "indice": 165,
+      "original": "Imitate duz sat player baihgvaz cawj",
+      "propuesta": "Guh lumj duz doenghduz boux baihgvaz senj"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "retos",
+      "indice": 166,
+      "original": "Imitate orgasm caeuq vah German",
+      "propuesta": "Guh lumj daengz gauhcauz singq yungh Vah Dwzgoz"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "retos",
+      "indice": 167,
+      "original": "Imitate aen scene dienyingj. Mbouj miz boux caiz ndaej couh gwn",
+      "propuesta": "Guh lumj aen saeh ndaw dienyingj. Gyoengq vunz cai dwg bouh lawz"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "retos",
+      "indice": 168,
+      "original": "Imitate aen dienyingj mingzdaej. Boux caiz gyaeuj ndeu faen 3 ca",
+      "propuesta": "Guh lumj aen dienyingj mingzdaej. Boux cai gyaeuj ndeu senj dienyingj daihlaeng"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "retos",
+      "indice": 169,
+      "original": "Impro rap 10 second",
+      "propuesta": "Gag guh rap cib miuj"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "retos",
+      "indice": 170,
+      "original": "Gaij T-shirt caeuq boux sex dangj",
+      "propuesta": "Gaij T-shirt caeuq boux singq dangj"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "retos",
+      "indice": 171,
+      "original": "Chuangj aen gojsij doiq player baihgvaz",
+      "propuesta": "Bien aen gojsaeh doiq boux baihgvaz"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "retos",
+      "indice": 172,
+      "original": "Cingj baengyoux ndeu daeuj party. Danghnaeuz de mbouj daeuj, gwn 3 ca",
+      "propuesta": "Cingj baengyoux ndeu daeuj hwh. Sawq gvenq de daeuj"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "retos",
+      "indice": 173,
+      "original": "Player baihgvaz cawj aen buh mwngz aeu ceng",
+      "propuesta": "Boux baihgvaz senj doxgaiq daenj ndeu mwngz aeu cuet"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "retos",
+      "indice": 174,
+      "original": "Nyamx elbow ----",
+      "propuesta": "Laep goekfwngz ----"
     }
   ],
   "siguiente": [
     "ios",
     "retos",
-    90
+    175
   ]
 }
 <!-- AUDIT-END -->
