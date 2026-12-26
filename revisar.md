@@ -356,6 +356,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           283
         ]
+      ],
+      "equipos": [
+        [
+          0,
+          128
+        ]
       ]
     }
   },
@@ -24040,11 +24046,795 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 283,
       "original": "ⵜⵓⵖⵍⴷ ⴳ ⵡⵓⴳⵓⵔ: ⵙⴽⵔ #### burpees",
       "propuesta": "ⵜⵖⵍⵉⴷ ⴳ ⵍⵎⵃⵏⴰ: ⵙⴽⵔ #### burpees"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 0,
+      "original": "----, ⵙⵙⵓ ⵢⴰⵜ ⵜⴰⴳⵓⵔⵉ ⵅⴼ ⴽⵓ ⴰⵎⵔⴰⵔⴰ ⵏ ⵓⴳⵔⴰⵡ ⵏⵏⴽ ⵓⵔ ⵉⵍⵉ ⴳ relationship",
+      "propuesta": "----, ⵙⵓ ⵢⴰⵏ ⵓⵊⵖⴰⵎ ⴼ ⴽⵓ ⴰⵎⵓⵔⴰⵔ ⵏ ⵓⴳⵔⴰⵡ ⵏⵏⴽ ⵓⵔ ⵏⴻⵙⵄⵉ ⴰⵎⴷⴷⴰⴽⴽⵯⵍ ⵏ ⵜⴰⵢⵔⵉ."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 1,
+      "original": "----, ⵃⵙⴱ ⴽⵓⵥ ⴽⵓⵥ ⴰⵔ 100. ⵎⴽ ⵜⵡⴹⴷ 100 ⵓⵔ ⵜⵅⵟⵉⴷ, ⴰⴷ ⵉⵅⵙⵔ ⵓⴳⵔⴰⵡ ⴰⵎⵏⵏⴰⵡ. ⵎⴽ ⵜⵅⵟⵉⴷ, ⴰⴷ ⵉⵅⵙⵔ ⵓⴳⵔⴰⵡ ⵏⵏⴽ ⵜⴰⵙⵓⵏⵜ ⴰⴷ, ⴷ ⵓⴳⵔⴰⵡ ⴰⵎⵏⵏⴰⵡ ⴰⴷ ⴰⴽ ⵉⴼⴽ ⵢⴰⵜ ⵏ ⵜⴰⵃⴰⴷⴷⵉ.",
+      "propuesta": "----, ⵃⵙⴱ ⴽⵓⵥ ⴽⵓⵥ ⴰⵔ 100. ⵎⴰ ⵜⵡⴹⴷ 100 ⴱⵍⴰ ⵍⵖⵍⵟⴰ, ⴰⴷ ⵉⵅⵙⵔ ⵓⴳⵔⴰⵡ ⵢⴰⴹⵏⵉⵏ. ⵎⴰ ⵜⵖⵍⵟⴷ, ⴰⴷ ⵉⵅⵙⵔ ⵓⴳⵔⴰⵡ ⵏⵏⴽ ⵜⴰⵙⵓⵏⵜ ⴰⴷ ⵓ ⵓⴳⵔⴰⵡ ⵢⴰⴹⵏⵉⵏ ⴰⴷ ⴰⴽ ⵉⴼⴽ ⵢⴰⵜ ⵜⴰⵎⵣⵉⵣⵣⵔⵉⵜ."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 2,
+      "original": "----, ⵜⴽⴽⴰⴷ ⵅⴼ ⵓⴳⵔⴰⵡ ⵏⵏⴽ: ⵙⵙⵓ ⵢⴰⵜ ⵜⴰⴳⵓⵔⵉ ⵅⴼ ⴽⵓ cracked phone screen",
+      "propuesta": "----, ⵜⴽⴽⴰⴷ ⴼ ⵓⴳⵔⴰⵡ ⵏⵏⴽ: ⵙⵓ ⵢⴰⵏ ⵓⵊⵖⴰⵎ ⴼ ⴽⵓ écran ⵏ ⵜⵉⵍⵉⵖⵔⵉ ⵉⵕⵥⴰⵏ ⵏⵉⵖ ⵉⵅⵔⴷⵛⵏ ⴳ ⵓⴳⵔⴰⵡ ⵏⵏⴽ."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 4,
+      "original": "----, ⴼⵔⵏ ⵢⴰⵏ ⵙⴳ ⵓⴳⵔⴰⵡ ⵏⵏⴽ ⴰⴷ ⵉⵙⵙⵓ ⵢⴰⵏ ⵓⴽⴰⵙ ⴰⵎⵥⵥⵢⴰⵏ ⵏ ⵛⵛⵔⴰⴱ. ⵎⴽ ⵓⵔ ⵉⵙⴽⵉⵕ, ⴰⴷ ⵉⵅⵙⵔ ⵓⴳⵔⴰⵡ ⵏⵏⴽ ⵜⴰⵙⵓⵏⵜ ⴰⴷ.",
+      "propuesta": "----, ⴼⵔⵏ ⵢⴰⵏ ⵙⴳ ⵓⴳⵔⴰⵡ ⵏⵏⴽ ⴰⴷ ⵉⵙⵓ ⵢⴰⵏ ⵍⴽⴰⵙⵙ ⴰⵎⵣⵣⵢⴰⵏ ⵏ ⵛⵛⵕⴰⴱ. ⵎⴰ ⵓⵔ ⵉⵙⴽⵉⵔ, ⴰⴷ ⵉⵅⵙⵔ ⵓⴳⵔⴰⵡ ⵏⵏⴽ ⵜⴰⵙⵓⵏⵜ ⴰⴷ."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 5,
+      "original": "----, ⴰⵔⵎ ⴰⴷ ⵜⴹⵕⴹ ⵜⴰⴱⵅⵉšⵜ ⵏ ⵓⵥⵔⴼ ⵙⴳ ⵓⴳⵍⴰⵎ ⵏ ⵓⵇⵔⵔⵓ ⵏⵏⴽ ⴰⵔ ⵍⴽⴰⵙⵙ. ⵜⵍⵉⴷ 3 ⵜⵉⴽⴽⴰⵍ. ⵎⴽ ⵜⴽⵛⵎ ⴳ ⵍⴽⴰⵙⵙ, ⴰⴷ ⵉⵅⵙⵔ ⵓⴳⵔⴰⵡ ⴰⵎⵏⵏⴰⵡ. ⵎⴽ ⵓⵔ ⵜⴽⵛⵉⵎ ⵓⵍⴰ ⴷ ⵢⴰⵜ ⵜⵉⴽⴽⵍⵜ, ⴰⴷ ⵉⵅⵙⵔ ⵓⴳⵔⴰⵡ ⵏⵏⴽ.",
+      "propuesta": "----, ⴰⵔⵎ ⴰⴷ ⵜⵔⵎⵉⴷ ⵢⴰⵜ ⵜⴼⵍⵓⵙⵜ ⵙⴳ ⵜⵉⵖⵣⵉ ⵏ ⵓⵇⴻⵔⵔⵓ ⵏⵏⴽ ⴰⵔ ⵍⴽⴰⵙⵙ. ⴷⴰⵔⴽ ⴽⵔⴰⴹ ⵜⵉⴽⴽⴰⵍ. ⵎⴰ ⵜⴽⵛⵎ ⴳ ⵍⴽⴰⵙⵙ, ⴰⴷ ⵉⵅⵙⵔ ⵓⴳⵔⴰⵡ ⵢⴰⴹⵏⵉⵏ. ⵎⴰ ⵓⵔ ⵜⴽⵛⵉⵎ ⵓⵍⴰ ⴷ ⵢⴰⵜ ⵜⵉⴽⴽⵍⵜ, ⴰⴷ ⵉⵅⵙⵔ ⵓⴳⵔⴰⵡ ⵏⵏⴽ."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 7,
+      "original": "----, ⵜⵍⵉⴷ 1 minute ⴰⴷ ⵜⵙⵙⴽⵏⴷ outfits ⵏ ⵓⴳⵔⴰⵡ ⴰⵎⵏⵏⴰⵡ. ⴷⴼⴼⵉⵔ, ⴼⴼⵖ; ⵏⵜⵜⵏⵉ ⵙⴽⴰⵔⵏ 6 ⵉⵙⵇⵙⵉⵜⵏ.",
+      "propuesta": "----, ⵜⵍⵉⴷ ⵢⴰⵜ ⵏ ⵜⴻⵙⴷⵉⴷⵜ ⴰⴷ ⵜⵥⵕⴷ ⴰⵔⵔⵓⴹ ⵏ ⵓⴳⵔⴰⵡ ⴰⵎⵏⵏⴰⵡ. ⴷⴼⴼⵉⵔ, ⴼⴼⵖ. ⴰⴷ ⵙⴽⴰⵔⵏ ⵙⴹⵉⵙ ⵏ ⵉⵙⵇⵙⵉⵜⵏ ⵖⴻⴼ ⵡⴰⵔⵔⵓⴹ ⵏⵏⵙⵏ. ⵎⴽ ⵜⵔⵔⵉⴷ ⵙ ⵜⵉⴷⵜ ⵖⴻⴼ ⴽⵔⴰⴹ, ⴰⴷ ⵉⵔⴱⵃ ⵓⴳⵔⴰⵡ ⵏⵏⴽ."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 8,
+      "original": "----, ⴰⴳⵔⴰⵡ ⵏⵏⴽ ⴰⴷ ⵉⴼⵔⵏ: ⴰⴷ ⵜⴽⵎⵎⵍⴷ ⵜⴰⴽⴰⵙⵜ ⵏⵏⴽ ⵏⵉⵖ ⴰⴷ ⵙⵙⵓⵏ 1 ⵜⴰⴳⵓⵔⵉ ⴽⵓ ⵢⴰⵏ. ⴷⴰ ⴰⴷ ⵜⴱⴰⵏ ⵜⴰⴷⴷⵓⴽⵍⴰ",
+      "propuesta": "----, ⴰⴳⵔⴰⵡ ⵏⵏⴽ ⴰⴷ ⵉⴼⵔⵏ: ⴰⴷ ⵜⵙⵎⴷ ⵍⴽⴰⵙⵙ ⵏⵏⴽ ⵏⵉⵖ ⴽⵓ ⵢⴰⵏ ⵙⴳ ⴳⵉⵙⵏ ⴰⴷ ⵉⵙⵓ ⵢⴰⵏ ⵓⵊⵖⴰⵎ. ⴷⴰ ⴰⴷ ⵜⵥⵔⴷ ⵉⵎⴷⴷⴰⴽⴽⵯⵍ ⵏ ⵜⵉⴷⵜ."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 9,
+      "original": "----, ⴰⴳⵔⴰⵡ ⵏⵏⴽ ⴰⴷ ⵢⵉⵏⵉ ⵉⵙⴽⴽⵉⵍⵏ ⵙⴳ ⵓⵎⴳⴳⴰⵔⵓ ⴰⵔ ⵓⵎⵣⵡⴰⵔⵓ, ⵢⴰⵏ ⵓⵙⴽⴽⵉⵍ ⵉ ⴽⵓ ⴰⵎⵔⴰⵔⴰⵔ. ⵎⴽ ⵉⵥⵥⵉ ⵢⴰⵏ, ⴰⴷ ⵉⵅⵙⵔ ⵓⴳⵔⴰⵡ ⵏⵏⵓⵏ. ⵎⴽ ⵜⵡⴹⵎ ⴰⵙⴽⴽⵉⵍ ⴰⵎⵣⵡⴰⵔⵓ ⵓⵔ ⵜⵅⵟⵉⵎ, ⴰⴷ ⵉⵅⵙⵔ ⵓⴳⵔⴰⵡ ⴰⵎⵏⵏⴰⵡ.",
+      "propuesta": "----, ⴰⴳⵔⴰⵡ ⵏⵏⴽ ⴰⴷ ⵢⵉⵏⵉ ⵉⵙⴽⴽⵉⵍⵏ ⵙⴳ ⵓⵎⴳⴳⴰⵔⵓ ⴰⵔ ⵓⵎⵣⵡⴰⵔⵓ, ⵢⴰⵏ ⵓⵙⴽⴽⵉⵍ ⵉ ⴽⵓ ⴰⵎⵓⵔⴰⵔ. ⵎⴰ ⵉⵖⵍⵟ ⵢⴰⵏ, ⴰⴷ ⵉⵅⵙⵔ ⵓⴳⵔⴰⵡ ⵏⵏⵓⵏ. ⵎⴰ ⵜⵡⴹⵎ ⴰⵙⴽⴽⵉⵍ ⴰⵎⵣⵡⴰⵔⵓ ⴱⵍⴰ ⵍⵖⵍⵟⴰ, ⴰⴷ ⵉⵅⵙⵔ ⵓⴳⵔⴰⵡ ⵢⴰⴹⵏⵉⵏ."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 12,
+      "original": "ⵃⵙⴱⴰⵜ ⴰⵔ ⴽⵔⴰⴹ, ⴽⵓⵍⵍⵓ ⵃⴱⵙⴰⵜ ⵏⵏⴼⴰⵙ ⵏⵏⵓⵏ. ⴰⵎⵣⵡⴰⵔⵓ ⴰⴷ ⵉⵄⴰⵡⴷ ⴰⵏⴼⴰⵙ, ⴰⴷ ⵉⵅⵙⵔ ⵓⴳⵔⴰⵡ ⵏⵏⵙ ⵜⴰⵙⵓⵏⵜ ⴰⴷ.",
+      "propuesta": "ⵃⵙⴱⴰⵜ ⴰⵔ ⴽⵔⴰⴹ, ⴽⵓⵍⵍⵓ ⵃⴱⵙⴰⵜ ⵏⵏⴼⴰⵙ ⵏⵏⵓⵏ. ⴰⵎⵣⵡⴰⵔⵓ ⵏⵏⴰ ⵔⴰⴷ ⵉⵏⴼⴼⵙ, ⴰⴷ ⵉⵅⵙⵔ ⵓⴳⵔⴰⵡ ⵏⵏⵙ ⵜⴰⵙⵓⵏⵜ ⴰⴷ."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 15,
+      "original": "ⴰⵎⵔⴰⵔⴰⵔ ⵉ ⴷ-ⵉⵚⴹⴰⵔ ⴰⵏⴻⴳⴳⴰⵔⵓ ⴽⵔⴰ ⵏ ⵜⵖⴰⵡⵙⴰ ⵙⴳ ⵉⵏⵜⴻⵔⵏⴻⵜ, ⴰⴷ ⵉⵅⵙⵔ ⵓⴳⵔⴰⵡ ⵏⵏⵙ ⵜⴰⵙⵓⵏⵜ ⴰⴷ.",
+      "propuesta": "ⴰⴳⵔⴰⵡ ⵏ ⵓⵎⵓⵔⴰⵔ ⵉ ⵉⵙⵖⴰⵏ ⴽⵔⴰ ⵏ ⵜⵖⴰⵡⵙⴰ ⵙⴳ Internet ⵜⵉⴽⴽⵍⵜ ⵜⴰⵏⴳⴳⴰⵔⵓⵜ ⴰⴷ ⵉⵅⵙⵔ ⵜⴰⵙⵓⵏⵜ ⴰⴷ."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 17,
+      "original": "ⴽⵓ ⴰⴳⵔⴰⵡ ⵉⴼⵔⵏ ⵢⴰⵏ ⴰⴷ ⵉⵙⵙⵓ shot, ⵉⵙⵙⵔⵙ ⵜⴰⴽⴰⵙⵜ ⵙ ⵓⴼⵍⵍⴰ, ⵉⵙⵙⵔⵙ ⵢⴰⵏ ⵓⴹⴰⴹ ⴼⵍⵍⴰⵙ ⵓⵔⴰⵔ 5 ⵜⵉⵡⴰⵍ.",
+      "propuesta": "ⴽⵓ ⴰⴳⵔⴰⵡ ⴰⴷ ⵉⴼⵔⵏ ⵢⴰⵏ ⴰⵎⵓⵔⴰⵔ ⴰⴷ ⵉⵙⵓ ⵢⴰⵏ ⵍⴽⴰⵙⵙ ⴰⵎⵣⵣⵢⴰⵏ ⵏ ⵛⵛⵕⴰⴱ. ⵎⴰ ⵜ ⵉⵙⵎⴷ, ⴰⴷ ⵉⵙⵔⵙ ⵍⴽⴰⵙⵙ ⴼ ⵟⵟⴰⴱⵍⴰ ⵙ ⵉⵎⵉ ⵏⵏⵙ ⵙ ⵡⴰⴷⴷⴰ, ⴰⴷ ⵉⵙⵔⵙ ⵢⴰⵏ ⵓⴹⴰⴹ ⴼⵍⵍⴰⵙ ⴰⴷ ⵉⴷⵡⵔ ⵙⵎⵎⵓⵙ ⵜⵉⴽⴽⴰⵍ ⵉ ⵓⵣⵣⵉ ⵏⵏⵙ. ⴰⵎⵣⵡⴰⵔⵓ ⵏⵏⴰ ⵉⴽⵎⵎⵍⵏ ⴰⴷ ⵉⵔⴱⵃ."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 18,
+      "original": "Each team chooses a representative to compete in ****",
+      "propuesta": "ⴽⵓ ⴰⴳⵔⴰⵡ ⴰⴷ ⵉⴼⵔⵏ ⵢⴰⵏ ⵓⵎⵔⴰⵔⴰⵔ ⵉ ⵓⵎⵢⵉⵣⵡⴰⵔ ⵏ ****."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 19,
+      "original": "Each team chooses a representative to compete in ****",
+      "propuesta": "ⴽⵓ ⴰⴳⵔⴰⵡ ⴰⴷ ⵉⴼⵔⵏ ⵢⴰⵏ ⵓⵎⵔⴰⵔⴰⵔ ⵉ ⵓⵎⵢⵉⵣⵡⴰⵔ ⵏ ****."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 20,
+      "original": "Each team chooses a representative to compete in ****",
+      "propuesta": "ⴽⵓ ⴰⴳⵔⴰⵡ ⴰⴷ ⵉⴼⵔⵏ ⵢⴰⵏ ⵓⵎⵔⴰⵔⴰⵔ ⵉ ⵓⵎⵢⵉⵣⵡⴰⵔ ⵏ ****."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 21,
+      "original": "Each team chooses a representative to compete in ****",
+      "propuesta": "ⴽⵓ ⴰⴳⵔⴰⵡ ⴰⴷ ⵉⴼⵔⵏ ⵢⴰⵏ ⵓⵎⵔⴰⵔⴰⵔ ⵉ ⵓⵎⵢⵉⵣⵡⴰⵔ ⵏ ****."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 22,
+      "original": "Each team chooses a representative to compete in ****",
+      "propuesta": "ⴽⵓ ⴰⴳⵔⴰⵡ ⴰⴷ ⵉⴼⵔⵏ ⵢⴰⵏ ⵓⵎⵔⴰⵔⴰⵔ ⵉ ⵓⵎⵢⵉⵣⵡⴰⵔ ⵏ ****."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 23,
+      "original": "Each team chooses a representative to compete in ****",
+      "propuesta": "ⴽⵓ ⴰⴳⵔⴰⵡ ⴰⴷ ⵉⴼⵔⵏ ⵢⴰⵏ ⵓⵎⵔⴰⵔⴰⵔ ⵉ ⵓⵎⵢⵉⵣⵡⴰⵔ ⵏ ****."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 24,
+      "original": "Each team chooses a representative to compete in ****",
+      "propuesta": "ⴽⵓ ⴰⴳⵔⴰⵡ ⴰⴷ ⵉⴼⵔⵏ ⵢⴰⵏ ⵓⵎⵔⴰⵔⴰⵔ ⵉ ⵓⵎⵢⵉⵣⵡⴰⵔ ⵏ ****."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 25,
+      "original": "Each team chooses a representative to compete in ****",
+      "propuesta": "ⴽⵓ ⴰⴳⵔⴰⵡ ⴰⴷ ⵉⴼⵔⵏ ⵢⴰⵏ ⵓⵎⵔⴰⵔⴰⵔ ⵉ ⵓⵎⵢⵉⵣⵡⴰⵔ ⵏ ****."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 26,
+      "original": "Each team chooses a representative to compete in ****",
+      "propuesta": "ⴽⵓ ⴰⴳⵔⴰⵡ ⴰⴷ ⵉⴼⵔⵏ ⵢⴰⵏ ⵓⵎⵔⴰⵔⴰⵔ ⵉ ⵓⵎⵢⵉⵣⵡⴰⵔ ⵏ ****."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 27,
+      "original": "Each team chooses a representative to compete in ****",
+      "propuesta": "ⴽⵓ ⴰⴳⵔⴰⵡ ⴰⴷ ⵉⴼⵔⵏ ⵢⴰⵏ ⵓⵎⵔⴰⵔⴰⵔ ⵉ ⵓⵎⵢⵉⵣⵡⴰⵔ ⵏ ****."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 28,
+      "original": "Each team chooses a representative to compete in ****",
+      "propuesta": "ⴽⵓ ⴰⴳⵔⴰⵡ ⴰⴷ ⵉⴼⵔⵏ ⵢⴰⵏ ⵓⵎⵔⴰⵔⴰⵔ ⵉ ⵓⵎⵢⵉⵣⵡⴰⵔ ⵏ ****."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 29,
+      "original": "Each team chooses a representative to compete in ****",
+      "propuesta": "ⴽⵓ ⴰⴳⵔⴰⵡ ⴰⴷ ⵉⴼⵔⵏ ⵢⴰⵏ ⵓⵎⵔⴰⵔⴰⵔ ⵉ ⵓⵎⵢⵉⵣⵡⴰⵔ ⵏ ****."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 30,
+      "original": "Each team chooses a representative to compete in ****",
+      "propuesta": "ⴽⵓ ⴰⴳⵔⴰⵡ ⴰⴷ ⵉⴼⵔⵏ ⵢⴰⵏ ⵓⵎⵔⴰⵔⴰⵔ ⵉ ⵓⵎⵢⵉⵣⵡⴰⵔ ⵏ ****."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 31,
+      "original": "Each team chooses a representative to compete in ****",
+      "propuesta": "ⴽⵓ ⴰⴳⵔⴰⵡ ⴰⴷ ⵉⴼⵔⵏ ⵢⴰⵏ ⵓⵎⵔⴰⵔⴰⵔ ⵉ ⵓⵎⵢⵉⵣⵡⴰⵔ ⵏ ****."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 32,
+      "original": "Each team chooses a representative to compete in ****",
+      "propuesta": "ⴽⵓ ⴰⴳⵔⴰⵡ ⴰⴷ ⵉⴼⵔⵏ ⵢⴰⵏ ⵓⵎⵔⴰⵔⴰⵔ ⵉ ⵓⵎⵢⵉⵣⵡⴰⵔ ⵏ ****."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 33,
+      "original": "Each team chooses a representative to compete in ****",
+      "propuesta": "ⴽⵓ ⴰⴳⵔⴰⵡ ⴰⴷ ⵉⴼⵔⵏ ⵢⴰⵏ ⵓⵎⵔⴰⵔⴰⵔ ⵉ ⵓⵎⵢⵉⵣⵡⴰⵔ ⵏ ****."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 34,
+      "original": "Each team chooses a representative to compete in ****",
+      "propuesta": "ⴽⵓ ⴰⴳⵔⴰⵡ ⴰⴷ ⵉⴼⵔⵏ ⵢⴰⵏ ⵓⵎⵔⴰⵔⴰⵔ ⵉ ⵓⵎⵢⵉⵣⵡⴰⵔ ⵏ ****."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 35,
+      "original": "Each team chooses a representative to compete in ****",
+      "propuesta": "ⴽⵓ ⴰⴳⵔⴰⵡ ⴰⴷ ⵉⴼⵔⵏ ⵢⴰⵏ ⵓⵎⵔⴰⵔⴰⵔ ⵉ ⵓⵎⵢⵉⵣⵡⴰⵔ ⵏ ****."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 36,
+      "original": "Each team chooses a representative to compete in ****",
+      "propuesta": "ⴽⵓ ⴰⴳⵔⴰⵡ ⴰⴷ ⵉⴼⵔⵏ ⵢⴰⵏ ⵓⵎⵔⴰⵔⴰⵔ ⵉ ⵓⵎⵢⵉⵣⵡⴰⵔ ⵏ ****."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 37,
+      "original": "Each team chooses a representative to compete in ****",
+      "propuesta": "ⴽⵓ ⴰⴳⵔⴰⵡ ⴰⴷ ⵉⴼⵔⵏ ⵢⴰⵏ ⵓⵎⵔⴰⵔⴰⵔ ⵉ ⵓⵎⵢⵉⵣⵡⴰⵔ ⵏ ****."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 38,
+      "original": "Each team chooses a representative to compete in ****",
+      "propuesta": "ⴽⵓ ⴰⴳⵔⴰⵡ ⴰⴷ ⵉⴼⵔⵏ ⵢⴰⵏ ⵓⵎⵔⴰⵔⴰⵔ ⵉ ⵓⵎⵢⵉⵣⵡⴰⵔ ⵏ ****."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 39,
+      "original": "Each team chooses a representative to compete in ****",
+      "propuesta": "ⴽⵓ ⴰⴳⵔⴰⵡ ⴰⴷ ⵉⴼⵔⵏ ⵢⴰⵏ ⵓⵎⵔⴰⵔⴰⵔ ⵉ ⵓⵎⵢⵉⵣⵡⴰⵔ ⵏ ****."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 40,
+      "original": "Each team chooses a representative to compete in ****",
+      "propuesta": "ⴽⵓ ⴰⴳⵔⴰⵡ ⴰⴷ ⵉⴼⵔⵏ ⵢⴰⵏ ⵓⵎⵔⴰⵔⴰⵔ ⵉ ⵓⵎⵢⵉⵣⵡⴰⵔ ⵏ ****."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 41,
+      "original": "Each team chooses a representative to compete in ****",
+      "propuesta": "ⴽⵓ ⴰⴳⵔⴰⵡ ⴰⴷ ⵉⴼⵔⵏ ⵢⴰⵏ ⵓⵎⵔⴰⵔⴰⵔ ⵉ ⵓⵎⵢⵉⵣⵡⴰⵔ ⵏ ****."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 42,
+      "original": "Each team chooses a representative to compete in ****",
+      "propuesta": "ⴽⵓ ⴰⴳⵔⴰⵡ ⴰⴷ ⵉⴼⵔⵏ ⵢⴰⵏ ⵓⵎⵔⴰⵔⴰⵔ ⵉ ⵓⵎⵢⵉⵣⵡⴰⵔ ⵏ ****."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 43,
+      "original": "Each team chooses a representative to compete in ****",
+      "propuesta": "ⴽⵓ ⴰⴳⵔⴰⵡ ⴰⴷ ⵉⴼⵔⵏ ⵢⴰⵏ ⵓⵎⵔⴰⵔⴰⵔ ⵉ ⵓⵎⵢⵉⵣⵡⴰⵔ ⵏ ****."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 44,
+      "original": "Each team chooses a representative to compete in ****",
+      "propuesta": "ⴽⵓ ⴰⴳⵔⴰⵡ ⴰⴷ ⵉⴼⵔⵏ ⵢⴰⵏ ⵓⵎⵔⴰⵔⴰⵔ ⵉ ⵓⵎⵢⵉⵣⵡⴰⵔ ⵏ ****."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 45,
+      "original": "Each team chooses a representative to compete in ****",
+      "propuesta": "ⴽⵓ ⴰⴳⵔⴰⵡ ⴰⴷ ⵉⴼⵔⵏ ⵢⴰⵏ ⵓⵎⵔⴰⵔⴰⵔ ⵉ ⵓⵎⵢⵉⵣⵡⴰⵔ ⵏ ****."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 46,
+      "original": "Each team chooses a representative to compete in ****",
+      "propuesta": "ⴽⵓ ⴰⴳⵔⴰⵡ ⴰⴷ ⵉⴼⵔⵏ ⵢⴰⵏ ⵓⵎⵔⴰⵔⴰⵔ ⵉ ⵓⵎⵢⵉⵣⵡⴰⵔ ⵏ ****."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 47,
+      "original": "Each team chooses a representative to compete in ****",
+      "propuesta": "ⴽⵓ ⴰⴳⵔⴰⵡ ⴰⴷ ⵉⴼⵔⵏ ⵢⴰⵏ ⵓⵎⵔⴰⵔⴰⵔ ⵉ ⵓⵎⵢⵉⵣⵡⴰⵔ ⵏ ****."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 48,
+      "original": "Each team chooses a representative to compete in ****",
+      "propuesta": "ⴽⵓ ⴰⴳⵔⴰⵡ ⴰⴷ ⵉⴼⵔⵏ ⵢⴰⵏ ⵓⵎⵔⴰⵔⴰⵔ ⵉ ⵓⵎⵢⵉⵣⵡⴰⵔ ⵏ ****."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 49,
+      "original": "Each team chooses a representative to compete in ****",
+      "propuesta": "ⴽⵓ ⴰⴳⵔⴰⵡ ⴰⴷ ⵉⴼⵔⵏ ⵢⴰⵏ ⵓⵎⵔⴰⵔⴰⵔ ⵉ ⵓⵎⵢⵉⵣⵡⴰⵔ ⵏ ****."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 50,
+      "original": "Each team chooses a representative to compete in ****",
+      "propuesta": "ⴽⵓ ⴰⴳⵔⴰⵡ ⴰⴷ ⵉⴼⵔⵏ ⵢⴰⵏ ⵓⵎⵔⴰⵔⴰⵔ ⵉ ⵓⵎⵢⵉⵣⵡⴰⵔ ⵏ ****."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 52,
+      "original": "ⴽⵓ ⴰⴳⵔⴰⵡ ⵉⴼⵔⵏ representative ⴰⴷ ⵉⴼⴼⵖ. ⴰⴳⵔⴰⵡ ⵉⵅⴱⴱⴰ 3 ⵜⵉⵏⴰⵡⵉⵏ ⴳ ⵉⴳⵎⴰⵎⵏ. ⵉrepresentatives ⵙ ⵉⵙⴽⴰⵔⵏ ⵉⵎⵉ ⴰⴷ ⵔⵣⵓⵏ ⴼⵍⵍⴰⵙⵏ ⴳ 2 minutes.",
+      "propuesta": "ⴽⵓ ⴰⴳⵔⴰⵡ ⴰⴷ ⵉⴼⵔⵏ ⵢⴰⵏ ⵓⵎⵓⵔⴰⵔ ⴰⴷ ⵉⴼⴼⵖ ⵙⴳ ⵜⵅⵅⴰⵎⵜ. ⴷⴼⴼⵉⵔ ⴽⵓ ⴰⴳⵔⴰⵡ ⴰⴷ ⵉⴼⴼⵔ ⴽⵔⴰⴹ ⵏ ⵜⵖⴰⵡⵙⵉⵡⵉⵏ ⴼ ⵜⴼⴻⴽⴽⴰ ⵏ ⴽⵔⴰ ⵏ ⵉⵎⵓⵔⴰⵔⵏ ⵏⵏⵙ. ⵉⵎⵓⵔⴰⵔⵏ ⴰⴷ ⵓⵖⴰⵍⵏ ⵓ ⴰⴷ ⵖⵓⵎⵎⵏ ⴰⵍⵍⵏ ⵏⵏⵙⵏ. ⵍⵉⵏ ⵙⵏⴰⵜ ⵜⵙⴷⵉⴷⵉⵏ ⴰⴷ ⵔⵥⵓⵏ ⴼ ⵜⵖⴰⵡⵙⵉⵡⵉⵏ ⵏ ⵓⴳⵔⴰⵡ ⵢⴰⴹⵏⵉⵏ. ⴰⴳⵔⴰⵡ ⵢⵓⴼⴰⵏ ⵓⴳⴳⴰⵔ ⴰⴷ ⵉⵔⴱⵃ."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 53,
+      "original": "ⴽⵓ ⴰⴳⵔⴰⵡ ⵉⴼⵔⵏ ⵡⴰⵏⵏⴰ ⵉⵜⵜⴽⴽⵙⵏ ⴷⴷⵅⴰⵏ ⵓⴳⴳⴰⵔ. ⵙⵙⵓⵏ ⵢⴰⵜ ⵜⴰⴳⵓⵔⵉ ⴰⵎ warning",
+      "propuesta": "ⴽⵓ ⴰⴳⵔⴰⵡ ⴰⴷ ⵉⴼⵔⵏ ⴰⵎⵓⵔⴰⵔ ⵏⵏⴰ ⵉⵜⴽⵎⵉ ⵓⴳⴳⴰⵔ. ⵙⵉⵏ ⴰⴷ ⵙⵡⵏ ⵢⴰⵏ ⵓⵊⵖⴰⵎ ⴷ ⵜⴰⵏⴱⵉⵀ."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 54,
+      "original": "ⴽⵓ ⴰⴳⵔⴰⵡ ⵉⴼⵔⵏ ⵡⴰⵏⵏⴰ ⵉⵍⴰⵏ thighs ⵉⴼⵔⴰⵔⵏ; ⴰⴷ ⵎⵙⴰⵔⴰⵙⵏ squats ⴳ 20 seconds.",
+      "propuesta": "ⴽⵓ ⴰⴳⵔⴰⵡ ⴰⴷ ⵉⴼⵔⵏ ⴰⵎⵓⵔⴰⵔ ⵉ ⵉⵍⴰⵏ ⵜⵉⵖⴰⵏⵉⵎ ⵏ ⵉⴹⴰⵕⵏ ⵉⴷⵊⵀⴷⵏ ⵓⴳⴳⴰⵔ. ⵙⵉⵏ ⵉⵎⵓⵔⴰⵔⵏ ⴰⴷ ⵙⴽⵔⵏ squats ⴳ 20 ⵜⵓⵙⵏⴰⵏ. ⵡⵉⵏ ⵉⴳⴰⵏ ⵓⴳⴳⴰⵔ ⴰⴷ ⵉⵔⴱⵃ."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 56,
+      "original": "ⴽⵓ ⴰⴳⵔⴰⵡ ⵉⴼⵔⵏ representative. ⵎⵎⴰⵔⵏ ⵉⴽⴰⵙⵏ ⵏⵏⵙⵏ, ⵎⵙⴰⵔⴰⵙⵏ: ⵡⴰⵏⵏⴰ ⵉⴽⵎⵎⵍⵏ ⵉⴽⴽⵔ flip cup ⵉⵔⴱⴰⵃ.",
+      "propuesta": "ⴽⵓ ⴰⴳⵔⴰⵡ ⴰⴷ ⵉⴼⵔⵏ ⵢⴰⵏ ⴰⵎⵓⵔⴰⵔ. ⵙⵉⵏ ⴰⴷ ⵄⵎⵎⵔⵏ ⵍⴽⵉⵙⴰⵏ ⵏⵏⵙⵏ. ⴰⵎⵣⵡⴰⵔⵓ ⵏⵏⴰ ⵉⵙⵎⴷⵏ ⵍⴽⴰⵙⵙ ⵏⵏⵙ ⵓ ⵉⵙⴽⵔ flip cup ⴰⴷ ⵉⵔⴱⵃ."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 57,
+      "original": "ⴽⵓ ⴰⴳⵔⴰⵡ ⴰⴷ ⵉⴼⵔⵏ ⴰⵎⵔⴰⵔⴰⵔ ⵉ ⴷ-ⵉⵜⵜⴰⵙⵏ ⴷⵉⵎⴰ ⵙ ⵜⴰⵄⴻⵟⵟⵉⵍⵜ. ⵙⵙⵉⵏ ⵉⵎⵔⴰⵔⴰⵔⵏ ⴰⴷ ⵎⵢⵉⵣⵡⴰⵔⵏ ⵎⴰⵏⵡⴰ ⴰⴷ ⵉⵙⵡ ⴰⴽⴰⵙ ⵏⵏⵙ ⴰⵎⵣⵡⴰⵔⵓ. ⵡⵉⵏ ⵉ ⵉⴼⵓⴽⴽⵏ ⴰⵎⵣⵡⴰⵔⵓ ⴰⴷ ⵉⵔⴱⵃ.",
+      "propuesta": "ⴽⵓ ⴰⴳⵔⴰⵡ ⴰⴷ ⵉⴼⵔⵏ ⴰⵎⵓⵔⴰⵔ ⵏⵏⴰ ⴷ ⵉⵜⵜⴰⵙ ⴷⴰⵢⵎⴰ ⵙ ⵜⴰⵄⵟⵟⵉⵍⵜ. ⵙⵉⵏ ⵉⵎⵓⵔⴰⵔⵏ ⴰⴷ ⵎⵢⵉⵣⵡⴰⵔⵏ ⵎⴰⵏ ⵡⴰ ⴰⴷ ⵉⵙⵎⴷ ⵍⴽⴰⵙⵙ ⵏⵏⵙ ⴰⵎⵣⵡⴰⵔⵓ. ⵡⵉⵏ ⵉⴼⵓⴽⴽⵏ ⴰⵎⵣⵡⴰⵔⵓ ⴰⴷ ⵉⵔⴱⵃ."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 58,
+      "original": "ⴽⵓ ⴰⴳⵔⴰⵡ ⴰⴷ ⵉⴼⵔⵏ ⴰⵎⵔⴰⵔⴰⵔ ⵉ ⵉⵍⴰⵏ ⵜⴰⵃⴽⴰⵢⵜ ⵜⴰⵥⴰⵢⴰⵏⵜ ⵖⴻⴼ ⵡⵉⵏ ⵉⵃⵎⵍ ⵣⵉⴽ. ⵙⵙⵉⵏ ⴰⴷ ⵃⴽⵓⵏ ⵜⴰⵃⴽⴰⵢⵜ ⵏⵏⵙⵏ ⵎⵍⵉⵃ. ⵡⵉⵏ ⵉⵃⴽⴰⵏ ⵜⴰⵃⴽⴰⵢⵜ ⵉⵃⵣⵏ ⵓⴳⴳⴰⵔ ⴰⴷ ⵉⵔⴱⵃ.",
+      "propuesta": "ⴽⵓ ⴰⴳⵔⴰⵡ ⴰⴷ ⵉⴼⵔⵏ ⴰⵎⵓⵔⴰⵔ ⵉ ⵉⵍⴰⵏ ⵜⴰⵃⴽⴰⵢⵜ ⵜⴰⵥⴰⵢⴰⵏⵜ ⵖⴻⴼ ⵡⵉⵏ ⵉⵃⵎⵍ ⵣⵉⴽ. ⵙⵙⵉⵏ ⴰⴷ ⵃⴽⵓⵏ ⵜⴰⵃⴽⴰⵢⵜ ⵏⵏⵙⵏ ⵎⵍⵉⵃ. ⵡⵉⵏ ⵉⵃⴽⴰⵏ ⵜⴰⵃⴽⴰⵢⵜ ⵉⵃⵣⵏ ⵓⴳⴳⴰⵔ ⴰⴷ ⵉⵔⴱⵃ."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 59,
+      "original": "ⴽⵓ ⴰⴳⵔⴰⵡ ⵉⵍⴰ 30 ⵜⴰⵙⵉⵏⵉⵏ ⴰⴷ ⵢⴰⵔⵓ ⵉⵣⵍⴰⵏ ⵉ ⵉⵍⴰⵏ ⴰⵡⴰⵍ «ⵙⵙⵓ». ⴰⴳⵔⴰⵡ ⵉ ⵢⵓⵔⴰⵏ ⴷⵔⵓⵙ ⵓⴳⴳⴰⵔ ⴰⴷ ⵉⵅⵙⵔ ⵜⴰⵙⵓⵏⵜ ⴰⴷ.",
+      "propuesta": "ⴽⵓ ⴰⴳⵔⴰⵡ ⴷⴰⵔⵙ 30 ⵜⵓⵙⵏⴰⵏ ⴰⴷ ⵢⴰⵔⵓ ⵉⵣⵍⴰⵏ ⵉ ⵉⵍⴰⵏ ⴰⵡⴰⵍ «ⵙⵓ». ⴰⴳⵔⴰⵡ ⵉ ⵢⵓⵔⴰⵏ ⴷⵔⵓⵙ ⵓⴳⴳⴰⵔ ⴰⴷ ⵉⵅⵙⵔ ⵜⴰⵙⵓⵏⵜ ⴰⴷ."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 60,
+      "original": "ⵢⴰⵍ ⴰⵎⵔⴰⵔⴰⵔ ⴰⴷ ⵢⵉⵏⵉ ⴱⵓⵔⵊ-ⵏⵏⵙ. ⴰⴳⵔⴰⵡ ⵉ ⵉⵍⴰⵏ ⴱⵓⵔⵓⵊ ⵢⴻⵎⴳⴰⵔⴰⴷⴻⵏ ⵓⴳⴳⴰⵔ ⵉⵔⴱⴻⵃ.",
+      "propuesta": "ⵢⴰⵍ ⴰⵎⵓⵔⴰⵔ ⴰⴷ ⵢⵉⵏⵉ ⴱⵓⵔⵊ-ⵏⵏⵙ. ⴰⴳⵔⴰⵡ ⵉ ⵉⵍⴰⵏ ⴱⵓⵔⵓⵊ ⵢⴻⵎⴳⴰⵔⴰⴷⴻⵏ ⵓⴳⴳⴰⵔ ⵉⵔⴱⴻⵃ."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 61,
+      "original": "ⵎⴰⵏ ⴰⴳⵔⴰⵡ ⴰⵏⴳⴳⴰⵔⵓ ⵉⵙⵙⴰ? ⵉⵡⴰ, ⴰⴷ ⵉⵙⵙⵓ ⵓⵍⴰ ⴷ ⵙⵓⵍ",
+      "propuesta": "ⵎⴰⵏ ⴰⴳⵔⴰⵡ ⴰⵏⴳⴳⴰⵔⵓ ⵉ ⵉⵙⵡⴰⵏ? ⵉⵡⴰ, ⴰⴷ ⵉⵙⵓ ⴷⴰⵖ."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 65,
+      "original": "ⴰⴳⵔⴰⵡ ⵉⵍⴰⵏ birthday ⵉⵇⵇⵔⴱⵏ ⵓⴳⴳⴰⵔ ⵉⵔⴱⴰⵃ.",
+      "propuesta": "ⴰⴳⵔⴰⵡ ⵏ ⵓⵎⵔⴰⵔⴰⵔ ⵉ ⵉⵇⵇⵔⴱ ⵡⴰⵙⵙ ⵏ ⵜⵍⴰⵍⵉⵜ ⵏⵏⵙ ⵓⴳⴳⴰⵔ ⴰⴷ ⵉⵔⴱⵃ."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 66,
+      "original": "ⴰⴳⵔⴰⵡ ⵉⵍⴰⵏ singles ⵓⴳⴳⴰⵔ ⵉⵙⴽⴰⵔ toast ⵉ life",
+      "propuesta": "ⴰⴳⵔⴰⵡ ⵉⵍⴰⵏ ⵉⵎⵓⵔⴰⵔⵏ ⵓⵔ ⵏⴻⵙⵄⵉ ⴰⵎⴷⴷⴰⴽⴽⵯⵍ ⵏ ⵜⴰⵢⵔⵉ ⵓⴳⴳⴰⵔ ⴰⴷ ⵙⵙⴰⵍⵉⵏ ⵍⴽⵉⵙⴰⵏ ⴼ ⵜⵓⴷⵔⵜ ⵉⴼⵓⵍⴽⵉⵏ."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 67,
+      "original": "ⵃⵙⴱⴻⵜ ⵉⵎⴹⴻⴼⵔⴻⵏ ⵏ ⵉⵎⵔⴰⵔⴰⵔⵏ ⵏ ⴽⵓ ⴰⴳⵔⴰⵡ ⴳ Instagram. ⴰⴳⵔⴰⵡ ⵉ ⵉⵍⴰⵏ ⵉⵎⴹⴻⴼⵔⴻⵏ ⵓⴳⴳⴰⵔ ⵉⵔⴱⴻⵃ.",
+      "propuesta": "ⵃⵙⴱⴻⵜ ⵉⵎⴹⴻⴼⵔⴻⵏ ⵏ ⵉⵎⵓⵔⴰⵔⵏ ⵏ ⴽⵓ ⴰⴳⵔⴰⵡ ⴳ Instagram. ⴰⴳⵔⴰⵡ ⵉ ⵉⵍⴰⵏ ⵉⵎⴹⴻⴼⵔⴻⵏ ⵓⴳⴳⴰⵔ ⵉⵔⴱⴻⵃ."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 68,
+      "original": "ⴰⴳⵔⴰⵡ ⵉ ⵉⵍⴰⵏ ⵉⵏⵉⴳⴰⵏ ⵢⴻⵎⴳⴰⵔⴰⴷⵏ ⵓⴳⴳⴰⵔ ⴳ ⵡⴰⵔⵔⵓⴹ ⵏ ⵉⵎⵔⴰⵔⴰⵔⵏ ⵏⵏⵙ ⴰⴷ ⵉⵔⴱⵃ.",
+      "propuesta": "ⴰⴳⵔⴰⵡ ⵉ ⵉⵍⴰⵏ ⵉⵏⵉⴳⴰⵏ ⵢⴻⵎⴳⴰⵔⴰⴷⵏ ⵓⴳⴳⴰⵔ ⴳ ⵡⴰⵔⵔⵓⴹ ⵏ ⵉⵎⵓⵔⴰⵔⵏ ⵏⵏⵙ ⴰⴷ ⵉⵔⴱⵃ."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 69,
+      "original": "ⴰⴳⵔⴰⵡ ⵉⵍⴰⵏ ⵉⴽⴰⵙⵏ ⵉⵎⵎⴰⵔⵏ ⵓⴳⴳⴰⵔ ⴰⴷ ⵜⵏ ⵉⴽⵎⵎⵍ; ⵜⵣⵎⵔⵎ ⴰⴷ ⵜⴰⵡⵙⵎ ⴳⵔⴰⵜⵙⵏ",
+      "propuesta": "ⴰⴳⵔⴰⵡ ⵉⵍⴰⵏ ⵍⴽⵉⵙⴰⵏ ⵉⵄⵎⵎⵔⵏ ⵓⴳⴳⴰⵔ ⴰⴷ ⵜⵏ ⵉⵙⵎⴷ. ⵣⵎⵔⵎ ⴰⴷ ⵜⵄⴰⵡⵏⵎ ⵡⴰⵢⵢⴰⴹ."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 70,
+      "original": "ⴰⴳⵔⴰⵡ ⵉ ⵉⵍⴰⵏ ⵜⵉⵙⵙⵉⵡⵉⵏ ⵢⴻⵎⴳⴰⵔⴰⴷⴻⵏ ⵓⴳⴳⴰⵔ ⴳ ⵉⴽⴰⵙⵏ ⵏⵏⵙ ⴰⴷ ⵉⵔⴱⵃ.",
+      "propuesta": "ⴰⴳⵔⴰⵡ ⵉ ⵉⵍⴰⵏ ⵜⵉⵙⵙⵉⵡⵉⵏ ⵉⵎⴳⴰⵔⴰⴷⵏ ⵓⴳⴳⴰⵔ ⴳ ⵍⴽⵉⵙⴰⵏ ⵏⵏⵙ ⴰⴷ ⵉⵔⴱⵃ. ⵡⵉⴷ ⵉⵅⵙⴰⵔⵏ ⵣⵎⵔⵔⵏ ⴰⴷ ⵊⴰⵔⵔⴱⵏ ⴰⴷ ⵙⵙⵏⵓⵍⴼⵓⵏ ⵓⴳⴳⴰⵔ ⵜⵉⴽⴽⵍⵜ ⵉⴷⴷⴰⵏ."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 71,
+      "original": "ⴰⴳⵔⴰⵡ ⵉⵍⴰⵏ piercings ⵓⴳⴳⴰⵔ ⵉⵔⴱⴰⵃ.",
+      "propuesta": "ⴰⴳⵔⴰⵡ ⵉ ⵉⵍⴰⵏ piercings ⵓⴳⴳⴰⵔ ⴰⴷ ⵉⵔⴱⵃ."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 72,
+      "original": "ⵃⵙⴱⴻⵜ ⵉⵎⴷⴷⴰⴽⵡⴰⵍ ⵏ ⵜⴰⵢⵔⵉ ⵏ ⵣⵉⴽ ⵏ ⵉⵎⵔⴰⵔⴰⵔⵏ ⵏ ⴽⵓ ⴰⴳⵔⴰⵡ. ⴰⴳⵔⴰⵡ ⵉ ⵉⵍⴰⵏ ⵓⴳⴳⴰⵔ ⵉⵅⵙⴻⵔ ⵜⴰⵙⵓⵏⵜ ⴰⴷ.",
+      "propuesta": "ⵃⵙⴱⴻⵜ ⵉⵎⴷⴷⴰⴽⵡⴰⵍ ⵏ ⵜⴰⵢⵔⵉ ⵏ ⵣⵉⴽ ⵏ ⵉⵎⵓⵔⴰⵔⵏ ⵏ ⴽⵓ ⴰⴳⵔⴰⵡ. ⴰⴳⵔⴰⵡ ⵉ ⵉⵍⴰⵏ ⵓⴳⴳⴰⵔ ⵉⵅⵙⴻⵔ ⵜⴰⵙⵓⵏⵜ ⴰⴷ."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 73,
+      "original": "ⴰⴳⵔⴰⵡ ⵉⵍⴰⵏ dating apps ⵓⴳⴳⴰⵔ ⴳ ⵜⵉⵍⵉⴼⵓⵏⵉⵏ ⵉⵙⴽⴰⵔ toast ⴷ ⵉⵙⵙⵓ ⵉ love",
+      "propuesta": "ⴰⴳⵔⴰⵡ ⵉ ⵉⵍⴰⵏ ⵉⵎⵓⵔⴰⵔⵏ ⴷⴰⵔⵙⵏ ⴰⵙⵏⴰⵙ ⵏ rendez-vous ⴳ ⵜⵉⵍⵉⵖⵔⵉ ⵓⴳⴳⴰⵔ ⴰⴷ ⵙⵙⴰⵍⵉⵏ ⵍⴽⵉⵙⴰⵏ ⵓ ⴰⴷ ⵙⵡⵏ ⴼ ⵜⴰⵢⵔⵉ."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 74,
+      "original": "ⴰⴳⵔⴰⵡ ⵉ ⵉⵍⴰⵏ ⵉⵎⵔⴰⵔⴰⵔⵏ ⵢⴻⵍⵙⴰⵏ ⵍⵉⵏⵥⴰⵔⴰⵜ ⵏ ⵡⴰⵍⵍⵏ ⵏⴻⵖ ⵍⵉⵏⵟⵉⵢⵢⴰⵜ ⵓⴳⴳⴰⵔ ⴰⴷ ⵉⵅⵙⵔ ⵜⴰⵙⵓⵏⵜ ⴰⴷ.",
+      "propuesta": "ⴰⴳⵔⴰⵡ ⵉ ⵉⵍⴰⵏ ⵉⵎⵓⵔⴰⵔⵏ ⵢⴻⵍⵙⴰⵏ ⵍⵉⵏⵥⴰⵔⴰⵜ ⵏ ⵡⴰⵍⵍⵏ ⵏⴻⵖ ⵍⵉⵏⵟⵉⵢⵢⴰⵜ ⵓⴳⴳⴰⵔ ⴰⴷ ⵉⵅⵙⵔ ⵜⴰⵙⵓⵏⵜ ⴰⴷ."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 75,
+      "original": "ⴰⴳⵔⴰⵡ ⵉ ⵉⵍⴰⵏ ⵉⵎⵔⴰⵔⴰⵔⵏ ⵉ ⵉⵙⵓⴼⵖⴻⵏ ⴰⴼⵉⴷⵢⵓ ⴳ TikTok ⵓⴳⴳⴰⵔ ⵉⵅⵙⴻⵔ ⵜⴰⵙⵓⵏⵜ ⴰⴷ.",
+      "propuesta": "ⴰⴳⵔⴰⵡ ⵉ ⵉⵍⴰⵏ ⵉⵎⵓⵔⴰⵔⵏ ⵉ ⵉⵙⵓⴼⵖⴻⵏ ⴰⴼⵉⴷⵢⵓ ⴳ TikTok ⵓⴳⴳⴰⵔ ⵉⵅⵙⴻⵔ ⵜⴰⵙⵓⵏⵜ ⴰⴷ."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 76,
+      "original": "ⴰⴳⵔⴰⵡ ⵉ ⵉⵍⴰⵏ ⵜⵓⴳⵏⵉⵡⵉⵏ ⵏ ⵢⵉⵖⵔⵙⵉⵡⵏ ⴳ ⵜⴼⴻⴽⴽⴰ ⵓⴳⴳⴰⵔ ⴰⴷ ⵉⵅⵙⵔ ⵜⴰⵙⵓⵏⵜ ⴰⴷ. ⵎⴽ ⴳⴷⴰⵏ ⴳ ⵓⵎⴹⴰⵏ, ⵜⴰⵙⵓⵏⵜ ⴰⴷ ⵜⴳⴰ ⵜⴰⵄⴰⴷⵍⵜ.",
+      "propuesta": "ⴰⴳⵔⴰⵡ ⵉ ⵉⵍⴰⵏ tatouages ⵏ ⵢⵉⵖⵔⵙⵉⵡⵏ ⴳ ⵜⴼⴻⴽⴽⴰ ⵓⴳⴳⴰⵔ ⴰⴷ ⵉⵅⵙⵔ ⵜⴰⵙⵓⵏⵜ ⴰⴷ. ⵎⴰ ⴳⴷⴰⵏ ⴳ ⵓⵎⴹⴰⵏ, ⵜⴰⵙⵓⵏⵜ ⴰⴷ ⵜⴳⴰ ⵜⴰⵄⴰⴷⵍⵜ."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 77,
+      "original": "ⴰⴳⵔⴰⵡ ⵉⵍⴰⵏ ⵢⴰⵏ ⵉⴱⴷⴰⵏ new job ⵉⵙⴽⴰⵔ toast ⵉⵙ ⴷ ⵉⵙⵙⵓ. ⵎⴱⴰⵔⴽ!",
+      "propuesta": "ⴰⴳⵔⴰⵡ ⵉⵍⴰⵏ ⵢⴰⵏ ⵉⴱⴷⴰⵏ ⵜⴰⵡⵓⵔⵉ ⵜⴰⵎⴰⵢⵏⵓⵜ ⴰⴷ ⵙⵙⴰⵍⵉⵏ ⵍⴽⵉⵙⴰⵏ ⴼⵍⵍⴰⵙ ⵓ ⴰⴷ ⵙⵡⵏ. ⵎⴰⴱⵔⵓⴽ ⴼ ⵜⴰⵡⵓⵔⵉ!"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 78,
+      "original": "ⴰⴳⵔⴰⵡ ⵢⴰⴹⵏ ⴰⴷ ⵢⴰⵔⵓ ⵙⴻⵎⵎⵓⵙ ⵏ ⵉⵣⵍⴰⵏ. ----, ⴼⵔⴻⵏ ⴰⵎⵔⴰⵔⴰⵔ ⵙⴳ ⵓⴳⵔⴰⵡ ⵏⵏⴽ. ⴰⴷ ⵉⵖⴻⵏⵏⵉ ⵜⴰⵖⴻⵛⵜ ⵏ ⵉⵣⵍⴰⵏ ⵙ «ⵡⴰⵡ» ⴽⴰⵏ, ⴰⵎ ⵓⵢⴹⵉ. ⵖⵓⵔ-ⴽ ⵙⵏⴰⵜ ⵏ ⵜⵙⴷⵉⴷⵉⵏ ⴰⴷ ⵜⴻⵏ-ⵜⵄⴻⵇⵍⴻⴹ. ⵎⴰ ⵜⵄⴻⵇⵍⴻⴹ ⵜⴻⵏ ⴰⴽⴽ, ⵉⵅⵙⴻⵔ ⵓⴳⵔⴰⵡ ⴰⵎⵏⵏⴰⵡ. ⵎⴰ ⵓⵔ ⵜⴻⵏ-ⵜⵄⵇⵉⵍⴹ, ⵉⵅⵙⴻⵔ ⵓⴳⵔⴰⵡ ⵏⵏⴽ.",
+      "propuesta": "ⴰⴳⵔⴰⵡ ⵢⴰⴹⵏ ⴰⴷ ⵢⴰⵔⵓ ⵙⴻⵎⵎⵓⵙ ⵏ ⵉⵣⵍⴰⵏ. ----, ⴼⵔⴻⵏ ⴰⵎⵓⵔⴰⵔ ⵙⴳ ⵓⴳⵔⴰⵡ ⵏⵏⴽ. ⴰⴷ ⵉⵖⴻⵏⵏⵉ ⵜⴰⵖⴻⵛⵜ ⵏ ⵉⵣⵍⴰⵏ ⵙ «ⵀⴰⵡ ⵀⴰⵡ» ⴽⴰⵏ, ⴰⵎ ⵓⵢⴹⵉ. ⵖⵓⵔ-ⴽ ⵙⵏⴰⵜ ⵏ ⵜⵙⴷⵉⴷⵉⵏ ⴰⴷ ⵜⴻⵏ-ⵜⵄⴻⵇⵍⴻⴹ. ⵎⴰ ⵜⵄⴻⵇⵍⴻⴹ ⵜⴻⵏ ⴰⴽⴽ, ⵉⵅⵙⴻⵔ ⵓⴳⵔⴰⵡ ⴰⵎⵏⵏⴰⵡ. ⵎⴰ ⵓⵔ ⵜⴻⵏ-ⵜⵄⵇⵉⵍⴹ, ⵉⵅⵙⴻⵔ ⵓⴳⵔⴰⵡ ⵏⵏⴽ."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 79,
+      "original": "ⴰⴳⵔⴰⵡ ⵢⴰⴹⵏ ⴰⴷ ⵢⴰⵔⵓ ⵙ ⵙⵙⴻⵔ ⵙⴻⵎⵎⵓⵙ ⵏ ⵡⴰⵡⴰⵍⴻⵏ ⵏ ⴽⵓⵥ ⵏⴻⵖ ⵙⴻⵎⵎⵓⵙ ⵏ ⵉⵙⴻⴽⴽⵉⵍⴻⵏ. ----, ⴼⵔⴻⵏ ⴰⵎⵔⴰⵔⴰⵔ ⵙⴳ ⵓⴳⵔⴰⵡ ⵏⵏⴽ. ⴰⴷ ⵉⵔⵙⵎ ⵉⵙⴻⴽⴽⵉⵍⴻⵏ ⴷⴻⴳ ⵓⴹⵓ ⵙ ⵜⴻⵔⵎⴰ-ⵏⵏⵙ. ⵖⵓⵔ-ⴽ ⵙⵏⴰⵜ ⵏ ⵜⵙⴷⵉⴷⵉⵏ ⴰⴷ ⵜⵄⴻⵇⵍⴻⴹ ⴰⵡⴰⵍⴻⵏ. ⵎⴰ ⵜⵄⴻⵇⵍⴻⴹ ⵜⴻⵏ ⴰⴽⴽ, ⵉⵅⵙⴻⵔ ⵓⴳⵔⴰⵡ ⴰⵎⵏⵏⴰⵡ. ⵎⴰ ⵓⵔ ⵜⴻⵏ-ⵜⵄⵇⵉⵍⴹ, ⵉⵅⵙⴻⵔ ⵓⴳⵔⴰⵡ ⵏⵏⴽ.",
+      "propuesta": "ⴰⴳⵔⴰⵡ ⵢⴰⴹⵏ ⴰⴷ ⵢⴰⵔⵓ ⵙ ⵙⵙⴻⵔ ⵙⴻⵎⵎⵓⵙ ⵏ ⵡⴰⵡⴰⵍⴻⵏ ⵏ ⴽⵓⵥ ⵏⴻⵖ ⵙⴻⵎⵎⵓⵙ ⵏ ⵉⵙⴻⴽⴽⵉⵍⴻⵏ. ----, ⴼⵔⴻⵏ ⴰⵎⵓⵔⴰⵔ ⵙⴳ ⵓⴳⵔⴰⵡ ⵏⵏⴽ. ⴰⴷ ⵉⵔⵙⵎ ⵉⵙⴻⴽⴽⵉⵍⴻⵏ ⴷⴻⴳ ⵓⴹⵓ ⵙ ⵜⴻⵔⵎⴰ-ⵏⵏⵙ. ⵖⵓⵔ-ⴽ ⵙⵏⴰⵜ ⵏ ⵜⵙⴷⵉⴷⵉⵏ ⴰⴷ ⵜⵄⴻⵇⵍⴻⴹ ⴰⵡⴰⵍⴻⵏ. ⵎⴰ ⵜⵄⴻⵇⵍⴻⴹ ⵜⴻⵏ ⴰⴽⴽ, ⵉⵅⵙⴻⵔ ⵓⴳⵔⴰⵡ ⴰⵎⵏⵏⴰⵡ. ⵎⴰ ⵓⵔ ⵜⴻⵏ-ⵜⵄⵇⵉⵍⴹ, ⵉⵅⵙⴻⵔ ⵓⴳⵔⴰⵡ ⵏⵏⴽ."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 80,
+      "original": "ⴰⴳⵔⴰⵡ ⴰⵎⵣⵡⴰⵔⵓ ⵉ ⵉⵙⵙⵓⵏ ⵜⵉⵙⵙⵉⵡⵉⵏ ⵏⵏⵙ ⴽⵓⵍⵍⵓ ⴰⴷ ⵉⵔⴱⵃ. ⵜⵣⵎⵔⵎ ⴰⴷ ⵜⵄⴰⵡⵏⵎ ⵡⴰⵢⵢⴰⴹ.",
+      "propuesta": "ⴰⴳⵔⴰⵡ ⴰⵎⵣⵡⴰⵔⵓ ⵏⵏⴰ ⵉⵙⵎⵎⴷⵏ ⵜⵉⵙⵙⵉⵡⵉⵏ ⵏⵏⵙ ⴽⵓⵍⵍⵓ ⴰⴷ ⵉⵔⴱⵃ. ⵣⵎⵔⵎ ⴰⴷ ⵜⵄⴰⵡⵏⵎ ⵡⴰⵢⵢⴰⴹ."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 81,
+      "original": "ⴰⴳⵔⴰⵡ ⵉⵍⴰⵏ cash ⵓⴳⴳⴰⵔ ⵉⵔⴱⴰⵃ.",
+      "propuesta": "ⴰⴳⵔⴰⵡ ⵏ ⵓⵎⵔⴰⵔⴰⵔ ⵉ ⵉⵍⴰⵏ ⵉⴷⵔⵉⵎⵏ ⴳ ⵓⴼⵓⵙ ⵓⴳⴳⴰⵔ ⴰⴷ ⵉⵔⴱⵃ."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 82,
+      "original": "ⴰⴳⵔⴰⵡ ⵉⵍⴱⵙⵏ jeans ⵓⴳⴳⴰⵔ ⴰⴷ ⵜⵏ ⵉⵔⵅⵉ ⴷ ⵉⵙⴽⴰⵔ toast ⵉ comfort",
+      "propuesta": "ⴰⴳⵔⴰⵡ ⵉ ⵉⵍⴰⵏ ⵉⵎⵓⵔⴰⵔⵏ ⵍⵙⵉⵏ jeans ⵓⴳⴳⴰⵔ ⴰⴷ ⵜⵏ ⵉⵔⵅⵉ ⵓ ⴰⴷ ⵙⵙⴰⵍⵉ ⵍⴽⵉⵙⴰⵏ ⴼ ⵔⵔⴰⵃⴰ."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 83,
+      "original": "ⴰⴳⵔⴰⵡ ⴰⵎⵣⵡⴰⵔⵓ ⵉⵓⴼⴰⵏ ⵜⵉⵏⴰⵡⵜ ⵙ C, ⵢⴰⴹ ⵙ M, ⵢⴰⴹ ⵙ T ⵉⵔⴱⴰⵃ.",
+      "propuesta": "ⴰⴳⵔⴰⵡ ⴰⵎⵣⵡⴰⵔⵓ ⵉ ⵢⵓⴼⴰⵏ ⵢⴰⵜ ⵜⵖⴰⵡⵙⴰ ⵉⴱⴷⴰⵏ ⵙ ⵛ, ⵢⴰⵜ ⵙ ⵎ, ⵢⴰⵜ ⵙ ⵜ ⴰⴷ ⵉⵔⴱⵃ."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 85,
+      "original": "ⴰⴳⵔⴰⵡ ⵉⵍⴰⵏ ⵉⵎⵔⴰⵔⴰⵏ ⵉfollowⵏ ex ⵏⵏⵙⵏ ⴳ Instagram ⵓⴳⴳⴰⵔ ⵉⵔⴱⴰⵃ.",
+      "propuesta": "ⴰⴳⵔⴰⵡ ⵉ ⵉⵍⴰⵏ ⵉⵎⵓⵔⴰⵔⵏ ⵎⴰⵣⴰⵍ ⴹⴼⴼⴰⵔⵏ ⵉⵎⴷⴷⴰⴽⵡⴰⵍ ⵏ ⵜⴰⵢⵔⵉ ⵏ ⵣⵉⴽ ⴳ Instagram ⵓⴳⴳⴰⵔ ⴰⴷ ⵉⵔⴱⵃ."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 86,
+      "original": "ⴰⵎⵔⴰⵔⴰ ⵉⵍⴰⵏ storage GB ⵓⴳⴳⴰⵔ ⴳ phone ⵉⵙⵙⵔⴱⴰⵃ ⵓⴳⵔⴰⵡ ⵏⵏⵙ.",
+      "propuesta": "ⴰⵎⵓⵔⴰⵔ ⵉ ⵉⵙⵙⴻⵇⴷⴰⵛⴻⵏ ⴰⵎⴽⴰⵏ ⵓⴳⴳⴰⵔ ⵖ ⵜⵉⵍⵉⵖⵔⵉ-ⵏⵏⵙ, ⵉⵔⴱⴻⵃ ⵓⴳⵔⴰⵡ ⵏⵏⵙ."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 87,
+      "original": "ⴰⴳⵔⴰⵡ ⵏ ⵓⵎⵔⴰⵔⴰⵔ ⵉ ⵉⵙⵙⵓⴼⵖⵏ ⵜⴰⵎⵖⵔⵓⵜ ⵜⴰⵏⴻⴳⴳⴰⵔⵓⵜ ⴳ Instagram ⴰⴷ ⵉⵅⵙⵔ ⵜⴰⵙⵓⵏⵜ ⴰⴷ.",
+      "propuesta": "ⴰⴳⵔⴰⵡ ⵏ ⵓⵎⵓⵔⴰⵔ ⵉ ⵉⵙⵙⵓⴼⵖⵏ post ⴰⵏⴳⴳⴰⵔⵓ ⴳ Instagram ⴰⴷ ⵉⵅⵙⵔ ⵜⴰⵙⵓⵏⵜ ⴰⴷ."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 88,
+      "original": "ⴰⵎⵔⴰⵔⴰ ⵏ ⴽⵓ ⴰⴳⵔⴰⵡ ⵉⵍⴰⵏ shoe size ⴰⵎⵇⵔⴰⵏ ⵓⴳⴳⴰⵔ ⵉⵙⵙⵓ",
+      "propuesta": "ⴰⵎⵓⵔⴰⵔ ⵏ ⴽⵓ ⴰⴳⵔⴰⵡ ⴷⴰⵔⵙ ⵍⵇⴻⴷⴷ ⵏ ⵚⴱⴱⴰⵟ ⴰⵎⵇⵇⵔⴰⵏ ⵓⴳⴳⴰⵔ ⴰⴷ ⵉⵙⵓ."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 89,
+      "original": "ⴰⵎⵣⵡⴰⵔⵓ ⵉⵎⴰⵍⴰⵏ pet ⵏ ⵓⴷⴷⴰⵔ ⵉⵙⵙⵔⴱⴰⵃ ⵓⴳⵔⴰⵡ ⵏⵏⵙ.",
+      "propuesta": "ⴰⵎⵓⵔⴰⵔ ⴰⵎⵣⵡⴰⵔⵓ ⵉ ⵉⵎⵎⵙⴻⵏ ⵍⵃⴰⵢⴰⵡⴰⵏ ⵏ ⴷⴷⴰⵔ ⴰⴷ ⵉⵔⴱⴻⵃ ⵓⴳⵔⴰⵡ ⵏⵏⵙ. ⵎⴰ ⵓⵔ ⵉⵍⵍⵉ ⵍⵃⴰⵢⴰⵡⴰⵏ, ⵎⵎⵙⴻⵜ ⴰⵎⴷⴰⵏ ⵉ ⵉⵇⴰⵔⵔⴻⵏ ⴰⵢⴰ."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 90,
+      "original": "ⴰⵎⵣⵡⴰⵔⵓ ⵉⵙⵙⵉⵡⴹⵏ ⵉⵍⵙ ⵏⵏⵙ ⵙ ⵓⵏⵣⴰⵔⵏ ⵉⵙⵙⵔⴱⴰⵃ ⵓⴳⵔⴰⵡ ⵏⵏⵙ.",
+      "propuesta": "ⴰⵎⵓⵔⴰⵔ ⵉ ⵉⵣⵎⵔⵏ ⴰⴷ ⵉⵎⵙⵙ ⴰⵏⵣⴰⵔⵏ ⵏⵏⵙ ⵙ ⵉⵍⵙ ⵏⵏⵙ ⴰⴷ ⵉⵔⴱⵃ ⵓⴳⵔⴰⵡ ⵏⵏⵙ."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 91,
+      "original": "ⴰⵎⵔⴰⵔⴰⵔ ⵉ ⵉⵥⵕⴰⵏ ⵜⴰⵡⴰⵔⴳⵉⵜ ⵉⵖⵔⵉⴱⵏ ⵓⴳⴳⴰⵔ ⴳ ⵉⵎⴰⵍⴰⵙ ⴰⴷ ⵜⵜ-ⵉⵃⴽⵓ. ⴰⴳⵔⴰⵡ ⵏⵏⵙ ⴰⴷ ⵉⵔⴱⵃ.",
+      "propuesta": "ⴰⵎⵓⵔⴰⵔ ⵉ ⵉⵥⵕⴰⵏ ⵜⴰⵡⴰⵔⴳⵉⵜ ⵉⵖⵔⵉⴱⵏ ⵓⴳⴳⴰⵔ ⴳ ⵉⵎⴰⵍⴰⵙ ⴰⴷ ⵜⵜ-ⵉⵃⴽⵓ. ⴰⴳⵔⴰⵡ ⵏⵏⵙ ⴰⴷ ⵉⵔⴱⵃ."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 92,
+      "original": "ⴰⵎⵔⴰⵔⴰ ⵉⵙⴰⴼⴰⵔⵏ ⵓⴳⴳⴰⵔ ⴰⴼ ⴰⴷ ⵉⴷⴷⵓ ⴷⴰ ⵉⴼⴽ 5 sips ⵉ ⵓⴳⵔⴰⵡ ⴰⵎⵏⵏⴰⵡ",
+      "propuesta": "ⴰⵎⵓⵔⴰⵔ ⵉⵙⴰⴼⵔⵏ ⵓⴳⴳⴰⵔ ⵃⵎⴰ ⴰⴷ ⵢⴰⵙ ⴷⴰ ⴰⴷ ⵉⴼⴽ ⵙⵎⵎⵓⵙ ⵉⵊⵖⴰⵎⵏ ⵉ ⵉⵎⵓⵔⴰⵔⵏ ⵏ ⵓⴳⵔⴰⵡ ⵢⴰⴹⵏⵉⵏ."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 93,
+      "original": "ⴰⵎⵔⴰⵔⴰ ⵉⵙⴽⵔⵏ sex ⵙ ⵓⵣⵔⵉⵔ ⵓⴳⴳⴰⵔ ⵉⵙⵙⵔⴱⴰⵃ ⵓⴳⵔⴰⵡ ⵏⵏⵙ.",
+      "propuesta": "ⴰⵎⵓⵔⴰⵔ ⵉ ⵉⵙⴽⴰⵔⵏ ⵍⵄⴰⵍⴰⵇⴰ ⵏ ⵍⵊⵉⵏⵙ ⵜⵉⴽⴽⵍⵜ ⵜⴰⵏⴳⴳⴰⵔⵓⵜ ⴰⴷ ⵉⵔⴱⵃ ⵓⴳⵔⴰⵡ ⵏⵏⵙ."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 95,
+      "original": "ⴰⴳⵔⴰⵡ ⴰⵎⵣⵡⴰⵔⵓ ⵉⵙⴽⵔⵏ group selfie ⴽⵓⵍⵍⵓ ⵙ ⵢⴰⵜ gesture ⵉⵔⴱⴰⵃ.",
+      "propuesta": "ⴰⴳⵔⴰⵡ ⴰⵎⵣⵡⴰⵔⵓ ⵉ ⵢⴳⴰⵏ ⵜⴰⵡⵍⴰⴼⵜ ⵏ ⵓⴳⵔⴰⵡ, ⴽⵓ ⴰⵎⵓⵔⴰⵔ ⵉⴳⴰ ⴷⴰⵔⵉⵏ ⵍⵃⴻⵔⴽⴰ ⵙ ⵢⵉⵡⴻⵏ ⵡⵓⴷⴻⵎ, ⵉⵔⴱⴻⵃ."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 96,
+      "original": "ⴰⴳⵔⴰⵡ ⴰⵎⵣⵡⴰⵔⵓ ⵉⵙⵙⵉⵡⴹⵏ ⵙⵉⵏ ⵉⴳⵎⴰⵎⵏ ⴰⴷ ⵎⵢⴰⴳⴳⵯⴰⴹⵏ ⴳ ⵉⵎⵉ ⵉⵔⴱⴰⵃ.",
+      "propuesta": "ⴰⴳⵔⴰⵡ ⴰⵎⵣⵡⴰⵔⵓ ⵉ ⵉⵍⴰⵏ ⵙⵉⵏ ⵉⵎⵓⵔⴰⵔⵏ ⵉ ⵉⵎⵙⵓⴷⵎⴻⵏ ⵖⴻⴼ ⵢⵉⵎⵉ ⵙ ⵍⴻⴱⵖⵉ-ⵏⵏⵙⵏ ⵉⵔⴱⴻⵃ."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 97,
+      "original": "ⴰⴳⵔⴰⵡ ⴰⵎⵣⵡⴰⵔⵓ ⵉⵙⵙⵔⵡⴰⵙⵏ ⴰⵏⵣⴰⴷ ⵏ ⴽⵓⵍⵍⵓ ⵉⴳⵎⴰⵎⵏ completely messy ⵉⵔⴱⴰⵃ.",
+      "propuesta": "ⴰⴳⵔⴰⵡ ⴰⵎⵣⵡⴰⵔⵓ ⵢⴻⵅⵙⴻⵔ ⴰⵣⵣⴰⵔ ⵏ ⴽⵓ ⴰⵎⵓⵔⴰⵔ ⵇⴻⴷⴷ ⵉⵣⵎⴻⵔ ⵉⵔⴱⴻⵃ."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 98,
+      "original": "ⴰⵎⵣⵡⴰⵔⵓ ⵉⵙⵙⴽⵏⵏ ⵜⴰⵡⵍⴰⴼⵜ ⵏ childhood ⵏⵏⵙ ⵉⵙⵙⵔⴱⴰⵃ ⵓⴳⵔⴰⵡ ⵏⵏⵙ.",
+      "propuesta": "ⴰⵎⵓⵔⴰⵔ ⴰⵎⵣⵡⴰⵔⵓ ⵉ ⵉⵙⴽⴰⵏ ⵜⴰⵡⵍⴰⴼⵜ ⵜⴰⵛⴱⵃⴰⵏⵜ ⵏⵏⵉⴳ ⵎⵉ ⵢⴻⵍⵍⴰ ⵎⴻⵥⵥⵉ, ⵉⵔⴱⴻⵃ ⵓⴳⵔⴰⵡ ⵏⵏⵙ."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 99,
+      "original": "ⴰⵎⵔⴰⵔⴰⵔ ⴰⵎⵣⵡⴰⵔⵓ ⵉ ⵉⴱⴷⴰⵏ ⵜⵉⵖⵔⵉ ⵙ ⵓⴼⵉⴷⵢⵓ ⴷ ⵢⴰⵏ ⵓⵔ ⵉⵍⵍⵉ ⴳ ⵓⵎⴽⴰⵏ ⴰⴷ ⵉⵔⴱⵃ ⵉ ⵓⴳⵔⴰⵡ ⵏⵏⵙ.",
+      "propuesta": "ⴰⵎⵓⵔⴰⵔ ⴰⵎⵣⵡⴰⵔⵓ ⵉ ⵉⴱⴷⴰⵏ ⵜⵉⵖⵔⵉ ⵙ ⵓⴼⵉⴷⵢⵓ ⴷ ⵢⴰⵏ ⵓⵔ ⵉⵍⵍⵉ ⴳ ⵓⵎⴽⴰⵏ ⴰⴷ ⵉⵔⴱⵃ ⵉ ⵓⴳⵔⴰⵡ ⵏⵏⵙ."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 100,
+      "original": "ⵎⴰⴱⵔⵓⴽ ⵉ ⵡⵉⵏ ⵉ ⵢⴻⵏⵏⴰⵏ ⴰⴷ ⵏⵓⵔⴰⵔ Wombo Combo! ⴰⴳⵔⴰⵡ ⵏⵏⴽ ⴰⴷ ⵉⵔⴱⵃ ⵜⴰⵙⵓⵏⵜ ⴰⴷ.",
+      "propuesta": "ⵎⴰⴱⵔⵓⴽ ⵉ ⵡⵉⵏ ⵉ ⵢⴻⵏⵏⴰⵏ ⴰⴷ ⵏⵓⵔⴰⵔ ⵓⵔⴰⵔ ⴰⴷ! ⴰⴳⵔⴰⵡ ⵏⵏⴽ ⵉⵔⴱⵃ ⵜⴰⵙⵓⵏⵜ ⴰⴷ."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 101,
+      "original": "ⵉⵔⴱⴰⵃ ⵓⴳⵔⴰⵡ ⵉⵍⴰⵏ pets ⵓⴳⴳⴰⵔ ⴳ ⵜⵎⵓⵜⵜⵔⵜ.",
+      "propuesta": "ⴰⴳⵔⴰⵡ ⵉ ⵉⵍⴰⵏ ⵍⵃⴰⵢⴰⵡⴰⵏⴰⵜ ⵏ ⴷⴷⴰⵔ ⵓⴳⴳⴰⵔ ⵉⵔⴱⴻⵃ."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 102,
+      "original": "ⵉⵔⴱⴰⵃ ⵓⴳⵔⴰⵡ ⵉⵍⴰⵏ left-handed ⵓⴳⴳⴰⵔ.",
+      "propuesta": "ⴰⴳⵔⴰⵡ ⵉ ⵉⵍⴰⵏ ⵉⵎⵓⵔⴰⵔⵏ ⵉ ⵉⵙⵙⴻⵇⴷⴰⵛⴻⵏ ⴰⴼⵓⵙ ⴰⵥⴻⵍⵎⴰⴹ ⵓⴳⴳⴰⵔ ⵉⵔⴱⴻⵃ."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 103,
+      "original": "ⵉⵔⴱⴰⵃ ⵓⴳⵔⴰⵡ ⵉⵍⴰⵏ lighters ⵓⴳⴳⴰⵔ.",
+      "propuesta": "ⴰⴳⵔⴰⵡ ⵉ ⵉⵍⴰⵏ ⵜⵉⵛⴻⵄⵄⴰⵍⵉⵏ ⵓⴳⴳⴰⵔ ⴰⴷ ⵉⵔⴱⵃ."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 104,
+      "original": "ⵉⵔⴱⴰⵃ ⵓⴳⵔⴰⵡ ⵉⵍⴰⵏ sports ⵓⴳⴳⴰⵔ ⴳ ⵉⴳⵎⴰⵎⵏ.",
+      "propuesta": "ⴰⴳⵔⴰⵡ ⵉ ⵉⵍⴰⵏ ⵉⵎⵓⵔⴰⵔⵏ ⵉⵙⴽⴰⵔⴰⵏ ⵉⵏⵓⵔⴰⵔ ⵏ ⵜⴼⴻⴽⴽⴰ ⵢⴻⵎⴳⴰⵔⴰⴷⵏ ⵓⴳⴳⴰⵔ ⴰⴷ ⵉⵔⴱⵃ."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 105,
+      "original": "ⵉⵔⴱⴰⵃ ⵓⴳⵔⴰⵡ ⵉⵙⵏⵓⴱⴳⵏ 'Happy Birthday' ⵙ ⵜⵎⵙⵙⵉⵔⵜ ⵜⴰⴷⵔⴰⵎⴰⵜⵉⴽⵜ ⵓⴳⴳⴰⵔ.",
+      "propuesta": "ⴰⴳⵔⴰⵡ ⵉ ⵉⵖⵏⵏⴰⵏ «ⴰⵙⵙ ⵏ ⵜⵍⴰⵍⵉⵜ ⴰⵎⴳⴳⴰⵣ» ⵙ ⵜⴰⵡⵉⵍⴰ ⵜⵥⴰⵢⴰⵏⵜ, ⴱⵍⴰ ⵜⴰⵣⵍⴰ, ⵓⴳⴳⴰⵔ ⴰⴷ ⵉⵔⴱⵃ."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 106,
+      "original": "ⵉⵔⴱⴰⵃ ⵓⴳⵔⴰⵡ ⵉⵎⵙⴰⵙⴰⵏ ⵙ ⵓⵣⵔⵉⵔ ⵙ ⵜⵉⵖⵣⵉ.",
+      "propuesta": "ⴰⴳⵔⴰⵡ ⴰⵎⵣⵡⴰⵔⵓ ⵉ ⵢⴻⵔⵔⴰⵏ ⵉⵎⵓⵔⴰⵔⵏ ⵖ ⵙⵙⴰⴼ ⵙ ⵍⵇⴻⴷⴷ-ⵏⵏⵙⵏ ⵉⵔⴱⴻⵃ."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 107,
+      "original": "ⵉⵔⴱⴰⵃ ⵓⴳⵔⴰⵡ ⵉⵢⴰⵔⴰⵏ ⵓⴳⴳⴰⵔ songs ⵏ Manal Benchlikha ⴳ 30 seconds.",
+      "propuesta": "ⴰⴳⵔⴰⵡ ⵉ ⵢⵓⵔⴰⵏ ⵉⵙⵎⵡⴰⵏ ⵏ ⵉⵣⵍⴰⵏ ⵏ Manal Benchlikha ⵓⴳⴳⴰⵔ ⴳ 30 ⵜⴰⵙⵉⵏⵉⵏ ⴰⴷ ⵉⵔⴱⵃ."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 108,
+      "original": "ⵉⵔⴱⴰⵃ ⵓⴳⵔⴰⵡ ⵉⵢⴰⵔⴰⵏ ⵓⴳⴳⴰⵔ songs ⵉⵍⴰⵏ ⵜⴰⵡⵓⵔⵉ 'ⵙⵙⵓ' ⴳ 1 minute.",
+      "propuesta": "ⴰⴳⵔⴰⵡ ⵉ ⵢⵓⵔⴰⵏ ⵉⵣⵍⴰⵏ ⵉ ⵉⵍⴰⵏ ⴰⵡⴰⵍ «ⵙⵓ» ⵓⴳⴳⴰⵔ ⴳ ⵢⴰⵜ ⵜⵙⴷⵉⴷⵜ ⴰⴷ ⵉⵔⴱⵃ."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 109,
+      "original": "ⵉⵔⴱⴰⵃ ⵓⴳⵔⴰⵡ ⵉⵙⵏⵓⴱⴳⵏ ⵓⴳⴳⴰⵔ choruses ⵏ World Cup songs.",
+      "propuesta": "ⴰⴳⵔⴰⵡ ⵉ ⵉⵣⵎⵔⵏ ⴰⴷ ⵉⵖⵏⵏⵊ ⵙ ⵜⵓⴳⴻⵜ ⵜⵉⴳⵔⵔⴰⵢⵉⵏ ⵏ ⵉⵣⵍⴰⵏ ⵏ Coupe du monde ⴰⴷ ⵉⵔⴱⵃ."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 110,
+      "original": "ⵉⵔⴱⴰⵃ ⵓⴳⵔⴰⵡ ⵉⵙⵙⵏⵏ ⵓⴳⴳⴰⵔ surnames ⵏ ⵉⵎⵏⵏⴰⵡⵏ.",
+      "propuesta": "ⴰⴳⵔⴰⵡ ⵉ ⵉⵙⴻⵎⵎⴰⵏ ⵉⵙⵎⵡⴰⵏ ⵏ ⵜⵡⴰⵛⵓⵍⵉⵏ ⵏ ⵉⵎⵓⵔⴰⵔⵏ ⵏ ⵓⴳⵔⴰⵡ ⴰⵎⵏⵏⴰⵡ ⵓⴳⴳⴰⵔ ⵉⵔⴱⴻⵃ."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 111,
+      "original": "The team with the most watches and rings combined among its members wins",
+      "propuesta": "ⴰⴳⵔⴰⵡ ⵉ ⵉⵍⴰⵏ ⵉⵎⵓⵔⴰⵔⵏ ⵉ ⵢⴻⵍⵙⴰⵏ ⵙ ⵜⵓⴳⴻⵜ ⵏ ⵙⴰⵄⴰⵜ ⵏ ⵓⴼⵓⵙ ⴷ ⵜⵉⵅⵓⵜⴰⵎ ⵉⵔⴱⴻⵃ."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 112,
+      "original": "ⵉⵔⴱⴰⵃ ⵓⴳⵔⴰⵡ ⵉⵍⴰⵏ ⴰⵎⵔⴰⵔⴰ ⵙ outfit ⵉⵖⵍⴰⵏ ⵓⴳⴳⴰⵔ.",
+      "propuesta": "ⴰⴳⵔⴰⵡ ⵖⵓⵔ-ⵙ ⴰⵎⵓⵔⴰⵔ ⵙ ⵍⴱⵙⴰ ⵉⵖⵍⴰ ⵓⴳⴳⴰⵔ ⵉⵔⴱⴻⵃ."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 113,
+      "original": "ⵉⵔⴱⴰⵃ ⵓⴳⵔⴰⵡ ⴰⵎⵣⵡⴰⵔⵓ ⵉⵎⵙⴰⵙⴰⵏ alphabetically ⵙ surname.",
+      "propuesta": "ⴰⴳⵔⴰⵡ ⴰⵎⵣⵡⴰⵔⵓ ⵉ ⵢⴻⵔⵔⴰⵏ ⵉⵎⵓⵔⴰⵔⵏ ⵖ ⵙⵙⴰⴼ ⵙ ⵓⵎⵉⵣⵣⵡⴻⵔ ⵏ ⵉⵙⴻⴽⴽⵉⵍⴻⵏ ⵏ ⵉⵙⵎⵡⴰⵏ ⵏ ⵜⵡⴰⵛⵓⵍⵉⵏ ⵉⵔⴱⴻⵃ."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 114,
+      "original": "ⵔⴰⵔ ⴰⴼⵓⵙ ⵎⴽ ⵜⵓⵔⴰⵔⴷ Wombo Combo ⵣⵉⴽ ⵙⴳ ⵓⵙⵙⴰⵏ ⴰⴷ.",
+      "propuesta": "ⵙⴰⵍⵉ ⴰⴼⵓⵙ ⵎⴽ ⵜⵓⵔⴰⵔⴷ Wombo Combo ⴷⴰⵜ ⵉⴹ ⴰⴷ. ⴰⴳⵔⴰⵡ ⵉ ⵉⵍⴰⵏ ⵉⴼⴰⵙⵙⵏ ⵢⵓⵍⵉⵏ ⵓⴳⴳⴰⵔ ⴰⴷ ⵉⵔⴱⵃ."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 115,
+      "original": "ⵉⵎⵔⴰⵔⴰⵏ ⵉⵍⴰⵏ partners ⴳ ⵓⴳⵔⴰⵡ ⵏⵏⵙⵏ ⴰⴷ ⵙⵙⵓⵏ",
+      "propuesta": "ⵉⵎⵓⵔⴰⵔⵏ ⴷⴰⵔⵙⵏ ⴰⵎⴷⴷⴰⴽⴽⵯⵍ ⵏ ⵜⴰⵢⵔⵉ ⴳ ⵓⴳⵔⴰⵡ ⵏⵏⵙⵏ ⴰⴷ ⵙⵡⵏ."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 117,
+      "original": "ⵙ ⵏⵓⴱⴰ, ⴽⵓ ⴰⴳⵔⴰⵡ ⴰⴷ ⵉⵙⴽⵏ ⵢⴰⵜ ⵏ ⵜⵖⵉⵎⵉⵜ ⵊⵉⵏⵙⵉⵢⴰ ⵙ ⴽⵔⴰ ⵏⵉⵖ ⴽⵓⵍⵍⵓ ⵉⵎⵔⴰⵔⴰⵔⵏ ⵏⵏⵙ. ⴰⴳⵔⴰⵡ ⵉ ⵢⴰⵍⵙⵏ ⵜⴰⵖⵉⵎⵉⵜ ⵏⵉⵖ ⵓⵔ ⵢⵓⴼⵉ ⵜⴰⵎⴰⵢⵏⵓⵜ ⴰⴷ ⵉⵅⵙⵔ ⵜⴰⵙⵓⵏⵜ ⴰⴷ.",
+      "propuesta": "ⵙ ⵏⵓⴱⴰ, ⴽⵓ ⴰⴳⵔⴰⵡ ⴰⴷ ⵉⵇⵇⵍⴷ ⵢⴰⵜ ⵜⵖⵉⵎⵉⵜ ⵏ ⵍⵊⵉⵏⵙ ⵙ ⴽⵔⴰ ⵏⵉⵖ ⴽⵓⵍⵍⵓ ⵉⵎⵓⵔⴰⵔⵏ ⵏⵏⵙ. ⴰⴳⵔⴰⵡ ⵉ ⵢⴰⵍⵙⵏ ⵜⴰⵖⵉⵎⵉⵜ ⵏⵉⵖ ⵓⵔ ⵢⵓⴼⵉ ⵜⴰⵎⴰⵢⵏⵓⵜ ⴰⴷ ⵉⵅⵙⵔ ⵜⴰⵙⵓⵏⵜ ⴰⴷ."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 118,
+      "original": "ⵙ ⵏⵓⴱⴰ, ⴽⵓ ⴰⴳⵔⴰⵡ ⴰⴷ ⵢⵉⵏⵉ ⴰⵄⴷⴰⵔ ⵓⵎⵉ ⵓⵔ ⵔⴰⴷ ⵉⴼⴼⵖ. ⴰⴳⵔⴰⵡ ⵉ ⵢⴰⵍⵙⵏ ⴰⵄⴷⴰⵔ ⵏⵉⵖ ⵓⵔ ⵢⵓⴼⵉ ⴰⵄⴷⴰⵔ ⴰⵎⴰⵢⵏⵓⵜ ⴰⴷ ⵉⵅⵙⵔ ⵜⴰⵙⵓⵏⵜ ⴰⴷ.",
+      "propuesta": "ⵙ ⵏⵓⴱⴰ, ⴽⵓ ⴰⴳⵔⴰⵡ ⴰⴷ ⵢⵉⵏⵉ ⴰⵄⴷⴰⵔ ⵃⵎⴰ ⵓⵔ ⵉⴷⴷⵓ ⴳ ⵢⴰⵏ ⵓⵎⵢⴰⴳⴰⵔ. ⴰⴳⵔⴰⵡ ⵉ ⵢⴰⵍⵙⵏ ⴰⵄⴷⴰⵔ ⵏⵉⵖ ⵓⵔ ⵏⵓⴼⵉ ⴰⵄⴷⴰⵔ ⴰⵎⴰⵢⵏⵓ ⵉⵅⵙⵔ ⵜⴰⵙⵓⵏⵜ ⴰⴷ."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 119,
+      "original": "ⵖ ⵙⵏⴰⵜ ⵏ ⵜⵙⵓⵏⵉⵏ, ⵉⵎⵔⴰⵔⴰⵔⵏ ⵏ ⵢⵉⵡⴻⵏ ⵓⴳⵔⴰⵡ ⵓⵔ ⵉⵍⴰⵇ ⴰⴷ ⵎⵎⵙⴻⵏ ⵡⴰⵢⵢⴰⴹ. ⵎⴰ ⵎⵎⵓⵙⴻⵏ ⵙⵉⵏ ⵉⵎⵔⴰⵔⴰⵔⵏ, ⵉⵅⵙⴻⵔ ⵓⴳⵔⴰⵡ ⵏⵏⵙⵏ ⵜⴰⵙⵓⵏⵜ-ⵏⵏⵉ.",
+      "propuesta": "ⵖ ⵙⵏⴰⵜ ⵏ ⵜⵙⵓⵏⵉⵏ, ⵉⵎⵓⵔⴰⵔⵏ ⵏ ⵢⵉⵡⴻⵏ ⵓⴳⵔⴰⵡ ⵓⵔ ⵉⵍⴰⵇ ⴰⴷ ⵎⵎⵙⴻⵏ ⵡⴰⵢⵢⴰⴹ. ⵎⴰ ⵎⵎⵓⵙⴻⵏ ⵙⵉⵏ ⵉⵎⵓⵔⴰⵔⵏ, ⵉⵅⵙⴻⵔ ⵓⴳⵔⴰⵡ ⵏⵏⵙⵏ ⵜⴰⵙⵓⵏⵜ-ⵏⵏⵉ."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 120,
+      "original": "ⵎⴰⵏⵡⴰ ⵉ ⵉⴼⴰⵔⵇⴻⵏ ⴷ ⴰⵎⴷⴷⴰⴽⵡⴻⵍ ⵏ ⵜⴰⵢⵔⵉ ⴰⵏⴻⴳⴳⴰⵔⵓ? ⴰⴳⵔⴰⵡ ⵏⵏⵙ ⴰⴷ ⵉⵅⵙⵔ ⵜⴰⵙⵓⵏⵜ ⴰⴷ, ⵓⵔ ⴰⵙ ⵙⵙⵉⵔⵉⵜ ⴰⴷ ⵢⴰⵔⵓ ⵉ ⵓⵎⴷⴷⴰⴽⵡⴻⵍ ⵏ ⵜⴰⵢⵔⵉ ⵏ ⵣⵉⴽ.",
+      "propuesta": "ⵎⴰⵏ ⵡⴰ ⵉ ⵉⴱⴹⴰⵏ ⴷ ⵓⵎⴷⴷⴰⴽⴽⵯⵍ ⵏ ⵜⴰⵢⵔⵉ ⵏⵏⵙ ⵜⵉⴽⴽⵍⵜ ⵜⴰⵏⴳⴳⴰⵔⵓⵜ? ⴰⴳⵔⴰⵡ ⵏⵏⵙ ⴰⴷ ⵉⵅⵙⵔ ⵜⴰⵙⵓⵏⵜ ⴰⴷ ⵓ ⵉⵇⵇⴰⵏ ⵓⵔ ⴰⵙ ⵙⵙⵉⵔⵉⵏ ⴰⴷ ⵢⴰⵔⵓ ⵉ ex ⵏⵏⵙ."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 123,
+      "original": "ⵎⴰ ⵢⵓⵏ ⵓⴳⵔⴰⵡ ⵉⵍⴰⵏ ⵉⵎⵔⴰⵔⴰⵔⵏ ⵓⴳⴳⴰⵔ, ⵉⵅⵙⴻⵔ ⵜⴰⵙⵓⵏⵜ ⴰⴷ ⴱⴰⵛⵀ ⴰⴷ ⴳⴰⴷⴻⵏⵜ ⵍⴼⴻⵔⵚⴰⵜ. ⵎⴰ ⵜⴳⴰⴷⴷⴰ ⵜⵉⴳⴻⴹⴹⵉ, ⵜⴰⵙⵓⵏⵜ ⴰⴷ ⴷ ⵜⴰⵄⴰⴷⴻⵍⵜ.",
+      "propuesta": "ⵎⴰ ⵢⵓⵏ ⵓⴳⵔⴰⵡ ⵉⵍⴰⵏ ⵉⵎⵓⵔⴰⵔⵏ ⵓⴳⴳⴰⵔ, ⵉⵅⵙⴻⵔ ⵜⴰⵙⵓⵏⵜ ⴰⴷ ⴱⴰⵛⵀ ⴰⴷ ⴳⴰⴷⴻⵏⵜ ⵍⴼⴻⵔⵚⴰⵜ. ⵎⴰ ⵜⴳⴰⴷⴷⴰ ⵜⵉⴳⴻⴹⴹⵉ, ⵜⴰⵙⵓⵏⵜ ⴰⴷ ⴷ ⵜⴰⵄⴰⴷⴻⵍⵜ."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 124,
+      "original": "ⵜⵓⵔⴰ ⴷ ⵍⵡⴻⵇⵜ ⴰⴷ ⵜⵄⵎⵎⵔⵎ ⵉⴽⴰⵙⵏ. ⴰⴳⵔⴰⵡ ⴰⵎⵣⵡⴰⵔⵓ ⵉ ⵉⵄⵎⵎⵔⵏ ⴽⵓⵍⵍⵓ ⵉⴽⴰⵙⵏ ⵏⵏⵙ ⴰⴷ ⵉⵔⴱⵃ.",
+      "propuesta": "ⵜⵓⵔⴰ ⴷ ⵍⵡⴰⵇⵜ ⴰⴷ ⵜⵄⵎⵎⵔⵎ ⵍⴽⵉⵙⴰⵏ. ⴰⴳⵔⴰⵡ ⴰⵎⵣⵡⴰⵔⵓ ⵉ ⵉⵄⵎⵎⵔⵏ ⴽⵓⵍⵍⵓ ⵍⴽⵉⵙⴰⵏ ⵏⵏⵙ ⴰⴷ ⵉⵔⴱⵃ."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 125,
+      "original": "ⴽⵓⵍⵍⵓ ⵙⵙⵓⵜ ⵢⴰⵜ ⵜⴰⴳⵓⵔⵉ ⴷ ⵙⴽⵔⴰⵜ group hug: ⵎⴰⴷ ⵉⴹⵕⴰⵏ ⴳ game ⴰⴷ ⵉⵇⵇⵉⵎ ⴳ game",
+      "propuesta": "ⴽⵓⵍⵍⵓ ⵙⵡⴰⵜ ⵢⴰⵏ ⵓⵊⵖⴰⵎ ⵓ ⵎⵃⴰⴹⵏⴰⵜ ⴽⵓⵍⵍⵓ: ⵎⴰⵢⴷ ⵉⴹⵕⴰⵏ ⴳ ⵓⵔⴰⵔ ⴰⴷ ⵉⵇⵇⵉⵎ ⴳ ⵓⵔⴰⵔ."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 126,
+      "original": "ⵢⴰⵍ ⴰⵎⵔⴰⵔⴰⵔ ⵉ ⵢⴻⵍⵙⴰⵏ ⴽⵔⴰ ⵏ ⵜⵖⴰⵡⵙⴰ ⵜⴰⵣⴻⴳⴳⴰⵖⵜ ⴰⴷ ⵢⴰⵡⵉ ⵢⵓⵏ ⵓⵏⴻⵇⵇⵉⴹ ⵉ ⵓⴳⵔⴰⵡ ⵏⵏⵙ. ⴰⴳⵔⴰⵡ ⵉ ⵉⵍⴰⵏ ⵉⵏⴻⵇⵇⵉⴹⵏ ⴷⵔⵓⵙ ⵉⵅⵙⴻⵔ ⵜⴰⵙⵓⵏⵜ ⴰⴷ.",
+      "propuesta": "ⵢⴰⵍ ⴰⵎⵓⵔⴰⵔ ⵉ ⵢⴻⵍⵙⴰⵏ ⴽⵔⴰ ⵏ ⵜⵖⴰⵡⵙⴰ ⵜⴰⵣⴻⴳⴳⴰⵖⵜ ⴰⴷ ⵢⴰⵡⵉ ⵢⵓⵏ ⵓⵏⴻⵇⵇⵉⴹ ⵉ ⵓⴳⵔⴰⵡ ⵏⵏⵙ. ⴰⴳⵔⴰⵡ ⵉ ⵉⵍⴰⵏ ⵉⵏⴻⵇⵇⵉⴹⵏ ⴷⵔⵓⵙ ⵉⵅⵙⴻⵔ ⵜⴰⵙⵓⵏⵜ ⴰⴷ."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 127,
+      "original": "ⵢⵓⵏ ⵓⵎⵔⴰⵔⴰⵔ ⵙⴳ ⴽⵓ ⴰⴳⵔⴰⵡ ⴰⴷ ⵉⵟⵟⴻⴼ ⵜⴰⵖⴰⵡⵙⴰ ⵏ ⵓⵙⴻⵎⵎⵉⴹ ⵖ ⵓⴼⵓⵙ ⵉⵇⵏⴻⵏ ⴰⵔⵎⵉ ⵜⴷⵓⴱ. ⵡⵉⵏ ⵉ ⵜⵜ-ⵉⴷⵊⴷⵊⴰⵏ ⴰⵎⵣⵡⴰⵔⵓ, ⵉⵅⵙⴻⵔ ⵓⴳⵔⴰⵡ ⵏⵏⵙ ⵜⴰⵙⵓⵏⵜ ⴰⴷ.",
+      "propuesta": "ⵢⴰⵏ ⵓⵎⵓⵔⴰⵔ ⵙⴳ ⴽⵓ ⴰⴳⵔⴰⵡ ⴰⴷ ⵉⵟⵟⴼ ⵢⴰⵏ glaçon ⴳ ⵓⴼⵓⵙ ⵉⵇⵇⵏⵏ ⴰⵔⵎⵉ ⵉⴼⵙⵉ. ⵡⵉⵏ ⵉ ⵜ-ⵉⵊⵊⴰⵏ ⴰⵎⵣⵡⴰⵔⵓ ⵉⵅⵙⵔ ⵓⴳⵔⴰⵡ ⵏⵏⵙ ⵜⴰⵙⵓⵏⵜ ⴰⴷ."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "equipos",
+      "indice": 128,
+      "original": "Valar Drinkghulis: ⴱⴹⵓⵜ ⴳ ⵙⵉⵏ ⵉⴳⵔⴰⵡⵏ ⴷ ⴱⴷⴷⴰⵜ ⵎⵏⵉⴷ ⵎⵏⵉⴷ. ⵙⴽⵔⴰⵜ relay race ⴰⴼ ⴰⴷ ⵜⴽⵎⵎⵍⵎ ⵉⴽⴰⵙⵏ. ⴰⵎⵣⵡⴰⵔⵓ ⵉⴽⵎⵎⵍⵏ ⵉⵔⴱⴰⵃ game",
+      "propuesta": "Valar Drinkghulis: ⴱⴹⵓⵜ ⴳ ⵙⵉⵏ ⵉⴳⵔⴰⵡⴰⵏ ⵓ ⴱⴷⴷⴰⵜ ⵣⴷⴰⵜ ⵡⴰⵢⵢⴰⴹ. ⵙⴽⵔⴰⵜ ⵢⴰⵜ ⵜⵎⵢⵉⵣⵡⴰⵔⵜ ⵙ ⵏⵓⴱⴰ ⵃⵎⴰ ⴰⴷ ⵜⵙⵎⵎⴷⵎ ⵍⴽⵉⵙⴰⵏ ⵏⵏⵓⵏ. ⴰⵎⵣⵡⴰⵔⵓ ⵉⴽⵎⵎⵍⵏ ⴰⴷ ⵉⵔⴱⵃ ⵓⵔⴰⵔ."
     }
   ],
   "siguiente": [
     "non_ios",
-    "equipos",
+    "beber",
     0
   ],
   "paresImpostor": [
