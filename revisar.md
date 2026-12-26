@@ -264,7 +264,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          59
+          139
         ]
       ]
     },
@@ -333,12 +333,96 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 56,
       "original": "说出3句在网约车里和床上都能说的话",
       "propuesta": "说出3句在滴滴车里和床上都能说的话"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "challenges123",
+      "indice": 67,
+      "original": "说出3个不回上一条消息的借口",
+      "propuesta": "说出3个不回上一条微信消息的借口"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "challenges123",
+      "indice": 70,
+      "original": "说出3种表示‘我真的很想大便’的说法",
+      "propuesta": "说出3种表达‘我要拉屎了’的说法"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "challenges123",
+      "indice": 74,
+      "original": "说出3种让高速公路堵上100公里的方法",
+      "propuesta": "说出3种让京港澳高速堵上100公里的方法"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "challenges123",
+      "indice": 84,
+      "original": "说出3种让昨晚约炮的人赶快离开你家的方法",
+      "propuesta": "说出3种让昨晚撩到的对象赶快离开你家的方法"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "challenges123",
+      "indice": 97,
+      "original": "说出服务员端饮料来时可能说的3句话",
+      "propuesta": "说出3句搭讪高手常用的撩人话术"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "challenges123",
+      "indice": 98,
+      "original": "说出3句能让你像听到‘这单请你的’一样开心的话",
+      "propuesta": "说出3句能让你像听到‘这单我请客’一样开心的话"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "challenges123",
+      "indice": 105,
+      "original": "说出今晚你打算把私处放进去的3个地方",
+      "propuesta": "说出今晚你打算把自己的丁丁伸进去的3个地方"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "challenges123",
+      "indice": 114,
+      "original": "说出3个会让你大喊‘祖国万岁！’或类似爱国口号的时刻",
+      "propuesta": "说出3个会让你大喊‘中国加油！’的时刻"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "challenges123",
+      "indice": 115,
+      "original": "说出3个你会让约会对象买单的时刻",
+      "propuesta": "说出3次你曾让约会对象买单的经历"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "challenges123",
+      "indice": 121,
+      "original": "说出3个在夜店里到处找人约炮的理由",
+      "propuesta": "说出3个在夜店里到处撩人的理由"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "challenges123",
+      "indice": 133,
+      "original": "说出3个英文名以 G 开头的国家",
+      "propuesta": "说出3个国名拼音以 G 开头的国家"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "challenges123",
+      "indice": 138,
+      "original": "说出3个你绝对不会回答‘会’的问题",
+      "propuesta": "说出3个你绝对不会回答‘是’的问题"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    60
+    140
   ]
 }
 <!-- AUDIT-END -->
