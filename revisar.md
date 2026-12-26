@@ -254,7 +254,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          119
+          179
         ]
       ]
     },
@@ -442,12 +442,117 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 115,
       "original": "Kể 3 lúc bạn để người đi hẹn hò cùng trả tiền.",
       "propuesta": "Kể 3 lần bạn để người hẹn hò cùng mình trả tiền."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 124,
+      "original": "Cho 3 lý do để tham gia quan hệ tình dục tập thể với bà của bạn.",
+      "propuesta": "Cho 3 lý do để chơi sex tập thể với bà của mình."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 125,
+      "original": "Cho 3 lý do để tham gia một chương trình trò chơi truyền hình truyền hình.",
+      "propuesta": "Cho 3 lý do để tham gia một gameshow truyền hình."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 135,
+      "original": "Kể 3 người bạn muốn quay khiêu dâm cùng.",
+      "propuesta": "Kể 3 người bạn muốn quay phim sex cùng."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 140,
+      "original": "Kể 3 thử thách sinh tồn bạn nghĩ mình sẽ thắng.",
+      "propuesta": "Kể 3 thử thách sinh tồn mà bạn sẽ về nhất."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 143,
+      "original": "Cho 3 lý do để đi nhà thờ khi mặc thong.",
+      "propuesta": "Cho 3 lý do để đi lễ nhà thờ trong bộ đồ lót lọt khe."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 144,
+      "original": "Cho 3 lý do để mang bơ tới buổi Tinder date tiếp theo.",
+      "propuesta": "Cho 3 lý do để mang bơ tới buổi hẹn Tinder tiếp theo."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 146,
+      "original": "Cho 3 lý do để xóa ảnh chụp với người yêu cũ.",
+      "propuesta": "Cho 3 lý do để không xóa ảnh chụp với người yêu cũ."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 148,
+      "original": "Cho 3 lý do để ẩn Instagram tin khỏi ai đó.",
+      "propuesta": "Cho 3 lý do để ẩn story Instagram của mình với một người."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "Cho 3 lý do khiến bạn đổi xu hướng tính dục.",
+      "propuesta": "Cho 3 lý do khiến bạn muốn hẹn hò với người cùng giới."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 158,
+      "original": "Kể 3 dấu hiệu cảnh báo khi đang tìm hiểu một người.",
+      "propuesta": "Kể 3 red flag khi đang tìm hiểu một người."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 159,
+      "original": "Kể 3 quy tắc cơ bản để mối quan hệ bạn tình không ràng buộc hoạt động ổn.",
+      "propuesta": "Kể 3 quy tắc cơ bản để mối quan hệ FWB (bạn tình không ràng buộc) suôn sẻ."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 167,
+      "original": "Kể 3 cách giảm đau ê ẩm sau khi làm tình.",
+      "propuesta": "Kể 3 cách để không bị đau nhức cơ sau khi quan hệ."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 172,
+      "original": "Kể 3 cách sử dụng vòi sen.",
+      "propuesta": "Kể 3 cách dùng đầu vòi sen."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 174,
+      "original": "Kể 3 lợi ích khi hẹn hò với người thấp.",
+      "propuesta": "Kể 3 lợi ích khi hẹn hò với người thấp bé."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 179,
+      "original": "Kể 3 nơi tệ nhất để quay khiêu dâm.",
+      "propuesta": "Kể 3 nơi tệ nhất để quay phim sex."
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    120
+    180
   ]
 }
 <!-- AUDIT-END -->
