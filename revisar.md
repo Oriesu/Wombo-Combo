@@ -348,6 +348,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           283
         ]
+      ],
+      "equipos": [
+        [
+          0,
+          128
+        ]
       ]
     }
   },
@@ -21967,11 +21973,389 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 283,
       "original": "Jàpp nañu la: defal #### burpees",
       "propuesta": "Jàpp nañu la: defal #### burpee"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "equipos",
+      "indice": 0,
+      "original": "----, naan benn yoon ci bépp célibataire ci sa équipe",
+      "propuesta": "----, naan benn yoon ngir ku nekk ci sa ekip ku amul ku muy àndal"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "equipos",
+      "indice": 2,
+      "original": "----, naan benn yoon ci bépp écran de téléphone bu damm wala rayé ci sa équipe",
+      "propuesta": "----, sa ekip moo tànn li la dal: naan benn yoon ngir bépp ekaraŋ telefon bu damm wala bu ñu xacc ci sa ekip"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "equipos",
+      "indice": 7,
+      "original": "----, xoolal outfits yu équipe opposée 1 minute, gannaaw génn. Ñu waajal 6 questions ci seen outfits.",
+      "propuesta": "----, xoolal bu baax yére ekiipu joŋante bi ci benn simili. Ginnaaw loolu génnal, ñu waajal juróom-benni laaj ci seeni yére. Soo tontoo bu jub ci ñett, sa ekip jël ndam li."
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "equipos",
+      "indice": 8,
+      "original": "----, sa équipe na tànn: yaa jeexal sa verre wala ku nekk ci ñoom naan 1 yoon. Fii lañuy xam xarit yu dëgg",
+      "propuesta": "----, sa ekip na tànn: yaw nga jeexal sa kaas wala ku nekk ci ñoom naan 1 yoon. Fii lañuy xam xarit yu dëgg"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "equipos",
+      "indice": 17,
+      "original": "Bépp équipe na tànn benn joueur mu naan shot. Bu paree, na dënk verre bi ci suuf, teg baaraam ci kaw te wër ko 5 yoon.",
+      "propuesta": "Bépp ekip na tànn kenn mu naan shot. Bu paree, na dënk kaas bi, teg baaraamam ci kaw te wër ko 5 yoon. Ki jëkk a pare moo jël ndam li."
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "equipos",
+      "indice": 52,
+      "original": "Bépp équipe na tànn représentant mu génn néeg bi. Ñeneen ñi nañu nëbb 3 objets ci yaramu ay membres. Représentants yi, seen bët muur, am nañu 2 minutes ngir gis objets yu équipe opposée.",
+      "propuesta": "Bépp ekip na tànn kenn kuy teewal ekipam mu génn néeg bi. Bu ñu génnee, bépp ekip na nëbb ñetti mbir ci yaramu ay nitam. Ñi ñu tànn nañu muur seeni bët te seet mbir yépp yi ekip bi ci des nëbb ci diirub ñaari simili. Ekip bi gën a gis mbir yu bari moo jël ndam li."
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "equipos",
+      "indice": 53,
+      "original": "Bépp équipe na tànn joueur bi gën a tux. Ñaari joueurs yi nañu naan benn yoon ni avertissement",
+      "propuesta": "Bépp ekip na tànn ki gën a tux. Ñaar ñi nañu naan benn yoon ngir yégal leen"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "equipos",
+      "indice": 54,
+      "original": "Bépp équipe na tànn joueur bi am cuisses yu gën. Ñu def compétition de squats 20 secondes.",
+      "propuesta": "Bépp ekip na tànn ki gën a am tànk yu taar ci kaw, mu teewal leen. Ñaar ñi nañu joŋante ci sukkandoo ak taxawaat. Ki def loolu lu gën a bari ci 20 segond moo jël ndam li."
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "equipos",
+      "indice": 56,
+      "original": "Bépp équipe na tànn représentant te ñu feesal seen verres. Ki jëkk a jeexal sa verre te réussir flip cup mooy gagné.",
+      "propuesta": "Bépp ekip na tànn kenn kuy teewal ekipam te ñu feesal seeni kaas. Ki jëkk a jeexal sa kaas te mën koo bëmbe ba mu wër ci jawwu ji te wàcc gémmiñam ci suuf moo jël ndam li."
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "equipos",
+      "indice": 60,
+      "original": "Ku nekk na wax signe du zodiaque-am. Ekip bi am signe yu wuute yu gën a bari moo jël ndam li.",
+      "propuesta": "Ku nekk na wax màndargam bu biddiiw yi. Ekip bi am màndarga yu wuute yu gën a bari moo jël ndam li."
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "equipos",
+      "indice": 61,
+      "original": "Ban équipe moo naan yoon wu mujj? Noonu, na naanaat",
+      "propuesta": "Ban ekip moo naan yoon wu mujj? Kon, na naanaat"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "equipos",
+      "indice": 65,
+      "original": "Équipe bi am joueur bi anniversaire-am gën a jege moo gagné.",
+      "propuesta": "Ekip bi am kiy gën a jege bésu juddoom moo jël ndam li."
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "equipos",
+      "indice": 66,
+      "original": "Équipe bi am célibataires yu ëpp na toast ngir dund bu neex te naan",
+      "propuesta": "Ekip bi am nit ñu amul ku ñuy àndal ñu ëpp na jële kaasam ngir dund bu neex"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "equipos",
+      "indice": 67,
+      "original": "Booleleen limu ñiy topp ku nekk ci réseaux sociaux. Ekip bi gën a am ñu bari ñuy topp nitam moo jël ndam li.",
+      "propuesta": "Booleleen limu ñiy topp ku nekk ci Instagram. Ekip bi gën a am ñu bari ñuy topp nitam moo jël ndam li."
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "equipos",
+      "indice": 69,
+      "original": "Équipe bi am verres yu gën a fees na jeexal leen. Mën ngeen dimbalante ci équipe bi",
+      "propuesta": "Ekip bi am kaas yu gën a fees na jeexal leen. Mën ngeen dimbalante ci seen ekip"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "equipos",
+      "indice": 71,
+      "original": "Équipe bi am piercings yu ëpp moo gagné.",
+      "propuesta": "Ekip bi gën a am piercings yu bari ci yaramu nitam moo jël ndam li."
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "equipos",
+      "indice": 72,
+      "original": "Ekip bi gën a am ku bari ñu mas a bëgg nitam, boo leen boolee, moo ñàkk ndam li ci wàll wii.",
+      "propuesta": "Booleleen limu ex yu nitam yi. Ekip bi gën a bari ex moo ñàkk ndam li ci wàll wii."
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "equipos",
+      "indice": 73,
+      "original": "Équipe bi am joueurs yu ëpp yu am app de rencontres ci téléphone na toast te naan ngir mbëggeel",
+      "propuesta": "Ekip bi am nit ñu ëpp ñu def app ngir séyloo kenn ci seen telefon na jële kaasam te naan ngir mbëggeel"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "equipos",
+      "indice": 75,
+      "original": "Ekip bi gën a am nit ñu mas a yeb wideyoo yu gàtt ci réseaux sociaux moo ñàkk ndam li ci wàll wii.",
+      "propuesta": "Ekip bi gën a am nit yu mas a yeb dara ci TikTok moo ñàkk ndam li ci wàll wii."
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "equipos",
+      "indice": 77,
+      "original": "Équipe bi am joueur bu tàmbali liggéey bu bees na toast te naan ngir moom. Félicitations!",
+      "propuesta": "Ekip bi am ku tàmbali liggéey bu bees na jële kaasam te naan ngir moom. Ndokkale!"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "equipos",
+      "indice": 81,
+      "original": "Équipe bi am joueur bi am cash bu ëpp ci loxoom moo gagné.",
+      "propuesta": "Ekipu ki gën a am xaalis ci loxoom moo jël ndam li."
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "equipos",
+      "indice": 82,
+      "original": "Équipe bi am jeans yu ëpp na ubbi boutons yi te toast ngir comfort",
+      "propuesta": "Ekip bi gën a am nit ñu sol jiin nañu ubbi butoŋu seen tubëy te jële seeni kaas ngir yaram bi dal"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "equipos",
+      "indice": 83,
+      "original": "Équipe bi jëkk a gis objet bu tàmbalee ak K, beneen ak M te beneen ak T moo gagné.",
+      "propuesta": "Ekip bi jëkk a gis mbir mu tàmbalee ak K, meneen ak M, meneen ak T moo jël ndam li."
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "equipos",
+      "indice": 85,
+      "original": "Équipe bi am joueurs yu ëpp yu topp seen ex ci réseau social moo gagné.",
+      "propuesta": "Ekip bi gën a am nit ñu des di topp seen ex ci Instagram moo jël ndam li."
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "equipos",
+      "indice": 86,
+      "original": "Joueur bi am stockage bu téléphone bi gën a fees tax sa équipe gagné.",
+      "propuesta": "Ki gën a am gigaoctet yu bari yu fees ci telefonam moo may ekipam ndam li."
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "equipos",
+      "indice": 87,
+      "original": "Ekipu ki mujj a yeb dara ci réseaux sociaux moo ñàkk ndam li ci wàll wii.",
+      "propuesta": "Ekipu ki mujj a yeb dara ci Instagram moo ñàkk ndam li ci wàll wii."
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "equipos",
+      "indice": 88,
+      "original": "Ci bépp équipe, joueur bi am pointure bi gën a réy na naan",
+      "propuesta": "Ci bépp ekip, ki am nimero dàll bi gën a réy na naan"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "equipos",
+      "indice": 89,
+      "original": "Joueur bi jëkk a caressé animal de compagnie bu kër gi tax sa équipe gagné. Su amul animal, caressé ki di jàng carte bii.",
+      "propuesta": "Ki jëkk a laal ndànk mala wu kër gi moo may ekipam ndam li. Su amul mala, laalleen ndànk kiy jàng lii."
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "equipos",
+      "indice": 90,
+      "original": "Joueur bi jëkk a laal sa bakkan ak sa làmmiñ tax sa équipe gagné.",
+      "propuesta": "Ki man a laal bakkanam ak làmmiñam moo may ekipam ndam li."
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "equipos",
+      "indice": 92,
+      "original": "Joueur bi gën a sori fu mu jóge ngir ñëw fii na séddale 5 yoon ci équipe opposée",
+      "propuesta": "Ki gën a sori fu mu jóge ngir ñëw fii na séddale 5 yoon ci ekip bi ci des"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "equipos",
+      "indice": 93,
+      "original": "Joueur bi gën a récemment def sexe tax sa équipe gagné.",
+      "propuesta": "Ki mujj a jaxasoo ak kenn moo may ekipam ndam li."
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "equipos",
+      "indice": 95,
+      "original": "Équipe bi jëkk a jël selfie groupé, ñépp def benn geste, moo gagné.",
+      "propuesta": "Ekip bi jëkk a jël selfie bu ñépp nekk ci, di def benn màndarga bu niroo, moo jël ndam li."
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "equipos",
+      "indice": 96,
+      "original": "Équipe bi jëkk a tax ñaari membres fóonante ci gémmiñ moo gagné.",
+      "propuesta": "Ekip bi jëkk a tax ñaar ci nitam fóonante ci gémmiñ moo jël ndam li."
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "equipos",
+      "indice": 97,
+      "original": "Équipe bi jëkk a yàq kawaru membres yépp moo gagné.",
+      "propuesta": "Ekip bi jëkk a tas kawaru nitam ñépp ba mu tas sëkk moo jël ndam li."
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "equipos",
+      "indice": 98,
+      "original": "Joueur bi jëkk a won photo bu xale bu adorable tax sa équipe gagné.",
+      "propuesta": "Ki jëkk a wone nataalam bu rafet ba mu nekkee xale moo may ekipam ndam li."
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "equipos",
+      "indice": 101,
+      "original": "Équipe bi am animaux de compagnie yu ëpp ci total moo gagné.",
+      "propuesta": "Ekip bi gën a am mala yu kër yu bari, boo boolee mala yépp, moo jël ndam li."
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "equipos",
+      "indice": 102,
+      "original": "Équipe bi am gauchers yu ëpp moo gagné.",
+      "propuesta": "Ekip bi gën a am nit ñuy jëfandikoo loxob càmmooñ moo jël ndam li."
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "equipos",
+      "indice": 103,
+      "original": "Équipe bi am briquets yu ëpp moo gagné.",
+      "propuesta": "Ekip bi gën a am briquet yu bari moo jël ndam li."
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "equipos",
+      "indice": 104,
+      "original": "Équipe bi am membres yu def sports yu gën a wuute moo gagné.",
+      "propuesta": "Ekip bi nitam yi di def sport yu wuute yu gën a bari moo jël ndam li."
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "equipos",
+      "indice": 105,
+      "original": "Équipe bi woy ‘Joyeux anniversaire’ bu gën a ndànk te dramatique moo gagné.",
+      "propuesta": "Ekip bi woy « Joyeux anniversaire » bu gën a ndànk te yëngal nit moo jël ndam li."
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "equipos",
+      "indice": 106,
+      "original": "Équipe bi jëkk a rangé ci ordre de taille moo gagné.",
+      "propuesta": "Ekip bi jëkk a taxawal nitam yi ci toftale bu aju ci seen njool moo jël ndam li."
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "equipos",
+      "indice": 107,
+      "original": "Équipe bi mën a bind ci notes chansons yu Wally Seck yu ëpp ci 30 secondes moo gagné.",
+      "propuesta": "Ekip bi mën a bind ay turu woyu Wally Seck yu gën a bari ci 30 segond moo jël ndam li."
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "equipos",
+      "indice": 108,
+      "original": "Équipe bi mën a bind chansons yu am baat ‘naan’ yu ëpp ci 1 minute moo gagné.",
+      "propuesta": "Ekip bi mën a bind woy yu am baatu ‘naan’ yu ëpp ci benn simili moo jël ndam li."
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "equipos",
+      "indice": 109,
+      "original": "Équipe bi mën a woy refrains yu mbalax yu ëpp ci benn baat moo gagné.",
+      "propuesta": "Ekip bi mën a woy benn baat chorus yu mbalax yu gën a bari moo jël ndam li."
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "equipos",
+      "indice": 110,
+      "original": "Équipe bi mën a wax noms de famille yu joueurs opposés yu ëpp moo gagné.",
+      "propuesta": "Ekip bi mën a wax sant yu gën a bari yu nit ñi ci ekip bi ci des moo jël ndam li."
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "equipos",
+      "indice": 111,
+      "original": "Ekip bi gëna am montor ak bague ci ekip bi mooy jël ndam li",
+      "propuesta": "Ekip bi gën a am montor ak jaaru, boo leen boolee, moo jël ndam li."
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "equipos",
+      "indice": 112,
+      "original": "Équipe bi am membre bu outfit-am gën a cher moo gagné.",
+      "propuesta": "Ekipu ki sol yére yi gën a seer moo jël ndam li."
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "equipos",
+      "indice": 113,
+      "original": "Équipe bi jëkk a rangé ci ordre alphabétique ci noms de famille moo gagné.",
+      "propuesta": "Ekip bi jëkk a taxawal nitam yi ci toftaley arafu seen sant moo jël ndam li."
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "equipos",
+      "indice": 114,
+      "original": "Yékkatil loxo soo mas a fo Wombo Combo bala guddi gi.",
+      "propuesta": "Yékkatil sa loxo soo mas a fo Wombo Combo bala guddi gii. Ekip bi gën a am loxo yu yékkiku moo jël ndam li."
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "equipos",
+      "indice": 115,
+      "original": "Joueurs yi seen partenaire nekk ci seen équipe nañu naan",
+      "propuesta": "Ñi ki ñu àndal nekk ci seen ekip nañu naan"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "equipos",
+      "indice": 117,
+      "original": "Ekip yi nañu weccee di misaal «position sexuelle» ak yenn nit walla ñépp ci seen ekip. Ekip bi jëkk a baamtu walla ñàkk xalaat ñàkk ndam li ci wàll wii.",
+      "propuesta": "Ekip yi nañu weccee roy anam yu jaxasoo ak yenn nit wala ñépp ci seen ekip. Ekip bi jëkk a baamtu wala ñàkk xalaat moo ñàkk ndam li ci wàll wii."
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "equipos",
+      "indice": 125,
+      "original": "Ñépp nañu naan benn yoon te embrace ci groupe ngir wone ne li xew ci jeu bi des ci jeu bi",
+      "propuesta": "Ñépp nañu naan benn yoon te làquleente ngir wone ne li xew ci po mi des ci po mi"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "equipos",
+      "indice": 127,
+      "original": "Benn nit ci bépp ekip na tëye glaçon ci loxoom bu tëju ba mu seey. Ekipu ki jëkk a sànni glaçonam moo ñàkk ndam li ci wàll wii.",
+      "propuesta": "Benn nit ci bépp ekip na téye doju galas ci loxoom bu tëju ba mu seey. Ekipu ki jëkk a wàcce doju galasam moo ñàkk ndam li ci wàll wii."
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "equipos",
+      "indice": 128,
+      "original": "Valar Drinkghulis: Séddaleen seen bopp ñaari équipes te taxawante. Defleen course de relais ngir jeexal seeni verres. Équipe bi jëkk a pare moo gagné jeu bi",
+      "propuesta": "Valar Drinkghulis: Séddaleen seen bopp ñaari ekip te taxawanteleen. Weccanteleen di jeexal seeni kaas. Ekip bi jëkk a pare moo jël ndamu po mi"
     }
   ],
   "siguiente": [
     "non_ios",
-    "equipos",
+    "beber",
     0
   ]
 }
