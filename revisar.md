@@ -352,7 +352,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          189
+          283
         ]
       ]
     }
@@ -26019,12 +26019,663 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 189,
       "original": "Sosal conte ‘Petit Chaperon Rouge Érotique’. Wengine wandru wo tsaua sababu ngonwa au âa",
       "propuesta": "Tunga hadithi «Petit Chaperon Rouge Érotique». Wachezi watsoaamua eka unwa au â'â."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 190,
+      "original": "Sosal histoire ho joueur iyo ho umeni mwaho au nwa 3 mara",
+      "propuesta": "Tunga hadithi ho mchezi wa umeni mwaho au nwa mafunda 3."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 191,
+      "original": "para moja mwandzani waho soirée iyo. Eka katsudja, nwa 3 mara",
+      "propuesta": "Para mwandzani waho adje ho mashuhuli. Eka katsudja, nwa mafunda 3."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 192,
+      "original": "Mndru ye ho umeni mwaho tsaua moja nguo eka we ubidi summi",
+      "propuesta": "Mndru wa umeni mwaho atsaua nguo moja we uvua"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 193,
+      "original": "ramba coude ya ----",
+      "propuesta": "Ramba kifundo sha muhono wa ----"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 194,
+      "original": "ramba ndevu ya mndru ye zaidi a ka ndevu au nwa 3 mara",
+      "propuesta": "Ramba ndevu ya mndru wa ndevu nyingi zaidi au nwa mafunda 3."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 195,
+      "original": "ramba mndu waho au nwa 3 mara",
+      "propuesta": "Ramba mgu waho au nwa mafunda 3."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 196,
+      "original": "tupa pièce 3 mara. Wakati eka ‘pile’ roha, pua moja nguo",
+      "propuesta": "Tupa sarafu mara 3. Vua nguo moja kila irohe uso wa mbele"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 197,
+      "original": "tupa pièce. Eka pile roha, pua moja nguo; eka face roha, pua moja nguo ho joueur eka we hwandza",
+      "propuesta": "Tupa sarafu. Eka uso wa mbele, vua nguo moja; eka uso wa nyuma, vua nguo moja ya mchezi we tsaua"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 198,
+      "original": "tupa pièce. Eka face roha, nwa 4 mara; eka pile roha, nwa 5 mara. Bon courage",
+      "propuesta": "Tupa sarafu. Eka uso wa nyuma, nwa mafunda 4; eka uso wa mbele, nwa mafunda 5. Haina namna."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 199,
+      "original": "Ho 3 tours zo hudja, soma kwa sauti haina message eka we pata au nwa 3 mara",
+      "propuesta": "Soma ha sauti juu kila ujumbe we pata kwa zamu 3 zo hudja au nwa mafunda 3."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 200,
+      "original": "Djuha, iga Cupidon tupa flèches ho mbili joueurs. Wo embrasser au wo nwa 3 mara haina mndru",
+      "propuesta": "Taxawal, iga Cupidon tupa mishale kwa wachezi wawili we tsaua. Wo walazimu busana au kila mmoja anwe mafunda 3."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 201,
+      "original": "para mndru au hasard iga orgasme ya mle au nwa 5 mara",
+      "propuesta": "Para mndru bila utsaua, iga mzee usihisa au nwa mafunda 5."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 202,
+      "original": "para mndru ye we wamba ye téléphone mara wa mwiso au nwa 3 mara",
+      "propuesta": "Para mndru ye we wamba naye ha simu mara ya mwisho au nwa mafunda 3."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 203,
+      "original": "para mndru ku we kadjua wamba serious voice: ‘Rey nanu yo tayari. Hindri wo fanya cadavre iyo?’ au nwa 3 mara",
+      "propuesta": "Para mndru ku we kadjua wamba ha sauti ya kweli «Sisi ra hitswa yo tayari. Hindri wo fanya maiti iyo?» au nwa mafunda 3."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 204,
+      "original": "Para mndru ho yaho famille aminisha yo ne we ka na mimba au we fanya mndru ka na mimba, au nwa 5 mara",
+      "propuesta": "Para mndru wa familia yaho amini ne una mba au we mpa mndru mba au nwa mafunda 5."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 205,
+      "original": "para numéro au hasard commande pizza. Même eka wo wamba ne numéro iyo kosa na, insistel",
+      "propuesta": "Para namba bila utsaua uagize pizza. Hata eka wo wamba ne namba iyo kosa, endelea"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 206,
+      "original": "para premier contact ya wandisa Y — ‘Yaay’ tsi ho shiriki — hwimba yo ‘Joyeux anniversaire’. Eka we yo fanya, Tsaua moja joueur ye maliza mdumu waho",
+      "propuesta": "Para contact ya mwanzo ya wandisa M (mama tsi ho shiriki), hwimba «Joyeux anniversaire». Eka ufanya, tsaua mchezi amalize glasi yahe."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 207,
+      "original": "jazisha hanywa laho liquide. Usi yo onyesha usi yo tema ba yaho tour redjea",
+      "propuesta": "Jaza hanywa laho na madji yoyote. Usi meze wala tema ba zamu yaho iredjee"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 208,
+      "original": "Rumiza audio WhatsApp ho mndru iga orgasme ya zaidi a aminisha eka we ushinda",
+      "propuesta": "Rumiza audio ya WhatsApp kwa mndru mbiga hisa ya zaidi ya kweli"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 209,
+      "original": "Rumiza photo ya sexy ho WhatsApp ho ----",
+      "propuesta": "Rumiza picha ya sexy kwa ---- ho WhatsApp."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 210,
+      "original": "Funga matso yaho moja tour au nwa 3 mara",
+      "propuesta": "Funga matso yaho kwa zamu moja au nwa mafunda 3."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 211,
+      "original": "Fanya glaçon ho ndani yaho nguo ba ye fondre",
+      "propuesta": "Ingiza barafu ndogo ndani ya shati yaho, iache ba iyeyuke"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 212,
+      "original": "Mime: iga djuha érection ya asubuhi. Wengine wandru wo deviner",
+      "propuesta": "Mímica! Iga ili wengine wadjue: djuha na mboo isimama."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 213,
+      "original": "Mime: iga ramba testicule. Wengine wandru wo deviner",
+      "propuesta": "Mímica! Iga ili wengine wadjue: ramba ilende moja."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 214,
+      "original": "Mime: iga vaya préservatif. Wengine wandru wo deviner",
+      "propuesta": "Mímica! Iga ili wengine wadjue: vaza préservatif."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 215,
+      "original": "Xoolal ---- ho dzitso waxleen ho tour zao phrases de star zaidi a poseur. Ki mwanzo a tsesha au kosa phrase anwe",
+      "propuesta": "Angalia matso ya ----, kwa zamu mwambeni maneno mendjema ya rap. Wa mwanzo atseha au akosa anwe."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 216,
+      "original": "hea wewe pvaho, weka carte ho yaho paji jéemal ye shuka ho hanywa laho kutsu rumia mihono yaho. Eka huwa, nwa",
+      "propuesta": "Angalia juu, weka carte ho paji laho na djaribu shuka ho hanywa laho bila urumia mihono. Eka idonhe, nwa."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 217,
+      "original": "Màtt trako ya mndru ye zaidi a djipva au nwa 3 mara",
+      "propuesta": "Uma matako ya mndru we tamani zaidi au nwa mafunda 3."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 218,
+      "original": "onyesha 3 photos za mwiso ho yaho galerie",
+      "propuesta": "Onyesha picha 3 za mwisho ho galerie ya simu yaho"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 219,
+      "original": "Ho moja tour, usi zia clap",
+      "propuesta": "Usi rantsi kupiga makofi kwa zamu moja"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 220,
+      "original": "Ba yaho tour redjea, usi wamba insulte au nwa 3 mara",
+      "propuesta": "Ba zamu yaho iredjee, usi wamba tusi au nwa mafunda 3."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 221,
+      "original": "Ho moja tour, usi wamba au nwa 3 mara",
+      "propuesta": "Usi wamba kwa zamu moja au nwa mafunda 3."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 222,
+      "original": "Usi funga-bua dzitso 30 secondes au nwa 2 mara",
+      "propuesta": "Usi funga matso mara moja kwa sekunde 30 au nwa mafunda 2."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 223,
+      "original": "iga ne allergie alcool sababu yaho ulime vimba: ho moja tour, kaza yaho ulime roha au nwa 5 mara",
+      "propuesta": "Iga ne una allergie ya pombe na ulime waho ufimba. Cheza zamu moja na ulime roha au nwa mafunda 5."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 224,
+      "original": "ramba voix mndru ho groupe iyo",
+      "propuesta": "Pitisha ulime waho ho go la mndru wa kundi yinu."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 225,
+      "original": "pitisha mhono waho ntsini yaho genou yegg ho yaho mpbua. kaza 10 secondes, wengine wandru tsesha",
+      "propuesta": "Pitisha muhono waho chini ya goti yaho ufike pvua yaho. Muda sekunde 10 iyo wengine wo tseha we"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 226,
+      "original": "Ho 3 tours zo hudja, zia au nwa 3 mara",
+      "propuesta": "Taxawal kwa zamu 3 zo hudja au nwa mafunda 3."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 227,
+      "original": "Fanya grind joueur iyo ho umeni mwaho au nwa 3 mara",
+      "propuesta": "Zina perreo na mchezi wa umeni mwaho au nwa mafunda 3."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 228,
+      "original": "Swalia souhait ya réaliste. Ba jeu iyo maliza, wengine wandru walazimu jaribu a fanya ye am",
+      "propuesta": "Omba hamu moja ya kweli. Ba mtezo umalize, wengine wachezi wajitahidi kutimiza"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 229,
+      "original": "Proposeel ---- mariage ya romantique au nwa 3 mara",
+      "propuesta": "Omba ---- kuoana nawe kwa mahaba makubwa au nwa mafunda 3."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 230,
+      "original": "Ho 30 secondes, Fanya pose yaho trako roha, groupe iyo vote sababu nice. Eka âa, nwa 2 mara; eka oui, nwa 3",
+      "propuesta": "Toa matako yaho nje kwa sekunde 30 ili kundi lichague eka una matako mazuri mno. Eka hamna, nwa mafunda 2; eka unayo, nwa mafunda 3."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 231,
+      "original": "Fanya nne mndu nwa madji ho loxol moja joueur au nwa 5 mara",
+      "propuesta": "Ka ha mine na nwa madji ho mihono ya mchezi au nwa mafunda 5."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 232,
+      "original": "Fanya nne mndu woof ni mbwa",
+      "propuesta": "Ka ha mine na ura marasi kama mwana mbwa"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 233,
+      "original": "Laza ho ntsini ya joueur iyo ku shinda fanya 5 pompes",
+      "propuesta": "Lala chini ya mchezi asiyera kufanya 5 pompes"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 234,
+      "original": "Tegal verre ho wewe pvaho. Eka huwa kabla(a) 8 secondes, nwa.",
+      "propuesta": "Weka glasi ho boppu laho ing'ang'anie bila kudonha. Eka idonhe kabla ya sekunde 8, nwa."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 235,
+      "original": "Ho moja tour, tegal moja viatu ho wewe pvaho. Eka huwa, nwa 4 mara",
+      "propuesta": "Weka kiatu ho boppu laho kwa zamu moja. Eka kidonhe, nwa mafunda 4."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 236,
+      "original": "tayarisha boisson ili mndru ye verre-ka zaidi a wéy, ni bartender",
+      "propuesta": "Tayarisha pombe kwa mchezi ana glasi tupu zaidi kama mndru wa service ya bar."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 237,
+      "original": "Hea ho Instagram photo ya mwiso ho yaho galerie",
+      "propuesta": "Fatisha picha ya mwisho ho galerie yaho ho Instagram"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 238,
+      "original": "Hwendesa sous-vêtements tshe au nwa 3 mara",
+      "propuesta": "Ka na nguo za ndani basi na RAMBIO! Au nwa mafunda 3."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 239,
+      "original": "pua nguo ya mwengine joueur kutsu rumia mihono yaho, au nwa 3 mara",
+      "propuesta": "Vua nguo moja ya mchezi mwingine bila rumia mihono yaho au nwa mafunda 3."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 240,
+      "original": "pua t-shirt ya mwengine joueur au nwa 3 mara",
+      "propuesta": "Vua t-shirt ya mchezi mwingine au nwa mafunda 3."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 241,
+      "original": "kaantsi moja tour haina t-shirt au nwa 3 mara",
+      "propuesta": "Vua t-shirt yaho kwa zamu moja au nwa mafunda 3."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 242,
+      "original": "pua moja nguo au nwa 3 mara",
+      "propuesta": "Vua nguo moja au nwa mafunda 3."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 243,
+      "original": "pua moja nguo ni ku sexy au nwa 3 mara",
+      "propuesta": "Vua nguo moja kwa namna ya sexy au nwa mafunda 3."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 244,
+      "original": "Nangul moja slap ya mwengine joueur au nwa 3 mara",
+      "propuesta": "Kaza mchezi mwingine akupige kofi moja au nwa mafunda 3."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 245,
+      "original": "Wengine wandru wo rema mpbapvi ho baâda bopp #### mara. Haina mara eka we nwa dindi moja rema",
+      "propuesta": "Wengine wachezi wo hupiga #### makofi ya upole ho nyuma ya boppu. Kila funda we nwa linaondoa kofi moja."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 246,
+      "original": "jazisha mdumu waho alcool pendant 2 secondes",
+      "propuesta": "Mimina pombe ho glasi yaho kwa sekunde 2."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 247,
+      "original": "jazisha verre ya ---- ni djipva",
+      "propuesta": "Jaza glasi ya ---- namna we hwandza."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 248,
+      "original": "Zunguka wewe pvaho ntsini ba yaho nguo chafu. Eka katosha, wengine wandru ushinda wo saidia",
+      "propuesta": "Zungulia nafsi yaho ntsini hadi nguo zaho chafu. Eka katosha, wengine wachezi washinda kusaidia"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 249,
+      "original": "ka solidaire: nwa idadi ya mara zo mbili joueurs zo hudja nwa",
+      "propuesta": "Saidia wengine: nwa mafunda sawa na jumla ya wachezi wawili wa hudja."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 250,
+      "original": "Fanya défis za joueurs zo ho usheni mwaho ndijoor ho zao mahala au nwa 4 mara",
+      "propuesta": "Saidia wengine, fanya matereo ya wachezi wa usheni mwaho na umeni mwaho kwa niaba yao au nwa mafunda 4."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 251,
+      "original": "Tsaua story ya au hasard ho Instagram, hea yaho propre story ya imiter yo ni we ushinda. Boroom djo yo tsaha?",
+      "propuesta": "Tsaua story ho Instagram bila utsaua, fatisha story yaho ya kuiga iyo sana we ushinda. Watso djua?"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 252,
+      "original": "Eka we kaza wengine wandru hea haina photo ho yaho réseaux sociaux, ngoshinda gawa 10 mara. Eka we kutsaha, nwa 2",
+      "propuesta": "Eka uacha wachezi wengine wafatishe picha yoyote ho mitandao yaho, ushinda gawa mafunda 10. Eka ukataa, nwa mafunda 2."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 253,
+      "original": "Eka baridi, pua moja nguo. Eka tàng, pua mbili. Eka we kutsaha, nwa 3 mara",
+      "propuesta": "Eka baridi, vua nguo moja. Eka moto, vua mbili. Eka hufanyi, nwa mafunda 3."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 254,
+      "original": "Eka clair lino washa, fayal ko; eka lipva, washa ko. Kaza haizo moja tour",
+      "propuesta": "Eka mwanga uwashwa, uzime; eka uzimwa, uwashe. Kaza hivyo kwa zamu moja"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 255,
+      "original": "kaantsi ho tànku ---- pendant 2 tours au nwa 4 mara",
+      "propuesta": "Kaa ho mivo ya ---- kwa zamu 2 au nwa mafunda 4."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 256,
+      "original": "Fanya ni microphone ka ho mhono waho, commenté yontsi shintru ya tokea ho tour yinu ni direct",
+      "propuesta": "Iga ne una microphone ho muhono waho na hadisi yontsi sho tokea ho zamu yinu"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 257,
+      "original": "Sorry not sorry: maliza mdumu waho moja mara",
+      "propuesta": "Sorry not sorry: nwa glasi yaho yontsi mara moja."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 258,
+      "original": "Hea vidéo ho TikTok ngo hwimba ‘La Macarena’. Usi yo futra ba tour iyo hudja",
+      "propuesta": "Fatisha vidéo ho TikTok mbahwimba «La Macarena». Usiifute ba zamu ya hudja"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 259,
+      "original": "Yéeg ho djuu chaise, rema yaho poitrine hura kio ni Tarzan",
+      "propuesta": "Paa juu ya shitsumbi, rema kifua shaho na ura kio kama Tarzan"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 260,
+      "original": "kaza #### objets ho tour yinu usi shuka moja, au nwa 3 mara",
+      "propuesta": "Kaza #### zintru kwa zamu yinu bila ushuke hata moja au nwa mafunda 3."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 261,
+      "original": "Nongona wusiku za semaine ho sikio ya joueur iyo ho usheni mwaho ni ku sexy au nwa 3 mara",
+      "propuesta": "Nongona siku za wiki kwa sauti ya sexy ho sikio la mchezi wa usheni mwaho au nwa mafunda 3."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 262,
+      "original": "Nongona mwezi za mwaha ho sikio ya joueur iyo ho umeni mwaho ni ku sexy au nwa 3 mara",
+      "propuesta": "Nongona miezi ya mwaka kwa sauti ya sexy ho sikio la mchezi wa umeni mwaho au nwa mafunda 3."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 263,
+      "original": "Funika matso yaho moja tour",
+      "propuesta": "Funika matso yaho kwa zamu moja"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 264,
+      "original": "Funika matso yaho, deviner boisson iyo moja joueur hupva la. Redjeza ba we djua ko",
+      "propuesta": "Funika matso yaho na djua kinywaji gani mchezi anakupa. Rudia hadi udjue."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 265,
+      "original": "Funika matso yaho, deviner haina joueur ho sua usoni wahe. Nwa ho haina erreur",
+      "propuesta": "Funika matso yaho na sua uso wa kila mchezi udjue nde ndo. Nwa funda moja kwa kila kosa."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 266,
+      "original": "Humal chanson eka we hwandza son ‘ka’ tshe ili voisin iyo ho umeni mwaho. Eka ye deviner, gawa 3 mara; eka âa, nwani we",
+      "propuesta": "Hwimba nyimbo we hwandza kwa sauti «ka» basi kwa mchezi wa umeni mwaho. Eka adjua, gawa mafunda 3; eka kadjua, nwa yote 3."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 267,
+      "original": "Ho moja tour, maliza haina phrase ‘bro’. Eka we diwaza, nwa",
+      "propuesta": "Kwa zamu moja, maliza kila sentensi na «bro». Eka udiwaza, nwa!"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 268,
+      "original": "Am we 8 secondes ili sua yaho mpbua yaho ulime kutsu rumia mihono yaho",
+      "propuesta": "Una sekunde 8 za usua pvua yaho na ulime bila rumia mihono"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 269,
+      "original": "Am we 3 essais ili tupa moja objet ho verre ya joueur iyo zaidi a hule. Eka we katsushinda, nwa 3 mara",
+      "propuesta": "Una majaribio 3 ya hurushia shindru ho glasi ya mchezi wa mbali zaidi au nwa mafunda 3."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 270,
+      "original": "Ho moja tour, Renga photos za moja joueur ye kutsaha a djua. Eka we réussir, ye anwe 2 mara; eka kamata, we nwa",
+      "propuesta": "Una zamu moja utsukue picha ya mchezi bila ye adjuwe. Eka ushinda, ye anwe mafunda 2; eka adjua, nwa mafunda 2."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 271,
+      "original": "tupa pièce. Eka pile roha, embrasser joueur iyo ho yaho uso au nwa 3 mara",
+      "propuesta": "Tupa sarafu. Eka uso wa mbele, busu mchezi wa mbele yaho au nwa mafunda 3."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 272,
+      "original": "Laza ho ntsini, songa ni hove ya roha ho madji hura kio ‘MAGIKAAAARP!’ au nwa 3 mara",
+      "propuesta": "Lala ntsini, iga hove roha ho madji na ura kio «MAGIKAAAARP!» au nwa mafunda 3."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 273,
+      "original": "Rote ya déggu au nwa 2 mara",
+      "propuesta": "Ra mwea ha sauti juu au nwa mafunda 2."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 274,
+      "original": "sua trako ya wontsi ho groupe iyo au nwa 3 mara",
+      "propuesta": "Sua matako ya wontsi ho kundi au nwa mafunda 3."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 275,
+      "original": "kaza moja mara ho hanywa laho hwimba. Eka mndru kadjua chanson iyo, tema yo redjea ho mdumu waho. Yoon wo hudja, fikiri",
+      "propuesta": "Nwa funda moja, likaze ho hanywa laho na uhwimbe nyimbo. Eka haina mndru adjua nyimbo iyo, tema yo tena ho glasi yaho kwa ajili ya mara ya hudja."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 276,
+      "original": "we ---- fanyani abdos 30 secondes. Ki gagné hupva ye perdre défi",
+      "propuesta": "We na ---- fanyani abdos kwa sekunde 30. Mshindi humpa mshindwa tereo"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 277,
+      "original": "we ---- marcher ni mannequins ho podium. Ki zaidi a nai ho show iyo fanya défi iyo groupe iyo tsaua",
+      "propuesta": "We na ---- tembeani kama mannequins ho podium. Wa vibaya zaidi afanye tereo kundi litsaua"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 278,
+      "original": "Laza ho ntsini; ---- tema boisson ho hanywa laho depuis ndahu kawe ####0 cm",
+      "propuesta": "Lala ntsini. ---- amimine kinywaji ho hanywa laho kutoka juu ####0 cm."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 279,
+      "original": "Laza ho ntsini; wengine wandru wo pita djuu yaho",
+      "propuesta": "Lala ntsini, wachezi wengine wapite juu yaho"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 280,
+      "original": "hwenda toilettes, renga photo ya provocant rumiza yo ----",
+      "propuesta": "Renda choo, tsukua picha ya we ya sexy na urumize kwa ----."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 281,
+      "original": "hwenda ku djipva nyinyi ka nyinyi mbili 5 minutes, au muda mwindji ni djipva",
+      "propuesta": "Renda na mndru we tsaua mkae wawili basi kwa dakika 5 au muda zaidi we hwandza"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "retos",
+      "indice": 282,
+      "original": "ka nyinyi mbili mndru ye groupe iyo tsaua 5 minutes au nwa 3 mara",
+      "propuesta": "Kaa nyinyi wawili na mndru kundi litsaua kwa dakika 5 au nwa mafunda 3."
     }
   ],
   "siguiente": [
     "non_ios",
-    "retos",
-    190
+    "equipos",
+    0
   ]
 }
 <!-- AUDIT-END -->
