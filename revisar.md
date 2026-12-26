@@ -312,6 +312,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           32
         ]
+      ],
+      "frikiQuestions": [
+        [
+          0,
+          22
+        ]
       ]
     }
   },
@@ -2905,11 +2911,32 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 31,
       "original": "Bạn và người ngồi đối diện phải làm thử thách thay cho nhau.",
       "propuesta": "Bạn và người ngồi đối diện phải cùng thực hiện cả hai thử thách của nhau."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "frikiQuestions",
+      "indice": 4,
+      "original": "Lần lượt kể tên triệu chứng khi say hoặc khi xỉn hôm sau",
+      "propuesta": "Lần lượt kể các triệu chứng khi say rượu hoặc lúc tỉnh dậy sau một trận say"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "frikiQuestions",
+      "indice": 11,
+      "original": "Lần lượt kể tên trò chơi bàn",
+      "propuesta": "Lần lượt kể tên các board game (trò chơi trên bàn)"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "frikiQuestions",
+      "indice": 20,
+      "original": "Lần lượt kể tên cách nói khác của từ “uống”. Tiếng lóng thông dụng cũng tính.",
+      "propuesta": "Lần lượt kể các cách nói khác của từ «uống». Tiếng lóng cũng tính."
     }
   ],
   "siguiente": [
     "non_ios",
-    "frikiQuestions",
+    "challenges123",
     0
   ]
 }
