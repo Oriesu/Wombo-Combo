@@ -14,12 +14,12 @@
     {
       "locale": "ady_TR",
       "case": "diaspora_without_catalog",
-      "status": "fallback_local",
+      "status": "applied",
       "previous_ui_language": "en",
       "previous_json": "tr",
       "json": "tr",
       "arb": "tr",
-      "note": "No distinct generic game catalog for this diaspora language; retain the host common-language game and align interface."
+      "note": "No distinct generic game catalog for this diaspora language; use the host common-language game and align interface."
     },
     {
       "locale": "aeb_TN",
@@ -694,12 +694,12 @@
     {
       "locale": "cop_EG",
       "case": "outside_literal_cases",
-      "status": "fallback_local",
+      "status": "applied",
       "previous_ui_language": "en",
       "previous_json": "ar_NILE",
       "json": "ar_NILE",
       "arb": "ar",
-      "note": "Classical/liturgical Coptic, not a current community vernacular for gameplay; Egyptian Arabic common. Existing game retained temporarily."
+      "note": "Classical/liturgical Coptic, not a current community vernacular for gameplay; Egyptian Arabic common. Existing game retained by approved common-language criterion."
     },
     {
       "locale": "cps_PH",
@@ -723,13 +723,13 @@
     },
     {
       "locale": "crs_SC",
-      "case": "outside_literal_cases",
-      "status": "decision_required",
+      "case": "own_catalog",
+      "status": "applied",
       "previous_ui_language": "en",
       "previous_json": "fr_MU_RE_SC",
-      "json": "fr_MU_RE_SC",
-      "arb": "fr",
-      "note": "Seychellois Creole is the main vernacular; no own game block. English is more widely used as second language than French, but existing fr_MU_RE_SC specifically covers Seychelles. Existing game retained temporarily."
+      "json": "crs",
+      "arb": "crs",
+      "note": "Seychellois Creole, national vernacular; dedicated game catalog and interface for Seychelles."
     },
     {
       "locale": "csb_PL",
@@ -984,12 +984,12 @@
     {
       "locale": "gez_ET",
       "case": "outside_literal_cases",
-      "status": "fallback_local",
+      "status": "applied",
       "previous_ui_language": "en",
       "previous_json": "am",
       "json": "am",
       "arb": "am",
-      "note": "Classical/liturgical Ge’ez; Amharic common in the intended Ethiopian context. Existing game retained temporarily."
+      "note": "Classical/liturgical Ge’ez; Amharic common in the intended Ethiopian context. Existing game retained by approved common-language criterion."
     },
     {
       "locale": "gjk_PK",
@@ -1184,22 +1184,22 @@
     {
       "locale": "hnj_FR",
       "case": "diaspora_without_catalog",
-      "status": "fallback_local",
+      "status": "applied",
       "previous_ui_language": "en",
       "previous_json": "fr_EUROPE",
       "json": "fr_EUROPE",
       "arb": "fr",
-      "note": "No distinct generic game catalog for this diaspora language; retain the host common-language game and align interface."
+      "note": "No distinct generic game catalog for this diaspora language; use the host common-language game and align interface."
     },
     {
       "locale": "hnj_GF",
       "case": "diaspora_without_catalog",
-      "status": "fallback_local",
+      "status": "applied",
       "previous_ui_language": "en",
       "previous_json": "fr_GF",
       "json": "fr_GF",
       "arb": "fr",
-      "note": "No distinct generic game catalog for this diaspora language; retain the host common-language game and align interface."
+      "note": "No distinct generic game catalog for this diaspora language; use the host common-language game and align interface."
     },
     {
       "locale": "hnj_LA",
@@ -1224,12 +1224,12 @@
     {
       "locale": "hnj_SR",
       "case": "diaspora_without_catalog",
-      "status": "fallback_local",
+      "status": "applied",
       "previous_ui_language": "en",
       "previous_json": "nl_SR",
       "json": "nl_SR",
       "arb": "nl",
-      "note": "No distinct generic game catalog for this diaspora language; retain the host common-language game and align interface."
+      "note": "No distinct generic game catalog for this diaspora language; use the host common-language game and align interface."
     },
     {
       "locale": "hnj_TH",
@@ -1353,33 +1353,33 @@
     },
     {
       "locale": "kaa_AF",
-      "case": "scope_or_script_pending",
-      "status": "decision_required",
+      "case": "minority_common",
+      "status": "applied",
       "previous_ui_language": "en",
       "previous_json": "fa_AF",
       "json": "fa_AF",
       "arb": "fa",
-      "note": "Karakalpak community outside Uzbekistan; verify Latin literacy before using kaa. Persian-script context and market differ. Existing local common-language game retained temporarily."
+      "note": "Small community, little evidence of Latin orthography suitability; approved Dari local fallback."
     },
     {
       "locale": "kaa_IR",
-      "case": "scope_or_script_pending",
-      "status": "decision_required",
+      "case": "minority_common",
+      "status": "applied",
       "previous_ui_language": "en",
       "previous_json": "fa_IR",
       "json": "fa_IR",
       "arb": "fa",
-      "note": "Karakalpak community outside Uzbekistan; verify Latin literacy before using kaa. Persian-script context and market differ. Existing local common-language game retained temporarily."
+      "note": "Small community, little evidence of Latin orthography suitability; approved Persian local fallback."
     },
     {
       "locale": "kaa_TR",
       "case": "diaspora_own_catalog",
-      "status": "arb_required",
+      "status": "applied",
       "previous_ui_language": "en",
       "previous_json": "tr",
       "json": "kaa",
-      "arb": "tr",
-      "note": "Karakalpak diaspora; Latin catalog kaa. New Karakalpak ARB required."
+      "arb": "kaa",
+      "note": "Karakalpak diaspora; generic Karakalpak interface and Latin game catalog via fallback."
     },
     {
       "locale": "kaw_ID",
@@ -1404,12 +1404,12 @@
     {
       "locale": "kbd_TR",
       "case": "diaspora_without_catalog",
-      "status": "fallback_local",
+      "status": "applied",
       "previous_ui_language": "en",
       "previous_json": "tr",
       "json": "tr",
       "arb": "tr",
-      "note": "No distinct generic game catalog for this diaspora language; retain the host common-language game and align interface."
+      "note": "No distinct generic game catalog for this diaspora language; use the host common-language game and align interface."
     },
     {
       "locale": "kdt_KH",
@@ -1443,13 +1443,13 @@
     },
     {
       "locale": "kea_CV",
-      "case": "outside_literal_cases",
-      "status": "fallback_local",
+      "case": "own_catalog",
+      "status": "applied",
       "previous_ui_language": "en",
       "previous_json": "pt_AFRICA",
-      "json": "pt_AFRICA",
-      "arb": "pt",
-      "note": "Cape Verdean Creole is a majority vernacular, not a minority language; no own game block; Portuguese school/official fallback. Existing game retained temporarily."
+      "json": "kea",
+      "arb": "kea",
+      "note": "Cape Verdean Creole, national vernacular; dedicated game catalog and interface for Cape Verde."
     },
     {
       "locale": "kfo_CI",
@@ -1684,22 +1684,22 @@
     {
       "locale": "la_VA",
       "case": "outside_literal_cases",
-      "status": "fallback_local",
+      "status": "applied",
       "previous_ui_language": "en",
       "previous_json": "it",
       "json": "it",
       "arb": "it",
-      "note": "Latin is an institutional/liturgical locale rather than an ordinary vernacular; Italian everyday fallback. Existing game retained temporarily."
+      "note": "Latin is an institutional/liturgical locale rather than an ordinary vernacular; Italian everyday fallback. Existing game retained by approved common-language criterion."
     },
     {
       "locale": "lad_IL",
       "case": "diaspora_without_catalog",
-      "status": "fallback_local",
+      "status": "applied",
       "previous_ui_language": "en",
       "previous_json": "he",
       "json": "he",
       "arb": "he",
-      "note": "No distinct generic game catalog for this diaspora language; retain the host common-language game and align interface."
+      "note": "No distinct generic game catalog for this diaspora language; use the host common-language game and align interface."
     },
     {
       "locale": "lah_IN",
@@ -1723,13 +1723,13 @@
     },
     {
       "locale": "lb_LU",
-      "case": "outside_literal_cases",
-      "status": "decision_required",
+      "case": "own_catalog",
+      "status": "applied",
       "previous_ui_language": "en",
       "previous_json": "de",
-      "json": "de",
-      "arb": "de",
-      "note": "Luxembourgish is the national language, not a minority language; no own game block. German currently chosen, French more widespread as lingua franca. Existing game retained temporarily."
+      "json": "lb",
+      "arb": "lb",
+      "note": "Luxembourgish national language; dedicated game content and interface for Luxembourg."
     },
     {
       "locale": "lbe_RU",
@@ -1974,12 +1974,12 @@
     {
       "locale": "lzh_CN",
       "case": "outside_literal_cases",
-      "status": "fallback_local",
+      "status": "applied",
       "previous_ui_language": "en",
       "previous_json": "zh_Hans_CN",
       "json": "zh_Hans_CN",
       "arb": "zh",
-      "note": "Classical written Chinese, not a contemporary minority spoken language; standard Mandarin common. Existing game retained temporarily."
+      "note": "Classical written Chinese, not a contemporary minority spoken language; standard Mandarin common. Existing game retained by approved common-language criterion."
     },
     {
       "locale": "lzz_Geor_GE",
@@ -2073,13 +2073,13 @@
     },
     {
       "locale": "mfe_MU",
-      "case": "outside_literal_cases",
-      "status": "fallback_local",
+      "case": "own_catalog",
+      "status": "applied",
       "previous_ui_language": "en",
       "previous_json": "fr_MU_RE_SC",
-      "json": "fr_MU_RE_SC",
-      "arb": "fr",
-      "note": "Mauritian Creole is the main vernacular, not a minority language; French widely used as second language; no own game block. Existing game retained temporarily."
+      "json": "mfe",
+      "arb": "mfe",
+      "note": "Mauritian Creole, national vernacular; dedicated game catalog and interface for Mauritius."
     },
     {
       "locale": "mgp_NP",
@@ -2124,22 +2124,22 @@
     {
       "locale": "mni_BD",
       "case": "diaspora_own_catalog",
-      "status": "arb_required",
+      "status": "applied",
       "previous_ui_language": "en",
       "previous_json": "bn",
       "json": "mni",
-      "arb": "bn",
-      "note": "Historical Meitei migration; Bengali-script mni. New Meitei ARB required."
+      "arb": "mni",
+      "note": "Historical Meitei diaspora; generic Bengali-script ARB/game fallback, Meitei Mayek separately selectable."
     },
     {
       "locale": "mnw_TH",
-      "case": "scope_or_script_pending",
-      "status": "decision_required",
+      "case": "minority_common",
+      "status": "applied",
       "previous_ui_language": "en",
       "previous_json": "th",
       "json": "th",
       "arb": "th",
-      "note": "Historic Thai Mon and recent Burmese diaspora overlap in this locale; mnw targets Myanmar. Retain Thai until scope and literacy are decided. Existing local common-language game retained temporarily."
+      "note": "Historical Thai Mon have assimilated to Thai; Thai default, migrants can manually select Mon with its dedicated UI."
     },
     {
       "locale": "mrd_NP",
@@ -2244,12 +2244,12 @@
     {
       "locale": "nan_MO",
       "case": "diaspora_without_catalog",
-      "status": "fallback_local",
+      "status": "applied",
       "previous_ui_language": "en",
       "previous_json": "yue",
       "json": "yue",
       "arb": "yue",
-      "note": "No distinct generic game catalog for this diaspora language; retain the host common-language game and align interface."
+      "note": "No distinct generic game catalog for this diaspora language; use the host common-language game and align interface."
     },
     {
       "locale": "nap_IT",
@@ -2444,12 +2444,12 @@
     {
       "locale": "pnt_Cyrl_RU",
       "case": "diaspora_without_catalog",
-      "status": "fallback_local",
+      "status": "applied",
       "previous_ui_language": "en",
       "previous_json": "ru_POSTSOVIET",
       "json": "ru_POSTSOVIET",
       "arb": "ru",
-      "note": "No distinct generic game catalog for this diaspora language; retain the host common-language game and align interface."
+      "note": "No distinct generic game catalog for this diaspora language; use the host common-language game and align interface."
     },
     {
       "locale": "pnt_GR",
@@ -2534,12 +2534,12 @@
     {
       "locale": "rcf_RE",
       "case": "outside_literal_cases",
-      "status": "fallback_local",
+      "status": "applied",
       "previous_ui_language": "en",
       "previous_json": "fr_MU_RE_SC",
       "json": "fr_MU_RE_SC",
       "arb": "fr",
-      "note": "Réunion Creole is a widespread vernacular; French official/school language; no own game block. Existing game retained temporarily."
+      "note": "Réunion Creole is a widespread vernacular; French official/school language; no own game block. Existing game retained by approved common-language criterion."
     },
     {
       "locale": "rej_ID",
@@ -2564,12 +2564,12 @@
     {
       "locale": "rif_NL",
       "case": "diaspora_own_catalog",
-      "status": "arb_required",
+      "status": "applied",
       "previous_ui_language": "en",
       "previous_json": "nl_NL_BE",
       "json": "rif_MA",
-      "arb": "nl",
-      "note": "Riffian Moroccan diaspora; Latin rif_MA. New Tarifit ARB required."
+      "arb": "rif",
+      "note": "Riffian diaspora uses generic Latin Tarifit UI and Moroccan game block; Tifinagh separately selectable."
     },
     {
       "locale": "rjs_NP",
@@ -2674,12 +2674,12 @@
     {
       "locale": "sa_IN",
       "case": "outside_literal_cases",
-      "status": "fallback_local",
+      "status": "applied",
       "previous_ui_language": "en",
       "previous_json": "hi",
       "json": "hi",
       "arb": "hi",
-      "note": "Classical/liturgical Sanskrit with no own cultural block; Hindi existing common fallback. Existing game retained temporarily."
+      "note": "Classical/liturgical Sanskrit with no own cultural block; Hindi existing common fallback. Existing game retained by approved common-language criterion."
     },
     {
       "locale": "sah_RU",
@@ -2844,12 +2844,12 @@
     {
       "locale": "srn_SR",
       "case": "outside_literal_cases",
-      "status": "fallback_local",
+      "status": "applied",
       "previous_ui_language": "en",
       "previous_json": "nl_SR",
       "json": "nl_SR",
       "arb": "nl",
-      "note": "Sranan Tongo functions as a national lingua franca; no own game block; Dutch official/school fallback. Existing game retained temporarily."
+      "note": "Sranan Tongo functions as a national lingua franca; no own game block; Dutch official/school fallback. Existing game retained by approved common-language criterion."
     },
     {
       "locale": "stq_DE",
@@ -2904,22 +2904,22 @@
     {
       "locale": "syr_IQ",
       "case": "outside_literal_cases",
-      "status": "fallback_local",
+      "status": "applied",
       "previous_ui_language": "en",
       "previous_json": "ar_MASHREQ",
       "json": "ar_MASHREQ",
       "arb": "ar",
-      "note": "Syriac is a liturgical/classical designation, with modern Neo-Aramaic varieties distinct; Arabic existing common fallback. Existing game retained temporarily."
+      "note": "Syriac is a liturgical/classical designation, with modern Neo-Aramaic varieties distinct; Arabic existing common fallback. Existing game retained by approved common-language criterion."
     },
     {
       "locale": "syr_SY",
       "case": "outside_literal_cases",
-      "status": "fallback_local",
+      "status": "applied",
       "previous_ui_language": "en",
       "previous_json": "ar_MASHREQ",
       "json": "ar_MASHREQ",
       "arb": "ar",
-      "note": "Syriac is a liturgical/classical designation, with modern Neo-Aramaic varieties distinct; Arabic existing common fallback. Existing game retained temporarily."
+      "note": "Syriac is a liturgical/classical designation, with modern Neo-Aramaic varieties distinct; Arabic existing common fallback. Existing game retained by approved common-language criterion."
     },
     {
       "locale": "szl_PL",
@@ -3103,33 +3103,33 @@
     },
     {
       "locale": "ug_AF",
-      "case": "scope_or_script_pending",
-      "status": "decision_required",
+      "case": "minority_common",
+      "status": "applied",
       "previous_ui_language": "en",
       "previous_json": "fa_AF",
       "json": "fa_AF",
       "arb": "fa",
-      "note": "Uyghur diaspora; ug is specific to Xinjiang, with China-market platforms. Need a generic diaspora block/ARB scope decision. Existing local common-language game retained temporarily."
+      "note": "Small Afghan Uyghur community; approved local Dari fallback; own Uyghur block selectable."
     },
     {
       "locale": "ug_Cyrl_KZ",
-      "case": "scope_or_script_pending",
-      "status": "decision_required",
+      "case": "own_catalog",
+      "status": "applied",
       "previous_ui_language": "en",
       "previous_json": "ru_POSTSOVIET",
-      "json": "ru_POSTSOVIET",
-      "arb": "ru",
-      "note": "Uyghur diaspora with explicitly Cyrillic locale; existing ug is Arabic-script Xinjiang-specific. Existing local common-language game retained temporarily."
+      "json": "ug_Cyrl",
+      "arb": "ug_Cyrl",
+      "note": "Cyrillic Uyghur for Central Asia, principally Kazakhstan; locally adapted game content and UI. USD alternatives not needed for this Kazakhstan route."
     },
     {
       "locale": "ug_Cyrl_MN",
-      "case": "scope_or_script_pending",
-      "status": "decision_required",
+      "case": "minority_common",
+      "status": "applied",
       "previous_ui_language": "en",
       "previous_json": "mn_MN",
       "json": "mn_MN",
       "arb": "mn",
-      "note": "Uyghur explicitly Cyrillic locale; existing ug is Arabic-script Xinjiang-specific. Local community scope uncertain. Existing local common-language game retained temporarily."
+      "note": "Small Uyghur community; approved local Mongolian fallback; own Cyrillic block selectable."
     },
     {
       "locale": "umb_AO",
@@ -3354,32 +3354,32 @@
     {
       "locale": "yi_IL",
       "case": "diaspora_without_catalog",
-      "status": "fallback_local",
+      "status": "applied",
       "previous_ui_language": "en",
       "previous_json": "he",
       "json": "he",
       "arb": "he",
-      "note": "No distinct generic game catalog for this diaspora language; retain the host common-language game and align interface."
+      "note": "No distinct generic game catalog for this diaspora language; use the host common-language game and align interface."
     },
     {
       "locale": "yi_SE",
       "case": "diaspora_without_catalog",
-      "status": "fallback_local",
+      "status": "applied",
       "previous_ui_language": "en",
       "previous_json": "sv",
       "json": "sv",
       "arb": "sv",
-      "note": "No distinct generic game catalog for this diaspora language; retain the host common-language game and align interface."
+      "note": "No distinct generic game catalog for this diaspora language; use the host common-language game and align interface."
     },
     {
       "locale": "yi_UA",
       "case": "diaspora_without_catalog",
-      "status": "fallback_local",
+      "status": "applied",
       "previous_ui_language": "en",
       "previous_json": "uk",
       "json": "uk",
       "arb": "uk",
-      "note": "No distinct generic game catalog for this diaspora language; retain the host common-language game and align interface."
+      "note": "No distinct generic game catalog for this diaspora language; use the host common-language game and align interface."
     },
     {
       "locale": "yrl_BR",
@@ -3467,7 +3467,8 @@
     "previous_json": "en_NA",
     "json": "it",
     "arb": "it",
-    "case": "diaspora_generic"
+    "case": "diaspora_generic",
+    "note": "Italian diaspora uses the generic Italian ARB and JSON by normal fallback, with no explicit route."
   },
   "game_languages_without_arb": [
     "aa",
@@ -3486,7 +3487,6 @@
     "ff",
     "fon",
     "ii",
-    "kaa",
     "kab",
     "kac",
     "kg",
@@ -3501,8 +3501,6 @@
     "makhuwa",
     "man",
     "mg",
-    "mni",
-    "mnw",
     "mos",
     "ndc",
     "new",
@@ -3510,7 +3508,6 @@
     "om",
     "raj",
     "rhg",
-    "rif",
     "sat",
     "se",
     "sg",
@@ -3528,7 +3525,6 @@
     "tsj",
     "tt",
     "tzm",
-    "ug",
     "wo",
     "zdj",
     "zgh"
@@ -3594,6 +3590,72 @@
     {
       "scope": "Hmong diaspora in French Guiana and Suriname",
       "url": "https://www.sciencedirect.com/org/science/article/pii/S1382237324000199"
+    },
+    {
+      "scope": "Uyghur Cyrillic literacy in Kazakhstan, 64 schools using Cyrillic writing",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0191491X22000669"
+    },
+    {
+      "scope": "Uyghur Cyrillic correspondence table, Greetings from the Teklimakan",
+      "url": "https://elkitab.org/wp-content/uploads/2020/04/uy-16.pdf#page=25"
+    },
+    {
+      "scope": "Kazakhstan household consumption PPP in 2025, KZT 190.877039756978 vs EUR 0.607856 in Spain",
+      "url": "https://api.worldbank.org/v2/country/KAZ;ESP/indicator/PA.NUS.PRVT.PP?format=json&date=2025"
+    },
+    {
+      "scope": "Kazakhstan youth social networks",
+      "url": "https://www.britishcouncil.org/sites/default/files/next_generation_kazakhstan_web_rus.pdf#page=83"
+    },
+    {
+      "scope": "Mon script maintenance in historical Thai Mon communities and Myanmar diaspora",
+      "url": "https://murex.mahidol.ac.th/en/publications/losing-language-is-a-loss-of-nation-transnational-movement-to-pre/"
     }
+  ],
+  "interface_translation_variants": {
+    "bho": [
+      "bho",
+      "bho_Latn"
+    ],
+    "bm": [
+      "bm",
+      "bm_Nkoo"
+    ],
+    "ff": [
+      "ff",
+      "ff_Adlm"
+    ],
+    "ku": [
+      "ku",
+      "ku_Arab"
+    ],
+    "man": [
+      "man",
+      "man_Nkoo"
+    ],
+    "shi": [
+      "shi",
+      "shi_Latn"
+    ],
+    "makhuwa": [
+      "vmw"
+    ],
+    "tharu": [
+      "thl"
+    ]
+  },
+  "new_interface_catalogs": [
+    "crs",
+    "kaa",
+    "kea",
+    "lb",
+    "mfe",
+    "mni",
+    "mni_Mtei",
+    "mnw",
+    "rif",
+    "rif_Tfng",
+    "ug",
+    "ug_Cyrl"
   ]
 }

@@ -1,0 +1,73 @@
+{
+  "@@locale": "kaa",
+  "achievementDescription_wombo_combo_bottoms_up": "Ishiw haqqında barlıq tapsırmalardı tap.",
+  "achievementDescription_wombo_combo_rulebook": "Barlıq qaǵıydalardı tap.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Stakandı bosat",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo qaǵıydaları",
+  "boardModeNormal": "Ápiwayı",
+  "boardModeWithAlcohol": "Alkogol menen",
+  "cellRuleTitle": "Qaǵıyda",
+  "cheers": "Densaǵlıq ushın 🍻",
+  "communistRoundContent": "KOMMUNIST RAUND ☭, bir oyınshı ishiwi kerek bolsa, hámme ishedi",
+  "communistRoundTitle": "KOMMUNIST RAUND!",
+  "drinkActionTitle": "Ish!",
+  "drinkForEachMissing": "Hár ayta almaǵanıń ushın ish",
+  "drinkingRules": "Ishiw qaǵıydaları",
+  "drinksHidalgos": "{count, plural, =1{1 STAKAN ISH} other{{count} STAKAN ISH}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{1 JUTÍM ISH} other{{count} JUTÍM ISH}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Ish!",
+  "everyoneDrinks": "Hámme ishedi!",
+  "everyoneFinishesDrink": "Hámme ishimligin aqırına shekem ishedi!",
+  "frikiQuestionPenalty": "Bir juwap taba almaǵan yamasa aytılǵan juwaptı tákirarlaǵan adam ishimligin aqırına shekem ishedi",
+  "hidalgoCount": "{count, plural, =1{1 stakan} other{{count} stakan}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "Utılǵan komanda ishedi",
+  "preferenceExplanation": "Hámme juwap beredi, azshılıq ishedi",
+  "selectedPlayerDrinks": "Tańlanǵan oyınshı ishedi",
+  "sipCount": "{count, plural, =1{1 jutım} other{{count} jutım}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "Bunı islegenler yamasa bul nárse óz basınan ótkenler ishedi! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{BÓLISTIRIW USHÍN 1 STAKAN UTADÍ} other{BÓLISTIRIW USHÍN {count} STAKAN UTADÍ}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{BÓLISTIRIW USHÍN 1 JUTÍM UTADÍ} other{BÓLISTIRIW USHÍN {count} JUTÍM UTADÍ}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rouletteModeShots": "Shotlar"
+}

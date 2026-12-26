@@ -1,0 +1,73 @@
+{
+  "@@locale": "mnw",
+  "achievementDescription_wombo_combo_bottoms_up": "ဂၠာဲဆဵု တၚ်သၟာန်သုၚ်အရက်အိုတ်သီု။",
+  "achievementDescription_wombo_combo_rulebook": "ဂၠာဲဆဵု သၞောဝ်အိုတ်သီု။",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo - သုၚ်ဂလာသ်အိုတ်",
+  "achievementTitle_wombo_combo_rulebook": "လိက်သၞောဝ် Wombo Combo",
+  "boardModeNormal": "ဓမ္မတာ",
+  "boardModeWithAlcohol": "နကဵုအရက်",
+  "cellRuleTitle": "သၞောဝ်",
+  "cheers": "သုၚ်အိုတ်ညိ 🍻",
+  "communistRoundContent": "အလန်ကွန်မျူနေတ် ☭၊ ယဝ်ညးဝေၚ်မွဲတၠဒးသုၚ်မ္ဂး၊ ညးဝေၚ်အိုတ်သီုဒးသုၚ်",
+  "communistRoundTitle": "အလန်ကွန်မျူနေတ်!",
+  "drinkActionTitle": "သုၚ်ညိ!",
+  "drinkForEachMissing": "သုၚ်မွဲပါၚ် သွက်ဂလာန်ဟီုဟွံမာန်မွဲမ",
+  "drinkingRules": "သၞောဝ်သုၚ်အရက်",
+  "drinksHidalgos": "{count, plural, =1{သုၚ်ဂလာသ် ၁ မ} other{သုၚ်ဂလာသ် {count} မ}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{သုၚ် ၁ ပါၚ်} other{သုၚ် {count} ပါၚ်}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "သုၚ်!",
+  "everyoneDrinks": "ညးအိုတ်သီု သုၚ်!",
+  "everyoneFinishesDrink": "ညးအိုတ်သီု သုၚ်ဂလာသ်ဇကုအိုတ်!",
+  "frikiQuestionPenalty": "ညးချပ်ဟီုဂလာန်တၟိဟွံမာန် ဟွံသေၚ်မ္ဂး ဟီုဂလာန်မဟီုလဝ်တုဲတံဂှ် ဒးသုၚ်ဂလာသ်ဇကုအိုတ်",
+  "hidalgoCount": "{count, plural, =1{ဂလာသ် ၁ မ} other{ဂလာသ် {count} မ}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "ဂကောံမကျဂှ်သုၚ်",
+  "preferenceExplanation": "ညးအိုတ်သီုဟီု၊ ဂကောံညးမအောန်ဂှ်သုၚ်",
+  "selectedPlayerDrinks": "ညးဝေၚ်မရုဲစှ်လဝ်ဂှ်သုၚ်",
+  "sipCount": "{count, plural, =1{၁ ပါၚ်} other{{count} ပါၚ်}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "ညးကေၚ်ကၠောန် ဟွံသေၚ်မ္ဂး ညးမကေၚ်ဒှ်ကၠုၚ်တုဲဂှ် သုၚ်! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{ဂွံကဵုညးတၞဟ်သုၚ်ဂလာသ် ၁ မ} other{ဂွံကဵုညးတၞဟ်သုၚ်ဂလာသ် {count} မ}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{ဂွံကဵုညးတၞဟ်သုၚ် ၁ ပါၚ်} other{ဂွံကဵုညးတၞဟ်သုၚ် {count} ပါၚ်}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rouletteModeShots": "ဂလာသ်ဍောတ်"
+}

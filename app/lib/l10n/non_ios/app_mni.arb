@@ -1,0 +1,73 @@
+{
+  "@@locale": "mni",
+  "achievementDescription_wombo_combo_bottoms_up": "য়ু থকপগী ৱাফম পুম্নমক খংদোকউ।",
+  "achievementDescription_wombo_combo_rulebook": "নিয়ম পুম্নমক খংদোকউ।",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: থক্লু",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Comboগী নিয়মশিং",
+  "boardModeNormal": "অচুম্বা",
+  "boardModeWithAlcohol": "য়ুগা লোয়ননা",
+  "cellRuleTitle": "নিয়ম",
+  "cheers": "চিয়র্স 🍻",
+  "communistRoundContent": "কমিউনিস্ট তরক ☭, শান্নরিবা মী অমনা য়ু থক্কদবদি মীয়াম পুম্নমক্না থক্লু",
+  "communistRoundTitle": "কমিউনিস্ট তরক!",
+  "drinkActionTitle": "য়ু থক্লু!",
+  "drinkForEachMissing": "হায়বা ঙমদবা অমমমগীদমক থক্লু",
+  "drinkingRules": "য়ু থকপগী নিয়মশিং",
+  "drinksHidalgos": "{count, plural, =1{গিলাস ১ থক্লু} other{গিলাস {count} থক্লু}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{মথক অমুক থক্লু} other{মথক {count}রক থক্লু}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "থক্লু!",
+  "everyoneDrinks": "মীয়াম পুম্নমক্না থক্লু!",
+  "everyoneFinishesDrink": "মীয়াম পুম্নমক্না মখোয়গী য়ু মথক লোইশিল্লু!",
+  "frikiQuestionPenalty": "হায়বা ঙমদবা নত্রগা হান্না হায়খ্রবা হায়বা মীনা মহাক্কী য়ু মথক লোইশিল্লু",
+  "hidalgoCount": "{count, plural, =1{গিলাস ১} other{গিলাস {count}}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "মাইথিবা কাংলুপনা থক্লু",
+  "preferenceExplanation": "মীয়াম পুম্নমক্না পাউখুম পীরো, মী মশীং তম্বা মরুপনা থক্লু",
+  "selectedPlayerDrinks": "খনখ্রবা শান্নরোয়না থক্লু",
+  "sipCount": "{count, plural, =1{মথক অমুক} other{মথক {count}রক}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "তৌখ্রবা নত্রগা মখোয়দা তৌবিখ্রবা মীশিংনা থক্লু! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{য়েন্দোক্নবা গিলাস ১ ফংলে} other{য়েন্দোক্নবা গিলাস {count} ফংলে}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{য়েন্দোক্নবা মথক অমুক ফংলে} other{য়েন্দোক্নবা মথক {count}রক ফংলে}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rouletteModeShots": "শটশিং"
+}

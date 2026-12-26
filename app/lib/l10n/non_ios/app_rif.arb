@@ -1,0 +1,73 @@
+{
+  "@@locale": "rif",
+  "achievementDescription_wombo_combo_bottoms_up": "Af meṛṛa ttaḥddiyat n ccṛab.",
+  "achievementDescription_wombo_combo_rulebook": "Af meṛṛa řqawanin.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Ssew lkas",
+  "achievementTitle_wombo_combo_rulebook": "Řqawanin n Wombo Combo",
+  "boardModeNormal": "Iɛadi",
+  "boardModeWithAlcohol": "S ccṛab",
+  "cellRuleTitle": "Řqanun",
+  "cheers": "Besseḥḥa 🍻",
+  "communistRoundContent": "DDURT N ICUYUƐIYYEN ☭, ma ilaq i ijjen n umurar ad isew, ilaq ad sewn meṛṛa",
+  "communistRoundTitle": "DDURT N ICUYUƐIYYEN!",
+  "drinkActionTitle": "Su!",
+  "drinkForEachMissing": "Su x kuř ijjen i war tufiḍ ca",
+  "drinkingRules": "Řqawanin n ccṛab",
+  "drinksHidalgos": "{count, plural, =1{SU 1 N LKAS} other{SU {count} N LKISAN}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{SU 1 N UFERḌ} other{SU {count} N YIFERḌAN}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Su!",
+  "everyoneDrinks": "Meṛṛa ad ssen!",
+  "everyoneFinishesDrink": "Meṛṛa ad kemmřen ccṛab nnsen!",
+  "frikiQuestionPenalty": "Win war yufi ca ict neɣ ɛawden tin qbeř ad ikemmer ccṛab nnes",
+  "hidalgoCount": "{count, plural, =1{1 n lkas} other{{count} n lkisan}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "Agraw ixseren ad isew",
+  "preferenceExplanation": "Kuř ijjen ad yarred; win qlilen ad ssen",
+  "selectedPlayerDrinks": "Amurar i d-ixḍaren ad isu",
+  "sipCount": "{count, plural, =1{1 n uferḍ} other{{count} n yiferḍan}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "Win i tt-yeggin neɣ tt-igg ḥedd-asen ad ssen! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{IRBEḤ 1 N LKAS BAC AD T-IBḌA} other{IRBEḤ {count} N LKISAN BAC AD TEN-IBḌA}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{IRBEḤ 1 N UFERḌ BAC AD T-IBḌA} other{IRBEḤ {count} N YIFERḌAN BAC AD TEN-IBḌA}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rouletteModeShots": "Shot"
+}

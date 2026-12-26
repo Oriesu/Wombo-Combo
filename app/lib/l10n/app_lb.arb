@@ -1,0 +1,589 @@
+{
+  "@@locale": "lb",
+  "achievementDescription_christmas_list_switch": "Wiessel e Spiller op Chrëschtdag tëscht dem Chrëschtmann senger Lëscht mat de léiwen an där mat de freche Kanner.",
+  "achievementDescription_countdown_100": "Entdeck 100 Aufgaben am Countdown.",
+  "achievementDescription_countdown_300": "Entdeck 300 Aufgaben am Countdown.",
+  "achievementDescription_countdown_all": "Entdeck all d'Aufgaben am Countdown.",
+  "achievementDescription_daredevil_100": "Entdeck 100 Aufgaben.",
+  "achievementDescription_daredevil_all": "Entdeck all d'Aufgaben.",
+  "achievementDescription_easter_eggs": "Fann all siwe verstoppt Ouschtereeër.",
+  "achievementDescription_filthy_rich": "Hal 1.000 Punkten zur selwechter Zäit.",
+  "achievementDescription_generic_321_played": "Spill 3, 2, 1...!",
+  "achievementDescription_generic_all_played": "Entdeck all Spillmodi.",
+  "achievementDescription_generic_impostor_played": "Spill eng Kéier Impostor.",
+  "achievementDescription_generic_most_likely_played": "Spill Wien am éischten?",
+  "achievementDescription_generic_never_played": "Spill Ech hunn nach ni.",
+  "achievementDescription_generic_teams_played": "Spill d'Ekippenaufgaben.",
+  "achievementDescription_generic_terrible_played": "Spill Schrecklech Entscheedungen.",
+  "achievementDescription_generic_truth_dare_played": "Spill Wourecht oder Flicht.",
+  "achievementDescription_generic_versus_played": "Spill eng Kéier Versus.",
+  "achievementDescription_halloween_jokers": "Deck all véier Halloween-Jokeren aus deenen zwee Kaartespiller op.",
+  "achievementDescription_horse_race_four_suits": "Gewann mat all de véier Faarwen.",
+  "achievementDescription_horse_race_played": "Start eng Päerdscourse.",
+  "achievementDescription_impostor_100": "Entdeck 100 verschidde Wierder fir d'Zivilisten am Impostor.",
+  "achievementDescription_impostor_all": "Entdeck all d'Wierder fir d'Zivilisten am Impostor.",
+  "achievementDescription_impostor_role_master": "Gewann am Impostor mam selwechte Spiller als Zivilist, Impostor a Spioun.",
+  "achievementDescription_minigame_explorer": "Spill all d'Minispiller aus der Galerie.",
+  "achievementDescription_most_likely_legend": "Entdeck all d'Froen am Spill Wien am éischten?",
+  "achievementDescription_never_100": "Entdeck 100 Sätz am Ech hunn nach ni.",
+  "achievementDescription_never_300": "Entdeck 300 Sätz am Ech hunn nach ni.",
+  "achievementDescription_never_500": "Entdeck 500 Sätz am Ech hunn nach ni.",
+  "achievementDescription_never_all": "Entdeck all d'Sätz am Ech hunn nach ni.",
+  "achievementDescription_roulette_master_of_gambling": "Gewann beim Roulette eng Wett op d'Null.",
+  "achievementDescription_roulette_place_your_bets": "Spill eng Kéier Roulette.",
+  "achievementDescription_team_challenge_champion": "Entdeck all d'Ekippenaufgaben.",
+  "achievementDescription_terrible_decisions_expert": "Entdeck all déi schrecklech Entscheedungen.",
+  "achievementDescription_truth_seeker": "Entdeck all d'Wourecht-Froen.",
+  "achievementDescription_wombo_combo_champion": "Spill eng Partie Wombo Combo bis zum Schluss.",
+  "achievementDescription_wombo_combo_geek": "Entdeck all d'Nerd-Froen.",
+  "achievementEasterEgg": "Verstoppt Ouschteree",
+  "achievementsCount": "{completed} vun {total} opgespaart",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "achievementsLoadError": "De Fortschrëtt konnt net geluede ginn.",
+  "achievementsLocked": "Gespaart",
+  "achievementsPlayUnavailable": "Google Play Games ass net disponibel. Hei kanns du deng Erfolleger kucken.",
+  "achievementsRefreshProgress": "Fortschrëtt aktualiséieren",
+  "achievementsTitle": "Erfolleger",
+  "achievementsUnlocked": "Opgespaart",
+  "achievementTitle_christmas_list_switch": "Chrëschtdag: Frech oder léif?",
+  "achievementTitle_countdown_100": "3, 2, 1...!: Ufänger",
+  "achievementTitle_countdown_300": "3, 2, 1...!: Expert",
+  "achievementTitle_countdown_all": "3, 2, 1...!: Legend",
+  "achievementTitle_daredevil_100": "Wourecht oder Flicht: Angschtlos",
+  "achievementTitle_daredevil_all": "Wourecht oder Flicht: Angschtlos II",
+  "achievementTitle_easter_eggs": "Ouschteren: Eeërjeeër",
+  "achievementTitle_filthy_rich": "Steenräich",
+  "achievementTitle_generic_321_played": "3, 2, 1...!: De Countdown huet ugefaangen",
+  "achievementTitle_generic_all_played": "Party-Modus-Entdecker",
+  "achievementTitle_generic_impostor_played": "Impostor: Ënner Verdacht",
+  "achievementTitle_generic_most_likely_played": "Wien am éischten?: Éischt Wiel",
+  "achievementTitle_generic_never_played": "Ech hunn nach ni: Éischt Ronn",
+  "achievementTitle_generic_teams_played": "Ekippenaufgaben: Teamspiller",
+  "achievementTitle_generic_terrible_played": "Schrecklech Entscheedungen: Schwéier Wiel",
+  "achievementTitle_generic_truth_dare_played": "Wourecht oder Flicht: Du bass drun",
+  "achievementTitle_generic_versus_played": "Versus: Éischten Duell",
+  "achievementTitle_halloween_jokers": "Déi véier Jokere vun der Apokalyps",
+  "achievementTitle_horse_race_four_suits": "Päerdscourse: Véier Faarwen",
+  "achievementTitle_horse_race_played": "Päerdscourse: Startlinn",
+  "achievementTitle_impostor_100": "Impostor: Meeschter vun der Täuschung",
+  "achievementTitle_impostor_all": "Impostor: Legend",
+  "achievementTitle_impostor_role_master": "Meeschter vun alle Rollen",
+  "achievementTitle_minigame_explorer": "Minispill-Entdecker",
+  "achievementTitle_most_likely_legend": "Wien am éischten?: Legend",
+  "achievementTitle_never_100": "Ech hunn nach ni: Ufänger",
+  "achievementTitle_never_300": "Ech hunn nach ni: Stammspiller",
+  "achievementTitle_never_500": "Ech hunn nach ni: Expert",
+  "achievementTitle_never_all": "Ech hunn nach ni: Legend",
+  "achievementTitle_roulette_master_of_gambling": "Roulette: Meeschter vum Glécksspill",
+  "achievementTitle_roulette_place_your_bets": "Roulette: Maacht är Asätz",
+  "achievementTitle_team_challenge_champion": "Champion vun den Ekippenaufgaben",
+  "achievementTitle_terrible_decisions_expert": "Expert fir schrecklech Entscheedungen",
+  "achievementTitle_truth_seeker": "Wourecht oder Flicht: Op der Sich no der Wourecht",
+  "achievementTitle_wombo_combo_champion": "Wombo Combo Champion",
+  "achievementTitle_wombo_combo_geek": "Wombo Combo-Nerd",
+  "add": "Dobäisetzen",
+  "addNamesHint": "Nimm dobäisetzen",
+  "addNamesUnlockModes": "Setz Spiller dobäi fir méi Modi, Aufgaben a Froen opzespären",
+  "adultWarning": "Dës App enthält Inhalter fir Erwuessener a Referenzen op Alkohol. Si ass nëmme fir Erwuessener geduecht",
+  "appearanceApply": "Uwenden",
+  "appearanceBlue": "Blo",
+  "appearanceButton": "Knäppchen {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "appearanceDarkMode": "Däischteren Interface",
+  "appearanceEventInterface": "Event-Interface",
+  "appearanceGreen": "Gréng",
+  "appearanceInvalidColor": "Wäiss a Schwaarz sinn net erlaabt.",
+  "appearanceLightColor": "Faarf vum helle Interface",
+  "appearanceNormalOnly": "Gëllt fir den normale Interface; d'Evenementer behalen hir Faarwen.",
+  "appearanceRed": "Rout",
+  "appearanceTitle": "Ausgesinn",
+  "appStartupFailed": "Wombo Combo konnt net gestart ginn.\n{error}",
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "back": "Zeréck",
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "betOnWinningHorse": "Setz op dat Päerd, vun deem s du mengs datt et gewënnt",
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "blueTeam": "Blo Ekipp",
+  "bugReportAdditionalInfoHint": "Wat ass geschitt? Wat hues du erwaart?",
+  "bugReportAdditionalInfoLabel": "Zousätzlech Informatiounen",
+  "bugReportCategoryFunctionality": "Funktioun",
+  "bugReportCategoryOther": "Aneres",
+  "bugReportCategoryTranslation": "Iwwersetzung",
+  "bugReportDiagnosticsNote": "Technesch Date vum aktuelle Bildschierm ginn automatesch matgeschéckt. D'Nimm vun de Spiller sinn net dobäi.",
+  "bugReportSend": "Meldung schécken",
+  "bugReportSendFailed": "D'Meldung konnt net geschéckt ginn",
+  "bugReportSendFailedCopied": "Konnt net geschéckt ginn. D'Meldung gouf an de Clipboard kopéiert.",
+  "bugReportSending": "Gëtt geschéckt…",
+  "bugReportSent": "D'Meldung ass geschéckt ginn",
+  "bugReportTitle": "E Feeler mellen",
+  "bugReportTypeLabel": "Zort vum Feeler",
+  "cellChallengeTitle": "Aufgab",
+  "cellGeekQuestionTitle": "Nerd-Fro",
+  "cellLabel": "Feld:",
+  "cellNumber": "Feld {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "Ännerunge ginn automatesch gespäichert",
+  "choose": "Wiel:",
+  "christmasGoodTeam": "Déi léif Kanner",
+  "christmasNaughtyTeam": "Déi frech Kanner",
+  "congratulations": "Gratulatioun!",
+  "continueButton": "Weider",
+  "currentPlayers": "Aktuell Spiller ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dareUpper": "FLICHT",
+  "deck": "Kaartestapel",
+  "deckCards": "{count, plural, =0{0 Kaarten} =1{1 Kaart} other{{count} Kaarten}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "discards": "Ofgeluechte Kaarten",
+  "drawCard": "Eng Kaart zéien",
+  "duplicateName": "Deen Numm gëtt et schonn",
+  "empty": "Eidel",
+  "enterName": "Gëff w.e.g. en Numm an",
+  "everyoneWins": "Jidderee gewënnt!",
+  "firstPlayer": "Éischte Spiller",
+  "fortuneWheel": "Glécksrad",
+  "game321Drink": "3, 2, 1...!",
+  "gameBoardNotConfigured": "Feeler: Spillbriet net konfiguréiert",
+  "gameDrinkRoulette": "Roulette",
+  "gameHorseRace": "Päerdscourse",
+  "gameImpostor": "Impostor",
+  "gameMostLikely": "Wien ass am éischten dozou fäeg?",
+  "gameTerribleDecisions": "Schrecklech Entscheedungen",
+  "gameTruthDare": "Wourecht oder Flicht",
+  "gameWomboCombo": "Wombo Combo",
+  "gameYoNunca": "Ech hunn nach ni",
+  "homeWidgetFirstLaunch": "Maach d'App eng Kéier op, fir de Widget z'aktivéieren",
+  "horseRaceProgressA11y": "{suit}: Etapp {position} vun {total}",
+  "@horseRaceProgressA11y": {
+    "placeholders": {
+      "suit": {
+        "type": "String"
+      },
+      "position": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextAllImpostorsFound": "All d'Impostore goufe fonnt!",
+  "impostorTextAtLeastThree": "Et mussen op d'mannst 3 Spiller dobäi sinn.",
+  "impostorTextBeginDiscussion": "Diskussioun ufänken",
+  "impostorTextChooseElimination": "Wiel, wien eliminéiert gëtt. Du kanns net fir dech selwer stëmmen.",
+  "impostorTextConfirmVote": "Stëmm confirméieren",
+  "impostorTextDescribeWords": "Beschreift d'Wierder, ouni se direkt ze soen. Fannt eraus, wien nëmmen esou mécht.",
+  "impostorTextEliminatedPlayer": "Eliminéierte Spiller",
+  "impostorTextEveryonesRoles": "Rolle vun alle Spiller",
+  "impostorTextFinishRevealRoles": "Ofschléissen a Rollen opdecken",
+  "impostorTextFirstToSpeak": "Schwätzt als éischt",
+  "impostorTextGameOver": "Spill eriwwer",
+  "impostorTextHideCard": "Kaart verstoppen",
+  "impostorTextImpostor": "Impostor",
+  "impostorTextImpostorCard": "Du bass den Impostor. Looss dech net erwëschen!",
+  "@impostorTextImpostorCard": {
+    "description": "Social deduction / bluffing game: the impostor must avoid being recognized by other players. 'Blend in' means act inconspicuously, not physically mix substances."
+  },
+  "impostorTextImpostorCounter": "Impostoren (ouni Wuert)",
+  "impostorTextImpostorsWin": "Et sinn op d'mannst esou vill Impostore wéi nach aner Spiller do.",
+  "impostorTextKeyWords": "Schlësselwierder",
+  "impostorTextKeyWordsInfo": "Maximal ee Schlësselwuert op zwee normal Zivilisten (bis zu dräi). D'Wierder gi verdeelt: all Spiller kritt nëmmen eng Kaart.",
+  "impostorTextManualVotingInfo": "Entscheet selwer, wéi dir ofstëmmt. D'App zielt dës Stëmmen net.",
+  "impostorTextMultipleRounds": "Méi Ofstëmmungsronnen",
+  "impostorTextMultipleRoundsInfo": "Widderhuelen, bis all d'Impostore fonnt sinn oder et esou vill vun hinne wéi aner Spiller ginn.",
+  "impostorTextNewGame": "Neit Spill",
+  "impostorTextNextPlayer": "Nächste Spiller",
+  "impostorTextNextRound": "Nächst Ronn",
+  "impostorTextPassTo": "Weiderginn un",
+  "impostorTextPassVoter": "Gëff den Handy un dee Spiller, deen ofstëmmt. Keen anere soll d'Wiel gesinn.",
+  "impostorTextPlayerCount": "{count} Spiller",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRegular": "Normal",
+  "impostorTextRevealCard": "Kaart opdecken",
+  "impostorTextRoleLimits": "Impostoren: strikt manner wéi d'Hallschent. Impostoren a Spiounen zesummen: maximal d'Hallschent vun de Spiller.",
+  "impostorTextRoleValue": "Roll: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextRoundNumber": "Ronn {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextSecretCard": "Deng geheim Kaart",
+  "impostorTextSecretVoting": "Geheim Ofstëmmung",
+  "impostorTextSecretVotingInfo": "All Spiller stëmmt fir sech of.",
+  "impostorTextSeeFinalResult": "Schlussresultat kucken",
+  "impostorTextSetUpGame": "Spill astellen",
+  "impostorTextShowCandidates": "Kandidate weisen",
+  "impostorTextStartError": "D'Spill konnt net gestart ginn. Kontrolléier d'Astellungen.",
+  "impostorTextStartGame": "Spill starten",
+  "impostorTextStartSecretVoting": "Geheim Ofstëmmung starten",
+  "impostorTextTimeToGiveClues": "Zäit fir Hiweiser ze ginn!",
+  "impostorTextUndercover": "Spioun",
+  "impostorTextUndercoverCounter": "Spiounen (änlecht Wuert)",
+  "impostorTextUndercoverInfo": "De Spioun gesäit en anert Wuert a weess net, wéi eng Roll en huet.",
+  "impostorTextVoteAgain": "Nach eng Kéier ofstëmmen",
+  "impostorTextVotesCount": "{count} Stëmmen",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingComplete": "D'Ofstëmmung ass eriwwer.",
+  "impostorTextVotingResults": "Resultater vun der Ofstëmmung",
+  "impostorTextVotingTie": "Gläichstand: kee flitt eraus.",
+  "lastPlayer": "Leschte Spiller",
+  "managePlayers": "Spiller verwalten",
+  "managePlayersButton": "Spiller verwalten",
+  "manageTeam": "Ekipp verwalten",
+  "mostLikelyUpper": "WIEN ASS AM ÉISCHTEN DOZOU FÄEG?",
+  "myBets": "Meng Asätz:",
+  "nameTooLong": "Den Numm däerf net méi laang wéi 15 Zeeche sinn",
+  "next": "Weider",
+  "nextChallenge": "Nächst Aufgab",
+  "nextPlayer": "Nächste Spiller",
+  "noBetsYet": "Nach keng Asätz",
+  "noChanges": "KENG ÄNNERUNGEN",
+  "placeYourBets": "Maacht är Asätz!",
+  "playAgain": "Nach eng Kéier spillen",
+  "playerNameHint": "Numm vum Spiller",
+  "playersLabel": "Spiller:",
+  "playersReady": "{count, plural, =1{1 Spiller ass prett} other{{count} Spiller si prett}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playerWon": "{player} huet d'Spill gewonnen",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "preferenceTitle": "Wat häss du léiwer?",
+  "previous": "Zeréck",
+  "privacyOptionsTooltip": "Dateschutzoptiounen",
+  "raceAboutToStart": "D'Course geet gläich lass!",
+  "redTeam": "Rout Ekipp",
+  "rewardShop_balance": "Guthaben",
+  "rewardShop_billiards": "Billardkugel",
+  "rewardShop_bowling": "Bowlingkegel",
+  "rewardShop_bunny": "Ouschterhues",
+  "rewardShop_buy": "Kafen",
+  "rewardShop_can": "Limonadendous",
+  "rewardShop_controller": "Spillcontroller",
+  "rewardShop_dart": "Dartfeil",
+  "rewardShop_disco": "Diskokugel",
+  "rewardShop_fortuneWheel": "Glécksrad",
+  "rewardShop_gift": "Chrëschtmann",
+  "rewardShop_glass": "Eidelt Glas",
+  "rewardShop_heel": "Schong mat héijem Tallong",
+  "rewardShop_horse": "Päerd",
+  "rewardShop_ice": "Äiswierfel",
+  "rewardShop_images": "Spiller-Ikonen",
+  "rewardShop_impostor": "Impostor",
+  "rewardShop_joker": "Joker",
+  "rewardShop_linkedPlayers": "Spiller matenee verbannen",
+  "rewardShop_manualIcons": "Spiller-Ikone wielen",
+  "rewardShop_nextRefresh": "Aktualiséierung an {time}",
+  "rewardShop_phone": "Handy",
+  "rewardShop_pumpkin": "Kürbis",
+  "rewardShop_soda": "Limonadefläsch",
+  "rewardShop_title": "Belounungsshop",
+  "rouletteBlack": "Schwaarz",
+  "rouletteBlackUpper": "SCHWAARZ",
+  "rouletteColorResult": "Faarf: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "rouletteColumnOne": "Kolonn 1",
+  "rouletteColumnThree": "Kolonn 3",
+  "rouletteColumnTwo": "Kolonn 2",
+  "rouletteEven": "Grad",
+  "rouletteEvenUpper": "GRAD",
+  "rouletteFirstDozen": "Éischten Dose",
+  "rouletteGreen": "Gréng",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteOdd": "Ongrad",
+  "rouletteOddUpper": "ONGRAD",
+  "roulettePayoutTwoToOne": "2 zu 1",
+  "rouletteRed": "Rout",
+  "rouletteRedUpper": "ROUT",
+  "rouletteResult": "Roulette-Resultat",
+  "rouletteSecondDozen": "Zweeten Dose",
+  "rouletteThirdDozen": "Drëtten Dose",
+  "secondsRemaining": "Sekonnen iwwreg",
+  "skipTimer": "Timer iwwersprangen",
+  "spinRoulette": "Roulette dréinen",
+  "startRace": "Course starten",
+  "startTimer": "Timer starten",
+  "suitBastos": "Staangen",
+  "suitCopas": "Becheren",
+  "suitEspadas": "Schwäerter",
+  "suitOros": "Mënzen",
+  "supportLicenses": "Iwwer Wombo Combo",
+  "supportOnlineProjects": "Du kanns mer hëllefen, meng Projeten online ze halen!",
+  "supportOpenLinkFailed": "De Link konnt net opgemaach ginn.",
+  "supportOtherProjects": "Aner Projeten",
+  "supportProjectTooltip": "De Projet ënnerstëtzen",
+  "tapAnywhereToContinue": "Tipp iergendwou fir weiderzefueren",
+  "tapDiceToRoll": "Tipp op de Wierfel\nfir ze wierfelen",
+  "tapToSkip": "Tipp fir z'iwwersprangen",
+  "teams": "Ekippen",
+  "thanksForPlaying": "Mersi fir d'Spille vu Wombo Combo!",
+  "timeUp": "D'Zäit ass eriwwer!",
+  "truthTitle": "Wourecht",
+  "truthUpper": "WOURECHT",
+  "turnOf": "Drun ass:",
+  "versusTextArmWrestle": "Aarmdrécken",
+  "versusTextArmWrestleInfo": "Setzt är Ielebou op e stabillen Dësch, gräift iech bei der Hand a versicht, deem anere seng Hand erofzedrécken. Halt direkt op wann et deet.",
+  "versusTextBetPrompt": "Wien, mengs du, gewënnt? Maacht är Asätz!",
+  "versusTextBlackjack": "Blackjack",
+  "versusTextBlackjackHit": "Kaart zéien",
+  "versusTextBlackjackInfo": "All Spiller kritt zwou Kaarten. Zitt weider Kaarten oder stoppt. Dee mat den héchste Punkten, ouni iwwer 21 ze kommen, gewënnt.",
+  "minigamesTitle": "Minispiller",
+  "versusTextConnectFour": "Véier gewënnt",
+  "versusTextConnectFourInfo": "Looss e Spillsteen an eng Kolonn falen. Véier an enger Rei, vertikal, horizontal oder diagonal, gewannen.",
+  "versusTextSlidingTicTacToe": "Dräi gewënnt mat Verréckelen",
+  "versusTextSlidingTicTacToeInfo": "Setzt jee dräi Steng an da maacht jee bis zu fënnef Zich. Verréckel ee vun denge Steng op en eidelt Feld. Dräi an enger Rei gewannen. Soss ass et no aacht Zich pro Spiller gläich.",
+  "versusTextSelectPiece": "Wiel e Spillsteen",
+  "versusTextSelectDestination": "Wiel en eidelt Feld",
+  "versusTextBrisca": "Brisca",
+  "versusTextBriscaInfo": "Dräi Kaarten a dräi Stéch pro Spiller. Den héchsten Trumpf gewënnt, soss déi héchst Kaart vun där Faarf déi ausgespillt gouf. De Gewënner spillt duerno aus.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Déi meescht Stéch gewannen.",
+  "versusTextBriscaTrump": "Trumpf",
+  "versusTextBriscaShowHand": "Meng Kaarten weisen",
+  "versusTextBriscaNextTrick": "Nächste Stéch",
+  "versusTextSecretSum": "Geheim Zomm",
+  "versusTextSecretSumInfo": "All Spiller sicht sech heemlech eng Zuel vun 1 bis 3 eraus a réit d'Zomm vun deenen zwou Zuelen, vun 2 bis 6. Wien am noosten ass gewënnt. Selwechten Ofstand bedeit gläich.",
+  "versusTextSecretNumber": "Geheim Zuel",
+  "versusTextTotalGuess": "Réit d'Zomm",
+  "versusTextConfirmChoice": "Confirméieren",
+  "versusTextBlackjackStand": "Stoppen",
+  "versusTextBoardMatch": "---- an ---- trieden an **** géinteneen un",
+  "versusTextCard": "Kaart",
+  "versusTextCardMatch": "Identesch Kaarten",
+  "versusTextCardMatchCorrect": "Richteg! +1",
+  "versusTextCardMatchFalse": "Falsch! -1",
+  "versusTextCardMatchInfo": "Kuckt déi zwou Kaarten 20 Sekonne laang. Weisen se dee selwechte Wäert, tipp virum anere Spiller op däi Knäppchen. E richtegen éischten Tipp bréngt 1 Punkt, e falschen Tipp kascht 1 Punkt. Déi meescht Punkte gewannen.",
+  "versusTextCardMatchRound": "Puer",
+  "versusTextCardMatchTap": "SELWECHT!",
+  "versusTextCardRank": "Wäert",
+  "versusTextCell": "Feld",
+  "versusTextClockPass": "Gëff den Handy un",
+  "versusTextClockRunning": "D'Zäit ass verstoppt. Stoppt esou no wéi méiglech bei fënnef Sekonnen.",
+  "versusTextClockStart": "Timer starten",
+  "versusTextClockStop": "STOPP!",
+  "versusTextClockTarget": "Zil: 5,000 s",
+  "versusTextClover": "Kléi",
+  "versusTextCoin": "Mënz",
+  "versusTextCrown": "Kroun",
+  "versusTextDanceDuel": "Danzduell",
+  "versusTextDanceDuelInfo": "Danzt allebéid 20 Sekonnen zu engem Lidd oder Rhythmus, deen de Grupp eraussicht. Déi aner bestëmmen de Gewënner.",
+  "versusTextDiamond": "Diamant",
+  "versusTextDiceDuel": "Wierfelduell",
+  "versusTextDiceDuelInfo": "All Spiller wierfelt eng Kéier. Dee mat der héchster Zuel gewënnt; bei derselwechter Zuel ass et gläich.",
+  "versusTextDiceRoll": "Wierfelen",
+  "versusTextDraw": "Gläichstand!",
+  "versusTextEmptyCell": "eidel",
+  "versusTextFaceDown": "verdeckt",
+  "versusTextFashionShow": "Catwalk-Duell",
+  "versusTextFashionShowInfo": "Gitt ofwiesselnd esou originell wéi méiglech wéi op engem Catwalk. Jidderee kritt bis zu 20 Sekonnen. De Grupp wielt de beschte Catwalk.",
+  "versusTextFlexibilityDuel": "Gelenkegkeetsduell",
+  "versusTextFlexibilityDuelInfo": "Stitt oprecht, mat riichte Knéien, a versicht är Zéiwen ze beréieren. Dee gewënnt, deen am wäitste kënnt, ouni d'Knéien ze béien. Forcéiert d'Stretching net.",
+  "versusTextFloorRaceDuel": "Buedemcourse",
+  "versusTextFloorRaceDuelInfo": "Leet iech op e fräien, séchere Buedem, mat de Been zesummen an den Äerm laanscht de Kierper. Huelt eng no Zillinn a maacht d'Course ouni opzestoen. Halt op, wann et onangeneem gëtt.",
+  "versusTextHeart": "Häerz",
+  "versusTextHigher": "Méi héich",
+  "versusTextHigherContinue": "Nächst Kaart",
+  "versusTextHigherCorrect": "Richteg!",
+  "versusTextHigherLower": "Méi héich oder méi déif",
+  "versusTextHigherLowerInfo": "Gitt den Handy ofwiesselnd weider. All Spiller réit fënnef Mol, ob déi nächst Kaart méi héich oder méi déif ass. Den Ass ass am héchsten. Déi meescht richteg Äntwerte gewannen.",
+  "versusTextHigherPass": "Gëff den Handy un",
+  "versusTextHigherProgress": "Tipp",
+  "versusTextHigherReady": "Meng Kaart weisen",
+  "versusTextHigherWrong": "Net ganz!",
+  "versusTextHighFive": "Reflexduell",
+  "versusTextHighFiveInfo": "Streckt är Hänn aus. All Spiller huet dräi Versich, dem anere seng Hand ze beréieren ier deen se fortzitt. Wiesselt no all Versuch d'Rollen.",
+  "versusTextJokeDuel": "Schlecht-Witzer-Duell",
+  "versusTextJokeDuelInfo": "Erzielt ofwiesselnd domm Witzer, ouni ze laachen. Wien als éischt laacht verléiert. Laacht keen, wielt de Grupp de Witzegsten.",
+  "versusTextLightFalseStart": "Feelstart",
+  "versusTextLightFinished": "Fäerdeg",
+  "versusTextLightNoReaction": "Keng Reaktioun",
+  "versusTextLightNow": "LASS!",
+  "versusTextLightPress": "TIPP!",
+  "versusTextLightWait": "WAART",
+  "versusTextLower": "Méi déif",
+  "versusTextMatched": "gepaart",
+  "versusTextMemory": "Memory",
+  "versusTextMemoryInfo": "Fann déi gläich Pueren. Wann s de e Puer fënns, bass du nach eng Kéier drun.",
+  "versusTextObjectFlirtDuel": "Flirtduell mat Objeten",
+  "versusTextObjectFlirtDuelInfo": "All Spiller mécht engem Objet, wéi enger Luucht oder engem Këssen, e witzegt, kreativt Kompliment. De Grupp stëmmt iwwer de witzegsten Optrëtt of.",
+  "versusTextOddsEvens": "Grad oder ongrad",
+  "versusTextOddsEvensInfo": "Wielt grad oder ongrad, da weist gläichzäiteg 0 bis 5 Fangeren. Zielt se zesumme fir de Gewënner ze bestëmmen.",
+  "versusTextParanormalStoryDuel": "Paranormal Geschichten",
+  "versusTextParanormalStoryDuelInfo": "All Spiller erzielt seng komeschst paranormal oder mysteriéis Geschicht. De Grupp wielt déi beandrockendst.",
+  "versusTextPerfectTimer": "Perfekt Stoppauer",
+  "versusTextPerfectTimerInfo": "All Spiller stoppt heemlech eng verstoppt Stoppauer, esou no wéi méiglech bei 5,000 Sekonnen. Gitt den Handy ofwiesselnd weider. Wien am noosten ass gewënnt.",
+  "versusTextPoker": "5-Kaarte-Draw-Poker",
+  "versusTextPokerDraw": "Kaarten confirméieren",
+  "versusTextPokerIntro": "All Spiller kritt fënnef Kaarten a kann der bis zu dräi ersetzen. Déi bescht Hand gewënnt. Gitt den Handy ofwiesselnd weider.",
+  "versusTextPokerPass": "Gëff den Handy un dee genannte Spiller. Nëmmen dee soll seng Kaarte gesinn.",
+  "versusTextPokerReveal": "Meng Kaarten opdecken",
+  "versusTextPokerSelection": "Wiel bis zu dräi Kaarten, déi ersat ginn, oder hal all fënnef.",
+  "versusTextPong": "Retro-Pong",
+  "versusTextPongField": "Pong am Héichformat. Schib de Schléiger uewen oder ënnen horizontal.",
+  "versusTextPongInfo": "All Spiller kontrolléiert de Schléiger op sengem Enn vum Handy. Wien als éischt 3 Punkten huet gewënnt.",
+  "versusTextPrecision": "Prezisioun",
+  "versusTextPrecisionAttempt": "Versuch",
+  "versusTextPrecisionInfo": "Béid Spiller stoppen hiren eegene beweegleche Marker esou no wéi méiglech bei d'Mëtt. Dir hutt jee 3 Versich a 15 Sekonnen am Ganzen. All Versuch bréngt bis zu 100 Punkten. Déi héchst Gesamtzuel gewënnt.",
+  "versusTextPrecisionLast": "Leschte Versuch",
+  "versusTextPrecisionPoints": "Punkten",
+  "versusTextPrecisionStop": "STOPP!",
+  "versusTextPrecisionTarget": "Hal de beweegleche Marker an der Mëtt un",
+  "versusTextPushUpDuel": "Push-up-Duell",
+  "versusTextPushUpDuelInfo": "Maacht allebéid an 20 Sekonnen esou vill kontrolléiert Push-ups wéi méiglech. Zielt nëmmen déi korrekt ausgeféiert Widderhuelungen; déi héchst Zuel gewënnt. Halt op wann et deet.",
+  "versusTextRockPaper": "Schéier, Steen, Pabeier",
+  "versusTextRockPaperInfo": "Bei dräi weist dir allebéid eng Schéier, e Steen oder e Pabeier. Wien zwou vun dräi Ronne gewënnt, huet gewonnen.",
+  "versusTextSpade": "Pik",
+  "versusTextSquatDuel": "Squat-Duell",
+  "versusTextSquatDuelInfo": "Maacht allebéid an 20 Sekonnen esou vill kontrolléiert Kniebeuge wéi méiglech. Zielt nëmmen déi richteg gemaachten. Déi héchst Zuel gewënnt. Halt op wann et deet.",
+  "versusTextStaring": "Kuckduell",
+  "versusTextStaringInfo": "Kuckt iech an d'Aen. Wien als éischt zwinkert oder laacht verléiert.",
+  "versusTextStart": "Start",
+  "versusTextTap": "TIPP!",
+  "versusTextTapRace": "Tipp-Sprint",
+  "versusTextTapRaceInfo": "Béid Spiller tippen 10 Sekonne laang esou séier wéi méiglech op hiren eegene Knäppchen. Déi héchst Punktzuel gewënnt.",
+  "versusTextThumbWar": "Daumencatchen",
+  "versusTextThumbWarInfo": "Verhaaakt är Hänn a versicht, deem anere säin Daum dräi Sekonne laang erofzedrécken.",
+  "versusTextTicTacToe": "Dräi gewënnt",
+  "versusTextTicTacToeInfo": "Spillt ofwiesselnd. Dräi an enger Rei gewannen.",
+  "versusTextTrafficLight": "Verkéiersluucht",
+  "versusTextTrafficLightInfo": "Waard op gréng an tipp dann op däi Knäppchen. Tippe bei rout ass e Feelstart a verléiert. Déi séierst Reaktioun gewënnt.",
+  "versusTextTurn": "Drun:",
+  "versusTextTwerkDuel": "Twerkduell",
+  "versusTextTwerkDuelInfo": "Béid Spiller maachen e kuerzen Twerk-Danz. De Grupp wielt den originellsten Optrëtt; matmaachen ass fräiwëlleg.",
+  "versusTextVersus": "Versus",
+  "versusTextVs": "VS",
+  "versusTextWanted": "Wanted",
+  "versusTextWantedFind": "Fann",
+  "versusTextWantedInfo": "Fann déi 3 passende Symboler tëscht 35 beweegleche Biller an dengem Spillfeld. Wien als éischt all 3 fënnt gewënnt. No 20 Sekonne gewënnt déi héchst Punktzuel; gläich Punkte bedeite gläich.",
+  "versusTextWins": "gewënnt!",
+  "volumeTooltip": "Volume",
+  "wait": "Waard...",
+  "webLoadGamesFailed": "D'Spiller konnten net geluede ginn. Kontrolléier deng Verbindung.",
+  "whatDoYouPreferUpper": "WAT HÄSS DU LÉIWER?",
+  "yoNuncaUpper": "ECH HUNN NACH NI",
+  "rewardShop_reorderPlayers": "Spiller ëmuerdnen",
+  "rewardShop_statistics": "Spillstatistiken",
+  "rewardShop_bottleGame": "Fläschedréien",
+  "rewardShop_playTime": "Spillzäit",
+  "rewardShop_features": "Funktiounen",
+  "gameStats_progress": "Spillfortschrëtt",
+  "gameStats_activity": "Wéi vill hunn ech gespillt?",
+  "gameStats_time": "Zäit",
+  "gameStats_totalTime": "Gesamtzäit",
+  "gameStats_prompts": "Aufgaben a Froen",
+  "gameStats_gamesAndSpins": "Spiller a Dréinungen",
+  "gameStats_boardSpaces": "Spillfelder",
+  "gameStats_group": "Mäi Grupp",
+  "gameStats_groupSize": "Gréisst vum Grupp",
+  "gameStats_groupPlayers": "Mat wiem spills du?",
+  "gameStats_averagePlayers": "Duerchschnëttlech Unzuel u Spiller",
+  "gameStats_noData": "Nach keng Daten",
+  "gameStats_versusDraws": "Gläichstänn am Versus",
+  "gameStats_versusMatches": "Spiller pro Versus-Modus",
+  "gameStats_trackingNotice": "Nei Zieler ginn eréischt vun dësem Update un erfaasst.",
+  "gameStats_spins": "Dréinungen",
+  "rouletteModeForFun": "Fir de Spaass"
+}

@@ -1,0 +1,589 @@
+{
+  "@@locale": "mnw",
+  "achievementDescription_christmas_list_switch": "ပ္ဍဲအခိၚ်ခရေတ်သမာတ် ပြံၚ်ညးဝေၚ်မွဲတၠ အကြာစရၚ်ကောန်ၚာ်ခိုဟ် ကေုာံကောန်ၚာ်ပရေံ Santa။",
+  "achievementDescription_countdown_100": "ဂၠာဲဆဵု တၚ်သၟာန်ရာဒၞာဲ ၁၀၀။",
+  "achievementDescription_countdown_300": "ဂၠာဲဆဵု တၚ်သၟာန်ရာဒၞာဲ ၃၀၀။",
+  "achievementDescription_countdown_all": "ဂၠာဲဆဵု တၚ်သၟာန်ရာဒၞာဲအိုတ်သီု။",
+  "achievementDescription_daredevil_100": "ဂၠာဲဆဵု ကမၠောန်မၜေတ် ၁၀၀။",
+  "achievementDescription_daredevil_all": "ဂၠာဲဆဵု ကမၠောန်မၜေတ်အိုတ်သီု။",
+  "achievementDescription_easter_eggs": "ဂၠာဲဆဵု ခၟာဲသ္ၚိတ် Easter ၇ မ အိုတ်သီု။",
+  "achievementDescription_filthy_rich": "ဒှ်သၞောဝ် ၁,၀၀၀ မ နွံပ္ဍဲလၟိဟ်သမှတ်မွဲအခိၚ်။",
+  "achievementDescription_generic_321_played": "ဝေၚ် 3, 2, 1...! ညိ။",
+  "achievementDescription_generic_all_played": "စမ်ဝေၚ် ဗီုပေါဲဝေၚ်အိုတ်သီုညိ။",
+  "achievementDescription_generic_impostor_played": "ဝေၚ်ပေါဲညးလီမွဲဝါ။",
+  "achievementDescription_generic_most_likely_played": "ဝေၚ်ပေါဲ ညးလဵုဒှ်မာန်ဂၠိုၚ်အိုတ်။",
+  "achievementDescription_generic_never_played": "ဝေၚ်ပေါဲ အဲဟွံကေၚ်... ညိ။",
+  "achievementDescription_generic_teams_played": "ဝေၚ်ကမၠောန်မၜေတ်ဂကောံ။",
+  "achievementDescription_generic_terrible_played": "ဝေၚ်ပေါဲသ္ဂုတ်သွာတ်မပရေံ။",
+  "achievementDescription_generic_truth_dare_played": "ဝေၚ်ပေါဲ ဂလာန်ဍာံ ဟွံသေၚ်မ္ဂး ကမၠောန်မၜေတ်။",
+  "achievementDescription_generic_versus_played": "ဝေၚ်ပေါဲပြိုၚ်ၜါတၠမွဲဝါ။",
+  "achievementDescription_halloween_jokers": "ပ္တိတ်ထ္ၜးကာတ်ဂျိုကာ Halloween ၄ မ နူထုပ်ကာတ်ၜါထုပ်။",
+  "achievementDescription_horse_race_four_suits": "အံၚ်ဇၞးနကဵုကာတ် ၄ ဂကူ ဇၟာပ်ဂကူ။",
+  "achievementDescription_horse_race_played": "စပေါဲပြိုၚ်ချေံ။",
+  "achievementDescription_impostor_100": "ပ္ဍဲပေါဲညးလီ ဂၠာဲဆဵုဂလာန်ညးဝေၚ်ဓမ္မတာ ၁၀၀ မဟွံတုပ်ညးသ္ကံ။",
+  "achievementDescription_impostor_all": "ပ္ဍဲပေါဲညးလီ ဂၠာဲဆဵုဂလာန်ညးဝေၚ်ဓမ္မတာအိုတ်သီု။",
+  "achievementDescription_impostor_role_master": "ပ္ဍဲပေါဲညးလီ အံၚ်ဇၞးနကဵုညးဝေၚ်မွဲတၠဟေၚ် ဒှ်ညးဓမ္မတာ၊ ညးလီ ကေုာံညးစိုပ်လုပ်သ္ၚိတ်။",
+  "achievementDescription_minigame_explorer": "ဝေၚ်ပေါဲဝေၚ်ဍောတ်တ် အပ္ဍဲဒၞာဲထ္ၜး အိုတ်သီု။",
+  "achievementDescription_most_likely_legend": "ဂၠာဲဆဵုတၚ်သၟာန်အိုတ်သီု နူပေါဲ ညးလဵုဒှ်မာန်ဂၠိုၚ်အိုတ်။",
+  "achievementDescription_never_100": "ဂၠာဲဆဵုဂလာန် ၁၀၀ နူပေါဲ အဲဟွံကေၚ်...",
+  "achievementDescription_never_300": "ဂၠာဲဆဵုဂလာန် ၃၀၀ နူပေါဲ အဲဟွံကေၚ်...",
+  "achievementDescription_never_500": "ဂၠာဲဆဵုဂလာန် ၅၀၀ နူပေါဲ အဲဟွံကေၚ်...",
+  "achievementDescription_never_all": "ဂၠာဲဆဵုဂလာန်အိုတ်သီု နူပေါဲ အဲဟွံကေၚ်...",
+  "achievementDescription_roulette_master_of_gambling": "စွံသြန်ပ္ဍဲသုည တုဲအံၚ်ဇၞး ပ္ဍဲရူလေတ်။",
+  "achievementDescription_roulette_place_your_bets": "ဝေၚ်ရူလေတ်မွဲဝါ။",
+  "achievementDescription_team_challenge_champion": "ဂၠာဲဆဵု ကမၠောန်မၜေတ်ဂကောံအိုတ်သီု။",
+  "achievementDescription_terrible_decisions_expert": "ဂၠာဲဆဵု သ္ဂုတ်သွာတ်မပရေံအိုတ်သီု။",
+  "achievementDescription_truth_seeker": "ဂၠာဲဆဵု သၟာန်ဂလာန်ဍာံအိုတ်သီု။",
+  "achievementDescription_wombo_combo_champion": "ဝေၚ် Wombo Combo စဵုကဵုတုဲ။",
+  "achievementDescription_wombo_combo_geek": "ဂၠာဲဆဵု သၟာန်ပညာအိုတ်သီု။",
+  "achievementEasterEgg": "ခၟာဲ Easter မသ္ၚိတ်လဝ်",
+  "achievementsCount": "နူ {total} မ ဂွံဖအိုတ် {completed} မ",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "achievementsLoadError": "ပ္တိုန်တၚ်မဂွံလဝ် ဟွံမာန်။",
+  "achievementsLocked": "ကၟာတ်လဝ်",
+  "achievementsPlayUnavailable": "Google Play Games သုၚ်စောဲဟွံဂွံ။ ဗဵုတၚ်အံၚ်ဇၞးဗှေ်ပ္ဍဲဏံဂွံ။",
+  "achievementsRefreshProgress": "ပ္တိုန်တၚ်မဂွံလဝ်တၟိ",
+  "achievementsTitle": "တၚ်အံၚ်ဇၞးဂမၠိုၚ်",
+  "achievementsUnlocked": "ပံက်တုဲယျ",
+  "achievementTitle_christmas_list_switch": "ခရေတ်သမာတ် - ခိုဟ် ဟွံသေၚ်မ္ဂး ပရေံ?",
+  "achievementTitle_countdown_100": "3, 2, 1...! - ညးဝေၚ်တၟိ",
+  "achievementTitle_countdown_300": "3, 2, 1...! - တၠပညာ",
+  "achievementTitle_countdown_all": "3, 2, 1...! - ယၟုဒယှ်",
+  "achievementTitle_daredevil_100": "ဂလာန်ဍာံ ဟွံသေၚ်မ္ဂး ကမၠောန်မၜေတ် - ညးဂံၚ်",
+  "achievementTitle_daredevil_all": "ဂလာန်ဍာံ ဟွံသေၚ်မ္ဂး ကမၠောန်မၜေတ် - ညးဂံၚ် II",
+  "achievementTitle_easter_eggs": "Easter - ညးဂၠာဲခၟာဲ",
+  "achievementTitle_filthy_rich": "တၠသြန်သထး",
+  "achievementTitle_generic_321_played": "3, 2, 1...! - စရာဒၞာဲ",
+  "achievementTitle_generic_all_played": "ညးစမ်ဝေၚ်ပေါဲနာနာသာ်",
+  "achievementTitle_generic_impostor_played": "ညးလီ - သံသယ",
+  "achievementTitle_generic_most_likely_played": "ညးလဵုဒှ်မာန်ဂၠိုၚ်အိုတ် - ရုဲစှ်ကၠာအိုတ်",
+  "achievementTitle_generic_never_played": "အဲဟွံကေၚ်... - အလန်ပထမ",
+  "achievementTitle_generic_teams_played": "ကမၠောန်မၜေတ်ဂကောံ - ညးဝေၚ်ဂကောံ",
+  "achievementTitle_generic_terrible_played": "သ္ဂုတ်သွာတ်မပရေံ - တၚ်ရုဲစှ်ဝါတ်",
+  "achievementTitle_generic_truth_dare_played": "ဂလာန်ဍာံ ဟွံသေၚ်မ္ဂး ကမၠောန်မၜေတ် - စိုပ်အလန်ဗှေ်",
+  "achievementTitle_generic_versus_played": "ပေါဲပြိုၚ်ၜါတၠ - ပေါဲပြိုၚ်ပထမ",
+  "achievementTitle_halloween_jokers": "ဂျိုကာ ၄ မ နူတ္ၚဲအိုတ်ဂၠးကဝ်",
+  "achievementTitle_horse_race_four_suits": "ပေါဲပြိုၚ်ချေံ - ကာတ် ၄ ဂကူ",
+  "achievementTitle_horse_race_played": "ပေါဲပြိုၚ်ချေံ - ဒၞာဲမစ",
+  "achievementTitle_impostor_100": "ညးလီ - တၠပညာပရေၚ်လီဠာန်",
+  "achievementTitle_impostor_all": "ညးလီ - ယၟုဒယှ်",
+  "achievementTitle_impostor_role_master": "တၠပညာဇၟာပ်တာလျိုၚ်",
+  "achievementTitle_minigame_explorer": "ညးစမ်ဝေၚ်ပေါဲဍောတ်တ်",
+  "achievementTitle_most_likely_legend": "ညးလဵုဒှ်မာန်ဂၠိုၚ်အိုတ် - ယၟုဒယှ်",
+  "achievementTitle_never_100": "အဲဟွံကေၚ်... - ညးဝေၚ်တၟိ",
+  "achievementTitle_never_300": "အဲဟွံကေၚ်... - ညးဝေၚ်လၟိုန်",
+  "achievementTitle_never_500": "အဲဟွံကေၚ်... - တၠပညာ",
+  "achievementTitle_never_all": "အဲဟွံကေၚ်... - ယၟုဒယှ်",
+  "achievementTitle_roulette_master_of_gambling": "ရူလေတ် - တၠပညာဝေၚ်လှေက်",
+  "achievementTitle_roulette_place_your_bets": "ရူလေတ် - စွံသြန်ညိ",
+  "achievementTitle_team_challenge_champion": "ဇၞးကမၠောန်မၜေတ်ဂကောံ",
+  "achievementTitle_terrible_decisions_expert": "တၠပညာသ္ဂုတ်သွာတ်မပရေံ",
+  "achievementTitle_truth_seeker": "ဂလာန်ဍာံ ဟွံသေၚ်မ္ဂး ကမၠောန်မၜေတ် - ညးဂၠာဲဍာံ",
+  "achievementTitle_wombo_combo_champion": "ညးအံၚ်ဇၞး Wombo Combo",
+  "achievementTitle_wombo_combo_geek": "တၠပညာ Wombo Combo",
+  "add": "စုတ်",
+  "addNamesHint": "စုတ်ယၟု",
+  "addNamesUnlockModes": "စုတ်ညးဝေၚ်တံ သွက်ဂွံပံက်ဗီုပေါဲဝေၚ်၊ ကမၠောန်မၜေတ် ကေုာံသၟာန်မဂၠိုၚ်တိုန်",
+  "adultWarning": "အပ္ဍဲအက်ပ်ဏံ နွံပရေၚ်ညးဇၞော် ကေုာံပရေၚ်အရက်။ သွက်မၞိဟ်မကြပ်အသက်ရဟေၚ်။",
+  "appearanceApply": "သုၚ်စောဲ",
+  "appearanceBlue": "သာ်သ္ၚေက်",
+  "appearanceButton": "ဒၞာဲတဵု {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "appearanceDarkMode": "မုက်ပၞာန်သာ်လမ္စံက်",
+  "appearanceEventInterface": "မုက်ပၞာန်ပေါဲသဘၚ်",
+  "appearanceGreen": "သာ်ပ္ကဴ",
+  "appearanceInvalidColor": "သာ်ဗု ကေုာံသာ်လမ္စံက် ရုဲစှ်ဟွံဂွံ။",
+  "appearanceLightColor": "သာ်မုက်ပၞာန်ပၟတ်",
+  "appearanceNormalOnly": "သုၚ်စောဲသွက်မုက်ပၞာန်ဓမ္မတာဟေၚ်။ ပေါဲသဘၚ်တံ စွံသာ်ဇကု။",
+  "appearanceRed": "သာ်ဍာဲ",
+  "appearanceTitle": "ဗီုပြၚ်",
+  "appStartupFailed": "စ Wombo Combo ဟွံမာန်။\n{error}",
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "back": "ကလေၚ်",
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "betOnWinningHorse": "စွံသြန်ပ္ဍဲချေံ မဗှေ်ချပ်အံၚ်ဇၞး။",
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "blueTeam": "ဂကောံသာ်သ္ၚေက်",
+  "bugReportAdditionalInfoHint": "ပရေၚ်လဵုက္တဵုဒှ်? ဗှေ်မၚ်စၟဳစပရေၚ်လဵု?",
+  "bugReportAdditionalInfoLabel": "လညာတ်ပရူပရာပၠန်",
+  "bugReportCategoryFunctionality": "ပရေၚ်သုၚ်စောဲ",
+  "bugReportCategoryOther": "တၞဟ်",
+  "bugReportCategoryTranslation": "ပရေၚ်သၠာဲဘာသာ",
+  "bugReportDiagnosticsNote": "ပရူပရာနကဵုနဲကဲ နူမုက်ပၞာန်လၟုဟ် စုတ်ကဵုအလဵုအလဵု။ ယၟုညးဝေၚ်တံ ဟွံစုတ်။",
+  "bugReportSend": "ပလံၚ်လိက်တၚ်လလောၚ်",
+  "bugReportSendFailed": "ပလံၚ်လိက်တၚ်လလောၚ် ဟွံမာန်",
+  "bugReportSendFailedCopied": "ပလံၚ်ဟွံမာန်။ ကၠောန်ဗီုတုပ်လိက်တၚ်လလောၚ် စုတ်ပ္ဍဲဒၞာဲကၠောန်ဗီုတုပ်တုဲယျ။",
+  "bugReportSending": "ပလံၚ်မံၚ်…",
+  "bugReportSent": "ပလံၚ်လိက်တၚ်လလောၚ်ဂွံတုဲယျ",
+  "bugReportTitle": "လလောၚ်တၚ်ဗၠေတ်",
+  "bugReportTypeLabel": "ဂကူတၚ်ဗၠေတ်",
+  "cellChallengeTitle": "ကမၠောန်မၜေတ်",
+  "cellGeekQuestionTitle": "သၟာန်ပညာ",
+  "cellLabel": "ဒၞာဲ:",
+  "cellNumber": "ဒၞာဲ {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "တၚ်ပြံၚ်သၠာဲဂမၠိုၚ် စွံကဵုအလဵုအလဵု",
+  "choose": "ရုဲစှ်:",
+  "christmasGoodTeam": "ကောန်ၚာ်ခိုဟ်",
+  "christmasNaughtyTeam": "ကောန်ၚာ်ပရေံ",
+  "congratulations": "မိပ်စိုတ်ကွေံရ!",
+  "continueButton": "ဆက်အာ",
+  "currentPlayers": "ညးဝေၚ်လၟုဟ် ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dareUpper": "ကမၠောန်မၜေတ်",
+  "deck": "ထုပ်ကာတ်",
+  "deckCards": "{count, plural, =0{ကာတ် ၀ မ} =1{ကာတ် ၁ မ} other{ကာတ် {count} မ}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "discards": "ကာတ်မကၠဟ်လဝ်",
+  "drawCard": "ကေတ်ကာတ်",
+  "duplicateName": "ယၟုဏံနွံတုဲတုဲယျ",
+  "empty": "သၟး",
+  "enterName": "စုတ်ယၟုညိ",
+  "everyoneWins": "ညးအိုတ်သီု အံၚ်ဇၞး!",
+  "firstPlayer": "ညးဝေၚ်ကၠာအိုတ်",
+  "fortuneWheel": "ကွဳမဒှ်လာပ်",
+  "game321Drink": "3, 2, 1...!",
+  "gameBoardNotConfigured": "တၚ်ဗၠေတ် - ကၠောန်ပလေဝ်ဒၞာဲပေါဲဝေၚ်ဟွံတုဲ",
+  "gameDrinkRoulette": "ရူလေတ်",
+  "gameHorseRace": "ပေါဲပြိုၚ်ချေံ",
+  "gameImpostor": "ညးလီ",
+  "gameMostLikely": "ညးလဵုဒှ်မာန်ဂၠိုၚ်အိုတ်?",
+  "gameTerribleDecisions": "သ္ဂုတ်သွာတ်မပရေံ",
+  "gameTruthDare": "ဂလာန်ဍာံ ဟွံသေၚ်မ္ဂး ကမၠောန်မၜေတ်",
+  "gameWomboCombo": "Wombo Combo",
+  "gameYoNunca": "အဲဟွံကေၚ်...",
+  "homeWidgetFirstLaunch": "ပံက်အက်ပ်မွဲဝါ သွက်ဂွံပံက်ဝိဂျေတ်",
+  "horseRaceProgressA11y": "{suit}: အလန် {position} နူ {total}",
+  "@horseRaceProgressA11y": {
+    "placeholders": {
+      "suit": {
+        "type": "String"
+      },
+      "position": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextAllImpostorsFound": "ဆဵုညာတ်ညးလီအိုတ်သီုတုဲယျ!",
+  "impostorTextAtLeastThree": "ဒးနွံညးဝေၚ် ၃ တၠ အောန်အိုတ်။",
+  "impostorTextBeginDiscussion": "စပ္ညဳပ္ညပ်",
+  "impostorTextChooseElimination": "ရုဲစှ်ညးမဒးပ္တိတ်နူပေါဲဝေၚ်။ ကဵုမာဲကုဇကုဟွံဂွံ။",
+  "impostorTextConfirmVote": "စၟတ်သမ္တီမာဲ",
+  "impostorTextDescribeWords": "သောၚ်ကလးအဓိပ္ပါယ်ဂလာန် ဟွံဟီုဂလာန်ဂှ်တိုက်ရိုက်။ ဂၠာဲညာတ်ညးမလီမံၚ်။",
+  "impostorTextEliminatedPlayer": "ညးဝေၚ်မတိတ်နူပေါဲဝေၚ်",
+  "impostorTextEveryonesRoles": "တာလျိုၚ်ညးအိုတ်သီု",
+  "impostorTextFinishRevealRoles": "ပေါဲဝေၚ်တုဲ ပ္တိတ်ထ္ၜးတာလျိုၚ်",
+  "impostorTextFirstToSpeak": "ညးဟီုကၠာအိုတ်",
+  "impostorTextGameOver": "ပေါဲဝေၚ်တုဲ",
+  "impostorTextHideCard": "သ္ၚိတ်ကာတ်",
+  "impostorTextImpostor": "ညးလီ",
+  "impostorTextImpostorCard": "ဗှေ်ဒှ်ညးလီရ။ ညးမွဲလေဝ် လ္ပကဵုတီ!",
+  "@impostorTextImpostorCard": {
+    "description": "Social deduction / bluffing game: the impostor must avoid being recognized by other players. 'Blend in' means act inconspicuously, not physically mix substances."
+  },
+  "impostorTextImpostorCounter": "ညးလီတံ (ဂလာန်ဟွံမွဲ)",
+  "impostorTextImpostorsWin": "လၟိဟ်ညးလီတံ တုပ်ညံၚ်လၟိဟ်ညးဝေၚ်မသှ်ေ ဟွံသေၚ်မ္ဂး ဂၠိုၚ်နူဂှ်။",
+  "impostorTextKeyWords": "ဂလာန်တမ်",
+  "impostorTextKeyWordsInfo": "ညးဝေၚ်ဓမ္မတာ ၂ တၠမ္ဂး စုတ်ဂလာန်တမ်မွဲမဟေၚ် (ဂၠိုၚ်အိုတ် ၃ မ)။ ကဵုဂလာန်အိုတ်သီု: ညးဝေၚ်ဇၟာပ်တၠ ဂွံကာတ်မွဲမဟေၚ်။",
+  "impostorTextManualVotingInfo": "သ္ဂုတ်သွာတ်ဗီုကဵုမာဲ အလဵုဇကုတံညိ။ အက်ပ်ဏံ ဟွံကေတ်မာဲတံဂှ်။",
+  "impostorTextMultipleRounds": "ကဵုမာဲဗွဲမဂၠိုၚ်အလန်",
+  "impostorTextMultipleRoundsInfo": "ကၠောန်ကလေၚ် စဵုကဵုဆဵုညးလီအိုတ်သီု ဟွံသေၚ်မ္ဂး စဵုကဵုလၟိဟ်ညးလီတုပ်ကဵုညးဝေၚ်မသှ်ေ။",
+  "impostorTextNewGame": "ပေါဲဝေၚ်တၟိ",
+  "impostorTextNextPlayer": "ညးဝေၚ်ဂတ",
+  "impostorTextNextRound": "အလန်ဂတ",
+  "impostorTextPassTo": "ကဵု",
+  "impostorTextPassVoter": "ကဵုမာဲညးဂှ် ကေတ်ဖုၚ်ညိ။ ညးတၞဟ်မွဲလေဝ် လ္ပညာတ်တၚ်ရုဲစှ်ဂှ်။",
+  "impostorTextPlayerCount": "ညးဝေၚ် {count} တၠ",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRegular": "ဓမ္မတာ",
+  "impostorTextRevealCard": "ပ္တိတ်ထ္ၜးကာတ်",
+  "impostorTextRoleLimits": "ညးလီတံ ဒးအောန်နူကဝက်ညးဝေၚ်အိုတ်သီု။ လၟိဟ်ညးလီကဵုညးစိုပ်လုပ်သ္ၚိတ် ပံၚ်ဖအိုတ် ဟွံလောန်နူကဝက်။",
+  "impostorTextRoleValue": "တာလျိုၚ်: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextRoundNumber": "အလန် {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextSecretCard": "ကာတ်သ္ၚိတ်ဗှေ်",
+  "impostorTextSecretVoting": "ကဵုမာဲသ္ၚိတ်",
+  "impostorTextSecretVotingInfo": "ညးဝေၚ်ဇၟာပ်တၠ ကဵုမာဲသ္ၚိတ်။",
+  "impostorTextSeeFinalResult": "ဗဵုတၚ်ပ္တိတ်နိဂီု",
+  "impostorTextSetUpGame": "ကၠောန်ပလေဝ်ပေါဲဝေၚ်",
+  "impostorTextShowCandidates": "ထ္ၜးညးမရုဲစှ်ဂွံတံ",
+  "impostorTextStartError": "စပေါဲဝေၚ်ဟွံမာန်။ ဗဵုတၚ်ပလေဝ်လဝ်။",
+  "impostorTextStartGame": "စပေါဲဝေၚ်",
+  "impostorTextStartSecretVoting": "စကဵုမာဲသ္ၚိတ်",
+  "impostorTextTimeToGiveClues": "အခိၚ်ကဵုဂလာန်မထ္ၜးနဲကဲ!",
+  "impostorTextUndercover": "ညးစိုပ်လုပ်သ္ၚိတ်",
+  "impostorTextUndercoverCounter": "ညးစိုပ်လုပ်သ္ၚိတ် (ဂလာန်တုပ်ဗီု)",
+  "impostorTextUndercoverInfo": "ညးစိုပ်လုပ်သ္ၚိတ် ညာတ်ဂလာန်မတၞဟ်ခြာတုဲ ဟွံတီတာလျိုၚ်ဇကု။",
+  "impostorTextVoteAgain": "ကဵုမာဲကလေၚ်",
+  "impostorTextVotesCount": "မာဲ {count}",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingComplete": "ကဵုမာဲတုဲယျ။",
+  "impostorTextVotingResults": "တၚ်ပ္တိတ်မာဲ",
+  "impostorTextVotingTie": "တုပ်ညးသ္ကံ - ညးမွဲလေဝ်ဟွံဒးတိတ်။",
+  "lastPlayer": "ညးဝေၚ်လက္ကရဴအိုတ်",
+  "managePlayers": "ပြုပြေၚ်ညးဝေၚ်တံ",
+  "managePlayersButton": "ပြုပြေၚ်ညးဝေၚ်တံ",
+  "manageTeam": "ပြုပြေၚ်ဂကောံ",
+  "mostLikelyUpper": "ညးလဵုဒှ်မာန်ဂၠိုၚ်အိုတ်?",
+  "myBets": "သြန်မအဲစွံလဝ်:",
+  "nameTooLong": "ယၟု လၟိဟ်အက္ခရာဟွံထေက်ကဵုလောန် ၁၅",
+  "next": "ဂတ",
+  "nextChallenge": "ကမၠောန်မၜေတ်ဂတ",
+  "nextPlayer": "ညးဝေၚ်ဂတ",
+  "noBetsYet": "သြန်မစွံလဝ် ဟွံမွဲဏီ",
+  "noChanges": "ပြံၚ်သၠာဲဟွံမွဲ",
+  "placeYourBets": "စွံသြန်ညိ!",
+  "playAgain": "ဝေၚ်ကလေၚ်",
+  "playerNameHint": "ယၟုညးဝေၚ်",
+  "playersLabel": "ညးဝေၚ်တံ:",
+  "playersReady": "{count, plural, =1{ညးဝေၚ် ၁ တၠ ပလေဝ်ပလေတ်တုဲ} other{ညးဝေၚ် {count} တၠ ပလေဝ်ပလေတ်တုဲ}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playerWon": "{player} အံၚ်ဇၞးပေါဲဝေၚ်တုဲယျ",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "preferenceTitle": "ဗှေ်ရုဲစှ်အရာလဵု?",
+  "previous": "တုဲကၠုၚ်တေံ",
+  "privacyOptionsTooltip": "တၚ်ရုဲစှ်ပရေၚ်သ္ၚိတ်ဇကု",
+  "raceAboutToStart": "ပေါဲပြိုၚ် သ္ဂောံစရ!",
+  "redTeam": "ဂကောံသာ်ဍာဲ",
+  "rewardShop_balance": "လၟိဟ်သမှတ်မသှ်ေ",
+  "rewardShop_billiards": "မဗိလ်လာ",
+  "rewardShop_bowling": "တိုၚ်ပေါဲ Bowling",
+  "rewardShop_bunny": "ခၞဴ Easter",
+  "rewardShop_buy": "ရာန်",
+  "rewardShop_can": "ကောပ်ဍာ်ဂကူဆိုဒါ",
+  "rewardShop_controller": "မကၠုၚ်ကွဳမဒၞါဲပေါဲဝေၚ်",
+  "rewardShop_dart": "လွဟ်တၞးဍောတ်",
+  "rewardShop_disco": "မဓာတ်ပၟတ်ဒဳသကို",
+  "rewardShop_fortuneWheel": "ကွဳမဒှ်လာပ်",
+  "rewardShop_gift": "Santa Claus",
+  "rewardShop_glass": "ဂလာသ်သၟး",
+  "rewardShop_heel": "ဂၠိက်ဇိုၚ်သၠုၚ်",
+  "rewardShop_horse": "ချေံ",
+  "rewardShop_ice": "တကဲဍာ်ဂံက်",
+  "rewardShop_images": "ဗီုညးဝေၚ်",
+  "rewardShop_impostor": "ညးလီ",
+  "rewardShop_joker": "ဂျိုကာ",
+  "rewardShop_linkedPlayers": "ဆက်စပ်ညးဝေၚ်တံ",
+  "rewardShop_manualIcons": "ရုဲစှ်ဗီုညးဝေၚ်တံ",
+  "rewardShop_nextRefresh": "ပြံၚ်တၟိ ကြဴနူ {time}",
+  "rewardShop_phone": "ဖုၚ်",
+  "rewardShop_pumpkin": "သတ်ကၟာ",
+  "rewardShop_soda": "ခမဳဍာ်ဆိုဒါ",
+  "rewardShop_title": "ဆေၚ်ကပေါတ်လာပ်",
+  "rouletteBlack": "သာ်လမ္စံက်",
+  "rouletteBlackUpper": "သာ်လမ္စံက်",
+  "rouletteColorResult": "သာ်: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "rouletteColumnOne": "ဒၞာဲသ္ပတိုၚ် ၁",
+  "rouletteColumnThree": "ဒၞာဲသ္ပတိုၚ် ၃",
+  "rouletteColumnTwo": "ဒၞာဲသ္ပတိုၚ် ၂",
+  "rouletteEven": "လၟိဟ်သၟဟ်",
+  "rouletteEvenUpper": "လၟိဟ်သၟဟ်",
+  "rouletteFirstDozen": "၁–၁၂",
+  "rouletteGreen": "သာ်ပ္ကဴ",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteOdd": "လၟိဟ်ဟွံသၟဟ်",
+  "rouletteOddUpper": "လၟိဟ်ဟွံသၟဟ်",
+  "roulettePayoutTwoToOne": "၂ ကဵု ၁",
+  "rouletteRed": "သာ်ဍာဲ",
+  "rouletteRedUpper": "သာ်ဍာဲ",
+  "rouletteResult": "တၚ်ပ္တိတ်ရူလေတ်",
+  "rouletteSecondDozen": "၁၃–၂၄",
+  "rouletteThirdDozen": "၂၅–၃၆",
+  "secondsRemaining": "စက္ကန်မသှ်ေ",
+  "skipTimer": "လောန်ကၠောံရာအခိၚ်",
+  "spinRoulette": "ပ္ဂၚ်ရူလေတ်",
+  "startRace": "စပေါဲပြိုၚ်",
+  "startTimer": "စရာအခိၚ်",
+  "suitBastos": "တၞုၚ်",
+  "suitCopas": "ဂလာသ်",
+  "suitEspadas": "ဒၞာ်",
+  "suitOros": "သြန်မ",
+  "supportLicenses": "ပရူ Wombo Combo",
+  "supportOnlineProjects": "ဗှေ်ရီုဗၚ်ဂွံ သွက်ကမၠောန်အဲတံ မံၚ်လ္တူအေန်တာနေတ်!",
+  "supportOpenLinkFailed": "ပံက်လေန်ဟွံမာန်။",
+  "supportOtherProjects": "ကမၠောန်တၞဟ်",
+  "supportProjectTooltip": "ရီုဗၚ်ကမၠောန်",
+  "tapAnywhereToContinue": "ထိဒၞာဲလဵုလေဝ် သွက်ဆက်အာ",
+  "tapDiceToRoll": "ထိမမာဲ\nသွက်ဂွံဗလး",
+  "tapToSkip": "ထိသွက်ဂွံလောန်ကၠောံ",
+  "teams": "ဂကောံတံ",
+  "thanksForPlaying": "တၚ်ဂုန်ရ မဝေၚ် Wombo Combo!",
+  "timeUp": "အခိၚ်အိုတ်!",
+  "truthTitle": "ဂလာန်ဍာံ",
+  "truthUpper": "ဂလာန်ဍာံ",
+  "turnOf": "အလန်:",
+  "versusTextArmWrestle": "ပေါဲပြိုၚ်ဇၞးတဲ",
+  "versusTextArmWrestleInfo": "စွံက္ဍိုပ်တဲၜါတၠ လ္တူခုၚ်မကြံၚ်မ္ၚိုဟ်၊ ရပ်တဲညးသ္ကံတုဲ ဂစာန်ကဵုတဲညးမွဲလ္ပာ်ဂှ်စှ်ေ။ ယဝ်ဂိမ္ဂး ဒေါံလွာဲဂှ်။",
+  "versusTextBetPrompt": "ဗှေ်ချပ်ညးလဵုအံၚ်ဇၞး? စွံသြန်ညိ!",
+  "versusTextBlackjack": "ဗၠက်ဂျက်",
+  "versusTextBlackjackHit": "ကေတ်ကာတ်",
+  "versusTextBlackjackInfo": "ညးဝေၚ်ဇၟာပ်တၠ ဂွံကာတ် ၂ မ။ ကေတ်ကာတ်ပၠန် ဟွံသေၚ်မ္ဂး ဒေါံ။ ညးမနွံလၟိဟ်ပံၚ် ၂၁ ဟွံသေၚ်မ္ဂး အောန်နူ ၂၁ သၠုၚ်အိုတ် အံၚ်ဇၞး။",
+  "minigamesTitle": "ပေါဲဝေၚ်ဍောတ်တ်",
+  "versusTextConnectFour": "စွံအရာ ၄ မ ပ္ဍဲပၟတ်မွဲ",
+  "versusTextConnectFourInfo": "စွံအရာမွဲပ္ဍဲတိုၚ်။ ယဝ်စွံဂွံ ၄ မ ပ္ဍဲပၟတ်တိုက်ရိုက် သၠုၚ်သဝ် ဟွံသေၚ်မ္ဂး ဒေါၚ်မ္ဂး အံၚ်ဇၞး။",
+  "versusTextSlidingTicTacToe": "ပေါဲ X-O မပြံၚ်ဒၞာဲ",
+  "versusTextSlidingTicTacToeInfo": "စွံအရာ ၃ မ ဇၟာပ်တၠတုဲ ပြံၚ်အာဂွံစဵုကဵု ၅ အလန်ဇၟာပ်တၠ။ ပြံၚ်အရာဇကုမွဲမ အာဒၞာဲသၟးလဵုလေဝ်ဂွံ။ တန်တဴ ၃ မ ပ္ဍဲပၟတ်မွဲမ္ဂး အံၚ်ဇၞး။ ယဝ်ဟွံမွဲမ္ဂး တုဲ ၈ အလန်ဇၟာပ်တၠ တုပ်ညးသ္ကံ။",
+  "versusTextSelectPiece": "ရုဲစှ်အရာမွဲ",
+  "versusTextSelectDestination": "ရုဲစှ်ဒၞာဲသၟးမွဲ",
+  "versusTextBrisca": "ဗြိသကာ",
+  "versusTextBriscaInfo": "ညးဝေၚ်ဇၟာပ်တၠ ဂွံကာတ် ၃ မ၊ ဝေၚ် ၃ အလန်။ ကာတ်ဇၞော်လ္ပာ်ကာတ်အဓိကဂှ်အံၚ်ဇၞး။ ယဝ်ဟွံမွဲမ္ဂး ကာတ်ဇၞော်နူဂကူကာတ်ကၠာအိုတ် အံၚ်ဇၞး။ ညးဇၞး စအလန်ဂတ။\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. ညးဇၞးအလန်ဂၠိုၚ်အိုတ် အံၚ်ဇၞး။",
+  "versusTextBriscaTrump": "ကာတ်အဓိက",
+  "versusTextBriscaShowHand": "ပ္တိတ်ထ္ၜးကာတ်အဲ",
+  "versusTextBriscaNextTrick": "အလန်ဂတ",
+  "versusTextSecretSum": "လၟိဟ်ပံၚ်သ္ၚိတ်",
+  "versusTextSecretSumInfo": "ညးဝေၚ်ဇၟာပ်တၠ ရုဲစှ်လၟိဟ်မွဲ နူ ၁ စဵုကဵု ၃ သ္ၚိတ်တ်တုဲ ချပ်လၟိဟ်ပံၚ်ၜါတၠ နူ ၂ စဵုကဵု ၆။ လၟိဟ်မကြပ်အိုတ် အံၚ်ဇၞး။ အကြာတုပ်မ္ဂး တုပ်ညးသ္ကံ။",
+  "versusTextSecretNumber": "လၟိဟ်သ္ၚိတ်",
+  "versusTextTotalGuess": "ချပ်စလၟိဟ်ပံၚ်",
+  "versusTextConfirmChoice": "စၟတ်သမ္တီ",
+  "versusTextBlackjackStand": "ဒေါံ",
+  "versusTextBoardMatch": "---- ကဵု ---- ပြိုၚ်ပ္ဍဲ ****",
+  "versusTextCard": "ကာတ်",
+  "versusTextCardMatch": "ကာတ်တုပ်ညးသ္ကံ",
+  "versusTextCardMatchCorrect": "ဍာံ! +1",
+  "versusTextCardMatchFalse": "ဗၠေတ်! -1",
+  "versusTextCardMatchInfo": "ဗဵုကာတ်ၜါမ ၂၀ စက္ကန်။ ယဝ်ကာတ်ၜါမလၟိဟ်တုပ်မ္ဂး ထိဒၞာဲဇကုကၠာနူညးမွဲလ္ပာ်။ ထိဍာံကၠာအိုတ်မ္ဂး ဂွံ ၁ စၟတ်၊ ယဝ်လၟိဟ်ဟွံတုပ် ထိမ္ဂး အောန် ၁ စၟတ်။ ညးဂွံစၟတ်ဂၠိုၚ်အိုတ် အံၚ်ဇၞး။",
+  "versusTextCardMatchRound": "ၜါမတုပ်",
+  "versusTextCardMatchTap": "တုပ်!",
+  "versusTextCardRank": "အဆံၚ်ကာတ်",
+  "versusTextCell": "ဒၞာဲ",
+  "versusTextClockPass": "ကဵုဖုၚ်",
+  "versusTextClockRunning": "အခိၚ်ဟွံထ္ၜး။ ဒေါံကဵုကြပ်ကဵု ၅ စက္ကန်ဂၠိုၚ်အိုတ်။",
+  "versusTextClockStart": "စရာအခိၚ်",
+  "versusTextClockStop": "ဒေါံ!",
+  "versusTextClockTarget": "တၚ်ရန်တၟံ: 5.000 s",
+  "versusTextClover": "တၞးပၞတ်",
+  "versusTextCoin": "သြန်မ",
+  "versusTextCrown": "မကုဋ်",
+  "versusTextDanceDuel": "ပေါဲပြိုၚ်ကှ်",
+  "versusTextDanceDuelInfo": "ညးၜါတၠ ကှ် ၂၀ စက္ကန် နကဵုဂွက် ဟွံသေၚ်မ္ဂး ရမျှာၚ်ဂကောံမရုဲစှ်။ ညးတၞဟ်တံ ရုဲစှ်ညးဇၞး။",
+  "versusTextDiamond": "ပၟတ်ထိုၚ်",
+  "versusTextDiceDuel": "ပေါဲပြိုၚ်မမာဲ",
+  "versusTextDiceDuelInfo": "ညးဝေၚ်ဇၟာပ်တၠ ဗလးမမာဲမွဲမ။ လၟိဟ်ဇၞော်အိုတ် အံၚ်ဇၞး။ လၟိဟ်တုပ်မ္ဂး တုပ်ညးသ္ကံ။",
+  "versusTextDiceRoll": "ဗလးမမာဲ",
+  "versusTextDraw": "တုပ်ညးသ္ကံ!",
+  "versusTextEmptyCell": "သၟး",
+  "versusTextFaceDown": "ဗက်မုက်စှ်ေ",
+  "versusTextFashionShow": "ပေါဲပြိုၚ်အာထ္ၜးဗီုယာတ်",
+  "versusTextFashionShowInfo": "အလန်အလန် အာထ္ၜးဗီုမတၞဟ်ခြာနူညးတံ။ ဇၟာပ်တၠ နွံအခိၚ်စဵုကဵု ၂၀ စက္ကန်။ ဂကောံရုဲစှ်ညးမအာထ္ၜးခိုဟ်အိုတ်။",
+  "versusTextFlexibilityDuel": "ပေါဲပြိုၚ်ဒးဒပ်",
+  "versusTextFlexibilityDuelInfo": "တန်တဴ နကဵုဂၞိၚ်ဇိုၚ်တိုက်ရိုက်တုဲ ဂစာန်ကဵုတဲထိကဵုထိပ်ဇိုၚ်။ ညးမစိုပ်ဂၠိုၚ်အိုတ် ဟွံကွေတ်ဂၞိၚ်ဇိုၚ် အံၚ်ဇၞး။ လ္ပပကီုပရာပ်ဇကု။",
+  "versusTextFloorRaceDuel": "ပေါဲပြိုၚ်အာလ္တူတိ",
+  "versusTextFloorRaceDuelInfo": "ပ္ဍဲဒၞာဲတိသၟး ဟွံဘဲ၊ တိက်ညးသ္ကံနကဵုဇိုၚ်ၜါတုပ် ကေုာံတဲလ္ပာ်ဇကု။ ဟွံတန်တဴ ပြိုၚ်စိုပ်ပၟတ်ဒၞာဲအိုတ်မပ္ညဳလဝ်ကြပ်ဂှ်။ ယဝ်ဟွံသာမ္ဂး ဒေါံ။",
+  "versusTextHeart": "ၝောံစိုတ်",
+  "versusTextHigher": "သၠုၚ်",
+  "versusTextHigherContinue": "ကာတ်ဂတ",
+  "versusTextHigherCorrect": "ဍာံ!",
+  "versusTextHigherLower": "သၠုၚ် ဟွံသေၚ်မ္ဂး သဝ်",
+  "versusTextHigherLowerInfo": "အလန်အလန်ကေတ်ဖုၚ်။ ညးဝေၚ်ဇၟာပ်တၠ ချပ်ကာတ်ဂတ သၠုၚ် ဟွံသေၚ်မ္ဂး သဝ် ၅ ဝါ။ ကာတ် ၁ သၠုၚ်အိုတ်။ ညးချပ်ဍာံဂၠိုၚ်အိုတ် အံၚ်ဇၞး။",
+  "versusTextHigherPass": "ကဵုဖုၚ်",
+  "versusTextHigherProgress": "တၚ်ချပ်စ",
+  "versusTextHigherReady": "ပ္တိတ်ထ္ၜးကာတ်အဲ",
+  "versusTextHigherWrong": "ဟွံဍာံ!",
+  "versusTextHighFive": "ပေါဲပြိုၚ်ထိတဲပြဟ်",
+  "versusTextHighFiveInfo": "ဗလးတဲညးသ္ကံ။ ညးဝေၚ်ဇၟာပ်တၠ နွံအခေါၚ် ၃ ဝါ သွက်ဂွံထိတဲညးမွဲလ္ပာ် ကၠာနူညးဂှ်ကေတ်တဲကလေၚ်။ ဇၟာပ်ဝါပြံၚ်တာလျိုၚ်ညးသ္ကံ။",
+  "versusTextJokeDuel": "ပေါဲပြိုၚ်ဂလာန်ရယာံ",
+  "versusTextJokeDuelInfo": "အလန်အလန် ဟီုဂလာန်ရယာံ ဟွံရယာံဇကု။ ညးရယာံကၠာအိုတ် ကျ။ ယဝ်ၜါတၠရယာံဟွံမွဲမ္ဂး ဂကောံရုဲစှ်ဂလာန်ရယာံဂၠိုၚ်အိုတ်။",
+  "versusTextLightFalseStart": "စကၠာအခိၚ်",
+  "versusTextLightFinished": "တုဲ",
+  "versusTextLightNoReaction": "ကလေၚ်ဂွံဟွံမွဲ",
+  "versusTextLightNow": "စ!",
+  "versusTextLightPress": "ထိ!",
+  "versusTextLightWait": "မၚ်",
+  "versusTextLower": "သဝ်",
+  "versusTextMatched": "တုပ်တုဲ",
+  "versusTextMemory": "သတိ",
+  "versusTextMemoryInfo": "ဂၠာဲအရာၜါမတုပ်။ ဆဵုမွဲစွံမ္ဂး ဂွံအလန်မွဲပၠန်။",
+  "versusTextObjectFlirtDuel": "ပေါဲပြိုၚ်ဟီုဂလာန်စရာဲကုကပေါတ်",
+  "versusTextObjectFlirtDuelInfo": "ညးဝေၚ်ဇၟာပ်တၠ ဟီုဂလာန်စရာဲ မရယာံ ကေုာံမတၞဟ်ခြာ ကုကပေါတ်ဟွံမွဲလမျီု ဥပမာ ပၟတ် ဟွံသေၚ်မ္ဂး ခ္ဍိုၚ်။ ဂကောံရုဲစှ်ညးဟီုမရယာံအိုတ်။",
+  "versusTextOddsEvens": "လၟိဟ်သၟဟ် ဟွံသေၚ်မ္ဂး ဟွံသၟဟ်",
+  "versusTextOddsEvensInfo": "ရုဲစှ်လၟိဟ်သၟဟ် ဟွံသေၚ်မ္ဂး ဟွံသၟဟ်တုဲ ဇၟာပ်တၠထ္ၜးတၞးတဲ ၀ စဵုကဵု ၅ မွဲလှ်ဓဝ်။ ပံၚ်လၟိဟ်တုဲ ဂၠာဲညးဇၞး။",
+  "versusTextParanormalStoryDuel": "ပရူမယှုက်",
+  "versusTextParanormalStoryDuelInfo": "ညးဝေၚ်ဇၟာပ်တၠ ဟီုပရူမယှုက် ဟွံသေၚ်မ္ဂး မက္တဵုဒှ်ပရူဟွံတုပ်ဓမ္မတာ၊ မဒှ်ဓဝိၚ်ဇၞော်အိုတ်။ ဂကောံရုဲစှ်ပရူမစိုပ်စိုတ်အိုတ်။",
+  "versusTextPerfectTimer": "ရာအခိၚ်တိက်က်",
+  "versusTextPerfectTimerInfo": "ညးဝေၚ်ဇၟာပ်တၠ ဒးဒေါံရာအခိၚ်မသ္ၚိတ်လဝ် သ္ၚိတ်တ် ကဵုကြပ်ကဵု 5.000 စက္ကန်ဂၠိုၚ်အိုတ်။ အလန်တုဲအလန် ကဵုဖုၚ်ညးသ္ကံ။ ညးကြပ်အိုတ် အံၚ်ဇၞး။",
+  "versusTextPoker": "ပိုကာ ကာတ် ၅ မ",
+  "versusTextPokerDraw": "စၟတ်သမ္တီကာတ်",
+  "versusTextPokerIntro": "ညးဝေၚ်ဇၟာပ်တၠ ဂွံကာတ် ၅ မ တုဲ ပြံၚ်ဂွံစဵုကဵု ၃ မ။ ဂကောံကာတ်ခိုဟ်အိုတ် အံၚ်ဇၞး။ အလန်တုဲအလန် ကဵုဖုၚ်ညးသ္ကံ။",
+  "versusTextPokerPass": "ကဵုဖုၚ်ကုညးဝေၚ်မထ္ၜးယၟုလဝ်။ ကာတ်ဂှ် ကဵုညးဂှ်ပ္တိတ်ထ္ၜးဟေၚ်။",
+  "versusTextPokerReveal": "ပ္တိတ်ထ္ၜးကာတ်အဲ",
+  "versusTextPokerSelection": "ရုဲစှ်ကာတ်စဵုကဵု ၃ မ သွက်ဂွံပြံၚ် ဟွံသေၚ်မ္ဂး စွံလဝ် ၅ မအိုတ်သီု။",
+  "versusTextPong": "Retro Pong",
+  "versusTextPongField": "Pong ဗီုသၠုၚ်။ ပြံၚ်တၞုၚ်လ္တူ ဟွံသေၚ်မ္ဂး သၟဝ် လ္ပာ်တဲ။",
+  "versusTextPongInfo": "ညးဝေၚ်ဇၟာပ်တၠ ပကၚ်ရၚ်တၞုၚ်ပ္ဍဲလ္ပာ်ဖုၚ်ဇကု။ ညးဂွံ ၃ စၟတ်ကၠာအိုတ် အံၚ်ဇၞး။",
+  "versusTextPrecision": "ဍာံစၟတ်",
+  "versusTextPrecisionAttempt": "အလန်ဂစာန်",
+  "versusTextPrecisionInfo": "ညးဝေၚ်ၜါတၠ ဒေါံသၟတ်မဂေတ်မံၚ်ဇကု ကဵုကြပ်ကဵုလဒေါဝ်ဂၠိုၚ်အိုတ်။ ဇၟာပ်တၠ နွံအလန်ဂစာန် ၃၊ အခိၚ် ၁၅ စက္ကန်ပံၚ်ဖအိုတ်။ ဇၟာပ်အလန်ဂွံစဵုကဵု ၁၀၀ စၟတ်။ ညးဂွံစၟတ်ပံၚ်ဂၠိုၚ်အိုတ် အံၚ်ဇၞး။",
+  "versusTextPrecisionLast": "အလန်ဂစာန်လက္ကရဴ",
+  "versusTextPrecisionPoints": "စၟတ်",
+  "versusTextPrecisionStop": "ဒေါံ!",
+  "versusTextPrecisionTarget": "ဒေါံသၟတ်မဂေတ်မံၚ် ပ္ဍဲလဒေါဝ်",
+  "versusTextPushUpDuel": "ပေါဲပြိုၚ်ပတန်ဇကုနကဵုတဲ",
+  "versusTextPushUpDuelInfo": "ညးၜါတၠ ပတန်ဇကုနကဵုတဲ လ္တူတိ ဂၠိုၚ်ဂၠိုၚ် ၂၀ စက္ကန်။ ရာလၟိဟ်မကၠောန်ဍာံတုဲဒှ်ရဟေၚ်။ ညးကၠောန်ဂၠိုၚ်အိုတ် အံၚ်ဇၞး။ ယဝ်ဂိမ္ဂး ဒေါံ။",
+  "versusTextRockPaper": "တၟအ်၊ ကၠာ၊ ကတ်",
+  "versusTextRockPaperInfo": "စဵုကဵုရာပိ ညးၜါတၠ ထ္ၜးတၟအ် ကၠာ ဟွံသေၚ်မ္ဂး ကတ်။ ဇၞး ၂ အလန် နူ ၃ အလန်မ္ဂး အံၚ်ဇၞး။",
+  "versusTextSpade": "ကာတ်စိၚ်",
+  "versusTextSquatDuel": "ပေါဲပြိုၚ်ဂဇအ်တန်တဴ",
+  "versusTextSquatDuelInfo": "ညးၜါတၠ ဂဇအ်တန်တဴ ဂၠိုၚ်ဂၠိုၚ် ၂၀ စက္ကန်။ ရာလၟိဟ်မကၠောန်ဍာံတုဲဒှ်ရဟေၚ်။ ညးကၠောန်ဂၠိုၚ်အိုတ် အံၚ်ဇၞး။ ယဝ်ဂိမ္ဂး ဒေါံ။",
+  "versusTextStaring": "ပေါဲပြိုၚ်ဗဵုမတ်",
+  "versusTextStaringInfo": "ဗဵုမတ်ညးသ္ကံ။ ညးကၟာတ်ပံက်မတ် ဟွံသေၚ်မ္ဂး ရယာံကၠာအိုတ် ကျ။",
+  "versusTextStart": "စ",
+  "versusTextTap": "ထိ!",
+  "versusTextTapRace": "ပေါဲပြိုၚ်ထိပြဟ်",
+  "versusTextTapRaceInfo": "ညးၜါတၠ ထိဒၞာဲဇကု ပြဟ်ဂၠိုၚ်ဂၠိုၚ် ၁၀ စက္ကန်။ ညးဂွံစၟတ်ဂၠိုၚ်အိုတ် အံၚ်ဇၞး။",
+  "versusTextThumbWar": "ပေါဲပြိုၚ်တၞးတဲဇၞော်",
+  "versusTextThumbWarInfo": "ရပ်တဲညးသ္ကံတုဲ ဂစာန်ကၟာတ်တၞးတဲဇၞော်ညးမွဲလ္ပာ် ၃ စက္ကန်။",
+  "versusTextTicTacToe": "ပေါဲ X-O",
+  "versusTextTicTacToeInfo": "အလန်အလန် စွံအရာ။ စွံ ၃ မ ပ္ဍဲပၟတ်မွဲမ္ဂး အံၚ်ဇၞး။",
+  "versusTextTrafficLight": "ပၟတ်ထ္ၜးဂၠံၚ်",
+  "versusTextTrafficLightInfo": "မၚ်စဵုကဵုပ္ကဴ တုဲထိဒၞာဲဇကု။ ယဝ်ပၟတ်သာ်ဍာဲ ထိမ္ဂး စကၠာအခိၚ်တုဲကျ။ ညးထိပြဟ်အိုတ် အံၚ်ဇၞး။",
+  "versusTextTurn": "အလန်:",
+  "versusTextTwerkDuel": "ပေါဲပြိုၚ်ကှ် Twerk",
+  "versusTextTwerkDuelInfo": "ညးဝေၚ်ၜါတၠ ကှ် Twerk မွဲလစုတ်အခိၚ်။ ဂကောံရုဲစှ်ညးကှ်မတၞဟ်ခြာအိုတ်။ ပါလုပ် ဟွံဒးကၠောန်မ္ဂးဟွံဒှ်။",
+  "versusTextVersus": "ပေါဲပြိုၚ်ၜါတၠ",
+  "versusTextVs": "VS",
+  "versusTextWanted": "ဂၠာဲ",
+  "versusTextWantedFind": "ဂၠာဲဆဵု",
+  "versusTextWantedInfo": "ဂၠာဲဆဵုဗီုတုပ် ၃ မ အကြာဗီုမဂေတ်မံၚ် ၃၅ မ ပ္ဍဲဒၞာဲဇကု။ ညးဆဵု ၃ မကၠာအိုတ် အံၚ်ဇၞး။ ကြဴနူ ၂၀ စက္ကန် ညးဂွံစၟတ်ဂၠိုၚ်အိုတ် အံၚ်ဇၞး။ လၟိဟ်စၟတ်တုပ်မ္ဂး တုပ်ညးသ္ကံ။",
+  "versusTextWins": "အံၚ်ဇၞး!",
+  "volumeTooltip": "ရမျှာၚ်",
+  "wait": "မၚ်...",
+  "webLoadGamesFailed": "ပ္တိုန်ပေါဲဝေၚ်ဟွံမာန်။ ဗဵုတၚ်ဗက်ဆက်အေန်တာနေတ်ဗှေ်။",
+  "whatDoYouPreferUpper": "ဗှေ်ရုဲစှ်အရာလဵု?",
+  "yoNuncaUpper": "အဲဟွံကေၚ်...",
+  "rewardShop_reorderPlayers": "ပြံၚ်လၟေၚ်ညးဝေၚ်တံ",
+  "rewardShop_statistics": "လၟိဟ်ပေါဲဝေၚ်",
+  "rewardShop_bottleGame": "ပ္ဂၚ်ခမဳ",
+  "rewardShop_playTime": "အခိၚ်ဝေၚ်",
+  "rewardShop_features": "တၚ်သုၚ်စောဲဂမၠိုၚ်",
+  "gameStats_progress": "တၚ်မဂွံလဝ် ပ္ဍဲပေါဲဝေၚ်",
+  "gameStats_activity": "အဲဝေၚ်လဝ်ဆဂလိုၚ်ရော?",
+  "gameStats_time": "အခိၚ်",
+  "gameStats_totalTime": "အခိၚ်ပံၚ်ဖအိုတ်",
+  "gameStats_prompts": "တၚ်သၟာန်",
+  "gameStats_gamesAndSpins": "ပေါဲဝေၚ် ကေုာံပ္ဂၚ်",
+  "gameStats_boardSpaces": "ဒၞာဲပ္ဍဲပေါဲဝေၚ်",
+  "gameStats_group": "ဂကောံအဲ",
+  "gameStats_groupSize": "လၟိဟ်ဂကောံ",
+  "gameStats_groupPlayers": "ဗှေ်ဝေၚ်ကရောံညးလဵု?",
+  "gameStats_averagePlayers": "လၟိဟ်ညးဝေၚ်ပျမ်းမျှ",
+  "gameStats_noData": "လၟိဟ်ပရူပရာဟွံမွဲဏီ",
+  "gameStats_versusDraws": "ပေါဲပြိုၚ်မတုပ်ညးသ္ကံ",
+  "gameStats_versusMatches": "ပေါဲပြိုၚ်အတိုၚ်ဂကူ",
+  "gameStats_trackingNotice": "နူအခိၚ်ပလေဝ်တၟိဏံစတုဲ လၟိဟ်တၟိတံ ဒးစၟတ်သမ္တီလဝ်။",
+  "gameStats_spins": "ပ္ဂၚ်",
+  "rouletteModeForFun": "သွက်မိပ်စိုတ်"
+}

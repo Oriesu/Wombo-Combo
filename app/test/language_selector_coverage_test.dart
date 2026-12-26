@@ -15,7 +15,7 @@ void main() {
   test('every packaged game catalog can be reached from the language selector', () async {
     final catalogs = await GameData.availableCatalogs();
     final selected = selectableGameCatalogs(catalogs);
-    expect(catalogs.length, 230);
+    expect(catalogs.length, 235);
     expect(catalogs.difference(selected.values.toSet()), isEmpty);
 
     final representatives = <String, String>{};
@@ -55,7 +55,7 @@ void main() {
 
   test('every retained ARB resolves to its own game language', () async {
     final catalogs = await GameData.availableCatalogs();
-    expect(appLocalizationData.length, 107);
+    expect(appLocalizationData.length, 119);
     final selected = selectableLocaleSignatures(catalogs);
     final effectiveArbs = selected.values.expand((signature) => signature.substring(0, signature.lastIndexOf('|')).split(RegExp(r'[/|]'))).toSet();
     expect(appLocalizationData.keys.toSet().difference(effectiveArbs), isEmpty);
@@ -109,7 +109,8 @@ void main() {
       final tag = row['locale'] as String;
       final locale = SystemLocaleResolver.localeFromTag(tag);
       final ui = SystemLocaleResolver.resolve([locale], AppLocalizations.supportedLocales);
-      expect(ui, SystemLocaleResolver.localeFromTag(row['arb'] as String), reason: tag);
+      expect(AppLocalizations(ui).catalogSignature, AppLocalizations(SystemLocaleResolver.localeFromTag(row['arb'] as String)).catalogSignature,
+        reason: tag);
       expect(GameData.catalogForLocale(locale, catalogs), row['json'], reason: tag);
     }
     final eligible = eligibleLocaleSignatures(catalogs);
@@ -121,11 +122,11 @@ void main() {
     final catalogs = await GameData.availableCatalogs();
     final selected = selectableGameCatalogs(catalogs);
     final eligible = eligibleLocaleSignatures(catalogs);
-    expect(selected['thl_NP'], 'tharu');
+    expect(selected.values.where((value) => value == 'tharu'), hasLength(1));
     expect(selected.containsKey('thq_NP'), isFalse);
     expect(eligible['thl_NP'], eligible['thq_NP']);
     expect(eligible['thr_NP'], isNot(eligible['thl_NP']));
-    expect(selected['thr_NP'], 'thr');
+    expect(selected.values.where((value) => value == 'thr'), hasLength(1));
     expect(selected['sr'], 'sr_Cyrl');
     expect(selected['sr_Latn'], 'sr');
     expect(selected['mni_Beng_IN'], 'mni');

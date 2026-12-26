@@ -1,0 +1,589 @@
+{
+  "@@locale": "mfe",
+  "achievementDescription_christmas_list_switch": "Deplas enn zwer ant lalis bann zanfan saz ek bann zanfan vilin Per Noel pandan Noel.",
+  "achievementDescription_countdown_100": "Dekouver 100 defi dan Dekont.",
+  "achievementDescription_countdown_300": "Dekouver 300 defi dan Dekont.",
+  "achievementDescription_countdown_all": "Dekouver tou bann defi dan Dekont.",
+  "achievementDescription_daredevil_100": "Dekouver 100 defi.",
+  "achievementDescription_daredevil_all": "Dekouver tou bann defi.",
+  "achievementDescription_easter_eggs": "Trouv toule set dizef ki finn kasiet pandan Pak.",
+  "achievementDescription_filthy_rich": "Gagn 1 000 pwin dan mem moman.",
+  "achievementDescription_generic_321_played": "Zwe 3, 2, 1...!",
+  "achievementDescription_generic_all_played": "Explor tou bann mod zwe.",
+  "achievementDescription_generic_impostor_played": "Zwe Inposteur enn fwa.",
+  "achievementDescription_generic_most_likely_played": "Zwe Kisannla ena plis sans?",
+  "achievementDescription_generic_never_played": "Zwe Zame mo finn...",
+  "achievementDescription_generic_teams_played": "Zwe Defi an lekip.",
+  "achievementDescription_generic_terrible_played": "Zwe Bann desizion terib.",
+  "achievementDescription_generic_truth_dare_played": "Zwe Verite ouswa defi.",
+  "achievementDescription_generic_versus_played": "Zwe Diel enn fwa.",
+  "achievementDescription_halloween_jokers": "Revel toule kat zoker Halloween sorti dan toulede pake kart.",
+  "achievementDescription_horse_race_four_suits": "Gagne avek sakenn parmi kat fami kart.",
+  "achievementDescription_horse_race_played": "Koumans enn lekours seval.",
+  "achievementDescription_impostor_100": "Dekouver 100 mo diferan bann sivil dan Inposteur.",
+  "achievementDescription_impostor_all": "Dekouver tou bann mo sivil dan Inposteur.",
+  "achievementDescription_impostor_role_master": "Gagn dan Inposteur kouma enn sivil, enn inposteur ek enn infiltre avek mem zwer.",
+  "achievementDescription_minigame_explorer": "Zwe tou bann ti zwe dan galeri.",
+  "achievementDescription_most_likely_legend": "Dekouver tou bann kestyon dan Kisannla ena plis sans?",
+  "achievementDescription_never_100": "Dekouver 100 fraz dan Zame mo finn...",
+  "achievementDescription_never_300": "Dekouver 300 fraz dan Zame mo finn...",
+  "achievementDescription_never_500": "Dekouver 500 fraz dan Zame mo finn...",
+  "achievementDescription_never_all": "Dekouver tou bann fraz dan Zame mo finn...",
+  "achievementDescription_roulette_master_of_gambling": "Gagn enn paryaz lor zero dan roulet.",
+  "achievementDescription_roulette_place_your_bets": "Zwe roulet enn fwa.",
+  "achievementDescription_team_challenge_champion": "Dekouver tou bann defi an lekip.",
+  "achievementDescription_terrible_decisions_expert": "Dekouver tou bann desizion terib.",
+  "achievementDescription_truth_seeker": "Dekouver tou bann kestyon verite.",
+  "achievementDescription_wombo_combo_champion": "Terminn enn parti Wombo Combo.",
+  "achievementDescription_wombo_combo_geek": "Dekouver tou bann kestyon konesans zeneral.",
+  "achievementEasterEgg": "Dizef Pak kasiet",
+  "achievementsCount": "{completed} lor {total} debloke",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "achievementsLoadError": "Pa finn kapav sarz progre.",
+  "achievementsLocked": "Bloke",
+  "achievementsPlayUnavailable": "Google Play Games pa disponib. To kapav get to bann sikse isi.",
+  "achievementsRefreshProgress": "Actualiz progre",
+  "achievementsTitle": "Bann sikse",
+  "achievementsUnlocked": "Debloke",
+  "achievementTitle_christmas_list_switch": "Noel: Saz ouswa vilin?",
+  "achievementTitle_countdown_100": "3, 2, 1...!: Debitan",
+  "achievementTitle_countdown_300": "3, 2, 1...!: Exper",
+  "achievementTitle_countdown_all": "3, 2, 1...!: Lezand",
+  "achievementTitle_daredevil_100": "Verite ouswa defi: Kapav tou",
+  "achievementTitle_daredevil_all": "Verite ouswa defi: Kapav tou II",
+  "achievementTitle_easter_eggs": "Pak: Saser dizef",
+  "achievementTitle_filthy_rich": "Ris ar mor",
+  "achievementTitle_generic_321_played": "3, 2, 1...!: Dekont finn koumanse",
+  "achievementTitle_generic_all_played": "Explorater zwe fet",
+  "achievementTitle_generic_impostor_played": "Inposteur: Anba sispision",
+  "achievementTitle_generic_most_likely_played": "Kisannla ena plis sans?: Premie swa",
+  "achievementTitle_generic_never_played": "Zame mo finn...: Premie letour",
+  "achievementTitle_generic_teams_played": "Defi an lekip: Zwer lekip",
+  "achievementTitle_generic_terrible_played": "Bann desizion terib: Swa difisil",
+  "achievementTitle_generic_truth_dare_played": "Verite ouswa defi: To tour",
+  "achievementTitle_generic_versus_played": "Diel: Premie diel",
+  "achievementTitle_halloween_jokers": "Kat zoker Lapokalips",
+  "achievementTitle_horse_race_four_suits": "Lekours seval: Kat fami kart",
+  "achievementTitle_horse_race_played": "Lekours seval: Lalign depar",
+  "achievementTitle_impostor_100": "Inposteur: Met manter",
+  "achievementTitle_impostor_all": "Inposteur: Lezand",
+  "achievementTitle_impostor_role_master": "Met tou bann rol",
+  "achievementTitle_minigame_explorer": "Explorater ti zwe",
+  "achievementTitle_most_likely_legend": "Lezand Kisannla ena plis sans?",
+  "achievementTitle_never_100": "Zame mo finn...: Debitan",
+  "achievementTitle_never_300": "Zame mo finn...: Abitie",
+  "achievementTitle_never_500": "Zame mo finn...: Exper",
+  "achievementTitle_never_all": "Zame mo finn...: Lezand",
+  "achievementTitle_roulette_master_of_gambling": "Roulet: Met paryaz",
+  "achievementTitle_roulette_place_your_bets": "Roulet: Fer to paryaz",
+  "achievementTitle_team_challenge_champion": "Sampion defi an lekip",
+  "achievementTitle_terrible_decisions_expert": "Exper bann desizion terib",
+  "achievementTitle_truth_seeker": "Verite ouswa defi: Saser verite",
+  "achievementTitle_wombo_combo_champion": "Sampion Wombo Combo",
+  "achievementTitle_wombo_combo_geek": "Fanatik Wombo Combo",
+  "add": "Azoute",
+  "addNamesHint": "Azout bann nom",
+  "addNamesUnlockModes": "Azout bann zwer pou deblok plis mod, defi ek kestyon",
+  "adultWarning": "Sa aplikasion-la ena size pou adilt ek referans ar lalkol. Li zis pou adilt.",
+  "appearanceApply": "Aplike",
+  "appearanceBlue": "Ble",
+  "appearanceButton": "Bouton {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "appearanceDarkMode": "Interfas mod som",
+  "appearanceEventInterface": "Interfas evennman",
+  "appearanceGreen": "Ver",
+  "appearanceInvalidColor": "Blan ek nwar pa permet.",
+  "appearanceLightColor": "Kouler interfas kler",
+  "appearanceNormalOnly": "Aplik zis ar interfas normal; bann evennman gard zot kouler.",
+  "appearanceRed": "Rouz",
+  "appearanceTitle": "Aparans",
+  "appStartupFailed": "Pa finn kapav koumans Wombo Combo.\n{error}",
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "back": "Retour",
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "betOnWinningHorse": "Parye lor seval ki to panse pou gagne",
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "blueTeam": "Lekip ble",
+  "bugReportAdditionalInfoHint": "Ki finn arive? Ki to ti pe atann arive?",
+  "bugReportAdditionalInfoLabel": "Linformasion adisionel",
+  "bugReportCategoryFunctionality": "Fonksionnman",
+  "bugReportCategoryOther": "Lot",
+  "bugReportCategoryTranslation": "Tradiksion",
+  "bugReportDiagnosticsNote": "Bann done teknik depi lekran aktiel azoute otomatikman. Bann nom zwer pa inklir.",
+  "bugReportSend": "Avoy rapor",
+  "bugReportSendFailed": "Pa finn kapav avoy rapor",
+  "bugReportSendFailedCopied": "Pa finn kapav avoye. Rapor finn kopie dan pres-papie.",
+  "bugReportSending": "Pe avoye…",
+  "bugReportSent": "Rapor finn avoy avek sikse",
+  "bugReportTitle": "Sinal enn erer",
+  "bugReportTypeLabel": "Tip erer",
+  "cellChallengeTitle": "Defi",
+  "cellGeekQuestionTitle": "Kestion konesans zeneral",
+  "cellLabel": "Kaz:",
+  "cellNumber": "Kaz {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "Bann sanzman anrezistre otomatikman",
+  "choose": "Swazir:",
+  "christmasGoodTeam": "Bann zanfan saz",
+  "christmasNaughtyTeam": "Bann zanfan vilin",
+  "congratulations": "Felisitasion!",
+  "continueButton": "Kontinie",
+  "currentPlayers": "Bann zwer aktiel ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dareUpper": "DEFI",
+  "deck": "Pake kart",
+  "deckCards": "{count, plural, =0{0 kart} =1{1 kart} other{{count} kart}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "discards": "Bann kart rezete",
+  "drawCard": "Tir enn kart",
+  "duplicateName": "Sa nom-la deza existe",
+  "empty": "Vid",
+  "enterName": "Met enn nom silteple",
+  "everyoneWins": "Tou dimoun gagne!",
+  "firstPlayer": "Premie zwer",
+  "fortuneWheel": "Larou lasans",
+  "game321Drink": "3, 2, 1...!",
+  "gameBoardNotConfigured": "Erer: Plato pa finn konfigire",
+  "gameDrinkRoulette": "Roulet",
+  "gameHorseRace": "Lekours seval",
+  "gameImpostor": "Inposteur",
+  "gameMostLikely": "Kisannla ena plis sans?",
+  "gameTerribleDecisions": "Bann desizion terib",
+  "gameTruthDare": "Verite ouswa defi",
+  "gameWomboCombo": "Wombo Combo",
+  "gameYoNunca": "Zame mo finn...",
+  "homeWidgetFirstLaunch": "Uver aplikasion-la enn fwa pou aktiv widget",
+  "horseRaceProgressA11y": "{suit}: letap {position} lor {total}",
+  "@horseRaceProgressA11y": {
+    "placeholders": {
+      "suit": {
+        "type": "String"
+      },
+      "position": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextAllImpostorsFound": "Finn trouv tou bann inposteur!",
+  "impostorTextAtLeastThree": "Bizin omwin 3 zwer.",
+  "impostorTextBeginDiscussion": "Koumans diskision",
+  "impostorTextChooseElimination": "Swazir kisannla pou elimine. To pa kapav vot pou tomem.",
+  "impostorTextConfirmVote": "Konfirm vot",
+  "impostorTextDescribeWords": "Dekrir bann mo san dir zot direkteman. Trouv kisannla pe fer sanblan.",
+  "impostorTextEliminatedPlayer": "Zwer elimine",
+  "impostorTextEveryonesRoles": "Rol tou dimoun",
+  "impostorTextFinishRevealRoles": "Termine ek revel bann rol",
+  "impostorTextFirstToSpeak": "Premie ki koze",
+  "impostorTextGameOver": "Parti fini",
+  "impostorTextHideCard": "Kasiet kart",
+  "impostorTextImpostor": "Inposteur",
+  "impostorTextImpostorCard": "To inposteur. Pa les personn dekouver!",
+  "@impostorTextImpostorCard": {
+    "description": "Social deduction / bluffing game: the impostor must avoid being recognized by other players. 'Blend in' means act inconspicuously, not physically mix substances."
+  },
+  "impostorTextImpostorCounter": "Inposteur (pena mo)",
+  "impostorTextImpostorsWin": "Bann inposteur zot mem kantite ouswa plis ki bann lezot zwer ki reste.",
+  "impostorTextKeyWords": "Mo-kle",
+  "impostorTextKeyWordsInfo": "Enn mo-kle maximum pou sak de sivil normal (ziska trwa). Bann mo partaze: sak zwer gagn zis enn kart.",
+  "impostorTextManualVotingInfo": "Deside kouma pou vote zotmem. Aplikasion-la pa pou kolekte sa bann vot-la.",
+  "impostorTextMultipleRounds": "Plizir letour vot",
+  "impostorTextMultipleRoundsInfo": "Repet ziska trouv tou bann inposteur ouswa zot vinn mem kantite ki bann lezot zwer ki reste.",
+  "impostorTextNewGame": "Nouvo parti",
+  "impostorTextNextPlayer": "Prosenn zwer",
+  "impostorTextNextRound": "Prosenn letour",
+  "impostorTextPassTo": "Pas ar",
+  "impostorTextPassVoter": "Pas laparey ar sa zwer ki pou vote-la. Pa bizin ki enn lot dimoun trouv so swa.",
+  "impostorTextPlayerCount": "{count} zwer",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRegular": "Normal",
+  "impostorTextRevealCard": "Revel kart",
+  "impostorTextRoleLimits": "Inposteur: strikteman mwins ki lamwatie. Inposteur ek infiltre ansam: maximum lamwatie bann zwer.",
+  "impostorTextRoleValue": "Rol: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextRoundNumber": "Letour {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextSecretCard": "To kart sekre",
+  "impostorTextSecretVoting": "Vot sekre",
+  "impostorTextSecretVotingInfo": "Sak zwer vot an prive.",
+  "impostorTextSeeFinalResult": "Get rezilta final",
+  "impostorTextSetUpGame": "Konfigir zwe",
+  "impostorTextShowCandidates": "Montre bann kandida",
+  "impostorTextStartError": "Pa finn kapav koumans parti. Verifie bann reglaz.",
+  "impostorTextStartGame": "Koumans parti",
+  "impostorTextStartSecretVoting": "Koumans vot sekre",
+  "impostorTextTimeToGiveClues": "Ler pou donn bann indis!",
+  "impostorTextUndercover": "Infiltre",
+  "impostorTextUndercoverCounter": "Infiltre (mo ki resanble)",
+  "impostorTextUndercoverInfo": "Infiltre trouv enn mo diferan ek li pa kone ki so rol.",
+  "impostorTextVoteAgain": "Vote ankor",
+  "impostorTextVotesCount": "{count} vot",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingComplete": "Vot finn termine.",
+  "impostorTextVotingResults": "Rezilta vot",
+  "impostorTextVotingTie": "Egalite: personn pa elimine.",
+  "lastPlayer": "Dernie zwer",
+  "managePlayers": "Zer bann zwer",
+  "managePlayersButton": "Zer bann zwer",
+  "manageTeam": "Zer lekip",
+  "mostLikelyUpper": "KISANNLA ENA PLIS SANS?",
+  "myBets": "Mo bann paryaz:",
+  "nameTooLong": "Nom pa kapav ena plis ki 15 karakter",
+  "next": "Prosenn",
+  "nextChallenge": "Prosenn defi",
+  "nextPlayer": "Prosenn zwer",
+  "noBetsYet": "Pankor ena paryaz",
+  "noChanges": "PENA SANZMAN",
+  "placeYourBets": "Fer zot paryaz!",
+  "playAgain": "Rezwe",
+  "playerNameHint": "Nom zwer",
+  "playersLabel": "Bann zwer:",
+  "playersReady": "{count, plural, =1{1 zwer pare} other{{count} zwer pare}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playerWon": "{player} finn gagn parti",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "preferenceTitle": "To prefer ki?",
+  "previous": "Precedan",
+  "privacyOptionsTooltip": "Bann opsion konfidansialite",
+  "raceAboutToStart": "Lekours pre pou koumanse!",
+  "redTeam": "Lekip rouz",
+  "rewardShop_balance": "Sold",
+  "rewardShop_billiards": "Boul biar",
+  "rewardShop_bowling": "Kiy bowling",
+  "rewardShop_bunny": "Lapin Pak",
+  "rewardShop_buy": "Aste",
+  "rewardShop_can": "Kanet bwar gazez",
+  "rewardShop_controller": "Manet zwe",
+  "rewardShop_dart": "Fleset",
+  "rewardShop_disco": "Boul disko",
+  "rewardShop_fortuneWheel": "Larou lasans",
+  "rewardShop_gift": "Per Noel",
+  "rewardShop_glass": "Ver vid",
+  "rewardShop_heel": "Talon ot",
+  "rewardShop_horse": "Seval",
+  "rewardShop_ice": "Glason",
+  "rewardShop_images": "Ikon zwer",
+  "rewardShop_impostor": "Inposteur",
+  "rewardShop_joker": "Zoker",
+  "rewardShop_linkedPlayers": "Relie bann zwer",
+  "rewardShop_manualIcons": "Swazir ikon zwer",
+  "rewardShop_nextRefresh": "Pou aktualize dan {time}",
+  "rewardShop_phone": "Telefonn",
+  "rewardShop_pumpkin": "Ziromon",
+  "rewardShop_soda": "Boutey bwar gazez",
+  "rewardShop_title": "Boutik rekonpans",
+  "rouletteBlack": "Nwar",
+  "rouletteBlackUpper": "NWAR",
+  "rouletteColorResult": "Kouler: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "rouletteColumnOne": "Kolonn 1",
+  "rouletteColumnThree": "Kolonn 3",
+  "rouletteColumnTwo": "Kolonn 2",
+  "rouletteEven": "Per",
+  "rouletteEvenUpper": "PER",
+  "rouletteFirstDozen": "1–12",
+  "rouletteGreen": "Ver",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteOdd": "Inper",
+  "rouletteOddUpper": "INPER",
+  "roulettePayoutTwoToOne": "2 pou 1",
+  "rouletteRed": "Rouz",
+  "rouletteRedUpper": "ROUZ",
+  "rouletteResult": "Rezilta roulet",
+  "rouletteSecondDozen": "13–24",
+  "rouletteThirdDozen": "25–36",
+  "secondsRemaining": "segonn ki reste",
+  "skipTimer": "Sot kronomet",
+  "spinRoulette": "Fer roulet tourne",
+  "startRace": "Koumans lekours",
+  "startTimer": "Koumans kronomet",
+  "suitBastos": "Baton",
+  "suitCopas": "Koup",
+  "suitEspadas": "Lepe",
+  "suitOros": "Pies",
+  "supportLicenses": "Apropo Wombo Combo",
+  "supportOnlineProjects": "To kapav ed mwa gard mo bann proze an-lign!",
+  "supportOpenLinkFailed": "Pa finn kapav ouver lien.",
+  "supportOtherProjects": "Lezot proze",
+  "supportProjectTooltip": "Soutenir proze",
+  "tapAnywhereToContinue": "Tap ninport kotsa pou kontinie",
+  "tapDiceToRoll": "Tap lor de\npou lans li",
+  "tapToSkip": "Tap pou sote",
+  "teams": "Bann lekip",
+  "thanksForPlaying": "Mersi ki to finn zwe Wombo Combo!",
+  "timeUp": "Ler fini!",
+  "truthTitle": "Verite",
+  "truthUpper": "VERITE",
+  "turnOf": "Tour:",
+  "versusTextArmWrestle": "Bra defer",
+  "versusTextArmWrestleInfo": "Met zot koud lor enn latab solid, atrap lame sakenn ek sey fer lame lot zwer desann. Arete deswit si gagn douler.",
+  "versusTextBetPrompt": "Kisannla to panse pou gagne? Fer to bann paryaz!",
+  "versusTextBlackjack": "Blakzak",
+  "versusTextBlackjackHit": "Tir enn kart",
+  "versusTextBlackjackInfo": "Sak zwer gagn de kart. Tir plis ouswa arete. Total pli ot ki pa depas 21 gagne.",
+  "minigamesTitle": "Ti zwe",
+  "versusTextConnectFour": "Kat an-lign",
+  "versusTextConnectFourInfo": "Larg enn pies dan enn kolonn. Fer enn lign kat pies orizontal, vertikal ouswa an diagonal pou gagne.",
+  "versusTextSlidingTicTacToe": "Morpion glisan",
+  "versusTextSlidingTicTacToeInfo": "Met trwa pies sakenn, apre fer ziska sink deplasman sakenn. Deplas enn parmi to bann pies dan ninport ki kaz vid. Enn lign trwa pies gagne. Sinon egalite apre wit tour sakenn.",
+  "versusTextSelectPiece": "Swazir enn pies",
+  "versusTextSelectDestination": "Swazir enn kaz vid",
+  "versusTextBrisca": "Briska",
+  "versusTextBriscaInfo": "Trwa kart sakenn, trwa pli. Atou pli ot gagne, sinon kart pli ot dan fami premie kart zwe. Gagnan zwe premie pou prosenn pli.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Sa ki gagn plis pli gagne.",
+  "versusTextBriscaTrump": "Atou",
+  "versusTextBriscaShowHand": "Montre mo bann kart",
+  "versusTextBriscaNextTrick": "Prosenn pli",
+  "versusTextSecretSum": "Som sekre",
+  "versusTextSecretSumInfo": "Sak zwer swazir enn nimero depi 1 ziska 3 an sekre, ek devine total toulede nimero depi 2 ziska 6. Seki pli pros gagne. Mem diferans vedir egalite.",
+  "versusTextSecretNumber": "Nimero sekre",
+  "versusTextTotalGuess": "Devin total",
+  "versusTextConfirmChoice": "Konfirme",
+  "versusTextBlackjackStand": "Arete",
+  "versusTextBoardMatch": "---- ek ---- pou afronte sakenn dan ****",
+  "versusTextCard": "Kart",
+  "versusTextCardMatch": "Kart idantik",
+  "versusTextCardMatchCorrect": "Korek! +1",
+  "versusTextCardMatchFalse": "Fo! -1",
+  "versusTextCardMatchInfo": "Obzerv sa de kart-la pandan 20 segonn. Kan toulede ena mem valer, tap to bouton avan lot zwer. Premie tap korek donn 1 pwin; tap kan valer diferan kout 1 pwin. Seki ena pli ot skor gagne.",
+  "versusTextCardMatchRound": "Per",
+  "versusTextCardMatchTap": "PAREY!",
+  "versusTextCardRank": "rang",
+  "versusTextCell": "Kaz",
+  "versusTextClockPass": "Pas telefonn ar",
+  "versusTextClockRunning": "Ler pa vizib. Arete pli pre posib ar sink segonn.",
+  "versusTextClockStart": "Koumans kronomet",
+  "versusTextClockStop": "ARETE!",
+  "versusTextClockTarget": "Sib: 5.000 s",
+  "versusTextClover": "tref",
+  "versusTextCoin": "pies",
+  "versusTextCrown": "kouronn",
+  "versusTextDanceDuel": "Diel danse",
+  "versusTextDanceDuelInfo": "Toulede danse pandan 20 segonn lor enn sante ouswa enn ritm ki group finn swazir. Tou lezot dimoun swazir gagnan.",
+  "versusTextDiamond": "karo",
+  "versusTextDiceDuel": "Diel de",
+  "versusTextDiceDuelInfo": "Sak zwer lans enn de. De ki ena pli gran sif gagne; mem sif vedir egalite.",
+  "versusTextDiceRoll": "Lans de",
+  "versusTextDraw": "Egalite!",
+  "versusTextEmptyCell": "vid",
+  "versusTextFaceDown": "fas anba",
+  "versusTextFashionShow": "Diel defile",
+  "versusTextFashionShowInfo": "Sakenn so tour fer defile pli orizinal. Zot ena ziska 20 segonn sakenn. Group vot pou meyer demars.",
+  "versusTextFlexibilityDuel": "Diel souples",
+  "versusTextFlexibilityDuelInfo": "Tini dibout avek zenou drwat ek sey tous bout ledwa lipie. Zwer ki ariv pli lwin san pliy so zenou gagne. Pa forse.",
+  "versusTextFloorRaceDuel": "Lekours anba",
+  "versusTextFloorRaceDuelInfo": "Lor enn sol vid ek an sekirite, toulede alonze avek zot lipie ansam ek lebra akote lekor. Fer lekours ver enn laliny arive pre ki zot finn dakor san leve. Arete si zot pa bien.",
+  "versusTextHeart": "ker",
+  "versusTextHigher": "Pli ot",
+  "versusTextHigherContinue": "Prosenn kart",
+  "versusTextHigherCorrect": "Korek!",
+  "versusTextHigherLower": "Pli ot ouswa pli ba",
+  "versusTextHigherLowerInfo": "Pran telefonn sakenn so tour. Sak zwer devine sink fwa si prosenn kart pou pli ot ouswa pli ba. Las pli ot; seki devine pli souvan gagne.",
+  "versusTextHigherPass": "Pas telefonn ar",
+  "versusTextHigherProgress": "Prediksion",
+  "versusTextHigherReady": "Montre mo kart",
+  "versusTextHigherWrong": "Pa sa!",
+  "versusTextHighFive": "Diel reflex",
+  "versusTextHighFiveInfo": "Tann zot lame. Sak zwer ena trwa esey pou tous lame lot-la avan ki li tir so lame. Sanz rol apre sak esey.",
+  "versusTextJokeDuel": "Diel blag move",
+  "versusTextJokeDuelInfo": "Rakont bann blag bet sakenn so tour san riye. Premie zwer ki riye perdi. Si personn pa riye, group swazir seki pli komik.",
+  "versusTextLightFalseStart": "Fo depar",
+  "versusTextLightFinished": "Termine",
+  "versusTextLightNoReaction": "Pena reaksion",
+  "versusTextLightNow": "ALE!",
+  "versusTextLightPress": "TAPE!",
+  "versusTextLightWait": "ATANN",
+  "versusTextLower": "Pli ba",
+  "versusTextMatched": "idantik",
+  "versusTextMemory": "Memwar",
+  "versusTextMemoryInfo": "Trouv bann per idantik. Enn per donn twa enn lot tour.",
+  "versusTextObjectFlirtDuel": "Diel flat enn obze",
+  "versusTextObjectFlirtDuelInfo": "Sak zwer fer enn konpliman amizan ek kreatif ar enn obze san lavi, kouma enn lalanp ouswa enn kousin. Group vot pou performans pli komik.",
+  "versusTextOddsEvens": "Inper ouswa per",
+  "versusTextOddsEvensInfo": "Swazir inper ouswa per, apre montre ant 0 ek 5 ledwa sakenn anmemtan. Azout zot ansanm pou trouv gagnan.",
+  "versusTextParanormalStoryDuel": "Zistwar paranormal",
+  "versusTextParanormalStoryDuelInfo": "Sak zwer rakont so zistwar paranormal ouswa misterie pli drol. Group vot pou zistwar pli inpresionan.",
+  "versusTextPerfectTimer": "Kronomet parfe",
+  "versusTextPerfectTimerInfo": "Sak zwer bizin aret enn kronomet kasiet an sekre pli pre posib ar 5.000 segonn. Pas telefonn ant bann tour. Seki pli pros gagne.",
+  "versusTextPoker": "Poker 5 kart",
+  "versusTextPokerDraw": "Konfirm bann kart",
+  "versusTextPokerIntro": "Sak zwer gagn sink kart ek kapav ranplas ziska trwa. Meyer konbinezon kart gagne. Pas telefonn ant bann tour.",
+  "versusTextPokerPass": "Pas telefonn ar zwer ki so nom afise. Zis li ki bizin revel so bann kart.",
+  "versusTextPokerReveal": "Revel mo bann kart",
+  "versusTextPokerSelection": "Swazir ziska trwa kart pou ranplase, ouswa gard toule sink.",
+  "versusTextPong": "Retro Pong",
+  "versusTextPongField": "Pong an portre. Glis raket lao ouswa anba orizontalman.",
+  "versusTextPongInfo": "Sak zwer kontrol raket lor so kote telefonn. Premie ki gagn 3 pwin gagne.",
+  "versusTextPrecision": "Prezision",
+  "versusTextPrecisionAttempt": "Esey",
+  "versusTextPrecisionInfo": "Toulede zwer aret zot prop marker ki pe bouze pli pre posib ar sant. Zot ena 3 esey sakenn ek 15 segonn an total. Sak esey donn ziska 100 pwin; pli ot total gagne.",
+  "versusTextPrecisionLast": "Dernie esey",
+  "versusTextPrecisionPoints": "pwin",
+  "versusTextPrecisionStop": "ARETE!",
+  "versusTextPrecisionTarget": "Aret marker ki pe bouze dan sant",
+  "versusTextPushUpDuel": "Diel ponp",
+  "versusTextPushUpDuelInfo": "Toulede fer otan ponp bien kontrole ki zot kapav pandan 20 segonn. Kont zis seki konplet korekteman; seki fer plis gagne. Arete si zot gagn douler.",
+  "versusTextRockPaper": "Ros, papie, sizo",
+  "versusTextRockPaperInfo": "Lor trwa, toulede montre ros, papie ouswa sizo. Seki gagn de lor trwa gagne.",
+  "versusTextSpade": "pik",
+  "versusTextSquatDuel": "Diel skwat",
+  "versusTextSquatDuelInfo": "Toulede fer otan skwat bien kontrole ki zot kapav pandan 20 segonn. Kont zis seki fer korekteman; seki fer plis gagne. Arete si zot gagn douler.",
+  "versusTextStaring": "Diel fixe",
+  "versusTextStaringInfo": "Get sakenn dan lizie. Premie ki bat lizie ouswa riye perdi.",
+  "versusTextStart": "Koumanse",
+  "versusTextTap": "TAPE!",
+  "versusTextTapRace": "Lekours tape",
+  "versusTextTapRaceInfo": "Toulede zwer tap zot prop bouton pli vit posib pandan 10 segonn. Seki ena pli ot skor gagne.",
+  "versusTextThumbWar": "Batay pous",
+  "versusTextThumbWarInfo": "Tini lame sakenn ek sey blok pous lot-la pandan trwa segonn.",
+  "versusTextTicTacToe": "Morpion",
+  "versusTextTicTacToeInfo": "Zwe sakenn so tour. Fer enn lign trwa pies pou gagne.",
+  "versusTextTrafficLight": "Lalanp trafik",
+  "versusTextTrafficLightInfo": "Atann kouler ver, lerla tap to prop bouton. Si to tape kan li rouz, se enn fo depar ek to perdi. Reaksion pli vit gagne.",
+  "versusTextTurn": "Tour:",
+  "versusTextTwerkDuel": "Diel twerk",
+  "versusTextTwerkDuelInfo": "Toulede zwer fer enn ti dans twerk. Group vot pou performans pli orizinal; partisipasion pa obligatwar.",
+  "versusTextVersus": "Diel",
+  "versusTextVs": "VS",
+  "versusTextWanted": "Resers",
+  "versusTextWantedFind": "Trouve",
+  "versusTextWantedInfo": "Trouv 3 ikon idantik parmi 35 zimaz ki pe bouze dan to prop lespas. Premie ki trouv toule 3 gagne. Apre 20 segonn, pli ot skor gagne; mem skor vedir egalite.",
+  "versusTextWins": "gagne!",
+  "volumeTooltip": "Volim",
+  "wait": "Atann...",
+  "webLoadGamesFailed": "Pa finn kapav sarz bann zwe. Verifie to koneksion.",
+  "whatDoYouPreferUpper": "TO PREFER KI?",
+  "yoNuncaUpper": "ZAME MO FINN...",
+  "rewardShop_reorderPlayers": "Sanz lord bann zwer",
+  "rewardShop_statistics": "Statistik zwe",
+  "rewardShop_bottleGame": "Tourn boutey",
+  "rewardShop_playTime": "Ler zwe",
+  "rewardShop_features": "Fonksion",
+  "gameStats_progress": "Progre zwe",
+  "gameStats_activity": "Ki kantite mo finn zwe?",
+  "gameStats_time": "Ler",
+  "gameStats_totalTime": "Ler total",
+  "gameStats_prompts": "Fraz",
+  "gameStats_gamesAndSpins": "Bann zwe ek tour",
+  "gameStats_boardSpaces": "Kaz lor plato",
+  "gameStats_group": "Mo group",
+  "gameStats_groupSize": "Tay group",
+  "gameStats_groupPlayers": "Avek kisannla to zwe?",
+  "gameStats_averagePlayers": "Kantite mwayenn zwer",
+  "gameStats_noData": "Pankor ena done",
+  "gameStats_versusDraws": "Egalite dan diel",
+  "gameStats_versusMatches": "Bann parti par mod diel",
+  "gameStats_trackingNotice": "Bann nouvo konter pou anrezistre depi sa mizazour-la.",
+  "gameStats_spins": "Tour",
+  "rouletteModeForFun": "Zis pou amize"
+}

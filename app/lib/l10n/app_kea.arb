@@ -1,0 +1,589 @@
+{
+  "@@locale": "kea",
+  "achievementDescription_christmas_list_switch": "Trasfiri un jogadór entri lista di mininus bon y lista di mininus mal-kriadu di Pai Natal na ténpu di Natal.",
+  "achievementDescription_countdown_100": "Diskubri 100 dizafiu di kontajen pa trás.",
+  "achievementDescription_countdown_300": "Diskubri 300 dizafiu di kontajen pa trás.",
+  "achievementDescription_countdown_all": "Diskubri tudu dizafiu di kontajen pa trás.",
+  "achievementDescription_daredevil_100": "Diskubri 100 dizafiu.",
+  "achievementDescription_daredevil_all": "Diskubri tudu dizafiu.",
+  "achievementDescription_easter_eggs": "Atxa tudu seti ovu skondidu na Páskua.",
+  "achievementDescription_filthy_rich": "Ten 1.000 pontu na un mésmu ténpu.",
+  "achievementDescription_generic_321_played": "Joga 3, 2, 1...!",
+  "achievementDescription_generic_all_played": "Splora tudu modu di jogu.",
+  "achievementDescription_generic_impostor_played": "Joga Impostór un bês.",
+  "achievementDescription_generic_most_likely_played": "Joga Ken ki ten más prubabilidadi?",
+  "achievementDescription_generic_never_played": "Joga N nunka...",
+  "achievementDescription_generic_teams_played": "Joga Dizafiu di ikipa.",
+  "achievementDescription_generic_terrible_played": "Joga Disizon terivel.",
+  "achievementDescription_generic_truth_dare_played": "Joga Verdadi ô dizafiu.",
+  "achievementDescription_generic_versus_played": "Joga Duélu un bês.",
+  "achievementDescription_halloween_jokers": "Mostra tudu kuatu joker di Halloween di dôs barádju.",
+  "achievementDescription_horse_race_four_suits": "Ganha ku kada un di kuatu naipi.",
+  "achievementDescription_horse_race_played": "Kumesa un kórida di kabalu.",
+  "achievementDescription_impostor_100": "Diskubri 100 palavra diferenti di jogador normal na Impostór.",
+  "achievementDescription_impostor_all": "Diskubri tudu palavra di jogador normal na Impostór.",
+  "achievementDescription_impostor_role_master": "Ganha na Impostór komu sivil, impostór y infiltradu ku mésmu jogadór.",
+  "achievementDescription_minigame_explorer": "Joga tudu minijogu di galeria.",
+  "achievementDescription_most_likely_legend": "Diskubri tudu pergunta di Ken ki ten más prubabilidadi?",
+  "achievementDescription_never_100": "Diskubri 100 frazi di N nunka...",
+  "achievementDescription_never_300": "Diskubri 300 frazi di N nunka...",
+  "achievementDescription_never_500": "Diskubri 500 frazi di N nunka...",
+  "achievementDescription_never_all": "Diskubri tudu frazi di N nunka...",
+  "achievementDescription_roulette_master_of_gambling": "Ganha un aposta na zeru na roleta.",
+  "achievementDescription_roulette_place_your_bets": "Joga roleta un bês.",
+  "achievementDescription_team_challenge_champion": "Diskubri tudu dizafiu di ikipa.",
+  "achievementDescription_terrible_decisions_expert": "Diskubri tudu disizon terivel.",
+  "achievementDescription_truth_seeker": "Diskubri tudu verdadi.",
+  "achievementDescription_wombo_combo_champion": "Termina un partidu di Wombo Combo.",
+  "achievementDescription_wombo_combo_geek": "Diskubri tudu pergunta di kultura jeral.",
+  "achievementEasterEgg": "Ovu di Páskua skondidu",
+  "achievementsCount": "{completed} di {total} disblokiadu",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "achievementsLoadError": "Ka konsigi karrega progresu.",
+  "achievementsLocked": "Blokiadu",
+  "achievementsPlayUnavailable": "Google Play Games ka sta dispunível. Bu pode odja bus konkista li.",
+  "achievementsRefreshProgress": "Atualiza progresu",
+  "achievementsTitle": "Konkista",
+  "achievementsUnlocked": "Disblokiadu",
+  "achievementTitle_christmas_list_switch": "Natal: Bon ô mal-kriadu?",
+  "achievementTitle_countdown_100": "3, 2, 1...!: Prinsipianti",
+  "achievementTitle_countdown_300": "3, 2, 1...!: Spesialista",
+  "achievementTitle_countdown_all": "3, 2, 1...!: Lenda",
+  "achievementTitle_daredevil_100": "Verdadi ô dizafiu: Korajozu",
+  "achievementTitle_daredevil_all": "Verdadi ô dizafiu: Korajozu II",
+  "achievementTitle_easter_eggs": "Páskua: Kasadór di ovu",
+  "achievementTitle_filthy_rich": "Riku dimás",
+  "achievementTitle_generic_321_played": "3, 2, 1...!: Kontajen kumesadu",
+  "achievementTitle_generic_all_played": "Sploradór di jogu di festa",
+  "achievementTitle_generic_impostor_played": "Impostór: Suspetu",
+  "achievementTitle_generic_most_likely_played": "Ken ki ten más prubabilidadi?: Primeru skodja",
+  "achievementTitle_generic_never_played": "N nunka...: Primera ronda",
+  "achievementTitle_generic_teams_played": "Dizafiu di ikipa: Jogadór di ikipa",
+  "achievementTitle_generic_terrible_played": "Disizon terivel: Skodja difísil",
+  "achievementTitle_generic_truth_dare_played": "Verdadi ô dizafiu: Bu bês",
+  "achievementTitle_generic_versus_played": "Duélu: Primeru duélu",
+  "achievementTitle_halloween_jokers": "Kuatu joker di Apokalipsi",
+  "achievementTitle_horse_race_four_suits": "Kórida di kabalu: Kuatu naipi",
+  "achievementTitle_horse_race_played": "Kórida di kabalu: Linha di partida",
+  "achievementTitle_impostor_100": "Impostór: Mestri di nganu",
+  "achievementTitle_impostor_all": "Impostór: Lenda",
+  "achievementTitle_impostor_role_master": "Mestri di tudu papel",
+  "achievementTitle_minigame_explorer": "Sploradór di minijogu",
+  "achievementTitle_most_likely_legend": "Lenda di Ken ki ten más prubabilidadi?",
+  "achievementTitle_never_100": "N nunka...: Prinsipianti",
+  "achievementTitle_never_300": "N nunka...: Jogadór regular",
+  "achievementTitle_never_500": "N nunka...: Spesialista",
+  "achievementTitle_never_all": "N nunka...: Lenda",
+  "achievementTitle_roulette_master_of_gambling": "Roleta: Mestri di aposta",
+  "achievementTitle_roulette_place_your_bets": "Roleta: Fazi bu aposta",
+  "achievementTitle_team_challenge_champion": "Kanpion di dizafiu di ikipa",
+  "achievementTitle_terrible_decisions_expert": "Spesialista di disizon terivel",
+  "achievementTitle_truth_seeker": "Verdadi ô dizafiu: Kasadór di verdadi",
+  "achievementTitle_wombo_combo_champion": "Kanpion di Wombo Combo",
+  "achievementTitle_wombo_combo_geek": "Fanátiku di Wombo Combo",
+  "add": "Djunta",
+  "addNamesHint": "Djunta nómi",
+  "addNamesUnlockModes": "Djunta jogadór pa disblokia más modu, dizafiu y pergunta",
+  "adultWarning": "Es aplikativu ten asuntu pa adultu y rreferénsia a alkól. É só pa adultu.",
+  "appearanceApply": "Aplika",
+  "appearanceBlue": "Azul",
+  "appearanceButton": "Buton {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "appearanceDarkMode": "Interfasi skuru",
+  "appearanceEventInterface": "Interfasi di ivéntu",
+  "appearanceGreen": "Verdi",
+  "appearanceInvalidColor": "Branku y pretu ka permitidu.",
+  "appearanceLightColor": "Kor klaru di interfasi",
+  "appearanceNormalOnly": "Só ta aplika pa interfasi normal; ivéntu ta fika ku ses kor.",
+  "appearanceRed": "Bermedju",
+  "appearanceTitle": "Aparénsia",
+  "appStartupFailed": "Ka konsigi inisia Wombo Combo.\n{error}",
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "back": "Volta",
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "betOnWinningHorse": "Aposta na kabalu ki bu ta atxa ma ta ganha",
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "blueTeam": "Ikipa azul",
+  "bugReportAdditionalInfoHint": "Ki kuzê ki kontise? Ki kuzê ki bu staba spera pa kontise?",
+  "bugReportAdditionalInfoLabel": "Informason adisional",
+  "bugReportCategoryFunctionality": "Funsionamentu",
+  "bugReportCategoryOther": "Otru",
+  "bugReportCategoryTranslation": "Traduson",
+  "bugReportDiagnosticsNote": "Dadu tékniku di ecran di gosi ta bai automatíkamenti. Nómi di jogadór ka ta inklui.",
+  "bugReportSend": "Manda rilatóriu",
+  "bugReportSendFailed": "Ka konsigi manda rilatóriu",
+  "bugReportSendFailedCopied": "Ka konsigi manda. Rilatóriu kopiadu pa área di transferénsia.",
+  "bugReportSending": "Ta manda…",
+  "bugReportSent": "Rilatóriu mandadu ku susésu",
+  "bugReportTitle": "Rilata un eru",
+  "bugReportTypeLabel": "Tipu di eru",
+  "cellChallengeTitle": "Dizafiu",
+  "cellGeekQuestionTitle": "Pergunta di kultura jeral",
+  "cellLabel": "Kaza:",
+  "cellNumber": "Kaza {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "Mudansa ta gravadu automatíkamenti",
+  "choose": "Skodji:",
+  "christmasGoodTeam": "Mininus bon",
+  "christmasNaughtyTeam": "Mininus mal-kriadu",
+  "congratulations": "Parabens!",
+  "continueButton": "Kontinua",
+  "currentPlayers": "Jogadór atual ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dareUpper": "DIZAFIU",
+  "deck": "Barádju",
+  "deckCards": "{count, plural, =0{0 karta} =1{1 karta} other{{count} karta}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "discards": "Karta ditadu fora",
+  "drawCard": "Tira karta",
+  "duplicateName": "Es nómi dja izisti",
+  "empty": "Bazi",
+  "enterName": "Skrebi un nómi",
+  "everyoneWins": "Tudu algen ganha!",
+  "firstPlayer": "Primeru jogadór",
+  "fortuneWheel": "Roda di sorti",
+  "game321Drink": "3, 2, 1...!",
+  "gameBoardNotConfigured": "Eru: Tabuleru ka sta konfiguradu",
+  "gameDrinkRoulette": "Roleta",
+  "gameHorseRace": "Kórida di kabalu",
+  "gameImpostor": "Impostór",
+  "gameMostLikely": "Ken ki ten más prubabilidadi?",
+  "gameTerribleDecisions": "Disizon terivel",
+  "gameTruthDare": "Verdadi ô dizafiu",
+  "gameWomboCombo": "Wombo Combo",
+  "gameYoNunca": "N nunka...",
+  "homeWidgetFirstLaunch": "Abri aplikativu un bês pa ativa widget",
+  "horseRaceProgressA11y": "{suit}: itapa {position} di {total}",
+  "@horseRaceProgressA11y": {
+    "placeholders": {
+      "suit": {
+        "type": "String"
+      },
+      "position": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextAllImpostorsFound": "Tudu impostór atxadu!",
+  "impostorTextAtLeastThree": "É mesti pel menus 3 jogadór.",
+  "impostorTextBeginDiscussion": "Kumesa diskuson",
+  "impostorTextChooseElimination": "Skodji ken ki ta eliminadu. Bu ka pode vota na bo mésmu.",
+  "impostorTextConfirmVote": "Konfirma bu votu",
+  "impostorTextDescribeWords": "Diskrebi palavra sen fla-s diretamenti. Diskubri ken ki sta finji.",
+  "impostorTextEliminatedPlayer": "Jogadór eliminadu",
+  "impostorTextEveryonesRoles": "Papel di tudu algen",
+  "impostorTextFinishRevealRoles": "Termina y mostra papel",
+  "impostorTextFirstToSpeak": "Primeru a fala",
+  "impostorTextGameOver": "Jogu termina",
+  "impostorTextHideCard": "Skondi karta",
+  "impostorTextImpostor": "Impostór",
+  "impostorTextImpostorCard": "Abo é impostór. Ka dexa ningen diskubri!",
+  "@impostorTextImpostorCard": {
+    "description": "Social deduction / bluffing game: the impostor must avoid being recognized by other players. 'Blend in' means act inconspicuously, not physically mix substances."
+  },
+  "impostorTextImpostorCounter": "Impostór (sen palavra)",
+  "impostorTextImpostorsWin": "Impostór é igual ô más ki númaru di jogadór ki sobra.",
+  "impostorTextKeyWords": "Palavra-txabi",
+  "impostorTextKeyWordsInfo": "Másimu di un palavra-txabi pa kada dôs jogador normal (ti três). Palavra ta repartidu: kada jogadór ta resebi só un karta.",
+  "impostorTextManualVotingInfo": "Disidi manera di vota pa nhos kabésa. Aplikativu ka ta konta kes votu.",
+  "impostorTextMultipleRounds": "Várias ronda di votason",
+  "impostorTextMultipleRoundsInfo": "Ripiti ti ki tudu impostór for atxadu ô ses númaru for igual a di otus jogadór ki sobra.",
+  "impostorTextNewGame": "Jogu novu",
+  "impostorTextNextPlayer": "Prósimu jogadór",
+  "impostorTextNextRound": "Prósima ronda",
+  "impostorTextPassTo": "Pasa pa",
+  "impostorTextPassVoter": "Pasa aparelhu pa ken ki ta vota. Ningen más ka debe odja skodja.",
+  "impostorTextPlayerCount": "{count} jogadór",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRegular": "Normal",
+  "impostorTextRevealCard": "Mostra karta",
+  "impostorTextRoleLimits": "Impostór: menus ki metadi. Impostór y infiltradu djuntu: no másimu metadi di jogadór.",
+  "impostorTextRoleValue": "Papel: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextRoundNumber": "Ronda {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextSecretCard": "Bu karta sekretu",
+  "impostorTextSecretVoting": "Votason sekretu",
+  "impostorTextSecretVotingInfo": "Kada jogadór ta vota na privadu.",
+  "impostorTextSeeFinalResult": "Odja rizultadu final",
+  "impostorTextSetUpGame": "Konfigura jogu",
+  "impostorTextShowCandidates": "Mostra kandidatu",
+  "impostorTextStartError": "Ka konsigi kumesa jogu. Konfiri konfigurason.",
+  "impostorTextStartGame": "Kumesa jogu",
+  "impostorTextStartSecretVoting": "Kumesa votason sekretu",
+  "impostorTextTimeToGiveClues": "É óra di da pista!",
+  "impostorTextUndercover": "Infiltradu",
+  "impostorTextUndercoverCounter": "Infiltradu (palavra paresidu)",
+  "impostorTextUndercoverInfo": "Infiltradu ta odja un palavra diferenti y e ka sabi se papel.",
+  "impostorTextVoteAgain": "Vota di novu",
+  "impostorTextVotesCount": "{count} votu",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingComplete": "Votason termina.",
+  "impostorTextVotingResults": "Rizultadu di votason",
+  "impostorTextVotingTie": "Inpati: ningen ka ta eliminadu.",
+  "lastPlayer": "Últimu jogadór",
+  "managePlayers": "Jiri jogadór",
+  "managePlayersButton": "Jiri jogadór",
+  "manageTeam": "Jiri ikipa",
+  "mostLikelyUpper": "KEN KI TEN MÁS PRUBABILIDADI?",
+  "myBets": "Nhas aposta:",
+  "nameTooLong": "Nómi ka pode ten más di 15 karakter",
+  "next": "Prósimu",
+  "nextChallenge": "Prósimu dizafiu",
+  "nextPlayer": "Prósimu jogadór",
+  "noBetsYet": "Ainda ka ten aposta",
+  "noChanges": "SEN MUDANSA",
+  "placeYourBets": "Fazi nhos aposta!",
+  "playAgain": "Joga di novu",
+  "playerNameHint": "Nómi di jogadór",
+  "playersLabel": "Jogadór:",
+  "playersReady": "{count, plural, =1{1 jogadór prontu} other{{count} jogadór prontu}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playerWon": "{player} ganha jogu",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "preferenceTitle": "Bu ta preferi?",
+  "previous": "Anteriór",
+  "privacyOptionsTooltip": "Opson di privasidadi",
+  "raceAboutToStart": "Kórida sta pa kumesa!",
+  "redTeam": "Ikipa bermedju",
+  "rewardShop_balance": "Saldu",
+  "rewardShop_billiards": "Bóla di bidjár",
+  "rewardShop_bowling": "Pinu di bowling",
+  "rewardShop_bunny": "Kuedju di Páskua",
+  "rewardShop_buy": "Konpra",
+  "rewardShop_can": "Lata di refrigeranti",
+  "rewardShop_controller": "Komandu di jogu",
+  "rewardShop_dart": "Dártu",
+  "rewardShop_disco": "Bóla di diskoteka",
+  "rewardShop_fortuneWheel": "Roda di sorti",
+  "rewardShop_gift": "Pai Natal",
+  "rewardShop_glass": "Kopu bazi",
+  "rewardShop_heel": "Saltu altu",
+  "rewardShop_horse": "Kabalu",
+  "rewardShop_ice": "Kubu di jelu",
+  "rewardShop_images": "Ikoni di jogadór",
+  "rewardShop_impostor": "Impostór",
+  "rewardShop_joker": "Joker",
+  "rewardShop_linkedPlayers": "Liga jogadór",
+  "rewardShop_manualIcons": "Skodji ikoni di jogadór",
+  "rewardShop_nextRefresh": "Ta atualiza dipôs di {time}",
+  "rewardShop_phone": "Telifoni",
+  "rewardShop_pumpkin": "Bóbora",
+  "rewardShop_soda": "Garafa di refrigeranti",
+  "rewardShop_title": "Lodja di prémiu",
+  "rouletteBlack": "Pretu",
+  "rouletteBlackUpper": "PRETU",
+  "rouletteColorResult": "Kor: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "rouletteColumnOne": "Koluna 1",
+  "rouletteColumnThree": "Koluna 3",
+  "rouletteColumnTwo": "Koluna 2",
+  "rouletteEven": "Par",
+  "rouletteEvenUpper": "PAR",
+  "rouletteFirstDozen": "1–12",
+  "rouletteGreen": "Verdi",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteOdd": "Inpar",
+  "rouletteOddUpper": "INPAR",
+  "roulettePayoutTwoToOne": "2 pa 1",
+  "rouletteRed": "Bermedju",
+  "rouletteRedUpper": "BERMEDJU",
+  "rouletteResult": "Rizultadu di roleta",
+  "rouletteSecondDozen": "13–24",
+  "rouletteThirdDozen": "25–36",
+  "secondsRemaining": "sigundu ki sobra",
+  "skipTimer": "Salta kronómetru",
+  "spinRoulette": "Jira roleta",
+  "startRace": "Kumesa kórida",
+  "startTimer": "Arranka kronómetru",
+  "suitBastos": "Paus",
+  "suitCopas": "Kopa",
+  "suitEspadas": "Spada",
+  "suitOros": "Oru",
+  "supportLicenses": "Sobri Wombo Combo",
+  "supportOnlineProjects": "Bu pode djuda-m mante nhas prujetu online!",
+  "supportOpenLinkFailed": "Ka konsigi abri link.",
+  "supportOtherProjects": "Otru prujetu",
+  "supportProjectTooltip": "Suporta prujetu",
+  "tapAnywhereToContinue": "Toka na kualker lugar pa kontinua",
+  "tapDiceToRoll": "Toka na dadu\npa lansa",
+  "tapToSkip": "Toka pa salta",
+  "teams": "Ikipa",
+  "thanksForPlaying": "Brigadu pa joga Wombo Combo!",
+  "timeUp": "Ténpu kaba!",
+  "truthTitle": "Verdadi",
+  "truthUpper": "VERDADI",
+  "turnOf": "Bês di:",
+  "versusTextArmWrestle": "Luta di brasu",
+  "versusTextArmWrestleInfo": "Poi kotovelu riba di un meza firmi, djunta mon y tenta baxa mon di otru jogadór. Para logu si ta doi.",
+  "versusTextBetPrompt": "Ken ki bu ta atxa ma ta ganha? Fazi bu aposta!",
+  "versusTextBlackjack": "Blackjack",
+  "versusTextBlackjackHit": "Tira karta",
+  "versusTextBlackjackInfo": "Kada jogadór ta resebi dôs karta. Tira más ô para. Total más altu sen pasa di 21 ta ganha.",
+  "minigamesTitle": "Minijogu",
+  "versusTextConnectFour": "Kuatu na linha",
+  "versusTextConnectFourInfo": "Larga un pessa na un koluna. Fazi un linha ku kuatu pessa di ladu, di baxu-riba ô na diagonal pa ganha.",
+  "versusTextSlidingTicTacToe": "Jogu di galu ku pessa ki ta mexe",
+  "versusTextSlidingTicTacToeInfo": "Poi três pessa kada un, dipôs joga ti sinku movimentu kada un. Mexe un di bus pessa pa kualker kaza bazi. Três na linha ta ganha. Si non, fika inpati dipôs di oitu bês kada un.",
+  "versusTextSelectPiece": "Skodji un pessa",
+  "versusTextSelectDestination": "Skodji un kaza bazi",
+  "versusTextBrisca": "Biska",
+  "versusTextBriscaInfo": "Três karta kada un, três ronda. Trunfu más altu ta ganha, si ka ten, karta más altu di naipi di primeru karta. Ken ki ganha ta kumesa ronda siginti.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Ken ki ganha más ronda ta ganha.",
+  "versusTextBriscaTrump": "Trunfu",
+  "versusTextBriscaShowHand": "Mostra nhas karta",
+  "versusTextBriscaNextTrick": "Prósima ronda",
+  "versusTextSecretSum": "Soma sekretu",
+  "versusTextSecretSumInfo": "Kada jogadór ta skodji na segredu un númeru di 1 ti 3 y ta adivinha soma di kes dôs númeru, di 2 ti 6. Adivinhason más pértu ta ganha. Distánsia igual é inpati.",
+  "versusTextSecretNumber": "Númeru sekretu",
+  "versusTextTotalGuess": "Adivinha soma",
+  "versusTextConfirmChoice": "Konfirma",
+  "versusTextBlackjackStand": "Para",
+  "versusTextBoardMatch": "---- y ---- ta infrenta kunpanheru na ****",
+  "versusTextCard": "Karta",
+  "versusTextCardMatch": "Karta igual",
+  "versusTextCardMatchCorrect": "Sértu! +1",
+  "versusTextCardMatchFalse": "Erradu! -1",
+  "versusTextCardMatchInfo": "Odja kes dôs karta duranti 20 sigundu. Ora ki kes dôs valor for igual, toka na bu buton antis di otru jogadór. Primeru toke sértu ta da 1 pontu; toke ku valor diferenti ta tira 1 pontu. Ken ki ten más pontu ta ganha.",
+  "versusTextCardMatchRound": "Par",
+  "versusTextCardMatchTap": "IGUAL!",
+  "versusTextCardRank": "valor",
+  "versusTextCell": "Kaza",
+  "versusTextClockPass": "Pasa telifoni pa",
+  "versusTextClockRunning": "Ténpu sta skondidu. Para más pértu pusível di sinku sigundu.",
+  "versusTextClockStart": "Arranka kronómetru",
+  "versusTextClockStop": "PARA!",
+  "versusTextClockTarget": "Alvu: 5.000 s",
+  "versusTextClover": "trevu",
+  "versusTextCoin": "mueda",
+  "versusTextCrown": "koroa",
+  "versusTextDanceDuel": "Batalha di dansa",
+  "versusTextDanceDuelInfo": "Nhos dôs ta dansa 20 sigundu ku un múzika ô ritmu skodjidu pa grupu. Otu algen ta skodji ken ki ganha.",
+  "versusTextDiamond": "losangu",
+  "versusTextDiceDuel": "Duélu di dadu",
+  "versusTextDiceDuelInfo": "Kada jogadór ta lansa un dadu. Valor más altu ta ganha; valor igual é inpati.",
+  "versusTextDiceRoll": "Lansa dadu",
+  "versusTextDraw": "Inpati!",
+  "versusTextEmptyCell": "bazi",
+  "versusTextFaceDown": "karta viradu pa baxu",
+  "versusTextFashionShow": "Duélu di disfili",
+  "versusTextFashionShowInfo": "Kada un na se bês ta fazi disfili más orijinal. Kada un ten ti 20 sigundu. Grupu ta vota na midjor disfili.",
+  "versusTextFlexibilityDuel": "Duélu di flesibilidadi",
+  "versusTextFlexibilityDuelInfo": "Fika na pé ku djudju streitu y tenta toka na punta di pé. Ken ki txiga más londji sen dobra djudju ta ganha. Ka forsa.",
+  "versusTextFloorRaceDuel": "Kórida na txon",
+  "versusTextFloorRaceDuelInfo": "Na un txon livri y siguru, nhos dôs ta deta ku pé djuntu y brasu a ladu di korpu. Kori sen lebanta pa un linha di txigada pértu ki nhos skodji. Para si ka sta konfortável.",
+  "versusTextHeart": "korason",
+  "versusTextHigher": "Más altu",
+  "versusTextHigherContinue": "Prósima karta",
+  "versusTextHigherCorrect": "Sértu!",
+  "versusTextHigherLower": "Más altu ô más baxu",
+  "versusTextHigherLowerInfo": "Pega telifoni un di kada bês. Kada jogadór ta preve si prósima karta ta ben más altu ô más baxu, sinku bês. Ás é más altu; ken ki adivinha más ta ganha.",
+  "versusTextHigherPass": "Pasa telifoni pa",
+  "versusTextHigherProgress": "Prividison",
+  "versusTextHigherReady": "Mostra nha karta",
+  "versusTextHigherWrong": "Ka é!",
+  "versusTextHighFive": "Duélu di refleksu",
+  "versusTextHighFiveInfo": "Stendi nhos mon. Kada jogadór ten três tentátiva pa toka na mon di otru antis ki el tira mon. Troka papel dipôs di kada tentátiva.",
+  "versusTextJokeDuel": "Duélu di piada mariadu",
+  "versusTextJokeDuelInfo": "Kada un na se bês ta konta piada malu sen ri. Primeru ki ri ta perde. Si ningen ka ri, grupu ta skodji ken ki más grasa.",
+  "versusTextLightFalseStart": "Partida falsu",
+  "versusTextLightFinished": "Terminadu",
+  "versusTextLightNoReaction": "Sen riason",
+  "versusTextLightNow": "BAI!",
+  "versusTextLightPress": "TOKA!",
+  "versusTextLightWait": "SPERA",
+  "versusTextLower": "Más baxu",
+  "versusTextMatched": "igual",
+  "versusTextMemory": "Memória",
+  "versusTextMemoryInfo": "Atxa par igual. Kada par ki bu atxa ta da-u más un bês.",
+  "versusTextObjectFlirtDuel": "Duélu di flérti ku objetu",
+  "versusTextObjectFlirtDuelInfo": "Kada jogadór ta fazi un elojiu kreativu y ku grasa pa un objetu sen bida, sima un lanpada ô almofada. Grupu ta vota na atuason más divirtidu.",
+  "versusTextOddsEvens": "Par ô inpar",
+  "versusTextOddsEvensInfo": "Skodji par ô inpar, dipôs nhos dôs ta mostra di 0 ti 5 dedu na mésmu ténpu. Soma pa odja ken ki ganha.",
+  "versusTextParanormalStoryDuel": "Stória paranormal",
+  "versusTextParanormalStoryDuelInfo": "Kada jogadór ta konta se stória más stranhu, paranormal ô misteriozu. Grupu ta vota na stória más inpresionanti.",
+  "versusTextPerfectTimer": "Kronómetru perfeitu",
+  "versusTextPerfectTimerInfo": "Kada jogadór ten ki para kronómetru skondidu, na segredu, más pértu pusível di 5.000 sigundu. Pasa telifoni entri bês. Ken ki fika más pértu ta ganha.",
+  "versusTextPoker": "Póker ku 5 karta",
+  "versusTextPokerDraw": "Konfirma mon",
+  "versusTextPokerIntro": "Kada jogadór ta resebi sinku karta y pode troka ti três. Midjor mon ta ganha. Pasa telifoni kada bês.",
+  "versusTextPokerPass": "Pasa telifoni pa jogadór di nómi indikadu. Só el debe mostra ses karta.",
+  "versusTextPokerReveal": "Mostra nhas karta",
+  "versusTextPokerSelection": "Skodji ti três karta pa troka, ô fika ku tudu sinku.",
+  "versusTextPong": "Retro Pong",
+  "versusTextPongField": "Pong na vertikal. Disliza barra di riba ô di baxu na orizontal.",
+  "versusTextPongInfo": "Kada jogadór ta kontrola barra na se pontu di telifoni. Primeru a 3 pontu ta ganha.",
+  "versusTextPrecision": "Prizison",
+  "versusTextPrecisionAttempt": "Tentátiva",
+  "versusTextPrecisionInfo": "Kada jogadór ta para se markadór ki sta mexe más pértu pusível di sentru. Nhos ten 3 tentátiva kada un y 15 sigundu na total. Kada tentátiva ta da ti 100 pontu; total más altu ta ganha.",
+  "versusTextPrecisionLast": "Última tentátiva",
+  "versusTextPrecisionPoints": "pontu",
+  "versusTextPrecisionStop": "PARA!",
+  "versusTextPrecisionTarget": "Para markadór ki sta mexe na sentru",
+  "versusTextPushUpDuel": "Duélu di fleksion",
+  "versusTextPushUpDuelInfo": "Nhos dôs fazi másimu di fleksion kontroladu duranti 20 sigundu. Konta só kes ripitison fetu sertu; ken ki fazi más ta ganha. Para si bu sinti dor.",
+  "versusTextRockPaper": "Pedra, papel, tizora",
+  "versusTextRockPaperInfo": "Na três, nhos dôs ta mostra pedra, papel ô tizora. Ken ki ganha dôs di três ta ganha.",
+  "versusTextSpade": "spada",
+  "versusTextSquatDuel": "Duélu di agaxamentu",
+  "versusTextSquatDuelInfo": "Nhos dôs fazi másimu di agaxamentu kontroladu duranti 20 sigundu. Konta só kes ki fetu sertu; ken ki fazi más ta ganha. Para si bu sinti dor.",
+  "versusTextStaring": "Duélu di odjadu",
+  "versusTextStaringInfo": "Odja kunpanheru na odju. Primeru ki piska ô ri ta perde.",
+  "versusTextStart": "Kumesa",
+  "versusTextTap": "TOKA!",
+  "versusTextTapRace": "Kórida di toke",
+  "versusTextTapRaceInfo": "Kada jogadór ta toka na se buton más rápidu pusível duranti 10 sigundu. Ken ki ten más pontu ta ganha.",
+  "versusTextThumbWar": "Luta di pulgár",
+  "versusTextThumbWarInfo": "Nhos pega mon un di otru y tenta prende pulgár di otru duranti três sigundu.",
+  "versusTextTicTacToe": "Jogu di galu",
+  "versusTextTicTacToeInfo": "Joga un di kada bês. Fazi linha di três pa ganha.",
+  "versusTextTrafficLight": "Semáforu",
+  "versusTextTrafficLightInfo": "Spera verdi, dipôs toka na bu buton. Toka na bermedju é partida falsu y bu ta perde. Riason más rápidu ta ganha.",
+  "versusTextTurn": "Bês:",
+  "versusTextTwerkDuel": "Duélu di twerk",
+  "versusTextTwerkDuelInfo": "Kada jogadór ta dansa un twerk kurtu. Grupu ta vota na atuason más orijinal; ningen ka obrigadu partisipa.",
+  "versusTextVersus": "Duélu",
+  "versusTextVs": "VS",
+  "versusTextWanted": "Prukuradu",
+  "versusTextWantedFind": "Atxa",
+  "versusTextWantedInfo": "Atxa kes 3 ikoni igual entri 35 imajen ki sta mexe na bu kanpu. Primeru ki atxa tudu três ta ganha. Dipôs di 20 sigundu, pontu más altu ta ganha; pontu igual é inpati.",
+  "versusTextWins": "ganha!",
+  "volumeTooltip": "Volume",
+  "wait": "Spera...",
+  "webLoadGamesFailed": "Ka konsigi karrega jogu. Konfiri bu konéson.",
+  "whatDoYouPreferUpper": "BU TA PREFERI?",
+  "yoNuncaUpper": "N NUNKA...",
+  "rewardShop_reorderPlayers": "Muda órdi di jogadór",
+  "rewardShop_statistics": "Statístika di jogu",
+  "rewardShop_bottleGame": "Jira garafa",
+  "rewardShop_playTime": "Ténpu di jogu",
+  "rewardShop_features": "Funson",
+  "gameStats_progress": "Progresu di jogu",
+  "gameStats_activity": "Kantu ki N joga?",
+  "gameStats_time": "Ténpu",
+  "gameStats_totalTime": "Ténpu total",
+  "gameStats_prompts": "Frazi",
+  "gameStats_gamesAndSpins": "Jogu y jirada",
+  "gameStats_boardSpaces": "Kaza di tabuleru",
+  "gameStats_group": "Nha grupu",
+  "gameStats_groupSize": "Tamanhu di grupu",
+  "gameStats_groupPlayers": "Bu ta joga ku ken?",
+  "gameStats_averagePlayers": "Média di jogadór",
+  "gameStats_noData": "Ainda ka ten dadu",
+  "gameStats_versusDraws": "Inpati di duélu",
+  "gameStats_versusMatches": "Jogu pa kada modu di duélu",
+  "gameStats_trackingNotice": "Kontadór novu ta kumesa rejista dadu a partir di es atualizason.",
+  "gameStats_spins": "Jirada",
+  "rouletteModeForFun": "Só pa diverti"
+}

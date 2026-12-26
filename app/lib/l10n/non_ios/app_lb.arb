@@ -1,0 +1,73 @@
+{
+  "@@locale": "lb",
+  "achievementDescription_wombo_combo_bottoms_up": "Entdeck all d'Drénkaufgaben.",
+  "achievementDescription_wombo_combo_rulebook": "Entdeck all d'Reegelen.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Ex!",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo-Reegelbuch",
+  "boardModeNormal": "Normal",
+  "boardModeWithAlcohol": "Mat Alkohol",
+  "cellRuleTitle": "Reegel",
+  "cheers": "Prost 🍻",
+  "communistRoundContent": "KOMMUNISTESCH RONN ☭, wann ee Spiller drénke muss, drénken der all",
+  "communistRoundTitle": "KOMMUNISTESCH RONN!",
+  "drinkActionTitle": "Ex drénken!",
+  "drinkForEachMissing": "Drénk fir all eenzel Äntwert, déi s du net weess",
+  "drinkingRules": "Drénkreegelen",
+  "drinksHidalgos": "{count, plural, =1{DRÉNK 1 GLAS} other{DRÉNK {count} GLIESER}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{DRÉNK 1 SCHLUCK} other{DRÉNK {count} SCHLÉCK}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Drénk!",
+  "everyoneDrinks": "Alleguer drénken!",
+  "everyoneFinishesDrink": "Alleguer drénken hiert Glas eidel!",
+  "frikiQuestionPenalty": "Wien näischt weess oder eng Äntwert widderhëlt, drénkt säi Glas eidel",
+  "hidalgoCount": "{count, plural, =1{1 Glas} other{{count} Glieser}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "D'Ekipp déi verléiert drénkt",
+  "preferenceExplanation": "Alleguer äntweren, d'Minoritéit drénkt",
+  "selectedPlayerDrinks": "De gewielte Spiller drénkt",
+  "sipCount": "{count, plural, =1{1 Schluck} other{{count} Schléck}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "Wien dat scho gemaach huet oder deem dat geschitt ass, drénkt! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{GEWËNNT 1 GLAS FIR ZE VERDEELEN} other{GEWËNNT {count} GLIESER FIR ZE VERDEELEN}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{GEWËNNT 1 SCHLUCK FIR ZE VERDEELEN} other{GEWËNNT {count} SCHLÉCK FIR ZE VERDEELEN}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rouletteModeShots": "Shots"
+}

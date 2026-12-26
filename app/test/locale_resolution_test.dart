@@ -37,4 +37,25 @@ void main() {
       expect(find.text(english), findsOneWidget);
     }
   });
+
+  testWidgets('new game languages use their own UI and script direction', (tester) async {
+    for (final tag in ['kaa', 'mni', 'mni_Mtei', 'rif', 'rif_Tfng', 'mnw', 'lb', 'crs', 'kea', 'mfe', 'ug', 'ug_Cyrl']) {
+      final locale = SystemLocaleResolver.localeFromTag(tag);
+      final l10n = AppLocalizations(locale);
+      expect(l10n.appearanceTitle, isNot(AppLocalizations(const Locale('en')).appearanceTitle), reason: tag);
+      await tester.pumpWidget(WidgetsApp(
+        color: const Color(0xFF000000),
+        locale: locale,
+        supportedLocales: AppLocalizations.supportedLocales,
+        localizationsDelegates: AppLocalizations.localizationsDelegates,
+        builder: (context, _) {
+          expect(Directionality.of(context), tag == 'ug' ? TextDirection.rtl : TextDirection.ltr, reason: tag);
+          return Text(AppLocalizations.of(context)!.appearanceTitle);
+        }
+      ));
+      await tester.pumpAndSettle();
+      expect(find.text(l10n.appearanceTitle), findsOneWidget, reason: tag);
+    }
+  });
+
 }

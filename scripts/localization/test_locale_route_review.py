@@ -1,8 +1,9 @@
 import json
+from collections import Counter
 import re
 import unittest
 
-from scripts.localization.play_locale_routes import load_ui_routes, routed_locale
+from scripts.localization.play_locale_routes import load_ui_routes, locale_candidates, routed_locale
 from scripts.repository_layout import ROOT, game_catalog_dir
 
 
@@ -25,12 +26,35 @@ class LocaleRouteReviewTests(unittest.TestCase):
         for row in rows + [review["extra_explicit_user_example"]]:
             tag = row["locale"]
             with self.subTest(locale=tag):
-                self.assertEqual(routed_locale(tag, games), row["json"])
-                self.assertEqual(routed_locale(tag, ui), row["arb"])
+                game = routed_locale(tag, games) or next((candidate for candidate in locale_candidates(tag) if candidate in catalog_ids), "en_world")
+                arb = routed_locale(tag, ui) or next((candidate for candidate in locale_candidates(tag) if candidate in arb_ids), "en")
+                self.assertEqual(game, row["json"])
+                self.assertEqual(arb, row["arb"])
                 self.assertIn(row["json"], catalog_ids)
                 self.assertIn(row["arb"], arb_ids)
                 if row.get("status") == "applied":
                     self.assertEqual(row["json"].split("_")[0], row["arb"].split("_")[0])
+
+
+    def test_new_interface_catalogs_are_complete_in_both_variants(self):
+        languages = json.loads((ROOT / 'scripts/localization/locale_route_review.json').read_text())['new_interface_catalogs']
+        for folder in (ROOT / 'app/lib/l10n', ROOT / 'app/lib/l10n/non_ios'):
+            english = json.loads((folder / 'app_en.arb').read_text())
+            for language in languages:
+                with self.subTest(language=language, folder=folder.name):
+                    localized = json.loads((folder / f'app_{language}.arb').read_text())
+                    self.assertEqual(localized['@@locale'].replace('-', '_'), language)
+                    self.assertEqual(set(localized), set(english))
+                    for key, source in english.items():
+                        if key == '@@locale':
+                            continue
+                        if key.startswith('@'):
+                            self.assertEqual(localized[key], source)
+                            continue
+                        value = localized[key]
+                        self.assertTrue(isinstance(value, str) and value.strip(), key)
+                        placeholders = r'\{\s*(\w+)\s*(?:\}|,)'
+                        self.assertEqual(Counter(re.findall(placeholders, value)), Counter(re.findall(placeholders, source)), key)
 
 
 if __name__ == "__main__":

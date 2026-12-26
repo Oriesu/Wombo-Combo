@@ -22,6 +22,15 @@ const Map<String, String> _clearRegionCodes = <String, String>{
 };
 
 const Map<String, String> _catalogLanguageNames = <String, String>{
+  'crs': 'Kreol Seselwa',
+  'kaa': 'Qaraqalpaq tili',
+  'kea': 'Kriolu Kabuverdianu',
+  'lb': 'Lëtzebuergesch',
+  'mfe': 'Kreol Morisien',
+  'mni': 'মৈতৈলোন / ꯃꯤꯇꯩꯂꯣꯟ',
+  'mnw': 'ဘာသာမန်',
+  'rif': 'Tarifit',
+  'ug': 'ئۇيغۇرچە',
   'thl': 'Tharu (Dangaura / Madhya-Purbiya)',
   'thq': 'Madhya-Purbiya Tharu',
   'thr': 'Rana Tharu'

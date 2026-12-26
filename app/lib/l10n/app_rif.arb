@@ -1,0 +1,589 @@
+{
+  "@@locale": "rif",
+  "achievementDescription_christmas_list_switch": "Beddel amurar zeg lista n warraw ifulkin ɣer lista n warraw ireɛfen n Baba Noël, di řɛid n Noël.",
+  "achievementDescription_countdown_100": "Af 100 n ttaḥddiyat n 3, 2, 1...!",
+  "achievementDescription_countdown_300": "Af 300 n ttaḥddiyat n 3, 2, 1...!",
+  "achievementDescription_countdown_all": "Af meṛṛa ttaḥddiyat n 3, 2, 1...!",
+  "achievementDescription_daredevil_100": "Af 100 n ttaḥddiyat.",
+  "achievementDescription_daredevil_all": "Af meṛṛa ttaḥddiyat.",
+  "achievementDescription_easter_eggs": "Af sebɛa n tmellařin yeffren di řɛid n Pâques.",
+  "achievementDescription_filthy_rich": "Ɣarec 1,000 n ineqqiḍen di yict n řweqt.",
+  "achievementDescription_generic_321_played": "Urar 3, 2, 1...!",
+  "achievementDescription_generic_all_played": "Jarrab meṛṛa řanwaɛ n wurar.",
+  "achievementDescription_generic_impostor_played": "Urar Amxadaɛ ict n tikkelt.",
+  "achievementDescription_generic_most_likely_played": "Urar Wi i imezgan ad igg...?",
+  "achievementDescription_generic_never_played": "Urar Necc qebda war...",
+  "achievementDescription_generic_teams_played": "Urar Ttaḥddiyat n yigrawen.",
+  "achievementDescription_generic_terrible_played": "Urar Ixḍiyaren iweɛren.",
+  "achievementDescription_generic_truth_dare_played": "Urar Tidet neɣ ttaḥddiyt.",
+  "achievementDescription_generic_versus_played": "Urar Wa mgal wa ict n tikkelt.",
+  "achievementDescription_halloween_jokers": "Ẓhar rebɛa n Joker n Halloween zeg tnayen n tigrumin n lkarṭat.",
+  "achievementDescription_horse_race_four_suits": "Rbeḥ s kuř ijjen zi rebɛa n řanwaɛ n lkarṭat.",
+  "achievementDescription_horse_race_played": "Bda ssibaq n yayyisan.",
+  "achievementDescription_impostor_100": "Af 100 n wawalen yemgaraden n yimuraren iɛadiyen di Amxadaɛ.",
+  "achievementDescription_impostor_all": "Af meṛṛa awalen n yimuraren iɛadiyen di Amxadaɛ.",
+  "achievementDescription_impostor_role_master": "Di Amxadaɛ, rbeḥ am amurar iɛadi, am amxadaɛ u am amurar yeffren, s ijjen n umurar.",
+  "achievementDescription_minigame_explorer": "Urar meṛṛa řurarat imeẓẓyanen di tneɣrit n wurar.",
+  "achievementDescription_most_likely_legend": "Af meṛṛa isteqsiyen n Wi i imezgan ad igg...?",
+  "achievementDescription_never_100": "Af 100 n wawalen n Necc qebda war...",
+  "achievementDescription_never_300": "Af 300 n wawalen n Necc qebda war...",
+  "achievementDescription_never_500": "Af 500 n wawalen n Necc qebda war...",
+  "achievementDescription_never_all": "Af meṛṛa awalen n Necc qebda war...",
+  "achievementDescription_roulette_master_of_gambling": "Rbeḥ rrahan x 0 di rruleta.",
+  "achievementDescription_roulette_place_your_bets": "Urar rruleta ict n tikkelt.",
+  "achievementDescription_team_challenge_champion": "Af meṛṛa ttaḥddiyat n yigrawen.",
+  "achievementDescription_terrible_decisions_expert": "Af meṛṛa ixḍiyaren iweɛren.",
+  "achievementDescription_truth_seeker": "Af meṛṛa isteqsiyen n tidet.",
+  "achievementDescription_wombo_combo_champion": "Kemmer urar n Wombo Combo.",
+  "achievementDescription_wombo_combo_geek": "Af meṛṛa isteqsiyen n geek.",
+  "achievementEasterEgg": "Tamellařt n Pâques teffren",
+  "achievementsCount": "{completed} zi {total} ẓharen",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "achievementsLoadError": "War nezmir ca ad neẓer mani tewḍeḍ.",
+  "achievementsLocked": "Iqqen",
+  "achievementsPlayUnavailable": "Google Play Games war ittexdem ca. Tzemred ad teẓred dagi min teggid.",
+  "achievementsRefreshProgress": "Ẓer mani tewḍeḍ ɛawed",
+  "achievementsTitle": "Min teggid",
+  "achievementsUnlocked": "Yeldi",
+  "achievementTitle_christmas_list_switch": "Noël: Warraw ifulkin neɣ ireɛfen?",
+  "achievementTitle_countdown_100": "3, 2, 1...!: Amaynu",
+  "achievementTitle_countdown_300": "3, 2, 1...!: Issen",
+  "achievementTitle_countdown_all": "3, 2, 1...!: Asṭura",
+  "achievementTitle_daredevil_100": "Tidet neɣ ttaḥddiyt: Ur tteggwed",
+  "achievementTitle_daredevil_all": "Tidet neɣ ttaḥddiyt: Ur tteggwed II",
+  "achievementTitle_easter_eggs": "Pâques: Aṣeyyad n tmellařin",
+  "achievementTitle_filthy_rich": "Amɣni bezzaɛ",
+  "achievementTitle_generic_321_played": "3, 2, 1...!: Yebda řḥisab",
+  "achievementTitle_generic_all_played": "Amurar n meṛṛa řanwaɛ n řemɛecra",
+  "achievementTitle_generic_impostor_played": "Amxadaɛ: Ddunnub xafec",
+  "achievementTitle_generic_most_likely_played": "Wi i imezgan ad igg...?: Axḍar amezwaru",
+  "achievementTitle_generic_never_played": "Necc qebda war...: Ddurt tamezwarut",
+  "achievementTitle_generic_teams_played": "Ttaḥddiyat n yigrawen: Amurar n ugraw",
+  "achievementTitle_generic_terrible_played": "Ixḍiyaren iweɛren: Axḍar iweɛren",
+  "achievementTitle_generic_truth_dare_played": "Tidet neɣ ttaḥddiyt: Nnuba nnec",
+  "achievementTitle_generic_versus_played": "Wa mgal wa: Tamezwarut n umennuɣ",
+  "achievementTitle_halloween_jokers": "Rebɛa n Joker n taggara n ddunit",
+  "achievementTitle_horse_race_four_suits": "Ssibaq n yayyisan: Rebɛa n řanwaɛ",
+  "achievementTitle_horse_race_played": "Ssibaq n yayyisan: Xett n řbidaya",
+  "achievementTitle_impostor_100": "Amxadaɛ: Iteqnen řḥila",
+  "achievementTitle_impostor_all": "Amxadaɛ: Asṭura",
+  "achievementTitle_impostor_role_master": "Iteqnen meṛṛa řadwar",
+  "achievementTitle_minigame_explorer": "Amurar n wurarat imeẓẓyanen",
+  "achievementTitle_most_likely_legend": "Asṭura n Wi i imezgan ad igg...?",
+  "achievementTitle_never_100": "Necc qebda war...: Amaynu",
+  "achievementTitle_never_300": "Necc qebda war...: Amurar i dima itturaren",
+  "achievementTitle_never_500": "Necc qebda war...: Issen",
+  "achievementTitle_never_all": "Necc qebda war...: Asṭura",
+  "achievementTitle_roulette_master_of_gambling": "Rruleta: Iteqnen řrahan",
+  "achievementTitle_roulette_place_your_bets": "Rruleta: Ggem rrahan",
+  "achievementTitle_team_challenge_champion": "Amrabiḥ n ttaḥddiyat n yigrawen",
+  "achievementTitle_terrible_decisions_expert": "Iteqnen ixḍiyaren iweɛren",
+  "achievementTitle_truth_seeker": "Tidet neɣ ttaḥddiyt: Yettnadin xef tidet",
+  "achievementTitle_wombo_combo_champion": "Amrabiḥ n Wombo Combo",
+  "achievementTitle_wombo_combo_geek": "Geek n Wombo Combo",
+  "add": "Rnu",
+  "addNamesHint": "Rnu ismawen",
+  "addNamesUnlockModes": "Rnu imuraren bac ad ẓharen řanwaɛ niḍen, ttaḥddiyat d isteqsiyen",
+  "adultWarning": "Di řaplikasyun-a řḥwayej n řkbar d wawal xef ccṛab. D i řkbar waḥdes.",
+  "appearanceApply": "Gg-it",
+  "appearanceBlue": "Azegzaw n igenna",
+  "appearanceButton": "Lbuṭun {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "appearanceDarkMode": "Tiẓri taberkant",
+  "appearanceEventInterface": "Tiẓri n řmunasaba",
+  "appearanceGreen": "Azegzaw n řḥcic",
+  "appearanceInvalidColor": "War irixxi ca amellal neɣ aberkan.",
+  "appearanceLightColor": "Llun n tẓri ifawen",
+  "appearanceNormalOnly": "I tẓri n kuř nhar waḥdes; řmunasabat ad qqiment s llwan nnsent.",
+  "appearanceRed": "Azeggwaɣ",
+  "appearanceTitle": "Tiẓri",
+  "appStartupFailed": "War yezmir Wombo Combo ad ibda.\n{error}",
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "back": "Ɣer deffir",
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "betOnWinningHorse": "Gg rrahan x ayyis i teɣřed ad irbeḥen",
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "blueTeam": "Agraw azegzaw",
+  "bugReportAdditionalInfoHint": "Min i d-yeḍran? Min i tuɣed tteɛssad ad yeḍra?",
+  "bugReportAdditionalInfoLabel": "Řmeɛlumat niḍen",
+  "bugReportCategoryFunctionality": "Amecwar n řaplikasyun",
+  "bugReportCategoryOther": "Niḍen",
+  "bugReportCategoryTranslation": "Asuqel",
+  "bugReportDiagnosticsNote": "Řmeɛlumat teknik n sskrin diřweqt ad sɛeddant weḥdsent. Ismawen n yimuraren war tt-senṭaḍen ca.",
+  "bugReportSend": "Ssuzen cabar",
+  "bugReportSendFailed": "War nezmir ca ad nessuzen cabar",
+  "bugReportSendFailedCopied": "War nessuzen ca cabar. Igg di clipboard n téléphone.",
+  "bugReportSending": "Ittessuzen…",
+  "bugReportSent": "Cabar itessuzen mliḥ",
+  "bugReportTitle": "Ini-aneɣ xef lɣelṭa",
+  "bugReportTypeLabel": "Nnuɛ n lɣelṭa",
+  "cellChallengeTitle": "Ttaḥddiyt",
+  "cellGeekQuestionTitle": "Asteqsi n geek",
+  "cellLabel": "Tixxamt:",
+  "cellNumber": "Tixxamt {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "Min tbeddled itteḥfaḍ weḥdes",
+  "choose": "Xḍar:",
+  "christmasGoodTeam": "Arraw ifulkin",
+  "christmasNaughtyTeam": "Arraw ireɛfen",
+  "congratulations": "Mbruk!",
+  "continueButton": "Kemmer",
+  "currentPlayers": "Imuraren ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dareUpper": "TTAḤDDIYT",
+  "deck": "Agrum n lkarṭat",
+  "deckCards": "{count, plural, =0{0 n lkarṭat} =1{1 n lkarṭa} other{{count} n lkarṭat}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "discards": "Lkarṭat ittwerrmen",
+  "drawCard": "Kkes lkarṭa",
+  "duplicateName": "Isem-a yella yakan",
+  "empty": "D axawi",
+  "enterName": "Ari isem",
+  "everyoneWins": "Meṛṛa rebbḥen!",
+  "firstPlayer": "Amurar amezwaru",
+  "fortuneWheel": "Tarra n zzher",
+  "game321Drink": "3, 2, 1...!",
+  "gameBoardNotConfigured": "Lɣelṭa: ṭṭabřa n wurar war theggi ca",
+  "gameDrinkRoulette": "Rruleta",
+  "gameHorseRace": "Ssibaq n yayyisan",
+  "gameImpostor": "Amxadaɛ",
+  "gameMostLikely": "Wi i imezgan ad igg...?",
+  "gameTerribleDecisions": "Ixḍiyaren iweɛren",
+  "gameTruthDare": "Tidet neɣ ttaḥddiyt",
+  "gameWomboCombo": "Wombo Combo",
+  "gameYoNunca": "Necc qebda war...",
+  "homeWidgetFirstLaunch": "Řzem ad teřzmed řaplikasyun ict n tikkelt bac ad ixdem widget",
+  "horseRaceProgressA11y": "{suit}: řmarḥala {position} zi {total}",
+  "@horseRaceProgressA11y": {
+    "placeholders": {
+      "suit": {
+        "type": "String"
+      },
+      "position": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextAllImpostorsFound": "Meṛṛa imxadaɛen ufin!",
+  "impostorTextAtLeastThree": "Řzem ɛřa lqell 3 n yimuraren.",
+  "impostorTextBeginDiscussion": "Bda ameslay",
+  "impostorTextChooseElimination": "Xḍar wi i texsed ad tkkesed. War tzemred ca ad tvotiḍ xef yixf nnec.",
+  "impostorTextConfirmVote": "Ṯebbet lvot",
+  "impostorTextDescribeWords": "Ṣṣef awalen bla ma tennid-ten. Af wi i ittxadaɛen.",
+  "impostorTextEliminatedPlayer": "Amurar iffɣen",
+  "impostorTextEveryonesRoles": "Řadwar n meṛṛa",
+  "impostorTextFinishRevealRoles": "Kemmer u ẓhar řadwar",
+  "impostorTextFirstToSpeak": "Amezwaru i issiwal",
+  "impostorTextGameOver": "Yekfa wurar",
+  "impostorTextHideCard": "Ffer lkarṭa",
+  "impostorTextImpostor": "Amxadaɛ",
+  "impostorTextImpostorCard": "Cek d amxadaɛ. War ttejjiḍ ula d ḥedd ad issen!",
+  "@impostorTextImpostorCard": {
+    "description": "Social deduction / bluffing game: the impostor must avoid being recognized by other players. 'Blend in' means act inconspicuously, not physically mix substances."
+  },
+  "impostorTextImpostorCounter": "Imxadaɛen (bla awař)",
+  "impostorTextImpostorsWin": "Imxadaɛen qadden imuraren iqqimen neɣ kteṛ zzaysen.",
+  "impostorTextKeyWords": "Awalen n ssirr",
+  "impostorTextKeyWordsInfo": "Ɛřa lkteṛ ijjen n wawal n ssirr i kuř tnayen n yimuraren iɛadiyen (ar 3). Kuř amurar ad yaweḍ ict n lkarṭa waḥdes.",
+  "impostorTextManualVotingInfo": "Xḍarem cekniw mammec ad tvotim. Řaplikasyun war tettjemmeɛ ca lvotat-a.",
+  "impostorTextMultipleRounds": "Bezzaf n ddurat n lvot",
+  "impostorTextMultipleRoundsInfo": "Ɛawed armi ad tafem meṛṛa imxadaɛen neɣ ad qadden imuraren niḍen iqqimen.",
+  "impostorTextNewGame": "Urar amaynu",
+  "impostorTextNextPlayer": "Amurar i d-iteddun",
+  "impostorTextNextRound": "Ddurt i d-iteddun",
+  "impostorTextPassTo": "Fki ɣer",
+  "impostorTextPassVoter": "Fki téléphone i wenni ad ivoti. War ilaq ca i ḥedd niḍen ad iẓer axḍar nnes.",
+  "impostorTextPlayerCount": "{count} n yimuraren",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRegular": "Iɛadi",
+  "impostorTextRevealCard": "Ẓhar lkarṭa",
+  "impostorTextRoleLimits": "Imxadaɛen: ddaw n nneṣ, war d nneṣ ca. Imxadaɛen d win yeffren jmiɛ: ɛřa lkteṛ nneṣ n yimuraren.",
+  "impostorTextRoleValue": "Ddawr: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextRoundNumber": "Ddurt {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextSecretCard": "Lkarṭa nnec teffren",
+  "impostorTextSecretVoting": "Lvot yeffren",
+  "impostorTextSecretVotingInfo": "Kuř amurar ad ivoti iman nnes bla ma iẓer-it ḥedd.",
+  "impostorTextSeeFinalResult": "Ẓer nnatija taneggarut",
+  "impostorTextSetUpGame": "Heggi urar",
+  "impostorTextShowCandidates": "Ẓhar imuraren i yettwaxtaren",
+  "impostorTextStartError": "War nezmir ca ad nebda urar. Ẓer mammec itthegga.",
+  "impostorTextStartGame": "Bda urar",
+  "impostorTextStartSecretVoting": "Bda lvot yeffren",
+  "impostorTextTimeToGiveClues": "D řweqt n řicara!",
+  "impostorTextUndercover": "Amurar yeffren",
+  "impostorTextUndercoverCounter": "Amurar yeffren (awař icban)",
+  "impostorTextUndercoverInfo": "Amurar yeffren ad iẓer awař niḍen u war issin ca ddawr nnes.",
+  "impostorTextVoteAgain": "Voti ɛawed",
+  "impostorTextVotesCount": "{count} n lvotat",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingComplete": "Lvot yekfa.",
+  "impostorTextVotingResults": "Nnatayej n lvot",
+  "impostorTextVotingTie": "Qadden: war iffiɣ ca ḥedd.",
+  "lastPlayer": "Amurar aneggaru",
+  "managePlayers": "Seyyeṛ imuraren",
+  "managePlayersButton": "Seyyeṛ imuraren",
+  "manageTeam": "Seyyeṛ agraw",
+  "mostLikelyUpper": "WI I IMEZGAN AD IGG...?",
+  "myBets": "Rrahanat inu:",
+  "nameTooLong": "Isem war ilaq ca ad ifut 15 n yisekkilen",
+  "next": "I d-iteddun",
+  "nextChallenge": "Ttaḥddiyt i d-iteddun",
+  "nextPlayer": "Amurar i d-iteddun",
+  "noBetsYet": "Mazal war yelli ca rrahan",
+  "noChanges": "WAR IBEDDIL CA WAC",
+  "placeYourBets": "Ggem rrahan!",
+  "playAgain": "Ɛawed urar",
+  "playerNameHint": "Isem n umurar",
+  "playersLabel": "Imuraren:",
+  "playersReady": "{count, plural, =1{1 n umurar yehiyya} other{{count} n yimuraren heyyan}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playerWon": "{player} irbeḥ urar",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "preferenceTitle": "Min i txessed kteṛ?",
+  "previous": "Iɛeddan",
+  "privacyOptionsTooltip": "Ixḍiyaren n ssirr",
+  "raceAboutToStart": "Ssibaq qarib ad ibda!",
+  "redTeam": "Agraw azeggwaɣ",
+  "rewardShop_balance": "Řḥisab",
+  "rewardShop_billiards": "Takurt n biyyar",
+  "rewardShop_bowling": "Lqraɛ n bowling",
+  "rewardShop_bunny": "Aqqnin n Pâques",
+  "rewardShop_buy": "Seɣ",
+  "rewardShop_can": "Taɛelbut n ssuda",
+  "rewardShop_controller": "Maneṭa n wurar",
+  "rewardShop_dart": "Aɣembub n ddarṭ",
+  "rewardShop_disco": "Takurt n ddiskutek",
+  "rewardShop_fortuneWheel": "Tarra n zzher",
+  "rewardShop_gift": "Baba Noël",
+  "rewardShop_glass": "Lkas axawi",
+  "rewardShop_heel": "Ṣebbaḍ s tteqbuṭ",
+  "rewardShop_horse": "Ayyis",
+  "rewardShop_ice": "Aḥebbec n usmiḍ",
+  "rewardShop_images": "Tiṣuwar n yimuraren",
+  "rewardShop_impostor": "Amxadaɛ",
+  "rewardShop_joker": "Joker",
+  "rewardShop_linkedPlayers": "Qqen imuraren",
+  "rewardShop_manualIcons": "Xḍar tiṣuwar n yimuraren",
+  "rewardShop_nextRefresh": "Ad ibeddel di {time}",
+  "rewardShop_phone": "Téléphone",
+  "rewardShop_pumpkin": "Taxsayt",
+  "rewardShop_soda": "Taqraɛt n ssuda",
+  "rewardShop_title": "Tḥanut n rrebḥ",
+  "rouletteBlack": "Aberkan",
+  "rouletteBlackUpper": "ABERKAN",
+  "rouletteColorResult": "Llun: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "rouletteColumnOne": "Amud 1",
+  "rouletteColumnThree": "Amud 3",
+  "rouletteColumnTwo": "Amud 2",
+  "rouletteEven": "Amḍan ittebḍan x 2",
+  "rouletteEvenUpper": "AMḌAN ITTEBḌAN X 2",
+  "rouletteFirstDozen": "12 tamezwarut",
+  "rouletteGreen": "Azegzaw n řḥcic",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteOdd": "Amḍan war ittebḍi ca x 2",
+  "rouletteOddUpper": "AMḌAN WAR ITTEBḌI CA X 2",
+  "roulettePayoutTwoToOne": "2 i 1",
+  "rouletteRed": "Azeggwaɣ",
+  "rouletteRedUpper": "AZEGGWAƔ",
+  "rouletteResult": "Nnatija n rruleta",
+  "rouletteSecondDozen": "12 tis snat",
+  "rouletteThirdDozen": "12 tis třata",
+  "secondsRemaining": "n isguren iqqimen",
+  "skipTimer": "Ɛdu bla řḥisab n řweqt",
+  "spinRoulette": "Dewwer rruleta",
+  "startRace": "Bda ssibaq",
+  "startTimer": "Bda řḥisab n řweqt",
+  "suitBastos": "Iɛkazen",
+  "suitCopas": "Lkisan",
+  "suitEspadas": "Isyufen",
+  "suitOros": "Idrimen",
+  "supportLicenses": "Xef Wombo Combo",
+  "supportOnlineProjects": "Tzemred ad ayi-tɛawned bac ad qqimen řmecariɛ inu di l'internet!",
+  "supportOpenLinkFailed": "War nezmir ca ad neřdi lien.",
+  "supportOtherProjects": "Řmecariɛ niḍen",
+  "supportProjectTooltip": "Ɛawen řmecruɛ",
+  "tapAnywhereToContinue": "Ddeq x mani txessed bac ad tkemmred",
+  "tapDiceToRoll": "Ddeq x ddeṣ\nbac ad tarmḍ-it",
+  "tapToSkip": "Ddeq bac ad tɛdud",
+  "teams": "Igrawen",
+  "thanksForPlaying": "Tanemmirt xef wurar n Wombo Combo!",
+  "timeUp": "Yekfa řweqt!",
+  "truthTitle": "Tidet",
+  "truthUpper": "TIDET",
+  "turnOf": "Nnuba n:",
+  "versusTextArmWrestle": "Amennuɣ n ufus",
+  "versusTextArmWrestleInfo": "Sers iɣiyalen nwem x ṭṭabřa tneqmen, qqnem ifassen u jarrabem ad thwennem afus n umurar niḍen. Ḥebsem deɣya ma iqqareḥ.",
+  "versusTextBetPrompt": "Wi i teɣřim ad irbeḥ? Ggem rrahanat!",
+  "versusTextBlackjack": "Blackjack",
+  "versusTextBlackjackHit": "Kkes lkarṭa niḍen",
+  "versusTextBlackjackInfo": "Kuř amurar ɣares tnayen n lkarṭat. Kkes niḍen neɣ ḥbes. Wenni ɣares řmejmuɛ ameqqran, bla ma ifut 21, ad irbeḥ.",
+  "minigamesTitle": "Řurarat imeẓẓyanen",
+  "versusTextConnectFour": "Rebɛa deg ijj n xett",
+  "versusTextConnectFourInfo": "Sers ict n tɣawsa deg ijj n umud. Gg rebɛa di ijj n xett s řɛerḍ, ɣer wadda neɣ s ljih bac ad terbeḥed.",
+  "versusTextSlidingTicTacToe": "Kraḍ di xett s ussenṭeḍ",
+  "versusTextSlidingTicTacToeInfo": "Kuř ijjen ad isers kraḍ n tɣawsiwin, deffir kuř ijjen ɣares ɛřa lkteṛ xemsa n nnubat. Ḥerrek ict zi tɣawsiwin nnec ɣer tixxamt taxawit. Kraḍ di xett ad rbeḥen. Mařa war sseḥleḍ ca, ad tqaddem deffir n tmanya n nnubat.",
+  "versusTextSelectPiece": "Xḍar taɣawsa",
+  "versusTextSelectDestination": "Xḍar tixxamt taxawit",
+  "versusTextBrisca": "Brisca",
+  "versusTextBriscaInfo": "Kraḍ n lkarṭat i kuř ijjen, kraḍ n ddurat. Atout ameqqran irbeḥ, neɣ lkarṭa tameqqrant n nnuɛ i yebdan. Wenni irbeḥen ad ibda ddurt niḍen.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Wenni irbeḥen kteṛ n ddurat ad irbeḥ.",
+  "versusTextBriscaTrump": "Atout",
+  "versusTextBriscaShowHand": "Ẓhar lkarṭat inu",
+  "versusTextBriscaNextTrick": "Ddurt i d-iteddun",
+  "versusTextSecretSum": "Řmejmuɛ yeffren",
+  "versusTextSecretSumInfo": "Kuř amurar ad ixḍar amḍan zeg 1 ar 3 s ssirr, u ad iḥezzar řmejmuɛ n tnayen zeg 2 ar 6. Wenni iweḍen qrib i nnatija ad irbeḥ. Ma qadden, ad tqaddem.",
+  "versusTextSecretNumber": "Amḍan yeffren",
+  "versusTextTotalGuess": "Ḥezzer řmejmuɛ",
+  "versusTextConfirmChoice": "Ṯebbet",
+  "versusTextBlackjackStand": "Ḥbes",
+  "versusTextBoardMatch": "---- d ---- ad ttemnaɣen di ****",
+  "versusTextCard": "Lkarṭa",
+  "versusTextCardMatch": "Lkarṭat ittcaban",
+  "versusTextCardMatchCorrect": "Mliḥ! +1",
+  "versusTextCardMatchFalse": "Lɣelṭa! -1",
+  "versusTextCardMatchInfo": "Ẓer tnayen n lkarṭat di 20 n isguren. Mli ɣarsent ijj n wamḍan, ddeq x lbuṭun nnec qbeř amurar niḍen. Ddeq amezwaru mliḥ ittaweḍ 1 n ineqqiḍen; ma tdeqqed u lkarṭat war ttcabin ca, ad texsred 1. Wenni ɣares kteṛ n ineqqiḍen ad irbeḥ.",
+  "versusTextCardMatchRound": "Tayuga",
+  "versusTextCardMatchTap": "CBANT!",
+  "versusTextCardRank": "Amḍan n lkarṭa",
+  "versusTextCell": "Tixxamt",
+  "versusTextClockPass": "Fki téléphone i",
+  "versusTextClockRunning": "Řweqt yeffer. Ḥbes qrib i xemsa n isguren.",
+  "versusTextClockStart": "Bda řḥisab n řweqt",
+  "versusTextClockStop": "ḤBES!",
+  "versusTextClockTarget": "Lhadaf: 5.000 s",
+  "versusTextClover": "Trèfle",
+  "versusTextCoin": "Adrim",
+  "versusTextCrown": "Ttaj",
+  "versusTextDanceDuel": "Amennuɣ n cṭiḥ",
+  "versusTextDanceDuelInfo": "Cṭeḥem tnayen di 20 n isguren x ict n izli neɣ rridm i ixḍaren ugraw. Imuraren niḍen ad ixḍaren wenni irbeḥen.",
+  "versusTextDiamond": "Almas",
+  "versusTextDiceDuel": "Amennuɣ n ddeṣ",
+  "versusTextDiceDuelInfo": "Kuř amurar ad yarmi ijj n ddeṣ. Amḍan ameqqran ad irbeḥ; ma qadden, ad tqaddem.",
+  "versusTextDiceRoll": "Armi ddeṣ",
+  "versusTextDraw": "Teqqaddem!",
+  "versusTextEmptyCell": "D axawi",
+  "versusTextFaceDown": "Yiwḍen ɣer wadda",
+  "versusTextFashionShow": "Amennuɣ n lmuḍa",
+  "versusTextFashionShowInfo": "Kuř ijjen s nnuba ad issebbet mammec itteddu am mannequin s tmunent nnes. Ɣarkem 20 n isguren i kuř ijjen. Agraw ad ixḍar wenni yufan.",
+  "versusTextFlexibilityDuel": "Amennuɣ n tsahlet n lǧetta",
+  "versusTextFlexibilityDuelInfo": "Bedd s ifadden iṣeḥḥen u jarrab ad tnelḍ iḍudan n yiḍaren nnec. Wenni iweḍen kteṛ bla ma iqelleb ifadden ad irbeḥ. War tḥeḍḍa ca xef yixf nnec.",
+  "versusTextFloorRaceDuel": "Ssibaq xef qaɛ",
+  "versusTextFloorRaceDuelInfo": "Di qaɛ bla lxaṭar, ṭṭṣem tnayen, iḍaren mǧemɛen d yifassen ɣer ljih n řǧetta. Řḥqem ɣer xett qrib i txḍarem bla ma tbedddem. Ḥbesem ma war tentqem ca.",
+  "versusTextHeart": "Ur",
+  "versusTextHigher": "Kteṛ",
+  "versusTextHigherContinue": "Lkarṭa i d-iteddun",
+  "versusTextHigherCorrect": "Mliḥ!",
+  "versusTextHigherLower": "Kteṛ neɣ nneqqes",
+  "versusTextHigherLowerInfo": "Fkim téléphone s nnuba. Kuř amurar ad iḥezzar ma lkarṭa i d-iteddun ad tiři kteṛ neɣ nneqqes, xemsa n tikkal. As d amḍan ameqqran. Wenni ɣares kteṛ n lḥezrat iṣeḥḥen ad irbeḥ.",
+  "versusTextHigherPass": "Fki téléphone i",
+  "versusTextHigherProgress": "Lḥezra",
+  "versusTextHigherReady": "Ẓhar lkarṭa inu",
+  "versusTextHigherWrong": "War tiṣiḥḥ ca!",
+  "versusTextHighFive": "Amennuɣ n zzreb",
+  "versusTextHighFiveInfo": "Ssuɣem ifassen nwem. Kuř amurar ɣares kraḍ n tujjar bac ad inel afus n wenni niḍen qbeř ma iyewweḍ-it. Beddlem řadwar deffir kuř tikkelt.",
+  "versusTextJokeDuel": "Amennuɣ n nukat n diri",
+  "versusTextJokeDuelInfo": "Ḥajem nukat n diri s nnuba bla ma tḍeḥkem. Wenni ad iḍḥken d amezwaru ad ixser. Ma war iḍḥik ḥedd, agraw ad ixḍar nukta i yesseḍḥaken kteṛ.",
+  "versusTextLightFalseStart": "Tbda qbeř",
+  "versusTextLightFinished": "Yekfa",
+  "versusTextLightNoReaction": "War iggi ca wac",
+  "versusTextLightNow": "RUḤ!",
+  "versusTextLightPress": "DDEQ!",
+  "versusTextLightWait": "ƐES",
+  "versusTextLower": "Nneqqes",
+  "versusTextMatched": "Icban",
+  "versusTextMemory": "Takti",
+  "versusTextMemoryInfo": "Af tayugiwin ittcaban. Ma tufid tayuga tecba, ɣarec nnuba niḍen.",
+  "versusTextObjectFlirtDuel": "Amennuɣ n wawal aḥřu i tɣawsa",
+  "versusTextObjectFlirtDuelInfo": "Kuř amurar ad yini awař aḥřu, amaynu, i ict n tɣawsa war teddri, am tfaft neɣ taxeddact. Agraw ad ixḍar wenni yesseḍḥaken kteṛ.",
+  "versusTextOddsEvens": "Amḍan ittebḍan x 2 neɣ war ittebḍi ca",
+  "versusTextOddsEvensInfo": "Xḍar amḍan ittebḍan x 2 neɣ war ittebḍi ca, deffir ẓharem zeg 0 ar 5 n yiḍudan di yict n řweqt. Jemɛem-ten bac ad tafem wenni irbeḥen.",
+  "versusTextParanormalStoryDuel": "Tiḥuja n lǧnun",
+  "versusTextParanormalStoryDuelInfo": "Kuř amurar ad iḥaj taḥajit n lǧnun neɣ n ssirr iɣelɛen kteṛ. Agraw ad ixḍar tin iɣelɛen kteṛ.",
+  "versusTextPerfectTimer": "Řḥisab n řweqt iṣeḥḥen",
+  "versusTextPerfectTimerInfo": "Kuř amurar ad iḥbes řḥisab n řweqt yeffren qrib i 5.000 s bla ma iẓer. Fkim téléphone s nnuba. Wenni iweḍen qrib ad irbeḥ.",
+  "versusTextPoker": "Poker n 5 n lkarṭat",
+  "versusTextPokerDraw": "Ṯebbet lkarṭat",
+  "versusTextPokerIntro": "Kuř amurar ɣares xemsa n lkarṭat u izmer ad ibeddel ar kraḍ. Win ɣares lkarṭat ifulkin kteṛ ad irbeḥ. Fkim téléphone s nnuba.",
+  "versusTextPokerPass": "Fki téléphone i umurar n isem-a. Netta waḥdes ad iẓer lkarṭat nnes.",
+  "versusTextPokerReveal": "Ẓhar lkarṭat inu",
+  "versusTextPokerSelection": "Xḍar ar kraḍ n lkarṭat bac ad tbedled-tent, neɣ ḥḍa xemsa.",
+  "versusTextPong": "Retro Pong",
+  "versusTextPongField": "Pong s ṭṭul n sskrin. Jbed taɣawsa n ufella neɣ n wadda s řɛerḍ.",
+  "versusTextPongInfo": "Kuř amurar ad iḥerrek taɣawsa zeg ljih nnes n téléphone. Wenni iweḍen amezwaru i 3 n ineqqiḍen ad irbeḥ.",
+  "versusTextPrecision": "Taseḥḥit",
+  "versusTextPrecisionAttempt": "Tikkelt",
+  "versusTextPrecisionInfo": "Kuř amurar ad iḥbes řicara itḥerriken nnes qrib i řwest. Ɣarkem kraḍ n tujjar i kuř ijjen u 15 n isguren jmiɛ. Kuř tikkelt ar 100 n ineqqiḍen; wenni ɣares kteṛ ad irbeḥ.",
+  "versusTextPrecisionLast": "Tikkelt taneggarut",
+  "versusTextPrecisionPoints": "n ineqqiḍen",
+  "versusTextPrecisionStop": "ḤBES!",
+  "versusTextPrecisionTarget": "Ḥbes řicara itḥerriken di řwest",
+  "versusTextPushUpDuel": "Amennuɣ n les pompes",
+  "versusTextPushUpDuelInfo": "Ggem tnayen kteṛ n les pompes s lɛqeř di 20 n isguren. Ḥsebem ɣir tin iṣeḥḥen; wenni iggin kteṛ ad irbeḥ. Ḥbesem ma iqqareḥ.",
+  "versusTextRockPaper": "Azru, tawriqt, tmeqsin",
+  "versusTextRockPaperInfo": "Xef kraḍ, ẓharem tnayen azru, tawriqt neɣ tmeqsin. Wenni irbeḥen kteṛ zi kraḍ n tikkal ad irbeḥ.",
+  "versusTextSpade": "Pique",
+  "versusTextSquatDuel": "Amennuɣ n squat",
+  "versusTextSquatDuelInfo": "Ggem tnayen kteṛ n squat s lɛqeř di 20 n isguren. Ḥsebem ɣir win iṣeḥḥen; wenni iggin kteṛ ad irbeḥ. Ḥbesem ma iqqareḥ.",
+  "versusTextStaring": "Amennuɣ n twari",
+  "versusTextStaringInfo": "Qeřbem di tiṭṭawin nnwem. Wenni ad iɣmeḍen tiṭ neɣ ad iḍḥken d amezwaru ad ixser.",
+  "versusTextStart": "Bda",
+  "versusTextTap": "DDEQ!",
+  "versusTextTapRace": "Ssibaq n ddeq",
+  "versusTextTapRaceInfo": "Ddeqem kuř ijjen x lbuṭun nnes s zzreb di 10 n isguren. Wenni ɣares kteṛ n ineqqiḍen ad irbeḥ.",
+  "versusTextThumbWar": "Amennuɣ n yiḍudan imeqqranen",
+  "versusTextThumbWarInfo": "Qqnem ifassen u jarrabem ad teqqnem aḍad ameqqran n wenni niḍen di kraḍ n isguren.",
+  "versusTextTicTacToe": "Kraḍ di xett",
+  "versusTextTicTacToeInfo": "Kuř ijjen s nnuba. Gg kraḍ di xett bac ad terbeḥed.",
+  "versusTextTrafficLight": "Ḍḍaw n tṭṛeq",
+  "versusTextTrafficLightInfo": "Ɛes armi ad iwweḍ ḍḍaw azegzaw n řḥcic, deffir ddeq x lbuṭun nnec. Ddeq mli ḍḍaw azeggwaɣ ad texsred. Wenni iddeqen amezwaru ad irbeḥ.",
+  "versusTextTurn": "Nnuba:",
+  "versusTextTwerkDuel": "Amennuɣ n twerk",
+  "versusTextTwerkDuelInfo": "Kuř amurar ad icḍeḥ twerk cwayt. Agraw ad ixḍar cṭiḥ i yufan; win war ixsin ca war ilaqq ca ad icḍeḥ.",
+  "versusTextVersus": "Wa mgal wa",
+  "versusTextVs": "VS",
+  "versusTextWanted": "Nadi",
+  "versusTextWantedFind": "Af",
+  "versusTextWantedInfo": "Af 3 n tiṣuwar ittcaban jar 35 n tiṣuwar itḥerriken di ljih nnec. Wenni d amezwaru yufan kraḍ ad irbeḥ. Deffir 20 n isguren, wenni ɣares kteṛ ad irbeḥ; ma qadden ad tqaddem.",
+  "versusTextWins": "irbeḥ!",
+  "volumeTooltip": "Ṣṣut",
+  "wait": "Ɛes...",
+  "webLoadGamesFailed": "War nezmir ca ad nessali urarat. Ẓer l'internet nnec.",
+  "whatDoYouPreferUpper": "MIN I TXESSED KTEṚ?",
+  "yoNuncaUpper": "NECC QEBDA WAR...",
+  "rewardShop_reorderPlayers": "Beddel nnuba n yimuraren",
+  "rewardShop_statistics": "Řḥisab n wurar",
+  "rewardShop_bottleGame": "Dewwer taqraɛt",
+  "rewardShop_playTime": "Řweqt n wurar",
+  "rewardShop_features": "Min yezmer ad igg",
+  "gameStats_progress": "Mani tewḍeḍ di wurar",
+  "gameStats_activity": "Mecḥař i urareɣ?",
+  "gameStats_time": "Řweqt",
+  "gameStats_totalTime": "Řweqt jmiɛ",
+  "gameStats_prompts": "Isteqsiyen d ttaḥddiyat",
+  "gameStats_gamesAndSpins": "Urarat d ddurat n tarra",
+  "gameStats_boardSpaces": "Tixxamin n ṭṭabřa",
+  "gameStats_group": "Agraw inu",
+  "gameStats_groupSize": "Lqedd n ugraw",
+  "gameStats_groupPlayers": "Yid wi i tetturareḍ?",
+  "gameStats_averagePlayers": "Amḍan n yimuraren s řmeɛduř",
+  "gameStats_noData": "Mazal war yelli ca wac",
+  "gameStats_versusDraws": "Tiqaddin n wa mgal wa",
+  "gameStats_versusMatches": "Urarat s kuř nnuɛ n wa mgal wa",
+  "gameStats_trackingNotice": "Řḥisabat imaynuten ad ttwarin zi lbdel-a u d.",
+  "gameStats_spins": "Ddurat n tarra",
+  "rouletteModeForFun": "I řemɛecra"
+}

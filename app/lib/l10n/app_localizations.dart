@@ -485,6 +485,7 @@ const Map<String, Locale> _frameworkLocaleFallbacks = <String, Locale>{
   'fa': Locale('ar'),
   'fo': Locale('da'),
   'ga': Locale('en'),
+  'crs': Locale('fr'),
   'gd': Locale('en'),
   'gl': Locale('es'),
   'gn': Locale('es'),
@@ -495,19 +496,25 @@ const Map<String, Locale> _frameworkLocaleFallbacks = <String, Locale>{
   'hy': Locale('en'),
   'ig': Locale('en'),
   'jv': Locale('id'),
+  'kaa': Locale('tr'),
   'ka': Locale('en'),
+  'kea': Locale('pt'),
   'kk': Locale('ru'),
   'kl': Locale('da'),
   'km': Locale('th'),
   'kn': Locale('en'),
   'kok': Locale('hi'),
   'ky': Locale('ru'),
+  'lb': Locale('de'),
   'lo': Locale('th'),
   'ml': Locale('en'),
   'lt': Locale('en'),
   'lv': Locale('en'),
   'mk': Locale('bg'),
+  'mfe': Locale('fr'),
   'mn': Locale('ru'),
+  'mni': Locale('bn'),
+  'mnw': Locale('my'),
   'mr': Locale('hi'),
   'mt': Locale('en'),
   'my': Locale('en'),
@@ -520,6 +527,7 @@ const Map<String, Locale> _frameworkLocaleFallbacks = <String, Locale>{
   'ps': Locale('ar'),
   'qu': Locale('es'),
   'rm': Locale('de'),
+  'rif': Locale('fr'),
   'rw': Locale('fr'),
   'sd': Locale('ur'),
   'shn': Locale('my'),
@@ -532,6 +540,7 @@ const Map<String, Locale> _frameworkLocaleFallbacks = <String, Locale>{
   'tg': Locale('ru'),
   'ti': Locale('am'),
   'tk': Locale('tr'),
+  'ug': Locale('ar'),
   'ur': Locale('ar'),
   'uz': Locale('tr'),
   'yo': Locale('en'),
@@ -544,18 +553,21 @@ bool _isPakistaniPunjabi(Locale locale) => locale.languageCode == 'pa' &&
 
 Locale _materialLocaleFor(Locale locale) {
   if (_isPakistaniPunjabi(locale)) return const Locale('ur');
+  if (locale.languageCode == 'ug' && locale.scriptCode == 'Cyrl') return const Locale('kk');
   if (GlobalMaterialLocalizations.delegate.isSupported(locale)) return locale;
   return _frameworkLocaleFallbacks[locale.languageCode] ?? const Locale('en');
 }
 
 Locale _cupertinoLocaleFor(Locale locale) {
   if (_isPakistaniPunjabi(locale)) return const Locale('ur');
+  if (locale.languageCode == 'ug' && locale.scriptCode == 'Cyrl') return const Locale('kk');
   if (GlobalCupertinoLocalizations.delegate.isSupported(locale)) return locale;
   return _frameworkLocaleFallbacks[locale.languageCode] ?? const Locale('en');
 }
 
 Locale _widgetsLocaleFor(Locale locale) {
   if (_isPakistaniPunjabi(locale)) return const Locale('ur');
+  if (locale.languageCode == 'ug') return locale.scriptCode == 'Cyrl' ? const Locale('kk') : const Locale('ar');
   if (GlobalWidgetsLocalizations.delegate.isSupported(locale)) return locale;
   return _frameworkLocaleFallbacks[locale.languageCode] ?? const Locale('en');
 }

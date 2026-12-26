@@ -131,11 +131,19 @@ def verify_platform(platform):
     return len(actual), count
 
 
-def verify_team_catalog(path):
+def verify_game_catalog(path, reference):
     catalog = json.loads(path.read_text(encoding="utf-8"))
-    teams = catalog.get("equipos") if isinstance(catalog, dict) else None
-    if not isinstance(teams, list) or any(not isinstance(entry, str) for entry in teams):
-        raise ValueError(f"{path}: equipos must be a list of strings")
+    if not isinstance(catalog, dict) or set(catalog) != set(reference):
+        raise ValueError(f"{path}: catalog keys must match the platform reference")
+    for key, entries in catalog.items():
+        if not isinstance(entries, list) or any(not isinstance(entry, str) or not entry.strip() for entry in entries):
+            raise ValueError(f"{path}: {key} must be a nonempty-string list")
+        if len(entries) != len(reference[key]):
+            raise ValueError(f"{path}: {key} has {len(entries)} entries; expected {len(reference[key])}")
+        for index, (entry, original) in enumerate(zip(entries, reference[key])):
+            if any(entry.count(marker) != original.count(marker) for marker in ("----", "****", "####")):
+                raise ValueError(f"{path}: {key}[{index}] has different player/minigame markers from the platform reference")
+    teams = catalog["equipos"]
     markers = [index for index, entry in enumerate(teams) if "****" in entry]
     if len(markers) != 33:
         raise ValueError(f"{path}: expected 33 Teams minigame entries, got {len(markers)}")
@@ -146,8 +154,10 @@ def verify_team_catalog(path):
 
 def main():
     for package in (IOS, NON_IOS):
-        for path in sorted((COMMON_ASSETS / PACKAGES[package] / "i18n").glob("game_data_*.json")):
-            verify_team_catalog(path)
+        folder = COMMON_ASSETS / PACKAGES[package] / "i18n"
+        reference = json.loads((folder / "game_data_es_ES.json").read_text(encoding="utf-8"))
+        for path in sorted(folder.glob("game_data_*.json")):
+            verify_game_catalog(path, reference)
     for platform in PLATFORMS:
         count, locales = verify_platform(platform)
         print(f"{platform}: {count} packaged resources, {locales} game catalogs")

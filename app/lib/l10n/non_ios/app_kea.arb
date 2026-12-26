@@ -1,0 +1,73 @@
+{
+  "@@locale": "kea",
+  "achievementDescription_wombo_combo_bottoms_up": "Diskubri tudu frazi di bebi.",
+  "achievementDescription_wombo_combo_rulebook": "Diskubri tudu régra.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Bebi ti kabá",
+  "achievementTitle_wombo_combo_rulebook": "Libru di régra di Wombo Combo",
+  "boardModeNormal": "Normal",
+  "boardModeWithAlcohol": "Ku alkól",
+  "cellRuleTitle": "Régra",
+  "cheers": "Saúdi 🍻",
+  "communistRoundContent": "RONDA KOMUNISTA ☭, si un jogadór ten ki bebi, tudu algen ta bebi",
+  "communistRoundTitle": "RONDA KOMUNISTA!",
+  "drinkActionTitle": "Bebi!",
+  "drinkForEachMissing": "Bebi pa kada un ki bu ka konsigi fla",
+  "drinkingRules": "Régra di bebi",
+  "drinksHidalgos": "{count, plural, =1{BEBI 1 KOPU} other{BEBI {count} KOPU}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{BEBI 1 GOLI} other{BEBI {count} GOLI}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Bebi!",
+  "everyoneDrinks": "Tudu algen ta bebi!",
+  "everyoneFinishesDrink": "Tudu algen ta kaba se bebida!",
+  "frikiQuestionPenalty": "Ken ki ka konsigi pensa na un ô ki ripiti un, ta kaba se bebida",
+  "hidalgoCount": "{count, plural, =1{1 kopu} other{{count} kopu}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "Ikipa ki perde ta bebi",
+  "preferenceExplanation": "Tudu algen ta risponde, minuria ta bebi",
+  "selectedPlayerDrinks": "Jogadór skodjidu ta bebi",
+  "sipCount": "{count, plural, =1{1 goli} other{{count} goli}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "Ken ki faze-l ô ki dja pasâ pa kel-li ta bebi! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{GANHA 1 KOPU PA DISTRIBUI} other{GANHA {count} KOPU PA DISTRIBUI}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{GANHA 1 GOLI PA DISTRIBUI} other{GANHA {count} GOLI PA DISTRIBUI}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rouletteModeShots": "Shot"
+}

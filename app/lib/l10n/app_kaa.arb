@@ -1,0 +1,589 @@
+{
+  "@@locale": "kaa",
+  "achievementDescription_christmas_list_switch": "Rojdestvo waqtında bir oyınshını Ayaz atanıń jaqsı hám tıńlamaytuǵın balalar dizimleri arasında almastır.",
+  "achievementDescription_countdown_100": "Keri sanaw oyınınıń 100 tapsırmasın tap.",
+  "achievementDescription_countdown_300": "Keri sanaw oyınınıń 300 tapsırmasın tap.",
+  "achievementDescription_countdown_all": "Keri sanaw oyınınıń barlıq tapsırmasın tap.",
+  "achievementDescription_daredevil_100": "100 sınaw tapsırmasın tap.",
+  "achievementDescription_daredevil_all": "Barlıq sınaw tapsırmasın tap.",
+  "achievementDescription_easter_eggs": "Pasxa waqtında jasırılǵan jeti máyektiń hámmesin tap.",
+  "achievementDescription_filthy_rich": "Bir waqıtta esabıńda 1 000 upay bolsın.",
+  "achievementDescription_generic_321_played": "3, 2, 1...! oyının oyna.",
+  "achievementDescription_generic_all_played": "Barlıq oyın túrlerin sınap kór.",
+  "achievementDescription_generic_impostor_played": "Aldamshı oyının bir ret oyna.",
+  "achievementDescription_generic_most_likely_played": "Kimniń itimalı kóbirek? oyının oyna.",
+  "achievementDescription_generic_never_played": "Men hesh qashan... oyının oyna.",
+  "achievementDescription_generic_teams_played": "Komandalıq sınawlar oyının oyna.",
+  "achievementDescription_generic_terrible_played": "Qorqınıshlı tańlawlar oyının oyna.",
+  "achievementDescription_generic_truth_dare_played": "Shınlıq pa, sınaw ma? oyının oyna.",
+  "achievementDescription_generic_versus_played": "Jekpe-jek oyının bir ret oyna.",
+  "achievementDescription_halloween_jokers": "Eki karta kolodasındaǵı Xellouinniń tórt jokerin de ash.",
+  "achievementDescription_horse_race_four_suits": "Tórt karta túriniń hár biri menen jeńiske eris.",
+  "achievementDescription_horse_race_played": "At jarısın basla.",
+  "achievementDescription_impostor_100": "Aldamshı oyınında ápiwayı oyınshılardıń 100 hár túrli sózin tap.",
+  "achievementDescription_impostor_all": "Aldamshı oyınında ápiwayı oyınshılardıń barlıq sózlerin tap.",
+  "achievementDescription_impostor_role_master": "Aldamshı oyınında bir oyınshı menen ápiwayı oyınshı, aldamshı hám jasırın agent bolıp jeń.",
+  "achievementDescription_minigame_explorer": "Galereyadaǵı hár bir mini-oyındı oyna.",
+  "achievementDescription_most_likely_legend": "Kimniń itimalı kóbirek? oyınınıń barlıq sorawların tap.",
+  "achievementDescription_never_100": "Men hesh qashan... oyınınıń 100 gábin tap.",
+  "achievementDescription_never_300": "Men hesh qashan... oyınınıń 300 gábin tap.",
+  "achievementDescription_never_500": "Men hesh qashan... oyınınıń 500 gábin tap.",
+  "achievementDescription_never_all": "Men hesh qashan... oyınınıń barlıq gáplerin tap.",
+  "achievementDescription_roulette_master_of_gambling": "Ruletkada nolǵa pul tigip, ut.",
+  "achievementDescription_roulette_place_your_bets": "Ruletkanı bir ret oyna.",
+  "achievementDescription_team_challenge_champion": "Barlıq komandalıq sınawlardı tap.",
+  "achievementDescription_terrible_decisions_expert": "Barlıq qorqınıshlı tańlawlardı tap.",
+  "achievementDescription_truth_seeker": "Barlıq shınlıq sorawların tap.",
+  "achievementDescription_wombo_combo_champion": "Wombo Combo oyının aqırına shekem oyna.",
+  "achievementDescription_wombo_combo_geek": "Barlıq bilim sorawların tap.",
+  "achievementEasterEgg": "Jasırın Pasxa máyegi",
+  "achievementsCount": "{total} jetiskenliktiń {completed} ashılǵan",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "achievementsLoadError": "Jetiskenliklerdi júklew múmkin bolmadı.",
+  "achievementsLocked": "Qulıplanǵan",
+  "achievementsPlayUnavailable": "Google Play Games házir islemeydi. Jetiskenliklerińdi bul jerde kóre alasań.",
+  "achievementsRefreshProgress": "Jetiskenliklerdi jańalaw",
+  "achievementsTitle": "Jetiskenlikler",
+  "achievementsUnlocked": "Ashılǵan",
+  "achievementTitle_christmas_list_switch": "Rojdestvo: Tıńlamaytuǵın ba, jaqsı ma?",
+  "achievementTitle_countdown_100": "3, 2, 1...!: Jańa oyınshı",
+  "achievementTitle_countdown_300": "3, 2, 1...!: Sheber",
+  "achievementTitle_countdown_all": "3, 2, 1...!: Ápsana",
+  "achievementTitle_daredevil_100": "Shınlıq pa, sınaw ma?: Batır",
+  "achievementTitle_daredevil_all": "Shınlıq pa, sınaw ma?: Batır II",
+  "achievementTitle_easter_eggs": "Pasxa: Máyek izlewshi",
+  "achievementTitle_filthy_rich": "Óte bay",
+  "achievementTitle_generic_321_played": "3, 2, 1...!: Keri sanaw baslandı",
+  "achievementTitle_generic_all_played": "Kewil ashıw oyınların izertlewshi",
+  "achievementTitle_generic_impostor_played": "Aldamshı: Gúman astında",
+  "achievementTitle_generic_most_likely_played": "Kimniń itimalı kóbirek?: Birinshi tańlaw",
+  "achievementTitle_generic_never_played": "Men hesh qashan...: Birinshi raund",
+  "achievementTitle_generic_teams_played": "Komandalıq sınawlar: Komanda oyınshısı",
+  "achievementTitle_generic_terrible_played": "Qorqınıshlı tańlawlar: Qıyın tańlaw",
+  "achievementTitle_generic_truth_dare_played": "Shınlıq pa, sınaw ma?: Seniń gezegiń",
+  "achievementTitle_generic_versus_played": "Jekpe-jek: Birinshi jarıs",
+  "achievementTitle_halloween_jokers": "Qıyamet kúniniń tórt jokeri",
+  "achievementTitle_horse_race_four_suits": "At jarısı: Tórt karta túri",
+  "achievementTitle_horse_race_played": "At jarısı: Baslanıw sızıǵı",
+  "achievementTitle_impostor_100": "Aldamshı: Aldaw sheberi",
+  "achievementTitle_impostor_all": "Aldamshı: Ápsana",
+  "achievementTitle_impostor_role_master": "Barlıq rollardıń sheberi",
+  "achievementTitle_minigame_explorer": "Mini-oyınlardı izertlewshi",
+  "achievementTitle_most_likely_legend": "Kimniń itimalı kóbirek? Ápsanası",
+  "achievementTitle_never_100": "Men hesh qashan...: Jańa oyınshı",
+  "achievementTitle_never_300": "Men hesh qashan...: Turaqlı oyınshı",
+  "achievementTitle_never_500": "Men hesh qashan...: Sheber",
+  "achievementTitle_never_all": "Men hesh qashan...: Ápsana",
+  "achievementTitle_roulette_master_of_gambling": "Ruletka: Qumar oyını sheberi",
+  "achievementTitle_roulette_place_your_bets": "Ruletka: Pul tigiń",
+  "achievementTitle_team_challenge_champion": "Komandalıq sınawlar chempionı",
+  "achievementTitle_terrible_decisions_expert": "Qorqınıshlı tańlawlar sheberi",
+  "achievementTitle_truth_seeker": "Shınlıq pa, sınaw ma?: Shınlıqtı izlewshi",
+  "achievementTitle_wombo_combo_champion": "Wombo Combo chempionı",
+  "achievementTitle_wombo_combo_geek": "Wombo Combo bilimdanı",
+  "add": "Qosıw",
+  "addNamesHint": "Atlardı qos",
+  "addNamesUnlockModes": "Kóbirek oyın túrin, sınawlardı hám sorawlardı ashıw ushın oyınshılardı qos",
+  "adultWarning": "Bul qosımshada úlkenlerge arnalǵan temalar hám alkogol haqqında gápler bar. Tek erjetken adamlar ushın",
+  "appearanceApply": "Qollanıw",
+  "appearanceBlue": "Kók",
+  "appearanceButton": "Túyme {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "appearanceDarkMode": "Qarańǵı interfeys",
+  "appearanceEventInterface": "Is-ilaj interfeysi",
+  "appearanceGreen": "Jasıl",
+  "appearanceInvalidColor": "Aq hám qara reńlerge ruqsat joq.",
+  "appearanceLightColor": "Jaqtılı interfeys reńi",
+  "appearanceNormalOnly": "Ápiwayı interfeys ushın qollanıladı; is-ilajlar óz reńlerin saqlaydı.",
+  "appearanceRed": "Qızıl",
+  "appearanceTitle": "Sırtqı kórinisi",
+  "appStartupFailed": "Wombo Combo-nı iske túsiriw múmkin bolmadı.\n{error}",
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "back": "Artqa",
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "betOnWinningHorse": "Jeńedi dep oylaǵan atıńa pul tik",
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "blueTeam": "Kók komanda",
+  "bugReportAdditionalInfoHint": "Ne boldı? Ne boladı dep kúttiń?",
+  "bugReportAdditionalInfoLabel": "Qosımsha maǵlıwmat",
+  "bugReportCategoryFunctionality": "Islewinde",
+  "bugReportCategoryOther": "Basqa",
+  "bugReportCategoryTranslation": "Awdarma",
+  "bugReportDiagnosticsNote": "Házirgi ekrannıń texnikalıq maǵlıwmatları avtomat túrde qosıladı. Oyınshılardıń atları qosılmaydı.",
+  "bugReportSend": "Xabardı jiber",
+  "bugReportSendFailed": "Xabardı jiberiw múmkin bolmadı",
+  "bugReportSendFailedCopied": "Jiberiw múmkin bolmadı. Xabar almastırıw buferine kóshirildi.",
+  "bugReportSending": "Jiberilip atır…",
+  "bugReportSent": "Xabar tabıslı jiberildi",
+  "bugReportTitle": "Qátelik haqqında xabar beriw",
+  "bugReportTypeLabel": "Qátelik túri",
+  "cellChallengeTitle": "Sınaw",
+  "cellGeekQuestionTitle": "Bilim sorawı",
+  "cellLabel": "Kletka:",
+  "cellNumber": "Kletka {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "Ózgerisler avtomat túrde saqlanadı",
+  "choose": "Tańla:",
+  "christmasGoodTeam": "Jaqsı balalar",
+  "christmasNaughtyTeam": "Tıńlamaytuǵın balalar",
+  "congratulations": "Qutlıqlaymız!",
+  "continueButton": "Dawam etiw",
+  "currentPlayers": "Házirgi oyınshılar ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dareUpper": "SÍNAW",
+  "deck": "Karta kolodası",
+  "deckCards": "{count, plural, =0{0 karta} =1{1 karta} other{{count} karta}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "discards": "Taslanǵan kartalar",
+  "drawCard": "Karta al",
+  "duplicateName": "Bul at álleqashan bar",
+  "empty": "Bos",
+  "enterName": "At jaz",
+  "everyoneWins": "Hámme jeńdi!",
+  "firstPlayer": "Birinshi oyınshı",
+  "fortuneWheel": "Baxıt dóńgelegi",
+  "game321Drink": "3, 2, 1...!",
+  "gameBoardNotConfigured": "Qátelik: Oyın taxtası sazlanbaǵan",
+  "gameDrinkRoulette": "Ruletka",
+  "gameHorseRace": "At jarısı",
+  "gameImpostor": "Aldamshı",
+  "gameMostLikely": "Kimniń itimalı kóbirek?",
+  "gameTerribleDecisions": "Qorqınıshlı tańlawlar",
+  "gameTruthDare": "Shınlıq pa, sınaw ma?",
+  "gameWomboCombo": "Wombo Combo",
+  "gameYoNunca": "Men hesh qashan...",
+  "homeWidgetFirstLaunch": "Vidjetti iske túsiriw ushın qosımshanı bir ret ash",
+  "horseRaceProgressA11y": "{suit}: {total} basqıshtıń {position}-basqıshı",
+  "@horseRaceProgressA11y": {
+    "placeholders": {
+      "suit": {
+        "type": "String"
+      },
+      "position": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextAllImpostorsFound": "Barlıq aldamshılar tabıldı!",
+  "impostorTextAtLeastThree": "Keminde 3 oyınshı kerek.",
+  "impostorTextBeginDiscussion": "Talqılawdı basla",
+  "impostorTextChooseElimination": "Kimdi oyınnan shıǵarıwdı tańla. Ózińe dawıs bere almaysań.",
+  "impostorTextConfirmVote": "Dawıstı tastıyıqla",
+  "impostorTextDescribeWords": "Sózlerdiń ózin aytpay, olardı sıpatlap ber. Kim aldatıp atırǵanın tap.",
+  "impostorTextEliminatedPlayer": "Oyınnan shıǵarılǵan oyınshı",
+  "impostorTextEveryonesRoles": "Barlıǵınıń rolları",
+  "impostorTextFinishRevealRoles": "Tamamla hám rollardı ash",
+  "impostorTextFirstToSpeak": "Birinshi sóyleytuǵın",
+  "impostorTextGameOver": "Oyın tamamlandı",
+  "impostorTextHideCard": "Kartanı jasır",
+  "impostorTextImpostor": "Aldamshı",
+  "impostorTextImpostorCard": "Sen aldamshısań. Bunı hesh kim bilip qoymasın!",
+  "@impostorTextImpostorCard": {
+    "description": "Social deduction / bluffing game: the impostor must avoid being recognized by other players. 'Blend in' means act inconspicuously, not physically mix substances."
+  },
+  "impostorTextImpostorCounter": "Aldamshılar (sóz joq)",
+  "impostorTextImpostorsWin": "Aldamshılardıń sanı qalǵan oyınshılardıń sanına teń yamasa olardan kóp.",
+  "impostorTextKeyWords": "Gilt sózler",
+  "impostorTextKeyWordsInfo": "Hár eki ápiwayı oyınshıǵa eń kóbi bir gilt sóz (úshewge shekem). Sózler bólistiriledi: hár oyınshı tek bir karta aladı.",
+  "impostorTextManualVotingInfo": "Dawıs beriw tártibin ózińiz sheshiń. Qosımsha ol dawıslardı jıynamaydı.",
+  "impostorTextMultipleRounds": "Birneshe dawıs beriw raundı",
+  "impostorTextMultipleRoundsInfo": "Barlıq aldamshılar tabılǵansha yamasa olardıń sanı qalǵan basqa oyınshılardıń sanına teń bolǵansha qaytala.",
+  "impostorTextNewGame": "Jańa oyın",
+  "impostorTextNextPlayer": "Keyingi oyınshı",
+  "impostorTextNextRound": "Keyingi raund",
+  "impostorTextPassTo": "Beriń:",
+  "impostorTextPassVoter": "Qurılmanı dawıs beriwshige ber. Basqa hesh kim tańlawdı kórmesin.",
+  "impostorTextPlayerCount": "{count} oyınshı",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRegular": "Ápiwayı",
+  "impostorTextRevealCard": "Kartanı ash",
+  "impostorTextRoleLimits": "Aldamshılar oyınshılardıń yarımınan az bolıwı kerek. Aldamshılar hám jasırın agentler birge oyınshılardıń yarımınan aspasın.",
+  "impostorTextRoleValue": "Rol: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextRoundNumber": "{round}-raund",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextSecretCard": "Seniń jasırın kartań",
+  "impostorTextSecretVoting": "Jasırın dawıs beriw",
+  "impostorTextSecretVotingInfo": "Hár oyınshı jasırın túrde dawıs beredi.",
+  "impostorTextSeeFinalResult": "Aqırǵı nátiyjeni kór",
+  "impostorTextSetUpGame": "Oyındı sazla",
+  "impostorTextShowCandidates": "Kandidatlardı kórset",
+  "impostorTextStartError": "Oyındı baslaw múmkin bolmadı. Sazlamalardı tekser.",
+  "impostorTextStartGame": "Oyındı basla",
+  "impostorTextStartSecretVoting": "Jasırın dawıs beriwdi basla",
+  "impostorTextTimeToGiveClues": "Járdemshi belgilerdi aytıw waqtı!",
+  "impostorTextUndercover": "Jasırın agent",
+  "impostorTextUndercoverCounter": "Jasırın agentler (uqsas sóz)",
+  "impostorTextUndercoverInfo": "Jasırın agent basqa sózdi kóredi, biraq óz rolın bilmeydi.",
+  "impostorTextVoteAgain": "Qaytadan dawıs ber",
+  "impostorTextVotesCount": "{count} dawıs",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingComplete": "Dawıs beriw tamamlandı.",
+  "impostorTextVotingResults": "Dawıs beriw nátiyjeleri",
+  "impostorTextVotingTie": "Teń: hesh kim oyınnan shıǵarılmaydı.",
+  "lastPlayer": "Aqırǵı oyınshı",
+  "managePlayers": "Oyınshılardı basqarıw",
+  "managePlayersButton": "Oyınshılardı basqarıw",
+  "manageTeam": "Komandanı basqarıw",
+  "mostLikelyUpper": "KIMNIŃ ITIMALÍ KÓBIREK?",
+  "myBets": "Meniń tikken pullarım:",
+  "nameTooLong": "At 15 belgiden uzın bolmawı kerek",
+  "next": "Keyingi",
+  "nextChallenge": "Keyingi sınaw",
+  "nextPlayer": "Keyingi oyınshı",
+  "noBetsYet": "Ele hesh kim pul tikpedi",
+  "noChanges": "ÓZGERIS JOQ",
+  "placeYourBets": "Pul tigiń!",
+  "playAgain": "Qayta oynaw",
+  "playerNameHint": "Oyınshınıń atı",
+  "playersLabel": "Oyınshılar:",
+  "playersReady": "{count, plural, =1{1 oyınshı tayın} other{{count} oyınshı tayın}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playerWon": "{player} oyındı jeńdi",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "preferenceTitle": "Qaysısın tańlar ediń?",
+  "previous": "Aldıńǵı",
+  "privacyOptionsTooltip": "Jeke maǵlıwmatlardı qorǵaw sazlamaları",
+  "raceAboutToStart": "Jarıs házir baslanadı!",
+  "redTeam": "Qızıl komanda",
+  "rewardShop_balance": "Qaldıq",
+  "rewardShop_billiards": "Bilyard sharı",
+  "rewardShop_bowling": "Bowling kegli",
+  "rewardShop_bunny": "Pasxa qoyanı",
+  "rewardShop_buy": "Satıp al",
+  "rewardShop_can": "Gazlı ishimlik bankası",
+  "rewardShop_controller": "Oyın pultı",
+  "rewardShop_dart": "Dart oqshası",
+  "rewardShop_disco": "Diskoteka sharı",
+  "rewardShop_fortuneWheel": "Baxıt dóńgelegi",
+  "rewardShop_gift": "Ayaz ata",
+  "rewardShop_glass": "Bos stakan",
+  "rewardShop_heel": "Biyik ókshe",
+  "rewardShop_horse": "At",
+  "rewardShop_ice": "Muz bólegi",
+  "rewardShop_images": "Oyınshılardıń belgileri",
+  "rewardShop_impostor": "Aldamshı",
+  "rewardShop_joker": "Joker",
+  "rewardShop_linkedPlayers": "Oyınshılardı baylanıstırıw",
+  "rewardShop_manualIcons": "Oyınshı belgilerin tańlaw",
+  "rewardShop_nextRefresh": "{time} soń jańalanadı",
+  "rewardShop_phone": "Telefon",
+  "rewardShop_pumpkin": "Asqabaq",
+  "rewardShop_soda": "Gazlı ishimlik shıshası",
+  "rewardShop_title": "Sıylıqlar dúkanı",
+  "rouletteBlack": "Qara",
+  "rouletteBlackUpper": "QARA",
+  "rouletteColorResult": "Reń: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "rouletteColumnOne": "1-baǵana",
+  "rouletteColumnThree": "3-baǵana",
+  "rouletteColumnTwo": "2-baǵana",
+  "rouletteEven": "Jup",
+  "rouletteEvenUpper": "JUP",
+  "rouletteFirstDozen": "1–12",
+  "rouletteGreen": "Jasıl",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteOdd": "Taq",
+  "rouletteOddUpper": "TAQ",
+  "roulettePayoutTwoToOne": "2 : 1",
+  "rouletteRed": "Qızıl",
+  "rouletteRedUpper": "QÍZÍL",
+  "rouletteResult": "Ruletka nátiyjesi",
+  "rouletteSecondDozen": "13–24",
+  "rouletteThirdDozen": "25–36",
+  "secondsRemaining": "sekund qaldı",
+  "skipTimer": "Taymerdi ótkerip jiber",
+  "spinRoulette": "Ruletkanı aylandır",
+  "startRace": "Jarıstı basla",
+  "startTimer": "Taymerdi basla",
+  "suitBastos": "Tayaqlar",
+  "suitCopas": "Tostaǵanlar",
+  "suitEspadas": "Qılıshlar",
+  "suitOros": "Teńgeler",
+  "supportLicenses": "Wombo Combo haqqında",
+  "supportOnlineProjects": "Joybarlarımnıń internette qalıwına járdem bere alasań!",
+  "supportOpenLinkFailed": "Siltemeni ashıw múmkin bolmadı.",
+  "supportOtherProjects": "Basqa joybarlar",
+  "supportProjectTooltip": "Joybardı qollap-quwatlaw",
+  "tapAnywhereToContinue": "Dawam etiw ushın ekrannıń qálegen jerin bas",
+  "tapDiceToRoll": "Zardı taslaw ushın\nbas",
+  "tapToSkip": "Ótkerip jiberiw ushın bas",
+  "teams": "Komandalar",
+  "thanksForPlaying": "Wombo Combo oynaǵanıń ushın raxmet!",
+  "timeUp": "Waqıt tamam!",
+  "truthTitle": "Shınlıq",
+  "truthUpper": "SHÍNLÍQ",
+  "turnOf": "Gezegi:",
+  "versusTextArmWrestle": "Qol gúresi",
+  "versusTextArmWrestleInfo": "Shıǵanaqlarıńızdı bekkem stol ústine qoyıń, qol uslasıń hám qarsılasıńızdıń qolın tómen túsiriwge háreket etiń. Awırıw sezilse, dárriw toqtań.",
+  "versusTextBetPrompt": "Kim jeńedi dep oylaysań? Pul tik!",
+  "versusTextBlackjack": "Blekjek",
+  "versusTextBlackjackHit": "Karta al",
+  "versusTextBlackjackInfo": "Hár oyınshı eki karta aladı. Jáne karta al yamasa toqta. Jıyındısı 21-den aspaytuǵın eń úlken sanı bar oyınshı jeńedi.",
+  "minigamesTitle": "Mini-oyınlar",
+  "versusTextConnectFour": "Bir qatarda tórtew",
+  "versusTextConnectFourInfo": "Figuranı baǵanaǵa túsir. Jeńiw ushın gorizontal, vertikal yamasa diagonal boyınsha tórt figuranı qatar qoy.",
+  "versusTextSlidingTicTacToe": "Jıljımalı X-O oyını",
+  "versusTextSlidingTicTacToeInfo": "Hár oyınshı úsh figura qoyadı, soń bes júriske shekem júre aladı. Óz figurańnan birewin qálegen bos kletkaǵa jıljıt. Úshew qatar bolsa jeńeseń. Bolmasa hár birine segiz gezekten keyin teń boladı.",
+  "versusTextSelectPiece": "Figuranı tańla",
+  "versusTextSelectDestination": "Bos kletkanı tańla",
+  "versusTextBrisca": "Briska",
+  "versusTextBriscaInfo": "Hár oyınshıǵa úsh karta, úsh júris. Eń kúshli kozır jeńedi, bolmasa birinshi qoyılǵan karta túriniń eń úlken kartası jeńedi. Jeńgen keyingi júristi baslaydı.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Kóbirek júristi utqan jeńedi.",
+  "versusTextBriscaTrump": "Kozır",
+  "versusTextBriscaShowHand": "Kartalarımı kórset",
+  "versusTextBriscaNextTrick": "Keyingi júris",
+  "versusTextSecretSum": "Jasırın jıyındı",
+  "versusTextSecretSumInfo": "Hár oyınshı jasırın túrde 1-den 3-ke shekem san tańlaydı hám eki sannıń jıyındısın 2-den 6-ǵa shekem boljaydı. Jıyındıǵa eń jaqın boljaǵan jeńedi. Birdey ayırma bolsa teń.",
+  "versusTextSecretNumber": "Jasırın san",
+  "versusTextTotalGuess": "Jıyındını boljap kór",
+  "versusTextConfirmChoice": "Tastıyıqlaw",
+  "versusTextBlackjackStand": "Toqtaw",
+  "versusTextBoardMatch": "---- hám ---- **** oyınında jarısadı",
+  "versusTextCard": "Karta",
+  "versusTextCardMatch": "Uqsas kartalar",
+  "versusTextCardMatchCorrect": "Durıs! +1",
+  "versusTextCardMatchFalse": "Nadurıs! -1",
+  "versusTextCardMatchInfo": "20 sekund dawamında eki kartanı baqla. Ekewindegi san birdey bolsa, qarsılasıńnan burın túymeńdi bas. Durıs birinshi basıw 1 upay alıp keledi, sanlar hár túrli bolǵanda basıw 1 upay alıp ketedi. Eń kóp upay alǵan jeńedi.",
+  "versusTextCardMatchRound": "Jup",
+  "versusTextCardMatchTap": "BIRDEY!",
+  "versusTextCardRank": "karta dárejesi",
+  "versusTextCell": "Kletka",
+  "versusTextClockPass": "Telefondı beriń:",
+  "versusTextClockRunning": "Waqıt kórinbeydi. Bes sekundqa múmkin bolǵansha jaqın waqıtta toqtat.",
+  "versusTextClockStart": "Taymerdi basla",
+  "versusTextClockStop": "TOQTAT!",
+  "versusTextClockTarget": "Maqset: 5.000 s",
+  "versusTextClover": "bede",
+  "versusTextCoin": "teńge",
+  "versusTextCrown": "táj",
+  "versusTextDanceDuel": "Biy jarısı",
+  "versusTextDanceDuelInfo": "Topar tańlaǵan qosıq yamasa ritmge ekewińiz 20 sekund biy biyleń. Qalǵanlar jeńimpazdı tańlaydı.",
+  "versusTextDiamond": "romb",
+  "versusTextDiceDuel": "Zar jarısı",
+  "versusTextDiceDuelInfo": "Hár oyınshı bir zar taslaydı. Eń úlken san jeńedi; birdey sanlar bolsa teń.",
+  "versusTextDiceRoll": "Zardı tasla",
+  "versusTextDraw": "Teń!",
+  "versusTextEmptyCell": "bos",
+  "versusTextFaceDown": "teris qarap turǵan",
+  "versusTextFashionShow": "Moda kórsetiw jarısı",
+  "versusTextFashionShowInfo": "Gezek penen ózlerińizdiń eń ózgeshe podium júrislerińizdi kórsetiń. Hár birińizge 20 sekundqa shekem waqıt. Topar eń jaqsı júristi tańlaydı.",
+  "versusTextFlexibilityDuel": "Iyilgishlik jarısı",
+  "versusTextFlexibilityDuelInfo": "Dizelerińizdi bükpey tik turıń hám ayaq ushlarıńızǵa qol tiygiziwge háreket etiń. Dizeni bükpey eń alısqa sozılǵan oyınshı jeńedi. Ózińizdi zorlamań.",
+  "versusTextFloorRaceDuel": "Jerde jarısıw",
+  "versusTextFloorRaceDuelInfo": "Bos, qáwipsiz jerde eki ayaǵıńızdı birge qoyıp, qollarıńızdı deneńiz boylap sozıp jatıń. Turmastan aldın ala kelisilgen jaqın finish sızıǵına jarısıp jet. Qolaysızlıq bolsa toqta.",
+  "versusTextHeart": "júrek",
+  "versusTextHigher": "Joqarı",
+  "versusTextHigherContinue": "Keyingi karta",
+  "versusTextHigherCorrect": "Durıs!",
+  "versusTextHigherLower": "Joqarı ma, tómen be?",
+  "versusTextHigherLowerInfo": "Telefondı gezek penen alıń. Hár oyınshı keyingi karta joqarı ma, tómen be dep bes ret boljaydı. Tuz eń joqarı; eń kóp durıs boljaǵan jeńedi.",
+  "versusTextHigherPass": "Telefondı beriń:",
+  "versusTextHigherProgress": "Boljaw",
+  "versusTextHigherReady": "Kartamdı kórset",
+  "versusTextHigherWrong": "Durıs emes!",
+  "versusTextHighFive": "Refleks jarısı",
+  "versusTextHighFiveInfo": "Qollarıńızdı sozıń. Hár oyınshı qarsılasınıń qolın tartıp almay turıp tiygiziwge úsh ret háreket etedi. Hár háreketten keyin rol almastırıń.",
+  "versusTextJokeDuel": "Jaman házil jarısı",
+  "versusTextJokeDuelInfo": "Gezek penen kúlmey, aqılsız háziller aytıń. Birinshi bolıp kúlgen utıladı. Ekewi de kúlmasa, topar eń kúlkili házildi tańlaydı.",
+  "versusTextLightFalseStart": "Waqtınan burın baslaw",
+  "versusTextLightFinished": "Tamamlandı",
+  "versusTextLightNoReaction": "Reakciya joq",
+  "versusTextLightNow": "BASLA!",
+  "versusTextLightPress": "BAS!",
+  "versusTextLightWait": "KÚT",
+  "versusTextLower": "Tómen",
+  "versusTextMatched": "bir jup tabıldı",
+  "versusTextMemory": "Este saqlaw",
+  "versusTextMemoryInfo": "Birdey jup kartalardı tap. Bir jup tapsań, jáne gezek alasań.",
+  "versusTextObjectFlirtDuel": "Buyımǵa maqtaw aytıw jarısı",
+  "versusTextObjectFlirtDuelInfo": "Hár oyınshı lampa yamasa jastıq sıyaqlı jansız buyımǵa kúlkili, dóretiwshilik penen maqtaw aytadı. Topar eń kúlkili kórinisti tańlaydı.",
+  "versusTextOddsEvens": "Taq pa, jup pa?",
+  "versusTextOddsEvensInfo": "Taq yamasa jup tańla, keyin ekewińiz bir waqıtta 0-den 5-ke shekem barmaq kórsetiń. Olardı qosıp, kim jeńgenin anıqlań.",
+  "versusTextParanormalStoryDuel": "Sırlı waqıyalar",
+  "versusTextParanormalStoryDuelInfo": "Hár oyınshı óziniń eń tań qalarlıq ǵayrıtábiyiy yamasa sırlı waqıyasın aytadı. Topar eń tásirli waqıyanı tańlaydı.",
+  "versusTextPerfectTimer": "Minsiz sekundomer",
+  "versusTextPerfectTimerInfo": "Hár oyınshı jasırın sekundomerdi basqaǵa kórsetpey 5.000 sekundqa múmkin bolǵansha jaqın waqıtta toqtatıwı kerek. Gezekler arasında telefondı beriń. Eń jaqın bolǵan jeńedi.",
+  "versusTextPoker": "5 kartalı almaspa poker",
+  "versusTextPokerDraw": "Kartalardı tastıyıqla",
+  "versusTextPokerIntro": "Hár oyınshı bes karta aladı hám úsh kartaǵa shekem almastıra aladı. Eń kúshli karta kombinaciyası jeńedi. Telefondı gezek penen beriń.",
+  "versusTextPokerPass": "Telefondı atı kórsetilgen oyınshıǵa ber. Kartaların tek ózi ashıwı kerek.",
+  "versusTextPokerReveal": "Kartalarımı ash",
+  "versusTextPokerSelection": "Almastırıw ushın úsh kartaǵa shekem tańla yamasa besewin de saqla.",
+  "versusTextPong": "Retro Pong",
+  "versusTextPongField": "Vertikal Pong. Joqarıdaǵı yamasa tómendegi taqtashanı qaptalǵa jıljıt.",
+  "versusTextPongInfo": "Hár oyınshı telefonnıń óz tárepindegi taqtashanı basqaradı. Birinshi bolıp 3 upay alǵan jeńedi.",
+  "versusTextPrecision": "Dállik",
+  "versusTextPrecisionAttempt": "Háreket",
+  "versusTextPrecisionInfo": "Hár oyınshı jıljıp turǵan óz belgisin orayǵa múmkin bolǵansha jaqın jerde toqtatadı. Hár birińizge 3 háreket hám ulıwma 15 sekund beriledi. Hár háreket 100 upayǵa shekem alıp keledi; eń kóp ulıwma upay alǵan jeńedi.",
+  "versusTextPrecisionLast": "Aqırǵı háreket",
+  "versusTextPrecisionPoints": "upay",
+  "versusTextPrecisionStop": "TOQTAT!",
+  "versusTextPrecisionTarget": "Jıljıp turǵan belgini orayda toqtat",
+  "versusTextPushUpDuel": "Qol menen kóterilip-túsiw jarısı",
+  "versusTextPushUpDuelInfo": "Ekewińiz 20 sekund ishinde múmkin bolǵansha kóp durıs otjimanie isleń. Tek tolıq hám durıs orınlanǵan tákirarlawlar sanaladı; kóbirek islegen jeńedi. Awırıw sezilse toqtań.",
+  "versusTextRockPaper": "Tas, qaǵaz, qayshı",
+  "versusTextRockPaperInfo": "Úsh degende ekewińiz tas, qaǵaz yamasa qayshı kórsetiń. Úsh raundtıń ekewin utqan jeńedi.",
+  "versusTextSpade": "pika",
+  "versusTextSquatDuel": "Otırıp-turıw jarısı",
+  "versusTextSquatDuelInfo": "Ekewińiz 20 sekund ishinde múmkin bolǵansha kóp durıs otırıp-turıń. Tek tolıq hám durıs orınlanǵan otırıp-turıwlar sanaladı; kóbirek islegen jeńedi. Awırıw sezilse toqtań.",
+  "versusTextStaring": "Kóz alıspay qaraw jarısı",
+  "versusTextStaringInfo": "Bir-birińizdiń kózińizge qarań. Birinshi bolıp kózin jumıp ashqan yamasa kúlgen utıladı.",
+  "versusTextStart": "Basla",
+  "versusTextTap": "BAS!",
+  "versusTextTapRace": "Túyme basıw jarısı",
+  "versusTextTapRaceInfo": "Ekewińiz 10 sekund ishinde óz túymeńizdi múmkin bolǵansha tez basıń. Eń kóp upay alǵan jeńedi.",
+  "versusTextThumbWar": "Bas barmaq gúresi",
+  "versusTextThumbWarInfo": "Qol uslasıp, qarsılasıńızdıń bas barmaǵın úsh sekund basıp turıwǵa háreket etiń.",
+  "versusTextTicTacToe": "X-O oyını",
+  "versusTextTicTacToeInfo": "Gezek penen júriń. Jeńiw ushın bir qatarda úsh figura qoyıń.",
+  "versusTextTrafficLight": "Svetofor",
+  "versusTextTrafficLightInfo": "Jasıl reń janǵansha kút, soń óz túymeńdi bas. Qızılda basıw — waqtınan burın baslaw, bunıń menen utılasań. Eń tez reakciya kórsetken jeńedi.",
+  "versusTextTurn": "Gezek:",
+  "versusTextTwerkDuel": "Tverk jarısı",
+  "versusTextTwerkDuelInfo": "Eki oyınshı da qısqa tverk biyin biyleydi. Topar eń ózgeshe kórinisti tańlaydı; qatnasıw májbúriy emes.",
+  "versusTextVersus": "Jekpe-jek",
+  "versusTextVs": "VS",
+  "versusTextWanted": "Izlew",
+  "versusTextWantedFind": "Tap",
+  "versusTextWantedInfo": "Óz maydanıńdaǵı 35 jıljıp turǵan súwret arasındaǵı 3 birdey belgini tap. Birinshi bolıp úshewin tapqan jeńedi. 20 sekundtan keyin eń kóp upay alǵan jeńedi; upaylar teń bolsa, teń nátiyje.",
+  "versusTextWins": "jeńdi!",
+  "volumeTooltip": "Ses biyikligi",
+  "wait": "Kút...",
+  "webLoadGamesFailed": "Oyınlardı júklew múmkin bolmadı. Baylanısıńdı tekser.",
+  "whatDoYouPreferUpper": "QAYSÍSÍN TAŃLAR EDIŃ?",
+  "yoNuncaUpper": "MEN HESH QASHAN...",
+  "rewardShop_reorderPlayers": "Oyınshılar tártibin ózgertiw",
+  "rewardShop_statistics": "Oyın statistikası",
+  "rewardShop_bottleGame": "Shıshanı aylandır",
+  "rewardShop_playTime": "Oyın waqtı",
+  "rewardShop_features": "Múmkinshilikler",
+  "gameStats_progress": "Oyındaǵı jetiskenlikler",
+  "gameStats_activity": "Qansha oynaǵanman?",
+  "gameStats_time": "Waqıt",
+  "gameStats_totalTime": "Ulıwma waqıt",
+  "gameStats_prompts": "Tapsırmalar",
+  "gameStats_gamesAndSpins": "Oyınlar hám aylandırıwlar",
+  "gameStats_boardSpaces": "Oyın taxtası kletkaları",
+  "gameStats_group": "Meniń toparım",
+  "gameStats_groupSize": "Topar sanı",
+  "gameStats_groupPlayers": "Kim menen oynaysań?",
+  "gameStats_averagePlayers": "Ortasha oyınshılar sanı",
+  "gameStats_noData": "Ele maǵlıwmat joq",
+  "gameStats_versusDraws": "Teń bolǵan jekpe-jekler",
+  "gameStats_versusMatches": "Jekpe-jek túri boyınsha oyınlar",
+  "gameStats_trackingNotice": "Bul jańalanıwdan baslap jańa sanlar jazılıp barıladı.",
+  "gameStats_spins": "Aylandırıwlar",
+  "rouletteModeForFun": "Kewil ashıw ushın"
+}

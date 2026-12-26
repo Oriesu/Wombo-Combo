@@ -24,7 +24,7 @@ const Map<String, String> _localeRouteGroups = <String, String>{
   'cs': 'en_CZ',
   'da': 'en_DK jut_DK',
   'de':
-      'dsb hsb rm bar_AT bar_DE dsb_DE en_AT en_DE frr_DE frs_DE gsw_CH gsw_DE gsw_LI hsb_DE ksh_DE lb_LU nds_DE '
+      'dsb hsb rm bar_AT bar_DE dsb_DE en_AT en_DE frr_DE frs_DE gsw_CH gsw_DE gsw_LI hsb_DE ksh_DE nds_DE '
   'pfl_DE rm_CH rmo_CH stq_DE swg_DE vmf_DE wae_CH wae_LI',
   'dv': 'en_MV',
   'el': 'en_GR pnt_GR',
@@ -110,7 +110,7 @@ const Map<String, String> _localeRouteGroups = <String, String>{
   'fr_MAGHREB': 'fr_DZ fr_MA fr_TN',
   'fr_MELANESIA': 'fr_NC fr_VU',
   'fr_MG': 'fr_MG',
-  'fr_MU_RE_SC': 'crs_SC fr_MU fr_RE fr_SC mfe_MU rcf_RE',
+  'fr_MU_RE_SC': 'fr_MU fr_RE fr_SC rcf_RE',
   'fr_POLYNESIA': 'fr_PF fr_WF fud_WF ty_PF wls_WF',
   'fr_WEST_AFRICA':
       'bci_CI blo_BJ blo_TG bqv_CI dnj_CI fr_BF fr_BJ fr_CI fr_GN fr_GW fr_ML fr_MR fr_NE fr_SN fr_TG '
@@ -126,11 +126,10 @@ const Map<String, String> _localeRouteGroups = <String, String>{
   'lbw_ID ljp_ID mad_ID mak_ID mdr_ID min_ID ms_Arab_ID ms_ID mwv_ID nij_ID rej_ID rob_ID sas_ID sly_ID '
   'su_ID sxn_ID',
   'it':
-      'egl_IT en_IT fur_IT it_CA la_VA lij_IT lld_IT lmo_CH lmo_IT mhn_IT nap_IT pms_IT rgn_IT sc_IT scn_IT sdc_IT '
+      'egl_IT en_IT fur_IT la_VA lij_IT lld_IT lmo_CH lmo_IT mhn_IT nap_IT pms_IT rgn_IT sc_IT scn_IT sdc_IT '
       'vec_BR vec_HR vec_IT vec_MX vec_SI',
   'ja': 'en_JP ryu_JP',
   'ka': 'en_GE lzz_Geor_GE xmf_GE',
-  'kaa': 'kaa_TR',
   'kk_KZ': 'kk kk_KZ',
   'kk_MN': 'kk_Arab_MN kk_MN',
   'km': 'cja_KH kdt_KH',
@@ -150,7 +149,6 @@ const Map<String, String> _localeRouteGroups = <String, String>{
   'mg': 'en_MG',
   'mn_CN': 'mn_CN mn_Mong_CN',
   'mn_MN': 'mn mn_MN ug_Cyrl_MN',
-  'mni': 'mni_BD',
   'mni_Mtei': 'mni_Mtei mni_Mtei_IN',
   'mnw': 'mnw_MM',
   'ms_CC': 'ms_Arab_CC ms_CC',
@@ -169,20 +167,20 @@ const Map<String, String> _localeRouteGroups = <String, String>{
   'pl': 'be_PL csb_PL en_PL szl_PL',
   'ps_AF': 'ps_AF',
   'ps_PK': 'ps ps_PK',
-  'pt_AFRICA': 'fr_ST kea_CV kmb_AO ln_AO pt_AO pt_CV pt_GW pt_MZ pt_ST umb_AO',
+  'pt_AFRICA': 'fr_ST kmb_AO ln_AO pt_AO pt_CV pt_GW pt_MZ pt_ST umb_AO',
   'pt_BR': 'pt en_BR pt_BR yrl_BR',
   'pt_PT': 'en_PT gl_PT pt_CH pt_FR pt_LU pt_MO pt_PT',
   'pt_TL': 'pt_TL',
   'raj': 'hoj_IN mwr_IN swv_IN wtm_IN',
-  'rif_MA': 'rif_MA rif_NL',
-  'rif_Tfng_MA': 'rif_Tfng_MA',
+  'rif_MA': 'rif rif_MA',
+  'rif_Tfng_MA': 'rif_Tfng rif_Tfng_MA',
   'ro': 'en_RO',
   'ru_BG': 'ru_BG',
   'ru_POSTSOVIET':
       'ab_GE ady_RU alt_RU av_RU az_Cyrl_RU az_RU ba ba_RU be be_BY bua_RU ce_RU chm_RU cu_RU cv cv_RU dar_RU en_KZ '
       'gag_MD inh_RU izh_RU kbd_RU koi_RU krc_RU krl_RU kum_RU kv_RU lbe_RU lez_RU mdf_RU mn_RU mrj_RU myv_RU os_RU '
       'pnt_Cyrl_RU ru ru_BY ru_CN ru_DE ru_EE ru_FI ru_IL ru_KG ru_KZ ru_LT ru_LV ru_MD ru_MN ru_PL ru_RU ru_SJ ru_TJ '
-      'ru_TM ru_UZ sah_RU tyv_RU udm_RU ug_Cyrl_KZ vep_RU vot_RU',
+      'ru_TM ru_UZ sah_RU tyv_RU udm_RU vep_RU vot_RU',
   'ru_UA': 'ru_UA',
   'rw': 'en_RW fr_RW',
   'sd_IN': 'sd_Deva_IN sd_IN',
@@ -207,6 +205,7 @@ const Map<String, String> _localeRouteGroups = <String, String>{
   'tk_TM': 'tk tk_TM',
   'tr': 'ab_TR ady_TR az_Arab_TR az_TR bgx_TR en_TR kbd_TR kiu_TR kk_TR ky_Latn_TR lzz_TR pnt_Latn_TR tru_TR zza_TR',
   'ts': 'ts_SZ',
+  'ug_Cyrl': 'ug_Cyrl ug_Cyrl_KZ ug_KZ',
   'uk': 'be_UA crh_UA en_UA rue_UA yi_UA',
   'ur':
       'bft_PK brh_PK btv_PK en_PK fa_PK gjk_PK gju_PK hnd_PK hno_PK khw_PK ks_PK kvx_PK kxp_PK mvy_PK '
@@ -322,7 +321,6 @@ const Map<String, String> uiLocaleRoutes = <String, String>{
   'cop_EG': 'ar',
   'cps_PH': 'fil',
   'crh_UA': 'uk',
-  'crs_SC': 'fr',
   'csb_PL': 'pl',
   'cu_RU': 'ru',
   'cv': 'ru',
@@ -395,7 +393,6 @@ const Map<String, String> uiLocaleRoutes = <String, String>{
   'ife_TG': 'fr',
   'ilo_PH': 'fil',
   'inh_RU': 'ru',
-  'it_CA': 'it',
   'izh_RU': 'ru',
   'jml_NP': 'ne',
   'jut_DK': 'da',
@@ -403,14 +400,12 @@ const Map<String, String> uiLocaleRoutes = <String, String>{
   'jv_MY': 'ms',
   'kaa_AF': 'fa',
   'kaa_IR': 'fa',
-  'kaa_TR': 'tr',
   'kaw_ID': 'id',
   'kbd_RU': 'ru',
   'kbd_TR': 'tr',
   'kdt_KH': 'km',
   'kdt_LA': 'lo',
   'kdt_TH': 'th',
-  'kea_CV': 'pt',
   'kfo_CI': 'fr',
   'kfr_IN': 'gu',
   'kfy_IN': 'hi',
@@ -439,7 +434,6 @@ const Map<String, String> uiLocaleRoutes = <String, String>{
   'lad_IL': 'he',
   'lah_IN': 'pa',
   'lah_PK': 'pa_Arab_PK',
-  'lb_LU': 'de',
   'lbe_RU': 'ru',
   'lbw_ID': 'id',
   'lcp_CN': 'zh',
@@ -474,12 +468,10 @@ const Map<String, String> uiLocaleRoutes = <String, String>{
   'mdh_PH': 'fil',
   'mdr_ID': 'id',
   'mfa_TH': 'th',
-  'mfe_MU': 'fr',
   'mgp_NP': 'ne',
   'mhn_IT': 'it',
   'min_ID': 'id',
   'mls_SD': 'ar',
-  'mni_BD': 'bn',
   'mnw_TH': 'th',
   'mrd_NP': 'ne',
   'mrj_RU': 'ru',
@@ -528,7 +520,6 @@ const Map<String, String> uiLocaleRoutes = <String, String>{
   'rcf_RE': 'fr',
   'rej_ID': 'id',
   'rgn_IT': 'it',
-  'rif_NL': 'nl',
   'rjs_NP': 'ne',
   'rkt_BD': 'bn',
   'rkt_IN': 'bn',
@@ -584,8 +575,8 @@ const Map<String, String> uiLocaleRoutes = <String, String>{
   'tyv_RU': 'ru',
   'udm_RU': 'ru',
   'ug_AF': 'fa',
-  'ug_Cyrl_KZ': 'ru',
   'ug_Cyrl_MN': 'mn',
+  'ug_KZ': 'ug_Cyrl',
   'umb_AO': 'pt',
   'unr_Deva_NP': 'ne',
   'vec_BR': 'it',

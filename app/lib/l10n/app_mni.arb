@@ -1,0 +1,589 @@
+{
+  "@@locale": "mni",
+  "achievementDescription_christmas_list_switch": "খ্ৰীষ্টমাসতা সান্তাগী অফবা অমসুং ফত্তবা অঙাংশিংগী লিস্ট অনিগী মরক্তা শান্নরিবা মী অমবু ওনথোকউ।",
+  "achievementDescription_countdown_100": "কাউন্টডাউনগী ৱাহং ১০০ খংদোকউ।",
+  "achievementDescription_countdown_300": "কাউন্টডাউনগী ৱাহং ৩০০ খংদোকউ।",
+  "achievementDescription_countdown_all": "কাউন্টডাউনগী ৱাহং পুম্নমক খংদোকউ।",
+  "achievementDescription_daredevil_100": "থৌদাং ১০০ খংদোকউ।",
+  "achievementDescription_daredevil_all": "থৌদাং পুম্নমক খংদোকউ।",
+  "achievementDescription_easter_eggs": "ঈস্তরগী মতমদা লোৎলিবা য়েনগী ময়োম ৭মক থিরো।",
+  "achievementDescription_filthy_rich": "মতম অমত্তদা পোইন্ত ১,০০০ থম্মু।",
+  "achievementDescription_generic_321_played": "৩, ২, ১...! শান্নরো।",
+  "achievementDescription_generic_all_played": "গেমগী মখল পুম্নমক য়েংশিনউ।",
+  "achievementDescription_generic_impostor_played": "ইম্পোস্টর অমুক শান্নরো।",
+  "achievementDescription_generic_most_likely_played": "কনা হেন্না তৌগদৌরিবনো? শান্নরো।",
+  "achievementDescription_generic_never_played": "ঐনা কৈদৌনুংদা তৌখিদে শান্নরো।",
+  "achievementDescription_generic_teams_played": "কাংলুপকী থৌদাং শান্নরো।",
+  "achievementDescription_generic_terrible_played": "লৌখৎপা ৱায়েংবা ৱারেপশিং শান্নরো।",
+  "achievementDescription_generic_truth_dare_played": "অচুম্বা নত্রগা থৌদাং শান্নরো।",
+  "achievementDescription_generic_versus_played": "ৱর্সস অমুক শান্নরো।",
+  "achievementDescription_halloween_jokers": "তাস পেক অনিমক্কী হেলোইন জোকার ৪মক ফোংদোকউ।",
+  "achievementDescription_horse_race_four_suits": "তাসকী মখল ৪মক্তা মাইপাকউ।",
+  "achievementDescription_horse_race_played": "সগোল চান্নবা হৌরো।",
+  "achievementDescription_impostor_100": "ইম্পোস্টরদা মীচমগী তোঙান-তোঙানবা ৱাহৈ ১০০ খংদোকউ।",
+  "achievementDescription_impostor_all": "ইম্পোস্টরদা মীচমগী ৱাহৈ পুম্নমক খংদোকউ।",
+  "achievementDescription_impostor_role_master": "ইম্পোস্টরদা শান্নরিবা মী অমত্তনা মীচম, ইম্পোস্টর অমসুং লোৎনা চঙবা মী ওইনা মাইপাকউ।",
+  "achievementDescription_minigame_explorer": "গেলারীদা লৈবা মিনি গেম পুম্নমক শান্নরো।",
+  "achievementDescription_most_likely_legend": "কনা হেন্না তৌগদৌরিবনো?গী ৱাহং পুম্নমক খংদোকউ।",
+  "achievementDescription_never_100": "ঐনা কৈদৌনুংদা তৌখিদেগী ৱাফম ১০০ খংদোকউ।",
+  "achievementDescription_never_300": "ঐনা কৈদৌনুংদা তৌখিদেগী ৱাফম ৩০০ খংদোকউ।",
+  "achievementDescription_never_500": "ঐনা কৈদৌনুংদা তৌখিদেগী ৱাফম ৫০০ খংদোকউ।",
+  "achievementDescription_never_all": "ঐনা কৈদৌনুংদা তৌখিদেগী ৱাফম পুম্নমক খংদোকউ।",
+  "achievementDescription_roulette_master_of_gambling": "রুলেটতা শুন্যদা পৈশা থাদুনা মাইপাকউ।",
+  "achievementDescription_roulette_place_your_bets": "রুলেট অমুক শান্নরো।",
+  "achievementDescription_team_challenge_champion": "কাংলুপকী থৌদাং পুম্নমক খংদোকউ।",
+  "achievementDescription_terrible_decisions_expert": "লৌখৎপা ৱায়েংবা ৱারেপ পুম্নমক খংদোকউ।",
+  "achievementDescription_truth_seeker": "অচুম্বগী ৱাহং পুম্নমক খংদোকউ।",
+  "achievementDescription_wombo_combo_champion": "Wombo Comboগী গেম অমা লোইশিনউ।",
+  "achievementDescription_wombo_combo_geek": "অতোংবা খঙহৌবা পুম্নমক্কী ৱাহং খংদোকউ।",
+  "achievementEasterEgg": "লোৎলিবা ঈস্তরগী ময়োম",
+  "achievementsCount": "{total}দগী {completed} হাংদোকখ্রে",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "achievementsLoadError": "থৌরমগী চাউখৎলকপা উৎপা ঙমদে।",
+  "achievementsLocked": "লোৎলিবা",
+  "achievementsPlayUnavailable": "Google Play Games ফংবা ঙমদে। নহাক্কী মাইপাকপশিং মফম অসিদা য়েংবা য়াগনি।",
+  "achievementsRefreshProgress": "চাউখৎলকপা অনৌবনা উৎলু",
+  "achievementsTitle": "মাইপাকপশিং",
+  "achievementsUnlocked": "হাংদোকখ্রবা",
+  "achievementTitle_christmas_list_switch": "খ্ৰীষ্টমাস: অফবা নত্রগা ফত্তবা?",
+  "achievementTitle_countdown_100": "৩, ২, ১...!: অনৌবা শান্নরোয়",
+  "achievementTitle_countdown_300": "৩, ২, ১...!: হাইথবা",
+  "achievementTitle_countdown_all": "৩, ২, ১...!: মিং চৎলবা",
+  "achievementTitle_daredevil_100": "অচুম্বা নত্রগা থৌদাং: থৌনা পাঙবা",
+  "achievementTitle_daredevil_all": "অচুম্বা নত্রগা থৌদাং: থৌনা পাঙবা II",
+  "achievementTitle_easter_eggs": "ঈস্তর: ময়োম থিবা মী",
+  "achievementTitle_filthy_rich": "য়াম্না ইনাক খল্লবা",
+  "achievementTitle_generic_321_played": "৩, ২, ১...!: কাউন্টডাউন হৌরে",
+  "achievementTitle_generic_all_played": "পার্টি গেমশিং য়েংশিন্নবা মী",
+  "achievementTitle_generic_impostor_played": "ইম্পোস্টর: মশক ৱাখল্লিবা",
+  "achievementTitle_generic_most_likely_played": "কনা হেন্না তৌগদৌরিবনো?: অহানবা খনবা",
+  "achievementTitle_generic_never_played": "ঐনা কৈদৌনুংদা তৌখিদে: অহানবা তরক",
+  "achievementTitle_generic_teams_played": "কাংলুপকী থৌদাং: কাংলুপকী শান্নরোয়",
+  "achievementTitle_generic_terrible_played": "লৌখৎপা ৱায়েংবা ৱারেপ: খনবা ৱায়েংবা",
+  "achievementTitle_generic_truth_dare_played": "অচুম্বা নত্রগা থৌদাং: নহাক্কী তরক",
+  "achievementTitle_generic_versus_played": "ৱর্সস: অহানবা চান্নবা",
+  "achievementTitle_halloween_jokers": "মালেমগী অরোইবা নুমিত্তকী জোকার ৪",
+  "achievementTitle_horse_race_four_suits": "সগোল চান্নবা: তাস মখল ৪",
+  "achievementTitle_horse_race_played": "সগোল চান্নবা: হৌফম",
+  "achievementTitle_impostor_100": "ইম্পোস্টর: মীশিংবু লোয়শিনবদা হাইথবা",
+  "achievementTitle_impostor_all": "ইম্পোস্টর: মিং চৎলবা",
+  "achievementTitle_impostor_role_master": "থৌদাং পুম্নমক্তা হাইথবা",
+  "achievementTitle_minigame_explorer": "মিনি গেম য়েংশিন্নবা মী",
+  "achievementTitle_most_likely_legend": "কনা হেন্না তৌগদৌরিবনো?: মিং চৎলবা",
+  "achievementTitle_never_100": "ঐনা কৈদৌনুংদা তৌখিদে: অনৌবা শান্নরোয়",
+  "achievementTitle_never_300": "ঐনা কৈদৌনুংদা তৌখিদে: চৎনরবা শান্নরোয়",
+  "achievementTitle_never_500": "ঐনা কৈদৌনুংদা তৌখিদে: হাইথবা",
+  "achievementTitle_never_all": "ঐনা কৈদৌনুংদা তৌখিদে: মিং চৎলবা",
+  "achievementTitle_roulette_master_of_gambling": "রুলেট: জুয়া শান্নবদা হাইথবা",
+  "achievementTitle_roulette_place_your_bets": "রুলেট: পৈশা থারো",
+  "achievementTitle_team_challenge_champion": "কাংলুপ থৌদাংগী মাইপাকপা",
+  "achievementTitle_terrible_decisions_expert": "লৌখৎপা ৱায়েংবা ৱারেপতা হাইথবা",
+  "achievementTitle_truth_seeker": "অচুম্বা নত্রগা থৌদাং: অচুম্বা থিবা মী",
+  "achievementTitle_wombo_combo_champion": "Wombo Comboগী মাইপাকপা",
+  "achievementTitle_wombo_combo_geek": "Wombo Comboদা য়াম্না খঙবা",
+  "add": "হাপচিল্লু",
+  "addNamesHint": "মিংশিং হাপচিল্লু",
+  "addNamesUnlockModes": "গেমগী মখল, থৌদাং অমসুং ৱাহং হেন্না হাংদোক্নবা শান্নরিবা মীশিং হাপচিল্লু",
+  "adultWarning": "এপ অসিদা অচৌবা মীশিংগীদমক ৱাফম অমসুং য়ুগী ৱাফম লৈ। অসি অচৌবা মীশিংগীদমক খক্তনি।",
+  "appearanceApply": "শীজিন্নরো",
+  "appearanceBlue": "হিগোক মচু",
+  "appearanceButton": "বতন {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "appearanceDarkMode": "অমৌবা মওংগী স্ক্রিন",
+  "appearanceEventInterface": "থৌরমগী মওংগী স্ক্রিন",
+  "appearanceGreen": "অশংবা",
+  "appearanceInvalidColor": "অঙৌবা অমসুং অমুবা মচু শীজিন্নবা য়াদে।",
+  "appearanceLightColor": "অঙৌবা মওংগী স্ক্রিনগী মচু",
+  "appearanceNormalOnly": "অচুম্বা স্ক্রিনদা খক্ত শীজিন্নগনি; থৌরমশিংনা মখোয়গী মচুমখোয় মখোয় থমগনি।",
+  "appearanceRed": "অঙাংবা",
+  "appearanceTitle": "মওং",
+  "appStartupFailed": "Wombo Combo হৌবা ঙমদে।\n{error}",
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "back": "হন্থরকউ",
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "betOnWinningHorse": "নহাক্না মায় পাক্কনি খল্লিবা সগোলদা পৈশা থারো",
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "blueTeam": "হিগোক মচুগী কাংলুপ",
+  "bugReportAdditionalInfoHint": "করিনো থোকখিবা? নহাক্না করি থোকপা খল্লম্মি?",
+  "bugReportAdditionalInfoLabel": "হেন্না তাকপা ৱারোল",
+  "bugReportCategoryFunctionality": "থবক তৌবগী মওং",
+  "bugReportCategoryOther": "অতোপ্পা",
+  "bugReportCategoryTranslation": "লোন হন্দোকপা",
+  "bugReportDiagnosticsNote": "হৌজিক্কী স্ক্রিনগী টেকনিকেল ৱারোল মশানা য়াওগনি। শান্নরিবা মীশিংগী মিং য়াওরোই।",
+  "bugReportSend": "রিপোর্ত থারো",
+  "bugReportSendFailed": "রিপোর্ত থাবা ঙমদে",
+  "bugReportSendFailedCopied": "থাবা ঙমদে। রিপোর্ত অদু ক্লিপবোর্দতা কপি তৌরে।",
+  "bugReportSending": "থারিবনি…",
+  "bugReportSent": "রিপোর্ত মায়পাক্না থাখ্রে",
+  "bugReportTitle": "অরানবা অমা তাকপা",
+  "bugReportTypeLabel": "অরানবগী মখল",
+  "cellChallengeTitle": "থৌদাং",
+  "cellGeekQuestionTitle": "অতোংবা খঙহৌবগী ৱাহং",
+  "cellLabel": "মফম:",
+  "cellNumber": "মফম {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "হোংলকপশিং মশানা সেভ তৌরি",
+  "choose": "খল্লু:",
+  "christmasGoodTeam": "অফবা অঙাংশিং",
+  "christmasNaughtyTeam": "ফত্তবা অঙাংশিং",
+  "congratulations": "নুংঙাইবা ফোংদোকচরি!",
+  "continueButton": "মখা চত্থরো",
+  "currentPlayers": "হৌজিক্কী শান্নরিবা মীশিং ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dareUpper": "থৌদাং",
+  "deck": "তাস পেক",
+  "deckCards": "{count, plural, =0{০ তাস} =1{১ তাস} other{তাস {count}}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "discards": "থাদোকখ্রবা তাস",
+  "drawCard": "তাস অমা লৌরো",
+  "duplicateName": "মিং অসি হান্না লৈরে",
+  "empty": "অহাংবা",
+  "enterName": "মিং অমা হাপচিল্লু",
+  "everyoneWins": "মীয়াম পুম্নমক মাইপাক্লে!",
+  "firstPlayer": "অহানবা শান্নরোয়",
+  "fortuneWheel": "লাইবক খোয়ুম",
+  "game321Drink": "৩, ২, ১...!",
+  "gameBoardNotConfigured": "অরানবা: বোর্দ সেত তৌদ্রি",
+  "gameDrinkRoulette": "রুলেট",
+  "gameHorseRace": "সগোল চান্নবা",
+  "gameImpostor": "ইম্পোস্টর",
+  "gameMostLikely": "কনা হেন্না তৌগদৌরিবনো?",
+  "gameTerribleDecisions": "লৌখৎপা ৱায়েংবা ৱারেপশিং",
+  "gameTruthDare": "অচুম্বা নত্রগা থৌদাং",
+  "gameWomboCombo": "Wombo Combo",
+  "gameYoNunca": "ঐনা কৈদৌনুংদা তৌখিদে",
+  "homeWidgetFirstLaunch": "ৱিজেত থবক তৌহনবা এপ অমুক হাংদোকউ",
+  "horseRaceProgressA11y": "{suit}: মথং {position}/{total}",
+  "@horseRaceProgressA11y": {
+    "placeholders": {
+      "suit": {
+        "type": "String"
+      },
+      "position": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextAllImpostorsFound": "ইম্পোস্টর পুম্নমক ফংখ্রে!",
+  "impostorTextAtLeastThree": "য়ামদ্রবদা শান্নরিবা মী ৩জন দরকার ওই।",
+  "impostorTextBeginDiscussion": "ৱারী শানবা হৌরো",
+  "impostorTextChooseElimination": "কনাবু লৌথোক্কদগে খল্লু। নহাক্না মশামক ভোট পীবা য়াদে।",
+  "impostorTextConfirmVote": "ভোট চুম্মি হায়না লেপ্লু",
+  "impostorTextDescribeWords": "ৱাহৈ অদুশিং হকথেংননা হায়দনা মখোয়গী মরমদা হায়রো। কনা মিথ্যেং শারিবনো থিরো।",
+  "impostorTextEliminatedPlayer": "লৌথোকখ্রবা শান্নরোয়",
+  "impostorTextEveryonesRoles": "মীয়াম পুম্নমক্কী থৌদাং",
+  "impostorTextFinishRevealRoles": "লোইশিনদুনা থৌদাংশিং উৎলু",
+  "impostorTextFirstToSpeak": "অহানবা ৱা ঙাংগদবা মী",
+  "impostorTextGameOver": "গেম লোইরে",
+  "impostorTextHideCard": "তাস লোৎলু",
+  "impostorTextImpostor": "ইম্পোস্টর",
+  "impostorTextImpostorCard": "নহাক ইম্পোস্টরনি। কনামত্তনা খঙহনগনু!",
+  "@impostorTextImpostorCard": {
+    "description": "Social deduction / bluffing game: the impostor must avoid being recognized by other players. 'Blend in' means act inconspicuously, not physically mix substances."
+  },
+  "impostorTextImpostorCounter": "ইম্পোস্টরশিং (ৱাহৈ লৈতে)",
+  "impostorTextImpostorsWin": "ইম্পোস্টরশিং মখা লৈরিবা শান্নরোয়শিংগা মশীং চাপ মান্নরে নত্রগা হেন্নরে।",
+  "impostorTextKeyWords": "মরুওইবা ৱাহৈশিং",
+  "impostorTextKeyWordsInfo": "মীচম ২জনদা মরুওইবা ৱাহৈ ১টা (অয়াম্বা ৩)। ৱাহৈশিং য়েন্দোকই; শান্নরিবা মী খুদিংমক্না তাস অমমম ফংই।",
+  "impostorTextManualVotingInfo": "ভোট করম্না পীগদগে নহাকশিংনা লেপ্লু। এপ অসিনা ভোট অদুশিং লৌরোই।",
+  "impostorTextMultipleRounds": "ভোট পীবগী তরক কয়ামরুম",
+  "impostorTextMultipleRoundsInfo": "ইম্পোস্টর পুম্নমক ফংদ্রিফাও নত্রগা মখোয়গা মখা লৈরিবা মীশিংগা মশীং মান্নদ্রিফাও অমুক হন্না তৌরো।",
+  "impostorTextNewGame": "অনৌবা গেম",
+  "impostorTextNextPlayer": "মথংগী শান্নরোয়",
+  "impostorTextNextRound": "মথংগী তরক",
+  "impostorTextPassTo": "পীরো",
+  "impostorTextPassVoter": "ভোট পীগদবা মীদা ফোন অদু পীরো। মহাক্না খনবা অদু অতোপ্পা মীনা য়েংগনু।",
+  "impostorTextPlayerCount": "শান্নরোয় {count}জন",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRegular": "মীচম",
+  "impostorTextRevealCard": "তাস উৎলু",
+  "impostorTextRoleLimits": "ইম্পোস্টরশিং শান্নরোয়গী মশীংগী তংখায়দগী তমগদবনি। ইম্পোস্টর অমসুং লোৎনা চঙবা মী পুনশিল্লবদা তংখায়দগী হেনবা য়াদে।",
+  "impostorTextRoleValue": "থৌদাং: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextRoundNumber": "তরক {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextSecretCard": "নহাক্কী লোৎলিবা তাস",
+  "impostorTextSecretVoting": "লোৎনা ভোট পীবা",
+  "impostorTextSecretVotingInfo": "শান্নরিবা মী খুদিংমক্না লোৎনা ভোট পীগনি।",
+  "impostorTextSeeFinalResult": "অরোইবা ফল য়েংউ",
+  "impostorTextSetUpGame": "গেম সেম্মু",
+  "impostorTextShowCandidates": "খনবা য়াবা মীশিং উৎলু",
+  "impostorTextStartError": "গেম হৌবা ঙমদে। সেত্তিংশিং য়েংশিনউ।",
+  "impostorTextStartGame": "গেম হৌরো",
+  "impostorTextStartSecretVoting": "লোৎনা ভোট পীবা হৌরো",
+  "impostorTextTimeToGiveClues": "ৱাহৈ খঙহনবা ৱাফম হায়রসু!",
+  "impostorTextUndercover": "লোৎনা চঙবা মী",
+  "impostorTextUndercoverCounter": "লোৎনা চঙবা মী (মান্নবা ৱাহৈ)",
+  "impostorTextUndercoverInfo": "লোৎনা চঙবা মীনা তোঙানবা ৱাহৈ ফংই অমসুং মহাক্কী থৌদাং খঙদে।",
+  "impostorTextVoteAgain": "অমুক ভোট পীরো",
+  "impostorTextVotesCount": "ভোট {count}",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingComplete": "ভোট পীবা লোইরে।",
+  "impostorTextVotingResults": "ভোটকী ফল",
+  "impostorTextVotingTie": "মান্নরে: কনামত্ত লৌথোক্লোই।",
+  "lastPlayer": "অরোইবা শান্নরোয়",
+  "managePlayers": "শান্নরোয়শিং য়েংশিনউ",
+  "managePlayersButton": "শান্নরোয়শিং য়েংশিনউ",
+  "manageTeam": "কাংলুপ য়েংশিনউ",
+  "mostLikelyUpper": "কনা হেন্না তৌগদৌরিবনো?",
+  "myBets": "ঐগী পৈশা থাবশিং:",
+  "nameTooLong": "মিংগী ময়েক ১৫দগী হেনবা য়াদে",
+  "next": "মথং",
+  "nextChallenge": "মথংগী থৌদাং",
+  "nextPlayer": "মথংগী শান্নরোয়",
+  "noBetsYet": "হৌজিক ফাও পৈশা থাদ্রি",
+  "noChanges": "হোংদোকপা লৈতে",
+  "placeYourBets": "পৈশা থারো!",
+  "playAgain": "অমুক শান্নরো",
+  "playerNameHint": "শান্নরোয়গী মিং",
+  "playersLabel": "শান্নরোয়শিং:",
+  "playersReady": "{count, plural, =1{শান্নরোয় ১জন শেম শারে} other{শান্নরোয় {count}জন শেম শারে}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playerWon": "{player}না গেম মাইপাক্লে",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "preferenceTitle": "নহাক্না করম্বা পাম্বনো?",
+  "previous": "মমাং",
+  "privacyOptionsTooltip": "মীশক্কী ৱারোল লোৎপগী সেত্তিং",
+  "raceAboutToStart": "চান্নবা হৌরক্লি!",
+  "redTeam": "অঙাংবা কাংলুপ",
+  "rewardShop_balance": "লৈহৌরিবা পোইন্ত",
+  "rewardShop_billiards": "বিলিয়ার্দকী বল",
+  "rewardShop_bowling": "বোলিং পিন",
+  "rewardShop_bunny": "ঈস্তরগী য়ুমগী থেবা",
+  "rewardShop_buy": "লৈরো",
+  "rewardShop_can": "সোডা কেন",
+  "rewardShop_controller": "গেম কন্ত্রোলর",
+  "rewardShop_dart": "দার্ত",
+  "rewardShop_disco": "দিস্কো বল",
+  "rewardShop_fortuneWheel": "লাইবক খোয়ুম",
+  "rewardShop_gift": "সান্তা ক্লাউস",
+  "rewardShop_glass": "অহাংবা গিলাস",
+  "rewardShop_heel": "অৱাংবা হিল লৈবা খোঙউপ",
+  "rewardShop_horse": "সগোল",
+  "rewardShop_ice": "বরফকী মচেত",
+  "rewardShop_images": "শান্নরোয়গী মশকশিং",
+  "rewardShop_impostor": "ইম্পোস্টর",
+  "rewardShop_joker": "জোকার",
+  "rewardShop_linkedPlayers": "শান্নরোয়শিং পুনশিল্লু",
+  "rewardShop_manualIcons": "শান্নরোয়গী মশকশিং খল্লু",
+  "rewardShop_nextRefresh": "{time} লেইরবদা অনৌবা ওইগনি",
+  "rewardShop_phone": "ফোন",
+  "rewardShop_pumpkin": "মাইরেন",
+  "rewardShop_soda": "সোডা বোতল",
+  "rewardShop_title": "খুদোল য়োনফম",
+  "rouletteBlack": "অমুবা",
+  "rouletteBlackUpper": "অমুবা",
+  "rouletteColorResult": "মচু: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "rouletteColumnOne": "কলম ১",
+  "rouletteColumnThree": "কলম ৩",
+  "rouletteColumnTwo": "কলম ২",
+  "rouletteEven": "জোর",
+  "rouletteEvenUpper": "জোর",
+  "rouletteFirstDozen": "অহানবা ১২",
+  "rouletteGreen": "অশংবা",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteOdd": "বেজোর",
+  "rouletteOddUpper": "বেজোর",
+  "roulettePayoutTwoToOne": "২:১",
+  "rouletteRed": "অঙাংবা",
+  "rouletteRedUpper": "অঙাংবা",
+  "rouletteResult": "রুলেটকী ফল",
+  "rouletteSecondDozen": "অনীশুবা ১২",
+  "rouletteThirdDozen": "অহুমশুবা ১২",
+  "secondsRemaining": "সেকেন্দ লেইরে",
+  "skipTimer": "মতম লেপ্পা অদু থাদোকউ",
+  "spinRoulette": "রুলেট খোয়রো",
+  "startRace": "চান্নবা হৌরো",
+  "startTimer": "মতম লেপ্পা হৌরো",
+  "suitBastos": "উখোং",
+  "suitCopas": "খোরা",
+  "suitEspadas": "থাং",
+  "suitOros": "শেন",
+  "supportLicenses": "Wombo Comboগী মরমদা",
+  "supportOnlineProjects": "ঐগী প্রোজেক্তশিং অনলাইনদা লৈহনবদা নহাক্না মতেং পীবা য়াই!",
+  "supportOpenLinkFailed": "লিঙ্ক হাংদোকপা ঙমদে।",
+  "supportOtherProjects": "অতোপ্পা প্রোজেক্তশিং",
+  "supportProjectTooltip": "প্রোজেক্ত অসিদা মতেং পীরো",
+  "tapAnywhereToContinue": "মখা চত্থনবা মফম অমত্তদা নম্মু",
+  "tapDiceToRoll": "পাশা খোয়নবা\nনম্মু",
+  "tapToSkip": "থাদোক্নবা নম্মু",
+  "teams": "কাংলুপশিং",
+  "thanksForPlaying": "Wombo Combo শান্নবিবগীদমক থাগৎচরি!",
+  "timeUp": "মতম লোইরে!",
+  "truthTitle": "অচুম্বা",
+  "truthUpper": "অচুম্বা",
+  "turnOf": "মখোয়গী তরক:",
+  "versusTextArmWrestle": "খুৎ চান্নবা",
+  "versusTextArmWrestleInfo": "শোয়দবা তেবিল মথক্তা নখোয়গী খুত্থোং থম্মু, খুৎ পায়নরো অমসুং অতোপ্পা শান্নরোয়গী খুৎ অদু মখাদা নন্থবা হোৎনরো। নাবা ফাওরবদি খুদক্তা লেপ্লু।",
+  "versusTextBetPrompt": "কনা মায় পাক্কনি খল্লিবনো? পৈশা থারো!",
+  "versusTextBlackjack": "ব্লেকজেক",
+  "versusTextBlackjackHit": "তাস অমুক লৌরো",
+  "versusTextBlackjackInfo": "মী অমমম্না তাস ২টা ফংগনি। হেন্না লৌরো নত্রগা লেপ্লু। ২১ নত্রগা মসিদগী তম্বদা খ্বাইদগী হেনবা মায় পাক্কনি।",
+  "minigamesTitle": "মিনি গেমশিং",
+  "versusTextConnectFour": "পরেং অমদা ৪",
+  "versusTextConnectFourInfo": "কলম অমদা গুটি অমা থাদরো। পরেং, মখা নত্রগা থিংজিন্নদুনা গুটি ৪ মান্ননা থম্লবদি মায় পাক্কনি।",
+  "versusTextSlidingTicTacToe": "মফম হোংদোকপা তিন গুটি",
+  "versusTextSlidingTicTacToeInfo": "মী অমমম্না গুটি ৩ থম্মু; অদুদগী ৫রক ফাও চৎহনবা য়াগনি। নহাক্কী গুটি অমা অহাংবা মফম অমদা চৎহল্লু। গুটি ৩ পরেং অমদা থম্বা মায় পাক্কনি। অদু নত্ত্রবদি মী অমমম্না তরক ৮ লোইরবদা মান্নগনি।",
+  "versusTextSelectPiece": "গুটি অমা খল্লু",
+  "versusTextSelectDestination": "অহাংবা মফম অমা খল্লু",
+  "versusTextBrisca": "ব্রিস্কা",
+  "versusTextBriscaInfo": "মী অমমম্না তাস ৩, তাস য়াইবা তরক ৩। ত্রাম্পকী খ্বাইদগী ৱাংবা তাসনা মায় পাক্কনি, ত্রাম্প লৈত্রবদি হৌখিবা মখলকী ৱাংবা তাস মায় পাক্কনি। মাইপাকপা মীনা মথংগী তরক হৌগনি।\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. মাইপাকপা তরক মশীং হেনবা মীনা মায় পাক্কনি।",
+  "versusTextBriscaTrump": "ত্রাম্প",
+  "versusTextBriscaShowHand": "ঐগী তাস উৎলু",
+  "versusTextBriscaNextTrick": "মথংগী তাস য়াইবা তরক",
+  "versusTextSecretSum": "লোৎলিবা তিনশিনবা",
+  "versusTextSecretSumInfo": "মী অমমম্না ১দগী ৩ফাও মশীং অমা লোৎনা খল্লু অমসুং মী অনিগী মশীং পুনশিনবদা ২দগী ৬ফাও ফংগদবা মশীং অদু খনথোকউ। খ্বাইদগী নকপা মী মায় পাক্কনি। মান্নবা মশীংগী খেন্নবা ওইরবদি মান্নগনি।",
+  "versusTextSecretNumber": "লোৎলিবা মশীং",
+  "versusTextTotalGuess": "পুনশিল্লবা মশীং খনথোকউ",
+  "versusTextConfirmChoice": "চুম্মি হায়না লেপ্লু",
+  "versusTextBlackjackStand": "লেপ্লু",
+  "versusTextBoardMatch": "---- অমসুং ----না ****তা চান্নরি",
+  "versusTextCard": "তাস",
+  "versusTextCardMatch": "মান্নবা তাস",
+  "versusTextCardMatchCorrect": "চুম্মে! +1",
+  "versusTextCardMatchFalse": "রানরে! -1",
+  "versusTextCardMatchInfo": "সেকেন্দ ২০গী মনুংদা তাস অনি অদু য়েংউ। অনিমক্কী মশীং মান্নবা মতমদা অতোপ্পা মীগী মমাংদা নহাক্কী বতন অদু নম্মু। অহানবা চুম্না নম্বা মীনা পোইন্ত ১টা ফংগনি; মশীং মান্নদবা মতমদা নম্লবদি পোইন্ত ১ মাংগনি। পোইন্ত মশীং হেনবা মায় পাক্কনি।",
+  "versusTextCardMatchRound": "তাস অনিগী মরুপ",
+  "versusTextCardMatchTap": "মান্নরে!",
+  "versusTextCardRank": "মশীং",
+  "versusTextCell": "মফম",
+  "versusTextClockPass": "ফোন পীরো",
+  "versusTextClockRunning": "মতম অদু উৎতে। সেকেন্দ ৫দা খ্বাইদগী নক্না লেপ্লু।",
+  "versusTextClockStart": "মতম লেপ্পা হৌরো",
+  "versusTextClockStop": "লেপ্লু!",
+  "versusTextClockTarget": "পান্দম: সেকেন্দ ৫.০০০",
+  "versusTextClover": "ক্লোবর",
+  "versusTextCoin": "শেন",
+  "versusTextCrown": "নিংথৌগী মকোকথুম",
+  "versusTextDanceDuel": "জগোয় চান্নবা",
+  "versusTextDanceDuelInfo": "কাংলুপনা খনখিবা ঈশৈ নত্রগা খোঙজেল অমদা সেকেন্দ ২০গী মনুংদা অনিমক জগোয় শারো। অতোপ্পা মীয়াম্না মাইপাকপা মী খনগনি।",
+  "versusTextDiamond": "হীরা",
+  "versusTextDiceDuel": "পাশা চান্নবা",
+  "versusTextDiceDuelInfo": "মী অমমম্না পাশা অমা খোয়রো। খ্বাইদগী ৱাংবা মশীং ফংবা মী মায় পাক্কনি; মশীং মান্নরবদি মান্নগনি।",
+  "versusTextDiceRoll": "পাশা খোয়রো",
+  "versusTextDraw": "মান্নরে!",
+  "versusTextEmptyCell": "অহাংবা",
+  "versusTextFaceDown": "মাইনা মখা য়েংবা",
+  "versusTextFashionShow": "ফেশন ৱাক চান্নবা",
+  "versusTextFashionShowInfo": "মথং-মথংনা নহাক্কী খ্বাইদগী অনৌবা মওংদা মিৎয়েং ফংনবা চৎপা উৎলু। মী অমমম্না সেকেন্দ ২০ ফংগনি। কাংলুপনা খ্বাইদগী ফবা মওং খনগনি।",
+  "versusTextFlexibilityDuel": "হকচাং লায়থোকপা চান্নবা",
+  "versusTextFlexibilityDuelInfo": "খুরু চুম্না থমদুনা লৈংথৎলু অমসুং খুৎনা খোঙমরু ফানবা হোৎনরো। খুরু মুংদনা খ্বাইদগী লাপ্পা ফাবা মী মায় পাক্কনি। শোকহনগনু।",
+  "versusTextFloorRaceDuel": "লৈবাক্তা চান্নবা",
+  "versusTextFloorRaceDuelInfo": "পোৎ লৈতবা অমসুং খুদোংথিবা লৈতবা লৈবাক্তা অনিমক ফমদুনা তুম্মু; খোঙ অনি পুনশিন্না অমসুং খুৎ অনি হকচাংগী নাকলদা থম্মু। হৌগৎতনা মতীক চাবা নাকপা মফম অমা ফাও চান্নরো। নুংঙাইদ্রবদি লেপ্লু।",
+  "versusTextHeart": "থামোয়",
+  "versusTextHigher": "হেন্না ৱাংবা",
+  "versusTextHigherContinue": "মথংগী তাস",
+  "versusTextHigherCorrect": "চুম্মে!",
+  "versusTextHigherLower": "ৱাংবা নত্রগা নেম্বা",
+  "versusTextHigherLowerInfo": "মথং-মথংনা ফোন লৌরো। মী অমমম্না মথংগী তাস অদু হেন্না ৱাংগদবা নত্রগা নেমগদবা ৫রক খনথোকউ। এস খ্বাইদগী ৱাংই; চুম্বা ৱাখল মশীং হেনবা মায় পাক্কনি।",
+  "versusTextHigherPass": "ফোন পীরো",
+  "versusTextHigherProgress": "ৱাখল",
+  "versusTextHigherReady": "ঐগী তাস উৎলু",
+  "versusTextHigherWrong": "চুমদে!",
+  "versusTextHighFive": "থুনা হকচাং শুংবগী চান্নবা",
+  "versusTextHighFiveInfo": "খুৎ ফোংদোকউ। অতোপ্পা মীনা মখোয়গী খুৎ অদু লৌখিদ্রিঙৈ খুৎতা অক্কায়নবা মী অমমম্না তরক ৩ ফংগনি। তরক খুদিংগী থৌদাং ওনথোকউ।",
+  "versusTextJokeDuel": "ফত্তবা নোক্নবা ৱারী চান্নবা",
+  "versusTextJokeDuelInfo": "নোক্তনা মথং-মথংনা নোক্নবা ৱারী হায়রো। অহানবা নোকপা মী মায় পাক্লোই। অনিমক নোক্ত্রবদি কাংলুপনা খ্বাইদগী নোক্নবা মী খনগনি।",
+  "versusTextLightFalseStart": "মতম শুদনা হৌখ্রে",
+  "versusTextLightFinished": "লোইরে",
+  "versusTextLightNoReaction": "শুংখিদে",
+  "versusTextLightNow": "হৌরো!",
+  "versusTextLightPress": "নম্মু!",
+  "versusTextLightWait": "ঙাইরো",
+  "versusTextLower": "হেন্না নেম্বা",
+  "versusTextMatched": "মান্নরে",
+  "versusTextMemory": "নীংশিংবা",
+  "versusTextMemoryInfo": "মান্নবা মরুপশিং থিরো। মান্নবা অমা ফংলবদি নহাক অমুক তরক ফংগনি।",
+  "versusTextObjectFlirtDuel": "পোৎ অমবু পাম্নবা ৱা হায়নবা চান্নবা",
+  "versusTextObjectFlirtDuelInfo": "মী অমমম্না হিংবা নত্তবা পোৎ অমদা, খুদম ওইনা মৈথৌ নত্রগা তকিয়া, নোক্নবা অনৌবা মওংদা থাগৎপা ৱা হায়রো। কাংলুপনা খ্বাইদগী নোক্নবা মওং খনগনি।",
+  "versusTextOddsEvens": "জোর নত্রগা বেজোর",
+  "versusTextOddsEvensInfo": "জোর নত্রগা বেজোর খল্লু; অদুদগী মতম অমত্তদা মী অমমম্না খুৎয়াম ০দগী ৫ফাও উৎলু। কনা মায় পাক্কনি খঙনবা মশীং তিনশিল্লু।",
+  "versusTextParanormalStoryDuel": "থৱাই অমসুং লাইগী ৱারী",
+  "versusTextParanormalStoryDuelInfo": "মী অমমম্না মখোয়না থেংনখিবা থৱাই নত্রগা খঙবা ঙমদবা ৱারী অমা হায়রো। কাংলুপনা খ্বাইদগী মিৎয়েং ফংহনবা ৱারী খনগনি।",
+  "versusTextPerfectTimer": "মতম চুম্না লেপ্পা",
+  "versusTextPerfectTimerInfo": "মী অমমম্না উৎতবা ঘড়ি অমা সেকেন্দ ৫.০০০দা খ্বাইদগী নক্না লোৎনা লেপ্পগদবনি। তরক্কী মরক্তা ফোন পীনরো। খ্বাইদগী নকপা মী মায় পাক্কনি।",
+  "versusTextPoker": "তাস ৫গী পোকার",
+  "versusTextPokerDraw": "খুৎতা লৈবা তাস চুম্মি হায়না লেপ্লু",
+  "versusTextPokerIntro": "মী অমমম্না তাস ৫ ফংই অমসুং ৩ফাও হোংদোকপা য়াই। খ্বাইদগী ফবা তাস লৈবা মী মায় পাক্কনি। তরক্কী মরক্তা ফোন পীনরো।",
+  "versusTextPokerPass": "মিং তাক্লিবা মী অদুদা ফোন পীরো। মহাক খক্তনা মহাক্কী তাস উৎকদবনি।",
+  "versusTextPokerReveal": "ঐগী তাস উৎলু",
+  "versusTextPokerSelection": "হোংদোক্নবা তাস ৩ফাও খল্লু নত্রগা ৫মক থম্মু।",
+  "versusTextPong": "অরিবা পোং",
+  "versusTextPongField": "অৱাংবা পোং। মথক নত্রগা মখাগী পেদল এন্নদুনা লম্বী মান্ননা চৎহল্লু।",
+  "versusTextPongInfo": "মী অমমম্না ফোনগী মখোয়গী নাকলগী পেদল অদু থৌরো। পোইন্ত ৩ অহানবা ফংবা মী মায় পাক্কনি।",
+  "versusTextPrecision": "চুম্না তৌবা",
+  "versusTextPrecisionAttempt": "হোৎনবা",
+  "versusTextPrecisionInfo": "শান্নরিবা মী অনিমক্না চৎলিবা মখোয়গী মার্কর ময়ায়দা খ্বাইদগী নক্না লেপহল্লু। মী অমমম্না হোৎনবা ৩রক ফংগনি অমসুং অপুনবা সেকেন্দ ১৫ ফংগনি। হোৎনবা অমদা পোইন্ত ১০০ ফাও ফংগনি; অপুনবা পোইন্ত হেনবা মী মায় পাক্কনি।",
+  "versusTextPrecisionLast": "অরোইবা হোৎনবা",
+  "versusTextPrecisionPoints": "পোইন্ত",
+  "versusTextPrecisionStop": "লেপ্লু!",
+  "versusTextPrecisionTarget": "চৎলিবা মার্কর অদু ময়ায়দা লেপহল্লু",
+  "versusTextPushUpDuel": "পুশ-আপ চান্নবা",
+  "versusTextPushUpDuelInfo": "সেকেন্দ ২০গী মনুংদা অনিমক্না চুম্না তৌবা পুশ-আপ য়াবা মখৈ তৌরো। চুম্না লোইরবা মশীং খক্ত মশিং থিরো; হেনবা মীনা মায় পাক্কনি। নাবা ফাওরবদি লেপ্লু।",
+  "versusTextRockPaper": "নুং, চে, কাংথিন",
+  "versusTextRockPaperInfo": "৩ হায়বা মতমদা অনিমক্না নুং, চে নত্রগা কাংথিন উৎলু। তরক ৩গী মনুংদা হেন্না মাইপাকপা মীনা মায় পাক্কনি।",
+  "versusTextSpade": "স্পেদ",
+  "versusTextSquatDuel": "ফমদুনা হৌগৎপা চান্নবা",
+  "versusTextSquatDuelInfo": "সেকেন্দ ২০গী মনুংদা অনিমক্না চুম্না ফমদুনা হৌগৎপা য়াবা মখৈ তৌরো। চুম্না লোইরবা মশীং খক্ত মশিং থিরো; হেনবা মীনা মায় পাক্কনি। নাবা ফাওরবদি লেপ্লু।",
+  "versusTextStaring": "মিৎ য়েংনবা চান্নবা",
+  "versusTextStaringInfo": "অমগা অমগা মিৎ মান্ননা য়েংনরো। অহানবা মিৎ হুম্বা নত্রগা নোকপা মী মায় পাক্লোই।",
+  "versusTextStart": "হৌরো",
+  "versusTextTap": "নম্মু!",
+  "versusTextTapRace": "থুনা নম্বা চান্নবা",
+  "versusTextTapRaceInfo": "শান্নরিবা মী অনিমক্না সেকেন্দ ১০গী মনুংদা মখোয়গী বতন অদু থুবা মখৈ নম্মু। পোইন্ত হেনবা মী মায় পাক্কনি।",
+  "versusTextThumbWar": "খুৎয়াম মরাও চান্নবা",
+  "versusTextThumbWarInfo": "খুৎ পুনশিন্না পায়রো অমসুং অতোপ্পা মীগী খুৎয়াম মরাও সেকেন্দ ৩ মখাদা নন্থরো।",
+  "versusTextTicTacToe": "তিন গুটি",
+  "versusTextTicTacToeInfo": "মথং-মথংনা শান্নরো। গুটি ৩ পরেং অমদা থম্লবদি মায় পাক্কনি।",
+  "versusTextTrafficLight": "ত্রাফিক লাইট",
+  "versusTextTrafficLightInfo": "অশংবা মৈদা মতম ঙাইরো অদুগা নহাক্কী বতন অদু নম্মু। অঙাংবা মৈ লৈরিঙৈদা নম্লবদি মতম শুদনা হৌখ্রে হায়না মায় পাক্লোই। থুনা নম্বা মীনা মায় পাক্কনি।",
+  "versusTextTurn": "তরক:",
+  "versusTextTwerkDuel": "তৱর্ক জগোয় চান্নবা",
+  "versusTextTwerkDuelInfo": "মী অনিমক্না পিচ্ছলবা তৱর্ক জগোয় অমা শারো। কাংলুপনা খ্বাইদগী অনৌবা মওং খনগনি; শরুক য়াহৌবা মথৌ তাদে।",
+  "versusTextVersus": "ৱর্সস",
+  "versusTextVs": "VS",
+  "versusTextWanted": "থিগদবা",
+  "versusTextWantedFind": "থিরো",
+  "versusTextWantedInfo": "নহাক্কী মফমদা চৎলিবা লাই ৩৫গী মনুংদা মান্নবা লাই ৩ থিরো। ৩মক অহানবা ফংখিবা মী মায় পাক্কনি। সেকেন্দ ২০ মতুংদা পোইন্ত হেনবা মী মায় পাক্কনি; পোইন্ত মান্নরবদি মান্নগনি।",
+  "versusTextWins": "মাইপাক্লে!",
+  "volumeTooltip": "মখোন ময়াং",
+  "wait": "ঙাইরো...",
+  "webLoadGamesFailed": "গেমশিং হাংদোকপা ঙমদে। ইন্তরনেত য়েংশিনউ।",
+  "whatDoYouPreferUpper": "নহাক্না করম্বা পাম্বনো?",
+  "yoNuncaUpper": "ঐনা কৈদৌনুংদা তৌখিদে",
+  "rewardShop_reorderPlayers": "শান্নরোয়শিংগী পরেং হোংদোকউ",
+  "rewardShop_statistics": "গেমগী মশীংগী ৱারোল",
+  "rewardShop_bottleGame": "বোতল কোয়হনবা",
+  "rewardShop_playTime": "শান্নবগী মতম",
+  "rewardShop_features": "শীজিন্নবা য়াবশিং",
+  "gameStats_progress": "গেমগী মখা চৎলকপা",
+  "gameStats_activity": "ঐনা কয়াম শান্নখ্রিবনো?",
+  "gameStats_time": "মতম",
+  "gameStats_totalTime": "অপুনবা মতম",
+  "gameStats_prompts": "ৱাহং অমসুং ৱাফম",
+  "gameStats_gamesAndSpins": "গেম অমসুং খোয়বা",
+  "gameStats_boardSpaces": "বোর্দকী মফমশিং",
+  "gameStats_group": "ঐগী কাংলুপ",
+  "gameStats_groupSize": "কাংলুপকী মশীং",
+  "gameStats_groupPlayers": "নহাক্না কনাগা শান্নরিবনো?",
+  "gameStats_averagePlayers": "মীশিংগী মধগী মশীং",
+  "gameStats_noData": "হৌজিক ফাও ৱারোল লৈতে",
+  "gameStats_versusDraws": "ৱর্সসতা মান্নবা",
+  "gameStats_versusMatches": "ৱর্সসকী মখল খুদিংগী গেম",
+  "gameStats_trackingNotice": "আপদেত অসিদগী হৌদুনা অনৌবা মশীং থিবশিং রেকোর্দ তৌগনি।",
+  "gameStats_spins": "খোয়বা",
+  "rouletteModeForFun": "নুংঙাইনবগীদমক"
+}

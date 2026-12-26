@@ -1,0 +1,73 @@
+{
+  "@@locale": "mfe",
+  "achievementDescription_wombo_combo_bottoms_up": "Dekouver tou bann fraz lor bwar.",
+  "achievementDescription_wombo_combo_rulebook": "Dekouver tou bann reg.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Bwar ziska fon",
+  "achievementTitle_wombo_combo_rulebook": "Liv bann reg Wombo Combo",
+  "boardModeNormal": "Normal",
+  "boardModeWithAlcohol": "Avek lalkol",
+  "cellRuleTitle": "Reg",
+  "cheers": "Lasante 🍻",
+  "communistRoundContent": "LETOUR KOMINIS ☭, si enn zwer bizin bwar, tou dimoun bwar",
+  "communistRoundTitle": "LETOUR KOMINIS!",
+  "drinkActionTitle": "Bwar!",
+  "drinkForEachMissing": "Bwar pou sakenn ki to pa finn kapav dir",
+  "drinkingRules": "Reg pou bwar",
+  "drinksHidalgos": "{count, plural, =1{BWAR 1 VER} other{BWAR {count} VER}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{BWAR 1 GORZE} other{BWAR {count} GORZE}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Bwar!",
+  "everyoneDrinks": "Tou dimoun bwar!",
+  "everyoneFinishesDrink": "Tou dimoun fini zot ver!",
+  "frikiQuestionPenalty": "Seki pa trouv enn repons ouswa repet enn repons bizin fini so ver",
+  "hidalgoCount": "{count, plural, =1{1 ver} other{{count} ver}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "Lekip ki perdi bwar",
+  "preferenceExplanation": "Tou dimoun reponn, minorite bwar",
+  "selectedPlayerDrinks": "Zwer swazir bwar",
+  "sipCount": "{count, plural, =1{1 gorze} other{{count} gorze}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "Bann ki finn fer sa ouswa finn pas par sa, bwar! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{GAGN 1 VER POU DISTRIBIE} other{GAGN {count} VER POU DISTRIBIE}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{GAGN 1 GORZE POU DISTRIBIE} other{GAGN {count} GORZE POU DISTRIBIE}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rouletteModeShots": "Shot"
+}

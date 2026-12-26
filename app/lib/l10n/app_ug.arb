@@ -1,0 +1,589 @@
+{
+  "@@locale": "ug",
+  "achievementDescription_christmas_list_switch": "روژدېستۋو بايرىمىدا بىر ئوينىغۇچىنى سانتا بوۋاينىڭ ياخشى ۋە شوخ بالىلار تىزىملىكى ئارىسىدا يۆتكە.",
+  "achievementDescription_countdown_100": "تەتۈر ساناشتىكى 100 سوئالنى بايقا.",
+  "achievementDescription_countdown_300": "تەتۈر ساناشتىكى 300 سوئالنى بايقا.",
+  "achievementDescription_countdown_all": "تەتۈر ساناشتىكى بارلىق سوئاللارنى بايقا.",
+  "achievementDescription_daredevil_100": "100 جۈرئەت تاپشۇرۇقىنى بايقا.",
+  "achievementDescription_daredevil_all": "بارلىق جۈرئەت تاپشۇرۇقلىرىنى بايقا.",
+  "achievementDescription_easter_eggs": "پاسخا بايرىمىدا يوشۇرۇلغان يەتتە تۇخۇمنىڭ ھەممىسىنى تاپ.",
+  "achievementDescription_filthy_rich": "بىرلا ۋاقىتتا 1000 نومۇر توپلا.",
+  "achievementDescription_generic_321_played": "«3، 2، 1...!» نى ئوينا.",
+  "achievementDescription_generic_all_played": "بارلىق ئويۇن تۈرلىرىنى سىناپ باق.",
+  "achievementDescription_generic_impostor_played": "ساختىپەز ئويۇنىنى بىر قېتىم ئوينا.",
+  "achievementDescription_generic_most_likely_played": "«كىم شۇنداق قىلىشى مۇمكىن؟» نى ئوينا.",
+  "achievementDescription_generic_never_played": "«مەن ئەزەلدىن...» نى ئوينا.",
+  "achievementDescription_generic_teams_played": "گۇرۇپپا سىناقلىرىنى ئوينا.",
+  "achievementDescription_generic_terrible_played": "ناچار تاللاشلارنى ئوينا.",
+  "achievementDescription_generic_truth_dare_played": "ھەقىقەت ياكى جۈرئەتنى ئوينا.",
+  "achievementDescription_generic_versus_played": "يەككە مۇسابىقىنى بىر قېتىم ئوينا.",
+  "achievementDescription_halloween_jokers": "ھەر ئىككى كارتا دەستىسىدىكى تۆت ھېللوۋىن جوكېر كارتىسىنى ئاچ.",
+  "achievementDescription_horse_race_four_suits": "تۆت خىل كارتا بەلگىسىنىڭ ھەر بىرى بىلەن ئۇت.",
+  "achievementDescription_horse_race_played": "ئات بەيگىسىنى باشلا.",
+  "achievementDescription_impostor_100": "ساختىپەز ئويۇنىدىكى ئادەتتىكى ئوينىغۇچىلارغا بېرىلىدىغان 100 خىل سۆزنى بايقا.",
+  "achievementDescription_impostor_all": "ساختىپەز ئويۇنىدىكى ئادەتتىكى ئوينىغۇچىلارغا بېرىلىدىغان بارلىق سۆزلەرنى بايقا.",
+  "achievementDescription_impostor_role_master": "ساختىپەز ئويۇنىدا بىرلا ئوينىغۇچى ئادەتتىكى ئوينىغۇچى، ساختىپەز ۋە يوشۇرۇن جاسۇس بولۇپ بىر قېتىمدىن ئۇتسۇن.",
+  "achievementDescription_minigame_explorer": "تىزىملىكتىكى ھەر بىر كىچىك ئويۇننى ئوينا.",
+  "achievementDescription_most_likely_legend": "«كىم شۇنداق قىلىشى مۇمكىن؟» دىكى بارلىق سوئاللارنى بايقا.",
+  "achievementDescription_never_100": "«مەن ئەزەلدىن...» دىكى 100 جۈملىنى بايقا.",
+  "achievementDescription_never_300": "«مەن ئەزەلدىن...» دىكى 300 جۈملىنى بايقا.",
+  "achievementDescription_never_500": "«مەن ئەزەلدىن...» دىكى 500 جۈملىنى بايقا.",
+  "achievementDescription_never_all": "«مەن ئەزەلدىن...» دىكى بارلىق جۈملىلەرنى بايقا.",
+  "achievementDescription_roulette_master_of_gambling": "رولېتكىدا نۆلگە تىكىپ ئۇت.",
+  "achievementDescription_roulette_place_your_bets": "رولېتكىنى بىر قېتىم ئوينا.",
+  "achievementDescription_team_challenge_champion": "بارلىق گۇرۇپپا سىناقلىرىنى بايقا.",
+  "achievementDescription_terrible_decisions_expert": "بارلىق ناچار تاللاشلارنى بايقا.",
+  "achievementDescription_truth_seeker": "بارلىق ھەقىقەت سوئاللىرىنى بايقا.",
+  "achievementDescription_wombo_combo_champion": "Wombo Combo ئويۇنىنى تاماملا.",
+  "achievementDescription_wombo_combo_geek": "بارلىق بىلىم سوئاللىرىنى بايقا.",
+  "achievementEasterEgg": "يوشۇرۇن پاسخا تۇخۇمى",
+  "achievementsCount": "{total} ئىچىدىن {completed} قۇلۇپ ئېچىلدى",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "achievementsLoadError": "ئىلگىرىلەشنى يۈكلىگىلى بولمىدى.",
+  "achievementsLocked": "قۇلۇپلانغان",
+  "achievementsPlayUnavailable": "Google Play Games نى ئىشلەتكىلى بولمايدۇ. مۇۋەپپەقىيەتلىرىڭنى بۇ يەردە كۆرەلەيسەن.",
+  "achievementsRefreshProgress": "ئىلگىرىلەشنى يېڭىلا",
+  "achievementsTitle": "مۇۋەپپەقىيەتلەر",
+  "achievementsUnlocked": "قۇلۇپى ئېچىلغان",
+  "achievementTitle_christmas_list_switch": "روژدېستۋو: شوخمۇ ياكى ياخشىمۇ؟",
+  "achievementTitle_countdown_100": "3، 2، 1...!: يېڭى ئۆگەنگۈچى",
+  "achievementTitle_countdown_300": "3، 2، 1...!: ئۇستا",
+  "achievementTitle_countdown_all": "3، 2، 1...!: رىۋايەت",
+  "achievementTitle_daredevil_100": "ھەقىقەت ياكى جۈرئەت: قورقماس",
+  "achievementTitle_daredevil_all": "ھەقىقەت ياكى جۈرئەت: قورقماس II",
+  "achievementTitle_easter_eggs": "پاسخا: تۇخۇم ئوۋچىسى",
+  "achievementTitle_filthy_rich": "پۇلغا كۆمۈلگەن",
+  "achievementTitle_generic_321_played": "3، 2، 1...!: تەتۈر ساناش باشلاندى",
+  "achievementTitle_generic_all_played": "يىغىلىش ئويۇنلىرىنى بايقىغۇچى",
+  "achievementTitle_generic_impostor_played": "ساختىپەز: گۇمان ئاستىدا",
+  "achievementTitle_generic_most_likely_played": "كىم شۇنداق قىلىشى مۇمكىن؟: تۇنجى تاللاش",
+  "achievementTitle_generic_never_played": "مەن ئەزەلدىن...: تۇنجى ئايلانما",
+  "achievementTitle_generic_teams_played": "گۇرۇپپا سىناقلىرى: گۇرۇپپا ماھىرى",
+  "achievementTitle_generic_terrible_played": "ناچار تاللاشلار: قىيىن تاللاش",
+  "achievementTitle_generic_truth_dare_played": "ھەقىقەت ياكى جۈرئەت: نۆۋەت سېنىڭ",
+  "achievementTitle_generic_versus_played": "يەككە مۇسابىقە: تۇنجى ئېلىشىش",
+  "achievementTitle_halloween_jokers": "قىيامەتنىڭ تۆت جوكېرى",
+  "achievementTitle_horse_race_four_suits": "ئات بەيگىسى: تۆت بەلگە",
+  "achievementTitle_horse_race_played": "ئات بەيگىسى: باشلىنىش سىزىقى",
+  "achievementTitle_impostor_100": "ساختىپەز: ئالداش ئۇستىسى",
+  "achievementTitle_impostor_all": "ساختىپەز: رىۋايەت",
+  "achievementTitle_impostor_role_master": "بارلىق روللارنىڭ ئۇستىسى",
+  "achievementTitle_minigame_explorer": "كىچىك ئويۇنلارنى بايقىغۇچى",
+  "achievementTitle_most_likely_legend": "كىم شۇنداق قىلىشى مۇمكىن؟: رىۋايەت",
+  "achievementTitle_never_100": "مەن ئەزەلدىن...: يېڭى ئۆگەنگۈچى",
+  "achievementTitle_never_300": "مەن ئەزەلدىن...: دائىملىق ئوينىغۇچى",
+  "achievementTitle_never_500": "مەن ئەزەلدىن...: ئۇستا",
+  "achievementTitle_never_all": "مەن ئەزەلدىن...: رىۋايەت",
+  "achievementTitle_roulette_master_of_gambling": "رۇلېتكا: قىمار ئۇستىسى",
+  "achievementTitle_roulette_place_your_bets": "رۇلېتكا: دو تىكىڭلار",
+  "achievementTitle_team_challenge_champion": "گۇرۇپپا سىناقلىرىنىڭ چېمپىيونى",
+  "achievementTitle_terrible_decisions_expert": "ناچار تاللاشلارنىڭ ئۇستىسى",
+  "achievementTitle_truth_seeker": "ھەقىقەت ياكى جۈرئەت: ھەقىقەت ئىزدىگۈچى",
+  "achievementTitle_wombo_combo_champion": "Wombo Combo چېمپىيونى",
+  "achievementTitle_wombo_combo_geek": "Wombo Combo بىلىمدانى",
+  "add": "قوش",
+  "addNamesHint": "ئىسىملارنى قوش",
+  "addNamesUnlockModes": "تېخىمۇ كۆپ ئويۇن تۈرلىرى، سىناقلار ۋە سوئاللارنى ئېچىش ئۈچۈن ئوينىغۇچىلارنى قوش",
+  "adultWarning": "بۇ ئەپتە چوڭلارغا ئائىت تېمىلار ۋە ھاراققا دائىر مەزمۇنلار بار. پەقەت چوڭلار ئۈچۈندۇر.",
+  "appearanceApply": "قوللان",
+  "appearanceBlue": "كۆك",
+  "appearanceButton": "{n}-كۇنۇپكا",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "appearanceDarkMode": "قاراڭغۇ كۆرۈنۈش",
+  "appearanceEventInterface": "پائالىيەت كۆرۈنۈشى",
+  "appearanceGreen": "يېشىل",
+  "appearanceInvalidColor": "ئاق ۋە قارا رەڭنى تاللاشقا بولمايدۇ.",
+  "appearanceLightColor": "يورۇق كۆرۈنۈش رەڭگى",
+  "appearanceNormalOnly": "ئادەتتىكى كۆرۈنۈشكىلا تەسىر قىلىدۇ؛ پائالىيەت كۆرۈنۈشلىرىنىڭ رەڭلىرى ئۆزگەرمەيدۇ.",
+  "appearanceRed": "قىزىل",
+  "appearanceTitle": "كۆرۈنۈش",
+  "appStartupFailed": "Wombo Combo نى قوزغىتىشقا بولمىدى.\n{error}",
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "back": "كەينىگە",
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "betOnWinningHorse": "ئۇتىدۇ دەپ ئويلىغان ئېتىڭغا دو تىك",
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "blueTeam": "كۆك گۇرۇپپا",
+  "bugReportAdditionalInfoHint": "نېمە بولدى؟ نېمە بولۇشىنى كۈتكەن ئىدىڭ؟",
+  "bugReportAdditionalInfoLabel": "قوشۇمچە ئۇچۇر",
+  "bugReportCategoryFunctionality": "ئىقتىدار",
+  "bugReportCategoryOther": "باشقا",
+  "bugReportCategoryTranslation": "تەرجىمە",
+  "bugReportDiagnosticsNote": "ھازىرقى ئېكراننىڭ تېخنىكىلىق ئۇچۇرلىرى ئاپتوماتىك قوشۇلىدۇ. ئوينىغۇچىلارنىڭ ئىسىملىرى قوشۇلمايدۇ.",
+  "bugReportSend": "دوكلاتنى ئەۋەت",
+  "bugReportSendFailed": "دوكلاتنى ئەۋەتكىلى بولمىدى",
+  "bugReportSendFailedCopied": "ئەۋەتكىلى بولمىدى. دوكلات چاپلاش تاختىسىغا كۆچۈرۈلدى.",
+  "bugReportSending": "ئەۋەتىلىۋاتىدۇ…",
+  "bugReportSent": "دوكلات مۇۋەپپەقىيەتلىك ئەۋەتىلدى",
+  "bugReportTitle": "خاتالىقنى دوكلات قىل",
+  "bugReportTypeLabel": "خاتالىق تۈرى",
+  "cellChallengeTitle": "سىناق",
+  "cellGeekQuestionTitle": "بىلىم سوئالى",
+  "cellLabel": "كاتەكچە:",
+  "cellNumber": "{number}-كاتەكچە",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "ئۆزگەرتىشلەر ئاپتوماتىك ساقلىنىدۇ",
+  "choose": "تاللا:",
+  "christmasGoodTeam": "ياخشى بالىلار",
+  "christmasNaughtyTeam": "شوخ بالىلار",
+  "congratulations": "مۇبارەك بولسۇن!",
+  "continueButton": "داۋاملاشتۇر",
+  "currentPlayers": "ھازىرقى ئوينىغۇچىلار ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dareUpper": "جۈرئەت",
+  "deck": "كارتا دەستىسى",
+  "deckCards": "{count, plural, =0{0 كارتا} =1{1 كارتا} other{{count} كارتا}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "discards": "تاشلانغان كارتىلار",
+  "drawCard": "كارتا ئال",
+  "duplicateName": "بۇ ئىسىم بار ئىكەن",
+  "empty": "بوش",
+  "enterName": "ئىسىم كىرگۈز",
+  "everyoneWins": "ھەممەيلەن ئۇتتى!",
+  "firstPlayer": "بىرىنچى ئوينىغۇچى",
+  "fortuneWheel": "تەلىي چاقى",
+  "game321Drink": "3، 2، 1...!",
+  "gameBoardNotConfigured": "خاتالىق: ئويۇن تاختىسى تەڭشەلمىگەن",
+  "gameDrinkRoulette": "رۇلېتكا",
+  "gameHorseRace": "ئات بەيگىسى",
+  "gameImpostor": "ساختىپەز",
+  "gameMostLikely": "كىم شۇنداق قىلىشى مۇمكىن؟",
+  "gameTerribleDecisions": "ناچار تاللاشلار",
+  "gameTruthDare": "ھەقىقەت ياكى جۈرئەت",
+  "gameWomboCombo": "Wombo Combo",
+  "gameYoNunca": "مەن ئەزەلدىن...",
+  "homeWidgetFirstLaunch": "ۋىجېتنى ئىشقا كىرىشتۈرۈش ئۈچۈن ئەپنى بىر قېتىم ئاچ",
+  "horseRaceProgressA11y": "{suit}: {total} باسقۇچنىڭ {position}-باسقۇچى",
+  "@horseRaceProgressA11y": {
+    "placeholders": {
+      "suit": {
+        "type": "String"
+      },
+      "position": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextAllImpostorsFound": "بارلىق ساختىپەزلەر تېپىلدى!",
+  "impostorTextAtLeastThree": "كەم دېگەندە 3 ئوينىغۇچى كېرەك.",
+  "impostorTextBeginDiscussion": "مۇنازىرىنى باشلا",
+  "impostorTextChooseElimination": "كىمنى چىقىرىۋېتىشنى تاللا. ئۆزۈڭگە بېلەت بېرەلمەيسەن.",
+  "impostorTextConfirmVote": "بېلەتنى جەزملەشتۈر",
+  "impostorTextDescribeWords": "سۆزلەرنى تىلغا ئالماي چۈشەندۈرۈڭلار. كىمنىڭ ساختىپەز ئىكەنلىكىنى تېپىڭلار.",
+  "impostorTextEliminatedPlayer": "چىقىرىۋېتىلگەن ئوينىغۇچى",
+  "impostorTextEveryonesRoles": "ھەممىنىڭ رولى",
+  "impostorTextFinishRevealRoles": "تاماملاپ روللارنى ئاشكارىلا",
+  "impostorTextFirstToSpeak": "بىرىنچى سۆزلىگۈچى",
+  "impostorTextGameOver": "ئويۇن تۈگىدى",
+  "impostorTextHideCard": "كارتىنى يوشۇر",
+  "impostorTextImpostor": "ساختىپەز",
+  "impostorTextImpostorCard": "سەن ساختىپەز. ھېچكىمگە تۇيغۇزۇپ قويما!",
+  "@impostorTextImpostorCard": {
+    "description": "Social deduction / bluffing game: the impostor must avoid being recognized by other players. 'Blend in' means act inconspicuously, not physically mix substances."
+  },
+  "impostorTextImpostorCounter": "ساختىپەزلەر (سۆز يوق)",
+  "impostorTextImpostorsWin": "ساختىپەزلەرنىڭ سانى قالغان ئوينىغۇچىلارنىڭ سانىغا تەڭ ياكى ئۇلاردىن كۆپ.",
+  "impostorTextKeyWords": "ئاچقۇچلۇق سۆزلەر",
+  "impostorTextKeyWordsInfo": "ھەر ئىككى ئادەتتىكى ئوينىغۇچىغا ئەڭ كۆپ بولغاندا بىر ئاچقۇچلۇق سۆز (جەمئىي ئەڭ كۆپ ئۈچ). كارتىلار تەقسىملىنىدۇ، ھەر ئوينىغۇچى پەقەت بىر كارتا ئالىدۇ.",
+  "impostorTextManualVotingInfo": "قانداق بېلەت بېرىشنى ئۆزۈڭلار قارار قىلىڭلار. ئەپ بۇ بېلەتلەرنى يىغمايدۇ.",
+  "impostorTextMultipleRounds": "كۆپ قېتىم بېلەت بېرىش",
+  "impostorTextMultipleRoundsInfo": "بارلىق ساختىپەزلەر تېپىلغۇچە ياكى ئۇلارنىڭ سانى قالغان باشقا ئوينىغۇچىلارغا تەڭلەشكۈچە تەكرارلاڭلار.",
+  "impostorTextNewGame": "يېڭى ئويۇن",
+  "impostorTextNextPlayer": "كېيىنكى ئوينىغۇچى",
+  "impostorTextNextRound": "كېيىنكى ئايلانما",
+  "impostorTextPassTo": "بەر",
+  "impostorTextPassVoter": "ئۈسكۈنىنى بېلەت بەرگۈچىگە بەر. باشقىلار ئۇنىڭ تاللىشىنى كۆرمىسۇن.",
+  "impostorTextPlayerCount": "{count} ئوينىغۇچى",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRegular": "ئادەتتىكى",
+  "impostorTextRevealCard": "كارتىنى ئاچ",
+  "impostorTextRoleLimits": "ساختىپەزلەرنىڭ سانى يېرىمدىن ئاز بولۇشى شەرت. ساختىپەزلەر بىلەن يوشۇرۇن جاسۇسلارنىڭ جەمئىي سانى ئوينىغۇچىلارنىڭ يېرىمىدىن ئېشىپ كەتمىسۇن.",
+  "impostorTextRoleValue": "رولى: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextRoundNumber": "{round}-ئايلانما",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextSecretCard": "مەخپىي كارتاڭ",
+  "impostorTextSecretVoting": "مەخپىي بېلەت بېرىش",
+  "impostorTextSecretVotingInfo": "ھەر ئوينىغۇچى مەخپىي بېلەت بېرىدۇ.",
+  "impostorTextSeeFinalResult": "ئاخىرقى نەتىجىنى كۆر",
+  "impostorTextSetUpGame": "ئويۇننى تەڭشە",
+  "impostorTextShowCandidates": "نامزاتلارنى كۆرسەت",
+  "impostorTextStartError": "ئويۇننى باشلىغىلى بولمىدى. تەڭشەكلەرنى تەكشۈر.",
+  "impostorTextStartGame": "ئويۇننى باشلا",
+  "impostorTextStartSecretVoting": "مەخپىي بېلەت بېرىشنى باشلا",
+  "impostorTextTimeToGiveClues": "يىپ ئۇچى بېرىدىغان ۋاقىت!",
+  "impostorTextUndercover": "يوشۇرۇن جاسۇس",
+  "impostorTextUndercoverCounter": "يوشۇرۇن جاسۇسلار (ئوخشىشىپ كېتىدىغان سۆز)",
+  "impostorTextUndercoverInfo": "يوشۇرۇن جاسۇس باشقا سۆزنى كۆرىدۇ ۋە ئۆز رولىنى بىلمەيدۇ.",
+  "impostorTextVoteAgain": "قايتا بېلەت بەر",
+  "impostorTextVotesCount": "{count} بېلەت",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingComplete": "بېلەت بېرىش تۈگىدى.",
+  "impostorTextVotingResults": "بېلەت بېرىش نەتىجىلىرى",
+  "impostorTextVotingTie": "تەڭلەشتى: ھېچكىم چىقىرىۋېتىلمەيدۇ.",
+  "lastPlayer": "ئاخىرقى ئوينىغۇچى",
+  "managePlayers": "ئوينىغۇچىلارنى باشقۇر",
+  "managePlayersButton": "ئوينىغۇچىلارنى باشقۇر",
+  "manageTeam": "گۇرۇپپىنى باشقۇر",
+  "mostLikelyUpper": "كىم شۇنداق قىلىشى مۇمكىن؟",
+  "myBets": "تىككەن دويۇم:",
+  "nameTooLong": "ئىسىم 15 ھەرپتىن ئېشىپ كەتمەسلىكى كېرەك",
+  "next": "كېيىنكى",
+  "nextChallenge": "كېيىنكى سىناق",
+  "nextPlayer": "كېيىنكى ئوينىغۇچى",
+  "noBetsYet": "تېخى دو تىكىلمىدى",
+  "noChanges": "ئۆزگەرتىش يوق",
+  "placeYourBets": "دو تىكىڭلار!",
+  "playAgain": "قايتا ئوينا",
+  "playerNameHint": "ئوينىغۇچىنىڭ ئىسمى",
+  "playersLabel": "ئوينىغۇچىلار:",
+  "playersReady": "{count, plural, =1{1 ئوينىغۇچى تەييار} other{{count} ئوينىغۇچى تەييار}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playerWon": "{player} ئويۇندا ئۇتتى",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "preferenceTitle": "قايسىسىنى تاللايسەن؟",
+  "previous": "ئالدىنقى",
+  "privacyOptionsTooltip": "مەخپىيەتلىك تاللاشلىرى",
+  "raceAboutToStart": "بەيگە باشلىناي دەپ قالدى!",
+  "redTeam": "قىزىل گۇرۇپپا",
+  "rewardShop_balance": "قالدۇق نومۇر",
+  "rewardShop_billiards": "بىليارت توپى",
+  "rewardShop_bowling": "بوۋلىڭ نىشانى",
+  "rewardShop_bunny": "پاسخا توشقىنى",
+  "rewardShop_buy": "سېتىۋال",
+  "rewardShop_can": "گازلىق ئىچىملىك قۇتىسى",
+  "rewardShop_controller": "ئويۇن كونتروللىغۇچىسى",
+  "rewardShop_dart": "دارتىس ئوقى",
+  "rewardShop_disco": "دىسكو شارى",
+  "rewardShop_fortuneWheel": "تەلىي چاقى",
+  "rewardShop_gift": "سانتا بوۋاي",
+  "rewardShop_glass": "بوش ئىستاكان",
+  "rewardShop_heel": "ئېگىز پاشنىلىق ئاياغ",
+  "rewardShop_horse": "ئات",
+  "rewardShop_ice": "مۇز پارچىسى",
+  "rewardShop_images": "ئوينىغۇچى سىنبەلگىلىرى",
+  "rewardShop_impostor": "ساختىپەز",
+  "rewardShop_joker": "جوكېر",
+  "rewardShop_linkedPlayers": "ئوينىغۇچىلارنى باغلا",
+  "rewardShop_manualIcons": "ئوينىغۇچى سىنبەلگىلىرىنى تاللا",
+  "rewardShop_nextRefresh": "{time} دىن كېيىن يېڭىلىنىدۇ",
+  "rewardShop_phone": "تېلېفون",
+  "rewardShop_pumpkin": "كاۋا",
+  "rewardShop_soda": "گازلىق ئىچىملىك بوتۇلكىسى",
+  "rewardShop_title": "مۇكاپات دۇكىنى",
+  "rouletteBlack": "قارا",
+  "rouletteBlackUpper": "قارا",
+  "rouletteColorResult": "رەڭ: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "rouletteColumnOne": "1-ئىستون",
+  "rouletteColumnThree": "3-ئىستون",
+  "rouletteColumnTwo": "2-ئىستون",
+  "rouletteEven": "جۈپ",
+  "rouletteEvenUpper": "جۈپ",
+  "rouletteFirstDozen": "بىرىنچى ئون ئىككىلىك",
+  "rouletteGreen": "يېشىل",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteOdd": "تاق",
+  "rouletteOddUpper": "تاق",
+  "roulettePayoutTwoToOne": "2 گە 1",
+  "rouletteRed": "قىزىل",
+  "rouletteRedUpper": "قىزىل",
+  "rouletteResult": "رۇلېتكا نەتىجىسى",
+  "rouletteSecondDozen": "ئىككىنچى ئون ئىككىلىك",
+  "rouletteThirdDozen": "ئۈچىنچى ئون ئىككىلىك",
+  "secondsRemaining": "سېكۇنت قالدى",
+  "skipTimer": "ۋاقىتنى ئاتلا",
+  "spinRoulette": "رولېتكىنى ئايلاندۇر",
+  "startRace": "بەيگىنى باشلا",
+  "startTimer": "ۋاقىت سانىغۇچنى قوزغات",
+  "suitBastos": "تاياق",
+  "suitCopas": "جام",
+  "suitEspadas": "قىلىچ",
+  "suitOros": "تەڭگە",
+  "supportLicenses": "Wombo Combo ھەققىدە",
+  "supportOnlineProjects": "تۈرلىرىمنىڭ توردا داۋاملىشىشىغا ياردەم بېرەلەيسەن!",
+  "supportOpenLinkFailed": "ئۇلانمىنى ئاچقىلى بولمىدى.",
+  "supportOtherProjects": "باشقا تۈرلەر",
+  "supportProjectTooltip": "تۈرنى قوللا",
+  "tapAnywhereToContinue": "داۋاملاشتۇرۇش ئۈچۈن خالىغان يەرنى باس",
+  "tapDiceToRoll": "زارنى تاشلاش ئۈچۈن\nئۇنى باس",
+  "tapToSkip": "ئاتلاپ ئۆتۈش ئۈچۈن باس",
+  "teams": "گۇرۇپپىلار",
+  "thanksForPlaying": "Wombo Combo نى ئوينىغانلىقىڭغا رەھمەت!",
+  "timeUp": "ۋاقىت تۈگىدى!",
+  "truthTitle": "ھەقىقەت",
+  "truthUpper": "ھەقىقەت",
+  "turnOf": "نۆۋەت:",
+  "versusTextArmWrestle": "قول چېلىشىش",
+  "versusTextArmWrestleInfo": "جەينەكلىرىڭلارنى مۇقىم ئۈستەلگە قويۇڭلار، قوللىرىڭلارنى تۇتۇشۇپ، قارشى تەرەپنىڭ قولىنى ياتقۇزۇشقا تىرىشىڭلار. ئاغرىسا دەرھال توختاڭلار.",
+  "versusTextBetPrompt": "كىم ئۇتىدۇ دەپ ئويلايسەن؟ دو تىكىڭلار!",
+  "versusTextBlackjack": "بىلاكجەك",
+  "versusTextBlackjackHit": "يەنە بىر كارتا ئال",
+  "versusTextBlackjackInfo": "ھەر ئوينىغۇچى ئىككى كارتا ئالىدۇ. يەنە كارتا ئېلىڭلار ياكى توختاڭلار. 21 دىن ئاشمىغان ئەڭ يۇقىرى جەمئىي نومۇر ئۇتىدۇ.",
+  "minigamesTitle": "كىچىك ئويۇنلار",
+  "versusTextConnectFour": "بىر قاتاردا تۆت دانە",
+  "versusTextConnectFourInfo": "بىر دانىنى بىر ئىستونغا تاشلا. توغرا، تىك ياكى دىئاگونال بويىچە تۆت دانىنى ئۇلاپ ئۇت.",
+  "versusTextSlidingTicTacToe": "يۆتكىلىشچان ئۈچ دانە",
+  "versusTextSlidingTicTacToeInfo": "ھەر بىرىڭلار ئۈچتىن دانە قويۇڭلار، ئاندىن بەش قېتىمغىچە يۈرۈڭلار. ئۆزۈڭلارنىڭ بىر دانىسىنى خالىغان بوش كاتەكچىگە يۆتكەڭلار. ئۈچ دانىنى بىر قاتارغا تىزغان ئۇتىدۇ. بولمىسا ھەر ئىككىسى سەككىز قېتىم يۈرگەندىن كېيىن تەڭلىشىدۇ.",
+  "versusTextSelectPiece": "بىر دانىنى تاللا",
+  "versusTextSelectDestination": "بوش كاتەكچىنى تاللا",
+  "versusTextBrisca": "بىرىسكا",
+  "versusTextBriscaInfo": "ھەر بىرى ئۈچ كارتا، ئۈچ نۆۋەت. ئەڭ يۇقىرى كوزىر كارتا ئۇتىدۇ، كوزىر بولمىسا باشلانغان بەلگىنىڭ ئەڭ يۇقىرى كارتىسى ئۇتىدۇ. ئۇتقان كىشى كېيىنكى نۆۋەتنى باشلايدۇ.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. كۆپ نۆۋەت ئۇتقان غەلىبە قىلىدۇ.",
+  "versusTextBriscaTrump": "كوزىر",
+  "versusTextBriscaShowHand": "كارتىلىرىمنى كۆرسەت",
+  "versusTextBriscaNextTrick": "كېيىنكى كارتا نۆۋىتى",
+  "versusTextSecretSum": "مەخپىي يىغىندا",
+  "versusTextSecretSumInfo": "ھەر ئوينىغۇچى مەخپىي ھالدا 1 دىن 3 كىچە بىر سان تاللايدۇ ۋە ئىككى ساننىڭ 2 دىن 6 گىچە بولغان يىغىندىسىنى پەرەز قىلىدۇ. ئەڭ يېقىن پەرەز ئۇتىدۇ. پەرقى تەڭ بولسا تەڭلىشىدۇ.",
+  "versusTextSecretNumber": "مەخپىي سان",
+  "versusTextTotalGuess": "يىغىندىنى پەرەز قىل",
+  "versusTextConfirmChoice": "جەزملەشتۈر",
+  "versusTextBlackjackStand": "توختا",
+  "versusTextBoardMatch": "---- بىلەن ---- **** ئويۇنىدا ئېلىشىدۇ",
+  "versusTextCard": "كارتا",
+  "versusTextCardMatch": "ئوخشاش كارتىلار",
+  "versusTextCardMatchCorrect": "توغرا! +1",
+  "versusTextCardMatchFalse": "خاتا! -1",
+  "versusTextCardMatchInfo": "ئىككى كارتىنى 20 سېكۇنت كۆزىتىڭلار. ئىككىسى ئوخشاش قىممەتتە بولغاندا قارشى تەرەپتىن بۇرۇن كۇنۇپكاڭنى باس. توغرا بىرىنچى بېسىش 1 نومۇر قوشىدۇ؛ قىممەتلەر پەرقلىق بولغاندا باسساڭ 1 نومۇر كېمەيدۇ. ئەڭ يۇقىرى نومۇر ئۇتىدۇ.",
+  "versusTextCardMatchRound": "جۈپ",
+  "versusTextCardMatchTap": "ئوخشاش!",
+  "versusTextCardRank": "دەرىجە",
+  "versusTextCell": "كاتەكچە",
+  "versusTextClockPass": "تېلېفوننى بەر",
+  "versusTextClockRunning": "ۋاقىت يوشۇرۇن. ئىمكانقەدەر بەش سېكۇنتقا يېقىن توختات.",
+  "versusTextClockStart": "ۋاقىت سانىغۇچنى قوزغات",
+  "versusTextClockStop": "توختات!",
+  "versusTextClockTarget": "نىشان: 5.000 سېكۇنت",
+  "versusTextClover": "بېدە",
+  "versusTextCoin": "تەڭگە",
+  "versusTextCrown": "تاج",
+  "versusTextDanceDuel": "ئۇسسۇل مۇسابىقىسى",
+  "versusTextDanceDuelInfo": "ئىككىڭلار گۇرۇپپا تاللىغان ناخشا ياكى رىتىمغا 20 سېكۇنت ئۇسسۇل ئويناڭلار. باشقىلار غالىبنى تاللايدۇ.",
+  "versusTextDiamond": "ئالماس",
+  "versusTextDiceDuel": "زار تاشلاش مۇسابىقىسى",
+  "versusTextDiceDuelInfo": "ھەر ئوينىغۇچى بىردىن زار تاشلايدۇ. ئەڭ كۆپ سان چىقارغان ئۇتىدۇ؛ ئوخشاش سان چىقسا تەڭلىشىدۇ.",
+  "versusTextDiceRoll": "زارنى تاشلا",
+  "versusTextDraw": "تەڭلەشتى!",
+  "versusTextEmptyCell": "بوش",
+  "versusTextFaceDown": "يۈزى تۆۋەنگە",
+  "versusTextFashionShow": "مودېل مېڭىش مۇسابىقىسى",
+  "versusTextFashionShowInfo": "نۆۋەت بىلەن ئەڭ ئۆزگىچە مودېل مېڭىشىڭلارنى كۆرسىتىڭلار. ھەر بىرىڭلارغا 20 سېكۇنتقىچە ۋاقىت بېرىلىدۇ. گۇرۇپپا ئەڭ ياخشىسىغا بېلەت بېرىدۇ.",
+  "versusTextFlexibilityDuel": "ئەۋرىشىملىك مۇسابىقىسى",
+  "versusTextFlexibilityDuelInfo": "تىزلىرىڭلارنى تۈز تۇتۇپ تۇرۇپ، پۇت بارماقلىرىڭلارغا تېگىشكە تىرىشىڭلار. تىزنى ئەگمەي ئەڭ يىراققا يەتكەن كىشى ئۇتىدۇ. بەدىنىڭلارنى زورلاپ سوزماڭلار.",
+  "versusTextFloorRaceDuel": "يەر ئۈستى بەيگىسى",
+  "versusTextFloorRaceDuelInfo": "بوش ۋە بىخەتەر يەردە ئىككىڭلار پۇتلىرىڭلارنى جۈپلەپ، قوللىرىڭلارنى بەدىنىڭلارنىڭ يېنىدا تۇتۇپ يېتىڭلار. ئورنۇڭلاردىن تۇرماي يېقىندىكى پۈتۈشۈلگەن مەنزىلگىچە بەيگىگە چۈشۈڭلار. بىئاراملىق ھېس قىلساڭلار توختاڭلار.",
+  "versusTextHeart": "يۈرەك",
+  "versusTextHigher": "يۇقىرىراق",
+  "versusTextHigherContinue": "كېيىنكى كارتا",
+  "versusTextHigherCorrect": "توغرا!",
+  "versusTextHigherLower": "يۇقىرى ياكى تۆۋەن",
+  "versusTextHigherLowerInfo": "تېلېفوننى نۆۋەت بىلەن ئىشلىتىڭلار. ھەر ئوينىغۇچى بەش قېتىم كېيىنكى كارتا يۇقىرىراق ياكى تۆۋەنرەك چىقىدىغانلىقىنى پەرەز قىلىدۇ. تۇز ئەڭ يۇقىرى كارتا؛ ئەڭ كۆپ توغرا تاپقان ئۇتىدۇ.",
+  "versusTextHigherPass": "تېلېفوننى بەر",
+  "versusTextHigherProgress": "پەرەز",
+  "versusTextHigherReady": "كارتامنى كۆرسەت",
+  "versusTextHigherWrong": "خاتا!",
+  "versusTextHighFive": "تېز ئىنكاس مۇسابىقىسى",
+  "versusTextHighFiveInfo": "قوللىرىڭلارنى سوزۇڭلار. ھەر بىرىڭلارنىڭ قارشى تەرەپ قولىنى قاچۇرۇشتىن بۇرۇن ئۇنىڭغا تېگىش ئۈچۈن ئۈچ پۇرسىتى بار. ھەر سىناقتىن كېيىن رول ئالماشتۇرۇڭلار.",
+  "versusTextJokeDuel": "ناچار چاقچاق مۇسابىقىسى",
+  "versusTextJokeDuelInfo": "كۈلمەي نۆۋەت بىلەن كۈلكىلىك چاقچاق ئېيتىڭلار. بىرىنچى كۈلگەن ئۇتتۇرىدۇ. ئىككىسىمۇ كۈلمىسە، گۇرۇپپا ئەڭ كۈلكىلىك ئادەمنى تاللايدۇ.",
+  "versusTextLightFalseStart": "ۋاقتىدىن بۇرۇن باشلىدى",
+  "versusTextLightFinished": "تاماملاندى",
+  "versusTextLightNoReaction": "ئىنكاس يوق",
+  "versusTextLightNow": "باشلا!",
+  "versusTextLightPress": "باس!",
+  "versusTextLightWait": "ساقلا",
+  "versusTextLower": "تۆۋەنرەك",
+  "versusTextMatched": "ماس كەلدى",
+  "versusTextMemory": "ئەستە ساقلاش",
+  "versusTextMemoryInfo": "ئوخشاش جۈپلەرنى تاپ. ماس جۈپ تاپساڭ، يەنە بىر نۆۋەت ئوينايسەن.",
+  "versusTextObjectFlirtDuel": "بىر نەرسىنى ماختاش مۇسابىقىسى",
+  "versusTextObjectFlirtDuelInfo": "ھەر بىرىڭلار چىراغ ياكى ياستۇققا ئوخشاش بىر جانسىز نەرسىگە ئويۇن-چاقچاق قىلىپ ئىجادىي ماختاش ئېيتىڭلار. گۇرۇپپا ئەڭ كۈلكىلىك ئىپادىگە بېلەت بېرىدۇ.",
+  "versusTextOddsEvens": "تاق ياكى جۈپ",
+  "versusTextOddsEvensInfo": "تاق ياكى جۈپنى تاللاڭلار، ئاندىن ھەر بىرىڭلار بىرلا ۋاقىتتا 0 دىن 5 كىچە بارماق كۆرسىتىڭلار. سانلارنى قوشۇپ غالىبنى تېپىڭلار.",
+  "versusTextParanormalStoryDuel": "غەلىتە ھېكايىلەر مۇسابىقىسى",
+  "versusTextParanormalStoryDuelInfo": "ھەر بىرىڭلار باشتىن كەچۈرگەن ئەڭ غەلىتە ياكى سىرلىق ھېكايەڭلارنى سۆزلەپ بېرىڭلار. گۇرۇپپا ئەڭ تەسىرلىك ھېكايىگە بېلەت بېرىدۇ.",
+  "versusTextPerfectTimer": "مۇكەممەل ۋاقىت سانىغۇچ",
+  "versusTextPerfectTimerInfo": "ھەر ئوينىغۇچى مەخپىي يوشۇرۇنغان ۋاقىت سانىغۇچنى ئىمكانقەدەر 5.000 سېكۇنتقا يېقىن توختىتىشى كېرەك. نۆۋەت ئارىسىدا تېلېفوننى بىر-بىرىڭلارغا بېرىڭلار. ئەڭ يېقىن توختاتقان ئۇتىدۇ.",
+  "versusTextPoker": "بەش كارتىلىق پوكېر",
+  "versusTextPokerDraw": "قولدىكى كارتىلارنى جەزملەشتۈر",
+  "versusTextPokerIntro": "ھەر ئوينىغۇچى بەش كارتا ئالىدۇ ۋە ئەڭ كۆپ ئۈچ كارتىنى ئالماشتۇرالايدۇ. ئەڭ ياخشى كارتىلارغا ئىگە بولغان ئۇتىدۇ. نۆۋەت ئارىسىدا تېلېفوننى بىر-بىرىڭلارغا بېرىڭلار.",
+  "versusTextPokerPass": "تېلېفوننى ئىسمى كۆرسىتىلگەن ئوينىغۇچىغا بەر. پەقەت ئۆزى كارتىلىرىنى ئاچسۇن.",
+  "versusTextPokerReveal": "كارتىلىرىمنى ئاچ",
+  "versusTextPokerSelection": "ئالماشتۇرىدىغان ئۈچكىچە كارتىنى تاللا ياكى بەشىنىمۇ ساقلا.",
+  "versusTextPong": "كونا ئۇسلۇبتىكى پوڭ",
+  "versusTextPongField": "تىك ئېكراندىكى پوڭ. ئۈستىدىكى ياكى ئاستىدىكى توسىقىنى يانغا سۈر.",
+  "versusTextPongInfo": "ھەر ئوينىغۇچى تېلېفوننىڭ ئۆز تەرىپىدىكى توسۇقنى كونترول قىلىدۇ. بىرىنچى 3 نومۇر ئالغان ئۇتىدۇ.",
+  "versusTextPrecision": "دەللىك",
+  "versusTextPrecisionAttempt": "سىناق",
+  "versusTextPrecisionInfo": "ھەر ئىككى ئوينىغۇچى ئۆزىنىڭ ھەرىكەت قىلىۋاتقان بەلگىسىنى ئىمكانقەدەر ئوتتۇرىغا يېقىن توختىتىدۇ. ھەر بىرىڭلاردا 3 قېتىم سىناش پۇرسىتى ۋە جەمئىي 15 سېكۇنت بار. ھەر سىناققا 100 گىچە نومۇر بېرىلىدۇ؛ جەمئىي نومۇرى ئەڭ يۇقىرى بولغان ئۇتىدۇ.",
+  "versusTextPrecisionLast": "ئاخىرقى سىناق",
+  "versusTextPrecisionPoints": "نومۇر",
+  "versusTextPrecisionStop": "توختات!",
+  "versusTextPrecisionTarget": "ھەرىكەت قىلىۋاتقان بەلگىنى ئوتتۇرىدا توختات",
+  "versusTextPushUpDuel": "يەردە قولغا تايىنىپ كۆتۈرۈلۈش مۇسابىقىسى",
+  "versusTextPushUpDuelInfo": "ئىككىڭلار 20 سېكۇنت ئىچىدە ئىمكانقەدەر كۆپ قېتىم يەردە قولغا تايىنىپ بەدىنىڭلارنى توغرا كۆتۈرۈپ چۈشۈرۈڭلار. پەقەت توغرا تاماملانغان قېتىملارنى ساناڭلار، ئەڭ كۆپ قىلغان ئۇتىدۇ. ئاغرىق ھېس قىلساڭلار توختاڭلار.",
+  "versusTextRockPaper": "تاش، قەغەز، قايچا",
+  "versusTextRockPaperInfo": "ئۈچ دېگەندە ئىككىڭلار تاش، قەغەز ياكى قايچىنى كۆرسىتىڭلار. ئۈچ قېتىمنىڭ ئىچىدە كۆپ ئۇتقان غەلىبە قىلىدۇ.",
+  "versusTextSpade": "قارا چوققا",
+  "versusTextSquatDuel": "ئولتۇرۇپ تۇرۇش مۇسابىقىسى",
+  "versusTextSquatDuelInfo": "ھەر ئىككىڭلار 20 سېكۇنت ئىچىدە ئىمكانقەدەر كۆپ قېتىم توغرا ئولتۇرۇپ تۇرۇڭلار. پەقەت توغرا تاماملانغان قېتىملارنى ساناڭلار، ئەڭ كۆپ قىلغان ئۇتىدۇ. ئاغرىق ھېس قىلساڭلار توختاڭلار.",
+  "versusTextStaring": "تىكلىشىپ قاراش مۇسابىقىسى",
+  "versusTextStaringInfo": "بىر-بىرىڭلارنىڭ كۆزىگە قاراڭلار. ئالدى بىلەن كۆزنى يۇمۇپ ئاچقان ياكى كۈلگەن كىشى ئۇتتۇرىدۇ.",
+  "versusTextStart": "باشلا",
+  "versusTextTap": "باس!",
+  "versusTextTapRace": "تېز بېسىش مۇسابىقىسى",
+  "versusTextTapRaceInfo": "ھەر ئىككى ئوينىغۇچى 10 سېكۇنت ئىچىدە ئۆز كۇنۇپكىسىنى ئىمكانقەدەر تېز باسسۇن. ئەڭ يۇقىرى نومۇر ئۇتىدۇ.",
+  "versusTextThumbWar": "باش بارماق چېلىشىش",
+  "versusTextThumbWarInfo": "قولۇڭلارنى تۇتۇشۇپ، قارشى تەرەپنىڭ باش بارمىقىنى ئۈچ سېكۇنت بېسىپ تۇتۇشقا تىرىشىڭلار.",
+  "versusTextTicTacToe": "ئۈچ دانە",
+  "versusTextTicTacToeInfo": "نۆۋەت بىلەن ئويناڭلار. بىر قاتاردا ئۈچ دانە تىزغان ئۇتىدۇ.",
+  "versusTextTrafficLight": "قاتناش چىرىغى",
+  "versusTextTrafficLightInfo": "يېشىل چىراغ يېنىشنى كۈت، ئاندىن ئۆز كۇنۇپكاڭنى باس. قىزىل چىراغ يېنىۋاتقاندا باسساڭ، ۋاقتىدىن بۇرۇن باشلىغان بولۇپ ئۇتتۇرىسەن. ئەڭ تېز ئىنكاس قايتۇرغان ئۇتىدۇ.",
+  "versusTextTurn": "نۆۋەت:",
+  "versusTextTwerkDuel": "تۋېرك ئۇسسۇل مۇسابىقىسى",
+  "versusTextTwerkDuelInfo": "ئىككىڭلار قىسقا تۋېرك ئۇسسۇلى ئويناڭلار. گۇرۇپپا ئەڭ ئۆزگىچە ئىپادىگە بېلەت بېرىدۇ؛ قاتنىشىش ئىختىيارىي.",
+  "versusTextVersus": "يەككە مۇسابىقە",
+  "versusTextVs": "VS",
+  "versusTextWanted": "ئىزدەلگەن",
+  "versusTextWantedFind": "تاپ",
+  "versusTextWantedInfo": "ئۆز مەيدانىڭدىكى 35 دانە ھەرىكەتچان رەسىم ئارىسىدىن ماس كېلىدىغان 3 سىنبەلگىنى تاپ. ئۈچىنىمۇ بىرىنچى تاپقان ئۇتىدۇ. 20 سېكۇنتتىن كېيىن نومۇرى يۇقىرى بولغان ئۇتىدۇ؛ نومۇرلار تەڭ بولسا تەڭلىشىدۇ.",
+  "versusTextWins": "ئۇتتى!",
+  "volumeTooltip": "ئاۋاز كۈچلۈكلۈكى",
+  "wait": "ساقلا...",
+  "webLoadGamesFailed": "ئويۇنلارنى يۈكلىگىلى بولمىدى. تورنى تەكشۈر.",
+  "whatDoYouPreferUpper": "قايسىسىنى تاللايسەن؟",
+  "yoNuncaUpper": "مەن ئەزەلدىن...",
+  "rewardShop_reorderPlayers": "ئوينىغۇچىلارنى قايتا رەتلە",
+  "rewardShop_statistics": "ئويۇن ئىستاتىستىكىسى",
+  "rewardShop_bottleGame": "بوتۇلكا ئايلاندۇرۇش",
+  "rewardShop_playTime": "ئويۇن ۋاقتى",
+  "rewardShop_features": "ئىقتىدارلار",
+  "gameStats_progress": "ئويۇن ئىلگىرىلىشى",
+  "gameStats_activity": "قانچىلىك ئوينىدىم؟",
+  "gameStats_time": "ۋاقىت",
+  "gameStats_totalTime": "جەمئىي ۋاقىت",
+  "gameStats_prompts": "سوئال ۋە جۈملىلەر",
+  "gameStats_gamesAndSpins": "ئويۇنلار ۋە ئايلاندۇرۇشلار",
+  "gameStats_boardSpaces": "ئويۇن تاختىسىدىكى كاتەكچىلەر",
+  "gameStats_group": "گۇرۇپپام",
+  "gameStats_groupSize": "گۇرۇپپىنىڭ چوڭلۇقى",
+  "gameStats_groupPlayers": "كىملەر بىلەن ئوينايسەن؟",
+  "gameStats_averagePlayers": "ئوينىغۇچىلارنىڭ ئوتتۇرىچە سانى",
+  "gameStats_noData": "تېخى سانلىق مەلۇمات يوق",
+  "gameStats_versusDraws": "يەككە مۇسابىقىلەردىكى تەڭلىشىشلەر",
+  "gameStats_versusMatches": "يەككە مۇسابىقە تۈرلىرى بويىچە ئويۇنلار",
+  "gameStats_trackingNotice": "يېڭى ھېسابلاشلار بۇ يېڭىلىنىشتىن باشلاپ خاتىرىلىنىدۇ.",
+  "gameStats_spins": "ئايلاندۇرۇشلار",
+  "rouletteModeForFun": "كۆڭۈل ئېچىش ئۈچۈن"
+}

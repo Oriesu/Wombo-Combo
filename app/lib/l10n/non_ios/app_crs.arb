@@ -1,0 +1,73 @@
+{
+  "@@locale": "crs",
+  "achievementDescription_wombo_combo_bottoms_up": "Dekouver tou bann defi bwar.",
+  "achievementDescription_wombo_combo_rulebook": "Dekouver tou lareg.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Bwar tou",
+  "achievementTitle_wombo_combo_rulebook": "Liv lareg Wombo Combo",
+  "boardModeNormal": "Normal",
+  "boardModeWithAlcohol": "Avek lalkol",
+  "cellRuleTitle": "Lareg",
+  "cheers": "Sante 🍻",
+  "communistRoundContent": "RON KOMINIS ☭, si en zwer i bezwen bwar, zot tou i bwar",
+  "communistRoundTitle": "RON KOMINIS!",
+  "drinkActionTitle": "Bwar tou!",
+  "drinkForEachMissing": "Bwar pour sak larepons ki ou manke",
+  "drinkingRules": "Lareg bwar",
+  "drinksHidalgos": "{count, plural, =1{BWAR 1 VER} other{BWAR {count} VER}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{BWAR 1 GORZE} other{BWAR {count} GORZE}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Bwar!",
+  "everyoneDrinks": "Tou dimoun i bwar!",
+  "everyoneFinishesDrink": "Tou dimoun i fini son ver!",
+  "frikiQuestionPenalty": "Sa ki pa konn larepons oubyen ki repet en larepons i fini son ver",
+  "hidalgoCount": "{count, plural, =1{1 ver} other{{count} ver}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "Lekip ki perdi i bwar",
+  "preferenceExplanation": "Tou dimoun i reponn, minorite i bwar",
+  "selectedPlayerDrinks": "Sa zwer ki'n ganny swazir i bwar",
+  "sipCount": "{count, plural, =1{1 gorze} other{{count} gorze}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "Sa ki'n deza fer li oubyen ki sa in ariv avek zot i bwar! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{GANNY 1 VER POUR DONN LEZOT} other{GANNY {count} VER POUR DONN LEZOT}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{GANNY 1 GORZE POUR DONN LEZOT} other{GANNY {count} GORZE POUR DONN LEZOT}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rouletteModeShots": "Shots"
+}

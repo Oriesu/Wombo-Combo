@@ -1,0 +1,73 @@
+{
+  "@@locale": "ug",
+  "achievementDescription_wombo_combo_bottoms_up": "ھاراق ئىچىشكە دائىر بارلىق تاپشۇرۇقلارنى بايقا.",
+  "achievementDescription_wombo_combo_rulebook": "بارلىق قائىدىلەرنى بايقا.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: ئىچىۋەت",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo قائىدىلىرى",
+  "boardModeNormal": "ئادەتتىكى",
+  "boardModeWithAlcohol": "ھاراق بىلەن",
+  "cellRuleTitle": "قائىدە",
+  "cheers": "خوشاللىق ئۈچۈن! 🍻",
+  "communistRoundContent": "كوممۇنىست ئايلانما ☭، بىر ئوينىغۇچى ئىچىشكە توغرا كەلسە، ھەممەيلەن ئىچىدۇ",
+  "communistRoundTitle": "كوممۇنىست ئايلانما!",
+  "drinkActionTitle": "ئىچىۋەت!",
+  "drinkForEachMissing": "تاپالمىغان ھەر بىرى ئۈچۈن ئىچ",
+  "drinkingRules": "ئىچىش قائىدىلىرى",
+  "drinksHidalgos": "{count, plural, =1{1 ئىستاكان ئىچ} other{{count} ئىستاكان ئىچ}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{1 يۇتۇم ئىچ} other{{count} يۇتۇم ئىچ}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "ئىچ!",
+  "everyoneDrinks": "ھەممەيلەن ئىچىدۇ!",
+  "everyoneFinishesDrink": "ھەممەيلەن ئىچىملىكىنى تۈگەتسۇن!",
+  "frikiQuestionPenalty": "ھېچنېمە تاپالمىغان ياكى بۇرۇن ئېيتىلغاننى تەكرارلىغان كىشى ئىچىملىكىنى تۈگەتسۇن",
+  "hidalgoCount": "{count, plural, =1{1 ئىستاكان} other{{count} ئىستاكان}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "ئۇتتۇرغان گۇرۇپپا ئىچىدۇ",
+  "preferenceExplanation": "ھەممەيلەن جاۋاب بېرىدۇ، ئاز سانلىق تەرەپ ئىچىدۇ",
+  "selectedPlayerDrinks": "تاللانغان ئوينىغۇچى ئىچىدۇ",
+  "sipCount": "{count, plural, =1{1 يۇتۇم} other{{count} يۇتۇم}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "ئۇنى قىلىپ باققان ياكى بېشىدىن كەچۈرگەنلەر ئىچىدۇ! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{باشقىلارغا بۆلۈپ بېرىش ئۈچۈن 1 ئىستاكان ئۇتتى} other{باشقىلارغا بۆلۈپ بېرىش ئۈچۈن {count} ئىستاكان ئۇتتى}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{باشقىلارغا بۆلۈپ بېرىش ئۈچۈن 1 يۇتۇم ئۇتتى} other{باشقىلارغا بۆلۈپ بېرىش ئۈچۈن {count} يۇتۇم ئۇتتى}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rouletteModeShots": "شوت"
+}
