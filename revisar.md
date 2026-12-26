@@ -272,7 +272,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "verdades": [
         [
           0,
-          119
+          177
         ]
       ]
     },
@@ -1559,12 +1559,68 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 111,
       "original": "Nếu phát hiện sếp thích bạn theo kiểu tình cảm, bạn sẽ làm gì?",
       "propuesta": "Nếu phát hiện sếp đang mê mình, bạn sẽ làm gì?"
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "verdades",
+      "indice": 120,
+      "original": "Nếu có người dọa tiết lộ bí mật lớn nhất của bạn trừ khi bạn trả 260 triệu ₫, bạn sẽ làm gì?",
+      "propuesta": "Nếu có người dọa tiết lộ bí mật lớn nhất của bạn trừ khi bạn trả 120 triệu đồng, bạn sẽ làm gì?"
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "verdades",
+      "indice": 124,
+      "original": "Nếu có người trả 130 triệu ₫ để bạn thoát y trước 100 người, bạn có làm không?",
+      "propuesta": "Nếu có người trả 60 triệu đồng để bạn nhảy thoát y trước 100 người, bạn sẽ làm gì?"
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "verdades",
+      "indice": 132,
+      "original": "Bạn nghĩ gì về quan hệ ba người?",
+      "propuesta": "Bạn nghĩ gì về chuyện threesome?"
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "verdades",
+      "indice": 142,
+      "original": "Bạn có chia tay người yêu để lấy 26 tỷ ₫ không?",
+      "propuesta": "Bạn có chia tay người yêu để lấy 12 tỷ đồng không?"
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "verdades",
+      "indice": 159,
+      "original": "Nếu nhận 25.000 ₫ cho mỗi người bạn từng qua đêm cùng, giờ bạn mua được gì?",
+      "propuesta": "Nếu nhận 12.000 đồng cho mỗi người bạn từng hôn say đắm, giờ bạn mua được gì?"
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "verdades",
+      "indice": 161,
+      "original": "Bạn có ăn một con gián để lấy 8 triệu ₫ không? Giá thấp nhất bạn chấp nhận là bao nhiêu?",
+      "propuesta": "Bạn có ăn một con gián để lấy 3,6 triệu đồng không? Giá thấp nhất bạn chấp nhận là bao nhiêu?"
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "verdades",
+      "indice": 162,
+      "original": "Bạn có thích nhận quan hệ hậu môn không?",
+      "propuesta": "Bạn có thích được chơi cửa sau không?"
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "verdades",
+      "indice": 172,
+      "original": "Bạn có xăm mặt ---- lên người để lấy 1,3 tỷ ₫ không?",
+      "propuesta": "Bạn có xăm mặt ---- lên người để lấy 600 triệu đồng không?"
     }
   ],
   "siguiente": [
     "ios",
-    "verdades",
-    120
+    "retos",
+    0
   ]
 }
 <!-- AUDIT-END -->
