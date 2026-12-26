@@ -254,7 +254,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          59
+          119
         ]
       ]
     },
@@ -323,12 +323,61 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 49,
       "original": "Doggy-style paytida chappasiga ketishi mumkin bo‘lgan 3 ta narsani ayt",
       "propuesta": "To‘rt oyoqlab seks qilayotganda chappasiga ketishi mumkin bo‘lgan 3 ta narsani ayt"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 61,
+      "original": "Badanningni jimirlab yuboradigan 3 ta narsani ayt",
+      "propuesta": "Etlaringni junjiktirib yuboradigan 3 ta narsani ayt"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 75,
+      "original": "Biror odamni umidvor qilib yurishning 3 ta usulini ayt",
+      "propuesta": "Biror odamni bahona bilan paysalga solishning 3 ta usulini ayt"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 78,
+      "original": "Ex’ingga iz qoldirishning 3 ta usulini ayt",
+      "propuesta": "Sobiq sevgilingda iz qoldirishning 3 ta usulini ayt"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 97,
+      "original": "Barda mijoz ilintiradigan xodim aytishi mumkin bo‘lgan 3 ta gapni ayt",
+      "propuesta": "Boshqalar bilan gap otishni yaxshi ko‘radigan odam aytadigan 3 ta odatiy gapni ayt"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 98,
+      "original": "«Hammasi men tomondan!» degandek xursand qiladigan 3 ta gapni ayt",
+      "propuesta": "«Hisob to‘langan!» degan gapdek xursand qiladigan 3 ta gapni ayt"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 107,
+      "original": "Og‘iz orqali qoniqtirishning 3 ta usulini ayt",
+      "propuesta": "Og‘iz bilan olatni qoniqtirishning 3 ta usulini ayt"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 109,
+      "original": "O‘qituvchilarning 3 ta g‘alati odatini ayt",
+      "propuesta": "O‘qituvchilarning 3 ta asabga tegadigan odatini ayt"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    60
+    120
   ]
 }
 <!-- AUDIT-END -->
