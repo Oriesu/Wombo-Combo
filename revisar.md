@@ -346,7 +346,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          94
+          189
         ]
       ]
     }
@@ -4390,12 +4390,110 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 91,
       "original": "Thách ---- hét “BEEEEEEER!” lâu nhất có thể. Người dừng trước uống 3 ngụm.",
       "propuesta": "Thách ---- hét “BIAAAAAAA!” lâu nhất có thể. Người dừng trước uống 3 ngụm."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "retos",
+      "indice": 102,
+      "original": "Trong 2 vòng tới, bạn và người ngồi đối diện làm thử thách thay cho nhau.",
+      "propuesta": "Trong 2 vòng tới, bạn và người ngồi đối diện cùng làm cả hai thử thách của nhau."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "retos",
+      "indice": 107,
+      "original": "Trong 1 vòng, đặt một tay lên vai người bên phải và một chân chạm người bên trái. Rời ra thì uống 4 ngụm.",
+      "propuesta": "Trong 1 vòng, đặt một tay lên vai người bên phải và một chân lên người bên trái. Nếu không làm hoặc rời tay hay chân ra thì uống 4 ngụm."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "retos",
+      "indice": 119,
+      "original": "Cả nhóm chọn người bạn phải DM “Gặp nhau không?”, hoặc uống 3 ngụm.",
+      "propuesta": "Cả nhóm chọn người bạn phải nhắn riêng: “Gặp nhau không?”, hoặc uống 3 ngụm."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "retos",
+      "indice": 121,
+      "original": "Cả nhóm đăng bất kỳ ảnh nào họ muốn lên tin của bạn. Nếu từ chối hoặc xóa, rót đầy ly rồi uống cạn.",
+      "propuesta": "Cả nhóm đăng bất kỳ ảnh nào họ muốn lên story của bạn. Nếu từ chối hoặc xóa, rót đầy ly rồi uống cạn."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "retos",
+      "indice": 127,
+      "original": "Chọn 2 người để hôn ba người cùng bạn.",
+      "propuesta": "Chọn 2 người để cả ba cùng hôn nhau."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "retos",
+      "indice": 134,
+      "original": "Gửi “Tối nay chắc tôi quan hệ ba người” rồi ngay sau đó “Ối, gửi nhầm” cho người mà ---- chọn, hoặc uống 3 ngụm.",
+      "propuesta": "Gửi “Tối nay chắc mình chơi threesome” rồi ngay sau đó “Ối, gửi nhầm” cho người mà ---- chọn, hoặc uống 3 ngụm."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "retos",
+      "indice": 150,
+      "original": "Trước lượt tiếp theo của bạn, bất cứ lúc nào hãy hét “GRENADE!”. Người cuối cùng che đầu phải uống.",
+      "propuesta": "Trước lượt tiếp theo của bạn, bất cứ lúc nào hãy hét “LỰU ĐẠN!”. Người cuối cùng che đầu phải uống."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "retos",
+      "indice": 154,
+      "original": "Làm #### lần chống đẩy bật nhảy hoặc uống số ngụm bằng một nửa con số đó, làm tròn lên.",
+      "propuesta": "Làm #### lần burpee hoặc uống số ngụm bằng một nửa con số đó, làm tròn lên."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "retos",
+      "indice": 162,
+      "original": "Nhảy lắc mông!",
+      "propuesta": "Nhảy twerk!"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "retos",
+      "indice": 163,
+      "original": "mát-xa cho ---- hoặc uống 3 ngụm.",
+      "propuesta": "Mát-xa cho ---- hoặc uống 3 ngụm."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "retos",
+      "indice": 166,
+      "original": "đấu ứng tác với ----.",
+      "propuesta": "Đấu rap freestyle với ----."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "retos",
+      "indice": 167,
+      "original": "Quay tay cho món đồ đầu tiên bạn nhìn thấy trong 10 giây.",
+      "propuesta": "Giả vờ quay tay cho món đồ đầu tiên bạn nhìn thấy trong 10 giây."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "retos",
+      "indice": 168,
+      "original": "Đứng lên ngồi xuống trong khi giữ một món đồ trên đầu. Rơi thì uống 2 ngụm.",
+      "propuesta": "Squat một cái trong khi giữ một món đồ thăng bằng trên đầu. Rơi thì uống 2 ngụm."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "retos",
+      "indice": 186,
+      "original": "rap ứng tác trong 10 giây.",
+      "propuesta": "Rap ứng tác trong 10 giây."
     }
   ],
   "siguiente": [
     "non_ios",
     "retos",
-    95
+    190
   ]
 }
 <!-- AUDIT-END -->
