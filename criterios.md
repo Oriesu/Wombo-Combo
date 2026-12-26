@@ -13,6 +13,8 @@ Este documento recoge decisiones estables de contenido, localización y jugabili
 
 ## Adaptación regional y cultural
 
+- Cada bloque de contenido debe poder seleccionarse desde el menú de idiomas por al menos un locale real, incluso sin ARB propia. Usar la misma resolución que la carga del juego y comprobar la cobertura de todo el conjunto empaquetado. No añadir locales de mercados excluidos únicamente para aumentar la cobertura del menú.
+
 - Una adaptación local debe mantener el significado, humor, exigencia y mecánica. No sustituir marcas, redes, deportes, personajes, alimentos ni referencias populares arbitrariamente. Comprobar la disponibilidad, reconocimiento y función en el mercado real del bloque; si un servicio no está disponible, elegir una alternativa que conserve la interacción (publicación, comentario, seguimiento, solicitud privada, mensaje o pago). En ausencia de evidencia o plataforma equivalente, generalizar la función sin inventar prestaciones ni modificar la mecánica.
 - Una variante lingüística puede cubrir varios países o comunidades. No asumir que el idioma determina un único país ni que el territorio de origen coincide necesariamente con el público objetivo.
 - En bloques de países de mayoría **no cristiana**, eliminar exclusivamente el paréntesis «(pero no al Espíritu Santo)» de `challenges123[225]` en ambas plataformas. Mantener la referencia al padre y al hijo, también cuando el juego de palabras cristiano se pierda. En bloques de mayoría cristiana conservar el guiño si es reconocible. En un bloque compartido entre distintos mercados, priorizar una formulación comprensible para el público efectivo sin desvirtuar la carta.
