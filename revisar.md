@@ -300,7 +300,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          599
+          720
         ]
       ]
     },
@@ -2350,12 +2350,229 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 595,
       "original": "我从来没有去过健身房，去过的次数也不到五次。",
       "propuesta": "我从来没有办了健身卡，实际去的次数却不到五次。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 608,
+      "original": "我从来没有同一晚帮超过两根阴茎口交",
+      "propuesta": "我从来没有同一晚吹过超过两根丁丁"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 610,
+      "original": "我从来没有同时含超过一根阴茎",
+      "propuesta": "我从来没有同时吹过超过一根丁丁"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 615,
+      "original": "我从来没有在没提醒对方的情况下直接高潮",
+      "propuesta": "我从来没有没提前说一声就射了"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 630,
+      "original": "我从来没有进错洞，或让别人进错洞",
+      "propuesta": "我从来没有插错过洞，或者被别人插错过洞"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 641,
+      "original": "我从来没有跟比自己大或小超过10岁的人搞过",
+      "propuesta": "我从来没有和年龄相差超过10岁的成年人热吻过"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 642,
+      "original": "我从来没有跟比自己大或小超过5岁的人搞过",
+      "propuesta": "我从来没有和年龄相差超过5岁的成年人热吻过"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 643,
+      "original": "我从来没有只是为了伤害第三个人而跟某个人搞上",
+      "propuesta": "我从来没有只是为了伤害另一个人而跟某个人热吻"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 644,
+      "original": "我从来没有因为太饥渴而随便跟人搞上",
+      "propuesta": "我从来没有因为太寂寞而随便找人热吻"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 645,
+      "original": "我从来没有因为可怜对方而跟他搞上",
+      "propuesta": "我从来没有因为可怜某个人而跟对方热吻"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 646,
+      "original": "我从来没有跟现场某个人搞过",
+      "propuesta": "我从来没有和现场某个人热吻过"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 647,
+      "original": "我从来没有跟刚吐完的人搞过",
+      "propuesta": "我从来没有和刚吐完的人热吻过"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 648,
+      "original": "我从来没有跟自己不喜欢的人搞过",
+      "propuesta": "我从来没有和自己不喜欢的人热吻过"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 649,
+      "original": "我从来没有跟有对象的人搞过",
+      "propuesta": "我从来没有和有对象的人热吻过"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 650,
+      "original": "我从来没有刚跟人搞完就立刻后悔",
+      "propuesta": "我从来没有和人热吻后立刻就后悔了"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 651,
+      "original": "我从来没有同一晚跟两个或以上不同性别的人搞过",
+      "propuesta": "我从来没有同一晚和两个或以上不同性别的人热吻过"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 652,
+      "original": "我从来没有同一晚跟两个人或以上搞过",
+      "propuesta": "我从来没有同一晚和两个人或以上热吻过"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 653,
+      "original": "我从来没有同时跟两个人搞过",
+      "propuesta": "我从来没有同时和两个人亲热接吻"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 654,
+      "original": "我从来没有跟朋友搞过的同一个人搞过",
+      "propuesta": "我从来没有和朋友热吻过的同一个人热吻过"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 655,
+      "original": "我从来没有跟最好的朋友搞过",
+      "propuesta": "我从来没有和最好的朋友热吻过"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 656,
+      "original": "我从来没有跟正在读这句话的人搞过",
+      "propuesta": "我从来没有和正在读这句话的人热吻过"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 657,
+      "original": "我从来没有跟外国人搞过或上过床",
+      "propuesta": "我从来没有和外国人热吻过或上过床"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 658,
+      "original": "我从来没有跟朋友的前任搞过或上过床",
+      "propuesta": "我从来没有和朋友的前任热吻过或上过床"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 684,
+      "original": "我从来没有忘记自己跟某个人搞过",
+      "propuesta": "我从来没有忘记过自己曾经热吻过的某个人"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 697,
+      "original": "我从来没有想过跟现场某个人搞上",
+      "propuesta": "我从来没有想过和现场某个人热吻"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 700,
+      "original": "我从来没有做爱时扯伤过阴茎下面的皮",
+      "propuesta": "我从来没有做爱时把阴茎的包皮系带弄断过"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 701,
+      "original": "我从来没有拍过自己的挑逗照片",
+      "propuesta": "我从来没有给自己拍过撩人的照片"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 702,
+      "original": "我从来没有被朋友吸引过",
+      "propuesta": "我从来没有对朋友动过心"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 703,
+      "original": "我从来没有被对象的朋友吸引过",
+      "propuesta": "我从来没有对对象的朋友动过心"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 704,
+      "original": "我从来没有被亲戚吸引过",
+      "propuesta": "我从来没有对亲戚产生过情欲或爱慕"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 705,
+      "original": "我从来没有被卡通角色吸引过",
+      "propuesta": "我从来没有对卡通角色产生过爱慕或性吸引"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 716,
+      "original": "我绝对不会跟现场某个人搞上",
+      "propuesta": "我绝对不会和现场任何人热吻"
     }
   ],
   "siguiente": [
     "ios",
-    "yoNuncaFrases",
-    600
+    "impostorComunes",
+    0
   ]
 }
 <!-- AUDIT-END -->
