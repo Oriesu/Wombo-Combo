@@ -673,3 +673,8 @@ Trabajar directamente en `audit-tr`; no tocar `main`, ARB, la hoja, otras ramas 
 
 - Ámbito ucraniano; conservar el registro joven, las referencias a DOROFEEVA, Jerry Heil, el fútbol ucraniano, Santa Nicolás, борщ, АТБ y el inciso cristiano. No introducir restricciones del mercado ruso. Se mantienen los servicios y marcas disponibles del catálogo original (WhatsApp, Instagram, Tinder, TikTok, Telegram, Twitch, Uber, OnlyFans y Pornhub); transferencias móviles por monobank, como en `ru_UA`. Los ejemplos de mensajería no se sustituyen por otro servicio sólo por diferencias de popularidad.
 - PPA de hogares 2025 PA.NUS.PRVT.PP: 11,86 UAH / 0,607856 EUR ≈19,5 UAH por euro español; premios de 975.000 y 19.500.000 UAH mantienen relación 20:1. Verificación de importes en ambas plataformas.
+
+## Urdu (`ur`)
+
+- Se mantiene el ámbito pakistaní, respaldado por las rutas explícitas del bloque `ur` en `app/lib/l10n/locale_routes.dart` (variantes *_PK). No se mezclan las restricciones del mercado indio con las de Pakistán. PPA de hogares 2025 según `pa_PK`/`ps_PK`: 65,3961 PKR / 0,607856 EUR ≈107,58 PKR por euro español. Importes en rupias, lakh y crore, conservando el premio 20:1 (54 lakh y 10,8 crore).
+- Se preservan préstamos juveniles asentados en escritura urdu, y WhatsApp, Instagram, TikTok y Twitch; se restaura TikTok donde estaba sustituido sin necesidad. Equivalentes de mercado según decisiones previas `pa_PK`/`ps_PK`: Muzz, inDrive, Raast, WhatsApp en lugar de Telegram, contenidos de pago genéricos cuando OnlyFans/Pornhub estén bloqueados. Referentes locales: cricket pakistaní, mundial 1992, Atif Aslam, Chef Zakir, Tamasha, Coke Studio, museo de Lahore, Imtiaz y Eid. Se elimina sólo el inciso cristiano en `challenges123[225]`.

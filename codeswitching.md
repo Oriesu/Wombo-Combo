@@ -3746,3 +3746,7 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 ### Ucraniano (`uk`)
 
 - Conservar préstamos juveniles asentados: `лайк`, `сторіс`, `селфі`, `краш`, `стріп-покер`, `френдзона`, `стрім`, `берпі`, `фристайл`, `лук`, etc. No confundir un préstamo asentado con una traducción incompleta. `bottle flip` puede requerir aclaración funcional; los nombres propios, siglas, letras de títulos y marcas son válidos.
+
+### Urdu (`ur`)
+
+- Conservar préstamos juveniles de uso habitual: `فلرٹ`, `لائک`, `سیلفی`, `اسٹوری`, `کرش`, `میک آؤٹ`, `اسٹرپ پوکر`, `ٹاپ لیس`, `اسکواٹ`, etc. No confundir *ligar* con tener sexo: `لائن مارنا` / `فلرٹ`, y *liarse* con `میک آؤٹ` cuando implica contacto romántico. Evitar calcos automáticos como `صابن سیریل` (telenovela), `درخواست` (aplicación móvil) o `تصور` (concepto de transferencia en ese contexto). Mantener siglas, nombres de marcas y títulos válidos.
