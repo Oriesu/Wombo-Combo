@@ -282,6 +282,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           177
         ]
+      ],
+      "retos": [
+        [
+          0,
+          59
+        ]
       ]
     },
     "non_ios": {}
@@ -5494,12 +5500,432 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 176,
       "original": "ⵜⴷⴷⵉⴷ ⵙ party: ⵎⴰⵏ ⵡⴰ ⵉⴳⵏ ⴰⵎⵣⵡⴰⵔⵓ, ⵎⴰⵏ ⵡⴰ ⴷⴰⵔⵙ alcohol coma, ⵎⴰⵏ ⵡⴰ ⵉⵇⵇⵓⵏ ⴷ host?",
       "propuesta": "ⵜⴷⴷⵉⴷ ⴽⵓⵍⵍⵓ ⵙ ⵜⵎⴳⵔⴰ: ⵎⴰⵏ ⵡⴰ ⵉⴳⵏ ⴰⵎⵣⵡⴰⵔⵓ, ⵎⴰⵏ ⵡⴰ ⴷⴰⵔⵙ coma éthylique, ⵎⴰⵏ ⵡⴰ ⵉⵙⴽⴰⵔⵏ ⵍⵄⴰⵍⴰⵇⴰ ⵏ ⵍⵊⵉⵏⵙ ⴷ ⵡⴰⵏⵏⴰ ⵉⵙⵙⵡⵊⴷ ⵜⵎⴳⵔⴰ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "retos",
+      "indice": 0,
+      "original": "---- ⴰⴷ ⴼⵍⵍⴰⴽ ⵉⵙⵙⵓⵔⵔⵉ ⵢⴰⵏ container ⵏ ⵡⴰⵎⴰⵏ",
+      "propuesta": "---- ⴰⴷ ⴼⵍⵍⴰⴽ ⵉⵙⵙⵓⵔⵔⵉ ⵢⴰⵏ ⵍⵇⵔⵛ ⵏ ⵡⴰⵎⴰⵏ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "retos",
+      "indice": 1,
+      "original": "---- ⵉⵙⵜⵉ zone ⵓ ---- ⵉⵙⵜⵉ position. ⵇⵇⵉⵎ 1 round ⴳ zone/position ⴰⴷ ⵙ outfit/decor ⵏⵏⴰ ⵙⵜⴰⵏ players",
+      "propuesta": "---- ⵉⵙⵜⵉ ⴰⵎⵎⴰⵙ ⵓ ---- ⵉⵙⵜⵉ ⵜⴰⵎⵥⵥⴻⵔⵜ. ⵇⵇⵉⵎ ⵢⴰⵜ ⵏⵓⴱⴰ ⴳ ⵓⵎⵎⴰⵙ ⴰⴷ ⵙ ⵜⴰⵎⵥⵥⴻⵔⵜ ⴰⴷ ⴷ ⵉⵙⴻⵍⵙⴰ ⴷ ⵓⵣⵓⵢⵢⵏ ⵏⵏⴰ ⵙⵜⴰⵏ ⵉⵎⵓⵔⴰⵔⵏ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "retos",
+      "indice": 2,
+      "original": "---- ⴰⴷ ⴰⴽ ⵉⵙⵇⵙⴰ ⴳ ear. ⵔⴰⵔ ⵙ voice ⴰⵎⵇⵇⵔⴰⵏ. ⵡⴰⵏⵏⴰ ⵉⵔⴰⵏ ⴰⴷ ⵉⵙⵙⵏ question ⵙⵓ 5; ⵉⵏⵉ ⴰⵙ ⴳ ear",
+      "propuesta": "---- ⴰⴷ ⴰⴽ ⵉⵙⵇⵙⴰ ⴳ ⵓⵎⵥⵥⵓⵖ ⵏⵏⴽ. ⵔⴰⵔ ⵙ ⵚⵚⵓⵜ ⴰⵎⵇⵇⵔⴰⵏ ⵃⵎⴰ ⴰⴷ ⵙⵍⵏ ⴽⵓⵍⵍⵓ. ⵡⴰⵏⵏⴰ ⵉⵔⴰⵏ ⴰⴷ ⵉⵙⵙⵏ ⴰⵙⵇⵙⵉ ⵉⵇⵇⴰⵏ ⴰⴷ ⵉⴽⴽⵙ ⵢⴰⵜ ⵜⵙⴻⵍⵙⵉⵜ; ⵉⵏⵉ ⴰⵙ ⵜ ⴳ ⵓⵎⵥⵥⵓⵖ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "retos",
+      "indice": 3,
+      "original": "---- ⴷ ⴽⵉⵢⵢⵉ ⴼⴽⴰⵜ backs ⵉ ⵢⴰⵏ ⵓ ⴰⵍⵙⴰⵜ phone sex. ⵎⴰ group ⵓⵔ ⵉⵇⴱⵉⵍ, ⵙⵡⴰⵜ 3",
+      "propuesta": "---- ⴷ ⴽⵉⵢⵢⵉ ⵇⵇⵉⵎⴰⵜ ⴷⴻⴼⴼⵉⵔ ⵖ ⴷⴻⴼⴼⵉⵔ ⵓ ⵙⴽⵔⴰⵜ ⴰⵎⵣⵓⵏ ⵜⵙⴽⴰⵔⴰⵎ ⵍⵄⴰⵍⴰⵇⴰ ⵏ ⵍⵊⵉⵏⵙ ⵙ ⵜⵉⵍⵉⵖⵔⵉ. ⵓⴳⵔⴰⵡ ⴰⴷ ⴰⵡⵏ ⵉⴼⴽ ⵏⵏⵓⵟⴰ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "retos",
+      "indice": 4,
+      "original": "----, ---- ⴷ ---- ⴰⴷ ⴰⴽ ⴼⴽⵏ ⵢⴰⵜ slap each. ⴼⴽ ⴰⵙⵏ 1, 2 ⵏⵉⵖ 3 drinks ⵙ ⵎⴰ ⵜⵔⵉⴷ",
+      "propuesta": "----, ---- ⴷ ---- ⴽⵓ ⵢⴰⵏ ⴰⴷ ⴰⴽ ⵉⴼⴽ ⵚⴼⴻⵇ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "retos",
+      "indice": 5,
+      "original": "----, ---- ⴷ ⴽⵉⵢⵢⵉ ⵙⴽⵔⴰⵜ 5 squats ⵙ coordination ⵜⵟⵟⴰⴼⴰⵎ hands. ⴽⵓ ⵜⵉⴽⴽⵍⵜ ⵜⵖⵍⵉⵎ, ⵉⵏⵉⵜ «oh, yes»",
+      "propuesta": "----, ---- ⴷ ⴽⵉⵢⵢⵉ ⵙⴽⵔⴰⵜ 5 squats ⴳ ⵢⴰⵏ ⵡⴰⴽⵓⴷ, ⵜⵟⵟⴰⴼⴰⵎ ⵉⴼⴰⵙⵙⵏ. ⴽⵓ ⵜⵉⴽⴽⵍⵜ ⵜⵖⵍⵉⵎ, ⵉⵏⵉⵜ «oh, ⵢⴰⵀ»"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "retos",
+      "indice": 6,
+      "original": "----, ----, ----, ---- ⴷ ---- ⴰⴷ ⵙⵙⵉⴳⵍⵏ ⴽⵓ ⵢⴰⵏ ⴽⵔⴰ edible. ⵜⵜⵛ ⵏⵉⵖ ⵙⵓ mixture ⵏⵏⴰ ⴷ ⵉⴼⴼⵖⵏ",
+      "propuesta": "----, ----, ----, ---- ⴷ ---- ⴰⴷ ⵢⴰⴼ ⴽⵓ ⵢⴰⵏ ⴽⵔⴰ ⵉⵜⵜⵡⴰⵛⵛⴰⵏ; ⵜⵜⵛ ⵏⵉⵖ ⵙⵓ ⵍⵅⵍⵟ ⵏⵏⴰ ⴷ ⵉⴼⴼⵖⵏ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "retos",
+      "indice": 7,
+      "original": "ⵙⵎⴷ drink ⵏ ----",
+      "propuesta": "ⵙⴽⵔ ⵜⴰⵎⵣⵉⵣⵣⵔⵉⵜ ⵏⵏⴰ ⵔⴰⴷ ⴷ ⵜⵓⵙ ⵉ ----"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "retos",
+      "indice": 8,
+      "original": "ⵙⵜⵉ 5 ⵜⵉⵖⴰⵡⵙⵉⵡⵉⵏ ⵏⵏⴰ ⵉⵍⵍⴰⵏ ⴳ bag/backpack ⵏⵏⴰ ⵙⵜⴰⵏ ⵉⵎⵓⵔⴰⵔ. ⵙⵓ ⵉ ⴽⵓ error",
+      "propuesta": "ⵄⵇⵍ 5 ⵜⵉⵖⴰⵡⵙⵉⵡⵉⵏ ⵏⵏⴰ ⵉⵍⵍⴰⵏ ⴳ sac ⵏⵉⵖ sac à dos ⵏⵏⴰ ⵙⵜⴰⵏ ⵉⵎⵓⵔⴰⵔⵏ. ⵢⴰⵏ ⵚⴼⴻⵇ ⴳ ⴷⴻⴼⴼⵉⵔ ⵏ ⵓⵇⴻⵔⵔⵓ ⴼ ⴽⵓ ⵍⵖⵍⵟⴰ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "retos",
+      "indice": 9,
+      "original": "ⵙⵜⵉ color ⵏ underwear ⵏ ⴽⵓ ⵢⴰⵏ. ⵙⵓ ⵉ ⴽⵓ error; ⵃⵎⴰ ⴰⴷ ⵙⵙⵏⵏ, ⴰⴷ ⴰⴽ ⵜⵜ ⵙⴽⵏⵏ",
+      "propuesta": "ⵄⵇⵍ ⵍⵡⵏ ⵏ ⵉⵙⴻⵍⵙⴰ ⵏ ⴷⴷⴰⵡ ⵏ ⴽⵓ ⴰⵎⵓⵔⴰⵔ. ⵉⵇⵇⴰⵏ ⴰⴷ ⴰⴽ ⵜⵏ ⵙⴽⵏⵏ ⵃⵎⴰ ⴰⴷ ⵜⵥⵔⴷ ⵎⴰ ⵜⵚⴰⵃ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "retos",
+      "indice": 10,
+      "original": "ⵙⵜⵉ shoe size ⵏ ⴽⵓ player. ⵙⵓ ⵉ ⴽⵓ error",
+      "propuesta": "ⵄⵇⵍ ⵍⵇⴻⴷⴷ ⵏ ⵚⴱⴱⴰⵟ ⵏ ⴽⵓ ⴰⵎⵓⵔⴰⵔ. ⵍⵙ ⵚⴱⴱⴰⵟ ⵏ ⵡⴰⵏⵏⴰ ⴳ ⵜⵖⵍⵟⴷ ⵓⴳⴳⴰⵔ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "retos",
+      "indice": 11,
+      "original": "ⵟⵟⴼ breath ⵏⵏⴽ 30 seconds",
+      "propuesta": "ⵃⴱⵙ ⵏⵏⴼⵙ ⵏⵏⴽ 30 ⵜⵓⵙⵏⴰⵏ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "retos",
+      "indice": 12,
+      "original": "ⵙⵙⵓⵊⴷ ⵓ ⵄⴱⴷ ---- ⵙ ⵉⴼⴰⴷⵏ ⴳ round ⴰⴷ ⴽⵓⵍⵍⵓ",
+      "propuesta": "ⵎⴷⴻⵃ ⵓ ⵄⴱⴷ ---- ⴼ ⵔⴽⴻⴱ ⴳ ⵏⵓⴱⴰ ⴰⴷ ⴽⵓⵍⵍⵓ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "retos",
+      "indice": 13,
+      "original": "ⵡⵜ butt ⵏ ⵡⴰⵏⵏⴰ ⵙⵜⴰⵏ group",
+      "propuesta": "ⵡⵜ ⵜⴻⵔⵎⴰ ⵏ ⵡⴰⵏⵏⴰ ⵉⵙⵜⴰ ⵓⴳⵔⴰⵡ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "retos",
+      "indice": 14,
+      "original": "ⵙⵡⵉⵏⴳ breakdance",
+      "propuesta": "ⵔⵇⵇⵙ breakdance"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "retos",
+      "indice": 15,
+      "original": "ⵙⵡⵉⵏⴳ ⵙ ⵜⵎⴰⵎⴽⵜ ⵜⴰⴱⴰⵀⵔⴰⵔⵜ ⴱⴰⵀⵔⴰ ⵏⵏⴰ ⵜⵣⵎⵔⴷ",
+      "propuesta": "ⵔⵇⵇⵙ ⵙ ⵜⵎⴰⵎⴽⵜ ⵜⵎⵓⴹⵃⵉⴽⵜ ⴰⴽⴽⵯ ⵏⵏⴰ ⵜⵣⵎⵔⴷ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "retos",
+      "indice": 16,
+      "original": "ⵙⵡⵉⵏⴳ Macarena",
+      "propuesta": "ⵔⵇⵇⵙ Macarena"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "retos",
+      "indice": 17,
+      "original": "ⵙⵡⵉⵏⴳ tango ⴷ ----. ⵎⴰ ⵉⵔⴰⴳⵉ ⵢⴰⵏ, ⵙⵓ 2",
+      "propuesta": "ⵔⵇⵇⵙ tango ⴷ ----"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "retos",
+      "indice": 18,
+      "original": "ⵙⵡⵉⵏⴳ ⵢⴰⵜ song ⵏⵏⴰ ⵙⵜⴰⵏ group",
+      "propuesta": "ⵔⵇⵇⵙ ⴼ ⵢⴰⵜ ⵜⵉⵣⵍⵉⵜ ⵏⵏⴰ ⵉⵙⵜⴰ ⵓⴳⵔⴰⵡ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "retos",
+      "indice": 19,
+      "original": "ⵙⵓ 2 ⵉⵙⵡⴰⵏ ⴱⵍⴰ hands. ⵎⴰ ⵜⵛⴹⴰⴷ, 4 punishment drinks",
+      "propuesta": "ⵙⵓ ⵙⵉⵏ ⵉⵊⵖⴰⵎⵏ ⵏ ⵡⴰⵎⴰⵏ ⵙⴳ ⵍⴽⴰⵙⵙ ⴱⵍⴰ ⵉⴼⴰⵙⵙⵏ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "retos",
+      "indice": 20,
+      "original": "ⵙⵓ shot ⵙⴳ navel ⵏ ---- ⵏⵉⵖ ⵙⵓ 3",
+      "propuesta": "ⵜⵜⵛ ⴽⵔⴰ ⵙⴳ ⵙⴻⵔⵔⴻⵜ ⵏ ⵓⵄⴱⴱⵓⴹ ⵏ ----"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "retos",
+      "indice": 21,
+      "original": "ⵙⵓ shot ⵏ vinegar",
+      "propuesta": "ⵙⵓ ⵢⴰⵏ ⵍⴽⴰⵙⵙ ⴰⵎⵣⵣⵢⴰⵏ ⵏ ⵍⵅⴻⵍ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "retos",
+      "indice": 22,
+      "original": "ⵙⵓ ⵢⴰⵏ ⵓⵙⵡⵉ ⴱⵍⴰ hands",
+      "propuesta": "ⵙⵓ ⵢⴰⵏ ⵓⵊⵖⴰⵎ ⵏ ⵡⴰⵎⴰⵏ ⵙⴳ ⵍⵇⵔⵛ ⴱⵍⴰ ⵉⴼⴰⵙⵙⵏ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "retos",
+      "indice": 23,
+      "original": "ⵙⵙⵓ ⵢⴰⵏ ⵙⴳ group 5 seconds",
+      "propuesta": "ⵙⵙⵓⴷⵎ ⵢⴰⵏ ⵙⴳ ⵓⴳⵔⴰⵡ 5 ⵜⵓⵙⵏⴰⵏ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "retos",
+      "indice": 24,
+      "original": "ⵙⵙⵓ ⵡⴰⵏⵏⴰ ⵙⵜⴰⵏ group",
+      "propuesta": "ⵙⵙⵓⴷⵎ ⵡⴰⵏⵏⴰ ⵉⵙⵜⴰ ⵓⴳⵔⴰⵡ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "retos",
+      "indice": 25,
+      "original": "ⵙⵙⵓ ⵢⴰⵏ player ⵏ same gender",
+      "propuesta": "ⵙⵙⵓⴷⵎ ⵢⴰⵏ ⴰⵎⵓⵔⴰⵔ ⵏ ⵏⴰⴼⵙ ⵍⵊⵉⵏⵙ ⵏⵏⴽ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "retos",
+      "indice": 26,
+      "original": "ⵙⵙⵓ back ⵏ ---- ⵓ ⵙⵉⵣⵍ ⴽⵔⴰ ⵙ ⵉⵎⵉ. ⵎⴰ ⵓⵔ ⵜⵜ ⵜⵙⴽⵉⵔⴷ ⵏⵉⵖ ⵓⵔ ⵜⵜ ⵉⵙⵙⵏ, ⵙⵓ 3",
+      "propuesta": "ⵙⵙⵓⴷⵎ ⴷⴻⴼⴼⵉⵔ ⵏ ---- ⵓ ⵔⵙⵎ ⴽⵔⴰ ⵏⵏⴰ ⵜⵔⵉⴷ ⴰⵔ ⴰⴷ ⵉⵙⵙⵏ ⵎⴰ ⵉⴳ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "retos",
+      "indice": 27,
+      "original": "ⵢⴰⵍ ⴰⵎⵓⵔⴰⵔ ⴰⴷ ⵉⵙⵜⵉ ⵢⴰⵏ ingredient ⵏⵏⴰ ⵔⴰⴷ ⵉⵍⵉ ⴳ ⵜⵉⵙⵙⵉ ⵏⵏⴽ ⵜⴰⴷ ⵉⴷⴷⴰⵏ",
+      "propuesta": "ⴽⵓ ⴰⵎⵓⵔⴰⵔ ⴰⴷ ⵉⵙⵜⵉ ⵢⴰⵜ ⵜⵖⴰⵡⵙⴰ ⵏⵏⴰ ⵔⴰⴷ ⵜⴽⵛⵎ ⴳ ⵎⴰⵢ ⵔⴰⴷ ⵜⵜⵛⴷ ⵏⵉⵖ ⵜⵙⵓⴷ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "retos",
+      "indice": 28,
+      "original": "ⴽⵓ player ⴰⴷ ⵉⵙⵜⵉ ⵢⴰⵜ ⵜⴳⵓⵔⵉ. ⴰⵣⵏ ⵉ ⵢⴰⵏ message ⵉⵍⵍⴰⵏ ⴳⵉⵙ ⵜⵉⴳⵓⵔⵉⵡⵉⵏ ⴽⵓⵍⵍⵓ",
+      "propuesta": "ⴽⵓ ⴰⵎⵓⵔⴰⵔ ⴰⴷ ⵉⵙⵜⵉ ⵢⴰⵜ ⵜⴳⵓⵔⵉ. ⴰⵣⵏ ⵉ ⵢⴰⵏ ⵜⴰⴱⵔⴰⵜ ⵉⵍⵍⴰⵏ ⴳⵉⵙ ⵜⵉⴳⵓⵔⵉⵡⵉⵏ ⴽⵓⵍⵍⵓ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "retos",
+      "indice": 29,
+      "original": "ⴽⵓ player ⴰⴷ ⴽ ⵉⵖⵥ ⴳ body part ⵏⵏⴰ ⵉⵙⵜⴰ; ⵡⴰⵏⵏⴰ ⵉⵔⴰⴳⵉⵏ ⵙⵓ 3. ⵓⵔ ⵉⵍⵍⵉ harassment",
+      "propuesta": "ⵉⵎⵓⵔⴰⵔⵏ ⵢⴰⴹⵏⵉⵏ ⴰⴷ ⴽ ⵉⵖⵥ ⴽⵓ ⵢⴰⵏ ⴳ ⵓⵎⵎⴰⵙ ⵏ ⵜⴼⴻⴽⴽⴰ ⵏⵏⴰ ⵉⵙⵜⴰ. ⵓⵔ ⵜⵣⴻⵢⵢⴷⴰⵎ ⵛⴰ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "retos",
+      "indice": 30,
+      "original": "ⴽⵓ player ⴰⴷ ⴽ ⵉⵡⵜ ⵙ slap ⴳ body part ⵏⵏⴰ ⵉⵙⵜⴰ, ⵏⵉⵖ ⵙⵓ 1 ⵉ ⴽⵓ player",
+      "propuesta": "ⴽⵓ ⴰⵎⵓⵔⴰⵔ ⵢⴰⴹⵏⵉⵏ ⴰⴷ ⴰⴽ ⵉⴼⴽ ⵚⴼⴻⵇ ⴳ ⵓⵎⵎⴰⵙ ⵏ ⵜⴼⴻⴽⴽⴰ ⵏⵏⴰ ⵉⵙⵜⴰ, ⵏⵉⵖ ⴽⵉⵢⵢⵉ ⵙⴽⵔ ⵢⴰⵏ squat ⴼ ⴽⵓ ⵢⴰⵏ ⵙⴳ ⵉⵎⵓⵔⴰⵔⵏ ⵢⴰⴹⵏⵉⵏ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "retos",
+      "indice": 31,
+      "original": "ⴽⵓ player ⴰⴷ ⴽ ⵉⵍⵎⴹ ⴳ body part ⵏⵏⴰ ⵉⵙⵜⴰ; ⵡⴰⵏⵏⴰ ⵉⵔⴰⴳⵉⵏ ⵙⵓ 3",
+      "propuesta": "ⵉⵎⵓⵔⴰⵔⵏ ⵢⴰⴹⵏⵉⵏ ⴰⴷ ⴽ ⵉⵍⵎⴹ ⴽⵓ ⵢⴰⵏ ⴳ ⵓⵎⵎⴰⵙ ⵏ ⵜⴼⴻⴽⴽⴰ ⵏⵏⴰ ⵉⵙⵜⴰ. ⵓⵔ ⵜⵣⴻⵢⵢⴷⴰⵎ ⵛⴰ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "retos",
+      "indice": 32,
+      "original": "ⴱⴷⴷⵍ photo WhatsApp ⵏⵏⴽ ⴳ ⵉⴹ ⴰⴷ ⴽⵓⵍⵍⵓ ⵙ ⵢⴰⵜ ⵏⵏⴰ ⵙⵜⴰⵏ players",
+      "propuesta": "ⴱⴷⴷⵍ ⵜⴰⵡⵍⴰⴼⵜ ⵏ profil WhatsApp ⵏⵏⴽ ⴳ ⵉⴹ ⴰⴷ ⴽⵓⵍⵍⵓ ⵙ ⵢⴰⵜ ⵏⵏⴰ ⵙⵜⴰⵏ ⵉⵎⵓⵔⴰⵔⵏ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "retos",
+      "indice": 33,
+      "original": "ⵣⵣⵍ chorus ⵏ ⵢⴰⵜ song. ⵎⴰ ⵓⵔ ⵜⵜ ⵙⵙⵏⵏ players, ⵙⵓ 3",
+      "propuesta": "ⵖⴻⵏⵏⵊ refrain ⵏ ⵢⴰⵜ ⵜⵉⵣⵍⵉⵜ. ⵎⴰ ⵓⵔ ⵜⵜ ⵙⵙⵉⵏⵏ ⵉⵎⵓⵔⴰⵔⵏ ⵢⴰⴹⵏⵉⵏ, ⴱⴷⴷ ⵙⵏⴰⵜ ⵏⵓⴱⴰⵜ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "retos",
+      "indice": 34,
+      "original": "ⵣⵣⵍ opera",
+      "propuesta": "ⵖⴻⵏⵏⵊ opéra"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "retos",
+      "indice": 35,
+      "original": "ⵣⵣⵍ children song ⵙ voice ⴰⵎⵇⵇⵔⴰⵏ",
+      "propuesta": "ⵖⴻⵏⵏⵊ ⵢⴰⵜ ⵜⵉⵣⵍⵉⵜ ⵏ ⵉⵡⵛⵉⵔⴰⵏ ⵙ ⵚⵚⵓⵜ ⴰⵎⵇⵇⵔⴰⵏ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "retos",
+      "indice": 36,
+      "original": "ⵔⴳⵍ eyes ⵏⵏⴽ ⵓ ⴰⵊⵊ ⴰⴷ ⴽ ⵙⵙⵓⵏ. ⵙⵜⵉ ⵎⴰⵏ ⵡⴰ ⵏⵉⵖ ⵙⵓ 3",
+      "propuesta": "ⵔⴳⵍ ⴰⵍⵍⵏ ⵏⵏⴽ ⵓ ⴰⵊⵊ ⵢⴰⵏ ⴰⴷ ⴽ ⵉⵙⵙⵓⴷⵎ. ⵄⵇⵍ ⵎⴰⵏ ⵡⴰ ⵉⴳⴰⵏ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "retos",
+      "indice": 37,
+      "original": "ⴽⵎⵏⵜ «Uff qué HOT» ⴳ first photo ⵏⵏⴰ ⴰⴽ ⴷ ⵉⴼⴼⵖⵏ ⴳ Instagram",
+      "propuesta": "ⴰⵔⵓ commentaire «Uff, HOT!» ⴼ ⵜⵡⵍⴰⴼⵜ ⵜⴰⵎⵣⵡⴰⵔⵓⵜ ⵏⵏⴰ ⴰⴽ ⴷ ⵉⴼⴼⵖⵏ ⴳ Instagram"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "retos",
+      "indice": 38,
+      "original": "JOKER: challenge ⵡⴰⵏⵏⴰ ⵜⵔⵉⴷ ⴳ group ⵙ ⵎⴰ ⵜⵔⵉⴷ",
+      "propuesta": "Joker! ⵔⵣ ⵢⴰⵏ ⴰⵎⵓⵔⴰⵔ ⵏⵏⴰ ⵜⵔⵉⴷ ⴰⴷ ⵉⵙⴽⵔ ⵜⴰⵎⵣⵉⵣⵣⵔⵉⵜ ⵏⵏⴰ ⵜⵔⵉⴷ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "retos",
+      "indice": 39,
+      "original": "ⵙⵙⵏ ⵎⵏⵛⴽ ⵏ ice cubes ⵉⵣⵎⵔⵏ ⴰⴷ ⴽⵛⵎⵏ ⴳ mouth ⵏⵏⴽ",
+      "propuesta": "ⵥⵔ ⵎⵏⵛⴽ ⵏ glaçons ⵉⵣⵎⵔⵏ ⴰⴷ ⴽⵛⵎⵏ ⴳ ⵉⵎⵉ ⵏⵏⴽ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "retos",
+      "indice": 40,
+      "original": "ⵙ ⴰⵍⵍⵏ closed, touch butt ⵏ ⵢⴰⵏ ⴰⵎⵓⵔⴰⵔ ⵏⵏⴰ ⵙⵜⴰⵏ ⵡⵉⵢⵢⴰⴹ ⵓ ⵙⵜⵉ ⵎⴰⵏ ⵡⴰ",
+      "propuesta": "ⵙ ⴰⵍⵍⵏ ⵔⵇⵇⵍⵏⵉⵏ, ⵎⵙⵙ ⵜⴻⵔⵎⴰ ⵏ ⵢⴰⵏ ⴰⵎⵓⵔⴰⵔ ⵏⵏⴰ ⵙⵜⴰⵏ ⵡⵉⵢⵢⴰⴹ ⵓ ⵄⵇⵍ ⵎⴰⵏ ⵡⴰ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "retos",
+      "indice": 41,
+      "original": "ⵔⴰⵔ ⵉ ⵢⴰⵜ story random ⵙ ⵎⴰ ⵉⵏⵏⴰ group",
+      "propuesta": "ⵔⴰⵔ ⵉ ⵢⴰⵜ story ⵙ ⴰⵢⴻⵏ ⵉⵏⵏⴰ ⵓⴳⵔⴰⵡ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "retos",
+      "indice": 42,
+      "original": "ⵎⴰ ⵜⵔⴰ ⵢⴰⵜ girl ⴰⴷ ⵜⴷⴷⵓ ⵙ toilet, ⴰⵡⵉ ⵜⵜ ⴼ back ⵏⵏⴽ ⴷ return",
+      "propuesta": "ⴽⵓ ⵜⵉⴽⴽⵍⵜ ⵜⵔⴰ ⵢⴰⵜ ⵜⴼⵔⵓⵅⵜ ⴰⴷ ⵜⴷⴷⵓ ⵙ toilette, ⴰⵡⵉ ⵜⵜ ⴼ ⴷⴻⴼⴼⵉⵔ ⵏⵏⴽ ⵜⵔⵓⵃ ⵓ ⵜⵓⵖⴰⵍ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "retos",
+      "indice": 43,
+      "original": "ⵙⵎⵓⵜⵜⵉ 3-3 ⴰⵔ 66. ⵎⴰ ⵜⵛⴹⴰⴷ, ⵙⵓ",
+      "propuesta": "ⵃⵙⴱ ⵙ ⴽⵔⴰⴹ ⴰⵔ 99"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "retos",
+      "indice": 44,
+      "original": "ⴰⵡⵙ joke ⵉⵅⵛⵏ ⴱⴰⵀⵔⴰ ⵏⵏⴰ ⵜⵙⵙⵏⴷ",
+      "propuesta": "ⵉⵏⵉ ⵏⵓⴽⵜⴰ ⵏⵏⴰ ⵜⵙⵙⵏⴷ ⵉⵟⴹⴻⵔⵏ ⵎⴷⴷⵏ ⵓⴳⴳⴰⵔ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "retos",
+      "indice": 45,
+      "original": "ⴰⵡⵙ sexual experience ⵜⵉⵅⵛⵏ ⴱⴰⵀⵔⴰ ⵏⵏⴽ",
+      "propuesta": "ⵃⴽⵓ ⵜⴰⵊⵔⵉⴱⵜ ⵏ ⵍⵊⵉⵏⵙ ⵏⵏⴽ ⵉⵅⵛⵏⵏ ⴰⴽⴽⵯ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "retos",
+      "indice": 46,
+      "original": "ⴰⵡⵙ secret ⵏ ⵢⴰⵏ player, ⵏⵉⵖ ⵙⵓ 3",
+      "propuesta": "ⵉⵏⵉ ⵢⴰⵏ ⵙⵙⴻⵔ ⵉ ⵓⵎⵓⵔⴰⵔ ⴳ ⵓⴼⵓⵙ ⵏⵏⴽ; ⵎⴰ ⵉⴳ ⵙⵙⴻⵔ ⵏ ⵓⵎⵓⵔⴰⵔ ⴳ ⵓⵣⵍⵎⴰⴹ ⵏⵏⴽ, ⵉⴼⵓⵍⴽⵉ ⵓⴳⴳⴰⵔ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "retos",
+      "indice": 47,
+      "original": "ⴰⵡⵙ anecdote ⴼ ⵉⵎⴰⵏ ⵏⵏⴽ. Players ⴰⴷ ⵙⵜⵉⵏ truth/lie. ⵎⴰ majority ⵉⵙⵙⵏ, ⵙⵓ 2; ⵎⴰ ⵓⵔ, ⵡⵉⴷ ⵉⵛⴹⴰⵏ ⴰⴷ ⵙⵡⵏ",
+      "propuesta": "ⵃⴽⵓ ⵢⴰⵜ ⵍⵇⵉⵚⵚⴰ ⴼ ⵉⵎⴰⵏ ⵏⵏⴽ. ⵉⵎⵓⵔⴰⵔⵏ ⴰⴷ ⵉⵏⵉⵏ ⵎⴰ ⴷ ⵜⵉⴷⵜ ⵏⵉⵖ ⵍⴽⴷⴱ. ⵎⴰ ⵉⵙⵙⵙⵏ ⵓⴳⴳⴰⵔ ⵏ ⵓⴳⵏⵙ, ⵉⵣⵎⵔ ⴰⴷ ⴰⴽ ⵉⵙⵇⵙⴰ ⴰⵙⵇⵙⵉ. ⵎⴰ ⵍⴰ, ⵜⵣⵎⵔⴷ ⵓⵔ ⵜⵔⴰⵔⴷ ⵉ ⵢⴰⵏ ⴰⵙⵇⵙⵉ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "retos",
+      "indice": 48,
+      "original": "ⴰⵡⵙ ⵢⴰⵏ wet dream ⵏⵏⴽ",
+      "propuesta": "ⵃⴽⵓ ⵢⴰⵜ ⵜⴰⵔⴳⵉⵜ ⵏ ⵍⵊⵉⵏⵙ ⵏⵏⴽ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "retos",
+      "indice": 49,
+      "original": "ⴷⵡⵍ #### ⵜⵉⴽⴽⴰⵍ ⴼ ⵉⵎⴰⵏ ⵏⵏⴽ ⵓ ⴹⴰⵕⵜ ⵣⵣⵍ #### metres",
+      "propuesta": "ⴷⵡⵔ #### ⵜⵉⴽⴽⴰⵍ ⴼ ⵉⵎⴰⵏ ⵏⵏⴽ ⵓ ⴹⴰⵕⵜ ⴰⵣⵣⵍ #### ⵎⵉⵜⵔⴰⵜ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "retos",
+      "indice": 50,
+      "original": "ⴼⴽ masterclass ⵉ friends ⴼ ⵎⴰⵎⵎⴽ ⴰⴷ ⴰⴼⵏ clitoris",
+      "propuesta": "ⴼⴽ ⴷⴰⵔⵙ ⵉⵎⴷⴷⴰⴽⴽⵯⵍ ⵏⵏⴽ ⴼ ⵎⴰⵎⵎⴽ ⴰⴷ ⴰⴼⵏ clitoris"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "retos",
+      "indice": 51,
+      "original": "ⵉⵏⵉ time ⴽⵓ 5 minutes. ⵎⴰ ⵜⵜⵓⴷ, ⵙⵓ 3",
+      "propuesta": "ⵉⵏⵉ ⵍⵡⴰⵇⵜ ⴽⵓ 5 ⴷⵇⴰⵢⵇ. ⵎⴰ ⵜⵜⵓⴷ, ⵣⵎⵔⵔⵏ ⵉⵎⵓⵔⴰⵔⵏ ⴰⴷ ⴽ ⵙⵙⴱⴱⵏ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "retos",
+      "indice": 52,
+      "original": "ⵟⵟⴼ hand ⵏ player ⴳ right ⴰⵔ ⴷ ⴰⴽ ⵉⴷⴷⵓ turn, ⵏⵉⵖ ⵙⵓ 4",
+      "propuesta": "ⵟⵟⴼ ⴰⴼⵓⵙ ⵏ ⵓⵎⵓⵔⴰⵔ ⴳ ⵓⴼⵓⵙ ⵏⵏⴽ ⴰⵔ ⴷ ⴰⴽ ⵜⵓⵙ ⵏⵓⴱⴰ ⵃⵎⴰ ⵓⵔ ⵉⴹⵉⵄ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "retos",
+      "indice": 53,
+      "original": "ⴷⵡⵍ ⴼ table ⵙ ⵢⴰⵏ ⵓⴹⴰⵕ. ⵎⴰ ⵜⵛⴹⴰⴷ, ⵙⵓ 3",
+      "propuesta": "ⵏⵇⵣ ⴼ ⵢⴰⵏ ⵓⴹⴰⵕ ⵃⴷⴰ ⵍⵎⵉⴷⴰ ⴽⵓⵍⵍⵓ. ⵎⴰ ⵜⵅⵙⵔⴷ, ⵇⵇⵉⵎ ⴰⴽⴽⴰ ⴰⵔ ⵉⵙⵎⴷ ⵓⵔⴰⵔ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "retos",
+      "indice": 54,
+      "original": "ⴼⴽ hug ⵉ ⴽⵓ player",
+      "propuesta": "ⵃⴹⵏ ⴽⵓ ⴰⵎⵓⵔⴰⵔ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "retos",
+      "indice": 55,
+      "original": "ⴼⴽ massage 15 seconds ⵉ first player ⵏⵏⴰ ⵉⴽⴽⵙ shirt. ⵎⴰ ⵓⵔ ⵜⵜ ⵉⴽⴽⵙ ⵢⴰⵏ, ⴽⵉⵢⵢⵉ ⴽⴽⵙ ⵜⵜ",
+      "propuesta": "ⵙⴽⵔ massage 15 ⵜⵓⵙⵏⴰⵏ ⵉ ⵓⵎⵓⵔⴰⵔ ⴰⵎⵣⵡⴰⵔⵓ ⵏⵏⴰ ⵉⴽⴽⵙ ⵜⴰⵇⵎⵉⵊⵜ ⵏⵏⵙ. ⵎⴰ ⵓⵔ ⵜⵜ ⵉⴽⴽⵙ ⵢⴰⵏ, ⴽⴽⵙ ⵜⵉⵏ ⵏⴽ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "retos",
+      "indice": 56,
+      "original": "ⴼⴽ peck ⵉ ⴽⵓ ⵡⵉⴷ ⵏ same gender",
+      "propuesta": "ⵙⵙⵓⴷⵎ ⵙ ⵣⵔⴱ ⴽⵓ ⵡⵉⴷ ⵏ ⵏⴰⴼⵙ ⵍⵊⵉⵏⵙ ⵏⵏⴽ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "retos",
+      "indice": 57,
+      "original": "ⴼⴽ peck ⵉ ⴽⵓ ⵡⵉⴷ ⵏ opposite gender",
+      "propuesta": "ⵙⵙⵓⴷⵎ ⵙ ⵣⵔⴱ ⴽⵓ ⵡⵉⴷ ⵏ ⵍⵊⵉⵏⵙ ⵢⴰⴹⵏⵉⵏ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "retos",
+      "indice": 58,
+      "original": "ⴷⵡⵍ ⴼ ⵉⵎⴰⵏ ⵏⵏⴽ 10 seconds",
+      "propuesta": "ⴷⵡⵔ ⴼ ⵉⵎⴰⵏ ⵏⵏⴽ 10 ⵜⵓⵙⵏⴰⵏ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "retos",
+      "indice": 59,
+      "original": "ⴼⴽ 5 likes ⵉ first non-famous person ⵏⵏⴰ ⴰⴽ ⴷ ⵉⴼⴼⵖⵏ ⴳ Instagram",
+      "propuesta": "ⴼⴽ 5 likes ⵉ ⵓⵎⴷⴰⵏ ⴰⵎⵣⵡⴰⵔⵓ ⵓⵔ ⵉⵜⵜⵡⴰⵙⵏⵏ ⵉ ⵜⵥⵔⵉⴷ ⴳ Instagram"
     }
   ],
   "siguiente": [
     "ios",
     "retos",
-    0
+    60
   ]
 }
 <!-- AUDIT-END -->
