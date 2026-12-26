@@ -262,6 +262,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           133
         ]
+      ],
+      "preferencias": [
+        [
+          0,
+          59
+        ]
       ]
     },
     "non_ios": {}
@@ -777,12 +783,103 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 133,
       "original": "Kim ex’iga qaytishi ehtimoli ko‘proq?",
       "propuesta": "Kim sobiq sevgilisiga qaytishi ehtimoli ko‘proq?"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "preferencias",
+      "indice": 2,
+      "original": "Tukli kindikdan shot ichishmi yoki tishi yo‘q odam bilan til qo‘shib o‘pishishmi?",
+      "propuesta": "Tukli kindikdan bir qadah ichimlik ichishmi yoki tishi yo‘q odam bilan til qo‘shib o‘pishishmi?"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "preferencias",
+      "indice": 11,
+      "original": "Ex’ingning eski suratiga tasodifan layk bosishmi yoki ishdagi Telegram guruhiga yalang‘och suratingni xato yuborishmi?",
+      "propuesta": "Sobiq sevgilingning eski suratiga tasodifan layk bosishmi yoki ishdagi Telegram guruhiga yalang‘och suratingni adashib yuborishmi?"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "preferencias",
+      "indice": 12,
+      "original": "Uysiz odamning tukini tishing bilan olishmi yoki kokain ichgan gorilla seni bor kuchi bilan masturbatsiya qilishimi?",
+      "propuesta": "Uysiz odamning tukini tishing bilan olishmi yoki kokain ta’siridagi gorilla seni bor kuchi bilan masturbatsiya qilishimi?"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "preferencias",
+      "indice": 20,
+      "original": "500 million so‘m yutishmi yoki eng yaqin do‘sting 10 milliard so‘m yutishimi?",
+      "propuesta": "300 million so‘m yutishmi yoki eng yaqin do‘sting 6 milliard so‘m yutishimi?"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "preferencias",
+      "indice": 40,
+      "original": "Yashash uchun batareya kerak: 4 soatlik zaryadmi yoki cheksiz zaryad, lekin umr 50 yilmi?",
+      "propuesta": "Yashash uchun batareya kerak: 4 soatga yetadigan zaryadmi yoki cheksiz zaryad, lekin umr 50 yilmi?"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "preferencias",
+      "indice": 52,
+      "original": "Giyohvand moddalar sochilgan joyda shprits bosib olishmi yoki bir hafta tashlandiq uyda notanishlar bilan yashashmi?",
+      "propuesta": "Bir uyum krek orasida shprits bosib olishmi yoki bir hafta egallab olingan tashlandiq uyda yashashmi?"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "preferencias",
+      "indice": 53,
+      "original": "O'n daqiqada sakkiz soat uxlashni yaxshi ko'rasizmi, lekin \"Men tushdi mashinasiman!\" keyingi o'ttiz daqiqa davomida to'xtovsiz, yoki hech qachon uxlash kerak emas, lekin har kuni ikki soat davomida maneken kabi harakatsiz yotish kerakmi?",
+      "propuesta": "8 soatlik uyquni 10 daqiqada olish, lekin uyg‘ongach 30 daqiqa «Men toster bo‘ldim!» deb baqirishmi yoki umuman uxlashga hojat bo‘lmasligi, lekin har kuni 2 soat manekendek qimirlamay turishmi?"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "preferencias",
+      "indice": 54,
+      "original": "Siz xohlagan vaqtda ko'rinmas bo'lib qola olasizmi, lekin kiyimingiz hali ham ko'rinib turadimi yoki devorlardan o'ta olasizmi, lekin buni qilganingizda signal beradimi?",
+      "propuesta": "Xohlagan payting ko‘rinmas bo‘lib qolish, lekin kiyimlaring ko‘rinib turishimi yoki devorlardan o‘tish, lekin har safar signal chalinishimi?"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "preferencias",
+      "indice": 55,
+      "original": "Kuniga bir marta vaqtni besh daqiqa orqaga qaytarish mumkinmi, lekin keyingi 24 soat davomida tovuq sizni ta'qib qiladimi yoki kuniga besh daqiqa vaqtni to'xtata oladimi, lekin sochlari butunlay yalang'och qoladimi?",
+      "propuesta": "Kuniga bir marta vaqtni 5 daqiqa orqaga qaytarib, keyingi 24 soat tovuq seni quvib yurishimi yoki kuniga 5 daqiqa vaqtni to‘xtatish, lekin shunda tanangdagi butun tuk va soching to‘kilib ketishimi?"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "preferencias",
+      "indice": 56,
+      "original": "Uchish imkoniyatiga ega bo'lish, lekin faqat odamning yurish tezligida yoki teleportatsiya qila olish, lekin har doim tovuq kabi kiyingan holda ko'rinadi?",
+      "propuesta": "Ucha olish, lekin piyoda odam tezligidami yoki istagan yerga teleportatsiya qilish, lekin har safar tovuq kiyimida paydo bo‘lishmi?"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "preferencias",
+      "indice": 57,
+      "original": "Har safar xonaga kirganingizda tsirk musiqasi yangraydimi yoki har safar chiqayotganingizda hamma yengillik bilan qarsak chaladimi?",
+      "propuesta": "Har safar xonaga kirganingda sirk musiqasi yangrashimi yoki har safar chiqqaningda hamma yengil tortib qarsak chalishimi?"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "preferencias",
+      "indice": 58,
+      "original": "Har gal aksirganingizda shimingiz yiqilib tushadimi yoki esnaganingizda echkidek qichqirasizmi?",
+      "propuesta": "Har aksirganingda shiming tushib ketishimi yoki har esnaganingda echkidek baqirishmi?"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "preferencias",
+      "indice": 59,
+      "original": "O‘zbekiston terma jamoasi har gol urganda yoningdagi odam seni qattiq urishimi yoki Iniesta Niderlandiyada tug‘ilib, 2010-yilgi Jahon chempionatini Niderlandiya yutgan dunyoda yashashmi?",
+      "propuesta": "O‘zbekiston terma jamoasi har gol urganda yoningdagi odam seni qattiq urishimi yoki Messi Fransiyada tug‘ilib, 2022-yilgi jahon chempionatini Fransiya yutgan dunyoda yashashmi?"
     }
   ],
   "siguiente": [
     "ios",
     "preferencias",
-    0
+    60
   ]
 }
 <!-- AUDIT-END -->
