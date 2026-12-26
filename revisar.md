@@ -346,7 +346,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          189
+          283
         ]
       ]
     }
@@ -4488,12 +4488,75 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 186,
       "original": "rap ứng tác trong 10 giây.",
       "propuesta": "Rap ứng tác trong 10 giây."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "retos",
+      "indice": 227,
+      "original": "Nhảy cọ sát với người bên phải hoặc uống 3 ngụm.",
+      "propuesta": "Nhảy cọ xát với người bên phải hoặc uống 3 ngụm."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "retos",
+      "indice": 231,
+      "original": "Bò bằng bốn chi và uống nước từ tay người chơi khác hoặc uống 5 ngụm.",
+      "propuesta": "Chống cả hai tay và hai chân xuống sàn rồi uống nước từ tay người chơi khác hoặc uống 5 ngụm."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "retos",
+      "indice": 232,
+      "original": "Bò bằng bốn chi và sủa như cún con.",
+      "propuesta": "Chống cả hai tay và hai chân xuống sàn, sủa như cún con."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "retos",
+      "indice": 244,
+      "original": "Nhận một cái vỗ/tát từ người chơi khác hoặc uống 3 ngụm.",
+      "propuesta": "Để người chơi khác tát bạn một cái hoặc uống 3 ngụm."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "retos",
+      "indice": 251,
+      "original": "Chọn ngẫu nhiên một Instagram tin rồi đăng tin của bạn bắt chước giống nhất có thể. Họ có nhận ra không?",
+      "propuesta": "Chọn ngẫu nhiên một story trên Instagram rồi đăng story bắt chước giống nhất có thể. Họ có nhận ra không?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "retos",
+      "indice": 257,
+      "original": "Có chuyện thì uống: uống cạn ly một hơi.",
+      "propuesta": "Rất tiếc mà chẳng tiếc chút nào: uống cạn ly một hơi."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "retos",
+      "indice": 266,
+      "original": "Hum một bài bất kỳ chỉ bằng âm “ca” để người bên phải đoán. Đoán đúng bạn phát 3 ngụm; sai bạn uống 3.",
+      "propuesta": "Ngân nga một bài bất kỳ chỉ bằng âm “ca” để người bên phải đoán. Đoán đúng bạn phát 3 ngụm; sai bạn uống 3."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "retos",
+      "indice": 275,
+      "original": "Uống 1 ngụm, giữ trong miệng rồi hát. Nếu không ai đoán ra, nhổ lại vào ly. Lần sau cố hơn nhé.",
+      "propuesta": "Uống 1 ngụm, giữ trong miệng rồi hát. Nếu không ai đoán ra, nhổ lại vào ly để lát nữa uống."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "retos",
+      "indice": 277,
+      "original": "Bạn và ---- trình diễn trên sàn. Ai làm tệ hơn phải làm thử thách do cả nhóm chọn.",
+      "propuesta": "Bạn và ---- trình diễn catwalk. Ai làm tệ hơn phải làm thử thách do cả nhóm chọn."
     }
   ],
   "siguiente": [
     "non_ios",
-    "retos",
-    190
+    "equipos",
+    0
   ]
 }
 <!-- AUDIT-END -->
