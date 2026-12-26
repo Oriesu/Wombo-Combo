@@ -274,6 +274,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           177
         ]
+      ],
+      "retos": [
+        [
+          0,
+          59
+        ]
       ]
     },
     "non_ios": {}
@@ -1251,12 +1257,75 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 172,
       "original": "750 million so‘m uchun ---- ning yuzini tatuirovka qildirarmiding?",
       "propuesta": "300 million so‘m uchun ---- ning yuzini tatuirovka qildirarmiding?"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 5,
+      "original": "----, ---- va sen qo‘l ushlashib, bir vaqtda 5 ta squat qilasiz. Har pastga tushganda «oh, ha» deng",
+      "propuesta": "----, ---- va sen qo‘l ushlashib, bir vaqtda 5 marta o‘tirib-turinglar. Har pastga tushganda «oh, ha» deng"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 14,
+      "original": "Breakdance qil",
+      "propuesta": "Breykdans tush"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 30,
+      "original": "Har bir boshqa o‘yinchi tanangning o‘zi tanlagan joyiga bir marta shapaloq ursin yoki har bir o‘yinchi uchun bir martadan o‘tirib-tursin",
+      "propuesta": "Boshqa har bir o‘yinchi tanangning o‘zi tanlagan joyiga bir marta shapaloq ursin yoki sen har biri uchun bir martadan o‘tirib-tur."
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 37,
+      "original": "Instagramni ochganda chiqqan birinchi suratga «Uff, juda HOT» deb komment yoz",
+      "propuesta": "Instagramni ochganda chiqqan birinchi suratga «Uff, juda seksisan» deb komment yoz"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 42,
+      "original": "Bir qiz hojatxonaga bormoqchi bo‘lsa, uni borib-kelguncha yelkangda ko‘tarib bor",
+      "propuesta": "Bir qiz hojatxonaga bormoqchi bo‘lsa, uni orqangga mindirib olib bor va qaytarib kel"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 48,
+      "original": "Erotik tushlaringdan bittasini gapirib ber",
+      "propuesta": "Shahvoniy tushlaringdan bittasini gapirib ber"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 50,
+      "original": "Do‘stlaringga klitorni qanday topish haqida «master-klass» o‘t",
+      "propuesta": "Do‘stlaringga klitorni qanday topish haqida master-klass o‘t"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 56,
+      "original": "O‘z jinsingdagi hamma odamga yengil o‘pich ber",
+      "propuesta": "O‘z jinsingdagi hamma odamni bir martadan labidan yengil o‘p"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 57,
+      "original": "Boshqa jinsdagi hamma odamga yengil o‘pich ber",
+      "propuesta": "Boshqa jinsdagi hamma odamni bir martadan labidan yengil o‘p"
     }
   ],
   "siguiente": [
     "ios",
     "retos",
-    0
+    60
   ]
 }
 <!-- AUDIT-END -->
