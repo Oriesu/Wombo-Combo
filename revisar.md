@@ -306,7 +306,14 @@ No quedan dudas específicas documentadas que requieran una entrada independient
         ]
       ]
     },
-    "non_ios": {}
+    "non_ios": {
+      "rules": [
+        [
+          0,
+          32
+        ]
+      ]
+    }
   },
   "cambios": [
     {
@@ -2870,11 +2877,39 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 291,
       "original": "Trò chơi bàn cờ",
       "propuesta": "Board game"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "rules",
+      "indice": 1,
+      "original": "Giờ bạn là thánh thả thính của nhóm. Muốn nháy mắt với ai lúc nào cũng được, người đó phải đáp lại bằng một câu thả thính. Không đáp thì uống 1 ngụm.",
+      "propuesta": "Giờ bạn là thánh thả thính của nhóm. Muốn nháy mắt với ai lúc nào cũng được, người đó phải đáp lại bằng một lời khen. Không đáp thì uống 1 ngụm."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "rules",
+      "indice": 5,
+      "original": "Trong hai vòng, bạn phải nói, cố tình phát âm sai một trong những âm khó trong ngôn ngữ của bạn.",
+      "propuesta": "Trong hai vòng, mỗi lần nói phải cố tình phát âm lẫn lộn hai âm L và N."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "rules",
+      "indice": 8,
+      "original": "Những người còn lại được quyền mặc đồ cho bạn sao cho ngố và lố nhất có thể. Giữ nguyên như vậy đến hết trò chơi.",
+      "propuesta": "Những người còn lại được quyền mặc đồ cho bạn sao cho khó chịu và vướng víu nhất có thể. Giữ nguyên như vậy đến hết trò chơi."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "rules",
+      "indice": 31,
+      "original": "Bạn và người ngồi đối diện phải làm thử thách thay cho nhau.",
+      "propuesta": "Bạn và người ngồi đối diện phải cùng thực hiện cả hai thử thách của nhau."
     }
   ],
   "siguiente": [
     "non_ios",
-    "rules",
+    "frikiQuestions",
     0
   ]
 }
