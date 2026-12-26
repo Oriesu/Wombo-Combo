@@ -358,6 +358,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           283
         ]
+      ],
+      "equipos": [
+        [
+          0,
+          128
+        ]
       ]
     }
   },
@@ -9881,11 +9887,277 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 282,
       "original": "Chitha imizuzu emi-5 uwedwa nomuntu okhethwa yiqembu noma uphuze ama-sip ama-3",
       "propuesta": "Chitha imizuzu emi-5 uwedwa nomuntu okhethwa yiqembu noma uphuze izikhathi ezingu-3"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "equipos",
+      "indice": 0,
+      "original": "----, phuza i-sip engu-1 ngomuntu ngamunye ongashadile eqenjini lakho",
+      "propuesta": "----, phuza kanye ngomuntu ngamunye ongenasithandwa eqenjini lakho"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "equipos",
+      "indice": 2,
+      "original": "----, iqembu lakho linquma isiphetho sakho: phuza i-sip engu-1 nge-screen yefoni ngayinye eqhekekile noma ephukile eqenjini lakho",
+      "propuesta": "----, iqembu lakho linquma isiphetho sakho: phuza kanye ngesikrini sefoni ngasinye esiqhekekile noma esiklwebhekile eqenjini lakho"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "equipos",
+      "indice": 8,
+      "original": "----, iqembu lakho kufanele likhethe phakathi kokukwenza uqede isiphuzo sakho noma wonke umuntu eqenjini aphuze i-sip engu-1. Lapha uzobona abangani bakho bangempela",
+      "propuesta": "----, iqembu lakho kufanele likhethe phakathi kokukwenza uqede isiphuzo sakho noma wonke umuntu eqenjini aphuze kanye. Lapha uzobona abangani bakho bangempela"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "equipos",
+      "indice": 52,
+      "original": "Iqembu ngalinye likhetha umdlali oyedwa aphume egumbini. Bese iqembu ngalinye lifihla izinto ezi-3 emizimbeni yamalungu alo. Bembethe amehlo, laba abamele amaqembu banemizuzu emi-2 ukuthola izinto zeqembu eliphikisayo. Iqembu elithola eziningi liyawina.",
+      "propuesta": "Iqembu ngalinye likhetha ummeli ozophuma egumbini. Uma sebephumile, iqembu ngalinye lifihla izinto ezintathu emizimbeni yamanye amalungu alo. Abamele amaqembu baboshwa amehlo bese bezama ukuthola zonke izinto zeqembu eliphikisayo ngemizuzu emibili. Iqembu elithola izinto eziningi liyawina."
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "equipos",
+      "indice": 53,
+      "original": "Iqembu ngalinye likhetha umuntu obhema kakhulu. Laba abakhethiwe bobabili baphuza i-sip engu-1 njengesexwayiso",
+      "propuesta": "Iqembu ngalinye likhetha umuntu obhema kakhulu. Laba abakhethiwe bobabili baphuza kanye njengesexwayiso"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "equipos",
+      "indice": 54,
+      "original": "Iqembu ngalinye likhetha umdlali onamathanga amahle kakhulu. Bancintisana ngokwenza ama-squat amaningi ngangokunokwenzeka ngemizuzwana engu-20.",
+      "propuesta": "Iqembu ngalinye likhetha umdlali onamathanga amahle kunawo wonke ukuba alimele. Abamele amaqembu bancintisana ngokwenza ama-squat. Owenza amaningi ngemizuzwana engama-20 uyawina."
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "equipos",
+      "indice": 57,
+      "original": "Iqembu ngalinye likhetha umuntu ohlala efika late. Abakhethiwe bancintisana ngokuqeda iziphuzo zabo. Owokuqala ukuqeda uyawina.",
+      "propuesta": "Iqembu ngalinye likhetha umuntu ohlala efika sekwephuzile. Abakhethiwe bancintisana ngokuqeda iziphuzo zabo. Owokuqala ukuqeda uyawina."
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "equipos",
+      "indice": 59,
+      "original": "Iqembu ngalinye linemizuzwana engu-30 ukubhala izingoma eziningi ngangokunokwenzeka ezinamagama athi 'drink'. Iqembu elinezingoma ezimbalwa liyahlulwa.",
+      "propuesta": "Iqembu ngalinye linemizuzwana engu-30 ukubhala izingoma eziningi ngangokunokwenzeka ezinegama elithi 'phuza' noma 'drink'. Iqembu elinezingoma ezimbalwa liyahlulwa."
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "equipos",
+      "indice": 66,
+      "original": "Iqembu elinabantu abaningi abangashadile lenza i-toast empilweni emnandi",
+      "propuesta": "Iqembu elinabantu abaningi abangenazithandwa liphakamisa izingilazi lihalalisele ukuphila okumnandi"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "equipos",
+      "indice": 67,
+      "original": "Iqembu elinesamba esikhulu kakhulu sama-followers ezinkundleni zokuxhumana liyawina.",
+      "propuesta": "Hlanganisani izinombolo zabalandeli bawo wonke amalungu eqembu ku-Instagram. Iqembu elinesamba esikhulu kunazo zonke liyawina."
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "equipos",
+      "indice": 71,
+      "original": "Iqembu elinama-piercing amaningi liyawina.",
+      "propuesta": "Iqembu elinobucwebe obufakwe ezimbotsheni zomzimba obuningi liyawina."
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "equipos",
+      "indice": 73,
+      "original": "Iqembu elinamalungu amaningi ane-dating app efakwe efoni lenza i-toast bese liphuza ukuhlonipha uthando",
+      "propuesta": "Iqembu elinamalungu amaningi ane-dating app efakwe efoni liphakamisa izingilazi bese liphuza ukuhlonipha uthando"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "equipos",
+      "indice": 74,
+      "original": "Iqembu elinabadlali abaningi abafake izibuko noma amalensi okuxhumana liyahlulwa.",
+      "propuesta": "Iqembu elinabadlali abaningi abafake izibuko noma amalensi afakwa emehlweni liyahlulwa."
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "equipos",
+      "indice": 75,
+      "original": "Iqembu elinabadlali abaningi abake bafaka i-short video ku-inthanethi liyahlulwa.",
+      "propuesta": "Iqembu elinabadlali abaningi abake bafaka okuthile ku-TikTok liyahlulwa."
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "equipos",
+      "indice": 77,
+      "original": "Iqembu elinomuntu osanda kuqala umsebenzi omusha lenza i-toast kuye bese liyaphuza. Halala!",
+      "propuesta": "Iqembu elinomuntu osanda kuqala umsebenzi omusha liphakamisa izingilazi limhalalisele bese liyaphuza. Halala!"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "equipos",
+      "indice": 78,
+      "original": "Elinye iqembu libhala ngokuyimfihlo izingoma ezi-5. ----, khetha umuntu eqenjini lakho azihaye esebenzisa kuphela 'woof' njengenja. Unemizuzu emi-2 ukuziqagela zonke. Uma niphumelela, elinye iqembu liyahlulwa. Uma kungenjalo, elenu liyahlulwa.",
+      "propuesta": "Elinye iqembu libhala izingoma ezinhlanu. ----, khetha ilungu leqembu lakho elizohaya imiculo yalezo zingoma likhonkothe lithi «hawu» njengomdlwane. Unemizuzu emibili yokuqagela zonke. Uma uziqagela zonke, kuhlulwa elinye iqembu. Uma kungenjalo, kuhlulwa elakho."
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "equipos",
+      "indice": 82,
+      "original": "Iqembu elinabantu abaningi abagqoke ama-jean liyawavula bese lenza i-toast ku-comfort",
+      "propuesta": "Iqembu elinabantu abaningi abagqoke amajini livula izinkinobho zawo bese liphakamisa izingilazi ngenjabulo yokukhululeka"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "equipos",
+      "indice": 85,
+      "original": "Iqembu elinabadlali abaningi abasalandela ama-ex abo ezinkundleni zokuxhumana liyawina.",
+      "propuesta": "Iqembu elinabadlali abaningi abalandela izithandwa zabo zangaphambili ku-Instagram liyawina."
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "equipos",
+      "indice": 86,
+      "original": "Umdlali osebenzisa i-storage eningi kakhulu efoni wenza iqembu lakhe liwine.",
+      "propuesta": "Umdlali osebenzise amagigabhayithi amaningi kunawo wonke ocingweni lwakhe wenza iqembu lakhe liwine."
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "equipos",
+      "indice": 87,
+      "original": "Iqembu lomdlali ofake i-post yakamuva kakhulu ezinkundleni zokuxhumana liyahlulwa.",
+      "propuesta": "Iqembu lomuntu ogcine ukufaka okuthile ku-Instagram liyahlulwa."
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "equipos",
+      "indice": 88,
+      "original": "Umdlali oneshoe size enkulu kakhulu eqenjini ngalinye uyaphuza",
+      "propuesta": "Umdlali onezicathulo ezinkulu kakhulu eqenjini ngalinye uyaphuza"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "equipos",
+      "indice": 92,
+      "original": "Umdlali ohambile ibanga elide kakhulu ukufika lapha unikeza elinye iqembu ama-sip ama-5",
+      "propuesta": "Umdlali ohambile ibanga elide kakhulu ukufika lapha wabela elinye iqembu izikhathi ezinhlanu zokuphuza"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "equipos",
+      "indice": 93,
+      "original": "Umdlali ocansini kamuva kakhulu wenza iqembu lakhe liwine.",
+      "propuesta": "Umdlali ogcine ukuya ocansini wenza iqembu lakhe liwine."
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "equipos",
+      "indice": 95,
+      "original": "Iqembu lokuqala ukuthatha i-group selfie wonke umuntu enobuso noma i-gesture efanayo liyawina.",
+      "propuesta": "Iqembu lokuqala ukuthatha i-selfie yeqembu, wonke amalungu enza isenzo esifanayo, liyawina."
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "equipos",
+      "indice": 101,
+      "original": "Iqembu elinezilwane zasekhaya eziningi isiyonke liyawina.",
+      "propuesta": "Iqembu elinesamba esikhulu kunazo zonke sezilwane ezifuywayo liyawina."
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "equipos",
+      "indice": 103,
+      "original": "Iqembu elinama-lighter amaningi liyawina.",
+      "propuesta": "Iqembu elinezinto zokukhanyisa ugwayi eziningi liyawina."
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "equipos",
+      "indice": 105,
+      "original": "Iqembu elicula 'Happy Birthday' ngendlela ehamba kancane futhi ene-drama kakhulu liyawina.",
+      "propuesta": "Iqembu elicula 'Happy Birthday' kancane kunawo wonke futhi ngokweqisa imizwa liyawina."
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "equipos",
+      "indice": 108,
+      "original": "Iqembu elingabhala izingoma eziningi kakhulu ezinamagama athi 'drink' ngomzuzu owodwa liyawina.",
+      "propuesta": "Iqembu elingabhala izingoma eziningi kakhulu ezinegama elithi 'phuza' noma 'drink' ngomzuzu owodwa liyawina."
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "equipos",
+      "indice": 109,
+      "original": "Iqembu elingacula ama-chorus amaningi ezingoma zama-party ezaziwa wonke umuntu lapha liyawina.",
+      "propuesta": "Iqembu elikwazi ukucula ndawonye izimpinda eziningi kakhulu zezingoma zeNdebe Yomhlaba liyawina."
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "equipos",
+      "indice": 111,
+      "original": "Iqembu elingamalungu alo anamawashi amaningi futhi likhala ngokuwina okuphelele",
+      "propuesta": "Iqembu elinesamba esikhulu kunazo zonke samawashi namasongo eminwe phakathi kwamalungu alo liyawina."
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "equipos",
+      "indice": 112,
+      "original": "Iqembu elinomdlali ogqoke i-outfit ebiza kakhulu liyawina.",
+      "propuesta": "Iqembu elinomdlali ogqoke izingubo ezibiza kakhulu liyawina."
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "equipos",
+      "indice": 114,
+      "original": "Phakamisani izandla uma benike nadlala i-Wombo Combo ngaphambi kwalobu busuku. Iqembu elinezandla eziningi eziphakanyisiwe liyawina.",
+      "propuesta": "Phakamisani izandla uma nake nadlala i-Wombo Combo ngaphambi kwalobu busuku. Iqembu elinezandla eziningi eziphakanyisiwe liyawina."
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "equipos",
+      "indice": 115,
+      "original": "Abadlali abanama-partner abo eqenjini elifanayo bayaphuza",
+      "propuesta": "Abadlali abanezithandwa zabo eqenjini elifanayo bayaphuza"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "equipos",
+      "indice": 117,
+      "original": "Shintshanani. Iqembu ngalinye lilingisa i-'sex position' lisebenzisa amanye noma wonke amalungu alo. Iqembu lokuqala ukuphinda eyodwa noma ukuphelelwa yimibono liyahlulwa.",
+      "propuesta": "Shintshanani. Iqembu ngalinye lilingisa isimo socansi lisebenzisa amanye noma wonke amalungu alo. Iqembu lokuqala ukuphinda esisodwa noma ukuphelelwa yimibono liyahlulwa."
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "equipos",
+      "indice": 120,
+      "original": "Ubani osanda ku-breakup kamuva kakhulu? Iqembu lakhe liyahlulwa kulo mzuliswano futhi kufanele limvimbe ukuthi angathumeli i-message ku-ex yakhe.",
+      "propuesta": "Ubani osanda kwehlukana nesithandwa sakhe kunabo bonke? Iqembu lakhe liyahlulwa kulo mzuliswano futhi kufanele limvimbe ukuthi angathumeli umlayezo ku-ex wakhe."
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "equipos",
+      "indice": 124,
+      "original": "Isikhathi se-refill. Iqembu lokuqala ukugcwalisa zonke izingilazi liyawina.",
+      "propuesta": "Isikhathi sokugcwalisa. Iqembu lokuqala ukugcwalisa zonke izingilazi liyawina."
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "equipos",
+      "indice": 125,
+      "original": "Wonke umuntu uphuza i-sip engu-1 bese niba ne-group hug ukufakazela ukuthi okwenzeka emdlalweni kuhlala emdlalweni",
+      "propuesta": "Wonke umuntu uphuza kanye bese nigonana nonke ukufakazela ukuthi okwenzeka emdlalweni kuhlala emdlalweni"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "equipos",
+      "indice": 128,
+      "original": "Valar Drinkghulis: hlukanani nibe amaqembu abhekene, bese nenza i-relay yokugijimela ukuqeda iziphuzo zenu. Iqembu lokuqala ukuqeda liwina umdlalo",
+      "propuesta": "Valar Drinkghulis: hlukanani nibe amaqembu abhekene, bese nincintisana ngokushintshana ngokuqeda iziphuzo zenu. Iqembu lokuqala ukuqeda liwina umdlalo"
     }
   ],
   "siguiente": [
     "non_ios",
-    "equipos",
+    "beber",
     0
   ]
 }
