@@ -316,6 +316,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           32
         ]
+      ],
+      "frikiQuestions": [
+        [
+          0,
+          22
+        ]
       ]
     }
   },
@@ -15327,11 +15333,172 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 32,
       "original": "Youq giz youz, song baez mwngz ndaej hawj player aenwnq guh daezmuengh daiq mwngz. Baez ndeu mwngz aeu guh daezmuengh daiq player aenwnq. Danghnaeuz youz sat le mwngz lij miz guh, gyoengq de ndaej boiqsouh mwngz.",
       "propuesta": "Ndaw youzgiq, song baez mwngz ndaej hawj bouxwnq guh daezmuengh dingj mwngz. Baez ndeu mwngz aeu guh daezmuengh dingj bouxwnq. Danghnaeuz youzgiq sat le mwngz caengz guh daezmuengh aen haenx, gyoengq de ndaej boiqsouh mwngz."
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "frikiQuestions",
+      "indice": 0,
+      "original": "Ciuh go le gangj coh anime",
+      "propuesta": "Gyoengq sou ciuh baez gangj coh dungghvafienq"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "frikiQuestions",
+      "indice": 1,
+      "original": "Ciuh go le gangj coh capital aen guek Europe",
+      "propuesta": "Gyoengq sou ciuh baez gangj coh douhcingz goengq guek youq Europe"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "frikiQuestions",
+      "indice": 2,
+      "original": "Ciuh go le gangj gij gwn raeuz haemq ciengz raen youq Gvangjsih, roxnaeuz gij gwn iq",
+      "propuesta": "Gyoengq sou ciuh baez gangj coh gijgwn mingzdaej youq Gvangjsih caeuq guek Cunghgoz"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "frikiQuestions",
+      "indice": 3,
+      "original": "Ciuh go le gangj coh boux dukcaz",
+      "propuesta": "Gyoengq sou ciuh baez gangj coh boux dogcaih"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "frikiQuestions",
+      "indice": 4,
+      "original": "Ciuh go le gangj gij yiengh daiq gwn laeuj lai roxnaeuz hangover",
+      "propuesta": "Gyoengq sou ciuh baez gangj gij yiengh daiq maeu laeuj roxnaeuz gyaeuj daengz doeklaeng"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "frikiQuestions",
+      "indice": 5,
+      "original": "Ciuh go le gangj slogan gangjgoq",
+      "propuesta": "Gyoengq sou ciuh baez gangj gij vah gangjgoq"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "frikiQuestions",
+      "indice": 6,
+      "original": "Ciuh go le gangj loih roeg",
+      "propuesta": "Gyoengq sou ciuh baez gangj coh loih roeg"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "frikiQuestions",
+      "indice": 7,
+      "original": "Ciuh go le gangj geij cawj fap mbouj bae coih hwh",
+      "propuesta": "Gyoengq sou ciuh baez gangj gij cawjleix mbouj okbae youz"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "frikiQuestions",
+      "indice": 8,
+      "original": "Ciuh go le gangj gij vah mingzdaej ndaw «SpongeBob»",
+      "propuesta": "Gyoengq sou ciuh baez gangj gij vah mingzdaej ndaw «SpongeBob»"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "frikiQuestions",
+      "indice": 9,
+      "original": "Ciuh go le gangj coh Chinese footballer mingzdaej",
+      "propuesta": "Gyoengq sou ciuh baez gangj coh boux daiq goengzleiz mingzdaej ndaw guek Cunghgoz"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "frikiQuestions",
+      "indice": 10,
+      "original": "Ciuh go le gangj doxgaiq muzsik",
+      "propuesta": "Gyoengq sou ciuh baez gangj coh doxgaiq aeu guh yinhyoz"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "frikiQuestions",
+      "indice": 11,
+      "original": "Ciuh go le gangj tabletop game",
+      "propuesta": "Gyoengq sou ciuh baez gangj coh youzgiq youq gwnz congz"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "frikiQuestions",
+      "indice": 12,
+      "original": "Ciuh go le gangj coh alcohol brand",
+      "propuesta": "Gyoengq sou ciuh baez gangj coh baizlaeuj"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "frikiQuestions",
+      "indice": 13,
+      "original": "Ciuh go le gangj doxgaiq ndaej yungh youq gwnz congz",
+      "propuesta": "Gyoengq sou ciuh baez gangj doxgaiq ndaej yungh youq gwnz congz"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "frikiQuestions",
+      "indice": 14,
+      "original": "Ciuh go le gangj coh guek South America",
+      "propuesta": "Gyoengq sou ciuh baez gangj coh guek youq Namz Meijcouh"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "frikiQuestions",
+      "indice": 15,
+      "original": "Ciuh go le gangj coh guek ciuq cihmeij Yinghgoz",
+      "propuesta": "Gyoengq sou ciuh baez gangj coh guek ciuq cihmeh Yinghgoz"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "frikiQuestions",
+      "indice": 16,
+      "original": "Ciuh go le gangj boux ndaw «Cinzvancun»",
+      "propuesta": "Gyoengq sou ciuh baez gangj coh boux ndaw «The Simpsons»"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "frikiQuestions",
+      "indice": 17,
+      "original": "Ciuh go le gangj gij gwn mingzdaej ndaw Yacouh",
+      "propuesta": "Gyoengq sou ciuh baez gangj gijgwn mingzdaej youq Yacouh"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "frikiQuestions",
+      "indice": 18,
+      "original": "Ciuh go le gangj sex position ndaw Kamasutra",
+      "propuesta": "Gyoengq sou ciuh baez gangj yiengh caemh ninz ndaw Kamasutra"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "frikiQuestions",
+      "indice": 19,
+      "original": "Ciuh go le gangj series video game",
+      "propuesta": "Ciuh boux gangj coh roengz gij youzgiq dienhnauj."
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "frikiQuestions",
+      "indice": 20,
+      "original": "Ciuh go le gangj gij vahwnq miz yiyi «gwn laeuj». vah bak caemh suenq.",
+      "propuesta": "Gyoengq sou ciuh baez gangj gij vahwnq miz eiqsei «gwn laeuj», vah bak cungj suenq"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "frikiQuestions",
+      "indice": 21,
+      "original": "Ciuh go le gangj boux super hero",
+      "propuesta": "Gyoengq sou ciuh baez gangj coh boux yinghyungz"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "frikiQuestions",
+      "indice": 22,
+      "original": "Ciuh go le gangj boux vaih ndaw dienyingj",
+      "propuesta": "Gyoengq sou ciuh baez gangj coh boux vaih ndaw dienyingj"
     }
   ],
   "siguiente": [
     "non_ios",
-    "frikiQuestions",
+    "challenges123",
     0
   ]
 }
