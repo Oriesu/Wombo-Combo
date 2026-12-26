@@ -366,6 +366,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           720
         ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
       ]
     }
   },
@@ -10659,11 +10665,2111 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 716,
       "original": "Men bu yerdagi birov bilan hech qachon o‘pishib-yurmasdim",
       "propuesta": "Men bu yerdagi hech kim bilan til qo‘shib o‘pishmasdim"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 0,
+      "original": "bir",
+      "propuesta": "Asalari"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 1,
+      "original": "oq",
+      "propuesta": "Palto"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 2,
+      "original": "it",
+      "propuesta": "Tik qoya"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 3,
+      "original": "chumchuq",
+      "propuesta": "Akkordeon"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 4,
+      "original": "asalari",
+      "propuesta": "Aktyor"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 5,
+      "original": "olma",
+      "propuesta": "Akvarel"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 6,
+      "original": "kartoshka",
+      "propuesta": "DNK"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 7,
+      "original": "non",
+      "propuesta": "Suv"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 8,
+      "original": "ona",
+      "propuesta": "Burgut"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 9,
+      "original": "bosh",
+      "propuesta": "Sarimsoq"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 10,
+      "original": "uy",
+      "propuesta": "Gilam"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 11,
+      "original": "kompyuter",
+      "propuesta": "Ilova"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 12,
+      "original": "maktab",
+      "propuesta": "Olmaxon"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 13,
+      "original": "avtobus",
+      "propuesta": "Arfa"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 14,
+      "original": "shifokor",
+      "propuesta": "Arxitektor"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 15,
+      "original": "ko‘ylak",
+      "propuesta": "Rif"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 16,
+      "original": "futbol",
+      "propuesta": "Guruch"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 17,
+      "original": "kitob",
+      "propuesta": "Changyutgich"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 18,
+      "original": "tong",
+      "propuesta": "Kosmonavt"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 19,
+      "original": "quyosh",
+      "propuesta": "Astronom"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 20,
+      "original": "navro‘z",
+      "propuesta": "Yengil atletika"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 21,
+      "original": "bormoq",
+      "propuesta": "Atom"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 22,
+      "original": "katta",
+      "propuesta": "Quloqchin"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 23,
+      "original": "musiqa",
+      "propuesta": "Avtobus"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 24,
+      "original": "uch",
+      "propuesta": "Tuyaqush"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 25,
+      "original": "qizil",
+      "propuesta": "Samolyot"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 26,
+      "original": "ot",
+      "propuesta": "Bakteriya"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 27,
+      "original": "qarg‘a",
+      "propuesta": "Kichik qo‘ltiq"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 28,
+      "original": "chumoli",
+      "propuesta": "Raqqos"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 29,
+      "original": "banan",
+      "propuesta": "Balet"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 30,
+      "original": "sabzi",
+      "propuesta": "Gandbol"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 31,
+      "original": "somsa",
+      "propuesta": "Kema"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 32,
+      "original": "bobo",
+      "propuesta": "Baraban"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 33,
+      "original": "ko‘z",
+      "propuesta": "Akkumulyator"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 34,
+      "original": "eshik",
+      "propuesta": "Beysbol"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 35,
+      "original": "telefon",
+      "propuesta": "Kutubxona"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 36,
+      "original": "universitet",
+      "propuesta": "Velosiped"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 37,
+      "original": "poyezd",
+      "propuesta": "O‘t o‘chiruvchi"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 38,
+      "original": "o‘qituvchi",
+      "propuesta": "O‘rmon"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 39,
+      "original": "shim",
+      "propuesta": "Etik"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 40,
+      "original": "voleybol",
+      "propuesta": "Boks"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 41,
+      "original": "ruchka",
+      "propuesta": "Sharf"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 42,
+      "original": "kunduz",
+      "propuesta": "Ot"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 43,
+      "original": "yulduz",
+      "propuesta": "Kaktus"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 44,
+      "original": "tug‘ilgan kun",
+      "propuesta": "Qahva"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 45,
+      "original": "yurmoq",
+      "propuesta": "Paypoq"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 46,
+      "original": "yangi",
+      "propuesta": "Karavot"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 47,
+      "original": "rangtasvir",
+      "propuesta": "Xameleon"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 48,
+      "original": "besh",
+      "propuesta": "Fotoapparat"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 49,
+      "original": "yashil",
+      "propuesta": "Yuk mashinasi"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 50,
+      "original": "sigir",
+      "propuesta": "Futbolka"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 51,
+      "original": "kaptar",
+      "propuesta": "Krab"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 52,
+      "original": "kapalak",
+      "propuesta": "Kenguru"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 53,
+      "original": "apelsin",
+      "propuesta": "Kanoe"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 54,
+      "original": "pomidor",
+      "propuesta": "Kapuchino"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 55,
+      "original": "palov",
+      "propuesta": "Chig‘anoqli shilliqqurt"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 56,
+      "original": "aka",
+      "propuesta": "Duradgor"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 57,
+      "original": "burun",
+      "propuesta": "Sharshara"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 58,
+      "original": "stol",
+      "propuesta": "Qal’a"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 59,
+      "original": "klaviatura",
+      "propuesta": "Shokolad"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 60,
+      "original": "do‘kon",
+      "propuesta": "Issiq shokolad"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 61,
+      "original": "velosiped",
+      "propuesta": "Yomg‘irpo‘sh"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 62,
+      "original": "politsiyachi",
+      "propuesta": "Velopoyga"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 63,
+      "original": "etak",
+      "propuesta": "Kiyik"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 64,
+      "original": "tennis",
+      "propuesta": "Kino"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 65,
+      "original": "o‘chirg‘ich",
+      "propuesta": "Kamar"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 66,
+      "original": "bugun",
+      "propuesta": "Dars"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 67,
+      "original": "osmon",
+      "propuesta": "Mashina"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 68,
+      "original": "qurbon hayiti",
+      "propuesta": "Oshpaz"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 69,
+      "original": "o‘tirmoq",
+      "propuesta": "Kokos"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 70,
+      "original": "yaxshi",
+      "propuesta": "Raketa"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 71,
+      "original": "kino",
+      "propuesta": "Yostiqcha"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 72,
+      "original": "yetti",
+      "propuesta": "Kola"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 73,
+      "original": "jigarrang",
+      "propuesta": "Maktab"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 74,
+      "original": "qo‘y",
+      "propuesta": "Komiks"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 75,
+      "original": "burgut",
+      "propuesta": "Komod"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 76,
+      "original": "chivin",
+      "propuesta": "Sirkul"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 77,
+      "original": "limon",
+      "propuesta": "Konsert"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 78,
+      "original": "piyoz",
+      "propuesta": "O‘yin konsoli"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 79,
+      "original": "osh",
+      "propuesta": "Parol"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 80,
+      "original": "opa",
+      "propuesta": "Elektron pochta"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 81,
+      "original": "tish",
+      "propuesta": "Parda"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 82,
+      "original": "karavot",
+      "propuesta": "Kroket"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 83,
+      "original": "printer",
+      "propuesta": "Daftar"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 84,
+      "original": "shifoxona",
+      "propuesta": "Qoshiq"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 85,
+      "original": "mototsikl",
+      "propuesta": "G‘or"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 86,
+      "original": "dehqon",
+      "propuesta": "Tug‘ilgan kun"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 87,
+      "original": "do‘ppi",
+      "propuesta": "Delfin"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 88,
+      "original": "xokkey",
+      "propuesta": "Tish shifokori"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 89,
+      "original": "doska",
+      "propuesta": "Cho‘l"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 90,
+      "original": "kecha",
+      "propuesta": "Xayrlashuv"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 91,
+      "original": "havo",
+      "propuesta": "Lug‘at"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 92,
+      "original": "rojdestvo",
+      "propuesta": "Diplom"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 93,
+      "original": "uxlamoq",
+      "propuesta": "Donat"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 94,
+      "original": "issiq",
+      "propuesta": "Ajdarho"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 95,
+      "original": "dutor",
+      "propuesta": "Dron"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 96,
+      "original": "to‘qqiz",
+      "propuesta": "Dush"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 97,
+      "original": "binafsha",
+      "propuesta": "Qumtepa"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 98,
+      "original": "tuya",
+      "propuesta": "Quyosh tutilishi"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 99,
+      "original": "kalxat",
+      "propuesta": "Fil"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 100,
+      "original": "suvarak",
+      "propuesta": "Salat"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 101,
+      "original": "uzum",
+      "propuesta": "Qoyaga chiqish"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 102,
+      "original": "qovoq",
+      "propuesta": "Chayon"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 103,
+      "original": "lag‘mon",
+      "propuesta": "Yozuv stoli"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 104,
+      "original": "o‘g‘il",
+      "propuesta": "Qilichbozlik"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 105,
+      "original": "lab",
+      "propuesta": "Spagetti"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 106,
+      "original": "yostiq",
+      "propuesta": "Ko‘zgu"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 107,
+      "original": "internet",
+      "propuesta": "Chang‘i"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 108,
+      "original": "dorixona",
+      "propuesta": "Vokzal"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 109,
+      "original": "samolyot",
+      "propuesta": "Stadion"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 110,
+      "original": "duradgor",
+      "propuesta": "Kitob javoni"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 111,
+      "original": "chopon",
+      "propuesta": "Imtihon"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 112,
+      "original": "boks",
+      "propuesta": "Arvoh"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 113,
+      "original": "oq doska",
+      "propuesta": "Dorixona"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 114,
+      "original": "hozir",
+      "propuesta": "Yarmarka"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 115,
+      "original": "olov",
+      "propuesta": "Flamingo"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 116,
+      "original": "bayram",
+      "propuesta": "Flan"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 117,
+      "original": "yemoq",
+      "propuesta": "Fleyta"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 118,
+      "original": "uzun",
+      "propuesta": "Fotosurat"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 119,
+      "original": "rubob",
+      "propuesta": "Suratkash"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 120,
+      "original": "o‘n bir",
+      "propuesta": "Oshxona rakovinasi"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 121,
+      "original": "to‘q sariq",
+      "propuesta": "Qulupnay"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 122,
+      "original": "sher",
+      "propuesta": "Janoza"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 123,
+      "original": "g‘oz",
+      "propuesta": "Furgon"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 124,
+      "original": "o‘rgimchak",
+      "propuesta": "Futbol"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 125,
+      "original": "anor",
+      "propuesta": "Pechenye"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 126,
+      "original": "karam",
+      "propuesta": "Tovuq"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 127,
+      "original": "chuchvara",
+      "propuesta": "Krevetka"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 128,
+      "original": "bola",
+      "propuesta": "Mushuk"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 129,
+      "original": "qosh",
+      "propuesta": "Pomidor sho‘rvasi"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 130,
+      "original": "oshxona",
+      "propuesta": "Sport zali"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 131,
+      "original": "veb-sayt",
+      "propuesta": "Muzlik"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 132,
+      "original": "bog‘",
+      "propuesta": "Bitiruv marosimi"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 133,
+      "original": "kema",
+      "propuesta": "Muzli ichimlik"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 134,
+      "original": "oshpaz",
+      "propuesta": "Do‘l"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 135,
+      "original": "kurtka",
+      "propuesta": "Jo‘mrak"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 136,
+      "original": "dzyudo",
+      "propuesta": "Chirildoq"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 137,
+      "original": "imtihon",
+      "propuesta": "Qo‘lqop"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 138,
+      "original": "hafta",
+      "propuesta": "Gitara"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 139,
+      "original": "tosh",
+      "propuesta": "Gamburger"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 140,
+      "original": "urf-odat",
+      "propuesta": "Muzqaymoq"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 141,
+      "original": "ko‘rmoq",
+      "propuesta": "Begemot"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 142,
+      "original": "baland",
+      "propuesta": "Xokkey"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 143,
+      "original": "chang",
+      "propuesta": "Chumoli"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 144,
+      "original": "o‘n uch",
+      "propuesta": "Duxovka"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 145,
+      "original": "oltin rang",
+      "propuesta": "Shifoxona"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 146,
+      "original": "qoplon",
+      "propuesta": "Mehmonxona"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 147,
+      "original": "tovuq",
+      "propuesta": "Magnit"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 148,
+      "original": "chigirtka",
+      "propuesta": "Printer"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 149,
+      "original": "tarvuz",
+      "propuesta": "Giyohli choy"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 150,
+      "original": "baqlajon",
+      "propuesta": "Orol"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 151,
+      "original": "qozonkabob",
+      "propuesta": "Yovvoyi cho‘chqa"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 152,
+      "original": "er",
+      "propuesta": "Dudlangan go‘sht"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 153,
+      "original": "qo‘l",
+      "propuesta": "Bog‘bon"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 154,
+      "original": "hammom",
+      "propuesta": "Jirafa"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 155,
+      "original": "elektron pochta",
+      "propuesta": "Dzyudo"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 156,
+      "original": "shahar",
+      "propuesta": "Sudya"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 157,
+      "original": "taksi",
+      "propuesta": "Kivi"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 158,
+      "original": "yozuvchi",
+      "propuesta": "Laboratoriya"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 159,
+      "original": "sviter",
+      "propuesta": "Lampa"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 160,
+      "original": "kurash",
+      "propuesta": "Qalam"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 161,
+      "original": "dars",
+      "propuesta": "Kir yuvish mashinasi"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 162,
+      "original": "yil",
+      "propuesta": "Sut"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 163,
+      "original": "yomg‘ir",
+      "propuesta": "Sher"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 164,
+      "original": "duo",
+      "propuesta": "Kitob"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 165,
+      "original": "o‘qimoq",
+      "propuesta": "Yovvoyi quyon"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 166,
+      "original": "og‘ir",
+      "propuesta": "Limon"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 167,
+      "original": "gitara",
+      "propuesta": "Limonad"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 168,
+      "original": "o‘n besh",
+      "propuesta": "Yomg‘ir"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 169,
+      "original": "och ko‘k",
+      "propuesta": "To‘tiqush"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 170,
+      "original": "ayiq",
+      "propuesta": "Yaltiraydigan qurt"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 171,
+      "original": "xo‘roz",
+      "propuesta": "Oy"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 172,
+      "original": "chuvalchang",
+      "propuesta": "Olma"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 173,
+      "original": "qulupnay",
+      "propuesta": "Xarita"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 174,
+      "original": "achchiq qalampir",
+      "propuesta": "Kapalak"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 175,
+      "original": "qazi",
+      "propuesta": "Shifokor"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 176,
+      "original": "kelin",
+      "propuesta": "Meduza"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 177,
+      "original": "barmoq",
+      "propuesta": "Midiya"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 178,
+      "original": "balkon",
+      "propuesta": "Qovun"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 179,
+      "original": "parol",
+      "propuesta": "Fleshka"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 180,
+      "original": "posyolka",
+      "propuesta": "Bozor"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 181,
+      "original": "yuk mashinasi",
+      "propuesta": "Mikrofon"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 182,
+      "original": "aktyor",
+      "propuesta": "Mikroskop"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 183,
+      "original": "etik",
+      "propuesta": "Asal"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 184,
+      "original": "ko‘pkari",
+      "propuesta": "Ryukzak"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 185,
+      "original": "savol",
+      "propuesta": "Mokko"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 186,
+      "original": "soniya",
+      "propuesta": "Skeytbord"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 187,
+      "original": "yorug‘lik",
+      "propuesta": "Tog‘"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 188,
+      "original": "ibodat",
+      "propuesta": "Chivin"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 189,
+      "original": "gapirmoq",
+      "propuesta": "Telefon"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 190,
+      "original": "tez",
+      "propuesta": "Ko‘rshapalak"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 191,
+      "original": "pianino",
+      "propuesta": "Muzey"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 192,
+      "original": "o‘n yetti",
+      "propuesta": "Apelsin"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 193,
+      "original": "och yashil",
+      "propuesta": "Suzish"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 194,
+      "original": "bo‘ri",
+      "propuesta": "Kosmik kema"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 195,
+      "original": "oqqush",
+      "propuesta": "Navro‘z"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 196,
+      "original": "ninachi",
+      "propuesta": "Muzlatgich"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 197,
+      "original": "qoraqat",
+      "propuesta": "Tuman"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 198,
+      "original": "loviya",
+      "propuesta": "Qor"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 199,
+      "original": "halim",
+      "propuesta": "Okean"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 200,
+      "original": "nabira",
+      "propuesta": "Opera"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 201,
+      "original": "kaft",
+      "propuesta": "Kompyuter"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 202,
+      "original": "oyna",
+      "propuesta": "Qora ayiq"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 203,
+      "original": "kamera",
+      "propuesta": "Palov"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 204,
+      "original": "mamlakat",
+      "propuesta": "Xurmo palmasi"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 205,
+      "original": "traktor",
+      "propuesta": "Non"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 206,
+      "original": "raqqos",
+      "propuesta": "Nonvoyxona"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 207,
+      "original": "tufli",
+      "propuesta": "Nonvoy"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 208,
+      "original": "shaxmat",
+      "propuesta": "Panda"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 209,
+      "original": "masala",
+      "propuesta": "Proyeksiya ekrani"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 210,
+      "original": "dushanba",
+      "propuesta": "Shim"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 211,
+      "original": "momaqaldiroq",
+      "propuesta": "Botqoqlik"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 212,
+      "original": "sovg‘a",
+      "propuesta": "Park"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 213,
+      "original": "bermoq",
+      "propuesta": "Kartoshka"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 214,
+      "original": "shirin",
+      "propuesta": "Sirg‘a"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 215,
+      "original": "baraban",
+      "propuesta": "Bodring"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 216,
+      "original": "o‘n to‘qqiz",
+      "propuesta": "Jurnalist"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 217,
+      "original": "och qizil",
+      "propuesta": "It"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 218,
+      "original": "quyon",
+      "propuesta": "Masxaraboz baliq"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 219,
+      "original": "turna",
+      "propuesta": "Pianino"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 220,
+      "original": "burga",
+      "propuesta": "Pingvin"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 221,
+      "original": "o‘rik",
+      "propuesta": "Qarag‘ay"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 222,
+      "original": "mosh",
+      "propuesta": "Rassom"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 223,
+      "original": "qatiq",
+      "propuesta": "Qaroqchi"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 224,
+      "original": "qaynona",
+      "propuesta": "Qora doska"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 225,
+      "original": "tirsak",
+      "propuesta": "Pitsa"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 226,
+      "original": "devor",
+      "propuesta": "Sayyora"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 227,
+      "original": "quloqchin",
+      "propuesta": "Banan"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 228,
+      "original": "ko‘cha",
+      "propuesta": "Plyaj"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 229,
+      "original": "jip",
+      "propuesta": "Maydon"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 230,
+      "original": "sudya",
+      "propuesta": "Politsiyachi"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 231,
+      "original": "paypoq",
+      "propuesta": "O‘tloq"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 232,
+      "original": "to‘qqizqumaloq",
+      "propuesta": "O‘qituvchi"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 233,
+      "original": "ertak",
+      "propuesta": "Eshik"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 234,
+      "original": "chorshanba",
+      "propuesta": "Port"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 235,
+      "original": "bulut",
+      "propuesta": "Burga"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 236,
+      "original": "beshik to‘yi",
+      "propuesta": "Sakkizoyoq"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 237,
+      "original": "sotib olmoq",
+      "propuesta": "Bilaguzuk"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 238,
+      "original": "achchiq",
+      "propuesta": "Pishloq"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 239,
+      "original": "qo‘shiq",
+      "propuesta": "Ildiz"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 240,
+      "original": "o‘ttiz",
+      "propuesta": "Kompyuter sichqonchasi"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 241,
+      "original": "moviy",
+      "propuesta": "Tanaffus"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 242,
+      "original": "tipratikan",
+      "propuesta": "Chizg‘ich"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 243,
+      "original": "boyo‘g‘li",
+      "propuesta": "Soat"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 244,
+      "original": "hasharot",
+      "propuesta": "Restoran"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 245,
+      "original": "olxo‘ri",
+      "propuesta": "Portret"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 246,
+      "original": "makkajo‘xori",
+      "propuesta": "Podshoh"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 247,
+      "original": "sut",
+      "propuesta": "Daryo"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 248,
+      "original": "amaki",
+      "propuesta": "Eman"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 249,
+      "original": "yelka",
+      "propuesta": "Robot"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 250,
+      "original": "pol",
+      "propuesta": "Atirgul"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 251,
+      "original": "mikrofon",
+      "propuesta": "Flomaster"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 252,
+      "original": "ko‘prik",
+      "propuesta": "Router"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 253,
+      "original": "tez yordam mashinasi",
+      "propuesta": "Regbi"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 254,
+      "original": "muhandis",
+      "propuesta": "Choyshab"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 255,
+      "original": "qo‘lqop",
+      "propuesta": "Sosiska"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 256,
+      "original": "yugurish",
+      "propuesta": "Losos"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 257,
+      "original": "roman",
+      "propuesta": "Sardina"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 258,
+      "original": "juma",
+      "propuesta": "Tova"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 259,
+      "original": "bo‘ron",
+      "propuesta": "Urug‘"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 260,
+      "original": "dasturxon",
+      "propuesta": "Divan"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 261,
+      "original": "kulmoq",
+      "propuesta": "Shlyapa"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 262,
+      "original": "toza",
+      "propuesta": "Sho‘rva"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 263,
+      "original": "ohang",
+      "propuesta": "Suvosti kemasi"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 264,
+      "original": "ellik",
+      "propuesta": "Superqahramon"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 265,
+      "original": "rang",
+      "propuesta": "Syorfing"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 266,
+      "original": "sichqon",
+      "propuesta": "Sushi"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 267,
+      "original": "to‘qmoqqush",
+      "propuesta": "Taburetka"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 268,
+      "original": "asalari uyasi",
+      "propuesta": "Tako"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 269,
+      "original": "kivi",
+      "propuesta": "Tort"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 270,
+      "original": "suli",
+      "propuesta": "Taksi"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 271,
+      "original": "pishloq",
+      "propuesta": "Kanat yo‘li"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 272,
+      "original": "amma",
+      "propuesta": "Kir arqoni"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 273,
+      "original": "bel",
+      "propuesta": "Tennis"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 274,
+      "original": "qulf",
+      "propuesta": "Termometr"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 275,
+      "original": "zaryadlovchi",
+      "propuesta": "Xazina"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 276,
+      "original": "bank",
+      "propuesta": "Akula"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 277,
+      "original": "suvosti kemasi",
+      "propuesta": "Pomidor"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 278,
+      "original": "olim",
+      "propuesta": "Tonik"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 279,
+      "original": "shlyapa",
+      "propuesta": "Omlet"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 280,
+      "original": "suzish",
+      "propuesta": "Toshbaqa"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 281,
+      "original": "tarix",
+      "propuesta": "Traktor"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 282,
+      "original": "yakshanba",
+      "propuesta": "Sebarga"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 283,
+      "original": "dengiz bo‘yi",
+      "propuesta": "Poyezd"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 284,
+      "original": "tabrik",
+      "propuesta": "Truba"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 285,
+      "original": "o‘ynamoq",
+      "propuesta": "Uzum"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 286,
+      "original": "chiroyli",
+      "propuesta": "Sigir"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 287,
+      "original": "sahna",
+      "propuesta": "Yelkanli qayiq"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 288,
+      "original": "yetmish",
+      "propuesta": "Deraza"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 289,
+      "original": "qoramtir",
+      "propuesta": "Ko‘ylak"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 290,
+      "original": "maymun",
+      "propuesta": "Veterinar"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 291,
+      "original": "to‘tiqush",
+      "propuesta": "Videoo‘yin"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 292,
+      "original": "g‘umbak",
+      "propuesta": "Skripka"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 293,
+      "original": "avokado",
+      "propuesta": "Vulqon"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 294,
+      "original": "guruch",
+      "propuesta": "Sabzi"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 295,
+      "original": "sariyog‘",
+      "propuesta": "Tufli"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 296,
+      "original": "opa-singil",
+      "propuesta": "Hayvonot bog‘i"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 297,
+      "original": "ko‘krak",
+      "propuesta": "Tulki"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 298,
+      "original": "chiroq",
+      "propuesta": "Yog‘och boshmoq"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorComunes",
+      "indice": 299,
+      "original": "televizor",
+      "propuesta": "Sharbat"
     }
   ],
   "siguiente": [
     "non_ios",
-    "impostorComunes",
+    "impostorSimilares",
     0
   ]
 }
