@@ -264,7 +264,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          99
+          204
         ]
       ]
     },
@@ -606,12 +606,327 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 99,
       "original": "Yisho imisho emi-3 engasebenza kokubili kwi-job interview nasephathini yama-sex toy",
       "propuesta": "Yisho imisho emi-3 engasebenza kokubili kwinhlolokhono yomsebenzi nasephathini yamathoyizi ocansi"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "challenges123",
+      "indice": 102,
+      "original": "Yisho izinto ezi-crazy ezi-3 ongazenza ukuze uthole umuntu ozolala naye",
+      "propuesta": "Yisho izinto ezihlanyayo ezi-3 ongazenza ukuze uthole umuntu ozolala naye"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "challenges123",
+      "indice": 105,
+      "original": "Yisho izindawo ezi-3 ozofaka kuzo izitho zakho zangasese namhlanje ebusuku",
+      "propuesta": "Yisho izindawo ezi-3 ozofaka kuzo ipipi lakho namhlanje ebusuku"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "challenges123",
+      "indice": 106,
+      "original": "Yisho izindawo ezingajwayelekile ezi-3 zoku-masturbate-a",
+      "propuesta": "Yisho izindawo ezingajwayelekile ezi-3 zokuzishaya indlwabu"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "challenges123",
+      "indice": 108,
+      "original": "Yisho izindlela ezi-3 zokubhekana ne-morning wood",
+      "propuesta": "Yisho izindlela ezi-3 zokubhekana nepipi eliqhanyelwe ekuseni"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "challenges123",
+      "indice": 115,
+      "original": "Yisho izikhathi ezi-3 lapho uvumela i-date yakho ukuthi ikhokhe",
+      "propuesta": "Yisho izikhathi ezi-3 lapho wavumela umuntu obuphuma naye ukuthi akhokhe"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "challenges123",
+      "indice": 117,
+      "original": "Yisho izikhathi ezifanele ezi-3 zoku-masturbate-a",
+      "propuesta": "Yisho izikhathi ezifanele ezi-3 zokuzishaya indlwabu"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "challenges123",
+      "indice": 121,
+      "original": "Yisho izizathu ezi-3 zokuzulazula e-club ufuna umuntu ozo-hookup naye",
+      "propuesta": "Yisho izizathu ezi-3 zokuzulazula ekilabhini ufuna umuntu ozothandana naye"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "challenges123",
+      "indice": 126,
+      "original": "Yisho izizathu ezi-3 zokuya kwi-dating show",
+      "propuesta": "Yisho izizathu ezi-3 zokuya ohlelweni lukamabonakude lokutholana kwezithandani"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "challenges123",
+      "indice": 128,
+      "original": "Yisho izizathu ezi-3 zokuba nama-hemorrhoid",
+      "propuesta": "Yisho izizathu ezi-3 zokuba namathumba endunu"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "challenges123",
+      "indice": 129,
+      "original": "Yisho izizathu ezi-3 zokuya kwi-date nendoda eneminyaka engu-85",
+      "propuesta": "Yisho izizathu ezi-3 zokuphola nendoda eneminyaka engu-85"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "challenges123",
+      "indice": 130,
+      "original": "Yisho izizathu ezi-3 zokuthola i-erection e-funeral home",
+      "propuesta": "Yisho izizathu ezi-3 zokuthi ipipi liqhanyelwe endaweni yokugcinwa kwezidumbu"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "challenges123",
+      "indice": 131,
+      "original": "Yisho izinto ezi-3 ongazifaka kwi-plumber's crack",
+      "propuesta": "Yisho izinto ezi-3 ongazifaka emfantwini wezinqe zomuntu ogobayo ibhulukwe lakhe lehle"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "challenges123",
+      "indice": 135,
+      "original": "Yisho abantu aba-3 ongabenza nabo i-porn movie",
+      "propuesta": "Yisho abantu aba-3 ongaqopha nabo ifilimu yocansi"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "challenges123",
+      "indice": 136,
+      "original": "Yisho abantu aba-3 abadinga kabi i-hair transplant",
+      "propuesta": "Yisho abantu aba-3 abadinga kakhulu ukufakelwa izinwele"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "challenges123",
+      "indice": 139,
+      "original": "Yisho ama-offer ama-3 ongawamukela ngokushesha uthi 'yebo'",
+      "propuesta": "Yisho iziphakamiso ezi-3 ongazemukela masinyane uthi 'yebo'"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "challenges123",
+      "indice": 141,
+      "original": "Yisho izinto ezi-3 ezimbi njengokukaka bese uthola ukuthi ayikho i-toilet paper",
+      "propuesta": "Yisho izinto ezi-3 ezimbi njengokukaka bese uthola ukuthi alikho iphepha lasendlini yangasese"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "challenges123",
+      "indice": 144,
+      "original": "Yisho izizathu ezi-3 zokuletha ibhotela kwi-date yakho elandelayo nomuntu owamazi nge-app",
+      "propuesta": "Yisho izizathu ezi-3 zokuletha ibhotela lapho uzophola khona nomuntu omazi ku-Tinder"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "challenges123",
+      "indice": 145,
+      "original": "Yisho izizathu ezi-3 zokufaka ipipi lakho ku-chocolate fountain",
+      "propuesta": "Yisho izizathu ezi-3 zokufaka ipipi lakho emthonjeni kashokoledi"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "challenges123",
+      "indice": 148,
+      "original": "Yisho izizathu ezi-3 zokufihlela umuntu ama-story akho ezinkundleni zokuxhumana",
+      "propuesta": "Yisho izizathu ezi-3 zokufihlela umuntu ama-story akho ku-Instagram"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "challenges123",
+      "indice": 150,
+      "original": "Yisho izizathu ezi-3 zokuvula ikhasi elikhokhelwayo le-adult content",
+      "propuesta": "Yisho izizathu ezi-3 zokuvula i-akhawunti ye-OnlyFans"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "challenges123",
+      "indice": 151,
+      "original": "Yisho izizathu ezi-3 zokuthatha umsebenzi wesikhashana wokudayisa ama-bracelet olwandle",
+      "propuesta": "Yisho izizathu ezi-3 zokuthatha umsebenzi wesikhashana wokudayisa amasongo olwandle"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "challenges123",
+      "indice": 152,
+      "original": "Yisho izizathu ezi-3 zokuthi kungani ikhasi le-adult content elikhokhelwayo lomdlali ongakwesobunxele lingaba ne-potential enkulu",
+      "propuesta": "Yisho izizathu ezi-3 zokuthi kungani i-akhawunti ye-OnlyFans yomdlali ongakwesobunxele ingaphumelela kakhulu"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "challenges123",
+      "indice": 153,
+      "original": "Yisho izizathu ezi-3 zokuthi kungani umuntu ekushiye ku-read",
+      "propuesta": "Yisho izizathu ezi-3 zokuthi kungani umuntu efunde umlayezo wakho wangakuphenduli"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "Yisho izizathu ezi-3 zokuwela uye kolunye uhlangothi lomgwaqo",
+      "propuesta": "Yisho izizathu ezi-3 zokuthi ungathandana nomuntu wobulili obufana nobakho"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "challenges123",
+      "indice": 157,
+      "original": "Yisho ama-reaction ama-3 uma ubanjwa u-cheat-a",
+      "propuesta": "Yisho izindlela ezi-3 ongasabela ngazo uma ubanjwa ukopela isithandwa sakho"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "challenges123",
+      "indice": 159,
+      "original": "Yisho imithetho eyisisekelo emi-3 yokwenza i-friends with benefits isebenze",
+      "propuesta": "Yisho imithetho eyisisekelo emi-3 yokuthi ubungani obunocansi busebenze"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "challenges123",
+      "indice": 161,
+      "original": "Yisho ama-series ama-3 ocabanga ukuthi afanelwe ama-season engeziwe",
+      "propuesta": "Yisho uchungechunge lwezinhlelo ezintathu ocabanga ukuthi lufanele izinkathi ezengeziwe"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "challenges123",
+      "indice": 165,
+      "original": "Yisho izindlela ezi-3 zokungena e-nightclub ungakhokhi",
+      "propuesta": "Yisho izindlela ezi-3 zokungena ekilabhini yasebusuku ungakhokhi"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "challenges123",
+      "indice": 166,
+      "original": "Yisho ama-technique ama-3 okwenza ipipi libe likhulu",
+      "propuesta": "Yisho izindlela ezi-3 zokwenza ipipi libe likhulu"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "challenges123",
+      "indice": 168,
+      "original": "Yisho ama-test ama-3 okufanele aphume negative",
+      "propuesta": "Yisho izinhlobo ezintathu zokuhlolwa okufanele zibonise ukuthi akukho lutho olutholakele"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "challenges123",
+      "indice": 171,
+      "original": "Yisho ukusetshenziswa okungajwayelekile oku-3 kwe-electric toothbrush",
+      "propuesta": "Yisho ukusetshenziswa okungajwayelekile oku-3 kwebhulashi lamazinyo elisebenza ngogesi"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "challenges123",
+      "indice": 172,
+      "original": "Yisho izinto ezi-3 ongazenza nge-shower head",
+      "propuesta": "Yisho izinto ezi-3 ongazenza ngekhanda leshawa"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "challenges123",
+      "indice": 173,
+      "original": "Yisho okuhle oku-3 kokuya e-brothel nobaba wakho",
+      "propuesta": "Yisho okuhle oku-3 kokuya endlini yezifebe nobaba wakho"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "challenges123",
+      "indice": 174,
+      "original": "Yisho okuhle oku-3 kokudating-a umuntu omfushane",
+      "propuesta": "Yisho okuhle oku-3 kokuthandana nomuntu omfushane"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "challenges123",
+      "indice": 175,
+      "original": "Yisho okuhle oku-3 kokudating-a umuntu ongaboni",
+      "propuesta": "Yisho okuhle oku-3 kokuthandana nomuntu ongaboni"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "challenges123",
+      "indice": 179,
+      "original": "Yisho izindawo ezimbi kakhulu ezi-3 zokuqopha i-porn",
+      "propuesta": "Yisho izindawo ezimbi kakhulu ezi-3 zokuqopha ifilimu yocansi"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "challenges123",
+      "indice": 180,
+      "original": "Yisho ukusetshenziswa okuyinhloko oku-3 kwe-petroleum jelly",
+      "propuesta": "Yisho ukusetshenziswa okuyinhloko oku-3 kweVaseline"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "challenges123",
+      "indice": 184,
+      "original": "Vuma ama-mess ama-3 owazifaka kuwo wase uzisola kamuva",
+      "propuesta": "Vuma izinkinga ezintathu owazifaka kuzo wase uzisola kamuva"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "challenges123",
+      "indice": 186,
+      "original": "Nikeza ama-tip ama-3 okufaka womabili amasende emlonyeni ngesikhathi esisodwa",
+      "propuesta": "Nikeza amacebiso amathathu okufaka womabili amasende emlonyeni kanye kanye"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "challenges123",
+      "indice": 191,
+      "original": "Nikeza izizathu ezi-3 zokwenza i-quickie khona lapha, manje",
+      "propuesta": "Nikeza izizathu ezi-3 zokwenza ucansi olusheshayo khona lapha, manje"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "challenges123",
+      "indice": 194,
+      "original": "Nikeza izizathu ezi-3 zokukhuluma nge-messaging app",
+      "propuesta": "Nikeza izizathu ezi-3 zokuxhumana nge-Telegram"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "challenges123",
+      "indice": 199,
+      "original": "Nikeza izizathu ezi-3 zokungapost-i izithombe nomuntu wakho ezinkundleni zokuxhumana",
+      "propuesta": "Nikeza izizathu ezi-3 zokungafaki izithombe zakho nesithandwa sakho ezinkundleni zokuxhumana"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "challenges123",
+      "indice": 201,
+      "original": "Nikeza izizathu ezi-3 zokuhamba unqunu e-retirement home",
+      "propuesta": "Nikeza izizathu ezi-3 zokuhamba unqunu ekhaya lasebekhulile"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "challenges123",
+      "indice": 202,
+      "original": "Nikeza izizathu ezi-3 zokuxolela noma ukuchaza ukuthi awukwazanga ukuvuka",
+      "propuesta": "Nikeza izizathu ezi-3 zokuxolela noma ukuchaza ukuthi kungani ipipi lingavukanga"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "challenges123",
+      "indice": 204,
+      "original": "Nikeza izizathu ezi-3 zokusebenzisa private browsing efonini yakho",
+      "propuesta": "Nikeza izizathu ezi-3 zokuphequlula i-inthanethi ngasese efonini yakho"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    100
+    205
   ]
 }
 <!-- AUDIT-END -->
