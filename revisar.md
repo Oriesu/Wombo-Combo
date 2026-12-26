@@ -248,13 +248,35 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     "non_ios/game_data_en_world.json": "442c4bc6e33d4b8663bbd7d4340e2fd42db11428"
   },
   "revisado": {
-    "ios": {},
+    "ios": {
+      "frikiQuestions": [
+        [
+          0,
+          21
+        ]
+      ]
+    },
     "non_ios": {}
   },
-  "cambios": [],
+  "cambios": [
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "frikiQuestions",
+      "indice": 2,
+      "original": "輪流講飲茶會食到嘅點心、燒味、糖水或者其他本地美食",
+      "propuesta": "輪流講粵港澳嘅地道美食"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "frikiQuestions",
+      "indice": 11,
+      "original": "輪流講桌游",
+      "propuesta": "輪流講桌上遊戲"
+    }
+  ],
   "siguiente": [
     "ios",
-    "frikiQuestions",
+    "challenges123",
     0
   ]
 }
