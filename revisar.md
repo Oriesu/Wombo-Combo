@@ -302,6 +302,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           299
         ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
+        ]
       ]
     },
     "non_ios": {}
@@ -3820,11 +3826,207 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 294,
       "original": "胡蘿蔔",
       "propuesta": "紅蘿蔔"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "impostorSimilares",
+      "indice": 10,
+      "original": "壁毯",
+      "propuesta": "地氈"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "impostorSimilares",
+      "indice": 48,
+      "original": "望遠鏡",
+      "propuesta": "雙筒望遠鏡"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "impostorSimilares",
+      "indice": 52,
+      "original": "無尾熊",
+      "propuesta": "樹熊"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "impostorSimilares",
+      "indice": 60,
+      "original": "可可飲料",
+      "propuesta": "可可粉"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "impostorSimilares",
+      "indice": 69,
+      "original": "酪梨",
+      "propuesta": "牛油果"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "impostorSimilares",
+      "indice": 75,
+      "original": "抽屜櫃",
+      "propuesta": "床頭櫃"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "impostorSimilares",
+      "indice": 79,
+      "original": "私人密碼",
+      "propuesta": "PIN碼"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "impostorSimilares",
+      "indice": 84,
+      "original": "叉子",
+      "propuesta": "叉"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "impostorSimilares",
+      "indice": 88,
+      "original": "矯正醫師",
+      "propuesta": "箍牙醫生"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "impostorSimilares",
+      "indice": 101,
+      "original": "健行",
+      "propuesta": "行山"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "impostorSimilares",
+      "indice": 119,
+      "original": "攝影記者",
+      "propuesta": "攝錄師"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "impostorSimilares",
+      "indice": 127,
+      "original": "草蝦",
+      "propuesta": "小龍蝦"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "impostorSimilares",
+      "indice": 138,
+      "original": "烏克麗麗",
+      "propuesta": "ukulele"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "impostorSimilares",
+      "indice": 163,
+      "original": "豹子",
+      "propuesta": "豹"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "impostorSimilares",
+      "indice": 167,
+      "original": "橙汁",
+      "propuesta": "橙味汽水"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "impostorSimilares",
+      "indice": 175,
+      "original": "護理師",
+      "propuesta": "護士"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "impostorSimilares",
+      "indice": 177,
+      "original": "蛤蜊",
+      "propuesta": "蜆"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "impostorSimilares",
+      "indice": 185,
+      "original": "濃縮咖啡",
+      "propuesta": "espresso"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "impostorSimilares",
+      "indice": 186,
+      "original": "直排輪",
+      "propuesta": "滾軸溜冰鞋"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "impostorSimilares",
+      "indice": 188,
+      "original": "蒼蠅",
+      "propuesta": "烏蠅"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "impostorSimilares",
+      "indice": 256,
+      "original": "鮪魚",
+      "propuesta": "吞拿魚"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "impostorSimilares",
+      "indice": 263,
+      "original": "軍艦",
+      "propuesta": "輪船"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "impostorSimilares",
+      "indice": 267,
+      "original": "椅子",
+      "propuesta": "椅"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "impostorSimilares",
+      "indice": 269,
+      "original": "芝士蛋糕",
+      "propuesta": "酥皮西餅"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "impostorSimilares",
+      "indice": 276,
+      "original": "魟魚",
+      "propuesta": "魔鬼魚"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "impostorSimilares",
+      "indice": 283,
+      "original": "港鐵",
+      "propuesta": "地鐵"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "impostorSimilares",
+      "indice": 284,
+      "original": "薩克斯風",
+      "propuesta": "色士風"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "impostorSimilares",
+      "indice": 299,
+      "original": "沙冰",
+      "propuesta": "奶昔"
     }
   ],
   "siguiente": [
-    "ios",
-    "impostorSimilares",
+    "non_ios",
+    "rules",
     0
   ]
 }
