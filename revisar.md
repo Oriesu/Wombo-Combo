@@ -352,6 +352,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           128
         ]
+      ],
+      "beber": [
+        [
+          0,
+          87
+        ]
       ]
     }
   },
@@ -26843,11 +26849,627 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 128,
       "original": "وهلهر درینکگهولیس: یککی تاپهره بالونیشیپ یوزبې-یوز دورونگ. ستهکهنلهری گوتهرمهک وچون ېستهفېته ېدینگ. بیرینچی تهمهملهن گوروه اینی یوتهدی",
       "propuesta": "والار درینک‌غولیس: ایکی گوروه‌گه بولنیب یوزمه‌یوز تورینگلر. ستکان‌لرینگیزنی ایچب توگتیش اوچون نوبه‌ت بیلن مسابقه قیلینگلر. بیرینچی توگتگن گوروه اوییننی یوتادی"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "beber",
+      "indice": 0,
+      "original": "---- بیلهن باتتلې فلیپ قیل. بیرینچی بهشهرهن بېیلېکې یچیریېر",
+      "propuesta": "---- بیلن بوتلکه‌نی هوا‌ده آیلنتیریب تیک توشیرینگلر. بیرینچی قیلگن ایکینچی‌سیگه ایچیرسین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "beber",
+      "indice": 1,
+      "original": "ههممه دېمینگیزی توتونگ. ېنگ سانگکی نهفهس الگهن هدهمدهن باشقه ههممه یچهدی",
+      "propuesta": "همّه‌نگیز نفسینگیزنی توتینگلر. انگ آخیرگی نفس آلگن آدم‌دن باشقه همّه ایچسین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "beber",
+      "indice": 2,
+      "original": "#### قولتوم یچ; ۉنگینگدهگی بیر قولتوم کهم, ونینگ سهگیندهکی یهنه بیر قولتوم کهم یچسین, 0-ه گهچه دااهم ېدینگ",
+      "propuesta": "#### قولتوم ایچ؛ اونگینگده‌گی بیر قولتوم کم، اونینگ اونگیده‌گی ینه بیر قولتوم کم ایچسین. 0-گه‌چه داوم ایتینگلر"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "beber",
+      "indice": 3,
+      "original": "ازونگکی ېمهس ستهکهندهن 2 قولتوم یچ",
+      "propuesta": "اۉزینگ‌نیکی بولماگن ستکان‌دن 2 قولتوم ایچ"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "beber",
+      "indice": 4,
+      "original": "شو یېرده بیرینینگ هدی جوده یامان دېب فیکر قیلهدیگهن بۉلسهنگ 3 قولتوم یچ",
+      "propuesta": "بو یرده‌گی بیر آدم‌نینگ اسمی جوده یامان دیب اویله‌سنگ 3 قولتوم ایچ"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "beber",
+      "indice": 5,
+      "original": "6 قولتوم یچ; چېپینگدېکی 5, ونینگ چېپیندېکی 4 وی شېیلې 0-ه گهچه",
+      "propuesta": "6 قولتوم ایچ؛ چپینگده‌گی 5، اونینگ چپیده‌گی 4 و شو طرزده 0-گه‌چه داوم ایت"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "beber",
+      "indice": 6,
+      "original": "تېلېفانگه ېنگ قهرهم ادهم یچسین",
+      "propuesta": "تلفونگه انگ معتاد آدم ایچسین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "beber",
+      "indice": 7,
+      "original": "ېنگ وزین بایلی ادهم یچسین",
+      "propuesta": "بوی‌نینگ انگ بلند‌ی ایچسین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "beber",
+      "indice": 8,
+      "original": "کۉپراق گیسگه بایلی ادهم یچسین, بېلکی یسلی سوو کهبی گیممهتلی بالهر",
+      "propuesta": "انگ پست بوی‌لی آدم ایچسین؛ یخشی نرسه‌لر کیچیک ایدیش‌لرده بوله‌دی"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "beber",
+      "indice": 9,
+      "original": "کۉپراق بېسدېشجېنگ ادهم یچسین",
+      "propuesta": "انگ مسابقه‌چی آدم ایچسین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "beber",
+      "indice": 10,
+      "original": "کۉپراق بېتگېلشیک ادهم یچسین",
+      "propuesta": "انگ خونوک آدم ایچسین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "beber",
+      "indice": 11,
+      "original": "کۉپراق ااهدهن ادهم یچسین",
+      "propuesta": "انگ چیرایلی آدم ایچسین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "beber",
+      "indice": 12,
+      "original": "کۉپراق گیسگهنچ ادهم یچسین",
+      "propuesta": "انگ بخیل آدم ایچسین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "beber",
+      "indice": 13,
+      "original": "کۉپراق یامان هیتدیم هیتهدیگهن یچسین",
+      "propuesta": "انگ یامان قوشیق آیته‌دیگن آدم ایچسین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "beber",
+      "indice": 14,
+      "original": "کۉپراق کۉپ یییېن یچسین",
+      "propuesta": "انگ کوپ تاماق ییه‌دیگن آدم ایچسین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "beber",
+      "indice": 15,
+      "original": "سېکس وچون کۉپراق ومیتسیز ادهم یچسین",
+      "propuesta": "سکس قیلیشگه انگ کوپ اورینه‌دیگن آدم ایچسین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "beber",
+      "indice": 16,
+      "original": "یهکینده هیریلیشهن ادهم یچسین",
+      "propuesta": "انگ یقینده شریکیدن آیرلگن آدم ایچسین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "beber",
+      "indice": 17,
+      "original": "هیتدیم-سهز تهگهمی کۉپراق یامان ادهم یچسین",
+      "propuesta": "موسیقی ذوقی انگ یامان آدم ایچسین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "beber",
+      "indice": 18,
+      "original": "کۉپراق هنگسهت گولیېن ادهم یچسین",
+      "propuesta": "انگ آسان کوله‌دیگن آدم ایچسین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "beber",
+      "indice": 19,
+      "original": "ېلمیدهمه «5 مینوتدهن بهرهرین» دیییېن ادهم یچسین",
+      "propuesta": "هر دایم «5 دقیقه‌ده کِله‌من» دیه‌دیگن آدم ایچسین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "beber",
+      "indice": 20,
+      "original": "ههر مېییلنهمه گاشولیهن ادهم یچسین",
+      "propuesta": "هر بیر رِجه‌گه قوشله‌دیگن آدم ایچسین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "beber",
+      "indice": 21,
+      "original": "هیتدیم-سهز تهگهمی کۉپراق یهخشی ادهم یچسین",
+      "propuesta": "موسیقی ذوقی انگ یخشی آدم ایچسین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "beber",
+      "indice": 22,
+      "original": "توغیلگهن گونی کۉپراق یهکین ادهم یچسین",
+      "propuesta": "توغیلگن کونی انگ یقین آدم ایچسین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "beber",
+      "indice": 23,
+      "original": "ېنگ سانگکی نهوبهت ۉز سېوگیلیسی بالمهدیک بیرینی اپېن ادهم یچسین",
+      "propuesta": "انگ آخیرگی شریکیدن باشقه آدم‌نی اوپگن آدم ایچسین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "beber",
+      "indice": 24,
+      "original": "ېنگ سانگکی نهوبهت پرېزېراهتیا ساهت الگهن ادهم یچسین",
+      "propuesta": "انگ آخیرگی کاندوم ساتیب آلگن آدم ایچسین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "beber",
+      "indice": 25,
+      "original": "ېنگ سانگکی نهوبهت خهبهر یبېرېن ادهم یچسین",
+      "propuesta": "انگ آخیرگی متنلی پیام یوبارگن آدم ایچسین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "beber",
+      "indice": 26,
+      "original": "ېنگ سانگکی نهوبهت مهشینده سېکس قیلگهن ادهم یچسین",
+      "propuesta": "انگ آخیرگی ماشین‌ده سکس قیلگن آدم ایچسین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "beber",
+      "indice": 27,
+      "original": "ېنگ سانگکی نهوبهت پارنا کۉرگهن ادهم یچسین",
+      "propuesta": "انگ آخیرگی پورنو کورگن آدم ایچسین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "beber",
+      "indice": 28,
+      "original": "ېنگ سانگکی نهوبهت وچ ادهم بۉلیب اپوشېن ادهم یچسین",
+      "propuesta": "انگ آخیرگی اوچ نفر بولیب اوپیشگن آدم ایچسین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "beber",
+      "indice": 29,
+      "original": "کۉپراق مهست ادهم یچسین",
+      "propuesta": "انگ مست آدم ایچسین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "beber",
+      "indice": 30,
+      "original": "کۉپراق کهم مهست ادهم یچسین",
+      "propuesta": "انگ کم مست آدم ایچسین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "beber",
+      "indice": 31,
+      "original": "تېلېفانینگدهکی ههر اکهلمهدیک بیلدیریش وچون بیر قولتوم یچ",
+      "propuesta": "تلفونینگده‌گی هر اوقیلمه‌گن اعلان اوچون 1 قولتوم ایچ"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "beber",
+      "indice": 32,
+      "original": "کۉپراق یامان یسلی ادهم یچسین",
+      "propuesta": "انگ یامان هیدلی آدم ایچسین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "beber",
+      "indice": 33,
+      "original": "کۉپراق کۉپ فلیرت قیلهدیگهن ادهم یچسین",
+      "propuesta": "انگ کوپ گپ اتیشیب موفق بوله‌دیگن آدم ایچسین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "beber",
+      "indice": 34,
+      "original": "هک جارهپ گېییېن یچسین",
+      "propuesta": "آق جوراب کییگن‌لر ایچسین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "beber",
+      "indice": 35,
+      "original": "شیپبیک گېییېن یچسین",
+      "propuesta": "شیپک کییگن‌لر ایچسین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "beber",
+      "indice": 36,
+      "original": "ېنگ گیممهت کیییم-ېشیکلی ادهم یچسین",
+      "propuesta": "انگ قیمّت کییم کییگن آدم ایچسین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "beber",
+      "indice": 37,
+      "original": "ېنگ بېت یچکی ېشیکلی ادهم یچسین",
+      "propuesta": "انگ خونوک ایچ کییم کییگن آدم ایچسین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "beber",
+      "indice": 38,
+      "original": "ېنگ جینسیی یچکی ېشیکلی ادهم یچسین",
+      "propuesta": "انگ جذاب ایچ کییم کییگن آدم ایچسین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "beber",
+      "indice": 39,
+      "original": "ېنگ وزاق وهقت بېری سېکس ېتمېدیک ادهم یچسین",
+      "propuesta": "انگ اوزاق وقت سکس قیلمه‌گن آدم ایچسین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "beber",
+      "indice": 40,
+      "original": "یچېسی گېلیېن یچسین",
+      "propuesta": "ایچگسی کِلگن آدم ایچسین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "beber",
+      "indice": 41,
+      "original": "کۉپراق گیجیگېنیېن ادهم یچسین",
+      "propuesta": "انگ آسان قی‌تیقله‌نه‌دیگن آدم ایچسین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "beber",
+      "indice": 42,
+      "original": "سهچی کۉپراق وزین ادهم یچسین",
+      "propuesta": "ساچی انگ اوزون آدم ایچسین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "beber",
+      "indice": 43,
+      "original": "هگزی کۉپراق جینسیی ادهم یچسین",
+      "propuesta": "آغزی انگ جذاب آدم ایچسین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "beber",
+      "indice": 44,
+      "original": "مهنگلهیی کۉپراق کهتته ادهم یچسین",
+      "propuesta": "پیشانه‌سی انگ کته آدم ایچسین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "beber",
+      "indice": 45,
+      "original": "گولهگی کۉپراق کهتته ادهم یچسین",
+      "propuesta": "قولاغی انگ کته آدم ایچسین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "beber",
+      "indice": 46,
+      "original": "الدینگی سایگولیلېری کۉپراق بېتگېلشیک ادهم یچسین",
+      "propuesta": "اولدینگی شریک‌لری انگ خونوک آدم ایچسین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "beber",
+      "indice": 47,
+      "original": "کۉپراق یامان گېیینیېن ادهم یچسین",
+      "propuesta": "انگ یامان کیینه‌دیگن آدم ایچسین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "beber",
+      "indice": 48,
+      "original": "فوتبال جهنکایېرلېری یچسین",
+      "propuesta": "فوتبال طرفدارلری ایچسین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "beber",
+      "indice": 49,
+      "original": "Chekuvchilar ichishadi",
+      "propuesta": "سیگار چِکه‌دیگن‌لر ایچسین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "beber",
+      "indice": 50,
+      "original": "سپارت زهلی موشدهکلهری یچسین",
+      "propuesta": "سپورت زالی‌نینگ دائمی مشتری‌لری ایچسین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "beber",
+      "indice": 51,
+      "original": "شو کون سېکس قیلیش یسلېیېنلهر یچسین, بالجهکدیگینه ینهنیهنلهر 2 قولتوم یچسین",
+      "propuesta": "بو کون سکس قیلمقچی بولگن‌لر ایچسین. حقیقتن بوله‌دی دیب اویله‌سلر 2 قولتوم ایچسینلر"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "beber",
+      "indice": 52,
+      "original": "Baliq burjidagi odamlar ichishadi",
+      "propuesta": "حوت برجیده توغیلگن‌لر ایچسین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "beber",
+      "indice": 53,
+      "original": "بایی 1,75 مېتردېن وزینلهر یچسین",
+      "propuesta": "بویی 1,75 متر‌دن بلند‌لر ایچسین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "beber",
+      "indice": 54,
+      "original": "بایی 1,75 مېتردېن گیسگهلهر یچسین",
+      "propuesta": "بویی 1,75 متر‌دن پست‌لر ایچسین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "beber",
+      "indice": 55,
+      "original": "سهکگهلی بالهنلهرینگ هېممېسی یچسین",
+      "propuesta": "هر خیل ساقال‌لی‌لر ایچسین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "beber",
+      "indice": 56,
+      "original": "سوروجیلیک شهههدهتنهمهسی بۉلگهنلهر یچسین",
+      "propuesta": "ماشین هایده‌ش رخصت‌نامه‌سی بار‌لر ایچسین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "beber",
+      "indice": 57,
+      "original": "بویره سهچلیلهر یچسین",
+      "propuesta": "جینگله ساچلی‌لر ایچسین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "beber",
+      "indice": 58,
+      "original": "هکه-وکه-گهریندهشی بۉلگهنلهر یچسین",
+      "propuesta": "اکه‌اوکه‌سی یا آپه‌سینگلسی بار‌لر ایچسین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "beber",
+      "indice": 59,
+      "original": "Mobil ekrani singan yoki tirnalganlar ichishadi",
+      "propuesta": "تلفون ایکرانی سینیق یا تیرنلگن‌لر ایچسین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "beber",
+      "indice": 60,
+      "original": "ای ههیاهنی بۉلگهنلهر یچسین",
+      "propuesta": "اۉی حیوانی بار‌لر ایچسین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "beber",
+      "indice": 61,
+      "original": "پیرسینگی بۉلگهنلهر یچسین",
+      "propuesta": "پیرسینگی بار‌لر ایچسین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "beber",
+      "indice": 62,
+      "original": "تهتویرلېمېسی بۉلگهنلهر یچسین",
+      "propuesta": "تتوسی بار‌لر ایچسین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "beber",
+      "indice": 63,
+      "original": "Yolg'iz odamlar ichishadi",
+      "propuesta": "شریک‌ی یوغ‌لر ایچسین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "beber",
+      "indice": 64,
+      "original": "وزاق هرهلیک گهتنهشیکلهرینی بهشدهن گېچیرېن ادهم یچسین",
+      "propuesta": "اوزاق اَرلیک مناصبتی بولگن‌لر ایچسین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "beber",
+      "indice": 65,
+      "original": "3-دهن کۉپ تهتویرلېمېسی بۉلگهنلهر یچسین",
+      "propuesta": "3-دن کوپ تتوسی بار‌لر ایچسین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "beber",
+      "indice": 66,
+      "original": "هدینده ه ههرفی بۉلگهنلهر یچسین",
+      "propuesta": "اسمیده «ا» حرفی بار‌لر ایچسین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "beber",
+      "indice": 67,
+      "original": "هدینده ې ههرفی بۉلگهنلهر یچسین",
+      "propuesta": "اسمیده «ه» حرفی بار‌لر ایچسین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "beber",
+      "indice": 68,
+      "original": "هدینده ی ههرفی بۉلگهنلهر یچسین",
+      "propuesta": "اسمیده «ی» حرفی بار‌لر ایچسین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "beber",
+      "indice": 69,
+      "original": "هدینده ا ههرفی بۉلگهنلهر یچسین",
+      "propuesta": "اسمیده «ۉ» حرفی بار‌لر ایچسین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "beber",
+      "indice": 70,
+      "original": "هدینده و ههرفی بۉلگهنلهر یچسین",
+      "propuesta": "اسمیده «و» حرفی بار‌لر ایچسین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "beber",
+      "indice": 71,
+      "original": "مېندېن باشقه ههممه یچسین",
+      "propuesta": "مېندن باشقه همّه ایچسین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "beber",
+      "indice": 72,
+      "original": "بو یهخشی ییگنهنیشیگی بېللېمېک وچون هېممېمیز بیلې تاست هیدهلینگ",
+      "propuesta": "بو چیرایلی یغین اوچون همّه‌میز بیرگه تزوم آیتیب ایچه‌لیک"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "beber",
+      "indice": 73,
+      "original": "کېیینگی گېزېگدې گولېنلهر وی الهری گولدورېنلهر یچسین",
+      "propuesta": "کِینگی نوبه‌تده کولگن‌لر و اولرنی کولدیرگن‌لر ایچسین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "beber",
+      "indice": 74,
+      "original": "یېر لهاه! یېردېن ېنگ اخیرگی هیهگینی گهلدیرهن یچگیسینی توگهتسین",
+      "propuesta": "یر لاوا! یردن انگ آخیرگی یوقاریگه چیققن آدم ستکانینی توگتسین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "beber",
+      "indice": 75,
+      "original": "گهره سهچلیلهر یچسین",
+      "propuesta": "قاره ساچلی‌لر ایچسین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "beber",
+      "indice": 76,
+      "original": "80 کگ-دهن هگیرلهر یچگیسینی توگهتسین",
+      "propuesta": "80 کیلوگرام‌دن آغیر‌لر ستکانینی توگتسین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "beber",
+      "indice": 77,
+      "original": "70 کگ-دهن یېنگیللهر یچسین",
+      "propuesta": "70 کیلوگرام‌دن ینگلی‌لر ایچسین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "beber",
+      "indice": 78,
+      "original": "سېوگیلیسی بۉلگهنلهر یچسین",
+      "propuesta": "شریکی بار‌لر ایچسین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "beber",
+      "indice": 79,
+      "original": "هچیک تېنلیلهر یچسین",
+      "propuesta": "آچ رنگ‌لی تِری‌سی بارلر ایچسین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "beber",
+      "indice": 80,
+      "original": "سهری سهچلیلهر یچسین",
+      "propuesta": "ساریق ساچلی‌لر ایچسین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "beber",
+      "indice": 81,
+      "original": "ههممه ایونچیلهرینگ فهمیلییهسینی هیت. ههر خهتا وچون یچ",
+      "propuesta": "همّه اویینچیلر‌نینگ فامیلیه‌سینی آیت. هر خطا اوچون 1 قولتوم ایچ"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "beber",
+      "indice": 82,
+      "original": "بیر فیلم هیت. گارمېدیکلهر یچسین",
+      "propuesta": "بیر فیلم اسمینی آیت. کورمه‌گن‌لر ایچسین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "beber",
+      "indice": 83,
+      "original": "بېییک اکجېلی هیهکگهپ گېییېن یچسین",
+      "propuesta": "بلند آکچه‌لی آیاق کییم کییگن‌لر ایچسین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "beber",
+      "indice": 84,
+      "original": "ساهت دهکینیهن بۉلسهنگ یچ",
+      "propuesta": "ساعت تققن بولسنگ ایچ"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "beber",
+      "indice": 85,
+      "original": "یوزوک دهکینیهن بۉلسهنگ یچ",
+      "propuesta": "اوزوک تققن بولسنگ ایچ"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "beber",
+      "indice": 86,
+      "original": "تېلېفانینگ گارونیېن یېرده بۉلسه یچ",
+      "propuesta": "تلفونینگ کورینه‌دیگن جای‌ده بولسه ایچ"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "beber",
+      "indice": 87,
+      "original": "ههممه الدینگی گېزېگدې نېچه یچېن بۉلسه شانچه یهنه یچسین",
+      "propuesta": "همّه اویینچیلر آلدینگی دورده نِچه ایچگن بولسه ینه شونچه ایچسین"
     }
   ],
   "siguiente": [
     "non_ios",
-    "beber",
+    "yoNuncaFrases",
     0
   ]
 }
