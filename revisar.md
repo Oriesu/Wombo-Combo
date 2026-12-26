@@ -270,7 +270,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "preferencias": [
         [
           0,
-          74
+          145
         ]
       ]
     },
@@ -2845,12 +2845,453 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 74,
       "original": "Would you rather have every small child point at you and cry, or have every elderly person mistake you for someone who owes them money?",
       "propuesta": "Mwngz siengj lwgnyez raen mwngz cungj dawz fwngz ci mwngz caeuq daej, roxnaeuz bouxgeq raen mwngz cungj loek nyinhnaeuz mwngz dwg boux mbouj boiz cienz de?"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "preferencias",
+      "indice": 75,
+      "original": "Mwngz siengj sojmiz vunz cungj flat-earth roxnaeuz sojmiz vunz gwn doxgaiq bak hoj?",
+      "propuesta": "Mwngz siengj sojmiz vunz cungj sin naeuz aen deihgyouz dwg binz, roxnaeuz sojmiz vunz gwn gijgwn hai bak?"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "preferencias",
+      "indice": 76,
+      "original": "Mwngz siengj sojmiz contact gwnz WeChat moix baez mwngz haet cungj ndaej notification roxnaeuz moix baez mwngz sex ndaej notification?",
+      "propuesta": "Mwngz siengj sojmiz baengyoux gwnz WeChat moix baez mwngz haet cungj ndaej dunghci, roxnaeuz moix baez mwngz doxej ndaej dunghci?"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "preferencias",
+      "indice": 77,
+      "original": "Mwngz siengj meh mwngz sij erotic story mwngz dwg boux gyaeuj, roxnaeuz bohmeh doiqgvan miz aen vahgih lohsaek mwngz gwnz canhngwn?",
+      "propuesta": "Mwngz siengj meh mwngz sij gojsaeh singq aeu mwngz guh boux gyaeuj, roxnaeuz bohmeh doiqceij miz aen vahgih ndang lumj mwngz youq ndaw hong gwn haeux?"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "preferencias",
+      "indice": 78,
+      "original": "Mwngz siengj meh mwngz yungh rope raeq mwngz bae roxnaeuz moix seiz gaem mwngz youq ndaw aen fwngz?",
+      "propuesta": "Mwngz siengj meh mwngz yungh diuz cag raeq mwngz bae roxnaeuz moix seiz umj mwngz youq ndaw fwngz?"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "preferencias",
+      "indice": 79,
+      "original": "Mwngz siengj lauxbanj moq dwg ex heiq mwngz, roxnaeuz dwg boux mwngz bully seiz zungghag hix heiq mwngz?",
+      "propuesta": "Mwngz siengj lauxbanj moq dwg doiqceij gaeuq heiq mwngz, roxnaeuz dwg boux mwngz ciengz daj haenq seiz zungghag, de hix heiq mwngz?"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "preferencias",
+      "indice": 80,
+      "original": "Mwngz siengj doiqgvan guh sex seiz daej roxnaeuz fanz mwngz, fanz caen yak?",
+      "propuesta": "Mwngz siengj doiqceij doxej seiz daej roxnaeuz raeh mwngz, raeh naek gig?"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "preferencias",
+      "indice": 82,
+      "original": "Mwngz siengj doiqgvan vih boux doengz sex boux dangj yaengx mwngz roxnaeuz vih boux mbouj doengz sex?",
+      "propuesta": "Mwngz siengj doiqceij vih boux doengz singq caeuq de lizhai mwngz roxnaeuz vih boux mbouj doengz singq?"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "preferencias",
+      "indice": 83,
+      "original": "Mwngz siengj doiqgvan meiz seiz gwnz naj vunz goj mwngz «baobei», roxnaeuz miz aen voodoo doll mwngz seiz fanznaeuz couh yungh?",
+      "propuesta": "Mwngz siengj doiqceij moix seiz gwnz naj vunz heuh mwngz «lwg ndei gou», roxnaeuz miz aen vunzgyaj vih mwngz, seiz raeh dox couh guh mo gwnz de?"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "preferencias",
+      "indice": 84,
+      "original": "Mwngz siengj meiz baez sex doiqgvan couh daj aen daeh gwnz gyaeuj mwngz, roxnaeuz liux couh guh aen 'performance review'?",
+      "propuesta": "Mwngz siengj moix baez doxej doiqceij couh gya aen daeh gwnz gyaeuj mwngz, roxnaeuz doxej liux couh hawj mwngz daihfaensuq?"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "preferencias",
+      "indice": 85,
+      "original": "Mwngz siengj doiqgvan miz tattoo mingz ex mbouj siengj cik, roxnaeuz de ciengz haeuj mwngz tattoo mingz de?",
+      "propuesta": "Mwngz siengj doiqceij ndaemq mingz doiqceij gaeuq gwnz ndang mbouj siengj cawz, roxnaeuz de siengj hawj mwngz ndaemq mingz de gig lai?"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "preferencias",
+      "indice": 86,
+      "original": "Mwngz siengj doiqgvan miz boux lover de caen gyaez, roxnaeuz miz lai boux hoeng de mbouj gyaez bouxlawz?",
+      "propuesta": "Mwngz siengj doiqceij miz boux doiqcingz de caen gyaez, roxnaeuz miz lai lai boux hoeng de mbouj gyaez bouxlawz?"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "preferencias",
+      "indice": 87,
+      "original": "Would you rather have your shadow try to murder you three times a day, or suffer testicular torsion?",
+      "propuesta": "Mwngz siengj aen yingj mwngz moix ngoenz sawq daj mwngz dai sam baez, roxnaeuz song aen daengz saen mwngz genj daengz naengh?"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "preferencias",
+      "indice": 88,
+      "original": "Mwngz siengj fart meiz baez cungj sing lumj horn ci roxnaeuz piss seiz aeu hemq lumj Tarzan?",
+      "propuesta": "Mwngz siengj moix baez boq faiq sing lumj laxbah ceh roxnaeuz ndwi seiz aeu hemq lumj Tarzan?"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "preferencias",
+      "indice": 89,
+      "original": "Mwngz siengj boux ndaw in-law mwngz heiq mwngz daih, roxnaeuz de gyaez ndangdaej mwngz daih hawj raen ok?",
+      "propuesta": "Mwngz siengj boh roxnaeuz meh doiqceij heiq mwngz gig, roxnaeuz de gyaez ndangdaej mwngz gig hawj vunz raen ok?"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "preferencias",
+      "indice": 90,
+      "original": "Mwngz siengj reborn baenz lwgnyez ex roxnaeuz baenz duz ma ceiq vaiqloz gwnz seiqgyaiq?",
+      "propuesta": "Mwngz siengj sengdaeuj hix baenz lwgnyez doiqceij gaeuq roxnaeuz baenz duz ma ceiq angq gwnz seiqgyaiq?"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "preferencias",
+      "indice": 91,
+      "original": "Mwngz siengj rox moix baez bohmeh sex roxnaeuz hawj bohmeh rox moix baez mwngz sex?",
+      "propuesta": "Mwngz siengj rox moix baez bohmeh doxej roxnaeuz hawj bohmeh rox moix baez mwngz doxej?"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "preferencias",
+      "indice": 94,
+      "original": "Mwngz siengj caeuq vunz ranz baih daeuj gyaez—yawj ndaej doengzca hoeng de swi ndang caeuq miz ci—roxnaeuz aeu gaen song ci bus, metro caeuq hoezceij cij raen boux gyaez senghozd?",
+      "propuesta": "Mwngz siengj caeuq vunz ranz baih guh doiqceij, yawj bingzbiengz hoeng de swiqndang caeuq miz ceh, roxnaeuz aeu gaen song baksi, deihdeh caeuq fozceh cij raen boux mwngz gyaez ceiq lai?"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "preferencias",
+      "indice": 95,
+      "original": "Mwngz siengj youq gwnz cake roxnaeuz gwn cake?",
+      "propuesta": "Mwngz siengj naengh gwnz aen danhgauh roxnaeuz gwn aen danhgauh?"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "preferencias",
+      "indice": 96,
+      "original": "Mwngz siengj meiz baez bae toilet roxnaeuz masturbate cungj gamj vunz yawj?",
+      "propuesta": "Mwngz siengj moix baez bae gvanq roxnaeuz moix baez yungh fwngz guh singq bonjfaenh cungj gamj miz vunz yawj?"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "preferencias",
+      "indice": 97,
+      "original": "Mwngz siengj mbouj sim hawj internet 'cancel' mwngz roxnaeuz dajlaeng mbouj ndaej oral sex?",
+      "propuesta": "Mwngz siengj deng vunz gwnz vangj fuengj mbouj sim roxnaeuz yungjyenj mbouj ndaej vunz aeu bak guh singq hawj mwngz?"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "preferencias",
+      "indice": 98,
+      "original": "Mwngz siengj dang doengh boux cienz lai hoeng ndei, roxnaeuz dang doiqgvan boux vunz yak daih?",
+      "propuesta": "Mwngz siengj guh bouxnoih boux miz cienz lai hoeng simndei, roxnaeuz guh doiqceij boux vunz vaih gig?"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "preferencias",
+      "indice": 99,
+      "original": "Mwngz siengj bonjfaenh dang gafei hoeng mbouj miz vunz rox, roxnaeuz sojmiz vunz nyinhnaeuz mwngz gafei hoeng caen mbouj?",
+      "propuesta": "Mwngz siengj bonjfaenh daiq loekmingh hoeng mbouj miz vunz rox, roxnaeuz sojmiz vunz nyinhnaeuz mwngz daiq loekmingh hoeng caen mbouj?"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "preferencias",
+      "indice": 100,
+      "original": "Mwngz siengj invisible roxnaeuz ndaej mbin?",
+      "propuesta": "Mwngz siengj vunz yawj mbouj raen roxnaeuz ndaej mbin?"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "preferencias",
+      "indice": 101,
+      "original": "Mwngz siengj najdaj kampen anti-vaccine roxnaeuz kampeng mbouj seonq climate change?",
+      "propuesta": "Mwngz siengj guh boux gangjgvangq doiqbuek yizmyauz roxnaeuz boux gangjgvangq mbouj sinq gij heiqhaeuz bienq?"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "preferencias",
+      "indice": 102,
+      "original": "Mwngz siengj youq hong sojmiz vunz heiq mwngz hoeng mwngz cinj nonstop, roxnaeuz sojmiz vunz gyaez mwngz hoeng gyahaeuj mbouj cinj?",
+      "propuesta": "Mwngz siengj ndaw hong sojmiz vunz heiq mwngz hoeng mwngz cingseng mbouj dingz, roxnaeuz sojmiz vunz gyaez mwngz hoeng yungjyenj mbouj cingseng?"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "preferencias",
+      "indice": 103,
+      "original": "Mwngz siengj dang boux hong bingzbingz roxnaeuz dang lover bingzbingz?",
+      "propuesta": "Mwngz siengj guh hong bingzbiengz roxnaeuz guh doiqcingz bingzbiengz?"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "preferencias",
+      "indice": 104,
+      "original": "Mwngz siengj dang racist roxnaeuz homophobic?",
+      "propuesta": "Mwngz siengj biksae minzcuz iq roxnaeuz biksae boux gyaezcaemh singq?"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "preferencias",
+      "indice": 105,
+      "original": "Mwngz siengj dang boux miuzgikj ndei daih hoeng vih drug caemh gyahaeuj, roxnaeuz boux miuzgikj bingzbingz hoeng ndangdaej ndei daih?",
+      "propuesta": "Mwngz siengj guh boux yinhyoz ndei gig hoeng duhbinj guh mwngz vaih liux, roxnaeuz guh boux yinhyoz bingzbiengz hoeng ndangdaej ndei gig?"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "preferencias",
+      "indice": 106,
+      "original": "Mwngz siengj dang boux gyaeuj sect roxnaeuz boux gyaeuj drug network? Gangj cawj yenz",
+      "propuesta": "Mwngz siengj guh boux gyaeuj gyauhsieb roxnaeuz boux gyaeuj buek gai duhbinj? Gangj cawjleix"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "preferencias",
+      "indice": 107,
+      "original": "Mwngz siengj dang suppository roxnaeuz toilet brush?",
+      "propuesta": "Mwngz siengj guh aen ya daemz haeuj luegh hai roxnaeuz aen caeb swiq gvanq?"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "preferencias",
+      "indice": 108,
+      "original": "Mwngz siengj dang boux homeless vaiqloz youq Democratic state ndaw Midwest, roxnaeuz dang Hitler song bi gonq de suicid?",
+      "propuesta": "Mwngz siengj guh boux mbouj miz ranz hoeng angq youq ndaw singzsi hung, roxnaeuz guh Hitler song bi gonq de daj bonjfaenh dai?"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "preferencias",
+      "indice": 109,
+      "original": "Mwngz siengj dang vegan roxnaeuz feminist?",
+      "propuesta": "Mwngz siengj guh boux cij gwn gijgwn mbouj miz noh caeuq gij daj doenghduz, roxnaeuz boux gvangqhawj gienz bouxnyingz?"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "preferencias",
+      "indice": 110,
+      "original": "Mwngz siengj virgin cienz senghozd roxnaeuz miz cancer?",
+      "propuesta": "Mwngz siengj daengx sengmingh mbouj doxej roxnaeuz baenz bingh aih?"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "preferencias",
+      "indice": 113,
+      "original": "Mwngz siengj cij ndaej yungh bajfaex caet bakndaw roxnaeuz moix singqci aeu yawj 10 diemj gossip channel?",
+      "propuesta": "Mwngz siengj cij ndaej yungh mbawfaex caet caekhaex roxnaeuz moix singhgiz aeu yawj cienzmuz gojsaeh boux mingzdaej 10 diemj?"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "preferencias",
+      "indice": 114,
+      "original": "Mwngz siengj cij ndaej ninz piss roxnaeuz meiz baez siengj sex cungj aeu gaep form caeuq guh 1 diemj paperwork?",
+      "propuesta": "Mwngz siengj cij ndaej ninz ndwi roxnaeuz moix baez siengj doxej cungj aeu dienz aen byauj caeuq guh hong ciengjfu diemj ndeu?"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "preferencias",
+      "indice": 115,
+      "original": "Mwngz siengj 3 diemj cij ndaej orgasm roxnaeuz 40 second couh orgasm?",
+      "propuesta": "Mwngz siengj sam diemj cij daengz gauhcauz singq roxnaeuz 40 miuj couh daengz gauhcauz singq?"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "preferencias",
+      "indice": 116,
+      "original": "Mwngz siengj tattoo daengzndaet roxnaeuz piercing linx? Vih gijmaz?",
+      "propuesta": "Mwngz siengj ndaemq duzmbaw gwnz caekhaex roxnaeuz daemz luegh gwnz rwed? Vihmaz?"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "preferencias",
+      "indice": 117,
+      "original": "Mwngz siengj tattoo aen penis roxnaeuz mingz ex?",
+      "propuesta": "Mwngz siengj ndaemq aen viz gwnz ndang roxnaeuz mingz doiqceij gaeuq?"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "preferencias",
+      "indice": 118,
+      "original": "Mwngz siengj miz song bak roxnaeuz song anus?",
+      "propuesta": "Mwngz siengj miz song bak roxnaeuz song luegh hai?"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "preferencias",
+      "indice": 120,
+      "original": "Mwngz siengj miz naj ex roxnaeuz ndangdaej ex?",
+      "propuesta": "Mwngz siengj miz naj doiqceij gaeuq roxnaeuz ndangdaej doiqceij gaeuq?"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "preferencias",
+      "indice": 121,
+      "original": "Mwngz siengj meiz seiz gamj lumj yaek piss roxnaeuz lumj yaek doek daj cliff?",
+      "propuesta": "Mwngz siengj moix seiz gamj lumj yaek ndwi gwnz ndang roxnaeuz lumj yaek doek roengz bya?"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "preferencias",
+      "indice": 122,
+      "original": "Mwngz siengj moix cawj ninz dingq aen mosquito gwnz rwz roxnaeuz meiz baez vunz gangj caeuq mwngz cungj miz 'Baby Shark' bo laj?",
+      "propuesta": "Mwngz siengj moix haemh ninz dingq duznyungz youq henz rwz roxnaeuz moix baez vunz gangj caeuq mwngz cungj miz 'Baby Shark' bo?"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "preferencias",
+      "indice": 123,
+      "original": "Would you rather only communicate through made-up proverbs, or have to end every conversation with an absurd moral?",
+      "propuesta": "Mwngz siengj cij ndaej yungh vahdoengh bonjfaenh bien okdaeuj ma doxgangj roxnaeuz moix baez gangjvah sat le cungj aeu gangj gij leixdonh ngonz?"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "preferencias",
+      "indice": 124,
+      "original": "Mwngz siengj moix ngoenz song 10 aen fitted sheet roxnaeuz gwn 10 aen bingj fwnj laemh mbouj ndaej gwn raemx?",
+      "propuesta": "Mwngz siengj moix ngoenz song cib aen buh congz roxnaeuz haet gwn cib aen bingj haengq hoeng mbouj ndaej gwn raemx?"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "preferencias",
+      "indice": 125,
+      "original": "Would you rather sleep on an always-hot pillow, or shower under a showerhead that insults you while you wash?",
+      "propuesta": "Mwngz siengj ninz gwnz aen cimq cungj ndat roxnaeuz seiz swiqndang aen gyaeuj saet raemx ciengz raeh mwngz?"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "preferencias",
+      "indice": 126,
+      "original": "Mwngz siengj aeu exile daj guek roxnaeuz cienz senghozd mbouj ndaej ok guek?",
+      "propuesta": "Mwngz siengj deng vunz youq rog guek yungjyenj mbouj ndaej dauq roxnaeuz cienz sengmingh mbouj ndaej ok guek?"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "preferencias",
+      "indice": 127,
+      "original": "Mwngz siengj gangj vah meiz seiz aeu yungh hand puppet roxnaeuz doiqgvan doegdoengh dwg aen sex doll silicone?",
+      "propuesta": "Mwngz siengj gangj vah cungj aeu yungh aen vunzgyaj youq gwnz fwngz roxnaeuz doiqceij dog dwg aen vunzgyaj singq guh yungh gyauzyouz?"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "preferencias",
+      "indice": 128,
+      "original": "Would you rather wear a dinosaur costume to every job interview, or show up dressed as a clown at every wedding?",
+      "propuesta": "Mwngz siengj moix baez mienhsiq aeu hong daenj buh duz loengz gaeuq roxnaeuz moix baez bae gyoengq hun daenj buh boux guh siuq?"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "preferencias",
+      "indice": 129,
+      "original": "Mwngz siengj miz duz bee hung feiz meiz seiz orbit mwngz lumj moon roxnaeuz meiz baez siengj ok ranz cungj aeu daj key ranz daj anus duz max?",
+      "propuesta": "Mwngz siengj miz duz mbit hung meiz seiz mbin doengx mwngz lumj ndwen roxnaeuz moix baez siengj ok ranz cungj aeu aeu aen so ranz daj luegh hai duz max?"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "preferencias",
+      "indice": 130,
+      "original": "Mwngz siengj miz robotic arm gyaez caet doxgaiq roxnaeuz gyaez gaem daengzndaet?",
+      "propuesta": "Mwngz siengj miz fwngz gihgi gyaez laeg aeu doxgaiq roxnaeuz gyaez gaem caekhaex vunz?"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "preferencias",
+      "indice": 131,
+      "original": "Mwngz siengj ndaw ndaeng miz swnj 6 cm raemj mbouj ndaej roxnaeuz pizza cij ndaej gwn caeuq chocolate spread?",
+      "propuesta": "Mwngz siengj ndaw ndaeng miz diuz byoem 6 cm gaenj gaet mbouj ndaej roxnaeuz pizza cij ndaej gwn caeuq youz chocolate Nutella?"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "preferencias",
+      "indice": 133,
+      "original": "Mwngz siengj gvanhaeh miz sinren hoeng mbouj miz excitement, roxnaeuz passion daih hoeng mbouj miz sinren?",
+      "propuesta": "Mwngz siengj gvanhaeh miz sinsaet hoeng mbouj miz singq sim, roxnaeuz singq sim hung hoeng mbouj miz sinsaet?"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "preferencias",
+      "indice": 134,
+      "original": "Mwngz siengj allergy sugar yak daih roxnaeuz allergy oral sex?",
+      "propuesta": "Mwngz siengj doiq mengh dengz gvaqminj naek roxnaeuz doiq aeu bak guh singq gvaqminj naek?"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "preferencias",
+      "indice": 135,
+      "original": "Mwngz siengj foreplay vaih daih caeuq baengyoux roxnaeuz foreplay ndei daih caeuq gungbuz?",
+      "propuesta": "Mwngz siengj doxgot doxcomh gonq doxej caeuq baengyoux hoeng vaih gig roxnaeuz caeuq gungxmeh hung hoeng ndei gig?"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "preferencias",
+      "indice": 136,
+      "original": "Mwngz siengj maenz bwnh sex doiq ha, roxnaeuz ha doiq maenz bwnh sex?",
+      "propuesta": "Mwngz siengj byoem giz singq daih doj, roxnaeuz doj daih byoem giz singq?"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "preferencias",
+      "indice": 138,
+      "original": "Mwngz miz debt aeu raemj: siengj bae hoz mafia cienz roxnaeuz caet boux rox ciuh ransom?",
+      "propuesta": "Mwngz miz cienz aeu boiz: siengj cim cienz daj buek caeg roxnaeuz daiq boux rox bae aeu cienz goiq de?"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "preferencias",
+      "indice": 139,
+      "original": "Mwngz siengj cienz bi caet toilet gyam roxnaeuz mbouj sim hawj vunz gaenj youq psychiatric hospital sam ndwen?",
+      "propuesta": "Mwngz siengj bi ndeu guh hong swiq gvanq ndaw gyaemq roxnaeuz mbouj sim deng vunz gaem youq yihyenh bingh cingsaenz sam ndwen?"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "preferencias",
+      "indice": 140,
+      "original": "Mwngz siengj yawj vunz sex roxnaeuz hawj vunz yawj mwngz sex?",
+      "propuesta": "Mwngz siengj yawj vunz doxej roxnaeuz hawj vunz yawj mwngz doxej?"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "preferencias",
+      "indice": 141,
+      "original": "Mwngz siengj fwngz daenj boxing gloves roxnaeuz ga daenj flipper?",
+      "propuesta": "Mwngz siengj fwngz ciengz daenj fwngzbuh dajgvienz roxnaeuz din ciengz daenj aen haiz byagaiz youzraemx?"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "preferencias",
+      "indice": 142,
+      "original": "Mwngz siengj youq seiqgyaiq 《1984》 roxnaeuz absolute anarchy?",
+      "propuesta": "Mwngz siengj youq ndaw seiqgyaiq 《1984》 roxnaeuz youq giz mbouj miz ciengjfu daengx?"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "preferencias",
+      "indice": 143,
+      "original": "Mwngz siengj youq seiqgyaiq mbouj miz porno roxnaeuz seiqgyaiq bi ndeu miz baez purge?",
+      "propuesta": "Mwngz siengj youq seiqgyaiq mbouj miz dienyingj singq roxnaeuz seiqgyaiq moix bi miz baez 《The Purge》?"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "preferencias",
+      "indice": 144,
+      "original": "Mwngz siengj meiz baez hwnj couh ok roxnaeuz miz incontinence?",
+      "propuesta": "Mwngz siengj moix baez daenj hwnj couh taejok roxnaeuz mbouj ndaej gvanj ndwi caeuq haet?"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "preferencias",
+      "indice": 145,
+      "original": "Raemx ca giet caemq: mwngz siengj daj gwnz computer moq roxnaeuz giz bwnh sex?",
+      "propuesta": "Raemx ca neix ndat gig couh lwd: mwngz siengj lwd gwnz denhnauj moq roxnaeuz gij giz singq?"
     }
   ],
   "siguiente": [
     "ios",
-    "preferencias",
-    75
+    "verdades",
+    0
   ]
 }
 <!-- AUDIT-END -->
