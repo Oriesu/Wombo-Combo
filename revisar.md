@@ -288,7 +288,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          499
+          549
         ]
       ]
     },
@@ -11865,12 +11865,362 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 499,
       "original": "مېن هېچ قهچان دۉستیمنینگ داگهنینه جروش بۉلمهگهنمهن",
       "propuesta": "مېن هیچ دوستیم‌نینگ اکه‌اوکه‌سی یا آپه‌سینگلسیگه عاشق بولماگن‌من"
+    },
+    {
+      "ruta": "ios/game_data_uz_AF.json",
+      "lista": "yoNuncaFrases",
+      "indice": 500,
+      "original": "مېن هېچ قهچان موگهللیمه جروش بۉلمهگهنمهن",
+      "propuesta": "مېن هیچ معلمیمگه عاشق بولماگن‌من"
+    },
+    {
+      "ruta": "ios/game_data_uz_AF.json",
+      "lista": "yoNuncaFrases",
+      "indice": 501,
+      "original": "مېن هېچ قهچان فهقهت سېکس وچون داستلوکلی گهتنهشیکده بۉلمهگهنمهن",
+      "propuesta": "مېن هیچ دوست بولب فقط گاه‌گاه سکس قیله‌دیگن شریکیم بولماگن"
+    },
+    {
+      "ruta": "ios/game_data_uz_AF.json",
+      "lista": "yoNuncaFrases",
+      "indice": 502,
+      "original": "مېن هېچ قهچان ېرېکسییه پرابلېمهم بالمهدی",
+      "propuesta": "مېن هیچ ایسته‌گن وقتیم‌ده آلتم قوتورمه‌ی قالماگن"
+    },
+    {
+      "ruta": "ios/game_data_uz_AF.json",
+      "lista": "yoNuncaFrases",
+      "indice": 503,
+      "original": "مېن هېچ قهچان شو یېردهگی بیری ههکده ېراتیک دویش کۉرمهگهنمهن",
+      "propuesta": "مېن هیچ بو یرده‌گی بیر آدم حقیده شهوانی توش کورمه‌گن‌من"
+    },
+    {
+      "ruta": "ios/game_data_uz_AF.json",
+      "lista": "yoNuncaFrases",
+      "indice": 504,
+      "original": "مېن هېچ قهچان گاارېلیلیک گارکوسینی بهشدهن گېچیرمهگهنمهن",
+      "propuesta": "مېن هیچ حمله‌دارلیک‌دن قورقمه‌گن‌من"
+    },
+    {
+      "ruta": "ios/game_data_uz_AF.json",
+      "lista": "yoNuncaFrases",
+      "indice": 505,
+      "original": "هېچ قهچان یسمینی ېمهس, شاوقینیدهن یهخشی بیلهدیگهن قۉشنیم بۉلمهگهن.",
+      "propuesta": "مېنینگ هیچ آواز‌لریدن یخشی تانیب، اسمینی بیلمه‌ی‌دیگن قوشنیم بولماگن."
+    },
+    {
+      "ruta": "ios/game_data_uz_AF.json",
+      "lista": "yoNuncaFrases",
+      "indice": 506,
+      "original": "مېن هېچ قهچان باشقه بیریگه زییهن بېرمېک وچون دوشوشیگه چیکمهدیم",
+      "propuesta": "مېن هیچ باشقه آدم‌نی خفه قیلیش اوچون عاشقانه اوچراشیشگه بارماگن‌من"
+    },
+    {
+      "ruta": "ios/game_data_uz_AF.json",
+      "lista": "yoNuncaFrases",
+      "indice": 507,
+      "original": "مېن هېچ قهچان هخلهتنی کیم الیب تهشلهشی کېرهکلیگی ههقیده بیرگهلیکده یهشهش وچون بههسلهشمهگهنمهن.",
+      "propuesta": "مېن هیچ بیرگه یشه‌یتگن آدم بیلن کرنی کِم تشله‌شی کِره‌ک دیب بحث قیلمه‌گن‌من."
+    },
+    {
+      "ruta": "ios/game_data_uz_AF.json",
+      "lista": "yoNuncaFrases",
+      "indice": 508,
+      "original": "مېن هېچ قهچان موگهللیم ههکده جینسیی فهنتهزییه قیلمهگهنمهن",
+      "propuesta": "مېن هیچ معلمیم حقیده شهوانی خیال قیلمه‌گن‌من"
+    },
+    {
+      "ruta": "ios/game_data_uz_AF.json",
+      "lista": "yoNuncaFrases",
+      "indice": 509,
+      "original": "مېن هېچ قهچان وروش-توتلوشیگه گهتنهشمهدیم",
+      "propuesta": "مېن هیچ اۉرش‌تیرش‌ده قاتنشمه‌گن‌من"
+    },
+    {
+      "ruta": "ios/game_data_uz_AF.json",
+      "lista": "yoNuncaFrases",
+      "indice": 510,
+      "original": "مېنده هېچ قهچان یسمینی کۉرسهتیشدهن ویهلهدیگهن پلېیلیستیم بۉلمهگهن.",
+      "propuesta": "مېنینگ هیچ اسمینی کورستیشگه اویله‌دیگن پلیلیستیم بولماگن."
+    },
+    {
+      "ruta": "ios/game_data_uz_AF.json",
+      "lista": "yoNuncaFrases",
+      "indice": 511,
+      "original": "مېن هېچ قهچان هچیک گهتنهشیکده بۉلمهگهنمهن",
+      "propuesta": "مېن هیچ باشقه آدم‌لر بیلن هم عاشقانه علاقه‌گه رخصت بیرگن مناصبت‌ده بولماگن‌من"
+    },
+    {
+      "ruta": "ios/game_data_uz_AF.json",
+      "lista": "yoNuncaFrases",
+      "indice": 512,
+      "original": "مېن هېچ قهچان بیر ییلدهن کۉپ گهتنهشیکده بۉلمهگهنمهن",
+      "propuesta": "مېن هیچ بیر ییل‌دن اوزاق عاشقانه مناصبت‌ده بولماگن‌من"
+    },
+    {
+      "ruta": "ios/game_data_uz_AF.json",
+      "lista": "yoNuncaFrases",
+      "indice": 513,
+      "original": "مېن هېچ قهچان اتوریلیشیکدهن سۉنگ ههسسهههنه دوشمهگهنمهن",
+      "propuesta": "مېن هیچ بزم‌دن کِین شفاخانه‌گه توشمه‌گن‌من"
+    },
+    {
+      "ruta": "ios/game_data_uz_AF.json",
+      "lista": "yoNuncaFrases",
+      "indice": 514,
+      "original": "مېن هېچ قهچان پازگوجی ههیرینه گهچه ولهنیپ گوتهرمهدیم",
+      "propuesta": "مېن هیچ بیر پاک‌کن‌نی توگگونچه ایشلتمه‌گن‌من"
+    },
+    {
+      "ruta": "ios/game_data_uz_AF.json",
+      "lista": "yoNuncaFrases",
+      "indice": 515,
+      "original": "مېن هېچ قهچان سېکس وهقتیده بیرینینگ سهچیندهن چېکمهگهنمهن",
+      "propuesta": "مېن هیچ سکس وقتیده بیر آدم‌نینگ ساچینی تورتمه‌گن‌من"
+    },
+    {
+      "ruta": "ios/game_data_uz_AF.json",
+      "lista": "yoNuncaFrases",
+      "indice": 516,
+      "original": "مېن هېچ قهچان دېگیشمې وچون فلیرت قیلیب, گهرهشیشیمدهن کۉپراق یهخشی نېتیجې المهگهنمهن",
+      "propuesta": "مېن هیچ هزل اوچون گپ اتیشیب، اویله‌گنیمدن یخشیراق نتیجه آلماگن‌من"
+    },
+    {
+      "ruta": "ios/game_data_uz_AF.json",
+      "lista": "yoNuncaFrases",
+      "indice": 517,
+      "original": "مېن هېچ قهچان وکولېلې چهلمهدیم",
+      "propuesta": "مېن هیچ اوکوله‌له چلمه‌گن‌من"
+    },
+    {
+      "ruta": "ios/game_data_uz_AF.json",
+      "lista": "yoNuncaFrases",
+      "indice": 518,
+      "original": "مېن هېچ قهچان سهز تاپهریم بالمهدی",
+      "propuesta": "مېن هیچ موسیقی گروهیده ساز چلمه‌گن‌من"
+    },
+    {
+      "ruta": "ios/game_data_uz_AF.json",
+      "lista": "yoNuncaFrases",
+      "indice": 519,
+      "original": "مېن هېچ قهچان هگیر نېچه یشلهتمهگهنمهن",
+      "propuesta": "مېن هیچ قوچلی مخدر مادّه ایشلتمه‌گن‌من"
+    },
+    {
+      "ruta": "ios/game_data_uz_AF.json",
+      "lista": "yoNuncaFrases",
+      "indice": 520,
+      "original": "مېن هېچ قهچان ېرتېسی کون وچون گیسسهگلی کانترهسېپتیا تهبلېتکه یچمهگهنمهن",
+      "propuesta": "مېن هیچ اضطراری حمله‌دارلیک‌نی آلدینی آله‌دیگن حپ ایچمه‌گن‌من"
+    },
+    {
+      "ruta": "ios/game_data_uz_AF.json",
+      "lista": "yoNuncaFrases",
+      "indice": 521,
+      "original": "مېن هېچ قهچان ویهگره یچمهگهنمهن",
+      "propuesta": "مېن هیچ ویاگرا ایچمه‌گن‌من"
+    },
+    {
+      "ruta": "ios/game_data_uz_AF.json",
+      "lista": "yoNuncaFrases",
+      "indice": 522,
+      "original": "مېن هېچ قهچان اسورمهگی گیزلېمېک وچون وسگورمهگهنمهن",
+      "propuesta": "مېن هیچ اۉسوریش‌نی یشیرش اوچون یوتلمه‌گن‌من"
+    },
+    {
+      "ruta": "ios/game_data_uz_AF.json",
+      "lista": "yoNuncaFrases",
+      "indice": 523,
+      "original": "مېن هېچ قهچان سپېرمه یواوتمهدیم",
+      "propuesta": "مېن هیچ منی یوت‌مه‌گن‌من"
+    },
+    {
+      "ruta": "ios/game_data_uz_AF.json",
+      "lista": "yoNuncaFrases",
+      "indice": 524,
+      "original": "مېن هېچ قهچان وی ههیوانیگه ۉزیم بیلگهن ادهمدهن یهخشیراق موناسهبهتده بۉلمهگهنمهن.",
+      "propuesta": "مېن هیچ اۉی حیوانیگه تانیش آدمیمدن یخشیراق مناصبت قیلمه‌گن‌من."
+    },
+    {
+      "ruta": "ios/game_data_uz_AF.json",
+      "lista": "yoNuncaFrases",
+      "indice": 525,
+      "original": "مېن هېچ قهچان بیرینینگ بېدېنینې شاکالهد چهلمهدیم",
+      "propuesta": "مېن هیچ بیر آدم‌نینگ بدنینی شکلات بیلن قپله‌مه‌گن‌من"
+    },
+    {
+      "ruta": "ios/game_data_uz_AF.json",
+      "lista": "yoNuncaFrases",
+      "indice": 526,
+      "original": "مېن هېچ قهچان هرکهمی سوپورمېک وچون هاجهتخانه کهگیزیندهن باشقه نهرسه یشلهتمهگهنمهن",
+      "propuesta": "مېن هیچ قومبه‌م‌نی آرته‌ش اوچون توالت کاغذیدن باشقه نرسه ایشلتمه‌گن‌من"
+    },
+    {
+      "ruta": "ios/game_data_uz_AF.json",
+      "lista": "yoNuncaFrases",
+      "indice": 527,
+      "original": "مېن هېچ قهچان تهنیشلیک پراگرهممهلهرینی یشلهتمهگهنمهن",
+      "propuesta": "مېن هیچ عاشقانه تانیشیش اپلیکیشن‌لرینی ایشلتمه‌گن‌من"
+    },
+    {
+      "ruta": "ios/game_data_uz_AF.json",
+      "lista": "yoNuncaFrases",
+      "indice": 528,
+      "original": "مېن هېچ قهچان تهگهملی پرېزېراهتیا یشلهتمهگهنمهن",
+      "propuesta": "مېن هیچ تعم‌لی کاندوم ایشلتمه‌گن‌من"
+    },
+    {
+      "ruta": "ios/game_data_uz_AF.json",
+      "lista": "yoNuncaFrases",
+      "indice": 529,
+      "original": "مېن هېچ قهچان باشقه بیریگه قهرهش وچون گهره ېینېک یشلهتمهگهنمهن",
+      "propuesta": "مېن هیچ قاره عینکنی باشقه آدمگه یشیرینچه تیکیلیش اوچون تقمه‌گن‌من"
+    },
+    {
+      "ruta": "ios/game_data_uz_AF.json",
+      "lista": "yoNuncaFrases",
+      "indice": 530,
+      "original": "مېن هېچ قهچان یاتاقده بوز یشلهتمهگهنمهن",
+      "propuesta": "مېن هیچ یتاق‌ده موز ایشلتمه‌گن‌من"
+    },
+    {
+      "ruta": "ios/game_data_uz_AF.json",
+      "lista": "yoNuncaFrases",
+      "indice": 531,
+      "original": "مېن هېچ قهچان «مېسېلې سېندې ېمهس, مېندې» دېگهن سازی یشلهتمهگهنمهن",
+      "propuesta": "مېن هیچ «مسئله سېنده امس، مېنده» جمله‌سینی ایشلتمه‌گن‌من"
+    },
+    {
+      "ruta": "ios/game_data_uz_AF.json",
+      "lista": "yoNuncaFrases",
+      "indice": 532,
+      "original": "مېن هېچ قهچان بېدېنیمی کۉپراق کهتته کۉرسهتهدیگهن پهد یشلهتمهگهنمهن",
+      "propuesta": "مېن هیچ بدنیم‌نینگ بیر جایینی کته‌راق کورستیش اوچون تولدیرگیچ ایشلتمه‌گن‌من"
+    },
+    {
+      "ruta": "ios/game_data_uz_AF.json",
+      "lista": "yoNuncaFrases",
+      "indice": 533,
+      "original": "مېن هېچ قهچان الد باشقه بیرینینگ گېیېن یچکی ېشیگینی گېیمهگهنمهن",
+      "propuesta": "مېن هیچ باشقه آدم کییگن ایچ کییم‌نی کییمه‌گن‌من"
+    },
+    {
+      "ruta": "ios/game_data_uz_AF.json",
+      "lista": "yoNuncaFrases",
+      "indice": 534,
+      "original": "مېن هېچ قهچان Tinder ههسهبیم بالمهدی",
+      "propuesta": "مېن هیچ تانیشیش اپلیکیشنیده حساب آچمه‌گن‌من"
+    },
+    {
+      "ruta": "ios/game_data_uz_AF.json",
+      "lista": "yoNuncaFrases",
+      "indice": 535,
+      "original": "مېن هېچ قهچان ماهلېتی گېچېن پرېزېراهتیا یشلهتمهگهنمهن",
+      "propuesta": "مېن هیچ مدت اوتگن کاندوم ایشلتمه‌گن‌من"
+    },
+    {
+      "ruta": "ios/game_data_uz_AF.json",
+      "lista": "yoNuncaFrases",
+      "indice": 536,
+      "original": "مېن هېچ قهچان پرېزېراهتیای شهر هاکموندې یشلهتمهگهنمهن",
+      "propuesta": "مېن هیچ کاندوم‌نی شار جاییده ایشلتمه‌گن‌من"
+    },
+    {
+      "ruta": "ios/game_data_uz_AF.json",
+      "lista": "yoNuncaFrases",
+      "indice": 537,
+      "original": "مېن هېچ قهچان انه-هتهمینگ پرېزېراهتیاینی یشلهتمهگهنمهن",
+      "propuesta": "مېن هیچ آته‌انم‌نینگ کاندومینی ایشلتمه‌گن‌من"
+    },
+    {
+      "ruta": "ios/game_data_uz_AF.json",
+      "lista": "yoNuncaFrases",
+      "indice": 538,
+      "original": "مېن هېچ قهچان کلیتارهل ساروجی یشلهتمهگهنمهن",
+      "propuesta": "مېن هیچ کلیتوریس‌نی سوره‌دیگن اویینچاق‌نی ایشلتمه‌گن‌من"
+    },
+    {
+      "ruta": "ios/game_data_uz_AF.json",
+      "lista": "yoNuncaFrases",
+      "indice": 539,
+      "original": "مېن هېچ قهچان تهمپانی 12 سهگهتدهن کۉپ یشلهتمهگهنمهن",
+      "propuesta": "مېن هیچ تامپون‌نی 12 ساعت‌دن کوپ ایشلتمه‌گن‌من"
+    },
+    {
+      "ruta": "ios/game_data_uz_AF.json",
+      "lista": "yoNuncaFrases",
+      "indice": 540,
+      "original": "مېن هېچ قهچان گاارېلیلیک تېستینی یشلهتمهگهنمهن",
+      "propuesta": "مېن هیچ حمله‌دارلیک تیستینی ایشلتمه‌گن‌من"
+    },
+    {
+      "ruta": "ios/game_data_uz_AF.json",
+      "lista": "yoNuncaFrases",
+      "indice": 541,
+      "original": "مېن هېچ قهچان بیر سهنیتهرییه پهدینی بیر گوندېن کۉپ یشلهتمهگهنمهن",
+      "propuesta": "مېن هیچ بیر بهداشتی پد‌نی بیر کون‌دن کوپ ایشلتمه‌گن‌من"
+    },
+    {
+      "ruta": "ios/game_data_uz_AF.json",
+      "lista": "yoNuncaFrases",
+      "indice": 542,
+      "original": "مېن هېچ قهچان هازیرگی سورهتلهرده یامانراق چیققهنیم وچون ېسکی سورهتنی یشلهتمهگهنمهن.",
+      "propuesta": "مېن هیچ ینگی رسم‌لرده یامانراق کورینگنم اوچون اسکی رسم‌نی ایشلتمه‌گن‌من."
+    },
+    {
+      "ruta": "ios/game_data_uz_AF.json",
+      "lista": "yoNuncaFrases",
+      "indice": 543,
+      "original": "مېن پېچنی هېچ قهچان امبار سیفهتیده یشلهتمهگهنمهن.",
+      "propuesta": "مېن هیچ فرنی امبار جاییده ایشلتمه‌گن‌من."
+    },
+    {
+      "ruta": "ios/game_data_uz_AF.json",
+      "lista": "yoNuncaFrases",
+      "indice": 544,
+      "original": "مېن هېچ قهچان مهشقدهن کېیینگی موشهک اغریغینی کون بۉیی قیمیرلهمهسلیککه بههانه قیلمهگهنمهن.",
+      "propuesta": "مېن هیچ مشق‌دن کِین عضله آغریشینی بوتون کون قیمرله‌مسلک اوچون بهانه قیلمه‌گن‌من."
+    },
+    {
+      "ruta": "ios/game_data_uz_AF.json",
+      "lista": "yoNuncaFrases",
+      "indice": 545,
+      "original": "مېن هېچ قهچان سېکس اینهاهجینی یشلهتمهگهنمهن",
+      "propuesta": "مېن هیچ سکس اویینچاغی ایشلتمه‌گن‌من"
+    },
+    {
+      "ruta": "ios/game_data_uz_AF.json",
+      "lista": "yoNuncaFrases",
+      "indice": 546,
+      "original": "مېن هېچ قهچان ایبرهتار یشلهتمهگهنمهن",
+      "propuesta": "مېن هیچ ویبراتور ایشلتمه‌گن‌من"
+    },
+    {
+      "ruta": "ios/game_data_uz_AF.json",
+      "lista": "yoNuncaFrases",
+      "indice": 547,
+      "original": "مېن هېچ قهچان هقللیراق کۉرینیش وچون مه'ناسی هنیق بۉلمهگهن سۉزنی یشلهتمهگهنمهن.",
+      "propuesta": "مېن هیچ عقلّیراق کورینیش اوچون معنی‌سینی انیق بیلمه‌گن سوز‌نی ایشلتمه‌گن‌من."
+    },
+    {
+      "ruta": "ios/game_data_uz_AF.json",
+      "lista": "yoNuncaFrases",
+      "indice": 548,
+      "original": "مېن هېچ قهچان نېچه سهتمهدیم",
+      "propuesta": "مېن هیچ مخدر مادّه ساتمه‌گن‌من"
+    },
+    {
+      "ruta": "ios/game_data_uz_AF.json",
+      "lista": "yoNuncaFrases",
+      "indice": 549,
+      "original": "مېن هېچ قهچان 10-دهن کۉپ یورده سییهههت قیلمهگهنمهن",
+      "propuesta": "مېن هیچ 10-دن کوپ مملکتگه سفر قیلمه‌گن‌من"
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    500
+    550
   ]
 }
 <!-- AUDIT-END -->
