@@ -4,6 +4,7 @@ import '../l10n/l10n.dart';
 import 'event_theme.dart';
 import '../data/game_data.dart';
 import 'easter_dare_words.dart';
+import 'platform_configuration.dart';
 
 class EasterEggArea extends StatefulWidget {
   const EasterEggArea({super.key, required this.id, required this.child});
@@ -120,13 +121,16 @@ Widget easterCountdownNumber(Text original, int value, double size) =>
   value == 0 ? EasterReplacement(6, original: original, size: size) : original;
 
 Widget easterDareText(Text original) {
-  if (!AppEventPalette.isEaster || !GameData.isLoaded || GameData.retos.length <= 85) return original;
-  final dare = GameData.retos[85];
+  const index = usesIosTarget ? easterDareIosIndex : easterDareNonIosIndex;
+  if (!AppEventPalette.isEaster || !GameData.isLoaded || GameData.retos.length <= index) return original;
+  final dare = GameData.retos[index];
   final text = original.data ?? '';
   final start = text.indexOf(dare);
   final word = easterDareWords[dare];
-  if (start < 0 || word == null) return original;
-  final offset = start + dare.indexOf(word);
+  if (start < 0 || word == null || word.isEmpty) return original;
+  final wordStart = dare.lastIndexOf(word);
+  if (wordStart < 0) return original;
+  final offset = start + wordStart;
   return easterDareReplacement(original, offset, word.length);
 }
 

@@ -68,13 +68,14 @@ class WidgetTextRemoteViewsService : RemoteViewsService() {
             if (truthDare && prefs.getBoolean("app_event_interfaces_v1", true) &&
                 WidgetContrast.isEasterDate(java.util.Calendar.getInstance()) && !prefs.getBoolean("easter_dare_found", false)) {
                 val word = words.optString(text)
-                if (word.isNotEmpty() && text.contains(word)) {
+                val wordStart = text.lastIndexOf(word)
+                if (word.isNotEmpty() && wordStart >= 0) {
                     val bitmap = context.assets.open("flutter_assets/packages/wombo_combo_assets/eventos/pascua/huevo3.webp").use {
                         android.graphics.BitmapFactory.decodeStream(it)
                     }
                     return RemoteViews(context.packageName, R.layout.widget_easter_dare).apply {
-                        setTextViewText(R.id.widget_dare_before, text.substringBefore(word))
-                        setTextViewText(R.id.widget_dare_after, text.substringAfter(word))
+                        setTextViewText(R.id.widget_dare_before, text.substring(0, wordStart))
+                        setTextViewText(R.id.widget_dare_after, text.substring(wordStart + word.length))
                         for (id in listOf(R.id.widget_dare_before, R.id.widget_dare_after)) {
                             setTextColor(id, WidgetContrast.textColor(context, textColor))
                             setTextViewTextSize(id, TypedValue.COMPLEX_UNIT_SP, textSizeSp * LocaleSyncManager.fontSizeMultiplier(context))
