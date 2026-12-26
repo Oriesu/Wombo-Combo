@@ -322,6 +322,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           32
         ]
+      ],
+      "frikiQuestions": [
+        [
+          0,
+          22
+        ]
       ]
     }
   },
@@ -5813,11 +5819,81 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 32,
       "original": "Kabili phakathi nomdlalo ungacela omunye umdlali akwenzele inselelo. Kanye phakathi nomdlalo kufanele wenzele omunye umdlali inselelo. Uma umdlalo uphela ungakakwenzi lokho, bangaziphindiselela",
       "propuesta": "Kabili phakathi nomdlalo ungacela omunye umdlali akwenzele inselelo. Kanye phakathi nomdlalo kuphoqelekile ukuthi wenzele omunye umdlali inselelo. Uma umdlalo uphela ungakaze wenzele omunye umdlali leyo nselelo eyimpoqo, abanye abadlali bangaziphindiselela kuwe."
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "frikiQuestions",
+      "indice": 1,
+      "original": "Nishintshane nisho izinhlobo nezitayela zomculo wasekhaya",
+      "propuesta": "Nishintshane nisho amadolobha amakhulu amazwe ase-Afrika"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "frikiQuestions",
+      "indice": 5,
+      "original": "Nishintshane nisho ama-slogan ezikhangiso",
+      "propuesta": "Nishintshane nisho iziqubulo zezikhangiso"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "frikiQuestions",
+      "indice": 7,
+      "original": "Nishintshane nisho izaba zokucancel-a ukuphuma ebusuku",
+      "propuesta": "Nishintshane nisho izaba zokukhansela ukuphuma ebusuku"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "frikiQuestions",
+      "indice": 8,
+      "original": "Nishintshane nisho ama-quote adumile e-SpongeBob SquarePants",
+      "propuesta": "Nishintshane nisho amazwi adumile e-SpongeBob SquarePants"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "frikiQuestions",
+      "indice": 12,
+      "original": "Nishintshane nisho ama-brand otshwala",
+      "propuesta": "Nishintshane nisho izinhlobo zotshwala ngokwamagama emikhiqizo"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "frikiQuestions",
+      "indice": 14,
+      "original": "Nishintshane nisho izilimi ezikhulunywa kule ndawo nasezindaweni ezizungezile",
+      "propuesta": "Nishintshane nisho amazwe aseNingizimu Melika"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "frikiQuestions",
+      "indice": 18,
+      "original": "Nishintshane nisho ama-position e-Kama Sutra",
+      "propuesta": "Nishintshane nisho izimo zocansi zeKama Sutra"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "frikiQuestions",
+      "indice": 20,
+      "original": "Nishintshane nisho ezinye izindlela zokuthi 'phuza'. I-slang ejwayelekile iyabalwa",
+      "propuesta": "Nishintshane nisho ezinye izindlela zokuthi 'phuza'. Namagama esitsotsi ayamukeleka"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "frikiQuestions",
+      "indice": 21,
+      "original": "Nishintshane nisho ama-superhero",
+      "propuesta": "Nishintshane nisho amaqhawe anamandla angaphezu kwawomuntu"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "frikiQuestions",
+      "indice": 22,
+      "original": "Nishintshane nisho ama-villain amafilimu",
+      "propuesta": "Nishintshane nisho izigebengu ezisemafilimini"
     }
   ],
   "siguiente": [
     "non_ios",
-    "frikiQuestions",
+    "challenges123",
     0
   ]
 }
