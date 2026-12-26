@@ -254,7 +254,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          299
+          359
         ]
       ]
     },
@@ -701,12 +701,103 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 295,
       "original": "Kể 3 thứ lớn nhất bạn từng cho vào miệng.",
       "propuesta": "Kể 3 thứ to nhất bạn từng ăn."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 300,
+      "original": "Nghĩ ra 3 cách phạm lỗi ở chỗ làm theo kiểu cực đoan.",
+      "propuesta": "Nghĩ ra 3 cách làm hỏng bét mọi chuyện ở chỗ làm."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 301,
+      "original": "Nghĩ ra 3 prank tàn nhẫn để chơi roommate.",
+      "propuesta": "Nghĩ ra 3 trò chơi khăm ác độc với bạn cùng phòng."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 304,
+      "original": "Chửi đuổi ai đó đi bằng 3 ngôn ngữ khác nhau.",
+      "propuesta": "Chửi ai đó «cút mẹ đi» bằng 3 ngôn ngữ khác nhau."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 311,
+      "original": "Kể 3 thứ khó giải thích hơn string theory.",
+      "propuesta": "Kể 3 thứ khó giải thích hơn lý thuyết dây."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 312,
+      "original": "Kể 3 thứ awkward hơn sự im lặng trong thang máy.",
+      "propuesta": "Kể 3 thứ ngượng ngùng hơn cảnh im phăng phắc trong thang máy."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 315,
+      "original": "Kể 3 câu bạn nói với bản thân sau khi xem khiêu dâm.",
+      "propuesta": "Kể 3 câu tự nhủ sau khi xem phim sex xong."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 319,
+      "original": "Kể 3 nơi bạn có thể bị ướt.",
+      "propuesta": "Kể 3 nơi bạn có thể làm ướt cậu nhỏ của mình."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 322,
+      "original": "Kể 3 lúc bạn kết thúc trong tư thế bò bằng bốn chi.",
+      "propuesta": "Kể 3 tình huống cuối cùng bạn phải bò bằng cả tay lẫn chân."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 323,
+      "original": "Kể 3 bộ phim bạn ước có bản khiêu dâm.",
+      "propuesta": "Kể 3 bộ phim bạn ước có bản phim sex."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 337,
+      "original": "Kể 3 điều bạn học được từ reality TV.",
+      "propuesta": "Kể 3 điều bạn học được từ truyền hình thực tế."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 338,
+      "original": "Kể 3 thứ tiền không thể mua hoặc thay thế.",
+      "propuesta": "Kể 3 thứ tiền không thể thay thế."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 356,
+      "original": "Kể 3 bộ đồ gợi cảm.",
+      "propuesta": "Kể 3 kiểu hóa trang gợi cảm."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 358,
+      "original": "Kể 3 từ lóng mà bà bạn chắc không hiểu.",
+      "propuesta": "Kể 3 cách nói mà bà bạn chắc không hiểu."
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    300
+    360
   ]
 }
 <!-- AUDIT-END -->
