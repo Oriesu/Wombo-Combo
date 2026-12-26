@@ -328,6 +328,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           413
         ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          133
+        ]
       ]
     }
   },
@@ -4601,11 +4607,137 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 413,
       "original": "你受邀去參加聚會，一定要帶3樣英文名稱嘅首字母同你嘅英文名或姓名拼音首字母相同嘅嘢。你會帶咩？",
       "propuesta": "有人邀請你去 party，你要帶3樣英文名嘅頭一個字母同你自己個名嘅英文或拼音一樣嘅嘢。你會帶咩？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 7,
+      "original": "邊個最有可能最後入監獄？",
+      "propuesta": "邊個最有可能坐監？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 13,
+      "original": "邊個最有可能最會接吻？",
+      "propuesta": "邊個最有可能最識錫人？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 14,
+      "original": "邊個最有可能係最爛嘅司機？",
+      "propuesta": "邊個最有可能揸車最屎？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 24,
+      "original": "邊個最有可能最介意社交平台嘅讚？",
+      "propuesta": "邊個最有可能成日睇住社交平台有幾多 like？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 28,
+      "original": "邊個細個嗰陣最有可能長得最醜？",
+      "propuesta": "邊個細個嗰陣最有可能生得最樣衰？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 30,
+      "original": "邊個最有可能中彩票之後整唔見張彩票？",
+      "propuesta": "邊個最有可能中咗彩票之後整唔見張飛？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 34,
+      "original": "邊個最有可能做愛時像海星一樣瞓住唔動？",
+      "propuesta": "邊個最有可能做愛嗰陣好似海星咁瞓喺度唔郁？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 39,
+      "original": "邊個呢輩子最有可能舔過最多陰部？",
+      "propuesta": "邊個呢世人最有可能舔過最多閪？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 40,
+      "original": "邊個呢輩子最有可能含過最多陰莖？",
+      "propuesta": "邊個呢世人最有可能含過最多J？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 42,
+      "original": "邊個呢周最有可能做愛次數最多？",
+      "propuesta": "邊個呢個星期最有可能做愛次數最多？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 44,
+      "original": "邊個最有可能撩人撩到炒車？如果今晚真係成功約到人，就等佢再試一次",
+      "propuesta": "邊個最有可能溝仔溝女嗰陣出醜？如果今晚溝得成，就畀佢再挑戰一次"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 85,
+      "original": "邊個最有可可以令安全套放到過期？",
+      "propuesta": "邊個最有可能啲安全套放到過晒期？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 94,
+      "original": "邊個最有可能喺最唔應該笑嘅時笑出嚟？",
+      "propuesta": "邊個最有可能喺最唔應該笑嘅時候笑出嚟？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 109,
+      "original": "邊個最有可能表面正常、私下其實超級變態？",
+      "propuesta": "邊個最有可能暗地裏好多怪癖？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 111,
+      "original": "邊個最有可能發照片時完全唔理其他人拍得有多醜？",
+      "propuesta": "邊個最有可能 po 相完全唔理其他人影到有幾樣衰？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 117,
+      "original": "邊個最有可能一天內做愛次數最多？",
+      "propuesta": "邊個最有可能一日之內做愛次數最多？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 120,
+      "original": "邊個嘅父母最有可能其實係兄妹？",
+      "propuesta": "邊個嘅父母最有可能其實係親兄妹或者姊弟？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 123,
+      "original": "邊個最有可能同長得好醜嘅人做愛？",
+      "propuesta": "邊個最有可能同樣衰嘅人做愛？"
     }
   ],
   "siguiente": [
     "non_ios",
-    "quienMasProbableFrases",
+    "preferencias",
     0
   ]
 }
