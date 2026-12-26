@@ -198,7 +198,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
 
 - **Tharu (tharu, thl_NP/thq_NP):** separación de Rana decidida; el bloque compartido conserva una base occidental con léxico contrastado con Madhya-Purbiya. Confirmar con hablantes de ambas variedades la comprensión de las formas pronominales, cópulas y verbos de pasado, especialmente en «Yo nunca». No se ha demostrado una norma única común.
 
-- **Rana Tharu (thr, thr_NP):** redacción independiente de trabajo de las dos plataformas, con gramática y léxico propios documentados. Pendiente completar revisión contextual de modalidades, concordancia, términos sexuales y pares técnicos; validar con hablantes antes de darla por finalizada. El alcance indio no se presume mientras no se decida ampliar las rutas.
+- **Rana Tharu (thr, thr_NP):** redacción independiente de trabajo de las dos plataformas, con gramática y léxico propios documentados. Tras revisar el sentido de las modalidades y sus diferencias de plataforma, validar con hablantes Rana de Nepal y, en una muestra, de India: concordancia verbal, expresiones sexuales coloquiales y terminología técnica/zoológica de Impostor. La comprensión transfronteriza no está certificada.
 
 - **Tigriña (`ti`):** contraste nativo de registro coloquial, terminología específica de Impostor y diferencias dialectales Eritrea/Tigray; PPA eritrea provisional (último dato disponible 2021).
 
