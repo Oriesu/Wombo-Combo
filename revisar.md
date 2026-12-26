@@ -366,6 +366,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           720
         ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
       ]
     }
   },
@@ -26584,11 +26590,2111 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 720,
       "original": "Musu ma jëfandikoo réseaux sociaux ngir frimer ak samay tukki",
       "propuesta": "Duma jëfandikoo reso sosiyo yi ngir damu ci samay tukki"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 0,
+      "original": "ndox",
+      "propuesta": "Yamb"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 1,
+      "original": "ceeb",
+      "propuesta": "Palto"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 2,
+      "original": "kër",
+      "propuesta": "Doj wu tàll ci tefes"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 3,
+      "original": "jigéen",
+      "propuesta": "Akordeyoŋ"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 4,
+      "original": "bët",
+      "propuesta": "Aktëër"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 5,
+      "original": "loxo",
+      "propuesta": "Nataal ak ndox"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 6,
+      "original": "guddi",
+      "propuesta": "ADN"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 7,
+      "original": "naaj",
+      "propuesta": "Ndox"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 8,
+      "original": "lekk",
+      "propuesta": "Jaxaay"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 9,
+      "original": "xale",
+      "propuesta": "Laaj"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 10,
+      "original": "ndey",
+      "propuesta": "Tapis"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 11,
+      "original": "doom",
+      "propuesta": "App"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 12,
+      "original": "rakk",
+      "propuesta": "Jaar"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 13,
+      "original": "xarit",
+      "propuesta": "Arp"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 14,
+      "original": "jàng",
+      "propuesta": "Arsitekt"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 15,
+      "original": "wax",
+      "propuesta": "Doj yu géej"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 16,
+      "original": "gis",
+      "propuesta": "Ceeb"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 17,
+      "original": "dem",
+      "propuesta": "Aspiratëër"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 18,
+      "original": "dugg",
+      "propuesta": "Astronot"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 19,
+      "original": "toog",
+      "propuesta": "Gëstukatu biddiiw"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 20,
+      "original": "nelaw",
+      "propuesta": "Atletism"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 21,
+      "original": "ubbi",
+      "propuesta": "Atom"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 22,
+      "original": "jënd",
+      "propuesta": "Ekutëër"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 23,
+      "original": "jox",
+      "propuesta": "Bis"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 24,
+      "original": "safara",
+      "propuesta": "Banjooli"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 25,
+      "original": "suuf",
+      "propuesta": "Ropplaan"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 26,
+      "original": "géej",
+      "propuesta": "Bakteri"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 27,
+      "original": "garab",
+      "propuesta": "Baay bu géej"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 28,
+      "original": "xob",
+      "propuesta": "Fecckat"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 29,
+      "original": "mburu",
+      "propuesta": "Ballet"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 30,
+      "original": "sukkar",
+      "propuesta": "Handball"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 31,
+      "original": "kaani",
+      "propuesta": "Gaalu géej"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 32,
+      "original": "yàpp",
+      "propuesta": "Batari misik"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 33,
+      "original": "kafe",
+      "propuesta": "Batari buy sarse"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 34,
+      "original": "weex",
+      "propuesta": "Baseball"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 35,
+      "original": "tàng",
+      "propuesta": "Bibliotek"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 36,
+      "original": "rafet",
+      "propuesta": "Welo"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 37,
+      "original": "baax",
+      "propuesta": "Faykat safara"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 38,
+      "original": "gaaw",
+      "propuesta": "Àll"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 39,
+      "original": "dëgg",
+      "propuesta": "Bot bu gudd"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 40,
+      "original": "ndekkandoo bu mag",
+      "propuesta": "Boks"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 41,
+      "original": "ndekkandoo bu weex",
+      "propuesta": "Esarp"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 42,
+      "original": "ndekkandoo bu set",
+      "propuesta": "Fas"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 43,
+      "original": "ndekkandoo bu rafet",
+      "propuesta": "Cactus"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 44,
+      "original": "njaaykatukaay bu mag",
+      "propuesta": "Kafe"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 45,
+      "original": "njaaykatukaay bu weex",
+      "propuesta": "Soxset"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 46,
+      "original": "njaaykatukaay bu set",
+      "propuesta": "Lal"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 47,
+      "original": "njaaykatukaay bu rafet",
+      "propuesta": "Kàkkatar"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 48,
+      "original": "sulwaan bu mag",
+      "propuesta": "Apparey nataal"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 49,
+      "original": "sulwaan bu weex",
+      "propuesta": "Kamiyoŋ"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 50,
+      "original": "sulwaan bu set",
+      "propuesta": "T-shirt"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 51,
+      "original": "sulwaan bu rafet",
+      "propuesta": "Junqóob"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 52,
+      "original": "tëddukaay bu mag",
+      "propuesta": "Kanguru"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 53,
+      "original": "tëddukaay bu weex",
+      "propuesta": "Gaalu loxo"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 54,
+      "original": "tëddukaay bu set",
+      "propuesta": "Cappuccino"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 55,
+      "original": "tëddukaay bu rafet",
+      "propuesta": "Ngumbaan-tooye"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 56,
+      "original": "balacaay bu mag",
+      "propuesta": "Menisiye"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 57,
+      "original": "balacaay bu weex",
+      "propuesta": "Dex buy rot ci kaw"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 58,
+      "original": "balacaay bu set",
+      "propuesta": "Sato"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 59,
+      "original": "balacaay bu rafet",
+      "propuesta": "Chocolat"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 60,
+      "original": "taabal bu mag",
+      "propuesta": "Chocolat bu tàng"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 61,
+      "original": "taabal bu weex",
+      "propuesta": "Yéreu taw"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 62,
+      "original": "taabal bu set",
+      "propuesta": "Daw welo"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 63,
+      "original": "taabal bu rafet",
+      "propuesta": "Kooba"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 64,
+      "original": "cër bu mag",
+      "propuesta": "Sinema"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 65,
+      "original": "cër bu weex",
+      "propuesta": "Laxas"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 66,
+      "original": "cër bu set",
+      "propuesta": "Kalaas"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 67,
+      "original": "cër bu rafet",
+      "propuesta": "Oto"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 68,
+      "original": "tëeré bu mag",
+      "propuesta": "Toggalikat"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 69,
+      "original": "tëeré bu weex",
+      "propuesta": "Kooko"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 70,
+      "original": "tëeré bu set",
+      "propuesta": "Fize"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 71,
+      "original": "tëeré bu rafet",
+      "propuesta": "Kusiŋ"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 72,
+      "original": "njumtay bu mag",
+      "propuesta": "Cola"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 73,
+      "original": "njumtay bu weex",
+      "propuesta": "Daara"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 74,
+      "original": "njumtay bu set",
+      "propuesta": "Bande dessinée"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 75,
+      "original": "njumtay bu rafet",
+      "propuesta": "Komod"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 76,
+      "original": "rafeteer bu mag",
+      "propuesta": "Kompa"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 77,
+      "original": "rafeteer bu weex",
+      "propuesta": "Konseer"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 78,
+      "original": "rafeteer bu set",
+      "propuesta": "Konsolu po"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 79,
+      "original": "rafeteer bu rafet",
+      "propuesta": "Baatu jàll"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 80,
+      "original": "tablo bu mag",
+      "propuesta": "Email"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 81,
+      "original": "tablo bu weex",
+      "propuesta": "Rideau"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 82,
+      "original": "tablo bu set",
+      "propuesta": "Pastel"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 83,
+      "original": "tablo bu rafet",
+      "propuesta": "Kayiy bind"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 84,
+      "original": "armwaar bu mag",
+      "propuesta": "Kuddu"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 85,
+      "original": "armwaar bu weex",
+      "propuesta": "Xàttu doj"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 86,
+      "original": "armwaar bu set",
+      "propuesta": "Bésu juddu"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 87,
+      "original": "armwaar bu rafet",
+      "propuesta": "Delfin"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 88,
+      "original": "telewisiyoŋ bu mag",
+      "propuesta": "Fajkatu bëñ"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 89,
+      "original": "telewisiyoŋ bu weex",
+      "propuesta": "Màndiŋ"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 90,
+      "original": "telewisiyoŋ bu set",
+      "propuesta": "Tàggook"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 91,
+      "original": "telewisiyoŋ bu rafet",
+      "propuesta": "Diksoneer"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 92,
+      "original": "sibiru bu mag",
+      "propuesta": "Diplom"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 93,
+      "original": "sibiru bu weex",
+      "propuesta": "Beñe"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 94,
+      "original": "sibiru bu set",
+      "propuesta": "Dragon"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 95,
+      "original": "sibiru bu rafet",
+      "propuesta": "Drone"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 96,
+      "original": "paaka bu mag",
+      "propuesta": "Dussu"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 97,
+      "original": "paaka bu weex",
+      "propuesta": "Tund bu suuf"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 98,
+      "original": "paaka bu set",
+      "propuesta": "Eklips solayr"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 99,
+      "original": "paaka bu rafet",
+      "propuesta": "Ñay"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 100,
+      "original": "làmp bu mag",
+      "propuesta": "Salad"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 101,
+      "original": "làmp bu weex",
+      "propuesta": "Yéeg ci doj"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 102,
+      "original": "làmp bu set",
+      "propuesta": "Jiit"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 103,
+      "original": "làmp bu rafet",
+      "propuesta": "Biro"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 104,
+      "original": "téléfoon bu mag",
+      "propuesta": "Escrime"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 105,
+      "original": "téléfoon bu weex",
+      "propuesta": "Spaghetti"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 106,
+      "original": "téléfoon bu set",
+      "propuesta": "Seetu"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 107,
+      "original": "téléfoon bu rafet",
+      "propuesta": "Ski"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 108,
+      "original": "rido bu mag",
+      "propuesta": "Gaaru tren"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 109,
+      "original": "rido bu weex",
+      "propuesta": "Stad"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 110,
+      "original": "rido bu set",
+      "propuesta": "Etagere bu téere"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 111,
+      "original": "rido bu rafet",
+      "propuesta": "Eksemeŋ"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 112,
+      "original": "jumaxaat bu mag",
+      "propuesta": "Rab"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 113,
+      "original": "jumaxaat bu weex",
+      "propuesta": "Farmasi"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 114,
+      "original": "jumaxaat bu set",
+      "propuesta": "Foire"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 115,
+      "original": "jumaxaat bu rafet",
+      "propuesta": "Flamingo"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 116,
+      "original": "pañ bu mag",
+      "propuesta": "Flan"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 117,
+      "original": "pañ bu weex",
+      "propuesta": "Tàggat"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 118,
+      "original": "pañ bu set",
+      "propuesta": "Nataal"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 119,
+      "original": "pañ bu rafet",
+      "propuesta": "Nataalkat"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 120,
+      "original": "pàndeer bu mag",
+      "propuesta": "Lavawu waañ"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 121,
+      "original": "pàndeer bu weex",
+      "propuesta": "Fraise"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 122,
+      "original": "pàndeer bu set",
+      "propuesta": "Suul néew"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 123,
+      "original": "pàndeer bu rafet",
+      "propuesta": "Furgonet"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 124,
+      "original": "ceer bu mag",
+      "propuesta": "Futbal"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 125,
+      "original": "ceer bu weex",
+      "propuesta": "Biskit"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 126,
+      "original": "ceer bu set",
+      "propuesta": "Ginaar gu jigéen"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 127,
+      "original": "ceer bu rafet",
+      "propuesta": "Krevet"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 128,
+      "original": "kubbu ndox bu mag",
+      "propuesta": "Muus"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 129,
+      "original": "kubbu ndox bu weex",
+      "propuesta": "Suppu tomate"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 130,
+      "original": "kubbu ndox bu set",
+      "propuesta": "Gym"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 131,
+      "original": "kubbu ndox bu rafet",
+      "propuesta": "Glacier"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 132,
+      "original": "cuub bu mag",
+      "propuesta": "Jël diplom"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 133,
+      "original": "cuub bu weex",
+      "propuesta": "Granité"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 134,
+      "original": "cuub bu set",
+      "propuesta": "Tawu galas"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 135,
+      "original": "cuub bu rafet",
+      "propuesta": "Robine"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 136,
+      "original": "fòòr bu mag",
+      "propuesta": "Kriket"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 137,
+      "original": "fòòr bu weex",
+      "propuesta": "Gant"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 138,
+      "original": "fòòr bu set",
+      "propuesta": "Gitar"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 139,
+      "original": "fòòr bu rafet",
+      "propuesta": "Hamburger"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 140,
+      "original": "kuy bu mag",
+      "propuesta": "Glas bu ñuy lekk"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 141,
+      "original": "kuy bu weex",
+      "propuesta": "Lebéer"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 142,
+      "original": "kuy bu set",
+      "propuesta": "Hockey"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 143,
+      "original": "kuy bu rafet",
+      "propuesta": "Mellentaan"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 144,
+      "original": "séxal bu mag",
+      "propuesta": "Fuur"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 145,
+      "original": "séxal bu weex",
+      "propuesta": "Lopitaal"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 146,
+      "original": "séxal bu set",
+      "propuesta": "Otel"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 147,
+      "original": "séxal bu rafet",
+      "propuesta": "Ayman"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 148,
+      "original": "nabers bu mag",
+      "propuesta": "Imprimatëër"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 149,
+      "original": "nabers bu weex",
+      "propuesta": "Tisaan"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 150,
+      "original": "nabers bu set",
+      "propuesta": "Dun"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 151,
+      "original": "nabers bu rafet",
+      "propuesta": "Mbaam-àll"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 152,
+      "original": "jàbbu ndox bu mag",
+      "propuesta": "Jambon"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 153,
+      "original": "jàbbu ndox bu weex",
+      "propuesta": "Toppukatu tool"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 154,
+      "original": "jàbbu ndox bu set",
+      "propuesta": "Njamala"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 155,
+      "original": "jàbbu ndox bu rafet",
+      "propuesta": "Judo"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 156,
+      "original": "këru sampu bu mag",
+      "propuesta": "Àttekat"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 157,
+      "original": "këru sampu bu weex",
+      "propuesta": "Kiwi"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 158,
+      "original": "këru sampu bu set",
+      "propuesta": "Laboratwaar"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 159,
+      "original": "këru sampu bu rafet",
+      "propuesta": "Làmp"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 160,
+      "original": "raggu bu mag",
+      "propuesta": "Kereyoŋ"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 161,
+      "original": "raggu bu weex",
+      "propuesta": "Masinu fóot"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 162,
+      "original": "raggu bu set",
+      "propuesta": "Meew"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 163,
+      "original": "raggu bu rafet",
+      "propuesta": "Gaynde"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 164,
+      "original": "tabaxu poŋ bu mag",
+      "propuesta": "Téere"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 165,
+      "original": "tabaxu poŋ bu weex",
+      "propuesta": "Lëk"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 166,
+      "original": "tabaxu poŋ bu set",
+      "propuesta": "Citron"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 167,
+      "original": "tabaxu poŋ bu rafet",
+      "propuesta": "Siiwu citron"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 168,
+      "original": "mbaalu tëdd bu mag",
+      "propuesta": "Taw"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 169,
+      "original": "mbaalu tëdd bu weex",
+      "propuesta": "Seku"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 170,
+      "original": "mbaalu tëdd bu set",
+      "propuesta": "Luciole"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 171,
+      "original": "mbaalu tëdd bu rafet",
+      "propuesta": "Weer wi"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 172,
+      "original": "saasu mbedd bu mag",
+      "propuesta": "Pom"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 173,
+      "original": "saasu mbedd bu weex",
+      "propuesta": "Kart bu réew"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 174,
+      "original": "saasu mbedd bu set",
+      "propuesta": "Lëpp-lëpp"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 175,
+      "original": "saasu mbedd bu rafet",
+      "propuesta": "Doktoor"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 176,
+      "original": "njàkk bu mag",
+      "propuesta": "Méduse"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 177,
+      "original": "njàkk bu weex",
+      "propuesta": "Moule"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 178,
+      "original": "njàkk bu set",
+      "propuesta": "Melon"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 179,
+      "original": "njàkk bu rafet",
+      "propuesta": "USB"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 180,
+      "original": "juniñ bu mag",
+      "propuesta": "Maarse"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 181,
+      "original": "juniñ bu weex",
+      "propuesta": "Mikro"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 182,
+      "original": "juniñ bu set",
+      "propuesta": "Microscope"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 183,
+      "original": "juniñ bu rafet",
+      "propuesta": "Lem"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 184,
+      "original": "sabbar bu mag",
+      "propuesta": "Saak bu gannaaw"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 185,
+      "original": "sabbar bu weex",
+      "propuesta": "Mocha"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 186,
+      "original": "sabbar bu set",
+      "propuesta": "Skateboard"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 187,
+      "original": "sabbar bu rafet",
+      "propuesta": "Tund"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 188,
+      "original": "dàka bu mag",
+      "propuesta": "Yoo"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 189,
+      "original": "dàka bu weex",
+      "propuesta": "Telefon"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 190,
+      "original": "dàka bu set",
+      "propuesta": "Njugub"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 191,
+      "original": "dàka bu rafet",
+      "propuesta": "Musée"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 192,
+      "original": "kuuru saytu bu mag",
+      "propuesta": "Limoŋ"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 193,
+      "original": "kuuru saytu bu weex",
+      "propuesta": "Féey"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 194,
+      "original": "kuuru saytu bu set",
+      "propuesta": "Gaalu asamaan"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 195,
+      "original": "kuuru saytu bu rafet",
+      "propuesta": "Noël"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 196,
+      "original": "boita saytu bu mag",
+      "propuesta": "Firigo"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 197,
+      "original": "boita saytu bu weex",
+      "propuesta": "Ngelóor"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 198,
+      "original": "boita saytu bu set",
+      "propuesta": "Neige"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 199,
+      "original": "boita saytu bu rafet",
+      "propuesta": "Oseyaaŋ"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 200,
+      "original": "soxanté bu mag",
+      "propuesta": "Opera"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 201,
+      "original": "soxanté bu weex",
+      "propuesta": "Ordinatëër"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 202,
+      "original": "soxanté bu set",
+      "propuesta": "Ours bu ñuul"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 203,
+      "original": "soxanté bu rafet",
+      "propuesta": "Ceebu yàpp"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 204,
+      "original": "toxu ndox bu mag",
+      "propuesta": "Garabu tàndarma"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 205,
+      "original": "toxu ndox bu weex",
+      "propuesta": "Mburu"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 206,
+      "original": "toxu ndox bu set",
+      "propuesta": "Butiku mburu"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 207,
+      "original": "toxu ndox bu rafet",
+      "propuesta": "Mburu-kat"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 208,
+      "original": "màndarga bu mag",
+      "propuesta": "Panda"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 209,
+      "original": "màndarga bu weex",
+      "propuesta": "Ekaraŋu sine"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 210,
+      "original": "màndarga bu set",
+      "propuesta": "Tubëy"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 211,
+      "original": "màndarga bu rafet",
+      "propuesta": "Taxawukaayu ndox"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 212,
+      "original": "karu weccit bu mag",
+      "propuesta": "Paark"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 213,
+      "original": "karu weccit bu weex",
+      "propuesta": "Pombiteer"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 214,
+      "original": "karu weccit bu set",
+      "propuesta": "Jaaro nopp"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 215,
+      "original": "karu weccit bu rafet",
+      "propuesta": "Kokombër"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 216,
+      "original": "xaaj bu mag",
+      "propuesta": "Xibaarkat"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 217,
+      "original": "xaaj bu weex",
+      "propuesta": "Xaj"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 218,
+      "original": "xaaj bu set",
+      "propuesta": "Jënu clown"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 219,
+      "original": "xaaj bu rafet",
+      "propuesta": "Piano"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 220,
+      "original": "foromaas bu mag",
+      "propuesta": "Pinguwin"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 221,
+      "original": "foromaas bu weex",
+      "propuesta": "Pin"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 222,
+      "original": "foromaas bu set",
+      "propuesta": "Pëntër"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 223,
+      "original": "foromaas bu rafet",
+      "propuesta": "Sàccu géej"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 224,
+      "original": "seriis bu mag",
+      "propuesta": "Tablo bu ñuul"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 225,
+      "original": "seriis bu weex",
+      "propuesta": "Pizza"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 226,
+      "original": "seriis bu set",
+      "propuesta": "Planèt"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 227,
+      "original": "seriis bu rafet",
+      "propuesta": "Banaana"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 228,
+      "original": "palto bu mag",
+      "propuesta": "Tefes"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 229,
+      "original": "palto bu weex",
+      "propuesta": "Plas bu dëkk"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 230,
+      "original": "palto bu set",
+      "propuesta": "Polis"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 231,
+      "original": "palto bu rafet",
+      "propuesta": "Toolu ñax"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 232,
+      "original": "tubéy bu mag",
+      "propuesta": "Jàngalekat"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 233,
+      "original": "tubéy bu weex",
+      "propuesta": "Bunt"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 234,
+      "original": "tubéy bu set",
+      "propuesta": "Por"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 235,
+      "original": "tubéy bu rafet",
+      "propuesta": "Fel"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 236,
+      "original": "suwetmaa bu mag",
+      "propuesta": "Poulpe"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 237,
+      "original": "suwetmaa bu weex",
+      "propuesta": "Jara"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 238,
+      "original": "suwetmaa bu set",
+      "propuesta": "Fromaas"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 239,
+      "original": "suwetmaa bu rafet",
+      "propuesta": "Reen"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 240,
+      "original": "piis bu mag",
+      "propuesta": "Souris bu ordinatëër"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 241,
+      "original": "piis bu weex",
+      "propuesta": "Rekreyaasiyoŋ"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 242,
+      "original": "piis bu set",
+      "propuesta": "Regal"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 243,
+      "original": "piis bu rafet",
+      "propuesta": "Montor"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 244,
+      "original": "sër bu mag",
+      "propuesta": "Restoran"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 245,
+      "original": "sër bu weex",
+      "propuesta": "Portre"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 246,
+      "original": "sër bu set",
+      "propuesta": "Buur"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 247,
+      "original": "sër bu rafet",
+      "propuesta": "Dex"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 248,
+      "original": "niir bu mag",
+      "propuesta": "Chêne"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 249,
+      "original": "niir bu weex",
+      "propuesta": "Robot"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 250,
+      "original": "niir bu set",
+      "propuesta": "Ros"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 251,
+      "original": "niir bu rafet",
+      "propuesta": "Feutre"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 252,
+      "original": "tool bu mag",
+      "propuesta": "Router"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 253,
+      "original": "tool bu weex",
+      "propuesta": "Rugby"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 254,
+      "original": "tool bu set",
+      "propuesta": "Daraapu lal"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 255,
+      "original": "tool bu rafet",
+      "propuesta": "Sosis"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 256,
+      "original": "maraaj bu mag",
+      "propuesta": "Saumon"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 257,
+      "original": "maraaj bu weex",
+      "propuesta": "Sardin"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 258,
+      "original": "maraaj bu set",
+      "propuesta": "Paŋ"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 259,
+      "original": "maraaj bu rafet",
+      "propuesta": "Pepp"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 260,
+      "original": "sàkket bu mag",
+      "propuesta": "Sofa"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 261,
+      "original": "sàkket bu weex",
+      "propuesta": "Mbaxana"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 262,
+      "original": "sàkket bu set",
+      "propuesta": "Supp"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 263,
+      "original": "sàkket bu rafet",
+      "propuesta": "Gaalu suufu géej"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 264,
+      "original": "baaraam bu mag",
+      "propuesta": "Super-héros"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 265,
+      "original": "baaraam bu weex",
+      "propuesta": "Surf"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 266,
+      "original": "baaraam bu set",
+      "propuesta": "Sushi"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 267,
+      "original": "baaraam bu rafet",
+      "propuesta": "Siis bu amul gannaaw"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 268,
+      "original": "bëñ bu mag",
+      "propuesta": "Taco"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 269,
+      "original": "bëñ bu weex",
+      "propuesta": "Gato"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 270,
+      "original": "bëñ bu set",
+      "propuesta": "Taxi"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 271,
+      "original": "bëñ bu rafet",
+      "propuesta": "Téléphérique"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 272,
+      "original": "lammiñ bu mag",
+      "propuesta": "Buumu fenk yére"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 273,
+      "original": "lammiñ bu weex",
+      "propuesta": "Tennis"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 274,
+      "original": "lammiñ bu set",
+      "propuesta": "Termometër"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 275,
+      "original": "lammiñ bu rafet",
+      "propuesta": "Alal ju ñu nëbb"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 276,
+      "original": "sarbet bu mag",
+      "propuesta": "Requin"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 277,
+      "original": "sarbet bu weex",
+      "propuesta": "Tomate"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 278,
+      "original": "sarbet bu set",
+      "propuesta": "Tonic"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 279,
+      "original": "sarbet bu rafet",
+      "propuesta": "Omlet"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 280,
+      "original": "fowukaay bu mag",
+      "propuesta": "Mbonaat"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 281,
+      "original": "fowukaay bu weex",
+      "propuesta": "Traktër"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 282,
+      "original": "fowukaay bu set",
+      "propuesta": "Trèfle"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 283,
+      "original": "fowukaay bu rafet",
+      "propuesta": "Tren"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 284,
+      "original": "oto bu mag",
+      "propuesta": "Trompet"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 285,
+      "original": "oto bu weex",
+      "propuesta": "Reseŋ"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 286,
+      "original": "oto bu set",
+      "propuesta": "Nag"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 287,
+      "original": "oto bu rafet",
+      "propuesta": "Gaalu voile"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 288,
+      "original": "moto bu mag",
+      "propuesta": "Palanteer"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 289,
+      "original": "moto bu weex",
+      "propuesta": "Rob"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 290,
+      "original": "moto bu set",
+      "propuesta": "Fajkatu mala"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 291,
+      "original": "moto bu rafet",
+      "propuesta": "Po bu wideo"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 292,
+      "original": "ganaar bu mag",
+      "propuesta": "Violon"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 293,
+      "original": "ganaar bu weex",
+      "propuesta": "Volkan"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 294,
+      "original": "ganaar bu set",
+      "propuesta": "Karot"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 295,
+      "original": "ganaar bu rafet",
+      "propuesta": "Dàllu yére"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 296,
+      "original": "beref bu mag",
+      "propuesta": "Zoo"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 297,
+      "original": "beref bu weex",
+      "propuesta": "Wel"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 298,
+      "original": "beref bu set",
+      "propuesta": "Dàll bu bant"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "impostorComunes",
+      "indice": 299,
+      "original": "beref bu rafet",
+      "propuesta": "Jus bu meññeef"
     }
   ],
   "siguiente": [
     "non_ios",
-    "impostorComunes",
+    "impostorSimilares",
     0
   ]
 }
