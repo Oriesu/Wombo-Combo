@@ -348,6 +348,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           283
         ]
+      ],
+      "equipos": [
+        [
+          0,
+          128
+        ]
       ]
     }
   },
@@ -4551,11 +4557,88 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 277,
       "original": "Bạn và ---- trình diễn trên sàn. Ai làm tệ hơn phải làm thử thách do cả nhóm chọn.",
       "propuesta": "Bạn và ---- trình diễn catwalk. Ai làm tệ hơn phải làm thử thách do cả nhóm chọn."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "equipos",
+      "indice": 2,
+      "original": "---- số phận do đội bạn quyết định: uống 1 ngụm cho mỗi màn hình điện thoại nứt hoặc vỡ trong đội.",
+      "propuesta": "----, số phận do đội bạn quyết định: uống 1 ngụm cho mỗi màn hình điện thoại vỡ hoặc trầy xước trong đội."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "equipos",
+      "indice": 7,
+      "original": "---- bạn có 1 phút ghi nhớ quần áo đội kia. Sau đó ra ngoài khi họ chuẩn bị 6 câu hỏi. Trả lời đúng 3 câu thì đội bạn thắng.",
+      "propuesta": "----, bạn có 1 phút ghi nhớ quần áo đội kia. Sau đó ra ngoài khi họ chuẩn bị 6 câu hỏi về trang phục của họ. Trả lời đúng 3 câu thì đội bạn thắng."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "equipos",
+      "indice": 9,
+      "original": "---- đội bạn phải đọc bảng chữ cái ngược không sai, mỗi người một chữ. Ai sai thì đội bạn thua. Thành công thì đội kia thua.",
+      "propuesta": "----, đội bạn phải đọc ngược bảng chữ cái, mỗi người một chữ. Ai đọc sai thì đội bạn thua vòng này. Nếu đọc đến A, đội kia thua."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "equipos",
+      "indice": 11,
+      "original": "---- chọn một người chơi đội kia và yêu cầu họ nhắm mắt. Họ phải nhận ra bằng cách sờ 3 vật bạn đưa. Sai dù chỉ một vật thì đội họ thua; đúng cả ba thì đội bạn thua.",
+      "propuesta": "----, chọn một người ở đội kia. Người đó nhắm mắt và nhận biết bằng cách sờ 3 đồ vật bạn đưa. Sai dù chỉ một món thì đội của người đó thua; nhận biết đúng cả ba thì đội bạn thua."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "equipos",
+      "indice": 54,
+      "original": "Mỗi đội chọn người có đùi đẹp nhất. Thi đứng lên ngồi xuống trong 20 giây.",
+      "propuesta": "Mỗi đội chọn người có đùi đẹp nhất. Hai người thi squat trong 20 giây, ai làm được nhiều hơn thì thắng."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "equipos",
+      "indice": 56,
+      "original": "Mỗi đội chọn đại diện và rót đầy ly. Ai uống cạn rồi lật cốc thành công trước thắng.",
+      "propuesta": "Mỗi đội chọn đại diện và rót đầy ly. Ai uống cạn ly rồi búng cốc lộn một vòng và úp xuống bàn thành công trước thắng."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "equipos",
+      "indice": 77,
+      "original": "Đội có người mới bắt đầu công việc mới cụng ly cho họ rồi uống. Chúc mừng!",
+      "propuesta": "Đội có người vừa bắt đầu công việc mới cụng ly chúc mừng người đó rồi uống. Chúc mừng!"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "equipos",
+      "indice": 79,
+      "original": "Đội kia bí mật viết 5 từ dài 4–5 chữ cái. ---- chọn đồng đội viết chữ bằng mông. Có 2 phút đoán hết. Thành công thì đội kia thua; thất bại thì đội bạn thua.",
+      "propuesta": "Đội kia bí mật viết 5 từ dài 4–5 chữ cái. ----, chọn một đồng đội dùng mông vẽ các chữ cái trong không khí. Bạn có 2 phút đoán hết các từ. Đoán đúng tất cả thì đội kia thua, nếu không thì đội bạn thua."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "equipos",
+      "indice": 95,
+      "original": "Đội đầu tiên chụp ảnh tự sướng cả nhóm mà mọi người cùng làm một khuôn mặt hoặc động tác thắng.",
+      "propuesta": "Đội đầu tiên chụp selfie cả nhóm mà mọi người cùng làm một biểu cảm hoặc động tác thắng."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "equipos",
+      "indice": 99,
+      "original": "Người đầu tiên gọi video cho người không có mặt ở đây giúp đội mình thắng.",
+      "propuesta": "Người đầu tiên kết nối được cuộc gọi video với người không có mặt tại đây mang chiến thắng về cho đội mình."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "equipos",
+      "indice": 126,
+      "original": "Mỗi người đang mặc thứ gì màu đỏ ghi một điểm cho đội mình. Đội ít điểm hơn thua.",
+      "propuesta": "Mỗi người mặc hoặc đeo thứ gì màu đỏ ghi 1 điểm cho đội mình. Đội có ít điểm hơn thua vòng này."
     }
   ],
   "siguiente": [
     "non_ios",
-    "equipos",
+    "beber",
     0
   ]
 }
