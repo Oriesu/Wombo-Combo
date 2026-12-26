@@ -370,6 +370,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           87
         ]
+      ],
+      "yoNuncaFrases": [
+        [
+          0,
+          720
+        ]
       ]
     }
   },
@@ -10369,11 +10375,2132 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 87,
       "original": "Wonke umuntu uphuza inani elifanayo naliphuze ku-round eyedlule",
       "propuesta": "Wonke umuntu uphuza inani elifanayo nalelo aliphuze emzuliswaneni odlule"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 5,
+      "original": "Angikaze ngiphunyukelwe yi-condom ngesikhathi ngiyisebenzisa",
+      "propuesta": "Angikaze ngidabukelwe yikhondomu ngesikhathi ngiyisebenzisa"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 14,
+      "original": "Angikaze ngamukele amakhukhi ngaphandle kokuba nombono omncane walokho ebengikwamukela.",
+      "propuesta": "Angikaze ngamukele ama-cookie kuwebhusayithi ngingazi nhlobo ukuthi ngamukelani."
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 24,
+      "original": "Angikaze ngivume ngekhanda phakathi nengxoxo mayelana nesihloko ebengingenawo umqondo ongasho lutho ngaso.",
+      "propuesta": "Angikaze nginqekuzise ikhanda phakathi nengxoxo ngesihloko ebengingasazi nhlobo."
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 25,
+      "original": "Angikaze ngibophe i-partner yami ngesikhathi socansi",
+      "propuesta": "Angikaze ngibophe isithandwa sami ngesikhathi socansi"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 26,
+      "original": "Angikaze ngandise usayizi wefonti noma amamajini ukuze ngenze umsebenzi ubonakale umude.",
+      "propuesta": "Angikaze ngikhulise izinhlamvu noma izikhala emaceleni ephepha ukuze umsebenzi wesikole ubukeke umude."
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 30,
+      "original": "Angikaze ngiphuze ama-mixed drink angaphezu kwama-5 ngobusuku obubodwa",
+      "propuesta": "Angikaze ngiphuze iziphuzo ezixutshwe notshwala ezingaphezu kwezinhlanu ngobusuku obubodwa"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 31,
+      "original": "Angikaze ngithathe i-flaming shot",
+      "propuesta": "Angikaze ngiphuze i-shot evuthayo"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 35,
+      "original": "Angikaze ngifune ku-inthanethi ama-advice okuthi ngiflirte kanjani",
+      "propuesta": "Angikaze ngifune ku-inthanethi amacebiso okushela umuntu"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 38,
+      "original": "Angikaze ngifune ku-inthanethi ama-advice okwenza i-oral sex kangcono",
+      "propuesta": "Angikaze ngifune ku-inthanethi amacebiso okwenza ucansi lomlomo kangcono"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 44,
+      "original": "Angikaze ngibale ukuthi yiliphi ibanga elincane engangilidinga ukuze ngiphumelele esikhundleni sokuzama ukuthola amamaki amahle.",
+      "propuesta": "Angikaze ngibale amamaki amancane engiwadingayo ukuze ngiphumelele esikhundleni sokuzama ukuthola amamaki amahle."
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 45,
+      "original": "Angikaze ngishintshe i-sex position ngenxa ye-cramp",
+      "propuesta": "Angikaze ngishintshe indlela engimi ngayo ngesikhathi socansi ngenxa yokubanjwa yizicubu"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 46,
+      "original": "Angikaze ngishintshe igama le-contact ukuze ngifihle ukuthi ungubani",
+      "propuesta": "Angikaze ngishintshe igama lomuntu efonini yami ukuze ngifihle ukuthi ungubani"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 50,
+      "original": "Angikaze ngikhansele ama-plan nabangani ukuze ngiye ocansini nomuntu",
+      "propuesta": "Angikaze ngikhansele izinhlelo zami nabangani ukuze ngiye ocansini nomuntu"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 58,
+      "original": "Angikaze ngidle ukudla okune-cannabis",
+      "propuesta": "Angikaze ngidle ukudla okunensangu"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 63,
+      "original": "Angikaze ngincintisane nomuntu ukuze si-hook up nomuntu ofanayo",
+      "propuesta": "Angikaze ngincintisane nomuntu ukuze ngishele umuntu oyedwa esimfunayo sobabili"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 64,
+      "original": "Angikaze ngiqedele i-collection yama-trading card noma ama-sticker",
+      "propuesta": "Angikaze ngiqedele ukuqoqwa kwamakhadi noma izitikha"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 67,
+      "original": "Angikaze ngithenge i-cannabis engaphezu kuka-25 g ngesikhathi esisodwa",
+      "propuesta": "Angikaze ngithenge insangu engaphezu kuka-25 g ngesikhathi esisodwa"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 72,
+      "original": "Angikaze ngibale ukuthi bangaki abantu engake nga-hook up nabo",
+      "propuesta": "Angikaze ngibale ukuthi bangaki abantu engake ngaqabulana nabo ngokushisayo"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 73,
+      "original": "Angikaze ngitshele i-anecdote \"ngaphandle kokunikeza amagama\" enikeza ulwazi olwanele ukuze ngazi kahle ukuthi bengikhuluma ngobani.",
+      "propuesta": "Angikaze ngixoxe indaba 'ngaphandle kokusho amagama' kodwa ngisho imininingwane eyanele ukuze wonke umuntu azi kahle ukuthi ngikhuluma ngobani."
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 82,
+      "original": "Angikaze ngigxeke ukunambitheka komculo komunye umuntu ngesikhathi mina nginodoti wangempela kuma-playlist ami.",
+      "propuesta": "Angikaze ngigxeke umculo othandwa omunye umuntu kanti owami uhlu lwezingoma lugcwele udoti."
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 85,
+      "original": "Angikaze ngigcine i-New Year's resolution",
+      "propuesta": "Angikaze ngisifeze isinqumo sami sonyaka omusha"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 86,
+      "original": "Angikaze ngenze i-like ngephutha esithombeni esidala ngesikhathi ngi-stalka umuntu ku-inthanethi",
+      "propuesta": "Angikaze ngifake u-like ngephutha esithombeni esidala ngesikhathi ngicupha umuntu ku-inthanethi"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 88,
+      "original": "Angikaze ngingafiki ku-date ngaphandle kokwazisa",
+      "propuesta": "Angikaze ngingafiki lapho bengihlele ukuphola khona nomuntu ngaphandle kokwazisa"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 91,
+      "original": "Angikaze ngizungeze izikhathi eziningana ngifuna indawo yokupaka ukuze ngigweme ukukhokha imali encane yokupaka.",
+      "propuesta": "Angikaze ngizungeze izikhathi eziningana ngifuna indawo yokupaka yamahhala ukuze ngigweme ukukhokha u-R26."
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 92,
+      "original": "Angikaze ngikwelede umuntu imali encane kakhulu futhi ngithembe ngasese ukuthi uzoyikhohlwa.",
+      "propuesta": "Angikaze ngikwelede umuntu imali engaphansi kuka-R26 ngithembe ngasese ukuthi uzoyikhohlwa."
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 93,
+      "original": "Angikaze ngivikele uhlobo olulodwa lwe-cocoa powder ngaphezu kolunye ngokuqina okunzima ukukuthethelela.",
+      "propuesta": "Angikaze ngivikele i-Milo noma i-Nesquik ngentshiseko engaphezu kwesidingo."
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 94,
+      "original": "Angikaze ngivikele indlela ethile yokulungisa isidlo sendabuko njengokungathi indaba yoMbuso.",
+      "propuesta": "Angikaze ngiphikisane ngokuthi uphuthu kufanele ludliwe nobisi noma namasi njengokungathi indaba yezwe."
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 102,
+      "original": "Angikaze ngifise ukuthi i-couple ihlukane ukuze ngikwazi uku-hook up nomunye wabo",
+      "propuesta": "Angikaze ngifise ukuthi izithandani zihlukane ukuze ngizame ukushela omunye wazo"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 109,
+      "original": "Angikaze ngisho ukuthi angiwuthandi uKhisimusi bese ngiwathatha ngokungathi sína amaholide.",
+      "propuesta": "Angikaze ngisho ukuthi angiwuthandi uKhisimusi kodwa ngiwugubhe kakhulu kunabanye."
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 112,
+      "original": "Angikaze ngithi \"ngiyeza\" ngingakaphumi ekhaya.",
+      "propuesta": "Angikaze ngithi 'sengizofika' ngingakaphumi ekhaya."
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 121,
+      "original": "Angikaze ngithi \"Ngenze lokho\" ngibuka imidlalo esezingeni eliphezulu esofeni.",
+      "propuesta": "Angikaze ngithi 'Ngangikwenza lokho' ngibuka imidlalo yochwepheshe ngihleli kusofa."
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 123,
+      "original": "Angikaze ngiphikisane ngokuthi i-toilet paper roll kufanele ibekwe kanjani.",
+      "propuesta": "Angikaze ngiphikisane ngokuthi umqulu wephepha lasendlini yangasese kufanele ubekwe kanjani."
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 124,
+      "original": "Angikaze ngiphikisane ngezinga lokushisa le-air conditioning.",
+      "propuesta": "Angikaze ngiphikisane ngezinga lokushisa le-aircon."
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 126,
+      "original": "Angikaze ngithande ukushaywa ngesikhathi socansi",
+      "propuesta": "Angikaze ngikujabulele ukushaywa ngempama ngesikhathi socansi"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 130,
+      "original": "Angikaze ngizibuze nge-sexuality yomuntu olapha",
+      "propuesta": "Angikaze ngizibuze ukuthi umuntu okhona lapha ukhangwa ubani ngokocansi"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 131,
+      "original": "Angikaze ngingabaze i-sexuality yami",
+      "propuesta": "Angikaze ngingabaze ukuthi ngikhangwa ubani ngokocansi"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 134,
+      "original": "Angikaze ngihlale ku-relationship iminyaka engaphezu kwemi-2",
+      "propuesta": "Angikaze ngihlale ebudlelwaneni bothando iminyaka engaphezu kwemibili"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 136,
+      "original": "Angikaze ngidakise umuntu ngamabomu ukuze ngizame uku-hook up naye",
+      "propuesta": "Angikaze ngidakise umuntu ngamabomu ukuze ngizame ukumshela"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 137,
+      "original": "Angikaze ngiqale ukufunda ngokuzimisela ngayizolo.",
+      "propuesta": "Angikaze ngiqale ukutadisha ngokuzimisela ngobusuku bangaphambi kwesivivinyo."
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 138,
+      "original": "Angikaze ngiqale ukudla okudliwayo ngoMsombuluko futhi ngikuthumele esihogweni ngaphambi kukaLwesithathu.",
+      "propuesta": "Angikaze ngiqale ukulandela uhlelo lokudla ngoMsombuluko bese ngiluyeka kungakafiki uLwesithathu."
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 140,
+      "original": "Angikaze ngithole ama-sex toy omunye umuntu",
+      "propuesta": "Angikaze ngithole amathoyizi ocansi omunye umuntu"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 142,
+      "original": "Angikaze ngiye e-brothel",
+      "propuesta": "Angikaze ngingene endlini yezifebe"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 145,
+      "original": "Angikaze ngithumele ukudluliswa kweselula okunomqondo ongasetshenziswa njengobufakazi benkantolo.",
+      "propuesta": "Angikaze ngidlulise imali ngocingo ngibhale incazelo yokukhokha engasetshenziswa njengobufakazi enkantolo."
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 146,
+      "original": "Angikaze ngithumele i-sexual message kumuntu ongalungile",
+      "propuesta": "Angikaze ngithumele umlayezo ohehayo kumuntu ongalungile"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 148,
+      "original": "Angikaze ngibhodlwe ngiqabula umuntu",
+      "propuesta": "Angikaze ngibhodle ngiqabula umuntu"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 149,
+      "original": "Angikaze ngithumele i-message ku-ex yami ngidakiwe",
+      "propuesta": "Angikaze ngithumele umlayezo ku-ex yami ngidakiwe"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 157,
+      "original": "Angikaze ngicishe ngife ngesikhathi se-night out",
+      "propuesta": "Angikaze ngicishe ngife ngesikhathi ngiphumile ebusuku"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 158,
+      "original": "Angikaze ngibe nomuntu one-sex addiction",
+      "propuesta": "Angikaze ngithandane nomuntu osemluthwe wucansi"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 162,
+      "original": "Angikaze ngenze ihaba nge-anecdote kwaze kwaba sekungathi ngiyiqambile.",
+      "propuesta": "Angikaze ngenze ihaba ngendaba kwaze kwaba sengathi ngiyiqambile."
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 163,
+      "original": "Angikaze ngifake i-signature yomunye umuntu ngokukhohlisa",
+      "propuesta": "Angikaze ngiqambe isiginesha yomunye umuntu"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 165,
+      "original": "Angikaze ngiphuthe emsebenzini noma eklasini ngenxa ye-hangover",
+      "propuesta": "Angikaze ngiphuthe emsebenzini noma ekilasini ngenxa yebhabhalazi"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 166,
+      "original": "Angikaze ngifantasise ngokwenza ucansi e-lift",
+      "propuesta": "Angikaze ngibe nephupho lokwenza ucansi ku-lift"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 168,
+      "original": "Angikaze ngenze sengathi ngiyazi ingoma ukuze ngingabonakali njengomkhulu.",
+      "propuesta": "Angikaze ngenze sengathi ngiyazi ingoma ukuze ngingabonakali njengomuntu omdala kakhulu."
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 177,
+      "original": "Angikaze ngizenze i-partner yomuntu",
+      "propuesta": "Angikaze ngizenze isithandwa somuntu"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 178,
+      "original": "Angikaze ngifake i-orgasm",
+      "propuesta": "Angikaze ngenze sengathi ngifinyelele esiqongweni senjabulo yocansi"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 184,
+      "original": "Angikaze ngiye ocansini ngesikhathi se-period",
+      "propuesta": "Angikaze ngiye ocansini mina noma isithandwa sami sisesikhathini"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 188,
+      "original": "Angikaze ngiye ocansini nesihlobo. +2 ama-sip uma uvela endaweni encane lapho wonke umuntu azi wonke umuntu",
+      "propuesta": "Angikaze ngiye ocansini nesihlobo. Phuza kabili futhi uma uvela emaphandleni noma edolobhaneni"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 189,
+      "original": "Angikaze ngiye ocansini ne-tourist",
+      "propuesta": "Angikaze ngiye ocansini nesivakashi"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 193,
+      "original": "Angikaze ngiye ocansini e-cinema",
+      "propuesta": "Angikaze ngiye ocansini endaweni yokubukela amafilimu"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 197,
+      "original": "Angikaze ngiye ocansini e-swimming pool",
+      "propuesta": "Angikaze ngiye ocansini echibini lokubhukuda"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 203,
+      "original": "Angikaze ngiye ocansini ngibuka i-porn",
+      "propuesta": "Angikaze ngiye ocansini ngibuka ifilimu yocansi"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 204,
+      "original": "Angikaze ngiye ocansini ngingekho esimweni salokho",
+      "propuesta": "Angikaze ngiye ocansini ngingenayo inkanuko"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 208,
+      "original": "Angikaze ngibheme i-cannabis",
+      "propuesta": "Angikaze ngibheme insangu"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 209,
+      "original": "Angikaze ngisebenzise imali ukuze ngizigcinele umzamo ongenangqondo.",
+      "propuesta": "Angikaze ngichithe imali ukuze ngigweme ukwenza umsebenzi omncane ngendlela ehlekisayo."
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 210,
+      "original": "Angikaze ngichithe imali engaphezu kwe-rent yenyanga ezingutsheni ngosuku olulodwa",
+      "propuesta": "Angikaze ngichithe imali engaphezu kuka-R5 200 ezingutsheni ngosuku olulodwa"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 212,
+      "original": "Angikaze ngimemeze ngokweqile ngesikhathi socansi",
+      "propuesta": "Angikaze ngibubule kakhulu ngesikhathi socansi"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 214,
+      "original": "Angikaze ngimemeze i-boss yami",
+      "propuesta": "Angikaze ngimemeze umphathi wami"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 215,
+      "original": "Angikaze ngigcine i-porn video kuma-favourites ami",
+      "propuesta": "Angikaze ngigcine ividiyo yocansi ohlwini lwamavidiyo engiwathandayo"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 216,
+      "original": "Angikaze ngigcine isikhwama segrosa phakathi kwesinye isikhwama segrosa.",
+      "propuesta": "Angikaze ngigcine isikhwama se-Shoprite phakathi kwesinye isikhwama se-Shoprite."
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 220,
+      "original": "Angikaze ngenze into ye-sexual esikoleni noma e-university",
+      "propuesta": "Angikaze ngenze into ephathelene nocansi esikoleni samabanga aphezulu noma enyuvesi"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 221,
+      "original": "Angikaze ngenze umngani omusha endlini yangasese ye-nightclub",
+      "propuesta": "Angikaze ngenze umngani omusha endlini yangasese yekilabhu yasebusuku"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 223,
+      "original": "Angikaze ngiskippe iklasi",
+      "propuesta": "Angikaze ngiphuthe ekilasini ngamabomu"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 233,
+      "original": "Angikaze ngibambe iqhaza ku-burping contest",
+      "propuesta": "Angikaze ngibambe iqhaza emncintiswaneni wokubhodla"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 234,
+      "original": "Angikaze ngisakaze bukhoma",
+      "propuesta": "Angikaze ngisakaze bukhoma ku-Twitch"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 235,
+      "original": "Angikaze ngihambe ngaphandle kokukhokha i-bill",
+      "propuesta": "Angikaze ngihambe ngaphandle kokukhokha"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 237,
+      "original": "Angikaze ngibe ne-threesome",
+      "propuesta": "Angikaze ngiye ocansini nabantu ababili ngesikhathi esisodwa"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 241,
+      "original": "Angikaze ngenze uhlu lwawo wonke umuntu engake nga-hook up naye",
+      "propuesta": "Angikaze ngenze uhlu lwawo wonke umuntu engake ngaqabulana naye ngokushisayo"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 245,
+      "original": "Angikaze ngiye eklasini ngi-high",
+      "propuesta": "Angikaze ngiye eklasini ngidakwe yinsangu"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 247,
+      "original": "Angikaze ngiyokwenza inqubo ngiqiniseka ukuthi nginawo wonke amaphepha futhi bengilokhu ngiphuthelwa yilelo phepha ebengilidinga.",
+      "propuesta": "Angikaze ngiye ehhovisi likahulumeni ngiqiniseka ukuthi nginawo wonke amaphepha kodwa ngathola ukuthi ngishoda ngalo kanye engilidingayo."
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 253,
+      "original": "Angikaze ngiye endlini yangasese ngesikhathi kufika i-bill ukuze omunye akhokhe",
+      "propuesta": "Angikaze ngiye endlini yangasese ngesikhathi kufika isikweletu sokudla ukuze omunye akhokhe"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 254,
+      "original": "Angikaze ngiye e-movie nomuntu ikakhulu ngoba bengifuna ukumthinta",
+      "propuesta": "Angikaze ngiye ukuyobuka ifilimu nomuntu ikakhulu ngoba bengifuna ukumthinta ngokocansi"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 255,
+      "original": "Angikaze ngiye ku-psychologist",
+      "propuesta": "Angikaze ngiye kudokotela wezengqondo"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 257,
+      "original": "Angikaze ngiphumele ngaphandle ngingenayo i-underwear",
+      "propuesta": "Angikaze ngiphumele ngaphandle ngingagqokile izingubo zangaphansi"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 258,
+      "original": "Angikaze ngikhohlise umuntu ukuthi ahlukane ne-partner yakhe",
+      "propuesta": "Angikaze ngigqugquzele umuntu ukuba ahlukane nesithandwa sakhe"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 261,
+      "original": "Angikaze ngizame ukubiza umoya. +3 ama-sip uma kwasebenza",
+      "propuesta": "Angikaze ngizame ukubiza umoya. Phuza kathathu futhi uma kwaphumelela"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 262,
+      "original": "Angikaze ngizame uku-hook up nomuntu odumile",
+      "propuesta": "Angikaze ngizame ukushela usaziwayo"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 268,
+      "original": "Angikaze ngidlale umdlalo wezinselelo zocansi onyanyekayo ehilela ukudla",
+      "propuesta": "Angikaze ngidlale umdlalo we-biscuit (bonke bashaya indlwabu bakhiphe isidoda phezu kwe-biscuit eyodwa, bese oqeda ekugcineni eyidla)"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 279,
+      "original": "Angikaze ngiphakamise ifoni yami phezulu ngangokunokwenzeka ngizama ukuthola i-signal",
+      "propuesta": "Angikaze ngiphakamise ifoni yami phezulu ngangokunokwenzeka ngizama ukuthola inethiwekhi"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 280,
+      "original": "Angikaze ngi-hook up nomuntu ukuze nje ngenze omunye abe nomona",
+      "propuesta": "Angikaze ngishele umuntu ukuze nje ngenze omunye abe nomona"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 281,
+      "original": "Angikaze ngi-hook up nomuntu ngesikhathi ngise-relationship",
+      "propuesta": "Angikaze ngishele omunye umuntu ngisenesithandwa"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 282,
+      "original": "Angikaze ngi-hook up ne-bartender",
+      "propuesta": "Angikaze ngiphumelele ukushela uweta noma umuntu ophakela iziphuzo ebha"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 283,
+      "original": "Angikaze ngi-hook up nomuntu ku-inthanethi",
+      "propuesta": "Angikaze ngishele umuntu ku-inthanethi"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 285,
+      "original": "Angikaze ngishayele inombolo ye-phone sex",
+      "propuesta": "Angikaze ngishayele inombolo yocansi ngocingo"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 286,
+      "original": "Angikaze ngifike e-pre-party sengidakiwe",
+      "propuesta": "Angikaze ngifike embuthanweni wokuphuza ngaphambi kwephathi sengidakiwe"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 292,
+      "original": "Angikaze ngilethe isemishi eligoqwe ngephepha le-aluminium elilungiswe ngumama ngineminyaka engafaneleki.",
+      "propuesta": "Angikaze ngiphathe isemishi eligoqwe ngephepha le-aluminium elilungiswe ngumama sengimdala kakhulu ukuba angenzele lona."
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 294,
+      "original": "Angikaze ngikhale ngesikhathi se-movie",
+      "propuesta": "Angikaze ngikhale ngesikhathi ngibuka ifilimu"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 299,
+      "original": "Angikaze ngimasturbate umuntu ngezinyawo zami",
+      "propuesta": "Angikaze ngishaye omunye umuntu indlwabu ngezinyawo zami"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 300,
+      "original": "Angikaze ngimasturbate umuntu ngesikhathi ngishayela",
+      "propuesta": "Angikaze ngishaye umuntu indlwabu ngesikhathi ngishayela"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 301,
+      "original": "Angikaze ngimasturbate umuntu aze afinyelele i-orgasm",
+      "propuesta": "Angikaze ngishaye umuntu indlwabu aze afinyelele esiqongweni senjabulo yocansi"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 303,
+      "original": "Angikaze ngichame e-shower",
+      "propuesta": "Angikaze ngichame eshaweni"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 304,
+      "original": "Angikaze ngiqambe amanga kumuntu kule group",
+      "propuesta": "Angikaze ngiqambe amanga kumuntu kuleli qembu"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 306,
+      "original": "Angikaze ngiqambe amanga ku-job interview",
+      "propuesta": "Angikaze ngiqambe amanga kwinhlolokhono yomsebenzi"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 308,
+      "original": "Angikaze ngiqambe amanga ngokuthi bangaki abantu engake nga-hook up nabo",
+      "propuesta": "Angikaze ngiqambe amanga ngokuthi bangaki abantu engake ngaqabulana nabo ngokushisayo"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 310,
+      "original": "Angikaze ngiqambe amanga ngokuthi ngi-hook up nomuntu",
+      "propuesta": "Angikaze ngiqambe amanga ngokuthi ngake ngaqabulana ngokushisayo nomuntu othile"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 312,
+      "original": "Angikaze ngiqambe amanga ngami ukuze ngi-hook up nomuntu",
+      "propuesta": "Angikaze ngiqambe amanga ngami ukuze ngishele umuntu"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 313,
+      "original": "Angikaze ngiqambe amanga ngokuthi ngiyi-virgin",
+      "propuesta": "Angikaze ngiqambe amanga ngokuthi angikaze ngiye ocansini"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 319,
+      "original": "Angikaze ngidinge umuntu angikhumbuze ukuthi ngi-hook up nobani ngoba bengingakhumbuli",
+      "propuesta": "Angikaze ngidinge umuntu angikhumbuze ukuthi ngaqabulana nobani ngokushisayo ngoba ngangingakhumbuli"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 320,
+      "original": "Angikaze ngikunuke ukudla ukuze nginqume ukuthi kusesemthethweni yini ukukudla.",
+      "propuesta": "Angikaze ngihogele ukudla ukuze nginqume ukuthi kusaphephile yini ukukudla."
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 322,
+      "original": "Angikaze ngihogele i-underwear yami ngemva kokuyikhumula",
+      "propuesta": "Angikaze ngihogele izingubo zami zangaphansi ngemva kokuzikhumula"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 324,
+      "original": "Angikaze ngikhohlwe ukuthi ngine-exam",
+      "propuesta": "Angikaze ngikhohlwe ukuthi nginesivivinyo"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 326,
+      "original": "Angikaze ngikhokhe lutho ngathi \"uzongidlulisela manje\" ngazi ukuthi kuzomele ngijahe umuntu amasonto.",
+      "propuesta": "Angikaze ngikhokhele abanye ngathi 'nizongidlulisela imali kamuva' ngazi ukuthi kuzomele ngibajongele amasonto."
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 327,
+      "original": "Angikaze ngikhokhele i-premium access ku-porn site",
+      "propuesta": "Angikaze ngikhokhele noma ngizame i-Pornhub Premium"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 328,
+      "original": "Angikaze ngikhokhele i-subscription ye-adult content",
+      "propuesta": "Angikaze ngikhokhele ukubhalisela i-OnlyFans"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 331,
+      "original": "Angikaze ngibambe iqhaza ku-protest",
+      "propuesta": "Angikaze ngibambe iqhaza embhikishweni"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 332,
+      "original": "Angikaze ngibambe iqhaza ku-orgy",
+      "propuesta": "Angikaze ngibambe iqhaza ocansini lweqembu"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 334,
+      "original": "Angikaze ngingakwazi ukulala ngenxa ye-horror movie",
+      "propuesta": "Angikaze ngingakwazi ukulala ubusuku bonke ngenxa yefilimu esabekayo"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 339,
+      "original": "Angikaze nginamathisele i-booger ngaphansi kwetafula",
+      "propuesta": "Angikaze nginamathisele amafinyila ngaphansi kwetafula"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 340,
+      "original": "Angikaze ngizibuze ukuthi igazi le-period linambitheka kanjani",
+      "propuesta": "Angikaze ngizibuze ukuthi igazi lokuya esikhathini linambitheka kanjani"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 341,
+      "original": "Angikaze ngicabange ngezinto ezingaseksi ukuze ngibambezele i-orgasm",
+      "propuesta": "Angikaze ngicabange ngezinto ezinciphisa inkanuko ukuze ngibambezele ukufinyelela esiqongweni senjabulo yocansi"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 348,
+      "original": "Angikaze ngicabange ukuthi i-audio engaphezu kwemizuzu emibili kufanele ivinjelwe ngumthetho.",
+      "propuesta": "Angikaze ngicabange ukuthi umlayezo wezwi ongaphezu kwemizuzu emibili kufanele uvinjelwe ngumthetho."
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 351,
+      "original": "Angikaze ngicabange ukuthi \"inqwaba yama-assholes\" ebuka iqembu lami labangane.",
+      "propuesta": "Angikaze ngicabange ukuthi 'yinqwaba yezilima le' ngibuka iqembu lami labangani."
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 353,
+      "original": "Angikaze ngilahlekelwe e-casino yimali engaphezu komholo wosuku olulodwa",
+      "propuesta": "Angikaze ngilahlekelwe e-casino yimali engaphezu kuka-R1 300"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 355,
+      "original": "Angikaze ngibambe umuntu emasturbata",
+      "propuesta": "Angikaze ngibambe umuntu ezishaya indlwabu"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 361,
+      "original": "Angikaze ngenze umsebenzi we-volunteer",
+      "propuesta": "Angikaze ngenze umsebenzi wokuzithandela"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 363,
+      "original": "Angikaze ngizame i-BDSM noma ngisebenzise i-BDSM gear",
+      "propuesta": "Angikaze ngizame i-BDSM noma ngisebenzise izinto ezihlobene nayo"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 366,
+      "original": "Angikaze ngiye ocansini nomuntu omdala kunami ngeminyaka eyi-10 noma ngaphezulu",
+      "propuesta": "Angikaze ngiye ocansini nomuntu omdala kunami ngeminyaka eyi-10"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 367,
+      "original": "Angikaze ngiye ocansini nomuntu omncane kunami ngeminyaka eyi-10 noma ngaphezulu",
+      "propuesta": "Angikaze ngiye ocansini nomuntu osemdala ngokomthetho kodwa omncane kunami ngeminyaka eyi-10"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 369,
+      "original": "Angikaze ngiye ocansini endlini yangasese ye-nightclub",
+      "propuesta": "Angikaze ngiye ocansini endlini yangasese yekilabhu yasebusuku"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 375,
+      "original": "Angikaze ngiboleke imali ngicabanga ukuthi mhlawumbe ngeke ngiphinde ngiyibone.",
+      "propuesta": "Angikaze ngibolekise ngemali ngicabanga ukuthi mhlawumbe ngeke ngiphinde ngiyibone."
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 379,
+      "original": "Angikaze nginambithe igazi le-period",
+      "propuesta": "Angikaze nginambithe igazi lokuya esikhathini"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 382,
+      "original": "Angikaze ngizame i-hard drug",
+      "propuesta": "Angikaze ngizame isidakamizwa esiyingozi kakhulu"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 383,
+      "original": "Angikaze ngithembise ukugcina imfihlo futhi ngitshele umuntu \"othenjwayo.\"",
+      "propuesta": "Angikaze ngithembise ukugcina imfihlo ngase ngiyitshela umuntu 'engimethembayo'."
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 386,
+      "original": "Angikaze ngifake ama-philosophical quote ezithombeni zami",
+      "propuesta": "Angikaze ngifake izisho zefilosofi ezithombeni zami"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 388,
+      "original": "Angikaze ngenze izinto kumuntu elele",
+      "propuesta": "Angikaze ngihluphe umuntu elele"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 390,
+      "original": "Angikaze ngifune ukuba yi-Pokémon trainer",
+      "propuesta": "Angikaze ngifune ukuba ngumqeqeshi we-Pokémon"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 392,
+      "original": "Angikaze ngifune ukulala ne-partner yomngani",
+      "propuesta": "Angikaze ngifune ukulala nesithandwa somngani"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 397,
+      "original": "Angikaze ngenqabe i-threesome",
+      "propuesta": "Angikaze ngenqabe ucansi lwabantu abathathu"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 399,
+      "original": "Angikaze ngibe nomakhelwane abakhononda ngesikhathi se-party",
+      "propuesta": "Angikaze ngibe nomakhelwane abakhononda ngesikhathi sephathi"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 403,
+      "original": "Angikaze ngishaywe ngesikhathi socansi",
+      "propuesta": "Angikaze ngishaywe ngempama ngesikhathi socansi"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 404,
+      "original": "Angikaze ngiyithole incwadi evela ku-Administration futhi ngike ngacabanga ukuthi kukhona okubi engikwenzile ngaphambi kokuyivula.",
+      "propuesta": "Angikaze ngithole incwadi evela kuhulumeni ngicabange ukuthi kukhona okubi engikwenzile ngaphambi kokuyivula."
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 405,
+      "original": "Angikaze ngishaywe ngenxa yokuflirta nomuntu",
+      "propuesta": "Angikaze ngishaywe ngempama ngenxa yokushela umuntu"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 407,
+      "original": "Angikaze ngibhukhe i-hotel room ngenhloso yokwenza ucansi kuphela",
+      "propuesta": "Angikaze ngibhukhe igumbi ehhotela ngenhloso yokwenza ucansi kuphela"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 410,
+      "original": "Angikaze ngihlele isithombe ngaphambi kokusifaka ku-inthanethi",
+      "propuesta": "Angikaze ngilungise isithombe ngaphambi kokusifaka ezinkundleni zokuxhumana"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 412,
+      "original": "Angikaze ngihlole i-last seen ye-partner yami",
+      "propuesta": "Angikaze ngihlole ukuthi isithandwa sami sigcine nini ukuba ku-inthanethi"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 413,
+      "original": "Angikaze ngilihlole kathathu igama ngaphambi kokuthumela ukudluliselwa kweselula ngenxa yokwesaba ukuxhasa ngezimali umuntu engingamazi.",
+      "propuesta": "Angikaze ngilihlole kathathu igama lomamukeli ngaphambi kokudlulisa imali ngocingo ngenxa yokwesaba ukuyithumela kumuntu engingamazi."
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 414,
+      "original": "Angikaze ngithandaze ngingelona ikholwa ngaphambi nje kokubona ibanga lami.",
+      "propuesta": "Angikaze ngithandaze ngingelona ikholwa ngaphambi nje kokubheka amamaki ami."
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 416,
+      "original": "Angikaze ngintshontshe into ebiza ngaphezu komholo wosuku olulodwa",
+      "propuesta": "Angikaze ngintshontshe into ebiza ngaphezu kuka-R650"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 418,
+      "original": "Angikaze ngintshontshe ingilazi e-nightclub",
+      "propuesta": "Angikaze ngintshontshe ingilazi ekilabhini yasebusuku"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 420,
+      "original": "Angikaze ngiphule i-condom ngamabomu",
+      "propuesta": "Angikaze ngidabule ikhondomu"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 421,
+      "original": "Angikaze ngiqede i-relationship nge-text message",
+      "propuesta": "Angikaze ngiqede ubudlelwano bothando ngomlayezo"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 422,
+      "original": "Angikaze ngikwazi ukudlala i-musical instrument",
+      "propuesta": "Angikaze ngikwazi ukudlala insimbi yomculo"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 423,
+      "original": "Angikaze ngikhiphe izingubo kubhasikidi we-laundry ukuze ngiphinde ngizigqoke",
+      "propuesta": "Angikaze ngikhiphe izingubo kubhasikidi wezingubo ezingcolile ukuze ngiphinde ngizigqoke"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 431,
+      "original": "Angikaze ngizwe i-erection yomunye umuntu ngesikhathi sidansa",
+      "propuesta": "Angikaze ngizwe ipipi lomunye umuntu eliqhanyelwe ngesikhathi sidansa"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 432,
+      "original": "Angikaze ngizwele i-dictator",
+      "propuesta": "Angikaze ngizwele umashiqela"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 433,
+      "original": "Angikaze ngithole i-death threat",
+      "propuesta": "Angikaze ngisatshiswe ngokubulawa"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 434,
+      "original": "Angikaze ngisize umuntu akhohlise i-partner yakhe",
+      "propuesta": "Angikaze ngisize umuntu akhohlise isithandwa sakhe"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 435,
+      "original": "Angikaze ngibe yi-class representative",
+      "propuesta": "Angikaze ngibe ummeleli wekilasi"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 437,
+      "original": "Angikaze ngibe i-secret lover yomuntu",
+      "propuesta": "Angikaze ngibe isithandwa somuntu esiyimfihlo"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 438,
+      "original": "Angikaze ngiboshwe ngezibopho embhedeni",
+      "propuesta": "Angikaze ngiboshwe ngozankosi embhedeni"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 439,
+      "original": "Angikaze ngixoshwe e-nightclub",
+      "propuesta": "Angikaze ngixoshwe ekilabhini yasebusuku"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 441,
+      "original": "Angikaze ngikhohlise i-partner noma ngikhohliswe",
+      "propuesta": "Angikaze ngikhohlise isithandwa sami noma sona singikhohlise"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 442,
+      "original": "Angikaze ngibe umuntu wokugcina ukuphuma e-nightclub",
+      "propuesta": "Angikaze ngibe umuntu wokugcina ukuphuma ekilabhini yasebusuku"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 443,
+      "original": "Angikaze ngithole i-fine",
+      "propuesta": "Angikaze ngithole inhlawulo"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 444,
+      "original": "Angikaze ngithole i-speeding ticket",
+      "propuesta": "Angikaze ngihlawuliswe ngokushayela ngesivinini esiphezulu"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 448,
+      "original": "Angikaze ngibanjwe ngisenza khona",
+      "propuesta": "Angikaze ngibanjwe ngenza ucansi"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 449,
+      "original": "Angikaze ngibanjwe ngibuya ekhaya ngi-high",
+      "propuesta": "Angikaze ngibanjwe ngifika ekhaya ngidakwe yinsangu"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 451,
+      "original": "Angikaze ngibanjwe ama-in-law ami ngenza ucansi",
+      "propuesta": "Angikaze ngibanjwe abakhwe bami ngenza ucansi"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 455,
+      "original": "Angikaze ngithulise iqembu ngoba amalungu alo ebengibekezeleleki.",
+      "propuesta": "Angikaze ngivale izaziso zeqembu lezingxoxo ngoba ngingawabekezeleli amalungu alo."
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 456,
+      "original": "Angikaze ngiphuphe sengathi ngazalelwa emhlabeni we-fiction",
+      "propuesta": "Angikaze ngiphuphe sengathi ngazalelwa emhlabeni oqanjiwe"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 459,
+      "original": "Angikaze ngistalka umuntu olapha ku-inthanethi",
+      "propuesta": "Angikaze ngicuphe umuntu olapha ku-inthanethi"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 460,
+      "original": "Angikaze ngifake ku-inthanethi isithombe sesiphuzo sami",
+      "propuesta": "Angikaze ngifake isithombe sesiphuzo sami ku-Instagram"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 461,
+      "original": "Angikaze ngifake into ku-inthanethi ukuze nje i-crush yami iphendule",
+      "propuesta": "Angikaze ngifake into ezinkundleni zokuxhumana ukuze nje umuntu engimthandayo aphendule"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 462,
+      "original": "Angikaze ngilayishe indaba futhi ngike ngabheka izikhathi ezimbalwa ukuthi ubani owayeyibonile.",
+      "propuesta": "Angikaze ngifake i-story bese ngibheka izikhathi ezimbalwa ukuthi ubani oyibonile."
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 463,
+      "original": "Angikaze ngibe ne-alcohol poisoning",
+      "propuesta": "Angikaze ngiquleke ngenxa yokuphuza utshwala ngokweqile"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 466,
+      "original": "Angikaze ngibe ne-criminal record",
+      "propuesta": "Angikaze ngibe nerekhodi lobugebengu"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 468,
+      "original": "Angikaze ngifantasise ngomnikazi wale foni",
+      "propuesta": "Angikaze ngibe namaphupho ocansi ngomnikazi wale foni"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 469,
+      "original": "Angikaze ngibe ne-sexual fantasy ngomuntu kule group",
+      "propuesta": "Angikaze ngibe namaphupho ocansi ngomuntu kuleli qembu"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 473,
+      "original": "Angikaze ngivinjelwe ukungena e-nightclub",
+      "propuesta": "Angikaze ngivinjelwe ukungena ekilabhini yasebusuku"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 475,
+      "original": "Angikaze ngiphuthume endlini yangasese ngemva kokudla into eshisa kakhulu",
+      "propuesta": "Angikaze ngiphuthume endlini yangasese ngemva kokudla into enopelepele omningi kakhulu"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 478,
+      "original": "Angikaze ngidinge ukubuka i-movie efanayo kabili ngoba okokuqala bengimatasa ngenza ucansi",
+      "propuesta": "Angikaze kudingeke ngibuke ifilimu efanayo kabili ngoba okokuqala bengimatasa ngenza ucansi"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 479,
+      "original": "Angikaze ngidinge ukubuka i-movie kabili ukuze ngiyiqonde",
+      "propuesta": "Angikaze kudingeke ngibuke ifilimu kabili ukuze ngiyiqonde"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 480,
+      "original": "Angikaze ngibe ne-hangover",
+      "propuesta": "Angikaze ngiphathwe yibhabhalazi"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 482,
+      "original": "Angikaze ngiye ocansini nomuntu obese-relationship",
+      "propuesta": "Angikaze ngiye ocansini nomuntu obesethandana nomunye"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 484,
+      "original": "Angikaze ngiye ocansini nomfowabo noma nodadewabo womngani",
+      "propuesta": "Angikaze ngiye ocansini nesihlobo somngani"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 485,
+      "original": "Angikaze ngiye ocansini ngigqoke i-costume",
+      "propuesta": "Angikaze ngiye ocansini ngigqoke imvunulo"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 490,
+      "original": "Angikaze ngiye ocansini ngi-high",
+      "propuesta": "Angikaze ngiye ocansini ngidakwe yinsangu"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 492,
+      "original": "Angikaze ngiye ocansini nge-video call",
+      "propuesta": "Angikaze ngiye ocansini ngekholi yevidiyo"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 493,
+      "original": "Angikaze ngenze i-phone sex",
+      "propuesta": "Angikaze ngenze ucansi ngocingo"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 494,
+      "original": "Angikaze ngibe se-car accident",
+      "propuesta": "Angikaze ngibe sengozini yemoto"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 495,
+      "original": "Angikaze ngibe high kangangokuthi ngagula kakhulu",
+      "propuesta": "Angikaze ngidakwe yinsangu ngaze ngagula kakhulu"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 499,
+      "original": "Angikaze ngibe ne-crush kumfowabo noma kudadewabo womngani",
+      "propuesta": "Angikaze ngithandane enhliziyweni nomfowabo noma nodadewabo womngani"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 502,
+      "original": "Angikaze ngingakwazi ukuthola i-erection ngesikhathi ngiyifuna",
+      "propuesta": "Angikaze ngihluleke ukuqhanyelwa ngesikhathi ngikufuna"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 506,
+      "original": "Angikaze ngiye ku-date ukuze nje ngilimaze omunye umuntu",
+      "propuesta": "Angikaze ngiphole nomuntu ukuze nje ngilimaze omunye"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 508,
+      "original": "Angikaze ngibe ne-sexual fantasy ngothisha",
+      "propuesta": "Angikaze ngibe namaphupho ocansi ngothisha"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 509,
+      "original": "Angikaze ngibe se-fight",
+      "propuesta": "Angikaze ngilwe nomuntu"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 510,
+      "original": "Angikaze ngibe nohlu lwadlalwayo engingaba namahloni ukuliveza igama lalo.",
+      "propuesta": "Angikaze ngibe nohlu lwezingoma enginamahloni okuveza igama lalo."
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 511,
+      "original": "Angikaze ngibe ku-open relationship",
+      "propuesta": "Angikaze ngibe sebudlelwaneni obuvumela ukuba nezinye izithandani"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 512,
+      "original": "Angikaze ngibe ku-relationship ehlala ngaphezu konyaka",
+      "propuesta": "Angikaze ngibe sebudlelwaneni bothando obuhlala ngaphezu konyaka"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 513,
+      "original": "Angikaze ngigcine esibhedlela ngemva kwe-night out",
+      "propuesta": "Angikaze ngigcine esibhedlela ngemva kokuphuma ebusuku"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 514,
+      "original": "Angikaze ngisebenzise i-eraser ize iphele nya",
+      "propuesta": "Angikaze ngisebenzise irabha lokusula ipensela lize liphele nya"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 516,
+      "original": "Angikaze ngiflirte njengehlaya bese kusebenza kangcono kunalokho ebengikulindele",
+      "propuesta": "Angikaze ngishele umuntu njengehlaya bese ngiphumelela kangcono kunalokho ebengikulindele"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 518,
+      "original": "Angikaze ngibe se-band",
+      "propuesta": "Angikaze ngidlale eqenjini lomculo"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 519,
+      "original": "Angikaze ngisebenzise ama-hard drug",
+      "propuesta": "Angikaze ngisebenzise izidakamizwa ezinamandla kakhulu"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 520,
+      "original": "Angikaze ngisebenzise i-morning-after pill",
+      "propuesta": "Angikaze ngisebenzise iphilisi lokuvimbela ukukhulelwa ngemva kocansi"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 522,
+      "original": "Angikaze ngikhwehlele ukuze ngifihle i-fart",
+      "propuesta": "Angikaze ngikhwehlele ukuze ngifihle ukuthi ngidedele umoya"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 526,
+      "original": "Angikaze ngisebenzise into engeyona i-toilet paper ukusula isinqe sami",
+      "propuesta": "Angikaze ngisebenzise okunye ngaphandle kwephepha lasendlini yangasese ukusula isinqe sami"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 528,
+      "original": "Angikaze ngisebenzise i-condom eneflavour",
+      "propuesta": "Angikaze ngisebenzise ikhondomu enambithekayo"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 529,
+      "original": "Angikaze ngigqoke ama-sunglasses ukuze ngikwazi ukubuka umuntu ngingabonwa",
+      "propuesta": "Angikaze ngigqoke izibuko zelanga ukuze ngikwazi ukugqolozela umuntu ngingabonwa"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 530,
+      "original": "Angikaze ngisebenzise i-ice embhedeni",
+      "propuesta": "Angikaze ngisebenzise iqhwa embhedeni"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 532,
+      "original": "Angikaze ngisebenzise i-padding ukuze into ibukeke inkulu",
+      "propuesta": "Angikaze ngisebenzise izinto zokugcwalisa ukuze into ibukeke inkulu"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 533,
+      "original": "Angikaze ngigqoke i-underwear esetshenziswe omunye umuntu",
+      "propuesta": "Angikaze ngigqoke izingubo zangaphansi esezisetshenziswe omunye umuntu"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 534,
+      "original": "Angikaze ngibe ne-dating app efakwe efoni",
+      "propuesta": "Angikaze ngisebenzise i-Tinder"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 540,
+      "original": "Angikaze ngisebenzise i-pregnancy test",
+      "propuesta": "Angikaze ngisebenzise ukuhlolwa kokukhulelwa"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 541,
+      "original": "Angikaze ngigqoke i-sanitary pad efanayo isikhathi esingaphezu kosuku",
+      "propuesta": "Angikaze ngigqoke iphedi efanayo yokuya esikhathini isikhathi esingaphezu kosuku"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 545,
+      "original": "Angikaze ngisebenzise i-sex toy",
+      "propuesta": "Angikaze ngisebenzise ithoyizi locansi"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 551,
+      "original": "Angikaze ngibone noma ubani kule group enqunu",
+      "propuesta": "Angikaze ngibone noma ubani kuleli qembu enqunu"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 552,
+      "original": "Angikaze ngibone omunye wabazali bami e-high",
+      "propuesta": "Angikaze ngibone omunye wabazali bami edakwe yizidakamizwa"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 554,
+      "original": "Angikaze ngiyibone into engafani naso ebizwa ngegama lesidlo sesintu futhi ngike ngacabanga ukuthi kufanele kube yicala leli.",
+      "propuesta": "Angikaze ngibone ukudla okungafanele ukubizwa ngegama elithi umngqusho bese ngicabanga ukuthi lokhu kufanele kube yicala."
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 555,
+      "original": "Angikaze ngibuke i-gay porn",
+      "propuesta": "Angikaze ngibuke izithombe zocansi zabantu bobulili obufanayo"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 558,
+      "original": "Angikaze ngibuke i-movie efanayo izikhathi ezingaphezu kwezi-10",
+      "propuesta": "Angikaze ngibuke ifilimu efanayo izikhathi ezingaphezu kweziyishumi"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 562,
+      "original": "Angikaze ngihlanze noma ngichamele umngani",
+      "propuesta": "Angikaze ngihlanzele noma ngichamele omunye umuntu"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 565,
+      "original": "Angikaze ngilikhiphe lingcolile ngemva kwe-anal sex",
+      "propuesta": "Angikaze ngikhiphe ipipi lingcolile ngemva kocansi lwasendunu"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 566,
+      "original": "Angisoze nga-make out nomdlali ongakwesobunxele sami",
+      "propuesta": "Angisoze ngaqabulana ngokushisayo nomdlali ongakwesobunxele sami"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 567,
+      "original": "Angikaze ngisize umngani ukuthi a-hook up nomuntu",
+      "propuesta": "Angikaze ngisize umngani athole umuntu azoqabulana naye ngokushisayo"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 569,
+      "original": "Angikaze ngitshele ingane ukuthi umlingiswa wayo oyithandayo wasebuntwaneni akayena umuntu wangempela",
+      "propuesta": "Angikaze ngitshele ingane iqiniso ngoFather Christmas, i-Tooth Fairy noma abanye abalingiswa abanjalo"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 570,
+      "original": "Angikaze ngiqambe amanga ku-partner omusha nge-sexual experience yami",
+      "propuesta": "Angikaze ngiqambe amanga esithandweni sami esisha ngokuhlangenwe nakho kwami kwezocansi"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 574,
+      "original": "Angikaze ngenze umuntu afinyelele i-orgasm",
+      "propuesta": "Angikaze ngenze umuntu afinyelele esiqongweni senjabulo yocansi"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 575,
+      "original": "Angikaze ngiphendule 'nawe futhi' uma u-waiter ethi ngijabulele ukudla",
+      "propuesta": "Angikaze ngiphendule 'nawe futhi' uma uweta ethi ngijabulele ukudla"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 576,
+      "original": "Angikaze ngi-hook up nomuntu umngani wami ayeflirta naye",
+      "propuesta": "Angikaze ngishele umuntu umngani wami abezama ukumshela"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 579,
+      "original": "Angikaze ngiflirte nomuntu ukuze nje ngithole okuthile kuye",
+      "propuesta": "Angikaze ngishele umuntu ukuze nje ngithole okuthile kuye"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 580,
+      "original": "Angikaze ngiye ocansini nomuntu owayeyi-virgin",
+      "propuesta": "Angikaze ngiye ocansini nomuntu ongakaze aye ocansini ngaphambili"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 583,
+      "original": "Angikaze ngiye ocansini e-shower",
+      "propuesta": "Angikaze ngiye ocansini eshaweni"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 585,
+      "original": "Angikaze ngiye ocansini ku-public transport",
+      "propuesta": "Angikaze ngiye ocansini ezintweni zokuthutha umphakathi"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 586,
+      "original": "Angikaze ngiye ocansini ngesikhathi empeleni bengingafuni",
+      "propuesta": "Angikaze ngiye ocansini ngingazange ngivume"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 587,
+      "original": "Angikaze ngilale nomuntu ku-first date",
+      "propuesta": "Angikaze ngiye ocansini nomuntu ngosuku lokuqala ngiphola naye"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 588,
+      "original": "Angikaze ngilale nomuntu engihlangane naye nge-dating app",
+      "propuesta": "Angikaze ngilale nomuntu engihlangane naye ku-Tinder"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 592,
+      "original": "Angikaze ngibambe i-fart ngesikhathi ngithola i-oral sex",
+      "propuesta": "Angikaze ngibambe umoya obufuna ukuphuma ezinqeni ngesikhathi ngithola ucansi lomlomo"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 594,
+      "original": "Angikaze ngijoyine i-gym ukuze ngi-hook up nabantu",
+      "propuesta": "Angikaze ngijoyine ijimu ukuze ngishele abantu"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 597,
+      "original": "Angikaze ngizisole ngokuhlukana ne-partner",
+      "propuesta": "Angikaze ngizisole ngokuhlukana nesithandwa sami"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 598,
+      "original": "Angikaze ngizisole nge-message engiyithumele namuhla. Beka ifoni phansi uyeke ubuwula",
+      "propuesta": "Angikaze ngizisole ngomlayezo engiwuthumele namuhla. Beka ifoni phansi uyeke ubuwula"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 604,
+      "original": "Angikaze ngizikhulule ezingutsheni zami",
+      "propuesta": "Angikaze ngizikakele"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 611,
+      "original": "Angikaze ngidle ama-booger ami",
+      "propuesta": "Angikaze ngidle amafinyila ami"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 613,
+      "original": "Angikaze ngimunce ipipi nge-condom eneflavour",
+      "propuesta": "Angikaze ngimunce ipipi elifakwe ikhondomu enambithekayo"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 614,
+      "original": "Angikaze ngithenge i-porn magazine",
+      "propuesta": "Angikaze ngithenge umagazini wezithombe zocansi"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 615,
+      "original": "Angikaze ngifinyelele i-orgasm ngaphandle kokuxwayisa omunye umuntu",
+      "propuesta": "Angikaze ngifinyelele esiqongweni senjabulo yocansi ngaphandle kokuxwayisa omunye umuntu"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 620,
+      "original": "Angikaze ngishiye i-underwear yami endlini yomunye umuntu",
+      "propuesta": "Angikaze ngishiye izingubo zami zangaphansi endlini yomunye umuntu"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 622,
+      "original": "Angikaze ngigqoke i-costume ngesikhathi socansi",
+      "propuesta": "Angikaze ngigqoke imvunulo ngesikhathi socansi"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 627,
+      "original": "Angikaze ngibe ne-erection eklasini",
+      "propuesta": "Angikaze ngiqhanyelwe ipipi eklasini"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 632,
+      "original": "Angikaze ngibheme i-cigarette butt engiyithole ku-ashtray",
+      "propuesta": "Angikaze ngibheme insalela kagwayi engiyithole esitsheni somlotha"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 633,
+      "original": "Angikaze ngizilimaze ngesikhathi ngimasturbata",
+      "propuesta": "Angikaze ngizilimaze ngesikhathi ngizishaya indlwabu"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 635,
+      "original": "Angikaze ngimasturbate bese ngilala ngqo",
+      "propuesta": "Angikaze ngizishaye indlwabu bese ngilala ngqo"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 641,
+      "original": "Angikaze ngi-hook up nomuntu omdala noma omncane kunami ngeminyaka engaphezu kweyi-10",
+      "propuesta": "Angikaze ngaqabulana ngokushisayo nomuntu omdala ngokomthetho oneminyaka engaphezu kweyishumi umehluko kuneyami"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 642,
+      "original": "Angikaze ngi-hook up nomuntu omdala noma omncane kunami ngeminyaka engaphezu kwemi-5",
+      "propuesta": "Angikaze ngaqabulana ngokushisayo nomuntu omdala ngokomthetho oneminyaka engaphezu kwemihlanu umehluko kuneyami"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 643,
+      "original": "Angikaze ngi-hook up nomuntu ukuze nje ngilimaze umuntu wesithathu",
+      "propuesta": "Angikaze ngaqabulana ngokushisayo nomuntu ukuze nje ngilimaze umuntu wesithathu"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 644,
+      "original": "Angikaze ngi-hook up nomuntu ngenxa yokuphelelwa amathemba",
+      "propuesta": "Angikaze ngaqabulana ngokushisayo nomuntu ngenxa yokuphelelwa amathemba"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 645,
+      "original": "Angikaze ngi-hook up nomuntu ngenxa yokumzwela",
+      "propuesta": "Angikaze ngaqabulana ngokushisayo nomuntu ngenxa yokumzwela"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 646,
+      "original": "Angikaze ngi-hook up nomuntu olapha",
+      "propuesta": "Angikaze ngaqabulana ngokushisayo nomuntu olapha"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 647,
+      "original": "Angikaze ngi-hook up nomuntu obesanda kuhlanza",
+      "propuesta": "Angikaze ngaqabulana ngokushisayo nomuntu obesanda kuhlanza"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 648,
+      "original": "Angikaze ngi-hook up nomuntu engangingamthandi",
+      "propuesta": "Angikaze ngaqabulana ngokushisayo nomuntu engangingamthandi"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 649,
+      "original": "Angikaze ngi-hook up nomuntu obese-relationship",
+      "propuesta": "Angikaze ngaqabulana ngokushisayo nomuntu obesethandana nomunye"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 650,
+      "original": "Angikaze ngi-hook up nomuntu bese ngizisola ngokushesha",
+      "propuesta": "Angikaze ngaqabulana ngokushisayo nomuntu ngase ngizisola ngokushesha"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 651,
+      "original": "Angikaze ngi-hook up nabantu aba-2 noma ngaphezulu bobulili obuhlukene ngobusuku obubodwa",
+      "propuesta": "Angikaze ngaqabulana ngokushisayo nabantu ababili noma ngaphezulu bobulili obuhlukene ngobusuku obubodwa"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 652,
+      "original": "Angikaze ngi-hook up nabantu aba-2 noma ngaphezulu ngobusuku obubodwa",
+      "propuesta": "Angikaze ngaqabulana ngokushisayo nabantu ababili noma ngaphezulu ngobusuku obubodwa"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 653,
+      "original": "Angikaze ngi-hook up nabantu aba-2 ngesikhathi esisodwa",
+      "propuesta": "Angikaze ngaqabulana ngokushisayo nabantu ababili ngesikhathi esisodwa"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 654,
+      "original": "Angikaze ngi-hook up nomuntu ofanayo nomunye wabangani bami",
+      "propuesta": "Angikaze ngaqabulana ngokushisayo nomuntu umngani wami ake aqabulana naye ngokushisayo"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 655,
+      "original": "Angikaze ngi-hook up nomngani wami omkhulu",
+      "propuesta": "Angikaze ngaqabulana ngokushisayo nomngani wami omkhulu"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 656,
+      "original": "Angikaze ngi-hook up nomuntu ofunda lokhu",
+      "propuesta": "Angikaze ngaqabulana ngokushisayo nomuntu ofunda lokhu"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 657,
+      "original": "Angikaze ngi-hook up noma ngilale nomuntu wakwelinye izwe",
+      "propuesta": "Angikaze ngaqabulana ngokushisayo noma ngilale nomuntu wakwelinye izwe"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 658,
+      "original": "Angikaze ngi-hook up noma ngilale ne-ex yomngani",
+      "propuesta": "Angikaze ngaqabulana ngokushisayo noma ngilale no-ex womngani"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 659,
+      "original": "Angikaze ngisule ngamandla kuze kudabuke i-toilet paper umunwe wami uthinte isinqe",
+      "propuesta": "Angikaze ngisule ngamandla kuze kudabuke iphepha lasendlini yangasese umunwe wami uthinte indunu"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 660,
+      "original": "Angikaze ngihlanze isidoda ku-bedsheet",
+      "propuesta": "Angikaze ngihlanze isidoda emashidini"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 662,
+      "original": "Angikaze ngimasturbate izikhathi ezi-4 ngosuku olulodwa",
+      "propuesta": "Angikaze ngizishaye indlwabu izikhathi ezine ngosuku olulodwa"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 663,
+      "original": "Angikaze ngimasturbate ngisebenzisa ukudla",
+      "propuesta": "Angikaze ngizishaye indlwabu ngisebenzisa ukudla"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 664,
+      "original": "Angikaze ngimasturbate nomngani",
+      "propuesta": "Angikaze ngizishaye indlwabu nomngani"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 665,
+      "original": "Angikaze ngimasturbate ngento engakhelwanga ucansi",
+      "propuesta": "Angikaze ngizishaye indlwabu ngento engakhelwanga ucansi"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 666,
+      "original": "Angikaze ngimasturbate ngibuka i-movie engeyona i-porn",
+      "propuesta": "Angikaze ngizishaye indlwabu ngibuka ifilimu engeyona eyocansi"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 667,
+      "original": "Angikaze ngimasturbate endlini yomngani",
+      "propuesta": "Angikaze ngizishaye indlwabu endlini yomngani"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 668,
+      "original": "Angikaze ngimasturbate eklasini noma emsebenzini",
+      "propuesta": "Angikaze ngizishaye indlwabu eklasini noma emsebenzini"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 669,
+      "original": "Angikaze ngimasturbate e-cinema",
+      "propuesta": "Angikaze ngizishaye indlwabu endaweni yokubukela amafilimu"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 670,
+      "original": "Angikaze ngimasturbate emotweni",
+      "propuesta": "Angikaze ngizishaye indlwabu emotweni"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 671,
+      "original": "Angikaze ngimasturbate e-group",
+      "propuesta": "Angikaze ngizishaye indlwabu ngikanye neqembu labantu"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 672,
+      "original": "Angikaze ngimasturbate emahoreni angu-24 adlule",
+      "propuesta": "Angikaze ngizishaye indlwabu emahoreni angu-24 adlule"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 673,
+      "original": "Angikaze ngimasturbate emphakathini",
+      "propuesta": "Angikaze ngizishaye indlwabu emphakathini"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 674,
+      "original": "Angikaze ngimasturbate ngisanda kuvuka",
+      "propuesta": "Angikaze ngizishaye indlwabu ngisanda kuvuka"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 675,
+      "original": "Angikaze ngimasturbate ngicabanga ngomuntu olapha",
+      "propuesta": "Angikaze ngizishaye indlwabu ngicabanga ngomuntu olapha"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 676,
+      "original": "Angikaze ngimasturbate ngoba nginesizungu",
+      "propuesta": "Angikaze ngizishaye indlwabu ngoba nginesizungu"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 677,
+      "original": "Angikaze ngimasturbate bese ngingagezi izandla",
+      "propuesta": "Angikaze ngizishaye indlwabu bese ngingagezi izandla"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 684,
+      "original": "Angikaze ngikhohlwe umuntu engake nga-hook up naye",
+      "propuesta": "Angikaze ngikhohlwe umuntu engake ngaqabulana naye ngokushisayo"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 685,
+      "original": "Angikaze ngikhohlwe ukuthi ngine-plan nomuntu",
+      "propuesta": "Angikaze ngikhohlwe ukuthi bengihlele ukuhlangana nomuntu"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 688,
+      "original": "Angikaze ngibe se-fight ehlanganisa ukushayana",
+      "propuesta": "Angikaze ngishayisane nomuntu empini"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 692,
+      "original": "Angikaze ngilale ngesisu ebhishi ukuze ngifihle i-erection",
+      "propuesta": "Angikaze ngilale ngesisu ebhishi ukuze ngifihle ipipi eliqhanyelwe"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 697,
+      "original": "Angikaze ngifune uku-hook up nomuntu olapha",
+      "propuesta": "Angikaze ngifune ukuqabulana ngokushisayo nomuntu olapha"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 703,
+      "original": "Angikaze ngidonseleke kumngani we-partner yami",
+      "propuesta": "Angikaze ngidonseleke kumngani wesithandwa sami"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 705,
+      "original": "Angikaze ngidonseleke kumlingiswa we-cartoon",
+      "propuesta": "Angikaze ngidonseleke kumlingiswa wefilimu yopopayi"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 708,
+      "original": "Selokhu umdlalo uqale, angikabhodli noma ngifarte",
+      "propuesta": "Selokhu umdlalo uqale, angikabhodli noma ngidedele umoya"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 709,
+      "original": "Angikaze ngifarte e-swimming pool",
+      "propuesta": "Angikaze ngidedele umoya echibini lokubhukuda"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 710,
+      "original": "Angikaze ngifarte ngidla",
+      "propuesta": "Angikaze ngidedele umoya ngidla"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 711,
+      "original": "Angikaze ngifarte ngijima",
+      "propuesta": "Angikaze ngidedele umoya ngizivocavoca"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 712,
+      "original": "Angikaze ngikhiphe i-fart ethule",
+      "propuesta": "Angikaze ngidedele umoya ungabi nomsindo"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 713,
+      "original": "Angikaze ngifarte bese ngisola omunye umuntu",
+      "propuesta": "Angikaze ngidedele umoya bese ngisola omunye umuntu"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 714,
+      "original": "Angikaze ngigqoke ngokuseksi ku-job interview",
+      "propuesta": "Angikaze ngigqoke ngendlela eheha ngokocansi kwinhlolokhono yomsebenzi"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 716,
+      "original": "Angisoze nga-hook up nomuntu olapha",
+      "propuesta": "Angisoze ngaqabulana ngokushisayo nomuntu olapha"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 720,
+      "original": "Angisebenzisi izinkundla zokuxhumana uku-show off ngezihambo zami",
+      "propuesta": "Angisebenzisi izinkundla zokuxhumana ukuze ngibukise ngohambo lwami"
     }
   ],
   "siguiente": [
     "non_ios",
-    "yoNuncaFrases",
+    "impostorComunes",
     0
   ]
 }
