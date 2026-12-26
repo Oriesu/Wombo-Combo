@@ -1,0 +1,73 @@
+{
+  "@@locale": "ckb",
+  "achievementDescription_wombo_combo_bottoms_up": "هەموو ئەرکەکانی خواردنەوە بدۆزەوە.",
+  "achievementDescription_wombo_combo_rulebook": "هەموو یاساکان بدۆزەوە.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: تا کۆتایی بیخۆرەوە",
+  "achievementTitle_wombo_combo_rulebook": "کتێبی یاساکانی Wombo Combo",
+  "boardModeNormal": "ئاسایی",
+  "boardModeWithAlcohol": "بە کحول",
+  "cellRuleTitle": "یاسا",
+  "cheers": "نۆش گیان 🍻",
+  "communistRoundContent": "خولی کۆمۆنیستی ☭، ئەگەر یاریزانێک دەبێت بخواتەوە هەمووان دەخۆنەوە",
+  "communistRoundTitle": "خولی کۆمۆنیستی!",
+  "drinkActionTitle": "بیخۆرەوە!",
+  "drinkForEachMissing": "بۆ هەر یەکێک کە لەدەستت چوو بخۆرەوە",
+  "drinkingRules": "یاساکانی خواردنەوە",
+  "drinksHidalgos": "{count, plural, =1{١ پەرداخ بخۆرەوە} other{{count} پەرداخ بخۆرەوە}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{١ قوڕت بخۆرەوە} other{{count} قوڕت بخۆرەوە}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "بخۆرەوە!",
+  "everyoneDrinks": "هەموو دەخۆنەوە!",
+  "everyoneFinishesDrink": "هەمووان خواردنەوەیان تەواو دەکەن!",
+  "frikiQuestionPenalty": "هەر کەسێک نەیزانی دانەیەک بڵێت یان دووبارەی کردەوە دەبێت پەرداخەکەی تەواو بکات",
+  "hidalgoCount": "{count, plural, =1{١ پەرداخ} other{{count} پەرداخ}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "تیمی دۆڕاو دەخواتەوە",
+  "preferenceExplanation": "هەمووان وەڵام دەدەنەوە، کەمینە دەخواتەوە",
+  "selectedPlayerDrinks": "یاریزانی هەڵبژێردراو دەخواتەوە",
+  "sipCount": "{count, plural, =1{١ قوڕت} other{{count} قوڕت}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "ئەوانەی کردوویانە یان بۆیان کراوە دەخۆنەوە! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{١ پەرداخی بردەوە بۆ دابەشکردن} other{{count} پەرداخی بردەوە بۆ دابەشکردن}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{١ قوڕتی بردەوە بۆ دابەشکردن} other{{count} قوڕتی بردەوە بۆ دابەشکردن}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rouletteModeShots": "شۆت"
+}

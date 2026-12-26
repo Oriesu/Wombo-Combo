@@ -1,0 +1,73 @@
+{
+  "@@locale": "doi",
+  "achievementDescription_wombo_combo_bottoms_up": "पीने आह्ले सारे कार्ड खोजो।",
+  "achievementDescription_wombo_combo_rulebook": "सारे नियम खोजो।",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: पूरा पियो",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo नियम-पुस्तक",
+  "boardModeNormal": "साधारण",
+  "boardModeWithAlcohol": "शराब कन्नै",
+  "cellRuleTitle": "नियम",
+  "cheers": "चियर्स 🍻",
+  "communistRoundContent": "कम्युनिस्ट बारी ☭, जे इक खिलाड़ी गी पीना पौंदा ऐ तां सब्भ पींदे न",
+  "communistRoundTitle": "कम्युनिस्ट बारी!",
+  "drinkActionTitle": "पीओ!",
+  "drinkForEachMissing": "हर इक छूटे आस्तै पीओ",
+  "drinkingRules": "पीने दे नियम",
+  "drinksHidalgos": "{count, plural, =1{1 गिलास पीओ} other{{count} गिलास पीओ}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{1 घुट्ट पीओ} other{{count} घुट्ट पीओ}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "पीओ!",
+  "everyoneDrinks": "सब्भ पींदे न!",
+  "everyoneFinishesDrink": "सब्भ अपना गिलास खत्म करदे न!",
+  "frikiQuestionPenalty": "जिसगी कोई जवाब नेईं सुझदा जां ओह् दोहरांदा ऐ, ओह् अपना गिलास खत्म करै",
+  "hidalgoCount": "{count, plural, =1{1 गिलास} other{{count} गिलास}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "हारने आह्ली टीम पींदी ऐ",
+  "preferenceExplanation": "सब्भ जवाब देन, घट्ट गिनती आह्ले पीन",
+  "selectedPlayerDrinks": "चुने गेदे खिलाड़ी गी पीना ऐ",
+  "sipCount": "{count, plural, =1{1 घुट्ट} other{{count} घुट्ट}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "जिनें एह् कीता ऐ जां जिनें कन्नै होआ ऐ ओह् पीन! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{बंडने आस्तै 1 गिलास जित्तेआ} other{बंडने आस्तै {count} गिलास जित्ते}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{बंडने आस्तै 1 घुट्ट जित्तेआ} other{बंडने आस्तै {count} घुट्ट जित्ते}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rouletteModeShots": "शॉट"
+}

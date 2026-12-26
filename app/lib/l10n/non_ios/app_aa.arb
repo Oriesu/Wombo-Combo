@@ -1,0 +1,73 @@
+{
+  "@@locale": "aa",
+  "achievementDescription_wombo_combo_bottoms_up": "Uqubah qangara inkih gey.",
+  "achievementDescription_wombo_combo_rulebook": "Qaytooti inkih gey.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Inkih uqub",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo qayto kitab",
+  "boardModeNormal": "Dariifah",
+  "boardModeWithAlcohol": "Alkool luk",
+  "cellRuleTitle": "Qayto",
+  "cheers": "Nagah 🍻",
+  "communistRoundContent": "KOMUNISTIH DAWRA ☭, inki digirta num uqubam faxxek, inkih uquba",
+  "communistRoundTitle": "KOMUNISTIH DAWRA!",
+  "drinkActionTitle": "Uqub!",
+  "drinkForEachMissing": "Geyta wayta kulli tiyak inki adda uqub",
+  "drinkingRules": "Uqubah qaytooti",
+  "drinksHidalgos": "{count, plural, =1{INKI KAAS INKIH UQUB} other{{count} KAAS INKIH UQUB}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{INKI ADDA UQUB} other{{count} ADDA UQUB}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Uqub!",
+  "everyoneDrinks": "Inkih uquba!",
+  "everyoneFinishesDrink": "Inkih isi figgaan inkih uquba!",
+  "frikiQuestionPenalty": "Qangara geytam dudde week hinnay maxcanna qagitta num isi figgaan inkih uqubay",
+  "hidalgoCount": "{count, plural, =1{inki kaas} other{{count} kaas}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "Kasaare butta uqubta",
+  "preferenceExplanation": "Kulli num gacsah, dago mari uquba",
+  "selectedPlayerDrinks": "Doore digirta num uqubay",
+  "sipCount": "{count, plural, =1{inki adda} other{{count} adda}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "Toh abte mari hinnay toh elle tekke mari uquba! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{INKI KAAS BAXSAMKEH GEYTA} other{{count} KAAS BAXSAMKEH GEYTA}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{INKI ADDA BAXSAMKEH GEYTA} other{{count} ADDA BAXSAMKEH GEYTA}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rouletteModeShots": "Qunxa kaasitte"
+}

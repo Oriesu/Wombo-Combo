@@ -33,7 +33,17 @@ const Map<String, String> _catalogLanguageNames = <String, String>{
   'ug': 'ئۇيغۇرچە',
   'thl': 'Tharu (Dangaura / Madhya-Purbiya)',
   'thq': 'Madhya-Purbiya Tharu',
-  'thr': 'Rana Tharu'
+  'thr': 'Rana Tharu',
+  'aa': 'Qafar af',
+  'ace': 'Basa Acèh',
+  'awa': 'अवधी',
+  'bal': 'بلوچی',
+  'bho': 'भोजपुरी',
+  'bm': 'Bamanankan',
+  'ckb': 'کوردیی ناوەندی',
+  'doi': 'डोगरी',
+  'ee': 'Eʋegbe',
+  'ln': 'Lingála'
 };
 
 String? _selectedCatalog(String tag, Set<String> catalogs) =>

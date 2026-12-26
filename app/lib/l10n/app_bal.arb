@@ -1,0 +1,589 @@
+{
+  "@@locale": "bal",
+  "achievementDescription_christmas_list_switch": "کرسمس ءِ وهد ءَ یک بازیکن ءَ سانتا ءِ نیکیں و شیطانیں چُکانی لسٹانی میان ءَ بدل بکن.",
+  "achievementDescription_countdown_100": "وارونه شمّار ءِ ۱۰۰ چیلنج بدار.",
+  "achievementDescription_countdown_300": "وارونه شمّار ءِ ۳۰۰ چیلنج بدار.",
+  "achievementDescription_countdown_all": "وارونه شمّار ءِ سجّهیں چیلنجان بدار.",
+  "achievementDescription_daredevil_100": "۱۰۰ چیلنج بدار.",
+  "achievementDescription_daredevil_all": "سجّهیں چیلنجان بدار.",
+  "achievementDescription_easter_eggs": "ایسٹر ءِ وهد ءَ هپت پناه کُرتگیں هَگّان بدار.",
+  "achievementDescription_filthy_rich": "یک وهد ءَ ۱۰۰۰ پوائنٹ جم بکن.",
+  "achievementDescription_generic_321_played": "3, 2, 1...! بواز.",
+  "achievementDescription_generic_all_played": "گیم ءِ سجّهیں مودان بواز و بچار.",
+  "achievementDescription_generic_impostor_played": "امپوسٹر ءَ یک رند بواز.",
+  "achievementDescription_generic_most_likely_played": "کئے گیشتر امکان اِنت؟ بواز.",
+  "achievementDescription_generic_never_played": "من هچبر نہ... بواز.",
+  "achievementDescription_generic_teams_played": "ٹیم ءِ چیلنجاں بواز.",
+  "achievementDescription_generic_terrible_played": "ترسناکیں فیصلهان بواز.",
+  "achievementDescription_generic_truth_dare_played": "راستی یا چیلنج بواز.",
+  "achievementDescription_generic_versus_played": "مقابله ءَ یک رند بواز.",
+  "achievementDescription_halloween_jokers": "دو کارٹ ءِ ڈیکانی سجّهیں چهار هالووین جوکران پیش بدار.",
+  "achievementDescription_horse_race_four_suits": "چهاریں رنگ ءِ هریک ءَ گۆن بردار.",
+  "achievementDescription_horse_race_played": "اسپ ءِ دوڑ ءَ سر بکن.",
+  "achievementDescription_impostor_100": "امپوسٹر ءَ سادگیں بازیکنانی ۱۰۰ جداہیں گالان بدار.",
+  "achievementDescription_impostor_all": "امپوسٹر ءَ سادگیں بازیکنانی سجّهیں گالان بدار.",
+  "achievementDescription_impostor_role_master": "امپوسٹر ءَ گۆن هما یک بازیکن سادگیں بازیکن، امپوسٹر و نهانی جاسوس بیت و ببر.",
+  "achievementDescription_minigame_explorer": "گیلری ءِ سجّهیں کسنیں گیمان بواز.",
+  "achievementDescription_most_likely_legend": "کئے گیشتر امکان اِنت؟ ءِ سجّهیں سوالان بدار.",
+  "achievementDescription_never_100": "من هچبر نہ... ءِ ۱۰۰ گپان بدار.",
+  "achievementDescription_never_300": "من هچبر نہ... ءِ ۳۰۰ گپان بدار.",
+  "achievementDescription_never_500": "من هچبر نہ... ءِ ۵۰۰ گپان بدار.",
+  "achievementDescription_never_all": "من هچبر نہ... ءِ سجّهیں گپان بدار.",
+  "achievementDescription_roulette_master_of_gambling": "رولیٹ ءَ صفر ءَ شرط ببند و ببر.",
+  "achievementDescription_roulette_place_your_bets": "رولیٹ ءَ یک رند بواز.",
+  "achievementDescription_team_challenge_champion": "ٹیم ءِ سجّهیں چیلنجان بدار.",
+  "achievementDescription_terrible_decisions_expert": "سجّهیں ترسناکیں فیصلهان بدار.",
+  "achievementDescription_truth_seeker": "راستی ءِ سجّهیں سوالان بدار.",
+  "achievementDescription_wombo_combo_champion": "یک Wombo Combo ءِ گیم سرجم بکن.",
+  "achievementDescription_wombo_combo_geek": "زانست ءِ سجّهیں سوالان بدار.",
+  "achievementEasterEgg": "ایسٹر ءِ پناه کُرتگیں هَگّ",
+  "achievementsCount": "{total} ءَ چه {completed} پچ بوتگ",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "achievementsLoadError": "پیشروی لوڈ نہ بوت.",
+  "achievementsLocked": "بستگ",
+  "achievementsPlayUnavailable": "Google Play Games دسترس ءَ نیست. تو وتی کامیابیانی اِد ءَ چارگ ءَ توانئے.",
+  "achievementsRefreshProgress": "پیشروی ءَ نوک بکن",
+  "achievementsTitle": "کامیابیان",
+  "achievementsUnlocked": "پچ بوتگ",
+  "achievementTitle_christmas_list_switch": "کرسمس: شیطان یا نیک؟",
+  "achievementTitle_countdown_100": "3, 2, 1...!: نوکیں بازیکن",
+  "achievementTitle_countdown_300": "3, 2, 1...!: ماهر",
+  "achievementTitle_countdown_all": "3, 2, 1...!: افسانه",
+  "achievementTitle_daredevil_100": "راستی یا چیلنج: دلیر",
+  "achievementTitle_daredevil_all": "راستی یا چیلنج: دلیر II",
+  "achievementTitle_easter_eggs": "ایسٹر: هَگّ ءِ شکارچی",
+  "achievementTitle_filthy_rich": "باز مالدار",
+  "achievementTitle_generic_321_played": "3, 2, 1...!: وارونه شمّار سر بوت",
+  "achievementTitle_generic_all_played": "پارٹی ءِ گیمانی پٹّوک",
+  "achievementTitle_generic_impostor_played": "امپوسٹر: شک ءِ تها",
+  "achievementTitle_generic_most_likely_played": "کئے گیشتر امکان اِنت؟: اولی چنت",
+  "achievementTitle_generic_never_played": "من هچبر نہ...: اولی راؤنڈ",
+  "achievementTitle_generic_teams_played": "ٹیم ءِ چیلنج: ٹیم ءِ بازیکن",
+  "achievementTitle_generic_terrible_played": "ترسناکیں فیصلهان: گرانیں چنت",
+  "achievementTitle_generic_truth_dare_played": "راستی یا چیلنج: تئیی رند",
+  "achievementTitle_generic_versus_played": "مقابله: اولی مقابله",
+  "achievementTitle_halloween_jokers": "قیامت ءِ چهار جوکر",
+  "achievementTitle_horse_race_four_suits": "اسپ ءِ دوڑ: کارٹ ءِ چهار رنگ",
+  "achievementTitle_horse_race_played": "اسپ ءِ دوڑ: سر کنگ ءِ لیکه",
+  "achievementTitle_impostor_100": "امپوسٹر: دروگ ءِ استاد",
+  "achievementTitle_impostor_all": "امپوسٹر: افسانه",
+  "achievementTitle_impostor_role_master": "سجّهیں کردارانی استاد",
+  "achievementTitle_minigame_explorer": "کسنیں گیمانی پٹّوک",
+  "achievementTitle_most_likely_legend": "کئے گیشتر امکان اِنت؟ ءِ افسانه",
+  "achievementTitle_never_100": "من هچبر نہ...: نوکیں بازیکن",
+  "achievementTitle_never_300": "من هچبر نہ...: همیشه ءِ بازیکن",
+  "achievementTitle_never_500": "من هچبر نہ...: ماهر",
+  "achievementTitle_never_all": "من هچبر نہ...: افسانه",
+  "achievementTitle_roulette_master_of_gambling": "رولیٹ: شرط بندگ ءِ استاد",
+  "achievementTitle_roulette_place_your_bets": "رولیٹ: شرط ببند",
+  "achievementTitle_team_challenge_champion": "ٹیم ءِ چیلنجانی چیمپیئن",
+  "achievementTitle_terrible_decisions_expert": "ترسناکیں فیصلهانی ماهر",
+  "achievementTitle_truth_seeker": "راستی یا چیلنج: راستی ءِ پٹّوک",
+  "achievementTitle_wombo_combo_champion": "Wombo Combo ءِ چیمپیئن",
+  "achievementTitle_wombo_combo_geek": "Wombo Combo ءِ زانتکار",
+  "add": "زیات بکن",
+  "addNamesHint": "نامان زیات بکن",
+  "addNamesUnlockModes": "گیشتر مود، چیلنج و سوالان پچ کنگ ءِ هاترا بازیکنان زیات بکن",
+  "adultWarning": "اے ایپ ءَ بالغیں مردم ءِ موضوع و شراب ءِ گپ هست. اے تهنا بالغیں مردم ءِ هاترا اِنت.",
+  "appearanceApply": "کارمرز بکن",
+  "appearanceBlue": "آبی",
+  "appearanceButton": "بٹن {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "appearanceDarkMode": "تاریکیں انٹرفیس",
+  "appearanceEventInterface": "ایونٹ ءِ انٹرفیس",
+  "appearanceGreen": "سبز",
+  "appearanceInvalidColor": "سپیت و سیاه رنگ روا نہ اَنت.",
+  "appearanceLightColor": "روشنیں انٹرفیس ءِ رنگ",
+  "appearanceNormalOnly": "تهنا سادگیں انٹرفیس ءَ کارمرز بیت؛ ایونٹ وتی رنگان دارنت.",
+  "appearanceRed": "سُهر",
+  "appearanceTitle": "دیم و رنگ",
+  "appStartupFailed": "Wombo Combo سر کنگ نہ بوت.\n{error}",
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "back": "پد ءَ",
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "betOnWinningHorse": "هما اسپ ءَ شرط ببند که تئیی گمان ءَ بردیت",
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "blueTeam": "آبی ٹیم",
+  "bugReportAdditionalInfoHint": "چی بوت؟ تو چه چیزے ءِ اُمیت دارت؟",
+  "bugReportAdditionalInfoLabel": "گیشتری زانت",
+  "bugReportCategoryFunctionality": "کار کنگ",
+  "bugReportCategoryOther": "دگه",
+  "bugReportCategoryTranslation": "ترجمه",
+  "bugReportDiagnosticsNote": "نونیں سکرین ءِ تکنیکی زانت خودکار ءَ زیات بیت. بازیکنانی نام شامل نہ اَنت.",
+  "bugReportSend": "رپورٹ راه دئے",
+  "bugReportSendFailed": "رپورٹ راه داتگ نہ بوت",
+  "bugReportSendFailedCopied": "راه داتگ نہ بوت. رپورٹ کلیپ بورڈ ءَ کاپی بوت.",
+  "bugReportSending": "راه دئیگ ءَ اِنت…",
+  "bugReportSent": "رپورٹ کامیابی ءَ راه داتگ بوت",
+  "bugReportTitle": "غلطی ءِ رپورٹ بدئے",
+  "bugReportTypeLabel": "غلطی ءِ قسم",
+  "cellChallengeTitle": "چیلنج",
+  "cellGeekQuestionTitle": "زانست ءِ سوال",
+  "cellLabel": "خانه:",
+  "cellNumber": "خانه {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "بدلیان خودکار ءَ سیو بنت",
+  "choose": "چنت بکن:",
+  "christmasGoodTeam": "نیکیں چُک",
+  "christmasNaughtyTeam": "شیطانیں چُک",
+  "congratulations": "مبارک بات!",
+  "continueButton": "دیمتر برو",
+  "currentPlayers": "نونیں بازیکن ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dareUpper": "چیلنج",
+  "deck": "کارٹ ءِ ڈیک",
+  "deckCards": "{count, plural, =0{۰ کارٹ} =1{۱ کارٹ} other{{count} کارٹ}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "discards": "دور کُرتگیں کارٹ",
+  "drawCard": "کارٹے بگر",
+  "duplicateName": "اے نام پیش ءَ هست",
+  "empty": "هالی",
+  "enterName": "نامے نبیس",
+  "everyoneWins": "هرکس بردت!",
+  "firstPlayer": "اولی بازیکن",
+  "fortuneWheel": "بخت ءِ چرک",
+  "game321Drink": "3, 2, 1...!",
+  "gameBoardNotConfigured": "غلطی: بورڈ سیٹ نہ اِنت",
+  "gameDrinkRoulette": "رولیٹ",
+  "gameHorseRace": "اسپ ءِ دوڑ",
+  "gameImpostor": "امپوسٹر",
+  "gameMostLikely": "کئے گیشتر امکان اِنت؟",
+  "gameTerribleDecisions": "ترسناکیں فیصلهان",
+  "gameTruthDare": "راستی یا چیلنج",
+  "gameWomboCombo": "Wombo Combo",
+  "gameYoNunca": "من هچبر نہ...",
+  "homeWidgetFirstLaunch": "ویجٹ ءَ چالو کنگ ءِ هاترا ایپ ءَ یک رند پچ بکن",
+  "horseRaceProgressA11y": "{suit}: {total} ءَ چه رند {position}",
+  "@horseRaceProgressA11y": {
+    "placeholders": {
+      "suit": {
+        "type": "String"
+      },
+      "position": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextAllImpostorsFound": "سجّهیں امپوسٹر پدا کُرتگ بوتنت!",
+  "impostorTextAtLeastThree": "کم ءَ کم ۳ بازیکن لوٹنت.",
+  "impostorTextBeginDiscussion": "گپ و تران سر بکن",
+  "impostorTextChooseElimination": "چنت بکن که کئی ءَ گیم ءَ چه بیرون کنئے. وت ءَ ووٹ دئیگ ءَ نتوانئے.",
+  "impostorTextConfirmVote": "وتی ووٹ ءَ پکا بکن",
+  "impostorTextDescribeWords": "گالانی شرح دئے، بلے گالان راست ءَ مگوش. پدا بکن که کئی چوٹ جنیت.",
+  "impostorTextEliminatedPlayer": "بیرون کُرتگیں بازیکن",
+  "impostorTextEveryonesRoles": "سجّهیں مردم ءِ کردار",
+  "impostorTextFinishRevealRoles": "هلاس بکن و کرداراں پیش بدار",
+  "impostorTextFirstToSpeak": "اول ءَ گپ جنوک",
+  "impostorTextGameOver": "گیم هلاس بوت",
+  "impostorTextHideCard": "کارٹ ءَ پناه بکن",
+  "impostorTextImpostor": "امپوسٹر",
+  "impostorTextImpostorCard": "تو امپوسٹر اے. هچ کس ءَ مزانان!",
+  "@impostorTextImpostorCard": {
+    "description": "Social deduction / bluffing game: the impostor must avoid being recognized by other players. 'Blend in' means act inconspicuously, not physically mix substances."
+  },
+  "impostorTextImpostorCounter": "امپوسٹر (گال نیست)",
+  "impostorTextImpostorsWin": "امپوسٹرانی شمار باقی بازیکنانی برابر یا گیشتر اِنت.",
+  "impostorTextKeyWords": "کلیدی گالان",
+  "impostorTextKeyWordsInfo": "هر دو سادگیں بازیکن ءِ هاترا بیش ءَ بیش یک کلیدی گال (سه ءَ تاں). گال پهرنت: هر بازیکن ءَ تهنا یک کارٹ رسیت.",
+  "impostorTextManualVotingInfo": "ووت دئیگ ءِ روش وتی سر ءَ فیصله بکنیت. ایپ اے ووٹان جم نہ کنت.",
+  "impostorTextMultipleRounds": "ووٹ ءِ چند راؤنڈ",
+  "impostorTextMultipleRoundsInfo": "باز بکن تاں که سجّهیں امپوسٹر پدا بنت یا ایشانی شمار باقی بازیکنانی برابر بیت.",
+  "impostorTextNewGame": "نوکیں گیم",
+  "impostorTextNextPlayer": "دگہ بازیکن",
+  "impostorTextNextRound": "دگہ راؤنڈ",
+  "impostorTextPassTo": "بدئے",
+  "impostorTextPassVoter": "آله ءَ ووٹ دئیوک ءَ بدئے. دگه کس ءَ چنت ءِ چارگ روا نہ اِنت.",
+  "impostorTextPlayerCount": "{count} بازیکن",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRegular": "سادگ",
+  "impostorTextRevealCard": "کارٹ ءَ پیش بدار",
+  "impostorTextRoleLimits": "امپوسٹران: بازیکنانی نیم ءَ چه کمتر. امپوسٹر و نهانی جاسوس یکجا: بیش ءَ بیش نیمیں بازیکن.",
+  "impostorTextRoleValue": "کردار: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextRoundNumber": "راؤنڈ {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextSecretCard": "تئیی نهانی کارٹ",
+  "impostorTextSecretVoting": "نهانی ووٹ",
+  "impostorTextSecretVotingInfo": "هر بازیکن نهانی ءَ ووٹ دنت.",
+  "impostorTextSeeFinalResult": "آخری نتیجگ ءَ بچار",
+  "impostorTextSetUpGame": "گیم ءَ سیٹ بکن",
+  "impostorTextShowCandidates": "اُمیدواران پیش بدار",
+  "impostorTextStartError": "گیم سر کنگ نہ بوت. سیٹنگان بچار.",
+  "impostorTextStartGame": "گیم سر بکن",
+  "impostorTextStartSecretVoting": "نهانی ووٹ ءَ سر بکن",
+  "impostorTextTimeToGiveClues": "اشاره دئیگ ءِ وهد اِنت!",
+  "impostorTextUndercover": "نهانی جاسوس",
+  "impostorTextUndercoverCounter": "نهانی جاسوس (همرنگیں گال)",
+  "impostorTextUndercoverInfo": "نهانی جاسوس جداہیں گالے چاریت و وتی کردار ءَ نزانت.",
+  "impostorTextVoteAgain": "باز ووٹ بدئے",
+  "impostorTextVotesCount": "{count} ووٹ",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingComplete": "ووٹ دئیگ هلاس بوت.",
+  "impostorTextVotingResults": "ووٹ ءِ نتیجگان",
+  "impostorTextVotingTie": "برابر: هچ کس بیرون نہ بیت.",
+  "lastPlayer": "آخری بازیکن",
+  "managePlayers": "بازیکنان سیٹ بکن",
+  "managePlayersButton": "بازیکنان سیٹ بکن",
+  "manageTeam": "ٹیم ءَ سیٹ بکن",
+  "mostLikelyUpper": "کئے گیشتر امکان اِنت؟",
+  "myBets": "منی شرط:",
+  "nameTooLong": "نام ۱۵ حرف ءَ چه گیش نہ بیت",
+  "next": "دیمتر",
+  "nextChallenge": "دگہ چیلنج",
+  "nextPlayer": "دگہ بازیکن",
+  "noBetsYet": "تاں نون شرط نیست",
+  "noChanges": "بدلی نیست",
+  "placeYourBets": "وتی شرطاں ببند!",
+  "playAgain": "باز بواز",
+  "playerNameHint": "بازیکن ءِ نام",
+  "playersLabel": "بازیکنان:",
+  "playersReady": "{count, plural, =1{۱ بازیکن تیار} other{{count} بازیکن تیار}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playerWon": "{player} گیم ءَ بردت",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "preferenceTitle": "تو کجام ءَ لوٹئے؟",
+  "previous": "پیشی",
+  "privacyOptionsTooltip": "پرائیویسی ءِ آپشن",
+  "raceAboutToStart": "دوڑ سر بئیگ ءَ اِنت!",
+  "redTeam": "سُهر ٹیم",
+  "rewardShop_balance": "بیلنس",
+  "rewardShop_billiards": "بلیئرڈ ءِ بال",
+  "rewardShop_bowling": "بولنگ ءِ پن",
+  "rewardShop_bunny": "ایسٹر ءِ خرگوش",
+  "rewardShop_buy": "بخر",
+  "rewardShop_can": "سوڈا ءِ کین",
+  "rewardShop_controller": "گیم ءِ کنٹرولر",
+  "rewardShop_dart": "ڈارٹ",
+  "rewardShop_disco": "ڈسکو ءِ بال",
+  "rewardShop_fortuneWheel": "بخت ءِ چرک",
+  "rewardShop_gift": "سانتا کلاز",
+  "rewardShop_glass": "هالی گلاس",
+  "rewardShop_heel": "برزیں ایڑی",
+  "rewardShop_horse": "اسپ",
+  "rewardShop_ice": "یخ ءِ ٹُک",
+  "rewardShop_images": "بازیکنانی آئیکن",
+  "rewardShop_impostor": "امپوسٹر",
+  "rewardShop_joker": "جوکر",
+  "rewardShop_linkedPlayers": "بازیکنان جُڑ بکن",
+  "rewardShop_manualIcons": "بازیکنانی آئیکنان چنت بکن",
+  "rewardShop_nextRefresh": "{time} ءِ رند ءَ نوک بیت",
+  "rewardShop_phone": "فون",
+  "rewardShop_pumpkin": "کدو",
+  "rewardShop_soda": "سوڈا ءِ بوتل",
+  "rewardShop_title": "انعام ءِ دکان",
+  "rouletteBlack": "سیاه",
+  "rouletteBlackUpper": "سیاه",
+  "rouletteColorResult": "رنگ: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "rouletteColumnOne": "کالم ۱",
+  "rouletteColumnThree": "کالم ۳",
+  "rouletteColumnTwo": "کالم ۲",
+  "rouletteEven": "جُت",
+  "rouletteEvenUpper": "جُت",
+  "rouletteFirstDozen": "۱–۱۲",
+  "rouletteGreen": "سبز",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteOdd": "تاک",
+  "rouletteOddUpper": "تاک",
+  "roulettePayoutTwoToOne": "۲ ءَ ۱",
+  "rouletteRed": "سُهر",
+  "rouletteRedUpper": "سُهر",
+  "rouletteResult": "رولیٹ ءِ نتیجگ",
+  "rouletteSecondDozen": "۱۳–۲۴",
+  "rouletteThirdDozen": "۲۵–۳۶",
+  "secondsRemaining": "سیکنڈ ماندگ",
+  "skipTimer": "ٹائمر ءَ یله بکن",
+  "spinRoulette": "رولیٹ ءَ بچرّین",
+  "startRace": "دوڑ ءَ سر بکن",
+  "startTimer": "ٹائمر ءَ سر بکن",
+  "suitBastos": "ڈنڈه",
+  "suitCopas": "جام",
+  "suitEspadas": "شمشیر",
+  "suitOros": "سکّه",
+  "supportLicenses": "Wombo Combo ءِ باروا",
+  "supportOnlineProjects": "تو من ءَ په منی پروجیکٹانی آن لائن دارگ ءَ کمک دئیگ ءَ توانئے!",
+  "supportOpenLinkFailed": "لنک پچ نہ بوت.",
+  "supportOtherProjects": "دگه پروجیکٹ",
+  "supportProjectTooltip": "پروجیکٹ ءَ کمک بدئے",
+  "tapAnywhereToContinue": "دیمتر روگ ءِ هاترا هر جا ءَ ٹچ بکن",
+  "tapDiceToRoll": "تاس ءَ شنگ کنگ ءِ هاترا\nآیا ٹچ بکن",
+  "tapToSkip": "پریشتگ ءِ هاترا ٹچ بکن",
+  "teams": "ٹیمان",
+  "thanksForPlaying": "Wombo Combo ءِ بازگ ءَ مننت وار!",
+  "timeUp": "وهد هلاس بوت!",
+  "truthTitle": "راستی",
+  "truthUpper": "راستی",
+  "turnOf": "رند:",
+  "versusTextArmWrestle": "پنجه جنگی",
+  "versusTextArmWrestleInfo": "وتی کهنیان یک مضبوط میز ءَ ایر بکنیت، دست بگرێت و دگہ بازیکن ءِ دست ءَ جهانگ ءِ جهد بکنێت. اگن درد بیت، همے وهد ءَ استیت.",
+  "versusTextBetPrompt": "تئیی گمان ءَ کئی بردیت؟ شرط ببند!",
+  "versusTextBlackjack": "بلیک جیک",
+  "versusTextBlackjackHit": "کارٹے بگر",
+  "versusTextBlackjackInfo": "هر بازیکن دو کارٹ گریت. دگه بگر یا اُشت. ۲۱ یا آیا ءَ چه کم ءِ سجّه ءَ بازیں شماری بردیت.",
+  "minigamesTitle": "کسنیں گیم",
+  "versusTextConnectFour": "لیک ءَ چهار",
+  "versusTextConnectFourInfo": "مهره ءَ کالم ءَ ایله بکن. بردگ ءِ هاترا چهار مهره یک لیک ءَ چُند، جهل یا کجکی ءَ جور بکن.",
+  "versusTextSlidingTicTacToe": "جُنبانگیں ٹک ٹیک ٹو",
+  "versusTextSlidingTicTacToeInfo": "هر بازیکن سه مهره ایر کنت، پدا پنچ رند ءَ تاں مهره ءَ جُنبینیت. وتی مهره ءَ هر هالیں خانه ءَ ببر. سه مهره یک لیک ءَ بردیت. اگن نہ، هشت رند ءَ پد برابر اِنت.",
+  "versusTextSelectPiece": "مهره ءَ چنت بکن",
+  "versusTextSelectDestination": "هالیں خانه ءَ چنت بکن",
+  "versusTextBrisca": "بریسکا",
+  "versusTextBriscaInfo": "هر بازیکن ءَ سه کارٹ، سه بازی. بازیں حکم ءِ کارٹ بردیت، ورنا اولی رنگ ءِ بازیں کارٹ. بردوک دگہ بازی ءَ سر کنت.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. هرکس که گیشتر بازیانی ببریت، بردیت.",
+  "versusTextBriscaTrump": "حکم",
+  "versusTextBriscaShowHand": "منی کارٹان پیش بدار",
+  "versusTextBriscaNextTrick": "دگہ بازی",
+  "versusTextSecretSum": "نهانی جمع",
+  "versusTextSecretSumInfo": "هر بازیکن چه ۱ ءَ تاں ۳ نمبرے نهانی ءَ چنت کنت و هر دو نمبری جمع ءَ چه ۲ ءَ تاں ۶ گمان جنت. کس ءِ نزیکتر گمان بردیت. دوری برابر بیت گیم برابر اِنت.",
+  "versusTextSecretNumber": "نهانی نمبر",
+  "versusTextTotalGuess": "جمع ءِ گمان بجن",
+  "versusTextConfirmChoice": "پکا بکن",
+  "versusTextBlackjackStand": "اُشت",
+  "versusTextBoardMatch": "---- و ---- ءَ **** ءِ تها مقابله کنت",
+  "versusTextCard": "کارٹ",
+  "versusTextCardMatch": "همرنگیں کارٹ",
+  "versusTextCardMatchCorrect": "راست! +1",
+  "versusTextCardMatchFalse": "رد! -1",
+  "versusTextCardMatchInfo": "۲۰ سیکنڈ ءِ هاترا هر دو کارٹان بچار. وهدے هر دو کارٹ ءِ نمبر برابر بیت، دگہ بازیکن ءَ چه پیش وتی بٹن ءَ ٹچ بکن. اولی راست ٹچ ۱ پوائنٹ دنت؛ نمبر جدا بیت ٹچ کنگ ۱ پوائنٹ کم کنت. بازیں پوائنٹ ءِ کس بردیت.",
+  "versusTextCardMatchRound": "جُت",
+  "versusTextCardMatchTap": "برابر!",
+  "versusTextCardRank": "درجه",
+  "versusTextCell": "خانه",
+  "versusTextClockPass": "فون ءَ بدئے",
+  "versusTextClockRunning": "وهد پناه کُرتگ. ٹائمر ءَ پنچ سیکنڈ ءِ نزیک ءَ اُشتین.",
+  "versusTextClockStart": "ٹائمر ءَ سر بکن",
+  "versusTextClockStop": "اُشتین!",
+  "versusTextClockTarget": "نشانه: 5.000 s",
+  "versusTextClover": "سه برگ",
+  "versusTextCoin": "سکّه",
+  "versusTextCrown": "تاج",
+  "versusTextDanceDuel": "ناچ ءِ مقابله",
+  "versusTextDanceDuelInfo": "هر دو ۲۰ سیکنڈ ءِ هاترا گۆن گروپ ءِ چنت کُرتگیں گیت یا تاپ ءَ بناچێت. دگه مردم بردوک ءَ چنت کننت.",
+  "versusTextDiamond": "لوزی",
+  "versusTextDiceDuel": "تاس ءِ مقابله",
+  "versusTextDiceDuelInfo": "هر بازیکن یک تاس شنگ کنت. بازیں نمبر بردیت؛ برابر نمبر برابر اِنت.",
+  "versusTextDiceRoll": "تاس ءَ شنگ بکن",
+  "versusTextDraw": "برابر!",
+  "versusTextEmptyCell": "هالی",
+  "versusTextFaceDown": "دیم ءَ جهل",
+  "versusTextFashionShow": "کیٹ واک ءِ مقابله",
+  "versusTextFashionShowInfo": "رند ءَ رند ءَ وتی سجّه ءَ جداہیں کیٹ واک ءَ پیش بدارێت. هریک ءَ ۲۰ سیکنڈ ءَ تاں وهد هست. گروپ ءَ سجّه ءَ وشیں کیٹ واک ءِ هاترا ووٹ دنت.",
+  "versusTextFlexibilityDuel": "نرمی ءِ مقابله",
+  "versusTextFlexibilityDuelInfo": "گۆن راستیں زانوان بوشتێت و وتی پا ءِ انگشتانی ٹچ کنگ ءِ جهد بکنێت. بازیکن که زانوان نہ تاوێت و گیشتر دور ءَ رسیت، بردیت. زور مکنێت.",
+  "versusTextFloorRaceDuel": "زمین ءِ دوڑ",
+  "versusTextFloorRaceDuelInfo": "صاف و محفوظیں زمین ءَ هر دو پادان نزدیک و دستاں بدن ءِ سرا ایر بکنێت و دگہ لٹّ بکنێت. اُشتگ ءَ بے یک نزیکیں فیصله کُرتگیں آخر ءِ لیکه ءَ تاں بدوڑێت. اگن تکلیف بیت، اُشتێت.",
+  "versusTextHeart": "دِل",
+  "versusTextHigher": "برزتر",
+  "versusTextHigherContinue": "دگہ کارٹ",
+  "versusTextHigherCorrect": "راست!",
+  "versusTextHigherLower": "برزتر یا جهلاتر",
+  "versusTextHigherLowerInfo": "فون ءَ رند ءَ رند ءَ بگرێت. هر بازیکن پنچ رند گمان بجنت که دگه کارٹ برزتر یا جهلاتر بیت. یک ءِ کارٹ سجّه ءَ برز اِنت؛ سجّه ءَ گیشیں راستیں گمان ءِ کس بردیت.",
+  "versusTextHigherPass": "فون ءَ بدئے",
+  "versusTextHigherProgress": "گمان",
+  "versusTextHigherReady": "منی کارٹ ءَ پیش بدار",
+  "versusTextHigherWrong": "رد!",
+  "versusTextHighFive": "زُبدیں دست ءِ مقابله",
+  "versusTextHighFiveInfo": "وتی دستاں دیم ءَ بدارێت. هر بازیکن ءَ سه رند ءِ مُهلت هست که دگہ بازیکن وتی دست ءَ کشگ ءَ چه پیش آئی ءِ دست ءَ ٹچ بکنت. هر جهد ءِ رند ءَ کرداراں بدل بکنێت.",
+  "versusTextJokeDuel": "بے مزگیں مزاح ءِ مقابله",
+  "versusTextJokeDuelInfo": "رند ءَ رند ءَ بے کندگ ءَ شوریں جوکان بگوشێت. اول کندوک بازیکن هاریت. اگن هچ کس نہ کندیت، گروپ وش مزگیں جوک گوشتوک ءَ چنت کنت.",
+  "versusTextLightFalseStart": "ردیں آغاز",
+  "versusTextLightFinished": "هلاس بوت",
+  "versusTextLightNoReaction": "جواب نیست",
+  "versusTextLightNow": "برو!",
+  "versusTextLightPress": "ٹچ بکن!",
+  "versusTextLightWait": "پہد بدار",
+  "versusTextLower": "جهلاتر",
+  "versusTextMatched": "برابر رسیت",
+  "versusTextMemory": "یاداشت",
+  "versusTextMemoryInfo": "همرنگیں جُتان بدار. جُت پدا کنگ ءَ دگہ رندے رسیت.",
+  "versusTextObjectFlirtDuel": "بے جانیں چیز ءَ چرب زبانی ءِ مقابله",
+  "versusTextObjectFlirtDuelInfo": "هر بازیکن چراغ یا تکیه ءِ پئیما بے جانیں چیزے ءَ شوخی و نوکیں تعریفے کنت. گروپ سجّه ءَ مزگیں کار ءِ هاترا ووٹ دنت.",
+  "versusTextOddsEvens": "تاک یا جُت",
+  "versusTextOddsEvensInfo": "تاک یا جُت چنت بکن و هر دو یک وهد ءَ ۰ ءَ چه ۵ ءَ تاں انگشت پیش بدارێت. ایشان جمع بکن و بردوک ءَ بچار.",
+  "versusTextParanormalStoryDuel": "غیبی قصه",
+  "versusTextParanormalStoryDuelInfo": "هر بازیکن وتی سجّه ءَ حیران کُنیں غیبی یا رازی قصه گۆشیت. گروپ سجّه ءَ متاثر کنوکیں قصه ءَ چنت کنگ ءِ هاترا ووٹ دنت.",
+  "versusTextPerfectTimer": "پورا درستیں سٹاپ واچ",
+  "versusTextPerfectTimerInfo": "هر بازیکن پناه کُرتگیں سٹاپ واچ ءَ نهانی ءَ 5.000 سیکنڈ ءِ نزیک ءَ اُشتینیت. رندانی میان ءَ فون ءَ بدئے. سجّه ءَ نزیکیں کس بردیت.",
+  "versusTextPoker": "پنچ کارٹ ءِ ڈرا پوکر",
+  "versusTextPokerDraw": "وتی کارٹاں پکا بکن",
+  "versusTextPokerIntro": "هر بازیکن پنچ کارٹ گریت و سه کارٹ ءَ تاں بدل کنگ ءَ توانیت. سجّه ءَ وشیں کارٹانی جوڑ بردگ کنت. رندانی میان ءَ فون بدئے.",
+  "versusTextPokerPass": "فون ءَ نام داریں بازیکن ءَ بدئے. تهنا آ وتی کارٹاں پیش بداریت.",
+  "versusTextPokerReveal": "منی کارٹاں پیش بدار",
+  "versusTextPokerSelection": "بدل کنگ ءِ هاترا سه کارٹ ءَ تاں چنت بکن، یا سجّهیں پنچ ءَ بدار.",
+  "versusTextPong": "ریٹرو پونگ",
+  "versusTextPongField": "اُشتاتگیں پونگ. بُرز یا جهل ءِ پیڈل ءَ چُند ءَ بکَش.",
+  "versusTextPongInfo": "هر بازیکن فون ءِ وتی سرا ءِ پیڈل ءَ کنٹرول کنت. اولی ۳ پوائنٹ ءَ رسوک بردیت.",
+  "versusTextPrecision": "درستی",
+  "versusTextPrecisionAttempt": "جهد",
+  "versusTextPrecisionInfo": "هر دو بازیکن وتی جُنبانیں نشانه ءَ میان ءِ همے قدر نزیک ءَ اُشتیننت. هر کس ءَ ۳ جهد و گیش ءَ گیش ۱۵ سیکنڈ ءِ وهد هست. هر جهد ءَ ۱۰۰ ءَ تاں پوائنٹ رسنت؛ بازیں جمع ءِ کس بردیت.",
+  "versusTextPrecisionLast": "آخری جهد",
+  "versusTextPrecisionPoints": "پوائنٹ",
+  "versusTextPrecisionStop": "اُشتین!",
+  "versusTextPrecisionTarget": "جُنبانیں نشانه ءَ میان ءَ اُشتین",
+  "versusTextPushUpDuel": "پش اپ ءِ مقابله",
+  "versusTextPushUpDuelInfo": "هر دو ۲۰ سیکنڈ ءِ تها هرچه گیش کنگ ءَ توانێت، صحیحیں پش اپ بکنێت. تهنا سرجم درست کنگ ءِ پش اپان بشمارێت؛ گیشیں شمار ءِ کس بردیت. اگن درد بیت اُشتێت.",
+  "versusTextRockPaper": "سنگ، کاغذ، قیچی",
+  "versusTextRockPaperInfo": "سه شمار ءَ هر دو سنگ، کاغذ یا قیچی پیش بدارێت. سه ءَ چه دو بردوک بردیت.",
+  "versusTextSpade": "حکم",
+  "versusTextSquatDuel": "اُٹھک بیٹھک ءِ مقابله",
+  "versusTextSquatDuelInfo": "هر دو ۲۰ سیکنڈ ءِ تها هرچه گیش کنگ ءَ توانێت، صحیحیں اُٹھک بیٹھک بکنێت. تهنا سرجم درستیں اُٹھک بیٹھکان بشمارێت؛ گیشیں شمار ءِ کس بردیت. اگن درد بیت اُشتێت.",
+  "versusTextStaring": "چمانی چارگ ءِ مقابله",
+  "versusTextStaringInfo": "یکدگہ ءِ چمانی تها بچارێت. اولی چم کپینوک یا کندوک هاریت.",
+  "versusTextStart": "سر بکن",
+  "versusTextTap": "ٹچ بکن!",
+  "versusTextTapRace": "ٹچ ءِ دوڑ",
+  "versusTextTapRaceInfo": "هر دو بازیکن ۱۰ سیکنڈ ءِ هاترا وتی بٹن ءَ هرچه زُبد ءَ تواننت ٹچ کننت. بازیں سکور ءِ کس بردیت.",
+  "versusTextThumbWar": "شست ءِ جنگ",
+  "versusTextThumbWarInfo": "یکدگہ ءِ دستاں بگرێت و دگہ بازیکن ءِ شست ءَ سه سیکنڈ دَپینتگ ءِ جهد بکنێت.",
+  "versusTextTicTacToe": "ٹک ٹیک ٹو",
+  "versusTextTicTacToeInfo": "رند ءَ رند ءَ بوازێت. سه مهره ءِ لیک جور بکنێت که ببرێت.",
+  "versusTextTrafficLight": "ٹریفک لائٹ",
+  "versusTextTrafficLightInfo": "سبز ءِ پهد بدار و وتی بٹن ءَ ٹچ بکن. سُهر ءِ وهد ءَ ٹچ کنگ ردیں آغاز و هارگ اِنت. سجّه ءَ زُبدیں رد عمل ءِ کس بردیت.",
+  "versusTextTurn": "رند:",
+  "versusTextTwerkDuel": "ٹوَرک ڈانس ءِ مقابله",
+  "versusTextTwerkDuelInfo": "هر دو بازیکن کُرٹیں ٹوَرک ڈانس کننت. گروپ سجّه ءَ جداہیں پیشکاری ءِ هاترا ووٹ دنت؛ شامل بئیگ ضروری نہ اِنت.",
+  "versusTextVersus": "مقابله",
+  "versusTextVs": "VS",
+  "versusTextWanted": "پٹّگ",
+  "versusTextWantedFind": "بدار",
+  "versusTextWantedInfo": "وتی میدان ءِ ۳۵ جُنبانیں عکس ءِ میان ءَ ۳ همرنگیں آئیکنان بدار. اولی هر سه پدا کنوک بردیت. ۲۰ سیکنڈ ءِ رند ءَ گیشیں سکور بردیت؛ برابر سکور برابر اِنت.",
+  "versusTextWins": "بردت!",
+  "volumeTooltip": "آواز ءِ اندازه",
+  "wait": "پہد بدار...",
+  "webLoadGamesFailed": "گیمان لوڈ نہ بوتنت. وتی کنیکشن ءَ بچار.",
+  "whatDoYouPreferUpper": "تو کجام ءَ لوٹئے؟",
+  "yoNuncaUpper": "من هچبر نہ...",
+  "rewardShop_reorderPlayers": "بازیکنانی رند ءَ بدل بکن",
+  "rewardShop_statistics": "گیم ءِ شمارانی زانت",
+  "rewardShop_bottleGame": "بوتل ءَ بچرّین",
+  "rewardShop_playTime": "بازگ ءِ وهد",
+  "rewardShop_features": "سہولتان",
+  "gameStats_progress": "گیم ءِ پیشروی",
+  "gameStats_activity": "من چند ءَ بازتگ؟",
+  "gameStats_time": "وهد",
+  "gameStats_totalTime": "سرجم وهد",
+  "gameStats_prompts": "سوال و چیلنج",
+  "gameStats_gamesAndSpins": "گیم و چرّینگ",
+  "gameStats_boardSpaces": "بورڈ ءِ خانهان",
+  "gameStats_group": "منی گروپ",
+  "gameStats_groupSize": "گروپ ءِ اندازه",
+  "gameStats_groupPlayers": "تو کئی ءَ گۆن بازئے؟",
+  "gameStats_averagePlayers": "بازیکنانی اوسط شمار",
+  "gameStats_noData": "تاں نون ڈیٹا نیست",
+  "gameStats_versusDraws": "برابر بوتگیں مقابله",
+  "gameStats_versusMatches": "مقابله ءِ مودانی رندا گیم",
+  "gameStats_trackingNotice": "نوکیں شمّار همے آپڈیٹ ءَ چه ثبت بنت.",
+  "gameStats_spins": "چرّینگ",
+  "rouletteModeForFun": "مستی ءِ هاترا"
+}

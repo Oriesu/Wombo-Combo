@@ -1,0 +1,73 @@
+{
+  "@@locale": "ace",
+  "achievementDescription_wombo_combo_bottoms_up": "Teumè bandum tantangan jép.",
+  "achievementDescription_wombo_combo_rulebook": "Teumè bandum aturan.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Jép abéh",
+  "achievementTitle_wombo_combo_rulebook": "Kitab aturan Wombo Combo",
+  "boardModeNormal": "Biasa",
+  "boardModeWithAlcohol": "Ngon alkohol",
+  "cellRuleTitle": "Aturan",
+  "cheers": "Seulamat 🍻",
+  "communistRoundContent": "RONDE KOMUNIS ☭, meunyoë sidroe ureuëng meu'èn harôh jép, bandum jép",
+  "communistRoundTitle": "RONDE KOMUNIS!",
+  "drinkActionTitle": "Jép abéh!",
+  "drinkForEachMissing": "Jép keu tiëp saboh nyang hana jeuet teubak",
+  "drinkingRules": "Aturan jép",
+  "drinksHidalgos": "{count, plural, =1{JÉP 1 GLAH} other{JÉP {count} GLAH}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{JÉP 1 GOE} other{JÉP {count} GOE}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Jép!",
+  "everyoneDrinks": "Bandum jép!",
+  "everyoneFinishesDrink": "Bandum jép abéh asoe glah droe!",
+  "frikiQuestionPenalty": "Soe nyang hana jeuet jipike saboh atawa jiulang nyang ka jeut jipeugah, jép abéh asoe glah jih",
+  "hidalgoCount": "{count, plural, =1{1 glah} other{{count} glah}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "Tim nyang taloe jép",
+  "preferenceExplanation": "Bandum jijaweueb, grup nyang leubèh ubit jép",
+  "selectedPlayerDrinks": "Ureuëng meu'èn nyang geupiléh jép",
+  "sipCount": "{count, plural, =1{1 goe jép} other{{count} goe jép}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "Soe nyang ka tom jipeugöt atawa jiteuka bak jih, jép! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{MEUTEUMÈ 1 GLAH KEU BAGI} other{MEUTEUMÈ {count} GLAH KEU BAGI}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{MEUTEUMÈ 1 GOE JÉP KEU BAGI} other{MEUTEUMÈ {count} GOE JÉP KEU BAGI}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rouletteModeShots": "Shot"
+}

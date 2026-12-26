@@ -1,0 +1,73 @@
+{
+  "@@locale": "bal",
+  "achievementDescription_wombo_combo_bottoms_up": "نوشگ ءِ سجّهیں سوال و چیلنجان بدار.",
+  "achievementDescription_wombo_combo_rulebook": "سجّهیں قانونان بدار.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: سرجم بنوش",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo ءِ قانونانی کتاب",
+  "boardModeNormal": "سادگ",
+  "boardModeWithAlcohol": "شراب ءَ گۆن",
+  "cellRuleTitle": "قانون",
+  "cheers": "وشی بات 🍻",
+  "communistRoundContent": "کمیونسٹ راؤنڈ ☭، اگن یک بازیکن ءَ نوشگ لوٹیت، هر کس نوشیت",
+  "communistRoundTitle": "کمیونسٹ راؤنڈ!",
+  "drinkActionTitle": "بنوش!",
+  "drinkForEachMissing": "هر غلطی ءِ هاترا یک سپ بنوش",
+  "drinkingRules": "نوشگ ءِ قانون",
+  "drinksHidalgos": "{count, plural, =1{۱ گلاس بنوش} other{{count} گلاس بنوش}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{۱ سپ بنوش} other{{count} سپ بنوش}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "بنوش!",
+  "everyoneDrinks": "هر کس بنوشیت!",
+  "everyoneFinishesDrink": "هر کس وتی گلاس ءَ سرجم بنوشیت!",
+  "frikiQuestionPenalty": "هرکس که گپے نزانت یا یکے ءَ باز گۆشیت، وتی گلاس ءَ سرجم نوشیت",
+  "hidalgoCount": "{count, plural, =1{۱ گلاس} other{{count} گلاس}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "هارگیں ٹیم نوشیت",
+  "preferenceExplanation": "هرکس جواب بدنت، کمیں مردم نوشنت",
+  "selectedPlayerDrinks": "چنت کُرتگیں بازیکن نوشیت",
+  "sipCount": "{count, plural, =1{۱ سپ} other{{count} سپ}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "هرکس که اے کار ءَ کُرتگ یا آئی ءَ گۆن بوتگ، بنوشیت! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{بخش کنگ ءِ هاترا ۱ گلاس گریت} other{بخش کنگ ءِ هاترا {count} گلاس گریت}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{بخش کنگ ءِ هاترا ۱ سپ گریت} other{بخش کنگ ءِ هاترا {count} سپ گریت}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rouletteModeShots": "شاٹ"
+}

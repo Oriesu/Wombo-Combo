@@ -1,0 +1,589 @@
+{
+  "@@locale": "ln",
+  "achievementDescription_christmas_list_switch": "Bongola mosani moko kati na liste ya bana malamu mpe bana mabe ya Père Noël na eleko ya Noele.",
+  "achievementDescription_countdown_100": "Bimisa mituna 100 ya botangi na nsima.",
+  "achievementDescription_countdown_300": "Bimisa mituna 300 ya botangi na nsima.",
+  "achievementDescription_countdown_all": "Mona mituna nyonso ya botangi na nsima.",
+  "achievementDescription_daredevil_100": "Mona mimekano 100.",
+  "achievementDescription_daredevil_all": "Mona mimekano nyonso.",
+  "achievementDescription_easter_eggs": "Luka mpe zwa makei nyonso nsambo ebombami na Pâques.",
+  "achievementDescription_filthy_rich": "Zala na bapwɛ 1 000 mbala moko.",
+  "achievementDescription_generic_321_played": "Sana 3, 2, 1...!",
+  "achievementDescription_generic_all_played": "Leká na ndenge nyonso ya lisano.",
+  "achievementDescription_generic_impostor_played": "Sana Imposteur mbala moko.",
+  "achievementDescription_generic_most_likely_played": "Sana Nani nde akoki mingi?",
+  "achievementDescription_generic_never_played": "Sana Nasalá naino te.",
+  "achievementDescription_generic_teams_played": "Sana Mimekano ya baéquipes.",
+  "achievementDescription_generic_terrible_played": "Sana Mikano ya mabe.",
+  "achievementDescription_generic_truth_dare_played": "Sana Solo to komekama.",
+  "achievementDescription_generic_versus_played": "Sana Versus mbala moko.",
+  "achievementDescription_halloween_jokers": "Fungola ba joker nyonso minei ya Halloween ya ba paquets mibale.",
+  "achievementDescription_horse_race_four_suits": "Longa na bilembo nyonso minei ya carte.",
+  "achievementDescription_horse_race_played": "Bandá mbangu ya bampunda.",
+  "achievementDescription_impostor_100": "Mona maloba 100 ekeseni ya basivile na Imposteur.",
+  "achievementDescription_impostor_all": "Mona maloba nyonso ya basivile na Imposteur.",
+  "achievementDescription_impostor_role_master": "Longa na Imposteur lokola sivile, imposteur mpe infiltré na mosani se moko.",
+  "achievementDescription_minigame_explorer": "Sana mwa masano nyonso ya galerie.",
+  "achievementDescription_most_likely_legend": "Mona mituna nyonso ya Nani nde akoki mingi?",
+  "achievementDescription_never_100": "Mona maloba 100 ya Nasalá naino te.",
+  "achievementDescription_never_300": "Mona maloba 300 ya Nasalá naino te.",
+  "achievementDescription_never_500": "Mona maloba 500 ya Nasalá naino te.",
+  "achievementDescription_never_all": "Mona maloba nyonso ya Nasalá naino te.",
+  "achievementDescription_roulette_master_of_gambling": "Longa pari ya zéro na roulette.",
+  "achievementDescription_roulette_place_your_bets": "Sana roulette mbala moko.",
+  "achievementDescription_team_challenge_champion": "Mona mimekano nyonso ya baéquipes.",
+  "achievementDescription_terrible_decisions_expert": "Mona mikano nyonso ya mabe.",
+  "achievementDescription_truth_seeker": "Mona mituna nyonso ya solo.",
+  "achievementDescription_wombo_combo_champion": "Silisa lisano ya Wombo Combo.",
+  "achievementDescription_wombo_combo_geek": "Mona mituna nyonso ya geek.",
+  "achievementEasterEgg": "Likɛi ya Pâques ebombami",
+  "achievementsCount": "{completed} kati na {total} efungwami",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "achievementsLoadError": "Tokoki kofungola progrès te.",
+  "achievementsLocked": "Ekangami",
+  "achievementsPlayUnavailable": "Google Play Games ezali te. Okoki komona ba succès na yo awa.",
+  "achievementsRefreshProgress": "Bongisa progrès lisusu",
+  "achievementsTitle": "Ba succès",
+  "achievementsUnlocked": "Efungwami",
+  "achievementTitle_christmas_list_switch": "Noele: Mwana malamu to mabe?",
+  "achievementTitle_countdown_100": "3, 2, 1...!: Mobandi",
+  "achievementTitle_countdown_300": "3, 2, 1...!: Expert",
+  "achievementTitle_countdown_all": "3, 2, 1...!: Légende",
+  "achievementTitle_daredevil_100": "Solo to komekama: Moto ya mpiko",
+  "achievementTitle_daredevil_all": "Solo to komekama: Moto ya mpiko II",
+  "achievementTitle_easter_eggs": "Pâques: Moluki ya makei",
+  "achievementTitle_filthy_rich": "Mozwi ya solo",
+  "achievementTitle_generic_321_played": "3, 2, 1...!: Botangi na nsima ebandi",
+  "achievementTitle_generic_all_played": "Moluki ya masano ya fɛti",
+  "achievementTitle_generic_impostor_played": "Imposteur: Na ntembe",
+  "achievementTitle_generic_most_likely_played": "Nani nde akoki mingi?: Poni ya liboso",
+  "achievementTitle_generic_never_played": "Nasalá naino te: Ngala ya liboso",
+  "achievementTitle_generic_teams_played": "Mimekano ya baéquipes: Mosani ya équipe",
+  "achievementTitle_generic_terrible_played": "Mikano ya mabe: Poni ya mpasi",
+  "achievementTitle_generic_truth_dare_played": "Solo to komekama: Ngala na yo",
+  "achievementTitle_generic_versus_played": "Versus: Duel ya liboso",
+  "achievementTitle_halloween_jokers": "Ba joker minei ya Apocalypse",
+  "achievementTitle_horse_race_four_suits": "Mbangu ya bampunda: Bilembo minei",
+  "achievementTitle_horse_race_played": "Mbangu ya bampunda: Esika ya kobanda",
+  "achievementTitle_impostor_100": "Imposteur: Mokonzi ya bokosi",
+  "achievementTitle_impostor_all": "Imposteur: Légende",
+  "achievementTitle_impostor_role_master": "Mokonzi ya rôles nyonso",
+  "achievementTitle_minigame_explorer": "Moluki ya mwa masano",
+  "achievementTitle_most_likely_legend": "Légende ya Nani nde akoki mingi?",
+  "achievementTitle_never_100": "Nasalá naino te: Mobandi",
+  "achievementTitle_never_300": "Nasalá naino te: Mosani ya momesano",
+  "achievementTitle_never_500": "Nasalá naino te: Expert",
+  "achievementTitle_never_all": "Nasalá naino te: Légende",
+  "achievementTitle_roulette_master_of_gambling": "Roulette: Mokonzi ya pari",
+  "achievementTitle_roulette_place_your_bets": "Roulette: Bótya ba pari",
+  "achievementTitle_team_challenge_champion": "Champion ya mimekano ya baéquipes",
+  "achievementTitle_terrible_decisions_expert": "Expert ya mikano ya mabe",
+  "achievementTitle_truth_seeker": "Solo to komekama: Moluki ya solo",
+  "achievementTitle_wombo_combo_champion": "Champion ya Wombo Combo",
+  "achievementTitle_wombo_combo_geek": "Geek ya Wombo Combo",
+  "add": "Bakisa",
+  "addNamesHint": "Bakisa bankombo",
+  "addNamesUnlockModes": "Bakisa basani mpo na kofungola masano, mimekano mpe mituna mosusu",
+  "adultWarning": "Application oyo ezali na makambo ya mikóló mpe etángi masanga. Ezali kaka mpo na mikóló",
+  "appearanceApply": "Salela",
+  "appearanceBlue": "Bleu",
+  "appearanceButton": "Bouton {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "appearanceDarkMode": "Interface ya molili",
+  "appearanceEventInterface": "Interface ya fɛti",
+  "appearanceGreen": "Vert",
+  "appearanceInvalidColor": "Pembe mpe moindo endimami te.",
+  "appearanceLightColor": "Langi ya interface ya pole",
+  "appearanceNormalOnly": "Esalemi mpo na interface ya kawaida; ba événements ebateli balangi na yango.",
+  "appearanceRed": "Motane",
+  "appearanceTitle": "Emonaneli",
+  "appStartupFailed": "Wombo Combo ekokaki kobanda te.\n{error}",
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "back": "Zongá",
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "betOnWinningHorse": "Tyá pari na mpunda oyo okanisi ekolonga",
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "blueTeam": "Équipe bleu",
+  "bugReportAdditionalInfoHint": "Nini esalemaki? Ozelaki nini?",
+  "bugReportAdditionalInfoLabel": "Makambo ya kobakisa",
+  "bugReportCategoryFunctionality": "Bosaleli",
+  "bugReportCategoryOther": "Mosusu",
+  "bugReportCategoryTranslation": "Bobongoli monoko",
+  "bugReportDiagnosticsNote": "Makambo ya technique ya écran oyo ekobetama automatiquement. Bankombo ya basani ezali na kati te.",
+  "bugReportSend": "Tinda rapport",
+  "bugReportSendFailed": "Rapport ekokaki kotindama te",
+  "bugReportSendFailedCopied": "Tokokaki kotinda te. Rapport ekopami na presse-papiers.",
+  "bugReportSending": "Tozali kotinda…",
+  "bugReportSent": "Rapport etindami malamu",
+  "bugReportTitle": "Yebisa biso libunga",
+  "bugReportTypeLabel": "Ndenge ya libunga",
+  "cellChallengeTitle": "Momekano",
+  "cellGeekQuestionTitle": "Motuna ya geek",
+  "cellLabel": "Case:",
+  "cellNumber": "Case {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "Bambongwana ebombamaka automatiquement",
+  "choose": "Poná:",
+  "christmasGoodTeam": "Bana malamu",
+  "christmasNaughtyTeam": "Bana mabe",
+  "congratulations": "Félicitations!",
+  "continueButton": "Kobá",
+  "currentPlayers": "Basani ya sikoyo ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dareUpper": "MOMEKANO",
+  "deck": "Paquet ya cartes",
+  "deckCards": "{count, plural, =0{0 carte} =1{Carte 1} other{Bacarte {count}}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "discards": "Bacarte ebwakami",
+  "drawCard": "Benda carte",
+  "duplicateName": "Nkombo oyo ezali deja",
+  "empty": "Pamba",
+  "enterName": "Kɔtisá nkombo",
+  "everyoneWins": "Bato nyonso balongi!",
+  "firstPlayer": "Mosani ya liboso",
+  "fortuneWheel": "Roue ya chance",
+  "game321Drink": "3, 2, 1...!",
+  "gameBoardNotConfigured": "Libunga: Plateau ebongisami te",
+  "gameDrinkRoulette": "Roulette",
+  "gameHorseRace": "Mbangu ya bampunda",
+  "gameImpostor": "Imposteur",
+  "gameMostLikely": "Nani nde akoki mingi?",
+  "gameTerribleDecisions": "Mikano ya mabe",
+  "gameTruthDare": "Solo to komekama",
+  "gameWomboCombo": "Wombo Combo",
+  "gameYoNunca": "Nasalá naino te",
+  "homeWidgetFirstLaunch": "Fungolá application mbala moko mpo na ko activer widget",
+  "horseRaceProgressA11y": "{suit}: etape {position} kati na {total}",
+  "@horseRaceProgressA11y": {
+    "placeholders": {
+      "suit": {
+        "type": "String"
+      },
+      "position": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextAllImpostorsFound": "Ba imposteur nyonso bazwami!",
+  "impostorTextAtLeastThree": "Esengeli ata basani 3.",
+  "impostorTextBeginDiscussion": "Bandá lisolo",
+  "impostorTextChooseElimination": "Poná nani akolongwa. Okoki kopona yo moko te.",
+  "impostorTextConfirmVote": "Ndima vote",
+  "impostorTextDescribeWords": "Limbolá maloba kozanga koloba yango polele. Bózwa nani azali kokosa.",
+  "impostorTextEliminatedPlayer": "Mosani alongwe",
+  "impostorTextEveryonesRoles": "Rôles ya basani nyonso",
+  "impostorTextFinishRevealRoles": "Silisa mpe lakisa rôles",
+  "impostorTextFirstToSpeak": "Oloba liboso",
+  "impostorTextGameOver": "Lisano esili",
+  "impostorTextHideCard": "Bomba carte",
+  "impostorTextImpostor": "Imposteur",
+  "impostorTextImpostorCard": "Ozali imposteur. Kotika bango báyeba te!",
+  "@impostorTextImpostorCard": {
+    "description": "Social deduction / bluffing game: the impostor must avoid being recognized by other players. 'Blend in' means act inconspicuously, not physically mix substances."
+  },
+  "impostorTextImpostorCounter": "Ba imposteur (bazangi liloba)",
+  "impostorTextImpostorsWin": "Ba imposteur bazali ndenge moko to koleka basani mosusu oyo batikali.",
+  "impostorTextKeyWords": "Maloba ya ntina",
+  "impostorTextKeyWordsInfo": "Liloba moko ya ntina mpo na basivile mibale ya momesano (kino misato). Bakaboli maloba: mosani moko na moko azwi kaka carte moko.",
+  "impostorTextManualVotingInfo": "Bózwa mokano ndenge nini bokopona bino moko. Application ekotánga vote wana te.",
+  "impostorTextMultipleRounds": "Bangala mingi ya vote",
+  "impostorTextMultipleRoundsInfo": "Bózongela kino bozwa ba imposteur nyonso to motángo na bango ekokani na basani mosusu oyo batikali.",
+  "impostorTextNewGame": "Lisano ya sika",
+  "impostorTextNextPlayer": "Mosani oyo alandi",
+  "impostorTextNextRound": "Ngala oyo elandi",
+  "impostorTextPassTo": "Pesá na",
+  "impostorTextPassVoter": "Pesá téléphone na moto oyo akovoter. Moto mosusu amona maponami na ye te.",
+  "impostorTextPlayerCount": "Basani {count}",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRegular": "Ya momesano",
+  "impostorTextRevealCard": "Lakisa carte",
+  "impostorTextRoleLimits": "Ba imposteur: moke mpenza koleka ndambo. Ba imposteur mpe infiltré elongo: koleka ndambo ya basani te.",
+  "impostorTextRoleValue": "Rôle: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextRoundNumber": "Ngala {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextSecretCard": "Carte na yo ya sekele",
+  "impostorTextSecretVoting": "Vote ya sekele",
+  "impostorTextSecretVotingInfo": "Mosani moko na moko avotaka na sekele.",
+  "impostorTextSeeFinalResult": "Moná résultat ya suka",
+  "impostorTextSetUpGame": "Bongisá lisano",
+  "impostorTextShowCandidates": "Lakisa ba candidats",
+  "impostorTextStartError": "Lisano ekokaki kobanda te. Talá paramètres.",
+  "impostorTextStartGame": "Bandá lisano",
+  "impostorTextStartSecretVoting": "Bandá vote ya sekele",
+  "impostorTextTimeToGiveClues": "Ekomi ngala ya kopesa bilembo!",
+  "impostorTextUndercover": "Infiltré",
+  "impostorTextUndercoverCounter": "Ba infiltré (liloba ekokani)",
+  "impostorTextUndercoverInfo": "Infiltré amonaka liloba mosusu mpe ayebi rôle na ye te.",
+  "impostorTextVoteAgain": "Voté lisusu",
+  "impostorTextVotesCount": "{count} vote",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingComplete": "Vote esili.",
+  "impostorTextVotingResults": "Résultats ya vote",
+  "impostorTextVotingTie": "Egalité: moto alongwe te.",
+  "lastPlayer": "Mosani ya suka",
+  "managePlayers": "Bongisá basani",
+  "managePlayersButton": "Bongisá basani",
+  "manageTeam": "Bongisá équipe",
+  "mostLikelyUpper": "NANI NDE AKOKI MINGI?",
+  "myBets": "Ba pari na ngai:",
+  "nameTooLong": "Nkombo ekoki kozala na bilembo koleka 15 te",
+  "next": "Landá",
+  "nextChallenge": "Momekano oyo elandi",
+  "nextPlayer": "Mosani oyo alandi",
+  "noBetsYet": "Naino pari ezali te",
+  "noChanges": "BAMBONGWANA EZALI TE",
+  "placeYourBets": "Bótya ba pari!",
+  "playAgain": "Sana lisusu",
+  "playerNameHint": "Nkombo ya mosani",
+  "playersLabel": "Basani:",
+  "playersReady": "{count, plural, =1{Mosani 1 abongami} other{Basani {count} babongami}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playerWon": "{player} alongi lisano",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "preferenceTitle": "Olingi nini koleka?",
+  "previous": "Ya liboso",
+  "privacyOptionsTooltip": "Maponami ya bomoi ya sekele",
+  "raceAboutToStart": "Mbangu ekobanda sikoyo!",
+  "redTeam": "Équipe motane",
+  "rewardShop_balance": "Solde",
+  "rewardShop_billiards": "Boule ya billard",
+  "rewardShop_bowling": "Quille ya bowling",
+  "rewardShop_bunny": "Lapin ya Pâques",
+  "rewardShop_buy": "Somba",
+  "rewardShop_can": "Canette ya soda",
+  "rewardShop_controller": "Manette ya lisano",
+  "rewardShop_dart": "Fléchette",
+  "rewardShop_disco": "Boule ya disco",
+  "rewardShop_fortuneWheel": "Roue ya chance",
+  "rewardShop_gift": "Père Noël",
+  "rewardShop_glass": "Verre ya pamba",
+  "rewardShop_heel": "Sapato ya talon molai",
+  "rewardShop_horse": "Mpunda",
+  "rewardShop_ice": "Eteni ya glace",
+  "rewardShop_images": "Bilembo ya basani",
+  "rewardShop_impostor": "Imposteur",
+  "rewardShop_joker": "Joker",
+  "rewardShop_linkedPlayers": "Kangisa basani elongo",
+  "rewardShop_manualIcons": "Poná bilembo ya basani",
+  "rewardShop_nextRefresh": "Ekobongisama na {time}",
+  "rewardShop_phone": "Téléphone",
+  "rewardShop_pumpkin": "Mbika",
+  "rewardShop_soda": "Molangi ya soda",
+  "rewardShop_title": "Magasin ya mbano",
+  "rouletteBlack": "Moindo",
+  "rouletteBlackUpper": "MOINDO",
+  "rouletteColorResult": "Langi: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "rouletteColumnOne": "Colonne 1",
+  "rouletteColumnThree": "Colonne 3",
+  "rouletteColumnTwo": "Colonne 2",
+  "rouletteEven": "Pair",
+  "rouletteEvenUpper": "PAIR",
+  "rouletteFirstDozen": "Douzaine ya liboso",
+  "rouletteGreen": "Vert",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteOdd": "Impair",
+  "rouletteOddUpper": "IMPAIR",
+  "roulettePayoutTwoToOne": "2 na 1",
+  "rouletteRed": "Motane",
+  "rouletteRedUpper": "MOTANE",
+  "rouletteResult": "Résultat ya roulette",
+  "rouletteSecondDozen": "Douzaine ya mibale",
+  "rouletteThirdDozen": "Douzaine ya misato",
+  "secondsRemaining": "basegonde etikali",
+  "skipTimer": "Leká chronomètre",
+  "spinRoulette": "Balusá roulette",
+  "startRace": "Bandá mbangu",
+  "startTimer": "Bandá chronomètre",
+  "suitBastos": "Banzete",
+  "suitCopas": "Bakɔpɔ",
+  "suitEspadas": "Mipanga",
+  "suitOros": "Bambongo ya bibende",
+  "supportLicenses": "Na ntina ya Wombo Combo",
+  "supportOnlineProjects": "Okoki kosalisa ngai mpo na kobatela ba projets na ngai na internet!",
+  "supportOpenLinkFailed": "Tokoki kofungola lien te.",
+  "supportOtherProjects": "Ba projets mosusu",
+  "supportProjectTooltip": "Salisá projet",
+  "tapAnywhereToContinue": "Finá esika nyonso mpo na kokoba",
+  "tapDiceToRoll": "Finá dé\nmpo na kobwaka yango",
+  "tapToSkip": "Finá mpo na koleka",
+  "teams": "Baéquipes",
+  "thanksForPlaying": "Matɔndi ndenge osani Wombo Combo!",
+  "timeUp": "Tango esili!",
+  "truthTitle": "Solo",
+  "truthUpper": "SOLO",
+  "turnOf": "Ngala ya:",
+  "versusTextArmWrestle": "Bras de fer",
+  "versusTextArmWrestleInfo": "Bótya makugunza na mesa ya makasi, bókangana maboko mpe bómeka kokitisa loboko ya mosani mosusu. Bótika mbala moko soki ezali kosala mpasi.",
+  "versusTextBetPrompt": "Nani okanisi akolonga? Bótya ba pari!",
+  "versusTextBlackjack": "Blackjack",
+  "versusTextBlackjackHit": "Benda carte",
+  "versusTextBlackjackInfo": "Mosani moko na moko azwi bacarte mibale. Benda mosusu to tiká. Moto azali na motángo monene koleka kozanga koleka 21 alongi.",
+  "minigamesTitle": "Mwa masano",
+  "versusTextConnectFour": "Minei na molɔngɔ",
+  "versusTextConnectFourInfo": "Tiká pion na colonne moko. Tyá minei na molɔngɔ na ngámbo, na nse to na diagonale mpo na kolonga.",
+  "versusTextSlidingTicTacToe": "Morpion oyo ezali kogumbana",
+  "versusTextSlidingTicTacToeInfo": "Bótya pions misato moto na moto, mpe bóbenda yango mbala mitano moto na moto. Benda pion na yo moko na case ya pamba. Misato na molɔngɔ elongi. Soki te, lisano ekokani nsima ya bangala mwambe moto na moto.",
+  "versusTextSelectPiece": "Poná pion moko",
+  "versusTextSelectDestination": "Poná case ya pamba",
+  "versusTextBrisca": "Brisca",
+  "versusTextBriscaInfo": "Bacarte misato moto na moto, plis misato. Atout ya likolo elongi, soki te carte ya likolo ya langi ebimaki liboso. Molongi abandi pli elandi.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Moto azwi plis mingi alongi.",
+  "versusTextBriscaTrump": "Atout",
+  "versusTextBriscaShowHand": "Lakisa bacarte na ngai",
+  "versusTextBriscaNextTrick": "Pli oyo elandi",
+  "versusTextSecretSum": "Motángo ya sekele",
+  "versusTextSecretSumInfo": "Mosani moko na moko aponaka motángo 1 kino 3 na sekele mpe ameka koyeba motángo ya mibale elongo, 2 kino 6. Moto azali pene koleka alongi. Soki bazali pene ndenge moko, égalité.",
+  "versusTextSecretNumber": "Motángo ya sekele",
+  "versusTextTotalGuess": "Meká koyeba motángo nyonso",
+  "versusTextConfirmChoice": "Ndima",
+  "versusTextBlackjackStand": "Tiká",
+  "versusTextBoardMatch": "---- mpe ---- bakobunda na ****",
+  "versusTextCard": "Carte",
+  "versusTextCardMatch": "Bacarte ekokani",
+  "versusTextCardMatchCorrect": "Malamu! +1",
+  "versusTextCardMatchFalse": "Mabe! -1",
+  "versusTextCardMatchInfo": "Bótalá bacarte mibale basegonde 20. Soki valeur na yango ekokani, finá bouton na yo liboso ya mosani mosusu. Kofina ya malamu ya liboso epesi 1 pwɛ; kofina soki valeur ekeseni ebungisi 1 pwɛ. Oyo azwi bapwɛ mingi alongi.",
+  "versusTextCardMatchRound": "Paire",
+  "versusTextCardMatchTap": "EKOKANI!",
+  "versusTextCardRank": "Valeur",
+  "versusTextCell": "Case",
+  "versusTextClockPass": "Pesá téléphone na",
+  "versusTextClockRunning": "Tango ebombami. Tika chronomètre pene koleka ya basegonde mitano.",
+  "versusTextClockStart": "Bandá chronomètre",
+  "versusTextClockStop": "TIKÁ!",
+  "versusTextClockTarget": "Mokano: 5.000 s",
+  "versusTextClover": "trèfle",
+  "versusTextCoin": "mbongo ya ebende",
+  "versusTextCrown": "motole",
+  "versusTextDanceDuel": "Duel ya kobina",
+  "versusTextDanceDuelInfo": "Bino mibale bóbina basegonde 20 na loyembo to rythme oyo groupe eponi. Bato mosusu baponi molongi.",
+  "versusTextDiamond": "diamant",
+  "versusTextDiceDuel": "Duel ya dé",
+  "versusTextDiceDuelInfo": "Mosani moko na moko abwaka dé moko. Motángo monene elongi; soki ekokani, égalité.",
+  "versusTextDiceRoll": "Bwaká dé",
+  "versusTextDraw": "Egalité!",
+  "versusTextEmptyCell": "pamba",
+  "versusTextFaceDown": "elongámá nse",
+  "versusTextFashionShow": "Duel ya défilé",
+  "versusTextFashionShowInfo": "Bólekisá défilé ya mode ya sika na ngala na ngala. Moto na moto azali na basegonde 20. Groupe eponi oyo eleki.",
+  "versusTextFlexibilityDuel": "Duel ya souplesse",
+  "versusTextFlexibilityDuelInfo": "Bótɛlɛma na mabɔlɔngɔ semba mpe bómeka kosimba misapi ya makolo. Moto akiti mosika koleka kozanga kogumba mabɔlɔngɔ alongi. Bómipimela te.",
+  "versusTextFloorRaceDuel": "Mbangu na mabele",
+  "versusTextFloorRaceDuelInfo": "Bólala na mabele ya pamba mpe ya libateli na makolo elongo mpe maboko pembeni ya nzoto. Bówelana kino ligne ya suka oyo boponi pene kozanga kotɛlɛma. Bótika soki ezali kosala mpasi.",
+  "versusTextHeart": "motema",
+  "versusTextHigher": "Likolo",
+  "versusTextHigherContinue": "Carte oyo elandi",
+  "versusTextHigherCorrect": "Malamu!",
+  "versusTextHigherLower": "Likolo to nse",
+  "versusTextHigherLowerInfo": "Bópesana téléphone na ngala. Mosani moko na moko amekaka koyeba soki carte oyo elandi ekozala likolo to nse mbala mitano. As ezali likolo koleka; moto azwi biyano mingi ya solo alongi.",
+  "versusTextHigherPass": "Pesá téléphone na",
+  "versusTextHigherProgress": "Pronostic",
+  "versusTextHigherReady": "Lakisa carte na ngai",
+  "versusTextHigherWrong": "Ezali yango te!",
+  "versusTextHighFive": "Duel ya réflexe",
+  "versusTextHighFiveInfo": "Bósembola maboko. Mosani moko na moko azali na komeka misato mpo na kosimba loboko ya mosusu liboso alongola yango. Bóbongolana rôles nsima ya komeka nyonso.",
+  "versusTextJokeDuel": "Duel ya masɛki ya mabe",
+  "versusTextJokeDuelInfo": "Bóloba masɛki ya bozoba na ngala na ngala kozanga kosɛka. Moto asɛki liboso abungi. Soki moto moko asɛki te, groupe eponi masɛki eleki.",
+  "versusTextLightFalseStart": "Mobandi ya lokuta",
+  "versusTextLightFinished": "Esili",
+  "versusTextLightNoReaction": "Réaction ezali te",
+  "versusTextLightNow": "KENDE!",
+  "versusTextLightPress": "FINÁ!",
+  "versusTextLightWait": "ZELÁ",
+  "versusTextLower": "Nse",
+  "versusTextMatched": "ekokani",
+  "versusTextMemory": "Memory",
+  "versusTextMemoryInfo": "Zwa ba paires oyo ekokani. Soki ozwi paire, osani lisusu.",
+  "versusTextObjectFlirtDuel": "Duel ya kosepelisa biloko",
+  "versusTextObjectFlirtDuelInfo": "Mosani moko na moko apesa eloko ezangi bomoi compliment ya masɛki mpe ya sika, lokola mwinda to coussin. Groupe eponi moto asepelisi mingi.",
+  "versusTextOddsEvens": "Pair to impair",
+  "versusTextOddsEvensInfo": "Bópona pair to impair, nsima moko na moko alakisa misapi 0 kino 5 na ntango moko. Bótánga yango nyonso mpo na koyeba molongi.",
+  "versusTextParanormalStoryDuel": "Masolo ya makambo ya molimo",
+  "versusTextParanormalStoryDuelInfo": "Mosani moko na moko alobela lisolo na ye ya makambo ya molimo to ya kokamwa koleka. Groupe eponi lisolo eleki.",
+  "versusTextPerfectTimer": "Chronomètre ya kokoka",
+  "versusTextPerfectTimerInfo": "Mosani moko na moko asengeli kotika chronomètre oyo ebombami na sekele pene koleka basegonde 5.000. Bópesana téléphone na ngala. Moto azali pene koleka alongi.",
+  "versusTextPoker": "Poker ya bacarte 5",
+  "versusTextPokerDraw": "Ndima bacarte",
+  "versusTextPokerIntro": "Mosani moko na moko azwi bacarte mitano mpe akoki kobongola kino misato. Loboko oyo eleki malamu elongi. Bópesana téléphone na ngala.",
+  "versusTextPokerPass": "Pesá téléphone na mosani oyo nkombo na ye elobami. Kaka ye akoki komona bacarte na ye.",
+  "versusTextPokerReveal": "Lakisa bacarte na ngai",
+  "versusTextPokerSelection": "Poná bacarte kino misato mpo na kobongola, to batela nyonso mitano.",
+  "versusTextPong": "Retro Pong",
+  "versusTextPongField": "Pong na écran ya kotelema. Benda raquette ya likolo to ya nse na ngámbo.",
+  "versusTextPongInfo": "Mosani moko na moko atambwisa raquette na nsuka na ye ya téléphone. Moto akomi na bapwɛ 3 liboso alongi.",
+  "versusTextPrecision": "Précision",
+  "versusTextPrecisionAttempt": "Komeka",
+  "versusTextPrecisionInfo": "Basani mibale batika elembo na bango oyo ezali kotambola pene koleka na katikati. Moto na moto azali na komeka misato mpe basegonde 15 nyonso. Komeka moko epesi kino bapwɛ 100; motángo monene elongi.",
+  "versusTextPrecisionLast": "Komeka ya suka",
+  "versusTextPrecisionPoints": "bapwɛ",
+  "versusTextPrecisionStop": "TIKÁ!",
+  "versusTextPrecisionTarget": "Tiká elembo oyo ezali kotambola na katikati",
+  "versusTextPushUpDuel": "Duel ya ba pompes",
+  "versusTextPushUpDuelInfo": "Bino mibale bósala ba pompes mingi na ndenge ya malamu na basegonde 20. Bótánga kaka oyo bosilisi malamu; motángo monene elongi. Bótika soki boyoki mpasi.",
+  "versusTextRockPaper": "Libanga, papye, sizɔ",
+  "versusTextRockPaperInfo": "Na misato, bómonisa libanga, papye to sizɔ. Moto alongi bangala mibale kati na misato alongi.",
+  "versusTextSpade": "pique",
+  "versusTextSquatDuel": "Duel ya ba squats",
+  "versusTextSquatDuelInfo": "Bino mibale bósala ba squats mingi na ndenge ya malamu na basegonde 20. Bótánga kaka oyo bosilisi malamu; motángo monene elongi. Bótika soki boyoki mpasi.",
+  "versusTextStaring": "Duel ya kotala miso",
+  "versusTextStaringInfo": "Bótalana na miso. Moto akangi miso liboso to asɛki abungi.",
+  "versusTextStart": "Bandá",
+  "versusTextTap": "FINÁ!",
+  "versusTextTapRace": "Duel ya vitesse ya kofina",
+  "versusTextTapRaceInfo": "Basani mibale bafina bouton na bango mbangu koleka na basegonde 10. Moto azwi bapwɛ mingi alongi.",
+  "versusTextThumbWar": "Duel ya misapi minene",
+  "versusTextThumbWarInfo": "Bókangisa maboko mpe bómeka kokanga mosapi monene ya mosani mosusu basegonde misato.",
+  "versusTextTicTacToe": "Morpion",
+  "versusTextTicTacToeInfo": "Bósana na ngala. Tyá misato na molɔngɔ mpo na kolonga.",
+  "versusTextTrafficLight": "Feu ya circulation",
+  "versusTextTrafficLightInfo": "Zelá feu vert, nsima finá bouton na yo moko. Kofina ntango ezali motane ezali faux départ mpe obungi. Réaction ya mbangu koleka elongi.",
+  "versusTextTurn": "Ngala:",
+  "versusTextTwerkDuel": "Duel ya twerk",
+  "versusTextTwerkDuelInfo": "Basani mibale babina twerk ya mokuse. Groupe eponi oyo ya sika koleka; kosangana ezali na bolingo ya moto.",
+  "versusTextVersus": "Versus",
+  "versusTextVs": "VS",
+  "versusTextWanted": "Wanted",
+  "versusTextWantedFind": "Luká",
+  "versusTextWantedInfo": "Luká bilembo 3 oyo ekokani kati na bilili 35 oyo ezali kotambola na etando na yo. Moto azwi nyonso 3 liboso alongi. Nsima ya basegonde 20, motángo monene elongi; motángo ekokani, égalité.",
+  "versusTextWins": "alongi!",
+  "volumeTooltip": "Volume",
+  "wait": "Zelá...",
+  "webLoadGamesFailed": "Tokokaki kofungola masano te. Talá connexion na yo.",
+  "whatDoYouPreferUpper": "OLINGI NINI KOLEKA?",
+  "yoNuncaUpper": "NASALÁ NAINO TE",
+  "rewardShop_reorderPlayers": "Bongisá molɔngɔ ya basani",
+  "rewardShop_statistics": "Statistiques ya lisano",
+  "rewardShop_bottleGame": "Balusá molangi",
+  "rewardShop_playTime": "Tango ya lisano",
+  "rewardShop_features": "Bosaleli",
+  "gameStats_progress": "Progrès ya lisano",
+  "gameStats_activity": "Nasanaki boni?",
+  "gameStats_time": "Tango",
+  "gameStats_totalTime": "Tango nyonso",
+  "gameStats_prompts": "Mituna mpe mimekano",
+  "gameStats_gamesAndSpins": "Masano mpe ba tours",
+  "gameStats_boardSpaces": "Bacase ya plateau",
+  "gameStats_group": "Groupe na ngai",
+  "gameStats_groupSize": "Motángo ya groupe",
+  "gameStats_groupPlayers": "Osanaka na banani?",
+  "gameStats_averagePlayers": "Moyenne ya basani",
+  "gameStats_noData": "Bamakambo ezali naino te",
+  "gameStats_versusDraws": "Ba égalité ya Versus",
+  "gameStats_versusMatches": "Masano na ndenge ya Versus",
+  "gameStats_trackingNotice": "Bacomptage ya sika ebombamaka kobanda na mise à jour oyo.",
+  "gameStats_spins": "Ba tours",
+  "rouletteModeForFun": "Mpo na esengo"
+}

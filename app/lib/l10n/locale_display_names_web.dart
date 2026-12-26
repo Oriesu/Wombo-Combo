@@ -57,10 +57,10 @@ DisplayNames displayNamesFor({
   final script = scriptCode == null || scriptCode.isEmpty ? '' : _selfName(languageTag, scriptCode, 'script');
 
   const rtlLanguages = <String>{
-    'ar', 'ckb', 'dv', 'fa', 'he', 'iw', 'ks', 'nqo', 'ps', 'sd',
-    'syr', 'ug', 'ur', 'yi'
+    'ar', 'bal', 'ckb', 'dv', 'fa', 'he', 'iw', 'ks', 'nqo', 'ps', 'sd',
+    'skr', 'syr', 'ug', 'ur', 'yi'
   };
-  const rtlScripts = <String>{'Arab', 'Hebr', 'Nkoo', 'Syrc', 'Thaa'};
+  const rtlScripts = <String>{'Adlm', 'Arab', 'Hebr', 'Nkoo', 'Syrc', 'Thaa'};
   const ltrScripts = <String>{'Latn', 'Cyrl'};
   final isRtl = scriptCode != null && rtlScripts.contains(scriptCode) ? true
       : scriptCode != null && ltrScripts.contains(scriptCode) ? false : rtlLanguages.contains(languageCode.toLowerCase());

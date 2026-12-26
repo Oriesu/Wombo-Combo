@@ -1,0 +1,73 @@
+{
+  "@@locale": "bm",
+  "achievementDescription_wombo_combo_bottoms_up": "Minni défiw bɛɛ sɔrɔ.",
+  "achievementDescription_wombo_combo_rulebook": "Sariya bɛɛ sɔrɔ.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: min!",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo ka sariya",
+  "boardModeNormal": "Gansan",
+  "boardModeWithAlcohol": "Ni dɔlɔ ye",
+  "cellRuleTitle": "Sariya",
+  "cheers": "I ni ce 🍻",
+  "communistRoundContent": "COMMUNISTE TOUR ☭, ni tulonkɛla dɔ ka kan ka min, bɛɛ bɛ min",
+  "communistRoundTitle": "COMMUNISTE TOUR!",
+  "drinkActionTitle": "Min ka ban!",
+  "drinkForEachMissing": "Min i ma jaabi min di o min kelen o kelen kama",
+  "drinkingRules": "Minni sariya",
+  "drinksHidalgos": "{count, plural, =1{Verre 1 min} other{Verre {count} min}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{Minni surun 1 min} other{Minni surun {count} min}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Min!",
+  "everyoneDrinks": "Bɛɛ bɛ min!",
+  "everyoneFinishesDrink": "Bɛɛ ka u ka minni ban!",
+  "frikiQuestionPenalty": "Min ma se ka jaabi di walima min ye jaabi kɔrɔ fɔ kokura, o ka a ka minni ban",
+  "hidalgoCount": "{count, plural, =1{Verre 1} other{Verre {count}}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "Kulu min ma se bɛ min",
+  "preferenceExplanation": "Bɛɛ bɛ jaabi di, mɔgɔ dɔɔnin ka kulu bɛ min",
+  "selectedPlayerDrinks": "Tulonkɛla sugandilen bɛ min",
+  "sipCount": "{count, plural, =1{Minni surun 1} other{Minni surun {count}}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "Min ye o kɛ walima ni o kɛra min na, o bɛ min! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{Verre 1 sɔrɔra ka di mɔgɔ wɛrɛw ma} other{Verre {count} sɔrɔra ka di mɔgɔ wɛrɛw ma}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{Minni surun 1 sɔrɔra ka di mɔgɔ wɛrɛw ma} other{Minni surun {count} sɔrɔra ka di mɔgɔ wɛrɛw ma}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rouletteModeShots": "Shot"
+}

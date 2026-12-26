@@ -1,0 +1,73 @@
+{
+  "@@locale": "ee",
+  "achievementDescription_wombo_combo_bottoms_up": "Ke ɖe ahanono ƒe nyawo katã dzi.",
+  "achievementDescription_wombo_combo_rulebook": "Ke ɖe sewo katã dzi.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: No aha la wu enu",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo ƒe sewo",
+  "boardModeNormal": "Gbadza",
+  "boardModeWithAlcohol": "Kple ahano",
+  "cellRuleTitle": "Se",
+  "cheers": "Míanoe ɖe agbe ŋu 🍻",
+  "communistRoundContent": "ƔEYIƔI SI ME AMEWO KATÃ SƆ ☭, ne ele be fefewɔla ɖeka nano aha la, ame sia ame ano aha",
+  "communistRoundTitle": "ƔEYIƔI SI ME AMEWO KATÃ SƆ!",
+  "drinkActionTitle": "No aha!",
+  "drinkForEachMissing": "No aha ɖe ɖesiaɖe si ŋu nèwɔ vodada le",
+  "drinkingRules": "Ahanono ƒe sewo",
+  "drinksHidalgos": "{count, plural, =1{NO KƆPI 1} other{NO KƆPI {count}}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{NO AHA ƲLI 1} other{NO AHA ƲLI {count}}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "No aha!",
+  "everyoneDrinks": "Ame sia ame ano aha!",
+  "everyoneFinishesDrink": "Ame sia ame ano eƒe aha wu enu!",
+  "frikiQuestionPenalty": "Ne ame aɖe mate ŋu agblɔ ɖekae o alo wògblɔ si woagblɔ xoxo la, ano eƒe aha wu enu",
+  "hidalgoCount": "{count, plural, =1{kɔpi 1} other{kɔpi {count}}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "Ƒuƒoƒo si medu dzi o la ano aha",
+  "preferenceExplanation": "Ame sia ame aɖo ŋu; amesiwo sɔ gbɔ sue ano aha",
+  "selectedPlayerDrinks": "Fefewɔla si wotia ano aha",
+  "sipCount": "{count, plural, =1{ahanono zi 1} other{ahanono zi {count}}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "Amesiwo wɔe kpɔ alo wowɔe na wo la nano aha! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{WÒƉU KƆPI 1 BE WÒAMA} other{WÒƉU KƆPI {count} BE WÒAMA}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{WÒƉU AHANONO ZI 1 BE WÒAMA} other{WÒƉU AHANONO ZI {count} BE WÒAMA}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rouletteModeShots": "Aha kpluviwo"
+}

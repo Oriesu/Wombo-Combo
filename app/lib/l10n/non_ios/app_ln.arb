@@ -1,0 +1,73 @@
+{
+  "@@locale": "ln",
+  "achievementDescription_wombo_combo_bottoms_up": "Mona mimekano nyonso ya komɛla.",
+  "achievementDescription_wombo_combo_rulebook": "Mona mibeko nyonso.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Bómɛla nyonso",
+  "achievementTitle_wombo_combo_rulebook": "Mokanda ya mibeko ya Wombo Combo",
+  "boardModeNormal": "Normal",
+  "boardModeWithAlcohol": "Na masanga",
+  "cellRuleTitle": "Mobeko",
+  "cheers": "Santé 🍻",
+  "communistRoundContent": "NGALA YA COMMUNISTE ☭, soki mosani moko asengeli komɛla, bato nyonso bamɛli",
+  "communistRoundTitle": "NGALA YA COMMUNISTE!",
+  "drinkActionTitle": "Mɛlá nyonso!",
+  "drinkForEachMissing": "Mɛlá mbala moko mpo na eyano moko na moko ozangi",
+  "drinkingRules": "Mibeko ya komɛla",
+  "drinksHidalgos": "{count, plural, =1{MƐLÁ VERRE 1} other{MƐLÁ BAVERRE {count}}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{MƐLÁ GORGÉE 1} other{MƐLÁ BA GORGÉE {count}}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Mɛlá!",
+  "everyoneDrinks": "Bato nyonso bamɛla!",
+  "everyoneFinishesDrink": "Bato nyonso básilisa baverre na bango!",
+  "frikiQuestionPenalty": "Moto nyonso oyo azangi eyano to azongeli eyano amɛla verre na ye nyonso",
+  "hidalgoCount": "{count, plural, =1{verre 1} other{baverre {count}}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "Équipe oyo ebungi emɛla",
+  "preferenceExplanation": "Bato nyonso bayanola, ba minoritaires bamɛla",
+  "selectedPlayerDrinks": "Mosani oyo baponaki amɛla",
+  "sipCount": "{count, plural, =1{gorgée 1} other{ba gorgée {count}}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "Bato oyo basala yango to oyo esalema na bango bamɛla! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{ALONGI VERRE 1 MPO NA KOKABOLA} other{ALONGI BAVERRE {count} MPO NA KOKABOLA}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{ALONGI GORGÉE 1 MPO NA KOKABOLA} other{ALONGI BA GORGÉE {count} MPO NA KOKABOLA}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rouletteModeShots": "Shots"
+}

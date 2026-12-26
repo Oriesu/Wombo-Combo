@@ -1,0 +1,589 @@
+{
+  "@@locale": "bm",
+  "achievementDescription_christmas_list_switch": "Ka Noɛli waati la, tulonkɛla dɔ bɔ Papa Noɛli ka denɲumanw walima denjuguw ka liste la ka don tɔ la.",
+  "achievementDescription_countdown_100": "Jati kɔfɛ ka ɲininkali 100 sɔrɔ.",
+  "achievementDescription_countdown_300": "Jati kɔfɛ ka ɲininkali 300 sɔrɔ.",
+  "achievementDescription_countdown_all": "Jati kɔfɛ ka ɲininkaliw bɛɛ sɔrɔ.",
+  "achievementDescription_daredevil_100": "Défi 100 sɔrɔ.",
+  "achievementDescription_daredevil_all": "Défiw bɛɛ sɔrɔ.",
+  "achievementDescription_easter_eggs": "Paki waati la, fan dogolen wolonwula bɛɛ sɔrɔ.",
+  "achievementDescription_filthy_rich": "Point 1 000 mara waati kelen na.",
+  "achievementDescription_generic_321_played": "«3, 2, 1...!» kɛ.",
+  "achievementDescription_generic_all_played": "Tulon sugu bɛɛ lajɛ.",
+  "achievementDescription_generic_impostor_played": "Nkalontigɛla tulon kɛ siɲɛ kelen.",
+  "achievementDescription_generic_most_likely_played": "«Jɔn de ka teli?» kɛ.",
+  "achievementDescription_generic_never_played": "«N ma o kɛ abada» kɛ.",
+  "achievementDescription_generic_teams_played": "Kuluw ka défiw kɛ.",
+  "achievementDescription_generic_terrible_played": "Sugandili jugu kɛ.",
+  "achievementDescription_generic_truth_dare_played": "Tiɲɛ walima défi kɛ.",
+  "achievementDescription_generic_versus_played": "Ɲɔgɔn kɛlɛ kɛ siɲɛ kelen.",
+  "achievementDescription_halloween_jokers": "Halloween joker naani bɛɛ dayɛlɛ carte joli fila la.",
+  "achievementDescription_horse_race_four_suits": "Se sɔrɔ carte sugu naani bɛɛ la.",
+  "achievementDescription_horse_race_played": "So boli daminɛ.",
+  "achievementDescription_impostor_100": "Nkalontigɛla tulon na, mɔgɔ gansanw ka kuma sugu 100 sɔrɔ.",
+  "achievementDescription_impostor_all": "Nkalontigɛla tulon na, mɔgɔ gansanw ka kumaw bɛɛ sɔrɔ.",
+  "achievementDescription_impostor_role_master": "Nkalontigɛla tulon na, se sɔrɔ tulonkɛla kelen na mɔgɔ gansan, nkalontigɛla ni mɔgɔ dogolen ka cogo la.",
+  "achievementDescription_minigame_explorer": "Tulon fitiniw bɛɛ kɛ galeri kɔnɔ.",
+  "achievementDescription_most_likely_legend": "«Jɔn de ka teli?» ka ɲininkaliw bɛɛ sɔrɔ.",
+  "achievementDescription_never_100": "«N ma o kɛ abada» ka kuma 100 sɔrɔ.",
+  "achievementDescription_never_300": "«N ma o kɛ abada» ka kuma 300 sɔrɔ.",
+  "achievementDescription_never_500": "«N ma o kɛ abada» ka kuma 500 sɔrɔ.",
+  "achievementDescription_never_all": "«N ma o kɛ abada» ka kumaw bɛɛ sɔrɔ.",
+  "achievementDescription_roulette_master_of_gambling": "Se sɔrɔ ni i ye wari bla zero kan roulette la.",
+  "achievementDescription_roulette_place_your_bets": "Roulette kɛ siɲɛ kelen.",
+  "achievementDescription_team_challenge_champion": "Kuluw ka défiw bɛɛ sɔrɔ.",
+  "achievementDescription_terrible_decisions_expert": "Sugandili juguw bɛɛ sɔrɔ.",
+  "achievementDescription_truth_seeker": "Tiɲɛ ka ɲininkaliw bɛɛ sɔrɔ.",
+  "achievementDescription_wombo_combo_champion": "Wombo Combo tulon dɔ laban.",
+  "achievementDescription_wombo_combo_geek": "Dɔnniya ɲininkaliw bɛɛ sɔrɔ.",
+  "achievementEasterEgg": "Paki fan dogolen",
+  "achievementsCount": "{completed} dayɛlɛra {total} la",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "achievementsLoadError": "Se sɔrɔlenw jirali ma se ka kɛ.",
+  "achievementsLocked": "Datalen",
+  "achievementsPlayUnavailable": "Google Play Games tɛ baara kɛ. I bɛ se k'i ka se sɔrɔlenw lajɛ yan.",
+  "achievementsRefreshProgress": "Se sɔrɔlenw kura yira",
+  "achievementsTitle": "Se sɔrɔlenw",
+  "achievementsUnlocked": "Dayɛlɛlen",
+  "achievementTitle_christmas_list_switch": "Noɛli: denjugu walima denɲuman?",
+  "achievementTitle_countdown_100": "3, 2, 1...!: daminɛbaga",
+  "achievementTitle_countdown_300": "3, 2, 1...!: ka ɲɛ",
+  "achievementTitle_countdown_all": "3, 2, 1...!: ntalen",
+  "achievementTitle_daredevil_100": "Tiɲɛ walima défi: jagɛlɛn",
+  "achievementTitle_daredevil_all": "Tiɲɛ walima défi: jagɛlɛn II",
+  "achievementTitle_easter_eggs": "Paki: fan ɲininna",
+  "achievementTitle_filthy_rich": "Wari caman tigi",
+  "achievementTitle_generic_321_played": "3, 2, 1...!: jati daminɛna",
+  "achievementTitle_generic_all_played": "Fɛti tulon ɲininna",
+  "achievementTitle_generic_impostor_played": "Nkalontigɛla: sigasigalen",
+  "achievementTitle_generic_most_likely_played": "Jɔn de ka teli?: sugandili fɔlɔ",
+  "achievementTitle_generic_never_played": "N ma o kɛ abada: tour fɔlɔ",
+  "achievementTitle_generic_teams_played": "Kuluw ka défi: kulu tulonkɛla",
+  "achievementTitle_generic_terrible_played": "Sugandili jugu: sugandili gɛlɛn",
+  "achievementTitle_generic_truth_dare_played": "Tiɲɛ walima défi: i ka tour",
+  "achievementTitle_generic_versus_played": "Ɲɔgɔn kɛlɛ: kɛlɛ fɔlɔ",
+  "achievementTitle_halloween_jokers": "Duniya laban joker naani",
+  "achievementTitle_horse_race_four_suits": "So boli: carte sugu naani",
+  "achievementTitle_horse_race_played": "So boli: daminɛyɔrɔ",
+  "achievementTitle_impostor_100": "Nkalontigɛla: janfa kɛla kuntigi",
+  "achievementTitle_impostor_all": "Nkalontigɛla: ntalen",
+  "achievementTitle_impostor_role_master": "Role bɛɛ ka kuntigi",
+  "achievementTitle_minigame_explorer": "Tulon fitini ɲininna",
+  "achievementTitle_most_likely_legend": "Jɔn de ka teli? Ntalen",
+  "achievementTitle_never_100": "N ma o kɛ abada: daminɛbaga",
+  "achievementTitle_never_300": "N ma o kɛ abada: tulonkɛla tɛmɛtɛmɛ",
+  "achievementTitle_never_500": "N ma o kɛ abada: ka ɲɛ",
+  "achievementTitle_never_all": "N ma o kɛ abada: ntalen",
+  "achievementTitle_roulette_master_of_gambling": "Roulette: wari tulon kuntigi",
+  "achievementTitle_roulette_place_your_bets": "Roulette: wari bla",
+  "achievementTitle_team_challenge_champion": "Kuluw ka défi sɛbɛrɛ",
+  "achievementTitle_terrible_decisions_expert": "Sugandili jugu la ka ɲɛ",
+  "achievementTitle_truth_seeker": "Tiɲɛ walima défi: tiɲɛ ɲininna",
+  "achievementTitle_wombo_combo_champion": "Wombo Combo sɛbɛrɛ",
+  "achievementTitle_wombo_combo_geek": "Wombo Combo dɔnba",
+  "add": "Fara a kan",
+  "addNamesHint": "Tɔgɔw fara a kan",
+  "addNamesUnlockModes": "Tulonkɛlaw fara a kan walasa ka tulon, défi ani ɲininkali wɛrɛw dayɛlɛ",
+  "adultWarning": "Baliku ko ni dɔlɔ ko bɛ application in kɔnɔ. A ye baliku dɔrɔn ta ye.",
+  "appearanceApply": "Kɛ",
+  "appearanceBlue": "Bule",
+  "appearanceButton": "Bɔtɔn {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "appearanceDarkMode": "Kunnafoni ɲɛ dibi",
+  "appearanceEventInterface": "Fɛti ɲɛcɛ",
+  "appearanceGreen": "Binkɛnɛ",
+  "appearanceInvalidColor": "Jɛman ni finman sigi tɛ se ka kɛ.",
+  "appearanceLightColor": "Kunnafoni ɲɛ yeelen kulɛri",
+  "appearanceNormalOnly": "O bɛ kɛ ɲɛcɛ gansan na dɔrɔn; fɛtiw ka kulɛriw tɛ yɛlɛma.",
+  "appearanceRed": "Bilen",
+  "appearanceTitle": "Ɲɛcɛ",
+  "appStartupFailed": "Wombo Combo daminɛ ma se ka kɛ.\n{error}",
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "back": "Kɔfɛ",
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "betOnWinningHorse": "Wari bla so min kan i hakili la o bɛ se sɔrɔ",
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "blueTeam": "Kulu bule",
+  "bugReportAdditionalInfoHint": "Mun de kɛra? I tun bɛ i jigi da mun kan?",
+  "bugReportAdditionalInfoLabel": "Kunnafoni fara a kan",
+  "bugReportCategoryFunctionality": "Baarakɛcogo",
+  "bugReportCategoryOther": "Wɛrɛ",
+  "bugReportCategoryTranslation": "Kan yɛlɛmani",
+  "bugReportDiagnosticsNote": "Kunnafoniw minnu bɛ ɲɛ in baarakɛcogo la, olu bɛ fara a kan yɛrɛ ma. Tulonkɛlaw tɔgɔw tɛ fara a kan.",
+  "bugReportSend": "Rapɔri ci",
+  "bugReportSendFailed": "Rapɔri cili ma se ka kɛ",
+  "bugReportSendFailedCopied": "Cili ma se ka kɛ. Rapɔri kopi kɛra clipboard la.",
+  "bugReportSending": "Cili bɛ kɛ…",
+  "bugReportSent": "Rapɔri cira ka ɲɛ",
+  "bugReportTitle": "Fili dɔ fɔ",
+  "bugReportTypeLabel": "Fili sugu",
+  "cellChallengeTitle": "Défi",
+  "cellGeekQuestionTitle": "Dɔnniya ɲininkali",
+  "cellLabel": "Kare:",
+  "cellNumber": "Kare {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "Yɛlɛmaniw bɛ mara yɛrɛ ma",
+  "choose": "Sugandi:",
+  "christmasGoodTeam": "Denɲumanw",
+  "christmasNaughtyTeam": "Denjuguw",
+  "congratulations": "I ni ce!",
+  "continueButton": "Taa ɲɛ",
+  "currentPlayers": "Tulonkɛlaw sisan ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dareUpper": "DÉFI",
+  "deck": "Carte jɔkulu",
+  "deckCards": "{count, plural, =0{Carte 0} =1{Carte 1} other{Carte {count}}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "discards": "Carte fililenw",
+  "drawCard": "Carte dɔ ta",
+  "duplicateName": "Tɔgɔ in bɛ yen kaban",
+  "empty": "Kolon",
+  "enterName": "Tɔgɔ dɔ sɛbɛn",
+  "everyoneWins": "Bɛɛ sera!",
+  "firstPlayer": "Tulonkɛla fɔlɔ",
+  "fortuneWheel": "Here kurukuru",
+  "game321Drink": "3, 2, 1...!",
+  "gameBoardNotConfigured": "Fili: tulon tabla labɛntɛ",
+  "gameDrinkRoulette": "Roulette",
+  "gameHorseRace": "So boli",
+  "gameImpostor": "Nkalontigɛla",
+  "gameMostLikely": "Jɔn de ka teli?",
+  "gameTerribleDecisions": "Sugandili jugu",
+  "gameTruthDare": "Tiɲɛ walima défi",
+  "gameWomboCombo": "Wombo Combo",
+  "gameYoNunca": "N ma o kɛ abada",
+  "homeWidgetFirstLaunch": "Application dayɛlɛ siɲɛ kelen walasa ka widget labɛn",
+  "horseRaceProgressA11y": "{suit}: yɔrɔ {position} {total} la",
+  "@horseRaceProgressA11y": {
+    "placeholders": {
+      "suit": {
+        "type": "String"
+      },
+      "position": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextAllImpostorsFound": "Nkalontigɛlaw bɛɛ sɔrɔra!",
+  "impostorTextAtLeastThree": "Tulonkɛla saba de ka kan ka kɛ dɔgɔya la.",
+  "impostorTextBeginDiscussion": "Baro daminɛ",
+  "impostorTextChooseElimination": "Sugandi jɔn bɛ bɔ. I tɛ se ka wote i yɛrɛ ye.",
+  "impostorTextConfirmVote": "Wote sinsin",
+  "impostorTextDescribeWords": "Kumaw ɲɛfɔ ka sɔrɔ aw ma olu yɛrɛ fɔ. Ɲini ka jɔn bɛ nkalon tigɛ o dɔn.",
+  "impostorTextEliminatedPlayer": "Tulonkɛla bɔlen",
+  "impostorTextEveryonesRoles": "Bɛɛ ka rolew",
+  "impostorTextFinishRevealRoles": "A laban ka rolew yira",
+  "impostorTextFirstToSpeak": "Fɔlɔ ka kuma",
+  "impostorTextGameOver": "Tulon banna",
+  "impostorTextHideCard": "Carte dogo",
+  "impostorTextImpostor": "Nkalontigɛla",
+  "impostorTextImpostorCard": "I ye nkalontigɛla ye. Kana to mɔgɔ si k'a dɔn!",
+  "@impostorTextImpostorCard": {
+    "description": "Social deduction / bluffing game: the impostor must avoid being recognized by other players. 'Blend in' means act inconspicuously, not physically mix substances."
+  },
+  "impostorTextImpostorCounter": "Nkalontigɛlaw (kuma tɛ)",
+  "impostorTextImpostorsWin": "Nkalontigɛlaw hakɛ bè kelen ni tulonkɛla tɔw ta ye walima a ka ca ni olu ye.",
+  "impostorTextKeyWords": "Kuma nafamanw",
+  "impostorTextKeyWordsInfo": "Kuma nafaman kelen dɔrɔn mɔgɔ gansan fila o fila la (saba de ka ca). Kumaw bɛ tila: tulonkɛla kelen o kelen bɛ carte kelen dɔrɔn sɔrɔ.",
+  "impostorTextManualVotingInfo": "Aw yɛrɛ ye wote kɛcogo sugandi. Application tɛ o wotew jateminɛ.",
+  "impostorTextMultipleRounds": "Wote tour caman",
+  "impostorTextMultipleRoundsInfo": "A kɛ kokura fo nkalontigɛlaw bɛɛ sɔrɔra walima olu hakɛ ni tulonkɛla tɔw hakɛ kɛra kelen ye.",
+  "impostorTextNewGame": "Tulon kura",
+  "impostorTextNextPlayer": "Tulonkɛla nata",
+  "impostorTextNextRound": "Tour nata",
+  "impostorTextPassTo": "Di",
+  "impostorTextPassVoter": "Telefɔni di wotekɛla ma. Mɔgɔ wɛrɛ si kana a ka sugandili ye.",
+  "impostorTextPlayerCount": "Tulonkɛla {count}",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRegular": "Gansan",
+  "impostorTextRevealCard": "Carte yira",
+  "impostorTextRoleLimits": "Nkalontigɛlaw hakɛ ka kan ka dɔgɔ ni tilancɛ ye. Nkalontigɛlaw ni mɔgɔ dogolenw hakɛ lajɛlen kana tɛmɛ tulonkɛlaw tilancɛ kan.",
+  "impostorTextRoleValue": "Role: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextRoundNumber": "Tour {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextSecretCard": "I ka carte dogolen",
+  "impostorTextSecretVoting": "Wote dogolen",
+  "impostorTextSecretVotingInfo": "Tulonkɛla kelen o kelen bɛ wote gundo la.",
+  "impostorTextSeeFinalResult": "Laban jaabi lajɛ",
+  "impostorTextSetUpGame": "Tulon labɛn",
+  "impostorTextShowCandidates": "Mɔgɔ suganditaaw yira",
+  "impostorTextStartError": "Tulon daminɛ ma se ka kɛ. Labɛnw lajɛ.",
+  "impostorTextStartGame": "Tulon daminɛ",
+  "impostorTextStartSecretVoting": "Wote dogolen daminɛ",
+  "impostorTextTimeToGiveClues": "Kunnafoni fitini di waati sera!",
+  "impostorTextUndercover": "Mɔgɔ dogolen",
+  "impostorTextUndercoverCounter": "Mɔgɔ dogolen (kuma ɲɔgɔncɛ)",
+  "impostorTextUndercoverInfo": "Mɔgɔ dogolen bɛ kuma wɛrɛ ye, a t'a ka role dɔn.",
+  "impostorTextVoteAgain": "Wote kokura",
+  "impostorTextVotesCount": "Wote {count}",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingComplete": "Wote banna.",
+  "impostorTextVotingResults": "Wote jaabiw",
+  "impostorTextVotingTie": "Kelenkelen: mɔgɔ si tɛ bɔ.",
+  "lastPlayer": "Tulonkɛla laban",
+  "managePlayers": "Tulonkɛlaw ɲɛnabɔ",
+  "managePlayersButton": "Tulonkɛlaw ɲɛnabɔ",
+  "manageTeam": "Kulu ɲɛnabɔ",
+  "mostLikelyUpper": "JƆN DE KA TELI?",
+  "myBets": "N ka pari:",
+  "nameTooLong": "Tɔgɔ janya kana tɛmɛ sɛbɛnni 15 kan",
+  "next": "Nata",
+  "nextChallenge": "Défi nata",
+  "nextPlayer": "Tulonkɛla nata",
+  "noBetsYet": "Pari si ma kɛ fɔlɔ",
+  "noChanges": "YƐLƐMANI SI TƐ",
+  "placeYourBets": "Aw bɛ wari bla!",
+  "playAgain": "Tulon kɛ kokura",
+  "playerNameHint": "Tulonkɛla tɔgɔ",
+  "playersLabel": "Tulonkɛlaw:",
+  "playersReady": "{count, plural, =1{Tulonkɛla 1 labɛnnen don} other{Tulonkɛla {count} labɛnnen don}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playerWon": "{player} sera tulon na",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "preferenceTitle": "I b'a fɛ juman?",
+  "previous": "Tɛmɛnen",
+  "privacyOptionsTooltip": "Gundo marali fɛɛrɛw",
+  "raceAboutToStart": "Boli bɛna daminɛ!",
+  "redTeam": "Kulu bilen",
+  "rewardShop_balance": "Point tolenw",
+  "rewardShop_billiards": "Billard balɔ",
+  "rewardShop_bowling": "Bowling quille",
+  "rewardShop_bunny": "Paki lapin",
+  "rewardShop_buy": "San",
+  "rewardShop_can": "Soda bwati",
+  "rewardShop_controller": "Tulon bɔtɔn minɛn",
+  "rewardShop_dart": "Fléchette",
+  "rewardShop_disco": "Disco balɔ",
+  "rewardShop_fortuneWheel": "Here kurukuru",
+  "rewardShop_gift": "Papa Noɛli",
+  "rewardShop_glass": "Verre lankolon",
+  "rewardShop_heel": "Sabara tan kojugu",
+  "rewardShop_horse": "So",
+  "rewardShop_ice": "Gilasi kɔrɔ",
+  "rewardShop_images": "Tulonkɛla taamasiyɛnw",
+  "rewardShop_impostor": "Nkalontigɛla",
+  "rewardShop_joker": "Joker",
+  "rewardShop_linkedPlayers": "Tulonkɛlaw jɛ",
+  "rewardShop_manualIcons": "Tulonkɛlaw taamasiyɛnw sugandi",
+  "rewardShop_nextRefresh": "Kura bɛna don {time} kɔnɔ",
+  "rewardShop_phone": "Telefɔni",
+  "rewardShop_pumpkin": "Courge",
+  "rewardShop_soda": "Soda buteli",
+  "rewardShop_title": "Sara feereyɔrɔ",
+  "rouletteBlack": "Finman",
+  "rouletteBlackUpper": "FINMAN",
+  "rouletteColorResult": "Kulɛri: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "rouletteColumnOne": "Colonne 1",
+  "rouletteColumnThree": "Colonne 3",
+  "rouletteColumnTwo": "Colonne 2",
+  "rouletteEven": "Jati tilalen",
+  "rouletteEvenUpper": "JATI TILALEN",
+  "rouletteFirstDozen": "Tan ni fila fɔlɔ",
+  "rouletteGreen": "Binkɛnɛ",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteOdd": "Jati tilabali",
+  "rouletteOddUpper": "JATI TILABALI",
+  "roulettePayoutTwoToOne": "2 : 1",
+  "rouletteRed": "Bilen",
+  "rouletteRedUpper": "BILEN",
+  "rouletteResult": "Roulette jaabi",
+  "rouletteSecondDozen": "Tan ni fila filanan",
+  "rouletteThirdDozen": "Tan ni fila sabanan",
+  "secondsRemaining": "Segonde tolenw",
+  "skipTimer": "Waati jatilan tɛmɛ",
+  "spinRoulette": "Roulette munumunu",
+  "startRace": "Boli daminɛ",
+  "startTimer": "Waati jatilan daminɛ",
+  "suitBastos": "Berew",
+  "suitCopas": "Koppuw",
+  "suitEspadas": "Npanw",
+  "suitOros": "Wari misɛnninw",
+  "supportLicenses": "Wombo Combo ko",
+  "supportOnlineProjects": "I bɛ se ka n dɛmɛ walasa n ka poroze ka to internet kan!",
+  "supportOpenLinkFailed": "Lien dayɛlɛli ma se ka kɛ.",
+  "supportOtherProjects": "Poroze wɛrɛw",
+  "supportProjectTooltip": "Poroze dɛmɛ",
+  "tapAnywhereToContinue": "Digi yɔrɔ o yɔrɔ walasa ka taa ɲɛ",
+  "tapDiceToRoll": "Dé digi\nwalasa k’a fili",
+  "tapToSkip": "Digi walasa ka tɛmɛ",
+  "teams": "Kuluw",
+  "thanksForPlaying": "I ni ce Wombo Combo tulon na!",
+  "timeUp": "Waati banna!",
+  "truthTitle": "Tiɲɛ",
+  "truthUpper": "TIƝƐ",
+  "turnOf": "Tour:",
+  "versusTextArmWrestle": "Bolo kɛlɛ",
+  "versusTextArmWrestleInfo": "Aw bɛ aw kunbɛn bolo kunw bila tabali sabatilen kan, aw bolo minɛ ɲɔgɔn na ka aw ɲɔgɔn ka bolo jigin. Ni a bɛ i dimi, a dabila yɔrɔnin bɛɛ.",
+  "versusTextBetPrompt": "I hakili la jɔn bɛ se sɔrɔ? Wari bla!",
+  "versusTextBlackjack": "Blackjack",
+  "versusTextBlackjackHit": "Carte wɛrɛ ta",
+  "versusTextBlackjackInfo": "Tulonkɛla kelen o kelen bɛ carte fila sɔrɔ. Carte wɛrɛ ta walima a dabila. Jati bɛɛ la min ka bon ni a ma tɛmɛ 21 kan, o bɛ se.",
+  "minigamesTitle": "Tulon fitiniw",
+  "versusTextConnectFour": "Naani cɛsirila",
+  "versusTextConnectFourInfo": "Pion kelen bila colonne dɔ la. Pion naani bila ɲɔgɔn kɔ, sinsinna walima jiginna walasa ka se.",
+  "versusTextSlidingTicTacToe": "Morpion yɛlɛmata",
+  "versusTextSlidingTicTacToeInfo": "Aw kelen o kelen bɛ pion saba sigi, o kɔ aw bɛ taama siɲɛ duuru fo. I ka pion kelen yɛlɛma kare kolon o kare kolon na. Pion saba cɛsirila bɛ se. Ni o tɛ, aw kelen o kelen ka tour segin kɔ, a bɛ kɛ kelenkelen ye.",
+  "versusTextSelectPiece": "Pion dɔ sugandi",
+  "versusTextSelectDestination": "Kare kolon dɔ sugandi",
+  "versusTextBrisca": "Brisca",
+  "versusTextBriscaInfo": "Carte saba bɛɛ bolo, tour saba. Atout carte min ka bon a bɛ se, walima carte min ka bon kulɛri daminɛnen na. Sebaga bɛ tour nata daminɛ.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Min sera tour caman na o bɛ se.",
+  "versusTextBriscaTrump": "Atout",
+  "versusTextBriscaShowHand": "N ka cartew yira",
+  "versusTextBriscaNextTrick": "Tour nata",
+  "versusTextSecretSum": "Jatigi dogolen",
+  "versusTextSecretSumInfo": "Tulonkɛla kelen o kelen bɛ jati dɔ sugandi gundo la 1 ni 3 cɛ, ka jati fila lajɛlen miiri 2 ni 6 cɛ. Min ka miiri ka surun jaabi la, o bɛ se. Ni o ka ɲɔgɔn bɔ, kelenkelen.",
+  "versusTextSecretNumber": "Jati dogolen",
+  "versusTextTotalGuess": "Jati lajɛlen miiri",
+  "versusTextConfirmChoice": "Sinsin",
+  "versusTextBlackjackStand": "Dabila",
+  "versusTextBoardMatch": "---- ni ---- bɛ ɲɔgɔn kɛlɛ **** la",
+  "versusTextCard": "Carte",
+  "versusTextCardMatch": "Carte kelenkelenw",
+  "versusTextCardMatchCorrect": "Tiɲɛ! +1",
+  "versusTextCardMatchFalse": "Fili! -1",
+  "versusTextCardMatchInfo": "Carte fila lajɛ segonde 20. Ni fila nafaw kɛra kelen ye, i ka bɔtɔn digi sani tulonkɛla tɔ ka a ta digi. Min ka digi fɔlɔ ka ɲɛ, a bɛ point 1 sɔrɔ; ni nafaw tɛ kelen ye, digi bɛ point 1 bɔ a la. Min ka point ka ca o bɛ se.",
+  "versusTextCardMatchRound": "Fila",
+  "versusTextCardMatchTap": "A BƐ KELEN YE!",
+  "versusTextCardRank": "Daraja",
+  "versusTextCell": "Kare",
+  "versusTextClockPass": "Telefɔni di",
+  "versusTextClockRunning": "Waati dogolen don. A dabila segonde duuru kɛrɛfɛ kosɛbɛ.",
+  "versusTextClockStart": "Waati jatilan daminɛ",
+  "versusTextClockStop": "DABILA!",
+  "versusTextClockTarget": "Ɲɛsin: segonde 5.000",
+  "versusTextClover": "Trèfle",
+  "versusTextCoin": "Wari misɛnnin",
+  "versusTextCrown": "Kungolo mansaya fɛn",
+  "versusTextDanceDuel": "Dɔn kɛlɛ",
+  "versusTextDanceDuelInfo": "Aw fila bɛ dɔn segonde 20 fo ni kulu ka dɔnkili walima fɔcogo sugandilen ye. Mɔgɔ tɔw bɛ sebaga sugandi.",
+  "versusTextDiamond": "Diaman",
+  "versusTextDiceDuel": "Dé fili kɛlɛ",
+  "versusTextDiceDuelInfo": "Tulonkɛla kelen o kelen bɛ dé kelen fili. Jati min ka bon o bɛ se; jati kelenkelen ye kelenkelen ye.",
+  "versusTextDiceRoll": "Dé fili",
+  "versusTextDraw": "Kelenkelen!",
+  "versusTextEmptyCell": "kolon",
+  "versusTextFaceDown": "ɲɛ duguma",
+  "versusTextFashionShow": "Moda taama kɛlɛ",
+  "versusTextFashionShowInfo": "Aw kelenkelen bɛ aw ka moda taama min ka ɲɛ kosɛbɛ yira. Aw kelen o kelen bɛ segonde 20 sɔrɔ fo. Kulu bɛ taama ɲuman sugandi wote la.",
+  "versusTextFlexibilityDuel": "Fari bolocogo kɛlɛ",
+  "versusTextFlexibilityDuelInfo": "Aw jɔ ka aw kunbɛnw tilen, ka aw senkɔniw maga. Min bɛ se ka yɔrɔ jan maga ni a ma a kunbɛn gunguru, o bɛ se. Kana aw yɛrɛ gɛlɛya.",
+  "versusTextFloorRaceDuel": "Boli duguma",
+  "versusTextFloorRaceDuelInfo": "Duguma yɔrɔ kolon ni farati tɛ min na, aw fila dalen bɛ aw senw lajɛ ka aw bolow kɛ aw fari kɛrɛfɛ. Aw boli ka se yɔrɔ surun bɛnnen ma ni aw ma wuli. Ni aw fari ma diya, aw bɛ a dabila.",
+  "versusTextHeart": "Dusukun",
+  "versusTextHigher": "Ka bon",
+  "versusTextHigherContinue": "Carte nata",
+  "versusTextHigherCorrect": "Tiɲɛ!",
+  "versusTextHigherLower": "Ka bon walima ka dɔgɔ",
+  "versusTextHigherLowerInfo": "Aw bɛ telefɔni ta ɲɔgɔn kɔ. Tulonkɛla kelen o kelen bɛ miiri siɲɛ duuru, ni carte nata ka bon walima ka dɔgɔ. As ka bon kosɛbɛ; min ka miiri tiɲɛnen ka ca o bɛ se.",
+  "versusTextHigherPass": "Telefɔni di",
+  "versusTextHigherProgress": "Miiri",
+  "versusTextHigherReady": "N ka carte yira",
+  "versusTextHigherWrong": "Fili!",
+  "versusTextHighFive": "Teliyali kɛlɛ",
+  "versusTextHighFiveInfo": "Aw bolo bɔ ɲɛ. Aw kelen o kelen bɛ fɛɛrɛ saba sɔrɔ ka tulonkɛla tɔ ka bolo maga sani a ka bolo bɔ yen. Aw bɛ role yɛlɛma siɲɛ kelen o kelen kɔ.",
+  "versusTextJokeDuel": "Yɛlɛko jugu kɛlɛ",
+  "versusTextJokeDuelInfo": "Aw kelenkelen bɛ yɛlɛko fɔ ni aw ma yɛlɛ. Min yɛlɛ fɔlɔ o tɛ se. Ni aw si ma yɛlɛ, kulu bɛ min ka yɛlɛko ka di kosɛbɛ sugandi.",
+  "versusTextLightFalseStart": "Daminɛni waati kɔrɔ",
+  "versusTextLightFinished": "Bannen",
+  "versusTextLightNoReaction": "Jaabi si tɛ",
+  "versusTextLightNow": "TAA!",
+  "versusTextLightPress": "DIGI!",
+  "versusTextLightWait": "MAKƆNƆ",
+  "versusTextLower": "Ka dɔgɔ",
+  "versusTextMatched": "Kelenkelen sɔrɔra",
+  "versusTextMemory": "Hakili",
+  "versusTextMemoryInfo": "Fɛn kelenkelen fila sɔrɔ. Ni i ye fila kelenkelen sɔrɔ, i bɛ tour wɛrɛ sɔrɔ.",
+  "versusTextObjectFlirtDuel": "Fɛn tando kɛlɛ",
+  "versusTextObjectFlirtDuelInfo": "Tulonkɛla kelen o kelen bɛ kuma ɲuman ani yɛlɛko fɔ fɛn balibali dɔ ye, i ko lanpa walima kisin. Kulu bɛ kɛwale min ka di kosɛbɛ sugandi wote la.",
+  "versusTextOddsEvens": "Jati tilabali walima tilalen",
+  "versusTextOddsEvensInfo": "Jati tilabali walima tilalen sugandi. O kɔ, aw kelen o kelen bɛ bolokɔni 0 fo 5 yira waati kelen na. Olu lajɛ ka sebaga dɔn.",
+  "versusTextParanormalStoryDuel": "Ko kabako ntalenw",
+  "versusTextParanormalStoryDuelInfo": "Tulonkɛla kelen o kelen bɛ a ka ko kabako walima ko dogolen ntalen fɔ. Kulu bɛ ntalen min ka kabako kosɛbɛ sugandi wote la.",
+  "versusTextPerfectTimer": "Chronomètre dafalen",
+  "versusTextPerfectTimerInfo": "Tulonkɛla kelen o kelen ka kan ka chronomètre dogolen dabila gundo la segonde 5.000 kɛrɛfɛ kosɛbɛ. Telefɔni di ɲɔgɔn ma tourw cɛ. Min ka surun o bɛ se.",
+  "versusTextPoker": "Poker carte duuru",
+  "versusTextPokerDraw": "Cartew sinsin",
+  "versusTextPokerIntro": "Tulonkɛla kelen o kelen bɛ carte duuru sɔrɔ, a bɛ se ka carte saba yɛlɛma fo. Min ka cartew ka ɲɛ kosɛbɛ o bɛ se. Telefɔni di ɲɔgɔn ma tourw cɛ.",
+  "versusTextPokerPass": "Telefɔni di tulonkɛla tɔgɔ fɔlen ma. Ale dɔrɔn ka a ka cartew dayɛlɛ.",
+  "versusTextPokerReveal": "N ka cartew dayɛlɛ",
+  "versusTextPokerSelection": "Carte saba sugandi fo walasa k'olu yɛlɛma walima olu duuru mara.",
+  "versusTextPong": "Pong kɔrɔ",
+  "versusTextPongField": "Pong jɔlen. Baro min bɛ sanfɛ walima duguma, o sama fan la.",
+  "versusTextPongInfo": "Tulonkɛla kelen o kelen bɛ a fan bolo baro minɛ telefɔni na. Min bɛ point 3 sɔrɔ fɔlɔ o bɛ se.",
+  "versusTextPrecision": "Tilennenya",
+  "versusTextPrecisionAttempt": "Jijali",
+  "versusTextPrecisionInfo": "Tulonkɛla fila bɛ u yɛrɛ taamasiyɛnnin bolilen dabila cɛmancɛ kɛrɛfɛ kosɛbɛ. Aw kelen o kelen bɛ fɛɛrɛ 3 sɔrɔ segonde 15 kɔnɔ bɛɛ la. Fɛɛrɛ kelen o kelen bɛ point 100 sɔrɔ fo; min ka jati bɛɛ ka ca o bɛ se.",
+  "versusTextPrecisionLast": "Jijali laban",
+  "versusTextPrecisionPoints": "point",
+  "versusTextPrecisionStop": "DABILA!",
+  "versusTextPrecisionTarget": "Taamasiyɛnnin bolilen dabila cɛmancɛ la",
+  "versusTextPushUpDuel": "Pompe kɛlɛ",
+  "versusTextPushUpDuelInfo": "Aw fila bɛ pompe tilennenw kɛ segonde 20 kɔnɔ fɔ aw se bɛɛ. Pompe dafalen tilennenw dɔrɔn jateminɛ; min ka ca o bɛ se. Ni i fari bɛ i dimi, i bɛ a dabila.",
+  "versusTextRockPaper": "Kaba, sɛbɛn, cisɔ",
+  "versusTextRockPaperInfo": "Saba jate ni aw fila bɛ kaba, sɛbɛn walima cisɔ yira. Min sera siɲɛ caman na tour saba la, o bɛ se.",
+  "versusTextSpade": "Pique",
+  "versusTextSquatDuel": "Squat kɛlɛ",
+  "versusTextSquatDuelInfo": "Aw fila bɛ squat tilennenw kɛ segonde 20 kɔnɔ fɔ aw se bɛɛ. Squat dafalen tilennenw dɔrɔn jateminɛ; min ka ca o bɛ se. Ni i fari bɛ i dimi, i bɛ a dabila.",
+  "versusTextStaring": "Ɲɛ lajɛli kɛlɛ",
+  "versusTextStaringInfo": "Aw ɲɔgɔn ɲɛ lajɛ. Min bɛ a ɲɛ datugu walima ka yɛlɛ fɔlɔ, o tɛ se.",
+  "versusTextStart": "Daminɛ",
+  "versusTextTap": "DIGI!",
+  "versusTextTapRace": "Digi teliya kɛlɛ",
+  "versusTextTapRaceInfo": "Tulonkɛla fila bɛ u yɛrɛ ka bɔtɔn digi teliya ni segonde 10 ye. Min ka point ka ca o bɛ se.",
+  "versusTextThumbWar": "Bolokɔni ba kɛlɛ",
+  "versusTextThumbWarInfo": "Bolo minɛ ɲɔgɔn na, ka i ɲɔgɔn ka bolokɔni ba digi duguma segonde saba.",
+  "versusTextTicTacToe": "Morpion",
+  "versusTextTicTacToeInfo": "Aw bɛ tulon kɛ ɲɔgɔn kɔ. Saba bila ɲɔgɔn kɔ walasa ka se.",
+  "versusTextTrafficLight": "Sira yeelen",
+  "versusTextTrafficLightInfo": "Yeelen binkɛnɛ makɔnɔ, o kɔ i ka bɔtɔn digi. Ni i ye a digi yeelen bilen na, o ye daminɛni waati kɔrɔ ye, i tɛ se. Min bɛ jaabi di teliya la kosɛbɛ o bɛ se.",
+  "versusTextTurn": "Tour:",
+  "versusTextTwerkDuel": "Twerk dɔn kɛlɛ",
+  "versusTextTwerkDuelInfo": "Tulonkɛla fila bɛ twerk dɔn surun dɔ kɛ. Kulu bɛ dɔn min ka kura kosɛbɛ sugandi wote la; mɔgɔ tɛ wajibiya ka a kɛ.",
+  "versusTextVersus": "Ɲɔgɔn kɛlɛ",
+  "versusTextVs": "VS",
+  "versusTextWanted": "Ɲinitali",
+  "versusTextWantedFind": "Ɲini",
+  "versusTextWantedInfo": "Aw ka yɔrɔ la, ja bolilen 35 cɛ, taamasiyɛn kelenkelen 3 sɔrɔ. Min bɛ 3 bɛɛ sɔrɔ fɔlɔ o bɛ se. Segonde 20 kɔ, min ka point ka ca o bɛ se; ni pointw bɛ kelen ye, kelenkelen.",
+  "versusTextWins": "sera!",
+  "volumeTooltip": "Manakan",
+  "wait": "Makɔnɔ...",
+  "webLoadGamesFailed": "Tulonw dayɛlɛli ma se ka kɛ. Internet lajɛ.",
+  "whatDoYouPreferUpper": "I B'A FƐ JUMAN?",
+  "yoNuncaUpper": "N MA O KƐ ABADA",
+  "rewardShop_reorderPlayers": "Tulonkɛlaw sigicogo yɛlɛma",
+  "rewardShop_statistics": "Tulon jatiw",
+  "rewardShop_bottleGame": "Buteli munumunu",
+  "rewardShop_playTime": "Tulon waati",
+  "rewardShop_features": "Baarakɛfɛnw",
+  "gameStats_progress": "Tulon ɲɛtaa",
+  "gameStats_activity": "N ye tulon kɛ hakɛ jumɛn?",
+  "gameStats_time": "Waati",
+  "gameStats_totalTime": "Waati bɛɛ",
+  "gameStats_prompts": "Ɲininkali ni kumaw",
+  "gameStats_gamesAndSpins": "Tulon ni munumunuliw",
+  "gameStats_boardSpaces": "Tulon tabla karew",
+  "gameStats_group": "N ka kulu",
+  "gameStats_groupSize": "Kulu mɔgɔ hakɛ",
+  "gameStats_groupPlayers": "I bɛ tulon kɛ ni jɔn ye?",
+  "gameStats_averagePlayers": "Tulonkɛlaw hakɛ cɛmancɛ",
+  "gameStats_noData": "Kunnafoni si tɛ fɔlɔ",
+  "gameStats_versusDraws": "Ɲɔgɔn kɛlɛ kelenkelenw",
+  "gameStats_versusMatches": "Tulonw Ɲɔgɔn kɛlɛ sugu la",
+  "gameStats_trackingNotice": "Jati kuraw bɛna sɛbɛn ka bɔ kura in na.",
+  "gameStats_spins": "Munumunuliw",
+  "rouletteModeForFun": "Ɲɛnajɛ kama"
+}

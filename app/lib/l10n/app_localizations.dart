@@ -545,7 +545,17 @@ const Map<String, Locale> _frameworkLocaleFallbacks = <String, Locale>{
   'uz': Locale('tr'),
   'yo': Locale('en'),
   'yue': Locale('zh'),
-  'zu': Locale('en')
+  'zu': Locale('en'),
+  'aa': Locale('am'),
+  'ace': Locale('id'),
+  'awa': Locale('hi'),
+  'bal': Locale('ur'),
+  'bho': Locale('hi'),
+  'bm': Locale('fr'),
+  'ckb': Locale('ar'),
+  'doi': Locale('hi'),
+  'ee': Locale('en'),
+  'ln': Locale('fr')
 };
 
 bool _isPakistaniPunjabi(Locale locale) => locale.languageCode == 'pa' &&
@@ -553,6 +563,7 @@ bool _isPakistaniPunjabi(Locale locale) => locale.languageCode == 'pa' &&
 
 Locale _materialLocaleFor(Locale locale) {
   if (_isPakistaniPunjabi(locale)) return const Locale('ur');
+  if (locale.languageCode == 'bho' && locale.scriptCode == 'Latn') return const Locale('fr');
   if (locale.languageCode == 'ug' && locale.scriptCode == 'Cyrl') return const Locale('kk');
   if (GlobalMaterialLocalizations.delegate.isSupported(locale)) return locale;
   return _frameworkLocaleFallbacks[locale.languageCode] ?? const Locale('en');
@@ -560,6 +571,7 @@ Locale _materialLocaleFor(Locale locale) {
 
 Locale _cupertinoLocaleFor(Locale locale) {
   if (_isPakistaniPunjabi(locale)) return const Locale('ur');
+  if (locale.languageCode == 'bho' && locale.scriptCode == 'Latn') return const Locale('fr');
   if (locale.languageCode == 'ug' && locale.scriptCode == 'Cyrl') return const Locale('kk');
   if (GlobalCupertinoLocalizations.delegate.isSupported(locale)) return locale;
   return _frameworkLocaleFallbacks[locale.languageCode] ?? const Locale('en');
@@ -567,7 +579,10 @@ Locale _cupertinoLocaleFor(Locale locale) {
 
 Locale _widgetsLocaleFor(Locale locale) {
   if (_isPakistaniPunjabi(locale)) return const Locale('ur');
+  if (locale.languageCode == 'bho' && locale.scriptCode == 'Latn') return const Locale('fr');
   if (locale.languageCode == 'ug') return locale.scriptCode == 'Cyrl' ? const Locale('kk') : const Locale('ar');
+  if (const {'Arab', 'Adlm', 'Nkoo'}.contains(locale.scriptCode) ||
+      (locale.scriptCode == null && const {'bal', 'ckb', 'dv', 'ks', 'skr'}.contains(locale.languageCode))) return const Locale('ar');
   if (GlobalWidgetsLocalizations.delegate.isSupported(locale)) return locale;
   return _frameworkLocaleFallbacks[locale.languageCode] ?? const Locale('en');
 }

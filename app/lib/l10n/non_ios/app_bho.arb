@@ -1,0 +1,73 @@
+{
+  "@@locale": "bho",
+  "achievementDescription_wombo_combo_bottoms_up": "पीए के सभे चुनौती खोजऽ।",
+  "achievementDescription_wombo_combo_rulebook": "सभे नियम खोजऽ।",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: गटागट",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo के नियम",
+  "boardModeNormal": "साधारण",
+  "boardModeWithAlcohol": "शराब वाला",
+  "cellRuleTitle": "नियम",
+  "cheers": "चीयर्स 🍻",
+  "communistRoundContent": "कम्युनिस्ट दौर ☭, एगो खिलाड़ी के पीए के पड़ल त सभे पीई",
+  "communistRoundTitle": "कम्युनिस्ट दौर!",
+  "drinkActionTitle": "पी जा!",
+  "drinkForEachMissing": "हर छूटल जवाब खातिर पीऽ",
+  "drinkingRules": "पीए के नियम",
+  "drinksHidalgos": "{count, plural, =1{1 गिलास पीऽ} other{{count} गिलास पीऽ}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{1 घूँट पीऽ} other{{count} घूँट पीऽ}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "पीऽ!",
+  "everyoneDrinks": "सभे पीऽ!",
+  "everyoneFinishesDrink": "सभे आपन गिलास खतम करऽ!",
+  "frikiQuestionPenalty": "जेकरा जवाब ना सूझे चाहे पुरान जवाब फेर बोले ऊ आपन गिलास खतम करी",
+  "hidalgoCount": "{count, plural, =1{1 गिलास} other{{count} गिलास}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "हारे वाला दल पीई",
+  "preferenceExplanation": "सभे जवाब दऽ, कम लोग वाला तरफ पीई",
+  "selectedPlayerDrinks": "चुनल खिलाड़ी पीई",
+  "sipCount": "{count, plural, =1{1 घूँट} other{{count} घूँट}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "ई काम जे कइले बा चाहे जेकरा संगे भइल बा, ऊ पीई! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{बाँटे खातिर 1 गिलास जीतल} other{बाँटे खातिर {count} गिलास जीतल}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{बाँटे खातिर 1 घूँट जीतल} other{बाँटे खातिर {count} घूँट जीतल}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rouletteModeShots": "शॉट"
+}

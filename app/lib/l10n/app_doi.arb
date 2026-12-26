@@ -1,0 +1,589 @@
+{
+  "@@locale": "doi",
+  "achievementDescription_christmas_list_switch": "क्रिसमस दौरान इक खिलाड़ी गी सांता दी अच्छे ते शरारती बच्चें दी सूची च बदलो।",
+  "achievementDescription_countdown_100": "उल्टी गिनती आह्ले 100 सवाल खोजो।",
+  "achievementDescription_countdown_300": "उल्टी गिनती आह्ले 300 सवाल खोजो।",
+  "achievementDescription_countdown_all": "उल्टी गिनती आह्ले सारे सवाल खोजो।",
+  "achievementDescription_daredevil_100": "100 चुनौतियां खोजो।",
+  "achievementDescription_daredevil_all": "सारियां चुनौतियां खोजो।",
+  "achievementDescription_easter_eggs": "ईस्टर दौरान सारे सत्त लुकाए दे अंडे लब्भो।",
+  "achievementDescription_filthy_rich": "इक्कै बारी 1,000 अंक अपने कोल रक्खो।",
+  "achievementDescription_generic_321_played": "3, 2, 1...! खेढो।",
+  "achievementDescription_generic_all_played": "सारे खेढ मोड आजमाओ।",
+  "achievementDescription_generic_impostor_played": "इक बारी घुसपैठिया खेढ खेढो।",
+  "achievementDescription_generic_most_likely_played": "'कुन सब्भनें शा मतां संभव ऐ?' खेढो।",
+  "achievementDescription_generic_never_played": "मैं कदें नेईं खेढो।",
+  "achievementDescription_generic_teams_played": "टीम चुनौतियां खेढो।",
+  "achievementDescription_generic_terrible_played": "भैड़े फैसले खेढो।",
+  "achievementDescription_generic_truth_dare_played": "सच्च जां चुनौती खेढो।",
+  "achievementDescription_generic_versus_played": "इक बारी आमने-सामने खेढो।",
+  "achievementDescription_halloween_jokers": "दौनें ताश दी गड्डियें च हैलोवीन दे चारें जोकरें गी प्रगट करो।",
+  "achievementDescription_horse_race_four_suits": "चारें रंगें चा हर इक कन्नै जित्तो।",
+  "achievementDescription_horse_race_played": "घोड़े दी दौड़ शुरू करो।",
+  "achievementDescription_impostor_100": "घुसपैठिया खेढ च नागरिकें दे 100 बक्ख-बक्ख शब्द लब्भो।",
+  "achievementDescription_impostor_all": "घुसपैठिया खेढ च नागरिकें दे सारे शब्द लब्भो।",
+  "achievementDescription_impostor_role_master": "घुसपैठिया खेढ च इक गै खिलाड़ी कन्नै नागरिक, घुसपैठिया ते गुप्त खिलाड़ी बनियै जित्तो।",
+  "achievementDescription_minigame_explorer": "गैलरी दी सारी निक्की खेढां खेढो।",
+  "achievementDescription_most_likely_legend": "कुन सब्भनें शा मतां संभव ऐ? दे सारे सवाल खोजो।",
+  "achievementDescription_never_100": "मैं कदें नेईं दे 100 सवाल खोजो।",
+  "achievementDescription_never_300": "मैं कदें नेईं दे 300 सवाल खोजो।",
+  "achievementDescription_never_500": "मैं कदें नेईं दे 500 सवाल खोजो।",
+  "achievementDescription_never_all": "मैं कदें नेईं दे सारे सवाल खोजो।",
+  "achievementDescription_roulette_master_of_gambling": "रूलेट च शून्य पर सट्टा लाई जित्तो।",
+  "achievementDescription_roulette_place_your_bets": "इक बारी रूलेट खेढो।",
+  "achievementDescription_team_challenge_champion": "टीमें दियां सारियां चुनौतियां खोजो।",
+  "achievementDescription_terrible_decisions_expert": "सारे भैड़े फैसले खोजो।",
+  "achievementDescription_truth_seeker": "सच्च दे सारे सवाल खोजो।",
+  "achievementDescription_wombo_combo_champion": "Wombo Combo दी इक खेढ खत्म करो।",
+  "achievementDescription_wombo_combo_geek": "ज्ञान आह्ले सारे सवाल खोजो।",
+  "achievementEasterEgg": "लुकाया दा ईस्टर अंडा",
+  "achievementsCount": "{completed} / {total} खुले",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "achievementsLoadError": "तरक्की लोड नेईं होई सकी।",
+  "achievementsLocked": "बंद",
+  "achievementsPlayUnavailable": "Google Play Games उपलब्ध नेईं ऐ। तुस अपनी उपलब्धियां इत्थै दिक्खी सकदे ओ।",
+  "achievementsRefreshProgress": "तरक्की नमें सिरेआ लोड करो",
+  "achievementsTitle": "उपलब्धियां",
+  "achievementsUnlocked": "खुल्ला",
+  "achievementTitle_christmas_list_switch": "क्रिसमस: शरारती जां अच्छा?",
+  "achievementTitle_countdown_100": "3, 2, 1...!: नमां खिलाड़ी",
+  "achievementTitle_countdown_300": "3, 2, 1...!: माहिर",
+  "achievementTitle_countdown_all": "3, 2, 1...!: दिग्गज",
+  "achievementTitle_daredevil_100": "सच्च जां चुनौती: निडर",
+  "achievementTitle_daredevil_all": "सच्च जां चुनौती: निडर 2",
+  "achievementTitle_easter_eggs": "ईस्टर: अंडा शिकारी",
+  "achievementTitle_filthy_rich": "बेहद्द अमीर",
+  "achievementTitle_generic_321_played": "3, 2, 1...!: उल्टी गिनती शुरू",
+  "achievementTitle_generic_all_played": "पार्टी मोड खोजी",
+  "achievementTitle_generic_impostor_played": "घुसपैठिया: शक दे घेरे च",
+  "achievementTitle_generic_most_likely_played": "कुन सब्भनें शा मतां संभव ऐ?: पैह्ली पसंद",
+  "achievementTitle_generic_never_played": "मैं कदें नेईं: पैह्ली बारी",
+  "achievementTitle_generic_teams_played": "टीम चुनौतियां: टीम दा खिलाड़ी",
+  "achievementTitle_generic_terrible_played": "भैड़े फैसले: औक्खी पसंद",
+  "achievementTitle_generic_truth_dare_played": "सच्च जां चुनौती: तेरी बारी",
+  "achievementTitle_generic_versus_played": "आमने-सामने: पैह्ला मुकाबला",
+  "achievementTitle_halloween_jokers": "तबाही दे चार जोकर",
+  "achievementTitle_horse_race_four_suits": "घोड़े दी दौड़: चार रंग",
+  "achievementTitle_horse_race_played": "घोड़े दी दौड़: शुरुआत दी लकीर",
+  "achievementTitle_impostor_100": "घुसपैठिया: धोखे दा माहिर",
+  "achievementTitle_impostor_all": "घुसपैठिया: दिग्गज",
+  "achievementTitle_impostor_role_master": "सारियें भूमिकाएं दा माहिर",
+  "achievementTitle_minigame_explorer": "निक्की खेढें दा खोजी",
+  "achievementTitle_most_likely_legend": "कुन सब्भनें शा मतां संभव ऐ? दा दिग्गज",
+  "achievementTitle_never_100": "मैं कदें नेईं: नमां खिलाड़ी",
+  "achievementTitle_never_300": "मैं कदें नेईं: रोज खेढने आह्ला",
+  "achievementTitle_never_500": "मैं कदें नेईं: माहिर",
+  "achievementTitle_never_all": "मैं कदें नेईं: दिग्गज",
+  "achievementTitle_roulette_master_of_gambling": "रूलेट: सट्टे दा माहिर",
+  "achievementTitle_roulette_place_your_bets": "रूलेट: अपना सट्टा लाओ",
+  "achievementTitle_team_challenge_champion": "टीम चुनौती दा चैंपियन",
+  "achievementTitle_terrible_decisions_expert": "भैड़े फैसले दा माहिर",
+  "achievementTitle_truth_seeker": "सच्च जां चुनौती: सच्च दा खोजी",
+  "achievementTitle_wombo_combo_champion": "Wombo Combo चैंपियन",
+  "achievementTitle_wombo_combo_geek": "Wombo Combo ज्ञान दा माहिर",
+  "add": "जोड़ो",
+  "addNamesHint": "नांऽ जोड़ो",
+  "addNamesUnlockModes": "होर मोड, चुनौतियां ते सवाल खोह्लने आस्तै खिलाड़ी जोड़ो",
+  "adultWarning": "इस ऐप च बालगें आह्ले विषय ते शराब दा जिकर ऐ। एह् सिर्फ बालगें आस्तै ऐ",
+  "appearanceApply": "लागू करो",
+  "appearanceBlue": "नीला",
+  "appearanceButton": "बटन {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "appearanceDarkMode": "डार्क मोड",
+  "appearanceEventInterface": "त्योहार दा इंटरफेस",
+  "appearanceGreen": "हरा",
+  "appearanceInvalidColor": "चिट्टा ते काला रंग चुनने दी इजाजत नेईं ऐ।",
+  "appearanceLightColor": "हलके इंटरफेस दा रंग",
+  "appearanceNormalOnly": "साधारण इंटरफेस पर लागू ऐ; त्योहारें दे रंग ओह् गै रौह्न।",
+  "appearanceRed": "लाल",
+  "appearanceTitle": "रूप-रंग",
+  "appStartupFailed": "Wombo Combo शुरू नेईं होई सकेआ।\n{error}",
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "back": "पिच्छें",
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "betOnWinningHorse": "जिस घोड़े दी जित्त दी मेद ऐ, ओह्दे पर सट्टा लाओ",
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "blueTeam": "नीली टीम",
+  "bugReportAdditionalInfoHint": "केह् होआ? तुसें केह् होआ दी मेद कीती ही?",
+  "bugReportAdditionalInfoLabel": "होर जानकारी",
+  "bugReportCategoryFunctionality": "कम्म-काज",
+  "bugReportCategoryOther": "होर",
+  "bugReportCategoryTranslation": "अनुवाद",
+  "bugReportDiagnosticsNote": "चलदी स्क्रीन दी तकनीकी जानकारी अपने आप जुड़दी ऐ। खिलाड़ी दे नांऽ नेईं जुड़दे।",
+  "bugReportSend": "रिपोर्ट भेजो",
+  "bugReportSendFailed": "रिपोर्ट भेजी नेईं जाई सकी",
+  "bugReportSendFailedCopied": "भेजी नेईं सकी। रिपोर्ट क्लिपबोर्ड च कॉपी होई गेई ऐ।",
+  "bugReportSending": "भेजा करदा ऐ…",
+  "bugReportSent": "रिपोर्ट कामयाबी कन्नै भेजी गेई",
+  "bugReportTitle": "गल्ती दी रिपोर्ट करो",
+  "bugReportTypeLabel": "गल्ती दी किसम",
+  "cellChallengeTitle": "चुनौती",
+  "cellGeekQuestionTitle": "ज्ञान दा सवाल",
+  "cellLabel": "खाना:",
+  "cellNumber": "खाना {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "बदलाव अपने आप सेव होंदे न",
+  "choose": "चुनो:",
+  "christmasGoodTeam": "अच्छे बच्चे",
+  "christmasNaughtyTeam": "शरारती बच्चे",
+  "congratulations": "बधाई!",
+  "continueButton": "जारी रक्खो",
+  "currentPlayers": "मजूदा खिलाड़ी ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dareUpper": "चुनौती",
+  "deck": "ताश दी गड्डी",
+  "deckCards": "{count, plural, =0{0 पत्ते} =1{1 पत्ता} other{{count} पत्ते}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "discards": "खारज पत्ते",
+  "drawCard": "पत्ता कड्डो",
+  "duplicateName": "एह् नांऽ पैह्लें गै ऐ",
+  "empty": "खाली",
+  "enterName": "किरपा करियै नांऽ लखो",
+  "everyoneWins": "सब्भ जित्ते!",
+  "firstPlayer": "पैह्ला खिलाड़ी",
+  "fortuneWheel": "किस्मत दा चक्कर",
+  "game321Drink": "3, 2, 1...!",
+  "gameBoardNotConfigured": "गल्ती: बोर्ड सेट नेईं ऐ",
+  "gameDrinkRoulette": "रूलेट",
+  "gameHorseRace": "घोड़े दी दौड़",
+  "gameImpostor": "घुसपैठिया",
+  "gameMostLikely": "कुन सब्भनें शा मतां संभव ऐ?",
+  "gameTerribleDecisions": "भैड़े फैसले",
+  "gameTruthDare": "सच्च जां चुनौती",
+  "gameWomboCombo": "Wombo Combo",
+  "gameYoNunca": "मैं कदें नेईं",
+  "homeWidgetFirstLaunch": "विजेट चालू करने आस्तै ऐप इक बारी खोल्लो",
+  "horseRaceProgressA11y": "{suit}: चरण {position} / {total}",
+  "@horseRaceProgressA11y": {
+    "placeholders": {
+      "suit": {
+        "type": "String"
+      },
+      "position": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextAllImpostorsFound": "सारे घुसपैठिये लब्भी गे!",
+  "impostorTextAtLeastThree": "घट्टो-घट्ट 3 खिलाड़ी चाहिदे न।",
+  "impostorTextBeginDiscussion": "चर्चा शुरू करो",
+  "impostorTextChooseElimination": "किसी गी बाह्र करने आस्तै चुनो। तुस अपने आपै गी वोट नेईं देई सकदे।",
+  "impostorTextConfirmVote": "वोट पक्का करो",
+  "impostorTextDescribeWords": "बिना सीधे दस्से शब्दें दी व्याख्या करो। लब्भो कुन नाटक करा करदा ऐ।",
+  "impostorTextEliminatedPlayer": "बाह्र होए दा खिलाड़ी",
+  "impostorTextEveryonesRoles": "सब्भनें दियां भूमिकां",
+  "impostorTextFinishRevealRoles": "खत्म करो ते भूमिकां दस्सो",
+  "impostorTextFirstToSpeak": "पैह्ले बोलने आह्ला",
+  "impostorTextGameOver": "खेढ खत्म",
+  "impostorTextHideCard": "पत्ता लुकाओ",
+  "impostorTextImpostor": "घुसपैठिया",
+  "impostorTextImpostorCard": "तुस घुसपैठिये ओ। कुसे गी पता नेईं लग्गना चाहिदा!",
+  "@impostorTextImpostorCard": {
+    "description": "Social deduction / bluffing game: the impostor must avoid being recognized by other players. 'Blend in' means act inconspicuously, not physically mix substances."
+  },
+  "impostorTextImpostorCounter": "घुसपैठिये (बिना शब्द)",
+  "impostorTextImpostorsWin": "घुसपैठियें दी गिनती बाकी खिलाड़ी दे बराबर जां उंदे शा बध ऐ।",
+  "impostorTextKeyWords": "मुख्ख शब्द",
+  "impostorTextKeyWordsInfo": "हर दो साधारण नागरिक पर मते शा मता इक मुख्ख शब्द (त्रै तक)। शब्द बंडे जंदे न: हर खिलाड़ी गी इक गै पत्ता मिलदा ऐ।",
+  "impostorTextManualVotingInfo": "आप तय करो वोट किस चाल्ली देना ऐ। ऐप वोट जमा नेईं करग।",
+  "impostorTextMultipleRounds": "वोट दी कई बारियां",
+  "impostorTextMultipleRoundsInfo": "जदूं तोड़ी सारे घुसपैठिये नेईं लब्भदे जां बाकी खिलाड़ी दी गिनती दे बराबर नेईं होई जंदे, जारी रक्खो।",
+  "impostorTextNewGame": "नमीं खेढ",
+  "impostorTextNextPlayer": "अगला खिलाड़ी",
+  "impostorTextNextRound": "अगली बारी",
+  "impostorTextPassTo": "गी देओ",
+  "impostorTextPassVoter": "वोट देने आह्ले गी उपकरण देओ। पसंद कोई होर नेईं दिक्खै।",
+  "impostorTextPlayerCount": "{count} खिलाड़ी",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRegular": "साधारण",
+  "impostorTextRevealCard": "पत्ता दस्सो",
+  "impostorTextRoleLimits": "घुसपैठिये: अद्धे शा घट्ट। घुसपैठिये ते गुप्त खिलाड़ी मिलियै: मते शा मता अद्धे खिलाड़ी।",
+  "impostorTextRoleValue": "भूमिका: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextRoundNumber": "बारी {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextSecretCard": "तुंदा गुप्त पत्ता",
+  "impostorTextSecretVoting": "गुप्त वोट",
+  "impostorTextSecretVotingInfo": "हर खिलाड़ी गुप्त वोट दिंदा ऐ।",
+  "impostorTextSeeFinalResult": "आखरी नतीजा दिक्खो",
+  "impostorTextSetUpGame": "खेढ सेट करो",
+  "impostorTextShowCandidates": "उम्मीदवार दस्सो",
+  "impostorTextStartError": "खेढ शुरू नेईं होई सकी। सेटिंग जांचो।",
+  "impostorTextStartGame": "खेढ शुरू करो",
+  "impostorTextStartSecretVoting": "गुप्त वोट शुरू करो",
+  "impostorTextTimeToGiveClues": "सुराग देने दा समां!",
+  "impostorTextUndercover": "गुप्त खिलाड़ी",
+  "impostorTextUndercoverCounter": "गुप्त खिलाड़ी (मिलदा-जुलदा शब्द)",
+  "impostorTextUndercoverInfo": "गुप्त खिलाड़ी बक्खरा शब्द दिक्खदा ऐ ते अपनी भूमिका नेईं जानदा।",
+  "impostorTextVoteAgain": "परतियै वोट देओ",
+  "impostorTextVotesCount": "{count} वोट",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingComplete": "वोट पूरा होआ।",
+  "impostorTextVotingResults": "वोट दे नतीजे",
+  "impostorTextVotingTie": "बराबरी: कोई बाह्र नेईं होआ।",
+  "lastPlayer": "आखरी खिलाड़ी",
+  "managePlayers": "खिलाड़ी प्रबंधत करो",
+  "managePlayersButton": "खिलाड़ी प्रबंधत करो",
+  "manageTeam": "टीम प्रबंधत करो",
+  "mostLikelyUpper": "कुन सब्भनें शा मतां संभव ऐ?",
+  "myBets": "मेरे सट्टे:",
+  "nameTooLong": "नांऽ 15 अक्षरें शा बड्डा नेईं होई सकदा",
+  "next": "अगला",
+  "nextChallenge": "अगली चुनौती",
+  "nextPlayer": "अगला खिलाड़ी",
+  "noBetsYet": "अजें कोई सट्टा नेईं",
+  "noChanges": "कोई बदलाव नेईं",
+  "placeYourBets": "अपने सट्टे लाओ!",
+  "playAgain": "परतियै खेढो",
+  "playerNameHint": "खिलाड़ी दा नांऽ",
+  "playersLabel": "खिलाड़ी:",
+  "playersReady": "{count, plural, =1{1 खिलाड़ी तैयार} other{{count} खिलाड़ी तैयार}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playerWon": "{player} ने खेढ जित्ती ऐ",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "preferenceTitle": "तुस केह् पसंद करगेओ?",
+  "previous": "पैह्ला",
+  "privacyOptionsTooltip": "गोपनीयता दे विकल्प",
+  "raceAboutToStart": "दौड़ शुरू होन आह्ली ऐ!",
+  "redTeam": "लाल टीम",
+  "rewardShop_balance": "बकाया",
+  "rewardShop_billiards": "बिलियर्ड दी गेंद",
+  "rewardShop_bowling": "बॉलिंग दा पिन",
+  "rewardShop_bunny": "ईस्टर दा खरगोश",
+  "rewardShop_buy": "खरीदो",
+  "rewardShop_can": "सोडे दा डब्बा",
+  "rewardShop_controller": "खेढ दा कंट्रोलर",
+  "rewardShop_dart": "डार्ट",
+  "rewardShop_disco": "डिस्को बॉल",
+  "rewardShop_fortuneWheel": "किस्मत दा चक्कर",
+  "rewardShop_gift": "सांता क्लॉज",
+  "rewardShop_glass": "खाली ग्लास",
+  "rewardShop_heel": "उच्ची अड्डी दा जुत्ता",
+  "rewardShop_horse": "घोड़ा",
+  "rewardShop_ice": "बर्फ दा टुकड़ा",
+  "rewardShop_images": "खिलाड़ी दी तस्वीरां",
+  "rewardShop_impostor": "घुसपैठिया",
+  "rewardShop_joker": "जोकर",
+  "rewardShop_linkedPlayers": "खिलाड़ी जोड़ो",
+  "rewardShop_manualIcons": "खिलाड़ी दियां तस्वीरां चुनो",
+  "rewardShop_nextRefresh": "{time} च नमां होग",
+  "rewardShop_phone": "फोन",
+  "rewardShop_pumpkin": "कद्दू",
+  "rewardShop_soda": "सोडे दी बोतल",
+  "rewardShop_title": "इनामें दी हट्टी",
+  "rouletteBlack": "काला",
+  "rouletteBlackUpper": "काला",
+  "rouletteColorResult": "रंग: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "rouletteColumnOne": "कलम 1",
+  "rouletteColumnThree": "कलम 3",
+  "rouletteColumnTwo": "कलम 2",
+  "rouletteEven": "जोड़",
+  "rouletteEvenUpper": "जोड़",
+  "rouletteFirstDozen": "पैह्ली दर्जन",
+  "rouletteGreen": "हरा",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteOdd": "बेजोड़",
+  "rouletteOddUpper": "बेजोड़",
+  "roulettePayoutTwoToOne": "2 दे बदले 1",
+  "rouletteRed": "लाल",
+  "rouletteRedUpper": "लाल",
+  "rouletteResult": "रूलेट दा नतीजा",
+  "rouletteSecondDozen": "दूई दर्जन",
+  "rouletteThirdDozen": "त्रीई दर्जन",
+  "secondsRemaining": "सकिंट बचे",
+  "skipTimer": "टाइमर छोड़ी देओ",
+  "spinRoulette": "रूलेट घुमाओ",
+  "startRace": "दौड़ शुरू करो",
+  "startTimer": "टाइमर शुरू करो",
+  "suitBastos": "चिड़ी",
+  "suitCopas": "प्याले",
+  "suitEspadas": "तलवारां",
+  "suitOros": "सिक्के",
+  "supportLicenses": "Wombo Combo दे बारे च",
+  "supportOnlineProjects": "तुस मेरे प्रोजेक्ट ऑनलाइन रक्खने च मदद करी सकदे ओ!",
+  "supportOpenLinkFailed": "लिंक नेईं खुल्ली सकेआ।",
+  "supportOtherProjects": "होर प्रोजेक्ट",
+  "supportProjectTooltip": "प्रोजेक्ट दी मदद करो",
+  "tapAnywhereToContinue": "जारी रक्खने आस्तै कित्थै बी टैप करो",
+  "tapDiceToRoll": "पासा सिट्टने आस्तै\nपासे पर टैप करो",
+  "tapToSkip": "छोड़ने आस्तै टैप करो",
+  "teams": "टीमां",
+  "thanksForPlaying": "Wombo Combo खेढने आस्तै धन्नवाद!",
+  "timeUp": "समां खत्म!",
+  "truthTitle": "सच्च",
+  "truthUpper": "सच्च",
+  "turnOf": "बारी:",
+  "versusTextArmWrestle": "पंजा लड़ाना",
+  "versusTextArmWrestleInfo": "कूह्नियां इक मजबूत मेज पर रक्खो, हत्थ फगड़ो ते दुए खिलाड़ी दा हत्थ थल्लै करने दी कोशिश करो। पीड़ होऐ ते फौरन रुकी जाओ।",
+  "versusTextBetPrompt": "तुंदे मताबक कुन जित्तग? सट्टे लाओ!",
+  "versusTextBlackjack": "ब्लैकजैक",
+  "versusTextBlackjackHit": "होर पत्ता",
+  "versusTextBlackjackInfo": "हर खिलाड़ी गी दो पत्ते मिलदे न। होर पत्ते लैओ जां रुको। 21 जां इस शा घट्ट दा सब्भनें शा मता जोड़ जित्तदा ऐ।",
+  "minigamesTitle": "निक्की खेढां",
+  "versusTextConnectFour": "इक कतार च चार",
+  "versusTextConnectFourInfo": "इक खाने दे स्तंभ च मोहरा सिट्टो। जित्तने आस्तै चार मोहरे खड़े, लेटे जां तिरछे लगाओ।",
+  "versusTextSlidingTicTacToe": "सरकदी टिक-टैक-टो",
+  "versusTextSlidingTicTacToeInfo": "हर खिलाड़ी त्रै मोहरे रक्खै, फ्ही हर कोई पंज चालां चली सकदा ऐ। अपना इक मोहरा कुसे खाली खाने च लेई जाओ। त्रै इक कतार च लग्गन पर जित्त। नेईं तां आठ-आठ बारियें दे बाद बराबरी।",
+  "versusTextSelectPiece": "मोहरा चुनो",
+  "versusTextSelectDestination": "खाली खाना चुनो",
+  "versusTextBrisca": "ब्रिस्का",
+  "versusTextBriscaInfo": "त्रै-त्रै पत्ते, त्रै बाजियां। सब्भनें शा बड्डा तुरुप जां खेढे गेदे रंग दा बड्डा पत्ता जित्तदा ऐ। जित्तने आह्ला अगली बाजी शुरू करदा ऐ।\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. सब्भनें शा मती बाजियां जित्तने आह्ला जित्तदा ऐ।",
+  "versusTextBriscaTrump": "तुरुप",
+  "versusTextBriscaShowHand": "मेरे पत्ते दस्सो",
+  "versusTextBriscaNextTrick": "अगली बाजी",
+  "versusTextSecretSum": "गुप्त जोड़",
+  "versusTextSecretSumInfo": "हर खिलाड़ी गुप्त तौर पर 1 शा 3 तक इक अंक चुनदा ऐ ते दौनें अंकें दा जोड़ 2 शा 6 तक अंदाजा लांदा ऐ। सब्भनें शा नेड़मा अंदाजा जित्तदा ऐ। बराबर दूरी पर बराबरी।",
+  "versusTextSecretNumber": "गुप्त अंक",
+  "versusTextTotalGuess": "जोड़ दा अंदाजा लाओ",
+  "versusTextConfirmChoice": "पक्का करो",
+  "versusTextBlackjackStand": "रुको",
+  "versusTextBoardMatch": "---- ते ---- **** च आमने-सामने खेढदे न",
+  "versusTextCard": "पत्ता",
+  "versusTextCardMatch": "मेल आह्ले पत्ते",
+  "versusTextCardMatchCorrect": "सही! +1",
+  "versusTextCardMatchFalse": "गलत! -1",
+  "versusTextCardMatchInfo": "दो पत्ते 20 सकिंट दिक्खो। जदूं दौनें दा मुल्ल इक होऐ, दुए खिलाड़ी शा पैह्लें अपना बटन दबाओ। पैह्ला सही टैप 1 अंक दिंदा ऐ; बक्खरे मुल्ल पर टैप करने कन्नै 1 अंक घटदा ऐ। सब्भनें शा मते अंक जित्तदे न।",
+  "versusTextCardMatchRound": "जोड़ी",
+  "versusTextCardMatchTap": "मेल ऐ!",
+  "versusTextCardRank": "दर्जा",
+  "versusTextCell": "खाना",
+  "versusTextClockPass": "फोन देओ",
+  "versusTextClockRunning": "समां लुका दा ऐ। पंज सकिंट दे सब्भनें शा नेड़ै रोको।",
+  "versusTextClockStart": "टाइमर शुरू करो",
+  "versusTextClockStop": "रुको!",
+  "versusTextClockTarget": "निशाना: 5.000 सकिंट",
+  "versusTextClover": "तिपत्ता",
+  "versusTextCoin": "सिक्का",
+  "versusTextCrown": "मुकुट",
+  "versusTextDanceDuel": "नाच दा मुकाबला",
+  "versusTextDanceDuelInfo": "दोनूं ग्रुप दी चुनी दी धुन जां गीत पर 20 सकिंट नच्चन। बाकी सब्भ विजेता चुनन।",
+  "versusTextDiamond": "हीरा",
+  "versusTextDiceDuel": "पासे दा मुकाबला",
+  "versusTextDiceDuelInfo": "हर खिलाड़ी इक पासा सिट्टै। मता अंक जित्तदा ऐ; बराबर अंक पर बराबरी।",
+  "versusTextDiceRoll": "पासा सिट्टो",
+  "versusTextDraw": "बराबरी!",
+  "versusTextEmptyCell": "खाली",
+  "versusTextFaceDown": "पुट्ठा",
+  "versusTextFashionShow": "फैशन चाल दा मुकाबला",
+  "versusTextFashionShowInfo": "बारी-बारी सब्भनें शा अनोखी फैशन चाल चलो। हर इक दे कोल 20 सकिंट न। ग्रुप सब्भनें शा अच्छी चाल पर वोट देग।",
+  "versusTextFlexibilityDuel": "लचीलापन दा मुकाबला",
+  "versusTextFlexibilityDuelInfo": "गोडे सीधे रक्खियै खड़ो ते पैरें दियां उंगलियां छूने दी कोशिश करो। गोडे बिना मोड़े जेह्ड़ा मता अग्गें पुज्जै ओह् जित्तदा ऐ। जोर नेईं लाओ।",
+  "versusTextFloorRaceDuel": "फर्श पर दौड़",
+  "versusTextFloorRaceDuelInfo": "साफ ते सुरक्षित फर्श पर दोनूं टंगां जोड़ियै ते बाहं शरीर दे कन्नै करियै लेटी जाओ। बिना खड़ोते नेड़मी तय आखरी लकीर तक दौड़ो। तकलीफ होऐ ते रुको।",
+  "versusTextHeart": "दिल",
+  "versusTextHigher": "बड्डा",
+  "versusTextHigherContinue": "अगला पत्ता",
+  "versusTextHigherCorrect": "सही!",
+  "versusTextHigherLower": "बड्डा जां निक्का",
+  "versusTextHigherLowerInfo": "बारी-बारी फोन लैओ। हर खिलाड़ी पंज बारी अंदाजा लांदा ऐ जे अगला पत्ता बड्डा होग जां निक्का। इक्का सब्भनें शा बड्डा ऐ; सब्भनें शा मते सही अंदाजे जित्तदे न।",
+  "versusTextHigherPass": "फोन देओ",
+  "versusTextHigherProgress": "अंदाजा",
+  "versusTextHigherReady": "मेरा पत्ता दस्सो",
+  "versusTextHigherWrong": "गलत!",
+  "versusTextHighFive": "फुर्ती दा मुकाबला",
+  "versusTextHighFiveInfo": "हत्थ अग्गें करो। हर खिलाड़ी दे कोल त्रै मौके न दुए दा हत्थ छूने आस्तै, ओह्दे हत्थ पिच्छें करने शा पैह्लें। हर कोशिश मगरा भूमिका बदलो।",
+  "versusTextJokeDuel": "बेस्वाद चुटकले दा मुकाबला",
+  "versusTextJokeDuelInfo": "बारी-बारी बिना हस्से बेवकूफी आह्ले चुटकले सुनाओ। जेह्ड़ा पैह्लें हस्सग ओह् हारग। जे कोई नेईं हस्सदा तां ग्रुप सब्भनें शा मजेदार चुनग।",
+  "versusTextLightFalseStart": "गलत शुरुआत",
+  "versusTextLightFinished": "खत्म",
+  "versusTextLightNoReaction": "कोई प्रतिक्रिया नेईं",
+  "versusTextLightNow": "चलो!",
+  "versusTextLightPress": "टैप करो!",
+  "versusTextLightWait": "रुको",
+  "versusTextLower": "निक्का",
+  "versusTextMatched": "मेल होई गेआ",
+  "versusTextMemory": "याददाश्त",
+  "versusTextMemoryInfo": "मेल खंदियां जोड़ियां खोजो। मेल होने पर तुंदी इक होर बारी।",
+  "versusTextObjectFlirtDuel": "चीज दी तारीफ दा मुकाबला",
+  "versusTextObjectFlirtDuelInfo": "हर खिलाड़ी कुसे बेजान चीज, जियां लैंप जां कुशन, दी मजाकिया ते अनोखी तारीफ करै। ग्रुप सब्भनें शा मजेदार प्रदर्शन चुनग।",
+  "versusTextOddsEvens": "जोड़ जां बेजोड़",
+  "versusTextOddsEvensInfo": "जोड़ जां बेजोड़ चुनो, फ्ही दोनूं इक्कै समें 0 शा 5 उंगलियां दस्सो। जोड़ करियै विजेता लब्भो।",
+  "versusTextParanormalStoryDuel": "अनोखी भूत-प्रेत दियां कहानियां",
+  "versusTextParanormalStoryDuelInfo": "हर खिलाड़ी अपनी सब्भनें शा अजीब भूत-प्रेत जां रहस्यमयी कहानी सुनाऐ। ग्रुप सब्भनें शा प्रभावशाली कहानी चुनग।",
+  "versusTextPerfectTimer": "सही स्टॉपवॉच",
+  "versusTextPerfectTimerInfo": "हर खिलाड़ी गुप्त तौर पर लुकाई दी स्टॉपवॉच गी 5.000 सकिंट दे सब्भनें शा नेड़ै रोकै। बारियें मगरा फोन अग्गें देओ। सब्भनें शा नेड़मा जित्तदा ऐ।",
+  "versusTextPoker": "5-पत्ते ड्रॉ पोकर",
+  "versusTextPokerDraw": "हत्थ पक्का करो",
+  "versusTextPokerIntro": "हर खिलाड़ी गी पंज पत्ते मिलदे न ते त्रै तक बदली सकदा ऐ। सब्भनें शा अच्छा हत्थ जित्तदा ऐ। बारियें मगरा फोन अग्गें देओ।",
+  "versusTextPokerPass": "दस्से गेदे खिलाड़ी गी फोन देओ। ओह् गै अपना हत्थ खोल्लै।",
+  "versusTextPokerReveal": "मेरे पत्ते दस्सो",
+  "versusTextPokerSelection": "बदलने आस्तै त्रै तक पत्ते चुनो जां पंजें गी रक्खो।",
+  "versusTextPong": "पुराना पोंग",
+  "versusTextPongField": "खड़े परदे च पोंग। उप्पर जां थल्लै आह्ली पट्टी आडी दिशा च सरकाओ।",
+  "versusTextPongInfo": "हर खिलाड़ी फोन दे अपने सिरे दी पट्टी चलांदा ऐ। पैह्ला 3 अंक हासल करने आह्ला जित्तदा ऐ।",
+  "versusTextPrecision": "सटीकता",
+  "versusTextPrecisionAttempt": "कोशिश",
+  "versusTextPrecisionInfo": "दोनूं खिलाड़ी अपने चलदे निशान गी बिच्च दे सब्भनें शा नेड़ै रोकन। हर इक दे कोल त्रै कोशिशां ते कुल 15 सकिंट न। हर कोशिश च 100 अंक तक मिलदे न; सब्भनें शा मता जोड़ जित्तदा ऐ।",
+  "versusTextPrecisionLast": "आखरी कोशिश",
+  "versusTextPrecisionPoints": "अंक",
+  "versusTextPrecisionStop": "रुको!",
+  "versusTextPrecisionTarget": "चलदे निशान गी ऐन बिच्च रोको",
+  "versusTextPushUpDuel": "पुश-अप दा मुकाबला",
+  "versusTextPushUpDuelInfo": "दोनूं 20 सकिंट च नियंत्रित पुश-अप जिन्ने होई सकन करन। सिर्फ ठीक पूरे कीते पुश-अप गिनो; मती गिनती जित्तदी ऐ। पीड़ होऐ ते रुको।",
+  "versusTextRockPaper": "पत्थर, कागज, कैंची",
+  "versusTextRockPaperInfo": "त्रै पर दोनूं पत्थर, कागज जां कैंची दस्सन। त्रै चा दो जित्तने आह्ला जित्तदा ऐ।",
+  "versusTextSpade": "हुकम",
+  "versusTextSquatDuel": "स्क्वाट दा मुकाबला",
+  "versusTextSquatDuelInfo": "दोनूं 20 सकिंट च नियंत्रित स्क्वाट जिन्ने होई सकन करन। सिर्फ ठीक पूरे कीते स्क्वाट गिनो; मती गिनती जित्तदी ऐ। पीड़ होऐ ते रुको।",
+  "versusTextStaring": "टकटकी दा मुकाबला",
+  "versusTextStaringInfo": "इक्क-दुए दियां अक्खीं च दिक्खो। पैह्लें पलक झपकने जां हस्सने आह्ला हारदा ऐ।",
+  "versusTextStart": "शुरू करो",
+  "versusTextTap": "टैप करो!",
+  "versusTextTapRace": "टैप दी दौड़",
+  "versusTextTapRaceInfo": "दोनूं खिलाड़ी 10 सकिंट आस्तै अपना बटन जिन्ना छेती होई सकै दबान। सब्भनें शा मते अंक जित्तदे न।",
+  "versusTextThumbWar": "अंगूठे दी लड़ाई",
+  "versusTextThumbWarInfo": "हत्थ फगड़ो ते दुए खिलाड़ी दे अंगूठे गी त्रै सकिंट थल्लै दबाई रक्खने दी कोशिश करो।",
+  "versusTextTicTacToe": "टिक-टैक-टो",
+  "versusTextTicTacToeInfo": "बारी-बारी खेढो। जित्तने आस्तै त्रै दी कतार बनाओ।",
+  "versusTextTrafficLight": "ट्रैफिक लाइट",
+  "versusTextTrafficLightInfo": "हरी बत्ती दी बलगा करो, फ्ही अपना बटन दबाओ। लाल बत्ती पर टैप गलत शुरुआत ऐ ते हार होग। सब्भनें शा छेती प्रतिक्रिया जित्तदी ऐ।",
+  "versusTextTurn": "बारी:",
+  "versusTextTwerkDuel": "ट्वर्क दा मुकाबला",
+  "versusTextTwerkDuelInfo": "दोनूं खिलाड़ी इक निक्का ट्वर्क नाच करन। ग्रुप सब्भनें शा अनोखा प्रदर्शन चुनग; हिस्सा लैना अपनी मर्जी ऐ।",
+  "versusTextVersus": "आमने-सामने",
+  "versusTextVs": "बनाम",
+  "versusTextWanted": "तलाश",
+  "versusTextWantedFind": "लब्भो",
+  "versusTextWantedInfo": "अपने मैदान च 35 चलदियां तस्वीरें चा 3 मेल खाने आह्लियां तस्वीरां खोजो। सारे 3 पैह्ले खोजने आह्ला जित्तदा ऐ। 20 सकिंट मगरा मते अंक जित्तदे न; बराबर अंक पर बराबरी।",
+  "versusTextWins": "जित्ती गेआ!",
+  "volumeTooltip": "अवाज",
+  "wait": "बलगा करो...",
+  "webLoadGamesFailed": "खेढां लोड नेईं होई सकियां। अपना कनेक्शन जांचो।",
+  "whatDoYouPreferUpper": "तुस केह् पसंद करगेओ?",
+  "yoNuncaUpper": "मैं कदें नेईं",
+  "rewardShop_reorderPlayers": "खिलाड़ियें दा क्रम बदलो",
+  "rewardShop_statistics": "खेढ दे आंकड़े",
+  "rewardShop_bottleGame": "बोतल घुमाओ",
+  "rewardShop_playTime": "खेढ दा समां",
+  "rewardShop_features": "सहूलतां",
+  "gameStats_progress": "खेढ दी तरक्की",
+  "gameStats_activity": "मैं किन्ना खेढेआ ऐ?",
+  "gameStats_time": "समां",
+  "gameStats_totalTime": "कुल समां",
+  "gameStats_prompts": "सवाल ते चुनौतियां",
+  "gameStats_gamesAndSpins": "खेढां ते चक्कर",
+  "gameStats_boardSpaces": "बोर्ड दे खाने",
+  "gameStats_group": "मेरा ग्रुप",
+  "gameStats_groupSize": "ग्रुप दा आकार",
+  "gameStats_groupPlayers": "तुस कुंदे कन्नै खेढदे ओ?",
+  "gameStats_averagePlayers": "खिलाड़ियें दी औसत",
+  "gameStats_noData": "अजें कोई डाटा नेईं",
+  "gameStats_versusDraws": "मुकाबलें दियां बराबरियां",
+  "gameStats_versusMatches": "मुकाबले दे मोड मताबक खेढां",
+  "gameStats_trackingNotice": "इस अपडेट शा अग्गें नमें आंकड़े दर्ज होंदे न।",
+  "gameStats_spins": "चक्कर",
+  "rouletteModeForFun": "मस्ती आस्तै"
+}

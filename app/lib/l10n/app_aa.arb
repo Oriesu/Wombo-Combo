@@ -1,0 +1,589 @@
+{
+  "@@locale": "aa",
+  "achievementDescription_christmas_list_switch": "Karismasih waktit inki digirta num Santaah meqe awka kee uma awka listitteh fan milaag.",
+  "achievementDescription_countdown_100": "Derrel fan loowo abalih 100 essero gey.",
+  "achievementDescription_countdown_300": "Derrel fan loowo abalih 300 essero gey.",
+  "achievementDescription_countdown_all": "Derrel fan loowo abalih esseroora inkih gey.",
+  "achievementDescription_daredevil_100": "100 aqakkan gey.",
+  "achievementDescription_daredevil_all": "Aqakkanitte inkih gey.",
+  "achievementDescription_easter_eggs": "Iisterih waktit qellise 7 naala inkih gey.",
+  "achievementDescription_filthy_rich": "Inki waktit 1,000 poyinti kobxis.",
+  "achievementDescription_generic_321_played": "3, 2, 1...! digir.",
+  "achievementDescription_generic_all_played": "Abal qaynatitte inkih digir wagit.",
+  "achievementDescription_generic_impostor_played": "Dirab abalah digir inki adda.",
+  "achievementDescription_generic_most_likely_played": "Iyya inkihik takkem duuda? abal digir.",
+  "achievementDescription_generic_never_played": "Anu abadan... abal digir.",
+  "achievementDescription_generic_teams_played": "Buttah aqakkanitte digir.",
+  "achievementDescription_generic_terrible_played": "Uma margaqoqâ abal digir.",
+  "achievementDescription_generic_truth_dare_played": "Numma hinnay aqakkan abal digir.",
+  "achievementDescription_generic_versus_played": "Namma numih tarti inki adda digir.",
+  "achievementDescription_halloween_jokers": "Namma kaartih koborak Halloween 4 joker inkih ascass.",
+  "achievementDescription_horse_race_four_suits": "4 kaartih qaynatih kulli tiyak inki adda yaysi.",
+  "achievementDescription_horse_race_played": "Farasih raddi qimbis.",
+  "achievementDescription_impostor_100": "Dirab abalat dariifah digirta marih 100 baxaabaxsa le qangara gey.",
+  "achievementDescription_impostor_all": "Dirab abalat dariifah digirta marih qangara inkih gey.",
+  "achievementDescription_impostor_role_master": "Dirab abalat inki digirta num dariifah num, dirab abba kee qellise nammayhayto kinuk yaysi.",
+  "achievementDescription_minigame_explorer": "Abal gexsitil qunxa abalte inkih digir.",
+  "achievementDescription_most_likely_legend": "Iyya inkihik takkem duuda? esseroora inkih gey.",
+  "achievementDescription_never_100": "Anu abadan... abalih 100 qangara gey.",
+  "achievementDescription_never_300": "Anu abadan... abalih 300 qangara gey.",
+  "achievementDescription_never_500": "Anu abadan... abalih 500 qangara gey.",
+  "achievementDescription_never_all": "Anu abadan... abalih qangara inkih gey.",
+  "achievementDescription_roulette_master_of_gambling": "Ruletat seerat lakqo hayeh yaysi.",
+  "achievementDescription_roulette_place_your_bets": "Rulet inki adda digir.",
+  "achievementDescription_team_challenge_champion": "Buttah aqakkanitte inkih gey.",
+  "achievementDescription_terrible_decisions_expert": "Uma margaqooqi inkih gey.",
+  "achievementDescription_truth_seeker": "Nummah esseroora inkih gey.",
+  "achievementDescription_wombo_combo_champion": "Wombo Combo abal gaba kal.",
+  "achievementDescription_wombo_combo_geek": "Qusba kasih esseroora inkih gey.",
+  "achievementEasterEgg": "Qellise Iister naala",
+  "achievementsCount": "{total} fanat {completed} fakimt",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "achievementsLoadError": "Digirte caal tanim beyam madudinna.",
+  "achievementsLocked": "Alifimte",
+  "achievementsPlayUnavailable": "Google Play Games away xoqoysimtam madudda. Ku digirte geytooti tahal wagitta duudda.",
+  "achievementsRefreshProgress": "Digirte caal qusba",
+  "achievementsTitle": "Yaysi geytooti",
+  "achievementsUnlocked": "Fakimte",
+  "achievementTitle_christmas_list_switch": "Karismas: Uma hinnay meqe?",
+  "achievementTitle_countdown_100": "3, 2, 1...!: Qusba digirta num",
+  "achievementTitle_countdown_300": "3, 2, 1...!: Kas le num",
+  "achievementTitle_countdown_all": "3, 2, 1...!: Mashhuur num",
+  "achievementTitle_daredevil_100": "Numma hinnay aqakkan: Agaar le",
+  "achievementTitle_daredevil_all": "Numma hinnay aqakkan: Agaar le II",
+  "achievementTitle_easter_eggs": "Iister: Angoyya gorisiyya",
+  "achievementTitle_filthy_rich": "Lakqo mango num",
+  "achievementTitle_generic_321_played": "3, 2, 1...!: Derrel fan loowo qimbise",
+  "achievementTitle_generic_all_played": "Abalte inkih digirta num",
+  "achievementTitle_generic_impostor_played": "Dirab abba: Agat yassakat",
+  "achievementTitle_generic_most_likely_played": "Iyya inkihik takkem duuda?: Naharsi dooriyya",
+  "achievementTitle_generic_never_played": "Anu abadan...: Naharsi dawra",
+  "achievementTitle_generic_teams_played": "Buttah aqakkan: Buttah digirta num",
+  "achievementTitle_generic_terrible_played": "Uma margaqooqi: Gibdi dooriyya",
+  "achievementTitle_generic_truth_dare_played": "Numma hinnay aqakkan: Ku dawra",
+  "achievementTitle_generic_versus_played": "Namma numih tarti: Naharsi tarti",
+  "achievementTitle_halloween_jokers": "Alam gaba kalta wakti 4 joker",
+  "achievementTitle_horse_race_four_suits": "Farasih raddi: 4 kaartih qaynatitte",
+  "achievementTitle_horse_race_played": "Farasih raddi: Qimbisiyya xica",
+  "achievementTitle_impostor_100": "Dirab abba: Dirabih kas abba",
+  "achievementTitle_impostor_all": "Dirab abba: Mashhuur num",
+  "achievementTitle_impostor_role_master": "Dudda inkih kas abba",
+  "achievementTitle_minigame_explorer": "Qunxa abalte digirta num",
+  "achievementTitle_most_likely_legend": "Iyya inkihik takkem duuda? mashhuur num",
+  "achievementTitle_never_100": "Anu abadan...: Qusba digirta num",
+  "achievementTitle_never_300": "Anu abadan...: Dumaak sugte digirta num",
+  "achievementTitle_never_500": "Anu abadan...: Kas le num",
+  "achievementTitle_never_all": "Anu abadan...: Mashhuur num",
+  "achievementTitle_roulette_master_of_gambling": "Rulet: Lakqoh ayyunti kas abba",
+  "achievementTitle_roulette_place_your_bets": "Rulet: Ku lakqo hay",
+  "achievementTitle_team_challenge_champion": "Buttah aqakkan yaysi abba",
+  "achievementTitle_terrible_decisions_expert": "Uma margaqooqih kas abba",
+  "achievementTitle_truth_seeker": "Numma hinnay aqakkan: Numma gorisiyya",
+  "achievementTitle_wombo_combo_champion": "Wombo Combo yaysi abba",
+  "achievementTitle_wombo_combo_geek": "Wombo Combo kas abba",
+  "add": "Os",
+  "addNamesHint": "Migaqitte os",
+  "addNamesUnlockModes": "Mango abal qaynatitte, aqakkanitte kee esseró fakamkeh digirta mari os",
+  "adultWarning": "Tama appil kaxxa maraw tan caagiida kee alkoolih yab yan. Kaxxa maraw calli tan.",
+  "appearanceApply": "Xoqoysim",
+  "appearanceBlue": "Kuclini",
+  "appearanceButton": "Buttoon {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "appearanceDarkMode": "Digra iskiriini",
+  "appearanceEventInterface": "Abal ayyunti iskiriini",
+  "appearanceGreen": "Anxaxini",
+  "appearanceInvalidColor": "Qado kee data dooram maduudda.",
+  "appearanceLightColor": "Qado iskiriini bisu",
+  "appearanceNormalOnly": "Ummat innoowa iskiriini callih xoqoysimta; abal ayyunti isi bisu dacrisa.",
+  "appearanceRed": "Qasa",
+  "appearanceTitle": "Bisu kee innoowa",
+  "appStartupFailed": "Wombo Combo qimbisam madudinna.\n{error}",
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "back": "Derre fan",
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "betOnWinningHorse": "Yaysem takkulta farasih amol lakqo hay",
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "blueTeam": "Kuclini butta",
+  "bugReportAdditionalInfoHint": "Maca tekke? Maca yakkeem kasitte?",
+  "bugReportAdditionalInfoLabel": "Osisiyya xaagi",
+  "bugReportCategoryFunctionality": "Abina",
+  "bugReportCategoryOther": "Akiim",
+  "bugReportCategoryTranslation": "Tarjuma",
+  "bugReportDiagnosticsNote": "Tama iskiriinih tekniki xaagi isih ossimta. Digirta marih migaqitte maossimta.",
+  "bugReportSend": "Xaagi ruub",
+  "bugReportSendFailed": "Xaagi ruubam madudinna",
+  "bugReportSendFailedCopied": "Ruubam madudinna. Xaagi clipboard fan copy abimte.",
+  "bugReportSending": "Ruubak tan…",
+  "bugReportSent": "Xaagi meqennal rubimte",
+  "bugReportTitle": "Qellat xaagi ruub",
+  "bugReportTypeLabel": "Qellatih qaynat",
+  "cellChallengeTitle": "Aqakkan",
+  "cellGeekQuestionTitle": "Kasih essero",
+  "cellLabel": "Booxa:",
+  "cellNumber": "Booxa {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "Milaagitte isih dacrisimta",
+  "choose": "Door:",
+  "christmasGoodTeam": "Meqe awka",
+  "christmasNaughtyTeam": "Uma awka",
+  "congratulations": "Yi ruffa!",
+  "continueButton": "Sinni ciggiil",
+  "currentPlayers": "Awayih digirta mari ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dareUpper": "AQAKKAN",
+  "deck": "Kaartih kobor",
+  "deckCards": "{count, plural, =0{0 kaarti} =1{1 kaarti} other{{count} kaarti}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "discards": "Cabte kaartitte",
+  "drawCard": "Kaarti bey",
+  "duplicateName": "Tama migaq sugte",
+  "empty": "Anuk sinni",
+  "enterName": "Migaq kutub",
+  "everyoneWins": "Kulli num yaysih!",
+  "firstPlayer": "Naharsi digirta num",
+  "fortuneWheel": "Baxtih wareer",
+  "game321Drink": "3, 2, 1...!",
+  "gameBoardNotConfigured": "Qellat: Abal miiza bicinna",
+  "gameDrinkRoulette": "Rulet",
+  "gameHorseRace": "Farasih raddi",
+  "gameImpostor": "Dirab abba",
+  "gameMostLikely": "Iyya inkihik takkem duuda?",
+  "gameTerribleDecisions": "Uma margaqooqi",
+  "gameTruthDare": "Numma hinnay aqakkan",
+  "gameWomboCombo": "Wombo Combo",
+  "gameYoNunca": "Anu abadan...",
+  "homeWidgetFirstLaunch": "Widget qimbisamkeh app inki adda fak",
+  "horseRaceProgressA11y": "{suit}: {total} fanat {position} caddo",
+  "@horseRaceProgressA11y": {
+    "placeholders": {
+      "suit": {
+        "type": "String"
+      },
+      "position": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextAllImpostorsFound": "Dirab abbobti inkih geytimte!",
+  "impostorTextAtLeastThree": "Inkimek 3 digirta num faxximta.",
+  "impostorTextBeginDiscussion": "Yab qimbis",
+  "impostorTextChooseElimination": "Iyya abal akak cabtam door. Isi amol dooram maduudda.",
+  "impostorTextConfirmVote": "Ku dooriyya nummah ab",
+  "impostorTextDescribeWords": "Qangara isi gital maxcinna ka baxxaqis. Iyya dirab abba kinnim gey.",
+  "impostorTextEliminatedPlayer": "Abalak yawqe digirta num",
+  "impostorTextEveryonesRoles": "Kulli numih abina",
+  "impostorTextFinishRevealRoles": "Gaba kal kee abina ascass",
+  "impostorTextFirstToSpeak": "Naharsih yaaba num",
+  "impostorTextGameOver": "Abal gaba kale",
+  "impostorTextHideCard": "Kaarti qellis",
+  "impostorTextImpostor": "Dirab abba",
+  "impostorTextImpostorCard": "Atu dirab abba kito. Num ken aaxige way!",
+  "@impostorTextImpostorCard": {
+    "description": "Social deduction / bluffing game: the impostor must avoid being recognized by other players. 'Blend in' means act inconspicuously, not physically mix substances."
+  },
+  "impostorTextImpostorCounter": "Dirab abbobti (qangara sinnim)",
+  "impostorTextImpostorsWin": "Dirab abbobti loowo raqte digirta marih loowo innah yan hinnay kaak mango.",
+  "impostorTextKeyWords": "Muftaaxih qangara",
+  "impostorTextKeyWordsInfo": "Namma dariifah digirta marah inki muftaaxih qangara calli (sidoc fan). Qangara faxsimta: kulli digirta num inki kaarti geyta.",
+  "impostorTextManualVotingInfo": "Sin hortum dooriyya abtan gita margaq. App toh dooriyya makobxissa.",
+  "impostorTextMultipleRounds": "Mango dooriyyah dawra",
+  "impostorTextMultipleRoundsInfo": "Dirab abbobti inkih geytime fanah hinnay ken loowo raqte aki mari luk innah yan fanah qagit.",
+  "impostorTextNewGame": "Qusba abal",
+  "impostorTextNextPlayer": "Ciggiila digirta num",
+  "impostorTextNextRound": "Ciggiila dawra",
+  "impostorTextPassTo": "Kaah acay",
+  "impostorTextPassVoter": "Alat dooriyya abta numuh acay. Aki num kay dooriyya mawagitin.",
+  "impostorTextPlayerCount": "{count} digirta num",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRegular": "Dariifah",
+  "impostorTextRevealCard": "Kaarti ascass",
+  "impostorTextRoleLimits": "Dirab abbobti: inkihik namma fanat dagah tirtan. Dirab abbobti kee nammayhayto sitta luk: digirta mari fanat namma fan calli.",
+  "impostorTextRoleValue": "Abina: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextRoundNumber": "Dawra {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextSecretCard": "Ku suta kaarti",
+  "impostorTextSecretVoting": "Suta dooriyya",
+  "impostorTextSecretVotingInfo": "Kulli digirta num sutat dooriyya abta.",
+  "impostorTextSeeFinalResult": "Gabah xalu wagit",
+  "impostorTextSetUpGame": "Abal bicis",
+  "impostorTextShowCandidates": "Doorimta mari ascass",
+  "impostorTextStartError": "Abal qimbisam madudinna. Abal bicsa wagit.",
+  "impostorTextStartGame": "Abal qimbis",
+  "impostorTextStartSecretVoting": "Suta dooriyya qimbis",
+  "impostorTextTimeToGiveClues": "Asmatitte tacem waktih!",
+  "impostorTextUndercover": "Qellise nammayhayto",
+  "impostorTextUndercoverCounter": "Qellise nammayhayto (innah yan qangara)",
+  "impostorTextUndercoverInfo": "Qellise nammayhayto baxsale qangara wagitta kee isi abina maaxiga.",
+  "impostorTextVoteAgain": "Dooriyya qagit",
+  "impostorTextVotesCount": "{count} dooriyya",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingComplete": "Dooriyya gaba kale.",
+  "impostorTextVotingResults": "Dooriyyah xalu",
+  "impostorTextVotingTie": "Innah yan: numuk ma cabsimta.",
+  "lastPlayer": "Ellecaboh digirta num",
+  "managePlayers": "Digirta mari xiinis",
+  "managePlayersButton": "Digirta mari xiinis",
+  "manageTeam": "Butta xiinis",
+  "mostLikelyUpper": "IYYA INKIHIK TAKKEM DUUDA?",
+  "myBets": "Yi lakqoh ayyunti:",
+  "nameTooLong": "Migaq 15 fidelak mango takkem madudda",
+  "next": "Ciggiila",
+  "nextChallenge": "Ciggiila aqakkan",
+  "nextPlayer": "Ciggiila digirta num",
+  "noBetsYet": "Lakqoh ayyunti away fan mali",
+  "noChanges": "MILAAG MALI",
+  "placeYourBets": "Sin lakqo haya!",
+  "playAgain": "Abal qagit",
+  "playerNameHint": "Digirta numih migaq",
+  "playersLabel": "Digirta mari:",
+  "playersReady": "{count, plural, =1{1 digirta num bicte} other{{count} digirta num bicte}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playerWon": "{player} abal yaysih",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "preferenceTitle": "Maca doorta?",
+  "previous": "Dumah",
+  "privacyOptionsTooltip": "Sutah dooriyya",
+  "raceAboutToStart": "Raddi qimbisam faxxa!",
+  "redTeam": "Qasa butta",
+  "rewardShop_balance": "Lakqoh raqta",
+  "rewardShop_billiards": "Bilyard koqoso",
+  "rewardShop_bowling": "Bowling pin",
+  "rewardShop_bunny": "Iisterih qangaraabi",
+  "rewardShop_buy": "Mey",
+  "rewardShop_can": "Sodah qambissa",
+  "rewardShop_controller": "Abal xiinisiyyi alat",
+  "rewardShop_dart": "Dart",
+  "rewardShop_disco": "Diskoh koqoso",
+  "rewardShop_fortuneWheel": "Baxtih wareer",
+  "rewardShop_gift": "Santa Claus",
+  "rewardShop_glass": "Anuk sinni kaas",
+  "rewardShop_heel": "Fay le uffaysi",
+  "rewardShop_horse": "Faras",
+  "rewardShop_ice": "Dabaabah gaba",
+  "rewardShop_images": "Digirta marih asmatitte",
+  "rewardShop_impostor": "Dirab abba",
+  "rewardShop_joker": "Joker",
+  "rewardShop_linkedPlayers": "Digirta mari sittat xayyos",
+  "rewardShop_manualIcons": "Digirta marih asmatitte door",
+  "rewardShop_nextRefresh": "{time} lakal qusboowe",
+  "rewardShop_phone": "Telefon",
+  "rewardShop_pumpkin": "Duba",
+  "rewardShop_soda": "Sodah botol",
+  "rewardShop_title": "Gadda dukaana",
+  "rouletteBlack": "Data",
+  "rouletteBlackUpper": "DATA",
+  "rouletteColorResult": "Bisu: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "rouletteColumnOne": "1 kolom",
+  "rouletteColumnThree": "3 kolom",
+  "rouletteColumnTwo": "2 kolom",
+  "rouletteEven": "Namma fan fanata",
+  "rouletteEvenUpper": "NAMMA FAN FANATA",
+  "rouletteFirstDozen": "1–12",
+  "rouletteGreen": "Anxaxini",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteOdd": "Tayso le",
+  "rouletteOddUpper": "TAYSO LE",
+  "roulettePayoutTwoToOne": "2 fan 1",
+  "rouletteRed": "Qasa",
+  "rouletteRedUpper": "QASA",
+  "rouletteResult": "Ruletih xalu",
+  "rouletteSecondDozen": "13–24",
+  "rouletteThirdDozen": "25–36",
+  "secondsRemaining": "sekondi raqte",
+  "skipTimer": "Wakti loowo tab",
+  "spinRoulette": "Rulet wareeris",
+  "startRace": "Raddi qimbis",
+  "startTimer": "Wakti loowo qimbis",
+  "suitBastos": "Ulli",
+  "suitCopas": "Kaasitte",
+  "suitEspadas": "Gilitte",
+  "suitOros": "Lakqitte",
+  "supportLicenses": "Wombo Combo wagsiisak",
+  "supportOnlineProjects": "Yi proyekti internetil sugemkeh yoo catam duudda!",
+  "supportOpenLinkFailed": "Link fakam madudinna.",
+  "supportOtherProjects": "Aki proyekti",
+  "supportProjectTooltip": "Proyekti cat",
+  "tapAnywhereToContinue": "Ciggiilamkeh iskiriinih inni arac tab",
+  "tapDiceToRoll": "Dadi tab\ndadih radisamkeh",
+  "tapToSkip": "Tabamkeh tab",
+  "teams": "Buttitte",
+  "thanksForPlaying": "Wombo Combo digirtamih gadda gey!",
+  "timeUp": "Wakti gaba kalte!",
+  "truthTitle": "Numma",
+  "truthUpper": "NUMMA",
+  "turnOf": "Dawra:",
+  "versusTextArmWrestle": "Gabah tarti",
+  "versusTextArmWrestleInfo": "Sin gabah ganqara kaxxa meqe miizal hayya, sitta gaba qambissa, aka numih gaba gubal tayyeeqem gibbat. Biya tekkeh, ellecaboh soolisa.",
+  "versusTextBetPrompt": "Iyya yaysem takkulta? Ku lakqo hay!",
+  "versusTextBlackjack": "Blakjak",
+  "versusTextBlackjackHit": "Kaarti bey",
+  "versusTextBlackjackInfo": "Kulli digirta num namma kaarti geyta. Ossina kaarti bey hinnay sool. 21 hinnay kaak dago loowoh inkih kaxxa tiya yayseh.",
+  "minigamesTitle": "Qunxa abal",
+  "versusTextConnectFour": "Inki xical afara",
+  "versusTextConnectFourInfo": "Inki uwwayti kolomil obbis. Inki xica amol, gubal hinnay geera gital afara haytek yaysi.",
+  "versusTextSlidingTicTacToe": "Tik-tak-too milaaga",
+  "versusTextSlidingTicTacToeInfo": "Kulli num sidoc uwwayti hay, toh lakal konoy adda fanah milaag. Ku uwwaytik inki tiya inni booxa anuk sinni fan bey. Inki xical sidoc uwwayti haytek yaysi. Toh cakkiseek kulli num bahar adda digirtek innah yan.",
+  "versusTextSelectPiece": "Uwwayti door",
+  "versusTextSelectDestination": "Anuk sinni booxa door",
+  "versusTextBrisca": "Briska",
+  "versusTextBriscaInfo": "Kulli num sidoc kaarti luk sidoc dawra digirta. Inkihik fay le trump kaarti yayseh; toh sinniik naharsih kaarti qaynatak fay le kaarti yayseh. Yayse num ciggiila dawra qimbisa.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Inkihik mango dawra yayse num yayseh.",
+  "versusTextBriscaTrump": "Trump",
+  "versusTextBriscaShowHand": "Yi kaartitte ascass",
+  "versusTextBriscaNextTrick": "Ciggiila kaartih dawra",
+  "versusTextSecretSum": "Suta kobor",
+  "versusTextSecretSumInfo": "Kulli digirta num 1 fan 3 loowok inki loowo sutat doorah. Namma loowoh kobor 2 fan 6 takkel. Elle rabti xayi le takkayti yayseh. Xexxa innah yan innah yan.",
+  "versusTextSecretNumber": "Suta loowo",
+  "versusTextTotalGuess": "Koborte loowo takkel",
+  "versusTextConfirmChoice": "Nummah ab",
+  "versusTextBlackjackStand": "Sool",
+  "versusTextBoardMatch": "---- kee ---- **** addat sittat tartan",
+  "versusTextCard": "Kaarti",
+  "versusTextCardMatch": "Innah tan kaartitte",
+  "versusTextCardMatchCorrect": "Numma! +1",
+  "versusTextCardMatchFalse": "Qellat! -1",
+  "versusTextCardMatchInfo": "20 sekondal namma kaarti wagit. Nammayih loowo innah yan waqdi aka digirta numuk naharsih ku buttoon tab. Naharsih nummah tabiyya 1 poyinti geyta; baxa loowo yan waqdi tabek 1 poyinti daga. Inkihik mango poyinti lito num yayseh.",
+  "versusTextCardMatchRound": "Namma innah yan",
+  "versusTextCardMatchTap": "INNAH YAN!",
+  "versusTextCardRank": "caddo",
+  "versusTextCell": "Booxa",
+  "versusTextClockPass": "Telefon kaah acay",
+  "versusTextClockRunning": "Wakti qellimte. Konoy sekondi fan inkih xayi le gital soolis.",
+  "versusTextClockStart": "Wakti loowo qimbis",
+  "versusTextClockStop": "SOOLIS!",
+  "versusTextClockTarget": "Maqsad: 5.000 s",
+  "versusTextClover": "sidoc wadar",
+  "versusTextCoin": "birti lakqo",
+  "versusTextCrown": "amoh koofiyat",
+  "versusTextDanceDuel": "Raqsih tarti",
+  "versusTextDanceDuelInfo": "Sin nammay 20 sekondal butta doore musiiki hinnay laxnal raqsa. Aki mari yayse num dooran.",
+  "versusTextDiamond": "looz",
+  "versusTextDiceDuel": "Dadih tarti",
+  "versusTextDiceDuelInfo": "Kulli digirta num inki dadi qambissa. Inkihik kaxxa loowo yayseh; loowo innah yan innah yan.",
+  "versusTextDiceRoll": "Dadi qambis",
+  "versusTextDraw": "Innah yan!",
+  "versusTextEmptyCell": "anuk sinni",
+  "versusTextFaceDown": "firih gubal",
+  "versusTextFashionShow": "Labisih gexa tarti",
+  "versusTextFashionShowInfo": "Dawra-dawral sin inkihik laen le moda gexxa gita ascassa. Kulli numuh 20 sekondi fan. Butta inkihik meqe moda gexxa gita le num doorgat.",
+  "versusTextFlexibilityDuel": "Lac le raddi",
+  "versusTextFlexibilityDuelInfo": "Sin gulubbo taxxi kal soola, ibah feera tabtaanama gibbat. Gulubbo milaaga kal inkihik xeeri gufe num yayseh. Is maaqakkina.",
+  "versusTextFloorRaceDuel": "Baaxoh raddi",
+  "versusTextFloorRaceDuelInfo": "Qellat sinni fakka baaxol nammay inkih ibitte sittat hayya gaba qagaaqay fan hayya xiina. Soola kal sin dooriteenih xayi le gabah xica fan radda. Dhibaabiteeniik soola.",
+  "versusTextHeart": "lubbi",
+  "versusTextHigher": "Fay le",
+  "versusTextHigherContinue": "Ciggiila kaarti",
+  "versusTextHigherCorrect": "Numma!",
+  "versusTextHigherLower": "Fay le hinnay dago",
+  "versusTextHigherLowerInfo": "Dawra-dawral telefon beya. Kulli digirta num ciggiila kaarti fay le hinnay dago kinnim konoy adda takkela. Aas inkihik fay leh; inkihik mango nummah takkayti yayseh.",
+  "versusTextHigherPass": "Telefon kaah acay",
+  "versusTextHigherProgress": "Takkayti",
+  "versusTextHigherReady": "Yi kaarti ascass",
+  "versusTextHigherWrong": "Qellat!",
+  "versusTextHighFive": "Gabah xayi tarti",
+  "versusTextHighFiveInfo": "Sin gabitte xayyoysa. Kulli digirta num sidoc fursat le aka num isi gaba beytaak naharal tabtamkeh. Kulli fursat lakal abina milaaga.",
+  "versusTextJokeDuel": "Uma keesu yab tarti",
+  "versusTextJokeDuelInfo": "Dawra-dawral keesu yab inxica, missaala aba kal. Naharsih missaale num kasaarah. Nammayih inkih missaala sinniik butta inkihik missaala le yab doorta.",
+  "versusTextLightFalseStart": "Qellat le qimbisiyya",
+  "versusTextLightFinished": "Gaba kale",
+  "versusTextLightNoReaction": "Gacsa sinni",
+  "versusTextLightNow": "GEX!",
+  "versusTextLightPress": "TAB!",
+  "versusTextLightWait": "QAMAD",
+  "versusTextLower": "Dago",
+  "versusTextMatched": "innah yan geeyte",
+  "versusTextMemory": "Kassi",
+  "versusTextMemoryInfo": "Innah yan namma uwwayti gey. Namma innah yan uwwayti geytek aki dawra geyta.",
+  "versusTextObjectFlirtDuel": "Uwwayti kacanu yab tarti",
+  "versusTextObjectFlirtDuelInfo": "Kulli digirta num manoh sinni uwwaytih, fanus hinnay boolot, missaala le kee qusba inki kacanu yab axceh. Butta inkihik missaala le abinah dooriyya abta.",
+  "versusTextOddsEvens": "Tayso le hinnay namma fanta",
+  "versusTextOddsEvensInfo": "Tayso le hinnay namma fanta door, toh lakal sin nammay inki waktit 0 fan 5 gabah feeritte ascassa. Yayse num taaxigemkeh loowa kobxisa.",
+  "versusTextParanormalStoryDuel": "Agat le essero",
+  "versusTextParanormalStoryDuelInfo": "Kulli digirta num isi inkihik agaat le, num axige wayta dhacdo yabta. Butta inkihik ruffa le yab dooran.",
+  "versusTextPerfectTimer": "Numma waktih loowo",
+  "versusTextPerfectTimerInfo": "Kulli digirta num sutat qellise wakti loowo 5.000 sekondi fan inkih xayi le gital soolisam kaa faxximta. Dawrat telefon acay. Inkihik xayi le num yayseh.",
+  "versusTextPoker": "5 kaartih Poker",
+  "versusTextPokerDraw": "Kaartitte nummah ab",
+  "versusTextPokerIntro": "Kulli digirta num konoy kaarti geytah, sidoc fan milaagam duudda. Inkihik meqe kaartih kobor yayseh. Dawra fanat telefon acay.",
+  "versusTextPokerPass": "Migaq tan digirta numuh telefon acay. Isi calli isi kaartitte ascassay.",
+  "versusTextPokerReveal": "Yi kaartitte ascass",
+  "versusTextPokerSelection": "Milaagita 3 kaarti fan door hinnay konoy inkih dacris.",
+  "versusTextPong": "Retro Pong",
+  "versusTextPongField": "Pong derrel fan. Amol hinnay gubal tan balat migda hinnay gurra fan xayyos.",
+  "versusTextPongInfo": "Kulli num telefon isi gudeh balata xiinisa. Naharsih 3 poyinti geya num yayseh.",
+  "versusTextPrecision": "Cakkih caddo",
+  "versusTextPrecisionAttempt": "Gibbat",
+  "versusTextPrecisionInfo": "Kulli digirta num isi elle gexa asmat fanta fan inkih xayi le gital soolisa. Kulli numuh 3 fursat kee 15 sekondi inkih yan. Kulli fursat 100 poyinti fan geyta; mango koborte poyinti yayseh.",
+  "versusTextPrecisionLast": "Ellecaboh gibbat",
+  "versusTextPrecisionPoints": "poyinti",
+  "versusTextPrecisionStop": "SOOLIS!",
+  "versusTextPrecisionTarget": "Gexa asmat fanta aracal soolis",
+  "versusTextPushUpDuel": "Push-up tarti",
+  "versusTextPushUpDuelInfo": "Sin nammay 20 sekondal inkih mango push-up meqe gital aba. Cakkil gaba kale abina calli loowa; mango tiya yayseh. Biya tekkeh soola.",
+  "versusTextRockPaper": "Aa, waraqát, maqaas",
+  "versusTextRockPaperInfo": "Sidoc axcuk sin nammay aa, waraqát hinnay maqaas ascassa. Sidoc addaak namma yayseh yayseh.",
+  "versusTextSpade": "spaada",
+  "versusTextSquatDuel": "Mitil cabe raddi",
+  "versusTextSquatDuelInfo": "Sin nammay 20 sekondal inkih mango mitil gubal oobeh amol tawqa meqe gital aba. Cakkil gaba kale abina calli loowa; mango tiya yayseh. Biya tekkeh soola.",
+  "versusTextStaring": "Intih tarti",
+  "versusTextStaringInfo": "Sitta intittel wagita. Naharsih isi inti xabbacsee fakte hinnay missaale num kasaarah.",
+  "versusTextStart": "Qimbis",
+  "versusTextTap": "TAB!",
+  "versusTextTapRace": "Tabiyyah raddi",
+  "versusTextTapRaceInfo": "Namma digirta num kulli isi buttoon 10 sekondal inkih xayi le gital tabta. Mango poyinti le num yayseh.",
+  "versusTextThumbWar": "Gabah kaxxa feera tarti",
+  "versusTextThumbWarInfo": "Sitta gabitte qambissa kee aka digirta numih gabah kaxxa feera sidoc sekondal gubal haytam gibbat.",
+  "versusTextTicTacToe": "Tik-tak-too",
+  "versusTextTicTacToeInfo": "Dawra-dawral digira. Yaysamkeh inki xical sidoc hay.",
+  "versusTextTrafficLight": "Gitah ifu",
+  "versusTextTrafficLightInfo": "Anxaxini ifu fan qamad, toh lakal ku buttoon tab. Qasa iful tabek qellat le qimbisiyya kee kasaarah. Inkihik xayi le gacsa yayseh.",
+  "versusTextTurn": "Dawra:",
+  "versusTextTwerkDuel": "Twerkih raqs tarti",
+  "versusTextTwerkDuelInfo": "Namma digirta num qunxa twerkih raqs abta. Butta inkihik laen le raqs dooran; gabat culam qambaalat ma faxximta.",
+  "versusTextVersus": "Namma numih tarti",
+  "versusTextVs": "VS",
+  "versusTextWanted": "Gorrisiyya",
+  "versusTextWantedFind": "Gey",
+  "versusTextWantedInfo": "Ku aracal 35 elle gexa misilla fanat tan 3 innah tan asmatitte gey. Naharsih sidoc inkih geyta num yayseh. 20 sekondih lakal inkihik mango poyinti yayseh; innah yan poyinti innah yan.",
+  "versusTextWins": "yayseh!",
+  "volumeTooltip": "Xongol",
+  "wait": "Qamad...",
+  "webLoadGamesFailed": "Abalte culussam madudinna. Internetih catti wagit.",
+  "whatDoYouPreferUpper": "MACA DOORTA?",
+  "yoNuncaUpper": "ANU ABADAN...",
+  "rewardShop_reorderPlayers": "Digirta marih rakiibo milaag",
+  "rewardShop_statistics": "Abalih loowitte",
+  "rewardShop_bottleGame": "Botol wareeris",
+  "rewardShop_playTime": "Abal wakti",
+  "rewardShop_features": "Abinaabi",
+  "gameStats_progress": "Abalih digirte caal",
+  "gameStats_activity": "Anu maca wakti digirte?",
+  "gameStats_time": "Wakti",
+  "gameStats_totalTime": "Wakti inkih",
+  "gameStats_prompts": "Essero kee aqakkan",
+  "gameStats_gamesAndSpins": "Abalte kee wareeritte",
+  "gameStats_boardSpaces": "Abal booxitte",
+  "gameStats_group": "Yi butta",
+  "gameStats_groupSize": "Buttah loowo",
+  "gameStats_groupPlayers": "Iyya luk digirta?",
+  "gameStats_averagePlayers": "Digirta marih fan loowo",
+  "gameStats_noData": "Away fan xaagi mali",
+  "gameStats_versusDraws": "Tarti innah tan",
+  "gameStats_versusMatches": "Namma numih tartih qaynatak abalte",
+  "gameStats_trackingNotice": "Qusba loowitte a qusboweemik qimbisak kusaanamtek.",
+  "gameStats_spins": "Wareeritte",
+  "rouletteModeForFun": "Ruffah callih"
+}

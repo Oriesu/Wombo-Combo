@@ -2,6 +2,7 @@ import 'package:flutter/widgets.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 import 'package:wombo_combo_test_target/l10n/app_localizations.dart';
+import 'package:wombo_combo_test_target/l10n/app_localizations_data.dart';
 import 'package:wombo_combo_test_target/l10n/locale_resolution.dart';
 import 'package:wombo_combo_test_target/l10n/system_locale.dart';
 
@@ -39,17 +40,24 @@ void main() {
   });
 
   testWidgets('new game languages use their own UI and script direction', (tester) async {
-    for (final tag in ['kaa', 'mni', 'mni_Mtei', 'rif', 'rif_Tfng', 'mnw', 'lb', 'crs', 'kea', 'mfe', 'ug', 'ug_Cyrl']) {
+    for (final tag in [
+      'aa', 'ace', 'awa', 'bal', 'bho', 'bho_Latn', 'bm', 'bm_Nkoo', 'ckb', 'crs', 'doi', 'ee', 'kaa', 'kea', 'lb', 'ln', 'mfe',
+      'mni', 'mni_Mtei', 'mnw', 'rif', 'rif_Tfng', 'ug', 'ug_Cyrl'
+    ]) {
       final locale = SystemLocaleResolver.localeFromTag(tag);
       final l10n = AppLocalizations(locale);
-      expect(l10n.appearanceTitle, isNot(AppLocalizations(const Locale('en')).appearanceTitle), reason: tag);
+      final rtl = const {'Arab', 'Adlm', 'Nkoo'}.contains(locale.scriptCode) ||
+          (locale.scriptCode == null && const {'ug', 'bal', 'ckb', 'dv', 'ks', 'skr'}.contains(locale.languageCode));
+      expect(l10n.appearanceTitle, appLocalizationData[tag]!['appearanceTitle'], reason: tag);
+      expect(l10n.deckCards(0), isNotEmpty, reason: tag);
+      expect(l10n.playersReady(2), isNotEmpty, reason: tag);
       await tester.pumpWidget(WidgetsApp(
         color: const Color(0xFF000000),
         locale: locale,
         supportedLocales: AppLocalizations.supportedLocales,
         localizationsDelegates: AppLocalizations.localizationsDelegates,
         builder: (context, _) {
-          expect(Directionality.of(context), tag == 'ug' ? TextDirection.rtl : TextDirection.ltr, reason: tag);
+          expect(Directionality.of(context), rtl ? TextDirection.rtl : TextDirection.ltr, reason: tag);
           return Text(AppLocalizations.of(context)!.appearanceTitle);
         }
       ));
@@ -57,5 +65,4 @@ void main() {
       expect(find.text(l10n.appearanceTitle), findsOneWidget, reason: tag);
     }
   });
-
 }

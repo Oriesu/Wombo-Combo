@@ -1,0 +1,589 @@
+{
+  "@@locale": "ace",
+  "achievementDescription_christmas_list_switch": "Etön sidroe ureuëng meu'èn lam daftar aneuk göt ngon aneuk hana göt Santa watee Natal.",
+  "achievementDescription_countdown_100": "Teumè 100 tantangan lam itungan mulék.",
+  "achievementDescription_countdown_300": "Teumè 300 tantangan lam itungan mulék.",
+  "achievementDescription_countdown_all": "Teumè bandum tantangan lam itungan mulék.",
+  "achievementDescription_daredevil_100": "Teumè 100 tantangan.",
+  "achievementDescription_daredevil_all": "Teumè bandum tantangan.",
+  "achievementDescription_easter_eggs": "Mita bandum tujôh boh manôk nyang teusoem watee Paskah.",
+  "achievementDescription_filthy_rich": "Kumpôi 1.000 poin lam watee nyang saban.",
+  "achievementDescription_generic_321_played": "Meu'èn 3, 2, 1...!",
+  "achievementDescription_generic_all_played": "Cuba bandum mode meu'èn.",
+  "achievementDescription_generic_impostor_played": "Meu'èn Impostor sigoe.",
+  "achievementDescription_generic_most_likely_played": "Meu'èn Soe nyang paléng mungkén?",
+  "achievementDescription_generic_never_played": "Meu'èn Lôn gohlom tom...",
+  "achievementDescription_generic_teams_played": "Meu'èn Tantangan tim.",
+  "achievementDescription_generic_terrible_played": "Meu'èn Piléhan juhet.",
+  "achievementDescription_generic_truth_dare_played": "Meu'èn Beuna atawa tantangan.",
+  "achievementDescription_generic_versus_played": "Meu'èn Peulawanan sigoe.",
+  "achievementDescription_halloween_jokers": "Peuleumah bandum peuët joker Halloween dari dua boh pak kartu.",
+  "achievementDescription_horse_race_four_suits": "Meunang ngon tiëp saboh dari peuët jenis kartu.",
+  "achievementDescription_horse_race_played": "Peuphon balap guda.",
+  "achievementDescription_impostor_100": "Teumè 100 kata ureuëng biasa nyang laén-laén lam Impostor.",
+  "achievementDescription_impostor_all": "Teumè bandum kata ureuëng biasa lam Impostor.",
+  "achievementDescription_impostor_role_master": "Lam Impostor, meunang sibagoe ureuëng biasa, impostor ngon mata-mata ngon sidroe ureuëng meu'èn nyang saban.",
+  "achievementDescription_minigame_explorer": "Meu'èn bandum meu'èn ubit lam galeri.",
+  "achievementDescription_most_likely_legend": "Teumè bandum peunanyông lam Soe nyang paléng mungkén?",
+  "achievementDescription_never_100": "Teumè 100 kalimat lam Lôn gohlom tom...",
+  "achievementDescription_never_300": "Teumè 300 kalimat lam Lôn gohlom tom...",
+  "achievementDescription_never_500": "Teumè 500 kalimat lam Lôn gohlom tom...",
+  "achievementDescription_never_all": "Teumè bandum kalimat lam Lôn gohlom tom...",
+  "achievementDescription_roulette_master_of_gambling": "Meunang taruhan bak nol lam rulet.",
+  "achievementDescription_roulette_place_your_bets": "Meu'èn rulet sigoe.",
+  "achievementDescription_team_challenge_champion": "Teumè bandum tantangan tim.",
+  "achievementDescription_terrible_decisions_expert": "Teumè bandum piléhan juhet.",
+  "achievementDescription_truth_seeker": "Teumè bandum peunanyông beuna.",
+  "achievementDescription_wombo_combo_champion": "Peuabis siboh meu'èn Wombo Combo.",
+  "achievementDescription_wombo_combo_geek": "Teumè bandum peunanyông peungeutahuan.",
+  "achievementEasterEgg": "Boh manôk Paskah teusoem",
+  "achievementsCount": "{completed} dari {total} ka teuhah",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "achievementsLoadError": "Peuncapaian hana jeuet geupeuleumah.",
+  "achievementsLocked": "Teukunci",
+  "achievementsPlayUnavailable": "Google Play Games hana jeuet geungui. Gata jeuet takalon peuncapaian gata di sinoë.",
+  "achievementsRefreshProgress": "Peubarô peuncapaian",
+  "achievementsTitle": "Peuncapaian",
+  "achievementsUnlocked": "Ka teuhah",
+  "achievementTitle_christmas_list_switch": "Natal: Aneuk göt atawa hana göt?",
+  "achievementTitle_countdown_100": "3, 2, 1...!: Ureuëng barô",
+  "achievementTitle_countdown_300": "3, 2, 1...!: Ahli",
+  "achievementTitle_countdown_all": "3, 2, 1...!: Legenda",
+  "achievementTitle_daredevil_100": "Beuna atawa tantangan: Beurani",
+  "achievementTitle_daredevil_all": "Beuna atawa tantangan: Beurani II",
+  "achievementTitle_easter_eggs": "Paskah: Ureuëng mita boh manôk",
+  "achievementTitle_filthy_rich": "Kaya lagak",
+  "achievementTitle_generic_321_played": "3, 2, 1...!: Itungan mulék ka mulai",
+  "achievementTitle_generic_all_played": "Ureuëng mita meu'èn pesta",
+  "achievementTitle_generic_impostor_played": "Impostor: Teucurigai",
+  "achievementTitle_generic_most_likely_played": "Soe nyang paléng mungkén?: Piléhan phon",
+  "achievementTitle_generic_never_played": "Lôn gohlom tom...: Ronde phon",
+  "achievementTitle_generic_teams_played": "Tantangan tim: Ureuëng meu'èn tim",
+  "achievementTitle_generic_terrible_played": "Piléhan juhet: Piléhan payah",
+  "achievementTitle_generic_truth_dare_played": "Beuna atawa tantangan: Giliran gata",
+  "achievementTitle_generic_versus_played": "Peulawanan: Duel phon",
+  "achievementTitle_halloween_jokers": "Peuët joker akhé donya",
+  "achievementTitle_horse_race_four_suits": "Balap guda: Peuët jenis kartu",
+  "achievementTitle_horse_race_played": "Balap guda: Garéh phon",
+  "achievementTitle_impostor_100": "Impostor: Ahli tipu",
+  "achievementTitle_impostor_all": "Impostor: Legenda",
+  "achievementTitle_impostor_role_master": "Ahli bandum peran",
+  "achievementTitle_minigame_explorer": "Ureuëng mita meu'èn ubit",
+  "achievementTitle_most_likely_legend": "Legenda Soe nyang paléng mungkén?",
+  "achievementTitle_never_100": "Lôn gohlom tom...: Ureuëng barô",
+  "achievementTitle_never_300": "Lôn gohlom tom...: Ureuëng biasa",
+  "achievementTitle_never_500": "Lôn gohlom tom...: Ahli",
+  "achievementTitle_never_all": "Lôn gohlom tom...: Legenda",
+  "achievementTitle_roulette_master_of_gambling": "Rulet: Ahli taruhan",
+  "achievementTitle_roulette_place_your_bets": "Rulet: Pasang taruhan",
+  "achievementTitle_team_challenge_champion": "Juara tantangan tim",
+  "achievementTitle_terrible_decisions_expert": "Ahli piléhan juhet",
+  "achievementTitle_truth_seeker": "Beuna atawa tantangan: Ureuëng mita nyang beuna",
+  "achievementTitle_wombo_combo_champion": "Juara Wombo Combo",
+  "achievementTitle_wombo_combo_geek": "Ureuëng ahli Wombo Combo",
+  "add": "Tamah",
+  "addNamesHint": "Tamah nan",
+  "addNamesUnlockModes": "Tamah ureuëng meu'èn mangat jeuet teuhah leubèh le mode, tantangan ngon peunanyông",
+  "adultWarning": "Lam aplikasi nyoe na peunyoe ureuëng rayek ngon rujukan alkohol. Nyoe keu ureuëng dewasa mantöng.",
+  "appearanceApply": "Peugöt",
+  "appearanceBlue": "Biru",
+  "appearanceButton": "Tombol {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "appearanceDarkMode": "Tampilan mode seupôt",
+  "appearanceEventInterface": "Tampilan acara",
+  "appearanceGreen": "Ijo",
+  "appearanceInvalidColor": "Warna putéh ngon itam hana jeuet geupaké.",
+  "appearanceLightColor": "Warna tampilan trang",
+  "appearanceNormalOnly": "Keu tampilan biasa mantöng; acara teutap ngon warna droe.",
+  "appearanceRed": "Mirah",
+  "appearanceTitle": "Tampilan",
+  "appStartupFailed": "Wombo Combo hana jeuet geupeuphon.\n{error}",
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "back": "Woe",
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "betOnWinningHorse": "Pasang taruhan bak guda nyang gata pike meunang",
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "blueTeam": "Tim biru",
+  "bugReportAdditionalInfoHint": "Peue nyang teujadi? Peue nyang gata keumeung harap teujadi?",
+  "bugReportAdditionalInfoLabel": "Peuneugah tambahan",
+  "bugReportCategoryFunctionality": "Fungsi",
+  "bugReportCategoryOther": "Laén",
+  "bugReportCategoryTranslation": "Tareujimah",
+  "bugReportDiagnosticsNote": "Peuneugah teknis dari layar jinoë jitamong otomatis. Nan ureuëng meu'èn hana jitamong.",
+  "bugReportSend": "Kirém laporan",
+  "bugReportSendFailed": "Laporan hana jeuet geukirém",
+  "bugReportSendFailedCopied": "Hana jeuet geukirém. Laporan ka geusalén u clipboard.",
+  "bugReportSending": "Teungoh geukirém…",
+  "bugReportSent": "Laporan ka geukirém ngon beurhasil",
+  "bugReportTitle": "Lapôr peusalah",
+  "bugReportTypeLabel": "Jenis peusalah",
+  "cellChallengeTitle": "Tantangan",
+  "cellGeekQuestionTitle": "Peunanyông peungeutahuan",
+  "cellLabel": "Petak:",
+  "cellNumber": "Petak {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "Peubahan geusimpan otomatis",
+  "choose": "Piléh:",
+  "christmasGoodTeam": "Aneuk göt",
+  "christmasNaughtyTeam": "Aneuk hana göt",
+  "congratulations": "Seulamat!",
+  "continueButton": "Peulanjut",
+  "currentPlayers": "Ureuëng meu'èn jinoë ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dareUpper": "TANTANGAN",
+  "deck": "Pak kartu",
+  "deckCards": "{count, plural, =0{0 kartu} =1{1 kartu} other{{count} kartu}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "discards": "Kartu nyang geuboëh",
+  "drawCard": "Ôk kartu",
+  "duplicateName": "Nan nyoe ka na",
+  "empty": "Kosông",
+  "enterName": "Tuléh saboh nan",
+  "everyoneWins": "Bandum meunang!",
+  "firstPlayer": "Ureuëng meu'èn phon",
+  "fortuneWheel": "Roda untông",
+  "game321Drink": "3, 2, 1...!",
+  "gameBoardNotConfigured": "Peusalah: Papan gohlom geupeugöt",
+  "gameDrinkRoulette": "Rulet",
+  "gameHorseRace": "Balap guda",
+  "gameImpostor": "Impostor",
+  "gameMostLikely": "Soe nyang paléng mungkén?",
+  "gameTerribleDecisions": "Piléhan juhet",
+  "gameTruthDare": "Beuna atawa tantangan",
+  "gameWomboCombo": "Wombo Combo",
+  "gameYoNunca": "Lôn gohlom tom...",
+  "homeWidgetFirstLaunch": "Peuhah aplikasi sigoe keu peuaktif widget",
+  "horseRaceProgressA11y": "{suit}: tahapan {position} dari {total}",
+  "@horseRaceProgressA11y": {
+    "placeholders": {
+      "suit": {
+        "type": "String"
+      },
+      "position": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextAllImpostorsFound": "Bandum impostor ka teumè!",
+  "impostorTextAtLeastThree": "Paléng kureuëng 3 ureuëng meu'èn.",
+  "impostorTextBeginDiscussion": "Peuphon peudiskusi",
+  "impostorTextChooseElimination": "Piléh soe nyang geupeuteubiët. Gata hana jeuet tapeu su keu droe keudroe.",
+  "impostorTextConfirmVote": "Peuteuntèe su gata",
+  "impostorTextDescribeWords": "Peugah makna kata tanpa tapeugah kata nyan langsông. Mita soe nyang meu pura-pura.",
+  "impostorTextEliminatedPlayer": "Ureuëng nyang ka geupeuteubiët",
+  "impostorTextEveryonesRoles": "Peran bandum ureuëng",
+  "impostorTextFinishRevealRoles": "Peuabis ngon peuleumah peran",
+  "impostorTextFirstToSpeak": "Phon meu haba",
+  "impostorTextGameOver": "Meu'èn ka abéh",
+  "impostorTextHideCard": "Sôm kartu",
+  "impostorTextImpostor": "Impostor",
+  "impostorTextImpostorCard": "Gata impostor. Bèk jipeuteupeue le sidroe pih!",
+  "@impostorTextImpostorCard": {
+    "description": "Social deduction / bluffing game: the impostor must avoid being recognized by other players. 'Blend in' means act inconspicuously, not physically mix substances."
+  },
+  "impostorTextImpostorCounter": "Impostor (hana kata)",
+  "impostorTextImpostorsWin": "Impostor saban le atawa leubèh dari ureuëng meu'èn laén nyang mantöng.",
+  "impostorTextKeyWords": "Kata konci",
+  "impostorTextKeyWordsInfo": "Paléng le saboh kata konci keu tiëp dua ureuëng biasa (sampoe lheë). Kata geubagi: tiëp ureuëng meu'èn meuteumè saboh kartu mantöng.",
+  "impostorTextManualVotingInfo": "Putôh keudroe pakriban tapeu su. Aplikasi hana jikumpôi su nyan.",
+  "impostorTextMultipleRounds": "Padum-padum ronde peu su",
+  "impostorTextMultipleRoundsInfo": "Ulang sampoe bandum impostor teumè atawa jumlah awak nyan saban ngon jumlah ureuëng laén nyang mantöng.",
+  "impostorTextNewGame": "Meu'èn barô",
+  "impostorTextNextPlayer": "Ureuëng meu'èn ukeue",
+  "impostorTextNextRound": "Ronde ukeue",
+  "impostorTextPassTo": "Bri keu",
+  "impostorTextPassVoter": "Bri perangkat keu ureuëng nyang jipeu su. Ureuëng laén bèk jikalon piléhan jih.",
+  "impostorTextPlayerCount": "{count} ureuëng meu'èn",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRegular": "Biasa",
+  "impostorTextRevealCard": "Peuleumah kartu",
+  "impostorTextRoleLimits": "Impostor: harôh kureuëng dari siteungoh. Impostor ngon mata-mata saban-saban: paléng le siteungoh ureuëng meu'èn.",
+  "impostorTextRoleValue": "Peran: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextRoundNumber": "Ronde {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextSecretCard": "Kartu rahsia gata",
+  "impostorTextSecretVoting": "Peu su rahsia",
+  "impostorTextSecretVotingInfo": "Tiëp ureuëng jipeu su ngon rahsia.",
+  "impostorTextSeeFinalResult": "Kalon hasé akhé",
+  "impostorTextSetUpGame": "Peusapat meu'èn",
+  "impostorTextShowCandidates": "Peuleumah ureuëng calon",
+  "impostorTextStartError": "Hana jeuet peuphon meu'èn. Peureksa peungaturan.",
+  "impostorTextStartGame": "Peuphon meu'èn",
+  "impostorTextStartSecretVoting": "Peuphon peu su rahsia",
+  "impostorTextTimeToGiveClues": "Ka watee peubri petunjôk!",
+  "impostorTextUndercover": "Mata-mata",
+  "impostorTextUndercoverCounter": "Mata-mata (kata mirip)",
+  "impostorTextUndercoverInfo": "Mata-mata jikalon kata nyang laén ngon hana jituri peran jih.",
+  "impostorTextVoteAgain": "Peu su lom",
+  "impostorTextVotesCount": "{count} su",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingComplete": "Peu su ka abéh.",
+  "impostorTextVotingResults": "Hasé peu su",
+  "impostorTextVotingTie": "Saban: hana soe geupeuteubiët.",
+  "lastPlayer": "Ureuëng meu'èn akhé",
+  "managePlayers": "Urôh ureuëng meu'èn",
+  "managePlayersButton": "Urôh ureuëng meu'èn",
+  "manageTeam": "Urôh tim",
+  "mostLikelyUpper": "SOE NYANG PALÉNG MUNGKÉN?",
+  "myBets": "Taruhan lôn:",
+  "nameTooLong": "Nan hana jeuet leubèh dari 15 aksara",
+  "next": "Ukeue",
+  "nextChallenge": "Tantangan ukeue",
+  "nextPlayer": "Ureuëng meu'èn ukeue",
+  "noBetsYet": "Gohlom na taruhan",
+  "noChanges": "HANA PEUBAHAN",
+  "placeYourBets": "Pasang taruhan!",
+  "playAgain": "Meu'èn lom",
+  "playerNameHint": "Nan ureuëng meu'èn",
+  "playersLabel": "Ureuëng meu'èn:",
+  "playersReady": "{count, plural, =1{1 ureuëng meu'èn ka siap} other{{count} ureuëng meu'èn ka siap}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playerWon": "{player} ka meunang meu'èn",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "preferenceTitle": "Gata leubèh galak peu?",
+  "previous": "Baroë",
+  "privacyOptionsTooltip": "Piléhan privasi",
+  "raceAboutToStart": "Balap hana treb le ji peuphon!",
+  "redTeam": "Tim mirah",
+  "rewardShop_balance": "Saldo",
+  "rewardShop_billiards": "Boh bola biliar",
+  "rewardShop_bowling": "Pin boling",
+  "rewardShop_bunny": "Kelinci Paskah",
+  "rewardShop_buy": "Bloe",
+  "rewardShop_can": "Kaléng ie soda",
+  "rewardShop_controller": "Kontrol meu'èn",
+  "rewardShop_dart": "Panah dart",
+  "rewardShop_disco": "Bola disko",
+  "rewardShop_fortuneWheel": "Roda untông",
+  "rewardShop_gift": "Santa Claus",
+  "rewardShop_glass": "Glah kosông",
+  "rewardShop_heel": "Sipatu hak manyang",
+  "rewardShop_horse": "Guda",
+  "rewardShop_ice": "Boh es",
+  "rewardShop_images": "Ikon ureuëng meu'èn",
+  "rewardShop_impostor": "Impostor",
+  "rewardShop_joker": "Joker",
+  "rewardShop_linkedPlayers": "Peusambông ureuëng meu'èn",
+  "rewardShop_manualIcons": "Piléh ikon ureuëng meu'èn",
+  "rewardShop_nextRefresh": "Teupeubarô lam {time}",
+  "rewardShop_phone": "Telepon",
+  "rewardShop_pumpkin": "Labu",
+  "rewardShop_soda": "Botôi ie soda",
+  "rewardShop_title": "Keudè hadiah",
+  "rouletteBlack": "Itam",
+  "rouletteBlackUpper": "ITAM",
+  "rouletteColorResult": "Warna: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "rouletteColumnOne": "Kolom 1",
+  "rouletteColumnThree": "Kolom 3",
+  "rouletteColumnTwo": "Kolom 2",
+  "rouletteEven": "Genap",
+  "rouletteEvenUpper": "GENAP",
+  "rouletteFirstDozen": "1–12",
+  "rouletteGreen": "Ijo",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteOdd": "Ganjil",
+  "rouletteOddUpper": "GANJIL",
+  "roulettePayoutTwoToOne": "2 keu 1",
+  "rouletteRed": "Mirah",
+  "rouletteRedUpper": "MIRAH",
+  "rouletteResult": "Hasé rulet",
+  "rouletteSecondDozen": "13–24",
+  "rouletteThirdDozen": "25–36",
+  "secondsRemaining": "detik nyang mantöng",
+  "skipTimer": "Leupah peugitô watee",
+  "spinRoulette": "Putô rulet",
+  "startRace": "Peuphon balap",
+  "startTimer": "Peuphon peugitô watee",
+  "suitBastos": "Tungkat",
+  "suitCopas": "Cawan",
+  "suitEspadas": "Peudeuëng",
+  "suitOros": "Pèng logam",
+  "supportLicenses": "Keuhai Wombo Combo",
+  "supportOnlineProjects": "Gata jeuet tatulông lôn mangat proyek-proyek lôn teutap online!",
+  "supportOpenLinkFailed": "Hana jeuet peuhah link.",
+  "supportOtherProjects": "Proyek laén",
+  "supportProjectTooltip": "Seumangat keu proyek",
+  "tapAnywhereToContinue": "Tèk pat mantöng keu peulanjut",
+  "tapDiceToRoll": "Tèk boh dadi\nkeu peutam",
+  "tapToSkip": "Tèk keu leupah",
+  "teams": "Tim",
+  "thanksForPlaying": "Teurimong geunaseh ka meu'èn Wombo Combo!",
+  "timeUp": "Watee ka abéh!",
+  "truthTitle": "Beuna",
+  "truthUpper": "BEUNA",
+  "turnOf": "Giliran:",
+  "versusTextArmWrestle": "Meupluek jaroe",
+  "versusTextArmWrestleInfo": "Peuduek sikèe gata ateuh mija nyang kong, mat jaroe ngon ureuëng laén ngon cuba peutron jaroe jih. Piyôh laju meunyoë sakét.",
+  "versusTextBetPrompt": "Soe nyang gata pike meunang? Pasang taruhan!",
+  "versusTextBlackjack": "Blackjack",
+  "versusTextBlackjackHit": "Ôk kartu",
+  "versusTextBlackjackInfo": "Tiëp ureuëng meu'èn meuteumè dua kartu. Ôk lom atawa piyôh. Jumlah paléng manyang nyang hana leubèh dari 21 meunang.",
+  "minigamesTitle": "Meu'èn ubit",
+  "versusTextConnectFour": "Peuët lam sigréh",
+  "versusTextConnectFourInfo": "Peutron saboh boh bak kolom. Peugöt peuët boh lam sigréh u sampéng, u miyub atawa meulintang keu meunang.",
+  "versusTextSlidingTicTacToe": "Tic-tac-toe nyang jeuet geugeser",
+  "versusTextSlidingTicTacToeInfo": "Peuduek lheë boh sidroe, oeh lheueh nyan geser sampoe limong langkah sidroe. Geser saboh boh gata u petak kosông pat mantöng. Lheë boh sigréh meunang. Meunyoë hana, seri lheueh lapan giliran sidroe.",
+  "versusTextSelectPiece": "Piléh saboh boh",
+  "versusTextSelectDestination": "Piléh petak kosông",
+  "versusTextBrisca": "Brisca",
+  "versusTextBriscaInfo": "Lheë kartu sidroe, lheë babak. Kartu truf paléng manyang meunang, meunyoë hana, kartu paléng manyang dari jenis kartu phon. Nyang meunang jipeuphon babak ukeue.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Soe nyang paléng le meunang babak, meunang.",
+  "versusTextBriscaTrump": "Truf",
+  "versusTextBriscaShowHand": "Peuleumah kartu lôn",
+  "versusTextBriscaNextTrick": "Babak ukeue",
+  "versusTextSecretSum": "Jumlah rahsia",
+  "versusTextSecretSumInfo": "Tiëp ureuëng meu'èn geupiléh angka 1 sampoe 3 ngon rahsia, ngon teubak jumlah dua angka 2 sampoe 6. Teubakan paléng rab meunang. Jarak saban seri.",
+  "versusTextSecretNumber": "Angka rahsia",
+  "versusTextTotalGuess": "Teubak jumlah",
+  "versusTextConfirmChoice": "Peuteuntèe",
+  "versusTextBlackjackStand": "Piyôh",
+  "versusTextBoardMatch": "---- ngon ---- meu lawan lam ****",
+  "versusTextCard": "Kartu",
+  "versusTextCardMatch": "Kartu nyang saban",
+  "versusTextCardMatchCorrect": "Beuna! +1",
+  "versusTextCardMatchFalse": "Salah! -1",
+  "versusTextCardMatchInfo": "Kalon dua kartu 20 detik. Watee nilai dua-dua saban, tèk tombol gata sigohlom lawan. Tèk phon nyang beuna meuteumè 1 poin; tèk watee nilai laén keureung 1 poin. Poin paléng manyang meunang.",
+  "versusTextCardMatchRound": "Pasangan",
+  "versusTextCardMatchTap": "SABAN!",
+  "versusTextCardRank": "nilai kartu",
+  "versusTextCell": "Petak",
+  "versusTextClockPass": "Bri telepon keu",
+  "versusTextClockRunning": "Watee teusoem. Piyôh paléng rab ngon limong detik.",
+  "versusTextClockStart": "Peuphon peugitô watee",
+  "versusTextClockStop": "PIYÔH!",
+  "versusTextClockTarget": "Tujuan: 5.000 s",
+  "versusTextClover": "ôn trèf",
+  "versusTextCoin": "pèng logam",
+  "versusTextCrown": "mahkota",
+  "versusTextDanceDuel": "Duel meurukon tari",
+  "versusTextDanceDuelInfo": "Dua droe meu tari 20 detik ngon lagu atawa irama nyang grup piléh. Bandum ureuëng laén jupiléh nyang meunang.",
+  "versusTextDiamond": "wajik",
+  "versusTextDiceDuel": "Duel dadi",
+  "versusTextDiceDuelInfo": "Tiëp ureuëng meu'èn jitam saboh dadi. Angka paléng manyang meunang; angka saban seri.",
+  "versusTextDiceRoll": "Peutam dadi",
+  "versusTextDraw": "Seri!",
+  "versusTextEmptyCell": "kosông",
+  "versusTextFaceDown": "raup u miyub",
+  "versusTextFashionShow": "Duel catwalk",
+  "versusTextFashionShowInfo": "Tiëp giliran tajak catwalk paléng unik. Watee sampoe 20 detik sidroe. Grup jipeu su keu catwalk paléng göt.",
+  "versusTextFlexibilityDuel": "Duel kelenturan",
+  "versusTextFlexibilityDuelInfo": "Döng ngon keunôt lurôh, cuba tèk ujông jaroe gaki. Soe nyang jeuet lheueh leubèh jioh tanpa tekôk keunôt meunang. Bèk paksa.",
+  "versusTextFloorRaceDuel": "Balap ateuh tanôh",
+  "versusTextFloorRaceDuelInfo": "Bak lanté lapang ngon aman, dua droe teungeut ngon gaki rapat ngon jaroe bak sampéng tubôh. Balap u garis akhir rab nyang ka meuseupakat tanpa beudöh. Piyôh meunyoë hana nyaman.",
+  "versusTextHeart": "jantông",
+  "versusTextHigher": "Leubèh manyang",
+  "versusTextHigherContinue": "Kartu ukeue",
+  "versusTextHigherCorrect": "Beuna!",
+  "versusTextHigherLower": "Leubèh manyang atawa miyub",
+  "versusTextHigherLowerInfo": "Giliran ôk telepon. Tiëp ureuëng meu'èn jiteubak kartu ukeue leubèh manyang atawa miyub limong goe. As nyang paléng manyang; soe paléng le teubakan beuna meunang.",
+  "versusTextHigherPass": "Bri telepon keu",
+  "versusTextHigherProgress": "Teubakan",
+  "versusTextHigherReady": "Peuleumah kartu lôn",
+  "versusTextHigherWrong": "Salah!",
+  "versusTextHighFive": "Duel refleks",
+  "versusTextHighFiveInfo": "Peulunyok jaroe. Tiëp ureuëng meu'èn na lheë coba keu tèk jaroe lawan sigohlom jih tarik jaroe. Gantoe peran lheueh tiëp coba.",
+  "versusTextJokeDuel": "Duel leulagon hana lucu",
+  "versusTextJokeDuelInfo": "Giliran peugah leulagon bangai tapi bèk teukeumeun. Ureuëng phon teukeumeun taloe. Meunyoë hana soe teukeumeun, grup jupiléh nyang paléng lucu.",
+  "versusTextLightFalseStart": "Peuphon salah",
+  "versusTextLightFinished": "Ka abéh",
+  "versusTextLightNoReaction": "Hana reaksi",
+  "versusTextLightNow": "JAK!",
+  "versusTextLightPress": "TÈK!",
+  "versusTextLightWait": "PREH",
+  "versusTextLower": "Leubèh miyub",
+  "versusTextMatched": "meurumpök",
+  "versusTextMemory": "Ingatan",
+  "versusTextMemoryInfo": "Mita pasangan kartu nyang saban. Meunyoë teumè pasangan, teumè giliran lom.",
+  "versusTextObjectFlirtDuel": "Duel rayu barang",
+  "versusTextObjectFlirtDuelInfo": "Tiëp ureuëng meu'èn jipeugah pujian lucu ngon kreatif keu barang hana hudép, lagèë lampu atawa bantai. Grup jipeu su keu penampilan paléng lucu.",
+  "versusTextOddsEvens": "Ganjil atawa genap",
+  "versusTextOddsEvensInfo": "Piléh ganjil atawa genap, oeh lheueh nyan dua droe peuleumah 0 sampoe 5 aneuk jaroe watee saban. Jumlahkan keu teupeue soe meunang.",
+  "versusTextParanormalStoryDuel": "Haba alam gaéb",
+  "versusTextParanormalStoryDuelInfo": "Tiëp ureuëng meu'èn jipeugah haba paléng aneh keuhai alam gaéb atawa misteri. Grup jipeu su keu haba paléng mumeuék.",
+  "versusTextPerfectTimer": "Peugitô watee pas",
+  "versusTextPerfectTimerInfo": "Tiëp ureuëng meu'èn harôh peupiyôh peugitô watee teusoem ngon rahsia paléng rab ngon 5.000 detik. Bri telepon watee gantoe giliran. Nyang paléng rab meunang.",
+  "versusTextPoker": "Poker limong kartu",
+  "versusTextPokerDraw": "Peuteuntèe kartu",
+  "versusTextPokerIntro": "Tiëp ureuëng meu'èn meuteumè limong kartu ngon jeuet jigantoe sampoe lheë kartu. Gabungan kartu paléng göt meunang. Bri telepon watee gantoe giliran.",
+  "versusTextPokerPass": "Bri telepon keu ureuëng meu'èn nyang teutuléh nan jih. Jih mantöng nyang jeuet peuleumah kartu jih.",
+  "versusTextPokerReveal": "Peuleumah kartu lôn",
+  "versusTextPokerSelection": "Piléh sampoe lheë kartu keu gantoe, atawa simpan bandum limong boh.",
+  "versusTextPong": "Retro Pong",
+  "versusTextPongField": "Pong potret. Geser papan ateuh atawa miyub u sampéng.",
+  "versusTextPongInfo": "Tiëp ureuëng meu'èn jikuasa papan bak ujông telepon droe. Phon teumè 3 poin meunang.",
+  "versusTextPrecision": "Keuteupatan",
+  "versusTextPrecisionAttempt": "Coba",
+  "versusTextPrecisionInfo": "Tiëp ureuëng meu'èn peupiyôh tanda nyang geulinyu bak layar droe paléng rab ngon teungöh. Gata na 3 coba tiëp droe ngon 15 detik bandum. Tiëp coba meuteumè sampoe 100 poin; jumlah paléng manyang meunang.",
+  "versusTextPrecisionLast": "Coba akhé",
+  "versusTextPrecisionPoints": "poin",
+  "versusTextPrecisionStop": "PIYÔH!",
+  "versusTextPrecisionTarget": "Peupiyôh tanda nyang geulinyu bak teungöh",
+  "versusTextPushUpDuel": "Duel push-up",
+  "versusTextPushUpDuelInfo": "Dua droe peugöt push-up saban-saban nyang teukontrol paléng le dalam 20 detik. Itông nyang ka abéh ngon beuna mantöng; paléng le meunang. Piyôh meunyoë teurasa sakét.",
+  "versusTextRockPaper": "Batèe, kertas, siwat",
+  "versusTextRockPaperInfo": "Bak itungan lheë dua droe peuleumah batèe, kertas atawa siwat. Meunang dua dari lheë meunang.",
+  "versusTextSpade": "sekop",
+  "versusTextSquatDuel": "Duel squat",
+  "versusTextSquatDuelInfo": "Dua droe peugöt squat nyang teukontrol paléng le dalam 20 detik. Itông squat nyang ka abéh ngon beuna mantöng; paléng le meunang. Piyôh meunyoë teurasa sakét.",
+  "versusTextStaring": "Duel kalon-calôn",
+  "versusTextStaringInfo": "Kalon mata gobnyan ngon droe. Phon meu keudib atawa teukeumeun taloe.",
+  "versusTextStart": "Peuphon",
+  "versusTextTap": "TÈK!",
+  "versusTextTapRace": "Balap tèk",
+  "versusTextTapRaceInfo": "Dua droe tèk tombol droe paléng bagaih 10 detik. Poin paléng manyang meunang.",
+  "versusTextThumbWar": "Duel aneuk jaroe rayek",
+  "versusTextThumbWarInfo": "Mat jaroe ngon lawan, cuba peucok aneuk jaroe rayek jih 3 detik.",
+  "versusTextTicTacToe": "Tic-tac-toe",
+  "versusTextTicTacToeInfo": "Peugöt giliran-giliran. Peugöt lheë boh lam sigréh keu meunang.",
+  "versusTextTrafficLight": "Lampu lalu lintas",
+  "versusTextTrafficLightInfo": "Preh lampu ijo, oeh lheueh nyan tèk tombol gata. Tèk watee lampu mirah peuphon salah ngon taloe. Reaksi paléng bagaih meunang.",
+  "versusTextTurn": "Giliran:",
+  "versusTextTwerkDuel": "Duel twerk",
+  "versusTextTwerkDuelInfo": "Dua droe peugöt tari twerk paneuk. Grup jipeu su penampilan paléng unik; hana wajib peutamông droe.",
+  "versusTextVersus": "Peulawanan",
+  "versusTextVs": "VS",
+  "versusTextWanted": "Teumita",
+  "versusTextWantedFind": "Mita",
+  "versusTextWantedInfo": "Mita 3 ikon nyang saban lam 35 gambar geulinyu bak lapangan gata. Ureuëng phon teumè bandum 3 meunang. Lheueh 20 detik, poin paléng manyang meunang; poin saban seri.",
+  "versusTextWins": "meunang!",
+  "volumeTooltip": "Su",
+  "wait": "Preh...",
+  "webLoadGamesFailed": "Hana jeuet neupeuleumah meu'èn. Peureksa koneksi gata.",
+  "whatDoYouPreferUpper": "GATA LEUBÈH GALAK PEU?",
+  "yoNuncaUpper": "LÔN GOHLOM TOM...",
+  "rewardShop_reorderPlayers": "Atô lom urutan ureuëng meu'èn",
+  "rewardShop_statistics": "Statistik meu'èn",
+  "rewardShop_bottleGame": "Putô botôi",
+  "rewardShop_playTime": "Watee meu'èn",
+  "rewardShop_features": "Fitur",
+  "gameStats_progress": "Peuncapaian meu'èn",
+  "gameStats_activity": "Padum treb lôn meu'èn?",
+  "gameStats_time": "Watee",
+  "gameStats_totalTime": "Jumlah watee",
+  "gameStats_prompts": "Peunanyông ngon tantangan",
+  "gameStats_gamesAndSpins": "Meu'èn ngon putaran",
+  "gameStats_boardSpaces": "Petak papan",
+  "gameStats_group": "Grup lôn",
+  "gameStats_groupSize": "Ukuran grup",
+  "gameStats_groupPlayers": "Gata meu'èn ngon soe?",
+  "gameStats_averagePlayers": "Rata-rata jumlah ureuëng meu'èn",
+  "gameStats_noData": "Gohlom na data",
+  "gameStats_versusDraws": "Peulawanan seri",
+  "gameStats_versusMatches": "Meu'èn meunurôt mode peulawanan",
+  "gameStats_trackingNotice": "Hitungan barô geucatét phon dari pembaruan nyoe.",
+  "gameStats_spins": "Putaran",
+  "rouletteModeForFun": "Keu meu senang"
+}

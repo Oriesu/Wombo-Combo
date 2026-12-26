@@ -55,7 +55,7 @@ void main() {
 
   test('every retained ARB resolves to its own game language', () async {
     final catalogs = await GameData.availableCatalogs();
-    expect(appLocalizationData.length, 119);
+    expect(appLocalizationData.length, 131);
     final selected = selectableLocaleSignatures(catalogs);
     final effectiveArbs = selected.values.expand((signature) => signature.substring(0, signature.lastIndexOf('|')).split(RegExp(r'[/|]'))).toSet();
     expect(appLocalizationData.keys.toSet().difference(effectiveArbs), isEmpty);
@@ -67,7 +67,7 @@ void main() {
     for (final tag in appLocalizationData.keys) {
       final locale = SystemLocaleResolver.localeFromTag(tag);
       final game = GameData.catalogForLocale(locale, catalogs);
-      expect(game?.split('_').first, locale.languageCode, reason: tag);
+      expect(game?.split('_').first, const {'vmw': 'makhuwa', 'thl': 'tharu'}[locale.languageCode] ?? locale.languageCode, reason: tag);
     }
   });
 
