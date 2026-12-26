@@ -292,7 +292,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          199
+          299
         ]
       ]
     },
@@ -3112,12 +3112,145 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 185,
       "original": "Mi ò tíì bá ẹni tí mo ti yapa pẹ̀lú lòpọ̀ lẹ́yìn ìyapa wa rí",
       "propuesta": "Mi ò tíì bá ex mi lòpọ̀ lẹ́yìn ìyapa wa rí"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 204,
+      "original": "Mi ò tíì ní ìbálòpọ̀ nígbà tí mi ò fẹ́ rí",
+      "propuesta": "Mi ò tíì ní ìbálòpọ̀ nígbà tí ìfẹ́ ìbálòpọ̀ kò sí lọ́kàn mi rí"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 210,
+      "original": "Mi ò tíì ná ju $400 lọ lórí aṣọ ní ọjọ́ kan rí",
+      "propuesta": "Mi ò tíì ná ju ₦208,000 (132,000 FCFA) lọ lórí aṣọ ní ọjọ́ kan rí"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 225,
+      "original": "Mi ò tíì fún tàbí gba ìbálòpọ̀ pẹ̀lú ọmú rí",
+      "propuesta": "Mi ò tíì fi ọmú mi pa kòfẹ́ ẹnikan tàbí kí ẹnikan fi ọmú rẹ̀ pa tèmi rí"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 231,
+      "original": "Mi ò tíì lọ láìwọ aṣọ òkè rí",
+      "propuesta": "Mi ò tíì ṣe topless rí"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 233,
+      "original": "Mi ò tíì kópa nínú ìdíje ru ẹ̀fúùfù rí",
+      "propuesta": "Mi ò tíì kópa nínú ìdíje yíyọ afẹ́fẹ́ inú jáde láti ẹnu rí"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 234,
+      "original": "Mi ò tíì ṣe ìkànnì-láàyè lórí Twitch rí",
+      "propuesta": "Mi ò tíì ṣe live stream lórí Twitch rí"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 236,
+      "original": "Mi ò tíì ṣe ijó ìhòòhò rí",
+      "propuesta": "Mi ò tíì ṣe striptease rí"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 241,
+      "original": "Mi ò tíì ṣe àtòjọ gbogbo ènìyàn tí mo ti ní ìbáṣepọ̀ ìfẹ́ kúkúrú pẹ̀lú rí",
+      "propuesta": "Mi ò tíì ṣe àtòjọ gbogbo ènìyàn tí mo ti fẹnuko pẹ̀lú ìfẹ́kúfẹ̀ẹ́ rí"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 247,
+      "original": "Mi ò tíì lọ ṣe ìlànà kan ní ìdánilójú pé mo mú gbogbo ìwé, kí n sì rí i pé ìwé kan ṣoṣo tí mo nílò ló kù sílẹ̀ rí.",
+      "propuesta": "Mi ò tíì lọ sí ọ́fíìsì ìjọba ní ìdánilójú pé mo mú gbogbo ìwé, kí n sì rí i pé ìwé kan ṣoṣo tí mo nílò ló kù sílẹ̀ rí."
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 248,
+      "original": "Mi ò tíì lọ sí ilé tẹ́tẹ́ rí",
+      "propuesta": "Mi ò tíì lọ sí casino rí"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 254,
+      "original": "Mi ò tíì lọ sí sinimá pẹ̀lú ẹnikan ní pàtàkì láti lè fi ọwọ́ kan an rí",
+      "propuesta": "Mi ò tíì lọ sí sinimá pẹ̀lú ẹnikan ní pàtàkì láti lè fọwọ́ kan ara rẹ̀ fún ìfẹ́ ìbálòpọ̀ rí"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 262,
+      "original": "Mi ò tíì gbìyànjú láti ní ìbáṣepọ̀ ìfẹ́ kúkúrú pẹ̀lú olókìkí rí",
+      "propuesta": "Mi ò tíì gbìyànjú láti bá olókìkí kan ṣeré ìfẹ́ rí"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 268,
+      "original": "Mi ò tíì ṣeré ìpèníjà ìbálòpọ̀ tó ń ríra pẹ̀lú oúnjẹ rí",
+      "propuesta": "Mi ò tíì ṣeré soggy biscuit, eré tí wọ́n ti ń tú àtọ̀ sórí bísíkítì tí ẹni tó pàdánù sì gbọ́dọ̀ jẹ ẹ́ rí"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 278,
+      "original": "Mi ò tíì ka ìfitónilétí láìṣí ìránṣẹ́ náà kí n má bàa hàn pé mo wà lórí ayélujára rí.",
+      "propuesta": "Mi ò tíì ka notification láìṣí ìfiranṣẹ́ náà kí wọ́n má bàa rí i pé mo wà online rí."
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 280,
+      "original": "Mi ò tíì ní ìbáṣepọ̀ ìfẹ́ kúkúrú pẹ̀lú ẹnikan nìkan láti jowú ẹlòmíràn rí",
+      "propuesta": "Mi ò tíì bá ẹnikan ṣeré ìfẹ́ nítorí kí ẹlòmíràn lè jowú nìkan rí"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 281,
+      "original": "Mi ò tíì ní ìbáṣepọ̀ ìfẹ́ kúkúrú pẹ̀lú ẹnikan nígbà tí mo wà nínú ìbáṣepọ̀ míì rí",
+      "propuesta": "Mi ò tíì bá ẹnikan ṣeré ìfẹ́ nígbà tí mo ní olólùfẹ́ míì rí"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 282,
+      "original": "Mi ò tíì ní ìbáṣepọ̀ ìfẹ́ kúkúrú pẹ̀lú ẹni tó ń ta ohun mímu ní bàárì rí",
+      "propuesta": "Mi ò tíì bá ẹni tó ń ta ohun mímu ní bàárì ṣeré ìfẹ́ rí"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 283,
+      "original": "Mi ò tíì tage pẹ̀lú ẹnikan lórí ayélujára rí",
+      "propuesta": "Mi ò tíì bá ẹnikan ṣeré ìfẹ́ lórí ayélujára rí"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 286,
+      "original": "Mi ò tíì dé ayẹyẹ ṣáájú ayẹyẹ ní ọ̀mùtí rí",
+      "propuesta": "Mi ò tíì dé ibi mímu ọtí ṣáájú ayẹyẹ nígbà tí mo ti mutí yó tẹ́lẹ̀ rí"
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    200
+    300
   ]
 }
 <!-- AUDIT-END -->
