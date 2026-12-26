@@ -3766,3 +3766,7 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 ### Wolof (`wo`)
 
 - Detectar especialmente frases inglesas completas `I have never`, `Each player`, `For two rounds`, `When was`; intrusiones como `punishment`, `serious voice`, `spell`, `meow`, `desperate`, `competitive`, `breakup`, `ticklish`, `public hair`, `pretend`. Revisar segmentos franceses calcados, sin eliminar automáticamente préstamos habituales como selfie, story, live, like, strip poker, gym, piercing, rap, freestyle o vocabulario técnico de difusión local.
+
+### Yoruba (`yo`)
+
+- Evitar contaminación de oraciones completas, sustituciones corruptas (`viaṣọ ọmútor`), frases sin diacríticos (`Nikan eniyan mimu`, `Awon ti o baje tabi scratched mobile iboju mimu`); conservar préstamos tecnológicos y juveniles integrados como app, DM, like, story, selfie, ex, crush, squat, gym y vibrator.
