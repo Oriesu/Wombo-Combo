@@ -244,13 +244,42 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     "non_ios/game_data_en_world.json": "442c4bc6e33d4b8663bbd7d4340e2fd42db11428"
   },
   "revisado": {
-    "ios": {},
+    "ios": {
+      "frikiQuestions": [
+        [
+          0,
+          21
+        ]
+      ]
+    },
     "non_ios": {}
   },
-  "cambios": [],
+  "cambios": [
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "frikiQuestions",
+      "indice": 4,
+      "original": "Navbat bilan mastlik yoki hangover oqibatlarini ayting",
+      "propuesta": "Navbat bilan mastlik va ertasi kungi xumor alomatlarini ayting"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "frikiQuestions",
+      "indice": 7,
+      "original": "Navbat bilan uchrashuv yoki sayrni bekor qilish uchun bahonalar ayting",
+      "propuesta": "Navbat bilan ko‘chaga chiqish rejasini bekor qilish uchun bahonalar ayting"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "frikiQuestions",
+      "indice": 19,
+      "original": "Navbat bilan «ichmoq» so‘zining sinonim yoki slang variantlarini ayting",
+      "propuesta": "Navbat bilan «ichmoq» so‘zining sinonimlarini ayting (og‘zaki iboralar ham bo‘ladi)"
+    }
+  ],
   "siguiente": [
     "ios",
-    "frikiQuestions",
+    "challenges123",
     0
   ]
 }
