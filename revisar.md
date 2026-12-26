@@ -254,7 +254,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          359
+          413
         ]
       ]
     },
@@ -2444,12 +2444,341 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 359,
       "original": "Waxal 3 manières ngir ubbi bière te amoo décapsuleur.",
       "propuesta": "Waxal 3 yoon yi nga mën a ubbee buteelu bière te amuloo ubbi-buteel"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "challenges123",
+      "indice": 360,
+      "original": "Waxal 3 manières ngir merloo sa partenaire wala sa xarit bu gaaw",
+      "propuesta": "Waxal 3 yoon yu yomb yoo mën a merloo ki nga ànd ak moom wala sa xarit"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "challenges123",
+      "indice": 361,
+      "original": "Waxal 3 manières ngir def menottes maison",
+      "propuesta": "Waxal 3 yoon yi nga mën a defare ay menot ci kër"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "challenges123",
+      "indice": 362,
+      "original": "Waxal 3 manières ngir setal sa xel",
+      "propuesta": "Waxal 3 yoon yi nga mën a noppale sa xel"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "challenges123",
+      "indice": 363,
+      "original": "Waxal 3 manières ngir yee say voisins",
+      "propuesta": "Waxal 3 yoon yi nga mën a yee say dëkkandoo"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "challenges123",
+      "indice": 364,
+      "original": "Waxal 3 manières ngir attirer attention",
+      "propuesta": "Waxal 3 yoon yi nga mën a tax nit ñi xool la"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "challenges123",
+      "indice": 365,
+      "original": "Waxal 3 phrases typiques yu profs",
+      "propuesta": "Waxal 3 wax yu jàngalekat yi faral di wax"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "challenges123",
+      "indice": 366,
+      "original": "Waxal 3 phrases typiques yu porno",
+      "propuesta": "Waxal 3 wax yu ñuy faral a dégg ci porno"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "challenges123",
+      "indice": 367,
+      "original": "Waxal 3 inconvénients yu sexe bu nga màndi",
+      "propuesta": "Waxal 3 jafe-jafe yu jaxasoo boo màndee"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "challenges123",
+      "indice": 368,
+      "original": "Waxal 3 barab yoo bëggul a daje ak sa patron",
+      "propuesta": "Waxal 3 barab yoo bëggul a daje ak sa njiitu liggéey"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "challenges123",
+      "indice": 371,
+      "original": "Waxal 3 raisons yu absurde yoo nangu am COVID‑19 ngir ñoom",
+      "propuesta": "Waxal 3 sabab yu tax nga nangu am COVID-19"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "challenges123",
+      "indice": 372,
+      "original": "Waxal 3 objets yu tollook taille bu pénis",
+      "propuesta": "Waxal 3 mbir yu tollook réyaayu awra wu góor"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "challenges123",
+      "indice": 373,
+      "original": "Waxal 3 réew yu ñu wax ne moyenne de taille du pénis dafa réy",
+      "propuesta": "Waxal 3 réew yu ñu wax ne réyaayu awra wu góor fa gën a réy diggante bu àddina"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "challenges123",
+      "indice": 374,
+      "original": "Waxal 3 cér ci sa yaram yoo dul rasé mukk",
+      "propuesta": "Waxal 3 cér ci sa yaram yoo dul wat mukk"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "challenges123",
+      "indice": 375,
+      "original": "Waxal 3 nit yu joueur bi ci sa càmmooñ bëgg a def ak ñoom ay mbir yu dirty",
+      "propuesta": "Waxal 3 nit yu ku toog ci sa càmmooñ bëgg a def ak ñoom ay mbir yu salte ci sex"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "challenges123",
+      "indice": 377,
+      "original": "Waxal 3 métiers yu ñuy gis saa su nekk ci films porno",
+      "propuesta": "Waxal 3 liggéey yu ñuy faral a gis ci film porno"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "challenges123",
+      "indice": 378,
+      "original": "Waxal 3 émissions sénégalaises yoo xalaat ne du télé-poubelle",
+      "propuesta": "Waxal 3 emisoŋ yu Senegaal yoo wax ne du mbalitu tele"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "challenges123",
+      "indice": 379,
+      "original": "Waxal 3 raisons ngir jox faux numéro de téléphone",
+      "propuesta": "Waxal 3 sabab ngir jox nimero telefon bu dul sa bos"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "challenges123",
+      "indice": 380,
+      "original": "Waxal 3 raisons ngir bàyyi say chaussettes bi ngeen koy def",
+      "propuesta": "Waxal 3 sabab ngir bañ a summi say soxset boo di jaxasoo"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "challenges123",
+      "indice": 381,
+      "original": "Waxal 3 raisons ngir def sexe ci silence",
+      "propuesta": "Waxal 3 sabab ngir jaxasoo te noppi"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "challenges123",
+      "indice": 382,
+      "original": "Waxal 3 raisons ngir blanchiment anal",
+      "propuesta": "Waxal 3 sabab ngir weexal deru paxu gannaaw"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "challenges123",
+      "indice": 383,
+      "original": "Waxal 3 raisons ngir bañ a def sexe ci douche",
+      "propuesta": "Waxal 3 sabab ngir bañ a jaxasoo ci dussu"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "challenges123",
+      "indice": 384,
+      "original": "Waxal 3 raisons ngir bañ threesome",
+      "propuesta": "Waxal 3 sabab ngir bañ a jaxasoo ak ñaar"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "challenges123",
+      "indice": 385,
+      "original": "Waxal 3 raisons ngir am faux ongles",
+      "propuesta": "Waxal 3 sabab ngir am we yu ñu takk ci sa loxo"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "challenges123",
+      "indice": 386,
+      "original": "Waxal 3 raisons yu absurde ngir diw sauce César ci sa membre",
+      "propuesta": "Waxal 3 sabab ngir diw soos César ci sa awra wu góor"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "challenges123",
+      "indice": 387,
+      "original": "Waxal 3 raisons ngir jëfandikoo ceinture de chasteté",
+      "propuesta": "Waxal 3 sabab ngir jëfandikoo laxas buy tere jaxasoo"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "challenges123",
+      "indice": 388,
+      "original": "Waxal 3 raisons ngir tëdd ak yaayu sa xarit",
+      "propuesta": "Waxal 3 sabab ngir tëdde ak yaayu sa xarit"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "challenges123",
+      "indice": 389,
+      "original": "Waxal 3 raisons ngir bëgg a dellu xale",
+      "propuesta": "Waxal 3 sabab ngir bëgg a dellu xale"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "challenges123",
+      "indice": 390,
+      "original": "Waxal 3 réactions su sa partenaire waxee gannaaw sexe ne am na chlamydia",
+      "propuesta": "Waxal 3 ni ngay jëfe su ki nga jaxasoo ak moom waxee gannaaw loolu ne am na chlamydia"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "challenges123",
+      "indice": 391,
+      "original": "Waxal 3 présidents du Sénégal",
+      "propuesta": "Waxal 3 njiiti réew yu Senegaal"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "challenges123",
+      "indice": 392,
+      "original": "Waxal 3 signes yu wone ne am na pénis bu tuuti",
+      "propuesta": "Waxal 3 màndarga yu wone ne awra wu góor wi tuuti na"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "challenges123",
+      "indice": 393,
+      "original": "Waxal 3 signes yu wone ne am na pénis bu réy lool",
+      "propuesta": "Waxal 3 màndarga yu wone ne awra wu góor wi réy na lool"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "challenges123",
+      "indice": 395,
+      "original": "Waxal 3 slang words ngir ‘def sexe’",
+      "propuesta": "Waxal 3 yeneen waxin yu tekki jaxasoo"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "challenges123",
+      "indice": 396,
+      "original": "Waxal 3 situations yu oto bi warul a panne mukk",
+      "propuesta": "Waxal 3 jamono yu sa oto bi warul a yàqu mukk"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "challenges123",
+      "indice": 397,
+      "original": "Waxal 3 situations yoo yuuxee ‘Du foofu!’",
+      "propuesta": "Waxal 3 jamono yoo yuuxee “Du foofu!”"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "challenges123",
+      "indice": 398,
+      "original": "Waxal 3 xeetu messages yoo jot te bàyyi ci vu",
+      "propuesta": "Waxal 3 xeetu bataaxal yoo jot te bàyyi ci vu"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "challenges123",
+      "indice": 399,
+      "original": "Waxal 3 usages yu matraque wala bant",
+      "propuesta": "Waxal 3 mbir yoo mën a def ak yeti polis"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "challenges123",
+      "indice": 400,
+      "original": "Waxal 3 avantages yu tëdd ak sa xarit bu gën a jege",
+      "propuesta": "Waxal 3 njariñi tëdde ak sa xarit bu la gën a jege"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "challenges123",
+      "indice": 401,
+      "original": "Waxal 3 avantages yu nekk lu yées 18 at",
+      "propuesta": "Waxal 3 njariñi am lu yées 18 at"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "challenges123",
+      "indice": 402,
+      "original": "Waxal 3 célébrités yu mas a nekk kaso",
+      "propuesta": "Waxal 3 nit ñu siiw ñu mas a nekk kaso"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "challenges123",
+      "indice": 403,
+      "original": "Waxal 3 catégories porno yu gën a bizarre",
+      "propuesta": "Waxal 3 xeetu porno yu gën a jaaxal"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "challenges123",
+      "indice": 405,
+      "original": "Waxal 3 barab yu gën ngir def sexe ci kër",
+      "propuesta": "Waxal 3 barab yu gën ngir jaxasoo ci kër"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "challenges123",
+      "indice": 406,
+      "original": "Waxal 3 émissions yoo gën a bëgg bi nga nekkee xale",
+      "propuesta": "Waxal 3 emisoŋ yoo gën a bëgg bi nga nekkee xale"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "challenges123",
+      "indice": 407,
+      "original": "Waxal 3 cadeaux yu gën a bon yoo mas a jot",
+      "propuesta": "Waxal 3 kado yu gën a bon yoo mas a jot"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "challenges123",
+      "indice": 408,
+      "original": "Waxal 3 signes du zodiaque yu gën a bon",
+      "propuesta": "Waxal 3 màndarga yu biddiiw yi nga gën a bañ"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "challenges123",
+      "indice": 409,
+      "original": "Waxal say 3 ragal yu gën a réy",
+      "propuesta": "Waxal 3 mbir yi nga gën a ragal"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "challenges123",
+      "indice": 410,
+      "original": "Waxal say 3 qualités physiques yu gën",
+      "propuesta": "Waxal 3 cér ci sa yaram yi nga gën a bëgg"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "challenges123",
+      "indice": 413,
+      "original": "Ñu woo la ci soirée te war nga yóbbu 3 mbir yu tàmbalee ak première lettre bu sa tur. Lan ngay yóbbu?",
+      "propuesta": "Ñu woo la ci xew te war nga yóbbu 3 mbir yu tàmbalee ak araf bu njëkk ci sa tur. Lan ngay yóbbu?"
     }
   ],
   "siguiente": [
     "ios",
-    "challenges123",
-    360
+    "quienMasProbableFrases",
+    0
   ]
 }
 <!-- AUDIT-END -->
