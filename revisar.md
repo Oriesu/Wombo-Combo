@@ -360,6 +360,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           128
         ]
+      ],
+      "beber": [
+        [
+          0,
+          87
+        ]
       ]
     }
   },
@@ -27579,11 +27585,627 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 128,
       "original": "Valar Drinkghulis: Gawanyikani mbili équipes na mutawane. Fanyani course de relais ili maliza midumu yanyu. Équipe iyo mwanzo a maliza nge gagné jeu iyo",
       "propuesta": "Valar Drinkghulis: Gawanyikani ho kipu mbili, taxawaleni uso kwa uso. Fanyani relais ya kumaliza glasi zanyu. Kipu sha mwanzo kumaliza shitsoshinda mtezo."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "beber",
+      "indice": 0,
+      "original": "we ---- fanyani bottle flip. Ki mwanzo a réussir sababu ye ho des nwa",
+      "propuesta": "We na ---- fanyani bottle flip. Wa mwanzo ashinda amfanye mwingine anwe."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "beber",
+      "indice": 1,
+      "original": "Wontsi wo funga zao souffle. Ki mwiso a respirer tshe tsi nwa; wengine wandru nwa",
+      "propuesta": "Wontsi funga nfia zao. Wontsi wanwe isipokuwa wa mwisho ura nfia."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "beber",
+      "indice": 2,
+      "original": "Nwa #### mara; ye ho umeni mwaho nwa moja mara ya zaidi a mpbapvi, ye ho fuata moja ya zaidi a mpbapvi, haizo ba 0",
+      "propuesta": "Nwa mafunda ####; wa umeni mwaho anwe funda moja la chini, wa umeni wahe funda moja la chini tena, hivyo ba 0."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "beber",
+      "indice": 3,
+      "original": "Nwa 2 mara ho verre ya tsi yaho mboo",
+      "propuesta": "Nwa mafunda 2 ho glasi isiyo yaho."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "beber",
+      "indice": 4,
+      "original": "Eka we fikiri ne mndru hunu ka dzina ya nai mno, nwa 3 mara",
+      "propuesta": "Nwa mafunda 3 eka ufikiri ne mndru wa hunu ana dzina la kinya."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "beber",
+      "indice": 5,
+      "original": "Nwa 6 mara; ye ho usheni mwaho nwa 5, ye ho fuata 4, haizo ba 0",
+      "propuesta": "Nwa mafunda 6; wa usheni mwaho anwe funda 5, wa usheni wahe 4, hivyo ba 0."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "beber",
+      "indice": 6,
+      "original": "Mndru ye zaidi a addict ho téléphone anwe",
+      "propuesta": "Mndru asirumia simu zaidi bila rantsi anwe."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "beber",
+      "indice": 7,
+      "original": "Mndru ye zaidi a mle anwe",
+      "propuesta": "Mndru mwenye urefu mkubwa zaidi anwe."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "beber",
+      "indice": 8,
+      "original": "Mndru ye zaidi a mpbapvi anwe, ye màgg ba ka parfum",
+      "propuesta": "Mndru mfupi zaidi anwe, ili awe parfum."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "beber",
+      "indice": 9,
+      "original": "Mndru ye zaidi a competitive anwe",
+      "propuesta": "Mndru mwenye hamu ya kushinda zaidi anwe."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "beber",
+      "indice": 10,
+      "original": "Mndru ye zaidi a nai anwe",
+      "propuesta": "Mndru mbaya wa uso zaidi anwe."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "beber",
+      "indice": 11,
+      "original": "Mndru ye zaidi a mwema anwe",
+      "propuesta": "Mndru mwema wa uso zaidi anwe."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "beber",
+      "indice": 12,
+      "original": "Mndru ye zaidi a bahili anwe",
+      "propuesta": "Mndru bahili zaidi anwe."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "beber",
+      "indice": 13,
+      "original": "Mndru ye zaidi a nai ho hwimba anwe",
+      "propuesta": "Mndru asihwimba vibaya zaidi anwe."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "beber",
+      "indice": 14,
+      "original": "Mndru ye zaidi a hula anwe",
+      "propuesta": "Mndru asi la zaidi anwe."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "beber",
+      "indice": 15,
+      "original": "Mndru ye zaidi a desperate ili sexe anwe",
+      "propuesta": "Mndru mwenye hamu ya trombo zaidi anwe."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "beber",
+      "indice": 16,
+      "original": "Mndru ye zaidi a récemment breakup anwe",
+      "propuesta": "Mndru ye lizana na mpenzi karibuni zaidi anwe."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "beber",
+      "indice": 17,
+      "original": "Mndru ye ka goût musical iyo zaidi a nai anwe",
+      "propuesta": "Mndru asitsaua nyimbo mbi zaidi anwe."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "beber",
+      "indice": 18,
+      "original": "Mndru ye zaidi a rahisi a tsesha anwe",
+      "propuesta": "Mndru asitseha kwa rahisi zaidi anwe."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "beber",
+      "indice": 19,
+      "original": "Mndru ye wamba haina wakati ‘5 minutes tshe mi hudja’ anwe",
+      "propuesta": "Mndru usiwamba kila wakati «dakika 5 basi mi hudja» anwe."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "beber",
+      "indice": 20,
+      "original": "Mndru ye kubali haina plan anwe",
+      "propuesta": "Mndru asikubali mipango yontsi anwe."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "beber",
+      "indice": 21,
+      "original": "Mndru ye ka goût musical iyo zaidi anwe",
+      "propuesta": "Mndru asitsaua nyimbo ndjema zaidi anwe."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "beber",
+      "indice": 22,
+      "original": "Mndru ye anniversaire-ka zaidi a karibu anwe",
+      "propuesta": "Mndru mwenye ndahu ya kuzaliwa karibu zaidi anwe."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "beber",
+      "indice": 23,
+      "original": "Ki mwiso a embrasser mndru ku tsi partenaire yaho anwe",
+      "propuesta": "Wa mwisho kubusu mndru asiye mpenzi wahe anwe."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "beber",
+      "indice": 24,
+      "original": "Ki mwiso a hula préservatifs anwe",
+      "propuesta": "Wa mwisho kununua préservatifs anwe."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "beber",
+      "indice": 25,
+      "original": "Ki mwiso a rumiza message anwe",
+      "propuesta": "Wa mwisho kurumiza ujumbe wa maandishi anwe."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "beber",
+      "indice": 26,
+      "original": "Ki mwiso a fanya sexe ho oto anwe",
+      "propuesta": "Wa mwisho ufanya trombo ho oto anwe."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "beber",
+      "indice": 27,
+      "original": "Ki mwiso a hwangalia porno anwe",
+      "propuesta": "Wa mwisho kuangalia porno anwe."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "beber",
+      "indice": 28,
+      "original": "Ki mwiso a fanya baiser à trois anwe",
+      "propuesta": "Wa mwisho kufanya busu la wandru watraru anwe."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "beber",
+      "indice": 29,
+      "original": "Mndru ye zaidi a nolowa anwe",
+      "propuesta": "Mndru ye nolowa zaidi anwe."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "beber",
+      "indice": 30,
+      "original": "Mndru ye zaidi a mpbapvi a nolowa anwe",
+      "propuesta": "Mndru ye nolowa kidogo zaidi anwe."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "beber",
+      "indice": 31,
+      "original": "Nwa moja mara ho haina notification non lue ho téléphone yaho",
+      "propuesta": "Nwa funda moja kwa kila notification usiloisoma ho simu yaho."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "beber",
+      "indice": 32,
+      "original": "Mndru ye zaidi a nuka ya nai anwe",
+      "propuesta": "Mndru anukaye vibaya zaidi anwe."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "beber",
+      "indice": 33,
+      "original": "Mndru ye zaidi a réussi ho flirt anwe",
+      "propuesta": "Mndru asitongoza kwa mafanikio mengi zaidi anwe."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "beber",
+      "indice": 34,
+      "original": "Ku vaya chaussettes za nyeupe anwe",
+      "propuesta": "Yeyote aliyevaa soksi nyeupe anwe."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "beber",
+      "indice": 35,
+      "original": "Ku vaya tongs anwe",
+      "propuesta": "Yeyote aliyevaa tongs anwe."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "beber",
+      "indice": 36,
+      "original": "Ku vaya outfit iyo zaidi a cher anwe",
+      "propuesta": "Mndru aliyevaa nguo za bei juu zaidi anwe."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "beber",
+      "indice": 37,
+      "original": "Ku ka sous-vêtements zaidi a nai anwe",
+      "propuesta": "Mndru ana nguo za ndani mbaya zaidi anwe."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "beber",
+      "indice": 38,
+      "original": "Ku ka sous-vêtements zaidi a sexy anwe",
+      "propuesta": "Mndru ana nguo za ndani za sexy zaidi anwe."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "beber",
+      "indice": 39,
+      "original": "Ku zaidi a muda mwindji haina sexe anwe",
+      "propuesta": "Mndru aliyemuda muda mrefu zaidi bila trombo anwe."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "beber",
+      "indice": 40,
+      "original": "Ku hwandza a nwa anwe",
+      "propuesta": "Mndru ahwandzao nwa anwe."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "beber",
+      "indice": 41,
+      "original": "Ku zaidi a ticklish anwe",
+      "propuesta": "Mndru asitekenywa kwa rahisi zaidi anwe."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "beber",
+      "indice": 42,
+      "original": "Ku ka nyile iyo zaidi a mle anwe",
+      "propuesta": "Mndru ana nyile ndefu zaidi anwe."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "beber",
+      "indice": 43,
+      "original": "Ku ka hanywa iyo zaidi a sexy anwe",
+      "propuesta": "Mndru ana hanywa la sexy zaidi anwe."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "beber",
+      "indice": 44,
+      "original": "Ku ka paji iyo zaidi a huu anwe",
+      "propuesta": "Mndru ana paji kubwa zaidi anwe."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "beber",
+      "indice": 45,
+      "original": "Ku ka sikio zo zaidi a huu anwe",
+      "propuesta": "Mndru ana masikio makubwa zaidi anwe."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "beber",
+      "indice": 46,
+      "original": "Ku ka ex zaidi a nai anwe",
+      "propuesta": "Mndru ana wapenzi wa zamani wabaya wa uso zaidi anwe."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "beber",
+      "indice": 47,
+      "original": "Ku zaidi a vaya nai anwe",
+      "propuesta": "Mndru asivaa vibaya zaidi anwe."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "beber",
+      "indice": 48,
+      "original": "Fans de football wanwe",
+      "propuesta": "Wapendao foot wanwe."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "beber",
+      "indice": 49,
+      "original": "Smokers drink",
+      "propuesta": "Wandru wasicug wanwe."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "beber",
+      "indice": 50,
+      "original": "Gymbros zo wanwe",
+      "propuesta": "Wandru wa gym wanwe."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "beber",
+      "indice": 51,
+      "original": "Joueurs zo hwandza sexe lewo wanwe; wandru amini ne wadjo yo ka lewo, 2 mara",
+      "propuesta": "Wachezi wahwandzao trombo lewo wanwe; mafunda 2 eka waamini watsoipata."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "beber",
+      "indice": 52,
+      "original": "Pisces drink",
+      "propuesta": "Wandru wa alama ya Hove (Poissons) wanwe."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "beber",
+      "indice": 53,
+      "original": "Wandru zaidi a mle 1,75 m wanwe",
+      "propuesta": "Wandru warefu zaidi ya 1,75 m wanwe."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "beber",
+      "indice": 54,
+      "original": "Wandru zaidi a mpbapvi 1,75 m wanwe",
+      "propuesta": "Wandru wafupi zaidi ya 1,75 m wanwe."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "beber",
+      "indice": 55,
+      "original": "Wandru ka haina aina ya ndevu wanwe",
+      "propuesta": "Wandru wenye ndevu za aina yoyote wanwe."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "beber",
+      "indice": 56,
+      "original": "Wandru ka permis de conduire wanwe",
+      "propuesta": "Wandru wenye permis de conduire wanwe."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "beber",
+      "indice": 57,
+      "original": "Wandru ka nyile ya curly wanwe",
+      "propuesta": "Wandru wenye nyile zilizojikunja wanwe."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "beber",
+      "indice": 58,
+      "original": "Wandru ka mle au ndugu mdogo wanwe",
+      "propuesta": "Wandru wenye ndugu wanwe."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "beber",
+      "indice": 59,
+      "original": "Anyone with a cracked or scratched phone screen drinks",
+      "propuesta": "Wandru wenye écran ya simu iliyovundza au kukwaruzwa wanwe."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "beber",
+      "indice": 60,
+      "original": "Wandru ka animal de compagnie wanwe",
+      "propuesta": "Wandru wenye nyama za ɗaho wanwe."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "beber",
+      "indice": 61,
+      "original": "Wandru ka piercings wanwe",
+      "propuesta": "Wandru wenye piercings wanwe."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "beber",
+      "indice": 62,
+      "original": "Wandru ka tattoos wanwe",
+      "propuesta": "Wandru wenye tattoos wanwe."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "beber",
+      "indice": 63,
+      "original": "Single people drink",
+      "propuesta": "Wandru wasina mpenzi wanwe."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "beber",
+      "indice": 64,
+      "original": "Ku paro a ka relation à distance anwe",
+      "propuesta": "Wandru wariparoka na mpenzi wa mbali wanwe."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "beber",
+      "indice": 65,
+      "original": "Wandru ka shintru zaidi 3 tattoos wanwe",
+      "propuesta": "Wandru wenye zaidi ya tattoos 3 wanwe."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "beber",
+      "indice": 66,
+      "original": "Wandru zao dzina ka A wanwe",
+      "propuesta": "Wandru wenye A ho dzina lao wanwe."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "beber",
+      "indice": 67,
+      "original": "Wandru zao dzina ka E wanwe",
+      "propuesta": "Wandru wenye E ho dzina lao wanwe."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "beber",
+      "indice": 68,
+      "original": "Wandru zao dzina ka I wanwe",
+      "propuesta": "Wandru wenye I ho dzina lao wanwe."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "beber",
+      "indice": 69,
+      "original": "Wandru zao dzina ka O wanwe",
+      "propuesta": "Wandru wenye O ho dzina lao wanwe."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "beber",
+      "indice": 70,
+      "original": "Wandru zao dzina ka U wanwe",
+      "propuesta": "Wandru wenye U ho dzina lao wanwe."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "beber",
+      "indice": 71,
+      "original": "Wontsi wanwe, mi tshe tsi mi nwa",
+      "propuesta": "Wontsi wanwe, mi basi tsi nwa."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "beber",
+      "indice": 72,
+      "original": "Wontsi wo toast nwa ili ndaje ya djipva yinu",
+      "propuesta": "Wontsi tuinulie glasi zetu na tunwe kwa sababu ya mkutano winu mwema."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "beber",
+      "indice": 73,
+      "original": "Ho tour iyo hudja, wandru tsesha wandru sababu wo tsesha wanwe",
+      "propuesta": "Kwa zamu ya hudja, watsotseha na watso wafanya watsehe wanwe."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "beber",
+      "indice": 74,
+      "original": "Le sol est lava: ki mwiso a hea pvaho amalize mdumu wahe",
+      "propuesta": "Ntsi ni lava! Wa mwisho kupaa juu amalize glasi yahe."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "beber",
+      "indice": 75,
+      "original": "Wandru ka nyile ya noir wanwe",
+      "propuesta": "Wandru wenye nyile nyeusi wanwe."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "beber",
+      "indice": 76,
+      "original": "Wandru zaidi a diis 80 kg wo maliza zao boisson",
+      "propuesta": "Wandru wenye unene zaidi ya 80 kg wamalize glasi zao."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "beber",
+      "indice": 77,
+      "original": "Wandru zaidi a woyof 70 kg wanwe",
+      "propuesta": "Wandru wenye unene chini ya 70 kg wanwe."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "beber",
+      "indice": 78,
+      "original": "Wandru ka partenaire wanwe",
+      "propuesta": "Wandru wenye mpenzi wanwe."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "beber",
+      "indice": 79,
+      "original": "Wandru ka damu ya clair wanwe",
+      "propuesta": "Wandru wenye ngozi nyepesi ya rangi wanwe."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "beber",
+      "indice": 80,
+      "original": "Wandru ka nyile ya blonde au clair mno wanwe",
+      "propuesta": "Wandru wenye nyile za blond wanwe."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "beber",
+      "indice": 81,
+      "original": "wamba noms de famille za joueurs yontsi. Nwa ho haina erreur",
+      "propuesta": "Wamba madzina ya familia ya wachezi wontsi. Nwa funda moja kwa kila kosa."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "beber",
+      "indice": 82,
+      "original": "wamba moja film. Wandru yo seetaanul wanwe",
+      "propuesta": "Wamba filamu moja. Wandru wasiparo angalia filamu iyo wanwe."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "beber",
+      "indice": 83,
+      "original": "Ku vaya talons hauts anwe",
+      "propuesta": "Wandru wenye viatu vya talons hauts wanwe."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "beber",
+      "indice": 84,
+      "original": "Eka we vaya montre, nwa",
+      "propuesta": "Eka we vaya saa ya muhono, nwa."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "beber",
+      "indice": 85,
+      "original": "Eka we ka bagues, nwa",
+      "propuesta": "Eka we vaya mbere, nwa."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "beber",
+      "indice": 86,
+      "original": "Eka téléphone yaho ka ho hwana-hwana, nwa",
+      "propuesta": "Eka simu yaho iko wazi woione, nwa."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "beber",
+      "indice": 87,
+      "original": "Joueurs yontsi wanwe idadi ya mara zo wo naanoon ho tour iyo pita",
+      "propuesta": "Wachezi wontsi wanwe mafunda sawa na yale warinwayo ho zamu iliyopita."
     }
   ],
   "siguiente": [
     "non_ios",
-    "beber",
+    "yoNuncaFrases",
     0
   ]
 }
