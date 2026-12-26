@@ -280,6 +280,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           251
         ]
+      ],
+      "equipos": [
+        [
+          0,
+          113
+        ]
       ]
     },
     "non_ios": {}
@@ -6857,11 +6863,67 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 251,
       "original": "Jàpp nañu la: defal #### burpees",
       "propuesta": "Jàpp nañu la: defal #### burpee"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "equipos",
+      "indice": 54,
+      "original": "Ku nekk na wax signe du zodiaque-am. Ekip bi am signe yu wuute yu gën a bari moo jël ndam li.",
+      "propuesta": "Ku nekk na wax màndargam bu biddiiw yi. Ekip bi am màndarga yu wuute yu gën a bari moo jël ndam li."
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "equipos",
+      "indice": 59,
+      "original": "Ekip bi am nit yu amul ku ñu bëgg yu gën a bari moo ñàkk ndam li ci wàll wii.",
+      "propuesta": "Ekip bi am nit ñu amul ku ñuy àndal ñu gën a bari moo ñàkk ndam li ci wàll wii."
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "equipos",
+      "indice": 63,
+      "original": "Ekip bi gën a am ku bari ñu mas a bëgg nitam, boo leen boolee, moo ñàkk ndam li ci wàll wii.",
+      "propuesta": "Booleleen limu ex yu nitam yi. Ekip bi gën a bari ex moo ñàkk ndam li ci wàll wii."
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "equipos",
+      "indice": 64,
+      "original": "Ekip bi gën a am nit yu def app ngir seet ku ñu bëgg ci seen telefon moo ñàkk ndam li ci wàll wii.",
+      "propuesta": "Ekip bi gën a am nit ñu def app ngir seet ku ñu bëgg ci seen telefon moo ñàkk ndam li ci wàll wii."
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "equipos",
+      "indice": 75,
+      "original": "Ekip bi gën a am nit ñu des di topp seen mbëggeel bu weesu ci réso sosiyo yi moo jël ndam li.",
+      "propuesta": "Ekip bi gën a am nit ñu des di topp seen ex ci Instagram moo jël ndam li."
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "equipos",
+      "indice": 81,
+      "original": "Ki mujj a séy ak kenn moo may ekipam ndam li.",
+      "propuesta": "Ki mujj a jaxasoo ak kenn moo may ekipam ndam li."
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "equipos",
+      "indice": 97,
+      "original": "Ekip bi mën a woy benn baat refrains yu mbalax yu gën a bari moo jël ndam li.",
+      "propuesta": "Ekip bi mën a woy benn baat chorus yu mbalax yu gën a bari moo jël ndam li."
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "equipos",
+      "indice": 112,
+      "original": "Benn nit ci bépp ekip na tëye glaçon ci loxoom bu tëju ba mu seey. Ekipu ki jëkk a sànni glaçonam moo ñàkk ndam li ci wàll wii.",
+      "propuesta": "Benn nit ci bépp ekip na téye doju galas ci loxoom bu tëju ba mu seey. Ekipu ki jëkk a wàcce doju galasam moo ñàkk ndam li ci wàll wii."
     }
   ],
   "siguiente": [
     "ios",
-    "equipos",
+    "yoNuncaFrases",
     0
   ]
 }
