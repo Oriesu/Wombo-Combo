@@ -3782,3 +3782,7 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 ### ShiNgazidja (`zdj`)
 
 - Interferencia detectada: `player`, `joueur`, `tour`, `partie`, `deviner`, `pretend`, `breakup`, `competitive`, `smokers drink`, `Pisces drink`, `ticklish`, `masturber`, `sperm`, `fart`, `phone sex`, `embrasser`, `question`, `manières`, `raisons`, `avantages`, `sexe`, `écouteurs`, `sexting`, `surprise shot`, `groupe`, `insulte`. Diferenciar préstamos franceses integrados/tecnológicos de alternancia masiva o frases completas inglesas; los títulos y anglicismos juveniles reconocibles no se traducen mecánicamente.
+
+### Amazigh estándar marroquí (`zgh`)
+
+- Interferencia: `first sex`, `body part`, `player`, `group`, `truth/lie`, `drink`, `turn`, `round`, `same gender`, `hookup`, `flirt`, `fake`, `stalk`, `masturbate`, `phone`, `birthday`, `country`, `notification`, `I have never…`; sustituir según contexto, no transliterar frases inglesas. Se han detectado etiquetas artificiales de Impostor formadas añadiendo posesivos a sustantivos no relacionados con los conceptos de referencia. Mantener nombres propios y préstamos juveniles funcionales; términos franceses especializados sujetos a validación nativa, no a sustitución sistemática.
