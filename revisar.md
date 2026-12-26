@@ -300,7 +300,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          299
+          399
         ]
       ]
     },
@@ -2007,12 +2007,103 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 292,
       "original": "我从来没有都这么大了，还带着妈妈给我包的三明治出门。",
       "propuesta": "我从来没有都那么大了，还带着妈妈用锡纸包好的三明治出门。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 304,
+      "original": "我从来没有骗过这个群里的人",
+      "propuesta": "我从来没有骗过在场的任何一个人"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 308,
+      "original": "我从来没有谎报自己跟多少人搞过",
+      "propuesta": "我从来没有谎报过和多少人热吻过"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 310,
+      "original": "我从来没有撒谎说自己跟某个人搞过",
+      "propuesta": "我从来没有在自己是否和某个人热吻过这件事上撒谎"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 312,
+      "original": "我从来没有为了跟人搞上而编造自己的事",
+      "propuesta": "我从来没有为了撩人而编造自己的事"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 313,
+      "original": "我从来没有谎称自己是处男或处女",
+      "propuesta": "我从来没有在自己是不是处男或处女这件事上撒谎"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 319,
+      "original": "我从来没有因为完全不记得跟谁搞过，而要别人提醒我",
+      "propuesta": "我从来没有因为忘了自己跟谁热吻过，而需要别人提醒我"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 326,
+      "original": "我从来没有先替大家付钱，然后说“现在就转我”，因为我知道不催的话能拖好几个星期。",
+      "propuesta": "我从来没有先替大家付钱，然后说‘回头微信转我’，明知道接下来几个星期都得催人还钱。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 327,
+      "original": "我从来没有付费订阅过高级色情内容",
+      "propuesta": "我从来没有付费或试用过色情网站的高级会员服务"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 353,
+      "original": "我从来没有在赌场输掉超过800元",
+      "propuesta": "我从来没有在赌场输掉超过570元"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 367,
+      "original": "我从来没有跟比自己小10岁的人做过爱",
+      "propuesta": "我从来没有跟比自己小10岁的成年人做过爱"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 375,
+      "original": "我从来没有借过钱，以为我可能再也见不到它了。",
+      "propuesta": "我从来没有明知道钱多半要不回来了，还把钱借给别人。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 383,
+      "original": "我从来没有承诺保守秘密并告诉过“信任的人”。",
+      "propuesta": "我从来没有答应替人保守秘密，转头就告诉了一个‘信得过’的人。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 389,
+      "original": "我从来没有烧过东西并试图让别人相信它是“烤的”。",
+      "propuesta": "我从来没有把东西烤焦了，还嘴硬说只是‘烤得香’。"
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    300
+    400
   ]
 }
 <!-- AUDIT-END -->
