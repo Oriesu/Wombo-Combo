@@ -264,7 +264,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          309
+          413
         ]
       ]
     },
@@ -1166,12 +1166,243 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 303,
       "original": "Yisho izindawo ezi-3 okufanele zibe ne-sign ethi 'Ungangeni'",
       "propuesta": "Yisho izindawo ezintathu okufanele zibe nophawu oluthi 'Ungangeni'"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "challenges123",
+      "indice": 312,
+      "original": "Yisho izinto ezi-3 ezi-awkward kakhulu kunokuthula e-lift",
+      "propuesta": "Yisho izinto ezintathu ezibangela amahloni kakhulu kunokuthula ku-lift"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "challenges123",
+      "indice": 313,
+      "original": "Yisho izinto ezi-3 ezihamba kancane kune-mobile data ngosuku olubi",
+      "propuesta": "Yisho izinto ezintathu ezihamba kancane kune-Wi-Fi yomphakathi"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "challenges123",
+      "indice": 314,
+      "original": "Yisho izinto ezi-3 ezipredictable kakhulu kunesiphetho se-soapie",
+      "propuesta": "Yisho izinto ezintathu okulula kakhulu ukubikezela ukuthi zizokwenzeka kunesiphetho sesoap opera"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "challenges123",
+      "indice": 315,
+      "original": "Yisho izinto ezi-3 ozitshela zona ngemva kokubuka i-porn",
+      "propuesta": "Yisho izinto ezintathu ozitshela zona ngemva kokubuka izithombe zocansi"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "challenges123",
+      "indice": 316,
+      "original": "Yisho ama-skill angenamsebenzi ama-3 onawo kodwa oziqhenya ngawo",
+      "propuesta": "Yisho amakhono amathathu angenamsebenzi onawo kodwa oziqhenya ngawo"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "challenges123",
+      "indice": 319,
+      "original": "Yisho izindawo ezi-3 lapho ungaba manzi khona",
+      "propuesta": "Yisho izindawo ezintathu lapho ungamanzisa khona ipipi lakho"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "challenges123",
+      "indice": 323,
+      "original": "Yisho ama-movie ama-3 ofisa sengathi abe ne-porn version",
+      "propuesta": "Yisho amafilimu amathathu ofisa sengathi abe nezinguqulo zocansi"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "challenges123",
+      "indice": 330,
+      "original": "Yisho ama-porn actor amanje ama-3",
+      "propuesta": "Yisho abalingisi bamafilimu ocansi abathathu banamuhla"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "challenges123",
+      "indice": 335,
+      "original": "Yisho izinto ezi-3 oke wazithenga nge-impulse",
+      "propuesta": "Yisho izinto ezintathu ozithenge ungazange ucabange kabili"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "challenges123",
+      "indice": 340,
+      "original": "Yisho izinto ezi-3 ongazenza uma uqaphela ukuthi ku-tight kakhulu",
+      "propuesta": "Yisho izinto ezintathu ongazenza uma ubona ukuthi kuncane kakhulu"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "challenges123",
+      "indice": 343,
+      "original": "Yisho izinto ezi-3 ozenzayo uma uthola ukuthi umuntu wakho uku-cheat-ile",
+      "propuesta": "Yisho izinto ezintathu ozenzayo uma uthola ukuthi isithandwa sakho sikukopelile"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "challenges123",
+      "indice": 351,
+      "original": "Yisho izinto ezi-3 ongazenza ukuze ugweme i-fine",
+      "propuesta": "Yisho izinto ezintathu ongazenza ukuze ugweme inhlawulo"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "challenges123",
+      "indice": 354,
+      "original": "Yisho izinto ezi-3 ezikwenza ucabange ukuthi uku-toxic relationship",
+      "propuesta": "Yisho izinto ezintathu ezikwenza ucabange ukuthi usebudlelwaneni obulimazayo"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "challenges123",
+      "indice": 355,
+      "original": "Yisho izinto ezi-3 ezimbi ngokuba i-porn actor",
+      "propuesta": "Yisho izinto ezintathu ezimbi ngokuba umlingisi wefilimu yocansi"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "challenges123",
+      "indice": 356,
+      "original": "Yisho ama-costume ama-sexy ama-3",
+      "propuesta": "Yisho izingubo ezintathu zokuzenzisa ezikhanga ngokocansi"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "challenges123",
+      "indice": 358,
+      "original": "Yisho ama-expression ama-3 ugogo wakho angeke awaqonde",
+      "propuesta": "Yisho izisho ezintathu ugogo wakho angeke aziqonde"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "challenges123",
+      "indice": 362,
+      "original": "Yisho izindlela ezi-3 zokuclear-a ingqondo yakho",
+      "propuesta": "Yisho izindlela ezintathu zokuphumula ingqondo"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "challenges123",
+      "indice": 364,
+      "original": "Yisho izindlela ezi-3 zokudonsa attention",
+      "propuesta": "Yisho izindlela ezintathu zokwenza abantu bakunake"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "challenges123",
+      "indice": 366,
+      "original": "Yisho ama-line amathathu ajwayelekile e-porn",
+      "propuesta": "Yisho imisho emithathu ejwayelekile kumafilimu ocansi"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "challenges123",
+      "indice": 368,
+      "original": "Yisho izindawo ezi-3 ongeke uthande ukuhlangana kuzo ne-boss yakho",
+      "propuesta": "Yisho izindawo ezintathu ongeke uthande ukuhlangana kuzo nomphathi wakho"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "challenges123",
+      "indice": 373,
+      "original": "Yisho amazwe ama-3 lapho i-average penis size ingaphezu kwe-average yomhlaba",
+      "propuesta": "Yisho amazwe amathathu lapho ubukhulu obumaphakathi bepipi bungaphezu kobumaphakathi bomhlaba"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "challenges123",
+      "indice": 377,
+      "original": "Yisho imisebenzi emi-3 evame ukuvela kuma-porn movie",
+      "propuesta": "Yisho imisebenzi emithathu evame ukuvela kumafilimu ocansi"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "challenges123",
+      "indice": 378,
+      "original": "Yisho ama-reality show ama-3 ongawavikela uthi 'akuyona trash TV'",
+      "propuesta": "Yisho izinhlelo ezintathu ze-reality TV ongazivikela uthi 'akusilo udoti kamabonakude'"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "challenges123",
+      "indice": 382,
+      "original": "Yisho izizathu ezi-3 zoku-bleach-a indunu yakho",
+      "propuesta": "Yisho izizathu ezintathu zokukhanyisa umbala wesikhumba sendunu yakho"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "challenges123",
+      "indice": 383,
+      "original": "Yisho izizathu ezi-3 zokungayenzi i-sex e-shower",
+      "propuesta": "Yisho izizathu ezintathu zokungayi ocansini eshaweni"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "challenges123",
+      "indice": 384,
+      "original": "Yisho izizathu ezi-3 zokwenqaba i-threesome",
+      "propuesta": "Yisho izizathu ezintathu zokwenqaba ucansi lwabantu abathathu"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "challenges123",
+      "indice": 385,
+      "original": "Yisho izizathu ezi-3 zokuba nama-fake nail",
+      "propuesta": "Yisho izizathu ezintathu zokuba nezinzipho zokwenziwa"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "challenges123",
+      "indice": 390,
+      "original": "Yisho ama-reaction ama-3 uma umuntu ekutshela ukuthi une-chlamydia ngemva kokuthi senenze ucansi",
+      "propuesta": "Yisho izindlela ezintathu ongasabela ngazo uma umuntu ekutshela ukuthi une-chlamydia ngemva kokuba nenzile ucansi"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "challenges123",
+      "indice": 394,
+      "original": "Yisho ama-series ama-3 ongathanda ukuphila kuwo",
+      "propuesta": "Yisho uchungechunge lwezinhlelo ezintathu ongathanda ukuphila kuzo"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "challenges123",
+      "indice": 398,
+      "original": "Yisho izinhlobo zama-message ezi-3 ozitholayo bese uzishiya ku-read",
+      "propuesta": "Yisho izinhlobo ezintathu zemiyalezo oyitholayo uyifunde kodwa ungayiphenduli"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "challenges123",
+      "indice": 399,
+      "original": "Yisho izinto ezi-3 ongazisebenzisa ngazo i-police baton",
+      "propuesta": "Yisho izinto ezintathu ongazenza ngenduku yamaphoyisa"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "challenges123",
+      "indice": 403,
+      "original": "Yisho ama-category e-porn amathathu axaka kakhulu",
+      "propuesta": "Yisho izinhlobo ezintathu ezixaka kakhulu zamafilimu ocansi"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "challenges123",
+      "indice": 406,
+      "original": "Yisho ama-show amathathu amahle kakhulu esikhathi useyingane",
+      "propuesta": "Yisho izinhlelo ezintathu zikamabonakude ezazihamba phambili useyingane"
     }
   ],
   "siguiente": [
     "ios",
-    "challenges123",
-    310
+    "quienMasProbableFrases",
+    0
   ]
 }
 <!-- AUDIT-END -->
