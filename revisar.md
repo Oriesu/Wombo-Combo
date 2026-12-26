@@ -290,7 +290,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "equipos": [
         [
           0,
-          59
+          113
         ]
       ]
     },
@@ -8633,12 +8633,390 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 59,
       "original": "Équipe iyo ka célibataires zaidi nge perdre tour yinu.",
       "propuesta": "Kipu kina wandru wengi zaidi wasina mpenzi shitsoshindwa zamu yinu."
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 60,
+      "original": "Équipe iyo ka followers zaidi ho Instagram nge gagné",
+      "propuesta": "Kipu shina jumla ya followers wengi zaidi ho Instagram shitsoshinda."
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 61,
+      "original": "Équipe iyo ka couleurs zaidi a mendji ho zao outfits nge gagné",
+      "propuesta": "Kipu shina rangi nyingi za namna tofauti ho nguo zao shitsoshinda."
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 62,
+      "original": "Équipe iyo ka piercings zaidi nge gagné.",
+      "propuesta": "Kipu shina piercings nyingi zaidi shitsoshinda."
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 63,
+      "original": "Équipe iyo ka ex zaidi nge perdre tour yinu",
+      "propuesta": "Kipu shina jumla ya wapenzi wengi wa zamani shitsoshindwa zamu yinu."
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 64,
+      "original": "Équipe iyo ka joueurs zaidi za ka app de rencontres ho téléphone nge perdre tour yinu.",
+      "propuesta": "Kipu shina wachezi wengi zaidi wenye app ya uronana na wapenzi shitsoshindwa zamu yinu."
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 65,
+      "original": "Équipe iyo ka joueurs zaidi za vaya lunettes au lentilles nge perdre tour yinu",
+      "propuesta": "Kipu shina wachezi wengi zaidi wenye lunettes au lentilles shitsoshindwa zamu yinu."
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 66,
+      "original": "Équipe iyo ka joueurs zaidi za paro a post ho TikTok nge perdre tour yinu",
+      "propuesta": "Kipu shina wachezi wengi zaidi we paro a fatisha ho TikTok shitsoshindwa zamu yinu."
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 67,
+      "original": "Équipe iyo ka tattoos de animaux zaidi nge perdre tour yinu. Eka nombre sawa, tour nge égalité.",
+      "propuesta": "Kipu shina tattoo nyingi zaidi za nyama shitsoshindwa zamu yinu. Eka sawa, zamu iyo haina mshindi."
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 68,
+      "original": "Équipe iyo ka joueur ya wandisa hazi ya mpya nge perdre tour yinu.",
+      "propuesta": "Ndo we wandza hazi mpya karibuni zaidi? Kipu shahe shitsoshindwa zamu yinu."
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 69,
+      "original": "Équipe opposée andziha 5 chansons. ----, Tsaua mndru ho équipe yaho ye hum chansons zo wamba ‘waw-waw’ ni mbwa. Am we 2 minutes ili deviner yontsi. Eka we réussir, équipe opposée nge perdre tour yinu; eka we ukosa, équipe yaho nge perdre tour yinu",
+      "propuesta": "Kipu shingine shiandzihe nyimbo 5. ----, tsaua mndru wa kipu shaho ahwimbe nyimbo hizo ha sauti «waw-waw» kama mbwa. Una dakika 2 za udjua zontsi. Eka udjua zontsi, kipu shingine shitsoshindwa zamu yinu; eka ukosa, kipu shaho shitsoshindwa."
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 70,
+      "original": "Équipe opposée andziha ho secret 5 kalima za 4–5 lettres. ----, Tsaua mndru ho équipe yaho ye dessiner lettres zo yaho trako. Am we 2 minutes ili deviner yontsi. Eka we réussir, équipe opposée nge perdre tour yinu; eka we ukosa, équipe yaho nge perdre tour yinu",
+      "propuesta": "Kipu shingine shiandzihe kwa siri kalima 5 za herufi 4–5. ----, tsaua mndru wa kipu shaho aveize herufi hizo na matako. Una dakika 2 za udjua zontsi. Eka udjua zontsi, kipu shingine shitsoshindwa zamu yinu; eka ukosa, kipu shaho shitsoshindwa."
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 71,
+      "original": "Équipe iyo ka joueur iyo ka cash ya zaidi ho mhono wahe nge gagné.",
+      "propuesta": "Kipu sha mchezi ana mapesa ya mkononi mengi zaidi shitsoshinda."
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 72,
+      "original": "Équipe iyo ka jeans zaidi nge perdre tour yinu.",
+      "propuesta": "Kipu shina wachezi wengi zaidi we vaya jeans shitsoshindwa zamu yinu."
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 73,
+      "original": "Équipe iyo mwanzo a hwana objet ya wandisa K, mwengine M mwengine T nge gagné.",
+      "propuesta": "Kipu sha mwanzo kuhwana shindru sha wandisa K, shingine M na shingine T shitsoshinda."
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 74,
+      "original": "Équipe iyo zaidi a karibu température ya dehors apvasa nge gagné",
+      "propuesta": "Kipu shitsokaribia zaidi udjua température ya nje ya apvasa shitsoshinda."
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 75,
+      "original": "Équipe iyo ka joueurs zaidi za fuata zao ex ho Instagram nge gagné.",
+      "propuesta": "Kipu shina wachezi wengi zaidi wafuatiao wapenzi wao wa zamani ho Instagram shitsoshinda."
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 76,
+      "original": "Joueur iyo ka stockage ya téléphone iyo zaidi a jaa sababu équipe yaho gagné.",
+      "propuesta": "Mchezi ana gigas nyingi zaidi zitumika ho simu yahe atsofanya kipu shahe kishinde."
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 77,
+      "original": "Équipe ya joueur iyo ka publication ya zaidi a récent ho Instagram nge perdre tour yinu",
+      "propuesta": "Kipu sha mchezi ye paro a fatisha ho Instagram karibuni zaidi shitsoshindwa zamu yinu."
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 78,
+      "original": "Joueur iyo mwanzo a caressé animal de compagnie ya daho lino sababu équipe yaho gagné. Eka haina animal, caressé ye soma carte yinu.",
+      "propuesta": "Mchezi wa mwanzo kupapasa nyama ya ɗaho yinu atsofanya kipu shahe kishinde. Eka haina nyama, papasani mndru usomao kadi yinu."
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 79,
+      "original": "Joueur iyo mwanzo a sua yaho mpbua yaho ulime sababu équipe yaho gagné.",
+      "propuesta": "Mchezi ushindao usua pvua yahe na ulime wahe atsofanya kipu shahe kishinde."
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 80,
+      "original": "Joueur iyo ka lota iyo zaidi a bizarre ho ayu-wusiku yinu hadisi ko. Équipe yahe gagné",
+      "propuesta": "Mchezi mwenye ndoto ya ajabu zaidi ho wiki yinu ahadisi ko. Kipu shahe shitsoshinda."
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 81,
+      "original": "Joueur iyo zaidi a récemment fanya sexe sababu équipe yaho gagné.",
+      "propuesta": "Mchezi ye fanya trombo karibuni zaidi atsofanya kipu shahe kishinde."
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 82,
+      "original": "Joueur iyo ka relation à distance iyo zaidi a muda mwindji sababu équipe yaho gagné",
+      "propuesta": "Mchezi ye paro a ka na mpenzi wa mbali muda mrefu zaidi atsofanya kipu shahe kishinde."
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 83,
+      "original": "Équipe iyo mwanzo a renga selfie groupé, wontsi fanya moja geste, nge gagné.",
+      "propuesta": "Kipu sha mwanzo kutsukua selfie ya wote na kila mndru fanya geste moja shitsoshinda."
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 84,
+      "original": "Équipe iyo mwanzo a sababu mbili membres embrasser ho hanywa nge gagné.",
+      "propuesta": "Kipu sha mwanzo kufanikisha busu la hanywa kati ya wandru wawili wa kipu shao shitsoshinda."
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 85,
+      "original": "Équipe iyo mwanzo a haribu nyile za membres yontsi nge gagné.",
+      "propuesta": "Kipu sha mwanzo kuvuruga nyile zontsi za wandru wa kipu shao shitsoshinda."
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 86,
+      "original": "Joueur iyo mwanzo a onyesha photo ya mwana ya adorable sababu équipe yaho gagné.",
+      "propuesta": "Mchezi wa mwanzo kuonyesha picha ndjema yahe iyo ye ka mwana atsofanya kipu shahe kishinde."
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 87,
+      "original": "Joueur iyo mwanzo a établir appel vidéo mndru ku hunu nekkul sababu équipe yaho gagné",
+      "propuesta": "Mchezi wa mwanzo kufungua appel vidéo na mndru asiye hunu atsofanya kipu shahe kishinde."
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 88,
+      "original": "Félicitations genius iyo propose jeu yinu. Équipe yahe gagné round yinu automatiquement",
+      "propuesta": "Hongera kwa mndru wa akili aliye pendekeza mtezo winu. Kipu shaho shishinda zamu yinu bila mashindano."
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 89,
+      "original": "Équipe iyo ka animaux de compagnie zaidi ho total nge gagné.",
+      "propuesta": "Kipu shina nyama nyingi zaidi za ɗaho kwa jumla shitsoshinda."
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 90,
+      "original": "Équipe iyo ka gauchers zaidi nge gagné.",
+      "propuesta": "Kipu shina wandru wengi zaidi warumiao muhono wa usheni shitsoshinda."
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 91,
+      "original": "Équipe iyo ka briquets zaidi nge gagné.",
+      "propuesta": "Kipu shina briquets nyingi zaidi shitsoshinda."
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 92,
+      "original": "Équipe iyo ka membres za fanya sports zaidi a tafauti nge gagné.",
+      "propuesta": "Kipu shina wandru wanaocheza michezo ya aina nyingi tofauti shitsoshinda."
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 93,
+      "original": "Équipe iyo hwimba ‘Joyeux anniversaire’ ya zaidi a ha upolevu dramatique nge gagné.",
+      "propuesta": "Kipu shihwimba «Joyeux anniversaire» polepole zaidi na hisia nyingi shitsoshinda."
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 94,
+      "original": "Équipe iyo mwanzo a rangé ho ordre de taille nge gagné.",
+      "propuesta": "Kipu sha mwanzo kujipanga kwa urefu shitsoshinda."
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 95,
+      "original": "Équipe iyo ushinda andziha ho notes chansons za Wally Seck zaidi ho 30 secondes nge gagné.",
+      "propuesta": "Kipu shiandzihasho nyimbo nyingi zaidi za Goulam kwa sekunde 30 shitsoshinda."
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 96,
+      "original": "Équipe iyo ushinda andziha chansons za ka kalima ‘wusiku’ zaidi ho 1 minute nge gagné.",
+      "propuesta": "Kipu shiandzihasho nyimbo nyingi zaidi zenye kalima «masihu» kwa dakika moja shitsoshinda."
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 97,
+      "original": "Équipe iyo ushinda hwimba refrains nyingi za chansons za Maalesh nge gagné.",
+      "propuesta": "Kipu shihwimbasho refrains nyingi zaidi za nyimbo za Maalesh pamoja shitsoshinda."
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 98,
+      "original": "Équipe iyo ushinda wamba noms de famille za joueurs opposés zaidi nge gagné.",
+      "propuesta": "Kipu shiwambasho madzina ya familia mengi zaidi ya wachezi wa kipu shingine shitsoshinda."
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 99,
+      "original": "The team with the most watches and rings combined among its members wins",
+      "propuesta": "Kipu shina jumla ya saa za muhono na mbere nyingi zaidi shitsoshinda."
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 100,
+      "original": "Équipe iyo ka membre ya outfit-ka zaidi a cher nge gagné.",
+      "propuesta": "Kipu sha mchezi aliyevaa nguo za bei juu zaidi shitsoshinda."
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 101,
+      "original": "Équipe iyo mwanzo a rangé ho ordre alphabétique ho noms de famille nge gagné.",
+      "propuesta": "Kipu sha mwanzo kujipanga kwa herufi za madzina ya familia shitsoshinda."
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 102,
+      "original": "Hea mhono eka we uchezile Wombo Combo kabla ya suku yinu. Équipe iyo ka mihono mingi zaidi nge gagné.",
+      "propuesta": "Hea muhono eka we cheza Wombo Combo kabla ya masihu haya. Kipu shina mihono mingi zaidi shitsoshinda."
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 103,
+      "original": "Ho tour, équipes zo wo insultante ya creative kutsaha a redjeza. Équipe iyo kosa idée nge perdre tour yinu",
+      "propuesta": "Kwa zamu, kila kipu kitukane shingine kwa namna mpya bila urudia. Kipu shisina mawazo shitsoshindwa."
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 104,
+      "original": "Ho tour, haina équipe wamba excuses ili annuler sortie. Équipe iyo redjeza au kosa idée nge perdre tour yinu",
+      "propuesta": "Kwa zamu, kila kipu kiwambe sababu za kuacha urenda nje. Kipu sha mwanzo kurudia au kukosa mawazo shitsoshindwa zamu yinu."
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 105,
+      "original": "Ho 2 tours, membres za moja équipe wo wao kataza laalante. Eka membres mbili za équipe moja wo touchante, équipe yao nge perdre tour iyo.",
+      "propuesta": "Kwa zamu 2, wandru wa kipu kimoja walazimu wasisue wenzao. Eka wawili wasuana, kipu shao shitsoshindwa zamu iyo."
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 106,
+      "original": "Ndo nge plus probable wa récemment maliza relation? Équipe ya mndru ye zaidi a récemment célibataire nge perdre tour yinu",
+      "propuesta": "Ndo ye lizana na mpenzi wahe karibuni zaidi? Kipu shahe shitsoshindwa zamu yinu."
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 107,
+      "original": "Ndo nge ka réveil ya zaidi a tôt asubuhi? Équipe yahe nge perdre tour yinu",
+      "propuesta": "Ndo ana réveil ya asubuhi mapema zaidi kesho? Kipu shahe shitsoshindwa zamu."
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 108,
+      "original": "Eka joueur iyo mwiso a hwenda toilettes ka ho équipe yaho, équipe yaho nge perdre tour yinu",
+      "propuesta": "Kipu sha mchezi wa mwisho urenda choo shitsoshindwa zamu yinu."
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 109,
+      "original": "Eka moja équipe ka membres zaidi, ye nge perdre tour yinu ili équilibrer avantage iyo. Eka nombre sawa, tour nge égalité.",
+      "propuesta": "Eka kipu kina wandru wengi zaidi ya shingine, shitsoshindwa zamu yinu ili usawa. Eka idadi sawa, hamna mshindi."
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 110,
+      "original": "Wontsi embrasser ho groupe! Shintru tokea ho jeu iyo des ho jeu iyo.",
+      "propuesta": "Indjilana mwontsini! Shindru shitokeasho ho mtezo kibaki ho mtezo."
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 111,
+      "original": "Haina joueur ya vaya shintru rouge upva point moja ho équipe yahe. Équipe iyo ka points zaidi a mpbapvi nge perdre tour yinu.",
+      "propuesta": "Kila mchezi avaa shindru shikundu hupva point moja kwa kipu shahe. Kipu shina points chache zaidi shitsoshindwa zamu yinu."
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 112,
+      "original": "Moja représentant ho haina équipe funga glaçon ho mhono ya funga ba ye fondre. Ki mwanzo a kaza, équipe yahe nge perdre tour yinu",
+      "propuesta": "Mwakilishi wa kila kipu kaze barafu ndogo ho muhono ufungwa ba iyeyuke. Wa mwanzo aache atsofanya kipu shahe kishindwe zamu yinu."
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "equipos",
+      "indice": 113,
+      "original": "Relais ya mwiso ya mime! Haina équipe andziha animaux 3 za mendji ili équipe opposée. Ho tour haina équipe ka 1 minute ili deviner animaux zo ho gestes. Badili mndru iyo mime baâda ya haina djibu ya pvema. Équipe iyo deviner animaux zaidi nge gagné jeu iyo. Eka égalité, fanya encore na animaux 3 mpya ho haina équipe.",
+      "propuesta": "Relais ya mwisho ya mímica! Kila kipu kiandzihe nyama 3 tofauti kwa kipu shingine. Kwa zamu, kila kipu kina dakika moja za udjua nyama hizo. Badilini mwigaji baâda ya kila djibu la kweli. Kipu shidjuasho nyama nyingi zaidi shitsoshinda mtezo. Eka sawa, rudieni na nyama 3 mpya."
     }
   ],
   "siguiente": [
     "ios",
-    "equipos",
-    60
+    "yoNuncaFrases",
+    0
   ]
 }
 <!-- AUDIT-END -->
