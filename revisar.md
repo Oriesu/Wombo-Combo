@@ -252,6 +252,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           21
         ]
+      ],
+      "challenges123": [
+        [
+          0,
+          79
+        ]
       ]
     },
     "non_ios": {}
@@ -410,12 +416,152 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 21,
       "original": "Ẹ máa yí ká, kí ẹ dárúkọ àwọn ọ̀tá nínú fíìmù",
       "propuesta": "Ẹ máa dárúkọ àwọn ọ̀tá nínú fíìmù lẹ́nìkọ̀ọ̀kan"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "challenges123",
+      "indice": 4,
+      "original": "Sọ oúnjẹ mẹ́ta tí o lè lò láti mú kí nǹkan gbóná sí i",
+      "propuesta": "Sọ oúnjẹ mẹ́ta tí o lè lò láti mú kí ìfẹ́ ìbálòpọ̀ ru sí i"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "challenges123",
+      "indice": 13,
+      "original": "Sọ ohun ńlá mẹ́ta tí o ti wọ ẹnu kékeré rẹ",
+      "propuesta": "Sọ ohun ńlá mẹ́ta tí ó ti wọ ẹnu kékeré rẹ rí"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "challenges123",
+      "indice": 17,
+      "original": "Sọ ohun mẹ́ta tó jẹ́ irọ́ ju ìpolówó fóònù ọ̀fẹ́ lórí Instagram lọ",
+      "propuesta": "Sọ ohun mẹ́ta tó jẹ́ irọ́ ju ìpolówó ẹ̀bùn fóònù ọ̀fẹ́ lórí Instagram lọ"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "challenges123",
+      "indice": 22,
+      "original": "Sọ ohun mẹ́ta tí o yẹ kí o ti gbìyànjú",
+      "propuesta": "Sọ ohun mẹ́ta tí o yẹ kí o ti gbìyànjú bó tilẹ̀ jẹ́ pé ewu wà"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "challenges123",
+      "indice": 26,
+      "original": "Sọ ohun mẹ́ta tí o máa sọ tí ìwọ̀n náà bá já ọ kulẹ̀",
+      "propuesta": "Sọ ohun mẹ́ta tí o máa sọ tí ìwọ̀n rẹ̀ bá já ọ kulẹ̀"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "challenges123",
+      "indice": 27,
+      "original": "Sọ ohun mẹ́ta tí o máa sọ nígbà tí o bá jí pẹ̀lú ìrora ọtí",
+      "propuesta": "Sọ ohun mẹ́ta tí o máa sọ nígbà tí o bá jí tí ọtí àná ṣì ń yọ ọ́ lẹ́nu"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "challenges123",
+      "indice": 32,
+      "original": "Sọ ohun mẹ́ta tí o máa ṣe tí o bá ti mu Viagra púpọ̀, ẹni tí o ní àpẹẹrẹ pẹ̀lú sì fagi lé e",
+      "propuesta": "Sọ ohun mẹ́ta tí o máa ṣe tí o bá ti mu Viagra púpọ̀, tí ẹni tí o fẹ́ bá pàdé sì fagilé ìpàdé náà"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "challenges123",
+      "indice": 34,
+      "original": "Sọ ohun mẹ́ta tí o mọ̀ dáadáa ju ọdún márùn-ún sẹ́yìn lọ",
+      "propuesta": "Sọ ohun mẹ́ta tí o máa ń ṣe dáadáa jù báyìí lọ ní ọdún márùn-ún sẹ́yìn"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "challenges123",
+      "indice": 36,
+      "original": "Sọ ohun mẹ́ta tí o ti bàjẹ́ nígbà ìbálòpọ̀",
+      "propuesta": "Sọ ohun mẹ́ta tí o ti fọ́ nígbà ìbálòpọ̀"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "challenges123",
+      "indice": 38,
+      "original": "Sọ ohun mẹ́ta tí o máa fún ẹni tí o ń bá pàdé",
+      "propuesta": "Sọ ẹ̀bùn mẹ́ta tí o máa fún ẹni tí o ń fẹ́ràn láti bá ṣeré ìfẹ́"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "challenges123",
+      "indice": 51,
+      "original": "Sọ ohun mẹ́ta tó lè lọ bájẹ́ nígbà ìkànnì-láàyè nípa àlá ìbálòpọ̀",
+      "propuesta": "Sọ ohun mẹ́ta tó lè lọ bájẹ́ nígbà live stream nípa àwọn àlá ìbálòpọ̀ rẹ"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "challenges123",
+      "indice": 53,
+      "original": "Sọ ohun mẹ́ta tí o lè ṣe láti bo kòfẹ́ kékeré",
+      "propuesta": "Sọ ohun mẹ́ta tí o lè ṣe láti fi rọ́pò àìtóbi kòfẹ́ tó kéré gan-an"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "challenges123",
+      "indice": 55,
+      "original": "Sọ ohun mẹ́ta tí a lè fún pọ̀",
+      "propuesta": "Sọ ohun mẹ́ta tí a lè fún pọ̀ kí omi jáde"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "challenges123",
+      "indice": 56,
+      "original": "Sọ ohun mẹ́ta tí o lè sọ nínú takisi àti lórí ibùsùn",
+      "propuesta": "Sọ ohun mẹ́ta tí o lè sọ nínú Uber tàbí takisi àti lórí ibùsùn"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "challenges123",
+      "indice": 57,
+      "original": "Sọ ohun mẹ́ta tó jẹ́ ìṣekúṣe ìfihàn ara lasan",
+      "propuesta": "Sọ ohun mẹ́ta tí ènìyàn máa ń ṣe láti fi ara wọn hàn lasan"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "challenges123",
+      "indice": 59,
+      "original": "Sọ ohun mẹ́ta tí o fẹ́ràn kí wọ́n tutù tàbí rọ̀",
+      "propuesta": "Sọ ohun mẹ́ta tí o fẹ́ràn láti mú tutù"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "challenges123",
+      "indice": 62,
+      "original": "Sọ ohun mẹ́ta tó máa ń mú kí o rẹ̀wẹ̀sì pátápátá",
+      "propuesta": "Sọ ohun mẹ́ta tó máa ń mú kí ìfẹ́ láti máa gbé ayé tán lọ́kàn rẹ"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "challenges123",
+      "indice": 68,
+      "original": "Sọ àwáwí tó bójú mu mẹ́ta tí ìbálòpọ̀ ẹnu kò fi yẹ kí a kà sí àìṣòótọ́",
+      "propuesta": "Sọ àwáwí mẹ́ta tó bójú mu láti fi sọ pé ìbálòpọ̀ ẹnu kì í ṣe jíjẹ́ aláìṣòótọ́ sí olólùfẹ́ rẹ"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "challenges123",
+      "indice": 74,
+      "original": "Sọ ọ̀nà mẹ́ta láti fa ìdènà ọkọ̀ tó gùn 100 km ní ìlú ńlá kan",
+      "propuesta": "Sọ ọ̀nà mẹ́ta láti fa ìdènà ọkọ̀ tó gùn 100 km lójú ọ̀nà ńlá tó dí gan-an"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "challenges123",
+      "indice": 75,
+      "original": "Sọ ọ̀nà mẹ́ta láti máa fa ẹnikan sẹ́yìn",
+      "propuesta": "Sọ ọ̀nà mẹ́ta láti máa sọ pé o máa ṣe ohun kan fún ẹnikan lẹ́yìn náà, kí o má ṣe é"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    0
+    80
   ]
 }
 <!-- AUDIT-END -->
