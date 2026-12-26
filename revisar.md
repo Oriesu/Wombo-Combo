@@ -254,6 +254,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           21
         ]
+      ],
+      "challenges123": [
+        [
+          0,
+          99
+        ]
       ]
     },
     "non_ios": {}
@@ -272,12 +278,82 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 11,
       "original": "輪流講桌游",
       "propuesta": "輪流講桌上遊戲"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 13,
+      "original": "講出3個已經進過你呢張小嘴入面嘅巨大嘢",
+      "propuesta": "講出3樣已經塞過入你個小嘴度嘅超大嘢"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 17,
+      "original": "講出3樣比社交平台嘅免費手機抽獎仲假嘅嘢",
+      "propuesta": "講出3樣比 IG 或小紅書免費送手機嘅抽獎仲假嘅嘢"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 29,
+      "original": "講出3件第一次好難一次成功嘅事",
+      "propuesta": "講出3樣好難第一次就塞得入嘅嘢"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 30,
+      "original": "講出3樣吐出嚟比吞下去更好嘅嘢",
+      "propuesta": "講出3樣最好吐出嚟嘅嘢"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 33,
+      "original": "講出3件喺宗教儀式或禮拜場所絕對唔應該做嘅事",
+      "propuesta": "講出3件喺教堂或者廟宇入面除咗祈禱之外可以做嘅事"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 43,
+      "original": "講出3件可可以令你坐牢嘅事",
+      "propuesta": "講出3件可能會令你坐監嘅事"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 56,
+      "original": "講出3句搭嘅士或者網約車同喺床上都講得通嘅講嘢",
+      "propuesta": "講出3句搭的士或者網約車同喺床上都講得通嘅說話"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 67,
+      "original": "講出3個唔覆上一條微信訊息嘅藉口",
+      "propuesta": "講出3個唔覆上一條 WhatsApp 或微信訊息嘅藉口"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 84,
+      "original": "講出3種令昨晚約炮嘅人快啲走你家嘅方法",
+      "propuesta": "講出3種令噚晚識嗰個人快啲離開你屋企嘅方法"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 97,
+      "original": "講出侍應端飲料嚟時可能講嘅3句話",
+      "propuesta": "講出3句溝仔溝女高手成日講嘅搭訕說話"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    0
+    100
   ]
 }
 <!-- AUDIT-END -->
