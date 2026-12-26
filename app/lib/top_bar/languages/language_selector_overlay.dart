@@ -6,6 +6,8 @@ import '../../common/event_theme.dart';
 import '../../common/layout_metrics.dart';
 import '../audio/app_audio_controller.dart';
 import '../../l10n/app_localizations_data.dart';
+import '../../l10n/app_localizations_extra_locales.dart';
+import '../../data/game_data.dart';
 import '../../l10n/locale_routes.dart';
 import '../../l10n/system_locale.dart';
 import 'language_selector_presentation.dart';
@@ -51,7 +53,7 @@ class _LanguageSelectorOverlayState extends State<LanguageSelectorOverlay> {
   }
 
   Future<void> _loadCatalog() async {
-    final seeds = _buildLanguageSeeds();
+    final seeds = _buildLanguageSeeds(await GameData.availableCatalogs());
     final tags = <String>{
       for (final seed in seeds) seed.languageCode,
       for (final seed in seeds)
@@ -61,7 +63,9 @@ class _LanguageSelectorOverlayState extends State<LanguageSelectorOverlay> {
 
     final languages = seeds.map((seed) {
       final languageMeta = displayNames[seed.languageCode];
-      final languageName = languageInitial(_nonEmpty(languageMeta?.language, seed.languageCode.toUpperCase()));
+      final languageName = languageInitial(
+        _catalogLanguageNames[seed.languageCode] ?? _nonEmpty(languageMeta?.language, seed.languageCode.toUpperCase())
+      );
 
       final rawOptions = seed.options.map((option) {
         final displayTag = option.displayTag ?? option.tag;

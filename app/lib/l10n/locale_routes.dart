@@ -199,7 +199,8 @@ const Map<String, String> _localeRouteGroups = <String, String>{
   'ta_MY_SG': 'ta_MY ta_SG',
   'tg': 'ar_TJ',
   'th': 'en_TH hnj_TH kdt_TH kxm_TH lcp_TH lwl_TH mfa_TH mnw_TH nod_TH sou_TH tts_TH',
-  'tharu': 'thl_NP thq_NP thr_NP',
+  'tharu': 'thl_NP thq_NP',
+  'thr': 'thr_NP',
   'tk_AF': 'tk_AF',
   'tk_TM': 'tk_TM',
   'tr':

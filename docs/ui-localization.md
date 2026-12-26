@@ -1,6 +1,6 @@
 # UI localization
 
-The applications share 125 base UI ARB catalogs, including regional and script variants. Android, Android Legacy and Web also use 125 drinking-label supplements for those same locale identifiers. The 229 game-data JSON catalogs per application are separate cultural content blocks for adapting references in game prompts. Neither catalog count is a count of independent languages.
+The applications share 125 base UI ARB catalogs, including regional and script variants. Android, Android Legacy and Web also use 125 drinking-label supplements for those same locale identifiers. The 230 game-data JSON catalogs per application are separate cultural content blocks for adapting references in game prompts. Neither catalog count is a count of independent languages.
 
 ## Catalog architecture
 
@@ -76,7 +76,7 @@ Run relevant Flutter tests in all four applications. Check locale selection, fal
 
 ## Native locale metadata
 
-Preserve native language and regional names in the selector. Native route generation uses app/tool/generate_native_locale_routes.dart, using the shared locale routes. On iOS, app/tool/ios/bootstrap_ios.sh installs the Xcode scheme localization hook. From platforms/ios, run `python3 ../../app/tool/ios/sync_ios_localizations.py --list-locales` to list computed locales without Info.plist; after bootstrap use `python3 ../../app/tool/ios/sync_ios_localizations.py --check`. The sync derives declarations from JSON catalogs and locale_routes.dart, preserves valid existing locales and adds missing ones. Verify the final IPA's plist on macOS. Store translations and native locale advertising are separate from Flutter's effective translations.
+Preserve native language and regional names in the selector. The menu retains the UI language choices and adds representatives for any packaged game-content catalog not reachable through them, using the same candidate resolution as the game loader. Selecting a card language without a dedicated ARB keeps the normal interface fallback. Native route generation uses app/tool/generate_native_locale_routes.dart, using the shared locale routes. On iOS, app/tool/ios/bootstrap_ios.sh installs the Xcode scheme localization hook. From platforms/ios, run `python3 ../../app/tool/ios/sync_ios_localizations.py --list-locales` to list computed locales without Info.plist; after bootstrap use `python3 ../../app/tool/ios/sync_ios_localizations.py --check`. The sync derives declarations from JSON catalogs and locale_routes.dart, preserves valid existing locales and adds missing ones. Verify the final IPA's plist on macOS. Store translations and native locale advertising are separate from Flutter's effective translations.
 
 ## Licenses and credits link
 

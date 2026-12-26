@@ -61,7 +61,7 @@ Add `--release` to update the rolling GitHub Release too. Android can also uploa
 
 ## Localization
 
-The four applications share one collection of 125 UI ARB catalogs and each selects 229 game-content JSON cultural blocks. Cultural blocks adapt regional references in game phrases; neither number is a count of distinct languages. See [UI localization](docs/ui-localization.md) and [game localization](docs/game-localization.md).
+The four applications share one collection of 125 UI ARB catalogs and each selects 230 game-content JSON cultural blocks. Cultural blocks adapt regional references in game phrases; neither number is a count of distinct languages. See [UI localization](docs/ui-localization.md) and [game localization](docs/game-localization.md).
 
 ## License and contributions
 

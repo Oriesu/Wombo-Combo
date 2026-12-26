@@ -32,7 +32,7 @@ class GameData {
   static List<String>? get impostorComunes => _data?['impostorComunes'];
   static List<String>? get impostorSimilares => _data?['impostorSimilares'];
 
-  static Future<void> loadForLocale(Locale locale) async {
+  static Iterable<String> catalogCandidates(Locale locale) {
     final language = locale.languageCode.toLowerCase();
     final script = locale.scriptCode;
     final country = locale.countryCode;
@@ -42,17 +42,33 @@ class GameData {
 
     final routedBlock = localeRouteFor(languageCode: language, scriptCode: script, countryCode: country);
 
-    final candidates = <String?>[
+    return <String?>[
       routedBlock,
       exactWithScript,
       regional,
       if (script != null && script.isNotEmpty) '${language}_$script',
       language,
       gameDataUltimateFallback
-    ].whereType<String>();
+    ].whereType<String>().toSet();
+  }
 
+  static String? catalogForLocale(Locale locale, Set<String> catalogs) {
+    for (final code in catalogCandidates(locale)) {
+      if (catalogs.contains(code)) return code;
+    }
+    return null;
+  }
+
+  static Future<Set<String>> availableCatalogs() async {
+    final manifest = await AssetManifest.loadFromAssetBundle(rootBundle);
+    final prefix = appAssetKey('assets/i18n/game_data_');
+    return manifest.listAssets().where((key) => key.startsWith(prefix) && key.endsWith('.json'))
+      .map((key) => key.substring(prefix.length, key.length - 5)).toSet();
+  }
+
+  static Future<void> loadForLocale(Locale locale) async {
     FlutterError? lastError;
-    for (final code in candidates.toSet()) {
+    for (final code in catalogCandidates(locale)) {
       try {
         final raw = await rootBundle.loadString(appAssetKey('assets/i18n/game_data_$code.json'));
         final decoded = jsonDecode(raw);

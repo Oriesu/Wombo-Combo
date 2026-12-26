@@ -57,14 +57,41 @@ const Map<String, List<String>> _selectorCountriesByTarget = <String, List<Strin
   'zh_Hans_MY_SG': <String>['MY', 'SG']
 };
 
-const Map<String, List<_LocaleSeed>> _scriptSelectorOptions = <String, List<_LocaleSeed>>{
+const Map<String, List<_LocaleSeed>> _explicitSelectorOptions = <String, List<_LocaleSeed>>{
+  'mni': <_LocaleSeed>[
+    _LocaleSeed(tag: 'mni_Beng_IN', displayTag: 'mni_Beng'),
+    _LocaleSeed(tag: 'mni_Mtei_IN', displayTag: 'mni_Mtei')
+  ],
+  'thl': <_LocaleSeed>[_LocaleSeed(tag: 'thl_NP')],
+  'thq': <_LocaleSeed>[_LocaleSeed(tag: 'thq_NP')],
+  'thr': <_LocaleSeed>[_LocaleSeed(tag: 'thr_NP')],
   'sr': <_LocaleSeed>[
     _LocaleSeed(tag: 'sr', displayTag: 'sr_Cyrl'),
     _LocaleSeed(tag: 'sr_Latn', displayTag: 'sr_Latn')
   ]
 };
 
-List<_LanguageSeed> _buildLanguageSeeds() {
+const Map<String, String> _catalogLanguageNames = <String, String>{
+  'thl': 'Dangaura Tharu',
+  'thq': 'Madhya-Purbiya Tharu',
+  'thr': 'Rana Tharu'
+};
+
+String? _selectedCatalog(String tag, Set<String> catalogs) =>
+    GameData.catalogForLocale(SystemLocaleResolver.localeFromTag(tag), catalogs);
+
+Map<String, String> selectableGameCatalogs(Set<String> catalogs) {
+  final result = <String, String>{};
+  for (final seed in _buildLanguageSeeds(catalogs)) {
+    for (final tag in seed.options.isEmpty ? [seed.languageCode] : seed.options.map((option) => option.tag)) {
+      final target = _selectedCatalog(tag, catalogs);
+      if (target != null) result[tag] = target;
+    }
+  }
+  return result;
+}
+
+List<_LanguageSeed> _buildLanguageSeeds(Set<String> catalogs) {
   final managedCodes = <String>{};
   for (final tag in appLocalizationData.keys) {
     final languageCode = SystemLocaleResolver.localeFromTag(tag).languageCode.toLowerCase();
@@ -72,6 +99,12 @@ List<_LanguageSeed> _buildLanguageSeeds() {
       managedCodes.add(languageCode);
     }
   }
+
+  managedCodes.addAll(_explicitSelectorOptions.keys.where((language) =>
+      _explicitSelectorOptions[language]!.any((option) {
+        final target = _selectedCatalog(option.tag, catalogs);
+        return target != null && target != gameDataUltimateFallback;
+      })));
 
   final allTargets = localeRoutes.values.toSet();
   final seeds = <_LanguageSeed>[];
@@ -85,17 +118,67 @@ List<_LanguageSeed> _buildLanguageSeeds() {
         ...allTargets.where((target) => target == languageCode || target.startsWith('${languageCode}_'))
     };
 
-    final explicitScriptOptions = _scriptSelectorOptions[languageCode];
+    final explicitScriptOptions = _explicitSelectorOptions[languageCode];
     final options = explicitScriptOptions ?? (targets.length > 1 ? _buildLocaleOptions(
       languageCode,
       targets,
       routesForLanguage
     ) : const <_LocaleSeed>[]);
 
-    seeds.add(_LanguageSeed(languageCode: languageCode, options: options));
+    final validOptions = options.where((option) =>
+        option.routeTarget == null || _selectedCatalog(option.tag, catalogs) == option.routeTarget).toList(growable: true);
+    seeds.add(_LanguageSeed(languageCode: languageCode, options: validOptions));
   }
 
-  return seeds;
+  final covered = <String>{};
+  final seedByLanguage = <String, List<_LocaleSeed>>{};
+  for (final seed in seeds) {
+    seedByLanguage[seed.languageCode] = [...seed.options];
+    for (final tag in seed.options.isEmpty ? [seed.languageCode] : seed.options.map((option) => option.tag)) {
+      final target = _selectedCatalog(tag, catalogs);
+      if (target != null) covered.add(target);
+    }
+  }
+
+  final realTags = <String>{
+    ...appLocalizationLocaleTags,
+    ...appLocalizationExtraLocaleTags,
+    ...localeRoutes.keys,
+    ...catalogs.where((code) => RegExp(r'^[a-z]{2,3}(?:_[A-Z][a-z]{3})?(?:_(?:[A-Z]{2}|[0-9]{3}))?$').hasMatch(code))
+  };
+  final declaredTags = <String>{...appLocalizationLocaleTags, ...appLocalizationExtraLocaleTags};
+  final candidates = <String, List<String>>{};
+  for (final tag in realTags) {
+    final target = _selectedCatalog(tag, catalogs);
+    if (target != null) candidates.putIfAbsent(target, () => <String>[]).add(tag);
+  }
+
+  for (final target in (catalogs.difference(covered).toList()..sort())) {
+    final choices = candidates[target] ?? const <String>[];
+    if (choices.isEmpty) continue;
+    final owner = target == 'makhuwa' ? 'vmw' : target.split('_').first;
+    int rank(String tag) {
+      final locale = SystemLocaleResolver.localeFromTag(tag);
+      return (locale.languageCode == owner ? 0 : 100)
+          + (declaredTags.contains(tag) ? 0 : 10)
+          + (locale.countryCode != null ? 0 : 1);
+    }
+    final sorted = [...choices]..sort((a, b) {
+      final comparison = rank(a).compareTo(rank(b));
+      return comparison != 0 ? comparison : a.compareTo(b);
+    });
+    final tag = sorted.first;
+    final language = SystemLocaleResolver.localeFromTag(tag).languageCode;
+    final options = seedByLanguage[language];
+    if (options == null) {
+      seedByLanguage[language] = tag == language ? <_LocaleSeed>[] : <_LocaleSeed>[_LocaleSeed(tag: tag)];
+    } else {
+      if (options.isEmpty && tag != language) options.add(_LocaleSeed(tag: language));
+      if (tag != language || options.isNotEmpty) options.add(_LocaleSeed(tag: tag));
+    }
+  }
+  return seedByLanguage.entries.map((entry) =>
+      _LanguageSeed(languageCode: entry.key, options: entry.value)).toList(growable: false);
 }
 
 List<_LocaleSeed> _buildLocaleOptions(String languageCode, Set<String> targets, List<MapEntry<String, String>> routesForLanguage) {
