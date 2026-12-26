@@ -354,6 +354,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           128
         ]
+      ],
+      "beber": [
+        [
+          0,
+          87
+        ]
       ]
     }
   },
@@ -4634,11 +4640,46 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 126,
       "original": "Mỗi người đang mặc thứ gì màu đỏ ghi một điểm cho đội mình. Đội ít điểm hơn thua.",
       "propuesta": "Mỗi người mặc hoặc đeo thứ gì màu đỏ ghi 1 điểm cho đội mình. Đội có ít điểm hơn thua vòng này."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "beber",
+      "indice": 8,
+      "original": "Người thấp nhất uống. Đồ tốt thường nằm trong gói nhỏ.",
+      "propuesta": "Người thấp nhất uống. Nhỏ mà có võ."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "beber",
+      "indice": 15,
+      "original": "Người muốn làm tình nhất uống.",
+      "propuesta": "Người thèm làm tình nhất uống."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "beber",
+      "indice": 28,
+      "original": "Người gần đây nhất từng hôn kiểu ba người uống.",
+      "propuesta": "Người gần đây nhất tham gia một nụ hôn ba người uống."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "beber",
+      "indice": 33,
+      "original": "người từng qua đêm với nhiều người nhất uống.",
+      "propuesta": "Người tán tỉnh thành công nhiều nhất uống."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "beber",
+      "indice": 78,
+      "original": "Ai đang yêu thì uống.",
+      "propuesta": "Ai đang có người yêu thì uống."
     }
   ],
   "siguiente": [
     "non_ios",
-    "beber",
+    "yoNuncaFrases",
     0
   ]
 }
