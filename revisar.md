@@ -268,6 +268,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           145
         ]
+      ],
+      "verdades": [
+        [
+          0,
+          59
+        ]
       ]
     },
     "non_ios": {}
@@ -1028,12 +1034,75 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 143,
       "original": "Pornosiz dunyodami yoki yiliga bir marta «Purga» bo‘ladigan dunyodami?",
       "propuesta": "Pornosiz dunyoda yashashmi yoki yiliga bir marta «The Purge» bo‘ladigan dunyoda yashashmi?"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "verdades",
+      "indice": 4,
+      "original": "Odatda kimni stalk qilasan?",
+      "propuesta": "Odatda kimning ijtimoiy tarmoqlarini yashirincha kuzatasan?"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "verdades",
+      "indice": 9,
+      "original": "Hech erotik tush ko‘rganmisan? Gapirib ber",
+      "propuesta": "Hech shahvoniy tush ko‘rganmisan? Gapirib ber"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "verdades",
+      "indice": 11,
+      "original": "Bir kechada bir nechta odam bilan o‘pishib yoki yaqinlashib ketganmisan?",
+      "propuesta": "Bir kechada bir nechta odam bilan til qo‘shib o‘pishganmisan?"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "verdades",
+      "indice": 18,
+      "original": "Nechta odam bilan o‘pishib yoki yaqinlashib yurgansan?",
+      "propuesta": "Nechta odam bilan til qo‘shib o‘pishgansan?"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "verdades",
+      "indice": 20,
+      "original": "Qaysi san’atkor bilan bir telba tun o‘tkazard­ing?",
+      "propuesta": "Qaysi san’atkor bilan bir telba tun o‘tkazarding?"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "verdades",
+      "indice": 31,
+      "original": "Sevimli alkogolli ichimliging qaysi?",
+      "propuesta": "Qaysi alkogolli kokteylni yaxshi ko‘rasan?"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "verdades",
+      "indice": 47,
+      "original": "Oxirgi marta qachon onanizm qilgansiz?",
+      "propuesta": "Oxirgi marta qachon masturbatsiya qilgansan?"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "verdades",
+      "indice": 52,
+      "original": "Ex’ingning ijtimoiy tarmoqlarini oxirgi marta qachon ko‘rgansan?",
+      "propuesta": "Sobiq sevgilingning ijtimoiy tarmoqlariga oxirgi marta qachon qaragansan?"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "verdades",
+      "indice": 53,
+      "original": "Biz bilmaydigan bir narsani ayt",
+      "propuesta": "O‘zing haqingda biz bilmaydigan bir narsani ayt"
     }
   ],
   "siguiente": [
     "ios",
     "verdades",
-    0
+    60
   ]
 }
 <!-- AUDIT-END -->
