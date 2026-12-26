@@ -1,0 +1,589 @@
+{
+  "@@locale": "lu",
+  "achievementDescription_christmas_list_switch": "Samuna mushani umo pakachi pa liste ya bana balumbuluke ne bana babi ba Papa Noël mu Noele.",
+  "achievementDescription_countdown_100": "Peta milimo ya kutanga kunyuma 100.",
+  "achievementDescription_countdown_300": "Peta milimo ya kutanga kunyuma 300.",
+  "achievementDescription_countdown_all": "Peta milimo yonso ya kutanga kunyuma.",
+  "achievementDescription_daredevil_100": "Peta milimo ya kwikaka 100.",
+  "achievementDescription_daredevil_all": "Peta milimo yonso ya kwikaka.",
+  "achievementDescription_easter_eggs": "Peta maki onso musambobidi afyamibwe mu Pâques.",
+  "achievementDescription_filthy_rich": "Ikala na bipimo 1 000 mu kitatyi kimo.",
+  "achievementDescription_generic_321_played": "Shana 3, 2, 1...!",
+  "achievementDescription_generic_all_played": "Tala mishwelo yonso ya kushana.",
+  "achievementDescription_generic_impostor_played": "Shana Mufwatakanyi musunsa umo.",
+  "achievementDescription_generic_most_likely_played": "Shana I ani ubwanya bingi?",
+  "achievementDescription_generic_never_played": "Shana Nkyalongelepo nansha dimo.",
+  "achievementDescription_generic_teams_played": "Shana milimo ya bibumbo.",
+  "achievementDescription_generic_terrible_played": "Shana matongelwe mabi.",
+  "achievementDescription_generic_truth_dare_played": "Shana Bine to Kwikaka.",
+  "achievementDescription_generic_versus_played": "Shana Versus musunsa umo.",
+  "achievementDescription_halloween_jokers": "Fungula ba joker bonso baná ba Halloween ba mu bipete bibidi bya makadi.",
+  "achievementDescription_horse_race_four_suits": "Konsha na mitundu yonso iná ya makadi.",
+  "achievementDescription_horse_race_played": "Tendeka makayo a lubilo lwa bampunda.",
+  "achievementDescription_impostor_100": "Peta binenwa 100 bya kushilangana bya bashani ba sivile mu Mufwatakanyi.",
+  "achievementDescription_impostor_all": "Peta binenwa byonso bya bashani ba sivile mu Mufwatakanyi.",
+  "achievementDescription_impostor_role_master": "Konsha mu Mufwatakanyi bu sivile, mufwatakanyi ne muntu ufisama nobe mushani enka.",
+  "achievementDescription_minigame_explorer": "Shana mikando yonso mityetye ya mu galerie.",
+  "achievementDescription_most_likely_legend": "Peta bipangujo byonso bya I ani ubwanya bingi?",
+  "achievementDescription_never_100": "Peta binenwa 100 bya Nkyalongelepo nansha dimo.",
+  "achievementDescription_never_300": "Peta binenwa 300 bya Nkyalongelepo nansha dimo.",
+  "achievementDescription_never_500": "Peta binenwa 500 bya Nkyalongelepo nansha dimo.",
+  "achievementDescription_never_all": "Peta binenwa byonso bya Nkyalongelepo nansha dimo.",
+  "achievementDescription_roulette_master_of_gambling": "Konsha pari ya zéro mu roulette.",
+  "achievementDescription_roulette_place_your_bets": "Shana roulette musunsa umo.",
+  "achievementDescription_team_challenge_champion": "Peta milimo yonso ya kwikaka ya bibumbo.",
+  "achievementDescription_terrible_decisions_expert": "Peta matongelwe onso mabi.",
+  "achievementDescription_truth_seeker": "Peta bipangujo byonso bya bine.",
+  "achievementDescription_wombo_combo_champion": "Manija mukando umo wa Wombo Combo.",
+  "achievementDescription_wombo_combo_geek": "Peta bipangujo byonso bya geek.",
+  "achievementEasterEgg": "Diki dya Pâques difyamibwe",
+  "achievementsCount": "{completed} mu {total} bifungulwe",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "achievementsLoadError": "Mwentendelo kewafungukilepo.",
+  "achievementsLocked": "Kifungwe",
+  "achievementsPlayUnavailable": "Google Play Games kayidipo pano. Ubwanya kutala bipetwa byobe pano.",
+  "achievementsRefreshProgress": "Futulula mwentendelo",
+  "achievementsTitle": "Bipetwa",
+  "achievementsUnlocked": "Kifunguke",
+  "achievementTitle_christmas_list_switch": "Noele: Mwana mubi to mulumbuluke?",
+  "achievementTitle_countdown_100": "3, 2, 1...!: Mutendeki",
+  "achievementTitle_countdown_300": "3, 2, 1...!: Muyuki",
+  "achievementTitle_countdown_all": "3, 2, 1...!: Muntu wa lumu",
+  "achievementTitle_daredevil_100": "Bine to Kwikaka: Pampikwa moyo wa kutyina",
+  "achievementTitle_daredevil_all": "Bine to Kwikaka: Pampikwa moyo wa kutyina II",
+  "achievementTitle_easter_eggs": "Pâques: Mulondi wa maki",
+  "achievementTitle_filthy_rich": "Mupeta mpata",
+  "achievementTitle_generic_321_played": "3, 2, 1...!: Kutanga kunyuma kwatendeka",
+  "achievementTitle_generic_all_played": "Mutadi wa mikando ya fɛti",
+  "achievementTitle_generic_impostor_played": "Mufwatakanyi: Mu kutatankanya",
+  "achievementTitle_generic_most_likely_played": "I ani ubwanya bingi?: Kutonga kwa kumpala",
+  "achievementTitle_generic_never_played": "Nkyalongelepo nansha dimo: Tour wa kumpala",
+  "achievementTitle_generic_teams_played": "Milimo ya bibumbo: Mushani wa kibumbo",
+  "achievementTitle_generic_terrible_played": "Matongelwe mabi: Kutonga kwa bukomo",
+  "achievementTitle_generic_truth_dare_played": "Bine to Kwikaka: Kitatyi kyobe",
+  "achievementTitle_generic_versus_played": "Versus: Kukaya kwa kumpala",
+  "achievementTitle_halloween_jokers": "Ba joker baná ba mfulo ya ntanda",
+  "achievementTitle_horse_race_four_suits": "Lubilo lwa bampunda: Mitundu iná",
+  "achievementTitle_horse_race_played": "Lubilo lwa bampunda: Mutunda wa ntendekelo",
+  "achievementTitle_impostor_100": "Mufwatakanyi: Mufundi wa kufwatakanya",
+  "achievementTitle_impostor_all": "Mufwatakanyi: Muntu wa lumu",
+  "achievementTitle_impostor_role_master": "Mufundi wa mikalo yonso",
+  "achievementTitle_minigame_explorer": "Mutadi wa mikando mityetye",
+  "achievementTitle_most_likely_legend": "Muntu wa lumu wa I ani ubwanya bingi?",
+  "achievementTitle_never_100": "Nkyalongelepo nansha dimo: Mutendeki",
+  "achievementTitle_never_300": "Nkyalongelepo nansha dimo: Mushani wa misunsa mingi",
+  "achievementTitle_never_500": "Nkyalongelepo nansha dimo: Muyuki",
+  "achievementTitle_never_all": "Nkyalongelepo nansha dimo: Muntu wa lumu",
+  "achievementTitle_roulette_master_of_gambling": "Roulette: Mufundi wa pari",
+  "achievementTitle_roulette_place_your_bets": "Roulette: Tutai ma pari",
+  "achievementTitle_team_challenge_champion": "Mukonshi wa milimo ya bibumbo",
+  "achievementTitle_terrible_decisions_expert": "Muyuki wa matongelwe mabi",
+  "achievementTitle_truth_seeker": "Bine to Kwikaka: Mulondi wa bine",
+  "achievementTitle_wombo_combo_champion": "Mukonshi wa Wombo Combo",
+  "achievementTitle_wombo_combo_geek": "Geek wa Wombo Combo",
+  "add": "Bakila",
+  "addNamesHint": "Bakila majina",
+  "addNamesUnlockModes": "Bakila bashani mwanda wa kufungula mishwelo ya kushana, milimo ya kwikaka ne bipangujo bikwabo",
+  "adultWarning": "Ino application idi na myanda ya bakulumpe ne myanda ya malwa. I enka mwanda wa bakulumpe",
+  "appearanceApply": "Longesha",
+  "appearanceBlue": "Bleu",
+  "appearanceButton": "Bouton {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "appearanceDarkMode": "Interface ya mfita",
+  "appearanceEventInterface": "Interface ya fɛti",
+  "appearanceGreen": "Vert",
+  "appearanceInvalidColor": "Langi itoka ne ifita kayitabijibwepo.",
+  "appearanceLightColor": "Langi ya interface ya kitokeji",
+  "appearanceNormalOnly": "Yingila pa interface ya bulongolodi; fɛti ilama balangi yayo.",
+  "appearanceRed": "Langi ikundama",
+  "appearanceTitle": "Kumweka",
+  "appStartupFailed": "Wombo Combo ketendekelepo.\n{error}",
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "back": "Bwela kunyuma",
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "betOnWinningHorse": "Tuta pari pa mpunda yolanga ikakonsha",
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "blueTeam": "Kibumbo kya bleu",
+  "bugReportAdditionalInfoHint": "Le bika byakomene? Le bika byobadile witelela?",
+  "bugReportAdditionalInfoLabel": "Myanda ya kubakila",
+  "bugReportCategoryFunctionality": "Kwingila",
+  "bugReportCategoryOther": "Mikwabo",
+  "bugReportCategoryTranslation": "Kwalula ludimi",
+  "bugReportDiagnosticsNote": "Myanda ya technique ya écran ino ibakilwa yene. Majina a bashani ke abadilwepo.",
+  "bugReportSend": "Tuma mukanda wa myanda",
+  "bugReportSendFailed": "Mukanda wa myanda kawatumibwepo",
+  "bugReportSendFailedCopied": "Katumibwepo. Mukanda ukopibwe mu presse-papiers.",
+  "bugReportSending": "Udi kutumwa…",
+  "bugReportSent": "Mukanda wa myanda watumwa biyampe",
+  "bugReportTitle": "Tela kibubo",
+  "bugReportTypeLabel": "Mushwelo wa kibubo",
+  "cellChallengeTitle": "Mulimo wa kwikaka",
+  "cellGeekQuestionTitle": "Kipangujo kya geek",
+  "cellLabel": "Kisuku:",
+  "cellNumber": "Kisuku {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "Byalulwe bilamwa byene",
+  "choose": "Tonga:",
+  "christmasGoodTeam": "Bana balumbuluke",
+  "christmasNaughtyTeam": "Bana babi",
+  "congratulations": "Tusekelele!",
+  "continueButton": "Tungunuka",
+  "currentPlayers": "Bashani ba pano ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dareUpper": "MULIMO WA KWIKAKA",
+  "deck": "Kipete kya makadi",
+  "deckCards": "{count, plural, =0{0 dikadi} =1{Dikadi 1} other{Makadi {count}}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "discards": "Makadi elwe",
+  "drawCard": "Tapa dikadi",
+  "duplicateName": "Dijina dino didipo kala",
+  "empty": "Kimumina",
+  "enterName": "Fwaninwa kwela dijina",
+  "everyoneWins": "Bonso bakonsha!",
+  "firstPlayer": "Mushani wa kumpala",
+  "fortuneWheel": "Roue ya diakalenga",
+  "game321Drink": "3, 2, 1...!",
+  "gameBoardNotConfigured": "Kibubo: Plateau kayilongolwepo",
+  "gameDrinkRoulette": "Roulette",
+  "gameHorseRace": "Lubilo lwa bampunda",
+  "gameImpostor": "Mufwatakanyi",
+  "gameMostLikely": "I ani ubwanya bingi?",
+  "gameTerribleDecisions": "Matongelwe mabi",
+  "gameTruthDare": "Bine to Kwikaka",
+  "gameWomboCombo": "Wombo Combo",
+  "gameYoNunca": "Nkyalongelepo nansha dimo",
+  "homeWidgetFirstLaunch": "Fungula application musunsa umo mwanda wa kwingidija widget",
+  "horseRaceProgressA11y": "{suit}: etape {position} pa {total}",
+  "@horseRaceProgressA11y": {
+    "placeholders": {
+      "suit": {
+        "type": "String"
+      },
+      "position": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextAllImpostorsFound": "Bafwatakanyi bonso bapetwa!",
+  "impostorTextAtLeastThree": "Fwaninwa kwikala na bashani 3 nansha kutabuka.",
+  "impostorTextBeginDiscussion": "Tendeka kwisamba",
+  "impostorTextChooseElimination": "Tonga muntu ukafumamo. Kaubwanyapo kuetongela vote.",
+  "impostorTextConfirmVote": "Tabija vote",
+  "impostorTextDescribeWords": "Londololai binenwa pampikwa kubinena patoka. Petai muntu ufwatakanya bakwabo.",
+  "impostorTextEliminatedPlayer": "Mushani ufumamo",
+  "impostorTextEveryonesRoles": "Mikalo ya bashani bonso",
+  "impostorTextFinishRevealRoles": "Manija ne umwekeje mikalo",
+  "impostorTextFirstToSpeak": "Nena wa kumpala",
+  "impostorTextGameOver": "Mukando wamana",
+  "impostorTextHideCard": "Fyama dikadi",
+  "impostorTextImpostor": "Mufwatakanyi",
+  "impostorTextImpostorCard": "Udi mufwatakanyi. Kusa muntu ayuke ke!",
+  "@impostorTextImpostorCard": {
+    "description": "Social deduction / bluffing game: the impostor must avoid being recognized by other players. 'Blend in' means act inconspicuously, not physically mix substances."
+  },
+  "impostorTextImpostorCounter": "Bafwatakanyi (pampikwa kinenwa)",
+  "impostorTextImpostorsWin": "Motángo wa bafwatakanyi ukokene to utabuka wa bashani bakwabo bashala.",
+  "impostorTextKeyWords": "Binenwa bikatampe",
+  "impostorTextKeyWordsInfo": "Kinenwa kimo kikatampe pa sivile babidi ba mpalo (kufika bisatu). Binenwa bipanwa: mushani ense upeta enka dikadi dimo.",
+  "impostorTextManualVotingInfo": "Tongai mushwelo wa vote banwe bene. Application kayakubala ma vote ao ke.",
+  "impostorTextMultipleRounds": "Misunsa mingi ya vote",
+  "impostorTextMultipleRoundsInfo": "Zongelai kufika bafwatakanyi bonso bapetwa to motángo wabo ukokana na bashani bakwabo bashala.",
+  "impostorTextNewGame": "Mukando mupya",
+  "impostorTextNextPlayer": "Mushani ukonkela",
+  "impostorTextNextRound": "Tour ukonkela",
+  "impostorTextPassTo": "Pa",
+  "impostorTextPassVoter": "Pa téléphone ku muntu ukatonga vote. Muntu mukwabo kamone mutongelo ke.",
+  "impostorTextPlayerCount": "Bashani {count}",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRegular": "Wa mpalo",
+  "impostorTextRevealCard": "Mwekeja dikadi",
+  "impostorTextRoleLimits": "Bafwatakanyi: ke bafikapo ku kipindi. Bafwatakanyi ne bafisami pamo: kabatabuka kipindi kya bashani ke.",
+  "impostorTextRoleValue": "Mukalo: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextRoundNumber": "Tour {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextSecretCard": "Dikadi dyobe dya bufyame",
+  "impostorTextSecretVoting": "Vote ya bufyame",
+  "impostorTextSecretVotingInfo": "Mushani ense utongela vote mu bufyame.",
+  "impostorTextSeeFinalResult": "Tala kipetwa kya mfulo",
+  "impostorTextSetUpGame": "Longolola mukando",
+  "impostorTextShowCandidates": "Mwekeja batongelwa",
+  "impostorTextStartError": "Mukando kawatendekelepo. Tala paramètres.",
+  "impostorTextStartGame": "Tendeka mukando",
+  "impostorTextStartSecretVoting": "Tendeka vote ya bufyame",
+  "impostorTextTimeToGiveClues": "Kitatyi kya kupa bilembwa!",
+  "impostorTextUndercover": "Mufisami",
+  "impostorTextUndercoverCounter": "Mufisami (kinenwa kikokene)",
+  "impostorTextUndercoverInfo": "Mufisami umona kinenwa kikwabo ne kayukile mukalo wandi ke.",
+  "impostorTextVoteAgain": "Tonga vote dikwabo",
+  "impostorTextVotesCount": "Ma vote {count}",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingComplete": "Vote yamana.",
+  "impostorTextVotingResults": "Bipetwa bya vote",
+  "impostorTextVotingTie": "Kukokana: muntu kafumibwepo.",
+  "lastPlayer": "Mushani wa mfulo",
+  "managePlayers": "Longolola bashani",
+  "managePlayersButton": "Longolola bashani",
+  "manageTeam": "Longolola kibumbo",
+  "mostLikelyUpper": "I ANI UBWANYA BINGI?",
+  "myBets": "Ma pari ami:",
+  "nameTooLong": "Dijina kaditabile bilembo 15 ke",
+  "next": "Konkela",
+  "nextChallenge": "Mulimo ukonkela",
+  "nextPlayer": "Mushani ukonkela",
+  "noBetsYet": "Kepa pari nansha umo",
+  "noChanges": "KEPA BYALULWE",
+  "placeYourBets": "Tutai ma pari!",
+  "playAgain": "Shana dikwabo",
+  "playerNameHint": "Dijina dya mushani",
+  "playersLabel": "Bashani:",
+  "playersReady": "{count, plural, =1{Mushani 1 ulongolwe} other{Bashani {count} balongolwe}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playerWon": "{player} wakonsha mu mukando",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "preferenceTitle": "Le bi bika byosaka kutabuka?",
+  "previous": "Kunyuma",
+  "privacyOptionsTooltip": "Mitongelo ya bufyame",
+  "raceAboutToStart": "Lubilo lwatendeka ponka pano!",
+  "redTeam": "Kibumbo kikundama",
+  "rewardShop_balance": "Motángo wa makuta",
+  "rewardShop_billiards": "Boule ya billard",
+  "rewardShop_bowling": "Quille ya bowling",
+  "rewardShop_bunny": "Kampulu ka Pâques",
+  "rewardShop_buy": "Somba",
+  "rewardShop_can": "Canette ya soda",
+  "rewardShop_controller": "Manette ya mukando",
+  "rewardShop_dart": "Fléchette",
+  "rewardShop_disco": "Boule ya disko",
+  "rewardShop_fortuneWheel": "Roue ya diakalenga",
+  "rewardShop_gift": "Papa Noël",
+  "rewardShop_glass": "Gilasi ya pamba",
+  "rewardShop_heel": "Nsapato wa talon mule",
+  "rewardShop_horse": "Mpunda",
+  "rewardShop_ice": "Kipindi kya glace",
+  "rewardShop_images": "Bilembwa bya bashani",
+  "rewardShop_impostor": "Mufwatakanyi",
+  "rewardShop_joker": "Joker",
+  "rewardShop_linkedPlayers": "Twala bashani pamo",
+  "rewardShop_manualIcons": "Tonga bilembwa bya bashani",
+  "rewardShop_nextRefresh": "Yafutululwa mu {time}",
+  "rewardShop_phone": "Téléphone",
+  "rewardShop_pumpkin": "Kipangala",
+  "rewardShop_soda": "Molangi wa soda",
+  "rewardShop_title": "Magasin ya mpalo",
+  "rouletteBlack": "Ifita",
+  "rouletteBlackUpper": "IFITA",
+  "rouletteColorResult": "Langi: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "rouletteColumnOne": "Colonne 1",
+  "rouletteColumnThree": "Colonne 3",
+  "rouletteColumnTwo": "Colonne 2",
+  "rouletteEven": "Pair",
+  "rouletteEvenUpper": "PAIR",
+  "rouletteFirstDozen": "Douzaine ya kumpala",
+  "rouletteGreen": "Vert",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteOdd": "Impair",
+  "rouletteOddUpper": "IMPAIR",
+  "roulettePayoutTwoToOne": "2 pa 1",
+  "rouletteRed": "Ikundama",
+  "rouletteRedUpper": "IKUNDAMA",
+  "rouletteResult": "Kipetwa kya roulette",
+  "rouletteSecondDozen": "Douzaine ya kabidi",
+  "rouletteThirdDozen": "Douzaine ya kasatu",
+  "secondsRemaining": "segonde ishala",
+  "skipTimer": "Pita chronomètre",
+  "spinRoulette": "Jokolola roulette",
+  "startRace": "Tendeka lubilo",
+  "startTimer": "Tendeka chronomètre",
+  "suitBastos": "Biti",
+  "suitCopas": "Bikopo",
+  "suitEspadas": "Mipanga",
+  "suitOros": "Pièces bya makuta",
+  "supportLicenses": "Pa myanda ya Wombo Combo",
+  "supportOnlineProjects": "Ubwanya kungambuluisha mu kulama ba projets bami ku Entelenete!",
+  "supportOpenLinkFailed": "Lien kayifungukilepo.",
+  "supportOtherProjects": "Ba projets mikwabo",
+  "supportProjectTooltip": "Ambuluisha projet",
+  "tapAnywhereToContinue": "Kwata kifuko kyonso mwanda wa kutungunuka",
+  "tapDiceToRoll": "Kwata dé\nmwanda wa kuela",
+  "tapToSkip": "Kwata mwanda wa kupita",
+  "teams": "Bibumbo",
+  "thanksForPlaying": "Twafwapo pa kushana Wombo Combo!",
+  "timeUp": "Kitatyi kyamana!",
+  "truthTitle": "Bine",
+  "truthUpper": "BINE",
+  "turnOf": "Tour wa:",
+  "versusTextArmWrestle": "Bras de fer",
+  "versusTextArmWrestleInfo": "Tulai nkokola yenu pa mesa mukomo, kwatai maboko ne mekai kukitisha kuboko kwa mushani mukwabo. Lekai bukidi shi pamupanga bulanda.",
+  "versusTextBetPrompt": "Ulanga i ani ukakonsha? Tutai ma pari!",
+  "versusTextBlackjack": "Blackjack",
+  "versusTextBlackjackHit": "Tapa dikadi",
+  "versusTextBlackjackInfo": "Mushani ense upeta makadi abidi. Tapa makwabo to leka. Uno udi na motángo mutampe kutabuka pampikwa kutabuka 21 ukonsha.",
+  "minigamesTitle": "Mikando mityetye",
+  "versusTextConnectFour": "Biná mu mukonda",
+  "versusTextConnectFourInfo": "Ela pion mu colonne umo. Tula biná mu mukonda wa ku lubadi, wa muulu ne nshi to wa biais mwanda wa kukonsha.",
+  "versusTextSlidingTicTacToe": "Morpion wa kukokola",
+  "versusTextSlidingTicTacToeInfo": "Tulai pions isatu muntu ense, ne longai misunsa ya kusamuna itano muntu ense. Samuna pion obe umo mu kisuku kya pamba. Isatu mu mukonda ikonsha. Shi ke, kukokana panyuma pa misunsa mwanda muntu ense.",
+  "versusTextSelectPiece": "Tonga pion umo",
+  "versusTextSelectDestination": "Tonga kisuku kya pamba",
+  "versusTextBrisca": "Brisca",
+  "versusTextBriscaInfo": "Makadi asatu muntu ense, plis isatu. Atout utampe ukonsha, shi ke dikadi dikatampe dya langi ya kumpala. Mukonshi utendeka bonso panuma.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Muntu upeta plis mingi ukonsha.",
+  "versusTextBriscaTrump": "Atout",
+  "versusTextBriscaShowHand": "Mwekeja makadi ami",
+  "versusTextBriscaNextTrick": "Pli ukonkela",
+  "versusTextSecretSum": "Motángo wa bufyame",
+  "versusTextSecretSumInfo": "Mushani ense utonga motángo kufuma 1 kufika 3 mu bufyame ne umeka kuyuka motángo wa ibidi pamo kufuma 2 kufika 6. Uno udi pabwipi kutabuka ukonsha. Shi bakokene, kukokana.",
+  "versusTextSecretNumber": "Motángo wa bufyame",
+  "versusTextTotalGuess": "Meka kuyuka motángo mobimba",
+  "versusTextConfirmChoice": "Tabija",
+  "versusTextBlackjackStand": "Leka",
+  "versusTextBoardMatch": "---- ne ---- bakaya pamo mu ****",
+  "versusTextCard": "Dikadi",
+  "versusTextCardMatch": "Makadi akokene",
+  "versusTextCardMatchCorrect": "Bine! +1",
+  "versusTextCardMatchFalse": "Kibubo! -1",
+  "versusTextCardMatchInfo": "Talai makadi abidi pa segonde 20. Kitatyi makadi akokene pa valeur, kwata bouton obe kumpala kwa mushani mukwabo. Kutapa kwa bine kwa kumpala kupā bipimo 1; shi valeurs kayikokene ke, ubungisha bipimo 1. Uno udi na bipimo bingi ukonsha.",
+  "versusTextCardMatchRound": "Kibidi",
+  "versusTextCardMatchTap": "AKOKENE!",
+  "versusTextCardRank": "valeur",
+  "versusTextCell": "Kisuku",
+  "versusTextClockPass": "Pa téléphone ku",
+  "versusTextClockRunning": "Kitatyi kifisami. Leka chronomètre pabwipi na segonde itano.",
+  "versusTextClockStart": "Tendeka chronomètre",
+  "versusTextClockStop": "LEKA!",
+  "versusTextClockTarget": "Kilubo: 5.000 s",
+  "versusTextClover": "trèfle",
+  "versusTextCoin": "Pièce dya makuta",
+  "versusTextCrown": "mukoti wa mfumu",
+  "versusTextDanceDuel": "Kukaya kwa kwina",
+  "versusTextDanceDuelInfo": "Banwe babidi bwinai pa segonde 20 pa lwimbo to rythme itongelwe na kibumbo. Bakwabo batonga mukonshi.",
+  "versusTextDiamond": "diamant",
+  "versusTextDiceDuel": "Kukaya kwa dé",
+  "versusTextDiceDuelInfo": "Mushani ense wela dé umo. Motángo mutampe ukonsha; motángo ukokene i kukokana.",
+  "versusTextDiceRoll": "Ela dé",
+  "versusTextDraw": "Kukokana!",
+  "versusTextEmptyCell": "kimumina",
+  "versusTextFaceDown": "na mpala ku nshi",
+  "versusTextFashionShow": "Kukaya kwa défilé",
+  "versusTextFashionShowInfo": "Mu tour, endai muswelo wa sumbula wenu wa kufwanyikisha kutabuka. Muntu ense udi na segonde 20. Kibumbo kitonga muswelo muyampe kutabuka.",
+  "versusTextFlexibilityDuel": "Kukaya kwa kunana mubidi",
+  "versusTextFlexibilityDuelInfo": "Ikalai bana na mankindi alulame, ne mekai kukwata minwe ya mikolo yenu. Uno ufika kule kutabuka pampikwa kukunga mankindi ukonsha. Kukananai na bukomo ke.",
+  "versusTextFloorRaceDuel": "Lubilo ku nshi",
+  "versusTextFloorRaceDuelInfo": "Lalai pa nshi yafunguka ne ya buleme, mikolo pamo ne maboko lubadi lwa mubidi. Longai lubilo kufika pa mfulo ili pabwipi yotongelwe pampikwa kutomboka. Lekai shi kamufwidilepo.",
+  "versusTextHeart": "mutshima",
+  "versusTextHigher": "Muulu kutabuka",
+  "versusTextHigherContinue": "Dikadi dikonkela",
+  "versusTextHigherCorrect": "Bine!",
+  "versusTextHigherLower": "Muulu to nshi",
+  "versusTextHigherLowerInfo": "Panai téléphone mu tour. Mushani ense umeka kuyuka shi dikadi dikonkela didi muulu to nshi, misunsa itano. As i muulu kutabuka; uno upeta biandamuna bingi bya bine ukonsha.",
+  "versusTextHigherPass": "Pa téléphone ku",
+  "versusTextHigherProgress": "Kumeka kuyuka",
+  "versusTextHigherReady": "Mwekeja dikadi dyami",
+  "versusTextHigherWrong": "Ke bine monso!",
+  "versusTextHighFive": "Kukaya kwa réflexe",
+  "versusTextHighFiveInfo": "Nulai maboko. Mushani ense udi na kumeka misunsa isatu mwanda wa kukwata kuboko kwa mukwabo kumpala kwa kukufumya. Alulai mikalo panyuma pa kumeka konso.",
+  "versusTextJokeDuel": "Kukaya kwa myanda ya kusekisha",
+  "versusTextJokeDuelInfo": "Nenai myanda ya buzoba ya kusekisha mu tour pampikwa kuseka. Uno useka wa kumpala ukanekenibwa. Shi muntu nansha umo kasekelepo, kibumbo kitonga muntu usekisha kutabuka.",
+  "versusTextLightFalseStart": "Ntendekelo ya bubela",
+  "versusTextLightFinished": "Wamana",
+  "versusTextLightNoReaction": "Pampikwa réponse",
+  "versusTextLightNow": "ENDÁ!",
+  "versusTextLightPress": "KWATA!",
+  "versusTextLightWait": "TENGELA",
+  "versusTextLower": "Nshi kutabuka",
+  "versusTextMatched": "akokene",
+  "versusTextMemory": "Kuvuluka",
+  "versusTextMemoryInfo": "Peta bibidi bikokene. Shi wapeta bibidi, upeta tour mukwabo.",
+  "versusTextObjectFlirtDuel": "Kukaya kwa kutumbija bintu",
+  "versusTextObjectFlirtDuelInfo": "Mushani ense utumbija kintu kyampikwa būmi, bu lampe to coussin, mu mushwelo wa kusɛkisha ne wa mupya. Kibumbo kitonga mushani usekisha kutabuka.",
+  "versusTextOddsEvens": "Impair to pair",
+  "versusTextOddsEvensInfo": "Tongai impair to pair, ne mwekejai minwe 0 kufika 5 muntu ense mu kitatyi kimo. Bálai monso pamo mwanda wa kuyuka mukonshi.",
+  "versusTextParanormalStoryDuel": "Myanda ya bintu bya kutetwa",
+  "versusTextParanormalStoryDuelInfo": "Mushani ense ulondolola mwanda wandi wa bitatula to wa myanda ishikete mu bufyame. Kibumbo kitonga mwanda ukatentabija kutabuka.",
+  "versusTextPerfectTimer": "Chronomètre mulongoloke",
+  "versusTextPerfectTimerInfo": "Mushani ense ufwaninwe kuleka chronomètre ifisami mu bufyame pabwipi na segonde 5.000. Panai téléphone mu tour. Udi pabwipi kutabuka ukonsha.",
+  "versusTextPoker": "Poker ya makadi 5",
+  "versusTextPokerDraw": "Tabija makadi a mu kuboko",
+  "versusTextPokerIntro": "Mushani ense upeta makadi atano ne ubwanya kusamuna makadi asatu. Kuboko muyampe kutabuka kukonsha. Panai téléphone mu tour.",
+  "versusTextPokerPass": "Pa téléphone ku mushani wa dijina ditelwe. Enka aye wafwaninwe kumona makadi andi.",
+  "versusTextPokerReveal": "Mwekeja makadi ami",
+  "versusTextPokerSelection": "Tonga makadi kufika asatu a kusamuna, to lama onso atano.",
+  "versusTextPong": "Retro Pong",
+  "versusTextPongField": "Pong mu mushwelo wa kwimana. Kokolola raquette ya muulu to ya nshi ku lubadi.",
+  "versusTextPongInfo": "Mushani ense utwala raquette ya lubadi lwandi lwa téléphone. Udi na bipimo 3 wa kumpala ukonsha.",
+  "versusTextPrecision": "Kukwatakanya bwino",
+  "versusTextPrecisionAttempt": "Kumeka",
+  "versusTextPrecisionInfo": "Bashani babidi baleka kilembwa kyabo kidi kwendakana pabwipi na pakachi. Mudi na kumeka misunsa 3 muntu ense ne segonde 15 yonso pamo. Kumeka konso kupa bipimo kufika 100; motángo mutampe ukonsha.",
+  "versusTextPrecisionLast": "Kumeka kwa mfulo",
+  "versusTextPrecisionPoints": "bipimo",
+  "versusTextPrecisionStop": "LEKA!",
+  "versusTextPrecisionTarget": "Leka kilembwa kidi kwendakana pa kachi",
+  "versusTextPushUpDuel": "Kukaya kwa ba pompes",
+  "versusTextPushUpDuelInfo": "Banwe babidi longai ba pompes bingi byo mubwanya na bulongolodi mu segonde 20. Bala enka misunsa milongoloke; uno udi na motángo mutampe ukonsha. Lekai shi mwayuka bukone.",
+  "versusTextRockPaper": "Dibwe, mukanda, mikasi",
+  "versusTextRockPaperInfo": "Pangila isatu, mwekejai dibwe, mukanda to mikasi banwe babidi. Uno ukonsha misunsa ibidi mu isatu ukonsha.",
+  "versusTextSpade": "pique",
+  "versusTextSquatDuel": "Kukaya kwa ba squats",
+  "versusTextSquatDuelInfo": "Banwe babidi longai ba squats bingi byo mubwanya na bulongolodi mu segonde 20. Bala enka misunsa milongoloke; uno udi na motángo mutampe ukonsha. Lekai shi mwayuka bukone.",
+  "versusTextStaring": "Kukaya kwa kutalana mu meso",
+  "versusTextStaringInfo": "Talanai mu meso. Uno upamikila meso to useka wa kumpala ukanekenibwa.",
+  "versusTextStart": "Tendeka",
+  "versusTextTap": "KWATA!",
+  "versusTextTapRace": "Lubilo lwa kukwata",
+  "versusTextTapRaceInfo": "Bashani babidi bakwata bouton abo na lubilo kutabuka pa segonde 10. Udi na bipimo bingi ukonsha.",
+  "versusTextThumbWar": "Kukaya kwa minwe mikatampe",
+  "versusTextThumbWarInfo": "Kwatai maboko ne mekai kukwata munwe mukatampe wa mukwabo pa segonde isatu.",
+  "versusTextTicTacToe": "Morpion",
+  "versusTextTicTacToeInfo": "Shanai mu tour. Tula pions isatu mu mukonda mwanda wa kukonsha.",
+  "versusTextTrafficLight": "Feu ya circulation",
+  "versusTextTrafficLightInfo": "Tengelai langi vert ne mukwate bouton wenu. Kukwata pa langi ikundama i ntendekelo ya bubela ukalekenibwa. Uno ulongesha na lubilo kutabuka ukonsha.",
+  "versusTextTurn": "Tour:",
+  "versusTextTwerkDuel": "Kukaya kwa twerk",
+  "versusTextTwerkDuelInfo": "Bashani babidi balonga kwina twerk kufupike. Kibumbo kitonga kwina kwa mupya kutabuka; muntu ubwanya kuketa kushana.",
+  "versusTextVersus": "Versus",
+  "versusTextVs": "VS",
+  "versusTextWanted": "Wanted",
+  "versusTextWantedFind": "Peta",
+  "versusTextWantedInfo": "Peta bilembwa 3 bikokene mu bililingi 35 byendakana mu kifuko kyobe. Uno upeta monso 3 wa kumpala ukonsha. Panyuma pa segonde 20, motángo mutampe ukonsha; bipimo bikokene i kukokana.",
+  "versusTextWins": "wakonsha!",
+  "volumeTooltip": "Kipimo kya diwi",
+  "wait": "Tengela...",
+  "webLoadGamesFailed": "Mikando kayifungukilepo. Tala connexion obe.",
+  "whatDoYouPreferUpper": "LE BI BIKA BYOSAKA KUTABUKA?",
+  "yoNuncaUpper": "NKYALONGELEPO NANSHA DIMO",
+  "rewardShop_reorderPlayers": "Samuna bashani mu mukonda",
+  "rewardShop_statistics": "Bipimo bya mukando",
+  "rewardShop_bottleGame": "Jokolola molangi",
+  "rewardShop_playTime": "Kitatyi kya kushana",
+  "rewardShop_features": "Milimo",
+  "gameStats_progress": "Mwentendelo wa mukando",
+  "gameStats_activity": "Nashananga kingi kinyi?",
+  "gameStats_time": "Kitatyi",
+  "gameStats_totalTime": "Kitatyi kyonso pamo",
+  "gameStats_prompts": "Bipangujo ne milimo",
+  "gameStats_gamesAndSpins": "Mikando ne kujokolola",
+  "gameStats_boardSpaces": "Bisuku bya plateau",
+  "gameStats_group": "Kibumbo kyami",
+  "gameStats_groupSize": "Motángo wa kibumbo",
+  "gameStats_groupPlayers": "Ushana na bani?",
+  "gameStats_averagePlayers": "Moyenne wa bashani",
+  "gameStats_noData": "Kepa myanda nansha imo",
+  "gameStats_versusDraws": "Kukokana kwa Versus",
+  "gameStats_versusMatches": "Mikando pa mushwelo wa Versus",
+  "gameStats_trackingNotice": "Bipimo bipya bilamwa tamba pa mise à jour uno ne kwenda kumpala.",
+  "gameStats_spins": "Kujokolola",
+  "rouletteModeForFun": "Mwanda wa kuseka"
+}

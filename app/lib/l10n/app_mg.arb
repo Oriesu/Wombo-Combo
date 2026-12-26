@@ -1,0 +1,589 @@
+{
+  "@@locale": "mg",
+  "achievementDescription_christmas_list_switch": "Mandritra ny Krismasy, afindrao ao amin’ny lisitry ny ankizy maditra ny mpilalao iray ao amin’ny lisitry ny ankizy hendry an’i Dadabe Noely, na mifamadika amin’izany.",
+  "achievementDescription_countdown_100": "Mitadiava fanontaniana 100 ao amin’ny 3, 2, 1...!",
+  "achievementDescription_countdown_300": "Mitadiava fanontaniana 300 ao amin’ny 3, 2, 1...!",
+  "achievementDescription_countdown_all": "Fantaro ny fanontaniana rehetra ao amin’ny 3, 2, 1...!",
+  "achievementDescription_daredevil_100": "Fantaro ny fanamby 100.",
+  "achievementDescription_daredevil_all": "Fantaro ny fanamby rehetra.",
+  "achievementDescription_easter_eggs": "Tadiavo ireo atody fito nafenina amin’ny Paka.",
+  "achievementDescription_filthy_rich": "Manàna isa 1 000 indray mandeha.",
+  "achievementDescription_generic_321_played": "Milalaova 3, 2, 1...!",
+  "achievementDescription_generic_all_played": "Andramo ny fomba filalaovana rehetra.",
+  "achievementDescription_generic_impostor_played": "Milalaova Mpisandoka indray mandeha.",
+  "achievementDescription_generic_most_likely_played": "Milalaova Iza no tena mety?",
+  "achievementDescription_generic_never_played": "Milalaova Tsy mbola nataoko mihitsy.",
+  "achievementDescription_generic_teams_played": "Milalaova Fanambin’ny ekipa.",
+  "achievementDescription_generic_terrible_played": "Milalaova Safidy sarotra.",
+  "achievementDescription_generic_truth_dare_played": "Milalaova Marina na fanamby.",
+  "achievementDescription_generic_versus_played": "Milalaova Fifanandrinana indray mandeha.",
+  "achievementDescription_halloween_jokers": "Asehoy ireo joker efatra amin’ny Halloween ao amin’ireo fonosana karatra roa.",
+  "achievementDescription_horse_race_four_suits": "Mandresia amin’ny sokajin-karatra efatra tsirairay.",
+  "achievementDescription_horse_race_played": "Manomboha hazakaza-tsoavaly.",
+  "achievementDescription_impostor_100": "Fantaro ny teny 100 samihafa an’ny mpilalao tsotra ao amin’ny Mpisandoka.",
+  "achievementDescription_impostor_all": "Fantaro ny teny rehetra an’ny mpilalao tsotra ao amin’ny Mpisandoka.",
+  "achievementDescription_impostor_role_master": "Mandresia ao amin’ny Mpisandoka amin’ny maha-mpilalao tsotra, mpisandoka ary mpitsikilo miafina amin’ny mpilalao iray ihany.",
+  "achievementDescription_minigame_explorer": "Milalaova ny lalao kely rehetra ao amin’ny lisitra.",
+  "achievementDescription_most_likely_legend": "Fantaro ny fanontaniana rehetra ao amin’ny Iza no tena mety?",
+  "achievementDescription_never_100": "Fantaro ny fehezanteny 100 ao amin’ny Tsy mbola nataoko mihitsy.",
+  "achievementDescription_never_300": "Fantaro ny fehezanteny 300 ao amin’ny Tsy mbola nataoko mihitsy.",
+  "achievementDescription_never_500": "Fantaro ny fehezanteny 500 ao amin’ny Tsy mbola nataoko mihitsy.",
+  "achievementDescription_never_all": "Fantaro ny fehezanteny rehetra ao amin’ny Tsy mbola nataoko mihitsy.",
+  "achievementDescription_roulette_master_of_gambling": "Mandresia amin’ny filokana amin’ny aotra amin’ny roulette.",
+  "achievementDescription_roulette_place_your_bets": "Milalaova roulette indray mandeha.",
+  "achievementDescription_team_challenge_champion": "Fantaro ny fanambin’ny ekipa rehetra.",
+  "achievementDescription_terrible_decisions_expert": "Fantaro ny safidy sarotra rehetra.",
+  "achievementDescription_truth_seeker": "Fantaro ny fanontaniana fahamarinana rehetra.",
+  "achievementDescription_wombo_combo_champion": "Vitao ny lalao Wombo Combo iray.",
+  "achievementDescription_wombo_combo_geek": "Fantaro ny fanontaniana fahalalana ankapobeny rehetra.",
+  "achievementEasterEgg": "Atody Paka miafina",
+  "achievementsCount": "{completed} amin’ny {total} no azo",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "achievementsLoadError": "Tsy afaka nampiditra ny fandrosoana.",
+  "achievementsLocked": "Voahidy",
+  "achievementsPlayUnavailable": "Tsy misy Google Play Games. Azonao jerena eto ny zava-bitanao.",
+  "achievementsRefreshProgress": "Havaozy ny fandrosoana",
+  "achievementsTitle": "Zava-bita",
+  "achievementsUnlocked": "Misokatra",
+  "achievementTitle_christmas_list_switch": "Krismasy: Maditra sa hendry?",
+  "achievementTitle_countdown_100": "3, 2, 1...!: Vao manomboka",
+  "achievementTitle_countdown_300": "3, 2, 1...!: Manam-pahaizana",
+  "achievementTitle_countdown_all": "3, 2, 1...!: Angano",
+  "achievementTitle_daredevil_100": "Marina na fanamby: Sahisahy",
+  "achievementTitle_daredevil_all": "Marina na fanamby: Sahisahy II",
+  "achievementTitle_easter_eggs": "Paka: Mpihaza atody",
+  "achievementTitle_filthy_rich": "Manan-karena be",
+  "achievementTitle_generic_321_played": "3, 2, 1...!: Efa nanomboka",
+  "achievementTitle_generic_all_played": "Mpikaroka fomba filalaovana",
+  "achievementTitle_generic_impostor_played": "Mpisandoka: Ahiahiana",
+  "achievementTitle_generic_most_likely_played": "Iza no tena mety?: Safidy voalohany",
+  "achievementTitle_generic_never_played": "Tsy mbola nataoko mihitsy: Fihodinana voalohany",
+  "achievementTitle_generic_teams_played": "Fanambin’ny ekipa: Mpilalaon’ny ekipa",
+  "achievementTitle_generic_terrible_played": "Safidy sarotra: Safidy henjana",
+  "achievementTitle_generic_truth_dare_played": "Marina na fanamby: Anjaranao",
+  "achievementTitle_generic_versus_played": "Fifanandrinana: Ady voalohany",
+  "achievementTitle_halloween_jokers": "Joker efatry ny Apokalipsy",
+  "achievementTitle_horse_race_four_suits": "Hazakaza-tsoavaly: Sokajin-karatra efatra",
+  "achievementTitle_horse_race_played": "Hazakaza-tsoavaly: Tsipika fiaingana",
+  "achievementTitle_impostor_100": "Mpisandoka: Tompon’ny famitahana",
+  "achievementTitle_impostor_all": "Mpisandoka: Angano",
+  "achievementTitle_impostor_role_master": "Tompon’ny andraikitra rehetra",
+  "achievementTitle_minigame_explorer": "Mpikaroka lalao kely",
+  "achievementTitle_most_likely_legend": "Angano ao amin’ny Iza no tena mety?",
+  "achievementTitle_never_100": "Tsy mbola nataoko mihitsy: Vao manomboka",
+  "achievementTitle_never_300": "Tsy mbola nataoko mihitsy: Zatra",
+  "achievementTitle_never_500": "Tsy mbola nataoko mihitsy: Manam-pahaizana",
+  "achievementTitle_never_all": "Tsy mbola nataoko mihitsy: Angano",
+  "achievementTitle_roulette_master_of_gambling": "Roulette: Tompon’ny filokana",
+  "achievementTitle_roulette_place_your_bets": "Roulette: Apetraho ny filokanareo",
+  "achievementTitle_team_challenge_champion": "Tompondakan’ny fanambin’ny ekipa",
+  "achievementTitle_terrible_decisions_expert": "Manam-pahaizana amin’ny safidy sarotra",
+  "achievementTitle_truth_seeker": "Marina na fanamby: Mpikaroka ny marina",
+  "achievementTitle_wombo_combo_champion": "Tompondakan’ny Wombo Combo",
+  "achievementTitle_wombo_combo_geek": "Manam-pahaizana amin’ny Wombo Combo",
+  "add": "Ampio",
+  "addNamesHint": "Ampio anarana",
+  "addNamesUnlockModes": "Ampio mpilalao mba hahazoana fomba filalaovana sy fanamby ary fanontaniana fanampiny",
+  "adultWarning": "Ahitana lohahevitra ho an’ny olon-dehibe sy resaka alikaola ity app ity. Ho an’ny olon-dehibe ihany",
+  "appearanceApply": "Ampiharo",
+  "appearanceBlue": "Manga",
+  "appearanceButton": "Bokotra {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "appearanceDarkMode": "Endrika maizina",
+  "appearanceEventInterface": "Endrika fetibe",
+  "appearanceGreen": "Maitso",
+  "appearanceInvalidColor": "Tsy azo ampiasaina ny fotsy sy mainty.",
+  "appearanceLightColor": "Loko mazava amin’ny endrika",
+  "appearanceNormalOnly": "Ny endrika mahazatra ihany no voakasika; mitazona ny lokony ny fetibe.",
+  "appearanceRed": "Mena",
+  "appearanceTitle": "Endrika",
+  "appStartupFailed": "Tsy afaka nanomboka ny Wombo Combo.\n{error}",
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "back": "Miverina",
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "betOnWinningHorse": "Miloka amin’ilay soavaly heverinao fa handresy",
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "blueTeam": "Ekipa manga",
+  "bugReportAdditionalInfoHint": "Inona no nitranga? Inona no nantenainao hitranga?",
+  "bugReportAdditionalInfoLabel": "Fanazavana fanampiny",
+  "bugReportCategoryFunctionality": "Fampiasana",
+  "bugReportCategoryOther": "Hafa",
+  "bugReportCategoryTranslation": "Fandikan-teny",
+  "bugReportDiagnosticsNote": "Ampidirina ho azy ny angona ara-teknika avy amin’ny efijery ankehitriny. Tsy tafiditra ny anaran’ny mpilalao.",
+  "bugReportSend": "Alefaso ny tatitra",
+  "bugReportSendFailed": "Tsy afaka nandefa ny tatitra",
+  "bugReportSendFailedCopied": "Tsy afaka nandefa. Voakopia ao amin’ny fitadidiana vonjimaika ny tatitra.",
+  "bugReportSending": "Mandefa…",
+  "bugReportSent": "Vita soa aman-tsara ny fandefasana tatitra",
+  "bugReportTitle": "Hanaovana tatitra momba ny olana",
+  "bugReportTypeLabel": "Karazan’olana",
+  "cellChallengeTitle": "Fanamby",
+  "cellGeekQuestionTitle": "Fanontaniana fahalalana ankapobeny",
+  "cellLabel": "Efamira:",
+  "cellNumber": "Efamira {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "Voatahiry ho azy ny fanovana",
+  "choose": "Safidio:",
+  "christmasGoodTeam": "Ankizy hendry",
+  "christmasNaughtyTeam": "Ankizy maditra",
+  "congratulations": "Arahabaina!",
+  "continueButton": "Tohizo",
+  "currentPlayers": "Mpilalao ankehitriny ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dareUpper": "FANAMBY",
+  "deck": "Fonosan-karatra",
+  "deckCards": "{count, plural, =0{Karatra 0} =1{Karatra 1} other{Karatra {count}}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "discards": "Karatra nariana",
+  "drawCard": "Makà karatra",
+  "duplicateName": "Efa misy io anarana io",
+  "empty": "Foana",
+  "enterName": "Ampidiro ny anarana azafady",
+  "everyoneWins": "Mandresy ny rehetra!",
+  "firstPlayer": "Mpilalao voalohany",
+  "fortuneWheel": "Kodiaran’ny vintana",
+  "game321Drink": "3, 2, 1...!",
+  "gameBoardNotConfigured": "Olana: mbola tsy voalahatra ny tabilao",
+  "gameDrinkRoulette": "Roulette",
+  "gameHorseRace": "Hazakaza-tsoavaly",
+  "gameImpostor": "Mpisandoka",
+  "gameMostLikely": "Iza no tena mety?",
+  "gameTerribleDecisions": "Safidy sarotra",
+  "gameTruthDare": "Marina na fanamby",
+  "gameWomboCombo": "Wombo Combo",
+  "gameYoNunca": "Tsy mbola nataoko mihitsy",
+  "homeWidgetFirstLaunch": "Sokafy indray mandeha ny app mba hampiasana ny widget",
+  "horseRaceProgressA11y": "{suit}: dingana {position} amin’ny {total}",
+  "@horseRaceProgressA11y": {
+    "placeholders": {
+      "suit": {
+        "type": "String"
+      },
+      "position": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextAllImpostorsFound": "Hita ireo mpisandoka rehetra!",
+  "impostorTextAtLeastThree": "Mila mpilalao 3 farafahakeliny.",
+  "impostorTextBeginDiscussion": "Atombohy ny fifanakalozan-kevitra",
+  "impostorTextChooseElimination": "Safidio izay hoesorina. Tsy afaka mifidy ny tenanao ianao.",
+  "impostorTextConfirmVote": "Hamarino ny vato",
+  "impostorTextDescribeWords": "Farito ireo teny fa aza tenenina mivantana. Fantaro izay mody milaza zavatra.",
+  "impostorTextEliminatedPlayer": "Mpilalao nesorina",
+  "impostorTextEveryonesRoles": "Andraikitry ny rehetra",
+  "impostorTextFinishRevealRoles": "Vitao ary asehoy ny andraikitra",
+  "impostorTextFirstToSpeak": "Voalohany miteny",
+  "impostorTextGameOver": "Tapitra ny lalao",
+  "impostorTextHideCard": "Afeno ny karatra",
+  "impostorTextImpostor": "Mpisandoka",
+  "impostorTextImpostorCard": "Mpisandoka ianao. Aza avela ho fantatry ny hafa!",
+  "@impostorTextImpostorCard": {
+    "description": "Social deduction / bluffing game: the impostor must avoid being recognized by other players. 'Blend in' means act inconspicuously, not physically mix substances."
+  },
+  "impostorTextImpostorCounter": "Mpisandoka (tsy manana teny)",
+  "impostorTextImpostorsWin": "Mitovy isa amin’ireo mpilalao sisa ny mpisandoka na betsaka kokoa aza.",
+  "impostorTextKeyWords": "Teny fototra",
+  "impostorTextKeyWordsInfo": "Teny fototra iray raha be indrindra isaky ny mpilalao tsotra roa (hatramin’ny telo). Zaraina ireo teny: karatra iray ihany isaky ny mpilalao.",
+  "impostorTextManualVotingInfo": "Ianareo ihany no manapa-kevitra ny fomba hifidianana. Tsy handray an’ireo vato ireo ny app.",
+  "impostorTextMultipleRounds": "Fihodinana fifidianana maro",
+  "impostorTextMultipleRoundsInfo": "Avereno mandra-pahitana ny mpisandoka rehetra na hitovian’ny isan’izy ireo amin’ny mpilalao hafa sisa.",
+  "impostorTextNewGame": "Lalao vaovao",
+  "impostorTextNextPlayer": "Mpilalao manaraka",
+  "impostorTextNextRound": "Fihodinana manaraka",
+  "impostorTextPassTo": "Omeo an’i",
+  "impostorTextPassVoter": "Omeo ilay mpifidy ny finday. Tsy tokony hisy hafa hahita ny safidiny.",
+  "impostorTextPlayerCount": "Mpilalao {count}",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRegular": "Tsotra",
+  "impostorTextRevealCard": "Asehoy ny karatra",
+  "impostorTextRoleLimits": "Fetran’ny andraikitra: latsaky ny antsasany ny mpisandoka. Ny isan’ny mpisandoka sy ny mpitsikilo miafina mitambatra dia tsy tokony hihoatra ny antsasaky ny mpilalao.",
+  "impostorTextRoleValue": "Andraikitra: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextRoundNumber": "Fihodinana {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextSecretCard": "Karatra miafinao",
+  "impostorTextSecretVoting": "Fifidianana miafina",
+  "impostorTextSecretVotingInfo": "Mifidy mitokana ny mpilalao tsirairay.",
+  "impostorTextSeeFinalResult": "Jereo ny vokatra farany",
+  "impostorTextSetUpGame": "Amboary ny lalao",
+  "impostorTextShowCandidates": "Asehoy ireo kandidà",
+  "impostorTextStartError": "Tsy afaka nanomboka ny lalao. Jereo ny fikirana.",
+  "impostorTextStartGame": "Atombohy ny lalao",
+  "impostorTextStartSecretVoting": "Atombohy ny fifidianana miafina",
+  "impostorTextTimeToGiveClues": "Fotoana hanomezana famantarana!",
+  "impostorTextUndercover": "Mpitsikilo miafina",
+  "impostorTextUndercoverCounter": "Mpitsikilo miafina (teny mitovitovy)",
+  "impostorTextUndercoverInfo": "Mahita teny hafa ny mpitsikilo miafina ary tsy mahafantatra ny andraikiny.",
+  "impostorTextVoteAgain": "Mifidiana indray",
+  "impostorTextVotesCount": "Vato {count}",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingComplete": "Vita ny fifidianana.",
+  "impostorTextVotingResults": "Vokatry ny fifidianana",
+  "impostorTextVotingTie": "Sahala: tsy misy esorina.",
+  "lastPlayer": "Mpilalao farany",
+  "managePlayers": "Tantano ny mpilalao",
+  "managePlayersButton": "Tantano ny mpilalao",
+  "manageTeam": "Tantano ny ekipa",
+  "mostLikelyUpper": "IZA NO TENA METY?",
+  "myBets": "Ny filokako:",
+  "nameTooLong": "Tsy mahazo mihoatra ny tarehin-tsoratra 15 ny anarana",
+  "next": "Manaraka",
+  "nextChallenge": "Fanamby manaraka",
+  "nextPlayer": "Mpilalao manaraka",
+  "noBetsYet": "Mbola tsy misy filokana",
+  "noChanges": "TSY MISY FANOVANA",
+  "placeYourBets": "Apetraho ny filokanareo!",
+  "playAgain": "Milalaova indray",
+  "playerNameHint": "Anaran’ny mpilalao",
+  "playersLabel": "Mpilalao:",
+  "playersReady": "{count, plural, =1{Mpilalao 1 vonona} other{Mpilalao {count} vonona}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playerWon": "Nandresy tamin’ny lalao i {player}",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "preferenceTitle": "Inona no tianao kokoa?",
+  "previous": "Teo aloha",
+  "privacyOptionsTooltip": "Safidy momba ny fiainana manokana",
+  "raceAboutToStart": "Efa hanomboka ny hazakazaka!",
+  "redTeam": "Ekipa mena",
+  "rewardShop_balance": "Sisa tavela",
+  "rewardShop_billiards": "Baolina billiard",
+  "rewardShop_bowling": "Quille bowling",
+  "rewardShop_bunny": "Bitro Paka",
+  "rewardShop_buy": "Vidio",
+  "rewardShop_can": "Boaty soda",
+  "rewardShop_controller": "Manette lalao",
+  "rewardShop_dart": "Zana-tsipìka",
+  "rewardShop_disco": "Baolina disco",
+  "rewardShop_fortuneWheel": "Kodiaran’ny vintana",
+  "rewardShop_gift": "Dadabe Noely",
+  "rewardShop_glass": "Vera foana",
+  "rewardShop_heel": "Kiraro avo voditongotra",
+  "rewardShop_horse": "Soavaly",
+  "rewardShop_ice": "Vaingan-dranomandry",
+  "rewardShop_images": "Sarin’ny mpilalao",
+  "rewardShop_impostor": "Mpisandoka",
+  "rewardShop_joker": "Joker",
+  "rewardShop_linkedPlayers": "Ampifandraiso ny mpilalao",
+  "rewardShop_manualIcons": "Safidio ny sarin’ny mpilalao",
+  "rewardShop_nextRefresh": "Havaozina afaka {time}",
+  "rewardShop_phone": "Finday",
+  "rewardShop_pumpkin": "Voatavo",
+  "rewardShop_soda": "Tavoahangy soda",
+  "rewardShop_title": "Fivarotana valisoa",
+  "rouletteBlack": "Mainty",
+  "rouletteBlackUpper": "MAINTY",
+  "rouletteColorResult": "Loko: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "rouletteColumnOne": "Tsanganana 1",
+  "rouletteColumnThree": "Tsanganana 3",
+  "rouletteColumnTwo": "Tsanganana 2",
+  "rouletteEven": "Isa ankasa",
+  "rouletteEvenUpper": "ISA ANKASA",
+  "rouletteFirstDozen": "12 voalohany",
+  "rouletteGreen": "Maitso",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteOdd": "Isa tsy ankasa",
+  "rouletteOddUpper": "ISA TSY ANKASA",
+  "roulettePayoutTwoToOne": "2 amin’ny 1",
+  "rouletteRed": "Mena",
+  "rouletteRedUpper": "MENA",
+  "rouletteResult": "Vokatry ny roulette",
+  "rouletteSecondDozen": "12 faharoa",
+  "rouletteThirdDozen": "12 fahatelo",
+  "secondsRemaining": "segondra sisa",
+  "skipTimer": "Dingana tsy misy fanisana fotoana",
+  "spinRoulette": "Ahodino ny roulette",
+  "startRace": "Atombohy ny hazakazaka",
+  "startTimer": "Atombohy ny fanisana fotoana",
+  "suitBastos": "Kibay",
+  "suitCopas": "Kaopy",
+  "suitEspadas": "Sabatra",
+  "suitOros": "Vola madinika",
+  "supportLicenses": "Momba an’i Wombo Combo",
+  "supportOnlineProjects": "Afaka manampy ahy hitazona ny tetikasako ho an-tserasera ianao!",
+  "supportOpenLinkFailed": "Tsy afaka nanokatra ny rohy.",
+  "supportOtherProjects": "Tetikasako hafa",
+  "supportProjectTooltip": "Tohano ny tetikasa",
+  "tapAnywhereToContinue": "Tsindrio na aiza na aiza raha hanohy",
+  "tapDiceToRoll": "Tsindrio ny dé\nmba hanipy azy",
+  "tapToSkip": "Tsindrio raha handalo",
+  "teams": "Ekipa",
+  "thanksForPlaying": "Misaotra nilalao Wombo Combo!",
+  "timeUp": "Tapitra ny fotoana!",
+  "truthTitle": "Marina",
+  "truthUpper": "MARINA",
+  "turnOf": "Anjaran’i:",
+  "versusTextArmWrestle": "Fifanandrinana an-tanana",
+  "versusTextArmWrestleInfo": "Apetraho eo ambony latabatra mafy ny kiho, mifamihina tanana ary andramo ampidinina ny tanan’ny iray hafa. Mijanòna avy hatrany raha marary.",
+  "versusTextBetPrompt": "Iza no heverinareo fa handresy? Apetraho ny filokanareo!",
+  "versusTextBlackjack": "Blackjack",
+  "versusTextBlackjackHit": "Makà karatra",
+  "versusTextBlackjackInfo": "Mahazo karatra roa ny mpilalao tsirairay. Makà fanampiny na mijanòna. Izay manana fitambarana ambony indrindra tsy mihoatra ny 21 no mandresy.",
+  "minigamesTitle": "Lalao kely",
+  "versusTextConnectFour": "Efatra mifanesy",
+  "versusTextConnectFourInfo": "Alefaso ao amin’ny tsanganana iray ny sombin-dalao. Ampifanaraho efatra mitsivalana, mitsangana na misompirana mba handresena.",
+  "versusTextSlidingTicTacToe": "Telo mifanesy azo afindra",
+  "versusTextSlidingTicTacToeInfo": "Samy mametraka sombin-dalao telo, avy eo samy manana hatramin’ny fivezivezena dimy. Afindrao ao amin’ny efamira foana ny sombin-dalaonao iray. Telo mifanesy no mandresy. Raha tsy izany dia sahala rehefa samy vita fihodinana valo.",
+  "versusTextSelectPiece": "Safidio ny sombin-dalao",
+  "versusTextSelectDestination": "Safidio ny efamira foana",
+  "versusTextBrisca": "Brisca",
+  "versusTextBriscaInfo": "Samy manana karatra telo sy fihodinana telo. Ny karatra atout ambony indrindra no mandresy, raha tsy izany ny karatra ambony indrindra amin’ny sokajy nanombohana. Izay nandresy no manomboka manaraka.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Izay mandresy fihodinana betsaka indrindra no mandresy.",
+  "versusTextBriscaTrump": "Atout",
+  "versusTextBriscaShowHand": "Asehoy ny karatro",
+  "versusTextBriscaNextTrick": "Fihodinana manaraka",
+  "versusTextSecretSum": "Fitambarana miafina",
+  "versusTextSecretSumInfo": "Samy mifidy isa 1 hatramin’ny 3 miafina ary maminavina ny fitambaran’ireo isa roa avy amin’ny 2 hatramin’ny 6. Izay akaiky indrindra no mandresy. Raha mitovy elanelana dia sahala.",
+  "versusTextSecretNumber": "Isa miafina",
+  "versusTextTotalGuess": "Vinanio ny fitambarana",
+  "versusTextConfirmChoice": "Hamarino",
+  "versusTextBlackjackStand": "Mijanòna",
+  "versusTextBoardMatch": "---- sy ---- mifanandrina amin’ny ****",
+  "versusTextCard": "Karatra",
+  "versusTextCardMatch": "Karatra mitovy",
+  "versusTextCardMatchCorrect": "Marina! +1",
+  "versusTextCardMatchFalse": "Diso! -1",
+  "versusTextCardMatchInfo": "Jereo ireo karatra roa mandritra ny 20 segondra. Raha mitovy ny isany, tsindrio ny bokotrao alohan’ilay mpilalao hafa. Ny fanindriana marina voalohany dia mahazo isa 1; raha manindry rehefa samihafa ny isa dia very isa 1. Izay manana isa betsaka indrindra no mandresy.",
+  "versusTextCardMatchRound": "Karatra roa mitovy",
+  "versusTextCardMatchTap": "MITOVY!",
+  "versusTextCardRank": "Sanda",
+  "versusTextCell": "Efamira",
+  "versusTextClockPass": "Omeo ny finday an’i",
+  "versusTextClockRunning": "Miafina ny fotoana. Atsaharo raha akaiky indrindra ny dimy segondra.",
+  "versusTextClockStart": "Atombohy ny fanisana fotoana",
+  "versusTextClockStop": "AJANÒNY!",
+  "versusTextClockTarget": "Tanjona: 5.000 s",
+  "versusTextClover": "ravin-trèfle",
+  "versusTextCoin": "vola madinika",
+  "versusTextCrown": "satroboninahitra",
+  "versusTextDanceDuel": "Fifanandrinana dihy",
+  "versusTextDanceDuelInfo": "Samy mandihy 20 segondra amin’ny hira na gadona safidin’ny vondrona. Ny hafa no mifidy izay mandresy.",
+  "versusTextDiamond": "diamondra",
+  "versusTextDiceDuel": "Fifanandrinana dé",
+  "versusTextDiceDuelInfo": "Samy manipy dé iray ny mpilalao. Izay mahazo isa ambony indrindra no mandresy; raha mitovy dia sahala.",
+  "versusTextDiceRoll": "Atsipazo ny dé",
+  "versusTextDraw": "Sahala!",
+  "versusTextEmptyCell": "foana",
+  "versusTextFaceDown": "mivadika",
+  "versusTextFashionShow": "Fifanandrinana défilé",
+  "versusTextFashionShowInfo": "Mifandimby manao défilé tena hafa kely. Samy manana hatramin’ny 20 segondra. Ny vondrona no mifidy ny tsara indrindra.",
+  "versusTextFlexibilityDuel": "Fifanandrinana fahaiza-mihetsika",
+  "versusTextFlexibilityDuelInfo": "Mitsangàna tsy miondrika ny lohalika ary andramo kasihina ny rantsan-tongotra. Izay mahatratra lavitra indrindra tsy miondrika lohalika no mandresy. Aza terena ny vatana.",
+  "versusTextFloorRaceDuel": "Hazakazaka amin’ny tany",
+  "versusTextFloorRaceDuelInfo": "Mandria amin’ny tany tsy misy sakana sy azo antoka, miara-mipetraka ny tongotra ary eo anilan’ny vatana ny tanana. Mihazakazaha mankany amin’ny tsipika famaranana akaiky ifanarahana nefa tsy mitsangana. Mijanòna raha tsy mahazo aina.",
+  "versusTextHeart": "fo",
+  "versusTextHigher": "Ambony kokoa",
+  "versusTextHigherContinue": "Karatra manaraka",
+  "versusTextHigherCorrect": "Marina!",
+  "versusTextHigherLower": "Ambony sa ambany",
+  "versusTextHigherLowerInfo": "Mifandimby mampiasa finday. Samy maminavina in-dimy raha ambony na ambany ny karatra manaraka. Ny as no ambony indrindra; izay betsaka vinavina marina no mandresy.",
+  "versusTextHigherPass": "Omeo ny finday an’i",
+  "versusTextHigherProgress": "Vinavina",
+  "versusTextHigherReady": "Asehoy ny karatro",
+  "versusTextHigherWrong": "Tsy marina!",
+  "versusTextHighFive": "Fifanandrinana haingam-pihetsika",
+  "versusTextHighFiveInfo": "Ahinjiro ny tanana. Samy manana andrana telo hikasihana ny tanan’ny iray hafa alohan’ny hanalany azy. Mifamadika andraikitra isaky ny andrana.",
+  "versusTextJokeDuel": "Fifanandrinana vazivazy ratsy",
+  "versusTextJokeDuelInfo": "Mifandimby manao vazivazy mahatsikaiky nefa tsy mihomehy. Resy ilay mihomehy voalohany. Raha tsy misy mihomehy, ny vondrona no mifidy izay mampihomehy indrindra.",
+  "versusTextLightFalseStart": "Fiaingana diso",
+  "versusTextLightFinished": "Vita",
+  "versusTextLightNoReaction": "Tsy nisy fihetsika",
+  "versusTextLightNow": "MANDEHANA!",
+  "versusTextLightPress": "TSINDRIO!",
+  "versusTextLightWait": "ANDRASO",
+  "versusTextLower": "Ambany kokoa",
+  "versusTextMatched": "mitovy",
+  "versusTextMemory": "Fitadidiana",
+  "versusTextMemoryInfo": "Tadiavo ireo tsiroaroa mitovy. Rehefa mahita tsiroaroa ianao dia mahazo anjara fanampiny.",
+  "versusTextObjectFlirtDuel": "Fifanandrinana teny mamy amin’ny zavatra",
+  "versusTextObjectFlirtDuelInfo": "Samy manao teny mamy mampihomehy sy mamorona ho an’ny zavatra tsy velona, toy ny jiro na ondana. Ny vondrona no mifidy izay mampihomehy indrindra.",
+  "versusTextOddsEvens": "Isa tsy ankasa sa isa ankasa",
+  "versusTextOddsEvensInfo": "Safidio ny isa tsy ankasa na isa ankasa, avy eo samy mampiseho rantsantanana 0 hatramin’ny 5 miaraka. Atambaro izy ireo mba hahitana izay mandresy.",
+  "versusTextParanormalStoryDuel": "Tantara hafahafa",
+  "versusTextParanormalStoryDuelInfo": "Samy milaza ny tantara hafahafa na mistery indrindra niainany ny mpilalao. Ny vondrona no mifidy ny tantara mahavariana indrindra.",
+  "versusTextPerfectTimer": "Famantaranandro marina",
+  "versusTextPerfectTimerInfo": "Samy tsy maintsy mampijanona an-tsokosoko ny famantaranandro miafina ho akaiky indrindra ny 5.000 segondra. Afandimbiaso ny finday. Izay akaiky indrindra no mandresy.",
+  "versusTextPoker": "Poker karatra 5",
+  "versusTextPokerDraw": "Hamarino ny karatra",
+  "versusTextPokerIntro": "Mahazo karatra dimy ny mpilalao tsirairay ary afaka manolo hatramin’ny telo. Ny karatra tsara indrindra no mandresy. Afandimbiaso ny finday.",
+  "versusTextPokerPass": "Omeo ilay mpilalao voatonona ny finday. Izy ihany no tokony hampiseho ny karatrany.",
+  "versusTextPokerReveal": "Asehoy ny karatro",
+  "versusTextPokerSelection": "Safidio hatramin’ny karatra telo hosoloina na tazomy ireo dimy.",
+  "versusTextPong": "Pong retro",
+  "versusTextPongField": "Pong mitsangana. Ahetsiketseno mitsivalana ny hazo famelezana ambony na ambany.",
+  "versusTextPongInfo": "Samy mifehy ny hazo famelezana eo amin’ny tendrony amin’ny finday. Izay mahazo isa 3 voalohany no mandresy.",
+  "versusTextPrecision": "Fahitsiana",
+  "versusTextPrecisionAttempt": "Andrana",
+  "versusTextPrecisionInfo": "Samy mampijanona ny marika mihetsika ho akaiky indrindra ny afovoany. Samy manana andrana 3 ary 15 segondra amin’ny fitambarany. Ny andrana iray mahazo hatramin’ny isa 100; izay manana fitambarana ambony indrindra no mandresy.",
+  "versusTextPrecisionLast": "Andrana farany",
+  "versusTextPrecisionPoints": "isa",
+  "versusTextPrecisionStop": "AJANÒNY!",
+  "versusTextPrecisionTarget": "Ajanòny eo afovoany ny marika mihetsika",
+  "versusTextPushUpDuel": "Fifanandrinana pompes",
+  "versusTextPushUpDuelInfo": "Samy manao pompes araka izay tratra sady voafehy ao anatin’ny 20 segondra. Izay vita tsara ihany no isaina; izay betsaka indrindra no mandresy. Ajanòny raha marary.",
+  "versusTextRockPaper": "Vato, taratasy, hety",
+  "versusTextRockPaperInfo": "Rehefa voaisa hatramin’ny telo, samy mampiseho vato, taratasy na hety. Izay mandresy betsaka indrindra amin’ny fihodinana telo no mandresy.",
+  "versusTextSpade": "pique",
+  "versusTextSquatDuel": "Fifanandrinana squats",
+  "versusTextSquatDuelInfo": "Samy manao squats araka izay tratra sady voafehy ao anatin’ny 20 segondra. Izay vita tsara ihany no isaina; izay betsaka indrindra no mandresy. Ajanòny raha marary.",
+  "versusTextStaring": "Fifanandrinana fijerena maso",
+  "versusTextStaringInfo": "Mifampijere maso. Izay mipy maso na mihomehy voalohany no resy.",
+  "versusTextStart": "Atombohy",
+  "versusTextTap": "TSINDRIO!",
+  "versusTextTapRace": "Hazakazaka fanindriana",
+  "versusTextTapRaceInfo": "Samy manindry haingana araka izay tratra ny bokotrany mandritra ny 10 segondra. Izay manana isa betsaka indrindra no mandresy.",
+  "versusTextThumbWar": "Fifanandrinana ankihibe",
+  "versusTextThumbWarInfo": "Mifampidira tanana ary andramo tazonina mandritra ny telo segondra eo ambany ny ankihiben’ilay iray hafa.",
+  "versusTextTicTacToe": "Telo mifanesy",
+  "versusTextTicTacToeInfo": "Mifandimby. Ampifanaraho telo mba handresena.",
+  "versusTextTrafficLight": "Jiro fifamoivoizana",
+  "versusTextTrafficLightInfo": "Andraso ny maitso, dia tsindrio ny bokotrao. Ny manindry rehefa mena dia fiaingana diso ka resy. Izay mihetsika haingana indrindra no mandresy.",
+  "versusTextTurn": "Anjara:",
+  "versusTextTwerkDuel": "Fifanandrinana twerk",
+  "versusTextTwerkDuelInfo": "Samy manao dihy twerk fohy ny mpilalao roa. Ny vondrona no mifidy ny dihy tena hafa kely; tsy voatery mandray anjara.",
+  "versusTextVersus": "Fifanandrinana",
+  "versusTextVs": "VS",
+  "versusTextWanted": "Karohina",
+  "versusTextWantedFind": "Tadiavo",
+  "versusTextWantedInfo": "Tadiavo ireo kisary 3 mitovy ao anatin’ireo sary 35 mihetsika eo amin’ny faritrao. Izay mahita azy 3 voalohany no mandresy. Rehefa afaka 20 segondra, izay manana isa betsaka indrindra no mandresy; raha mitovy dia sahala.",
+  "versusTextWins": "no nandresy!",
+  "volumeTooltip": "Hamafin’ny feo",
+  "wait": "Andraso…",
+  "webLoadGamesFailed": "Tsy afaka nampiditra ny lalao. Jereo ny fifandraisanao.",
+  "whatDoYouPreferUpper": "INONA NO TIANAO KOKOA?",
+  "yoNuncaUpper": "TSY MBOLA NATAOKO MIHITSY",
+  "rewardShop_reorderPlayers": "Avereno alahatra ny mpilalao",
+  "rewardShop_statistics": "Antontanisan’ny lalao",
+  "rewardShop_bottleGame": "Ahodino ny tavoahangy",
+  "rewardShop_playTime": "Fotoana filalaovana",
+  "rewardShop_features": "Fampiasa",
+  "gameStats_progress": "Fandrosoan’ny lalao",
+  "gameStats_activity": "Ohatrinona ny nilalaovako?",
+  "gameStats_time": "Fotoana",
+  "gameStats_totalTime": "Fotoana manontolo",
+  "gameStats_prompts": "Fanontaniana sy fanamby",
+  "gameStats_gamesAndSpins": "Lalao sy fihodinana",
+  "gameStats_boardSpaces": "Efamira amin’ny tabilao",
+  "gameStats_group": "Ny vondrona misy ahy",
+  "gameStats_groupSize": "Haben’ny vondrona",
+  "gameStats_groupPlayers": "Iza no miara-milalao aminao?",
+  "gameStats_averagePlayers": "Isan’ny mpilalao antonony",
+  "gameStats_noData": "Mbola tsy misy angona",
+  "gameStats_versusDraws": "Sahala amin’ny fifanandrinana",
+  "gameStats_versusMatches": "Lalao isaky ny fomba fifanandrinana",
+  "gameStats_trackingNotice": "Voarakitra manomboka amin’ity fanavaozana ity ny fanisana vaovao.",
+  "gameStats_spins": "Fihodinana",
+  "rouletteModeForFun": "Fialamboly"
+}

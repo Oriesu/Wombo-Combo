@@ -1,0 +1,589 @@
+{
+  "@@locale": "skr",
+  "achievementDescription_christmas_list_switch": "کرسمس دے ویلے ہک کھیڈاری کوں سانتا دیاں چنگے تے شرارتی بالاں دیاں لسٹاں دے وچ بدلو۔",
+  "achievementDescription_countdown_100": "پچھلی ڳݨتی دے ۱۰۰ چیلنج لبھو۔",
+  "achievementDescription_countdown_300": "پچھلی ڳݨتی دے ۳۰۰ چیلنج لبھو۔",
+  "achievementDescription_countdown_all": "پچھلی ڳݨتی دے سارے چیلنج لبھو۔",
+  "achievementDescription_daredevil_100": "۱۰۰ چیلنج لبھو۔",
+  "achievementDescription_daredevil_all": "سارے چیلنج لبھو۔",
+  "achievementDescription_easter_eggs": "ایسٹر دے ویلے لکائے ہوئے ستے انڈے لبھو۔",
+  "achievementDescription_filthy_rich": "ہکو ویلے ۱۰۰۰ پوائنٹ کٹھے کرو۔",
+  "achievementDescription_generic_321_played": "3, 2, 1...! کھیڈو۔",
+  "achievementDescription_generic_all_played": "کھیڈ دے سارے موڈ آزماوو۔",
+  "achievementDescription_generic_impostor_played": "بہروپی ہک وار کھیڈو۔",
+  "achievementDescription_generic_most_likely_played": "کین٘دے کرݨ دا امکان ودھ اے؟ کھیڈو۔",
+  "achievementDescription_generic_never_played": "میں کݙاہیں نئیں... کھیڈو۔",
+  "achievementDescription_generic_teams_played": "ٹیم دے چیلنج کھیڈو۔",
+  "achievementDescription_generic_terrible_played": "خوفناک فیصلے کھیڈو۔",
+  "achievementDescription_generic_truth_dare_played": "سچ یا چیلنج کھیڈو۔",
+  "achievementDescription_generic_versus_played": "مقابلہ ہک وار کھیڈو۔",
+  "achievementDescription_halloween_jokers": "ٻہ تاش دیاں گڈیاں دے چارے ہیلووین جوکر ظاہر کرو۔",
+  "achievementDescription_horse_race_four_suits": "تاش دے چارے رنگاں نال جتو۔",
+  "achievementDescription_horse_race_played": "گھوڑیاں دی دوڑ شروع کرو۔",
+  "achievementDescription_impostor_100": "بہروپی وچ عام کھیڈاریاں دے ۱۰۰ وکھرے لفظ لبھو۔",
+  "achievementDescription_impostor_all": "بہروپی وچ عام کھیڈاریاں دے سارے لفظ لبھو۔",
+  "achievementDescription_impostor_role_master": "بہروپی وچ ہکو کھیڈاری نال عام کھیڈاری، بہروپی تے خفیہ ایجنٹ بݨ کے جتو۔",
+  "achievementDescription_minigame_explorer": "گیلری دیاں ساریاں نکیاں کھیڈاں کھیڈو۔",
+  "achievementDescription_most_likely_legend": "کین٘دے کرݨ دا امکان ودھ اے؟ دے سارے سوال لبھو۔",
+  "achievementDescription_never_100": "میں کݙاہیں نئیں... دے ۱۰۰ جملے لبھو۔",
+  "achievementDescription_never_300": "میں کݙاہیں نئیں... دے ۳۰۰ جملے لبھو۔",
+  "achievementDescription_never_500": "میں کݙاہیں نئیں... دے ۵۰۰ جملے لبھو۔",
+  "achievementDescription_never_all": "میں کݙاہیں نئیں... دے سارے جملے لبھو۔",
+  "achievementDescription_roulette_master_of_gambling": "رولیٹ وچ صفر اُتے شرط لا کے جتو۔",
+  "achievementDescription_roulette_place_your_bets": "رولیٹ ہک وار کھیڈو۔",
+  "achievementDescription_team_challenge_champion": "ٹیم دے سارے چیلنج لبھو۔",
+  "achievementDescription_terrible_decisions_expert": "سارے خوفناک فیصلے لبھو۔",
+  "achievementDescription_truth_seeker": "سچ دے سارے سوال لبھو۔",
+  "achievementDescription_wombo_combo_champion": "Wombo Combo دی ہک کھیڈ پوری کرو۔",
+  "achievementDescription_wombo_combo_geek": "معلومات دے سارے سوال لبھو۔",
+  "achievementEasterEgg": "لکایا ہویا ایسٹر انڈا",
+  "achievementsCount": "{total} وچوں {completed} کھل ڳئے",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "achievementsLoadError": "ترقی لوڈ نئیں تھی سڳی۔",
+  "achievementsLocked": "بند",
+  "achievementsPlayUnavailable": "Google Play Games موجود نئیں۔ تساں آپݨیاں کامیابیاں ایتھاں ݙیکھ سڳدے ہو۔",
+  "achievementsRefreshProgress": "ترقی تازہ کرو",
+  "achievementsTitle": "کامیابیاں",
+  "achievementsUnlocked": "کھل ڳئے",
+  "achievementTitle_christmas_list_switch": "کرسمس: شرارتی یا چنگا؟",
+  "achievementTitle_countdown_100": "3, 2, 1...!: نواں کھیڈاری",
+  "achievementTitle_countdown_300": "3, 2, 1...!: ماہر",
+  "achievementTitle_countdown_all": "3, 2, 1...!: لیجنڈ",
+  "achievementTitle_daredevil_100": "سچ یا چیلنج: دلیر",
+  "achievementTitle_daredevil_all": "سچ یا چیلنج: دلیر II",
+  "achievementTitle_easter_eggs": "ایسٹر: انڈے دا شکاری",
+  "achievementTitle_filthy_rich": "ڈاڈھا امیر",
+  "achievementTitle_generic_321_played": "3, 2, 1...!: پچھلی ڳݨتی شروع",
+  "achievementTitle_generic_all_played": "پارٹی دیاں کھیڈاں دا کھوجی",
+  "achievementTitle_generic_impostor_played": "بہروپی: شک دے تھلے",
+  "achievementTitle_generic_most_likely_played": "کین٘دے کرݨ دا امکان ودھ اے؟: پہلے چݨاؤ",
+  "achievementTitle_generic_never_played": "میں کݙاہیں نئیں...: پہلا راؤنڈ",
+  "achievementTitle_generic_teams_played": "ٹیم دے چیلنج: ٹیم دا کھیڈاری",
+  "achievementTitle_generic_terrible_played": "خوفناک فیصلے: اوکھا چݨاؤ",
+  "achievementTitle_generic_truth_dare_played": "سچ یا چیلنج: تہاݙی واری",
+  "achievementTitle_generic_versus_played": "مقابلہ: پہلا مقابلہ",
+  "achievementTitle_halloween_jokers": "قیامت دے چار جوکر",
+  "achievementTitle_horse_race_four_suits": "گھوڑیاں دی دوڑ: تاش دے چار رنگ",
+  "achievementTitle_horse_race_played": "گھوڑیاں دی دوڑ: شروع دی لکیر",
+  "achievementTitle_impostor_100": "بہروپی: دھوکے دا ماہر",
+  "achievementTitle_impostor_all": "بہروپی: لیجنڈ",
+  "achievementTitle_impostor_role_master": "سارے کرداراں دا ماہر",
+  "achievementTitle_minigame_explorer": "نکیاں کھیڈاں دا کھوجی",
+  "achievementTitle_most_likely_legend": "کین٘دے کرݨ دا امکان ودھ اے؟ دا لیجنڈ",
+  "achievementTitle_never_100": "میں کݙاہیں نئیں...: نواں کھیڈاری",
+  "achievementTitle_never_300": "میں کݙاہیں نئیں...: پکا کھیڈاری",
+  "achievementTitle_never_500": "میں کݙاہیں نئیں...: ماہر",
+  "achievementTitle_never_all": "میں کݙاہیں نئیں...: لیجنڈ",
+  "achievementTitle_roulette_master_of_gambling": "رولیٹ: شرطاں دا ماہر",
+  "achievementTitle_roulette_place_your_bets": "رولیٹ: شرط لاوو",
+  "achievementTitle_team_challenge_champion": "ٹیم دے چیلنجاں دا چیمپئن",
+  "achievementTitle_terrible_decisions_expert": "خوفناک فیصلیاں دا ماہر",
+  "achievementTitle_truth_seeker": "سچ یا چیلنج: سچ دا کھوجی",
+  "achievementTitle_wombo_combo_champion": "Wombo Combo دا چیمپئن",
+  "achievementTitle_wombo_combo_geek": "Wombo Combo دا دیوانہ",
+  "add": "شامل کرو",
+  "addNamesHint": "ناں شامل کرو",
+  "addNamesUnlockModes": "ودھ موڈ، چیلنج تے سوال کھولݨ لئی کھیڈاری شامل کرو",
+  "adultWarning": "ایں ایپ وچ وݙیاں لئی موضوع تے شراب دا ذکر اے۔ ایہ صرف بالغ لوکاں لئی اے۔",
+  "appearanceApply": "لاگو کرو",
+  "appearanceBlue": "نیلا",
+  "appearanceButton": "بٹن {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "appearanceDarkMode": "ہنیرا موڈ",
+  "appearanceEventInterface": "تقریب دی سکرین",
+  "appearanceGreen": "ساوا",
+  "appearanceInvalidColor": "چٹا تے کالا رنگ اجازت نئیں۔",
+  "appearanceLightColor": "چٹی سکرین دا رنگ",
+  "appearanceNormalOnly": "صرف عام سکرین اُتے لاگو تھیندا اے؛ تقریب دے آپݨے رنگ رہسن۔",
+  "appearanceRed": "رتا",
+  "appearanceTitle": "دکھ",
+  "appStartupFailed": "Wombo Combo شروع نئیں تھی سڳیا۔\n{error}",
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "back": "پچھوں",
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "betOnWinningHorse": "جہڑے گھوڑے دے جتݨ دا خیال اے، اون٘دے اُتے شرط لاوو",
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "blueTeam": "نیلی ٹیم",
+  "bugReportAdditionalInfoHint": "کیا تھیا؟ تساں کیا تھیوݨ دی امید کیتی ہئی؟",
+  "bugReportAdditionalInfoLabel": "ہور معلومات",
+  "bugReportCategoryFunctionality": "کم کرݨ دا طریقہ",
+  "bugReportCategoryOther": "ٻیا",
+  "bugReportCategoryTranslation": "ترجمہ",
+  "bugReportDiagnosticsNote": "موجودہ سکرین دی تکنیکی معلومات آپ شامل تھی ویندی اے۔ کھیڈاریاں دے ناں شامل نئیں تھیندے۔",
+  "bugReportSend": "رپورٹ بھیڄو",
+  "bugReportSendFailed": "رپورٹ نئیں بھیڄی ڳئی",
+  "bugReportSendFailedCopied": "نئیں بھیڄی ڳئی۔ رپورٹ کلپ بورڈ وچ کاپی تھی ڳئی۔",
+  "bugReportSending": "بھیڄی ویندی پئی اے…",
+  "bugReportSent": "رپورٹ کامیابی نال بھیڄی ڳئی",
+  "bugReportTitle": "غلطی دی خبر ݙیوو",
+  "bugReportTypeLabel": "غلطی دی قسم",
+  "cellChallengeTitle": "چیلنج",
+  "cellGeekQuestionTitle": "معلومات دا سوال",
+  "cellLabel": "خانہ:",
+  "cellNumber": "خانہ {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "تبدیلیاں آپ محفوظ تھی ویندیاں ہن",
+  "choose": "چݨو:",
+  "christmasGoodTeam": "چنگے بال",
+  "christmasNaughtyTeam": "شرارتی بال",
+  "congratulations": "مبارک ہو!",
+  "continueButton": "جاری رکھو",
+  "currentPlayers": "ہݨ دے کھیڈاری ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dareUpper": "چیلنج",
+  "deck": "تاش دی گڈی",
+  "deckCards": "{count, plural, =0{۰ پتے} =1{۱ پتہ} other{{count} پتے}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "discards": "سٹے ڳئے پتے",
+  "drawCard": "پتہ چاوو",
+  "duplicateName": "ایہ ناں پہلے موجود اے",
+  "empty": "خالی",
+  "enterName": "ہک ناں لکھو",
+  "everyoneWins": "سارے جت ڳئے!",
+  "firstPlayer": "پہلا کھیڈاری",
+  "fortuneWheel": "قسمت دا پہیا",
+  "game321Drink": "3, 2, 1...!",
+  "gameBoardNotConfigured": "غلطی: بورڈ سیٹ نئیں",
+  "gameDrinkRoulette": "رولیٹ",
+  "gameHorseRace": "گھوڑیاں دی دوڑ",
+  "gameImpostor": "بہروپی",
+  "gameMostLikely": "کین٘دے کرݨ دا امکان ودھ اے؟",
+  "gameTerribleDecisions": "خوفناک فیصلے",
+  "gameTruthDare": "سچ یا چیلنج",
+  "gameWomboCombo": "Wombo Combo",
+  "gameYoNunca": "میں کݙاہیں نئیں...",
+  "homeWidgetFirstLaunch": "وجٹ چالو کرݨ لئی ایپ ہک وار کھولو",
+  "horseRaceProgressA11y": "{suit}: {total} وچوں مرحلہ {position}",
+  "@horseRaceProgressA11y": {
+    "placeholders": {
+      "suit": {
+        "type": "String"
+      },
+      "position": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextAllImpostorsFound": "سارے بہروپی لبھ ڳئے!",
+  "impostorTextAtLeastThree": "گھٹ توں گھٹ ۳ کھیڈاری چاہیدن۔",
+  "impostorTextBeginDiscussion": "ڳالھ ٻولھ شروع کرو",
+  "impostorTextChooseElimination": "چݨو جو کین٘کوں باہر کرݨا اے۔ آپݨے آپ کوں ووٹ نئیں ݙے سڳدے۔",
+  "impostorTextConfirmVote": "ووٹ پکا کرو",
+  "impostorTextDescribeWords": "لفظاں کوں سِدھا آکھݨ بنا انہاں دی وضاحت کرو۔ لبھو جو کون ڈھونگ کریندا پیا اے۔",
+  "impostorTextEliminatedPlayer": "باہر تھیا کھیڈاری",
+  "impostorTextEveryonesRoles": "ساریاں دے کردار",
+  "impostorTextFinishRevealRoles": "مکاؤ تے کردار ظاہر کرو",
+  "impostorTextFirstToSpeak": "پہلے ٻولݨ آلا",
+  "impostorTextGameOver": "کھیڈ مک ڳئی",
+  "impostorTextHideCard": "پتہ لُکاؤ",
+  "impostorTextImpostor": "بہروپی",
+  "impostorTextImpostorCard": "تساں بہروپی ہو۔ کسے کوں پتہ نہ لڳݨ ݙیوو!",
+  "@impostorTextImpostorCard": {
+    "description": "Social deduction / bluffing game: the impostor must avoid being recognized by other players. 'Blend in' means act inconspicuously, not physically mix substances."
+  },
+  "impostorTextImpostorCounter": "بہروپی (لفظ بنا)",
+  "impostorTextImpostorsWin": "بہروپیاں دی ڳݨتی پچھوں بچے کھیڈاریاں دے برابر یا ودھ اے۔",
+  "impostorTextKeyWords": "خاص لفظ",
+  "impostorTextKeyWordsInfo": "ہر ٻہ عام کھیڈاریاں لئی ودھ توں ودھ ہک خاص لفظ (ترے تائیں)۔ لفظ ونڈے ویندن: ہر کھیڈاری کوں صرف ہک پتہ ملدا اے۔",
+  "impostorTextManualVotingInfo": "آپݨے آپ فیصلہ کرو جو ووٹ کیویں ݙیوݨا اے۔ ایپ ایہ ووٹ کٹھے نئیں کریندی۔",
+  "impostorTextMultipleRounds": "ووٹ دے کئی راؤنڈ",
+  "impostorTextMultipleRoundsInfo": "دوبارہ کرو جتھاں تائیں سارے بہروپی لبھ نہ ونجن یا انہاں دی ڳݨتی بچے ہوئے کھیڈاریاں دے برابر نہ تھی ونجے۔",
+  "impostorTextNewGame": "نویں کھیڈ",
+  "impostorTextNextPlayer": "اڳلا کھیڈاری",
+  "impostorTextNextRound": "اڳلا راؤنڈ",
+  "impostorTextPassTo": "ݙیوو",
+  "impostorTextPassVoter": "آلہ ووٹ ݙیوݨ آلے کوں ݙیوو۔ کوئی ٻیا اون٘دا چݨاؤ نہ ݙیکھے۔",
+  "impostorTextPlayerCount": "{count} کھیڈاری",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRegular": "عام",
+  "impostorTextRevealCard": "پتہ ظاہر کرو",
+  "impostorTextRoleLimits": "بہروپی: اݙھ توں گھٹ۔ بہروپی تے خفیہ ایجنٹ ملا کے ودھ توں ودھ اݙھے کھیڈاری۔",
+  "impostorTextRoleValue": "کردار: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextRoundNumber": "راؤنڈ {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextSecretCard": "تہاݙا خفیہ پتہ",
+  "impostorTextSecretVoting": "خفیہ ووٹ",
+  "impostorTextSecretVotingInfo": "ہر کھیڈاری خفیہ ووٹ ݙیندا اے۔",
+  "impostorTextSeeFinalResult": "آخری نتیجہ ݙیکھو",
+  "impostorTextSetUpGame": "کھیڈ سیٹ کرو",
+  "impostorTextShowCandidates": "امیدوار ظاہر کرو",
+  "impostorTextStartError": "کھیڈ شروع نئیں تھی سڳی۔ سیٹنگاں ݙیکھو۔",
+  "impostorTextStartGame": "کھیڈ شروع کرو",
+  "impostorTextStartSecretVoting": "خفیہ ووٹ شروع کرو",
+  "impostorTextTimeToGiveClues": "ہݨ اشارے ݙیوݨ دا ویلا اے!",
+  "impostorTextUndercover": "خفیہ ایجنٹ",
+  "impostorTextUndercoverCounter": "خفیہ ایجنٹ (ملدا جلدا لفظ)",
+  "impostorTextUndercoverInfo": "خفیہ ایجنٹ وکھرا لفظ ݙیکھدا اے تے اون٘کوں آپݨے کردار دا پتہ نئیں۔",
+  "impostorTextVoteAgain": "دوبارہ ووٹ ݙیوو",
+  "impostorTextVotesCount": "{count} ووٹ",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingComplete": "ووٹ مک ڳئے۔",
+  "impostorTextVotingResults": "ووٹاں دے نتیجے",
+  "impostorTextVotingTie": "برابر: کوئی باہر نئیں تھیندا۔",
+  "lastPlayer": "آخری کھیڈاری",
+  "managePlayers": "کھیڈاری سنبھالو",
+  "managePlayersButton": "کھیڈاری سنبھالو",
+  "manageTeam": "ٹیم سنبھالو",
+  "mostLikelyUpper": "کین٘دے کرݨ دا امکان ودھ اے؟",
+  "myBets": "میݙیاں شرطاں:",
+  "nameTooLong": "ناں ۱۵ حرفاں توں لمبا نئیں تھی سڳدا",
+  "next": "اڳلا",
+  "nextChallenge": "اڳلا چیلنج",
+  "nextPlayer": "اڳلا کھیڈاری",
+  "noBetsYet": "اڃاں کوئی شرط نئیں",
+  "noChanges": "کوئی تبدیلی نئیں",
+  "placeYourBets": "آپݨیاں شرطاں لاوو!",
+  "playAgain": "دوبارہ کھیڈو",
+  "playerNameHint": "کھیڈاری دا ناں",
+  "playersLabel": "کھیڈاری:",
+  "playersReady": "{count, plural, =1{۱ کھیڈاری تیار} other{{count} کھیڈاری تیار}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playerWon": "{player} کھیڈ جت ڳیا",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "preferenceTitle": "تساں کیا پسند کریسو؟",
+  "previous": "پچھلا",
+  "privacyOptionsTooltip": "پرائیویسی دے طریقے",
+  "raceAboutToStart": "دوڑ شروع تھیوݨ آلی اے!",
+  "redTeam": "رتی ٹیم",
+  "rewardShop_balance": "بقیہ",
+  "rewardShop_billiards": "بلیئرڈ دی گیند",
+  "rewardShop_bowling": "باؤلنگ پن",
+  "rewardShop_bunny": "ایسٹر دا خرگوش",
+  "rewardShop_buy": "گھنّو",
+  "rewardShop_can": "سوڈے دا ڈبہ",
+  "rewardShop_controller": "کھیڈ دا کنٹرولر",
+  "rewardShop_dart": "ڈارٹ",
+  "rewardShop_disco": "ڈسکو گیند",
+  "rewardShop_fortuneWheel": "قسمت دا پہیا",
+  "rewardShop_gift": "سانتا کلاز",
+  "rewardShop_glass": "خالی گلاس",
+  "rewardShop_heel": "اوچی اڈی",
+  "rewardShop_horse": "گھوڑا",
+  "rewardShop_ice": "برف دا ٹکرا",
+  "rewardShop_images": "کھیڈاریاں دے آئیکن",
+  "rewardShop_impostor": "بہروپی",
+  "rewardShop_joker": "جوکر",
+  "rewardShop_linkedPlayers": "کھیڈاری جوڑو",
+  "rewardShop_manualIcons": "کھیڈاریاں دے آئیکن چݨو",
+  "rewardShop_nextRefresh": "{time} وچ نواں تھیسی",
+  "rewardShop_phone": "فون",
+  "rewardShop_pumpkin": "کدو",
+  "rewardShop_soda": "سوڈے دی بوتل",
+  "rewardShop_title": "انعام دی ہٹی",
+  "rouletteBlack": "کالا",
+  "rouletteBlackUpper": "کالا",
+  "rouletteColorResult": "رنگ: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "rouletteColumnOne": "کالم ۱",
+  "rouletteColumnThree": "کالم ۳",
+  "rouletteColumnTwo": "کالم ۲",
+  "rouletteEven": "جفت",
+  "rouletteEvenUpper": "جفت",
+  "rouletteFirstDozen": "۱–۱۲",
+  "rouletteGreen": "ساوا",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteOdd": "طاق",
+  "rouletteOddUpper": "طاق",
+  "roulettePayoutTwoToOne": "۲ دا ۱",
+  "rouletteRed": "رتا",
+  "rouletteRedUpper": "رتا",
+  "rouletteResult": "رولیٹ دا نتیجہ",
+  "rouletteSecondDozen": "۱۳–۲۴",
+  "rouletteThirdDozen": "۲۵–۳۶",
+  "secondsRemaining": "سیکنڈ بچے ہن",
+  "skipTimer": "ٹائمر چھوڑو",
+  "spinRoulette": "رولیٹ گھماؤ",
+  "startRace": "دوڑ شروع کرو",
+  "startTimer": "ٹائمر شروع کرو",
+  "suitBastos": "ڈنڈے",
+  "suitCopas": "پیالے",
+  "suitEspadas": "تلواراں",
+  "suitOros": "سکے",
+  "supportLicenses": "Wombo Combo دے بارے",
+  "supportOnlineProjects": "تساں میݙے پروجیکٹ آن لائن رکھݨ وچ مدد کر سڳدے ہو!",
+  "supportOpenLinkFailed": "لنک نئیں کھل سڳیا۔",
+  "supportOtherProjects": "ٻئے پروجیکٹ",
+  "supportProjectTooltip": "پروجیکٹ دی مدد کرو",
+  "tapAnywhereToContinue": "جاری رکھݨ لئی کتھائیں وی دباؤ",
+  "tapDiceToRoll": "پانسہ سٹݨ لئی\nاوندے اُتے دباؤ",
+  "tapToSkip": "چھوڑݨ لئی دباؤ",
+  "teams": "ٹیماں",
+  "thanksForPlaying": "Wombo Combo کھیڈݨ دا شکریہ!",
+  "timeUp": "ویلا مک ڳیا!",
+  "truthTitle": "سچ",
+  "truthUpper": "سچ",
+  "turnOf": "دی واری:",
+  "versusTextArmWrestle": "پنجہ لڑائی",
+  "versusTextArmWrestleInfo": "آپݨیاں کہنیاں مضبوط میز اُتے رکھو، ہتھ پھڑو تے ٻئے کھیڈاری دا ہتھ تھلے کرݨ دی کوشش کرو۔ جے درد تھیوے تاں جھٹ رک ون٘ڄو۔",
+  "versusTextBetPrompt": "تہاݙے خیال وچ کون جتسی؟ آپݨیاں شرطاں لاوو!",
+  "versusTextBlackjack": "بلیک جیک",
+  "versusTextBlackjackHit": "پتہ چاوو",
+  "versusTextBlackjackInfo": "ہر کھیڈاری کوں ٻہ پتے ملدن۔ ہور پتہ چاوو یا رک ون٘ڄو۔ ۲۱ یا اون٘دے توں گھٹ سبھ توں وݙا جوڑ جتسی۔",
+  "minigamesTitle": "نکیاں کھیڈاں",
+  "versusTextConnectFour": "ہک قطار وچ چار",
+  "versusTextConnectFourInfo": "ہک گوٹی کالم وچ سٹو۔ جتݨ لئی چار گوٹیاں ہک قطار، اوپر تھلے یا ترچھیاں لاوو۔",
+  "versusTextSlidingTicTacToe": "سرکݨ آلی ٹک ٹیک ٹو",
+  "versusTextSlidingTicTacToeInfo": "دونہاں کھیڈاریاں ترے ترے گوٹیاں رکھو، فیر پنج پنج چالاں تائیں ٹرو۔ آپݨی ہک گوٹی کسے وی خالی خانے وچ سرکاؤ۔ ہک قطار وچ ترے ہوون تاں جت۔ نئیں تاں اَٹھ اَٹھ واریاں پچھوں برابر۔",
+  "versusTextSelectPiece": "گوٹی چݨو",
+  "versusTextSelectDestination": "خالی خانہ چݨو",
+  "versusTextBrisca": "برسکا",
+  "versusTextBriscaInfo": "ہر کھیڈاری کوں ترے پتے، ترے بازیاں۔ سبھ توں وݙا حکم جتسی، نئیں تاں پہلے چلے رنگ دا سبھ توں وݙا پتہ جتسی۔ جتݨ آلا اڳلی بازی شروع کریسی۔\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. جیہڑا ودھ بازیاں جتے، او جتسی۔",
+  "versusTextBriscaTrump": "حکم",
+  "versusTextBriscaShowHand": "میݙے پتے ݙکھاؤ",
+  "versusTextBriscaNextTrick": "اڳلی بازی",
+  "versusTextSecretSum": "خفیہ جوڑ",
+  "versusTextSecretSumInfo": "ہر کھیڈاری لُک کے ۱ توں ۳ تائیں ہک نمبر چݨے تے دونہاں نمبراں دا جوڑ ۲ توں ۶ تائیں اندازہ لاوے۔ سبھ توں نیڑے اندازہ جتسی۔ برابر فرق ہووے تاں برابر۔",
+  "versusTextSecretNumber": "خفیہ نمبر",
+  "versusTextTotalGuess": "جوڑ دا اندازہ لاوو",
+  "versusTextConfirmChoice": "پکا کرو",
+  "versusTextBlackjackStand": "رک ون٘ڄو",
+  "versusTextBoardMatch": "---- تے ---- **** وچ مقابلہ کرسن",
+  "versusTextCard": "پتہ",
+  "versusTextCardMatch": "ہکو جہئے پتے",
+  "versusTextCardMatchCorrect": "ٹھیک! +1",
+  "versusTextCardMatchFalse": "غلط! -1",
+  "versusTextCardMatchInfo": "۲۰ سیکنڈ دونہاں پتے ݙیکھو۔ جݙاں دونہاں دی قیمت ہکو جہئی ہووے تاں ٻئے کھیڈاری توں پہلے آپݨا بٹن دباؤ۔ پہلے ٹھیک دباؤݨ نال ۱ پوائنٹ ملدا اے؛ وکھری قیمت اُتے دباؤݨ نال ۱ پوائنٹ گھٹدا اے۔ ودھ پوائنٹ آلا جتسی۔",
+  "versusTextCardMatchRound": "جوڑی",
+  "versusTextCardMatchTap": "ہکو جہئے!",
+  "versusTextCardRank": "درجہ",
+  "versusTextCell": "خانہ",
+  "versusTextClockPass": "فون ݙیوو",
+  "versusTextClockRunning": "ویلا لُکایا ڳیا اے۔ پنج سیکنڈاں دے جتنا نیڑے تھی سڳے روک ݙیوو۔",
+  "versusTextClockStart": "ٹائمر شروع کرو",
+  "versusTextClockStop": "روکو!",
+  "versusTextClockTarget": "نشانہ: 5.000 s",
+  "versusTextClover": "چڑی",
+  "versusTextCoin": "سکہ",
+  "versusTextCrown": "تاج",
+  "versusTextDanceDuel": "ناچ دا مقابلہ",
+  "versusTextDanceDuelInfo": "دونہاں ۲۰ سیکنڈ گروپ دے چݨے گیت یا تال اُتے نچو۔ ٻئے سارے جتݨ آلا چݨسن۔",
+  "versusTextDiamond": "اینٹ",
+  "versusTextDiceDuel": "پانسے دا مقابلہ",
+  "versusTextDiceDuelInfo": "ہر کھیڈاری ہک پانسہ سٹے۔ سبھ توں وݙا نمبر جتسی؛ ہکو جہئے نمبر تاں برابر۔",
+  "versusTextDiceRoll": "پانسہ سٹو",
+  "versusTextDraw": "برابر!",
+  "versusTextEmptyCell": "خالی",
+  "versusTextFaceDown": "منہ تھلے",
+  "versusTextFashionShow": "کیٹ واک دا مقابلہ",
+  "versusTextFashionShowInfo": "واری واری آپݨی سبھ توں وکھری کیٹ واک ݙکھاؤ۔ ہر ہک کوں ۲۰ سیکنڈ تائیں ملدے ہن۔ گروپ چنگی کیٹ واک لئی ووٹ ݙیسی۔",
+  "versusTextFlexibilityDuel": "لچک دا مقابلہ",
+  "versusTextFlexibilityDuelInfo": "گوݙے سِدھے رکھ کے کھلو تے پیر دیاں آڱلاں چھوہݨ دی کوشش کرو۔ جیہڑا گوݙے موڑے بنا دور تائیں پہنچے او جتسی۔ زور نہ لاوو۔",
+  "versusTextFloorRaceDuel": "تھلے دوڑ",
+  "versusTextFloorRaceDuelInfo": "صاف تے محفوظ فرش اُتے دونہاں پیر ملا کے تے ٻانہواں جسم دے نال رکھ کے لیٹو۔ کھلوݨ بنا نیڑے طے کیتی ہوئی آخری لکیر تائیں دوڑو۔ تکلیف تھیوے تاں رک ون٘ڄو۔",
+  "versusTextHeart": "پان",
+  "versusTextHigher": "وݙا",
+  "versusTextHigherContinue": "اڳلا پتہ",
+  "versusTextHigherCorrect": "ٹھیک!",
+  "versusTextHigherLower": "وݙا یا نکّا",
+  "versusTextHigherLowerInfo": "واری واری فون پھڑو۔ ہر کھیڈاری پنج وار اندازہ لاوے جو اڳلا پتہ وݙا ہوسی یا نکّا۔ اکّا سبھ توں وݙا اے؛ ودھ ٹھیک اندازے آلا جتسی۔",
+  "versusTextHigherPass": "فون ݙیوو",
+  "versusTextHigherProgress": "اندازہ",
+  "versusTextHigherReady": "میݙا پتہ ݙکھاؤ",
+  "versusTextHigherWrong": "غلط!",
+  "versusTextHighFive": "پھرتی دا مقابلہ",
+  "versusTextHighFiveInfo": "آپݨے ہتھ اڳوں کرو۔ ہر کھیڈاری کوں تِن موقعے ہن جو ٻئے کھیڈاری دے ہتھ ہٹاوݨ توں پہلے اون٘کوں چھو سکے۔ ہر کوشش پچھوں کردار بدل ݙیوو۔",
+  "versusTextJokeDuel": "بیکار لطیفے دا مقابلہ",
+  "versusTextJokeDuelInfo": "واری واری ہسے بنا بے وقوفی آلے لطیفے سݨاؤ۔ پہلا ہسݨ آلا ہارسی۔ جے کوئی نہ ہسے تاں گروپ سبھ توں مزے دار آلا چݨسی۔",
+  "versusTextLightFalseStart": "غلط شروع",
+  "versusTextLightFinished": "مک ڳیا",
+  "versusTextLightNoReaction": "کوئی ردِعمل نئیں",
+  "versusTextLightNow": "چلو!",
+  "versusTextLightPress": "دباؤ!",
+  "versusTextLightWait": "اڈیکو",
+  "versusTextLower": "نکّا",
+  "versusTextMatched": "مل ڳئے",
+  "versusTextMemory": "یاداشت",
+  "versusTextMemoryInfo": "ہکو جہئیاں جوڑیاں لبھو۔ ہک جوڑی لبھے تاں ہور ہک واری ملسی۔",
+  "versusTextObjectFlirtDuel": "چیز کوں پٹاوݨ دا مقابلہ",
+  "versusTextObjectFlirtDuelInfo": "ہر کھیڈاری کسے بے جان چیز، جیویں لیمپ یا تکیہ، دی مزے دار تے نویں طریقے نال تعریف کرے۔ گروپ سبھ توں مزے دار انداز لئی ووٹ ݙیسی۔",
+  "versusTextOddsEvens": "طاق یا جفت",
+  "versusTextOddsEvensInfo": "طاق یا جفت چݨو، فیر دونہاں ہکو ویلے ۰ توں ۵ تائیں آڱلاں ݙکھاؤ۔ انہاں دا جوڑ کر کے جتݨ آلا لبھو۔",
+  "versusTextParanormalStoryDuel": "پراسرار قصے",
+  "versusTextParanormalStoryDuelInfo": "ہر کھیڈاری آپݨا سبھ توں عجیب مافوق الفطرت یا پراسرار قصہ سݨاوے۔ گروپ سبھ توں اثر آلے قصے کوں ووٹ ݙیسی۔",
+  "versusTextPerfectTimer": "سہی سٹاپ واچ",
+  "versusTextPerfectTimerInfo": "ہر کھیڈاری خفیہ سٹاپ واچ لُک کے 5.000 سیکنڈ دے جتنا نیڑے تھی سڳے روک ݙیوے۔ واریاں دے وچ فون ݙیندے رہوو۔ سبھ توں نیڑے آلا جتسی۔",
+  "versusTextPoker": "۵ پتے آلا ڈرا پوکر",
+  "versusTextPokerDraw": "پتے پکے کرو",
+  "versusTextPokerIntro": "ہر کھیڈاری کوں پنج پتے ملدن تے او تِن تائیں بدل سڳدا اے۔ سبھ توں چنگا پتیاں دا جوڑ جتسی۔ واریاں دے وچ فون ݙیندے رہوو۔",
+  "versusTextPokerPass": "ݙتے ڳئے ناں آلے کھیڈاری کوں فون ݙیوو۔ صرف او آپݨے پتے ظاہر کرے۔",
+  "versusTextPokerReveal": "میݙے پتے ظاہر کرو",
+  "versusTextPokerSelection": "بدلݨ لئی تِن تائیں پتے چݨو، یا پنجے رکھو۔",
+  "versusTextPong": "ریٹرو پونگ",
+  "versusTextPongField": "کھڑا پونگ۔ اوپر یا تھلے آلی پٹی پاسیوں سرکاؤ۔",
+  "versusTextPongInfo": "ہر کھیڈاری فون دے آپݨے پاسے دی پٹی چلیندا اے۔ پہلے ۳ پوائنٹ گھنݨ آلا جتسی۔",
+  "versusTextPrecision": "ٹھیک نشانہ",
+  "versusTextPrecisionAttempt": "کوشش",
+  "versusTextPrecisionInfo": "دونہاں کھیڈاری آپݨا چلدا نشان وچکار دے جتنا نیڑے تھی سڳے روکن۔ ہر ہک کوں ۳ موقعے تے کل ۱۵ سیکنڈ ملدن۔ ہر کوشش ۱۰۰ تائیں پوائنٹ ݙیندی اے؛ سبھ توں ودھ کل پوائنٹ آلا جتسی۔",
+  "versusTextPrecisionLast": "آخری کوشش",
+  "versusTextPrecisionPoints": "پوائنٹ",
+  "versusTextPrecisionStop": "روکو!",
+  "versusTextPrecisionTarget": "چلدا نشان وچکار روکو",
+  "versusTextPushUpDuel": "پش اپ دا مقابلہ",
+  "versusTextPushUpDuelInfo": "دونہاں ۲۰ سیکنڈ وچ جتنے تھی سڳن ٹھیک طریقے نال پش اپ کرو۔ صرف پورے ٹھیک کیتے پش اپ ڳݨو؛ ودھ آلا جتسی۔ درد تھیوے تاں رک ون٘ڄو۔",
+  "versusTextRockPaper": "پتھر، کاغذ، قینچی",
+  "versusTextRockPaperInfo": "تِن دی ڳݨتی اُتے دونہاں پتھر، کاغذ یا قینچی ݙکھاؤ۔ تِن وچوں ٻہ جتݨ آلا جتسی۔",
+  "versusTextSpade": "حکم",
+  "versusTextSquatDuel": "اُٹھک بیٹھک دا مقابلہ",
+  "versusTextSquatDuelInfo": "دونہاں ۲۰ سیکنڈ وچ جتنی تھی سڳے ٹھیک طریقے نال اُٹھک بیٹھک کرو۔ صرف پوری ٹھیک کیتی اُٹھک بیٹھک ڳݨو؛ ودھ آلا جتسی۔ درد تھیوے تاں رک ون٘ڄو۔",
+  "versusTextStaring": "اکھاں وچ ݙیکھݨ دا مقابلہ",
+  "versusTextStaringInfo": "ہک ٻئے دیاں اکھاں وچ ݙیکھو۔ پہلا پلک مارݨ آلا یا ہسݨ آلا ہارسی۔",
+  "versusTextStart": "شروع کرو",
+  "versusTextTap": "دباؤ!",
+  "versusTextTapRace": "بٹن دباؤݨ دی دوڑ",
+  "versusTextTapRaceInfo": "دونہاں کھیڈاری ۱۰ سیکنڈ آپݨا بٹن جتنا چھیتی تھی سڳے دباؤ۔ سبھ توں ودھ پوائنٹ آلا جتسی۔",
+  "versusTextThumbWar": "انگوٹھے دی لڑائی",
+  "versusTextThumbWarInfo": "ہتھ پھڑو تے ٻئے کھیڈاری دا انگوٹھا تِن سیکنڈ دبا کے رکھݨ دی کوشش کرو۔",
+  "versusTextTicTacToe": "ٹک ٹیک ٹو",
+  "versusTextTicTacToeInfo": "واری واری کھیڈو۔ جتݨ لئی تِن دی قطار بݨاؤ۔",
+  "versusTextTrafficLight": "ٹریفک لائٹ",
+  "versusTextTrafficLightInfo": "ساوی بتی اڈیکو، فیر آپݨا بٹن دباؤ۔ رتی بتی اُتے دباؤݨ غلط شروع اے تے ہار اے۔ سبھ توں چھیتی ردِعمل آلا جتسی۔",
+  "versusTextTurn": "واری:",
+  "versusTextTwerkDuel": "ٹْوَرک دا مقابلہ",
+  "versusTextTwerkDuelInfo": "دونہاں کھیڈاری نکّا ٹْوَرک ناچ کرن۔ گروپ سبھ توں وکھرے ناچ لئی ووٹ ݙیسی؛ حصہ گھنݨ ضروری نئیں۔",
+  "versusTextVersus": "مقابلہ",
+  "versusTextVs": "VS",
+  "versusTextWanted": "لبھݨ",
+  "versusTextWantedFind": "لبھو",
+  "versusTextWantedInfo": "آپݨے علاقے وچ ۳۵ چل دیاں تصویراں وچوں ۳ ہکو جہئے آئیکن لبھو۔ پہلے ترے لبھݨ آلا جتسی۔ ۲۰ سیکنڈ پچھوں ودھ پوائنٹ آلا جتسی؛ برابر پوائنٹ تاں برابر۔",
+  "versusTextWins": "جت ڳیا!",
+  "volumeTooltip": "آواز",
+  "wait": "اڈیکو...",
+  "webLoadGamesFailed": "کھیڈاں لوڈ نئیں تھی سڳیاں۔ آپݨا انٹرنیٹ کنکشن ݙیکھو۔",
+  "whatDoYouPreferUpper": "تساں کیا پسند کریسو؟",
+  "yoNuncaUpper": "میں کݙاہیں نئیں...",
+  "rewardShop_reorderPlayers": "کھیڈاریاں دی ترتیب بدلو",
+  "rewardShop_statistics": "کھیڈ دے اعداد و شمار",
+  "rewardShop_bottleGame": "بوتل گھماؤ",
+  "rewardShop_playTime": "کھیڈݨ دا ویلا",
+  "rewardShop_features": "سہولتاں",
+  "gameStats_progress": "کھیڈ دی ترقی",
+  "gameStats_activity": "میں کتنا کھیڈیا؟",
+  "gameStats_time": "ویلا",
+  "gameStats_totalTime": "کل ویلا",
+  "gameStats_prompts": "سوال تے چیلنج",
+  "gameStats_gamesAndSpins": "کھیڈاں تے گھماؤ",
+  "gameStats_boardSpaces": "بورڈ دے خانے",
+  "gameStats_group": "میݙا گروپ",
+  "gameStats_groupSize": "گروپ دی ڳݨتی",
+  "gameStats_groupPlayers": "تساں کین٘دے نال کھیڈدے ہو؟",
+  "gameStats_averagePlayers": "کھیڈاریاں دی اوسط ڳݨتی",
+  "gameStats_noData": "اڃاں کوئی معلومات نئیں",
+  "gameStats_versusDraws": "مقابلے وچ برابر",
+  "gameStats_versusMatches": "مقابلے دے موڈ دے حساب نال کھیڈاں",
+  "gameStats_trackingNotice": "نویں کاؤنٹر ایں اپڈیٹ توں درج تھیسن۔",
+  "gameStats_spins": "گھماؤ",
+  "rouletteModeForFun": "موج مستی لئی"
+}

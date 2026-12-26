@@ -55,7 +55,13 @@ const Map<String, String> _catalogLanguageNames = <String, String>{
   'kpe': 'Kpelle',
   'ks': 'کٲشُر',
   'lua': 'Cilubà',
-  'vmw': 'Emakhuwa'
+  'vmw': 'Emakhuwa',
+  'lu': 'Kiluba',
+  'mg': 'Malagasy',
+  'shi': 'ⵜⴰⵛⵍⵃⵉⵜ / Taclḥit',
+  'skr': 'سرائیکی',
+  'tet': 'Tetun',
+  'tt': 'Татарча'
 };
 
 String? _selectedCatalog(String tag, Set<String> catalogs) =>

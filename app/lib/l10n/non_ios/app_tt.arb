@@ -1,0 +1,73 @@
+{
+  "@@locale": "tt",
+  "achievementDescription_wombo_combo_bottoms_up": "Барлык эчү биремнәрен ач.",
+  "achievementDescription_wombo_combo_rulebook": "Барлык кагыйдәләрне ач.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Төбенә кадәр",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo кагыйдәләр китабы",
+  "boardModeNormal": "Гадәти",
+  "boardModeWithAlcohol": "Алкоголь белән",
+  "cellRuleTitle": "Кагыйдә",
+  "cheers": "Сәламәтлек өчен 🍻",
+  "communistRoundContent": "КОММУНИСТИК РАУНД ☭, бер уенчы эчәргә тиеш булса, барысы да эчә",
+  "communistRoundTitle": "КОММУНИСТИК РАУНД!",
+  "drinkActionTitle": "Эчеп бетер!",
+  "drinkForEachMissing": "Һәр табалмаганың өчен бер йотым эч",
+  "drinkingRules": "Эчү кагыйдәләре",
+  "drinksHidalgos": "{count, plural, =1{1 СТАКАН ЭЧ} other{{count} СТАКАН ЭЧ}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{1 ЙОТЫМ ЭЧ} other{{count} ЙОТЫМ ЭЧ}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Эч!",
+  "everyoneDrinks": "Барысы да эчә!",
+  "everyoneFinishesDrink": "Барысы да үз эчемлеген эчеп бетерә!",
+  "frikiQuestionPenalty": "Берәр җавап таба алмаган яки кабатлаган кеше эчемлеген эчеп бетерә",
+  "hidalgoCount": "{count, plural, =1{1 стакан} other{{count} стакан}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "Оттырган команда эчә",
+  "preferenceExplanation": "Барысы да җавап бирә, азчылык эчә",
+  "selectedPlayerDrinks": "Сайланган уенчы эчә",
+  "sipCount": "{count, plural, =1{1 йотым} other{{count} йотым}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "Моны эшләгәннәр яки үзләре моны кичергәннәр эчә! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{БҮЛЕП БИРҮ ӨЧЕН 1 СТАКАН ОТА} other{БҮЛЕП БИРҮ ӨЧЕН {count} СТАКАН ОТА}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{БҮЛЕП БИРҮ ӨЧЕН 1 ЙОТЫМ ОТА} other{БҮЛЕП БИРҮ ӨЧЕН {count} ЙОТЫМ ОТА}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rouletteModeShots": "Шотлар"
+}

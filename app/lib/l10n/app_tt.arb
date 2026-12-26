@@ -1,0 +1,589 @@
+{
+  "@@locale": "tt",
+  "achievementDescription_christmas_list_switch": "Раштуа вакытында бер уенчыны Кыш бабайның тәртипле һәм тәртипсез балалар исемлекләре арасында күчер.",
+  "achievementDescription_countdown_100": "Кире санауның 100 биремен ач.",
+  "achievementDescription_countdown_300": "Кире санауның 300 биремен ач.",
+  "achievementDescription_countdown_all": "Кире санауның барлык биремнәрен ач.",
+  "achievementDescription_daredevil_100": "100 бирем ач.",
+  "achievementDescription_daredevil_all": "Барлык биремнәрне ач.",
+  "achievementDescription_easter_eggs": "Пасха вакытында яшерелгән җиде йомырканы да тап.",
+  "achievementDescription_filthy_rich": "Берьюлы 1 000 очко тупла.",
+  "achievementDescription_generic_321_played": "3, 2, 1...! уйна.",
+  "achievementDescription_generic_all_played": "Барлык уен режимнарын сынап кара.",
+  "achievementDescription_generic_impostor_played": "Ялганчы уенын бер тапкыр уйна.",
+  "achievementDescription_generic_most_likely_played": "Кемнең ихтималы зуррак? уенын уйна.",
+  "achievementDescription_generic_never_played": "Мин беркайчан да... уенын уйна.",
+  "achievementDescription_generic_teams_played": "Команда биремнәре уенын уйна.",
+  "achievementDescription_generic_terrible_played": "Коточкыч сайлаулар уенын уйна.",
+  "achievementDescription_generic_truth_dare_played": "Дөреслек яки бирем уенын уйна.",
+  "achievementDescription_generic_versus_played": "Ярыш уенын бер тапкыр уйна.",
+  "achievementDescription_halloween_jokers": "Ике колодадагы дүрт Хэллоуин джокерын да ач.",
+  "achievementDescription_horse_race_four_suits": "Дүрт мастьның һәрберсе белән җиң.",
+  "achievementDescription_horse_race_played": "Ат чабышын башла.",
+  "achievementDescription_impostor_100": "Ялганчы уенында гади уенчыларның 100 төрле сүзен ач.",
+  "achievementDescription_impostor_all": "Ялганчы уенында гади уенчыларның барлык сүзләрен ач.",
+  "achievementDescription_impostor_role_master": "Ялганчы уенында бер үк уенчы белән гади уенчы, ялганчы һәм яшерен агент ролендә җиң.",
+  "achievementDescription_minigame_explorer": "Галереядагы барлык мини-уеннарны уйна.",
+  "achievementDescription_most_likely_legend": "Кемнең ихтималы зуррак? уенындагы барлык сорауларны ач.",
+  "achievementDescription_never_100": "Мин беркайчан да... уенындагы 100 җөмләне ач.",
+  "achievementDescription_never_300": "Мин беркайчан да... уенындагы 300 җөмләне ач.",
+  "achievementDescription_never_500": "Мин беркайчан да... уенындагы 500 җөмләне ач.",
+  "achievementDescription_never_all": "Мин беркайчан да... уенындагы барлык җөмләләрне ач.",
+  "achievementDescription_roulette_master_of_gambling": "Рулеткада нульгә акча куеп җиң.",
+  "achievementDescription_roulette_place_your_bets": "Рулетканы бер тапкыр уйна.",
+  "achievementDescription_team_challenge_champion": "Барлык команда биремнәрен ач.",
+  "achievementDescription_terrible_decisions_expert": "Барлык коточкыч сайлауларны ач.",
+  "achievementDescription_truth_seeker": "Барлык дөреслек сорауларын ач.",
+  "achievementDescription_wombo_combo_champion": "Wombo Combo уенын ахырга кадәр уйна.",
+  "achievementDescription_wombo_combo_geek": "Мәгълүматка кагылышлы барлык сорауларны ач.",
+  "achievementEasterEgg": "Яшерен Пасха йомыркасы",
+  "achievementsCount": "Ачылган: {completed} / {total}",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "achievementsLoadError": "Алгарышны йөкләп булмады.",
+  "achievementsLocked": "Ябык",
+  "achievementsPlayUnavailable": "Google Play Games әлегә эшләми. Казанышларыңны монда карый аласың.",
+  "achievementsRefreshProgress": "Алгарышны яңарту",
+  "achievementsTitle": "Казанышлар",
+  "achievementsUnlocked": "Ачык",
+  "achievementTitle_christmas_list_switch": "Раштуа: Тәртипле яки тәртипсез?",
+  "achievementTitle_countdown_100": "3, 2, 1...!: Яңа уенчы",
+  "achievementTitle_countdown_300": "3, 2, 1...!: Оста",
+  "achievementTitle_countdown_all": "3, 2, 1...!: Легенда",
+  "achievementTitle_daredevil_100": "Дөреслек яки бирем: Кыю уенчы",
+  "achievementTitle_daredevil_all": "Дөреслек яки бирем: Кыю уенчы II",
+  "achievementTitle_easter_eggs": "Пасха: Йомырка эзләүче",
+  "achievementTitle_filthy_rich": "Искиткеч бай",
+  "achievementTitle_generic_321_played": "3, 2, 1...!: Кире санау башланды",
+  "achievementTitle_generic_all_played": "Кичә уеннарын эзләүче",
+  "achievementTitle_generic_impostor_played": "Ялганчы: Шик астында",
+  "achievementTitle_generic_most_likely_played": "Кемнең ихтималы зуррак?: Беренче сайлау",
+  "achievementTitle_generic_never_played": "Мин беркайчан да...: Беренче раунд",
+  "achievementTitle_generic_teams_played": "Команда биремнәре: Команда уенчысы",
+  "achievementTitle_generic_terrible_played": "Коточкыч сайлаулар: Авыр сайлау",
+  "achievementTitle_generic_truth_dare_played": "Дөреслек яки бирем: Синең чиратың",
+  "achievementTitle_generic_versus_played": "Ярыш: Беренче ярыш",
+  "achievementTitle_halloween_jokers": "Кыямәтнең дүрт джокеры",
+  "achievementTitle_horse_race_four_suits": "Ат чабышы: Дүрт масть",
+  "achievementTitle_horse_race_played": "Ат чабышы: Старт сызыгы",
+  "achievementTitle_impostor_100": "Ялганчы: Алдау остасы",
+  "achievementTitle_impostor_all": "Ялганчы: Легенда",
+  "achievementTitle_impostor_role_master": "Барлык рольләр остасы",
+  "achievementTitle_minigame_explorer": "Мини-уеннарны эзләүче",
+  "achievementTitle_most_likely_legend": "Кемнең ихтималы зуррак? легендасы",
+  "achievementTitle_never_100": "Мин беркайчан да...: Яңа уенчы",
+  "achievementTitle_never_300": "Мин беркайчан да...: Даими уенчы",
+  "achievementTitle_never_500": "Мин беркайчан да...: Оста",
+  "achievementTitle_never_all": "Мин беркайчан да...: Легенда",
+  "achievementTitle_roulette_master_of_gambling": "Рулетка: Отышлы уен остасы",
+  "achievementTitle_roulette_place_your_bets": "Рулетка: Ставка яса",
+  "achievementTitle_team_challenge_champion": "Команда биремнәре чемпионы",
+  "achievementTitle_terrible_decisions_expert": "Коточкыч сайлаулар остасы",
+  "achievementTitle_truth_seeker": "Дөреслек яки бирем: Дөреслек эзләүче",
+  "achievementTitle_wombo_combo_champion": "Wombo Combo чемпионы",
+  "achievementTitle_wombo_combo_geek": "Wombo Combo белдеге",
+  "add": "Өстәү",
+  "addNamesHint": "Исемнәр өстәү",
+  "addNamesUnlockModes": "Күбрәк режим, бирем һәм сорау ачу өчен уенчылар өстә",
+  "adultWarning": "Бу кушымтада олыларга кагылышлы темалар һәм алкоголь турында сүзләр бар. Ул бары тик балигъ булганнар өчен.",
+  "appearanceApply": "Куллану",
+  "appearanceBlue": "Зәңгәр",
+  "appearanceButton": "{n} төймәсе",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "appearanceDarkMode": "Караңгы режим",
+  "appearanceEventInterface": "Вакыйга интерфейсы",
+  "appearanceGreen": "Яшел",
+  "appearanceInvalidColor": "Ак һәм кара төсләр рөхсәт ителми.",
+  "appearanceLightColor": "Якты интерфейс төсе",
+  "appearanceNormalOnly": "Гадәти интерфейска гына кагыла; вакыйгалар үз төсләрен саклый.",
+  "appearanceRed": "Кызыл",
+  "appearanceTitle": "Тышкы күренеш",
+  "appStartupFailed": "Wombo Combo эшләтеп җибәрелмәде.\n{error}",
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "back": "Артка",
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "betOnWinningHorse": "Җиңәр дип уйлаган атка акча куй",
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "blueTeam": "Зәңгәр команда",
+  "bugReportAdditionalInfoHint": "Нәрсә булды? Нәрсә булыр дип көттең?",
+  "bugReportAdditionalInfoLabel": "Өстәмә мәгълүмат",
+  "bugReportCategoryFunctionality": "Эшләве",
+  "bugReportCategoryOther": "Башка",
+  "bugReportCategoryTranslation": "Тәрҗемә",
+  "bugReportDiagnosticsNote": "Хәзерге экранның техник мәгълүматлары автоматик рәвештә өстәлә. Уенчыларның исемнәре өстәлми.",
+  "bugReportSend": "Хәбәрне җибәрү",
+  "bugReportSendFailed": "Хәбәрне җибәреп булмады",
+  "bugReportSendFailedCopied": "Җибәреп булмады. Хәбәр алмашу буферына күчерелде.",
+  "bugReportSending": "Җибәрелә…",
+  "bugReportSent": "Хәбәр уңышлы җибәрелде",
+  "bugReportTitle": "Хата турында хәбәр итү",
+  "bugReportTypeLabel": "Хата төре",
+  "cellChallengeTitle": "Бирем",
+  "cellGeekQuestionTitle": "Белем соравы",
+  "cellLabel": "Шакмак:",
+  "cellNumber": "{number} шакмагы",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "Үзгәрешләр автоматик рәвештә саклана",
+  "choose": "Сайла:",
+  "christmasGoodTeam": "Тәртипле балалар",
+  "christmasNaughtyTeam": "Тәртипсез балалар",
+  "congratulations": "Котлыйбыз!",
+  "continueButton": "Дәвам итү",
+  "currentPlayers": "Хәзерге уенчылар ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dareUpper": "БИРЕМ",
+  "deck": "Колода",
+  "deckCards": "{count, plural, =0{0 карта} =1{1 карта} other{{count} карта}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "discards": "Ташланган карталар",
+  "drawCard": "Карта алу",
+  "duplicateName": "Бу исем инде бар",
+  "empty": "Буш",
+  "enterName": "Исем керт",
+  "everyoneWins": "Барысы да җиңде!",
+  "firstPlayer": "Беренче уенчы",
+  "fortuneWheel": "Бәхет тәгәрмәче",
+  "game321Drink": "3, 2, 1...!",
+  "gameBoardNotConfigured": "Хата: Уен тактасы көйләнмәгән",
+  "gameDrinkRoulette": "Рулетка",
+  "gameHorseRace": "Ат чабышы",
+  "gameImpostor": "Ялганчы",
+  "gameMostLikely": "Кемнең ихтималы зуррак?",
+  "gameTerribleDecisions": "Коточкыч сайлаулар",
+  "gameTruthDare": "Дөреслек яки бирем",
+  "gameWomboCombo": "Wombo Combo",
+  "gameYoNunca": "Мин беркайчан да...",
+  "homeWidgetFirstLaunch": "Виджетны эшләтү өчен кушымтаны бер тапкыр ач",
+  "horseRaceProgressA11y": "{suit}: {total} этаптан {position}",
+  "@horseRaceProgressA11y": {
+    "placeholders": {
+      "suit": {
+        "type": "String"
+      },
+      "position": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextAllImpostorsFound": "Барлык ялганчылар табылды!",
+  "impostorTextAtLeastThree": "Кимендә 3 уенчы кирәк.",
+  "impostorTextBeginDiscussion": "Фикер алышуны башлау",
+  "impostorTextChooseElimination": "Кемне уеннан чыгарырга икәнен сайла. Үзеңә тавыш бирә алмыйсың.",
+  "impostorTextConfirmVote": "Тавышны раслау",
+  "impostorTextDescribeWords": "Сүзләрнең үзләрен әйтмичә, тасвирлап бирегез. Кемнең алдашканын табыгыз.",
+  "impostorTextEliminatedPlayer": "Уеннан чыгарылган уенчы",
+  "impostorTextEveryonesRoles": "Барысының да рольләре",
+  "impostorTextFinishRevealRoles": "Тәмамлау һәм рольләрне ачу",
+  "impostorTextFirstToSpeak": "Беренче сөйләүче",
+  "impostorTextGameOver": "Уен тәмам",
+  "impostorTextHideCard": "Картаны яшерү",
+  "impostorTextImpostor": "Ялганчы",
+  "impostorTextImpostorCard": "Син — ялганчы. Беркем дә белеп алмасын!",
+  "@impostorTextImpostorCard": {
+    "description": "Social deduction / bluffing game: the impostor must avoid being recognized by other players. 'Blend in' means act inconspicuously, not physically mix substances."
+  },
+  "impostorTextImpostorCounter": "Ялганчылар (сүзсез)",
+  "impostorTextImpostorsWin": "Ялганчылар саны калган уенчылар санына тигез яки күбрәк.",
+  "impostorTextKeyWords": "Ачкыч сүзләр",
+  "impostorTextKeyWordsInfo": "Һәр ике гади уенчыга иң күбе бер ачкыч сүз (өчкә кадәр). Сүзләр бүленә: һәр уенчы бер генә карта ала.",
+  "impostorTextManualVotingInfo": "Ничек тавыш бирергә икәнен үзегез хәл итегез. Кушымта бу тавышларны җыймый.",
+  "impostorTextMultipleRounds": "Берничә тавыш бирү раунды",
+  "impostorTextMultipleRoundsInfo": "Барлык ялганчылар табылганчы яки алар саны калган башка уенчылар санына тигез булганчы кабатлагыз.",
+  "impostorTextNewGame": "Яңа уен",
+  "impostorTextNextPlayer": "Киләсе уенчы",
+  "impostorTextNextRound": "Киләсе раунд",
+  "impostorTextPassTo": "Кемгә тапшырырга:",
+  "impostorTextPassVoter": "Җайланманы тавыш бирүчегә тапшыр. Башка беркем дә аның сайлавын күрмәсен.",
+  "impostorTextPlayerCount": "{count} уенчы",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRegular": "Гади",
+  "impostorTextRevealCard": "Картаны ачу",
+  "impostorTextRoleLimits": "Ялганчылар: уенчыларның яртысыннан азрак. Ялганчылар һәм яшерен агентлар бергә: уенчыларның күп дигәндә яртысы.",
+  "impostorTextRoleValue": "Роль: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextRoundNumber": "{round} раунды",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextSecretCard": "Синең яшерен картаң",
+  "impostorTextSecretVoting": "Яшерен тавыш бирү",
+  "impostorTextSecretVotingInfo": "Һәр уенчы яшерен рәвештә тавыш бирә.",
+  "impostorTextSeeFinalResult": "Соңгы нәтиҗәне карау",
+  "impostorTextSetUpGame": "Уенны көйләү",
+  "impostorTextShowCandidates": "Кандидатларны күрсәтү",
+  "impostorTextStartError": "Уенны башлап булмады. Көйләүләрне тикшер.",
+  "impostorTextStartGame": "Уенны башлау",
+  "impostorTextStartSecretVoting": "Яшерен тавыш бирүне башлау",
+  "impostorTextTimeToGiveClues": "Киңәшләр бирү вакыты!",
+  "impostorTextUndercover": "Яшерен агент",
+  "impostorTextUndercoverCounter": "Яшерен агентлар (охшаш сүз)",
+  "impostorTextUndercoverInfo": "Яшерен агент башка сүз күрә һәм үз ролен белми.",
+  "impostorTextVoteAgain": "Кабат тавыш бирү",
+  "impostorTextVotesCount": "{count} тавыш",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingComplete": "Тавыш бирү тәмамланды.",
+  "impostorTextVotingResults": "Тавыш бирү нәтиҗәләре",
+  "impostorTextVotingTie": "Тигез исәп: беркем дә уеннан чыкмый.",
+  "lastPlayer": "Соңгы уенчы",
+  "managePlayers": "Уенчылар белән идарә итү",
+  "managePlayersButton": "Уенчылар белән идарә итү",
+  "manageTeam": "Команда белән идарә итү",
+  "mostLikelyUpper": "КЕМНЕҢ ИХТИМАЛЫ ЗУРРАК?",
+  "myBets": "Минем ставкалар:",
+  "nameTooLong": "Исем 15 символдан озынрак була алмый",
+  "next": "Алга",
+  "nextChallenge": "Киләсе бирем",
+  "nextPlayer": "Киләсе уенчы",
+  "noBetsYet": "Әлегә ставкалар юк",
+  "noChanges": "ҮЗГӘРЕШЛӘР ЮК",
+  "placeYourBets": "Ставкалар ясагыз!",
+  "playAgain": "Кабат уйнау",
+  "playerNameHint": "Уенчы исеме",
+  "playersLabel": "Уенчылар:",
+  "playersReady": "{count, plural, =1{1 уенчы әзер} other{{count} уенчы әзер}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playerWon": "{player} уенда җиңде",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "preferenceTitle": "Кайсын сайлар идең?",
+  "previous": "Алдагы",
+  "privacyOptionsTooltip": "Хосусыйлык көйләүләре",
+  "raceAboutToStart": "Чабыш хәзер башланачак!",
+  "redTeam": "Кызыл команда",
+  "rewardShop_balance": "Баланс",
+  "rewardShop_billiards": "Бильярд шары",
+  "rewardShop_bowling": "Боулинг кеглясы",
+  "rewardShop_bunny": "Пасха куяны",
+  "rewardShop_buy": "Сатып алу",
+  "rewardShop_can": "Газлы эчемлек савыты",
+  "rewardShop_controller": "Уен контроллеры",
+  "rewardShop_dart": "Дартс угы",
+  "rewardShop_disco": "Диско шары",
+  "rewardShop_fortuneWheel": "Бәхет тәгәрмәче",
+  "rewardShop_gift": "Кыш бабай",
+  "rewardShop_glass": "Буш стакан",
+  "rewardShop_heel": "Биек үкчә",
+  "rewardShop_horse": "Ат",
+  "rewardShop_ice": "Боз кубы",
+  "rewardShop_images": "Уенчыларның билгеләре",
+  "rewardShop_impostor": "Ялганчы",
+  "rewardShop_joker": "Джокер",
+  "rewardShop_linkedPlayers": "Уенчыларны бәйләү",
+  "rewardShop_manualIcons": "Уенчы билгеләрен сайлау",
+  "rewardShop_nextRefresh": "{time} соң яңартыла",
+  "rewardShop_phone": "Телефон",
+  "rewardShop_pumpkin": "Кабак",
+  "rewardShop_soda": "Газлы эчемлек шешәсе",
+  "rewardShop_title": "Бүләкләр кибете",
+  "rouletteBlack": "Кара",
+  "rouletteBlackUpper": "КАРА",
+  "rouletteColorResult": "Төс: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "rouletteColumnOne": "1 нче багана",
+  "rouletteColumnThree": "3 нче багана",
+  "rouletteColumnTwo": "2 нче багана",
+  "rouletteEven": "Җөп",
+  "rouletteEvenUpper": "ҖӨП",
+  "rouletteFirstDozen": "1–12",
+  "rouletteGreen": "Яшел",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteOdd": "Так",
+  "rouletteOddUpper": "ТАК",
+  "roulettePayoutTwoToOne": "2 гә 1",
+  "rouletteRed": "Кызыл",
+  "rouletteRedUpper": "КЫЗЫЛ",
+  "rouletteResult": "Рулетка нәтиҗәсе",
+  "rouletteSecondDozen": "13–24",
+  "rouletteThirdDozen": "25–36",
+  "secondsRemaining": "секунд калды",
+  "skipTimer": "Таймерны үткәреп җибәрү",
+  "spinRoulette": "Рулетканы әйләндерү",
+  "startRace": "Чабышны башлау",
+  "startTimer": "Таймерны башлау",
+  "suitBastos": "Таяклар",
+  "suitCopas": "Кубоклар",
+  "suitEspadas": "Кылычлар",
+  "suitOros": "Тәңкәләр",
+  "supportLicenses": "Wombo Combo турында",
+  "supportOnlineProjects": "Проектларымны онлайн тотарга ярдәм итә аласың!",
+  "supportOpenLinkFailed": "Сылтаманы ачып булмады.",
+  "supportOtherProjects": "Башка проектлар",
+  "supportProjectTooltip": "Проектны хуплау",
+  "tapAnywhereToContinue": "Дәвам итү өчен теләсә кая бас",
+  "tapDiceToRoll": "Кубикка бас\nһәм аны ыргыт",
+  "tapToSkip": "Үткәрү өчен бас",
+  "teams": "Командалар",
+  "thanksForPlaying": "Wombo Combo уйнавың өчен рәхмәт!",
+  "timeUp": "Вакыт бетте!",
+  "truthTitle": "Дөреслек",
+  "truthUpper": "ДӨРЕСЛЕК",
+  "turnOf": "Чират:",
+  "versusTextArmWrestle": "Кул көрәше",
+  "versusTextArmWrestleInfo": "Терсәкләрегезне нык өстәлгә куегыз, кулга-кул тотынышыгыз һәм көндәшегезнең кулын аска төшерергә тырышыгыз. Авырта башласа, шунда ук туктагыз.",
+  "versusTextBetPrompt": "Кем җиңәр дип уйлыйсың? Ставка яса!",
+  "versusTextBlackjack": "Блэкджек",
+  "versusTextBlackjackHit": "Карта алу",
+  "versusTextBlackjackInfo": "Һәр уенчы ике карта ала. Тагын ал яки тукта. Суммасы 21 дән артмаган иң зур сан җиңә.",
+  "minigamesTitle": "Мини-уеннар",
+  "versusTextConnectFour": "Рәттә дүртәү",
+  "versusTextConnectFourInfo": "Фишканы баганага төшер. Җиңү өчен дүрт фишканы горизонталь, вертикаль яки диагональ буйлап тез.",
+  "versusTextSlidingTicTacToe": "Күчмә крестик-ноликлар",
+  "versusTextSlidingTicTacToeInfo": "Һәр уенчы өч фишка куя, аннары бишәр йөрешкә кадәр ясый. Үз фишкаңның берсен теләсә кайсы буш шакмакка күчер. Рәттә өчәү булса, җиңәсең. Югыйсә, сигезәр йөрештән соң — тигез исәп.",
+  "versusTextSelectPiece": "Фишка сайлау",
+  "versusTextSelectDestination": "Буш шакмак сайлау",
+  "versusTextBrisca": "Бриска",
+  "versusTextBriscaInfo": "Һәр уенчыга өч карта, өч йөреш. Иң зур козырь җиңә; ул булмаса, беренче йөргән мастьның иң зур картасы җиңә. Җиңүче киләсе йөрешне башлый.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Иң күп йөреш откан уенчы җиңә.",
+  "versusTextBriscaTrump": "Козырь",
+  "versusTextBriscaShowHand": "Карталарымны күрсәтү",
+  "versusTextBriscaNextTrick": "Киләсе йөреш",
+  "versusTextSecretSum": "Яшерен сумма",
+  "versusTextSecretSumInfo": "Һәр уенчы яшерен рәвештә 1 дән 3 кә кадәр бер сан сайлый һәм ике санның суммасын 2 дән 6 га кадәр фаразлый. Суммага иң якын фараз җиңә. Аерма тигез булса, тигез исәп.",
+  "versusTextSecretNumber": "Яшерен сан",
+  "versusTextTotalGuess": "Сумманы фаразлау",
+  "versusTextConfirmChoice": "Раслау",
+  "versusTextBlackjackStand": "Туктау",
+  "versusTextBoardMatch": "---- һәм ---- **** уенында ярыша",
+  "versusTextCard": "Карта",
+  "versusTextCardMatch": "Бер үк карталар",
+  "versusTextCardMatchCorrect": "Дөрес! +1",
+  "versusTextCardMatchFalse": "Хата! -1",
+  "versusTextCardMatchInfo": "20 секунд дәвамында ике картаны күзәт. Икесенең дә бәясе бер үк булганда, көндәшеңнән алдарак төймәңә бас. Беренче дөрес басу 1 очко өсти; бәяләр төрле булганда басу 1 очко ала. Иң күп очко җыйган җиңә.",
+  "versusTextCardMatchRound": "Пар",
+  "versusTextCardMatchTap": "ТУРЫ КИЛДЕ!",
+  "versusTextCardRank": "дәрәҗә",
+  "versusTextCell": "Шакмак",
+  "versusTextClockPass": "Телефонны аңа тапшыр:",
+  "versusTextClockRunning": "Вакыт күрсәтелми. Биш секундка мөмкин кадәр якын туктат.",
+  "versusTextClockStart": "Таймерны башлау",
+  "versusTextClockStop": "ТУКТАТ!",
+  "versusTextClockTarget": "Максат: 5.000 с",
+  "versusTextClover": "трефа",
+  "versusTextCoin": "тәңкә",
+  "versusTextCrown": "таҗ",
+  "versusTextDanceDuel": "Бию баттлы",
+  "versusTextDanceDuelInfo": "Икегез дә төркем сайлаган җырга яки ритмга 20 секунд биегез. Калганнар җиңүчене сайлый.",
+  "versusTextDiamond": "бубна",
+  "versusTextDiceDuel": "Кубиклар ярышы",
+  "versusTextDiceDuelInfo": "Һәр уенчы бер кубик ыргыта. Иң зур сан җиңә; саннар бер үк булса, тигез исәп.",
+  "versusTextDiceRoll": "Кубик ыргыту",
+  "versusTextDraw": "Тигез исәп!",
+  "versusTextEmptyCell": "буш",
+  "versusTextFaceDown": "аркасы белән өскә",
+  "versusTextFashionShow": "Дефиле ярышы",
+  "versusTextFashionShowInfo": "Чиратлашып иң оригиналь подиум йөрешегезне күрсәтегез. Һәрберегезгә 20 секундка кадәр бирелә. Төркем иң яхшы дефилега тавыш бирә.",
+  "versusTextFlexibilityDuel": "Сыгылучанлык ярышы",
+  "versusTextFlexibilityDuelInfo": "Тезләрегезне бөкмичә басыгыз һәм аяк бармакларына кагылырга тырышыгыз. Тезләрен бөкмичә ераграк сузылган уенчы җиңә. Үзегезне көчләмичә сузылыгыз.",
+  "versusTextFloorRaceDuel": "Идәндә ярыш",
+  "versusTextFloorRaceDuelInfo": "Буш, куркынычсыз идәнгә аякларыгызны кушып, кулларыгызны гәүдә буйлап куеп ятыгыз. Тормыйча якындагы килешенгән финиш сызыгына ярышыгыз. Уңайсызлык сизсәгез, туктагыз.",
+  "versusTextHeart": "черви",
+  "versusTextHigher": "Югарырак",
+  "versusTextHigherContinue": "Киләсе карта",
+  "versusTextHigherCorrect": "Дөрес!",
+  "versusTextHigherLower": "Югарырак яки түбәнрәк",
+  "versusTextHigherLowerInfo": "Телефонны чиратлашып алыгыз. Һәр уенчы биш тапкыр киләсе картаның югарырак яки түбәнрәк буласын фаразлый. Туз иң зур карта; иң күп дөрес фараз ясаган җиңә.",
+  "versusTextHigherPass": "Телефонны аңа тапшыр:",
+  "versusTextHigherProgress": "Фараз",
+  "versusTextHigherReady": "Картамны күрсәтү",
+  "versusTextHigherWrong": "Дөрес түгел!",
+  "versusTextHighFive": "Реакция ярышы",
+  "versusTextHighFiveInfo": "Кулларыгызны сузыгыз. Һәр уенчының көндәше кулын тартып алганчы кагылырга өч омтылышы бар. Һәр омтылыштан соң рольләрне алмаштырыгыз.",
+  "versusTextJokeDuel": "Начар мәзәкләр ярышы",
+  "versusTextJokeDuelInfo": "Чиратлашып көлмичә мәгънәсез мәзәкләр сөйләгез. Беренче булып көлгән уенчы оттыра. Икесе дә көлмәсә, төркем иң көлкелесен сайлый.",
+  "versusTextLightFalseStart": "Фальстарт",
+  "versusTextLightFinished": "Тәмам",
+  "versusTextLightNoReaction": "Реакция юк",
+  "versusTextLightNow": "БАШЛА!",
+  "versusTextLightPress": "БАС!",
+  "versusTextLightWait": "КӨТ",
+  "versusTextLower": "Түбәнрәк",
+  "versusTextMatched": "туры килде",
+  "versusTextMemory": "Хәтер",
+  "versusTextMemoryInfo": "Бер үк парларны тап. Пар тапсаң, тагын бер йөреш аласың.",
+  "versusTextObjectFlirtDuel": "Предмет белән флирт ярышы",
+  "versusTextObjectFlirtDuelInfo": "Һәр уенчы җансыз предметка, мәсәлән, лампага яки мендәргә, шаян, иҗади комплимент әйтә. Төркем иң көлкеле чыгышка тавыш бирә.",
+  "versusTextOddsEvens": "Так яки җөп",
+  "versusTextOddsEvensInfo": "Так яки җөп сайлагыз, аннары икегез дә берьюлы 0 дән 5 кә кадәр бармак күрсәтегез. Җиңүчене табу өчен саннарны кушыгыз.",
+  "versusTextParanormalStoryDuel": "Серле вакыйгалар",
+  "versusTextParanormalStoryDuelInfo": "Һәр уенчы иң сәер гадәттән тыш яки серле вакыйгасын сөйли. Төркем иң тәэсирле вакыйгага тавыш бирә.",
+  "versusTextPerfectTimer": "Камил секундомер",
+  "versusTextPerfectTimerInfo": "Һәр уенчы яшерен секундомерны башкаларга күрсәтмичә 5.000 секундка мөмкин кадәр якын туктатырга тиеш. Чиратлар арасында телефонны тапшырыгыз. Иң якын нәтиҗә җиңә.",
+  "versusTextPoker": "5 карталы алмашу покеры",
+  "versusTextPokerDraw": "Карталарны раслау",
+  "versusTextPokerIntro": "Һәр уенчы биш карта ала һәм өчкә кадәр картаны алмаштыра ала. Иң яхшы комбинация җиңә. Чиратлар арасында телефонны тапшырыгыз.",
+  "versusTextPokerPass": "Телефонны исеме күрсәтелгән уенчыга тапшыр. Карталарын ул гына ачарга тиеш.",
+  "versusTextPokerReveal": "Карталарымны ачу",
+  "versusTextPokerSelection": "Алмаштыру өчен өчкә кадәр карта сайла яки бишесен дә калдыр.",
+  "versusTextPong": "Ретро Понг",
+  "versusTextPongField": "Вертикаль Понг. Өске яки аскы тактаны горизонталь күчер.",
+  "versusTextPongInfo": "Һәр уенчы телефонның үз ягындагы тактаны йөртә. Беренче булып 3 очко җыйган җиңә.",
+  "versusTextPrecision": "Төгәллек",
+  "versusTextPrecisionAttempt": "Омтылыш",
+  "versusTextPrecisionInfo": "Ике уенчы да үз хәрәкәт итүче билгесен үзәккә мөмкин кадәр якын туктата. Һәрберегезгә 3 омтылыш һәм барысы бергә 15 секунд бирелә. Һәр омтылыш 100 гә кадәр очко бирә; иң күп очко җыйган җиңә.",
+  "versusTextPrecisionLast": "Соңгы омтылыш",
+  "versusTextPrecisionPoints": "очко",
+  "versusTextPrecisionStop": "ТУКТАТ!",
+  "versusTextPrecisionTarget": "Хәрәкәт итүче билгене үзәктә туктат",
+  "versusTextPushUpDuel": "Отжимание ярышы",
+  "versusTextPushUpDuelInfo": "Икегез дә 20 секунд эчендә мөмкин кадәр күбрәк дөрес отжимание ясагыз. Дөрес тәмамланганнары гына санала; күбрәк ясаган җиңә. Авырта башласа, туктагыз.",
+  "versusTextRockPaper": "Таш, кәгазь, кайчы",
+  "versusTextRockPaperInfo": "Өчкә санагач, икегез дә таш, кәгазь яки кайчы күрсәтегез. Өч раундның икесендә җиңгән уенчы җиңә.",
+  "versusTextSpade": "пика",
+  "versusTextSquatDuel": "Чүгәләү ярышы",
+  "versusTextSquatDuelInfo": "Икегез дә 20 секунд эчендә мөмкин кадәр күбрәк дөрес чүгәләү ясагыз. Дөрес тәмамланганнары гына санала; күбрәк ясаган җиңә. Авырта башласа, туктагыз.",
+  "versusTextStaring": "Күз текәү ярышы",
+  "versusTextStaringInfo": "Бер-берегезнең күзләренә карагыз. Беренче булып күз йомган яки көлгән уенчы оттыра.",
+  "versusTextStart": "Башлау",
+  "versusTextTap": "БАС!",
+  "versusTextTapRace": "Төймәгә басу ярышы",
+  "versusTextTapRaceInfo": "Ике уенчы да 10 секунд дәвамында үз төймәсенә мөмкин кадәр тизрәк баса. Иң күп очко җыйган җиңә.",
+  "versusTextThumbWar": "Баш бармак көрәше",
+  "versusTextThumbWarInfo": "Кулга-кул тотынышыгыз һәм көндәшегезнең баш бармагын өч секундка кысып торырга тырышыгыз.",
+  "versusTextTicTacToe": "Крестик-ноликлар",
+  "versusTextTicTacToeInfo": "Чиратлашып уйнагыз. Җиңү өчен рәткә өч фишка тезегез.",
+  "versusTextTrafficLight": "Светофор",
+  "versusTextTrafficLightInfo": "Яшел төс янганны көт, аннары үз төймәңә бас. Кызыл төстә басу — фальстарт һәм җиңелү. Иң тиз реакция җиңә.",
+  "versusTextTurn": "Чират:",
+  "versusTextTwerkDuel": "Тверк ярышы",
+  "versusTextTwerkDuelInfo": "Ике уенчы да кыска тверк биюен башкара. Төркем иң оригиналь чыгышка тавыш бирә; катнашу мәҗбүри түгел.",
+  "versusTextVersus": "Ярыш",
+  "versusTextVs": "VS",
+  "versusTextWanted": "Эзләү",
+  "versusTextWantedFind": "Тап",
+  "versusTextWantedInfo": "Үз кырыңдагы 35 хәрәкәт итүче рәсем арасыннан 3 туры килгән билгене тап. Беренче булып өчесен дә тапкан җиңә. 20 секундтан соң иң күп очко җыйган җиңә; очколар тигез булса, тигез исәп.",
+  "versusTextWins": "җиңде!",
+  "volumeTooltip": "Тавыш көче",
+  "wait": "Көт...",
+  "webLoadGamesFailed": "Уеннарны йөкләп булмады. Интернетка тоташуны тикшер.",
+  "whatDoYouPreferUpper": "КАЙСЫН САЙЛАР ИДЕҢ?",
+  "yoNuncaUpper": "МИН БЕРКАЙЧАН ДА...",
+  "rewardShop_reorderPlayers": "Уенчылар тәртибен үзгәртү",
+  "rewardShop_statistics": "Уен статистикасы",
+  "rewardShop_bottleGame": "Шешәне әйләндерү",
+  "rewardShop_playTime": "Уен вакыты",
+  "rewardShop_features": "Мөмкинлекләр",
+  "gameStats_progress": "Уен алгарышы",
+  "gameStats_activity": "Күпме уйнадым?",
+  "gameStats_time": "Вакыт",
+  "gameStats_totalTime": "Гомуми вакыт",
+  "gameStats_prompts": "Биремнәр",
+  "gameStats_gamesAndSpins": "Уеннар һәм әйләндерүләр",
+  "gameStats_boardSpaces": "Уен тактасы шакмаклары",
+  "gameStats_group": "Минем төркем",
+  "gameStats_groupSize": "Төркем зурлыгы",
+  "gameStats_groupPlayers": "Кем белән уйныйсың?",
+  "gameStats_averagePlayers": "Уенчыларның уртача саны",
+  "gameStats_noData": "Әлегә мәгълүмат юк",
+  "gameStats_versusDraws": "Ярышта тигез исәпләр",
+  "gameStats_versusMatches": "Ярыш төрләре буенча уеннар",
+  "gameStats_trackingNotice": "Яңа санагычлар бу яңартудан башлап теркәлә.",
+  "gameStats_spins": "Әйләндерүләр",
+  "rouletteModeForFun": "Күңел ачу өчен"
+}

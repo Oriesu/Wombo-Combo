@@ -1,0 +1,73 @@
+{
+  "@@locale": "skr",
+  "achievementDescription_wombo_combo_bottoms_up": "پیوݨ دے سارے سوال تے چیلنج لبھو۔",
+  "achievementDescription_wombo_combo_rulebook": "سارے قاعدے لبھو۔",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: ہکو ساہے مکاؤ",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo قاعدیاں دی کتاب",
+  "boardModeNormal": "عام",
+  "boardModeWithAlcohol": "شراب دے نال",
+  "cellRuleTitle": "قاعدہ",
+  "cheers": "صحت لئی 🍻",
+  "communistRoundContent": "کمیونسٹ راؤنڈ ☭، جے ہک کھیڈاری کوں پیوݨا پوسی تاں سارے پیسن",
+  "communistRoundTitle": "کمیونسٹ راؤنڈ!",
+  "drinkActionTitle": "پی کے مکاؤ!",
+  "drinkForEachMissing": "ہر بھل ڳئے جواب لئی ہک گھٹ پیو",
+  "drinkingRules": "پیوݨ دے قاعدے",
+  "drinksHidalgos": "{count, plural, =1{۱ گلاس پیو} other{{count} گلاس پیو}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{۱ گھٹ پیو} other{{count} گھٹ پیو}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "پیو!",
+  "everyoneDrinks": "سارے پیسن!",
+  "everyoneFinishesDrink": "سارے آپݨا پورا گلاس پیون!",
+  "frikiQuestionPenalty": "جیہڑا کوئی جواب نہ سوچ سڳے یا ہکو جواب دوبارہ ݙیوے، او پورا گلاس پیوے",
+  "hidalgoCount": "{count, plural, =1{۱ گلاس} other{{count} گلاس}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "ہارݨ آلی ٹیم پیسی",
+  "preferenceExplanation": "سارے جواب ݙیسن، گھٹ لوکاں آلا گروپ پیسی",
+  "selectedPlayerDrinks": "چݨیا ڳیا کھیڈاری پیسی",
+  "sipCount": "{count, plural, =1{۱ گھٹ} other{{count} گھٹ}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "جیہڑے ایہ کم کر چکے ہن یا انہاں نال ایہ کم تھیا اے، او پیسن! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{ونڈݨ لئی ۱ گلاس جتے} other{ونڈݨ لئی {count} گلاس جتے}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{ونڈݨ لئی ۱ گھٹ جتے} other{ونڈݨ لئی {count} گھٹ جتے}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rouletteModeShots": "شاٹ"
+}

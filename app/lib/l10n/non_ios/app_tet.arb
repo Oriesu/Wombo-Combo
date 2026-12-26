@@ -1,0 +1,73 @@
+{
+  "@@locale": "tet",
+  "achievementDescription_wombo_combo_bottoms_up": "Deskobre dezafiu hemu hotu.",
+  "achievementDescription_wombo_combo_rulebook": "Deskobre regra hotu.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Hemu hotu",
+  "achievementTitle_wombo_combo_rulebook": "Livru regra Wombo Combo",
+  "boardModeNormal": "Normál",
+  "boardModeWithAlcohol": "Ho alkohól",
+  "cellRuleTitle": "Regra",
+  "cheers": "Saúde 🍻",
+  "communistRoundContent": "RONDA KOMUNISTA ☭, se jogadór ida tenke hemu, ema hotu hemu",
+  "communistRoundTitle": "RONDA KOMUNISTA!",
+  "drinkActionTitle": "Hemu hotu!",
+  "drinkForEachMissing": "Hemu dala ida ba ida-idak ne'ebé ó la hatene",
+  "drinkingRules": "Regra hemu",
+  "drinksHidalgos": "{count, plural, =1{HEMU KOPU 1} other{HEMU KOPU {count}}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{HEMU DALA 1} other{HEMU DALA {count}}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Hemu!",
+  "everyoneDrinks": "Ema hotu hemu!",
+  "everyoneFinishesDrink": "Ema hotu remata nia bebida!",
+  "frikiQuestionPenalty": "Ema ne'ebé la hatene ka repete resposta ida tenke hemu nia bebida hotu",
+  "hidalgoCount": "{count, plural, =1{kopu 1} other{kopu {count}}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "Ekipa ne'ebé lakon hemu",
+  "preferenceExplanation": "Ema hotu hatán, ema ne'ebé menus hemu",
+  "selectedPlayerDrinks": "Jogadór ne'ebé hili hemu",
+  "sipCount": "{count, plural, =1{dala 1} other{dala {count}}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "Ema ne'ebé halo ona ka buat ne'e akontese ba nia tenke hemu! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{MANAÁN KOPU 1 ATU FAHE} other{MANAÁN KOPU {count} ATU FAHE}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{MANAÁN HEMU DALA 1 ATU FAHE} other{MANAÁN HEMU DALA {count} ATU FAHE}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rouletteModeShots": "Shots"
+}

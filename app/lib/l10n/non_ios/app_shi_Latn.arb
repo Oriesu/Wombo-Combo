@@ -1,0 +1,73 @@
+{
+  "@@locale": "shi_Latn",
+  "achievementDescription_wombo_combo_bottoms_up": "Af irman n ccrab kullu.",
+  "achievementDescription_wombo_combo_rulebook": "Af lqawanin kullu.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Ssew lkas",
+  "achievementTitle_wombo_combo_rulebook": "Lqawanin n Wombo Combo",
+  "boardModeNormal": "Iɛadi",
+  "boardModeWithAlcohol": "S ccrab",
+  "cellRuleTitle": "Lqanun",
+  "cheers": "Bssḥḥa 🍻",
+  "communistRoundContent": "TASUNT N ICUYUƐIYYN ☭, iɣ ilaq i yan umurar ad isu, kullu rad sun",
+  "communistRoundTitle": "TASUNT N ICUYUƐIYYN!",
+  "drinkActionTitle": "Su!",
+  "drinkForEachMissing": "Su ɣf kullu yan ur tufit",
+  "drinkingRules": "Lqawanin n ccrab",
+  "drinksHidalgos": "{count, plural, =1{SU 1 LKAS} other{SU {count} LKISAN}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{SU 1 TIKKLT} other{SU {count} TIKKAL}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Su!",
+  "everyoneDrinks": "Kullu rad sun!",
+  "everyoneFinishesDrink": "Kullu rad kmmln ccrab nnsn!",
+  "frikiQuestionPenalty": "Win ur yufin ula yat n tɣawsa nɣ iɛawdn tin iɛddan ad ikmml ccrab nns",
+  "hidalgoCount": "{count, plural, =1{1 lkas} other{{count} lkisan}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "Agraw ixsrn ad isu",
+  "preferenceExplanation": "Kullu rad rarn, imurarn drusn rad sun",
+  "selectedPlayerDrinks": "Amurar lli ttufrnn rad isu",
+  "sipCount": "{count, plural, =1{1 tikklt} other{{count} tikkal}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "Win lli tt-iskrn nɣ tt-iskr yan fllas rad sun! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{IRBḤ 1 LKAS BAC AD T-IBḌU} other{IRBḤ {count} LKISAN BAC AD TN-IBḌU}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{IRBḤ 1 TIKKLT N TASIT BAC AD TT-IBḌU} other{IRBḤ {count} TIKKAL N TASIT BAC AD TNT-IBḌU}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rouletteModeShots": "Lkisan imẓyan"
+}

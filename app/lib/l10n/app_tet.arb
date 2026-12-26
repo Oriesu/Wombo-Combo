@@ -1,0 +1,589 @@
+{
+  "@@locale": "tet",
+  "achievementDescription_christmas_list_switch": "Muda jogadór ida entre Papai Noel nia lista labarik di'ak no aat durante Natál.",
+  "achievementDescription_countdown_100": "Deskobre dezafiu kontajen ba kotuk 100.",
+  "achievementDescription_countdown_300": "Deskobre dezafiu kontajen ba kotuk 300.",
+  "achievementDescription_countdown_all": "Deskobre dezafiu kontajen ba kotuk hotu.",
+  "achievementDescription_daredevil_100": "Deskobre dezafiu 100.",
+  "achievementDescription_daredevil_all": "Deskobre dezafiu hotu.",
+  "achievementDescription_easter_eggs": "Hetan manu-tolun hitu ne'ebé subar durante Páskua.",
+  "achievementDescription_filthy_rich": "Hametin pontu 1.000 iha tempu ida.",
+  "achievementDescription_generic_321_played": "Joga 3, 2, 1...!",
+  "achievementDescription_generic_all_played": "Ezplora modu jogu hotu.",
+  "achievementDescription_generic_impostor_played": "Joga Impostór dala ida.",
+  "achievementDescription_generic_most_likely_played": "Joga Sé mak karik?",
+  "achievementDescription_generic_never_played": "Joga Ha'u nunka.",
+  "achievementDescription_generic_teams_played": "Joga Dezafiu Ekipa.",
+  "achievementDescription_generic_terrible_played": "Joga Desizaun Aat.",
+  "achievementDescription_generic_truth_dare_played": "Joga Lia-loos ka Dezafiu.",
+  "achievementDescription_generic_versus_played": "Joga Versus dala ida.",
+  "achievementDescription_halloween_jokers": "Loke joker Halloween haat hotu husi barallu rua.",
+  "achievementDescription_horse_race_four_suits": "Manaán ho naipe haat ida-idak.",
+  "achievementDescription_horse_race_played": "Hahú kuda nia korris.",
+  "achievementDescription_impostor_100": "Deskobre liafuan sivíl oioin 100 iha Impostór.",
+  "achievementDescription_impostor_all": "Deskobre liafuan sivíl hotu iha Impostór.",
+  "achievementDescription_impostor_role_master": "Iha Impostór, manaán nu'udar sivíl, impostór no infiltradu ho jogadór hanesan.",
+  "achievementDescription_minigame_explorer": "Joga minijogu hotu iha galeria.",
+  "achievementDescription_most_likely_legend": "Deskobre pergunta Sé mak karik? hotu.",
+  "achievementDescription_never_100": "Deskobre fraze Ha'u nunka 100.",
+  "achievementDescription_never_300": "Deskobre fraze Ha'u nunka 300.",
+  "achievementDescription_never_500": "Deskobre fraze Ha'u nunka 500.",
+  "achievementDescription_never_all": "Deskobre fraze Ha'u nunka hotu.",
+  "achievementDescription_roulette_master_of_gambling": "Manaán aposta zero iha roleta.",
+  "achievementDescription_roulette_place_your_bets": "Joga roleta dala ida.",
+  "achievementDescription_team_challenge_champion": "Deskobre dezafiu ekipa hotu.",
+  "achievementDescription_terrible_decisions_expert": "Deskobre desizaun aat hotu.",
+  "achievementDescription_truth_seeker": "Deskobre pergunta lia-loos hotu.",
+  "achievementDescription_wombo_combo_champion": "Remata jogu Wombo Combo ida.",
+  "achievementDescription_wombo_combo_geek": "Deskobre pergunta geek hotu.",
+  "achievementEasterEgg": "Manu-tolun Páskua ne'ebé subar",
+  "achievementsCount": "{completed} husi {total} nakloke ona",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "achievementsLoadError": "La konsege karrega progresu.",
+  "achievementsLocked": "Taka",
+  "achievementsPlayUnavailable": "Google Play Games la disponível. Ó bele haree ó-nia susesu iha ne'e.",
+  "achievementsRefreshProgress": "Atualiza progresu",
+  "achievementsTitle": "Susesu sira",
+  "achievementsUnlocked": "Nakloke",
+  "achievementTitle_christmas_list_switch": "Natál: Aat ka di'ak?",
+  "achievementTitle_countdown_100": "3, 2, 1...!: Inisiante",
+  "achievementTitle_countdown_300": "3, 2, 1...!: Espesialista",
+  "achievementTitle_countdown_all": "3, 2, 1...!: Lenda",
+  "achievementTitle_daredevil_100": "Lia-loos ka Dezafiu: Brani",
+  "achievementTitle_daredevil_all": "Lia-loos ka Dezafiu: Brani II",
+  "achievementTitle_easter_eggs": "Páskua: Buka manu-tolun",
+  "achievementTitle_filthy_rich": "Riku loos",
+  "achievementTitle_generic_321_played": "3, 2, 1...!: Kontajen ba kotuk hahú ona",
+  "achievementTitle_generic_all_played": "Ezploradór modu festa",
+  "achievementTitle_generic_impostor_played": "Impostór: Iha suspeita",
+  "achievementTitle_generic_most_likely_played": "Sé mak karik?: Hili primeiru",
+  "achievementTitle_generic_never_played": "Ha'u nunka: Ronda dahuluk",
+  "achievementTitle_generic_teams_played": "Dezafiu Ekipa: Jogadór ekipa",
+  "achievementTitle_generic_terrible_played": "Desizaun Aat: Hili ne'ebé difísil",
+  "achievementTitle_generic_truth_dare_played": "Lia-loos ka Dezafiu: Ó-nia vez",
+  "achievementTitle_generic_versus_played": "Versus: Duelu dahuluk",
+  "achievementTitle_halloween_jokers": "Joker haat Apokalipse nian",
+  "achievementTitle_horse_race_four_suits": "Kuda nia korris: Naipe haat",
+  "achievementTitle_horse_race_played": "Kuda nia korris: Liña hahú",
+  "achievementTitle_impostor_100": "Impostór: Mestre bosok",
+  "achievementTitle_impostor_all": "Impostór: Lenda",
+  "achievementTitle_impostor_role_master": "Mestre knaar hotu",
+  "achievementTitle_minigame_explorer": "Ezploradór minijogu",
+  "achievementTitle_most_likely_legend": "Lenda Sé mak karik?",
+  "achievementTitle_never_100": "Ha'u nunka: Inisiante",
+  "achievementTitle_never_300": "Ha'u nunka: Jogadór baibain",
+  "achievementTitle_never_500": "Ha'u nunka: Espesialista",
+  "achievementTitle_never_all": "Ha'u nunka: Lenda",
+  "achievementTitle_roulette_master_of_gambling": "Roleta: Mestre aposta",
+  "achievementTitle_roulette_place_your_bets": "Roleta: Tau ita-nia aposta",
+  "achievementTitle_team_challenge_champion": "Kampeaun Dezafiu Ekipa",
+  "achievementTitle_terrible_decisions_expert": "Espesialista Desizaun Aat",
+  "achievementTitle_truth_seeker": "Lia-loos ka Dezafiu: Buka lia-loos",
+  "achievementTitle_wombo_combo_champion": "Kampeaun Wombo Combo",
+  "achievementTitle_wombo_combo_geek": "Geek Wombo Combo",
+  "add": "Aumenta",
+  "addNamesHint": "Aumenta naran sira",
+  "addNamesUnlockModes": "Aumenta jogadór atu loke modu, dezafiu no pergunta seluk",
+  "adultWarning": "Aplikasaun ne'e iha tema ba ema adultu no referénsia ba alkohól. Ba ema adultu de'it",
+  "appearanceApply": "Aplika",
+  "appearanceBlue": "Azúl",
+  "appearanceButton": "Botaun {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "appearanceDarkMode": "Interfase nakukun",
+  "appearanceEventInterface": "Interfase eventu",
+  "appearanceGreen": "Matak",
+  "appearanceInvalidColor": "La permite mutin no metan.",
+  "appearanceLightColor": "Interfase naroman nia kór",
+  "appearanceNormalOnly": "Aplika ba interfase normál; eventu sira rai nia kór rasik.",
+  "appearanceRed": "Mean",
+  "appearanceTitle": "Aparénsia",
+  "appStartupFailed": "La konsege hahú Wombo Combo.\n{error}",
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "back": "Fila",
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "betOnWinningHorse": "Tau aposta ba kuda ne'ebé ó hanoin sei manaán",
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "blueTeam": "Ekipa azúl",
+  "bugReportAdditionalInfoHint": "Saida mak akontese? Ó hein atu saida mak akontese?",
+  "bugReportAdditionalInfoLabel": "Informasaun adisionál",
+  "bugReportCategoryFunctionality": "Funsionamentu",
+  "bugReportCategoryOther": "Seluk",
+  "bugReportCategoryTranslation": "Tradusaun",
+  "bugReportDiagnosticsNote": "Inklui dadus tékniku hosi ekrán atuál automatikamente. La inklui jogadór sira-nia naran.",
+  "bugReportSend": "Haruka relatóriu",
+  "bugReportSendFailed": "La konsege haruka relatóriu",
+  "bugReportSendFailedCopied": "La konsege haruka. Kopia relatóriu ba área transferénsia.",
+  "bugReportSending": "Haruka hela…",
+  "bugReportSent": "Relatóriu haruka ho susesu",
+  "bugReportTitle": "Relata erru",
+  "bugReportTypeLabel": "Tipu erru",
+  "cellChallengeTitle": "Dezafiu",
+  "cellGeekQuestionTitle": "Pergunta geek",
+  "cellLabel": "Kuadradu:",
+  "cellNumber": "Kuadradu {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "Rai mudansa automatikamente",
+  "choose": "Hili:",
+  "christmasGoodTeam": "Labarik di'ak",
+  "christmasNaughtyTeam": "Labarik aat",
+  "congratulations": "Parabens!",
+  "continueButton": "Kontinua",
+  "currentPlayers": "Jogadór agora ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dareUpper": "DEZAFIU",
+  "deck": "Barallu",
+  "deckCards": "{count, plural, =0{Karta 0} =1{Karta 1} other{Karta {count}}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "discards": "Karta ne'ebé soe",
+  "drawCard": "Foti karta",
+  "duplicateName": "Naran ne'e eziste ona",
+  "empty": "Mamuk",
+  "enterName": "Favor hatama naran",
+  "everyoneWins": "Ema hotu manaán!",
+  "firstPlayer": "Jogadór dahuluk",
+  "fortuneWheel": "Roda sorte",
+  "game321Drink": "3, 2, 1...!",
+  "gameBoardNotConfigured": "Erru: Tabuleiru la konfigura",
+  "gameDrinkRoulette": "Roleta",
+  "gameHorseRace": "Kuda nia korris",
+  "gameImpostor": "Impostór",
+  "gameMostLikely": "Sé mak karik?",
+  "gameTerribleDecisions": "Desizaun Aat",
+  "gameTruthDare": "Lia-loos ka Dezafiu",
+  "gameWomboCombo": "Wombo Combo",
+  "gameYoNunca": "Ha'u nunka",
+  "homeWidgetFirstLaunch": "Loke aplikasaun dala ida atu ativa widget",
+  "horseRaceProgressA11y": "{suit}: etapa {position} husi {total}",
+  "@horseRaceProgressA11y": {
+    "placeholders": {
+      "suit": {
+        "type": "String"
+      },
+      "position": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextAllImpostorsFound": "Hetan impostór hotu ona!",
+  "impostorTextAtLeastThree": "Presiza jogadór na'in 3 pelumenus.",
+  "impostorTextBeginDiscussion": "Hahú diskusaun",
+  "impostorTextChooseElimination": "Hili sé mak elimina. Ó labele vota ba ó rasik.",
+  "impostorTextConfirmVote": "Konfirma votu",
+  "impostorTextDescribeWords": "Deskreve liafuan sira maibé labele hatete diretamente. Hetan sé mak halo hanesan de'it atu bosok.",
+  "impostorTextEliminatedPlayer": "Jogadór eliminadu",
+  "impostorTextEveryonesRoles": "Ema hotu nia knaar",
+  "impostorTextFinishRevealRoles": "Remata no hatudu knaar",
+  "impostorTextFirstToSpeak": "Ema ne'ebé ko'alia uluk",
+  "impostorTextGameOver": "Jogu remata",
+  "impostorTextHideCard": "Subar karta",
+  "impostorTextImpostor": "Impostór",
+  "impostorTextImpostorCard": "Ó mak impostór. Keta husik ema hetan ó!",
+  "@impostorTextImpostorCard": {
+    "description": "Social deduction / bluffing game: the impostor must avoid being recognized by other players. 'Blend in' means act inconspicuously, not physically mix substances."
+  },
+  "impostorTextImpostorCounter": "Impostór sira (laiha liafuan)",
+  "impostorTextImpostorsWin": "Impostór nia númeru hanesan ka liu jogadór seluk ne'ebé hela.",
+  "impostorTextKeyWords": "Liafuan-xave",
+  "impostorTextKeyWordsInfo": "Másimu liafuan-xave ida ba sivíl normál na'in rua (to'o tolu). Fahe liafuan sira: jogadór ida-idak simu karta ida de'it.",
+  "impostorTextManualVotingInfo": "Imi rasik deside oinsá atu vota. Aplikasaun la sei rekoilla votu sira-ne'e.",
+  "impostorTextMultipleRounds": "Ronda votasaun barak",
+  "impostorTextMultipleRoundsInfo": "Repete to'o hetan impostór hotu ka impostór nia númeru hanesan ho jogadór seluk ne'ebé hela.",
+  "impostorTextNewGame": "Jogu foun",
+  "impostorTextNextPlayer": "Jogadór tuirmai",
+  "impostorTextNextRound": "Ronda tuirmai",
+  "impostorTextPassTo": "Fó ba",
+  "impostorTextPassVoter": "Fó telefone ba jogadór ne'ebé sei vota. Ema seluk labele haree nia hili.",
+  "impostorTextPlayerCount": "Jogadór na'in {count}",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRegular": "Normál",
+  "impostorTextRevealCard": "Hatudu karta",
+  "impostorTextRoleLimits": "Impostór sira: tenke menus duké metade. Impostór no infiltradu hamutuk: to'o metade jogadór sira de'it.",
+  "impostorTextRoleValue": "Knaar: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextRoundNumber": "Ronda {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextSecretCard": "Ó-nia karta sekretu",
+  "impostorTextSecretVoting": "Votasaun sekretu",
+  "impostorTextSecretVotingInfo": "Jogadór ida-idak vota iha privadu.",
+  "impostorTextSeeFinalResult": "Haree rezultadu finál",
+  "impostorTextSetUpGame": "Konfigura jogu",
+  "impostorTextShowCandidates": "Hatudu kandidatu sira",
+  "impostorTextStartError": "La konsege hahú jogu. Haree konfigurasaun.",
+  "impostorTextStartGame": "Hahú jogu",
+  "impostorTextStartSecretVoting": "Hahú votasaun sekretu",
+  "impostorTextTimeToGiveClues": "Tempu atu fó pista!",
+  "impostorTextUndercover": "Infiltradu",
+  "impostorTextUndercoverCounter": "Infiltradu (liafuan hanesan)",
+  "impostorTextUndercoverInfo": "Infiltradu haree liafuan diferente no la hatene nia knaar.",
+  "impostorTextVoteAgain": "Vota fila fali",
+  "impostorTextVotesCount": "Votu {count}",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingComplete": "Votasaun remata ona.",
+  "impostorTextVotingResults": "Rezultadu votasaun",
+  "impostorTextVotingTie": "Empate: la elimina ema ida.",
+  "lastPlayer": "Jogadór ikus",
+  "managePlayers": "Jere jogadór sira",
+  "managePlayersButton": "Jere jogadór sira",
+  "manageTeam": "Jere ekipa",
+  "mostLikelyUpper": "SÉ MAK KARIK?",
+  "myBets": "Ha'u-nia aposta:",
+  "nameTooLong": "Naran labele liu karakter 15",
+  "next": "Tuirmai",
+  "nextChallenge": "Dezafiu tuirmai",
+  "nextPlayer": "Jogadór tuirmai",
+  "noBetsYet": "Seidauk iha aposta",
+  "noChanges": "LAIHA MUDANSA",
+  "placeYourBets": "Tau imi-nia aposta!",
+  "playAgain": "Joga fila fali",
+  "playerNameHint": "Jogadór nia naran",
+  "playersLabel": "Jogadór:",
+  "playersReady": "{count, plural, =1{Jogadór ida prontu ona} other{Jogadór na'in {count} prontu ona}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playerWon": "{player} manaán jogu ona",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "preferenceTitle": "Ó prefere saida?",
+  "previous": "Uluk",
+  "privacyOptionsTooltip": "Opsaun privasidade",
+  "raceAboutToStart": "Korris sei hahú kedas!",
+  "redTeam": "Ekipa mean",
+  "rewardShop_balance": "Saldu",
+  "rewardShop_billiards": "Bola billar",
+  "rewardShop_bowling": "Pinu bowling",
+  "rewardShop_bunny": "Koellu Páskua",
+  "rewardShop_buy": "Sosa",
+  "rewardShop_can": "Lata bebida",
+  "rewardShop_controller": "Kontroladór jogu",
+  "rewardShop_dart": "Dardu",
+  "rewardShop_disco": "Bola diskoteka",
+  "rewardShop_fortuneWheel": "Roda sorte",
+  "rewardShop_gift": "Papai Noel",
+  "rewardShop_glass": "Kopu mamuk",
+  "rewardShop_heel": "Sapatu nia salto aas",
+  "rewardShop_horse": "Kuda",
+  "rewardShop_ice": "Kubu jelu",
+  "rewardShop_images": "Ikone jogadór sira",
+  "rewardShop_impostor": "Impostór",
+  "rewardShop_joker": "Joker",
+  "rewardShop_linkedPlayers": "Liga jogadór sira",
+  "rewardShop_manualIcons": "Hili ikone jogadór",
+  "rewardShop_nextRefresh": "Atualiza iha {time}",
+  "rewardShop_phone": "Telefone",
+  "rewardShop_pumpkin": "Lakeru",
+  "rewardShop_soda": "Botir bebida",
+  "rewardShop_title": "Loja rekompensa",
+  "rouletteBlack": "Metan",
+  "rouletteBlackUpper": "METAN",
+  "rouletteColorResult": "Kór: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "rouletteColumnOne": "Koluna 1",
+  "rouletteColumnThree": "Koluna 3",
+  "rouletteColumnTwo": "Koluna 2",
+  "rouletteEven": "Par",
+  "rouletteEvenUpper": "PAR",
+  "rouletteFirstDozen": "Dúzia dahuluk",
+  "rouletteGreen": "Matak",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteOdd": "Ímpar",
+  "rouletteOddUpper": "ÍMPAR",
+  "roulettePayoutTwoToOne": "2 ba 1",
+  "rouletteRed": "Mean",
+  "rouletteRedUpper": "MEAN",
+  "rouletteResult": "Rezultadu roleta",
+  "rouletteSecondDozen": "Dúzia daruak",
+  "rouletteThirdDozen": "Dúzia datoluk",
+  "secondsRemaining": "segundu ne'ebé hela",
+  "skipTimer": "Salta kronómetru",
+  "spinRoulette": "Hakdulas roleta",
+  "startRace": "Hahú korris",
+  "startTimer": "Hahú kronómetru",
+  "suitBastos": "Paus",
+  "suitCopas": "Kopas",
+  "suitEspadas": "Espadas",
+  "suitOros": "Ouros",
+  "supportLicenses": "Kona-ba Wombo Combo",
+  "supportOnlineProjects": "Ó bele ajuda ha'u rai ha'u-nia projetu sira online!",
+  "supportOpenLinkFailed": "La konsege loke link.",
+  "supportOtherProjects": "Projetu seluk",
+  "supportProjectTooltip": "Apoia projetu",
+  "tapAnywhereToContinue": "Toka fatin naran ida atu kontinua",
+  "tapDiceToRoll": "Toka dadu\natu soe",
+  "tapToSkip": "Toka atu liu",
+  "teams": "Ekipa sira",
+  "thanksForPlaying": "Obrigadu tanba joga Wombo Combo!",
+  "timeUp": "Tempu remata!",
+  "truthTitle": "Lia-loos",
+  "truthUpper": "LIA-LOOS",
+  "turnOf": "Vez hosi:",
+  "versusTextArmWrestle": "Luta liman",
+  "versusTextArmWrestleInfo": "Tau imi-nia sikun iha meza ne'ebé metin, kaer malu nia liman no koko atu hatuun jogadór seluk nia liman. Para kedas se moras.",
+  "versusTextBetPrompt": "Sé mak ó hanoin sei manaán? Tau imi-nia aposta!",
+  "versusTextBlackjack": "Blackjack",
+  "versusTextBlackjackHit": "Foti karta",
+  "versusTextBlackjackInfo": "Jogadór ida-idak hetan karta rua. Foti tan ka para. Totál ne'ebé aas liu, maibé la liu 21, mak manaán.",
+  "minigamesTitle": "Minijogu sira",
+  "versusTextConnectFour": "Haat iha liña ida",
+  "versusTextConnectFourInfo": "Hatun pesa ida ba koluna ida. Halo pesa haat iha liña ida horizontalmente, vertikalmente ka diagonalmente atu manaán.",
+  "versusTextSlidingTicTacToe": "Jogu galo deslizante",
+  "versusTextSlidingTicTacToeInfo": "Tau pesa tolu ida-idak, depois muda to'o dala lima ida-idak. Muda ó-nia pesa ida ba kuadradu mamuk naran ida. Tolu iha liña ida manaán. Se lae, empate depois de jogadór ida-idak nia vez ualu.",
+  "versusTextSelectPiece": "Hili pesa ida",
+  "versusTextSelectDestination": "Hili kuadradu mamuk ida",
+  "versusTextBrisca": "Brisca",
+  "versusTextBriscaInfo": "Karta tolu ba ida-idak, vaza tolu. Trunfu boot liu manaán, se lae karta aas liu husi naipe dahuluk. Ema ne'ebé manaán hahú vaza tuirmai.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Vaza barak liu manaán.",
+  "versusTextBriscaTrump": "Trunfu",
+  "versusTextBriscaShowHand": "Hatudu ha'u-nia karta",
+  "versusTextBriscaNextTrick": "Vaza tuirmai",
+  "versusTextSecretSum": "Soma sekretu",
+  "versusTextSecretSumInfo": "Jogadór ida-idak hili segredu númeru husi 1 to'o 3 no adivinha soma númeru rua husi 2 to'o 6. Estimativa besik liu mak manaán. Distánsia hanesan mak empate.",
+  "versusTextSecretNumber": "Númeru sekretu",
+  "versusTextTotalGuess": "Adivinha soma",
+  "versusTextConfirmChoice": "Konfirma",
+  "versusTextBlackjackStand": "Para",
+  "versusTextBoardMatch": "---- no ---- hasoru malu iha ****",
+  "versusTextCard": "Karta",
+  "versusTextCardMatch": "Karta hanesan",
+  "versusTextCardMatchCorrect": "Loos! +1",
+  "versusTextCardMatchFalse": "Sala! -1",
+  "versusTextCardMatchInfo": "Haree karta rua durante segundu 20. Bainhira rua hatudu valor hanesan, toka ó-nia botaun uluk jogadór seluk. Toka dahuluk no loos hetan pontu 1; toka bainhira valor diferente lakon pontu 1. Pontu barak liu manaán.",
+  "versusTextCardMatchRound": "Par",
+  "versusTextCardMatchTap": "HANESAN!",
+  "versusTextCardRank": "valor",
+  "versusTextCell": "Kuadradu",
+  "versusTextClockPass": "Fó telefone ba",
+  "versusTextClockRunning": "Tempu subar hela. Para besik liu ba segundu lima.",
+  "versusTextClockStart": "Hahú kronómetru",
+  "versusTextClockStop": "PARA!",
+  "versusTextClockTarget": "Alvu: 5.000 s",
+  "versusTextClover": "trevu",
+  "versusTextCoin": "moeda",
+  "versusTextCrown": "koroa",
+  "versusTextDanceDuel": "Duelu dansa",
+  "versusTextDanceDuelInfo": "Imi rua dansa durante segundu 20 tuir múzika ka ritmu ne'ebé grupu hili. Ema seluk hili manán-na'in.",
+  "versusTextDiamond": "diamante",
+  "versusTextDiceDuel": "Duelu dadu",
+  "versusTextDiceDuelInfo": "Jogadór ida-idak soe dadu ida. Númeru aas liu manaán; se hanesan empate.",
+  "versusTextDiceRoll": "Soe dadu",
+  "versusTextDraw": "Empate!",
+  "versusTextEmptyCell": "mamuk",
+  "versusTextFaceDown": "oin ba kraik",
+  "versusTextFashionShow": "Duelu pasarela",
+  "versusTextFashionShowInfo": "Tuir malu la'o iha pasarela ho maneira orijinál liu. Imi ida-idak iha segundu 20. Grupu vota ba pasarela di'ak liu.",
+  "versusTextFlexibilityDuel": "Duelu fleksibilidade",
+  "versusTextFlexibilityDuelInfo": "Hamriik ho tuur-lolon loos no koko atu kona imi-nia ain-fuan. Jogadór ne'ebé ba dook liu sein falun tuur-lolon manaán. Keta obriga isin.",
+  "versusTextFloorRaceDuel": "Korris iha rai",
+  "versusTextFloorRaceDuelInfo": "Iha rai mamuk no seguru, imi rua toba ho ain hamutuk no liman iha isin sorin. Korris ba liña finál ne'ebé besik no konkorda ona sein hamriik. Para se la konfortável.",
+  "versusTextHeart": "fuan",
+  "versusTextHigher": "Aas liu",
+  "versusTextHigherContinue": "Karta tuirmai",
+  "versusTextHigherCorrect": "Loos!",
+  "versusTextHigherLower": "Aas liu ka ki'ik liu",
+  "versusTextHigherLowerInfo": "Fó telefone tuir malu. Jogadór ida-idak adivinha dala lima se karta tuirmai nia valor aas liu ka ki'ik liu. Ás aas liu; adivinha loos barak liu manaán.",
+  "versusTextHigherPass": "Fó telefone ba",
+  "versusTextHigherProgress": "Adivinhansa",
+  "versusTextHigherReady": "Hatudu ha'u-nia karta",
+  "versusTextHigherWrong": "La loos!",
+  "versusTextHighFive": "Duelu refleksu",
+  "versusTextHighFiveInfo": "Hatutan imi-nia liman. Jogadór ida-idak iha tentativas tolu atu kona jogadór seluk nia liman molok nia dada fila. Troka knaar depois de tentativa ida-idak.",
+  "versusTextJokeDuel": "Duelu piada aat",
+  "versusTextJokeDuelInfo": "Tuir malu konta piada beik sein hamnasa. Ema ne'ebé hamnasa uluk lakon. Se laiha ema hamnasa, grupu hili ne'ebé komiku liu.",
+  "versusTextLightFalseStart": "Hahú sala",
+  "versusTextLightFinished": "Remata",
+  "versusTextLightNoReaction": "Laiha reasaun",
+  "versusTextLightNow": "BA!",
+  "versusTextLightPress": "TOKA!",
+  "versusTextLightWait": "HEIN",
+  "versusTextLower": "Ki'ik liu",
+  "versusTextMatched": "hanesan ona",
+  "versusTextMemory": "Memória",
+  "versusTextMemoryInfo": "Hetan par ne'ebé hanesan. Hetan par ida fó ó vez ida tan.",
+  "versusTextObjectFlirtDuel": "Duelu hamnasa objetu",
+  "versusTextObjectFlirtDuelInfo": "Jogadór ida-idak halo komplimentu kreativu no komiku ba objetu ne'ebé la moris, hanesan lámpada ka almofada. Grupu vota ba atuasaun komiku liu.",
+  "versusTextOddsEvens": "Ímpar ka par",
+  "versusTextOddsEvensInfo": "Hili ímpar ka par, depois imi ida-idak hatudu liman-fuan husi 0 to'o 5 iha tempu hanesan. Soma atu hatene manán-na'in.",
+  "versusTextParanormalStoryDuel": "Istória paranormál",
+  "versusTextParanormalStoryDuelInfo": "Jogadór ida-idak konta ninia istória paranormál ka misteriu ne'ebé estranu liu. Grupu vota ba istória ne'ebé halo admirasaun liu.",
+  "versusTextPerfectTimer": "Kronómetru perfeitu",
+  "versusTextPerfectTimerInfo": "Jogadór ida-idak tenke hapara kronómetru subar iha segredu besik liu ba segundu 5.000. Fó telefone tuir malu. Ema ne'ebé besik liu manaán.",
+  "versusTextPoker": "Poker karta 5",
+  "versusTextPokerDraw": "Konfirma karta",
+  "versusTextPokerIntro": "Jogadór ida-idak hetan karta lima no bele troka to'o tolu. Liman karta di'ak liu manaán. Fó telefone tuir malu.",
+  "versusTextPokerPass": "Fó telefone ba jogadór nia naran ne'ebé hatudu. Nia de'it mak bele loke ninia karta.",
+  "versusTextPokerReveal": "Hatudu ha'u-nia karta",
+  "versusTextPokerSelection": "Hili karta to'o tolu atu troka ka rai hotu lima.",
+  "versusTextPong": "Retro Pong",
+  "versusTextPongField": "Pong vertikál. Dada raquete leten ka kraik horizontalmente.",
+  "versusTextPongInfo": "Jogadór ida-idak kontrola raquete iha nia sorin telefone. Primeiru hetan pontu 3 manaán.",
+  "versusTextPrecision": "Prezizaun",
+  "versusTextPrecisionAttempt": "Tentativa",
+  "versusTextPrecisionInfo": "Jogadór rua para ida-idak nia marka ne'ebé book hela besik liu ba sentru. Imi ida-idak iha tentativa 3 no segundu 15 iha totál. Tentativa ida-idak fó pontu to'o 100; totál aas liu manaán.",
+  "versusTextPrecisionLast": "Tentativa ikus",
+  "versusTextPrecisionPoints": "pontu",
+  "versusTextPrecisionStop": "PARA!",
+  "versusTextPrecisionTarget": "Para marka ne'ebé book hela iha sentru",
+  "versusTextPushUpDuel": "Duelu flexaun",
+  "versusTextPushUpDuelInfo": "Imi rua halo flexaun kontroladu barak liu bele iha segundu 20. Konta de'it repetisaun ne'ebé kompleta ho loos; númeru aas liu manaán. Para se sente moras.",
+  "versusTextRockPaper": "Fatuk, surat-tahan, tezoura",
+  "versusTextRockPaperInfo": "Iha kontajen tolu, imi rua hatudu fatuk, surat-tahan ka tezoura. Manaán ronda rua husi tolu mak manaán.",
+  "versusTextSpade": "espada",
+  "versusTextSquatDuel": "Duelu agachamentu",
+  "versusTextSquatDuelInfo": "Imi rua halo agachamentu kontroladu barak liu bele iha segundu 20. Konta de'it ne'ebé kompleta ho loos; númeru aas liu manaán. Para se sente moras.",
+  "versusTextStaring": "Duelu haree malu",
+  "versusTextStaringInfo": "Haree malu nia matan. Ema ne'ebé taka no loke matan ka hamnasa uluk lakon.",
+  "versusTextStart": "Hahú",
+  "versusTextTap": "TOKA!",
+  "versusTextTapRace": "Korris toka botaun",
+  "versusTextTapRaceInfo": "Jogadór rua toka sira-nia botaun ida-idak lalais liu bele durante segundu 10. Pontu aas liu manaán.",
+  "versusTextThumbWar": "Luta liman-fuan inan",
+  "versusTextThumbWarInfo": "Kaer malu nia liman no koko atu tahan jogadór seluk nia liman-fuan inan durante segundu tolu.",
+  "versusTextTicTacToe": "Jogu galo",
+  "versusTextTicTacToeInfo": "Joga tuir malu. Halo pesa tolu iha liña ida atu manaán.",
+  "versusTextTrafficLight": "Semáforu",
+  "versusTextTrafficLightInfo": "Hein matak, depois toka ó-nia botaun rasik. Toka bainhira mean mak hahú sala no lakon. Reasaun lalais liu manaán.",
+  "versusTextTurn": "Vez:",
+  "versusTextTwerkDuel": "Duelu twerk",
+  "versusTextTwerkDuelInfo": "Jogadór rua halo dansa twerk badak. Grupu vota ba atuasaun orijinál liu; partisipa la obrigatóriu.",
+  "versusTextVersus": "Versus",
+  "versusTextVs": "VS",
+  "versusTextWanted": "Wanted",
+  "versusTextWantedFind": "Buka",
+  "versusTextWantedInfo": "Buka ikone 3 ne'ebé hanesan entre imajen 35 ne'ebé book iha ó-nia kampu rasik. Ema uluk hetan tolu hotu manaán. Depois de segundu 20, pontu aas liu manaán; pontu hanesan empate.",
+  "versusTextWins": "manaán!",
+  "volumeTooltip": "Volume",
+  "wait": "Hein...",
+  "webLoadGamesFailed": "La konsege karrega jogu sira. Haree ó-nia koneksaun.",
+  "whatDoYouPreferUpper": "Ó PREFERE SAIDA?",
+  "yoNuncaUpper": "HA'U NUNKA",
+  "rewardShop_reorderPlayers": "Arranja jogadór nia orden",
+  "rewardShop_statistics": "Estatístika jogu",
+  "rewardShop_bottleGame": "Hakdulas botir",
+  "rewardShop_playTime": "Tempu jogu",
+  "rewardShop_features": "Funsaun sira",
+  "gameStats_progress": "Progresu jogu",
+  "gameStats_activity": "Ha'u joga hira ona?",
+  "gameStats_time": "Tempu",
+  "gameStats_totalTime": "Tempu totál",
+  "gameStats_prompts": "Pergunta no dezafiu",
+  "gameStats_gamesAndSpins": "Jogu no rotasaun",
+  "gameStats_boardSpaces": "Kuadradu tabuleiru",
+  "gameStats_group": "Ha'u-nia grupu",
+  "gameStats_groupSize": "Grupu nia númeru",
+  "gameStats_groupPlayers": "Ó joga ho sé?",
+  "gameStats_averagePlayers": "Média jogadór",
+  "gameStats_noData": "Seidauk iha dadus",
+  "gameStats_versusDraws": "Empate Versus",
+  "gameStats_versusMatches": "Jogu tuir modu Versus",
+  "gameStats_trackingNotice": "Rejista kontadór foun husi atualizasaun ida-ne'e ba oin.",
+  "gameStats_spins": "Rotasaun",
+  "rouletteModeForFun": "Atu diverte"
+}

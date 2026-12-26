@@ -1,0 +1,73 @@
+{
+  "@@locale": "lu",
+  "achievementDescription_wombo_combo_bottoms_up": "Peta milimo yonso ya kutoma.",
+  "achievementDescription_wombo_combo_rulebook": "Peta mikao yonso.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Manija gilasi",
+  "achievementTitle_wombo_combo_rulebook": "Mukanda wa mikao ya Wombo Combo",
+  "boardModeNormal": "Wa mpalo",
+  "boardModeWithAlcohol": "Na malwa",
+  "cellRuleTitle": "Mukao",
+  "cheers": "Santé 🍻",
+  "communistRoundContent": "TOUR WA COMMUNISTE ☭, shi mushani umo ufwaninwe kutoma, bonso batoma",
+  "communistRoundTitle": "TOUR WA COMMUNISTE!",
+  "drinkActionTitle": "Manija gilasi!",
+  "drinkForEachMissing": "Toma pa kiandamuna kyonso kyokabwanya ke",
+  "drinkingRules": "Mikao ya kutoma",
+  "drinksHidalgos": "{count, plural, =1{TOMA GILASI 1} other{TOMA BA GILASI {count}}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{TOMA GORGÉE 1} other{TOMA BA GORGÉE {count}}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Toma!",
+  "everyoneDrinks": "Bonso batoma!",
+  "everyoneFinishesDrink": "Bonso bamane ba gilasi abo!",
+  "frikiQuestionPenalty": "Uno uyukile kiandamuna ke to uzongolola kiandamuna manija gilasi wandi",
+  "hidalgoCount": "{count, plural, =1{gilasi 1} other{ba gilasi {count}}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "Kibumbo kikanekenibwa kitoma",
+  "preferenceExplanation": "Bonso baandamuna, ba bityetye batoma",
+  "selectedPlayerDrinks": "Mushani mutongelwe utoma",
+  "sipCount": "{count, plural, =1{gorgée 1} other{ba gorgée {count}}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "Bālonge kyo to uno byakomene kudi aye batome! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{UPETA GILASI 1 WA KWABANYA} other{UPETA BA GILASI {count} A KWABANYA}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{UPETA GORGÉE 1 WA KWABANYA} other{UPETA BA GORGÉE {count} A KWABANYA}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rouletteModeShots": "Shots"
+}

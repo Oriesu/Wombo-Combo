@@ -1,0 +1,73 @@
+{
+  "@@locale": "mg",
+  "achievementDescription_wombo_combo_bottoms_up": "Fantaro ny toromarika rehetra momba ny fisotroana.",
+  "achievementDescription_wombo_combo_rulebook": "Fantaro ny fitsipika rehetra.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Sotroy hatramin’ny farany",
+  "achievementTitle_wombo_combo_rulebook": "Bokin’ny fitsipikan’ny Wombo Combo",
+  "boardModeNormal": "Mahazatra",
+  "boardModeWithAlcohol": "Misy alikaola",
+  "cellRuleTitle": "Fitsipika",
+  "cheers": "Mirary soa 🍻",
+  "communistRoundContent": "FIHODINANA KOMINISTA ☭, raha tsy maintsy misotro ny mpilalao iray dia misotro ny rehetra",
+  "communistRoundTitle": "FIHODINANA KOMINISTA!",
+  "drinkActionTitle": "Misotroa!",
+  "drinkForEachMissing": "Misotroa isaky ny tsy hitanao",
+  "drinkingRules": "Fitsipika fisotroana",
+  "drinksHidalgos": "{count, plural, =1{MISOTROA VERA 1} other{MISOTROA VERA {count}}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{MISOTROA 1 SOTRO} other{MISOTROA {count} SOTRO}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Misotroa!",
+  "everyoneDrinks": "Misotro ny rehetra!",
+  "everyoneFinishesDrink": "Manapitra ny vera fisotrony ny rehetra!",
+  "frikiQuestionPenalty": "Izay tsy mahita valiny na mamerina azy dia manapitra ny vera fisotrony",
+  "hidalgoCount": "{count, plural, =1{Vera 1} other{Vera {count}}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "Misotro ny ekipa resy",
+  "preferenceExplanation": "Mifidy ny rehetra, izay vitsy an’isa no misotro",
+  "selectedPlayerDrinks": "Misotro ilay mpilalao voafidy",
+  "sipCount": "{count, plural, =1{Sotro 1} other{Sotro {count}}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "Misotro izay efa nanao izany na efa nanaovana izany! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{MAHAZO VERA 1 HOZARAINA} other{MAHAZO VERA {count} HOZARAINA}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{MAHAZO SOTRO 1 HOZARAINA} other{MAHAZO SOTRO {count} HOZARAINA}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rouletteModeShots": "Shots"
+}
