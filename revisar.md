@@ -362,6 +362,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           128
         ]
+      ],
+      "beber": [
+        [
+          0,
+          87
+        ]
       ]
     }
   },
@@ -24830,11 +24836,627 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 128,
       "original": "Valar Drinkghulis: ⴱⴹⵓⵜ ⴳ ⵙⵉⵏ ⵉⴳⵔⴰⵡⵏ ⴷ ⴱⴷⴷⴰⵜ ⵎⵏⵉⴷ ⵎⵏⵉⴷ. ⵙⴽⵔⴰⵜ relay race ⴰⴼ ⴰⴷ ⵜⴽⵎⵎⵍⵎ ⵉⴽⴰⵙⵏ. ⴰⵎⵣⵡⴰⵔⵓ ⵉⴽⵎⵎⵍⵏ ⵉⵔⴱⴰⵃ game",
       "propuesta": "Valar Drinkghulis: ⴱⴹⵓⵜ ⴳ ⵙⵉⵏ ⵉⴳⵔⴰⵡⴰⵏ ⵓ ⴱⴷⴷⴰⵜ ⵣⴷⴰⵜ ⵡⴰⵢⵢⴰⴹ. ⵙⴽⵔⴰⵜ ⵢⴰⵜ ⵜⵎⵢⵉⵣⵡⴰⵔⵜ ⵙ ⵏⵓⴱⴰ ⵃⵎⴰ ⴰⴷ ⵜⵙⵎⵎⴷⵎ ⵍⴽⵉⵙⴰⵏ ⵏⵏⵓⵏ. ⴰⵎⵣⵡⴰⵔⵓ ⵉⴽⵎⵎⵍⵏ ⴰⴷ ⵉⵔⴱⵃ ⵓⵔⴰⵔ."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "beber",
+      "indice": 0,
+      "original": "---- ⴷ ⴽⵉⵢⵢⵉ ⵙⴽⵔⴰⵜ bottle flip. ⴰⵎⵣⵡⴰⵔⵓ ⵉⵙⴽⵔⵏ ⵉⵙⵙⵓ ⵡⴰⴹⵏ",
+      "propuesta": "---- ⴷ ⴽⵉⵢⵢⵉ ⵙⴽⵔⴰⵜ bottle flip. ⴰⵎⵣⵡⴰⵔⵓ ⵉⵙⴽⴰⵔⵏ ⴰⵢⴰ ⴰⴷ ⵉⵙⵙⵓ ⵡⴰⵢⵢⴰⴹ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "beber",
+      "indice": 1,
+      "original": "ⴽⵓⵍⵍⵓ ⵙⵙⵏⵙⵎ ⵉⵎⴰⵏ. ⵙⵙⵓⵏ ⴽⵓⵍⵍⵓ ⵎⴳⴰⵍ ⴰⵏⴳⴳⴰⵔⵓ ⵉⵙⵙⵓⴼⵖⵏ ⵉⵎⴰⵏ",
+      "propuesta": "ⴽⵓⵍⵍⵓ ⵃⴱⵙⴰⵜ ⵏⵏⴼⴰⵙ ⵏⵏⵓⵏ. ⴰⴷ ⵙⵡⵏ ⴽⵓⵍⵍⵓ ⵃⴰⵛⴰ ⴰⵏⴳⴳⴰⵔⵓ ⵉⵏⴼⴼⵙⵏ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "beber",
+      "indice": 2,
+      "original": "ⵙⵙⵓ #### ⵜⵉⴳⵓⵔⵉⵏ; ⵡⴰⵏⵏⴰ ⴳ ⵓⵢⴼⴼⵓⵙ ⵏⵏⴽ ⵉⵙⵙⵓ ⵢⴰⵜ ⴷⵔⵓⵙ, ⴷ ⵡⴰⵏⵏⴰ ⴳ ⵓⵢⴼⴼⵓⵙ ⵏⵏⵙ ⵢⴰⵜ ⴷⵔⵓⵙ ⴰⵔ 0",
+      "propuesta": "ⵙⵓ #### ⵉⵊⵖⴰⵎⵏ; ⵡⴰⵏⵏⴰ ⴳ ⵓⴼⵓⵙ ⵏⵏⴽ ⴰⴷ ⵉⵙⵓ ⵢⴰⵏ ⴷⵔⵓⵙ, ⵡⴰⵏⵏⴰ ⴳ ⵓⴼⵓⵙ ⵏⵏⵙ ⵢⴰⵏ ⴷⵔⵓⵙ ⴰⵔ 0"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "beber",
+      "indice": 3,
+      "original": "ⵙⵙⵓ 2 ⵜⵉⴳⵓⵔⵉⵏ ⵙⴳ ⵢⴰⵏ ⵓⴽⴰⵙ ⵓⵔ ⵏⵏⴽ",
+      "propuesta": "ⵙⵓ ⵙⵉⵏ ⵉⵊⵖⴰⵎⵏ ⵙⴳ ⵢⴰⵏ ⵍⴽⴰⵙⵙ ⵓⵔ ⵉⴳⵉⵏ ⵡⵉⵏⵏⴽ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "beber",
+      "indice": 4,
+      "original": "ⵙⵙⵓ 3 ⵜⵉⴳⵓⵔⵉⵏ ⵎⴽ ⵜⵙⵡⵉⴷ ⵉⵙ ⵢⴰⵏ ⴷⴰ ⵉⵍⴰ ⵉⵙⵎ ⵉⵅⵛⵛⴰⵏ",
+      "propuesta": "ⵙⵓ ⴽⵔⴰⴹ ⵉⵊⵖⴰⵎⵏ ⵎⴰ ⵜⵅⴰⵎⵎⵎⴷ ⵉⵙ ⵢⴰⵏ ⴷⴰ ⴷⴰⵔⵙ ⵉⵙⵎ ⵉⵅⵛⵏ ⴱⴰⵀⵔⴰ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "beber",
+      "indice": 5,
+      "original": "ⵙⵙⵓ 6 ⵜⵉⴳⵓⵔⵉⵏ; ⵡⴰⵏⵏⴰ ⴳ ⵓⵣⵍⵎⴰⴹ ⵏⵏⴽ ⵉⵙⵙⵓ 5, ⵡⴰⵏⵏⴰ ⴳ ⵓⵣⵍⵎⴰⴹ ⵏⵏⵙ 4, ⴰⵔ 0",
+      "propuesta": "ⵙⵓ 6 ⵉⵊⵖⴰⵎⵏ; ⵡⴰⵏⵏⴰ ⴳ ⵓⵣⵍⵎⴰⴹ ⵏⵏⴽ ⴰⴷ ⵉⵙⵓ 5, ⵡⴰⵏⵏⴰ ⴳ ⵓⵣⵍⵎⴰⴹ ⵏⵏⵙ 4, ⴰⵔ 0"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "beber",
+      "indice": 6,
+      "original": "ⵉⵙⵙⵓ ⵡⴰⵏⵏⴰ ⵉⵜⵜⵓⵔⵣⵏ ⵓⴳⴳⴰⵔ ⵙ ⵜⵉⵍⵉⴼⵓⵏ",
+      "propuesta": "ⴰⴷ ⵉⵙⵓ ⵡⴰⵏⵏⴰ ⵉⵜⵜⵄⵍⵍⵇⵏ ⵓⴳⴳⴰⵔ ⵙ ⵜⵉⵍⵉⵖⵔⵉ ⵏⵏⵙ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "beber",
+      "indice": 7,
+      "original": "ⵉⵙⵙⵓ ⵡⴰⵏⵏⴰ ⵉⵖⵣⵣⵉⴼⵏ ⵓⴳⴳⴰⵔ",
+      "propuesta": "ⴰⴷ ⵉⵙⵓ ⵡⴰⵏⵏⴰ ⵉⵖⵣⵣⵉⴼⵏ ⵓⴳⴳⴰⵔ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "beber",
+      "indice": 8,
+      "original": "ⵉⵙⵙⵓ ⵡⴰⵏⵏⴰ ⵉⵎⵥⵥⵉⵢⵏ ⴳ ⵜⵉⵖⵣⵉ, ⴰⴼ ⴰⴷ ⵉⴳ perfume",
+      "propuesta": "ⴰⴷ ⵉⵙⵓ ⵡⴰⵏⵏⴰ ⵉⵎⵥⵥⵉⵢⵏ ⴳ ⵜⵉⵖⵣⵉ ⴰⴽⴽⵯ, ⵃⵎⴰ ⴰⴷ ⵉⴳ ⵍⵄⵟⵔ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "beber",
+      "indice": 9,
+      "original": "ⵉⵙⵙⵓ ⵡⴰⵏⵏⴰ ⵉcompetitiveⵏ ⵓⴳⴳⴰⵔ",
+      "propuesta": "ⴰⴷ ⵉⵙⵓ ⵡⴰⵏⵏⴰ ⵉⵔⴰⵏ ⴰⴷ ⵉⵔⴱⵃ ⵓⴳⴳⴰⵔ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "beber",
+      "indice": 10,
+      "original": "ⵉⵙⵙⵓ ⵡⴰⵏⵏⴰ ⵉⵅⵛⵛⴰⵏ ⵓⴳⴳⴰⵔ",
+      "propuesta": "ⴰⴷ ⵉⵙⵓ ⵡⴰⵏⵏⴰ ⵉⵅⵛⵏⵏ ⵓⴳⴳⴰⵔ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "beber",
+      "indice": 11,
+      "original": "ⵉⵙⵙⵓ ⵡⴰⵏⵏⴰ ⵉⴼⵓⵍⴽⵉⵏ ⵓⴳⴳⴰⵔ",
+      "propuesta": "ⴰⴷ ⵉⵙⵓ ⵡⴰⵏⵏⴰ ⵉⴼⵓⵍⴽⵉⵏ ⵓⴳⴳⴰⵔ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "beber",
+      "indice": 12,
+      "original": "ⵉⵙⵙⵓ ⵡⴰⵏⵏⴰ ⵉⵛⵃⵃⴰⵏ ⵓⴳⴳⴰⵔ ⴳ ⵉⴷⵔⵉⵎⵏ",
+      "propuesta": "ⴰⴷ ⵉⵙⵓ ⵡⴰⵏⵏⴰ ⵉⵛⵃⵃⴰⵏ ⵓⴳⴳⴰⵔ ⴳ ⵉⴷⵔⵉⵎⵏ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "beber",
+      "indice": 13,
+      "original": "ⵉⵙⵙⵓ ⵡⴰⵏⵏⴰ ⵉⵜⵜⵓⵔⴰⵔⵏ singing ⵙ ⵓⵅⵛⵛⵓⴷ ⵓⴳⴳⴰⵔ",
+      "propuesta": "ⴰⴷ ⵉⵙⵓ ⵡⴰⵏⵏⴰ ⵉⵖⵏⵏⵊⴰⵏ ⵙ ⵡⵓⴷⴻⵎ ⴰⵇⴱⵉⵃ ⵓⴳⴳⴰⵔ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "beber",
+      "indice": 14,
+      "original": "ⵉⵙⵙⵓ ⵡⴰⵏⵏⴰ ⵉⵜⵜⴰⵜⵜⴰⵏ ⵓⴳⴳⴰⵔ",
+      "propuesta": "ⴰⴷ ⵉⵙⵓ ⵡⴰⵏⵏⴰ ⵉⵜⵜⴰⵜⵜⵏ ⵓⴳⴳⴰⵔ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "beber",
+      "indice": 15,
+      "original": "ⵉⵙⵙⵓ ⵡⴰⵏⵏⴰ ⵉdesperateⵏ ⵓⴳⴳⴰⵔ ⵉ sex",
+      "propuesta": "ⴰⴷ ⵉⵙⵓ ⵡⴰⵏⵏⴰ ⵉⵔⴰⵏ ⴱⴰⵀⵔⴰ ⵍⵄⴰⵍⴰⵇⴰ ⵏ ⵍⵊⵉⵏⵙ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "beber",
+      "indice": 16,
+      "original": "ⵉⵙⵙⵓ ⵡⴰⵏⵏⴰ ⵉⵙⴽⵔⵏ breakup ⵉⵇⵇⵔⴱⵏ ⵓⴳⴳⴰⵔ",
+      "propuesta": "ⴰⴷ ⵉⵙⵓ ⵡⴰⵏⵏⴰ ⵉⴱⴹⴰⵏ ⴷ ⵓⵎⴷⴷⴰⴽⴽⵯⵍ ⵏ ⵜⴰⵢⵔⵉ ⵏⵏⵙ ⵜⵉⴽⴽⵍⵜ ⵜⴰⵏⴳⴳⴰⵔⵓⵜ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "beber",
+      "indice": 17,
+      "original": "ⵉⵙⵙⵓ ⵡⴰⵏⵏⴰ ⵉⵍⴰⵏ music taste ⵉⵅⵛⵛⴰⵏ ⵓⴳⴳⴰⵔ",
+      "propuesta": "ⴰⴷ ⵉⵙⵓ ⵡⴰⵏⵏⴰ ⵉⵃⵎⵍⵏ ⴰⵥⴰⵡⴰⵏ ⵉⵅⵛⵏⵏ ⵓⴳⴳⴰⵔ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "beber",
+      "indice": 18,
+      "original": "ⵉⵙⵙⵓ ⵡⴰⵏⵏⴰ ⵉⵜⵜⴹⵚⴰⵏ ⵙ ⵓⵣⵔⵉⵔ",
+      "propuesta": "ⴰⴷ ⵉⵙⵓ ⵡⴰⵏⵏⴰ ⵉⴹⵚⴰⵏ ⵙ ⵙⵀⵓⵍⴰ ⵓⴳⴳⴰⵔ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "beber",
+      "indice": 19,
+      "original": "ⵉⵙⵙⵓ ⵡⴰⵏⵏⴰ ⵉⵜⵜⵉⵏⵉⵏ 'ⴷⴰⴷⴷⴰⵖ ⴳ 5 minutes'",
+      "propuesta": "ⴰⴷ ⵉⵙⵓ ⵡⴰⵏⵏⴰ ⵉⵜⵜⵉⵏⵉⵏ ⴷⴰⵢⵎⴰ «ⴷⴰ ⴷ ⵜⵜⴰⵡⴹⵖ ⴳ 5 ⴷⵇⴰⵢⵇ»"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "beber",
+      "indice": 20,
+      "original": "ⵉⵙⵙⵓ ⵡⴰⵏⵏⴰ ⵉⵜⵜⴰⵙⵏ ⵉ ⴽⵓ plan",
+      "propuesta": "ⴰⴷ ⵉⵙⵓ ⵡⴰⵏⵏⴰ ⵉⵇⴱⴱⵍⵏ ⴽⵓ ⵍⵒⵍⴰⵏ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "beber",
+      "indice": 21,
+      "original": "ⵉⵙⵙⵓ ⵡⴰⵏⵏⴰ ⵉⵍⴰⵏ music taste ⵉⴼⵓⵍⴽⵉⵏ ⵓⴳⴳⴰⵔ",
+      "propuesta": "ⴰⴷ ⵉⵙⵓ ⵡⴰⵏⵏⴰ ⵉⵃⵎⵍⵏ ⴰⵥⴰⵡⴰⵏ ⵉⴼⵓⵍⴽⵉⵏ ⵓⴳⴳⴰⵔ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "beber",
+      "indice": 22,
+      "original": "ⵉⵙⵙⵓ ⵡⴰⵏⵏⴰ birthday ⵏⵏⵙ ⵉⵇⵇⵔⴱⵏ ⵓⴳⴳⴰⵔ",
+      "propuesta": "ⴰⴷ ⵉⵙⵓ ⵡⴰⵏⵏⴰ ⵉⵇⵇⵔⴱ ⵡⴰⵙⵙ ⵏ ⵜⵍⴰⵍⵉⵜ ⵏⵏⵙ ⵓⴳⴳⴰⵔ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "beber",
+      "indice": 23,
+      "original": "ⵉⵙⵙⵓ ⴰⵏⴳⴳⴰⵔⵓ ⵉⵙⵙⵓⴷⵎⵏ ⵢⴰⵏ ⵓⵔ ⵉⴳⵉ partner ⵏⵏⵙ",
+      "propuesta": "ⴰⴷ ⵉⵙⵓ ⴰⵏⴳⴳⴰⵔⵓ ⵉⵙⵙⵓⴷⵎⵏ ⵢⴰⵏ ⵓⵔ ⵉⴳⵉⵏ ⴰⵎⴷⴷⴰⴽⴽⵯⵍ ⵏ ⵜⴰⵢⵔⵉ ⵏⵏⵙ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "beber",
+      "indice": 24,
+      "original": "ⵉⵙⵙⵓ ⴰⵏⴳⴳⴰⵔⵓ ⵉⵙⵖⴰⵏ condoms",
+      "propuesta": "ⴰⴷ ⵉⵙⵓ ⴰⵏⴳⴳⴰⵔⵓ ⵉⵙⵖⴰⵏ préservatifs"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "beber",
+      "indice": 25,
+      "original": "ⵉⵙⵙⵓ ⴰⵏⴳⴳⴰⵔⵓ ⵉⵢⵓⵣⵏⵏ text ⵉⵣⵏ",
+      "propuesta": "ⴰⴷ ⵉⵙⵓ ⴰⵏⴳⴳⴰⵔⵓ ⵢⵓⵣⵏⵏ ⵜⴰⴱⵔⴰⵜ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "beber",
+      "indice": 26,
+      "original": "ⵉⵙⵙⵓ ⴰⵏⴳⴳⴰⵔⵓ ⵉⵙⴽⵔⵏ sex ⴳ ⵜⴰⵎⵓⴱⵉⵍⵜ",
+      "propuesta": "ⴰⴷ ⵉⵙⵓ ⴰⵏⴳⴳⴰⵔⵓ ⵉⵙⴽⴰⵔⵏ ⵍⵄⴰⵍⴰⵇⴰ ⵏ ⵍⵊⵉⵏⵙ ⴳ ⵜⴰⵎⵓⴱⵉⵍ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "beber",
+      "indice": 27,
+      "original": "ⵉⵙⵙⵓ ⴰⵏⴳⴳⴰⵔⵓ ⵉⵥⵕⴰⵏ porn",
+      "propuesta": "ⴰⴷ ⵉⵙⵓ ⴰⵏⴳⴳⴰⵔⵓ ⵉⵥⵕⴰⵏ porno"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "beber",
+      "indice": 28,
+      "original": "ⵉⵙⵙⵓ ⴰⵏⴳⴳⴰⵔⵓ ⵉⵙⴽⵔⵏ three-way kiss",
+      "propuesta": "ⴰⴷ ⵉⵙⵓ ⴰⵏⴳⴳⴰⵔⵓ ⵉⵎⵙⴷⵎⴷⵏ ⴷ ⵙⵉⵏ ⵉⵎⴷⴰⵏ ⴳ ⵢⴰⵏ ⵡⴰⴽⵓⴷ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "beber",
+      "indice": 29,
+      "original": "ⵜⵙⵙⵓ ⵜⵎⴷⴷⴰⴽⴽⵯⵍⵜ ⵜⵎⵙⴽⵉⵔⵜ ⵓⴳⴳⴰⵔ",
+      "propuesta": "ⴰⴷ ⵉⵙⵓ ⵓⵎⴷⴰⵏ ⵉⵙⴽⴽⴰⵔⵏ ⵓⴳⴳⴰⵔ ⵙ ⵛⵛⵕⴰⴱ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "beber",
+      "indice": 30,
+      "original": "ⵜⵙⵙⵓ ⵜⵎⴷⴷⴰⴽⴽⵯⵍⵜ ⵓⵔ ⵜⵎⵙⴽⵉⵔⵜ ⵓⴳⴳⴰⵔ",
+      "propuesta": "ⴰⴷ ⵉⵙⵓ ⵓⵎⴷⴰⵏ ⵉⵙⴽⴽⴰⵔⵏ ⴷⵔⵓⵙ ⵓⴳⴳⴰⵔ ⵙ ⵛⵛⵕⴰⴱ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "beber",
+      "indice": 31,
+      "original": "ⵙⵙⵓ ⵢⴰⵜ ⵜⴰⴳⵓⵔⵉ ⵅⴼ ⴽⵓ unread notification ⴳ ⵜⵉⵍⵉⴼⵓⵏ ⵏⵏⴽ",
+      "propuesta": "ⵙⵓ ⵢⴰⵏ ⵓⵊⵖⴰⵎ ⴼ ⴽⵓ notification ⵓⵔ ⵜⵖⵔⵉⴷ ⴳ ⵜⵉⵍⵉⵖⵔⵉ ⵏⵏⴽ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "beber",
+      "indice": 32,
+      "original": "ⵉⵙⵙⵓ ⵡⴰⵏⵏⴰ ⵉⵙⵙⵎⵉⴹⵏ ⵓⴳⴳⴰⵔ",
+      "propuesta": "ⴰⴷ ⵉⵙⵓ ⵡⴰⵏⵏⴰ ⵉⵙⵙⵎⵎⴰⴹⵏ ⵓⴳⴳⴰⵔ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "beber",
+      "indice": 33,
+      "original": "ⵉⵙⵙⵓ ⵡⴰⵏⵏⴰ ⵉflirtⵏ ⵓⴳⴳⴰⵔ",
+      "propuesta": "ⴰⴷ ⵉⵙⵓ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴷ ⵢⴰⴼ ⵉⵎⵃⵎⴰⵍⵏ ⵓⴳⴳⴰⵔ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "beber",
+      "indice": 34,
+      "original": "ⵉⵙⵙⵓ ⵡⴰⵏⵏⴰ ⵉⵍⴱⵙⵏ white socks",
+      "propuesta": "ⴰⴷ ⵙⵡⵏ ⵡⵉⴷ ⵍⵙⵉⵏ chaussettes ⵉⵎⵍⵍⴰⵍⵏ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "beber",
+      "indice": 35,
+      "original": "ⵉⵙⵙⵓ ⵡⴰⵏⵏⴰ ⵉⵍⴱⵙⵏ flip-flops",
+      "propuesta": "ⴰⴷ ⵙⵡⵏ ⵡⵉⴷ ⵍⵙⵉⵏ tongs"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "beber",
+      "indice": 36,
+      "original": "ⵉⵙⵙⵓ ⵡⴰⵏⵏⴰ ⵉⵍⴰⵏ outfit ⵉⵖⵍⴰⵏ ⵓⴳⴳⴰⵔ",
+      "propuesta": "ⴰⴷ ⵉⵙⵓ ⵡⴰⵏⵏⴰ ⵉⵍⴰⵏ ⵉⵙⴻⵍⵙⴰ ⵉⵖⵍⴰⵏ ⵓⴳⴳⴰⵔ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "beber",
+      "indice": 37,
+      "original": "ⵉⵙⵙⵓ ⵡⴰⵏⵏⴰ ⵉⵍⴰⵏ underwear ⵉⵅⵛⵛⴰⵏ ⵓⴳⴳⴰⵔ",
+      "propuesta": "ⴰⴷ ⵉⵙⵓ ⵡⴰⵏⵏⴰ ⵉⵍⴰⵏ ⵉⵙⴻⵍⵙⴰ ⵏ ⴷⴷⴰⵡ ⵉⵅⵛⵏⵏ ⵓⴳⴳⴰⵔ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "beber",
+      "indice": 38,
+      "original": "ⵉⵙⵙⵓ ⵡⴰⵏⵏⴰ ⵉⵍⴰⵏ underwear ⵉsexyⵏ ⵓⴳⴳⴰⵔ",
+      "propuesta": "ⴰⴷ ⵉⵙⵓ ⵡⴰⵏⵏⴰ ⵉⵍⴰⵏ ⵉⵙⴻⵍⵙⴰ ⵏ ⴷⴷⴰⵡ sexy ⵓⴳⴳⴰⵔ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "beber",
+      "indice": 39,
+      "original": "ⵉⵙⵙⵓ ⵡⴰⵏⵏⴰ ⵉⵇⵇⵉⵎⵏ ⵙ ⵓⵣⵔⵉⵔ ⵓⴳⴳⴰⵔ ⵓⵔ ⵉⵙⴽⵉⵔ sex",
+      "propuesta": "ⴰⴷ ⵉⵙⵓ ⵡⴰⵏⵏⴰ ⵉⵇⵇⵉⵎⵏ ⵓⴳⴳⴰⵔ ⵏ ⵡⴰⴽⵓⴷ ⴱⵍⴰ ⵍⵄⴰⵍⴰⵇⴰ ⵏ ⵍⵊⵉⵏⵙ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "beber",
+      "indice": 40,
+      "original": "ⵉⵙⵙⵓ ⵡⴰⵏⵏⴰ ⵉⵔⴰⵏ ⴰⴷ ⵉⵙⵙⵓ",
+      "propuesta": "ⴰⴷ ⵉⵙⵓ ⵡⴰⵏⵏⴰ ⵉⵔⴰⵏ ⴰⴷ ⵉⵙⵓ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "beber",
+      "indice": 41,
+      "original": "ⵉⵙⵙⵓ ⵡⴰⵏⵏⴰ ⵉticklishⵏ ⵓⴳⴳⴰⵔ",
+      "propuesta": "ⴰⴷ ⵉⵙⵓ ⵡⴰⵏⵏⴰ ⵉⵜⵜⴹⵚⴰⵏ ⵓⴳⴳⴰⵔ ⵙ ⵜⵏⴻⵃⴽⴻⴹ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "beber",
+      "indice": 42,
+      "original": "ⵉⵙⵙⵓ ⵡⴰⵏⵏⴰ ⵉⵍⴰⵏ ⴰⵣⴰⵔ ⵉⵖⵣⵣⵉⴼⵏ ⵓⴳⴳⴰⵔ",
+      "propuesta": "ⴰⴷ ⵉⵙⵓ ⵡⴰⵏⵏⴰ ⵉⵍⴰⵏ ⴰⵣⴰⵔ ⵉⵖⵣⵣⵉⴼⵏ ⵓⴳⴳⴰⵔ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "beber",
+      "indice": 43,
+      "original": "ⵉⵙⵙⵓ ⵡⴰⵏⵏⴰ ⵉⵍⴰⵏ ⵉⵎⵉ ⵉsexyⵏ ⵓⴳⴳⴰⵔ",
+      "propuesta": "ⴰⴷ ⵉⵙⵓ ⵡⴰⵏⵏⴰ ⵉⵍⴰⵏ ⵉⵎⵉ sexy ⵓⴳⴳⴰⵔ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "beber",
+      "indice": 44,
+      "original": "ⵉⵙⵙⵓ ⵡⴰⵏⵏⴰ ⵉⵍⴰⵏ ⴰⴳⵏⵏⴰ ⴰⵎⵇⵔⴰⵏ ⵓⴳⴳⴰⵔ",
+      "propuesta": "ⴰⴷ ⵉⵙⵓ ⵡⴰⵏⵏⴰ ⵉⵍⴰⵏ ⵜⴰⵡⴻⵏⵣⴰ ⵜⴰⵎⵇⵇⵔⴰⵏⵜ ⵓⴳⴳⴰⵔ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "beber",
+      "indice": 45,
+      "original": "ⵉⵙⵙⵓ ⵡⴰⵏⵏⴰ ⵉⵍⴰⵏ ⵉⵎⵣⵣⴰⵖ ⵉⵎⵇⵇⵓⵔⴰⵏⵏ ⵓⴳⴳⴰⵔ",
+      "propuesta": "ⴰⴷ ⵉⵙⵓ ⵡⴰⵏⵏⴰ ⵉⵍⴰⵏ ⵉⵎⵥⵥⴰⵖⵏ ⵉⵎⵇⵇⵔⴰⵏⵏ ⵓⴳⴳⴰⵔ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "beber",
+      "indice": 46,
+      "original": "ⵉⵙⵙⵓ ⵡⴰⵏⵏⴰ ⵉⵍⴰⵏ exes ⵉⵅⵛⵛⴰⵏ ⵓⴳⴳⴰⵔ",
+      "propuesta": "ⴰⴷ ⵉⵙⵓ ⵡⴰⵏⵏⴰ ⵉⵍⴰⵏ ex ⵏⵏⵙ ⵉⵅⵛⵏⵏ ⵓⴳⴳⴰⵔ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "beber",
+      "indice": 47,
+      "original": "ⵉⵙⵙⵓ ⵡⴰⵏⵏⴰ ⵉⵍⴱⵙⵏ ⵙ ⵓⵅⵛⵛⵓⴷ ⵓⴳⴳⴰⵔ",
+      "propuesta": "ⴰⴷ ⵉⵙⵓ ⵡⴰⵏⵏⴰ ⵉⵍⵙⴰⵏ ⵙ ⵡⵓⴷⴻⵎ ⴰⵇⴱⵉⵃ ⵓⴳⴳⴰⵔ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "beber",
+      "indice": 48,
+      "original": "ⵙⵙⵓⵏ football fans",
+      "propuesta": "ⴰⴷ ⵙⵡⵏ ⵡⵉⴷ ⵉⵃⵎⵍⵏ ⵍⴽⵓⵔⵔⴰ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "beber",
+      "indice": 49,
+      "original": "Smokers drink",
+      "propuesta": "ⴰⴷ ⵙⵡⵏ ⵡⵉⴷ ⵉⵜⴽⵎⵉⵏ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "beber",
+      "indice": 50,
+      "original": "ⵙⵙⵓⵏ gymbros",
+      "propuesta": "ⴰⴷ ⵙⵡⵏ ⵡⵉⴷ ⵉⴷⴷⴰⵏ ⴷⴰⵢⵎⴰ ⵙ salle de sport"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "beber",
+      "indice": 51,
+      "original": "ⵙⵙⵓⵏ ⵉⵎⵔⴰⵔⴰⵏ ⵉⵔⴰⵏ sex ⴰⵙⵙⴰ; 2 ⵜⵉⴳⵓⵔⵉⵏ ⵎⴽ ⵙⵡⵉⵏ ⵉⵙ ⴰⴷ ⵜ ⵙⴽⵔⵏ",
+      "propuesta": "ⴰⴷ ⵙⵡⵏ ⵉⵎⵓⵔⴰⵔⵏ ⵉⵔⴰⵏ ⵍⵄⴰⵍⴰⵇⴰ ⵏ ⵍⵊⵉⵏⵙ ⴰⵙⵙⴰ; ⵙⵓ ⵙⵉⵏ ⵉⵊⵖⴰⵎⵏ ⵎⴰ ⵜⵜⵅⴰⵎⵎⴷⵎ ⵉⵙ ⵔⴰⴷ ⵜⵜ ⵜⵙⴽⵔⵎ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "beber",
+      "indice": 52,
+      "original": "Pisces drink",
+      "propuesta": "ⴰⴷ ⵙⵡⵏ ⵡⵉⴷ ⵏ ⴱⵓⵔⵊ ⵏ ⵉⵙⵍⵎⴰⵏ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "beber",
+      "indice": 53,
+      "original": "ⵙⵙⵓⵏ ⵡⵉⵍⵍⵉ ⵉⵖⵣⵣⵉⴼⵏ ⵓⴳⴳⴰⵔ ⵏ 1.75 m",
+      "propuesta": "ⴰⴷ ⵙⵡⵏ ⵡⵉⴷ ⵉⵖⵣⵣⵉⴼⵏ ⵓⴳⴳⴰⵔ ⵏ 1,75 m"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "beber",
+      "indice": 54,
+      "original": "ⵙⵙⵓⵏ ⵡⵉⵍⵍⵉ ⵉⵎⵥⵥⵉⵢⵏ ⵅⴼ 1.75 m",
+      "propuesta": "ⴰⴷ ⵙⵡⵏ ⵡⵉⴷ ⵉⵎⵥⵥⵉⵢⵏ ⴷⴷⴰⵡ 1,75 m"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "beber",
+      "indice": 55,
+      "original": "ⵙⵙⵓⵏ ⵡⵉⵍⵍⵉ ⵉⵍⴰⵏ beard ⵎⴰⵏ ⴰⵏⴰⵡ",
+      "propuesta": "ⴰⴷ ⵙⵡⵏ ⵡⵉⴷ ⵉⵍⴰⵏ ⵜⴰⵎⴰⵔⵜ ⵏ ⴽⵓ ⴰⵏⴰⵡ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "beber",
+      "indice": 56,
+      "original": "ⵙⵙⵓⵏ ⵡⵉⵍⵍⵉ ⵉⵍⴰⵏ driving licence",
+      "propuesta": "ⴰⴷ ⵙⵡⵏ ⵡⵉⴷ ⵉⵍⴰⵏ permis de conduire"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "beber",
+      "indice": 57,
+      "original": "ⵙⵙⵓⵏ ⵡⵉⵍⵍⵉ ⵉⵍⴰⵏ curly ⴰⵏⵣⴰⴷ",
+      "propuesta": "ⴰⴷ ⵙⵡⵏ ⵡⵉⴷ ⵉⵍⴰⵏ ⴰⵣⴰⵔ ⵉⵇⵔⵔⵇⵏ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "beber",
+      "indice": 58,
+      "original": "ⵙⵙⵓⵏ ⵡⵉⵍⵍⵉ ⵉⵍⴰⵏ brothers/sisters",
+      "propuesta": "ⴰⴷ ⵙⵡⵏ ⵡⵉⴷ ⵉⵍⴰⵏ ⴰⵢⵜⵎⴰ ⵏⵉⵖ ⵉⵙⵜⵎⴰ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "beber",
+      "indice": 59,
+      "original": "Anyone with a cracked or scratched phone screen drinks",
+      "propuesta": "ⴰⴷ ⵙⵡⵏ ⵡⵉⴷ ⴷⴰⵔⵙⵏ écran ⵏ ⵜⵉⵍⵉⵖⵔⵉ ⵉⵕⵥⴰⵏ ⵏⵉⵖ ⵉⵅⵔⴷⵛⵏ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "beber",
+      "indice": 60,
+      "original": "ⵙⵙⵓⵏ ⵡⵉⵍⵍⵉ ⵉⵍⴰⵏ pets",
+      "propuesta": "ⴰⴷ ⵙⵡⵏ ⵡⵉⴷ ⵉⵍⴰⵏ ⵍⵃⴰⵢⴰⵡⴰⵏⴰⵜ ⵏ ⵜⴷⴷⴰⵔⵜ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "beber",
+      "indice": 61,
+      "original": "ⵙⵙⵓⵏ ⵡⵉⵍⵍⵉ ⵉⵍⴰⵏ piercings",
+      "propuesta": "ⴰⴷ ⵙⵡⵏ ⵡⵉⴷ ⵉⵍⴰⵏ piercings"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "beber",
+      "indice": 62,
+      "original": "ⵙⵙⵓⵏ ⵡⵉⵍⵍⵉ ⵉⵍⴰⵏ tattoos",
+      "propuesta": "ⴰⴷ ⵙⵡⵏ ⵡⵉⴷ ⵉⵍⴰⵏ tatouages"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "beber",
+      "indice": 63,
+      "original": "Single people drink",
+      "propuesta": "ⴰⴷ ⵙⵡⵏ ⵡⵉⴷ ⵓⵔ ⵏⴻⵙⵄⵉ ⴰⵎⴷⴷⴰⴽⴽⵯⵍ ⵏ ⵜⴰⵢⵔⵉ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "beber",
+      "indice": 64,
+      "original": "ⵉⵙⵙⵓ ⵡⴰⵏⵏⴰ ⵉⵍⴰⵏ long-distance relationship",
+      "propuesta": "ⴰⴷ ⵙⵡⵏ ⵡⵉⴷ ⵉ ⵉⵍⴰⵏ ⵍⵄⴰⵍⴰⵇⴰ ⵏ ⵜⴰⵢⵔⵉ ⵙ ⵍⴱⵄⴷ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "beber",
+      "indice": 65,
+      "original": "ⵙⵙⵓⵏ ⵡⵉⵍⵍⵉ ⵉⵍⴰⵏ ⵓⴳⴳⴰⵔ ⵏ 3 tattoos",
+      "propuesta": "ⴰⴷ ⵙⵡⵏ ⵡⵉⴷ ⵉⵍⴰⵏ ⵓⴳⴳⴰⵔ ⵏ ⴽⵔⴰⴹ tatouages"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "beber",
+      "indice": 66,
+      "original": "ⵙⵙⵓⵏ ⵡⵉⵍⵍⵉ ⵉⵍⴰⵏ A ⴳ ⵉⵙⵎ ⵏⵏⵙⵏ",
+      "propuesta": "ⴰⴷ ⵙⵡⵏ ⵡⵉⴷ ⵉⵍⴰⵏ ⴰ ⴳ ⵉⵙⵎ ⵏⵏⵙⵏ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "beber",
+      "indice": 67,
+      "original": "ⵙⵙⵓⵏ ⵡⵉⵍⵍⵉ ⵉⵍⴰⵏ E ⴳ ⵉⵙⵎ ⵏⵏⵙⵏ",
+      "propuesta": "ⴰⴷ ⵙⵡⵏ ⵡⵉⴷ ⵉⵍⴰⵏ ⴻ ⴳ ⵉⵙⵎ ⵏⵏⵙⵏ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "beber",
+      "indice": 68,
+      "original": "ⵙⵙⵓⵏ ⵡⵉⵍⵍⵉ ⵉⵍⴰⵏ I ⴳ ⵉⵙⵎ ⵏⵏⵙⵏ",
+      "propuesta": "ⴰⴷ ⵙⵡⵏ ⵡⵉⴷ ⵉⵍⴰⵏ ⵉ ⴳ ⵉⵙⵎ ⵏⵏⵙⵏ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "beber",
+      "indice": 69,
+      "original": "ⵙⵙⵓⵏ ⵡⵉⵍⵍⵉ ⵉⵍⴰⵏ O ⴳ ⵉⵙⵎ ⵏⵏⵙⵏ",
+      "propuesta": "ⴰⴷ ⵙⵡⵏ ⵡⵉⴷ ⵉⵍⴰⵏ ⵎ ⴳ ⵉⵙⵎ ⵏⵏⵙⵏ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "beber",
+      "indice": 70,
+      "original": "ⵙⵙⵓⵏ ⵡⵉⵍⵍⵉ ⵉⵍⴰⵏ U ⴳ ⵉⵙⵎ ⵏⵏⵙⵏ",
+      "propuesta": "ⴰⴷ ⵙⵡⵏ ⵡⵉⴷ ⵉⵍⴰⵏ ⵓ ⴳ ⵉⵙⵎ ⵏⵏⵙⵏ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "beber",
+      "indice": 71,
+      "original": "ⵙⵙⵓⵏ ⴽⵓⵍⵍⵓ ⵎⴳⴰⵍ ⵏⴽⴽ",
+      "propuesta": "ⴰⴷ ⵙⵡⵏ ⴽⵓⵍⵍⵓ ⵃⴰⵛⴰ ⵏⴽⴽ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "beber",
+      "indice": 72,
+      "original": "ⵙⴽⵔⴰⵜ toast ⴽⵓⵍⵍⵓ ⵉ gathering ⴰⴷ ⵉⴼⵓⵍⴽⵉⵏ",
+      "propuesta": "ⵙⵙⴰⵍ ⵢⴰⵜ ⵍⴽⵉⵙⴰⵏ ⴽⵓⵍⵍⵓ ⴼ ⵜⵓⵎⵍⵉⵍⵉⵜ ⴰⴷ ⵉⴼⵓⵍⴽⵉⵏ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "beber",
+      "indice": 73,
+      "original": "ⴳ turn ⴷ ⵉⴷⴷⴰⵏ, ⵙⵙⵓⵏ ⵡⵉⵍⵍⵉ ⵉⵜⵜⴹⵚⴰⵏ ⴷ ⵡⵉⵍⵍⵉ ⵜⵏ ⵉⵙⵙⴹⵚⴰⵏ",
+      "propuesta": "ⴳ ⵏⵓⴱⴰ ⵉⴷⴷⴰⵏ, ⴰⴷ ⵙⵡⵏ ⵡⵉⴷ ⵉⴹⵚⴰⵏ ⴷ ⵡⵉⴷ ⵜⵏ ⵉⵙⵙⴹⵚⴰⵏ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "beber",
+      "indice": 74,
+      "original": "The floor is lava: ⴰⵏⴳⴳⴰⵔⵓ ⵉⵍⵍⴰⵏ ⴳ ⵓⴹⴰⵕ ⵉⴽⵎⵎⵍ ⵜⴰⴽⴰⵙⵜ",
+      "propuesta": "ⵍⵇⴰⵄⴰ ⵜⴳⴰ ⵜⵉⵎⵙⵙ: ⴰⵏⴳⴳⴰⵔⵓ ⵏⵏⴰ ⵓⵔ ⵢⵓⵍⵉⵏ ⵙ ⵓⴼⵍⵍⴰ ⴰⴷ ⵉⵙⵎⴷ ⵍⴽⴰⵙⵙ ⵏⵏⵙ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "beber",
+      "indice": 75,
+      "original": "ⵙⵙⵓⵏ ⵡⵉⵍⵍⵉ ⵉⵍⴰⵏ dark ⴰⵏⵣⴰⴷ",
+      "propuesta": "ⴰⴷ ⵙⵡⵏ ⵡⵉⴷ ⵉⵍⴰⵏ ⴰⵣⴰⵔ ⴰⴱⵔⴽⴰⵏ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "beber",
+      "indice": 76,
+      "original": "ⵡⵉⵍⵍⵉ ⵉⵣⴰⵢⴷⵏ ⵅⴼ 80 kg ⴰⴷ ⴽⵎⵎⵍⵏ drink ⵏⵏⵙⵏ",
+      "propuesta": "ⵡⵉⴷ ⵉⵣⴰⵢⴷⵏ ⴼ 80 kg ⴰⴷ ⵙⵎⵎⴷⵏ ⵜⵉⵙⵙⵉⵜ ⵏⵏⵙⵏ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "beber",
+      "indice": 77,
+      "original": "ⵙⵙⵓⵏ ⵡⵉⵍⵍⵉ ⵉⴷⵔⵓⵙⵏ ⵅⴼ 70 kg",
+      "propuesta": "ⴰⴷ ⵙⵡⵏ ⵡⵉⴷ ⵉⴷⵔⵓⵙⵏ ⴼ 70 kg"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "beber",
+      "indice": 78,
+      "original": "ⵙⵙⵓⵏ ⵡⵉⵍⵍⵉ ⵉⵍⴰⵏ partner",
+      "propuesta": "ⴰⴷ ⵙⵡⵏ ⵡⵉⴷ ⵉⵍⴰⵏ ⴰⵎⴷⴷⴰⴽⴽⵯⵍ ⵏ ⵜⴰⵢⵔⵉ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "beber",
+      "indice": 79,
+      "original": "ⵙⵙⵓⵏ ⵡⵉⵍⵍⵉ ⵉⵍⴰⵏ light skin",
+      "propuesta": "ⴰⴷ ⵙⵡⵏ ⵡⵉⴷ ⵉⵍⴰⵏ ⴰⴳⵍⵉⵎ ⴰⵎⵍⵍⴰⵍ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "beber",
+      "indice": 80,
+      "original": "ⵙⵙⵓⵏ blondes",
+      "propuesta": "ⴰⴷ ⵙⵡⵏ ⵡⵉⴷ ⵉⵍⴰⵏ ⴰⵣⴰⵔ ⴰⵥⴰⴳⵯ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "beber",
+      "indice": 81,
+      "original": "ⵉⵏⵉ surnames ⵏ ⴽⵓⵍⵍⵓ ⵉⵎⵔⴰⵔⴰⵏ. ⵙⵙⵓ ⵅⴼ ⴽⵓ mistake",
+      "propuesta": "ⵉⵏⵉ ⵉⵙⵎⴰⵡⵏ ⵏ ⵜⵡⴰⵛⵓⵍⵉⵏ ⵏ ⵉⵎⵓⵔⴰⵔⵏ ⴽⵓⵍⵍⵓ. ⵙⵓ ⵢⴰⵏ ⵓⵊⵖⴰⵎ ⴼ ⴽⵓ ⵍⵖⵍⵟⴰ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "beber",
+      "indice": 82,
+      "original": "ⵉⵏⵉ ⵢⴰⵜ ⴰⵙⴰⵔⵓ. ⵡⵉⵍⵍⵉ ⵓⵔ ⵜⵜ ⵥⵕⵉⵏ ⵙⵙⵓⵏ",
+      "propuesta": "ⵉⵏⵉ ⵢⴰⵏ film. ⵡⵉⴷ ⵓⵔ ⵜ ⵥⵕⵉⵏ ⴰⴷ ⵙⵡⵏ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "beber",
+      "indice": 83,
+      "original": "ⵉⵙⵙⵓ ⵡⴰⵏⵏⴰ ⵉⵍⴱⵙⵏ high heels",
+      "propuesta": "ⴰⴷ ⵙⵡⵏ ⵡⵉⴷ ⵍⵙⵉⵏ talons hauts"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "beber",
+      "indice": 84,
+      "original": "ⵎⴽ ⵜⵍⴱⵙⴷ watch, ⵙⵙⵓ",
+      "propuesta": "ⵎⴰ ⵜⵍⵙⴷ ⵙⴰⵄⴰ ⵏ ⵓⴼⵓⵙ, ⵙⵓ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "beber",
+      "indice": 85,
+      "original": "ⵎⴽ ⵜⵍⵉⴷ rings, ⵙⵙⵓ",
+      "propuesta": "ⵎⴰ ⵜⵍⵙⴷ ⵜⵉⵅⵓⵜⴰⵎ, ⵙⵓ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "beber",
+      "indice": 86,
+      "original": "ⵎⴽ ⵜⵉⵍⵉⴼⵓⵏ ⵏⵏⴽ ⵉⴱⴰⵏ, ⵙⵙⵓ",
+      "propuesta": "ⵎⴰ ⵜⵉⵍⵉⵖⵔⵉ ⵏⵏⴽ ⵜⴱⴰⵏ, ⵙⵓ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "beber",
+      "indice": 87,
+      "original": "ⴽⵓⵍⵍⵓ ⵉⵎⵔⴰⵔⴰⵏ ⵙⵙⵓⵏ ⵎⴰⴷ ⵙⵡⴰⵏ ⴳ ⵜⴰⵏⴰⴹⵜ ⵉⵣⵔⵉⵏ",
+      "propuesta": "ⴽⵓⵍⵍⵓ ⵉⵎⵓⵔⴰⵔⵏ ⴰⴷ ⵙⵡⵏ ⵎⴰⵢⴷ ⵙⵡⴰⵏ ⴳ ⵜⴰⵙⵓⵏⵜ ⵉⵣⵔⵉⵏ"
     }
   ],
   "siguiente": [
     "non_ios",
-    "beber",
+    "yoNuncaFrases",
     0
   ],
   "paresImpostor": [
