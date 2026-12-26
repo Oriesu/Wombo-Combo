@@ -302,7 +302,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          599
+          720
         ]
       ]
     },
@@ -1960,12 +1960,187 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 594,
       "original": "我從來沒有為了泡人而加入健身房",
       "propuesta": "我從來沒有為了撩人才辦健身房會員"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "yoNuncaFrases",
+      "indice": 605,
+      "original": "我從來沒有從腳車上摔下來",
+      "propuesta": "我從來沒有從腳踏車上摔下來"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "yoNuncaFrases",
+      "indice": 606,
+      "original": "我從來沒有換過發色",
+      "propuesta": "我從來沒有換過髮色"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "yoNuncaFrases",
+      "indice": 641,
+      "original": "我從來沒有跟比自己大或小超過10歲的人搞過",
+      "propuesta": "我從來沒有跟年齡相差超過10歲的成年人熱吻過"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "yoNuncaFrases",
+      "indice": 642,
+      "original": "我從來沒有跟比自己大或小超過5歲的人搞過",
+      "propuesta": "我從來沒有跟年齡相差超過5歲的成年人熱吻過"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "yoNuncaFrases",
+      "indice": 643,
+      "original": "我從來沒有只是為了傷害第三個人而跟某個人搞上",
+      "propuesta": "我從來沒有只是為了傷害另一個人而跟某個人熱吻"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "yoNuncaFrases",
+      "indice": 644,
+      "original": "我從來沒有因為太飢渴而隨便跟人搞上",
+      "propuesta": "我從來沒有因為太寂寞而隨便找人熱吻"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "yoNuncaFrases",
+      "indice": 645,
+      "original": "我從來沒有因為可憐對方而跟他搞上",
+      "propuesta": "我從來沒有因為可憐某個人而跟對方熱吻"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "yoNuncaFrases",
+      "indice": 646,
+      "original": "我從來沒有跟現場某個人搞過",
+      "propuesta": "我從來沒有跟現場某個人熱吻過"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "yoNuncaFrases",
+      "indice": 647,
+      "original": "我從來沒有跟剛吐完的人搞過",
+      "propuesta": "我從來沒有跟剛吐完的人熱吻過"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "yoNuncaFrases",
+      "indice": 648,
+      "original": "我從來沒有跟自己不喜歡的人搞過",
+      "propuesta": "我從來沒有跟自己不喜歡的人熱吻過"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "yoNuncaFrases",
+      "indice": 649,
+      "original": "我從來沒有跟有另一半的人搞過",
+      "propuesta": "我從來沒有跟有另一半的人熱吻過"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "yoNuncaFrases",
+      "indice": 650,
+      "original": "我從來沒有剛跟人搞完就立刻後悔",
+      "propuesta": "我從來沒有跟人熱吻後立刻就後悔了"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "yoNuncaFrases",
+      "indice": 651,
+      "original": "我從來沒有同一晚跟兩個或以上不同性別的人搞過",
+      "propuesta": "我從來沒有同一晚跟兩個或以上不同性別的人熱吻過"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "yoNuncaFrases",
+      "indice": 652,
+      "original": "我從來沒有同一晚跟兩個人或以上搞過",
+      "propuesta": "我從來沒有同一晚跟兩個人或以上熱吻過"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "yoNuncaFrases",
+      "indice": 653,
+      "original": "我從來沒有同時跟兩個人搞過",
+      "propuesta": "我從來沒有同時跟兩個人親熱接吻"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "yoNuncaFrases",
+      "indice": 654,
+      "original": "我從來沒有跟朋友搞過的同一個人搞過",
+      "propuesta": "我從來沒有跟朋友熱吻過的同一個人熱吻過"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "yoNuncaFrases",
+      "indice": 655,
+      "original": "我從來沒有跟最好的朋友搞過",
+      "propuesta": "我從來沒有跟最好的朋友熱吻過"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "yoNuncaFrases",
+      "indice": 656,
+      "original": "我從來沒有跟正在讀這句話的人搞過",
+      "propuesta": "我從來沒有跟正在讀這句話的人熱吻過"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "yoNuncaFrases",
+      "indice": 657,
+      "original": "我從來沒有跟外國人搞過或上過床",
+      "propuesta": "我從來沒有跟外國人熱吻過或上過床"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "yoNuncaFrases",
+      "indice": 658,
+      "original": "我從來沒有跟朋友的前任搞過或上過床",
+      "propuesta": "我從來沒有跟朋友的前任熱吻過或上過床"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "yoNuncaFrases",
+      "indice": 684,
+      "original": "我從來沒有忘記自己跟某個人搞過",
+      "propuesta": "我從來沒有忘記過自己曾經熱吻過的某個人"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "yoNuncaFrases",
+      "indice": 697,
+      "original": "我從來沒有想過跟現場某個人搞上",
+      "propuesta": "我從來沒有想過跟現場某個人熱吻"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "yoNuncaFrases",
+      "indice": 700,
+      "original": "我從來沒有做愛時扯傷過雞雞下面的皮",
+      "propuesta": "我從來沒有做愛時弄斷過包皮繫帶"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "yoNuncaFrases",
+      "indice": 716,
+      "original": "我絕對不會跟現場某個人搞上",
+      "propuesta": "我絕對不會跟現場任何人熱吻"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "yoNuncaFrases",
+      "indice": 718,
+      "original": "我從來沒有選過吃一頓超好吃的，而放棄做愛",
+      "propuesta": "我從來不會為了吃頓好的而放棄做愛"
     }
   ],
   "siguiente": [
     "ios",
-    "yoNuncaFrases",
-    600
+    "impostorComunes",
+    0
   ]
 }
 <!-- AUDIT-END -->
