@@ -354,6 +354,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           128
         ]
+      ],
+      "beber": [
+        [
+          0,
+          87
+        ]
       ]
     }
   },
@@ -9023,11 +9029,109 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 118,
       "original": "Jamoalar navbat bilan uchrashuvni bekor qilish bahonalarini aytsin. Birinchi takrorlagan yoki yangi bahona topolmagan jamoa bu raundda yutqazadi.",
       "propuesta": "Navbat bilan kechki sayrni bekor qilish bahonalarini ayting. Birinchi bahonani takrorlagan yoki g‘oyasi tugagan jamoa raundni yutqazadi."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "beber",
+      "indice": 0,
+      "original": "---- bilan bottle flip qiling. Birinchi eplagan ikkinchisini ichiradi",
+      "propuesta": "---- bilan butilkani havoda aylantirib tikkasiga tushiring. Birinchi eplagan ikkinchisini ichiradi"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "beber",
+      "indice": 8,
+      "original": "Eng bo‘yi past odam ichadi — «atirga aylansin»",
+      "propuesta": "Bo‘yi eng past odam ichadi — qimmat narsalar kichkina idishda bo‘ladi"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "beber",
+      "indice": 23,
+      "original": "Jufti bo‘lmagan odamni eng oxirgi o‘pgan kishi ichadi",
+      "propuesta": "O‘z juftidan boshqa odamni eng oxirgi o‘pgan kishi ichadi"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "beber",
+      "indice": 27,
+      "original": "Porno eng yaqinda ko‘rgan odam ichadi",
+      "propuesta": "Eng yaqinda porno ko‘rgan odam ichadi"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "beber",
+      "indice": 32,
+      "original": "Eng yomon hidlaydigan odam ichadi",
+      "propuesta": "Eng badbo‘y odam ichadi"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "beber",
+      "indice": 33,
+      "original": "Eng ko‘p odam ilintiradigan odam ichadi",
+      "propuesta": "Tanishish va gap otishda eng omadi yurishgan odam ichadi"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "beber",
+      "indice": 36,
+      "original": "Outfiti eng qimmat odam ichadi",
+      "propuesta": "Eng qimmat kiyim kiygan odam ichadi"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "beber",
+      "indice": 46,
+      "original": "Ex’lari eng xunuk odam ichadi",
+      "propuesta": "Sobiq sevgililari eng xunuk odam ichadi"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "beber",
+      "indice": 50,
+      "original": "Gymbro’lar ichadi",
+      "propuesta": "Sport zalidan chiqmaydiganlar ichadi"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "beber",
+      "indice": 51,
+      "original": "Bugun seks qilgisi kelganlar ichadi; bo‘ladi deb ishonsa 2 qultum",
+      "propuesta": "Bugun seks qilgisi kelganlar ichadi; uddalashiga ishonsa 2 qultum ichadi"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "beber",
+      "indice": 59,
+      "original": "Mobil ekrani singan yoki tirnalganlar ichishadi",
+      "propuesta": "Telefon ekrani singan yoki tirnalganlar ichadi"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "beber",
+      "indice": 63,
+      "original": "Yolg'iz odamlar ichishadi",
+      "propuesta": "Jufti yo‘qlar ichadi"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "beber",
+      "indice": 79,
+      "original": "Ochiq terililar ichadi",
+      "propuesta": "Terisi och rangdagilar ichadi"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "beber",
+      "indice": 83,
+      "original": "Poshnali oyoq kiyim kiyganlar ichadi",
+      "propuesta": "Baland poshnali oyoq kiyim kiyganlar ichadi"
     }
   ],
   "siguiente": [
     "non_ios",
-    "beber",
+    "yoNuncaFrases",
     0
   ]
 }
