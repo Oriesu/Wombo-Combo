@@ -274,7 +274,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "verdades": [
         [
           0,
-          79
+          177
         ]
       ]
     },
@@ -1750,12 +1750,194 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 76,
       "original": "Ṣé o ti lọ sí ìpàdé ìfẹ́ pẹ̀lú ẹni tí o pàdé lórí ayélujára rí?",
       "propuesta": "Ṣé o ti lọ sí date pẹ̀lú ẹni tí o pàdé lórí ayélujára rí?"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "verdades",
+      "indice": 80,
+      "original": "Ṣé o ti bá ẹni ti abo/akọ kan naa lòpọ̀ rí?",
+      "propuesta": "Ṣé o ti bá ẹni tó jẹ́ akọ tàbí abo bí ìwọ ṣe rí lòpọ̀ rí?"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "verdades",
+      "indice": 83,
+      "original": "Ṣé o ti ní ìbálòpọ̀ lórí ibùsùn àwọn ìbátan olólùfẹ́ rẹ rí?",
+      "propuesta": "Ṣé o ti ní ìbálòpọ̀ lórí ibùsùn àwọn òbí olólùfẹ́ rẹ rí?"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "verdades",
+      "indice": 86,
+      "original": "Ṣé o ti ní àlá ìbálòpọ̀ nípa ẹnikan níbí rí?",
+      "propuesta": "Ṣé o ti lá àlá ìbálòpọ̀ nípa ẹnikan níbí rí tí àtọ̀ fi tú jáde?"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "verdades",
+      "indice": 94,
+      "original": "Owó mélòó ni wọ́n gbọ́dọ̀ fún ọ kí o tó fá ìpénpéjú rẹ?",
+      "propuesta": "Owó mélòó ni wọ́n gbọ́dọ̀ fún ọ́ kí o tó fá irun ojú rẹ lókè ojú méjèèjì?"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "verdades",
+      "indice": 101,
+      "original": "Kí ni ohun tó ń ríra jù tí o ti ṣe ní gbangba?",
+      "propuesta": "Kí ni ohun ìríra tó burú jù tí o ti ṣe ní gbangba?"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "verdades",
+      "indice": 113,
+      "original": "Kí ni o máa ṣe tí o bá rí viaṣọ ọmútor nínú tábìlì lẹ́gbẹ̀ẹ́ ibùsùn ìyá rẹ?",
+      "propuesta": "Kí ni o máa ṣe tí o bá rí vibrator nínú tábìlì lẹ́gbẹ̀ẹ́ ibùsùn ìyá rẹ?"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "verdades",
+      "indice": 115,
+      "original": "Kí ni o máa ṣe tí o bá fi fọ́tò ìhòòhò rẹ ránṣẹ́ sí ẹgbẹ́ kíláàsì tàbí iṣẹ́ láìmọ̀ọ́mọ̀, tí o kò sì lè pa á rẹ́?",
+      "propuesta": "Kí ni o máa ṣe tí o bá fi nude rẹ ránṣẹ́ sí group kíláàsì tàbí iṣẹ́ láìmọ̀ọ́mọ̀ tí o kò sì lè pa á rẹ́?"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "verdades",
+      "indice": 117,
+      "original": "Kí ni o máa ṣe tí o bá di abo/akọ tó yàtọ̀ fún ọjọ́ kan?",
+      "propuesta": "Kí ni o máa ṣe tí o bá di akọ dípò abo tàbí abo dípò akọ fún ọjọ́ kan?"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "verdades",
+      "indice": 118,
+      "original": "Kí ni o máa ṣe tí olólùfẹ́ arákùnrin tàbí arábìnrin rẹ bá tage sí ọ?",
+      "propuesta": "Kí ni o máa ṣe tí olólùfẹ́ arákùnrin tàbí arábìnrin rẹ bá gbìyànjú láti bá ọ ṣeré ìfẹ́?"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "verdades",
+      "indice": 120,
+      "original": "Kí ni o máa ṣe tí ẹnikan bá halẹ̀ pé yóò tú àṣírí rẹ tó tóbi jù síta àfi tí o bá fún un ní $10,000?",
+      "propuesta": "Kí ni o máa ṣe tí ẹnikan bá halẹ̀ pé yóò tú àṣírí rẹ tó tóbi jù síta àfi tí o bá fún un ní ₦5,2 mílíọ̀nù (3,3 mílíọ̀nù FCFA)?"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "verdades",
+      "indice": 122,
+      "original": "Kí ni o máa ṣe tí o bá rí i pé o ti bá ìbátan rẹ kejì lòpọ̀ láìmọ̀?",
+      "propuesta": "Kí ni o máa ṣe tí o bá rí i pé o ti bá ẹbí rẹ tí ó jẹ́ second cousin lòpọ̀ láìmọ̀?"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "verdades",
+      "indice": 124,
+      "original": "Kí ni o máa ṣe tí ẹnikan bá fún ọ ní $5,000 láti ṣe ijó ìhòòhò níwájú ènìyàn 100?",
+      "propuesta": "Kí ni o máa ṣe tí ẹnikan bá fún ọ ní ₦2,6 mílíọ̀nù (1,65 mílíọ̀nù FCFA) láti ṣe striptease níwájú ènìyàn 100?"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "verdades",
+      "indice": 126,
+      "original": "Kí ni o máa ṣe tí olólùfẹ́ rẹ bá ní kí o fín orúkọ rẹ sí ara?",
+      "propuesta": "Kí ni o máa ṣe tí olólùfẹ́ rẹ bá ní kí o ṣe tattoo orúkọ rẹ̀ sí ara?"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "verdades",
+      "indice": 127,
+      "original": "Kí ni o máa ṣe tí o bá lọ sí ilé ìbátan olólùfẹ́ rẹ fún ìgbà àkọ́kọ́ tí o sì di ilé ìgbọ̀nsẹ̀ wọn?",
+      "propuesta": "Kí ni o máa ṣe tí o bá lọ sí ilé àwọn òbí olólùfẹ́ rẹ fún ìgbà àkọ́kọ́ tí o sì di ìgbọ̀nsẹ̀ wọn?"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "verdades",
+      "indice": 131,
+      "original": "Ta ni o máa fi rúbọ láti gba gbogbo ènìyàn yòókù là?",
+      "propuesta": "Ta nínú àwọn tó wà níbí ni o máa fi rúbọ láti gba gbogbo ènìyàn yòókù là?"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "verdades",
+      "indice": 133,
+      "original": "Kí ni ---- máa fẹ́ jù: kí gbogbo gbólóhùn rẹ parí pẹ̀lú ọ̀rọ̀ ẹ̀gàn tàbí kí ó máa ru ẹ̀fúùfù ní gbogbo gbólóhùn?",
+      "propuesta": "Kí ni ---- máa fẹ́ jù: kí gbogbo gbólóhùn rẹ̀ parí pẹ̀lú ọ̀rọ̀ ẹ̀gàn tàbí kí ó máa yọ afẹ́fẹ́ inú jáde láti ẹnu ní gbogbo gbólóhùn?"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "verdades",
+      "indice": 139,
+      "original": "Láàárín àwọn olùṣeré, ta ni o ro pé ó ní eyi tó tóbi jù, tó kékeré jù, àti tó burú jù?",
+      "propuesta": "Láàárín àwọn olùṣeré, ta ni o ro pé ó ní kòfẹ́ tó tóbi jù, tó kéré jù àti tó burú jù?"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "verdades",
+      "indice": 142,
+      "original": "Ṣé o máa yapa kúrò lọ́dọ̀ olólùfẹ́ rẹ fún owó dọ́là mílíọ̀nù kan?",
+      "propuesta": "Ṣé o máa yapa kúrò lọ́dọ̀ olólùfẹ́ rẹ fún ₦520 mílíọ̀nù (330 mílíọ̀nù FCFA)?"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "verdades",
+      "indice": 151,
+      "original": "Tí ẹni tí o ti yapa pẹ̀lú bá ṣe ere oníhòòhò, ṣé o máa wo?",
+      "propuesta": "Tí ex rẹ bá ṣe ere oníhòòhò, ṣé o máa wo?"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "verdades",
+      "indice": 152,
+      "original": "Tí o bá ní àǹfààní láti ṣe ìpàdé ìfẹ́ pẹ̀lú olùṣeré kan, ta ni?",
+      "propuesta": "Tí o bá ní àǹfààní láti bá olùṣeré kan lọ sí date, ta ni?"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "verdades",
+      "indice": 157,
+      "original": "Tí o bá gbọ́dọ̀ fún ọmọ rẹ ní orúkọ èyíkéyìí lágbàáyé, kí ni o máa yan?",
+      "propuesta": "Tí o bá gbọ́dọ̀ fún ọmọ rẹ ní orúkọ ibi kan lágbàáyé, ibo ni o máa yan?"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "verdades",
+      "indice": 159,
+      "original": "Tí o bá gba $1 fún gbogbo ẹni tí o ti ṣeré ìfẹ́ pẹ̀lú, kí ni o lè rà báyìí?",
+      "propuesta": "Tí o bá gba ₦520 (330 FCFA) fún gbogbo ẹni tí o ti fẹnuko pẹ̀lú ìfẹ́kúfẹ̀ẹ́, kí ni o lè rà báyìí?"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "verdades",
+      "indice": 161,
+      "original": "Ṣé o máa jẹ akátá fún $300? Kí ni owó tó kéré jù tí o máa gba?",
+      "propuesta": "Ṣé o máa jẹ akátá fún ₦156,000 (99,000 FCFA)? Kí ni owó tó kéré jù tí o máa gba?"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "verdades",
+      "indice": 167,
+      "original": "Ṣé o ti fi fọ́tò ẹni tí o ti yapa pẹ̀lú ṣe fífi ọwọ́ pa ẹ̀yà ìbímọ ara rẹ rí?",
+      "propuesta": "Ṣé o ti fi fọ́tò ex rẹ ṣe fífi ọwọ́ pa ẹ̀yà ìbímọ ara rẹ rí?"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "verdades",
+      "indice": 172,
+      "original": "Ṣé o máa fín ojú ---- sí ara rẹ fún $50,000?",
+      "propuesta": "Ṣé o máa ṣe tattoo ojú ---- sí ara rẹ fún ₦26 mílíọ̀nù (16,5 mílíọ̀nù FCFA)?"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "verdades",
+      "indice": 174,
+      "original": "Ṣé o máa bá ẹni ti abo/akọ kan naa lòpọ̀?",
+      "propuesta": "Ṣé o máa bá ẹni tó jẹ́ akọ tàbí abo bí ìwọ ṣe rí lòpọ̀?"
     }
   ],
   "siguiente": [
     "ios",
-    "verdades",
-    80
+    "retos",
+    0
   ]
 }
 <!-- AUDIT-END -->
