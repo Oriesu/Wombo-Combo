@@ -332,6 +332,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           413
         ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          133
+        ]
       ]
     }
   },
@@ -18934,11 +18940,830 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 413,
       "original": "ⵉⵖ ⴽ ⵏⵄⵕⴹ ⵙ soirée ⵜⵅⵚⵚⴰⴷ ⴰⴷ ⵜⴰⵡⵉⴷ 3 ⵏ ⵜⵖⴰⵡⵙⵉⵡⵉⵏ ⵉⴱⴷⴰⵏ ⵙ ⵓⵙⴽⴽⵉⵍ ⴰⵎⵣⵡⴰⵔⵓ ⵏ ⵉⵙⵎ ⵏⵏⴽ. ⵎⴰ ⴷ ⵜⴰⵡⵉⴷ?",
       "propuesta": "ⵉⵖ ⴽ ⵏⵄⵕⴹ ⵙ ⵍⴼⵉⵙⵀⵜⴰ ⵜⵅⵚⵚⴰⴷ ⴰⴷ ⵜⴰⵡⵉⴷ 3 ⵏ ⵜⵖⴰⵡⵙⵉⵡⵉⵏ ⵉⴱⴷⴰⵏ ⵙ ⵓⵙⴽⴽⵉⵍ ⴰⵎⵣⵡⴰⵔⵓ ⵏ ⵉⵙⵎ ⵏⵏⴽ. ⵎⴰ ⴷ ⵜⴰⵡⵉⴷ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 0,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵍⵉ ⵓⵔ ⵉⴽⵎⵉⵍ ⴰⵇⵇⴰⵔⵓ ⵏⵏⵙ?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵍⵉ ⴰⵇⴻⵔⵔⵓ ⵏⵏⵙ ⵓⵔ ⵉⴽⵎⵉⵍ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 1,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵜⵜⵓⵙⵏⴰⵎⵎⵙ?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵜⵜⵓⵅⵟⴼ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 2,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⴰⵙ ⵜⵙⵙⵉⵡⵍⴷ ⵉⵖ ⵜⵔⵉⴷ ⴰⴷ ⵜⴼⴼⵔⴷ cadavre?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⴰⵙ ⵜⵄⴻⵢⵢⴻⴹ ⵉⵖ ⵜⵔⵉⴷ ⵎⵙⴰⵄⴷⴰ ⵃⵎⴰ ⴰⴷ ⵜⴼⴼⵔⴷ ⵍⵎⴰⵢⵢⴻⵜ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 3,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵓⵔ ⵜⵙⴽⵛⵎⴷ ⴳ braquage ⵉⴼⴰⵔⴰⵙⵏ?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵓⵔ ⵜⵙⴽⵛⵎⴷ ⵖ ⵜⵓⴽⴽⵯⵙⴰ ⵜⴰⵎⵇⵇⵔⴰⵏⵜ ⵉ ⵜⵅⴻⵢⵢⵍⴷ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 5,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵜⵜⴰⵔⴰ ⴱⴰⵀⵔⴰ ⴳ réseaux sociaux ⵃⵎⴰ ⴰⴷ ⵉⵙⵙⵓⴼⵖ ⵉⵎⴰⵏ ⵏⵏⵙ?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵜⵜⴼⴰⴽⵀⴰⵔ ⵓⴳⴳⴰⵔ ⵖ ⵜⵏⴻⵣⴷⴰⵢⵉⵏ ⵜⵉⵏⴰⵎⵓⵏⵉⵏ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 6,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵙⴽⵔ ⵉⵎⵉⴽⴽ ⵏ alcohol ⴰⵔ ⵓⵔ ⵉⵙⵙⵉⵏ ⵎⴰ ⵉⵙⴽⴰⵔ?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵙⴽⵔ ⵙ ⵡⴰⵟⵟⴰⵙ ⵉⴹ ⴰⴷ ⴰⵔ ⵓⵔ ⵉⵙⵙⵉⵏ ⵎⴰ ⵉⵙⴽⴰⵔ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 7,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⴼⴰⴽⴽ ⴳ prison?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⴼⴰⴽⴽ ⵖ ⵍⵃⴱⵙ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 8,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵇⵇⵉⵎ ⵉⵙⴳⴳⵯⴰⵙⵏ ⴳ ⵢⴰⵜ ⵜⴳⵣⵉⵔⵜ ⵜⴰⵅⵡⴰⵏⵜ?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⴷⴷⵔ ⵉⵙⴳⴳⵯⴰⵙⵏ ⵖ ⵢⴰⵜ ⵜⴳⵣⵉⵔⵜ ⵜⴰⵅⵡⴰⵏⵜ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 9,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵣⵔⵉ ⴳ Lalla Laaroussa?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵣⵔⵉ ⵖ Lalla Laaroussa?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 10,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⴳⴰⵏ ⴰⵔ ⴷⴰ ⵉⴳⴰⵏ ⴷ peluche?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⵎⴰⵣⴰⵍ ⴰⴷ ⵉⴳⵏ ⴷ ⵒⴻⵍⵓⵛⵀⴻ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 12,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⴱⴷⴰ ⵉⵜⵜⵙⴰ alcohol ⵙ ⵙⵙⴱⴰⵃ?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵙⵙⵓ ⵛⵛⵔⴰⴱ ⵙ ⵚⵚⴱⴻⵃ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 13,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵙⵙⵏ ⴰⴷ ⵉⵙⵙⵓⴷⵎ ⵎⵍⵉⵃ?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵙⵙⵓⴷⵎ ⵎⵍⵉⵃ ⵓⴳⴳⴰⵔ ⵏ ⵎⵉⴷⴷⵏ ⴰⴽⴽ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 14,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵙⵙⵔⴰ voiture ⵙ ⵓⵎⴽ ⵉⵅⵛⵏ?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵙⵙⴰⵖ ⵟⵟⵓⵎⵓⴱⵉⵍ ⵙ ⵓⵎⴽ ⵉⵅⵛⵏ ⵓⴳⴳⴰⵔ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 15,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⴰⴼ ⵜⴰⵡⵓⵔⵉ ⴳ cirque?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⴰⴼ ⵜⴰⵡⵓⵔⵉ ⵖ ⵛⵉⵔⵇⵓⴻ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 16,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵔⴰ ⵉⵎⴰⵏ ⵏⵏⵙ ⵉⴼⵓⵍⴽⵉⵏ ⵓⴳⴳⴰⵔ ⵙⴳ ⵜⵉⴷⵜ?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵖⵉⵍ ⵎⴰⵙ ⵉⴼⵓⵍⴽⵉ ⵓⴳⴳⴰⵔ ⵙⴳ ⵜⵉⴷⵜ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 17,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵏⵉ blague ⴷ ⵓⵔ ⵉⴹⵚⴰ ⵡⴰⵍⵓ?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵏⵉ ⵏⵓⴽⵜⴰ ⴷ ⵓⵔ ⵉⴹⵚⴰ ⵢⴰⵏ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 18,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵔⵓⵃ ⴱⵍⴰ ⵎⴰ ⵉⵏⵉ ⵡⴰⵍⵓ ⴳ soirée?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⴼⴼⴻⵔ ⵖ ⵍⴼⵉⵙⵀⵜⴰ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 19,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵏⵉ “ⴰⵙⵙⴰ ⵓⵔ ⵙⵙⵓⵖ” ⴷ ⵉⴼⴰⴽⴽ ⵉⵙⴽⵔ?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵏⵉ «ⴰⵙⵙⴰ ⵓⵔ ⵙⵙⵓⵖ» ⴷ ⵉⴼⴰⴽⴽ ⵉⵙⴽⴻⵔ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 20,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵏⵉ “ⵓⵔ ⴳⵉⵖ raciste, ⵎⴰⵛⴰ…”?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵏⵉ «ⵓⵔ ⴳⵉⵖ ⵔⴰⵛⵉⵙⵜⴻ, ⵎⴰⵛⴰ...»?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 22,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵙⵙⵉⵔⵉ partner ⵏⵏⵙ?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵡⴰⵃⵛ ⴰⵎⴷⴷⴰⴽⴽⵯⵍ ⵏⵏⵙ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 23,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵇⵇⵉⵎ sexy ⵎⴽⴷⴰ ⴷⴰⵔⵙ 70 ⵏ ⵉⵙⴳⴳⵯⴰⵙⵏ?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⴳⴰ ⵊⴻⴷⴷⴰⴱ ⵓⴳⴳⴰⵔ ⵎⴽⴷⴰ ⴷⴰⵔⵙ 70 ⵏ ⵉⵙⴳⴳⵯⴰⵙⵏ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 24,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵍⵍⴰ obsession ⵏⵏⵙ ⴷ likes ⴳ réseaux sociaux?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵍⵉ ⵓⴱⵙⵉⴷⵉ ⵙ ⵍⵉⴽⴻⵙ ⵖ ⵜⵏⴻⵣⴷⴰⵢⵉⵏ ⵜⵉⵏⴰⵎⵓⵏⵉⵏ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 25,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵙⴽⵔ sex ⴰⵙⵙⴰ ⴳ ⵉⴹ?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵙⴽⵔ ⵍⵄⴰⵍⴰⵇⴰ ⵏ ⵍⵊⵉⵏⵙ ⵉⴹ ⴰⴷ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 26,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵙⴽⵔ sex ⵙ ⵓⵎⴽ ⵉⴼⵓⵍⴽⵉⵏ?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⴳⴰ ⵉⴼⵓⵍⴽⵉ ⵓⴳⴳⴰⵔ ⵖ ⵙⵙⵔⵉⵔ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 27,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵙⴽⵔ sex ⵙ ⵓⵎⴽ ⵉⵅⵛⵏ?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⴳⴰ ⵉⵅⵛⵏ ⵓⴳⴳⴰⵔ ⵖ ⵙⵙⵔⵉⵔ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 28,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⴳⴰ ⴰⵅⵛⴰⵏ ⴰⴽⴽⵯ ⵎⴽⴰⵏⵏⴰ ⵉⴳⴰ ⴰⵎⵥⵢⴰⵏ?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⴳⴰ ⴰⵅⵛⵏ ⴰⴽⴽⵯ ⵎⴽⴰⵏⵏⴰ ⵉⴳⴰ ⴰⵎⵥⵢⴰⵏ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 29,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⴼⵔⵃ ⵓⴳⴳⴰⵔ ⵉⵖ ⵉⵍⵍⴰ ⴳ années 80?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⴼⵔⵃ ⵓⴳⴳⴰⵔ ⵖ ⵉⵙⴳⴳⵯⴰⵙⵏ 1980?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 30,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵔⴱⵃ loterie ⴷ ⵉⵙⵔⵓⵙ ticket?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵔⴱⵃ ⵍⵓⵜⴻⵔⵉⴻ ⴷ ⵉⴹⴻⵢⵢⵄ ⵜⴰⴷⴽⵉⵔⴰ ⵏⵏⵙ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 32,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵔⴱⵃ médaille olympique?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵔⴱⵃ ⵎⵉⴷⴰⵉⵍⵍⴻ ⵓⵍⵢⵎⵒⵉⵇⵓⴻ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 33,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵔⴱⵃ médaille paralympique?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵔⴱⵃ ⵎⵉⴷⴰⵉⵍⵍⴻ ⵒⴰⵔⴰⵍⵢⵎⵒⵉⵇⵓⴻ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 34,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵇⵇⵉⵎ ⴰⵎ étoile de mer ⴳ sex?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵇⵇⵉⵎ ⵉⵎⵃⴻⵍⵍ ⵙ ⵉⴼⴰⵙⵙⵏ ⴷ ⵉⴹⴰⵔⵏ ⵉⴼⴻⵔⵇⴻⵏ ⵖ ⵍⵄⴰⵍⴰⵇⴰ ⵏ ⵍⵊⵉⵏⵙ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 35,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵙⴽⵔ ⵉⵎⵙⵍⵉ ⴰⵎⵇⵇⵔⴰⵏ ⴳ ⵓⵙⵓ?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵙⴽⵔ ⵉⵎⵙⵍⵉ ⴰⵎⵇⵇⵔⴰⵏ ⵓⴳⴳⴰⵔ ⵖ ⵙⵙⵔⵉⵔ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 36,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵙⴽⵔ oral sex ⵎⵍⵉⵃ ⴰⴽⴽⵯ?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵙⴽⵔ ⵍⵄⴰⵍⴰⵇⴰ ⵏ ⵍⵊⵉⵏⵙ ⵙ ⵉⵎⵉ ⵎⵍⵉⵃ ⵓⴳⴳⴰⵔ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 37,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵙⵇⵙⴰ ⴱⴰⵀⵔⴰ ⵎⴽⴰⵏⵏⴰ ⵉⵥⵕⵕⴰ série/film?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵙⵇⵙⴰ ⴱⴰⵀⵔⴰ ⵎⴽⴰⵏⵏⴰ ⵉⵥⵕⵕⴰ ⵙⵉⵔⵉⴻ ⵏⵖ ⴼⵉⵍⵎ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 39,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵍⵀⵙ ⵓⴳⴳⴰⵔ ⵏ vulves ⴳ ⵜⵓⴷⵔⵜ ⵏⵏⵙ?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵍⵃⵙ ⵓⴳⴳⴰⵔ ⵏ ⵠⵓⵍⵠⴻⵙ ⵖ ⵜⵓⴷⵔⵜ ⵏⵏⵙ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 40,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵙⴽⵔ oral sex ⴷ ⵓⴳⴳⴰⵔ ⵏ pénis ⴳ ⵜⵓⴷⵔⵜ ⵏⵏⵙ?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵙⵙⵓⴷⴷ ⵓⴳⴳⴰⵔ ⵏ ⵍⵄⴰⵡⵔⴰⵜ ⵏ ⵉⵔⴳⴰⵣⵏ ⵖ ⵜⵓⴷⵔⵜ ⵏⵏⵙ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 42,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵙⴽⵔ sex ⵓⴳⴳⴰⵔ ⴳ ⵙⵉⵎⴰⵏⴰ ⴰⴷ?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵙⴽⵔ ⵍⵄⴰⵍⴰⵇⴰ ⵏ ⵍⵊⵉⵏⵙ ⵓⴳⴳⴰⵔ ⵖ ⵙⵉⵎⴰⵏⴰ ⴰⴷ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 43,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵙⵙⵉ ⴰⵅⵅⴰⵎ ⵎⴽⴰⵏⵏⴰ ⵉⵙⵏⵡⴰ?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵙⵙⵃⵔⵇ ⴰⵅⵅⴰⵎ ⵎⴽⴰⵏⵏⴰ ⵉⵙⵏⵡⴰ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 44,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵅⵚⵔ ⴳ flirt. ⵉⵖ ⵉⵔⴱⵃ ⴰⵙⵙⴰ ⴳ ⵉⴹ, ⵉⵍⴰ revanche?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵅⵙⴻⵔ ⵖ ⵜⴰⵄⴰⵔⵓⴼ? ⵉⵖ ⵉⵔⴱⵃ ⵉⴹ ⴰⴷ, ⵉⵍⴰ ⵍⵃⴻⵇⵇ ⵏ ⵔⴻⵠⴰⵏⵛⵀⴻ."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 45,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⴷⴰⵔⵙ “ⵎⴰⵏⵏⴰ” ⵜⴰⵎⵇⵇⵔⴰⵏⵜ ⴰⴽⴽⵯ?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⴷⴰⵔⵙ ⵍⵄⴰⵡⵔⴰ ⵏ ⵓⵔⴳⴰⵣ ⵜⴰⵎⵇⵇⵔⴰⵏⵜ ⴰⴽⴽⵯ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 46,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⴳⴰ ⴰⵔ ⵉⵙⵎⵓⵏ soirée ⵙ ⵜⴰⴽⴰⵢⵜ ⴷ ⴷⴼⴼⵉⵔ ⵓⵔ ⵉⵔⵉ ⴰⴷ ⵉⵔⴰⵔ ⵙ ⵓⵅⵅⴰⵎ?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⴳⴰ ⴽⴰⵙⵓⵍ ⵖⴼ ⵓⴼⵓⵖ ⵙ ⵍⴼⵉⵙⵀⵜⴰ, ⵎⴰⵛⴰ ⴷⴼⴼⵉⵔ ⵓⵔ ⵉⵔⵉ ⴰⴷ ⵉⵔⴰⵔ ⵙ ⵓⵅⵅⴰⵎ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 47,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵜⵜⵓⵅⴷⵄ?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵜⵜⵓⵅⴷⵄ ⵙ ⵓⵎⴷⴷⴰⴽⴽⵯⵍ ⵏⵏⵙ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 48,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⴽⴽⵙ partner ⵉ ⵓⵎⴷⴷⴰⴽⴽⵯⵍ?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⴽⴽⵙ ⴰⵎⴷⴷⴰⴽⴽⵯⵍ ⵏ ⵜⴰⵢⵔⵉ ⵉ ⵓⵎⴷⴷⴰⴽⴽⵯⵍ ⵏⵏⵙ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 49,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵜⵜⴰⵡⵉ veste “ⵃⵎⴰ ⵉⵖ ⵉⵅⵚⵚⴰ” ⵎⴽⴷⴰ 30°C?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵜⵜⴰⵡⵉ ⵠⴻⵙⵜⴻ «ⵃⵎⴰ ⵉⵖ ⵉⵅⵚⵚⴰ» ⵎⴽⴷⴰ 30°ⵛ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 50,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵜⵜⴰⵡⵉ condom?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵜⵜⴰⵡⵉ ⵒⵔⵉⵙⴻⵔⵠⴰⵜⵉⴼ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 51,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵏⵖ ⵢⴰⵏ ⴱⵍⴰ intention?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵏⵖ ⵢⴰⵏ ⵙ ⵃⴰⴷⵉⵜⴰ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 52,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵙⵙⵉⵡⵍ ⵅⴼ ex ⵏⵏⵙ?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵙⵙⵉⵡⵍ ⵖⴼ ⵓⵎⴷⴷⴰⴽⴽⵯⵍ ⵏⵏⵙ ⴰⵇⴱⵓⵔ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 53,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵎⵎⵜ ⴰⵎⵣⵡⴰⵔⵓ ⴳ zombie apocalypse?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵎⵎⵜ ⴰⵎⵣⵡⴰⵔⵓ ⵖ ⴰⵒⵓⵛⴰⵍⵢⵒⵙⴻ ⵏ ⵣⵓⵎⴱⵉⴻⵙ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 54,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵎⵎⵜ ⴰⵎⵣⵡⴰⵔⵓ ⴳ film d’horreur?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵎⵎⵜ ⴰⵎⵣⵡⴰⵔⵓ ⵖ ⴼⵉⵍⵎ ⵏ ⵔⵄⴻⴱ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 56,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵎⵎⵜ virgin?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵎⵎⵜ ⴱⵍⴰ ⵎⴰ ⵉⵙⴽⴻⵔ ⵊⵊⵉⵏ ⵍⵄⴰⵍⴰⵇⴰ ⵏ ⵍⵊⵉⵏⵙ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 57,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵙⵔⴰ ⵢⴰⵏ verre ⵏⵉⴹⵏ?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵙⵔⴰ ⵢⴰⵜ ⵜⵉⵙⵙⵉⵜ ⵏⵉⴹⵏ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 58,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵙⵔⴰ foie ⴰⵎⴰⵢⵏⵓ ⵙ urgent?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵙⵔⴰ ⵜⴰⵙⴰ ⵜⴰⵎⴰⵢⵏⵓⵜ ⵙ ⵣⵔⴱ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 59,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵓⵔ ⵉⵜⵜⵔⴰⵔⴰ ⵉ messages?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵓⵔ ⵉⵜⵜⵔⴰⵔⴰ ⵉ ⵜⵉⴱⵔⴰⵜⵉⵏ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 60,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵓⵔ ⵉⵜⵜⴰⴳⵯⵔⴰ ⵉ ⵎⴷⴷⵏ ⴰⴷ ⵙⴰⵡⴰⵍⵏ ⴳ conversation?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵓⵔ ⵉⵜⵜⴰⴳⵯⵔⴰ ⵉ ⵎⵉⴷⴷⵏ ⵢⴰⴹⵏⵉⵏ ⴰⴷ ⵙⴰⵡⴰⵍⵏ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 61,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵓⵔ ⵉⵜⵜⴰⵙⵉ ⴰⴽⵓⴷ ⴳ sex?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵓⵔ ⵉⵇⵇⵉⵎ ⵡⴰⵍⵓ ⵖ ⵙⵙⵔⵉⵔ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 62,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵓⵔ ⵉⵜⵜⴰⵡⵉ sous-vêtements?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵓⵔ ⵉⵍⵙⵉ ⵍⵃⵡⴰⵢⴻⵊ ⵏ ⴷⴷⴰⵡ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 63,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵓⵔ ⵉⵜⵜⴰⵔⴰ ⵡⴰⵍⵓ ⴷⴼⴼⵉⵔ ⵢⴰⵜ soirée?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵓⵔ ⵉⵜⵜⴰⵄⵇⴰⵍ ⵡⴰⵍⵓ ⴷⴼⴼⵉⵔ ⵏ ⵍⴼⵉⵙⵀⵜⴰ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 65,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵙⵔⵓⵙ téléphone ⵏⵏⵙ?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⴹⴻⵢⵢⵄ ⵜⵉⵍⵉⴼⵓⵏ ⵏⵏⵙ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 66,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵙⵔⵓⵙ passeport ⴳ voyage?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⴹⴻⵢⵢⵄ ⵒⴰⵙⵙⴻⵒⵓⵔⵜ ⵏⵏⵙ ⵖ ⵠⴰⵛⴰⵏⵛⴻⵙ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 67,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⴼⴼⵖ virginity ⵙ tard?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵙⴽⴻⵔ ⵍⵄⴰⵍⴰⵇⴰ ⵏ ⵍⵊⵉⵏⵙ ⵜⴰⵎⵣⵡⴰⵔⵓⵜ ⴷ ⴰⵏⴻⴳⴳⴰⵔⵓ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 68,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵅⴷⵄ partner ⵏⵏⵙ?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵅⴷⵄ ⴰⵎⴷⴷⴰⴽⴽⵯⵍ ⵏⵏⵙ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 69,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⴼⴽ ⵉⵙⵎ ⵏ personnage ⵏ série/film/jeu vidéo ⵉ ⵓⵔⴱⴰ ⵏⵏⵙ?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⴼⴽ ⵉⵙⵎ ⵏ ⵓⵡⵓⴷⴰⵎ ⵏ ⵙⵉⵔⵉⴻ, ⴼⵉⵍⵎ ⵏⵖ ⵊⴻⵓ ⵠⵉⴷⵉⵓ ⵉ ⵓⵔⴱⴰ ⵏⵏⵙ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 70,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵙⵙⵓⵜⵔ sortie ⴷ ⴷⴼⴼⵉⵔ ⵉⵎⵉⴽⴽ ⵓⵔ ⵉⵔⵉ ⴰⴷ ⵉⵔⵓⵃ?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵙⵙⵓⵜⵔ ⴰⴷ ⵏⴼⴼⵖ ⵙ ⵍⴼⵉⵙⵀⵜⴰ ⴷ ⴷⴼⴼⵉⵔ ⵉⴳⴰ ⴽⴰⵙⵓⵍ ⵓⵔ ⵉⵔⵉ ⴰⴷ ⵉⵔⵓⵃ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 71,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵙⵙⵉ ⵓⴳⴳⴰⵔ ⵏ calories ⴳ sex?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵙⵙⵔⵖ ⵓⴳⴳⴰⵔ ⵏ ⵛⴰⵍⵓⵔⵉⴻⵙ ⵖ ⵍⵄⴰⵍⴰⵇⴰ ⵏ ⵍⵊⵉⵏⵙ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 72,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵙⵎⵔⵙ condom ⵢⴰⵏ ⵏⵉⴹⵏ ⵙ ⵡⴰⵔ ⵉⵙⵔⵓⵙ?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵙⵎⵔⵙ ⵒⵔⵉⵙⴻⵔⵠⴰⵜⵉⴼ ⵍⵍⵉ ⵉⵙⵎⵔⵙ ⵢⴰⴽⴰⵏ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 73,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵙⴽⵔ sex ⴷ ⵉⵎⵎⴰ ⵏⵖ ⴱⴰⴱⴰ ⵏ ⵢⴰⵏ ⵙⴳ ⵡⵉⵍⵍⵉ ⴷⴰ?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵙⴽⵔ ⵍⵄⴰⵍⴰⵇⴰ ⵏ ⵍⵊⵉⵏⵙ ⴷ ⵉⵎⵎⴰ ⵏⵖ ⴱⴰⴱⴰ ⵏ ⵢⴰⵏ ⵙⴳ ⵡⵉⵍⵍⵉ ⴷⴰ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 74,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵇⴱⵍ ⴽⵓ ⵎⴰⵏ plan?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵇⴱⵍ ⴽⵓ ⵎⴰⵏ ⵒⵍⴰⵏ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 75,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵙⵏⴼⵍ ⵉⵙⵎ ⵏⵏⵙ ⴷ ⵉⵔⵓⵃ ⴰⴷ ⵉⵣⴷⵖ ⴳ ⵜⵎⵓⵔⵜ ⵏⵉⴹⵏ?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵙⵏⴼⵍ ⵉⵙⵎ ⵏⵏⵙ ⴷ ⵉⵔⵓⵃ ⴰⴷ ⵉⵣⴷⵖ ⵖ ⵜⵎⵓⵔⵜ ⵏⵉⴹⵏ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 77,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⴳ ⵏⵏⵓⵏⵏⴰ?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⴳ ⵔⴰⵀⵉⴱⴰ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 79,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⴽⴽⵙ ⵉⵙⵍⵙⴰ ⵏⵏⵙ ⴳ ⵓⴳⴷⵓⴷ?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⴽⴽⵙ ⵉⵙⵍⵙⴰ ⵏⵏⵙ ⴳⴰⵔ ⵎⵉⴷⴷⵏ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 80,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⴳⴰⵏ ⴳ ⵜⵉⵏⵎⵍ?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⴳⵏ ⵖ ⵜⵉⵏⵎⵍ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 81,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⴳ ⴰⵎⴷⴷⴰⴽⴽⵯⵍ ⴷ ⵢⴰⵏ inconnu ⴳ soirée?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⴳ ⴰⵎⴷⴷⴰⴽⴽⵯⵍ ⴷ ⵢⴰⵏ ⵓⵔ ⵉⵙⵙⵉⵏ ⵖ ⵍⴼⵉⵙⵀⵜⴰ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 82,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⴳ ⴰⵎⴰⵙⵙⴰⵏ?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⴳ ⴰⵎⵛⵀⵀⵓⵔ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 83,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⴳ ⴰⵎⴳⴳⴰⵔ ⴳ casino?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⴳ ⴰⵎⴳⴳⴰⵔ ⵖ ⵛⴰⵙⵉⵏⵓ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 84,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵙⴽⵔ piercing ⴳ organes génitaux?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵙⴽⵔ ⵒⵉⴻⵔⵛⵉⵏⴳ ⵖ ⵍⵄⴰⵡⵔⴰ ⵏⵏⵙ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 85,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⴰⵙ ⵉⴼⴰⴽⴽ date ⵏ condoms?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⴰⵙ ⵉⴼⴰⴽⴽ ⵍⵎⵓⴷⴷⴰ ⵏ ⵒⵔⵉⵙⴻⵔⵠⴰⵜⵉⴼⵙ ⵏⵏⵙ ⴱⵍⴰ ⵎⴰ ⵜⵏ ⵉⵙⵎⵔⵙ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 86,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵙⵙⵓⴼⵖ secret ⴱⵍⴰ ⵎⴰ ⵉⵔⴰ?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵙⵙⵓⴼⵖ ⵙⵙⵉⵔ ⴱⵍⴰ ⵎⴰ ⵉⵔⴰ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 87,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⴰⵎⵏ ⵙ ⴽⵓ ⵎⴰⵏ ⵜⵖⴰⵡⵙⴰ? ⵓⵎⵓⵔⴰⵔ ⴰⴷ ⵉⵙⵙⴰ 3. ⵉⵖ ⵉⴰⵎⵏ ⵙ ⵓⵎⴰⵡⴰⵍ ⴰⴷ ⵉⵙⵙ ⴽⵓⵍⵍⵓ; ⵉⵖ ⵓⵔ, 1 ⴽⴰⵏ?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⴰⵎⵏ ⵙ ⴽⵓ ⵜⵖⴰⵡⵙⴰ? ⴰⵎⵓⵔⴰⵔ ⴰⴷ ⵉⵙⵓ ⴽⵔⴰⴹ ⵉⵊⵖⴰⵎⵏ. ⵎⴰ ⵉⴰⵎⵏ ⵙ ⴰⵢⴰ ⵓⵍⴰ ⴷ ⵏⵜⵜⴰ, ⴰⵊⵊ ⵜ ⴰⴷ ⵉⵙⵓ ⴽⵔⴰⴹ; ⵎⴰ ⵍⴰ, ⵢⴰⵏ ⴽⴰⵏ."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 88,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵙⴽⵔ masturbation ⴳ ⵓⴳⴷⵓⴷ?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵙⴽⵔ ⵍⵎⵓⵜⵄⴰ ⵉ ⵢⵉⵅⴼ ⵏⵏⵙ ⵙ ⵓⴼⵓⵙ ⴳⴰⵔ ⵎⵉⴷⴷⵏ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 89,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵙⴽⵔ masturbation ⴱⴰⵀⵔⴰ?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵙⴽⵔ ⵍⵎⵓⵜⵄⴰ ⵉ ⵢⵉⵅⴼ ⵏⵏⵙ ⵙ ⵓⴼⵓⵙ ⴱⴰⵀⵔⴰ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 90,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⴽⵛⵎ ⴳ bagarre?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⴽⵛⵎ ⵖ ⵎⵏⴰⵖⴰ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 91,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵜⵜⵓ ⴰⵙⵙ ⵏ naissance ⵏ ⵎⴷⴷⵏ?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵜⵜⵓ ⴰⵙⵙ ⵏ ⵜⵍⴰⵍⵉⵜ ⵏ ⵎⵉⴷⴷⵏ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 92,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵜⵜⵓ anniversaire ⵏ partner ⵏⵏⵙ?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵜⵜⵓ ⴰⵙⵙ ⵏ ⵜⵍⴰⵍⵉⵜ ⵏ ⵓⵎⴷⴷⴰⴽⴽⵯⵍ ⵏⵏⵙ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 93,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⴳⵯⵔⵣ ⵓⵇⵇⴰⵔⵓ ⵏⵏⵙ?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⴳ ⴱⵍⴰ ⴰⵣⵣⴰⵔ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 94,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⴹⵚⴰ ⴳ ⵜⵉⵣⵉ ⵓⵔ ⵉⵅⵚⵚⴰⵏ?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⴹⵚⴰ ⵖ ⵜⵉⵣⵉ ⵓⵔ ⵉⵅⵚⵚⴰⵏ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 95,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵙⵙⵔⵙ tattoo ⵏ ⵉⵙⵎ ⵏ ⵢⴰⵏ ⵉ ⵉⵙⵙⵏ ⴽⴰⵏ ⵢⴰⵜ ⵙⵉⵎⴰⵏⴰ?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵙⵙⵔⵙ ⵜⴰⵜⵓⵓⴰⴳⴻ ⵏ ⵉⵙⵎ ⵏ ⵢⴰⵏ ⵉ ⵉⵙⵙⵏ ⴽⴰⵏ ⵢⴰⵜ ⵙⵉⵎⴰⵏⴰ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 96,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵙⵙⵓⴼⵖ pet ⴷ ⵉⵏⴽⵔ ⵎⴰⵙ ⵓⵔ ⴷ ⵏⵜⵜⴰ?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵙⵙⵓⴼⵖ ⴰⴼⴻⵟⵟⵓ ⴷ ⵉⵏⴽⵔ ⵎⴰⵙ ⵓⵔ ⴷ ⵏⵜⵜⴰ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 98,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⴳ adopted?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⴳ ⴰⴼⵔⴹ ⵉ ⵔⴱⴱⵏ ⵎⵉⴷⴷⵏ ⵓⵔ ⵏⴻⵍⵍⵉ ⴷ ⵉⵎⴰⵡⵍⴰⵏ ⵏⵏⵙ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 99,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⴳ client VIP ⴳ bordel?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⴳ ⵛⵍⵉⴻⵏⵜ VIP ⵖ ⴱⵓⵔⴷⴻⵍ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 100,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⴳ contrôlant ⴱⴰⵀⵔⴰ?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵔⴰ ⴰⴷ ⵉⵃⴽⴻⵎ ⵖ ⵎⵉⴷⴷⵏ ⴰⴽⴽ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 101,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵜⵜⵓⵜⵜⴼ ⵙ police?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵜⵜⴼⵏ ⵒⵓⵍⵉⵙ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 103,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⴳ infidèle?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵓⵔ ⵉⴳ ⴰⵎⵉⵏ ⴷ ⵓⵎⴷⴷⴰⴽⴽⵯⵍ ⵏⵏⵙ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 104,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵇⵇⵉⵎ partner ⵏⵏⵙ ⵉⵙⵙⵔⵓⴼⵓⵢ ⵅⴼⴰⵙ?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵇⵇⵉⵎ ⴰⵎⴷⴷⴰⴽⴽⵯⵍ ⵏⵏⵙ ⵉⵙⵙⵔⵓⴼⵓⵢ ⵖⴼⴰⵙ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 106,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵙⵙⵏ “cobra” ⵎⵍⵉⵃ ⴳ ⵓⵙⵙⵓⴷⵎ?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵙⵙⵏ ⵎⵍⵉⵃ ⴰⴷ ⵉⵃⴻⵢⵢⴷ ⴰⵇⴻⵔⵔⵓ ⵏⵏⵙ ⵉⵖ ⵉⵔⴰ ⵢⴰⵏ ⴰⴷ ⵜ ⵉⵙⵙⵓⴷⵎ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 108,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⴳ soumis ⴳ sex?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⴳ ⵙⵓⵓⵎⵉⵙ ⵖ ⵍⵄⴰⵍⴰⵇⴰ ⵏ ⵍⵊⵉⵏⵙ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 109,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⴳ maniaque ⵙ ⵓⴼⴼⵉⵔ?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⴳ ⵎⴰⵏⵉⴰⵇⵓⴻ ⵙ ⵓⴼⴼⵉⵔ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 111,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵙⵔⵙ photo ⴳ réseaux sociaux ⴱⵍⴰ ⵎⴰ ⵉⵙⵇⵙⴰ ⵎⴰ ⵎⴷⴷⵏ ⵏⵉⴹⵏ ⴼⵓⵍⴽⵉⵏ?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵙⵔⵙ ⵜⴰⵡⵍⴰⴼⵜ ⵖ ⵜⵏⴻⵣⴷⴰⵢⵉⵏ ⵜⵉⵏⴰⵎⵓⵏⵉⵏ ⴱⵍⴰ ⵎⴰ ⵉⵙⵇⵙⴰ ⵎⴰ ⵎⵉⴷⴷⵏ ⵏⵉⴹⵏ ⴼⵓⵍⴽⵉⵏ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 112,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⴰⵙ ⵙⵙⴽⵔⵏ ⵉⵎⴰⵡⵍⴰⵏ ⵏⵏⵙ punition ⵉⵎⵉ ⴷⴰ ⵉⵍⵍⴰ ⴰⵙⵙⴰ ⴳ ⵉⴹ?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⴰⵙ ⵙⵙⴽⵔⵏ ⵉⵎⴰⵡⵍⴰⵏ ⵏⵏⵙ ⵍⵄⵉⵇⴰⴱ ⵉⵎⵉ ⴷⴰ ⵉⵍⵍⴰ ⵉⴹ ⴰⴷ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 113,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵙⵙⵓⵔⴼ 2 ⵏ ⵙⵉⵎⴰⵏⴰⵜⵉⵏ ⵃⵎⴰ ⴰⴷ ⴰⴽ ⵉⵔⴰⵔ ⵉ message?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵙⵙⵓⵔⴼ 2 ⵏ ⵙⵉⵎⴰⵏⴰⵜⵉⵏ ⵃⵎⴰ ⴰⴷ ⴰⴽ ⵉⵔⴰⵔ ⵉ ⵜⴰⴱⵔⴰⵜ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 114,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⴰⴽ ⵉⵄⴰⵡⵏ ⵎⴽⴰⵏⵏⴰ ⵜⵙⵙⵓⴷⵓⵎⴷ toilette? ⵉⵣⵎⵔ ⴰⴷ ⵉⴼⴽ drink ⵏⵏⵙ ⵉ ⵢⴰⵏ ⵏⵉⴹⵏ?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⴰⴽ ⵉⵄⴰⵡⵏ ⵎⵉ ⵜⵟⵟⴰⴼⴷ toilette? ⵉⵣⵎⵔ ⴰⴷ ⵉⴼⴽ ⴰⵊⵖⴰⵎ ⵏⵏⵙ ⵉ ⵢⴰⵏ ⵢⴰⴹⵏⵉⵏ ⵎⴰ ⵉⵔⴰ."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 115,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⴷⴰⵔⵙ dildo ⴰⵎⵇⵇⵔⴰⵏ ⴰⴽⴽⵯ?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⴷⴰⵔⵙ ⴷⵉⵍⴷⵓ ⴰⵎⵇⵇⵔⴰⵏ ⴰⴽⴽⵯ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 116,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵜⵜⵓⵙⵙⵉⵏ ⵎⴰⵙ ⵓⵔ ⵉⴽⵛⵛⵎ night-club?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵜⵜⵓⵙⵙⵉⵏ ⵎⴰⵙ ⵓⵔ ⵉⴽⵛⵛⵎ ⴷⵉⵙⵛⵓⵜⵀⵉⵇⵓⴻ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 117,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵙⴽⵔ ⵓⴳⴳⴰⵔ ⵏ sex ⴳ ⵢⴰⵏ ⵡⴰⵙⵙ?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵙⴽⵔ ⵓⴳⴳⴰⵔ ⵏ ⵍⵄⴰⵍⴰⵇⴰ ⵏ ⵍⵊⵉⵏⵙ ⵖ ⵢⴰⵏ ⵡⴰⵙⵙ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 118,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⴷⴰⵔⵙ ⵓⴳⴳⴰⵔ ⵏ pubic hair?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⴷⴰⵔⵙ ⵓⴳⴳⴰⵔ ⵏ ⴰⵣⵣⴰⵔ ⵏ ⵍⵄⴰⵡⵔⴰ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 119,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⴷⴰⵔⵙ ⴰⵎⴰⵙⵙ ⵉⴼⵓⵍⴽⵉⵏ ⴰⴽⴽⵯ?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⴷⴰⵔⵙ ⵜⴻⵔⵎⴰ ⵉⴼⵓⵍⴽⵉⵏ ⴰⴽⴽⵯ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 121,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⴷⴰⵔⵙ goût musical ⵉⵅⵛⵏ ⴰⴽⴽⵯ?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⴷⴰⵔⵙ ⴳⵓⵓⵜ ⵏ ⵓⵥⴰⵡⴰⵏ ⵉⵅⵛⵏ ⴰⴽⴽⵯ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 122,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⴷⴰⵔⵙ problèmes de dysfonction sexuelle?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⴷⴰⵔⵙ ⵉⵎⵓⴽⵔⵉⵙⵏ ⵖ ⵍⵄⴰⵍⴰⵇⴰ ⵏ ⵍⵊⵉⵏⵙ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 123,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵙⴽⵔ sex ⴷ ⵢⴰⵏ ⵓⵔ ⵉⴼⵓⵍⴽⵉⵏ?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵙⴽⵔ ⵍⵄⴰⵍⴰⵇⴰ ⵏ ⵍⵊⵉⵏⵙ ⴷ ⵢⴰⵏ ⵓⵔ ⵉⴼⵓⵍⴽⵉⵏ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 124,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵙⴽⵔ sex ⴷ professeur ⵃⵎⴰ ⴰⴷ ⵉⵔⴱⵃ note?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵙⴽⵔ ⵍⵄⴰⵍⴰⵇⴰ ⵏ ⵍⵊⵉⵏⵙ ⴷ ⵓⵙⵍⵎⴰⴷ ⵃⵎⴰ ⴰⴷ ⵉⵔⴱⵃ ⵏⵓⵜⴻ ⵉⴼⵓⵍⴽⵉⵏ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 125,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⴷⴰⵔⵙ unwanted pregnancy ⵏⵉⵖ ⴰⴷ get someone pregnant ⴱⵍⴰ plan?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⴷⴰⵔⵙ ⵃⴱⴻⵍ ⵓⵔ ⵉⵔⵉ ⵏⵖ ⴰⴷ ⵉⵙⵙⵃⴱⴻⵍ ⵢⴰⵏ ⴱⵍⴰ ⵎⴰ ⵉⵔⴰ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 126,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⴷⴰⵔⵙ reality show ⵏⵏⵙ?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⴷⴰⵔⵙ ⵉⵎⵉⵙⵙⵉⵓⵏ ⵏ ⵜⵉⵍⵉⵔⵉⴰⵍⵉⵜⵉ ⵏⵏⵙ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 127,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⴱⴷⵓ ⴷ partner ⵏⵏⵙ ⴰⵎⵣⵡⴰⵔⵓ?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⴱⴷⵓ ⴷ ⵓⵎⴷⴷⴰⴽⴽⵯⵍ ⵏⵏⵙ ⴰⵎⵣⵡⴰⵔⵓ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 128,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⴼⴰⴽⴽ ⵙ vomi ⴰⵙⵙⴰ ⴳ ⵉⴹ?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⴼⴰⴽⴽ ⵙ ⵍⵇⵢⵉ ⵉⴹ ⴰⴷ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 130,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵙⴽⵔ ⵜⴰⵡⵓⵔⵉ ⴳ ferme?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵙⴽⵔ ⵜⴰⵡⵓⵔⵉ ⵖ ⴼⴻⵔⵎⴻ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 131,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵔⵓⵃ ⵙ night-club ⴷ ⵓⵔ ⵉⵙⴽⵔ ⵉⵎⵉⴽⴽ ⵏ dance?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵔⵓⵃ ⵙ ⴷⵉⵙⵛⵓⵜⵀⵉⵇⵓⴻ ⴷ ⵓⵔ ⵉⵔⴻⵇⵇⴻⵚ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 132,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵥⵕ porno ⵓⴳⴳⴰⵔ?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵥⵕ ⵒⵓⵔⵏⵓ ⵓⴳⴳⴰⵔ?"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 133,
+      "original": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵔⴰⵔ ⴷ ex ⵏⵏⵙ?",
+      "propuesta": "ⵎⴰ ⵉⴳⴰⵏ ⵡⴰⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴽⴽⵯ ⴰⴷ ⵉⵔⴰⵔ ⴷ ⵓⵎⴷⴷⴰⴽⴽⵯⵍ ⵏⵏⵙ ⴰⵇⴱⵓⵔ?"
     }
   ],
   "siguiente": [
     "non_ios",
-    "quienMasProbableFrases",
+    "preferencias",
     0
   ],
   "paresImpostor": [
