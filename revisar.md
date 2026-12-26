@@ -290,7 +290,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          639
+          720
         ]
       ]
     },
@@ -2900,12 +2900,243 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 639,
       "original": "Men hech qachon o‘z penisimga oral seks qilishga urinmaganman",
       "propuesta": "Men hech qachon o‘z olatimni so‘rishga urinmaganman"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 641,
+      "original": "Men hech qachon mendan 10 yoshdan ko‘p farq qiladigan odam bilan o‘pishib-yurmaganman",
+      "propuesta": "Men hech qachon mendan 10 yoshdan ko‘p katta yoki kichik odam bilan til qo‘shib o‘pishmaganman"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 642,
+      "original": "Men hech qachon mendan 5 yoshdan ko‘p farq qiladigan odam bilan o‘pishib-yurmaganman",
+      "propuesta": "Men hech qachon mendan 5 yoshdan ko‘p katta yoki kichik odam bilan til qo‘shib o‘pishmaganman"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 643,
+      "original": "Men hech qachon uchinchi odamga alam qilish uchun birov bilan o‘pishib-yurmaganman",
+      "propuesta": "Men hech qachon uchinchi odamni xafa qilish uchun birov bilan til qo‘shib o‘pishmaganman"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 644,
+      "original": "Men hech qachon umidsizlikdan birov bilan o‘pishib-yurmaganman",
+      "propuesta": "Men hech qachon umidsizlikdan birov bilan til qo‘shib o‘pishmaganman"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 645,
+      "original": "Men hech qachon achinib birov bilan o‘pishib-yurmaganman",
+      "propuesta": "Men hech qachon rahmim kelganidan birov bilan til qo‘shib o‘pishmaganman"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 646,
+      "original": "Men hech qachon shu yerdagi birov bilan ishqiy yaqinlashmaganman",
+      "propuesta": "Men hech qachon shu yerdagi birov bilan til qo‘shib o‘pishmaganman"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 647,
+      "original": "Men hech qachon endigina qusgan odam bilan o‘pishib-yurmaganman",
+      "propuesta": "Men hech qachon endigina qusgan odam bilan til qo‘shib o‘pishmaganman"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 648,
+      "original": "Men hech qachon yoqtirmagan odam bilan o‘pishib-yurmaganman",
+      "propuesta": "Men hech qachon yoqtirmagan odam bilan til qo‘shib o‘pishmaganman"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 649,
+      "original": "Men hech qachon sevgilisi bor odam bilan o‘pishib-yurmaganman",
+      "propuesta": "Men hech qachon sevgilisi bor odam bilan til qo‘shib o‘pishmaganman"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 650,
+      "original": "Men hech qachon birov bilan o‘pishib, darrov afsuslanmaganman",
+      "propuesta": "Men hech qachon birov bilan til qo‘shib o‘pishib, darrov afsuslanmaganman"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 651,
+      "original": "Men hech qachon bir kechada turli jinsdagi ikki yoki undan ko‘p odam bilan o‘pishib-yurmaganman",
+      "propuesta": "Men hech qachon bir kechada turli jinsdagi ikki yoki undan ko‘p odam bilan til qo‘shib o‘pishmaganman"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 652,
+      "original": "Men hech qachon bir kechada ikki yoki undan ko‘p odam bilan o‘pishib-yurmaganman",
+      "propuesta": "Men hech qachon bir kechada ikki yoki undan ko‘p odam bilan til qo‘shib o‘pishmaganman"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 653,
+      "original": "Men hech qachon bir paytda ikki odam bilan o‘pishmaganman",
+      "propuesta": "Men hech qachon bir paytda ikki odam bilan til qo‘shib o‘pishmaganman"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 654,
+      "original": "Men hech qachon do‘stim ham o‘pishib-yurgan odam bilan o‘pishib-yurmaganman",
+      "propuesta": "Men hech qachon do‘stim til qo‘shib o‘pishgan odam bilan til qo‘shib o‘pishmaganman"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 655,
+      "original": "Men hech qachon eng yaqin do‘stim bilan ishqiy yaqinlashmaganman",
+      "propuesta": "Men hech qachon eng yaqin do‘stim bilan til qo‘shib o‘pishmaganman"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 656,
+      "original": "Men hech qachon hozir o‘qiyotgan odam bilan o‘pishib-yurmaganman",
+      "propuesta": "Men hech qachon shu kartani o‘qiyotgan odam bilan til qo‘shib o‘pishmaganman"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 657,
+      "original": "Men hech qachon chet ellik bilan o‘pishib-yurmaganman yoki seks qilmaganman",
+      "propuesta": "Men hech qachon chet ellik bilan til qo‘shib o‘pishmaganman yoki seks qilmaganman"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 658,
+      "original": "Men hech qachon do‘stimning sobiqi bilan o‘pishib-yurmaganman yoki seks qilmaganman",
+      "propuesta": "Men hech qachon do‘stimning sobiq sevgilisi bilan til qo‘shib o‘pishmaganman yoki seks qilmaganman"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 659,
+      "original": "Men hech qachon dumbamni shunchalik qattiq artmaganmanki, qog‘oz yirtilib barmog‘im anusimga tegib ketmagan",
+      "propuesta": "Men hech qachon dumbamni artayotib, qog‘oz yirtilib barmog‘im anusimga tegadigan darajada qattiq bosmaganman"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 660,
+      "original": "Men hech qachon spermamni choyshabga artmaganman",
+      "propuesta": "Men hech qachon choyshabdagi sperma dog‘ini tozalamaganman"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 684,
+      "original": "Men hech qachon o‘pishib-yurgan odamimni butunlay unutib yubormaganman",
+      "propuesta": "Men hech qachon til qo‘shib o‘pishgan odamimni butunlay unutib yubormaganman"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 690,
+      "original": "Men hech qachon sobiqim bilan qaytishni o‘ylab ko‘rmaganman",
+      "propuesta": "Men hech qachon sobiq sevgilim bilan yarashishni jiddiy o‘ylamaganman"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 693,
+      "original": "Men hech qachon liftda qolmaganman.",
+      "propuesta": "Men hech qachon liftda qamalib qolmaganman."
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 697,
+      "original": "Men hech qachon shu yerdagi birov bilan o‘pishishni xohlamaganman",
+      "propuesta": "Men hech qachon shu yerdagi birov bilan til qo‘shib o‘pishishni xohlamaganman"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 700,
+      "original": "Men hech qachon seks paytida penis frenulumini yirtib olmaganman.",
+      "propuesta": "Men hech qachon seks paytida olatimning bosh qismi ostidagi teri bog‘ichini yirtib olmaganman."
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 707,
+      "original": "Men hech qachon sobiqim bilan seks qilmaganman",
+      "propuesta": "Men hech qachon sobiq sevgilim bilan seks qilmaganman"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 708,
+      "original": "Men hech qachon o‘yin boshlanganidan beri kekirmaganman ham, fart qilmaganman ham",
+      "propuesta": "Men o‘yin boshlanganidan beri kekirmaganman ham, yel chiqarmaganman ham"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 709,
+      "original": "Men hech qachon hovuzda fart qilmaganman",
+      "propuesta": "Men hech qachon hovuzda yel chiqarmaganman"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 710,
+      "original": "Men hech qachon ovqatlanayotganda fart qilmaganman",
+      "propuesta": "Men hech qachon ovqatlanayotganda yel chiqarmaganman"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 711,
+      "original": "Men hech qachon mashq qilayotganda fart qilmaganman",
+      "propuesta": "Men hech qachon mashq qilayotganda yel chiqarmaganman"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 712,
+      "original": "Men hech qachon ovozsiz fart qilmaganman",
+      "propuesta": "Men hech qachon ovozsiz yel chiqarmaganman"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 713,
+      "original": "Men hech qachon fart qilib, aybni birovga ag‘darmaganman",
+      "propuesta": "Men hech qachon yel chiqarib, aybni birovga ag‘darmaganman"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 716,
+      "original": "Men bu yerdagi birov bilan hech qachon o‘pishib-yurmasdim",
+      "propuesta": "Men bu yerdagi hech kim bilan til qo‘shib o‘pishmasdim"
     }
   ],
   "siguiente": [
     "ios",
-    "yoNuncaFrases",
-    640
+    "impostorComunes",
+    0
   ]
 }
 <!-- AUDIT-END -->
