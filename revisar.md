@@ -280,6 +280,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           145
         ]
+      ],
+      "verdades": [
+        [
+          0,
+          177
+        ]
       ]
     },
     "non_ios": {}
@@ -746,11 +752,151 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 129,
       "original": "你宁愿一只巨型甲虫永远像月亮一样绕着你转，还是每次出门都必须从马的肛门里拿出家门钥匙？",
       "propuesta": "你宁愿一只熊蜂像月亮一样一直绕着你转，还是每次出门都得从马的肛门里掏出家门钥匙？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "verdades",
+      "indice": 3,
+      "original": "你的哪个观点最容易让这一桌的人吵起来？",
+      "propuesta": "你上一次大选投给哪个政党？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "verdades",
+      "indice": 11,
+      "original": "你有没有同一个晚上和好几个人搞在一起？",
+      "propuesta": "你有没有在同一个晚上和好几个人亲热接吻？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "verdades",
+      "indice": 18,
+      "original": "你和多少个人搞过暧昧或约过炮？",
+      "propuesta": "你和多少个人热吻过？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "verdades",
+      "indice": 31,
+      "original": "你出去玩时最常点什么饮料？",
+      "propuesta": "你最喜欢喝哪种调酒？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "verdades",
+      "indice": 57,
+      "original": "如果现场某个玩家去拍A片，你最想看谁？",
+      "propuesta": "如果现场某个玩家去拍A片，你最想看谁的？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "verdades",
+      "indice": 59,
+      "original": "说出现场谁适合睡、谁适合结婚、谁该杀掉",
+      "propuesta": "说出现场你想和谁上床、和谁结婚、把谁杀掉"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "verdades",
+      "indice": 66,
+      "original": "你恋爱了吗？对象是谁？",
+      "propuesta": "你现在喜欢上谁了吗？是谁？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "verdades",
+      "indice": 75,
+      "original": "你有没有参加过群交？没参加过的话愿意吗？",
+      "propuesta": "你有没有参加过群交？你还愿意参加吗？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "verdades",
+      "indice": 117,
+      "original": "如果你有一天变成另一个性别，你会做什么？",
+      "propuesta": "如果你变成异性一天，你会做什么？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "verdades",
+      "indice": 120,
+      "original": "如果有人拿你最大的秘密勒索你5万令吉／1.5万新元，你会怎么办？",
+      "propuesta": "如果有人扬言要公开你最大的秘密，除非你给他2.35万令吉／1.68万新元，你会怎么办？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "verdades",
+      "indice": 124,
+      "original": "如果有人给你2.5万令吉／7500新元，让你在100个人面前跳脱衣舞，你会怎么办？",
+      "propuesta": "如果有人给你1.2万令吉／8400新元，让你在100个人面前跳脱衣舞，你会怎么办？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "verdades",
+      "indice": 126,
+      "original": "如果伴侣要你纹他的名字，你会怎么办？",
+      "propuesta": "如果伴侣要求你把伴侣的名字纹在身上，你会怎么办？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "verdades",
+      "indice": 139,
+      "original": "你觉得现场谁的最大、谁的最小、谁的最丑？",
+      "propuesta": "你觉得现场谁的丁丁最大、谁的最小、谁的最丑？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "verdades",
+      "indice": 142,
+      "original": "如果给你500万令吉／150万新元，你会和伴侣分手吗？",
+      "propuesta": "如果给你240万令吉／168万新元，你会和伴侣分手吗？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "verdades",
+      "indice": 152,
+      "original": "如果必须和一名玩家约会，你会选谁？",
+      "propuesta": "如果有机会和一名玩家约会，你会选谁？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "verdades",
+      "indice": 158,
+      "original": "如果必须和一名玩家睡，你会选谁？为什么？",
+      "propuesta": "如果必须和一名玩家上床，你会选谁？为什么？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "verdades",
+      "indice": 159,
+      "original": "如果每跟一个人搞过就能拿到5令吉／1.5新元，你现在买得起什么？",
+      "propuesta": "如果每和一个人热吻过就能拿到2.35令吉／1.68新元，你现在买得起什么？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "verdades",
+      "indice": 161,
+      "original": "给你1500令吉／450新元，你愿意吃一只蟑螂吗？最低多少钱肯吃？",
+      "propuesta": "给你700令吉／500新元，你愿意吃一只蟑螂吗？多少钱才肯吃？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "verdades",
+      "indice": 172,
+      "original": "给你25万令吉／7.5万新元，你愿意把 ---- 的脸纹在身上吗？",
+      "propuesta": "给你12万令吉／8.4万新元，你愿意把 ---- 的脸纹在身上吗？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "verdades",
+      "indice": 176,
+      "original": "你们一起去派对：谁最先睡着，谁会酒精中毒，谁会和主人上床？",
+      "propuesta": "你们一起去派对：谁最先睡着，谁会喝到酒精中毒昏迷，谁会跟派对的组织者上床？"
     }
   ],
   "siguiente": [
     "ios",
-    "verdades",
+    "retos",
     0
   ]
 }
