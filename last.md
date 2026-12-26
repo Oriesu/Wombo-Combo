@@ -1,1 +1,1 @@
-game_data_uz_UZ.json
+game_data_vi.json

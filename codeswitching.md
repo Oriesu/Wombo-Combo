@@ -3758,3 +3758,7 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 ### Uzbeko latino (`uz_UZ`)
 
 - Interferencia inglesa innecesaria: `follow request`, `fart`, `outfit`, `slang`, `hangover`, `crush’im`, `stalk qilmoq`, `rimming`, `titjob`, `roleplay`, `pre-party`. Sustituir solo cuando no funcione como préstamo asentado; preservar marcas, vocabulario juvenil y términos reconocibles como layk/selfi/strip-poker.
+
+### Vietnamita (`vi`)
+
+- `New Year's resolution`, `GRENADE!`, `Hum`, `contact`, `Pokémon trainer`, `magic mushrooms`, `Instagram tin`: sustituir o reordenar cuando sean intrusiones ajenas a la sintaxis vietnamita. Conservar préstamos juveniles de uso natural, p. ej. crush, story, selfie, FWB, like, doggy, shot, twerk, burpee, gym, freestyle y board game, valorando cada contexto.
