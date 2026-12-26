@@ -278,7 +278,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          119
+          179
         ]
       ]
     },
@@ -1369,12 +1369,89 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 109,
       "original": "O‘ngingdagi o‘yinchi son, chapingdagi harf tanlaydi. Kontaktlardan shu harfni qidir, tanlangan sonchalik pastga tushib o‘sha odamga «Uyda yolg‘izman. Kelasanmi?» deb yoz",
       "propuesta": "O‘ngingdagi o‘yinchi son, chapingdagi harf tanlaydi. Kontaktlaringdan shu harfni top, tanlangan soncha kontaktni pastga sanab, o‘sha odamga «Uyda yolg‘izman. Kelasanmi?» deb yoz"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 121,
+      "original": "Telegramdagi uchinchi shaxsiy kontaktingga seks taklif qiladigan xabar yubor",
+      "propuesta": "Telegramdagi chatlar ro‘yxatining uchinchi odamiga seks taklif qiladigan xabar yubor"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 122,
+      "original": "Qolganlar tanlagan yopiq Instagram akkauntiga follow request yubor. O‘yin tugaguncha qabul qilsa, taqlid qiladigan bir o‘yinchini tanla",
+      "propuesta": "Qolganlar tanlagan yopiq Instagram akkauntiga obuna bo‘lish so‘rovini yubor. O‘yin tugaguncha seni qabul qilsa, taqlid qiladigan bir o‘yinchini tanla"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 123,
+      "original": "Ex’ingga selfi yubor",
+      "propuesta": "Sobiq sevgilingga selfi yubor"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 127,
+      "original": "Ex’ingga uni sog‘inganingni yoz",
+      "propuesta": "Sobiq sevgilingga uni sog‘inganingni yoz"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 128,
+      "original": "Ex’ingga «Menda xlamidiya bor» deb yoz",
+      "propuesta": "Sobiq sevgilingga «Menda xlamidiya bor» deb yoz"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 139,
+      "original": "Tagiga bir o‘yinchi yotgan holda 5 ta otjimaniya qil. Har pastga tushganda uni o‘p",
+      "propuesta": "Bir o‘yinchi ostingda yotsin, sen esa 5 ta otjimaniya qil. Har pastga tushganda uni o‘p"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 147,
+      "original": "---- bilan armrestling qil. G‘olib qo‘shiq tanlasin, yutqazgan uni xirgoyi qilsin",
+      "propuesta": "---- bilan qo‘l kuchini sinash. G‘olib qo‘shiq tanlasin, yutqazgan uni xirgoyi qilsin"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 149,
+      "original": "---- bilan freestyle battle qil",
+      "propuesta": "---- bilan fristayl rep jangini o‘tkaz"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 154,
+      "original": "Ikki iyagingni chiqarib selfi qil va crush’ingga yubor",
+      "propuesta": "Baqbaqangni chiqarib suratga tush va yoqtirgan odamingga yubor"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 156,
+      "original": "Guruh tanlagan o‘yinchining qo‘ltiq hidini hidla",
+      "propuesta": "Guruh tanlagan o‘yinchining qo‘ltig‘ini hidla"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 159,
+      "original": "Mushukka taqlid qil va tanlagan «eganging» seni silasin",
+      "propuesta": "Mushukka taqlid qil va tanlagan «egang» seni silasin"
     }
   ],
   "siguiente": [
     "ios",
     "retos",
-    120
+    180
   ]
 }
 <!-- AUDIT-END -->
