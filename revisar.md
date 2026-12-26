@@ -370,6 +370,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           720
         ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
       ]
     }
   },
@@ -27001,11 +27007,2111 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 720,
       "original": "Gou mbouj yungh social media fanzcang doxbaez bonjfaenh",
       "propuesta": "Gou mbouj yungh vangj baijmingz gij bae youz bonjfaenh"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 0,
+      "original": "daengzngoenz",
+      "propuesta": "rwi"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 1,
+      "original": "raemx",
+      "propuesta": "buh ndat raez"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 2,
+      "original": "rin",
+      "propuesta": "bya laeg dungz"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 3,
+      "original": "fwn",
+      "propuesta": "aen sogfwngz"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 4,
+      "original": "haij",
+      "propuesta": "boux yienj"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 5,
+      "original": "meh",
+      "propuesta": "vahgih raemx"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 6,
+      "original": "lwgmbwk",
+      "propuesta": "DNA"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 7,
+      "original": "da",
+      "propuesta": "raemx"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 8,
+      "original": "ndaeng",
+      "propuesta": "roeg ing"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 9,
+      "original": "heuj",
+      "propuesta": "hom"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 10,
+      "original": "fwngz",
+      "propuesta": "sienh deih"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 11,
+      "original": "sim",
+      "propuesta": "app"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 12,
+      "original": "lwed",
+      "propuesta": "duz lauxnux maenz"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 13,
+      "original": "ma",
+      "propuesta": "cimz daiq"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 14,
+      "original": "bya",
+      "propuesta": "boux veh ranz"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 15,
+      "original": "mbaj",
+      "propuesta": "rin sanhuz"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 16,
+      "original": "mui",
+      "propuesta": "haeux"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 17,
+      "original": "caz",
+      "propuesta": "gih swd ndoi"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 18,
+      "original": "dangzrwi",
+      "propuesta": "boux mbin youq gwnzmbwn"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 19,
+      "original": "gyu",
+      "propuesta": "boux hag ndau"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 20,
+      "original": "raemx hung",
+      "propuesta": "yindung buet diuq"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 21,
+      "original": "raemx moq",
+      "propuesta": "yenzcij"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 22,
+      "original": "raemx nding",
+      "propuesta": "gingq rwz"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 23,
+      "original": "raemx ndaem",
+      "propuesta": "baksi"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 24,
+      "original": "raemx lamz",
+      "propuesta": "duz roegx hung"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 25,
+      "original": "feiz hung",
+      "propuesta": "feihgih"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 26,
+      "original": "feiz moq",
+      "propuesta": "yizgwn"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 27,
+      "original": "feiz nding",
+      "propuesta": "vangz haij iq"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 28,
+      "original": "feiz ndaem",
+      "propuesta": "boux diuqfoux"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 29,
+      "original": "feiz lamz",
+      "propuesta": "ballet"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 30,
+      "original": "daengzngoenz hung",
+      "propuesta": "gaeuz fwngz"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 31,
+      "original": "daengzngoenz moq",
+      "propuesta": "ruz"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 32,
+      "original": "daengzngoenz nding",
+      "propuesta": "gu"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 33,
+      "original": "daengzngoenz ndaem",
+      "propuesta": "dienhceiz ndaej ceng dienh"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 34,
+      "original": "daengzngoenz lamz",
+      "propuesta": "bangjgaeuz"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 35,
+      "original": "ndwen hung",
+      "propuesta": "duzsuhgvanj"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 36,
+      "original": "ndwen moq",
+      "propuesta": "cehfwngz"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 37,
+      "original": "ndwen nding",
+      "propuesta": "boux gaem feiz"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 38,
+      "original": "ndwen ndaem",
+      "propuesta": "ndoeng"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 39,
+      "original": "ndwen lamz",
+      "propuesta": "haiz sang"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 40,
+      "original": "ndaundeiq hung",
+      "propuesta": "dajgvienz"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 41,
+      "original": "ndaundeiq moq",
+      "propuesta": "buhhoz"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 42,
+      "original": "ndaundeiq nding",
+      "propuesta": "duz max"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 43,
+      "original": "ndaundeiq ndaem",
+      "propuesta": "maex sangh"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 44,
+      "original": "ndaundeiq lamz",
+      "propuesta": "gahfeih"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 45,
+      "original": "haemh hung",
+      "propuesta": "maenzdin"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 46,
+      "original": "haemh moq",
+      "propuesta": "congz"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 47,
+      "original": "haemh nding",
+      "propuesta": "duz geiq bienq roeg"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 48,
+      "original": "haemh ndaem",
+      "propuesta": "gih ciuq duab"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 49,
+      "original": "haemh lamz",
+      "propuesta": "cehhauh"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 50,
+      "original": "fwn hung",
+      "propuesta": "T-shirt"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 51,
+      "original": "fwn moq",
+      "propuesta": "baeu"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 52,
+      "original": "fwn nding",
+      "propuesta": "duz kangaroo"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 53,
+      "original": "fwn ndaem",
+      "propuesta": "ruz faex iq"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 54,
+      "original": "fwn lamz",
+      "propuesta": "cappuccino"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 55,
+      "original": "nae hung",
+      "propuesta": "duz hoi"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 56,
+      "original": "nae moq",
+      "propuesta": "canghfaex"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 57,
+      "original": "nae nding",
+      "propuesta": "raemx doek daj bya"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 58,
+      "original": "nae ndaem",
+      "propuesta": "cungzbauj"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 59,
+      "original": "nae lamz",
+      "propuesta": "chocolate"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 60,
+      "original": "rumz hung",
+      "propuesta": "chocolate ndat"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 61,
+      "original": "rumz moq",
+      "propuesta": "buh fwn"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 62,
+      "original": "rumz nding",
+      "propuesta": "yindung cehfwngz"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 63,
+      "original": "rumz ndaem",
+      "propuesta": "duz lwed"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 64,
+      "original": "rumz lamz",
+      "propuesta": "yienj dienyingj"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 65,
+      "original": "doem hung",
+      "propuesta": "daijvaq"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 66,
+      "original": "doem moq",
+      "propuesta": "dangz hag"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 67,
+      "original": "doem nding",
+      "propuesta": "ceh iq"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 68,
+      "original": "doem ndaem",
+      "propuesta": "boux guh haeux"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 69,
+      "original": "doem lamz",
+      "propuesta": "makyez"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 70,
+      "original": "rin hung",
+      "propuesta": "hojcienh"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 71,
+      "original": "rin moq",
+      "propuesta": "cimq naengh"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 72,
+      "original": "rin nding",
+      "propuesta": "cola"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 73,
+      "original": "rin ndaem",
+      "propuesta": "hagdangz"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 74,
+      "original": "rin lamz",
+      "propuesta": "manhhva"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 75,
+      "original": "ndoi hung",
+      "propuesta": "duz gyasei miz geij aen siangh"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 76,
+      "original": "ndoi moq",
+      "propuesta": "gingqyen"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 77,
+      "original": "ndoi nding",
+      "propuesta": "cietmu yinhyoz"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 78,
+      "original": "ndoi ndaem",
+      "propuesta": "gih youzgiq"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 79,
+      "original": "ndoi lamz",
+      "propuesta": "mijmaz"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 80,
+      "original": "haij hung",
+      "propuesta": "saen dienh"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 81,
+      "original": "haij moq",
+      "propuesta": "manh fuenh"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 82,
+      "original": "haij nding",
+      "propuesta": "banh gijgwn dingx"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 83,
+      "original": "haij ndaem",
+      "propuesta": "bonj geiqloeg"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 84,
+      "original": "haij lamz",
+      "propuesta": "ciux"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 85,
+      "original": "meh hung",
+      "propuesta": "rongh bya"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 86,
+      "original": "meh moq",
+      "propuesta": "ngoenz seng"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 87,
+      "original": "meh nding",
+      "propuesta": "duz bya henz haij"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 88,
+      "original": "meh ndaem",
+      "propuesta": "yiseng doj"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 89,
+      "original": "meh lamz",
+      "propuesta": "sazmauq"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 90,
+      "original": "boh hung",
+      "propuesta": "songq vunz bae"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 91,
+      "original": "boh moq",
+      "propuesta": "swzdenj"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 92,
+      "original": "boh nding",
+      "propuesta": "cingqsaw hag"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 93,
+      "original": "boh ndaem",
+      "propuesta": "aen bingj diemz vongz"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 94,
+      "original": "boh lamz",
+      "propuesta": "duz loengz"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 95,
+      "original": "lwgmbwk hung",
+      "propuesta": "feihgih mbouj miz vunz"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 96,
+      "original": "lwgmbwk moq",
+      "propuesta": "swiqndang yungh raemx saet"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 97,
+      "original": "lwgmbwk nding",
+      "propuesta": "ndoi sa"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 98,
+      "original": "lwgmbwk ndaem",
+      "propuesta": "ngoenz deng ndwen"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 99,
+      "original": "lwgmbwk lamz",
+      "propuesta": "duzciengh"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 100,
+      "original": "daengq hung",
+      "propuesta": "saelad"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 101,
+      "original": "daengq moq",
+      "propuesta": "gwnz bya hwnj"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 102,
+      "original": "daengq nding",
+      "propuesta": "duz laeuj vaez"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 103,
+      "original": "daengq ndaem",
+      "propuesta": "daiz guh hong"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 104,
+      "original": "daengq lamz",
+      "propuesta": "beij daeng"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 105,
+      "original": "vunz hung",
+      "propuesta": "mienhfanj raez"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 106,
+      "original": "vunz moq",
+      "propuesta": "gingq"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 107,
+      "original": "vunz nding",
+      "propuesta": "laeh swet"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 108,
+      "original": "vunz ndaem",
+      "propuesta": "cangh fozceh"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 109,
+      "original": "vunz lamz",
+      "propuesta": "cwngz yindung"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 110,
+      "original": "gyaeuj hung",
+      "propuesta": "gaq saw"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 111,
+      "original": "gyaeuj moq",
+      "propuesta": "kausi"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 112,
+      "original": "gyaeuj nding",
+      "propuesta": "fangz"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 113,
+      "original": "gyaeuj ndaem",
+      "propuesta": "diemqya"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 114,
+      "original": "gyaeuj lamz",
+      "propuesta": "hoihseiz"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 115,
+      "original": "da hung",
+      "propuesta": "roeg flamingo"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 116,
+      "original": "da moq",
+      "propuesta": "danhgauh dangz ndat"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 117,
+      "original": "da nding",
+      "propuesta": "daeng"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 118,
+      "original": "da ndaem",
+      "propuesta": "aen duab ciuq"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 119,
+      "original": "da lamz",
+      "propuesta": "boux ciuq duab"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 120,
+      "original": "rwz hung",
+      "propuesta": "aen daemz swiq diep"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 121,
+      "original": "rwz moq",
+      "propuesta": "mak strawberri"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 122,
+      "original": "rwz nding",
+      "propuesta": "souqfunz"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 123,
+      "original": "rwz ndaem",
+      "propuesta": "ceh gaeq vunz"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 124,
+      "original": "rwz lamz",
+      "propuesta": "gaeuzdingz"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 125,
+      "original": "ndaeng hung",
+      "propuesta": "bingj"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 126,
+      "original": "ndaeng moq",
+      "propuesta": "duz gaeq"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 127,
+      "original": "ndaeng nding",
+      "propuesta": "duz goengq"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 128,
+      "original": "ndaeng ndaem",
+      "propuesta": "duz meuz"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 129,
+      "original": "ndaeng lamz",
+      "propuesta": "daengj bya"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 130,
+      "original": "bak hung",
+      "propuesta": "hong yindung ndang"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 131,
+      "original": "bak moq",
+      "propuesta": "binh bya laeh"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 132,
+      "original": "bak nding",
+      "propuesta": "biyez"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 133,
+      "original": "bak ndaem",
+      "propuesta": "raemx binh mak"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 134,
+      "original": "bak lamz",
+      "propuesta": "lingh"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 135,
+      "original": "heuj hung",
+      "propuesta": "bak raemx"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 136,
+      "original": "heuj moq",
+      "propuesta": "daekdaeq"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 137,
+      "original": "heuj nding",
+      "propuesta": "buhfwngz"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 138,
+      "original": "heuj ndaem",
+      "propuesta": "guitar"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 139,
+      "original": "heuj lamz",
+      "propuesta": "hamburger"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 140,
+      "original": "linx hung",
+      "propuesta": "binhgim"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 141,
+      "original": "linx moq",
+      "propuesta": "duz maxraemx"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 142,
+      "original": "linx nding",
+      "propuesta": "hockey"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 143,
+      "original": "linx ndaem",
+      "propuesta": "moed"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 144,
+      "original": "linx lamz",
+      "propuesta": "loz beij"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 145,
+      "original": "fwngz hung",
+      "propuesta": "yihyenh"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 146,
+      "original": "fwngz moq",
+      "propuesta": "hekdangq"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 147,
+      "original": "fwngz nding",
+      "propuesta": "rin daihheiq"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 148,
+      "original": "fwngz ndaem",
+      "propuesta": "gih daezsaw"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 149,
+      "original": "fwngz lamz",
+      "propuesta": "cazya"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 150,
+      "original": "din hung",
+      "propuesta": "dawj"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 151,
+      "original": "din moq",
+      "propuesta": "duz mou ndoeng"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 152,
+      "original": "din nding",
+      "propuesta": "noh mou laep"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 153,
+      "original": "din ndaem",
+      "propuesta": "boux ciengz va"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 154,
+      "original": "din lamz",
+      "propuesta": "duz gyaeqhoez raez"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 155,
+      "original": "sim hung",
+      "propuesta": "judo"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 156,
+      "original": "sim moq",
+      "propuesta": "boux saemjban"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 157,
+      "original": "sim nding",
+      "propuesta": "mak kiwi"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 158,
+      "original": "sim ndaem",
+      "propuesta": "hong siqngiemh"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 159,
+      "original": "sim lamz",
+      "propuesta": "daengfaih"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 160,
+      "original": "ndok hung",
+      "propuesta": "bizgwn"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 161,
+      "original": "ndok moq",
+      "propuesta": "gih swiq buh"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 162,
+      "original": "ndok nding",
+      "propuesta": "naemxcij"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 163,
+      "original": "ndok ndaem",
+      "propuesta": "duz sinhci"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 164,
+      "original": "ndok lamz",
+      "propuesta": "saw"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 165,
+      "original": "lwed hung",
+      "propuesta": "duz doq ndoeng"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 166,
+      "original": "lwed moq",
+      "propuesta": "makningz"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 167,
+      "original": "lwed nding",
+      "propuesta": "raemx makningz"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 168,
+      "original": "lwed ndaem",
+      "propuesta": "fwn"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 169,
+      "original": "lwed lamz",
+      "propuesta": "roeg angq"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 170,
+      "original": "daiz hung",
+      "propuesta": "duz maeng rongh"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 171,
+      "original": "daiz moq",
+      "propuesta": "ndwen"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 172,
+      "original": "daiz nding",
+      "propuesta": "makbingzgoj"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 173,
+      "original": "daiz ndaem",
+      "propuesta": "deihduz"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 174,
+      "original": "daiz lamz",
+      "propuesta": "duz maenglaep"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 175,
+      "original": "faex hung",
+      "propuesta": "yiseng"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 176,
+      "original": "faex moq",
+      "propuesta": "duz raemxmeh"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 177,
+      "original": "faex nding",
+      "propuesta": "duz hoi ndaem"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 178,
+      "original": "faex ndaem",
+      "propuesta": "makgueng"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 179,
+      "original": "faex lamz",
+      "propuesta": "USB"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 180,
+      "original": "ma hung",
+      "propuesta": "hawj"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 181,
+      "original": "ma moq",
+      "propuesta": "gih ciep sing"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 182,
+      "original": "ma nding",
+      "propuesta": "gingq yawj gij iq"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 183,
+      "original": "ma ndaem",
+      "propuesta": "namxbit"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 184,
+      "original": "ma lamz",
+      "propuesta": "daehboi"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 185,
+      "original": "meuz hung",
+      "propuesta": "mocha"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 186,
+      "original": "meuz moq",
+      "propuesta": "banj laeh"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 187,
+      "original": "meuz nding",
+      "propuesta": "bya"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 188,
+      "original": "meuz ndaem",
+      "propuesta": "duznyungz"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 189,
+      "original": "meuz lamz",
+      "propuesta": "dinhvah"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 190,
+      "original": "bya hung",
+      "propuesta": "duz bithaemh"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 191,
+      "original": "bya moq",
+      "propuesta": "bozguzgvanj"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 192,
+      "original": "bya nding",
+      "propuesta": "makgyoeg"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 193,
+      "original": "bya ndaem",
+      "propuesta": "youzraemx"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 194,
+      "original": "bya lamz",
+      "propuesta": "ruz gwnzmbwn"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 195,
+      "original": "roeg hung",
+      "propuesta": "Ciet Singqdaenh"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 196,
+      "original": "roeg moq",
+      "propuesta": "binghsiangh"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 197,
+      "original": "roeg nding",
+      "propuesta": "moq naek"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 198,
+      "original": "roeg ndaem",
+      "propuesta": "swet"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 199,
+      "original": "roeg lamz",
+      "propuesta": "haij hung"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 200,
+      "original": "mbaj hung",
+      "propuesta": "gohgiq"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 201,
+      "original": "mbaj moq",
+      "propuesta": "denhnauj"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 202,
+      "original": "mbaj nding",
+      "propuesta": "duz mim ndaem"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 203,
+      "original": "mbaj ndaem",
+      "propuesta": "haeux gwnz moq"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 204,
+      "original": "mbaj lamz",
+      "propuesta": "go maexcoenz"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 205,
+      "original": "gyaeq hung",
+      "propuesta": "mienhbau"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 206,
+      "original": "gyaeq moq",
+      "propuesta": "diemq mienhbau"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 207,
+      "original": "gyaeq nding",
+      "propuesta": "boux guh mienhbau"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 208,
+      "original": "gyaeq ndaem",
+      "propuesta": "duz mimmeuz"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 209,
+      "original": "gyaeq lamz",
+      "propuesta": "buq yienj vahgih"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 210,
+      "original": "mui hung",
+      "propuesta": "vaq raez"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 211,
+      "original": "mui moq",
+      "propuesta": "deih mawq"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 212,
+      "original": "mui nding",
+      "propuesta": "gunghyienz"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 213,
+      "original": "mui ndaem",
+      "propuesta": "maknaz"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 214,
+      "original": "mui lamz",
+      "propuesta": "vongz rwz"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 215,
+      "original": "max hung",
+      "propuesta": "makva"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 216,
+      "original": "max moq",
+      "propuesta": "boux sinvwnz"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 217,
+      "original": "max nding",
+      "propuesta": "duz ma"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 218,
+      "original": "max ndaem",
+      "propuesta": "duz bya siujcouj"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 219,
+      "original": "max lamz",
+      "propuesta": "ganghcingz"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 220,
+      "original": "ranz hung",
+      "propuesta": "duz penguin"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 221,
+      "original": "ranz moq",
+      "propuesta": "go maexsoengz"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 222,
+      "original": "ranz nding",
+      "propuesta": "boux veh vahgih"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 223,
+      "original": "ranz ndaem",
+      "propuesta": "caeg haij"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 224,
+      "original": "ranz lamz",
+      "propuesta": "banj ndaem"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 225,
+      "original": "cij hung",
+      "propuesta": "pizza"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 226,
+      "original": "cij moq",
+      "propuesta": "hingzsingh"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 227,
+      "original": "cij nding",
+      "propuesta": "makgyoij"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 228,
+      "original": "cij ndaem",
+      "propuesta": "henz haij"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 229,
+      "original": "cij lamz",
+      "propuesta": "gyangjcingz"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 230,
+      "original": "dangzrwi hung",
+      "propuesta": "gyaengjcaet"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 231,
+      "original": "dangzrwi moq",
+      "propuesta": "doengh nywj heo"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 232,
+      "original": "dangzrwi nding",
+      "propuesta": "gyaujsae"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 233,
+      "original": "dangzrwi ndaem",
+      "propuesta": "aen dou"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 234,
+      "original": "dangzrwi lamz",
+      "propuesta": "gangjruz"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 235,
+      "original": "gyu hung",
+      "propuesta": "duz maengdiuq"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 236,
+      "original": "gyu moq",
+      "propuesta": "duz bya betdin"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 237,
+      "original": "gyu nding",
+      "propuesta": "vongz fwngz"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 238,
+      "original": "gyu ndaem",
+      "propuesta": "naizganz"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 239,
+      "original": "gyu lamz",
+      "propuesta": "rag maex"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 240,
+      "original": "laeujmakit hung",
+      "propuesta": "lauxnux denhnauj"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 241,
+      "original": "laeujmakit moq",
+      "propuesta": "seiz youz hagdangz"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 242,
+      "original": "laeujmakit nding",
+      "propuesta": "ciz"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 243,
+      "original": "laeujmakit ndaem",
+      "propuesta": "aen cungj"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 244,
+      "original": "laeujmakit lamz",
+      "propuesta": "ranzgwn"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 245,
+      "original": "haeux hung",
+      "propuesta": "vahgih vunz"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 246,
+      "original": "haeux moq",
+      "propuesta": "vuengz"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 247,
+      "original": "haeux nding",
+      "propuesta": "dah"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 248,
+      "original": "haeux ndaem",
+      "propuesta": "go maexgaengj"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 249,
+      "original": "haeux lamz",
+      "propuesta": "gihgivaiz"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 250,
+      "original": "diet hung",
+      "propuesta": "va meigveiq"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 251,
+      "original": "diet moq",
+      "propuesta": "bizsing"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 252,
+      "original": "diet nding",
+      "propuesta": "lohyouzgih"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 253,
+      "original": "diet ndaem",
+      "propuesta": "rugby"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 254,
+      "original": "diet lamz",
+      "propuesta": "buh congz"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 255,
+      "original": "loek hung",
+      "propuesta": "laepciep"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 256,
+      "original": "loek moq",
+      "propuesta": "duz bya salmon"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 257,
+      "original": "loek nding",
+      "propuesta": "duz bya sardine"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 258,
+      "original": "loek ndaem",
+      "propuesta": "moq dingx"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 259,
+      "original": "loek lamz",
+      "propuesta": "mak cih"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 260,
+      "original": "seicouz hung",
+      "propuesta": "safah"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 261,
+      "original": "seicouz moq",
+      "propuesta": "mauh hung"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 262,
+      "original": "seicouz nding",
+      "propuesta": "daengj"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 263,
+      "original": "seicouz ndaem",
+      "propuesta": "ruz lajraemx"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 264,
+      "original": "seicouz lamz",
+      "propuesta": "boux yinghyungz"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 265,
+      "original": "saw hung",
+      "propuesta": "laeh yiengh"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 266,
+      "original": "saw moq",
+      "propuesta": "sushi"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 267,
+      "original": "saw nding",
+      "propuesta": "daengq daemq"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 268,
+      "original": "saw ndaem",
+      "propuesta": "taco"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 269,
+      "original": "saw lamz",
+      "propuesta": "danhgauh"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 270,
+      "original": "roegdinghgeng hung",
+      "propuesta": "ceh cuzhuz"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 271,
+      "original": "roegdinghgeng moq",
+      "propuesta": "ceh lienh gwnz mbwn"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 272,
+      "original": "roegdinghgeng nding",
+      "propuesta": "cag daeng buh"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 273,
+      "original": "roegdinghgeng ndaem",
+      "propuesta": "vangjgaeuz"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 274,
+      "original": "roegdinghgeng lamz",
+      "propuesta": "aen liangh ndatnit"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 275,
+      "original": "dennauj hung",
+      "propuesta": "baujbeiq"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 276,
+      "original": "dennauj moq",
+      "propuesta": "duz bya sa"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 277,
+      "original": "dennauj nding",
+      "propuesta": "makfanq"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 278,
+      "original": "dennauj ndaem",
+      "propuesta": "raemx tonic"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 279,
+      "original": "dennauj lamz",
+      "propuesta": "gaeqgvaengz dingx"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 280,
+      "original": "caz hung",
+      "propuesta": "duzdaeuh"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 281,
+      "original": "caz moq",
+      "propuesta": "ceh loegnaz"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 282,
+      "original": "caz nding",
+      "propuesta": "byaek sam mbaw"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 283,
+      "original": "caz ndaem",
+      "propuesta": "fozceh"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 284,
+      "original": "caz lamz",
+      "propuesta": "laxbah yinhyoz"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 285,
+      "original": "gahfeih hung",
+      "propuesta": "makbuzdauz"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 286,
+      "original": "gahfeih moq",
+      "propuesta": "duz vuiz"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 287,
+      "original": "gahfeih nding",
+      "propuesta": "ruz buh"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 288,
+      "original": "gahfeih ndaem",
+      "propuesta": "aen congh"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 289,
+      "original": "gahfeih lamz",
+      "propuesta": "buhndang raez"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 290,
+      "original": "dangz hung",
+      "propuesta": "yiseng doenghduz"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 291,
+      "original": "dangz moq",
+      "propuesta": "youzgiq dienh"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 292,
+      "original": "dangz nding",
+      "propuesta": "cimz viulinh"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 293,
+      "original": "dangz ndaem",
+      "propuesta": "bya feiz"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 294,
+      "original": "dangz lamz",
+      "propuesta": "maklozbog nding"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 295,
+      "original": "makdoengj hung",
+      "propuesta": "haiz naeng"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 296,
+      "original": "makdoengj moq",
+      "propuesta": "yienz doenghduz"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 297,
+      "original": "makdoengj nding",
+      "propuesta": "duz mazwz"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 298,
+      "original": "makdoengj ndaem",
+      "propuesta": "haiz faex"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "impostorComunes",
+      "indice": 299,
+      "original": "makdoengj lamz",
+      "propuesta": "raemxmak"
     }
   ],
   "siguiente": [
     "non_ios",
-    "impostorComunes",
+    "impostorSimilares",
     0
   ]
 }
