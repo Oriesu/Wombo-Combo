@@ -228,26 +228,5 @@ No quedan dudas específicas documentadas que requieran una entrada independient
 
 ## Bloque activo de auditoría
 <!-- AUDIT-START -->
-{
-  "archivo": "game_data_ug.json",
-  "base": "57865ee95746d1f00d94ccb90f57a46aefd841e2",
-  "blobs": {
-    "ios/game_data_ug.json": "2682220b7c74441530cbecd73f3079fd7516d07e",
-    "ios/game_data_es_ES.json": "59b6522e478f749c901a185f8d4273f6ec9a7d83",
-    "ios/game_data_en_world.json": "a9780386ab3008332f2f17dcdad957b80a311204",
-    "non_ios/game_data_ug.json": "d746b4c00dd67e9a01cbce02d6f6798f8088dfa5",
-    "non_ios/game_data_es_ES.json": "753fb3522df5815761c127a0180a432e18a55575",
-    "non_ios/game_data_en_world.json": "442c4bc6e33d4b8663bbd7d4340e2fd42db11428"
-  },
-  "revisado": {
-    "ios": {},
-    "non_ios": {}
-  },
-  "cambios": [],
-  "siguiente": [
-    "ios",
-    "frikiQuestions",
-    0
-  ]
-}
+{"archivo":"game_data_ug.json","base":"57865ee95746d1f00d94ccb90f57a46aefd841e2","blobs":{"ios/game_data_ug.json":"2682220b7c74441530cbecd73f3079fd7516d07e","ios/game_data_es_ES.json":"59b6522e478f749c901a185f8d4273f6ec9a7d83","ios/game_data_en_world.json":"a9780386ab3008332f2f17dcdad957b80a311204","non_ios/game_data_ug.json":"d746b4c00dd67e9a01cbce02d6f6798f8088dfa5","non_ios/game_data_es_ES.json":"753fb3522df5815761c127a0180a432e18a55575","non_ios/game_data_en_world.json":"442c4bc6e33d4b8663bbd7d4340e2fd42db11428"},"revisado":{"ios":{"frikiQuestions":[[0,21]]},"non_ios":{}},"cambios":[{"ruta":"ios/game_data_ug.json","lista":"frikiQuestions","indice":1,"original":"نۆۋەت بىلەن شىنجاڭدىكى شەھەرلەرنى ئېيتىڭلار","propuesta":"نۆۋەت بىلەن ياۋروپا دۆلەتلىرىنىڭ پايتەختلىرىنى ئېيتىڭلار"},{"ruta":"ios/game_data_ug.json","lista":"frikiQuestions","indice":4,"original":"نۆۋەت بىلەن مەستلىك ياكى باش ئاغرىقىدىن كېيىنكى ئالامەتلەرنى ئېيتىڭلار","propuesta":"نۆۋەت بىلەن مەستلىكنىڭ ياكى ھاراقنىڭ ئەتىسىدىكى خۇمارلىقتىن بولىدىغان ئالامەتلەرنى ئېيتىڭلار"},{"ruta":"ios/game_data_ug.json","lista":"frikiQuestions","indice":12,"original":"نۆۋەت بىلەن سۈت چاي دۇكىنىدا بۇيرۇتقىلى بولىدىغان نەرسىلەرنى ئېيتىڭلار","propuesta":"نۆۋەت بىلەن ھاراق ماركىلىرىنى ئېيتىڭلار"},{"ruta":"ios/game_data_ug.json","lista":"frikiQuestions","indice":14,"original":"نۆۋەت بىلەن بۇ ئەتراپتا كۆپ ئاڭلىنىدىغان تىللارنى ئېيتىڭلار","propuesta":"نۆۋەت بىلەن جەنۇبىي ئامېرىكىدىكى دۆلەتلەرنى ئېيتىڭلار"},{"ruta":"ios/game_data_ug.json","lista":"frikiQuestions","indice":15,"original":"نۆۋەت بىلەن دۆلەت ناملىرىنى ئېنگلىزچە نامىنىڭ ئېلىپبە تەرتىپى بويىچە ئېيتىڭلار","propuesta":"نۆۋەت بىلەن دۆلەت ناملىرىنى ئۇيغۇرچە ئېلىپبە تەرتىپى بويىچە ئېيتىڭلار"},{"ruta":"ios/game_data_ug.json","lista":"frikiQuestions","indice":16,"original":"نۆۋەت بىلەن «غەربكە ساياھەت»تىكى پېرسوناژلارنى ئېيتىڭلار","propuesta":"نۆۋەت بىلەن «سىمپسونلار»دىكى پېرسوناژلارنى ئېيتىڭلار"}],"siguiente":["ios","challenges123",0]}
 <!-- AUDIT-END -->
