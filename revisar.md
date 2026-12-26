@@ -290,7 +290,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          479
+          559
         ]
       ]
     },
@@ -9648,12 +9648,418 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 479,
       "original": "Musu ma wara seetaan film ñaari yoon ngir dégg ko",
       "propuesta": "Musu maa wara seetaan film ñaari yoon ngir dégg ko"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 480,
+      "original": "Musu ma am gueule de bois",
+      "propuesta": "Musu maa am metitu bopp ak sonn gannaaw màndi"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 481,
+      "original": "Musu ma am sperme ci sama kanam",
+      "propuesta": "Musu maa am ndoxum góor ci sama kanam"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 482,
+      "original": "Musu ma def sexe ak kenn ku am partenaire",
+      "propuesta": "Musu maa jaxasoo ak kenn ku am ku mu àndal"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 483,
+      "original": "Musu ma def sexe te summiwuma sama chaussettes",
+      "propuesta": "Musu maa jaxasoo te summiwuma samay soxset"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 484,
+      "original": "Musu ma def sexe ak mbokk bu sama xarit",
+      "propuesta": "Musu maa jaxasoo ak mbokku sama xarit"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 485,
+      "original": "Musu ma def sexe te sol déguisement",
+      "propuesta": "Musu maa jaxasoo te sol naa yére bu ñuy soppi tur"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 486,
+      "original": "Musu ma def sexe ci ndox",
+      "propuesta": "Musu maa jaxasoo ci ndox"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 487,
+      "original": "Musu ma def sexe ci avion",
+      "propuesta": "Musu maa jaxasoo ci ropplaan"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 488,
+      "original": "Musu ma def sexe ci jacuzzi",
+      "propuesta": "Musu maa jaxasoo ci jacuzzi"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 489,
+      "original": "Musu ma def sexe di déglu reggaetón",
+      "propuesta": "Musu maa jaxasoo di déglu mbalax"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 490,
+      "original": "Musu ma def sexe te ma défoncé",
+      "propuesta": "Musu maa jaxasoo te droog jàpp na ma"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 491,
+      "original": "Musu ma tux bi may def sexe",
+      "propuesta": "Musu maa tux bi may jaxasoo"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 492,
+      "original": "Musu ma def sexe ci appel vidéo",
+      "propuesta": "Musu maa jaxasoo ci woo bu wideo"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 493,
+      "original": "Musu ma def sexe ci téléphone",
+      "propuesta": "Musu maa jaxasoo ci telefon"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 494,
+      "original": "Musu ma am accident d’auto",
+      "propuesta": "Musu maa am aksidaŋu oto"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 495,
+      "original": "Musu ma am malaise ndax ma tux lu ëpp",
+      "propuesta": "Musu maa sonn lool ci sama yaram ndax cannabis jàpp na ma"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 496,
+      "original": "Musu ma am suçon ci barab bu kenn dul foog",
+      "propuesta": "Musu maa am màndarga bu fóon ci barab bu kenn dul foog"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 497,
+      "original": "Musu ma am suçon ci barab bu dul sama baat",
+      "propuesta": "Musu maa am màndarga bu fóon ci barab bu dul sama baat"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 501,
+      "original": "Musu ma am plan cul régulier",
+      "propuesta": "Musu maa am xarit bu may tëdde ak moom te mbëggeel amul ci sunu diggante"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 502,
+      "original": "Musu ma am panne sexuelle",
+      "propuesta": "Musu maa bëgg sama awra taxaw te taxawul"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 503,
+      "original": "Musu ma gént gént bu sexuelle ak kenn ci ñi fi nekk",
+      "propuesta": "Musu maa gént mbiri jaxasoo ak kenn ci ñi fi nekk ba sama yaram tuur ndox"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 504,
+      "original": "Musu ma am tiit ne grossesse mën na am",
+      "propuesta": "Musu maa tiit ndax foog ne maa ngi ëmb wala ëmbal naa kenn"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 505,
+      "original": "I have never had a neighbor whom I knew perfectly by their noises but not by name.",
+      "propuesta": "Musu maa am dëkkandoo bu ma xam bu baax ci coowam, te xamuma turam."
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 506,
+      "original": "Musu ma dem date rekk ngir metital keneen",
+      "propuesta": "Musu maa daje ak kenn ngir metital keneen rekk"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 507,
+      "original": "I have never had a cohabitation argument over who should take out the trash.",
+      "propuesta": "Musu maa werante ak ku ma dëkkal ci kan moo wara génne mbalit mi."
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 508,
+      "original": "Musu ma am fantasme sexuel ci benn prof",
+      "propuesta": "Musu maa xalaat a jaxasoo ak benn jàngalekat"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 510,
+      "original": "I have never had a playlist whose name I would be embarrassed to show.",
+      "propuesta": "Musu maa am playlist bu turam di ma rusloo bu ma ko wonee kenn."
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 511,
+      "original": "Musu ma am relation ouverte",
+      "propuesta": "Musu maa ànd ak kenn te nangu nanu seen ñaar ñu mën a jaxasoo ak ñeneen"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 512,
+      "original": "Musu ma am relation bu weesu benn at",
+      "propuesta": "Musu maa am mbëggeel ak kenn lu ëpp benn at"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 513,
+      "original": "Musu ma jeex soirée ba àgg hôpital",
+      "propuesta": "Musu maa jeex ci lopitaal gannaaw xew bu guddi"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 515,
+      "original": "Musu ma diri kawaru kenn bi nuy def sexe",
+      "propuesta": "Musu maa xëcc kawaru kenn bi nuy jaxasoo"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 516,
+      "original": "Musu ma flirt ngir caaxaan te mu mujje dox gën li ma foogoon",
+      "propuesta": "Musu maa séyloo kenn ngir caaxaan te mu dox lu gën li ma yaakaaroon"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 518,
+      "original": "Musu ma bokk ci groupe de musique",
+      "propuesta": "Musu maa bokk ci grupu misik"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 519,
+      "original": "Musu ma jël drogue dure",
+      "propuesta": "Musu maa jël droog bu tar"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 523,
+      "original": "Musu ma wonn sperme",
+      "propuesta": "Musu maa wann ndoxum góor"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 524,
+      "original": "I have never treated a pet better than someone I know.",
+      "propuesta": "Musu maa topptoo mala wu ma yar lu gën kenn ku ma xam."
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 526,
+      "original": "Musu ma jëfandikoo lu dul papier toilette ngir raxas sama derrière",
+      "propuesta": "Musu maa jëfandikoo lu dul kayitu wanag ngir setal sama gannaaw"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 527,
+      "original": "Musu ma jëfandikoo appli de rencontre",
+      "propuesta": "Musu maa jëfandikoo app ngir séyloo kenn"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 528,
+      "original": "Musu ma jëfandikoo préservatif bu am goût",
+      "propuesta": "Musu maa jëfandikoo kondom bu am saf"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 529,
+      "original": "Musu ma sol lunettes de soleil ngir seetaan kenn ci nëbb",
+      "propuesta": "Musu maa sol linetu jant ngir seetaan kenn ci nëbb"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 530,
+      "original": "Musu ma jëfandikoo glace ci lal",
+      "propuesta": "Musu maa jëfandikoo galas ci lal"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 532,
+      "original": "Musu ma jëfandikoo rembourrage ngir sama yaram gëna fees",
+      "propuesta": "Musu maa def lu fees ci sama yére ngir benn cér di feeñ lu gën a réy"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 533,
+      "original": "Musu ma sol lingerie bu keneen mas a sol",
+      "propuesta": "Musu maa sol yérem biir yu keneen mas a sol"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 534,
+      "original": "Musu ma am Tinder",
+      "propuesta": "Musu maa jëfandikoo Tinder"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 535,
+      "original": "Musu ma jëfandikoo préservatif bu dateam weesu",
+      "propuesta": "Musu maa jëfandikoo kondom bu bésam weesu"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 536,
+      "original": "Musu ma jëfandikoo préservatif ni ballon",
+      "propuesta": "Musu maa jëfandikoo kondom ni baloŋ"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 537,
+      "original": "Musu ma jëfandikoo préservatif bu samay waajur",
+      "propuesta": "Musu maa jëfandikoo kondomu samay waajur"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 538,
+      "original": "Musu ma jëfandikoo suceur de clitoris",
+      "propuesta": "Musu maa jëfandikoo sex-toy buy mës bérabu cofeel bu awra wu jigéen"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 540,
+      "original": "Musu ma jëfandikoo test de grossesse",
+      "propuesta": "Musu maa def test ngir xam ndax maa ngi ëmb"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 542,
+      "original": "I have never used an old photo because nowadays it turned out worse.",
+      "propuesta": "Musu maa jëfandikoo nataal bu yàgg ndax ci nataal yu bees yi dama gën a ñaaw."
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 544,
+      "original": "I have never used shoelaces as an excuse not to move all day.",
+      "propuesta": "Musu maa jëfandikoo metitu siddit yi gannaaw tàggat-yaram ni lay ngir bañ a yëngu bépp bés."
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 547,
+      "original": "I have never used a word whose meaning was not entirely clear in an attempt to appear more intelligent.",
+      "propuesta": "Musu maa jëfandikoo baat bu ma tekkiam leerul ngir mel ni ku gën a xelu."
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 548,
+      "original": "Musu ma jaay drogue",
+      "propuesta": "Musu maa jaay droog"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 550,
+      "original": "Musu ma tukki benn waxtu wala lu ëpp ngir dem def sexe",
+      "propuesta": "Musu maa tukki benn waxtu wala lu ëpp ngir jaxasoo"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 551,
+      "original": "Musu ma gis kenn ci groupe bi yaramu neen",
+      "propuesta": "Musu maa gis kenn ci po mi te solul dara"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 552,
+      "original": "Musu ma gis kenn ci samay waajur te mu défoncé",
+      "propuesta": "Musu maa gis benn ci samay waajur te droog jàpp na ko"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 554,
+      "original": "I have never seen something that did not resemble it called by the name of a traditional dish and I have thought that this should be a crime.",
+      "propuesta": "Musu maa gis ñuy wooye ñam mu melul ci ceebu jën « ceebu jën » te xalaat ne war nañu ko tere."
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 557,
+      "original": "I have never seen a summary of a movie because I was too lazy to watch it in its entirety.",
+      "propuesta": "Musu maa seetaan tënk bu film ndax dama tayel a seetaan film bi yépp."
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    480
+    560
   ]
 }
 <!-- AUDIT-END -->
