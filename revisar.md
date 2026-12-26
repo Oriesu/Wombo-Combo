@@ -260,6 +260,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           21
         ]
+      ],
+      "challenges123": [
+        [
+          0,
+          59
+        ]
       ]
     },
     "non_ios": {}
@@ -271,12 +277,68 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 15,
       "original": "轮流按英文国名的字母顺序讲国家",
       "propuesta": "轮流按国名汉语拼音的字母顺序说出国家"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "challenges123",
+      "indice": 17,
+      "original": "说出3样比社交媒体上的免费手机抽奖还假的东西",
+      "propuesta": "说出3样比抖音上免费送手机的抽奖还假的东西"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "challenges123",
+      "indice": 24,
+      "original": "说出3样小时候讨厌、现在却喜欢的东西",
+      "propuesta": "说出3样小时候觉得恶心、现在却特别喜欢的东西"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "challenges123",
+      "indice": 28,
+      "original": "说出3句不小心进错洞时会说的话",
+      "propuesta": "说出3句对方不小心进错洞时你会说的话"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "challenges123",
+      "indice": 29,
+      "original": "说出3件第一次很难一次成功的事",
+      "propuesta": "说出3样很难一次就塞进去的东西"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "challenges123",
+      "indice": 33,
+      "original": "说出3件在宗教仪式或礼拜场所绝对不该做的事",
+      "propuesta": "说出3件在宗教场所除了祈祷之外还能做的事"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "challenges123",
+      "indice": 49,
+      "original": "说出3件四脚着地做爱时可能出错的事",
+      "propuesta": "说出3件用后入式做爱时可能出岔子的事"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "challenges123",
+      "indice": 53,
+      "original": "说出3种可以弥补小阴茎的方法",
+      "propuesta": "说出3种用来弥补阴茎特别小的方法"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "challenges123",
+      "indice": 56,
+      "original": "说出3句在网约车里和床上都能说的话",
+      "propuesta": "说出3句在滴滴车里和床上都能说的话"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    0
+    60
   ]
 }
 <!-- AUDIT-END -->
