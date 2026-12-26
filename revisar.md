@@ -270,7 +270,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "quienMasProbableFrases": [
         [
           0,
-          79
+          133
         ]
       ]
     },
@@ -661,12 +661,47 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 77,
       "original": "谁最有可能出家当修女？",
       "propuesta": "谁最有可能出家当尼姑？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 102,
+      "original": "谁最早生孩子？",
+      "propuesta": "谁最有可能最早生孩子？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 105,
+      "original": "谁最穷？",
+      "propuesta": "谁最有可能穷得叮当响？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 109,
+      "original": "谁最有可能表面正常、私下其实超级变态？",
+      "propuesta": "谁最有可能表面看不出来，私下里什么事都特别较真？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 120,
+      "original": "谁的父母最有可能其实是兄妹？",
+      "propuesta": "谁的父母最有可能其实是亲兄妹或姐弟？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 124,
+      "original": "谁最有可能为了更好的成绩和老师上床？",
+      "propuesta": "谁最有可能为了更高的成绩和大学老师上床？"
     }
   ],
   "siguiente": [
     "ios",
-    "quienMasProbableFrases",
-    80
+    "preferencias",
+    0
   ]
 }
 <!-- AUDIT-END -->
