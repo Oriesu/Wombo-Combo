@@ -278,7 +278,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          179
+          239
         ]
       ]
     },
@@ -1446,12 +1446,61 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 159,
       "original": "Mushukka taqlid qil va tanlagan «eganging» seni silasin",
       "propuesta": "Mushukka taqlid qil va tanlagan «egang» seni silasin"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 186,
+      "original": "M harfi bilan boshlanadigan birinchi kontaktga qo‘ng‘iroq qil — «Mama» hisoblanmaydi — va «Tug‘ilgan kuning bilan» kuyla. Eplasang, boshqa qo‘shiq kuylaydigan bir o‘yinchini tanla",
+      "propuesta": "M harfi bilan boshlanadigan birinchi kontaktga qo‘ng‘iroq qil (onang hisoblanmaydi) va «Tug‘ilgan kuning bilan» deb kuyla. Eplasang, boshqa qo‘shiq kuylaydigan bir o‘yinchini tanla"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 188,
+      "original": "Telegram orqali kimlargadir eng yaxshi orgazmingni soxtalashtirib ovozli xabar yubor",
+      "propuesta": "Telegram orqali bir odamga eng zo‘r orgazmingga taqlid qilib ovozli xabar yubor"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 191,
+      "original": "---- ning ko‘ziga qarab navbat bilan eng zo‘r reggaetoncha gaplaringizni ayting. Birinchi kulgan yoki gap topolmagan yutqazadi",
+      "propuesta": "---- ning ko‘ziga qarab navbat bilan rep qo‘shiqlaridan eng zo‘r satrlarni ayting. Birinchi kulgan yoki gap topolmagan yutqazadi"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 201,
+      "original": "O‘ngingdagi o‘yinchi bilan seksual perreo raqsini tush",
+      "propuesta": "O‘ngingdagi o‘yinchiga ishqalanib, perreo raqsini tush"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 202,
+      "original": "Amalga oshishi mumkin bo‘lgan bitta tilak ayt. O‘yin tugaguncha qolganlar uni amalga oshirishga harakat qiladi",
+      "propuesta": "Amalga oshishi mumkin bo‘lgan bitta tilak ayt. O‘yin tugaguncha qolganlar uni amalga oshirishlari kerak"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 228,
+      "original": "TikTokka «Macarena» kuylayotgan videongni joyla. Keyingi raundgacha o‘chirma",
+      "propuesta": "Instagram Reels’ga «Macarena» kuylayotgan videongni joyla. Keyingi raundgacha o‘chirma"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 239,
+      "original": "Sendan eng uzoq o‘yinchining yonidagi bo‘sh stakanga buyum tushirish uchun 3 urinish bor",
+      "propuesta": "Sendan eng uzoqdagi o‘yinchi yonidagi bo‘sh stakanga buyumni otib tushirish uchun 3 ta imkoning bor"
     }
   ],
   "siguiente": [
     "ios",
     "retos",
-    180
+    240
   ]
 }
 <!-- AUDIT-END -->
