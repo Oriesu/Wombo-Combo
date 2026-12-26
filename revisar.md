@@ -356,7 +356,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          199
+          283
         ]
       ]
     }
@@ -9482,12 +9482,411 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 199,
       "original": "Funda wonke ama-message owatholayo ngezwi elikhulu imizuliswano emi-3 noma uphuze ama-sip ama-3",
       "propuesta": "Funda yonke imiyalezo oyitholayo ngezwi elikhulu imizuliswano emithathu noma uphuze kathathu"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 200,
+      "original": "Sukuma wenze njengo-Cupid udubula imicibisholo kubadlali ababili obakhethayo. Kufanele baqabule noma baphuze ama-sip ama-3",
+      "propuesta": "Sukuma wenze njengoCupid udubula imicibisholo kubadlali ababili obakhethayo. Kufanele baqabulane noma ngamunye wabo aphuze kathathu"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 201,
+      "original": "Fonela umuntu ongahleliwe ulingise umuntu omdala o-orgasm-a noma uphuze ama-sip ama-5",
+      "propuesta": "Fonela umuntu ongahleliwe ulingise umuntu omdala ofinyelela esiqongweni senjabulo yocansi noma uphuze kahlanu"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 202,
+      "original": "Fonela umuntu ose-call yakho yakamuva kakhulu noma uphuze ama-sip ama-3",
+      "propuesta": "Fonela umuntu ogcine ukukhuluma naye ocingweni noma uphuze kathathu"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 203,
+      "original": "Fonela umuntu ongazi uthi ngok serious, 'Simbulele. Senzenjani ngesidumbu?' noma uphuze ama-sip ama-3",
+      "propuesta": "Fonela umuntu ongazi usho ngobuso obuqotho, 'Simbulele. Senzenjani ngesidumbu?' noma uphuze kathathu"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 204,
+      "original": "Fonela ilungu lomndeni ulenze likholwe ukuthi ukhulelwe noma ukhulelise umuntu, noma uphuze ama-sip ama-5",
+      "propuesta": "Fonela ilungu lomndeni ulenze likholwe ukuthi ukhulelwe noma ukhulelise umuntu, noma uphuze izikhathi ezingu-5"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 205,
+      "original": "Fonela inombolo engahleliwe u-order-e i-pizza. Qhubeka uphikelele ngisho uma bekutshela ukuthi unenombolo engalungile",
+      "propuesta": "Fonela inombolo engahleliwe u-ode i-pizza. Qhubeka uphikelele ngisho uma bekutshela ukuthi unenombolo engalungile"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 206,
+      "original": "Fonela i-contact yokuqala egama layo liqala ngo-M, ngaphandle kukaMama, ucule 'Happy Birthday'. Uma ukwenza, khetha umdlali oyedwa aqede isiphuzo sakhe",
+      "propuesta": "Fonela umuntu wokuqala ohlwini lwakho lwasefonini ogama lakhe liqala ngo-M, ngaphandle kukaMama, ucule 'Happy Birthday'. Uma ukwenza, khetha umdlali oyedwa aqede isiphuzo sakhe"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 208,
+      "original": "Thumela umuntu i-voice message wenze sengathi une-orgasm yakho engcono kakhulu",
+      "propuesta": "Thumela umuntu umlayezo wezwi ku-WhatsApp wenze sengathi ufinyelela esiqongweni senjabulo yocansi esimnandi kunazo zonke"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 209,
+      "original": "Thumela ---- isithombe esine-spice nge-messaging app oyisebenzisa kakhulu",
+      "propuesta": "Thumela ---- isithombe esivusa inkanuko ku-WhatsApp"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 210,
+      "original": "Gcina amehlo akho evaliwe umzuliswano owodwa noma uphuze ama-sip ama-3",
+      "propuesta": "Gcina amehlo akho evaliwe umzuliswano owodwa noma uphuze izikhathi ezingu-3"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 211,
+      "original": "Faka i-ice cube ngaphakathi kwe-shirt yakho uyishiye kuze incibilike",
+      "propuesta": "Faka ucezu lweqhwa ngaphakathi kwesikibha sakho ulushiye luze luncibilike"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 212,
+      "original": "Lingisa lokhu ukuze abanye baqagele: ukuvuka une-erection",
+      "propuesta": "Lingisa lokhu ukuze abanye baqagele: ukuvuka ipipi liqhanyelwe"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 215,
+      "original": "Bheka ---- emehlweni nishintshane nisho ama-line enu amahle e-rapper. Owokuqala ukuhleka noma ukubambeka uyaphuza",
+      "propuesta": "Bheka ---- emehlweni nishintshane nisho imigqa yenu ehamba phambili yezingoma ze-rap. Owokuqala ukuhleka noma ukubambeka uyaphuza"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 217,
+      "original": "Luma izinqe zomuntu okuthanda kakhulu ngokubukeka noma uphuze ama-sip ama-3",
+      "propuesta": "Luma izinqe zomuntu omthola ekhanga kunabo bonke noma uphuze kathathu"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 220,
+      "original": "Ungathuki kuze kube yithuba lakho elilandelayo noma uphuze ama-sip ama-3",
+      "propuesta": "Ungathuki kuze kube yithuba lakho elilandelayo noma uphuze izikhathi ezingu-3"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 221,
+      "original": "Ungakhulumi umzuliswano owodwa noma uphuze ama-sip ama-3",
+      "propuesta": "Ungakhulumi umzuliswano owodwa noma uphuze izikhathi ezingu-3"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 222,
+      "original": "Ungacwayizi imizuzwana engu-30 noma uphuze ama-sip ama-2",
+      "propuesta": "Ungacwayizi imizuzwana engu-30 noma uphuze izikhathi ezingu-2"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 223,
+      "original": "Yenza sengathi une-allergy yotshwala nolimi lwakho luvuvukele. Dlala umzuliswano owodwa ulimi luphumele ngaphandle noma uphuze ama-sip ama-5",
+      "propuesta": "Yenza sengathi awuzwani notshwala futhi ulimi lwakho luvuvukele. Dlala umzuliswano owodwa ulimi luphumele ngaphandle noma uphuze kahlanu"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 226,
+      "original": "Hlala umile emizuliswaneni emi-3 elandelayo noma uphuze ama-sip ama-3",
+      "propuesta": "Hlala umile emizuliswaneni emi-3 elandelayo noma uphuze izikhathi ezingu-3"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 227,
+      "original": "Grind-a nomdlali ongakwesokudla noma uphuze ama-sip ama-3",
+      "propuesta": "Dansa nomdlali ongakwesokudla nithintane ngezinqe noma uphuze kathathu"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 229,
+      "original": "Cela ---- akushade ngendlela e-romantic kakhulu ongakwazi noma uphuze ama-sip ama-3",
+      "propuesta": "Cela ---- akushade ngendlela yothando kakhulu ongakwazi noma uphuze kathathu"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 230,
+      "original": "Khipha izinqe imizuzwana engu-30 ngesikhathi iqembu livota ukuthi unezinqe ezinhle yini. Uma cha, phuza ama-sip ama-2. Uma yebo, phuza ama-3",
+      "propuesta": "Khipha izinqe imizuzwana engu-30 ngesikhathi iqembu livota ukuthi unezinqe ezinhle yini. Uma cha, phuza kabili. Uma yebo, phuza kathathu"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 231,
+      "original": "Yehla ngezandla namadolo uphuze amanzi ezandleni zomunye umdlali noma uphuze ama-sip ama-5",
+      "propuesta": "Yehla ngezandla namadolo uphuze amanzi ezandleni zomunye umdlali noma uphuze izikhathi ezingu-5"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 232,
+      "original": "Yehla ngezandla namadolo ukhonkothe njenge-puppy",
+      "propuesta": "Yehla ngezandla namadolo ukhonkothe njengomdlwane"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 234,
+      "original": "Balance-a ingilazi ekhanda. Uma iwa ngaphambi kwemizuzwana eyi-8, phuza",
+      "propuesta": "Beka ingilazi ekhanda uyigcine ingawi. Uma iwa ngaphambi kwemizuzwana eyisishiyagalombili, phuza"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 235,
+      "original": "Faka isicathulo ekhanda umzuliswano owodwa. Uma siwa, phuza ama-sip ama-4",
+      "propuesta": "Faka isicathulo ekhanda umzuliswano owodwa. Uma siwa, phuza izikhathi ezingu-4"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 236,
+      "original": "Yenza isiphuzo njenge-bartender kumuntu onengilazi engenalutho kakhulu",
+      "propuesta": "Lungisela umuntu onengilazi enotshwala obuncane kunabo bonke isiphuzo njengoweta wasebha"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 237,
+      "original": "Post-a isithombe sokugcina ku-gallery yakho ezinkundleni zokuxhumana",
+      "propuesta": "Faka isithombe sokugcina ku-gallery yakho ku-Instagram"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 238,
+      "original": "Hlala nge-underwear yakho kuphela bese UYAGIJIMA! Noma uphuze ama-sip ama-3",
+      "propuesta": "Hlala ngezingubo zakho zangaphansi kuphela bese UYAGIJIMA! Noma uphuze kathathu"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 239,
+      "original": "Khumula into eyodwa egqokwe omunye umdlali ungasebenzisi izandla noma uphuze ama-sip ama-3",
+      "propuesta": "Khumula into eyodwa egqokwe omunye umdlali ungasebenzisi izandla noma uphuze izikhathi ezingu-3"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 240,
+      "original": "Khumula i-shirt yomunye umdlali noma uphuze ama-sip ama-3",
+      "propuesta": "Khumula isikibha somunye umdlali noma uphuze kathathu"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 241,
+      "original": "Khumula i-shirt yakho ithuba elilodwa noma uphuze ama-sip ama-3",
+      "propuesta": "Khumula isikibha sakho kuze kube yithuba lakho elilandelayo noma uphuze kathathu"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 242,
+      "original": "Khumula into eyodwa oyigqokile noma uphuze ama-sip ama-3",
+      "propuesta": "Khumula into eyodwa oyigqokile noma uphuze izikhathi ezingu-3"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 243,
+      "original": "Khumula into eyodwa oyigqokile ngendlela e-sexy noma uphuze ama-sip ama-3",
+      "propuesta": "Khumula ingubo eyodwa oyigqokile ngendlela ehehayo noma uphuze kathathu"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 244,
+      "original": "Vuma ukushaywa nge-slap eyodwa ngomunye umdlali noma uphuze ama-sip ama-3",
+      "propuesta": "Vuma ukushaywa ngempama eyodwa ngomunye umdlali noma uphuze kathathu"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 245,
+      "original": "Abanye abadlali bakunika ama-hit amancane angu-#### ngemuva kwekhanda. I-sip ngayinye oyiphuzayo icancel-a eyodwa",
+      "propuesta": "Abanye abadlali bakushaya kancane izikhathi ezingu-#### ngemuva kwekhanda. Njalo uma uphuza kanye, ukugwema ukushaywa okukodwa"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 250,
+      "original": "Sekela iqembu: yenzela abadlali abangakwesobunxele nangakwesokudla izinselelo zabo, noma uphuze ama-sip ama-4",
+      "propuesta": "Sekela iqembu: yenzela abadlali abangakwesobunxele nangakwesokudla izinselelo zabo, noma uphuze izikhathi ezingu-4"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 251,
+      "original": "Khetha i-story engahleliwe ezinkundleni zokuxhumana bese upost-a eyakho uyikopishe eduze ngangokunokwenzeka. Bazobona yini?",
+      "propuesta": "Khetha i-story engahleliwe ku-Instagram bese ufaka eyakho uyikopishe eduze ngangokunokwenzeka. Bazobona yini?"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 252,
+      "original": "Uma uvumela abanye abadlali bapost-e noma yisiphi isithombe abasifunayo ezinkundleni zakho zokuxhumana, nikeza ama-sip ayi-10. Uma cha, phuza ama-2",
+      "propuesta": "Uma uvumela abanye abadlali bafake noma yisiphi isithombe abasifunayo ezinkundleni zakho zokuxhumana, yabela abanye izikhathi eziyishumi zokuphuza. Uma cha, phuza kabili"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 253,
+      "original": "Uma kubanda, khumula into eyodwa. Uma kushisa, khumula ezimbili. Uma wenqaba, phuza ama-sip ama-3",
+      "propuesta": "Uma kubanda, khumula into eyodwa. Uma kushisa, khumula ezimbili. Uma wenqaba, phuza izikhathi ezingu-3"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 255,
+      "original": "Hlala emathangeni ka---- imizuliswano emi-2 noma uphuze ama-sip ama-4",
+      "propuesta": "Hlala emathangeni ka---- imizuliswano emi-2 noma uphuze izikhathi ezingu-4"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 258,
+      "original": "Post-a i-video emfushane yakho ucula i-'Macarena'. Yishiye kuze kube umzuliswano olandelayo",
+      "propuesta": "Faka ividiyo yakho ku-TikTok ucula i-'Macarena'. Yishiye kuze kube umzuliswano olandelayo"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 260,
+      "original": "Bamba izinto ezingu-#### wonke lo mzuliswano ungawisi neyodwa noma uphuze ama-sip ama-3",
+      "propuesta": "Bamba izinto ezingu-#### wonke lo mzuliswano ungawisi neyodwa noma uphuze izikhathi ezingu-3"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 261,
+      "original": "Hlebela izinsuku zesonto endlebeni yomdlali ongakwesobunxele ngezwi elise-sexy noma uphuze ama-sip ama-3",
+      "propuesta": "Hlebela izinsuku zesonto endlebeni yomdlali ongakwesobunxele ngezwi elihehayo noma uphuze kathathu"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 262,
+      "original": "Hlebela izinyanga zonyaka endlebeni yomdlali ongakwesokudla ngezwi elise-sexy noma uphuze ama-sip ama-3",
+      "propuesta": "Hlebela izinyanga zonyaka endlebeni yomdlali ongakwesokudla ngezwi elihehayo noma uphuze kathathu"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 265,
+      "original": "Vala amehlo ukhombe wonke umdlali ngokuthinta ubuso bakhe. Phuza ngokuqagela ngakunye okungalungile",
+      "propuesta": "Vala amehlo uqagele ukuthi ungubani umdlali ngamunye ngokuthinta ubuso bakhe. Phuza ngokuqagela ngakunye okungalungile"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 266,
+      "original": "Hum-a noma iyiphi ingoma usebenzisa umsindo othi 'ka' kuphela kumdlali ongakwesokudla. Uma eyayiqagela, nikeza ama-sip ama-3. Uma engayiqageli, ziphuzele wena",
+      "propuesta": "Huma noma iyiphi ingoma usebenzisa umsindo othi 'ka' kuphela kumdlali ongakwesokudla. Uma eyiqagela, yabela abanye izikhathi ezintathu zokuphuza. Uma engayiqageli, phuza kathathu wena"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 269,
+      "original": "Unama-try ama-3 okuphonsa into engilazini yomdlali okude kakhulu nawe noma uphuze ama-sip ama-3",
+      "propuesta": "Unamathuba amathathu okuphonsa into engilazini yomdlali okude kakhulu nawe noma uphuze kathathu"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 270,
+      "original": "Unomzuliswano owodwa wokuthatha izithombe zomunye umdlali engaboni. Uma uphumelela, yena uphuza ama-sip ama-2. Uma ekubona, uwaphuza wena",
+      "propuesta": "Unomzuliswano owodwa wokuthatha izithombe zomunye umdlali engaboni. Uma uphumelela, yena uphuza kabili. Uma ekubona, wena uphuza kabili"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 271,
+      "original": "Phonsa uhlamvu lwemali. Uma ku-heads, qabula umdlali oqondene nawe noma uphuze ama-sip ama-3",
+      "propuesta": "Phonsa uhlamvu lwemali. Uma ku-heads, qabula umdlali oqondene nawe noma uphuze kathathu"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 272,
+      "original": "Wela phansi wenze njengenhlanzi ephume emanzini ngesikhathi umemeza 'MAGIKAAAARP!' noma uphuze ama-sip ama-3",
+      "propuesta": "Wela phansi wenze njengenhlanzi ephume emanzini ngesikhathi umemeza 'MAGIKAAAARP!' noma uphuze izikhathi ezingu-3"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 273,
+      "original": "Bhodla kakhulu noma uphuze ama-sip ama-2",
+      "propuesta": "Bhodla kakhulu noma uphuze izikhathi ezingu-2"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 274,
+      "original": "Thinta izinqe zabo bonke abantu eqenjini noma uphuze ama-sip ama-3",
+      "propuesta": "Thinta izinqe zabo bonke abantu eqenjini noma uphuze izikhathi ezingu-3"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 275,
+      "original": "Thatha i-sip, uyigcine emlonyeni bese ucula ingoma. Uma kungekho oyayaziyo, yikhafulele ibuye engilazini yakho. Mhlawumbe next time",
+      "propuesta": "Phuza kanye, ugcine isiphuzo emlonyeni bese ucula ingoma. Uma kungekho oyayaziyo, sikhafulele engilazini yakho usigcinele isikhathi esizayo"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 277,
+      "original": "Wena no---- yenzani i-fashion show. Owenza kabi kakhulu wenza inselelo ekhethwa yiqembu",
+      "propuesta": "Wena no---- yenzani umbukiso wemfashini. Owenza kabi kakhulu wenza inselelo ekhethwa yiqembu"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 280,
+      "original": "Iya e-toilet, thatha isithombe esivusa inkanuko usithumele ku----",
+      "propuesta": "Iya endlini yangasese, thatha isithombe esivusa inkanuko usithumele ku----"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 282,
+      "original": "Chitha imizuzu emi-5 uwedwa nomuntu okhethwa yiqembu noma uphuze ama-sip ama-3",
+      "propuesta": "Chitha imizuzu emi-5 uwedwa nomuntu okhethwa yiqembu noma uphuze izikhathi ezingu-3"
     }
   ],
   "siguiente": [
     "non_ios",
-    "retos",
-    200
+    "equipos",
+    0
   ]
 }
 <!-- AUDIT-END -->
