@@ -308,7 +308,14 @@ No quedan dudas específicas documentadas que requieran una entrada independient
         ]
       ]
     },
-    "non_ios": {}
+    "non_ios": {
+      "rules": [
+        [
+          0,
+          32
+        ]
+      ]
+    }
   },
   "cambios": [
     {
@@ -8024,11 +8031,67 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 299,
       "original": "ìkòkò kékeré",
       "propuesta": "milkshake"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "rules",
+      "indice": 1,
+      "original": "Láti báyìí lọ, ìwọ ni alátage ẹgbẹ́. Ṣe ojú ìfẹ́ sí ẹnikẹ́ni tí o bá fẹ́, ẹni náà sì gbọ́dọ̀ dá ọ lóhùn pẹ̀lú ọ̀rọ̀ ìfẹ́. Tó bá kọ̀, kó mu ìmú kékeré kan",
+      "propuesta": "Ìwọ ni alátage ẹgbẹ́ báyìí. Ṣe ìfọ́jú kan sí olùṣeré kan nígbà tí o bá fẹ́, ẹni náà sì gbọ́dọ̀ yìn ọ́. Bí kò bá ṣe bẹ́ẹ̀, kó mu ìmú kékeré kan"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "rules",
+      "indice": 8,
+      "original": "Àwọn olùṣeré yòókù máa wọ ọ́ ní aṣọ ẹlẹ́yà bí wọ́n ṣe lè ṣe tó. Dúró bẹ́ẹ̀ títí eré yóò fi parí",
+      "propuesta": "Àwọn olùṣeré yòókù wọ ọ́ ní aṣọ tó máa yọ ọ́ lẹ́nu bí wọ́n ṣe lè ṣe tó. Dúró bẹ́ẹ̀ títí eré yóò fi parí"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "rules",
+      "indice": 14,
+      "original": "Kígbe àsìkò lẹ́ẹ̀kan ní gbogbo ìṣẹ́jú mẹ́ta títí ẹgbẹ́ yóò fi gbàgbé pé o yẹ kí o ṣe bẹ́ẹ̀ tàbí títí eré yóò fi parí. Mu ìmú kékeré kan ní gbogbo ìgbà tí o bá gbàgbé",
+      "propuesta": "Kígbe aago mélòó ni ní gbogbo ìṣẹ́jú mẹ́ta títí ẹgbẹ́ yóò fi gbàgbé pé o yẹ kí o ṣe bẹ́ẹ̀ tàbí títí eré yóò fi parí. Mu ìmú kékeré kan ní gbogbo ìgbà tí o bá gbàgbé"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "rules",
+      "indice": 15,
+      "original": "Wọ́n ti dá owó ìtanràn tuntun sílẹ̀: olùṣeré kọ̀ọ̀kan yọ aṣọ kan, kí ó sì má wọ̀ ọ́ mọ́ títí eré yóò fi parí",
+      "propuesta": "Ọ́fíìsì owó orí béèrè owó àfikún: olùṣeré kọ̀ọ̀kan yọ aṣọ kan, kí ó sì má wọ̀ ọ́ mọ́ títí eré yóò fi parí"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "rules",
+      "indice": 24,
+      "original": "Tí Mary-Juana (ewé ìgbo) bá wà ní ayẹyẹ lálẹ́ yìí, fún ìyípo méjì gbogbo mímu yóò di fífá. Tí kò bá sí, tàbí ẹni kan kò bá máa fa a, mímu rẹ̀ kan máa di ìlọ́po méjì ☺️",
+      "propuesta": "Tí igbo bá wà ní ayẹyẹ lálẹ́ yìí, fún ìyípo méjì gbogbo mímu yóò di fífá. Tí kò bá sí, tàbí olùṣeré kan kò bá máa fa a, ìlọ́po méjì ni yóò mu ☺️"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "rules",
+      "indice": 25,
+      "original": "Tí o bá bí ní oṣù tó ní nọ́mbà pípín méjì, o kò gbọdọ̀ lo ọwọ́ kan títí eré yóò fi parí. Bí bẹ́ẹ̀ kọ́, o kò gbọdọ̀ lo ọwọ́ méjèèjì",
+      "propuesta": "Tí a bá bí ọ ní oṣù tí nọ́mbà rẹ̀ pín sí méjì, o kò gbọdọ̀ lo apá kan títí eré yóò fi parí. Bí bẹ́ẹ̀ kọ́, o kò gbọdọ̀ lo apá méjèèjì"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "rules",
+      "indice": 31,
+      "original": "Ìwọ àti olùṣeré tó dojú kọ ọ́ gbọ́dọ̀ ṣe ìpèníjà ara yín",
+      "propuesta": "Ìwọ àti olùṣeré tó dojú kọ ọ́ gbọ́dọ̀ ṣe ìpèníjà tiyín méjèèjì"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "rules",
+      "indice": 32,
+      "original": "Lẹ́ẹ̀mejì nínú eré, o lè jẹ́ kí olùṣeré míì ṣe ìpèníjà kan dípò rẹ. Lẹ́ẹ̀kan nínú eré, o gbọ́dọ̀ ṣe ìpèníjà kan dípò olùṣeré míì. Bí eré bá parí tí o kò sì ṣe bẹ́ẹ̀, wọ́n lè gbẹ̀san lára rẹ",
+      "propuesta": "Lẹ́ẹ̀mejì nínú eré, o lè jẹ́ kí olùṣeré míì ṣe ìpèníjà rẹ dípò rẹ. Lẹ́ẹ̀kan nínú eré, o gbọ́dọ̀ ṣe ìpèníjà olùṣeré míì dípò rẹ̀. Bí eré bá parí tí o kò bá tíì ṣe ìpèníjà olùṣeré míì náà, àwọn olùṣeré yòókù lè gbẹ̀san lára rẹ."
     }
   ],
   "siguiente": [
     "non_ios",
-    "rules",
+    "frikiQuestions",
     0
   ]
 }
