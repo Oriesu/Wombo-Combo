@@ -302,7 +302,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          399
+          599
         ]
       ]
     },
@@ -1771,12 +1771,201 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 389,
       "original": "我從來沒有燒過東西並試圖讓別人相信它是「烤的」。",
       "propuesta": "我從來沒有把東西烤焦了，還硬說只是「烤得比較焦香」。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "yoNuncaFrases",
+      "indice": 406,
+      "original": "我從來沒有因爲別人“放錯了”洗碗機，又全部重新擺一遍。",
+      "propuesta": "我從來沒有因為別人把碗盤放進洗碗機的方式「不對」，就全部重新擺過。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "yoNuncaFrases",
+      "indice": 413,
+      "original": "我從來沒有轉賬前反覆覈對收款人名字，怕一不小心把錢轉給陌生人。",
+      "propuesta": "我從來沒有因為怕把錢轉給陌生人，手機轉帳前反覆核對三次收款人名字。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "yoNuncaFrases",
+      "indice": 416,
+      "original": "我從來沒有偷過價值超過1500元的東西",
+      "propuesta": "我從來沒有偷過價值超過1,170元的東西"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "yoNuncaFrases",
+      "indice": 435,
+      "original": "我從來沒有當過班代表",
+      "propuesta": "我從來沒有當過班長"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "yoNuncaFrases",
+      "indice": 440,
+      "original": "我從來沒有被公共場所趕出去",
+      "propuesta": "我從來沒有被某個營業場所趕出去"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "yoNuncaFrases",
+      "indice": 449,
+      "original": "我從來沒有嗑高了回家被父母抓到",
+      "propuesta": "我從來沒有抽大麻抽嗨了回家被抓到"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "yoNuncaFrases",
+      "indice": 451,
+      "original": "我從來沒有做愛被岳父母或公婆抓到",
+      "propuesta": "我從來沒有做愛時被另一半的爸媽撞見"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "yoNuncaFrases",
+      "indice": 460,
+      "original": "我從來沒有把自己的酒拍照發上社群平台",
+      "propuesta": "我從來沒有把正在喝的酒拍照發到 IG"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "yoNuncaFrases",
+      "indice": 462,
+      "original": "我從來沒有發完動態後反覆查看到底是誰看了。",
+      "propuesta": "我從來沒有發完限時動態後反覆查看到底是誰看了。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "yoNuncaFrases",
+      "indice": 463,
+      "original": "我從來沒有酒精中毒",
+      "propuesta": "我從來沒有因為酒精中毒而昏迷過"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "yoNuncaFrases",
+      "indice": 468,
+      "original": "我從來沒有幻想過這部手機的主人",
+      "propuesta": "我從來沒有對這部手機的主人有過性幻想"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "yoNuncaFrases",
+      "indice": 469,
+      "original": "我從來沒有對群裡某個人有過性幻想",
+      "propuesta": "我從來沒有對在場某個人有過性幻想"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "yoNuncaFrases",
+      "indice": 490,
+      "original": "我從來沒有嗑高了做愛",
+      "propuesta": "我從來沒有抽大麻抽嗨了之後做愛"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "yoNuncaFrases",
+      "indice": 495,
+      "original": "我從來沒有嗑到身體非常不舒服",
+      "propuesta": "我從來沒有抽大麻抽到臉色發白、全身不舒服"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "yoNuncaFrases",
+      "indice": 505,
+      "original": "我從來沒有隻憑聲音就把鄰居的生活了解得一清二楚，卻連對方名字都不知道。",
+      "propuesta": "我從來沒有只憑聲音就把鄰居的生活了解得一清二楚，卻連對方名字都不知道。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "yoNuncaFrases",
+      "indice": 521,
+      "original": "我從來沒有吃過 威而鋼",
+      "propuesta": "我從來沒有吃過威而鋼"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "yoNuncaFrases",
+      "indice": 547,
+      "original": "我從來沒有使用過一個含義不完全清楚的詞來試圖顯得更聰明。",
+      "propuesta": "我從來沒有為了顯得聰明，故意用自己都沒完全弄懂意思的詞。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "yoNuncaFrases",
+      "indice": 551,
+      "original": "我從來沒有看過群裡任何一個人全裸",
+      "propuesta": "我從來沒有看過在場任何一個人全裸"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "yoNuncaFrases",
+      "indice": 554,
+      "original": "我從來沒有看到一道被叫作某種傳統菜的東西，覺得它根本配不上這個名字。",
+      "propuesta": "我從來沒有看過一道菜被叫作「滷肉飯」，心想這簡直是犯罪。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "yoNuncaFrases",
+      "indice": 556,
+      "original": "我從來沒有看過《Titanic》",
+      "propuesta": "我從來沒有看過《鐵達尼號》"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "yoNuncaFrases",
+      "indice": 562,
+      "original": "我從來沒有吐在朋友身上或尿在朋友身上",
+      "propuesta": "我從來沒有吐在別人身上或尿在別人身上"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "yoNuncaFrases",
+      "indice": 567,
+      "original": "我從來沒有幫朋友追到或搞上某個人",
+      "propuesta": "我從來沒有幫朋友找到可以熱吻的對象"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "yoNuncaFrases",
+      "indice": 569,
+      "original": "我從來沒有告訴過小孩，他最喜歡的童年角色其實不存在",
+      "propuesta": "我從來沒有告訴過小朋友聖誕老人、牙仙子之類的角色其實不存在"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "yoNuncaFrases",
+      "indice": 582,
+      "original": "我從來沒有附近還有其他人時做愛",
+      "propuesta": "我從來沒有在附近還有其他人時做愛（貓也算）"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "yoNuncaFrases",
+      "indice": 586,
+      "original": "我從來沒有明明真的不想做卻還是做了愛",
+      "propuesta": "我從來沒有在自己沒有同意的情況下發生過性關係"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "yoNuncaFrases",
+      "indice": 588,
+      "original": "我從來沒有跟在交友 App認識的人上床",
+      "propuesta": "我從來沒有跟在 Tinder 認識的人上床"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "yoNuncaFrases",
+      "indice": 594,
+      "original": "我從來沒有為了泡人而加入健身房",
+      "propuesta": "我從來沒有為了撩人才辦健身房會員"
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    400
+    600
   ]
 }
 <!-- AUDIT-END -->
