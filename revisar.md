@@ -254,7 +254,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          119
+          179
         ]
       ]
     },
@@ -372,12 +372,68 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 109,
       "original": "O‘qituvchilarning 3 ta g‘alati odatini ayt",
       "propuesta": "O‘qituvchilarning 3 ta asabga tegadigan odatini ayt"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 121,
+      "original": "Ko‘chada «ovga chiqish»ning 3 ta sababini ayt",
+      "propuesta": "Tungi klubda tanishadigan odam qidirib aylanib chiqishning 3 ta sababini ayt"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 124,
+      "original": "Buvang bilan orgiya qilishga 3 ta sabab ayt",
+      "propuesta": "Buving bilan orgiya qilishga 3 ta sabab ayt"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 125,
+      "original": "Televizion tanlovga qatnashish uchun 3 ta sabab ayt",
+      "propuesta": "Televizion tanlovda qatnashish uchun 3 ta sabab ayt"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 130,
+      "original": "Azada ereksiya bo‘lib qolishiga 3 ta sabab ayt",
+      "propuesta": "Azada ereksiya paydo bo‘lishiga 3 ta sabab ayt"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 146,
+      "original": "Ex’ing bilan suratlarni o‘chirishga 3 ta sabab ayt",
+      "propuesta": "Sobiq sevgiling bilan tushgan suratlarni o‘chirmaslikka 3 ta sabab ayt"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 149,
+      "original": "Dumbingni qashlagandan keyin qo‘lingni hidlashga 3 ta sabab ayt",
+      "propuesta": "Dumbangni qashlagandan keyin qo‘lingni hidlashga 3 ta sabab ayt"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "Jinsiy orientatsiyangni o‘zgartirishga 3 ta sabab ayt",
+      "propuesta": "O‘z jinsingdagi odam bilan uchrashishga 3 ta sabab ayt"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 159,
+      "original": "Doimiy seks-sherik bilan munosabat yurishi uchun 3 ta asosiy qoida ayt",
+      "propuesta": "Seks qilib turadigan do‘st bilan munosabat yurishi uchun 3 ta asosiy qoida ayt"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    120
+    180
   ]
 }
 <!-- AUDIT-END -->
