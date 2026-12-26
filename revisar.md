@@ -282,7 +282,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "verdades": [
         [
           0,
-          99
+          177
         ]
       ]
     },
@@ -2451,12 +2451,271 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 96,
       "original": "Yisiphi isidlaliso ongathanda ukuba naso uma ubuyi-porn star?",
       "propuesta": "Yisiphi isidlaliso ongathanda ukuba naso uma ubuyisihlabani samafilimu ocansi?"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "verdades",
+      "indice": 104,
+      "original": "Iyiphi into ehlazisa kakhulu esingayithola kwi-search history yakho?",
+      "propuesta": "Iyiphi into ehlazisa kakhulu esingayithola emlandweni wokuphequlula kwakho i-inthanethi?"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "verdades",
+      "indice": 107,
+      "original": "Yini eku-turn on-a kakhulu?",
+      "propuesta": "Yini ekuvusa inkanuko kakhulu?"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "verdades",
+      "indice": 111,
+      "original": "Ungenzani uma uthola ukuthi i-boss yakho iyaku-attract-a?",
+      "propuesta": "Ungenzani uma uthola ukuthi umphathi wakho ukhangwa nguwe?"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "verdades",
+      "indice": 114,
+      "original": "Ungenzani uma uthola umama wakho e-nightclub?",
+      "propuesta": "Ungenzani uma uthola umama wakho ekilabhini yasebusuku?"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "verdades",
+      "indice": 115,
+      "original": "Ungenzani uma uthumele ngephutha i-nude kwi-class noma work group futhi ungakwazi ukuyidelete-a?",
+      "propuesta": "Ungenzani uma uthumele ngephutha isithombe sakho unqunu eqenjini lesikole noma lasemsebenzini futhi ungakwazi ukusisusa?"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "verdades",
+      "indice": 118,
+      "original": "Ungenzani uma umuntu wesibling sakho ezama uku-flirt-a nawe?",
+      "propuesta": "Ungenzani uma isithandwa somfowenu noma udadewenu sizama ukukushela?"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "verdades",
+      "indice": 119,
+      "original": "Ungenzani uma ubamba omunye wabazali bakho e-cheat-a komunye?",
+      "propuesta": "Ungenzani uma ubamba omunye wabazali bakho ekopela omunye?"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "verdades",
+      "indice": 120,
+      "original": "Ungenzani uma umuntu esabisa ngokudalula imfihlo yakho enkulu ngaphandle kokuthi umkhokhele imali eshintsha impilo?",
+      "propuesta": "Ungenzani uma umuntu esabisa ngokudalula imfihlo yakho enkulu ngaphandle kokuthi umkhokhele u-R130 000?"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "verdades",
+      "indice": 121,
+      "original": "Ungenzani uma umuntu ekutshela ukuthi ukhulelwe ama-triplet?",
+      "propuesta": "Ungenzani uma utshelwa ukuthi uzoba nezingane ezintathu ezizalwa kanye?"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "verdades",
+      "indice": 124,
+      "original": "Ungenzani uma umuntu ekunika iholo lenyanga ukuze wenze i-striptease phambi kwabantu abayi-100?",
+      "propuesta": "Ungenzani uma umuntu ekunika u-R65 000 ukuze wenze i-striptease phambi kwabantu abayikhulu?"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "verdades",
+      "indice": 126,
+      "original": "Ungenzani uma umuntu wakho ekucela u-tattoo-e igama lakhe?",
+      "propuesta": "Ungenzani uma isithandwa sakho sikucela ukuthi uzidwebe igama laso esikhumbeni?"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "verdades",
+      "indice": 127,
+      "original": "Ungenzani uma uvakashela abakhwe bakho okokuqala bese u-block-a i-toilet yabo?",
+      "propuesta": "Ungenzani uma uvakashela abakhwe bakho okokuqala bese uvala indlu yabo yangasese?"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "verdades",
+      "indice": 129,
+      "original": "Imuphi umdlali okufanele avalelwe e-zoo?",
+      "propuesta": "Imuphi umdlali okufanele avalelwe endaweni yokugcinwa kwezilwane?"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "verdades",
+      "indice": 130,
+      "original": "Iyiphi ingxenye yomzimba eku-turn on-a kakhulu?",
+      "propuesta": "Iyiphi ingxenye yomzimba ekuvusa inkanuko kakhulu?"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "verdades",
+      "indice": 131,
+      "original": "Imuphi umuntu olapha ongamsacrifice-a ukuze usindise wonke umuntu?",
+      "propuesta": "Imuphi umuntu olapha ongazimisela ukumnikela ukuze usindise bonke abanye?"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "verdades",
+      "indice": 132,
+      "original": "Ucabangani ngama-threesome?",
+      "propuesta": "Ucabangani ngocansi lwabantu abathathu?"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "verdades",
+      "indice": 136,
+      "original": "Imaphi amandla e-superpower ongawakhetha?",
+      "propuesta": "Yimaphi amandla angaphezu kwawomuntu ongawakhetha?"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "verdades",
+      "indice": 138,
+      "original": "Uthanda luphi uhlobo lwe-porn?",
+      "propuesta": "Uthanda luphi uhlobo lwezithombe zocansi?"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "verdades",
+      "indice": 139,
+      "original": "Phakathi kwabadlali, ubani ocabanga ukuthi unenkulu kakhulu, encane kakhulu futhi embi kakhulu?",
+      "propuesta": "Phakathi kwabadlali, ubani ocabanga ukuthi unepipi elikhulu kakhulu, elincane kakhulu nelibi kakhulu?"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "verdades",
+      "indice": 140,
+      "original": "Ubani o-smart, o-hot futhi ohlekisayo eqenjini?",
+      "propuesta": "Ubani ohlakaniphile, okhangayo nohlekisayo eqenjini?"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "verdades",
+      "indice": 142,
+      "original": "Ungahlukana nomuntu wakho ngenxa yemali eshintsha impilo?",
+      "propuesta": "Ungahlukana nesithandwa sakho ngenxa ka-R13 000 000?"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "verdades",
+      "indice": 145,
+      "original": "Uma ubungasho noma yini kwi-boss yakho kungabi nemiphumela, ubungathini?",
+      "propuesta": "Uma ubungasho noma yini kumphathi wakho kungabi nemiphumela, ubungathini?"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "verdades",
+      "indice": 147,
+      "original": "Uma ubungagcina noma yisiphi isilwane sangempela njenge-pet, ubungakhetha siphi futhi kungani?",
+      "propuesta": "Uma ubungagcina noma yisiphi isilwane sangempela ekhaya, ubungakhetha siphi futhi kungani?"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "verdades",
+      "indice": 151,
+      "original": "Uma u-ex wakho enza i-porn, ubungayibuka?",
+      "propuesta": "Uma u-ex wakho enza amafilimu ocansi, ubungawabuka?"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "verdades",
+      "indice": 152,
+      "original": "Uma ubunethuba lokudating-a umdlali oyedwa, ubungakhetha ubani?",
+      "propuesta": "Uma ubunethuba lokuthandana nomdlali oyedwa, ubungakhetha ubani?"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "verdades",
+      "indice": 157,
+      "original": "Uma bekufanele unike ingane yakho noma yiliphi igama emhlabeni, ubungakhetha liphi?",
+      "propuesta": "Uma bekufanele uqambe ingane yakho ngegama lendawo ethile emhlabeni, ubungakhetha liphi?"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "verdades",
+      "indice": 159,
+      "original": "Uma ubuthola intengo yesiphuzo esisodwa ngomuntu ngamunye oseke wa-hookup-a naye, yini obungayithenga manje?",
+      "propuesta": "Uma ubuthola u-R13 ngomuntu ngamunye oseke waqabulana naye ngokushisayo, yini obungayithenga manje?"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "verdades",
+      "indice": 161,
+      "original": "Ungadla i-cockroach ngeholo lesonto? Yimalini encane kakhulu ongayamukela?",
+      "propuesta": "Ungadla iphela ngo-R3 900? Yimalini encane kakhulu ongayamukela?"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "verdades",
+      "indice": 165,
+      "original": "Wake wabanjwa ubuka i-porn?",
+      "propuesta": "Wake wabanjwa ubuka izithombe zocansi?"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "verdades",
+      "indice": 167,
+      "original": "Wake wa-masturbate-a usebenzisa isithombe sika-ex wakho?",
+      "propuesta": "Wake wazishaya indlwabu usebenzisa isithombe sika-ex wakho?"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "verdades",
+      "indice": 168,
+      "original": "Kungakukhathaza uma umuntu wakho eyi-porn actor?",
+      "propuesta": "Kungakukhathaza uma isithandwa sakho singumlingisi wamafilimu ocansi?"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "verdades",
+      "indice": 169,
+      "original": "Uhlala ugeza izandla ngaphambi kokuphuma e-toilet?",
+      "propuesta": "Uhlala ugeza izandla ngaphambi kokuphuma endlini yangasese?"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "verdades",
+      "indice": 170,
+      "original": "Uyachama e-shower?",
+      "propuesta": "Uyachama eshaweni?"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "verdades",
+      "indice": 171,
+      "original": "Ukwenza ucansi emphakathini kuyaku-turn on-a?",
+      "propuesta": "Ukwenza ucansi emphakathini kukuvusa inkanuko?"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "verdades",
+      "indice": 172,
+      "original": "Ungenza i-tattoo yobuso buka---- emzimbeni wakho ngeholo lonyaka?",
+      "propuesta": "Ungenza i-tattoo yobuso buka---- emzimbeni wakho ngo-R650 000?"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "verdades",
+      "indice": 176,
+      "original": "Nonke niya ephathini: ubani olala kuqala, ubani othola i-alcohol poisoning, futhi ubani olala nomnikazi wephathi?",
+      "propuesta": "Nonke niya ephathini: ubani olala kuqala, ubani oquleka ngenxa yotshwala, futhi ubani olala nomnikazi wephathi?"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "verdades",
+      "indice": 177,
+      "original": "Uyabuka i-porn?",
+      "propuesta": "Uyabuka izithombe zocansi?"
     }
   ],
   "siguiente": [
     "ios",
-    "verdades",
-    100
+    "retos",
+    0
   ]
 }
 <!-- AUDIT-END -->
