@@ -280,7 +280,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "verdades": [
         [
           0,
-          59
+          119
         ]
       ]
     },
@@ -4717,12 +4717,418 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 59,
       "original": "ⵉⵏⵉ ⵎⴰⵏ ⴰⵎⵓⵔⴰⵔ ⴷⵉⴷ ⵔⴰⴷ ⵜⵇⵇⵓⴷ, ⵎⴰⵏ ⵡⴰ ⵔⴰⴷ ⵜⵎⴰⵖⵔⴷ, ⵎⴰⵏ ⵡⴰ ⵔⴰⴷ ⵜⵏⵖⴷ",
       "propuesta": "ⵉⵏⵉ ⵎⴰⵏ ⴰⵎⵓⵔⴰⵔ ⴷⵉⴷ ⵔⴰⴷ ⵜⵙⴽⵔⴷ ⵍⵄⴰⵍⴰⵇⴰ ⵏ ⵍⵊⵉⵏⵙ, ⵎⴰⵏ ⵡⴰ ⵔⴰⴷ ⵜⵎⴰⵖⵔⴷ, ⵎⴰⵏ ⵡⴰ ⵔⴰⴷ ⵜⵏⵖⴷ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "verdades",
+      "indice": 60,
+      "original": "ⵎⴰⵏⵉ ⵜⵙⴽⵔⴷ first sex?",
+      "propuesta": "ⵎⴰⵏⵉ ⵜⵙⴽⵔⴷ ⵍⵄⴰⵍⴰⵇⴰ ⵏ ⵍⵊⵉⵏⵙ ⵜⵉⴽⴽⵍⵜ ⵜⴰⵎⵣⵡⴰⵔⵓⵜ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "verdades",
+      "indice": 61,
+      "original": "ⵓⴳⵔⴰⵡ ⴰⴷ ⴽ ⵉⵙⵇⵙⴰ; ⵔⴰⵔ ⵙ truth",
+      "propuesta": "ⵓⴳⵔⴰⵡ ⴰⴷ ⴽ ⵉⵙⵇⵙⴰ; ⵔⴰⵔ ⵙ ⵜⵉⴷⵜ ⴽⴰⵎⵍ."
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "verdades",
+      "indice": 62,
+      "original": "ⵉⵙ size ⵉⵜⵜⵃⵙⴰⴱ ⵙ ⵜⵉⴷⵜ? ⵎⴰⵅ?",
+      "propuesta": "ⵉⵙ ⵍⵇⴻⴷⴷ ⵉⵜⵜⵃⵙⴰⴱ ⵙ ⵜⵉⴷⵜ? ⵎⴰⵅ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "verdades",
+      "indice": 63,
+      "original": "ⴱⴷⵔ ⴽⵓ drugs ⵏⵏⴰ ⵜⵙⵙⵉⵔⵎⴷ.",
+      "propuesta": "ⴱⴷⵔ ⴽⵓ drogue ⵏⵏⴰ ⵜⵙⵙⵉⵔⵎⴷ."
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "verdades",
+      "indice": 64,
+      "original": "2040: ⵎⴰⵏ ⵡⴰ rich, ⵎⴰⵏ ⵡⴰ ⵉⵜⵜⵙⵙⵉⵔⵉⵏ flying car, ⵎⴰⵏ ⵡⴰ ⵉⵣⴷⵖⵏ ⴷⴷⴰⵡ bridge?",
+      "propuesta": "2040: ⵎⴰⵏ ⵡⴰ ⵉⴳⴰⵏ ⴰⵖⵏⵉ, ⵎⴰⵏ ⵡⴰ ⵉⵙⵙⵉⵔⵉⵏ ⵜⴰⵎⵓⴱⵉⵍ ⵉⵜⵜⴰⴼⴳ, ⵎⴰⵏ ⵡⴰ ⵉⵣⴷⵖⵏ ⴷⴷⴰⵡ ⵍⵇⵏⵟⵔⵜ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "verdades",
+      "indice": 65,
+      "original": "ⵜⵍⵍⵉⴷ ⴳ danger ⵓ ⵜⵙⴰⵡⴰⵍⴷ ⵉ 2 players: ⵎⴰⵏ ⵡⴰ ⵉⵔⴰⵔⴰⵏ ⴷⵖⵉ, ⵎⴰⵏ ⵡⴰ ⵉⵔⴰⵔⴰⵏ ⴹⴰⵕⵜ ⵢⴰⵏ week?",
+      "propuesta": "ⵜⵍⵍⵉⴷ ⴳ ⵍⵅⴻⵜⴻⵔ ⵓ ⵜⵙⴰⵡⴰⵍⴷ ⵉ ⵙⵉⵏ ⵉⵎⵓⵔⴰⵔⵏ: ⵎⴰⵏ ⵡⴰ ⵉⵔⴰⵔⵏ ⴷⵖⵉ, ⵎⴰⵏ ⵡⴰ ⵉⵔⴰⵔⵏ ⴹⴰⵕⵜ ⵢⴰⵜ ⵙⵉⵎⴰⵏⴰ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "verdades",
+      "indice": 66,
+      "original": "ⵉⵙ ⵜⵎⵎⵔⴷ ⴷ ⵢⴰⵏ? ⵎⴰⵏ ⵡⴰ?",
+      "propuesta": "ⵉⵙ ⵜⵃⵎⵍⴷ ⵢⴰⵏ ⵙ ⵜⴰⵢⵔⵉ? ⵎⴰⵏ ⵡⴰ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "verdades",
+      "indice": 67,
+      "original": "ⵉⵙ ⵜⵙⴽⵔⴷ threesome ⴷ ⵙⵉⵏ ⵙⴳ ⵡⵉⴷ ⵉⵍⵍⴰⵏ ⴷⴰ?",
+      "propuesta": "ⵉⵙ ⵜⵙⴽⵔⴷ ⵍⵄⴰⵍⴰⵇⴰ ⵏ ⵍⵊⵉⵏⵙ ⵏ ⴽⵔⴰⴹ ⴷ ⵙⵉⵏ ⵙⴳ ⵡⵉⴷ ⵉⵍⵍⴰⵏ ⴷⴰ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "verdades",
+      "indice": 68,
+      "original": "ⵉⵙ ⵜⵙⵙⵓⴷ ⵢⴰⵏ ⵏ same gender?",
+      "propuesta": "ⵉⵙ ⵊⵊⵓ ⵜⵙⵙⵓⴷⵎⴷ ⵢⴰⵏ ⵏ ⵏⴰⴼⵙ ⵍⵊⵉⵏⵙ ⵏⵏⴽ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "verdades",
+      "indice": 69,
+      "original": "ⵉⵙ ⵊⵊⵓ ⵜⵙⵙⵓⴼⵖⴷ poop ⴳ ⵢⴰⵏ ⵓⵎⵎⴰⵙ ⵓⵔ ⵉⴳⵉⵏ toilet? ⵎⴰⵏⵉ?",
+      "propuesta": "ⵉⵙ ⵊⵊⵓ ⵜⴹⵃⵃⴷ ⴳ ⵓⵎⵎⴰⵙ ⵓⵔ ⵉⴳⵉⵏ toilette? ⵎⴰⵏⵉ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "verdades",
+      "indice": 70,
+      "original": "ⵉⵙ ⵜⵙⴽⵔⴷ ⵏⵉⵖ ⴰⴽ ⵙⴽⵔⵏ rim job?",
+      "propuesta": "ⵉⵙ ⵊⵊⵓ ⵜⵍⵎⴹⴷ ⵜⴻⵔⵎⴰ ⵏ ⵢⴰⵏ ⵏⵉⵖ ⴰⴽ ⵉⵍⵎⴹ ⵢⴰⵏ ⵜⴻⵔⵎⴰ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "verdades",
+      "indice": 71,
+      "original": "ⵉⵙ ⵊⵊⵓ ⵜⵙⵖⴷ sex toy? ⵎⴰ ⵉⴳ?",
+      "propuesta": "ⵉⵙ ⵊⵊⵓ ⵜⵙⵖⴷ ⵓⵔⴰⵔ ⵏ ⵍⵊⵉⵏⵙ? ⵎⴰ ⵉⴳ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "verdades",
+      "indice": 72,
+      "original": "ⵉⵙ ⵊⵊⵓ ⵜⴽⴽⵙⴷ ⴳ exam?",
+      "propuesta": "ⵉⵙ ⵊⵊⵓ ⵜⵖⴻⵛⵛⴷ ⴳ ⵉⵎⵜⵉⵃⴰⵏ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "verdades",
+      "indice": 73,
+      "original": "ⵉⵙ ⵊⵊⵓ ⵜⵙⵍⵉⴷ ⵏⵉⵖ ⵜⵎⵓⵇⵇⵍⴷ parents ⵏⵏⴽ ⵙⴽⴰⵔⵏ sex?",
+      "propuesta": "ⵉⵙ ⵊⵊⵓ ⵜⵙⵍⵉⴷ ⵏⵉⵖ ⵜⵎⵓⵇⵇⵍⴷ ⵉⵎⴰⵡⵍⴰⵏ ⵏⵏⴽ ⵙⴽⴰⵔⵏ ⵍⵄⴰⵍⴰⵇⴰ ⵏ ⵍⵊⵉⵏⵙ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "verdades",
+      "indice": 74,
+      "original": "ⵉⵙ ⵜⵙⴽⵔⴷ ⴽⵔⴰ ⵏⵏⴰ ⴼ ⵜⵏⴷⴰⵎⴷ ⵎⴰ ⵜⵙⵙⴰⴷ?",
+      "propuesta": "ⵉⵙ ⵜⵙⴽⵔⴷ ⴽⵔⴰ ⵏⵏⴰ ⴼ ⵜⵏⴷⴰⵎⴷ ⵎⴰ ⵜⵙⴽⵔⴷ ⵙ ⵛⵛⵕⴰⴱ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "verdades",
+      "indice": 75,
+      "original": "ⵉⵙ ⵊⵊⵓ ⵜⴽⵛⵎⴷ orgy? ⵉⵙ ⵔⴰⴷ ⵜⵜ ⵜⵙⴽⵔⴷ?",
+      "propuesta": "ⵉⵙ ⵊⵊⵓ ⵜⴽⵛⵎⴷ ⴳ orgie? ⵉⵙ ⵔⴰⴷ ⵜⵜ ⵜⵙⴽⵔⴷ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "verdades",
+      "indice": 76,
+      "original": "ⵉⵙ ⵊⵊⵓ ⵜⵎⵓⵏⴷ ⴷ ⵢⴰⵏ ⵏⵏⴰ ⵜⵙⵙⵏⴷ ⴳ internet?",
+      "propuesta": "ⵉⵙ ⵊⵊⵓ ⵜⵙⴽⵔⴷ rendez-vous ⴷ ⵢⴰⵏ ⵏⵏⴰ ⵜⵙⵙⵏⴷ ⴳ Internet?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "verdades",
+      "indice": 77,
+      "original": "ⵉⵙ ⵊⵊⵓ ⵜⴽⴽⵔⴷ ⴽⵔⴰ?",
+      "propuesta": "ⵉⵙ ⵊⵊⵓ ⵜⴰⵛⵔⴷ ⴽⵔⴰ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "verdades",
+      "indice": 78,
+      "original": "ⵉⵙ ⵊⵊⵓ ⵜⵅⵡⵏⴷ partner ⵏⵏⴽ? ⴷ ⵎⴰⵏ ⵡⴰ?",
+      "propuesta": "ⵉⵙ ⵊⵊⵓ ⵜⵅⵡⵏⴷ ⴰⵎⴷⴷⴰⴽⴽⵯⵍ ⵏ ⵜⴰⵢⵔⵉ ⵏⵏⴽ? ⴷ ⵎⴰⵏ ⵡⴰ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "verdades",
+      "indice": 79,
+      "original": "ⵉⵙ ⵊⵊⵓ ⵜⵙⴽⵔⴷ phone sex? ⵎⴰ ⵢⴰⵀ, ⴰⵡⵙ.",
+      "propuesta": "ⵉⵙ ⵊⵊⵓ ⵜⵙⴽⵔⴷ ⵍⵄⴰⵍⴰⵇⴰ ⵏ ⵍⵊⵉⵏⵙ ⵙ ⵜⵉⵍⵉⵖⵔⵉ? ⵎⴰ ⵢⴰⵀ, ⵃⴽⵓ."
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "verdades",
+      "indice": 80,
+      "original": "ⵉⵙ ⵜⵙⴽⵔⴷ sex ⴷ ⵢⴰⵏ ⵏ same gender?",
+      "propuesta": "ⵉⵙ ⵊⵊⵓ ⵜⵙⴽⵔⴷ ⵍⵄⴰⵍⴰⵇⴰ ⵏ ⵍⵊⵉⵏⵙ ⴷ ⵢⴰⵏ ⵏ ⵏⴰⴼⵙ ⵍⵊⵉⵏⵙ ⵏⵏⴽ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "verdades",
+      "indice": 81,
+      "original": "ⵉⵙ ⵜⵙⴽⵔⴷ sex ⴷ ⵢⴰⵏ ⵙⴳ ⵡⵉⴷ ⵉⵍⵍⴰⵏ ⴷⴰ?",
+      "propuesta": "ⵉⵙ ⵊⵊⵓ ⵜⵙⴽⵔⴷ ⵍⵄⴰⵍⴰⵇⴰ ⵏ ⵍⵊⵉⵏⵙ ⴷ ⵢⴰⵏ ⵙⴳ ⵡⵉⴷ ⵉⵍⵍⴰⵏ ⴷⴰ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "verdades",
+      "indice": 82,
+      "original": "ⵉⵙ ⵜⵙⴽⵔⴷ sex ⴳ bed ⵏ parents ⵏⵏⴽ?",
+      "propuesta": "ⵉⵙ ⵊⵊⵓ ⵜⵙⴽⵔⴷ ⵍⵄⴰⵍⴰⵇⴰ ⵏ ⵍⵊⵉⵏⵙ ⴳ ⵙⵙⵔⵉⵔ ⵏ ⵉⵎⴰⵡⵍⴰⵏ ⵏⵏⴽ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "verdades",
+      "indice": 83,
+      "original": "ⵉⵙ ⵜⵙⴽⵔⴷ sex ⴳ bed ⵏ in-laws ⵏⵏⴽ?",
+      "propuesta": "ⵉⵙ ⵊⵊⵓ ⵜⵙⴽⵔⴷ ⵍⵄⴰⵍⴰⵇⴰ ⵏ ⵍⵊⵉⵏⵙ ⴳ ⵙⵙⵔⵉⵔ ⵏ ⵉⵎⴰⵡⵍⴰⵏ ⵏ ⵓⵎⴷⴷⴰⴽⴽⵯⵍ ⵏ ⵜⴰⵢⵔⵉ ⵏⵏⴽ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "verdades",
+      "indice": 84,
+      "original": "ⵉⵙ ⵜⵙⴽⵔⴷ sex ⵓⴳⴳⴰⵔ ⵏ 2 ⵜⵉⴽⴽⴰⵍ ⴳ week ⴰⵏⴳⴳⴰⵔⵓ?",
+      "propuesta": "ⵉⵙ ⵜⵙⴽⵔⴷ ⵍⵄⴰⵍⴰⵇⴰ ⵏ ⵍⵊⵉⵏⵙ ⵓⴳⴳⴰⵔ ⵏ ⵙⵏⴰⵜ ⵜⵉⴽⴽⴰⵍ ⴳ ⵙⵉⵎⴰⵏⴰ ⵜⴰⵏⴳⴳⴰⵔⵓⵜ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "verdades",
+      "indice": 85,
+      "original": "ⵉⵙ ⵜⵙⴽⵔⴷ sex ⴳ public place?",
+      "propuesta": "ⵉⵙ ⵊⵊⵓ ⵜⵙⴽⵔⴷ ⵍⵄⴰⵍⴰⵇⴰ ⵏ ⵍⵊⵉⵏⵙ ⴳ ⵓⵎⵎⴰⵙ ⵏ ⵎⴷⴷⵏ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "verdades",
+      "indice": 86,
+      "original": "ⵉⵙ ⴷⴰⵔⴽ ⵉⵍⵉ wet dream ⴷ ⵢⴰⵏ ⵉⵍⵍⴰⵏ ⴷⴰ?",
+      "propuesta": "ⵉⵙ ⴷⴰⵔⴽ ⵊⵊⵓ ⵜⵍⵍⴰ ⵜⴰⵔⴳⵉⵜ ⵏ ⵍⵊⵉⵏⵙ ⴼ ⵢⴰⵏ ⵉⵍⵍⴰⵏ ⴷⴰ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "verdades",
+      "indice": 87,
+      "original": "ⵉⵙ ⵉⵍⵍⴰ ⴷⴰ ⵢⴰⵏ ⵏⵏⴰ ⴷⵉⴷ ⵔⴰⴷ ⵜⵙⴽⵔⴷ sex?",
+      "propuesta": "ⵉⵙ ⵉⵍⵍⴰ ⴷⴰ ⵢⴰⵏ ⵏⵏⴰ ⴷⵉⴷ ⵔⴰⴷ ⵜⵙⴽⵔⴷ ⵍⵄⴰⵍⴰⵇⴰ ⵏ ⵍⵊⵉⵏⵙ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "verdades",
+      "indice": 88,
+      "original": "ⵉⵙ ⵉⵍⵍⴰ ⵢⴰⵏ lie ⵏⵏⴰ ⵜⵜⵉⵏⵉⴷ ⴼ ⵉⵎⴰⵏ ⵏⵏⴽ?",
+      "propuesta": "ⵉⵙ ⵉⵍⵍⴰ ⵢⴰⵏ ⵍⴽⴷⴱ ⵏⵏⴰ ⵜⵜⵉⵏⵉⴷ ⴼ ⵉⵎⴰⵏ ⵏⵏⴽ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "verdades",
+      "indice": 90,
+      "original": "ⵎⴰ zombies ⴷⴷⴰⵏ: ⵎⴰⵏ ⴰⵎⵓⵔⴰⵔ ⴷⴰⵔⵙ bunker, ⵎⴰⵏ ⵡⴰ ⵉⵎⵎⵜⵏ ⴰⵎⵣⵡⴰⵔⵓ, ⵎⴰⵏ ⵡⴰ ⵉⵇⵇⵓⵏ ⴷ zombie?",
+      "propuesta": "ⵎⴰ zombies ⴽⴻⵛⵎⵏ: ⵎⴰⵏ ⴰⵎⵓⵔⴰⵔ ⴷⴰⵔⵙ bunker, ⵎⴰⵏ ⵡⴰ ⵉⵎⵎⵜⵏ ⴰⵎⵣⵡⴰⵔⵓ, ⵎⴰⵏ ⵡⴰ ⵉⵙⴽⴰⵔⵏ ⵍⵄⴰⵍⴰⵇⴰ ⵏ ⵍⵊⵉⵏⵙ ⴷ zombie?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "verdades",
+      "indice": 91,
+      "original": "ⵉⵙ ⵔⴰⴷ ⵜⵅⵍⵍⵚⴷ ⵃⵎⴰ ⴰⴷ ⵜⵔⴰⵔⴷ ⵙ ⵢⴰⵏ moment ⵏ past? ⵎⵏⵛⴽ, ⵎⴰⵏ ⵡⴰ, ⵎⴰⵅ?",
+      "propuesta": "ⵉⵙ ⵔⴰⴷ ⵜⵅⵍⵍⵚⴷ ⵃⵎⴰ ⴰⴷ ⵜⵓⵖⴰⵍⴷ ⵙ ⵢⴰⵏ ⵡⴰⴽⵓⴷ ⵏ ⵓⵣⵎⵣ ⵉⵣⵔⵉⵏ? ⵎⵏⵛⴽ, ⵎⴰⵏ ⵡⴰⴽⵓⴷ, ⵎⴰⵅ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "verdades",
+      "indice": 92,
+      "original": "ⵉⵙ ⵔⴰⴷ ⵜⵙⵙⵓⵔⴼⴷ infidelity ⵏ partner ⵏⵏⴽ ⴷ best friend?",
+      "propuesta": "ⵉⵙ ⵔⴰⴷ ⵜⵙⵙⵓⵔⴼⴷ ⵉ ⵓⵎⴷⴷⴰⴽⴽⵯⵍ ⵏ ⵜⴰⵢⵔⵉ ⵏⵏⴽ ⵎⴰ ⵉⵅⵡⵏ ⴽ ⴷ ⵓⵎⴷⴷⴰⴽⴽⵯⵍ ⵏⵏⴽ ⵏⵏⴰ ⵜⵃⵎⵍⴷ ⵓⴳⴳⴰⵔ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "verdades",
+      "indice": 93,
+      "original": "ⵎⵏⵛⴽ ⵏ ⵉⴷⵔⵉⵎⵏ ⵔⴰⴷ ⵜⵇⴱⵍⴷ ⵃⵎⴰ ⴰⴷ ⵜⵏⵖⴷ stranger?",
+      "propuesta": "ⵎⵏⵛⴽ ⵏ ⵉⴷⵔⵉⵎⵏ ⵔⴰⴷ ⵜⵇⴱⵍⴷ ⵃⵎⴰ ⴰⴷ ⵜⵏⵖⴷ ⵢⴰⵏ ⵓⵔ ⵜⵙⵙⵉⵏⴷ ⴽⴰⵎⵍ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "verdades",
+      "indice": 94,
+      "original": "ⵎⵏⵛⴽ ⵏ ⵉⴷⵔⵉⵎⵏ ⵔⴰⴷ ⵜⵇⴱⵍⴷ ⵃⵎⴰ ⴰⴷ shaveⴷ eyebrows ⵏⵏⴽ?",
+      "propuesta": "ⵎⵏⵛⴽ ⵏ ⵉⴷⵔⵉⵎⵏ ⵔⴰⴷ ⵜⵇⴱⵍⴷ ⵃⵎⴰ ⴰⴷ ⵜⵃⴼⵔⴷ ⵜⵉⵎⵉⵡⵉⵏ ⵏⵏⴽ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "verdades",
+      "indice": 95,
+      "original": "ⵎⴰ ⵜⴳⴰ sexual activity ⵏⵏⴰ ⵜⵜⵅⴰⵎⵏⴷ ⵓⵔ ⵜⵜ ⵔⴰⴷ ⵜⵙⴽⵔⴷ ⵊⵊⵉⵏ?",
+      "propuesta": "ⵎⴰ ⵜⴳⴰ ⵜⵖⴰⵡⵙⴰ ⵏ ⵍⵊⵉⵏⵙ ⵏⵏⴰ ⵜⵜⵅⴰⵎⵎⴷ ⵓⵔ ⵜⵜ ⵔⴰⴷ ⵜⵙⴽⵔⴷ ⵊⵊⵉⵏ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "verdades",
+      "indice": 96,
+      "original": "ⵎⴰⵏ nickname ⵜⵔⵉⴷ ⵎⴰ ⵜⴳⵉⴷ porn star?",
+      "propuesta": "ⵎⴰⵏ ⵍⴰⵇⴰⴱ ⵜⵔⵉⴷ ⵎⴰ ⵜⴳⵉⴷ ⴰⵏⴰⵣⵓⵔ ⵏ porno?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "verdades",
+      "indice": 97,
+      "original": "ⵎⴰ ⵔⴰⴷ ⵜⴱⴷⴷⵍⴷ ⵎⴰ ⵜⵔⴰⵔⴷ 10 years ⵙ ⵓⴹⴰⵕⵜ?",
+      "propuesta": "ⵎⴰ ⵔⴰⴷ ⵜⴱⴷⴷⵍⴷ ⵎⴰ ⵜⵓⵖⴰⵍⴷ ⵎⵔⴰⵡ ⵉⵙⴳⴳⵯⴰⵙⵏ ⵙ ⵓⴹⴰⵕⵜ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "verdades",
+      "indice": 98,
+      "original": "ⵎⴰ ⵜⵜⵅⴰⵎⵏⵏ ⵎⴷⴷⵏ ⴼⵍⵍⴰⴽ ⵎⴰⵛⴰ ⵉⴳ false?",
+      "propuesta": "ⵎⴰ ⵜⵜⵅⴰⵎⵏⵏ ⵎⴷⴷⵏ ⴼⵍⵍⴰⴽ ⵎⴰⵛⴰ ⵓⵔ ⵉⴳ ⵜⵉⴷⵜ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "verdades",
+      "indice": 99,
+      "original": "ⵎⵏⵛⴽ ⵏ ⵉⵙⴳⴳⵯⴰⵙⵏ ⴷⴰⵔⴽ ⴳ first kiss?",
+      "propuesta": "ⵎⵏⵛⴽ ⵏ ⵉⵙⴳⴳⵯⴰⵙⵏ ⴷⴰⵔⴽ ⵎⵉ ⵜⵙⵙⵓⴷⵎⴷ ⵢⴰⵏ ⵜⵉⴽⴽⵍⵜ ⵜⴰⵎⵣⵡⴰⵔⵓⵜ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "verdades",
+      "indice": 100,
+      "original": "ⵎⴰ ⵜⴳⴰ boldest thing ⵏⵏⴰ ⵜⵙⴽⵔⴷ ⴳ party?",
+      "propuesta": "ⵎⴰ ⵜⴳⴰ ⵜⵖⴰⵡⵙⴰ ⵏⵏⴰ ⵜⵙⴽⵔⴷ ⵙ ⵓⴳⴳⴰⵔ ⵏ ⵜⴰⵣⵣⵎⴻⵔⵜ ⴳ ⵜⵎⴳⵔⴰ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "verdades",
+      "indice": 101,
+      "original": "ⵎⴰ ⵜⴳⴰ dirtiest thing ⵏⵏⴰ ⵜⵙⴽⵔⴷ ⴳ public?",
+      "propuesta": "ⵎⴰ ⵜⴳⴰ ⵜⵖⴰⵡⵙⴰ ⵉⵇⴱⵃⵏ ⴰⴽⴽⵯ ⵏⵏⴰ ⵜⵙⴽⵔⴷ ⴳⴰⵔ ⵎⴷⴷⵏ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "verdades",
+      "indice": 102,
+      "original": "ⵎⴰ ⵜⴳⴰ most embarrassing thing ⵏⵏⴰ ⵜⵙⴽⵔⴷ ⵎⴰ ⵜⵙⵙⴰⴷ?",
+      "propuesta": "ⵎⴰ ⵜⴳⴰ ⵜⵖⴰⵡⵙⴰ ⵏⵏⴰ ⴽ ⵉⵙⵙⵃⵛⵛⵎⵏ ⴰⴽⴽⵯ ⵎⴰ ⵜⵙⴽⵔⴷ ⵙ ⵛⵛⵕⴰⴱ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "verdades",
+      "indice": 103,
+      "original": "ⵎⴰ ⵜⴳⴰ strangest request ⵏⵏⴰ ⴰⴽ ⵙⵙⵓⵜⵔⵏ ⴳ bed?",
+      "propuesta": "ⵎⴰ ⵜⴳⴰ ⵜⵖⴰⵡⵙⴰ ⵉⵖⵔⴱⵏ ⴰⴽⴽⵯ ⵏⵏⴰ ⴰⴽ ⵙⵙⵓⵜⵔⵏ ⴳ ⵙⵙⵔⵉⵔ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "verdades",
+      "indice": 104,
+      "original": "ⵎⴰ ⵜⴳⴰ shameful thing ⵏⵏⴰ ⵔⴰⴷ ⵏⴰⴼ ⴳ browser history ⵏⵏⴽ?",
+      "propuesta": "ⵎⴰ ⵜⴳⴰ ⵜⵖⴰⵡⵙⴰ ⵏⵏⴰ ⴽ ⵉⵙⵙⵃⵛⵛⵎⵏ ⴰⴽⴽⵯ ⵏⵏⴰ ⵔⴰⴷ ⵏⴰⴼ ⴳ historique ⵏ ⵓⵔⵣⵣⵓ ⵏⵏⴽ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "verdades",
+      "indice": 105,
+      "original": "ⵎⴰ ⵜⴳⴰ most embarrassing thing ⵏⵏⴰ ⴰⴽ ⵉⴹⵕⴰⵏ ⴳ sex?",
+      "propuesta": "ⵎⴰ ⵜⴳⴰ ⵜⵖⴰⵡⵙⴰ ⵏⵏⴰ ⴽ ⵉⵙⵙⵃⵛⵛⵎⵏ ⴰⴽⴽⵯ ⵉ ⴽ ⵉⴹⵕⴰⵏ ⴳ ⵍⵄⴰⵍⴰⵇⴰ ⵏ ⵍⵊⵉⵏⵙ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "verdades",
+      "indice": 106,
+      "original": "ⵎⴰ ⴷ first thing ⵏⵏⴰ ⵔⴰⴷ ⵜⵙⴽⵔⴷ ⵎⴰ ⵜⵔⴱⵃⴷ lottery?",
+      "propuesta": "ⵎⴰ ⴷ ⵜⵖⴰⵡⵙⴰ ⵜⴰⵎⵣⵡⴰⵔⵓⵜ ⵏⵏⴰ ⵔⴰⴷ ⵜⵙⴽⵔⴷ ⵎⴰ ⵜⵔⴱⵃⴷ ⴳ loterie?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "verdades",
+      "indice": 107,
+      "original": "ⵎⴰ ⴽ ⵉⵜⵜⵙⵙⵓⵔⵎⵏ ⵓⴳⴳⴰⵔ?",
+      "propuesta": "ⵎⴰ ⴽ ⵉⵙⵙⵏⴽⴰⵔⵏ ⵛⵛⴻⵀⵡⴰ ⵓⴳⴳⴰⵔ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "verdades",
+      "indice": 108,
+      "original": "ⵎⴰ ⵜⴳⴰ last thing ⵏⵏⴰ ⵜⴽⴽⵔⴷ? ⵎⴰⵎⵎⴽ?",
+      "propuesta": "ⵎⴰ ⵜⴳⴰ ⵜⵖⴰⵡⵙⴰ ⵜⴰⵏⴳⴳⴰⵔⵓⵜ ⵏⵏⴰ ⵜⴰⵛⵔⴷ? ⵎⴰⵎⵎⴽ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "verdades",
+      "indice": 109,
+      "original": "ⵎⴰ ⵜⴳⴰ last search ⴳ phone ⵏⵏⴽ?",
+      "propuesta": "ⵎⴰ ⵜⴳⴰ ⵜⵖⴰⵡⵙⴰ ⵜⴰⵏⴳⴳⴰⵔⵓⵜ ⵏⵏⴰ ⴼ ⵜⵔⵣⵓⴷ ⴳ ⵜⵉⵍⵉⵖⵔⵉ ⵏⵏⴽ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "verdades",
+      "indice": 111,
+      "original": "ⵎⴰ ⵔⴰⴷ ⵜⵙⴽⵔⴷ ⵎⴰ ⵜⵙⵙⵏⴷ ⵉⵙ boss ⵏⵏⴽ ⵉⵔⴰ ⴽ?",
+      "propuesta": "ⵎⴰ ⵔⴰⴷ ⵜⵙⴽⵔⴷ ⵎⴰ ⵜⵙⵙⵏⴷ ⵉⵙ ⴰⵎⵖⴰⵔ ⵏ ⵜⴰⵡⵓⵔⵉ ⵏⵏⴽ ⵉⵜⵜⵔⴰ ⴽ ⵙ ⵜⴰⵢⵔⵉ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "verdades",
+      "indice": 112,
+      "original": "ⵎⴰ ⵔⴰⴷ ⵜⵙⴽⵔⴷ ⵎⴰ ⵜⵙⵙⵏⴷ ⵉⵙ neighbour ⵏⵏⴽ ⵉⵜⵜⵙⵜⴰⵍⴽⴰ ⴽ ⴽⵓ ⵉⴹ?",
+      "propuesta": "ⵎⴰ ⵔⴰⴷ ⵜⵙⴽⵔⴷ ⵎⴰ ⵜⵙⵙⵏⴷ ⵉⵙ ⴰⵊⴰⵔ ⵏⵏⴽ ⵍⵍⵉ ⵉⵍⵍⴰⵏ ⴳ ⵜⴰⵎⴰ ⵏ ⵓⴱⵔⵉⴷ ⵉⵜⵜⴰⴳⴳⵯⴰⴷ ⴽ ⴽⵓ ⵉⴹ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "verdades",
+      "indice": 113,
+      "original": "ⵎⴰ ⵔⴰⴷ ⵜⵙⴽⵔⴷ ⵎⴰ ⵜⴰⴼⴷ vibrator ⴳ bedside table ⵏ ⵉⵎⵎⴰ ⵏⵏⴽ?",
+      "propuesta": "ⵎⴰ ⵔⴰⴷ ⵜⵙⴽⵔⴷ ⵎⴰ ⵜⴰⴼⴷ ⵢⴰⵏ vibromasseur ⴳ ⵍⵎⵉⴷⴰ ⵏ ⵜⴰⵎⴰ ⵏ ⵙⵙⵔⵉⵔ ⵏ ⵉⵎⵎⴰ ⵏⵏⴽ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "verdades",
+      "indice": 114,
+      "original": "ⵎⴰ ⵔⴰⴷ ⵜⵙⴽⵔⴷ ⵎⴰ ⵜⴰⴼⴷ ⵉⵎⵎⴰ ⵏⵏⴽ ⴳ nightclub?",
+      "propuesta": "ⵎⴰ ⵔⴰⴷ ⵜⵙⴽⵔⴷ ⵎⴰ ⵜⴰⴼⴷ ⵉⵎⵎⴰ ⵏⵏⴽ ⴳ discothèque?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "verdades",
+      "indice": 115,
+      "original": "ⵎⴰ ⵔⴰⴷ ⵜⵙⴽⵔⴷ ⵎⴰ ⵜⴰⵣⵏⴷ nude ⵙ error ⵉ group ⵏ class/work ⵓ ⵓⵔ ⵜⵣⵎⵉⵔⴷ ⴰⴷ ⵜⵜ ⵜⴽⴽⵙⴷ?",
+      "propuesta": "ⵎⴰ ⵔⴰⴷ ⵜⵙⴽⵔⴷ ⵎⴰ ⵜⴰⵣⵏⴷ ⵢⵉⵡⵜ ⵜⵡⵍⴰⴼⵉⵏ ⵏⵏⴽ ⴱⵍⴰ ⵉⵙⴻⵍⵙⴰ ⵙ ⵍⵖⵍⵟⴰ ⵉ ⵓⴳⵔⴰⵡ ⵏ ⵍⵇⵉⵙⵎ ⵏⵉⵖ ⵜⴰⵡⵓⵔⵉ ⵓ ⵓⵔ ⵜⵣⵎⵉⵔⴷ ⴰⴷ ⵜⵜ ⵜⴽⴽⵙⴷ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "verdades",
+      "indice": 116,
+      "original": "ⵎⴰ ⵔⴰⴷ ⵜⵙⴽⵔⴷ ⵎⴰ ⵜⴳⵏⴷ ⵉⴹ ⵓ ⵜⵙⵍⴰⴷ ⵉ burglar ⴳ ⵜⴷⴷⴰⵔⵜ ⵏⵏⴽ?",
+      "propuesta": "ⵎⴰ ⵔⴰⴷ ⵜⵙⴽⵔⴷ ⵎⴰ ⵜⵍⵍⵉⴷ ⴳ ⵙⵙⵔⵉⵔ ⵏⵏⴽ ⵉⴹ ⵓ ⵜⵙⵍⵉⴷ ⵉ ⵢⴰⵏ ⵉⵜⵜⴰⵛⵔⵏ ⵜⵉⵖⴰⵡⵙⵉⵡⵉⵏ ⴳ ⵜⴷⴷⴰⵔⵜ ⵏⵏⴽ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "verdades",
+      "indice": 117,
+      "original": "ⵎⴰ ⵔⴰⴷ ⵜⵙⴽⵔⴷ ⵎⴰ ⵜⴳⵉⴷ opposite gender ⵢⴰⵏ ⵡⴰⵙⵙ?",
+      "propuesta": "ⵎⴰ ⵔⴰⴷ ⵜⵙⴽⵔⴷ ⵎⴰ ⵜⴳⵉⴷ ⵏ ⵍⵊⵉⵏⵙ ⵢⴰⴹⵏⵉⵏ ⵢⴰⵏ ⵡⴰⵙⵙ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "verdades",
+      "indice": 118,
+      "original": "ⵎⴰ ⵔⴰⴷ ⵜⵙⴽⵔⴷ ⵎⴰ partner ⵏ sibling ⵏⵏⴽ ⵉⵔⴰ ⴰⴷ ⴷⵉⴷⴽ flirt?",
+      "propuesta": "ⵎⴰ ⵔⴰⴷ ⵜⵙⴽⵔⴷ ⵎⴰ ⴰⵎⴷⴷⴰⴽⴽⵯⵍ ⵏ ⵜⴰⵢⵔⵉ ⵏ ⵓⵎⴰ ⵏⵏⴽ ⵏⵉⵖ ⵓⵍⵜⵎⴰ ⵏⵏⴽ ⵉⵔⴰ ⴰⴷ ⴷⵉⴷⴽ ⵉⵙⵙⵉⵡⵍ ⵙ ⵜⴰⵢⵔⵉ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "verdades",
+      "indice": 119,
+      "original": "ⵎⴰ ⵔⴰⴷ ⵜⵙⴽⵔⴷ ⵎⴰ ⵜⴰⴼⴷ ⵢⴰⵏ ⵙⴳ parents ⵉⵅⵡⵏ ⵡⴰⵢⵢⴰⴹ?",
+      "propuesta": "ⵎⴰ ⵔⴰⴷ ⵜⵙⴽⵔⴷ ⵎⴰ ⵜⴰⴼⴷ ⵢⴰⵏ ⵙⴳ ⵉⵎⴰⵡⵍⴰⵏ ⵏⵏⴽ ⵉⵅⵡⵏ ⵡⴰⵢⵢⴰⴹ?"
     }
   ],
   "siguiente": [
     "ios",
     "verdades",
-    60
+    120
   ]
 }
 <!-- AUDIT-END -->
