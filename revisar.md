@@ -340,6 +340,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           154
         ]
+      ],
+      "verdades": [
+        [
+          0,
+          180
+        ]
       ]
     }
   },
@@ -18445,11 +18451,1019 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 154,
       "original": "Raemx ca giet caemq: mwngz siengj daj gwnz computer moq roxnaeuz giz bwnh sex?",
       "propuesta": "Raemx ca neix ndat gig couh lwd: mwngz siengj lwd gwnz denhnauj moq roxnaeuz gij giz singq?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 1,
+      "original": "Mwngz siengj caeuq boux cartoon lawz guh sex?",
+      "propuesta": "Mwngz siengj caeuq boux ndaw dungghvafienq lawz doxej?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 2,
+      "original": "Mwngz geij bi gaij virgin? Caeuq bouxlawz?",
+      "propuesta": "Mwngz geij bi doxej baez daih'it? Caeuq bouxlawz?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 3,
+      "original": "Baez daihgiek election mwngz vote hawj aen party lawz?",
+      "propuesta": "Danghnaeuz mwngz ndaej hawj biu, mwngz yaek hawj biu boux daibyauj roxnaeuz aen dangj cwngcwz lawz?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 4,
+      "original": "Mwngz ciengz stalk bouxlawz?",
+      "propuesta": "Mwngz ciengz amq'amq yawj bouxlawz gwnz vangj?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 5,
+      "original": "Mwngz caengz doegdoengh cingzfaenh sex bonjfaenh gvaq?",
+      "propuesta": "Mwngz miz gvaq doiq gij yiengq singq bonjfaenh mbouj rox cingcuj mbouj?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 6,
+      "original": "Mwngz caengz fat foto lohsaek bonjfaenh gvaq?",
+      "propuesta": "Mwngz fat aen duab ndang lumj bonjfaenh gvaq mbouj?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 7,
+      "original": "Mwngz caengz yaek dai gvaq? Fat seng gijmaz?",
+      "propuesta": "Mwngz yaek dai gvaq mbouj? Fat sang gijmaz?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 8,
+      "original": "Mwngz caengz guh threesome gvaq? Danghnaeuz mbouj, gwn baez ndeu, baenznaengz bang mwngz guh ndaej ndeu",
+      "propuesta": "Mwngz gvaq sam boux doxej mbouj? Danghnaeuz caengz, gwn 1 bak, baenznaengz bang mwngz guh ndaej ndeu."
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 9,
+      "original": "Mwngz caengz miz wet dream gvaq? Gangj hawj raeuz dingq",
+      "propuesta": "Mwngz miz fwnz mungz singq daengz ndang lumj gvaq mbouj? Gangj hawj raeuz dingq"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 10,
+      "original": "Mwngz caengz hawj vunz gaenj youq gwnz cungq gvaq?",
+      "propuesta": "Mwngz deng vunz gaenj youq gwnz congz gvaq mbouj?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 11,
+      "original": "Mwngz caengz cawj ndeu caeuq geij boux gyaeuh gvaq?",
+      "propuesta": "Mwngz haemh ndeu caeuq geij boux doxcup daengz singq sim gvaq mbouj?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 12,
+      "original": "Mwngz caengz gwn liux mbouj raemj cienz couh bae gvaq?",
+      "propuesta": "Mwngz gwn liux mbouj fu cienz couh bae gvaq mbouj?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 14,
+      "original": "Mwngz hawj giz bwnh sex bonjfaenh gij mingzcoh maz?",
+      "propuesta": "Mwngz hawj giz singq bonjfaenh coh iq gijmaz?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 16,
+      "original": "Geij baez sex ceiq laeng mwngz baenzlawz?",
+      "propuesta": "Geij baez doxej ceiqlaeng mwngz baenzlawz?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 17,
+      "original": "Mwngz caengz caeuq geij boux ninz?",
+      "propuesta": "Mwngz caeuq geij boux doxej gvaq?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 18,
+      "original": "Mwngz caengz caeuq geij boux gyaeuh?",
+      "propuesta": "Mwngz caeuq geij boux doxcup daengz singq sim gvaq?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 19,
+      "original": "Mwngz geij bi guh sex gyaeuj ndeu?",
+      "propuesta": "Mwngz geij bi doxej baez daih'it?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 20,
+      "original": "Mwngz siengj caeuq boux artist lawz cawj ndeu luenh?",
+      "propuesta": "Mwngz siengj caeuq boux yisuz lawz haemh ndeu daengx angq?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 21,
+      "original": "Mwngz siengj caeuq boux celeb lawz guh sex?",
+      "propuesta": "Mwngz siengj caeuq boux mingzdaej lawz doxej?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 22,
+      "original": "Baez sex ceiq ndei mwngz caeuq bouxlawz? Gangj detail!",
+      "propuesta": "Baez doxej ceiq ndei mwngz caeuq bouxlawz? Gangj hawj raeuz dingq!"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 23,
+      "original": "Danghnaeuz raeuz caet marathon: bouxlawz gyahaeuj gyaeuj ndeu, bouxlawz yaek dai daih, bouxlawz daux?",
+      "propuesta": "Danghnaeuz gyoengq raeuz buet marathon: bouxlawz daengz gyaeuj ndeu, bouxlawz yaek ae mbouj ndaej, bouxlawz guh gyaj?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 24,
+      "original": "Mwngz seonq spirit?",
+      "propuesta": "Mwngz sin naeuz miz duz fangz mbouj?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 25,
+      "original": "Giz dieg ceiq gwih mwngz caengz sex dwg gizlawz?",
+      "propuesta": "Giz dieg ceiq geizgvaiq mwngz doxej gvaq dwg gizlawz?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 27,
+      "original": "Giz dieg ceiq vaih mwngz caengz masturbate dwg gizlawz?",
+      "propuesta": "Giz dieg ceiq vaih mwngz yungh fwngz guh singq bonjfaenh gvaq dwg gizlawz?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 28,
+      "original": "Video porno ceiq gwih mwngz caengz yawj dwg aenlawz?",
+      "propuesta": "Aen vidijoz singq ceiq geizgvaiq mwngz yawj gvaq dwg aenlawz?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 30,
+      "original": "Sex position ceiq gwih mwngz caengz guh dwg aenlawz?",
+      "propuesta": "Yiengh doxej ceiq geizgvaiq mwngz sawq gvaq dwg yienghlawz?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 31,
+      "original": "Mix drink mwngz ceiq gyaez dwg gijmaz?",
+      "propuesta": "Laeuj doxgyaux mwngz ceiq gyaez dwg gijmaz?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 32,
+      "original": "Sex fantasy mwngz dwg gijmaz?",
+      "propuesta": "Gij saeh singq mwngz ciengz siengj dwg gijmaz?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 37,
+      "original": "Sex position mwngz ceiq gyaez dwg aenlawz? Biaujyienj yawj!",
+      "propuesta": "Doiqseiq doxej mwngz ceiq gyaez dwg aenlawz? Biaujyienj yawj!"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 38,
+      "original": "Mwngz ngoenz ndeu masturbate ceiq lai geij baez?",
+      "propuesta": "Mwngz ngoenz ndeu yungh fwngz guh singq bonjfaenh ceiq lai geij baez?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 39,
+      "original": "Aen vice mwngz mbouj ngamj gangj dwg gijmaz?",
+      "propuesta": "Gij gyaezhoj mwngz mbouj ngamj gangj hawj vunz dwg gijmaz?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 41,
+      "original": "Giz dieg ceiq mbouj swiz mwngz caengz sex dwg gizlawz?",
+      "propuesta": "Giz dieg ceiq mbouj swiz mwngz doxej gvaq dwg gizlawz?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 42,
+      "original": "Gij ceiq laeuj mwngz caengz guh youq gwnz cungq dwg gijmaz?",
+      "propuesta": "Gij soq ceiq lai mwngz guh gvaq youq gwnz congz dwg gijmaz?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 43,
+      "original": "Date ceiq vaih mwngz caengz miz dwg baenzlawz? Vih gijmaz?",
+      "propuesta": "Baez rapyuek ceiq vaih mwngz miz gvaq dwg baenzlawz? Vihmaz?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 46,
+      "original": "Danghnaeuz mwngz hawj ice gaenj 100 bi cij hwnj, camnangz gyaeuj mwngz dwg gijmaz?",
+      "propuesta": "Danghnaeuz mwngz deng binh gaenj 100 bi cij daenj hwnj, daezcam daih'it mwngz dwg gijmaz?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 48,
+      "original": "Baez ceiqlaeng mwngz masturbate dwg seizlawz?",
+      "propuesta": "Baez ceiqlaeng mwngz yungh fwngz guh singq bonjfaenh dwg seizlawz?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 49,
+      "original": "Baez ceiq laeng mwngz guh sex dwg seizlawz?",
+      "propuesta": "Baez ceiqlaeng mwngz doxej dwg seizlawz?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 51,
+      "original": "Mwngz ndaej geij cienz salary?",
+      "propuesta": "Mwngz ndaej geij cienz hong?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 52,
+      "original": "Gaij virgin laeng, mwngz ceiq gyae geij seiz mbouj sex?",
+      "propuesta": "Daj mwngz doxej baez daih'it liux, mwngz mbouj doxej seiz raez ceiq miz geijlai?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 53,
+      "original": "Mwngz geij gyae mbouj yawj social media ex?",
+      "propuesta": "Mwngz geij gyae mbouj yawj doiqceij gaeuq gwnz vangj?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 54,
+      "original": "Gangj gij saeh raeuz mbouj rox youq mwngz, roxnaeuz gwn 2 ca",
+      "propuesta": "Gangj gij saeh raeuz mbouj rox youq mwngz, roxnaeuz gwn 2 bak."
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 55,
+      "original": "Gangj aen gojsij caen roxnaeuz gangjyaeuh. Gyoengq vunz aeu caiz. Danghnaeuz de caiz ndaej, mwngz gwn!",
+      "propuesta": "Gangj aen gojsij caen roxnaeuz gangjyaeuh. Gyoengq vunz aeu cai. Danghnaeuz de cai ndaej, mwngz gwn!"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 56,
+      "original": "Gangj hawj raeuz dingq baez ceiq laeng mwngz sex baenzlawz.",
+      "propuesta": "Gangj hawj raeuz dingq baez ceiqlaeng mwngz doxej baenzlawz."
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 57,
+      "original": "Aen fwen lawz mwngz geiq gyahaeuj lyrics?",
+      "propuesta": "Go fwen lawz mwngz geiq ndaej sojmiz goj fwen?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 58,
+      "original": "Mwngz siengj yawj video XXX boux player lawz?",
+      "propuesta": "Mwngz siengj yawj vidijoz XXX boux cawz youzgiq lawz?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 59,
+      "original": "Daj 1 daengz 10, mwngz hawj skill sex bonjfaenh geij fen?",
+      "propuesta": "Daj 1 daengz 10, mwngz hawj bonjsaeh doxej bonjfaenh geij faen?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 60,
+      "original": "Gangj caeuq player lawz mwngz sex, caeuq lawz mwngz got, caeuq lawz mwngz daj dai; roxnaeuz gwn 3 ca",
+      "propuesta": "Gangj caeuq boux cawz youzgiq lawz mwngz doxej, caeuq lawz mwngz got, caeuq lawz mwngz daj dai; roxnaeuz gwn 3 bak."
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 61,
+      "original": "Baez gyaeuj ndeu mwngz sex youq gizlawz?",
+      "propuesta": "Baez daih'it mwngz doxej youq gizlawz?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 62,
+      "original": "Gyoengq vunz cam mwngz ndeu; aeu huiz caen gyahaeuj roxnaeuz gwn 2 ca",
+      "propuesta": "Gyoengq vunz cam mwngz geiq vah ndeu; aeu dap caen gyahaeuj roxnaeuz gwn 2 bak."
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 63,
+      "original": "Size caen youq saeh? Vih gijmaz?",
+      "propuesta": "Hung iq caen youq saeh? Vihmaz?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 64,
+      "original": "Roeg sojmiz drug mwngz caengz coba. Danghnaeuz mbouj gangj ndaej ndeu, gwn!",
+      "propuesta": "Gangj sojmiz gij duzbinj mwngz guh gvaq. Danghnaeuz mbouj gangj ndaej ndeu, gwn!"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 65,
+      "original": "Seiz 2040: bouxlawz miz cienz, bouxlawz gaenq flying car, bouxlawz youq laj giuz?",
+      "propuesta": "Seiz 2040: bouxlawz miz cienz, bouxlawz hai ceh ndaej mbin, bouxlawz youq laj giuz?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 66,
+      "original": "Mwngz miz nguyjhiem hix goj hawj 2 player: bouxlawz huiz daq, bouxlawz singqci ndeu cij huiz?",
+      "propuesta": "Mwngz miz nguyjhiem caeuq daj dinhvah hawj song boux cawz youzgiq: bouxlawz ciep daq, bouxlawz singhgiz ndeu cij dauq?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 68,
+      "original": "Mwngz siengj caeuq song boux youq gizneix guh threesome?",
+      "propuesta": "Mwngz siengj caeuq song boux youq gizneix sam boux doxej mbouj?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 69,
+      "original": "Mwngz caengz cup boux doengz sex mwngz gvaq?",
+      "propuesta": "Mwngz cup boux doengz singq mwngz gvaq mbouj?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 70,
+      "original": "Mwngz caengz haet youq dieg mbouj dwg toilet gvaq? Gizlawz?",
+      "propuesta": "Mwngz haet youq dieg mbouj dwg gvanq gvaq mbouj? Gizlawz?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 71,
+      "original": "Mwngz caengz lick anus vunz roxnaeuz hawj vunz lick gvaq?",
+      "propuesta": "Mwngz laep luegh hai vunz roxnaeuz hawj vunz laep luegh hai mwngz gvaq mbouj?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 72,
+      "original": "Mwngz caengz cawx sex toy gvaq? Gijmaz?",
+      "propuesta": "Mwngz cawx doxgaiq singq gvaq mbouj? Gijmaz?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 73,
+      "original": "Mwngz caengz copy youq kausi gvaq?",
+      "propuesta": "Mwngz guh gyaj youq kausi gvaq mbouj?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 74,
+      "original": "Mwngz caengz dingq rox yawj bohmeh guh sex gvaq?",
+      "propuesta": "Mwngz dingqnyi roxnaeuz raen bohmeh doxej gvaq mbouj?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 75,
+      "original": "Mwngz gwn laeuj liux caengz guh gij saeh laeng siengj regret gvaq?",
+      "propuesta": "Mwngz gwn laeuj maeu liux guh gij saeh doeklaeng baenzhoj gvaq mbouj?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 76,
+      "original": "Mwngz caengz haeuj orgy gvaq? Siengj guh?",
+      "propuesta": "Mwngz lai boux caemh guh singq gvaq mbouj? Mwngz siengj guh mbouj?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 77,
+      "original": "Mwngz caengz date boux rox daj internet gvaq?",
+      "propuesta": "Mwngz caeuq boux rox gwnz vangj rapyuek gvaq mbouj?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 78,
+      "original": "Mwngz caengz caet gijmaz gvaq?",
+      "propuesta": "Mwngz laeg aeu gijmaz gvaq mbouj?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 79,
+      "original": "Mwngz caengz mbouj cingz doiqgvan gvaq? Caeuq bouxlawz?",
+      "propuesta": "Mwngz mbouj sohsat caeuq doiqceij gvaq mbouj? Caeuq bouxlawz?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 80,
+      "original": "Mwngz caengz phone sex gvaq? Danghnaeuz miz, gangj; mbouj miz couh gwn!",
+      "propuesta": "Mwngz yungh dienhvah guh singq gvaq mbouj? Danghnaeuz miz, gangj; caengz couh gwn!"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 81,
+      "original": "Mwngz caengz caeuq boux doengz sex mwngz sex gvaq?",
+      "propuesta": "Mwngz caeuq boux doengz singq mwngz doxej gvaq mbouj?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 82,
+      "original": "Mwngz caengz caeuq boux player gizneix sex gvaq?",
+      "propuesta": "Mwngz caeuq boux cawz youzgiq gizneix doxej gvaq mbouj?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 83,
+      "original": "Mwngz caengz youq cungq bohmeh sex gvaq?",
+      "propuesta": "Mwngz youq gwnz congz bohmeh doxej gvaq mbouj?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 84,
+      "original": "Mwngz caengz youq cungq bohmeh doiqgvan sex gvaq?",
+      "propuesta": "Mwngz youq gwnz congz bohmeh doiqceij doxej gvaq mbouj?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 85,
+      "original": "Singqci gaxgonq mwngz caengz sex lai gvaq song baez?",
+      "propuesta": "Singhgiz gaxgonq mwngz doxej lai gvaq song baez mbouj?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 86,
+      "original": "Mwngz caengz youq gunggunz sex gvaq?",
+      "propuesta": "Mwngz youq giz gunggungh doxej gvaq mbouj?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 87,
+      "original": "Mwngz caengz wet dream caeuq boux youq gizneix gvaq?",
+      "propuesta": "Mwngz fanmwngh singq daengz ndang lumj vih boux youq gizneix gvaq mbouj?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 88,
+      "original": "Youq gizneix miz bouxlawz mwngz siengj caeuq de sex?",
+      "propuesta": "Youq gizneix miz bouxlawz mwngz siengj caeuq de doxej mbouj?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 90,
+      "original": "Mwngz caengz nyamx ga vunz gvaq?",
+      "propuesta": "Mwngz swd ga vunz gvaq mbouj?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 91,
+      "original": "Zombie daeuj: player lawz miz bunker, bouxlawz dai gyaeuj, bouxlawz caeuq zombie sex?",
+      "propuesta": "Gyoengq seihaiz dengz dauqlix daeuj: bouxlawz miz hong laep laj deih, bouxlawz dai gyaeuj, bouxlawz caeuq seihaiz doxej?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 92,
+      "original": "Mwngz siengj raemj cienz caeuq boux gizneix ninz? Geij? Bouxlawz?",
+      "propuesta": "Mwngz siengj hawj cienz caeuq boux gizneix doxej mbouj? Geij cienz? Bouxlawz?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 94,
+      "original": "Mwngz siengj yienzhaeh danghnaeuz doiqgvan caeuq baengyoux ceiq ndei mwngz mbouj cingz?",
+      "propuesta": "Mwngz siengj yienzliangh danghnaeuz doiqceij mbouj sohsat caeuq baengyoux ceiq ndei mwngz?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 96,
+      "original": "Miz geij cienz mwngz cij shave eyebrow?",
+      "propuesta": "Miz geij cienz mwngz cij caet meizda bonjfaenh liux?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 97,
+      "original": "Sex activity lawz mwngz nyinhnaeuz itcingz mbouj guh?",
+      "propuesta": "Saeh singq lawz mwngz nyinhnaeuz yungjyenj mbouj guh?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 98,
+      "original": "Danghnaeuz mwngz dwg porn star, mwngz siengj aeu nickname gijmaz?",
+      "propuesta": "Danghnaeuz mwngz dwg boux baij dienyingj singq mingzdaej, mwngz siengj miz coh iq gijmaz?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 101,
+      "original": "Mwngz geij bi seiz cup gyaeuj ndeu? Gwn geij ca, bienq baenz bakdeu aen so de",
+      "propuesta": "Mwngz geij bi seiz homq gyaeuj ndeu? Gwn gij bak baenz buenh aen so de."
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 102,
+      "original": "Gij mwngz caengz guh ceiq ngamj youq party dwg gijmaz?",
+      "propuesta": "Gij mwngz guh gvaq ceiq ngamj youq hwh dwg gijmaz?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 103,
+      "original": "Gij ceiq gapj mwngz caengz guh youq gunggunz dwg gijmaz?",
+      "propuesta": "Gij ceiq soq mwngz guh gvaq youq giz gunggungh dwg gijmaz?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 104,
+      "original": "Seiz gwn laeuj, gij ceiq daih naj mwngz caengz guh dwg gijmaz?",
+      "propuesta": "Seiz gwn laeuj maeu, gij ceiq daih naj mwngz guh gvaq dwg gijmaz?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 105,
+      "original": "Gij ceiq gwih bouxlawz caengz aeu mwngz guh youq gwnz cungq dwg gijmaz?",
+      "propuesta": "Gij ceiq geizgvaiq vunz aeu mwngz guh gvaq youq gwnz congz dwg gijmaz?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 106,
+      "original": "Ndaw history browser mwngz, gijmaz hawj vunz raen couh ceiq daih naj?",
+      "propuesta": "Ndaw gij geiqloeg ra gijmaz gwnz vangj mwngz, gijmaz hawj vunz raen couh ceiq daih naj?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 107,
+      "original": "Seiz sex, gij ceiq daih naj fat seng caeuq mwngz dwg gijmaz?",
+      "propuesta": "Seiz doxej, gij ceiq daih naj fat sang caeuq mwngz dwg gijmaz?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 108,
+      "original": "Danghnaeuz baenz lottery, gij gyaeuj ndeu mwngz guh dwg gijmaz?",
+      "propuesta": "Danghnaeuz cungj caijbiu, gij gyaeuj ndeu mwngz guh dwg gijmaz?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 109,
+      "original": "Gijmaz ceiq hawj mwngz horny?",
+      "propuesta": "Gijmaz ceiq hawj mwngz miz singq sim?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 110,
+      "original": "Gij mwngz ceiq laeng caet dwg gijmaz? Mwngz caet baenzlawz?",
+      "propuesta": "Gij mwngz ceiqlaeng laeg aeu dwg gijmaz? Mwngz laeg aeu baenzlawz?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 111,
+      "original": "Gij mwngz ceiq laeng search gwnz dinhvah dwg gijmaz?",
+      "propuesta": "Gij mwngz ceiqlaeng ra gwnz dinhvah dwg gijmaz?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 115,
+      "original": "Danghnaeuz youq gwnz daiz daengh meh mwngz raen vibrator, mwngz guh baenzlawz?",
+      "propuesta": "Danghnaeuz youq gwnz daiz henz congz meh mwngz raen doxgaiq singq ndoengh, mwngz guh baenzlawz?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 116,
+      "original": "Danghnaeuz youq nightclub raen meh mwngz, mwngz guh baenzlawz?",
+      "propuesta": "Danghnaeuz youq yehcwngz raen meh mwngz, mwngz guh baenzlawz?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 117,
+      "original": "Danghnaeuz mbouj sim fat nude haeuj gyoengq class/hong youh delete mbouj ndaej, mwngz guh baenzlawz?",
+      "propuesta": "Danghnaeuz mbouj sim fat aen duab ndang lumj haeuj gyoengq banj roxnaeuz hong youh cawz mbouj ndaej, mwngz guh baenzlawz?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 119,
+      "original": "Danghnaeuz ngoenz ndeu mwngz bienq opposite gender, mwngz guh gijmaz?",
+      "propuesta": "Danghnaeuz ngoenz ndeu mwngz bienq singq dangj, mwngz guh gijmaz?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 120,
+      "original": "Danghnaeuz doiqgvan beixnuengx mwngz siengj lig mwngz, mwngz guh baenzlawz?",
+      "propuesta": "Danghnaeuz doiqceij beixnuengx mwngz siengj guh doiqceij caeuq mwngz, mwngz guh baenzlawz?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 122,
+      "original": "Danghnaeuz bouxlawz gijmaz daj simiz ceiq hung mwngz, danghnaeuz mwngz mbouj hawj de 70,000 yenz, mwngz guh baenzlawz?",
+      "propuesta": "Danghnaeuz boux ndeu naeuz mwngz mbouj hawj de 57,000 yenz de couh gangj ok simiz ceiq hung mwngz, mwngz guh baenzlawz?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 123,
+      "original": "Danghnaeuz vunz gangj mwngz yaek miz triplets, mwngz guh baenzlawz?",
+      "propuesta": "Danghnaeuz vunz gangj mwngz yaek seng sam lwg caemh baez, mwngz guh baenzlawz?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 124,
+      "original": "Danghnaeuz mwngz cij rox baez, mwngz caengz mbouj rox couh caeuq cousin gyae ninz gvaq, mwngz guh baenzlawz?",
+      "propuesta": "Danghnaeuz mwngz cij rox bonjfaenh mbouj rox cungj caeuq boux beixnuengxbiuj song daih doxej gvaq, mwngz guh baenzlawz?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 126,
+      "original": "Danghnaeuz vunz hawj mwngz 35,000 yenz vih gwnz naj 100 boux guh striptease, mwngz guh baenzlawz?",
+      "propuesta": "Danghnaeuz vunz hawj mwngz 28,500 yenz vih gwnz naj 100 boux diuq fwen cuet buh, mwngz guh baenzlawz?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 128,
+      "original": "Danghnaeuz doiqgvan aeu mwngz tattoo mingz de, mwngz guh baenzlawz?",
+      "propuesta": "Danghnaeuz doiqceij aeu mwngz ndaemq mingz de gwnz ndang, mwngz guh baenzlawz?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 129,
+      "original": "Danghnaeuz gyaeuj ndeu bae ranz bohmeh doiqgvan couh blockage toilet, mwngz guh baenzlawz?",
+      "propuesta": "Danghnaeuz baez daih'it bae ranz bohmeh doiqceij couh daemz aen gvanq, mwngz guh baenzlawz?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 130,
+      "original": "Mwngz ceiq siengj hawj player lawz yaep bak dingz ndeu?",
+      "propuesta": "Mwngz ceiq siengj hawj boux cawz youzgiq lawz byaij bak dingz ndeu?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 131,
+      "original": "Player lawz yinggai gaenj youq zoo?",
+      "propuesta": "Boux cawz youzgiq lawz hab gaenj youq aen yienz doenghduz?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 132,
+      "original": "Giz ndangdaej lawz ceiq hawj mwngz horny?",
+      "propuesta": "Giz ndangdaej lawz ceiq hawj mwngz miz singq sim?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 133,
+      "original": "Bouxlawz youq gizneix mwngz yienz sacrifice vih gouq gyoengq dangj?",
+      "propuesta": "Bouxlawz youq gizneix mwngz nguh hawj de dai vih gouq gyoengqwnq?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 134,
+      "original": "Mwngz doiq threesome baenzlawz?",
+      "propuesta": "Mwngz nyinhnaeuz sam boux caemh doxej baenzlawz?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 135,
+      "original": "---- ceiq siengj meiz gawq cungj aeu end caeuq insult, roxnaeuz meiz gawq cungj burp? Danghnaeuz caiz loek, gwn",
+      "propuesta": "---- ceiq siengj moix geiq vah cungj aeu caeuq vah ma sat, roxnaeuz moix geiq vah cungj aeu ek heiq? Danghnaeuz cai loek, gwn."
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 137,
+      "original": "Camnangz lawz ndaw game neix mwngz ceiq lau ndaej?",
+      "propuesta": "Daezcam lawz ndaw youzgiq neix mwngz ceiq lau ndaej?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 138,
+      "original": "Mwngz siengj miz superpower gijmaz?",
+      "propuesta": "Mwngz siengj miz bonjsaeh geizgvaiz gijmaz?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 140,
+      "original": "Mwngz gyaez cungj porno lawz?",
+      "propuesta": "Mwngz gyaez loih dienyingj singq lawz?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 141,
+      "original": "Ndaw gyoengq player, mwngz nyinhnaeuz bouxlawz penis hung ceiq, iq ceiq, yawj vaih ceiq?",
+      "propuesta": "Ndaw gyoengq cawz youzgiq, mwngz nyinhnaeuz bouxlawz viz hung ceiq, iq ceiq, yakyawj ceiq?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 144,
+      "original": "Mwngz yienz caeuq doiqgvan faen vih 7,000,000 yenz?",
+      "propuesta": "Mwngz nguh caeuq doiqceij faen vih 5,700,000 yenz mbouj?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 145,
+      "original": "Diuj ok player mwngz nyinhnaeuz ndangdaej ceiq ndei, roxnaeuz gwn 3 ca",
+      "propuesta": "Diuj ok boux cawz youzgiq mwngz nyinhnaeuz ndangdaej ceiq ndei, roxnaeuz gwn 3 bak."
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 147,
+      "original": "Danghnaeuz ndaej gangj gijmaz cungj hawj lauxbanj mbouj miz hậu quả, mwngz gangj gijmaz?",
+      "propuesta": "Danghnaeuz ndaej gangj gijmaz cungj hawj lauxbanj mbouj miz gij goj, mwngz gangj gijmaz?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 148,
+      "original": "Danghnaeuz ngoenz ndeu mwngz ndaej dang player boux ndeu, mwngz dang bouxlawz?",
+      "propuesta": "Danghnaeuz ngoenz ndeu mwngz ndaej guh boux cawz youzgiq ndeu, mwngz guh bouxlawz?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 149,
+      "original": "Danghnaeuz ndaej aeu duz sat lawz cungj baenz pet, mwngz aeu gijmaz? Vih gijmaz?",
+      "propuesta": "Danghnaeuz ndaej ciengx duz doenghduz lawz cungj, mwngz aeu duzlawz? Vihmaz?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 150,
+      "original": "Danghnaeuz ndaej caeuq celeb bouxlawz sex, mwngz aeu bouxlawz?",
+      "propuesta": "Danghnaeuz ndaej caeuq boux mingzdaej lawz cungj doxej, mwngz aeu bouxlawz?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 151,
+      "original": "Danghnaeuz cienz senghozd cij ndaej gwn aen dish ndeu, mwngz aeu gijmaz?",
+      "propuesta": "Danghnaeuz cienz sengmingh cij ndaej gwn cungj gijgwn ndeu, mwngz aeu gijmaz?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 152,
+      "original": "Danghnaeuz youq dawjdoengh doxbaenz 3 ngoenz, mwngz dawz player lawz bae?",
+      "propuesta": "Danghnaeuz youq gwnz dawj mbouj miz vunz sam ngoenz, mwngz daiq boux cawz youzgiq lawz bae?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 153,
+      "original": "Danghnaeuz ex mwngz guh porno, mwngz yawj?",
+      "propuesta": "Danghnaeuz doiqceij gaeuq mwngz baij dienyingj singq, mwngz yawj mbouj?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 154,
+      "original": "Danghnaeuz ndaej date caeuq player ndeu, mwngz aeu bouxlawz?",
+      "propuesta": "Danghnaeuz ndaej rapyuek caeuq boux cawz youzgiq ndeu, mwngz aeu bouxlawz?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 155,
+      "original": "Danghnaeuz aeu hoj shop, mwngz cawx gijmaz?",
+      "propuesta": "Danghnaeuz aeu hai aen diemq, mwngz gai gijmaz?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 158,
+      "original": "Danghnaeuz aeu riz bakcij aen player ndeu, mwngz aeu bouxlawz?",
+      "propuesta": "Danghnaeuz aeu laep daengz nom boux cawz youzgiq ndeu, mwngz aeu bouxlawz?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 160,
+      "original": "Danghnaeuz aeu sex caeuq player ndeu, mwngz aeu bouxlawz? Vih gijmaz?",
+      "propuesta": "Danghnaeuz aeu doxej caeuq boux cawz youzgiq ndeu, mwngz aeu bouxlawz? Vihmaz?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 161,
+      "original": "Danghnaeuz moix boux mwngz caengz gyaeuh hawj mwngz 7 yenz, seizneix ndaej cawx gijmaz?",
+      "propuesta": "Danghnaeuz moix boux mwngz doxcup daengz singq sim gvaq hawj mwngz 5.7 yenz, seizneix cawx ndaej gijmaz?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 163,
+      "original": "Mwngz gwn cockroach vih 2,000 yenz? Miz geij cienz mwngz couh gwn?",
+      "propuesta": "Mwngz gwn duz maengsuih vih 1,700 yenz mbouj? Miz geij cienz mwngz cij gwn?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 164,
+      "original": "Mwngz gyaez hawj vunz anal sex?",
+      "propuesta": "Mwngz gyaez hawj vunz ej haeuj luegh hai mbouj?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 165,
+      "original": "Seiz sex, vunz caengz sput gwnz mwngz roxnaeuz mwngz sput gwnz vunz gvaq?",
+      "propuesta": "Seiz doxej, vunz fuiq gwnz ndang mwngz roxnaeuz mwngz fuiq gwnz ndang vunz gvaq mbouj?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 166,
+      "original": "Mwngz caengz hawj hagdang expel gvaq?",
+      "propuesta": "Mwngz deng hagdangz caez ok gvaq mbouj?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 167,
+      "original": "Mwngz caengz hawj vunz caet ndaej yawj porno gvaq?",
+      "propuesta": "Mwngz deng vunz gyaep raen yawj dienyingj singq gvaq mbouj?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 168,
+      "original": "Mwngz caengz daj gij doxgaiq maz haeuj anus gvaq?",
+      "propuesta": "Mwngz dawz gij doxgaiq haeuj luegh hai gvaq mbouj?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 169,
+      "original": "Mwngz caengz yawj foto ex masturbate gvaq?",
+      "propuesta": "Mwngz yawj aen duab doiqceij gaeuq caeuq yungh fwngz guh singq bonjfaenh gvaq mbouj?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 170,
+      "original": "Danghnaeuz doiqgvan dwg porn actor, mwngz in mind?",
+      "propuesta": "Danghnaeuz doiqceij dwg boux baij dienyingj singq, mwngz mizmaz mbouj ndei sim mbouj?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 171,
+      "original": "Mwngz meiz baez ok toilet gonq cungj swi fwngz?",
+      "propuesta": "Mwngz moix baez ok gvanq gonq cungj swiq fwngz mbouj?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 172,
+      "original": "Mwngz piss ndaw fongz swi?",
+      "propuesta": "Mwngz swiqndang seiz ndwi mbouj?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 173,
+      "original": "Guh sex youq gunggunz hawj mwngz horny?",
+      "propuesta": "Doxej youq giz gunggungh hawj mwngz miz singq sim mbouj?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 174,
+      "original": "Mwngz yienz tattoo naj ---- vih 350,000 yenz?",
+      "propuesta": "Mwngz nguh ndaemq naj ---- gwnz ndang bonjfaenh vih 285,000 yenz mbouj?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 175,
+      "original": "Mwngz yienz swallows semen boux mbouj rox vih 3,500 yenz? Geij cienz couh ndaej?",
+      "propuesta": "Mwngz gamj glwn namxcingq boux mbouj rox vih 2,850 yenz mbouj? Geij cienz couh ndaej?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 176,
+      "original": "Mwngz yienz caeuq doiqgvan baengyoux ndeu sex?",
+      "propuesta": "Mwngz nguh caeuq doiqceij baengyoux ndeu doxej mbouj?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 177,
+      "original": "Mwngz yienz caeuq boux doengz sex bonjfaenh sex?",
+      "propuesta": "Mwngz nguh caeuq boux doengz singq bonjfaenh doxej mbouj?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 179,
+      "original": "Bae party: bouxlawz ninz gyaeuj, bouxlawz alcohol poisoning, bouxlawz sex caeuq host?",
+      "propuesta": "Bae hwh caez: bouxlawz ninz gyaeuj, bouxlawz gwn laeuj maeu daengz duh, bouxlawz caeuq boux ban hwh doxej?"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "verdades",
+      "indice": 180,
+      "original": "Mwngz yawj porno?",
+      "propuesta": "Mwngz yawj dienyingj singq mbouj?"
     }
   ],
   "siguiente": [
     "non_ios",
-    "verdades",
+    "retos",
     0
   ]
 }
