@@ -310,6 +310,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           299
         ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
+        ]
       ]
     },
     "non_ios": {}
@@ -2169,11 +2175,53 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 209,
       "original": "螢幕",
       "propuesta": "投影布幕"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "impostorSimilares",
+      "indice": 10,
+      "original": "壁毯",
+      "propuesta": "滿鋪地毯"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "impostorSimilares",
+      "indice": 48,
+      "original": "望遠鏡",
+      "propuesta": "雙筒望遠鏡"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "impostorSimilares",
+      "indice": 60,
+      "original": "可可飲料",
+      "propuesta": "可可粉"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "impostorSimilares",
+      "indice": 93,
+      "original": "麻花捲",
+      "propuesta": "吉拿棒"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "impostorSimilares",
+      "indice": 119,
+      "original": "攝影記者",
+      "propuesta": "攝影師"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "impostorSimilares",
+      "indice": 270,
+      "original": "叫車服務",
+      "propuesta": "網約車"
     }
   ],
   "siguiente": [
-    "ios",
-    "impostorSimilares",
+    "non_ios",
+    "rules",
     0
   ]
 }
