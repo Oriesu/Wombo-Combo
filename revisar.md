@@ -298,7 +298,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          539
+          599
         ]
       ]
     },
@@ -11056,12 +11056,411 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 539,
       "original": "ⵓⵔ ⵊⵊⵉⵏ ⵙⵎⵔⵙⵖ tampon ⵓⴳⴳⴰⵔ ⵏ 12 h",
       "propuesta": "ⵓⵔ ⵊⵊⵉⵏ ⵙⵎⵔⵙⵖ tampon ⵓⴳⴳⴰⵔ ⵏ 12 ⵙⴰⵄⴰⵜ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "yoNuncaFrases",
+      "indice": 540,
+      "original": "ⵓⵔ ⵊⵊⵉⵏ ⵙⵎⵔⵙⵖ pregnancy test",
+      "propuesta": "ⵓⵔ ⵊⵊⵉⵏ ⵙⵎⵔⵙⵖ test ⵏ ⵍⵃⴱⵍ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "yoNuncaFrases",
+      "indice": 541,
+      "original": "ⵓⵔ ⵊⵊⵉⵏ ⵙⵎⵔⵙⵖ sanitary pad ⵓⴳⴳⴰⵔ ⵏ 1 day",
+      "propuesta": "ⵓⵔ ⵊⵊⵉⵏ ⵙⵎⵔⵙⵖ ⵏⴰⴼⵙ serviette hygiénique ⵓⴳⴳⴰⵔ ⵏ ⵢⴰⵏ ⵡⴰⵙⵙ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "yoNuncaFrases",
+      "indice": 542,
+      "original": "ⵓⵔ ⵊⵊⵉⵏ ⵙⵎⵔⵙⵖ photo ⵜⴰⵇⴱⵓⵔⵜ ⴰⵛⴽⵓ ⴳ photos ⵜⵉⵎⴰⵢⵏⵓⵜⵉⵏ ⴱⴰⵏⵖ ⵉⵅⵛⵏ ⵓⴳⴳⴰⵔ.",
+      "propuesta": "ⵓⵔ ⵊⵊⵉⵏ ⵙⵎⵔⵙⵖ ⵜⴰⵡⵍⴰⴼⵜ ⵜⴰⵇⴱⵓⵔⵜ ⴰⵛⴽⵓ ⴳ ⵜⵡⵍⴰⴼⵉⵏ ⵜⵉⵎⴰⵢⵏⵓⵜⵉⵏ ⴱⴰⵏⴻⵖ ⵉⵅⵛⵏ ⵓⴳⴳⴰⵔ."
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "yoNuncaFrases",
+      "indice": 543,
+      "original": "ⵓⵔ ⵊⵊⵉⵏ ⵙⵎⵔⵙⵖ oven ⴰⵎⵎ storage.",
+      "propuesta": "ⵓⵔ ⵊⵊⵉⵏ ⵙⵎⵔⵙⵖ ⴰⴼⵔⵔⴰⵏ ⵃⵎⴰ ⴰⴷ ⵃⵔⵣⵖ ⴳⵉⵙ ⵜⵉⵖⴰⵡⵙⵉⵡⵉⵏ."
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "yoNuncaFrases",
+      "indice": 544,
+      "original": "ⵓⵔ ⵊⵊⵉⵏ ⵙⵎⵔⵙⵖ muscle soreness ⴰⵎⵎ excuse ⴰⴼ ⴰⴷ ⵓⵔ ⵎⵓⵜⵜⵉⵖ ⴰⵙⵙ ⴽⴰⵎⵍ.",
+      "propuesta": "ⵓⵔ ⵊⵊⵉⵏ ⵙⵎⵔⵙⵖ ⵓⵇⵇⵔⴰⵃ ⵏ ⵍⵄⴹⵍⴰⵜ ⴷⴼⴼⵉⵔ sport ⴷ ⵙⵙⴻⴱⴱⴰ ⵃⵎⴰ ⵓⵔ ⵃⵔⵔⴽⵖ ⴰⵙⵙ ⴽⴰⵎⵍ."
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "yoNuncaFrases",
+      "indice": 546,
+      "original": "ⵓⵔ ⵊⵊⵉⵏ ⵙⵎⵔⵙⵖ vibrator",
+      "propuesta": "ⵓⵔ ⵊⵊⵉⵏ ⵙⵎⵔⵙⵖ vibromasseur"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "yoNuncaFrases",
+      "indice": 547,
+      "original": "ⵓⵔ ⵊⵊⵉⵏ ⵙⵎⵔⵙⵖ ⵢⴰⵏ ⵡⴰⵡⴰⵍ ⵍⵍⵉ ⵓⵔ ⵙⵙⵉⵏⵖ ⵎⵍⵉⵃ meaning ⵏⵏⵙ ⴰⵔ ⵄⵔⴹⵖ ⴰⴷ ⴱⴰⵏⵖ smarter.",
+      "propuesta": "ⵓⵔ ⵊⵊⵉⵏ ⵙⵎⵔⵙⵖ ⵢⴰⵏ ⵡⴰⵡⴰⵍ ⵏⵏⴰ ⵓⵔ ⵙⵙⵉⵏⵖ ⵎⵍⵉⵃ ⵍⵎⴰⵄⵏⴰ ⵏⵏⵙ ⴰⵔ ⵄⵔⴹⵖ ⴰⴷ ⴱⴰⵏⴻⵖ ⴷⴽⵉ ⵓⴳⴳⴰⵔ."
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "yoNuncaFrases",
+      "indice": 548,
+      "original": "ⵓⵔ ⵊⵊⵉⵏ ⵣⵏⵣⵖ drugs",
+      "propuesta": "ⵓⵔ ⵊⵊⵉⵏ ⵣⵏⵣⵖ drogues"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "yoNuncaFrases",
+      "indice": 549,
+      "original": "ⵓⵔ ⵊⵊⵉⵏ ⵙⴰⴼⵔⵖ ⵖⵔ 10+ countries",
+      "propuesta": "ⵓⵔ ⵊⵊⵉⵏ ⵙⴰⴼⵔⵖ ⵙ ⵓⴳⴳⴰⵔ ⵏ 10 ⵜⵎⵉⵣⴰⵔ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "yoNuncaFrases",
+      "indice": 550,
+      "original": "ⵓⵔ ⵊⵊⵉⵏ ⵙⴰⴼⵔⵖ 1 hour+ ⴰⴼ sex",
+      "propuesta": "ⵓⵔ ⵊⵊⵉⵏ ⵙⴰⴼⵔⵖ ⵢⴰⵜ ⵙⴰⵄⴰ ⵏⵉⵖ ⵓⴳⴳⴰⵔ ⴽⴰⵏ ⵃⵎⴰ ⴰⴷ ⵙⴽⵔⵖ ⵍⵄⴰⵍⴰⵇⴰ ⵏ ⵍⵊⵉⵏⵙ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "yoNuncaFrases",
+      "indice": 551,
+      "original": "ⵓⵔ ⵊⵊⵉⵏ ⵥⵕⵖ ⵢⴰⵏ ⵙⴳ group ⴰⴷ naked",
+      "propuesta": "ⵓⵔ ⵊⵊⵉⵏ ⵥⵕⵖ ⵢⴰⵏ ⵙⴳ ⵓⴳⵔⴰⵡ ⴰⴷ ⴱⵍⴰ ⵉⵙⴻⵍⵙⴰ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "yoNuncaFrases",
+      "indice": 552,
+      "original": "ⵓⵔ ⵊⵊⵉⵏ ⵥⵕⵖ ⵢⴰⵏ ⵙⴳ parents ⵉⵏⵓ high",
+      "propuesta": "ⵓⵔ ⵊⵊⵉⵏ ⵥⵕⵖ ⵢⴰⵏ ⵙⴳ ⵉⵎⴰⵡⵍⴰⵏ ⵉⵏⵓ ⵉⵎⴹⵔⵓⴱ ⵙ drogues"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "yoNuncaFrases",
+      "indice": 554,
+      "original": "ⵓⵔ ⵊⵊⵉⵏ ⵥⵕⵖ ⴽⵔⴰ ⴰⵔ ⴰⵙ ⵇⵇⴰⵔⵏ «paella» ⴷ thinkⵖ ⵉⵙ ⴰⵢⴰ ⵉⵙⵙⴼⴽ ⴰⴷ ⵉⴳ crime.",
+      "propuesta": "ⵓⵔ ⵊⵊⵉⵏ ⵥⵕⵖ ⴽⵔⴰ ⴰⵔ ⴰⵙ ⵇⵇⴰⵔⵏ «ⵙⴻⴽⵙⵓ» ⵓ ⵅⴰⵎⵎⵎⴻⵖ ⵉⵙ ⴰⵢⴰ ⵉⵇⵇⴰⵏ ⴰⴷ ⵉⴳ ⵊⴰⵔⵉⵎⴰ."
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "yoNuncaFrases",
+      "indice": 555,
+      "original": "ⵓⵔ ⵊⵊⵉⵏ ⵥⵕⵖ gay porn",
+      "propuesta": "ⵓⵔ ⵊⵊⵉⵏ ⵥⵕⵖ porno gay"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "yoNuncaFrases",
+      "indice": 557,
+      "original": "ⵓⵔ ⵊⵊⵉⵏ ⵥⵕⵖ summary ⵏ ⴼⵉⵍⵎ ⴰⵛⴽⵓ ⵜⴽⵙⵍⵖ ⴰⴷ ⵜ ⵥⵕⵖ ⴽⴰⵎⵍ.",
+      "propuesta": "ⵓⵔ ⵊⵊⵉⵏ ⵥⵕⵖ résumé ⵏ film ⴰⵛⴽⵓ ⵜⴽⵙⵍⵖ ⴰⴷ ⵜ ⵥⵕⵖ ⴽⴰⵎⵍ."
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "yoNuncaFrases",
+      "indice": 558,
+      "original": "ⵓⵔ ⵊⵊⵉⵏ ⵥⵕⵖ same movie ⵓⴳⴳⴰⵔ ⵏ 10 times",
+      "propuesta": "ⵓⵔ ⵊⵊⵉⵏ ⵥⵕⵖ ⵏⴰⴼⵙ film ⵓⴳⴳⴰⵔ ⵏ 10 ⵜⵉⴽⴽⴰⵍ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "yoNuncaFrases",
+      "indice": 559,
+      "original": "ⵓⵔ ⵊⵊⵉⵏ ⴷⴷⵔⵖ abroad",
+      "propuesta": "ⵓⵔ ⵊⵊⵉⵏ ⵣⴷⵖⵖ ⴳ ⵜⵎⵓⵔⵜ ⵢⴰⴹⵏⵉⵏ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "yoNuncaFrases",
+      "indice": 560,
+      "original": "ⵓⵔ ⵊⵊⵉⵏ vomitⵖ ⵎⵏⵉⴷ crush ⵉⵏⵓ",
+      "propuesta": "ⵓⵔ ⵊⵊⵉⵏ ⵇⵢⵉⵖ ⵣⴷⴰⵜ ⵓⵎⴷⴰⵏ ⵏⵏⴰ ⵉⵢⵉ ⵉⵄⵊⴱⵏ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "yoNuncaFrases",
+      "indice": 561,
+      "original": "ⵓⵔ ⵊⵊⵉⵏ vomitⵖ ⵎⵉ ⵙⵙⵓⴷⵎⵖ ⵢⴰⵏ",
+      "propuesta": "ⵓⵔ ⵊⵊⵉⵏ ⵇⵢⵉⵖ ⵎⵉ ⵜⵜⵙⵙⵓⴷⵎⵖ ⵢⴰⵏ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "yoNuncaFrases",
+      "indice": 562,
+      "original": "ⵓⵔ ⵊⵊⵉⵏ vomitⵖ ⵏⵉⵖ peeⵖ ⵅⴼ friend",
+      "propuesta": "ⵓⵔ ⵊⵊⵉⵏ ⵇⵢⵉⵖ ⵏⵉⵖ ⴱⵓⵔⵔⵖ ⴼ ⵢⴰⵏ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "yoNuncaFrases",
+      "indice": 563,
+      "original": "ⵓⵔ ⵊⵊⵉⵏ vomitⵖ ⵅⴼ ⵢⴰⵏ ⵢⴰⴹⵏ",
+      "propuesta": "ⵓⵔ ⵊⵊⵉⵏ ⵇⵢⵉⵖ ⴼ ⵢⴰⵏ ⵢⴰⴹⵏⵉⵏ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "yoNuncaFrases",
+      "indice": 564,
+      "original": "ⵓⵔ ⵊⵊⵉⵏ returnⵖ ⵖⵔ ex ⵉⵏⵓ",
+      "propuesta": "ⵓⵔ ⵊⵊⵉⵏ ⵓⵖⴰⵍⵖ ⴷ ex ⵉⵏⵓ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "yoNuncaFrases",
+      "indice": 565,
+      "original": "ⵓⵔ ⵊⵊⵉⵏ ⴽⴽⵙⵖ penis stained ⴷⴼⴼⵉⵔ anal sex",
+      "propuesta": "ⵓⵔ ⵊⵊⵉⵏ ⵙⵙⵓⴼⴼⵖⵖ ⵍⵄⴰⵡⵔⴰ ⵏ ⵓⵔⴳⴰⵣ ⵉⵏⵓ ⵉⵎⵚⵅⵏ ⴷⴼⴼⵉⵔ ⵍⵄⴰⵍⴰⵇⴰ ⵏ ⵍⵊⵉⵏⵙ ⵙⴳ ⵜⵇⴱⴰ ⵏ ⵜⴻⵔⵎⴰ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "yoNuncaFrases",
+      "indice": 566,
+      "original": "ⵓⵔ ⵊⵊⵉⵏ ⴰⴷ ⵙⵙⵓⴷⵎⵖ ⵙ ⵓⵙⵎⴰⵎ ⴰⵎⵔⴰⵔⴰ ⴳ ⵓⵣⵍⵎⴰⴹ ⵉⵏⵓ",
+      "propuesta": "ⵓⵔ ⵔⴰⴷ ⵜⵎⵙⴷⵎⴷⵖ ⵊⵊⵉⵏ ⵙ ⵜⴰⵢⵔⵉ ⴷ ⵓⵎⵓⵔⴰⵔ ⴳ ⵓⵣⵍⵎⴰⴹ ⵉⵏⵓ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "yoNuncaFrases",
+      "indice": 567,
+      "original": "ⵓⵔ ⵊⵊⵉⵏ ⵙⵙⵉⵡⴹⵖ hookup ⵉ friend",
+      "propuesta": "ⵓⵔ ⵊⵊⵉⵏ ⵄⴰⵡⵏⵖ ⴰⵎⴷⴷⴰⴽⴽⵯⵍ ⴰⴷ ⵢⴰⴼ ⵢⴰⵏ ⵏⵏⴰ ⴷⵉⴷ ⵔⴰⴷ ⵉⵎⵙⵓⴷⵎ ⵙ ⵜⴰⵢⵔⵉ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "yoNuncaFrases",
+      "indice": 568,
+      "original": "ⵓⵔ ⵊⵊⵉⵏ ⴼⴽⵖ fake phone number ⵉ ⵢⴰⵏ",
+      "propuesta": "ⵓⵔ ⵊⵊⵉⵏ ⴼⴽⵉⵖ ⵢⴰⵏ ⵓⵎⴹⴰⵏ ⵏ ⵜⵉⵍⵉⵖⵔⵉ ⵉⵣⵣⵢⴼⵏ ⵉ ⵢⴰⵏ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "yoNuncaFrases",
+      "indice": 569,
+      "original": "ⵓⵔ ⵊⵊⵉⵏ ⵏⵏⵉⵖ ⵉ child secret ⵏ Santa/Tooth Fairy ⵏⵉⵖ similar",
+      "propuesta": "ⵓⵔ ⵊⵊⵉⵏ ⵉⵏⵉⵖ ⵉ ⵓⵡⵛⵉⵔ ⵜⵉⴷⵜ ⴼ Père Noël, petite souris ⵏ ⵙⵏⴰⵏ ⵏⵉⵖ ⴽⵔⴰ ⴰⵎ ⴰⵢⴰ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "yoNuncaFrases",
+      "indice": 570,
+      "original": "ⵓⵔ ⵊⵊⵉⵏ lieⵖ ⵉ new partner ⵅⴼ sexual experiences ⵉⵏⵓ",
+      "propuesta": "ⵓⵔ ⵊⵊⵉⵏ ⴽⴷⴷⴱⵖ ⵉ ⵓⵎⴷⴷⴰⴽⴽⵯⵍ ⵏ ⵜⴰⵢⵔⵉ ⵉⵏⵓ ⴰⵎⴰⵢⵏⵓ ⴼ ⵜⵉⵊⵔⵉⴱⵉⵏ ⵏ ⵍⵊⵉⵏⵙ ⵉⵏⵓ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "yoNuncaFrases",
+      "indice": 571,
+      "original": "ⵓⵔ ⵊⵊⵉⵏ ⵎⵓⵇⵇⵓⵍⵖ butt ⵏ ⵢⴰⵏ ⵙⴳ group",
+      "propuesta": "ⵓⵔ ⵊⵊⵉⵏ ⵎⵓⵇⵇⵓⵍⵖ ⵜⴻⵔⵎⴰ ⵏ ⵢⴰⵏ ⵙⴳ ⵓⴳⵔⴰⵡ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "yoNuncaFrases",
+      "indice": 572,
+      "original": "ⵓⵔ ⵊⵊⵉⵏ ⵖⵥⵖ butt ⵏ ⵢⴰⵏ",
+      "propuesta": "ⵓⵔ ⵊⵊⵉⵏ ⵖⵥⵖ ⵜⴻⵔⵎⴰ ⵏ ⵢⴰⵏ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "yoNuncaFrases",
+      "indice": 573,
+      "original": "ⵓⵔ ⵊⵊⵉⵏ ⵅⴱⴰⵖ smoking ⵉ ⵢⴰⵏ",
+      "propuesta": "ⵓⵔ ⵊⵊⵉⵏ ⴼⴼⵔⵖ ⴼ ⵢⴰⵏ ⵉⵙ ⵜⵜⴽⵎⵉⵖ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "yoNuncaFrases",
+      "indice": 574,
+      "original": "ⵓⵔ ⵊⵊⵉⵏ ⵙⵙⵉⵡⴹⵖ ⵢⴰⵏ ⵖⵔ orgasm",
+      "propuesta": "ⵓⵔ ⵊⵊⵉⵏ ⵙⵙⵉⵡⴹⵖ ⵢⴰⵏ ⵙ orgasme"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "yoNuncaFrases",
+      "indice": 575,
+      "original": "ⵓⵔ ⵊⵊⵉⵏ ⵔⴰⵔⵖ 'ⴽⵉⵢⵢⵉ ⴷⴰⵖ' ⵉ waiter ⵎⵉ ⵉⵏⵏⴰ 'ⴱⵙⵙⵃⴰ'",
+      "propuesta": "ⵓⵔ ⵊⵊⵉⵏ ⵔⵔⵉⵖ «ⴽⵉⵢⵢⵉ ⴷⴰⵖ» ⵉ serveur ⵎⵉ ⵉⵏⵏⴰ «ⴱ ⵚⵚⴰⵃⴰ»"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "yoNuncaFrases",
+      "indice": 576,
+      "original": "ⵓⵔ ⵊⵊⵉⵏ ⴽⵙⵉⵖ crush ⵏ friend",
+      "propuesta": "ⵓⵔ ⵊⵊⵉⵏ ⴽⴽⵙⵉⵖ ⵉ ⵓⵎⴷⴷⴰⴽⴽⵯⵍ ⵢⴰⵏ ⵏⵏⴰ ⴷⵉⴷ ⵉⵙⵙⴰⵡⴰⵍ ⵙ ⵏⵉⵢⵜ ⵏ ⵜⴰⵢⵔⵉ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "yoNuncaFrases",
+      "indice": 577,
+      "original": "ⵓⵔ ⵊⵊⵉⵏ ⵙⵙⵏⵙⵖ hair ⵉ ⵢⴰⵏ ⵎⵉ vomitⵏ",
+      "propuesta": "ⵓⵔ ⵊⵊⵉⵏ ⵟⵟⴼⵖ ⴰⵣⴰⵔ ⵉ ⵢⴰⵏ ⵎⵉ ⵜⵜⵉⵇⵢⵉ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "yoNuncaFrases",
+      "indice": 578,
+      "original": "ⵓⵔ ⵊⵊⵉⵏ ⵟⵟⴼⵖ penis ⵉ ⵢⴰⵏ ⵎⵉ peeⵏ",
+      "propuesta": "ⵓⵔ ⵊⵊⵉⵏ ⵟⵟⴼⵖ ⵍⵄⴰⵡⵔⴰ ⵏ ⵓⵔⴳⴰⵣ ⵏ ⵢⴰⵏ ⵎⵉ ⵜⵜⴱⵓⵔⵔ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "yoNuncaFrases",
+      "indice": 579,
+      "original": "ⵓⵔ ⵊⵊⵉⵏ flirtⵖ ⵙ manipulation ⴰⴼ ⴰⴷ ⴽⵙⴱⵖ ⴽⵔⴰ",
+      "propuesta": "ⵓⵔ ⵊⵊⵉⵏ ⵙⴰⵡⵍⵖ ⴷ ⵢⴰⵏ ⵙ ⵏⵉⵢⵜ ⵏ ⵜⴰⵢⵔⵉ ⴽⴰⵏ ⵃⵎⴰ ⴰⴷ ⴰⴼⵖ ⴽⵔⴰ ⵙⴳⵙ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "yoNuncaFrases",
+      "indice": 580,
+      "original": "ⵓⵔ ⵊⵊⵉⵏ ⵙⴽⵔⵖ sex ⴷ virgin",
+      "propuesta": "ⵓⵔ ⵊⵊⵉⵏ ⵙⴽⵔⵖ ⵍⵄⴰⵍⴰⵇⴰ ⵏ ⵍⵊⵉⵏⵙ ⴷ ⵢⴰⵏ ⵉⴳⴰⵏ ⵄⴰⴷⵔⵉ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "yoNuncaFrases",
+      "indice": 581,
+      "original": "ⵓⵔ ⵊⵊⵉⵏ ⵙⴽⵔⵖ sex ⴷ 2+ people ⴳ same day",
+      "propuesta": "ⵓⵔ ⵊⵊⵉⵏ ⵙⴽⵔⵖ ⵍⵄⴰⵍⴰⵇⴰ ⵏ ⵍⵊⵉⵏⵙ ⴷ ⵓⴳⴳⴰⵔ ⵏ ⵢⴰⵏ ⵓⵎⴷⴰⵏ ⴳ ⵏⴰⴼⵙ ⵡⴰⵙⵙ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "yoNuncaFrases",
+      "indice": 582,
+      "original": "ⵓⵔ ⵊⵊⵉⵏ ⵙⴽⵔⵖ sex ⵎⵉ ⵉⵍⵍⴰⵏ people around; cat counts",
+      "propuesta": "ⵓⵔ ⵊⵊⵉⵏ ⵙⴽⵔⵖ ⵍⵄⴰⵍⴰⵇⴰ ⵏ ⵍⵊⵉⵏⵙ ⵎⵉ ⵍⵍⴰⵏ ⵡⵉⵢⵢⴰⴹ ⵇⵔⵉⴱ (ⴰⵎⵓⵛⵛ ⵉⵃⵙⴱ)"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "yoNuncaFrases",
+      "indice": 583,
+      "original": "ⵓⵔ ⵊⵊⵉⵏ ⵙⴽⵔⵖ sex ⴳ shower",
+      "propuesta": "ⵓⵔ ⵊⵊⵉⵏ ⵙⴽⵔⵖ ⵍⵄⴰⵍⴰⵇⴰ ⵏ ⵍⵊⵉⵏⵙ ⴳ douche"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "yoNuncaFrases",
+      "indice": 584,
+      "original": "ⵓⵔ ⵊⵊⵉⵏ ⵙⴽⵔⵖ sex ⴳ missionary position",
+      "propuesta": "ⵓⵔ ⵊⵊⵉⵏ ⵙⴽⵔⵖ ⵍⵄⴰⵍⴰⵇⴰ ⵏ ⵍⵊⵉⵏⵙ ⴳ position du missionnaire"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "yoNuncaFrases",
+      "indice": 585,
+      "original": "ⵓⵔ ⵊⵊⵉⵏ ⵙⴽⵔⵖ sex ⴳ public transport",
+      "propuesta": "ⵓⵔ ⵊⵊⵉⵏ ⵙⴽⵔⵖ ⵍⵄⴰⵍⴰⵇⴰ ⵏ ⵍⵊⵉⵏⵙ ⴳ transport public"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "yoNuncaFrases",
+      "indice": 586,
+      "original": "ⵓⵔ ⵊⵊⵉⵏ ⵙⴽⵔⵖ sex ⵎⵉ ⵓⵔ ⵍⵍⵉⵖ ⵔⵉⵖ ⴰⴽⴽⵯ",
+      "propuesta": "ⵓⵔ ⵊⵊⵉⵏ ⵙⴽⵔⵖ ⵍⵄⴰⵍⴰⵇⴰ ⵏ ⵍⵊⵉⵏⵙ ⴱⵍⴰ ⵔⴹⴰ ⵉⵏⵓ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "yoNuncaFrases",
+      "indice": 587,
+      "original": "ⵓⵔ ⵊⵊⵉⵏ ⴳⴳⴰⵏⵖ ⴷ ⵢⴰⵏ ⴳ first date",
+      "propuesta": "ⵓⵔ ⵊⵊⵉⵏ ⵙⴽⵔⵖ ⵍⵄⴰⵍⴰⵇⴰ ⵏ ⵍⵊⵉⵏⵙ ⴷ ⵢⴰⵏ ⴳ rendez-vous ⴰⵎⵣⵡⴰⵔⵓ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "yoNuncaFrases",
+      "indice": 588,
+      "original": "ⵓⵔ ⵊⵊⵉⵏ ⴳⴳⴰⵏⵖ ⴷ ⵢⴰⵏ ⵙⵙⵏⵖ ⴳ Tinder",
+      "propuesta": "ⵓⵔ ⵊⵊⵉⵏ ⵙⴽⵔⵖ ⵍⵄⴰⵍⴰⵇⴰ ⵏ ⵍⵊⵉⵏⵙ ⴷ ⵢⴰⵏ ⵙⵙⵏⵖ ⴳ Tinder"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "yoNuncaFrases",
+      "indice": 589,
+      "original": "ⵓⵔ ⵊⵊⵉⵏ ⴳⴳⴰⵏⵖ ⴷ ⵢⴰⵏ ⵓⵔ ⵙⵙⵉⵏⵖ ⵉⵙⵎ ⵏⵏⵙ",
+      "propuesta": "ⵓⵔ ⵊⵊⵉⵏ ⵙⴽⵔⵖ ⵍⵄⴰⵍⴰⵇⴰ ⵏ ⵍⵊⵉⵏⵙ ⴷ ⵢⴰⵏ ⴱⵍⴰ ⵎⴰ ⵙⵙⵉⵏⵖ ⵉⵙⵎ ⵏⵏⵙ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "yoNuncaFrases",
+      "indice": 590,
+      "original": "ⵓⵔ ⵊⵊⵉⵏ ⴳⴳⴰⵏⵖ ⴷ best friend ⵉⵏⵓ",
+      "propuesta": "ⵓⵔ ⵊⵊⵉⵏ ⵙⴽⵔⵖ ⵍⵄⴰⵍⴰⵇⴰ ⵏ ⵍⵊⵉⵏⵙ ⴷ ⵓⵎⴷⴷⴰⴽⴽⵯⵍ ⵉⵏⵓ ⵏⵏⴰ ⵃⵎⵍⵖ ⵓⴳⴳⴰⵔ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "yoNuncaFrases",
+      "indice": 591,
+      "original": "ⵓⵔ ⵊⵊⵉⵏ ⴳⴳⴰⵏⵖ ⴷ stranger",
+      "propuesta": "ⵓⵔ ⵊⵊⵉⵏ ⵙⴽⵔⵖ ⵍⵄⴰⵍⴰⵇⴰ ⵏ ⵍⵊⵉⵏⵙ ⴷ ⵢⴰⵏ ⵓⵔ ⵙⵙⵉⵏⵖ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "yoNuncaFrases",
+      "indice": 592,
+      "original": "ⵓⵔ ⵊⵊⵉⵏ ⵙⵙⵏⵙⵖ fart ⵎⵉ receiveⵖ oral sex",
+      "propuesta": "ⵓⵔ ⵊⵊⵉⵏ ⵃⴱⵙⵖ ⴰⴼⵟⵟⵓ ⵎⵉ ⵉⵢⵉ ⵙⴽⴰⵔⵏ ⵍⵄⴰⵍⴰⵇⴰ ⵏ ⵍⵊⵉⵏⵙ ⵙ ⵉⵎⵉ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "yoNuncaFrases",
+      "indice": 593,
+      "original": "ⵓⵔ ⵊⵊⵉⵏ ⴽⵙⵉⵖ ⴽⵔⴰ ⵍⵍⵉ loanⵏ ⵉ ⵢⴰⵏ ⴰⵎ ⵉⵏⵓ",
+      "propuesta": "ⵓⵔ ⵊⵊⵉⵏ ⵃⵔⵣⵖ ⴽⵔⴰ ⵏⵏⴰ ⵉⵢⵉ ⴷ ⵉⵔⴹⵍ ⵢⴰⵏ ⴰⵎ ⵡⵉⵏⵓ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "yoNuncaFrases",
+      "indice": 594,
+      "original": "ⵓⵔ ⵊⵊⵉⵏ registerⵖ ⴳ gym ⴰⴼ ⴰⴷ flirtⵖ",
+      "propuesta": "ⵓⵔ ⵊⵊⵉⵏ ⵜⵡⴰⵔⵓⵖ ⴳ salle de sport ⵃⵎⴰ ⴰⴷ ⵙⴰⵡⵍⵖ ⴷ ⵢⴰⵏ ⵙ ⵏⵉⵢⵜ ⵏ ⵜⴰⵢⵔⵉ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "yoNuncaFrases",
+      "indice": 595,
+      "original": "ⵓⵔ ⵊⵊⵉⵏ registerⵖ ⴳ gym ⴷ ⴷⴷⵓⵖ ⴷⴷⴰⵡ ⵏ 5 ⵜⵉⴽⴽⴰⵍ.",
+      "propuesta": "ⵓⵔ ⵊⵊⵉⵏ ⵜⵡⴰⵔⵓⵖ ⴳ salle de sport ⵓ ⴷⴷⵉⵖ ⴷⴷⴰⵡ ⵙⵎⵎⵓⵙ ⵜⵉⴽⴽⴰⵍ."
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "yoNuncaFrases",
+      "indice": 596,
+      "original": "ⵓⵔ ⵊⵊⵉⵏ regretⵖ person ⵍⵍⵉ ⵅⴼⵙ ⴽⴽⵙⵖ virginity",
+      "propuesta": "ⵓⵔ ⵊⵊⵉⵏ ⵏⴷⵎⵖ ⴼ ⵎⴰⵏ ⵡⴰ ⴷⵉⴷ ⴹⵢⵢⵄⵖ ⵍⵄⵓⴷⵔⵉⵢⴰ ⵉⵏⵓ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "yoNuncaFrases",
+      "indice": 597,
+      "original": "ⵓⵔ ⵊⵊⵉⵏ regretⵖ breakup ⴷ partner",
+      "propuesta": "ⵓⵔ ⵊⵊⵉⵏ ⵏⴷⵎⵖ ⴼ ⵎⴰ ⴱⴹⵉⵖ ⴷ ⵓⵎⴷⴷⴰⴽⴽⵯⵍ ⵏ ⵜⴰⵢⵔⵉ ⵉⵏⵓ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "yoNuncaFrases",
+      "indice": 598,
+      "original": "ⵓⵔ ⵊⵊⵉⵏ regretⵖ message ⵍⵍⵉ ⵢⵓⵣⵏⵖ ⴰⵙⵙⴰ. ⴰⵊⵊ phone ⴷ ⵓⵔ ⵜⴳⴳⴰⴷ silly",
+      "propuesta": "ⵓⵔ ⵊⵊⵉⵏ ⵏⴷⵎⵖ ⴼ ⵜⴰⴱⵔⴰⵜ ⵏⵏⴰ ⴰⵣⵏⵖ ⴰⵙⵙⴰ. ⴰⵊⵊ ⵜⵉⵍⵉⵖⵔⵉ ⵓ ⵃⴱⵙ ⵍⵃⵎⴰⵇⵜ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "yoNuncaFrases",
+      "indice": 599,
+      "original": "ⵓⵔ ⵊⵊⵉⵏ regretⵖ tattoo",
+      "propuesta": "ⵓⵔ ⵊⵊⵉⵏ ⵏⴷⵎⵖ ⴼ tatouage"
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    540
+    600
   ]
 }
 <!-- AUDIT-END -->
