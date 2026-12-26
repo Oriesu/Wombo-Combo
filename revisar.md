@@ -352,6 +352,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           283
         ]
+      ],
+      "equipos": [
+        [
+          0,
+          128
+        ]
       ]
     }
   },
@@ -5969,11 +5975,137 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 282,
       "original": "同大家揀嘅人單獨待5分鐘，唔係就飲3啖",
       "propuesta": "同大家揀嘅人單獨相處5分鐘，唔係就飲3啖"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "equipos",
+      "indice": 2,
+      "original": "----，你嘅命運交畀隊友：你哋隊每有一部爆Mon或者屏幕爛咗嘅手機，你就飲1啖",
+      "propuesta": "----，你嘅命運交畀隊友：你哋隊每有一部爆 mon 或者 mon 刮花咗嘅手機，你就飲1啖"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "equipos",
+      "indice": 4,
+      "original": "----，喺你哋隊入面揀一個人飲一杯烈酒。如果佢拒絕，你哋隊輸呢輪。",
+      "propuesta": "----，喺你哋隊入面揀一個人飲一 shot。如果佢拒絕，你哋隊輸呢輪。"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "equipos",
+      "indice": 7,
+      "original": "----，你有1分鐘仔細睇另一隊嘅衫。同埋走，佢哋會根據造型準備6個問題。",
+      "propuesta": "----，你有1分鐘仔細睇另一隊嘅衫。之後離開，佢哋會根據自己嘅造型準備6條問題。答啱3條，你哋隊就贏。"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "equipos",
+      "indice": 17,
+      "original": "每隊派一人飲一杯烈酒。飲完後將杯倒扣，手指壓喺杯底上圍住杯轉5圈。",
+      "propuesta": "每隊派一人飲一 shot。飲完之後將杯倒扣，一隻手指按住杯底，圍住個杯行5個圈。最快完成嗰個贏。"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "equipos",
+      "indice": 51,
+      "original": "每隊揀一個代表行天橋。行得最冇型嗰個人所在嘅隊輸呢輪。",
+      "propuesta": "每隊揀一個代表行 catwalk。行得最冇型嗰個人所在嘅隊輸呢輪。"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "equipos",
+      "indice": 52,
+      "original": "每隊各派一人走房間，同埋將3樣嘢藏喺自己隊員身上。兩位代表蒙眼後有2分鐘搵出對方隊嘅嘢。",
+      "propuesta": "每隊揀一個代表離開房間，其他人喺自己隊員身上或者衫入面藏3樣嘢。代表蒙眼，用2分鐘搵對方隊藏嘅嘢。搵得最多嗰隊贏。"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "equipos",
+      "indice": 54,
+      "original": "每隊揀出大腿最強嘅人，20秒內比邊個深蹲最多。",
+      "propuesta": "每隊揀大髀最勁嘅人做代表，兩個人鬥深蹲。20秒內做得最多嗰個贏。"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "equipos",
+      "indice": 67,
+      "original": "全隊社交平台粉絲總數最多嗰隊贏。",
+      "propuesta": "全隊喺 IG 或小紅書嘅 follower 總數最多嗰隊贏。"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "equipos",
+      "indice": 68,
+      "original": "全隊造型顏色種類最多嗰隊贏。",
+      "propuesta": "全隊 outfit 顏色種類最多嗰隊贏。"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "equipos",
+      "indice": 73,
+      "original": "裝咗交友 App嘅人最多嘅隊一齊舉杯，為愛情飲一杯",
+      "propuesta": "裝咗交友 App 嘅人最多嗰隊一齊舉杯，為愛情飲一啖"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "equipos",
+      "indice": 75,
+      "original": "發過短片嘅玩家最多嗰隊輸呢輪。",
+      "propuesta": "喺 TikTok／抖音或者 Reels po 過片嘅玩家最多嗰隊輸呢輪。"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "equipos",
+      "indice": 82,
+      "original": "著牛仔褲人數最多嘅隊將褲頭紐扣解開，為舒服乾杯",
+      "propuesta": "著牛仔褲人數最多嗰隊解開褲頭粒鈕，為舒服乾杯"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "equipos",
+      "indice": 85,
+      "original": "仲喺社交平台關注前任嘅人最多嘅隊贏.",
+      "propuesta": "仲喺 IG 或其他社交平台 follow 前任嘅人最多嘅隊贏。"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "equipos",
+      "indice": 87,
+      "original": "最近喺社交平台發過動態嗰個人所在嘅隊輸呢輪。",
+      "propuesta": "最近喺 IG 或小紅書 po 過相嗰個人所在嘅隊輸呢輪。"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "equipos",
+      "indice": 95,
+      "original": "第一隊拍出一張全員同一個表情或動作嘅合照自拍就贏.",
+      "propuesta": "第一隊影到一張全員做同一個表情或動作嘅 group selfie 就贏。"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "equipos",
+      "indice": 112,
+      "original": "有造型最貴玩家嘅隊贏.",
+      "propuesta": "有 outfit 最貴嘅玩家嗰隊贏。"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "equipos",
+      "indice": 113,
+      "original": "第一隊按姓氏嘅英文拼寫字母順序排好隊就贏.",
+      "propuesta": "第一隊按姓氏英文或拼音嘅字母順序排好隊就贏。"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "equipos",
+      "indice": 114,
+      "original": "今晚之前玩過 Wombo Combo 嘅人舉手。",
+      "propuesta": "今晚之前玩過 Wombo Combo 嘅人舉手。最多人舉手嗰隊贏。"
     }
   ],
   "siguiente": [
     "non_ios",
-    "equipos",
+    "beber",
     0
   ]
 }
