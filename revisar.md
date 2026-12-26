@@ -326,6 +326,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           413
         ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          133
+        ]
       ]
     }
   },
@@ -8806,11 +8812,228 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 406,
       "original": "Dárúkọ ètò mẹ́ta tó dára jù nígbà ọmọde rẹ",
       "propuesta": "Dárúkọ ètò tẹlifíṣọ̀n mẹ́ta tó dára jù nígbà tí o wà ní kékeré"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 1,
+      "original": "Ta ló ṣeé ṣe jù láti jí gbé?",
+      "propuesta": "Ta ni wọ́n ṣeé ṣe kó jí gbé jù?"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 2,
+      "original": "Ta ni o ṣeé ṣe jù kí o pè láti ran ọ lọ́wọ́ láti mú òkú kúrò ní ojú?",
+      "propuesta": "Ta ni o ṣeé ṣe kó o pè jù láti ràn ọ́ lọ́wọ́ láti mú òkú kúrò ní ojú?"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 3,
+      "original": "Ta ni o kò ṣeé ṣe jù láti fi sínú ètò jíjà irọ́?",
+      "propuesta": "Ta ni o ò ní fi sínú ètò jíjà olootọ́ tí o ń fojú inú wò?"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 4,
+      "original": "Ta ni o kò ṣeé ṣe jù láti fi ọmọ rẹ sí ọwọ́?",
+      "propuesta": "Ta ni o ṣeé ṣe kó máa jẹ́ ẹni tí o ò ní fi ọmọ rẹ sí lọ́wọ́ láti tọ́jú rẹ̀?"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 9,
+      "original": "Ta ló ṣeé ṣe jù láti farahàn nínú ètò tẹlifíṣọ̀n ìgbésí-ayé?",
+      "propuesta": "Ta ló ṣeé ṣe jù láti farahàn nínú reality show bí Big Brother Naija?"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 13,
+      "original": "Ta ló ṣeé ṣe jù láti jẹ́ ẹni tó fẹnuko dára jù?",
+      "propuesta": "Ta ló ṣeé ṣe jù láti mọ bí a ṣe ń fẹnuko dáadáa?"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 15,
+      "original": "Ta ló ṣeé ṣe jù láti rí iṣẹ́ nínú eré àgbéléwòn?",
+      "propuesta": "Ta ló ṣeé ṣe jù láti rí iṣẹ́ ní circus?"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 20,
+      "original": "Ta ló ṣeé ṣe jù láti sọ 'Mi ò kórìíra ẹ̀yà kankan, ṣùgbọ́n...'?",
+      "propuesta": "Ta ló ṣeé ṣe jù láti sọ ‘Mi ò ṣe ẹlẹ́yàmẹ̀yà, ṣùgbọ́n...’?"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 24,
+      "original": "Ta ló ṣeé ṣe jù láti di afẹ́sẹ̀jẹ sí iye àmì ìfẹ́ tó ń rí lórí ayélujára?",
+      "propuesta": "Ta ló ṣeé ṣe jù láti di ẹni tí gbogbo èrò rẹ̀ wà lórí iye like tí ó ń rí lórí social media?"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 26,
+      "original": "Ta ló ṣeé ṣe jù láti mọ ohun tó ń ṣe lórí ibùsùn?",
+      "propuesta": "Ta ló ṣeé ṣe jù láti mọ ìbálòpọ̀ dáadáa jù?"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 28,
+      "original": "Ta ló ṣeé ṣe jù láti jẹ́ ọmọ tó burú jù ní kékeré?",
+      "propuesta": "Ta ló ṣeé ṣe jù láti jẹ́ ọmọ tí kò lẹ́wà jù ní kékeré?"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 29,
+      "original": "Ta ló ṣeé ṣe jù láti ti láyọ̀ jù ní ọdún 1980s?",
+      "propuesta": "Ta ló ṣeé ṣe jù láti láyọ̀ jù bí ó bá gbé ayé ní àwọn ọdún 1980?"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 37,
+      "original": "Ta ló ṣeé ṣe jù láti máa bi ìbéèrè ní gbogbo ìgbà fíìmù tàbí jara?",
+      "propuesta": "Ta ló ṣeé ṣe jù láti máa bi ìbéèrè nígbà tí ẹ ń wo fíìmù tàbí jara eré?"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 44,
+      "original": "Ta ló ṣeé ṣe jù láti ba tage jẹ́? Tó bá rí ẹni lálẹ́ yìí, kó tún gbìyànjú",
+      "propuesta": "Ta ló ṣeé ṣe jù láti ba ohun jẹ́ nígbà tó ń bá ẹnikan ṣeré ìfẹ́? Tó bá ṣeyọrí lálẹ́ yìí, ó ní ẹ̀tọ́ láti gbẹ̀san."
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 47,
+      "original": "Ta ló ṣeé ṣe jù láti jẹ́ kí olólùfẹ́ rẹ ṣàìṣòótọ́ sí i?",
+      "propuesta": "Ta ni olólùfẹ́ rẹ̀ ṣeé ṣe kó ṣàìṣòótọ́ sí jù?"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 49,
+      "original": "Ta ló ṣeé ṣe jù láti mú jakẹ́ẹ̀tì 'fún ìdánilójú' nígbà tí òde bá jẹ́ 30°C?",
+      "propuesta": "Ta ló ṣeé ṣe jù láti mú jakẹ́ẹ̀tì ‘bóyá mo lè nílò rẹ̀’ nígbà tí òde bá jẹ́ 30°C?"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 52,
+      "original": "Ta ló ṣeé ṣe jù láti mẹ́nuba ẹni tí o ti yapa pẹ̀lú?",
+      "propuesta": "Ta ló ṣeé ṣe jù láti mẹ́nuba ex rẹ̀?"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 67,
+      "original": "Ta ló ṣeé ṣe jù láti pàdánù wúńdíá rẹ pẹ́ jù?",
+      "propuesta": "Ta ló ṣeé ṣe jù láti jẹ́ ẹni tó kẹ́yìn láti ní ìbálòpọ̀ fún ìgbà àkọ́kọ́?"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 77,
+      "original": "Ta ló ṣeé ṣe jù láti di obìnrin ẹlẹ́sìn tó fi ara rẹ fún ìjọsìn?",
+      "propuesta": "Ta ló ṣeé ṣe jù láti di nọ́ọ̀nù?"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 84,
+      "original": "Ta ló ṣeé ṣe jù láti lu ihò ọ̀ṣọ́ sí ẹ̀yà ìbímọ rẹ?",
+      "propuesta": "Ta ló ṣeé ṣe jù láti ṣe piercing sí ẹ̀yà ìbímọ rẹ?"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 93,
+      "original": "Ta ló ṣeé ṣe jù láti pá?",
+      "propuesta": "Ta ló ṣeé ṣe jù láti pàdánù gbogbo irun orí rẹ̀?"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 95,
+      "original": "Ta ló ṣeé ṣe jù láti ya orúkọ ẹni tó pàdé lọ́sẹ̀ kan sẹ́yìn sí ara rẹ?",
+      "propuesta": "Ta ló ṣeé ṣe jù láti ṣe tattoo orúkọ ẹni tó pàdé lọ́sẹ̀ kan sẹ́yìn sí ara rẹ?"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 96,
+      "original": "Ta ló ṣeé ṣe jù láti fún afẹ́fẹ́ síta, kó sì kọ̀ pé òun ni?",
+      "propuesta": "Ta ló ṣeé ṣe jù láti súfèé ìdí, kó sì kọ̀ pé òun ni?"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 99,
+      "original": "Ta ló ṣeé ṣe jù láti jẹ́ oníbàárà pàtàkì ní ilé panṣágà?",
+      "propuesta": "Ta ló ṣeé ṣe jù láti jẹ́ oníbàárà VIP ní ilé panṣágà?"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 107,
+      "original": "Ta ló ṣeé ṣe jù láti jẹ́ olólùfẹ́ ẹni olówó nítorí owó?",
+      "propuesta": "Ta ló ṣeé ṣe jù láti jẹ́ sugar baby?"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 109,
+      "original": "Ta ló ṣeé ṣe jù láti jẹ́ onífẹ̀ẹ́ ìbálòpọ̀ àrà ní ìkọ̀kọ̀?",
+      "propuesta": "Ta ló ṣeé ṣe jù láti jẹ́ ẹni tí gbogbo nǹkan máa ń jẹ lọ́kàn jù ní ìkọ̀kọ̀?"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 111,
+      "original": "Ta ló ṣeé ṣe jù láti fi fọ́tò síta láìbìkítà bí gbogbo ènìyàn yòókù ṣe burú nínú rẹ?",
+      "propuesta": "Ta ló ṣeé ṣe jù láti fi fọ́tò sí social media láìbìkítà bóyá gbogbo ènìyàn yòókù dára nínú rẹ̀?"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 116,
+      "original": "Ta ló ṣeé ṣe jù láti jẹ́ kí wọ́n lé e kúrò ní ilé ijó alẹ́?",
+      "propuesta": "Ta ló ṣeé ṣe jù kí wọ́n fi òfin de láti wọ ilé ijó alẹ́ kan?"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 125,
+      "original": "Ta ló ṣeé ṣe jù láti ní oyún tí kò gbero?",
+      "propuesta": "Ta ló ṣeé ṣe jù láti lóyún láìgbero tàbí láti fún ẹnikan lóyún láìmọ̀ọ́mọ̀?"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 126,
+      "original": "Ta ló ṣeé ṣe jù láti ní ètò tẹlifíṣọ̀n tirẹ?",
+      "propuesta": "Ta ló ṣeé ṣe jù láti ní reality show tirẹ̀?"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 133,
+      "original": "Ta ló ṣeé ṣe jù láti padà sí ọ̀dọ̀ ẹni tí o ti yapa pẹ̀lú?",
+      "propuesta": "Ta ló ṣeé ṣe jù láti padà sí ọ̀dọ̀ ex rẹ̀?"
     }
   ],
   "siguiente": [
     "non_ios",
-    "quienMasProbableFrases",
+    "preferencias",
     0
   ]
 }
