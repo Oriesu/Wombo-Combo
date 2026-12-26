@@ -342,6 +342,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           180
         ]
+      ],
+      "retos": [
+        [
+          0,
+          64
+        ]
       ]
     }
   },
@@ -8458,12 +8464,138 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 175,
       "original": "8 million so‘m uchun notanish odamning spermasini yutarmiding? Qancha pulga?",
       "propuesta": "3 million so‘m uchun notanish odamning spermasini yutarmiding? Qancha pulga rozi bo‘larding?"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 0,
+      "original": "---- tanlagan tana joyingga hickey qilsin yoki 3 qultum ich",
+      "propuesta": "---- tanangning o‘zi tanlagan joyiga so‘rish izi qoldirsin. Qilmasa, sen 3 qultum ich."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 3,
+      "original": "---- qulog‘ingga savol beradi. Hamma eshitishi uchun javobni baland ayt. Savolni bilmoqchi bo‘lgan o‘yinchi 5 qultum ichsin, keyin unga qulog‘iga ayt",
+      "propuesta": "---- qulog‘ingga savol beradi. Hamma eshitishi uchun javobni baland ayt. Savolni bilmoqchi bo‘lgan o‘yinchi 5 qultum ichsin, keyin savolni uning qulog‘iga ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 4,
+      "original": "---- bilan orqa-orqaga turib telefon seksini sahnalashtir. Guruh ma’qullamasa, ikkalangiz 3 qultumdan ichasiz",
+      "propuesta": "---- bilan orqama-orqa turib, telefon seksini sahnalashtiring. Guruh ma’qullamasa, ikkalangiz 3 qultumdan ichasiz"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 6,
+      "original": "----, ---- va sen qo‘l ushlashib, bir vaqtda 5 ta squat qilasiz. Har pastga tushganda «oh, ha» deng",
+      "propuesta": "----, ---- va sen qo‘l ushlashib, bir vaqtda 5 marta o‘tirib-turinglar. Har pastga tushganda «oh, ha» deng"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 17,
+      "original": "Breakdance qil yoki 2 qultum ich",
+      "propuesta": "Breykdans tush yoki 2 qultum ich"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 27,
+      "original": "---- ning kindigidan shot ich yoki 3 qultum ich",
+      "propuesta": "---- ning kindigidan bir qadah ichimlik ich yoki 3 qultum ich"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 28,
+      "original": "Bir shot sirka ich",
+      "propuesta": "Bir kichik stakan sirka ich"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 33,
+      "original": "---- ning orqasiga o‘pib biror narsa «chiz». U nima ekanini topolmasa yoki sen qilmasang, 3 qultum ich",
+      "propuesta": "---- ning orqasini o‘pib, lablaring bilan xohlagan narsangni chiz. U topolmasa yoki sen qilmasang, 3 qultum ich"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 34,
+      "original": "Har bir o‘yinchi sening keyingi ichimligingda bo‘lishi shart bo‘lgan bittadan ingredient tanlaydi",
+      "propuesta": "Har bir o‘yinchi keyingi ichimligingga bittadan masalliq tanlasin"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 36,
+      "original": "Har bir boshqa o‘yinchi tanlagan tana joyingdan bir marta tishlaydi. Rad etgan har kim 3 qultum ichadi — chegaradan oshish yo‘q",
+      "propuesta": "Boshqa har bir o‘yinchi tanangning o‘zi tanlagan joyidan bir marta tishlasin. Rad etgan 3 qultum ichadi (chegaradan oshmang)"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 37,
+      "original": "Har bir boshqa o‘yinchi tanlagan tana joyingga bir marta shapaloq uradi; buni qilmasang, har bir o‘yinchi uchun 1 qultum ich",
+      "propuesta": "Boshqa har bir o‘yinchi tanangning o‘zi tanlagan joyiga bir marta shapaloq ursin yoki sen har biri uchun 1 qultumdan ich."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 38,
+      "original": "Har bir boshqa o‘yinchi tanlagan tana joyingni bir marta yalaydi. Rad etgan har kim 3 qultum ichadi — chegaradan oshish yo‘q",
+      "propuesta": "Boshqa har bir o‘yinchi tanangning o‘zi tanlagan joyini yalasin. Rad etgan 3 qultum ichadi (chegaradan oshmang)"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 43,
+      "original": "Bir qo‘shiqning nakoratini ayt. Boshqalar topolmasa, 3 qultum ich",
+      "propuesta": "Bir qo‘shiqning naqoratini ayt. Boshqalar topolmasa, 3 qultum ich"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 48,
+      "original": "Instagramni ochganda chiqqan birinchi suratga «Uff, juda HOT» deb komment yoz",
+      "propuesta": "Instagramni ochganda chiqqan birinchi suratga «Uff, juda seksisan» deb komment yoz"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 53,
+      "original": "Bir qiz hojatxonaga bormoqchi bo‘lsa, uni borib-kelguncha yelkangda ko‘tarib bor yoki 3 qultum ich",
+      "propuesta": "Bir qiz hojatxonaga bormoqchi bo‘lsa, uni orqangga mindirib olib bor va qaytarib kel yoki 3 qultum ich"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 59,
+      "original": "Erotik tushlaringdan bittasini gapirib ber",
+      "propuesta": "Shahvoniy tushlaringdan bittasini gapirib ber"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 61,
+      "original": "Do‘stlaringga klitorni qanday topish haqida «master-klass» o‘t",
+      "propuesta": "Do‘stlaringga klitorni qanday topish haqida master-klass o‘t"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 64,
+      "original": "Bir oyoqda stolni aylanib chiq. Eplolmasang 3 qultum ich",
+      "propuesta": "Bir oyoqda sakrab stolni aylanib chiq. Eplolmasang, 3 qultum ich"
     }
   ],
   "siguiente": [
     "non_ios",
     "retos",
-    0
+    65
   ]
 }
 <!-- AUDIT-END -->
