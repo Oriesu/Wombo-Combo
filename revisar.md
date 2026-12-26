@@ -302,6 +302,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           720
         ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
       ]
     },
     "non_ios": {}
@@ -5500,11 +5506,81 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 720,
       "original": "Angisebenzisi izinkundla zokuxhumana uku-show off ngezihambo zami",
       "propuesta": "Angisebenzisi izinkundla zokuxhumana ukuze ngibukise ngohambo lwami"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "impostorComunes",
+      "indice": 20,
+      "original": "Ezemidlalo yokugijima",
+      "propuesta": "Ezokusubatha"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "impostorComunes",
+      "indice": 72,
+      "original": "I-khola",
+      "propuesta": "Isiphuzo se-cola"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "impostorComunes",
+      "indice": 75,
+      "original": "Ikhomodi",
+      "propuesta": "Ikhabethe lamadrowa"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "impostorComunes",
+      "indice": 129,
+      "original": "Isijingi",
+      "propuesta": "Isobho likatamatisi"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "impostorComunes",
+      "indice": 131,
+      "original": "Iqhwa eligelezayo",
+      "propuesta": "Umfula weqhwa"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "impostorComunes",
+      "indice": 133,
+      "original": "Amahewu",
+      "propuesta": "Isiphuzo seqhwa elichotshoziwe"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "impostorComunes",
+      "indice": 185,
+      "original": "Ikanjana lekhofi",
+      "propuesta": "Ikhofi likashokoledi"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "impostorComunes",
+      "indice": 202,
+      "original": "Ibhere",
+      "propuesta": "Ibhere elimnyama"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "impostorComunes",
+      "indice": 209,
+      "original": "Isikrini",
+      "propuesta": "Isikrini sokuphrojetha"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "impostorComunes",
+      "indice": 251,
+      "original": "Imaki",
+      "propuesta": "Ipeni le-felt-tip"
     }
   ],
   "siguiente": [
     "ios",
-    "impostorComunes",
+    "impostorSimilares",
     0
   ]
 }
