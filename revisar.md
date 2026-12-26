@@ -264,7 +264,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          299
+          413
         ]
       ]
     },
@@ -529,12 +529,61 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 295,
       "original": "列出你塞进嘴里过的3个最大东西",
       "propuesta": "列出你吃过的3样最大的东西"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "challenges123",
+      "indice": 319,
+      "original": "说出3个可以把自己弄湿的地方",
+      "propuesta": "说出3个可以让你的丁丁湿一湿的地方"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "challenges123",
+      "indice": 344,
+      "original": "说出如果你变成另一个性别会做的3件事",
+      "propuesta": "说出3件如果你变成异性会做的事"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "challenges123",
+      "indice": 357,
+      "original": "说出3个带有性暗示的 emoji",
+      "propuesta": "说出3个带有性暗示的表情符号"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "challenges123",
+      "indice": 371,
+      "original": "说出3个你会心甘情愿整周待在家里的理由",
+      "propuesta": "说出3个让你宁愿阳一次的理由"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "challenges123",
+      "indice": 375,
+      "original": "说出你左边玩家最想做坏事的3个人",
+      "propuesta": "说出你左边玩家最想一起做羞羞的事的3个人"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "challenges123",
+      "indice": 411,
+      "original": "说出一个英文名以 A 开头的城市、一种水果和一种动物",
+      "propuesta": "说出一个拼音以 B 开头的城市、一种水果和一种动物"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "challenges123",
+      "indice": 413,
+      "original": "你受邀去参加聚会，必须带3样英文名称的首字母和你的英文名或姓名拼音首字母相同的东西。你会带什么？",
+      "propuesta": "你受邀去参加聚会，必须带3样拼音首字母和你名字拼音首字母相同的东西。你会带什么？"
     }
   ],
   "siguiente": [
     "ios",
-    "challenges123",
-    300
+    "quienMasProbableFrases",
+    0
   ]
 }
 <!-- AUDIT-END -->
