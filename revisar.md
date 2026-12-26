@@ -215,7 +215,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
 ## Locales y ARB pendientes de decisión
 
 - `kaa_AF`, `kaa_IR`: determinar si el catálogo caracalpac latino es apropiado para estas comunidades; `kaa_TR` usa kaa y requiere ARB. `mni_BD` usa mni bengalí y `rif_NL` usa rif_MA latino por diáspora; requieren ARB propios.
-- `ug_AF`, `ug_Cyrl_KZ`, `ug_Cyrl_MN`: diáspora uigur; decidir ámbito genérico vs bloque de Xinjiang y escritura árabe/cirílica. `mnw_TH`: comunidad histórica y migrantes de Myanmar; confirmar cobertura genética/local del catálogo mon. Mantener el fallback local provisional.
+- `ug_AF`, `ug_Cyrl_KZ`, `ug_Cyrl_MN`: diáspora uigur; decidir ámbito genérico vs bloque de Xinjiang y escritura árabe/cirílica. `mnw_TH`: comunidad histórica y migrantes de Myanmar; confirmar cobertura genérica/local del catálogo mon. Mantener el fallback local provisional.
 - `lb_LU` (luxemburgués nacional, francés/germano comunes) y `crs_SC` (criollo seychelense mayoritario, francés culturalmente adaptado vs inglés segunda lengua) no encajan de forma literal en los tres casos; decidir si cambiar el bloque existente.
 - Los propietarios de JSON sin ARB se mantienen como cola de traducción de interfaz pendiente; no crear catálogos ARB vacíos ni copiar otro idioma. El registro detallado de la revisión de 346 locales está en `scripts/localization/locale_route_review.json`.
 
