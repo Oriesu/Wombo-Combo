@@ -318,7 +318,14 @@ No quedan dudas específicas documentadas que requieran una entrada independient
         ]
       ]
     },
-    "non_ios": {}
+    "non_ios": {
+      "rules": [
+        [
+          0,
+          32
+        ]
+      ]
+    }
   },
   "cambios": [
     {
@@ -2217,11 +2224,60 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 270,
       "original": "叫車服務",
       "propuesta": "網約車"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "rules",
+      "indice": 1,
+      "original": "從現在開始你是情場高手。想對誰放電都可以，對方一定要回你一句撩人的話。不回就喝1口",
+      "propuesta": "從現在開始你是全場的情場高手。想什麼時候對哪位玩家眨眼放電都可以，對方一定要誇你一句。不誇就由對方喝1口"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "rules",
+      "indice": 3,
+      "original": "整局遊戲裡，你有兩次可以叫別人幫你喝，也有一次一定要幫別人喝。遊戲結束前還沒做到，就把自己杯子裡的酒喝完",
+      "propuesta": "整局遊戲裡，你有兩次機會讓別人替你喝，也有一次必須替別人喝。遊戲結束前還沒做到，就一口氣喝完自己杯子裡的酒"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "rules",
+      "indice": 5,
+      "original": "接下來兩輪，說話時故意把ㄓ／ㄔ／ㄕ和ㄗ／ㄘ／ㄙ混著念",
+      "propuesta": "接下來兩輪，說話時故意把ㄓ、ㄔ、ㄕ念成ㄗ、ㄘ、ㄙ"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "rules",
+      "indice": 14,
+      "original": "每3分鐘大聲報一次時間，直到大家忘記你還要繼續，或遊戲結束。每忘一次就喝1口",
+      "propuesta": "每3分鐘大聲報一次時間，直到大家忘了你還要繼續，或遊戲結束。你每忘一次就喝1口"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "rules",
+      "indice": 25,
+      "original": "如果你出生在偶數月份，整局都不能用一隻手；否則兩隻手都不能用",
+      "propuesta": "如果你出生在偶數月份，整局都不能用一隻手臂；否則兩隻手臂都不能用"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "rules",
+      "indice": 31,
+      "original": "你和正對面的玩家要互相幫對方做挑戰",
+      "propuesta": "你和正對面的玩家都必須完成你們兩個人抽到的所有挑戰"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "rules",
+      "indice": 32,
+      "original": "本局遊戲中，你可以讓其他玩家替你完成挑戰兩次。你也必須替其他玩家完成一次挑戰。如果遊戲結束時你還沒做到，其他人就可以報復你",
+      "propuesta": "本局遊戲中，你可以讓其他玩家替你完成挑戰兩次。你也必須替其他玩家完成一次挑戰。如果遊戲結束時你還沒有替其他玩家完成那一次必須做的挑戰，其他人就可以報復你"
     }
   ],
   "siguiente": [
     "non_ios",
-    "rules",
+    "frikiQuestions",
     0
   ]
 }
