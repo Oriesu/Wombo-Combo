@@ -308,6 +308,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           299
         ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
+        ]
       ]
     },
     "non_ios": {}
@@ -5576,11 +5582,88 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 251,
       "original": "Imaki",
       "propuesta": "Ipeni le-felt-tip"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "impostorSimilares",
+      "indice": 48,
+      "original": "Izibonakude ezimbili",
+      "propuesta": "Isibonakude samehlo amabili"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "impostorSimilares",
+      "indice": 60,
+      "original": "I-cocoa",
+      "propuesta": "Impushana kakhokho"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "impostorSimilares",
+      "indice": 75,
+      "original": "Ikhabethe lamadrowa",
+      "propuesta": "Itafula eliseceleni kombhede"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "impostorSimilares",
+      "indice": 127,
+      "original": "Imfanzi enkulu",
+      "propuesta": "Inkalankala yasemanzini ahlanzekile"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "impostorSimilares",
+      "indice": 129,
+      "original": "Isijabane",
+      "propuesta": "Isobho lethanga"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "impostorSimilares",
+      "indice": 133,
+      "original": "Amasi",
+      "propuesta": "Itiye elibandayo"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "impostorSimilares",
+      "indice": 137,
+      "original": "Igilavu yobusika",
+      "propuesta": "Igilavu ehlanganisa iminwe"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "impostorSimilares",
+      "indice": 177,
+      "original": "Imbaza yolunye uhlobo",
+      "propuesta": "Imbaza eyindilinga"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "impostorSimilares",
+      "indice": 185,
+      "original": "Ikhofi eliqinile",
+      "propuesta": "I-espresso"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "impostorSimilares",
+      "indice": 217,
+      "original": "Inja yasendle",
+      "propuesta": "Impisi yasehlathini"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "impostorSimilares",
+      "indice": 248,
+      "original": "I-oki elihlala liluhlaza",
+      "propuesta": "Isihlahla se-mahogany"
     }
   ],
   "siguiente": [
-    "ios",
-    "impostorSimilares",
+    "non_ios",
+    "rules",
     0
   ]
 }
