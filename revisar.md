@@ -258,7 +258,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          199
+          299
         ]
       ]
     },
@@ -516,12 +516,152 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 194,
       "original": "講出3個使用加密通訊 App 嘅理由",
       "propuesta": "講出3個用 Telegram 或微信聯絡嘅理由"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 201,
+      "original": "講出3個喺養老院裸體走嚟走去嘅理由",
+      "propuesta": "講出3個喺老人院赤裸裸周圍行嘅理由"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 207,
+      "original": "講出陰莖可能會痛嘅3個原因",
+      "propuesta": "講出條J可能會痛嘅3個原因"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 209,
+      "original": "講出3個交一些長得唔好睇嘅朋友嘅理由",
+      "propuesta": "講出3個同樣衰嘅人做朋友嘅理由"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 211,
+      "original": "講出3個喺電梯入面留紙條嘅理由",
+      "propuesta": "講出3個喺𨋢入面留紙仔嘅理由"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 216,
+      "original": "講出3個將侍應帶返屋企嘅理由",
+      "propuesta": "講出3個帶酒保返屋企嘅理由"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 219,
+      "original": "講出3個唔好細路嘅理由",
+      "propuesta": "講出3個唔生仔女嘅理由"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 225,
+      "original": "講出3個同一對父子都上床嘅理由（但聖靈唔計）",
+      "propuesta": "講出3個同一對父子都上床嘅理由"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 227,
+      "original": "如果另一半送你一個穿戴式假陽具，講出3種反應",
+      "propuesta": "如果另一半送你一個 strap-on，講出3種反應"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 228,
+      "original": "講出3個真係會令你去健身房嘅理由",
+      "propuesta": "講出3個真係會令你去 gym 嘅理由"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 232,
+      "original": "講出3件你大便時會想嘅事",
+      "propuesta": "講出3件你屙屎時會諗嘅事"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 248,
+      "original": "講出3件大便時可以做嘅事",
+      "propuesta": "講出3件屙屎時可以做嘅事"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 253,
+      "original": "講出3件機器人比你另一半做得更好嘅事",
+      "propuesta": "講出3件機械人比你另一半做得更好嘅事"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 257,
+      "original": "講出3種將人趕出你家嘅方法",
+      "propuesta": "講出3種趕人出你屋企嘅方法"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 260,
+      "original": "講出3句你奶奶總會講嘅話",
+      "propuesta": "講出3句你嫲嫲或者婆婆成日講嘅話"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 267,
+      "original": "講出講出軌後3種報復方法",
+      "propuesta": "講出畀人出軌之後3種報復方法"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 271,
+      "original": "講出3個好像party 咖或夜店咖嘅典型名字",
+      "propuesta": "講出3個典型蒲友嘅名"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 280,
+      "original": "講出3個唔將另一半同細路設成手機壁紙嘅理由",
+      "propuesta": "講出3個唔將另一半同仔女設成手機桌布嘅理由"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 285,
+      "original": "講出3個跡象，講明同你傾偈嘅人想同你上床",
+      "propuesta": "講出3個跡象，證明同你傾偈嗰個人想同你上床"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 291,
+      "original": "講出鼻子好大嘅3個好處",
+      "propuesta": "講出個鼻好大嘅3個好處"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 295,
+      "original": "列出你塞進嘴入面過嘅3個最大嘢",
+      "propuesta": "列出你食過嘅3樣最大嘅嘢"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    200
+    300
   ]
 }
 <!-- AUDIT-END -->
