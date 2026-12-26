@@ -354,6 +354,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           128
         ]
+      ],
+      "beber": [
+        [
+          0,
+          87
+        ]
       ]
     }
   },
@@ -22351,11 +22357,361 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 128,
       "original": "Valar Drinkghulis: Séddaleen seen bopp ñaari équipes te taxawante. Defleen course de relais ngir jeexal seeni verres. Équipe bi jëkk a pare moo gagné jeu bi",
       "propuesta": "Valar Drinkghulis: Séddaleen seen bopp ñaari ekip te taxawanteleen. Weccanteleen di jeexal seeni kaas. Ekip bi jëkk a pare moo jël ndamu po mi"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "beber",
+      "indice": 0,
+      "original": "Yow ak ---- defleen bottle flip. Ki jëkk a réussir na tax ki ci des naan",
+      "propuesta": "Yaw ak ---- defleen bottle flip. Ki jëkk a taxawal buteelam na tax ki ci des naan"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "beber",
+      "indice": 1,
+      "original": "Ñépp nañu tëj seen noo. Ki mujj a noo rekk du naan; ñeneen ñi naan",
+      "propuesta": "Ñépp nañu téye seen noo. Ñépp nañu naan lu dul ki mujj a noyyi"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "beber",
+      "indice": 3,
+      "original": "Naan 2 yoon ci verre bu dul sa bos",
+      "propuesta": "Naan 2 yoon ci kaas bu dul sa bos"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "beber",
+      "indice": 6,
+      "original": "Nit ki gën a addict ci téléphone na naan",
+      "propuesta": "Nit ki gën a jàppandi ci telefonam na naan"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "beber",
+      "indice": 8,
+      "original": "Nit ki gën a gàtt na naan, mu màgg ba nekk parfum",
+      "propuesta": "Nit ki gën a gàtt na naan: lu tuuti mën na baax lool"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "beber",
+      "indice": 9,
+      "original": "Nit ki gën a competitive na naan",
+      "propuesta": "Nit ki gën a bëgg jël ndam li na naan"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "beber",
+      "indice": 15,
+      "original": "Nit ki gën a desperate ngir sexe na naan",
+      "propuesta": "Nit ki gën a bëgg a jaxasoo na naan"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "beber",
+      "indice": 16,
+      "original": "Nit ki gën a récemment breakup na naan",
+      "propuesta": "Nit ki mujj a tàggook ki mu bëggoon na naan"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "beber",
+      "indice": 17,
+      "original": "Nit ki am goût musical bi gën a bon na naan",
+      "propuesta": "Nit ki gën a tànn woy yu ñaaw na naan"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "beber",
+      "indice": 19,
+      "original": "Nit ki di wax saa su nekk ‘5 minutes rekk maa ngi ñëw’ na naan",
+      "propuesta": "Nit ki di wax saa su nekk ‘5 simili rekk maa ngi ñëw’ na naan"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "beber",
+      "indice": 20,
+      "original": "Nit ki di nangu bépp plan na naan",
+      "propuesta": "Nit ki di nangu daje yépp na naan"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "beber",
+      "indice": 21,
+      "original": "Nit ki am goût musical bi gën na naan",
+      "propuesta": "Nit ki gën a tànn woy yu neex na naan"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "beber",
+      "indice": 22,
+      "original": "Nit ki anniversaire-am gën a jege na naan",
+      "propuesta": "Nit ki bésu juddoom gën a jege na naan"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "beber",
+      "indice": 23,
+      "original": "Ki mujj a fóon kenn ku dul sa partenaire na naan",
+      "propuesta": "Ki mujj a fóon kenn ku dul ki mu ànd ak moom na naan"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "beber",
+      "indice": 24,
+      "original": "Ki mujj a jënd préservatifs na naan",
+      "propuesta": "Ki mujj a jënd kondom na naan"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "beber",
+      "indice": 25,
+      "original": "Ki mujj a yónnee message na naan",
+      "propuesta": "Ki mujj a yónnee bataaxal na naan"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "beber",
+      "indice": 26,
+      "original": "Ki mujj a def sexe ci oto na naan",
+      "propuesta": "Ki mujj a jaxasoo ci oto na naan"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "beber",
+      "indice": 28,
+      "original": "Ki mujj a def baiser à trois na naan",
+      "propuesta": "Ki mujj a bokk ci fóonante ñetti nit na naan"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "beber",
+      "indice": 31,
+      "original": "Naan benn yoon ci bépp notification non lue ci sa téléphone",
+      "propuesta": "Naan benn yoon ngir bépp yëgle boo jàngagul ci sa telefon"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "beber",
+      "indice": 33,
+      "original": "Nit ki gën a réussi ci flirt na naan",
+      "propuesta": "Nit ki gën a xarañ ci séyloo na naan"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "beber",
+      "indice": 34,
+      "original": "Ku sol chaussettes yu weex na naan",
+      "propuesta": "Ku sol soxset yu weex na naan"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "beber",
+      "indice": 35,
+      "original": "Ku sol tongs na naan",
+      "propuesta": "Ku sol dàll yu ubbeeku na naan"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "beber",
+      "indice": 36,
+      "original": "Ku sol outfit bi gën a cher na naan",
+      "propuesta": "Ku sol yére yi gën a seer na naan"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "beber",
+      "indice": 37,
+      "original": "Ku am sous-vêtements yu gën a bon na naan",
+      "propuesta": "Ku am yérem biir yu gën a ñaaw na naan"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "beber",
+      "indice": 38,
+      "original": "Ku am sous-vêtements yu gën a sexy na naan",
+      "propuesta": "Ku am yérem biir yu gën a sexy na naan"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "beber",
+      "indice": 39,
+      "original": "Ku gën a yàgg te amul sexe na naan",
+      "propuesta": "Ku gën a yàgg te jaxasoowul na naan"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "beber",
+      "indice": 41,
+      "original": "Ku gën a ticklish na naan",
+      "propuesta": "Ku gën a yomb a ree bu ñu ko laalee na naan"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "beber",
+      "indice": 48,
+      "original": "Fans de football nañu naan",
+      "propuesta": "Ñi bëgg futbal nañu naan"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "beber",
+      "indice": 50,
+      "original": "Gymbros yi nañu naan",
+      "propuesta": "Ñi faral di dem gym nañu naan"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "beber",
+      "indice": 51,
+      "original": "Joueurs yi bëgg sexe tey nañu naan; ñi gëm ne dinañu ko am tey, 2 yoon",
+      "propuesta": "Ñi bëgg a jaxasoo tey nañu naan; ñi gëm ne dinañu ko am tey, 2 yoon"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "beber",
+      "indice": 52,
+      "original": "Nit ñi bokk ci Pisces dañuy naan",
+      "propuesta": "Ñi seen màndargu biddiiw di Poissons nañu naan"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "beber",
+      "indice": 57,
+      "original": "Ñi am kawar buy curly nañu naan",
+      "propuesta": "Ñi am kawar bu gënu nañu naan"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "beber",
+      "indice": 59,
+      "original": "Ñi am ekraŋ mobile bu yàqu wala bu xoosu naan",
+      "propuesta": "Ñi am ekaraŋ telefon bu yàqu wala bu ñu xacc nañu naan"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "beber",
+      "indice": 60,
+      "original": "Ñi am animal de compagnie nañu naan",
+      "propuesta": "Ñi di yar mala ci kër nañu naan"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "beber",
+      "indice": 62,
+      "original": "Ñi am tattoos nañu naan",
+      "propuesta": "Ñi am tatu nañu naan"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "beber",
+      "indice": 63,
+      "original": "Ñi sësul dañuy naan",
+      "propuesta": "Ñi amul ku ñuy àndal nañu naan"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "beber",
+      "indice": 64,
+      "original": "Ku mas a am relation à distance na naan",
+      "propuesta": "Ku mas a ànd ak kenn ku dëkk fu sori na naan"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "beber",
+      "indice": 65,
+      "original": "Ñi am lu ëpp 3 tattoos nañu naan",
+      "propuesta": "Ñi am lu ëpp 3 tatu nañu naan"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "beber",
+      "indice": 72,
+      "original": "Ñépp nañu toast te naan ngir ndaje bu neex bii",
+      "propuesta": "Jëlleen seen kaas te naan ngir ndaje bu neex bii"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "beber",
+      "indice": 73,
+      "original": "Ci tour bi ñëw, ñi ree ak ñi tax ñu ree nañu naan",
+      "propuesta": "Ci sas bi ci topp, ñi ree ak ñi tax ñu ree nañu naan"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "beber",
+      "indice": 74,
+      "original": "Suuf bi lava la: ki mujj a yéeg ci kaw na jeexal sa verre",
+      "propuesta": "Suuf bi lava la: ki mujj a yéeg ci kaw na jeexal sa kaas"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "beber",
+      "indice": 76,
+      "original": "Ñi gën a diis 80 kg nañu jeexal seen boisson",
+      "propuesta": "Ñi gën a diis 80 kg nañu jeexal seen naan"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "beber",
+      "indice": 78,
+      "original": "Ñi am partenaire nañu naan",
+      "propuesta": "Ñi am ku ñuy àndal nañu naan"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "beber",
+      "indice": 79,
+      "original": "Ñi am deret bu leer nañu naan",
+      "propuesta": "Ñi am der bu leer nañu naan"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "beber",
+      "indice": 80,
+      "original": "Ñi am kawar bu blonde wala leer lool nañu naan",
+      "propuesta": "Ñi am kawar bu blond nañu naan"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "beber",
+      "indice": 81,
+      "original": "Waxal noms de famille yu joueurs yépp. Naan ci bépp erreur",
+      "propuesta": "Waxal sant yu ñépp ci po mi. Naan benn yoon ci bépp njuumte"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "beber",
+      "indice": 84,
+      "original": "Soo sol montre, naan",
+      "propuesta": "Soo sol montor, naan"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "beber",
+      "indice": 85,
+      "original": "Soo am bagues, naan",
+      "propuesta": "Soo am jaaro, naan"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "beber",
+      "indice": 86,
+      "original": "Su sa téléphone nekk ci gis-gis, naan",
+      "propuesta": "Su sa telefon feeñee ci kanamu ñépp, naan"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "beber",
+      "indice": 87,
+      "original": "Joueurs yépp nañu naan limu yoon yi ñu naanoon ci tour bi weesu",
+      "propuesta": "Ñépp nañu naan limu yoon yi ñu naanoon ci wër wi weesu"
     }
   ],
   "siguiente": [
     "non_ios",
-    "beber",
+    "yoNuncaFrases",
     0
   ]
 }
