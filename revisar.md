@@ -342,6 +342,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           180
         ]
+      ],
+      "retos": [
+        [
+          0,
+          94
+        ]
       ]
     }
   },
@@ -20239,12 +20245,558 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 179,
       "original": "Ngeen dem soirée: kan moo nelaw jëkk, kan moo am intoxication alcoolique, te kan moo fóonante ak ki organise soirée bi?",
       "propuesta": "Ngeen dem xew: kan moo nelaw jëkk, kan moo màndi ba nelawu dee, te kan moo tëdde ak ki defar xew bi?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "retos",
+      "indice": 0,
+      "original": "---- na def la suçon ci barab bu mu tànn ci sa yaram, su déedéet naan 3 yoon",
+      "propuesta": "---- na def la màndarga bu fóon ci cér ci sa yaram mu tànn. Su ko deful, yaw naan 3 yoon"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "retos",
+      "indice": 1,
+      "original": "---- na tuur ci sa kaw récipient bu fees ak ndox",
+      "propuesta": "---- na tuur ci sa kaw ndab lu fees ak ndox"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "retos",
+      "indice": 2,
+      "original": "---- na tànn benn zone te ---- tànn benn position. Toogal benn tour ci zone ak position yooyu, sol te décoré ni ñeneen ñi bëgge, wala naan 4 yoon",
+      "propuesta": "---- na tànn barab te ---- tànn anam boo toog wala taxaw. Toogal benn wër ci barab ak anam yooyu, sol te tàral ni ñi ci po mi bëgge, wala naan 4 yoon"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "retos",
+      "indice": 3,
+      "original": "---- dina la laaj question ci sa nopp. Tontul ci kaw ngir ñépp dégg. Joueur bu bëgg xam question bi na naan 5 yoon, gannaaw nga déey ko ko",
+      "propuesta": "---- dina la laaj benn laaj ci sa nopp. Tontul ca kaw ngir ñépp dégg. Ku bëgg xam laaj bi na naan 5 yoon, nga wax ko laaj bi ci noppam"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "retos",
+      "indice": 4,
+      "original": "Yow ak ---- taxawleen ginnaaw ak ginnaaw te royal phone sex. Su groupe bi bëggul, naanleen 3 yoon ku nekk",
+      "propuesta": "Yaw ak ---- taxawleen gannaaw ak gannaaw te roy jaxasoo ci telefon. Su ñi ci po mi nanguwul, naanleen 3 yoon ku nekk"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "retos",
+      "indice": 5,
+      "original": "----, ---- ak ---- ku nekk na la jox benn slap. Jox leen 1, 2 wala 3 yoon ci ni slap bi nekke",
+      "propuesta": "----, ---- ak ---- ku nekk na la dóor benn yoon ak loxoom. Def ba ñu naan 1, 2 wala 3 yoon ku nekk ni la neex"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "retos",
+      "indice": 6,
+      "original": "----, ---- ak yow, nanguleen seeni loxo te def 5 squats ci benn rythme. Saa su ngeen wàccee, waxleen ‘oh, waaw’",
+      "propuesta": "----, ---- ak yaw, téyuleen seeni loxo te def 5 squat ci benn ritim. Saa su ngeen wàccee, waxleen ‘oh, waaw’"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "retos",
+      "indice": 7,
+      "original": "----, ----, ----, ---- ak ---- ku nekk na seet benn mbir bu ñu mën a lekk. Yow nga wara lekk wala naan mélange bi",
+      "propuesta": "----, ----, ----, ---- ak ---- ku nekk na seet benn mbir bu ñu mën a lekk. Yaw nga wara lekk wala naan li ñu boole"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "retos",
+      "indice": 9,
+      "original": "Amul excuse: naan sa verre bi yépp ci benn yoon",
+      "propuesta": "Amul lay: naan sa kaas bi yépp ci benn yoon"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "retos",
+      "indice": 10,
+      "original": "Jeexal boisson bu ----",
+      "propuesta": "Jeexal naan bu ----"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "retos",
+      "indice": 11,
+      "original": "Deviner 5 mbir yu nekk ci sac wala sac à dos bi ñeneen ñi tànn. Naan ci bépp erreur",
+      "propuesta": "Jéemal xam 5 mbir yu nekk ci saak bi ñeneen ñi tànn. Naan benn yoon ci bépp njuumte"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "retos",
+      "indice": 12,
+      "original": "Deviner couleur bu sous-vêtements bu ku nekk. Naan ci bépp erreur. Ngir vérifier, war nañu la won",
+      "propuesta": "Jéemal xam melokaanu yérem biiru ku nekk. Naan benn yoon ci bépp njuumte. Ñoom war nañu la ko won"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "retos",
+      "indice": 13,
+      "original": "Deviner pointure bu bépp joueur. Naan ci bépp erreur",
+      "propuesta": "Jéem xam nimero dàllu ku nekk. Naan benn yoon ci bépp njuumte"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "retos",
+      "indice": 14,
+      "original": "Tëjal sa noo 30 secondes wala naan 2 yoon",
+      "propuesta": "Tëjal sa noo 30 segond wala naan 2 yoon"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "retos",
+      "indice": 15,
+      "original": "Ci tour bi yépp, sukkal ci suufu ----, màggal ko te adoré ko; su déedéet naan 4 yoon",
+      "propuesta": "Sukkal ci kanamu ---- di màggal ko te sant ko diirub benn wër, wala naan 4 yoon"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "retos",
+      "indice": 16,
+      "original": "Dóoral derrière bu nit ki groupe bi tànn wala naan 3 yoon",
+      "propuesta": "Dóoral gannaawu nit ki ñi ci po mi tànn wala naan 3 yoon"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "retos",
+      "indice": 18,
+      "original": "Fecc fecc bu gën a ridiculous boo xam wala naan 3 yoon",
+      "propuesta": "Feccal fecc bu gën a reelu boo xam wala naan 3 yoon"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "retos",
+      "indice": 21,
+      "original": "Fecc ci chanson bi groupe bi tànn",
+      "propuesta": "Feccal woy wi ñi ci po mi tànn"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "retos",
+      "indice": 23,
+      "original": "Naan 2 yoon te bul jëfandikoo say loxo. Soo mënee ko, punishment 4 yoon",
+      "propuesta": "Naan 2 yoon te bul jëfandikoo say loxo. Soo ko mënul, naan 4 yoon ci mbugal"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "retos",
+      "indice": 24,
+      "original": "Naan 3 yoon soo mas a def sexe ak lu ëpp 10 nit",
+      "propuesta": "Naan 3 yoon soo mas a jaxasoo ak lu ëpp 10 nit"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "retos",
+      "indice": 26,
+      "original": "Naan yoon yi tollook limu verres yu nekk suuf te amul dara",
+      "propuesta": "Naan yoon yi tollook limu kaas yu nekk ci kaw taabal bi te amul dara"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "retos",
+      "indice": 27,
+      "original": "Naan benn shot ci nombril bu ---- wala naan 3 yoon",
+      "propuesta": "Naan benn shot ci ruusu ---- wala naan 3 yoon"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "retos",
+      "indice": 30,
+      "original": "Fóon kenn ci groupe bi 5 secondes",
+      "propuesta": "Fóon kenn ci ñi ci po mi 5 segond"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "retos",
+      "indice": 31,
+      "original": "Fóon nit ki groupe bi tànn wala naan 4 yoon",
+      "propuesta": "Fóon nit ki ñi ci po mi tànn wala naan 4 yoon"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "retos",
+      "indice": 32,
+      "original": "Fóon benn joueur bu même genre wala naan 3 yoon",
+      "propuesta": "Fóon kenn ci po mi ku bokk ak yaw ci góor wala jigéen wala naan 3 yoon"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "retos",
+      "indice": 33,
+      "original": "Fóon ginaawu ---- di ‘dessiner’ loo bëgg. Soo ko deful wala mu devinerul li nga dessiner, naan 3 yoon",
+      "propuesta": "Fóon gannaawu ---- di nataal loo bëgg. Soo ko deful wala mu xamul li nga nataal, naan 3 yoon"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "retos",
+      "indice": 34,
+      "original": "Each player chooses an ingredient that your next drink should contain.",
+      "propuesta": "Ku nekk na tànn benn mbir bu ñu wara boole ci sa naan bu ci topp"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "retos",
+      "indice": 35,
+      "original": "Ku nekk na tànn benn baat. Yónnee kenn message bu am baat yooyu yépp wala naan 4 yoon",
+      "propuesta": "Ku nekk na tànn benn baat. Yónnee kenn bataaxal bu am baat yooyu yépp wala naan 4 yoon"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "retos",
+      "indice": 36,
+      "original": "Bépp beneen joueur na màtt benn barab ci sa yaram mu tànn. Ku bañ, na naan 3 yoon; buleen weesu limit",
+      "propuesta": "Bépp keneen ci po mi na màtt cér ci sa yaram mu tànn. Ku bañ na naan 3 yoon (buleen weesu dayo)"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "retos",
+      "indice": 37,
+      "original": "Bépp beneen joueur na dóor tuuti benn barab ci sa yaram mu tànn. Soo bañee, naan benn yoon ci bépp joueur",
+      "propuesta": "Bépp keneen ci po mi na dóor la benn yoon ci cér ci sa yaram mu tànn, wala yaw nga naan benn yoon ngir ku nekk ci ñoom"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "retos",
+      "indice": 38,
+      "original": "Bépp beneen joueur na lacc benn barab ci sa yaram mu tànn. Ku bañ, na naan 3 yoon; buleen weesu limit",
+      "propuesta": "Bépp keneen ci po mi na lacc cér ci sa yaram mu tànn. Ku bañ na naan 3 yoon (buleen weesu dayo)"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "retos",
+      "indice": 40,
+      "original": "Soppi sa verre ak bu ----",
+      "propuesta": "Weccoo sa kaas ak bu ----"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "retos",
+      "indice": 41,
+      "original": "Soppi sa verre ak bu ku la neex",
+      "propuesta": "Weccoo sa kaas ak bu ku la neex"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "retos",
+      "indice": 42,
+      "original": "Soppi sa photo de profil ci photo bi ñeneen ñi tànn ba guddi gi jeex wala naan 4 yoon",
+      "propuesta": "Soppi sa nataalu profil WhatsApp ci nataal bi ñeneen ñi tànn ba guddi gi jeex wala naan 4 yoon"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "retos",
+      "indice": 43,
+      "original": "Woyal refrain bu benn chanson. Su ñeneen ñi xamul chanson bi, naan 3 yoon",
+      "propuesta": "Woyal chorus bu benn woy. Su ñeneen ñi xamul woy wi, naan 3 yoon"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "retos",
+      "indice": 45,
+      "original": "Woyal chanson bu xale ak sa baat yépp wala naan 3 yoon",
+      "propuesta": "Woyal woyu xale ak sa baat yépp wala naan 3 yoon"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "retos",
+      "indice": 46,
+      "original": "Mucc sa baaraam ni ku sexy",
+      "propuesta": "Mës sa baaraam ni ku sexy"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "retos",
+      "indice": 47,
+      "original": "Tëjal say bët te bàyyi kenn fóon la. Deviner kan la wala naan 3 yoon",
+      "propuesta": "Tëjal say bët, bàyyi kenn fóon la te jéem xam kan la wala naan 3 yoon"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "retos",
+      "indice": 48,
+      "original": "Ubbi benn réseau social te comment ‘Uff, HOT!’ ci première photo bi nga gis",
+      "propuesta": "Ubbi Instagram te bind ‘Uff, HOT!’ ci suufu nataal bu njëkk boo gis"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "retos",
+      "indice": 49,
+      "original": "Joker! Joxal ku la neex ci groupe bi défi boo bëgg",
+      "propuesta": "Joker! Joxal ku la neex ci po mi sas boo bëgg"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "retos",
+      "indice": 50,
+      "original": "Seetal ñaata glaçons mën a dugg ci sa gémmiñ wala naan 3 yoon",
+      "propuesta": "Seetal ñaata doju galas mën a dugg ci sa gémmiñ wala naan 3 yoon"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "retos",
+      "indice": 51,
+      "original": "Tëjal say bët, laal derrière bu joueur bi groupe bi tànn te deviner kan la; soo juumee naan 3 yoon",
+      "propuesta": "Tëjal say bët, laal gannaawu nit ki ñeneen ñi tànn te jéem xam kan la; soo juumee naan 3 yoon"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "retos",
+      "indice": 52,
+      "original": "Tontul story bu au hasard ak li groupe bi tànn wala naan 3 yoon",
+      "propuesta": "Tontul story boo tànn ci njuumaay ak li ñi ci po mi deside wala naan 3 yoon"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "retos",
+      "indice": 53,
+      "original": "Bu benn jigéen bëggee dem toilettes, yenu ko dem ak dellu wala naan 3 yoon",
+      "propuesta": "Bu benn jigéen bëggee dem wanag, gàddu ko dem ak dellu wala naan 3 yoon"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "retos",
+      "indice": 55,
+      "original": "Nettalil caaxaan bu gën a offensive boo xam wala naan 2 yoon",
+      "propuesta": "Nettalil caaxaan bu gën a toroxal nit boo xam wala naan 2 yoon"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "retos",
+      "indice": 56,
+      "original": "Nettalil sa expérience sexuelle bu gën a bon wala naan 5 yoon",
+      "propuesta": "Nettalil sa jaxasoo bu gën a bon wala naan 5 yoon"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "retos",
+      "indice": 57,
+      "original": "Waxal secret bu beneen joueur wala naan 3 yoon",
+      "propuesta": "Waxal kumpa bu keneen ci po mi wala naan 3 yoon"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "retos",
+      "indice": 58,
+      "original": "Nettalil anecdote ci sa bopp. Joueurs yi nañu tànn ndax dëgg la wala fen. Su majorité bi xamee, naan 2 yoon; su déedéet, ñi juum nañu naan",
+      "propuesta": "Nettalil mbir ci sa bopp. Ñi ci po mi nañu jéem xam ndax dëgg la wala fen. Su ñu ëppe xamee, naan 2 yoon. Su déedéet, ñi juum nañu naan"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "retos",
+      "indice": 59,
+      "original": "Nettalil benn ci say wet dreams",
+      "propuesta": "Nettalil benn ci say gént yu sex ba sa yaram tuur ndox"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "retos",
+      "indice": 60,
+      "original": "Wër sa bopp #### yoon, gannaaw nga daw #### mètres",
+      "propuesta": "Wër sa bopp #### yoon, gannaaw nga daw #### meetar"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "retos",
+      "indice": 61,
+      "original": "Joxal say xarit masterclass ci naka lañuy fekk clitoris",
+      "propuesta": "Joxal say xarit benn njàng bu xóot ci naka lañuy fekk awra wu jigéen wi di yëg lool"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "retos",
+      "indice": 62,
+      "original": "Waxal waxtu wi saa yu 5 minutes weesoo. Soo fàttee, naan 3 yoon",
+      "propuesta": "Waxal waxtu wi saa yu 5 simili weesoo. Soo fàttee, naan 3 yoon"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "retos",
+      "indice": 63,
+      "original": "Tëyal loxol joueur bi ci sa ndijoor ba sa tour dellusi wala naan 4 yoon",
+      "propuesta": "Téyal loxol ki toog ci sa ndijoor ba sa sas dellusi wala naan 4 yoon"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "retos",
+      "indice": 64,
+      "original": "Wërël table bi di tëb ci benn tànk. Soo mënee ko, naan 3 yoon",
+      "propuesta": "Wëral taabal bi di tëb ci benn tànk. Soo ko mënul, naan 3 yoon"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "retos",
+      "indice": 65,
+      "original": "Abraaseel bépp joueur wala naan 2 yoon",
+      "propuesta": "Téyeel ku nekk ci po mi ci sa loxo wala naan 2 yoon"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "retos",
+      "indice": 67,
+      "original": "Defal massage 15 secondes joueur bi jëkk a summi t-shirt. Su kenn summiwul, yow nga koy summi",
+      "propuesta": "Dampal 15 segond ki jëkk a summi t-shirt-am. Su kenn summiwul, yaw nga koy summi"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "retos",
+      "indice": 68,
+      "original": "Fóon ci gémmiñ bépp nit bu même genre wala naan 3 yoon",
+      "propuesta": "Fóon ci gémmiñ bépp nit ku bokk ak yaw ci góor wala jigéen wala naan 3 yoon"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "retos",
+      "indice": 69,
+      "original": "Fóon ci gémmiñ bépp nit bu genre opposé wala naan 3 yoon",
+      "propuesta": "Fóon ci gémmiñ bépp nit ku bokkul ak yaw ci góor wala jigéen wala naan 3 yoon"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "retos",
+      "indice": 70,
+      "original": "Wër sa bopp 10 secondes wala naan 3 yoon",
+      "propuesta": "Wër sa bopp 10 segond wala naan 3 yoon"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "retos",
+      "indice": 71,
+      "original": "Joxal 5 likes première nit ku dul célèbre boo gis ci réseau social wala naan 3 yoon",
+      "propuesta": "Joxal 5 like ci nataali nit ku njëkk ku siiwul nga gis ci Instagram wala naan 3 yoon"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "retos",
+      "indice": 73,
+      "original": "Fóon ci gémmiñ joueur bi gën a mag",
+      "propuesta": "Fóon ci gémmiñ ki gën a mag ci po mi"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "retos",
+      "indice": 74,
+      "original": "Taxawal, jaarale sa loxo ci suufu sa genou te yegg ci sa bakkan. Soo mënul a téye 6 secondes, bul naan 3 tours",
+      "propuesta": "Taxawal, jaarale sa loxo ci suufu sa óom te jéem a laal sa bakkan. Soo mënul a téye 6 segond, bul naan 3 wër"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "retos",
+      "indice": 75,
+      "original": "Spell ‘kayak’ ci ginaaw. Soo mënul, naan verre bu mag bu ndox; soo ko defee, naan 3 yoon",
+      "propuesta": "Lim arafi ‘kayak’ ci gannaaw. Soo ko mënul, naan kaas bu mag bu ndox; soo ko defee, naan 3 yoon"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "retos",
+      "indice": 77,
+      "original": "Waxal sa amour ci premier chat privé ci messagerie. Njaboot ak groupes duñu ci bokk. Soo deful, naan 4 yoon",
+      "propuesta": "Waxal nit ki njëkk ci say waxtaan yu WhatsApp ne danga ko bëgg; mbokk ak grup yi bokkuñu. Soo ko deful, naan 4 yoon"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "retos",
+      "indice": 78,
+      "original": "Bàyyil ---- mu dugal loxoom ci sa verre wala naan 4 yoon",
+      "propuesta": "Bàyyil ---- mu dugal loxoom ci sa kaas wala naan 4 yoon"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "retos",
+      "indice": 79,
+      "original": "Bàyyil ---- mu yékkati story ci sa compte. Bul ko far ba jeu bi jeex",
+      "propuesta": "Bàyyil ---- mu yékkati story ci sa koont Instagram. Bul ko far ba po mi jeex"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "retos",
+      "indice": 81,
+      "original": "Bàyyil ---- mu laal sa derrière 7 secondes. Su kenn ci yéen bañee, naan 3 yoon",
+      "propuesta": "Bàyyil ---- mu tëye sa gannaaw 7 segond. Ku ci bañ na naan 3 yoon"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "retos",
+      "indice": 82,
+      "original": "---- na tuur benn verre ndox mu sedd ci sa kaw",
+      "propuesta": "Bàyyil ---- mu tuur benn kaas bu ndox mu sedd ci sa kaw"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "retos",
+      "indice": 83,
+      "original": "Bàyyil groupe bi ñu pinç la te tickle la 20 secondes, wala tànn 30 secondes. Amul daw",
+      "propuesta": "Bàyyil ñi ci po mi ñu fit la te xëcc la ba nga ree 20 segond, wala 30 segond. Amul daw"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "retos",
+      "indice": 84,
+      "original": "Bàyyil ñu bind benn baat ci sa jë bi ak rouge à lèvres, te bàyyi ko ba jeu bi jeex; su déedéet naan 4 yoon",
+      "propuesta": "Bàyyil ñu bind benn baat ci sa jë bi ak rouge à lèvres, te bàyyi ko ba po mi jeex wala naan 4 yoon"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "retos",
+      "indice": 86,
+      "original": "Bàyyil benn joueur mu maquiller la ni mu bëgge",
+      "propuesta": "Bàyyil kenn ci po mi mu taaral sa kanam ni mu bëgge"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "retos",
+      "indice": 87,
+      "original": "Joxal sa téléphone ---- 30 secondes; mën na def lu mu bëgg. Su déedéet naan 4 yoon",
+      "propuesta": "Joxal ---- sa telefon mu def lu mu bëgg diirub 30 segond wala naan 4 yoon"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "retos",
+      "indice": 88,
+      "original": "Bàyyil ñeneen ñi ñu caressé la bi ngay meow ak ronron ni muus wala naan 3 yoon",
+      "propuesta": "Bàyyil ñeneen ñi ñu la màtte loxo bi ngay wax ‘miyaaw’ te di def coowu muus wala naan 3 yoon"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "retos",
+      "indice": 90,
+      "original": "Spell sa tur ci ginaaw. Soo juumee, naan",
+      "propuesta": "Lim arafi sa tur ci gannaaw. Soo juumee, naan"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "retos",
+      "indice": 91,
+      "original": "Defal duel ak ---- ngir xam kan moo mën a yuuxu ‘BIÈÈÈÈRE!’ yàgg. Ki jëkk a noppi na naan 3 yoon",
+      "propuesta": "Defal kocc ak ---- ci kan moo mën a yuuxu ‘BIÈÈÈÈRE!’ lu gën a yàgg. Ki jëkk a noppi na naan 3 yoon"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "retos",
+      "indice": 92,
+      "original": "Challengeel joueur boo bëgg ci pierre-feuille-ciseaux. Ki perdre na naan 3 yoon",
+      "propuesta": "Koccal ak ku la neex ci doju-kayit-paaka. Ki ñàkk na naan 3 yoon"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "retos",
+      "indice": 93,
+      "original": "Defal duel de blagues nulles ak joueur boo bëgg. Ki jëkk a ree na naan 3 yoon",
+      "propuesta": "Koccal ak ku la neex ci nettali caaxaan yu neexul. Ki jëkk a ree na naan 3 yoon"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "retos",
+      "indice": 94,
+      "original": "Challengeel joueur boo bëgg: ki jëkk a ree na jeexal sa verre ci benn yoon",
+      "propuesta": "Koccal ak ku la neex: ki jëkk a ree na jeexal sa kaas ci benn yoon"
     }
   ],
   "siguiente": [
     "non_ios",
     "retos",
-    0
+    95
   ]
 }
 <!-- AUDIT-END -->
