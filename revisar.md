@@ -262,15 +262,85 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           21
         ]
+      ],
+      "challenges123": [
+        [
+          0,
+          99
+        ]
       ]
     },
     "non_ios": {}
   },
-  "cambios": [],
+  "cambios": [
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "challenges123",
+      "indice": 24,
+      "original": "讲出3样小时候讨厌、现在却喜欢的东西",
+      "propuesta": "讲出3样小时候觉得恶心、现在却特别喜欢的东西"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "challenges123",
+      "indice": 28,
+      "original": "讲出3句不小心进错洞时会说的话",
+      "propuesta": "讲出3句对方不小心进错洞时你会说的话"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "challenges123",
+      "indice": 29,
+      "original": "讲出3件第一次很难一次成功的事",
+      "propuesta": "讲出3样很难一次就塞进去的东西"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "challenges123",
+      "indice": 49,
+      "original": "讲出3件四脚着地做爱时可能出错的事",
+      "propuesta": "讲出3件用后入式做爱时可能出状况的事"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "challenges123",
+      "indice": 53,
+      "original": "讲出3种可以弥补小阴茎的方法",
+      "propuesta": "讲出3种用来弥补阴茎特别小的方法"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "challenges123",
+      "indice": 70,
+      "original": "讲出3种表示‘我真的很想大便’的说法",
+      "propuesta": "讲出3种表达‘我要大便了’的说法"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "challenges123",
+      "indice": 84,
+      "original": "讲出3种让昨晚约炮的人赶快离开你家的方法",
+      "propuesta": "讲出3种让昨晚撩到的对象赶快离开你家的方法"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "challenges123",
+      "indice": 97,
+      "original": "讲出服务员端饮料来时可能说的3句话",
+      "propuesta": "讲出3句搭讪高手常用的撩人话术"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "challenges123",
+      "indice": 98,
+      "original": "讲出3句能让你像听到‘这单请你的’一样开心的话",
+      "propuesta": "讲出3句能让你像听到‘这单我请客’一样开心的话"
+    }
+  ],
   "siguiente": [
     "ios",
     "challenges123",
-    0
+    100
   ]
 }
 <!-- AUDIT-END -->
