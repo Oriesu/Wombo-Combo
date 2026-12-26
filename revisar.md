@@ -288,7 +288,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          79
+          159
         ]
       ]
     },
@@ -1134,12 +1134,89 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 77,
       "original": "把自己的名字倒着拼。出错就重新开始",
       "propuesta": "从最后一个字母开始倒着拼出你名字的拼音。出错就重新开始"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "retos",
+      "indice": 85,
+      "original": "按英文字母表每个字母各说一个国家。你能说出多少个？",
+      "propuesta": "按汉语拼音字母表，每个首字母各说一个国家。你能说出多少个？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "retos",
+      "indice": 89,
+      "original": "接下来2轮，你和正对面的玩家互相替对方做挑战",
+      "propuesta": "接下来2轮，你和正对面的玩家都要完成两个人抽到的所有挑战"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "retos",
+      "indice": 104,
+      "original": "这一轮只要有人叫你吐，你都要吐进同一个容器里",
+      "propuesta": "这一轮只要有玩家叫你吐口水，你都必须吐在同一个容器里"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "retos",
+      "indice": 107,
+      "original": "大家选一张照片发到你的社交动态，保留到游戏结束",
+      "propuesta": "大家选一张照片发到你的微信朋友圈，保留到游戏结束"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "retos",
+      "indice": 109,
+      "original": "右边玩家选一个数字，左边玩家选一个字母。打开联系人，找到那个字母，再按选定数字往下数，发给那个人：‘我一个人在家。要不要过来？’",
+      "propuesta": "右边玩家选一个数字，左边玩家选一个字母。打开按拼音排列的联系人列表，找到那个字母，再按选定数字往下数，发给那个人：‘我一个人在家。要不要过来？’"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "retos",
+      "indice": 113,
+      "original": "选两个人来一个三人吻",
+      "propuesta": "选两个人，和他们来一个三人吻"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "retos",
+      "indice": 121,
+      "original": "给最近聊天列表里的第3个人发消息约性",
+      "propuesta": "给微信聊天列表里的第3个人发消息：要不要做爱？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "retos",
+      "indice": 122,
+      "original": "让其他人选一个私人社交媒体账号，你发关注请求。游戏结束前对方接受的话，指定一个人表演模仿",
+      "propuesta": "让其他人选一个抖音私密账号，你发关注请求。游戏结束前对方接受的话，指定一个人表演模仿"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "retos",
+      "indice": 127,
+      "original": "发消息给前任说你想他",
+      "propuesta": "给前任发消息说你想念对方"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "retos",
+      "indice": 128,
+      "original": "给前任发‘我得衣原体了’",
+      "propuesta": "给前任发‘我感染了衣原体’"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "retos",
+      "indice": 150,
+      "original": "拿你找到的第一个物品，假装对它自慰10秒",
+      "propuesta": "拿你找到的第一个物品，假装给它打飞机10秒"
     }
   ],
   "siguiente": [
     "ios",
     "retos",
-    80
+    160
   ]
 }
 <!-- AUDIT-END -->
