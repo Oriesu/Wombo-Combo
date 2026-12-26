@@ -294,7 +294,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          199
+          299
         ]
       ]
     },
@@ -2386,12 +2386,236 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 196,
       "original": "我從來冇喺工作場所做愛",
       "propuesta": "我從來冇喺做嘢嘅地方做愛"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "yoNuncaFrases",
+      "indice": 201,
+      "original": "我從來冇喺桌子上做愛",
+      "propuesta": "我從來冇喺枱上做愛"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "yoNuncaFrases",
+      "indice": 202,
+      "original": "我從來冇屋企入面仲有其他人時做愛",
+      "propuesta": "我從來冇喺屋企仲有其他人嗰陣做愛"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "yoNuncaFrases",
+      "indice": 210,
+      "original": "我從來冇一日買衫使超過4000蚊。",
+      "propuesta": "我從來冇一日買衫使超過3,800港幣（2,280人民幣／3,240澳門幣）"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "yoNuncaFrases",
+      "indice": 218,
+      "original": "我從來冇同寵物傾計，講到好似佢真係完全明晒我啲煩惱咁。",
+      "propuesta": "我從來冇同寵物傾偈，講到好似佢真係完全明晒我啲煩惱咁。"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "yoNuncaFrases",
+      "indice": 222,
+      "original": "我從來冇人哋想親我時躲開",
+      "propuesta": "我從來冇人哋想錫我嗰陣擰開個頭"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "yoNuncaFrases",
+      "indice": 223,
+      "original": "我從來冇翹過課",
+      "propuesta": "我從來冇走過堂"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "yoNuncaFrases",
+      "indice": 228,
+      "original": "我從來冇發過色情短信",
+      "propuesta": "我從來冇 sexting 過"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "yoNuncaFrases",
+      "indice": 234,
+      "original": "我從來冇喺網上開過直播",
+      "propuesta": "我從來冇喺 Twitch 或 Bilibili 開過直播"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "yoNuncaFrases",
+      "indice": 235,
+      "original": "我從來冇食完嘢唔付錢就走",
+      "propuesta": "我從來冇食完嘢唔埋單就走"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "yoNuncaFrases",
+      "indice": 236,
+      "original": "我從來冇跳過除衣舞",
+      "propuesta": "我從來冇跳過脫衣舞"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "yoNuncaFrases",
+      "indice": 241,
+      "original": "我從來冇列過一張同自己搞過嘅所有人嘅名單",
+      "propuesta": "我從來冇列過一張同自己熱吻過嘅人嘅名單"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "yoNuncaFrases",
+      "indice": 242,
+      "original": "我從來冇為咗繼續飲而故意令自己吐",
+      "propuesta": "我從來冇為咗繼續飲而特登整到自己嘔"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "yoNuncaFrases",
+      "indice": 243,
+      "original": "我從來冇逃過警察",
+      "propuesta": "我從來冇走過差人"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "yoNuncaFrases",
+      "indice": 249,
+      "original": "我從來冇去過除衣舞俱樂部",
+      "propuesta": "我從來冇去過 strip club"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "yoNuncaFrases",
+      "indice": 253,
+      "original": "我從來冇賬單一嚟就走去廁所，好令人哋付錢",
+      "propuesta": "我從來冇張單一嚟就走去廁所，等人哋請我"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "yoNuncaFrases",
+      "indice": 255,
+      "original": "我從來冇睇過心理咨詢師",
+      "propuesta": "我從來冇睇過心理醫生"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "yoNuncaFrases",
+      "indice": 262,
+      "original": "我從來冇試過同名人搞上",
+      "propuesta": "我從來冇試過溝名人"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "yoNuncaFrases",
+      "indice": 264,
+      "original": "我從來冇嘗試肛交同埋出狀況",
+      "propuesta": "我從來冇試過肛交但搞到出事"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "yoNuncaFrases",
+      "indice": 267,
+      "original": "我從來冇玩過轉瓶子",
+      "propuesta": "我從來冇玩過轉樽"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "yoNuncaFrases",
+      "indice": 268,
+      "original": "我從來冇玩過同食物有關嘅惡心色情挑戰遊戲",
+      "propuesta": "我從來冇玩過「精液餅乾」遊戲"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "yoNuncaFrases",
+      "indice": 273,
+      "original": "我從來冇玩過除衣撲克",
+      "propuesta": "我從來冇玩過 strip poker"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "yoNuncaFrases",
+      "indice": 274,
+      "original": "我從來冇同一款電子遊戲玩超過500小時",
+      "propuesta": "我從來冇玩同一隻 game 超過500個鐘"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "yoNuncaFrases",
+      "indice": 280,
+      "original": "我從來冇只係為咗令第三個人食醋而同某個人搞上",
+      "propuesta": "我從來冇純粹為咗令人呷醋而溝另一個人"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "yoNuncaFrases",
+      "indice": 281,
+      "original": "我從來冇喺有對象時仲同人哋搞上",
+      "propuesta": "我從來冇有另一半仲去溝人"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "yoNuncaFrases",
+      "indice": 282,
+      "original": "我從來冇同調酒師搞過",
+      "propuesta": "我從來冇溝過酒保或侍應"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "yoNuncaFrases",
+      "indice": 283,
+      "original": "我從來冇喺網上同人搞上",
+      "propuesta": "我從來冇喺網上溝仔溝女"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "yoNuncaFrases",
+      "indice": 286,
+      "original": "我從來冇仲未到正式聚會就已經飲醉",
+      "propuesta": "我從來冇去 pre-drinks 嗰陣已經飲醉"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "yoNuncaFrases",
+      "indice": 290,
+      "original": "我從來冇連續兩天著同一套衫",
+      "propuesta": "我從來冇連續兩日著同一套衫"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "yoNuncaFrases",
+      "indice": 291,
+      "original": "我從來冇同一雙襪子著超過2天",
+      "propuesta": "我從來冇同一對襪著超過兩日"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "yoNuncaFrases",
+      "indice": 294,
+      "original": "我從來冇睇電影睇到哭",
+      "propuesta": "我從來冇睇戲睇到喊"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "yoNuncaFrases",
+      "indice": 296,
+      "original": "我從來冇發過自己大便嘅照片",
+      "propuesta": "我從來冇 send 過自己舊屎嘅相畀人"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "yoNuncaFrases",
+      "indice": 297,
+      "original": "我從來冇一邊尿尿一邊發語音訊息",
+      "propuesta": "我從來冇一路屙尿一路 send 語音"
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    200
+    300
   ]
 }
 <!-- AUDIT-END -->
