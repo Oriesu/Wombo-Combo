@@ -354,6 +354,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           180
         ]
+      ],
+      "retos": [
+        [
+          0,
+          283
+        ]
       ]
     }
   },
@@ -2968,11 +2974,242 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 179,
       "original": "你們一起去派對：誰最先睡著，誰會酒精中毒，誰會和主人上床？",
       "propuesta": "你們一起去派對：誰最先睡著，誰會喝到酒精中毒昏迷，誰會跟主辦派對的人上床？"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "retos",
+      "indice": 0,
+      "original": "讓 ---- 在你任何地方留下吻痕，不然喝3口",
+      "propuesta": "---- 要在你身上任選一個地方種草莓。如果對方不做，你喝3口。"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "retos",
+      "indice": 5,
+      "original": "----、---- 和 ---- 各打你一下。你決定讓他們分別喝1、2或3口",
+      "propuesta": "----、---- 和 ---- 各賞你一巴掌。你決定讓他們分別喝1、2或3口"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "retos",
+      "indice": 9,
+      "original": "乾杯到底：把自己的酒一口喝完",
+      "propuesta": "乾杯到底：把自己的酒一口氣喝完"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "retos",
+      "indice": 28,
+      "original": "喝一 shot醋",
+      "propuesta": "一口乾掉一小杯醋"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "retos",
+      "indice": 34,
+      "original": "每個玩家選擇你的下一杯飲料應該包含的成分。",
+      "propuesta": "每位玩家各選一種配料，必須加進你下一杯酒裡。"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "retos",
+      "indice": 36,
+      "original": "其他每位玩家都可以任選你身體一個部位咬一下。誰拒絕誰喝3口，別玩過頭",
+      "propuesta": "其他每位玩家都要任選你身體一個部位咬一下。誰拒絕誰喝3口，別玩過頭"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "retos",
+      "indice": 37,
+      "original": "其他每位玩家都可以任選你身體一個部位打一下。你也可以選擇每人喝1口來代替",
+      "propuesta": "其他每位玩家都要任選你身體一個部位打一下，不然由你喝酒，其他玩家有幾個人，你就喝幾口。"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "retos",
+      "indice": 38,
+      "original": "其他每位玩家都可以任選你身體一個部位舔一下。誰拒絕誰喝3口，別玩過頭",
+      "propuesta": "其他每位玩家都要任選你身體一個部位舔一下。誰拒絕誰喝3口，別玩過頭"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "retos",
+      "indice": 58,
+      "original": "講一個關於自己的故事。其他人判斷真假。多數人猜對，你喝2口；猜錯的人各自喝",
+      "propuesta": "講一個關於自己的故事。其他人判斷真假。多數人猜對，你喝2口；否則猜錯的人各自喝"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "retos",
+      "indice": 83,
+      "original": "讓大家掐你、撓你癢20秒，或者乾脆30秒。別想逃",
+      "propuesta": "讓大家捏你、搔你癢20秒，或者乾脆30秒。別想逃"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "retos",
+      "indice": 90,
+      "original": "把自己的名字倒著拼。出錯就喝",
+      "propuesta": "把自己名字的羅馬拼音倒著拼。出錯就喝"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "retos",
+      "indice": 102,
+      "original": "接下來2輪，你和正對面的玩家互相替對方做挑戰",
+      "propuesta": "接下來2輪，你和正對面的玩家都要完成兩個人抽到的所有挑戰"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "retos",
+      "indice": 107,
+      "original": "這一輪一隻手放在右邊玩家肩上，一隻腳搭在左邊玩家身上。放開就喝4口",
+      "propuesta": "這一輪一隻手放在右邊玩家肩上，一隻腳搭在左邊玩家身上。沒做或移開其中任何一個，就喝4口"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "retos",
+      "indice": 117,
+      "original": "這一輪只要有人叫你吐，你都要吐進同一個容器裡",
+      "propuesta": "這一輪只要有玩家叫你吐口水，你都必須吐在同一個容器裡"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "retos",
+      "indice": 121,
+      "original": "大家隨便選一張照片發到你的限時動態。你拒絕或刪掉，就把杯子倒滿再喝完",
+      "propuesta": "大家隨便選一張照片發到你的 IG 限時動態。你拒絕或刪掉，就把杯子倒滿再喝完"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "retos",
+      "indice": 122,
+      "original": "大家給你調一 shot驚喜酒。蒙眼猜是什麼，不然把自己的酒喝完",
+      "propuesta": "大家給你調一杯驚喜 shot。蒙眼猜是什麼，不然把自己的酒喝完"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "retos",
+      "indice": 127,
+      "original": "選兩個人來一個三人吻",
+      "propuesta": "選兩個人，和他們來一個三人吻"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "retos",
+      "indice": 131,
+      "original": "先唱一首歌，---- 必須接著唱。不知道怎麼接就喝3口",
+      "propuesta": "先唱一首歌，---- 必須接著唱。對方不知道怎麼接，就由對方喝3口"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "retos",
+      "indice": 143,
+      "original": "給前任發「我得衣原體了」，不然喝3口",
+      "propuesta": "發訊息給前任說「我感染了披衣菌」，不然喝3口"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "retos",
+      "indice": 167,
+      "original": "拿你找到的第一個物品，假裝對它自慰10秒",
+      "propuesta": "拿你找到的第一個物品，假裝幫它打手槍10秒"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "retos",
+      "indice": 169,
+      "original": "和自己的飲料自拍一張發給媽媽，不然喝3口",
+      "propuesta": "和自己的酒自拍一張發給媽媽，不然喝3口"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "retos",
+      "indice": 197,
+      "original": "拋硬幣。正面：你脫一件。反面：你指定任意玩家脫一件",
+      "propuesta": "拋硬幣。正面：你脫一件。反面：你幫任意一名玩家脫一件"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "retos",
+      "indice": 200,
+      "original": "站起來扮丘比特，向你選的兩名玩家射箭。他們必須親，不然喝3口",
+      "propuesta": "站起來扮丘比特，向你選的兩名玩家射箭。他們必須互親一下，不然兩人各喝3口"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "retos",
+      "indice": 215,
+      "original": "和 ---- 對視，輪流講自己最騷的拉丁雷鬼歌詞。先笑或卡住的人喝",
+      "propuesta": "和 ---- 對視，輪流講自己最帥的饒舌歌詞。先笑或卡住的人喝"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "retos",
+      "indice": 238,
+      "original": "只穿內褲，跑！不然喝3口",
+      "propuesta": "只穿內衣褲，跑！不然喝3口"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "retos",
+      "indice": 244,
+      "original": "讓另一名玩家打你一下，不然喝3口",
+      "propuesta": "挨另一名玩家一巴掌，不然喝3口"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "retos",
+      "indice": 257,
+      "original": "別想躲：把自己杯子裡的酒喝完",
+      "propuesta": "別想躲：把自己杯子裡的酒一口氣喝完"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "retos",
+      "indice": 258,
+      "original": "發一段自己唱《Macarena》的短影音，到下一輪前都不能刪",
+      "propuesta": "在 TikTok 發一段自己唱《Macarena》的影片，到下一輪前都不能刪"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "retos",
+      "indice": 267,
+      "original": "這一輪每句話結尾都加“雞巴”。忘記就喝！",
+      "propuesta": "這一輪每句話結尾都加「欸兄弟」。忘記就喝！"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "retos",
+      "indice": 271,
+      "original": "拋硬幣。正面就親正對面的玩家，不然喝3口",
+      "propuesta": "拋硬幣。如果是正面，就親正對面的玩家，不想親就喝3口"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "retos",
+      "indice": 272,
+      "original": "倒在地上像離水的魚一樣亂蹦，同時大喊「MAGIKAAAARP!」，不然喝3口",
+      "propuesta": "倒在地上像離水的魚一樣亂蹦，同時大喊「鯉魚王——！」，不然喝3口"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "retos",
+      "indice": 275,
+      "original": "喝1口先含在嘴裡，然後唱歌。沒人認出來，就把那口吐回自己杯裡。下次加油",
+      "propuesta": "喝1口先含在嘴裡，然後唱歌。沒人認出來，就把那口吐回自己杯裡，留著下次喝。"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "retos",
+      "indice": 283,
+      "original": "倒楣了吧：做####個波比跳",
+      "propuesta": "倒楣了吧：做 #### 個波比跳"
     }
   ],
   "siguiente": [
     "non_ios",
-    "retos",
+    "equipos",
     0
   ]
 }
