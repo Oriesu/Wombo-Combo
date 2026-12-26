@@ -322,6 +322,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           32
         ]
+      ],
+      "frikiQuestions": [
+        [
+          0,
+          22
+        ]
       ]
     }
   },
@@ -2817,11 +2823,18 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 32,
       "original": "本局游戏中，你可以让其他玩家替你完成挑战两次。你也必须替其他玩家完成一次挑战。如果游戏结束时你还没做到，其他人就可以报复你",
       "propuesta": "本局游戏中，你可以让其他玩家替你完成挑战两次。你也必须替其他玩家完成一次挑战。如果游戏结束时你还没替其他玩家完成过那一次必须做的挑战，其他人就可以报复你"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "frikiQuestions",
+      "indice": 15,
+      "original": "轮流按英文国名的字母顺序讲国家",
+      "propuesta": "轮流按国名汉语拼音的字母顺序说出国家"
     }
   ],
   "siguiente": [
     "non_ios",
-    "frikiQuestions",
+    "challenges123",
     0
   ],
   "paresImpostor": [
