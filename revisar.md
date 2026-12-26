@@ -312,6 +312,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           32
         ]
+      ],
+      "frikiQuestions": [
+        [
+          0,
+          22
+        ]
       ]
     }
   },
@@ -7406,11 +7412,39 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 32,
       "original": "O‘yin davomida ikki marta boshqa o‘yinchiga o‘z topshirig‘ingni bajartirishing mumkin. Bir marta boshqa o‘yinchining topshirig‘ini bajarishing kerak. O‘yin tugaguncha buni qilmasang, ular sendan o‘ch olishlari mumkin",
       "propuesta": "O‘yin davomida ikki marta boshqa o‘yinchiga o‘z topshirig‘ingni bajartirishing mumkin. Bir marta boshqa o‘yinchining topshirig‘ini bajarishing shart. O‘yin oxirigacha aynan shu majburiy topshiriqni bajarmasang, qolgan o‘yinchilar sendan o‘ch olishlari mumkin."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "frikiQuestions",
+      "indice": 4,
+      "original": "Navbat bilan mastlik yoki hangover oqibatlarini ayting",
+      "propuesta": "Navbat bilan mastlik va ertasi kungi xumor alomatlarini ayting"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "frikiQuestions",
+      "indice": 7,
+      "original": "Navbat bilan uchrashuv yoki sayrni bekor qilish uchun bahonalar ayting",
+      "propuesta": "Navbat bilan ko‘chaga chiqish rejasini bekor qilish uchun bahonalar ayting"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "frikiQuestions",
+      "indice": 19,
+      "original": "Navbat bilan videoo‘yin seriyalarini ayting",
+      "propuesta": "Navbat bilan videoo‘yinlar seriyalarini ayting"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "frikiQuestions",
+      "indice": 20,
+      "original": "Navbat bilan «ichmoq» so‘zining sinonim yoki slang variantlarini ayting",
+      "propuesta": "Navbat bilan «ichmoq» so‘zining sinonimlarini ayting (og‘zaki iboralar ham bo‘ladi)"
     }
   ],
   "siguiente": [
     "non_ios",
-    "frikiQuestions",
+    "challenges123",
     0
   ]
 }
