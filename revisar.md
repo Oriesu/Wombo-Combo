@@ -300,7 +300,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          399
+          499
         ]
       ]
     },
@@ -2098,12 +2098,152 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 389,
       "original": "我从来没有烧过东西并试图让别人相信它是“烤的”。",
       "propuesta": "我从来没有把东西烤焦了，还嘴硬说只是‘烤得香’。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 406,
+      "original": "我从来没有因为别人“放错了”洗碗机，又全部重新摆一遍。",
+      "propuesta": "我从来没有因为别人把碗碟放进洗碗机的方式‘不对’，就全部重新摆过。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 412,
+      "original": "我从来没有偷偷看过对象的在线状态",
+      "propuesta": "我从来没有偷偷查看过对象最近的在线活动"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 413,
+      "original": "我从来没有转账前反复核对收款人名字，怕一不小心把钱转给陌生人。",
+      "propuesta": "我从来没有因为怕把钱转给陌生人，微信转账前反复核对三遍收款人的名字。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 416,
+      "original": "我从来没有偷过价值超过400元的东西",
+      "propuesta": "我从来没有偷过价值超过285元的东西"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 421,
+      "original": "我从来没有用文字消息跟人分手",
+      "propuesta": "我从来没有发消息跟人分手"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 435,
+      "original": "我从来没有当过班代表",
+      "propuesta": "我从来没有当过班长"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 440,
+      "original": "我从来没有被公共场所赶出去",
+      "propuesta": "我从来没有被某个公共营业场所赶出去"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 442,
+      "original": "我从来没有成为夜店最后一个离开的人",
+      "propuesta": "我从来没有成为最后一个离开夜店的人"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 448,
+      "original": "我从来没有在办事时被抓包",
+      "propuesta": "我从来没有做爱时被撞见"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 449,
+      "original": "我从来没有嗑高了回家被父母抓到",
+      "propuesta": "我从来没有抽大麻抽嗨后回家被抓到"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 451,
+      "original": "我从来没有做爱被岳父母或公婆抓到",
+      "propuesta": "我从来没有做爱时被对象的父母撞见"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 460,
+      "original": "我从来没有把自己的酒拍照发上社交媒体",
+      "propuesta": "我从来没有把正在喝的酒拍照发到抖音"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 462,
+      "original": "我从来没有发完动态后反复查看到底是谁看了。",
+      "propuesta": "我从来没有发完限时动态后反复查看到底是谁看了。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 463,
+      "original": "我从来没有酒精中毒",
+      "propuesta": "我从来没有因为酒精中毒而昏迷过"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 468,
+      "original": "我从来没有幻想过这部手机的主人",
+      "propuesta": "我从来没有对这部手机的主人有过性幻想"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 469,
+      "original": "我从来没有对群里某个人有过性幻想",
+      "propuesta": "我从来没有对在场某个人有过性幻想"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 471,
+      "original": "我从来没有自己有过超过15厘米的阴茎，也没有跟有这种尺寸的人做过爱",
+      "propuesta": "我从来没有自己拥有过超过15厘米的阴茎，也没有跟有这种尺寸的人上过床"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 489,
+      "original": "我从来没有在做爱时把派对神曲放到邻居都听得到",
+      "propuesta": "我从来没有一边听雷鬼顿音乐一边做爱"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 490,
+      "original": "我从来没有嗑高了做爱",
+      "propuesta": "我从来没有抽大麻抽嗨了之后做爱"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 495,
+      "original": "我从来没有嗑到身体非常不舒服",
+      "propuesta": "我从来没有抽大麻抽到脸色发白、浑身难受"
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    400
+    500
   ]
 }
 <!-- AUDIT-END -->
