@@ -262,6 +262,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           133
         ]
+      ],
+      "preferencias": [
+        [
+          0,
+          59
+        ]
       ]
     },
     "non_ios": {}
@@ -1148,12 +1154,103 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 132,
       "original": "Ai dễ xem phim khiêu dâm nhiều nhất?",
       "propuesta": "Ai có vẻ xem phim sex nhiều nhất?"
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "preferencias",
+      "indice": 2,
+      "original": "Uống một ly rượu nhỏ từ cái rốn đầy lông hay hôn kiểu Pháp một người không có răng?",
+      "propuesta": "Uống một shot rượu từ cái rốn đầy lông hay hôn kiểu Pháp một người không có răng?"
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "preferencias",
+      "indice": 11,
+      "original": "lỡ bấm thích một tấm ảnh cũ của người yêu cũ hay lỡ gửi ảnh khỏa thân vào nhóm Zalo công việc?",
+      "propuesta": "Lỡ thả tim ảnh cũ của người yêu cũ hay lỡ gửi ảnh nude vào nhóm Zalo công việc?"
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "preferencias",
+      "indice": 12,
+      "original": "Dùng răng nhổ lông cơ thể cho một người vô gia cư hay để một con gorilla phê cocain thủ dâm cho bạn hết sức?",
+      "propuesta": "Dùng răng nhổ lông cho một người vô gia cư hay để một con khỉ đột phê cocaine tuốt cho bạn hết sức?"
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "preferencias",
+      "indice": 20,
+      "original": "Nhận 1,3 tỷ ₫ hay để bạn thân nhận 26 tỷ ₫?",
+      "propuesta": "Trúng 600 triệu đồng hay để bạn thân trúng 12 tỷ đồng?"
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "preferencias",
+      "indice": 31,
+      "original": "Đánh nhau với 50 con bò cỡ Chihuahua hay 1 con Chihuahua cỡ bò?",
+      "propuesta": "Đánh nhau với 50 con bò đực cỡ Chihuahua hay 1 con Chihuahua cỡ bò đực?"
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "preferencias",
+      "indice": 46,
+      "original": "Không bao giờ phải lòng nữa hay mất vị giác?",
+      "propuesta": "Không bao giờ phải lòng ai nữa hay mất vị giác?"
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "preferencias",
+      "indice": 50,
+      "original": "Ở trong chiến tranh 1 năm hay ở tù 1 năm?",
+      "propuesta": "Trải qua một năm trong chiến tranh hay một năm trong tù?"
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "preferencias",
+      "indice": 53,
+      "original": "Bạn thà ngủ tám tiếng trong mười phút rồi thức dậy và hét lên \"Tôi là cái máy nướng bánh mì!\" không ngừng nghỉ trong ba mươi phút tiếp theo, hay không bao giờ cần ngủ mà phải nằm yên như ma-nơ-canh suốt hai tiếng đồng hồ mỗi ngày?",
+      "propuesta": "Ngủ đủ 8 tiếng chỉ trong 10 phút nhưng mỗi lần tỉnh dậy phải hét «Tôi là cái máy nướng bánh mì!» suốt 30 phút, hay không cần ngủ bao giờ nhưng mỗi ngày phải bất động như ma-nơ-canh trong 2 tiếng?"
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "preferencias",
+      "indice": 54,
+      "original": "Bạn có thể tàng hình bất cứ khi nào bạn muốn nhưng vẫn nhìn thấy quần áo của bạn hoặc có thể đi xuyên tường nhưng phát ra âm thanh báo động khi làm như vậy?",
+      "propuesta": "Tàng hình bất cứ lúc nào nhưng quần áo vẫn hiện rõ, hay đi xuyên tường được nhưng lần nào cũng phát còi báo động?"
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "preferencias",
+      "indice": 55,
+      "original": "Có thể quay ngược thời gian 5 phút mỗi ngày nhưng bị một con gà đuổi theo trong 24 giờ tiếp theo, hay có thể dừng thời gian 5 phút mỗi ngày nhưng lại để trần hoàn toàn khi làm như vậy?",
+      "propuesta": "Mỗi ngày được quay ngược thời gian 5 phút nhưng bị một con gà mái đuổi suốt 24 tiếng tiếp theo, hay được dừng thời gian 5 phút mỗi ngày nhưng mỗi lần làm thế lại rụng sạch tóc và lông trên người?"
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "preferencias",
+      "indice": 57,
+      "original": "Rằng mỗi khi bạn bước vào phòng, nhạc xiếc sẽ vang lên hay mỗi khi bạn rời khỏi, mọi người có mặt đều vỗ tay nhẹ nhõm?",
+      "propuesta": "Cứ bước vào phòng là nhạc xiếc vang lên, hay cứ bước ra là mọi người vỗ tay vì nhẹ nhõm?"
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "preferencias",
+      "indice": 58,
+      "original": "Rằng mỗi khi bạn hắt hơi, quần bạn sẽ tụt xuống hay mỗi khi bạn ngáp bạn sẽ hét lên như một con dê?",
+      "propuesta": "Cứ hắt hơi là tụt quần, hay cứ ngáp là be be như dê?"
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "preferencias",
+      "indice": 59,
+      "original": "Mỗi lần đội tuyển Việt Nam ghi bàn, người gần nhất đấm bạn thật mạnh, hay sống trong thế giới Messi sinh ở Pháp và Pháp vô địch World Cup 2022?",
+      "propuesta": "Mỗi lần đội tuyển Việt Nam ghi bàn, người gần nhất tát bạn thật mạnh, hay sống trong thế giới Messi sinh ở Pháp và Pháp vô địch World Cup 2022?"
     }
   ],
   "siguiente": [
     "ios",
     "preferencias",
-    0
+    60
   ]
 }
 <!-- AUDIT-END -->
