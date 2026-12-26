@@ -318,6 +318,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           22
         ]
+      ],
+      "challenges123": [
+        [
+          0,
+          413
+        ]
       ]
     }
   },
@@ -2932,11 +2938,599 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 20,
       "original": "Lần lượt kể tên cách nói khác của từ “uống”. Tiếng lóng thông dụng cũng tính.",
       "propuesta": "Lần lượt kể các cách nói khác của từ «uống». Tiếng lóng cũng tính."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 4,
+      "original": "Kể 3 món ăn bạn sẽ dùng để làm không khí nóng hơn.",
+      "propuesta": "Kể 3 món ăn bạn sẽ dùng để làm nóng bầu không khí."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 6,
+      "original": "Kể 3 người bạn mà bạn có thể ngồi xem khiêu dâm cùng.",
+      "propuesta": "Kể 3 đứa bạn mà bạn có thể xem phim sex cùng."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 9,
+      "original": "Kể 3 người nổi tiếng được biết đến vì có cái... rất to...",
+      "propuesta": "Kể 3 người nổi tiếng vì có cái... rất to."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 24,
+      "original": "Kể 3 thứ hồi nhỏ bạn ghét nhưng giờ lại thích.",
+      "propuesta": "Kể 3 thứ hồi nhỏ thấy kinh tởm nhưng giờ lại mê."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 27,
+      "original": "Kể 3 câu bạn nói khi thức dậy với cơn cơn mệt sau say.",
+      "propuesta": "Kể 3 câu bạn hay nói khi sáng dậy vẫn còn vật vờ vì say rượu."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 28,
+      "original": "Kể 3 câu bạn sẽ nói nếu nó đi nhầm lỗ.",
+      "propuesta": "Kể 3 câu bạn sẽ nói nếu đối phương đưa nhầm lỗ."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 35,
+      "original": "Kể 3 thứ bạn sẽ làm trong bộ phim khiêu dâm của chính mình.",
+      "propuesta": "Kể 3 việc bạn sẽ làm trong bộ phim sex của chính mình."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 39,
+      "original": "Kể 3 thứ không nên nói trong lúc quan hệ ba người.",
+      "propuesta": "Kể 3 câu không nên nói trong lúc chơi threesome."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 49,
+      "original": "Kể 3 thứ có thể đi sai khi làm tình kiểu tư thế từ phía sau.",
+      "propuesta": "Kể 3 chuyện có thể trục trặc khi quan hệ tư thế doggy."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 50,
+      "original": "Kể 3 thứ có thể đi sai khi xuất tinh lên mặt.",
+      "propuesta": "Kể 3 chuyện có thể trục trặc khi xuất tinh lên mặt."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 51,
+      "original": "Kể 3 thứ có thể đi sai trong phát trực tiếp về tưởng tượng tình dục.",
+      "propuesta": "Kể 3 chuyện có thể trục trặc khi livestream về những tưởng tượng tình dục."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 53,
+      "original": "Kể 3 thứ có thể bù lại cho dương vật siêu nhỏ.",
+      "propuesta": "Kể 3 việc bạn có thể làm để bù đắp cho cậu nhỏ siêu bé."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 76,
+      "original": "Kể 3 cách nói với ai đó rằng họ đang dính thức ăn ở răng.",
+      "propuesta": "Kể 3 cách nói với ai đó rằng họ bị giắt thức ăn ở kẽ răng."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 77,
+      "original": "Kể 3 cách nói với ai đó rằng khóa quần họ đang mở.",
+      "propuesta": "Kể 3 cách nói với ai đó rằng họ chưa kéo khóa quần."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 83,
+      "original": "Kể 3 cách giả vờ một vụ tai nạn cho thật.",
+      "propuesta": "Kể 3 cách giả vờ gặp tai nạn."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 89,
+      "original": "Kể 3 cách giấu vết dấu hôn.",
+      "propuesta": "Kể 3 cách giấu dấu hickey."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 95,
+      "original": "Kể 3 cách biết rằng nó đã vào sâu.",
+      "propuesta": "Kể 3 cách nhận ra đối phương đã đưa vào tận sâu bên trong."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 96,
+      "original": "Kể 3 cách che một lỗ nứt trên kính chắn gió.",
+      "propuesta": "Kể 3 cách che một cái lỗ trên kính chắn gió."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 97,
+      "original": "Kể 3 câu nhân viên pha chế có thể nói khi phục vụ bia.",
+      "propuesta": "Kể 3 câu cửa miệng của dân chuyên thả thính."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 107,
+      "original": "Kể 3 cách làm quan hệ bằng miệng cho nam.",
+      "propuesta": "Kể 3 kiểu blowjob."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 108,
+      "original": "Kể 3 cách xử lý cương buổi sáng.",
+      "propuesta": "Kể 3 cách xử lý lúc cậu nhỏ chào cờ buổi sáng."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 111,
+      "original": "Kể 3 lời nói dối to ngang câu “Tôi đang ra khỏi nhà rồi”.",
+      "propuesta": "Kể 3 lời nói dối to ngang câu «Tao đang ra khỏi nhà rồi»."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 115,
+      "original": "Kể 3 lúc bạn để người đi hẹn hò cùng trả tiền.",
+      "propuesta": "Kể 3 lần bạn để người hẹn hò cùng mình trả tiền."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 124,
+      "original": "Cho 3 lý do để tham gia quan hệ tình dục tập thể với bà của bạn.",
+      "propuesta": "Cho 3 lý do để chơi sex tập thể với bà của mình."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 125,
+      "original": "Cho 3 lý do để tham gia một chương trình trò chơi truyền hình truyền hình.",
+      "propuesta": "Cho 3 lý do để tham gia một gameshow truyền hình."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 135,
+      "original": "Kể 3 người bạn muốn quay khiêu dâm cùng.",
+      "propuesta": "Kể 3 người bạn muốn quay phim sex cùng."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 140,
+      "original": "Kể 3 thử thách sinh tồn bạn nghĩ mình sẽ thắng.",
+      "propuesta": "Kể 3 thử thách sinh tồn mà bạn sẽ về nhất."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 143,
+      "original": "Cho 3 lý do để đi nhà thờ khi mặc thong.",
+      "propuesta": "Cho 3 lý do để đi lễ nhà thờ trong bộ đồ lót lọt khe."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 144,
+      "original": "Cho 3 lý do để mang bơ tới buổi Tinder date tiếp theo.",
+      "propuesta": "Cho 3 lý do để mang bơ tới buổi hẹn Tinder tiếp theo."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 146,
+      "original": "Cho 3 lý do để xóa ảnh chụp với người yêu cũ.",
+      "propuesta": "Cho 3 lý do để không xóa ảnh chụp với người yêu cũ."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 148,
+      "original": "Cho 3 lý do để ẩn Instagram tin khỏi ai đó.",
+      "propuesta": "Cho 3 lý do để ẩn story Instagram của mình với một người."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "Cho 3 lý do khiến bạn đổi xu hướng tính dục.",
+      "propuesta": "Cho 3 lý do khiến bạn muốn hẹn hò với người cùng giới."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 158,
+      "original": "Kể 3 dấu hiệu cảnh báo khi đang tìm hiểu một người.",
+      "propuesta": "Kể 3 red flag khi đang tìm hiểu một người."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 159,
+      "original": "Kể 3 quy tắc cơ bản để mối quan hệ bạn tình không ràng buộc hoạt động ổn.",
+      "propuesta": "Kể 3 quy tắc cơ bản để mối quan hệ FWB (bạn tình không ràng buộc) suôn sẻ."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 167,
+      "original": "Kể 3 cách giảm đau ê ẩm sau khi làm tình.",
+      "propuesta": "Kể 3 cách để không bị đau nhức cơ sau khi quan hệ."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 172,
+      "original": "Kể 3 cách sử dụng vòi sen.",
+      "propuesta": "Kể 3 cách dùng đầu vòi sen."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 174,
+      "original": "Kể 3 lợi ích khi hẹn hò với người thấp.",
+      "propuesta": "Kể 3 lợi ích khi hẹn hò với người thấp bé."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 179,
+      "original": "Kể 3 nơi tệ nhất để quay khiêu dâm.",
+      "propuesta": "Kể 3 nơi tệ nhất để quay phim sex."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 180,
+      "original": "Kể 3 công dụng chính của sáp dầu khoáng.",
+      "propuesta": "Kể 3 công dụng chính của Vaseline."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 187,
+      "original": "Cho 3 lý do chữa cháy sau khi xong trong 2 giây.",
+      "propuesta": "Cho 3 lời chữa cháy sau khi xuất tinh chỉ trong 2 giây."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 191,
+      "original": "Cho 3 lý do để quickie ngay tại đây, ngay bây giờ.",
+      "propuesta": "Cho 3 lý do để làm một nháy thật nhanh ngay tại đây."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 194,
+      "original": "Cho 3 lý do để nhắn tin qua Zalo.",
+      "propuesta": "Cho 3 lý do để liên lạc qua Zalo."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 197,
+      "original": "Cho 3 lý do để cởi trần.",
+      "propuesta": "Cho 3 lý do để để ngực trần."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 209,
+      "original": "Cho 3 lý do để có bạn xấu.",
+      "propuesta": "Cho 3 lý do để có bạn bè xấu xí."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 215,
+      "original": "Cho 3 lý do để khỏa thân nơi công cộng.",
+      "propuesta": "Cho 3 lý do để đi khỏa thân hoàn toàn."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 216,
+      "original": "Cho 3 lý do để đưa nhân viên pha chế về nhà.",
+      "propuesta": "Cho 3 lý do để đưa anh chàng hoặc cô nàng bartender về nhà."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 225,
+      "original": "Cho 3 lý do để ngủ với Chúa Cha và Chúa Con (nhưng không phải Chúa Thánh Thần).",
+      "propuesta": "Cho 3 lý do để ngủ với cả hai cha con."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 227,
+      "original": "Kể 3 phản ứng nếu người yêu đưa bạn một strap-on.",
+      "propuesta": "Kể 3 phản ứng của bạn nếu người yêu tặng một chiếc strap-on."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 234,
+      "original": "Kể 3 thứ thật hơn vòng một bạn thấy trên “Đảo Thiên Đường”.",
+      "propuesta": "Kể 3 thứ thật hơn vòng một giả trên «Đảo Thiên Đường»."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 236,
+      "original": "Kể 3 thứ tồn tại ngắn hơn Cộng hòa Catalunya năm 2017.",
+      "propuesta": "Kể 3 thứ còn chóng tàn hơn hôn nhân của người nổi tiếng."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 238,
+      "original": "Kể 3 việc bạn làm khi horny.",
+      "propuesta": "Kể 3 việc bạn làm khi đang nứng."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 239,
+      "original": "Kể 3 thứ bạn cực kỳ tệ.",
+      "propuesta": "Kể 3 việc bạn làm dở tệ."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 241,
+      "original": "Kể 3 thứ bạn không bao giờ nói với mẹ chồng hoặc mẹ vợ.",
+      "propuesta": "Kể 3 câu bạn sẽ không bao giờ nói với mẹ chồng hoặc mẹ vợ."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 242,
+      "original": "Kể 3 thứ người khác nói sau lưng bạn.",
+      "propuesta": "Kể 3 điều người ta hay nói sau lưng bạn."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 254,
+      "original": "Kể 3 quốc gia mà nếu đi du học bạn chắc mình sẽ làm tình nhiều hơn.",
+      "propuesta": "Kể 3 điểm đến du học mà bạn chắc chắn sẽ được làm tình nhiều hơn."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 271,
+      "original": "Kể 3 cái tên mang kiểu khuôn mẫu dân quẩy.",
+      "propuesta": "Kể 3 cái tên nghe là nghĩ ngay đến dân chuyên đi quẩy."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 272,
+      "original": "Kể 3 đồ vật hằng ngày làm bạn hứng.",
+      "propuesta": "Kể 3 đồ vật hằng ngày làm bạn nứng."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 277,
+      "original": "Kể 3 nghề khiến bạn nảy sinh tưởng tượng tình dục.",
+      "propuesta": "Kể 3 nghề khiến bạn nảy sinh những tưởng tượng tình dục."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 287,
+      "original": "Kể 3 subscription hằng tháng bạn không thể sống thiếu.",
+      "propuesta": "Kể 3 gói đăng ký trả phí hằng tháng mà bạn không thể sống thiếu."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 295,
+      "original": "Kể 3 thứ lớn nhất bạn từng cho vào miệng.",
+      "propuesta": "Kể 3 thứ to nhất bạn từng ăn."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 300,
+      "original": "Nghĩ ra 3 cách phạm lỗi ở chỗ làm theo kiểu cực đoan.",
+      "propuesta": "Nghĩ ra 3 cách làm hỏng bét mọi chuyện ở chỗ làm."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 301,
+      "original": "Nghĩ ra 3 prank tàn nhẫn để chơi roommate.",
+      "propuesta": "Nghĩ ra 3 trò chơi khăm ác độc với bạn cùng phòng."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 304,
+      "original": "Chửi đuổi ai đó đi bằng 3 ngôn ngữ khác nhau.",
+      "propuesta": "Chửi ai đó «cút mẹ đi» bằng 3 ngôn ngữ khác nhau."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 311,
+      "original": "Kể 3 thứ khó giải thích hơn string theory.",
+      "propuesta": "Kể 3 thứ khó giải thích hơn lý thuyết dây."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 312,
+      "original": "Kể 3 thứ awkward hơn sự im lặng trong thang máy.",
+      "propuesta": "Kể 3 thứ ngượng ngùng hơn cảnh im phăng phắc trong thang máy."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 315,
+      "original": "Kể 3 câu bạn nói với bản thân sau khi xem khiêu dâm.",
+      "propuesta": "Kể 3 câu tự nhủ sau khi xem phim sex xong."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 319,
+      "original": "Kể 3 nơi bạn có thể bị ướt.",
+      "propuesta": "Kể 3 nơi bạn có thể làm ướt cậu nhỏ của mình."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 322,
+      "original": "Kể 3 lúc bạn kết thúc trong tư thế bò bằng bốn chi.",
+      "propuesta": "Kể 3 tình huống cuối cùng bạn phải bò bằng cả tay lẫn chân."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 323,
+      "original": "Kể 3 bộ phim bạn ước có bản khiêu dâm.",
+      "propuesta": "Kể 3 bộ phim bạn ước có bản phim sex."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 337,
+      "original": "Kể 3 điều bạn học được từ reality TV.",
+      "propuesta": "Kể 3 điều bạn học được từ truyền hình thực tế."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 338,
+      "original": "Kể 3 thứ tiền không thể mua hoặc thay thế.",
+      "propuesta": "Kể 3 thứ tiền không thể thay thế."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 356,
+      "original": "Kể 3 bộ đồ gợi cảm.",
+      "propuesta": "Kể 3 kiểu hóa trang gợi cảm."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 358,
+      "original": "Kể 3 từ lóng mà bà bạn chắc không hiểu.",
+      "propuesta": "Kể 3 cách nói mà bà bạn chắc không hiểu."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 361,
+      "original": "Kể 3 cách làm còng tay DIY.",
+      "propuesta": "Kể 3 cách tự chế còng tay."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 362,
+      "original": "Kể 3 cách làm đầu óc trống rỗng.",
+      "propuesta": "Kể 3 cách để đầu óc thư thái."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 366,
+      "original": "Kể 3 câu kinh điển trong khiêu dâm.",
+      "propuesta": "Kể 3 câu kinh điển trong phim sex."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 377,
+      "original": "Kể 3 nghề thường xuất hiện trong phim khiêu dâm.",
+      "propuesta": "Kể 3 nghề thường xuất hiện trong phim sex."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 379,
+      "original": "Cho 3 lý do để đưa số điện thoại sai cho ai đó.",
+      "propuesta": "Cho 3 lý do để cố tình cho ai đó số điện thoại sai."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 384,
+      "original": "Cho 3 lý do để từ chối quan hệ ba người.",
+      "propuesta": "Cho 3 lý do để từ chối threesome."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 390,
+      "original": "Kể 3 phản ứng khi người bạn vừa làm tình nói sau đó rằng họ bị chlamydia.",
+      "propuesta": "Kể 3 phản ứng khi vừa quan hệ xong thì đối phương bảo họ bị chlamydia."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 394,
+      "original": "Kể 3 loạt phim bạn muốn được sống trong thế giới đó.",
+      "propuesta": "Kể 3 bộ phim bộ mà bạn muốn được sống trong thế giới của chúng."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 400,
+      "original": "Kể 3 lợi ích của ngủ với bạn thân.",
+      "propuesta": "Kể 3 lợi ích của việc ngủ với bạn thân."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 403,
+      "original": "Kể 3 thể loại khiêu dâm kỳ lạ nhất.",
+      "propuesta": "Kể 3 thể loại phim sex kỳ lạ nhất."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 410,
+      "original": "Kể 3 điểm ngoại hình đẹp nhất của bạn.",
+      "propuesta": "Kể 3 điểm đẹp nhất trên cơ thể bạn."
     }
   ],
   "siguiente": [
     "non_ios",
-    "challenges123",
+    "quienMasProbableFrases",
     0
   ]
 }
