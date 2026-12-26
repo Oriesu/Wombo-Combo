@@ -348,7 +348,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          94
+          189
         ]
       ]
     }
@@ -9901,12 +9901,180 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 90,
       "original": "Kọ orúkọ rẹ láti ẹ̀yìn sí iwájú. Tí o bá ṣe aṣìṣe, mu",
       "propuesta": "Pe àwọn lẹ́tà orúkọ rẹ láti ẹ̀yìn sí iwájú. Tí o bá ṣe aṣìṣe, mu"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "retos",
+      "indice": 99,
+      "original": "Ya àwòrán olùṣeré kan! Tí kò sí ẹni tó mọ ẹni náà, ìwọ mu. Tí wọ́n bá mọ̀, olùṣeré náà là",
+      "propuesta": "Ya àwòrán olùṣeré kan! Tí kò sí ẹni tó mọ ẹni náà, ìwọ mu. Tí wọ́n bá mọ̀ ọ́, ẹni tí o yà náà ni yóò mu"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "retos",
+      "indice": 102,
+      "original": "Fún ìyípo méjì, ìwọ àti olùṣeré tó dojú kọ ọ máa ṣe ìpèníjà ara yín",
+      "propuesta": "Fún ìyípo méjì, ìwọ àti olùṣeré tó dojú kọ ọ́ gbọ́dọ̀ jọ ṣe gbogbo ìpèníjà tiyín méjèèjì"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "retos",
+      "indice": 105,
+      "original": "Fún ìyípo méjì tó ń bọ̀, máa rìn lọ́ra gan-an bí ẹni pé àkókò ń lọ lọ́ra tàbí mu díẹ̀ lẹ́ẹ̀mẹ́ta",
+      "propuesta": "Fún ìyípo méjì tó ń bọ̀, ṣe gbogbo ohun lọ́ra bí slow motion tàbí mu díẹ̀ lẹ́ẹ̀mẹ́ta"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "retos",
+      "indice": 107,
+      "original": "Fún ìyípo kan, pa ọwọ́ kan mọ́ ejika olùṣeré tó wà ní ọ̀tún rẹ àti ẹsẹ̀ kan mọ́ olùṣeré tó wà ní òsì rẹ. Tí o bá dáwọ́ dúró, mu díẹ̀ lẹ́ẹ̀mẹ́rin",
+      "propuesta": "Fún ìyípo kan, pa ọwọ́ kan mọ́ ejika olùṣeré tó wà ní ọ̀tún rẹ àti ẹsẹ̀ kan mọ́ olùṣeré tó wà ní òsì rẹ. Bí o kò bá ṣe é tàbí o bá yọ ọ̀kan tàbí méjèèjì, mu díẹ̀ lẹ́ẹ̀mẹ́rin"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "retos",
+      "indice": 110,
+      "original": "Fún ìyípo kan, sọ̀rọ̀ pẹ̀lú ohùn rẹ tó ń fa ìfẹ́ ìbálòpọ̀ jù",
+      "propuesta": "Fún ìyípo kan, sọ̀rọ̀ pẹ̀lú ohùn sexy rẹ tó dára jù"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "retos",
+      "indice": 119,
+      "original": "Ẹgbẹ́ yan ẹni tí o gbọ́dọ̀ fi ìfiranṣẹ́ 'Ṣé a pàdé?' ránṣẹ́ sí tàbí mu díẹ̀ lẹ́ẹ̀mẹ́ta",
+      "propuesta": "Ẹgbẹ́ yan ẹni tí o gbọ́dọ̀ fi DM 'Ṣé a lè pàdé?' ránṣẹ́ sí tàbí mu díẹ̀ lẹ́ẹ̀mẹ́ta"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "retos",
+      "indice": 121,
+      "original": "Ẹgbẹ́ fi fọ́tò tí wọ́n fẹ́ sí ìtàn ayélujára rẹ. Tí o bá kọ̀ tàbí pa á rẹ́, kun gíláàsì rẹ kí o sì mu tán",
+      "propuesta": "Ẹgbẹ́ fi fọ́tò tí wọ́n fẹ́ sí story rẹ. Tí o bá kọ̀ tàbí pa á rẹ́, kun gíláàsì rẹ kí o sì mu tán"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "retos",
+      "indice": 137,
+      "original": "Fi fọ́tò ara rẹ ránṣẹ́ sí ẹni tí o ti yapa pẹ̀lú tàbí mu díẹ̀ lẹ́ẹ̀mẹ́ta",
+      "propuesta": "Fi selfie ránṣẹ́ sí ex rẹ tàbí mu díẹ̀ lẹ́ẹ̀mẹ́ta"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "retos",
+      "indice": 138,
+      "original": "Ru orúkọ ara rẹ jáde pẹ̀lú ẹ̀fúùfù tàbí mu díẹ̀ lẹ́ẹ̀mejì",
+      "propuesta": "Rẹ́gì kí o sì sọ orúkọ ara rẹ tàbí mu díẹ̀ lẹ́ẹ̀mejì"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "retos",
+      "indice": 142,
+      "original": "Fi ìfiranṣẹ́ sí ẹni tí o ti yapa pẹ̀lú pé o ṣàárò rẹ tàbí mu díẹ̀ lẹ́ẹ̀mẹ́ta",
+      "propuesta": "Fi message sí ex rẹ pé o ṣàárò rẹ̀ tàbí mu díẹ̀ lẹ́ẹ̀mẹ́ta"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "retos",
+      "indice": 143,
+      "original": "Fi ìfiranṣẹ́ sí ẹni tí o ti yapa pẹ̀lú: 'Mo ní chlamydia' tàbí mu díẹ̀ lẹ́ẹ̀mẹ́ta",
+      "propuesta": "Fi message sí ex rẹ pé 'Mo ní chlamydia' tàbí mu díẹ̀ lẹ́ẹ̀mẹ́ta"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "retos",
+      "indice": 155,
+      "original": "Ṣe ìdárayá fífi ọwọ́ gbé ara sókè márùn-ún tàbí mu díẹ̀ lẹ́ẹ̀mẹ́ta",
+      "propuesta": "Ṣe push-up márùn-ún tàbí mu díẹ̀ lẹ́ẹ̀mẹ́ta"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "retos",
+      "indice": 156,
+      "original": "Ṣe ìdárayá fífi ọwọ́ gbé ara sókè márùn-ún pẹ̀lú olùṣeré míì tó dubulẹ̀ lábẹ́ rẹ. Fẹnuko rẹ ní gbogbo ìgbà tí o bá sọ̀kalẹ̀",
+      "propuesta": "Ṣe push-up márùn-ún pẹ̀lú olùṣeré míì tó dubulẹ̀ lábẹ́ rẹ. Fẹnuko rẹ̀ ní gbogbo ìgbà tí o bá sọ̀kalẹ̀"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "retos",
+      "indice": 160,
+      "original": "Ṣe àfihàn ọ̀nà mẹ́ta láti yọ ìdí rẹ láìlo ọwọ́",
+      "propuesta": "Fi ìṣe hàn ní ọ̀nà mẹ́ta tí o lè ha ìdí rẹ láìlo ọwọ́"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "retos",
+      "indice": 163,
+      "original": "Fún ---- ní ìwọ́rafúnni tàbí mu díẹ̀ lẹ́ẹ̀mẹ́ta",
+      "propuesta": "Fún ---- ní massage tàbí mu díẹ̀ lẹ́ẹ̀mẹ́ta"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "retos",
+      "indice": 167,
+      "original": "Ṣe bí ẹni pé o ń fi ọwọ́ pa ẹ̀yà ìbímọ ohun àkọ́kọ́ tí o rí fún ìṣẹ́jú-aaya 10",
+      "propuesta": "Ṣe bí ẹni pé o ń fi ọwọ́ pa ẹ̀yà ìbímọ ohun àkọ́kọ́ tí o rí fún ìṣẹ́jú-àáyá 10"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "retos",
+      "indice": 168,
+      "original": "Ṣe ìdárayá jíjókòó-sí-dídìde pẹ̀lú ohun kan lórí rẹ. Tó bá ṣubú, mu díẹ̀ lẹ́ẹ̀mejì",
+      "propuesta": "Ṣe squat kan pẹ̀lú ohun kan tí kò gbọ́dọ̀ ṣubú lórí rẹ. Tó bá ṣubú, ìwọ mu díẹ̀ lẹ́ẹ̀mejì"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "retos",
+      "indice": 169,
+      "original": "Ya fọ́tò ara rẹ pẹ̀lú ohun mímu rẹ, fi ránṣẹ́ sí ìyá rẹ tàbí mu díẹ̀ lẹ́ẹ̀mẹ́ta",
+      "propuesta": "Ya selfie pẹ̀lú ohun mímu rẹ, fi ránṣẹ́ sí ìyá rẹ tàbí mu díẹ̀ lẹ́ẹ̀mẹ́ta"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "retos",
+      "indice": 171,
+      "original": "Ya fọ́tò tó fi ẹ̀rẹ̀kẹ́ méjì rẹ hàn, fi ránṣẹ́ sí ẹni tí o nífẹ̀ẹ́ sí tàbí mu díẹ̀ lẹ́ẹ̀mẹ́ta",
+      "propuesta": "Ya fọ́tò tó fi àgbọ̀n méjì rẹ hàn, fi ránṣẹ́ sí crush rẹ tàbí mu díẹ̀ lẹ́ẹ̀mẹ́ta"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "retos",
+      "indice": 172,
+      "original": "Run ẹ̀mí gbogbo ènìyàn, sọ ẹni tó buru jù tàbí mu díẹ̀ lẹ́ẹ̀mẹ́ta",
+      "propuesta": "Gbóòórùn èémí gbogbo ènìyàn, sọ ẹni tó buru jù tàbí mu díẹ̀ lẹ́ẹ̀mẹ́ta"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "retos",
+      "indice": 173,
+      "original": "Run abẹ́ apá olùṣeré tí ẹgbẹ́ yan",
+      "propuesta": "Gbóòórùn abẹ́ apá olùṣeré tí ẹgbẹ́ yan"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "retos",
+      "indice": 176,
+      "original": "Fara wé ológbò, jẹ́ kí ẹni tí o yan máa fi ọwọ́ bo ọ",
+      "propuesta": "Fara wé ológbò, jẹ́ kí ẹni tí o yan máa fi ọwọ́ rọ ara rẹ bí ológbò"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "retos",
+      "indice": 183,
+      "original": "Fara wé ìró ẹni tó dé òpin ìgbádùn ní èdè ajeji kan",
+      "propuesta": "Fara wé ìró ẹni tó dé òpin ìgbádùn ní èdè Jámánì"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "retos",
+      "indice": 187,
+      "original": "Pààrọ̀ ṣọ́ọ̀tì pẹ̀lú ẹni ti abo/akọ ìdákẹ́jì tàbí mu díẹ̀ lẹ́ẹ̀mẹ́ta",
+      "propuesta": "Pààrọ̀ T-shirt pẹ̀lú ẹni tí kì í ṣe akọ tàbí abo bíi tìrẹ tàbí mu díẹ̀ lẹ́ẹ̀mẹ́ta"
     }
   ],
   "siguiente": [
     "non_ios",
     "retos",
-    95
+    190
   ]
 }
 <!-- AUDIT-END -->
