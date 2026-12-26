@@ -266,7 +266,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "preferencias": [
         [
           0,
-          59
+          119
         ]
       ]
     },
@@ -1245,12 +1245,96 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 59,
       "original": "Mỗi lần đội tuyển Việt Nam ghi bàn, người gần nhất đấm bạn thật mạnh, hay sống trong thế giới Messi sinh ở Pháp và Pháp vô địch World Cup 2022?",
       "propuesta": "Mỗi lần đội tuyển Việt Nam ghi bàn, người gần nhất tát bạn thật mạnh, hay sống trong thế giới Messi sinh ở Pháp và Pháp vô địch World Cup 2022?"
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "preferencias",
+      "indice": 60,
+      "original": "Mọi tin nhắn Zalo bạn gửi đều được gửi bản sao cho người yêu, hay mỗi ngày để một con hamster quyết định hôm đó bạn gặp may hay xui?",
+      "propuesta": "Mọi tin nhắn Zalo bạn gửi đều được chuyển tiếp cho người yêu, hay ngày nào cũng để một con hamster quyết định hôm đó bạn vui hay khổ?"
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "preferencias",
+      "indice": 68,
+      "original": "Để Louvre mở triển lãm về toàn bộ đời sống tình cảm của bạn hay ngủ trong xe rác 1 tháng?",
+      "propuesta": "Bảo tàng Mỹ thuật Việt Nam mở triển lãm về toàn bộ chuyện tình của bạn hay phải ngủ trong xe rác 1 tháng?"
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "preferencias",
+      "indice": 69,
+      "original": "Luôn chọn đúng hàng chậm nhất hay lần nào cần đi vệ sinh cũng thấy phòng đang có người?",
+      "propuesta": "Luôn chọn làn đường hoặc hàng chờ chậm nhất, hay cứ cần đi vệ sinh là có người chiếm chỗ?"
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "preferencias",
+      "indice": 74,
+      "original": "Rằng tất cả những đứa trẻ chỉ vào bạn và bắt đầu khóc hay tất cả những người lớn tuổi đều nhầm bạn với người nợ tiền họ?",
+      "propuesta": "Đứa trẻ nào thấy bạn cũng chỉ tay vào bạn rồi khóc, hay người già nào cũng tưởng bạn là người nợ tiền họ?"
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "preferencias",
+      "indice": 77,
+      "original": "Để mẹ viết truyện khiêu dâm với bạn làm nhân vật chính, hay để nhà người yêu treo tranh khỏa thân của bạn trong phòng ăn?",
+      "propuesta": "Mẹ viết truyện sex mà bạn là nhân vật chính, hay bố mẹ người yêu treo tranh khỏa thân của bạn trong phòng ăn?"
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "preferencias",
+      "indice": 87,
+      "original": "Bạn thà để cái bóng của chính mình cố gắng giết bạn ba lần một ngày, hay tự mình bị xoắn tinh hoàn?",
+      "propuesta": "Bị cái bóng của chính mình tìm cách giết 3 lần mỗi ngày hay bị xoắn tinh hoàn?"
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "preferencias",
+      "indice": 89,
+      "original": "Để một người bên nhà người yêu ghét bạn tận xương, hay cực kỳ bị bạn hấp dẫn về tình dục và thể hiện lộ liễu?",
+      "propuesta": "Bị bố hoặc mẹ người yêu ghét tận xương, hay bị một trong hai người mê về thể xác đến mức lộ liễu?"
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "preferencias",
+      "indice": 95,
+      "original": "Ngồi lên bánh hay ăn bánh?",
+      "propuesta": "Ngồi lên bánh kem hay ăn bánh kem?"
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "preferencias",
+      "indice": 98,
+      "original": "Làm nô lệ cho một triệu phú tử tế hay làm người yêu của một kẻ khốn nạn hoàn toàn?",
+      "propuesta": "Làm nô lệ cho một triệu phú tử tế hay làm người yêu của một kẻ cực kỳ khốn nạn?"
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "preferencias",
+      "indice": 108,
+      "original": "Làm người vô gia cư hạnh phúc ở một bang miền Trung Tây Hoa Kỳ ủng hộ Đảng Dân chủ, hay làm Hitler hai năm trước khi tự sát?",
+      "propuesta": "Làm người vô gia cư hạnh phúc ở một thành phố lớn hay sống trong vai Hitler hai năm trước khi ông ta chết?"
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "preferencias",
+      "indice": 109,
+      "original": "Làm vegan hay feminist?",
+      "propuesta": "Ăn thuần chay hay theo chủ nghĩa nữ quyền?"
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "preferencias",
+      "indice": 119,
+      "original": "Có tóc Donald Trump hay lông mày Frida Kahlo?",
+      "propuesta": "Có mái tóc như Donald Trump hay cặp lông mày như Frida Kahlo?"
     }
   ],
   "siguiente": [
     "ios",
     "preferencias",
-    60
+    120
   ]
 }
 <!-- AUDIT-END -->
