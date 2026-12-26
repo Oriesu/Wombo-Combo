@@ -1,1 +1,1 @@
-game_data_za.json
+game_data_zdj.json

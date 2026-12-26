@@ -3778,3 +3778,7 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 ### Zhuang (`za`)
 
 - Interferencia detectada: `player`, `round`, `team`, `challenge`, `sex toy`, `orgasm`, `penis`, `masturbate`, `toilet`, `condom`, `shoe size`, `hair curl`, `single`, `break-up`, `music taste`, `drunken`, `ticklish`, `competitive`, `cracked screen`, `phone sex`, `T-shirt`, `selfie`, `private account`, `swallow semen`, `dating app`, `push-up`, `arm wrestle`, `flip cup`; se distingue préstamo establecido, título comercial y alternancia injustificada.
+
+### ShiNgazidja (`zdj`)
+
+- Interferencia detectada: `player`, `joueur`, `tour`, `partie`, `deviner`, `pretend`, `breakup`, `competitive`, `smokers drink`, `Pisces drink`, `ticklish`, `masturber`, `sperm`, `fart`, `phone sex`, `embrasser`, `question`, `manières`, `raisons`, `avantages`, `sexe`, `écouteurs`, `sexting`, `surprise shot`, `groupe`, `insulte`. Diferenciar préstamos franceses integrados/tecnológicos de alternancia masiva o frases completas inglesas; los títulos y anglicismos juveniles reconocibles no se traducen mecánicamente.
