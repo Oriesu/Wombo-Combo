@@ -346,6 +346,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           283
         ]
+      ],
+      "equipos": [
+        [
+          0,
+          128
+        ]
       ]
     }
   },
@@ -26235,11 +26241,613 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 283,
       "original": "تمام بولدینگ: #### بورپی قیل",
       "propuesta": "چیدایش کِره‌ک: #### برپی قیل"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "equipos",
+      "indice": 0,
+      "original": "----, تاپهرینگدهکی ههر بایدهک ادهم وچون 1 قولتوم یچ",
+      "propuesta": "----، گوروهینگده‌گی شریک‌ی یوغ هر آدم اوچون 1 قولتوم ایچ"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "equipos",
+      "indice": 2,
+      "original": "----, تاپهرینگه بهگلیسینگ: تاپهرینگدهکی ههر دااوک یاکی چیزیلهن تېلېفان ېکرهنی وچون 1 قولتوم یچ",
+      "propuesta": "----، گوروهینگگه باغلیق‌سن: گوروهینگده‌گی هر سینیق یا تیرنلگن تلفون ایکرانی اوچون 1 قولتوم ایچ"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "equipos",
+      "indice": 7,
+      "original": "----, 1 مینوت قهرشی گوروهینگ کیییم-ېشیگینې یهخشی سېرېت. سۉنگ چیک, قهرشی گوروه اوتفیتلېری ههقیده 6 سهوال تهییهرلهر.",
+      "propuesta": "----، بیر دقیقه قرشی گوروه‌نینگ کییم‌لریگه یخشی قاراب آل. کەیین تشقریگه چیق. اولر ۉز کییم‌لری حقیده ٦ سوال تۈزیشسین. اوچتاسیگه تۉغری جواب بەرسنگ، گوروهینگ یوتادی."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "equipos",
+      "indice": 8,
+      "original": "----, گوروهینگ تهنلهسین: سېن ستهکهنینگنی گوتهرمهلیمی یاکی الهرینگ هېرسی 1 قولتوم یچمېلیمی? ههکیکی دۉستلهر شو یېرده بېللی بالیهر",
+      "propuesta": "----، گوروهینگ تنله‌سین: سېن ستکانینگنی توگت‌سن‌می یا اولر هر بیری 1 قولتوم ایچسین‌می؟ حقیقی دوست‌لر شو یرده بیلینه‌دی"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "equipos",
+      "indice": 17,
+      "original": "ههر گوروه بیر ۉیینچینی شات یچمېگې تهنلهسین. یچیپ بالهنسانگ ستهکهنی تېرس گایوپ, وستونې بیر بهرمهک بهسیپ, دهشیندهن 5 نهوبهت هیلهنسین. بیرینچی تهمهملهن یوتهدی.",
+      "propuesta": "هر گوروه بیر اویینچی‌نی بیر کیچیک ستکان شراب ایچیش اوچون تنله‌سین. ایچب بولگچ، ستکاننی آغزینی پستگه قلیب میزگه قویسین، بیر بارماغینی اوستیگه قویب اطرافیدن 5 مرتبه آیلنسین. بیرینچی توگتگن یوتادی."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "equipos",
+      "indice": 18,
+      "original": "Each team chooses a representative to compete in ****",
+      "propuesta": "هر گوروه **** ده موسابقه‌لشیش اوچون بیر وکیل تنله‌یدی."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "equipos",
+      "indice": 19,
+      "original": "Each team chooses a representative to compete in ****",
+      "propuesta": "هر گوروه **** ده موسابقه‌لشیش اوچون بیر وکیل تنله‌یدی."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "equipos",
+      "indice": 20,
+      "original": "Each team chooses a representative to compete in ****",
+      "propuesta": "هر گوروه **** ده موسابقه‌لشیش اوچون بیر وکیل تنله‌یدی."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "equipos",
+      "indice": 21,
+      "original": "Each team chooses a representative to compete in ****",
+      "propuesta": "هر گوروه **** ده موسابقه‌لشیش اوچون بیر وکیل تنله‌یدی."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "equipos",
+      "indice": 22,
+      "original": "Each team chooses a representative to compete in ****",
+      "propuesta": "هر گوروه **** ده موسابقه‌لشیش اوچون بیر وکیل تنله‌یدی."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "equipos",
+      "indice": 23,
+      "original": "Each team chooses a representative to compete in ****",
+      "propuesta": "هر گوروه **** ده موسابقه‌لشیش اوچون بیر وکیل تنله‌یدی."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "equipos",
+      "indice": 24,
+      "original": "Each team chooses a representative to compete in ****",
+      "propuesta": "هر گوروه **** ده موسابقه‌لشیش اوچون بیر وکیل تنله‌یدی."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "equipos",
+      "indice": 25,
+      "original": "Each team chooses a representative to compete in ****",
+      "propuesta": "هر گوروه **** ده موسابقه‌لشیش اوچون بیر وکیل تنله‌یدی."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "equipos",
+      "indice": 26,
+      "original": "Each team chooses a representative to compete in ****",
+      "propuesta": "هر گوروه **** ده موسابقه‌لشیش اوچون بیر وکیل تنله‌یدی."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "equipos",
+      "indice": 27,
+      "original": "Each team chooses a representative to compete in ****",
+      "propuesta": "هر گوروه **** ده موسابقه‌لشیش اوچون بیر وکیل تنله‌یدی."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "equipos",
+      "indice": 28,
+      "original": "Each team chooses a representative to compete in ****",
+      "propuesta": "هر گوروه **** ده موسابقه‌لشیش اوچون بیر وکیل تنله‌یدی."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "equipos",
+      "indice": 29,
+      "original": "Each team chooses a representative to compete in ****",
+      "propuesta": "هر گوروه **** ده موسابقه‌لشیش اوچون بیر وکیل تنله‌یدی."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "equipos",
+      "indice": 30,
+      "original": "Each team chooses a representative to compete in ****",
+      "propuesta": "هر گوروه **** ده موسابقه‌لشیش اوچون بیر وکیل تنله‌یدی."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "equipos",
+      "indice": 31,
+      "original": "Each team chooses a representative to compete in ****",
+      "propuesta": "هر گوروه **** ده موسابقه‌لشیش اوچون بیر وکیل تنله‌یدی."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "equipos",
+      "indice": 32,
+      "original": "Each team chooses a representative to compete in ****",
+      "propuesta": "هر گوروه **** ده موسابقه‌لشیش اوچون بیر وکیل تنله‌یدی."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "equipos",
+      "indice": 33,
+      "original": "Each team chooses a representative to compete in ****",
+      "propuesta": "هر گوروه **** ده موسابقه‌لشیش اوچون بیر وکیل تنله‌یدی."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "equipos",
+      "indice": 34,
+      "original": "Each team chooses a representative to compete in ****",
+      "propuesta": "هر گوروه **** ده موسابقه‌لشیش اوچون بیر وکیل تنله‌یدی."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "equipos",
+      "indice": 35,
+      "original": "Each team chooses a representative to compete in ****",
+      "propuesta": "هر گوروه **** ده موسابقه‌لشیش اوچون بیر وکیل تنله‌یدی."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "equipos",
+      "indice": 36,
+      "original": "Each team chooses a representative to compete in ****",
+      "propuesta": "هر گوروه **** ده موسابقه‌لشیش اوچون بیر وکیل تنله‌یدی."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "equipos",
+      "indice": 37,
+      "original": "Each team chooses a representative to compete in ****",
+      "propuesta": "هر گوروه **** ده موسابقه‌لشیش اوچون بیر وکیل تنله‌یدی."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "equipos",
+      "indice": 38,
+      "original": "Each team chooses a representative to compete in ****",
+      "propuesta": "هر گوروه **** ده موسابقه‌لشیش اوچون بیر وکیل تنله‌یدی."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "equipos",
+      "indice": 39,
+      "original": "Each team chooses a representative to compete in ****",
+      "propuesta": "هر گوروه **** ده موسابقه‌لشیش اوچون بیر وکیل تنله‌یدی."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "equipos",
+      "indice": 40,
+      "original": "Each team chooses a representative to compete in ****",
+      "propuesta": "هر گوروه **** ده موسابقه‌لشیش اوچون بیر وکیل تنله‌یدی."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "equipos",
+      "indice": 41,
+      "original": "Each team chooses a representative to compete in ****",
+      "propuesta": "هر گوروه **** ده موسابقه‌لشیش اوچون بیر وکیل تنله‌یدی."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "equipos",
+      "indice": 42,
+      "original": "Each team chooses a representative to compete in ****",
+      "propuesta": "هر گوروه **** ده موسابقه‌لشیش اوچون بیر وکیل تنله‌یدی."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "equipos",
+      "indice": 43,
+      "original": "Each team chooses a representative to compete in ****",
+      "propuesta": "هر گوروه **** ده موسابقه‌لشیش اوچون بیر وکیل تنله‌یدی."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "equipos",
+      "indice": 44,
+      "original": "Each team chooses a representative to compete in ****",
+      "propuesta": "هر گوروه **** ده موسابقه‌لشیش اوچون بیر وکیل تنله‌یدی."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "equipos",
+      "indice": 45,
+      "original": "Each team chooses a representative to compete in ****",
+      "propuesta": "هر گوروه **** ده موسابقه‌لشیش اوچون بیر وکیل تنله‌یدی."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "equipos",
+      "indice": 46,
+      "original": "Each team chooses a representative to compete in ****",
+      "propuesta": "هر گوروه **** ده موسابقه‌لشیش اوچون بیر وکیل تنله‌یدی."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "equipos",
+      "indice": 47,
+      "original": "Each team chooses a representative to compete in ****",
+      "propuesta": "هر گوروه **** ده موسابقه‌لشیش اوچون بیر وکیل تنله‌یدی."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "equipos",
+      "indice": 48,
+      "original": "Each team chooses a representative to compete in ****",
+      "propuesta": "هر گوروه **** ده موسابقه‌لشیش اوچون بیر وکیل تنله‌یدی."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "equipos",
+      "indice": 49,
+      "original": "Each team chooses a representative to compete in ****",
+      "propuesta": "هر گوروه **** ده موسابقه‌لشیش اوچون بیر وکیل تنله‌یدی."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "equipos",
+      "indice": 50,
+      "original": "Each team chooses a representative to compete in ****",
+      "propuesta": "هر گوروه **** ده موسابقه‌لشیش اوچون بیر وکیل تنله‌یدی."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "equipos",
+      "indice": 51,
+      "original": "هر گوروه کییم‌لر نمویشی اوچون بیر وکیل تنله‌سین. سحنه‌ده کیینیش اوسلوبی ېنگ یامان دەپ تاپیلگن ۉیینچی‌نینگ گوروهی بو دورنی یوتقزادی.",
+      "propuesta": "هر گوروه مدېل‌لر نمویشی اوچون بیر وکیل تنله‌سین. سحنه‌ده یوریش اوسلوبی ېنگ یامان بۉلگن ۉیینچی‌نینگ گوروهی بو دورنی یوتقزادی."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "equipos",
+      "indice": 52,
+      "original": "ههر گوروه بیر اېکیلی اتهگدهن چیکهرسین. سۉنگ ههر گوروه هگزهلهرینینگ بېدېنیندې 3 نهرسه گیزلېسین. اېکیللهر گازلېری دهنگیک یهگدهیده 2 مینوتده قهرشی گوروهینگ زهتلهرینی تهپسین.",
+      "propuesta": "هر گوروه بیر وکیل تنله‌سین. وکیل‌لر خونه‌دن چیققچ، هر گوروه ۉز اعضالرینینگ بدنیگه اوچته نرسه یشیرسین. کۉزی باغلنگن وکیل‌لر ایکّی دقیقه‌ده قرشی گوروه یشیرگن نرسه‌لرنی قیدیریدی. کۉپراق نرسه تاپگن گوروه یوتادی."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "equipos",
+      "indice": 53,
+      "original": "ههر گوروه ېنگ کۉپ سیگهرېت چېکیېن ۉیینچینی تهنلهسین. یکیسی ههم دویدوریش هاکموندې 1 قولتوم یچسین",
+      "propuesta": "هر گوروه انگ کوپ سیگار چِکه‌دیگن اویینچینی تنله‌سین. ایکه‌لیسی اخطار اوچون 1 قولتوم ایچسین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "equipos",
+      "indice": 54,
+      "original": "ههر گوروه بودی ېنگ گویچلی ۉیینچینی وهکیل تهنلهسین. 20 سېکونتده کیم کۉپ سقوهت ېتسې یوتهدی.",
+      "propuesta": "هر گوروه سون‌لری ېنگ یخشی ۉیینچینی وکیل قیلیب تنله‌سین. وکیل‌لردن قایسی بیری ٢٠ ثانیه‌ده کۉپراق ۉتیریب تورسه، اوشه یوتادی."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "equipos",
+      "indice": 55,
+      "original": "هر گوروه قۉللرنی یەرگه تیرەب، بوقیب یازیش موسابقه‌سی اوچون بیر وکیل تنله‌سین. کمراق تکرارلگن وکیل‌نینگ گوروهی بو دورنی یوتقزادی.",
+      "propuesta": "هر گوروه قۉللرنی یرگه تیریب، بدننی کوتریب توشوریش موسابقه‌سی اوچون بیر وکیل تنله‌سین. کمراق تکرارلگن وکیل‌نینگ گوروهی بو دورنی یوتقزادی."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "equipos",
+      "indice": 56,
+      "original": "ههر گوروه بیر وهکیل تهنلهسین. اېکیللهر ستهکهنینی دالدوریپ, کیم بیرینچی یچیپ گوتهریپ فلیپ-جوپ ېتسې, ۉشه یوتهدی.",
+      "propuesta": "هر گوروه بیر وکیل تنله‌سین. ایکه‌لیسی ستکانینی تولدیرسین. بیرینچی ایچب توگتیب ستکاننی هوا‌ده آیلنتیریب آغزینی پستگه توشیرگن یوتادی."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "equipos",
+      "indice": 61,
+      "original": "سانگکی نهوبهت قهیسی گوروه یچدی? ۉشه گوروه یهنه یچسین",
+      "propuesta": "آخیرگی قیسی گوروه ایچدی؟ اوشه گوروه ینه ایچسین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "equipos",
+      "indice": 65,
+      "original": "توغیلگهن گونی ېنگ گالهی ۉیینچیسی بار گوروه یوتهدی.",
+      "propuesta": "توغیلگن کونی ېنگ یقین ۉیینچی‌نینگ گوروهی یوتادی."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "equipos",
+      "indice": 66,
+      "original": "ېنگ کۉپ بایدهک هگزهسی بار گوروه یهخشی دورموشه تاست هیدیپ یچسین",
+      "propuesta": "شریک‌ی یوغ اعضالری انگ کوپ گوروه یخشی حیات اوچون بیر تزوم آیتیب ایچسین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "equipos",
+      "indice": 69,
+      "original": "ستهکهنلهری ېنگ تۉله گوروه الهری توگهتسین. گوروه هگزهلهری بیری-بیریگه کامېک قیلیب بیلهر",
+      "propuesta": "ستکان‌لری انگ توله گوروه اولرنی ایچب توگتسین. گوروه اعضالری بیر-بیرگه یاردم بیرشسلر ممکن"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "equipos",
+      "indice": 71,
+      "original": "پیرسینگ سهنی ېنگ کۉپ گوروه یوتهدی.",
+      "propuesta": "اعضالریده‌گی پیرسینگ‌لرنینگ عمومی سانی کۉپراق بۉلگن گوروه یوتادی."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "equipos",
+      "indice": 73,
+      "original": "تېلېفانونده تهنیشلیک پراگرهممهسی بار هگزهسی ېنگ کۉپ گوروه سایگینینگ ههتیرهسینه تاست هیدیپ یچهدی",
+      "propuesta": "تانیشیش اپلیکیشنینی اورنتگن اعضالری انگ کوپ گوروه محبت اوچون تزوم آیتیب ایچسین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "equipos",
+      "indice": 75,
+      "original": "قیسقه ویدیو‌لر اجتماعی شبکه‌سیگه پوست قۉیگن ۉیینچیلری کۉپراق بۉلگن گوروه بو دورنی یوتقزادی.",
+      "propuesta": "یوتیوب شورتس‌ده ویدیو جایلگن ۉیینچیلری کۉپراق بۉلگن گوروه بو دورنی یوتقزادی."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "equipos",
+      "indice": 77,
+      "original": "یهکینده یهنگی یشې بهشلهن هگزهسی بار گوروه ونینگ ههتیرهسینه تاست هیدیپ یچهدی. یهنگی یشینگ گوتلی بۉلسین!",
+      "propuesta": "یقینده ینگی ایش باشله‌گن عضاسی بار گوروه اونینگ اوچون تزوم آیتیب ایچسین. ینگی ایشینگ مبارک!"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "equipos",
+      "indice": 78,
+      "original": "قرشی گوروه بەشته قۉشیق نامینی یازسین. ----، گوروهینگدن بیر کیشینی تنله. او کوچوکده‌ی «اهو» دەپ قۉشیقلرنینگ آهنگینی ایتسین. ایکّی دقیقه‌ده همّه‌سینی تاپسنگ، قرشی گوروه یوتقزادی. تاپالمسنگ، گوروهینگ یوتقزادی.",
+      "propuesta": "قرشی گوروه بەشته قۉشیق نامینی یازسین. ----، گوروهینگدن بیر کیشینی تنله. او کوچوکده‌ی «واو واو» دەپ قۉشیقلرنینگ آهنگینی ایتسین. ایکّی دقیقه‌ده همّه‌سینی تاپسنگ، قرشی گوروه یوتقزادی. تاپالمسنگ، گوروهینگ یوتقزادی."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "equipos",
+      "indice": 81,
+      "original": "یهنینده ېنگ کۉپ نهگت پول بۉلگهن ۉیینچیسی بار گوروه یوتهدی.",
+      "propuesta": "یانی‌ده ېنگ کۉپ نقد پولی بار ۉیینچی‌نینگ گوروهی یوتادی."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "equipos",
+      "indice": 82,
+      "original": "جېهنس بهلهک گېیېن هگزهسی ېنگ کۉپ گوروه فېرموهرلهرینی هچیپ, رهههتلیگینگ ههتیرهسینه تاست هیدیپ یچسین",
+      "propuesta": "جینسی شیم کییگن اعضالری انگ کوپ گوروه شیم‌لرینی آچب، راحت‌لیگی اوچون تزوم آیتیب ایچسین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "equipos",
+      "indice": 83,
+      "original": "ه, م وی س ههرپلهری بیلهن بهشلهنیهن وچ نهرسهنی بیرینچی تهپهن گوروه یوتهدی.",
+      "propuesta": "بیری «ک»، بیری «م»، ینه بیری «ت» حرفی بیلن باشلنه‌دیگن اوچته نرسه‌نی بیرینچی تاپگن گوروه یوتادی."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "equipos",
+      "indice": 85,
+      "original": "instagramده الدینگی سایگولیسینی هېنیزېم یزهرلهیهن ۉیینچیسی ېنگ کۉپ گوروه یوتهدی.",
+      "propuesta": "سابق سەوگیلیسینی اینستاگرام‌ده حالی هم کوزه‌تیب باره‌دیگن ۉیینچیلری کۉپراق گوروه یوتادی."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "equipos",
+      "indice": 86,
+      "original": "تېلېفانونده ېنگ کۉپ گیگهبهیت یېر دالدورهن ۉیینچی ۉز گوروهینی یېنگدیریېر.",
+      "propuesta": "تەلەفونیده ېنگ کۉپ گیگابایت جای بند بۉلگن ۉیینچی‌نینگ گوروهی یوتادی."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "equipos",
+      "indice": 88,
+      "original": "ههر گوروهینگ ېنگ کهتته هیهکگهپ الچېگلی ۉیینچیسی یچهدی",
+      "propuesta": "هر گوروه‌ده انگ کته آیاق کییم اۉلچا‌می بار اویینچی ایچسین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "equipos",
+      "indice": 89,
+      "original": "ایدېکی ههیاهنی بیرینچی سیپهلهن ۉیینچی ۉز گوروهینی یېنگدیریېر. ههیاهن یۉق بۉلسه, شو تېکستی اکهیهن ادهمنی سیپهلهمهک ههم بالیهر.",
+      "propuesta": "اوی حیوانینی بیرینچی سیله‌گن ۉیینچی‌نینگ گوروهی یوتادی. اویده حیوان بۉلمه‌سه، بو کارتنی ۉقیه‌یاتگن کیشینی سیله‌سەنگیز هم بۉله‌دی."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "equipos",
+      "indice": 90,
+      "original": "دیلی بیلهن بورنونه بیرینچی دېگېن ۉیینچی ۉز گوروهینی یېنگدیریېر.",
+      "propuesta": "تیلی‌نی بورنیگه تەگیزه آلگن ۉیینچی‌نینگ گوروهی یوتادی."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "equipos",
+      "indice": 92,
+      "original": "بو یېرې گېلمېک وچون ېنگ وزاق یال گېچېن ۉیینچی باشقه گوروهینگ هگزهلهرینه 5 قولتوم پهیلهسین",
+      "propuesta": "بو یرگه کِلیش اوچون انگ اوزاق یول یورگن اویینچی باشقه گوروه اعضالریگه 5 قولتوم بولب بیرسین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "equipos",
+      "indice": 93,
+      "original": "ېنگ سانگکی نهوبهت سېکس قیلگهن ۉیینچی ۉز گوروهینی یېنگدیریېر.",
+      "propuesta": "ېنگ آخیرگی بۉلیب جنسی علاقه‌ده بۉلگن ۉیینچی‌نینگ گوروهی یوتادی."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "equipos",
+      "indice": 95,
+      "original": "ههممه ۉشه بیر هېرېکېتی قیلهدیگهن تاپهرلهیین سېلفیې-نی بیرینچی دوشورېن گوروه یوتهدی.",
+      "propuesta": "همّه اعضالری بیر خیل اشاره قیلیب تورگن گوروه سېلفیسینی بیرینچی آلگن گوروه یوتادی."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "equipos",
+      "indice": 96,
+      "original": "هگزهلهرینینگ یکیسینی بیرینچی نهوبهت دادهکدهن اپوشدیرېن گوروه یوتهدی.",
+      "propuesta": "ایکّی عضاسی بیر بیری‌نی لب‌دن بیرینچی بۉلیب ۉپگن گوروه یوتادی."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "equipos",
+      "indice": 97,
+      "original": "ههممه هگزهلهرینینگ سهچینی تۉله بولهشدیرهن بیرینچی گوروه یوتهدی.",
+      "propuesta": "همّه اعضالرینینگ ساچی بەت‌رتیب حاڵگه بیرینچی کەلگن گوروه یوتادی."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "equipos",
+      "indice": 98,
+      "original": "چهگهلیکدهن ېنگ سویجی رهسمینی بیرینچی گارکېزېن ۉیینچی ۉز گوروهینی یېنگدیریېر.",
+      "propuesta": "بالەلیک‌دگی شیرین صورتینی بیرینچی کۉرستگن ۉیینچی‌نینگ گوروهی یوتادی."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "equipos",
+      "indice": 100,
+      "original": "بو ۉییننی ۉینشنی تکلیف قیلگن داناگه تبریک! اونینگ گوروهی بو دورنی ۉز ۉزیدن یوتادی.",
+      "propuesta": "بو اوییننی اوینشنی تکلیف قیلگن داناگه تبریک! اونینگ گوروهی بو دورنی اۉز اۉزیدن یوتادی."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "equipos",
+      "indice": 101,
+      "original": "هگزهلهرینینگ ای ههیاهنلهرینینگ جېمی سهنی ېنگ کۉپ گوروه یوتهدی.",
+      "propuesta": "اعضالرینینگ اوی حیوانلری جمعده کۉپراق بۉلگن گوروه یوتادی."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "equipos",
+      "indice": 102,
+      "original": "چېپ ېلی بیلهن یهزیهن هگزهسی ېنگ کۉپ گوروه یوتهدی.",
+      "propuesta": "چپه‌قی ۉیینچیلری کۉپراق گوروه یوتادی."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "equipos",
+      "indice": 103,
+      "original": "یهنینده چهکمهک سهنی ېنگ کۉپ گوروه یوتهدی.",
+      "propuesta": "یانی‌ده‌گی آتشقېچ‌لری جمعده کۉپراق بۉلگن گوروه یوتادی."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "equipos",
+      "indice": 104,
+      "original": "هگزهلهری ېنگ کۉپ دورلی سپارت بیلهن مېشگوللهنیهن گوروه یوتهدی.",
+      "propuesta": "اعضالری کۉپراق تورده‌گی سپورت بیلن شوغوللنه‌دیگن گوروه یوتادی."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "equipos",
+      "indice": 105,
+      "original": "«توغیلگهن گونونگ گوتلی بۉلسین» هیدیمینی ېنگ ههیهل وی درهمهتیک هیتهدیگهن گوروه یوتهدی.",
+      "propuesta": "«توغیلگن کونینگ مبارک» قۉشیغینی ېنگ سەکین و ېنگ تأثیرلی آوزده ایته‌دیگن گوروه یوتادی."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "equipos",
+      "indice": 106,
+      "original": "بای تېرتیبینې ېنگ تیز دوزولیېن گوروه یوتهدی.",
+      "propuesta": "بۉییگه قراب ېنگ تەز صفگه تیزیلگن گوروه یوتادی."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "equipos",
+      "indice": 107,
+      "original": "30 سېکونتده هریهنه سهیېېدینگ ېنگ کۉپ هیدیمینی بېللیکلېرې یهزیپ بیلیېن گوروه یوتهدی.",
+      "propuesta": "٣٠ ثانیه‌ده آریانا سعیدنینگ کۉپراق قۉشیغینی یازگن گوروه یوتادی."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "equipos",
+      "indice": 108,
+      "original": "1 مینوتده «یچمېک» سازی بۉلگهن ېنگ کۉپ هیدیمی بېللیکلېرې یهزیهن گوروه یوتهدی.",
+      "propuesta": "1 دقیقه‌ده «ایچمک» سوزی بار انگ کوپ قوشیق‌نی یازگن گوروه یوتادی."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "equipos",
+      "indice": 109,
+      "original": "هفگههن ستهر-دهن ېنگ کۉپ هیدیمینگ نهکهرهتینی بیلېلیکدې هیدیپ بیلیېن گوروه یوتهدی.",
+      "propuesta": "«افغان ستار» قۉشیقلری‌نینگ کۉپراق نقراتینی بیرگلیکده ایته آلگن گوروه یوتادی."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "equipos",
+      "indice": 110,
+      "original": "قهرشی گوروهینگ ایونچیلهرینینگ ېنگ کۉپ فهمیلییهسینی هیدیپ بیلیېن گوروه یوتهدی.",
+      "propuesta": "قرشی گوروه ۉیینچیلری‌نینگ کۉپراق فامیلیه‌سینی ایته آلگن گوروه یوتادی."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "equipos",
+      "indice": 111,
+      "original": "A'zolari jami eng ko'p soat va uzuklarga ega bo'lgan jamoa g'alaba qozonadi",
+      "propuesta": "اعضالرینینگ ساعت و اوزوکلری جمعده کۉپراق بۉلگن گوروه یوتادی."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "equipos",
+      "indice": 112,
+      "original": "کیییم-ېشیگی ېنگ گیممهت هگزهسی بار گوروه یوتهدی.",
+      "propuesta": "ېنگ قیمّت کییم کییگن ۉیینچی‌نینگ گوروهی یوتادی."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "equipos",
+      "indice": 113,
+      "original": "فهمیلییه بایونچه ېلیپبیی تېرتیبینې بیرینچی دوزولیېن گوروه یوتهدی.",
+      "propuesta": "فامیلیه بۉییچه الفبا ترتیبیده بیرینچی صفگه تیزیلگن گوروه یوتادی."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "equipos",
+      "indice": 114,
+      "original": "شو گیجېدېن الد Wombo Combo اینهدیک بۉلسهنگ قۉلینگنی گهلدیر.",
+      "propuesta": "بو کەچه‌دن آلدین Wombo Combo ۉینه‌گن بۉلسنگ، قۉلینگنی کۉتر. کۉپراق قۉل کۉتریلگن گوروه یوتادی."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "equipos",
+      "indice": 115,
+      "original": "سېوگیلیسی ۉز تاپهرینده اینهیهن ایونچیلهر یچهدی",
+      "propuesta": "شریکی اۉز گوروهی‌ده اوینه‌یتگن اویینچیلر ایچسین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "equipos",
+      "indice": 123,
+      "original": "بیر گوروه‌ده ۉیینچیلر کۉپراق بۉلسه، بو اوستونلیکنی تەڭلش اوچون اوشه گوروه بو دورنی یوتقزادی. ۉیینچیلر سانی تەڭ بۉلسه، دور دورانگ بۉله‌دی.",
+      "propuesta": "بیر گوروه‌ده ۉیینچیلر کۉپراق بۉلسه، بو اوستونلیکنی تەنگلش اوچون اوشه گوروه بو دورنی یوتقزادی. ۉیینچیلر سانی تەڭ بۉلسه، دور دورانگ بۉله‌دی."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "equipos",
+      "indice": 125,
+      "original": "ههممه 1 قولتوم یچیپ تاپهرلهیین گوجهکلهشسین: ایونده بۉلگهن نهرسه ایونده گهلیهر",
+      "propuesta": "همّه 1 قولتوم ایچب بیرگه قچاقله‌شینگلر. اویین‌ده بۉلگن گپ اویین‌ده قالسین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "equipos",
+      "indice": 128,
+      "original": "وهلهر درینکگهولیس: یککی تاپهره بالونیشیپ یوزبې-یوز دورونگ. ستهکهنلهری گوتهرمهک وچون ېستهفېته ېدینگ. بیرینچی تهمهملهن گوروه اینی یوتهدی",
+      "propuesta": "والار درینک‌غولیس: ایکی گوروه‌گه بولنیب یوزمه‌یوز تورینگلر. ستکان‌لرینگیزنی ایچب توگتیش اوچون نوبه‌ت بیلن مسابقه قیلینگلر. بیرینچی توگتگن گوروه اوییننی یوتادی"
     }
   ],
   "siguiente": [
     "non_ios",
-    "equipos",
+    "beber",
     0
   ]
 }
