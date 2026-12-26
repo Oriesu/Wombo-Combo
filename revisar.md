@@ -330,6 +330,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           133
         ]
+      ],
+      "preferencias": [
+        [
+          0,
+          154
+        ]
       ]
     }
   },
@@ -18386,11 +18392,893 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 133,
       "original": "Kan moo gën a mën a dellu ak sa ex?",
       "propuesta": "Kan moo gën a mën a dellu ci ex-am?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 1,
+      "original": "Nga bëgg sangu ndox mu sedd ci 3 hiver wala 3 nit yi nga topp ci mbëggeel bañ la?",
+      "propuesta": "Nga bëgg sangu ndox mu sedd ci 3 jamonoy sedd wala 3 nit yi nga topp ci mbëggeel bañ la?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 2,
+      "original": "Nga bëgg naan ndoxu piscine publique wala lekk croissant bu génn ci mbalit?",
+      "propuesta": "Nga bëgg naan ndoxu piscine bu ñépp di sangu wala lekk croissant bu génn ci mbalit?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 3,
+      "original": "Nga bëgg naan shot ci nombril bu am kawar wala fóon ak làmmiñ nit ku amul bëñ?",
+      "propuesta": "Nga bëgg naan benn shot ci ruusu bu am kawar wala fóon ak làmmiñ nit ku amul bëñ?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 4,
+      "original": "Nga bëgg sa sexe soppi saa su nga tisóoli wala doo mën a ràññee bébé ak cupcake?",
+      "propuesta": "Nga bëgg soppi ci góor wala jigéen saa soo tisóolee wala doo mën a ràññee liir ak cupcake?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 5,
+      "original": "Nga bëgg dox di ramp wala dox ci ñeenti tànk?",
+      "propuesta": "Nga bëgg di dox di talatar wala di dox ci ñeenti cér rekk?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 6,
+      "original": "Nga bëgg lekk porridge rekk diirub at wala saa su nekk ci 3 weer yi ñëw nga dóor sa doom-baaraamu tànk ci meuble?",
+      "propuesta": "Nga bëgg lekk laax rekk diirub at wala dóor sa doom-baaraamu tànk ci mebël bépp fan diirub 3 weer?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 8,
+      "original": "Nga bëgg lekk sa animal de compagnie wala moom mu lekk la?",
+      "propuesta": "Nga bëgg lekk mala mi nga yar ci kër wala mu lekk la?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 9,
+      "original": "Nga bëgg dëkk ak nit kuy woy faux saa su nekk wala ak nit ku bëgg togg waaye du xam togg?",
+      "propuesta": "Nga bëgg dëkk ak nit kuy woy te baatam jubul saa su nekk wala ak nit ku bëgg togg waaye xamul togg?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 10,
+      "original": "Nga bëgg jouir saa su kenn la laajee ‘Foo jëm?’ wala wacc sa bopp saa su chanson bu populaire tàmbalee?",
+      "propuesta": "Nga bëgg jeex saa su kenn la laajee ‘Foo jëm?’ wala wacc ci sa bopp saa su woyu Youssou Ndour tàmbalee?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 11,
+      "original": "Nga bëgg foog ne sa partenaire di la tromper te du ko def, wala mu la tromper te doo ko xam?",
+      "propuesta": "Nga bëgg foog ne ki nga ànd ak moom di la wor te du ko def, wala mu la wor te doo ko xam?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 12,
+      "original": "Nga bëgg jox like par erreur ci photo bu yàgg bu sa ex wala yónnee nude par erreur ci groupe bu liggéey?",
+      "propuesta": "Nga bëgg jox like ci nataal bu yàgg bu sa ex te bëggoo ko wala yónnee nude ci grupu WhatsApp bu liggéey te bëggoo ko?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 13,
+      "original": "Nga bëgg def sexe anal ak bëy te kenn du ko xam, wala bañ a def ko te ñépp foog ne def nga ko? Ci sunu diggante, sexe mooy sexe...",
+      "propuesta": "Nga bëgg jaxasoo ci gannaawu bëy te kenn du ko xam, wala bañ a def ko te ñépp foog ne def nga ko? Ci sunu diggante, sex mooy sex..."
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 14,
+      "original": "Nga bëgg depiler nit ku dëkk ci mbedd ak say bëñ wala gorille bu cocaine nekk ci yaramam masturber la ak dooleem yépp?",
+      "propuesta": "Nga bëgg wat kawaru nit ku dëkk ci mbedd ak say bëñ wala gorille bu naan kokayin fowal sa awra ak dooleem yépp?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 15,
+      "original": "Nga bëgg yewwu ci coffre bu oto te xamoo naka nga fa tollu, wala ubbi sa coffre te fekk nit ku xamul nga fa nelaw?",
+      "propuesta": "Nga bëgg yewwu ci kofaru oto te xamoo naka nga fa àggee, wala ubbi kofaru sa oto te fekk nit ku xamul nga fa nelaw?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 17,
+      "original": "Nga bëgg nekk dominant wala soumis?",
+      "propuesta": "Nga bëgg jiite wala topp ndigal?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 19,
+      "original": "Nga bëgg am liggéey ndax piston, salaire bu réy te ñépp bañ la, wala sonn di dimbali nit ñi ak salaire bu tuuti te kenn du la sant?",
+      "propuesta": "Nga bëgg am liggéey ak xaalis bu réy ndax nit ñi nga xam te ñépp bañ la, wala sonn di musal xale yi ak pey bu sew te kenn du la sant?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 20,
+      "original": "Apocalypse zombie: nga bëgg zombie yi dee rekk boo lacc seen nopp, wala ñu bañ la atacar su nga masturber leen?",
+      "propuesta": "Ci àddina bu zombie yi: nga bëgg zombie yi dee rekk boo lacc seen nopp, wala ñu bañ la song soo fowalee seen awra?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 21,
+      "original": "Nga bëgg constipé diirub at wala diarrhée diirub at?",
+      "propuesta": "Nga bëgg tëju ci sa biir diirub at wala biir buy daw diirub at?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 22,
+      "original": "Nga bëgg raté penalty bu mujj ci finale Coupe du monde wala liggéey di wax xale yi secret bu Père Noël?",
+      "propuesta": "Nga bëgg ñàkk penulti bu mujj ci finalu Coupe du monde wala liggéey di wax xale yi ne Père Noël amul?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 23,
+      "original": "Nga bëgg mën a def sexe ak ku la neex, saa su la neex, wala jënd lépp lu la neex saa su la neex?",
+      "propuesta": "Nga bëgg mën a jaxasoo ak ku la neex saa su la neex wala jënd lépp lu la neex saa su la neex?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 24,
+      "original": "Nga bëgg gagné 30 millions FCFA wala sa xarit bu gën a jege gagné 650 millions FCFA?",
+      "propuesta": "Nga bëgg am 19 milyoŋ FCFA wala sa xarit bu gën a jege am 375 milyoŋ FCFA?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 25,
+      "original": "Nga bëgg gagné loterie wala sa gën a noon ñàkk xaalisam yépp?",
+      "propuesta": "Nga bëgg jël ndamu loteri wala sa gën a noon ñàkk xaalisam yépp?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 26,
+      "original": "Nga bëgg yuuxu ‘Waka Waka!’ saa su nga jouir wala jouir saa su Shakira tàmbalee?",
+      "propuesta": "Nga bëgg yuuxu ‘Waka Waka!’ saa soo jeexee wala jeex saa su woyu Shakira tàmbalee?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 27,
+      "original": "Nga bëgg wax ak baatu Mickey Mouse wala dégg say xalaat ak baatu camionneur bu 50 at buy tux lool?",
+      "propuesta": "Nga bëgg wax ak baatu Mickey Mouse wala dégg say xalaat ak baatu dawalkatu kamiyoŋ bu am 50 at buy tux lool?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 28,
+      "original": "Nga bëgg defaat examens yépp yu lycée wala tàmbaliwaat confinement bu pandémie?",
+      "propuesta": "Nga bëgg defaat eksemeŋ yépp yu lise wala tàmbaliwaat tëju kër gi koronawiris ba njëkk?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 29,
+      "original": "Nga bëgg sexe ak gémmiñ rekk wala ak loxo rekk?",
+      "propuesta": "Nga bëgg jaxasoo ak gémmiñ rekk wala ak loxo rekk?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 32,
+      "original": "Ci 40 at, nga bëgg nekk ki gën a néew salaire ci say xarit wala ki gën a bari salaire waaye gis leen benn yoon rekk ci at?",
+      "propuesta": "Ci 40 at, nga bëgg nekk ki gën a néew pey ci say xarit wala ki gën a bari pey waaye gis leen benn yoon rekk ci at?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 33,
+      "original": "Nga bëgg agsi saa su nekk 1 waxtu bala waxtu wala tardé saa su nekk 1 waxtu?",
+      "propuesta": "Nga bëgg agsi saa su nekk 1 waxtu bala waxtu wi wala saa su nekk 1 waxtu gannaaw waxtu wi?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 34,
+      "original": "Nga bëgg jooy saa su nga jouir wala jouir saa su nga jooy?",
+      "propuesta": "Nga bëgg jooy saa soo jeexee wala jeex saa soo jooyee?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 36,
+      "original": "Nga bëgg rey pandas yu mujj te kenn du ko xam wala sa patron toroxal la bépp fan ci kanamu say collègues?",
+      "propuesta": "Nga bëgg rey panda yi des te kenn du ko xam wala sa njiitu liggéey toroxal la bépp fan ci kanamu say àndandoo?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 37,
+      "original": "Nga bëgg pisser ci gémmiñ wala lekk ci derrière?",
+      "propuesta": "Nga bëgg saw ci gémmiñ wala lekk ci paxu gannaaw?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 38,
+      "original": "Nga bëgg pisser grape wala def sa affaire ananas?",
+      "propuesta": "Nga bëgg saw reseŋ wala génne ananas ci sa biir?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 39,
+      "original": "Nga bëgg pisser sa bopp saa su nga ree wala def sa affaire ci sa bopp saa su nga ragal?",
+      "propuesta": "Nga bëgg saw ci sa bopp saa soo ree wala def sa biir ci sa bopp saa soo ragalee?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 41,
+      "original": "Nga bëgg dee virgin wala def sa premier sexe bés bi bala sa dee te xam ne danga yàq sa dund yépp?",
+      "propuesta": "Nga bëgg dee te masuloo a tëdde ak kenn wala jaxasoo bu njëkk bés bi bala sa dee te xam ne danga yàq sa dund yépp?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 43,
+      "original": "Nga bëgg juddu boroom alal te ñàkk lépp ci 50 at wala juddu pauvre te gagné loterie ci 50 at?",
+      "propuesta": "Nga bëgg juddu boroom alal te ñàkk lépp ci 50 at wala juddu ku néew doole te jël ndamu loteri ci 50 at?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 44,
+      "original": "Danga soxla batterie ngir dund: nga bëgg autonomie 4 waxtu wala autonomie illimitée waaye dund 50 at rekk?",
+      "propuesta": "Danga soxla batëri ngir dund: nga bëgg mu yàgg 4 waxtu wala mu bañ a jeex waaye nga dund 50 at rekk?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 45,
+      "original": "Nga bëgg bañ a sangu mukk wala bañ a masturber mukk?",
+      "propuesta": "Nga bëgg bañ a sangu mukk wala bañ a fowal sa bopp mukk?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 48,
+      "original": "Nga bëgg doo mën a sëgg say coudes wala nuyu nit ñi ak salut nazi saa su nekk?",
+      "propuesta": "Nga bëgg doo mën a sëgg say jomp wala nuyu nit ñi ak salut nazi saa su nekk?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 50,
+      "original": "Nga bëgg bañ a enamorer mukk wala ñàkk goût?",
+      "propuesta": "Nga bëgg bañ a bëgg kenn mukk wala ñàkk xam neexu ñam?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 51,
+      "original": "Nga bëgg bañ a vacances mukk wala dégg discours bu Fidel Castro diirub benn waxtu bépp suba?",
+      "propuesta": "Nga bëgg bañ a am noppalu mukk wala dégg waxu Fidel Castro diirub benn waxtu bépp suba?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 52,
+      "original": "Nga bëgg bañ a naan alcool mukk wala dem bépp entretien d’embauche bu sa dund ak màndi?",
+      "propuesta": "Nga bëgg bañ a naan sàngara mukk wala dem bépp daje ngir wut liggéey te nga màndi?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 54,
+      "original": "Nga bëgg 1 at ci guerre wala 1 at ci kaso?",
+      "propuesta": "Nga bëgg 1 at ci xare wala 1 at ci kaso?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 56,
+      "original": "Nga bëgg tanc seringue ci biir lu fees ak crack wala dund benn ayu-bés ci squat?",
+      "propuesta": "Nga bëgg teg sa tànk ci pousseer bu nekk ci kaw lu fees ak crack wala dund benn ayubés ci kër gu ñu jël te amul boroom fu fa dëkk?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 57,
+      "original": "Ndax dangay nelaw juróom ñatti waxtu ci fukki simili, nga yewwu di yuuxu \"Toster laa!\" fan-weeri simili yu ci topp te doo taxaw, wala doo musa nelaw, waaye di tëdd ba noppi ni mannequin diiru ñaari waxtu bis bu nekk?",
+      "propuesta": "Nga bëgg nelaw 8 waxtu ci 10 simili, yewwu di yuuxu “Toster laa!” 30 simili yu ci topp, wala doo musa soxla nelaw, waaye nga taxaw te doo yëngu ni mannequin diiru 2 waxtu bépp fan?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 60,
+      "original": "Mën naaw, waaye ci gaawaayu nit kuy dox, wala mën teleporte, waaye saa yu nekk di soloo ni ginaar?",
+      "propuesta": "Nga bëgg mën a naaw waaye ci gaawaayu nit kuy dox rekk, wala mën a dem fu la neex ci saa si waaye saa su nekk nga sol ni ginaar?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 61,
+      "original": "Ni saa yu duggee ci néeg music cirque dafay jouer wala saa yu nga génnee ñépp ñu ngi tàccu ndax féexal seen xol?",
+      "propuesta": "Nga bëgg saa soo duggee ci néeg misiku cirque di riir wala saa soo génnee ñépp tàccu ndax féexal seen xol?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 62,
+      "original": "Ni saa yu tëf sa pàntaloŋ dafay daanu wala saa yu yaw ngay yuuxu ni bëy?",
+      "propuesta": "Nga bëgg saa soo tisóolee sa tubëy daanu wala saa soo yawantee nga yuuxu ni bëy?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 63,
+      "original": "Nga bëgg saa su équipe nationale defee but nit ki nekk sa wet dóor la bu metti, wala Sénégal bañ a qualifier Coupe du monde mukk?",
+      "propuesta": "Nga bëgg saa su ekipu Senegaal defee but nit ki nekk ci sa wet dóor la bu metti, wala Senegaal bañ a bokk ci Coupe du monde mukk?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 64,
+      "original": "Nga bëgg bépp message boo yónnee am copie buy dem sa partenaire wala hamster bi tànn bépp fan ndax dina baax wala bon?",
+      "propuesta": "Nga bëgg bépp bataaxal boo yónnee ci WhatsApp mu dem it ci ki nga ànd ak moom wala hamster bi tànn bépp fan ndax fan bu baax la wala bu bon?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 65,
+      "original": "Nga bëgg saa su nga génnee kër ñu dugal la ci conga wala yewwu bépp suba ak chanson de fête bu metti?",
+      "propuesta": "Nga bëgg saa soo génnee sa kër ñu boole la ci feccug conga wala yewwu bépp suba ak woy bu ñuy bañ a dégg?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 66,
+      "original": "Nga bëgg saa su sa patron demee toilettes nga topp ko di waxtaan ak moom wala liggéey di soppi sa couche gannaaw combats de sumo?",
+      "propuesta": "Nga bëgg saa su sa njiitu liggéey demee wanag nga topp ko di waxtaan ak moom wala liggéey di soppi couche-am gannaaw xeexam ci sumo?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 67,
+      "original": "Nga bëgg bépp audio boo jot di ëpp 10 minutes diirub at wala gis photo bu sa ex ak sa partenaire bu bees bépp ayu-bés?",
+      "propuesta": "Nga bëgg bépp audio boo jot di ëpp 10 simili diirub at wala gis nataalu sa ex ak ku mu ànd lu bees bépp ayubés?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 68,
+      "original": "Nga bëgg prochain président nekk extrémiste religieux wala équipe nationale de foot bañ a qualifier Coupe du monde mukk?",
+      "propuesta": "Nga bëgg njiitu réew mi ci kanam nekk ku daan a topp diine ba ëpp wala ekipu Senegaal di futbal bañ a qualify Coupe du monde mukk?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 69,
+      "original": "Nga bëgg téléachat rekk nekk divertissement wala heavy metal bu max volume nekk ci bépp barab public?",
+      "propuesta": "Nga bëgg kanal yu jaay ci tele doon li ñuy fo rekk wala heavy metal buy riir bu kawe ci bépp barab bu ñépp?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 70,
+      "original": "Nga bëgg ñu fekk 20 kg drogue ci sa bagage wala cadavre ci coffre bu sa oto?",
+      "propuesta": "Nga bëgg ñu fekk 20 kg droog ci sa saak wala néew ci kofaru sa oto?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 71,
+      "original": "Nga bëgg yëngu rumor ne dof nga wala ne sexe bi nga def dafa bon?",
+      "propuesta": "Nga bëgg ñu siiwal ne dof nga wala ne baaxuloo ci lal?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 72,
+      "original": "Nga bëgg exposition ci Musée des Civilisations Noires ci sa histoire amoureuse yépp wala nelaw diirub weer ci camion-poubelle?",
+      "propuesta": "Nga bëgg ñu def exposition ci Musée des Civilisations Noires ci sa mbëggeel yépp wala nelaw diirub weer ci kamiyoŋ bu mbalit?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 73,
+      "original": "Nga bëgg tànn saa su nekk queue bu gën a ndànk wala toilettes nekk occupé saa su ngay soxla dem?",
+      "propuesta": "Nga bëgg tànn saa su nekk rëdd wu gën a ndànk wala fekk wanag wi ñu ngi ci saa soo bëggee dem?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 74,
+      "original": "Nga bëgg ndox rekk nga mën a naan wala bépp loo naan am benn drop de urine?",
+      "propuesta": "Nga bëgg ndox rekk nga mën a naan wala bépp loo naan am benn toobu saw?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 75,
+      "original": "Nga bëgg requin atacar la te flotteur de piscine rekk nga am ngir aar sa bopp wala ours atacar la te ballons d’eau rekk nga am?",
+      "propuesta": "Nga bëgg saak la dal te amoo lu la aar ludul moussu piscine wala ursu la dal te amoo ludul baloŋ yu ndox fees?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 76,
+      "original": "Nga bëgg ñu pisser ci sa kaw wala ñu wacc ci sa kaw?",
+      "propuesta": "Nga bëgg ñu saw ci sa kaw wala ñu wacc ci sa kaw?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 77,
+      "original": "Nga bëgg bépp bés boo ñibbee liggéey sa partenaire toogal la di complain wala bépp sexe oral ñu defal la bon te metti?",
+      "propuesta": "Nga bëgg bépp bés boo ñibbee liggéey ki nga ànd ak moom toogal la di la dàq wala bépp jaxasoo ak gémmiñ ñu defal la ba mu metti?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 78,
+      "original": "Xale yu ndaw yépp dañu la jox loxo ba noppi tàmbali jooy, wala mag ñi dañu la jàpp ni danga leen wara fay xaalis?",
+      "propuesta": "Nga bëgg xale yu ndaw yépp ñu won la ba noppi tàmbali jooy, wala mag ñi jàpp ne yaw yaa leen wara fay xaalis?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 79,
+      "original": "Nga bëgg ñépp gëm ne suuf bi dafa flat wala ñépp di lekk seen gémmiñ ubbeeku?",
+      "propuesta": "Nga bëgg ñépp gëm ne suuf bi dafa tëli wala ñépp di lekk seen gémmiñ ubbeeku?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 80,
+      "original": "Nga bëgg bépp yoon boo def sa affaire sa contacts yépp jot notification wala bépp yoon boo def sexe?",
+      "propuesta": "Nga bëgg bépp yoon boo demée wanag di def sa biir ñi nekk ci sa WhatsApp yépp jot yëgle wala bépp yoon boo jaxasoowee?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 82,
+      "original": "Nga bëgg sa yaay bind erotic stories yow di héros bi wala say beaux-parents am portrait bu nga yaramu neen ci seen salle à manger?",
+      "propuesta": "Nga bëgg sa yaay bind ay nettali yu sex te yaw yaa ci nit ku njëkk wala waajuri ki nga ànd ak moom am nataal bu nga solul dara ci seen néegu lekk?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 83,
+      "original": "Nga bëgg sa yaay doxal la ak leash wala mu yenu la saa su nekk?",
+      "propuesta": "Nga bëgg sa yaay doxal la ak buum wala mu yenu la saa su nekk?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 84,
+      "original": "Nga bëgg sa xarit bu gën a jege def threesome ak sa partenaire ak benn ci say waajur wala mu escroquer la ci entreprise ngeen sos te mu bàyyi la nga ñàkk lépp?",
+      "propuesta": "Nga bëgg sa xarit bu la gën a jege jaxasoo ak ki nga ànd ak moom ak benn ci say waajur wala mu nax la ci liggéey bi ngeen sos ba nga ñàkk lépp?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 85,
+      "original": "Nga bëgg sa boss bu bees nekk ex bu la bañ wala nit ki nga daan bully ci école te moom itam bañ la?",
+      "propuesta": "Nga bëgg sa njiitu liggéey bu bees nekk ex bu la bañ wala nit ki nga daan toroxal ci daara te moom itam bañ la?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 86,
+      "original": "Nga bëgg sa partenaire jooy ci sexe wala mu insulté la bu metti lool?",
+      "propuesta": "Nga bëgg ki nga ànd ak moom jooy boo muy jaxasoo wala mu saaga la bu tar lool?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 87,
+      "original": "Nga bëgg sa partenaire tëdd ak sa xarit bu gën a jege wala ak kenn ci sa njaboot?",
+      "propuesta": "Nga bëgg ki nga ànd ak moom tëdde ak sa xarit bu la gën a jege wala ak kenn ci sa njaboot?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 88,
+      "original": "Nga bëgg sa partenaire bàyyi la ngir nit bu même sexe wala nit bu sexe opposé?",
+      "propuesta": "Nga bëgg ki nga ànd ak moom bàyyi la ngir nit ku mu bokk ak moom ci góor wala jigéen, wala ngir nit ku mu bokkul ak moom ci góor wala jigéen?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 89,
+      "original": "Nga bëgg sa partenaire woow la ‘sama xol’ ci kanamu ñépp saa su nekk wala am poupée vaudou bu yow te jëfandikoo ko bu ngeen xeexee?",
+      "propuesta": "Nga bëgg ki nga ànd ak moom wooye la ‘sama xol’ ci kanamu ñépp saa su nekk wala am poupée vaudou bu yow te jëfandikoo ko bu ngeen xeexee?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 90,
+      "original": "Nga bëgg sa partenaire sol mbuus ci sa bopp bépp yoon ngeen di def sexe wala mu def evaluation de performance bu ngeen paree?",
+      "propuesta": "Nga bëgg ki nga ànd ak moom sol mbuus ci sa bopp bépp yoon ngeen di jaxasoo wala mu di settantal li nga def ba ngeen pare?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 91,
+      "original": "Nga bëgg sa partenaire am tattoo turu sa ex te bañ ko a far wala mu obsessé ak tax nga tattoo sa tur ci sa yaram?",
+      "propuesta": "Nga bëgg ki nga ànd ak moom am tatu turu ex-am te bañ koo far wala mu jàppandi ci tax nga tatu turam ci sa yaram?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 92,
+      "original": "Nga bëgg sa partenaire am benn amant bu mu bëgg wala amants yu bari lool te bëggul kenn?",
+      "propuesta": "Nga bëgg ki nga ànd ak moom am kenn ku muy tëdde te bëgg ko wala am ñu bari, bari lool, te bëggul kenn ci ñoom?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 93,
+      "original": "Ndax danga taamu sa lëndëm di jéema ray la ñetti yoon ci bis bi, wala nga am torsion testiculaire sa bopp?",
+      "propuesta": "Nga bëgg sa takkandeer di jéema rey la 3 yoon ci bés bi, wala sa meññu góor yi roddu?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 94,
+      "original": "Nga bëgg say pets sonn ni klaxon wala nga def baatu Tarzan saa su ngay pisser?",
+      "propuesta": "Nga bëgg say pet riir ni klaxon wala nga yuuxu ni Tarzan saa soo sawee?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 95,
+      "original": "Nga bëgg benn ci say beaux-parents bañ la ak xolam yépp wala mu am attraction physique bu leer ci yow?",
+      "propuesta": "Nga bëgg benn ci waajuri ki nga ànd ak moom bañ la ak xolam yépp wala mu bëgg a tëdde ak yaw ba loolu feeñ?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 96,
+      "original": "Nga bëgg judduwaat nekk bébé bu sa ex wala xaj bu gën a bég ci àddina?",
+      "propuesta": "Nga bëgg judduwaat nekk liiru sa ex wala xaj bu gën a bég ci àddina?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 97,
+      "original": "Nga bëgg xam saa su say waajur di def sexe wala ñoom xam saa su yow ngay def?",
+      "propuesta": "Nga bëgg xam saa su say waajur di jaxasoo wala ñoom xam saa soo jaxasoowee?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 100,
+      "original": "Nga bëgg date ak sa voisin bu du wow waaye set na te am oto, wala jël ñaari bus ak train ngir gis amour bu sa dund?",
+      "propuesta": "Nga bëgg séyloo sa dëkkandoo bu rafetul lool waaye set te am oto, wala jël ñaari bus ak tren ngir gis ki nga gën a bëgg ci sa dund?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 101,
+      "original": "Nga bëgg 6 weer ci kaso wala def sexe ak gardien bu même genre te génn tey?",
+      "propuesta": "Nga bëgg 6 weer ci kaso wala bàyyi gardiyen ku bokk ak yaw ci góor wala jigéen mu jaxasoo ak yaw te nga génn bés boobu?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 103,
+      "original": "Nga bëgg feel ne ñu ngi la seetaan saa su nga dem toilettes wala saa su nga masturber?",
+      "propuesta": "Nga bëgg yëg ne ñu ngi la seetaan saa soo demee wanag wala saa soo fowalee sa bopp?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 104,
+      "original": "Nga bëgg ñu cancel la publiquement par erreur wala bañ a am sexe oral mukk?",
+      "propuesta": "Nga bëgg ñu dàq la ci kanamu ñépp ndax njuumte wala bañ a jot jaxasoo ak gémmiñ mukk?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 105,
+      "original": "Nga bëgg nekk esclavage bu millionnaire bu baax wala partenaire bu nit ku bon lool?",
+      "propuesta": "Nga bëgg nekk jaamu boroom alal bu baax wala ànd ak nit ku bon lool?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 106,
+      "original": "Nga bëgg nekk bad luck te kenn du ko xam wala du nga bad luck waaye ñépp foog ne yaw la?",
+      "propuesta": "Nga bëgg nekk ku indil nit ñi musiba te kenn xamu ko wala ñépp foog ne yaw yaa leen indil musiba te du yaw?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 107,
+      "original": "Nga bëgg invisible wala mën a naaw?",
+      "propuesta": "Nga bëgg nga nekk ku kenn mënul a gis wala mën a naaw?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 108,
+      "original": "Nga bëgg nekk visage bu campagne antivax wala bu campagne buy nier changement climatique?",
+      "propuesta": "Nga bëgg nekk ki ñu gën a xam ci kampaañ buy bañ vaksin wala kampaañ buy weddi coppite jawwu ji?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 109,
+      "original": "Nga bëgg nekk ki ñépp bañ ci liggéey waaye promotion saa su nekk wala ki ñépp bëgg waaye du avance mukk?",
+      "propuesta": "Nga bëgg nekk ki ñépp bañ ci liggéey waaye di yéeg ci daraja saa su nekk wala ki ñépp bëgg waaye du jëm ci kanam mukk?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 110,
+      "original": "Nga bëgg nekk moyen ci sa métier wala moyen ci lal?",
+      "propuesta": "Nga bëgg nekk ku amul xarañ ci sa liggéey wala ci lal?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 112,
+      "original": "Nga bëgg nekk grand musicien bu drogues yàq wala musicien moyen bu am wér-gu-yaram bu dëgër?",
+      "propuesta": "Nga bëgg nekk misisyeŋ bu mag bu droog yàq wala misisyeŋ bu ni ñépp te am wér-gu-yaram wu dëgër?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 113,
+      "original": "Nga bëgg nekk guru bu secte wala patron bu réseau de drogue? Explique sa tontu",
+      "propuesta": "Nga bëgg nekk njiitu sekt wala njiitu reso bu droog? Leeral sa tontu"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 114,
+      "original": "Nga bëgg nekk suppositoire wala brosse de toilettes?",
+      "propuesta": "Nga bëgg nekk garab gu ñuy dugal ci gannaaw wala brosse bu wanag?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 115,
+      "original": "Nga bëgg nekk sans-abri bu bég ci Dakar wala nekk Hitler 2 at bala mu dee?",
+      "propuesta": "Nga bëgg nekk ku amul kër te bég ci Ndakaaru wala nekk Hitler 2 at bala mu dee?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 117,
+      "original": "Nga bëgg nekk virgin sa dund gépp wala am cancer?",
+      "propuesta": "Nga bëgg dund sa dund gépp te masuloo a tëdde ak kenn wala am kaŋseer?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 120,
+      "original": "Nga bëgg setal sa derrière ak xob rekk wala seetaan 10 waxtu ci ayu-bés émissions de gossip?",
+      "propuesta": "Nga bëgg setal sa gannaaw ak xobi garab rekk wala seetaan 10 waxtu ci ayubés ay emisoŋ yu wax lu jëm ci nit ñu siiw?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 121,
+      "original": "Nga bëgg pisser nga tëdd wala bépp yoon bala sexe nga wara remplir formulaire administratif diirub 1 waxtu?",
+      "propuesta": "Nga bëgg mën a saw rekk boo tëddee wala bépp yoon bala jaxasoo nga wara bind kayit te dem ci biro bu njiitu réew mi diirub 1 waxtu?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 122,
+      "original": "Nga bëgg soxla 3 waxtu ngir jouir wala 40 secondes?",
+      "propuesta": "Nga bëgg soxla 3 waxtu ngir jeex wala 40 segond?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 123,
+      "original": "Nga bëgg tattoo sa derrière wala piercing ci làmmiñ? Lu tax?",
+      "propuesta": "Nga bëgg tatu sa gannaaw wala def piercing ci làmmiñ? Lu tax?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 124,
+      "original": "Nga bëgg tattoo pénis wala turu sa ex?",
+      "propuesta": "Nga bëgg tatu awra wu góor wala turu sa ex?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 125,
+      "original": "Nga bëgg am ñaari gémmiñ wala ñaari anus?",
+      "propuesta": "Nga bëgg am ñaari gémmiñ wala ñaari paxu gannaaw?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 126,
+      "original": "Nga bëgg am kawaru Trump wala sourcils yu rëy yu ridiculous?",
+      "propuesta": "Nga bëgg am kawaru Trump wala fudd yu Frida Kahlo?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 128,
+      "original": "Nga bëgg am sensation ne danga bëgg a pisser saa su nekk wala sensation ne danga daanu ci cliff?",
+      "propuesta": "Nga bëgg yëg saa su nekk ni danga bëgg a saw wala ni danga daanu ci pax mu xóot?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 129,
+      "original": "Nga bëgg nelaw bépp guddi ak mosquito buy buzz ci sa nopp wala ‘Baby Shark’ di dox en fond saa su kenn la wax?",
+      "propuesta": "Nga bëgg nelaw bépp guddi ak yus buy riir ci sa nopp wala dégg ‘Baby Shark’ ci suufu coow bi saa su kenn la waxal?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 130,
+      "original": "Danga wara jokkoo ak nit ñi ci ay misaal yuñ sos, wala sa waxtaan yépp di jeex ci lu amul benn njariñ?",
+      "propuesta": "Nga bëgg jokkoo ak nit ñi ci ay léebu yoo sos wala sa waxtaan yépp jeex ci njàngat lu dof?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 131,
+      "original": "Nga bëgg plier 10 draps-housses bépp fan wala lekk 10 bonbons sucré lool ci ndékki te doo naan dara?",
+      "propuesta": "Nga bëgg lem 10 daraapu lal yu am elastik bépp fan wala lekk 10 biskit yu wow lool ci ndékki te doo naan dara?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 134,
+      "original": "Nga bëgg wax saa su nekk jaarale ci marionnette bu loxo wala sa seul partenaire nekk poupée sexuelle en silicone?",
+      "propuesta": "Nga bëgg wax saa su nekk jaarale ci poupée bu ñuy doxal ak loxo wala am poupée bu silikon ngir sex, moom rekk nga ànd ak moom?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 135,
+      "original": "Danga wara sol yéere dinosaur ci bépp interview liggéey wala nga sol yéere clown ci céet gu nekk?",
+      "propuesta": "Nga bëgg sol yéere dinosor ci bépp daje ngir wut liggéey wala sol yéere clown ci céet gu nekk?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 136,
+      "original": "Nga bëgg guêpe bu réy di tourn autour de toi ni weer wi saa su nekk wala bépp yoon boo bëggee génn nga génne say clés ci anus bu fas?",
+      "propuesta": "Nga bëgg yamb wu réy di wëreel la ni weer wi saa su nekk wala bépp yoon boo bëggee génn nga génne say caabi ci paxu gannaawu fas?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 137,
+      "original": "Nga bëgg am loxo robot bu kleptomane wala buy laal derrière yu nit ñi?",
+      "propuesta": "Nga bëgg am loxoy robot buy sàcc wala buy laal gannaawi nit ñi?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 138,
+      "original": "Nga bëgg am benn kawar ci bakkan bu 6 cm te du dagg wala mën a lekk pizza rekk ak pâte à tartiner chocolat?",
+      "propuesta": "Nga bëgg am benn kawaru bakkan bu dëgër te du dagg, mu am 6 cm, wala mën a lekk pizza rekk ak Nutella?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 139,
+      "original": "Nga bëgg am kanam bu mel ni derrière ak yaram bu wow, wala kanam bu magnifique ak yaram bu bon?",
+      "propuesta": "Nga bëgg am kanam gu ñaaw ni gannaaw ak yaram wu rafet lool, wala kanam gu rafet lool ak yaram wu ñaaw?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 140,
+      "original": "Nga bëgg relation bu trust bi mat waaye passion amul wala relation bu passion bari te trust amul?",
+      "propuesta": "Nga bëgg ànd ak kenn te am kóolute gu mat waaye amul cofeel wala am cofeel bu tar waaye amul kóolute?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 141,
+      "original": "Nga bëgg allergie bu metti ci sucre wala ci sexe oral?",
+      "propuesta": "Nga bëgg am alerzi bu tar ci suukar wala ci jaxasoo ak gémmiñ?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 142,
+      "original": "Nga bëgg préliminaires yu bon ak say xarit wala préliminaires yu wow ak say grands-parents?",
+      "propuesta": "Nga bëgg am waxtu yu njëkk yu jaxasoo yu ñaaw ak say xarit wala yu neex lool ak say maam?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 143,
+      "original": "Nga bëgg am pubic hair ci palaasu bëñ wala bëñ ci palaasu pubic hair?",
+      "propuesta": "Nga bëgg am kawaru awra ci palaasu bëñ wala bëñ ci palaasu kawaru awra?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 144,
+      "original": "Nga bëgg am baatu bébé sa dund gépp wala baatu mag?",
+      "propuesta": "Nga bëgg am baatu liir sa dund gépp wala baatu mag?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 145,
+      "original": "Am nga bor: nga bëgg laaj xaalis mafia wala kidnapper ku nga xam te laaj rançon?",
+      "propuesta": "Am nga bor: nga bëgg laaj xaalis mafia wala jàpp ku nga xam ci doole te laaj xaalis ngir bàyyi ko?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 146,
+      "original": "Nga bëgg liggéey 1 at di setal toilettes yu prison wala nekk tëjju 3 weer ci hôpital psychiatrique par erreur?",
+      "propuesta": "Nga bëgg liggéey 1 at di setal wanagi kaso wala nekk tëjju 3 weer ci lopitaal bu wér-gu-xel ndax njuumte?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 147,
+      "original": "Sa partenaire ak benn ci say waajur échange seen yaram, te sexe rekk mën na leen delloo: nga bëgg sa partenaire ci yaramu sa waajur wala sa waajur ci yaramu sa partenaire?",
+      "propuesta": "Ki nga ànd ak moom ak benn ci say waajur dañuy weccoo seen yaram. Jaxasoo ak kenn ci ñoom rekk moo leen mën a delloo: dinga jaxasoo ak ki nga ànd ak moom ci yaramu sa waajur wala ak sa waajur ci yaramu ki nga ànd ak moom?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 148,
+      "original": "Nga bëgg seetaan nit ñuy def sexe wala ñu seetaan la ngay def?",
+      "propuesta": "Nga bëgg seetaan nit ñuy jaxasoo wala ñu seetaan la ngay jaxasoo?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 149,
+      "original": "Nga bëgg gis say waajur di def sexe bépp fan sa dund gépp wala bokk ak ñoom benn yoon?",
+      "propuesta": "Nga bëgg gis say waajur di jaxasoo bépp fan sa dund gépp wala bokk ak ñoom benn yoon?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 150,
+      "original": "Nga bëgg dund ak gants de boxe ci say loxo wala palmes ci say tànk?",
+      "propuesta": "Nga bëgg dund ak ganti boks ci say loxo wala palme yu ñuy féey ci say tànk?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 153,
+      "original": "Nga bëgg wacc saa su nga yewwoo wala dund ak incontinence?",
+      "propuesta": "Nga bëgg wacc saa soo yewwoo wala dund te mënuloo téye sa saw?"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "preferencias",
+      "indice": 154,
+      "original": "Nga tuur thé bu tàng: nga bëgg mu daanu ci sa ordinateur bu bees wala ci sa parties génitales?",
+      "propuesta": "Nga tuur attaaya bu tàng: nga bëgg mu daanu ci sa ordinatëër bu bees wala ci sa awra?"
     }
   ],
   "siguiente": [
     "non_ios",
-    "preferencias",
+    "verdades",
     0
   ]
 }
