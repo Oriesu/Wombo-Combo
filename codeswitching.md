@@ -3750,3 +3750,7 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 ### Urdu (`ur`)
 
 - Conservar préstamos juveniles de uso habitual: `فلرٹ`, `لائک`, `سیلفی`, `اسٹوری`, `کرش`, `میک آؤٹ`, `اسٹرپ پوکر`, `ٹاپ لیس`, `اسکواٹ`, etc. No confundir *ligar* con tener sexo: `لائن مارنا` / `فلرٹ`, y *liarse* con `میک آؤٹ` cuando implica contacto romántico. Evitar calcos automáticos como `صابن سیریل` (telenovela), `درخواست` (aplicación móvil) o `تصور` (concepto de transferencia en ese contexto). Mantener siglas, nombres de marcas y títulos válidos.
+
+### Uzbeko meridional (`uz_AF`)
+
+- Contaminación por transliteración mecánica: `قهچان`, `ۉیین`, `هدهملهر`, `پرافیل`, `ایونچینگی`, `پرېزېراهتیا`, `گازونگی`, y cadenas enteras latinas (`Men hech qachon`, `Chekuvchilar ichishadi`, `Each team chooses a representative`). Evaluar cada forma en contexto; no eliminar letras ni préstamos persas/árabes legítimos. Mantener marcas válidas y préstamos efectivamente integrados, no híbridos incomprensibles.
