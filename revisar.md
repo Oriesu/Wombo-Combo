@@ -278,6 +278,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           177
         ]
+      ],
+      "retos": [
+        [
+          0,
+          89
+        ]
       ]
     },
     "non_ios": {}
@@ -1486,12 +1492,166 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 176,
       "original": "你哋一齊去party：邊個最先瞓着，邊個會酒精中毒，邊個會同主人上床？",
       "propuesta": "你哋一齊去 party：邊個最先瞓着，邊個會酒精中毒，邊個會同搞 party 嗰個上床？"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 0,
+      "original": "---- 將一整容器嘅水倒喺你身上",
+      "propuesta": "---- 將一容器水淋落你身上"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 8,
+      "original": "其他玩家揀一個袋或者背囊，你估入面5樣嘢。每估錯一樣就輕拍一下後尾枕",
+      "propuesta": "其他玩家揀一個袋或者背囊，你估入面5樣嘢。每估錯一樣就畀人輕拍一下後尾枕"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 11,
+      "original": "憋氣30秒",
+      "propuesta": "閉氣30秒"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 18,
+      "original": "同埋大家揀嘅歌跳舞",
+      "propuesta": "跟住大家揀嘅歌跳舞"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 21,
+      "original": "飲一 shot醋",
+      "propuesta": "飲一 shot 醋"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 29,
+      "original": "其他每位玩家都可以揀你身體一個部位咬一下（唔好玩過火）",
+      "propuesta": "其他每位玩家各自揀你身體一個部位咬一下（唔好玩過火）"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 30,
+      "original": "其他每位玩家都可以揀你身體一個部位拍一下，否則每人做同玩家人數一樣多嘅深蹲",
+      "propuesta": "其他每位玩家都要揀你身體一個部位拍一下，否則你要按其他玩家人數，每人計一個深蹲"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 31,
+      "original": "其他每位玩家都可以揀你身體一個部位舔一下（唔好玩過火）",
+      "propuesta": "其他每位玩家各自揀你身體一個部位舔一下（唔好玩過火）"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 32,
+      "original": "將微信頭像換成其他玩家揀嘅相，成晚唔准換返",
+      "propuesta": "將 WhatsApp 或微信頭像換成其他玩家揀嘅相，成晚唔准換返"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 37,
+      "original": "打開社交平台，畀睇到嘅第一張照片留言「Damn, HOT」",
+      "propuesta": "打開 IG 或小紅書，喺你見到嘅第一張相留言「嘩，好 HOT」"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 40,
+      "original": "合埋眼摸大家指定玩家嘅屁股，再估係邊個",
+      "propuesta": "合埋眼摸大家指定玩家嘅屎忽，再估係邊個"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 41,
+      "original": "隨機揀一條社交平台動態，按大家指定嘅內容覆",
+      "propuesta": "隨機揀一條 IG story 或朋友圈動態，按大家指定嘅內容覆"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 42,
+      "original": "只要有女生要去廁所，你就要背佢去再背返嚟",
+      "propuesta": "只要有女仔要去廁所，你就要孭佢去再孭返嚟"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 59,
+      "original": "打開社交平台，畀你睇到嘅第一個非名人連續like 5張照片",
+      "propuesta": "打開 IG 或小紅書，畀你見到嘅第一個非名人連續 like 5張相"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 65,
+      "original": "喺微信聊天列表第一個私人對話入面告白，唔可以係屋企人或者群組",
+      "propuesta": "喺 WhatsApp 或微信列表第一個私人對話入面告白，唔可以係屋企人或者群組"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 67,
+      "original": "令 ---- 用你嘅社交平台帳號發一條社交平台動態，直到遊戲結束都唔可以刪",
+      "propuesta": "畀 ---- 用你嘅 IG 或朋友圈發一條動態，直到遊戲結束都唔可以刪"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 70,
+      "original": "畀大家掐你、撓你癢20秒，或者乾脆30秒。冇得逃",
+      "propuesta": "畀大家搣你同撩你痕20秒，或者30秒。走唔甩"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 71,
+      "original": "畀個人用口紅喺你額頭寫一個詞。遊戲結束前都唔可以擦",
+      "propuesta": "畀個人用唇膏喺你額頭寫一個詞。遊戲結束前都唔可以擦"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 75,
+      "original": "畀其他玩家一邊摸你，你一邊像貓一樣喵叫同呼嚕",
+      "propuesta": "畀其他玩家摸你，你就好似貓咁喵喵叫同發出咕嚕聲"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 77,
+      "original": "將自己個名倒轉串。錯咗就重新開始",
+      "propuesta": "將自己個名嘅英文或拼音倒轉串。錯咗就重新開始"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 87,
+      "original": "畫一根盡可能逼真係陰莖",
+      "propuesta": "畫條盡可能逼真嘅J"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 89,
+      "original": "接下嚟2輪，你同正對面嘅玩家互相幫對方做挑戰",
+      "propuesta": "接下嚟2輪，你同正對面嘅玩家都要做晒你哋兩個嘅挑戰"
     }
   ],
   "siguiente": [
     "ios",
     "retos",
-    0
+    90
   ]
 }
 <!-- AUDIT-END -->
