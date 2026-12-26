@@ -282,7 +282,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          174
+          251
         ]
       ]
     },
@@ -1800,12 +1800,173 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 172,
       "original": "邀請一個朋友嚟聚會，試吓說服佢過嚟",
       "propuesta": "邀請一個朋友嚟 party，試吓氹佢過嚟"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 175,
+      "original": "舔現場鬍子最多嗰個人嘅鬍子",
+      "propuesta": "舔現場最多鬚嗰個人啲鬚"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 178,
+      "original": "拋硬幣。正面：你除一件。反面：你指定任意玩家除一件",
+      "propuesta": "掟銀仔。公：你除一件衫。字：你揀任何玩家，幫佢除一件衫"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 184,
+      "original": "打畀一個家人，令對方相信你懷孕咗或將人哋搞懷孕咗",
+      "propuesta": "打畀屋企人，令佢相信你有咗或者你搞大咗人哋個肚"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 185,
+      "original": "隨機撥一個號碼訂披薩。即使對方講打錯咗，都要堅持繼續點",
+      "propuesta": "亂咁撳個號碼打去叫 pizza。就算對方話你打錯咗，都要繼續叫"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 186,
+      "original": "打畀聯絡人入面第一個名嘅拼音以 M 開頭嘅人（阿媽唔計），再唱《Happy Birthday》。完成嘅話揀一個玩家唱另一首歌",
+      "propuesta": "打畀聯絡人列表第一個英文名或拼音以 M 開頭嘅人（Mum 或媽媽唔計），再唱《Happy Birthday》。完成嘅話揀一個玩家唱另一首歌"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 188,
+      "original": "用微信發一段語音畀某個人，扮自己正經歷人生最爽嗰次高潮",
+      "propuesta": "用 WhatsApp 或微信 send 段語音畀某個人，扮自己正經歷人生最爽嗰次高潮"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 191,
+      "original": "同 ---- 對視，輪流講自己最騷嘅拉丁雷鬼歌詞。先笑或者卡住嗰個輸",
+      "propuesta": "同 ---- 對望，輪流講自己最正嘅 rap 歌詞。先笑或者諗唔到詞嗰個輸"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 193,
+      "original": "展示相冊最後3張照片",
+      "propuesta": "畀大家睇相簿最後3張相"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 195,
+      "original": "到下次輪到你前唔准講髒話",
+      "propuesta": "到下次輪到你前唔准講粗口"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 196,
+      "original": "一整輪唔准講話",
+      "propuesta": "一整輪唔准講嘢"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 201,
+      "original": "同右邊玩家貼身磨蹭",
+      "propuesta": "同右邊玩家貼身扭 pat pat"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 204,
+      "original": "翹起屁股30秒，等大家投票你個屁股好唔好睇",
+      "propuesta": "蹺起個屎忽30秒，等大家投票你個屎忽夠唔夠正"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 206,
+      "original": "四腳爬地像小狗一樣叫",
+      "propuesta": "四腳爬地，好似狗仔咁吠"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 207,
+      "original": "瞓喺任何敢喺你上面做5個俯臥撐嘅玩家下面",
+      "propuesta": "瞓喺任何敢喺你上面做5個掌上壓嘅玩家下面"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 211,
+      "original": "將相冊最後一張照片發到社交平台",
+      "propuesta": "將相簿最後一張相 po 上 IG 或小紅書"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 220,
+      "original": "喺地上滾到夠髒。如果仲唔夠，其他人可以幫忙",
+      "propuesta": "喺地下碌到夠污糟。如果仲唔夠，其他人可以幫手"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 222,
+      "original": "隨機揀一條社交平台動態，同埋發一條自己嘅，盡量模仿得一模一樣。睇睇對方會唔會發現",
+      "propuesta": "隨機揀一條 IG story 或其他平台動態，再 po 一條自己嘅，盡量扮到一模一樣。睇吓對方會唔會發現"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 228,
+      "original": "發一段自己唱《Macarena》嘅短片，到下一輪前都唔可以刪",
+      "propuesta": "喺 TikTok／抖音或者 Reels po 一段自己唱《Macarena》嘅短片，到下一輪前都唔可以刪"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 229,
+      "original": "企到椅子上，拍胸口像泰山一樣大吼",
+      "propuesta": "企上張櫈，拍心口好似泰山咁大叫"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 238,
+      "original": "8秒內用舌頭碰到鼻子，唔可以用手。得唔得？",
+      "propuesta": "8秒內用條脷掂個鼻，唔可以用手。得唔得？"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 242,
+      "original": "倒喺地上像離水嘅魚一樣亂蹦，同時大喊「MAGIKAAAARP!」",
+      "propuesta": "瞓低喺地下，好似離水嘅魚咁亂跳，同時大嗌「MAGIKAAAARP!」"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 249,
+      "original": "同你自己揀嘅人單獨待5分鐘，或者你覺得要多久就多久",
+      "propuesta": "同你自己揀嘅人單獨相處5分鐘，或者你覺得要幾耐就幾耐"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 250,
+      "original": "同大家揀嘅人單獨待5分鐘",
+      "propuesta": "同大家揀嘅人單獨相處5分鐘"
     }
   ],
   "siguiente": [
     "ios",
-    "retos",
-    175
+    "equipos",
+    0
   ]
 }
 <!-- AUDIT-END -->
