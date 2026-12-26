@@ -334,6 +334,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           133
         ]
+      ],
+      "preferencias": [
+        [
+          0,
+          154
+        ]
       ]
     }
   },
@@ -4733,11 +4739,249 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 123,
       "original": "邊個最有可能同長得好醜嘅人做愛？",
       "propuesta": "邊個最有可能同樣衰嘅人做愛？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "preferencias",
+      "indice": 1,
+      "original": "你寧願連續3個冬天都衝冷水澡，定係接下嚟愛上嘅3個人都拒絕你？",
+      "propuesta": "你寧願連續3個冬天都沖凍水涼，定係之後鍾意嘅3個人都拒絕你？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "preferencias",
+      "indice": 12,
+      "original": "你寧願手滑like前任幾年前嘅舊照片，定係誤將裸照發到工作群？",
+      "propuesta": "你寧願手滑 like 咗前任幾年前嘅舊相，定係唔小心將裸照 send 咗去公司 WhatsApp 或微信群組？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "preferencias",
+      "indice": 22,
+      "original": "你寧願喺世界盃決賽射失最後一個十二碼，定係份工係話畀細路知佢哋最鍾意嘅童年角色根本唔存在？",
+      "propuesta": "你寧願喺世界盃決賽射失最後一球十二碼，定係份工係專門同細路講聖誕老人根本唔存在？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "preferencias",
+      "indice": 24,
+      "original": "你寧願自己拎50萬蚊，定係你最好嘅朋友拎1000萬蚊？",
+      "propuesta": "你寧願自己贏47.5萬港幣（28.5萬人民幣／40萬澳門幣），定係最好嘅朋友贏950萬港幣（570萬人民幣／810萬澳門幣）？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "preferencias",
+      "indice": 27,
+      "original": "你寧願一輩子用米奇老鼠嘅聲音講嘢，定係腦內所有想法都用一個50歲抽煙卡車司機嘅聲音播放？",
+      "propuesta": "你寧願一世用米奇老鼠把聲講嘢，定係聽自己啲諗法都係一個50歲食煙貨車司機把聲？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "preferencias",
+      "indice": 28,
+      "original": "你寧願重考所有中學考試，定係從第一天重新讀最後一個學年？",
+      "propuesta": "你寧願重考所有中學考試，定係由頭再過一次疫情封控？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "preferencias",
+      "indice": 35,
+      "original": "你寧願打50只吉娃娃大小嘅公牛，定係打一隻公牛大小嘅吉娃娃？",
+      "propuesta": "你寧願打50隻奀過芝娃娃嘅公牛，定係打一隻大到好似公牛咁嘅芝娃娃？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "preferencias",
+      "indice": 37,
+      "original": "你寧願從個口尿尿，定係從屎忽食嘢？",
+      "propuesta": "你寧願用個口屙尿，定係用屎忽食嘢？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "preferencias",
+      "indice": 38,
+      "original": "你寧願尿出一顆葡萄，定係拉出一顆菠蘿？",
+      "propuesta": "你寧願屙尿屙粒提子出嚟，定係屙屎屙個菠蘿出嚟？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "preferencias",
+      "indice": 39,
+      "original": "你寧願每次笑就尿褲子，定係每次害怕就拉褲子？",
+      "propuesta": "你寧願每次笑就瀨尿，定係每次驚就瀨屎？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "preferencias",
+      "indice": 54,
+      "original": "你寧願打一年仗，定係坐一年牢？",
+      "propuesta": "你寧願打一場一年嘅仗，定係坐一年監？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "preferencias",
+      "indice": 57,
+      "original": "你寧願喺十分鐘內瞓八個鐘，但係醒起身大叫「我係個烤餅機！」喺接下來嘅三十分鐘都係唔停，定係永遠唔需要瞓覺，但係每日都要好似模特兒噉趴低兩個鐘？",
+      "propuesta": "你寧願10分鐘瞓足8個鐘，但每次醒嚟都要嗌「我係多士爐！」嗌多半個鐘，定係永遠唔使瞓，但每日要好似假人公仔咁企兩個鐘唔郁？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "preferencias",
+      "indice": 58,
+      "original": "可以隨時變得隱形，但係你嘅衫仍然可見，定係可以穿過牆，但係喺咁做嗰陣發出警報？",
+      "propuesta": "你寧願隨時隱形但啲衫仲睇得到，定係穿牆但每次都響警報？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "preferencias",
+      "indice": 59,
+      "original": "可以每日一次五分鐘回到過去，但係喺未來24個鐘有隻雞追你，定係每日可以停止時間五分鐘，但係噉樣做完全冇頭髮？",
+      "propuesta": "你寧願每日一次將時間倒返5分鐘，但之後24個鐘都畀隻雞追住，定係每日可以停住時間5分鐘，但一做就甩晒全身啲毛？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "preferencias",
+      "indice": 60,
+      "original": "能夠飛，但只係以一個人行路嘅速度，定係能夠遙距移動，但係成日都打扮成雞噉出現？",
+      "propuesta": "你寧願識飛但只可以飛到行路咁快，定係識瞬間移動但每次都扮住隻雞出現？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "preferencias",
+      "indice": 61,
+      "original": "即係每次你入到間房都會有馬戲團嘅音樂播放，定係每次你離開嗰陣，所有喺度嘅人都會鬆一口氣噉掌聲？",
+      "propuesta": "你寧願每次入房都有馬戲團音樂播出嚟，定係每次離開大家都鬆一口氣兼拍手？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "preferencias",
+      "indice": 62,
+      "original": "即係你每次打噴嚏你條褲都會跌落嚟，定係你每次打呵欠都好似山羊噉尖叫？",
+      "propuesta": "你寧願每次打乞嚏條褲都跌落嚟，定係每次打喊露都好似山羊咁嗌？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "preferencias",
+      "indice": 64,
+      "original": "你寧願每次發微信訊息，另一半都會自動收到副本，定係每日由一隻倉鼠決定你今日超好彩定超黑仔？",
+      "propuesta": "你寧願每次 send WhatsApp 或微信訊息另一半都會自動收到副本，定係每日由一隻倉鼠決定你今日超好彩定超黑仔？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "preferencias",
+      "indice": 68,
+      "original": "你寧願住喺由極端宗教政府統治嘅地方，定係你最鍾意嘅球隊以後永遠拎唔到大賽冠軍？",
+      "propuesta": "你寧願下任國家領導人係極端宗教主義者，定係你支持嘅國家隊永遠入唔到世界盃決賽周？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "preferencias",
+      "indice": 76,
+      "original": "你寧願人哋尿喺你身上，定係吐喺你身上？",
+      "propuesta": "你寧願畀人屙尿落你身上，定係畀人嘔落你身上？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "preferencias",
+      "indice": 78,
+      "original": "即係所有細路仔都指住你開始喊，定係所有大個啲嘅人都誤會你係欠佢哋錢嘅人？",
+      "propuesta": "你寧願所有細路仔指住你喊，定係所有老人家都誤會你爭佢哋錢？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "preferencias",
+      "indice": 80,
+      "original": "你寧願所有微信聯絡人喺你每次大便時收到通知，定係每次做愛時收到通知？",
+      "propuesta": "你寧願所有 WhatsApp 或微信聯絡人喺你每次屙屎時收到通知，定係每次做愛時收到通知？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "preferencias",
+      "indice": 82,
+      "original": "你寧願阿媽寫以你為主角嘅情色小講，定係岳父母/公婆喺飯廳掛一幅你嘅裸體畫？",
+      "propuesta": "你寧願阿媽寫以你為主角嘅色情小說，定係另一半嘅父母喺飯廳掛住你幅裸體畫？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "preferencias",
+      "indice": 88,
+      "original": "你寧願另一半為咗同性走你，定係為咗異性走你？",
+      "propuesta": "你寧願另一半為咗同佢同性嘅人而離開你，定係為咗異性而離開你？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "preferencias",
+      "indice": 95,
+      "original": "你寧願一個姻親恨你恨到骨子入面，定係對你超級有性吸引力而且完全唔掩飾？",
+      "propuesta": "你寧願另一半嘅其中一個父母憎你憎到入骨，定係對你超有性趣仲要完全唔掩飾？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "preferencias",
+      "indice": 101,
+      "original": "你寧願坐牢6個月，定係令一個同你同性別嘅保安同你做愛，同埋當天就可以走？",
+      "propuesta": "你寧願坐6個月監，定係畀一個同性嘅保安同你做愛，當日就可以走？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "preferencias",
+      "indice": 124,
+      "original": "你寧願喺陰莖上紋身，定係紋上前任嘅名字？",
+      "propuesta": "你寧願紋一條J喺身上，定係紋前任個名？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "preferencias",
+      "indice": 130,
+      "original": "要專登透過發明嘅諺語溝通，定係你所有嘅對話都以荒謬嘅道德結束？",
+      "propuesta": "你寧願只可以用自己作嘅諺語同人溝通，定係每次傾偈都要用一句荒謬嘅人生道理收尾？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "preferencias",
+      "indice": 132,
+      "original": "要瞓覺時要用個永遠暖嘅枕頭，定係沖涼時要用個侮辱你嘅淋浴頭沖涼？",
+      "propuesta": "你寧願每晚瞓一個永遠熱辣辣嘅枕頭，定係每次沖涼個花灑都鬧你？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "preferencias",
+      "indice": 133,
+      "original": "你寧願畀迫永遠走自己嘅國家，定係餘生永遠唔准出國？",
+      "propuesta": "你寧願畀人逼到永遠離開自己國家，定係一世唔准出國？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "preferencias",
+      "indice": 135,
+      "original": "每次面試都要着恐龍服裝，或者每次婚禮都要打扮成小丑噉出現？",
+      "propuesta": "你寧願每次見工都扮恐龍，定係每次去飲都扮小丑？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "preferencias",
+      "indice": 138,
+      "original": "你寧願鼻孔長出一根6釐米、超粗又剪唔斷嘅毛，定係以後披薩只可以配 Nutella 食？",
+      "propuesta": "你寧願有條6厘米、超粗又剪唔斷嘅鼻毛，定係以後食 pizza 只可以搽 Nutella？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "preferencias",
+      "indice": 139,
+      "original": "你寧願臉好醜但身材超好，定係臉超美但身材好差？",
+      "propuesta": "你寧願個樣好衰但身材超正，定係個樣超靚但身材好差？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "preferencias",
+      "indice": 153,
+      "original": "你寧願每日醒嚟都吐，定係長期失禁？",
+      "propuesta": "你寧願每日醒嚟都嘔，定係長期失禁？"
     }
   ],
   "siguiente": [
     "non_ios",
-    "preferencias",
+    "verdades",
     0
   ]
 }
