@@ -206,6 +206,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
 
 - **Turcomano afgano (`tk_AF`):** contraste nativo de la ortografía árabe: el catálogo de frases emplea grafía con vocales explícitas y `ڭ`, mientras que las palabras de Impostor siguen otra convención y la propuesta aprobada en Afganistán en 2020 utiliza `ݩ`. Confirmar la convención juvenil preferida antes de una conversión integral. [Noor y Eynel (2024)](https://www.rumelide.com/file/download/1363093754/15--noor--n----eynel--s---2024--guney-turkistan-turkmenlerinin-kullandigi-alfabeler-uzerine-bir-degerlendirme-310----an-evaluation-on-the-alphabets-used-by-turkmens-of-south-turkistan-311.pdf).
 
+
+## Redundancias semánticas por decidir (V2)
+
+- La misma tarjeta aparece literalmente repetida en algunas traducciones de pares cercanos en `es_ES`: `retos` iOS [189,232] (7 bloques); `yoNuncaFrases` ambas plataformas [6,716] (5), [204,586] (1), [252,407] (1), [382,519] (3), [485,622] (3), [602,646] (10) y [603,655] (12). Revisar si la fuente quiere conservar el matiz (p. ej., falta de ganas frente a falta de consentimiento; ir a un hotel frente a reservarlo; ojos cerrados frente a ojos tapados) o consolidar la pareja. No eliminar cartas ni cambiar índices sin decisión explícita.
+- Impostor: el validador histórico de posiciones regionales no concuerda con 35 de las 53 variantes comparadas; revisar las sustituciones y actualizar solo las excepciones realmente justificadas. Los 300 pares por bloque, sus 600 etiquetas únicas y la paridad entre plataformas son correctos.
+
 ## V2: revisión intensiva de naturalidad y precisión del diff
 
 - Revisar sistemáticamente los diffs de V1 frente al original, en todas las variantes, buscando explicaciones innecesarias, pérdida de naturalidad juvenil, desplazamiento de intensidad y sustitución genérica de referencias accesibles. Restaurar la formulación idiomática si mantiene semántica y mecánica. V1 cerrada; no iniciar esta revisión intensiva hasta que lo indique el usuario.
