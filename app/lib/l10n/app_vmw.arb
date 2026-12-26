@@ -1,0 +1,589 @@
+{
+  "@@locale": "vmw",
+  "achievementDescription_christmas_list_switch": "Mu okathi wa Natal, murukunuhe mutthu mmosa a othweela variyari va lista ya anamwane orera ni aakhala oohirera a Pai Natal.",
+  "achievementDescription_countdown_100": "Mphwanye mikoho 100 sa othala ohokolowa.",
+  "achievementDescription_countdown_300": "Mphwanye mikoho 300 sa othala ohokolowa.",
+  "achievementDescription_countdown_all": "Mphwanye mikoho sootheene sa othala ohokolowa.",
+  "achievementDescription_daredevil_100": "Mphwanye miteko 100 soopaka.",
+  "achievementDescription_daredevil_all": "Mphwanye miteko sootheene soopaka.",
+  "achievementDescription_easter_eggs": "Mphwanye iovo sootheene 7 soovithiwa mu okathi wa Páscoa.",
+  "achievementDescription_filthy_rich": "Mukhaleno iponto 1.000 okathi mmosa.",
+  "achievementDescription_generic_321_played": "Mthweele 3, 2, 1...!",
+  "achievementDescription_generic_all_played": "Mwererye mikhalelo sootheene sa othweela.",
+  "achievementDescription_generic_impostor_played": "Mthweele Impostor ekwaha emosa.",
+  "achievementDescription_generic_most_likely_played": "Mthweele Ti pani onwerya ovikana akina?",
+  "achievementDescription_generic_never_played": "Mthweele Miyo nkitonko...",
+  "achievementDescription_generic_teams_played": "Mthweele Miteko sa makhuuru.",
+  "achievementDescription_generic_terrible_played": "Mthweele Mathanlo oohirera.",
+  "achievementDescription_generic_truth_dare_played": "Mthweele Eparipari wala muteko.",
+  "achievementDescription_generic_versus_played": "Mthweele Ovikana ekwaha emosa.",
+  "achievementDescription_halloween_jokers": "Mwooniherye ijoker sootheene 4 sa Halloween mu mapakote meeli a ikarta.",
+  "achievementDescription_horse_race_four_suits": "Muxintte ni khula mutthoko wa ikarta 4.",
+  "achievementDescription_horse_race_played": "Mpacerye ovikana wa ikhavalo.",
+  "achievementDescription_impostor_100": "Mu Impostor, mphwanye masu 100 oovirikana a atthu a othweela oolikana.",
+  "achievementDescription_impostor_all": "Mu Impostor, mphwanye masu otheene a atthu a othweela oolikana.",
+  "achievementDescription_impostor_role_master": "Mu Impostor, muxintte ntoko mutthu oolikana, impostor ni mutthu oovitha ni mutthu mmosa a othweela.",
+  "achievementDescription_minigame_explorer": "Mthweele sothweela sootheene ikhaani sa mu galeria.",
+  "achievementDescription_most_likely_legend": "Mphwanye mikoho sootheene sa Ti pani onwerya ovikana akina?",
+  "achievementDescription_never_100": "Mphwanye masu 100 a Miyo nkitonko...",
+  "achievementDescription_never_300": "Mphwanye masu 300 a Miyo nkitonko...",
+  "achievementDescription_never_500": "Mphwanye masu 500 a Miyo nkitonko...",
+  "achievementDescription_never_all": "Mphwanye masu otheene a Miyo nkitonko...",
+  "achievementDescription_roulette_master_of_gambling": "Muxintte aposta ya zero mu roleta.",
+  "achievementDescription_roulette_place_your_bets": "Mthweele roleta ekwaha emosa.",
+  "achievementDescription_team_challenge_champion": "Mphwanye miteko sootheene sa makhuuru.",
+  "achievementDescription_terrible_decisions_expert": "Mphwanye mathanlo otheene oohirera.",
+  "achievementDescription_truth_seeker": "Mphwanye mikoho sootheene sa eparipari.",
+  "achievementDescription_wombo_combo_champion": "Mmalihe othweela omosa wa Wombo Combo.",
+  "achievementDescription_wombo_combo_geek": "Mphwanye mikoho sootheene sa osuwela.",
+  "achievementEasterEgg": "Ovo yoovithiwa ya Páscoa",
+  "achievementsCount": "{completed} sa {total} sihoohuliwa",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "achievementsLoadError": "Khanwerya oruuha soohoolo.",
+  "achievementsLocked": "Yoothibiwa",
+  "achievementsPlayUnavailable": "Google Play Games khavo. Munnwerya woona sowinnuwiha sanyu va.",
+  "achievementsRefreshProgress": "Mpake soohoolo sa mahiku ala",
+  "achievementsTitle": "Sooxintta",
+  "achievementsUnlocked": "Yoohuliwa",
+  "achievementTitle_christmas_list_switch": "Natal: Orera wala oohirera?",
+  "achievementTitle_countdown_100": "3, 2, 1...!: Mutthu musya",
+  "achievementTitle_countdown_300": "3, 2, 1...!: Musuweli",
+  "achievementTitle_countdown_all": "3, 2, 1...!: Mutthu oothamwene",
+  "achievementTitle_daredevil_100": "Eparipari wala muteko: Mutthu oolipa",
+  "achievementTitle_daredevil_all": "Eparipari wala muteko: Mutthu oolipa II",
+  "achievementTitle_easter_eggs": "Páscoa: Mutthu oniphavela iovo",
+  "achievementTitle_filthy_rich": "Mamwene a ekhorowa",
+  "achievementTitle_generic_321_played": "3, 2, 1...!: Othala ohokolowa opacenrye",
+  "achievementTitle_generic_all_played": "Mutthu oniererya sothweela sa festa",
+  "achievementTitle_generic_impostor_played": "Impostor: Mutthu oovoneliwa",
+  "achievementTitle_generic_most_likely_played": "Ti pani onwerya ovikana akina?: Nthanlo noopacerya",
+  "achievementTitle_generic_never_played": "Miyo nkitonko...: Ekwaha yoopacerya",
+  "achievementTitle_generic_teams_played": "Miteko sa makhuuru: Mutthu a nikhuuru",
+  "achievementTitle_generic_terrible_played": "Mathanlo oohirera: Nthanlo noolipa",
+  "achievementTitle_generic_truth_dare_played": "Eparipari wala muteko: Ekwaha anyu",
+  "achievementTitle_generic_versus_played": "Ovikana: Ovikana woopacerya",
+  "achievementTitle_halloween_jokers": "Ijoker 4 sa omala wa elapo",
+  "achievementTitle_horse_race_four_suits": "Ovikana wa ikhavalo: Mitthoko 4 sa ikarta",
+  "achievementTitle_horse_race_played": "Ovikana wa ikhavalo: Linha yoopacerya",
+  "achievementTitle_impostor_100": "Impostor: Musuweli a wootha",
+  "achievementTitle_impostor_all": "Impostor: Mutthu oothamwene",
+  "achievementTitle_impostor_role_master": "Musuweli a miteko sootheene",
+  "achievementTitle_minigame_explorer": "Mutthu oniererya sothweela ikhaani",
+  "achievementTitle_most_likely_legend": "Mutthu oothamwene a Ti pani onwerya ovikana akina?",
+  "achievementTitle_never_100": "Miyo nkitonko...: Mutthu musya",
+  "achievementTitle_never_300": "Miyo nkitonko...: Mutthu oothweela ikathi sootheene",
+  "achievementTitle_never_500": "Miyo nkitonko...: Musuweli",
+  "achievementTitle_never_all": "Miyo nkitonko...: Mutthu oothamwene",
+  "achievementTitle_roulette_master_of_gambling": "Roleta: Musuweli a aposta",
+  "achievementTitle_roulette_place_your_bets": "Roleta: Mpake aposta",
+  "achievementTitle_team_challenge_champion": "Mutthu ooxintta a miteko sa makhuuru",
+  "achievementTitle_terrible_decisions_expert": "Musuweli a mathanlo oohirera",
+  "achievementTitle_truth_seeker": "Eparipari wala muteko: Mutthu oniphavela eparipari",
+  "achievementTitle_wombo_combo_champion": "Mutthu ooxintta a Wombo Combo",
+  "achievementTitle_wombo_combo_geek": "Musuweli a Wombo Combo",
+  "add": "Mwuncererye",
+  "addNamesHint": "Mwuncererye masina",
+  "addNamesUnlockModes": "Mwuncererye atthu a othweela wira muhulule mikhalelo, miteko ni mikoho sikina",
+  "adultWarning": "Mu aplicação ola mureliwa mwaha wa atthu oowunnuwa ni soowurya soolipa. Ola ti wa atthu oowunnuwa paahi.",
+  "appearanceApply": "Murumeelihe",
+  "appearanceBlue": "Azul",
+  "appearanceButton": "Botão {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "appearanceDarkMode": "Ecrã ya othipa",
+  "appearanceEventInterface": "Ecrã ya evento",
+  "appearanceGreen": "Verde",
+  "appearanceInvalidColor": "Oweela ni oripa khonirumeeliwa.",
+  "appearanceLightColor": "Nthepa ya ecrã ya waarya",
+  "appearanceNormalOnly": "Enirumeeliwa mu ecrã ya waattamela paahi; eventos sinookhala ni mathepa saya.",
+  "appearanceRed": "Oxeerya",
+  "appearanceTitle": "Makhalelo",
+  "appStartupFailed": "Wombo Combo khanpacerye.\n{error}",
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "back": "Muhokolowe",
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "betOnWinningHorse": "Mpake aposta ya ekhavalo muniikoole anyu wiira enrowa oxintta",
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "blueTeam": "Nikhuuru na azul",
+  "bugReportAdditionalInfoHint": "Exeeni yiiranre? Exeeni mwaalipelela wira yiire?",
+  "bugReportAdditionalInfoLabel": "Miyaha sikina",
+  "bugReportCategoryFunctionality": "Makhalelo a muteko",
+  "bugReportCategoryOther": "Ekina",
+  "bugReportCategoryTranslation": "Oturukuxa nttaava",
+  "bugReportDiagnosticsNote": "Miyaha sa técnica sa ecrã ela sincereya sa mukhalelo waya. Masina a atthu a othweela khancereya.",
+  "bugReportSend": "Muruuhe relatório",
+  "bugReportSendFailed": "Relatório kharuuhiwe",
+  "bugReportSendFailedCopied": "Kharuuhiwe. Relatório ehookopiyariwa mu clipboard.",
+  "bugReportSending": "Eniruuhiwa…",
+  "bugReportSent": "Relatório ehooruuhiwa saana",
+  "bugReportTitle": "Muhimye ehoxo",
+  "bugReportTypeLabel": "Ekhalelo ya ehoxo",
+  "cellChallengeTitle": "Muteko woopaka",
+  "cellGeekQuestionTitle": "Nikoho na osuwela",
+  "cellLabel": "Nipuro:",
+  "cellNumber": "Nipuro {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "Mathurukuxo anikhapheleliwa sa mukhalelo waya",
+  "choose": "Muthanle:",
+  "christmasGoodTeam": "Anamwane orera",
+  "christmasNaughtyTeam": "Anamwane oohirera",
+  "congratulations": "Mwaaxintta!",
+  "continueButton": "Mtthikele muhoolo",
+  "currentPlayers": "Atthu a othweela vano ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dareUpper": "MUTEKO WOOPAKA",
+  "deck": "Pakote ya ikarta",
+  "deckCards": "{count, plural, =0{ikarta 0} =1{ikarta 1} other{ikarta {count}}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "discards": "Ikarta soohiyiwa",
+  "drawCard": "Mukuxe ikarta",
+  "duplicateName": "Nsina nenla nikhala khalai",
+  "empty": "Yoohikhalamo etthu",
+  "enterName": "Mulepe nsina",
+  "everyoneWins": "Atthu otheene ahooxintta!",
+  "firstPlayer": "Mutthu a othweela oopacerya",
+  "fortuneWheel": "Roda ya sorte",
+  "game321Drink": "3, 2, 1...!",
+  "gameBoardNotConfigured": "Ehoxo: Tabuleiro khonlokiheryiwe",
+  "gameDrinkRoulette": "Roleta",
+  "gameHorseRace": "Ovikana wa ikhavalo",
+  "gameImpostor": "Impostor",
+  "gameMostLikely": "Ti pani onwerya ovikana akina?",
+  "gameTerribleDecisions": "Mathanlo oohirera",
+  "gameTruthDare": "Eparipari wala muteko",
+  "gameWomboCombo": "Wombo Combo",
+  "gameYoNunca": "Miyo nkitonko...",
+  "homeWidgetFirstLaunch": "Muhule aplicação ekwaha emosa wira widget epacerye",
+  "horseRaceProgressA11y": "{suit}: etthala {position} ya {total}",
+  "@horseRaceProgressA11y": {
+    "placeholders": {
+      "suit": {
+        "type": "String"
+      },
+      "position": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextAllImpostorsFound": "Aimpostor otheene aphwanyiwe!",
+  "impostorTextAtLeastThree": "Atthu a othweela 3 wala waatta aniwanela.",
+  "impostorTextBeginDiscussion": "Mpacerye olavulihana",
+  "impostorTextChooseElimination": "Muthanle pani munimuruuha ota wa othweela. Khamunwerya ovota anyu mwaashinene.",
+  "impostorTextConfirmVote": "Murumeelihe voto anyu",
+  "impostorTextDescribeWords": "Muhimye ntoko masu anitaphulela ohihimyaka masu ene. Mphwanye pani onootha.",
+  "impostorTextEliminatedPlayer": "Mutthu a othweela oowihiwa",
+  "impostorTextEveryonesRoles": "Miteko sa atthu otheene",
+  "impostorTextFinishRevealRoles": "Mmalihe ni mwooniherye miteko",
+  "impostorTextFirstToSpeak": "Mutthu oolavula woopacerya",
+  "impostorTextGameOver": "Othweela ohoomala",
+  "impostorTextHideCard": "Muvithe ikarta",
+  "impostorTextImpostor": "Impostor",
+  "impostorTextImpostorCard": "Nyuwo muri impostor. Muhittikele mutthu musuwele!",
+  "@impostorTextImpostorCard": {
+    "description": "Social deduction / bluffing game: the impostor must avoid being recognized by other players. 'Blend in' means act inconspicuously, not physically mix substances."
+  },
+  "impostorTextImpostorCounter": "Aimpostor (ohirina nsu)",
+  "impostorTextImpostorsWin": "Aimpostor aniilikana wala anivikana atthu akina akhanle.",
+  "impostorTextKeyWords": "Masu a nipuro",
+  "impostorTextKeyWordsInfo": "Nsu nimo na nipuro pa atthu eeli oolikana (mpakha mararu). Masu anivahiwa: khula mutthu a othweela oniphavela ikarta emosa paahi.",
+  "impostorTextManualVotingInfo": "Muthanle mwaashinene ntoko munivota anyu. Aplicação khonikhumelela nivoto nla.",
+  "impostorTextMultipleRounds": "Ikwaha sinceene sa ovota",
+  "impostorTextMultipleRoundsInfo": "Muhokolowe mpaka aimpostor otheene aphwanyiwe wala anilikane na atthu akina akhanle.",
+  "impostorTextNewGame": "Othweela osya",
+  "impostorTextNextPlayer": "Mutthu a othweela onittharelana",
+  "impostorTextNextRound": "Ekwaha enittharelana",
+  "impostorTextPassTo": "Mvahe",
+  "impostorTextPassVoter": "Mvahe aparelho wa mutthu onivota. Mutthu mukina ahoone nthanlo nenla.",
+  "impostorTextPlayerCount": "{count} atthu a othweela",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRegular": "Oolikana",
+  "impostorTextRevealCard": "Mwooniherye ikarta",
+  "impostorTextRoleLimits": "Aimpostor: vakhaani ovikana ipantte piili. Aimpostor ni atthu oovitha vamoha: mpaka ipantte piili sa atthu a othweela.",
+  "impostorTextRoleValue": "Muteko: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextRoundNumber": "Ekwaha {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextSecretCard": "Ikarta anyu yoovitha",
+  "impostorTextSecretVoting": "Ovota moovitha",
+  "impostorTextSecretVotingInfo": "Khula mutthu a othweela onivota moovitha.",
+  "impostorTextSeeFinalResult": "Moone soohumelela soomalela",
+  "impostorTextSetUpGame": "Mlokiherye othweela",
+  "impostorTextShowCandidates": "Mwooniherye atthu aniwererya othanliwa",
+  "impostorTextStartError": "Othweela khonpacerye. Mwaakanyihe malokiheryo.",
+  "impostorTextStartGame": "Mpacerye othweela",
+  "impostorTextStartSecretVoting": "Mpacerye ovota moovitha",
+  "impostorTextTimeToGiveClues": "Okathi wa ovaha masu a woona!",
+  "impostorTextUndercover": "Mutthu oovitha",
+  "impostorTextUndercoverCounter": "Atthu oovitha (nsu noolikana)",
+  "impostorTextUndercoverInfo": "Mutthu oovitha onoona nsu nikina, khanasuwela muteko awe.",
+  "impostorTextVoteAgain": "Mvote tho",
+  "impostorTextVotesCount": "{count} voto",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingComplete": "Ovota ohoomala.",
+  "impostorTextVotingResults": "Soohumelela sa ovota",
+  "impostorTextVotingTie": "Olikana: khavo mutthu oniwihiwa.",
+  "lastPlayer": "Mutthu a othweela oomalela",
+  "managePlayers": "Mlokiherye atthu a othweela",
+  "managePlayersButton": "Mlokiherye atthu a othweela",
+  "manageTeam": "Mlokiherye nikhuuru",
+  "mostLikelyUpper": "TI PANI ONWERYA OVIKANA AKINA?",
+  "myBets": "Aposta saka:",
+  "nameTooLong": "Nsina khoniwerya ovikana iletra 15",
+  "next": "Muhoolo",
+  "nextChallenge": "Muteko onittharelana",
+  "nextPlayer": "Mutthu a othweela onittharelana",
+  "noBetsYet": "Aposta khavo vano",
+  "noChanges": "KHAVO MATHURUKUXO",
+  "placeYourBets": "Mpake aposta sanyu!",
+  "playAgain": "Mthweele tho",
+  "playerNameHint": "Nsina na mutthu a othweela",
+  "playersLabel": "Atthu a othweela:",
+  "playersReady": "{count, plural, =1{1 mutthu a othweela oolokiherya} other{{count} atthu a othweela oolokiherya}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playerWon": "{player} ohooxintta othweela",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "preferenceTitle": "Mwaathanle exeeni?",
+  "previous": "Yoovira",
+  "privacyOptionsTooltip": "Mathanlo a privacidade",
+  "raceAboutToStart": "Ovikana onrowa opacerya!",
+  "redTeam": "Nikhuuru nooxeerya",
+  "rewardShop_balance": "Saldo",
+  "rewardShop_billiards": "Bola ya bilhar",
+  "rewardShop_bowling": "Pino ya bowling",
+  "rewardShop_bunny": "Coelho ya Páscoa",
+  "rewardShop_buy": "Muthume",
+  "rewardShop_can": "Lata ya yoowurya ya gás",
+  "rewardShop_controller": "Comando ya othweela",
+  "rewardShop_dart": "Dardo",
+  "rewardShop_disco": "Bola ya discoteca",
+  "rewardShop_fortuneWheel": "Roda ya sorte",
+  "rewardShop_gift": "Pai Natal",
+  "rewardShop_glass": "Ekopho yoohikhalamo etthu",
+  "rewardShop_heel": "Ekalçado ya khali yuulupale",
+  "rewardShop_horse": "Ekhavalo",
+  "rewardShop_ice": "Etthuphu ya gelo",
+  "rewardShop_images": "Ikone sa atthu a othweela",
+  "rewardShop_impostor": "Impostor",
+  "rewardShop_joker": "Joker",
+  "rewardShop_linkedPlayers": "Mulutane atthu a othweela",
+  "rewardShop_manualIcons": "Muthanle ikone sa atthu a othweela",
+  "rewardShop_nextRefresh": "Enisariwa oturukuxiwa mu {time}",
+  "rewardShop_phone": "Telefone",
+  "rewardShop_pumpkin": "Nthangurya",
+  "rewardShop_soda": "Garrafa ya yoowurya ya gás",
+  "rewardShop_title": "Loja ya mathuva",
+  "rouletteBlack": "Oripa",
+  "rouletteBlackUpper": "ORIPA",
+  "rouletteColorResult": "Nthepa: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "rouletteColumnOne": "Coluna 1",
+  "rouletteColumnThree": "Coluna 3",
+  "rouletteColumnTwo": "Coluna 2",
+  "rouletteEven": "Par",
+  "rouletteEvenUpper": "PAR",
+  "rouletteFirstDozen": "1–12",
+  "rouletteGreen": "Verde",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteOdd": "Ímpar",
+  "rouletteOddUpper": "ÍMPAR",
+  "roulettePayoutTwoToOne": "2 wa 1",
+  "rouletteRed": "Oxeerya",
+  "rouletteRedUpper": "OXEERYA",
+  "rouletteResult": "Soohumelela sa roleta",
+  "rouletteSecondDozen": "13–24",
+  "rouletteThirdDozen": "25–36",
+  "secondsRemaining": "sekundu sikhanle",
+  "skipTimer": "Mvirihe temporizador",
+  "spinRoulette": "Murukunuhe roleta",
+  "startRace": "Mpacerye ovikana",
+  "startTimer": "Mpacerye temporizador",
+  "suitBastos": "Ipau",
+  "suitCopas": "Ikopho",
+  "suitEspadas": "Ipanga",
+  "suitOros": "Ikhorowa",
+  "supportLicenses": "Mwaha wa Wombo Combo",
+  "supportOnlineProjects": "Munnwerya okikaviha wira mapasula aka akhaleke online!",
+  "supportOpenLinkFailed": "Ligação khonhuliwe.",
+  "supportOtherProjects": "Mapasula makina",
+  "supportProjectTooltip": "Mukavihe projeto",
+  "tapAnywhereToContinue": "Mupantihe nipuro niriiva wira mutthikele muhoolo",
+  "tapDiceToRoll": "Mupantihe dado\nwira muhele",
+  "tapToSkip": "Mupantihe wira muviri",
+  "teams": "Makhuuru",
+  "thanksForPlaying": "Takhuta woothweela Wombo Combo!",
+  "timeUp": "Okathi ohoomala!",
+  "truthTitle": "Eparipari",
+  "truthUpper": "EPARIPARI",
+  "turnOf": "Ekwaha ya:",
+  "versusTextArmWrestle": "Ovikana wa mata",
+  "versusTextArmWrestleInfo": "Mukhaviherye makokolo a mata anyu va meesa yoovara, mvarane ntata ni mwere okhuruxa ntata na mutthu mukina. Mukhootteke moohipisa vakhala wira munoona wiira woniwiisha.",
+  "versusTextBetPrompt": "Ti pani munikoole anyu wiira onrowa oxintta? Mpake aposta sanyu!",
+  "versusTextBlackjack": "Blackjack",
+  "versusTextBlackjackHit": "Mukuxe ikarta",
+  "versusTextBlackjackInfo": "Khula mutthu a othweela oniphwanya ikarta piili. Mukuxe sikina wala mukhootte. Ethalelo yuulupale ya inamero, ehinivikana 21, enixintta.",
+  "minigamesTitle": "Sothweela ikhaani",
+  "versusTextConnectFour": "Exexe mu linha",
+  "versusTextConnectFourInfo": "Mhele epeça emosa mu coluna. Mpake linha ya ipeça xexe wikwatta, wuulu wala wa otharara wira muxintte.",
+  "versusTextSlidingTicTacToe": "Jogo do galo yoothurukuxa ipeça",
+  "versusTextSlidingTicTacToeInfo": "Khula mutthu ahele ipeça tthaaru, nuumala athurukuxe mpaka ikwaha thanu. Muthurukuxe epeça emosa anyu wa nipuro noohikhalamo etthu. Ipeça tthaaru mu linha sinixintta. Akhala wiira khonapaka, othweela onoolikana nuumala ikwaha thanu ni tthaaru wa khula mutthu.",
+  "versusTextSelectPiece": "Muthanle epeça",
+  "versusTextSelectDestination": "Muthanle nipuro noohikhalamo etthu",
+  "versusTextBrisca": "Bisca",
+  "versusTextBriscaInfo": "Khula mutthu ikarta tthaaru, ikwaha tthaaru. Ikarta ya trunfo yuulupale enixintta, wala ikarta yuulupale ya mutthoko wa ikarta yoopacerya. Mutthu ooxintta onipacerya ekwaha enittharelana.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Mutthu onixintta ikwaha sinceene onixintta.",
+  "versusTextBriscaTrump": "Trunfo",
+  "versusTextBriscaShowHand": "Mwooniherye ikarta saka",
+  "versusTextBriscaNextTrick": "Ekwaha enittharelana",
+  "versusTextSecretSum": "Total yoovithiwa",
+  "versusTextSecretSumInfo": "Khula mutthu a othweela athanle moovitha inamero ya 1 mpaka 3, ni ahimye total ya inamero piili ya 2 mpaka 6. Nthanlo noovara vakhiviru total ninixintta. Olikanaka otaiwene, othweela onoolikana.",
+  "versusTextSecretNumber": "Inamero yoovithiwa",
+  "versusTextTotalGuess": "Muhimye total",
+  "versusTextConfirmChoice": "Murumeelihe",
+  "versusTextBlackjackStand": "Mukhootte",
+  "versusTextBoardMatch": "---- ni ---- anivikana mu ****",
+  "versusTextCard": "Ikarta",
+  "versusTextCardMatch": "Ikarta soolikana",
+  "versusTextCardMatchCorrect": "Eparipari! +1",
+  "versusTextCardMatchFalse": "Ehoxo! -1",
+  "versusTextCardMatchInfo": "Moone ikarta piili mu sekundu 20. Saalikana inamero saya, mupantihe botão anyu muhoolo wa mutthu mukina. Opantiha woopacerya werera onivaha iponto 1; opantiha mu inamero soovirikana onihaaliha iponto 1. Mutthu orina iponto sinceene onixintta.",
+  "versusTextCardMatchRound": "Ikarta piili",
+  "versusTextCardMatchTap": "SOOLIKANA!",
+  "versusTextCardRank": "inamero ya ikarta",
+  "versusTextCell": "Nipuro",
+  "versusTextClockPass": "Mvahe telefone wa",
+  "versusTextClockRunning": "Okathi ovithiwe. Mukhootte vakhiviru ni sekundu thanu.",
+  "versusTextClockStart": "Mpacerye temporizador",
+  "versusTextClockStop": "MUKHOOTTE!",
+  "versusTextClockTarget": "Etthuno: 5.000 s",
+  "versusTextClover": "trevo",
+  "versusTextCoin": "epheesa ya ekhorowa",
+  "versusTextCrown": "coroa",
+  "versusTextDanceDuel": "Ovikana wa wina",
+  "versusTextDanceDuelInfo": "Atthu eeli yiine sekundu 20 ni música wala ritmo yoothanliwa ni grupo. Atthu akina otheene athanle mutthu ooxintta.",
+  "versusTextDiamond": "losango",
+  "versusTextDiceDuel": "Ovikana wa dado",
+  "versusTextDiceDuelInfo": "Khula mutthu a othweela ahele dado emosa. Inamero yuulupale enixintta; inamero soolikana, othweela onoolikana.",
+  "versusTextDiceRoll": "Mhele dado",
+  "versusTextDraw": "Olikana!",
+  "versusTextEmptyCell": "yoohikhalamo etthu",
+  "versusTextFaceDown": "eriyari yatthikile vathi",
+  "versusTextFashionShow": "Ovikana wa weetta wowooniherya",
+  "versusTextFashionShowInfo": "Mweetthe ikwaha ikwaha moovirikana ovikana akina. Khula mmosa orina sekundu 20 mpaka. Grupo enivota weetta woorera vanceene.",
+  "versusTextFlexibilityDuel": "Ovikana wa erutthu yoonanara",
+  "versusTextFlexibilityDuelInfo": "Mweemele marukulu anyu oohirikunuwaka ni mwerye opantiha matthapa a metto anyu. Mutthu anirowa awe wookhalihiwa hata marukulu ohirukunuwaka onixintta. Muhikakatiherye erutthu.",
+  "versusTextFloorRaceDuel": "Ovikana vathi",
+  "versusTextFloorRaceDuelInfo": "Vathi vaweela voohirina yoopiha, atthu eeli arupe akumihe metto vamoha ni mata opattani. Mvikane mpaka linha yoomalela yoophiyerela ehimyiwe ni otheene muhivinyaka. Mukhootte vakhala wira muhoona saana.",
+  "versusTextHeart": "murima",
+  "versusTextHigher": "Yuulupale",
+  "versusTextHigherContinue": "Ikarta enittharelana",
+  "versusTextHigherCorrect": "Eparipari!",
+  "versusTextHigherLower": "Yuulupale wala ekhaani",
+  "versusTextHigherLowerInfo": "Mkuxe telefone mmosa akina ikwaha ikwaha. Khula mutthu ahimye akhala wiira ikarta enittharelana enrowa okhala yuulupale wala ekhaani, ikwaha thanu. Ás ti yuulupale vanceene; mutthu onihimya eparipari ikwaha sinceene onixintta.",
+  "versusTextHigherPass": "Mvahe telefone wa",
+  "versusTextHigherProgress": "Yoohimya",
+  "versusTextHigherReady": "Mwooniherye ikarta aka",
+  "versusTextHigherWrong": "Ehoxo!",
+  "versusTextHighFive": "Ovikana wa owoorakuveya",
+  "versusTextHighFiveInfo": "Mwaathule mata anyu. Khula mutthu orina ikwaha tthaaru sa opantiha ntata na mutthu mukina anipunulaka. Mthurukuxe miteko nuumala khula ekwaha.",
+  "versusTextJokeDuel": "Ovikana wa mahasa oohirera",
+  "versusTextJokeDuelInfo": "Muhimye mahasa oololo mmosa akina ikwaha ikwaha muhisekaka. Mutthu oniseka woopacerya ninxinttiwa. Akhala wiira khavo mutthu aniseka, grupo enithanla yoosekesa vanceene.",
+  "versusTextLightFalseStart": "Opacerya woohoxeya",
+  "versusTextLightFinished": "Yoomeela",
+  "versusTextLightNoReaction": "Khaavo okhula",
+  "versusTextLightNow": "MROWE!",
+  "versusTextLightPress": "MUPANTIHE!",
+  "versusTextLightWait": "MULIPELELE",
+  "versusTextLower": "Ekhaani",
+  "versusTextMatched": "soolikana",
+  "versusTextMemory": "Memória",
+  "versusTextMemoryInfo": "Mphwanye mapari oolikana. Mapari nimo ninivaha ekwaha ekina.",
+  "versusTextObjectFlirtDuel": "Ovikana wa othamwene etthu",
+  "versusTextObjectFlirtDuelInfo": "Khula mutthu a othweela ahimye nuulumo noosekesa ni noorukurerya otthothopela etthu ehikumi, ntoko candeeiro wala almofada. Grupo enivota mutthu oosekesa vanceene.",
+  "versusTextOddsEvens": "Ímpar wala par",
+  "versusTextOddsEvensInfo": "Muthanle ímpar wala par, nuumala mwooniherye mikono 0 mpaka 5 okathi mmosa. Mwuncererye inamero saya wira musuwele pani onixintta.",
+  "versusTextParanormalStoryDuel": "Mihupi sa ipisimwettho",
+  "versusTextParanormalStoryDuelInfo": "Khula mutthu a othweela ahimye mwaha awe woothikiniha wa ipisimwettho wala wa soohisuweliwa. Grupo enivota mwaha woothikiniha ovikana makina.",
+  "versusTextPerfectTimer": "Cronómetro yoorera vanceene",
+  "versusTextPerfectTimerInfo": "Khula mutthu a othweela ohaana okhoottiha cronómetro yoovithiwa moovitha vakhiviru ni 5.000 sekundu. Mvahelane telefone nuumala khula ekwaha. Mutthu ori vakhiviru vanceene onixintta.",
+  "versusTextPoker": "Póquer ya ikarta 5",
+  "versusTextPokerDraw": "Murumeelihe ikarta",
+  "versusTextPokerIntro": "Khula mutthu a othweela oniphwanya ikarta thanu ni onwerya oturukuxa mpaka tthaaru. Ikarta soorera ovikana ikina sinixintta. Mvahelane telefone ikwaha ikwaha.",
+  "versusTextPokerPass": "Mvahe telefone wa mutthu a othweela oohimyiwa nsina. Owo paahi ohaana wooniherya ikarta sawe.",
+  "versusTextPokerReveal": "Mwooniherye ikarta saka",
+  "versusTextPokerSelection": "Muthanle ikarta mpaka tthaaru wira muturukuxe, wala mukhapelele sootheene thanu.",
+  "versusTextPong": "Retro Pong",
+  "versusTextPongField": "Pong ya weemela. Muthararihe barra ya wuulu wala vathi wikwatta.",
+  "versusTextPongInfo": "Khula mutthu a othweela onilamulela barra ya epantte ya telefone yawe. Mutthu oopacerya ophwanya iponto 3 onixintta.",
+  "versusTextPrecision": "Okhala saana va nipuro",
+  "versusTextPrecisionAttempt": "Ekwaha yoowererya",
+  "versusTextPrecisionInfo": "Atthu eeli akhoottihe sinal yawe eneeru wa nipuro niri vakhiviru ni variyari. Khula mutthu orina ikwaha 3 soowererya ni sekundu 15 sootheene. Khula ekwaha enivaha mpaka iponto 100; total yuulupale enixintta.",
+  "versusTextPrecisionLast": "Ekwaha yoowererya yoomalela",
+  "versusTextPrecisionPoints": "iponto",
+  "versusTextPrecisionStop": "MUKHOOTTE!",
+  "versusTextPrecisionTarget": "Mukhoottihe sinal enirowa variyari",
+  "versusTextPushUpDuel": "Ovikana wa flexões",
+  "versusTextPushUpDuelInfo": "Atthu eeli apake flexões soorereya sinceene ntoko aniwerya aya mu sekundu 20. Muthale soomaliha saana paahi; mutthu onipaka sinceene onixintta. Mukhootte vakhala wiira munoona wiira woniwiisha.",
+  "versusTextRockPaper": "Nluku, epapel, tesoura",
+  "versusTextRockPaperInfo": "Muthalaka tthaaru, atthu eeli ooniherye nluku, epapel wala tesoura. Mutthu onixintta piili sa tthaaru onixintta.",
+  "versusTextSpade": "espada",
+  "versusTextSquatDuel": "Ovikana wa agachamentos",
+  "versusTextSquatDuelInfo": "Atthu eeli apake osuwela ni weemela saana sinceene ntoko aniwerya aya mu sekundu 20. Muthale soomaliha saana paahi; mutthu onipaka sinceene onixintta. Mukhootte vakhala wiira munoona wiira woniwiisha.",
+  "versusTextStaring": "Ovikana woona mattho",
+  "versusTextStaringInfo": "Moone mattho a mukina ni mukina. Mutthu onithipa mattho wala ooseka woopacerya ninxinttiwa.",
+  "versusTextStart": "Mpacerye",
+  "versusTextTap": "MUPANTIHE!",
+  "versusTextTapRace": "Ovikana wa opantiha botão",
+  "versusTextTapRaceInfo": "Atthu eeli apantihe botão aaya moowaakuveya vanceene mu sekundu 10. Mutthu orina iponto sinceene onixintta.",
+  "versusTextThumbWar": "Ovikana wa nkono nuulupale",
+  "versusTextThumbWarInfo": "Mvarane mata ni mwere ovarerya nkono nuulupale na mutthu mukina mu sekundu tthaaru.",
+  "versusTextTicTacToe": "Jogo do galo",
+  "versusTextTicTacToeInfo": "Mthweele mmosa akina ikwaha ikwaha. Mpake linha ya ipeça tthaaru wira muxintte.",
+  "versusTextTrafficLight": "Lâmpada ya moohalihana",
+  "versusTextTrafficLightInfo": "Mulipelele nthepa ya verde, nuumala mupantihe botão anyu. Mpantihaka mu nthepa yooxeerya, moohoxeya opacerya ni muninxinttiwa. Mutthu onakhula moowaakuveya onixintta.",
+  "versusTextTurn": "Ekwaha:",
+  "versusTextTwerkDuel": "Ovikana wa twerk",
+  "versusTextTwerkDuelInfo": "Atthu eeli apake wina vakhaani wa twerk. Grupo enivota mutthu ooniherya wina woovirikana vanceene; khonathanleliwa moopakiwa.",
+  "versusTextVersus": "Ovikana",
+  "versusTextVs": "VS",
+  "versusTextWanted": "Soophaveliwa",
+  "versusTextWantedFind": "Mphwanye",
+  "versusTextWantedInfo": "Mphwanye ikone 3 soolikana variyari va imagens 35 sinirukunuwela mu nipuro nanyu. Mutthu oopacerya ophwanya sootheene tthaaru onixintta. Nuumala sekundu 20, mutthu orina iponto sinceene onixintta; iponto soolikana, othweela onoolikana.",
+  "versusTextWins": "ohooxintta!",
+  "volumeTooltip": "Nsu",
+  "wait": "Mulipelele...",
+  "webLoadGamesFailed": "Sothweela khansariwe. Mwaakanyihe ligação nanyu.",
+  "whatDoYouPreferUpper": "MWAATHANLE EXEENI?",
+  "yoNuncaUpper": "MIYO NKITONKO...",
+  "rewardShop_reorderPlayers": "Muturukuxe muttharelano wa atthu a othweela",
+  "rewardShop_statistics": "Inamero sa othweela",
+  "rewardShop_bottleGame": "Murukunuhe garrafa",
+  "rewardShop_playTime": "Okathi wa othweela",
+  "rewardShop_features": "Miteko",
+  "gameStats_progress": "Soohoolo sa othweela",
+  "gameStats_activity": "Kithwenle okathi woonjiwa?",
+  "gameStats_time": "Okathi",
+  "gameStats_totalTime": "Okathi otheene",
+  "gameStats_prompts": "Mikoho",
+  "gameStats_gamesAndSpins": "Sothweela ni marukunuxo",
+  "gameStats_boardSpaces": "Mapuro a mu tabuleiro",
+  "gameStats_group": "Grupo aka",
+  "gameStats_groupSize": "Inamero ya atthu a grupo",
+  "gameStats_groupPlayers": "Munithweela ni pani?",
+  "gameStats_averagePlayers": "Inamero ya atthu a othweela ya variyari",
+  "gameStats_noData": "Miyaha khavo vano",
+  "gameStats_versusDraws": "Ovikana woolikana",
+  "gameStats_versusMatches": "Sothweela mwa mikhalelo sa ovikana",
+  "gameStats_trackingNotice": "Inamero sisya sinilepiwa okhuma mu atualização ola.",
+  "gameStats_spins": "Marukunuxo",
+  "rouletteModeForFun": "Mwaha wa otthokelela paahi"
+}

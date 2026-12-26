@@ -1,0 +1,589 @@
+{
+  "@@locale": "ks",
+  "achievementDescription_christmas_list_switch": "کرسمَس وقتَس مَنٛز سانٹا ہِنٛدۍ اَچھِ تہٕ بَد بچن ہِنٛدیو فہرستن دٔرمیٲن اَکھ کھِلاڑی بدلٲو۔",
+  "achievementDescription_countdown_100": "الٹی گنتی ہِنٛدۍ 100 چیلنج دریافت کَر۔",
+  "achievementDescription_countdown_300": "الٹی گنتی ہِنٛدۍ 300 چیلنج دریافت کَر۔",
+  "achievementDescription_countdown_all": "الٹی گنتی ہِنٛدۍ سارِے چیلنج دریافت کَر۔",
+  "achievementDescription_daredevil_100": "100 چیلنج دریافت کَر۔",
+  "achievementDescription_daredevil_all": "سارِے چیلنج دریافت کَر۔",
+  "achievementDescription_easter_eggs": "ایسٹرَس مَنٛز سارِے سَتھ چھُپٲومٕت انٛڈٕ ژار۔",
+  "achievementDescription_filthy_rich": "اَکہِ وقتَس 1,000 پوٚینٛٹ تھاو۔",
+  "achievementDescription_generic_321_played": "3, 2, 1...! گِند۔",
+  "achievementDescription_generic_all_played": "گِنٛدٕکۍ سارِے طریقٕ وُچھ۔",
+  "achievementDescription_generic_impostor_played": "دھوکہٕ باز اَکھ لٹِہ گِند۔",
+  "achievementDescription_generic_most_likely_played": "کَس چھُ زیادٕ امکان؟ گِند۔",
+  "achievementDescription_generic_never_played": "مےٚ کَدہِ نہٕ کوٚر گِند۔",
+  "achievementDescription_generic_teams_played": "ٹیم چیلنج گِند۔",
+  "achievementDescription_generic_terrible_played": "خطرناک فیصلٕ گِند۔",
+  "achievementDescription_generic_truth_dare_played": "سچ یا چیلنج گِند۔",
+  "achievementDescription_generic_versus_played": "Versus اَکھ لٹِہ گِند۔",
+  "achievementDescription_halloween_jokers": "دونٛوَے تاش بَنڈلَن مَنٛز سارِے ژور ہالووین جوکر وُچھ۔",
+  "achievementDescription_horse_race_four_suits": "تاشٕ کٮ۪ن ژورن مَنٛز ہر اَکہِ رنگہٕ سۭتۍ جیت۔",
+  "achievementDescription_horse_race_played": "گُر دوڑ شروع کَر۔",
+  "achievementDescription_impostor_100": "دھوکہٕ بازَس مَنٛز عام کھِلاڑین ہِنٛدۍ 100 الگ لفظ دریافت کَر۔",
+  "achievementDescription_impostor_all": "دھوکہٕ بازَس مَنٛز عام کھِلاڑین ہِنٛدۍ سارِے لفظ دریافت کَر۔",
+  "achievementDescription_impostor_role_master": "دھوکہٕ بازَس مَنٛز اَمہِ اَکہِ کھِلاڑی سۭتۍ عام کھِلاڑی، دھوکہٕ باز تہٕ جاسوس بٔنِتھ جیت۔",
+  "achievementDescription_minigame_explorer": "گیلری ہِنٛدۍ سارِے لوٚکٕٹ گِنٛدنۍ گِند۔",
+  "achievementDescription_most_likely_legend": "کَس چھُ زیادٕ امکان؟ ہُنٛدۍ سارِے سوال دریافت کَر۔",
+  "achievementDescription_never_100": "مےٚ کَدہِ نہٕ کوٚر ہِنٛدۍ 100 جُملٕ دریافت کَر۔",
+  "achievementDescription_never_300": "مےٚ کَدہِ نہٕ کوٚر ہِنٛدۍ 300 جُملٕ دریافت کَر۔",
+  "achievementDescription_never_500": "مےٚ کَدہِ نہٕ کوٚر ہِنٛدۍ 500 جُملٕ دریافت کَر۔",
+  "achievementDescription_never_all": "مےٚ کَدہِ نہٕ کوٚر ہِنٛدۍ سارِے جُملٕ دریافت کَر۔",
+  "achievementDescription_roulette_master_of_gambling": "رولیٹَس مَنٛز صفرَس پٮ۪ٹھ شرط جیت۔",
+  "achievementDescription_roulette_place_your_bets": "رولیٹ اَکھ لٹِہ گِند۔",
+  "achievementDescription_team_challenge_champion": "ٹیم ہِنٛدۍ سارِے چیلنج دریافت کَر۔",
+  "achievementDescription_terrible_decisions_expert": "سارِے خطرناک فیصلٕ دریافت کَر۔",
+  "achievementDescription_truth_seeker": "سارِے سچکۍ سوال دریافت کَر۔",
+  "achievementDescription_wombo_combo_champion": "اَکھ Wombo Combo گِنٛدُن پوٗرٕ کَر۔",
+  "achievementDescription_wombo_combo_geek": "سارِے گیک سوال دریافت کَر۔",
+  "achievementEasterEgg": "چھُپٲومُت ایسٹر انٛڈٕ",
+  "achievementsCount": "{total} مَنٛزٕ {completed} کھُلتۍ",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "achievementsLoadError": "ترقی لوڈ نہٕ گٔیہِ۔",
+  "achievementsLocked": "بَنٛد",
+  "achievementsPlayUnavailable": "Google Play Games دستیاب چھُ نہٕ۔ ژٕ ہٮ۪کھِ اَتھ جایہٕ پَنٕنۍ کامیٲبی وُچھِتھ۔",
+  "achievementsRefreshProgress": "ترقی تازٕ کَر",
+  "achievementsTitle": "کامیٲبی",
+  "achievementsUnlocked": "کھُلمُت",
+  "achievementTitle_christmas_list_switch": "کرسمَس: اَچھ یا بَد؟",
+  "achievementTitle_countdown_100": "3, 2, 1...!: نَو کھِلاڑی",
+  "achievementTitle_countdown_300": "3, 2, 1...!: ماہر",
+  "achievementTitle_countdown_all": "3, 2, 1...!: لیجنڈ",
+  "achievementTitle_daredevil_100": "سچ یا چیلنج: بے خوف",
+  "achievementTitle_daredevil_all": "سچ یا چیلنج: بے خوف II",
+  "achievementTitle_easter_eggs": "ایسٹر: انٛڈٕ ژھانٛڈان",
+  "achievementTitle_filthy_rich": "واریاہ دولتمند",
+  "achievementTitle_generic_321_played": "3, 2, 1...!: الٹی گنتی گٔیہِ شروع",
+  "achievementTitle_generic_all_played": "پارٹی موڈ ژھانٛڈان",
+  "achievementTitle_generic_impostor_played": "دھوکہٕ باز: شکَس مَنٛز",
+  "achievementTitle_generic_most_likely_played": "کَس چھُ زیادٕ امکان؟: گۄڈٕنِچ ژار",
+  "achievementTitle_generic_never_played": "مےٚ کَدہِ نہٕ کوٚر: گۄڈنِک ٹرن",
+  "achievementTitle_generic_teams_played": "ٹیم چیلنج: ٹیم کھِلاڑی",
+  "achievementTitle_generic_terrible_played": "خطرناک فیصلٕ: مشکل ژار",
+  "achievementTitle_generic_truth_dare_played": "سچ یا چیلنج: ژےٚ ہُنٛد ٹرن",
+  "achievementTitle_generic_versus_played": "Versus: گۄڈنِک مقابلہٕ",
+  "achievementTitle_halloween_jokers": "قیامتٕکۍ ژور جوکر",
+  "achievementTitle_horse_race_four_suits": "گُر دوڑ: ژور رنگ",
+  "achievementTitle_horse_race_played": "گُر دوڑ: شروعٕچ لکیر",
+  "achievementTitle_impostor_100": "دھوکہٕ باز: دھوکہٕ بازی ہُنٛد ماہر",
+  "achievementTitle_impostor_all": "دھوکہٕ باز: لیجنڈ",
+  "achievementTitle_impostor_role_master": "سارِیو کردارَن ہُنٛد ماہر",
+  "achievementTitle_minigame_explorer": "لوٚکٕٹ گِنٛدُن ژھانٛڈان",
+  "achievementTitle_most_likely_legend": "کَس چھُ زیادٕ امکان؟ ہُنٛد لیجنڈ",
+  "achievementTitle_never_100": "مےٚ کَدہِ نہٕ کوٚر: نَو کھِلاڑی",
+  "achievementTitle_never_300": "مےٚ کَدہِ نہٕ کوٚر: عام کھِلاڑی",
+  "achievementTitle_never_500": "مےٚ کَدہِ نہٕ کوٚر: ماہر",
+  "achievementTitle_never_all": "مےٚ کَدہِ نہٕ کوٚر: لیجنڈ",
+  "achievementTitle_roulette_master_of_gambling": "رولیٹ: جوے ہُنٛد ماہر",
+  "achievementTitle_roulette_place_your_bets": "رولیٹ: شرط لاگٲو",
+  "achievementTitle_team_challenge_champion": "ٹیم چیلنج ہُنٛد چیمپین",
+  "achievementTitle_terrible_decisions_expert": "خطرناک فیصلن ہُنٛد ماہر",
+  "achievementTitle_truth_seeker": "سچ یا چیلنج: سچ ژھانٛڈان",
+  "achievementTitle_wombo_combo_champion": "Wombo Combo چیمپین",
+  "achievementTitle_wombo_combo_geek": "Wombo Combo گیک",
+  "add": "شٲمِل کَر",
+  "addNamesHint": "ناوٕ شٲمِل کَر",
+  "addNamesUnlockModes": "کھِلاڑۍ شٲمِل کَر یُتھ مزید موڈ، چیلنج تہٕ سوال کھُلَن",
+  "adultWarning": "اتھ ایپَس مَنٛز بالغن ہِنٛد موضوع تہٕ شرابٕکۍ ذکر چھِ۔ یہٕ چھے صِرف بالغن باپتھ",
+  "appearanceApply": "لاگوٗ کَر",
+  "appearanceBlue": "نیول",
+  "appearanceButton": "بَٹَن {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "appearanceDarkMode": "آنٛگُن موڈ",
+  "appearanceEventInterface": "تقریب انٹرفیس",
+  "appearanceGreen": "سَبُز",
+  "appearanceInvalidColor": "سفید تہٕ سیوٚد رَنٛگ چھِ نہٕ اِجازَت۔",
+  "appearanceLightColor": "روٗشُن انٹرفیس ہُنٛد رَنٛگ",
+  "appearanceNormalOnly": "عام انٹرفیسَس پٮ۪ٹھ گژھِ لاگوٗ؛ تقریبات تھٲوَن پنُن رَنٛگ۔",
+  "appearanceRed": "وُزُل",
+  "appearanceTitle": "شکل",
+  "appStartupFailed": "Wombo Combo شروع کَرن گٔے نہٕ ممکن۔\n{error}",
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "back": "پَتھ",
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "betOnWinningHorse": "تَتھ گُرَس پٮ۪ٹھ شرط لاگٲو یُس ژےٚ باسِ زِ جیتِ",
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "blueTeam": "نیول ٹیم",
+  "bugReportAdditionalInfoHint": "کیاہ سپد؟ ژٕ کیاہ اُمید تھٲومُت اوسُکھ؟",
+  "bugReportAdditionalInfoLabel": "اضافی معلومات",
+  "bugReportCategoryFunctionality": "کام کَرن",
+  "bugReportCategoryOther": "بیاکھ",
+  "bugReportCategoryTranslation": "ترجمہٕ",
+  "bugReportDiagnosticsNote": "موجودہ سکرین ہِنٛد تکنیکی معلومات آسن خودکار شٲمِل۔ کھِلاڑین ہِنٛدۍ ناوٕ چھِ نہٕ شٲمِل۔",
+  "bugReportSend": "رپورٹ سوز",
+  "bugReportSendFailed": "رپورٹ سوزُن گٔو نہٕ ممکن",
+  "bugReportSendFailedCopied": "سوزُن گٔو نہٕ ممکن۔ رپورٹ چھے کلپ بورڈَس پٮ۪ٹھ کاپی کرنہٕ آمٕژ۔",
+  "bugReportSending": "سوزان…",
+  "bugReportSent": "رپورٹ گٔیہِ کامیٲبۍ سان سوزنہٕ",
+  "bugReportTitle": "غلطی رپورٹ کَر",
+  "bugReportTypeLabel": "غلطی ہُنٛد قسم",
+  "cellChallengeTitle": "چیلنج",
+  "cellGeekQuestionTitle": "گیک سوال",
+  "cellLabel": "خانہٕ:",
+  "cellNumber": "خانہٕ {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "بدلاو چھِ خودکار محفوظ گژھان",
+  "choose": "ژار:",
+  "christmasGoodTeam": "اَچھ بچٕ",
+  "christmasNaughtyTeam": "بَد بچٕ",
+  "congratulations": "مبارک!",
+  "continueButton": "جٲری تھاو",
+  "currentPlayers": "موجودہ کھِلاڑۍ ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dareUpper": "چیلنج",
+  "deck": "تاشٕچ گڈۍ",
+  "deckCards": "{count, plural, =0{0 پَتَر} =1{1 پَتَر} other{{count} پَتَر}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "discards": "ترٲومٕت پَتَر",
+  "drawCard": "اَکھ پَتَر کَڈ",
+  "duplicateName": "یہِ ناو چھُ گوٚڈٕے",
+  "empty": "خالی",
+  "enterName": "مہربٲنی کٔرِتھ اَکھ ناو لِکھ",
+  "everyoneWins": "سارِے جیتان!",
+  "firstPlayer": "گۄڈنُک کھِلاڑی",
+  "fortuneWheel": "قسمتُک چاک",
+  "game321Drink": "3, 2, 1...!",
+  "gameBoardNotConfigured": "غلطی: بورڈ چھُ نہٕ تیار",
+  "gameDrinkRoulette": "رولیٹ",
+  "gameHorseRace": "گُر دوڑ",
+  "gameImpostor": "دھوکہٕ باز",
+  "gameMostLikely": "کَس چھُ زیادٕ امکان؟",
+  "gameTerribleDecisions": "خطرناک فیصلٕ",
+  "gameTruthDare": "سچ یا چیلنج",
+  "gameWomboCombo": "Wombo Combo",
+  "gameYoNunca": "مےٚ کَدہِ نہٕ کوٚر",
+  "homeWidgetFirstLaunch": "وِجٹ چالوٗ کرنہٕ باپتھ ایپ اَکھ لَٹِہ کھول",
+  "horseRaceProgressA11y": "{suit}: {total} مَنٛزٕ مرحلہٕ {position}",
+  "@horseRaceProgressA11y": {
+    "placeholders": {
+      "suit": {
+        "type": "String"
+      },
+      "position": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextAllImpostorsFound": "سارِے دھوکہٕ باز لبنہٕ آمٕتۍ!",
+  "impostorTextAtLeastThree": "کم اَز کم 3 کھِلاڑۍ چھِ ضرور۔",
+  "impostorTextBeginDiscussion": "بحث شروع کَر",
+  "impostorTextChooseElimination": "ژار کَمِس گژھِ گِنٛدنہٕ نیبر کڈُن۔ ژٕ ہٮ۪کھِ نہٕ پانَس ووٹ دِتھ۔",
+  "impostorTextConfirmVote": "ووٹ پَکا کَر",
+  "impostorTextDescribeWords": "لفظ وضاخت کٔرِو، مگر سیدٕ لفظ مَہ وَنِو۔ وُچھِو کُس چھُ بہانہٕ کَران۔",
+  "impostorTextEliminatedPlayer": "نیبر کَڈنہٕ آمُت کھِلاڑی",
+  "impostorTextEveryonesRoles": "ساروٕے کردار",
+  "impostorTextFinishRevealRoles": "ختم کَر تہٕ کردار ظٲہر کَر",
+  "impostorTextFirstToSpeak": "ساروٕے بۄن بولُن",
+  "impostorTextGameOver": "گِنٛدُن گٔو ختم",
+  "impostorTextHideCard": "پَتَر چھُپٲو",
+  "impostorTextImpostor": "دھوکہٕ باز",
+  "impostorTextImpostorCard": "ژٕ چھُکھ دھوکہٕ باز۔ کٲنسہِ مَہ زاننہٕ دِہ!",
+  "@impostorTextImpostorCard": {
+    "description": "Social deduction / bluffing game: the impostor must avoid being recognized by other players. 'Blend in' means act inconspicuously, not physically mix substances."
+  },
+  "impostorTextImpostorCounter": "دھوکہٕ باز (لفظ بغیر)",
+  "impostorTextImpostorsWin": "دھوکہٕ باز چھِ باقی کھِلاڑیو برابر یا زیادٕ۔",
+  "impostorTextKeyWords": "اہم لفظ",
+  "impostorTextKeyWordsInfo": "ہر زٕ عام کھِلاڑین باپتھ زیادٕ پَتھ اَکھ اہم لفظ (3 تام)۔ لفظ چھِ وَٹنہٕ یوان: ہر کھِلاڑِ مِلِ صِرف اَکھ پَتَر۔",
+  "impostorTextManualVotingInfo": "پانَے فیصلہٕ کٔرِو زِ کتھٕ پاٹھۍ ووٹ دِو۔ ایپ کَرِ نہٕ تِم ووٹ جمع۔",
+  "impostorTextMultipleRounds": "ووٹٕکۍ کینٛہہ راؤنٛڈ",
+  "impostorTextMultipleRoundsInfo": "دوبارٕ کٔرِو یوت تام سارِے دھوکہٕ باز لَبَن یا تِمۍ ہُنٛد تعداد باقی کھِلاڑین برابر گژھِ۔",
+  "impostorTextNewGame": "نَو گِنٛدُن",
+  "impostorTextNextPlayer": "بیاکھ کھِلاڑی",
+  "impostorTextNextRound": "بیاکھ ٹرن",
+  "impostorTextPassTo": "حوالہٕ کَر",
+  "impostorTextPassVoter": "فۅن ووٹ دِنٕ وٲلِس دِہ۔ بیاکھ کٲنہہ مَہ وُچھِ تٔمۍ ہُنٛد انتخاب۔",
+  "impostorTextPlayerCount": "{count} کھِلاڑۍ",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRegular": "عام",
+  "impostorTextRevealCard": "پَتَر وُچھٕنہٕ دِہ",
+  "impostorTextRoleLimits": "دھوکہٕ باز: ٲدہ تعدادٕ کھۄتہٕ کم۔ دھوکہٕ باز تہٕ جاسوس مِلِتھ: کھِلاڑین ہِنٛد ٲدہ کھۄتہٕ زیادٕ نہٕ۔",
+  "impostorTextRoleValue": "کردار: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextRoundNumber": "ٹرن {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextSecretCard": "ژےٚ ہُنٛد خُفیہ پَتَر",
+  "impostorTextSecretVoting": "خُفیہ ووٹِنگ",
+  "impostorTextSecretVotingInfo": "ہر کھِلاڑی چھُ خُفیہ ووٹ دِوان۔",
+  "impostorTextSeeFinalResult": "ٲخری نتیجہٕ وُچھ",
+  "impostorTextSetUpGame": "گِنٛدُن تیار کَر",
+  "impostorTextShowCandidates": "اُمیدوار ہٲو",
+  "impostorTextStartError": "گِنٛدُن شروع گٔو نہٕ ممکن۔ سیٹنگ وُچھ۔",
+  "impostorTextStartGame": "گِنٛدُن شروع کَر",
+  "impostorTextStartSecretVoting": "خُفیہ ووٹِنگ شروع کَر",
+  "impostorTextTimeToGiveClues": "اشارٕ دِنُک وقت!",
+  "impostorTextUndercover": "جاسوس",
+  "impostorTextUndercoverCounter": "جاسوس (ملُن لفظ)",
+  "impostorTextUndercoverInfo": "جاسوس وُچھِ اَکھ الگ لفظ تہٕ زانِ نہٕ پنُن کردار۔",
+  "impostorTextVoteAgain": "دوبارٕ ووٹ دِہ",
+  "impostorTextVotesCount": "{count} ووٹ",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingComplete": "ووٹِنگ گٔیہِ ختم۔",
+  "impostorTextVotingResults": "ووٹِنگ ہِنٛدۍ نتیجٕ",
+  "impostorTextVotingTie": "برابر: کٲنہہ نہٕ کھِلاڑی نیبر۔",
+  "lastPlayer": "ٲخری کھِلاڑی",
+  "managePlayers": "کھِلاڑۍ سنبھٲل",
+  "managePlayersButton": "کھِلاڑۍ سنبھٲل",
+  "manageTeam": "ٹیم سنبھٲل",
+  "mostLikelyUpper": "کَس چھُ زیادٕ امکان؟",
+  "myBets": "میٲنۍ شرطٕ:",
+  "nameTooLong": "ناو ہٮ۪کہِ نہٕ 15 حرفو کھۄتہٕ زیادٕ أستھ",
+  "next": "بیاکھ",
+  "nextChallenge": "بیاکھ چیلنج",
+  "nextPlayer": "بیاکھ کھِلاڑی",
+  "noBetsYet": "ونۍ تام کٲنہہ شرط نہٕ",
+  "noChanges": "کٲنہہ بدلاو نہٕ",
+  "placeYourBets": "پَنٕنۍ شرطٕ لاگٲو!",
+  "playAgain": "دوبارٕ گِند",
+  "playerNameHint": "کھِلاڑی ہُنٛد ناو",
+  "playersLabel": "کھِلاڑۍ:",
+  "playersReady": "{count, plural, =1{1 کھِلاڑی تیار چھُ} other{{count} کھِلاڑۍ تیار چھِ}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playerWon": "{player} جیت گِنٛدُن",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "preferenceTitle": "ژٕ کیاہ پسند کَرِکھ؟",
+  "previous": "پَتھ",
+  "privacyOptionsTooltip": "رازدٲری ہِنٛدۍ اختیار",
+  "raceAboutToStart": "دوڑ گژھنٕچ چھے شروع!",
+  "redTeam": "وُزُل ٹیم",
+  "rewardShop_balance": "بیلنس",
+  "rewardShop_billiards": "بلیئرڈ گیند",
+  "rewardShop_bowling": "بولِنگ پِن",
+  "rewardShop_bunny": "ایسٹر خرگوش",
+  "rewardShop_buy": "ہٮ۪ژ",
+  "rewardShop_can": "سوڈا ٹِن",
+  "rewardShop_controller": "گیم کنٹرولر",
+  "rewardShop_dart": "ڈارٹ",
+  "rewardShop_disco": "ڈسکو گیند",
+  "rewardShop_fortuneWheel": "قسمتُک چاک",
+  "rewardShop_gift": "سانٹا کلاز",
+  "rewardShop_glass": "خالی گلاس",
+  "rewardShop_heel": "اونچٕ ایٖل جوتہٕ",
+  "rewardShop_horse": "گُر",
+  "rewardShop_ice": "شُرٕ برف",
+  "rewardShop_images": "کھِلاڑین ہِنٛد نشان",
+  "rewardShop_impostor": "دھوکہٕ باز",
+  "rewardShop_joker": "جوکر",
+  "rewardShop_linkedPlayers": "کھِلاڑۍ جوڑ",
+  "rewardShop_manualIcons": "کھِلاڑین ہِنٛد نشان ژار",
+  "rewardShop_nextRefresh": "{time} مَنٛز تازٕ گژھِ",
+  "rewardShop_phone": "فۅن",
+  "rewardShop_pumpkin": "اَل",
+  "rewardShop_soda": "سوڈا بوٹل",
+  "rewardShop_title": "انعامٕچ دُکان",
+  "rouletteBlack": "سیوٚد",
+  "rouletteBlackUpper": "سیوٚد",
+  "rouletteColorResult": "رَنٛگ: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "rouletteColumnOne": "کالم 1",
+  "rouletteColumnThree": "کالم 3",
+  "rouletteColumnTwo": "کالم 2",
+  "rouletteEven": "جُفت",
+  "rouletteEvenUpper": "جُفت",
+  "rouletteFirstDozen": "گۄڈنِچ درجن",
+  "rouletteGreen": "سَبُز",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteOdd": "طاق",
+  "rouletteOddUpper": "طاق",
+  "roulettePayoutTwoToOne": "2 بدلہٕ 1",
+  "rouletteRed": "وُزُل",
+  "rouletteRedUpper": "وُزُل",
+  "rouletteResult": "رولیٹ نتیجہٕ",
+  "rouletteSecondDozen": "دوٚیِم درجن",
+  "rouletteThirdDozen": "ترٛیِم درجن",
+  "secondsRemaining": "سیکنٛڈ باقی",
+  "skipTimer": "ٹایمر ترٲو",
+  "spinRoulette": "رولیٹ گٔردنٲو",
+  "startRace": "دوڑ شروع کَر",
+  "startTimer": "ٹایمر شروع کَر",
+  "suitBastos": "ڈَنٛڈٕ",
+  "suitCopas": "پیالٕ",
+  "suitEspadas": "تلوارٕ",
+  "suitOros": "سِکٕ",
+  "supportLicenses": "Wombo Combo ہٕنٛدِ بارَس مَنٛز",
+  "supportOnlineProjects": "ژٕ ہٮ۪کھِ میٛونۍ پروجیکٹ آنلایِن تھاونَس مَنٛز مدد کٔرِتھ!",
+  "supportOpenLinkFailed": "لِنک کھولُن گٔو نہٕ ممکن۔",
+  "supportOtherProjects": "بٲقۍ پروجیکٹ",
+  "supportProjectTooltip": "پروجیکٹٕچ مدد کَر",
+  "tapAnywhereToContinue": "جٲری تھاونہٕ باپتھ کُنہِ جایہٕ ٹٮ۪پ کَر",
+  "tapDiceToRoll": "پاسہٕ پٮ۪ٹھ ٹٮ۪پ کَر\nیُتھ سُہ ژھٮ۪ٹکھ",
+  "tapToSkip": "ترٲونہٕ باپتھ ٹٮ۪پ کَر",
+  "teams": "ٹیمٕ",
+  "thanksForPlaying": "Wombo Combo گِندنُک شکریہ!",
+  "timeUp": "وقت گٔو ختم!",
+  "truthTitle": "سچ",
+  "truthUpper": "سچ",
+  "turnOf": "ٹرن:",
+  "versusTextArmWrestle": "پَنٛزٕ لار",
+  "versusTextArmWrestleInfo": "پنِنۍ کوہِنی مضبوط میزَس پٮ۪ٹھ تھٲوِو، اَتھ رٔٹِو تہٕ بیاکھ کھِلاڑی ہُنٛد اَتھ بۄن کَرنٕچ کوٗشِش کٔرِو۔ اگر درد گژھِ تیلِ نےٚٹھ رُکِو۔",
+  "versusTextBetPrompt": "ژےٚ کُس باسِ زِ جیتِ؟ شرطٕ لاگٲوِو!",
+  "versusTextBlackjack": "بلیک جیک",
+  "versusTextBlackjackHit": "پَتَر کَڈ",
+  "versusTextBlackjackInfo": "ہر کھِلاڑِ مِلِن زٕ پَتَر۔ مزید کَڈِو یا رُکِو۔ 21 کھۄتہٕ زیادٕ نہٕ تہٕ سارِوے زیادٕ کل نمبر وول جیتِ۔",
+  "minigamesTitle": "لوٚکٕٹ گِنٛدُن",
+  "versusTextConnectFour": "ژور اَکہِ قطارٕ مَنٛز",
+  "versusTextConnectFourInfo": "اَکھ مہرٕ کالمَس مَنٛز ترٲو۔ جیتنہٕ باپتھ ژور مہرٕ اَکہِ قطارٕ مَنٛز افقی، عمودی یا ترچھٕ بناو۔",
+  "versusTextSlidingTicTacToe": "سرکنہٕ وول ٹک ٹیک ٹو",
+  "versusTextSlidingTicTacToeInfo": "ہر اَکھ ترٛےٚ مہرٕ تھٲوِو، پَتہٕ ہر اَکھ 5 چالٕ تام چَلِو۔ پانَن ہِنٛدِ اَکہِ مٲہرِ کُنہِ خٲلی خانہٕ مَنٛز نیو۔ ترٛےٚ قطارٕ مَنٛز گژھِ جیت۔ نتہٕ ہر اَکہِ ٲٹھ چالن پتہٕ برابر۔",
+  "versusTextSelectPiece": "اَکھ مہرٕ ژار",
+  "versusTextSelectDestination": "اَکھ خٲلی خانہٕ ژار",
+  "versusTextBrisca": "برِسکا",
+  "versusTextBriscaInfo": "ہر اَکہِ ترٛےٚ پَتَر، ترٛےٚ وَار۔ سارِوے زیادٕ ٹرمپ جیتِ، نتہٕ شروع رنگُک سارِوے زیادٕ پَتَر۔ جیتنُک اگلہٕ وَار۔\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. زیادٕ وَار وول جیتِ۔",
+  "versusTextBriscaTrump": "ٹرمپ",
+  "versusTextBriscaShowHand": "میانۍ پَتَر ہٲو",
+  "versusTextBriscaNextTrick": "بیاکھ وَار",
+  "versusTextSecretSum": "خُفیہ جمع",
+  "versusTextSecretSumInfo": "ہر کھِلاڑی خُفیہٕ 1 پیٚٹھٕ 3 تام اَکھ نمبر ژارِ تہٕ دوشوے نمبرن ہِنٛدۍ جمع 2 پیٚٹھٕ 6 تام اندٲزٕ لگٲوِ۔ سارِوے نٔزدیک اندٲزٕ جیتِ۔ برابر دوٗری چھے برابر۔",
+  "versusTextSecretNumber": "خُفیہ نمبر",
+  "versusTextTotalGuess": "جمع ہُنٛد اندٲزٕ لاگٲو",
+  "versusTextConfirmChoice": "پَکا کَر",
+  "versusTextBlackjackStand": "رُک",
+  "versusTextBoardMatch": "---- تہٕ ---- چھِ **** مَنٛز مقابِلہٕ کَران",
+  "versusTextCard": "پَتَر",
+  "versusTextCardMatch": "مِلان پَتَر",
+  "versusTextCardMatchCorrect": "صحیح! +1",
+  "versusTextCardMatchFalse": "غَلَط! -1",
+  "versusTextCardMatchInfo": "دوشوے پَتَر 20 سیکنٛڈ وُچھِو۔ ییلہِ دونٛوَن ہِنٛد قیمت برابر آسِ، بیاکھ کھِلاڑی کھۄتہٕ بۄن پنُن بَٹَن دٔبٲوِو۔ گۄڈنِچ صحیح ٹٮ۪پ مِلِ 1 پوٚینٛٹ؛ فرق آسہِ تہٕ ٹٮ۪پ کھوٚو 1 پوٚینٛٹ۔ زیادٕ پوٚینٛٹ وول جیتِ۔",
+  "versusTextCardMatchRound": "جوڑ",
+  "versusTextCardMatchTap": "مِل!",
+  "versusTextCardRank": "قیمت",
+  "versusTextCell": "خانہٕ",
+  "versusTextClockPass": "فۅن حوالہٕ کَر",
+  "versusTextClockRunning": "وقت چھُ چھُپٲومُت۔ پٲنٛژ سیکنٛڈَس زیادٕ نٔزدیک رُکٲو۔",
+  "versusTextClockStart": "ٹایمر شروع کَر",
+  "versusTextClockStop": "رُکٲو!",
+  "versusTextClockTarget": "نشانہٕ: 5.000 s",
+  "versusTextClover": "ترٛےٚ پنہٕ",
+  "versusTextCoin": "سکہٕ",
+  "versusTextCrown": "تاج",
+  "versusTextDanceDuel": "ناچ مقابلہٕ",
+  "versusTextDanceDuelInfo": "دونٛوَے 20 سیکنٛڈ گانا یا تالہٕ پٮ۪ٹھ ناچِو یُس گروپ ژارِ۔ باقی کھِلاڑۍ جیتن وول ژارَن۔",
+  "versusTextDiamond": "ہیٖرٕ",
+  "versusTextDiceDuel": "پاسہٕ مقابلہٕ",
+  "versusTextDiceDuelInfo": "ہر کھِلاڑی اَکھ پاسہٕ ژھٮ۪ٹِ۔ سارِوے زیادٕ نمبر وول جیتِ؛ برابر نمبر برابر۔",
+  "versusTextDiceRoll": "پاسہٕ ژھٮ۪ٹ",
+  "versusTextDraw": "برابر!",
+  "versusTextEmptyCell": "خالی",
+  "versusTextFaceDown": "رُخ بۄن",
+  "versusTextFashionShow": "فیشن شو مقابلہٕ",
+  "versusTextFashionShowInfo": "وارٕ وارٕ پنُن سارِوے اصل فیشن چال چلِو۔ ہر اَکِس 20 سیکنٛڈ تام۔ گروپ ژارِ سارِوے اچھ چال۔",
+  "versusTextFlexibilityDuel": "لچک مقابلہٕ",
+  "versusTextFlexibilityDuelInfo": "گوٚڈٕ سیدٕ تھٲوِتھ وۅتلِو تہٕ پَنٕنین خۄرن ہِنٛدۍ اَنٛگُلۍ ہٮ۪تھ کوٗشِش کٔرِو۔ گوٚڈٕ بغیر موڈٕن زیادٕ پوٚتِس واتنُک جیتِ۔ زور مَہ دِو۔",
+  "versusTextFloorRaceDuel": "فرش دوڑ",
+  "versusTextFloorRaceDuelInfo": "صاف تہٕ محفوظ فرشَس پٮ۪ٹھ دوشوے خۄر رٔلٲوِتھ تہٕ اَتھ بدنہٕ برونٹھہٕ تھٲوِتھ زیٹھۍ لیٹِو۔ یوت تام اتفاق کَرمٕژ نزدیک ٲخری لکیر واتُن بغیر وۅتلہٕ دوڑٲو۔ بے آرامی آسہِ تہٕ رُکِو۔",
+  "versusTextHeart": "دِل",
+  "versusTextHigher": "زیادٕ ہٮ۪ر",
+  "versusTextHigherContinue": "بیاکھ پَتَر",
+  "versusTextHigherCorrect": "صحیح!",
+  "versusTextHigherLower": "ہٮ۪ر یا بۄن",
+  "versusTextHigherLowerInfo": "فۅن وارٕ وارٕ دِو۔ ہر کھِلاڑی پٲنٛژ لَٹِہ اندٲزٕ لاگٲوِ زِ اگلہٕ پَتَر آسِ زیادٕ یا کم۔ اِکا چھُ سارِوے ہٮ۪ر؛ زیادہ صحیح اندٲزٕ وول جیتِ۔",
+  "versusTextHigherPass": "فۅن حوالہٕ کَر",
+  "versusTextHigherProgress": "اندٲزٕ",
+  "versusTextHigherReady": "میون پَتَر ہٲو",
+  "versusTextHigherWrong": "صحیح چھُ نہٕ!",
+  "versusTextHighFive": "ردعمل مقابلہٕ",
+  "versusTextHighFiveInfo": "پَنٕنۍ اَتھ ہٲوِو۔ ہر کھِلاڑِ چھے ترٛےٚ کوٗشِش بیاکھ کھِلاڑی ہُنٛد اَتھ ہٮ۪نُک تَمہِ پانہٕ پِٹھۍ تُلنہٕ بۄن۔ ہر کوٗشِش پتہٕ کردار بدلٲوِو۔",
+  "versusTextJokeDuel": "بد مذاق مقابلہٕ",
+  "versusTextJokeDuelInfo": "وارٕ وارٕ حماقتٕکۍ مذاق وَنِو مگر مَہ ہٲسِو۔ یُس گۄڈٕ ہٲسِ سُہ ہارِ۔ اگر کٲنہہ ہٲسِ نہٕ تہٕ گروپ ژارِ سارِوے مذاقی۔",
+  "versusTextLightFalseStart": "غلط شروع",
+  "versusTextLightFinished": "ختم",
+  "versusTextLightNoReaction": "ردعمل نہٕ",
+  "versusTextLightNow": "چَل!",
+  "versusTextLightPress": "ٹٮ۪پ!",
+  "versusTextLightWait": "اَنتظار",
+  "versusTextLower": "زیادٕ بۄن",
+  "versusTextMatched": "مِلۍمٕت",
+  "versusTextMemory": "یاداشت",
+  "versusTextMemoryInfo": "مِلان جوڑ ژار۔ جوڑ لَبِتھ مِلِ بیاکھ ٹرن۔",
+  "versusTextObjectFlirtDuel": "چیزٕ سۭتۍ فلرٹ مقابلہٕ",
+  "versusTextObjectFlirtDuelInfo": "ہر کھِلاڑی اَکہِ بے جان چیزَس مزاحیہ تہٕ تخلیقی تعریف دِہ، مثلاً لیمپ یا تکیہٕ۔ گروپ ژارِ سارِوے مزاحیہ مظاہرٕ۔",
+  "versusTextOddsEvens": "طاق یا جُفت",
+  "versusTextOddsEvensInfo": "طاق یا جُفت ژٲرِو، پَتہٕ ہر اَکھ اَکہِ وقتَس 0 پیٚٹھٕ 5 تام اَنٛگُلۍ ہٲوِو۔ تِم جمع کٔرِو تاکہ جیتنُک زانِو۔",
+  "versusTextParanormalStoryDuel": "مافوق فطرت کہانی",
+  "versusTextParanormalStoryDuelInfo": "ہر کھِلاڑی پنٕنۍ سارِوے عجیب مافوق فطرت یا پُراسرار کہانی وَنِ۔ گروپ ژارِ سارِوے اثر دار کہانی۔",
+  "versusTextPerfectTimer": "مکمل سٹاپ واچ",
+  "versusTextPerfectTimerInfo": "ہر کھِلاڑی خُفیہٕ چھُپٲومٕژ سٹاپ واچ 5.000 سیکنٛڈَس سارِوے نٔزدیک رُکٲوِ۔ وارٕ وارٕ فۅن دِو۔ سارِوے نٔزدیک وول جیتِ۔",
+  "versusTextPoker": "5 پَتَر پوکر",
+  "versusTextPokerDraw": "پَتَر پَکا کَر",
+  "versusTextPokerIntro": "ہر کھِلاڑِ مِلِن پٲنٛژ پَتَر تہٕ ہٮ۪کہِ ترٛےٚ تام بدلٲوِتھ۔ سارِوے اَچھ اَتھ جیتِ۔ وارٕ وارٕ فۅن دِو۔",
+  "versusTextPokerPass": "فۅن ناو دِنہٕ آمٕتِس کھِلاڑِس دِہ۔ صِرف تٔمۍ وُچھِن پنِنۍ پَتَر۔",
+  "versusTextPokerReveal": "میانۍ پَتَر وُچھٕنہٕ دِہ",
+  "versusTextPokerSelection": "بدلنہٕ باپتھ ترٛےٚ تام پَتَر ژار، یا سارِے پٲنٛژ تھاو۔",
+  "versusTextPong": "ریٹرو پانٛگ",
+  "versusTextPongField": "عمودی پانٛگ۔ ہٮ۪ر یا بۄن پیڈل افقی رٔسٹٲو۔",
+  "versusTextPongInfo": "ہر کھِلاڑی فۅنہٕ ہِنٛدِ پانُن سرٕ پیڈل سنبھٲلِ۔ یُس گۄڈٕ 3 پوٚینٛٹ نِہ سُہ جیتِ۔",
+  "versusTextPrecision": "ٹھیک نشانہٕ",
+  "versusTextPrecisionAttempt": "کوٗشِش",
+  "versusTextPrecisionInfo": "دوشوے کھِلاڑۍ پنُن چَلان نشان مرکزَس زیادٕ نٔزدیک رُکٲوِن۔ ہر اَکِس چھے 3 کوٗشِش تہٕ کُل 15 سیکنٛڈ۔ ہر کوٗشِش مِلِ 100 پوٚینٛٹ تام؛ زیادٕ کل نمبر وول جیتِ۔",
+  "versusTextPrecisionLast": "ٲخری کوٗشِش",
+  "versusTextPrecisionPoints": "پوٚینٛٹ",
+  "versusTextPrecisionStop": "رُکٲو!",
+  "versusTextPrecisionTarget": "چَلان نشان مرکزَس رُکٲو",
+  "versusTextPushUpDuel": "پُش اَپ مقابلہٕ",
+  "versusTextPushUpDuelInfo": "دوشوے 20 سیکنٛڈَس مَنٛز یٲتی ہٮ۪کَن قابوٗ سان پُش اَپ کٔرِو۔ صِرف صحیح پورٕ کَرمٕژ گنتی کٔرِو؛ زیادٕ گنتی وول جیتِ۔ درد گژھِ تہٕ رُکِو۔",
+  "versusTextRockPaper": "پٲتھر، کاغذ، قینٛچی",
+  "versusTextRockPaperInfo": "ترٛےٚ گِنتھ دوشوے پٲتھر، کاغذ یا قینٛچی ہٲوِو۔ ترٛن مَنٛز زٕ جیتنُک جیتِ۔",
+  "versusTextSpade": "پیک",
+  "versusTextSquatDuel": "سکواٹ مقابلہٕ",
+  "versusTextSquatDuelInfo": "دوشوے 20 سیکنٛڈَس مَنٛز یٲتی ہٮ۪کَن قابوٗ سان سکواٹ کٔرِو۔ صِرف صحیح پورٕ کَرمٕژ گنتی کٔرِو؛ زیادٕ گنتی وول جیتِ۔ درد گژھِ تہٕ رُکِو۔",
+  "versusTextStaring": "اَچھِ وُچھنُک مقابلہٕ",
+  "versusTextStaringInfo": "اَکہِ بٮ۪یہِ ہِنٛز اَچھِ وُچھِو۔ یُس گۄڈٕ اَچھِ گَٹِہ یا ہٲسِ سُہ ہارِ۔",
+  "versusTextStart": "شروع کَر",
+  "versusTextTap": "ٹٮ۪پ!",
+  "versusTextTapRace": "ٹٮ۪پ دوڑ",
+  "versusTextTapRaceInfo": "دوشوے کھِلاڑۍ 10 سیکنٛڈَس مَنٛز پنُن بَٹَن یٲتی جلد ہٮ۪کَن دٔبٲوِن۔ زیادٕ پوٚینٛٹ وول جیتِ۔",
+  "versusTextThumbWar": "انگوٹھہٕ لار",
+  "versusTextThumbWarInfo": "اَتھ رٔٹِو تہٕ بیاکھ کھِلاڑی ہُنٛد انگوٹھہٕ ترٛےٚ سیکنٛڈ بۄن تھاونٕچ کوٗشِش کٔرِو۔",
+  "versusTextTicTacToe": "ٹک ٹیک ٹو",
+  "versusTextTicTacToeInfo": "وارٕ وارٕ گِندِو۔ ترٛےٚ اَکہِ قطارٕ مَنٛز تھٲوِو جیتنہٕ باپتھ۔",
+  "versusTextTrafficLight": "ٹریفک بتی",
+  "versusTextTrafficLightInfo": "سَبُز بتی ہُنٛد اَنتظار کٔرِو، پَتہٕ پنُن بَٹَن دٔبٲوِو۔ وُزُل بتی ٹٮ۪پ کرنا چھُ غلط شروع تہٕ ہارنہٕ یوان۔ ساروے جلد ردعمل وول جیتِ۔",
+  "versusTextTurn": "ٹرن:",
+  "versusTextTwerkDuel": "ٹوَرک مقابلہٕ",
+  "versusTextTwerkDuelInfo": "دوشوے کھِلاڑۍ اَکھ لوٚکُٹ ٹوَرک ناچ کَرَن۔ گروپ ژارِ سارِوے اصل مظاہرٕ؛ شٲمِل گژھنٕچ چھے مرضی۔",
+  "versusTextVersus": "Versus",
+  "versusTextVs": "VS",
+  "versusTextWanted": "Wanted",
+  "versusTextWantedFind": "ژار",
+  "versusTextWantedInfo": "پَنٕنِس میدانَس مَنٛز 35 چَلان تصویرن مَنٛزٕ مِلان 3 نشان ژارِو۔ یُس گۄڈٕ سارِے 3 لَبِ سُہ جیتِ۔ 20 سیکنٛڈو پتہٕ زیادٕ پوٚینٛٹ وول جیتِ؛ برابر پوٚینٛٹ برابر۔",
+  "versusTextWins": "جیتان!",
+  "volumeTooltip": "آوازٕچ مقدار",
+  "wait": "اَنتظار...",
+  "webLoadGamesFailed": "گِنٛدُن لوڈ گٔو نہٕ۔ پنُن انٹرنیٹ رابطہٕ وُچھ۔",
+  "whatDoYouPreferUpper": "ژٕ کیاہ پسند کَرِکھ؟",
+  "yoNuncaUpper": "مےٚ کَدہِ نہٕ کوٚر",
+  "rewardShop_reorderPlayers": "کھِلاڑین ہُنٛد ترتیب بدلٲو",
+  "rewardShop_statistics": "گِنٛدنٕکۍ اعداد",
+  "rewardShop_bottleGame": "بوٹل گٔردنٲو",
+  "rewardShop_playTime": "گِنٛدنُک وقت",
+  "rewardShop_features": "خصوصیٲت",
+  "gameStats_progress": "گِنٛدنٕچ ترقی",
+  "gameStats_activity": "مےٚ کوٚت گِنٛدمُت چھُ؟",
+  "gameStats_time": "وقت",
+  "gameStats_totalTime": "کُل وقت",
+  "gameStats_prompts": "سوال تہٕ چیلنج",
+  "gameStats_gamesAndSpins": "گِنٛدُن تہٕ چاک",
+  "gameStats_boardSpaces": "بورڈ خانہٕ",
+  "gameStats_group": "میون گروپ",
+  "gameStats_groupSize": "گروپ ہُنٛد تعداد",
+  "gameStats_groupPlayers": "ژٕ کَمِس سۭتۍ گِنٛدان چھُکھ؟",
+  "gameStats_averagePlayers": "کھِلاڑین ہِنٛد اوسط تعداد",
+  "gameStats_noData": "ونۍ تام کٲنہہ معلومات نہٕ",
+  "gameStats_versusDraws": "Versus برابر گِنٛدُن",
+  "gameStats_versusMatches": "Versus طریقہٕ مطابق گِنٛدُن",
+  "gameStats_trackingNotice": "نَو گنتی چھے یَتھ اپڈیٹہٕ پیٚٹھٕ ریکارڈ گژھان۔",
+  "gameStats_spins": "چاک",
+  "rouletteModeForFun": "مَزٕ باپتھ"
+}

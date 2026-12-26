@@ -1,0 +1,73 @@
+{
+  "@@locale": "fon",
+  "achievementDescription_wombo_combo_bottoms_up": "Mɔ ahan nunu tɔn tẹ́nkpɔ́n lɛ bǐ.",
+  "achievementDescription_wombo_combo_rulebook": "Mɔ sɛ́ lɛ bǐ.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Nu ahan ɔ́ bǐ",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo tɔn sɛ́ lɛ",
+  "boardModeNormal": "Nǔ e nɔ́ jɛ́",
+  "boardModeWithAlcohol": "Kpóɖó ahan",
+  "cellRuleTitle": "Sɛ́",
+  "cheers": "Mǐ ní nu ɖò gbɛ́ mɛ 🍻",
+  "communistRoundContent": "NUKÍKÓ E MƐ MƐ LƐ BǏ SƆGBE ☭, ne ayihúntɔ́ ɖokpó ní nu ahan ɔ́, mɛ lɛ bǐ na nu ahan",
+  "communistRoundTitle": "NUKÍKÓ E MƐ MƐ LƐ BǏ SƆGBE!",
+  "drinkActionTitle": "Nu ahan!",
+  "drinkForEachMissing": "Nu ahan na ɖokpó ɖokpó e a ma mɔ ǎ",
+  "drinkingRules": "Ahan nunu tɔn sɛ́ lɛ",
+  "drinksHidalgos": "{count, plural, =1{NU KƆ́PÙ 1} other{NU KƆ́PÙ {count}}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{NU ZI 1} other{NU ZI {count}}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Nu ahan!",
+  "everyoneDrinks": "Mɛ lɛ bǐ na nu!",
+  "everyoneFinishesDrink": "Mɛ lɛ bǐ na nu ahan yetɔn bǐ!",
+  "frikiQuestionPenalty": "Mɛ e ma sɔ nu ɖɔ ɖokpó ǎ alo e ɖɔ e ko xó ɔ́ na nu ahan tɔn bǐ",
+  "hidalgoCount": "{count, plural, =1{kɔ́pù 1} other{kɔ́pù {count}}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "Gbɛ̀ e jɛ́ ɔ́ na nu",
+  "preferenceExplanation": "Mɛ lɛ bǐ na ɖo; mɛ e nɔ̀ vude hú lɛ na nu",
+  "selectedPlayerDrinks": "Ayihúntɔ́ e wo tia ɔ́ na nu",
+  "sipCount": "{count, plural, =1{zi 1} other{zi {count}}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "Mɛ e lɛ ko bloe alo e wo bloe nú lɛ na nu! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{ƉÙ KƆ́PÙ 1 BO MÁ A ƉE} other{ƉÙ KƆ́PÙ {count} BO MÁ A ƉE}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{ƉÙ ZI 1 BO MÁ A ƉE} other{ƉÙ ZI {count} BO MÁ A ƉE}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rouletteModeShots": "Kɔ́pù kpɛví lɛ"
+}

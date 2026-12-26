@@ -58,7 +58,7 @@ DisplayNames displayNamesFor({
 
   const rtlLanguages = <String>{
     'ar', 'bal', 'ckb', 'dv', 'fa', 'he', 'iw', 'ks', 'nqo', 'ps', 'sd',
-    'skr', 'skr', 'syr', 'ug', 'ur', 'yi'
+    'skr', 'skr', 'skr', 'syr', 'ug', 'ur', 'yi'
   };
   const rtlScripts = <String>{'Adlm', 'Arab', 'Hebr', 'Nkoo', 'Syrc', 'Thaa'};
   const ltrScripts = <String>{'Latn', 'Cyrl'};

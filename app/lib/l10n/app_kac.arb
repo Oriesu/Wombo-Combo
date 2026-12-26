@@ -1,0 +1,589 @@
+{
+  "@@locale": "kac",
+  "achievementDescription_christmas_list_switch": "Christmas laman Santa a kaja ai kasha ni list kaw na hpara ai kasha ni list de ginsup ai wa langai hpe galai tawn u, shing n rai bai galai tawn u.",
+  "achievementDescription_countdown_100": "3, 2, 1...! a ga san 100 hpe tam mu u.",
+  "achievementDescription_countdown_300": "3, 2, 1...! a ga san 300 hpe tam mu u.",
+  "achievementDescription_countdown_all": "3, 2, 1...! a ga san yawng hpe tam mu u.",
+  "achievementDescription_daredevil_100": "Galaw na lam 100 hpe tam mu u.",
+  "achievementDescription_daredevil_all": "Galaw na lam yawng tam mu u.",
+  "achievementDescription_easter_eggs": "Easter laman makoi da ai u di sanit yawng hpe tam mu u.",
+  "achievementDescription_filthy_rich": "Point 1,000 hpe aten langai kaw lu da u.",
+  "achievementDescription_generic_321_played": "3, 2, 1...! hpe ginsup u.",
+  "achievementDescription_generic_all_played": "Ginsup ai hkrang yawng hpe ginsup yu u.",
+  "achievementDescription_generic_impostor_played": "Masha hkalem ai ginsup hpe langai lang ginsup u.",
+  "achievementDescription_generic_most_likely_played": "Gara wa rai na? hpe ginsup u.",
+  "achievementDescription_generic_never_played": "Galoi mung n galaw yu shi ai hpe ginsup u.",
+  "achievementDescription_generic_teams_played": "Hpung ni galaw na lam hpe ginsup u.",
+  "achievementDescription_generic_terrible_played": "Lata hkrit ai lam ni hpe ginsup u.",
+  "achievementDescription_generic_truth_dare_played": "Dingman ai ga shing n rai galaw na lam hpe ginsup u.",
+  "achievementDescription_generic_versus_played": "Shada shingjawng ai ginsup hpe langai lang ginsup u.",
+  "achievementDescription_halloween_jokers": "Halloween a joker mali yawng hpe kahtet hpung lahkawng kaw na shapraw u.",
+  "achievementDescription_horse_race_four_suits": "Kahtet myu mali shagu hte awng u.",
+  "achievementDescription_horse_race_played": "Gumra shingjawng ginsup hpang u.",
+  "achievementDescription_impostor_100": "Masha hkalem ai ginsup kaw hkum shai ai masha dingman ni a ga 100 hpe tam mu u.",
+  "achievementDescription_impostor_all": "Masha hkalem ai ginsup kaw masha dingman ni a ga yawng hpe tam mu u.",
+  "achievementDescription_impostor_role_master": "Masha hkalem ai ginsup kaw ginsup ai wa langai a lam masum (masha dingman, masha hkalem nna makoi shang ai wa) hta awng u.",
+  "achievementDescription_minigame_explorer": "Ginsup kaji ni yawng hpe ginsup yu u.",
+  "achievementDescription_most_likely_legend": "Gara wa rai na? a ga san yawng tam mu u.",
+  "achievementDescription_never_100": "Galoi mung n galaw yu shi ai a ga 100 hpe tam mu u.",
+  "achievementDescription_never_300": "Galoi mung n galaw yu shi ai a ga 300 hpe tam mu u.",
+  "achievementDescription_never_500": "Galoi mung n galaw yu shi ai a ga 500 hpe tam mu u.",
+  "achievementDescription_never_all": "Galoi mung n galaw yu shi ai a ga yawng hpe tam mu u.",
+  "achievementDescription_roulette_master_of_gambling": "Roulette hta zero kaw hkap da nna awng u.",
+  "achievementDescription_roulette_place_your_bets": "Roulette hpe langai lang ginsup u.",
+  "achievementDescription_team_challenge_champion": "Hpung ni galaw na lam yawng hpe tam mu u.",
+  "achievementDescription_terrible_decisions_expert": "Lata hkrit ai lam ni yawng tam mu u.",
+  "achievementDescription_truth_seeker": "Dingman ai ga yawng hpe tam mu u.",
+  "achievementDescription_wombo_combo_champion": "Wombo Combo ginsup langai hpe ngut hkra ginsup u.",
+  "achievementDescription_wombo_combo_geek": "Chye chyang ai lam a ga san yawng tam mu u.",
+  "achievementEasterEgg": "Makoi da ai Easter u di",
+  "achievementsCount": "{total} kaw na {completed} hpaw ngut sai",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "achievementsLoadError": "Ginsup ai lam a hprawng shang lam la n lu ai.",
+  "achievementsLocked": "Pat da ai",
+  "achievementsPlayUnavailable": "Google Play Games hpe n lu ai. Na awngdang ai lam ni ndai kaw yu mai ai.",
+  "achievementsRefreshProgress": "Ginsup ai lam a hprawng shang lam hpe bai la u",
+  "achievementsTitle": "Awngdang ai lam ni",
+  "achievementsUnlocked": "Hpaw da ai",
+  "achievementTitle_christmas_list_switch": "Christmas: Kaja ai kasha nga shing n rai hpara ai kasha?",
+  "achievementTitle_countdown_100": "3, 2, 1...!: Ginsup hpang ai wa",
+  "achievementTitle_countdown_300": "3, 2, 1...!: Chyeju nga ai wa",
+  "achievementTitle_countdown_all": "3, 2, 1...!: Mying kaba ai wa",
+  "achievementTitle_daredevil_100": "Dingman ai ga shing n rai galaw na lam: Laksan ai wa",
+  "achievementTitle_daredevil_all": "Dingman ai ga shing n rai galaw na lam: Laksan ai wa II",
+  "achievementTitle_easter_eggs": "Easter: U di tam ai wa",
+  "achievementTitle_filthy_rich": "Lam hpa shagu lu su ai wa",
+  "achievementTitle_generic_321_played": "3, 2, 1...!: Hti ai lam hpang sai",
+  "achievementTitle_generic_all_played": "Ginsup hkrang yawng tam chye ai wa",
+  "achievementTitle_generic_impostor_played": "Masha hkalem ai wa: Chye hkrang ai wa",
+  "achievementTitle_generic_most_likely_played": "Gara wa rai na?: Shawng lata ai",
+  "achievementTitle_generic_never_played": "Galoi mung n galaw yu shi ai: Shawng ginsup",
+  "achievementTitle_generic_teams_played": "Hpung ni galaw na lam: Hpung hte hkrum ai wa",
+  "achievementTitle_generic_terrible_played": "Lata hkrit ai lam ni: Lata yak ai",
+  "achievementTitle_generic_truth_dare_played": "Dingman ai ga shing n rai galaw na lam: Nang a ten",
+  "achievementTitle_generic_versus_played": "Shada shingjawng ai ginsup: Shawng shingjawng ai",
+  "achievementTitle_halloween_jokers": "Jahtum shaning a joker mali",
+  "achievementTitle_horse_race_four_suits": "Gumra shingjawng ai: Kahtet myu mali",
+  "achievementTitle_horse_race_played": "Gumra shingjawng ai: Hpang na shara",
+  "achievementTitle_impostor_100": "Masha hkalem ai wa: Hkalem chye ai wa",
+  "achievementTitle_impostor_all": "Masha hkalem ai wa: Mying kaba ai wa",
+  "achievementTitle_impostor_role_master": "Lam yawng hpe chye chyang ai wa",
+  "achievementTitle_minigame_explorer": "Ginsup kaji ni tam chye ai wa",
+  "achievementTitle_most_likely_legend": "Gara wa rai na? Mying kaba ai wa",
+  "achievementTitle_never_100": "Galoi mung n galaw yu shi ai: Ginsup hpang ai wa",
+  "achievementTitle_never_300": "Galoi mung n galaw yu shi ai: Law law ginsup ai wa",
+  "achievementTitle_never_500": "Galoi mung n galaw yu shi ai: Chyeju nga ai wa",
+  "achievementTitle_never_all": "Galoi mung n galaw yu shi ai: Mying kaba ai wa",
+  "achievementTitle_roulette_master_of_gambling": "Roulette: Hkap chye ai wa",
+  "achievementTitle_roulette_place_your_bets": "Roulette: Hkap da mu",
+  "achievementTitle_team_challenge_champion": "Hpung ni galaw na lam hta awng ai wa",
+  "achievementTitle_terrible_decisions_expert": "Lata hkrit ai lam ni hpe chye chyang ai wa",
+  "achievementTitle_truth_seeker": "Dingman ai ga shing n rai galaw na lam: Dingman ai ga tam ai wa",
+  "achievementTitle_wombo_combo_champion": "Wombo Combo hta awng ai wa",
+  "achievementTitle_wombo_combo_geek": "Wombo Combo chye chyang ai wa",
+  "add": "Jat u",
+  "addNamesHint": "Mying ni jat u",
+  "addNamesUnlockModes": "Ginsup hkrang kaga, galaw na lam ni hte ga san ni hpaw na matu masha ni jat u",
+  "adultWarning": "Ndai app kaw masha kaba ni a lam hte si lu ai lam ni nga ai. Masha kaba ni matu sha rai ai",
+  "appearanceApply": "Galaw u",
+  "appearanceBlue": "Mut",
+  "appearanceButton": "Button {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "appearanceDarkMode": "Myi hmu ai hkrang chyang",
+  "appearanceEventInterface": "Manau aten a hkrang",
+  "appearanceGreen": "Tsit",
+  "appearanceInvalidColor": "Hpraw hte chyang hpan hpe n mai lata ai.",
+  "appearanceLightColor": "N-gun hpun ai hkrang a hpan",
+  "appearanceNormalOnly": "Myi hmu ai hkrang nhtoi yawng kaw sha galaw na; manau aten a hpan ni nga na.",
+  "appearanceRed": "Hkyeng",
+  "appearanceTitle": "Myi hmu ai hkrang",
+  "appStartupFailed": "Wombo Combo hpe hpang n lu ai.\n{error}",
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "back": "Bai wa u",
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "betOnWinningHorse": "Awng na ngu na myit mada da ai gumra kaw hkap da u",
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "blueTeam": "Mut hpung",
+  "bugReportAdditionalInfoHint": "Hpa byin ai? Hpa byin na na myit mada ai?",
+  "bugReportAdditionalInfoLabel": "Ga hpang ni",
+  "bugReportCategoryFunctionality": "Galaw ai lam",
+  "bugReportCategoryOther": "Kaga lam",
+  "bugReportCategoryTranslation": "Ga galai ai lam",
+  "bugReportDiagnosticsNote": "Ya screen na galaw lam a data ni shi hkum shi lawm wa na. Ginsup ai wa ni a mying n lawm ai.",
+  "bugReportSend": "Ga de mabyin lam shagun u",
+  "bugReportSendFailed": "Mabyin lam ga de shagun n lu ai",
+  "bugReportSendFailedCopied": "Shagun n lu ai. Mabyin lam ga hpe copy la ngut sai.",
+  "bugReportSending": "Shagun nga ai…",
+  "bugReportSent": "Mabyin lam ga shagun ngut sai",
+  "bugReportTitle": "Shut ai lam hpe tsun dan u",
+  "bugReportTypeLabel": "Shut ai lam myu",
+  "cellChallengeTitle": "Galaw na lam",
+  "cellGeekQuestionTitle": "Chye chyang ai ga san",
+  "cellLabel": "Shara:",
+  "cellNumber": "Shara {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "Galai ai lam ni shi hkum shi makoi da na",
+  "choose": "Lata u:",
+  "christmasGoodTeam": "Kaja ai kasha ni",
+  "christmasNaughtyTeam": "Hpara ai kasha ni",
+  "congratulations": "Shagrau ai ga jaw ai!",
+  "continueButton": "Bai galaw u",
+  "currentPlayers": "Ya ginsup ai wa ni ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dareUpper": "GALAW NA LAM",
+  "deck": "Kahtet hpung",
+  "deckCards": "{count, plural, =0{kahtet 0} =1{kahtet 1} other{kahtet {count}}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "discards": "Hpyen da ai kahtet ni",
+  "drawCard": "Kahtet la u",
+  "duplicateName": "Ndai mying nga sai",
+  "empty": "Lawm hpa n nga",
+  "enterName": "Mying ka u",
+  "everyoneWins": "Yawng awng sai!",
+  "firstPlayer": "Shawng ginsup ai wa",
+  "fortuneWheel": "Kaja lam a laraw",
+  "game321Drink": "3, 2, 1...!",
+  "gameBoardNotConfigured": "Shut ai lam: ginsup shara n lajang shi ai",
+  "gameDrinkRoulette": "Roulette",
+  "gameHorseRace": "Gumra shingjawng ai ginsup",
+  "gameImpostor": "Masha hkalem ai wa",
+  "gameMostLikely": "Gara wa rai na?",
+  "gameTerribleDecisions": "Lata hkrit ai lam ni",
+  "gameTruthDare": "Dingman ai ga shing n rai galaw na lam",
+  "gameWomboCombo": "Wombo Combo",
+  "gameYoNunca": "Galoi mung n galaw yu shi ai",
+  "homeWidgetFirstLaunch": "Widget shang na matu app hpe langai lang hpaw u",
+  "horseRaceProgressA11y": "{suit}: {total} kaw na galaw ai lam {position}",
+  "@horseRaceProgressA11y": {
+    "placeholders": {
+      "suit": {
+        "type": "String"
+      },
+      "position": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextAllImpostorsFound": "Masha hkalem ai wa yawng tam mu sai!",
+  "impostorTextAtLeastThree": "Ginsup ai wa 3 shing n rai grau ra ai.",
+  "impostorTextBeginDiscussion": "Shada tsun dan ai lam hpang u",
+  "impostorTextChooseElimination": "Gara wa hpe shapraw na hpe lata u. Nang gaw nang hkum hpe n mai lata ai.",
+  "impostorTextConfirmVote": "Lata ai lam hpe shagrin u",
+  "impostorTextDescribeWords": "Ga ni hpe ding sha n tsun ai hku tsun dan u. Gara wa hkalem ai hpe tam mu u.",
+  "impostorTextEliminatedPlayer": "Shapraw da ai wa",
+  "impostorTextEveryonesRoles": "Masha yawng a lam ni",
+  "impostorTextFinishRevealRoles": "Ngut u, lam ni shapraw madun u",
+  "impostorTextFirstToSpeak": "Shawng tsun ai wa",
+  "impostorTextGameOver": "Ginsup ngut sai",
+  "impostorTextHideCard": "Kahtet makoi u",
+  "impostorTextImpostor": "Masha hkalem ai wa",
+  "impostorTextImpostorCard": "Nang gaw masha hkalem ai wa rai nga ai. Kadai mung n chye hkra galaw u!",
+  "@impostorTextImpostorCard": {
+    "description": "Social deduction / bluffing game: the impostor must avoid being recognized by other players. 'Blend in' means act inconspicuously, not physically mix substances."
+  },
+  "impostorTextImpostorCounter": "Masha hkalem ai wa ni (ga n nga)",
+  "impostorTextImpostorsWin": "Masha hkalem ai wa ni a masha hti gaw nga nga ai kaga wa ni hte bung ai shing n rai grau law ai.",
+  "impostorTextKeyWords": "Akyak ai ga ni",
+  "impostorTextKeyWordsInfo": "Masha dingman lahkawng shagu matu akyak ga langai sha (masum du hkra). Ga ni hpe gawn jaw na: masha langai gaw kahtet langai sha la na.",
+  "impostorTextManualVotingInfo": "Shada gara hku lata na hpe nanhting hkum lata mu. App gaw dai lata ai lam ni hpe n la na.",
+  "impostorTextMultipleRounds": "Law law lang lata ai",
+  "impostorTextMultipleRoundsInfo": "Masha hkalem ai wa ni yawng tam mu ai du hkra shing n rai kaga nga nga ai wa ni hte hti bung ai du hkra bai galaw u.",
+  "impostorTextNewGame": "Ginsup nnan",
+  "impostorTextNextPlayer": "Hpang ginsup ai wa",
+  "impostorTextNextRound": "Hpang lang",
+  "impostorTextPassTo": "Jaw u",
+  "impostorTextPassVoter": "Lata na wa hpe phone jaw u. Kaga wa ni shi lata ai lam n mu ra ai.",
+  "impostorTextPlayerCount": "Ginsup ai wa {count}",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRegular": "Nhtoi yawng zawn",
+  "impostorTextRevealCard": "Kahtet shapraw madun u",
+  "impostorTextRoleLimits": "Lam ni a masat: masha hkalem ai wa ni gaw masha yawng a makau ahkyak kaw na yawm ra ai; masha hkalem ai wa hte makoi shang ai wa ni yawng gaw masha yawng a makau ahkyak hpe n lajang ra ai.",
+  "impostorTextRoleValue": "Lam: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextRoundNumber": "Lang {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextSecretCard": "Na makoi da ai kahtet",
+  "impostorTextSecretVoting": "Makoi lata ai",
+  "impostorTextSecretVotingInfo": "Ginsup ai wa shagu makoi ai hku lata na.",
+  "impostorTextSeeFinalResult": "Jahtum a mahtai yu u",
+  "impostorTextSetUpGame": "Ginsup ai lam lajang u",
+  "impostorTextShowCandidates": "Lata mai ai wa ni madun u",
+  "impostorTextStartError": "Ginsup hpang n lu ai. Lajang da ai lam hpe yu u.",
+  "impostorTextStartGame": "Ginsup hpang u",
+  "impostorTextStartSecretVoting": "Makoi lata ai lam hpang u",
+  "impostorTextTimeToGiveClues": "Matsing lai ai ga jaw na aten!",
+  "impostorTextUndercover": "Makoi shang ai wa",
+  "impostorTextUndercoverCounter": "Makoi shang ai wa ni (bung ai ga)",
+  "impostorTextUndercoverInfo": "Makoi shang ai wa gaw ga kaga langai mu nga ai, shi a lam hpe n chye ai.",
+  "impostorTextVoteAgain": "Bai lata u",
+  "impostorTextVotesCount": "Lata da ai {count}",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingComplete": "Lata ai lam ngut sai.",
+  "impostorTextVotingResults": "Lata ai lam a mahtai",
+  "impostorTextVotingTie": "Bung ai lam: kadai mung n shapraw ai.",
+  "lastPlayer": "Jahtum ginsup ai wa",
+  "managePlayers": "Ginsup ai wa ni lajang u",
+  "managePlayersButton": "Ginsup ai wa ni lajang u",
+  "manageTeam": "Hpung hpe lajang u",
+  "mostLikelyUpper": "GARA WA RAI NA?",
+  "myBets": "Nye hkap da ai ni:",
+  "nameTooLong": "Mying gaw laika 15 hpe n grai law ra ai",
+  "next": "Hpang",
+  "nextChallenge": "Hpang galaw na lam",
+  "nextPlayer": "Hpang ginsup ai wa",
+  "noBetsYet": "Hkap da ai lam n nga shi ai",
+  "noChanges": "GALAI AI LAM N NGA",
+  "placeYourBets": "Nanhting hkap da mu!",
+  "playAgain": "Bai ginsup u",
+  "playerNameHint": "Ginsup ai wa a mying",
+  "playersLabel": "Ginsup ai wa ni:",
+  "playersReady": "{count, plural, =1{masha 1 lajang ngut sai} other{masha {count} lajang ngut sai}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playerWon": "{player} gaw ginsup hta awng sai",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "preferenceTitle": "Gara hpe lata mayu ai?",
+  "previous": "Shawng",
+  "privacyOptionsTooltip": "Makoi ai lam lata mai ai ni",
+  "raceAboutToStart": "Gumra shingjawng ai ginsup hpang wa na sai!",
+  "redTeam": "Hkyeng hpung",
+  "rewardShop_balance": "Sum tang nga ai",
+  "rewardShop_billiards": "Billiard law",
+  "rewardShop_bowling": "Bowling ting",
+  "rewardShop_bunny": "Easter brangtai",
+  "rewardShop_buy": "Maren la u",
+  "rewardShop_can": "Soda bawm",
+  "rewardShop_controller": "Ginsup rim ai arai",
+  "rewardShop_dart": "Kasu",
+  "rewardShop_disco": "Disco law",
+  "rewardShop_fortuneWheel": "Kaja lam a laraw",
+  "rewardShop_gift": "Santa Claus",
+  "rewardShop_glass": "Gawm hka n nga",
+  "rewardShop_heel": "Lagaw sut hting",
+  "rewardShop_horse": "Gumra",
+  "rewardShop_ice": "Hka katsi gawng kaji",
+  "rewardShop_images": "Ginsup ai wa ni a sumla",
+  "rewardShop_impostor": "Masha hkalem ai wa",
+  "rewardShop_joker": "Joker",
+  "rewardShop_linkedPlayers": "Ginsup ai wa ni hpe matut u",
+  "rewardShop_manualIcons": "Ginsup ai wa ni a sumla lata u",
+  "rewardShop_nextRefresh": "{time} kaw bai nnan galaw na",
+  "rewardShop_phone": "Phone",
+  "rewardShop_pumpkin": "Mak dum",
+  "rewardShop_soda": "Soda palang",
+  "rewardShop_title": "Shagrau ai laika madang",
+  "rouletteBlack": "Chyang",
+  "rouletteBlackUpper": "CHYANG",
+  "rouletteColorResult": "Hpan: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "rouletteColumnOne": "Shara shinggan 1",
+  "rouletteColumnThree": "Shara shinggan 3",
+  "rouletteColumnTwo": "Shara shinggan 2",
+  "rouletteEven": "Lahkawng hte gawn mai ai",
+  "rouletteEvenUpper": "LAHKAWNG HTE GAWN MAI AI",
+  "rouletteFirstDozen": "Shawng 12",
+  "rouletteGreen": "Tsit",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteOdd": "Lahkawng hte gawn n mai ai",
+  "rouletteOddUpper": "LAHKAWNG HTE GAWN N MAI AI",
+  "roulettePayoutTwoToOne": "2 kaw 1",
+  "rouletteRed": "Hkyeng",
+  "rouletteRedUpper": "HKYENG",
+  "rouletteResult": "Roulette a mahtai",
+  "rouletteSecondDozen": "Ding lahkawng 12",
+  "rouletteThirdDozen": "Ding masum 12",
+  "secondsRemaining": "sekon nga nga ai",
+  "skipTimer": "Aten hti ai hpe lai wa u",
+  "spinRoulette": "Roulette laraw hpe ding u",
+  "startRace": "Shingjawng ai hpang u",
+  "startTimer": "Aten hti ai hpang u",
+  "suitBastos": "Shingnawt",
+  "suitCopas": "Gawm ni",
+  "suitEspadas": "Nhtu ni",
+  "suitOros": "Sum ni",
+  "supportLicenses": "Wombo Combo a lam",
+  "supportOnlineProjects": "Nye galaw da ai lam ni Internet kaw nga lu hkra garum mai ai!",
+  "supportOpenLinkFailed": "Link hpaw n lu ai.",
+  "supportOtherProjects": "Kaga galaw lam ni",
+  "supportProjectTooltip": "Galaw lam hpe garum u",
+  "tapAnywhereToContinue": "Bai galaw na matu gara shara kaw mung dip u",
+  "tapDiceToRoll": "Dice hpe dip u\njahkrat na matu",
+  "tapToSkip": "Lai wa na matu dip u",
+  "teams": "Hpung ni",
+  "thanksForPlaying": "Wombo Combo ginsup ai majaw chyeju kaba sai!",
+  "timeUp": "Aten ngut sai!",
+  "truthTitle": "Dingman ai ga",
+  "truthUpper": "DINGMAN AI GA",
+  "turnOf": "Aten du ai wa:",
+  "versusTextArmWrestle": "Lata shingjawng ai",
+  "versusTextArmWrestleInfo": "Lata hku ni hpe gang ai n-dai kaw tawn nna shada lata rim u. Kaga wa a lata hpe npu de madun na shakut u. Hkrit ai lam nga yang e shawng sha hkring u.",
+  "versusTextBetPrompt": "Gara wa awng na ngu myit ai? Hkap da mu!",
+  "versusTextBlackjack": "Blackjack",
+  "versusTextBlackjackHit": "Kahtet la u",
+  "versusTextBlackjackInfo": "Ginsup ai wa shagu kahtet lahkawng la na. Grau la u shing n rai hkring u. 21 hpe n lai ai marit yawng kaw na grau kaba ai wa awng na.",
+  "minigamesTitle": "Ginsup kaji ni",
+  "versusTextConnectFour": "Ndang langai kaw mali",
+  "versusTextConnectFourInfo": "Ginsup arai langai hpe shara shinggan kaw tawn u. Ndang langai kaw nhtan, npu shing n rai hku shai ga hku mali galaw lu yang awng na.",
+  "versusTextSlidingTicTacToe": "Nawt lai ai masum ndang",
+  "versusTextSlidingTicTacToeInfo": "Langai ngut shagu ginsup arai masum tawn u, hpang e langai ngut manga lang du hkra galai tawn u. Tinang a arai langai hpe lawm hpa n nga ai shara de galai tawn u. Ndang langai kaw masum nga ai wa awng na. N awng yang langai ngut matsat lang hpang bung na.",
+  "versusTextSelectPiece": "Arai langai lata u",
+  "versusTextSelectDestination": "Lawm hpa n nga ai shara lata u",
+  "versusTextBrisca": "Brisca",
+  "versusTextBriscaInfo": "Masha shagu kahtet masum la nna masum lang ginsup u. Atout kahtet grau kaba ai wa awng na, dai n nga yang shawng tawn ai myu a kahtet grau kaba ai wa awng na. Awng ai wa hpang lang hpang na.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Grau law lang awng ai wa awng na.",
+  "versusTextBriscaTrump": "Atout",
+  "versusTextBriscaShowHand": "Nye kahtet ni madun u",
+  "versusTextBriscaNextTrick": "Hpang lang",
+  "versusTextSecretSum": "Makoi ka-ang hti",
+  "versusTextSecretSumInfo": "Masha shagu makoi ai hku 1 kaw na 3 du hkra hti langai lata u, lahkawng a hti ka-ang 2 kaw na 6 du hkra chye hkra tam u. Jing ai wa awng na. Jahprang bung ai gaw bung na.",
+  "versusTextSecretNumber": "Makoi ai hti",
+  "versusTextTotalGuess": "Ka-ang hti hpe tam u",
+  "versusTextConfirmChoice": "Shagrin u",
+  "versusTextBlackjackStand": "Hkring u",
+  "versusTextBoardMatch": "---- hte ---- gaw **** hta shingjawng na",
+  "versusTextCard": "Kahtet",
+  "versusTextCardMatch": "Bung ai kahtet ni",
+  "versusTextCardMatchCorrect": "Dingman! +1",
+  "versusTextCardMatchFalse": "Shut! -1",
+  "versusTextCardMatchInfo": "Sekon 20 laman kahtet lahkawng hpe mada u. Marit bung ai aten kaw kaga wa a shawng e na button dip u. Shawng dingman ai dip ai gaw point 1 la na; marit n bung ai aten dip yang point 1 yawm na. Grau kaba ai point la ai wa awng na.",
+  "versusTextCardMatchRound": "Bung ai lahkawng",
+  "versusTextCardMatchTap": "BUNG AI!",
+  "versusTextCardRank": "marit",
+  "versusTextCell": "Shara",
+  "versusTextClockPass": "Phone hpe jaw u",
+  "versusTextClockRunning": "Aten makoi da ai. Sekon manga hte grau jing hkra hkring u.",
+  "versusTextClockStart": "Aten hti ai hpang u",
+  "versusTextClockStop": "HKRING U!",
+  "versusTextClockTarget": "Du ra ai: 5.000 s",
+  "versusTextClover": "nam lap masum",
+  "versusTextCoin": "sum",
+  "versusTextCrown": "hkring mang",
+  "versusTextDanceDuel": "Ka shingjawng ai",
+  "versusTextDanceDuelInfo": "Hpung lata da ai mahkawn shing n rai nsen hte sekon 20 laman lahkawng ka mu. Kaga wa ni awng ai wa lata na.",
+  "versusTextDiamond": "n-gun ga",
+  "versusTextDiceDuel": "Dice shingjawng ai",
+  "versusTextDiceDuelInfo": "Ginsup ai wa shagu dice langai jahkrat u. Grau kaba ai hti awng na; hti bung yang bung na.",
+  "versusTextDiceRoll": "Dice jahkrat u",
+  "versusTextDraw": "Bung sai!",
+  "versusTextEmptyCell": "lawm hpa n nga",
+  "versusTextFaceDown": "myi nwai tawn",
+  "versusTextFashionShow": "Bu hpun madun ai shingjawng",
+  "versusTextFashionShowInfo": "Lang lang tinang a hkrang nnan dik ai hkawm u. Langai ngut sekon 20 du hkra nga ai. Hpung gaw grau kaja ai hkawm ai wa hpe lata na.",
+  "versusTextFlexibilityDuel": "Hkum hkrang galai shingjawng ai",
+  "versusTextFlexibilityDuelInfo": "Hking nyen ai sha shatsaw nna lagaw n-dau hpe hkap na shakut u. Hking n galai ai sha grau tsawng ai wa awng na. Hkum hkring hpe chye chye galaw u.",
+  "versusTextFloorRaceDuel": "Npu de shingjawng ai",
+  "versusTextFloorRaceDuelInfo": "Shara n hkrit ai hte hpan n nga ai kaw lahkawng lagaw gawm nna lata hpe hkum makau da nna yup u. Jing ai, shada hkap la da ai jahtum shara du hkra n tsap ai sha hkawm u. Hkrit ai lam nga yang hkring u.",
+  "versusTextHeart": "salum",
+  "versusTextHigher": "Grau kaba",
+  "versusTextHigherContinue": "Hpang kahtet",
+  "versusTextHigherCorrect": "Dingman!",
+  "versusTextHigherLower": "Grau kaba shing n rai grau kaji",
+  "versusTextHigherLowerInfo": "Phone hpe lang lang jaw u. Masha shagu hpang kahtet grau kaba nga shing n rai kaji nga hpe manga lang tam u. As gaw grau kaba ai; grau law lang dingman ai wa awng na.",
+  "versusTextHigherPass": "Phone hpe jaw u",
+  "versusTextHigherProgress": "Tam ai lam",
+  "versusTextHigherReady": "Nye kahtet madun u",
+  "versusTextHigherWrong": "N dingman ai!",
+  "versusTextHighFive": "Lata dip n-gun shingjawng",
+  "versusTextHighFiveInfo": "Lata ni hpe shawng de shapraw mu. Masha shagu kaga wa shi a lata n rawt ai shawng hkap na matu masum lang shakut lu ai. Lang shagu hpang na lam galai mu.",
+  "versusTextJokeDuel": "Ngwi shangun ai ga shingjawng",
+  "versusTextJokeDuelInfo": "N ngwi ai sha lang lang ngwi shangun ai ga tsun mu. Shawng ngwi ai wa shum na. Kadai mung n ngwi yang hpung gaw grau ngwi shangun ai wa lata na.",
+  "versusTextLightFalseStart": "Shawng shut ai",
+  "versusTextLightFinished": "Ngut sai",
+  "versusTextLightNoReaction": "Bai ga n nga",
+  "versusTextLightNow": "WA U!",
+  "versusTextLightPress": "DIP U!",
+  "versusTextLightWait": "NGA U",
+  "versusTextLower": "Grau kaji",
+  "versusTextMatched": "bung sai",
+  "versusTextMemory": "Myit dum ai",
+  "versusTextMemoryInfo": "Bung ai lahkawng hpe tam mu u. Bung ai lahkawng tam mu yang nang hpang lang ginsup lu na.",
+  "versusTextObjectFlirtDuel": "Arai shagrau shingjawng",
+  "versusTextObjectFlirtDuelInfo": "Ginsup ai wa shagu wan lamp shing n rai jam na zawn asak n nga ai arai hpe ngwi shangun ai hte kaja ai ga langai tsun u. Hpung grau ngwi shangun ai wa lata na.",
+  "versusTextOddsEvens": "Hti lahkawng hte gawn n mai shing n rai mai",
+  "versusTextOddsEvensInfo": "Lahkawng hte gawn mai shing n rai n mai hpe lata u. Dai hpang hti 0 kaw na 5 du hkra lata n-dau hpe langai lang madun mu. Hti ka-ang la nna awng ai wa hpe tam mu u.",
+  "versusTextParanormalStoryDuel": "Chye hkrang n ga ai lam",
+  "versusTextParanormalStoryDuelInfo": "Ginsup ai wa shagu shi a chyawm dik ai, chye hkrang n lu ai lam tsun dan u. Hpung gaw grau myit da ai lam hpe lata na.",
+  "versusTextPerfectTimer": "Dingman ai aten hti ai arai",
+  "versusTextPerfectTimerInfo": "Ginsup ai wa shagu makoi da ai aten hti ai arai hpe sekon 5.000 hte grau jing hkra makoi ai hku hkring shangun u. Lang ni hpang kaw phone jaw mu. Grau jing ai wa awng na.",
+  "versusTextPoker": "Kahtet 5 Poker",
+  "versusTextPokerDraw": "Kahtet shagrin u",
+  "versusTextPokerIntro": "Ginsup ai wa shagu kahtet manga la na, masum du hkra galai la mai ai. Grau kaja ai kahtet nga ai wa awng na. Lang ni hpang kaw phone jaw mu.",
+  "versusTextPokerPass": "Mying tsun da ai wa hpe phone jaw u. Shi sha kahtet ni shapraw mai ai.",
+  "versusTextPokerReveal": "Nye kahtet ni madun u",
+  "versusTextPokerSelection": "Galai la na kahtet masum du hkra lata u, shing n rai manga yawng tawn u.",
+  "versusTextPong": "Pong hprawng",
+  "versusTextPongField": "Tsaw ai hku Pong. Ntsang na shing n rai npu na ginsup pang hpe shinggan de nawt u.",
+  "versusTextPongInfo": "Ginsup ai wa shagu tinang a phone jahtum kaw na ginsup pang hpe rim u. Point masum shawng du ai wa awng na.",
+  "versusTextPrecision": "Dingman dik ai",
+  "versusTextPrecisionAttempt": "Shakut ai",
+  "versusTextPrecisionInfo": "Ginsup ai wa lahkawng tinang a matut matut nawng ai masat hpe gaw ang hte grau jing hkra hkring shangun u. Masha langai shagu masum lang shakut mai ai, sekon 15 yawng nga ai. Lang shagu point 100 du hkra lu mai ai; point grau law ai wa awng na.",
+  "versusTextPrecisionLast": "Jahtum shakut ai",
+  "versusTextPrecisionPoints": "point ni",
+  "versusTextPrecisionStop": "HKRING U!",
+  "versusTextPrecisionTarget": "Nawng ai masat hpe gaw ang kaw hkring shangun u",
+  "versusTextPushUpDuel": "Push-up shingjawng ai",
+  "versusTextPushUpDuelInfo": "Lahkawng sekon 20 laman law law push-up hpe chye chye galaw u. Dingman ai hku ngut ai ni sha hti u; grau law ai wa awng na. Hkrit ai lam nga yang hkring u.",
+  "versusTextRockPaper": "Nlung, laika, nhtu ding",
+  "versusTextRockPaperInfo": "Masum ngu ai kaw nlung, laika shing n rai nhtu ding hpe lahkawng madun mu. Masum lang kaw grau law lang awng ai wa awng na.",
+  "versusTextSpade": "nhtu hkrang",
+  "versusTextSquatDuel": "Squat shingjawng ai",
+  "versusTextSquatDuelInfo": "Lahkawng sekon 20 laman law law squat hpe chye chye galaw u. Dingman ai hku ngut ai ni sha hti u; grau law ai wa awng na. Hkrit ai lam nga yang hkring u.",
+  "versusTextStaring": "Myi mada shingjawng",
+  "versusTextStaringInfo": "Shada myi mada mu. Shawng myi dam ai shing n rai ngwi ai wa shum na.",
+  "versusTextStart": "Hpang u",
+  "versusTextTap": "DIP U!",
+  "versusTextTapRace": "Dip shingjawng",
+  "versusTextTapRaceInfo": "Ginsup ai wa lahkawng sekon 10 laman hkra dik ai sha tinang a button dip mu. Point grau law ai wa awng na.",
+  "versusTextThumbWar": "Lata kaba shingjawng",
+  "versusTextThumbWarInfo": "Shada lata rim nna kaga wa a lata kaba hpe sekon masum npu e rim da na shakut u.",
+  "versusTextTicTacToe": "Masum ndang",
+  "versusTextTicTacToeInfo": "Lang lang galaw u. Ndang langai kaw masum tawn lu yang awng na.",
+  "versusTextTrafficLight": "Lam hta wan hkrang",
+  "versusTextTrafficLightInfo": "Tsit byin wa ai du hkra nga u. Dai hpang na button dip u. Hkyeng ai aten dip ai gaw shawng shut ai, shum na. Grau hkra dip ai wa awng na.",
+  "versusTextTurn": "Lang:",
+  "versusTextTwerkDuel": "Twerk shingjawng ai",
+  "versusTextTwerkDuelInfo": "Ginsup ai wa lahkawng twerk ka kaji langai galaw mu. Hpung myi mada nnan dik ai wa lata na. N galaw mayu yang n galaw mai ai.",
+  "versusTextVersus": "Shada shingjawng ai",
+  "versusTextVs": "VS",
+  "versusTextWanted": "Tam na",
+  "versusTextWantedFind": "Tam u",
+  "versusTextWantedInfo": "Na shara kaw na nawng ai sumla 35 kaw na bung ai sumla masum hpe tam mu u. Shawng masum yawng tam mu ai wa awng na. Sekon 20 hpang e point grau law ai wa awng na; point bung yang bung na.",
+  "versusTextWins": "awng sai!",
+  "volumeTooltip": "Nsen kaba ai",
+  "wait": "Nga u…",
+  "webLoadGamesFailed": "Ginsup ni la n lu ai. Matut ai lam hpe yu u.",
+  "whatDoYouPreferUpper": "GARA HPE LATA MAYU AI?",
+  "yoNuncaUpper": "GALOI MUNG N GALAW YU SHI AI",
+  "rewardShop_reorderPlayers": "Ginsup ai wa ni a ndang hpe bai lajang u",
+  "rewardShop_statistics": "Ginsup matsing ni",
+  "rewardShop_bottleGame": "Palang ding ai",
+  "rewardShop_playTime": "Ginsup aten",
+  "rewardShop_features": "Galaw mai ai lam ni",
+  "gameStats_progress": "Ginsup ai lam a hprawng shang lam",
+  "gameStats_activity": "Ngai gara daram ginsup yu sai?",
+  "gameStats_time": "Aten",
+  "gameStats_totalTime": "Aten yawng",
+  "gameStats_prompts": "Ga ni",
+  "gameStats_gamesAndSpins": "Ginsup ni hte ding ai lam ni",
+  "gameStats_boardSpaces": "Ginsup shara ni",
+  "gameStats_group": "Nye hpung",
+  "gameStats_groupSize": "Hpung a masha hti",
+  "gameStats_groupPlayers": "Nang gara wa hte ginsup ai?",
+  "gameStats_averagePlayers": "Ginsup ai wa ni a marit",
+  "gameStats_noData": "Data n nga shi ai",
+  "gameStats_versusDraws": "Shingjawng ai lam bung ni",
+  "gameStats_versusMatches": "Shingjawng hkrang shagu a ginsup ni",
+  "gameStats_trackingNotice": "Ndai nnan galai ai kaw na hpang hkan hti nnan ni hpe da na.",
+  "gameStats_spins": "Ding ai lam ni",
+  "rouletteModeForFun": "Ngwi ai lam hta"
+}

@@ -1,0 +1,73 @@
+{
+  "@@locale": "kpe",
+  "achievementDescription_wombo_combo_bottoms_up": "Kpele-woo kɛlee ɲa.",
+  "achievementDescription_wombo_combo_rulebook": "Pɛlɛi maa-woo kɛlee ɲa.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Kpele nɔ pulu",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo maa-woo kɔlɔ",
+  "boardModeNormal": "Pɛlɛi tɛi-tɛi",
+  "boardModeWithAlcohol": "Malafu da",
+  "cellRuleTitle": "Maa-woo",
+  "cheers": "Ka kpele a lɛlɛ 🍻",
+  "communistRoundContent": "COMMUNIST TAI ☭, kana pɛlɛ-nuu tɔnɔ a kpele, nuu kɛlee kpele",
+  "communistRoundTitle": "COMMUNIST TAI!",
+  "drinkActionTitle": "Kpele!",
+  "drinkForEachMissing": "Kpele wɔ tɔnɔ-tɔnɔ ɓe e fe a ɲa pɔɔ",
+  "drinkingRules": "Kpele wɔ maa-woo-ŋai",
+  "drinksHidalgos": "{count, plural, =1{KƆPƆ 1 KPELE} other{KƆPƆ {count} KPELE}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{KPELE 1} other{KPELE {count}}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Kpele!",
+  "everyoneDrinks": "Nuu kɛlee kpele!",
+  "everyoneFinishesDrink": "Nuu kɛlee a kɔpɔ su ɓe a nɔ kpele nɔ pulu!",
+  "frikiQuestionPenalty": "Nuu ɓe a fe woo gbɛtɛ lono loo a woo pɔlɔi bɔ pɔɔ, a a kɔpɔ su ɓe a nɔ kpele nɔ pulu",
+  "hidalgoCount": "{count, plural, =1{kɔpɔ 1} other{kɔpɔ {count}}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "Team ɓe a pɛlɛi kula a kpele",
+  "preferenceExplanation": "Nuu kɛlee woo faa, nuu kuro-ŋai kpele",
+  "selectedPlayerDrinks": "Pɛlɛ-nuu ɓe a zeye a kpele",
+  "sipCount": "{count, plural, =1{kpele 1} other{kpele {count}}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "Nuu-ŋai ɓe a mɛni tɔnɔ kɛ loo a mɛni kɛ a ma kpele! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{KƆPƆ 1 BARA LEE TEE} other{KƆPƆ {count} BARA LEE TEE}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{KPELE 1 BARA LEE TEE} other{KPELE {count} BARA LEE TEE}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rouletteModeShots": "Shots"
+}

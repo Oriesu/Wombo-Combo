@@ -1,0 +1,589 @@
+{
+  "@@locale": "kpe",
+  "achievementDescription_christmas_list_switch": "Christmas tai su, pɛlɛ-nuu tɔnɔ kula Santa laa-kɔlɔ kâa-loloo ŋai zu, tɔɔ a tee nyɔmɔ-loloo ŋai zu, loo a lɔ kɛ bɔ.",
+  "achievementDescription_countdown_100": "3, 2, 1...! marê 100 ɲa.",
+  "achievementDescription_countdown_300": "3, 2, 1...! marê 300 ɲa.",
+  "achievementDescription_countdown_all": "3, 2, 1...! marê kɛlee ɲa.",
+  "achievementDescription_daredevil_100": "Mɛni kɛi 100 ɲa.",
+  "achievementDescription_daredevil_all": "Mɛni kɛi kɛlee ɲa.",
+  "achievementDescription_easter_eggs": "Easter tai su, yálóŋ 7 ɓe a la kɛ, a ɲa.",
+  "achievementDescription_filthy_rich": "Point 1,000 e yee zu nɔ tai tɔnɔ su.",
+  "achievementDescription_generic_321_played": "3, 2, 1...! pɛlɛi kɛ!",
+  "achievementDescription_generic_all_played": "Pɛlɛ kala-ŋai kɛlee kɛ.",
+  "achievementDescription_generic_impostor_played": "Tumo-nuu pɛlɛi kɛ tai tɔnɔ.",
+  "achievementDescription_generic_most_likely_played": "Nuu ɓe a pɛli? pɛlɛi kɛ.",
+  "achievementDescription_generic_never_played": "Ŋa fe tá kɛ ní pɛlɛi kɛ.",
+  "achievementDescription_generic_teams_played": "Pɛlɛ-team mɛni-ŋai kɛ.",
+  "achievementDescription_generic_terrible_played": "Zeye-ŋai ɓe a vé péle pɛlɛi kɛ.",
+  "achievementDescription_generic_truth_dare_played": "Woo-kɛɛ loo mɛni kɛi pɛlɛi kɛ.",
+  "achievementDescription_generic_versus_played": "Nuu feŋ-nuu pɛlɛi kɛ tai tɔnɔ.",
+  "achievementDescription_halloween_jokers": "Halloween joker 4 kɛlee kɔlɔ-ŋai feere zu a pulu.",
+  "achievementDescription_horse_race_four_suits": "Kɔlɔ myu 4 tɔnɔ-tɔnɔ da baraa lee.",
+  "achievementDescription_horse_race_played": "Soo-ŋai kpeli pɛlɛi pɛlɛ.",
+  "achievementDescription_impostor_100": "Tumo-nuu pɛlɛi su, pɛlɛ-nuu kɛɛ-ŋai wɔ woo 100 ɓe a tɔnɔ fe kɛ, a ɲa.",
+  "achievementDescription_impostor_all": "Tumo-nuu pɛlɛi su, pɛlɛ-nuu kɛɛ-ŋai wɔ woo kɛlee ɲa.",
+  "achievementDescription_impostor_role_master": "Tumo-nuu pɛlɛi su, pɛlɛ-nuu tɔnɔ wɔ kpɔɔ 3 (nuu kɛɛ, tumo-nuu da nuu ɓe a la kɛ) ma baraa lee.",
+  "achievementDescription_minigame_explorer": "Pɛlɛ kuro-ŋai kɛlee pɛlɛi kɛ.",
+  "achievementDescription_most_likely_legend": "Nuu ɓe a pɛli? marê kɛlee ɲa.",
+  "achievementDescription_never_100": "Ŋa fe tá kɛ ní woo-ŋai 100 ɲa.",
+  "achievementDescription_never_300": "Ŋa fe tá kɛ ní woo-ŋai 300 ɲa.",
+  "achievementDescription_never_500": "Ŋa fe tá kɛ ní woo-ŋai 500 ɲa.",
+  "achievementDescription_never_all": "Ŋa fe tá kɛ ní woo-ŋai kɛlee ɲa.",
+  "achievementDescription_roulette_master_of_gambling": "Roulette su zero ma sɔ-kau la da baraa lee.",
+  "achievementDescription_roulette_place_your_bets": "Roulette pɛlɛi kɛ tai tɔnɔ.",
+  "achievementDescription_team_challenge_champion": "Pɛlɛ-team mɛni kɛi kɛlee ɲa.",
+  "achievementDescription_terrible_decisions_expert": "Zeye-ŋai ɓe a vé péle kɛlee ɲa.",
+  "achievementDescription_truth_seeker": "Woo-kɛɛ-ŋai kɛlee ɲa.",
+  "achievementDescription_wombo_combo_champion": "Wombo Combo pɛlɛi tɔnɔ kɛ nɔ a pulu.",
+  "achievementDescription_wombo_combo_geek": "Kɔlɔ-lono marê kɛlee ɲa.",
+  "achievementEasterEgg": "Easter yálóŋ ɓe a la kɛ",
+  "achievementsCount": "{total} su {completed} gɔla",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "achievementsLoadError": "Pɛlɛi maa gee fe pɛli la.",
+  "achievementsLocked": "A kolo",
+  "achievementsPlayUnavailable": "Google Play Games fe vé. E pɛli e baraa lee mɛni-ŋai ɲa awa.",
+  "achievementsRefreshProgress": "Pɛlɛi maa gee nina",
+  "achievementsTitle": "Baraa lee mɛni-ŋai",
+  "achievementsUnlocked": "A gɔla",
+  "achievementTitle_christmas_list_switch": "Christmas: Nyɔmɔ loo lɛlɛ?",
+  "achievementTitle_countdown_100": "3, 2, 1...!: Pɛlɛ-nuu nina",
+  "achievementTitle_countdown_300": "3, 2, 1...!: Lono-nuu",
+  "achievementTitle_countdown_all": "3, 2, 1...!: Laa-kɛtɛ-nuu",
+  "achievementTitle_daredevil_100": "Woo-kɛɛ loo mɛni kɛi: Kpɔɔ-nuu",
+  "achievementTitle_daredevil_all": "Woo-kɛɛ loo mɛni kɛi: Kpɔɔ-nuu II",
+  "achievementTitle_easter_eggs": "Easter: Yálóŋ gee-nuu",
+  "achievementTitle_filthy_rich": "Sɔ-kau kpôŋ-nuu",
+  "achievementTitle_generic_321_played": "3, 2, 1...!: Lono pɛlɛ",
+  "achievementTitle_generic_all_played": "Pɛlɛ kala-ŋai gee-nuu",
+  "achievementTitle_generic_impostor_played": "Tumo-nuu: Nuu lɛɛ a ɓolu ge",
+  "achievementTitle_generic_most_likely_played": "Nuu ɓe a pɛli?: Shaw zeye",
+  "achievementTitle_generic_never_played": "Ŋa fe tá kɛ ní: Shaw tai",
+  "achievementTitle_generic_teams_played": "Pɛlɛ-team mɛni-ŋai: Team-nuu",
+  "achievementTitle_generic_terrible_played": "Zeye-ŋai ɓe a vé péle: Zeye vé péle",
+  "achievementTitle_generic_truth_dare_played": "Woo-kɛɛ loo mɛni kɛi: E tai",
+  "achievementTitle_generic_versus_played": "Nuu feŋ-nuu: Shaw pɛlɛi",
+  "achievementTitle_halloween_jokers": "Apocalypse wɔ joker 4",
+  "achievementTitle_horse_race_four_suits": "Soo-ŋai kpeli: Kɔlɔ myu 4",
+  "achievementTitle_horse_race_played": "Soo-ŋai kpeli: Pɛlɛi pɔlɔ",
+  "achievementTitle_impostor_100": "Tumo-nuu: Tumo lono-nuu",
+  "achievementTitle_impostor_all": "Tumo-nuu: Laa-kɛtɛ-nuu",
+  "achievementTitle_impostor_role_master": "Kpɔɔ-ŋai kɛlee lono-nuu",
+  "achievementTitle_minigame_explorer": "Pɛlɛ kuro-ŋai gee-nuu",
+  "achievementTitle_most_likely_legend": "Nuu ɓe a pɛli? Laa-kɛtɛ-nuu",
+  "achievementTitle_never_100": "Ŋa fe tá kɛ ní: Pɛlɛ-nuu nina",
+  "achievementTitle_never_300": "Ŋa fe tá kɛ ní: Pɛlɛ-nuu tɛi-tɛi",
+  "achievementTitle_never_500": "Ŋa fe tá kɛ ní: Lono-nuu",
+  "achievementTitle_never_all": "Ŋa fe tá kɛ ní: Laa-kɛtɛ-nuu",
+  "achievementTitle_roulette_master_of_gambling": "Roulette: Sɔ-kau la lono-nuu",
+  "achievementTitle_roulette_place_your_bets": "Roulette: Sɔ-kau la",
+  "achievementTitle_team_challenge_champion": "Pɛlɛ-team baraa lee-nuu",
+  "achievementTitle_terrible_decisions_expert": "Zeye-ŋai ɓe a vé péle lono-nuu",
+  "achievementTitle_truth_seeker": "Woo-kɛɛ loo mɛni kɛi: Woo-kɛɛ ge-nuu",
+  "achievementTitle_wombo_combo_champion": "Wombo Combo baraa lee-nuu",
+  "achievementTitle_wombo_combo_geek": "Wombo Combo lono-nuu",
+  "add": "Su gie ma",
+  "addNamesHint": "Laa-ŋai su gie ma",
+  "addNamesUnlockModes": "Pɛlɛ-nuu-ŋai su gie ma, ka pɛlɛ kala, mɛni kɛi da marê gbɛtɛ-ŋai gɔla",
+  "adultWarning": "App ŋai su woo-ŋai wɔ nuu pɔlɔ-ŋai da kpele loo. A kaa nuu pɔlɔ-ŋai pɔɔ fɔ.",
+  "appearanceApply": "Kɛ",
+  "appearanceBlue": "Bulu",
+  "appearanceButton": "Button {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "appearanceDarkMode": "Gɔma kpini",
+  "appearanceEventInterface": "Yele-kɛtɛ wɔ gɔma",
+  "appearanceGreen": "Kpōlē",
+  "appearanceInvalidColor": "Kole da tei nyai fe vé.",
+  "appearanceLightColor": "Gɔma pono nyai",
+  "appearanceNormalOnly": "A gɔma tɛi-tɛi ma fɔ kɛ; yele-kɛtɛ-ŋai wɔ nyai-ŋai a ma nɔ.",
+  "appearanceRed": "Kpolu",
+  "appearanceTitle": "Gɔma kpolo",
+  "appStartupFailed": "Wombo Combo fe pɛli pɛlɛ.\n{error}",
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "back": "Pɔlu la",
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "betOnWinningHorse": "Sɔ-kau la soo ɓe e yee a lɛɛ baraa lee wɔ laa ma.",
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "blueTeam": "Bulu team",
+  "bugReportAdditionalInfoHint": "Mɛni ɓe a kɛ? Mɛni ɓe e yee a lɛɛ kɛ?",
+  "bugReportAdditionalInfoLabel": "Woo gbɛtɛ",
+  "bugReportCategoryFunctionality": "Kɛi pɛlɛ",
+  "bugReportCategoryOther": "Gbɛtɛ",
+  "bugReportCategoryTranslation": "Woo-gbei",
+  "bugReportDiagnosticsNote": "Tɔɔ gɔma wɔ kɛi data a da la nɔ. Pɛlɛ-nuu-ŋai laa fe la.",
+  "bugReportSend": "Kɛɛ-woo tee",
+  "bugReportSendFailed": "Kɛɛ-woo tee fe pɛli",
+  "bugReportSendFailedCopied": "Kɛɛ-woo tee fe pɛli. Woo-ŋai kɔlɔ ma ɓe a kopii kɛ la.",
+  "bugReportSending": "Teei…",
+  "bugReportSent": "Kɛɛ-woo tee kɛɛ",
+  "bugReportTitle": "Mɛni-nyɔmɔ bɔ",
+  "bugReportTypeLabel": "Mɛni-nyɔmɔ kala",
+  "cellChallengeTitle": "Mɛni kɛi",
+  "cellGeekQuestionTitle": "Kɔlɔ-lono marê",
+  "cellLabel": "Pɛi:",
+  "cellNumber": "Pɛi {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "Gbei-ŋai a la nɔ.",
+  "choose": "Zeye:",
+  "christmasGoodTeam": "Lolo-ŋai lɛlɛ",
+  "christmasNaughtyTeam": "Lolo-ŋai nyɔmɔ",
+  "congratulations": "Ɛ nɛɛ!",
+  "continueButton": "Fɛlɛ",
+  "currentPlayers": "Tɔɔ pɛlɛ-nuu-ŋai ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dareUpper": "MƐNI KƐI",
+  "deck": "Kɔlɔ-bɔrɔ",
+  "deckCards": "{count, plural, =0{kɔlɔ 0} =1{kɔlɔ 1} other{kɔlɔ {count}}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "discards": "Kɔlɔ-ŋai ɓe a kula",
+  "drawCard": "Kɔlɔ siye",
+  "duplicateName": "Laa tɔnɔ a vé tá",
+  "empty": "Kaleŋ",
+  "enterName": "Laa kpe",
+  "everyoneWins": "Nuu kɛlee baraa lee!",
+  "firstPlayer": "Pɛlɛ-nuu file",
+  "fortuneWheel": "Kɛlɛ-gɛi",
+  "game321Drink": "3, 2, 1...!",
+  "gameBoardNotConfigured": "Mɛni-nyɔmɔ: Pɛlɛ-pɛrɛ fe nina",
+  "gameDrinkRoulette": "Roulette",
+  "gameHorseRace": "Soo-ŋai kpeli",
+  "gameImpostor": "Tumo-nuu",
+  "gameMostLikely": "Nuu ɓe a pɛli?",
+  "gameTerribleDecisions": "Zeye-ŋai ɓe a vé péle",
+  "gameTruthDare": "Woo-kɛɛ loo mɛni kɛi",
+  "gameWomboCombo": "Wombo Combo",
+  "gameYoNunca": "Ŋa fe tá kɛ ní",
+  "homeWidgetFirstLaunch": "App gɔla tai tɔnɔ ɓe widget pɛli pɛlɛ",
+  "horseRaceProgressA11y": "{suit}: {position} nɔ {total} su",
+  "@horseRaceProgressA11y": {
+    "placeholders": {
+      "suit": {
+        "type": "String"
+      },
+      "position": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextAllImpostorsFound": "Tumo-nuu-ŋai kɛlee ɲa tá!",
+  "impostorTextAtLeastThree": "Pɛlɛ-nuu masa 3 loo a ɓuri ka vé.",
+  "impostorTextBeginDiscussion": "Woo bɔi pɛlɛ",
+  "impostorTextChooseElimination": "Nuu ɓe a kula zeye. E fe pɛli e kpio zeye.",
+  "impostorTextConfirmVote": "Zeye maa kpɛɛ",
+  "impostorTextDescribeWords": "Woo-ŋai woo bɔ ɓe e fe a woo kɛlee bɔ. Nuu ɓe a tumo kɛ a ɲa.",
+  "impostorTextEliminatedPlayer": "Pɛlɛ-nuu ɓe a kula",
+  "impostorTextEveryonesRoles": "Nuu kɛlee wɔ kɛi",
+  "impostorTextFinishRevealRoles": "Pɛlɛ pulu da kɛi-ŋai pulu",
+  "impostorTextFirstToSpeak": "Nuu ɓe a lɛɛ woo bɔ file",
+  "impostorTextGameOver": "Pɛlɛ pulu",
+  "impostorTextHideCard": "Kɔlɔ kola",
+  "impostorTextImpostor": "Tumo-nuu",
+  "impostorTextImpostorCard": "E kaa tumo-nuu. Nuu tɔnɔ fe koloo!",
+  "@impostorTextImpostorCard": {
+    "description": "Social deduction / bluffing game: the impostor must avoid being recognized by other players. 'Blend in' means act inconspicuously, not physically mix substances."
+  },
+  "impostorTextImpostorCounter": "Tumo-nuu-ŋai (woo fe)",
+  "impostorTextImpostorsWin": "Tumo-nuu-ŋai wɔ tɔɔ pɛlɛ-nuu-ŋai gbɛtɛ kɛta da loo a ɓuri.",
+  "impostorTextKeyWords": "Woo kɛtɛ-ŋai",
+  "impostorTextKeyWordsInfo": "Woo kɛtɛ tɔnɔ pɛlɛ-nuu kɛɛ feere pɔɔ, nɔ 3. Woo-ŋai a tee: nuu kele kɔlɔ tɔnɔ siye.",
+  "impostorTextManualVotingInfo": "Ka kpio zeye-kɛi zeye. App fe zeye-ŋai siye.",
+  "impostorTextMultipleRounds": "Zeye tai ŋai tɛi-tɛi",
+  "impostorTextMultipleRoundsInfo": "A kɛ pɔɔ nɔ tumo-nuu-ŋai kɛlee ɲa loo a kɛta tɔɔ pɛlɛ-nuu-ŋai gbɛtɛ da.",
+  "impostorTextNewGame": "Pɛlɛi nina",
+  "impostorTextNextPlayer": "Pɛlɛ-nuu ɓe a ɓu",
+  "impostorTextNextRound": "Tai ɓe a ɓu",
+  "impostorTextPassTo": "Tee",
+  "impostorTextPassVoter": "Telefɔn tee nuu ɓe a lɛɛ zeye ma. Nuu gbɛtɛ fe a zeyei ɲa.",
+  "impostorTextPlayerCount": "Pɛlɛ-nuu {count}",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRegular": "Nuu kɛɛ",
+  "impostorTextRevealCard": "Kɔlɔ gɔla",
+  "impostorTextRoleLimits": "Kɛi-ŋai wɔ kɛta: Tumo-nuu-ŋai ka kuro a ɓuri nuu kɛlee wɔ boŋ-feere-tɔnɔ. Tumo-nuu-ŋai da nuu-ŋai ɓe a la kɛ a fe pɛli boŋ-feere-tɔnɔ ɓuri.",
+  "impostorTextRoleValue": "Kɛi: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextRoundNumber": "Tai {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextSecretCard": "E kɔlɔ la-kɛi",
+  "impostorTextSecretVoting": "La-kɛi zeye",
+  "impostorTextSecretVotingInfo": "Pɛlɛ-nuu kele a kpio zeye kɛ la zu.",
+  "impostorTextSeeFinalResult": "Pɛlɛ pulu ɲa",
+  "impostorTextSetUpGame": "Pɛlɛ nina",
+  "impostorTextShowCandidates": "Nuu-ŋai ɓe a zeye a pulu",
+  "impostorTextStartError": "Pɛlɛi pɛlɛ fe pɛli. Pɛlɛ kpolo ɲa.",
+  "impostorTextStartGame": "Pɛlɛi pɛlɛ",
+  "impostorTextStartSecretVoting": "La-kɛi zeye pɛlɛ",
+  "impostorTextTimeToGiveClues": "Tai wɔ woo gɛi bɔ!",
+  "impostorTextUndercover": "Nuu ɓe a la kɛ",
+  "impostorTextUndercoverCounter": "Nuu-ŋai ɓe a la kɛ (woo ɓe a boloŋ)",
+  "impostorTextUndercoverInfo": "Nuu ɓe a la kɛ a woo gbɛtɛ ɲa da a fe a wɔ kɛi koloo.",
+  "impostorTextVoteAgain": "Zeye pɔɔ",
+  "impostorTextVotesCount": "Zeye {count}",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingComplete": "Zeye pulu.",
+  "impostorTextVotingResults": "Zeye wɔ pulu",
+  "impostorTextVotingTie": "Kɛta: Nuu tɔnɔ fe kula.",
+  "lastPlayer": "Pɛlɛ-nuu pulu",
+  "managePlayers": "Pɛlɛ-nuu-ŋai kola",
+  "managePlayersButton": "Pɛlɛ-nuu-ŋai kola",
+  "manageTeam": "Team kola",
+  "mostLikelyUpper": "NUU ƁE A PƐLI?",
+  "myBets": "Ŋa sɔ-kau la-ŋai:",
+  "nameTooLong": "Laa-wɔ letra fe pɛli 15 ɓuri",
+  "next": "Ɓe a ɓu",
+  "nextChallenge": "Mɛni kɛi ɓe a ɓu",
+  "nextPlayer": "Pɛlɛ-nuu ɓe a ɓu",
+  "noBetsYet": "Sɔ-kau la fe tá vé",
+  "noChanges": "GBEI FE",
+  "placeYourBets": "Ka sɔ-kau la!",
+  "playAgain": "Pɛlɛi kɛ pɔɔ",
+  "playerNameHint": "Pɛlɛ-nuu laa",
+  "playersLabel": "Pɛlɛ-nuu-ŋai:",
+  "playersReady": "{count, plural, =1{pɛlɛ-nuu 1 a nina} other{pɛlɛ-nuu {count} a nina}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playerWon": "{player} a pɛlɛi baraa lee",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "preferenceTitle": "E ɓe zeye?",
+  "previous": "Pɔlɔi",
+  "privacyOptionsTooltip": "La-kɛi zeye-ŋai",
+  "raceAboutToStart": "Soo-ŋai kpeli pɛlɛi lɛɛ pɛlɛ!",
+  "redTeam": "Kpolu team",
+  "rewardShop_balance": "Sɔ-kau ɓe a nɔ",
+  "rewardShop_billiards": "Billard-gɛi",
+  "rewardShop_bowling": "Bowling-kɔlɔ",
+  "rewardShop_bunny": "Easter vela",
+  "rewardShop_buy": "Yã",
+  "rewardShop_can": "Soda bɔɔ",
+  "rewardShop_controller": "Pɛlɛi kola-kɛi",
+  "rewardShop_dart": "Dart",
+  "rewardShop_disco": "Disco-gɛi",
+  "rewardShop_fortuneWheel": "Kɛlɛ-gɛi",
+  "rewardShop_gift": "Santa Claus",
+  "rewardShop_glass": "Kɔpɔ kaleŋ",
+  "rewardShop_heel": "Kɔlɔ-gban",
+  "rewardShop_horse": "Soo",
+  "rewardShop_ice": "Ya kɛɛ-kpua",
+  "rewardShop_images": "Pɛlɛ-nuu-ŋai kpolo-ŋai",
+  "rewardShop_impostor": "Tumo-nuu",
+  "rewardShop_joker": "Joker",
+  "rewardShop_linkedPlayers": "Pɛlɛ-nuu-ŋai la tɔnɔ",
+  "rewardShop_manualIcons": "Pɛlɛ-nuu-ŋai kpolo zeye",
+  "rewardShop_nextRefresh": "A nina nɔ {time}",
+  "rewardShop_phone": "Telefɔn",
+  "rewardShop_pumpkin": "Mbɔlɔ-gɛi",
+  "rewardShop_soda": "Soda-nyai bɔɔ",
+  "rewardShop_title": "Baraa lee sɔ-kau sɔŋ pɛrɛ",
+  "rouletteBlack": "Tei",
+  "rouletteBlackUpper": "TEI",
+  "rouletteColorResult": "Nyai: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "rouletteColumnOne": "Pɛrɛ 1",
+  "rouletteColumnThree": "Pɛrɛ 3",
+  "rouletteColumnTwo": "Pɛrɛ 2",
+  "rouletteEven": "Feere-feere",
+  "rouletteEvenUpper": "FEERE-FEERE",
+  "rouletteFirstDozen": "12 file",
+  "rouletteGreen": "Kpōlē",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteOdd": "Feere ma ɓe fe pɛli kɛ",
+  "rouletteOddUpper": "FEERE MA ƁE FE PƐLI KƐ",
+  "roulettePayoutTwoToOne": "2 nɔ 1",
+  "rouletteRed": "Kpolu",
+  "rouletteRedUpper": "KPOLU",
+  "rouletteResult": "Roulette pulu",
+  "rouletteSecondDozen": "12 feere",
+  "rouletteThirdDozen": "12 sawa",
+  "secondsRemaining": "segon-ŋai ɓe a nɔ",
+  "skipTimer": "Tai gɔla",
+  "spinRoulette": "Roulette gɛi kɛ",
+  "startRace": "Soo-ŋai kpeli pɛlɛ",
+  "startTimer": "Tai lono pɛlɛ",
+  "suitBastos": "Wulu",
+  "suitCopas": "Kɔpɔ-ŋai",
+  "suitEspadas": "Gbeya-ŋai",
+  "suitOros": "Sɔ-kau-ŋai",
+  "supportLicenses": "Wombo Combo mɛni",
+  "supportOnlineProjects": "E pɛli ŋa kpoo ɓe ŋa kɛi-ŋai a vé internet su!",
+  "supportOpenLinkFailed": "Lien gɔla fe pɛli.",
+  "supportOtherProjects": "Kɛi gbɛtɛ-ŋai",
+  "supportProjectTooltip": "Kɛi ŋai kpoo",
+  "tapAnywhereToContinue": "Gɔma pɛi kaalɛ kpɛɛ ɓe e ɓu.",
+  "tapDiceToRoll": "Dé kpɛɛ\na gɛi kɛ",
+  "tapToSkip": "Kpɛɛ ɓe e gula",
+  "teams": "Team-ŋai",
+  "thanksForPlaying": "Ka nɛɛ wɔ Wombo Combo pɛlɛi ma!",
+  "timeUp": "Tai pulu!",
+  "truthTitle": "Woo-kɛɛ",
+  "truthUpper": "WOO-KƐƐ",
+  "turnOf": "Tai wɔ:",
+  "versusTextArmWrestle": "Yee-ma nuu feŋ",
+  "versusTextArmWrestleInfo": "Ka yee ma pɛi mesa ɓe a kpɛɛ ma, ka yee la tɔnɔ da ka nuu gbɛtɛ yee pila. Kana a pɛɛ, ka a mɛni pulu tɔɔ.",
+  "versusTextBetPrompt": "Nuu ɓe e yee a lɛɛ baraa lee? Ka sɔ-kau la!",
+  "versusTextBlackjack": "Blackjack",
+  "versusTextBlackjackHit": "Kɔlɔ siye",
+  "versusTextBlackjackInfo": "Pɛlɛ-nuu kele kɔlɔ feere siye. Kɔlɔ gbɛtɛ-ŋai siye loo see. Nuu ɓe a kɛta kpolo a fe 21 ɓuri a baraa lee.",
+  "minigamesTitle": "Pɛlɛ kuro-ŋai",
+  "versusTextConnectFour": "Pao pɛrɛ tɔnɔ",
+  "versusTextConnectFourInfo": "Pɛlɛ-kpua tɔnɔ la pɛrɛ zu. Pɛlɛ-kpua pao la pɛrɛ tɔnɔ zu, gban zu loo pila zu, ɓe e baraa lee.",
+  "versusTextSlidingTicTacToe": "Sawa pɛrɛ tɔnɔ ɓe a ɓu",
+  "versusTextSlidingTicTacToeInfo": "Ka pɛlɛ-kpua sawa kele ma la, ka a ɓu-kɛi nɔ 5 kele ma. Kpua tɔnɔ ɓe e wɔ, a ɓu pɛi kaleŋ gbɛtɛ ma. Sawa pɛrɛ tɔnɔ su a baraa lee. Kana a fe kɛ, tai 8 kele ma pulu da kɛta.",
+  "versusTextSelectPiece": "Kpua zeye",
+  "versusTextSelectDestination": "Pɛi kaleŋ zeye",
+  "versusTextBrisca": "Brisca",
+  "versusTextBriscaInfo": "Kɔlɔ sawa kele ma, tai sawa. Atout kpolo baraa lee, loo kɔlɔ kpolo wɔ kala ɓe a la file. Bara a lee-nuu a pɛlɛ tai ɓe a ɓu.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Nuu ɓe a tai-ŋai ɓuri baraa lee.",
+  "versusTextBriscaTrump": "Atout",
+  "versusTextBriscaShowHand": "Ŋa kɔlɔ-ŋai pulu",
+  "versusTextBriscaNextTrick": "Tai ɓe a ɓu",
+  "versusTextSecretSum": "Kɛta zu la-kɛi",
+  "versusTextSecretSumInfo": "Pɛlɛ-nuu kele a la zu kɛta 1 nɔ 3 zeye, da feere-ŋai zeye kɛta zu 2 nɔ 6 gee. Nuu ɓe a kole a baraa lee. Kana kole feere a tɔnɔ, kɛta.",
+  "versusTextSecretNumber": "Kɛta la-kɛi",
+  "versusTextTotalGuess": "Kɛta zu gee",
+  "versusTextConfirmChoice": "Maa kpɛɛ",
+  "versusTextBlackjackStand": "See",
+  "versusTextBoardMatch": "---- da ---- a nuu feŋ wɔ **** zu",
+  "versusTextCard": "Kɔlɔ",
+  "versusTextCardMatch": "Kɔlɔ-ŋai ɓe a boloŋ",
+  "versusTextCardMatchCorrect": "Kɛɛ! +1",
+  "versusTextCardMatchFalse": "Nyɔmɔ! -1",
+  "versusTextCardMatchInfo": "Ka kɔlɔ feere ɲa segon 20 su. Kana kɔlɔ feere a kɛta tɔnɔ, e buto kpɛɛ nuu gbɛtɛ ma pɔlɔi. Kpɛɛ kɛɛ file a point 1 siye; kpɛɛ kana a kɛta fe tɔnɔ, a point 1 kula. Nuu ɓe a point ɓuri a baraa lee.",
+  "versusTextCardMatchRound": "Feere ɓe a boloŋ",
+  "versusTextCardMatchTap": "A BOLOŊ!",
+  "versusTextCardRank": "kɛta",
+  "versusTextCell": "Pɛi",
+  "versusTextClockPass": "Telefɔn tee",
+  "versusTextClockRunning": "Tai a kola. Pulu kɛ segon 5 kole nɔ e pɛli.",
+  "versusTextClockStart": "Tai lono pɛlɛ",
+  "versusTextClockStop": "PULU!",
+  "versusTextClockTarget": "Geei: 5.000 s",
+  "versusTextClover": "Wulu-laa",
+  "versusTextCoin": "Sɔ-kau",
+  "versusTextCrown": "To-nuu kpolo",
+  "versusTextDanceDuel": "Mala-nuu feŋ",
+  "versusTextDanceDuelInfo": "Ka feere mala kɛ segon 20 su, wúle loo ritmo ɓe team a zeye ma. Nuu gbɛtɛ-ŋai a baraa-lee-nuu zeye.",
+  "versusTextDiamond": "Diamond",
+  "versusTextDiceDuel": "Dé nuu feŋ",
+  "versusTextDiceDuelInfo": "Pɛlɛ-nuu kele dé tɔnɔ gɛi. Kɛta ɓe a ɓuri a baraa lee; kana kɛta a tɔnɔ, kɛta.",
+  "versusTextDiceRoll": "Dé gɛi",
+  "versusTextDraw": "Kɛta tɔnɔ!",
+  "versusTextEmptyCell": "kaleŋ",
+  "versusTextFaceDown": "maa pila",
+  "versusTextFashionShow": "Mala na seye-kpolo nuu feŋ",
+  "versusTextFashionShowInfo": "Ka tɛi-tɛi ka siye pɛlɛ-pɛrɛ kpolo nina. Ka kele segon 20 nɔ. Team a nuu ɓe a kɛi ɓuri lɛlɛ zeye.",
+  "versusTextFlexibilityDuel": "Nitu-peta nuu feŋ",
+  "versusTextFlexibilityDuelInfo": "Ka see, ka koo-kpene fe peta, da ka koo finger ma tee. Nuu ɓe a pɛli tee ɓuri ɓe a fe koo-kpene peta a baraa lee. Ka fe nyoma nitu ma tula.",
+  "versusTextFloorRaceDuel": "Nsi ma kpeli",
+  "versusTextFloorRaceDuelInfo": "Pɛi ɓe a lɛlɛ da kima nyɔmɔ fe vé, ka feere ka la ka koo la tɔnɔ da yee a nitu pɛlɛ. Ka kpeli pɛi ɓe ka ndima kole ma, ɓe ka fe see. Kana a pɛɛ, ka pulu.",
+  "versusTextHeart": "lii",
+  "versusTextHigher": "Ya ɓuri",
+  "versusTextHigherContinue": "Kɔlɔ ɓe a ɓu",
+  "versusTextHigherCorrect": "Kɛɛ!",
+  "versusTextHigherLower": "Ya ɓuri loo kuro",
+  "versusTextHigherLowerInfo": "Ka telefɔn tee tɛi-tɛi. Pɛlɛ-nuu kele a gee kɛ kana kɔlɔ ɓe a ɓu a kɛta ɓuri loo kuro, tai 5. As a kɛta ɓuri. Nuu ɓe a kɛɛ gee ɓuri a baraa lee.",
+  "versusTextHigherPass": "Telefɔn tee",
+  "versusTextHigherProgress": "Gee kɛi",
+  "versusTextHigherReady": "Ŋa kɔlɔ pulu",
+  "versusTextHigherWrong": "A fe kɛɛ!",
+  "versusTextHighFive": "Yee-gɛi nɔ nuu feŋ",
+  "versusTextHighFiveInfo": "Ka yee ma pulu. Pɛlɛ-nuu kele a pɛli nuu gbɛtɛ yee kpɛɛ tai sawa nɔ a fe yee kula. Ka kɛi gbei kana kɛi tɔnɔ pulu.",
+  "versusTextJokeDuel": "Woo-seka nyɔmɔ nuu feŋ",
+  "versusTextJokeDuelInfo": "Ka tɛi-tɛi woo-seka kuro bɔ ɓe ka fe seka. Nuu ɓe a seka file a pɛlɛi kula. Kana nuu tɔnɔ fe seka, team a nuu ɓe a seka bɔ ɓuri zeye.",
+  "versusTextLightFalseStart": "Pɛlɛ nyɔmɔ",
+  "versusTextLightFinished": "Pulu",
+  "versusTextLightNoReaction": "Mvutu fe",
+  "versusTextLightNow": "PA!",
+  "versusTextLightPress": "KPƐƐ!",
+  "versusTextLightWait": "NO",
+  "versusTextLower": "Ya kuro",
+  "versusTextMatched": "ɓe a boloŋ",
+  "versusTextMemory": "Woo ɓolu lono",
+  "versusTextMemoryInfo": "Kɔlɔ feere ɓe a boloŋ ɲa. A boloŋ feere ɲa, e tai gbɛtɛ nɔ.",
+  "versusTextObjectFlirtDuel": "Kima lɛlɛ-woo nuu feŋ",
+  "versusTextObjectFlirtDuelInfo": "Pɛlɛ-nuu kele a kima ɓe a fe fulu, lamp loo kpɛɛ, ma lɛlɛ-woo nina bɔ. Team a nuu ɓe a seka bɔ ɓuri zeye.",
+  "versusTextOddsEvens": "Kɛta feere loo feere fe",
+  "versusTextOddsEvensInfo": "Feere ma loo feere fe zeye, ka kele yee-finger 0 nɔ 5 tɔnɔ tai su pulu. Kɛta la tɔnɔ, baraa lee-nuu ɲa.",
+  "versusTextParanormalStoryDuel": "Mɛni la-kɛi woo-ŋai",
+  "versusTextParanormalStoryDuelInfo": "Pɛlɛ-nuu kele a woo ɓe a la kɛ loo a fe koloo bɔ. Team a woo ɓe a kpolo maa gee ɓuri zeye.",
+  "versusTextPerfectTimer": "Tai lono kɛɛ",
+  "versusTextPerfectTimerInfo": "Pɛlɛ-nuu kele a tai-lono ɓe a kola pulu kɛ nɔ segon 5.000 kole. Ka telefɔn tee tɛi-tɛi. Nuu ɓe a kole ɓuri a baraa lee.",
+  "versusTextPoker": "Poker kɔlɔ 5",
+  "versusTextPokerDraw": "Kɔlɔ maa kpɛɛ",
+  "versusTextPokerIntro": "Pɛlɛ-nuu kele kɔlɔ 5 siye da a pɛli nɔ sawa gbei. Kɔlɔ-ŋai ɓe a lɛlɛ ɓuri a baraa lee. Ka telefɔn tee tai-ŋai pɛlɛ zu.",
+  "versusTextPokerPass": "Telefɔn tee nuu ɓe a laa bɔ ma. A kpio kɔlɔ-ŋai a pulu.",
+  "versusTextPokerReveal": "Ŋa kɔlɔ-ŋai pulu",
+  "versusTextPokerSelection": "Kɔlɔ nɔ sawa zeye gbei, loo kɔlɔ 5 kɛlee nɔ.",
+  "versusTextPong": "Pong pɔlɔ",
+  "versusTextPongField": "Pong pɛrɛ gban. Pɛlɛ-gɛi wɔ pɔlɔ loo pila a ɓu yili ma yili ma.",
+  "versusTextPongInfo": "Pɛlɛ-nuu kele a a telefɔn pulu wɔ pɛlɛ-gɛi kola. Nuu ɓe a point 3 ɲa file a baraa lee.",
+  "versusTextPrecision": "Maa gɛi kɛɛ",
+  "versusTextPrecisionAttempt": "Meka",
+  "versusTextPrecisionInfo": "Pɛlɛ-nuu feere a ka wɔ gɛi ɓe a ɓu pulu kɛ nɔ pɔlɔ kole a pɛli. Ka kele meka 3 da segon 15 kɛlee nɔ. Meka kele a point 100 du. Nuu ɓe a point ɓuri a baraa lee.",
+  "versusTextPrecisionLast": "Meka pulu",
+  "versusTextPrecisionPoints": "point-ŋai",
+  "versusTextPrecisionStop": "PULU!",
+  "versusTextPrecisionTarget": "Gɛi ɓe a ɓu pulu kɛ pɔlɔ",
+  "versusTextPushUpDuel": "Push-up nuu feŋ",
+  "versusTextPushUpDuelInfo": "Ka feere push-up tɛi-tɛi ɓe ka pɛli kɛ segon 20 su. Kɛi ɓe a kɛɛ kɛ a lono fɔ. Nuu ɓe a kɛta ɓuri a baraa lee. Kana a pɛɛ, ka pulu.",
+  "versusTextRockPaper": "Kpáaŋ, kɔlɔ, gban",
+  "versusTextRockPaperInfo": "Sawa lono tai, ka feere kpáaŋ, kɔlɔ loo gban pulu. Nuu ɓe a tai sawa su baraa lee ɓuri a baraa lee.",
+  "versusTextSpade": "pique",
+  "versusTextSquatDuel": "Squat nuu feŋ",
+  "versusTextSquatDuelInfo": "Ka feere squat tɛi-tɛi ɓe ka pɛli kɛ segon 20 su. Kɛi ɓe a kɛɛ kɛ a lono fɔ. Nuu ɓe a kɛta ɓuri a baraa lee. Kana a pɛɛ, ka pulu.",
+  "versusTextStaring": "Nyai ɲa nuu feŋ",
+  "versusTextStaringInfo": "Ka feere ka nyai ɲa. Nuu ɓe a nyai kolo kuro loo seka file a pɛlɛi kula.",
+  "versusTextStart": "Pɛlɛ",
+  "versusTextTap": "KPƐƐ!",
+  "versusTextTapRace": "Kpɛɛ nuu feŋ",
+  "versusTextTapRaceInfo": "Pɛlɛ-nuu feere ka buto kpɛɛ nɔ a pɛli tɛi-tɛi segon 10 su. Nuu ɓe a point ɓuri a baraa lee.",
+  "versusTextThumbWar": "Yee finger-kɛtɛ nuu feŋ",
+  "versusTextThumbWarInfo": "Ka yee la tɔnɔ da ka nuu gbɛtɛ wɔ yee finger-kɛtɛ pila su kolo nɔ segon sawa.",
+  "versusTextTicTacToe": "Tatu pɛrɛ tɔnɔ",
+  "versusTextTicTacToeInfo": "Ka tɛi-tɛi. Sawa la pɛrɛ tɔnɔ su ɓe e baraa lee.",
+  "versusTextTrafficLight": "Bɛlɛ-gɛi wɔ nyai",
+  "versusTextTrafficLightInfo": "Noo nɔ kpōlē pulu, e buto kpɛɛ. Kpolu tai su kpɛɛ a nyɔmɔ, e pɛlɛi kula. Nuu ɓe a kpɛɛ tɛi ɓuri a baraa lee.",
+  "versusTextTurn": "Tai:",
+  "versusTextTwerkDuel": "Twerk nuu feŋ",
+  "versusTextTwerkDuelInfo": "Pɛlɛ-nuu feere twerk mala kuro kɛ. Team a nuu ɓe a mala nina kɛ ɓuri zeye. Nuu ɓe a fe wili, a fe kɛ.",
+  "versusTextVersus": "Nuu feŋ-nuu",
+  "versusTextVs": "VS",
+  "versusTextWanted": "Nuu ɓe a gee",
+  "versusTextWantedFind": "Gee",
+  "versusTextWantedInfo": "E pɛi zu kpolo 35 ɓe a ɓu a ma kpolo sawa ɓe a boloŋ ɲa. Nuu ɓe a sawa kɛlee ɲa file a baraa lee. Segon 20 pulu su, nuu ɓe a point ɓuri a baraa lee; point a tɔnɔ, kɛta.",
+  "versusTextWins": "baraa lee!",
+  "volumeTooltip": "Woo kɛtɛ",
+  "wait": "Noo…",
+  "webLoadGamesFailed": "Pɛlɛi-ŋai la fe pɛli. E connexion ɲa.",
+  "whatDoYouPreferUpper": "E ƁE ZEYE?",
+  "yoNuncaUpper": "ŊA FE TÁ KƐ NÍ",
+  "rewardShop_reorderPlayers": "Pɛlɛ-nuu-ŋai pɛlɛ tɛi gbei",
+  "rewardShop_statistics": "Pɛlɛi kɛta-ŋai",
+  "rewardShop_bottleGame": "Bɔɔ gɛi kɛ",
+  "rewardShop_playTime": "Pɛlɛi tai",
+  "rewardShop_features": "Kɛi-ŋai",
+  "gameStats_progress": "Pɛlɛi fɛlɛ",
+  "gameStats_activity": "Ŋa pɛlɛi kɛ nɔ ɓe?",
+  "gameStats_time": "Tai",
+  "gameStats_totalTime": "Tai kɛlee",
+  "gameStats_prompts": "Woo-ŋai",
+  "gameStats_gamesAndSpins": "Pɛlɛi-ŋai da gɛi kɛi-ŋai",
+  "gameStats_boardSpaces": "Pɛlɛi pɛi-ŋai",
+  "gameStats_group": "Ŋa team",
+  "gameStats_groupSize": "Team wɔ nuu kɛta",
+  "gameStats_groupPlayers": "Nuu ɓe ka pɛlɛi kɛ?",
+  "gameStats_averagePlayers": "Pɛlɛ-nuu-ŋai kɛta zu",
+  "gameStats_noData": "Data fe tá vé",
+  "gameStats_versusDraws": "Nuu feŋ-nuu kɛta",
+  "gameStats_versusMatches": "Nuu feŋ-nuu kala-ŋai pɛlɛi",
+  "gameStats_trackingNotice": "Kɛta nina-ŋai a la tɔɔ gbei nina ma nɔ fɛlɛ.",
+  "gameStats_spins": "Gɛi kɛi-ŋai",
+  "rouletteModeForFun": "Seka pɔɔ"
+}

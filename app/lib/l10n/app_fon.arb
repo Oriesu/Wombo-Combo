@@ -1,0 +1,589 @@
+{
+  "@@locale": "fon",
+  "achievementDescription_christmas_list_switch": "Trɔ ayihúntɔ́ ɖokpó sín Santa Claus tɔn vi dagbe lɛ mɛ yì vi nyanya lɛ mɛ, alo sín vi nyanya lɛ mɛ yì vi dagbe lɛ mɛ ɖò Nowɛ́lì hwenu.",
+  "achievementDescription_countdown_100": "Mɔ tẹ́nkpɔ́n 100 ɖò 3, 2, 1...! mɛ.",
+  "achievementDescription_countdown_300": "Mɔ tẹ́nkpɔ́n 300 ɖò 3, 2, 1...! mɛ.",
+  "achievementDescription_countdown_all": "Mɔ 3, 2, 1...! tɔn tẹ́nkpɔ́n lɛ bǐ.",
+  "achievementDescription_daredevil_100": "Mɔ tẹ́nkpɔ́n 100.",
+  "achievementDescription_daredevil_all": "Mɔ tẹ́nkpɔ́n lɛ bǐ.",
+  "achievementDescription_easter_eggs": "Mɔ kɔklozɛ̌ tɔ̀n adǎwɛ̀ ɖé wo ɣla ɖò Paki hwenu.",
+  "achievementDescription_filthy_rich": "Ɖò agun 1,000 ɖò hwenu ɖokpó mɛ.",
+  "achievementDescription_generic_321_played": "Hún 3, 2, 1...!",
+  "achievementDescription_generic_all_played": "Tẹ́nkpɔ́n ayihún tɔn ɖévoɖévo lɛ bǐ.",
+  "achievementDescription_generic_impostor_played": "Hún Flútɔ́ zi ɖokpó.",
+  "achievementDescription_generic_most_likely_played": "Hún Mɛ̌ wɛ a lìn ɖɔ...?",
+  "achievementDescription_generic_never_played": "Hún Un ma blo kpɔ́n ǎ.",
+  "achievementDescription_generic_teams_played": "Hún Gbɛ̀ lɛ sín tẹ́nkpɔ́n.",
+  "achievementDescription_generic_terrible_played": "Hún Tiatia sinyín lɛ.",
+  "achievementDescription_generic_truth_dare_played": "Hún Nugbo alo tẹ́nkpɔ́n.",
+  "achievementDescription_generic_versus_played": "Hún Ɖokpó kpó ɖokpó kpó zi ɖokpó.",
+  "achievementDescription_halloween_jokers": "Xlɛ́ Halloween tɔn Joker ɛnɛ lɛ sín agbalɛ́ akpá wè lɛ mɛ.",
+  "achievementDescription_horse_race_four_suits": "Ɖù ɖò agbalɛ́ tɔn akpá ɛnɛ lɛ, ɖokpó ɖokpó.",
+  "achievementDescription_horse_race_played": "Jɛ́ sɔ́ lɛ sín zinzin gɔmɛ.",
+  "achievementDescription_impostor_100": "Mɔ xóɖɔ mɛ ɖagbe lɛ tɔn 100 ɖévoɖévo ɖò Flútɔ́ mɛ.",
+  "achievementDescription_impostor_all": "Mɔ xóɖɔ mɛ dagbe lɛ tɔn bǐ ɖò Flútɔ́ mɛ.",
+  "achievementDescription_impostor_role_master": "Ɖù ɖò Flútɔ́ mɛ le mɛ dagbe, flútɔ́ kpó mɛ e wo ɣla kpó ɖò ayihúntɔ́ ɖokpó tɔn mɛ.",
+  "achievementDescription_minigame_explorer": "Hún ayihún kpɛví lɛ bǐ ɖò ayihún lɛ tɔn xexlẽ mɛ.",
+  "achievementDescription_most_likely_legend": "Mɔ Mɛ̌ wɛ a lìn ɖɔ...? tɔn biabia lɛ bǐ.",
+  "achievementDescription_never_100": "Mɔ xó 100 ɖò Un ma blo kpɔ́n ǎ mɛ.",
+  "achievementDescription_never_300": "Mɔ xó 300 ɖò Un ma blo kpɔ́n ǎ mɛ.",
+  "achievementDescription_never_500": "Mɔ xó 500 ɖò Un ma blo kpɔ́n ǎ mɛ.",
+  "achievementDescription_never_all": "Mɔ xó lɛ bǐ ɖò Un ma blo kpɔ́n ǎ mɛ.",
+  "achievementDescription_roulette_master_of_gambling": "Ɖù akwɛ́ e a ze ɖò rúlɛ́tì mɛ do 0 jí.",
+  "achievementDescription_roulette_place_your_bets": "Hún rúlɛ́tì zi ɖokpó.",
+  "achievementDescription_team_challenge_champion": "Mɔ gbɛ̀ lɛ sín tẹ́nkpɔ́n lɛ bǐ.",
+  "achievementDescription_terrible_decisions_expert": "Mɔ tiatia sinyín lɛ bǐ.",
+  "achievementDescription_truth_seeker": "Mɔ nugbo tɔn biabia lɛ bǐ.",
+  "achievementDescription_wombo_combo_champion": "Wu Wombo Combo tɔn ayihún ɖokpó.",
+  "achievementDescription_wombo_combo_geek": "Mɔ nǔtùntɔ́ lɛ tɔn biabia lɛ bǐ.",
+  "achievementEasterEgg": "Paki tɔn kɔklozɛ̌ e wo ɣla",
+  "achievementsCount": "{completed} sín {total} ɖò hun",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "achievementsLoadError": "Mi ma sɔ nu kpɔ́n nǔ e a ko blo lɛ ǎ.",
+  "achievementsLocked": "Ɖò sún",
+  "achievementsPlayUnavailable": "Google Play Games ma li ǎ. A sɔ nu kpɔ́n nǔ e a ko blo lɛ ɖò afí é.",
+  "achievementsRefreshProgress": "Wá kpɔ́n nǔ e a ko blo lɛ",
+  "achievementsTitle": "Nǔ e a ko blo lɛ",
+  "achievementsUnlocked": "Ɖò hun",
+  "achievementTitle_christmas_list_switch": "Nowɛ́lì: Vi dagbe alo vi nyanya?",
+  "achievementTitle_countdown_100": "3, 2, 1...!: Mɛ yɔyɔ",
+  "achievementTitle_countdown_300": "3, 2, 1...!: Nǔtùntɔ́",
+  "achievementTitle_countdown_all": "3, 2, 1...!: Mɛ ɖàxó",
+  "achievementTitle_daredevil_100": "Nugbo alo tẹ́nkpɔ́n: Mɛ e ma xɔ̀sù ǎ",
+  "achievementTitle_daredevil_all": "Nugbo alo tẹ́nkpɔ́n: Mɛ e ma xɔ̀sù ǎ II",
+  "achievementTitle_easter_eggs": "Paki: Kɔklozɛ̌ ɖítɔ́",
+  "achievementTitle_filthy_rich": "Akwɛ́tɔ́ ɖàxó",
+  "achievementTitle_generic_321_played": "3, 2, 1...!: Hwenu jɛ́ gɔmɛ",
+  "achievementTitle_generic_all_played": "Ayihún ɖítɔ́",
+  "achievementTitle_generic_impostor_played": "Flútɔ́: Wo lìn bo ɖò jí towe",
+  "achievementTitle_generic_most_likely_played": "Mɛ̌ wɛ a lìn ɖɔ...?: Tiatia títɔ́",
+  "achievementTitle_generic_never_played": "Un ma blo kpɔ́n ǎ: Nukíkó títɔ́",
+  "achievementTitle_generic_teams_played": "Gbɛ̀ lɛ sín tẹ́nkpɔ́n: Gbɛ̀ tɔn ayihúntɔ́",
+  "achievementTitle_generic_terrible_played": "Tiatia sinyín: Tiatia sinyín ɖé",
+  "achievementTitle_generic_truth_dare_played": "Nugbo alo tẹ́nkpɔ́n: Hwenu towe",
+  "achievementTitle_generic_versus_played": "Ɖokpó kpó ɖokpó kpó: Xwéwú títɔ́",
+  "achievementTitle_halloween_jokers": "Joker ɛnɛ lɛ ɖò ayikúngban tɔn vivɔnu",
+  "achievementTitle_horse_race_four_suits": "Sɔ́ lɛ sín zinzin: Agbalɛ́ akpá ɛnɛ",
+  "achievementTitle_horse_race_played": "Sɔ́ lɛ sín zinzin: Gɔmɛ",
+  "achievementTitle_impostor_100": "Flútɔ́: Flútɔ́ ɖàxó",
+  "achievementTitle_impostor_all": "Flútɔ́: Mɛ ɖàxó",
+  "achievementTitle_impostor_role_master": "Azɔ́ lɛ bǐ tɔn gan",
+  "achievementTitle_minigame_explorer": "Ayihún kpɛví lɛ ɖítɔ́",
+  "achievementTitle_most_likely_legend": "Mɛ̌ wɛ a lìn ɖɔ...?: Mɛ ɖàxó",
+  "achievementTitle_never_100": "Un ma blo kpɔ́n ǎ: Mɛ yɔyɔ",
+  "achievementTitle_never_300": "Un ma blo kpɔ́n ǎ: Ayihúntɔ́",
+  "achievementTitle_never_500": "Un ma blo kpɔ́n ǎ: Nǔtùntɔ́",
+  "achievementTitle_never_all": "Un ma blo kpɔ́n ǎ: Mɛ ɖàxó",
+  "achievementTitle_roulette_master_of_gambling": "Rúlɛ́tì: Akwɛ́ ayihún tɔn gan",
+  "achievementTitle_roulette_place_your_bets": "Rúlɛ́tì: Ze akwɛ́ do",
+  "achievementTitle_team_challenge_champion": "Gbɛ̀ lɛ sín tẹ́nkpɔ́n tɔn ɖùtɔ́",
+  "achievementTitle_terrible_decisions_expert": "Tiatia sinyín lɛ tɔn nǔtùntɔ́",
+  "achievementTitle_truth_seeker": "Nugbo alo tẹ́nkpɔ́n: Nugbo ɖítɔ́",
+  "achievementTitle_wombo_combo_champion": "Wombo Combo tɔn ɖùtɔ́",
+  "achievementTitle_wombo_combo_geek": "Wombo Combo tɔn nǔtùntɔ́",
+  "add": "Kpe ɖe jí",
+  "addNamesHint": "Kpe nkɔ lɛ ɖe jí",
+  "addNamesUnlockModes": "Kpe ayihúntɔ́ lɛ ɖe jí bo hun ayihún, tẹ́nkpɔ́n kpó biabia ɖévò lɛ kpó",
+  "adultWarning": "Azɔ́wúnú é tɔn xó lɛ ɖò mɛɖàxó kpó ahan kpó nu. É nyí nú mɛɖàxó lɛ kɛdɛ.",
+  "appearanceApply": "Blo e",
+  "appearanceBlue": "Blú",
+  "appearanceButton": "Gbɛ̀kún {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "appearanceDarkMode": "Nǔkpɔ́n xúxú",
+  "appearanceEventInterface": "Azǎ tɔn nǔkpɔ́n",
+  "appearanceGreen": "Amɛ̌",
+  "appearanceInvalidColor": "Wɛn kpó wǐ kpó ma yí ǎ.",
+  "appearanceLightColor": "Nǔkpɔ́n wɛn",
+  "appearanceNormalOnly": "É na blo azɔ́ ɖò nǔkpɔ́n ɖagbe mɛ kɛdɛ; azǎ lɛ na hɛn awò yetɔn lɛ.",
+  "appearanceRed": "Vɔ̀",
+  "appearanceTitle": "Nǔkpɔ́n",
+  "appStartupFailed": "Mi ma sɔ nu jɛ́ Wombo Combo gɔmɛ ǎ.\n{error}",
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "back": "Lɛ godo",
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "betOnWinningHorse": "Ze akwɛ́ do sɔ́ e a lìn ɖɔ na ɖù jí",
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "blueTeam": "Gbɛ̀ blú",
+  "bugReportAdditionalInfoHint": "Étɛ́ jɛ? Étɛ́ a lìn ɖɔ na jɛ?",
+  "bugReportAdditionalInfoLabel": "Xó ɖévò lɛ",
+  "bugReportCategoryFunctionality": "Azɔ́",
+  "bugReportCategoryOther": "Nǔ ɖévò",
+  "bugReportCategoryTranslation": "Gbèglɔ̀glɔ̀",
+  "bugReportDiagnosticsNote": "Azɔ́wúnú é na kpe xó azɔ́ tɔn, e ɖò nukúnkún é mɛ, ɖe xó ɔ́ jí asiɖéé. É ma na kpe ayihúntɔ́ lɛ tɔn nkɔ lɛ ɖe jí ǎ.",
+  "bugReportSend": "Sɛ́ xó ɔ́",
+  "bugReportSendFailed": "Mi ma sɔ nu sɛ́ xó ɔ́ ǎ",
+  "bugReportSendFailedCopied": "Mi ma sɔ nu sɛ́ ɛ́ ǎ. Mi ko kɔ xó ɔ́ do nǔhìnɖó",
+  "bugReportSending": "Xó ɔ́ ɖò sɛ́sɛ́ mɛ…",
+  "bugReportSent": "Xó ɔ́ ko yì ganji",
+  "bugReportTitle": "Ɖɔ vodada ɖé",
+  "bugReportTypeLabel": "Vodada tɔn akpá",
+  "cellChallengeTitle": "Tẹ́nkpɔ́n",
+  "cellGeekQuestionTitle": "Nǔtùntɔ́ tɔn biabia",
+  "cellLabel": "Té:",
+  "cellNumber": "Té {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "Wo nɔ́ hɛn nǔ e mi trɔ lɛ ɖo asiɖéé",
+  "choose": "Tia:",
+  "christmasGoodTeam": "Vi dagbe lɛ",
+  "christmasNaughtyTeam": "Vi nyanya lɛ",
+  "congratulations": "Kú do azɔ́!",
+  "continueButton": "Zɔ yì nukɔn",
+  "currentPlayers": "Ayihúntɔ́ lɛ ɖò afi é ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dareUpper": "TẸ́NKPƆ́N",
+  "deck": "Agbalɛ́ tɔn akpá",
+  "deckCards": "{count, plural, =0{agbalɛ́ 0} =1{agbalɛ́ 1} other{agbalɛ́ {count}}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "discards": "Agbalɛ́ e wo jo lɛ",
+  "drawCard": "Yí agbalɛ́ ɖé",
+  "duplicateName": "Nkɔ é ko li",
+  "empty": "Nú aɖěke meli ǎ",
+  "enterName": "Ɖe kú bo wlan nkɔ ɖé",
+  "everyoneWins": "Mɛ lɛ bǐ ɖù!",
+  "firstPlayer": "Ayihúntɔ́ títɔ́",
+  "fortuneWheel": "Ayihún tɔn sɛ́",
+  "game321Drink": "3, 2, 1...!",
+  "gameBoardNotConfigured": "Vodada: Wo ma ɖo ayihún tɔn agbalɛ́ ɔ́ tegbe ǎ",
+  "gameDrinkRoulette": "Rúlɛ́tì",
+  "gameHorseRace": "Sɔ́ lɛ sín zinzin",
+  "gameImpostor": "Flútɔ́",
+  "gameMostLikely": "Mɛ̌ wɛ a lìn ɖɔ...?",
+  "gameTerribleDecisions": "Tiatia sinyín lɛ",
+  "gameTruthDare": "Nugbo alo tẹ́nkpɔ́n",
+  "gameWomboCombo": "Wombo Combo",
+  "gameYoNunca": "Un ma blo kpɔ́n ǎ",
+  "homeWidgetFirstLaunch": "Hun azɔ́wúnú ɔ́ zi ɖokpó bɔ widget ní bló azɔ́",
+  "horseRaceProgressA11y": "{suit}: akpá {position} sín {total} mɛ",
+  "@horseRaceProgressA11y": {
+    "placeholders": {
+      "suit": {
+        "type": "String"
+      },
+      "position": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextAllImpostorsFound": "Wo ko mɔ flútɔ́ lɛ bǐ!",
+  "impostorTextAtLeastThree": "Ayihúntɔ́ 3 alo hú hiã.",
+  "impostorTextBeginDiscussion": "Jɛ́ xó ɔ́ ɖɔɖɔ́ gɔmɛ",
+  "impostorTextChooseElimination": "Tia mɛ e a na ɖe ɖa. A ma sɔ nu tia weɖéé ǎ.",
+  "impostorTextConfirmVote": "Jɛ́gbe do vɔ́ti ɔ́ nu",
+  "impostorTextDescribeWords": "Ɖɔ nǔ do xó lɛ nu, mà ɖɔ xó lɛ ɖée ǎ. Ɖi mɛ e ɖò flúflú mɛ.",
+  "impostorTextEliminatedPlayer": "Ayihúntɔ́ e wo ɖe ɖa",
+  "impostorTextEveryonesRoles": "Mɛ ɖokpó ɖokpó tɔn azɔ́",
+  "impostorTextFinishRevealRoles": "Wu bo xlɛ́ azɔ́ lɛ",
+  "impostorTextFirstToSpeak": "Mɛ e na ɖɔ xó títɔ́",
+  "impostorTextGameOver": "Ayihún ɔ́ vɔ́",
+  "impostorTextHideCard": "Ɣla agbalɛ́ ɔ́",
+  "impostorTextImpostor": "Flútɔ́",
+  "impostorTextImpostorCard": "We wɛ nyí flútɔ́. Ma jo mɛ aɖeke ní tuun ǎ!",
+  "@impostorTextImpostorCard": {
+    "description": "Social deduction / bluffing game: the impostor must avoid being recognized by other players. 'Blend in' means act inconspicuously, not physically mix substances."
+  },
+  "impostorTextImpostorCounter": "Flútɔ́ lɛ (xóɖɔ aɖeke meli na yé ǎ)",
+  "impostorTextImpostorsWin": "Flútɔ́ lɛ sín xexlẽ sɔgbe kpó ayihúntɔ́ e nɔ̀ lɛ sín tɔn kpó alo e hú yé.",
+  "impostorTextKeyWords": "Xóɖɔ titɛ́ lɛ",
+  "impostorTextKeyWordsInfo": "Xóɖɔ titɛ́ ɖokpó kɛdɛ na mɛ dagbe wè (sɛ́ ɖe atɔ̀n). Wo na má xóɖɔ lɛ: ayihúntɔ́ ɖokpó ɖokpó na yí agbalɛ́ ɖokpó kɛdɛ.",
+  "impostorTextManualVotingInfo": "Miɖée ní tia le mi na vɔ́ti ɖe gbɔn. Azɔ́wúnú ɔ́ ma na kplé vɔ́ti lɛ ǎ.",
+  "impostorTextMultipleRounds": "Vɔ́ti tɔn nukíkó gègé",
+  "impostorTextMultipleRoundsInfo": "Mǐ ní lɛ bloe kaka bɔ mǐ na mɔ flútɔ́ lɛ bǐ alo yé sín xexlẽ na sɔgbe kpó ayihúntɔ́ ɖevó e nɔ̀ lɛ sín tɔn kpó.",
+  "impostorTextNewGame": "Ayihún yɔyɔ",
+  "impostorTextNextPlayer": "Ayihúntɔ́ e na wá",
+  "impostorTextNextRound": "Nukíkó e na wá",
+  "impostorTextPassTo": "Ze e na",
+  "impostorTextPassVoter": "Ze tɛ́lɛ́fɔ́nù ɔ́ na mɛ e na vɔ́ti. Ma jo mɛ ɖevó ní kpɔ́n tiatia ɔ́ ǎ.",
+  "impostorTextPlayerCount": "Ayihúntɔ́ {count}",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRegular": "Mɛ dagbe",
+  "impostorTextRevealCard": "Xlɛ́ agbalɛ́ ɔ́",
+  "impostorTextRoleLimits": "Flútɔ́ lɛ: yé na jɛ́ ayihúntɔ́ lɛ sín akpaɖo gbɛ̀ ǎ. Flútɔ́ kpó mɛ ɣlagla lɛ kpó: yé na sɔgbe akpaɖo alo kpɛví.",
+  "impostorTextRoleValue": "Azɔ́: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextRoundNumber": "Nukíkó {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextSecretCard": "Agbalɛ́ ɣlagla towe",
+  "impostorTextSecretVoting": "Vɔ́ti ɣlagla",
+  "impostorTextSecretVotingInfo": "Ayihúntɔ́ ɖokpó ɖokpó na vɔ́ti ɖò ɣla mɛ.",
+  "impostorTextSeeFinalResult": "Kpɔ́n nǔ e jɛ́ godo tɔn",
+  "impostorTextSetUpGame": "Ɖo ayihún ɔ́ tegbe",
+  "impostorTextShowCandidates": "Xlɛ́ mɛ e wo tia lɛ",
+  "impostorTextStartError": "Mi ma sɔ nu jɛ́ ayihún ɔ́ gɔmɛ ǎ. Kpɔ́n nǔ e mi ɖo lɛ.",
+  "impostorTextStartGame": "Jɛ́ ayihún gɔmɛ",
+  "impostorTextStartSecretVoting": "Jɛ́ vɔ́ti ɣlagla gɔmɛ",
+  "impostorTextTimeToGiveClues": "Hwenu ɔ́ ko wá nà ɖɔ xókpikpa lɛ!",
+  "impostorTextUndercover": "Mɛ ɣlagla",
+  "impostorTextUndercoverCounter": "Mɛ ɣlagla (xóɖɔ e nɔ̀ ɖi ɖevó)",
+  "impostorTextUndercoverInfo": "Ayihúntɔ́ ɣlagla na kpɔ́n xóɖɔ ɖevó, bɔ é ma na tuun azɔ́ tɔn ǎ.",
+  "impostorTextVoteAgain": "Lɛ vɔ́ti",
+  "impostorTextVotesCount": "Vɔ́ti {count}",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingComplete": "Vɔ́ti ɔ́ vɔ́.",
+  "impostorTextVotingResults": "Vɔ́ti tɔn nǔ e jɛ́",
+  "impostorTextVotingTie": "Yé sɔgbe: wo ma ɖe mɛ aɖeke ɖa ǎ.",
+  "lastPlayer": "Ayihúntɔ́ godo tɔn",
+  "managePlayers": "Ɖo ayihúntɔ́ lɛ tegbe",
+  "managePlayersButton": "Ɖo ayihúntɔ́ lɛ tegbe",
+  "manageTeam": "Ɖo gbɛ̀ ɔ́ tegbe",
+  "mostLikelyUpper": "MƐ̌ WƐ A LÌN ƉƆ...?",
+  "myBets": "Akwɛ́ ce e un ze do lɛ:",
+  "nameTooLong": "Nkɔ ɔ́ ma sɔ nu hú lɛta 15 ǎ",
+  "next": "E na wá",
+  "nextChallenge": "Tẹ́nkpɔ́n e na wá",
+  "nextPlayer": "Ayihúntɔ́ e na wá",
+  "noBetsYet": "Mɛ aɖeke ma ze akwɛ́ dokpɔn ǎ",
+  "noChanges": "NǓ AƉEKE MA TRƆ Ɛ̌",
+  "placeYourBets": "Mi ze akwɛ́ do!",
+  "playAgain": "Lɛ hún",
+  "playerNameHint": "Ayihúntɔ́ tɔn nkɔ",
+  "playersLabel": "Ayihúntɔ́ lɛ:",
+  "playersReady": "{count, plural, =1{ayihúntɔ́ 1 sɛ́ gɔmɛ} other{ayihúntɔ́ {count} sɛ́ gɔmɛ}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playerWon": "{player} ɖù ayihún ɔ́",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "preferenceTitle": "Étɛ́ a jlo hú?",
+  "previous": "E wá xó",
+  "privacyOptionsTooltip": "Tiatia ɣlagla lɛ",
+  "raceAboutToStart": "Zinzin ɔ́ na jɛ́ gɔmɛ gɔna!",
+  "redTeam": "Gbɛ̀ vɔ̀",
+  "rewardShop_balance": "Akwɛ́ e nɔ̀",
+  "rewardShop_billiards": "Biliyari tɔn bɔlu",
+  "rewardShop_bowling": "Bɔwlin tɔn nǔ",
+  "rewardShop_bunny": "Paki tɔn kpánkán",
+  "rewardShop_buy": "Flɛ̀",
+  "rewardShop_can": "Ahan vivi tɔn zɛ̆n",
+  "rewardShop_controller": "Ayihún tɔn ganwúnú",
+  "rewardShop_dart": "Xóxó tɔn atín",
+  "rewardShop_disco": "Dánsì tɔn bɔlu e nɔ́ hwlɛ́",
+  "rewardShop_fortuneWheel": "Ayihún tɔn sɛ́",
+  "rewardShop_gift": "Santa Claus",
+  "rewardShop_glass": "Kɔ́pù e nu aɖeke meli ǎ",
+  "rewardShop_heel": "Àfɔ̀ká ɖàxó",
+  "rewardShop_horse": "Sɔ́",
+  "rewardShop_ice": "Sìn fá tɔn akán",
+  "rewardShop_images": "Ayihúntɔ́ lɛ tɔn fɔtó",
+  "rewardShop_impostor": "Flútɔ́",
+  "rewardShop_joker": "Joker",
+  "rewardShop_linkedPlayers": "Jɔ ayihúntɔ́ lɛ kpóɖó",
+  "rewardShop_manualIcons": "Tia ayihúntɔ́ lɛ tɔn fɔtó",
+  "rewardShop_nextRefresh": "É na trɔ godo ɖò {time} mɛ",
+  "rewardShop_phone": "Tɛ́lɛ́fɔ́nù",
+  "rewardShop_pumpkin": "Kɔnɛ",
+  "rewardShop_soda": "Ahan vivi tɔn gò",
+  "rewardShop_title": "Asi nǔ e wo nɔ́ ná ɖò ayihún mɛ lɛ",
+  "rouletteBlack": "Wǐ",
+  "rouletteBlackUpper": "WǏ",
+  "rouletteColorResult": "Awò: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "rouletteColumnOne": "Gbɔ̀n 1",
+  "rouletteColumnThree": "Gbɔ̀n 3",
+  "rouletteColumnTwo": "Gbɔ̀n 2",
+  "rouletteEven": "Xexlẽ e wo sɔ nu má do wè jí",
+  "rouletteEvenUpper": "XEXLẼ E WO SƆ NU MÁ DO WÈ JÍ",
+  "rouletteFirstDozen": "12 títɔ́",
+  "rouletteGreen": "Amɛ̌",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteOdd": "Xexlẽ e wo ma sɔ nu má do wè jí ǎ",
+  "rouletteOddUpper": "XEXLẼ E WO MA SƆ NU MÁ DO WÈ JÍ Ɛ̌",
+  "roulettePayoutTwoToOne": "2 na 1",
+  "rouletteRed": "Vɔ̀",
+  "rouletteRedUpper": "VƆ̀",
+  "rouletteResult": "Rúlɛ́tì tɔn nǔ e jɛ́",
+  "rouletteSecondDozen": "12 wè godo",
+  "rouletteThirdDozen": "12 atɔ̀n godo",
+  "secondsRemaining": "segɔ̀n e nɔ̀ lɛ",
+  "skipTimer": "Yi nukɔn mà nɔ mɔ hwenu ǎ",
+  "spinRoulette": "Trɔ rúlɛ́tì ɔ́",
+  "startRace": "Jɛ́ zinzin gɔmɛ",
+  "startTimer": "Jɛ́ hwenu xexlẽ gɔmɛ",
+  "suitBastos": "Atín lɛ",
+  "suitCopas": "Kɔ́pù lɛ",
+  "suitEspadas": "Xwí lɛ",
+  "suitOros": "Akwɛ́ kpɛví lɛ",
+  "supportLicenses": "Wombo Combo jí",
+  "supportOnlineProjects": "A sɔ nu kpe ɖe jí ce bɔ azɔ́ ce lɛ ní nɔ ɖò intɛrnɛti jí!",
+  "supportOpenLinkFailed": "Mi ma sɔ nu hun gbɔ̀n ɔ́ ǎ.",
+  "supportOtherProjects": "Azɔ́ ɖévò lɛ",
+  "supportProjectTooltip": "Kpe ɖe jí azɔ́ ɔ́ tɔn",
+  "tapAnywhereToContinue": "Ka afi ɖěvo bo yì nukɔn",
+  "tapDiceToRoll": "Ka ayihún tɔn kpɛví ɔ́\nbo ju ɛ́",
+  "tapToSkip": "Ka bo yi nukɔn",
+  "teams": "Gbɛ̀ lɛ",
+  "thanksForPlaying": "A kú do Wombo Combo tɔn ayihún húnhún!",
+  "timeUp": "Hwenu ɔ́ vɔ́!",
+  "truthTitle": "Nugbo",
+  "truthUpper": "NUGBO",
+  "turnOf": "Hwenu na:",
+  "versusTextArmWrestle": "Àlɔ̀ tɔn xwéwú",
+  "versusTextArmWrestleInfo": "Mi ze àlɔ̀mí lɛ ɖo tɛ́bù e nɔ́ nɔ afima jí, hɛn miɖéé tɔn àlɔ̀ lɛ, bo tẹ́nkpɔ́n bo sɔ ayihúntɔ́ ɖevó ɔ́ sín àlɔ̀ do anyi. Tɔn kakabá nú mi kpá xá.",
+  "versusTextBetPrompt": "Mɛ̌ wɛ a lìn ɖɔ na ɖù? Mi ze akwɛ́ do!",
+  "versusTextBlackjack": "Blackjack",
+  "versusTextBlackjackHit": "Yí agbalɛ́ ɖevó",
+  "versusTextBlackjackInfo": "Ayihúntɔ́ ɖokpó ɖokpó na yí agbalɛ́ wè. Yí ɖevó alo tɔn. Mɛ e sín xexlẽ hú bo ma hú 21 ǎ na ɖù.",
+  "minigamesTitle": "Ayihún kpɛví lɛ",
+  "versusTextConnectFour": "Ɛnɛ ɖò gbɔ̀n ɖokpó jí",
+  "versusTextConnectFourInfo": "Jo ayihún tɔn nǔ ɖokpó do gbɔ̀n ɔ́ mɛ. Ze ɛnɛ do gbɔ̀n ɖokpó jí ɖò kataká, anyi alo é ɖò yɛ̌ mɛ bo na ɖù.",
+  "versusTextSlidingTicTacToe": "Atɔ̀n ɖò gbɔ̀n jí e wo nɔ́ trɔ́",
+  "versusTextSlidingTicTacToeInfo": "Mi ze nǔ atɔ̀n ɖokpó ɖokpó do, emegbe mi sɔ nu zɔ́n e yi té ɖevó zi 5 ɖokpó ɖokpó. Ze nǔ towe ɖokpó do té e mɛ nu aɖeke meli ǎ. Atɔ̀n ɖò gbɔ̀n ɖokpó jí na ɖù. Ne mɛ aɖeke ma ɖù ǎ ɔ́, mi sɔgbe godo zi 8 ɖokpó ɖokpó.",
+  "versusTextSelectPiece": "Tia nǔ ɖokpó",
+  "versusTextSelectDestination": "Tia té e nu aɖeke meli ǎ",
+  "versusTextBrisca": "Brisca",
+  "versusTextBriscaInfo": "Mɛ ɖokpó ɖokpó na yí agbalɛ́ atɔ̀n, nukíkó atɔ̀n. Agbalɛ́ e ɖò huhlɔn gègé hú ɔ́ na ɖù alo agbalɛ́ e ɖàxó hú ɖò akpá e jɛ́ gɔmɛ títɔ́ mɛ. Ɖùtɔ́ na jɛ́ nukíkó e na wá gɔmɛ.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Mɛ e ɖù nukíkó gègé hú ɔ́ na ɖù.",
+  "versusTextBriscaTrump": "Agbalɛ́ huhlɔn tɔn",
+  "versusTextBriscaShowHand": "Xlɛ́ agbalɛ́ ce lɛ",
+  "versusTextBriscaNextTrick": "Nukíkó e na wá",
+  "versusTextSecretSum": "Xexlẽ ɣlagla",
+  "versusTextSecretSumInfo": "Ayihúntɔ́ ɖokpó ɖokpó na tia xexlẽ sín 1 jí sɛ́ ɖe 3 ɖò ɣla mɛ, bo lìn xexlẽ e wo sɔ kpe ɖe jí ɖò 2 kpó 6 kpó tɛntin mɛ. Mɛ e lìn xexlẽ e kpá hú ɔ́ na ɖù. Ne yé sɔgbe ɔ́, mɛ aɖeke ma ɖù ǎ.",
+  "versusTextSecretNumber": "Xexlẽ ɣlagla",
+  "versusTextTotalGuess": "Lìn xexlẽ e wo kpe ɖe jí ɔ́",
+  "versusTextConfirmChoice": "Jɛ́gbe do e nu",
+  "versusTextBlackjackStand": "Tɔn",
+  "versusTextBoardMatch": "---- kpó ---- kpó na wú xwé ɖò **** mɛ",
+  "versusTextCard": "Agbalɛ́",
+  "versusTextCardMatch": "Agbalɛ́ e sɔgbe lɛ",
+  "versusTextCardMatchCorrect": "Ganji! +1",
+  "versusTextCardMatchFalse": "Vodada! -1",
+  "versusTextCardMatchInfo": "Kpɔ́n agbalɛ́ wè lɛ ɖò segɔ̀n 20 mɛ. Ne yé ɖò xexlẽ ɖokpó ɔ́, ka gbɛ̀kún towe nukɔn ayihúntɔ́ ɖevó ɔ́. Mɛ e ka ganji títɔ́ na yí agun 1; ne a ka e mà sɔgbe ǎ ɔ́, a na bu agun 1. Mɛ e ɖò agun gègé hú ɔ́ na ɖù.",
+  "versusTextCardMatchRound": "Wè ɖokpó",
+  "versusTextCardMatchTap": "YÉ SƆGBE!",
+  "versusTextCardRank": "xexlẽ",
+  "versusTextCell": "Té",
+  "versusTextClockPass": "Ze tɛ́lɛ́fɔ́nù ɔ́ na",
+  "versusTextClockRunning": "Wo ɣla hwenu ɔ́. Tɔn ɖe kpá segɔ̀n atɔ́n hú.",
+  "versusTextClockStart": "Jɛ́ hwenu xexlẽ gɔmɛ",
+  "versusTextClockStop": "TƆN!",
+  "versusTextClockTarget": "Nǔ e wo ɖo: 5.000 s",
+  "versusTextClover": "Trèfle",
+  "versusTextCoin": "Akwɛ́ kpɛví",
+  "versusTextCrown": "Xɔ́sú tɔn tagbe",
+  "versusTextDanceDuel": "Dánsì tɔn xwéwú",
+  "versusTextDanceDuelInfo": "Mi wè lɛ ní ɖú dánsì ɖò segɔ̀n 20 mɛ ɖò hàn ɖé alo davó ɖé gbɛ̀ ɔ́ tia jí. Mɛ ɖevó lɛ bǐ na tia ɖùtɔ́.",
+  "versusTextDiamond": "Diaman",
+  "versusTextDiceDuel": "Ayihún tɔn gbɛ̀kún kpɛví xwéwú",
+  "versusTextDiceDuelInfo": "Ayihúntɔ́ ɖokpó ɖokpó na ju ayihún tɔn kpɛví ɖokpó. Xexlẽ e ɖàxó hú ɔ́ na ɖù; ne yé sɔgbe ɔ́, mi sɔgbe.",
+  "versusTextDiceRoll": "Ju ayihún tɔn kpɛví ɔ́",
+  "versusTextDraw": "Mi sɔgbe!",
+  "versusTextEmptyCell": "nú meli ǎ",
+  "versusTextFaceDown": "Nukɔn ɖò anyi",
+  "versusTextFashionShow": "Awù dódó tɔn xwéwú",
+  "versusTextFashionShowInfo": "Mɛ ɖokpó ɖokpó ní zɔ́n nukɔn kpó nǔkpɔ́n yɔyɔ e ganji hú kpó. Mi ɖò segɔ̀n 20 ɖokpó ɖokpó. Gbɛ̀ ɔ́ na tia zɔzɔn e ganji hú.",
+  "versusTextFlexibilityDuel": "Wŭ e sɔ nu trɔ́ tɔn xwéwú",
+  "versusTextFlexibilityDuelInfo": "Nɔ̀ sɔ̀sɔ̀ mà sún afɔ̀sí lɛ ǎ bo tẹ́nkpɔ́n ka afɔví towe lɛ. Mɛ e sɛ́ ɖe té hú mà sún afɔ̀sí tɔn lɛ ǎ na ɖù. Ma blo huhlɔn gègé ǎ.",
+  "versusTextFloorRaceDuel": "Zinzin ɖò àyǐ mɛ",
+  "versusTextFloorRaceDuelInfo": "Ɖò àyǐ e ganji bɔ ewu meli ǎ jí, mi wè lɛ ní mlɔ anyi kpó àfɔ̀ lɛ ɖò ɖokpó, àlɔ̀ lɛ ɖò wŭ ɔ́ sín gbè lɛ. Nɔ zin yi té e mi ɖo ɖe kpá mà fɔ́n sɔ̀sɔ̀ ǎ. Mǐ tɔn nú wo kpá xá.",
+  "versusTextHeart": "Àhún",
+  "versusTextHigher": "Ɖàxó hú",
+  "versusTextHigherContinue": "Agbalɛ́ e na wá",
+  "versusTextHigherCorrect": "Ganji!",
+  "versusTextHigherLower": "Ɖàxó alo kpɛví hú",
+  "versusTextHigherLowerInfo": "Mǐ ní ze tɛ́lɛ́fɔ́nù ɔ́ ɖokpó godo ɖokpó. Ayihúntɔ́ ɖokpó ɖokpó na lìn ɖɔ agbalɛ́ e na wá ɔ́ ɖàxó alo kpɛví hú zi 5. As wɛ ɖàxó hú; mɛ e lìn ganji zi gègé hú ɔ́ na ɖù.",
+  "versusTextHigherPass": "Ze tɛ́lɛ́fɔ́nù ɔ́ na",
+  "versusTextHigherProgress": "Xexlẽ e a lìn",
+  "versusTextHigherReady": "Xlɛ́ agbalɛ́ ce",
+  "versusTextHigherWrong": "Ma sɔgbe ǎ!",
+  "versusTextHighFive": "Azɔ́ kabakabá tɔn xwéwú",
+  "versusTextHighFiveInfo": "Do àlɔ̀ lɛ nukɔn. Ayihúntɔ́ ɖokpó ɖokpó ɖò tẹ́nkpɔ́n atɔ̀n bo ka ayihúntɔ́ ɖevó tɔn àlɔ̀ nukɔn bɔ é na ɖe ɛ́ ɖa. Mi trɔ azɔ́ lɛ ɖò tẹ́nkpɔ́n ɖokpó ɖokpó godo.",
+  "versusTextJokeDuel": "Xó àkɔ́ nyanya lɛ tɔn xwéwú",
+  "versusTextJokeDuelInfo": "Mi ní ɖɔ xó àkɔ́ nyanya ɖokpó godo ɖokpó mà kɔ́ ǎ. Mɛ e kɔ́ títɔ́ na jɛ́. Ne mɛ aɖeke ma kɔ́ ǎ ɔ́, gbɛ̀ ɔ́ na tia xó àkɔ́ e na hɛn nukɔ́ wá hú.",
+  "versusTextLightFalseStart": "Vodada ɖò gɔmɛ",
+  "versusTextLightFinished": "É vɔ́",
+  "versusTextLightNoReaction": "Wo ma ka ɛ́ ǎ",
+  "versusTextLightNow": "YÌ!",
+  "versusTextLightPress": "KA!",
+  "versusTextLightWait": "TƆ̀N NƆ ANYI",
+  "versusTextLower": "Kpɛví hú",
+  "versusTextMatched": "sɔgbe",
+  "versusTextMemory": "Nǔflín",
+  "versusTextMemoryInfo": "Mɔ nǔ wè e sɔgbe lɛ. Nú a mɔ nǔ wè e sɔgbe ɔ́, a na hún nukíkó ɖevó.",
+  "versusTextObjectFlirtDuel": "Nǔ e ma ɖò gbɛ ǎ sín hwlɛn tɔn xwéwú",
+  "versusTextObjectFlirtDuelInfo": "Ayihúntɔ́ ɖokpó ɖokpó na ɖɔ xó dagbe yɔyɔ bo kpe ɖe jí nǔ e ma ɖò gbɛ ǎ tɔn, le atɔ́n alo kuzɛn. Gbɛ̀ ɔ́ na tia azɔ́ e na hɛn nukɔ́ wá hú.",
+  "versusTextOddsEvens": "Xexlẽ e wo má do wè jí alo e wo ma má ǎ",
+  "versusTextOddsEvensInfo": "Tia xexlẽ e wo sɔ nu má do wè jí alo e wo ma sɔ nu má ǎ, emegbe mi wè lɛ ní xlɛ́ alɔví sín 0 jí sɛ́ ɖe 5 ɖò hwenu ɖokpó mɛ. Kpe yé ɖe jí bo mɔ ɖùtɔ́.",
+  "versusTextParanormalStoryDuel": "Jɔ̀jɔ̀ tɔn xó yàhwɛ́ lɛ",
+  "versusTextParanormalStoryDuelInfo": "Ayihúntɔ́ ɖokpó ɖokpó na ɖɔ jɔ̀jɔ̀ tɔn xó ɖe nu wo nɔ́ hun hú alo xó e ɖò ɣla mɛ. Gbɛ̀ ɔ́ na tia xó e na hɛn nǔwú wá hú.",
+  "versusTextPerfectTimer": "Hwenu xexlẽ tɔn azɔ́wúnú dagbe",
+  "versusTextPerfectTimerInfo": "Ayihúntɔ́ ɖokpó ɖokpó na tɔn hwenu xexlẽ tɔn azɔ́wúnú ɣlagla ɖò 5.000 segɔ̀n kpá hú. Mi ze tɛ́lɛ́fɔ́nù ɔ́ ɖokpó godo ɖokpó. Mɛ e sɛ́ ɖe xexlẽ ɔ́ kpá hú ɔ́ na ɖù.",
+  "versusTextPoker": "Poker agbalɛ́ 5 tɔn",
+  "versusTextPokerDraw": "Jɛ́gbe do agbalɛ́ lɛ nu",
+  "versusTextPokerIntro": "Ayihúntɔ́ ɖokpó ɖokpó na yí agbalɛ́ atɔ̀n bo sɔ nu trɔ́ sɛ́ ɖe atɔ̀n. Agbalɛ́ e ganji hú lɛ na ɖù. Mi ze tɛ́lɛ́fɔ́nù ɔ́ ɖokpó godo ɖokpó.",
+  "versusTextPokerPass": "Ze tɛ́lɛ́fɔ́nù ɔ́ na ayihúntɔ́ e wo yɔ nkɔ tɔn. É ɖokpó kɛdɛ na kpɔ́n agbalɛ́ tɔn lɛ.",
+  "versusTextPokerReveal": "Xlɛ́ agbalɛ́ ce lɛ",
+  "versusTextPokerSelection": "Tia agbalɛ́ atɔ̀n alo kpɛví bo trɔ́ alo nɔ̀ kpó agbalɛ́ atɔ̀n lɛ bǐ kpó.",
+  "versusTextPong": "Retro Pong",
+  "versusTextPongField": "Pong ɖò tɛ́lɛ́fɔ́nù sɔ̀sɔ̀ jí. Trɔ́ ayihúnyíyí tɔn atín e ɖò jí alo anyi yì xwé ɖevó ɖe.",
+  "versusTextPongInfo": "Ayihúntɔ́ ɖokpó ɖokpó na zɔ́n atín e ɖò tɛ́lɛ́fɔ́nù tɔn xwé. Mɛ e mɔ agun 3 títɔ́ na ɖù.",
+  "versusTextPrecision": "Tegbete",
+  "versusTextPrecisionAttempt": "Tẹ́nkpɔ́n",
+  "versusTextPrecisionInfo": "Ayihúntɔ́ ɖokpó ɖokpó na tɔn nǔ e ɖò zɔ̀nzɔ̀ mɛ tɔn ɖe kpá tɛntin ɔ́ hú. Mi ɖò tẹ́nkpɔ́n atɔ̀n ɖokpó ɖokpó ɖò segɔ̀n 15 mɛ. Tẹ́nkpɔ́n ɖokpó ɖokpó na hɛn agun 100 sɛ́; mɛ e ɖò agun hú ɔ́ na ɖù.",
+  "versusTextPrecisionLast": "Tẹ́nkpɔ́n godo tɔn",
+  "versusTextPrecisionPoints": "agun",
+  "versusTextPrecisionStop": "TƆN!",
+  "versusTextPrecisionTarget": "Tɔn nǔ e ɖò zɔ̀nzɔ̀ mɛ ɖò tɛntin",
+  "versusTextPushUpDuel": "Àlɔ̀ jí fɔnfɔn tɔn xwéwú",
+  "versusTextPushUpDuelInfo": "Mi wè lɛ ní fɔ́n do àlɔ̀ jí bo lɛ yì anyi zi gègé ɖò segɔ̀n 20 mɛ. Xlẽ e mi blo ganji lɛ kɛdɛ; xexlẽ e ɖàxó hú na ɖù. Tɔn nú mi kpá xá.",
+  "versusTextRockPaper": "Awɛ̌, wémá, àtǎ",
+  "versusTextRockPaperInfo": "Ne mi xlẽ sɛ́ ɖe atɔ̀n ɔ́, mi wè lɛ ní xlɛ́ awɛ̌, wémá alo àtǎ. Mɛ e ɖù gègé hú ɖò zi atɔ̀n mɛ ɔ́ na ɖù.",
+  "versusTextSpade": "Pique",
+  "versusTextSquatDuel": "Afɔ̀sí súsún tɔn xwéwú",
+  "versusTextSquatDuelInfo": "Mi wè lɛ ní sún afɔ̀sí lɛ bo lɛ fɔ́n zi gègé ɖò segɔ̀n 20 mɛ. Xlẽ nǔ e mi blo ganji lɛ kɛdɛ; xexlẽ e ɖàxó hú na ɖù. Tɔn nú mi kpá xá.",
+  "versusTextStaring": "Nukún kíkpɔ́n tɔn xwéwú",
+  "versusTextStaringInfo": "Mi kpɔ́n miɖéé ɖò nukún mɛ. Mɛ e sún nukún alo kɔ́ títɔ́ ɔ́ na jɛ́.",
+  "versusTextStart": "Jɛ́ gɔmɛ",
+  "versusTextTap": "KA!",
+  "versusTextTapRace": "Gbɛ̀kún kíkà tɔn zinzin",
+  "versusTextTapRaceInfo": "Ayihúntɔ́ wè lɛ ɖokpó ɖokpó na ka gbɛ̀kún tɔn kabakabá ɖò segɔ̀n 10 mɛ. Mɛ e ɖò agun gègé hú ɔ́ na ɖù.",
+  "versusTextThumbWar": "Alɔví ɖàxó tɔn xwéwú",
+  "versusTextThumbWarInfo": "Gbɛ̀ miɖéé tɔn àlɔ̀ lɛ bo tẹ́nkpɔ́n hɛn alɔví ɖàxó ɖevó ɔ́ do anyi ɖò segɔ̀n atɔ̀n mɛ.",
+  "versusTextTicTacToe": "Atɔ̀n ɖò gbɔ̀n ɖokpó jí",
+  "versusTextTicTacToeInfo": "Mi ze ayihún tɔn nǔ lɛ do ɖokpó godo ɖokpó. Ze atɔ̀n do gbɔ̀n ɖokpó jí bo na ɖù.",
+  "versusTextTrafficLight": "Ali tɔn ahun",
+  "versusTextTrafficLightInfo": "Nɔ anyi kaka bɔ ahun amɛ̌ na wá, emegbe ka gbɛ̀kún towe. Nú a ka e hwenu ahun ɔ́ vɔ̀ ɔ́, a blo vodada ɖò gɔmɛ bo na jɛ́. Mɛ e blo kabakabá hú ɔ́ na ɖù.",
+  "versusTextTurn": "Hwenu:",
+  "versusTextTwerkDuel": "Twerk tɔn xwéwú",
+  "versusTextTwerkDuelInfo": "Mi wè lɛ ní ɖú twerk hwenu kpɛví. Gbɛ̀ ɔ́ na tia mɛ e ɖú yɔyɔ hú. Mɛ e ma jlo ǎ ma hiã é ni blo e ǎ.",
+  "versusTextVersus": "Ɖokpó kpó ɖokpó kpó",
+  "versusTextVs": "VS",
+  "versusTextWanted": "Nǔɖíɖí",
+  "versusTextWantedFind": "Ɖi",
+  "versusTextWantedInfo": "Mɔ fɔtó atɔ̀n e sɔgbe ɖò fɔtó 35 e ɖò zɔ̀nzɔ̀ mɛ lɛ tɛntin ɖò xwé towe. Mɛ e mɔ yé atɔ̀n bǐ títɔ́ ɔ́ na ɖù. Segɔ̀n 20 godo, mɛ e ɖò agun gègé hú ɔ́ na ɖù; ne yé sɔgbe ɔ́, yé sɔgbe.",
+  "versusTextWins": "ɖù!",
+  "volumeTooltip": "Xó tɔn huhlɔn",
+  "wait": "Nɔ anyi...",
+  "webLoadGamesFailed": "Mi ma sɔ nu mɔ ayihún lɛ ǎ. Kpɔ́n intɛrnɛti towe tɔn gbɔn ɔ́.",
+  "whatDoYouPreferUpper": "ÉTƐ́ A JLO HÚ?",
+  "yoNuncaUpper": "UN MA BLO KPƆ́N Ɛ̌",
+  "rewardShop_reorderPlayers": "Trɔ ayihúntɔ́ lɛ tɔn tɔ́ntɔ́",
+  "rewardShop_statistics": "Ayihún tɔn xexlẽ lɛ",
+  "rewardShop_bottleGame": "Trɔ gò",
+  "rewardShop_playTime": "Ayihún tɔn hwenu",
+  "rewardShop_features": "Azɔ́ lɛ",
+  "gameStats_progress": "Ayihún tɔn nukɔnyiyi",
+  "gameStats_activity": "Un ɖò ayihún hún gègé nabí?",
+  "gameStats_time": "Hwenu",
+  "gameStats_totalTime": "Hwenu bǐ",
+  "gameStats_prompts": "Biabia kpó tẹ́nkpɔ́n lɛ kpó",
+  "gameStats_gamesAndSpins": "Ayihún kpó trɔtrɔ́ lɛ kpó",
+  "gameStats_boardSpaces": "Ayihún tɔn té lɛ",
+  "gameStats_group": "Gbɛ̀ ce",
+  "gameStats_groupSize": "Gbɛ̀ ɔ́ sín ɖàxó",
+  "gameStats_groupPlayers": "Mɛ̌ wɛ a nɔ hún kpóɖó?",
+  "gameStats_averagePlayers": "Ayihúntɔ́ lɛ sín xexlẽ tɛntin tɔn",
+  "gameStats_noData": "Xó aɖeke meli ǎ haɖe",
+  "gameStats_versusDraws": "Ɖokpó kpó ɖokpó kpó tɔn sɔgbe lɛ",
+  "gameStats_versusMatches": "Ayihún lɛ ɖò Ɖokpó kpó ɖokpó kpó tɔn akpá lɛ mɛ",
+  "gameStats_trackingNotice": "Xexlẽ yɔyɔ lɛ tɔn hinhɛn do na jɛ́ gɔmɛ sín trɔtrɔ́ é mɛ.",
+  "gameStats_spins": "Trɔtrɔ́ lɛ",
+  "rouletteModeForFun": "Nú ayajɛ"
+}

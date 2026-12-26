@@ -1,0 +1,73 @@
+{
+  "@@locale": "vmw",
+  "achievementDescription_wombo_combo_bottoms_up": "Mphwanye mikoho sootheene sa owurya.",
+  "achievementDescription_wombo_combo_rulebook": "Mphwanye malamulo otheene.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Mmalihe yoowurya",
+  "achievementTitle_wombo_combo_rulebook": "Livro ya malamulo a Wombo Combo",
+  "boardModeNormal": "Waattamela",
+  "boardModeWithAlcohol": "Ni soowurya soolipa",
+  "cellRuleTitle": "Nlamulo",
+  "cheers": "Saúde 🍻",
+  "communistRoundContent": "ROUND YA COMUNISTA ☭, vakhala wiira mutthu mmosa a othweela ohaana owurya, atthu otheene awurye",
+  "communistRoundTitle": "ROUND YA COMUNISTA!",
+  "drinkActionTitle": "Mwurye!",
+  "drinkForEachMissing": "Mwurye trago emosa wa khula nsu muuhiniphwanya anyu",
+  "drinkingRules": "Malamulo a owurya",
+  "drinksHidalgos": "{count, plural, =1{MWURYE EKOPHO 1} other{MWURYE IKOPHO {count}}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{MWURYE TRAGO 1} other{MWURYE TRAGOS {count}}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Mwurye!",
+  "everyoneDrinks": "Atthu otheene awurye!",
+  "everyoneFinishesDrink": "Atthu otheene amalihe soowurya saya!",
+  "frikiQuestionPenalty": "Mutthu ohinwerya ohimya nimo wala ohokolowa nimo amalihe yoowurya awe",
+  "hidalgoCount": "{count, plural, =1{ekopho 1} other{ikopho {count}}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "Nikhuuru ninxinttiwa ninwurya",
+  "preferenceExplanation": "Atthu otheene yaakhule, atthu vakhaani awurye",
+  "selectedPlayerDrinks": "Mutthu oothanliwa awurye",
+  "sipCount": "{count, plural, =1{trago 1} other{tragos {count}}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "Atthu aapanke etthu eyo wala anapankeliwe etthu eyo awurye! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{OXINTTE EKOPHO 1 WA OVAHA} other{OXINTTE IKOPHO {count} WA OVAHA}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{OXINTTE TRAGO 1 WA OVAHA} other{OXINTTE TRAGOS {count} WA OVAHA}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rouletteModeShots": "Shots"
+}

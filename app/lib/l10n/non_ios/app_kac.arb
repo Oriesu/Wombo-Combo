@@ -1,0 +1,73 @@
+{
+  "@@locale": "kac",
+  "achievementDescription_wombo_combo_bottoms_up": "Lu na ga ni yawng hpe tam mu u.",
+  "achievementDescription_wombo_combo_rulebook": "Tara ni yawng hpe tam mu u.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Ngut hkra lu u",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo a tara laika",
+  "boardModeNormal": "Nhtoi yawng zawn",
+  "boardModeWithAlcohol": "Si lu ai hte",
+  "cellRuleTitle": "Tara",
+  "cheers": "Kabu hkra lu mu 🍻",
+  "communistRoundContent": "COMMUNIST LANG ☭, ginsup ai wa langai lu ra yang yawng lu na",
+  "communistRoundTitle": "COMMUNIST LANG!",
+  "drinkActionTitle": "Lu u!",
+  "drinkForEachMissing": "N chye ai lang shagu lu u",
+  "drinkingRules": "Lu na tara ni",
+  "drinksHidalgos": "{count, plural, =1{GAWM 1 NGUT HKRA LU U} other{GAWM {count} NGUT HKRA LU U}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{LANG 1 LU U} other{LANG {count} LU U}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Lu u!",
+  "everyoneDrinks": "Yawng lu mu!",
+  "everyoneFinishesDrink": "Yawng tinang a gawm kaw nga ai yawng lu mu!",
+  "frikiQuestionPenalty": "Ga n tam lu ai wa shing n rai bai tsun ai wa gaw shi a gawm ngut hkra lu ra ai",
+  "hidalgoCount": "{count, plural, =1{gawm 1} other{gawm {count}}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "Shum ai hpung lu na",
+  "preferenceExplanation": "Yawng htan mu, masha yawm ai hpung lu na",
+  "selectedPlayerDrinks": "Lata da ai ginsup ai wa lu na",
+  "sipCount": "{count, plural, =1{lang 1} other{lang {count}}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "Dai lam galaw yu sai shing n rai shi hpe galaw ya yu sai wa ni lu mu! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{GAWM 1 KAGA WA HPE JAW NA LU SAI} other{GAWM {count} KAGA WA HPE JAW NA LU SAI}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{LANG 1 KAGA WA HPE JAW NA LU SAI} other{LANG {count} KAGA WA HPE JAW NA LU SAI}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rouletteModeShots": "Shot ni"
+}

@@ -1,0 +1,73 @@
+{
+  "@@locale": "lua",
+  "achievementDescription_wombo_combo_bottoms_up": "Mona nkonko yonso ya kunua.",
+  "achievementDescription_wombo_combo_rulebook": "Mona mikenji yonso.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Mana dinua",
+  "achievementTitle_wombo_combo_rulebook": "Mukanda wa mikenji wa Wombo Combo",
+  "boardModeNormal": "Wa tshianana",
+  "boardModeWithAlcohol": "Ne maluvu",
+  "cellRuleTitle": "Mukenji",
+  "cheers": "Ku moyo 🍻",
+  "communistRoundContent": "TOUR WA KOMINISTE ☭, biwikala munayi umue udi ne bua kunua, bonso banuayi",
+  "communistRoundTitle": "TOUR WA KOMINISTE!",
+  "drinkActionTitle": "Nua!",
+  "drinkForEachMissing": "Nua bua tshintu tshionso tshiena umona to",
+  "drinkingRules": "Mikenji ya kunua",
+  "drinksHidalgos": "{count, plural, =1{NUA VERRE 1} other{NUA VERRE {count}}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{NUA GORGÉE 1} other{NUA GORGÉES {count}}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Nua!",
+  "everyoneDrinks": "Bonso banuayi!",
+  "everyoneFinishesDrink": "Bonso bamane dinua diabu!",
+  "frikiQuestionPenalty": "Muntu udi kayi mua kupeta diandamuna to anyi upingana diandamuna udi ne bua kumana dinua diende",
+  "hidalgoCount": "{count, plural, =1{verre 1} other{verre {count}}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "Tshisumbu tshijimija tshinua",
+  "preferenceExplanation": "Bonso bandamuna, bantu bakese banuayi",
+  "selectedPlayerDrinks": "Munayi musungule unua",
+  "sipCount": "{count, plural, =1{gorgée 1} other{gorgées {count}}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "Bantu benze kabualu aka anyi benzelabu kabualu aka banuayi! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{UPETA VERRE 1 WA KUPESHA} other{UPETA VERRE {count} YA KUPESHA}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{UPETA GORGÉE 1 WA KUPESHA} other{UPETA GORGÉES {count} YA KUPESHA}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rouletteModeShots": "Shot"
+}

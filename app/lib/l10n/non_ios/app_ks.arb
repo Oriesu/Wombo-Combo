@@ -1,0 +1,73 @@
+{
+  "@@locale": "ks",
+  "achievementDescription_wombo_combo_bottoms_up": "پیٚنٕکۍ سارِے چیلنج دریافت کَر۔",
+  "achievementDescription_wombo_combo_rulebook": "سارِے اصول دریافت کَر۔",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: گلاس خالی",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo اصولٕچ کتاب",
+  "boardModeNormal": "عام",
+  "boardModeWithAlcohol": "شرابہٕ سۭتۍ",
+  "cellRuleTitle": "اصول",
+  "cheers": "صحت باپتھ 🍻",
+  "communistRoundContent": "کمیونسٹ ٹرن ☭، اگر اَکِس کھِلاڑِ گژھِ پیٚن، سارِے پیَن",
+  "communistRoundTitle": "کمیونسٹ ٹرن!",
+  "drinkActionTitle": "سۄرُے چِہ!",
+  "drinkForEachMissing": "ہر غَلَط جواب باپتھ اَکھ گُٹ چِہ",
+  "drinkingRules": "پیٚنٕکۍ اصول",
+  "drinksHidalgos": "{count, plural, =1{1 گلاس چِہ} other{{count} گلاس چِہ}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{1 گُٹ چِہ} other{{count} گُٹ چِہ}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "چِہ!",
+  "everyoneDrinks": "سارِے پِیِو!",
+  "everyoneFinishesDrink": "سارِے پَنٕن گلاس خالی کٔرِو!",
+  "frikiQuestionPenalty": "یُس جواب نہٕ زانِ یا دُبارٕ وَنِ، سُہ کَرِ پنُن گلاس خالی",
+  "hidalgoCount": "{count, plural, =1{1 گلاس} other{{count} گلاس}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "ہارمٕژ ٹیم پیِہ",
+  "preferenceExplanation": "سارِے جواب دِن، کم تعدادٕ وٲلۍ پیَن",
+  "selectedPlayerDrinks": "ژارنہٕ آمُت کھِلاڑی پیِہ",
+  "sipCount": "{count, plural, =1{1 گُٹ} other{{count} گُٹ}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "یِمو یہِ کوٚر یا یِمَن سۭتۍ یہِ سپد تِم پیَن! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{وَٹنَس باپتھ 1 گلاس جیتان} other{وَٹنَس باپتھ {count} گلاس جیتان}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{وَٹنَس باپتھ 1 گُٹ جیتان} other{وَٹنَس باپتھ {count} گُٹ جیتان}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rouletteModeShots": "شاٹس"
+}
