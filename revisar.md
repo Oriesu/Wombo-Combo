@@ -290,7 +290,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          519
+          619
         ]
       ]
     },
@@ -2501,12 +2501,103 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 510,
       "original": "Tôi chưa bao giờ có danh sách phát có tên mà tôi sẽ xấu hổ khi đưa ra.",
       "propuesta": "Tôi chưa bao giờ có playlist với cái tên khiến mình ngại cho người khác xem."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 543,
+      "original": "Tôi chưa bao giờ sử dụng lò nướng để lưu trữ.",
+      "propuesta": "Tôi chưa bao giờ dùng lò nướng làm chỗ cất đồ."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 547,
+      "original": "Tôi chưa bao giờ sử dụng một từ mà ý nghĩa của nó không hoàn toàn rõ ràng với mục đích tỏ ra thông minh hơn.",
+      "propuesta": "Tôi chưa bao giờ dùng một từ mà mình chưa hiểu rõ nghĩa chỉ để tỏ ra thông minh."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 557,
+      "original": "Mình chưa bao giờ xem tóm tắt phim vì lười xem hết.",
+      "propuesta": "Tôi chưa bao giờ xem tóm tắt phim vì lười xem hết."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 562,
+      "original": "Tôi chưa bao giờ nôn hoặc tè lên bạn.",
+      "propuesta": "Tôi chưa bao giờ nôn hoặc tè lên người khác."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 567,
+      "original": "Tôi chưa bao giờ giúp bạn qua đêm với ai.",
+      "propuesta": "Tôi chưa bao giờ giúp bạn mình kiếm được người để hôn."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 583,
+      "original": "Tôi chưa bao giờ làm tình trong phòng tắm.",
+      "propuesta": "Tôi chưa bao giờ làm tình dưới vòi sen."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 584,
+      "original": "Tôi chưa bao giờ làm tình tư thế tư thế truyền giáo.",
+      "propuesta": "Tôi chưa bao giờ làm tình ở tư thế truyền thống."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 586,
+      "original": "Tôi chưa bao giờ làm tình khi thật sự không muốn.",
+      "propuesta": "Tôi chưa bao giờ làm tình khi không tự nguyện."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 594,
+      "original": "Tôi chưa bao giờ đăng ký phòng tập chỉ để tìm người qua đêm.",
+      "propuesta": "Tôi chưa bao giờ đăng ký phòng gym chỉ để tán tỉnh ai đó."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 595,
+      "original": "Tôi chưa bao giờ tham gia phòng tập thể dục và tôi đã đi ít hơn năm lần.",
+      "propuesta": "Tôi chưa bao giờ đăng ký phòng gym rồi đi tập chưa đến năm lần."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 596,
+      "original": "Tôi chưa bao giờ hối hận về người mình mất trinh cùng.",
+      "propuesta": "Tôi chưa bao giờ hối hận vì đã mất trinh với một người nào đó."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 607,
+      "original": "Tôi chưa bao giờ đi đâm vào cửa kính.",
+      "propuesta": "Tôi chưa bao giờ đâm sầm vào cửa kính."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 616,
+      "original": "Tôi chưa bao giờ tự làm mình bị cắt khi cạo lông vùng kín.",
+      "propuesta": "Tôi chưa bao giờ bị đứt da khi cạo lông vùng kín."
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    520
+    620
   ]
 }
 <!-- AUDIT-END -->
