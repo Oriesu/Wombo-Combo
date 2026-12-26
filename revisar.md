@@ -266,6 +266,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           413
         ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          79
+        ]
       ]
     },
     "non_ios": {}
@@ -578,12 +584,89 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 413,
       "original": "你受邀去参加聚会，必须带3样英文名称的首字母和你的英文名或姓名拼音首字母相同的东西。你会带什么？",
       "propuesta": "你受邀去参加聚会，必须带3样拼音首字母和你名字拼音首字母相同的东西。你会带什么？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 3,
+      "original": "如果是假装抢劫，你最不想把谁拉进来？",
+      "propuesta": "如果计划一场假想的抢劫，你最不想让谁加入？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 7,
+      "original": "谁最后进监狱？",
+      "propuesta": "谁最有可能最后进监狱？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 9,
+      "original": "谁最后跑去参加真人秀？",
+      "propuesta": "谁最有可能去参加真人秀？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 22,
+      "original": "谁最想念自己的对象？",
+      "propuesta": "谁最有可能想念自己的对象？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 23,
+      "original": "谁最有可能70岁了还很辣？",
+      "propuesta": "谁最有可能到了70岁还是最性感的那个？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 24,
+      "original": "谁最在意社交媒体的赞？",
+      "propuesta": "谁最有可能对社交平台上的点赞数着迷？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 56,
+      "original": "谁最有可能处男/处女到死？",
+      "propuesta": "谁最有可能到死都还是处男或处女？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 60,
+      "original": "谁最有可能聊天时完全不给别人说话？",
+      "propuesta": "谁最有可能聊天时完全不给别人说话的机会？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 67,
+      "original": "谁最晚失去处男/处女之身？",
+      "propuesta": "谁最有可能最晚破处？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 76,
+      "original": "谁最早结婚？",
+      "propuesta": "谁最有可能最早结婚？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 77,
+      "original": "谁最有可能出家当修女？",
+      "propuesta": "谁最有可能出家当尼姑？"
     }
   ],
   "siguiente": [
     "ios",
     "quienMasProbableFrases",
-    0
+    80
   ]
 }
 <!-- AUDIT-END -->
