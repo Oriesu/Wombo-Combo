@@ -288,7 +288,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          199
+          251
         ]
       ]
     },
@@ -3206,12 +3206,138 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 191,
       "original": "Bheka ---- emehlweni nishintshane nisho ama-line enu amahle e-rapper. Owokuqala ukuhleka noma ukubambeka uyahlulwa",
       "propuesta": "Bheka ---- emehlweni nishintshane nisho imigqa yenu ehamba phambili yezingoma ze-rap. Owokuqala ukuhleka noma ukubambeka uyahlulwa"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 201,
+      "original": "Grind-a nomdlali ongakwesokudla",
+      "propuesta": "Dansa nomdlali ongakwesokudla nithintane ngezinqe"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 203,
+      "original": "Cela ---- akushade ngendlela e-romantic kakhulu ongakwazi",
+      "propuesta": "Cela ---- akushade ngendlela yothando kakhulu ongakwazi"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 206,
+      "original": "Yehla ngezandla namadolo ukhonkothe njenge-puppy",
+      "propuesta": "Yehla ngezandla namadolo ukhonkothe njengomdlwane"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 208,
+      "original": "Balance-a ingilazi engenalutho ekhanda imizuzwana eyi-8",
+      "propuesta": "Beka ingilazi engenalutho ekhanda uyigcine ingawi imizuzwana eyisishiyagalombili"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 211,
+      "original": "Post-a isithombe sokugcina ku-gallery yakho ezinkundleni zokuxhumana",
+      "propuesta": "Faka isithombe sokugcina ku-gallery yakho ku-Instagram"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 212,
+      "original": "Hlala nge-underwear yakho kuphela bese UYAGIJIMA!",
+      "propuesta": "Hlala ngezingubo zakho zangaphansi kuphela bese UYAGIJIMA!"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 214,
+      "original": "Khumula i-shirt yomunye umdlali",
+      "propuesta": "Khumula isikibha somunye umdlali"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 215,
+      "original": "Khumula i-shirt yakho ithuba elilodwa",
+      "propuesta": "Khumula isikibha sakho ithuba elilodwa"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 217,
+      "original": "Vuma ukushaywa nge-slap eyodwa ngomunye umdlali",
+      "propuesta": "Vuma ukushaywa ngempama eyodwa ngomunye umdlali"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 222,
+      "original": "Khetha i-story engahleliwe ezinkundleni zokuxhumana bese upost-a eyakho uyikopishe eduze ngangokunokwenzeka. Bazobona yini?",
+      "propuesta": "Khetha i-story engahleliwe ku-Instagram bese ufaka eyakho uyikopishe eduze ngangokunokwenzeka. Bazobona yini?"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 228,
+      "original": "Post-a i-video emfushane yakho ucula i-'Macarena'. Yishiye kuze kube umzuliswano olandelayo",
+      "propuesta": "Faka ividiyo yakho ku-TikTok ucula i-'Macarena'. Yishiye kuze kube umzuliswano olandelayo"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 231,
+      "original": "Hlebela izinsuku zesonto endlebeni yomdlali ongakwesobunxele ngezwi elise-sexy",
+      "propuesta": "Hlebela izinsuku zesonto endlebeni yomdlali ongakwesobunxele ngezwi elihehayo"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 232,
+      "original": "Hlebela izinyanga zonyaka endlebeni yomdlali ongakwesokudla ngezwi elise-sexy",
+      "propuesta": "Hlebela izinyanga zonyaka endlebeni yomdlali ongakwesokudla ngezwi elihehayo"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 235,
+      "original": "Vala amehlo ukhombe wonke umdlali ngokuthinta ubuso bakhe",
+      "propuesta": "Vala amehlo uqagele ukuthi ungubani umdlali ngamunye ngokuthinta ubuso bakhe"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 236,
+      "original": "Hum-a noma iyiphi ingoma usebenzisa umsindo othi 'ka' kuphela kumdlali ongakwesokudla. Uma eyiqagela, sekuyithuba lakhe uku-hum-a",
+      "propuesta": "Huma noma iyiphi ingoma usebenzisa umsindo othi 'ka' kuphela kumdlali ongakwesokudla. Uma eyiqagela, sekuyithuba lakhe ukuhuma"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 239,
+      "original": "Unama-try ama-3 okuphonsa into engilazini engenalutho eseduze komdlali okude kakhulu nawe",
+      "propuesta": "Unamathuba amathathu okuphonsa into engilazini engenalutho eseduze komdlali okude kakhulu nawe"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 244,
+      "original": "Hum-a ingoma ungavuli izindebe. Abanye kufanele baqagele ukuthi iyiphi ingoma",
+      "propuesta": "Huma ingoma ungavuli izindebe. Abanye kufanele baqagele ukuthi iyiphi ingoma"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 246,
+      "original": "Wena no---- yenzani i-fashion show. Owenza kabi kakhulu wenza inselelo ekhethwa yiqembu",
+      "propuesta": "Wena no---- yenzani umbukiso wemfashini. Owenza kabi kakhulu wenza inselelo ekhethwa yiqembu"
     }
   ],
   "siguiente": [
     "ios",
-    "retos",
-    200
+    "equipos",
+    0
   ]
 }
 <!-- AUDIT-END -->
