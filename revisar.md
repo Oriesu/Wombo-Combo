@@ -298,6 +298,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           720
         ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
       ]
     },
     "non_ios": {}
@@ -13938,11 +13944,2111 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 720,
       "original": "Mi tsiparo rumia réseaux sociaux ili frimer zangu safari",
       "propuesta": "Mi tsi rumia mitandao ili kurionesha kwa safari zangu"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 0,
+      "original": "mshe",
+      "propuesta": "nyoshi"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 1,
+      "original": "mdru",
+      "propuesta": "manteau"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 2,
+      "original": "mhazie",
+      "propuesta": "falaise"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 3,
+      "original": "mama",
+      "propuesta": "accordéon"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 4,
+      "original": "nfi",
+      "propuesta": "acteur"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 5,
+      "original": "mbwa",
+      "propuesta": "aquarelle"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 6,
+      "original": "mri",
+      "propuesta": "ADN"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 7,
+      "original": "mbuda",
+      "propuesta": "madji"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 8,
+      "original": "trunda",
+      "propuesta": "aigle"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 9,
+      "original": "wani",
+      "propuesta": "itrunguu thaumu"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 10,
+      "original": "gamba",
+      "propuesta": "djanvi"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 11,
+      "original": "ngozi",
+      "propuesta": "appli"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 12,
+      "original": "damu",
+      "propuesta": "écureuil"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 13,
+      "original": "mafura",
+      "propuesta": "harpe"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 14,
+      "original": "nyonga",
+      "propuesta": "architecte"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 15,
+      "original": "upvuzi",
+      "propuesta": "récif"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 16,
+      "original": "hitswa",
+      "propuesta": "wali"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 17,
+      "original": "shishio",
+      "propuesta": "aspirateur"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 18,
+      "original": "hanwa",
+      "propuesta": "astronaute"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 19,
+      "original": "dondo",
+      "propuesta": "astronome"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 20,
+      "original": "mshe mle",
+      "propuesta": "athlétisme"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 21,
+      "original": "mshe ndradji",
+      "propuesta": "atome"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 22,
+      "original": "mshe radji",
+      "propuesta": "écouteurs"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 23,
+      "original": "mshe nene",
+      "propuesta": "bus"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 24,
+      "original": "mshe endji",
+      "propuesta": "autruche"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 25,
+      "original": "mme mle",
+      "propuesta": "ndrege"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 26,
+      "original": "mme ndradji",
+      "propuesta": "bactérie"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 27,
+      "original": "mme radji",
+      "propuesta": "baie"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 28,
+      "original": "mme nene",
+      "propuesta": "danseur"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 29,
+      "original": "mme endji",
+      "propuesta": "ballet"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 30,
+      "original": "mdru mle",
+      "propuesta": "handball"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 31,
+      "original": "mdru ndradji",
+      "propuesta": "markaɓu"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 32,
+      "original": "mdru radji",
+      "propuesta": "batterie musicale"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 33,
+      "original": "mdru nene",
+      "propuesta": "batterie électrique"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 34,
+      "original": "mdru endji",
+      "propuesta": "baseball"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 35,
+      "original": "motro mle",
+      "propuesta": "bibliothèque"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 36,
+      "original": "motro ndradji",
+      "propuesta": "vélo"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 37,
+      "original": "motro radji",
+      "propuesta": "pompier"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 38,
+      "original": "motro nene",
+      "propuesta": "msituni"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 39,
+      "original": "motro endji",
+      "propuesta": "botte"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 40,
+      "original": "mhazie mle",
+      "propuesta": "boxe"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 41,
+      "original": "mhazie ndradji",
+      "propuesta": "écharpe"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 42,
+      "original": "mhazie radji",
+      "propuesta": "farasi"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 43,
+      "original": "mhazie nene",
+      "propuesta": "cactus"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 44,
+      "original": "mhazie endji",
+      "propuesta": "kafe"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 45,
+      "original": "mndru mme mle",
+      "propuesta": "chaussette"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 46,
+      "original": "mndru mme ndradji",
+      "propuesta": "itranda"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 47,
+      "original": "mndru mme radji",
+      "propuesta": "caméléon"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 48,
+      "original": "mndru mme nene",
+      "propuesta": "appareil photo"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 49,
+      "original": "mndru mme endji",
+      "propuesta": "camion"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 50,
+      "original": "mama mle",
+      "propuesta": "T-shirt"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 51,
+      "original": "mama ndradji",
+      "propuesta": "djandze"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 52,
+      "original": "mama radji",
+      "propuesta": "kangourou"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 53,
+      "original": "mama nene",
+      "propuesta": "ngalawa"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 54,
+      "original": "mama endji",
+      "propuesta": "cappuccino"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 55,
+      "original": "mbaba mle",
+      "propuesta": "escargot"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 56,
+      "original": "mbaba ndradji",
+      "propuesta": "menuisier"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 57,
+      "original": "mbaba radji",
+      "propuesta": "cascade"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 58,
+      "original": "mbaba nene",
+      "propuesta": "château fort"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 59,
+      "original": "mbaba endji",
+      "propuesta": "shokola"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 60,
+      "original": "inyama mle",
+      "propuesta": "chocolat ya moto"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 61,
+      "original": "inyama ndradji",
+      "propuesta": "imperméable"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 62,
+      "original": "inyama radji",
+      "propuesta": "cyclisme"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 63,
+      "original": "inyama nene",
+      "propuesta": "cerf"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 64,
+      "original": "inyama endji",
+      "propuesta": "cinéma"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 65,
+      "original": "nfi mle",
+      "propuesta": "ceinture"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 66,
+      "original": "nfi ndradji",
+      "propuesta": "classe"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 67,
+      "original": "nfi radji",
+      "propuesta": "oto"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 68,
+      "original": "nfi nene",
+      "propuesta": "mpishi"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 69,
+      "original": "nfi endji",
+      "propuesta": "nazi"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 70,
+      "original": "nyunyi mle",
+      "propuesta": "fusée"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 71,
+      "original": "nyunyi ndradji",
+      "propuesta": "coussin"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 72,
+      "original": "nyunyi radji",
+      "propuesta": "cola"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 73,
+      "original": "nyunyi nene",
+      "propuesta": "likoli"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 74,
+      "original": "nyunyi endji",
+      "propuesta": "BD"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 75,
+      "original": "mbwa mle",
+      "propuesta": "commode"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 76,
+      "original": "mbwa ndradji",
+      "propuesta": "compas"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 77,
+      "original": "mbwa radji",
+      "propuesta": "concert"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 78,
+      "original": "mbwa nene",
+      "propuesta": "console"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 79,
+      "original": "mbwa endji",
+      "propuesta": "mot de passe"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 80,
+      "original": "nda mle",
+      "propuesta": "e-mail"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 81,
+      "original": "nda ndradji",
+      "propuesta": "rideau"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 82,
+      "original": "nda radji",
+      "propuesta": "croquette"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 83,
+      "original": "nda nene",
+      "propuesta": "daftari"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 84,
+      "original": "nda endji",
+      "propuesta": "shijiko"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 85,
+      "original": "nyoha mle",
+      "propuesta": "pango"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 86,
+      "original": "nyoha ndradji",
+      "propuesta": "anniversaire"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 87,
+      "original": "nyoha radji",
+      "propuesta": "dauphin"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 88,
+      "original": "nyoha nene",
+      "propuesta": "dentiste"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 89,
+      "original": "nyoha endji",
+      "propuesta": "désert"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 90,
+      "original": "bungu mle",
+      "propuesta": "adieu"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 91,
+      "original": "bungu ndradji",
+      "propuesta": "dictionnaire"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 92,
+      "original": "bungu radji",
+      "propuesta": "diplôme"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 93,
+      "original": "bungu nene",
+      "propuesta": "donut"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 94,
+      "original": "bungu endji",
+      "propuesta": "dragon"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 95,
+      "original": "mri mle",
+      "propuesta": "drone"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 96,
+      "original": "mri ndradji",
+      "propuesta": "douche"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 97,
+      "original": "mri radji",
+      "propuesta": "dune"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 98,
+      "original": "mri nene",
+      "propuesta": "éclipse"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 99,
+      "original": "mri endji",
+      "propuesta": "ndovu"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 100,
+      "original": "djiva mle",
+      "propuesta": "saladi"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 101,
+      "original": "djiva ndradji",
+      "propuesta": "escalade"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 102,
+      "original": "djiva radji",
+      "propuesta": "scorpion"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 103,
+      "original": "djiva nene",
+      "propuesta": "bureau"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 104,
+      "original": "djiva endji",
+      "propuesta": "escrime"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 105,
+      "original": "mbuda mle",
+      "propuesta": "spaghetti"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 106,
+      "original": "mbuda ndradji",
+      "propuesta": "shidoju"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 107,
+      "original": "mbuda radji",
+      "propuesta": "ski"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 108,
+      "original": "mbuda nene",
+      "propuesta": "gare"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 109,
+      "original": "mbuda endji",
+      "propuesta": "stade"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 110,
+      "original": "trunda mle",
+      "propuesta": "étagère"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 111,
+      "original": "trunda ndradji",
+      "propuesta": "mtihani"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 112,
+      "original": "trunda radji",
+      "propuesta": "djini"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 113,
+      "original": "trunda nene",
+      "propuesta": "pharmacie"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 114,
+      "original": "trunda endji",
+      "propuesta": "foire"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 115,
+      "original": "mbeu mle",
+      "propuesta": "flamant rose"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 116,
+      "original": "mbeu ndradji",
+      "propuesta": "flan"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 117,
+      "original": "mbeu radji",
+      "propuesta": "flûte"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 118,
+      "original": "mbeu nene",
+      "propuesta": "photo"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 119,
+      "original": "mbeu endji",
+      "propuesta": "photographe"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 120,
+      "original": "wani mle",
+      "propuesta": "évier"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 121,
+      "original": "wani ndradji",
+      "propuesta": "fraise"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 122,
+      "original": "wani radji",
+      "propuesta": "mazishi"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 123,
+      "original": "wani nene",
+      "propuesta": "fourgonnette"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 124,
+      "original": "wani endji",
+      "propuesta": "football"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 125,
+      "original": "mwizi mle",
+      "propuesta": "biscuit"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 126,
+      "original": "mwizi ndradji",
+      "propuesta": "nkuhu"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 127,
+      "original": "mwizi radji",
+      "propuesta": "crevette"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 128,
+      "original": "mwizi nene",
+      "propuesta": "paha"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 129,
+      "original": "mwizi endji",
+      "propuesta": "soupe ya tamati"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 130,
+      "original": "gamba mle",
+      "propuesta": "salle de sport"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 131,
+      "original": "gamba ndradji",
+      "propuesta": "glacier"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 132,
+      "original": "gamba radji",
+      "propuesta": "remise de diplômes"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 133,
+      "original": "gamba nene",
+      "propuesta": "granité"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 134,
+      "original": "gamba endji",
+      "propuesta": "grêle"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 135,
+      "original": "fulweri mle",
+      "propuesta": "robinet"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 136,
+      "original": "fulweri ndradji",
+      "propuesta": "grillon"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 137,
+      "original": "fulweri radji",
+      "propuesta": "gant"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 138,
+      "original": "fulweri nene",
+      "propuesta": "guitare"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 139,
+      "original": "fulweri endji",
+      "propuesta": "hamburger"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 140,
+      "original": "nkunu mle",
+      "propuesta": "glace"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 141,
+      "original": "nkunu ndradji",
+      "propuesta": "hippopotame"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 142,
+      "original": "nkunu radji",
+      "propuesta": "hockey"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 143,
+      "original": "nkunu nene",
+      "propuesta": "nyantsu"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 144,
+      "original": "nkunu endji",
+      "propuesta": "four"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 145,
+      "original": "hamba mle",
+      "propuesta": "hôpital"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 146,
+      "original": "hamba ndradji",
+      "propuesta": "hôtel"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 147,
+      "original": "hamba radji",
+      "propuesta": "aimant"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 148,
+      "original": "hamba nene",
+      "propuesta": "imprimante"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 149,
+      "original": "hamba endji",
+      "propuesta": "tisane"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 150,
+      "original": "ngozi mle",
+      "propuesta": "shisiwa"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 151,
+      "original": "ngozi ndradji",
+      "propuesta": "sanglier"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 152,
+      "original": "ngozi radji",
+      "propuesta": "jambon"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 153,
+      "original": "ngozi nene",
+      "propuesta": "mulimizi wa jaride"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 154,
+      "original": "ngozi endji",
+      "propuesta": "girafe"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 155,
+      "original": "ireo mle",
+      "propuesta": "judo"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 156,
+      "original": "ireo ndradji",
+      "propuesta": "juge"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 157,
+      "original": "ireo radji",
+      "propuesta": "kiwi"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 158,
+      "original": "ireo nene",
+      "propuesta": "laboratoire"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 159,
+      "original": "ireo endji",
+      "propuesta": "lampe"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 160,
+      "original": "damu mle",
+      "propuesta": "crayon"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 161,
+      "original": "damu ndradji",
+      "propuesta": "machine à laver"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 162,
+      "original": "damu radji",
+      "propuesta": "dziwa"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 163,
+      "original": "damu nene",
+      "propuesta": "simba"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 164,
+      "original": "damu endji",
+      "propuesta": "shio"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 165,
+      "original": "shiba mle",
+      "propuesta": "lièvre"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 166,
+      "original": "shiba ndradji",
+      "propuesta": "ndrimu"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 167,
+      "original": "shiba radji",
+      "propuesta": "citronnade"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 168,
+      "original": "shiba nene",
+      "propuesta": "nvua"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 169,
+      "original": "shiba endji",
+      "propuesta": "perroquet"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 170,
+      "original": "mafura mle",
+      "propuesta": "luciole"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 171,
+      "original": "mafura ndradji",
+      "propuesta": "mwezi"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 172,
+      "original": "mafura radji",
+      "propuesta": "pomu"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 173,
+      "original": "mafura nene",
+      "propuesta": "carte géographique"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 174,
+      "original": "mafura endji",
+      "propuesta": "mswahafu"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 175,
+      "original": "djwai mle",
+      "propuesta": "docteur"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 176,
+      "original": "djwai ndradji",
+      "propuesta": "méduse"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 177,
+      "original": "djwai radji",
+      "propuesta": "nyamare"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 178,
+      "original": "djwai nene",
+      "propuesta": "trango"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 179,
+      "original": "djwai endji",
+      "propuesta": "clé USB"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 180,
+      "original": "nyonga mle",
+      "propuesta": "bazari"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 181,
+      "original": "nyonga ndradji",
+      "propuesta": "micro"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 182,
+      "original": "nyonga radji",
+      "propuesta": "microscope"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 183,
+      "original": "nyonga nene",
+      "propuesta": "asali"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 184,
+      "original": "nyonga endji",
+      "propuesta": "sac à dos"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 185,
+      "original": "utsungo mle",
+      "propuesta": "moka"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 186,
+      "original": "utsungo ndradji",
+      "propuesta": "skateboard"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 187,
+      "original": "utsungo radji",
+      "propuesta": "mlima"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 188,
+      "original": "utsungo nene",
+      "propuesta": "mbu"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 189,
+      "original": "utsungo endji",
+      "propuesta": "téléphone"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 190,
+      "original": "upvuzi mle",
+      "propuesta": "ndema"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 191,
+      "original": "upvuzi ndradji",
+      "propuesta": "musée"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 192,
+      "original": "upvuzi radji",
+      "propuesta": "trundra"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 193,
+      "original": "upvuzi nene",
+      "propuesta": "natation"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 194,
+      "original": "upvuzi endji",
+      "propuesta": "vaisseau spatial"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 195,
+      "original": "manyile mle",
+      "propuesta": "Noël"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 196,
+      "original": "manyile ndradji",
+      "propuesta": "frigo"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 197,
+      "original": "manyile radji",
+      "propuesta": "brouillard"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 198,
+      "original": "manyile nene",
+      "propuesta": "neige"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 199,
+      "original": "manyile endji",
+      "propuesta": "océan"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 200,
+      "original": "hitswa mle",
+      "propuesta": "opéra"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 201,
+      "original": "hitswa ndradji",
+      "propuesta": "ordinateur"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 202,
+      "original": "hitswa radji",
+      "propuesta": "ours"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 203,
+      "original": "hitswa nene",
+      "propuesta": "pilao"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 204,
+      "original": "hitswa endji",
+      "propuesta": "mteɗe"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 205,
+      "original": "shishio mle",
+      "propuesta": "dipe"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 206,
+      "original": "shishio ndradji",
+      "propuesta": "boulangerie"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 207,
+      "original": "shishio radji",
+      "propuesta": "boulanger"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 208,
+      "original": "shishio nene",
+      "propuesta": "panda"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 209,
+      "original": "shishio endji",
+      "propuesta": "écran"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 210,
+      "original": "dzitso mle",
+      "propuesta": "pantalon"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 211,
+      "original": "dzitso ndradji",
+      "propuesta": "marais"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 212,
+      "original": "dzitso radji",
+      "propuesta": "parc"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 213,
+      "original": "dzitso nene",
+      "propuesta": "pumditara"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 214,
+      "original": "dzitso endji",
+      "propuesta": "boucle d'oreille"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 215,
+      "original": "mbua mle",
+      "propuesta": "kokobre"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 216,
+      "original": "mbua ndradji",
+      "propuesta": "journaliste"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 217,
+      "original": "mbua radji",
+      "propuesta": "mbwa"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 218,
+      "original": "mbua nene",
+      "propuesta": "nyaɗomwe"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 219,
+      "original": "mbua endji",
+      "propuesta": "piano"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 220,
+      "original": "hanwa mle",
+      "propuesta": "manchot"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 221,
+      "original": "hanwa ndradji",
+      "propuesta": "pin"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 222,
+      "original": "hanwa radji",
+      "propuesta": "peintre"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 223,
+      "original": "hanwa nene",
+      "propuesta": "pirate"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 224,
+      "original": "hanwa endji",
+      "propuesta": "tableau noir"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 225,
+      "original": "dzinyo mle",
+      "propuesta": "pizza"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 226,
+      "original": "dzinyo ndradji",
+      "propuesta": "planète"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 227,
+      "original": "dzinyo radji",
+      "propuesta": "sindza"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 228,
+      "original": "dzinyo nene",
+      "propuesta": "mbwani"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 229,
+      "original": "dzinyo endji",
+      "propuesta": "place"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 230,
+      "original": "luha mle",
+      "propuesta": "polisi"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 231,
+      "original": "luha ndradji",
+      "propuesta": "malani"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 232,
+      "original": "luha radji",
+      "propuesta": "mwalimu"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 233,
+      "original": "luha nene",
+      "propuesta": "mlango"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 234,
+      "original": "luha endji",
+      "propuesta": "port"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 235,
+      "original": "nkofu mle",
+      "propuesta": "puce"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 236,
+      "original": "nkofu ndradji",
+      "propuesta": "mbweza"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 237,
+      "original": "nkofu radji",
+      "propuesta": "ikoa"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 238,
+      "original": "nkofu nene",
+      "propuesta": "fromage"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 239,
+      "original": "nkofu endji",
+      "propuesta": "mzizi"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 240,
+      "original": "dondo mle",
+      "propuesta": "souris d'ordinateur"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 241,
+      "original": "dondo ndradji",
+      "propuesta": "récréation"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 242,
+      "original": "dondo radji",
+      "propuesta": "règle"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 243,
+      "original": "dondo nene",
+      "propuesta": "saa"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 244,
+      "original": "dondo endji",
+      "propuesta": "restaurant"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 245,
+      "original": "mndu mle",
+      "propuesta": "portrait"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 246,
+      "original": "mndu ndradji",
+      "propuesta": "mfalume"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 247,
+      "original": "mndu radji",
+      "propuesta": "mto"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 248,
+      "original": "mndu nene",
+      "propuesta": "chêne"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 249,
+      "original": "mndu endji",
+      "propuesta": "robot"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 250,
+      "original": "gunguno mle",
+      "propuesta": "wadiri"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 251,
+      "original": "gunguno ndradji",
+      "propuesta": "feutre"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 252,
+      "original": "gunguno radji",
+      "propuesta": "routeur"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 253,
+      "original": "gunguno nene",
+      "propuesta": "rugby"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 254,
+      "original": "gunguno endji",
+      "propuesta": "ɗara"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 255,
+      "original": "mhono mle",
+      "propuesta": "saucisse"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 256,
+      "original": "mhono ndradji",
+      "propuesta": "saumon"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 257,
+      "original": "mhono radji",
+      "propuesta": "sardine"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 258,
+      "original": "mhono nene",
+      "propuesta": "poêle"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 259,
+      "original": "mhono endji",
+      "propuesta": "mbeu"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 260,
+      "original": "mbiho mle",
+      "propuesta": "canapé"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 261,
+      "original": "mbiho ndradji",
+      "propuesta": "chapeau"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 262,
+      "original": "mbiho radji",
+      "propuesta": "soupe"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 263,
+      "original": "mbiho nene",
+      "propuesta": "sous-marin"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 264,
+      "original": "mbiho endji",
+      "propuesta": "super-héros"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 265,
+      "original": "mba mle",
+      "propuesta": "surf"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 266,
+      "original": "mba ndradji",
+      "propuesta": "sushi"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 267,
+      "original": "mba radji",
+      "propuesta": "tabouret"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 268,
+      "original": "mba nene",
+      "propuesta": "taco"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 269,
+      "original": "mba endji",
+      "propuesta": "tarte"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 270,
+      "original": "trumbo mle",
+      "propuesta": "taxi"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 271,
+      "original": "trumbo ndradji",
+      "propuesta": "téléphérique"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 272,
+      "original": "trumbo radji",
+      "propuesta": "étendoir"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 273,
+      "original": "trumbo nene",
+      "propuesta": "tennis"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 274,
+      "original": "trumbo endji",
+      "propuesta": "thermomètre"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 275,
+      "original": "ntsingo mle",
+      "propuesta": "trésor"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 276,
+      "original": "ntsingo ndradji",
+      "propuesta": "panganyile"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 277,
+      "original": "ntsingo radji",
+      "propuesta": "tamati"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 278,
+      "original": "ntsingo nene",
+      "propuesta": "tonic"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 279,
+      "original": "ntsingo endji",
+      "propuesta": "omelette"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 280,
+      "original": "dingo mle",
+      "propuesta": "nyamba"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 281,
+      "original": "dingo ndradji",
+      "propuesta": "tracteur"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 282,
+      "original": "dingo radji",
+      "propuesta": "pau"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 283,
+      "original": "dingo nene",
+      "propuesta": "train"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 284,
+      "original": "dingo endji",
+      "propuesta": "trompette"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 285,
+      "original": "idari mle",
+      "propuesta": "zabibu"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 286,
+      "original": "idari ndradji",
+      "propuesta": "nyombe"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 287,
+      "original": "idari radji",
+      "propuesta": "voilier"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 288,
+      "original": "idari nene",
+      "propuesta": "dirisha"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 289,
+      "original": "idari endji",
+      "propuesta": "robe"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 290,
+      "original": "moyo mle",
+      "propuesta": "vétérinaire"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 291,
+      "original": "moyo ndradji",
+      "propuesta": "jeu vidéo"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 292,
+      "original": "moyo radji",
+      "propuesta": "violon"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 293,
+      "original": "moyo nene",
+      "propuesta": "volcan"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 294,
+      "original": "moyo endji",
+      "propuesta": "karoti"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 295,
+      "original": "nye mle",
+      "propuesta": "kiatu"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 296,
+      "original": "nye ndradji",
+      "propuesta": "zoo"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 297,
+      "original": "nye radji",
+      "propuesta": "renard"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 298,
+      "original": "nye nene",
+      "propuesta": "sabot"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "impostorComunes",
+      "indice": 299,
+      "original": "nye endji",
+      "propuesta": "jus"
     }
   ],
   "siguiente": [
     "ios",
-    "impostorComunes",
+    "impostorSimilares",
     0
   ]
 }
