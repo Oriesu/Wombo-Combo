@@ -1,0 +1,589 @@
+{
+  "@@locale": "kg",
+  "achievementDescription_christmas_list_switch": "Na kilumbu ya Noël, katula muntu ya nsaka na liste ya bana ya mbote ya Tata Noël, tula yandi na liste ya bana ya mbi to sala na mutindu ya nkaka.",
+  "achievementDescription_countdown_100": "Mona bamambu 100 ya 3, 2, 1...!",
+  "achievementDescription_countdown_300": "Mona bamambu 300 ya 3, 2, 1...!",
+  "achievementDescription_countdown_all": "Mona bamambu yonso ya 3, 2, 1...!",
+  "achievementDescription_daredevil_100": "Mona bareto 100.",
+  "achievementDescription_daredevil_all": "Mona bareto yonso.",
+  "achievementDescription_easter_eggs": "Mona maki nsambwadi yina bo me bumbaka na kilumbu ya Pâques.",
+  "achievementDescription_filthy_rich": "Vanda ti bapoint 1 000 na mbala mosi.",
+  "achievementDescription_generic_321_played": "Sakana 3, 2, 1...!",
+  "achievementDescription_generic_all_played": "Meka mitindu yonso ya nsaka.",
+  "achievementDescription_generic_impostor_played": "Sakana Muntu ya luvunu mbala mosi.",
+  "achievementDescription_generic_most_likely_played": "Sakana Nani lenda?",
+  "achievementDescription_generic_never_played": "Sakana Mono me salaka ntete ve.",
+  "achievementDescription_generic_teams_played": "Sakana Bareto ya baekipi.",
+  "achievementDescription_generic_terrible_played": "Sakana Bakupona ya mpasi.",
+  "achievementDescription_generic_truth_dare_played": "Sakana Kieleka to reto.",
+  "achievementDescription_generic_versus_played": "Sakana Duel mbala mosi.",
+  "achievementDescription_halloween_jokers": "Monisa bajoker yonso iya ya Halloween na pakɛt yonso zole.",
+  "achievementDescription_horse_race_four_suits": "Nunga na konso mosi ya mitindu iya ya bakarte.",
+  "achievementDescription_horse_race_played": "Yantika nsaka ya kusala nswalu na bampunda.",
+  "achievementDescription_impostor_100": "Mona bangogo 100 ya bantu ya nsaka yina kele bantu ya kieleka na Muntu ya luvunu.",
+  "achievementDescription_impostor_all": "Mona bangogo yonso ya bantu ya kieleka na Muntu ya luvunu.",
+  "achievementDescription_impostor_role_master": "Na Muntu ya luvunu, nunga ti muntu mosi ya nsaka na bikesa tatu: muntu ya kieleka, muntu ya luvunu mpi ntofi ya kinsweki.",
+  "achievementDescription_minigame_explorer": "Sakana bansaka yonso ya fioti na liste.",
+  "achievementDescription_most_likely_legend": "Mona bangiufula yonso ya Nani lenda?",
+  "achievementDescription_never_100": "Mona bafraze 100 ya Mono me salaka ntete ve.",
+  "achievementDescription_never_300": "Mona bafraze 300 ya Mono me salaka ntete ve.",
+  "achievementDescription_never_500": "Mona bafraze 500 ya Mono me salaka ntete ve.",
+  "achievementDescription_never_all": "Mona bafraze yonso ya Mono me salaka ntete ve.",
+  "achievementDescription_roulette_master_of_gambling": "Nunga pari ya roulette na zero.",
+  "achievementDescription_roulette_place_your_bets": "Sakana roulette mbala mosi.",
+  "achievementDescription_team_challenge_champion": "Mona bareto yonso ya baekipi.",
+  "achievementDescription_terrible_decisions_expert": "Mona bakupona yonso ya mpasi.",
+  "achievementDescription_truth_seeker": "Mona bieleka yonso.",
+  "achievementDescription_wombo_combo_champion": "Manisa nsaka ya Wombo Combo.",
+  "achievementDescription_wombo_combo_geek": "Mona bangiufula yonso ya nzayilu.",
+  "achievementEasterEgg": "Diki ya Pâques ya bo me bumba",
+  "achievementsCount": "{completed} kati na {total} yina me kanguka",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "achievementsLoadError": "Betu me kuka ve na kubaka kuyela ya nsaka.",
+  "achievementsLocked": "Ya me kangama",
+  "achievementsPlayUnavailable": "Google Play Games kele ve. Nge lenda tala kununga na nge awa.",
+  "achievementsRefreshProgress": "Tula kuyela ya nsaka ya mpa",
+  "achievementsTitle": "Kununga",
+  "achievementsUnlocked": "Ya me kanguka",
+  "achievementTitle_christmas_list_switch": "Noël: Mwana ya mbi to ya mbote?",
+  "achievementTitle_countdown_100": "3, 2, 1...!: Nsadi ya mpa",
+  "achievementTitle_countdown_300": "3, 2, 1...!: Muntu ya mayele",
+  "achievementTitle_countdown_all": "3, 2, 1...!: Muntu ya lukumu",
+  "achievementTitle_daredevil_100": "Kieleka to reto: Muntu ya kikesa",
+  "achievementTitle_daredevil_all": "Kieleka to reto: Muntu ya kikesa II",
+  "achievementTitle_easter_eggs": "Pâques: Munsosa maki",
+  "achievementTitle_filthy_rich": "Mvwama ya ngolo",
+  "achievementTitle_generic_321_played": "3, 2, 1...!: Kutanga me yantika",
+  "achievementTitle_generic_all_played": "Meka mitindu yonso ya nsaka",
+  "achievementTitle_generic_impostor_played": "Muntu ya luvunu: Bo ke tudila nge badute",
+  "achievementTitle_generic_most_likely_played": "Nani lenda?: Kupona ya ntete",
+  "achievementTitle_generic_never_played": "Mono me salaka ntete ve: Tour ya ntete",
+  "achievementTitle_generic_teams_played": "Bareto ya baekipi: Nsadi ya ekipi",
+  "achievementTitle_generic_terrible_played": "Bakupona ya mpasi: Kupona ya mpasi",
+  "achievementTitle_generic_truth_dare_played": "Kieleka to reto: Mbala na nge",
+  "achievementTitle_generic_versus_played": "Duel: Duel ya ntete",
+  "achievementTitle_halloween_jokers": "Bajoker iya ya nsuka ya nsi-ntoto",
+  "achievementTitle_horse_race_four_suits": "Nsaka ya bampunda: Mitindu iya ya bakarte",
+  "achievementTitle_horse_race_played": "Nsaka ya bampunda: Kisika ya kuyantika",
+  "achievementTitle_impostor_100": "Muntu ya luvunu: Mfumu ya luvunu",
+  "achievementTitle_impostor_all": "Muntu ya luvunu: Muntu ya lukumu",
+  "achievementTitle_impostor_role_master": "Muntu ya mayele na bikesa yonso",
+  "achievementTitle_minigame_explorer": "Meka bansaka yonso ya fioti",
+  "achievementTitle_most_likely_legend": "Muntu ya lukumu ya Nani lenda?",
+  "achievementTitle_never_100": "Mono me salaka ntete ve: Nsadi ya mpa",
+  "achievementTitle_never_300": "Mono me salaka ntete ve: Nsadi ya mbala mingi",
+  "achievementTitle_never_500": "Mono me salaka ntete ve: Muntu ya mayele",
+  "achievementTitle_never_all": "Mono me salaka ntete ve: Muntu ya lukumu",
+  "achievementTitle_roulette_master_of_gambling": "Roulette: Mfumu ya pari",
+  "achievementTitle_roulette_place_your_bets": "Roulette: Tula bapari na nge",
+  "achievementTitle_team_challenge_champion": "Muntu ya kuluta na bareto ya baekipi",
+  "achievementTitle_terrible_decisions_expert": "Muntu ya mayele na bakupona ya mpasi",
+  "achievementTitle_truth_seeker": "Kieleka to reto: Munsosa kieleka",
+  "achievementTitle_wombo_combo_champion": "Muntu ya kuluta na Wombo Combo",
+  "achievementTitle_wombo_combo_geek": "Muntu ya mayele ya Wombo Combo",
+  "add": "Yika",
+  "addNamesHint": "Yika bazina",
+  "addNamesUnlockModes": "Yika bantu ya nsaka sambu na kukangula mitindu ya nkaka ya nsaka, bareto mpi bangiufula",
+  "adultWarning": "Application yai kele ti mambu ya bambuta mpi ya malafu. Yo kele kaka sambu na bambuta",
+  "appearanceApply": "Sadila",
+  "appearanceBlue": "Bula",
+  "appearanceButton": "Buto {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "appearanceDarkMode": "Ecran ya mpimpa",
+  "appearanceEventInterface": "Ecran ya nkinsi",
+  "appearanceGreen": "Vert",
+  "appearanceInvalidColor": "Pembe mpi ndombe kele ve ya kupesama nzila.",
+  "appearanceLightColor": "Langi ya ecran ya nsemo",
+  "appearanceNormalOnly": "Yo ta salama kaka na ecran ya ntangu yonso; bankinsi ta bikala ti balangi na bo.",
+  "appearanceRed": "Mbwaki",
+  "appearanceTitle": "Mutindu ya kumonana",
+  "appStartupFailed": "Betu me kuka ve na kuyantika Wombo Combo.\n{error}",
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "back": "Vutuka",
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "betOnWinningHorse": "Tula pari na mpunda yina nge ke yindula nde yo ta nunga",
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "blueTeam": "Ekipi ya bula",
+  "bugReportAdditionalInfoHint": "Inki me salama? Inki nge vandaka kuzaba nde ta salama?",
+  "bugReportAdditionalInfoLabel": "Bansangu ya nkaka",
+  "bugReportCategoryFunctionality": "Mutindu ya kusala",
+  "bugReportCategoryOther": "Ya nkaka",
+  "bugReportCategoryTranslation": "Mbangudulu ya ndinga",
+  "bugReportDiagnosticsNote": "Bansangu ya tekniki ya ecran yai ta kwendaka yo mosi. Bazina ya bantu ya nsaka ta kwendaka ve.",
+  "bugReportSend": "Tinda rapore",
+  "bugReportSendFailed": "Betu me kuka ve na kutinda rapore",
+  "bugReportSendFailedCopied": "Betu me kuka ve na kutinda yo. Bo me kopie rapore na clipboard.",
+  "bugReportSending": "Kutinda…",
+  "bugReportSent": "Rapore me kwenda mbote",
+  "bugReportTitle": "Zabisa kifu",
+  "bugReportTypeLabel": "Mutindu ya kifu",
+  "cellChallengeTitle": "Reto",
+  "cellGeekQuestionTitle": "Ngiufula ya nzayilu",
+  "cellLabel": "Kare:",
+  "cellNumber": "Kare {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "Bansoba ke bumbana yo mosi",
+  "choose": "Pona:",
+  "christmasGoodTeam": "Bana ya mbote",
+  "christmasNaughtyTeam": "Bana ya mbi",
+  "congratulations": "Matondo!",
+  "continueButton": "Landa",
+  "currentPlayers": "Bantu ya nsaka ya ntangu yai ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dareUpper": "RETO",
+  "deck": "Pakɛt ya bakarte",
+  "deckCards": "{count, plural, =0{bakarte 0} =1{karte 1} other{bakarte {count}}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "discards": "Bakarte ya kukatula",
+  "drawCard": "Baka karte",
+  "duplicateName": "Zina yai kele dezia",
+  "empty": "Mpamba",
+  "enterName": "Sonika zina",
+  "everyoneWins": "Bantu yonso me nunga!",
+  "firstPlayer": "Muntu ya nsaka ya ntete",
+  "fortuneWheel": "Pine ya makambu ya mbote",
+  "game321Drink": "3, 2, 1...!",
+  "gameBoardNotConfigured": "Kifu: tablo ya nsaka kele ntete ve ya kuyidika",
+  "gameDrinkRoulette": "Roulette",
+  "gameHorseRace": "Nsaka ya bampunda",
+  "gameImpostor": "Muntu ya luvunu",
+  "gameMostLikely": "Nani lenda?",
+  "gameTerribleDecisions": "Bakupona ya mpasi",
+  "gameTruthDare": "Kieleka to reto",
+  "gameWomboCombo": "Wombo Combo",
+  "gameYoNunca": "Mono me salaka ntete ve",
+  "homeWidgetFirstLaunch": "Kangula application mbala mosi sambu na kuyantika widget",
+  "horseRaceProgressA11y": "{suit}: etape {position} kati na {total}",
+  "@horseRaceProgressA11y": {
+    "placeholders": {
+      "suit": {
+        "type": "String"
+      },
+      "position": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextAllImpostorsFound": "Bantu yonso ya luvunu me monana!",
+  "impostorTextAtLeastThree": "Yo fwete vanda ti bantu ya nsaka 3 to kuluta.",
+  "impostorTextBeginDiscussion": "Yantika masolo",
+  "impostorTextChooseElimination": "Pona muntu ya kukatula. Nge lenda pona nge mosi ve.",
+  "impostorTextConfirmVote": "Ndima kupona",
+  "impostorTextDescribeWords": "Ntendula bangogo kukonda kutuba yo pwelele. Mona nani ke sala luvunu.",
+  "impostorTextEliminatedPlayer": "Muntu ya nsaka ya kukatula",
+  "impostorTextEveryonesRoles": "Bisalu ya bantu yonso",
+  "impostorTextFinishRevealRoles": "Manisa mpi monisa bisalu",
+  "impostorTextFirstToSpeak": "Muntu ya ntete ya kutuba",
+  "impostorTextGameOver": "Nsaka me mana",
+  "impostorTextHideCard": "Bumba karte",
+  "impostorTextImpostor": "Muntu ya luvunu",
+  "impostorTextImpostorCard": "Nge kele muntu ya luvunu. Kubika ve nde ata muntu mosi kuzaba!",
+  "@impostorTextImpostorCard": {
+    "description": "Social deduction / bluffing game: the impostor must avoid being recognized by other players. 'Blend in' means act inconspicuously, not physically mix substances."
+  },
+  "impostorTextImpostorCounter": "Bantu ya luvunu (kukonda ngogo)",
+  "impostorTextImpostorsWin": "Bantu ya luvunu kele ntalu mosi to mingi kuluta bantu ya nkaka ya nsaka yina me bikala.",
+  "impostorTextKeyWords": "Bangogo ya mfunu",
+  "impostorTextKeyWordsInfo": "Ngogo ya mfunu mosi ya kuluta sambu na bantu ya kieleka zole (ti na tatu). Bo ke kabula bangogo: konso muntu ya nsaka ke baka kaka karte mosi.",
+  "impostorTextManualVotingInfo": "Beno pona beno mosi mutindu ya kupesa vote. Application ta baka ve bavote yina.",
+  "impostorTextMultipleRounds": "Batour mingi ya vote",
+  "impostorTextMultipleRoundsInfo": "Vutula yo tii na ntangu bo ta mona bantu yonso ya luvunu to ntalu na bo ta vanda mosi ti bantu ya nkaka ya nsaka yina me bikala.",
+  "impostorTextNewGame": "Nsaka ya mpa",
+  "impostorTextNextPlayer": "Muntu ya nsaka ya kulanda",
+  "impostorTextNextRound": "Tour ya kulanda",
+  "impostorTextPassTo": "Pesa na",
+  "impostorTextPassVoter": "Pesa telefone na muntu yina ta pona. Bantu ya nkaka fwete mona ve mambu ya yandi me pona.",
+  "impostorTextPlayerCount": "Bantu ya nsaka {count}",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRegular": "Ya ntangu yonso",
+  "impostorTextRevealCard": "Monisa karte",
+  "impostorTextRoleLimits": "Bandilu ya bikesa: bantu ya luvunu fwete vanda fioti kuluta ndambu ya bantu. Bantu ya luvunu mpi bantofi ya kinsweki yonso fwete luta ve ndambu ya bantu ya nsaka.",
+  "impostorTextRoleValue": "Kisalu: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextRoundNumber": "Tour {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextSecretCard": "Karte na nge ya kinsweki",
+  "impostorTextSecretVoting": "Vote ya kinsweki",
+  "impostorTextSecretVotingInfo": "Konso muntu ya nsaka ke pona na kinsweki.",
+  "impostorTextSeeFinalResult": "Tala nsuka ya nsaka",
+  "impostorTextSetUpGame": "Yidika nsaka",
+  "impostorTextShowCandidates": "Monisa bantu ya kupona",
+  "impostorTextStartError": "Betu me kuka ve na kuyantika nsaka. Tala kuyidika.",
+  "impostorTextStartGame": "Yantika nsaka",
+  "impostorTextStartSecretVoting": "Yantika vote ya kinsweki",
+  "impostorTextTimeToGiveClues": "Ntangu ya kupesa bidimbu!",
+  "impostorTextUndercover": "Ntofi ya kinsweki",
+  "impostorTextUndercoverCounter": "Bantofi ya kinsweki (ngogo ya kufwanana)",
+  "impostorTextUndercoverInfo": "Ntofi ya kinsweki ke mona ngogo ya nkaka mpi ke zaba ve kisalu na yandi.",
+  "impostorTextVoteAgain": "Pona diaka",
+  "impostorTextVotesCount": "Bavote {count}",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingComplete": "Vote me mana.",
+  "impostorTextVotingResults": "Mambu ya me basika na vote",
+  "impostorTextVotingTie": "Egalité: ata muntu mosi ve me katuka.",
+  "lastPlayer": "Muntu ya nsaka ya nsuka",
+  "managePlayers": "Yidika bantu ya nsaka",
+  "managePlayersButton": "Yidika bantu ya nsaka",
+  "manageTeam": "Yidika ekipi",
+  "mostLikelyUpper": "NANI LENDA?",
+  "myBets": "Bapari na mono:",
+  "nameTooLong": "Zina lenda luta ve baletre 15",
+  "next": "Ya kulanda",
+  "nextChallenge": "Reto ya kulanda",
+  "nextPlayer": "Muntu ya nsaka ya kulanda",
+  "noBetsYet": "Bapari kele ntete ve",
+  "noChanges": "BANSOBA KELE VE",
+  "placeYourBets": "Beno tula bapari!",
+  "playAgain": "Sakana diaka",
+  "playerNameHint": "Zina ya muntu ya nsaka",
+  "playersLabel": "Bantu ya nsaka:",
+  "playersReady": "{count, plural, =1{muntu 1 ya nsaka me yilama} other{bantu {count} ya nsaka me yilama}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playerWon": "{player} me nunga nsaka",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "preferenceTitle": "Inki nge ke zola kuluta?",
+  "previous": "Ya ntwala",
+  "privacyOptionsTooltip": "Mutindu ya kinsweki",
+  "raceAboutToStart": "Nsaka ya bampunda ta yantika ntama fioti!",
+  "redTeam": "Ekipi ya mbwaki",
+  "rewardShop_balance": "Mbongo ya me bikala",
+  "rewardShop_billiards": "Balle ya billard",
+  "rewardShop_bowling": "Quille ya bowling",
+  "rewardShop_bunny": "Lapin ya Pâques",
+  "rewardShop_buy": "Sumba",
+  "rewardShop_can": "Boîte ya soda",
+  "rewardShop_controller": "Manette ya nsaka",
+  "rewardShop_dart": "Dart",
+  "rewardShop_disco": "Balle ya disco",
+  "rewardShop_fortuneWheel": "Pine ya makambu ya mbote",
+  "rewardShop_gift": "Tata Noël",
+  "rewardShop_glass": "Kopo ya mpamba",
+  "rewardShop_heel": "Sapatu ya talon ya nda",
+  "rewardShop_horse": "Mpunda",
+  "rewardShop_ice": "Kitini ya glaçon",
+  "rewardShop_images": "Bifwanisu ya bantu ya nsaka",
+  "rewardShop_impostor": "Muntu ya luvunu",
+  "rewardShop_joker": "Joker",
+  "rewardShop_linkedPlayers": "Kangisa bantu ya nsaka",
+  "rewardShop_manualIcons": "Pona bifwanisu ya bantu ya nsaka",
+  "rewardShop_nextRefresh": "Ta kuma ya mpa na {time}",
+  "rewardShop_phone": "Telefone",
+  "rewardShop_pumpkin": "Mbika",
+  "rewardShop_soda": "Dibungu ya soda",
+  "rewardShop_title": "Magasin ya matabisi",
+  "rouletteBlack": "Ndombe",
+  "rouletteBlackUpper": "NDOMBE",
+  "rouletteColorResult": "Langi: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "rouletteColumnOne": "Kilonga 1",
+  "rouletteColumnThree": "Kilonga 3",
+  "rouletteColumnTwo": "Kilonga 2",
+  "rouletteEven": "Ya kukabana na zole",
+  "rouletteEvenUpper": "YA KUKABANA NA ZOLE",
+  "rouletteFirstDozen": "12 ya ntete",
+  "rouletteGreen": "Vert",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteOdd": "Ya kukabana ve na zole",
+  "rouletteOddUpper": "YA KUKABANA VE NA ZOLE",
+  "roulettePayoutTwoToOne": "2 na 1",
+  "rouletteRed": "Mbwaki",
+  "rouletteRedUpper": "MBWAKI",
+  "rouletteResult": "Mambu ya me basika na roulette",
+  "rouletteSecondDozen": "12 ya zole",
+  "rouletteThirdDozen": "12 ya tatu",
+  "secondsRemaining": "basegonde ya me bikala",
+  "skipTimer": "Luta ntangu",
+  "spinRoulette": "Balula roulette",
+  "startRace": "Yantika nsaka ya bampunda",
+  "startTimer": "Yantika kutanga ntangu",
+  "suitBastos": "Bâtons",
+  "suitCopas": "Bakopo",
+  "suitEspadas": "Mbele ya nda",
+  "suitOros": "Bibende ya mbongo",
+  "supportLicenses": "Mambu ya Wombo Combo",
+  "supportOnlineProjects": "Nge lenda sadisa mono sambu bisalu na mono bikala na internet!",
+  "supportOpenLinkFailed": "Betu me kuka ve na kukangula lien.",
+  "supportOtherProjects": "Bisalu ya nkaka",
+  "supportProjectTooltip": "Sadisa kisalu yai",
+  "tapAnywhereToContinue": "Finika ata wapi sambu na kulanda",
+  "tapDiceToRoll": "Finika dé\nsambu na kubalula yo",
+  "tapToSkip": "Finika sambu na kuluta",
+  "teams": "Baekipi",
+  "thanksForPlaying": "Matondo sambu na kusakana Wombo Combo!",
+  "timeUp": "Ntangu me mana!",
+  "truthTitle": "Kieleka",
+  "truthUpper": "KIELEKA",
+  "turnOf": "Mbala ya:",
+  "versusTextArmWrestle": "Duel ya maboko",
+  "versusTextArmWrestleInfo": "Tula baluketo ya maboko na mesa ya ngolo, kanga maboko mpi meka kukitisa diboko ya muntu ya nkaka. Yambula mbala mosi kana yo ke pesa mpasi.",
+  "versusTextBetPrompt": "Nani nge ke yindula nde ta nunga? Beno tula bapari!",
+  "versusTextBlackjack": "Blackjack",
+  "versusTextBlackjackHit": "Baka karte",
+  "versusTextBlackjackInfo": "Konso muntu ya nsaka ke baka bakarte zole. Baka ya nkaka to telama. Muntu yina kele ti ntalu ya kuluta kukonda kuluta 21 ke nunga.",
+  "minigamesTitle": "Bansaka ya fioti",
+  "versusTextConnectFour": "Iya na ndonga",
+  "versusTextConnectFourInfo": "Tula pion na mulonga. Tula iya na ndonga na nzo-nzila, na zulu-nsi to na diagonal sambu na kununga.",
+  "versusTextSlidingTicTacToe": "Tatu na ndonga yina ke kwenda",
+  "versusTextSlidingTicTacToeInfo": "Konso muntu tula bapion tatu, ebuna sala bakwenda tii na tanu na muntu mosi. Nataka pion na nge mosi na kare ya mpamba. Tatu na ndonga ke nunga. Kana muntu me nunga ve, egalité na nima ya batour nana ya muntu mosi.",
+  "versusTextSelectPiece": "Pona pion",
+  "versusTextSelectDestination": "Pona kare ya mpamba",
+  "versusTextBrisca": "Brisca",
+  "versusTextBriscaInfo": "Konso muntu ke baka bakarte tatu, ebuna batour tatu. Karte ya atout ya kuluta ke nunga, kana yo kele ve, karte ya kuluta ya mutindu ya karte ya bo tulaka ntete ke nunga. Muntu ya kununga ke yantika tour ya kulanda.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Muntu ya kununga batour mingi ke nunga.",
+  "versusTextBriscaTrump": "Atout",
+  "versusTextBriscaShowHand": "Monisa bakarte na mono",
+  "versusTextBriscaNextTrick": "Tour ya kulanda",
+  "versusTextSecretSum": "Ntalu ya kinsweki",
+  "versusTextSecretSumInfo": "Na kinsweki, konso muntu ya nsaka pona ntalu mosi banda 1 tii na 3 mpi meka kuzaba ntalu ya bakupona yonso zole banda 2 tii na 6. Muntu yina ta vanda pene-pene ke nunga. Kana ntama kele mosi, egalité.",
+  "versusTextSecretNumber": "Ntalu ya kinsweki",
+  "versusTextTotalGuess": "Meka kuzaba ntalu yonso",
+  "versusTextConfirmChoice": "Ndima",
+  "versusTextBlackjackStand": "Telama",
+  "versusTextBoardMatch": "---- mpi ---- ke nwana na ****",
+  "versusTextCard": "Karte",
+  "versusTextCardMatch": "Bakarte ya kufwanana",
+  "versusTextCardMatchCorrect": "Mutindu ya mbote! +1",
+  "versusTextCardMatchFalse": "Kifu! -1",
+  "versusTextCardMatchInfo": "Tala bakarte zole na basegonde 20. Kana yonso kele ti ntalu mosi, finika buto na nge na ntwala ya muntu ya nkaka. Kana nge finika mbote ntete, nge baka point 1; kana ntalu me swaswana, nge vidisa point 1. Muntu yina kele ti bapoint mingi ke nunga.",
+  "versusTextCardMatchRound": "Bakarte zole",
+  "versusTextCardMatchTap": "ME FWANANA!",
+  "versusTextCardRank": "ntalu",
+  "versusTextCell": "Kare",
+  "versusTextClockPass": "Pesa telefone na",
+  "versusTextClockRunning": "Ntangu kele ya kubumbana. Yambula yo pene-pene na basegonde tanu mutindu nge lenda.",
+  "versusTextClockStart": "Yantika kutanga ntangu",
+  "versusTextClockStop": "YAMBULA!",
+  "versusTextClockTarget": "Lukanu: 5.000 s",
+  "versusTextClover": "trèfle",
+  "versusTextCoin": "dibende ya mbongo",
+  "versusTextCrown": "korone",
+  "versusTextDanceDuel": "Duel ya kubina",
+  "versusTextDanceDuelInfo": "Bantu zole bina na basegonde 20 na nkunga to rythme ya ekipi me pona. Bantu ya nkaka pona muntu ya kununga.",
+  "versusTextDiamond": "diama",
+  "versusTextDiceDuel": "Duel ya dé",
+  "versusTextDiceDuelInfo": "Konso muntu ya nsaka balula dé mosi. Ntalu ya kuluta ke nunga; kana ntalu kele mosi, egalité.",
+  "versusTextDiceRoll": "Balula dé",
+  "versusTextDraw": "Egalité!",
+  "versusTextEmptyCell": "mpamba",
+  "versusTextFaceDown": "luse na nsi",
+  "versusTextFashionShow": "Duel ya défilé",
+  "versusTextFashionShowInfo": "Na ndonga, beno tambula mutindu ya kitoko yina nge me yindula. Konso muntu kele ti basegonde 20. Ekipi ta pona muntu ya tambulaka mbote.",
+  "versusTextFlexibilityDuel": "Duel ya nitu ya kupetama",
+  "versusTextFlexibilityDuelInfo": "Telama kukonda kupeta makulungwa, meka kusimba misapi ya makulu na nge. Muntu yina ta kuma ntama kukonda kupeta makulungwa ke nunga. Kusala yo ngolo ve.",
+  "versusTextFloorRaceDuel": "Duel ya ntinu na ntoto",
+  "versusTextFloorRaceDuelInfo": "Na ntoto ya kukonda bigonsa mpi ya pwelele, beno zole lala ti makulu me vukana mpi maboko pembeni ya nitu. Kwenda nswalu tii na nsuka ya beno me ndima na pene-pene kukonda kutelama. Yambula kana nge kudiwa mbote ve.",
+  "versusTextHeart": "ntima",
+  "versusTextHigher": "Kuzanguka",
+  "versusTextHigherContinue": "Karte ya kulanda",
+  "versusTextHigherCorrect": "Mutindu ya mbote!",
+  "versusTextHigherLower": "Ya kuluta to ya fioti",
+  "versusTextHigherLowerInfo": "Pesa telefone na ndonga. Konso muntu meka kuzaba kana karte ya kulanda ta vanda ya kuluta to ya fioti, mbala tanu. As kele ya kuluta; muntu yina me zaba mbote mbala mingi ke nunga.",
+  "versusTextHigherPass": "Pesa telefone na",
+  "versusTextHigherProgress": "Mbandukulu ya ngindu",
+  "versusTextHigherReady": "Monisa karte na mono",
+  "versusTextHigherWrong": "Kifu fioti!",
+  "versusTextHighFive": "Duel ya kusala nswalu",
+  "versusTextHighFiveInfo": "Tula maboko na ntwala. Konso muntu kele ti mimekano tatu ya kusimba diboko ya muntu ya nkaka na ntwala yandi katula yo. Soba bikesa na nima ya konso mbandu.",
+  "versusTextJokeDuel": "Duel ya bansaka ya mbi",
+  "versusTextJokeDuelInfo": "Na ndonga, tuba bansaka ya mbi kukonda kuseka. Muntu ya ntete yina ta seka ke vidisa. Kana ata muntu mosi ve me seka, ekipi pona muntu yina ke seki bantu kuluta.",
+  "versusTextLightFalseStart": "Kuyantika ya kifu",
+  "versusTextLightFinished": "Me mana",
+  "versusTextLightNoReaction": "Mvutu kele ve",
+  "versusTextLightNow": "KWENDA!",
+  "versusTextLightPress": "FINIKA!",
+  "versusTextLightWait": "VINGILA",
+  "versusTextLower": "Ya fioti",
+  "versusTextMatched": "Me fwanana",
+  "versusTextMemory": "Kuyibuka",
+  "versusTextMemoryInfo": "Mona bakarte zole ya kufwanana. Kana nge mona zole ya kufwanana, nge sala tour ya nkaka.",
+  "versusTextObjectFlirtDuel": "Duel ya kutuba kitoko na kima",
+  "versusTextObjectFlirtDuelInfo": "Konso muntu ya nsaka tuba ngogo ya kitoko mpi ya kusekisa na kima yina kele na luzingu ve, bonso lampe to coussin. Ekipi pona muntu yina me seki bo kuluta.",
+  "versusTextOddsEvens": "Ya kukabana ve to ya kukabana na zole",
+  "versusTextOddsEvensInfo": "Pona ya kukabana ve to ya kukabana na zole, ebuna konso muntu monisa misapi 0 tii na 5 na ntangu mosi. Vukisa ntalu sambu na kuzaba muntu ya kununga.",
+  "versusTextParanormalStoryDuel": "Masolo ya mpila ya nkaka",
+  "versusTextParanormalStoryDuelInfo": "Konso muntu ya nsaka tuba disolo na yandi ya kuluta ya kuyituka to ya kinsweki. Ekipi pona disolo ya kuluta ya kuyituka.",
+  "versusTextPerfectTimer": "Chronomètre ya mbote",
+  "versusTextPerfectTimerInfo": "Konso muntu ya nsaka fwete yambula kutanga ntangu ya kinsweki pene-pene na basegonde 5.000. Pesa telefone na kati ya batour. Muntu yina me kuma pene-pene ke nunga.",
+  "versusTextPoker": "Poker ya bakarte 5",
+  "versusTextPokerDraw": "Ndima bakarte",
+  "versusTextPokerIntro": "Konso muntu ya nsaka ke baka bakarte tanu mpi lenda soba tii na bakarte tatu. Bakarte ya kuluta mbote ke nunga. Pesa telefone na kati ya batour.",
+  "versusTextPokerPass": "Pesa telefone na muntu ya bo me tuba zina na yandi. Kaka yandi fwete kangula bakarte na yandi.",
+  "versusTextPokerReveal": "Monisa bakarte na mono",
+  "versusTextPokerSelection": "Pona bakarte tii na tatu ya kusoba to simba tanu yonso.",
+  "versusTextPong": "Pong ya ntama",
+  "versusTextPongField": "Pong na nda. Tambusa paddle ya zulu to ya nsi na lweka na lweka.",
+  "versusTextPongInfo": "Konso muntu ya nsaka ke tambusa paddle na nsuka ya telefone na yandi. Muntu ya ntete ya kukuma bapoint 3 ke nunga.",
+  "versusTextPrecision": "Kuluta mbote",
+  "versusTextPrecisionAttempt": "Mbandu",
+  "versusTextPrecisionInfo": "Konso muntu ya nsaka yambula kidimbu na yandi yina ke tambuka pene-pene na kati. Konso muntu kele ti mimekano 3 mpi basegonde 15 yonso. Konso mbandu lenda baka bapoint 100. Muntu yina kele ti bapoint mingi ke nunga.",
+  "versusTextPrecisionLast": "Mbandu ya nsuka",
+  "versusTextPrecisionPoints": "bapoint",
+  "versusTextPrecisionStop": "YAMBULA!",
+  "versusTextPrecisionTarget": "Yambula kidimbu yina ke tambuka na kati",
+  "versusTextPushUpDuel": "Duel ya pompes",
+  "versusTextPushUpDuelInfo": "Beno zole sala pompes mingi mutindu beno lenda mbote na basegonde 20. Tanga kaka yina beno me sala yonso mbote; ntalu ya kuluta ke nunga. Yambula kana nge wa mpasi.",
+  "versusTextRockPaper": "Dibanga, papie, ciseaux",
+  "versusTextRockPaperInfo": "Kana betu tuba tatu, beno zole monisa dibanga, papie to ciseaux. Muntu ya kununga mingi na batour tatu ke nunga.",
+  "versusTextSpade": "pique",
+  "versusTextSquatDuel": "Duel ya squats",
+  "versusTextSquatDuelInfo": "Beno zole sala squats mingi mutindu beno lenda mbote na basegonde 20. Tanga kaka yina beno me sala yonso mbote; ntalu ya kuluta ke nunga. Yambula kana nge wa mpasi.",
+  "versusTextStaring": "Duel ya kutala na meso",
+  "versusTextStaringInfo": "Tala meso ya muntu ya nkaka. Muntu ya ntete ya kukanga meso fioti to ya kuseka ke vidisa.",
+  "versusTextStart": "Yantika",
+  "versusTextTap": "FINIKA!",
+  "versusTextTapRace": "Duel ya kufinika nswalu",
+  "versusTextTapRaceInfo": "Bantu zole ya nsaka finika konso muntu buto na yandi nswalu mutindu yandi lenda na basegonde 10. Ntalu ya bapoint ya kuluta ke nunga.",
+  "versusTextThumbWar": "Duel ya misapi ya nene",
+  "versusTextThumbWarInfo": "Kanga maboko mpi meka kukanga musapi ya nene ya muntu ya nkaka na nsi na basegonde tatu.",
+  "versusTextTicTacToe": "Tatu na ndonga",
+  "versusTextTicTacToeInfo": "Beno sala na ndonga. Tula bapion tatu na ndonga sambu na kununga.",
+  "versusTextTrafficLight": "Mwinda ya nzila",
+  "versusTextTrafficLightInfo": "Vingila mwinda ya vert, ebuna finika buto na nge. Kufinika ntangu mwinda kele mbwaki kele kuyantika ya kifu mpi nge ke vidisa. Muntu yina me finika nswalu kuluta ke nunga.",
+  "versusTextTurn": "Tour:",
+  "versusTextTwerkDuel": "Duel ya twerk",
+  "versusTextTwerkDuelInfo": "Bantu zole ya nsaka bina twerk ya nkufi. Ekipi pona muntu yina me bina mutindu ya nkaka kuluta; kusala yo kele na luzolo.",
+  "versusTextVersus": "Duel",
+  "versusTextVs": "VS",
+  "versusTextWanted": "Kusosa",
+  "versusTextWantedFind": "Sosa",
+  "versusTextWantedInfo": "Mona bifwanisu 3 ya kufwanana kati na bifwanisu 35 yina ke tambuka na kisika na nge. Muntu ya ntete ya kumona yonso 3 ke nunga. Na nima ya basegonde 20, muntu yina kele ti bapoint mingi ke nunga; kana bapoint kele mosi, egalité.",
+  "versusTextWins": "me nunga!",
+  "volumeTooltip": "Ndinga",
+  "wait": "Vingila…",
+  "webLoadGamesFailed": "Betu me kuka ve na kubaka bansaka. Tala connexion na nge.",
+  "whatDoYouPreferUpper": "INKI NGE KE ZOLA KULUTA?",
+  "yoNuncaUpper": "MONO ME SALAKA NTETE VE",
+  "rewardShop_reorderPlayers": "Yidika diaka ndonga ya bantu ya nsaka",
+  "rewardShop_statistics": "Bantalu ya nsaka",
+  "rewardShop_bottleGame": "Balula dibungu",
+  "rewardShop_playTime": "Ntangu ya nsaka",
+  "rewardShop_features": "Bisalu ya application",
+  "gameStats_progress": "Kuyela ya nsaka",
+  "gameStats_activity": "Mono me sakana mingi nki?",
+  "gameStats_time": "Ntangu",
+  "gameStats_totalTime": "Ntangu yonso",
+  "gameStats_prompts": "Mambu ya nsaka",
+  "gameStats_gamesAndSpins": "Bansaka mpi kubalula",
+  "gameStats_boardSpaces": "Bakare ya tablo",
+  "gameStats_group": "Ekipi na mono",
+  "gameStats_groupSize": "Ntalu ya bantu ya ekipi",
+  "gameStats_groupPlayers": "Nge ke sakana ti nani?",
+  "gameStats_averagePlayers": "Ntalu ya bantu ya nsaka na moyenne",
+  "gameStats_noData": "Bansangu kele ntete ve",
+  "gameStats_versusDraws": "Baegalité ya Duel",
+  "gameStats_versusMatches": "Bansaka na mitindu ya Duel",
+  "gameStats_trackingNotice": "Bantalu ya mpa ta sonikama banda na nsoba yai kukwenda na ntwala.",
+  "gameStats_spins": "Kubalula",
+  "rouletteModeForFun": "Sambu na kuseka"
+}

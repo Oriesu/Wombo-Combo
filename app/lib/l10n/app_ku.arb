@@ -1,0 +1,589 @@
+{
+  "@@locale": "ku",
+  "achievementDescription_christmas_list_switch": "Di dema Noelê de lîstikvanekî di navbera lîsteyên baş û xirab ên Baba Noel de biguhezîne.",
+  "achievementDescription_countdown_100": "100 peywirên jimartina paşve keşf bike.",
+  "achievementDescription_countdown_300": "300 peywirên jimartina paşve keşf bike.",
+  "achievementDescription_countdown_all": "Hemû peywirên jimartina paşve keşf bike.",
+  "achievementDescription_daredevil_100": "100 peywiran keşf bike.",
+  "achievementDescription_daredevil_all": "Hemû peywiran keşf bike.",
+  "achievementDescription_easter_eggs": "Di dema Cejna Paskalyayê de her heft hêkên veşartî bibîne.",
+  "achievementDescription_filthy_rich": "Di heman demê de 1.000 xal hebin.",
+  "achievementDescription_generic_321_played": "3, 2, 1...! bilîze.",
+  "achievementDescription_generic_all_played": "Hemû awayên lîstikê keşf bike.",
+  "achievementDescription_generic_impostor_played": "Xapîner carekê bilîze.",
+  "achievementDescription_generic_most_likely_played": "Kî herî zêde dibe ku? bilîze.",
+  "achievementDescription_generic_never_played": "Min qet nekiriye bilîze.",
+  "achievementDescription_generic_teams_played": "Peywirên Tîmê bilîze.",
+  "achievementDescription_generic_terrible_played": "Biryarên Xirab bilîze.",
+  "achievementDescription_generic_truth_dare_played": "Rastî an Cesaret bilîze.",
+  "achievementDescription_generic_versus_played": "Versus carekê bilîze.",
+  "achievementDescription_halloween_jokers": "Her çar jokerên Halloween ji her du deste kartan vekin.",
+  "achievementDescription_horse_race_four_suits": "Bi her çar cureyên kartan bi ser bikeve.",
+  "achievementDescription_horse_race_played": "Pêşbirka hespan bide destpêkirin.",
+  "achievementDescription_impostor_100": "100 peyvên cuda yên sivîlan di Xapîner de keşf bike.",
+  "achievementDescription_impostor_all": "Hemû peyvên sivîlan di Xapîner de keşf bike.",
+  "achievementDescription_impostor_role_master": "Di Xapîner de bi heman lîstikvanî wek sivîl, xapîner û sîxur bi ser bikeve.",
+  "achievementDescription_minigame_explorer": "Hemû lîstikên biçûk ên galeriyê bilîze.",
+  "achievementDescription_most_likely_legend": "Hemû pirsên Kî herî zêde dibe ku? keşf bike.",
+  "achievementDescription_never_100": "100 hevokên Min qet nekiriye keşf bike.",
+  "achievementDescription_never_300": "300 hevokên Min qet nekiriye keşf bike.",
+  "achievementDescription_never_500": "500 hevokên Min qet nekiriye keşf bike.",
+  "achievementDescription_never_all": "Hemû hevokên Min qet nekiriye keşf bike.",
+  "achievementDescription_roulette_master_of_gambling": "Di ruletê de şertê sifirê bi ser bikeve.",
+  "achievementDescription_roulette_place_your_bets": "Ruletê carekê bilîze.",
+  "achievementDescription_team_challenge_champion": "Hemû peywirên tîmê keşf bike.",
+  "achievementDescription_terrible_decisions_expert": "Hemû biryarên xirab keşf bike.",
+  "achievementDescription_truth_seeker": "Hemû pirsên rastiyê keşf bike.",
+  "achievementDescription_wombo_combo_champion": "Lîstikek Wombo Combo temam bike.",
+  "achievementDescription_wombo_combo_geek": "Hemû pirsên geek keşf bike.",
+  "achievementEasterEgg": "Hêka veşartî ya Paskalyayê",
+  "achievementsCount": "Ji {total} {completed} vekirî ne",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "achievementsLoadError": "Pêşketin nehat barkirin.",
+  "achievementsLocked": "Kilîtkirî",
+  "achievementsPlayUnavailable": "Google Play Games ne amade ye. Tu dikarî li vir destkeftiyên xwe bibînî.",
+  "achievementsRefreshProgress": "Pêşketinê nû bike",
+  "achievementsTitle": "Destkeftî",
+  "achievementsUnlocked": "Vekirî",
+  "achievementTitle_christmas_list_switch": "Noel: Xirab an baş?",
+  "achievementTitle_countdown_100": "3, 2, 1...!: Nûbihar",
+  "achievementTitle_countdown_300": "3, 2, 1...!: Pispor",
+  "achievementTitle_countdown_all": "3, 2, 1...!: Efsane",
+  "achievementTitle_daredevil_100": "Rastî an Cesaret: Bê tirs",
+  "achievementTitle_daredevil_all": "Rastî an Cesaret: Bê tirs II",
+  "achievementTitle_easter_eggs": "Paskalya: Nêçîrvanê hêkan",
+  "achievementTitle_filthy_rich": "Geleyî dewlemend",
+  "achievementTitle_generic_321_played": "3, 2, 1...!: Jimartina paşve dest pê kir",
+  "achievementTitle_generic_all_played": "Keşfkarê moda şahiyê",
+  "achievementTitle_generic_impostor_played": "Xapîner: Di bin şikê de",
+  "achievementTitle_generic_most_likely_played": "Kî herî zêde dibe ku?: Hilbijartina yekem",
+  "achievementTitle_generic_never_played": "Min qet nekiriye: Dora yekem",
+  "achievementTitle_generic_teams_played": "Peywirên Tîmê: Lîstikvanê tîmê",
+  "achievementTitle_generic_terrible_played": "Biryarên Xirab: Hilbijartina zehmet",
+  "achievementTitle_generic_truth_dare_played": "Rastî an Cesaret: Dora te",
+  "achievementTitle_generic_versus_played": "Versus: Duela yekem",
+  "achievementTitle_halloween_jokers": "Çar jokerên qiyametê",
+  "achievementTitle_horse_race_four_suits": "Pêşbirka hespan: Çar cureyên kartan",
+  "achievementTitle_horse_race_played": "Pêşbirka hespan: Xeta destpêkê",
+  "achievementTitle_impostor_100": "Xapîner: Hostayê xapandinê",
+  "achievementTitle_impostor_all": "Xapîner: Efsane",
+  "achievementTitle_impostor_role_master": "Hostayê hemû rolan",
+  "achievementTitle_minigame_explorer": "Keşfkarê lîstikên biçûk",
+  "achievementTitle_most_likely_legend": "Kî herî zêde dibe ku?: Efsane",
+  "achievementTitle_never_100": "Min qet nekiriye: Nûbihar",
+  "achievementTitle_never_300": "Min qet nekiriye: Lîstikvanê berdewam",
+  "achievementTitle_never_500": "Min qet nekiriye: Pispor",
+  "achievementTitle_never_all": "Min qet nekiriye: Efsane",
+  "achievementTitle_roulette_master_of_gambling": "Rulet: Hostayê kumarê",
+  "achievementTitle_roulette_place_your_bets": "Rulet: Şertên xwe daynin",
+  "achievementTitle_team_challenge_champion": "Şampiyonê peywirên tîmê",
+  "achievementTitle_terrible_decisions_expert": "Pisporê biryarên xirab",
+  "achievementTitle_truth_seeker": "Rastî an Cesaret: Lêgerînerê rastiyê",
+  "achievementTitle_wombo_combo_champion": "Şampiyonê Wombo Combo",
+  "achievementTitle_wombo_combo_geek": "Geekê Wombo Combo",
+  "add": "Zêde bike",
+  "addNamesHint": "Navan zêde bike",
+  "addNamesUnlockModes": "Lîstikvanan zêde bike da ku mod, peywir û pirsên din vebin",
+  "adultWarning": "Di vê sepanê de mijarên mezinan û behsa alkolê hene. Tenê ji bo mezinan e",
+  "appearanceApply": "Bisepîne",
+  "appearanceBlue": "Şîn",
+  "appearanceButton": "Bişkojka {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "appearanceDarkMode": "Rûyê navberê yê tarî",
+  "appearanceEventInterface": "Rûyê navberê yê bûyerê",
+  "appearanceGreen": "Kesk",
+  "appearanceInvalidColor": "Spî û reş nayên qebûlkirin.",
+  "appearanceLightColor": "Rengê navbera ronî",
+  "appearanceNormalOnly": "Ji bo navbera asayî ye; bûyer rengên xwe diparêzin.",
+  "appearanceRed": "Sor",
+  "appearanceTitle": "Xuyanî",
+  "appStartupFailed": "Wombo Combo dest pê nekir.\n{error}",
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "back": "Paşve",
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "betOnWinningHorse": "Li ser hespê ku tu difikirî wê bi ser bikeve şert deyne",
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "blueTeam": "Tîma şîn",
+  "bugReportAdditionalInfoHint": "Çi qewimî? Te hêvî dikir çi bibe?",
+  "bugReportAdditionalInfoLabel": "Agahiyên zêde",
+  "bugReportCategoryFunctionality": "Xebitîn",
+  "bugReportCategoryOther": "Yên din",
+  "bugReportCategoryTranslation": "Werger",
+  "bugReportDiagnosticsNote": "Daneyên teknîkî yên ekrana niha bixweber tên tomarkirin. Navên lîstikvanan têde nînin.",
+  "bugReportSend": "Raporê bişîne",
+  "bugReportSendFailed": "Rapor nehat şandin",
+  "bugReportSendFailedCopied": "Nehat şandin. Rapor li panoya kopîkirinê hate kopîkirin.",
+  "bugReportSending": "Tê şandin…",
+  "bugReportSent": "Rapor bi serkeftî hat şandin",
+  "bugReportTitle": "Çewtiyekê ragihîne",
+  "bugReportTypeLabel": "Cureyê çewtiyê",
+  "cellChallengeTitle": "Peywir",
+  "cellGeekQuestionTitle": "Pirsa geek",
+  "cellLabel": "Qutî:",
+  "cellNumber": "Qutiya {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "Guhertin bixweber tên tomarkirin",
+  "choose": "Hilbijêre:",
+  "christmasGoodTeam": "Zarokên baş",
+  "christmasNaughtyTeam": "Zarokên xirab",
+  "congratulations": "Pîroz be!",
+  "continueButton": "Berdewam bike",
+  "currentPlayers": "Lîstikvanên niha ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dareUpper": "PEYWIR",
+  "deck": "Desteya kartan",
+  "deckCards": "{count, plural, =0{0 kart} =1{1 kart} other{{count} kart}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "discards": "Kartên avêtî",
+  "drawCard": "Kartekê bikşîne",
+  "duplicateName": "Ev nav jixwe heye",
+  "empty": "Vala",
+  "enterName": "Ji kerema xwe navekî binivîse",
+  "everyoneWins": "Her kes bi ser dikeve!",
+  "firstPlayer": "Lîstikvanê yekem",
+  "fortuneWheel": "Tekerê şansê",
+  "game321Drink": "3, 2, 1...!",
+  "gameBoardNotConfigured": "Çewtî: Textê lîstikê nehatiye sazkirin",
+  "gameDrinkRoulette": "Rulet",
+  "gameHorseRace": "Pêşbirka hespan",
+  "gameImpostor": "Xapîner",
+  "gameMostLikely": "Kî herî zêde dibe ku?",
+  "gameTerribleDecisions": "Biryarên Xirab",
+  "gameTruthDare": "Rastî an Cesaret",
+  "gameWomboCombo": "Wombo Combo",
+  "gameYoNunca": "Min qet nekiriye",
+  "homeWidgetFirstLaunch": "Sepanê carekê veke da ku widget çalak bibe",
+  "horseRaceProgressA11y": "{suit}: qonaxa {position} ji {total}",
+  "@horseRaceProgressA11y": {
+    "placeholders": {
+      "suit": {
+        "type": "String"
+      },
+      "position": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextAllImpostorsFound": "Hemû xapîner hatin dîtin!",
+  "impostorTextAtLeastThree": "Herî kêm 3 lîstikvan lazim in.",
+  "impostorTextBeginDiscussion": "Nîqaşê bide destpêkirin",
+  "impostorTextChooseElimination": "Hilbijêre kî ji lîstikê derkeve. Tu nikarî dengê xwe bidî xwe.",
+  "impostorTextConfirmVote": "Dengê xwe piştrast bike",
+  "impostorTextDescribeWords": "Peyvan rave bikin bêyî ku rasterast bibêjin. Bibînin kî xwe dide xuyakirin.",
+  "impostorTextEliminatedPlayer": "Lîstikvanê derketî",
+  "impostorTextEveryonesRoles": "Rolên hemû kesan",
+  "impostorTextFinishRevealRoles": "Bi dawî bîne û rolan eşkere bike",
+  "impostorTextFirstToSpeak": "Yê pêşî biaxive",
+  "impostorTextGameOver": "Lîstik bi dawî bû",
+  "impostorTextHideCard": "Kartê veşêre",
+  "impostorTextImpostor": "Xapîner",
+  "impostorTextImpostorCard": "Tu xapîner î. Nehêle kes bizane!",
+  "@impostorTextImpostorCard": {
+    "description": "Social deduction / bluffing game: the impostor must avoid being recognized by other players. 'Blend in' means act inconspicuously, not physically mix substances."
+  },
+  "impostorTextImpostorCounter": "Xapîner (bê peyv)",
+  "impostorTextImpostorsWin": "Hejmara xapîneran wek an zêdetir e ji lîstikvanên mayî.",
+  "impostorTextKeyWords": "Peyvên sereke",
+  "impostorTextKeyWordsInfo": "Ji bo her du sivîlên asayî herî zêde yek peyva sereke (heta sê). Peyv tên belavkirin: her lîstikvan tenê kartekê distîne.",
+  "impostorTextManualVotingInfo": "Hûn bixwe biryar bidin ka çawa deng bidin. Sepan wan dengan bernake.",
+  "impostorTextMultipleRounds": "Çend dorên dengdanê",
+  "impostorTextMultipleRoundsInfo": "Dubare bikin heta hemû xapîner bên dîtin an hejmara wan wek hejmara lîstikvanên din ên mayî bibe.",
+  "impostorTextNewGame": "Lîstika nû",
+  "impostorTextNextPlayer": "Lîstikvanê din",
+  "impostorTextNextRound": "Dora din",
+  "impostorTextPassTo": "Bide",
+  "impostorTextPassVoter": "Telefonê bide yê deng bide. Kesê din hilbijartina wî nebîne.",
+  "impostorTextPlayerCount": "{count} lîstikvan",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRegular": "Asayî",
+  "impostorTextRevealCard": "Kartê eşkere bike",
+  "impostorTextRoleLimits": "Xapîner: bi rastî kêmtir ji nîvê. Xapîner û sîxur bi hev re: herî zêde nîvê lîstikvanan.",
+  "impostorTextRoleValue": "Rol: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextRoundNumber": "Dora {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextSecretCard": "Karta te ya veşartî",
+  "impostorTextSecretVoting": "Dengdanê veşartî",
+  "impostorTextSecretVotingInfo": "Her lîstikvan bi veşartî dengê xwe dide.",
+  "impostorTextSeeFinalResult": "Encama dawî bibîne",
+  "impostorTextSetUpGame": "Lîstikê saz bike",
+  "impostorTextShowCandidates": "Berbijaran nîşan bide",
+  "impostorTextStartError": "Lîstik dest pê nekir. Mîhengan binêre.",
+  "impostorTextStartGame": "Lîstikê bide destpêkirin",
+  "impostorTextStartSecretVoting": "Dengdanê veşartî bide destpêkirin",
+  "impostorTextTimeToGiveClues": "Dema dayîna îşaretan e!",
+  "impostorTextUndercover": "Sîxur",
+  "impostorTextUndercoverCounter": "Sîxur (peyva mîna hev)",
+  "impostorTextUndercoverInfo": "Sîxur peyveke cuda dibîne û rola xwe nizane.",
+  "impostorTextVoteAgain": "Dîsa deng bide",
+  "impostorTextVotesCount": "{count} deng",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingComplete": "Dengdan bi dawî bû.",
+  "impostorTextVotingResults": "Encamên dengdanê",
+  "impostorTextVotingTie": "Wekhevî: kes ji lîstikê dernakeve.",
+  "lastPlayer": "Lîstikvanê dawî",
+  "managePlayers": "Lîstikvanan birêve bibe",
+  "managePlayersButton": "Lîstikvanan birêve bibe",
+  "manageTeam": "Tîmê birêve bibe",
+  "mostLikelyUpper": "KÎ HERÎ ZÊDE DIBE KU?",
+  "myBets": "Şertên min:",
+  "nameTooLong": "Nav nikare ji 15 nîşanan dirêjtir be",
+  "next": "Pêşve",
+  "nextChallenge": "Peywira din",
+  "nextPlayer": "Lîstikvanê din",
+  "noBetsYet": "Hê şert tune",
+  "noChanges": "TU GUHERTIN TUNE",
+  "placeYourBets": "Şertên xwe daynin!",
+  "playAgain": "Dîsa bilîze",
+  "playerNameHint": "Navê lîstikvan",
+  "playersLabel": "Lîstikvan:",
+  "playersReady": "{count, plural, =1{1 lîstikvan amade ye} other{{count} lîstikvan amade ne}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playerWon": "{player} lîstik bi ser xist",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "preferenceTitle": "Tu kîjan tercîh dikî?",
+  "previous": "Berê",
+  "privacyOptionsTooltip": "Vebijarkên nepenîtiyê",
+  "raceAboutToStart": "Pêşbirk wê niha dest pê bike!",
+  "redTeam": "Tîma sor",
+  "rewardShop_balance": "Balans",
+  "rewardShop_billiards": "Topa bîlyardê",
+  "rewardShop_bowling": "Pîna bowlingê",
+  "rewardShop_bunny": "Kevroşkê Paskalyayê",
+  "rewardShop_buy": "Bikire",
+  "rewardShop_can": "Qutiya gazozê",
+  "rewardShop_controller": "Kontrolkera lîstikê",
+  "rewardShop_dart": "Tîra dartê",
+  "rewardShop_disco": "Topa dîsko",
+  "rewardShop_fortuneWheel": "Tekerê şansê",
+  "rewardShop_gift": "Baba Noel",
+  "rewardShop_glass": "Qedeha vala",
+  "rewardShop_heel": "Pêlava bi solê bilind",
+  "rewardShop_horse": "Hesp",
+  "rewardShop_ice": "Perçeyê qeşayê",
+  "rewardShop_images": "Îkonên lîstikvanan",
+  "rewardShop_impostor": "Xapîner",
+  "rewardShop_joker": "Joker",
+  "rewardShop_linkedPlayers": "Lîstikvanan girê bide",
+  "rewardShop_manualIcons": "Îkonên lîstikvanan hilbijêre",
+  "rewardShop_nextRefresh": "Di {time} de nû dibe",
+  "rewardShop_phone": "Telefon",
+  "rewardShop_pumpkin": "Kulîlk",
+  "rewardShop_soda": "Şûşeya gazozê",
+  "rewardShop_title": "Firotgeha xelatan",
+  "rouletteBlack": "Reş",
+  "rouletteBlackUpper": "REŞ",
+  "rouletteColorResult": "Reng: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "rouletteColumnOne": "Stûna 1",
+  "rouletteColumnThree": "Stûna 3",
+  "rouletteColumnTwo": "Stûna 2",
+  "rouletteEven": "Cot",
+  "rouletteEvenUpper": "COT",
+  "rouletteFirstDozen": "Dozena yekem",
+  "rouletteGreen": "Kesk",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteOdd": "Tek",
+  "rouletteOddUpper": "TEK",
+  "roulettePayoutTwoToOne": "2 li 1",
+  "rouletteRed": "Sor",
+  "rouletteRedUpper": "SOR",
+  "rouletteResult": "Encama ruletê",
+  "rouletteSecondDozen": "Dozena duyem",
+  "rouletteThirdDozen": "Dozena sêyem",
+  "secondsRemaining": "çirke mane",
+  "skipTimer": "Dempîv derbas bike",
+  "spinRoulette": "Ruletê bizivirîne",
+  "startRace": "Pêşbirkê bide destpêkirin",
+  "startTimer": "Dempîvê bide destpêkirin",
+  "suitBastos": "Dar",
+  "suitCopas": "Qedeh",
+  "suitEspadas": "Şûr",
+  "suitOros": "Pereyên metal",
+  "supportLicenses": "Derbarê Wombo Combo",
+  "supportOnlineProjects": "Tu dikarî alîkariya min bikî da ku projeyên min li ser înternetê bimînin!",
+  "supportOpenLinkFailed": "Girêdan venebû.",
+  "supportOtherProjects": "Projeyên din",
+  "supportProjectTooltip": "Piştgiriya projeyê bike",
+  "tapAnywhereToContinue": "Li her deverê bitikîne da ku berdewam bikî",
+  "tapDiceToRoll": "Li zarê bitikîne\nda ku wê bavêjî",
+  "tapToSkip": "Ji bo derbasbûnê bitikîne",
+  "teams": "Tîm",
+  "thanksForPlaying": "Spas ji bo lîstina Wombo Combo!",
+  "timeUp": "Dem qediya!",
+  "truthTitle": "Rastî",
+  "truthUpper": "RASTÎ",
+  "turnOf": "Dora:",
+  "versusTextArmWrestle": "Şerê destan",
+  "versusTextArmWrestleInfo": "Enîşkên xwe li ser maseyeke saxlem daynin, destên hev bigirin û hewl bidin destê yê din daxînin. Heke êş bike yekser bisekinin.",
+  "versusTextBetPrompt": "Tu difikirî kî bi ser dikeve? Şertên xwe daynin!",
+  "versusTextBlackjack": "Blackjack",
+  "versusTextBlackjackHit": "Kartekê bikişîne",
+  "versusTextBlackjackInfo": "Her lîstikvan du kartan distîne. Zêdetir bikişînin an bisekinin. Yê ku kombûna wî herî bilind e lê ji 21 derbas nabe bi ser dikeve.",
+  "minigamesTitle": "Lîstikên biçûk",
+  "versusTextConnectFour": "Çar li pey hev",
+  "versusTextConnectFourInfo": "Perçeyekê bavêje stûnekê. Çar perçeyan li pey hev bi dirêjî, bi firehî an qutqutî çêke da ku bi ser bikevî.",
+  "versusTextSlidingTicTacToe": "X-O ya şemitîner",
+  "versusTextSlidingTicTacToeInfo": "Her kes sê perçeyan dayne, paşê her kes heta pênc caran bilive. Perçeyeke xwe biguhezîne her qutiyeke vala. Sê li pey hev bi ser dikevin. Wekî din piştî heşt dor ji bo her kesî wekhevî ye.",
+  "versusTextSelectPiece": "Perçeyekê hilbijêre",
+  "versusTextSelectDestination": "Qutiyeke vala hilbijêre",
+  "versusTextBrisca": "Brisca",
+  "versusTextBriscaInfo": "Ji her kesî re sê kart, sê girtin. Atûta herî bilind bi ser dikeve, an karta herî bilind a rengê destpêkê. Yê serkeftî dest pê dike.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Yê herî zêde girtinan distîne bi ser dikeve.",
+  "versusTextBriscaTrump": "Atût",
+  "versusTextBriscaShowHand": "Kartên min nîşan bide",
+  "versusTextBriscaNextTrick": "Girtina din",
+  "versusTextSecretSum": "Komê veşartî",
+  "versusTextSecretSumInfo": "Her lîstikvan bi veşartî hejmareke ji 1 heta 3 hilbijêre û kombûna her du hejmaran ji 2 heta 6 texmîn dike. Texmîna herî nêzîk bi ser dikeve. Dûrahiya wekhev wekhevî ye.",
+  "versusTextSecretNumber": "Hejmara veşartî",
+  "versusTextTotalGuess": "Kombûnê texmîn bike",
+  "versusTextConfirmChoice": "Piştrast bike",
+  "versusTextBlackjackStand": "Bisekine",
+  "versusTextBoardMatch": "---- û ---- di **** de li hember hev dileyizin",
+  "versusTextCard": "Kart",
+  "versusTextCardMatch": "Kartên wekhev",
+  "versusTextCardMatchCorrect": "Rast! +1",
+  "versusTextCardMatchFalse": "Çewt! -1",
+  "versusTextCardMatchInfo": "Her du kartan 20 çirkeyan temaşe bikin. Gava her du heman nirx nîşan didin, berî lîstikvanê din bişkojka xwe bitikînin. Tikandina yekem a rast 1 xal dide; tikandin dema nirx cuda ne 1 xal winda dike. Herî zêde xal bi ser dikeve.",
+  "versusTextCardMatchRound": "Cot",
+  "versusTextCardMatchTap": "WEKHEV!",
+  "versusTextCardRank": "nirx",
+  "versusTextCell": "Qutî",
+  "versusTextClockPass": "Telefonê bide",
+  "versusTextClockRunning": "Dem veşartî ye. Heta mimkun nêzîkê pênc çirkeyan bisekine.",
+  "versusTextClockStart": "Dempîvê bide destpêkirin",
+  "versusTextClockStop": "RAWESTE!",
+  "versusTextClockTarget": "Armanc: 5.000 s",
+  "versusTextClover": "sêpel",
+  "versusTextCoin": "pereyê metal",
+  "versusTextCrown": "tac",
+  "versusTextDanceDuel": "Duela dansê",
+  "versusTextDanceDuelInfo": "Her du 20 çirkeyan li gorî stran an rîtmê ku kom hilbijêre bireqisin. Kesên din yê serkeftî hilbijêrin.",
+  "versusTextDiamond": "elmas",
+  "versusTextDiceDuel": "Duela zaran",
+  "versusTextDiceDuelInfo": "Her lîstikvan zarekî davêje. Jimara herî bilind bi ser dikeve; jimara wekhev wekhevî ye.",
+  "versusTextDiceRoll": "Zarê bavêje",
+  "versusTextDraw": "Wekhevî!",
+  "versusTextEmptyCell": "vala",
+  "versusTextFaceDown": "rû li erdê",
+  "versusTextFashionShow": "Duela podyûmê",
+  "versusTextFashionShowInfo": "Bi dorê gera moda herî orîjînal bikin. Ji her kesî re heta 20 çirke. Kom gera herî baş hilbijêre.",
+  "versusTextFlexibilityDuel": "Duela nermî",
+  "versusTextFlexibilityDuelInfo": "Bi çokên rast rabin û hewl bidin tiliyên lingên xwe bigirin. Yê ku bêyî guhertina çokan dûrtir diçe bi ser dikeve. Xwe bi zorê nekişînin.",
+  "versusTextFloorRaceDuel": "Pêşbirka erdê",
+  "versusTextFloorRaceDuelInfo": "Li ser erdeke vala û ewle her du bi lingên pêkve û milên li kêleka bedenê razên. Bêyî rabûnê heta xeta dawî ya nêzîk a li hev kirî pêşbirka xwe bikin. Heke êş hebe bisekinin.",
+  "versusTextHeart": "dil",
+  "versusTextHigher": "Bilindtir",
+  "versusTextHigherContinue": "Karta din",
+  "versusTextHigherCorrect": "Rast!",
+  "versusTextHigherLower": "Bilindtir an nizmtir",
+  "versusTextHigherLowerInfo": "Telefonê bi dorê bidin hev. Her lîstikvan pênc caran texmîn dike ka karta din bilindtir e an nizmtir. As herî bilind e; yê herî zêde texmînên rast dike bi ser dikeve.",
+  "versusTextHigherPass": "Telefonê bide",
+  "versusTextHigherProgress": "Texmîn",
+  "versusTextHigherReady": "Karta min nîşan bide",
+  "versusTextHigherWrong": "Ne bi tevahî!",
+  "versusTextHighFive": "Duela refleksê",
+  "versusTextHighFiveInfo": "Destên xwe dirêj bikin. Her lîstikvan sê car hewl dide destê yê din bigire berî ew destê xwe paşve bikişîne. Piştî her hewldanê rolan biguherînin.",
+  "versusTextJokeDuel": "Duela henekên xirab",
+  "versusTextJokeDuelInfo": "Bi dorê henekên ehmeqane bê ken bibêjin. Yê pêşî bikene winda dike. Heke kes nekenî, kom yê herî xweş hilbijêre.",
+  "versusTextLightFalseStart": "Destpêka çewt",
+  "versusTextLightFinished": "Qediya",
+  "versusTextLightNoReaction": "Bertek tune",
+  "versusTextLightNow": "HERE!",
+  "versusTextLightPress": "BITIKÎNE!",
+  "versusTextLightWait": "BISÊKINE",
+  "versusTextLower": "Nizmtir",
+  "versusTextMatched": "wekhev bû",
+  "versusTextMemory": "Bîr",
+  "versusTextMemoryInfo": "Cotên wekhev bibîne. Heke cotekê bibînî, dora te dîsa tê.",
+  "versusTextObjectFlirtDuel": "Duela dilberiya tiştan",
+  "versusTextObjectFlirtDuelInfo": "Her lîstikvan ji tiştekî bêcan re, mîna çirayekê an balîfekê, pesindana henekî û afirîner dide. Kom xweştirîn pêşandan hilbijêre.",
+  "versusTextOddsEvens": "Tek an cot",
+  "versusTextOddsEvensInfo": "Tek an cot hilbijêrin, paşê her kes di heman demê de 0 heta 5 tiliyan nîşan bide. Wan li hev bikin da ku serkeftî bibînin.",
+  "versusTextParanormalStoryDuel": "Çîrokên serxwezayî",
+  "versusTextParanormalStoryDuelInfo": "Her lîstikvan çîroka xwe ya serxwezayî an razdar a herî ecêb vedibêje. Kom çîroka herî bandordar hilbijêre.",
+  "versusTextPerfectTimer": "Dempîva tam",
+  "versusTextPerfectTimerInfo": "Her lîstikvan bi veşartî dempîveke veşartî heta mimkun nêzîkê 5.000 çirkeyan disekinîne. Telefonê bi dorê bidin hev. Yê herî nêzîk bi ser dikeve.",
+  "versusTextPoker": "Pokerê 5 kartan",
+  "versusTextPokerDraw": "Destê xwe piştrast bike",
+  "versusTextPokerIntro": "Her lîstikvan pênc kartan distîne û dikare heta sê kartan biguherîne. Destê herî baş bi ser dikeve. Telefonê bi dorê bidin hev.",
+  "versusTextPokerPass": "Telefonê bide lîstikvanê ku navê wî hatiye diyarkirin. Tenê ew divê kartên xwe bibîne.",
+  "versusTextPokerReveal": "Kartên min eşkere bikin",
+  "versusTextPokerSelection": "Heta sê kartan ji bo guhertinê hilbijêre, an her pêncan bihêle.",
+  "versusTextPong": "Retro Pong",
+  "versusTextPongField": "Pongê stûnî. Destikê jor an jêr bi asoyî bikişîne.",
+  "versusTextPongInfo": "Her lîstikvan destikê li aliyê xwe yê telefonê kontrol dike. Yê ku pêşî 3 xalan distîne bi ser dikeve.",
+  "versusTextPrecision": "Rastarmancî",
+  "versusTextPrecisionAttempt": "Hewldan",
+  "versusTextPrecisionInfo": "Her du lîstikvan nîşana xwe ya di hereketê de heta mimkun nêzîkê navendê disekinînin. Ji her kesî re 3 hewldan û bi tevahî 15 çirke hene. Her hewldan heta 100 xalan dide; kombûna herî bilind bi ser dikeve.",
+  "versusTextPrecisionLast": "Hewldana dawî",
+  "versusTextPrecisionPoints": "xal",
+  "versusTextPrecisionStop": "RAWESTE!",
+  "versusTextPrecisionTarget": "Nîşana di hereketê de li navendê bisekinîne",
+  "versusTextPushUpDuel": "Duela şinavê",
+  "versusTextPushUpDuelInfo": "Her du di 20 çirkeyan de çiqas şinavên kontrolkirî dikarin bikin. Tenê yên bi rastî temamkirî bijmêrin; hejmara mezintir bi ser dikeve. Heke êş hebe bisekinin.",
+  "versusTextRockPaper": "Kevir, kaxez, meqes",
+  "versusTextRockPaperInfo": "Dema jimara sê tê her du kevir, kaxez an meqes nîşan bidin. Yê di du doran ji sê doran de bi ser dikeve, bi ser dikeve.",
+  "versusTextSpade": "pîk",
+  "versusTextSquatDuel": "Duela squatê",
+  "versusTextSquatDuelInfo": "Her du di 20 çirkeyan de çiqas squatên kontrolkirî dikarin bikin. Tenê yên bi rastî temamkirî bijmêrin; hejmara mezintir bi ser dikeve. Heke êş hebe bisekinin.",
+  "versusTextStaring": "Duela çavan",
+  "versusTextStaringInfo": "Li çavên hev binêrin. Yê pêşî çavê xwe bilivîne an bikene winda dike.",
+  "versusTextStart": "Dest pê bike",
+  "versusTextTap": "BITIKÎNE!",
+  "versusTextTapRace": "Pêşbirka tikandinê",
+  "versusTextTapRaceInfo": "Her du lîstikvan 10 çirkeyan bi lez a herî mezin li bişkojka xwe ditikînin. Hejmara herî bilind bi ser dikeve.",
+  "versusTextThumbWar": "Şerê tiliyên mezin",
+  "versusTextThumbWarInfo": "Destên hev bigirin û hewl bidin tiliya mezin a yê din sê çirkeyan bigirin.",
+  "versusTextTicTacToe": "X-O",
+  "versusTextTicTacToeInfo": "Bi dorê bilîzin. Sê li pey hev daynin da ku bi ser bikevin.",
+  "versusTextTrafficLight": "Çiraya trafîkê",
+  "versusTextTrafficLightInfo": "Li benda kesk bin, paşê li bişkojka xwe bitikînin. Tikandin dema sor e destpêka çewt e û winda dike. Berteka herî bilez bi ser dikeve.",
+  "versusTextTurn": "Dor:",
+  "versusTextTwerkDuel": "Duela twerkê",
+  "versusTextTwerkDuelInfo": "Her du lîstikvan danseke kurt a twerkê dikin. Kom pêşandana herî orîjînal hilbijêre; beşdarî ne mecbûrî ye.",
+  "versusTextVersus": "Versus",
+  "versusTextVs": "VS",
+  "versusTextWanted": "Wanted",
+  "versusTextWantedFind": "Bibîne",
+  "versusTextWantedInfo": "3 îkonên wekhev di nav 35 wêneyên di hereketê de li qada xwe bibîne. Yê her 3 pêşî dibîne bi ser dikeve. Piştî 20 çirkeyan, xalên herî bilind bi ser dikevin; heman xal wekhevî ye.",
+  "versusTextWins": "bi ser dikeve!",
+  "volumeTooltip": "Astê deng",
+  "wait": "Bisêkine...",
+  "webLoadGamesFailed": "Lîstik nehatin barkirin. Girêdana xwe binêre.",
+  "whatDoYouPreferUpper": "TU KÎJAN TERCÎH DIKÎ?",
+  "yoNuncaUpper": "MIN QET NEKIRIYE",
+  "rewardShop_reorderPlayers": "Rêza lîstikvanan biguherîne",
+  "rewardShop_statistics": "Statîstîkên lîstikê",
+  "rewardShop_bottleGame": "Şûşê bizivirîne",
+  "rewardShop_playTime": "Dema lîstikê",
+  "rewardShop_features": "Taybetmendî",
+  "gameStats_progress": "Pêşketina lîstikê",
+  "gameStats_activity": "Min çiqas lîstiye?",
+  "gameStats_time": "Dem",
+  "gameStats_totalTime": "Tevahiya demê",
+  "gameStats_prompts": "Pirs û peywir",
+  "gameStats_gamesAndSpins": "Lîstik û zivirandin",
+  "gameStats_boardSpaces": "Qutiyên textê lîstikê",
+  "gameStats_group": "Koma min",
+  "gameStats_groupSize": "Mezinahiya komê",
+  "gameStats_groupPlayers": "Tu bi kê re dilîzî?",
+  "gameStats_averagePlayers": "Navîna lîstikvanan",
+  "gameStats_noData": "Hê dane tune",
+  "gameStats_versusDraws": "Wekheviyên Versus",
+  "gameStats_versusMatches": "Lîstik li gorî awayê Versus",
+  "gameStats_trackingNotice": "Jimartinên nû ji vê nûkirinê û pê ve tên tomarkirin.",
+  "gameStats_spins": "Zivirandin",
+  "rouletteModeForFun": "Ji bo kêfê"
+}

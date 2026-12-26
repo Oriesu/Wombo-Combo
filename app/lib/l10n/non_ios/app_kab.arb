@@ -1,0 +1,73 @@
+{
+  "@@locale": "kab",
+  "achievementDescription_wombo_combo_bottoms_up": "Af-d akk tirmitin n ccṛab.",
+  "achievementDescription_wombo_combo_rulebook": "Af-d akk ilugan.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Ssew akk",
+  "achievementTitle_wombo_combo_rulebook": "Ilugan n Wombo Combo",
+  "boardModeNormal": "Amagnu",
+  "boardModeWithAlcohol": "S ccṛab",
+  "cellRuleTitle": "Alugen",
+  "cheers": "Ṣṣeḥḥa 🍻",
+  "communistRoundContent": "NNUBA N YIKUMUNISTEN ☭, ma ilaq i yiwen umurar ad isew, akk ad swen",
+  "communistRoundTitle": "NNUBA N YIKUMUNISTEN!",
+  "drinkActionTitle": "Ssew!",
+  "drinkForEachMissing": "Ssew ɣef yal yiwen i k-ixuṣṣen",
+  "drinkingRules": "Ilugan n ccṛab",
+  "drinksHidalgos": "{count, plural, =1{SSEW TAQḌUḤT} other{SSEW {count} N TQḌUḤIN}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{JƔEM YIWET N TIKKELT} other{JƔEM {count} N TIKKAL}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Ssew!",
+  "everyoneDrinks": "Akk ad swen!",
+  "everyoneFinishesDrink": "Akk ad swen ayen yellan deg tqḍuḥin-nsen!",
+  "frikiQuestionPenalty": "Win ur d-nettaf ara tiririt neɣ iɛawden yiwet, ad isew ayen yellan deg tqḍuḥt-is",
+  "hidalgoCount": "{count, plural, =1{yiwet n tqḍuḥt} other{{count} n tqḍuḥin}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "Tarbaɛt i yexsren ad tesew",
+  "preferenceExplanation": "Akk ad rren tiririt, wid yellan drus ad swen",
+  "selectedPlayerDrinks": "Amurar yettwafernen ad isew",
+  "sipCount": "{count, plural, =1{yiwet n tikkelt} other{{count} n tikkal}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "Wid i tt-ixedmen neɣ i wumi tt-xedmen ad swen! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{YERBEḤ YIWET N TQḌUḤT ARA YEFK} other{YERBEḤ {count} N TQḌUḤIN ARA YEFK}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{YERBEḤ YIWET N TIKKELT ARA YEFK} other{YERBEḤ {count} N TIKKAL ARA YEFK}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rouletteModeShots": "Shots"
+}

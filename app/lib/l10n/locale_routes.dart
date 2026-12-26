@@ -90,9 +90,9 @@ const Map<String, String> _localeRouteGroups = <String, String>{
       'fa ar_IR az_Arab_IR az_IR bqi_IR fa_AE fa_IQ fa_IR fa_OM fa_QA fa_TJ gbz_IR glk_IR kaa_IR kk_Arab_IR '
   'lki_IR lrc_IR luz_IR mzn_IR prd_IR ps_IR rmt_IR sdh_IR tk_IR',
   'ff_EAST':
-      'ff_Adlm_BF ff_Adlm_CM ff_Adlm_GH ff_Adlm_GM ff_Adlm_GN ff_Adlm_GW ff_Adlm_LR ff_Adlm_MR ff_Adlm_NE '
-  'ff_Adlm_NG ff_Adlm_SL ff_Adlm_SN',
-  'ff_WEST': 'ff_BF ff_CM ff_GH ff_GM ff_GN ff_GW ff_LR ff_MR ff_NE ff_NG ff_SL ff_SN ffm_ML fuq_NE',
+      'ff_Adlm ff_Adlm_BF ff_Adlm_CM ff_Adlm_GH ff_Adlm_GM ff_Adlm_GN ff_Adlm_GW ff_Adlm_LR ff_Adlm_MR ff_Adlm_NE ff_Adlm_NG ff_Adlm_SL '
+      'ff_Adlm_SN',
+  'ff_WEST': 'ff ff_BF ff_CM ff_GH ff_GM ff_GN ff_GW ff_LR ff_Latn ff_MR ff_NE ff_NG ff_SL ff_SN ffm_ML fuq_NE',
   'fi': 'en_FI rmf_FI smn_FI sms_FI',
   'fil':
       'bik_PH bku_PH bto_PH ceb_PH cps_PH en_PH fbl_PH hil_PH hnn_PH ilo_PH krj_PH mdh_PH pag_PH pam_PH '
@@ -138,8 +138,8 @@ const Map<String, String> _localeRouteGroups = <String, String>{
   'ko_KP': 'ko_KP',
   'ko_KR': 'ko ko_BR ko_JP ko_KR',
   'kok': 'knn_IN',
-  'ku_Arab_LEVANT': 'ku_Arab_LB',
-  'ku_KURMANJI': 'ku_AM ku_AZ ku_DE ku_GE ku_SY ku_TM ku_TR',
+  'ku_Arab_LEVANT': 'ku_Arab ku_Arab_LB',
+  'ku_KURMANJI': 'ku ku_AM ku_AZ ku_DE ku_GE ku_Latn ku_SY ku_TM ku_TR',
   'lo': 'hnj_LA kdt_LA kjg_LA',
   'lt': 'en_LT sgs_LT',
   'lv': 'ltg_LV',
@@ -344,12 +344,14 @@ const Map<String, String> uiLocaleRoutes = <String, String>{
   'ext_ES': 'es_ES',
   'fan_GQ': 'es_ES',
   'fbl_PH': 'fil',
+  'ffm_ML': 'ff',
   'fia_SD': 'ar',
   'fit_SE': 'sv',
   'frp_FR': 'fr',
   'frr_DE': 'de',
   'frs_DE': 'de',
   'fud_WF': 'fr',
+  'fuq_NE': 'ff',
   'fur_IT': 'it',
   'fvr_SD': 'ar',
   'fy_NL': 'nl',

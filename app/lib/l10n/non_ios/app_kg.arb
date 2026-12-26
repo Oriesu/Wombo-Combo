@@ -1,0 +1,73 @@
+{
+  "@@locale": "kg",
+  "achievementDescription_wombo_combo_bottoms_up": "Mona bamambu yonso ya kunwa malafu.",
+  "achievementDescription_wombo_combo_rulebook": "Mona bansiku yonso.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Nwa tii na nsuka",
+  "achievementTitle_wombo_combo_rulebook": "Mukanda ya bansiku ya Wombo Combo",
+  "boardModeNormal": "Ya ntangu yonso",
+  "boardModeWithAlcohol": "Ti malafu",
+  "cellRuleTitle": "Nsiku",
+  "cheers": "Beno nwa na kiese 🍻",
+  "communistRoundContent": "TOUR YA BAKOMUNISTE ☭, kana muntu mosi ya nsaka fwete nwa malafu, bantu yonso ke nwa",
+  "communistRoundTitle": "TOUR YA BAKOMUNISTE!",
+  "drinkActionTitle": "Nwa!",
+  "drinkForEachMissing": "Nwa malafu sambu na konso mosi yina nge me konda",
+  "drinkingRules": "Bansiku ya kunwa malafu",
+  "drinksHidalgos": "{count, plural, =1{NWA KOPO MOSI} other{NWA BAKOPO {count}}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{NWA MALAFU MBALA MOSI} other{NWA MALAFU MBALA {count}}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Nwa!",
+  "everyoneDrinks": "Bantu yonso nwa!",
+  "everyoneFinishesDrink": "Bantu yonso nwa malafu yonso ya kele na bakopo na bo!",
+  "frikiQuestionPenalty": "Muntu yina ke mona ve mvutu to ke vutula ngogo ya bo me tuba dezia, fwete manisa kopo na yandi",
+  "hidalgoCount": "{count, plural, =1{kopo 1} other{bakopo {count}}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "Ekipi yina me vidisa ke nwa",
+  "preferenceExplanation": "Bantu yonso ke pesa mvutu, bantu ya fioti ke nwa",
+  "selectedPlayerDrinks": "Muntu ya nsaka ya bo me pona ke nwa",
+  "sipCount": "{count, plural, =1{malafu mbala 1} other{malafu mbala {count}}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "Bantu yina me sala yo to bo me salaka bo yo nwa! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{ME NUNGA KOPO 1 YA KUPESA} other{ME NUNGA BAKOPO {count} YA KUPESA}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{ME NUNGA MALAFU MBALA 1 YA KUPESA} other{ME NUNGA MALAFU MBALA {count} YA KUPESA}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rouletteModeShots": "Shots"
+}

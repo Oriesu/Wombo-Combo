@@ -1,0 +1,589 @@
+{
+  "@@locale": "mai",
+  "achievementDescription_christmas_list_switch": "क्रिसमसक समय मे एक खेलाड़ी केँ सांता के नीक आ बदमाश बच्चाक सूची सभक बीच बदलू।",
+  "achievementDescription_countdown_100": "उल्टा गिनतीक 100 प्रश्न खोजू।",
+  "achievementDescription_countdown_300": "उल्टा गिनतीक 300 प्रश्न खोजू।",
+  "achievementDescription_countdown_all": "उल्टा गिनतीक सभ प्रश्न खोजू।",
+  "achievementDescription_daredevil_100": "100 चुनौती खोजू।",
+  "achievementDescription_daredevil_all": "सभ चुनौती खोजू।",
+  "achievementDescription_easter_eggs": "ईस्टरक समय मे नुका कऽ राखल सातो अंडा खोजू।",
+  "achievementDescription_filthy_rich": "एके समय मे 1,000 पॉइंट जमा करू।",
+  "achievementDescription_generic_321_played": "3, 2, 1...! खेलू।",
+  "achievementDescription_generic_all_played": "गेमक सभ मोड आजमाउ।",
+  "achievementDescription_generic_impostor_played": "इम्पोस्टर एक बेर खेलू।",
+  "achievementDescription_generic_most_likely_played": "केकर सम्भावना सभसँ बेसी अछि? खेलू।",
+  "achievementDescription_generic_never_played": "हम कहियो नहि... खेलू।",
+  "achievementDescription_generic_teams_played": "टीमक चुनौती खेलू।",
+  "achievementDescription_generic_terrible_played": "भयानक फैसला खेलू।",
+  "achievementDescription_generic_truth_dare_played": "सच वा चुनौती खेलू।",
+  "achievementDescription_generic_versus_played": "मुकाबला एक बेर खेलू।",
+  "achievementDescription_halloween_jokers": "दुनू ताशक गड्डीक चारू हैलोवीन जोकर देखाउ।",
+  "achievementDescription_horse_race_four_suits": "ताशक चारू प्रकार सँ जीतू।",
+  "achievementDescription_horse_race_played": "घोड़ा दौड़ शुरू करू।",
+  "achievementDescription_impostor_100": "इम्पोस्टर मे साधारण खेलाड़ीक 100 अलग-अलग शब्द खोजू।",
+  "achievementDescription_impostor_all": "इम्पोस्टर मे साधारण खेलाड़ीक सभ शब्द खोजू।",
+  "achievementDescription_impostor_role_master": "इम्पोस्टर मे एके खेलाड़ी सँ साधारण खेलाड़ी, इम्पोस्टर आ भेदिया बनि कऽ जीतू।",
+  "achievementDescription_minigame_explorer": "गैलरीक सभ मिनीगेम खेलू।",
+  "achievementDescription_most_likely_legend": "केकर सम्भावना सभसँ बेसी अछि? केर सभ प्रश्न खोजू।",
+  "achievementDescription_never_100": "हम कहियो नहि... केर 100 कथन खोजू।",
+  "achievementDescription_never_300": "हम कहियो नहि... केर 300 कथन खोजू।",
+  "achievementDescription_never_500": "हम कहियो नहि... केर 500 कथन खोजू।",
+  "achievementDescription_never_all": "हम कहियो नहि... केर सभ कथन खोजू।",
+  "achievementDescription_roulette_master_of_gambling": "रूलेट मे जीरो पर दाँव लगा कऽ जीतू।",
+  "achievementDescription_roulette_place_your_bets": "रूलेट एक बेर खेलू।",
+  "achievementDescription_team_challenge_champion": "टीमक सभ चुनौती खोजू।",
+  "achievementDescription_terrible_decisions_expert": "सभ भयानक फैसला खोजू।",
+  "achievementDescription_truth_seeker": "सचक सभ प्रश्न खोजू।",
+  "achievementDescription_wombo_combo_champion": "Wombo Combo केर एक गेम पूरा करू।",
+  "achievementDescription_wombo_combo_geek": "ज्ञानक सभ प्रश्न खोजू।",
+  "achievementEasterEgg": "नुकाओल ईस्टर अंडा",
+  "achievementsCount": "{total} मे सँ {completed} खुलल",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "achievementsLoadError": "प्रगति लोड नहि भऽ सकल।",
+  "achievementsLocked": "बन्द",
+  "achievementsPlayUnavailable": "Google Play Games उपलब्ध नहि अछि। तोँ अपन उपलब्धि सभ एतय देखि सकैत छह।",
+  "achievementsRefreshProgress": "प्रगति फेर देखू",
+  "achievementsTitle": "उपलब्धि",
+  "achievementsUnlocked": "खुलल",
+  "achievementTitle_christmas_list_switch": "क्रिसमस: नीक कि बदमाश?",
+  "achievementTitle_countdown_100": "3, 2, 1...!: नव खेलाड़ी",
+  "achievementTitle_countdown_300": "3, 2, 1...!: उस्ताद",
+  "achievementTitle_countdown_all": "3, 2, 1...!: दिग्गज",
+  "achievementTitle_daredevil_100": "सच वा चुनौती: साहसी",
+  "achievementTitle_daredevil_all": "सच वा चुनौती: साहसी II",
+  "achievementTitle_easter_eggs": "ईस्टर: अंडा खोजयवला",
+  "achievementTitle_filthy_rich": "मालामाल",
+  "achievementTitle_generic_321_played": "3, 2, 1...!: उल्टा गिनती शुरू",
+  "achievementTitle_generic_all_played": "पार्टी गेमक खोजी",
+  "achievementTitle_generic_impostor_played": "इम्पोस्टर: शकक घेरा मे",
+  "achievementTitle_generic_most_likely_played": "केकर सम्भावना सभसँ बेसी अछि?: पहिल चुनाव",
+  "achievementTitle_generic_never_played": "हम कहियो नहि...: पहिल दौर",
+  "achievementTitle_generic_teams_played": "टीमक चुनौती: टीमक खेलाड़ी",
+  "achievementTitle_generic_terrible_played": "भयानक फैसला: कठिन चुनाव",
+  "achievementTitle_generic_truth_dare_played": "सच वा चुनौती: तोहर बारी",
+  "achievementTitle_generic_versus_played": "मुकाबला: पहिल मुकाबला",
+  "achievementTitle_halloween_jokers": "प्रलयक चारि जोकर",
+  "achievementTitle_horse_race_four_suits": "घोड़ा दौड़: ताशक चारि प्रकार",
+  "achievementTitle_horse_race_played": "घोड़ा दौड़: शुरआती रेखा",
+  "achievementTitle_impostor_100": "इम्पोस्टर: धोखा देबाक उस्ताद",
+  "achievementTitle_impostor_all": "इम्पोस्टर: दिग्गज",
+  "achievementTitle_impostor_role_master": "सभ किरदारक उस्ताद",
+  "achievementTitle_minigame_explorer": "मिनीगेमक खोजी",
+  "achievementTitle_most_likely_legend": "केकर सम्भावना सभसँ बेसी अछि? केर दिग्गज",
+  "achievementTitle_never_100": "हम कहियो नहि...: नव खेलाड़ी",
+  "achievementTitle_never_300": "हम कहियो नहि...: पुरान खेलाड़ी",
+  "achievementTitle_never_500": "हम कहियो नहि...: उस्ताद",
+  "achievementTitle_never_all": "हम कहियो नहि...: दिग्गज",
+  "achievementTitle_roulette_master_of_gambling": "रूलेट: दाँवक उस्ताद",
+  "achievementTitle_roulette_place_your_bets": "रूलेट: दाँव लगाउ",
+  "achievementTitle_team_challenge_champion": "टीमक चुनौतीक चैंपियन",
+  "achievementTitle_terrible_decisions_expert": "भयानक फैसलाक उस्ताद",
+  "achievementTitle_truth_seeker": "सच वा चुनौती: सचक खोजी",
+  "achievementTitle_wombo_combo_champion": "Wombo Combo केर चैंपियन",
+  "achievementTitle_wombo_combo_geek": "Wombo Combo केर दीवाना",
+  "add": "जोड़ू",
+  "addNamesHint": "नाम जोड़ू",
+  "addNamesUnlockModes": "आओर मोड, चुनौती आ प्रश्न खोलबाक लेल खेलाड़ी जोड़ू",
+  "adultWarning": "एहि ऐप मे वयस्क विषय आ दारूक उल्लेख अछि। मात्र वयस्क लोकक लेल अछि।",
+  "appearanceApply": "लागू करू",
+  "appearanceBlue": "नील",
+  "appearanceButton": "बटन {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "appearanceDarkMode": "डार्क मोड",
+  "appearanceEventInterface": "इवेंटक स्क्रीन",
+  "appearanceGreen": "हरियर",
+  "appearanceInvalidColor": "उज्जर आ करिया रंग चुनि नहि सकैत छह।",
+  "appearanceLightColor": "इजोर स्क्रीनक रंग",
+  "appearanceNormalOnly": "मात्र साधारण स्क्रीन पर लागू। इवेंटक रंग ओहिना रहत।",
+  "appearanceRed": "लाल",
+  "appearanceTitle": "सजावट",
+  "appStartupFailed": "Wombo Combo शुरू नहि भऽ सकल।\n{error}",
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "back": "पाछाँ",
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "betOnWinningHorse": "जे घोड़ा जीतत से अनुमान लगा कऽ ओहि पर दाँव लगाउ",
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "blueTeam": "नील टीम",
+  "bugReportAdditionalInfoHint": "की भेल? तोरा की होयबाक आशा छल?",
+  "bugReportAdditionalInfoLabel": "अतिरिक्त जानकारी",
+  "bugReportCategoryFunctionality": "काज करबाक तरीका",
+  "bugReportCategoryOther": "आओर",
+  "bugReportCategoryTranslation": "अनुवाद",
+  "bugReportDiagnosticsNote": "एहि स्क्रीनक तकनीकी जानकारी अपने जुड़ि जाएत। खेलाड़ीक नाम नहि जोड़ल जाएत।",
+  "bugReportSend": "रिपोर्ट पठाउ",
+  "bugReportSendFailed": "रिपोर्ट पठाओल नहि जा सकल",
+  "bugReportSendFailedCopied": "पठाओल नहि जा सकल। रिपोर्ट क्लिपबोर्ड मे कॉपी भऽ गेल।",
+  "bugReportSending": "पठाओल जा रहल अछि…",
+  "bugReportSent": "रिपोर्ट सफलतापूर्वक पठाओल गेल",
+  "bugReportTitle": "गलतीक खबर दिअ",
+  "bugReportTypeLabel": "गलतीक प्रकार",
+  "cellChallengeTitle": "चुनौती",
+  "cellGeekQuestionTitle": "ज्ञानक प्रश्न",
+  "cellLabel": "घर:",
+  "cellNumber": "घर {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "बदलाव अपने आप सेव भऽ जाइत अछि",
+  "choose": "चुनू:",
+  "christmasGoodTeam": "नीक बच्चा",
+  "christmasNaughtyTeam": "बदमाश बच्चा",
+  "congratulations": "बधाइ!",
+  "continueButton": "आगाँ बढ़ू",
+  "currentPlayers": "एखनक खेलाड़ी ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dareUpper": "चुनौती",
+  "deck": "ताशक गड्डी",
+  "deckCards": "{count, plural, =0{0 पत्ता} =1{1 पत्ता} other{{count} पत्ता}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "discards": "फेकल पत्ता",
+  "drawCard": "पत्ता उठाउ",
+  "duplicateName": "ई नाम पहिने सँ अछि",
+  "empty": "खाली",
+  "enterName": "एक नाम लिखू",
+  "everyoneWins": "सभ जीति गेल!",
+  "firstPlayer": "पहिल खेलाड़ी",
+  "fortuneWheel": "भाग्यक चक्का",
+  "game321Drink": "3, 2, 1...!",
+  "gameBoardNotConfigured": "गलती: बोर्ड सेट नहि अछि",
+  "gameDrinkRoulette": "रूलेट",
+  "gameHorseRace": "घोड़ा दौड़",
+  "gameImpostor": "इम्पोस्टर",
+  "gameMostLikely": "केकर सम्भावना सभसँ बेसी अछि?",
+  "gameTerribleDecisions": "भयानक फैसला",
+  "gameTruthDare": "सच वा चुनौती",
+  "gameWomboCombo": "Wombo Combo",
+  "gameYoNunca": "हम कहियो नहि...",
+  "homeWidgetFirstLaunch": "विजेट चालू करबाक लेल ऐप एक बेर खोलू",
+  "horseRaceProgressA11y": "{suit}: {total} मे सँ चरण {position}",
+  "@horseRaceProgressA11y": {
+    "placeholders": {
+      "suit": {
+        "type": "String"
+      },
+      "position": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextAllImpostorsFound": "सभ इम्पोस्टर पकड़ल गेल!",
+  "impostorTextAtLeastThree": "कम सँ कम 3 खेलाड़ी चाही।",
+  "impostorTextBeginDiscussion": "बातचीत शुरू करू",
+  "impostorTextChooseElimination": "केकरा बाहर करब से चुनू। अपना लेल वोट नहि दऽ सकैत छह।",
+  "impostorTextConfirmVote": "वोट पक्का करू",
+  "impostorTextDescribeWords": "शब्द केँ सीधा कहने बिना ओकर अर्थ बताउ। पता लगाउ के ढोंग कऽ रहल अछि।",
+  "impostorTextEliminatedPlayer": "बाहर भेल खेलाड़ी",
+  "impostorTextEveryonesRoles": "सभक किरदार",
+  "impostorTextFinishRevealRoles": "समाप्त करू आ किरदार खोलू",
+  "impostorTextFirstToSpeak": "पहिने बाजयवला",
+  "impostorTextGameOver": "गेम समाप्त",
+  "impostorTextHideCard": "कार्ड नुकाउ",
+  "impostorTextImpostor": "इम्पोस्टर",
+  "impostorTextImpostorCard": "तोँ इम्पोस्टर छह। ककरो पता नहि चलय दिअ!",
+  "@impostorTextImpostorCard": {
+    "description": "Social deduction / bluffing game: the impostor must avoid being recognized by other players. 'Blend in' means act inconspicuously, not physically mix substances."
+  },
+  "impostorTextImpostorCounter": "इम्पोस्टर (बिना शब्द)",
+  "impostorTextImpostorsWin": "इम्पोस्टर बचल खेलाड़ीक बराबर वा ओहि सँ बेसी अछि।",
+  "impostorTextKeyWords": "खास शब्द",
+  "impostorTextKeyWordsInfo": "हर दू साधारण खेलाड़ी पर बेसी सँ बेसी एक खास शब्द (तीन धरि)। शब्द बाँटल जाएत: हर खेलाड़ी केँ एके कार्ड भेटत।",
+  "impostorTextManualVotingInfo": "अपन हिसाब सँ तय करू जे वोट कोना देब। ऐप एहि वोट केँ जमा नहि करत।",
+  "impostorTextMultipleRounds": "वोटक कतेको दौर",
+  "impostorTextMultipleRoundsInfo": "फेर करू जाबत सभ इम्पोस्टर भेटि नहि जाय वा ओकर संख्या बचल खेलाड़ीक बराबर नहि भऽ जाय।",
+  "impostorTextNewGame": "नव गेम",
+  "impostorTextNextPlayer": "अगिला खेलाड़ी",
+  "impostorTextNextRound": "अगिला दौर",
+  "impostorTextPassTo": "दिअ",
+  "impostorTextPassVoter": "फोन वोट दयवला केँ दिअ। दोसर केओ ओकर चुनाव नहि देखय।",
+  "impostorTextPlayerCount": "{count} खेलाड़ी",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRegular": "साधारण",
+  "impostorTextRevealCard": "कार्ड खोलू",
+  "impostorTextRoleLimits": "इम्पोस्टर: आधा सँ कम। इम्पोस्टर आ भेदिया मिला कऽ बेसी सँ बेसी आधा खेलाड़ी।",
+  "impostorTextRoleValue": "किरदार: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextRoundNumber": "दौर {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextSecretCard": "तोहर गुप्त कार्ड",
+  "impostorTextSecretVoting": "गुप्त वोट",
+  "impostorTextSecretVotingInfo": "हर खेलाड़ी अकेले वोट देत।",
+  "impostorTextSeeFinalResult": "अन्तिम नतीजा देखू",
+  "impostorTextSetUpGame": "गेम सेट करू",
+  "impostorTextShowCandidates": "उम्मीदवार देखाउ",
+  "impostorTextStartError": "गेम शुरू नहि भऽ सकल। सेटिंग जाँचू।",
+  "impostorTextStartGame": "गेम शुरू करू",
+  "impostorTextStartSecretVoting": "गुप्त वोट शुरू करू",
+  "impostorTextTimeToGiveClues": "आब संकेत देबाक समय अछि!",
+  "impostorTextUndercover": "भेदिया",
+  "impostorTextUndercoverCounter": "भेदिया (मिलैत-जुलैत शब्द)",
+  "impostorTextUndercoverInfo": "भेदिया केँ दोसर शब्द देखाइत अछि आ ओकरा अपन किरदार नहि मालूम।",
+  "impostorTextVoteAgain": "फेर वोट दिअ",
+  "impostorTextVotesCount": "{count} वोट",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingComplete": "वोट देब पूरा भेल।",
+  "impostorTextVotingResults": "वोटक नतीजा",
+  "impostorTextVotingTie": "बराबरी: केओ बाहर नहि भेल।",
+  "lastPlayer": "अन्तिम खेलाड़ी",
+  "managePlayers": "खेलाड़ी सम्हारू",
+  "managePlayersButton": "खेलाड़ी सम्हारू",
+  "manageTeam": "टीम सम्हारू",
+  "mostLikelyUpper": "केकर सम्भावना सभसँ बेसी अछि?",
+  "myBets": "हमर दाँव:",
+  "nameTooLong": "नाम 15 अक्षर सँ बेसी नमहर नहि भऽ सकैत अछि",
+  "next": "आगाँ",
+  "nextChallenge": "अगिला चुनौती",
+  "nextPlayer": "अगिला खेलाड़ी",
+  "noBetsYet": "एखन कोनो दाँव नहि अछि",
+  "noChanges": "कोनो बदलाव नहि",
+  "placeYourBets": "अपन दाँव लगाउ!",
+  "playAgain": "फेर खेलू",
+  "playerNameHint": "खेलाड़ीक नाम",
+  "playersLabel": "खेलाड़ी:",
+  "playersReady": "{count, plural, =1{1 खेलाड़ी तैयार} other{{count} खेलाड़ी तैयार}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playerWon": "{player} गेम जीति गेल",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "preferenceTitle": "तोँ की पसन्द करबह?",
+  "previous": "पछिला",
+  "privacyOptionsTooltip": "गोपनीयताक विकल्प",
+  "raceAboutToStart": "दौड़ एखने शुरू होयत!",
+  "redTeam": "लाल टीम",
+  "rewardShop_balance": "बैलेंस",
+  "rewardShop_billiards": "बिलियर्डक गेंद",
+  "rewardShop_bowling": "बॉलिंगक पिन",
+  "rewardShop_bunny": "ईस्टरक खरहा",
+  "rewardShop_buy": "किनू",
+  "rewardShop_can": "सोडाक कैन",
+  "rewardShop_controller": "गेम कंट्रोलर",
+  "rewardShop_dart": "डार्ट",
+  "rewardShop_disco": "डिस्को बॉल",
+  "rewardShop_fortuneWheel": "भाग्यक चक्का",
+  "rewardShop_gift": "सांता क्लॉज",
+  "rewardShop_glass": "खाली गिलास",
+  "rewardShop_heel": "ऊँच एड़ी",
+  "rewardShop_horse": "घोड़ा",
+  "rewardShop_ice": "बरफक टुकड़ा",
+  "rewardShop_images": "खेलाड़ीक आइकन",
+  "rewardShop_impostor": "इम्पोस्टर",
+  "rewardShop_joker": "जोकर",
+  "rewardShop_linkedPlayers": "खेलाड़ी जोड़ू",
+  "rewardShop_manualIcons": "खेलाड़ीक आइकन चुनू",
+  "rewardShop_nextRefresh": "{time} मे फेर नव होयत",
+  "rewardShop_phone": "फोन",
+  "rewardShop_pumpkin": "कुम्हर",
+  "rewardShop_soda": "सोडाक बोतल",
+  "rewardShop_title": "इनामक दोकान",
+  "rouletteBlack": "करिया",
+  "rouletteBlackUpper": "करिया",
+  "rouletteColorResult": "रंग: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "rouletteColumnOne": "कॉलम 1",
+  "rouletteColumnThree": "कॉलम 3",
+  "rouletteColumnTwo": "कॉलम 2",
+  "rouletteEven": "सम",
+  "rouletteEvenUpper": "सम",
+  "rouletteFirstDozen": "1–12",
+  "rouletteGreen": "हरियर",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteOdd": "विषम",
+  "rouletteOddUpper": "विषम",
+  "roulettePayoutTwoToOne": "2 पर 1",
+  "rouletteRed": "लाल",
+  "rouletteRedUpper": "लाल",
+  "rouletteResult": "रूलेटक नतीजा",
+  "rouletteSecondDozen": "13–24",
+  "rouletteThirdDozen": "25–36",
+  "secondsRemaining": "सेकंड बचल अछि",
+  "skipTimer": "टाइमर छोड़ू",
+  "spinRoulette": "रूलेट घुमाउ",
+  "startRace": "दौड़ शुरू करू",
+  "startTimer": "टाइमर शुरू करू",
+  "suitBastos": "डंडा",
+  "suitCopas": "प्याला",
+  "suitEspadas": "तरुआरि",
+  "suitOros": "सिक्का",
+  "supportLicenses": "Wombo Combo केर बारे मे",
+  "supportOnlineProjects": "हमर प्रोजेक्ट ऑनलाइन राखय मे तोँ मदद कऽ सकैत छह!",
+  "supportOpenLinkFailed": "लिंक खोलल नहि जा सकल।",
+  "supportOtherProjects": "आओर प्रोजेक्ट",
+  "supportProjectTooltip": "प्रोजेक्टक मदद करू",
+  "tapAnywhereToContinue": "आगाँ बढ़बाक लेल कतहु छुउ",
+  "tapDiceToRoll": "पासा फेकबाक लेल\nओकरा छुउ",
+  "tapToSkip": "छोड़बाक लेल छुउ",
+  "teams": "टीम",
+  "thanksForPlaying": "Wombo Combo खेलबाक लेल धन्यवाद!",
+  "timeUp": "समय समाप्त!",
+  "truthTitle": "सच",
+  "truthUpper": "सच",
+  "turnOf": "क बारी:",
+  "versusTextArmWrestle": "पंजा लड़ाइ",
+  "versusTextArmWrestleInfo": "अपन कुहनी एक मजबूत टेबुल पर राखू, हाथ पकड़ू आ दोसर खेलाड़ीक हाथ नीचाँ करबाक कोशिश करू। दर्द होय तँ तुरत रुकू।",
+  "versusTextBetPrompt": "तोहर हिसाब सँ के जीतत? अपन दाँव लगाउ!",
+  "versusTextBlackjack": "ब्लैकजैक",
+  "versusTextBlackjackHit": "पत्ता उठाउ",
+  "versusTextBlackjackInfo": "हर खेलाड़ी केँ दू पत्ता भेटैत अछि। आओर उठाउ वा रुकू। 21 वा ओहि सँ कम वला सभसँ पैघ जोड़ जीतत।",
+  "minigamesTitle": "मिनीगेम",
+  "versusTextConnectFour": "चारि एक पाँति मे",
+  "versusTextConnectFourInfo": "एक गोटी कॉलम मे छोड़ू। जीतबाक लेल आड़ी, ठाढ़ वा तिरछ पाँति मे चारि गोटी मिलाउ।",
+  "versusTextSlidingTicTacToe": "खिसकयवला काटा-गोल",
+  "versusTextSlidingTicTacToeInfo": "दुनू तीन-तीन गोटी राखू, फेर पाँच-पाँच चाल धरि चलू। अपन कोनो गोटी केँ कोनो खाली घर मे खिसकाउ। एक पाँति मे तीन भेल तँ जीत। नहि तँ आठ-आठ बारीक बाद बराबरी।",
+  "versusTextSelectPiece": "गोटी चुनू",
+  "versusTextSelectDestination": "खाली घर चुनू",
+  "versusTextBrisca": "ब्रिस्का",
+  "versusTextBriscaInfo": "सभ केँ तीन पत्ता, तीन बाजी। सभसँ पैघ तुरुप जीतत, नहि तँ पहिल चलल रंगक सभसँ पैघ पत्ता। जीतयवला अगिला बाजी शुरू करत।\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. बेसी बाजी जीतयवला जीतत।",
+  "versusTextBriscaTrump": "तुरुप",
+  "versusTextBriscaShowHand": "अपन पत्ता देखाउ",
+  "versusTextBriscaNextTrick": "अगिला बाजी",
+  "versusTextSecretSum": "गुप्त जोड़",
+  "versusTextSecretSumInfo": "हर खेलाड़ी गुप्त रूप सँ 1 सँ 3 धरि अंक चुनय आ दुनू अंकक जोड़ 2 सँ 6 धरि अनुमान लगाबय। सभसँ नजदीक अनुमान जीतत। बराबर अन्तर भेल तँ बराबरी।",
+  "versusTextSecretNumber": "गुप्त अंक",
+  "versusTextTotalGuess": "जोड़क अनुमान लगाउ",
+  "versusTextConfirmChoice": "पक्का करू",
+  "versusTextBlackjackStand": "रुकू",
+  "versusTextBoardMatch": "---- आ ---- केर **** मे मुकाबला",
+  "versusTextCard": "पत्ता",
+  "versusTextCardMatch": "एक सन पत्ता",
+  "versusTextCardMatchCorrect": "सही! +1",
+  "versusTextCardMatchFalse": "गलत! -1",
+  "versusTextCardMatchInfo": "दुनू पत्ता 20 सेकंड देखू। जखन दुनूक मान बराबर होय तँ दोसर खेलाड़ी सँ पहिने अपन बटन छुउ। पहिल सही स्पर्श पर 1 पॉइंट भेटत, अलग मान पर छुलासँ 1 पॉइंट घटत। सभसँ बेसी पॉइंट वला जीतत।",
+  "versusTextCardMatchRound": "जोड़ी",
+  "versusTextCardMatchTap": "मिलल!",
+  "versusTextCardRank": "दर्जा",
+  "versusTextCell": "घर",
+  "versusTextClockPass": "फोन दिअ",
+  "versusTextClockRunning": "समय नुकाओल अछि। पाँच सेकंडक जतेक नजदीक भऽ सकय रोकू।",
+  "versusTextClockStart": "टाइमर शुरू करू",
+  "versusTextClockStop": "रुकू!",
+  "versusTextClockTarget": "लक्ष्य: 5.000 s",
+  "versusTextClover": "तिपतिया",
+  "versusTextCoin": "सिक्का",
+  "versusTextCrown": "मुकुट",
+  "versusTextDanceDuel": "नाचक मुकाबला",
+  "versusTextDanceDuelInfo": "दुनू ग्रुपक चुनल गीत वा ताल पर 20 सेकंड नाचू। बाँकी सभ जीतयवला केँ चुनत।",
+  "versusTextDiamond": "ईंट",
+  "versusTextDiceDuel": "पासाक मुकाबला",
+  "versusTextDiceDuelInfo": "हर खेलाड़ी एक पासा फेकय। सभसँ पैघ अंक जीतत; बराबर अंक पर बराबरी।",
+  "versusTextDiceRoll": "पासा फेकू",
+  "versusTextDraw": "बराबरी!",
+  "versusTextEmptyCell": "खाली",
+  "versusTextFaceDown": "मुँह नीचाँ",
+  "versusTextFashionShow": "कैटवॉक मुकाबला",
+  "versusTextFashionShowInfo": "बारी-बारी अपन सभसँ अलग कैटवॉक देखाउ। दुनू केँ 20 सेकंड धरि भेटत। ग्रुप सभसँ नीक कैटवॉक चुनत।",
+  "versusTextFlexibilityDuel": "लचीलापनक मुकाबला",
+  "versusTextFlexibilityDuelInfo": "ठेहुन सोझ राखि कऽ ठाढ़ होउ, पएरक आँगुरि छुबाक कोशिश करू। जे ठेहुन मोड़ने बिना बेसी दूर पहुँचत से जीतत। जबरदस्ती नहि खींचू।",
+  "versusTextFloorRaceDuel": "जमीन पर दौड़",
+  "versusTextFloorRaceDuelInfo": "साफ, सुरक्षित जमीन पर दुनू पएर मिला कऽ आ बाँहि बगल मे राखि कऽ लेटू। ठाढ़ भेल बिना तय कएल नजदीकी अन्तिम रेखा धरि दौड़ू। तकलीफ होय तँ रुकू।",
+  "versusTextHeart": "पान",
+  "versusTextHigher": "पैघ",
+  "versusTextHigherContinue": "अगिला पत्ता",
+  "versusTextHigherCorrect": "सही!",
+  "versusTextHigherLower": "पैघ वा छोट",
+  "versusTextHigherLowerInfo": "बारी-बारी फोन लिअ। हर खेलाड़ी पाँच बेर अनुमान लगाबय जे अगिला पत्ता पैघ होयत कि छोट। एक्का सभसँ पैघ अछि; सभसँ बेसी सही अनुमानवला जीतत।",
+  "versusTextHigherPass": "फोन दिअ",
+  "versusTextHigherProgress": "अनुमान",
+  "versusTextHigherReady": "अपन पत्ता देखाउ",
+  "versusTextHigherWrong": "गलत!",
+  "versusTextHighFive": "फुर्तीक मुकाबला",
+  "versusTextHighFiveInfo": "अपन हाथ आगाँ करू। हर खेलाड़ी केँ तीन मौका भेटत दोसर खेलाड़ीक हाथ हटाबय सँ पहिने ओकरा छुबाक। हर प्रयासक बाद किरदार बदलू।",
+  "versusTextJokeDuel": "खराब चुटकिलाक मुकाबला",
+  "versusTextJokeDuelInfo": "बारी-बारी बिना हँसने बेकार चुटकिला सुनाउ। पहिने हँसयवला हारत। केओ नहि हँसय तँ ग्रुप सभसँ मजेदारवला चुनत।",
+  "versusTextLightFalseStart": "गलत शुरुआत",
+  "versusTextLightFinished": "समाप्त",
+  "versusTextLightNoReaction": "कोनो प्रतिक्रिया नहि",
+  "versusTextLightNow": "चलू!",
+  "versusTextLightPress": "छुउ!",
+  "versusTextLightWait": "रुकू",
+  "versusTextLower": "छोट",
+  "versusTextMatched": "मिलल",
+  "versusTextMemory": "याददाश्त",
+  "versusTextMemoryInfo": "एक सन जोड़ी खोजू। जोड़ी भेटला पर एक आओर बारी भेटत।",
+  "versusTextObjectFlirtDuel": "चीज केँ पटेबाक मुकाबला",
+  "versusTextObjectFlirtDuelInfo": "हर खेलाड़ी कोनो बेजान चीज, जेना लैंप वा तकिया, केर मजेदार आ नव ढंग सँ तारीफ करय। ग्रुप सभसँ मजेदार प्रदर्शन लेल वोट देत।",
+  "versusTextOddsEvens": "सम वा विषम",
+  "versusTextOddsEvensInfo": "सम वा विषम चुनू, फेर दुनू एके समय मे 0 सँ 5 धरि आँगुर देखाउ। ओकरा जोड़ि कऽ जीतयवला खोजू।",
+  "versusTextParanormalStoryDuel": "भूत-प्रेतक कथा",
+  "versusTextParanormalStoryDuelInfo": "हर खेलाड़ी अपन सभसँ अजीब अलौकिक वा रहस्यमय कथा सुनाबय। ग्रुप सभसँ असरदार कथा लेल वोट देत।",
+  "versusTextPerfectTimer": "सटीक स्टॉपवॉच",
+  "versusTextPerfectTimerInfo": "हर खेलाड़ी गुप्त रूप सँ नुकाओल स्टॉपवॉच केँ 5.000 सेकंडक जतेक नजदीक भऽ सकय रोकय। बारीक बीच फोन दिअ। सभसँ नजदीकवला जीतत।",
+  "versusTextPoker": "5-पत्ताक ड्रॉ पोकर",
+  "versusTextPokerDraw": "अपन पत्ता पक्का करू",
+  "versusTextPokerIntro": "हर खेलाड़ी केँ पाँच पत्ता भेटत आ ओ तीन धरि बदलि सकत। नीकसँ नीक पत्ताक मेल जीतत। बारीक बीच फोन दिअ।",
+  "versusTextPokerPass": "देल नामक खेलाड़ी केँ फोन दिअ। मात्र ओ अपन पत्ता खोलय।",
+  "versusTextPokerReveal": "हमर पत्ता खोलू",
+  "versusTextPokerSelection": "बदलबाक लेल तीन धरि पत्ता चुनू, वा पाँचो राखू।",
+  "versusTextPong": "रेट्रो पॉन्ग",
+  "versusTextPongField": "ठाढ़ पॉन्ग। ऊपर वा नीचाँक पट्टी आड़ी खिसकाउ।",
+  "versusTextPongInfo": "हर खेलाड़ी फोनक अपन दिसक पट्टी चलाबय। पहिने 3 पॉइंट लयवला जीतत।",
+  "versusTextPrecision": "सटीकता",
+  "versusTextPrecisionAttempt": "प्रयास",
+  "versusTextPrecisionInfo": "दुनू खेलाड़ी अपन चलैत निशान केँ बीचक जतेक नजदीक भऽ सकय रोकय। हर एक केँ 3 प्रयास आ कुल 15 सेकंड भेटत। हर प्रयास पर 100 धरि पॉइंट भेटत; सभसँ बेसी कुल पॉइंटवला जीतत।",
+  "versusTextPrecisionLast": "अन्तिम प्रयास",
+  "versusTextPrecisionPoints": "पॉइंट",
+  "versusTextPrecisionStop": "रोकू!",
+  "versusTextPrecisionTarget": "चलैत निशान केँ बीच मे रोकू",
+  "versusTextPushUpDuel": "पुश-अप मुकाबला",
+  "versusTextPushUpDuelInfo": "दुनू 20 सेकंड मे जतेक भऽ सकय सही तरीका सँ पुश-अप करू। मात्र पूरा सही कएल पुश-अप गिनू; बेसी करयवला जीतत। दर्द होय तँ रुकू।",
+  "versusTextRockPaper": "पाथर, कागज, कैंची",
+  "versusTextRockPaperInfo": "तीनक गिनती पर दुनू पाथर, कागज वा कैंची देखाउ। तीन मे सँ दू जीतयवला जीतत।",
+  "versusTextSpade": "हुकुम",
+  "versusTextSquatDuel": "उठक-बैठक मुकाबला",
+  "versusTextSquatDuelInfo": "दुनू 20 सेकंड मे जतेक भऽ सकय सही तरीका सँ उठक-बैठक करू। मात्र पूरा सही कएल उठक-बैठक गिनू; बेसी करयवला जीतत। दर्द होय तँ रुकू।",
+  "versusTextStaring": "टकटकी मुकाबला",
+  "versusTextStaringInfo": "एक-दोसरक आँखि मे देखू। पहिने पलक झपकाबय वा हँसयवला हारत।",
+  "versusTextStart": "शुरू करू",
+  "versusTextTap": "छुउ!",
+  "versusTextTapRace": "टैप दौड़",
+  "versusTextTapRaceInfo": "दुनू खेलाड़ी 10 सेकंड धरि अपन बटन जतेक तेजी सँ भऽ सकय छुबय। सभसँ बेसी पॉइंटवला जीतत।",
+  "versusTextThumbWar": "अँगूठाक लड़ाइ",
+  "versusTextThumbWarInfo": "हाथ पकड़ू आ दोसर खेलाड़ीक अँगूठा केँ तीन सेकंड दबा कऽ राखबाक कोशिश करू।",
+  "versusTextTicTacToe": "काटा-गोल",
+  "versusTextTicTacToeInfo": "बारी-बारी चलू। जीतबाक लेल तीनक पाँति बनाउ।",
+  "versusTextTrafficLight": "ट्रैफिक लाइट",
+  "versusTextTrafficLightInfo": "हरियर बत्ती धरि रुकू, तखन अपन बटन छुउ। लाल बत्ती पर छुलासँ गलत शुरुआत आ हार। सभसँ तेज प्रतिक्रिया वला जीतत।",
+  "versusTextTurn": "बारी:",
+  "versusTextTwerkDuel": "ट्वर्क मुकाबला",
+  "versusTextTwerkDuelInfo": "दुनू खेलाड़ी छोट ट्वर्क डांस करय। ग्रुप सभसँ अलग नाच लेल वोट देत; भाग लेब जरूरी नहि अछि।",
+  "versusTextVersus": "मुकाबला",
+  "versusTextVs": "VS",
+  "versusTextWanted": "खोज",
+  "versusTextWantedFind": "खोजू",
+  "versusTextWantedInfo": "अपन इलाका मे 35 घूमैत तस्वीरक बीच 3 एक सन आइकन खोजू। पहिने तीनो खोजयवला जीतत। 20 सेकंडक बाद बेसी पॉइंटवला जीतत; बराबर पॉइंट पर बराबरी।",
+  "versusTextWins": "जीति गेल!",
+  "volumeTooltip": "आवाज",
+  "wait": "ठहरू...",
+  "webLoadGamesFailed": "गेम लोड नहि भऽ सकल। इंटरनेट कनेक्शन जाँचू।",
+  "whatDoYouPreferUpper": "तोँ की पसन्द करबह?",
+  "yoNuncaUpper": "हम कहियो नहि...",
+  "rewardShop_reorderPlayers": "खेलाड़ीक क्रम बदलू",
+  "rewardShop_statistics": "गेमक आँकड़ा",
+  "rewardShop_bottleGame": "बोतल घुमाउ",
+  "rewardShop_playTime": "खेलबाक समय",
+  "rewardShop_features": "सुविधा",
+  "gameStats_progress": "गेमक प्रगति",
+  "gameStats_activity": "हम कतेक खेललहुँ?",
+  "gameStats_time": "समय",
+  "gameStats_totalTime": "कुल समय",
+  "gameStats_prompts": "प्रश्न आ चुनौती",
+  "gameStats_gamesAndSpins": "गेम आ घुमाव",
+  "gameStats_boardSpaces": "बोर्डक घर",
+  "gameStats_group": "हमर ग्रुप",
+  "gameStats_groupSize": "ग्रुपक आकार",
+  "gameStats_groupPlayers": "तोँ केकरा संग खेलैत छह?",
+  "gameStats_averagePlayers": "खेलाड़ीक औसत संख्या",
+  "gameStats_noData": "एखन कोनो जानकारी नहि",
+  "gameStats_versusDraws": "मुकाबला मे बराबरी",
+  "gameStats_versusMatches": "मुकाबला मोडक हिसाब सँ गेम",
+  "gameStats_trackingNotice": "नव काउंटर एहि अपडेट सँ दर्ज होयत।",
+  "gameStats_spins": "घुमाव",
+  "rouletteModeForFun": "मस्ती लेल"
+}

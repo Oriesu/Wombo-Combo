@@ -1,0 +1,589 @@
+{
+  "@@locale": "ku_Arab",
+  "achievementDescription_christmas_list_switch": "د دەما نۆئێلێ دە لیستکڤانەکی د ناڤبەرا لیستەیێن باش ئوو خراب ئێن بابا نۆئێل دە بگوهەزینە.",
+  "achievementDescription_countdown_100": "100 پەیورێن ژمارتنا پاشڤە کەشف بکە.",
+  "achievementDescription_countdown_300": "300 پەیورێن ژمارتنا پاشڤە کەشف بکە.",
+  "achievementDescription_countdown_all": "هەموو پەیورێن ژمارتنا پاشڤە کەشف بکە.",
+  "achievementDescription_daredevil_100": "100 پەیوران کەشف بکە.",
+  "achievementDescription_daredevil_all": "هەموو پەیوران کەشف بکە.",
+  "achievementDescription_easter_eggs": "د دەما جەژنا پاسکالیایێ دە هەر هەفت هێکێن ڤەشارتی ببینە.",
+  "achievementDescription_filthy_rich": "د هەمان دەمێ دە 1.000 خال هەبن.",
+  "achievementDescription_generic_321_played": "3, 2, 1...! بلیزە.",
+  "achievementDescription_generic_all_played": "هەموو ئاوایێن لیستکێ کەشف بکە.",
+  "achievementDescription_generic_impostor_played": "خاپینەر جارەکێ بلیزە.",
+  "achievementDescription_generic_most_likely_played": "کی هەری زێدە دبە کو؟ بلیزە.",
+  "achievementDescription_generic_never_played": "من قەت نەکریە بلیزە.",
+  "achievementDescription_generic_teams_played": "پەیورێن تیمێ بلیزە.",
+  "achievementDescription_generic_terrible_played": "بریارێن خراب بلیزە.",
+  "achievementDescription_generic_truth_dare_played": "راستی ئان جەسارەت بلیزە.",
+  "achievementDescription_generic_versus_played": "ڤێرسووس جارەکێ بلیزە.",
+  "achievementDescription_halloween_jokers": "هەر چار جۆکەرێن هالۆوین ژ هەر دو دەستە کارتان ڤەکن.",
+  "achievementDescription_horse_race_four_suits": "ب هەر چار جورەیێن کارتان ب سەر بکەڤە.",
+  "achievementDescription_horse_race_played": "پێشبرکا هەسپان بدە دەستپێکرن.",
+  "achievementDescription_impostor_100": "100 پەیڤێن جودا یێن سڤیلان د خاپینەر دە کەشف بکە.",
+  "achievementDescription_impostor_all": "هەموو پەیڤێن سڤیلان د خاپینەر دە کەشف بکە.",
+  "achievementDescription_impostor_role_master": "د خاپینەر دە ب هەمان لیستکڤانی وەک سڤیل, خاپینەر ئوو سیخور ب سەر بکەڤە.",
+  "achievementDescription_minigame_explorer": "هەموو لیستکێن بچووک ئێن گالەریێ بلیزە.",
+  "achievementDescription_most_likely_legend": "هەموو پرسێن کی هەری زێدە دبە کو؟ کەشف بکە.",
+  "achievementDescription_never_100": "100 هەڤۆکێن من قەت نەکریە کەشف بکە.",
+  "achievementDescription_never_300": "300 هەڤۆکێن من قەت نەکریە کەشف بکە.",
+  "achievementDescription_never_500": "500 هەڤۆکێن من قەت نەکریە کەشف بکە.",
+  "achievementDescription_never_all": "هەموو هەڤۆکێن من قەت نەکریە کەشف بکە.",
+  "achievementDescription_roulette_master_of_gambling": "د رولەتێ دە شەرتێ سفرێ ب سەر بکەڤە.",
+  "achievementDescription_roulette_place_your_bets": "رولەتێ جارەکێ بلیزە.",
+  "achievementDescription_team_challenge_champion": "هەموو پەیورێن تیمێ کەشف بکە.",
+  "achievementDescription_terrible_decisions_expert": "هەموو بریارێن خراب کەشف بکە.",
+  "achievementDescription_truth_seeker": "هەموو پرسێن راستیێ کەشف بکە.",
+  "achievementDescription_wombo_combo_champion": "لیستکەک وۆمبۆ کۆمبۆ تەمام بکە.",
+  "achievementDescription_wombo_combo_geek": "هەموو پرسێن گیک کەشف بکە.",
+  "achievementEasterEgg": "هێکا ڤەشارتی یا پاسکالیایێ",
+  "achievementsCount": "ژ {total} {completed} ڤەکری نە",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "achievementsLoadError": "پێشکەتن نەهات بارکرن.",
+  "achievementsLocked": "کلیتکری",
+  "achievementsPlayUnavailable": "گووگل پلەی گەیمز نە ئامادە یە. تو دکاری ل ڤر دەستکەفتیێن خوە ببینی.",
+  "achievementsRefreshProgress": "پێشکەتنێ نوو بکە",
+  "achievementsTitle": "دەستکەفتی",
+  "achievementsUnlocked": "ڤەکری",
+  "achievementTitle_christmas_list_switch": "نۆئێل: خراب ئان باش؟",
+  "achievementTitle_countdown_100": "3, 2, 1...!: نووبهار",
+  "achievementTitle_countdown_300": "3, 2, 1...!: پسپۆر",
+  "achievementTitle_countdown_all": "3, 2, 1...!: ئەفسانە",
+  "achievementTitle_daredevil_100": "راستی ئان جەسارەت: بێ ترس",
+  "achievementTitle_daredevil_all": "راستی ئان جەسارەت: بێ ترس ئ",
+  "achievementTitle_easter_eggs": "پاسکالیا: نێچیرڤانێ هێکان",
+  "achievementTitle_filthy_rich": "گەلەیی دەولەمەند",
+  "achievementTitle_generic_321_played": "3, 2, 1...!: ژمارتنا پاشڤە دەست پێ کر",
+  "achievementTitle_generic_all_played": "کەشفکارێ مۆدا شاهیێ",
+  "achievementTitle_generic_impostor_played": "خاپینەر: د بن شکێ دە",
+  "achievementTitle_generic_most_likely_played": "کی هەری زێدە دبە کو؟: هلبژارتنا یەکەم",
+  "achievementTitle_generic_never_played": "من قەت نەکریە: دۆرا یەکەم",
+  "achievementTitle_generic_teams_played": "پەیورێن تیمێ: لیستکڤانێ تیمێ",
+  "achievementTitle_generic_terrible_played": "بریارێن خراب: هلبژارتنا زەهمەت",
+  "achievementTitle_generic_truth_dare_played": "راستی ئان جەسارەت: دۆرا تە",
+  "achievementTitle_generic_versus_played": "ڤێرسووس: دوەلا یەکەم",
+  "achievementTitle_halloween_jokers": "چار جۆکەرێن قیامەتێ",
+  "achievementTitle_horse_race_four_suits": "پێشبرکا هەسپان: چار جورەیێن کارتان",
+  "achievementTitle_horse_race_played": "پێشبرکا هەسپان: خەتا دەستپێکێ",
+  "achievementTitle_impostor_100": "خاپینەر: هۆستایێ خاپاندنێ",
+  "achievementTitle_impostor_all": "خاپینەر: ئەفسانە",
+  "achievementTitle_impostor_role_master": "هۆستایێ هەموو رۆلان",
+  "achievementTitle_minigame_explorer": "کەشفکارێ لیستکێن بچووک",
+  "achievementTitle_most_likely_legend": "کی هەری زێدە دبە کو؟: ئەفسانە",
+  "achievementTitle_never_100": "من قەت نەکریە: نووبهار",
+  "achievementTitle_never_300": "من قەت نەکریە: لیستکڤانێ بەردەوام",
+  "achievementTitle_never_500": "من قەت نەکریە: پسپۆر",
+  "achievementTitle_never_all": "من قەت نەکریە: ئەفسانە",
+  "achievementTitle_roulette_master_of_gambling": "رولەت: هۆستایێ کومارێ",
+  "achievementTitle_roulette_place_your_bets": "رولەت: شەرتێن خوە داینن",
+  "achievementTitle_team_challenge_champion": "شامپیۆنێ پەیورێن تیمێ",
+  "achievementTitle_terrible_decisions_expert": "پسپۆرێ بریارێن خراب",
+  "achievementTitle_truth_seeker": "راستی ئان جەسارەت: لێگەرینەرێ راستیێ",
+  "achievementTitle_wombo_combo_champion": "شامپیۆنێ وۆمبۆ کۆمبۆ",
+  "achievementTitle_wombo_combo_geek": "گەەکێ وۆمبۆ کۆمبۆ",
+  "add": "زێدە بکە",
+  "addNamesHint": "ناڤان زێدە بکە",
+  "addNamesUnlockModes": "لیستکڤانان زێدە بکە دا کو مۆد, پەیور ئوو پرسێن دن ڤەبن",
+  "adultWarning": "د ڤێ سەپانێ دە مژارێن مەزنان ئوو بەهسا ئالکۆلێ هەنە. تەنێ ژ بۆ مەزنان ئە",
+  "appearanceApply": "بسەپینە",
+  "appearanceBlue": "شین",
+  "appearanceButton": "بشکۆژکا {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "appearanceDarkMode": "روویێ ناڤبەرێ یێ تاری",
+  "appearanceEventInterface": "روویێ ناڤبەرێ یێ بوویەرێ",
+  "appearanceGreen": "کەسک",
+  "appearanceInvalidColor": "سپی ئوو رەش نایێن قەبوولکرن.",
+  "appearanceLightColor": "رەنگێ ناڤبەرا رۆنی",
+  "appearanceNormalOnly": "ژ بۆ ناڤبەرا ئاسایی یە; بوویەر رەنگێن خوە دپارێزن.",
+  "appearanceRed": "سۆر",
+  "appearanceTitle": "خویانی",
+  "appStartupFailed": "وۆمبۆ کۆمبۆ دەست پێ نەکر.\n{error}",
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "back": "پاشڤە",
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "betOnWinningHorse": "ل سەر هەسپێ کو تو دفکری وێ ب سەر بکەڤە شەرت دەینە",
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "blueTeam": "تیما شین",
+  "bugReportAdditionalInfoHint": "چ قەومی؟ تە هێڤی دکر چ ببە؟",
+  "bugReportAdditionalInfoLabel": "ئاگاهیێن زێدە",
+  "bugReportCategoryFunctionality": "خەبتین",
+  "bugReportCategoryOther": "یێن دن",
+  "bugReportCategoryTranslation": "وەرگەر",
+  "bugReportDiagnosticsNote": "دانەیێن تەکنیکی یێن ئەکرانا نها بخوەبەر تێن تۆمارکرن. ناڤێن لیستکڤانان تێدە نینن.",
+  "bugReportSend": "راپۆرێ بشینە",
+  "bugReportSendFailed": "راپۆر نەهات شاندن",
+  "bugReportSendFailedCopied": "نەهات شاندن. راپۆر ل پانۆیا کۆپیکرنێ هاتە کۆپیکرن.",
+  "bugReportSending": "تێ شاندن…",
+  "bugReportSent": "راپۆر ب سەرکەفتی هات شاندن",
+  "bugReportTitle": "چەوتیەکێ راگهینە",
+  "bugReportTypeLabel": "جورەیێ چەوتیێ",
+  "cellChallengeTitle": "پەیور",
+  "cellGeekQuestionTitle": "پرسا گیک",
+  "cellLabel": "قوتی:",
+  "cellNumber": "قوتیا {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "گوهەرتن بخوەبەر تێن تۆمارکرن",
+  "choose": "هلبژێرە:",
+  "christmasGoodTeam": "زارۆکێن باش",
+  "christmasNaughtyTeam": "زارۆکێن خراب",
+  "congratulations": "پیرۆز بە!",
+  "continueButton": "بەردەوام بکە",
+  "currentPlayers": "لیستکڤانێن نها ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dareUpper": "پەیور",
+  "deck": "دەستەیا کارتان",
+  "deckCards": "{count, plural, =0{0 کارت} =1{1 کارت} other{{count} کارت}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "discards": "کارتێن ئاڤێتی",
+  "drawCard": "کارتەکێ بکشینە",
+  "duplicateName": "ئەڤ ناڤ ژخوە هەیە",
+  "empty": "ڤالا",
+  "enterName": "ژ کەرەما خوە ناڤەکی بنڤیسە",
+  "everyoneWins": "هەر کەس ب سەر دکەڤە!",
+  "firstPlayer": "لیستکڤانێ یەکەم",
+  "fortuneWheel": "تەکەرێ شانسێ",
+  "game321Drink": "3, 2, 1...!",
+  "gameBoardNotConfigured": "چەوتی: تەختێ لیستکێ نەهاتیە سازکرن",
+  "gameDrinkRoulette": "رولەت",
+  "gameHorseRace": "پێشبرکا هەسپان",
+  "gameImpostor": "خاپینەر",
+  "gameMostLikely": "کی هەری زێدە دبە کو؟",
+  "gameTerribleDecisions": "بریارێن خراب",
+  "gameTruthDare": "راستی ئان جەسارەت",
+  "gameWomboCombo": "وۆمبۆ کۆمبۆ",
+  "gameYoNunca": "من قەت نەکریە",
+  "homeWidgetFirstLaunch": "سەپانێ جارەکێ ڤەکە دا کو ویجێت چالاک ببە",
+  "horseRaceProgressA11y": "{suit}: قۆناخا {position} ژ {total}",
+  "@horseRaceProgressA11y": {
+    "placeholders": {
+      "suit": {
+        "type": "String"
+      },
+      "position": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextAllImpostorsFound": "هەموو خاپینەر هاتن دیتن!",
+  "impostorTextAtLeastThree": "هەری کێم 3 لیستکڤان لازم ن.",
+  "impostorTextBeginDiscussion": "نیقاشێ بدە دەستپێکرن",
+  "impostorTextChooseElimination": "هلبژێرە کی ژ لیستکێ دەرکەڤە. تو نکاری دەنگێ خوە بدی خوە.",
+  "impostorTextConfirmVote": "دەنگێ خوە پشتراست بکە",
+  "impostorTextDescribeWords": "پەیڤان راڤە بکن بێیی کو راستەراست ببێژن. ببینن کی خوە ددە خویاکرن.",
+  "impostorTextEliminatedPlayer": "لیستکڤانێ دەرکەتی",
+  "impostorTextEveryonesRoles": "رۆلێن هەموو کەسان",
+  "impostorTextFinishRevealRoles": "ب داوی بینە ئوو رۆلان ئەشکەرە بکە",
+  "impostorTextFirstToSpeak": "یێ پێشی باخڤە",
+  "impostorTextGameOver": "لیستک ب داوی بوو",
+  "impostorTextHideCard": "کارتێ ڤەشێرە",
+  "impostorTextImpostor": "خاپینەر",
+  "impostorTextImpostorCard": "تو خاپینەر ی. نەهێلە کەس بزانە!",
+  "@impostorTextImpostorCard": {
+    "description": "Social deduction / bluffing game: the impostor must avoid being recognized by other players. 'Blend in' means act inconspicuously, not physically mix substances."
+  },
+  "impostorTextImpostorCounter": "خاپینەر (بێ پەیڤ)",
+  "impostorTextImpostorsWin": "هەژمارا خاپینەران وەک ئان زێدەتر ئە ژ لیستکڤانێن مایی.",
+  "impostorTextKeyWords": "پەیڤێن سەرەکە",
+  "impostorTextKeyWordsInfo": "ژ بۆ هەر دو سڤیلێن ئاسایی هەری زێدە یەک پەیڤا سەرەکە (هەتا سێ). پەیڤ تێن بەلاڤکرن: هەر لیستکڤان تەنێ کارتەکێ دستینە.",
+  "impostorTextManualVotingInfo": "هوون بخوە بریار بدن کا چاوا دەنگ بدن. سەپان وان دەنگان بەرناکە.",
+  "impostorTextMultipleRounds": "چەند دۆرێن دەنگدانێ",
+  "impostorTextMultipleRoundsInfo": "دوبارە بکن هەتا هەموو خاپینەر بێن دیتن ئان هەژمارا وان وەک هەژمارا لیستکڤانێن دن ئێن مایی ببە.",
+  "impostorTextNewGame": "لیستکا نوو",
+  "impostorTextNextPlayer": "لیستکڤانێ دن",
+  "impostorTextNextRound": "دۆرا دن",
+  "impostorTextPassTo": "بدە",
+  "impostorTextPassVoter": "تەلەفۆنێ بدە یێ دەنگ بدە. کەسێ دن هلبژارتنا وی نەبینە.",
+  "impostorTextPlayerCount": "{count} لیستکڤان",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRegular": "ئاسایی",
+  "impostorTextRevealCard": "کارتێ ئەشکەرە بکە",
+  "impostorTextRoleLimits": "خاپینەر: ب راستی کێمتر ژ نیڤێ. خاپینەر ئوو سیخور ب هەڤ رە: هەری زێدە نیڤێ لیستکڤانان.",
+  "impostorTextRoleValue": "رۆل: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextRoundNumber": "دۆرا {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextSecretCard": "کارتا تە یا ڤەشارتی",
+  "impostorTextSecretVoting": "دەنگدانێ ڤەشارتی",
+  "impostorTextSecretVotingInfo": "هەر لیستکڤان ب ڤەشارتی دەنگێ خوە ددە.",
+  "impostorTextSeeFinalResult": "ئەنجاما داوی ببینە",
+  "impostorTextSetUpGame": "لیستکێ ساز بکە",
+  "impostorTextShowCandidates": "بەربژاران نیشان بدە",
+  "impostorTextStartError": "لیستک دەست پێ نەکر. میهەنگان بنێرە.",
+  "impostorTextStartGame": "لیستکێ بدە دەستپێکرن",
+  "impostorTextStartSecretVoting": "دەنگدانێ ڤەشارتی بدە دەستپێکرن",
+  "impostorTextTimeToGiveClues": "دەما دایینا ئیشارەتان ئە!",
+  "impostorTextUndercover": "سیخور",
+  "impostorTextUndercoverCounter": "سیخور (پەیڤا مینا هەڤ)",
+  "impostorTextUndercoverInfo": "سیخور پەیڤەکە جودا دبینە ئوو رۆلا خوە نزانە.",
+  "impostorTextVoteAgain": "دیسا دەنگ بدە",
+  "impostorTextVotesCount": "{count} دەنگ",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingComplete": "دەنگدان ب داوی بوو.",
+  "impostorTextVotingResults": "ئەنجامێن دەنگدانێ",
+  "impostorTextVotingTie": "وەکهەڤی: کەس ژ لیستکێ دەرناکەڤە.",
+  "lastPlayer": "لیستکڤانێ داوی",
+  "managePlayers": "لیستکڤانان برێڤە ببە",
+  "managePlayersButton": "لیستکڤانان برێڤە ببە",
+  "manageTeam": "تیمێ برێڤە ببە",
+  "mostLikelyUpper": "کی هەری زێدە دبە کو؟",
+  "myBets": "شەرتێن من:",
+  "nameTooLong": "ناڤ نکارە ژ 15 نیشانان درێژتر بە",
+  "next": "پێشڤە",
+  "nextChallenge": "پەیورا دن",
+  "nextPlayer": "لیستکڤانێ دن",
+  "noBetsYet": "هێ شەرت تونە",
+  "noChanges": "تو گوهەرتن تونە",
+  "placeYourBets": "شەرتێن خوە داینن!",
+  "playAgain": "دیسا بلیزە",
+  "playerNameHint": "ناڤێ لیستکڤان",
+  "playersLabel": "لیستکڤان:",
+  "playersReady": "{count, plural, =1{1 لیستکڤان ئامادە یە} other{{count} لیستکڤان ئامادە نە}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playerWon": "{player} لیستک ب سەر خست",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "preferenceTitle": "تو کیژان تەرجیه دکی؟",
+  "previous": "بەرێ",
+  "privacyOptionsTooltip": "ڤەبژارکێن نەپەنیتیێ",
+  "raceAboutToStart": "پێشبرک وێ نها دەست پێ بکە!",
+  "redTeam": "تیما سۆر",
+  "rewardShop_balance": "بالانس",
+  "rewardShop_billiards": "تۆپا بیلیاردێ",
+  "rewardShop_bowling": "پینا بۆولنگێ",
+  "rewardShop_bunny": "کەڤرۆشکێ پاسکالیایێ",
+  "rewardShop_buy": "بکرە",
+  "rewardShop_can": "قوتیا گازۆزێ",
+  "rewardShop_controller": "کۆنترۆلکەرا لیستکێ",
+  "rewardShop_dart": "تیرا دارتێ",
+  "rewardShop_disco": "تۆپا دیسکۆ",
+  "rewardShop_fortuneWheel": "تەکەرێ شانسێ",
+  "rewardShop_gift": "بابا نۆئێل",
+  "rewardShop_glass": "قەدەها ڤالا",
+  "rewardShop_heel": "پێلاڤا ب سۆلێ بلند",
+  "rewardShop_horse": "هەسپ",
+  "rewardShop_ice": "پەرچەیێ قەشایێ",
+  "rewardShop_images": "ئیکۆنێن لیستکڤانان",
+  "rewardShop_impostor": "خاپینەر",
+  "rewardShop_joker": "جۆکەر",
+  "rewardShop_linkedPlayers": "لیستکڤانان گرێ بدە",
+  "rewardShop_manualIcons": "ئیکۆنێن لیستکڤانان هلبژێرە",
+  "rewardShop_nextRefresh": "د {time} دە نوو دبە",
+  "rewardShop_phone": "تەلەفۆن",
+  "rewardShop_pumpkin": "کولیلک",
+  "rewardShop_soda": "شووشەیا گازۆزێ",
+  "rewardShop_title": "فرۆتگەها خەلاتان",
+  "rouletteBlack": "رەش",
+  "rouletteBlackUpper": "رەش",
+  "rouletteColorResult": "رەنگ: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "rouletteColumnOne": "ستوونا 1",
+  "rouletteColumnThree": "ستوونا 3",
+  "rouletteColumnTwo": "ستوونا 2",
+  "rouletteEven": "جۆت",
+  "rouletteEvenUpper": "جۆت",
+  "rouletteFirstDozen": "دۆزەنا یەکەم",
+  "rouletteGreen": "کەسک",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteOdd": "تەک",
+  "rouletteOddUpper": "تەک",
+  "roulettePayoutTwoToOne": "2 ل 1",
+  "rouletteRed": "سۆر",
+  "rouletteRedUpper": "سۆر",
+  "rouletteResult": "ئەنجاما رولەتێ",
+  "rouletteSecondDozen": "دۆزەنا دویەم",
+  "rouletteThirdDozen": "دۆزەنا سێیەم",
+  "secondsRemaining": "چرکە مانە",
+  "skipTimer": "دەمپیڤ دەرباس بکە",
+  "spinRoulette": "رولەتێ بزڤرینە",
+  "startRace": "پێشبرکێ بدە دەستپێکرن",
+  "startTimer": "دەمپیڤێ بدە دەستپێکرن",
+  "suitBastos": "دار",
+  "suitCopas": "قەدەه",
+  "suitEspadas": "شوور",
+  "suitOros": "پەرەیێن مەتال",
+  "supportLicenses": "دەربارێ وۆمبۆ کۆمبۆ",
+  "supportOnlineProjects": "تو دکاری ئالیکاریا من بکی دا کو پرۆژەیێن من ل سەر ئینتەرنەتێ بمینن!",
+  "supportOpenLinkFailed": "گرێدان ڤەنەبوو.",
+  "supportOtherProjects": "پرۆژەیێن دن",
+  "supportProjectTooltip": "پشتگریا پرۆژەیێ بکە",
+  "tapAnywhereToContinue": "ل هەر دەڤەرێ بتکینە دا کو بەردەوام بکی",
+  "tapDiceToRoll": "ل زارێ بتکینە\nدا کو وێ باڤێژی",
+  "tapToSkip": "ژ بۆ دەرباسبوونێ بتکینە",
+  "teams": "تیم",
+  "thanksForPlaying": "سپاس ژ بۆ لیستنا وۆمبۆ کۆمبۆ!",
+  "timeUp": "دەم قەدیا!",
+  "truthTitle": "راستی",
+  "truthUpper": "راستی",
+  "turnOf": "دۆرا:",
+  "versusTextArmWrestle": "شەرێ دەستان",
+  "versusTextArmWrestleInfo": "ئەنیشکێن خوە ل سەر ماسەیەکە ساخلەم داینن, دەستێن هەڤ بگرن ئوو هەول بدن دەستێ یێ دن داخینن. هەکە ئێش بکە یەکسەر بسەکنن.",
+  "versusTextBetPrompt": "تو دفکری کی ب سەر دکەڤە؟ شەرتێن خوە داینن!",
+  "versusTextBlackjack": "بلەکجاک",
+  "versusTextBlackjackHit": "کارتەکێ بکشینە",
+  "versusTextBlackjackInfo": "هەر لیستکڤان دو کارتان دستینە. زێدەتر بکشینن ئان بسەکنن. یێ کو کۆمبوونا وی هەری بلند ئە لێ ژ 21 دەرباس نابە ب سەر دکەڤە.",
+  "minigamesTitle": "لیستکێن بچووک",
+  "versusTextConnectFour": "چار ل پەی هەڤ",
+  "versusTextConnectFourInfo": "پەرچەیەکێ باڤێژە ستوونەکێ. چار پەرچەیان ل پەی هەڤ ب درێژی, ب فرەهی ئان قوتقوتی چێکە دا کو ب سەر بکەڤی.",
+  "versusTextSlidingTicTacToe": "خ-ئۆ یا شەمتینەر",
+  "versusTextSlidingTicTacToeInfo": "هەر کەس سێ پەرچەیان داینە, پاشێ هەر کەس هەتا پێنج جاران بلڤە. پەرچەیەکە خوە بگوهەزینە هەر قوتیەکە ڤالا. سێ ل پەی هەڤ ب سەر دکەڤن. وەکی دن پشتی هەشت دۆر ژ بۆ هەر کەسی وەکهەڤی یە.",
+  "versusTextSelectPiece": "پەرچەیەکێ هلبژێرە",
+  "versusTextSelectDestination": "قوتیەکە ڤالا هلبژێرە",
+  "versusTextBrisca": "Brisca",
+  "versusTextBriscaInfo": "ژ هەر کەسی رە سێ کارت, سێ گرتن. ئاتووتا هەری بلند ب سەر دکەڤە, ئان کارتا هەری بلند ئا رەنگێ دەستپێکێ. یێ سەرکەفتی دەست پێ دکە.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. یێ هەری زێدە گرتنان دستینە ب سەر دکەڤە.",
+  "versusTextBriscaTrump": "ئاتووت",
+  "versusTextBriscaShowHand": "کارتێن من نیشان بدە",
+  "versusTextBriscaNextTrick": "گرتنا دن",
+  "versusTextSecretSum": "کۆمێ ڤەشارتی",
+  "versusTextSecretSumInfo": "هەر لیستکڤان ب ڤەشارتی هەژمارەکە ژ 1 هەتا 3 هلبژێرە ئوو کۆمبوونا هەر دو هەژماران ژ 2 هەتا 6 تەخمین دکە. تەخمینا هەری نێزیک ب سەر دکەڤە. دووراهیا وەکهەڤ وەکهەڤی یە.",
+  "versusTextSecretNumber": "هەژمارا ڤەشارتی",
+  "versusTextTotalGuess": "کۆمبوونێ تەخمین بکە",
+  "versusTextConfirmChoice": "پشتراست بکە",
+  "versusTextBlackjackStand": "بسەکنە",
+  "versusTextBoardMatch": "---- ئوو ---- د **** دە ل هەمبەر هەڤ دلەیزن",
+  "versusTextCard": "کارت",
+  "versusTextCardMatch": "کارتێن وەکهەڤ",
+  "versusTextCardMatchCorrect": "راست! +1",
+  "versusTextCardMatchFalse": "چەوت! -1",
+  "versusTextCardMatchInfo": "هەر دو کارتان 20 چرکەیان تەماشە بکن. گاڤا هەر دو هەمان نرخ نیشان ددن, بەری لیستکڤانێ دن بشکۆژکا خوە بتکینن. تکاندنا یەکەم ئا راست 1 خال ددە; تکاندن دەما نرخ جودا نە 1 خال وندا دکە. هەری زێدە خال ب سەر دکەڤە.",
+  "versusTextCardMatchRound": "جۆت",
+  "versusTextCardMatchTap": "وەکهەڤ!",
+  "versusTextCardRank": "نرخ",
+  "versusTextCell": "قوتی",
+  "versusTextClockPass": "تەلەفۆنێ بدە",
+  "versusTextClockRunning": "دەم ڤەشارتی یە. هەتا ممکون نێزیکێ پێنج چرکەیان بسەکنە.",
+  "versusTextClockStart": "دەمپیڤێ بدە دەستپێکرن",
+  "versusTextClockStop": "راوەستە!",
+  "versusTextClockTarget": "ئارمانج: 5.000 س",
+  "versusTextClover": "سێپەل",
+  "versusTextCoin": "پەرەیێ مەتال",
+  "versusTextCrown": "تاج",
+  "versusTextDanceDuel": "دوەلا دانسێ",
+  "versusTextDanceDuelInfo": "هەر دو 20 چرکەیان ل گۆری ستران ئان ریتمێ کو کۆم هلبژێرە برەقسن. کەسێن دن یێ سەرکەفتی هلبژێرن.",
+  "versusTextDiamond": "ئەلماس",
+  "versusTextDiceDuel": "دوەلا زاران",
+  "versusTextDiceDuelInfo": "هەر لیستکڤان زارەکی داڤێژە. ژمارا هەری بلند ب سەر دکەڤە; ژمارا وەکهەڤ وەکهەڤی یە.",
+  "versusTextDiceRoll": "زارێ باڤێژە",
+  "versusTextDraw": "وەکهەڤی!",
+  "versusTextEmptyCell": "ڤالا",
+  "versusTextFaceDown": "روو ل ئەردێ",
+  "versusTextFashionShow": "دوەلا پۆدیوومێ",
+  "versusTextFashionShowInfo": "ب دۆرێ گەرا مۆدا هەری ئۆریژینال بکن. ژ هەر کەسی رە هەتا 20 چرکە. کۆم گەرا هەری باش هلبژێرە.",
+  "versusTextFlexibilityDuel": "دوەلا نەرمی",
+  "versusTextFlexibilityDuelInfo": "ب چۆکێن راست رابن ئوو هەول بدن تلیێن لنگێن خوە بگرن. یێ کو بێیی گوهەرتنا چۆکان دوورتر دچە ب سەر دکەڤە. خوە ب زۆرێ نەکشینن.",
+  "versusTextFloorRaceDuel": "پێشبرکا ئەردێ",
+  "versusTextFloorRaceDuelInfo": "ل سەر ئەردەکە ڤالا ئوو ئەولە هەر دو ب لنگێن پێکڤە ئوو ملێن ل کێلەکا بەدەنێ رازێن. بێیی رابوونێ هەتا خەتا داوی یا نێزیک ئا ل هەڤ کری پێشبرکا خوە بکن. هەکە ئێش هەبە بسەکنن.",
+  "versusTextHeart": "دل",
+  "versusTextHigher": "بلندتر",
+  "versusTextHigherContinue": "کارتا دن",
+  "versusTextHigherCorrect": "راست!",
+  "versusTextHigherLower": "بلندتر ئان نزمتر",
+  "versusTextHigherLowerInfo": "تەلەفۆنێ ب دۆرێ بدن هەڤ. هەر لیستکڤان پێنج جاران تەخمین دکە کا کارتا دن بلندتر ئە ئان نزمتر. ئاس هەری بلند ئە; یێ هەری زێدە تەخمینێن راست دکە ب سەر دکەڤە.",
+  "versusTextHigherPass": "تەلەفۆنێ بدە",
+  "versusTextHigherProgress": "تەخمین",
+  "versusTextHigherReady": "کارتا من نیشان بدە",
+  "versusTextHigherWrong": "نە ب تەڤاهی!",
+  "versusTextHighFive": "دوەلا رەفلەکسێ",
+  "versusTextHighFiveInfo": "دەستێن خوە درێژ بکن. هەر لیستکڤان سێ جار هەول ددە دەستێ یێ دن بگرە بەری ئەو دەستێ خوە پاشڤە بکشینە. پشتی هەر هەولدانێ رۆلان بگوهەرینن.",
+  "versusTextJokeDuel": "دوەلا هەنەکێن خراب",
+  "versusTextJokeDuelInfo": "ب دۆرێ هەنەکێن ئەهمەقانە بێ کەن ببێژن. یێ پێشی بکەنە وندا دکە. هەکە کەس نەکەنی, کۆم یێ هەری خوەش هلبژێرە.",
+  "versusTextLightFalseStart": "دەستپێکا چەوت",
+  "versusTextLightFinished": "قەدیا",
+  "versusTextLightNoReaction": "بەرتەک تونە",
+  "versusTextLightNow": "هەرە!",
+  "versusTextLightPress": "بتکینە!",
+  "versusTextLightWait": "بسێکنە",
+  "versusTextLower": "نزمتر",
+  "versusTextMatched": "وەکهەڤ بوو",
+  "versusTextMemory": "بیر",
+  "versusTextMemoryInfo": "جۆتێن وەکهەڤ ببینە. هەکە جۆتەکێ ببینی, دۆرا تە دیسا تێ.",
+  "versusTextObjectFlirtDuel": "دوەلا دلبەریا تشتان",
+  "versusTextObjectFlirtDuelInfo": "هەر لیستکڤان ژ تشتەکی بێجان رە, مینا چرایەکێ ئان بالیفەکێ, پەسندانا هەنەکی ئوو ئافرینەر ددە. کۆم خوەشترین پێشاندان هلبژێرە.",
+  "versusTextOddsEvens": "تەک ئان جۆت",
+  "versusTextOddsEvensInfo": "تەک ئان جۆت هلبژێرن, پاشێ هەر کەس د هەمان دەمێ دە 0 هەتا 5 تلیان نیشان بدە. وان ل هەڤ بکن دا کو سەرکەفتی ببینن.",
+  "versusTextParanormalStoryDuel": "چیرۆکێن سەرخوەزایی",
+  "versusTextParanormalStoryDuelInfo": "هەر لیستکڤان چیرۆکا خوە یا سەرخوەزایی ئان رازدار ئا هەری ئەجێب ڤەدبێژە. کۆم چیرۆکا هەری باندۆردار هلبژێرە.",
+  "versusTextPerfectTimer": "دەمپیڤا تام",
+  "versusTextPerfectTimerInfo": "هەر لیستکڤان ب ڤەشارتی دەمپیڤەکە ڤەشارتی هەتا ممکون نێزیکێ 5.000 چرکەیان دسەکنینە. تەلەفۆنێ ب دۆرێ بدن هەڤ. یێ هەری نێزیک ب سەر دکەڤە.",
+  "versusTextPoker": "پۆکەرێ 5 کارتان",
+  "versusTextPokerDraw": "دەستێ خوە پشتراست بکە",
+  "versusTextPokerIntro": "هەر لیستکڤان پێنج کارتان دستینە ئوو دکارە هەتا سێ کارتان بگوهەرینە. دەستێ هەری باش ب سەر دکەڤە. تەلەفۆنێ ب دۆرێ بدن هەڤ.",
+  "versusTextPokerPass": "تەلەفۆنێ بدە لیستکڤانێ کو ناڤێ وی هاتیە دیارکرن. تەنێ ئەو دڤێ کارتێن خوە ببینە.",
+  "versusTextPokerReveal": "کارتێن من ئەشکەرە بکن",
+  "versusTextPokerSelection": "هەتا سێ کارتان ژ بۆ گوهەرتنێ هلبژێرە, ئان هەر پێنجان بهێلە.",
+  "versusTextPong": "رێترۆ پۆنگ",
+  "versusTextPongField": "پۆنگێ ستوونی. دەستکێ ژۆر ئان ژێر ب ئاسۆیی بکشینە.",
+  "versusTextPongInfo": "هەر لیستکڤان دەستکێ ل ئالیێ خوە یێ تەلەفۆنێ کۆنترۆل دکە. یێ کو پێشی 3 خالان دستینە ب سەر دکەڤە.",
+  "versusTextPrecision": "راستارمانجی",
+  "versusTextPrecisionAttempt": "هەولدان",
+  "versusTextPrecisionInfo": "هەر دو لیستکڤان نیشانا خوە یا د هەرەکەتێ دە هەتا ممکون نێزیکێ ناڤەندێ دسەکنینن. ژ هەر کەسی رە 3 هەولدان ئوو ب تەڤاهی 15 چرکە هەنە. هەر هەولدان هەتا 100 خالان ددە; کۆمبوونا هەری بلند ب سەر دکەڤە.",
+  "versusTextPrecisionLast": "هەولدانا داوی",
+  "versusTextPrecisionPoints": "خال",
+  "versusTextPrecisionStop": "راوەستە!",
+  "versusTextPrecisionTarget": "نیشانا د هەرەکەتێ دە ل ناڤەندێ بسەکنینە",
+  "versusTextPushUpDuel": "دوەلا شناڤێ",
+  "versusTextPushUpDuelInfo": "هەر دو د 20 چرکەیان دە چقاس شناڤێن کۆنترۆلکری دکارن بکن. تەنێ یێن ب راستی تەمامکری بژمێرن; هەژمارا مەزنتر ب سەر دکەڤە. هەکە ئێش هەبە بسەکنن.",
+  "versusTextRockPaper": "کەڤر, کاخەز, مەقەس",
+  "versusTextRockPaperInfo": "دەما ژمارا سێ تێ هەر دو کەڤر, کاخەز ئان مەقەس نیشان بدن. یێ د دو دۆران ژ سێ دۆران دە ب سەر دکەڤە, ب سەر دکەڤە.",
+  "versusTextSpade": "پیک",
+  "versusTextSquatDuel": "دوەلا سکواتێ",
+  "versusTextSquatDuelInfo": "هەر دو د 20 چرکەیان دە چقاس سکواتێن کۆنترۆلکری دکارن بکن. تەنێ یێن ب راستی تەمامکری بژمێرن; هەژمارا مەزنتر ب سەر دکەڤە. هەکە ئێش هەبە بسەکنن.",
+  "versusTextStaring": "دوەلا چاڤان",
+  "versusTextStaringInfo": "ل چاڤێن هەڤ بنێرن. یێ پێشی چاڤێ خوە بلڤینە ئان بکەنە وندا دکە.",
+  "versusTextStart": "دەست پێ بکە",
+  "versusTextTap": "بتکینە!",
+  "versusTextTapRace": "پێشبرکا تکاندنێ",
+  "versusTextTapRaceInfo": "هەر دو لیستکڤان 10 چرکەیان ب لەز ئا هەری مەزن ل بشکۆژکا خوە دتکینن. هەژمارا هەری بلند ب سەر دکەڤە.",
+  "versusTextThumbWar": "شەرێ تلیێن مەزن",
+  "versusTextThumbWarInfo": "دەستێن هەڤ بگرن ئوو هەول بدن تلیا مەزن ئا یێ دن سێ چرکەیان بگرن.",
+  "versusTextTicTacToe": "خ-ئۆ",
+  "versusTextTicTacToeInfo": "ب دۆرێ بلیزن. سێ ل پەی هەڤ داینن دا کو ب سەر بکەڤن.",
+  "versusTextTrafficLight": "چرایا ترافیکێ",
+  "versusTextTrafficLightInfo": "ل بەندا کەسک بن, پاشێ ل بشکۆژکا خوە بتکینن. تکاندن دەما سۆر ئە دەستپێکا چەوت ئە ئوو وندا دکە. بەرتەکا هەری بلەز ب سەر دکەڤە.",
+  "versusTextTurn": "دۆر:",
+  "versusTextTwerkDuel": "دوەلا توێرکێ",
+  "versusTextTwerkDuelInfo": "هەر دو لیستکڤان دانسەکە کورت ئا توێرکێ دکن. کۆم پێشاندانا هەری ئۆریژینال هلبژێرە; بەشداری نە مەجبووری یە.",
+  "versusTextVersus": "ڤێرسووس",
+  "versusTextVs": "VS",
+  "versusTextWanted": "وانتێد",
+  "versusTextWantedFind": "ببینە",
+  "versusTextWantedInfo": "3 ئیکۆنێن وەکهەڤ د ناڤ 35 وێنەیێن د هەرەکەتێ دە ل قادا خوە ببینە. یێ هەر 3 پێشی دبینە ب سەر دکەڤە. پشتی 20 چرکەیان, خالێن هەری بلند ب سەر دکەڤن; هەمان خال وەکهەڤی یە.",
+  "versusTextWins": "ب سەر دکەڤە!",
+  "volumeTooltip": "ئاستێ دەنگ",
+  "wait": "بسێکنە...",
+  "webLoadGamesFailed": "لیستک نەهاتن بارکرن. گرێدانا خوە بنێرە.",
+  "whatDoYouPreferUpper": "تو کیژان تەرجیه دکی؟",
+  "yoNuncaUpper": "من قەت نەکریە",
+  "rewardShop_reorderPlayers": "رێزا لیستکڤانان بگوهەرینە",
+  "rewardShop_statistics": "ستاتیستیکێن لیستکێ",
+  "rewardShop_bottleGame": "شووشێ بزڤرینە",
+  "rewardShop_playTime": "دەما لیستکێ",
+  "rewardShop_features": "تایبەتمەندی",
+  "gameStats_progress": "پێشکەتنا لیستکێ",
+  "gameStats_activity": "من چقاس لیستیە؟",
+  "gameStats_time": "دەم",
+  "gameStats_totalTime": "تەڤاهیا دەمێ",
+  "gameStats_prompts": "پرس ئوو پەیور",
+  "gameStats_gamesAndSpins": "لیستک ئوو زڤراندن",
+  "gameStats_boardSpaces": "قوتیێن تەختێ لیستکێ",
+  "gameStats_group": "کۆما من",
+  "gameStats_groupSize": "مەزناهیا کۆمێ",
+  "gameStats_groupPlayers": "تو ب کێ رە دلیزی؟",
+  "gameStats_averagePlayers": "ناڤینا لیستکڤانان",
+  "gameStats_noData": "هێ دانە تونە",
+  "gameStats_versusDraws": "وەکهەڤیێن ڤێرسووس",
+  "gameStats_versusMatches": "لیستک ل گۆری ئاوایێ ڤێرسووس",
+  "gameStats_trackingNotice": "ژمارتنێن نوو ژ ڤێ نووکرنێ ئوو پێ ڤە تێن تۆمارکرن.",
+  "gameStats_spins": "زڤراندن",
+  "rouletteModeForFun": "ژ بۆ کێفێ"
+}

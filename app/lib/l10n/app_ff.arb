@@ -1,0 +1,589 @@
+{
+  "@@locale": "ff",
+  "achievementDescription_christmas_list_switch": "Waylu fijooɗo hakkunde doggol sukaaɓe moƴƴuɓe e bonɓe Santa Claus e jamanu Nowel.",
+  "achievementDescription_countdown_100": "Yiytu golleeji 100 e 3, 2, 1...!",
+  "achievementDescription_countdown_300": "Yiytu golleeji 300 e 3, 2, 1...!",
+  "achievementDescription_countdown_all": "Yiytu golleeji fof e 3, 2, 1...!",
+  "achievementDescription_daredevil_100": "Yiytu jaribooje 100.",
+  "achievementDescription_daredevil_all": "Yiytu jaribooje fof.",
+  "achievementDescription_easter_eggs": "Yiytu ɓiɗɗe gertogal jeeɗiɗi moƴƴiniraaɗe e Pak.",
+  "achievementDescription_filthy_rich": "Jogii toɓɓe 1,000 e laawol gootol.",
+  "achievementDescription_generic_321_played": "Fijir 3, 2, 1...!",
+  "achievementDescription_generic_all_played": "Fijir nooneeji fijirde fof.",
+  "achievementDescription_generic_impostor_played": "Fijir Janfoowo laawol gootol.",
+  "achievementDescription_generic_most_likely_played": "Fijir Hol mo ɓuri waawde...?",
+  "achievementDescription_generic_never_played": "Fijir Mi meeɗaay.",
+  "achievementDescription_generic_teams_played": "Fijir Jaribooje ekipuuji.",
+  "achievementDescription_generic_terrible_played": "Fijir Cuɓe caɗɗe.",
+  "achievementDescription_generic_truth_dare_played": "Fijir Goonga walla jariborgo.",
+  "achievementDescription_generic_versus_played": "Fijir Gooto e gooto laawol gootol.",
+  "achievementDescription_halloween_jokers": "Hollu Joker nayo fof ɗe Halloween iwde e jille ɗiɗi ɗin.",
+  "achievementDescription_horse_race_four_suits": "Jaal e gootol kala e sifaaji kartuuji nayo.",
+  "achievementDescription_horse_race_played": "Fuɗɗo doggol pucci.",
+  "achievementDescription_impostor_100": "Yiytu kelme yimɓe keewɓe 100 ceertuɗe e Janfoowo.",
+  "achievementDescription_impostor_all": "Yiytu kelme yimɓe keewɓe fof e Janfoowo.",
+  "achievementDescription_impostor_role_master": "E Janfoowo, jaal no neɗɗo keewɗo, janfoowo e suuɗiiɗo e fijooɗo gooto.",
+  "achievementDescription_minigame_explorer": "Fijir fijirɗe pamare fof e doggol fijirɗe.",
+  "achievementDescription_most_likely_legend": "Yiytu ƴamle fof e Hol mo ɓuri waawde...?",
+  "achievementDescription_never_100": "Yiytu haalaaji 100 e Mi meeɗaay.",
+  "achievementDescription_never_300": "Yiytu haalaaji 300 e Mi meeɗaay.",
+  "achievementDescription_never_500": "Yiytu haalaaji 500 e Mi meeɗaay.",
+  "achievementDescription_never_all": "Yiytu haalaaji fof e Mi meeɗaay.",
+  "achievementDescription_roulette_master_of_gambling": "Jaal waɗande ceede e nder roulette e limre 0.",
+  "achievementDescription_roulette_place_your_bets": "Fijir roulette laawol gootol.",
+  "achievementDescription_team_challenge_champion": "Yiytu jaribooje ekipuuji fof.",
+  "achievementDescription_terrible_decisions_expert": "Yiytu cuɓe caɗɗe fof.",
+  "achievementDescription_truth_seeker": "Yiytu ƴamle goonga fof.",
+  "achievementDescription_wombo_combo_champion": "Gasnu fijirde Wombo Combo.",
+  "achievementDescription_wombo_combo_geek": "Yiytu ƴamle ganndal geek fof.",
+  "achievementEasterEgg": "Ɓiɗɗi Pak suudiiɗi",
+  "achievementsCount": "{completed} e {total} udditaaɗi",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "achievementsLoadError": "Waawaali loowde yeeso.",
+  "achievementsLocked": "Udduɗo",
+  "achievementsPlayUnavailable": "Google Play Games woodaani. A waawi yiyde jaale maa ɗoo.",
+  "achievementsRefreshProgress": "Hesɗitin yeeso",
+  "achievementsTitle": "Jaale",
+  "achievementsUnlocked": "Udditaaɗo",
+  "achievementTitle_christmas_list_switch": "Nowel: Moƴƴuɓe walla bonɓe?",
+  "achievementTitle_countdown_100": "3, 2, 1...!: Cakkitiiɗo",
+  "achievementTitle_countdown_300": "3, 2, 1...!: Gannduɗo",
+  "achievementTitle_countdown_all": "3, 2, 1...!: Innaango mawɗo",
+  "achievementTitle_daredevil_100": "Goonga walla jariborgo: Waasuɗo hulde",
+  "achievementTitle_daredevil_all": "Goonga walla jariborgo: Waasuɗo hulde II",
+  "achievementTitle_easter_eggs": "Pak: Ɗaɓɓittooɗo ɓiɗɗe",
+  "achievementTitle_filthy_rich": "Jom jawdi mawɗo",
+  "achievementTitle_generic_321_played": "3, 2, 1...!: Limtol puɗɗii",
+  "achievementTitle_generic_all_played": "Ɗaɓɓittooɗo fijirɗe welooje",
+  "achievementTitle_generic_impostor_played": "Janfoowo: Sikkuure",
+  "achievementTitle_generic_most_likely_played": "Hol mo ɓuri waawde...?: Cuɓre adannde",
+  "achievementTitle_generic_never_played": "Mi meeɗaay: Doggol adanngol",
+  "achievementTitle_generic_teams_played": "Jaribooje ekipuuji: Fijooɗo ekip",
+  "achievementTitle_generic_terrible_played": "Cuɓe caɗɗe: Cuɓre saɗtunde",
+  "achievementTitle_generic_truth_dare_played": "Goonga walla jariborgo: Laawol maa",
+  "achievementTitle_generic_versus_played": "Gooto e gooto: Paatal adangal",
+  "achievementTitle_halloween_jokers": "Joker nayo e battane aduna",
+  "achievementTitle_horse_race_four_suits": "Doggol pucci: Sifaaji nayo",
+  "achievementTitle_horse_race_played": "Doggol pucci: Nokku fuɗɗorde",
+  "achievementTitle_impostor_100": "Janfoowo: Jom ƴoyre",
+  "achievementTitle_impostor_all": "Janfoowo: Innaango mawɗo",
+  "achievementTitle_impostor_role_master": "Jom golleeji fof",
+  "achievementTitle_minigame_explorer": "Ɗaɓɓittooɗo fijirɗe pamare",
+  "achievementTitle_most_likely_legend": "Hol mo ɓuri waawde...?: Innaango mawɗo",
+  "achievementTitle_never_100": "Mi meeɗaay: Cakkitiiɗo",
+  "achievementTitle_never_300": "Mi meeɗaay: Fijooɗo ñalnde fof",
+  "achievementTitle_never_500": "Mi meeɗaay: Gannduɗo",
+  "achievementTitle_never_all": "Mi meeɗaay: Innaango mawɗo",
+  "achievementTitle_roulette_master_of_gambling": "Roulette: Jom fijirde ceede",
+  "achievementTitle_roulette_place_your_bets": "Roulette: Waɗ ceede mon",
+  "achievementTitle_team_challenge_champion": "Jaalooɗo jaribooje ekipuuji",
+  "achievementTitle_terrible_decisions_expert": "Gannduɗo cuɓe caɗɗe",
+  "achievementTitle_truth_seeker": "Goonga walla jariborgo: Ɗaɓɓittooɗo goonga",
+  "achievementTitle_wombo_combo_champion": "Jaalooɗo Wombo Combo",
+  "achievementTitle_wombo_combo_geek": "Geek Wombo Combo",
+  "add": "Ɓeydu",
+  "addNamesHint": "Ɓeydu inɗe",
+  "addNamesUnlockModes": "Ɓeydu fijooɓe ngam udditde nooneeji fijirde, jaribooje e ƴamle ɓurɗe",
+  "adultWarning": "Jaaɓnirgal ngal ena woodi haalaaji mawɓe e alkool. Ngal ko mawɓe tan.",
+  "appearanceApply": "Huutoro",
+  "appearanceBlue": "Buloo",
+  "appearanceButton": "Butol {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "appearanceDarkMode": "Yiylugol niɓɓungol",
+  "appearanceEventInterface": "Yiylugol juulde",
+  "appearanceGreen": "Hudo",
+  "appearanceInvalidColor": "Rane e ɓaleeje yamiraaka.",
+  "appearanceLightColor": "Yiylugol laaɓungol",
+  "appearanceNormalOnly": "Ɗum waɗata e yiylugol keewngol tan; juulde ɗen heddoto e nooneeji goo maɓɓe.",
+  "appearanceRed": "Bodeejo",
+  "appearanceTitle": "Yiylugol",
+  "appStartupFailed": "Wombo Combo waawaali fuɗɗude.\n{error}",
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "back": "Rutto",
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "betOnWinningHorse": "Waɗ ceede e puccu ngu a miiji ko jaalata",
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "blueTeam": "Ekip buloo",
+  "bugReportAdditionalInfoHint": "Ko honɗun waɗi? Ko honɗun a tijjina no waɗata?",
+  "bugReportAdditionalInfoLabel": "Kabaaru ɓeydiingu",
+  "bugReportCategoryFunctionality": "Golle",
+  "bugReportCategoryOther": "Goɗɗum",
+  "bugReportCategoryTranslation": "Firtaare",
+  "bugReportDiagnosticsNote": "Kabaaruuji masin gonɗi e hello jooni ɓeydetee ko mum. Inɗe fijooɓe ɓeydataa.",
+  "bugReportSend": "Neldu jaŋtol",
+  "bugReportSendFailed": "Waawaali neldude jaŋtol",
+  "bugReportSendFailedCopied": "Waawaali neldude. Jaŋtol nattaama e nokku nattirgal.",
+  "bugReportSending": "Nana nelda…",
+  "bugReportSent": "Jaŋtol neldaama no feewi",
+  "bugReportTitle": "Haal juumre",
+  "bugReportTypeLabel": "Sifa juumre",
+  "cellChallengeTitle": "Jariborgo",
+  "cellGeekQuestionTitle": "Ƴamre geek",
+  "cellLabel": "Nokku:",
+  "cellNumber": "Nokku {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "Bayle danndetee ko majje",
+  "choose": "Suɓo:",
+  "christmasGoodTeam": "Sukaaɓe moƴƴuɓe",
+  "christmasNaughtyTeam": "Sukaaɓe bonɓe",
+  "congratulations": "A jaaraama!",
+  "continueButton": "Jokku",
+  "currentPlayers": "Fijooɓe jooni ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dareUpper": "JARIBORGO",
+  "deck": "Jillere kartuuji",
+  "deckCards": "{count, plural, =0{kartuuji 0} =1{kartu 1} other{kartuuji {count}}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "discards": "Kartuuji accaaɗi",
+  "drawCard": "Ittu kartu",
+  "duplicateName": "Innde ndee ena woodi kisa",
+  "empty": "Meere",
+  "enterName": "Tiiɗno winndu innde",
+  "everyoneWins": "Fof jaalii!",
+  "firstPlayer": "Fijooɗo arano",
+  "fortuneWheel": "Yiltirgal saa’a",
+  "game321Drink": "3, 2, 1...!",
+  "gameBoardNotConfigured": "Juumre: Alluwal fijirde kebbinaaka",
+  "gameDrinkRoulette": "Roulette",
+  "gameHorseRace": "Doggol pucci",
+  "gameImpostor": "Janfoowo",
+  "gameMostLikely": "Hol mo ɓuri waawde...?",
+  "gameTerribleDecisions": "Cuɓe caɗɗe",
+  "gameTruthDare": "Goonga walla jariborgo",
+  "gameWomboCombo": "Wombo Combo",
+  "gameYoNunca": "Mi meeɗaay",
+  "homeWidgetFirstLaunch": "Udditu jaaɓnirgal ngal laawol gootol ngam widget golla",
+  "horseRaceProgressA11y": "{suit}: feccere {position} e {total}",
+  "@horseRaceProgressA11y": {
+    "placeholders": {
+      "suit": {
+        "type": "String"
+      },
+      "position": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextAllImpostorsFound": "Janfooɓe fof njiytaama!",
+  "impostorTextAtLeastThree": "Ko famɗi fof fijooɓe 3 coklaa.",
+  "impostorTextBeginDiscussion": "Fuɗɗo yeewtere",
+  "impostorTextChooseElimination": "Suɓo mo ittata. A waawaa suɓaade hoore maa.",
+  "impostorTextConfirmVote": "Teeŋtin wote",
+  "impostorTextDescribeWords": "Sifor kelme ɗen tawa a haalataa ɗe laaɓɗum. Yiytu mo ƴoyata.",
+  "impostorTextEliminatedPlayer": "Fijooɗo ittaaɗo",
+  "impostorTextEveryonesRoles": "Golleeji yimɓe fof",
+  "impostorTextFinishRevealRoles": "Gasnu kadi hollu golleeji",
+  "impostorTextFirstToSpeak": "Arano haalata",
+  "impostorTextGameOver": "Fijirde gasii",
+  "impostorTextHideCard": "Suuɗ kartu",
+  "impostorTextImpostor": "Janfoowo",
+  "impostorTextImpostorCard": "A ko janfoowo. Hoto accu hay gooto annda!",
+  "@impostorTextImpostorCard": {
+    "description": "Social deduction / bluffing game: the impostor must avoid being recognized by other players. 'Blend in' means act inconspicuously, not physically mix substances."
+  },
+  "impostorTextImpostorCounter": "Janfooɓe (alaa helmere)",
+  "impostorTextImpostorsWin": "Janfooɓe potii walla ɓurii fijooɓe heddiiɓe keewal.",
+  "impostorTextKeyWords": "Kelme teeŋtuɗe",
+  "impostorTextKeyWordsInfo": "Helmere teeŋtuɗe wootere tan dow yimɓe ɗiɗo keewɓe (haa tato). Kelme cenndetee: fijooɗo kala heɓata kartu gooto tan.",
+  "impostorTextManualVotingInfo": "Cuɓoree no njaɓata wote ko hoore mon. Jaaɓnirgal ngal mooɓtataa ɗeen wote.",
+  "impostorTextMultipleRounds": "Doggi wote keewɗi",
+  "impostorTextMultipleRoundsInfo": "Artir haa oɗon njiyti janfooɓe fof walla ɓe poti e fijooɓe heddiiɓe.",
+  "impostorTextNewGame": "Fijirde hesere",
+  "impostorTextNextPlayer": "Fijooɗo aroowo",
+  "impostorTextNextRound": "Doggol aroowol",
+  "impostorTextPassTo": "Jonnu",
+  "impostorTextPassVoter": "Jonnu masin ngal mo wootata. Hoto accu hay gooto goɗɗo yi'a cuɓre ndee.",
+  "impostorTextPlayerCount": "Fijooɓe {count}",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRegular": "Keewɗo",
+  "impostorTextRevealCard": "Hollu kartu",
+  "impostorTextRoleLimits": "Janfooɓe: ɓe ɓurataa feccere hakkunde. Janfooɓe e suuɗiiɓe fof: feccere hakkunde fijooɓe tan.",
+  "impostorTextRoleValue": "Golle: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextRoundNumber": "Doggol {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextSecretCard": "Kartu maa suuɗiiɗo",
+  "impostorTextSecretVoting": "Wote suuɗɗo",
+  "impostorTextSecretVotingInfo": "Fijooɗo kala wootata hoore mum e cuuɗi.",
+  "impostorTextSeeFinalResult": "Yiy battane gasnirde",
+  "impostorTextSetUpGame": "Kebbinu fijirde",
+  "impostorTextShowCandidates": "Hollu ɓe cuɓeteeɓe",
+  "impostorTextStartError": "Waawaali fuɗɗude fijirde. Ƴeewto kebbinol ngol.",
+  "impostorTextStartGame": "Fuɗɗo fijirde",
+  "impostorTextStartSecretVoting": "Fuɗɗo wote suuɗɗo",
+  "impostorTextTimeToGiveClues": "Sahaa hollirde kabaaruuji!",
+  "impostorTextUndercover": "Suuɗiiɗo",
+  "impostorTextUndercoverCounter": "Suuɗiiɗo (helmere nanndunde)",
+  "impostorTextUndercoverInfo": "Fijooɗo suuɗiiɗo yi’ata helmere woɗnde, o anndaa golle mum.",
+  "impostorTextVoteAgain": "Wootu kadi",
+  "impostorTextVotesCount": "Wote {count}",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingComplete": "Wote gasii.",
+  "impostorTextVotingResults": "Battane wote",
+  "impostorTextVotingTie": "Potiji: hay gooto ittaaka.",
+  "lastPlayer": "Fijooɗo cakkitiiɗo",
+  "managePlayers": "Ƴeewto fijooɓe",
+  "managePlayersButton": "Ƴeewto fijooɓe",
+  "manageTeam": "Ƴeewto ekip",
+  "mostLikelyUpper": "HOL MO ƁURI WAAWDE...?",
+  "myBets": "Ceede ɗe mbaɗmi:",
+  "nameTooLong": "Innde waawaa ɓurde alkule 15",
+  "next": "Aroowo",
+  "nextChallenge": "Jariborgo aroowo",
+  "nextPlayer": "Fijooɗo aroowo",
+  "noBetsYet": "Hay ceede goote mbaɗaaka tawo",
+  "noChanges": "ALAA BAYLE",
+  "placeYourBets": "Waɗ ceede mon!",
+  "playAgain": "Fijir kadi",
+  "playerNameHint": "Innde fijooɗo",
+  "playersLabel": "Fijooɓe:",
+  "playersReady": "{count, plural, =1{fijooɗo 1 hebii} other{fijooɓe {count} kebii}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playerWon": "{player} jaalii fijirde ndee",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "preferenceTitle": "Ko honɗun a ɓur-ɗa yiɗude?",
+  "previous": "Ɓennuɗo",
+  "privacyOptionsTooltip": "Cuɓe cuuɗi",
+  "raceAboutToStart": "Doggol ngol nana fuɗɗa!",
+  "redTeam": "Ekip bodeejo",
+  "rewardShop_balance": "Ceede heddiiɗe",
+  "rewardShop_billiards": "Baalal billiard",
+  "rewardShop_bowling": "Ɗoofnirde bowling",
+  "rewardShop_bunny": "Babal Pak",
+  "rewardShop_buy": "Soɓu",
+  "rewardShop_can": "Battu soda",
+  "rewardShop_controller": "Ɗowirgal fijirde",
+  "rewardShop_dart": "Pindi fereere",
+  "rewardShop_disco": "Baalal dans",
+  "rewardShop_fortuneWheel": "Yiltirgal saa’a",
+  "rewardShop_gift": "Santa Claus",
+  "rewardShop_glass": "Kaas meere",
+  "rewardShop_heel": "Paɗe toowɗe",
+  "rewardShop_horse": "Puccu",
+  "rewardShop_ice": "Hayre koccol",
+  "rewardShop_images": "Natal fijooɓe",
+  "rewardShop_impostor": "Janfoowo",
+  "rewardShop_joker": "Joker",
+  "rewardShop_linkedPlayers": "Jokku fijooɓe",
+  "rewardShop_manualIcons": "Suɓo natal fijooɓe",
+  "rewardShop_nextRefresh": "Hesɗitoto e {time}",
+  "rewardShop_phone": "Telefon",
+  "rewardShop_pumpkin": "Hooro",
+  "rewardShop_soda": "Butel soda",
+  "rewardShop_title": "Luumo njeenaari",
+  "rouletteBlack": "Ɓaleejo",
+  "rouletteBlackUpper": "ƁALEEJO",
+  "rouletteColorResult": "Noone: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "rouletteColumnOne": "Doggol 1",
+  "rouletteColumnThree": "Doggol 3",
+  "rouletteColumnTwo": "Doggol 2",
+  "rouletteEven": "Limre seerteteende e ɗiɗi",
+  "rouletteEvenUpper": "LIMRE SEERTETEENDE E ƊIƊI",
+  "rouletteFirstDozen": "12 adanɗe",
+  "rouletteGreen": "Hudo",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteOdd": "Limre nde seeretaako e ɗiɗi",
+  "rouletteOddUpper": "LIMRE NDE SEERETAAKO E ƊIƊI",
+  "roulettePayoutTwoToOne": "2 e 1",
+  "rouletteRed": "Bodeejo",
+  "rouletteRedUpper": "BODEEJO",
+  "rouletteResult": "Battane roulette",
+  "rouletteSecondDozen": "12 ɗiɗaɓe",
+  "rouletteThirdDozen": "12 tataɓe",
+  "secondsRemaining": "sekondi heddiiɗi",
+  "skipTimer": "Ɓennu limtirgal sahaa",
+  "spinRoulette": "Yiltu roulette",
+  "startRace": "Fuɗɗo doggol",
+  "startTimer": "Fuɗɗo limtirgal sahaa",
+  "suitBastos": "Sawruuji",
+  "suitCopas": "Kaasuuji",
+  "suitEspadas": "Kaafaaɗi",
+  "suitOros": "Tammaaje",
+  "supportLicenses": "Baɗte Wombo Combo",
+  "supportOnlineProjects": "A waawi wallude kam ngam golleeji am heddoo e internet!",
+  "supportOpenLinkFailed": "Waawaali udditde jokkol ngol.",
+  "supportOtherProjects": "Golleeji goɗɗi",
+  "supportProjectTooltip": "Wallu golle",
+  "tapAnywhereToContinue": "Mem nokku kala ngam jokkude",
+  "tapDiceToRoll": "Mem daaɗi limde\nngam ferude ɗe",
+  "tapToSkip": "Mem ngam ɓennude",
+  "teams": "Ekipuuji",
+  "thanksForPlaying": "A jaaraama ngam fijirde Wombo Combo!",
+  "timeUp": "Sahaa gasii!",
+  "truthTitle": "Goonga",
+  "truthUpper": "GOONGA",
+  "turnOf": "Laawol:",
+  "versusTextArmWrestle": "Paatal juuɗe",
+  "versusTextArmWrestleInfo": "Waɗ kokki mon e dow taabal daartiiɗo, nanndin juuɗe kadi eto lesɗinde jungo oya fijooɗo. Dartine ɗoon e ɗoon so ɗum metti mon.",
+  "versusTextBetPrompt": "Hol mo a miiji ko jaalata? Waɗ ceede mon!",
+  "versusTextBlackjack": "Blackjack",
+  "versusTextBlackjackHit": "Ittu kartu goɗɗo",
+  "versusTextBlackjackInfo": "Fijooɗo kala heɓata kartuuji ɗiɗi. Ittu goɗɗi walla darto. Limre ɓurnde mawnude tawa ɓurataa 21 jaalata.",
+  "minigamesTitle": "Fijirɗe pamare",
+  "versusTextConnectFour": "Nayo e doggol gootol",
+  "versusTextConnectFourInfo": "Accu peewol e nder doggol. Waɗin nayo e yeru gooto, les walla e doggol kijungol ngam jaalde.",
+  "versusTextSlidingTicTacToe": "Tati e doggol ɓurnugol",
+  "versusTextSlidingTicTacToeInfo": "Fijooɗo kala waɗa peewol tati, caggal ɗum huutora laabi jowi. Dirtin peewol maa gootol fayde nokku meere. Tati e doggol gootol jaalata. So alaa, on poti caggal laabi jeetati gooto kala.",
+  "versusTextSelectPiece": "Suɓo peewol",
+  "versusTextSelectDestination": "Suɓo nokku meere",
+  "versusTextBrisca": "Brisca",
+  "versusTextBriscaInfo": "Gooto kala heɓata kartuuji tati, doggi tati. Kartu ɓurɗo doole jaalata, walla kartu ɓurɗo mawnude e sifa waɗaaɗo adan. Jaalooɗo fuɗɗata ɗo aroowo.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Mo jaalii doggi ɓurɗi heewde jaalata.",
+  "versusTextBriscaTrump": "Kartu doole",
+  "versusTextBriscaShowHand": "Hollu kartuuji am",
+  "versusTextBriscaNextTrick": "Doggol aroowol",
+  "versusTextSecretSum": "Limre ɓeydinaa nde suuɗi",
+  "versusTextSecretSumInfo": "Fijooɗo kala suɓa limre 1 haa 3 e cuuɗi, kadi miijo limre ɗiɗi ɗin ɓeydinaa, 2 haa 6. Mo ɓuri ɓattude battane jaalata. So ɓe poti, potiji.",
+  "versusTextSecretNumber": "Limre suuɗiinde",
+  "versusTextTotalGuess": "Miijo limre ɓeydinaa nde",
+  "versusTextConfirmChoice": "Teeŋtin",
+  "versusTextBlackjackStand": "Darto",
+  "versusTextBoardMatch": "---- e ---- paatata e ****",
+  "versusTextCard": "Kartu",
+  "versusTextCardMatch": "Kartuuji nannduɗi",
+  "versusTextCardMatchCorrect": "Feewi! +1",
+  "versusTextCardMatchFalse": "Juumre! -1",
+  "versusTextCardMatchInfo": "Ƴeewto kartuuji ɗiɗi ɗin e nder sekondi 20. So ɗi poti limre, mem butol maa hade oya fijooɗo. Memgol aranngol feewngol heɓata toɓɓere 1; so a memii tawa limre ɗen seerti a majjina 1. Mo ɓuri toɓɓe jaalata.",
+  "versusTextCardMatchRound": "Ɗiɗi nannduɗi",
+  "versusTextCardMatchTap": "NANNDI!",
+  "versusTextCardRank": "limre",
+  "versusTextCell": "Nokku",
+  "versusTextClockPass": "Jonnu telefon",
+  "versusTextClockRunning": "Sahaa ngaa suuɗi. Dartine ɓattude ko waawi e sekondi jowi.",
+  "versusTextClockStart": "Fuɗɗo limtirgal sahaa",
+  "versusTextClockStop": "DARTO!",
+  "versusTextClockTarget": "Faandaare: 5.000 s",
+  "versusTextClover": "Trèfle",
+  "versusTextCoin": "Tammaaru",
+  "versusTextCrown": "Meetel",
+  "versusTextDanceDuel": "Paatal dans",
+  "versusTextDanceDuelInfo": "Ndewe mon ɗiɗo nder sekondi 20 e gimol walla riɗim mo fedde cuɓi. Woɓɓe fof suɓata jaalooɗo.",
+  "versusTextDiamond": "Almas",
+  "versusTextDiceDuel": "Paatal daaɗi",
+  "versusTextDiceDuelInfo": "Fijooɗo kala ferata daaɗi gooti. Ko ɓuri mawnude jaalata; so ɗi poti, potiji.",
+  "versusTextDiceRoll": "Feru daaɗi",
+  "versusTextDraw": "On poti!",
+  "versusTextEmptyCell": "meere",
+  "versusTextFaceDown": "Yeeso les",
+  "versusTextFashionShow": "Paatal colte",
+  "versusTextFashionShowInfo": "Gooto kala e laawol mum yahata e nooneeji colte mum ɓurɗe hesɗude. A woodi sekondi 20 gooto kala. Fedde suɓata mo gori moƴƴol ɓurɗo.",
+  "versusTextFlexibilityDuel": "Paatal ɓandu weeɓɗu",
+  "versusTextFlexibilityDuelInfo": "Daro tawa koppi maa fawɗi, eto memde ɓiɗɗe koyɗe maa. Mo ɓuri yettude to yeeso tawa o ñijpaani koppi jaalata. Hoto saɗtin ɓandu maa.",
+  "versusTextFloorRaceDuel": "Doggol dow leydi",
+  "versusTextFloorRaceDuelInfo": "E dow leydi laaɓndi alaa caɗeele, ɗaanoree on ɗiɗo tawa koyɗe mon ngondi, juuɗe gonɗe e sera ɓalli mon. Doggere haa e doggol gasnirde ɓattunde nde on kawritii tawa on ndartaako. Dartine so metti mon.",
+  "versusTextHeart": "Ɓernde",
+  "versusTextHigher": "Ɓuri tooweede",
+  "versusTextHigherContinue": "Kartu aroowo",
+  "versusTextHigherCorrect": "Feewi!",
+  "versusTextHigherLower": "Ɓuri tooweede walla lesɗude",
+  "versusTextHigherLowerInfo": "Huutororee telefon e laawol kala. Fijooɗo kala miijata so kartu aroowo ɓuri tooweede walla lesɗude, laabi jowi. As ko ɓurɗo mawnude; mo ɓuri heɓde jaabawol feewngol jaalata.",
+  "versusTextHigherPass": "Jonnu telefon",
+  "versusTextHigherProgress": "Miijol",
+  "versusTextHigherReady": "Hollu kartu am",
+  "versusTextHigherWrong": "Feewaani!",
+  "versusTextHighFive": "Paatal jaabawol yaawngol",
+  "versusTextHighFiveInfo": "Ɗummbitin juuɗe mon. Gooto kala woodi laabi tati ngam memde jungo oya hade o itta ɗum. Baylitiron golleeji caggal etagol kala.",
+  "versusTextJokeDuel": "Paatal fijirde jaɓɓe",
+  "versusTextJokeDuelInfo": "Gooto e laawol mum haala jaɓɓe bonɗe tawa o jalaaki. Mo jali adan jaalataako. So ɗiɗo fof njalaaki, fedde suɓata mo ɓuri jalaaɗo.",
+  "versusTextLightFalseStart": "Fuɗɗo juumre",
+  "versusTextLightFinished": "Gasii",
+  "versusTextLightNoReaction": "A memaay",
+  "versusTextLightNow": "YAHU!",
+  "versusTextLightPress": "MEM!",
+  "versusTextLightWait": "SABBO",
+  "versusTextLower": "Ɓuri lesɗude",
+  "versusTextMatched": "nanndii",
+  "versusTextMemory": "Siiftorgal",
+  "versusTextMemoryInfo": "Yiytu ɗiɗi nannduɗi. So a heɓii, a heɓata laawol goɗngol.",
+  "versusTextObjectFlirtDuel": "Paatal yiɗde huunde",
+  "versusTextObjectFlirtDuelInfo": "Fijooɗo kala haala yettugol kesol ngam huunde nde wuuraa, bana lanpa walla kumaare. Fedde suɓata golle ɓurɗe welde.",
+  "versusTextOddsEvens": "Limre seerteteende e ɗiɗi walla nde seeretaako",
+  "versusTextOddsEvensInfo": "Suɓo limre seerteteende e ɗiɗi walla nde seeretaako, caggal ɗum holliree ɓiɗɗe juuɗe 0 haa 5 e sahaa gooto. Ɓeydinee ɗe ngam anndude jaalooɗo.",
+  "versusTextParanormalStoryDuel": "Taali ruuhuuji",
+  "versusTextParanormalStoryDuelInfo": "Fijooɗo kala haala taalol ruuhuuji walla ko suuɗi ɓurɗo haawde. Fedde suɓata taalol ɓurngol haawde.",
+  "versusTextPerfectTimer": "Limtirgal sahaa feewngal",
+  "versusTextPerfectTimerInfo": "Fijooɗo kala dartina limtirgal sahaa suuɗiingal e cuuɗi ɓattude sekondi 5.000. Jonndine telefon hakkunde laabi. Mo ɓuri ɓattude jaalata.",
+  "versusTextPoker": "Poker kartuuji 5",
+  "versusTextPokerDraw": "Teeŋtin kartuuji",
+  "versusTextPokerIntro": "Fijooɗo kala heɓata kartuuji jowi kadi waawi waylude haa tati. Kartuuji ɓurɗi moƴƴude jaalata. Jonndine telefon hakkunde laabi.",
+  "versusTextPokerPass": "Jonnu telefon fijooɗo mo innde mum wiyaama. O tan hollata kartuuji mum.",
+  "versusTextPokerReveal": "Hollu kartuuji am",
+  "versusTextPokerSelection": "Suɓo kartuuji haa tati ngam waylude, walla jogitii jowi ɗin fof.",
+  "versusTextPong": "Retro Pong",
+  "versusTextPongField": "Pong e hello daroongol. Dirtin peewol ngal e dow walla les e sera.",
+  "versusTextPongInfo": "Fijooɗo kala ɗowata peewol mum gonngol e sera telefon mum. Mo heɓi toɓɓe 3 adan jaalata.",
+  "versusTextPrecision": "Feewal",
+  "versusTextPrecisionAttempt": "Etaare",
+  "versusTextPrecisionInfo": "Gooto kala dartina maantoƴe maa ɓattude dow hakkunde. On woodi laabi tati gooto kala e sekondi 15 fof. Laawol kala heɓata haa toɓɓe 100; mo ɓuri heewde jaalata.",
+  "versusTextPrecisionLast": "Etaare sakkitiinde",
+  "versusTextPrecisionPoints": "toɓɓe",
+  "versusTextPrecisionStop": "DARTO!",
+  "versusTextPrecisionTarget": "Dartine maanto wonngol yeeyde e hakkunde",
+  "versusTextPushUpDuel": "Paatal ƴellitgol juuɗe",
+  "versusTextPushUpDuelInfo": "On ɗiɗo mbaɗa ƴellitgol juuɗe ko waawi nder sekondi 20. Limee tan ko timmi no feewi; limre ɓurnde mawnude jaalata. Dartine so ɗum metti mon.",
+  "versusTextRockPaper": "Hayre, takarda, paale",
+  "versusTextRockPaperInfo": "So limol yettii tati, on ɗiɗo kollira hayre, takarda walla paale. Ɓurɗo jaalde e laabi tati jaalata.",
+  "versusTextSpade": "Pique",
+  "versusTextSquatDuel": "Paatal ŋippagol",
+  "versusTextSquatDuelInfo": "On ɗiɗo ngaɗa ŋippagol kadi ummitagol ko waawi nder sekondi 20. Limee tan ko timmi no feewi; limre ɓurnde mawnude jaalata. Dartine so ɗum metti mon.",
+  "versusTextStaring": "Paatal ndaargol",
+  "versusTextStaringInfo": "Ƴeewee gite mon e hakkunde. Mo uddi gite walla jali adan jaalataako.",
+  "versusTextStart": "Fuɗɗo",
+  "versusTextTap": "MEM!",
+  "versusTextTapRace": "Doggol memgol",
+  "versusTextTapRaceInfo": "Gooto kala e fijooɓe ɗiɗo mema butol mum ko yaawi sanne nder sekondi 10. Mo jogii toɓɓe ɓurɗe heewde jaalata.",
+  "versusTextThumbWar": "Paatal konle juuɗe mawɗe",
+  "versusTextThumbWarInfo": "Nanndinee juuɗe mon kadi etoree jogde ɓinngel jungo mawɗo oya les nder sekondi tati.",
+  "versusTextTicTacToe": "Tati e doggol gootol",
+  "versusTextTicTacToeInfo": "Gooto e laawol mum. Waɗ tati e doggol gootol ngam jaalde.",
+  "versusTextTrafficLight": "Fitirla laawol",
+  "versusTextTrafficLightInfo": "Sabbo haa jalboo hudo, caggal ɗum mem butol maa. So a memii tawa jalboo bodeejo, a fuɗɗii juumre, a salaama. Jaabawol ɓurɗo yaawde jaalata.",
+  "versusTextTurn": "Laawol:",
+  "versusTextTwerkDuel": "Paatal twerk",
+  "versusTextTwerkDuelInfo": "On ɗiɗo ndewa twerk so seeɗa. Fedde suɓata dans ɓurɗo kesɗude; mo salii fotaako waɗde.",
+  "versusTextVersus": "Gooto e gooto",
+  "versusTextVs": "VS",
+  "versusTextWanted": "Ndeƴtugol",
+  "versusTextWantedFind": "Yiytu",
+  "versusTextWantedInfo": "Yiytu natal tati nannduɗi hakkunde natal 35 wonɗi dirtude e nokku maa. Mo yiyti ɗi tati adan jaalata. Caggal sekondi 20, mo jogii ɓurɗi heewde jaalata; so poti, potiji.",
+  "versusTextWins": "jaalii!",
+  "volumeTooltip": "Daande",
+  "wait": "Sabbo...",
+  "webLoadGamesFailed": "Waawaali loowde fijirɗe. Ƴeewto jokkol internet.",
+  "whatDoYouPreferUpper": "KO HONƊUN A ƁUR-ƊA YIƊUDE?",
+  "yoNuncaUpper": "MI MEEƊAAY",
+  "rewardShop_reorderPlayers": "Waylu doggol fijooɓe",
+  "rewardShop_statistics": "Limooje fijirde",
+  "rewardShop_bottleGame": "Yiltu butel",
+  "rewardShop_playTime": "Sahaa fijirde",
+  "rewardShop_features": "Golle",
+  "gameStats_progress": "Yeeso fijirde",
+  "gameStats_activity": "Hol no mi fijiri?",
+  "gameStats_time": "Sahaa",
+  "gameStats_totalTime": "Sahaa fof",
+  "gameStats_prompts": "Ƴamle e jaribooje",
+  "gameStats_gamesAndSpins": "Fijirɗe e yiltugol",
+  "gameStats_boardSpaces": "Nokke alluwal",
+  "gameStats_group": "Fedde am",
+  "gameStats_groupSize": "Maawnde fedde",
+  "gameStats_groupPlayers": "Hol mo a fijirdata?",
+  "gameStats_averagePlayers": "Hakkee fijooɓe e nder hakkunde",
+  "gameStats_noData": "Alaa kabaaru tawo",
+  "gameStats_versusDraws": "Potiji Gooto e gooto",
+  "gameStats_versusMatches": "Fijirɗe e nooneeji Gooto e gooto",
+  "gameStats_trackingNotice": "Limtirɗe kesɗe danndetee gila kesɗitinal ngal.",
+  "gameStats_spins": "Yiltugol",
+  "rouletteModeForFun": "Ngam weltaare"
+}

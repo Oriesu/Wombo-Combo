@@ -43,7 +43,13 @@ const Map<String, String> _catalogLanguageNames = <String, String>{
   'ckb': 'کوردیی ناوەندی',
   'doi': 'डोगरी',
   'ee': 'Eʋegbe',
-  'ln': 'Lingála'
+  'ln': 'Lingála',
+  'ff': 'Fulfulde',
+  'kab': 'Taqbaylit',
+  'kg': 'Kikongo',
+  'ku': 'Kurdî',
+  'mag': 'मगही',
+  'mai': 'मैथिली'
 };
 
 String? _selectedCatalog(String tag, Set<String> catalogs) =>

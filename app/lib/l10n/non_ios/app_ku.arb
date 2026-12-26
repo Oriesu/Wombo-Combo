@@ -1,0 +1,73 @@
+{
+  "@@locale": "ku",
+  "achievementDescription_wombo_combo_bottoms_up": "Hemû peywirên vexwarinê keşf bike.",
+  "achievementDescription_wombo_combo_rulebook": "Hemû rêzikan keşf bike.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Vala bike",
+  "achievementTitle_wombo_combo_rulebook": "Pirtûka rêzikên Wombo Combo",
+  "boardModeNormal": "Asayî",
+  "boardModeWithAlcohol": "Bi alkolê",
+  "cellRuleTitle": "Rêzik",
+  "cheers": "Noş be 🍻",
+  "communistRoundContent": "DORA KOMUNÎST ☭, heke lîstikvanek divê vexwe, her kes vedixwe",
+  "communistRoundTitle": "DORA KOMUNÎST!",
+  "drinkActionTitle": "Bi tevahî vexwe!",
+  "drinkForEachMissing": "Ji bo her tiştê ku tu ji dest didî qulikekê vexwe",
+  "drinkingRules": "Rêzikên vexwarinê",
+  "drinksHidalgos": "{count, plural, =1{1 QEDEHÊ VEXWE} other{{count} QEDEHAN VEXWE}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{1 QULIKÊ VEXWE} other{{count} QULIKAN VEXWE}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Vexwe!",
+  "everyoneDrinks": "Her kes vexwe!",
+  "everyoneFinishesDrink": "Her kes qedeha xwe vala bike!",
+  "frikiQuestionPenalty": "Yê ku nizane an bersivekê dubare dike qedeha xwe vala dike",
+  "hidalgoCount": "{count, plural, =1{1 qedeh} other{{count} qedeh}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "Tîma ku winda dike vedixwe",
+  "preferenceExplanation": "Her kes bersivê dide, kesên kêmar vedixwin",
+  "selectedPlayerDrinks": "Lîstikvanê hilbijartî vedixwe",
+  "sipCount": "{count, plural, =1{1 qulik} other{{count} qulik}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "Yên ku kirine an li wan hatiye kirin vedixwin! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{1 QEDEH JI BO BELAVKIRINÊ DISTÎNE} other{{count} QEDEH JI BO BELAVKIRINÊ DISTÎNE}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{1 QULIK JI BO BELAVKIRINÊ DISTÎNE} other{{count} QULIK JI BO BELAVKIRINÊ DISTÎNE}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rouletteModeShots": "Shots"
+}

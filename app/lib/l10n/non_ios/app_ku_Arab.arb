@@ -1,0 +1,73 @@
+{
+  "@@locale": "ku_Arab",
+  "achievementDescription_wombo_combo_bottoms_up": "هەموو پەیورێن ڤەخوارنێ کەشف بکە.",
+  "achievementDescription_wombo_combo_rulebook": "هەموو رێزکان کەشف بکە.",
+  "achievementTitle_wombo_combo_bottoms_up": "وۆمبۆ کۆمبۆ: ڤالا بکە",
+  "achievementTitle_wombo_combo_rulebook": "پرتووکا رێزکێن وۆمبۆ کۆمبۆ",
+  "boardModeNormal": "ئاسایی",
+  "boardModeWithAlcohol": "ب ئالکۆلێ",
+  "cellRuleTitle": "رێزک",
+  "cheers": "نۆش بە 🍻",
+  "communistRoundContent": "دۆرا کۆمونیست ☭, هەکە لیستکڤانەک دڤێ ڤەخوە, هەر کەس ڤەدخوە",
+  "communistRoundTitle": "دۆرا کۆمونیست!",
+  "drinkActionTitle": "ب تەڤاهی ڤەخوە!",
+  "drinkForEachMissing": "ژ بۆ هەر تشتێ کو تو ژ دەست ددی قولکەکێ ڤەخوە",
+  "drinkingRules": "رێزکێن ڤەخوارنێ",
+  "drinksHidalgos": "{count, plural, =1{1 قەدەهێ ڤەخوە} other{{count} قەدەهان ڤەخوە}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{1 قولکێ ڤەخوە} other{{count} قولکان ڤەخوە}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "ڤەخوە!",
+  "everyoneDrinks": "هەر کەس ڤەخوە!",
+  "everyoneFinishesDrink": "هەر کەس قەدەها خوە ڤالا بکە!",
+  "frikiQuestionPenalty": "یێ کو نزانە ئان بەرسڤەکێ دوبارە دکە قەدەها خوە ڤالا دکە",
+  "hidalgoCount": "{count, plural, =1{1 قەدەه} other{{count} قەدەه}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "تیما کو وندا دکە ڤەدخوە",
+  "preferenceExplanation": "هەر کەس بەرسڤێ ددە, کەسێن کێمار ڤەدخون",
+  "selectedPlayerDrinks": "لیستکڤانێ هلبژارتی ڤەدخوە",
+  "sipCount": "{count, plural, =1{1 قولک} other{{count} قولک}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "یێن کو کرنە ئان ل وان هاتیە کرن ڤەدخون! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{1 قەدەه ژ بۆ بەلاڤکرنێ دستینە} other{{count} قەدەه ژ بۆ بەلاڤکرنێ دستینە}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{1 قولک ژ بۆ بەلاڤکرنێ دستینە} other{{count} قولک ژ بۆ بەلاڤکرنێ دستینە}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rouletteModeShots": "شۆتس"
+}

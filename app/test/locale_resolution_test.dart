@@ -41,8 +41,8 @@ void main() {
 
   testWidgets('new game languages use their own UI and script direction', (tester) async {
     for (final tag in [
-      'aa', 'ace', 'awa', 'bal', 'bho', 'bho_Latn', 'bm', 'bm_Nkoo', 'ckb', 'crs', 'doi', 'ee', 'kaa', 'kea', 'lb', 'ln', 'mfe',
-      'mni', 'mni_Mtei', 'mnw', 'rif', 'rif_Tfng', 'ug', 'ug_Cyrl'
+      'aa', 'ace', 'awa', 'bal', 'bho', 'bho_Latn', 'bm', 'bm_Nkoo', 'ckb', 'crs', 'doi', 'ee', 'ff', 'ff_Adlm', 'kaa', 'kab',
+      'kea', 'kg', 'ku', 'ku_Arab', 'lb', 'ln', 'mag', 'mai', 'mfe', 'mni', 'mni_Mtei', 'mnw', 'rif', 'rif_Tfng', 'ug', 'ug_Cyrl'
     ]) {
       final locale = SystemLocaleResolver.localeFromTag(tag);
       final l10n = AppLocalizations(locale);

@@ -1,0 +1,73 @@
+{
+  "@@locale": "ff",
+  "achievementDescription_wombo_combo_bottoms_up": "Yiytu haalaaji yarude fof.",
+  "achievementDescription_wombo_combo_rulebook": "Yiytu laabi ɗowirgol fof.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Ƴeewtu kaas",
+  "achievementTitle_wombo_combo_rulebook": "Laabi ɗowirgol Wombo Combo",
+  "boardModeNormal": "Keewɗo",
+  "boardModeWithAlcohol": "E alkool",
+  "cellRuleTitle": "Laawol ɗowirgol",
+  "cheers": "En njar e jam 🍻",
+  "communistRoundContent": "DOGGOL KOMINIS ☭, so fijooɗo gooto foti yarude, fof njara",
+  "communistRoundTitle": "DOGGOL KOMINIS!",
+  "drinkActionTitle": "Yar!",
+  "drinkForEachMissing": "Yar kala gooto mo a majjini",
+  "drinkingRules": "Laabi yarude",
+  "drinksHidalgos": "{count, plural, =1{YAR KAAS 1} other{YAR KAASUUJI {count}}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{YAR LAWOOL 1} other{YAR LAABI {count}}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Yar!",
+  "everyoneDrinks": "Yimɓe fof njara!",
+  "everyoneFinishesDrink": "Fof ngasna yarooje mum-en!",
+  "frikiQuestionPenalty": "Kala mo waawaa miijude gooto walla ruttinii gooto fof gasnata yarooje mum",
+  "hidalgoCount": "{count, plural, =1{kaas 1} other{kaasuuji {count}}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "Ekip salaamaaɗo yarata",
+  "preferenceExplanation": "Fof jaabata, ɓe ɓuri famɗude njara",
+  "selectedPlayerDrinks": "Fijooɗo suɓaaɗo yarata",
+  "sipCount": "{count, plural, =1{yarude laawol 1} other{yarude laabi {count}}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "Ɓe ngaɗi ɗum walla waɗanaa ɗum njara! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{JAALII KAAS 1 NGAM SENNDIRDE} other{JAALII KAASUUJI {count} NGAM SENNDIRDE}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{JAALII YARUGOL 1 NGAM SENNDIRDE} other{JAALII YARUGOL {count} NGAM SENNDIRDE}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rouletteModeShots": "Kaasuuji pamari"
+}
