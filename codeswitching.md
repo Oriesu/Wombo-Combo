@@ -3770,3 +3770,7 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 ### Yoruba (`yo`)
 
 - Evitar contaminación de oraciones completas, sustituciones corruptas (`viaṣọ ọmútor`), frases sin diacríticos (`Nikan eniyan mimu`, `Awon ti o baje tabi scratched mobile iboju mimu`); conservar préstamos tecnológicos y juveniles integrados como app, DM, like, story, selfie, ex, crush, squat, gym y vibrator.
+
+### Cantonés (`yue`)
+
+- Evitar calcos formales del mandarín cuando desentonan (`大便`, `襪子`, `猜`, `臉`, `摳門`, `俯臥撐`, `機器人`, `滑坡`, `尿尿`, `照片`, `髒衫`) en el habla coloquial; usar equivalentes cantoneses según contexto. Retener préstamos habituales (App, DM, like, story, selfie, crush, group, gym, strip poker, mute, mon, rap, flip cup).
