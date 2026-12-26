@@ -292,6 +292,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           251
         ]
+      ],
+      "equipos": [
+        [
+          0,
+          113
+        ]
       ]
     },
     "non_ios": {}
@@ -1136,11 +1142,193 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 251,
       "original": "倒楣了吧：做####個波比跳",
       "propuesta": "倒楣了吧：做 #### 個波比跳"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "equipos",
+      "indice": 58,
+      "original": "隊裡生日最接近今天的人所在隊獲勝.",
+      "propuesta": "生日最接近今天的玩家所在的隊伍獲勝。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "equipos",
+      "indice": 60,
+      "original": "全隊社群帳號粉絲總數最多的隊伍獲勝。",
+      "propuesta": "全隊 IG 粉絲總數最多的隊伍獲勝。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "equipos",
+      "indice": 62,
+      "original": "全隊穿孔最多的隊獲勝.",
+      "propuesta": "全隊身體穿孔數量最多的隊伍獲勝。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "equipos",
+      "indice": 66,
+      "original": "發布過短影音的玩家最多的隊伍輸掉本輪。",
+      "propuesta": "發過 TikTok 影片的玩家最多的隊伍輸掉本輪。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "equipos",
+      "indice": 71,
+      "original": "隊裡現金最多的人所在隊獲勝.",
+      "propuesta": "隊裡現金最多的人所在隊獲勝。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "equipos",
+      "indice": 75,
+      "original": "還在社群平台追蹤前任的人最多的隊獲勝.",
+      "propuesta": "還在 IG 追蹤前任的人最多的隊伍獲勝。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "equipos",
+      "indice": 76,
+      "original": "手機佔用儲存空間最多的人讓自己隊獲勝.",
+      "propuesta": "手機佔用儲存空間最多的人讓自己隊獲勝。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "equipos",
+      "indice": 77,
+      "original": "最近發布社群動態的玩家所在的隊伍輸掉本輪。",
+      "propuesta": "最近一次發布 IG 動態的玩家所在的隊伍輸掉本輪。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "equipos",
+      "indice": 79,
+      "original": "能用舌頭碰到自己鼻子的人讓自己隊獲勝.",
+      "propuesta": "能用舌頭碰到自己鼻子的人讓自己隊獲勝。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "equipos",
+      "indice": 81,
+      "original": "最近有過性生活的人讓自己隊獲勝.",
+      "propuesta": "最後一次性生活離現在最近的玩家所在的隊伍獲勝。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "equipos",
+      "indice": 83,
+      "original": "第一隊拍出一張全員同一個表情或動作的合照自拍就獲勝.",
+      "propuesta": "第一隊拍出一張全員同一個表情或動作的合照自拍就獲勝。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "equipos",
+      "indice": 84,
+      "original": "第一隊讓兩名隊員嘴對嘴親一下就獲勝.",
+      "propuesta": "第一隊讓兩名隊員嘴對嘴親一下就獲勝。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "equipos",
+      "indice": 85,
+      "original": "第一隊把所有隊員的頭髮弄得亂七八糟就獲勝.",
+      "propuesta": "第一隊把所有隊員的頭髮弄得亂七八糟就獲勝。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "equipos",
+      "indice": 86,
+      "original": "第一個拿出自己可愛童年照的人讓自己隊獲勝.",
+      "propuesta": "第一個拿出自己可愛童年照的人讓自己隊獲勝。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "equipos",
+      "indice": 89,
+      "original": "寵物總數最多的隊獲勝.",
+      "propuesta": "寵物總數最多的隊獲勝。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "equipos",
+      "indice": 90,
+      "original": "左撇子最多的隊獲勝.",
+      "propuesta": "左撇子最多的隊獲勝。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "equipos",
+      "indice": 91,
+      "original": "打火機最多的隊獲勝.",
+      "propuesta": "打火機最多的隊獲勝。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "equipos",
+      "indice": 92,
+      "original": "隊員參與運動種類最多的隊獲勝.",
+      "propuesta": "隊員參與運動種類最多的隊獲勝。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "equipos",
+      "indice": 93,
+      "original": "把《生日快樂》唱得最慢、最戲劇化的隊獲勝.",
+      "propuesta": "把《生日快樂》唱得最慢、最戲劇化的隊獲勝。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "equipos",
+      "indice": 94,
+      "original": "最快按身高排好隊的隊獲勝.",
+      "propuesta": "最快按身高排好隊的隊獲勝。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "equipos",
+      "indice": 95,
+      "original": "30秒內寫出最多首華語流行歌的隊獲勝.",
+      "propuesta": "30秒內寫出最多首周杰倫歌曲的隊伍獲勝。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "equipos",
+      "indice": 97,
+      "original": "能一起唱出最多首人人都會的K歌副歌的隊獲勝.",
+      "propuesta": "能一起唱出最多首世界棒球經典賽應援歌曲副歌的隊伍獲勝。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "equipos",
+      "indice": 98,
+      "original": "能說出最多對方隊員姓氏的隊獲勝.",
+      "propuesta": "能說出最多對方隊員姓氏的隊獲勝。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "equipos",
+      "indice": 100,
+      "original": "有穿搭最貴玩家的隊獲勝.",
+      "propuesta": "有穿搭最貴玩家的隊獲勝。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "equipos",
+      "indice": 101,
+      "original": "第一隊按姓氏的英文拼寫字母順序排好隊就獲勝.",
+      "propuesta": "第一隊按姓氏的英文拼寫字母順序排好隊就獲勝。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "equipos",
+      "indice": 103,
+      "original": "兩隊輪流用有創意的方式吐槽對方，不能重複。最先想不出新點子的隊伍輸掉本輪。",
+      "propuesta": "兩隊輪流用有創意的方式罵對方，不能重複。最先想不出新點子的隊伍輸掉本輪。"
     }
   ],
   "siguiente": [
     "ios",
-    "equipos",
+    "yoNuncaFrases",
     0
   ]
 }
