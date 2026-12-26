@@ -260,7 +260,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "quienMasProbableFrases": [
         [
           0,
-          69
+          133
         ]
       ]
     },
@@ -3157,12 +3157,341 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 69,
       "original": "Kan moo gën a mën a jox sa doom turu personnage bu série, film wala jeu vidéo?",
       "propuesta": "Kan moo gën a mën a jox doomam turu nit ku nekk ci seri, film wala po bu wideo?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 70,
+      "original": "Kan moo gën a mën a proposer soirée te gannaaw mu am flemme?",
+      "propuesta": "Kan moo gën a mën a wax ñu génn guddi te gannaaw mu tayel a génn?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 71,
+      "original": "Kan moo gën a mën a lakk calories yu ëpp ci sexe?",
+      "propuesta": "Kan moo gën a mën a lakk kalori yu ëpp boo muy jaxasoo?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 72,
+      "original": "Kan moo gën a mën a réutiliser préservatif?",
+      "propuesta": "Kan moo gën a mën a jëfandikoo kondom bu mu jëfandikoo ba noppi?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 74,
+      "original": "Kan moo gën a mën a nangu bépp plan ci saa si?",
+      "propuesta": "Kan moo gën a mën a nangu lépp lu ñu ko woowe?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 75,
+      "original": "Kan moo gën a mën a soppi sa tur te dem dëkk ci beneen réew?",
+      "propuesta": "Kan moo gën a mën a soppi turam te dem dëkk ci beneen réew?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 78,
+      "original": "Kan moo gën a mën a nekk stripteaseur?",
+      "propuesta": "Kan moo gën a mën a nekk ku fecc di summiku ngir am xaalis?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 80,
+      "original": "Kan moo gën a mën a nelaw ci classe?",
+      "propuesta": "Kan moo gën a mën a nelaw ci kalaas?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 81,
+      "original": "Kan moo gën a mën a xaritoo ak nit ku mu xamul ci soirée?",
+      "propuesta": "Kan moo gën a mën a xaritoo ak nit ku mu xamul ci xew bu guddi?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 82,
+      "original": "Kan moo gën a mën a nekk célèbre?",
+      "propuesta": "Kan moo gën a mën a siiw?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 83,
+      "original": "Kan moo gën a mën a am xaalis ci casino?",
+      "propuesta": "Kan moo gën a mën a nekk boroom alal ci casino?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 84,
+      "original": "Kan moo gën a mën a def piercing ci parties génitales?",
+      "propuesta": "Kan moo gën a mën a def piercing ci awraam?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 85,
+      "original": "Kan moo gën a mën a am préservatifs yu expire bala mu leen jëfandikoo?",
+      "propuesta": "Kan moo gën a mën a am kondom yu weesu seen bés bala mu leen jëfandikoo?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 86,
+      "original": "Kan moo gën a mën a wax secret te juum?",
+      "propuesta": "Kan moo gën a mën a wax kumpa te bëggu ko?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 88,
+      "original": "Kan moo gën a mën a masturber ci kanamu nit ñi?",
+      "propuesta": "Kan moo gën a mën a fowal boppam ci kanamu nit ñi?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 89,
+      "original": "Kan moo gën a mën a masturber lu ëpp?",
+      "propuesta": "Kan moo gën a mën a fowal boppam lu ëpp?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 91,
+      "original": "Kan moo gën a mën a fàtte anniversaire yu ñeneen ñi?",
+      "propuesta": "Kan moo gën a mën a fàtte bésu juddu bu ñeneen ñi?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 92,
+      "original": "Kan moo gën a mën a fàtte anniversaire bu sa partenaire?",
+      "propuesta": "Kan moo gën a mën a fàtte bésu juddu bu ki mu ànd ak moom?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 94,
+      "original": "Kan moo gën a mën a ree ci moment bu warul?",
+      "propuesta": "Kan moo gën a mën a ree ci jamono ju warul?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 95,
+      "original": "Kan moo gën a mën a tattoo turu nit ku mu xam depi benn ayu-bés rekk?",
+      "propuesta": "Kan moo gën a mën a tattuwe turu nit ku mu xam ci benn ayubés rekk?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 98,
+      "original": "Kan moo gën a mën a ñu suspect ne adopté la?",
+      "propuesta": "Kan moo gën a mën a nekk doom ju ñu jël yar?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 99,
+      "original": "Kan moo gën a mën a nekk client VIP bu bordel?",
+      "propuesta": "Kan moo gën a mën a nekk kiliyaan VIP ci kërug jaay seen yaram?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 100,
+      "original": "Kan moo gën a mën a bëgg contrôler lépp?",
+      "propuesta": "Kan moo gën a mën a bëgg jiital nit ñi ci lépp?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 103,
+      "original": "Kan moo gën a mën a nekk infidèle?",
+      "propuesta": "Kan moo gën a mën a nekk ku wor ki mu ànd ak moom?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 104,
+      "original": "Kan moo gën a mën a dund ci xaalisu sa partenaire?",
+      "propuesta": "Kan moo gën a mën a dund ci xaalisu ki mu ànd ak moom?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 105,
+      "original": "Kan moo gën a mën a des ba nekk pauvre?",
+      "propuesta": "Kan moo gën a mën a nekk ku néew doole?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 106,
+      "original": "Kan moo gën a mën a nekk pro ci rejeter nit ñi?",
+      "propuesta": "Kan moo gën a mën a xarañ ci jàddal fóon bu ñu ko bëgg a fóon?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 108,
+      "original": "Kan moo gën a mën a nekk soumis ci sexe?",
+      "propuesta": "Kan moo gën a mën a topp ndigali ki mu àndal boo muy jaxasoo?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 109,
+      "original": "Kan moo gën a mën a nekk freak ci secret?",
+      "propuesta": "Kan moo gën a mën a nekk ku am jikkoy jàppandi ci lépp te kenn xamu ko?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 110,
+      "original": "Kan moo gën a mën a survive Squid Game?",
+      "propuesta": "Kan moo gën a mën a mucc ci Squid Game?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 111,
+      "original": "Kan moo gën a mën a yékkati photo ci réseaux sociaux te soxlawul ñeneen ñi rafet ci?",
+      "propuesta": "Kan moo gën a mën a yékkati nataal ci reso sosiyo yi te xoolul ndax ñeneen ñi rafet ci?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 112,
+      "original": "Kan moo gën a mën a ay waajuram mer ndax mu ngi fi guddi gi?",
+      "propuesta": "Kan moo gën a mën a ñu ko mbugal ci kër ndax mu ngi fi guddi gi?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 113,
+      "original": "Kan moo gën a mën a tontu message gannaaw ñaari ayu-bés?",
+      "propuesta": "Kan moo gën a mën a tontu bataaxal gannaaw ñaari ayubés?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 114,
+      "original": "Kan moo gën a mën a dimbali la bi ngay embrace toilettes bi?",
+      "propuesta": "Kan moo gën a mën a dimbali la boo di wacc te nga tëye wanag wi?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 117,
+      "original": "Kan moo gën a mën a def sexe lu ëpp ci benn fan?",
+      "propuesta": "Kan moo gën a mën a jaxasoo yoon yu ëpp ci benn fan?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 118,
+      "original": "Kan moo gën a mën a am pubic hair bu ëpp?",
+      "propuesta": "Kan moo gën a mën a am kawaru awra wu ëpp?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 119,
+      "original": "Kan moo gën a mën a am derrière bu gën a rafet?",
+      "propuesta": "Kan moo gën a mën a am gannaaw gu rafet?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 120,
+      "original": "Kan moo gën a mën a nit ñi xalaat ne ay waajuram bokk nañu deret?",
+      "propuesta": "Kan moo gën a mën a am waajur yu bokk yaay ak baay?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 121,
+      "original": "Kan moo gën a mën a am goût musical bu gën a bon?",
+      "propuesta": "Kan moo gën a mën a tànn woy yu ñaaw?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 122,
+      "original": "Kan moo gën a mën a am problèmes de dysfonction sexuelle?",
+      "propuesta": "Kan moo gën a mën a am jafe-jafe ci jaxasoo?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 123,
+      "original": "Kan moo gën a mën a def sexe ak nit ku mu xalaat ne rafetul?",
+      "propuesta": "Kan moo gën a mën a jaxasoo ak nit ku rafetul?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 124,
+      "original": "Kan moo gën a mën a tëdd ak prof ngir yokk note?",
+      "propuesta": "Kan moo gën a mën a tëdde ak jàngalekat ngir yokk poñam?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 125,
+      "original": "Kan moo gën a mën a am grossesse non planifiée?",
+      "propuesta": "Kan moo gën a mën a ëmb te ko narul wala ëmbal kenn te ko narul?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 126,
+      "original": "Kan moo gën a mën a am sa propre reality show?",
+      "propuesta": "Kan moo gën a mën a am reality show bu boppam?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 127,
+      "original": "Kan moo gën a mën a jeexal relation ak sa partenaire jëkk?",
+      "propuesta": "Kan moo gën a mën a jëkk a teqaloo ak ki mu ànd ak moom?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 130,
+      "original": "Kan moo gën a mën a liggéey ci ferme?",
+      "propuesta": "Kan moo gën a mën a liggéey ci tool wala ci kërug yar mala?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 131,
+      "original": "Kan moo gën a mën a dem club te du fecc?",
+      "propuesta": "Kan moo gën a mën a dem diskotek te du fecc?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 133,
+      "original": "Kan moo gën a mën a dellu ak sa ex?",
+      "propuesta": "Kan moo gën a mën a dellu ci ex-am?"
     }
   ],
   "siguiente": [
     "ios",
-    "quienMasProbableFrases",
-    70
+    "preferencias",
+    0
   ]
 }
 <!-- AUDIT-END -->
