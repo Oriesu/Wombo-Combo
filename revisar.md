@@ -284,6 +284,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           251
         ]
+      ],
+      "equipos": [
+        [
+          0,
+          113
+        ]
       ]
     },
     "non_ios": {}
@@ -1961,11 +1967,74 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 250,
       "original": "同大家揀嘅人單獨待5分鐘",
       "propuesta": "同大家揀嘅人單獨相處5分鐘"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "equipos",
+      "indice": 47,
+      "original": "每隊揀一個代表行天橋。行得最冇型嗰個人所在嘅隊輸呢輪。",
+      "propuesta": "每隊揀一個代表行 catwalk。行得最冇型嗰個人所在嘅隊輸呢輪。"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "equipos",
+      "indice": 60,
+      "original": "全隊社交平台粉絲總數最多嗰隊贏。",
+      "propuesta": "全隊喺 IG 或小紅書嘅 follower 總數最多嗰隊贏。"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "equipos",
+      "indice": 61,
+      "original": "全隊造型顏色種類最多嗰隊贏。",
+      "propuesta": "全隊 outfit 顏色種類最多嗰隊贏。"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "equipos",
+      "indice": 66,
+      "original": "發過短片嘅玩家最多嗰隊輸呢輪。",
+      "propuesta": "喺 TikTok／抖音或者 Reels po 過片嘅玩家最多嗰隊輸呢輪。"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "equipos",
+      "indice": 75,
+      "original": "仲喺社交平台關注前任嘅人最多嘅隊贏.",
+      "propuesta": "仲喺 IG 或其他社交平台 follow 前任嘅人最多嘅隊贏。"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "equipos",
+      "indice": 77,
+      "original": "最近喺社交平台發過動態嗰個人所在嘅隊輸呢輪。",
+      "propuesta": "最近喺 IG 或小紅書 po 過相嗰個人所在嘅隊輸呢輪。"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "equipos",
+      "indice": 83,
+      "original": "第一隊拍出一張全員同一個表情或動作嘅合照自拍就贏.",
+      "propuesta": "第一隊影到一張全員做同一個表情或動作嘅 group selfie 就贏。"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "equipos",
+      "indice": 100,
+      "original": "有造型最貴玩家嘅隊贏.",
+      "propuesta": "有 outfit 最貴嘅玩家嗰隊贏。"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "equipos",
+      "indice": 101,
+      "original": "第一隊按姓氏嘅英文拼寫字母順序排好隊就贏.",
+      "propuesta": "第一隊按姓氏英文或拼音嘅字母順序排好隊就贏。"
     }
   ],
   "siguiente": [
     "ios",
-    "equipos",
+    "yoNuncaFrases",
     0
   ]
 }
