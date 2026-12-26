@@ -268,6 +268,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           133
         ]
+      ],
+      "preferencias": [
+        [
+          0,
+          74
+        ]
       ]
     },
     "non_ios": {}
@@ -4248,12 +4254,537 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 133,
       "original": "Ndo nge plus probable wa redjea ex yaho?",
       "propuesta": "Ndo nge utsomredjea mpenzi wahe wa zamani?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "preferencias",
+      "indice": 0,
+      "original": "Ngowandzo oga madji ye baridi ho 3 hiver au 3 mndru zo we fuata ho hwandza kutsaha la?",
+      "propuesta": "Ngowandzo oga madji ya baridi ho misimu 3 ya baridi au wandru 3 watsohupenda watsukataa?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "preferencias",
+      "indice": 1,
+      "original": "Ngowandzo nwa madji ya piscine publique au hula croissant ya roha ho mbalit?",
+      "propuesta": "Ngowandzo nwa madji ya piscine ya wandru wontsi au ula croissant ya roha ho poubelle?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "preferencias",
+      "indice": 2,
+      "original": "Ngowandzo nwa shot ho nombril ya ka nyile au embrasser ulime mndru ku haina dzinyo?",
+      "propuesta": "Ngowandzo nwa glasi ndogo ya pombe ho kitovu sha ka nyile au ubusu ha ulime mndru asina meno?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "preferencias",
+      "indice": 3,
+      "original": "Ngowandzo yaho sexe badili esaya we sneeze au kutsu ushinda tofautisha bébé cupcake?",
+      "propuesta": "Ngowandzo jinsia yaho ibadilike kila wakati we sammwa au kutsuweza tofautisha mwana mdogo na gâteau?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "preferencias",
+      "indice": 4,
+      "original": "Ngowandzo marcher ramp au marcher ho nne mndu?",
+      "propuesta": "Ngowandzo uchembea mbateleza au uchelee ha mine?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "preferencias",
+      "indice": 5,
+      "original": "Ngowandzo hula porridge tshe pendant mwaha au haina wakati ho 3 mwezi zo hudja we rema yaho mwana-shaya sha mndu ho meuble?",
+      "propuesta": "Ngowandzo ula uji kwa mwaka moja au kila ndahu ho miezi 3 upige mwana shaya sha mgu ho meuble?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "preferencias",
+      "indice": 6,
+      "original": "Ngowandzo salade tshe yaho ishi yontsi au moja mara tshe hula yàppu mndru?",
+      "propuesta": "Ngowandzo ula salade basi maisha yaho yontsi au ula nyama ya mndru mara moja?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "preferencias",
+      "indice": 7,
+      "original": "Ngowandzo hula yaho animal de compagnie au ye hula la?",
+      "propuesta": "Ngowandzo ula nyama yaho ya ɗaho au ye akule?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "preferencias",
+      "indice": 8,
+      "original": "Ngowandzo ka mndru mndru wa hwimba faux haina wakati au mndru ku hwandza pika lakini tsi djua pika?",
+      "propuesta": "Ngowandzo uka na mndru usihwimba vibaya bila rantsi au mndru apenda piha lakini kadjua piha?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "preferencias",
+      "indice": 9,
+      "original": "Ngowandzo jouir esaya mndru uliza ‘Foo wenda?’ au toa wewe pvaho esaya chanson ya populaire wandisa?",
+      "propuesta": "Ngowandzo hisa kila wakati mndru uliza «Foo wenda?» au rapviha juu yaho kila wakati nyimbo ya Goulam iwande?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "preferencias",
+      "indice": 10,
+      "original": "Ngowandzo fikiri ne partenaire yaho tromper tsi yo fanya, au ye tromper kutsu yo djua?",
+      "propuesta": "Ngowandzo fikiri ne mpenzi waho hufanya unafiki bila ye kutenda, au ye akutendea unafiki bila we udjua?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "preferencias",
+      "indice": 11,
+      "original": "Ngowandzo hupva like par erreur ho photo ya muda mwindji ya ex yaho au rumiza nude par erreur ho groupe WhatsApp ya hazi?",
+      "propuesta": "Ngowandzo kupa like picha ya zamani ya mpenzi waho wa zamani bila kutaka au urumiza picha yaho uchi bila kutaka ho groupe WhatsApp ya hazi?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "preferencias",
+      "indice": 12,
+      "original": "Ngowandzo depiler mndru ku ka ho barabara zaho dzinyo au gorille ya cocaine ka ho yaramam masturber dooleem yontsi?",
+      "propuesta": "Ngowandzo nyoa unga wa mndru asina ɗaho na meno yaho au gorille ilyotumia cocaïne ikupe raha ha muhono kwa nguvu zontsi?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "preferencias",
+      "indice": 13,
+      "original": "Ngowandzo djuha ho coffre ya oto kadjua dje we hula tollu, au bua yaho coffre hundra mndru ku kadjua we hula lala?",
+      "propuesta": "Ngowandzo djuha ho coffre ya oto bila udjua dje we hula tollu, au ubua coffre ya oto yaho uhundre mndru asiye djua alala ndani?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "preferencias",
+      "indice": 14,
+      "original": "Ngowandzo fondre esaya taw laalee au mbwa zo fikiri ne we djipva a shahula?",
+      "propuesta": "Ngowandzo yeyuka kila wakati nvua ikuhusa au mbwa zontsi zifikiri ne we zahula za raha?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "preferencias",
+      "indice": 15,
+      "original": "Ngowandzo ka dominant au soumis?",
+      "propuesta": "Ngowandzo utawala au utawalwe?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "preferencias",
+      "indice": 16,
+      "original": "Ngowandzo ka hazi sababu piston, salaire ya huu wontsi kutsaha la, au choka saidia mndru wandru salaire ya mpbapvi mndru tsi sant?",
+      "propuesta": "Ngowandzo upata hazi kwa uhusiano, mshahara huu lakini wandru wontsi wakuchukie, au uchoke kuokoa wana kwa mapesa machache bila haina mndru akushukuru?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "preferencias",
+      "indice": 17,
+      "original": "Ngowandzo constipé pendant mwaha au diarrhée pendant mwaha?",
+      "propuesta": "Ngowandzo huna uwezo wa unya kwa mwaka au kuhara kwa mwaka?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "preferencias",
+      "indice": 18,
+      "original": "Ngowandzo raté penalty ya mwiso ho finale Coupe tsi monde au hazi wamba mwana zo secret ya Père Noël?",
+      "propuesta": "Ngowandzo kosa penalti ya mwisho ho finale Coupe du monde au hazi ya wambia wana ne Père Noël tsi wa kweli?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "preferencias",
+      "indice": 19,
+      "original": "Ngowandzo ushinda fanya sexe ku djipva, esaya djipva, au hula yontsi shintru djipva esaya djipva?",
+      "propuesta": "Ngowandzo ufanya trombo na mndru we hwandza wakati hwandza au ununua shindru shontsi hwandza wakati hwandza?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "preferencias",
+      "indice": 20,
+      "original": "Ngowandzo gagné 30 millions KMF au mwandzani waho ya zaidi a karibu gagné 650 millions KMF?",
+      "propuesta": "Ngowandzo ushinda franki za Komori milioni 21 au mwandzani waho wa karibu zaidi ashinde milioni 420?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "preferencias",
+      "indice": 21,
+      "original": "Ngowandzo gagné loterie au yaho zaidi a noon kosa xaalisam yontsi?",
+      "propuesta": "Ngowandzo ushinda loterie au mdadu waho mkubwa apoteze mapesa yontsi?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "preferencias",
+      "indice": 22,
+      "original": "Ngowandzo hura kio ‘Waka Waka!’ esaya we jouir au jouir esaya Shakira wandisa?",
+      "propuesta": "Ngowandzo ura kio «Waka Waka!» kila we hisa au uhisa kila nyimbo ya Shakira iwande?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "preferencias",
+      "indice": 23,
+      "original": "Ngowandzo wamba na voix ya Mickey Mouse au wishia zaho fikiri na voix ya camionneur wa 50 mwaha ya vuta msi mno?",
+      "propuesta": "Ngowandzo wamba ha sauti ya Mickey Mouse au wishe fikiri zaho ha sauti ya dereva wa camion wa miaka 50 asicug sigara?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "preferencias",
+      "indice": 24,
+      "original": "Ngowandzo defaat examens yontsi za lycée au tàmbaliwaat confinement ya pandémie?",
+      "propuesta": "Ngowandzo kurudia examens zontsi za lycée au urudie confinement ya pandémie tangu mwanzo?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "preferencias",
+      "indice": 25,
+      "original": "Ngowandzo sexe hanywa tshe au mhono tshe?",
+      "propuesta": "Ngowandzo ufanya trombo ha hanywa basi au ha mihono basi?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "preferencias",
+      "indice": 26,
+      "original": "Ngowandzo hwenda dentiste haina mfumo au proctologue haina mwezi?",
+      "propuesta": "Ngowandzo urenda ho dentiste kila wiki au ho proctologue kila mwezi?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "preferencias",
+      "indice": 27,
+      "original": "Ngowandzo dzina laho ka Adolf Hitler au ka kanamam, moustache iyo pvaho?",
+      "propuesta": "Ngowandzo dzina laho lika Adolf Hitler au uka na uso wahe na masharubu?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "preferencias",
+      "indice": 28,
+      "original": "Ho 40 mwaha, ngowandzo ka ye zaidi a mpbapvi salaire ho wandzani waho au ye zaidi a mendji salaire lakini hwana wao moja mara tshe ho mwaha?",
+      "propuesta": "Ho miaka 40, ngowandzo uka na mshahara mdogo zaidi ya wandzani waho au mkubwa zaidi lakini uwaone mara moja basi ho mwaka?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "preferencias",
+      "indice": 29,
+      "original": "Ngowandzo agsi haina wakati 1 wakati kabla(a) wakati au tardé haina wakati 1 wakati?",
+      "propuesta": "Ngowandzo daima ufike saa moja kabla ya wakati au saa moja baâda?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "preferencias",
+      "indice": 30,
+      "original": "Ngowandzo lia esaya we jouir au jouir esaya we lia?",
+      "propuesta": "Ngowandzo lia kila we hisa au uhisa kila we lia?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "preferencias",
+      "indice": 31,
+      "original": "Ngowandzo pigana 50 taureaux za sawa na chihuahua au moja chihuahua ya sawa na taureau?",
+      "propuesta": "Ngowandzo pigana na ng'ombe waume 50 wa ukubwa wa chihuahua au chihuahua moja ya ukubwa wa ng'ombe?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "preferencias",
+      "indice": 32,
+      "original": "Ngowandzo rey pandas za mwiso mndru tsi yo djua au yaho patron toroxal haina ndahu ho usoni zaho collègues?",
+      "propuesta": "Ngowandzo ra hitswa panda za mwisho bila mndru adjuwe au mkuu wa hazi yaho huaibishe kila ndahu mbele ya wandzani wa hazi?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "preferencias",
+      "indice": 33,
+      "original": "Ngowandzo pisser ho hanywa au hula ho trako?",
+      "propuesta": "Ngowandzo nyawa ho hanywa au ula ho matako?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "preferencias",
+      "indice": 34,
+      "original": "Ngowandzo pisser grape au fanyaho affaire ananas?",
+      "propuesta": "Ngowandzo nyawa zabibu au unya nanasi?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "preferencias",
+      "indice": 35,
+      "original": "Ngowandzo pisser wewe pvaho esaya we tsesha au fanyaho affaire ho wewe pvaho esaya we ura?",
+      "propuesta": "Ngowandzo nyawa juu yaho kila we tseha au unya juu yaho kila we ura?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "preferencias",
+      "indice": 36,
+      "original": "Ngowandzo ka 1,30 m au 2,40 m?",
+      "propuesta": "Ngowandzo uka na urefu wa 1,30 m au 2,40 m?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "preferencias",
+      "indice": 37,
+      "original": "Ngowandzo fa virgin au fanyaho premier sexe wusiku iyo kabla(a) yaho fa djua ne we haribu yaho ishi yontsi?",
+      "propuesta": "Ngowandzo fa bila ufanya trombo abadan au ufanya trombo mara ya mwanzo ndahu moja kabla ya fa na udjua ne we haribu maisha yaho yontsi?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "preferencias",
+      "indice": 38,
+      "original": "Ngowandzo fa metit wontsi fikiri ne amani la, au fa ho amani wontsi fikiri ne choka we mno?",
+      "propuesta": "Ngowandzo fa na maumivu lakini wontsi wafikiri ne we fa ho amani, au ufa ho amani lakini wontsi wafikiri ne we choka mno?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "preferencias",
+      "indice": 39,
+      "original": "Ngowandzo zaliwa mwenye mali kosa yontsi ho 50 mwaha au zaliwa pauvre gagné loterie ho 50 mwaha?",
+      "propuesta": "Ngowandzo zaliwa mwenye mali upoteze yontsi ho miaka 50 au zaliwa maskini ushinde loterie ho miaka 50?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "preferencias",
+      "indice": 40,
+      "original": "we lazimu batterie ili ishi: ngowandzo autonomie 4 wakati autonomie illimitée lakini ishi 50 mwaha tshe?",
+      "propuesta": "We lazimu batterie ili uka hai: ngowandzo batterie ya muda wa saa 4 au batterie isiyomaliza lakini uka hai miaka 50 basi?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "preferencias",
+      "indice": 41,
+      "original": "Ngowandzo kutsaha a oga abadan au kutsaha a masturber abadan?",
+      "propuesta": "Ngowandzo kutsu oga abadan au kutsu fanya raha ha muhono abadan?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "preferencias",
+      "indice": 42,
+      "original": "Ngowandzo kutsaha a badili nguo pendant mwezi au kutsaha a oga pendant mwezi?",
+      "propuesta": "Ngowandzo kutsu badili nguo kwa mwezi moja au kutsu oga kwa mwezi moja?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "preferencias",
+      "indice": 43,
+      "original": "Ngowandzo kutsu djua abadan eka wo ya mentir au djua yo haina wakati wontsi mentir mno?",
+      "propuesta": "Ngowandzo utsudjua abadan eka wo ya wamba ndraɓo au udjue kila wakati lakini wontsi wakudanganye mno?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "preferencias",
+      "indice": 44,
+      "original": "Ngowandzo kutsu ushinda pinda zaho coudes au nuyu wandru na salut nazi haina wakati?",
+      "propuesta": "Ngowandzo kutsuweza pinda vifundo vya mihono au uwasalimu wandru ha salut nazi daima?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "preferencias",
+      "indice": 45,
+      "original": "Ngowandzo kutsaha a hwandza mndru abadan au mndru kutsaha a hwandza abadan?",
+      "propuesta": "Ngowandzo kutsuhwandza mndru abadan au kutsuhwandzwa na mndru abadan?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "preferencias",
+      "indice": 46,
+      "original": "Ngowandzo kutsaha a enamorer abadan au kosa goût?",
+      "propuesta": "Ngowandzo kutsuhwandzana abadan au upoteze hisia ya ladha?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "preferencias",
+      "indice": 47,
+      "original": "Ngowandzo kutsaha a vacances abadan au wishia discours ya Fidel Castro pendant moja wakati haina asubuhi?",
+      "propuesta": "Ngowandzo kutsuka na vacances abadan au wishe hotuba ya Fidel Castro ya saa moja kila asubuhi?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "preferencias",
+      "indice": 48,
+      "original": "Ngowandzo kutsaha a nwa alcool abadan au hwenda haina entretien d’embauche yaho ishi nolowa?",
+      "propuesta": "Ngowandzo kutsunwa pombe abadan au urende nolowa ho usaili wontsi wa hazi wa maisha yaho?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "preferencias",
+      "indice": 49,
+      "original": "Ngowandzo nuka ya nai 3 wakati baâda oga au ushinda oga tshe ho usoni mndru wandru?",
+      "propuesta": "Ngowandzo nukia vibaya saa 3 baâda ya oga au uweze oga basi mbele ya wandru?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "preferencias",
+      "indice": 50,
+      "original": "Ngowandzo 1 mwaha ho guerre au 1 mwaha ho prison?",
+      "propuesta": "Ngowandzo uka mwaka moja ho vita au mwaka moja ho dzela?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "preferencias",
+      "indice": 51,
+      "original": "Ngowandzo 1 mwaha yontsi ho +40°C au −10°C?",
+      "propuesta": "Ngowandzo mwaka moja wontsi ho 40°C au −10°C?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "preferencias",
+      "indice": 52,
+      "original": "Ngowandzo tanc seringue ho ndani shintru jaa crack au ishi moja ayu-wusiku ho squat?",
+      "propuesta": "Ngowandzo kanyaga seringue ho rundo la crack au uka wiki moja ho ɗaho la kuishi bila ruhusa?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "preferencias",
+      "indice": 53,
+      "original": "Would you rather sleep eight hours in just ten minutes but wake up screaming 'I'm a toaster!' for another thirty minutes, or never need to sleep but have to stand motionless like a mannequin for two hours every day?",
+      "propuesta": "Ngowandzo weze lala saa 8 ho dakika 10, lakini udjuhe mbara kio «Mi toaster!» kwa dakika 30, au usilazimu lala abadan lakini uka bila sogea kama mannequin saa 2 kila ndahu?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "preferencias",
+      "indice": 54,
+      "original": "Would you rather turn invisible whenever you want but your clothes remain visible, or walk through walls but trigger an alarm every time?",
+      "propuesta": "Ngowandzo wandru katsahuona kila hwandza lakini nguo zaho zaonekana, au ugvuke kuta lakini alarme ilie kila mara?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "preferencias",
+      "indice": 55,
+      "original": "Would you rather rewind time five minutes once a day but be chased by a hen for the next 24 hours, or stop time for five minutes a day but lose all your body hair when you do?",
+      "propuesta": "Ngowandzo weze rudisha wakati dakika 5 kila ndahu lakini kuku akufuate saa 24, au usimamishe wakati dakika 5 kila ndahu lakini upoteze unga wontsi wa mwili?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "preferencias",
+      "indice": 56,
+      "original": "Would you rather be able to fly, but only at walking speed, or teleport anywhere but always arrive dressed as a chicken?",
+      "propuesta": "Ngowandzo weze ruka lakini kwa mbio za mndru wa kutembea, au ufike mahala popote mara moja lakini ufike umevaa kama kuku?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "preferencias",
+      "indice": 57,
+      "original": "Would you rather have circus music play every time you enter a room, or have everyone applaud with relief every time you leave?",
+      "propuesta": "Ngowandzo kila uingia ho shumba muziki wa cirque upigwe, au kila urohwa wandru wontsi wapige makofi kwa raha?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "preferencias",
+      "indice": 58,
+      "original": "Would you rather have your pants fall down whenever you sneeze, or scream like a goat whenever you yawn?",
+      "propuesta": "Ngowandzo suruali yaho idondoke kila usammwa au ura kio kama mbuzi kila ula mwau?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "preferencias",
+      "indice": 59,
+      "original": "Ngowandzo esaya équipe nationale fanya but mndru ye ka yaho karibu akupige kofi ya nguvu, au ishi ho dunia iyo Zidane zaliwa Italie na Italie gagné Coupe du monde 1998?",
+      "propuesta": "Ngowandzo kila équipe ya Komori ifanye but mndru wa karibu zaidi akupige kofi ya nguvu, au uishi ho dunia iyo Zidane zaliwa Italia na Italia ishinde Coupe du monde 1998?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "preferencias",
+      "indice": 60,
+      "original": "Ngowandzo haina message WhatsApp eka we rumiza ka copie ya hwenda partenaire yaho au hamster iyo tsaua haina ndahu sababu djo ndjema aui?",
+      "propuesta": "Ngowandzo kila ujumbe wa WhatsApp we rumiza mpenzi waho apate copie au hamster atsauze kila ndahu eka utsoka ndjema au vibaya?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "preferencias",
+      "indice": 61,
+      "original": "Ngowandzo esaya we roha daho wo ingiza ho conga au djuha haina asubuhi chanson de fête ya nai?",
+      "propuesta": "Ngowandzo kila urohwa ɗaho wo ingize ho conga au udjuhe kila asubuhi na nyimbo «YMCA»?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "preferencias",
+      "indice": 62,
+      "original": "Ngowandzo esaya patron yaho hwenda toilettes we fuata yo ili conversation, au hazi badili yaho couche baâda combats de sumo?",
+      "propuesta": "Ngowandzo kila mkuu wa hazi arende choo we urende urongoe naye au hazi yaho iwe ubadili couche lahe baâda ya mapigano ya sumo?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "preferencias",
+      "indice": 63,
+      "original": "Ngowandzo haina audio we pata iwe zaidi ya 10 minutes pendant mwaha au hwana photo ya ex partenaire yaho na partenaire mpya haina mfumo?",
+      "propuesta": "Ngowandzo kila audio we pata iwe zaidi ya dakika 10 kwa mwaka moja au uwone picha ya mpenzi waho wa zamani na mpenzi mpya kila wiki?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "preferencias",
+      "indice": 64,
+      "original": "Ngowandzo prochain président ka extrémiste religieux au équipe nationale de foot kutsaha a qualifier Coupe tsi monde abadan?",
+      "propuesta": "Ngowandzo président wa karibu awe mkali wa dini au équipe ya foot ya Komori isifuzu Coupe du monde abadan?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "preferencias",
+      "indice": 65,
+      "original": "Ngowandzo téléachat tshe ka divertissement au heavy metal ya max volume ka ho haina mahala public?",
+      "propuesta": "Ngowandzo téléachat basi iwe burudani au heavy metal ya sauti juu kabisa ipigwe ho mahala yontsi ya wandru?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "preferencias",
+      "indice": 66,
+      "original": "Ngowandzo wo hundra 20 kg drogue ho yaho bagage au cadavre ho coffre yaho oto?",
+      "propuesta": "Ngowandzo wo hundra kilo 20 za dawa za kulewesha ho valise yaho au maiti ho coffre ya oto yaho?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "preferencias",
+      "indice": 67,
+      "original": "Ngowandzo songa rumor ne daba we au ne sexe iyo we fanya nai?",
+      "propuesta": "Ngowandzo habari ienee ne we mjinga au ne we fanya trombo vibaya?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "preferencias",
+      "indice": 68,
+      "original": "Ngowandzo exposition ho Musée National des Comores kuhusu yaho histoire amoureuse yontsi au lala pendant mwezi ho camion-poubelle?",
+      "propuesta": "Ngowandzo Musée National des Comores ifungue exposition ya historia yaho yontsi ya mahaba au ulale mwezi moja ho camion ya taka?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "preferencias",
+      "indice": 69,
+      "original": "Ngowandzo tsaua haina wakati queue ya zaidi a ha upolevu au toilettes ka occupé esaya ngo lazimu hwenda?",
+      "propuesta": "Ngowandzo utsaue kila wakati mstari wa pole zaidi au upate choo kina mndru kila ukihitaji?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "preferencias",
+      "indice": 70,
+      "original": "Ngowandzo madji tshe we ushinda nwa au haina shintru nwa ka moja drop de urine?",
+      "propuesta": "Ngowandzo nwa madji basi au kila shindru unwa shika na tone moja la mkojo?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "preferencias",
+      "indice": 71,
+      "original": "Ngowandzo requin attaquer flotteur de piscine tshe we ka ili linda wewe pvaho au ours attaquer ballons d’eau tshe we am?",
+      "propuesta": "Ngowandzo requin akushambulie na we ujilinde ha flotteur ya piscine basi au ours akushambulie na we ujilinde ha ballons za madji basi?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "preferencias",
+      "indice": 72,
+      "original": "Ngowandzo wo pisser djuu yaho au wo toa djuu yaho?",
+      "propuesta": "Ngowandzo wo nyalia juu yaho au wo rapvishia juu yaho?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "preferencias",
+      "indice": 73,
+      "original": "Ngowandzo haina wusiku eka we redjea daho hazi partenaire yaho kaantsi complain 1 wakati au haina sexe oral wo Fanya nai nai?",
+      "propuesta": "Ngowandzo kila ndahu uredjea ɗaho kutoka hazi mpenzi waho akukalise uishie malalamiko kwa saa moja au kila trombo ha hanywa uyopata ifanywe vibaya hadi huume?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "preferencias",
+      "indice": 74,
+      "original": "Would you rather have every small child point at you and cry, or have every elderly person mistake you for someone who owes them money?",
+      "propuesta": "Ngowandzo wana wadogo wontsi wakuelekeze shaya na kulia au wazee wontsi wafikiri ne we mdeni wao?"
     }
   ],
   "siguiente": [
     "ios",
     "preferencias",
-    0
+    75
   ]
 }
 <!-- AUDIT-END -->
