@@ -278,7 +278,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          79
+          159
         ]
       ]
     },
@@ -1677,12 +1677,89 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 67,
       "original": "Để ---- đăng một tin trên Instagram của bạn. Giữ đến hết trò chơi.",
       "propuesta": "Để ---- đăng một story trên Instagram của bạn. Giữ đến hết trò chơi."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "retos",
+      "indice": 89,
+      "original": "Trong 2 vòng tới, bạn và người ngồi đối diện làm thử thách thay cho nhau.",
+      "propuesta": "Trong 2 vòng tới, bạn và người ngồi đối diện cùng làm cả hai thử thách của nhau."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "retos",
+      "indice": 106,
+      "original": "Cả nhóm chọn người bạn sẽ DM “Gặp nhau không?”.",
+      "propuesta": "Cả nhóm chọn người bạn phải nhắn riêng: “Gặp nhau không?”"
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "retos",
+      "indice": 107,
+      "original": "Cả nhóm chọn ảnh cho tin của bạn. Giữ ảnh đó đến hết trò chơi.",
+      "propuesta": "Cả nhóm chọn ảnh để đăng story của bạn. Giữ ảnh đó đến hết trò chơi."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "retos",
+      "indice": 113,
+      "original": "Chọn 2 người để hôn ba người cùng bạn.",
+      "propuesta": "Chọn 2 người để cả ba cùng hôn nhau."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "retos",
+      "indice": 120,
+      "original": "Gửi “Tối nay chắc tôi quan hệ ba người” rồi ngay sau đó “Ối, gửi nhầm” cho người mà ---- chọn.",
+      "propuesta": "Gửi “Tối nay chắc mình chơi threesome” rồi ngay sau đó “Ối, gửi nhầm” cho người mà ---- chọn."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "retos",
+      "indice": 133,
+      "original": "Trước lượt tiếp theo của bạn, bất cứ lúc nào hãy hét “GRENADE!”. Người cuối cùng che đầu thua.",
+      "propuesta": "Trước lượt tiếp theo của bạn, bất cứ lúc nào hãy hét “LỰU ĐẠN!”. Người cuối cùng che đầu thua."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "retos",
+      "indice": 137,
+      "original": "Làm #### lần chống đẩy bật nhảy.",
+      "propuesta": "Làm #### lần burpee."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "retos",
+      "indice": 145,
+      "original": "Nhảy lắc mông!",
+      "propuesta": "Nhảy twerk!"
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "retos",
+      "indice": 146,
+      "original": "mát-xa cho ----.",
+      "propuesta": "Mát-xa cho ----."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "retos",
+      "indice": 149,
+      "original": "đấu ứng tác với ----.",
+      "propuesta": "Đấu rap freestyle với ----."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "retos",
+      "indice": 150,
+      "original": "Quay tay cho món đồ đầu tiên bạn nhìn thấy trong 10 giây.",
+      "propuesta": "Giả vờ quay tay cho món đồ đầu tiên bạn nhìn thấy trong 10 giây."
     }
   ],
   "siguiente": [
     "ios",
     "retos",
-    80
+    160
   ]
 }
 <!-- AUDIT-END -->
