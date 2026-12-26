@@ -290,7 +290,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          619
+          720
         ]
       ]
     },
@@ -2592,12 +2592,166 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 616,
       "original": "Tôi chưa bao giờ tự làm mình bị cắt khi cạo lông vùng kín.",
       "propuesta": "Tôi chưa bao giờ bị đứt da khi cạo lông vùng kín."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 641,
+      "original": "Tôi chưa bao giờ qua đêm với người hơn hoặc kém tôi quá 10 tuổi.",
+      "propuesta": "Tôi chưa bao giờ hôn say đắm người hơn hoặc kém tôi quá 10 tuổi."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 642,
+      "original": "Tôi chưa bao giờ qua đêm với người hơn hoặc kém tôi quá 5 tuổi.",
+      "propuesta": "Tôi chưa bao giờ hôn say đắm người hơn hoặc kém tôi quá 5 tuổi."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 643,
+      "original": "Tôi chưa bao giờ qua đêm với ai chỉ để làm người thứ ba tổn thương.",
+      "propuesta": "Tôi chưa bao giờ hôn say đắm ai chỉ để làm người thứ ba tổn thương."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 644,
+      "original": "Tôi chưa bao giờ qua đêm với ai vì tuyệt vọng.",
+      "propuesta": "Tôi chưa bao giờ hôn say đắm ai vì tuyệt vọng."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 645,
+      "original": "Tôi chưa bao giờ qua đêm với ai vì thương hại.",
+      "propuesta": "Tôi chưa bao giờ hôn say đắm ai vì thương hại."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 646,
+      "original": "Tôi chưa bao giờ qua đêm với ai ở đây.",
+      "propuesta": "Tôi chưa bao giờ hôn say đắm ai ở đây."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 647,
+      "original": "Tôi chưa bao giờ qua đêm với người vừa mới nôn.",
+      "propuesta": "Tôi chưa bao giờ hôn say đắm người vừa mới nôn."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 648,
+      "original": "Tôi chưa bao giờ qua đêm với người tôi không thích.",
+      "propuesta": "Tôi chưa bao giờ hôn say đắm người tôi không thích."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 649,
+      "original": "Tôi chưa bao giờ qua đêm với người đang có người yêu.",
+      "propuesta": "Tôi chưa bao giờ hôn say đắm người đang có người yêu."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 650,
+      "original": "Tôi chưa bao giờ qua đêm với ai rồi hối hận ngay.",
+      "propuesta": "Tôi chưa bao giờ hôn say đắm ai rồi hối hận ngay."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 651,
+      "original": "Tôi chưa bao giờ qua đêm với từ 2 người khác giới tính nhau trở lên trong cùng một đêm.",
+      "propuesta": "Tôi chưa bao giờ hôn say đắm từ 2 người khác giới tính nhau trở lên trong cùng một đêm."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 652,
+      "original": "Tôi chưa bao giờ qua đêm với từ 2 người trở lên trong cùng một đêm.",
+      "propuesta": "Tôi chưa bao giờ hôn say đắm từ 2 người trở lên trong cùng một đêm."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 653,
+      "original": "Tôi chưa bao giờ qua đêm với 2 người cùng lúc.",
+      "propuesta": "Tôi chưa bao giờ hôn say đắm 2 người cùng lúc."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 654,
+      "original": "Tôi chưa bao giờ qua đêm với cùng một người mà bạn mình từng qua đêm.",
+      "propuesta": "Tôi chưa bao giờ hôn say đắm cùng một người mà bạn mình từng hôn say đắm."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 655,
+      "original": "Tôi chưa bao giờ qua đêm với bạn thân của mình.",
+      "propuesta": "Tôi chưa bao giờ hôn say đắm bạn thân của mình."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 656,
+      "original": "Tôi chưa bao giờ qua đêm với người đang đọc câu này.",
+      "propuesta": "Tôi chưa bao giờ hôn say đắm người đang đọc câu này."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 657,
+      "original": "Tôi chưa bao giờ qua đêm hoặc ngủ với người nước ngoài.",
+      "propuesta": "Tôi chưa bao giờ hôn say đắm hoặc ngủ với người nước ngoài."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 658,
+      "original": "Tôi chưa bao giờ qua đêm hoặc ngủ với người yêu cũ của bạn.",
+      "propuesta": "Tôi chưa bao giờ hôn say đắm hoặc ngủ với người yêu cũ của bạn mình."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 684,
+      "original": "Tôi chưa bao giờ quên một người mình từng qua đêm cùng.",
+      "propuesta": "Tôi chưa bao giờ quên một người mình từng hôn say đắm."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 697,
+      "original": "Tôi chưa bao giờ muốn qua đêm với ai ở đây.",
+      "propuesta": "Tôi chưa bao giờ muốn hôn say đắm ai ở đây."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 700,
+      "original": "Tôi chưa bao giờ làm rách phần da dưới đầu dương vật khi làm tình.",
+      "propuesta": "Tôi chưa bao giờ bị rách dây hãm bao quy đầu khi làm tình."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 716,
+      "original": "Tôi sẽ không bao giờ qua đêm với ai ở đây.",
+      "propuesta": "Tôi sẽ không bao giờ hôn say đắm ai ở đây."
     }
   ],
   "siguiente": [
     "ios",
-    "yoNuncaFrases",
-    620
+    "impostorComunes",
+    0
   ]
 }
 <!-- AUDIT-END -->
