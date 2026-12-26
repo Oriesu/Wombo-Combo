@@ -203,6 +203,7 @@ const Map<String, String> _localeRouteGroups = <String, String>{
   'tr':
       'ab_TR ady_TR az_Arab_TR az_TR bgx_TR en_TR gag_MD kaa_TR kbd_TR kiu_TR kk_TR ky_Latn_TR lzz_TR '
   'pnt_Latn_TR tru_TR zza_TR',
+  'ts': 'ts_SZ',
   'uk': 'be_UA crh_UA en_UA rue_UA yi_UA',
   'ur':
       'bft_PK brh_PK btv_PK en_PK fa_PK gjk_PK gju_PK hnd_PK hno_PK khw_PK ks_PK kvx_PK kxp_PK mvy_PK '
