@@ -1,1 +1,1 @@
-game_data_zh_Hant_TW.json
+game_data_zu.json

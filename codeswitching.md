@@ -3797,3 +3797,6 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 
 ### zh_Hant_TW
 - Evitar calcos de mandarín continental cuando existe término taiwanés natural (物件 como pareja → 另一半, 视频 → 影片, 点赞 → 按讚, 信号 → 訊號). Conservar préstamos establecidos (IG, shot, beer pong, App) y bopomofo expresivo.
+
+### zu (isiZulu)
+- Evitar inserciones innecesarias `hook up`, `masturbate`, `cheat`, `partner`, `boss`, `message`, `nightclub`, `sip`, `show off`: distinguir `ukushela` (ligar) de `ukuqabulana ngokushisayo` (liarse) y `ukuya ocansini` (sexo); `ukuzishaya indlwabu`, `ukukopela isithandwa`, `isithandwa`, `umphathi`, `umlayezo`, `ikilabhu yasebusuku`, `phuza kanye` o conteo de veces, `ukubukisa`. Conservar términos técnicos y préstamos reconocibles cuando no pierdan naturalidad.
