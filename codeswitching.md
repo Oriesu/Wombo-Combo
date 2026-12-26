@@ -3794,3 +3794,6 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 ### Mandarín de Malasia y Singapur
 
 - `blur`, `bro`, `Alamak`, `rap`, `freestyle`, `twerk`, `beer pong`, `bottle flip`, `flip cup`, `Milo`, `Ovaltine`, `App`, `Cookie`, `Viagra` y nombres de servicios son préstamos y referencias naturales en contexto bilingüe local: no sustituir automáticamente. Corregir sólo interferencias artificiales y calcos de frases enteras.
+
+### zh_Hant_TW
+- Evitar calcos de mandarín continental cuando existe término taiwanés natural (物件 como pareja → 另一半, 视频 → 影片, 点赞 → 按讚, 信号 → 訊號). Conservar préstamos establecidos (IG, shot, beer pong, App) y bopomofo expresivo.
