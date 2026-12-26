@@ -278,7 +278,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          59
+          119
         ]
       ]
     },
@@ -1320,12 +1320,61 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 57,
       "original": "Boshqa jinsdagi hamma odamga yengil o‘pich ber",
       "propuesta": "Boshqa jinsdagi hamma odamni bir martadan labidan yengil o‘p"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 61,
+      "original": "Eng katta yoshdagi o‘yinchiga yengil o‘pich ber",
+      "propuesta": "Eng katta yoshdagi o‘yinchini labidan yengil o‘p"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 65,
+      "original": "Telegramdagi birinchi shaxsiy chatga «seni sevaman» mazmunida izhor yubor — qarindosh va guruhlar hisoblanmaydi —",
+      "propuesta": "Telegramdagi birinchi shaxsiy chatdagi odamga sevgingni izhor qil (qarindoshlar va guruhlar hisoblanmaydi)"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 73,
+      "original": "Bir o‘yinchi seni xohlagandek bo‘yasin",
+      "propuesta": "Bir o‘yinchi yuzingga xohlagancha makiyaj qilsin"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 82,
+      "original": "Xohlagan o‘yinching bilan ko‘z uzmay qarash. Birinchi ko‘zini pirpiratgan yutqazadi",
+      "propuesta": "Xohlagan o‘yinching bilan bir-biringizga tikilib turing. Birinchi ko‘zini pirpiratgan yutqazadi"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 84,
+      "original": "Bitta tez aytishni xatosiz ayt",
+      "propuesta": "Bitta tez aytishni bexato ayt"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 106,
+      "original": "Guruh kimga DM orqali «Ko‘rishamizmi?» deb yozishingni tanlaydi",
+      "propuesta": "Guruh kimga shaxsiy xabarda «Ko‘rishamizmi?» deb yozishingni tanlaydi"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 109,
+      "original": "O‘ngingdagi o‘yinchi son, chapingdagi harf tanlaydi. Kontaktlardan shu harfni qidir, tanlangan sonchalik pastga tushib o‘sha odamga «Uyda yolg‘izman. Kelasanmi?» deb yoz",
+      "propuesta": "O‘ngingdagi o‘yinchi son, chapingdagi harf tanlaydi. Kontaktlaringdan shu harfni top, tanlangan soncha kontaktni pastga sanab, o‘sha odamga «Uyda yolg‘izman. Kelasanmi?» deb yoz"
     }
   ],
   "siguiente": [
     "ios",
     "retos",
-    60
+    120
   ]
 }
 <!-- AUDIT-END -->
