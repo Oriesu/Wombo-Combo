@@ -244,13 +244,42 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     "non_ios/game_data_en_world.json": "442c4bc6e33d4b8663bbd7d4340e2fd42db11428"
   },
   "revisado": {
-    "ios": {},
+    "ios": {
+      "frikiQuestions": [
+        [
+          0,
+          21
+        ]
+      ]
+    },
     "non_ios": {}
   },
-  "cambios": [],
+  "cambios": [
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "frikiQuestions",
+      "indice": 4,
+      "original": "Lần lượt kể tên triệu chứng khi say hoặc khi xỉn hôm sau",
+      "propuesta": "Lần lượt kể các triệu chứng khi say rượu hoặc lúc tỉnh dậy sau một trận say"
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "frikiQuestions",
+      "indice": 11,
+      "original": "Lần lượt kể tên trò chơi bàn",
+      "propuesta": "Lần lượt kể tên các board game (trò chơi trên bàn)"
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "frikiQuestions",
+      "indice": 19,
+      "original": "Lần lượt kể tên cách nói khác của từ “uống”. Tiếng lóng thông dụng cũng tính.",
+      "propuesta": "Lần lượt kể các cách nói khác của từ «uống». Tiếng lóng cũng tính."
+    }
+  ],
   "siguiente": [
     "ios",
-    "frikiQuestions",
+    "challenges123",
     0
   ]
 }
