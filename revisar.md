@@ -298,6 +298,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           299
         ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
+        ]
       ]
     },
     "non_ios": {}
@@ -2808,11 +2814,67 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 295,
       "original": "Giày",
       "propuesta": "Giày tây"
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "impostorSimilares",
+      "indice": 10,
+      "original": "Thảm treo tường",
+      "propuesta": "Thảm lót kín sàn"
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "impostorSimilares",
+      "indice": 36,
+      "original": "Xe scooter",
+      "propuesta": "Xe trượt scooter"
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "impostorSimilares",
+      "indice": 75,
+      "original": "Hộc tủ",
+      "propuesta": "Tủ đầu giường"
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "impostorSimilares",
+      "indice": 93,
+      "original": "Bánh tiêu",
+      "propuesta": "Quẩy"
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "impostorSimilares",
+      "indice": 127,
+      "original": "Tôm sú",
+      "propuesta": "Tôm càng"
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "impostorSimilares",
+      "indice": 197,
+      "original": "Sương khói",
+      "propuesta": "Sương nhẹ"
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "impostorSimilares",
+      "indice": 251,
+      "original": "Bút đánh dấu",
+      "propuesta": "Bút lông bảng"
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "impostorSimilares",
+      "indice": 291,
+      "original": "Trò chơi bàn cờ",
+      "propuesta": "Board game"
     }
   ],
   "siguiente": [
-    "ios",
-    "impostorSimilares",
+    "non_ios",
+    "rules",
     0
   ]
 }
