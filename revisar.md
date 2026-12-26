@@ -270,7 +270,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "preferencias": [
         [
           0,
-          67
+          145
         ]
       ]
     },
@@ -1067,12 +1067,110 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 64,
       "original": "你寧願住喺由極端宗教政府統治嘅地方，定係你最鍾意嘅球隊以後永遠拎唔到大賽冠軍？",
       "propuesta": "你寧願下任國家領導人係極端宗教主義者，定係你支持嘅國家隊永遠入唔到世界盃決賽周？"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "preferencias",
+      "indice": 72,
+      "original": "你寧願人哋尿喺你身上，定係吐喺你身上？",
+      "propuesta": "你寧願畀人屙尿落你身上，定係畀人嘔落你身上？"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "preferencias",
+      "indice": 74,
+      "original": "即係所有細路仔都指住你開始喊，定係所有大個啲嘅人都誤會你係欠佢哋錢嘅人？",
+      "propuesta": "你寧願所有細路仔指住你喊，定係所有老人家都誤會你爭佢哋錢？"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "preferencias",
+      "indice": 76,
+      "original": "你寧願所有微信聯絡人喺你每次大便時收到通知，定係每次做愛時收到通知？",
+      "propuesta": "你寧願所有 WhatsApp 或微信聯絡人喺你每次屙屎時收到通知，定係每次做愛時收到通知？"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "preferencias",
+      "indice": 77,
+      "original": "你寧願阿媽寫以你為主角嘅情色小講，定係岳父母/公婆喺飯廳掛一幅你嘅裸體畫？",
+      "propuesta": "你寧願阿媽寫以你為主角嘅色情小說，定係另一半嘅父母喺飯廳掛住你幅裸體畫？"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "preferencias",
+      "indice": 82,
+      "original": "你寧願另一半為咗同性走你，定係為咗異性走你？",
+      "propuesta": "你寧願另一半為咗同佢同性嘅人而離開你，定係為咗異性而離開你？"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "preferencias",
+      "indice": 89,
+      "original": "你寧願一個姻親恨你恨到骨子入面，定係對你超級有性吸引力而且完全唔掩飾？",
+      "propuesta": "你寧願另一半嘅其中一個父母憎你憎到入骨，定係對你超有性趣仲要完全唔掩飾？"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "preferencias",
+      "indice": 117,
+      "original": "你寧願喺陰莖上紋身，定係紋上前任嘅名字？",
+      "propuesta": "你寧願紋一條J喺身上，定係紋前任個名？"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "preferencias",
+      "indice": 123,
+      "original": "要專登透過發明嘅諺語溝通，定係你所有嘅對話都以荒謬嘅道德結束？",
+      "propuesta": "你寧願只可以用自己作嘅諺語同人溝通，定係每次傾偈都要用一句荒謬嘅人生道理收尾？"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "preferencias",
+      "indice": 125,
+      "original": "要瞓覺時要用個永遠暖嘅枕頭，定係沖涼時要用個侮辱你嘅淋浴頭沖涼？",
+      "propuesta": "你寧願每晚瞓一個永遠熱辣辣嘅枕頭，定係每次沖涼個花灑都鬧你？"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "preferencias",
+      "indice": 126,
+      "original": "你寧願畀迫永遠走自己嘅國家，定係餘生永遠唔准出國？",
+      "propuesta": "你寧願畀人逼到永遠離開自己國家，定係一世唔准出國？"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "preferencias",
+      "indice": 128,
+      "original": "每次面試都要着恐龍服裝，或者每次婚禮都要打扮成小丑噉出現？",
+      "propuesta": "你寧願每次見工都扮恐龍，定係每次去飲都扮小丑？"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "preferencias",
+      "indice": 131,
+      "original": "你寧願鼻孔長出一根6釐米、超粗又剪唔斷嘅毛，定係以後披薩只可以配 Nutella 食？",
+      "propuesta": "你寧願有條6厘米、超粗又剪唔斷嘅鼻毛，定係以後食 pizza 只可以搽 Nutella？"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "preferencias",
+      "indice": 132,
+      "original": "你寧願臉好醜但身材超好，定係臉超美但身材好差？",
+      "propuesta": "你寧願個樣好衰但身材超正，定係個樣超靚但身材好差？"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "preferencias",
+      "indice": 144,
+      "original": "你寧願每日醒嚟都吐，定係長期失禁？",
+      "propuesta": "你寧願每日醒嚟都嘔，定係長期失禁？"
     }
   ],
   "siguiente": [
     "ios",
-    "preferencias",
-    68
+    "verdades",
+    0
   ]
 }
 <!-- AUDIT-END -->
