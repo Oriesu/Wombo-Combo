@@ -336,6 +336,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           154
         ]
+      ],
+      "verdades": [
+        [
+          0,
+          180
+        ]
       ]
     }
   },
@@ -8228,11 +8234,235 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 152,
       "original": "Pornosiz dunyodami yoki yiliga bir marta «Purga» bo‘ladigan dunyodami?",
       "propuesta": "Pornosiz dunyoda yashashmi yoki yiliga bir marta «The Purge» bo‘ladigan dunyoda yashashmi?"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "verdades",
+      "indice": 4,
+      "original": "Odatda kimni stalk qilasan?",
+      "propuesta": "Odatda kimning ijtimoiy tarmoqlarini yashirincha kuzatasan?"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "verdades",
+      "indice": 9,
+      "original": "Hech erotik tush ko‘rganmisan? Gapirib ber",
+      "propuesta": "Hech shahvoniy tush ko‘rganmisan? Gapirib ber"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "verdades",
+      "indice": 11,
+      "original": "Bir kechada bir nechta odam bilan o‘pishib yoki yaqinlashib ketganmisan?",
+      "propuesta": "Bir kechada bir nechta odam bilan til qo‘shib o‘pishganmisan?"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "verdades",
+      "indice": 18,
+      "original": "Nechta odam bilan o‘pishib yoki yaqinlashib yurgansan?",
+      "propuesta": "Nechta odam bilan til qo‘shib o‘pishgansan?"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "verdades",
+      "indice": 20,
+      "original": "Qaysi san’atkor bilan bir telba tun o‘tkazard­ing?",
+      "propuesta": "Qaysi san’atkor bilan bir telba tun o‘tkazarding?"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "verdades",
+      "indice": 31,
+      "original": "Sevimli alkogolli ichimliging qaysi?",
+      "propuesta": "Qaysi alkogolli kokteylni yaxshi ko‘rasan?"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "verdades",
+      "indice": 48,
+      "original": "Oxirgi marta qachon onanizm qilgansiz?",
+      "propuesta": "Oxirgi marta qachon masturbatsiya qilgansan?"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "verdades",
+      "indice": 53,
+      "original": "Ex’ingning ijtimoiy tarmoqlarini oxirgi marta qachon ko‘rgansan?",
+      "propuesta": "Sobiq sevgilingning ijtimoiy tarmoqlariga oxirgi marta qachon qaragansan?"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "verdades",
+      "indice": 54,
+      "original": "Biz bilmaydigan bir narsani ayt yoki 2 qultum ich",
+      "propuesta": "O‘zing haqingda biz bilmaydigan bir narsani ayt yoki 2 qultum ich"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "verdades",
+      "indice": 63,
+      "original": "Hajm rostdan ham muhimmi? Nega?",
+      "propuesta": "O‘lcham rostdan ham muhimmi? Nega?"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "verdades",
+      "indice": 67,
+      "original": "Sevib qolganmisan? Kimga?",
+      "propuesta": "Oshiqmisan? Kimga?"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "verdades",
+      "indice": 90,
+      "original": "Hech kimning oyog‘ini yalaganmisan?",
+      "propuesta": "Hech kimning oyog‘ini so‘rganmisan?"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "verdades",
+      "indice": 100,
+      "original": "Odamlar sen haqingda nimani noto‘g‘ri deb o‘ylaydi?",
+      "propuesta": "Odamlar sen haqingda nimani rost deb o‘ylaydi-yu, aslida u yolg‘on?"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "verdades",
+      "indice": 101,
+      "original": "Birinchi o‘pishingda necha yoshda eding? Shu sonning yarmicha qultum ich",
+      "propuesta": "Ilk bor o‘pishganingda necha yoshda eding? Shu sonning yarmicha qultum ich"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "verdades",
+      "indice": 102,
+      "original": "Bazmda qilgan eng jasur ishing nima?",
+      "propuesta": "Bazmda qilgan eng dadil ishing nima?"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "verdades",
+      "indice": 110,
+      "original": "Yaqinda o‘g‘irlagan oxirgi narsang nima? Qanday qilgansan?",
+      "propuesta": "Oxirgi o‘g‘irlagan narsang nima? Qanday qilib o‘g‘irlagansan?"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "verdades",
+      "indice": 112,
+      "original": "---- yomon hidlasa nima qilarding?",
+      "propuesta": "---- dan yomon hid kelsa, nima qilarding?"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "verdades",
+      "indice": 113,
+      "original": "Rahbaring seni yoqtirishini bilib qolsang nima qilarding?",
+      "propuesta": "Rahbaring senga ko‘ngil qo‘yganini bilib qolsang nima qilarding?"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "verdades",
+      "indice": 114,
+      "original": "Ro‘paradagi qo‘shni har kecha seni kuzatishini bilib qolsang nima qilarding?",
+      "propuesta": "Ro‘paradagi qo‘shni har kecha seni yashirincha kuzatishini bilib qolsang nima qilarding?"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "verdades",
+      "indice": 120,
+      "original": "Aka-uka yoki opa-singlingning jufti seni ilintirmoqchi bo‘lsa nima qilarding?",
+      "propuesta": "Aka-ukang yoki opa-singlingning jufti senga gap otmoqchi bo‘lsa, nima qilarding?"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "verdades",
+      "indice": 122,
+      "original": "Eng katta siringni aytib yuborish bilan shantaj qilib, 150 million so‘m talab qilishsa nima qilarding?",
+      "propuesta": "Eng katta siringni oshkor qilamiz deb 60 million so‘m talab qilishsa, nima qilarding?"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "verdades",
+      "indice": 126,
+      "original": "100 kishi oldida striptiz qilish uchun 75 million so‘m taklif qilishsa nima qilarding?",
+      "propuesta": "100 kishi oldida striptiz qilish uchun 30 million so‘m taklif qilishsa nima qilarding?"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "verdades",
+      "indice": 132,
+      "original": "Tanangning qaysi qismi seni eng ko‘p qo‘zg‘atadi?",
+      "propuesta": "Tananing qaysi qismi seni eng ko‘p qo‘zg‘atadi?"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "verdades",
+      "indice": 144,
+      "original": "1 million dollar uchun jufting bilan ajrasharmiding?",
+      "propuesta": "6 milliard so‘m uchun jufting bilan ajrasharmiding?"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "verdades",
+      "indice": 145,
+      "original": "Eng yaxshi tana kimda deb o‘ylasang, o‘sha o‘yinchini ko‘rsat yoki 3 qultum ich",
+      "propuesta": "Tanasi eng kelishgan deb o‘ylagan o‘yinchini ko‘rsat yoki 3 qultum ich"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "verdades",
+      "indice": 153,
+      "original": "Ex’ing porno suratga olsa, ko‘rarmiding?",
+      "propuesta": "Sobiq sevgiling porno suratga olsa, ko‘rarmiding?"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "verdades",
+      "indice": 161,
+      "original": "O‘pishib yoki yaqinlashib yurgan har bir odaming uchun 10 000 so‘m olsang, hozir nima sotib ola olarding?",
+      "propuesta": "Til qo‘shib o‘pishgan har bir odaming uchun 6 000 so‘m olsang, hozir nima sotib olarding?"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "verdades",
+      "indice": 163,
+      "original": "5 million so‘m uchun tarakan yermiding? Qancha pulga rozi bo‘larding?",
+      "propuesta": "1,8 million so‘m uchun suvarak yermiding? Qancha pulga rozi bo‘larding?"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "verdades",
+      "indice": 164,
+      "original": "Anal seksni yoqtirasanmi?",
+      "propuesta": "Orqa teshiging orqali seks qilishlarini yoqtirasanmi?"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "verdades",
+      "indice": 169,
+      "original": "Ex’ingning suratiga qarab masturbatsiya qilganmisan?",
+      "propuesta": "Sobiq sevgilingning suratiga qarab masturbatsiya qilganmisan?"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "verdades",
+      "indice": 174,
+      "original": "750 million so‘m uchun ---- ning yuzini tatuirovka qildirarmiding?",
+      "propuesta": "300 million so‘m uchun ---- ning yuzini tatuirovka qildirarmiding?"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "verdades",
+      "indice": 175,
+      "original": "8 million so‘m uchun notanish odamning spermasini yutarmiding? Qancha pulga?",
+      "propuesta": "3 million so‘m uchun notanish odamning spermasini yutarmiding? Qancha pulga rozi bo‘larding?"
     }
   ],
   "siguiente": [
     "non_ios",
-    "verdades",
+    "retos",
     0
   ]
 }
