@@ -302,6 +302,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           299
         ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
+        ]
       ]
     },
     "non_ios": {}
@@ -13158,11 +13164,2111 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 299,
       "original": "makdoengj lamz",
       "propuesta": "raemxmak"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 0,
+      "original": "ndwen",
+      "propuesta": "duzyae"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 1,
+      "original": "feiz",
+      "propuesta": "buh rog"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 2,
+      "original": "ndoi",
+      "propuesta": "luegh bya"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 3,
+      "original": "nae",
+      "propuesta": "aen cangbak"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 4,
+      "original": "rumz",
+      "propuesta": "boux rwix fwen"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 5,
+      "original": "boh",
+      "propuesta": "vahgih youz"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 6,
+      "original": "vunz",
+      "propuesta": "yenjseizdij"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 7,
+      "original": "rwz",
+      "propuesta": "raemx gaas"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 8,
+      "original": "bak",
+      "propuesta": "roeg ingq vaiq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 9,
+      "original": "linx",
+      "propuesta": "homhung"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 10,
+      "original": "din",
+      "propuesta": "doem deih"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 11,
+      "original": "ndok",
+      "propuesta": "yiebvangj"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 12,
+      "original": "cij",
+      "propuesta": "duz lauxnux iq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 13,
+      "original": "meuz",
+      "propuesta": "cimz goj"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 14,
+      "original": "roeg",
+      "propuesta": "boux gisuz"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 15,
+      "original": "gyaeq",
+      "propuesta": "sanhuz"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 16,
+      "original": "max",
+      "propuesta": "mienhfanj"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 17,
+      "original": "gahfeih",
+      "propuesta": "aen soj"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 18,
+      "original": "dangz",
+      "propuesta": "boux hai feihgih"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 19,
+      "original": "haeux",
+      "propuesta": "boux hag heiqhaeuz"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 20,
+      "original": "raemx iq",
+      "propuesta": "marathon"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 21,
+      "original": "raemx geq",
+      "propuesta": "faencij"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 22,
+      "original": "raemx hau",
+      "propuesta": "laxbah"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 23,
+      "original": "raemx heu",
+      "propuesta": "ceh dienh gwnz diz"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 24,
+      "original": "raemx henj",
+      "propuesta": "duz emu"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 25,
+      "original": "feiz iq",
+      "propuesta": "feihgih laeujraunh"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 26,
+      "original": "feiz geq",
+      "propuesta": "binghduz"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 27,
+      "original": "feiz hau",
+      "propuesta": "vangz haij hung"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 28,
+      "original": "feiz heu",
+      "propuesta": "boux guh dijcau"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 29,
+      "original": "feiz henj",
+      "propuesta": "foux seizneix"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 30,
+      "original": "daengzngoenz iq",
+      "propuesta": "baeizgaeuz"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 31,
+      "original": "daengzngoenz geq",
+      "propuesta": "ruz youz"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 32,
+      "original": "daengzngoenz hau",
+      "propuesta": "doxgaiq daj sing"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 33,
+      "original": "daengzngoenz heu",
+      "propuesta": "dienhceiz baez ndeu"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 34,
+      "original": "daengzngoenz henj",
+      "propuesta": "cricket"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 35,
+      "original": "ndwen iq",
+      "propuesta": "diemq saw"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 36,
+      "original": "ndwen geq",
+      "propuesta": "ceh daetdin"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 37,
+      "original": "ndwen hau",
+      "propuesta": "boux gouq vunz youq raemx"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 38,
+      "original": "ndwen heu",
+      "propuesta": "ndoengndat"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 39,
+      "original": "ndwen henj",
+      "propuesta": "haiz congx"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 40,
+      "original": "ndaundeiq iq",
+      "propuesta": "karate"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 41,
+      "original": "ndaundeiq geq",
+      "propuesta": "daijhoz"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 42,
+      "original": "ndaundeiq hau",
+      "propuesta": "duz luz"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 43,
+      "original": "ndaundeiq heu",
+      "propuesta": "loegveiq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 44,
+      "original": "ndaundeiq henj",
+      "propuesta": "caz raemx"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 45,
+      "original": "haemh iq",
+      "propuesta": "maenzdin raez"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 46,
+      "original": "haemh geq",
+      "propuesta": "congz diuq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 47,
+      "original": "haemh hau",
+      "propuesta": "duz geiq iguana"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 48,
+      "original": "haemh heu",
+      "propuesta": "gingq yawj gyae song da"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 49,
+      "original": "haemh henj",
+      "propuesta": "cehhauh laeng"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 50,
+      "original": "fwn iq",
+      "propuesta": "buh polo"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 51,
+      "original": "fwn geq",
+      "propuesta": "duz goengq haij hung"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 52,
+      "original": "fwn hau",
+      "propuesta": "duz koala"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 53,
+      "original": "fwn heu",
+      "propuesta": "ruz kayak"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 54,
+      "original": "fwn henj",
+      "propuesta": "latte"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 55,
+      "original": "nae iq",
+      "propuesta": "duz hoi mbouj miz gyaeq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 56,
+      "original": "nae geq",
+      "propuesta": "cangh guh gyasei"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 57,
+      "original": "nae hau",
+      "propuesta": "raemxboq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 58,
+      "original": "nae heu",
+      "propuesta": "goenghvuengz"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 59,
+      "original": "nae henj",
+      "propuesta": "dangz diemz"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 60,
+      "original": "rumz iq",
+      "propuesta": "fwnj cacao"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 61,
+      "original": "rumz geq",
+      "propuesta": "cax"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 62,
+      "original": "rumz hau",
+      "propuesta": "triathlon"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 63,
+      "original": "rumz heu",
+      "propuesta": "duz lwed nit"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 64,
+      "original": "rumz henj",
+      "propuesta": "yienj si"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 65,
+      "original": "doem iq",
+      "propuesta": "daij gaenj vaq gwnz gaenj"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 66,
+      "original": "doem geq",
+      "propuesta": "hoih yenjgiu"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 67,
+      "original": "doem hau",
+      "propuesta": "moto"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 68,
+      "original": "doem heu",
+      "propuesta": "boux fugsaeh"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 69,
+      "original": "doem henj",
+      "propuesta": "mak ava"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 70,
+      "original": "rin iq",
+      "propuesta": "gih ra gwnzmbwn"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 71,
+      "original": "rin geq",
+      "propuesta": "cimq ninz"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 72,
+      "original": "rin hau",
+      "propuesta": "raemx gaas makningz"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 73,
+      "original": "rin heu",
+      "propuesta": "daihag"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 74,
+      "original": "rin henj",
+      "propuesta": "gojsaeh vahgih"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 75,
+      "original": "ndoi iq",
+      "propuesta": "siangh henz congz"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 76,
+      "original": "ndoi geq",
+      "propuesta": "caez sanhgyag"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 77,
+      "original": "ndoi hau",
+      "propuesta": "ciet yinhyoz"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 78,
+      "original": "ndoi heu",
+      "propuesta": "fwngzgih youzgiq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 79,
+      "original": "ndoi henj",
+      "propuesta": "suq PIN"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 80,
+      "original": "haij iq",
+      "propuesta": "sinhsik"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 81,
+      "original": "haij geq",
+      "propuesta": "manh lajbai"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 82,
+      "original": "haij hau",
+      "propuesta": "gyawq dingx"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 83,
+      "original": "haij heu",
+      "propuesta": "bonj geiq ngoenz"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 84,
+      "original": "haij henj",
+      "propuesta": "caengj"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 85,
+      "original": "meh iq",
+      "propuesta": "rongh rin"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 86,
+      "original": "meh geq",
+      "propuesta": "hunleix"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 87,
+      "original": "meh hau",
+      "propuesta": "duz bya haij hung"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 88,
+      "original": "meh heu",
+      "propuesta": "yiseng gaij doj"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 89,
+      "original": "meh henj",
+      "propuesta": "doengh nywj"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 90,
+      "original": "boh iq",
+      "propuesta": "ciep vunz daeuj"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 91,
+      "original": "boh geq",
+      "propuesta": "baeggozcenj"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 92,
+      "original": "boh hau",
+      "propuesta": "cingqsaw"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 93,
+      "original": "boh heu",
+      "propuesta": "diuz youtiao"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 94,
+      "original": "boh henj",
+      "propuesta": "duz loengz gaeuq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 95,
+      "original": "lwgmbwk iq",
+      "propuesta": "gihgivaiz soj deih"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 96,
+      "original": "lwgmbwk geq",
+      "propuesta": "aen daemz swiqndang"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 97,
+      "original": "lwgmbwk hau",
+      "propuesta": "giz heu ndaw sa"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 98,
+      "original": "lwgmbwk heu",
+      "propuesta": "rongh baihbaek"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 99,
+      "original": "lwgmbwk henj",
+      "propuesta": "duz si"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 100,
+      "original": "daengq iq",
+      "propuesta": "byaek beij"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 101,
+      "original": "daengq geq",
+      "propuesta": "byaij ndoeng"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 102,
+      "original": "daengq hau",
+      "propuesta": "duzgyau"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 103,
+      "original": "daengq heu",
+      "propuesta": "daiz gwn haeux"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 104,
+      "original": "daengq henj",
+      "propuesta": "biu fien"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 105,
+      "original": "vunz iq",
+      "propuesta": "mienhfanj gung"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 106,
+      "original": "vunz geq",
+      "propuesta": "bohleih"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 107,
+      "original": "vunz hau",
+      "propuesta": "laeh banj swet"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 108,
+      "original": "vunz heu",
+      "propuesta": "cangh feihgih"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 109,
+      "original": "vunz henj",
+      "propuesta": "gvanj dijyuz"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 110,
+      "original": "gyaeuj iq",
+      "propuesta": "gaq buh"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 111,
+      "original": "gyaeuj geq",
+      "propuesta": "hong hag ndaw ranz"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 112,
+      "original": "gyaeuj hau",
+      "propuesta": "seihaiz dauqlix"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 113,
+      "original": "gyaeuj heu",
+      "propuesta": "diemqya cuengh"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 114,
+      "original": "gyaeuj henj",
+      "propuesta": "haw"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 115,
+      "original": "da iq",
+      "propuesta": "roeg hoen"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 116,
+      "original": "da geq",
+      "propuesta": "doengjdanh"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 117,
+      "original": "da hau",
+      "propuesta": "gingqgang"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 118,
+      "original": "da heu",
+      "propuesta": "aen duab veh"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 119,
+      "original": "da henj",
+      "propuesta": "boux ruz vidijoz"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 120,
+      "original": "rwz iq",
+      "propuesta": "aen daemz swiq naj"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 121,
+      "original": "rwz geq",
+      "propuesta": "mak raspberri"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 122,
+      "original": "rwz hau",
+      "propuesta": "souj seihaiz"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 123,
+      "original": "rwz heu",
+      "propuesta": "ceh pick-up"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 124,
+      "original": "rwz henj",
+      "propuesta": "gaenzgaeuz"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 125,
+      "original": "ndaeng iq",
+      "propuesta": "danhgauh iq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 126,
+      "original": "ndaeng geq",
+      "propuesta": "duz bit"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 127,
+      "original": "ndaeng hau",
+      "propuesta": "duz goengq raemx"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 128,
+      "original": "ndaeng heu",
+      "propuesta": "duz byaij"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 129,
+      "original": "ndaeng henj",
+      "propuesta": "daengj makfwng"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 130,
+      "original": "bak iq",
+      "propuesta": "dijyuz cunghsim"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 131,
+      "original": "bak geq",
+      "propuesta": "ndoi binh"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 132,
+      "original": "bak hau",
+      "propuesta": "ciengjbaiz"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 133,
+      "original": "bak heu",
+      "propuesta": "caz liengz"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 134,
+      "original": "bak henj",
+      "propuesta": "saengx"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 135,
+      "original": "heuj iq",
+      "propuesta": "gvanj raemx"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 136,
+      "original": "heuj geq",
+      "propuesta": "duzruemh"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 137,
+      "original": "heuj hau",
+      "propuesta": "buhfwngz miz cux"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 138,
+      "original": "heuj heu",
+      "propuesta": "ukulele"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 139,
+      "original": "heuj henj",
+      "propuesta": "hot dog"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 140,
+      "original": "linx iq",
+      "propuesta": "binh mak"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 141,
+      "original": "linx geq",
+      "propuesta": "duz vaiz"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 142,
+      "original": "linx hau",
+      "propuesta": "lacrosse"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 143,
+      "original": "linx heu",
+      "propuesta": "moedbyuk"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 144,
+      "original": "linx henj",
+      "propuesta": "loz mizhbo"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 145,
+      "original": "fwngz iq",
+      "propuesta": "ranz yiseng iq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 146,
+      "original": "fwngz geq",
+      "propuesta": "hekdangq gyangh"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 147,
+      "original": "fwngz hau",
+      "propuesta": "rin daihheiq dienh"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 148,
+      "original": "fwngz heu",
+      "propuesta": "gih ciuq saw"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 149,
+      "original": "fwngz henj",
+      "propuesta": "caz chamomile"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 150,
+      "original": "din iq",
+      "propuesta": "baihbanq dawj"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 151,
+      "original": "din geq",
+      "propuesta": "duz mou ranz"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 152,
+      "original": "din hau",
+      "propuesta": "noh gaeq daiq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 153,
+      "original": "din heu",
+      "propuesta": "boux guh naz"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 154,
+      "original": "din henj",
+      "propuesta": "duz max vaenz"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 155,
+      "original": "sim iq",
+      "propuesta": "taekwondo"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 156,
+      "original": "sim geq",
+      "propuesta": "boux leizsw"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 157,
+      "original": "sim hau",
+      "propuesta": "makmuengz"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 158,
+      "original": "sim heu",
+      "propuesta": "hong yawj ndau"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 159,
+      "original": "sim henj",
+      "propuesta": "daengloengz"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 160,
+      "original": "ndok iq",
+      "propuesta": "biz"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 161,
+      "original": "ndok geq",
+      "propuesta": "gih swiq diep"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 162,
+      "original": "ndok hau",
+      "propuesta": "naemxcij demh"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 163,
+      "original": "ndok heu",
+      "propuesta": "duzbeuq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 164,
+      "original": "ndok henj",
+      "propuesta": "cazci"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 165,
+      "original": "lwed iq",
+      "propuesta": "duzdoq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 166,
+      "original": "lwed geq",
+      "propuesta": "makningz heu"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 167,
+      "original": "lwed hau",
+      "propuesta": "raemx makgyoeg gaas"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 168,
+      "original": "lwed heu",
+      "propuesta": "fwn rumz hung"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 169,
+      "original": "lwed henj",
+      "propuesta": "roeg angq iq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 170,
+      "original": "daiz iq",
+      "propuesta": "duz maeng gyaeq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 171,
+      "original": "daiz geq",
+      "propuesta": "ngoenz"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 172,
+      "original": "daiz hau",
+      "propuesta": "makleih"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 173,
+      "original": "daiz heu",
+      "propuesta": "chingjnanz cimz"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 174,
+      "original": "daiz henj",
+      "propuesta": "biengzbeih"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 175,
+      "original": "faex iq",
+      "propuesta": "boux fugsaeh bingh"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 176,
+      "original": "faex geq",
+      "propuesta": "duz va haij"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 177,
+      "original": "faex hau",
+      "propuesta": "duz hoi song gyaeq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 178,
+      "original": "faex heu",
+      "propuesta": "makmo"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 179,
+      "original": "faex henj",
+      "propuesta": "yienhbanj"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 180,
+      "original": "ma iq",
+      "propuesta": "caujseij"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 181,
+      "original": "ma geq",
+      "propuesta": "gih geiq sing"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 182,
+      "original": "ma hau",
+      "propuesta": "gingq yawj gyae"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 183,
+      "original": "ma heu",
+      "propuesta": "doengjmak"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 184,
+      "original": "ma henj",
+      "propuesta": "siengh youz"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 185,
+      "original": "meuz iq",
+      "propuesta": "espresso"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 186,
+      "original": "meuz geq",
+      "propuesta": "haiz laeh"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 187,
+      "original": "meuz hau",
+      "propuesta": "ndoi iq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 188,
+      "original": "meuz heu",
+      "propuesta": "duzngw"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 189,
+      "original": "meuz henj",
+      "propuesta": "biujfwngz singj"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 190,
+      "original": "bya iq",
+      "propuesta": "roeg meuz"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 191,
+      "original": "bya geq",
+      "propuesta": "hong canj vahgih"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 192,
+      "original": "bya hau",
+      "propuesta": "makgam"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 193,
+      "original": "bya heu",
+      "propuesta": "caemx lajraemx"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 194,
+      "original": "bya henj",
+      "propuesta": "veizsingh"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 195,
+      "original": "roeg iq",
+      "propuesta": "Nienzmoq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 196,
+      "original": "roeg geq",
+      "propuesta": "aen daemz binh"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 197,
+      "original": "roeg hau",
+      "propuesta": "moq menh"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 198,
+      "original": "roeg heu",
+      "propuesta": "binh"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 199,
+      "original": "roeg henj",
+      "propuesta": "haij"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 200,
+      "original": "mbaj iq",
+      "propuesta": "yinhyozgiq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 201,
+      "original": "mbaj geq",
+      "propuesta": "denhnauj bingzbanj"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 202,
+      "original": "mbaj hau",
+      "propuesta": "duz mim cung"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 203,
+      "original": "mbaj heu",
+      "propuesta": "haeux doxgyaux"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 204,
+      "original": "mbaj henj",
+      "propuesta": "go yez"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 205,
+      "original": "gyaeq iq",
+      "propuesta": "mienhbau beij"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 206,
+      "original": "gyaeq geq",
+      "propuesta": "diemq danhgauh"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 207,
+      "original": "gyaeq hau",
+      "propuesta": "boux guh danhgauh"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 208,
+      "original": "gyaeq heu",
+      "propuesta": "duz mim baek"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 209,
+      "original": "gyaeq henj",
+      "propuesta": "yienhsiqgih"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 210,
+      "original": "mui iq",
+      "propuesta": "vaq jeans"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 211,
+      "original": "mui geq",
+      "propuesta": "deih lumj"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 212,
+      "original": "mui hau",
+      "propuesta": "yienzva"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 213,
+      "original": "mui heu",
+      "propuesta": "makfaenz"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 214,
+      "original": "mui henj",
+      "propuesta": "vongz fwngzdiq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 215,
+      "original": "max iq",
+      "propuesta": "makzucchini"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 216,
+      "original": "max geq",
+      "propuesta": "boux siujcoq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 217,
+      "original": "max hau",
+      "propuesta": "duz ma ndoeng"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 218,
+      "original": "max heu",
+      "propuesta": "duz bya buq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 219,
+      "original": "max henj",
+      "propuesta": "dienhcingz"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 220,
+      "original": "ranz iq",
+      "propuesta": "duz puffin"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 221,
+      "original": "ranz geq",
+      "propuesta": "go maexsam"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 222,
+      "original": "ranz hau",
+      "propuesta": "boux gaet rin"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 223,
+      "original": "ranz heu",
+      "propuesta": "boux ra dieg moq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 224,
+      "original": "ranz henj",
+      "propuesta": "gih yienj duab"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 225,
+      "original": "cij iq",
+      "propuesta": "calzone"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 226,
+      "original": "cij geq",
+      "propuesta": "ndau"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 227,
+      "original": "cij hau",
+      "propuesta": "maknaed"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 228,
+      "original": "cij heu",
+      "propuesta": "aen gyaeuj youzraemx"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 229,
+      "original": "cij henj",
+      "propuesta": "loh hung"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 230,
+      "original": "dangzrwi iq",
+      "propuesta": "boux ra saehlaep"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 231,
+      "original": "dangzrwi geq",
+      "propuesta": "naz"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 232,
+      "original": "dangzrwi hau",
+      "propuesta": "boux hag"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 233,
+      "original": "dangzrwi heu",
+      "propuesta": "aen dou hung"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 234,
+      "original": "dangzrwi henj",
+      "propuesta": "daiz diuzruz"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 235,
+      "original": "gyu iq",
+      "propuesta": "duz maeng gaemz"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 236,
+      "original": "gyu geq",
+      "propuesta": "duz bya mwz"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 237,
+      "original": "gyu hau",
+      "propuesta": "vongz hoz"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 238,
+      "original": "gyu heu",
+      "propuesta": "youz naiz"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 239,
+      "original": "gyu henj",
+      "propuesta": "gaeng maex"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 240,
+      "original": "laeujmakit iq",
+      "propuesta": "mbaw daemz lauxnux"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 241,
+      "original": "laeujmakit geq",
+      "propuesta": "seiz ndawheiq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 242,
+      "original": "laeujmakit hau",
+      "propuesta": "aen liangh goek"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 243,
+      "original": "laeujmakit heu",
+      "propuesta": "aen cungj suenqmiuj"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 244,
+      "original": "laeujmakit henj",
+      "propuesta": "diemq gahfeih"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 245,
+      "original": "haeux iq",
+      "propuesta": "vahgih gag"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 246,
+      "original": "haeux geq",
+      "propuesta": "vuengzdaeq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 247,
+      "original": "haeux hau",
+      "propuesta": "gyaeuj"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 248,
+      "original": "haeux heu",
+      "propuesta": "go maexdoeng"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 249,
+      "original": "haeux henj",
+      "propuesta": "vunz gwnzsinghwnq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 250,
+      "original": "diet iq",
+      "propuesta": "va tulip"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 251,
+      "original": "diet geq",
+      "propuesta": "biz daj geiq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 252,
+      "original": "diet hau",
+      "propuesta": "modem"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 253,
+      "original": "diet heu",
+      "propuesta": "gaeuz Meijgoz"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 254,
+      "original": "diet henj",
+      "propuesta": "baenzfaih ninz"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 255,
+      "original": "loek iq",
+      "propuesta": "laepciangh"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 256,
+      "original": "loek geq",
+      "propuesta": "duz bya tuna"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 257,
+      "original": "loek hau",
+      "propuesta": "duz bya anchovy"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 258,
+      "original": "loek heu",
+      "propuesta": "moq daengj"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 259,
+      "original": "loek henj",
+      "propuesta": "ndwnj"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 260,
+      "original": "seicouz iq",
+      "propuesta": "daengq miz fwngz"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 261,
+      "original": "seicouz geq",
+      "propuesta": "mauh gaeuz"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 262,
+      "original": "seicouz hau",
+      "propuesta": "daengj naek"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 263,
+      "original": "seicouz heu",
+      "propuesta": "ruz hung"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 264,
+      "original": "seicouz henj",
+      "propuesta": "boux vaih"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 265,
+      "original": "saw iq",
+      "propuesta": "laeh yiengh caeuq rumz"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 266,
+      "original": "saw geq",
+      "propuesta": "sashimi"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 267,
+      "original": "saw hau",
+      "propuesta": "daengq miz laeng"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 268,
+      "original": "saw heu",
+      "propuesta": "burrito"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 269,
+      "original": "saw henj",
+      "propuesta": "bingj seiz"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 270,
+      "original": "roegdinghgeng iq",
+      "propuesta": "ceh heuh gwnz app"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 271,
+      "original": "roegdinghgeng geq",
+      "propuesta": "ceh lienh gwnz bya"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 272,
+      "original": "roegdinghgeng hau",
+      "propuesta": "gaq daeng buh"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 273,
+      "original": "roegdinghgeng heu",
+      "propuesta": "padel"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 274,
+      "original": "roegdinghgeng henj",
+      "propuesta": "aen liangh heiqnaek"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 275,
+      "original": "dennauj iq",
+      "propuesta": "gimngaenz cangbouh"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 276,
+      "original": "dennauj geq",
+      "propuesta": "duz bya laiz binz"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 277,
+      "original": "dennauj hau",
+      "propuesta": "makpet hung"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 278,
+      "original": "dennauj heu",
+      "propuesta": "raemx gyang gaas"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 279,
+      "original": "dennauj henj",
+      "propuesta": "gaeqgvaengz gyaux"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 280,
+      "original": "caz iq",
+      "propuesta": "duz ngax"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 281,
+      "original": "caz geq",
+      "propuesta": "ceh vaed deih"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 282,
+      "original": "caz hau",
+      "propuesta": "byaek gwed"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 283,
+      "original": "caz heu",
+      "propuesta": "deihdeh"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 284,
+      "original": "caz henj",
+      "propuesta": "saxophone"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 285,
+      "original": "gahfeih iq",
+      "propuesta": "makyingdauz"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 286,
+      "original": "gahfeih geq",
+      "propuesta": "duz yiengz"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 287,
+      "original": "gahfeih hau",
+      "propuesta": "ruz song ndang"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 288,
+      "original": "gahfeih heu",
+      "propuesta": "aen daiz rog"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 289,
+      "original": "gahfeih henj",
+      "propuesta": "faenj"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 290,
+      "original": "dangz iq",
+      "propuesta": "boux hag vunzseng"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 291,
+      "original": "dangz geq",
+      "propuesta": "youzgiq gwnz daiz"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 292,
+      "original": "dangz hau",
+      "propuesta": "cimz cello"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 293,
+      "original": "dangz heu",
+      "propuesta": "boq saet raemx ndat"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 294,
+      "original": "dangz henj",
+      "propuesta": "makfwng"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 295,
+      "original": "makdoengj iq",
+      "propuesta": "haiz yindung"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 296,
+      "original": "makdoengj geq",
+      "propuesta": "yienz bya"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 297,
+      "original": "makdoengj hau",
+      "propuesta": "duz ma nden"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 298,
+      "original": "makdoengj heu",
+      "propuesta": "haiz laep"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "impostorSimilares",
+      "indice": 299,
+      "original": "makdoengj henj",
+      "propuesta": "raemx naizmak"
     }
   ],
   "siguiente": [
-    "ios",
-    "impostorSimilares",
+    "non_ios",
+    "rules",
     0
   ]
 }
