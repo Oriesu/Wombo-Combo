@@ -13,7 +13,7 @@ Este documento recoge decisiones estables de contenido, localización y jugabili
 
 ## Adaptación regional y cultural
 
-- Cada bloque de contenido debe poder seleccionarse desde el menú de idiomas por al menos un locale real, incluso sin ARB propia. Usar la misma resolución que la carga del juego y comprobar la cobertura de todo el conjunto empaquetado. No añadir locales de mercados excluidos únicamente para aumentar la cobertura del menú.
+- El selector cambia el locale, no el JSON directamente. Debe cubrir los idiomas de los locales admitidos y enrutados y todos los bloques empaquetados, con jerarquía idioma → región/escritura. Una opción genérica o regional representativa basta si coinciden tanto los ARB efectivos como el JSON; mantener opciones separadas si cualquiera difiere. Usar la resolución real de interfaz y juego; los idiomas sin ARB propia heredan la interfaz de su fallback. No añadir locales de mercados excluidos únicamente para aumentar la cobertura.
 
 - Una adaptación local debe mantener el significado, humor, exigencia y mecánica. No sustituir marcas, redes, deportes, personajes, alimentos ni referencias populares arbitrariamente. Comprobar la disponibilidad, reconocimiento y función en el mercado real del bloque; si un servicio no está disponible, elegir una alternativa que conserve la interacción (publicación, comentario, seguimiento, solicitud privada, mensaje o pago). En ausencia de evidencia o plataforma equivalente, generalizar la función sin inventar prestaciones ni modificar la mecánica.
 - Una variante lingüística puede cubrir varios países o comunidades. No asumir que el idioma determina un único país ni que el territorio de origen coincide necesariamente con el público objetivo.
