@@ -290,7 +290,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          479
+          559
         ]
       ]
     },
@@ -2634,12 +2634,124 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 474,
       "original": "Men hech qachon lifchik yechishni birovga o‘rgatmaganman yoki menga o‘rgatishmagan",
       "propuesta": "Men hech qachon lifchik yechishni birovga o‘rgatishga yoki birovdan o‘rganishga majbur bo‘lmaganman"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 480,
+      "original": "Men hech qachon ichkilikdan keyingi holat bo‘lmaganman",
+      "propuesta": "Men hech qachon ichkilikning ertasi kungi xumorini boshdan kechirmaganman"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 481,
+      "original": "Men hech qachon yuzimga sperma tushmagan",
+      "propuesta": "Hech qachon yuzimga sperma tushmagan"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 490,
+      "original": "Men hech qachon kayf holatda seks qilmaganman",
+      "propuesta": "Men hech qachon marixuana chekib seks qilmaganman"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 495,
+      "original": "Men hech qachon marixuanadan holsizlanib, oqarib ketadigan «whitey» holatiga tushmaganman",
+      "propuesta": "Men hech qachon marixuana ta’siridan holsizlanib, oqarib ketmaganman"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 499,
+      "original": "Men hech qachon do‘stimning aka-ukasi yoki opa-singlisiga crush bo‘lmaganman",
+      "propuesta": "Men hech qachon do‘stimning aka-ukasi yoki opa-singlisini yoqtirib qolmaganman"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 500,
+      "original": "Men hech qachon o‘qituvchimga crush bo‘lmaganman",
+      "propuesta": "Men hech qachon o‘qituvchimni yoqtirib qolmaganman"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 501,
+      "original": "Men hech qachon faqat seks uchun uchrashadigan do‘stim bo‘lmagan",
+      "propuesta": "Mening hech qachon do‘stona munosabat bilan birga seks qiladigan sherigim bo‘lmagan"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 502,
+      "original": "Men hech qachon ereksiya kelmay qolish holatiga tushmaganman",
+      "propuesta": "Men hech qachon kerakli paytda ereksiya bo‘lmay qolishiga duch kelmaganman"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 503,
+      "original": "Men hech qachon shu yerdagi birov haqida ho‘l tush ko‘rmaganman",
+      "propuesta": "Men hech qachon shu yerdagi birov haqida shahvoniy tush ko‘rmaganman"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 507,
+      "original": "Men hech qachon axlatni kim olib tashlashi kerakligi haqida birgalikda yashash uchun bahslashmaganman.",
+      "propuesta": "Men hech qachon birga yashaydigan odamim bilan axlatni kim olib chiqishi ustida bahslashmaganman."
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 510,
+      "original": "Menda hech qachon ismini ko'rsatishdan uyaladigan pleylistim bo'lmagan.",
+      "propuesta": "Menda hech qachon nomini ko‘rsatishga uyaladigan pleylist bo‘lmagan."
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 516,
+      "original": "Men hech qachon hazil tariqasida flirt qilib, kutilganidan ham yaxshi natija olmaganman",
+      "propuesta": "Men hech qachon hazillashib birovga gap otib, kutganimdan ham yaxshi natija olmaganman"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 522,
+      "original": "Men hech qachon fartni yashirish uchun yo‘talmaganman",
+      "propuesta": "Men hech qachon yel chiqarganimni yashirish uchun yo‘talmaganman"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 532,
+      "original": "Men hech qachon kiyim ichiga hajm beruvchi pad solmaganman",
+      "propuesta": "Men hech qachon tanamning biror joyi kattaroq ko‘rinsin deb kiyim ichiga to‘ldirgich solmaganman"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 552,
+      "original": "Men hech qachon ota-onamdan birini kayf holatda ko‘rmaganman",
+      "propuesta": "Men hech qachon ota-onamdan birini giyohvand modda ta’sirida ko‘rmaganman"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 557,
+      "original": "Men hech qachon filmning qisqacha mazmunini ko'rmaganman, chunki uni to'liq ko'rishga dangasa bo'ldim.",
+      "propuesta": "Men hech qachon kinoni to‘liq ko‘rishga erinib, faqat qisqa mazmunini tomosha qilmaganman."
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    480
+    560
   ]
 }
 <!-- AUDIT-END -->
