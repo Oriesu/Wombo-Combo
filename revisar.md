@@ -276,7 +276,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "verdades": [
         [
           0,
-          89
+          177
         ]
       ]
     },
@@ -1353,12 +1353,145 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 88,
       "original": "你有冇經常對人哋撒嘅、關於自己嘅謊？",
       "propuesta": "有冇啲關於自己嘅大話你成日同人講？"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 91,
+      "original": "如果可以付錢回到過去某個時刻，你願意呀？幾多錢、邊個時刻、點解？",
+      "propuesta": "如果畀錢可以返去以前某個時刻，你會唔會畀？畀幾多、返去幾時同點解？"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 104,
+      "original": "你嘅搜索記錄入面最丟臉嘅內容可能係咩？",
+      "propuesta": "你嘅搜尋紀錄入面最瘀嘅嘢可能係咩？"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 115,
+      "original": "如果你唔小心將裸照發咗入班群或工作群，而且刪唔走，你會點算？",
+      "propuesta": "如果你唔小心將裸照 send 咗入班 group 或公司 group，而且刪唔走，你會點算？"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 118,
+      "original": "如果你嘅兄弟姐妹嘅另一半嚟撩你，你會點算？",
+      "propuesta": "如果你兄弟姊妹嘅另一半嚟溝你，你會點算？"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 120,
+      "original": "如果有人拎你最大嘅秘密勒索你10萬蚊，你會點算？",
+      "propuesta": "如果有人拎你最大嘅秘密勒索你9.5萬港幣（5.7萬人民幣／8.1萬澳門幣），你會點算？"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 122,
+      "original": "如果發現自己喺唔知情嘅情況下同二代表親瞓過，你會點算？",
+      "propuesta": "如果發現自己唔知情之下同遠房表親上過床，你會點算？"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 124,
+      "original": "如果有人畀你5萬蚊，要你喺100個人面前跳脫衣舞，你會點算？",
+      "propuesta": "如果有人畀你4.75萬港幣（2.85萬人民幣／4萬澳門幣），要你喺100個人面前跳 striptease，你會點算？"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 127,
+      "original": "如果第一次去岳父母/公婆家就將廁所堵咗，你會點算？",
+      "propuesta": "如果第一次去另一半父母屋企就塞咗個廁所，你會點算？"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 128,
+      "original": "你最希望邊個玩家安靜一陣子？",
+      "propuesta": "你最想邊個玩家收聲一陣？"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 133,
+      "original": "你覺得 ---- 寧願每句結尾都罵人，定係每句都打一個嗝？",
+      "propuesta": "你覺得 ---- 寧願每句結尾都鬧人，定係每句都打個嗝？"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 139,
+      "original": "你覺得現場邊個嘅最大、邊個嘅最小、邊個嘅最醜？",
+      "propuesta": "你覺得現場邊個條J最大、邊個最細、邊個最樣衰？"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 142,
+      "original": "如果畀你1000萬蚊，你會同另一半分手嗎？",
+      "propuesta": "如果畀你950萬港幣（570萬人民幣／810萬澳門幣），你會同另一半分手嗎？"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 159,
+      "original": "如果每同一個人親熱過就有10蚊，你而家買得起咩？",
+      "propuesta": "如果每同一個人熱吻過就有9.5港幣（5.7人民幣／8澳門幣），你而家買得起咩？"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 161,
+      "original": "畀你3000蚊，你願唔願意食一隻曱甴？最低幾多錢肯食？",
+      "propuesta": "畀你2,850港幣（1,700人民幣／2,400澳門幣），你肯唔肯食一隻曱甴？最少要幾多錢？"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 165,
+      "original": "你有冇睇色情片時畀抓過？",
+      "propuesta": "你有冇睇 AV 嗰陣畀人捉到過？"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 170,
+      "original": "你會喺沖涼時尿尿呀？",
+      "propuesta": "你會唔會沖涼嗰陣屙尿？"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 172,
+      "original": "畀你50萬蚊，你願唔願意將 ---- 塊面紋喺身上？",
+      "propuesta": "畀你47.5萬港幣（28.5萬人民幣／40萬澳門幣），你肯唔肯將 ---- 塊面紋喺身上？"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 174,
+      "original": "你會同性做愛呀？",
+      "propuesta": "你會唔會同同性做愛？"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 176,
+      "original": "你哋一齊去party：邊個最先瞓着，邊個會酒精中毒，邊個會同主人上床？",
+      "propuesta": "你哋一齊去 party：邊個最先瞓着，邊個會酒精中毒，邊個會同搞 party 嗰個上床？"
     }
   ],
   "siguiente": [
     "ios",
-    "verdades",
-    90
+    "retos",
+    0
   ]
 }
 <!-- AUDIT-END -->
