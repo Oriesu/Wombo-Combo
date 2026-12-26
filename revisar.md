@@ -266,7 +266,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "preferencias": [
         [
           0,
-          119
+          145
         ]
       ]
     },
@@ -958,12 +958,82 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 117,
       "original": "Penis rasmini tatuirovka qildirishmi yoki ex’ing ismini?",
       "propuesta": "Penis rasmini tatuirovka qildirishmi yoki sobiq sevgilingning ismini?"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "preferencias",
+      "indice": 120,
+      "original": "Ex’ingning yuzi sendami yoki uning tanasi?",
+      "propuesta": "Sobiq sevgilingning yuzi sendami yoki uning tanasi?"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "preferencias",
+      "indice": 123,
+      "original": "Faqat o'ylab topilgan maqollar orqali muloqot qilish kerakmi yoki barcha suhbatlaringiz bema'ni axloq bilan tugaydimi?",
+      "propuesta": "Faqat o‘ylab topilgan maqollar orqali gaplashishmi yoki har bir suhbating bema’ni xulosa bilan tugashimi?"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "preferencias",
+      "indice": 125,
+      "original": "Har doim issiq yostiq bilan uxlash kerakmi yoki sovunlaganda sizni haqorat qiladigan dush boshi bilan dush qabul qilish kerakmi?",
+      "propuesta": "Doim issiq yostiqda uxlashmi yoki sovunlanayotganingda seni haqorat qiladigan dush ostida yuvinishmi?"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "preferencias",
+      "indice": 128,
+      "original": "Har bir ish suhbatida dinozavr kostyumini kiyish yoki masxaraboz sifatida kiyingan har bir to'yga chiqish kerakmi?",
+      "propuesta": "Har ish suhbatiga dinozavr kiyimida borishmi yoki har bir to‘yga masxaraboz kiyimida kelishmi?"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "preferencias",
+      "indice": 129,
+      "original": "Bir aridek hasharot doim Oydek atrofingda aylanib yurishimi yoki har uydan chiqishda kalitingni otning anusidan olib chiqishingmi?",
+      "propuesta": "Bir qovoqari doim Oydek atrofingda aylanib yurishimi yoki har uydan chiqishda kalitingni otning anusidan olib chiqishingmi?"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "preferencias",
+      "indice": 131,
+      "original": "Burningda 6 sm qalin, uzilmaydigan bitta tuk bo‘lishimi yoki pitsani faqat shokolad kremi bilan yeyishmi?",
+      "propuesta": "Burningdan 6 sm uzun, qalin va uzilmaydigan tuk o‘sib turishimi yoki pitsani faqat shokolad kremi bilan yeyishmi?"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "preferencias",
+      "indice": 133,
+      "original": "Ishonchga to‘la, lekin hissiz munosabatmi yoki ehtirosli, lekin mutlaqo ishonchsiz munosabat?",
+      "propuesta": "Ishonchga to‘la, lekin hayajonsiz munosabatmi yoki ehtirosli, lekin mutlaqo ishonchsiz munosabatmi?"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "preferencias",
+      "indice": 135,
+      "original": "Do‘stlaring bilan dahshatli preliminariyalar yoki bobo-buving bilan ajoyib preliminariyalar?",
+      "propuesta": "Do‘stlaring bilan rasvo jinsiy erkalashlarmi yoki bobo-buving bilan ajoyib jinsiy erkalashlarmi?"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "preferencias",
+      "indice": 140,
+      "original": "Boshqalarni seks qilayotganini ko‘rishmi yoki ular seni ko‘rishimi?",
+      "propuesta": "Boshqalarning seks qilayotganini ko‘rishmi yoki sen seks qilayotganingda ular seni ko‘rishimi?"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "preferencias",
+      "indice": 143,
+      "original": "Pornosiz dunyodami yoki yiliga bir marta «Purga» bo‘ladigan dunyodami?",
+      "propuesta": "Pornosiz dunyoda yashashmi yoki yiliga bir marta «The Purge» bo‘ladigan dunyoda yashashmi?"
     }
   ],
   "siguiente": [
     "ios",
-    "preferencias",
-    120
+    "verdades",
+    0
   ]
 }
 <!-- AUDIT-END -->
