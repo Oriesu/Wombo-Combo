@@ -284,6 +284,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           177
         ]
+      ],
+      "retos": [
+        [
+          0,
+          79
+        ]
       ]
     },
     "non_ios": {}
@@ -1030,12 +1036,110 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 176,
       "original": "你们一起去派对：谁最先睡着，谁会酒精中毒，谁会和主人上床？",
       "propuesta": "你们一起去派对：谁最先睡着，谁会喝到酒精中毒昏迷，谁会跟派对的组织者上床？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "retos",
+      "indice": 4,
+      "original": "----、---- 和 ---- 各打你一下。",
+      "propuesta": "----、---- 和 ---- 各扇你一巴掌。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "retos",
+      "indice": 8,
+      "original": "其他玩家选一个袋子或背包，你猜里面5样东西。每猜错一样就轻拍一下后脑勺",
+      "propuesta": "其他玩家选一个袋子或背包，你猜里面5样东西。每猜错一样，你就挨一下后脑勺的轻拍"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "retos",
+      "indice": 21,
+      "original": "喝一杯醋 shot",
+      "propuesta": "一口干掉一小杯醋"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "retos",
+      "indice": 29,
+      "original": "其他每位玩家都可以任选你身体一个部位咬一下（别玩过头）",
+      "propuesta": "其他每位玩家都要任选你身体一个部位咬一下（别玩过头）"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "retos",
+      "indice": 30,
+      "original": "其他每位玩家都可以任选你身体一个部位拍一下，否则每人做与玩家人数相同数量的深蹲",
+      "propuesta": "其他每位玩家都要任选你身体一个部位拍一下，否则由你做深蹲，其他玩家有几个人，你就做几个。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "retos",
+      "indice": 31,
+      "original": "其他每位玩家都可以任选你身体一个部位舔一下（别玩过头）",
+      "propuesta": "其他每位玩家都要任选你身体一个部位舔一下（别玩过头）"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "retos",
+      "indice": 32,
+      "original": "把你最常用的聊天软件头像换成其他玩家选的照片，整晚不准换回去",
+      "propuesta": "把微信头像换成其他玩家选的照片，整晚不准换回去"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "retos",
+      "indice": 37,
+      "original": "打开社交平台，给刷到的第一张照片留言“太辣了🔥”",
+      "propuesta": "打开抖音，给刷到的第一条图文留言“太辣了🔥”"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "retos",
+      "indice": 41,
+      "original": "随机选一条社交平台动态，按大家指定的内容回复",
+      "propuesta": "随机选一条微信朋友圈动态，按大家指定的内容评论"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "retos",
+      "indice": 59,
+      "original": "打开社交媒体，给你看到的第一个非名人连续点赞5张照片",
+      "propuesta": "打开抖音，给刷到的第一个非名人的5条作品点赞"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "retos",
+      "indice": 65,
+      "original": "在聊天列表第一个私人对话里告白，不能是家人也不能是群聊",
+      "propuesta": "向微信聊天列表里的第一个联系人告白，家人和群聊不算"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "retos",
+      "indice": 67,
+      "original": "让 ---- 用你的社交账号发一条动态，直到游戏结束都不能删",
+      "propuesta": "让 ---- 用你的微信发一条朋友圈，直到游戏结束都不能删"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "retos",
+      "indice": 70,
+      "original": "让大家掐你、挠你痒20秒，或者干脆30秒。没得逃",
+      "propuesta": "让大家捏你、挠你痒20秒，或者干脆30秒。没得逃"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "retos",
+      "indice": 77,
+      "original": "把自己的名字倒着拼。出错就重新开始",
+      "propuesta": "从最后一个字母开始倒着拼出你名字的拼音。出错就重新开始"
     }
   ],
   "siguiente": [
     "ios",
     "retos",
-    0
+    80
   ]
 }
 <!-- AUDIT-END -->
