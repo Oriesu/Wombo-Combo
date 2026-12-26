@@ -3738,3 +3738,7 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 ### Tamazight Atlas Central (`tzm`)
 
 - Patrones a revisar: `Would you rather`, `I have never`, `Each team`, `Smokers drink`, `Pisces drink`, `Single people drink`, `stacken`, `excitin`, `kidnapped`, `tliaisoned`, `turn`, `foreign accent`, `glace cubes`, `hairs`, `arm`, `chicken`, `pregnant`, `bzzaf motion`, `tissit tameẓyant happens`, `lɛa2ila`. Mantener préstamos franceses o árabes asentados y términos juveniles reconocibles, no reemplazar por traducciones demasiado explicativas ni inventar equivalencias no atestiguadas.
+
+### Uigur (`ug`)
+
+- Revisar inserciones inglesas `slow motion`, `DM`, `Story`, `selfie`, `crush`, `push-up`, `squat`, `burpee`, `bartender`, `outfit`, `gymbro`, `piercing`, `relay`, `App`, `Notes`; usar formas naturales uigures o préstamos asentados según contexto. Revisar fragmentos cirílicos dentro de escritura árabe (p. ej. `ئاچып`). Conservar siglas, nombres de productos y títulos reconocibles cuando corresponda.
