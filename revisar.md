@@ -290,6 +290,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           113
         ]
+      ],
+      "yoNuncaFrases": [
+        [
+          0,
+          99
+        ]
       ]
     },
     "non_ios": {}
@@ -2030,12 +2036,180 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 101,
       "original": "第一隊按姓氏嘅英文拼寫字母順序排好隊就贏.",
       "propuesta": "第一隊按姓氏英文或拼音嘅字母順序排好隊就贏。"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "yoNuncaFrases",
+      "indice": 1,
+      "original": "我從來冇畀人講過我嗰度太小",
+      "propuesta": "從來冇人話過我嗰度太細"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "yoNuncaFrases",
+      "indice": 2,
+      "original": "我從來冇畀人講過我會打呼",
+      "propuesta": "從來冇人話過我會鼻鼾"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "yoNuncaFrases",
+      "indice": 6,
+      "original": "我絕對唔會親現場任何一個人",
+      "propuesta": "我絕對唔會錫現場任何一個人"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "yoNuncaFrases",
+      "indice": 7,
+      "original": "我絕對唔會親我右邊嘅玩家",
+      "propuesta": "我絕對唔會錫我右邊嘅玩家"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "yoNuncaFrases",
+      "indice": 24,
+      "original": "我從來都冇喺一個我完全唔知嘅話題嘅對話中點頭。",
+      "propuesta": "我從來冇喺人哋講啲我完全唔識嘅話題時扮明咁點頭。"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "yoNuncaFrases",
+      "indice": 26,
+      "original": "我從來都冇增加過字體大小或者邊距，令到作品顯得更長。",
+      "propuesta": "我從來冇將字體或者頁邊加大，令份功課睇落長啲。"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "yoNuncaFrases",
+      "indice": 34,
+      "original": "我從來都冇喺爭論嘅中間 Google 過啲嘢，只係為咗證明我講得啱。",
+      "propuesta": "我從來冇拗緊嘢嗰陣用 Google 或百度搵資料，純粹想證明自己啱。"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "yoNuncaFrases",
+      "indice": 35,
+      "original": "我從來冇上網搜過點撩人",
+      "propuesta": "我從來冇上網搵過點溝仔溝女"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "yoNuncaFrases",
+      "indice": 36,
+      "original": "我從來都冇喺完成一個系列之前搵過佢嘅結局。",
+      "propuesta": "我從來冇未追完一套劇就搵過佢嘅結局。"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "yoNuncaFrases",
+      "indice": 37,
+      "original": "我從來都冇喺我手上拎住部手機嘅時候搵過佢。",
+      "propuesta": "我從來冇明明拎住部手機仲周圍搵。"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "yoNuncaFrases",
+      "indice": 39,
+      "original": "我從來冇喺 Google 搜過自己嘅名字",
+      "propuesta": "我從來冇喺 Google 或百度搜過自己個名"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "yoNuncaFrases",
+      "indice": 41,
+      "original": "我從來冇喺戶外大便",
+      "propuesta": "我從來冇喺戶外屙屎"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "yoNuncaFrases",
+      "indice": 42,
+      "original": "我從來冇喺海邊大便",
+      "propuesta": "我從來冇喺沙灘屙屎"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "yoNuncaFrases",
+      "indice": 43,
+      "original": "我從來冇大便時畀馬桶水濺到",
+      "propuesta": "我從來冇屙屎嗰陣畀廁所水濺到"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "yoNuncaFrases",
+      "indice": 47,
+      "original": "我從來都冇改變過其他人播過嘅音樂，因為我認為我嘅音樂客觀上係更好。",
+      "propuesta": "我從來冇換走其他人播緊嘅音樂，因為我覺得自己嘅客觀上好聽啲。"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "yoNuncaFrases",
+      "indice": 48,
+      "original": "我從來都冇喺發現團入面冇人同意我嘅時候稍微改變過我嘅意見。",
+      "propuesta": "我從來冇發現成班人都唔同意我，就稍為改變自己嘅睇法。"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "yoNuncaFrases",
+      "indice": 49,
+      "original": "我從來都冇改過我嘅個人檔案相，期望有人睇到佢。",
+      "propuesta": "我從來冇為咗想某個人睇到而換過頭像。"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "yoNuncaFrases",
+      "indice": 54,
+      "original": "我從來冇為一個無效進球慶祝過",
+      "propuesta": "我從來冇慶祝過入球，點知原來唔算數"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "yoNuncaFrases",
+      "indice": 71,
+      "original": "我從來冇見過脫衣舞者",
+      "propuesta": "我從來冇識過 stripper"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "yoNuncaFrases",
+      "indice": 72,
+      "original": "我從來冇認真數過自己同幾多人搞過",
+      "propuesta": "我從來冇數過自己同幾多人熱吻過"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "yoNuncaFrases",
+      "indice": 86,
+      "original": "我從來冇喺網上偷睇人哋資料時手滑讚咗舊照片",
+      "propuesta": "我從來冇 stalk 人嗰陣手滑 like 咗張舊相"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "yoNuncaFrases",
+      "indice": 91,
+      "original": "我從來冇為咗慳20蚊停車費，兜幾個圈去搵位。",
+      "propuesta": "我從來冇為咗慳19港幣（11.5人民幣／16澳門幣）停車費，兜幾個圈搵免費車位。"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "yoNuncaFrases",
+      "indice": 92,
+      "original": "我從來冇欠人少過20蚊，仲暗暗希望對方唔記得。",
+      "propuesta": "我從來冇欠人少過19港幣（11.5人民幣／16澳門幣），仲暗暗希望對方唔記得。"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "yoNuncaFrases",
+      "indice": 97,
+      "original": "我從來冇見到隻狗喺街度屙屎，但最後冇執",
+      "propuesta": "我從來冇由得自己隻狗喺街度屙屎但唔執"
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    0
+    100
   ]
 }
 <!-- AUDIT-END -->
