@@ -286,6 +286,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           177
         ]
+      ],
+      "retos": [
+        [
+          0,
+          251
+        ]
       ]
     },
     "non_ios": {}
@@ -892,11 +898,193 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 176,
       "original": "你们一起去派对：谁最先睡着，谁会酒精中毒，谁会和主人上床？",
       "propuesta": "你们一起去派对：谁最先睡着，谁会喝到酒精中毒昏迷，谁会跟派对的组织者上床？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "retos",
+      "indice": 4,
+      "original": "----、---- 和 ---- 各打你一下。",
+      "propuesta": "----、---- 和 ---- 各扇你一巴掌。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "retos",
+      "indice": 8,
+      "original": "其他玩家选一个袋子或背包，你猜里面5样东西。每猜错一样就轻拍一下后脑勺",
+      "propuesta": "其他玩家选一个袋子或背包，你猜里面5样东西。每猜错一样，你就挨一下后脑勺的轻拍"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "retos",
+      "indice": 21,
+      "original": "喝一 shot醋",
+      "propuesta": "一口干掉一小杯醋"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "retos",
+      "indice": 29,
+      "original": "其他每位玩家都可以任选你身体一个部位咬一下（别玩过头）",
+      "propuesta": "其他每位玩家都要任选你身体一个部位咬一下（别玩过头）"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "retos",
+      "indice": 30,
+      "original": "其他每位玩家都可以任选你身体一个部位拍一下，否则每人做与玩家人数相同数量的深蹲",
+      "propuesta": "其他每位玩家都要任选你身体一个部位拍一下，否则由你做深蹲，其他玩家有几个人，你就做几个。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "retos",
+      "indice": 31,
+      "original": "其他每位玩家都可以任选你身体一个部位舔一下（别玩过头）",
+      "propuesta": "其他每位玩家都要任选你身体一个部位舔一下（别玩过头）"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "retos",
+      "indice": 70,
+      "original": "让大家掐你、挠你痒20秒，或者干脆30秒。没得逃",
+      "propuesta": "让大家捏你、挠你痒20秒，或者干脆30秒。没得逃"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "retos",
+      "indice": 77,
+      "original": "把自己的名字倒着拼。出错就重新开始",
+      "propuesta": "从最后一个字母倒着拼出自己的名字"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "retos",
+      "indice": 89,
+      "original": "接下来2轮，你和正对面的玩家互相替对方做挑战",
+      "propuesta": "接下来2轮，你和正对面的玩家都要完成两个人抽到的所有挑战"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "retos",
+      "indice": 104,
+      "original": "这一轮只要有人叫你吐，你都要吐进同一个容器里",
+      "propuesta": "这一轮只要有玩家叫你吐口水，你都必须吐在同一个容器里"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "retos",
+      "indice": 107,
+      "original": "大家选一张照片发到你的社交动态，保留到游戏结束",
+      "propuesta": "大家选一张照片发到你的 Instagram 限时动态，保留到游戏结束"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "retos",
+      "indice": 113,
+      "original": "选两个人来一个三人吻",
+      "propuesta": "选两个人，和他们来一个三人吻"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "retos",
+      "indice": 121,
+      "original": "给 WhatsApp 最近聊天列表里的第3个人发消息约性",
+      "propuesta": "给 WhatsApp 聊天列表里的第3个人发消息：要不要做爱？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "retos",
+      "indice": 122,
+      "original": "让其他人选一个私人 Instagram 账号，你发关注请求。游戏结束前对方接受的话，指定一个人表演模仿",
+      "propuesta": "让其他人选一个私密 Instagram 账号，你发关注请求。游戏结束前对方接受的话，指定一个人表演模仿"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "retos",
+      "indice": 127,
+      "original": "发消息给前任说你想他",
+      "propuesta": "给前任发消息说你想念对方"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "retos",
+      "indice": 128,
+      "original": "给前任发‘我得衣原体了’",
+      "propuesta": "给前任发‘我感染了衣原体’"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "retos",
+      "indice": 150,
+      "original": "拿你找到的第一个物品，假装对它自慰10秒",
+      "propuesta": "拿你找到的第一个物品，假装给它打飞机10秒"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "retos",
+      "indice": 163,
+      "original": "模仿鸡",
+      "propuesta": "模仿母鸡"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "retos",
+      "indice": 178,
+      "original": "抛硬币。正面：你脱一件。反面：你指定任意玩家脱一件",
+      "propuesta": "抛硬币。正面：你脱一件。反面：你帮任意一名玩家脱一件"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "retos",
+      "indice": 180,
+      "original": "站起来扮丘比特，向你选的两名玩家射箭。他们必须亲一下",
+      "propuesta": "站起来扮丘比特，向你选的两名玩家射箭。他们必须互相亲一下"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "retos",
+      "indice": 186,
+      "original": "打给联系人里第一个名字拼音以 M 开头的人（妈妈不算），然后唱《Happy Birthday》。完成的话指定一名玩家唱另一首歌",
+      "propuesta": "打给联系人里第一个名字以 M 开头的人（妈妈不算），然后给对方唱《Happy Birthday》。完成的话指定一名玩家唱另一首歌"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "retos",
+      "indice": 201,
+      "original": "和右边玩家贴身磨蹭",
+      "propuesta": "和右边玩家贴着身体扭屁股跳舞"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "retos",
+      "indice": 212,
+      "original": "只穿内裤，跑",
+      "propuesta": "只穿内衣裤，跑！"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "retos",
+      "indice": 217,
+      "original": "让另一名玩家打你一下",
+      "propuesta": "挨另一名玩家一巴掌"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "retos",
+      "indice": 237,
+      "original": "这一轮每句话结尾都加“鸡巴”",
+      "propuesta": "这一轮每句话结尾都加上‘bro’"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "retos",
+      "indice": 251,
+      "original": "倒霉了吧：做####个波比跳",
+      "propuesta": "倒霉了吧：做 #### 个波比跳"
     }
   ],
   "siguiente": [
     "ios",
-    "retos",
+    "equipos",
     0
   ]
 }
