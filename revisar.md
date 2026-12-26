@@ -366,6 +366,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           128
         ]
+      ],
+      "beber": [
+        [
+          0,
+          87
+        ]
       ]
     }
   },
@@ -3463,11 +3469,53 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 118,
       "original": "兩隊輪流說出臨時取消晚上出去玩的藉口。最先重複或想不出新藉口的隊伍輸掉本輪。",
       "propuesta": "兩隊輪流說出取消約會或聚會的藉口。重複或想不出新藉口的隊伍輸掉本輪。"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "beber",
+      "indice": 8,
+      "original": "最矮的人喝：好東西都是小包裝",
+      "propuesta": "最矮的人喝：濃縮的都是精華"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "beber",
+      "indice": 15,
+      "original": "現在最缺性的人喝",
+      "propuesta": "最飢渴、最想做愛的人喝"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "beber",
+      "indice": 16,
+      "original": "最近剛分手的人喝",
+      "propuesta": "最近一次分手離現在最近的人喝"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "beber",
+      "indice": 51,
+      "original": "今天想做愛的人喝。如果你覺得真的有機會發生，再喝2口",
+      "propuesta": "今天想做愛的人喝。如果你覺得真的有機會發生，就喝2口"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "beber",
+      "indice": 61,
+      "original": "有穿孔的人喝",
+      "propuesta": "身上有穿孔飾品的人喝"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "beber",
+      "indice": 75,
+      "original": "黑髮玩家喝",
+      "propuesta": "深色頭髮的玩家喝"
     }
   ],
   "siguiente": [
     "non_ios",
-    "beber",
+    "yoNuncaFrases",
     0
   ]
 }
