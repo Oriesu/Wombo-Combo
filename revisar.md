@@ -256,7 +256,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          319
+          413
         ]
       ]
     },
@@ -885,12 +885,96 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 319,
       "original": "Sọ ibi mẹ́ta tí o lè tutù tàbí rọ̀",
       "propuesta": "Sọ ibi mẹ́ta tí o lè mú kí kòfẹ́ rẹ tutù"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "challenges123",
+      "indice": 332,
+      "original": "Dárúkọ ìṣàfilọ́lẹ̀ mẹ́ta tí o máa ṣí lẹ́sẹ̀kẹsẹ̀ tí o bá jí",
+      "propuesta": "Dárúkọ app mẹ́ta tí o máa ṣí lẹ́sẹ̀kẹsẹ̀ tí o bá jí"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "challenges123",
+      "indice": 337,
+      "original": "Sọ ohun mẹ́ta tí o kọ́ láti inú ètò tẹlifíṣọ̀n ìgbésí-ayé",
+      "propuesta": "Sọ ohun mẹ́ta tí o kọ́ láti inú wíwo reality show"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "challenges123",
+      "indice": 339,
+      "original": "Sọ ohun mẹ́ta tí o lè ṣe ní àkókò kan náà tí o ń ní ìbálòpọ̀",
+      "propuesta": "Sọ ohun mẹ́ta tí o lè ṣe nígbà tí o ń bálòpọ̀"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "challenges123",
+      "indice": 349,
+      "original": "Sọ ohun mẹ́ta tó lè rọ́pò viaṣọ ọmútor",
+      "propuesta": "Sọ ohun mẹ́ta tó lè rọ́pò vibrator"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "challenges123",
+      "indice": 356,
+      "original": "Dárúkọ aṣọ ìfarahàn ìbálòpọ̀ mẹ́ta",
+      "propuesta": "Dárúkọ aṣọ ìfarahàn mẹ́ta tó lè ru ìfẹ́ ìbálòpọ̀"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "challenges123",
+      "indice": 378,
+      "original": "Dárúkọ ètò tẹlifíṣọ̀n ìgbésí-ayé mẹ́ta tí o máa dáàbò bo pé 'kì í ṣe eré asán'",
+      "propuesta": "Dárúkọ reality show mẹ́ta tí o máa dáàbò bo pé ‘kì í ṣe eré asán’"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "challenges123",
+      "indice": 386,
+      "original": "Sọ ìdí mẹ́ta láti bo ẹ̀yà ìbímọ rẹ pẹ̀lú obe Caesar",
+      "propuesta": "Sọ ìdí mẹ́ta láti fi obe Caesar bo kòfẹ́ rẹ"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "challenges123",
+      "indice": 392,
+      "original": "Sọ àmì mẹ́ta pé kòfẹ́ rẹ kékeré",
+      "propuesta": "Sọ àmì mẹ́ta pé kòfẹ́ ọkùnrin kan kéré"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "challenges123",
+      "indice": 393,
+      "original": "Sọ àmì mẹ́ta pé kòfẹ́ rẹ tóbi gan-an",
+      "propuesta": "Sọ àmì mẹ́ta pé kòfẹ́ ọkùnrin kan tóbi gan-an"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "challenges123",
+      "indice": 394,
+      "original": "Dárúkọ jara mẹ́ta tí o fẹ́ gbé nínú ayé wọn",
+      "propuesta": "Dárúkọ jara eré mẹ́ta tí o fẹ́ gbé nínú ayé wọn"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "challenges123",
+      "indice": 404,
+      "original": "Sọ ẹ̀yà ara rẹ mẹ́ta tí o kì í fọ́ dáadáa",
+      "propuesta": "Sọ ẹ̀yà ara mẹ́ta tí o kì í fọ́ lọ́pọ̀ ìgbà"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "challenges123",
+      "indice": 406,
+      "original": "Dárúkọ ètò mẹ́ta tó dára jù nígbà ọmọde rẹ",
+      "propuesta": "Dárúkọ ètò tẹlifíṣọ̀n mẹ́ta tó dára jù nígbà tí o wà ní kékeré"
     }
   ],
   "siguiente": [
     "ios",
-    "challenges123",
-    320
+    "quienMasProbableFrases",
+    0
   ]
 }
 <!-- AUDIT-END -->
