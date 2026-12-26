@@ -1353,23 +1353,23 @@
     },
     {
       "locale": "kaa_AF",
-      "case": "minority_common",
+      "case": "own_catalog",
       "status": "applied",
       "previous_ui_language": "en",
       "previous_json": "fa_AF",
-      "json": "fa_AF",
-      "arb": "fa",
-      "note": "Small community, little evidence of Latin orthography suitability; approved Dari local fallback."
+      "json": "kaa",
+      "arb": "kaa",
+      "note": "Use the dedicated language or script interface and game catalog through normal fallback, regardless of the host country."
     },
     {
       "locale": "kaa_IR",
-      "case": "minority_common",
+      "case": "own_catalog",
       "status": "applied",
       "previous_ui_language": "en",
       "previous_json": "fa_IR",
-      "json": "fa_IR",
-      "arb": "fa",
-      "note": "Small community, little evidence of Latin orthography suitability; approved Persian local fallback."
+      "json": "kaa",
+      "arb": "kaa",
+      "note": "Use the dedicated language or script interface and game catalog through normal fallback, regardless of the host country."
     },
     {
       "locale": "kaa_TR",
@@ -1603,13 +1603,13 @@
     },
     {
       "locale": "ks_PK",
-      "case": "minority_common",
+      "case": "own_catalog",
       "status": "applied",
       "previous_ui_language": "en",
       "previous_json": "ur",
-      "json": "ur",
-      "arb": "ur",
-      "note": "Kashmiri is a minority language in Pakistan; ks currently targets India, Urdu is the common official fallback."
+      "json": "ks",
+      "arb": "ks",
+      "note": "Use the dedicated language or script interface and game catalog through normal fallback, regardless of the host country."
     },
     {
       "locale": "ksh_DE",
@@ -1923,13 +1923,13 @@
     },
     {
       "locale": "ln_AO",
-      "case": "minority_common",
+      "case": "own_catalog",
       "status": "applied",
       "previous_ui_language": "en",
       "previous_json": "pt_AFRICA",
-      "json": "pt_AFRICA",
-      "arb": "pt",
-      "note": "Lingala is a minority/secondary lingua franca in northern Angola; existing ln is Congo-specific, while Portuguese is Angola’s country-wide language."
+      "json": "ln",
+      "arb": "ln",
+      "note": "Use the dedicated language or script interface and game catalog through normal fallback, regardless of the host country."
     },
     {
       "locale": "lrc_IR",
@@ -2133,13 +2133,13 @@
     },
     {
       "locale": "mnw_TH",
-      "case": "minority_common",
+      "case": "own_catalog",
       "status": "applied",
       "previous_ui_language": "en",
       "previous_json": "th",
-      "json": "th",
-      "arb": "th",
-      "note": "Historical Thai Mon have assimilated to Thai; Thai default, migrants can manually select Mon with its dedicated UI."
+      "json": "mnw",
+      "arb": "mnw",
+      "note": "Use the dedicated language or script interface and game catalog through normal fallback, regardless of the host country."
     },
     {
       "locale": "mrd_NP",
@@ -3103,13 +3103,13 @@
     },
     {
       "locale": "ug_AF",
-      "case": "minority_common",
+      "case": "own_catalog",
       "status": "applied",
       "previous_ui_language": "en",
       "previous_json": "fa_AF",
-      "json": "fa_AF",
-      "arb": "fa",
-      "note": "Small Afghan Uyghur community; approved local Dari fallback; own Uyghur block selectable."
+      "json": "ug",
+      "arb": "ug",
+      "note": "Use the dedicated language or script interface and game catalog through normal fallback, regardless of the host country."
     },
     {
       "locale": "ug_Cyrl_KZ",
@@ -3123,13 +3123,13 @@
     },
     {
       "locale": "ug_Cyrl_MN",
-      "case": "minority_common",
+      "case": "own_catalog",
       "status": "applied",
       "previous_ui_language": "en",
       "previous_json": "mn_MN",
-      "json": "mn_MN",
-      "arb": "mn",
-      "note": "Small Uyghur community; approved local Mongolian fallback; own Cyrillic block selectable."
+      "json": "ug_Cyrl",
+      "arb": "ug_Cyrl",
+      "note": "Use the dedicated language or script interface and game catalog through normal fallback, regardless of the host country."
     },
     {
       "locale": "umb_AO",
@@ -3665,45 +3665,8 @@
     "zgh"
   ],
   "dedicated_language_fallback": {
-    "rule": "Existing dedicated interface languages use their own generic or script/region game block when no matching JSON exists; preserve separately reviewed explicit minority-common-language routes. English never routes to a non-English JSON.",
-    "preserved_explicit_minority_routes": [
-      {
-        "locale": "kaa_AF",
-        "json": "fa_AF",
-        "arb": "fa"
-      },
-      {
-        "locale": "ug_AF",
-        "json": "fa_AF",
-        "arb": "fa"
-      },
-      {
-        "locale": "kaa_IR",
-        "json": "fa_IR",
-        "arb": "fa"
-      },
-      {
-        "locale": "ug_Cyrl_MN",
-        "json": "mn_MN",
-        "arb": "mn"
-      },
-      {
-        "locale": "ln_AO",
-        "json": "pt_AFRICA",
-        "arb": "pt"
-      },
-      {
-        "locale": "mnw_TH",
-        "json": "th",
-        "arb": "th"
-      },
-      {
-        "locale": "ks_PK",
-        "json": "ur",
-        "arb": "ur"
-      }
-    ],
-    "removed_cross_language_content_route_count": 166,
+    "rule": "Locales with a dedicated interface and game language use their own generic or script/region fallback. Minority-common-language routes are only for languages without their own interface and game catalog. English never routes to a non-English JSON.",
+    "removed_cross_language_content_route_count": 173,
     "removed_english_cross_language_route_count": 56
   }
 }

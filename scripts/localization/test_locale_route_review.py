@@ -54,12 +54,17 @@ class LocaleRouteReviewTests(unittest.TestCase):
         for tag, game in games.items():
             language = tag.split("_")[0]
             target = aliases.get(game, game.split("_")[0])
-            route = routed_locale(tag, ui)
-            if language in owners and language != target:
-                self.assertIsNotNone(route, (tag, game))
-                self.assertEqual(route.split("_")[0], target, (tag, game))
+            if language in owners:
+                self.assertEqual(language, target, (tag, game))
             if language == "en":
                 self.assertEqual(target, "en", tag)
+        for tag, arb in ui.items():
+            language = tag.split("_")[0]
+            if language in owners:
+                self.assertEqual(language, arb.split("_")[0], (tag, arb))
+        for tag in ("kaa_AF", "kaa_IR", "ug_AF", "ug_Cyrl_MN", "ln_AO", "mnw_TH", "ks_PK"):
+            self.assertNotIn(tag, games)
+            self.assertNotIn(tag, ui)
         self.assertNotIn("de_CA", games)
         self.assertNotIn("en_MV", games)
 

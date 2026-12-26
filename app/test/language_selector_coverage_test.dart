@@ -61,7 +61,10 @@ void main() {
       'en_MV': ('en', 'en_world'), 'en_AR': ('en', 'en_world'),
       'en_DE': ('en', 'en_world'), 'en_CN': ('en', 'en_world'),
       'en_CA': ('en_CA', 'en_NA'), 'en_NZ': ('en', 'en_AU_NZ'),
-      'za': ('za', 'za'), 'za_CN': ('za', 'za')
+      'za': ('za', 'za'), 'za_CN': ('za', 'za'),
+      'kaa_AF': ('kaa', 'kaa'), 'kaa_IR': ('kaa', 'kaa'),
+      'ug_AF': ('ug', 'ug'), 'ug_Cyrl_MN': ('ug_Cyrl', 'ug_Cyrl'),
+      'ln_AO': ('ln', 'ln'), 'mnw_TH': ('mnw', 'mnw'), 'ks_PK': ('ks', 'ks')
     };
     for (final entry in expected.entries) {
       final locale = SystemLocaleResolver.localeFromTag(entry.key);
