@@ -278,7 +278,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          239
+          251
         ]
       ]
     },
@@ -1495,12 +1495,33 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 239,
       "original": "Sendan eng uzoq o‘yinchining yonidagi bo‘sh stakanga buyum tushirish uchun 3 urinish bor",
       "propuesta": "Sendan eng uzoqdagi o‘yinchi yonidagi bo‘sh stakanga buyumni otib tushirish uchun 3 ta imkoning bor"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 240,
+      "original": "Bir raund ichida boshqa o‘yinchi bilan kulgili suratga tush. Guruh surat mukofotga loyiqmi, hal qilsin",
+      "propuesta": "Bir raund ichida boshqa o‘yinchi bilan kulgili suratga tush. Guruh surat mukofotga loyiqmi-yo‘qmi, hal qilsin"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 249,
+      "original": "Xohlagan odaming bilan 5 daqiqa yolg‘iz qol — yoki kerak deb bilganingcha",
+      "propuesta": "Xohlagan odaming bilan 5 daqiqa yolg‘iz qol (yoki qancha kerak deb bilsang, shuncha)"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 251,
+      "original": "Tamom bo‘lding: #### burpi qil",
+      "propuesta": "Bo‘pti, chidash kerak: #### ta burpi qil"
     }
   ],
   "siguiente": [
     "ios",
-    "retos",
-    240
+    "equipos",
+    0
   ]
 }
 <!-- AUDIT-END -->
