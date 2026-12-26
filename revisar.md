@@ -290,7 +290,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          419
+          519
         ]
       ]
     },
@@ -2396,12 +2396,117 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 416,
       "original": "Tôi chưa bao giờ ăn cắp thứ trị giá hơn 1,3 triệu ₫.",
       "propuesta": "Tôi chưa bao giờ ăn cắp thứ trị giá hơn 600.000 đồng."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 424,
+      "original": "Tôi chưa bao giờ ra khỏi nhà khi mặc áo trái.",
+      "propuesta": "Tôi chưa bao giờ ra khỏi nhà với quần áo mặc trái."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 433,
+      "original": "Tôi chưa bao giờ nhận lời đe dọa giết.",
+      "propuesta": "Tôi chưa bao giờ bị dọa giết."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 441,
+      "original": "Tôi chưa bao giờ ngoại tình hoặc bị ngoại tình.",
+      "propuesta": "Tôi chưa bao giờ cắm sừng ai hoặc bị cắm sừng."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 457,
+      "original": "Tôi chưa bao giờ thổi trên thiết bị điện tử như một phương pháp sửa chữa chính thức.",
+      "propuesta": "Tôi chưa bao giờ thổi vào thiết bị điện tử như thể đó là cách sửa chữa chính thống."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 461,
+      "original": "Tôi chưa bao giờ đăng gì lên mạng xã hội chỉ để người mình thích trả lời.",
+      "propuesta": "Tôi chưa bao giờ đăng gì lên mạng chỉ để crush trả lời."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 462,
+      "original": "Tôi chưa bao giờ tải lên một câu chuyện và tôi đã kiểm tra nhiều lần xem ai đã xem nó.",
+      "propuesta": "Tôi chưa bao giờ đăng story rồi kiểm tra đi kiểm tra lại xem ai đã xem."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 468,
+      "original": "Tôi chưa bao giờ có tưởng tượng về chủ chiếc điện thoại này.",
+      "propuesta": "Tôi chưa bao giờ có tưởng tượng tình dục về chủ chiếc điện thoại này."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 471,
+      "original": "Tôi chưa bao giờ có hoặc ở với người có dương vật dài hơn 15 cm.",
+      "propuesta": "Tôi chưa bao giờ có dương vật dài hơn 15 cm hoặc qua đêm với người có dương vật dài hơn 15 cm."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 480,
+      "original": "Tôi chưa bao giờ bị cơn mệt sau say.",
+      "propuesta": "Tôi chưa bao giờ bị đau đầu, mệt mỏi sau một trận say."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 495,
+      "original": "Tôi chưa bao giờ phê nặng đến mức bị ốm thật.",
+      "propuesta": "Tôi chưa bao giờ phê đến mức thấy rất khó chịu trong người."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 499,
+      "original": "Tôi chưa bao giờ thích anh/chị/em của bạn.",
+      "propuesta": "Tôi chưa bao giờ crush anh/chị/em của bạn mình."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 500,
+      "original": "Tôi chưa bao giờ thích giáo viên.",
+      "propuesta": "Tôi chưa bao giờ crush giáo viên."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 501,
+      "original": "Tôi chưa bao giờ có một người bạn mà tôi ngủ cùng dù hai đứa không phải là một cặp.",
+      "propuesta": "Tôi chưa bao giờ có FWB."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 507,
+      "original": "Tôi chưa bao giờ tranh cãi chung sống về việc ai sẽ đổ rác.",
+      "propuesta": "Tôi chưa bao giờ cãi nhau với người sống chung về việc ai phải đổ rác."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 510,
+      "original": "Tôi chưa bao giờ có danh sách phát có tên mà tôi sẽ xấu hổ khi đưa ra.",
+      "propuesta": "Tôi chưa bao giờ có playlist với cái tên khiến mình ngại cho người khác xem."
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    420
+    520
   ]
 }
 <!-- AUDIT-END -->
