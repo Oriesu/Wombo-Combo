@@ -826,7 +826,7 @@ class AchievementService extends ChangeNotifier {
     return discovered;
   }
 
-  Set<int> _decodePoolIndices(String poolKey, String raw, int length) => decodeAchievementIndexSet(raw, length + 1)
+  Set<int> _decodePoolIndices(String poolKey, String raw, int length) => decodeAchievementIndexSet(raw, promptStorageLength(poolKey, length))
     .map((index) => promptIndexFromStorage(poolKey, index)).whereType<int>().where((index) => index < length).toSet();
 
   String _encodedDiscovered(String poolKey, Set<int> discovered) =>

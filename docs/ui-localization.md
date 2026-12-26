@@ -1,6 +1,6 @@
 # UI localization
 
-The applications share 125 base UI ARB catalogs, including regional and script variants. Android, Android Legacy and Web also use 125 drinking-label supplements for those same locale identifiers. The 227 game-data JSON catalogs per application are separate cultural content blocks for adapting references in game prompts. Neither catalog count is a count of independent languages.
+The applications share 125 base UI ARB catalogs, including regional and script variants. Android, Android Legacy and Web also use 125 drinking-label supplements for those same locale identifiers. The 229 game-data JSON catalogs per application are separate cultural content blocks for adapting references in game prompts. Neither catalog count is a count of independent languages.
 
 ## Catalog architecture
 

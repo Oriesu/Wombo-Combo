@@ -12,7 +12,7 @@ void main() {
     final manifest = await AssetManifest.loadFromAssetBundle(rootBundle);
     final keys = manifest.listAssets().where((key) => key.startsWith('packages/wombo_combo_assets')).toSet();
     expect(keys.length, __ASSET_COUNT__);
-    expect(keys.where((key) => key.startsWith('packages/__CATALOG_PACKAGE__/i18n/game_data_')).length, 227);
+    expect(keys.where((key) => key.startsWith('packages/__CATALOG_PACKAGE__/i18n/game_data_')).length, 229);
     expect(keys.where((key) => key.startsWith('packages/__OTHER_CATALOG_PACKAGE__/i18n/')), isEmpty);
     expect(keys.where((key) => key.startsWith('packages/__OTHER_ICON_PACKAGE__/')), isEmpty);
     expect(keys.where((key) => key.startsWith('packages/wombo_combo_assets_native/')).length, __NATIVE_COUNT__);

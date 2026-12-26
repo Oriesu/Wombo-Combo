@@ -8,6 +8,13 @@ const teamsRemainingKey = 'shared_prompt_pool_remaining_v4_equipos';
 
 const retiredIosTruthIndex = 175;
 
+List<int> _retiredPromptIndices(String poolKey) => switch (poolKey) {
+  PromptPoolKeys.verdades => usesIosTarget ? const [21, 27, retiredIosTruthIndex] : const [21, 27],
+  PromptPoolKeys.quienMasProbableFrases => const [68],
+  PromptPoolKeys.retos => usesIosTarget ? const [193] : const [218],
+  _ => const []
+};
+
 Future<Set<int>> upgradedTeamsPending(Iterable<int> oldIds, Future<String?> Function(String key) readFlag) async {
   final old = oldIds.where((id) => id >= 0 && id < teamsPreviousLength).toSet();
   final pending = {for (var i = 0; i < teamsNewGameCount; i++) teamsPreviousLength + i};
@@ -28,16 +35,16 @@ Future<Set<int>> upgradedTeamsPending(Iterable<int> oldIds, Future<String?> Func
   return pending;
 }
 
-bool isRetiredPromptIndex(String poolKey, int storedIndex) =>
-    usesIosTarget && poolKey == PromptPoolKeys.verdades && storedIndex == retiredIosTruthIndex;
+bool isRetiredPromptIndex(String poolKey, int storedIndex) => _retiredPromptIndices(poolKey).contains(storedIndex);
 
 int? promptIndexFromStorage(String poolKey, int index) {
   if (poolKey == PromptPoolKeys.equipos && index >= teamsNewGameStart) {
     if (index < teamsPreviousLength) return index + teamsNewGameCount;
     if (index < teamsPreviousLength + teamsNewGameCount) return teamsNewGameStart + index - teamsPreviousLength;
   }
-  if (isRetiredPromptIndex(poolKey, index)) return null;
-  return usesIosTarget && poolKey == PromptPoolKeys.verdades && index > retiredIosTruthIndex ? index - 1 : index;
+  final retired = _retiredPromptIndices(poolKey);
+  if (retired.contains(index)) return null;
+  return index - retired.where((id) => id < index).length;
 }
 
 int promptIndexForStorage(String poolKey, int index) {
@@ -45,5 +52,11 @@ int promptIndexForStorage(String poolKey, int index) {
     if (index < teamsNewGameStart + teamsNewGameCount) return teamsPreviousLength + index - teamsNewGameStart;
     return index - teamsNewGameCount;
   }
-  return usesIosTarget && poolKey == PromptPoolKeys.verdades && index >= retiredIosTruthIndex ? index + 1 : index;
+  var stored = index;
+  for (final retired in _retiredPromptIndices(poolKey)) {
+    if (stored >= retired) stored++;
+  }
+  return stored;
 }
+
+int promptStorageLength(String poolKey, int length) => length + _retiredPromptIndices(poolKey).length;

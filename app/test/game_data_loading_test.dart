@@ -58,15 +58,53 @@ void main() {
     expect(logic.boardConfig.any((cell) => cell.type.name == 'drinkAction'), !usesIosTarget);
   });
 
-  test('removing the iOS truth preserves the identity of stored indices', () async {
+  test('retired duplicate prompts preserve the identity of all remaining stored indices', () async {
     await GameData.loadForLocale(const Locale('es', 'ES'));
-    const key = PromptPoolKeys.verdades;
-    expect(promptIndexFromStorage(key, 174), 174);
-    expect(promptIndexFromStorage(key, 175), usesIosTarget ? null : 175);
-    expect(promptIndexFromStorage(key, 176), usesIosTarget ? 175 : 176);
-    expect(promptIndexForStorage(key, 175), usesIosTarget ? 176 : 175);
-    expect(promptIndexFromStorage(PromptPoolKeys.retos, 175), 175);
-    expect(GameData.verdades.length, usesIosTarget ? 180 : 183);
+    final retired = <String, List<int>>{
+      PromptPoolKeys.verdades: [21, 27, if (usesIosTarget) 175],
+      PromptPoolKeys.quienMasProbableFrases: [68],
+      PromptPoolKeys.retos: [usesIosTarget ? 193 : 218]
+    };
+    final lengths = <String, int>{
+      PromptPoolKeys.verdades: usesIosTarget ? 178 : 181,
+      PromptPoolKeys.quienMasProbableFrases: 133,
+      PromptPoolKeys.retos: usesIosTarget ? 251 : 283
+    };
+    expect(GameData.verdades.length, lengths[PromptPoolKeys.verdades]);
+    expect(GameData.quienMasProbableFrases.length, lengths[PromptPoolKeys.quienMasProbableFrases]);
+    expect(GameData.retos.length, lengths[PromptPoolKeys.retos]);
+    for (final entry in lengths.entries) {
+      final key = entry.key, length = entry.value;
+      final removed = retired[key]!;
+      final storedLength = length + removed.length;
+      expect(promptStorageLength(key, length), storedLength);
+      var next = 0;
+      for (var index = 0; index < storedLength; index++) {
+        expect(isRetiredPromptIndex(key, index), removed.contains(index));
+        if (removed.contains(index)) {
+          expect(promptIndexFromStorage(key, index), isNull);
+        } else {
+          expect(promptIndexFromStorage(key, index), next);
+          expect(promptIndexForStorage(key, next), index);
+          next++;
+        }
+      }
+      expect(next, length);
+    }
+  });
+
+  test('Serbian and Manipuri scripts load their own game content', () async {
+    final variants = <Locale, String>{
+      const Locale('sr'): 'sr_Cyrl',
+      const Locale.fromSubtags(languageCode: 'sr', scriptCode: 'Cyrl', countryCode: 'RS'): 'sr_Cyrl',
+      const Locale.fromSubtags(languageCode: 'sr', scriptCode: 'Latn', countryCode: 'RS'): 'sr',
+      const Locale.fromSubtags(languageCode: 'mni', scriptCode: 'Mtei', countryCode: 'IN'): 'mni_Mtei',
+      const Locale.fromSubtags(languageCode: 'mni', scriptCode: 'Beng', countryCode: 'IN'): 'mni'
+    };
+    for (final entry in variants.entries) {
+      await GameData.loadForLocale(entry.key);
+      expect(GameData.loadedLocale, entry.value);
+    }
   });
 
   test('Impostor achievements and the game share the effective vocabulary', () async {
@@ -83,7 +121,7 @@ void main() {
     final raw = await rootBundle.loadString(appAssetKey('assets/i18n/game_data_es_ES.json'));
     final catalog = jsonDecode(raw) as Map<String, dynamic>;
     final expected = (catalog['retos'] as List<dynamic>).cast<String>().toList();
-    expect(expected.length, usesIosTarget ? 252 : 284);
+    expect(expected.length, usesIosTarget ? 251 : 283);
     await GameData.loadForLocale(const Locale('es', 'ES'));
     expect(GameData.retos, orderedEquals(expected));
   });
