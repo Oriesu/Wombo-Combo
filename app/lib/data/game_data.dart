@@ -1,7 +1,7 @@
 import 'dart:convert';
 import 'dart:ui' show Locale, PlatformDispatcher;
 import 'package:flutter/foundation.dart' show FlutterError;
-import 'package:flutter/services.dart' show rootBundle;
+import 'package:flutter/services.dart' show AssetManifest, rootBundle;
 
 import '../common/drinking_prompts.dart';
 import '../common/app_assets.dart';
