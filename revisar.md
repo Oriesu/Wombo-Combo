@@ -254,7 +254,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          299
+          359
         ]
       ]
     },
@@ -519,12 +519,68 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 298,
       "original": "Bir yil jinsiy aloqasiz yashagandan keyin yuz berishi mumkin bo‘lgan 3 ta narsani tasavvur qil",
       "propuesta": "Bir yil sekssiz yashagandan keyin yuz berishi mumkin bo‘lgan 3 ta narsani tasavvur qil"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 300,
+      "original": "Ishda juda qattiq rasvo bo‘lishning 3 ta ekstremal usulini tasavvur qil",
+      "propuesta": "Ishda juda katta xato qilishning 3 ta keskin usulini tasavvur qil"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 304,
+      "original": "3 xil tilda kimnidir jahannamga jo‘nat",
+      "propuesta": "Kimnidir 3 xil tilda «yo‘qol» deb so‘k"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 309,
+      "original": "Bodring bilan yeyishdan tashqari qilish mumkin bo‘lgan 3 ta narsani ayt",
+      "propuesta": "Bodringni yeyishdan tashqari u bilan qilish mumkin bo‘lgan 3 ta narsani ayt"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 311,
+      "original": "String nazariyasidan ham tushuntirish qiyin bo‘lgan 3 ta narsani ayt",
+      "propuesta": "Torlar nazariyasidan ham tushuntirish qiyin bo‘lgan 3 ta narsani ayt"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 319,
+      "original": "Uni ho‘llash mumkin bo‘lgan 3 ta joyni ayt",
+      "propuesta": "Olatni ho‘llash mumkin bo‘lgan 3 ta joyni ayt"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 328,
+      "original": "Itdek so‘lak oqizadigan 3 ta odamni ayt",
+      "propuesta": "Itdan ham ko‘proq so‘lak oqizadigan 3 ta odamni ayt"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 334,
+      "original": "Golden shower’ning 3 ta «foydasi»ni ayt",
+      "propuesta": "Siydik bilan «oltin dush» qilishning 3 ta «foydasi»ni ayt"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 359,
+      "original": "Opener bo‘lmasdan pivo ochishning 3 ta usulini ayt",
+      "propuesta": "Ochqichsiz pivo ochishning 3 ta usulini ayt"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    300
+    360
   ]
 }
 <!-- AUDIT-END -->
