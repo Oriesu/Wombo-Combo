@@ -336,6 +336,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           154
         ]
+      ],
+      "verdades": [
+        [
+          0,
+          180
+        ]
       ]
     }
   },
@@ -4056,11 +4062,242 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 152,
       "original": "Sống trong thế giới không có phim khiêu dâm hay thế giới có The Purge mỗi năm một lần?",
       "propuesta": "Sống trong thế giới không có phim sex hay mỗi năm có một đêm thanh trừng như phim The Purge?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "verdades",
+      "indice": 3,
+      "original": "Lần bầu cử gần nhất, bạn đã bỏ phiếu cho ứng viên nào?",
+      "propuesta": "Bạn đã bầu cho ứng viên nào trong cuộc bầu cử gần nhất?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "verdades",
+      "indice": 8,
+      "original": "Bạn từng quan hệ ba người chưa? Nếu chưa thì uống. Biết đâu nó giúp bạn có cơ hội thử.",
+      "propuesta": "Bạn từng chơi threesome chưa? Nếu chưa thì uống. Biết đâu nó giúp bạn có cơ hội thử."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "verdades",
+      "indice": 9,
+      "original": "Bạn từng mộng tinh chưa? Kể nghe xem.",
+      "propuesta": "Bạn từng có giấc mơ ướt át chưa? Kể nghe xem."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "verdades",
+      "indice": 11,
+      "original": "Bạn từng qua đêm với nhiều người trong cùng một đêm chưa?",
+      "propuesta": "Bạn từng hôn môi nhiều người trong cùng một đêm chưa?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "verdades",
+      "indice": 18,
+      "original": "Bạn đã qua đêm với bao nhiêu người?",
+      "propuesta": "Bạn từng hôn môi bao nhiêu người?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "verdades",
+      "indice": 23,
+      "original": "Cả nhóm chạy marathon: ai về đích trước, ai gần ho ra phổi, và ai gian lận?",
+      "propuesta": "Cả nhóm chạy marathon: ai về đích trước, ai thở muốn rớt phổi và ai gian lận?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "verdades",
+      "indice": 28,
+      "original": "Video tình dục kỳ lạ nhất bạn từng xem là gì?",
+      "propuesta": "Video sex kỳ lạ nhất bạn từng xem là gì?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "verdades",
+      "indice": 30,
+      "original": "tư thế quan hệ kỳ lạ nhất bạn từng thử là gì?",
+      "propuesta": "Tư thế quan hệ kỳ lạ nhất bạn từng thử là gì?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "verdades",
+      "indice": 31,
+      "original": "Đồ uống pha yêu thích của bạn là gì?",
+      "propuesta": "Bạn thích cocktail nào nhất?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "verdades",
+      "indice": 32,
+      "original": "tưởng tượng tình dục của bạn là gì?",
+      "propuesta": "Bạn có tưởng tượng tình dục nào?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "verdades",
+      "indice": 37,
+      "original": "tư thế quan hệ yêu thích của bạn là gì? Minh họa thử xem!",
+      "propuesta": "Tư thế quan hệ yêu thích của bạn là gì? Minh họa thử xem!"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "verdades",
+      "indice": 39,
+      "original": "Guilty pleasure bí mật của bạn là gì?",
+      "propuesta": "Sở thích bí mật nào bạn không dám thú nhận?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "verdades",
+      "indice": 45,
+      "original": "Nếu phải định giá, một đêm với bạn đáng bao nhiêu?",
+      "propuesta": "Một đêm với bạn có giá bao nhiêu?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "verdades",
+      "indice": 50,
+      "original": "Bạn cần uống bao nhiêu ly mới chịu hôn kiểu Pháp ----?",
+      "propuesta": "Bạn cần uống bao nhiêu ly mới chịu hôn lưỡi ----?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "verdades",
+      "indice": 67,
+      "original": "Bạn đang yêu không? Yêu ai?",
+      "propuesta": "Bạn đang yêu ai không? Người đó là ai?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "verdades",
+      "indice": 68,
+      "original": "Bạn có chịu quan hệ ba người với hai người ở đây không?",
+      "propuesta": "Bạn có muốn chơi threesome với hai người ở đây không?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "verdades",
+      "indice": 71,
+      "original": "Bạn từng kích thích hậu môn bằng miệng cho ai hoặc được ai kích thích hậu môn bằng miệng chưa?",
+      "propuesta": "Bạn từng liếm lỗ đít của ai hoặc được ai liếm lỗ đít chưa?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "verdades",
+      "indice": 76,
+      "original": "Bạn từng tham gia quan hệ tình dục tập thể chưa? Nếu chưa, bạn có thử không?",
+      "propuesta": "Bạn từng tham gia sex tập thể chưa? Bạn có muốn thử không?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "verdades",
+      "indice": 77,
+      "original": "Bạn từng hẹn hò với người quen qua mạng chưa?",
+      "propuesta": "Bạn từng gặp mặt một người quen qua mạng chưa?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "verdades",
+      "indice": 87,
+      "original": "Bạn từng mộng tinh về ai ở đây chưa?",
+      "propuesta": "Bạn từng có giấc mơ tình dục với ai ở đây chưa?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "verdades",
+      "indice": 91,
+      "original": "thây ma tràn vào: ai có hầm trú ẩn, ai chết trước, và ai sẽ làm tình với thây ma?",
+      "propuesta": "Zombie tràn vào: ai có hầm trú ẩn, ai chết trước và ai sẽ làm tình với zombie?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "verdades",
+      "indice": 98,
+      "original": "Nếu là diễn viên phim khiêu dâm, nghệ danh của bạn sẽ là gì?",
+      "propuesta": "Nếu là ngôi sao phim sex, bạn muốn có nghệ danh gì?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "verdades",
+      "indice": 109,
+      "original": "Điều gì làm bạn hứng nhất?",
+      "propuesta": "Điều gì làm bạn nứng nhất?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "verdades",
+      "indice": 113,
+      "original": "Nếu phát hiện sếp thích bạn theo kiểu tình cảm, bạn sẽ làm gì?",
+      "propuesta": "Nếu phát hiện sếp đang mê mình, bạn sẽ làm gì?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "verdades",
+      "indice": 122,
+      "original": "Nếu có người dọa tiết lộ bí mật lớn nhất của bạn trừ khi bạn trả 260 triệu ₫, bạn sẽ làm gì?",
+      "propuesta": "Nếu có người dọa tiết lộ bí mật lớn nhất của bạn trừ khi bạn trả 120 triệu đồng, bạn sẽ làm gì?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "verdades",
+      "indice": 126,
+      "original": "Nếu có người trả 130 triệu ₫ để bạn thoát y trước 100 người, bạn có làm không?",
+      "propuesta": "Nếu có người trả 60 triệu đồng để bạn nhảy thoát y trước 100 người, bạn sẽ làm gì?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "verdades",
+      "indice": 134,
+      "original": "Bạn nghĩ gì về quan hệ ba người?",
+      "propuesta": "Bạn nghĩ gì về chuyện threesome?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "verdades",
+      "indice": 144,
+      "original": "Bạn có chia tay người yêu để lấy 26 tỷ ₫ không?",
+      "propuesta": "Bạn có chia tay người yêu để lấy 12 tỷ đồng không?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "verdades",
+      "indice": 161,
+      "original": "Nếu nhận 25.000 ₫ cho mỗi người bạn từng qua đêm cùng, giờ bạn mua được gì?",
+      "propuesta": "Nếu nhận 12.000 đồng cho mỗi người bạn từng hôn say đắm, giờ bạn mua được gì?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "verdades",
+      "indice": 163,
+      "original": "Bạn có ăn một con gián để lấy 8 triệu ₫ không? Giá thấp nhất bạn chấp nhận là bao nhiêu?",
+      "propuesta": "Bạn có ăn một con gián để lấy 3,6 triệu đồng không? Giá thấp nhất bạn chấp nhận là bao nhiêu?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "verdades",
+      "indice": 164,
+      "original": "Bạn có thích nhận quan hệ hậu môn không?",
+      "propuesta": "Bạn có thích được chơi cửa sau không?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "verdades",
+      "indice": 174,
+      "original": "Bạn có xăm mặt ---- lên người để lấy 1,3 tỷ ₫ không?",
+      "propuesta": "Bạn có xăm mặt ---- lên người để lấy 600 triệu đồng không?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "verdades",
+      "indice": 175,
+      "original": "Bạn có nuốt tinh dịch của người lạ để lấy 13 triệu ₫ không? Giá thấp nhất bạn chấp nhận là bao nhiêu?",
+      "propuesta": "Bạn có nuốt tinh dịch của người lạ để lấy 6 triệu đồng không? Giá thấp nhất bạn chấp nhận là bao nhiêu?"
     }
   ],
   "siguiente": [
     "non_ios",
-    "verdades",
+    "retos",
     0
   ]
 }
