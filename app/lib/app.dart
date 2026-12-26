@@ -189,7 +189,7 @@ class _MyAppState extends State<MyApp> with WidgetsBindingObserver {
     final ink = AppEventPalette.darkInk;
     final contrastTheme = ThemeData(
       brightness: Brightness.dark,
-      fontFamilyFallback: widget.runtime.fontFallback(_activeLocale),
+      fontFamilyFallback: widget.runtime.fontFallback(_uiLocale),
       colorScheme: ColorScheme.dark(primary: ink, onPrimary: Colors.black, secondary: ink, onSecondary: Colors.black,
         surface: Colors.black, onSurface: ink, outline: ink),
       textTheme: ThemeData.dark().textTheme.apply(bodyColor: ink, displayColor: ink),

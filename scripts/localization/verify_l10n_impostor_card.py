@@ -76,7 +76,7 @@ def verify() -> int:
 
     for project in ('app',):
         localizations = ROOT / project / "lib/l10n"
-        arb_files = sorted(localizations.glob("app_*.arb"))
+        arb_files = sorted([*localizations.glob("app_*.arb"), *(localizations / "blocks").glob("app_*.arb")])
         if not arb_files:
             problems.append(f"{project}: no hay catálogos ARB")
             continue
@@ -92,14 +92,20 @@ def verify() -> int:
 
         dart_data = (localizations / "app_localizations_data.dart").read_text(encoding="utf-8")
         for language, text in expected.items():
-            path = localizations / f"app_{language}.arb"
-            if not path.exists():
-                problems.append(f"{project}: falta {path.name}")
-                continue
-            actual_arb = read_json(path).get(IMPOSTOR_KEY)
+            if language.startswith("block:"):
+                from scripts.localization.arb_catalogs import load_block_arb
+                from scripts.localization.play_locale_routes import game_language
+                block = language[6:]
+                path = localizations / "blocks" / f"app_{block}.arb"
+                actual_arb = load_block_arb(localizations, block).get(IMPOSTOR_KEY)
+            else:
+                path = localizations / f"app_{language}.arb"
+                actual_arb = read_json(path).get(IMPOSTOR_KEY)
             if actual_arb != text:
                 problems.append(f"{project}/{path.name}: traducción del impostor desincronizada")
             dart_strings = dart_string_values(dart_data, language, "Object")
+            if language.startswith("block:") and IMPOSTOR_KEY not in dart_strings:
+                dart_strings = dart_string_values(dart_data, game_language(block), "Object")
             if dart_strings.get(IMPOSTOR_KEY) != text:
                 problems.append(f"{project}: {language} no coincide con app_localizations_data.dart")
             verified += 1

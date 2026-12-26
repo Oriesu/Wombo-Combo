@@ -6,11 +6,7 @@ import 'package:flutter/widgets.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:intl/intl.dart' as intl;
 import 'app_localizations_data.dart';
-import 'app_localizations_extra_locales.dart';
-
-const Map<String, String> _languageAliases = <String, String>{
-  'no': 'nb'
-};
+import 'locale_routes.dart';
 
 final Set<String> _supportedLanguageCodes = AppLocalizations.supportedLocales.map((locale) => locale.languageCode).toSet();
 
@@ -31,11 +27,9 @@ class AppLocalizations {
     _AppWidgetsLocalizationsDelegate()
   ];
 
-  static final List<Locale> supportedLocales = <String>[
-      ...appLocalizationLocaleTags,
-      ...appLocalizationExtraLocaleTags,
-      ..._languageAliases.keys
-  ].map(_localeFromTag).toList(growable: false);
+  static final List<Locale> supportedLocales = gameCatalogRepresentatives.values.map(_localeFromTag).toList(growable: false);
+
+  String get gameCatalog => gameCatalogFor(languageCode: locale.languageCode, scriptCode: locale.scriptCode, countryCode: locale.countryCode);
 
   static Locale _localeFromTag(String tag) {
     final parts = tag.split('_');
@@ -59,25 +53,15 @@ class AppLocalizations {
   }
 
   Iterable<String> get _fallbackKeys sync* {
-    final language = locale.languageCode;
-    final script = locale.scriptCode;
-    final country = locale.countryCode;
-    if (script != null && country != null) {
-      yield '${language}_${script}_$country';
-    }
-    if (script != null) yield '${language}_$script';
-    if (country != null) yield '${language}_$country';
+    final block = gameCatalog;
+    yield 'block:$block';
+    final language = gameLanguageFor(block);
     yield language;
-    final alias = _languageAliases[language];
-    if (alias != null) yield alias;
-    if (language != 'en' && alias != 'en') yield 'en';
+    if (language != 'en') yield 'en';
   }
 
-  String get catalogSignature {
-    final text = _fallbackKeys.where((key) => appLocalizationData.containsKey(key) || gameLocalizationOverrides.containsKey(key)).join('/');
-    final regional = _regionalFallbackKeys.where(appLocalizationData.containsKey).join('/');
-    return '$text|$regional';
-  }
+  String get catalogSignature => _fallbackKeys.where((key) => appLocalizationData.containsKey(key) ||
+    gameLocalizationOverrides.containsKey(key)).join('/');
 
   T? _firstLocalized<T>(Iterable<String> keys, T? Function(String) lookup) {
     for (final localeKey in keys) {
@@ -88,8 +72,8 @@ class AppLocalizations {
   }
 
   Object _value(String key) {
-    final value = _firstLocalized<String>(_fallbackKeys, (localeKey) => gameLocalizationOverrides[localeKey]?[key]) ??
-      _firstLocalized<Object>(_fallbackKeys, (localeKey) => appLocalizationData[localeKey]?[key]);
+    final value = _firstLocalized<Object>(_fallbackKeys, (localeKey) =>
+      gameLocalizationOverrides[localeKey]?[key] ?? appLocalizationData[localeKey]?[key]);
     if (value != null) return value;
     throw StateError('Missing localization key "$key" for ${_localeTag(locale)}');
   }
@@ -254,19 +238,7 @@ class AppLocalizations {
     return _text(lookupKey);
   }
 
-  Iterable<String> get _regionalFallbackKeys sync* {
-    for (final localeKey in _fallbackKeys) {
-      yield const <String, String>{
-        'en_AU': 'en_GB', 'en_NZ': 'en_GB', 'en_IE': 'en_GB',
-        'pa_Arab': 'pa_Arab_PK', 'pa_PK': 'pa_Arab_PK',
-        'zh_TW': 'zh_Hant', 'zh_HK': 'zh_Hant', 'zh_MO': 'zh_Hant'
-      }[localeKey] ?? localeKey;
-    }
-  }
-
-  String _regionalText(String key) =>
-      _firstLocalized<String>(_regionalFallbackKeys, (localeKey) => appLocalizationData[localeKey]?[key] as String?) ??
-          appLocalizationData['en']![key] as String;
+  String _regionalText(String key) => _text(key);
 
   String get minigamesTitle => _regionalText('minigamesTitle');
   String get manageTeam => _regionalText('manageTeam');
@@ -608,6 +580,8 @@ bool _isPakistaniPunjabi(Locale locale) => locale.languageCode == 'pa' &&
     locale.scriptCode == 'Arab' && locale.countryCode == 'PK';
 
 Locale _materialLocaleFor(Locale locale) {
+  if (locale.languageCode == 'sd' && locale.scriptCode == 'Deva') return const Locale('hi');
+  if (const {'kk', 'tk', 'uz'}.contains(locale.languageCode) && locale.scriptCode == 'Arab') return const Locale('fa');
   if (_isPakistaniPunjabi(locale)) return const Locale('ur');
   if (locale.languageCode == 'bho' && locale.scriptCode == 'Latn') return const Locale('fr');
   if (locale.languageCode == 'ug' && locale.scriptCode == 'Cyrl') return const Locale('kk');
@@ -616,6 +590,8 @@ Locale _materialLocaleFor(Locale locale) {
 }
 
 Locale _cupertinoLocaleFor(Locale locale) {
+  if (locale.languageCode == 'sd' && locale.scriptCode == 'Deva') return const Locale('hi');
+  if (const {'kk', 'tk', 'uz'}.contains(locale.languageCode) && locale.scriptCode == 'Arab') return const Locale('fa');
   if (_isPakistaniPunjabi(locale)) return const Locale('ur');
   if (locale.languageCode == 'bho' && locale.scriptCode == 'Latn') return const Locale('fr');
   if (locale.languageCode == 'ug' && locale.scriptCode == 'Cyrl') return const Locale('kk');
@@ -624,6 +600,7 @@ Locale _cupertinoLocaleFor(Locale locale) {
 }
 
 Locale _widgetsLocaleFor(Locale locale) {
+  if (locale.languageCode == 'sd' && locale.scriptCode == 'Deva') return const Locale('hi');
   if (_isPakistaniPunjabi(locale)) return const Locale('ur');
   if (locale.languageCode == 'bho' && locale.scriptCode == 'Latn') return const Locale('fr');
   if (locale.languageCode == 'ug') return locale.scriptCode == 'Cyrl' ? const Locale('kk') : const Locale('ar');

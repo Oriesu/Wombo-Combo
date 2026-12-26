@@ -32,7 +32,7 @@ bool sameValue(Object? a, Object? b) {
 
 bool isDrinkingArbKey(String key) => drinkingLocalizationKeys.contains(key.startsWith('@') ? key.substring(1) : key);
 
-Arbs _loadArbDirectory(Directory folder, {required bool drinking}) {
+Arbs _loadArbDirectory(Directory folder, {required bool drinking, bool blocks = false}) {
   final files = folder.listSync().whereType<File>().where((file) => file.path.endsWith('.arb')).toList()
       ..sort((a, b) => a.path.compareTo(b.path));
   final result = <String, Map<String, Object?>>{};
@@ -49,7 +49,7 @@ Arbs _loadArbDirectory(Directory folder, {required bool drinking}) {
     for (final key in row.keys.where((key) => key != '@@locale')) {
       if (isDrinkingArbKey(key) != drinking) throw StateError('Misplaced UI label $key in ${file.path}');
     }
-    result[locale] = row;
+    result[blocks ? "block:$locale" : locale] = row;
   }
   return result;
 }
@@ -57,17 +57,22 @@ Arbs _loadArbDirectory(Directory folder, {required bool drinking}) {
 Arbs loadArbs(Directory root, String project) {
   final folder = Directory.fromUri(root.uri.resolve('$project/lib/l10n/'));
   final drinkingFolder = Directory.fromUri(folder.uri.resolve('non_ios/'));
+  final blocksFolder = Directory.fromUri(folder.uri.resolve('blocks/'));
+  final drinkingBlocksFolder = Directory.fromUri(drinkingFolder.uri.resolve('blocks/'));
   final entries = folder.listSync();
   for (final directory in entries.whereType<Directory>()) {
     final nested = directory.listSync(recursive: true, followLinks: false).whereType<File>().where((file) => file.path.endsWith('.arb'));
-    if (nested.any((file) => file.parent.uri != drinkingFolder.uri || directory.uri != drinkingFolder.uri)) {
+    if (nested.any((file) => ![drinkingFolder.uri, blocksFolder.uri, drinkingBlocksFolder.uri].contains(file.parent.uri))) {
       throw StateError('Noncanonical nested ARB directory: ${directory.path}');
     }
   }
   final result = _loadArbDirectory(folder, drinking: false);
+  if (blocksFolder.existsSync()) result.addAll(_loadArbDirectory(blocksFolder, drinking: false, blocks: true));
   if (!result.containsKey('en')) throw StateError('Missing English ARB: $project');
   if (drinkingFolder.existsSync()) {
-    for (final supplement in _loadArbDirectory(drinkingFolder, drinking: true).entries) {
+    final supplements = _loadArbDirectory(drinkingFolder, drinking: true);
+    if (drinkingBlocksFolder.existsSync()) supplements.addAll(_loadArbDirectory(drinkingBlocksFolder, drinking: true, blocks: true));
+    for (final supplement in supplements.entries) {
       final common = result[supplement.key];
       if (common == null) throw StateError('Drinking rules ARB has no shared locale: ${supplement.key}');
       common.addEntries(supplement.value.entries.where((entry) => entry.key != '@@locale'));

@@ -5,6 +5,7 @@ import 'package:wombo_combo_test_target/l10n/app_localizations.dart';
 import 'package:wombo_combo_test_target/l10n/app_localizations_data.dart';
 import 'package:wombo_combo_test_target/l10n/locale_resolution.dart';
 import 'package:wombo_combo_test_target/l10n/system_locale.dart';
+import 'package:wombo_combo_test_target/l10n/locale_routes.dart';
 
 void main() {
   test('locale tags preserve scripts and numeric regions', () {
@@ -25,7 +26,7 @@ void main() {
     final english = AppLocalizations(const Locale('en')).versusText('armWrestleInfo');
     for (final locale in const [Locale('kln', 'KE'), Locale('kln'), Locale('chr'), Locale('chr', 'US')]) {
       final active = SystemLocaleResolver.resolve([locale], AppLocalizations.supportedLocales);
-      expect(active, const Locale('en'), reason: locale.toLanguageTag());
+      expect(AppLocalizations(active).gameCatalog, AppLocalizations(locale).gameCatalog, reason: locale.toLanguageTag());
       expect(AppLocalizations.delegate.isSupported(active), isTrue);
       await tester.pumpWidget(WidgetsApp(
         color: const Color(0xFF000000),
@@ -45,13 +46,16 @@ void main() {
       'ff_Adlm', 'fon', 'ii', 'kaa', 'kab', 'kac', 'kea', 'kg', 'kpe', 'ks', 'ku', 'ku_Arab', 'lb', 'ln', 'lu', 'lua', 'mag',
       'mai', 'man', 'man_Nkoo', 'mfe', 'mg', 'mni', 'mni_Mtei', 'mnw', 'mos', 'ndc', 'new', 'ny', 'om', 'raj', 'rhg', 'rif',
       'rif_Tfng', 'sat', 'se', 'sg', 'shi', 'shi_Latn', 'skr', 'sus', 'swb', 'tet', 'thl', 'thr', 'tig', 'tly', 'tmh', 'ts',
-      'tsj', 'tt', 'tzm', 'ug', 'ug_Cyrl', 'vmw', 'wo', 'za', 'zdj', 'zgh'
+      'tsj', 'tt', 'tzm', 'ug', 'ug_Cyrl', 'kk_Arab_MN', 'mn_Mong_CN', 'sd_Deva_IN', 'tk_Arab_AF', 'uz_Arab_AF', 'vmw', 'wo', 'za', 'zdj', 'zgh'
     ]) {
-      final locale = SystemLocaleResolver.localeFromTag(tag);
+      final requested = SystemLocaleResolver.localeFromTag(tag);
+      final locale = SystemLocaleResolver.resolve([requested], AppLocalizations.supportedLocales);
       final l10n = AppLocalizations(locale);
       final rtl = const {'Arab', 'Adlm', 'Nkoo'}.contains(locale.scriptCode) ||
-          (locale.scriptCode == null && const {'ug', 'bal', 'ckb', 'dv', 'ks', 'skr'}.contains(locale.languageCode));
-      expect(l10n.appearanceTitle, appLocalizationData[tag]!['appearanceTitle'], reason: tag);
+          (locale.scriptCode == null && const {'ug', 'bal', 'ckb', 'dv', 'ks', 'skr', 'sd'}.contains(locale.languageCode));
+      final key = 'block:${l10n.gameCatalog}';
+      final generic = gameLanguageFor(l10n.gameCatalog);
+      expect(l10n.appearanceTitle, appLocalizationData[key]?['appearanceTitle'] ?? appLocalizationData[generic]!['appearanceTitle'], reason: tag);
       expect(l10n.deckCards(0), isNotEmpty, reason: tag);
       expect(l10n.playersReady(2), isNotEmpty, reason: tag);
       await tester.pumpWidget(WidgetsApp(

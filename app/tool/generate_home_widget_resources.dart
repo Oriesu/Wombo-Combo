@@ -98,8 +98,9 @@ void main(List<String> arguments) {
   final arbByLocale = _loadArbFiles(l10nDirectory);
   final sourceLocales = <String>{
     'en',
-    ...uiLocaleRoutes.keys.map(_normalizeLocaleId),
-    ...arbByLocale.entries.where((entry) => _hasDirectWidgetText(entry.value)).map((entry) => entry.key)
+    ...localeRoutes.keys.map(_normalizeLocaleId),
+    ...gameCatalogRepresentatives.values.map(_normalizeLocaleId),
+    ...arbByLocale.entries.where((entry) => !entry.key.startsWith('block:') && _hasDirectWidgetText(entry.value)).map((entry) => entry.key)
   };
   final sortedLocales = sourceLocales.toList()..sort();
 
@@ -194,7 +195,8 @@ Map<String, Map<String, Object?>> _loadArbFiles(Directory l10nDirectory) {
   final result = <String, Map<String, Object?>>{};
   final arbPattern = RegExp(r'^app_(.+)\.arb$');
 
-  for (final entity in l10nDirectory.listSync(followLinks: false)) {
+  final blocks = Directory(_join(l10nDirectory.path, 'blocks'));
+  for (final entity in [...l10nDirectory.listSync(followLinks: false), if (blocks.existsSync()) ...blocks.listSync(followLinks: false)]) {
     if (entity is! File) continue;
     final match = arbPattern.firstMatch(_basename(entity.path));
     if (match == null) continue;
@@ -206,8 +208,11 @@ Map<String, Map<String, Object?>> _loadArbFiles(Directory l10nDirectory) {
 
     final filenameLocale = match.group(1)!;
     final declaredLocale = decoded['@@locale'];
-    final locale = _normalizeLocaleId(declaredLocale is String && declaredLocale.trim().isNotEmpty ? declaredLocale : filenameLocale);
-    final supplement = File(_join(l10nDirectory.path, 'non_ios', _basename(entity.path)));
+    final isBlock = entity.parent.path == blocks.path;
+    final locale = isBlock ? 'block:$filenameLocale' :
+      _normalizeLocaleId(declaredLocale is String && declaredLocale.trim().isNotEmpty ? declaredLocale : filenameLocale);
+    final supplement = File(isBlock ? _join(l10nDirectory.path, 'non_ios', 'blocks', _basename(entity.path)) :
+      _join(l10nDirectory.path, 'non_ios', _basename(entity.path)));
     if (supplement.existsSync()) {
       final extra = jsonDecode(supplement.readAsStringSync()) as Map<String, dynamic>;
       extra.remove('@@locale');
@@ -232,12 +237,7 @@ bool _hasDirectWidgetText(Map<String, Object?> arb) {
 
 String _resolveUiLocale(String sourceLocale) {
   final source = _LocaleTag.parse(sourceLocale);
-  final route = uiLocaleRouteFor(
-    languageCode: source.language,
-    scriptCode: source.script,
-    countryCode: source.country
-  );
-  return _normalizeLocaleId(route ?? source.canonical);
+  return gameCatalogFor(languageCode: source.language, scriptCode: source.script, countryCode: source.country);
 }
 
 String? _resolveArbString(
@@ -254,27 +254,9 @@ String? _resolveArbString(
   return null;
 }
 
-List<String> _arbCandidates(String locale) {
-  final tag = _LocaleTag.parse(locale);
-  final candidates = <String>[];
-
-  void add(String candidate) {
-    final normalized = _normalizeLocaleId(candidate);
-    if (!candidates.contains(normalized)) candidates.add(normalized);
-  }
-
-  if (tag.script != null && tag.country != null) {
-    add('${tag.language}_${tag.script}_${tag.country}');
-  }
-  if (tag.script != null) {
-    add('${tag.language}_${tag.script}');
-  }
-  if (tag.country != null) {
-    add('${tag.language}_${tag.country}');
-  }
-  add(tag.language);
-  if (tag.language != 'en') add('en');
-  return candidates;
+List<String> _arbCandidates(String block) {
+  final language = gameLanguageFor(block);
+  return ['block:$block', language, if (language != 'en') 'en'];
 }
 
 List<String> _uniqueNonEmpty(Iterable<String> values) {

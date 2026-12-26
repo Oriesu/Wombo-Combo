@@ -63,7 +63,8 @@ void main(List<String> args) {
   final report = <String, Object>{};
   for (final entry in audit.loadCatalogs().entries) {
     final folder = Directory.fromUri(root.uri.resolve('${entry.key}/lib/l10n/'));
-    final files = folder.listSync().whereType<File>().where((file) {
+    final blocks = Directory.fromUri(folder.uri.resolve('blocks/'));
+    final files = [...folder.listSync(), if (blocks.existsSync()) ...blocks.listSync()].whereType<File>().where((file) {
       final name = file.uri.pathSegments.last;
       return name.startsWith('app_') && name.endsWith('.arb');
     }).toList()..sort((a, b) => a.path.compareTo(b.path));
@@ -74,7 +75,8 @@ void main(List<String> args) {
     var changedFiles = 0;
     for (final file in files) {
       final name = file.uri.pathSegments.last;
-      final locale = name.substring(4, name.length - 4);
+      final id = name.substring(4, name.length - 4);
+      final locale = file.parent.uri == blocks.uri ? 'block:$id' : id;
       locales.add(locale);
       final arb = (jsonDecode(file.readAsStringSync()) as Map).cast<String, Object?>();
       final plan = planArb(locale, mergedArbs[locale]!, entry.value.$1, entry.value.$2);

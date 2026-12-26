@@ -32,31 +32,13 @@ class GameData {
   static List<String>? get impostorComunes => _data?['impostorComunes'];
   static List<String>? get impostorSimilares => _data?['impostorSimilares'];
 
-  static Iterable<String> catalogCandidates(Locale locale) {
-    final language = locale.languageCode.toLowerCase();
-    final script = locale.scriptCode;
-    final country = locale.countryCode;
-
-    final exactWithScript = script != null && script.isNotEmpty && country != null && country.isNotEmpty ? '${language}_${script}_$country' : null;
-    final regional = country != null && country.isNotEmpty ? '${language}_${country.toUpperCase()}' : null;
-
-    final routedBlock = localeRouteFor(languageCode: language, scriptCode: script, countryCode: country);
-
-    return <String?>[
-      routedBlock,
-      exactWithScript,
-      regional,
-      if (script != null && script.isNotEmpty) '${language}_$script',
-      language,
-      gameDataUltimateFallback
-    ].whereType<String>().toSet();
-  }
+  static Iterable<String> catalogCandidates(Locale locale) => [
+    gameCatalogFor(languageCode: locale.languageCode, scriptCode: locale.scriptCode, countryCode: locale.countryCode)
+  ];
 
   static String? catalogForLocale(Locale locale, Set<String> catalogs) {
-    for (final code in catalogCandidates(locale)) {
-      if (catalogs.contains(code)) return code;
-    }
-    return null;
+    final block = catalogCandidates(locale).single;
+    return catalogs.contains(block) ? block : null;
   }
 
   static Future<Set<String>> availableCatalogs() async {

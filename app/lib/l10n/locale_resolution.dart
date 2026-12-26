@@ -76,7 +76,8 @@ Locale resolvePreferredLocales(List<Locale> preferredLocales, Iterable<Locale> s
     if (sameLanguage != null) return sameLanguage;
   }
 
-  return firstWhere((candidate) => candidate.languageCode.toLowerCase() == 'en') ?? supported.first;
+  return firstWhere((candidate) => candidate.languageCode.toLowerCase() == 'en' && candidate.countryCode == null && candidate.scriptCode == null) ??
+      firstWhere((candidate) => candidate.languageCode.toLowerCase() == 'en') ?? supported.first;
 }
 
 Locale parseLocaleTag(String route) {

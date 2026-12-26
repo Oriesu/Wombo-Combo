@@ -5,7 +5,7 @@ import 'package:wombo_combo_test_target/l10n/app_localizations_data.dart';
 
 void main() {
   test('Christmas team labels cover every translated UI locale', () {
-    final rows = appLocalizationData.entries;
+    final rows = appLocalizationData.entries.where((entry) => !entry.key.startsWith("block:"));
     final keys = rows.where((entry) => entry.value.containsKey('manageTeam')).map((entry) => entry.key).toSet();
     expect(rows.where((entry) => entry.value.containsKey('christmasGoodTeam')).map((entry) => entry.key).toSet(), keys);
     expect(rows.where((entry) => entry.value.containsKey('christmasNaughtyTeam')).map((entry) => entry.key).toSet(), keys);

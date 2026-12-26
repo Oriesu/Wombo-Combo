@@ -9,8 +9,8 @@ void main() {
       'manageTeam', 'appearanceTitle', 'appearanceEventInterface', 'appearanceDarkMode', 'appearanceLightColor', 'appearanceNormalOnly',
       'appearanceRed', 'appearanceGreen', 'appearanceBlue', 'appearanceInvalidColor', 'appearanceApply', 'appearanceButton'
     ];
-    final rows = appLocalizationData.entries.where((entry) => keys.any(entry.value.containsKey));
-    expect(rows, hasLength(171));
+    final rows = appLocalizationData.entries.where((entry) => !entry.key.startsWith('block:'));
+    expect(rows, hasLength(157));
     for (final entry in rows) {
       expect(keys.every((key) => entry.value[key] is String && (entry.value[key] as String).trim().isNotEmpty), isTrue, reason: entry.key);
       expect(entry.value['appearanceButton'], contains('{n}'), reason: entry.key);

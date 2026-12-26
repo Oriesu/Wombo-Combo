@@ -5,7 +5,7 @@ import '../../common/app_accessibility.dart';
 import '../../common/event_theme.dart';
 import '../../common/layout_metrics.dart';
 import '../audio/app_audio_controller.dart';
-import '../../l10n/app_localizations_data.dart';
+import '../../l10n/app_localizations_extra_locales.dart';
 import '../../l10n/app_localizations.dart';
 import '../../l10n/locale_routes.dart';
 import '../../data/game_data.dart';

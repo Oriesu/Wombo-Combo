@@ -1,6 +1,15 @@
+import '../../app/lib/l10n/locale_routes.dart' show gameLanguageFor;
+
 typedef Catalog = Map<String, Map<String, Object>>;
 
 Iterable<String> fallbackKeys(String locale) sync* {
+  if (locale.startsWith('block:')) {
+    yield locale;
+    final language = gameLanguageFor(locale.substring(6));
+    yield language;
+    if (language != 'en') yield 'en';
+    return;
+  }
   final parts = locale.split('_');
   final language = parts.first;
   final script = parts.skip(1).where((part) => part.length == 4).firstOrNull;
@@ -14,6 +23,13 @@ Iterable<String> fallbackKeys(String locale) sync* {
 }
 
 Object? resolve(Catalog base, Catalog overrides, String locale, String key) {
+  if (locale.startsWith('block:')) {
+    for (final tag in fallbackKeys(locale)) {
+      final value = overrides[tag]?[key] ?? base[tag]?[key];
+      if (value != null) return value;
+    }
+    return null;
+  }
   for (final catalog in [overrides, base]) {
     for (final tag in fallbackKeys(locale)) {
       final value = catalog[tag]?[key];

@@ -28,17 +28,22 @@ void main() {
     expect(GameData.frikiQuestions.any((question) => question.contains('(valen expresiones)')), isTrue);
   });
 
-  test('Friki penalty follows the interface independently of loaded game content', () async {
+  test('Friki penalty uses the same block as the loaded game content', () async {
     await GameData.loadForLocale(const Locale('es', 'ES'));
     final es = AppLocalizations(const Locale('es'));
     final esEs = AppLocalizations(const Locale('es', 'ES'));
     final esCo = AppLocalizations(const Locale('es', 'CO'));
     final en = AppLocalizations(const Locale('en'));
     if (usesIosTarget) return;
-    expect(esCo.frikiQuestionPenalty, es.frikiQuestionPenalty);
+    expect(esCo.gameCatalog, 'es_NORANDINO');
+    expect(es.gameCatalog, 'es_MX');
+    expect(esCo.frikiQuestionPenalty, isNotEmpty);
+    expect(es.frikiQuestionPenalty, isNotEmpty);
     expect(esEs.frikiQuestionPenalty, 'El que no sepa o repita se acaba el cubata');
     expect(en.frikiQuestionPenalty, 'Anyone who cannot think of one or repeats one finishes their drink');
+    expect(GameData.loadedLocale, esEs.gameCatalog);
     await GameData.loadForLocale(const Locale('en'));
+    expect(GameData.loadedLocale, en.gameCatalog);
     expect(esEs.frikiQuestionPenalty, 'El que no sepa o repita se acaba el cubata');
   });
 

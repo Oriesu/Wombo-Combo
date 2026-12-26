@@ -59,6 +59,7 @@ abstract final class WebFontSupport {
     if (script == 'hant') return 'Noto Sans TC';
     if (script == 'hans') return 'Noto Sans SC';
     if (script == 'arab') return 'Noto Sans Arabic';
+    if (script == 'deva') return 'Noto Sans Devanagari';
     if (script == 'latn') return null;
 
     switch (language) {

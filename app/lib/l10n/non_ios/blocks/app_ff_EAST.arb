@@ -1,0 +1,73 @@
+{
+  "@@locale": "ff_EAST",
+  "achievementDescription_wombo_combo_bottoms_up": "𞤒𞤭𞤴𞤼𞤵 𞤸𞤢𞥄𞤤𞤢𞥄𞤶𞤭 𞤴𞤢𞤪𞤵𞤣𞤫 𞤬𞤮𞤬.",
+  "achievementDescription_wombo_combo_rulebook": "𞤒𞤭𞤴𞤼𞤵 𞤤𞤢𞥄𞤦𞤭 𞤯𞤮𞤱𞤭𞤪𞤺𞤮𞤤 𞤬𞤮𞤬.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: 𞤎𞤫𞥅𞤱𞤼𞤵 𞤳𞤢𞥄𞤧",
+  "achievementTitle_wombo_combo_rulebook": "𞤂𞤢𞥄𞤦𞤭 𞤯𞤮𞤱𞤭𞤪𞤺𞤮𞤤 Wombo Combo",
+  "boardModeNormal": "𞤑𞤫𞥅𞤱𞤯𞤮",
+  "boardModeWithAlcohol": "𞤉 𞤢𞤤𞤳𞤮𞥅𞤤",
+  "cellRuleTitle": "𞤂𞤢𞥄𞤱𞤮𞤤 𞤯𞤮𞤱𞤭𞤪𞤺𞤮𞤤",
+  "cheers": "𞤉𞤲 𞤲𞤶𞤢𞤪 𞤫 𞤶𞤢𞤥 🍻",
+  "communistRoundContent": "𞤁𞤌𞤘𞥆𞤌𞤂 𞤑𞤌𞤃𞤋𞤐𞤋𞤅 ☭, 𞤧𞤮 𞤬𞤭𞤶𞤮𞥅𞤯𞤮 𞤺𞤮𞥅𞤼𞤮 𞤬𞤮𞤼𞤭 𞤴𞤢𞤪𞤵𞤣𞤫, 𞤬𞤮𞤬 𞤲𞤶𞤢𞤪𞤢",
+  "communistRoundTitle": "𞤁𞤌𞤘𞥆𞤌𞤂 𞤑𞤌𞤃𞤋𞤐𞤋𞤅!",
+  "drinkActionTitle": "𞤒𞤢𞤪!",
+  "drinkForEachMissing": "𞤒𞤢𞤪 𞤳𞤢𞤤𞤢 𞤺𞤮𞥅𞤼𞤮 𞤥𞤮 𞤢 𞤥𞤢𞤶𞥆𞤭𞤲𞤭",
+  "drinkingRules": "𞤂𞤢𞥄𞤦𞤭 𞤴𞤢𞤪𞤵𞤣𞤫",
+  "drinksHidalgos": "{count, plural, =1{𞤒𞤀𞤈 𞤑𞤀𞥄𞤅 𞥑} other{𞤒𞤀𞤈 𞤑𞤀𞥄𞤅𞤓𞥅𞤔𞤋 {count}}}",
+  "drinksSips": "{count, plural, =1{𞤒𞤀𞤈 𞤂𞤀𞤏𞤌𞥅𞤂 𞥑} other{𞤒𞤀𞤈 𞤂𞤀𞥄𞤄𞤋 {count}}}",
+  "drinkTitle": "𞤒𞤢𞤪!",
+  "everyoneDrinks": "𞤒𞤭𞤥𞤩𞤫 𞤬𞤮𞤬 𞤲𞤶𞤢𞤪𞤢!",
+  "everyoneFinishesDrink": "𞤊𞤮𞤬 𞤲𞤺𞤢𞤧𞤲𞤢 𞤴𞤢𞤪𞤮𞥅𞤶𞤫 𞤥𞤵𞤥-𞤫𞤲!",
+  "frikiQuestionPenalty": "𞤑𞤢𞤤𞤢 𞤥𞤮 𞤱𞤢𞥄𞤱𞤢𞥄 𞤥𞤭𞥅𞤶𞤵𞤣𞤫 𞤺𞤮𞥅𞤼𞤮 𞤱𞤢𞤤𞥆𞤢 𞤪𞤵𞤼𞥆𞤭𞤲𞤭𞥅 𞤺𞤮𞥅𞤼𞤮 𞤬𞤮𞤬 𞤺𞤢𞤧𞤲𞤢𞤼𞤢 𞤴𞤢𞤪𞤮𞥅𞤶𞤫 𞤥𞤵𞤥",
+  "hidalgoCount": "{count, plural, =1{𞤳𞤢𞥄𞤧 𞥑} other{𞤳𞤢𞥄𞤧𞤵𞥅𞤶𞤭 {count}}}",
+  "losingTeamDrinks": "𞤉𞤳𞤭𞤨 𞤧𞤢𞤤𞤢𞥄𞤥𞤢𞥄𞤯𞤮 𞤴𞤢𞤪𞤢𞤼𞤢",
+  "preferenceExplanation": "𞤊𞤮𞤬 𞤶𞤢𞥄𞤦𞤢𞤼𞤢, 𞤩𞤫 𞤩𞤵𞤪𞤭 𞤬𞤢𞤥𞤯𞤵𞤣𞤫 𞤲𞤶𞤢𞤪𞤢",
+  "selectedPlayerDrinks": "𞤊𞤭𞤶𞤮𞥅𞤯𞤮 𞤧𞤵𞤩𞤢𞥄𞤯𞤮 𞤴𞤢𞤪𞤢𞤼𞤢",
+  "sipCount": "{count, plural, =1{𞤴𞤢𞤪𞤵𞤣𞤫 𞤤𞤢𞥄𞤱𞤮𞤤 𞥑} other{𞤴𞤢𞤪𞤵𞤣𞤫 𞤤𞤢𞥄𞤦𞤭 {count}}}",
+  "thoseWhoDidDrink": "𞤇𞤫 𞤲𞤺𞤢𞤯𞤭 𞤯𞤵𞤥 𞤱𞤢𞤤𞥆𞤢 𞤱𞤢𞤯𞤢𞤲𞤢𞥄 𞤯𞤵𞤥 𞤲𞤶𞤢𞤪𞤢! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{𞤔𞤀𞥄𞤂𞤋𞥅 𞤑𞤀𞥄𞤅 𞥑 𞤐𞤘𞤀𞤃 𞤅𞤉𞤐𞥆𞤁𞤋𞤈𞤁𞤉} other{𞤔𞤀𞥄𞤂𞤋𞥅 𞤑𞤀𞥄𞤅𞤓𞥅𞤔𞤋 {count} 𞤐𞤘𞤀𞤃 𞤅𞤉𞤐𞥆𞤁𞤋𞤈𞤁𞤉}}",
+  "winsSipsToDistribute": "{count, plural, =1{𞤔𞤀𞥄𞤂𞤋𞥅 𞤒𞤀𞤈𞤓𞤘𞤌𞤂 𞥑 𞤐𞤘𞤀𞤃 𞤅𞤉𞤐𞥆𞤁𞤋𞤈𞤁𞤉} other{𞤔𞤀𞥄𞤂𞤋𞥅 𞤒𞤀𞤈𞤓𞤘𞤌𞤂 {count} 𞤐𞤘𞤀𞤃 𞤅𞤉𞤐𞥆𞤁𞤋𞤈𞤁𞤉}}",
+  "rouletteModeShots": "𞤑𞤢𞥄𞤧𞤵𞥅𞤶𞤭 𞤨𞤢𞤥𞤢𞤪𞤭",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
+}

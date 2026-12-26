@@ -113,6 +113,7 @@ class LocaleRouting:
         if locale in self.routes and self.routes[locale] != route:
           raise RuntimeError(f'Ruta de contenido duplicada para {locale}')
         self.routes[locale] = route
+    self.unified = "gameCatalogRepresentatives" in source
     self.ui_routes = load_ui_routes(source)
     if len(self.routes) < 100 or not self.ui_routes:
       raise RuntimeError('El catálogo de rutas está vacío o incompleto')
@@ -132,7 +133,7 @@ class LocaleRouting:
         return candidate
     raise RuntimeError(f'No se encontró contenido para {tag}')
   def ui(self, tag):
-    return self.routed(tag, self.ui_routes) or tag
+    return "block:" + self.data(tag) if self.unified else self.routed(tag, self.ui_routes) or tag
   def key(self, tag):
     labels = Labels(self.app, self.ui(tag))
     return self.data(tag), labels.loaded_stems
@@ -140,6 +141,14 @@ class LocaleRouting:
 class Labels:
   def __init__(self, app, tag):
     root = app.parent.parent / 'app/lib/l10n'
+    if tag.startswith('block:'):
+      from scripts.localization.arb_catalogs import load_block_arb
+      from scripts.localization.play_locale_routes import game_language
+      block = tag[6:]
+      self.language = game_language(block)
+      self.values = {'gameWomboCombo': 'Wombo Combo', **load_block_arb(root, block)}
+      self.loaded_stems = (self.language, block)
+      return
     pieces = tag.split('-')
     language = pieces[0]
     self.language = language

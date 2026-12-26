@@ -9,7 +9,7 @@ import sys
 import xml.etree.ElementTree as ET
 
 from scripts.localization.arb_catalogs import load_non_ios_arb
-from scripts.localization.play_locale_routes import STORE_LOCALE_TAGS, device_tag, load_ui_routes, locale_candidates, routed_locale
+from scripts.localization.play_locale_routes import STORE_LOCALE_TAGS, device_tag, load_ui_routes, locale_candidates, routed_locale, load_representatives, resolve_game_block, game_language
 
 ROOT = Path(__file__).resolve().parents[2]
 NATIVE = ROOT / "app/android/app/src/main"
@@ -59,6 +59,13 @@ def registry():
 
 
 def catalog_for(locale, catalogs=CATALOGS, routes=None):
+    source_path = catalogs / "locale_routes.dart"
+    if source_path.is_file():
+        source = source_path.read_text(encoding="utf-8")
+        if "gameCatalogRepresentatives" in source:
+            from scripts.localization.arb_catalogs import load_block_arb
+            block = resolve_game_block(device_tag(locale), load_ui_routes(source), load_representatives(source))
+            return block, load_block_arb(catalogs, block)
     if routes is None:
         routes = load_ui_routes((CATALOGS / "locale_routes.dart").read_text(encoding="utf-8"))
     tag = device_tag(locale)

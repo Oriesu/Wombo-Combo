@@ -1,0 +1,29 @@
+{
+  "@@locale": "es_RIOPLATENSE",
+  "drinkForEachMissing": "Tomá por cada una que te falte",
+  "drinksHidalgos": "{count, plural, =1{TOMÁ 1 COPA} other{TOMÁ {count} COPAS}}",
+  "drinksSips": "{count, plural, =1{TOMÁ 1 TRAGO} other{TOMÁ {count} TRAGOS}}",
+  "frikiQuestionPenalty": "Quien no sepa o repita, se acaba el trago",
+  "winsHidalgosToDistribute": "{count, plural, =1{GANÁ 1 COPA PARA REPARTIR} other{GANÁ {count} COPAS PARA REPARTIR}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
+}

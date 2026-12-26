@@ -3,6 +3,7 @@ import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:wombo_combo_test_target/l10n/app_localizations.dart';
+import 'package:wombo_combo_test_target/l10n/locale_routes.dart';
 
 void main() {
   test('every ARB locale displays the translated gallery and four game labels', () {
@@ -11,15 +12,21 @@ void main() {
       final match = RegExp(r'^app_(.+)\.arb$').firstMatch(file.uri.pathSegments.last);
       if (match != null) catalogs[match[1]!] = jsonDecode(file.readAsStringSync()) as Map<String, dynamic>;
     }
-    expect(catalogs, hasLength(182));
+    expect(catalogs, hasLength(157));
+    final blocks = <String, Map<String, dynamic>>{};
+    for (final file in Directory('../../app/lib/l10n/blocks').listSync().whereType<File>()) {
+      final match = RegExp(r'^app_(.+)\.arb$').firstMatch(file.uri.pathSegments.last);
+      if (match != null) blocks[match[1]!] = jsonDecode(file.readAsStringSync()) as Map<String, dynamic>;
+    }
     const keys = [
       'connectFour', 'connectFourInfo', 'slidingTicTacToe', 'slidingTicTacToeInfo', 'selectPiece', 'selectDestination',
-      'brisca', 'briscaInfo', 'briscaTrump', 'briscaShowHand', 'briscaNextTrick', 'secretSum', 'secretSumInfo', 'secretNumber', 'totalGuess', 'confirmChoice'
+      'brisca', 'briscaInfo', 'briscaTrump', 'briscaShowHand', 'briscaNextTrick', 'secretSum', 'secretSumInfo',
+      'secretNumber', 'totalGuess', 'confirmChoice'
     ];
-    for (final tag in catalogs.keys) {
-      final locale = AppLocalizations.supportedLocales.firstWhere((locale) => locale.toLanguageTag().replaceAll('-', '_') == tag);
+    for (final locale in AppLocalizations.supportedLocales) {
       final text = AppLocalizations(locale);
-      final expected = {...?catalogs[locale.languageCode], ...catalogs[tag]!};
+      final tag = text.gameCatalog;
+      final expected = {...catalogs['en']!, ...catalogs[gameLanguageFor(tag)]!, ...?blocks[tag]};
       expect(text.minigamesTitle, expected['minigamesTitle'], reason: tag);
       for (final key in keys) {
         expect(text.versusText(key), expected['versusText${key[0].toUpperCase()}${key.substring(1)}'], reason: '$tag/$key');

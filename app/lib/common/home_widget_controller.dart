@@ -2,8 +2,8 @@ import 'dart:convert';
 import 'dart:io' show Platform;
 import 'package:flutter/widgets.dart';
 import 'package:home_widget/home_widget.dart';
-import '../l10n/app_localizations.dart';
 import '../l10n/app_localizations_data.dart';
+import '../l10n/locale_routes.dart';
 import '../l10n/system_locale.dart';
 import 'event_theme.dart';
 import 'platform_configuration.dart';
@@ -94,27 +94,13 @@ class GameHomeWidgets {
   }
 
   static String? _localizedAppText(String key, Locale activeLocale) {
-    final locale = SystemLocaleResolver.resolve(<Locale>[activeLocale], AppLocalizations.supportedLocales);
-
-    final candidates = <String>[];
-    final language = locale.languageCode;
-    final script = locale.scriptCode;
-    final country = locale.countryCode;
-
-    if (script != null && script.isNotEmpty && country != null && country.isNotEmpty) {
-      candidates.add('${language}_${script}_$country');
-    }
-    if (script != null && script.isNotEmpty) {
-      candidates.add('${language}_$script');
-    }
-    if (country != null && country.isNotEmpty) {
-      candidates.add('${language}_$country');
-    }
-    candidates.add(language);
-    if (language != 'en') candidates.add('en');
+    final block = gameCatalogFor(languageCode: activeLocale.languageCode, scriptCode: activeLocale.scriptCode,
+      countryCode: activeLocale.countryCode);
+    final language = gameLanguageFor(block);
+    final candidates = <String>['block:$block', language, if (language != 'en') 'en'];
 
     for (final localeKey in candidates) {
-      final value = appLocalizationData[localeKey]?[key];
+      final value = gameLocalizationOverrides[localeKey]?[key] ?? appLocalizationData[localeKey]?[key];
       if (value is String && value.trim().isNotEmpty) {
         return value.trim();
       }

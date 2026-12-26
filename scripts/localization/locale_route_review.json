@@ -9,7 +9,8 @@
       "previous_json": "ru_POSTSOVIET",
       "json": "ru_POSTSOVIET",
       "arb": "ru",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "ady_TR",
@@ -19,7 +20,8 @@
       "previous_json": "tr",
       "json": "tr",
       "arb": "tr",
-      "note": "No distinct generic game catalog for this diaspora language; use the host common-language game and align interface."
+      "note": "No distinct generic game catalog for this diaspora language; use the host common-language game and align interface.",
+      "block_override": null
     },
     {
       "locale": "aeb_TN",
@@ -29,7 +31,8 @@
       "previous_json": "ar_MAGHREB",
       "json": "ar_MAGHREB",
       "arb": "ar",
-      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block."
+      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block.",
+      "block_override": null
     },
     {
       "locale": "alt_RU",
@@ -39,7 +42,8 @@
       "previous_json": "ru_POSTSOVIET",
       "json": "ru_POSTSOVIET",
       "arb": "ru",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "an_ES",
@@ -48,8 +52,9 @@
       "previous_ui_language": "en",
       "previous_json": "es_ES",
       "json": "es_ES",
-      "arb": "es_ES",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "arb": "es",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": "es_ES"
     },
     {
       "locale": "aoz_ID",
@@ -59,7 +64,8 @@
       "previous_json": "id",
       "json": "id",
       "arb": "id",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "apc_IL",
@@ -69,7 +75,8 @@
       "previous_json": "ar_MASHREQ",
       "json": "ar_MASHREQ",
       "arb": "ar",
-      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block."
+      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block.",
+      "block_override": null
     },
     {
       "locale": "apc_JO",
@@ -79,7 +86,8 @@
       "previous_json": "ar_MASHREQ",
       "json": "ar_MASHREQ",
       "arb": "ar",
-      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block."
+      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block.",
+      "block_override": null
     },
     {
       "locale": "apc_LB",
@@ -89,7 +97,8 @@
       "previous_json": "ar_MASHREQ",
       "json": "ar_MASHREQ",
       "arb": "ar",
-      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block."
+      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block.",
+      "block_override": null
     },
     {
       "locale": "apc_PS",
@@ -99,7 +108,8 @@
       "previous_json": "ar_MASHREQ",
       "json": "ar_MASHREQ",
       "arb": "ar",
-      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block."
+      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block.",
+      "block_override": null
     },
     {
       "locale": "apc_SY",
@@ -109,7 +119,8 @@
       "previous_json": "ar_MASHREQ",
       "json": "ar_MASHREQ",
       "arb": "ar",
-      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block."
+      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block.",
+      "block_override": null
     },
     {
       "locale": "apc_TR",
@@ -119,7 +130,8 @@
       "previous_json": "ar_MASHREQ",
       "json": "ar_MASHREQ",
       "arb": "ar",
-      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block."
+      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block.",
+      "block_override": null
     },
     {
       "locale": "apd_SD",
@@ -129,7 +141,8 @@
       "previous_json": "ar_NILE",
       "json": "ar_NILE",
       "arb": "ar",
-      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block."
+      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block.",
+      "block_override": null
     },
     {
       "locale": "arn_CL",
@@ -138,8 +151,9 @@
       "previous_ui_language": "en",
       "previous_json": "es_CL",
       "json": "es_CL",
-      "arb": "es_CL",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "arb": "es",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": "es_CL"
     },
     {
       "locale": "aro_BO",
@@ -149,7 +163,8 @@
       "previous_json": "es_ANDINO",
       "json": "es_ANDINO",
       "arb": "es",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "arq_DZ",
@@ -159,7 +174,8 @@
       "previous_json": "ar_MAGHREB",
       "json": "ar_MAGHREB",
       "arb": "ar",
-      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block."
+      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block.",
+      "block_override": null
     },
     {
       "locale": "ars_SA",
@@ -169,7 +185,8 @@
       "previous_json": "ar_PENINSULA",
       "json": "ar_PENINSULA",
       "arb": "ar",
-      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block."
+      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block.",
+      "block_override": null
     },
     {
       "locale": "ary_MA",
@@ -179,7 +196,8 @@
       "previous_json": "ar_MAGHREB",
       "json": "ar_MAGHREB",
       "arb": "ar",
-      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block."
+      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block.",
+      "block_override": null
     },
     {
       "locale": "arz_EG",
@@ -189,7 +207,8 @@
       "previous_json": "ar_NILE",
       "json": "ar_NILE",
       "arb": "ar",
-      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block."
+      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block.",
+      "block_override": null
     },
     {
       "locale": "ast_ES",
@@ -198,8 +217,9 @@
       "previous_ui_language": "en",
       "previous_json": "es_ES",
       "json": "es_ES",
-      "arb": "es_ES",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "arb": "es",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": "es_ES"
     },
     {
       "locale": "av_RU",
@@ -209,7 +229,8 @@
       "previous_json": "ru_POSTSOVIET",
       "json": "ru_POSTSOVIET",
       "arb": "ru",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "ay_BO",
@@ -219,7 +240,8 @@
       "previous_json": "es_ANDINO",
       "json": "es_ANDINO",
       "arb": "es",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "ay_PE",
@@ -229,7 +251,8 @@
       "previous_json": "es_ANDINO",
       "json": "es_ANDINO",
       "arb": "es",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "ban_Bali_ID",
@@ -239,7 +262,8 @@
       "previous_json": "id",
       "json": "id",
       "arb": "id",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "ban_ID",
@@ -249,7 +273,8 @@
       "previous_json": "id",
       "json": "id",
       "arb": "id",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "bap_NP",
@@ -259,7 +284,8 @@
       "previous_json": "ne",
       "json": "ne",
       "arb": "ne",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "bar_AT",
@@ -269,7 +295,8 @@
       "previous_json": "de",
       "json": "de",
       "arb": "de",
-      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block."
+      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block.",
+      "block_override": null
     },
     {
       "locale": "bar_DE",
@@ -279,7 +306,8 @@
       "previous_json": "de",
       "json": "de",
       "arb": "de",
-      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block."
+      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block.",
+      "block_override": null
     },
     {
       "locale": "bbc_ID",
@@ -289,7 +317,8 @@
       "previous_json": "id",
       "json": "id",
       "arb": "id",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "bci_CI",
@@ -299,7 +328,8 @@
       "previous_json": "fr_WEST_AFRICA",
       "json": "fr_WEST_AFRICA",
       "arb": "fr",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "bej_SD",
@@ -309,7 +339,8 @@
       "previous_json": "ar_NILE",
       "json": "ar_NILE",
       "arb": "ar",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "bew_ID",
@@ -319,7 +350,8 @@
       "previous_json": "id",
       "json": "id",
       "arb": "id",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "bft_PK",
@@ -329,7 +361,8 @@
       "previous_json": "ur",
       "json": "ur",
       "arb": "ur",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "bfy_IN",
@@ -339,7 +372,8 @@
       "previous_json": "hi",
       "json": "hi",
       "arb": "hi",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "bfy_NP",
@@ -349,7 +383,8 @@
       "previous_json": "ne",
       "json": "ne",
       "arb": "ne",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "bgc_IN",
@@ -359,7 +394,8 @@
       "previous_json": "hi",
       "json": "hi",
       "arb": "hi",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "bgx_TR",
@@ -369,7 +405,8 @@
       "previous_json": "tr",
       "json": "tr",
       "arb": "tr",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "bhb_IN",
@@ -379,7 +416,8 @@
       "previous_json": "hi",
       "json": "hi",
       "arb": "hi",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "bhi_IN",
@@ -389,7 +427,8 @@
       "previous_json": "hi",
       "json": "hi",
       "arb": "hi",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "bik_PH",
@@ -399,7 +438,8 @@
       "previous_json": "fil",
       "json": "fil",
       "arb": "fil",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "bjj_IN",
@@ -409,7 +449,8 @@
       "previous_json": "hi",
       "json": "hi",
       "arb": "hi",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "bjn_ID",
@@ -419,7 +460,8 @@
       "previous_json": "id",
       "json": "id",
       "arb": "id",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "bjn_MY",
@@ -429,7 +471,8 @@
       "previous_json": "ms_MY_SG_BN",
       "json": "ms_MY_SG_BN",
       "arb": "ms",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "bku_PH",
@@ -439,7 +482,8 @@
       "previous_json": "fil",
       "json": "fil",
       "arb": "fil",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "blo_BJ",
@@ -449,7 +493,8 @@
       "previous_json": "fr_WEST_AFRICA",
       "json": "fr_WEST_AFRICA",
       "arb": "fr",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "blo_TG",
@@ -459,7 +504,8 @@
       "previous_json": "fr_WEST_AFRICA",
       "json": "fr_WEST_AFRICA",
       "arb": "fr",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "blt_VN",
@@ -469,7 +515,8 @@
       "previous_json": "vi",
       "json": "vi",
       "arb": "vi",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "bpy_IN",
@@ -479,7 +526,8 @@
       "previous_json": "bn",
       "json": "bn",
       "arb": "bn",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "bqi_IR",
@@ -489,7 +537,8 @@
       "previous_json": "fa_IR",
       "json": "fa_IR",
       "arb": "fa",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "bqv_CI",
@@ -499,7 +548,8 @@
       "previous_json": "fr_WEST_AFRICA",
       "json": "fr_WEST_AFRICA",
       "arb": "fr",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "br_FR",
@@ -509,7 +559,8 @@
       "previous_json": "fr_EUROPE",
       "json": "fr_EUROPE",
       "arb": "fr",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "bra_IN",
@@ -519,7 +570,8 @@
       "previous_json": "hi",
       "json": "hi",
       "arb": "hi",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "brh_PK",
@@ -529,7 +581,8 @@
       "previous_json": "ur",
       "json": "ur",
       "arb": "ur",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "bto_PH",
@@ -539,7 +592,8 @@
       "previous_json": "fil",
       "json": "fil",
       "arb": "fil",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "btv_PK",
@@ -549,7 +603,8 @@
       "previous_json": "ur",
       "json": "ur",
       "arb": "ur",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "bua_RU",
@@ -559,7 +614,8 @@
       "previous_json": "ru_POSTSOVIET",
       "json": "ru_POSTSOVIET",
       "arb": "ru",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "buc_YT",
@@ -569,7 +625,8 @@
       "previous_json": "fr_KM_YT",
       "json": "fr_KM_YT",
       "arb": "fr",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "bug_ID",
@@ -579,7 +636,8 @@
       "previous_json": "id",
       "json": "id",
       "arb": "id",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "bug_MY",
@@ -589,7 +647,8 @@
       "previous_json": "ms_MY_SG_BN",
       "json": "ms_MY_SG_BN",
       "arb": "ms",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "bvb_GQ",
@@ -598,8 +657,9 @@
       "previous_ui_language": "en",
       "previous_json": "es_GQ",
       "json": "es_GQ",
-      "arb": "es_ES",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "arb": "es",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "ccp_BD",
@@ -609,7 +669,8 @@
       "previous_json": "bn",
       "json": "bn",
       "arb": "bn",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "ccp_IN",
@@ -619,7 +680,8 @@
       "previous_json": "bn",
       "json": "bn",
       "arb": "bn",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "ccr_SV",
@@ -628,8 +690,9 @@
       "previous_ui_language": "en",
       "previous_json": "es_CENTROAMERICA",
       "json": "es_CENTROAMERICA",
-      "arb": "es_MX",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "arb": "es",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "ce_RU",
@@ -639,7 +702,8 @@
       "previous_json": "ru_POSTSOVIET",
       "json": "ru_POSTSOVIET",
       "arb": "ru",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "ceb_PH",
@@ -649,7 +713,8 @@
       "previous_json": "fil",
       "json": "fil",
       "arb": "fil",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "chm_RU",
@@ -659,7 +724,8 @@
       "previous_json": "ru_POSTSOVIET",
       "json": "ru_POSTSOVIET",
       "arb": "ru",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "cja_KH",
@@ -669,7 +735,8 @@
       "previous_json": "km",
       "json": "km",
       "arb": "km",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "cjm_VN",
@@ -679,7 +746,8 @@
       "previous_json": "vi",
       "json": "vi",
       "arb": "vi",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "co_FR",
@@ -689,7 +757,8 @@
       "previous_json": "fr_EUROPE",
       "json": "fr_EUROPE",
       "arb": "fr",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "cop_EG",
@@ -699,7 +768,8 @@
       "previous_json": "ar_NILE",
       "json": "ar_NILE",
       "arb": "ar",
-      "note": "Classical/liturgical Coptic, not a current community vernacular for gameplay; Egyptian Arabic common. Existing game retained by approved common-language criterion."
+      "note": "Classical/liturgical Coptic, not a current community vernacular for gameplay; Egyptian Arabic common. Existing game retained by approved common-language criterion.",
+      "block_override": null
     },
     {
       "locale": "cps_PH",
@@ -709,7 +779,8 @@
       "previous_json": "fil",
       "json": "fil",
       "arb": "fil",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "crh_UA",
@@ -719,7 +790,8 @@
       "previous_json": "uk",
       "json": "uk",
       "arb": "uk",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "crs_SC",
@@ -729,7 +801,8 @@
       "previous_json": "fr_MU_RE_SC",
       "json": "crs",
       "arb": "crs",
-      "note": "Seychellois Creole, national vernacular; dedicated game catalog and interface for Seychelles."
+      "note": "Seychellois Creole, national vernacular; dedicated game catalog and interface for Seychelles.",
+      "block_override": null
     },
     {
       "locale": "csb_PL",
@@ -739,7 +812,8 @@
       "previous_json": "pl",
       "json": "pl",
       "arb": "pl",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "cu_RU",
@@ -749,7 +823,8 @@
       "previous_json": "ru_POSTSOVIET",
       "json": "ru_POSTSOVIET",
       "arb": "ru",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "dar_RU",
@@ -759,7 +834,8 @@
       "previous_json": "ru_POSTSOVIET",
       "json": "ru_POSTSOVIET",
       "arb": "ru",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "dnj_CI",
@@ -769,7 +845,8 @@
       "previous_json": "fr_WEST_AFRICA",
       "json": "fr_WEST_AFRICA",
       "arb": "fr",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "dtp_MY",
@@ -779,7 +856,8 @@
       "previous_json": "ms_MY_SG_BN",
       "json": "ms_MY_SG_BN",
       "arb": "ms",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "dty_NP",
@@ -789,7 +867,8 @@
       "previous_json": "ne",
       "json": "ne",
       "arb": "ne",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "egl_IT",
@@ -799,7 +878,8 @@
       "previous_json": "it",
       "json": "it",
       "arb": "it",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "ext_ES",
@@ -808,8 +888,9 @@
       "previous_ui_language": "en",
       "previous_json": "es_ES",
       "json": "es_ES",
-      "arb": "es_ES",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "arb": "es",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": "es_ES"
     },
     {
       "locale": "fan_GQ",
@@ -818,8 +899,9 @@
       "previous_ui_language": "en",
       "previous_json": "es_GQ",
       "json": "es_GQ",
-      "arb": "es_ES",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "arb": "es",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "fbl_PH",
@@ -829,7 +911,8 @@
       "previous_json": "fil",
       "json": "fil",
       "arb": "fil",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "fia_SD",
@@ -839,7 +922,8 @@
       "previous_json": "ar_NILE",
       "json": "ar_NILE",
       "arb": "ar",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "fit_SE",
@@ -849,7 +933,8 @@
       "previous_json": "fi",
       "json": "sv",
       "arb": "sv",
-      "note": "Meänkieli is a recognized minority language of Sweden; use the common Swedish block rather than Finnish."
+      "note": "Meänkieli is a recognized minority language of Sweden; use the common Swedish block rather than Finnish.",
+      "block_override": null
     },
     {
       "locale": "frp_FR",
@@ -859,7 +944,8 @@
       "previous_json": "fr_EUROPE",
       "json": "fr_EUROPE",
       "arb": "fr",
-      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block."
+      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block.",
+      "block_override": null
     },
     {
       "locale": "frr_DE",
@@ -869,7 +955,8 @@
       "previous_json": "de",
       "json": "de",
       "arb": "de",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "frs_DE",
@@ -879,7 +966,8 @@
       "previous_json": "de",
       "json": "de",
       "arb": "de",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "fud_WF",
@@ -889,7 +977,8 @@
       "previous_json": "fr_POLYNESIA",
       "json": "fr_POLYNESIA",
       "arb": "fr",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "fur_IT",
@@ -899,7 +988,8 @@
       "previous_json": "it",
       "json": "it",
       "arb": "it",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "fvr_SD",
@@ -909,7 +999,8 @@
       "previous_json": "ar_NILE",
       "json": "ar_NILE",
       "arb": "ar",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "fy_NL",
@@ -919,7 +1010,8 @@
       "previous_json": "nl_NL_BE",
       "json": "nl_NL_BE",
       "arb": "nl",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "gag_MD",
@@ -929,7 +1021,8 @@
       "previous_json": "tr",
       "json": "ru_POSTSOVIET",
       "arb": "ru",
-      "note": "Gagauz minority: Russian is the prevalent regional lingua franca; use Russian post-Soviet block instead of Turkish."
+      "note": "Gagauz minority: Russian is the prevalent regional lingua franca; use Russian post-Soviet block instead of Turkish.",
+      "block_override": null
     },
     {
       "locale": "gan_CN",
@@ -939,7 +1032,8 @@
       "previous_json": "zh_Hans_CN",
       "json": "zh_Hans_CN",
       "arb": "zh",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "gay_ID",
@@ -949,7 +1043,8 @@
       "previous_json": "id",
       "json": "id",
       "arb": "id",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "gbm_IN",
@@ -959,7 +1054,8 @@
       "previous_json": "hi",
       "json": "hi",
       "arb": "hi",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "gbz_IR",
@@ -969,7 +1065,8 @@
       "previous_json": "fa_IR",
       "json": "fa_IR",
       "arb": "fa",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "gcr_GF",
@@ -979,7 +1076,8 @@
       "previous_json": "fr_GF",
       "json": "fr_GF",
       "arb": "fr",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "gez_ET",
@@ -989,7 +1087,8 @@
       "previous_json": "am",
       "json": "am",
       "arb": "am",
-      "note": "Classical/liturgical Ge’ez; Amharic common in the intended Ethiopian context. Existing game retained by approved common-language criterion."
+      "note": "Classical/liturgical Ge’ez; Amharic common in the intended Ethiopian context. Existing game retained by approved common-language criterion.",
+      "block_override": null
     },
     {
       "locale": "gjk_PK",
@@ -999,7 +1098,8 @@
       "previous_json": "ur",
       "json": "ur",
       "arb": "ur",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "gju_PK",
@@ -1009,7 +1109,8 @@
       "previous_json": "ur",
       "json": "ur",
       "arb": "ur",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "glk_IR",
@@ -1019,7 +1120,8 @@
       "previous_json": "fa_IR",
       "json": "fa_IR",
       "arb": "fa",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "gor_ID",
@@ -1029,7 +1131,8 @@
       "previous_json": "id",
       "json": "id",
       "arb": "id",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "gos_NL",
@@ -1039,7 +1142,8 @@
       "previous_json": "nl_NL_BE",
       "json": "nl_NL_BE",
       "arb": "nl",
-      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block."
+      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block.",
+      "block_override": null
     },
     {
       "locale": "grt_BD",
@@ -1049,7 +1153,8 @@
       "previous_json": "bn",
       "json": "bn",
       "arb": "bn",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "gsw_CH",
@@ -1059,7 +1164,8 @@
       "previous_json": "de",
       "json": "de",
       "arb": "de",
-      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block."
+      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block.",
+      "block_override": null
     },
     {
       "locale": "gsw_DE",
@@ -1069,7 +1175,8 @@
       "previous_json": "de",
       "json": "de",
       "arb": "de",
-      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block."
+      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block.",
+      "block_override": null
     },
     {
       "locale": "gsw_FR",
@@ -1079,7 +1186,8 @@
       "previous_json": "fr_EUROPE",
       "json": "fr_EUROPE",
       "arb": "fr",
-      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block."
+      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block.",
+      "block_override": null
     },
     {
       "locale": "gsw_LI",
@@ -1089,7 +1197,8 @@
       "previous_json": "de",
       "json": "de",
       "arb": "de",
-      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block."
+      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block.",
+      "block_override": null
     },
     {
       "locale": "guc_CO",
@@ -1098,8 +1207,9 @@
       "previous_ui_language": "en",
       "previous_json": "es_NORANDINO",
       "json": "es_NORANDINO",
-      "arb": "es_CO",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "arb": "es",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "gvr_NP",
@@ -1109,7 +1219,8 @@
       "previous_json": "ne",
       "json": "ne",
       "arb": "ne",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "hak_CN",
@@ -1119,7 +1230,8 @@
       "previous_json": "zh_Hans_CN",
       "json": "zh_Hans_CN",
       "arb": "zh",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "hak_Hant_TW",
@@ -1128,8 +1240,9 @@
       "previous_ui_language": "en",
       "previous_json": "zh_Hant_TW",
       "json": "zh_Hant_TW",
-      "arb": "zh_Hant",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "arb": "zh",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": "zh_Hant_TW"
     },
     {
       "locale": "haz_AF",
@@ -1139,7 +1252,8 @@
       "previous_json": "fa_AF",
       "json": "fa_AF",
       "arb": "fa",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "hil_PH",
@@ -1149,7 +1263,8 @@
       "previous_json": "fil",
       "json": "fil",
       "arb": "fil",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "hnd_PK",
@@ -1159,7 +1274,8 @@
       "previous_json": "ur",
       "json": "ur",
       "arb": "ur",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "hne_IN",
@@ -1169,7 +1285,8 @@
       "previous_json": "hi",
       "json": "hi",
       "arb": "hi",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "hnj_CN",
@@ -1179,7 +1296,8 @@
       "previous_json": "zh_Hans_CN",
       "json": "zh_Hans_CN",
       "arb": "zh",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "hnj_FR",
@@ -1189,7 +1307,8 @@
       "previous_json": "fr_EUROPE",
       "json": "fr_EUROPE",
       "arb": "fr",
-      "note": "No distinct generic game catalog for this diaspora language; use the host common-language game and align interface."
+      "note": "No distinct generic game catalog for this diaspora language; use the host common-language game and align interface.",
+      "block_override": null
     },
     {
       "locale": "hnj_GF",
@@ -1199,7 +1318,8 @@
       "previous_json": "fr_GF",
       "json": "fr_GF",
       "arb": "fr",
-      "note": "No distinct generic game catalog for this diaspora language; use the host common-language game and align interface."
+      "note": "No distinct generic game catalog for this diaspora language; use the host common-language game and align interface.",
+      "block_override": null
     },
     {
       "locale": "hnj_LA",
@@ -1209,7 +1329,8 @@
       "previous_json": "lo",
       "json": "lo",
       "arb": "lo",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "hnj_MM",
@@ -1219,7 +1340,8 @@
       "previous_json": "my",
       "json": "my",
       "arb": "my",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "hnj_SR",
@@ -1229,7 +1351,8 @@
       "previous_json": "nl_SR",
       "json": "nl_SR",
       "arb": "nl",
-      "note": "No distinct generic game catalog for this diaspora language; use the host common-language game and align interface."
+      "note": "No distinct generic game catalog for this diaspora language; use the host common-language game and align interface.",
+      "block_override": null
     },
     {
       "locale": "hnj_TH",
@@ -1239,7 +1362,8 @@
       "previous_json": "th",
       "json": "th",
       "arb": "th",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "hnj_VN",
@@ -1249,7 +1373,8 @@
       "previous_json": "vi",
       "json": "vi",
       "arb": "vi",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "hnn_PH",
@@ -1259,7 +1384,8 @@
       "previous_json": "fil",
       "json": "fil",
       "arb": "fil",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "hno_PK",
@@ -1269,7 +1395,8 @@
       "previous_json": "ur",
       "json": "ur",
       "arb": "ur",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "hsn_CN",
@@ -1279,7 +1406,8 @@
       "previous_json": "zh_Hans_CN",
       "json": "zh_Hans_CN",
       "arb": "zh",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "iba_MY",
@@ -1289,7 +1417,8 @@
       "previous_json": "ms_MY_SG_BN",
       "json": "ms_MY_SG_BN",
       "arb": "ms",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "ife_TG",
@@ -1299,7 +1428,8 @@
       "previous_json": "fr_WEST_AFRICA",
       "json": "fr_WEST_AFRICA",
       "arb": "fr",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "ilo_PH",
@@ -1309,7 +1439,8 @@
       "previous_json": "fil",
       "json": "fil",
       "arb": "fil",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "inh_RU",
@@ -1319,7 +1450,8 @@
       "previous_json": "ru_POSTSOVIET",
       "json": "ru_POSTSOVIET",
       "arb": "ru",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "izh_RU",
@@ -1329,7 +1461,8 @@
       "previous_json": "ru_POSTSOVIET",
       "json": "ru_POSTSOVIET",
       "arb": "ru",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "jml_NP",
@@ -1339,7 +1472,8 @@
       "previous_json": "ne",
       "json": "ne",
       "arb": "ne",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "jut_DK",
@@ -1349,7 +1483,8 @@
       "previous_json": "da",
       "json": "da",
       "arb": "da",
-      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block."
+      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block.",
+      "block_override": null
     },
     {
       "locale": "kaa_AF",
@@ -1359,7 +1494,8 @@
       "previous_json": "fa_AF",
       "json": "kaa",
       "arb": "kaa",
-      "note": "Use the dedicated language or script interface and game catalog through normal fallback, regardless of the host country."
+      "note": "Use the dedicated language or script interface and game catalog through normal fallback, regardless of the host country.",
+      "block_override": null
     },
     {
       "locale": "kaa_IR",
@@ -1369,7 +1505,8 @@
       "previous_json": "fa_IR",
       "json": "kaa",
       "arb": "kaa",
-      "note": "Use the dedicated language or script interface and game catalog through normal fallback, regardless of the host country."
+      "note": "Use the dedicated language or script interface and game catalog through normal fallback, regardless of the host country.",
+      "block_override": null
     },
     {
       "locale": "kaa_TR",
@@ -1379,7 +1516,8 @@
       "previous_json": "tr",
       "json": "kaa",
       "arb": "kaa",
-      "note": "Karakalpak diaspora; generic Karakalpak interface and Latin game catalog via fallback."
+      "note": "Karakalpak diaspora; generic Karakalpak interface and Latin game catalog via fallback.",
+      "block_override": null
     },
     {
       "locale": "kaw_ID",
@@ -1389,7 +1527,8 @@
       "previous_json": "id",
       "json": "id",
       "arb": "id",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "kbd_RU",
@@ -1399,7 +1538,8 @@
       "previous_json": "ru_POSTSOVIET",
       "json": "ru_POSTSOVIET",
       "arb": "ru",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "kbd_TR",
@@ -1409,7 +1549,8 @@
       "previous_json": "tr",
       "json": "tr",
       "arb": "tr",
-      "note": "No distinct generic game catalog for this diaspora language; use the host common-language game and align interface."
+      "note": "No distinct generic game catalog for this diaspora language; use the host common-language game and align interface.",
+      "block_override": null
     },
     {
       "locale": "kdt_KH",
@@ -1419,7 +1560,8 @@
       "previous_json": "km",
       "json": "km",
       "arb": "km",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "kdt_LA",
@@ -1429,7 +1571,8 @@
       "previous_json": "lo",
       "json": "lo",
       "arb": "lo",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "kdt_TH",
@@ -1439,7 +1582,8 @@
       "previous_json": "th",
       "json": "th",
       "arb": "th",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "kea_CV",
@@ -1449,7 +1593,8 @@
       "previous_json": "pt_AFRICA",
       "json": "kea",
       "arb": "kea",
-      "note": "Cape Verdean Creole, national vernacular; dedicated game catalog and interface for Cape Verde."
+      "note": "Cape Verdean Creole, national vernacular; dedicated game catalog and interface for Cape Verde.",
+      "block_override": null
     },
     {
       "locale": "kfo_CI",
@@ -1459,7 +1604,8 @@
       "previous_json": "fr_WEST_AFRICA",
       "json": "fr_WEST_AFRICA",
       "arb": "fr",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "kfr_IN",
@@ -1469,7 +1615,8 @@
       "previous_json": "gu",
       "json": "gu",
       "arb": "gu",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "kfy_IN",
@@ -1479,7 +1626,8 @@
       "previous_json": "hi",
       "json": "hi",
       "arb": "hi",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "kge_ID",
@@ -1489,7 +1637,8 @@
       "previous_json": "id",
       "json": "id",
       "arb": "id",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "khb_CN",
@@ -1499,7 +1648,8 @@
       "previous_json": "zh_Hans_CN",
       "json": "zh_Hans_CN",
       "arb": "zh",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "kht_MM",
@@ -1509,7 +1659,8 @@
       "previous_json": "my",
       "json": "my",
       "arb": "my",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "khw_PK",
@@ -1519,7 +1670,8 @@
       "previous_json": "ur",
       "json": "ur",
       "arb": "ur",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "kiu_TR",
@@ -1529,7 +1681,8 @@
       "previous_json": "tr",
       "json": "tr",
       "arb": "tr",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "kjg_LA",
@@ -1539,7 +1692,8 @@
       "previous_json": "lo",
       "json": "lo",
       "arb": "lo",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "kmb_AO",
@@ -1549,7 +1703,8 @@
       "previous_json": "pt_AFRICA",
       "json": "pt_AFRICA",
       "arb": "pt",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "knn_IN",
@@ -1559,7 +1714,8 @@
       "previous_json": "kok",
       "json": "kok",
       "arb": "kok",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "koi_RU",
@@ -1569,7 +1725,8 @@
       "previous_json": "ru_POSTSOVIET",
       "json": "ru_POSTSOVIET",
       "arb": "ru",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "krc_RU",
@@ -1579,7 +1736,8 @@
       "previous_json": "ru_POSTSOVIET",
       "json": "ru_POSTSOVIET",
       "arb": "ru",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "krj_PH",
@@ -1589,7 +1747,8 @@
       "previous_json": "fil",
       "json": "fil",
       "arb": "fil",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "krl_RU",
@@ -1599,7 +1758,8 @@
       "previous_json": "ru_POSTSOVIET",
       "json": "ru_POSTSOVIET",
       "arb": "ru",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "ks_PK",
@@ -1609,7 +1769,8 @@
       "previous_json": "ur",
       "json": "ks",
       "arb": "ks",
-      "note": "Use the dedicated language or script interface and game catalog through normal fallback, regardless of the host country."
+      "note": "Use the dedicated language or script interface and game catalog through normal fallback, regardless of the host country.",
+      "block_override": null
     },
     {
       "locale": "ksh_DE",
@@ -1619,7 +1780,8 @@
       "previous_json": "de",
       "json": "de",
       "arb": "de",
-      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block."
+      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block.",
+      "block_override": null
     },
     {
       "locale": "kum_RU",
@@ -1629,7 +1791,8 @@
       "previous_json": "ru_POSTSOVIET",
       "json": "ru_POSTSOVIET",
       "arb": "ru",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "kv_RU",
@@ -1639,7 +1802,8 @@
       "previous_json": "ru_POSTSOVIET",
       "json": "ru_POSTSOVIET",
       "arb": "ru",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "kvr_ID",
@@ -1649,7 +1813,8 @@
       "previous_json": "id",
       "json": "id",
       "arb": "id",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "kvx_PK",
@@ -1659,7 +1824,8 @@
       "previous_json": "ur",
       "json": "ur",
       "arb": "ur",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "kxm_TH",
@@ -1669,7 +1835,8 @@
       "previous_json": "th",
       "json": "th",
       "arb": "th",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "kxp_PK",
@@ -1679,7 +1846,8 @@
       "previous_json": "ur",
       "json": "ur",
       "arb": "ur",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "la_VA",
@@ -1689,7 +1857,8 @@
       "previous_json": "it",
       "json": "it",
       "arb": "it",
-      "note": "Latin is an institutional/liturgical locale rather than an ordinary vernacular; Italian everyday fallback. Existing game retained by approved common-language criterion."
+      "note": "Latin is an institutional/liturgical locale rather than an ordinary vernacular; Italian everyday fallback. Existing game retained by approved common-language criterion.",
+      "block_override": null
     },
     {
       "locale": "lad_IL",
@@ -1699,7 +1868,8 @@
       "previous_json": "he",
       "json": "he",
       "arb": "he",
-      "note": "No distinct generic game catalog for this diaspora language; use the host common-language game and align interface."
+      "note": "No distinct generic game catalog for this diaspora language; use the host common-language game and align interface.",
+      "block_override": null
     },
     {
       "locale": "lah_IN",
@@ -1709,7 +1879,8 @@
       "previous_json": "pa_IN",
       "json": "pa_IN",
       "arb": "pa",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "lah_PK",
@@ -1718,8 +1889,9 @@
       "previous_ui_language": "en",
       "previous_json": "pa_PK",
       "json": "pa_PK",
-      "arb": "pa_Arab_PK",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "arb": "pa",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": "pa_PK"
     },
     {
       "locale": "lb_LU",
@@ -1729,7 +1901,8 @@
       "previous_json": "de",
       "json": "lb",
       "arb": "lb",
-      "note": "Luxembourgish national language; dedicated game content and interface for Luxembourg."
+      "note": "Luxembourgish national language; dedicated game content and interface for Luxembourg.",
+      "block_override": null
     },
     {
       "locale": "lbe_RU",
@@ -1739,7 +1912,8 @@
       "previous_json": "ru_POSTSOVIET",
       "json": "ru_POSTSOVIET",
       "arb": "ru",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "lbw_ID",
@@ -1749,7 +1923,8 @@
       "previous_json": "id",
       "json": "id",
       "arb": "id",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "lcp_CN",
@@ -1759,7 +1934,8 @@
       "previous_json": "zh_Hans_CN",
       "json": "zh_Hans_CN",
       "arb": "zh",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "lcp_TH",
@@ -1769,7 +1945,8 @@
       "previous_json": "th",
       "json": "th",
       "arb": "th",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "len_SV",
@@ -1778,8 +1955,9 @@
       "previous_ui_language": "en",
       "previous_json": "es_CENTROAMERICA",
       "json": "es_CENTROAMERICA",
-      "arb": "es_MX",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "arb": "es",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "lep_IN",
@@ -1789,7 +1967,8 @@
       "previous_json": "ne",
       "json": "ne",
       "arb": "ne",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "lep_NP",
@@ -1799,7 +1978,8 @@
       "previous_json": "ne",
       "json": "ne",
       "arb": "ne",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "lez_RU",
@@ -1809,7 +1989,8 @@
       "previous_json": "ru_POSTSOVIET",
       "json": "ru_POSTSOVIET",
       "arb": "ru",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "li_NL",
@@ -1819,7 +2000,8 @@
       "previous_json": "nl_NL_BE",
       "json": "nl_NL_BE",
       "arb": "nl",
-      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block."
+      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block.",
+      "block_override": null
     },
     {
       "locale": "lif_IN",
@@ -1829,7 +2011,8 @@
       "previous_json": "ne",
       "json": "ne",
       "arb": "ne",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "lif_NP",
@@ -1839,7 +2022,8 @@
       "previous_json": "ne",
       "json": "ne",
       "arb": "ne",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "lij_IT",
@@ -1849,7 +2033,8 @@
       "previous_json": "it",
       "json": "it",
       "arb": "it",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "lis_CN",
@@ -1859,7 +2044,8 @@
       "previous_json": "zh_Hans_CN",
       "json": "zh_Hans_CN",
       "arb": "zh",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "ljp_ID",
@@ -1869,7 +2055,8 @@
       "previous_json": "id",
       "json": "id",
       "arb": "id",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "lki_IR",
@@ -1879,7 +2066,8 @@
       "previous_json": "fa_IR",
       "json": "fa_IR",
       "arb": "fa",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "lld_IT",
@@ -1889,7 +2077,8 @@
       "previous_json": "it",
       "json": "it",
       "arb": "it",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "lmn_IN",
@@ -1899,7 +2088,8 @@
       "previous_json": "hi",
       "json": "hi",
       "arb": "hi",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "lmo_CH",
@@ -1909,7 +2099,8 @@
       "previous_json": "it",
       "json": "it",
       "arb": "it",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "lmo_IT",
@@ -1919,7 +2110,8 @@
       "previous_json": "it",
       "json": "it",
       "arb": "it",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "ln_AO",
@@ -1929,7 +2121,8 @@
       "previous_json": "pt_AFRICA",
       "json": "ln",
       "arb": "ln",
-      "note": "Use the dedicated language or script interface and game catalog through normal fallback, regardless of the host country."
+      "note": "Use the dedicated language or script interface and game catalog through normal fallback, regardless of the host country.",
+      "block_override": null
     },
     {
       "locale": "lrc_IR",
@@ -1939,7 +2132,8 @@
       "previous_json": "fa_IR",
       "json": "fa_IR",
       "arb": "fa",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "ltg_LV",
@@ -1949,7 +2143,8 @@
       "previous_json": "lv",
       "json": "lv",
       "arb": "lv",
-      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block."
+      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block.",
+      "block_override": null
     },
     {
       "locale": "luz_IR",
@@ -1959,7 +2154,8 @@
       "previous_json": "fa_IR",
       "json": "fa_IR",
       "arb": "fa",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "lwl_TH",
@@ -1969,7 +2165,8 @@
       "previous_json": "th",
       "json": "th",
       "arb": "th",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "lzh_CN",
@@ -1979,7 +2176,8 @@
       "previous_json": "zh_Hans_CN",
       "json": "zh_Hans_CN",
       "arb": "zh",
-      "note": "Classical written Chinese, not a contemporary minority spoken language; standard Mandarin common. Existing game retained by approved common-language criterion."
+      "note": "Classical written Chinese, not a contemporary minority spoken language; standard Mandarin common. Existing game retained by approved common-language criterion.",
+      "block_override": null
     },
     {
       "locale": "lzz_Geor_GE",
@@ -1989,7 +2187,8 @@
       "previous_json": "ka",
       "json": "ka",
       "arb": "ka",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "lzz_TR",
@@ -1999,7 +2198,8 @@
       "previous_json": "tr",
       "json": "tr",
       "arb": "tr",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "mad_ID",
@@ -2009,7 +2209,8 @@
       "previous_json": "id",
       "json": "id",
       "arb": "id",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "mak_ID",
@@ -2019,7 +2220,8 @@
       "previous_json": "id",
       "json": "id",
       "arb": "id",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "maz_MX",
@@ -2028,8 +2230,9 @@
       "previous_ui_language": "en",
       "previous_json": "es_MX",
       "json": "es_MX",
-      "arb": "es_MX",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "arb": "es",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": "es_MX"
     },
     {
       "locale": "mdf_RU",
@@ -2039,7 +2242,8 @@
       "previous_json": "ru_POSTSOVIET",
       "json": "ru_POSTSOVIET",
       "arb": "ru",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "mdh_PH",
@@ -2049,7 +2253,8 @@
       "previous_json": "fil",
       "json": "fil",
       "arb": "fil",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "mdr_ID",
@@ -2059,7 +2264,8 @@
       "previous_json": "id",
       "json": "id",
       "arb": "id",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "mfa_TH",
@@ -2069,7 +2275,8 @@
       "previous_json": "th",
       "json": "th",
       "arb": "th",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "mfe_MU",
@@ -2079,7 +2286,8 @@
       "previous_json": "fr_MU_RE_SC",
       "json": "mfe",
       "arb": "mfe",
-      "note": "Mauritian Creole, national vernacular; dedicated game catalog and interface for Mauritius."
+      "note": "Mauritian Creole, national vernacular; dedicated game catalog and interface for Mauritius.",
+      "block_override": null
     },
     {
       "locale": "mgp_NP",
@@ -2089,7 +2297,8 @@
       "previous_json": "ne",
       "json": "ne",
       "arb": "ne",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "mhn_IT",
@@ -2099,7 +2308,8 @@
       "previous_json": "it",
       "json": "it",
       "arb": "it",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "min_ID",
@@ -2109,7 +2319,8 @@
       "previous_json": "id",
       "json": "id",
       "arb": "id",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "mls_SD",
@@ -2119,7 +2330,8 @@
       "previous_json": "ar_NILE",
       "json": "ar_NILE",
       "arb": "ar",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "mni_BD",
@@ -2129,7 +2341,8 @@
       "previous_json": "bn",
       "json": "mni",
       "arb": "mni",
-      "note": "Historical Meitei diaspora; generic Bengali-script ARB/game fallback, Meitei Mayek separately selectable."
+      "note": "Historical Meitei diaspora; generic Bengali-script ARB/game fallback, Meitei Mayek separately selectable.",
+      "block_override": null
     },
     {
       "locale": "mnw_TH",
@@ -2139,7 +2352,8 @@
       "previous_json": "th",
       "json": "mnw",
       "arb": "mnw",
-      "note": "Use the dedicated language or script interface and game catalog through normal fallback, regardless of the host country."
+      "note": "Use the dedicated language or script interface and game catalog through normal fallback, regardless of the host country.",
+      "block_override": null
     },
     {
       "locale": "mrd_NP",
@@ -2149,7 +2363,8 @@
       "previous_json": "ne",
       "json": "ne",
       "arb": "ne",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "mrj_RU",
@@ -2159,7 +2374,8 @@
       "previous_json": "ru_POSTSOVIET",
       "json": "ru_POSTSOVIET",
       "arb": "ru",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "mro_BD",
@@ -2169,7 +2385,8 @@
       "previous_json": "bn",
       "json": "bn",
       "arb": "bn",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "mtr_IN",
@@ -2179,7 +2396,8 @@
       "previous_json": "hi",
       "json": "hi",
       "arb": "hi",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "mvy_PK",
@@ -2189,7 +2407,8 @@
       "previous_json": "ur",
       "json": "ur",
       "arb": "ur",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "mwv_ID",
@@ -2199,7 +2418,8 @@
       "previous_json": "id",
       "json": "id",
       "arb": "id",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "myv_RU",
@@ -2209,7 +2429,8 @@
       "previous_json": "ru_POSTSOVIET",
       "json": "ru_POSTSOVIET",
       "arb": "ru",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "mzn_IR",
@@ -2219,7 +2440,8 @@
       "previous_json": "fa_IR",
       "json": "fa_IR",
       "arb": "fa",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "nan_CN",
@@ -2229,7 +2451,8 @@
       "previous_json": "zh_Hans_CN",
       "json": "zh_Hans_CN",
       "arb": "zh",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "nan_Hant_TW",
@@ -2238,8 +2461,9 @@
       "previous_ui_language": "en",
       "previous_json": "zh_Hant_TW",
       "json": "zh_Hant_TW",
-      "arb": "zh_Hant",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "arb": "zh",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": "zh_Hant_TW"
     },
     {
       "locale": "nan_MO",
@@ -2249,7 +2473,8 @@
       "previous_json": "yue",
       "json": "yue",
       "arb": "yue",
-      "note": "No distinct generic game catalog for this diaspora language; use the host common-language game and align interface."
+      "note": "No distinct generic game catalog for this diaspora language; use the host common-language game and align interface.",
+      "block_override": null
     },
     {
       "locale": "nap_IT",
@@ -2259,7 +2484,8 @@
       "previous_json": "it",
       "json": "it",
       "arb": "it",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "nch_MX",
@@ -2268,8 +2494,9 @@
       "previous_ui_language": "en",
       "previous_json": "es_MX",
       "json": "es_MX",
-      "arb": "es_MX",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "arb": "es",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": "es_MX"
     },
     {
       "locale": "nds_DE",
@@ -2279,7 +2506,8 @@
       "previous_json": "de",
       "json": "de",
       "arb": "de",
-      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block."
+      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block.",
+      "block_override": null
     },
     {
       "locale": "nds_NL",
@@ -2289,7 +2517,8 @@
       "previous_json": "nl_NL_BE",
       "json": "nl_NL_BE",
       "arb": "nl",
-      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block."
+      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block.",
+      "block_override": null
     },
     {
       "locale": "nhe_MX",
@@ -2298,8 +2527,9 @@
       "previous_ui_language": "en",
       "previous_json": "es_MX",
       "json": "es_MX",
-      "arb": "es_MX",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "arb": "es",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": "es_MX"
     },
     {
       "locale": "nhw_MX",
@@ -2308,8 +2538,9 @@
       "previous_ui_language": "en",
       "previous_json": "es_MX",
       "json": "es_MX",
-      "arb": "es_MX",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "arb": "es",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": "es_MX"
     },
     {
       "locale": "nij_ID",
@@ -2319,7 +2550,8 @@
       "previous_json": "id",
       "json": "id",
       "arb": "id",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "no",
@@ -2329,7 +2561,8 @@
       "previous_json": "en_world",
       "json": "nb",
       "arb": "nb",
-      "note": "Generic Norwegian macrolanguage alias; same Bokmål content and ARB, no country required."
+      "note": "Generic Norwegian macrolanguage alias; same Bokmål content and ARB, no country required.",
+      "block_override": null
     },
     {
       "locale": "nod_TH",
@@ -2339,7 +2572,8 @@
       "previous_json": "th",
       "json": "th",
       "arb": "th",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "noe_IN",
@@ -2349,7 +2583,8 @@
       "previous_json": "hi",
       "json": "hi",
       "arb": "hi",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "nxq_CN",
@@ -2359,7 +2594,8 @@
       "previous_json": "zh_Hans_CN",
       "json": "zh_Hans_CN",
       "arb": "zh",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "oc_ES",
@@ -2368,8 +2604,9 @@
       "previous_ui_language": "en",
       "previous_json": "es_ES",
       "json": "es_ES",
-      "arb": "es_ES",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "arb": "es",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": "es_ES"
     },
     {
       "locale": "oc_FR",
@@ -2379,7 +2616,8 @@
       "previous_json": "fr_EUROPE",
       "json": "fr_EUROPE",
       "arb": "fr",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "os_RU",
@@ -2389,7 +2627,8 @@
       "previous_json": "ru_POSTSOVIET",
       "json": "ru_POSTSOVIET",
       "arb": "ru",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "pag_PH",
@@ -2399,7 +2638,8 @@
       "previous_json": "fil",
       "json": "fil",
       "arb": "fil",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "pam_PH",
@@ -2409,7 +2649,8 @@
       "previous_json": "fil",
       "json": "fil",
       "arb": "fil",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "pcd_FR",
@@ -2419,7 +2660,8 @@
       "previous_json": "fr_EUROPE",
       "json": "fr_EUROPE",
       "arb": "fr",
-      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block."
+      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block.",
+      "block_override": null
     },
     {
       "locale": "pfl_DE",
@@ -2429,7 +2671,8 @@
       "previous_json": "de",
       "json": "de",
       "arb": "de",
-      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block."
+      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block.",
+      "block_override": null
     },
     {
       "locale": "pms_IT",
@@ -2439,7 +2682,8 @@
       "previous_json": "it",
       "json": "it",
       "arb": "it",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "pnt_Cyrl_RU",
@@ -2449,7 +2693,8 @@
       "previous_json": "ru_POSTSOVIET",
       "json": "ru_POSTSOVIET",
       "arb": "ru",
-      "note": "No distinct generic game catalog for this diaspora language; use the host common-language game and align interface."
+      "note": "No distinct generic game catalog for this diaspora language; use the host common-language game and align interface.",
+      "block_override": null
     },
     {
       "locale": "pnt_GR",
@@ -2459,7 +2704,8 @@
       "previous_json": "el",
       "json": "el",
       "arb": "el",
-      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block."
+      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block.",
+      "block_override": null
     },
     {
       "locale": "pnt_Latn_TR",
@@ -2469,7 +2715,8 @@
       "previous_json": "tr",
       "json": "tr",
       "arb": "tr",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "ppl_SV",
@@ -2478,8 +2725,9 @@
       "previous_ui_language": "en",
       "previous_json": "es_CENTROAMERICA",
       "json": "es_CENTROAMERICA",
-      "arb": "es_MX",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "arb": "es",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "prd_AF",
@@ -2489,7 +2737,8 @@
       "previous_json": "fa_AF",
       "json": "fa_AF",
       "arb": "fa",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "prd_IR",
@@ -2499,7 +2748,8 @@
       "previous_json": "fa_IR",
       "json": "fa_IR",
       "arb": "fa",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "puu_GA",
@@ -2509,7 +2759,8 @@
       "previous_json": "fr_CENTRAL_AFRICA",
       "json": "fr_CENTRAL_AFRICA",
       "arb": "fr",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "quc_GT",
@@ -2518,8 +2769,9 @@
       "previous_ui_language": "en",
       "previous_json": "es_CENTROAMERICA",
       "json": "es_CENTROAMERICA",
-      "arb": "es_MX",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "arb": "es",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "qug_EC",
@@ -2529,7 +2781,8 @@
       "previous_json": "es_ANDINO",
       "json": "es_ANDINO",
       "arb": "es",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "rcf_RE",
@@ -2539,7 +2792,8 @@
       "previous_json": "fr_MU_RE_SC",
       "json": "fr_MU_RE_SC",
       "arb": "fr",
-      "note": "Réunion Creole is a widespread vernacular; French official/school language; no own game block. Existing game retained by approved common-language criterion."
+      "note": "Réunion Creole is a widespread vernacular; French official/school language; no own game block. Existing game retained by approved common-language criterion.",
+      "block_override": null
     },
     {
       "locale": "rej_ID",
@@ -2549,7 +2803,8 @@
       "previous_json": "id",
       "json": "id",
       "arb": "id",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "rgn_IT",
@@ -2559,7 +2814,8 @@
       "previous_json": "it",
       "json": "it",
       "arb": "it",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "rif_NL",
@@ -2569,7 +2825,8 @@
       "previous_json": "nl_NL_BE",
       "json": "rif_MA",
       "arb": "rif",
-      "note": "Riffian diaspora uses generic Latin Tarifit UI and Moroccan game block; Tifinagh separately selectable."
+      "note": "Riffian diaspora uses generic Latin Tarifit UI and Moroccan game block; Tifinagh separately selectable.",
+      "block_override": null
     },
     {
       "locale": "rjs_NP",
@@ -2579,7 +2836,8 @@
       "previous_json": "ne",
       "json": "ne",
       "arb": "ne",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "rkt_BD",
@@ -2589,7 +2847,8 @@
       "previous_json": "bn",
       "json": "bn",
       "arb": "bn",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "rkt_IN",
@@ -2599,7 +2858,8 @@
       "previous_json": "bn",
       "json": "bn",
       "arb": "bn",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "rmf_FI",
@@ -2609,7 +2869,8 @@
       "previous_json": "fi",
       "json": "fi",
       "arb": "fi",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "rmo_CH",
@@ -2619,7 +2880,8 @@
       "previous_json": "de",
       "json": "de",
       "arb": "de",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "rmt_IR",
@@ -2629,7 +2891,8 @@
       "previous_json": "fa_IR",
       "json": "fa_IR",
       "arb": "fa",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "rmu_SE",
@@ -2639,7 +2902,8 @@
       "previous_json": "sv",
       "json": "sv",
       "arb": "sv",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "rob_ID",
@@ -2649,7 +2913,8 @@
       "previous_json": "id",
       "json": "id",
       "arb": "id",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "rue_UA",
@@ -2659,7 +2924,8 @@
       "previous_json": "uk",
       "json": "uk",
       "arb": "uk",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "ryu_JP",
@@ -2669,7 +2935,8 @@
       "previous_json": "ja",
       "json": "ja",
       "arb": "ja",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "sa_IN",
@@ -2679,7 +2946,8 @@
       "previous_json": "hi",
       "json": "hi",
       "arb": "hi",
-      "note": "Classical/liturgical Sanskrit with no own cultural block; Hindi existing common fallback. Existing game retained by approved common-language criterion."
+      "note": "Classical/liturgical Sanskrit with no own cultural block; Hindi existing common fallback. Existing game retained by approved common-language criterion.",
+      "block_override": null
     },
     {
       "locale": "sah_RU",
@@ -2689,7 +2957,8 @@
       "previous_json": "ru_POSTSOVIET",
       "json": "ru_POSTSOVIET",
       "arb": "ru",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "sas_ID",
@@ -2699,7 +2968,8 @@
       "previous_json": "id",
       "json": "id",
       "arb": "id",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "sc_IT",
@@ -2709,7 +2979,8 @@
       "previous_json": "it",
       "json": "it",
       "arb": "it",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "scn_IT",
@@ -2719,7 +2990,8 @@
       "previous_json": "it",
       "json": "it",
       "arb": "it",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "sdc_IT",
@@ -2729,7 +3001,8 @@
       "previous_json": "it",
       "json": "it",
       "arb": "it",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "sdh_IR",
@@ -2739,7 +3012,8 @@
       "previous_json": "fa_IR",
       "json": "fa_IR",
       "arb": "fa",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "sef_CI",
@@ -2749,7 +3023,8 @@
       "previous_json": "fr_WEST_AFRICA",
       "json": "fr_WEST_AFRICA",
       "arb": "fr",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "sei_MX",
@@ -2758,8 +3033,9 @@
       "previous_ui_language": "en",
       "previous_json": "es_MX",
       "json": "es_MX",
-      "arb": "es_MX",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "arb": "es",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": "es_MX"
     },
     {
       "locale": "sgs_LT",
@@ -2769,7 +3045,8 @@
       "previous_json": "lt",
       "json": "lt",
       "arb": "lt",
-      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block."
+      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block.",
+      "block_override": null
     },
     {
       "locale": "sid_ET",
@@ -2779,7 +3056,8 @@
       "previous_json": "am",
       "json": "am",
       "arb": "am",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "sly_ID",
@@ -2789,7 +3067,8 @@
       "previous_json": "id",
       "json": "id",
       "arb": "id",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "sma_SE",
@@ -2799,7 +3078,8 @@
       "previous_json": "sv",
       "json": "sv",
       "arb": "sv",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "smj_SE",
@@ -2809,7 +3089,8 @@
       "previous_json": "sv",
       "json": "sv",
       "arb": "sv",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "smn_FI",
@@ -2819,7 +3100,8 @@
       "previous_json": "fi",
       "json": "fi",
       "arb": "fi",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "sms_FI",
@@ -2829,7 +3111,8 @@
       "previous_json": "fi",
       "json": "fi",
       "arb": "fi",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "sou_TH",
@@ -2839,7 +3122,8 @@
       "previous_json": "th",
       "json": "th",
       "arb": "th",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "srn_SR",
@@ -2849,7 +3133,8 @@
       "previous_json": "nl_SR",
       "json": "nl_SR",
       "arb": "nl",
-      "note": "Sranan Tongo functions as a national lingua franca; no own game block; Dutch official/school fallback. Existing game retained by approved common-language criterion."
+      "note": "Sranan Tongo functions as a national lingua franca; no own game block; Dutch official/school fallback. Existing game retained by approved common-language criterion.",
+      "block_override": null
     },
     {
       "locale": "stq_DE",
@@ -2859,7 +3144,8 @@
       "previous_json": "de",
       "json": "de",
       "arb": "de",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "su_ID",
@@ -2869,7 +3155,8 @@
       "previous_json": "id",
       "json": "id",
       "arb": "id",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "swg_DE",
@@ -2879,7 +3166,8 @@
       "previous_json": "de",
       "json": "de",
       "arb": "de",
-      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block."
+      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block.",
+      "block_override": null
     },
     {
       "locale": "sxn_ID",
@@ -2889,7 +3177,8 @@
       "previous_json": "id",
       "json": "id",
       "arb": "id",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "syl_BD",
@@ -2899,7 +3188,8 @@
       "previous_json": "bn",
       "json": "bn",
       "arb": "bn",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "syr_IQ",
@@ -2909,7 +3199,8 @@
       "previous_json": "ar_MASHREQ",
       "json": "ar_MASHREQ",
       "arb": "ar",
-      "note": "Syriac is a liturgical/classical designation, with modern Neo-Aramaic varieties distinct; Arabic existing common fallback. Existing game retained by approved common-language criterion."
+      "note": "Syriac is a liturgical/classical designation, with modern Neo-Aramaic varieties distinct; Arabic existing common fallback. Existing game retained by approved common-language criterion.",
+      "block_override": null
     },
     {
       "locale": "syr_SY",
@@ -2919,7 +3210,8 @@
       "previous_json": "ar_MASHREQ",
       "json": "ar_MASHREQ",
       "arb": "ar",
-      "note": "Syriac is a liturgical/classical designation, with modern Neo-Aramaic varieties distinct; Arabic existing common fallback. Existing game retained by approved common-language criterion."
+      "note": "Syriac is a liturgical/classical designation, with modern Neo-Aramaic varieties distinct; Arabic existing common fallback. Existing game retained by approved common-language criterion.",
+      "block_override": null
     },
     {
       "locale": "szl_PL",
@@ -2929,7 +3221,8 @@
       "previous_json": "pl",
       "json": "pl",
       "arb": "pl",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "taj_NP",
@@ -2939,7 +3232,8 @@
       "previous_json": "ne",
       "json": "ne",
       "arb": "ne",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "tbw_PH",
@@ -2949,7 +3243,8 @@
       "previous_json": "fil",
       "json": "fil",
       "arb": "fil",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "tcy_IN",
@@ -2959,7 +3254,8 @@
       "previous_json": "kn",
       "json": "kn",
       "arb": "kn",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "tdd_CN",
@@ -2969,7 +3265,8 @@
       "previous_json": "zh_Hans_CN",
       "json": "zh_Hans_CN",
       "arb": "zh",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "tdg_NP",
@@ -2979,7 +3276,8 @@
       "previous_json": "ne",
       "json": "ne",
       "arb": "ne",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "tdh_NP",
@@ -2989,7 +3287,8 @@
       "previous_json": "ne",
       "json": "ne",
       "arb": "ne",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "tkr_AZ",
@@ -2999,7 +3298,8 @@
       "previous_json": "az",
       "json": "az",
       "arb": "az",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "tkt_NP",
@@ -3009,7 +3309,8 @@
       "previous_json": "ne",
       "json": "ne",
       "arb": "ne",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "tru_TR",
@@ -3019,7 +3320,8 @@
       "previous_json": "tr",
       "json": "tr",
       "arb": "tr",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "trv_TW",
@@ -3028,8 +3330,9 @@
       "previous_ui_language": "en",
       "previous_json": "zh_Hant_TW",
       "json": "zh_Hant_TW",
-      "arb": "zh_Hant",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "arb": "zh",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": "zh_Hant_TW"
     },
     {
       "locale": "trw_PK",
@@ -3039,7 +3342,8 @@
       "previous_json": "ur",
       "json": "ur",
       "arb": "ur",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "tsg_PH",
@@ -3049,7 +3353,8 @@
       "previous_json": "fil",
       "json": "fil",
       "arb": "fil",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "tts_TH",
@@ -3059,7 +3364,8 @@
       "previous_json": "th",
       "json": "th",
       "arb": "th",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "ttt_AZ",
@@ -3069,7 +3375,8 @@
       "previous_json": "az",
       "json": "az",
       "arb": "az",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "ty_PF",
@@ -3079,7 +3386,8 @@
       "previous_json": "fr_POLYNESIA",
       "json": "fr_POLYNESIA",
       "arb": "fr",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "tyv_RU",
@@ -3089,7 +3397,8 @@
       "previous_json": "ru_POSTSOVIET",
       "json": "ru_POSTSOVIET",
       "arb": "ru",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "udm_RU",
@@ -3099,7 +3408,8 @@
       "previous_json": "ru_POSTSOVIET",
       "json": "ru_POSTSOVIET",
       "arb": "ru",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "ug_AF",
@@ -3109,7 +3419,8 @@
       "previous_json": "fa_AF",
       "json": "ug",
       "arb": "ug",
-      "note": "Use the dedicated language or script interface and game catalog through normal fallback, regardless of the host country."
+      "note": "Use the dedicated language or script interface and game catalog through normal fallback, regardless of the host country.",
+      "block_override": null
     },
     {
       "locale": "ug_Cyrl_KZ",
@@ -3118,8 +3429,9 @@
       "previous_ui_language": "en",
       "previous_json": "ru_POSTSOVIET",
       "json": "ug_Cyrl",
-      "arb": "ug_Cyrl",
-      "note": "Cyrillic Uyghur for Central Asia, principally Kazakhstan; locally adapted game content and UI. USD alternatives not needed for this Kazakhstan route."
+      "arb": "ug",
+      "note": "Cyrillic Uyghur for Central Asia, principally Kazakhstan; locally adapted game content and UI. USD alternatives not needed for this Kazakhstan route.",
+      "block_override": "ug_Cyrl"
     },
     {
       "locale": "ug_Cyrl_MN",
@@ -3128,8 +3440,9 @@
       "previous_ui_language": "en",
       "previous_json": "mn_MN",
       "json": "ug_Cyrl",
-      "arb": "ug_Cyrl",
-      "note": "Use the dedicated language or script interface and game catalog through normal fallback, regardless of the host country."
+      "arb": "ug",
+      "note": "Use the dedicated language or script interface and game catalog through normal fallback, regardless of the host country.",
+      "block_override": "ug_Cyrl"
     },
     {
       "locale": "umb_AO",
@@ -3139,7 +3452,8 @@
       "previous_json": "pt_AFRICA",
       "json": "pt_AFRICA",
       "arb": "pt",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "unr_Deva_NP",
@@ -3149,7 +3463,8 @@
       "previous_json": "ne",
       "json": "ne",
       "arb": "ne",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "vec_BR",
@@ -3159,7 +3474,8 @@
       "previous_json": "it",
       "json": "it",
       "arb": "it",
-      "note": "Venetian diaspora: existing generic Italian game retained; Italian interface."
+      "note": "Venetian diaspora: existing generic Italian game retained; Italian interface.",
+      "block_override": null
     },
     {
       "locale": "vec_HR",
@@ -3169,7 +3485,8 @@
       "previous_json": "it",
       "json": "it",
       "arb": "it",
-      "note": "Historic Istrian Italian community; Italian co-official regionally, existing generic Italian content preserved."
+      "note": "Historic Istrian Italian community; Italian co-official regionally, existing generic Italian content preserved.",
+      "block_override": null
     },
     {
       "locale": "vec_IT",
@@ -3179,7 +3496,8 @@
       "previous_json": "it",
       "json": "it",
       "arb": "it",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "vec_MX",
@@ -3189,7 +3507,8 @@
       "previous_json": "it",
       "json": "it",
       "arb": "it",
-      "note": "Venetian diaspora: existing generic Italian game retained; Italian interface."
+      "note": "Venetian diaspora: existing generic Italian game retained; Italian interface.",
+      "block_override": null
     },
     {
       "locale": "vec_SI",
@@ -3199,7 +3518,8 @@
       "previous_json": "it",
       "json": "it",
       "arb": "it",
-      "note": "Historic Istrian Italian community; Italian co-official regionally, existing generic Italian content preserved."
+      "note": "Historic Istrian Italian community; Italian co-official regionally, existing generic Italian content preserved.",
+      "block_override": null
     },
     {
       "locale": "vep_RU",
@@ -3209,7 +3529,8 @@
       "previous_json": "ru_POSTSOVIET",
       "json": "ru_POSTSOVIET",
       "arb": "ru",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "vls_BE",
@@ -3218,8 +3539,9 @@
       "previous_ui_language": "en",
       "previous_json": "nl_NL_BE",
       "json": "nl_NL_BE",
-      "arb": "nl_BE",
-      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block."
+      "arb": "nl",
+      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block.",
+      "block_override": null
     },
     {
       "locale": "vmf_DE",
@@ -3229,7 +3551,8 @@
       "previous_json": "de",
       "json": "de",
       "arb": "de",
-      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block."
+      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block.",
+      "block_override": null
     },
     {
       "locale": "vot_RU",
@@ -3239,7 +3562,8 @@
       "previous_json": "ru_POSTSOVIET",
       "json": "ru_POSTSOVIET",
       "arb": "ru",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "vro_EE",
@@ -3249,7 +3573,8 @@
       "previous_json": "et",
       "json": "et",
       "arb": "et",
-      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block."
+      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block.",
+      "block_override": null
     },
     {
       "locale": "wa_BE",
@@ -3259,7 +3584,8 @@
       "previous_json": "fr_EUROPE",
       "json": "fr_EUROPE",
       "arb": "fr",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "wae_CH",
@@ -3269,7 +3595,8 @@
       "previous_json": "de",
       "json": "de",
       "arb": "de",
-      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block."
+      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block.",
+      "block_override": null
     },
     {
       "locale": "wae_LI",
@@ -3279,7 +3606,8 @@
       "previous_json": "de",
       "json": "de",
       "arb": "de",
-      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block."
+      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block.",
+      "block_override": null
     },
     {
       "locale": "wal_ET",
@@ -3289,7 +3617,8 @@
       "previous_json": "am",
       "json": "am",
       "arb": "am",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "war_PH",
@@ -3299,7 +3628,8 @@
       "previous_json": "fil",
       "json": "fil",
       "arb": "fil",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "wls_WF",
@@ -3309,7 +3639,8 @@
       "previous_json": "fr_POLYNESIA",
       "json": "fr_POLYNESIA",
       "arb": "fr",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "wuu_CN",
@@ -3319,7 +3650,8 @@
       "previous_json": "zh_Hans_CN",
       "json": "zh_Hans_CN",
       "arb": "zh",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "xmf_GE",
@@ -3329,7 +3661,8 @@
       "previous_json": "ka",
       "json": "ka",
       "arb": "ka",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "xnr_IN",
@@ -3339,7 +3672,8 @@
       "previous_json": "hi",
       "json": "hi",
       "arb": "hi",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "xsr_NP",
@@ -3349,7 +3683,8 @@
       "previous_json": "ne",
       "json": "ne",
       "arb": "ne",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "yi_IL",
@@ -3359,7 +3694,8 @@
       "previous_json": "he",
       "json": "he",
       "arb": "he",
-      "note": "No distinct generic game catalog for this diaspora language; use the host common-language game and align interface."
+      "note": "No distinct generic game catalog for this diaspora language; use the host common-language game and align interface.",
+      "block_override": null
     },
     {
       "locale": "yi_SE",
@@ -3369,7 +3705,8 @@
       "previous_json": "sv",
       "json": "sv",
       "arb": "sv",
-      "note": "No distinct generic game catalog for this diaspora language; use the host common-language game and align interface."
+      "note": "No distinct generic game catalog for this diaspora language; use the host common-language game and align interface.",
+      "block_override": null
     },
     {
       "locale": "yi_UA",
@@ -3379,7 +3716,8 @@
       "previous_json": "uk",
       "json": "uk",
       "arb": "uk",
-      "note": "No distinct generic game catalog for this diaspora language; use the host common-language game and align interface."
+      "note": "No distinct generic game catalog for this diaspora language; use the host common-language game and align interface.",
+      "block_override": null
     },
     {
       "locale": "yrl_BR",
@@ -3388,8 +3726,9 @@
       "previous_ui_language": "en",
       "previous_json": "pt_BR",
       "json": "pt_BR",
-      "arb": "pt_BR",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "arb": "pt",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": "pt_BR"
     },
     {
       "locale": "yrl_CO",
@@ -3398,8 +3737,9 @@
       "previous_ui_language": "en",
       "previous_json": "es_NORANDINO",
       "json": "es_NORANDINO",
-      "arb": "es_CO",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "arb": "es",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "yrl_VE",
@@ -3408,8 +3748,9 @@
       "previous_ui_language": "en",
       "previous_json": "es_NORANDINO",
       "json": "es_NORANDINO",
-      "arb": "es_CO",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "arb": "es",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "yua_MX",
@@ -3418,8 +3759,9 @@
       "previous_ui_language": "en",
       "previous_json": "es_MX",
       "json": "es_MX",
-      "arb": "es_MX",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "arb": "es",
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": "es_MX"
     },
     {
       "locale": "zag_SD",
@@ -3429,7 +3771,8 @@
       "previous_json": "ar_NILE",
       "json": "ar_NILE",
       "arb": "ar",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "zea_NL",
@@ -3439,7 +3782,8 @@
       "previous_json": "nl_NL_BE",
       "json": "nl_NL_BE",
       "arb": "nl",
-      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block."
+      "note": "Regional variety of the common language; use the existing corresponding standard interface and cultural game block.",
+      "block_override": null
     },
     {
       "locale": "zmi_MY",
@@ -3449,7 +3793,8 @@
       "previous_json": "ms_MY_SG_BN",
       "json": "ms_MY_SG_BN",
       "arb": "ms",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     },
     {
       "locale": "zza_TR",
@@ -3459,7 +3804,8 @@
       "previous_json": "tr",
       "json": "tr",
       "arb": "tr",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB."
+      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "block_override": null
     }
   ],
   "extra_explicit_user_example": {
@@ -3468,7 +3814,8 @@
     "json": "it",
     "arb": "it",
     "case": "diaspora_generic",
-    "note": "Italian diaspora uses the generic Italian ARB and JSON by normal fallback, with no explicit route."
+    "note": "Italian diaspora uses the generic Italian ARB and JSON by normal fallback, with no explicit route.",
+    "block_override": null
   },
   "game_languages_without_arb": [],
   "catalog_identifier_aliases": {
@@ -3592,9 +3939,7 @@
     "awa",
     "bal",
     "bho",
-    "bho_Latn",
     "bm",
-    "bm_Nkoo",
     "bo",
     "brx",
     "ckb",
@@ -3604,7 +3949,6 @@
     "dv",
     "ee",
     "ff",
-    "ff_Adlm",
     "fon",
     "ii",
     "kaa",
@@ -3615,7 +3959,6 @@
     "kpe",
     "ks",
     "ku",
-    "ku_Arab",
     "lb",
     "ln",
     "lu",
@@ -3623,11 +3966,9 @@
     "mag",
     "mai",
     "man",
-    "man_Nkoo",
     "mfe",
     "mg",
     "mni",
-    "mni_Mtei",
     "mnw",
     "mos",
     "ndc",
@@ -3637,12 +3978,10 @@
     "raj",
     "rhg",
     "rif",
-    "rif_Tfng",
     "sat",
     "se",
     "sg",
     "shi",
-    "shi_Latn",
     "skr",
     "sus",
     "swb",
@@ -3657,7 +3996,6 @@
     "tt",
     "tzm",
     "ug",
-    "ug_Cyrl",
     "vmw",
     "wo",
     "za",
@@ -3668,5 +4006,6 @@
     "rule": "Locales with a dedicated interface and game language use their own generic or script/region fallback. Minority-common-language routes are only for languages without their own interface and game catalog. English never routes to a non-English JSON.",
     "removed_cross_language_content_route_count": 173,
     "removed_english_cross_language_route_count": 56
-  }
+  },
+  "resolution": "locale → JSON cultural block → generic interface language + optional block-specific ARB."
 }

@@ -27,12 +27,43 @@ def locale_candidates(tag):
   ) if candidate]
 
 
-def load_ui_routes(source):
-  ui = re.search(r"uiLocaleRoutes\s*=\s*<String,\s*String>\s*\{(.*?)\n\};", source, re.S)
-  if not ui:
-    raise RuntimeError("Cannot parse canonical UI locale routes")
-  return dict(re.findall(r"'([^']+)'\s*:\s*'([^']+)'", ui.group(1)))
+def load_game_routes(source):
+  groups = re.search(r"_localeRouteGroups\s*=\s*<String,\s*String>\s*\{(.*?)\n\};", source, re.S)
+  if not groups:
+    raise RuntimeError("Cannot parse canonical game locale routes")
+  routes = {}
+  for match in re.finditer(r"'([^']+)'\s*:\s*((?:'[^']*'\s*)+),", groups[1], re.S):
+    for tag in "".join(re.findall(r"'([^']*)'", match[2])).split():
+      if tag in routes:
+        raise ValueError(f"Duplicate route {tag}")
+      routes[tag] = match[1]
+  return routes
 
+
+def load_representatives(source):
+  table = re.search(r"gameCatalogRepresentatives\s*=\s*<String,\s*String>\s*\{(.*?)\n\};", source, re.S)
+  if not table:
+    raise RuntimeError("Cannot parse canonical game catalog representatives")
+  return dict(re.findall(r"'([^']+)'\s*:\s*'([^']+)'", table[1]))
+
+
+def game_language(block):
+  return {"makhuwa": "vmw", "tharu": "thl"}.get(block, block.split("_")[0])
+
+
+def resolve_game_block(tag, routes, available):
+  route = routed_locale(tag, routes)
+  return next(candidate for candidate in [route, *locale_candidates(tag), "en_world"] if candidate in available)
+
+
+def load_ui_routes(source):
+  # Compatibility for historical fixture trees only. The current app uses a single route table.
+  if "gameCatalogRepresentatives" not in source:
+    ui = re.search(r"uiLocaleRoutes\s*=\s*<String,\s*String>\s*\{(.*?)\n\};", source, re.S)
+    if not ui:
+      raise RuntimeError("Cannot parse canonical UI locale routes")
+    return dict(re.findall(r"'([^']+)'\s*:\s*'([^']+)'", ui[1]))
+  return load_game_routes(source)
 
 def routed_locale(tag, routes):
   return next((routes[key] for key in locale_candidates(tag) if key in routes), None)

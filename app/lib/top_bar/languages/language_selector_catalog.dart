@@ -108,6 +108,7 @@ Set<String> _eligibleLocaleTags(Set<String> catalogs) {
   final declared = _declaredLocaleTags();
   final tags = <String>{
     ...declared,
+    ...appLocalizationExtraLocaleTags,
     ...localeRoutes.keys,
     ...catalogs.where((code) => RegExp(r'^[a-z]{2,3}(?:_[A-Z][a-z]{3})?(?:_(?:[A-Z]{2}|[0-9]{3}))?$').hasMatch(code)),
     'mni_Beng_IN', 'mni_Mtei_IN'
@@ -140,7 +141,6 @@ Map<String, String> selectableGameCatalogs(Set<String> catalogs) {
 }
 
 List<_LanguageSeed> _buildLanguageSeeds(Set<String> catalogs) {
-  final declared = _declaredLocaleTags();
   final equivalenceGroups = <String, List<String>>{};
   for (final entry in eligibleLocaleSignatures(catalogs).entries) {
     equivalenceGroups.putIfAbsent(entry.value, () => <String>[]).add(entry.key);
@@ -150,31 +150,8 @@ List<_LanguageSeed> _buildLanguageSeeds(Set<String> catalogs) {
   for (final entry in equivalenceGroups.entries) {
     final tags = entry.value;
     final target = _selectedCatalog(tags.first, catalogs) ?? '';
-    final owner = switch (target) {
-      'makhuwa' => 'vmw',
-      'tharu' => 'thl',
-      _ => target.split('_').first
-    };
-    final uiLanguage = entry.key.split(RegExp(r'[/|_]')).first;
-
-    int rank(String tag) {
-      final language = SystemLocaleResolver.localeFromTag(tag).languageCode;
-      final ownerRank = language == owner ? 0 : language == uiLanguage ? 10 : 20;
-      if (language == 'mni' && (tag == 'mni_Beng_IN' || tag == 'mni_Mtei_IN')) return ownerRank - 1;
-      if (tag == language && declared.contains(tag)) return ownerRank;
-      if (appLocalizationData.containsKey(tag)) return ownerRank + 1;
-      if (declared.contains(tag)) return ownerRank + 2;
-      if (tag == language) return ownerRank + 3;
-      return ownerRank + 4;
-    }
-
-    final sorted = [...tags]..sort((a, b) {
-      final comparison = rank(a).compareTo(rank(b));
-      if (comparison != 0) return comparison;
-      final length = a.length.compareTo(b.length);
-      return length != 0 ? length : a.compareTo(b);
-    });
-    final tag = sorted.first;
+    final tag = gameCatalogRepresentatives[target]!;
+    final sorted = <String>{tag, ...tags}.toList()..sort();
     final language = SystemLocaleResolver.localeFromTag(tag).languageCode;
     byLanguage.putIfAbsent(language, () => <_LocaleSeed>[])
       .add(_LocaleSeed(tag: tag, signature: entry.key, aliases: sorted));

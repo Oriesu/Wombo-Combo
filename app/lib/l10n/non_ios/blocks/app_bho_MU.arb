@@ -1,0 +1,73 @@
+{
+  "@@locale": "bho_MU",
+  "achievementDescription_wombo_combo_bottoms_up": "pie ke sabhe chunauti khoja.",
+  "achievementDescription_wombo_combo_rulebook": "sabhe niyam khoja.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: gataagat",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo ke niyam",
+  "boardModeNormal": "saadhaaran",
+  "boardModeWithAlcohol": "sharaab waalaa",
+  "cellRuleTitle": "niyam",
+  "cheers": "Cheers 🍻",
+  "communistRoundContent": "Communist daur ☭, ego khilaari ke pie ke paral t sabhe pii",
+  "communistRoundTitle": "Communist daur!",
+  "drinkActionTitle": "pi jaa!",
+  "drinkForEachMissing": "har chhutal jawaab khatir pia",
+  "drinkingRules": "pie ke niyam",
+  "drinksHidalgos": "{count, plural, =1{1 gilaas pia} other{{count} gilaas pia}}",
+  "drinksSips": "{count, plural, =1{1 ghunt pia} other{{count} ghunt pia}}",
+  "drinkTitle": "pia!",
+  "everyoneDrinks": "sabhe pia!",
+  "everyoneFinishesDrink": "sabhe aapan gilaas khatam kara!",
+  "frikiQuestionPenalty": "jekaraa jawaab na sujhe chaahe puraan jawaab pher bole u aapan gilaas khatam kari",
+  "hidalgoCount": "{count, plural, =1{1 gilaas} other{{count} gilaas}}",
+  "losingTeamDrinks": "haare waalaa dal pii",
+  "preferenceExplanation": "sabhe jawaab da, kam log waalaa taraph pii",
+  "selectedPlayerDrinks": "chunal khilaari pii",
+  "sipCount": "{count, plural, =1{1 ghunt} other{{count} ghunt}}",
+  "thoseWhoDidDrink": "i kaam je kaile ba chaahe jekaraa sange bhail ba, u pii! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{baante khatir 1 gilaas jital} other{baante khatir {count} gilaas jital}}",
+  "winsSipsToDistribute": "{count, plural, =1{baante khatir 1 ghunt jital} other{baante khatir {count} ghunt jital}}",
+  "rouletteModeShots": "shot",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
+}

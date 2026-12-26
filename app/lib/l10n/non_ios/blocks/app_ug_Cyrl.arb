@@ -1,0 +1,73 @@
+{
+  "@@locale": "ug_Cyrl",
+  "achievementDescription_wombo_combo_bottoms_up": "Һарақ ичишкә даир барлиқ тапшуруқларни байқа.",
+  "achievementDescription_wombo_combo_rulebook": "Барлиқ қаидиләрни байқа.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: ичивәт",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo қаидилири",
+  "boardModeNormal": "Адәттики",
+  "boardModeWithAlcohol": "Һарақ билән",
+  "cellRuleTitle": "Қаидә",
+  "cheers": "Хошаллиқ үчүн! 🍻",
+  "communistRoundContent": "Коммунист айланма ☭, бир ойниғучи ичишкә тоғра кәлсә, һәммәйлән ичиду",
+  "communistRoundTitle": "Коммунист айланма!",
+  "drinkActionTitle": "Ичивәт!",
+  "drinkForEachMissing": "Тапалмиған һәр бири үчүн ич",
+  "drinkingRules": "Ичиш қаидилири",
+  "drinksHidalgos": "{count, plural, =1{1 истакан ич} other{{count} истакан ич}}",
+  "drinksSips": "{count, plural, =1{1 ютум ич} other{{count} ютум ич}}",
+  "drinkTitle": "Ич!",
+  "everyoneDrinks": "Һәммәйлән ичиду!",
+  "everyoneFinishesDrink": "Һәммәйлән ичимликини түгәтсун!",
+  "frikiQuestionPenalty": "Һечнемә тапалмиған яки бурун ейтилғанни тәкрарлиған киши ичимликини түгәтсун",
+  "hidalgoCount": "{count, plural, =1{1 истакан} other{{count} истакан}}",
+  "losingTeamDrinks": "Уттурған гуруппа ичиду",
+  "preferenceExplanation": "Һәммәйлән җаваб бериду, аз санлиқ тәрәп ичиду",
+  "selectedPlayerDrinks": "Талланған ойниғучи ичиду",
+  "sipCount": "{count, plural, =1{1 ютум} other{{count} ютум}}",
+  "thoseWhoDidDrink": "Уни қилип баққан яки бешидин кәчүргәнләр ичиду! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{башқиларға бөлүп бериш үчүн 1 истакан утти} other{башқиларға бөлүп бериш үчүн {count} истакан утти}}",
+  "winsSipsToDistribute": "{count, plural, =1{башқиларға бөлүп бериш үчүн 1 ютум утти} other{башқиларға бөлүп бериш үчүн {count} ютум утти}}",
+  "rouletteModeShots": "Шот",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
+}
