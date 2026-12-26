@@ -356,7 +356,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          94
+          189
         ]
       ]
     }
@@ -3749,12 +3749,145 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 90,
       "original": "把自己的名字倒着拼。出错就喝",
       "propuesta": "从最后一个字母开始倒着拼出你名字的拼音。出错就喝"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "retos",
+      "indice": 98,
+      "original": "按英文字母表每个字母各说一个国家。漏一个字母喝1口",
+      "propuesta": "按汉语拼音字母表，每个首字母各说一个国家。漏了一个字母就喝1口"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "retos",
+      "indice": 99,
+      "original": "画现场任何一名玩家！没人认出来，你喝；有人认出来，被你画的人喝",
+      "propuesta": "画你想画的任意一名玩家！如果没有人认出来，就由你喝；如果有人认出来，就由被画的那名玩家喝。"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "retos",
+      "indice": 101,
+      "original": "说出吉尔吉斯斯坦的首都，不然喝2口。不会吧，祝你好运",
+      "propuesta": "说出吉尔吉斯斯坦的首都，不然喝2口。不会就认栽吧"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "retos",
+      "indice": 102,
+      "original": "接下来2轮，你和正对面的玩家互相替对方做挑战",
+      "propuesta": "接下来2轮，你和正对面的玩家都要完成两个人抽到的所有挑战"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "retos",
+      "indice": 107,
+      "original": "这一轮一只手放在右边玩家肩上，一只脚搭在左边玩家身上。放开就喝4口",
+      "propuesta": "这一轮一只手放在右边玩家肩上，一只脚搭在左边玩家身上。没做或移开其中任何一个，就喝4口"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "retos",
+      "indice": 117,
+      "original": "这一轮只要有人叫你吐，你都要吐进同一个容器里",
+      "propuesta": "这一轮只要有玩家叫你吐口水，你都必须吐在同一个容器里"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "retos",
+      "indice": 121,
+      "original": "大家随便选一张照片发到你的社交账号。你拒绝或删掉，就把杯子倒满再喝完",
+      "propuesta": "大家随便选一张照片发到你的微信朋友圈。你拒绝或删掉，就把杯子倒满再喝完"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "retos",
+      "indice": 122,
+      "original": "大家给你调一杯神秘 shot。蒙眼猜是什么，不然把自己的酒喝完",
+      "propuesta": "大家给你调一小杯神秘烈酒。蒙眼猜是什么，不然把自己的酒喝完"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "retos",
+      "indice": 123,
+      "original": "右边玩家选一个数字，左边玩家选一个字母。打开联系人，找到那个字母，再按选定数字往下数，发给那个人：‘我一个人在家。要不要过来？’",
+      "propuesta": "右边玩家选一个数字，左边玩家选一个字母。打开按拼音排列的联系人列表，找到那个字母，再按选定数字往下数，发给那个人：‘我一个人在家。要不要过来？’"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "retos",
+      "indice": 127,
+      "original": "选两个人来一个三人吻",
+      "propuesta": "选两个人，和他们来一个三人吻"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "retos",
+      "indice": 131,
+      "original": "先唱一首歌，---- 必须接着唱。不知道怎么接就喝3口",
+      "propuesta": "先唱一首歌，---- 必须接着唱。对方不知道怎么接，就由对方喝3口"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "retos",
+      "indice": 135,
+      "original": "给最近聊天列表里的第3个人发消息约性，不然喝3口",
+      "propuesta": "给微信聊天列表里的第3个人发消息：要不要做爱？不然喝3口"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "retos",
+      "indice": 136,
+      "original": "让其他人选一个私人社交媒体账号，你发关注请求。游戏结束前对方接受的话，你可以分配3口",
+      "propuesta": "让其他人选一个抖音私密账号，你发关注请求。游戏结束前对方接受的话，你可以分配3口"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "retos",
+      "indice": 142,
+      "original": "发消息给前任说你想他，不然喝3口",
+      "propuesta": "给前任发消息说你想念对方，不然喝3口"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "retos",
+      "indice": 143,
+      "original": "给前任发‘我得衣原体了’，不然喝3口",
+      "propuesta": "给前任发‘我感染了衣原体’，不然喝3口"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "retos",
+      "indice": 144,
+      "original": "10秒内让右边玩家兴奋起来",
+      "propuesta": "10秒内把右边玩家撩到欲火焚身"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "retos",
+      "indice": 167,
+      "original": "拿你找到的第一个物品，假装对它自慰10秒",
+      "propuesta": "拿你找到的第一个物品，假装给它打飞机10秒"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "retos",
+      "indice": 169,
+      "original": "和自己的饮料自拍一张发给妈妈，不然喝3口",
+      "propuesta": "和自己的酒自拍一张发给妈妈，不然喝3口"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "retos",
+      "indice": 180,
+      "original": "模仿鸡，不然喝2口",
+      "propuesta": "模仿母鸡，不然喝2口"
     }
   ],
   "siguiente": [
     "non_ios",
     "retos",
-    95
+    190
   ],
   "paresImpostor": [
     [
