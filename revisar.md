@@ -254,7 +254,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          179
+          239
         ]
       ]
     },
@@ -547,12 +547,110 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 179,
       "original": "Kể 3 nơi tệ nhất để quay khiêu dâm.",
       "propuesta": "Kể 3 nơi tệ nhất để quay phim sex."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 180,
+      "original": "Kể 3 công dụng chính của sáp dầu khoáng.",
+      "propuesta": "Kể 3 công dụng chính của Vaseline."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 187,
+      "original": "Cho 3 lý do chữa cháy sau khi xong trong 2 giây.",
+      "propuesta": "Cho 3 lời chữa cháy sau khi xuất tinh chỉ trong 2 giây."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 191,
+      "original": "Cho 3 lý do để quickie ngay tại đây, ngay bây giờ.",
+      "propuesta": "Cho 3 lý do để làm một nháy thật nhanh ngay tại đây."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 194,
+      "original": "Cho 3 lý do để nhắn tin qua Zalo.",
+      "propuesta": "Cho 3 lý do để liên lạc qua Zalo."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 197,
+      "original": "Cho 3 lý do để cởi trần.",
+      "propuesta": "Cho 3 lý do để để ngực trần."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 209,
+      "original": "Cho 3 lý do để có bạn xấu.",
+      "propuesta": "Cho 3 lý do để có bạn bè xấu xí."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 215,
+      "original": "Cho 3 lý do để khỏa thân nơi công cộng.",
+      "propuesta": "Cho 3 lý do để đi khỏa thân hoàn toàn."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 216,
+      "original": "Cho 3 lý do để đưa nhân viên pha chế về nhà.",
+      "propuesta": "Cho 3 lý do để đưa anh chàng hoặc cô nàng bartender về nhà."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 225,
+      "original": "Cho 3 lý do để ngủ với Chúa Cha và Chúa Con (nhưng không phải Chúa Thánh Thần).",
+      "propuesta": "Cho 3 lý do để ngủ với cả hai cha con."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 227,
+      "original": "Kể 3 phản ứng nếu người yêu đưa bạn một strap-on.",
+      "propuesta": "Kể 3 phản ứng của bạn nếu người yêu tặng một chiếc strap-on."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 234,
+      "original": "Kể 3 thứ thật hơn vòng một bạn thấy trên “Đảo Thiên Đường”.",
+      "propuesta": "Kể 3 thứ thật hơn vòng một giả trên «Đảo Thiên Đường»."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 236,
+      "original": "Kể 3 thứ tồn tại ngắn hơn Cộng hòa Catalunya năm 2017.",
+      "propuesta": "Kể 3 thứ còn chóng tàn hơn hôn nhân của người nổi tiếng."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 238,
+      "original": "Kể 3 việc bạn làm khi horny.",
+      "propuesta": "Kể 3 việc bạn làm khi đang nứng."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 239,
+      "original": "Kể 3 thứ bạn cực kỳ tệ.",
+      "propuesta": "Kể 3 việc bạn làm dở tệ."
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    180
+    240
   ]
 }
 <!-- AUDIT-END -->
