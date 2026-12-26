@@ -346,7 +346,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          194
+          283
         ]
       ]
     }
@@ -8793,12 +8793,96 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 176,
       "original": "Mushukka taqlid qil va tanlagan «eganging» seni silasin",
       "propuesta": "Mushukka taqlid qil va tanlagan «egang» seni silasin"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 206,
+      "original": "M harfi bilan boshlanadigan birinchi kontaktga qo‘ng‘iroq qil — «Mama» hisoblanmaydi — va «Tug‘ilgan kuning bilan» kuyla. Eplasang bir o‘yinchi stakanini tugatishini tanlaysan",
+      "propuesta": "M harfi bilan boshlanadigan birinchi kontaktga qo‘ng‘iroq qil (onang hisoblanmaydi) va «Tug‘ilgan kuning bilan» deb kuyla. Eplasang, stakanini bir yo‘la tugatadigan o‘yinchini tanla"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 208,
+      "original": "Telegram orqali kimlargadir eng yaxshi orgazmingni soxtalashtirib ovozli xabar yubor",
+      "propuesta": "Telegram orqali bir odamga eng zo‘r orgazmingga taqlid qilib ovozli xabar yubor"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 212,
+      "original": "Pantomima! Qolganlar topishi uchun «ertalab ereksiya bilan uyg‘onish»ni ko‘rsat",
+      "propuesta": "Pantomima! Qolganlar topishi uchun «ereksiya bilan uyg‘onish»ni ko‘rsat"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 215,
+      "original": "---- ning ko‘ziga qarab navbat bilan eng zo‘r reggaetoncha gaplaringizni ayting. Birinchi kulgan yoki gap topolmagan ichadi",
+      "propuesta": "---- ning ko‘ziga qarab navbat bilan rep qo‘shiqlaridan eng zo‘r satrlarni ayting. Birinchi kulgan yoki gap topolmagan ichadi"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 227,
+      "original": "O‘ngingdagi o‘yinchi bilan seksual perreo raqsini tush yoki 3 qultum ich",
+      "propuesta": "O‘ngingdagi o‘yinchiga ishqalanib, perreo raqsini tush yoki 3 qultum ich"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 228,
+      "original": "Amalga oshishi mumkin bo‘lgan bitta tilak ayt. O‘yin tugaguncha qolganlar uni amalga oshirishga harakat qiladi",
+      "propuesta": "Amalga oshishi mumkin bo‘lgan bitta tilak ayt. O‘yin tugaguncha qolganlar uni amalga oshirishlari kerak"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 252,
+      "original": "Qolganlar ijtimoiy tarmoqlaringga istalgan suratni joylashiga ruxsat bersang, 10 qultum tarqatishing mumkin. Yo‘q desa, 2 qultum ich",
+      "propuesta": "Qolganlar ijtimoiy tarmoqlaringga istalgan suratni joylashiga ruxsat bersang, 10 qultum tarqatishing mumkin. Rad etsang, 2 qultum ich"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 258,
+      "original": "TikTokka «Macarena» kuylayotgan videongni joyla. Keyingi raundgacha o‘chirma",
+      "propuesta": "Instagram Reels’ga «Macarena» kuylayotgan videongni joyla. Keyingi raundgacha o‘chirma"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 269,
+      "original": "Sendan eng uzoq o‘yinchining stakaniga buyum tushirish uchun 3 urinish bor. Eplolmasang 3 qultum ich",
+      "propuesta": "Sendan eng uzoqdagi o‘yinchining stakaniga buyumni otib tushirish uchun 3 ta imkoning bor. Eplolmasang, 3 qultum ich"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 270,
+      "original": "Bir raund ichida bir o‘yinchining sezdirmay suratini ol. Eplasang u 2 qultum ichadi; sezsa, sen ichasan",
+      "propuesta": "Bir raund ichida bir o‘yinchining suratini unga sezdirmay ol. Eplasang, u 2 qultum ichadi; sezsa, sen 2 qultum ichasan"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 281,
+      "original": "Xohlagan odaming bilan 5 daqiqa yolg‘iz qol — yoki kerak deb bilganingcha",
+      "propuesta": "Xohlagan odaming bilan 5 daqiqa yolg‘iz qol (yoki qancha kerak deb bilsang, shuncha)"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 283,
+      "original": "Tamom bo‘lding: #### burpi qil",
+      "propuesta": "Bo‘pti, chidash kerak: #### ta burpi qil"
     }
   ],
   "siguiente": [
     "non_ios",
-    "retos",
-    195
+    "equipos",
+    0
   ]
 }
 <!-- AUDIT-END -->
