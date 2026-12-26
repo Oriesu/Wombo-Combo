@@ -266,7 +266,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          99
+          413
         ]
       ]
     },
@@ -335,12 +335,152 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 98,
       "original": "讲出3句能让你像听到‘这单请你的’一样开心的话",
       "propuesta": "讲出3句能让你像听到‘这单我请客’一样开心的话"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "challenges123",
+      "indice": 105,
+      "original": "讲出今晚你打算把私处放进去的3个地方",
+      "propuesta": "讲出今晚你打算把自己的丁丁伸进去的3个地方"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "challenges123",
+      "indice": 115,
+      "original": "讲出3个你会让约会对象买单的时刻",
+      "propuesta": "讲出3次你曾让约会对象买单的经历"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "challenges123",
+      "indice": 121,
+      "original": "讲出3个在夜店里到处找人约炮的理由",
+      "propuesta": "讲出3个在夜店里到处撩人的理由"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "challenges123",
+      "indice": 138,
+      "original": "讲出3个你绝对不会回答‘会’的问题",
+      "propuesta": "讲出3个你绝对不会回答‘是’的问题"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "challenges123",
+      "indice": 146,
+      "original": "讲出3个删掉和前任合照的理由",
+      "propuesta": "讲出3个不删和前任合照的理由"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "challenges123",
+      "indice": 150,
+      "original": "讲出3个开付费成人内容账号的理由",
+      "propuesta": "讲出3个开 OnlyFans（或其他付费成人内容平台）账号的理由"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "challenges123",
+      "indice": 152,
+      "original": "讲出3个你左边玩家开付费成人内容账号一定很有潜力的理由",
+      "propuesta": "讲出3个你左边玩家开 OnlyFans（或其他付费成人内容平台）账号一定很有潜力的理由"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "讲出3个会让你突然改变性取向的理由",
+      "propuesta": "讲出3个会让你愿意和同性约会的理由"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "challenges123",
+      "indice": 187,
+      "original": "两秒就结束后，讲出3个借口",
+      "propuesta": "两秒就射了之后，讲出3个借口"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "challenges123",
+      "indice": 213,
+      "original": "给出3个在公共交通的厕所里躲起来的理由",
+      "propuesta": "给出3个躲在火车厕所里的理由"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "challenges123",
+      "indice": 216,
+      "original": "给出3个把服务员带回家的理由",
+      "propuesta": "给出3个把酒吧调酒师带回家的理由"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "challenges123",
+      "indice": 218,
+      "original": "给出3个不在海边做的理由",
+      "propuesta": "给出3个不在海滩上做爱的理由"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "challenges123",
+      "indice": 225,
+      "original": "讲出3个同时和天父、圣子上床，却不和圣灵上床的理由",
+      "propuesta": "讲出3个和一对父子都上床的理由"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "challenges123",
+      "indice": 236,
+      "original": "讲出3样比2017年那个“刚宣布就结束”的加泰罗尼亚共和国还短命的东西",
+      "propuesta": "讲出3样比明星的婚姻还短命的东西"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "challenges123",
+      "indice": 241,
+      "original": "讲出3句你绝对不会对岳母或婆婆说的话",
+      "propuesta": "讲出3句你绝对不会对丈母娘或婆婆说的话"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "challenges123",
+      "indice": 243,
+      "original": "讲出3件南方人比北方人做得更好的事",
+      "propuesta": "讲出3件北马人比南马人做得更好的事"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "challenges123",
+      "indice": 295,
+      "original": "列出你塞进嘴里过的3个最大东西",
+      "propuesta": "列出你吃过的3样最大的东西"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "challenges123",
+      "indice": 319,
+      "original": "讲出3个可以把自己弄湿的地方",
+      "propuesta": "讲出3个可以让你的丁丁湿一湿的地方"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "challenges123",
+      "indice": 344,
+      "original": "讲出如果你变成另一个性别会做的3件事",
+      "propuesta": "讲出3件如果你变成异性会做的事"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "challenges123",
+      "indice": 375,
+      "original": "讲出你左边玩家最想做坏事的3个人",
+      "propuesta": "讲出你左边玩家最想一起做羞羞的事的3个人"
     }
   ],
   "siguiente": [
     "ios",
-    "challenges123",
-    100
+    "quienMasProbableFrases",
+    0
   ]
 }
 <!-- AUDIT-END -->
