@@ -268,7 +268,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "preferencias": [
         [
           0,
-          74
+          145
         ]
       ]
     },
@@ -1415,12 +1415,194 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 74,
       "original": "Pe gbogbo awọn ọmọ kekere n tọka si ọ ki wọn bẹrẹ si sọkun tabi pe gbogbo awọn agbalagba ṣe aṣiṣe rẹ fun ẹnikan ti o jẹ wọn ni owo?",
       "propuesta": "Ṣé o fẹ́ kí gbogbo àwọn ọmọ kékeré máa tọ́ka sí ọ́ kí wọ́n sì bẹ̀rẹ̀ sí í sunkún, tàbí kí gbogbo àwọn àgbàlagbà máa rò pé ìwọ ni ẹni tó jẹ wọ́n ní gbèsè?"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "preferencias",
+      "indice": 77,
+      "original": "Ṣé o fẹ́ kí ìyá rẹ kọ ìtàn ìbálòpọ̀ tí ìwọ ni olórí nínú rẹ tàbí kí àwọn ìbátan olólùfẹ́ rẹ pa àwòrán ìhòòhò rẹ mọ́ nínú yàrá jíjẹun wọn?",
+      "propuesta": "Ṣé o fẹ́ kí ìyá rẹ kọ ìtàn ìbálòpọ̀ tí ìwọ ni olórí rẹ̀ tàbí kí àwọn òbí olólùfẹ́ rẹ ní àwòrán ìhòòhò rẹ lórí ògiri yàrá jíjẹun wọn?"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "preferencias",
+      "indice": 79,
+      "original": "Ṣé o fẹ́ kí olórí iṣẹ́ tuntun rẹ jẹ́ ẹni tí o ti yapa pẹ̀lú tó kórìíra rẹ tàbí ẹni tí o fi ẹ̀sín ṣe ní ilé ẹ̀kọ́ tó tún kórìíra rẹ?",
+      "propuesta": "Ṣé o fẹ́ kí olórí iṣẹ́ tuntun rẹ jẹ́ ex tó kórìíra rẹ tàbí ẹni tí o máa ń fi ìkà hù sí ní ilé ẹ̀kọ́ tó tún kórìíra rẹ?"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "preferencias",
+      "indice": 82,
+      "original": "Ṣé o fẹ́ kí olólùfẹ́ rẹ fi ọ sílẹ̀ fún ẹni ti abo/akọ kan naa tàbí ti ìdákẹ́jì?",
+      "propuesta": "Ṣé o fẹ́ kí olólùfẹ́ rẹ fi ọ́ sílẹ̀ fún ẹni tó jẹ́ akọ tàbí abo bí òun ṣe rí, tàbí ẹni tó yàtọ̀ sí i?"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "preferencias",
+      "indice": 83,
+      "original": "Ṣé o fẹ́ kí olólùfẹ́ rẹ máa pè ọ ní 'ẹranko ìfẹ́ mi kékeré' níwájú gbogbo ènìyàn tàbí kí ó ní ọmọlangidi àṣẹ tó dàbí rẹ tí ó máa lò ní gbogbo ìgbà tí ẹ bá jiyàn?",
+      "propuesta": "Ṣé o fẹ́ kí olólùfẹ́ rẹ máa pè ọ́ ní ‘ọmọ ìfẹ́ mi’ níwájú gbogbo ènìyàn tàbí kí ó ní ọmọlangidi voodoo tó dàbí rẹ tí ó máa ń lò ní gbogbo ìgbà tí ẹ bá jiyàn?"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "preferencias",
+      "indice": 85,
+      "original": "Ṣé o fẹ́ kí olólùfẹ́ rẹ pa orúkọ ẹni tí ó ti yapa pẹ̀lú mọ́ gẹ́gẹ́ bí àmì ara, kó sì kọ̀ láti yọ ọ, tàbí kí ó fi tipátipá fẹ́ kí o fín orúkọ rẹ sí ara?",
+      "propuesta": "Ṣé o fẹ́ kí olólùfẹ́ rẹ ní tattoo orúkọ ex rẹ̀ tó kọ̀ láti yọ kúrò, tàbí kí ó máa tẹnumọ́ pé kí o ṣe tattoo orúkọ rẹ̀ sí ara rẹ?"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "preferencias",
+      "indice": 87,
+      "original": "Ṣe iwọ yoo kuku ni ojiji ti ara rẹ lati gbiyanju lati pa ọ ni igba mẹta lojumọ, tabi jiya torsion testicular funrararẹ?",
+      "propuesta": "Ṣé o fẹ́ kí òjìji rẹ máa gbìyànjú láti pa ọ́ lẹ́ẹ̀mẹta lójoojúmọ́, tàbí kí ẹyin ọkùnrin rẹ yí po?"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "preferencias",
+      "indice": 89,
+      "original": "Ṣé o fẹ́ kí ọ̀kan nínú ìbátan olólùfẹ́ rẹ kórìíra rẹ pátápátá, tàbí kí ó ní ìfẹ́ ìbálòpọ̀ sí ọ gan-an tó sì hàn gbangba?",
+      "propuesta": "Ṣé o fẹ́ kí ọ̀kan nínú àwọn òbí olólùfẹ́ rẹ kórìíra rẹ pátápátá, tàbí kí ó fẹ́ ara rẹ gan-an kí gbogbo èèyàn sì mọ̀?"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "preferencias",
+      "indice": 90,
+      "original": "Ṣé o fẹ́ tún bí gẹ́gẹ́ bí ọmọ ẹni tí o ti yapa pẹ̀lú tàbí bí ajá tó láyọ̀ jù lágbàáyé?",
+      "propuesta": "Ṣé o fẹ́ tún bí gẹ́gẹ́ bí ọmọ ex rẹ tàbí bí ajá tó láyọ̀ jù lágbàáyé?"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "preferencias",
+      "indice": 94,
+      "original": "Ṣé o fẹ́ bá aládùúgbò rẹ tó kò fani mọ́ra púpọ̀ ṣùgbọ́n tó máa ń wẹ̀ tó sì ní ọkọ̀ ṣe ìpàdé ìfẹ́, tàbí gun ọkọ̀ mẹ́rin onírúurú láti lọ rí ẹni tí o nífẹ̀ẹ́ jù?",
+      "propuesta": "Ṣé o fẹ́ bá aládùúgbò rẹ tó kò fani mọ́ra púpọ̀ ṣùgbọ́n tó máa ń wẹ̀ tó sì ní ọkọ̀ jáde, tàbí kí o gun ọkọ̀ méjì, ọkọ̀ ojú irin abẹ́lẹ̀ àti ọkọ̀ ojú irin mìíràn láti lọ rí ẹni tí o nífẹ̀ẹ́ jù?"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "preferencias",
+      "indice": 97,
+      "original": "Ṣé o fẹ́ kí gbogbo ènìyàn kọ ọ lórí ayélujára nítorí aṣìṣe tàbí kí o má tún gba ìbálòpọ̀ ẹnu láé?",
+      "propuesta": "Ṣé o fẹ́ kí wọ́n cancel ọ́ ní gbangba láìtọ́ tàbí kí o má tún gba ìbálòpọ̀ ẹnu láé?"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "preferencias",
+      "indice": 98,
+      "original": "Ṣé o fẹ́ jẹ́ ìránṣẹ́ ọlọ́rọ̀ onínúure tàbí jẹ́ olólùfẹ́ ẹni burúkú patapata?",
+      "propuesta": "Ṣé o fẹ́ jẹ́ ẹrú ọlọ́rọ̀ onínúure tàbí jẹ́ olólùfẹ́ ẹni burúkú patapata?"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "preferencias",
+      "indice": 101,
+      "original": "Ṣé o fẹ́ jẹ́ ojú ipolongo tó lòdì sí ajesara tàbí ipolongo tó ń sẹ́ pé ìyípadà ojú-ọjọ́ wà?",
+      "propuesta": "Ṣé o fẹ́ jẹ́ ojú ìpolówó tó lòdì sí àjẹsára tàbí ìpolówó tó ń sẹ́ pé ìyípadà ojú-ọjọ́ wà?"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "preferencias",
+      "indice": 108,
+      "original": "Ṣé o fẹ́ jẹ́ aláìnílé tó láyọ̀ ní ìlú ńlá kan tàbí jẹ́ apàṣẹwàá búburú kan ọdún méjì ṣáájú ikú rẹ?",
+      "propuesta": "Ṣé o fẹ́ jẹ́ aláìnílé tó láyọ̀ ní ìlú ńlá kan tàbí jẹ́ Hitler ní ọdún méjì ṣáájú ikú ara rẹ̀?"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "preferencias",
+      "indice": 116,
+      "original": "Ṣé o fẹ́ àmì ara ìdí rẹ tàbí lu ihò ọ̀ṣọ́ sí ahọ́n? Kí nìdí?",
+      "propuesta": "Ṣé o fẹ́ ṣe tattoo sí ìdí rẹ tàbí ṣe piercing sí ahọ́n rẹ? Kí nìdí?"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "preferencias",
+      "indice": 117,
+      "original": "Ṣé o fẹ́ àmì ara kòfẹ́ tàbí àmì ara orúkọ ẹni tí o ti yapa pẹ̀lú?",
+      "propuesta": "Ṣé o fẹ́ ṣe tattoo kòfẹ́ tàbí orúkọ ex rẹ?"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "preferencias",
+      "indice": 119,
+      "original": "Ṣé o fẹ́ ní irun olóṣèlú tó burú gan-an tàbí ìpénpéjú tó pọ̀ gan-an bí ti olókìkí kan?",
+      "propuesta": "Ṣé o fẹ́ ní irun Trump tàbí irun ojú Frida Kahlo lókè ojú rẹ?"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "preferencias",
+      "indice": 120,
+      "original": "Ṣé o fẹ́ ní ojú ẹni tí o ti yapa pẹ̀lú tàbí ara rẹ?",
+      "propuesta": "Ṣé o fẹ́ ní ojú ex rẹ tàbí ara ex rẹ?"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "preferencias",
+      "indice": 122,
+      "original": "Ṣé o fẹ́ sun lálẹ́ gbogbo pẹ̀lú ẹ̀fọn tó ń pariwo lẹ́gbẹ̀ẹ́ etí rẹ tàbí gbọ orin ọmọ tó ń bíni nínú ní abẹ́ gbogbo ọ̀rọ̀ tí ẹnikan bá sọ?",
+      "propuesta": "Ṣé o fẹ́ sun lálẹ́ gbogbo pẹ̀lú ẹ̀fọn tó ń dún lẹ́gbẹ̀ẹ́ etí rẹ tàbí kí orin ‘Baby Shark’ máa dún ní abẹ́ gbogbo ọ̀rọ̀ tí ẹnikan bá sọ fún ọ?"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "preferencias",
+      "indice": 123,
+      "original": "Nini lati baraẹnisọrọ ni iyasọtọ nipasẹ awọn owe ti a ṣẹda tabi nini gbogbo awọn ibaraẹnisọrọ rẹ pari pẹlu iwa aiṣedeede?",
+      "propuesta": "Ṣé o fẹ́ kí òwe tí o dá sílẹ̀ nìkan ni o lè fi bá ènìyàn sọ̀rọ̀, tàbí kí gbogbo ìjíròrò rẹ máa parí pẹ̀lú ẹ̀kọ́ ìwà tó jẹ́ òmùgọ̀?"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "preferencias",
+      "indice": 125,
+      "original": "Nini lati sun pẹlu irọri ti o gbona nigbagbogbo tabi iwẹ pẹlu ori iwẹ ti o fi ẹgan si ọ nigba ti o ṣe ọṣẹ?",
+      "propuesta": "Ṣé o fẹ́ gbọ́dọ̀ sùn lórí ìrọ̀rí tó máa ń gbóná nígbà gbogbo, tàbí wẹ̀ lábẹ́ orí ṣọ́ọ̀wà tó ń bú ọ́ nígbà tí o ń fi ọṣẹ wẹ̀?"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "preferencias",
+      "indice": 126,
+      "original": "Ṣé o fẹ́ fi orílẹ̀-èdè rẹ sílẹ̀ títí ayé tàbí má jẹ́ kí o jáde kúrò níbẹ̀ mọ́ títí o fi kú?",
+      "propuesta": "Ṣé o fẹ́ kí wọ́n lé ọ́ kúrò ní orílẹ̀-èdè rẹ títí ayé tàbí kí o má lè jáde kúrò níbẹ̀ mọ́ títí o fi kú?"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "preferencias",
+      "indice": 128,
+      "original": "Nini lati wọ aṣọ dinosaur si gbogbo ifọrọwanilẹnuwo iṣẹ tabi ṣafihan si gbogbo igbeyawo ti a wọ bi oniye?",
+      "propuesta": "Ṣé o fẹ́ gbọ́dọ̀ wọ aṣọ dinosaur sí gbogbo ìfọ̀rọ̀wánilẹ́nuwò iṣẹ́, tàbí kí o wọ aṣọ clown sí gbogbo ìgbéyàwó?"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "preferencias",
+      "indice": 129,
+      "original": "Ṣé o fẹ́ kí kòkòrò ńlá kan máa yí ọ ká bí Oṣùpá ní gbogbo ìgbà tàbí kí o máa fa kọ́kọ́rọ́ ilé rẹ jáde láti ihò ìdí ẹṣin ní gbogbo ìgbà tí o fẹ́ jáde?",
+      "propuesta": "Ṣé o fẹ́ kí oyin ńlá kan máa yí ọ ká bí Oṣùpá ní gbogbo ìgbà tàbí kí o máa fa kọ́kọ́rọ́ ilé rẹ jáde láti ihò ìdí ẹṣin ní gbogbo ìgbà tí o fẹ́ jáde?"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "preferencias",
+      "indice": 131,
+      "original": "Ṣé o fẹ́ ní irun imú kan tó nipọn tó gùn 6 cm tí kò lè já, tàbí jẹ pizza pẹ̀lú ọra ṣọ́kọ́léètì nìkan?",
+      "propuesta": "Ṣé o fẹ́ ní irun imú kan tó nípọn tó gùn 6 cm tí kò lè já, tàbí jẹ pizza pẹ̀lú Nutella nìkan?"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "preferencias",
+      "indice": 139,
+      "original": "Ṣé o fẹ́ ṣiṣẹ́ ní fífọ ilé ìgbọ̀nsẹ̀ ẹ̀wọ̀n fún ọdún kan tàbí lo oṣù mẹ́ta ní ilé ìtọju ọpọlọ nítorí aṣìṣe?",
+      "propuesta": "Ṣé o fẹ́ ṣiṣẹ́ ní fífọ ilé ìgbọ̀nsẹ̀ ẹ̀wọ̀n fún ọdún kan tàbí kí wọ́n fi ọ́ sí ilé ìtọ́jú ọpọlọ fún oṣù mẹ́ta nítorí aṣìṣe?"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "preferencias",
+      "indice": 143,
+      "original": "Ṣé o fẹ́ gbé nínú ayé tí kò sí ere oníhòòhò tàbí ayé tí ọjọ́ kan lọ́dún ni gbogbo ìwà ọ̀daràn jẹ́ gbígbà?",
+      "propuesta": "Ṣé o fẹ́ gbé nínú ayé tí kò sí ere oníhòòhò tàbí ayé tí The Purge ń ṣẹlẹ̀ lẹ́ẹ̀kan lọ́dún?"
     }
   ],
   "siguiente": [
     "ios",
-    "preferencias",
-    75
+    "verdades",
+    0
   ]
 }
 <!-- AUDIT-END -->
