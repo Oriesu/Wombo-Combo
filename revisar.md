@@ -370,6 +370,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           299
         ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
+        ]
       ]
     }
   },
@@ -34624,12 +34630,2108 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 299,
       "original": "شلیاپه",
       "propuesta": "میوه شربتی"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 0,
+      "original": "ایکی",
+      "propuesta": "ساری آری"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 1,
+      "original": "تۉرت",
+      "propuesta": "کورتکه"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 2,
+      "original": "آلتی",
+      "propuesta": "جرلیک"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 3,
+      "original": "سېکیز",
+      "propuesta": "آغیز گارمونی"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 4,
+      "original": "اۉن",
+      "propuesta": "قوشیقچی"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 5,
+      "original": "قاره",
+      "propuesta": "مای بویاقده رسم"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 6,
+      "original": "کۉک",
+      "propuesta": "کروموزوم"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 7,
+      "original": "ساریق",
+      "propuesta": "گازلی سوو"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 8,
+      "original": "کولرنگ",
+      "propuesta": "شاهین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 9,
+      "original": "پوشتی",
+      "propuesta": "پیاز"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 10,
+      "original": "موشوک",
+      "propuesta": "موکت"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 11,
+      "original": "ایشک",
+      "propuesta": "وب‌سایت"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 12,
+      "original": "بوقه",
+      "propuesta": "هامستر"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 13,
+      "original": "اېچکی",
+      "propuesta": "لیرا"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 14,
+      "original": "یۉلبارس",
+      "propuesta": "مهندس"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 15,
+      "original": "ناک",
+      "propuesta": "مرجان"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 16,
+      "original": "آناناس",
+      "propuesta": "ماکارون"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 17,
+      "original": "لایم",
+      "propuesta": "سوپورگی"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 18,
+      "original": "گیلاس",
+      "propuesta": "اوچووچی"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 19,
+      "original": "خورما",
+      "propuesta": "هوا‌شناس"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 20,
+      "original": "آته",
+      "propuesta": "ماراتون"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 21,
+      "original": "بووی",
+      "propuesta": "مولکول"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 22,
+      "original": "اوکه",
+      "propuesta": "آواز کوتَرگیچ"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 23,
+      "original": "سینگیل",
+      "propuesta": "تراموای"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 24,
+      "original": "قیز",
+      "propuesta": "امو"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 25,
+      "original": "دفتر",
+      "propuesta": "هلیکوپتر"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 26,
+      "original": "مدرسه",
+      "propuesta": "ویروس"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 27,
+      "original": "روچکه",
+      "propuesta": "خلیج"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 28,
+      "original": "امتحان",
+      "propuesta": "گیمناست"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 29,
+      "original": "جواب",
+      "propuesta": "معاصر رقص"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 30,
+      "original": "سبزی",
+      "propuesta": "والیبال"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 31,
+      "original": "ساریماساق",
+      "propuesta": "یاخته"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 32,
+      "original": "بادیرینگ",
+      "propuesta": "ضربلی سازلر"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 33,
+      "original": "گولکرم",
+      "propuesta": "بیر مرتبه‌لیک باتری"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 34,
+      "original": "لاویا",
+      "propuesta": "کریکیت"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 35,
+      "original": "پاتیر",
+      "propuesta": "کتاب دوکانی"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 36,
+      "original": "مانتی",
+      "propuesta": "ساموکات"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 37,
+      "original": "شۉروا",
+      "propuesta": "سووده قتقرووچی"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 38,
+      "original": "قهوه",
+      "propuesta": "جنگل"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 39,
+      "original": "لیموناد",
+      "propuesta": "قونچی پست ایتیک"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 40,
+      "original": "ساچ",
+      "propuesta": "کاراته"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 41,
+      "original": "قولاق",
+      "propuesta": "گَلستوک"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 42,
+      "original": "آغیز",
+      "propuesta": "ایشک"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 43,
+      "original": "تیل",
+      "propuesta": "آلوئه‌ورا"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 44,
+      "original": "آیاق",
+      "propuesta": "چای"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 45,
+      "original": "کوارتیرا",
+      "propuesta": "اوزون جوراب"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 46,
+      "original": "دېرەزه",
+      "propuesta": "گاماک"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 47,
+      "original": "ستول",
+      "propuesta": "ایگوانه"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 48,
+      "original": "دیوان",
+      "propuesta": "دوربین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 49,
+      "original": "کۉرپه",
+      "propuesta": "تریلر"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 50,
+      "original": "قیشلاق",
+      "propuesta": "پولو کوینک"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 51,
+      "original": "کتابخانه",
+      "propuesta": "دنگیز عمرچه‌سی"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 52,
+      "original": "بازار",
+      "propuesta": "کوآلا"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 53,
+      "original": "کلیسا",
+      "propuesta": "کایاک"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 54,
+      "original": "سینما",
+      "propuesta": "لاته"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 55,
+      "original": "آی",
+      "propuesta": "چیغاناق‌سیز شیللیق"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 56,
+      "original": "سیاره",
+      "propuesta": "مبل‌یسووچی"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 57,
+      "original": "قار",
+      "propuesta": "بولاق"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 58,
+      "original": "دریا",
+      "propuesta": "قصر"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 59,
+      "original": "برگ",
+      "propuesta": "کَندی"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 60,
+      "original": "نوتبوک",
+      "propuesta": "کاکائو ککون"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 61,
+      "original": "پلانشېت",
+      "propuesta": "چتر"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 62,
+      "original": "سیچقانچه",
+      "propuesta": "تریاتلون"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 63,
+      "original": "وایفای",
+      "propuesta": "شیمل کییکی"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 64,
+      "original": "ویدیوکامېرا",
+      "propuesta": "تیاتر"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 65,
+      "original": "باسکتبال",
+      "propuesta": "یلکه باغچغی"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 66,
+      "original": "هندبال",
+      "propuesta": "سمینار"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 67,
+      "original": "بادمینتون",
+      "propuesta": "موتور"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 68,
+      "original": "کاراتې",
+      "propuesta": "افیتسیانت"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 69,
+      "original": "شاشکا",
+      "propuesta": "آووکادو"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 70,
+      "original": "قالدیرغاچ",
+      "propuesta": "فضایی زوند"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 71,
+      "original": "اری",
+      "propuesta": "یستیق"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 72,
+      "original": "باتات",
+      "propuesta": "لیموناد"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 73,
+      "original": "ناوتبوک",
+      "propuesta": "دانشگاه"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 74,
+      "original": "تاریخ",
+      "propuesta": "رسم‌لی رومان"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 75,
+      "original": "تلویزیون",
+      "propuesta": "یتاق میزچه‌سی"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 76,
+      "original": "تېکنالوژی",
+      "propuesta": "اوچ‌بورچک خط‌کش"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 77,
+      "original": "نشرات",
+      "propuesta": "فستیوال"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 78,
+      "original": "سۉزلشوو تیلی",
+      "propuesta": "اویین پلت‌ی"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 79,
+      "original": "نثر",
+      "propuesta": "پین کد"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 80,
+      "original": "یازیش",
+      "propuesta": "اس‌ام‌اس"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 81,
+      "original": "اساسي قانون",
+      "propuesta": "ژالوزه"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 82,
+      "original": "هرات",
+      "propuesta": "سمبوسه"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 83,
+      "original": "بدخشان",
+      "propuesta": "کون‌لیک دفتری"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 84,
+      "original": "زاغیزغان",
+      "propuesta": "سانچقی"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 85,
+      "original": "مېزبان",
+      "propuesta": "مغاره"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 86,
+      "original": "چۉپان",
+      "propuesta": "توی"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 87,
+      "original": "جنت",
+      "propuesta": "کیت"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 88,
+      "original": "لهجه",
+      "propuesta": "ارتودونت"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 89,
+      "original": "عملي",
+      "propuesta": "ساوانه"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 90,
+      "original": "فۉنیتیک",
+      "propuesta": "خوش کِلیب‌سیز"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 91,
+      "original": "سۉز",
+      "propuesta": "انسیکلوپدیه"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 92,
+      "original": "چاغداش",
+      "propuesta": "شهادتنامه"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 93,
+      "original": "ادبي",
+      "propuesta": "چوروس"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 94,
+      "original": "اېسې",
+      "propuesta": "دینوزاور"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 95,
+      "original": "اېرتکلر",
+      "propuesta": "روبات چنگ‌یوتگچ"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 96,
+      "original": "متل",
+      "propuesta": "واننه"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 97,
+      "original": "افسانه‌لر",
+      "propuesta": "آبادی واحه"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 98,
+      "original": "قۉشیقلر",
+      "propuesta": "شیمل شعله‌سی"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 99,
+      "original": "اۉغیل باله‌لر",
+      "propuesta": "کرگدن"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 100,
+      "original": "جهان ادبیاتی",
+      "propuesta": "قاوورلگن سبزی‌لر"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 101,
+      "original": "بیرلیکده",
+      "propuesta": "پیه‌ده سفر"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 102,
+      "original": "بدمست",
+      "propuesta": "اۉرگیمچک"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 103,
+      "original": "کفایه",
+      "propuesta": "آش میزی"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 104,
+      "original": "گرامر",
+      "propuesta": "کمان‌بازلیک"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 105,
+      "original": "دوست",
+      "propuesta": "ماکارونی"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 106,
+      "original": "خلایق",
+      "propuesta": "شیشه"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 107,
+      "original": "تجربوي",
+      "propuesta": "اسنوبورد"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 108,
+      "original": "رشکلی",
+      "propuesta": "هوا میدان"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 109,
+      "original": "یاز",
+      "propuesta": "سپورت سالونی"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 110,
+      "original": "قیش",
+      "propuesta": "کییم کمدی"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 111,
+      "original": "دانش",
+      "propuesta": "اۉی وظیفه‌سی"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 112,
+      "original": "تینچلیک",
+      "propuesta": "زومبی"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 113,
+      "original": "قصیده",
+      "propuesta": "عطاری"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 114,
+      "original": "اۉقووچی",
+      "propuesta": "کۉچه بازاری"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 115,
+      "original": "محبّت",
+      "propuesta": "آق‌قوتن"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 116,
+      "original": "تقینچاق",
+      "propuesta": "کاسترد"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 117,
+      "original": "اۉلیم",
+      "propuesta": "کلارنت"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 118,
+      "original": "تۉق",
+      "propuesta": "ایلاستراتسیه"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 119,
+      "original": "پالیکلینیکه",
+      "propuesta": "ویدیو‌چی"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 120,
+      "original": "سکوتېر",
+      "propuesta": "یوز‌قول یوویش ایدیشی"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 121,
+      "original": "باغبان",
+      "propuesta": "تمشک"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 122,
+      "original": "تېلپاک",
+      "propuesta": "تعزیه"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 123,
+      "original": "کریکېت",
+      "propuesta": "پیکاپ"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 124,
+      "original": "بۉر",
+      "propuesta": "باسکتبال"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 125,
+      "original": "ایندینگه",
+      "propuesta": "مافین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 126,
+      "original": "سوو تامچیسی",
+      "propuesta": "اۉردک"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 127,
+      "original": "پاسخه",
+      "propuesta": "دریا قیچقچ‌لی قیسقچ‌بقه"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 128,
+      "original": "اویغانماق",
+      "propuesta": "یولبارس"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 129,
+      "original": "ساووق",
+      "propuesta": "قاوق شروا"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 130,
+      "original": "تانبور",
+      "propuesta": "سپورت مرکزی"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 131,
+      "original": "ۉن",
+      "propuesta": "موز کوهی"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 132,
+      "original": "لامه",
+      "propuesta": "مکافات مراسمی"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 133,
+      "original": "قیرغیی",
+      "propuesta": "ساووغ چای"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 134,
+      "original": "قۉنغیز",
+      "propuesta": "قیروو"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 135,
+      "original": "کاباچکی",
+      "propuesta": "شیلنگ"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 136,
+      "original": "نارین",
+      "propuesta": "چیگرتکه"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 137,
+      "original": "یاناق",
+      "propuesta": "بیر بارماقلی قولچاق"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 138,
+      "original": "تیببییات مارکازی",
+      "propuesta": "اوکوله‌له"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 139,
+      "original": "وېرتالیات",
+      "propuesta": "هات‌داگ"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 140,
+      "original": "تېمیرچی",
+      "propuesta": "شربت موزی"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 141,
+      "original": "کامزول",
+      "propuesta": "بوفالو"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 142,
+      "original": "مارکېر",
+      "propuesta": "لاکروس"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 143,
+      "original": "کېیین",
+      "propuesta": "ترمیت"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 144,
+      "original": "توپراق",
+      "propuesta": "میکروویو"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 145,
+      "original": "تانتانه",
+      "propuesta": "کلینیک"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 146,
+      "original": "ایچماق",
+      "propuesta": "هاستل"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 147,
+      "original": "قیسقه",
+      "propuesta": "الکترومگنیت"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 148,
+      "original": "غیججاک",
+      "propuesta": "سکنر"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 149,
+      "original": "ۉن یککی",
+      "propuesta": "بابونه چای"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 150,
+      "original": "آچ ساریق",
+      "propuesta": "یاریم آره‌ل"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 151,
+      "original": "ۉرداک",
+      "propuesta": "تونغیز"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 152,
+      "original": "کانه",
+      "propuesta": "کورکه گوشت"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 153,
+      "original": "گولکارام",
+      "propuesta": "دهقان"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 154,
+      "original": "خانیم",
+      "propuesta": "زبره"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 155,
+      "original": "چاقالاق",
+      "propuesta": "تایکواندو"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 156,
+      "original": "کیپریک",
+      "propuesta": "وکیل"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 157,
+      "original": "یاتاقخانه",
+      "propuesta": "آم"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 158,
+      "original": "ایلاوه",
+      "propuesta": "رصدخانه"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 159,
+      "original": "ۉیینگاه",
+      "propuesta": "فانوس"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 160,
+      "original": "قاییق",
+      "propuesta": "روچکه"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 161,
+      "original": "آفیتسیانت",
+      "propuesta": "ایدیش یوویش ماشینی"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 162,
+      "original": "پالتا",
+      "propuesta": "قتیق"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 163,
+      "original": "تاېکواندا",
+      "propuesta": "پلنگ"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 164,
+      "original": "اوی وازیفاسی",
+      "propuesta": "مجله"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 165,
+      "original": "قوم",
+      "propuesta": "قویان"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 166,
+      "original": "انءانه",
+      "propuesta": "لایم"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 167,
+      "original": "اېشیتماق",
+      "propuesta": "اپلسین نوشابه‌سی"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 168,
+      "original": "پاست",
+      "propuesta": "طوفان"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 169,
+      "original": "نای",
+      "propuesta": "کیچیک توتی"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 170,
+      "original": "ۉن تۉرت",
+      "propuesta": "قونغیز"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 171,
+      "original": "کوموش رانگ",
+      "propuesta": "قویاش"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 172,
+      "original": "گېپارد",
+      "propuesta": "ناک"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 173,
+      "original": "کورکه",
+      "propuesta": "قطب‌نما"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 174,
+      "original": "بېشیکتېرواتار",
+      "propuesta": "نیناچی"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 175,
+      "original": "قاوون",
+      "propuesta": "پرستار"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 176,
+      "original": "بولغار قالامپیری",
+      "propuesta": "دریا گولی"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 177,
+      "original": "شاشلیک",
+      "propuesta": "دنگیز صدفی"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 178,
+      "original": "خاتین",
+      "propuesta": "تارووز"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 179,
+      "original": "هاجاتخانه",
+      "propuesta": "هارد دیسک"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 180,
+      "original": "خابار",
+      "propuesta": "سوپرمارکت"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 181,
+      "original": "یېنگیل اوتامابیل",
+      "propuesta": "آواز یازگیچ"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 182,
+      "original": "یازووچی",
+      "propuesta": "تلسکوپ"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 183,
+      "original": "قصه",
+      "propuesta": "موربّو"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 184,
+      "original": "رومان",
+      "propuesta": "چامادان"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 185,
+      "original": "ماءروزه",
+      "propuesta": "اسپرسو"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 186,
+      "original": "اسر",
+      "propuesta": "رولیک"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 187,
+      "original": "تیلاک",
+      "propuesta": "تپه"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 188,
+      "original": "یازماق",
+      "propuesta": "چیوین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 189,
+      "original": "یېنگیل",
+      "propuesta": "سمارت ساعت"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 190,
+      "original": "سکریپکه",
+      "propuesta": "بایقوش"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 191,
+      "original": "ۉن التی",
+      "propuesta": "گالریه"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 192,
+      "original": "تۉق کۉک",
+      "propuesta": "ماندارین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 193,
+      "original": "پانده",
+      "propuesta": "شونغیش"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 194,
+      "original": "جۉجه",
+      "propuesta": "سپوتنیک"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 195,
+      "original": "ایپاک قورتی",
+      "propuesta": "ینگی ییل"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 196,
+      "original": "مالینه",
+      "propuesta": "موزلتگیچ"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 197,
+      "original": "شیرین قالامپیر",
+      "propuesta": "یینگلیک تومان"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 198,
+      "original": "هاسیپ",
+      "propuesta": "موز"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 199,
+      "original": "کویاو",
+      "propuesta": "دنگیز"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 200,
+      "original": "یۉلاک",
+      "propuesta": "میوزیکل"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 201,
+      "original": "پین-کاد",
+      "propuesta": "پلانشیت"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 202,
+      "original": "پایتاخت",
+      "propuesta": "قونغیر آییق"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 203,
+      "original": "فورگان",
+      "propuesta": "ریزوتو"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 204,
+      "original": "قۉشیقچی",
+      "propuesta": "نارگیل درختی"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 205,
+      "original": "باتینکه",
+      "propuesta": "قزرتیلگن نان"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 206,
+      "original": "آت پایگاسی",
+      "propuesta": "شیرینی‌فروش دوکانی"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 207,
+      "original": "جاواب",
+      "propuesta": "شیرینی‌پز"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 208,
+      "original": "لاهزه",
+      "propuesta": "آق آییق"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 209,
+      "original": "سایه",
+      "propuesta": "مانیتور"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 210,
+      "original": "ناماز",
+      "propuesta": "جینسی شیم"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 211,
+      "original": "تینگلاماق",
+      "propuesta": "نام زمین"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 212,
+      "original": "سېکین",
+      "propuesta": "باغ"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 213,
+      "original": "رایال",
+      "propuesta": "شیرین کارتوشکه"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 214,
+      "original": "ۉن ساککیز",
+      "propuesta": "اوزوک"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 215,
+      "original": "تۉق یاشیل",
+      "propuesta": "کاباچکی"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 216,
+      "original": "تولکی",
+      "propuesta": "یازووچی"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 217,
+      "original": "فلامینگا",
+      "propuesta": "بوری"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 218,
+      "original": "یالتیراق قۉنغیز",
+      "propuesta": "شار بالیق"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 219,
+      "original": "مایمونجان",
+      "propuesta": "سینتیزاتور"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 220,
+      "original": "یاسمیق",
+      "propuesta": "پافین قوشی"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 221,
+      "original": "سومالاک",
+      "propuesta": "صنوبر"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 222,
+      "original": "چېواره",
+      "propuesta": "مجسمه‌ساز"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 223,
+      "original": "تاوان",
+      "propuesta": "کاشف"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 224,
+      "original": "سورات",
+      "propuesta": "پروژکتور"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 225,
+      "original": "ویدېاکامېره",
+      "propuesta": "کالزونه"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 226,
+      "original": "داولات",
+      "propuesta": "یولدوز"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 227,
+      "original": "اېکسکاواتار",
+      "propuesta": "آناناس"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 228,
+      "original": "موسیقاچی",
+      "propuesta": "حوض"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 229,
+      "original": "ساندال",
+      "propuesta": "خیابان"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 230,
+      "original": "یېچیم",
+      "propuesta": "جاسوس پولیس"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 231,
+      "original": "سېشانبه",
+      "propuesta": "دله"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 232,
+      "original": "چاقماق",
+      "propuesta": "اوقووچی"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 233,
+      "original": "توهفه",
+      "propuesta": "دروازه"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 234,
+      "original": "آلماق",
+      "propuesta": "پیرس"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 235,
+      "original": "ناردان",
+      "propuesta": "کَنه"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 236,
+      "original": "ناغاره",
+      "propuesta": "کالامار"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 237,
+      "original": "ییگیرمه",
+      "propuesta": "بوین‌باغ"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 238,
+      "original": "تۉق قیزیل",
+      "propuesta": "ساری یاغ"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 239,
+      "original": "آلماخان",
+      "propuesta": "شاخ"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 240,
+      "original": "لایلاک",
+      "propuesta": "سیچقانچه قالینچه‌سی"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 241,
+      "original": "بیت",
+      "propuesta": "استراحت"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 242,
+      "original": "شافتالی",
+      "propuesta": "ترانسپورتیر"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 243,
+      "original": "سوزمه",
+      "propuesta": "کرونومتر"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 244,
+      "original": "قایناته",
+      "propuesta": "کافه"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 245,
+      "original": "تیززه",
+      "propuesta": "اۉز رسمی"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 246,
+      "original": "شیفت",
+      "propuesta": "امپراتور"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 247,
+      "original": "کارنای",
+      "propuesta": "کول"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 248,
+      "original": "خییابان",
+      "propuesta": "ماهونی"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 249,
+      "original": "میکرااوتابوس",
+      "propuesta": "فضایی آدم"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 250,
+      "original": "ادواکات",
+      "propuesta": "لاله"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 251,
+      "original": "کالگاتکه",
+      "propuesta": "مارکر"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 252,
+      "original": "نارده",
+      "propuesta": "مودم"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 253,
+      "original": "شېءر",
+      "propuesta": "آمریکا فوتبالی"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 254,
+      "original": "پایشانبه",
+      "propuesta": "کۉرپه"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 255,
+      "original": "تومان",
+      "propuesta": "تندی کالباسه"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 256,
+      "original": "سوننات تۉیی",
+      "propuesta": "تونه"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 257,
+      "original": "ساتماق",
+      "propuesta": "آنچوس"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 258,
+      "original": "شۉر",
+      "propuesta": "قازان"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 259,
+      "original": "کوی",
+      "propuesta": "کوکرتک"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 260,
+      "original": "قیرق",
+      "propuesta": "کرسلو"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 261,
+      "original": "هاوارانگ",
+      "propuesta": "کپکه"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 262,
+      "original": "کۉرسیچقان",
+      "propuesta": "کریم شروا"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 263,
+      "original": "اوککی",
+      "propuesta": "یوک کمه‌سی"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 264,
+      "original": "زارارکونانده",
+      "propuesta": "شر قهرمانی"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 265,
+      "original": "نېکتارین",
+      "propuesta": "ویند‌سرفینگ"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 266,
+      "original": "بوغدای",
+      "propuesta": "ساشیمی"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 267,
+      "original": "قایماق",
+      "propuesta": "کرسی"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 268,
+      "original": "تاغه",
+      "propuesta": "بوریتو"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 269,
+      "original": "بۉیین",
+      "propuesta": "پیروژنی"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 270,
+      "original": "زیناپایه",
+      "propuesta": "اپلیکیشن تاکسی‌سی"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 271,
+      "original": "دیکتافان",
+      "propuesta": "فونیکولر"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 272,
+      "original": "توننېل",
+      "propuesta": "کییم ایلگیچی"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 273,
+      "original": "ۉت ۉچیرووچی ماشینه",
+      "propuesta": "پادل"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 274,
+      "original": "مېءمار",
+      "propuesta": "بارومتر"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 275,
+      "original": "میتېنکه",
+      "propuesta": "جواهر"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 276,
+      "original": "پییادا یوریش",
+      "propuesta": "سکات بالیغی"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 277,
+      "original": "هیکایه",
+      "propuesta": "بولغار قالامپیری"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 278,
+      "original": "شانبه",
+      "propuesta": "زنجبیل نوشابه‌سی"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 279,
+      "original": "داوول",
+      "propuesta": "آرله‌ش یومورتقه"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 280,
+      "original": "مېهماندۉستلیک",
+      "propuesta": "تمساح"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 281,
+      "original": "ییغلاماق",
+      "propuesta": "اکسکاواتور"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 282,
+      "original": "ایفلاس",
+      "propuesta": "پاپاراتنیک"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 283,
+      "original": "ریتم",
+      "propuesta": "مترو"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 284,
+      "original": "آلتمیش",
+      "propuesta": "ساکسیفون"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 285,
+      "original": "بۉیاق",
+      "propuesta": "گیلاس"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 286,
+      "original": "کالاموش",
+      "propuesta": "قوی"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 287,
+      "original": "بولبول",
+      "propuesta": "ایکی تنه‌لی قایق"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 288,
+      "original": "چومالی ویاسی",
+      "propuesta": "بالکون"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 289,
+      "original": "مانگا",
+      "propuesta": "یوپکه"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 290,
+      "original": "ارپه",
+      "propuesta": "بیولوگ"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 291,
+      "original": "تواراگ",
+      "propuesta": "میز اویینی"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 292,
+      "original": "خاله",
+      "propuesta": "ویولونچل"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 293,
+      "original": "قارین",
+      "propuesta": "گیزر"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 294,
+      "original": "کالیت",
+      "propuesta": "قاوق"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 295,
+      "original": "باتارېیه",
+      "propuesta": "کراسوفکه"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 296,
+      "original": "پاچته",
+      "propuesta": "آکواریوم"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 297,
+      "original": "یېلکانلی قاییق",
+      "propuesta": "چغال"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 298,
+      "original": "تادقیقاتچی",
+      "propuesta": "ساندل"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "impostorSimilares",
+      "indice": 299,
+      "original": "کېپکه",
+      "propuesta": "سوت‌لی شیک"
     }
   ],
-  "siguiente": [
-    "non_ios",
-    "impostorSimilares",
-    0
-  ]
+  "siguiente": null
 }
 <!-- AUDIT-END -->
