@@ -314,6 +314,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           32
         ]
+      ],
+      "frikiQuestions": [
+        [
+          0,
+          22
+        ]
       ]
     }
   },
@@ -8087,11 +8093,165 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 32,
       "original": "Lẹ́ẹ̀mejì nínú eré, o lè jẹ́ kí olùṣeré míì ṣe ìpèníjà kan dípò rẹ. Lẹ́ẹ̀kan nínú eré, o gbọ́dọ̀ ṣe ìpèníjà kan dípò olùṣeré míì. Bí eré bá parí tí o kò sì ṣe bẹ́ẹ̀, wọ́n lè gbẹ̀san lára rẹ",
       "propuesta": "Lẹ́ẹ̀mejì nínú eré, o lè jẹ́ kí olùṣeré míì ṣe ìpèníjà rẹ dípò rẹ. Lẹ́ẹ̀kan nínú eré, o gbọ́dọ̀ ṣe ìpèníjà olùṣeré míì dípò rẹ̀. Bí eré bá parí tí o kò bá tíì ṣe ìpèníjà olùṣeré míì náà, àwọn olùṣeré yòókù lè gbẹ̀san lára rẹ."
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "frikiQuestions",
+      "indice": 0,
+      "original": "Ẹ máa yí ká, kí ẹ dárúkọ anime",
+      "propuesta": "Ẹ máa sọ orúkọ anime lẹ́nìkọ̀ọ̀kan"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "frikiQuestions",
+      "indice": 1,
+      "original": "Ẹ máa yí ká, kí ẹ dárúkọ àwọn olú-ìlú Yúróòpù",
+      "propuesta": "Ẹ máa dárúkọ àwọn olú-ìlú Yúróòpù lẹ́nìkọ̀ọ̀kan"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "frikiQuestions",
+      "indice": 2,
+      "original": "Ẹ máa yí ká, kí ẹ dárúkọ oúnjẹ Yorùbá",
+      "propuesta": "Ẹ máa dárúkọ oúnjẹ Yorùbá lẹ́nìkọ̀ọ̀kan"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "frikiQuestions",
+      "indice": 3,
+      "original": "Ẹ máa yí ká, kí ẹ dárúkọ àwọn adarí apàṣẹwàá",
+      "propuesta": "Ẹ máa dárúkọ àwọn adarí apàṣẹwàá lẹ́nìkọ̀ọ̀kan"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "frikiQuestions",
+      "indice": 4,
+      "original": "Ẹ máa yí ká, kí ẹ dárúkọ ohun tó máa ń ṣẹlẹ̀ sí ẹni tó mutí yó tàbí tó ní ìrora lẹ́yìn ọtí",
+      "propuesta": "Ẹ máa sọ ohun tí mímu ọtí yó tàbí ìṣòro ọjọ́ kejì lẹ́yìn ọtí máa ń fà lẹ́nìkọ̀ọ̀kan"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "frikiQuestions",
+      "indice": 5,
+      "original": "Ẹ máa yí ká, kí ẹ dárúkọ àwọn ọ̀rọ̀ ìpolówó",
+      "propuesta": "Ẹ máa dárúkọ àwọn ọ̀rọ̀ ìpolówó lẹ́nìkọ̀ọ̀kan"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "frikiQuestions",
+      "indice": 6,
+      "original": "Ẹ máa yí ká, kí ẹ dárúkọ oríṣìíríṣìí ẹyẹ",
+      "propuesta": "Ẹ máa dárúkọ oríṣìíríṣìí ẹyẹ lẹ́nìkọ̀ọ̀kan"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "frikiQuestions",
+      "indice": 7,
+      "original": "Ẹ máa yí ká, kí ẹ sọ àwáwí fún pípa ìjáde alẹ́ kan rẹ́",
+      "propuesta": "Ẹ máa sọ àwáwí tí ẹ lè lò láti fagilé ìjáde alẹ́ lẹ́nìkọ̀ọ̀kan"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "frikiQuestions",
+      "indice": 8,
+      "original": "Ẹ máa yí ká, kí ẹ sọ àwọn gbolóhùn olókìkí nínú fíìmù tàbí jara eré àwòrán",
+      "propuesta": "Ẹ máa sọ àwọn gbólóhùn olókìkí nínú fíìmù Nollywood lẹ́nìkọ̀ọ̀kan"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "frikiQuestions",
+      "indice": 9,
+      "original": "Ẹ máa yí ká, kí ẹ dárúkọ àwọn agbábọ́ọ̀lù olókìkí láti Ìwọ̀ Oòrùn Áfíríkà",
+      "propuesta": "Ẹ máa dárúkọ àwọn agbábọ́ọ̀lù olókìkí láti Ìwọ̀ Oòrùn Áfíríkà lẹ́nìkọ̀ọ̀kan"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "frikiQuestions",
+      "indice": 10,
+      "original": "Ẹ máa yí ká, kí ẹ dárúkọ ohun èlò orin",
+      "propuesta": "Ẹ máa dárúkọ ohun èlò orin lẹ́nìkọ̀ọ̀kan"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "frikiQuestions",
+      "indice": 11,
+      "original": "Ẹ máa yí ká, kí ẹ dárúkọ eré tábìlì",
+      "propuesta": "Ẹ máa dárúkọ eré tábìlì lẹ́nìkọ̀ọ̀kan"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "frikiQuestions",
+      "indice": 12,
+      "original": "Ẹ máa yí ká, kí ẹ dárúkọ orúkọ ọtí",
+      "propuesta": "Ẹ máa dárúkọ àwọn ilé-iṣẹ́ ọtí lẹ́nìkọ̀ọ̀kan"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "frikiQuestions",
+      "indice": 13,
+      "original": "Ẹ máa yí ká, kí ẹ dárúkọ ohun tí a lè lò lórí ibùsùn",
+      "propuesta": "Ẹ máa dárúkọ ohun tí a lè lò lórí ibùsùn lẹ́nìkọ̀ọ̀kan"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "frikiQuestions",
+      "indice": 14,
+      "original": "Ẹ máa yí ká, kí ẹ dárúkọ àwọn orílẹ̀-èdè Gúúsù Amẹ́ríkà",
+      "propuesta": "Ẹ máa dárúkọ àwọn orílẹ̀-èdè Gúúsù Amẹ́ríkà lẹ́nìkọ̀ọ̀kan"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "frikiQuestions",
+      "indice": 15,
+      "original": "Ẹ máa yí ká, kí ẹ dárúkọ àwọn orílẹ̀-èdè ní ìtòlẹ́sẹẹsẹ alífábẹ́ẹ̀tì",
+      "propuesta": "Ẹ máa dárúkọ àwọn orílẹ̀-èdè ní ìtòlẹ́sẹẹsẹ alífábẹ́ẹ̀tì lẹ́nìkọ̀ọ̀kan"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "frikiQuestions",
+      "indice": 16,
+      "original": "Ẹ máa yí ká, kí ẹ dárúkọ àwọn ohun kikọ́ nínú jara eré àwòrán olókìkí",
+      "propuesta": "Ẹ máa dárúkọ àwọn ohun kikọ́ nínú The Simpsons lẹ́nìkọ̀ọ̀kan"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "frikiQuestions",
+      "indice": 17,
+      "original": "Ẹ máa yí ká, kí ẹ dárúkọ àwọn oúnjẹ Áṣíà tó wọ́pọ̀",
+      "propuesta": "Ẹ máa dárúkọ àwọn oúnjẹ Áṣíà tó wọ́pọ̀ lẹ́nìkọ̀ọ̀kan"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "frikiQuestions",
+      "indice": 18,
+      "original": "Ẹ máa yí ká, kí ẹ dárúkọ àwọn ipò Kama Sutra",
+      "propuesta": "Ẹ máa dárúkọ àwọn ipò Kama Sutra lẹ́nìkọ̀ọ̀kan"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "frikiQuestions",
+      "indice": 20,
+      "original": "Ẹ máa yí ká, kí ẹ sọ ọ̀nà míì tí a lè gbà sọ 'mu'. Ọ̀rọ̀ ojú pópó tó wọ́pọ̀ wúlò",
+      "propuesta": "Ẹ máa sọ àwọn ọ̀nà míì tí a fi ń sọ ‘mu ọtí’ lẹ́nìkọ̀ọ̀kan. Slang náà wúlò"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "frikiQuestions",
+      "indice": 21,
+      "original": "Ẹ máa yí ká, kí ẹ dárúkọ àwọn akíkanjú alágbára",
+      "propuesta": "Ẹ máa dárúkọ àwọn akíkanjú alágbára lẹ́nìkọ̀ọ̀kan"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "frikiQuestions",
+      "indice": 22,
+      "original": "Ẹ máa yí ká, kí ẹ dárúkọ àwọn ọ̀tá nínú fíìmù",
+      "propuesta": "Ẹ máa dárúkọ àwọn ọ̀tá nínú fíìmù lẹ́nìkọ̀ọ̀kan"
     }
   ],
   "siguiente": [
     "non_ios",
-    "frikiQuestions",
+    "challenges123",
     0
   ]
 }
