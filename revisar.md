@@ -316,7 +316,14 @@ No quedan dudas específicas documentadas que requieran una entrada independient
         ]
       ]
     },
-    "non_ios": {}
+    "non_ios": {
+      "rules": [
+        [
+          0,
+          32
+        ]
+      ]
+    }
   },
   "cambios": [
     {
@@ -5659,11 +5666,158 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 248,
       "original": "I-oki elihlala liluhlaza",
       "propuesta": "Isihlahla se-mahogany"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "rules",
+      "indice": 0,
+      "original": "Kusukela manje igama lakho ngu-'Silima'. Noma ubani ongakubizi ngalelo gama uphuza i-sip eyodwa ngenxa yokudelela",
+      "propuesta": "Kusukela manje igama lakho ngu-'Silima'. Noma ubani ongakubizi ngalelo gama uphuza kanye ngenxa yokudelela"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "rules",
+      "indice": 1,
+      "original": "Usuyi-flirt esemthethweni yeqembu. Qhweba ngeso kunoma yimuphi umdlali noma nini, yena aphendule ngamazwi okweshela. Uma engakwenzi, uphuza i-sip eyodwa",
+      "propuesta": "Manje usuyisoka eliyengayo leqembu. Qhweba ngeso kunoma yimuphi umdlali noma nini, yena kufanele akuncome. Uma engakwenzi, uphuza kanye"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "rules",
+      "indice": 4,
+      "original": "Imizuliswano emi-3 awuvunyelwe ukuphenduka uma umuntu ekubiza. Uma uphenduka, phuza i-sip eyodwa",
+      "propuesta": "Imizuliswano emithathu awuvunyelwe ukuphenduka uma umuntu ekubiza. Uma uphenduka, phuza kanye"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "rules",
+      "indice": 6,
+      "original": "Kuze kuphele umdlalo, njalo uma uphuza thatha i-sip eyodwa eyengeziwe. Uma unikeza abanye ama-sip, ubanike okuphindwe kabili",
+      "propuesta": "Kuze kuphele umdlalo, njalo uma uphuza phuza kanye futhi. Uma unikeza abanye izikhathi zokuphuza, ubanike eziphindwe kabili"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "rules",
+      "indice": 7,
+      "original": "Kulo mdlalo, noma iyiphi i-wimp eshintsha iye kubhiya iphuza okuphindwe kabili",
+      "propuesta": "Kulo mdlalo, noma yiliphi igwala elishintshela kubhiya liphuza okuphindwe kabili"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "rules",
+      "indice": 8,
+      "original": "Abanye abadlali bakugqokisa ngendlela eyihlazo neyihlekisayo ngangokunokwenzeka. Hlala kanjalo kuze kuphele umdlalo",
+      "propuesta": "Abanye abadlali bakugqokisa ngendlela engakhululekile futhi ecasulayo ngangokunokwenzeka. Hlala kanjalo kuze kuphele umdlalo"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "rules",
+      "indice": 13,
+      "original": "Uyisidakwa esisemthethweni seqembu. Njalo uma kuyithuba lakho, phuza i-sip eyodwa bese unikeza omunye i-sip eyodwa",
+      "propuesta": "Uyisidakwa esisemthethweni seqembu. Njalo uma kuyithuba lakho, phuza kanye bese ukhetha omunye umdlali aphuze kanye"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "rules",
+      "indice": 14,
+      "original": "Memeza isikhathi njalo ngemizuzu emi-3 kuze kube iqembu selikhohlwa ukuthi bekufanele ukwenze noma kuze kuphele umdlalo. Njalo uma ukhohlwa, phuza i-sip eyodwa",
+      "propuesta": "Memeza isikhathi njalo ngemizuzu emithathu kuze kube iqembu selikhohlwa ukuthi bekufanele ukwenze noma kuze kuphele umdlalo. Njalo uma ukhohlwa, phuza kanye"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "rules",
+      "indice": 15,
+      "original": "Abentela basungule i-fee entsha: wonke umdlali ukhumula into eyodwa ayigqokile futhi ahlale engayigqokile kuze kuphele umdlalo",
+      "propuesta": "I-SARS isisungule intela entsha: wonke umdlali ukhumula ingubo eyodwa futhi angayigqoki kuze kuphele umdlalo"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "rules",
+      "indice": 17,
+      "original": "Abadlali abagqoka izibuko abathintwa ama-square athi 'Phuza'. Bangadlulisela ama-sip abo kwabanye abadlali 😎",
+      "propuesta": "Abadlali abagqoka izibuko bakhululekile ezikweleni ezithi 'Phuza'. Bangadlulisela izikhathi zabo zokuphuza kwabanye abadlali 😎"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "rules",
+      "indice": 18,
+      "original": "Noma yimuphi umdlali okubuka emehlweni emizuliswaneni emi-2 elandelayo kufanele aphuze i-sip eyodwa ngenxa yesibindi sakhe",
+      "propuesta": "Noma yimuphi umdlali okubuka emehlweni emizuliswaneni emibili elandelayo kufanele aphuze kanye ngenxa yesibindi sakhe"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "rules",
+      "indice": 19,
+      "original": "Akekho ovunyelwe ukuthinta ifoni yakhe ngaphandle kokudlala i-Wombo Combo noma ukwenza inselelo. Owokuqala ukuyithinta uphuza ama-sip ama-3",
+      "propuesta": "Akekho ovunyelwe ukuthinta ifoni yakhe ngaphandle kokudlala i-Wombo Combo noma ukwenza inselelo. Owokuqala ukwephula lo mthetho uphuza kathathu"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "rules",
+      "indice": 20,
+      "original": "Akushiwo 'Yebo' noma 'Cha' kuze kuphele umdlalo. Noma ubani osho elinye lala magama avinjelwe uphuza ama-sip ama-2",
+      "propuesta": "Akushiwo 'Yebo' noma 'Cha' kuze kuphele umdlalo. Noma ubani osho elinye lala magama avinjelwe uphuza kabili"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "rules",
+      "indice": 21,
+      "original": "Akukho kuphumula kwababi: wonke umuntu uphuza ama-sip ama-3",
+      "propuesta": "Akukho kuphumula kwababi: wonke umuntu uphuza kathathu"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "rules",
+      "indice": 23,
+      "original": "Ngokulandelana kwamathuba, wonke umdlali unikeza i-sip eyodwa kunoma yimuphi umdlali amkhethayo",
+      "propuesta": "Ngokulandelana kwamathuba, wonke umdlali ukhetha noma yimuphi umdlali ukuba aphuze kanye"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "rules",
+      "indice": 24,
+      "original": "Uma kune-weed ephathini namhlanje, imizuliswano emi-2 wonke ama-sip aba ama-puff. Uma ingekho i-weed, noma umdlali engabhemi, ama-sip akhe avele aphindwe kabili ☺️",
+      "propuesta": "Uma kunensangu ephathini namhlanje, imizuliswano emibili njalo lapho bekuthiwa phuza, donsa kanye. Uma ingekho insangu noma umdlali engabhemi, izikhathi zakhe zokuphuza ziphindwa kabili ☺️"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "rules",
+      "indice": 25,
+      "original": "Uma wazalwa ngenyanga enenombolo eyi-even, awuvunyelwe ukusebenzisa ingalo eyodwa kuze kuphele umdlalo. Uma kungenjalo, awuvunyelwe ukusebenzisa zombili izingalo",
+      "propuesta": "Uma wazalwa ngenyanga enenombolo ehlukaniseka ngo-2, awuvunyelwe ukusebenzisa ingalo eyodwa kuze kuphele umdlalo. Uma kungenjalo, awuvunyelwe ukusebenzisa zombili izingalo"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "rules",
+      "indice": 28,
+      "original": "Awuvunyelwe ukuphenduka uma umuntu ekubiza. Uma uphenduka, phuza i-sip eyodwa",
+      "propuesta": "Awuvunyelwe ukuphenduka uma umuntu ekubiza. Uma uphenduka, phuza kanye"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "rules",
+      "indice": 30,
+      "original": "Wonke umuntu kufanele aphinde igama lokugcina lawo wonke umusho. Umusho. I-sip eyodwa ngephutha ngalinye. Iphutha. Yekani lapho umuntu eqeda isiphuzo esigcwele ngegwinya elilodwa. Elilodwa",
+      "propuesta": "Wonke umuntu kufanele aphinde igama lokugcina lawo wonke umusho. Umusho. Phuza kanye ngephutha ngalinye. Ngalinye. Yekani lapho umuntu eqeda isiphuzo esigcwele ngesikhathi esisodwa. Esisodwa"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "rules",
+      "indice": 31,
+      "original": "Wena nomdlali oqondene nawe kufanele nenze izinselelo zomunye nomunye",
+      "propuesta": "Wena nomdlali oqondene nawe nobabili kufanele nenze zonke izinselelo enizitholayo nobabili"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "rules",
+      "indice": 32,
+      "original": "Kabili phakathi nomdlalo ungacela omunye umdlali akwenzele inselelo. Kanye phakathi nomdlalo kufanele wenzele omunye umdlali inselelo. Uma umdlalo uphela ungakakwenzi lokho, bangaziphindiselela",
+      "propuesta": "Kabili phakathi nomdlalo ungacela omunye umdlali akwenzele inselelo. Kanye phakathi nomdlalo kuphoqelekile ukuthi wenzele omunye umdlali inselelo. Uma umdlalo uphela ungakaze wenzele omunye umdlali leyo nselelo eyimpoqo, abanye abadlali bangaziphindiselela kuwe."
     }
   ],
   "siguiente": [
     "non_ios",
-    "rules",
+    "frikiQuestions",
     0
   ]
 }
