@@ -258,7 +258,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          299
+          413
         ]
       ]
     },
@@ -656,12 +656,152 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 295,
       "original": "列出你塞進嘴入面過嘅3個最大嘢",
       "propuesta": "列出你食過嘅3樣最大嘅嘢"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 300,
+      "original": "想象3種喺工作上搞砸到極致嘅方法",
+      "propuesta": "諗出3種喺返工嗰陣搞到一鑊粥嘅方法"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 304,
+      "original": "用3種唔同語言叫人哋滾蛋",
+      "propuesta": "用3種唔同語言叫人哋收皮"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 312,
+      "original": "講出3種比電梯入面冇人講嘢仲尷尬嘅場面",
+      "propuesta": "講出3種比𨋢入面冇人出聲仲尷尬嘅場面"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 314,
+      "original": "講出3樣比肥皂劇結局仲好猜嘅嘢",
+      "propuesta": "講出3樣比連續劇大結局仲易估嘅嘢"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 319,
+      "original": "講出3個可以將自己整濕嘅地方",
+      "propuesta": "講出3個可以濕下條J嘅地方"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 325,
+      "original": "講出3個一睇到就令你想吐嘅人",
+      "propuesta": "講出3個一見到就令你想嘔嘅人"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 333,
+      "original": "畀自己嘅胸部取3個花名",
+      "propuesta": "幫自己對胸改3個花名"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 334,
+      "original": "講出黃金浴嘅3個好處",
+      "propuesta": "講出3個黃金浴（淋尿）嘅好處"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 343,
+      "original": "講出發現自己講出軌後會做嘅3件事",
+      "propuesta": "講出發現自己畀人戴綠帽後會做嘅3件事"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 344,
+      "original": "講出如果你變成另一個性別會做嘅3件事",
+      "propuesta": "講出如果你變成異性會做嘅3件事"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 358,
+      "original": "講出3個你奶奶聽唔識嘅流行講法",
+      "propuesta": "講出3個你嫲嫲或者婆婆聽唔明嘅潮語"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 371,
+      "original": "講出3個你可能會感染 COVID-19 嘅原因",
+      "propuesta": "講出3個你甘願中 COVID-19 嘅理由"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 376,
+      "original": "講出3個經常出而家你夢入面嘅人",
+      "propuesta": "講出3個成日出現喺你夢入面嘅人"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 380,
+      "original": "講出3個做愛時唔除襪子嘅理由",
+      "propuesta": "講出3個做愛時唔除襪嘅理由"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 392,
+      "original": "講出3個跡象講明佢嘅陰莖好小",
+      "propuesta": "講出3個跡象話畀你知佢條J好細"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 393,
+      "original": "講出3個跡象講明佢嘅陰莖好大",
+      "propuesta": "講出3個跡象話畀你知佢條J超大"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 396,
+      "original": "講出3種你嘅車絕對唔可以拋錨嘅情況",
+      "propuesta": "講出3種你架車絕對唔可以死火嘅情況"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 402,
+      "original": "講出3個坐過牢嘅名人",
+      "propuesta": "講出3個坐過監嘅名人"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 408,
+      "original": "講出你覺得最糟糕嘅3個星座",
+      "propuesta": "講出你覺得最差嘅3個星座"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 413,
+      "original": "你受邀去參加聚會，一定要帶3樣英文名稱嘅首字母同你嘅英文名或姓名拼音首字母相同嘅嘢。你會帶咩？",
+      "propuesta": "有人邀請你去 party，你要帶3樣英文名嘅頭一個字母同你自己個名嘅英文或拼音一樣嘅嘢。你會帶咩？"
     }
   ],
   "siguiente": [
     "ios",
-    "challenges123",
-    300
+    "quienMasProbableFrases",
+    0
   ]
 }
 <!-- AUDIT-END -->
