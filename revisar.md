@@ -256,13 +256,20 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     "non_ios/game_data_zh_Hans_CN.json": "fd88d437788bdaab89b13c3f394212d4dba3fa97"
   },
   "revisado": {
-    "ios": {},
+    "ios": {
+      "frikiQuestions": [
+        [
+          0,
+          21
+        ]
+      ]
+    },
     "non_ios": {}
   },
   "cambios": [],
   "siguiente": [
     "ios",
-    "frikiQuestions",
+    "challenges123",
     0
   ]
 }
