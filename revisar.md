@@ -272,6 +272,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           133
         ]
+      ],
+      "preferencias": [
+        [
+          0,
+          79
+        ]
       ]
     },
     "non_ios": {}
@@ -696,12 +702,131 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 124,
       "original": "谁最有可能为了更好的成绩和老师上床？",
       "propuesta": "谁最有可能为了更高的成绩和大学老师上床？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "preferencias",
+      "indice": 2,
+      "original": "你宁愿从一个长满毛的肚脐眼喝一杯 shot，还是和一个完全没牙的人舌吻？",
+      "propuesta": "你宁愿从一个长满毛的肚脐眼喝一小杯烈酒，还是和一个完全没牙的人舌吻？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "preferencias",
+      "indice": 11,
+      "original": "你宁愿手滑点赞前任几年前的旧照片，还是误把裸照发到工作群？",
+      "propuesta": "你宁愿手滑点赞前任几年前的旧照片，还是误把裸照发到微信工作群？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "preferencias",
+      "indice": 20,
+      "original": "你宁愿自己拿到40万元，还是最好的朋友拿到800万元？",
+      "propuesta": "你宁愿自己赢得28.5万元，还是最好的朋友赢得570万元？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "preferencias",
+      "indice": 24,
+      "original": "你宁愿重考所有中学考试，还是从第一天重新读最后一个学年？",
+      "propuesta": "你宁愿重考所有中学考试，还是从第一天重新经历疫情封控？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "preferencias",
+      "indice": 53,
+      "original": "你愿意在十分钟内睡八个小时，但醒来时大喊“我是烤面包机！”接下来的三十分钟不间断，或者永远不需要睡觉，但每天必须像人体模特一样躺两个小时？",
+      "propuesta": "你宁愿十分钟就睡够八小时，但每次醒来都连续半小时大喊‘我是烤面包机！’，还是永远不用睡觉，但每天必须像人体模特一样一动不动地站满两小时？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "preferencias",
+      "indice": 54,
+      "original": "能够随时隐身，但你的衣服仍然可见，或者能够穿过墙壁，但这样做时会发出警报？",
+      "propuesta": "你宁愿随时隐身但衣服还是看得见，还是能穿墙却每次都会触发警报？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "preferencias",
+      "indice": 55,
+      "original": "每天能够让时间倒退 5 分钟，但接下来的 24 小时里会有一只鸡追着你，或者每天能够让时间停止 5 分钟，但这样做却让你的头发光秃秃的？",
+      "propuesta": "你宁愿每天让时间倒退5分钟，却在接下来的24小时被一只母鸡追着跑，还是每天让时间停止5分钟，却每次都掉光全身的毛？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "preferencias",
+      "indice": 56,
+      "original": "能够飞行，但只能以人行走的速度，或者能够瞬移，但总是打扮成鸡？",
+      "propuesta": "你宁愿能飞但只能飞得像走路一样慢，还是能瞬移却每次都穿着鸡的服装出现？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "preferencias",
+      "indice": 57,
+      "original": "每次你进入房间时都会播放马戏音乐，或者每次你离开时在场的每个人都会如释重负地鼓掌？",
+      "propuesta": "你宁愿每次进房间都响起马戏团音乐，还是每次离开时在场的人都如释重负地鼓掌？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "preferencias",
+      "indice": 58,
+      "original": "每次你打喷嚏的时候你的裤子都会掉下来，或者每次你打哈欠的时候你都会像山羊一样尖叫？",
+      "propuesta": "你宁愿每次打喷嚏裤子都掉下来，还是每次打哈欠都像山羊一样尖叫？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "preferencias",
+      "indice": 59,
+      "original": "你宁愿只要你支持的球队一进球，旁边的人就狠狠揍你一拳，还是眼睁睁看着你最讨厌的死对头球队赢下所有冠军？",
+      "propuesta": "你宁愿中国男足每进一球，离你最近的人就狠狠扇你一巴掌，还是生活在武磊出生在日本、日本赢下2022年世界杯的世界里？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "preferencias",
+      "indice": 60,
+      "original": "你宁愿你发出的每一条微信都会自动同步给你的对象，还是把每天的运势都交给一只仓鼠来决定？",
+      "propuesta": "你宁愿发出的每条微信消息都自动抄送给对象，还是每天都由一只仓鼠决定你今天过得好还是糟？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "preferencias",
+      "indice": 64,
+      "original": "你宁愿住在由极端宗教政府统治的地方，还是你最喜欢的球队以后永远拿不到大赛冠军？",
+      "propuesta": "你宁愿国家下一任领导人是宗教极端主义者，还是中国男足再也进不了世界杯？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "preferencias",
+      "indice": 68,
+      "original": "你宁愿一家著名博物馆办展览公开你完整情史，还是在垃圾车里睡一个月？",
+      "propuesta": "你宁愿中国美术馆办一场展览，公开你完整的情史，还是在垃圾车里睡一个月？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "preferencias",
+      "indice": 74,
+      "original": "所有的小孩子都指着你哭，或者所有的老人都误认为你欠他们钱？",
+      "propuesta": "你宁愿所有小孩子一看到你就指着你哭，还是所有老人都误以为你欠他们钱？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "preferencias",
+      "indice": 76,
+      "original": "你宁愿你最常用的聊天软件里所有联系人在你每次大便时收到通知，还是每次做爱时收到通知？",
+      "propuesta": "你宁愿微信上所有联系人在你每次拉屎时收到通知，还是在你每次做爱时收到通知？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "preferencias",
+      "indice": 79,
+      "original": "你宁愿新老板是恨死你的前任，还是学生时代被你欺负过、现在也恨死你的人？",
+      "propuesta": "你宁愿新老板是恨你入骨的前任，还是曾被你校园霸凌、现在也恨你入骨的人？"
     }
   ],
   "siguiente": [
     "ios",
     "preferencias",
-    0
+    80
   ]
 }
 <!-- AUDIT-END -->
