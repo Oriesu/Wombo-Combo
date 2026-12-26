@@ -3790,3 +3790,7 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 ### Mandarín simplificado (`zh_Hans_CN`)
 
 - No sustituir automáticamente `App`, `PPT`, `GPS`, `DJ`, `BDSM`, `freestyle`, `Cookie`, nombres propios o siglas usuales del público joven. Corregir anglicismos accidentales y calcos de traducción literal; usar 一小杯烈酒 para shot y vocabulario chino natural cuando corresponda.
+
+### Mandarín de Malasia y Singapur
+
+- `blur`, `bro`, `Alamak`, `rap`, `freestyle`, `twerk`, `beer pong`, `bottle flip`, `flip cup`, `Milo`, `Ovaltine`, `App`, `Cookie`, `Viagra` y nombres de servicios son préstamos y referencias naturales en contexto bilingüe local: no sustituir automáticamente. Corregir sólo interferencias artificiales y calcos de frases enteras.
