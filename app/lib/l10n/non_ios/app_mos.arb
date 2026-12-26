@@ -1,0 +1,73 @@
+{
+  "@@locale": "mos",
+  "achievementDescription_wombo_combo_bottoms_up": "Yã yũud-bũmb goam fãa.",
+  "achievementDescription_wombo_combo_rulebook": "Yã reem tôod fãa.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Yũ n sa",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo tôod sebre",
+  "boardModeNormal": "Sãnda",
+  "boardModeWithAlcohol": "Ne rãam",
+  "cellRuleTitle": "Toore",
+  "cheers": "Yũug sõma 🍻",
+  "communistRoundContent": "KOMINIS LOƐƐG ☭, reemda a ye sã n segd n yũ, ned fãa yũ",
+  "communistRoundTitle": "KOMINIS LOƐƐG!",
+  "drinkActionTitle": "Yũ-y!",
+  "drinkForEachMissing": "Yũ noor a ye ned fãa fo sẽn pʋ tõog n yã ye yĩnga",
+  "drinkingRules": "Yũud tôod",
+  "drinksHidalgos": "{count, plural, =1{YŨ VƐƐR 1} other{YŨ VƐƐR {count}}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{YŨ NOOR 1} other{YŨ NOOR {count}}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Yũ-y!",
+  "everyoneDrinks": "Ned fãa yũ!",
+  "everyoneFinishesDrink": "Ned fãa yũ a yũud-bũmbã n sa!",
+  "frikiQuestionPenalty": "Ned sẽn pʋ tõe n tags lebgr a yembr wall a lebgd n yeel lebgr kʋdga, a yũ a vɛɛrã n sa",
+  "hidalgoCount": "{count, plural, =1{vɛɛr 1} other{vɛɛr {count}}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "Sull ning sẽn ka tõog yã yũuda",
+  "preferenceExplanation": "Neb fãa leokdame; neb sẽn pa wʋsgã yũuda",
+  "selectedPlayerDrinks": "Reemda b sẽn yãkã yũuda",
+  "sipCount": "{count, plural, =1{noor 1} other{noor {count}}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "Neb sẽn pʋd n maan-a wall b maan-a b yĩnga yũ!-y 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{TÕOG VƐƐR 1 N KÕ} other{TÕOG VƐƐR {count} N KÕ}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{TÕOG NOOR 1 N KÕ} other{TÕOG NOOR {count} N KÕ}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rouletteModeShots": "Shot rãmba"
+}

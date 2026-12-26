@@ -1,0 +1,589 @@
+{
+  "@@locale": "tsj",
+  "achievementDescription_christmas_list_switch": "Christmas ga dus nangka Santa ga waktsa lekpu ga list nang waktsa ngänpa ga list barka player thur tshab phi.",
+  "achievementDescription_countdown_100": "Lok go-nyi tsingpe ga dur 100 thopcho.",
+  "achievementDescription_countdown_300": "Lok go-nyi tsingpe ga dur 300 thopcho.",
+  "achievementDescription_countdown_all": "Lok go-nyi tsingpe ga dur thamcherang thopcho.",
+  "achievementDescription_daredevil_100": "Dur 100 thopcho.",
+  "achievementDescription_daredevil_all": "Dur thamcherang thopcho.",
+  "achievementDescription_easter_eggs": "Easter ga dus nangka hide phiwa ga gotham 7 thamcherang thopcho.",
+  "achievementDescription_filthy_rich": "Dus thur nangka point 1,000 chotcho.",
+  "achievementDescription_generic_321_played": "3, 2, 1...! le.",
+  "achievementDescription_generic_all_played": "Game ga tshul thamcherang try phi.",
+  "achievementDescription_generic_impostor_played": "So da Phi-khan game jap thur le.",
+  "achievementDescription_generic_most_likely_played": "Ibi-gi namesame phi-du mo? game le.",
+  "achievementDescription_generic_never_played": "Ji-gi jap thurbu ma-phi-chi... game le.",
+  "achievementDescription_generic_teams_played": "Kha ga dur game le.",
+  "achievementDescription_generic_terrible_played": "Thag cho ngänpa game le.",
+  "achievementDescription_generic_truth_dare_played": "Denpa ya dur game le.",
+  "achievementDescription_generic_versus_played": "Dropa game jap thur le.",
+  "achievementDescription_halloween_jokers": "Halloween joker pshi card ga pack niktsing gai thamcherang tancho.",
+  "achievementDescription_horse_race_four_suits": "Card ga na ka pshi thur thur-gi zakpe.",
+  "achievementDescription_horse_race_played": "Kur ta ga dropa go-tsukcho.",
+  "achievementDescription_impostor_100": "So da Phi-khan game nangka player ordinary ga kha tshik 100 soso thopcho.",
+  "achievementDescription_impostor_all": "So da Phi-khan game nangka player ordinary ga kha tshik thamcherang thopcho.",
+  "achievementDescription_impostor_role_master": "So da Phi-khan game nangka player thur-gi player ordinary, so da phi-khan nang secret nangka cha gi tshul nangka zakpe.",
+  "achievementDescription_minigame_explorer": "Gallery nangka cha gi game zemu thamcherang le.",
+  "achievementDescription_most_likely_legend": "Ibi-gi namesame phi-du mo? game ga dri wa thamcherang thopcho.",
+  "achievementDescription_never_100": "Ji-gi jap thurbu ma-phi-chi... game ga tshik 100 thopcho.",
+  "achievementDescription_never_300": "Ji-gi jap thurbu ma-phi-chi... game ga tshik 300 thopcho.",
+  "achievementDescription_never_500": "Ji-gi jap thurbu ma-phi-chi... game ga tshik 500 thopcho.",
+  "achievementDescription_never_all": "Ji-gi jap thurbu ma-phi-chi... game ga tshik thamcherang thopcho.",
+  "achievementDescription_roulette_master_of_gambling": "Roulette nangka zero thungka bet phin-nyi zakpe.",
+  "achievementDescription_roulette_place_your_bets": "Roulette jap thur le.",
+  "achievementDescription_team_challenge_champion": "Kha ga dur thamcherang thopcho.",
+  "achievementDescription_terrible_decisions_expert": "Thag cho ngänpa thamcherang thopcho.",
+  "achievementDescription_truth_seeker": "Denpa ga dri wa thamcherang thopcho.",
+  "achievementDescription_wombo_combo_champion": "Wombo Combo game thur chhumcho.",
+  "achievementDescription_wombo_combo_geek": "Ha go gi dri wa thamcherang thopcho.",
+  "achievementEasterEgg": "Hide phiwa ga Easter gotham",
+  "achievementsCount": "{total} gai {completed} phekpa cha",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "achievementsLoadError": "Phangnyi ongpa gi dom ruup ma-re.",
+  "achievementsLocked": "Tampa",
+  "achievementsPlayUnavailable": "Google Play Games da rebe ma-la. Naga zakpa gi dom utha gotpe rebe.",
+  "achievementsRefreshProgress": "Zakpa gi dom singma phi",
+  "achievementsTitle": "Zakpa gi dom",
+  "achievementsUnlocked": "Phekpa",
+  "achievementTitle_christmas_list_switch": "Christmas: Waktsa lekpu ya ngänpa?",
+  "achievementTitle_countdown_100": "3, 2, 1...!: Player singma",
+  "achievementTitle_countdown_300": "3, 2, 1...!: Ha go-khan",
+  "achievementTitle_countdown_all": "3, 2, 1...!: Ming chen",
+  "achievementTitle_daredevil_100": "Denpa ya dur: Sem tang-khan",
+  "achievementTitle_daredevil_all": "Denpa ya dur: Sem tang-khan II",
+  "achievementTitle_easter_eggs": "Easter: Gotham got-khan",
+  "achievementTitle_filthy_rich": "Ngu namesame mangpu cha",
+  "achievementTitle_generic_321_played": "3, 2, 1...!: Lok go-nyi tsingpe go-tsukpa",
+  "achievementTitle_generic_all_played": "Tshogpa game try-khan",
+  "achievementTitle_generic_impostor_played": "So da Phi-khan: Sem goncha",
+  "achievementTitle_generic_most_likely_played": "Ibi-gi namesame phi-du mo?: Goma dam kha",
+  "achievementTitle_generic_never_played": "Ji-gi jap thurbu ma-phi-chi...: Goma kor",
+  "achievementTitle_generic_teams_played": "Kha ga dur: Kha ga player",
+  "achievementTitle_generic_terrible_played": "Thag cho ngänpa: Dam kha khenang",
+  "achievementTitle_generic_truth_dare_played": "Denpa ya dur: Naga kor",
+  "achievementTitle_generic_versus_played": "Dropa: Goma dropa",
+  "achievementTitle_halloween_jokers": "Nam nong chhumpe gi joker pshi",
+  "achievementTitle_horse_race_four_suits": "Kur ta ga dropa: Card ga na ka pshi",
+  "achievementTitle_horse_race_played": "Kur ta ga dropa: Go-tsukpe gi line",
+  "achievementTitle_impostor_100": "So da Phi-khan: Go-ra phi-le ha go-khan",
+  "achievementTitle_impostor_all": "So da Phi-khan: Ming chen",
+  "achievementTitle_impostor_role_master": "Role thamcherang ha go-khan",
+  "achievementTitle_minigame_explorer": "Game zemu try-khan",
+  "achievementTitle_most_likely_legend": "Ibi-gi namesame phi-du mo? ming chen",
+  "achievementTitle_never_100": "Ji-gi jap thurbu ma-phi-chi...: Player singma",
+  "achievementTitle_never_300": "Ji-gi jap thurbu ma-phi-chi...: Jap jap le-khan",
+  "achievementTitle_never_500": "Ji-gi jap thurbu ma-phi-chi...: Ha go-khan",
+  "achievementTitle_never_all": "Ji-gi jap thurbu ma-phi-chi...: Ming chen",
+  "achievementTitle_roulette_master_of_gambling": "Roulette: Bet phi-le ha go-khan",
+  "achievementTitle_roulette_place_your_bets": "Roulette: Bet phi",
+  "achievementTitle_team_challenge_champion": "Kha ga dur zak-khan",
+  "achievementTitle_terrible_decisions_expert": "Thag cho ngänpa ha go-khan",
+  "achievementTitle_truth_seeker": "Denpa ya dur: Denpa got-khan",
+  "achievementTitle_wombo_combo_champion": "Wombo Combo zak-khan",
+  "achievementTitle_wombo_combo_geek": "Wombo Combo ha go-khan",
+  "add": "Tshingcho",
+  "addNamesHint": "Ming tshingcho",
+  "addNamesUnlockModes": "Game tshul, dur nang dri wa mangpu phekpe ga player tshingcho",
+  "adultWarning": "Uthu app nangka songo katang ga gi tshik-ba nang zhu jamme ga tshik-ba cha. Songo katang-ba ga thursho gila.",
+  "appearanceApply": "Cho wa phi",
+  "appearanceBlue": "Yinglu",
+  "appearanceButton": "Button {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "appearanceDarkMode": "Nyima ma-la gi screen",
+  "appearanceEventInterface": "Tshogpa ga screen",
+  "appearanceGreen": "Yenlu",
+  "appearanceInvalidColor": "Balingmu nang nag kha do dam kha phi-le ma-re.",
+  "appearanceLightColor": "Screen ga kha do lengpa",
+  "appearanceNormalOnly": "Screen ordinary ga thursho cho wa phila; tshogpa ga kha do rang cha.",
+  "appearanceRed": "Tsalu",
+  "appearanceTitle": "Gotpe tshul",
+  "appStartupFailed": "Wombo Combo go-tsukpe ma-re.\n{error}",
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "back": "Lok",
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "betOnWinningHorse": "Nan-gi zakpe daknyi mi-le gi kur ta thungka bet phi",
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "blueTeam": "Yinglu kha",
+  "bugReportAdditionalInfoHint": "Hang phiwa ya? Nan-gi hang ong-le daknyi mi-wa mo?",
+  "bugReportAdditionalInfoLabel": "Lhama kan shingsa",
+  "bugReportCategoryFunctionality": "Lai phi-le tshul",
+  "bugReportCategoryOther": "Bra",
+  "bugReportCategoryTranslation": "Kha loknyi yekpe",
+  "bugReportDiagnosticsNote": "Uthu screen ga technical kan shingsa rang-na tshingpe. Player-ba ga ming ma tshing.",
+  "bugReportSend": "Report kecho",
+  "bugReportSendFailed": "Report ke-le ma-re",
+  "bugReportSendFailedCopied": "Ke-le ma-re. Report clipboard nangka copy phiwa cha.",
+  "bugReportSending": "Ke-le cha…",
+  "bugReportSent": "Report lekpu anyi ke-wa cha",
+  "bugReportTitle": "Cön phiwa gi kan yekcho",
+  "bugReportTypeLabel": "Cön ga na ka",
+  "cellChallengeTitle": "Dur",
+  "cellGeekQuestionTitle": "Ha go gi dri wa",
+  "cellLabel": "Sa zemu:",
+  "cellNumber": "Sa zemu {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "Tshab phiwa thamcherang rang-na save phi-wa",
+  "choose": "Dam kha phi:",
+  "christmasGoodTeam": "Waktsa lekpu-ba",
+  "christmasNaughtyTeam": "Waktsa ngänpa-ba",
+  "congratulations": "Tashi delek!",
+  "continueButton": "Dima di",
+  "currentPlayers": "Da player-ba ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dareUpper": "DUR",
+  "deck": "Card ga pack",
+  "deckCards": "{count, plural, =0{card 0} =1{card 1} other{card {count}}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "discards": "Shopa gi card",
+  "drawCard": "Card lencho",
+  "duplicateName": "Uthu ming goma cha",
+  "empty": "Hangbu ma-la",
+  "enterName": "Ming thur brischo",
+  "everyoneWins": "Thamcherang zakpa!",
+  "firstPlayer": "Goma player",
+  "fortuneWheel": "Ga phab korlo",
+  "game321Drink": "3, 2, 1...!",
+  "gameBoardNotConfigured": "Cön: Board lok za-wa ma-la",
+  "gameDrinkRoulette": "Roulette",
+  "gameHorseRace": "Kur ta ga dropa",
+  "gameImpostor": "So da Phi-khan",
+  "gameMostLikely": "Ibi-gi namesame phi-du mo?",
+  "gameTerribleDecisions": "Thag cho ngänpa",
+  "gameTruthDare": "Denpa ya dur",
+  "gameWomboCombo": "Wombo Combo",
+  "gameYoNunca": "Ji-gi jap thurbu ma-phi-chi...",
+  "homeWidgetFirstLaunch": "Widget go-tsukpe ga app jap thur phekcho",
+  "horseRaceProgressA11y": "{suit}: {total} gai kor {position}",
+  "@horseRaceProgressA11y": {
+    "placeholders": {
+      "suit": {
+        "type": "String"
+      },
+      "position": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextAllImpostorsFound": "So da phi-khan-ba thamcherang thoppa!",
+  "impostorTextAtLeastThree": "Player kam sam cho-le khe-le.",
+  "impostorTextBeginDiscussion": "Kan tapthur a-le go-tsukcho",
+  "impostorTextChooseElimination": "Ibi-ga thangka sho-le dam kha phi. Nangi rang-ga vote bi-le ma-re.",
+  "impostorTextConfirmVote": "Vote denpa phi",
+  "impostorTextDescribeWords": "Kha tshik onya ma yekpa gi thus li bi. Ibi-gi so da phi-cha ya gotcho.",
+  "impostorTextEliminatedPlayer": "Thangka shopa gi player",
+  "impostorTextEveryonesRoles": "Songo thamcherang ga role",
+  "impostorTextFinishRevealRoles": "Chhumcho nang role tancho",
+  "impostorTextFirstToSpeak": "Goma yek-khan",
+  "impostorTextGameOver": "Game chhumpe",
+  "impostorTextHideCard": "Card hide phi",
+  "impostorTextImpostor": "So da phi-khan",
+  "impostorTextImpostorCard": "Nan so da phi-khan gila. Songo thurbu-ga ma se-chhen!",
+  "@impostorTextImpostorCard": {
+    "description": "Social deduction / bluffing game: the impostor must avoid being recognized by other players. 'Blend in' means act inconspicuously, not physically mix substances."
+  },
+  "impostorTextImpostorCounter": "So da phi-khan-ba (kha tshik ma-la)",
+  "impostorTextImpostorsWin": "So da phi-khan-ba ga dom chho-dok player-ba ga dom tapthur thurpu ya mangpu gila.",
+  "impostorTextKeyWords": "Kan doro ga kha tshik",
+  "impostorTextKeyWordsInfo": "Player ordinary niktsing ga kan doro ga kha tshik thursho (sam bar). Kha tshik thangpe: player jap jap card thursho nyongpe.",
+  "impostorTextManualVotingInfo": "Rang-gi vote bi-le tshul dam kha phi. App-gi onya vote ma chot-chhen.",
+  "impostorTextMultipleRounds": "Vote ga kor mangpu",
+  "impostorTextMultipleRoundsInfo": "So da phi-khan thamcherang thoppe bar ya rok-te-ba ga dom chho-dok player-ba ga dom tapthur thurpu ongpe bar jap samang phi.",
+  "impostorTextNewGame": "Game singma",
+  "impostorTextNextPlayer": "Pchi player",
+  "impostorTextNextRound": "Pchi kor",
+  "impostorTextPassTo": "Bi",
+  "impostorTextPassVoter": "Akha vote bi-khan ga phone bi. Songo bra-ba-gi dam kha ma got-chhen.",
+  "impostorTextPlayerCount": "{count} player",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRegular": "Ordinary",
+  "impostorTextRevealCard": "Card tancho",
+  "impostorTextRoleLimits": "So da phi-khan-ba: player-ba ga phedka gai nyungpu khe-le. So da phi-khan nang secret nangka cha gi player tapthur: phedka bar thursho.",
+  "impostorTextRoleValue": "Role: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextRoundNumber": "Kor {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextSecretCard": "Naga hide phiwa gi card",
+  "impostorTextSecretVoting": "Hide phiwa ga vote",
+  "impostorTextSecretVotingInfo": "Player jap jap-gi secret nangka vote bi-le.",
+  "impostorTextSeeFinalResult": "Lok shu ga result gotcho",
+  "impostorTextSetUpGame": "Game lok za",
+  "impostorTextShowCandidates": "Dam kha phi-le gi songo-ba tancho",
+  "impostorTextStartError": "Game go-tsukpe ma-re. Setting gotcho.",
+  "impostorTextStartGame": "Game go-tsukcho",
+  "impostorTextStartSecretVoting": "Hide phiwa ga vote go-tsukcho",
+  "impostorTextTimeToGiveClues": "Kan doro bi-le gi dus gila!",
+  "impostorTextUndercover": "Secret nangka cha gi player",
+  "impostorTextUndercoverCounter": "Secret nangka cha gi player-ba (thurpu doro ga kha tshik)",
+  "impostorTextUndercoverInfo": "Secret nangka cha gi player-gi kha tshik bra gotpe nang rang ga role ma se-le.",
+  "impostorTextVoteAgain": "Vote jap bra bi",
+  "impostorTextVotesCount": "{count} vote",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingComplete": "Vote chhumpe cha.",
+  "impostorTextVotingResults": "Vote ga result",
+  "impostorTextVotingTie": "Thurpu: songo thurbu thangka ma sho.",
+  "lastPlayer": "Lok shu player",
+  "managePlayers": "Player-ba lok za",
+  "managePlayersButton": "Player-ba lok za",
+  "manageTeam": "Kha lok za",
+  "mostLikelyUpper": "IBI-GI NAMESAME PHI-DU MO?",
+  "myBets": "Jaga bet-ba:",
+  "nameTooLong": "Ming yi gu 15 gai ringmu ma-re",
+  "next": "Pchi",
+  "nextChallenge": "Pchi dur",
+  "nextPlayer": "Pchi player",
+  "noBetsYet": "Da bet ma-la",
+  "noChanges": "TSHAB MA PHI-WA",
+  "placeYourBets": "Rang ga bet phi!",
+  "playAgain": "Jap bra le",
+  "playerNameHint": "Player ga ming",
+  "playersLabel": "Player-ba:",
+  "playersReady": "{count, plural, =1{player 1 lok za-wa} other{player {count} lok za-wa}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playerWon": "{player} game zakpa",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "preferenceTitle": "Nan hang dam kha phi-le mincha?",
+  "previous": "Goma",
+  "privacyOptionsTooltip": "Hide phiwa ga setting",
+  "raceAboutToStart": "Dropa da go-tsukpa!",
+  "redTeam": "Tsalu kha",
+  "rewardShop_balance": "Mangpu ngül chho-dok",
+  "rewardShop_billiards": "Billiard ga ball",
+  "rewardShop_bowling": "Bowling ga pin",
+  "rewardShop_bunny": "Easter ga rong ma",
+  "rewardShop_buy": "Nyö",
+  "rewardShop_can": "Soda ga tin",
+  "rewardShop_controller": "Game ga control",
+  "rewardShop_dart": "Dart",
+  "rewardShop_disco": "Disco ga ball",
+  "rewardShop_fortuneWheel": "Ga phab korlo",
+  "rewardShop_gift": "Santa Claus",
+  "rewardShop_glass": "Hangbu ma-la gi mok",
+  "rewardShop_heel": "Katang ju ta",
+  "rewardShop_horse": "Kur ta",
+  "rewardShop_ice": "Khar ga zemu",
+  "rewardShop_images": "Player-ba ga par zemu",
+  "rewardShop_impostor": "So da phi-khan",
+  "rewardShop_joker": "Joker",
+  "rewardShop_linkedPlayers": "Player-ba tapthur a-i",
+  "rewardShop_manualIcons": "Player ga par zemu dam kha phi",
+  "rewardShop_nextRefresh": "{time} pchi singma a-le",
+  "rewardShop_phone": "Phone",
+  "rewardShop_pumpkin": "Phangkha",
+  "rewardShop_soda": "Soda ga bottle",
+  "rewardShop_title": "Zakpa ga jinpa toong",
+  "rouletteBlack": "Nag",
+  "rouletteBlackUpper": "NAG",
+  "rouletteColorResult": "Kha do: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "rouletteColumnOne": "Column 1",
+  "rouletteColumnThree": "Column 3",
+  "rouletteColumnTwo": "Column 2",
+  "rouletteEven": "Dam niktsing",
+  "rouletteEvenUpper": "DAM NIKTSING",
+  "rouletteFirstDozen": "1–12",
+  "rouletteGreen": "Yenlu",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteOdd": "Dam thur",
+  "rouletteOddUpper": "DAM THUR",
+  "roulettePayoutTwoToOne": "2 ga 1",
+  "rouletteRed": "Tsalu",
+  "rouletteRedUpper": "TSALU",
+  "rouletteResult": "Roulette ga result",
+  "rouletteSecondDozen": "13–24",
+  "rouletteThirdDozen": "25–36",
+  "secondsRemaining": "kar cha chho-dok",
+  "skipTimer": "Timer ma gotpa di",
+  "spinRoulette": "Roulette korcho",
+  "startRace": "Dropa go-tsukcho",
+  "startTimer": "Timer go-tsukcho",
+  "suitBastos": "Shing",
+  "suitCopas": "Mok",
+  "suitEspadas": "Raldi",
+  "suitOros": "Ngu ga coin",
+  "supportLicenses": "Wombo Combo ga kan",
+  "supportOnlineProjects": "Jaga project-ba online chhole ga nan rum a-le rebe!",
+  "supportOpenLinkFailed": "Link phekpe ma-re.",
+  "supportOtherProjects": "Project bra-ba",
+  "supportProjectTooltip": "Project-ga rum a-i",
+  "tapAnywhereToContinue": "Dima di-le ga screen oga thurbu thukcho",
+  "tapDiceToRoll": "Dice thukcho\nphirle ga",
+  "tapToSkip": "Ma gotpa di-le ga thukcho",
+  "teams": "Kha-ba",
+  "thanksForPlaying": "Wombo Combo le-wa ga kadrinche!",
+  "timeUp": "Dus chhumpe!",
+  "truthTitle": "Denpa",
+  "truthUpper": "DENPA",
+  "turnOf": "Kor:",
+  "versusTextArmWrestle": "Gadang gi dropa",
+  "versusTextArmWrestleInfo": "Nashi niktsing ga gadang ga zhuwa table pa thungka bini gadang dzin-nyi songo bra ga gadang raga thenpe try phi. Na tsha ongpa na go-dam da changcho.",
+  "versusTextBetPrompt": "Nan-gi ibi zakpe daknyi mi-le mo? Bet phi!",
+  "versusTextBlackjack": "Blackjack",
+  "versusTextBlackjackHit": "Card lencho",
+  "versusTextBlackjackInfo": "Player jap jap-gi card niktsing nyongpe. Lhama lencho ya changcho. 21 gai ma shama gi dom namesame mangpu cha gi player zakpe.",
+  "minigamesTitle": "Game zemu-ba",
+  "versusTextConnectFour": "Line nangka pshi",
+  "versusTextConnectFourInfo": "Piece thur column nangka phircho. Zakpe ga piece pshi sum line, thola raga line ya kor-mu line nangka thangcho.",
+  "versusTextSlidingTicTacToe": "Piece tsingpe gi X-O game",
+  "versusTextSlidingTicTacToeInfo": "Player jap jap-gi piece sam thangcho, pchi jap nga bar tsingpe. Naga piece thur sa zemu hangbu ma-la gi sa nangka tsingcho. Line nangka sam cha na zakpe. Ma mincha na player jap jap ga kor ge bar thurpu gila.",
+  "versusTextSelectPiece": "Piece thur dam kha phi",
+  "versusTextSelectDestination": "Hangbu ma-la gi sa zemu thur dam kha phi",
+  "versusTextBrisca": "Brisca",
+  "versusTextBriscaInfo": "Player jap jap-ga card sam, kor sam. Trump card namesame katang cha mi zakpe, ma mincha na goma phangpa gi card na ka thurpu nangka namesame katang cha mi zakpe. Zak-khan pchi kor go-tsukpe.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Kor namesame mangpu zak-khan zakpe.",
+  "versusTextBriscaTrump": "Trump",
+  "versusTextBriscaShowHand": "Jaga card-ba tancho",
+  "versusTextBriscaNextTrick": "Pchi kor",
+  "versusTextSecretSum": "Hide phiwa gi dom",
+  "versusTextSecretSumInfo": "Player jap jap-gi secret nangka number 1 gai 3 bar thur dam kha phi-nyi number niktsing ga dom 2 gai 6 bar guess phi. Namesame reka guess phi-khan zakpe. Soso ga ringmu thurpu cha na thurpu gila.",
+  "versusTextSecretNumber": "Hide phiwa gi number",
+  "versusTextTotalGuess": "Dom guess phi",
+  "versusTextConfirmChoice": "Denpa phi",
+  "versusTextBlackjackStand": "Changcho",
+  "versusTextBoardMatch": "---- nang ---- **** game nangka dropa",
+  "versusTextCard": "Card",
+  "versusTextCardMatch": "Card thurpu-ba",
+  "versusTextCardMatchCorrect": "Denpa! +1",
+  "versusTextCardMatchFalse": "Cön! -1",
+  "versusTextCardMatchInfo": "Kar cha 20 nangka card niktsing gotcho. Niktsing ga dom thurpu cha na player bra gai goma naga button thukcho. Goma denpa thukpa ga point thur nyongpe; dom soso cha kapnyi thukpa ga point thur shor-le. Point namesame mangpu cha gi player zakpe.",
+  "versusTextCardMatchRound": "Niktsing thurpu",
+  "versusTextCardMatchTap": "THURPU!",
+  "versusTextCardRank": "card ga dom",
+  "versusTextCell": "Sa zemu",
+  "versusTextClockPass": "Phone bi",
+  "versusTextClockRunning": "Dus secret nangka cha. Kar cha nga ga namesame reka changcho.",
+  "versusTextClockStart": "Timer go-tsukcho",
+  "versusTextClockStop": "CHANGCHO!",
+  "versusTextClockTarget": "Dam kha: 5.000 s",
+  "versusTextClover": "clover",
+  "versusTextCoin": "coin",
+  "versusTextCrown": "sha rang ga go she",
+  "versusTextDanceDuel": "Tshang dance dropa",
+  "versusTextDanceDuelInfo": "Nashi niktsing-gi kha-gi dam kha phiwa gi lu ya rhythm thungka kar cha 20 dance phi. Songo bra-ba-gi zak-khan dam kha phi.",
+  "versusTextDiamond": "diamond",
+  "versusTextDiceDuel": "Dice ga dropa",
+  "versusTextDiceDuelInfo": "Player jap jap-gi dice thur phircho. Dom namesame katang cha mi zakpe; thurpu dom cha na thurpu gila.",
+  "versusTextDiceRoll": "Dice phircho",
+  "versusTextDraw": "Thurpu!",
+  "versusTextEmptyCell": "hangbu ma-la",
+  "versusTextFaceDown": "dong raga",
+  "versusTextFashionShow": "Fashion ga dropa",
+  "versusTextFashionShowInfo": "Kor jap kor jap la rang ga namesame soso ga fashion dang-dile tancho. Player jap jap-ga kar cha 20 bar cha. Kha-gi namesame lekpu anyi dang-dile ga vote bi-le.",
+  "versusTextFlexibilityDuel": "Luspu khimpe gi dropa",
+  "versusTextFlexibilityDuelInfo": "Pshi rang rang anyi lang-nyi biting ga bruma thukpe try phi. Pshi ma khimnyi namesame ringmu shek-khan zakpe. Rang ga luspu-ga thurpu ma phi.",
+  "versusTextFloorRaceDuel": "Sa thungka dropa",
+  "versusTextFloorRaceDuelInfo": "Sa lekpu nang nyen kha ma-la gi sanangka niktsing biting tapthur nang gadang luspu ga jiyang anyi yipcho. Langpa ma phiwa kha-gi dam kha phi-wa gi reka lok shu line bar dropa phi. Lekpu ma tshe na changcho.",
+  "versusTextHeart": "sem",
+  "versusTextHigher": "Katang",
+  "versusTextHigherContinue": "Pchi card",
+  "versusTextHigherCorrect": "Denpa!",
+  "versusTextHigherLower": "Katang ya zemu",
+  "versusTextHigherLowerInfo": "Kor jap kor jap la phone lencho. Player jap jap-gi pchi card katang ya zemu ong-le daknyi jap nga guess phi. Ace namesame katang gila; denpa guess namesame mangpu cha gi player zakpe.",
+  "versusTextHigherPass": "Phone bi",
+  "versusTextHigherProgress": "Guess",
+  "versusTextHigherReady": "Jaga card tancho",
+  "versusTextHigherWrong": "Cön!",
+  "versusTextHighFive": "Gadang jok phi gi dropa",
+  "versusTextHighFiveInfo": "Gadang thola thencho. Player jap jap-gi player bra gadang lok lenpe goma roga gadang thukpe jap sam try phi-le rebe. Jap jap pchi role tshab phi.",
+  "versusTextJokeDuel": "Kha ngänpa joke ga dropa",
+  "versusTextJokeDuelInfo": "Kor jap kor jap la ma-ga anyi joke ngänpa yekcho. Goma ga-khan shor-le. Niktsing ma-ga na kha-gi namesame ga-cha gi songo dam kha phi.",
+  "versusTextLightFalseStart": "Cön anyi go-tsukpa",
+  "versusTextLightFinished": "Chhumpe",
+  "versusTextLightNoReaction": "Jok phiwa ma-la",
+  "versusTextLightNow": "DI!",
+  "versusTextLightPress": "THUKCHO!",
+  "versusTextLightWait": "NONGCHO",
+  "versusTextLower": "Zemu",
+  "versusTextMatched": "thurpu cha",
+  "versusTextMemory": "Yitka",
+  "versusTextMemoryInfo": "Thurpu cha gi niktsing-ba thopcho. Niktsing thurpu thoppa na kor bra thur nyongpe.",
+  "versusTextObjectFlirtDuel": "Notsang-ga gra-le dropa",
+  "versusTextObjectFlirtDuelInfo": "Player jap jap-gi tshewa ma-la gi notsang thur, lamp ya pillow dawa, ga-le gi lingja singma thur yekcho. Kha-gi namesame ga-cha gi performance ga vote bi-le.",
+  "versusTextOddsEvens": "Dam thur ya dam niktsing",
+  "versusTextOddsEvensInfo": "Dam thur ya dam niktsing dam kha phi, pchi niktsing dus thurpu nangka gadang bruma 0 gai 5 bar tancho. Dom phin-nyi zak-khan gotcho.",
+  "versusTextParanormalStoryDuel": "Nyen kha ga tam",
+  "versusTextParanormalStoryDuelInfo": "Player jap jap-gi rang ga namesame ha ma go-wa ya nyen kha ga tam thur yekcho. Kha-gi namesame sem ga thukpa gi tam ga vote bi-le.",
+  "versusTextPerfectTimer": "Stopwatch denpa",
+  "versusTextPerfectTimerInfo": "Player jap jap-gi hide phiwa gi stopwatch secret nangka kar cha 5.000 ga namesame reka changpe khe-le. Kor barka phone bi. Namesame reka cha mi zakpe.",
+  "versusTextPoker": "Card 5 ga poker",
+  "versusTextPokerDraw": "Card denpa phi",
+  "versusTextPokerIntro": "Player jap jap-gi card nga nyongpe nang card sam bar tshab phi-le rebe. Card ga combination namesame lekpu mi zakpe. Kor barka phone bi.",
+  "versusTextPokerPass": "Ming tanpa cha gi player-ga phone bi. Ro thursho rang ga card tanpe khe-le.",
+  "versusTextPokerReveal": "Jaga card-ba tancho",
+  "versusTextPokerSelection": "Tshab phi-le ga card sam bar dam kha phi ya nga thamcherang thangcho.",
+  "versusTextPong": "Retro Pong",
+  "versusTextPongField": "Pong lanya da. Thola ya raga ga paddle sum anyi tsingcho.",
+  "versusTextPongInfo": "Player jap jap-gi phone ga rang ga cha gi paddle control phi. Goma point 3 nyong-khan zakpe.",
+  "versusTextPrecision": "Denpa reka",
+  "versusTextPrecisionAttempt": "Try phi-le",
+  "versusTextPrecisionInfo": "Player niktsing-gi rang ga marker dina cha gi barka ga namesame reka changcho. Player jap jap-ga try 3 nang kar cha 15 thamcherang cha. Try jap jap-gi point 100 bar bi-le rebe; dom namesame mangpu cha mi zakpe.",
+  "versusTextPrecisionLast": "Lok shu try",
+  "versusTextPrecisionPoints": "point",
+  "versusTextPrecisionStop": "CHANGCHO!",
+  "versusTextPrecisionTarget": "Dina cha gi marker barka changcho",
+  "versusTextPushUpDuel": "Push-up ga dropa",
+  "versusTextPushUpDuelInfo": "Niktsing kar cha 20 nangka namesame mangpu lekpu anyi push-up phi. Denpa anyi chhumpe gi jap thursho tsingcho; namesame mangpu phi-khan zakpe. Na tsha ongpa na changcho.",
+  "versusTextRockPaper": "Do, leksu sho, katang",
+  "versusTextRockPaperInfo": "Sam tsingpa kapnyi niktsing-gi do, leksu sho ya katang tancho. Sam gai niktsing zak-khan zakpe.",
+  "versusTextSpade": "spade",
+  "versusTextSquatDuel": "Squat ga dropa",
+  "versusTextSquatDuelInfo": "Niktsing kar cha 20 nangka namesame mangpu lekpu anyi squat phi. Denpa anyi chhumpe gi jap thursho tsingcho; namesame mangpu phi-khan zakpe. Na tsha ongpa na changcho.",
+  "versusTextStaring": "Mik gotpe gi dropa",
+  "versusTextStaringInfo": "Nashi niktsing i-bir ga mik gotcho. Goma mik tam-nyi phek-khan ya ga-khan shor-le.",
+  "versusTextStart": "Go-tsukcho",
+  "versusTextTap": "THUKCHO!",
+  "versusTextTapRace": "Button thukpe gi dropa",
+  "versusTextTapRaceInfo": "Player niktsing-gi kar cha 10 nangka rang ga button namesame jok anyi thukcho. Point namesame mangpu cha mi zakpe.",
+  "versusTextThumbWar": "Gadang bruma katang ga dropa",
+  "versusTextThumbWarInfo": "Gadang dzin-nyi player bra ga gadang bruma katang kar cha sam nangka raga dzinpe try phi.",
+  "versusTextTicTacToe": "X-O game",
+  "versusTextTicTacToeInfo": "Kor jap kor jap la le. Zakpe ga piece sam line nangka thangcho.",
+  "versusTextTrafficLight": "Traffic light",
+  "versusTextTrafficLightInfo": "Yenlu light ongpe bar nongcho, pchi naga button thukcho. Tsalu light cha kapnyi thukpa na cön anyi go-tsukpa nang shor-le. Namesame jok phi-khan zakpe.",
+  "versusTextTurn": "Kor:",
+  "versusTextTwerkDuel": "Twerk ga dropa",
+  "versusTextTwerkDuelInfo": "Player niktsing-gi twerk dance zemu phi. Kha-gi namesame soso gi performance ga vote bi-le; phi-le mincha ma-la na ma phi-le rebe.",
+  "versusTextVersus": "Dropa",
+  "versusTextVs": "VS",
+  "versusTextWanted": "Got-khan",
+  "versusTextWantedFind": "Gotcho",
+  "versusTextWantedInfo": "Naga sa nangka dina cha gi par 35 barka par zemu 3 thurpu thopcho. Goma sam thamcherang thop-khan zakpe. Kar cha 20 pchi point namesame mangpu cha mi zakpe; point thurpu cha na thurpu gila.",
+  "versusTextWins": "zakpa!",
+  "volumeTooltip": "Kan ga ringmu",
+  "wait": "Nongcho...",
+  "webLoadGamesFailed": "Game-ba ruup ma-re. Internet connection gotcho.",
+  "whatDoYouPreferUpper": "NAN HANG DAM KHA PHI-LE MINCHA?",
+  "yoNuncaUpper": "JI-GI JAP THURBU MA-PHI-CHI...",
+  "rewardShop_reorderPlayers": "Player-ba ga kor tshab phi",
+  "rewardShop_statistics": "Game ga dom-ba",
+  "rewardShop_bottleGame": "Bottle korcho",
+  "rewardShop_playTime": "Game le-wa gi dus",
+  "rewardShop_features": "Cho wa phi-le-ba",
+  "gameStats_progress": "Game ga dima di-wa gi dom",
+  "gameStats_activity": "Jang hangtsing le-wa cha?",
+  "gameStats_time": "Dus",
+  "gameStats_totalTime": "Dus thamcherang",
+  "gameStats_prompts": "Dri wa nang dur",
+  "gameStats_gamesAndSpins": "Game nang kor-wa",
+  "gameStats_boardSpaces": "Board ga sa zemu",
+  "gameStats_group": "Jaga kha",
+  "gameStats_groupSize": "Kha ga dom",
+  "gameStats_groupPlayers": "Nan ibi tapthur le-cha?",
+  "gameStats_averagePlayers": "Player-ba ga average dom",
+  "gameStats_noData": "Da kan shingsa ma-la",
+  "gameStats_versusDraws": "Dropa nangka thurpu cha",
+  "gameStats_versusMatches": "Dropa ga tshul da game",
+  "gameStats_trackingNotice": "Imi update gai dom singma brispe go-tsukpe.",
+  "gameStats_spins": "Kor-wa",
+  "rouletteModeForFun": "Ga-le ga thursho"
+}

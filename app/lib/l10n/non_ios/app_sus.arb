@@ -1,0 +1,73 @@
+{
+  "@@locale": "sus",
+  "achievementDescription_wombo_combo_bottoms_up": "Minni xa falɛ birin to.",
+  "achievementDescription_wombo_combo_rulebook": "Sariya birin to.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Min a yati",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo sariya kita",
+  "boardModeNormal": "Gbansan",
+  "boardModeWithAlcohol": "Dɔlɔ na a ra",
+  "cellRuleTitle": "Sariya",
+  "cheers": "Wo xa wo boore ramin 🍻",
+  "communistRoundContent": "KOMINIS TURE ☭, xa ɲɛlɛxibaa keren xa min, mixi birin xa min",
+  "communistRoundTitle": "KOMINIS TURE!",
+  "drinkActionTitle": "Min!",
+  "drinkForEachMissing": "Minde keren min i mu naxan to se keren keren birin ma",
+  "drinkingRules": "Minni sariya",
+  "drinksHidalgos": "{count, plural, =1{WERƐ 1 MIN} other{WERƐ {count} MIN}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{MINDE 1 MIN} other{MINDE {count} MIN}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Min!",
+  "everyoneDrinks": "Wo birin xa min!",
+  "everyoneFinishesDrink": "Wo birin xa wo yulɛ min a yati!",
+  "frikiQuestionPenalty": "Mixi naxan mu nɔma yaabi nde sɔtɔde hanma a yaabi falaxi gbilen, a xa a xa yulɛ min a yati",
+  "hidalgoCount": "{count, plural, =1{werɛ 1} other{werɛ {count}}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "Kafu naxan mu nɔma na xa min",
+  "preferenceExplanation": "Mixi birin xa yaabi fi, mixi xuri e xasabi ra xa min",
+  "selectedPlayerDrinks": "Ɲɛlɛxibaa naxan sugandixi a xa min",
+  "sipCount": "{count, plural, =1{minde 1} other{minde {count}}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "Mixi naxee a rabaxi hanma a rabaxi e ma, e xa min! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{A BARA WERƐ 1 SƆTƆ A XA ITALA} other{A BARA WERƐ {count} SƆTƆ A XA ITALA}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{A BARA MINDE 1 SƆTƆ A XA ITALA} other{A BARA MINDE {count} SƆTƆ A XA ITALA}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rouletteModeShots": "Shots"
+}

@@ -1,0 +1,73 @@
+{
+  "@@locale": "brx",
+  "achievementDescription_wombo_combo_bottoms_up": "लोंनायनि गासै सोंथि आरो जेंनाफोर दिहुन।",
+  "achievementDescription_wombo_combo_rulebook": "गासै नेमफोर दिहुन।",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: खेबसेयाव लोंफोजोब",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo नेमनि बिजाब",
+  "boardModeNormal": "सरासनस्रा",
+  "boardModeWithAlcohol": "जौजों",
+  "cellRuleTitle": "नेम",
+  "cheers": "देहाय ब्रोमायमान जाथों 🍻",
+  "communistRoundContent": "कम्युनिस्ट पालि ☭, गेलेग्रा सासे लोंनांगौब्ला बयबो लोंथों",
+  "communistRoundTitle": "कम्युनिस्ट पालि!",
+  "drinkActionTitle": "लोंफोजोब!",
+  "drinkForEachMissing": "बुंनो हायै मोनफ्रोमनि थाखाय गरदसे लों",
+  "drinkingRules": "लोंनायनि नेमफोर",
+  "drinksHidalgos": "{count, plural, =1{ग्लास 1 लों} other{ग्लास {count} लों}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{1 गरद लों} other{{count} गरद लों}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "लों!",
+  "everyoneDrinks": "बयबो लोंथों!",
+  "everyoneFinishesDrink": "बयबो गावनि ग्लास लोंफोजोबथों!",
+  "frikiQuestionPenalty": "जाय फिननाय मोननो हाया एबा एखे फिननायखौ फिन बुंयो, बियो गावनि ग्लास लोंफोजोबथों",
+  "hidalgoCount": "{count, plural, =1{ग्लास 1} other{ग्लास {count}}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "जेननाय हान्जाया लोंथों",
+  "preferenceExplanation": "बयबो फिनथों, खम सुबुं गोनां हान्जाया लोंथों",
+  "selectedPlayerDrinks": "सायखनाय गेलेग्राया लोंथों",
+  "sipCount": "{count, plural, =1{1 गरद} other{{count} गरद}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "जाय बेखौ खालामदों एबा बिसोरजों बेयो जादों, बिसोरो लोंथों! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{रानना होनो ग्लास 1 देरहाबाय} other{रानना होनो ग्लास {count} देरहाबाय}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{रानना होनो 1 गरद देरहाबाय} other{रानना होनो {count} गरद देरहाबाय}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rouletteModeShots": "शटफोर"
+}

@@ -1,0 +1,73 @@
+{
+  "@@locale": "tsj",
+  "achievementDescription_wombo_combo_bottoms_up": "Jamme ga dur thamcherang thopcho.",
+  "achievementDescription_wombo_combo_rulebook": "Rule thamcherang thopcho.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Thamcherang jam-sho",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo rule ga kitap",
+  "boardModeNormal": "Ordinary",
+  "boardModeWithAlcohol": "Zhu tapthur",
+  "cellRuleTitle": "Rule",
+  "cheers": "Ga-cha! 🍻",
+  "communistRoundContent": "COMMUNIST KOR ☭, player thur-gi jamme khe-le na thamcherang jam-chhen",
+  "communistRoundTitle": "COMMUNIST KOR!",
+  "drinkActionTitle": "Jam-sho!",
+  "drinkForEachMissing": "Ma-yekle jap jap ga jap thur jam-sho",
+  "drinkingRules": "Jamme ga rule",
+  "drinksHidalgos": "{count, plural, =1{MOK THUR JAM-SHO} other{MOK {count} JAM-SHO}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{JAP THUR JAM-SHO} other{JAP {count} JAM-SHO}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Jam-sho!",
+  "everyoneDrinks": "Thamcherang jam-chhen!",
+  "everyoneFinishesDrink": "Thamcherang-gi rang ga mok thamcherang jam-chhen!",
+  "frikiQuestionPenalty": "Dri län ma bi-le rebe ya dri län goma cha gi yek-khan rang ga mok thamcherang jam-chhen",
+  "hidalgoCount": "{count, plural, =1{mok thur} other{mok {count}}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "Shor-le gi kha jam-chhen",
+  "preferenceExplanation": "Thamcherang-gi dri län bi-le, songo nyungpu cha gi kha jam-chhen",
+  "selectedPlayerDrinks": "Dam kha phi-wa gi player jam-chhen",
+  "sipCount": "{count, plural, =1{jap thur} other{jap {count}}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "Onya phi-wa cha gi songo-ba ya rokte-ga phi-wa cha gi songo-ba jam-chhen! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{BRA GA BI-LE GA MOK THUR ZAKPA} other{BRA GA BI-LE GA MOK {count} ZAKPA}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{BRA GA BI-LE GA JAP THUR ZAKPA} other{BRA GA BI-LE GA JAP {count} ZAKPA}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rouletteModeShots": "Shot-ba"
+}

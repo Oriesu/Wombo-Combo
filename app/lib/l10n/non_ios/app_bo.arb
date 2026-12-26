@@ -1,0 +1,73 @@
+{
+  "@@locale": "bo",
+  "achievementDescription_wombo_combo_bottoms_up": "འཐུང་བའི་འགྲན་སློང་ཚང་མ་རྙེད་པར་བྱ།",
+  "achievementDescription_wombo_combo_rulebook": "སྒྲིག་ལམ་ཚང་མ་རྙེད་པར་བྱ།",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo ཕོར་པ་སྟོང་པ་བཟོས།",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo ཡི་སྒྲིག་ལམ།",
+  "boardModeNormal": "རྒྱུན་ལྡན།",
+  "boardModeWithAlcohol": "ཆང་དང་མཉམ་དུ།",
+  "cellRuleTitle": "སྒྲིག་ལམ།",
+  "cheers": "བདེ་ལེགས། 🍻",
+  "communistRoundContent": "གུང་ཁྲན་སྐོར་ ☭ རྩེད་མོ་བ་གཅིག་འཐུང་དགོས་ན་ཚང་མ་འཐུང་དགོས།",
+  "communistRoundTitle": "གུང་ཁྲན་སྐོར།",
+  "drinkActionTitle": "མགྱོགས་པོ་འཐུང་།",
+  "drinkForEachMissing": "མ་བཤད་ཐུབ་པ་རེ་རེའི་ཆེད་འཐུང་།",
+  "drinkingRules": "འཐུང་བའི་སྒྲིག་ལམ།",
+  "drinksHidalgos": "{count, plural, =1{ཕོར་པ་1 འཐུང་།} other{ཕོར་པ་{count} འཐུང་།}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{ཁམ་1 འཐུང་།} other{ཁམ་{count} འཐུང་།}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "འཐུང་།",
+  "everyoneDrinks": "ཚང་མས་འཐུང་།",
+  "everyoneFinishesDrink": "ཚང་མས་རང་གི་བཏུང་བ་འཐུང་ཚར་བར་བྱོས།",
+  "frikiQuestionPenalty": "ལན་བཤད་མ་ཐུབ་མཁན་ནམ་ལན་བསྐྱར་བཤད་མཁན་གྱིས་རང་གི་བཏུང་བ་འཐུང་ཚར་བར་བྱ།",
+  "hidalgoCount": "{count, plural, =1{ཕོར་པ་1} other{ཕོར་པ་{count}}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "ཕམ་པའི་རུ་ཁག་གིས་འཐུང་།",
+  "preferenceExplanation": "ཚང་མས་ལན་ཤོད། མི་གྲངས་ཉུང་སའི་ཕྱོགས་ཀྱིས་འཐུང་།",
+  "selectedPlayerDrinks": "བདམས་པའི་རྩེད་མོ་བས་འཐུང་།",
+  "sipCount": "{count, plural, =1{ཁམ་1} other{ཁམ་{count}}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "དེ་བྱས་མྱོང་མཁན་ནམ་དེ་བྱས་མྱོང་ཡུལ་ཚོས་འཐུང་། 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{གཞན་ལ་བགོ་ཆེད་ཕོར་པ་1 ཐོབ།} other{གཞན་ལ་བགོ་ཆེད་ཕོར་པ་{count} ཐོབ།}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{གཞན་ལ་བགོ་ཆེད་ཁམ་1 ཐོབ།} other{གཞན་ལ་བགོ་ཆེད་ཁམ་{count} ཐོབ།}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rouletteModeShots": "ཆང་ཕོར་ཆུང་ཆུང་།"
+}

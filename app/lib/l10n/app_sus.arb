@@ -1,0 +1,589 @@
+{
+  "@@locale": "sus",
+  "achievementDescription_christmas_list_switch": "Noeli tɛmui, i xa ɲɛlɛxibaa keren bɔ Santa xa die fanyi xili sɛbɛ kui, i xa a sa die ɲaaxi xili sɛbɛ kui, hanma a xa bira fɔxɔ gbɛtɛ ra.",
+  "achievementDescription_countdown_100": "3, 2, 1...! xa maxɔrinyi 100 to.",
+  "achievementDescription_countdown_300": "3, 2, 1...! xa maxɔrinyi 300 to.",
+  "achievementDescription_countdown_all": "3, 2, 1...! xa maxɔrinyi birin to.",
+  "achievementDescription_daredevil_100": "Tantanyi 100 to.",
+  "achievementDescription_daredevil_all": "Tantanyi birin to.",
+  "achievementDescription_easter_eggs": "Pak tɛmui, yumuri solofere naxee luxi lɔxɔxi, e birin fen e xa to.",
+  "achievementDescription_filthy_rich": "Tɛmui keren bun i xa poin 1 000 sɔtɔ.",
+  "achievementDescription_generic_321_played": "3, 2, 1...! ɲɛlɛxin.",
+  "achievementDescription_generic_all_played": "Ɲɛlɛxi mɔɔli birin mato.",
+  "achievementDescription_generic_impostor_played": "Mixi Marayilanma ɲɛlɛxin ture keren.",
+  "achievementDescription_generic_most_likely_played": "Nde nɔma a rabade? ɲɛlɛxin.",
+  "achievementDescription_generic_never_played": "N mu a rabaxi sinden ɲɛlɛxin.",
+  "achievementDescription_generic_teams_played": "Kafu xa tantanyi ɲɛlɛxin.",
+  "achievementDescription_generic_terrible_played": "Sugandili xɔrɔxɔɛ ɲɛlɛxin.",
+  "achievementDescription_generic_truth_dare_played": "Nɔndi xa fala hanma tantanyi ɲɛlɛxin.",
+  "achievementDescription_generic_versus_played": "E boore nɔde ɲɛlɛxin ture keren.",
+  "achievementDescription_halloween_jokers": "Halloween joker naani birin miniti carte kafu firin kui.",
+  "achievementDescription_horse_race_four_suits": "Carte mɔɔli naani kui i xa keden keden birin nɔ.",
+  "achievementDescription_horse_race_played": "Soe xurunyi ɲɛlɛxi singe.",
+  "achievementDescription_impostor_100": "Mixi Marayilanma kui, ɲɛlɛxibaa gbansan xa wɔyɛn 100 naxee findixi nde nde ra, e to.",
+  "achievementDescription_impostor_all": "Mixi Marayilanma kui, ɲɛlɛxibaa gbansan xa wɔyɛn birin to.",
+  "achievementDescription_impostor_role_master": "Mixi Marayilanma kui, ɲɛlɛxibaa keren naxan i xa ra, i xa nɔ a xa wali saxan na: mixi gbansan, mixi marayilanma nun mixi nɛtɛ tongoma.",
+  "achievementDescription_minigame_explorer": "Ɲɛlɛxi xuridie birin naxee na xili sɛbɛ kui, e ɲɛlɛxin.",
+  "achievementDescription_most_likely_legend": "Nde nɔma a rabade? xa maxɔrinyi birin to.",
+  "achievementDescription_never_100": "N mu a rabaxi sinden xa falɛ 100 to.",
+  "achievementDescription_never_300": "N mu a rabaxi sinden xa falɛ 300 to.",
+  "achievementDescription_never_500": "N mu a rabaxi sinden xa falɛ 500 to.",
+  "achievementDescription_never_all": "N mu a rabaxi sinden xa falɛ birin to.",
+  "achievementDescription_roulette_master_of_gambling": "Roulette kui, pari sa zero ma, i xa nɔ.",
+  "achievementDescription_roulette_place_your_bets": "Roulette ɲɛlɛxin ture keren.",
+  "achievementDescription_team_challenge_champion": "Kafu xa tantanyi birin to.",
+  "achievementDescription_terrible_decisions_expert": "Sugandili xɔrɔxɔɛ birin to.",
+  "achievementDescription_truth_seeker": "Nɔndi maxɔrinyi birin to.",
+  "achievementDescription_wombo_combo_champion": "Wombo Combo ɲɛlɛxi keren yati.",
+  "achievementDescription_wombo_combo_geek": "Xaran maxɔrinyi birin to.",
+  "achievementEasterEgg": "Pak yumuri luxi lɔxɔxi",
+  "achievementsCount": "{completed} bara rabi {total} kui",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "achievementsLoadError": "I xa siga yire mu nɔxi maxanin.",
+  "achievementsLocked": "A balanxi",
+  "achievementsPlayUnavailable": "Google Play Games mu na. I nɔma i xa nɔɛ tode be.",
+  "achievementsRefreshProgress": "I xa siga yire nɛɛnɛ to",
+  "achievementsTitle": "Nɔɛ",
+  "achievementsUnlocked": "A rabixi",
+  "achievementTitle_christmas_list_switch": "Noeli: Ɲaaxi hanma fanyi?",
+  "achievementTitle_countdown_100": "3, 2, 1...!: Ɲɛlɛxibaa nɛɛnɛ",
+  "achievementTitle_countdown_300": "3, 2, 1...!: Wali fanyi kolonma",
+  "achievementTitle_countdown_all": "3, 2, 1...!: Xili xungbe",
+  "achievementTitle_daredevil_100": "Nɔndi xa fala hanma tantanyi: Simaya gbi",
+  "achievementTitle_daredevil_all": "Nɔndi xa fala hanma tantanyi: Simaya gbi II",
+  "achievementTitle_easter_eggs": "Pak: Yumuri fenma",
+  "achievementTitle_filthy_rich": "Nafolo kanyie",
+  "achievementTitle_generic_321_played": "3, 2, 1...!: Xasabi bara singe",
+  "achievementTitle_generic_all_played": "Ɲɛlɛxi mɔɔli fenma",
+  "achievementTitle_generic_impostor_played": "Mixi Marayilanma: Tɔnxuma na a ma",
+  "achievementTitle_generic_most_likely_played": "Nde nɔma a rabade?: Sugandili singe",
+  "achievementTitle_generic_never_played": "N mu a rabaxi sinden: Ture singe",
+  "achievementTitle_generic_teams_played": "Kafu xa tantanyi: Kafu ɲɛlɛxibaa",
+  "achievementTitle_generic_terrible_played": "Sugandili xɔrɔxɔɛ: Sugandili xɔrɔxɔɛ",
+  "achievementTitle_generic_truth_dare_played": "Nɔndi xa fala hanma tantanyi: I xa ture",
+  "achievementTitle_generic_versus_played": "E boore nɔde: Nɔn singe",
+  "achievementTitle_halloween_jokers": "Duniya dɔnxɔɛ xa joker naani",
+  "achievementTitle_horse_race_four_suits": "Soe xurunyi: Carte mɔɔli naani",
+  "achievementTitle_horse_race_played": "Soe xurunyi: Singe yire",
+  "achievementTitle_impostor_100": "Mixi Marayilanma: Marayilan wali kolonma",
+  "achievementTitle_impostor_all": "Mixi Marayilanma: Xili xungbe",
+  "achievementTitle_impostor_role_master": "Wali mɔɔli birin kolonma",
+  "achievementTitle_minigame_explorer": "Ɲɛlɛxi xuridie fenma",
+  "achievementTitle_most_likely_legend": "Nde nɔma a rabade? Xili xungbe",
+  "achievementTitle_never_100": "N mu a rabaxi sinden: Ɲɛlɛxibaa nɛɛnɛ",
+  "achievementTitle_never_300": "N mu a rabaxi sinden: Ɲɛlɛxibaa naxan a rabama tɛmui birin",
+  "achievementTitle_never_500": "N mu a rabaxi sinden: Wali fanyi kolonma",
+  "achievementTitle_never_all": "N mu a rabaxi sinden: Xili xungbe",
+  "achievementTitle_roulette_master_of_gambling": "Roulette: Pari kolonma",
+  "achievementTitle_roulette_place_your_bets": "Roulette: Wo xa pari sa",
+  "achievementTitle_team_challenge_champion": "Kafu xa tantanyi nɔma",
+  "achievementTitle_terrible_decisions_expert": "Sugandili xɔrɔxɔɛ kolonma",
+  "achievementTitle_truth_seeker": "Nɔndi xa fala hanma tantanyi: Nɔndi fenma",
+  "achievementTitle_wombo_combo_champion": "Wombo Combo nɔma",
+  "achievementTitle_wombo_combo_geek": "Wombo Combo kolonma",
+  "add": "Sa a fari",
+  "addNamesHint": "Xili ndee sa a fari",
+  "addNamesUnlockModes": "Ɲɛlɛxibaa ndee sa a fari alako ɲɛlɛxi mɔɔli nde, tantanyi nun maxɔrinyi gbɛtɛ xa rabi",
+  "adultWarning": "Yi aplikasyon kui fe na balixi, dɔlɔ xa fe fan na. Mixi xungbee nan tun xa a raba",
+  "appearanceApply": "A raba",
+  "appearanceBlue": "Bulu",
+  "appearanceButton": "Butɔn {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "appearanceDarkMode": "Tɛlɛbɛn dimi",
+  "appearanceEventInterface": "Sali xa tɛlɛbɛn",
+  "appearanceGreen": "Vert",
+  "appearanceInvalidColor": "Fiixɛ nun fɔrɛ mu nɔma sugandide.",
+  "appearanceLightColor": "Tɛlɛbɛn ɲinɲinyi kɔlɛri",
+  "appearanceNormalOnly": "A rabama tɛlɛbɛn gbansan nan tun ma; sali xɔrɛe a kɔlɛri namari.",
+  "appearanceRed": "Gbeeli",
+  "appearanceTitle": "Tɛlɛbɛn na fe",
+  "appStartupFailed": "Wombo Combo mu nɔxi singede.\n{error}",
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "back": "Gbilen",
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "betOnWinningHorse": "Pari sa soe ma naxan i ma i xaxili ra a xa nɔ",
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "blueTeam": "Kafu bulu",
+  "bugReportAdditionalInfoHint": "Munse bara raba? Munse i ma i xaxili ra a nɔma rabade?",
+  "bugReportAdditionalInfoLabel": "Xibaaru gbɛtɛ",
+  "bugReportCategoryFunctionality": "A wali",
+  "bugReportCategoryOther": "Fe gbɛtɛ",
+  "bugReportCategoryTranslation": "Fala masaranyi",
+  "bugReportDiagnosticsNote": "Tɛlɛbɛn yi xa wali xibaaru na sa a ra a keren na. Ɲɛlɛxibaa xili mu sa a ra.",
+  "bugReportSend": "Xibaaru xɛɛ",
+  "bugReportSendFailed": "Xibaaru mu nɔxi xɛɛde",
+  "bugReportSendFailedCopied": "A mu nɔxi xɛɛde. Xibaaru bara sɛbɛ clipboard kui.",
+  "bugReportSending": "A xɛɛma…",
+  "bugReportSent": "Xibaaru xɛɛxi fanyi ra",
+  "bugReportTitle": "Yan nde yita",
+  "bugReportTypeLabel": "Yan mɔɔli",
+  "cellChallengeTitle": "Tantanyi",
+  "cellGeekQuestionTitle": "Xaran maxɔrinyi",
+  "cellLabel": "Yire:",
+  "cellNumber": "Yire {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "Masaranyi na mara a keren na",
+  "choose": "Sugandi:",
+  "christmasGoodTeam": "Die fanyi",
+  "christmasNaughtyTeam": "Die ɲaaxi",
+  "congratulations": "I ni wali!",
+  "continueButton": "Siga a ra",
+  "currentPlayers": "Yakɔsi ɲɛlɛxibaa ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dareUpper": "TANTANYI",
+  "deck": "Carte kafu",
+  "deckCards": "{count, plural, =0{Carte 0} =1{Carte 1} other{Carte {count}}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "discards": "Carte naxee wolixi",
+  "drawCard": "Carte tongo",
+  "duplicateName": "Yi xili na a nu na",
+  "empty": "Xunxuri",
+  "enterName": "I xa xili nde sɛbɛ",
+  "everyoneWins": "Wo birin bara nɔ!",
+  "firstPlayer": "Ɲɛlɛxibaa singe",
+  "fortuneWheel": "Nakɔrɔɛ xa gilixui",
+  "game321Drink": "3, 2, 1...!",
+  "gameBoardNotConfigured": "Yan: ɲɛlɛxi yire mu rafalaxi",
+  "gameDrinkRoulette": "Roulette",
+  "gameHorseRace": "Soe xurunyi",
+  "gameImpostor": "Mixi Marayilanma",
+  "gameMostLikely": "Nde nɔma a rabade?",
+  "gameTerribleDecisions": "Sugandili xɔrɔxɔɛ",
+  "gameTruthDare": "Nɔndi xa fala hanma tantanyi",
+  "gameWomboCombo": "Wombo Combo",
+  "gameYoNunca": "N mu a rabaxi sinden",
+  "homeWidgetFirstLaunch": "Aplikasyon rabi ture keren alako widget xa a xa wali singe",
+  "horseRaceProgressA11y": "{suit}: yire {position} {total} kui",
+  "@horseRaceProgressA11y": {
+    "placeholders": {
+      "suit": {
+        "type": "String"
+      },
+      "position": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextAllImpostorsFound": "Mixi marayilanmae birin bara to!",
+  "impostorTextAtLeastThree": "Ɲɛlɛxibaa saxan hanma dangi e ra mako na.",
+  "impostorTextBeginDiscussion": "Wɔyɛn singe",
+  "impostorTextChooseElimination": "Mixi sugandi naxan i waxi a bɔfe. I mu nɔma i yɛtɛ sugandide.",
+  "impostorTextConfirmVote": "Sugandili taxuxu",
+  "impostorTextDescribeWords": "A fala e bɛ wɔyɛn na fe ra, kɔnɔ a fala gbansan. I xa nde to naxan a marayilanma.",
+  "impostorTextEliminatedPlayer": "Ɲɛlɛxibaa naxan bɔxi",
+  "impostorTextEveryonesRoles": "Mixi birin xa wali",
+  "impostorTextFinishRevealRoles": "A yati, wali yita",
+  "impostorTextFirstToSpeak": "Mixin naxan wɔyɛn singema",
+  "impostorTextGameOver": "Ɲɛlɛxi bara ba",
+  "impostorTextHideCard": "Carte luxun",
+  "impostorTextImpostor": "Mixi Marayilanma",
+  "impostorTextImpostorCard": "I findixi mixi marayilanma nan na. Mixi nde na a kolonde, a xa raba!",
+  "@impostorTextImpostorCard": {
+    "description": "Social deduction / bluffing game: the impostor must avoid being recognized by other players. 'Blend in' means act inconspicuously, not physically mix substances."
+  },
+  "impostorTextImpostorCounter": "Mixi marayilanmae (wɔyɛn mu na e yi ra)",
+  "impostorTextImpostorsWin": "Mixi marayilanma kanyi nun ɲɛlɛxibaa gbɛtɛ naxee luxi kafu keren xasabi ra hanma e dangi e ra.",
+  "impostorTextKeyWords": "Wɔyɛn xungbee",
+  "impostorTextKeyWordsInfo": "Wɔyɛn xungbe keren tun ɲɛlɛxibaa gbansan firin birin na (han saxan). Wɔyɛn na itala: ɲɛlɛxibaa keren keren na carte keren nan tun sɔtɔma.",
+  "impostorTextManualVotingInfo": "Wo yɛtɛ xa sugandili ɲa fala. Aplikasyon mu na sugandili maxaninma.",
+  "impostorTextMultipleRounds": "Sugandili turecaxi gbegbe",
+  "impostorTextMultipleRoundsInfo": "A raba gbilen han mixi marayilanmae birin to, hanma e xasabi xa lu ɲɛlɛxibaa gbɛtɛ naxee luxi ɲa kafu keren na.",
+  "impostorTextNewGame": "Ɲɛlɛxi nɛɛnɛ",
+  "impostorTextNextPlayer": "Ɲɛlɛxibaa fama",
+  "impostorTextNextRound": "Ture fama",
+  "impostorTextPassTo": "A fi",
+  "impostorTextPassVoter": "Tɛlɛfɔn fi sugandima mixi ra. Mixi gbɛtɛ yo na a xa sugandili tode.",
+  "impostorTextPlayerCount": "Ɲɛlɛxibaa {count}",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRegular": "Gbansan",
+  "impostorTextRevealCard": "Carte yita",
+  "impostorTextRoleLimits": "Wali makanta: mixi marayilanma xasabi xa xurun ɲɛlɛxibaa birin tagi ra. Mixi marayilanmae nun mixi nɛtɛ tongomae birin mu xa dangi ɲɛlɛxibaa tagi xasabi ra.",
+  "impostorTextRoleValue": "Wali: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextRoundNumber": "Ture {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextSecretCard": "I xa carte luxi lɔxɔxi",
+  "impostorTextSecretVoting": "Sugandili luxi suturaxi",
+  "impostorTextSecretVotingInfo": "Ɲɛlɛxibaa keren keren na sugandili raba a keren na suturaxi.",
+  "impostorTextSeeFinalResult": "Dɔnxɔɛ yaabi to",
+  "impostorTextSetUpGame": "Ɲɛlɛxi rafala",
+  "impostorTextShowCandidates": "Mixie yita naxee nɔma sugandide",
+  "impostorTextStartError": "Ɲɛlɛxi mu nɔxi singede. A soɲa mato.",
+  "impostorTextStartGame": "Ɲɛlɛxi singe",
+  "impostorTextStartSecretVoting": "Sugandili suturaxi singe",
+  "impostorTextTimeToGiveClues": "Tɔnxumae fide tɛmui bara li!",
+  "impostorTextUndercover": "Mixi nɛtɛ tongoma",
+  "impostorTextUndercoverCounter": "Mixi nɛtɛ tongomae (wɔyɛn naxan ɲa luxi boore ɲa)",
+  "impostorTextUndercoverInfo": "Mixi nɛtɛ tongoma na wɔyɛn gbɛtɛ nan toma, a mu a xa wali kolon.",
+  "impostorTextVoteAgain": "Sugandili raba gbilen",
+  "impostorTextVotesCount": "Sugandili {count}",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingComplete": "Sugandili bara ba.",
+  "impostorTextVotingResults": "Sugandili yaabi",
+  "impostorTextVotingTie": "E ɲa lanxin: mixi yo mu bɔma.",
+  "lastPlayer": "Ɲɛlɛxibaa dɔnxɔɛ",
+  "managePlayers": "Ɲɛlɛxibaa rafala",
+  "managePlayersButton": "Ɲɛlɛxibaa rafala",
+  "manageTeam": "Kafu rafala",
+  "mostLikelyUpper": "NDE NƆMA A RABADE?",
+  "myBets": "N ma parie:",
+  "nameTooLong": "Xili mu xa dangi lɛtɛrɛ 15 ra",
+  "next": "Na a fama",
+  "nextChallenge": "Tantanyi fama",
+  "nextPlayer": "Ɲɛlɛxibaa fama",
+  "noBetsYet": "Pari mu na sinden",
+  "noChanges": "MASARANYI MU NA",
+  "placeYourBets": "Wo xa pari sa!",
+  "playAgain": "Ɲɛlɛxin gbilen",
+  "playerNameHint": "Ɲɛlɛxibaa xili",
+  "playersLabel": "Ɲɛlɛxibaae:",
+  "playersReady": "{count, plural, =1{Ɲɛlɛxibaa 1 bara a yailan} other{Ɲɛlɛxibaa {count} bara e yailan}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playerWon": "{player} bara ɲɛlɛxi nɔ",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "preferenceTitle": "I waxi mundun ma?",
+  "previous": "Singe",
+  "privacyOptionsTooltip": "Suturanyi sugandili",
+  "raceAboutToStart": "Xurunyi bara makɔrɛ singede!",
+  "redTeam": "Kafu gbeeli",
+  "rewardShop_balance": "Gbeti naxan luxi",
+  "rewardShop_billiards": "Billiard xa bolon",
+  "rewardShop_bowling": "Bowling xa quille",
+  "rewardShop_bunny": "Pak kondorosɛrɛ",
+  "rewardShop_buy": "Sara",
+  "rewardShop_can": "Soda bɔɔti",
+  "rewardShop_controller": "Ɲɛlɛxi wali manette",
+  "rewardShop_dart": "Wure dimɛdi",
+  "rewardShop_disco": "Disco xa bolon",
+  "rewardShop_fortuneWheel": "Nakɔrɔɛ xa gilixui",
+  "rewardShop_gift": "Santa Claus",
+  "rewardShop_glass": "Werɛ fure",
+  "rewardShop_heel": "Sankete naxan a bun te",
+  "rewardShop_horse": "Soe",
+  "rewardShop_ice": "Glasɛ dimɛdi",
+  "rewardShop_images": "Ɲɛlɛxibaa fotoe",
+  "rewardShop_impostor": "Mixi Marayilanma",
+  "rewardShop_joker": "Joker",
+  "rewardShop_linkedPlayers": "Ɲɛlɛxibaae xiri e boore ma",
+  "rewardShop_manualIcons": "Ɲɛlɛxibaa fotoe sugandi",
+  "rewardShop_nextRefresh": "A nɛɛnɛ fama {time} kui",
+  "rewardShop_phone": "Tɛlɛfɔn",
+  "rewardShop_pumpkin": "Konden",
+  "rewardShop_soda": "Soda bouteille",
+  "rewardShop_title": "Kisɛ xa fixe yire",
+  "rouletteBlack": "Fɔrɛ",
+  "rouletteBlackUpper": "FƆRƐ",
+  "rouletteColorResult": "Kɔlɛri: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "rouletteColumnOne": "Sira 1",
+  "rouletteColumnThree": "Sira 3",
+  "rouletteColumnTwo": "Sira 2",
+  "rouletteEven": "Xasabi naxan nɔma ibɔde a firin na",
+  "rouletteEvenUpper": "XASABI NAXAN NƆMA IBƆDE A FIRIN NA",
+  "rouletteFirstDozen": "12 singe",
+  "rouletteGreen": "Vert",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteOdd": "Xasabi naxan mu nɔma ibɔde a firin na",
+  "rouletteOddUpper": "XASABI NAXAN MU NƆMA IBƆDE A FIRIN NA",
+  "roulettePayoutTwoToOne": "2 xa 1",
+  "rouletteRed": "Gbeeli",
+  "rouletteRedUpper": "GBEELI",
+  "rouletteResult": "Roulette yaabi",
+  "rouletteSecondDozen": "12 firin nde",
+  "rouletteThirdDozen": "12 saxan nde",
+  "secondsRemaining": "segɔndi naxee luxi",
+  "skipTimer": "Tɛmui xasabi dangi",
+  "spinRoulette": "Roulette xa igiri",
+  "startRace": "Xurunyi singe",
+  "startTimer": "Tɛmui xasabi singe",
+  "suitBastos": "Bundɛ",
+  "suitCopas": "Kɔpɔ",
+  "suitEspadas": "Santidɛgɛ",
+  "suitOros": "Gbeti wure",
+  "supportLicenses": "Wombo Combo xa fe",
+  "supportOnlineProjects": "I nɔma n malide n ma wali birin xa lu internet fari!",
+  "supportOpenLinkFailed": "Lien mu nɔxi rabide.",
+  "supportOtherProjects": "Wali gbɛtɛe",
+  "supportProjectTooltip": "Yi wali mali",
+  "tapAnywhereToContinue": "Tɛlɛbɛn nde maxɔrɔxɔ alako i xa siga a ra",
+  "tapDiceToRoll": "Dé maxɔrɔxɔ\nalako a xa ibɔ",
+  "tapToSkip": "Maxɔrɔxɔ alako i xa dangi",
+  "teams": "Kafu",
+  "thanksForPlaying": "I ni wali, nun Wombo Combo ɲɛlɛxi!",
+  "timeUp": "Tɛmui bara ba!",
+  "truthTitle": "Nɔndi",
+  "truthUpper": "NƆNDI",
+  "turnOf": "Ture:",
+  "versusTextArmWrestle": "Bɛlɛxɛ doole nɔn",
+  "versusTextArmWrestleInfo": "Wo xa wo bɛlɛxɛ bɔtɛe sa tabali sɛnbɛma fari, wo bɛlɛxɛ suxu e boore ra, wo kata wo xa mixi gbɛtɛ bɛlɛxɛ ragorolɔn. Xa wo ma dɛntɛ, wo xa tu a ra keren na.",
+  "versusTextBetPrompt": "Wo ma xaxili ra nde nɔma nɔde? Wo xa pari sa!",
+  "versusTextBlackjack": "Blackjack",
+  "versusTextBlackjackHit": "Carte tongo",
+  "versusTextBlackjackInfo": "Ɲɛlɛxibaa keren keren na carte firin sɔtɔma. Carte nde tongo hanma tu a ra. Xasabi xungbe naxan mu dangi 21 ra naxan yi ra, na nan nɔma.",
+  "minigamesTitle": "Ɲɛlɛxi xuridie",
+  "versusTextConnectFour": "Naani na tinxinxi",
+  "versusTextConnectFourInfo": "Ɲɛlɛxi se dimɛdi sa sira kui. Se naani sa tinxinxi, xunyi han bun, hanma maxɛɛnxi, alako i xa nɔ.",
+  "versusTextSlidingTicTacToe": "Saxan na tinxinxi naxee nɔma rafindide",
+  "versusTextSlidingTicTacToeInfo": "Wo keren keren xa se saxan sa, na dangi wo xa nɔ e rafindide sanmaya suuli keren keren. Wo ma se keren radɔxɔ yire fure mundun ma. Se saxan na tinxinxi na nan nɔma. Xa mixi yo mu nɔ, ture solomasaxan dangi wo keren keren e ɲa lanma.",
+  "versusTextSelectPiece": "Se dimɛdi sugandi",
+  "versusTextSelectDestination": "Yire fure sugandi",
+  "versusTextBrisca": "Brisca",
+  "versusTextBriscaInfo": "Mixi keren keren na carte saxan nun ture saxan sɔtɔma. Atout carte xungbe nan nɔma, xa na mu na, carte xungbe naxan na carte mɔɔli singe kui. Naxan nɔma a xa ture fama singe.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Mixi naxan nɔma turee gbegbe ra na nan nɔma.",
+  "versusTextBriscaTrump": "Atout",
+  "versusTextBriscaShowHand": "N ma carte yita",
+  "versusTextBriscaNextTrick": "Ture fama",
+  "versusTextSecretSum": "Xasabi luxi suturaxi",
+  "versusTextSecretSumInfo": "Ɲɛlɛxibaa keren keren na xasabi keren sugandima keli 1 ma han 3 suturaxi ra, a na sugandili firin xasabi ratu keli 2 ma han 6. Mixi naxan ma xasabi makɔrɛ dangi e ra a nan nɔma. Xa e ɲa lan, e ɲa lanma.",
+  "versusTextSecretNumber": "Xasabi luxi suturaxi",
+  "versusTextTotalGuess": "Xasabi birin ratu",
+  "versusTextConfirmChoice": "A taxuxu",
+  "versusTextBlackjackStand": "Tu a ra",
+  "versusTextBoardMatch": "---- nun ---- e boore nɔma **** kui",
+  "versusTextCard": "Carte",
+  "versusTextCardMatch": "Cartee naxee ɲa luxi keren na",
+  "versusTextCardMatchCorrect": "A tinxin! +1",
+  "versusTextCardMatchFalse": "Yan! -1",
+  "versusTextCardMatchInfo": "Carte firin mato segɔndi 20 bun ma. Xa e ma xasabi keren na e yi ra, i butɔn maxɔrɔxɔ ɲɛlɛxibaa gbɛtɛ singe. Mixi singe naxan a rabama a tinxinxi, a na poin 1 sɔtɔma; xa a a raba e mu lan, poin 1 bɔ a yi ra. Poin xasabi xungbe naxan yi ra a nan nɔma.",
+  "versusTextCardMatchRound": "Firin naxee ɲa luxi keren na",
+  "versusTextCardMatchTap": "E ƝA LANMA!",
+  "versusTextCardRank": "xasabi",
+  "versusTextCell": "Yire",
+  "versusTextClockPass": "Tɛlɛfɔn fi",
+  "versusTextClockRunning": "Tɛmui luxi lɔxɔxi. I xa a lɔɛ a makɔrɛ segɔndi suuli i nɔma a rabade ɲa.",
+  "versusTextClockStart": "Tɛmui xasabi singe",
+  "versusTextClockStop": "A LƆ!",
+  "versusTextClockTarget": "Yire: 5.000 s",
+  "versusTextClover": "trèfle",
+  "versusTextCoin": "gbeti wure",
+  "versusTextCrown": "mangɛ kɔn naxan saxi a xunyi ra",
+  "versusTextDanceDuel": "Don nɔn",
+  "versusTextDanceDuelInfo": "Wo firin xa don segɔndi 20 bun ma bɛɛti hanma tɛgɛnyi kafu naxan sugandixi. Mixie gbɛtɛe birin xa naxan nɔma sugandi.",
+  "versusTextDiamond": "diamɔn",
+  "versusTextDiceDuel": "Dé nɔn",
+  "versusTextDiceDuelInfo": "Ɲɛlɛxibaa keren keren na dé keren wolima. Xasabi xungbe nan nɔma; xa xasabi lan, e ɲa lanma.",
+  "versusTextDiceRoll": "Dé woli",
+  "versusTextDraw": "Ɲa lanxin!",
+  "versusTextEmptyCell": "fure",
+  "versusTextFaceDown": "ɲa na bun ma",
+  "versusTextFashionShow": "Catwalk nɔn",
+  "versusTextFashionShowInfo": "Wo xa wo boore mati ture ture ra, wo xa sigaxui fanyi yita. Wo keren keren na segɔndi 20 sɔtɔma. Kafu xa mixi naxan sigama fanyi ra sugandi.",
+  "versusTextFlexibilityDuel": "Fate xurunyi nɔn",
+  "versusTextFlexibilityDuelInfo": "Wo xa ti wo xinbi tinxinxi, wo kata wo xa wo san yiriyiri. Ɲɛlɛxibaa naxan nɔma liyade yire makuya, a mu a xinbi xun, a nan nɔma. Wo na raba sɛnbɛ ra.",
+  "versusTextFloorRaceDuel": "Xurunyi bɔxi ma",
+  "versusTextFloorRaceDuelInfo": "Bɔxi naxan safɛxi, hanma fe xɔrɔxɔɛ mu na, wo firin xa sa wo bun ma, wo sanna xiri e boore ra, wo bɛlɛxɛ lu wo fari fɛ ma. Wo xa xurun han yire dɔnxɔɛ naxee wo bara tin ma naxan makɔrɛ, wo mu xa ti. Xa wo ma dɛntɛ, wo xa tu a ra.",
+  "versusTextHeart": "bɔɲɛ",
+  "versusTextHigher": "Xungbe",
+  "versusTextHigherContinue": "Carte fama",
+  "versusTextHigherCorrect": "A tinxin!",
+  "versusTextHigherLower": "Xungbe hanma xurun",
+  "versusTextHigherLowerInfo": "Wo xa tɛlɛfɔn fi wo boore ma ture ture. Ɲɛlɛxibaa keren keren na a xasabanma xa carte fama xa xungbe hanma xa xurun, ture suuli. As nan xungbe dangi birin na; naxan xasabi tinxin gbegbe sɔtɔma a nan nɔma.",
+  "versusTextHigherPass": "Tɛlɛfɔn fi",
+  "versusTextHigherProgress": "Xasabi",
+  "versusTextHigherReady": "N ma carte yita",
+  "versusTextHigherWrong": "A mu tinxin!",
+  "versusTextHighFive": "Teliya nɔn",
+  "versusTextHighFiveInfo": "Wo xa wo bɛlɛxɛe ite. Ɲɛlɛxibaa keren keren nɔma ture saxan makiide mixi gbɛtɛ bɛlɛxɛ suxude benun a xa a mamini. Wo xa wali masara makiili keren keren dangi.",
+  "versusTextJokeDuel": "Yɛlɛnyi ɲaaxi nɔn",
+  "versusTextJokeDuelInfo": "Wo xa yɛlɛnyi ɲaaxi fala ture ture ra wo mu yɛlɛ. Mixi naxan singe yɛlɛma a mu nɔma. Xa mixi yo mu yɛlɛ, kafu xa mixi naxan mixie rayɛlɛma dangi e ra sugandi.",
+  "versusTextLightFalseStart": "Singe yanxi",
+  "versusTextLightFinished": "A bara ba",
+  "versusTextLightNoReaction": "Yaabi mu na",
+  "versusTextLightNow": "SIGA!",
+  "versusTextLightPress": "MAXƆRƆXƆ!",
+  "versusTextLightWait": "MAMIN!",
+  "versusTextLower": "Xurun",
+  "versusTextMatched": "e ɲa lanxi",
+  "versusTextMemory": "Ratu",
+  "versusTextMemoryInfo": "Carte firin fen naxee ɲa luxi keren na. Xa i firin sɔtɔ, i xa ture gbɛtɛ sɔtɔ.",
+  "versusTextObjectFlirtDuel": "Se matɔxɔ nɔn",
+  "versusTextObjectFlirtDuelInfo": "Ɲɛlɛxibaa keren keren na matɔxɔxu fanyi nun nɛɛnɛ fala se naan naxi simaya mu na a ma, alɔ wule tara hanma xun mase. Kafu xa mixi naxan mixie rayɛlɛxi dangi e ra sugandi.",
+  "versusTextOddsEvens": "Xasabi ibɔ a firin na hanma mu ibɔ",
+  "versusTextOddsEvensInfo": "Sugandi xasabi naxan nɔma ibɔde a firin na hanma mu nɔma ibɔ, na dangi wo birin xa bɛlɛxɛ yiriyiri 0 han 5 tɛmui keren bun ma. Xasabi birin xasabi alako wo xa naxan nɔxi kolon.",
+  "versusTextParanormalStoryDuel": "Tali naxee ɲa xurun",
+  "versusTextParanormalStoryDuelInfo": "Ɲɛlɛxibaa keren keren na tali kabako hanma tali suturaxi naxan a ma a nan falama. Kafu xa tali kabako dangi birin na sugandi.",
+  "versusTextPerfectTimer": "Tɛmui xasabi tinxinxi",
+  "versusTextPerfectTimerInfo": "Ɲɛlɛxibaa keren keren xa tɛmui xasabi luxi lɔxɔxi lɔɛ suturaxi ra a makɔrɛ segɔndi 5.000 a nɔma a rabade ɲa. Wo xa tɛlɛfɔn fi wo boore ma turee tagi. Mixi naxan a makɔrɛ dangi e ra a nan nɔma.",
+  "versusTextPoker": "Poker carte 5",
+  "versusTextPokerDraw": "Carte taxuxu",
+  "versusTextPokerIntro": "Ɲɛlɛxibaa keren keren na carte suuli sɔtɔma, a nɔma e saxan masarade. Carte fanyi dangi e birin na naxan yi ra a nan nɔma. Wo xa tɛlɛfɔn fi wo boore ma ture tagi.",
+  "versusTextPokerPass": "Tɛlɛfɔn fi ɲɛlɛxibaa naxan xili falaxi ra. A keren nan tun nɔma a xa cartee yitade.",
+  "versusTextPokerReveal": "N ma carte yita",
+  "versusTextPokerSelection": "Carte han saxan sugandi alako i xa e masara, hanma e suuli birin namari.",
+  "versusTextPong": "Pong fori",
+  "versusTextPongField": "Pong ititixi. Se nɔma rafindide naxan na xunyi ra hanma bun ma, a rafindi fɛ ma.",
+  "versusTextPongInfo": "Ɲɛlɛxibaa keren keren na a ya xunyi xa se rafindima tɛlɛfɔn fari. Naxan singe poin 3 lima a nan nɔma.",
+  "versusTextPrecision": "Tinxinyi",
+  "versusTextPrecisionAttempt": "Makiili",
+  "versusTextPrecisionInfo": "Ɲɛlɛxibaa firin na e xa tɔnxuma xuruxi lɔɛ e nɔma a rabade ɲa tagi makɔrɛ. Wo keren keren xa makiili 3 nun segɔndi 15 birin tagi na. Makiili keren na nɔma poin 100 sɔtɔde; poin gbegbe naxan na a xa yi ra na nan nɔma.",
+  "versusTextPrecisionLast": "Makiili dɔnxɔɛ",
+  "versusTextPrecisionPoints": "poin",
+  "versusTextPrecisionStop": "A LƆ!",
+  "versusTextPrecisionTarget": "Tɔnxuma xuruxi lɔɛ tagi",
+  "versusTextPushUpDuel": "Pompe nɔn",
+  "versusTextPushUpDuelInfo": "Wo firin xa pompe gbegbe raba wo nɔma a rabade tinxinxi ɲa segɔndi 20 bun ma. Pompe naxee raba yati tinxinxi ra e nan tun xasabi; naxan xa xasabi xungbe a nan nɔma. Xa wo ma dɛntɛ, wo xa tu a ra.",
+  "versusTextRockPaper": "Gɛmɛ, sɛbɛli, ciseaux",
+  "versusTextRockPaperInfo": "Xasabi xa saxan li, wo firin xa gɛmɛ, sɛbɛli hanma ciseaux yita. Mixi naxan nɔma dangi boore ra ture saxan kui, a nan nɔma.",
+  "versusTextSpade": "pique",
+  "versusTextSquatDuel": "Squat nɔn",
+  "versusTextSquatDuelInfo": "Wo firin xa squat gbegbe raba wo nɔma a rabade tinxinxi ɲa segɔndi 20 bun ma. Squat naxee raba yati tinxinxi ra e nan tun xasabi; naxan xa xasabi xungbe a nan nɔma. Xa wo ma dɛntɛ, wo xa tu a ra.",
+  "versusTextStaring": "Ya mato nɔn",
+  "versusTextStaringInfo": "Wo xa wo ɲae mato. Mixi naxan singe a ɲa rakana hanma a yɛlɛma a mu nɔma.",
+  "versusTextStart": "Singe",
+  "versusTextTap": "MAXƆRƆXƆ!",
+  "versusTextTapRace": "Teliya maxɔrɔxɔ",
+  "versusTextTapRaceInfo": "Ɲɛlɛxibaa firin na e xa butɔn xuruxi maxɔrɔxɔma teliya ra e nɔma a rabade ɲa segɔndi 10 bun ma. Poin xasabi xungbe naxan yi ra a nan nɔma.",
+  "versusTextThumbWar": "Bɛlɛxɛ yiriyiri xungbe nɔn",
+  "versusTextThumbWarInfo": "Wo xa wo bɛlɛxɛ suxu e boore ra, wo kata wo xa mixi gbɛtɛ bɛlɛxɛ yiriyiri xungbe suxu a bun ma segɔndi saxan bun ma.",
+  "versusTextTicTacToe": "Saxan na tinxinxi",
+  "versusTextTicTacToeInfo": "Ture ture ra. Se saxan sa tinxinxi i xa nɔ.",
+  "versusTextTrafficLight": "Sira xɔrɛ",
+  "versusTextTrafficLightInfo": "Mamin vert, i fa i butɔn maxɔrɔxɔ. Xa na gbeeli ra i a maxɔrɔxɔ, na findixi singe yanxi nan na, i mu nɔma. Mixi naxan ma yaabi teli dangi birin na a nan nɔma.",
+  "versusTextTurn": "Ture:",
+  "versusTextTwerkDuel": "Twerk nɔn",
+  "versusTextTwerkDuelInfo": "Ɲɛlɛxibaa firin na don xurui twerk raba. Kafu xa naxan dan nɛɛnɛ dangi boore ra sugandi; i waxi i nɔma don dan, i waxi i na a lu.",
+  "versusTextVersus": "E boore nɔn",
+  "versusTextVs": "VS",
+  "versusTextWanted": "Na fenma",
+  "versusTextWantedFind": "Fen",
+  "versusTextWantedInfo": "Foto saxan fen naxee ɲa luxi keren na foto 35 naxee xuruxi i xa yire ma. Mixi naxan singe saxan birin toma a nan nɔma. Segɔndi 20 dangi, poin xasabi xungbe naxan yi ra a nan nɔma; xa poin lan e ɲa lanma.",
+  "versusTextWins": "bara nɔ!",
+  "volumeTooltip": "Xui xasabi",
+  "wait": "Mamin…",
+  "webLoadGamesFailed": "Ɲɛlɛxi ndee mu nɔxi rabide. Internet mato.",
+  "whatDoYouPreferUpper": "I WAXI MUNDUN MA?",
+  "yoNuncaUpper": "N MU A RABAXI SINDEN",
+  "rewardShop_reorderPlayers": "Ɲɛlɛxibaae ɲa rafala gbilen",
+  "rewardShop_statistics": "Ɲɛlɛxi xasabi",
+  "rewardShop_bottleGame": "Bouteille xa igiri",
+  "rewardShop_playTime": "Ɲɛlɛxi tɛmui",
+  "rewardShop_features": "Wali mɔɔlie",
+  "gameStats_progress": "Ɲɛlɛxi i xa siga yire",
+  "gameStats_activity": "N bara ɲɛlɛxi raba xasabi mundun?",
+  "gameStats_time": "Tɛmui",
+  "gameStats_totalTime": "Tɛmui birin",
+  "gameStats_prompts": "Maxɔrinyi nun tantanyi",
+  "gameStats_gamesAndSpins": "Ɲɛlɛxi nun igirinyi",
+  "gameStats_boardSpaces": "Ɲɛlɛxi yiree",
+  "gameStats_group": "N ma kafu",
+  "gameStats_groupSize": "Kafu mixi xasabi",
+  "gameStats_groupPlayers": "I ɲɛlɛxinma nde nun?",
+  "gameStats_averagePlayers": "Ɲɛlɛxibaa xasabi naxan na a tagi ma",
+  "gameStats_noData": "Xibaaru yo mu na sinden",
+  "gameStats_versusDraws": "Nɔn naxee lan",
+  "gameStats_versusMatches": "Ɲɛlɛxi sɛbɛli nɔn mɔɔli birin ma",
+  "gameStats_trackingNotice": "Xasabi nɛɛnɛe sɛbɛma masaranyi yi keli yakɔsi ma siga a ra.",
+  "gameStats_spins": "Igirinyi",
+  "rouletteModeForFun": "Ɲɛlɛxi xa fe tun"
+}

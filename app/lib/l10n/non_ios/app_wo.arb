@@ -1,0 +1,73 @@
+{
+  "@@locale": "wo",
+  "achievementDescription_wombo_combo_bottoms_up": "Gisal ndigal yu naan yépp.",
+  "achievementDescription_wombo_combo_rulebook": "Gisal sart yépp.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Naanal ba jeex",
+  "achievementTitle_wombo_combo_rulebook": "Téereb sart yi ci Wombo Combo",
+  "boardModeNormal": "Bu biasa",
+  "boardModeWithAlcohol": "Ak sàngara",
+  "cellRuleTitle": "Sart",
+  "cheers": "Àndleen naan 🍻",
+  "communistRoundContent": "WÀLLU KOMINIS ☭, su kenn ci ñiy fo waree naan, ñépp dinañu naan",
+  "communistRoundTitle": "WÀLLU KOMINIS!",
+  "drinkActionTitle": "Naanleen!",
+  "drinkForEachMissing": "Naanal ci bu nekk bi nga gisul",
+  "drinkingRules": "Sarti naan",
+  "drinksHidalgos": "{count, plural, =1{NAANAL WEER 1} other{NAANAL WEER {count}}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{NAANAL 1 YOON} other{NAANAL {count} YOON}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Naanal!",
+  "everyoneDrinks": "Ñépp naanleen!",
+  "everyoneFinishesDrink": "Ñépp jeexalleen seen naan!",
+  "frikiQuestionPenalty": "Ku xamul lenn wala baamtu lenn lu ñu waxoon ba noppi, na jeexal sa naan",
+  "hidalgoCount": "{count, plural, =1{weer 1} other{weer {count}}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "Ekip bi ñàkk ndam li dina naan",
+  "preferenceExplanation": "Ñépp tontuleen, ñi gën a néew dañuy naan",
+  "selectedPlayerDrinks": "Fokat bi ñu tànn dina naan",
+  "sipCount": "{count, plural, =1{1 yoon} other{{count} yoon}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "Ñi mas koo def wala ñu def ko ci ñoom naanleen! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{DAAN NA WEER 1 NGIR JOXE} other{DAAN NA WEER {count} NGIR JOXE}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{DAAN NA 1 YOON NGIR JOXE} other{DAAN NA {count} YOON NGIR JOXE}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rouletteModeShots": "Shot yi"
+}

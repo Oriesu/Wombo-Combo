@@ -1,0 +1,589 @@
+{
+  "@@locale": "new",
+  "achievementDescription_christmas_list_switch": "क्रिसमसय् सान्ताया भिंम्ह व मभिंम्ह मचापिंया सूची दथुइ छम्ह कासामियात हिला।",
+  "achievementDescription_countdown_100": "लिपां गनेगु कासाया 100 गू चुनौती म्हसीका।",
+  "achievementDescription_countdown_300": "लिपां गनेगु कासाया 300 गू चुनौती म्हसीका।",
+  "achievementDescription_countdown_all": "लिपां गनेगु कासाया फुक्क चुनौती म्हसीका।",
+  "achievementDescription_daredevil_100": "100 गू चुनौती म्हसीका।",
+  "achievementDescription_daredevil_all": "फुक्क चुनौती म्हसीका।",
+  "achievementDescription_easter_eggs": "इस्टरय् सुलाः तःगु न्हय्गू खेँ माल।",
+  "achievementDescription_filthy_rich": "छकः हे 1,000 अङ्क तय।",
+  "achievementDescription_generic_321_played": "3, 2, 1...! कासा का।",
+  "achievementDescription_generic_all_played": "कासाया फुक्क विधि स्व।",
+  "achievementDescription_generic_impostor_played": "धोखा बिम्ह छकः कासा का।",
+  "achievementDescription_generic_most_likely_played": "सु दकसिबे? कासा का।",
+  "achievementDescription_generic_never_played": "जिं गुबलें नं मयाना कासा का।",
+  "achievementDescription_generic_teams_played": "पुचःया चुनौती कासा का।",
+  "achievementDescription_generic_terrible_played": "मभिं निर्णय कासा का।",
+  "achievementDescription_generic_truth_dare_played": "सत्य वा चुनौती कासा का।",
+  "achievementDescription_generic_versus_played": "Versus छकः कासा का।",
+  "achievementDescription_halloween_jokers": "निगू तासया बन्डलय् दुम्ह फुक्क प्यम्ह ह्यालोविन जोकर चायेका।",
+  "achievementDescription_horse_race_four_suits": "तासया प्यगू रङ्ग हरेकं जित या।",
+  "achievementDescription_horse_race_played": "घोडाया दौड सुरु या।",
+  "achievementDescription_impostor_100": "धोखा बिम्हय् साधारण कासामिया 100 गू फरक शब्द म्हसीका।",
+  "achievementDescription_impostor_all": "धोखा बिम्हय् साधारण कासामिया फुक्क शब्द म्हसीका।",
+  "achievementDescription_impostor_role_master": "धोखा बिम्हय् छम्ह हे कासामिं साधारण कासामि, धोखा बिम्ह व गुप्तचर जूयाः जित या।",
+  "achievementDescription_minigame_explorer": "ग्यालरीया फुक्क चिधं कासा का।",
+  "achievementDescription_most_likely_legend": "सु दकसिबे? या फुक्क प्रश्न म्हसीका।",
+  "achievementDescription_never_100": "जिं गुबलें नं मयाना या 100 गू वाक्य म्हसीका।",
+  "achievementDescription_never_300": "जिं गुबलें नं मयाना या 300 गू वाक्य म्हसीका।",
+  "achievementDescription_never_500": "जिं गुबलें नं मयाना या 500 गू वाक्य म्हसीका।",
+  "achievementDescription_never_all": "जिं गुबलें नं मयाना या फुक्क वाक्य म्हसीका।",
+  "achievementDescription_roulette_master_of_gambling": "रुलेटय् शून्यय् तयाःगु बाजी जित या।",
+  "achievementDescription_roulette_place_your_bets": "रुलेट छकः कासा का।",
+  "achievementDescription_team_challenge_champion": "पुचःया फुक्क चुनौती म्हसीका।",
+  "achievementDescription_terrible_decisions_expert": "फुक्क मभिं निर्णय म्हसीका।",
+  "achievementDescription_truth_seeker": "सत्यया फुक्क प्रश्न म्हसीका।",
+  "achievementDescription_wombo_combo_champion": "छगु Wombo Combo कासा क्वचा।",
+  "achievementDescription_wombo_combo_geek": "फुक्क गीक प्रश्न म्हसीका।",
+  "achievementEasterEgg": "सुलाः तःगु इस्टर खेँ",
+  "achievementsCount": "{total} मध्ये {completed} चायाः",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "achievementsLoadError": "प्रगति लोड याये मफु।",
+  "achievementsLocked": "बन्द जूगु",
+  "achievementsPlayUnavailable": "Google Play Games मदु। थन छिगु उपलब्धि स्वये फइ।",
+  "achievementsRefreshProgress": "प्रगति न्हु या",
+  "achievementsTitle": "उपलब्धि",
+  "achievementsUnlocked": "चायाःगु",
+  "achievementTitle_christmas_list_switch": "क्रिसमस: मभिंम्ह वा भिंम्ह?",
+  "achievementTitle_countdown_100": "3, 2, 1...!: न्हुम्ह कासामि",
+  "achievementTitle_countdown_300": "3, 2, 1...!: विशेषज्ञ",
+  "achievementTitle_countdown_all": "3, 2, 1...!: दिग्गज",
+  "achievementTitle_daredevil_100": "सत्य वा चुनौती: साहसी",
+  "achievementTitle_daredevil_all": "सत्य वा चुनौती: साहसी II",
+  "achievementTitle_easter_eggs": "इस्टर: खेँ मालेम्ह",
+  "achievementTitle_filthy_rich": "तसकं धनिम्ह",
+  "achievementTitle_generic_321_played": "3, 2, 1...!: लिपां गनेगु सुरु",
+  "achievementTitle_generic_all_played": "पार्टी विधि मालेम्ह",
+  "achievementTitle_generic_impostor_played": "धोखा बिम्ह: शंकाय्",
+  "achievementTitle_generic_most_likely_played": "सु दकसिबे?: न्हापाया छनोट",
+  "achievementTitle_generic_never_played": "जिं गुबलें नं मयाना: न्हापाया पालो",
+  "achievementTitle_generic_teams_played": "पुचःया चुनौती: पुचःया कासामि",
+  "achievementTitle_generic_terrible_played": "मभिं निर्णय: गाह्रो छनोट",
+  "achievementTitle_generic_truth_dare_played": "सत्य वा चुनौती: छिगु पालो",
+  "achievementTitle_generic_versus_played": "Versus: न्हापाया प्रतिस्पर्धा",
+  "achievementTitle_halloween_jokers": "प्रलयया प्यम्ह जोकर",
+  "achievementTitle_horse_race_four_suits": "घोडाया दौड: प्यगू रङ्ग",
+  "achievementTitle_horse_race_played": "घोडाया दौड: सुरु लाइन",
+  "achievementTitle_impostor_100": "धोखा बिम्ह: छलया विशेषज्ञ",
+  "achievementTitle_impostor_all": "धोखा बिम्ह: दिग्गज",
+  "achievementTitle_impostor_role_master": "फुक्क भूमिकाया विशेषज्ञ",
+  "achievementTitle_minigame_explorer": "चिधं कासाया खोजी",
+  "achievementTitle_most_likely_legend": "सु दकसिबे? या दिग्गज",
+  "achievementTitle_never_100": "जिं गुबलें नं मयाना: न्हुम्ह कासामि",
+  "achievementTitle_never_300": "जिं गुबलें नं मयाना: नियमित कासामि",
+  "achievementTitle_never_500": "जिं गुबलें नं मयाना: विशेषज्ञ",
+  "achievementTitle_never_all": "जिं गुबलें नं मयाना: दिग्गज",
+  "achievementTitle_roulette_master_of_gambling": "रुलेट: बाजीया विशेषज्ञ",
+  "achievementTitle_roulette_place_your_bets": "रुलेट: बाजी तय",
+  "achievementTitle_team_challenge_champion": "पुचःया चुनौतीया विजेता",
+  "achievementTitle_terrible_decisions_expert": "मभिं निर्णयया विशेषज्ञ",
+  "achievementTitle_truth_seeker": "सत्य वा चुनौती: सत्य मालेम्ह",
+  "achievementTitle_wombo_combo_champion": "Wombo Combo विजेता",
+  "achievementTitle_wombo_combo_geek": "Wombo Combo गीक",
+  "add": "थपा",
+  "addNamesHint": "नां थपा",
+  "addNamesUnlockModes": "मेगु विधि, चुनौती व प्रश्न चायेत कासामि थपा",
+  "adultWarning": "थ्व एपय् तःधं मनूया खँ व रक्सीया उल्लेख दु। थ्व तःधं मनूया निंतिं जक खः",
+  "appearanceApply": "लागू या",
+  "appearanceBlue": "वाउँ",
+  "appearanceButton": "बटन {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "appearanceDarkMode": "खिउँगु इन्टरफेस",
+  "appearanceEventInterface": "कार्यक्रमया इन्टरफेस",
+  "appearanceGreen": "हरियो",
+  "appearanceInvalidColor": "तुयु व हाकु रङ्ग मान्य मखु।",
+  "appearanceLightColor": "जः दुगु इन्टरफेसया रङ्ग",
+  "appearanceNormalOnly": "साधारण इन्टरफेसय् लागू जुइ; कार्यक्रमय् थःगु रङ्ग हे च्वनी।",
+  "appearanceRed": "ह्याउँ",
+  "appearanceTitle": "रूप",
+  "appStartupFailed": "Wombo Combo सुरु याये मफु।\n{error}",
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "back": "लिपा",
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "betOnWinningHorse": "गुम्ह घोडां जित याइ थें छन्त लागी वयात बाजी तय",
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "blueTeam": "वाउँ पुचः",
+  "bugReportAdditionalInfoHint": "छु जू? छं छु जुइ धकाः आशा याना?",
+  "bugReportAdditionalInfoLabel": "अप्वः जानकारी",
+  "bugReportCategoryFunctionality": "ज्या यायेगु विधि",
+  "bugReportCategoryOther": "मेगु",
+  "bugReportCategoryTranslation": "अनुवाद",
+  "bugReportDiagnosticsNote": "थौं स्क्रिनया प्राविधिक तथ्याङ्क थःसें हे दुहां वइ। कासामिपिंया नां मवइ।",
+  "bugReportSend": "रिपोर्ट छ्व",
+  "bugReportSendFailed": "रिपोर्ट छ्वये मफु",
+  "bugReportSendFailedCopied": "छ्वये मफु। रिपोर्ट क्लिपबोर्डय् नकल जू।",
+  "bugReportSending": "छ्वनाच्वंगु…",
+  "bugReportSent": "रिपोर्ट बांलाक छ्वना",
+  "bugReportTitle": "गल्ती धा",
+  "bugReportTypeLabel": "गल्तीया किसिम",
+  "cellChallengeTitle": "चुनौती",
+  "cellGeekQuestionTitle": "गीक प्रश्न",
+  "cellLabel": "कोठा:",
+  "cellNumber": "कोठा {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "हिलाःगु खँ थःसें हे सुरक्षित जुइ",
+  "choose": "ल्यः:",
+  "christmasGoodTeam": "भिंम्ह मचापिं",
+  "christmasNaughtyTeam": "मभिंम्ह मचापिं",
+  "congratulations": "भिन्तुना!",
+  "continueButton": "न्ह्यःने व",
+  "currentPlayers": "थौं कासामिपिं ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dareUpper": "चुनौती",
+  "deck": "तासया बन्डल",
+  "deckCards": "{count, plural, =0{0 गू तास} =1{1 गू तास} other{{count} गू तास}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "discards": "परित्याग याःगु तास",
+  "drawCard": "तास का",
+  "duplicateName": "थ्व नां न्हापां हे दु",
+  "empty": "खाली",
+  "enterName": "कृपया छगु नां च्व",
+  "everyoneWins": "फुक्कसिं जित याना!",
+  "firstPlayer": "न्हापाम्ह कासामि",
+  "fortuneWheel": "भाग्यया चक्का",
+  "game321Drink": "3, 2, 1...!",
+  "gameBoardNotConfigured": "गल्ती: बोर्ड तयार मखु",
+  "gameDrinkRoulette": "रुलेट",
+  "gameHorseRace": "घोडाया दौड",
+  "gameImpostor": "धोखा बिम्ह",
+  "gameMostLikely": "सु दकसिबे?",
+  "gameTerribleDecisions": "मभिं निर्णय",
+  "gameTruthDare": "सत्य वा चुनौती",
+  "gameWomboCombo": "Wombo Combo",
+  "gameYoNunca": "जिं गुबलें नं मयाना",
+  "homeWidgetFirstLaunch": "विजेट चालू यायेत एप छकः चा",
+  "horseRaceProgressA11y": "{suit}: {total} मध्ये चरण {position}",
+  "@horseRaceProgressA11y": {
+    "placeholders": {
+      "suit": {
+        "type": "String"
+      },
+      "position": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextAllImpostorsFound": "फुक्क धोखा बिम्हयात लुइंका!",
+  "impostorTextAtLeastThree": "कमसेकम स्वम्ह कासामि माः।",
+  "impostorTextBeginDiscussion": "खँल्हाबल्हा सुरु या",
+  "impostorTextChooseElimination": "सुयात पिहां हयेगु ल्यः। थःत हे भोट बिये मफु।",
+  "impostorTextConfirmVote": "भोट पक्का या",
+  "impostorTextDescribeWords": "शब्द सोझैं मधासे अर्थ धा। सुं धोखा बियाच्वंगु माल।",
+  "impostorTextEliminatedPlayer": "पिहां हयातःम्ह कासामि",
+  "impostorTextEveryonesRoles": "फुक्कसिगु भूमिका",
+  "impostorTextFinishRevealRoles": "क्वचा व भूमिका चायेका",
+  "impostorTextFirstToSpeak": "न्हापां खँ ल्हाम्ह",
+  "impostorTextGameOver": "कासा क्वचाल",
+  "impostorTextHideCard": "तास सुला",
+  "impostorTextImpostor": "धोखा बिम्ह",
+  "impostorTextImpostorCard": "छ धोखा बिम्ह खः। सुयात नं म्हसीके मबियू!",
+  "@impostorTextImpostorCard": {
+    "description": "Social deduction / bluffing game: the impostor must avoid being recognized by other players. 'Blend in' means act inconspicuously, not physically mix substances."
+  },
+  "impostorTextImpostorCounter": "धोखा बिम्हपिं (शब्द मदु)",
+  "impostorTextImpostorsWin": "धोखा बिम्हपिंया संख्या लिपा दुम्ह कासामि थें वा अप्वः दु।",
+  "impostorTextKeyWords": "मुख्य शब्द",
+  "impostorTextKeyWordsInfo": "हरेक निम्ह साधारण कासामिया निंतिं दकले अप्वः छगु मुख्य शब्द (स्वगू तक)। शब्द बाकेगु खः: हरेक कासामियात छगु जक तास दइ।",
+  "impostorTextManualVotingInfo": "भोट गथे बिइ धकाः थःसें हे निर्णय या। एपं थ्व भोट संकलन मयाइ।",
+  "impostorTextMultipleRounds": "भोटया अप्वः पालो",
+  "impostorTextMultipleRoundsInfo": "फुक्क धोखा बिम्ह लुइंकाये वा वयागु संख्या मेपिं कासामिपिं थें जुइ तक हानं या।",
+  "impostorTextNewGame": "न्हु कासा",
+  "impostorTextNextPlayer": "लिपाया कासामि",
+  "impostorTextNextRound": "लिपाया पालो",
+  "impostorTextPassTo": "बियू",
+  "impostorTextPassVoter": "भोट बिम्हयात फोन बियू। वं ल्यःगु खँ मेपिन्सं मस्वयेमा।",
+  "impostorTextPlayerCount": "{count} म्ह कासामि",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRegular": "साधारण",
+  "impostorTextRevealCard": "तास चायेका",
+  "impostorTextRoleLimits": "धोखा बिम्हपिं: कासामि आधा स्वयां कम। धोखा बिम्ह व गुप्तचर दक्व: आधा स्वयां अप्वः मजुइमा।",
+  "impostorTextRoleValue": "भूमिका: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextRoundNumber": "पालो {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextSecretCard": "छिगु गुप्त तास",
+  "impostorTextSecretVoting": "गुप्त भोट",
+  "impostorTextSecretVotingInfo": "हरेक कासामिं सुले भोट बिइ।",
+  "impostorTextSeeFinalResult": "दकले लिपाया नतिजा स्व",
+  "impostorTextSetUpGame": "कासा तयार या",
+  "impostorTextShowCandidates": "उम्मेदवार क्यन",
+  "impostorTextStartError": "कासा सुरु याये मफु। सेटिङ स्व।",
+  "impostorTextStartGame": "कासा सुरु या",
+  "impostorTextStartSecretVoting": "गुप्त भोट सुरु या",
+  "impostorTextTimeToGiveClues": "सङ्केत बियेगु ई!",
+  "impostorTextUndercover": "गुप्तचर",
+  "impostorTextUndercoverCounter": "गुप्तचर (मिलःगु शब्द)",
+  "impostorTextUndercoverInfo": "गुप्तचरं मेगु शब्द खनी व थःगु भूमिका मनास।",
+  "impostorTextVoteAgain": "निकः भोट बियू",
+  "impostorTextVotesCount": "{count} भोट",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingComplete": "भोट क्वचाल।",
+  "impostorTextVotingResults": "भोटया नतिजा",
+  "impostorTextVotingTie": "बराबर: सुं नं पिहां मव।",
+  "lastPlayer": "दकले लिपाम्ह कासामि",
+  "managePlayers": "कासामिपिं व्यवस्थापन या",
+  "managePlayersButton": "कासामिपिं व्यवस्थापन या",
+  "manageTeam": "पुचः व्यवस्थापन या",
+  "mostLikelyUpper": "सु दकसिबे?",
+  "myBets": "जिगु बाजी:",
+  "nameTooLong": "नां 15 अक्षर स्वयां अप्वः मजुइमा",
+  "next": "न्ह्यःने",
+  "nextChallenge": "लिपाया चुनौती",
+  "nextPlayer": "लिपाया कासामि",
+  "noBetsYet": "आः तक बाजी मदु",
+  "noChanges": "हिलाबु मदु",
+  "placeYourBets": "थःगु बाजी तय!",
+  "playAgain": "निकः कासा का",
+  "playerNameHint": "कासामिया नां",
+  "playersLabel": "कासामिपिं:",
+  "playersReady": "{count, plural, =1{1 म्ह कासामि तयार खः} other{{count} म्ह कासामि तयार खः}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playerWon": "{player} नं कासा जित याना",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "preferenceTitle": "छन्त छु दकले यः?",
+  "previous": "न्हापाया",
+  "privacyOptionsTooltip": "गोपनीयताया विकल्प",
+  "raceAboutToStart": "दौड सुरु जुइगु बेला जू!",
+  "redTeam": "ह्याउँ पुचः",
+  "rewardShop_balance": "बांकी धेबा",
+  "rewardShop_billiards": "बिलियर्डया बः",
+  "rewardShop_bowling": "बलिङया पिन",
+  "rewardShop_bunny": "इस्टर खरायो",
+  "rewardShop_buy": "न्या",
+  "rewardShop_can": "सोडाया टिन",
+  "rewardShop_controller": "कासाया कन्ट्रोलर",
+  "rewardShop_dart": "डार्ट",
+  "rewardShop_disco": "डिस्को बः",
+  "rewardShop_fortuneWheel": "भाग्यया चक्का",
+  "rewardShop_gift": "सान्ता क्लाज",
+  "rewardShop_glass": "खाली गिलास",
+  "rewardShop_heel": "थाहां कुर्कुच्चाया जुत्ता",
+  "rewardShop_horse": "घोडा",
+  "rewardShop_ice": "बरफया टुक्रा",
+  "rewardShop_images": "कासामिपिंया आइकन",
+  "rewardShop_impostor": "धोखा बिम्ह",
+  "rewardShop_joker": "जोकर",
+  "rewardShop_linkedPlayers": "कासामिपिं जोडा",
+  "rewardShop_manualIcons": "कासामिपिंया आइकन ल्यः",
+  "rewardShop_nextRefresh": "{time} लिपा न्हु जुइ",
+  "rewardShop_phone": "फोन",
+  "rewardShop_pumpkin": "फसि",
+  "rewardShop_soda": "सोडाया बोतल",
+  "rewardShop_title": "इनामया पसल",
+  "rouletteBlack": "हाकु",
+  "rouletteBlackUpper": "हाकु",
+  "rouletteColorResult": "रङ्ग: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "rouletteColumnOne": "कलम 1",
+  "rouletteColumnThree": "कलम 3",
+  "rouletteColumnTwo": "कलम 2",
+  "rouletteEven": "जोर",
+  "rouletteEvenUpper": "जोर",
+  "rouletteFirstDozen": "न्हापाया 12",
+  "rouletteGreen": "हरियो",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteOdd": "बिजोर",
+  "rouletteOddUpper": "बिजोर",
+  "roulettePayoutTwoToOne": "2 या सट्टा 1",
+  "rouletteRed": "ह्याउँ",
+  "rouletteRedUpper": "ह्याउँ",
+  "rouletteResult": "रुलेटया नतिजा",
+  "rouletteSecondDozen": "निगू 12",
+  "rouletteThirdDozen": "स्वगू 12",
+  "secondsRemaining": "सेकेन्ड च्वंगु",
+  "skipTimer": "टाइमर छ्व",
+  "spinRoulette": "रुलेट घुराके",
+  "startRace": "दौड सुरु या",
+  "startTimer": "टाइमर सुरु या",
+  "suitBastos": "लकं",
+  "suitCopas": "खोला",
+  "suitEspadas": "तरवार",
+  "suitOros": "सिक्का",
+  "supportLicenses": "Wombo Combo या बारेय्",
+  "supportOnlineProjects": "जिगु परियोजना अनलाइन तयेत छं मदत याये फइ!",
+  "supportOpenLinkFailed": "लिङ्क चाये मफु।",
+  "supportOtherProjects": "मेगु परियोजना",
+  "supportProjectTooltip": "परियोजनायात मदत या",
+  "tapAnywhereToContinue": "न्ह्यःने वयेत गुगु थासय् नं थिच",
+  "tapDiceToRoll": "पासा छ्वयेत\nथिच",
+  "tapToSkip": "छ्वयेत थिच",
+  "teams": "पुचः",
+  "thanksForPlaying": "Wombo Combo कासाया निंतिं सुभाय्!",
+  "timeUp": "ई क्वचाल!",
+  "truthTitle": "सत्य",
+  "truthUpper": "सत्य",
+  "turnOf": "पालो:",
+  "versusTextArmWrestle": "ल्हाःया कुस्ती",
+  "versusTextArmWrestleInfo": "छिगु ल्हाःया कुइना बँलाःगु टेबुलय् तय, ल्हाः ज्यना अले मेम्ह कासामिया ल्हाः क्वहां याके प्रयास या। दुखासां तुरुन्त रोकय् या।",
+  "versusTextBetPrompt": "सुं जित याइ थें छन्त लागी? बाजी तय!",
+  "versusTextBlackjack": "ब्ल्याकज्याक",
+  "versusTextBlackjackHit": "तास का",
+  "versusTextBlackjackInfo": "हरेक कासामियात निगू तास दइ। मेगु तास का वा रोकय् या। 21 स्वयां अप्वः मजूसे दकले अप्वः अङ्क दुम्हं जित याइ।",
+  "minigamesTitle": "चिधं कासा",
+  "versusTextConnectFour": "प्यगू छगु रेखाय्",
+  "versusTextConnectFourInfo": "छगु गोटी कलम छखु दुने छ्व। जित यायेत प्यगू गोटी छगु रेखाय् आडा, ठाडो वा छड्के तय।",
+  "versusTextSlidingTicTacToe": "सारयेगु टिक ट्याक टो",
+  "versusTextSlidingTicTacToeInfo": "हरेकं स्वगू गोटी तय, अले हरेकं न्यागू चाल तक का। थःगु छगु गोटी खाली कोठाय् सारा। स्वगू छगु रेखाय् जूसां जित जुइ। मजूसां हरेकया च्यागू पालो लिपा बराबर जुइ।",
+  "versusTextSelectPiece": "गोटी ल्यः",
+  "versusTextSelectDestination": "खाली कोठा ल्यः",
+  "versusTextBrisca": "ब्रिस्का",
+  "versusTextBriscaInfo": "हरेकया स्वगू तास, स्वगू पालो। दकले तःधंगु ट्रम्पं जित याइ वा सुरु रङ्गया दकले तःधंगु तासं जित याइ। जित यानाम्हं लिपाया पालो सुरु याइ।\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. दकले अप्वः पालो जित यानाम्हं जित याइ।",
+  "versusTextBriscaTrump": "ट्रम्प",
+  "versusTextBriscaShowHand": "जिगु तास क्यन",
+  "versusTextBriscaNextTrick": "लिपाया पालो",
+  "versusTextSecretSum": "गुप्त जोड",
+  "versusTextSecretSumInfo": "हरेक कासामिं सुले 1 न्ह्यः 3 तक नम्बर ल्यइ व निगू नम्बरया जोड 2 न्ह्यः 6 तक अनुमान याइ। दकले नजिक अनुमान यानाम्हं जित याइ। दूरी बराबर जूसां बराबर।",
+  "versusTextSecretNumber": "गुप्त नम्बर",
+  "versusTextTotalGuess": "जोड अनुमान या",
+  "versusTextConfirmChoice": "पक्का या",
+  "versusTextBlackjackStand": "रोकय् या",
+  "versusTextBoardMatch": "---- व ---- **** य् आमनेसामने कासा काइ",
+  "versusTextCard": "तास",
+  "versusTextCardMatch": "मिलःगु तास",
+  "versusTextCardMatchCorrect": "ठीक! +1",
+  "versusTextCardMatchFalse": "गलत! -1",
+  "versusTextCardMatchInfo": "20 सेकेन्ड निगू तास स्व। निगूया मान बराबर जुइबलय् मेम्ह कासामि स्वयां न्हापां थःगु बटन थिच। न्हापाया ठीक थिचाःसा 1 अङ्क दइ; फरक मानय् थिचाःसा 1 अङ्क मना। दकले अप्वः अङ्क दुम्हं जित याइ।",
+  "versusTextCardMatchRound": "जोर",
+  "versusTextCardMatchTap": "मिलः!",
+  "versusTextCardRank": "मान",
+  "versusTextCell": "कोठा",
+  "versusTextClockPass": "फोन बियू",
+  "versusTextClockRunning": "ई सुलाः तःगु खः। न्या सेकेन्डया दकले नजिक रोकय् या।",
+  "versusTextClockStart": "टाइमर सुरु या",
+  "versusTextClockStop": "रोकय् या!",
+  "versusTextClockTarget": "लक्ष्य: 5.000 s",
+  "versusTextClover": "क्लोभर",
+  "versusTextCoin": "सिक्का",
+  "versusTextCrown": "मुकुट",
+  "versusTextDanceDuel": "प्याखं प्रतिस्पर्धा",
+  "versusTextDanceDuelInfo": "निम्हसिं पुचःं ल्यःगु मे वा तालय् 20 सेकेन्ड प्याखं का। मेपिन्सं जित याइम्ह ल्यइ।",
+  "versusTextDiamond": "हीरा",
+  "versusTextDiceDuel": "पासा प्रतिस्पर्धा",
+  "versusTextDiceDuelInfo": "हरेक कासामिं छगु पासा छ्वइ। दकले अप्वः नम्बरं जित याइ; बराबर नम्बर जूसां बराबर।",
+  "versusTextDiceRoll": "पासा छ्व",
+  "versusTextDraw": "बराबर!",
+  "versusTextEmptyCell": "खाली",
+  "versusTextFaceDown": "ख्वाः क्वहां",
+  "versusTextFashionShow": "क्याटवाक प्रतिस्पर्धा",
+  "versusTextFashionShowInfo": "पालें पालें थःगु दकले न्हु ढंगया क्याटवाक या। हरेकया 20 सेकेन्ड दु। पुचःं दकले भिं क्याटवाकयात भोट बिइ।",
+  "versusTextFlexibilityDuel": "लचिलो प्रतिस्पर्धा",
+  "versusTextFlexibilityDuelInfo": "पलाः सिधा तयाः दना व तुतिंया लिपि छुये प्रयास या। पलाः मख्वाले दकले तापाः वयेम्हं जित याइ। जबरदस्ती मया।",
+  "versusTextFloorRaceDuel": "भुइँया दौड",
+  "versusTextFloorRaceDuelInfo": "खाली व सुरक्षित भुइँय् निगू तुतिं दक्व तयाः व ल्हाः म्हया पाखे तयाः निम्हसिं द्या। मदनाः नजिक सहमति याःगु लक्ष्य रेखा तक दौड या। असजिलो जूसां रोकय् या।",
+  "versusTextHeart": "नुगः",
+  "versusTextHigher": "अप्वः",
+  "versusTextHigherContinue": "लिपाया तास",
+  "versusTextHigherCorrect": "ठीक!",
+  "versusTextHigherLower": "अप्वः वा कम",
+  "versusTextHigherLowerInfo": "पालें पालें फोन बिया। हरेक कासामिं न्याकः लिपाया तास अप्वः वा कम जुइ धकाः अनुमान याइ। एक्का दकले तःधंगु खः; दकले अप्वः ठीक अनुमान यानाम्हं जित याइ।",
+  "versusTextHigherPass": "फोन बियू",
+  "versusTextHigherProgress": "अनुमान",
+  "versusTextHigherReady": "जिगु तास क्यन",
+  "versusTextHigherWrong": "ठीक मखु!",
+  "versusTextHighFive": "छिटो प्रतिक्रिया प्रतिस्पर्धा",
+  "versusTextHighFiveInfo": "ल्हाः न्ह्यःने तय। हरेक कासामियात मेम्हं थःगु ल्हाः लिपा काये न्ह्यःने छुये स्वकः प्रयास दइ। हरेक प्रयास लिपा भूमिका हिला।",
+  "versusTextJokeDuel": "मभिं जोक प्रतिस्पर्धा",
+  "versusTextJokeDuelInfo": "पालें पालें मन्हेसं हँसाकेगु जोक धा। दकले न्हापां म्हेम्हं हार जुइ। सुनां नं मन्हेसां पुचःं दकले हँसाकेम्ह ल्यइ।",
+  "versusTextLightFalseStart": "गलत सुरु",
+  "versusTextLightFinished": "क्वचाल",
+  "versusTextLightNoReaction": "प्रतिक्रिया मदु",
+  "versusTextLightNow": "व!",
+  "versusTextLightPress": "थिच!",
+  "versusTextLightWait": "न्याः",
+  "versusTextLower": "कम",
+  "versusTextMatched": "मिलःगु",
+  "versusTextMemory": "लुमन्ति",
+  "versusTextMemoryInfo": "मिलःगु जोर माल। जोर लुइंकासां छगु मेगु पालो दइ।",
+  "versusTextObjectFlirtDuel": "वस्तु आकर्षण प्रतिस्पर्धा",
+  "versusTextObjectFlirtDuelInfo": "हरेक कासामिं ज्या मदुगु छगु वस्तुयात जस्तै बत्ती वा फ्वंगायात मजाकिया न्हु प्रशंसा या। पुचःं दकले हँसाकेगु प्रस्तुतियात भोट बिइ।",
+  "versusTextOddsEvens": "बिजोर वा जोर",
+  "versusTextOddsEvensInfo": "बिजोर वा जोर ल्यः, अले निम्हसिं छकः हे 0 न्ह्यः 5 तक लिपि क्यन। गुम्हं जित याइ धकाः ल्यात।",
+  "versusTextParanormalStoryDuel": "अलौकिक कथा",
+  "versusTextParanormalStoryDuelInfo": "हरेक कासामिं थःगु दकले अचम्म अलौकिक वा रहस्यमय कथा धा। पुचःं दकले प्रभावशाली कथायात भोट बिइ।",
+  "versusTextPerfectTimer": "ठीक स्टपवाच",
+  "versusTextPerfectTimerInfo": "हरेक कासामिं सुले सुलाःगु स्टपवाच 5.000 सेकेन्डया दकले नजिक रोकय् याइ। पालें पालें फोन बिया। दकले नजिक वयेम्हं जित याइ।",
+  "versusTextPoker": "5 गू तासया पोकर",
+  "versusTextPokerDraw": "थःगु तास पक्का या",
+  "versusTextPokerIntro": "हरेक कासामियात न्यागू तास दइ व स्वगू तक हिले फइ। दकले भिं तासं जित याइ। पालें पालें फोन बिया।",
+  "versusTextPokerPass": "नां धाःम्ह कासामियात फोन बिया। वं जक थःगु तास स्वयेमा।",
+  "versusTextPokerReveal": "जिगु तास चायेका",
+  "versusTextPokerSelection": "हिलेगु निंतिं स्वगू तक तास ल्यः वा न्यागू हे तय।",
+  "versusTextPong": "रेट्रो पङ",
+  "versusTextPongField": "ठाडो पङ। थाहां वा क्वहां र्‍याकेट आडा सारा।",
+  "versusTextPongInfo": "हरेक कासामिं फोनया थःगु पाखे र्‍याकेट नियन्त्रण याइ। न्हापां 3 अङ्क दुम्हं जित याइ।",
+  "versusTextPrecision": "ठीक निशाना",
+  "versusTextPrecisionAttempt": "प्रयास",
+  "versusTextPrecisionInfo": "निम्हसिं थःगु चलय् जूगु सङ्केत दथुइ दकले नजिक रोकय् या। हरेकया 3 प्रयास व जम्मा 15 सेकेन्ड दु। हरेक प्रयासय् 100 अङ्क तक दइ; दकले अप्वः जम्मां जित याइ।",
+  "versusTextPrecisionLast": "दकले लिपाया प्रयास",
+  "versusTextPrecisionPoints": "अङ्क",
+  "versusTextPrecisionStop": "रोकय् या!",
+  "versusTextPrecisionTarget": "चलय् जूगु सङ्केत दथुइ रोकय् या",
+  "versusTextPushUpDuel": "पुस अप प्रतिस्पर्धा",
+  "versusTextPushUpDuelInfo": "निम्हसिं 20 सेकेन्डय् गुलि सकं नियन्त्रित पुस अप या। ठीक पूरा याःगु जक ल्यात; दकले अप्वः संख्या जित जुइ। दुखासां रोकय् या।",
+  "versusTextRockPaper": "ल्वहं, कागत, कैँची",
+  "versusTextRockPaperInfo": "स्व तक ल्याःसा निम्हसिं ल्वहं, कागत वा कैँची क्यन। स्वगू पालो मध्ये निगू जित यानाम्हं जित याइ।",
+  "versusTextSpade": "पिक",
+  "versusTextSquatDuel": "स्क्वाट प्रतिस्पर्धा",
+  "versusTextSquatDuelInfo": "निम्हसिं 20 सेकेन्डय् गुलि सकं नियन्त्रित स्क्वाट या। ठीक पूरा याःगु जक ल्यात; दकले अप्वः संख्या जित जुइ। दुखासां रोकय् या।",
+  "versusTextStaring": "मिखा स्वयेगु प्रतिस्पर्धा",
+  "versusTextStaringInfo": "छम्हं मेम्हया मिखाय् स्व। दकले न्हापां मिखा झिम्केम्ह वा म्हेम्हं हार जुइ।",
+  "versusTextStart": "सुरु या",
+  "versusTextTap": "थिच!",
+  "versusTextTapRace": "थिचेगु दौड",
+  "versusTextTapRaceInfo": "निम्ह कासामिं 10 सेकेन्ड थःगु बटन गुलि छिटो फइ उगु हे थिच। दकले अप्वः अङ्क दुम्हं जित याइ।",
+  "versusTextThumbWar": "तःधंगु लिपिया कुस्ती",
+  "versusTextThumbWarInfo": "ल्हाः ज्यना व मेम्ह कासामिया तःधंगु लिपि स्व सेकेन्ड क्वहां तयेगु प्रयास या।",
+  "versusTextTicTacToe": "टिक ट्याक टो",
+  "versusTextTicTacToeInfo": "पालें पालें कासा का। जित यायेत स्वगू गोटी छगु रेखाय् तय।",
+  "versusTextTrafficLight": "ट्राफिक बत्ती",
+  "versusTextTrafficLightInfo": "हरियो जुइ तक न्याः, अले थःगु बटन थिच। ह्याउँ दुबलय् थिचाःसा गलत सुरु व हार जुइ। दकले छिटो प्रतिक्रिया बिम्हं जित याइ।",
+  "versusTextTurn": "पालो:",
+  "versusTextTwerkDuel": "ट्वर्क प्रतिस्पर्धा",
+  "versusTextTwerkDuelInfo": "निम्ह कासामिं छिधं ट्वर्क प्याखं का। पुचःं दकले न्हु प्रस्तुतियात भोट बिइ; भाग काये अनिवार्य मखु।",
+  "versusTextVersus": "Versus",
+  "versusTextVs": "VS",
+  "versusTextWanted": "Wanted",
+  "versusTextWantedFind": "माल",
+  "versusTextWantedInfo": "थःगु थाय् 35 गू चलय् जूगु चित्र मध्ये मिलःगु 3 गू आइकन माल। दकले न्हापां स्वगू हे लुइंकेम्हं जित याइ। 20 सेकेन्ड लिपा दकले अप्वः अङ्क जित; बराबर अङ्क जूसां बराबर।",
+  "versusTextWins": "जित याना!",
+  "volumeTooltip": "सःया मात्रा",
+  "wait": "न्याः...",
+  "webLoadGamesFailed": "कासा लोड याये मफु। छिगु जडान स्व।",
+  "whatDoYouPreferUpper": "छन्त छु दकले यः?",
+  "yoNuncaUpper": "जिं गुबलें नं मयाना",
+  "rewardShop_reorderPlayers": "कासामिपिंया क्रम हिला",
+  "rewardShop_statistics": "कासाया तथ्याङ्क",
+  "rewardShop_bottleGame": "बोतल घुराके",
+  "rewardShop_playTime": "कासा कायेगु ई",
+  "rewardShop_features": "सुविधा",
+  "gameStats_progress": "कासाया प्रगति",
+  "gameStats_activity": "जिं गुलि कासा काना?",
+  "gameStats_time": "ई",
+  "gameStats_totalTime": "जम्मा ई",
+  "gameStats_prompts": "प्रश्न व चुनौती",
+  "gameStats_gamesAndSpins": "कासा व घुराइ",
+  "gameStats_boardSpaces": "बोर्डया कोठा",
+  "gameStats_group": "जिगु पुचः",
+  "gameStats_groupSize": "पुचःया संख्या",
+  "gameStats_groupPlayers": "छ सु नापं कासा काइ?",
+  "gameStats_averagePlayers": "कासामिपिंया औसत",
+  "gameStats_noData": "आः तक तथ्याङ्क मदु",
+  "gameStats_versusDraws": "Versus या बराबर",
+  "gameStats_versusMatches": "Versus विधि कथं कासा",
+  "gameStats_trackingNotice": "न्हु गणना थ्व अपडेटनिसें च्वनी।",
+  "gameStats_spins": "घुराइ",
+  "rouletteModeForFun": "मजाया निंतिं"
+}

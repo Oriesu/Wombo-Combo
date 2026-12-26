@@ -1,0 +1,589 @@
+{
+  "@@locale": "mos",
+  "achievementDescription_christmas_list_switch": "Noel wakatã, yɩk reemda a ye Noel ba wã kamb sõma yʋy pʋgẽ n kẽ kamb sẽn pa sõm ye yʋy pʋgẽ, wall lebg n maand a to.",
+  "achievementDescription_countdown_100": "Yã sokdse 100 3, 2, 1...! wã pʋgẽ.",
+  "achievementDescription_countdown_300": "Yã sokdse 300 3, 2, 1...! wã pʋgẽ.",
+  "achievementDescription_countdown_all": "Yã sokdse fãa 3, 2, 1...! wã pʋgẽ.",
+  "achievementDescription_daredevil_100": "Yã reem tʋʋma 100.",
+  "achievementDescription_daredevil_all": "Yã reem tʋʋma fãa.",
+  "achievementDescription_easter_eggs": "Bao noaag gell a yopoe sẽn solg Pâques wã wakat n yã fãa.",
+  "achievementDescription_filthy_rich": "Tara põẽ 1 000 wakat a yembre.",
+  "achievementDescription_generic_321_played": "Maana reem 3, 2, 1...!",
+  "achievementDescription_generic_all_played": "Maka reema buudu fãa.",
+  "achievementDescription_generic_impostor_played": "Maana Tʋdga reem yoor a ye.",
+  "achievementDescription_generic_most_likely_played": "Maana Ned bʋg la a yɩɩda? reem.",
+  "achievementDescription_generic_never_played": "Maana Mam pʋ nan maan abada ye reem.",
+  "achievementDescription_generic_teams_played": "Maana reem tʋʋm sull rãmba.",
+  "achievementDescription_generic_terrible_played": "Maana yãkr toog reem.",
+  "achievementDescription_generic_truth_dare_played": "Maana Sid wall reem tʋʋm.",
+  "achievementDescription_generic_versus_played": "Maana taab tõogre yoor a ye.",
+  "achievementDescription_halloween_jokers": "Wilg Halloween joker a naas fãa kart sull a yiibã pʋgẽ.",
+  "achievementDescription_horse_race_four_suits": "Tõoge kart buudu a naasã buud fãa a daar.",
+  "achievementDescription_horse_race_played": "Sɩnge wed-moos zoe-reem.",
+  "achievementDescription_impostor_100": "Yã goam 100 sẽn pa wa taab ye Tʋdga reemã pʋgẽ reemdba yʋy sõma.",
+  "achievementDescription_impostor_all": "Yã goam fãa Tʋdga reemã pʋgẽ reemdba yʋy sõma.",
+  "achievementDescription_impostor_role_master": "Tʋdga reemã pʋgẽ, tõoge wa reemda sẽn ka solg ye, tʋdga la sokd solga ne reemd ned a yembr yĩnga.",
+  "achievementDescription_minigame_explorer": "Maana reem bila nins fãa sẽn be listã pʋgẽ.",
+  "achievementDescription_most_likely_legend": "Yã Ned bʋg la a yɩɩda? sokdse fãa.",
+  "achievementDescription_never_100": "Yã Mam pʋ nan maan abada ye goam 100.",
+  "achievementDescription_never_300": "Yã Mam pʋ nan maan abada ye goam 300.",
+  "achievementDescription_never_500": "Yã Mam pʋ nan maan abada ye goam 500.",
+  "achievementDescription_never_all": "Yã Mam pʋ nan maan abada ye goam fãa.",
+  "achievementDescription_roulette_master_of_gambling": "Tõoge rʋlɛɛt pari zero zug.",
+  "achievementDescription_roulette_place_your_bets": "Maana rʋlɛɛt yoor a ye.",
+  "achievementDescription_team_challenge_champion": "Yã reem tʋʋm sull rãmba fãa.",
+  "achievementDescription_terrible_decisions_expert": "Yã yãkr toog fãa.",
+  "achievementDescription_truth_seeker": "Yã sid sokdse fãa.",
+  "achievementDescription_wombo_combo_champion": "Sa Wombo Combo reem a yembre.",
+  "achievementDescription_wombo_combo_geek": "Yã bãngre sokdse fãa.",
+  "achievementEasterEgg": "Pâques gell sẽn solg",
+  "achievementsCount": "{total} pʋgẽ {completed} pʋɩ",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "achievementsLoadError": "B pʋ tõog n yã sẽn kẽnd taoore ye.",
+  "achievementsLocked": "A lobgame",
+  "achievementsPlayUnavailable": "Google Play Games ka be ye. Fo tõe n ges fu tõogre wã ka.",
+  "achievementsRefreshProgress": "Leb-n-maan kẽnd taoore paalg",
+  "achievementsTitle": "Tõogre",
+  "achievementsUnlocked": "A pʋɩ",
+  "achievementTitle_christmas_list_switch": "Noel: Bi-sõngo wall bi-beedo?",
+  "achievementTitle_countdown_100": "3, 2, 1...!: Reemda paalga",
+  "achievementTitle_countdown_300": "3, 2, 1...!: Bãngda",
+  "achievementTitle_countdown_all": "3, 2, 1...!: Yʋʋr kãsenga",
+  "achievementTitle_daredevil_100": "Sid wall reem tʋʋm: Sũ-kẽema",
+  "achievementTitle_daredevil_all": "Sid wall reem tʋʋm: Sũ-kẽema II",
+  "achievementTitle_easter_eggs": "Pâques: Noaag gell baooda",
+  "achievementTitle_filthy_rich": "Arzɛk soaba",
+  "achievementTitle_generic_321_played": "3, 2, 1...!: Sõdg sɩnga",
+  "achievementTitle_generic_all_played": "Reema buud baooda",
+  "achievementTitle_generic_impostor_played": "Tʋdga: Sikr be a zug",
+  "achievementTitle_generic_most_likely_played": "Ned bʋg la a yɩɩda?: Yãkr sɩngre",
+  "achievementTitle_generic_never_played": "Mam pʋ nan maan abada ye: Loɛɛg sɩngre",
+  "achievementTitle_generic_teams_played": "Reem tʋʋm sull rãmba: Sull reemda",
+  "achievementTitle_generic_terrible_played": "Yãkr toog: Yãkr toogo",
+  "achievementTitle_generic_truth_dare_played": "Sid wall reem tʋʋm: Fo loɛɛgo",
+  "achievementTitle_generic_versus_played": "Taab tõogre: Taab tõog sɩngre",
+  "achievementTitle_halloween_jokers": "Dũniyã baasg joker a naase",
+  "achievementTitle_horse_race_four_suits": "Wed-moos zoe-reem: Kart buud a naase",
+  "achievementTitle_horse_race_played": "Wed-moos zoe-reem: Sɩngre zĩiga",
+  "achievementTitle_impostor_100": "Tʋdga: Tʋdgr bãngda",
+  "achievementTitle_impostor_all": "Tʋdga: Yʋʋr kãsenga",
+  "achievementTitle_impostor_role_master": "Tʋʋm fãa bãngda",
+  "achievementTitle_minigame_explorer": "Reem bila baooda",
+  "achievementTitle_most_likely_legend": "Ned bʋg la a yɩɩda? Yʋʋr kãsenga",
+  "achievementTitle_never_100": "Mam pʋ nan maan abada ye: Reemda paalga",
+  "achievementTitle_never_300": "Mam pʋ nan maan abada ye: Reemda sẽn pʋd n reemd",
+  "achievementTitle_never_500": "Mam pʋ nan maan abada ye: Bãngda",
+  "achievementTitle_never_all": "Mam pʋ nan maan abada ye: Yʋʋr kãsenga",
+  "achievementTitle_roulette_master_of_gambling": "Rʋlɛɛt: Pari bãngda",
+  "achievementTitle_roulette_place_your_bets": "Rʋlɛɛt: Maan-y pari",
+  "achievementTitle_team_challenge_champion": "Reem tʋʋm sull rãmb tõogda",
+  "achievementTitle_terrible_decisions_expert": "Yãkr toog bãngda",
+  "achievementTitle_truth_seeker": "Sid wall reem tʋʋm: Sid baooda",
+  "achievementTitle_wombo_combo_champion": "Wombo Combo tõogda",
+  "achievementTitle_wombo_combo_geek": "Wombo Combo bãngda",
+  "add": "Puk",
+  "addNamesHint": "Puk yʋya",
+  "addNamesUnlockModes": "Puk reemdba tɩ reem buudu, reem tʋʋma la sokdse a taab pʋɩ",
+  "adultWarning": "Aplikasɩyõ kãnga tara nin-kẽemã goam la rãam yel-bʋna. Nin-kẽemã bala so",
+  "appearanceApply": "Maan",
+  "appearanceBlue": "Bulũ",
+  "appearanceButton": "Butõ {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "appearanceDarkMode": "Nin-gesg sẽn zɩɩ",
+  "appearanceEventInterface": "Tẽeb wakat nin-gesgo",
+  "appearanceGreen": "Kẽega",
+  "appearanceInvalidColor": "B pa kõ sor tɩ b yã pɛɛlgo la sablg ye.",
+  "appearanceLightColor": "Nin-gesg sẽn vẽeneg bũmb vẽenem",
+  "appearanceNormalOnly": "A tʋmda nin-gesg sãnda pʋgẽ bala; tẽeb wakatã basd b vẽenem.",
+  "appearanceRed": "Miuugu",
+  "appearanceTitle": "Nin-gesgo",
+  "appStartupFailed": "B pʋ tõog n sɩng Wombo Combo ye.\n{error}",
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "back": "Lebg",
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "betOnWinningHorse": "Maan pari wed-moaag ning fo sẽn tags t'a na n tõogã zug",
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "blueTeam": "Bulũ sulli",
+  "bugReportAdditionalInfoHint": "Bõe la maan? Fo tags tɩ bõe na n maan?",
+  "bugReportAdditionalInfoLabel": "Kibay a taab",
+  "bugReportCategoryFunctionality": "Tʋʋm manesem",
+  "bugReportCategoryOther": "A to",
+  "bugReportCategoryTranslation": "Gomd lebgre",
+  "bugReportDiagnosticsNote": "Nin-gesg masã tʋʋm manesem bãngre pʋkdame a toor n ka tar reemdba yʋy ye.",
+  "bugReportSend": "Tʋm kibaya",
+  "bugReportSendFailed": "B pʋ tõog n tʋm kibayã ye",
+  "bugReportSendFailedCopied": "B pʋ tõog n tʋm ye. Kibayã kʋɩɩma lebga clipboard pʋgẽ.",
+  "bugReportSending": "B tʋmdame…",
+  "bugReportSent": "Kibayã tʋmame n yɩ sõma",
+  "bugReportTitle": "Wilg tudgri",
+  "bugReportTypeLabel": "Tudg buudu",
+  "cellChallengeTitle": "Reem tʋʋma",
+  "cellGeekQuestionTitle": "Bãngre sokdga",
+  "cellLabel": "Zĩiga:",
+  "cellNumber": "Zĩiga {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "Lebgrã tõe n be a toor n ka tar fu tʋʋm ye",
+  "choose": "Yãk:",
+  "christmasGoodTeam": "Kamb sõma",
+  "christmasNaughtyTeam": "Kamb sẽn pa sõm ye",
+  "congratulations": "Barka!",
+  "continueButton": "Kẽng taoore",
+  "currentPlayers": "Reemdba masã ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dareUpper": "REEM TƲƲMA",
+  "deck": "Kart sull",
+  "deckCards": "{count, plural, =0{Kart 0} =1{Kart 1} other{Kart {count}}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "discards": "Kart rãmbã sẽn yɩ",
+  "drawCard": "Dɩk kart",
+  "duplicateName": "Yʋʋr kãnga beeme",
+  "empty": "Bũmb ka be ye",
+  "enterName": "Gʋls yʋʋre, puk fo sugri",
+  "everyoneWins": "Neb fãa tõogame!",
+  "firstPlayer": "Reemda sɩngre",
+  "fortuneWheel": "Yõodr gilga",
+  "game321Drink": "3, 2, 1...!",
+  "gameBoardNotConfigured": "Tudgri: Reem zĩiga ka roag ye",
+  "gameDrinkRoulette": "Rʋlɛɛt",
+  "gameHorseRace": "Wed-moos zoe-reem",
+  "gameImpostor": "Tʋdga",
+  "gameMostLikely": "Ned bʋg la a yɩɩda?",
+  "gameTerribleDecisions": "Yãkr toog",
+  "gameTruthDare": "Sid wall reem tʋʋm",
+  "gameWomboCombo": "Wombo Combo",
+  "gameYoNunca": "Mam pʋ nan maan abada ye",
+  "homeWidgetFirstLaunch": "Pʋɩ aplikasɩyõ wã yoor a ye tɩ widgetã sɩng tʋʋma",
+  "horseRaceProgressA11y": "{suit}: kẽndre {position} {total} pʋgẽ",
+  "@horseRaceProgressA11y": {
+    "placeholders": {
+      "suit": {
+        "type": "String"
+      },
+      "position": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextAllImpostorsFound": "B yã tʋdgdba fãa!",
+  "impostorTextAtLeastThree": "Reemdba a tãab wall wʋsg la b segd n tar.",
+  "impostorTextBeginDiscussion": "Sɩng n gom taaba",
+  "impostorTextChooseElimination": "Yãk ned fo sẽn na n yɩkã. Fo pa tõe n kõ fo meng vote ye.",
+  "impostorTextConfirmVote": "Kẽes vote wã sɩda",
+  "impostorTextDescribeWords": "Wilg goamã b yoda n ka yeel-ba kãse ye. Bao ned sẽn belgd n yã.",
+  "impostorTextEliminatedPlayer": "Reemda sẽn yɩ",
+  "impostorTextEveryonesRoles": "Neb fãa tʋʋma",
+  "impostorTextFinishRevealRoles": "Sa la wilg tʋʋma",
+  "impostorTextFirstToSpeak": "Ned sẽn deng n gom",
+  "impostorTextGameOver": "Reema saame",
+  "impostorTextHideCard": "Solg kart",
+  "impostorTextImpostor": "Tʋdga",
+  "impostorTextImpostorCard": "Fo yaa tʋdga. Ra bas tɩ ned a to bãng fo ye!",
+  "@impostorTextImpostorCard": {
+    "description": "Social deduction / bluffing game: the impostor must avoid being recognized by other players. 'Blend in' means act inconspicuously, not physically mix substances."
+  },
+  "impostorTextImpostorCounter": "Tʋdgdba (gomd ka be ye)",
+  "impostorTextImpostorsWin": "Tʋdgdba sõorã ne reemdba a taab sẽn be wã sõorã yaa a yembre wall tʋdgdba wã yɩɩdame.",
+  "impostorTextKeyWords": "Goam sẽn tar yõodo",
+  "impostorTextKeyWordsInfo": "Gomd sẽn tar yõod a yembr bala la reemdba a yiib fãa (hal tãabo). B welgda goamã: reemda fãa deegd kart a yembr bala.",
+  "impostorTextManualVotingInfo": "Yãk-y yamenga sẽn na n kõ vote toore. Aplikasɩyõ pa tigsd vote rãmbã ye.",
+  "impostorTextMultipleRounds": "Vote loɛɛga wʋsg",
+  "impostorTextMultipleRoundsInfo": "Lebg-y n maan hal y sẽn na n yã tʋdgdba fãa, wall tɩ b sõorã ne reemdba a taab sẽn be wã sõorã yɩ a yembre.",
+  "impostorTextNewGame": "Reem paalga",
+  "impostorTextNextPlayer": "Reemda sẽn wata",
+  "impostorTextNextRound": "Loɛɛg sẽn wata",
+  "impostorTextPassTo": "Kõ-y",
+  "impostorTextPassVoter": "Kõ telefonã ned sẽn na n kõ vote wã. Ned a to pa segd n yã fo sẽn yãkã ye.",
+  "impostorTextPlayerCount": "Reemdba {count}",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRegular": "Sẽn ka solg ye",
+  "impostorTextRevealCard": "Wilg kart",
+  "impostorTextRoleLimits": "Tʋʋmã toore: tʋdgdba segd n yaa pʋgẽ tɩ pʋ ta pʋg-yembre ye. Tʋdgdba la sokd solg rãmba lagm ne taab pʋ segd n yɩɩd reemdba pʋg-yembre ye.",
+  "impostorTextRoleValue": "Tʋʋma: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextRoundNumber": "Loɛɛgo {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextSecretCard": "Fo kart sẽn solg",
+  "impostorTextSecretVoting": "Vote sẽn solg",
+  "impostorTextSecretVotingInfo": "Reemda fãa kõ vote a toor sẽn solg.",
+  "impostorTextSeeFinalResult": "Ges reem baasg togsgo",
+  "impostorTextSetUpGame": "Roag reema",
+  "impostorTextShowCandidates": "Wilg neb sẽn na n yãkã",
+  "impostorTextStartError": "B pʋ tõog n sɩng reemã ye. Ges roagrã.",
+  "impostorTextStartGame": "Sɩng reema",
+  "impostorTextStartSecretVoting": "Sɩng vote solgã",
+  "impostorTextTimeToGiveClues": "Yel soaba wilgrã wakato!",
+  "impostorTextUndercover": "Sokd solga",
+  "impostorTextUndercoverCounter": "Sokd solg rãmba (gomd sẽn wẽnd)",
+  "impostorTextUndercoverInfo": "Sokd solgã yã gomd a to, a pʋ mi a tʋʋmã ye.",
+  "impostorTextVoteAgain": "Kõ vote n lebg",
+  "impostorTextVotesCount": "Vote {count}",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingComplete": "Vote wã saame.",
+  "impostorTextVotingResults": "Vote wã togsgo",
+  "impostorTextVotingTie": "A wẽnda taaba: b pʋ yɩ ned a ye ye.",
+  "lastPlayer": "Reemda yaoolem",
+  "managePlayers": "Roag reemdba",
+  "managePlayersButton": "Roag reemdba",
+  "manageTeam": "Roag sulli",
+  "mostLikelyUpper": "NED BƲG LA A YƖƖDA?",
+  "myBets": "M pari rãmbã:",
+  "nameTooLong": "Yʋʋr pʋ segd n yɩɩd gʋlsga 15 ye",
+  "next": "Sẽn wata",
+  "nextChallenge": "Reem tʋʋm sẽn wata",
+  "nextPlayer": "Reemda sẽn wata",
+  "noBetsYet": "Pari pʋ nan be ye",
+  "noChanges": "LEBGRE KA BE YE",
+  "placeYourBets": "Maan-y pari!",
+  "playAgain": "Lebg n maan reem",
+  "playerNameHint": "Reemda yʋʋre",
+  "playersLabel": "Reemdba:",
+  "playersReady": "{count, plural, =1{Reemda 1 roga a meng} other{Reemdba {count} roga b mense}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playerWon": "{player} tõoga reemã",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "preferenceTitle": "Fo nong bʋg n yɩɩda?",
+  "previous": "Sẽn looge",
+  "privacyOptionsTooltip": "Yãkr solg yelle",
+  "raceAboutToStart": "Zoe-reema na n sɩng masã!",
+  "redTeam": "Miuug sulli",
+  "rewardShop_balance": "Ligdi sẽn ket",
+  "rewardShop_billiards": "Biyar boola",
+  "rewardShop_bowling": "Bowling pĩni",
+  "rewardShop_bunny": "Pâques kɩɩga",
+  "rewardShop_buy": "Ra",
+  "rewardShop_can": "Soda kõtanga",
+  "rewardShop_controller": "Reem manɛɛte",
+  "rewardShop_dart": "Dɔrg bila",
+  "rewardShop_disco": "Disco boola",
+  "rewardShop_fortuneWheel": "Yõodr gilga",
+  "rewardShop_gift": "Noel ba",
+  "rewardShop_glass": "Vɛɛr sẽn ka tar bũmb ye",
+  "rewardShop_heel": "Nokolg sẽn tar zugu",
+  "rewardShop_horse": "Wed-moaaga",
+  "rewardShop_ice": "Ko-maasg kugr bila",
+  "rewardShop_images": "Reemdba yẽesga",
+  "rewardShop_impostor": "Tʋdga",
+  "rewardShop_joker": "Joker",
+  "rewardShop_linkedPlayers": "Lagmg reemdba",
+  "rewardShop_manualIcons": "Yãk reemdba yẽesga",
+  "rewardShop_nextRefresh": "B na n lebg-a paalga {time} pʋgẽ",
+  "rewardShop_phone": "Telefõ",
+  "rewardShop_pumpkin": "Kɩɩma",
+  "rewardShop_soda": "Soda bʋʋga",
+  "rewardShop_title": "Yõodr duuka",
+  "rouletteBlack": "Sablg",
+  "rouletteBlackUpper": "SABLG",
+  "rouletteColorResult": "Vẽenem: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "rouletteColumnOne": "Vɩʋgre 1",
+  "rouletteColumnThree": "Vɩʋgre 3",
+  "rouletteColumnTwo": "Vɩʋgre 2",
+  "rouletteEven": "Sõor sẽn tõe n pʋɩ yiib",
+  "rouletteEvenUpper": "SÕOR SẼN TÕE N PƲƖ YIIB",
+  "rouletteFirstDozen": "12 sɩngre",
+  "rouletteGreen": "Kẽega",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteOdd": "Sõor sẽn ka tõe n pʋɩ yiib ye",
+  "rouletteOddUpper": "SÕOR SẼN KA TÕE N PƲƖ YIIB YE",
+  "roulettePayoutTwoToOne": "2 ne 1",
+  "rouletteRed": "Miuugu",
+  "rouletteRedUpper": "MIUUGU",
+  "rouletteResult": "Rʋlɛɛt togsgo",
+  "rouletteSecondDozen": "12 a yiiba",
+  "rouletteThirdDozen": "12 a tãaba",
+  "secondsRemaining": "sekõnd sẽn ket",
+  "skipTimer": "Zĩndg sõdg-wakato",
+  "spinRoulette": "Gilg rʋlɛɛt",
+  "startRace": "Sɩng zoe-reema",
+  "startTimer": "Sɩng sõdg-wakato",
+  "suitBastos": "Dãmbse",
+  "suitCopas": "Kɛɛsa",
+  "suitEspadas": "Sʋy-fã",
+  "suitOros": "Ligdi",
+  "supportLicenses": "Wombo Combo yell",
+  "supportOnlineProjects": "Fo tõe n sõng maam tɩ mam tʋʋmã ket Internet pʋgẽ!",
+  "supportOpenLinkFailed": "B pʋ tõog n pʋɩ lien wã ye.",
+  "supportOtherProjects": "Tʋʋm a taab",
+  "supportProjectTooltip": "Sõng tʋʋm kãngã",
+  "tapAnywhereToContinue": "Yõk fu nus ne nin-gesg zĩig fãa n kẽng taoore",
+  "tapDiceToRoll": "Yõk de wã\nt'a gilg",
+  "tapToSkip": "Yõk n yɩ n kẽng",
+  "teams": "Sull rãmba",
+  "thanksForPlaying": "Barka la fu reem Wombo Combo wã yĩnga!",
+  "timeUp": "Wakatã saame!",
+  "truthTitle": "Sid",
+  "truthUpper": "SID",
+  "turnOf": "Loɛɛg ninga:",
+  "versusTextArmWrestle": "Nug-taab tõogre",
+  "versusTextArmWrestleInfo": "Zĩndg nus gilsgã ne tablg sẽn tar pãnga, yõk-y taab nus n mak n sigs ned a to wã nugã. Bas-y a soab-soab tɩ a sã n zabd-y ye.",
+  "versusTextBetPrompt": "Yam tags tɩ ned bʋg na n tõog? Maan-y pari!",
+  "versusTextBlackjack": "Blackjack",
+  "versusTextBlackjackHit": "Dɩk kart",
+  "versusTextBlackjackInfo": "Reemda fãa deegd kart a yiib. Dɩk a taab wall basi. Ned sẽn tar sõor sẽn yɩɩd n ka yɩɩd 21 ye tõogda.",
+  "minigamesTitle": "Reem bila",
+  "versusTextConnectFour": "Naas sẽn pʋg taaba",
+  "versusTextConnectFourInfo": "Kẽes reem bũmb a yembr vɩʋgr pʋgẽ. Zĩndg naas pʋg taab tẽngrẽ, zugẽ wall n wõg taab n tõog.",
+  "versusTextSlidingTicTacToe": "Tãab sẽn gilgd pʋg taaba",
+  "versusTextSlidingTicTacToeInfo": "Ned fãa zĩndg reem bũmb a tãab, rẽ poore y fãa tõe n gilg hal yoor a nu. Yɩk fo reem bũmb a ye n kẽng zĩig sẽn ka tar bũmb ye. A tãab pʋg taaba tõogda. Rẽnd a sã n ka yaa woto, loɛɛg a nii ned fãa poore b wẽnda taaba.",
+  "versusTextSelectPiece": "Yãk reem bũmb",
+  "versusTextSelectDestination": "Yãk zĩig sẽn ka tar bũmb ye",
+  "versusTextBrisca": "Brisca",
+  "versusTextBriscaInfo": "Ned fãa deegd kart a tãab, loɛɛg a tãab. Atout kart sẽn kaoosã la a tõogda wall kart buud b sẽn deng n zĩndgã sẽn kaoosã tõogda. Ned sẽn tõogã sɩng loɛɛg sẽn wata.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Ned sẽn tõog loɛɛga n yɩɩdã tõogda.",
+  "versusTextBriscaTrump": "Atout",
+  "versusTextBriscaShowHand": "Wilg m kartã",
+  "versusTextBriscaNextTrick": "Loɛɛg sẽn wata",
+  "versusTextSecretSum": "Sõor lagm sẽn solg",
+  "versusTextSecretSumInfo": "Reemda fãa yãkda sõor a yembr 1 hal 3 sẽn solg, n tags sõor a yiib lagmã 2 hal 6. Ned sẽn pʋɩɩsd n yɩɩdã tõogda. B sã n wẽnd taaba, yaa taab wõndre.",
+  "versusTextSecretNumber": "Sõor sẽn solg",
+  "versusTextTotalGuess": "Tags sõor lagmã",
+  "versusTextConfirmChoice": "Kẽes sɩda",
+  "versusTextBlackjackStand": "Bas",
+  "versusTextBoardMatch": "---- la ---- tõog taab **** pʋgẽ",
+  "versusTextCard": "Kart",
+  "versusTextCardMatch": "Kart sẽn wẽnd taaba",
+  "versusTextCardMatchCorrect": "Sid! +1",
+  "versusTextCardMatchFalse": "Tudgri! -1",
+  "versusTextCardMatchInfo": "Ges-y kart a yiibã sekõnd 20. A sõorã sã n yaa a yembre, yõk fu butõ tɩ ned a to wã pʋ nan yõk-a ye. Sɩngre yõkr sid ne fo põẽ 1; yõkrã sã n pa sõom a dɩkda põẽ 1. Sõor sẽn yɩɩda tõogda.",
+  "versusTextCardMatchRound": "Kart a yiib sẽn wẽnd taaba",
+  "versusTextCardMatchTap": "WẼND TAABA!",
+  "versusTextCardRank": "sõoro",
+  "versusTextCell": "Zĩiga",
+  "versusTextClockPass": "Kõ telefonã",
+  "versusTextClockRunning": "Wakatã solgame. Bas-a n pʋɩɩsd sekõnd a nu fo sẽn tõe.",
+  "versusTextClockStart": "Sɩng sõdg-wakato",
+  "versusTextClockStop": "BAS!",
+  "versusTextClockTarget": "Raoodo: 5.000 s",
+  "versusTextClover": "trèfle",
+  "versusTextCoin": "ligdi",
+  "versusTextCrown": "na-kugdr",
+  "versusTextDanceDuel": "Sag-tõog taaba",
+  "versusTextDanceDuelInfo": "Neb a yiib fãa sagda sekõnd 20 ne yɩɩl wall rythme sullã sẽn yãkã. Neb a taab fãa yãk tõogda.",
+  "versusTextDiamond": "dayamã",
+  "versusTextDiceDuel": "De tõog taaba",
+  "versusTextDiceDuelInfo": "Reemda fãa lobe de a yembre. Sõor sẽn yɩɩda tõogda; sõor a sã n wẽnd taaba, yaa taab wõndre.",
+  "versusTextDiceRoll": "Lob de wã",
+  "versusTextDraw": "Wẽnd taaba!",
+  "versusTextEmptyCell": "bũmb ka be ye",
+  "versusTextFaceDown": "nifã ne tẽnga",
+  "versusTextFashionShow": "Fuug kẽndr-tõog",
+  "versusTextFashionShowInfo": "Y fãa kẽng-y taab-y-taab ne so-paalgo. Y fãa tara sekõnd 20. Sullã yãkda kẽndre sẽn nonga.",
+  "versusTextFlexibilityDuel": "Yĩns-kêndr tõogre",
+  "versusTextFlexibilityDuelInfo": "Zĩndg-y ne rʋgda sẽn ka bed n mak n yõk yã nɔsã yã-noa. Reemda sẽn yãk wẽ n yɩɩd n ka bed rʋgda ye tõogda. Ra kõ pãnga ne yĩnga ye.",
+  "versusTextFloorRaceDuel": "Tẽngẽ zoe-tõogre",
+  "versusTextFloorRaceDuelInfo": "Tẽng sẽn ka tar bũmb ye n pa tar toog yĩnga, neb a yiib gã ne nɔs sẽn lagm taaba la nusã yĩnsã wã yãre. Zoe hal baasg sore y sẽn sakã sẽn pa zãra, n ka yik ye. Y sã n pa ma neere ye, bas-y.",
+  "versusTextHeart": "sũuri",
+  "versusTextHigher": "Sẽn yɩɩd",
+  "versusTextHigherContinue": "Kart sẽn wata",
+  "versusTextHigherCorrect": "Sid!",
+  "versusTextHigherLower": "Sẽn yɩɩd wall sẽn pa yɩɩd",
+  "versusTextHigherLowerInfo": "Kõ-y telefon taab-y-taab. Reemda fãa tagsdame tɩ kart sẽn wata sõorã na n yɩɩd wall n pa yɩɩd ye, yoor a nu. As la yɩɩda; ned sẽn tags sid n yɩɩdã tõogda.",
+  "versusTextHigherPass": "Kõ telefonã",
+  "versusTextHigherProgress": "Tagsre",
+  "versusTextHigherReady": "Wilg mam kart",
+  "versusTextHigherWrong": "Pʋ yaa sid ye!",
+  "versusTextHighFive": "Nug-waoog tõogre",
+  "versusTextHighFiveInfo": "Wẽ-y nusã. Reemda fãa tara makr a tãab n yõk ned a to wã nug t'a pʋ nan yɩk ye. Lebg-y tʋʋma makr fãa poore.",
+  "versusTextJokeDuel": "Yẽesg koom-tõogre",
+  "versusTextJokeDuelInfo": "Taab-y-taab, yel-y yẽesg koom n ka la ye. Ned sẽn deng n la wã ka tõog ye. Neb fãa sã n pa la ye, sullã yãk ned sẽn kõ yẽesg n yɩɩdã.",
+  "versusTextLightFalseStart": "Sɩngr tudgri",
+  "versusTextLightFinished": "A saame",
+  "versusTextLightNoReaction": "Leokr ka be ye",
+  "versusTextLightNow": "KẼNG!",
+  "versusTextLightPress": "YÕK!",
+  "versusTextLightWait": "GŨU",
+  "versusTextLower": "Sẽn pa yɩɩd",
+  "versusTextMatched": "wẽnda taaba",
+  "versusTextMemory": "Tẽegr",
+  "versusTextMemoryInfo": "Bao kart a yiib sẽn wẽnd taab yã. A sã n wẽnd taaba, fo pʋk loɛɛg a to.",
+  "versusTextObjectFlirtDuel": "Bũmb noog gomd tõogre",
+  "versusTextObjectFlirtDuelInfo": "Reemda fãa yel gomd noog n laasdg bũmb sẽn ka vʋɩɩ ye, wa vẽenem wall yãabr. Sullã yãk ned sẽn tall laasdg n yɩɩdã.",
+  "versusTextOddsEvens": "Sõor sẽn pa pʋɩ yiib wall sẽn pʋɩ yiib",
+  "versusTextOddsEvensInfo": "Yãk sõor sẽn tõe n pʋɩ yiib wall sẽn ka tõe ye, rẽ poore y fãa wilg nus bɩla 0 hal 5 wakat a yembr. Lagm-ba n sõdg n bãng tõogda.",
+  "versusTextParanormalStoryDuel": "Kibay solg rãmba",
+  "versusTextParanormalStoryDuelInfo": "Reemda fãa yel a kibaya sẽn pakd yãm wall sẽn solg n yɩɩdã. Sullã yãk kibay sẽn pakd yãm n yɩɩda.",
+  "versusTextPerfectTimer": "Sõdg-wakat sẽn yaa sɩda",
+  "versusTextPerfectTimerInfo": "Reemda fãa segd n bas sõdg-wakat sẽn solg n pʋɩɩsd sekõnd 5.000 n yɩɩd. Kõ-y telefon loɛɛgã sʋka. Ned sẽn pʋɩɩsd n yɩɩdã tõogda.",
+  "versusTextPoker": "Poker kart a nu",
+  "versusTextPokerDraw": "Kẽes kart sɩda",
+  "versusTextPokerIntro": "Reemda fãa deegd kart a nu la a tõe n lebg hal a tãab. Kart sẽn sõm n yɩɩda tõogda. Kõ-y telefon loɛɛgã sʋka.",
+  "versusTextPokerPass": "Kõ telefonã reemda b sẽn bool yʋʋrã. A yembr bala segd n wilg a kart.",
+  "versusTextPokerReveal": "Wilg mam kartã",
+  "versusTextPokerSelection": "Yãk kart hal a tãab n lebg wall bas a nu fãa.",
+  "versusTextPong": "Pong kʋdem",
+  "versusTextPongField": "Pong sẽn yik zugu. Gilg-y reem daorg zugu wall tẽngẽ n kẽng yãre.",
+  "versusTextPongInfo": "Reemda fãa yõk reem daorgã a telefonã baasgẽ. Ned sẽn deng n ta põẽ 3 tõogda.",
+  "versusTextPrecision": "Sɩda",
+  "versusTextPrecisionAttempt": "Makre",
+  "versusTextPrecisionInfo": "Reemdba a yiib bas b wilgr sẽn gilgd n pʋɩɩsd sʋkã n yɩɩd. Ned fãa tara makr a tãab la sekõnd 15 fãa. Makr fãa tõe n kõ põẽ 100 hal; ned sẽn tar lagm sõor sẽn yɩɩd tõogda.",
+  "versusTextPrecisionLast": "Makr yaoolem",
+  "versusTextPrecisionPoints": "põẽ",
+  "versusTextPrecisionStop": "BAS!",
+  "versusTextPrecisionTarget": "Bas wilgr sẽn gilgdã sʋka",
+  "versusTextPushUpDuel": "Pompe tõogre",
+  "versusTextPushUpDuelInfo": "Neb a yiib fãa maan pompe wʋsg b sẽn tõe n maan n sõm sekõnd 20. Sõdg-y sẽn maan n sa n sõmã bala; ned sẽn tar sõor sẽn yɩɩda tõogda. Y sã n ma zabdgo, bas-y.",
+  "versusTextRockPaper": "Kugri, sebga, makasɩ",
+  "versusTextRockPaperInfo": "B sã n yeel tãabã, y fãa wilg kugri, sebga wall makasɩ. Ned sẽn tõog wʋsgã yoor a tãab pʋgẽ tõogda.",
+  "versusTextSpade": "pique",
+  "versusTextSquatDuel": "Squat tõogre",
+  "versusTextSquatDuelInfo": "Neb a yiib fãa maan squat wʋsg b sẽn tõe n maan n sõm sekõnd 20. Sõdg-y sẽn maan n sa n sõmã bala; ned sẽn tar sõor sẽn yɩɩda tõogda. Y sã n ma zabdgo, bas-y.",
+  "versusTextStaring": "Nifgesg tõogre",
+  "versusTextStaringInfo": "Ges-y taab nifẽ. Ned sẽn deng n welg nif wall n laasã ka tõog ye.",
+  "versusTextStart": "Sɩng",
+  "versusTextTap": "YÕK!",
+  "versusTextTapRace": "Yõkr-zoe",
+  "versusTextTapRaceInfo": "Neb a yiibã yõkda b butõ rãmbã tao-tao sekõnd 10. Ned sẽn tar põẽ sẽn yɩɩda tõogda.",
+  "versusTextThumbWar": "Nug-bil kãseng tõogre",
+  "versusTextThumbWarInfo": "Yõk-y taab nus la mak n yõk ned a to wã nug-bil kãsenga sekõnd a tãab.",
+  "versusTextTicTacToe": "Tãab sẽn pʋg taaba",
+  "versusTextTicTacToeInfo": "Taab-y-taab. Zĩndg tãab pʋg taab n tõog.",
+  "versusTextTrafficLight": "Sore vẽenem",
+  "versusTextTrafficLightInfo": "Gũu hal a kẽega, rẽ poore yõk fo butõ. A sã n miuug la fo yõk-a, yaa sɩngr tudgri, fo pʋ tõog ye. Ned sẽn deng n leokã tõogda.",
+  "versusTextTurn": "Loɛɛgo:",
+  "versusTextTwerkDuel": "Twerk tõogre",
+  "versusTextTwerkDuelInfo": "Reemdba a yiib sagd twerk koeese. Sullã yãk sagre paalg sẽn yɩɩda; y tõe n yãk n ka maan ye.",
+  "versusTextVersus": "Taab tõogre",
+  "versusTextVs": "VS",
+  "versusTextWanted": "Baooga",
+  "versusTextWantedFind": "Bao",
+  "versusTextWantedInfo": "Bao yẽesga a tãab sẽn wẽnd taab yã ne yẽesg sẽn gilgd 35 fo zĩigã pʋgẽ. Ned sẽn deng n yã a tãab fãa tõogda. Sekõnd 20 poore ned sẽn tar põẽ wʋsg yɩɩda tõogda; b sã n wẽnd taaba, yaa taab wõndre.",
+  "versusTextWins": "tõogame!",
+  "volumeTooltip": "Koeeg pãnga",
+  "wait": "Gũu…",
+  "webLoadGamesFailed": "B pʋ tõog n paam reemã ye. Ges internetã.",
+  "whatDoYouPreferUpper": "FO NONG BƲG N YƖƖDA?",
+  "yoNuncaUpper": "MAM PƲ NAN MAAN ABADA YE",
+  "rewardShop_reorderPlayers": "Lebg n roag reemdba sɩngre",
+  "rewardShop_statistics": "Reem sõorã goama",
+  "rewardShop_bottleGame": "Gilg bʋʋga",
+  "rewardShop_playTime": "Reem wakato",
+  "rewardShop_features": "Tʋʋma",
+  "gameStats_progress": "Reem kẽndr taoore",
+  "gameStats_activity": "Mam maan reemã yoor a wãn?",
+  "gameStats_time": "Wakato",
+  "gameStats_totalTime": "Wakat fãa",
+  "gameStats_prompts": "Sokdse la reem tʋʋma",
+  "gameStats_gamesAndSpins": "Reema la gilgre",
+  "gameStats_boardSpaces": "Reem zĩise",
+  "gameStats_group": "Mam sulli",
+  "gameStats_groupSize": "Sullã sõoro",
+  "gameStats_groupPlayers": "Fo reemd ne bʋg?",
+  "gameStats_averagePlayers": "Reemdba sõor sʋka",
+  "gameStats_noData": "Bãngre pʋ nan be ye",
+  "gameStats_versusDraws": "Taab tõogre taab wõndre",
+  "gameStats_versusMatches": "Taab tõog buudu reemã",
+  "gameStats_trackingNotice": "B na n gʋls sõor paalse sɩng lebgr paalg kãnga taoore.",
+  "gameStats_spins": "Gilgre",
+  "rouletteModeForFun": "Reem yĩnga"
+}

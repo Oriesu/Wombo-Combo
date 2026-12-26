@@ -1,0 +1,589 @@
+{
+  "@@locale": "wo",
+  "achievementDescription_christmas_list_switch": "Ci jamonoy Nowel, jëleel kenn ci ñiy fo ci limu xale yu baax ci Papa Nowel, duggal ko ci limu xale yu bon, wala wane ko ci wàll weneen.",
+  "achievementDescription_countdown_100": "Gisal 100 laaj ci 3, 2, 1...!",
+  "achievementDescription_countdown_300": "Gisal 300 laaj ci 3, 2, 1...!",
+  "achievementDescription_countdown_all": "Gisal laaj yépp ci 3, 2, 1...!",
+  "achievementDescription_daredevil_100": "Gisal 100 sas.",
+  "achievementDescription_daredevil_all": "Gisal sas yépp.",
+  "achievementDescription_easter_eggs": "Wutal juróom ñaari nen yi ñu nëbb ci jamonoy Pàkk.",
+  "achievementDescription_filthy_rich": "Amal 1 000 poñ ci benn yoon.",
+  "achievementDescription_generic_321_played": "Fo 3, 2, 1...!",
+  "achievementDescription_generic_all_played": "Jéemal anam yépp yi ñuy fo.",
+  "achievementDescription_generic_impostor_played": "Fo Fenkat benn yoon.",
+  "achievementDescription_generic_most_likely_played": "Fo Kan moo gën a mën?",
+  "achievementDescription_generic_never_played": "Fo Musumaa ko def.",
+  "achievementDescription_generic_teams_played": "Fo Sas yu ekip.",
+  "achievementDescription_generic_terrible_played": "Fo Tànn yu jafe.",
+  "achievementDescription_generic_truth_dare_played": "Fo Dëgg wala sas.",
+  "achievementDescription_generic_versus_played": "Fo Jéemante benn yoon.",
+  "achievementDescription_halloween_jokers": "Woneel ñeenti joker yi ci Halloween ci ñaari doosi kart yi.",
+  "achievementDescription_horse_race_four_suits": "Ndàmal ci xeetu kart bu ne ci ñeent yi.",
+  "achievementDescription_horse_race_played": "Tàmbalil dawantu fas yi.",
+  "achievementDescription_impostor_100": "Gisal 100 baat yu wuute yu ñi dul fenkat ci Fenkat.",
+  "achievementDescription_impostor_all": "Gisal baati ñi dul fenkat yépp ci Fenkat.",
+  "achievementDescription_impostor_role_master": "Ci Fenkat, ndàmal ak kenn ci ñiy fo ci ñetti warugar yi: ku dul fenkat, fenkat ak ku nëbb.",
+  "achievementDescription_minigame_explorer": "Fo fo yu tuuti yépp yi ci lim bi.",
+  "achievementDescription_most_likely_legend": "Gisal laaj yépp ci Kan moo gën a mën?",
+  "achievementDescription_never_100": "Gisal 100 wax ci Musumaa ko def.",
+  "achievementDescription_never_300": "Gisal 300 wax ci Musumaa ko def.",
+  "achievementDescription_never_500": "Gisal 500 wax ci Musumaa ko def.",
+  "achievementDescription_never_all": "Gisal wax yépp ci Musumaa ko def.",
+  "achievementDescription_roulette_master_of_gambling": "Ndàmal pariyaas bu roulette ci zero.",
+  "achievementDescription_roulette_place_your_bets": "Fo roulette benn yoon.",
+  "achievementDescription_team_challenge_champion": "Gisal sas yu ekip yépp.",
+  "achievementDescription_terrible_decisions_expert": "Gisal tànn yu jafe yépp.",
+  "achievementDescription_truth_seeker": "Gisal laaj yu dëgg yépp.",
+  "achievementDescription_wombo_combo_champion": "Jeexal po bu Wombo Combo.",
+  "achievementDescription_wombo_combo_geek": "Gisal laaj yu xam-xam yépp.",
+  "achievementEasterEgg": "Nen bu Pàkk bu ñu nëbb",
+  "achievementsCount": "{completed} ci {total} lañu ubbi",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "achievementsLoadError": "Mënuñu feeñal li nga def ba léegi.",
+  "achievementsLocked": "Tëj nañu ko",
+  "achievementsPlayUnavailable": "Google Play Games jàppandil. Mën nga gis li nga daan fii.",
+  "achievementsRefreshProgress": "Yeesal li nga def ba léegi",
+  "achievementsTitle": "Li nga daan",
+  "achievementsUnlocked": "Ubbi nañu ko",
+  "achievementTitle_christmas_list_switch": "Nowel: Ku bon wala ku baax?",
+  "achievementTitle_countdown_100": "3, 2, 1...!: Ku tàmbali",
+  "achievementTitle_countdown_300": "3, 2, 1...!: Xamkat",
+  "achievementTitle_countdown_all": "3, 2, 1...!: Ku siiw",
+  "achievementTitle_daredevil_100": "Dëgg wala sas: Ku am pastéef",
+  "achievementTitle_daredevil_all": "Dëgg wala sas: Ku am pastéef II",
+  "achievementTitle_easter_eggs": "Pàkk: Wutkatu nen yi",
+  "achievementTitle_filthy_rich": "Boroom alal",
+  "achievementTitle_generic_321_played": "3, 2, 1...!: Lim tàmbali na",
+  "achievementTitle_generic_all_played": "Wutkatu xeeti po",
+  "achievementTitle_generic_impostor_played": "Fenkat: Ku ñu sikk",
+  "achievementTitle_generic_most_likely_played": "Kan moo gën a mën?: Tànn bu njëkk",
+  "achievementTitle_generic_never_played": "Musumaa ko def: Wàll bu njëkk",
+  "achievementTitle_generic_teams_played": "Sas yu ekip: Fokat bu ekip",
+  "achievementTitle_generic_terrible_played": "Tànn yu jafe: Tànn bu jafe",
+  "achievementTitle_generic_truth_dare_played": "Dëgg wala sas: Sa wàll",
+  "achievementTitle_generic_versus_played": "Jéemante: Jéemante bu njëkk",
+  "achievementTitle_halloween_jokers": "Ñeenti joker yu àddina bu mujje",
+  "achievementTitle_horse_race_four_suits": "Dawantu fas: Ñeenti xeeti kart",
+  "achievementTitle_horse_race_played": "Dawantu fas: Barabu tàmbali",
+  "achievementTitle_impostor_100": "Fenkat: Xamkat ci nax",
+  "achievementTitle_impostor_all": "Fenkat: Ku siiw",
+  "achievementTitle_impostor_role_master": "Xamkat ci warugar yépp",
+  "achievementTitle_minigame_explorer": "Wutkatu fo yu tuuti",
+  "achievementTitle_most_likely_legend": "Ku siiw ci Kan moo gën a mën?",
+  "achievementTitle_never_100": "Musumaa ko def: Ku tàmbali",
+  "achievementTitle_never_300": "Musumaa ko def: Ku tàmmi",
+  "achievementTitle_never_500": "Musumaa ko def: Xamkat",
+  "achievementTitle_never_all": "Musumaa ko def: Ku siiw",
+  "achievementTitle_roulette_master_of_gambling": "Roulette: Xamkat ci pariyaas",
+  "achievementTitle_roulette_place_your_bets": "Roulette: Defleen seen pariyaas",
+  "achievementTitle_team_challenge_champion": "Jàmbaaru sas yu ekip",
+  "achievementTitle_terrible_decisions_expert": "Xamkat ci tànn yu jafe",
+  "achievementTitle_truth_seeker": "Dëgg wala sas: Wutkatu dëgg",
+  "achievementTitle_wombo_combo_champion": "Jàmbaaru Wombo Combo",
+  "achievementTitle_wombo_combo_geek": "Xamkatu Wombo Combo",
+  "add": "Yokk",
+  "addNamesHint": "Yokkal tur",
+  "addNamesUnlockModes": "Yokkal fokat yu bees ngir ubbi xeeti po, sas ak laaj yu gën a bari",
+  "adultWarning": "App bii am na mbir yu ñi mag ak téere ci mbirum sàngara. Ñi mag rekk lañu ko jagleel",
+  "appearanceApply": "Def ko",
+  "appearanceBlue": "Bulu",
+  "appearanceButton": "Buton {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "appearanceDarkMode": "Fésal bu lëndëm",
+  "appearanceEventInterface": "Fésal bu màggal",
+  "appearanceGreen": "Wert",
+  "appearanceInvalidColor": "Weex ak ñuul àqewuñu.",
+  "appearanceLightColor": "Melo wu leer ci fésal",
+  "appearanceNormalOnly": "Ci fésal bu ñu tàmmi rekk lay dox; màggal yi dinañu am seen melo.",
+  "appearanceRed": "Xonq",
+  "appearanceTitle": "Fésal",
+  "appStartupFailed": "Mënuñu tàmbali Wombo Combo.\n{error}",
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "back": "Dellu",
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "betOnWinningHorse": "Pariyeel fas wi nga foog ne dina daan",
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "blueTeam": "Ekip bu bulu",
+  "bugReportAdditionalInfoHint": "Lan moo am? Lan nga doon xaar mu am?",
+  "bugReportAdditionalInfoLabel": "Xibaar yu bees",
+  "bugReportCategoryFunctionality": "Doxalin",
+  "bugReportCategoryOther": "Yeneen",
+  "bugReportCategoryTranslation": "Tekki",
+  "bugReportDiagnosticsNote": "App bi dinay boole xibaar yu njëfandikoo ekraan bii ci boppam. Du boole turi fokat yi.",
+  "bugReportSend": "Yónnee rapport bi",
+  "bugReportSendFailed": "Mënuñu yónnee rapport bi",
+  "bugReportSendFailedCopied": "Mënuñu ko yónnee. Kopiye nañu rapport bi ci clipboard.",
+  "bugReportSending": "Mingiy yónnee…",
+  "bugReportSent": "Yónnee nañu rapport bi bu baax",
+  "bugReportTitle": "Déglul njuumte",
+  "bugReportTypeLabel": "Xeetu njuumte",
+  "cellChallengeTitle": "Sas",
+  "cellGeekQuestionTitle": "Laaju xam-xam",
+  "cellLabel": "Kaas:",
+  "cellNumber": "Kaas {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "Soppali yi app bi d leen denc ci boppam",
+  "choose": "Tànnal:",
+  "christmasGoodTeam": "Xale yu baax",
+  "christmasNaughtyTeam": "Xale yu bon",
+  "congratulations": "Ndokkeel!",
+  "continueButton": "Jàllal",
+  "currentPlayers": "Fokat yi nekk léegi ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dareUpper": "SAS",
+  "deck": "Pake kart",
+  "deckCards": "{count, plural, =0{Kart 0} =1{Kart 1} other{Kart {count}}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "discards": "Kart yi ñu sànni",
+  "drawCard": "Jëlal kart",
+  "duplicateName": "Tur bii am na ba noppi",
+  "empty": "Dara nekkul",
+  "enterName": "Bindal tur, baal ma",
+  "everyoneWins": "Ñépp daan nañu!",
+  "firstPlayer": "Fokat bu njëkk",
+  "fortuneWheel": "Wëreelu wërsëg",
+  "game321Drink": "3, 2, 1...!",
+  "gameBoardNotConfigured": "Njuumte: jekkaluñu tabloo",
+  "gameDrinkRoulette": "Roulette",
+  "gameHorseRace": "Dawantu fas",
+  "gameImpostor": "Fenkat",
+  "gameMostLikely": "Kan moo gën a mën?",
+  "gameTerribleDecisions": "Tànn yu jafe",
+  "gameTruthDare": "Dëgg wala sas",
+  "gameWomboCombo": "Wombo Combo",
+  "gameYoNunca": "Musumaa ko def",
+  "homeWidgetFirstLaunch": "Ubbil app bi benn yoon ngir tàmbalil widget bi",
+  "horseRaceProgressA11y": "{suit}: tolluwaay {position} ci {total}",
+  "@horseRaceProgressA11y": {
+    "placeholders": {
+      "suit": {
+        "type": "String"
+      },
+      "position": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextAllImpostorsFound": "Gis nañu fenkat yépp!",
+  "impostorTextAtLeastThree": "Da ñuy soxla ñetti fokat walla lu ëpp.",
+  "impostorTextBeginDiscussion": "Tàmbalil waxtaan wi",
+  "impostorTextChooseElimination": "Tànnal nit ki nga bëgg génne. Mënoo tànn sa bopp.",
+  "impostorTextConfirmVote": "Dëggalal wote bi",
+  "impostorTextDescribeWords": "Teral baat yi te waxoo leen ci kanam. Seetal ki di def ni.",
+  "impostorTextEliminatedPlayer": "Fokat bi ñu génne",
+  "impostorTextEveryonesRoles": "Sasi ñépp",
+  "impostorTextFinishRevealRoles": "Jeexal te feeñal sas yi",
+  "impostorTextFirstToSpeak": "Ki jëkk a wax",
+  "impostorTextGameOver": "Po bi jeex na",
+  "impostorTextHideCard": "Nëbbal kart bi",
+  "impostorTextImpostor": "Fenkat",
+  "impostorTextImpostorCard": "Yaa di fenkat. Bul bàyyi kenn xamle la!",
+  "@impostorTextImpostorCard": {
+    "description": "Social deduction / bluffing game: the impostor must avoid being recognized by other players. 'Blend in' means act inconspicuously, not physically mix substances."
+  },
+  "impostorTextImpostorCounter": "Fenkat yi (amul baat)",
+  "impostorTextImpostorsWin": "Fenkat yi tollu nañu wala ëpp ñi ci des.",
+  "impostorTextKeyWords": "Baati caabi",
+  "impostorTextKeyWordsInfo": "Benn baatu caabi rekk ci ñaari fokat yu dul fenkat (ba ci ñett). Ñuy sédd baat yi: fokat bu nekk dina jot benn kart rekk.",
+  "impostorTextManualVotingInfo": "Tànnleen seen bopp ni ngeen di wote. App bi du dajale wote yooyu.",
+  "impostorTextMultipleRounds": "Wàlli wote yu bari",
+  "impostorTextMultipleRoundsInfo": "Defaatleen ko ba ñu gis fenkat yépp wala seen lim tollu ci limu fokat yi ci des.",
+  "impostorTextNewGame": "Po bu bees",
+  "impostorTextNextPlayer": "Fokat bi ci topp",
+  "impostorTextNextRound": "Wàll wi ci topp",
+  "impostorTextPassTo": "Joxal",
+  "impostorTextPassVoter": "Joxal telefon bi ki di wote. Kenn ku ci des warul gis tànnam.",
+  "impostorTextPlayerCount": "Fokat {count}",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRegular": "Ku dul fenkat",
+  "impostorTextRevealCard": "Feeñalal kart bi",
+  "impostorTextRoleLimits": "Yamu sas yi: fenkat yi wara néew lu gën a néew genn-wàll. Fenkat yi ak ñi nëbb yépp waruñoo ëpp genn-wàllu fokat yi.",
+  "impostorTextRoleValue": "Sas: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextRoundNumber": "Wàll {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextSecretCard": "Sa kart bu nëbb",
+  "impostorTextSecretVoting": "Wote bu nëbb",
+  "impostorTextSecretVotingInfo": "Fokat bu nekk dina wote ci sa bopp ci lu nëbb.",
+  "impostorTextSeeFinalResult": "Gisal li mujj a am",
+  "impostorTextSetUpGame": "Jekkalal po bi",
+  "impostorTextShowCandidates": "Woneel ñi ñuy mën a tànn",
+  "impostorTextStartError": "Mënuñu tàmbali po bi. Xoolal jekkale bi.",
+  "impostorTextStartGame": "Tàmbalil po bi",
+  "impostorTextStartSecretVoting": "Tàmbalil wote bu nëbb",
+  "impostorTextTimeToGiveClues": "Waxtu joxe firnde jot na!",
+  "impostorTextUndercover": "Ku nëbb",
+  "impostorTextUndercoverCounter": "Ñi nëbb (baat bu mel ni)",
+  "impostorTextUndercoverInfo": "Ku nëbb dina gis baat bu wuute te xamul sasam.",
+  "impostorTextVoteAgain": "Woteel beneen yoon",
+  "impostorTextVotesCount": "Wote {count}",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingComplete": "Wote bi jeex na.",
+  "impostorTextVotingResults": "Li wote indi",
+  "impostorTextVotingTie": "Yam nañu: génneñu kenn.",
+  "lastPlayer": "Fokat bu mujj",
+  "managePlayers": "Saytul fokat yi",
+  "managePlayersButton": "Saytul fokat yi",
+  "manageTeam": "Saytul ekip bi",
+  "mostLikelyUpper": "KAN MOO GËN A MËN?",
+  "myBets": "Samay pariyaas:",
+  "nameTooLong": "Tur bi warul ëpp 15 araf",
+  "next": "Li ci topp",
+  "nextChallenge": "Sas bi ci topp",
+  "nextPlayer": "Fokat bi ci topp",
+  "noBetsYet": "Pariyaas amul ba léegi",
+  "noChanges": "SOPPALIKU AMUL",
+  "placeYourBets": "Defleen seen pariyaas!",
+  "playAgain": "Fo beneen yoon",
+  "playerNameHint": "Turu fokat",
+  "playersLabel": "Fokat yi:",
+  "playersReady": "{count, plural, =1{Benn fokat pare na} other{Fokat {count} pare nañu}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playerWon": "{player} daan na po bi",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "preferenceTitle": "Ban nga gën a bëgg?",
+  "previous": "Bu weesu",
+  "privacyOptionsTooltip": "Tànn yu nëbb",
+  "raceAboutToStart": "Dawantu bi di tàmbali!",
+  "redTeam": "Ekip bu xonq",
+  "rewardShop_balance": "Li des ci xaalis",
+  "rewardShop_billiards": "Bali biliyaar",
+  "rewardShop_bowling": "Kiy bowling",
+  "rewardShop_bunny": "Lëkët bi Pàkk",
+  "rewardShop_buy": "Jëndal",
+  "rewardShop_can": "Kaŋet",
+  "rewardShop_controller": "Manet bu fo",
+  "rewardShop_dart": "Kete flèche",
+  "rewardShop_disco": "Balu disco",
+  "rewardShop_fortuneWheel": "Wëreelu wërsëg",
+  "rewardShop_gift": "Papa Nowel",
+  "rewardShop_glass": "Weer bu deful dara",
+  "rewardShop_heel": "Dàll bu am tale bu kawe",
+  "rewardShop_horse": "Fas",
+  "rewardShop_ice": "Galaas bu tuuti",
+  "rewardShop_images": "Nataali fokat yi",
+  "rewardShop_impostor": "Fenkat",
+  "rewardShop_joker": "Joker",
+  "rewardShop_linkedPlayers": "Takkal fokat yi",
+  "rewardShop_manualIcons": "Tànnal nataali fokat yi",
+  "rewardShop_nextRefresh": "Dina yees ci {time}",
+  "rewardShop_phone": "Telefon",
+  "rewardShop_pumpkin": "Naajo",
+  "rewardShop_soda": "Buteelu soda",
+  "rewardShop_title": "Bitigu neexal",
+  "rouletteBlack": "Ñuul",
+  "rouletteBlackUpper": "ÑUUL",
+  "rouletteColorResult": "Melo: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "rouletteColumnOne": "Kolon 1",
+  "rouletteColumnThree": "Kolon 3",
+  "rouletteColumnTwo": "Kolon 2",
+  "rouletteEven": "Lim bu séddoo ci ñaar",
+  "rouletteEvenUpper": "LIM BU SÉDDOO CI ÑAAR",
+  "rouletteFirstDozen": "12 bu njëkk",
+  "rouletteGreen": "Wert",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteOdd": "Lim bu séddool ci ñaar",
+  "rouletteOddUpper": "LIM BU SÉDDOOL CI ÑAAR",
+  "roulettePayoutTwoToOne": "2 ci 1",
+  "rouletteRed": "Xonq",
+  "rouletteRedUpper": "XONQ",
+  "rouletteResult": "Li roulette indi",
+  "rouletteSecondDozen": "12 bu ñaareel",
+  "rouletteThirdDozen": "12 bu ñetteel",
+  "secondsRemaining": "segond yi des",
+  "skipTimer": "Tëbal limu waxtu",
+  "spinRoulette": "Wëlbati roulette",
+  "startRace": "Tàmbalil dawantu bi",
+  "startTimer": "Tàmbalil limu waxtu",
+  "suitBastos": "Bant",
+  "suitCopas": "Kaay",
+  "suitEspadas": "Jaasi",
+  "suitOros": "Xaalis bu weñ",
+  "supportLicenses": "Ci mbirum Wombo Combo",
+  "supportOnlineProjects": "Mën nga ma dimbali ngir samay projet des ci internet!",
+  "supportOpenLinkFailed": "Mënuñu ubbi lien bi.",
+  "supportOtherProjects": "Yeneeni projet",
+  "supportProjectTooltip": "Dimbali projet bi",
+  "tapAnywhereToContinue": "Laalal fépp ngir jàll",
+  "tapDiceToRoll": "Laalal dé bi\nngir sànni ko",
+  "tapToSkip": "Laalal ngir tëb",
+  "teams": "Ekip yi",
+  "thanksForPlaying": "Jërëjëf ci li ngeen fo Wombo Combo!",
+  "timeUp": "Waxtu jeex na!",
+  "truthTitle": "Dëgg",
+  "truthUpper": "DËGG",
+  "turnOf": "Wàllu:",
+  "versusTextArmWrestle": "Bërëlu loxo",
+  "versusTextArmWrestleInfo": "Tegleen seen ponki loxo ci taabal bu dëgër, jàppante loxo yi te jéem a wàcce loxoy ki ci des. Taxawleen ci saa si bu metitee.",
+  "versusTextBetPrompt": "Kan ngeen foog ne dina daan? Defleen seen pariyaas!",
+  "versusTextBlackjack": "Blackjack",
+  "versusTextBlackjackHit": "Jëlal kart",
+  "versusTextBlackjackInfo": "Fokat bu nekk dina jot ñaari kart. Jëlal yeneen wala taxaw. Ku am lim bi gën a kawe te ëppul 21 daan.",
+  "minigamesTitle": "Fo yu tuuti",
+  "versusTextConnectFour": "Ñeent ci benn rëdd",
+  "versusTextConnectFourInfo": "Teggal ab xaaju fo ci kolon. Defal ñeent ci benn rëdd ci wàllu kaw, suuf wala ci wëcc ngir daan.",
+  "versusTextSlidingTicTacToe": "Ñett yu toppante yu mën a randal",
+  "versusTextSlidingTicTacToeInfo": "Ku nekk teggal ñetti xaaj, topp ci randal bu tollu ci juróom ci kenn ku nekk. Randalal benn ci say xaaj ci kaas bu deful dara. Ñett ci benn rëdd dina daan. Su dul noonu, ba ñépp defee juróom ñetti wàll, dingeen yam.",
+  "versusTextSelectPiece": "Tànnal xaaju fo",
+  "versusTextSelectDestination": "Tànnal kaas bu deful dara",
+  "versusTextBrisca": "Brisca",
+  "versusTextBriscaInfo": "Ñetti kart ci kenn ku nekk, ñetti wàll. Kart bu atout bu gën a kawe dina daan wala kart bu gën a kawe ci xeet wi ñu tàmbali. Ki daan moo di tàmbali wàll wi ci topp.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Ki daan wàll yu gën a bari moo di daan.",
+  "versusTextBriscaTrump": "Atout",
+  "versusTextBriscaShowHand": "Woneel samay kart",
+  "versusTextBriscaNextTrick": "Wàll wi ci topp",
+  "versusTextSecretSum": "Lim bu ñu boole te nëbb",
+  "versusTextSecretSumInfo": "Fokat bu nekk dina tànn ci lu nëbb lim 1 ba 3, te jéem xam limu boole tànn yu ñaari yi 2 ba 6. Ki gën a jege dina daan. Su seen diggante yamee, dinañu yam.",
+  "versusTextSecretNumber": "Lim bu nëbb",
+  "versusTextTotalGuess": "Seetal lim bi ñu boole",
+  "versusTextConfirmChoice": "Dëggalal",
+  "versusTextBlackjackStand": "Taxawal",
+  "versusTextBoardMatch": "---- ak ---- dinañu jéemante ci ****",
+  "versusTextCard": "Kart",
+  "versusTextCardMatch": "Kart yu mel ni",
+  "versusTextCardMatchCorrect": "Dëgg! +1",
+  "versusTextCardMatchFalse": "Juumte! -1",
+  "versusTextCardMatchInfo": "Xoolleen ñaari kart yi diirub 20 segond. Bu ñaari kart yi amee lim bu mel ni, laalal sa buton sa fokat bi ci des laale. Ku jëkk a laal te juumul dina jot 1 poñ; soo laalee lim yi wuute, ñàkk nga 1 poñ. Ki am poñ yu gën a bari daan.",
+  "versusTextCardMatchRound": "Ñaar yu mel ni",
+  "versusTextCardMatchTap": "DAÑU MEL NI!",
+  "versusTextCardRank": "Lim",
+  "versusTextCell": "Kaas",
+  "versusTextClockPass": "Joxal telefon bi",
+  "versusTextClockRunning": "Nëbb nañu waxtu wi. Taxawalal ko ci lu gën a jege juróomi segond.",
+  "versusTextClockStart": "Tàmbalil limu waxtu",
+  "versusTextClockStop": "TAXAW!",
+  "versusTextClockTarget": "Li ngay jublu: 5.000 s",
+  "versusTextClover": "trèfle",
+  "versusTextCoin": "xaalis bu weñ",
+  "versusTextCrown": "mbaxan bu buur",
+  "versusTextDanceDuel": "Jéemante ci fecc",
+  "versusTextDanceDuelInfo": "Ñaar ñépp feccleen diirub 20 segond ci woy wala yëngu-yëngu bi mbooloo mi tànn. Ñi ci des dinañu tànn ki daan.",
+  "versusTextDiamond": "diyamaŋ",
+  "versusTextDiceDuel": "Jéemante ci dé",
+  "versusTextDiceDuelInfo": "Fokat bu nekk dina sànni benn dé. Ki am lim bu gën a kawe dina daan; lim yu yam dañuy yam.",
+  "versusTextDiceRoll": "Sànnil dé",
+  "versusTextDraw": "Yam ngeen!",
+  "versusTextEmptyCell": "deful dara",
+  "versusTextFaceDown": "kanam ci suuf",
+  "versusTextFashionShow": "Jéemante ci défilé",
+  "versusTextFashionShowInfo": "Ci seen wàll, doxleen ni gën a bees ci seen yoonu défilé. Ku nekk am na ba 20 segond. Mbooloo mi dina wote défilé bu gën a baax.",
+  "versusTextFlexibilityDuel": "Jéemante ci yaram bu wéet",
+  "versusTextFlexibilityDuelInfo": "Taxawleen te seen óom tàll, jéemleen laal seeni baaraamu tànk. Fokat bi gën a àgg fu sori te xuttul óomam dina daan. Buleen tàll seen yaram ci doole.",
+  "versusTextFloorRaceDuel": "Dawantu ci suuf",
+  "versusTextFloorRaceDuelInfo": "Ci suuf su leer te amul lu bon, ñaar ñépp tëddleen te tànk yi ànd, loxo yi nekk ci weti yaram wi. Dawanteleen ba ci rëdd bu mujje bu ngeen tëral bu jege te dangeen du taxaw. Taxawleen bu ngeen yëgee ne neexul.",
+  "versusTextHeart": "xol",
+  "versusTextHigher": "Bu gën a kawe",
+  "versusTextHigherContinue": "Kart bi ci topp",
+  "versusTextHigherCorrect": "Dëgg!",
+  "versusTextHigherLower": "Bu gën a kawe wala bu gën a suufe",
+  "versusTextHigherLowerInfo": "Joxanteleen telefon bi ci seen wàll. Ku nekk dina jéem a xam ndax kart bi ci topp dina gën a kawe wala a suufe, juróomi yoon. As moo gën a kawe; ki gën a bari tontu yu jub dina daan.",
+  "versusTextHigherPass": "Joxal telefon bi",
+  "versusTextHigherProgress": "Miiraas",
+  "versusTextHigherReady": "Woneel sama kart",
+  "versusTextHigherWrong": "Dëggul!",
+  "versusTextHighFive": "Jéemante ci gaaw",
+  "versusTextHighFiveInfo": "Tàll-leen seen loxo. Ku nekk am na ñetti jéem ngir laal loxoy ki ci des laata muy génne loxoom. Soppalileen sas yi ci jéem bu nekk.",
+  "versusTextJokeDuel": "Jéemante ci ree yu bon",
+  "versusTextJokeDuelInfo": "Ci seen wàll, waxleen ree yu bon te du ngeen ree. Ki jëkk a ree dina ñàkk ndam li. Su kenn reewul, mbooloo mi dina tànn ki gën a reelu.",
+  "versusTextLightFalseStart": "Tàmbali bu juum",
+  "versusTextLightFinished": "Jeex na",
+  "versusTextLightNoReaction": "Tontu amul",
+  "versusTextLightNow": "DEMAL!",
+  "versusTextLightPress": "LAALAL!",
+  "versusTextLightWait": "XAARAL",
+  "versusTextLower": "Bu gën a suufe",
+  "versusTextMatched": "mel na ni",
+  "versusTextMemory": "Fàttaliku",
+  "versusTextMemoryInfo": "Seetal ñaari kart yu mel ni. Soo gisee ñaar yu mel ni, dingaa jot beneen wàll.",
+  "versusTextObjectFlirtDuel": "Jéemante ci wax yu rafet ci mbir",
+  "versusTextObjectFlirtDuelInfo": "Ku nekk ci ñiy fo dina wax kersa bu bees te reelu ci mbir mu dul boroom bakkan, ni lampe wala coussin. Mbooloo mi dina wote ki gën a reelu.",
+  "versusTextOddsEvens": "Lim bu séddool wala lim bu séddoo",
+  "versusTextOddsEvensInfo": "Tànn leen lim bu séddool wala lim bu séddoo ci ñaar, te ku nekk woneel baaraam 0 ba 5 ci benn saa. Booleleen leen ngir xam ki daan.",
+  "versusTextParanormalStoryDuel": "Téere yu xees",
+  "versusTextParanormalStoryDuelInfo": "Ku nekk ci ñiy fo dina nettali téereem bu gën a jaxasoo wala bu ngeen xamul. Mbooloo mi dina wote téere bi gën a yéeme.",
+  "versusTextPerfectTimer": "Montar bu jub",
+  "versusTextPerfectTimerInfo": "Ku nekk ci ñiy fo dafa wara taxawal ci lu nëbb montar bu nëbb ci lu gën a jege 5.000 segond. Joxanteleen telefon bi ci seen wàll. Ki gën a jege dina daan.",
+  "versusTextPoker": "Poker bu 5 kart",
+  "versusTextPokerDraw": "Dëggalal kart yi",
+  "versusTextPokerIntro": "Ku nekk dina jot juróomi kart te mën naa soppali ba ñett. Kart yi gën a baax dañuy daan. Joxanteleen telefon bi ci seen wàll.",
+  "versusTextPokerPass": "Joxal telefon bi fokat bi ñu wax turam. Moom rekk a wara won ay kartam.",
+  "versusTextPokerReveal": "Feeñalal samay kart",
+  "versusTextPokerSelection": "Tànn ba ñetti kart ngir soppali wala denc juróom yépp.",
+  "versusTextPong": "Pong bu njëkk",
+  "versusTextPongField": "Pong ci taxaw. Randalal bant bi ci kaw wala ci suuf ci wet.",
+  "versusTextPongInfo": "Ku nekk ci ñiy fo dinay saytu bant bi ci sa wetu telefon bi. Ku jëkk a àgg ci 3 poñ moo daan.",
+  "versusTextPrecision": "Njub",
+  "versusTextPrecisionAttempt": "Jéem",
+  "versusTextPrecisionInfo": "Ñaari fokat yi dinañu taxawal seen màndarga biy dox ci lu gën a jege digg bi. Ku nekk am na ñetti jéem ak 15 segond ci lépp. Jéem bu nekk dina may ba 100 poñ; ki am lim bu gën a bari daan.",
+  "versusTextPrecisionLast": "Jéem bu mujj",
+  "versusTextPrecisionPoints": "poñ",
+  "versusTextPrecisionStop": "TAXAW!",
+  "versusTextPrecisionTarget": "Taxawalal màndarga biy dox ci digg bi",
+  "versusTextPushUpDuel": "Jéemante ci push-up",
+  "versusTextPushUpDuelInfo": "Ñaar ñépp defleen push-up yu gën a bari te ngeen mën a def bu baax ci 20 segond. Limleen yi ñu def ba noppi bu baax rekk; ki am lim bu gën a bari moo daan. Taxawleen bu ngeen yëgee metit.",
+  "versusTextRockPaper": "Doj, këyit, sizo",
+  "versusTextRockPaperInfo": "Bu ñu limee ba ñett, ñaar ñépp woneleen doj, këyit wala sizo. Ki gën a daan ci ñetti wàll daan.",
+  "versusTextSpade": "pique",
+  "versusTextSquatDuel": "Jéemante ci squat",
+  "versusTextSquatDuelInfo": "Ñaar ñépp defleen squat yu gën a bari te ngeen mën a def bu baax ci 20 segond. Limleen yi ñu def ba noppi bu baax rekk; ki am lim bu gën a bari moo daan. Taxawleen bu ngeen yëgee metit.",
+  "versusTextStaring": "Jéemante ci xoolante",
+  "versusTextStaringInfo": "Xoolanteleen bët ci bët. Ki jëkk a tëj bëtam ci saa si wala ree dina ñàkk ndam li.",
+  "versusTextStart": "Tàmbalil",
+  "versusTextTap": "LAALAL!",
+  "versusTextTapRace": "Dawantu ci laal buton",
+  "versusTextTapRaceInfo": "Ñaari fokat yi dinañu laal seen buton ci lu gën a gaaw ci 10 segond. Ki am poñ yu gën a bari daan.",
+  "versusTextThumbWar": "Jéemante ci baaraam bu mag",
+  "versusTextThumbWarInfo": "Jàppanteleen loxo te jéem a tëye baaraamu loxoy ki ci des ci suuf diirub ñetti segond.",
+  "versusTextTicTacToe": "Ñett ci benn rëdd",
+  "versusTextTicTacToeInfo": "Ci seen wàll. Defal ñett ci benn rëdd ngir daan.",
+  "versusTextTrafficLight": "Lampe yoonu oto",
+  "versusTextTrafficLightInfo": "Xaaral ba mu wert, nga laal sa buton. Soo laalee bu xonqee, tàmbali bu juum la, dingaa ñàkk. Ki gën a gaaw a tontu daan.",
+  "versusTextTurn": "Wàll:",
+  "versusTextTwerkDuel": "Jéemante ci twerk",
+  "versusTextTwerkDuelInfo": "Ñaari fokat yi dinañu fecc twerk bu gàtt. Mbooloo mi dina wote ki defee lu gën a bees; ànd ci fo bi ci seen coobare la.",
+  "versusTextVersus": "Jéemante",
+  "versusTextVs": "VS",
+  "versusTextWanted": "Li ñuy wut",
+  "versusTextWantedFind": "Seet",
+  "versusTextWantedInfo": "Gisal ñetti nataal yu mel ni ci 35 nataal yiy dox ci say barab. Ki jëkk a gis ñett yépp daan. Su 20 segond wéyee, ki am poñ yu gën a bari daan; su seen poñ yamee, dinañu yam.",
+  "versusTextWins": "moo daan!",
+  "volumeTooltip": "Kàttanu baat",
+  "wait": "Xaaral…",
+  "webLoadGamesFailed": "Mënuñu feeñal fo yi. Xoolal sa jokkoo internet.",
+  "whatDoYouPreferUpper": "BAN NGA GËN A BËGG?",
+  "yoNuncaUpper": "MUSUMAA KO DEF",
+  "rewardShop_reorderPlayers": "Soppalil rëddu fokat yi",
+  "rewardShop_statistics": "Limu mbiri po",
+  "rewardShop_bottleGame": "Wëlbati buteel bi",
+  "rewardShop_playTime": "Waxtu fo",
+  "rewardShop_features": "Li app bi mën a def",
+  "gameStats_progress": "Li nga def ba léegi ci po bi",
+  "gameStats_activity": "Ñaata laa fo?",
+  "gameStats_time": "Waxtu",
+  "gameStats_totalTime": "Waxtu wépp",
+  "gameStats_prompts": "Laaj ak sas",
+  "gameStats_gamesAndSpins": "Fo ak wëlbati",
+  "gameStats_boardSpaces": "Kaas yu tabloo",
+  "gameStats_group": "Sama mbooloo",
+  "gameStats_groupSize": "Màggu mbooloo mi",
+  "gameStats_groupPlayers": "Kan ngay fo ak moom?",
+  "gameStats_averagePlayers": "Lim bu yam ci diggu fokat yi",
+  "gameStats_noData": "Xibaar amul ba léegi",
+  "gameStats_versusDraws": "Jéemante yu yam",
+  "gameStats_versusMatches": "Fo ci xeetu jéemante bu nekk",
+  "gameStats_trackingNotice": "Limu po yu bees dañuy bind li dale ci yeesal bii.",
+  "gameStats_spins": "Wëlbati",
+  "rouletteModeForFun": "Ngir fo rekk"
+}

@@ -1,0 +1,589 @@
+{
+  "@@locale": "dje",
+  "achievementDescription_christmas_list_switch": "Noël waato ra, ni ma ciyako fo kaa Père Noël ize hanseyaney wala ize laaley maa tira ra ka daŋ afo din ra.",
+  "achievementDescription_countdown_100": "Sanney zangu du kaŋ ga hin ka kabu banda.",
+  "achievementDescription_countdown_300": "Sanney zangu hinza du kaŋ ga hin ka kabu banda.",
+  "achievementDescription_countdown_all": "Kabu banda sanney kulu du.",
+  "achievementDescription_daredevil_100": "Goy zangu du.",
+  "achievementDescription_daredevil_all": "Goyey kulu du.",
+  "achievementDescription_easter_eggs": "Pâques waato ra, gunguri iyye kaŋ i na tugu kulu ceeci.",
+  "achievementDescription_filthy_rich": "Point 1000 no ni ma gaay waati folloku ra.",
+  "achievementDescription_generic_321_played": "Ni ma 3, 2, 1...! ciya.",
+  "achievementDescription_generic_all_played": "Ciyaŋ dumey kulu guna.",
+  "achievementDescription_generic_impostor_played": "Ni ma Ciyako tangari ciya cee fo.",
+  "achievementDescription_generic_most_likely_played": "Ni ma «May no araŋ ga tammaha?» ciya.",
+  "achievementDescription_generic_never_played": "Ni ma «Ay mana te abada» ciya.",
+  "achievementDescription_generic_teams_played": "Ekip goyey ciya.",
+  "achievementDescription_generic_terrible_played": "Suubari laaley ciya.",
+  "achievementDescription_generic_truth_dare_played": "Cimi wala goy ciya.",
+  "achievementDescription_generic_versus_played": "Versus ciya cee fo.",
+  "achievementDescription_halloween_jokers": "Halloween joker taaci kulu feeri carte marga hinka ra.",
+  "achievementDescription_horse_race_four_suits": "Ni ma hin carte dumi taaci kulu ra.",
+  "achievementDescription_horse_race_played": "Bari zuru sintin.",
+  "achievementDescription_impostor_100": "Ciyako tangari ra, ciyako al’aday senni dumi zangu du.",
+  "achievementDescription_impostor_all": "Ciyako tangari ra, ciyako al’aday senney kulu du.",
+  "achievementDescription_impostor_role_master": "Ciyako tangari ra, ni ma hin ciyako folloku se ciyako al’ada, ciyako tangari nda ciyako tugante takey kulu ra.",
+  "achievementDescription_minigame_explorer": "Ciyaŋ kayney kulu ciya tira ra.",
+  "achievementDescription_most_likely_legend": "«May no araŋ ga tammaha?» hãayaney kulu du.",
+  "achievementDescription_never_100": "«Ay mana te abada» sanney zangu du.",
+  "achievementDescription_never_300": "«Ay mana te abada» sanney zangu hinza du.",
+  "achievementDescription_never_500": "«Ay mana te abada» sanney zangu gu du.",
+  "achievementDescription_never_all": "«Ay mana te abada» sanney kulu du.",
+  "achievementDescription_roulette_master_of_gambling": "Roulette ra, ni ma nooru daŋ zero ga ka hin.",
+  "achievementDescription_roulette_place_your_bets": "Roulette ciya cee fo.",
+  "achievementDescription_team_challenge_champion": "Ekip goyey kulu du.",
+  "achievementDescription_terrible_decisions_expert": "Suubari laaley kulu du.",
+  "achievementDescription_truth_seeker": "Cimi hãayaney kulu du.",
+  "achievementDescription_wombo_combo_champion": "Wombo Combo ciyaŋ fo banandi.",
+  "achievementDescription_wombo_combo_geek": "Bayyaŋ hãayaney kulu du.",
+  "achievementEasterEgg": "Pâques gunguri tugante",
+  "achievementsCount": "{completed} feerante {total} ra",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "achievementsLoadError": "I mana hin ka koyyan bayrandi.",
+  "achievementsLocked": "Tugante",
+  "achievementsPlayUnavailable": "Google Play Games si goy. Ni ga hin ka ni hinayaney guna ne.",
+  "achievementsRefreshProgress": "Hinayaney taagandi",
+  "achievementsTitle": "Hinayaney",
+  "achievementsUnlocked": "Feerante",
+  "achievementTitle_christmas_list_switch": "Noël: ize laala wala ize hanse?",
+  "achievementTitle_countdown_100": "3, 2, 1...!: ciyako taaga",
+  "achievementTitle_countdown_300": "3, 2, 1...!: baykoy",
+  "achievementTitle_countdown_all": "3, 2, 1...!: ciyako maa beeri",
+  "achievementTitle_daredevil_100": "Cimi wala goy: boro kaŋ si humburu",
+  "achievementTitle_daredevil_all": "Cimi wala goy: boro kaŋ si humburu II",
+  "achievementTitle_easter_eggs": "Pâques: gunguri ceeciko",
+  "achievementTitle_filthy_rich": "Alman beero",
+  "achievementTitle_generic_321_played": "3, 2, 1...!: kabu banda sintin",
+  "achievementTitle_generic_all_played": "Fete ciyaŋ ceeciko",
+  "achievementTitle_generic_impostor_played": "Ciyako tangari: i ga tammaha a",
+  "achievementTitle_generic_most_likely_played": "May no araŋ ga tammaha?: suubari jina",
+  "achievementTitle_generic_never_played": "Ay mana te abada: ciyaŋ cee jina",
+  "achievementTitle_generic_teams_played": "Ekip goyey: ekip ciyako",
+  "achievementTitle_generic_terrible_played": "Suubari laaley: suubari šenda",
+  "achievementTitle_generic_truth_dare_played": "Cimi wala goy: ni waato",
+  "achievementTitle_generic_versus_played": "Versus: tangam cee jina",
+  "achievementTitle_halloween_jokers": "Duniya banando joker taaci",
+  "achievementTitle_horse_race_four_suits": "Bari zuru: carte dumi taaci",
+  "achievementTitle_horse_race_played": "Bari zuru: sintin nango",
+  "achievementTitle_impostor_100": "Ciyako tangari: tangari baykoy",
+  "achievementTitle_impostor_all": "Ciyako tangari: ciyako maa beeri",
+  "achievementTitle_impostor_role_master": "Goyo dumey kulu baykoy",
+  "achievementTitle_minigame_explorer": "Ciyaŋ kayney ceeciko",
+  "achievementTitle_most_likely_legend": "May no araŋ ga tammaha?: ciyako maa beeri",
+  "achievementTitle_never_100": "Ay mana te abada: ciyako taaga",
+  "achievementTitle_never_300": "Ay mana te abada: ciyako kaŋ ga ciya waati kulu",
+  "achievementTitle_never_500": "Ay mana te abada: baykoy",
+  "achievementTitle_never_all": "Ay mana te abada: ciyako maa beeri",
+  "achievementTitle_roulette_master_of_gambling": "Roulette: nooru ciyaŋ baykoy",
+  "achievementTitle_roulette_place_your_bets": "Roulette: nooru daŋ",
+  "achievementTitle_team_challenge_champion": "Ekip goyey hinko",
+  "achievementTitle_terrible_decisions_expert": "Suubari laaley baykoy",
+  "achievementTitle_truth_seeker": "Cimi wala goy: cimi ceeciko",
+  "achievementTitle_wombo_combo_champion": "Wombo Combo hinko",
+  "achievementTitle_wombo_combo_geek": "Wombo Combo baykoy",
+  "add": "Tonton",
+  "addNamesHint": "Maaɲey tonton",
+  "addNamesUnlockModes": "Ciyakey tonton hala ni ma ciyaŋ dumey, goyey nda hãayaney boobo feeri",
+  "adultWarning": "App wo gonda sanney kaŋ ga hima boro beerey se nda baji sanney. A ga hima boro beerey hinné se.",
+  "appearanceApply": "Goy nd'a",
+  "appearanceBlue": "Boogu",
+  "appearanceButton": "Butoŋ {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "appearanceDarkMode": "Bii dukko",
+  "appearanceEventInterface": "Fete guna nango",
+  "appearanceGreen": "Tasi",
+  "appearanceInvalidColor": "Ni si hin ka ikaaray wala bibbi suuban.",
+  "appearanceLightColor": "Bii kaaray guna nango",
+  "appearanceNormalOnly": "Guna nango gaabante ga barmay hinne; fete biiɲey si barmay.",
+  "appearanceRed": "Ciray",
+  "appearanceTitle": "Guna taka",
+  "appStartupFailed": "I mana hin ka Wombo Combo sintin.\n{error}",
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "back": "Ka ye banda",
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "betOnWinningHorse": "Nooru daŋ bari ga kaŋ ni ga tammaha a ga hin",
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "blueTeam": "Ekip boogu",
+  "bugReportAdditionalInfoHint": "Ifo no ka te? Ifo no ni ga batu kaŋ ga te?",
+  "bugReportAdditionalInfoLabel": "Bayrando tontonante",
+  "bugReportCategoryFunctionality": "Goyyan taka",
+  "bugReportCategoryOther": "Hay tana",
+  "bugReportCategoryTranslation": "Šenni bareyaŋ",
+  "bugReportDiagnosticsNote": "Guna nango sohõda goy bayrando ga tonton nga boŋ se. Ciyakey maaɲey si a ra.",
+  "bugReportSend": "Tira donton",
+  "bugReportSendFailed": "I mana hin ka tira donton",
+  "bugReportSendFailedCopied": "Dontoni mana hin. Tira berandi ka gaay kapi nango ra.",
+  "bugReportSending": "I go ga donton…",
+  "bugReportSent": "Tira dontonandi nda boori",
+  "bugReportTitle": "Taali bayrandi",
+  "bugReportTypeLabel": "Taali dumi",
+  "cellChallengeTitle": "Goy",
+  "cellGeekQuestionTitle": "Bayyaŋ hãayan",
+  "cellLabel": "Kare:",
+  "cellNumber": "Kare {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "Barmayyaney ga gaay ngey boŋ se",
+  "choose": "Suuban:",
+  "christmasGoodTeam": "Ize hanseyaney",
+  "christmasNaughtyTeam": "Ize laaley",
+  "congratulations": "Nda goy!",
+  "continueButton": "Koy jine",
+  "currentPlayers": "Ciyakey sohõda ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dareUpper": "GOY",
+  "deck": "Carte marga",
+  "deckCards": "{count, plural, =0{Carte 0} =1{Carte 1} other{Carte {count}}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "discards": "Carte hurantey",
+  "drawCard": "Carte fo zaa",
+  "duplicateName": "Maa wo go no za a ga gay",
+  "empty": "Koonto",
+  "enterName": "Maa fo hantum",
+  "everyoneWins": "Boro kulu hin!",
+  "firstPlayer": "Ciyako jina",
+  "fortuneWheel": "Alheri carra",
+  "game321Drink": "3, 2, 1...!",
+  "gameBoardNotConfigured": "Taali: ciyaŋ walha mana soolu",
+  "gameDrinkRoulette": "Roulette",
+  "gameHorseRace": "Bari zuru",
+  "gameImpostor": "Ciyako tangari",
+  "gameMostLikely": "May no araŋ ga tammaha?",
+  "gameTerribleDecisions": "Suubari laaley",
+  "gameTruthDare": "Cimi wala goy",
+  "gameWomboCombo": "Wombo Combo",
+  "gameYoNunca": "Ay mana te abada",
+  "homeWidgetFirstLaunch": "App feeri cee fo hala widget ma tun",
+  "horseRaceProgressA11y": "{suit}: fondo {position} {total} ra",
+  "@horseRaceProgressA11y": {
+    "placeholders": {
+      "suit": {
+        "type": "String"
+      },
+      "position": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextAllImpostorsFound": "Ciyako tangari kulu diyandi!",
+  "impostorTextAtLeastThree": "Ciyako hinza no ga hima ka bara, kulu kayna.",
+  "impostorTextBeginDiscussion": "Sanni sintin",
+  "impostorTextChooseElimination": "Boro kaŋ ga kaa ciyaŋ ra suuban. Ni si hin ka vote ni boŋ se.",
+  "impostorTextConfirmVote": "Vote tabatandi",
+  "impostorTextDescribeWords": "Senney fahamandi bila k'i ci šenni ra. Ceeci ka bay may no ga tangari te.",
+  "impostorTextEliminatedPlayer": "Ciyako kaŋ kaa ciyaŋ ra",
+  "impostorTextEveryonesRoles": "Ciyakey kulu goyo",
+  "impostorTextFinishRevealRoles": "Banandi ka goyey cabe",
+  "impostorTextFirstToSpeak": "Sanni jina teeko",
+  "impostorTextGameOver": "Ciyaŋ ban",
+  "impostorTextHideCard": "Carte tugu",
+  "impostorTextImpostor": "Ciyako tangari",
+  "impostorTextImpostorCard": "Ni no ciyako tangari. Ma si naŋ boro bay!",
+  "@impostorTextImpostorCard": {
+    "description": "Social deduction / bluffing game: the impostor must avoid being recognized by other players. 'Blend in' means act inconspicuously, not physically mix substances."
+  },
+  "impostorTextImpostorCounter": "Ciyako tangari (senni si no)",
+  "impostorTextImpostorsWin": "Ciyako tangari hinna ga saba nda ciyako kaŋ cindi hinna wala ga bisa i.",
+  "impostorTextKeyWords": "Senni beerey",
+  "impostorTextKeyWordsInfo": "Senni beeri folloku hinne ciyako al’ada hinka kulu se (beero hinza). Senney ga fay: ciyako kulu ga carte folloku hinne du.",
+  "impostorTextManualVotingInfo": "Araŋ ma vote fonda suuban araŋ boŋ se. App si vote dinney margu.",
+  "impostorTextMultipleRounds": "Vote cee boobo",
+  "impostorTextMultipleRoundsInfo": "Araŋ ma ye ka te hala ciyako tangari kulu diyandi wala ngey hinna ma saba nda ciyako tana kaŋ cindi hinna.",
+  "impostorTextNewGame": "Ciyaŋ taaga",
+  "impostorTextNextPlayer": "Ciyako kaŋ ga kaa banda",
+  "impostorTextNextRound": "Ciyaŋ cee kaŋ ga kaa banda",
+  "impostorTextPassTo": "No",
+  "impostorTextPassVoter": "Foonu no boro kaŋ ga vote te se. Boro tana ma si nga suubaro di.",
+  "impostorTextPlayerCount": "Ciyako {count}",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRegular": "Al’ada",
+  "impostorTextRevealCard": "Carte cabe",
+  "impostorTextRoleLimits": "Ciyako tangari hinna ga hima ka jaase nda ciyakey jere. Ciyako tangari nda ciyako tugantey hinna ka margu ma si ciyakey jere bisa.",
+  "impostorTextRoleValue": "Goyo: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextRoundNumber": "Ciyaŋ cee {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextSecretCard": "Ni carte tugante",
+  "impostorTextSecretVoting": "Vote tugante",
+  "impostorTextSecretVotingInfo": "Ciyako kulu ga vote te tugu-tugu.",
+  "impostorTextSeeFinalResult": "Banando alhukum guna",
+  "impostorTextSetUpGame": "Ciyaŋ soolu",
+  "impostorTextShowCandidates": "Borey kaŋ i ga suuban cabe",
+  "impostorTextStartError": "I mana hin ka ciyaŋ sintin. Sooluyey guna.",
+  "impostorTextStartGame": "Ciyaŋ sintin",
+  "impostorTextStartSecretVoting": "Vote tugante sintin",
+  "impostorTextTimeToGiveClues": "Bayrando kayney ciyaroo waato to!",
+  "impostorTextUndercover": "Ciyako tugante",
+  "impostorTextUndercoverCounter": "Ciyako tugantey (senni kaŋ ga hima)",
+  "impostorTextUndercoverInfo": "Ciyako tugante ga senni tana di, a si nga goyo bay.",
+  "impostorTextVoteAgain": "Vote ye ka te",
+  "impostorTextVotesCount": "Vote {count}",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingComplete": "Vote ban.",
+  "impostorTextVotingResults": "Vote alhukumey",
+  "impostorTextVotingTie": "Sabama: boro si kaa ciyaŋ ra.",
+  "lastPlayer": "Ciyako kokor banda",
+  "managePlayers": "Ciyakey juwal",
+  "managePlayersButton": "Ciyakey juwal",
+  "manageTeam": "Ekip juwal",
+  "mostLikelyUpper": "MAY NO ARAŊ GA TAMMAHA?",
+  "myBets": "Ay nooru daŋyaney:",
+  "nameTooLong": "Maaɲo ma si harfu 15 bisa",
+  "next": "Jine",
+  "nextChallenge": "Goy kaŋ ga kaa banda",
+  "nextPlayer": "Ciyako kaŋ ga kaa banda",
+  "noBetsYet": "I mana nooru daŋ jina",
+  "noChanges": "BARMAYYANI SI NO",
+  "placeYourBets": "Araŋ ma nooru daŋ!",
+  "playAgain": "Ye ka ciya",
+  "playerNameHint": "Ciyako maaɲo",
+  "playersLabel": "Ciyakey:",
+  "playersReady": "{count, plural, =1{Ciyako 1 soolante} other{Ciyako {count} soolante}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playerWon": "{player} hin ciyaŋoo ra",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "preferenceTitle": "Ifo no ni ga baa?",
+  "previous": "Kaŋ bisa",
+  "privacyOptionsTooltip": "Sutura suubarey",
+  "raceAboutToStart": "Zuru ga sintin sohõ!",
+  "redTeam": "Ekip ciray",
+  "rewardShop_balance": "Point kaŋ cindi",
+  "rewardShop_billiards": "Billard balo",
+  "rewardShop_bowling": "Bowling ginay",
+  "rewardShop_bunny": "Pâques agusta",
+  "rewardShop_buy": "Day",
+  "rewardShop_can": "Soda kuusu",
+  "rewardShop_controller": "Ciyaŋ juwal jinay",
+  "rewardShop_dart": "Huryaŋ tongay",
+  "rewardShop_disco": "Disco balo",
+  "rewardShop_fortuneWheel": "Alheri carra",
+  "rewardShop_gift": "Père Noël",
+  "rewardShop_glass": "Koppize koonante",
+  "rewardShop_heel": "Tampa kuuyan",
+  "rewardShop_horse": "Bari",
+  "rewardShop_ice": "Hari kankante",
+  "rewardShop_images": "Ciyako maa biɲey",
+  "rewardShop_impostor": "Ciyako tangari",
+  "rewardShop_joker": "Joker",
+  "rewardShop_linkedPlayers": "Ciyakey haw care",
+  "rewardShop_manualIcons": "Ciyako maa biɲey suuban",
+  "rewardShop_nextRefresh": "A ga taagandi {time} banda",
+  "rewardShop_phone": "Foonu",
+  "rewardShop_pumpkin": "Kaayi wayboro",
+  "rewardShop_soda": "Soda butel",
+  "rewardShop_title": "Bana maasu nango",
+  "rouletteBlack": "Bibbi",
+  "rouletteBlackUpper": "BIBBI",
+  "rouletteColorResult": "Bii: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "rouletteColumnOne": "Colonne 1",
+  "rouletteColumnThree": "Colonne 3",
+  "rouletteColumnTwo": "Colonne 2",
+  "rouletteEven": "Hinka-hinka",
+  "rouletteEvenUpper": "HINKA-HINKA",
+  "rouletteFirstDozen": "Way cindi hinka jina",
+  "rouletteGreen": "Tasi",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteOdd": "Foo-foo",
+  "rouletteOddUpper": "FOO-FOO",
+  "roulettePayoutTwoToOne": "2 se 1",
+  "rouletteRed": "Ciray",
+  "rouletteRedUpper": "CIRAY",
+  "rouletteResult": "Roulette alhukumo",
+  "rouletteSecondDozen": "Way cindi hinka ihinkanta",
+  "rouletteThirdDozen": "Way cindi hinka ihinzanta",
+  "secondsRemaining": "Segondi kaŋ cindi",
+  "skipTimer": "Waati kabu-kašin bisa",
+  "spinRoulette": "Roulette kuubi",
+  "startRace": "Zuru sintin",
+  "startTimer": "Waati kabu-kašin sintin",
+  "suitBastos": "Bundey",
+  "suitCopas": "Koppizey",
+  "suitEspadas": "Takubaɲey",
+  "suitOros": "Nooru zotey",
+  "supportLicenses": "Wombo Combo boŋ sanney",
+  "supportOnlineProjects": "Ni ga hin k'ay gaakasinay hala ay goyey ma cindi internet ra!",
+  "supportOpenLinkFailed": "I mana hin ka lien feeri.",
+  "supportOtherProjects": "Goy taagayaŋ taney",
+  "supportProjectTooltip": "Goyo gaakasinay",
+  "tapAnywhereToContinue": "Nango kulu naagu hala ni ma koy jine",
+  "tapDiceToRoll": "Naagu hala ni ma\ndice hur",
+  "tapToSkip": "Naagu hala ni ma bisa",
+  "teams": "Ekipey",
+  "thanksForPlaying": "Fo nda Wombo Combo ciyaŋoo!",
+  "timeUp": "Waato ban!",
+  "truthTitle": "Cimi",
+  "truthUpper": "CIMI",
+  "turnOf": "Boro waato:",
+  "versusTextArmWrestle": "Kambe gaabi tangam",
+  "versusTextArmWrestleInfo": "Araŋ ma kambe guusawey daŋ tafal tabbatante ga, ka care kambe di ka ceeci ka ciyako tana kambo zunandi. Da ni ga bin, fay da waati din.",
+  "versusTextBetPrompt": "May no ni ga tammaha ga hin? Araŋ ma nooru daŋ!",
+  "versusTextBlackjack": "Blackjack",
+  "versusTextBlackjackHit": "Carte tana zaa",
+  "versusTextBlackjackInfo": "Ciyako kulu ga carte hinka du. Aforiyayaŋ zaa wala fay. Hinnako ga hima ka bisa boro kulu, amma a hinna ma si 21 bisa.",
+  "minigamesTitle": "Ciyaŋ kayney",
+  "versusTextConnectFour": "Taaci deegi fo ra",
+  "versusTextConnectFourInfo": "Ciyaŋ hay fo naŋ a ma zunbu colonne fo ra. Hay taaci daŋ care banda, beene-ganda wala kuray-kuray deegi ra hala ni ma hin.",
+  "versusTextSlidingTicTacToe": "Morpion kaŋ ga dira",
+  "versusTextSlidingTicTacToeInfo": "Araŋ boro kulu ma ciyaŋ hay hinza daŋ, waato din banda araŋ ga hin ka dira cee gu. Ni ciyaŋ hayo fo ganji kare koonto fo ra. Hay hinza deegi fo ra ga hin. Da a manti yaadin, boro kulu ciyaŋ cee ahakku banda i ga saba.",
+  "versusTextSelectPiece": "Ciyaŋ hay fo suuban",
+  "versusTextSelectDestination": "Kare koonto fo suuban",
+  "versusTextBrisca": "Brisca",
+  "versusTextBriscaInfo": "Boro kulu carte hinza, ciyaŋ cee hinza. Atout carte ibeero ga hin, wala carte ibeero dumi kaŋ nda ciyaŋ cee sintin ra. Hinnako ga ciyaŋ cee tana sintin.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Boro kaŋ hin cee boobo no ga hin.",
+  "versusTextBriscaTrump": "Atout",
+  "versusTextBriscaShowHand": "Ay cartey cabe",
+  "versusTextBriscaNextTrick": "Ciyaŋ cee tana",
+  "versusTextSecretSum": "Kabuyan tugante",
+  "versusTextSecretSumInfo": "Ciyako kulu ga hinna fo suuban tugu-tugu 1 hala 3 ra ka tammaha hinna hinka din margu 2 hala 6 ra. Boro kaŋ tammaha maati alhukumoo gumo ga hin. Da i ga saba, sabama no.",
+  "versusTextSecretNumber": "Hinna tugante",
+  "versusTextTotalGuess": "Margu hinna tammaha",
+  "versusTextConfirmChoice": "Tabatandi",
+  "versusTextBlackjackStand": "Fay",
+  "versusTextBoardMatch": "---- nda ---- ga care tangam **** ra",
+  "versusTextCard": "Carte",
+  "versusTextCardMatch": "Carte ga hin care",
+  "versusTextCardMatchCorrect": "Cimi no! +1",
+  "versusTextCardMatchFalse": "Taali no! -1",
+  "versusTextCardMatchInfo": "Carte hinka guna segondi 20 ra. Da i hinnaɲey ga saba, ni butoŋ naagu ciyako tana jina. Naagu cimi jina ga point 1 no ni se; da i hinna si saba, naaguyaŋ ga point 1 kaa. Point hinna beero ga hin.",
+  "versusTextCardMatchRound": "Hinka",
+  "versusTextCardMatchTap": "I GA SABA!",
+  "versusTextCardRank": "Hinna",
+  "versusTextCell": "Kare",
+  "versusTextClockPass": "Foonu no",
+  "versusTextClockRunning": "I na waato tugu. Fay nango kaŋ ga maati segondi gu gumo.",
+  "versusTextClockStart": "Waati kabu-kašin sintin",
+  "versusTextClockStop": "FAY!",
+  "versusTextClockTarget": "Gaabandi: segondi 5.000",
+  "versusTextClover": "Tasi fo kaŋ gonda kobey hinza",
+  "versusTextCoin": "Nooru zoto",
+  "versusTextCrown": "Bonkoore",
+  "versusTextDanceDuel": "Gaana tangam",
+  "versusTextDanceDuelInfo": "Araŋ boro hinka ma gaana te segondi 20 ra nda ekip kaŋ ga dooni wala gaana jinde suuban. Boro taney ga hinko suuban.",
+  "versusTextDiamond": "Almaz",
+  "versusTextDiceDuel": "Dice huryaŋ tangam",
+  "versusTextDiceDuelInfo": "Ciyako kulu ga dice folloku hur. Hinna beero ga hin; da hinnaɲey ga saba, sabama.",
+  "versusTextDiceRoll": "Dice hur",
+  "versusTextDraw": "Sabama!",
+  "versusTextEmptyCell": "koonante",
+  "versusTextFaceDown": "bii ganda",
+  "versusTextFashionShow": "Bankaray dira tangam",
+  "versusTextFashionShowInfo": "Araŋ ma care banda araŋ dira alhaali taaga cabe. Araŋ boro kulu gonda segondi 20 hala. Ekipoo ga dira alhaali iboryo suuban vote ra.",
+  "versusTextFlexibilityDuel": "Gaham yaamyaŋ tangam",
+  "versusTextFlexibilityDuelInfo": "Kay ni gunguɲey hanse ka ceeci ka ni ce kambe izey di. Boro kaŋ ga koy mooru gumo bila nga gunguɲey kanji ga hin. Ma si ni boŋ gaabi.",
+  "versusTextFloorRaceDuel": "Ganda ra zuru",
+  "versusTextFloorRaceDuelInfo": "Ganda koonante kaŋ sinda hãsi ra, araŋ boro hinka ma kani ka cey margu ka kambey daŋ gahamo jarga. Zuru hala nango maate kaŋ araŋ ga yadda a ga bila tunyaŋ. Da a si ni se boori, fay.",
+  "versusTextHeart": "Duso",
+  "versusTextHigher": "Ibeero",
+  "versusTextHigherContinue": "Carte kaŋ ga kaa banda",
+  "versusTextHigherCorrect": "Cimi no!",
+  "versusTextHigherLower": "Ibeero wala ikayna",
+  "versusTextHigherLowerInfo": "Araŋ ma foonu zaa care banda. Ciyako kulu ga tammaha cee gu da carte tana ga bisa wala jaase. As ga bisa kulu; boro kaŋ na tammaha cimi boobo te ga hin.",
+  "versusTextHigherPass": "Foonu no",
+  "versusTextHigherProgress": "Tammaha",
+  "versusTextHigherReady": "Ay carte cabe",
+  "versusTextHigherWrong": "Taali no!",
+  "versusTextHighFive": "Teliyyan tangam",
+  "versusTextHighFiveInfo": "Araŋ kambey salle jine. Ciyako kulu gonda cee hinza ka ceeci ka ciyako tana kambo mooru za a mana nga kambo sambu. Cee kulu banda araŋ ma goyey barmay.",
+  "versusTextJokeDuel": "Daaray laala tangam",
+  "versusTextJokeDuelInfo": "Araŋ ma daarayay laaley ci care banda bila haaruyaŋ. Ciyako kaŋ haaru jina ga zaama. Da boro mana haaru, ekipoo ga daaray kaŋ ga haarandi gumo suuban.",
+  "versusTextLightFalseStart": "Sintin waati jina",
+  "versusTextLightFinished": "Ban",
+  "versusTextLightNoReaction": "Tuuyan si no",
+  "versusTextLightNow": "KOY!",
+  "versusTextLightPress": "NAAGU!",
+  "versusTextLightWait": "BATU",
+  "versusTextLower": "Ikayna",
+  "versusTextMatched": "i ga saba",
+  "versusTextMemory": "Fongu",
+  "versusTextMemoryInfo": "Care kaŋ ga hima du hinka-hinka. Da ni du care hinka, ni ga ciya cee tana.",
+  "versusTextObjectFlirtDuel": "Hay fo saabuyaŋ tangam",
+  "versusTextObjectFlirtDuelInfo": "Ciyako kulu ma annoora wala haya kaŋ sinda fundi saabu nda sanni taaga kaŋ ga haarandi, sanda fitilla wala dorobiya. Ekipoo ma vote te goy kaŋ ga haarandi gumo se.",
+  "versusTextOddsEvens": "Foo-foo wala hinka-hinka",
+  "versusTextOddsEvensInfo": "Foo-foo wala hinka-hinka suuban, araŋ boro kulu ma kambe-ize 0 hala 5 cabe waati folloku ra. I margu ka hinko bay.",
+  "versusTextParanormalStoryDuel": "Sanni al'ajabi",
+  "versusTextParanormalStoryDuelInfo": "Ciyako kulu ma nga sanni kaŋ ga al'ajabi wala tugante gumo ci. Ekipoo ma vote te sanni kaŋ ga al'ajabi gumo se.",
+  "versusTextPerfectTimer": "Waati kabu hannante",
+  "versusTextPerfectTimerInfo": "Ciyako kulu ma waati kabu-kašin tugante kay tugu-tugu nango kaŋ ga maati segondi 5.000 gumo. Araŋ ma foonu no care se ciyaŋ cee cindi ra. Boro kaŋ ga maati gumo no ga hin.",
+  "versusTextPoker": "Poker carte gu",
+  "versusTextPokerDraw": "Cartey tabatandi",
+  "versusTextPokerIntro": "Ciyako kulu ga carte gu du, a ga hin ka carte hinza hala barmay. Boro kaŋ cartey ga boori gumo ga hin. Araŋ ma foonu no care se ciyaŋ cee cindi ra.",
+  "versusTextPokerPass": "Foonu no ciyako kaŋ i na maaɲo cabe se. Nga folloku ma nga cartey feeri.",
+  "versusTextPokerReveal": "Ay cartey feeri",
+  "versusTextPokerSelection": "Carte hinza hala suuban ka barmay wala gu kulu gaay.",
+  "versusTextPong": "Pong žeenoo",
+  "versusTextPongField": "Pong beene-ganda guna nango ra. Ganda wala beene walha ganji jarga.",
+  "versusTextPongInfo": "Ciyako kulu ga foonu nga jarga walha juwal. Boro kaŋ du point 3 jina ga hin.",
+  "versusTextPrecision": "Tammasa cimi",
+  "versusTextPrecisionAttempt": "Ceeciyan",
+  "versusTextPrecisionInfo": "Ciyako hinka kulu ga nga boŋ tammaasa kaŋ ga dira kay nango game kaŋ ga maati gumo ra. Araŋ boro kulu gonda ceeci cee 3 nda segondi 15 kulu. Ceeci cee kulu ga point 100 hala no; boro kaŋ pointowey margu hinna ga bisa kulu ga hin.",
+  "versusTextPrecisionLast": "Ceeciyan kokor banda",
+  "versusTextPrecisionPoints": "pointowey",
+  "versusTextPrecisionStop": "FAY!",
+  "versusTextPrecisionTarget": "Tammaasa kaŋ ga dira kay game ra",
+  "versusTextPushUpDuel": "Pompe tangam",
+  "versusTextPushUpDuelInfo": "Araŋ boro hinka ma pompe te nda deebi segondi 20 ra hala araŋ ga hin. Pompe kaŋ te nda takaa boori hinne kabu; boro kaŋ hinna ga bisa kulu ga hin. Da ni ga bin, fay.",
+  "versusTextRockPaper": "Tondi, takarda, sizoo",
+  "versusTextRockPaperInfo": "Da araŋ ce hinza, araŋ boro hinka ma tondi, takarda wala sizoo cabe. Boro kaŋ hin cee boobo ciyaŋ cee hinza ra ga hin.",
+  "versusTextSpade": "Pique",
+  "versusTextSquatDuel": "Zunbu ka tun tangam",
+  "versusTextSquatDuelInfo": "Araŋ boro hinka ma zunbu ka tun cee boobo segondi 20 ra hala araŋ ga hin. Zunbu ka tun kaŋ te nda takaa boori hinne kabu; boro kaŋ hinna ga bisa kulu ga hin. Da ni ga bin, fay.",
+  "versusTextStaring": "Care moy guna tangam",
+  "versusTextStaringInfo": "Araŋ ma care moy guna. Boro kaŋ na nga moy daŋ wala haaru jina ga zaama.",
+  "versusTextStart": "Sintin",
+  "versusTextTap": "NAAGU!",
+  "versusTextTapRace": "Naaguyaŋ zuru",
+  "versusTextTapRaceInfo": "Ciyako hinka kulu ma nga boŋ butoŋ naagu cahã-cahã segondi 10 ra. Hinna beero ga hin.",
+  "versusTextThumbWar": "Kambe-ize beero tangam",
+  "versusTextThumbWarInfo": "Araŋ ma care kambe haw ka ceeci ka ciyako tana kambe-ize beero daŋ ganda segondi hinza ra.",
+  "versusTextTicTacToe": "Morpion",
+  "versusTextTicTacToeInfo": "Araŋ ma ciya care banda. Ciyaŋ hay hinza daŋ deegi fo ra hala ni ma hin.",
+  "versusTextTrafficLight": "Fondo fitilla",
+  "versusTextTrafficLightInfo": "Batu hala fitilla ma te tasi, waato din ni butoŋ naagu. Da ni naagu fitilla ciray waato, ni sintin waato jina kaŋ se ni ga zaama. Boro kaŋ tu cahã-cahã gumo ga hin.",
+  "versusTextTurn": "Ciyaŋ waati:",
+  "versusTextTwerkDuel": "Twerk gaana tangam",
+  "versusTextTwerkDuelInfo": "Ciyako hinka ma twerk gaana kayna te. Ekipoo ma vote te gaana taka taaga gumo se; a manti tilas ka ciya.",
+  "versusTextVersus": "Versus",
+  "versusTextVs": "VS",
+  "versusTextWanted": "Ceeciyan",
+  "versusTextWantedFind": "Ceeci",
+  "versusTextWantedInfo": "Bi 35 kaŋ ga dira ni boŋ nango ra, bii 3 kaŋ ga saba ceeci. Boro kaŋ du i 3 kulu jina ga hin. Segondi 20 banda boro kaŋ hinna ga bisa kulu ga hin; da i hinna ga saba, sabama.",
+  "versusTextWins": "hin!",
+  "volumeTooltip": "Jinde beeray",
+  "wait": "Batu...",
+  "webLoadGamesFailed": "I mana hin ka ciyaŋey feeri. Ni internet guna.",
+  "whatDoYouPreferUpper": "IFO NO NI GA BAA?",
+  "yoNuncaUpper": "AY MANA TE ABADA",
+  "rewardShop_reorderPlayers": "Ciyakey deegi barmay",
+  "rewardShop_statistics": "Ciyaŋ hinney",
+  "rewardShop_bottleGame": "Butel kuubi",
+  "rewardShop_playTime": "Ciyaŋ waato",
+  "rewardShop_features": "Goyey",
+  "gameStats_progress": "Ciyaŋ koy jine",
+  "gameStats_activity": "Cee marje no ay ciya?",
+  "gameStats_time": "Waati",
+  "gameStats_totalTime": "Waati kulu",
+  "gameStats_prompts": "Hãayaney nda sanney",
+  "gameStats_gamesAndSpins": "Ciyaŋey nda kuubuyey",
+  "gameStats_boardSpaces": "Ciyaŋ walha karey",
+  "gameStats_group": "Ay ekip",
+  "gameStats_groupSize": "Ekip boro hinna",
+  "gameStats_groupPlayers": "May no ni ga ciya nd'a?",
+  "gameStats_averagePlayers": "Ciyako hinna game",
+  "gameStats_noData": "Bayrando si no jina",
+  "gameStats_versusDraws": "Versus sabama",
+  "gameStats_versusMatches": "Versus ciyaŋ dumey",
+  "gameStats_trackingNotice": "Za taagandiyyan wo ra, kabu taagawey ga hantumandi.",
+  "gameStats_spins": "Kuubuyey",
+  "rouletteModeForFun": "Gaani se"
+}

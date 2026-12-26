@@ -1,0 +1,589 @@
+{
+  "@@locale": "brx",
+  "achievementDescription_christmas_list_switch": "ख्रिसमासनि समाव सान्टानि मोजां आरो गाज्रि गथ'फोरनि फारिलाइनि गेजेराव सासे गेलेग्राखौ सोलाय।",
+  "achievementDescription_countdown_100": "उनथिं साननायनि 100 जेंना दिहुन।",
+  "achievementDescription_countdown_300": "उनथिं साननायनि 300 जेंना दिहुन।",
+  "achievementDescription_countdown_all": "उनथिं साननायनि गासै जेंनाफोरखौ दिहुन।",
+  "achievementDescription_daredevil_100": "100 जेंना दिहुन।",
+  "achievementDescription_daredevil_all": "गासै जेंनाफोरखौ दिहुन।",
+  "achievementDescription_easter_eggs": "इस्टारनि समाव दोनखोमानाय गासै दाउदै स्निखौ नागिरना मोन।",
+  "achievementDescription_filthy_rich": "एखे समाव 1,000 पइन्ट बुथुम।",
+  "achievementDescription_generic_321_played": "3, 2, 1...! गेले।",
+  "achievementDescription_generic_all_played": "गासै रोखोमनि गेलेमु नाजा।",
+  "achievementDescription_generic_impostor_played": "थगायग्राखौ खेबसे गेले।",
+  "achievementDescription_generic_most_likely_played": "सोरनि जाथावथि बांसिन? गेले।",
+  "achievementDescription_generic_never_played": "आं माब्लाबाबो... गेले।",
+  "achievementDescription_generic_teams_played": "हान्जानि जेंनाफोर गेले।",
+  "achievementDescription_generic_terrible_played": "गाज्रि थिरांथाफोर गेले।",
+  "achievementDescription_generic_truth_dare_played": "थार नामा जेंना गेले।",
+  "achievementDescription_generic_versus_played": "बादायनाय खेबसे गेले।",
+  "achievementDescription_halloween_jokers": "कार्डनि हान्जानैआव थानाय हेलोवीननि गासै जोकरब्रैखौ दिन्थि।",
+  "achievementDescription_horse_race_four_suits": "कार्डनि रोखोमब्रैआव मोनफ्रोमजों देरहा।",
+  "achievementDescription_horse_race_played": "गराइ खारनाय जागाय।",
+  "achievementDescription_impostor_100": "थगायग्रा गेलेमुयाव सरासनस्रा गेलेग्राफोरनि गुबुन गुबुन 100 सोदोब दिहुन।",
+  "achievementDescription_impostor_all": "थगायग्रा गेलेमुयाव सरासनस्रा गेलेग्राफोरनि गासै सोदोबफोर दिहुन।",
+  "achievementDescription_impostor_role_master": "थगायग्रा गेलेमुयाव एखे गेलेग्राजों सरासनस्रा गेलेग्रा, थगायग्रा आरो दोनखोमानाय सांग्रांग्रा जानानै देरहा।",
+  "achievementDescription_minigame_explorer": "गेलारियाव थानाय गासै फिसा गेलेमुफोर गेले।",
+  "achievementDescription_most_likely_legend": "सोरनि जाथावथि बांसिन? नि गासै सोंथिफोर दिहुन।",
+  "achievementDescription_never_100": "आं माब्लाबाबो... नि 100 बाथ्रा दिहुन।",
+  "achievementDescription_never_300": "आं माब्लाबाबो... नि 300 बाथ्रा दिहुन।",
+  "achievementDescription_never_500": "आं माब्लाबाबो... नि 500 बाथ्रा दिहुन।",
+  "achievementDescription_never_all": "आं माब्लाबाबो... नि गासै बाथ्राफोर दिहुन।",
+  "achievementDescription_roulette_master_of_gambling": "रुलेटआव 0 आव रां दोननानै देरहा।",
+  "achievementDescription_roulette_place_your_bets": "रुलेट खेबसे गेले।",
+  "achievementDescription_team_challenge_champion": "हान्जानि गासै जेंनाफोर दिहुन।",
+  "achievementDescription_terrible_decisions_expert": "गासै गाज्रि थिरांथाफोर दिहुन।",
+  "achievementDescription_truth_seeker": "गासै थार सोंथिफोर दिहुन।",
+  "achievementDescription_wombo_combo_champion": "Wombo Combo गेलेमु मोनसे जोबहो।",
+  "achievementDescription_wombo_combo_geek": "गासै गियाननि सोंथिफोर दिहुन।",
+  "achievementEasterEgg": "दोनखोमानाय इस्टार दाउदै",
+  "achievementsCount": "{total} निफ्राय {completed} खेवनाय जाबाय",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "achievementsLoadError": "जौगानाय लाबोनो हायाखै।",
+  "achievementsLocked": "बन्द खालामनाय",
+  "achievementsPlayUnavailable": "Google Play Games दा बाहायनो हाया। नों गावनि जाफुंसारथिफोरखौ बेयाव नुनो हायो।",
+  "achievementsRefreshProgress": "जौगानाय गोदान खालाम",
+  "achievementsTitle": "जाफुंसारथिफोर",
+  "achievementsUnlocked": "खेवनाय",
+  "achievementTitle_christmas_list_switch": "ख्रिसमास: गाज्रि नामा मोजां?",
+  "achievementTitle_countdown_100": "3, 2, 1...!: गोदान गेलेग्रा",
+  "achievementTitle_countdown_300": "3, 2, 1...!: सोलोंखांनाय",
+  "achievementTitle_countdown_all": "3, 2, 1...!: मुंदांखा",
+  "achievementTitle_daredevil_100": "थार नामा जेंना: साहसि",
+  "achievementTitle_daredevil_all": "थार नामा जेंना: साहसि II",
+  "achievementTitle_easter_eggs": "इस्टार: दाउदै नागिरग्रा",
+  "achievementTitle_filthy_rich": "जोबोद दोहोनिया",
+  "achievementTitle_generic_321_played": "3, 2, 1...!: उनथिं साननाय जागायबाय",
+  "achievementTitle_generic_all_played": "पार्तिनि गेलेमु नागिरग्रा",
+  "achievementTitle_generic_impostor_played": "थगायग्रा: सन्देहआव",
+  "achievementTitle_generic_most_likely_played": "सोरनि जाथावथि बांसिन?: गिबि सायखनाय",
+  "achievementTitle_generic_never_played": "आं माब्लाबाबो...: गिबि पालि",
+  "achievementTitle_generic_teams_played": "हान्जानि जेंनाफोर: हान्जानि गेलेग्रा",
+  "achievementTitle_generic_terrible_played": "गाज्रि थिरांथाफोर: गोब्राब सायखनाय",
+  "achievementTitle_generic_truth_dare_played": "थार नामा जेंना: नोंनि पालि",
+  "achievementTitle_generic_versus_played": "बादायनाय: गिबि बादायनाय",
+  "achievementTitle_halloween_jokers": "जोबथानि जोकरब्रै",
+  "achievementTitle_horse_race_four_suits": "गराइ खारनाय: कार्डनि रोखोमब्रै",
+  "achievementTitle_horse_race_played": "गराइ खारनाय: जागायनाय हांखो",
+  "achievementTitle_impostor_100": "थगायग्रा: थगायनायाव सोलोंखांनाय",
+  "achievementTitle_impostor_all": "थगायग्रा: मुंदांखा",
+  "achievementTitle_impostor_role_master": "गासै बाहागोफोराव सोलोंखांनाय",
+  "achievementTitle_minigame_explorer": "फिसा गेलेमुफोर नागिरग्रा",
+  "achievementTitle_most_likely_legend": "सोरनि जाथावथि बांसिन? नि मुंदांखा",
+  "achievementTitle_never_100": "आं माब्लाबाबो...: गोदान गेलेग्रा",
+  "achievementTitle_never_300": "आं माब्लाबाबो...: अरायबो गेलेग्रा",
+  "achievementTitle_never_500": "आं माब्लाबाबो...: सोलोंखांनाय",
+  "achievementTitle_never_all": "आं माब्लाबाबो...: मुंदांखा",
+  "achievementTitle_roulette_master_of_gambling": "रुलेट: रां दोननायाव सोलोंखांनाय",
+  "achievementTitle_roulette_place_your_bets": "रुलेट: रां दोन",
+  "achievementTitle_team_challenge_champion": "हान्जानि जेंनाफोरनि देरहाग्रा",
+  "achievementTitle_terrible_decisions_expert": "गाज्रि थिरांथाफोराव सोलोंखांनाय",
+  "achievementTitle_truth_seeker": "थार नामा जेंना: थार नागिरग्रा",
+  "achievementTitle_wombo_combo_champion": "Wombo Combo नि देरहाग्रा",
+  "achievementTitle_wombo_combo_geek": "Wombo Combo नि गियानि",
+  "add": "दाजाब",
+  "addNamesHint": "मुंफोर दाजाब",
+  "addNamesUnlockModes": "बांसिन गेलेमुफोर, जेंनाफोर आरो सोंथिफोर खेवनो गेलेग्रा दाजाब",
+  "adultWarning": "बे एपआव गेदेर सुबुंफोरनि बाथ्रा आरो जौ लोंनायनि बाथ्रा दं। बेयो खालि गेदेर सुबुंफोरनि थाखाय।",
+  "appearanceApply": "बाहाय",
+  "appearanceBlue": "निला",
+  "appearanceButton": "बटन {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "appearanceDarkMode": "खोमसि स्क्रिन",
+  "appearanceEventInterface": "जाथायनि स्क्रिन",
+  "appearanceGreen": "गोथां",
+  "appearanceInvalidColor": "गुफुर आरो गोसोम गाब गनायजाथाव नङा।",
+  "appearanceLightColor": "गोजों स्क्रिननि गाब",
+  "appearanceNormalOnly": "खालि सरासनस्रा स्क्रिनआव बाहायजायो; जाथायफोरा गावनि गाब थिखालामना दोनगोन।",
+  "appearanceRed": "गोजा",
+  "appearanceTitle": "महर",
+  "appStartupFailed": "Wombo Combo जागायनो हायाखै।\n{error}",
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "back": "उनथिं",
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "betOnWinningHorse": "नों देरहागोन होनना साननाय गराइनि सायाव रां दोन",
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "blueTeam": "निला हान्जा",
+  "bugReportAdditionalInfoHint": "मा जादों? नों मा जागोन होनना सानदोंमोन?",
+  "bugReportAdditionalInfoLabel": "बांदेर फोरमायथिहोग्रा खौरां",
+  "bugReportCategoryFunctionality": "खामानि मावनाय",
+  "bugReportCategoryOther": "गुबुन",
+  "bugReportCategoryTranslation": "राव सोलायनाय",
+  "bugReportDiagnosticsNote": "दानि स्क्रिननि टेक्निकल खौरां गावनो गाव दाजाबजागोन। गेलेग्राफोरनि मुंखौ दाजाबनाय जाया।",
+  "bugReportSend": "रिपर्ट दैथाय हर",
+  "bugReportSendFailed": "रिपर्ट दैथाय हरनो हायाखै",
+  "bugReportSendFailedCopied": "दैथाय हरनो हायाखै। रिपर्टआ क्लिपबर्डआव क'पि जाबाय।",
+  "bugReportSending": "दैथाय हरनाय जायबाय…",
+  "bugReportSent": "रिपर्टआ जाफुंसारै दैथाय हरनाय जाबाय",
+  "bugReportTitle": "गोरोन्थि फोरमाय",
+  "bugReportTypeLabel": "गोरोन्थिनि रोखोम",
+  "cellChallengeTitle": "जेंना",
+  "cellGeekQuestionTitle": "गियाननि सोंथि",
+  "cellLabel": "सिंग्रि:",
+  "cellNumber": "सिंग्रि {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "सोलायनायफोरा गावनो गाव थिना दोनजायो",
+  "choose": "सायख:",
+  "christmasGoodTeam": "मोजां गथ'फोर",
+  "christmasNaughtyTeam": "गाज्रि गथ'फोर",
+  "congratulations": "साबायखर!",
+  "continueButton": "आगान",
+  "currentPlayers": "दानि गेलेग्राफोर ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dareUpper": "जेंना",
+  "deck": "कार्डनि हान्जा",
+  "deckCards": "{count, plural, =0{0 कार्ड} =1{1 कार्ड} other{{count} कार्ड}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "discards": "गारनाय कार्डफोर",
+  "drawCard": "कार्ड ला",
+  "duplicateName": "बे मुंआ सिगांनिफ्राय दं",
+  "empty": "लांदां",
+  "enterName": "मुं मोनसे लिर",
+  "everyoneWins": "बयबो देरहाबाय!",
+  "firstPlayer": "गिबि गेलेग्रा",
+  "fortuneWheel": "सानस्रिनि साखा",
+  "game321Drink": "3, 2, 1...!",
+  "gameBoardNotConfigured": "गोरोन्थि: बर्डआ थियारि जानाय जायाखै",
+  "gameDrinkRoulette": "रुलेट",
+  "gameHorseRace": "गराइ खारनाय",
+  "gameImpostor": "थगायग्रा",
+  "gameMostLikely": "सोरनि जाथावथि बांसिन?",
+  "gameTerribleDecisions": "गाज्रि थिरांथाफोर",
+  "gameTruthDare": "थार नामा जेंना",
+  "gameWomboCombo": "Wombo Combo",
+  "gameYoNunca": "आं माब्लाबाबो...",
+  "homeWidgetFirstLaunch": "विजेट जागायहोनो एपखौ खेबसे खेवन",
+  "horseRaceProgressA11y": "{suit}: {total} निफ्राय थाखो {position}",
+  "@horseRaceProgressA11y": {
+    "placeholders": {
+      "suit": {
+        "type": "String"
+      },
+      "position": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextAllImpostorsFound": "गासै थगायग्राफोरखौ नागिरना मोनबाय!",
+  "impostorTextAtLeastThree": "खमसे गेलेग्रा 3 गोनां।",
+  "impostorTextBeginDiscussion": "रायज्लायनाय जागाय",
+  "impostorTextChooseElimination": "सोरखौ गेलेमुनिफ्राय बोखारनो सायख। गावखौ गाव भट होनो हाया।",
+  "impostorTextConfirmVote": "भट रोखा खालाम",
+  "impostorTextDescribeWords": "सोदोबफोरखौ रोखायै बुंयालासै बेफोरनि ओंथि फोरमाय। सोर थगायदों नागिरना मोन।",
+  "impostorTextEliminatedPlayer": "बोखारनाय गेलेग्रा",
+  "impostorTextEveryonesRoles": "बयनि बाहागोफोर",
+  "impostorTextFinishRevealRoles": "जोबहो आरो बाहागोफोरखौ दिन्थि",
+  "impostorTextFirstToSpeak": "गिबियाव बुंग्रा",
+  "impostorTextGameOver": "गेलेमु जोबबाय",
+  "impostorTextHideCard": "कार्डखौ दोनखोमा",
+  "impostorTextImpostor": "थगायग्रा",
+  "impostorTextImpostorCard": "नों थगायग्रा। सोरबानो मिथिहोनो नाङा!",
+  "@impostorTextImpostorCard": {
+    "description": "Social deduction / bluffing game: the impostor must avoid being recognized by other players. 'Blend in' means act inconspicuously, not physically mix substances."
+  },
+  "impostorTextImpostorCounter": "थगायग्राफोर (सोदोब गैया)",
+  "impostorTextImpostorsWin": "थगायग्राफोरनि अनजिमा थाबावनाय गेलेग्राफोरनि अनजिमाजों समान एबा बांसिन।",
+  "impostorTextKeyWords": "गाहाय सोदोबफोर",
+  "impostorTextKeyWordsInfo": "सरासनस्रा गेलेग्रा सानैफ्रोमनि थाखाय बांसिन खालि गाहाय सोदोब मोनसे (मोनथामसिम)। सोदोबफोर रानना होजायो: सासेफ्रोम गेलेग्राया खालि कार्ड मोनसे मोनो।",
+  "impostorTextManualVotingInfo": "माबोरै भट होगोन गावसोरनो थिरांथा ला। एपआ बे भटफोरखौ बुथुमा।",
+  "impostorTextMultipleRounds": "भट होनाय पालि गोबां",
+  "impostorTextMultipleRoundsInfo": "गासै थगायग्राफोरखौ नागिरना मोननायसिम एबा बिसोरनि अनजिमा थाबावनाय गुबुन गेलेग्राफोरजों समान जानायसिम फिन खालाम।",
+  "impostorTextNewGame": "गोदान गेलेमु",
+  "impostorTextNextPlayer": "उननि गेलेग्रा",
+  "impostorTextNextRound": "उननि पालि",
+  "impostorTextPassTo": "हो",
+  "impostorTextPassVoter": "बेसादखौ भट होग्रानो हो। गुबुना बिनि सायखनायखौ नुनो नाङा।",
+  "impostorTextPlayerCount": "{count} गेलेग्रा",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRegular": "सरासनस्रा",
+  "impostorTextRevealCard": "कार्ड दिन्थि",
+  "impostorTextRoleLimits": "थगायग्राफोर: गेलेग्राफोरनि खावसेनिख्रुइ खम। थगायग्रा आरो दोनखोमानाय सांग्रांग्रा लोगोसे: खावसेनिख्रुइ बांनो नाङा।",
+  "impostorTextRoleValue": "बाहागो: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextRoundNumber": "पालि {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextSecretCard": "नोंनि दोनखोमानाय कार्ड",
+  "impostorTextSecretVoting": "दोनखोमानाय भट होनाय",
+  "impostorTextSecretVotingInfo": "सासेफ्रोम गेलेग्राया दोनखोमानानै भट होयो।",
+  "impostorTextSeeFinalResult": "जोबथा फिथाइ नाय",
+  "impostorTextSetUpGame": "गेलेमु थियारि खालाम",
+  "impostorTextShowCandidates": "सायखजानो हाग्रा सुबुंफोरखौ दिन्थि",
+  "impostorTextStartError": "गेलेमु जागायनो हायाखै। सेटिंफोरखौ नायबिजिर।",
+  "impostorTextStartGame": "गेलेमु जागाय",
+  "impostorTextStartSecretVoting": "दोनखोमानाय भट जागाय",
+  "impostorTextTimeToGiveClues": "इसारा होनायनि सम!",
+  "impostorTextUndercover": "दोनखोमानाय सांग्रांग्रा",
+  "impostorTextUndercoverCounter": "दोनखोमानाय सांग्रांग्रा (एखे बादि सोदोब)",
+  "impostorTextUndercoverInfo": "दोनखोमानाय सांग्रांग्राया गुबुन सोदोब मोनसे नुयो आरो गावनि बाहागोखौ मिथिया।",
+  "impostorTextVoteAgain": "फिन भट हो",
+  "impostorTextVotesCount": "{count} भट",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingComplete": "भट होनाय जोबबाय।",
+  "impostorTextVotingResults": "भट होनायनि फिथाइफोर",
+  "impostorTextVotingTie": "समान: सोरबाबो बोखारजाया।",
+  "lastPlayer": "जोबथा गेलेग्रा",
+  "managePlayers": "गेलेग्राफोर सामलाय",
+  "managePlayersButton": "गेलेग्राफोर सामलाय",
+  "manageTeam": "हान्जा सामलाय",
+  "mostLikelyUpper": "सोरनि जाथावथि बांसिन?",
+  "myBets": "आंनि रां दोननायफोर:",
+  "nameTooLong": "मुंआ 15 हांखोनिख्रुइ गोलाव जानो हाया",
+  "next": "आगान",
+  "nextChallenge": "उननि जेंना",
+  "nextPlayer": "उननि गेलेग्रा",
+  "noBetsYet": "दा रां दोननाय गैया",
+  "noChanges": "सोलायनाय गैया",
+  "placeYourBets": "नोंनि रां दोन!",
+  "playAgain": "फिन गेले",
+  "playerNameHint": "गेलेग्रानि मुं",
+  "playersLabel": "गेलेग्राफोर:",
+  "playersReady": "{count, plural, =1{1 गेलेग्रा थियारि} other{{count} गेलेग्रा थियारि}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playerWon": "{player} गेलेमुआव देरहाबाय",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "preferenceTitle": "नों मा सायखनांगोन?",
+  "previous": "सिगांनि",
+  "privacyOptionsTooltip": "गावनि खौरां रैखाथि सायखनाय",
+  "raceAboutToStart": "खारनाय जागायनो थांबाय!",
+  "redTeam": "गोजा हान्जा",
+  "rewardShop_balance": "थाबावनाय रां",
+  "rewardShop_billiards": "बिलियार्ड बल",
+  "rewardShop_bowling": "बलिं पिन",
+  "rewardShop_bunny": "इस्टारनि सेसा",
+  "rewardShop_buy": "बाय",
+  "rewardShop_can": "स'डा केन",
+  "rewardShop_controller": "गेलेमु सामलायग्रा",
+  "rewardShop_dart": "डार्ट",
+  "rewardShop_disco": "डिस्क' बल",
+  "rewardShop_fortuneWheel": "सानस्रिनि साखा",
+  "rewardShop_gift": "सान्टा क्लस",
+  "rewardShop_glass": "लांदां ग्लास",
+  "rewardShop_heel": "गोजौ जुथानि गाहाय",
+  "rewardShop_horse": "गराइ",
+  "rewardShop_ice": "बरफनि खोन्दो",
+  "rewardShop_images": "गेलेग्राफोरनि आखुथाय",
+  "rewardShop_impostor": "थगायग्रा",
+  "rewardShop_joker": "जोकर",
+  "rewardShop_linkedPlayers": "गेलेग्राफोरखौ फोनांजाब",
+  "rewardShop_manualIcons": "गेलेग्राफोरनि आखुथाय सायख",
+  "rewardShop_nextRefresh": "{time} उनाव गोदान जागोन",
+  "rewardShop_phone": "मबाइल",
+  "rewardShop_pumpkin": "खुमब्रा",
+  "rewardShop_soda": "स'डानि बथल",
+  "rewardShop_title": "बान्थानि दखान",
+  "rouletteBlack": "गोसोम",
+  "rouletteBlackUpper": "गोसोम",
+  "rouletteColorResult": "गाब: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "rouletteColumnOne": "कलाम 1",
+  "rouletteColumnThree": "कलाम 3",
+  "rouletteColumnTwo": "कलाम 2",
+  "rouletteEven": "जरा",
+  "rouletteEvenUpper": "जरा",
+  "rouletteFirstDozen": "1–12",
+  "rouletteGreen": "गोथां",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteOdd": "बेजरा",
+  "rouletteOddUpper": "बेजरा",
+  "roulettePayoutTwoToOne": "2 नि 1",
+  "rouletteRed": "गोजा",
+  "rouletteRedUpper": "गोजा",
+  "rouletteResult": "रुलेटनि फिथाइ",
+  "rouletteSecondDozen": "13–24",
+  "rouletteThirdDozen": "25–36",
+  "secondsRemaining": "सेकेन्ड थाबावदों",
+  "skipTimer": "टाइमर बार",
+  "spinRoulette": "रुलेट बेरायहो",
+  "startRace": "खारनाय जागाय",
+  "startTimer": "टाइमर जागाय",
+  "suitBastos": "दाङफोर",
+  "suitCopas": "खाफफोर",
+  "suitEspadas": "थुरिया",
+  "suitOros": "सिक्काफोर",
+  "supportLicenses": "Wombo Combo नि सोमोन्दै",
+  "supportOnlineProjects": "आंनि प्रजेक्टफोरखौ अनलाइनआव लाखिनो नों मदद होनो हायो!",
+  "supportOpenLinkFailed": "लिंक खेवनो हायाखै।",
+  "supportOtherProjects": "गुबुन प्रजेक्टफोर",
+  "supportProjectTooltip": "प्रजेक्टआव मदद हो",
+  "tapAnywhereToContinue": "आगान थांनो जायखि जाया जायगायाव नारसिन",
+  "tapDiceToRoll": "पासा खोबनो\nबेखौ नारसिन",
+  "tapToSkip": "बारलांनो नारसिन",
+  "teams": "हान्जाफोर",
+  "thanksForPlaying": "Wombo Combo गेलेनायनि थाखाय साबायखर!",
+  "timeUp": "सम जोबबाय!",
+  "truthTitle": "थार",
+  "truthUpper": "थार",
+  "turnOf": "पालि:",
+  "versusTextArmWrestle": "आखायजों बादायनाय",
+  "versusTextArmWrestleInfo": "निजिरा मोननाय मेजनि सायाव आखायनि केबि दोन्नानै आखाय हमायना ला आरो गुबुन गेलेग्रानि आखायखौ गाहायाव लाबोनो नाजा। दुखु मोनोब्ला हरखाब बन्द खालाम।",
+  "versusTextBetPrompt": "नोंहा सोर देरहागोन होनना सानो? रां दोन!",
+  "versusTextBlackjack": "ब्लेकजेक",
+  "versusTextBlackjackHit": "कार्ड ला",
+  "versusTextBlackjackInfo": "सासेफ्रोम गेलेग्राया कार्ड मोननै मोनगोन। आरो ला एबा बन्द खालाम। 21 निख्रुइ बांदेरै साबसिन अनजिमा देरहागोन।",
+  "minigamesTitle": "फिसा गेलेमुफोर",
+  "versusTextConnectFour": "फारिआव मोनब्रै",
+  "versusTextConnectFourInfo": "मोनसे गुटिखौ कलामआव खोब। देरहानो गुटि मोनब्रैखौ फारियै आखायथिं, गोजौ गाहाय एबा आंखायै दोन।",
+  "versusTextSlidingTicTacToe": "सोलायहोनो हानाय एक्स-ओ गेलेमु",
+  "versusTextSlidingTicTacToeInfo": "सासेफ्रोमा गुटि मोनथाम दोन, उनाव सासेफ्रोम खेबबा चाल सिम सोलाय। नोंनि मोनसे गुटिखौ जायखि जाया लांदां सिंग्रियाव सोलाय। फारिआव मोनथाम जायोब्ला देरहागोन। नङाब्ला सासेफ्रोम पालि दाइननि उनाव समान।",
+  "versusTextSelectPiece": "गुटि सायख",
+  "versusTextSelectDestination": "लांदां सिंग्रि सायख",
+  "versusTextBrisca": "ब्रिस्का",
+  "versusTextBriscaInfo": "सासेफ्रोमनि थाखाय कार्ड मोनथाम, पालिथाम। बांसिन गोजौ हुकुम कार्ड देरहागोन, नङाब्ला गिबि कार्डनि रोखोमजों गोजौसिन कार्ड देरहागोन। देरहाग्राया उननि पालि जागायगोन।\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. बांसिन पालि देरहाग्राया देरहागोन।",
+  "versusTextBriscaTrump": "हुकुम कार्ड",
+  "versusTextBriscaShowHand": "आंनि कार्डफोर दिन्थि",
+  "versusTextBriscaNextTrick": "उननि पालि",
+  "versusTextSecretSum": "दोनखोमानाय जथाय अनजिमा",
+  "versusTextSecretSumInfo": "सासेफ्रोमा दोनखोमानानै 1 निफ्राय 3 सिम नम्बर मोनसे सायखो आरो मोननै नम्बरनि जथाय अनजिमाखौ 2 निफ्राय 6 सिम अनुमान खालामो। खाथिसिन अनुमानआ देरहागोन। समान फाराग गोनांब्ला समान।",
+  "versusTextSecretNumber": "दोनखोमानाय नम्बर",
+  "versusTextTotalGuess": "जथाय अनजिमा अनुमान खालाम",
+  "versusTextConfirmChoice": "रोखा खालाम",
+  "versusTextBlackjackStand": "बन्द खालाम",
+  "versusTextBoardMatch": "---- आरो ---- **** आव बादायनाय खालामगोन",
+  "versusTextCard": "कार्ड",
+  "versusTextCardMatch": "एखे बादि कार्डफोर",
+  "versusTextCardMatchCorrect": "गेबै! +1",
+  "versusTextCardMatchFalse": "गोरोन्थि! -1",
+  "versusTextCardMatchInfo": "20 सेकेन्ड कार्ड मोननैखौ नाय। मोननैनि बेसेना समान जायोब्ला गुबुन गेलेग्रानि सिगां गावनि बटन नारसिन। गिबि गेबहै नारसिनोब्ला 1 पइन्ट मोनगोन; बेसेन गुबुन समाव नारसिनोब्ला 1 पइन्ट खमायगोन। बांसिन पइन्ट मोनग्राया देरहागोन।",
+  "versusTextCardMatchRound": "जरा",
+  "versusTextCardMatchTap": "एखे बादि!",
+  "versusTextCardRank": "कार्डनि बेसेन",
+  "versusTextCell": "सिंग्रि",
+  "versusTextClockPass": "मबाइल हो",
+  "versusTextClockRunning": "समखौ दोनखोमानाय जादों। सेकेन्ड बानि खाथिसिनआव बन्द खालाम।",
+  "versusTextClockStart": "टाइमर जागाय",
+  "versusTextClockStop": "बन्द खालाम!",
+  "versusTextClockTarget": "थांखि: 5.000 s",
+  "versusTextClover": "क्लभर",
+  "versusTextCoin": "सिक्का",
+  "versusTextCrown": "मुकुट",
+  "versusTextDanceDuel": "मोसानाय बादायनाय",
+  "versusTextDanceDuelInfo": "सानैबो हान्जाया सायखनाय मेथाइ एबा सुरजों 20 सेकेन्ड मोसा। गुबुन बयबो देरहाग्राखौ सायख।",
+  "versusTextDiamond": "हिरा",
+  "versusTextDiceDuel": "पासा बादायनाय",
+  "versusTextDiceDuelInfo": "सासेफ्रोम गेलेग्राया मोनसे पासा खोबगोन। गोजौसिन अनजिमा देरहागोन; समान अनजिमाआ समान।",
+  "versusTextDiceRoll": "पासा खोब",
+  "versusTextDraw": "समान!",
+  "versusTextEmptyCell": "लांदां",
+  "versusTextFaceDown": "मोखां गाहायथिं",
+  "versusTextFashionShow": "केटवाक बादायनाय",
+  "versusTextFashionShowInfo": "पालो बायदियै नोगोरनि बांसिन सोलायनाय केटवाक दिन्थि। सासेफ्रोमनि थाखाय 20 सेकेन्डसिम दं। हान्जाया मोजांसिन केटवाकनि थाखाय भट होगोन।",
+  "versusTextFlexibilityDuel": "मोदोम गोरलै बादायनाय",
+  "versusTextFlexibilityDuelInfo": "आखेंखौ बेंखन होयालासै देंखोना थानानै आथिंनि आखाइखौ दांनो नाजा। आखें बेंखन होयालासै गोजांथारै सौहैग्रा गेलेग्राया देरहागोन। गावखौ जर खालामनो नाङा।",
+  "versusTextFloorRaceDuel": "हा सायाव खारनाय",
+  "versusTextFloorRaceDuelInfo": "साफा आरो रैखाथि थानाय हा सायाव सानैबो आथिं लोगोसे आरो आखाय मोदोमनि सेराव लाखिनानै उन्दु। गसंयालासै थिरांथा लानाय खाथिनि जोबथा हांखोसिम खार। जेंना मोनोब्ला बन्द खालाम।",
+  "versusTextHeart": "गोसो",
+  "versusTextHigher": "गोजौसिन",
+  "versusTextHigherContinue": "उननि कार्ड",
+  "versusTextHigherCorrect": "गेबै!",
+  "versusTextHigherLower": "गोजौसिन एबा गाहायसिन",
+  "versusTextHigherLowerInfo": "पालो बायदियै मबाइल ला। उननि कार्डआ गोजौसिन नामा गाहायसिन जानो हागोन सासेफ्रोमा खेबबा अनुमान खालामो। एसआ गोजौसिन; बांसिन गेबहै अनुमान खालामग्राया देरहागोन।",
+  "versusTextHigherPass": "मबाइल हो",
+  "versusTextHigherProgress": "अनुमान",
+  "versusTextHigherReady": "आंनि कार्ड दिन्थि",
+  "versusTextHigherWrong": "गोरोन्थि!",
+  "versusTextHighFive": "गोख्रै फिननाय बादायनाय",
+  "versusTextHighFiveInfo": "आखाय फेलेंहो। गुबुन गेलेग्राया गावनि आखाय बोखारलांनायनि सिगां बेखौ दांनो सासेफ्रोम गेलेग्रानि खेबथाम खाबु दं। मोनफ्रोम नाजानायनि उनाव बाहागोफोर सोलाय।",
+  "versusTextJokeDuel": "गाज्रि मिनिमु बादायनाय",
+  "versusTextJokeDuelInfo": "पालो बायदियै मिनिलासै गियान गैयै मिनिमु बुं। गिबियाव मिनिग्राया जेनगोन। सानैबो मिनियाब्ला हान्जाया बांसिन मिनिहोथावग्राखौ सायखगोन।",
+  "versusTextLightFalseStart": "गोरोन्थि जागायनाय",
+  "versusTextLightFinished": "जोबबाय",
+  "versusTextLightNoReaction": "फिननाय गैया",
+  "versusTextLightNow": "थां!",
+  "versusTextLightPress": "नारसिन!",
+  "versusTextLightWait": "नेथ'",
+  "versusTextLower": "गाहायसिन",
+  "versusTextMatched": "एखे बादि मोनबाय",
+  "versusTextMemory": "गोसोआव लाखिनाय",
+  "versusTextMemoryInfo": "एखे बादि जराफोर नागिरना मोन। जरा मोनोब्ला आरो पालि मोनसे मोनगोन।",
+  "versusTextObjectFlirtDuel": "जिउ गैयै बेसादखौ फुस्लायनाय बादायनाय",
+  "versusTextObjectFlirtDuelInfo": "सासेफ्रोम गेलेग्राया बिजलाइ एबा गारु बादि जिउ गैयै बेसादखौ मिनिहोथावै आरो गोदान महरै बाख्नायनो नांगोन। हान्जाया बांसिन मिनिहोथाव बादायनायनि थाखाय भट होगोन।",
+  "versusTextOddsEvens": "बेजरा नामा जरा",
+  "versusTextOddsEvensInfo": "बेजरा एबा जरा सायख, बेनि उनाव सानैबो 0 निफ्राय 5 सिम आसिफोरखौ एखे समाव दिन्थि। देरहाग्राखौ नागिरनो आखाइनि अनजिमा जथाय।",
+  "versusTextParanormalStoryDuel": "गोमोरोमो जाथायनि सल'",
+  "versusTextParanormalStoryDuelInfo": "सासेफ्रोम गेलेग्राया गावनि बांसिन गोमोरोमो एबा दोनखोमानाय जाथाय सल'खौ बुं। हान्जाया बांसिन गोसो बोनो हाग्रा सल'नि थाखाय भट होगोन।",
+  "versusTextPerfectTimer": "बेबादि थार समखौ सानग्रा",
+  "versusTextPerfectTimerInfo": "सासेफ्रोम गेलेग्राया दोनखोमानाय स्टपवाचखौ गुबुननो दिन्थियालासै 5.000 सेकेन्डनि खाथिसिनआव बन्द खालामनांगोन। पालिनि गेजेराव मबाइल होलाय। खाथिसिन देरहागोन।",
+  "versusTextPoker": "5 कार्डनि बदल पकार",
+  "versusTextPokerDraw": "कार्डफोर रोखा खालाम",
+  "versusTextPokerIntro": "सासेफ्रोम गेलेग्राया कार्ड मोनबा मोनो आरो मोनथामसिम सोलायनो हायो। मोजांसिन कार्डनि जराया देरहागोन। पालिनि गेजेराव मबाइल होलाय।",
+  "versusTextPokerPass": "दिन्थिनाय मुं गोनां गेलेग्रानो मबाइल हो। खालि बियोनो गावनि कार्डफोरखौ दिन्थिनो नांगोन।",
+  "versusTextPokerReveal": "आंनि कार्डफोर दिन्थि",
+  "versusTextPokerSelection": "सोलायनो कार्ड मोनथामसिम सायख एबा मोनबाबो लाखि।",
+  "versusTextPong": "रेट्र' पं",
+  "versusTextPongField": "देंखोना थानाय पं। गोजौ एबा गाहायनि बर्डखौ आखायथिं सोलाय।",
+  "versusTextPongInfo": "सासेफ्रोम गेलेग्राया मबाइलनि गावनि सेराव थानाय बर्डखौ सामलायो। गिबियाव 3 पइन्ट मोनग्रा देरहागोन।",
+  "versusTextPrecision": "थार जानाय",
+  "versusTextPrecisionAttempt": "नाजानाय",
+  "versusTextPrecisionInfo": "गेलेग्रा सानैबो गावनि थांबाय थानाय सिनखौ मिरुनि खाथिसिनआव बन्द खालामो। सासेफ्रोमनि थाखाय नाजानाय 3 आरो गासै 15 सेकेन्ड दं। मोनफ्रोम नाजानायाव 100 पइन्टसिम मोननो हायो; बांसिन जथाय पइन्ट मोनग्राया देरहागोन।",
+  "versusTextPrecisionLast": "जोबथा नाजानाय",
+  "versusTextPrecisionPoints": "पइन्ट",
+  "versusTextPrecisionStop": "बन्द खालाम!",
+  "versusTextPrecisionTarget": "थांबाय थानाय सिनखौ मिरुआव बन्द खालाम",
+  "versusTextPushUpDuel": "पुश-आप बादायनाय",
+  "versusTextPushUpDuelInfo": "सानैबो 20 सेकेन्डनि गेजेराव हानाय बांसिन गुवारै थार पुश-आप खालाम। खालि गेबहै आबुं खालामखांनायखौ सान; बांसिन खालामग्राया देरहागोन। दुखु मोनोब्ला बन्द खालाम।",
+  "versusTextRockPaper": "अनथाइ, बिलाइ, काथि",
+  "versusTextRockPaperInfo": "थाम सानोब्ला सानैबो अनथाइ, बिलाइ एबा काथि दिन्थि। थामनिफ्राय नै देरहाग्राया देरहागोन।",
+  "versusTextSpade": "हुकुम",
+  "versusTextSquatDuel": "जिरायना गसंनाय बादायनाय",
+  "versusTextSquatDuelInfo": "सानैबो 20 सेकेन्डनि गेजेराव हानाय बांसिन गेबहै जिरायना गसं। खालि गेबहै आबुं खालामखांनायखौ सान; बांसिन खालामग्राया देरहागोन। दुखु मोनोब्ला बन्द खालाम।",
+  "versusTextStaring": "मेगन नायलायनाय बादायनाय",
+  "versusTextStaringInfo": "गावजों गाव मेगनआव नाय। गिबियाव मेगन बन्द-खेवनाय एबा मिनिग्राया जेनगोन।",
+  "versusTextStart": "जागाय",
+  "versusTextTap": "नारसिन!",
+  "versusTextTapRace": "नारसिननाय बादायनाय",
+  "versusTextTapRaceInfo": "सानैबो 10 सेकेन्डसिम गावनि बटनखौ हानाय गोख्रैसिनै नारसिन। बांसिन पइन्ट मोनग्राया देरहागोन।",
+  "versusTextThumbWar": "आसिमा बादायनाय",
+  "versusTextThumbWarInfo": "आखाय हमायना ला आरो गुबुन गेलेग्रानि आसिमाखौ सेकेन्डथामसिम नारसिनना लाखिनो नाजा।",
+  "versusTextTicTacToe": "एक्स-ओ गेलेमु",
+  "versusTextTicTacToeInfo": "पालो बायदियै गेले। देरहानो फारिआव गुटि मोनथाम दोन।",
+  "versusTextTrafficLight": "ट्रेफिक लाइट",
+  "versusTextTrafficLightInfo": "गोथां गाबनि थाखाय नेथ', बेनि उनाव गावनि बटन नारसिन। गोजा गाबआव नारसिननाय गोरोन्थि जागायनाय आरो जेननाय। गोख्रैसिन फिनग्राया देरहागोन।",
+  "versusTextTurn": "पालि:",
+  "versusTextTwerkDuel": "ट्वार्क बादायनाय",
+  "versusTextTwerkDuelInfo": "सानैबो गेलेग्राया फिसा ट्वार्क मोसानाय खालामो। हान्जाया बांसिन गुबुन मोसानायनि थाखाय भट होगोन; बाहागो लानाया गोनांथि नङा।",
+  "versusTextVersus": "बादायनाय",
+  "versusTextVs": "VS",
+  "versusTextWanted": "नागिरनाय",
+  "versusTextWantedFind": "नागिरना मोन",
+  "versusTextWantedInfo": "नोंनि जायगायाव थानाय 35 थांबाय थानाय सावगारिनि गेजेरनिफ्राय एखे बादि आखुथाय मोनथाम नागिरना मोन। गिबियाव मोनथामबो मोनग्राया देरहागोन। 20 सेकेन्डनि उनाव बांसिन पइन्ट मोनग्राया देरहागोन; समान पइन्टआ समान।",
+  "versusTextWins": "देरहाबाय!",
+  "volumeTooltip": "गारां",
+  "wait": "नेथ'...",
+  "webLoadGamesFailed": "गेलेमुफोर लाबोनो हायाखै। इन्टारनेट फोनांजाबखौ नायबिजिर।",
+  "whatDoYouPreferUpper": "नों मा सायखनांगोन?",
+  "yoNuncaUpper": "आं माब्लाबाबो...",
+  "rewardShop_reorderPlayers": "गेलेग्राफोरनि फारि सोलाय",
+  "rewardShop_statistics": "गेलेमुनि अनजिमाफोर",
+  "rewardShop_bottleGame": "बथल बेरायहो",
+  "rewardShop_playTime": "गेलेनाय सम",
+  "rewardShop_features": "सुबिदाफोर",
+  "gameStats_progress": "गेलेमुनि जौगानाय",
+  "gameStats_activity": "आं बेसेबां गेलेदों?",
+  "gameStats_time": "सम",
+  "gameStats_totalTime": "गासै सम",
+  "gameStats_prompts": "सोंथि आरो जेंनाफोर",
+  "gameStats_gamesAndSpins": "गेलेमु आरो बेरायनायफोर",
+  "gameStats_boardSpaces": "बर्डनि सिंग्रिफोर",
+  "gameStats_group": "आंनि हान्जा",
+  "gameStats_groupSize": "हान्जानि गेदेरथि",
+  "gameStats_groupPlayers": "नों सोरजों गेलेयो?",
+  "gameStats_averagePlayers": "गेलेग्राफोरनि गड़ अनजिमा",
+  "gameStats_noData": "दा खौरां गैया",
+  "gameStats_versusDraws": "बादायनायाव समान",
+  "gameStats_versusMatches": "बादायनायनि रोखोम बायदियै गेलेमु",
+  "gameStats_trackingNotice": "बे आपडेटनिफ्राय गोदान साननायफोर लिरना दोनजागोन।",
+  "gameStats_spins": "बेरायनायफोर",
+  "rouletteModeForFun": "खालि रंजानायनि थाखाय"
+}

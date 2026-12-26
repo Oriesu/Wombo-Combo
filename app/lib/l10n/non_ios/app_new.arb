@@ -1,0 +1,73 @@
+{
+  "@@locale": "new",
+  "achievementDescription_wombo_combo_bottoms_up": "त्वनेगु फुक्क चुनौती म्हसीका।",
+  "achievementDescription_wombo_combo_rulebook": "फुक्क नियम म्हसीका।",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: फुक्क त्वं",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo नियमया सफू",
+  "boardModeNormal": "साधारण",
+  "boardModeWithAlcohol": "रक्सी नापं",
+  "cellRuleTitle": "नियम",
+  "cheers": "चियर्स 🍻",
+  "communistRoundContent": "कम्युनिस्ट पालो ☭, छम्ह कासामिं त्वनेमाःसा फुक्कसिं त्वनेमा",
+  "communistRoundTitle": "कम्युनिस्ट पालो!",
+  "drinkActionTitle": "फुक्क त्वं!",
+  "drinkForEachMissing": "हरेक मदुगु जवाफया निंतिं त्वं",
+  "drinkingRules": "त्वनेगु नियम",
+  "drinksHidalgos": "{count, plural, =1{1 गिलास त्वं} other{{count} गिलास त्वं}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{1 घुट त्वं} other{{count} घुट त्वं}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "त्वं!",
+  "everyoneDrinks": "फुक्कसिं त्वनेमा!",
+  "everyoneFinishesDrink": "फुक्कसिं थःगु गिलास फुक्क त्वनेमा!",
+  "frikiQuestionPenalty": "जवाफ मनासम्ह वा निकः धयाम्हं थःगु गिलास फुक्क त्वनेमा",
+  "hidalgoCount": "{count, plural, =1{1 गिलास} other{{count} गिलास}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "हार जूगु पुचःं त्वनेमा",
+  "preferenceExplanation": "फुक्कसिं जवाफ बिइ, कम दुम्हपिन्सं त्वनेमा",
+  "selectedPlayerDrinks": "ल्यःम्ह कासामिं त्वनेमा",
+  "sipCount": "{count, plural, =1{1 घुट} other{{count} घुट}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "थ्व याःपिं वा थ्व जूपिन्सं त्वनेमा! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{बाकेगु निंतिं 1 गिलास दइ} other{बाकेगु निंतिं {count} गिलास दइ}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{बाकेगु निंतिं 1 घुट दइ} other{बाकेगु निंतिं {count} घुट दइ}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rouletteModeShots": "शट"
+}

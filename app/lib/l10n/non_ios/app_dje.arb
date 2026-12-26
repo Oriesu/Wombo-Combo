@@ -1,0 +1,73 @@
+{
+  "@@locale": "dje",
+  "achievementDescription_wombo_combo_bottoms_up": "Haŋyaŋ goyey kulu du.",
+  "achievementDescription_wombo_combo_rulebook": "Lordey kulu du.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: haŋ ka ban",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo lordey",
+  "boardModeNormal": "Gaabante",
+  "boardModeWithAlcohol": "Nda baji",
+  "cellRuleTitle": "Lordu",
+  "cheers": "Fo nda alheri! 🍻",
+  "communistRoundContent": "COMMUNISTE CIYAŊ CEE ☭, da ciyako fo ga hima ka haŋ, boro kulu ga haŋ",
+  "communistRoundTitle": "COMMUNISTE CIYAŊ CEE!",
+  "drinkActionTitle": "Haŋ ka ban!",
+  "drinkForEachMissing": "Hay kulu kaŋ ni mana ci se, haŋ",
+  "drinkingRules": "Haŋyaŋ lordey",
+  "drinksHidalgos": "{count, plural, =1{Koppize 1 haŋ} other{Koppize {count} haŋ}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{Haŋ cee 1} other{Haŋ cee {count}}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Haŋ!",
+  "everyoneDrinks": "Boro kulu ma haŋ!",
+  "everyoneFinishesDrink": "Boro kulu ma nga haŋyaŋ banandi!",
+  "frikiQuestionPenalty": "Boro kaŋ mana hin ka sanni fo ci wala na ye ka sanney ci ma nga haŋyaŋ banandi",
+  "hidalgoCount": "{count, plural, =1{Koppize 1} other{Koppize {count}}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "Ekip kaŋ zaama ma haŋ",
+  "preferenceExplanation": "Boro kulu ma tu, ekip kaŋ boro hinna ga kayna ma haŋ",
+  "selectedPlayerDrinks": "Ciyako suubante ma haŋ",
+  "sipCount": "{count, plural, =1{Haŋyaŋ cee 1} other{Haŋyaŋ cee {count}}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "Boro kaŋ n'a te wala a te nga ga ma haŋ! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{A du koppize 1 ka fay borey se} other{A du koppize {count} ka fay borey se}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{A du haŋyaŋ cee 1 ka fay borey se} other{A du haŋyaŋ cee {count} ka fay borey se}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rouletteModeShots": "Shotey"
+}
