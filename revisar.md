@@ -296,6 +296,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           113
         ]
+      ],
+      "yoNuncaFrases": [
+        [
+          0,
+          99
+        ]
       ]
     },
     "non_ios": {}
@@ -1504,12 +1510,208 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 103,
       "original": "两队轮流用有创意的方式吐槽对方，不能重复。最先想不出新点子的队伍输掉本轮。",
       "propuesta": "两队轮流用有创意的方式骂对方，不能重复。最先想不出新点子的队伍输掉本轮。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 3,
+      "original": "我从来没有在床上因为“太快了”被人要求慢一点",
+      "propuesta": "我从来没有因为动作太快被人要求慢一点"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 5,
+      "original": "我从来没有遇过安全套破掉",
+      "propuesta": "我从来没有遇到过安全套破掉的情况"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 10,
+      "original": "我从来没有多次打开冰箱等待新食物出现。",
+      "propuesta": "我从来没有反复开冰箱，指望里面能凭空冒出新的吃的。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 11,
+      "original": "我从来没有通宵到天亮，别人已经开始新一天时我才去吃早餐。",
+      "propuesta": "我从来没有通宵玩到别人开始新一天时才去吃油条当早餐。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 12,
+      "original": "我从来没有最后搞到进警察局",
+      "propuesta": "我从来没有玩到最后进了派出所"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 14,
+      "original": "我从来没有在完全不知道内容的情况下点过“接受 Cookie”。",
+      "propuesta": "我从来没有连自己接受的是什么都不知道就点了‘接受 Cookie’。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 18,
+      "original": "我从来没有明明不是字面意义上的事，却硬加一句“真的就是字面意思”。",
+      "propuesta": "我从来没有在根本不是字面意思的时候硬加一句‘我真的……’。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 21,
+      "original": "我从来不会仅仅因为一支球队获胜而支持它。",
+      "propuesta": "我从来没有仅仅因为某支球队在赢球就支持它。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 24,
+      "original": "在谈论一个我完全不知道的话题时，我从来没有点头。",
+      "propuesta": "我从来没有在聊一个自己屁都不懂的话题时装懂点头。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 26,
+      "original": "我从来没有通过增加字体大小或页边距来使作品显得更长。",
+      "propuesta": "我从来没有故意把字号或页边距调大，让作业看起来更长。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 34,
+      "original": "我从来没有在争论中用谷歌搜索过一些东西来证明我是对的。",
+      "propuesta": "我从来没有吵着吵着就去百度搜东西，只为了证明自己是对的。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 36,
+      "original": "在完成一个系列之前，我从来没有寻找过它的结尾。",
+      "propuesta": "我从来没有还没追完一部剧，就上网搜它的大结局。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 37,
+      "original": "当我手里拿着手机时，我从来没有寻找过它。",
+      "propuesta": "我从来没有手机明明就在手上，却到处找手机。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 39,
+      "original": "我从来没有在网上搜过自己的名字",
+      "propuesta": "我从来没有在百度搜过自己的名字"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 40,
+      "original": "我从来没有在戴眼镜的时候寻找过眼镜。",
+      "propuesta": "我从来没有戴着眼镜还到处找眼镜。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 44,
+      "original": "我从来没有计算过我需要通过的最低成绩，而不是努力获得好成绩。",
+      "propuesta": "我从来没有不想着考高分，反而去算自己最低考多少分能及格。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 47,
+      "original": "我从来没有改变过别人演奏的音乐，因为我认为客观上我的音乐更好。",
+      "propuesta": "我从来没有因为觉得自己的歌单绝对更好听，就把别人放的歌换掉。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 48,
+      "original": "当我发现小组中没有人同意我的观点时，我从未稍微改变过我的观点。",
+      "propuesta": "我从来没有发现群里没人同意我的观点，就悄悄改口。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 49,
+      "original": "我从未更改过我的个人资料图片，希望特定的人能够看到它。",
+      "propuesta": "我从来没有专门换头像，就为了让某个人看到。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 55,
+      "original": "我从来没有吃过绝对糟糕的晚餐，因为我懒得做饭。",
+      "propuesta": "我从来没有因为懒得做饭，随便凑合了一顿惨不忍睹的晚餐。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 72,
+      "original": "我从来没有认真数过自己跟多少人搞过",
+      "propuesta": "我从来没有数过自己跟多少人热吻过"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 74,
+      "original": "我从来没有讲过故事，讲到一半我才发现我已经讲给那个人听了。",
+      "propuesta": "我从来没有讲故事讲到一半，才发现之前已经给对方讲过了。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 76,
+      "original": "我从来没有纠正过别人，后来发现我错了。",
+      "propuesta": "我从来没有纠正完别人，才发现错的是自己。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 91,
+      "original": "我从来没有为了省15元停车费，绕好几圈去找车位。",
+      "propuesta": "我从来没有为了省12元停车费，绕好几圈去找免费车位。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 92,
+      "original": "我从来没有欠别人不到15元，还暗暗希望对方忘了。",
+      "propuesta": "我从来没有欠别人不到12元，还暗暗希望对方忘了。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 93,
+      "original": "我从来没有为了两个可可粉品牌到底哪个好喝而争得特别认真。",
+      "propuesta": "我从来没有为了阿华田和美禄哪个更好喝而争得特别认真。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 94,
+      "original": "我从来没有把一道传统菜“正宗该怎么做”争得像国家大事一样。",
+      "propuesta": "我从来没有为了粽子到底该吃甜的还是咸的，争得像国家大事一样。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 97,
+      "original": "我从来没有看到狗大便在路上却不捡",
+      "propuesta": "我从来没有遛狗时把狗屎留在路上不捡"
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    0
+    100
   ]
 }
 <!-- AUDIT-END -->
