@@ -320,6 +320,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           32
         ]
+      ],
+      "frikiQuestions": [
+        [
+          0,
+          22
+        ]
       ]
     }
   },
@@ -16717,11 +16723,172 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 32,
       "original": "ⵙⵏⴰⵜ ⵜⵉⴽⴽⴰⵍ ⴳ ⵓⵔⴰⵔ, ⵜⵣⵎⵔⴷ ⴰⴷ ⵜⴰⴷⵊⴷ ⴰⵎⵓⵔⴰⵔ ⵢⴰⴹⵏ ⴰⴷ ⵉⵙⴽⵔ challenge ⴷⴳ ⵡⴰⴷⴳ ⵏⵏⴽ. ⵢⴰⵜ ⵜⵉⴽⴽⵍⵜ ⵉⵅⵚⵚⴰ ⴰⴷ ⵜⵙⴽⵔⴷ challenge ⴷⴳ ⵡⴰⴷⴳ ⵏ ⵓⵎⵓⵔⴰⵔ ⵢⴰⴹⵏ. ⵎⴰ ⵉⵎⵎⴰⵍⴰ ⵓⵔⴰⵔ ⵓⵔ ⵜⵙⴽⵔⴷ ⴰⵢⴰ, ⵣⵎⵔⵏ ⴰⴷ ⴰⴽ ⵔⵔⵏ",
       "propuesta": "ⵙⵏⴰⵜ ⵜⵉⴽⴽⴰⵍ ⴳ ⵓⵔⴰⵔ, ⵜⵣⵎⵔⴷ ⴰⴷ ⵜⴰⵊⵊⴷ ⴰⵎⵓⵔⴰⵔ ⵢⴰⴹⵏⵉⵏ ⴰⴷ ⵉⵙⴽⵔ ⵜⴰⵎⵣⵉⵣⵣⵔⵉⵜ ⴳ ⵓⵎⵎⴰⵙ ⵏⵏⴽ. ⵢⴰⵜ ⵜⵉⴽⴽⵍⵜ ⵉⵇⵇⴰⵏ ⴰⴷ ⵜⵙⴽⵔⴷ ⵜⴰⵎⵣⵉⵣⵣⵔⵉⵜ ⴳ ⵓⵎⵎⴰⵙ ⵏ ⵓⵎⵓⵔⴰⵔ ⵢⴰⴹⵏⵉⵏ. ⵎⴰ ⵉⵙⵎⴷ ⵓⵔⴰⵔ ⴱⵍⴰ ⵎⴰ ⵜⵙⴽⵔⴷ ⴰⵢⴰ, ⵉⵎⵓⵔⴰⵔⵏ ⵢⴰⴹⵏⵉⵏ ⵣⵎⵔⵔⵏ ⴰⴷ ⴽ ⵔⵔⴰⵏ."
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "frikiQuestions",
+      "indice": 0,
+      "original": "ⵙ ⵜⵉⵣⵉ ⵙ ⵜⵉⵣⵉ, ⵉⵏⵉⵜ anime",
+      "propuesta": "ⵙ ⵏⵓⴱⴰ, ⵉⵏⵉⵜ ⵉⵙⵎⵡⴰⵏ ⵏ ⴰⵏⵉⵎⵉ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "frikiQuestions",
+      "indice": 1,
+      "original": "ⵙ ⵜⵉⵣⵉ ⵙ ⵜⵉⵣⵉ, ⵉⵏⵉⵜ ⵜⵉⵎⴷⵉⵏⵉⵏ ⵜⵉⵎⵣⵡⴰⵔⴰ ⵏ ⵓⵔⵓⴱⴱⴰ",
+      "propuesta": "ⵙ ⵏⵓⴱⴰ, ⵉⵏⵉⵜ ⵜⵉⵎⴷⵉⵏⵉⵏ ⵜⵉⵎⵣⵡⵓⵔⴰ ⵏ ⵓⵔⵓⴱⴱⴰ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "frikiQuestions",
+      "indice": 2,
+      "original": "ⵙ ⵜⵉⵣⵉ ⵙ ⵜⵉⵣⵉ, ⵉⵏⵉⵜ ⵉⵎⵏⵙⵉⵡⵏ ⵉⵎⵖⵔⵉⴱⵉⵢⵏ",
+      "propuesta": "ⵙ ⵏⵓⴱⴰ, ⵉⵏⵉⵜ ⵓⵛⵛⵉ ⵎⴰⵄⵔⵓⴼ ⵏ ⵍⵎⵖⵔⵉⴱ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "frikiQuestions",
+      "indice": 3,
+      "original": "ⵙ ⵜⵉⵣⵉ ⵙ ⵜⵉⵣⵉ, ⵉⵏⵉⵜ ⵉⴷⵉⴽⵜⴰⵜⵓⵔⵏ",
+      "propuesta": "ⵙ ⵏⵓⴱⴰ, ⵉⵏⵉⵜ ⵉⵙⵎⵡⴰⵏ ⵏ ⵉⵃⴻⴽⴽⴰⵎⴻⵏ ⵉⵎⵄⴻⵙⵙⴰⴱⴻⵏ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "frikiQuestions",
+      "indice": 4,
+      "original": "ⵙ ⵜⵉⵣⵉ ⵙ ⵜⵉⵣⵉ, ⵉⵏⵉⵜ ⵉⵎⵏⵣⴰⵢⵏ ⵏ ⵜⵙⵙⵉ ⵜⵓⴳⵜ ⵏⵖ hangover",
+      "propuesta": "ⵙ ⵏⵓⴱⴰ, ⵉⵏⵉⵜ ⵍ'ⴰⵄⵔⴰⴹ ⵏ ⵓⵙⴽⴻⵔ ⴷ ⵍⵇⵔⵉⵃ ⵍⵍⵉ ⴷ-ⵉⵜⵜⴰⵙⴻⵏ ⴷⴼⴼⵉⵔ ⵏ ⵜⵉⵙⵙⵉⵜ ⵏ ⵛⵛⵔⴰⴱ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "frikiQuestions",
+      "indice": 5,
+      "original": "ⵙ ⵜⵉⵣⵉ ⵙ ⵜⵉⵣⵉ, ⵉⵏⵉⵜ slogans ⵏ ⵓⵙⵙⵉⵡⴹ",
+      "propuesta": "ⵙ ⵏⵓⴱⴰ, ⵉⵏⵉⵜ ⵜⵉⴼⵢⴰⵔ ⵏ ⵉⵄⵍⴰⵏⴰⵜ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "frikiQuestions",
+      "indice": 6,
+      "original": "ⵙ ⵜⵉⵣⵉ ⵙ ⵜⵉⵣⵉ, ⵉⵏⵉⵜ ⵉⵎⴰⵍⴰⵙⵙⵏ ⵏ ⵉⴳⴹⴰⴹ",
+      "propuesta": "ⵙ ⵏⵓⴱⴰ, ⵉⵏⵉⵜ ⴰⵏⴰⵡⵏ ⵏ ⵉⴳⴹⴰⴹ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "frikiQuestions",
+      "indice": 7,
+      "original": "ⵙ ⵜⵉⵣⵉ ⵙ ⵜⵉⵣⵉ, ⵉⵏⵉⵜ ⵜⵉⵙⴱⴱⴰⴱ ⵃⵎⴰ ⴰⴷ ⵜⵙⵙⴽⴽⵔⴷ ⵢⴰⵜ ⵜⵉⵔⵔⴰ",
+      "propuesta": "ⵙ ⵏⵓⴱⴰ, ⵉⵏⵉⵜ ⵍⵄⴹⵔⴰⵜ ⵉ ⵓⵔ ⵔⴰⴷ ⵜⴼⴼⵖⵎ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "frikiQuestions",
+      "indice": 8,
+      "original": "ⵙ ⵜⵉⵣⵉ ⵙ ⵜⵉⵣⵉ, ⵉⵏⵉⵜ ⵜⵉⵏⴰⵡⵉⵏ ⵉⵎⴰⵍⴰⵙⵙⵏ ⵏ L'Couple",
+      "propuesta": "ⵙ ⵏⵓⴱⴰ, ⵉⵏⵉⵜ ⵜⵉⴼⵢⴰⵔ ⵜⵉⵎⵛⵀⵓⵔⵉⵏ ⵏ L'Couple"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "frikiQuestions",
+      "indice": 9,
+      "original": "ⵙ ⵜⵉⵣⵉ ⵙ ⵜⵉⵣⵉ, ⵉⵏⵉⵜ ⵉⵎⴰⵍⴰⵍⵏ ⵉⵎⵖⵔⵉⴱⵉⵢⵏ ⵉⵎⴰⵍⴰⵙⵙⵏ",
+      "propuesta": "ⵙ ⵏⵓⴱⴰ, ⵉⵏⵉⵜ ⵉⵙⵎⵡⴰⵏ ⵏ ⵉⵎⵓⵔⴰⵔⵏ ⵏ ⵜⴰⴽⵓⵔⵜ ⵏ ⵓⴹⴰⵔ ⵏ ⵍⵎⵖⵔⵉⴱ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "frikiQuestions",
+      "indice": 10,
+      "original": "ⵙ ⵜⵉⵣⵉ ⵙ ⵜⵉⵣⵉ, ⵉⵏⵉⵜ ⴰⵍⵍⴰⵍⵏ ⵏ ⵓⵥⴰⵡⴰⵏ",
+      "propuesta": "ⵙ ⵏⵓⴱⴰ, ⵉⵏⵉⵜ ⴰⵍⵍⴰⵍⴻⵏ ⵏ ⵓⵥⴰⵡⴰⵏ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "frikiQuestions",
+      "indice": 11,
+      "original": "ⵙ ⵜⵉⵣⵉ ⵙ ⵜⵉⵣⵉ, ⵉⵏⵉⵜ ⵓⵔⴰⵔⵏ ⵏ ⵜⵎⵉⵣⴰⵔ",
+      "propuesta": "ⵙ ⵏⵓⴱⴰ, ⵉⵏⵉⵜ ⵓⵔⴰⵔⴻⵏ ⵏ ⵟⵟⴰⴱⵍⴰ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "frikiQuestions",
+      "indice": 12,
+      "original": "ⵙ ⵜⵉⵣⵉ ⵙ ⵜⵉⵣⵉ, ⵉⵏⵉⵜ ⵉⵙⵎⴰⵡⵏ ⵏ ⵉⵎⵏⵣⴰⵢⵏ ⵏ alcohol",
+      "propuesta": "ⵙ ⵏⵓⴱⴰ, ⵉⵏⵉⵜ ⵎⴰⵔⴽⵉⵡⵉⵏ ⵏ ⵛⵛⵔⴰⴱ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "frikiQuestions",
+      "indice": 13,
+      "original": "ⵙ ⵜⵉⵣⵉ ⵙ ⵜⵉⵣⵉ, ⵉⵏⵉⵜ ⵉⵎⵎⵓⵖⵏ ⵉⵣⵎⵔⵏ ⴰⴷ ⵜⵙⵎⵔⵙⴷ ⴳ ⵜⴳⴰⵔⵜ",
+      "propuesta": "ⵙ ⵏⵓⴱⴰ, ⵉⵏⵉⵜ ⵜⵉⵖⴰⵡⵙⵉⵡⵉⵏ ⵉ ⵜⵥⴹⴰⵔⵎ ⴰⴷ ⵜⵙⵙⵎⵔⵙⵜⵎ ⵖ ⵙⵙⵔⵉⵔ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "frikiQuestions",
+      "indice": 14,
+      "original": "ⵙ ⵜⵉⵣⵉ ⵙ ⵜⵉⵣⵉ, ⵉⵏⵉⵜ ⵜⵉⵎⵓⵔⴰ ⵏ ⵉⴼⴼⵓⵙ ⵏ ⴰⵎⵔⵉⴽ",
+      "propuesta": "ⵙ ⵏⵓⴱⴰ, ⵉⵏⵉⵜ ⵜⵉⵎⵉⵣⴰⵔ ⵏ ⴰⵎⵉⵔⵉⴽⴰ ⵏ ⵓⵏⵥⵓⵍ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "frikiQuestions",
+      "indice": 15,
+      "original": "ⵙ ⵜⵉⵣⵉ ⵙ ⵜⵉⵣⵉ, ⵉⵏⵉⵜ ⵜⵉⵎⵓⵔⴰ ⵙ ⵓⵎⵣⵣⵉⵍ ⵏ alphabet",
+      "propuesta": "ⵙ ⵏⵓⴱⴰ, ⵉⵏⵉⵜ ⵜⵉⵎⵉⵣⴰⵔ ⵙ ⵓⵙⴽⴽⵉⵍ ⴷ ⵓⵙⴽⴽⵉⵍ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "frikiQuestions",
+      "indice": 16,
+      "original": "ⵙ ⵜⵉⵣⵉ ⵙ ⵜⵉⵣⵉ, ⵉⵏⵉⵜ ⵉⵎⴷⴷⴰⵏ ⵏ The Simpsons",
+      "propuesta": "ⵙ ⵏⵓⴱⴰ, ⵉⵏⵉⵜ ⵉⵙⵎⵡⴰⵏ ⵏ ⵉⵡⵓⴷⴰⵎ ⵏ The Simpsons"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "frikiQuestions",
+      "indice": 17,
+      "original": "ⵙ ⵜⵉⵣⵉ ⵙ ⵜⵉⵣⵉ, ⵉⵏⵉⵜ ⵉⵎⵏⵙⵉⵡⵏ ⵉⵎⴰⵍⴰⵙⵙⵏ ⵏ ⴰⵙⵢⴰ",
+      "propuesta": "ⵙ ⵏⵓⴱⴰ, ⵉⵏⵉⵜ ⵓⵛⵛⵉ ⵎⴰⵄⵔⵓⴼ ⵏ ⴰⵙⵢⴰ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "frikiQuestions",
+      "indice": 18,
+      "original": "ⵙ ⵜⵉⵣⵉ ⵙ ⵜⵉⵣⵉ, ⵉⵏⵉⵜ ⵜⵉⵏⴰⵡⵉⵏ ⵏ sex ⵙⴳ Kamasutra",
+      "propuesta": "ⵙ ⵏⵓⴱⴰ, ⵉⵏⵉⵜ ⵍⵃⴰⵍⴰⵜ ⵏ ⵍⵊⵉⵏⵙ ⵖ Kama Sutra"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "frikiQuestions",
+      "indice": 19,
+      "original": "ⵙ ⵜⵉⵣⵉ ⵙ ⵜⵉⵣⵉ, ⵉⵏⵉⵜ sagas ⵏ ⴰⴼⵉⴷⵢⵓ games",
+      "propuesta": "ⵙ ⵏⵓⴱⴰ, ⵉⵏⵉⵜ ⵉⵙⵎⴰⵡⵏ ⵏ sagas ⵏ ⵓⵔⴰⵔⵏ ⵏ vidéo"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "frikiQuestions",
+      "indice": 20,
+      "original": "ⵙ ⵜⵉⵣⵉ ⵙ ⵜⵉⵣⵉ, ⵉⵏⵉⵜ ⵜⵉⵏⴰⵡⵉⵏ ⵏ ‘ⵙⵓ’. ⵜⵉⵎⵙⵍⴰⵢⵉⵏ ⵜⵉⵎⵉⵔⴰⵡⵉⵏ ⵙⵙⵓⵙⵏⵜ",
+      "propuesta": "ⵙ ⵏⵓⴱⴰ, ⵉⵏⵉⵜ ⵎⴰⵏⵉⴽ ⵢⴰⴹⵏ ⵜⵥⴹⴰⵔⵎ ⴰⴷ ⵜⵉⵏⵉⵎ «ⵙⵓ»; ⵓⵍⴰ ⴰⵡⴰⵍ ⵏ ⵜⵓⴷⴻⵔⵜ ⵏ ⴽⵓⵍⵍ ⴰⵙⵙ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "frikiQuestions",
+      "indice": 21,
+      "original": "ⵙ ⵜⵉⵣⵉ ⵙ ⵜⵉⵣⵉ, ⵉⵏⵉⵜ superheroes",
+      "propuesta": "ⵙ ⵏⵓⴱⴰ, ⵉⵏⵉⵜ ⵉⵙⵎⵡⴰⵏ ⵏ ⵉⴱⵟⵟⴰⵍⴻⵏ ⵏ ⴽⵓⵎⵉⴽⵙ"
+    },
+    {
+      "ruta": "non_ios/game_data_zgh.json",
+      "lista": "frikiQuestions",
+      "indice": 22,
+      "original": "ⵙ ⵜⵉⵣⵉ ⵙ ⵜⵉⵣⵉ, ⵉⵏⵉⵜ villains ⵏ ⵉⵙⵓⵔⴰ",
+      "propuesta": "ⵙ ⵏⵓⴱⴰ, ⵉⵏⵉⵜ ⵉⵙⵎⵡⴰⵏ ⵏ ⵉⵎⵛⵓⵎⴻⵏ ⵏ ⴼⵉⵍⵎ"
     }
   ],
   "siguiente": [
     "non_ios",
-    "frikiQuestions",
+    "challenges123",
     0
   ],
   "paresImpostor": [
