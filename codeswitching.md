@@ -3786,3 +3786,7 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 ### Amazigh estándar marroquí (`zgh`)
 
 - Interferencia: `first sex`, `body part`, `player`, `group`, `truth/lie`, `drink`, `turn`, `round`, `same gender`, `hookup`, `flirt`, `fake`, `stalk`, `masturbate`, `phone`, `birthday`, `country`, `notification`, `I have never…`; sustituir según contexto, no transliterar frases inglesas. Se han detectado etiquetas artificiales de Impostor formadas añadiendo posesivos a sustantivos no relacionados con los conceptos de referencia. Mantener nombres propios y préstamos juveniles funcionales; términos franceses especializados sujetos a validación nativa, no a sustitución sistemática.
+
+### Mandarín simplificado (`zh_Hans_CN`)
+
+- No sustituir automáticamente `App`, `PPT`, `GPS`, `DJ`, `BDSM`, `freestyle`, `Cookie`, nombres propios o siglas usuales del público joven. Corregir anglicismos accidentales y calcos de traducción literal; usar 一小杯烈酒 para shot y vocabulario chino natural cuando corresponda.

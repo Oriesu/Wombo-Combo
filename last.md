@@ -1,1 +1,1 @@
-game_data_zgh.json
+game_data_zh_Hans_CN.json
