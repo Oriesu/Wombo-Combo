@@ -210,7 +210,14 @@ No quedan dudas específicas documentadas que requieran una entrada independient
 ## Redundancias semánticas por decidir (V2)
 
 - La misma tarjeta aparece literalmente repetida en algunas traducciones de pares cercanos en `es_ES`: `retos` iOS [189,232] (7 bloques); `yoNuncaFrases` ambas plataformas [6,716] (5), [204,586] (1), [252,407] (1), [382,519] (3), [485,622] (3), [602,646] (10) y [603,655] (12). Revisar si la fuente quiere conservar el matiz (p. ej., falta de ganas frente a falta de consentimiento; ir a un hotel frente a reservarlo; ojos cerrados frente a ojos tapados) o consolidar la pareja. No eliminar cartas ni cambiar índices sin decisión explícita.
-- Impostor: el validador histórico de posiciones regionales no concuerda con 35 de las 53 variantes comparadas; revisar las sustituciones y actualizar solo las excepciones realmente justificadas. Los 300 pares por bloque, sus 600 etiquetas únicas y la paridad entre plataformas son correctos.
+- Impostor: 963 diferencias regionales (592 sustituciones distintas agrupando iguales) son candidatas a contraste semántico, no errores de estructura. El validador registra referencia, variante e índice sin prohibir equivalencias culturales por una lista antigua; revisar en V2 cuáles son léxicas, culturales justificadas o desviaciones. Los 300 pares, las 600 etiquetas únicas y la paridad son correctos.
+
+## Locales y ARB pendientes de decisión
+
+- `kaa_AF`, `kaa_IR`: determinar si el catálogo caracalpac latino es apropiado para estas comunidades; `kaa_TR` usa kaa y requiere ARB. `mni_BD` usa mni bengalí y `rif_NL` usa rif_MA latino por diáspora; requieren ARB propios.
+- `ug_AF`, `ug_Cyrl_KZ`, `ug_Cyrl_MN`: diáspora uigur; decidir ámbito genérico vs bloque de Xinjiang y escritura árabe/cirílica. `mnw_TH`: comunidad histórica y migrantes de Myanmar; confirmar cobertura genética/local del catálogo mon. Mantener el fallback local provisional.
+- `lb_LU` (luxemburgués nacional, francés/germano comunes) y `crs_SC` (criollo seychelense mayoritario, francés culturalmente adaptado vs inglés segunda lengua) no encajan de forma literal en los tres casos; decidir si cambiar el bloque existente.
+- Los propietarios de JSON sin ARB se mantienen como cola de traducción de interfaz pendiente; no crear catálogos ARB vacíos ni copiar otro idioma. El registro detallado de la revisión de 346 locales está en `scripts/localization/locale_route_review.json`.
 
 ## V2: revisión intensiva de naturalidad y precisión del diff
 
