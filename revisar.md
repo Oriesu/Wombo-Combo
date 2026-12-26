@@ -316,7 +316,14 @@ No quedan dudas específicas documentadas que requieran una entrada independient
         ]
       ]
     },
-    "non_ios": {}
+    "non_ios": {
+      "rules": [
+        [
+          0,
+          32
+        ]
+      ]
+    }
   },
   "cambios": [
     {
@@ -2754,11 +2761,67 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 269,
       "original": "芝士蛋糕",
       "propuesta": "泡芙"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "rules",
+      "indice": 1,
+      "original": "从现在起你是情场高手。想什么时候对谁放电都行，对方必须回你一句撩人的话。不回就喝1口",
+      "propuesta": "从现在起你是全场的撩人高手。想什么时候对哪位玩家眨眼放电都行，对方必须夸你一句。不夸就由对方喝1口"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "rules",
+      "indice": 5,
+      "original": "接下来两轮，说话时故意把 zh/ch/sh 和 z/c/s 混着念",
+      "propuesta": "接下来两轮，说话时故意把所有 zh、ch、sh 都念成 z、c、s"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "rules",
+      "indice": 19,
+      "original": "除了玩 Wombo Combo 或完成挑战，谁都不能碰手机。第一个碰的人喝3口",
+      "propuesta": "除了玩 Wombo Combo 或完成挑战，谁都不能碰自己的手机。第一个违规的人喝3口"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "rules",
+      "indice": 22,
+      "original": "半身禁用：蒙住一只眼，同侧的手和脚也不准动，直到游戏结束",
+      "propuesta": "半身禁用：蒙住一只眼，同侧的胳膊和腿也不准用，直到游戏结束"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "rules",
+      "indice": 25,
+      "original": "如果你出生在偶数月份，整局游戏都不能用一只手；否则两只手都不能用",
+      "propuesta": "如果你出生在偶数月份，整局游戏都不能用一只胳膊；否则两只胳膊都不能用"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "rules",
+      "indice": 30,
+      "original": "每个人都必须重复每句话的最后一个词。词。错一次喝1口。口。直到有人一口喝完整杯才结束。结束",
+      "propuesta": "所有玩家必须重复每句话的最后一个词。词。错一次喝1口。口。直到有人把满满一杯酒一口气喝光。光。"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "rules",
+      "indice": 31,
+      "original": "你和正对面的玩家必须互相替对方完成挑战",
+      "propuesta": "你和正对面的玩家都必须完成你们两个人抽到的所有挑战"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "rules",
+      "indice": 32,
+      "original": "本局游戏中，你可以让其他玩家替你完成挑战两次。你也必须替其他玩家完成一次挑战。如果游戏结束时你还没做到，其他人就可以报复你",
+      "propuesta": "本局游戏中，你可以让其他玩家替你完成挑战两次。你也必须替其他玩家完成一次挑战。如果游戏结束时你还没替其他玩家完成过那一次必须做的挑战，其他人就可以报复你"
     }
   ],
   "siguiente": [
     "non_ios",
-    "rules",
+    "frikiQuestions",
     0
   ],
   "paresImpostor": [
