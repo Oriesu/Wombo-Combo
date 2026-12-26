@@ -298,6 +298,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           299
         ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
+        ]
       ]
     },
     "non_ios": {}
@@ -12902,11 +12908,2111 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 299,
       "original": "beref bu rafet",
       "propuesta": "Jus bu meññeef"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 0,
+      "original": "dex",
+      "propuesta": "Njulli-kaata"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 1,
+      "original": "jën",
+      "propuesta": "Jakét"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 2,
+      "original": "bunt",
+      "propuesta": "Pax bu xóot"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 3,
+      "original": "góor",
+      "propuesta": "Armonika"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 4,
+      "original": "nopp",
+      "propuesta": "Woykat"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 5,
+      "original": "tànk",
+      "propuesta": "Nataal ak diw"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 6,
+      "original": "bëccëg",
+      "propuesta": "Kromosom"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 7,
+      "original": "taw",
+      "propuesta": "Ndox mu am gas"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 8,
+      "original": "naan",
+      "propuesta": "Faucon"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 9,
+      "original": "mag",
+      "propuesta": "Soble"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 10,
+      "original": "baay",
+      "propuesta": "Moket"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 11,
+      "original": "waajur",
+      "propuesta": "Sit web"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 12,
+      "original": "magget",
+      "propuesta": "Hamster"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 13,
+      "original": "mbokk",
+      "propuesta": "Lir"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 14,
+      "original": "bind",
+      "propuesta": "Enseenëër"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 15,
+      "original": "dégg",
+      "propuesta": "Koraay"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 16,
+      "original": "xool",
+      "propuesta": "Paastaa"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 17,
+      "original": "ñëw",
+      "propuesta": "Balee"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 18,
+      "original": "génn",
+      "propuesta": "Pilot"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 19,
+      "original": "taxaw",
+      "propuesta": "Gëstukatu jawwu"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 20,
+      "original": "yeewu",
+      "propuesta": "Marathon"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 21,
+      "original": "tëj",
+      "propuesta": "Molekil"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 22,
+      "original": "jaay",
+      "propuesta": "O-parlëër"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 23,
+      "original": "jël",
+      "propuesta": "Tramway"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 24,
+      "original": "ndoxum taw",
+      "propuesta": "Émeu"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 25,
+      "original": "asamaan",
+      "propuesta": "Helikopter"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 26,
+      "original": "dexum ndox",
+      "propuesta": "Wiris"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 27,
+      "original": "bant",
+      "propuesta": "Golfo"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 28,
+      "original": "reen",
+      "propuesta": "Jimnast"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 29,
+      "original": "soow",
+      "propuesta": "Fecc bu bees"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 30,
+      "original": "xorom",
+      "propuesta": "Volleyball"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 31,
+      "original": "soble",
+      "propuesta": "Yacht"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 32,
+      "original": "jën bu wow",
+      "propuesta": "Jumbe"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 33,
+      "original": "ataaya",
+      "propuesta": "Pil"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 34,
+      "original": "ñuul",
+      "propuesta": "Cricket"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 35,
+      "original": "sedd",
+      "propuesta": "Librairi"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 36,
+      "original": "ñaaw",
+      "propuesta": "Trottinette"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 37,
+      "original": "bon",
+      "propuesta": "Musalkatu ndox"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 38,
+      "original": "ndànk",
+      "propuesta": "Àll bu dëgër"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 39,
+      "original": "fen",
+      "propuesta": "Bot bu gàtt"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 40,
+      "original": "ndekkandoo bu ndaw",
+      "propuesta": "Karaate"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 41,
+      "original": "ndekkandoo bu ñuul",
+      "propuesta": "Karaawat"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 42,
+      "original": "ndekkandoo bu tilim",
+      "propuesta": "Mbaam-sëf"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 43,
+      "original": "ndekkandoo bu ñaaw",
+      "propuesta": "Aloe vera"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 44,
+      "original": "njaaykatukaay bu ndaw",
+      "propuesta": "Ataaya"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 45,
+      "original": "njaaykatukaay bu ñuul",
+      "propuesta": "Bas"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 46,
+      "original": "njaaykatukaay bu tilim",
+      "propuesta": "Hamak"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 47,
+      "original": "njaaykatukaay bu ñaaw",
+      "propuesta": "Iguane"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 48,
+      "original": "sulwaan bu ndaw",
+      "propuesta": "Jumèl"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 49,
+      "original": "sulwaan bu ñuul",
+      "propuesta": "Kamiyoŋ bu am remork"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 50,
+      "original": "sulwaan bu tilim",
+      "propuesta": "Polo"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 51,
+      "original": "sulwaan bu ñaaw",
+      "propuesta": "Langoust"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 52,
+      "original": "tëddukaay bu ndaw",
+      "propuesta": "Koala"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 53,
+      "original": "tëddukaay bu ñuul",
+      "propuesta": "Kayak"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 54,
+      "original": "tëddukaay bu tilim",
+      "propuesta": "Latte"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 55,
+      "original": "tëddukaay bu ñaaw",
+      "propuesta": "Limace"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 56,
+      "original": "balacaay bu ndaw",
+      "propuesta": "Ébéniste"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 57,
+      "original": "balacaay bu ñuul",
+      "propuesta": "Bëtu ndox"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 58,
+      "original": "balacaay bu tilim",
+      "propuesta": "Pale"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 59,
+      "original": "balacaay bu ñaaw",
+      "propuesta": "Bonboŋ"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 60,
+      "original": "taabal bu ndaw",
+      "propuesta": "Kakao"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 61,
+      "original": "taabal bu ñuul",
+      "propuesta": "Paraapili"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 62,
+      "original": "taabal bu tilim",
+      "propuesta": "Triathlon"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 63,
+      "original": "taabal bu ñaaw",
+      "propuesta": "Renne"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 64,
+      "original": "cër bu ndaw",
+      "propuesta": "Teyaatar"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 65,
+      "original": "cër bu ñuul",
+      "propuesta": "Bretelle"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 66,
+      "original": "cër bu tilim",
+      "propuesta": "Semineer"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 67,
+      "original": "cër bu ñaaw",
+      "propuesta": "Moto"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 68,
+      "original": "tëeré bu ndaw",
+      "propuesta": "Serveur"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 69,
+      "original": "tëeré bu ñuul",
+      "propuesta": "Awoka"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 70,
+      "original": "tëeré bu tilim",
+      "propuesta": "Sond bu asamaan"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 71,
+      "original": "tëeré bu ñaaw",
+      "propuesta": "Cuwu bopp"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 72,
+      "original": "njumtay bu ndaw",
+      "propuesta": "Limonad"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 73,
+      "original": "njumtay bu ñuul",
+      "propuesta": "Universite"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 74,
+      "original": "njumtay bu tilim",
+      "propuesta": "Roman bu nataal"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 75,
+      "original": "njumtay bu ñaaw",
+      "propuesta": "Taabalu lal"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 76,
+      "original": "rafeteer bu ndaw",
+      "propuesta": "Équerre"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 77,
+      "original": "rafeteer bu ñuul",
+      "propuesta": "Festival"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 78,
+      "original": "rafeteer bu tilim",
+      "propuesta": "Manet"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 79,
+      "original": "rafeteer bu ñaaw",
+      "propuesta": "Kod PIN"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 80,
+      "original": "tablo bu ndaw",
+      "propuesta": "SMS"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 81,
+      "original": "tablo bu ñuul",
+      "propuesta": "Store"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 82,
+      "original": "tablo bu tilim",
+      "propuesta": "Fataya"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 83,
+      "original": "tablo bu ñaaw",
+      "propuesta": "Ajaanda"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 84,
+      "original": "armwaar bu ndaw",
+      "propuesta": "Furset"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 85,
+      "original": "armwaar bu ñuul",
+      "propuesta": "Grot"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 86,
+      "original": "armwaar bu tilim",
+      "propuesta": "Céet"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 87,
+      "original": "armwaar bu ñaaw",
+      "propuesta": "Ngaaka"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 88,
+      "original": "telewisiyoŋ bu ndaw",
+      "propuesta": "Ortodontist"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 89,
+      "original": "telewisiyoŋ bu ñuul",
+      "propuesta": "Savann"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 90,
+      "original": "telewisiyoŋ bu tilim",
+      "propuesta": "Dalal jàmm"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 91,
+      "original": "telewisiyoŋ bu ñaaw",
+      "propuesta": "Ansiklopedi"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 92,
+      "original": "sibiru bu ndaw",
+      "propuesta": "Sertifika"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 93,
+      "original": "sibiru bu ñuul",
+      "propuesta": "Churro"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 94,
+      "original": "sibiru bu tilim",
+      "propuesta": "Dinosor"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 95,
+      "original": "sibiru bu ñaaw",
+      "propuesta": "Robot aspiratëër"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 96,
+      "original": "paaka bu ndaw",
+      "propuesta": "Bañwaar"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 97,
+      "original": "paaka bu ñuul",
+      "propuesta": "Oasis"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 98,
+      "original": "paaka bu tilim",
+      "propuesta": "Aurora"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 99,
+      "original": "paaka bu ñaaw",
+      "propuesta": "Rinoseros"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 100,
+      "original": "làmp bu ndaw",
+      "propuesta": "Legim yu ñu lakk"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 101,
+      "original": "làmp bu ñuul",
+      "propuesta": "Dox ci àll"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 102,
+      "original": "làmp bu tilim",
+      "propuesta": "Jargoñ"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 103,
+      "original": "làmp bu ñaaw",
+      "propuesta": "Taabalu lekk"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 104,
+      "original": "téléfoon bu ndaw",
+      "propuesta": "Balaŋ ak fitt"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 105,
+      "original": "téléfoon bu ñuul",
+      "propuesta": "Makaroni"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 106,
+      "original": "téléfoon bu tilim",
+      "propuesta": "Weer"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 107,
+      "original": "téléfoon bu ñaaw",
+      "propuesta": "Snowboard"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 108,
+      "original": "rido bu ndaw",
+      "propuesta": "Aeroport"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 109,
+      "original": "rido bu ñuul",
+      "propuesta": "Arene"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 110,
+      "original": "rido bu tilim",
+      "propuesta": "Armwaar"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 111,
+      "original": "rido bu ñaaw",
+      "propuesta": "Devoir"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 112,
+      "original": "jumaxaat bu ndaw",
+      "propuesta": "Zombie"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 113,
+      "original": "jumaxaat bu ñuul",
+      "propuesta": "Butiku garab"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 114,
+      "original": "jumaxaat bu tilim",
+      "propuesta": "Maarse bu ñuy doxal"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 115,
+      "original": "jumaxaat bu ñaaw",
+      "propuesta": "Heron"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 116,
+      "original": "pañ bu ndaw",
+      "propuesta": "Crème dessert"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 117,
+      "original": "pañ bu ñuul",
+      "propuesta": "Klarinet"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 118,
+      "original": "pañ bu tilim",
+      "propuesta": "Dessin"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 119,
+      "original": "pañ bu ñaaw",
+      "propuesta": "Wideo-kat"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 120,
+      "original": "pàndeer bu ndaw",
+      "propuesta": "Lavaboo"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 121,
+      "original": "pàndeer bu ñuul",
+      "propuesta": "Framboise"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 122,
+      "original": "pàndeer bu tilim",
+      "propuesta": "Baatu dëj"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 123,
+      "original": "pàndeer bu ñaaw",
+      "propuesta": "Pickup"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 124,
+      "original": "ceer bu ndaw",
+      "propuesta": "Basket"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 125,
+      "original": "ceer bu ñuul",
+      "propuesta": "Madeleine"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 126,
+      "original": "ceer bu tilim",
+      "propuesta": "Xanqel"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 127,
+      "original": "ceer bu ñaaw",
+      "propuesta": "Écrevisse"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 128,
+      "original": "kubbu ndox bu ndaw",
+      "propuesta": "Tigre"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 129,
+      "original": "kubbu ndox bu ñuul",
+      "propuesta": "Suppu naaj"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 130,
+      "original": "kubbu ndox bu tilim",
+      "propuesta": "Palaasu sport"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 131,
+      "original": "kubbu ndox bu ñaaw",
+      "propuesta": "Iceberg"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 132,
+      "original": "cuub bu ndaw",
+      "propuesta": "Séddale neexal"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 133,
+      "original": "cuub bu ñuul",
+      "propuesta": "Ataaya bu sedd"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 134,
+      "original": "cuub bu tilim",
+      "propuesta": "Givre"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 135,
+      "original": "cuub bu ñaaw",
+      "propuesta": "Tuyoo ndox"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 136,
+      "original": "fòòr bu ndaw",
+      "propuesta": "Soccet"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 137,
+      "original": "fòòr bu ñuul",
+      "propuesta": "Moufle"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 138,
+      "original": "fòòr bu tilim",
+      "propuesta": "Ukulele"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 139,
+      "original": "fòòr bu ñaaw",
+      "propuesta": "Hot-dog"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 140,
+      "original": "kuy bu ndaw",
+      "propuesta": "Sorbet"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 141,
+      "original": "kuy bu ñuul",
+      "propuesta": "Nagu-àll"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 142,
+      "original": "kuy bu tilim",
+      "propuesta": "Lacrosse"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 143,
+      "original": "kuy bu ñaaw",
+      "propuesta": "Termit"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 144,
+      "original": "séxal bu ndaw",
+      "propuesta": "Micro-ondes"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 145,
+      "original": "séxal bu ñuul",
+      "propuesta": "Klinik"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 146,
+      "original": "séxal bu tilim",
+      "propuesta": "Auberge"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 147,
+      "original": "séxal bu ñaaw",
+      "propuesta": "Elektro-ayman"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 148,
+      "original": "nabers bu ndaw",
+      "propuesta": "Scanner"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 149,
+      "original": "nabers bu ñuul",
+      "propuesta": "Tisaan kamomil"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 150,
+      "original": "nabers bu tilim",
+      "propuesta": "Dun gu taxawe suuf"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 151,
+      "original": "nabers bu ñaaw",
+      "propuesta": "Mbaam-xuux"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 152,
+      "original": "jàbbu ndox bu ndaw",
+      "propuesta": "Dinde"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 153,
+      "original": "jàbbu ndox bu ñuul",
+      "propuesta": "Beykat"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 154,
+      "original": "jàbbu ndox bu tilim",
+      "propuesta": "Zèbre"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 155,
+      "original": "jàbbu ndox bu ñaaw",
+      "propuesta": "Taekwondo"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 156,
+      "original": "këru sampu bu ndaw",
+      "propuesta": "Awoka bu yoon"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 157,
+      "original": "këru sampu bu ñuul",
+      "propuesta": "Màngo"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 158,
+      "original": "këru sampu bu tilim",
+      "propuesta": "Observatwaar"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 159,
+      "original": "këru sampu bu ñaaw",
+      "propuesta": "Làmp bu ñuy yóbbu"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 160,
+      "original": "raggu bu ndaw",
+      "propuesta": "Bik"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 161,
+      "original": "raggu bu ñuul",
+      "propuesta": "Masinu raxas ndab"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 162,
+      "original": "raggu bu tilim",
+      "propuesta": "Soow"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 163,
+      "original": "raggu bu ñaaw",
+      "propuesta": "Segg"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 164,
+      "original": "tabaxu poŋ bu ndaw",
+      "propuesta": "Rewi"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 165,
+      "original": "tabaxu poŋ bu ñuul",
+      "propuesta": "Njomboor"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 166,
+      "original": "tabaxu poŋ bu tilim",
+      "propuesta": "Lime"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 167,
+      "original": "tabaxu poŋ bu ñaaw",
+      "propuesta": "Siiwu limoŋ"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 168,
+      "original": "mbaalu tëdd bu ndaw",
+      "propuesta": "Ngëlén"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 169,
+      "original": "mbaalu tëdd bu ñuul",
+      "propuesta": "Perruche"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 170,
+      "original": "mbaalu tëdd bu tilim",
+      "propuesta": "Gunóor"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 171,
+      "original": "mbaalu tëdd bu ñaaw",
+      "propuesta": "Jant"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 172,
+      "original": "saasu mbedd bu ndaw",
+      "propuesta": "Pwaar"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 173,
+      "original": "saasu mbedd bu ñuul",
+      "propuesta": "Boussol"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 174,
+      "original": "saasu mbedd bu tilim",
+      "propuesta": "Xund-xund"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 175,
+      "original": "saasu mbedd bu ñaaw",
+      "propuesta": "Infirmiye"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 176,
+      "original": "njàkk bu ndaw",
+      "propuesta": "Anemone"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 177,
+      "original": "njàkk bu ñuul",
+      "propuesta": "Coque"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 178,
+      "original": "njàkk bu tilim",
+      "propuesta": "Xarbuus"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 179,
+      "original": "njàkk bu ñaaw",
+      "propuesta": "Disque dur"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 180,
+      "original": "juniñ bu ndaw",
+      "propuesta": "Supermaarset"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 181,
+      "original": "juniñ bu ñuul",
+      "propuesta": "Enregistreur"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 182,
+      "original": "juniñ bu tilim",
+      "propuesta": "Télescope"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 183,
+      "original": "juniñ bu ñaaw",
+      "propuesta": "Konfitir"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 184,
+      "original": "sabbar bu ndaw",
+      "propuesta": "Waliis"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 185,
+      "original": "sabbar bu ñuul",
+      "propuesta": "Espresso"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 186,
+      "original": "sabbar bu tilim",
+      "propuesta": "Patin"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 187,
+      "original": "sabbar bu ñaaw",
+      "propuesta": "Xàll"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 188,
+      "original": "dàka bu ndaw",
+      "propuesta": "Weñ"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 189,
+      "original": "dàka bu ñuul",
+      "propuesta": "Montor buy jokkoo"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 190,
+      "original": "dàka bu tilim",
+      "propuesta": "Looy"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 191,
+      "original": "dàka bu ñaaw",
+      "propuesta": "Galari"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 192,
+      "original": "kuuru saytu bu ndaw",
+      "propuesta": "Mandarin"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 193,
+      "original": "kuuru saytu bu ñuul",
+      "propuesta": "Dugg ci suufu ndox"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 194,
+      "original": "kuuru saytu bu tilim",
+      "propuesta": "Satelit"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 195,
+      "original": "kuuru saytu bu ñaaw",
+      "propuesta": "Atum bees"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 196,
+      "original": "boita saytu bu ndaw",
+      "propuesta": "Congelateur"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 197,
+      "original": "boita saytu bu ñuul",
+      "propuesta": "Brume"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 198,
+      "original": "boita saytu bu tilim",
+      "propuesta": "Galas"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 199,
+      "original": "boita saytu bu ñaaw",
+      "propuesta": "Géej"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 200,
+      "original": "soxanté bu ndaw",
+      "propuesta": "Teyaataru woy"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 201,
+      "original": "soxanté bu ñuul",
+      "propuesta": "Tablette"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 202,
+      "original": "soxanté bu tilim",
+      "propuesta": "Ours bu xonq"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 203,
+      "original": "soxanté bu ñaaw",
+      "propuesta": "Risotto"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 204,
+      "original": "toxu ndox bu ndaw",
+      "propuesta": "Garabu koko"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 205,
+      "original": "toxu ndox bu ñuul",
+      "propuesta": "Mburu mu ñu lakk"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 206,
+      "original": "toxu ndox bu tilim",
+      "propuesta": "Butiku gato"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 207,
+      "original": "toxu ndox bu ñaaw",
+      "propuesta": "Patisiye"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 208,
+      "original": "màndarga bu ndaw",
+      "propuesta": "Ours polaar"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 209,
+      "original": "màndarga bu ñuul",
+      "propuesta": "Ekaraŋu ordinatëër"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 210,
+      "original": "màndarga bu tilim",
+      "propuesta": "Jiin"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 211,
+      "original": "màndarga bu ñaaw",
+      "propuesta": "Suuf su tooy"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 212,
+      "original": "karu weccit bu ndaw",
+      "propuesta": "Tóokër"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 213,
+      "original": "karu weccit bu ñuul",
+      "propuesta": "Patat"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 214,
+      "original": "karu weccit bu tilim",
+      "propuesta": "Jaaro baaraam"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 215,
+      "original": "karu weccit bu ñaaw",
+      "propuesta": "Courgette"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 216,
+      "original": "xaaj bu ndaw",
+      "propuesta": "Bindkat"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 217,
+      "original": "xaaj bu ñuul",
+      "propuesta": "Loup"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 218,
+      "original": "xaaj bu tilim",
+      "propuesta": "Jën buy fees"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 219,
+      "original": "xaaj bu ñaaw",
+      "propuesta": "Syntétiseur"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 220,
+      "original": "foromaas bu ndaw",
+      "propuesta": "Macareux"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 221,
+      "original": "foromaas bu ñuul",
+      "propuesta": "Sapinu Noël"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 222,
+      "original": "foromaas bu tilim",
+      "propuesta": "Eskiltëër"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 223,
+      "original": "foromaas bu ñaaw",
+      "propuesta": "Seetukatu àddina"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 224,
+      "original": "seriis bu ndaw",
+      "propuesta": "Projektëër"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 225,
+      "original": "seriis bu ñuul",
+      "propuesta": "Calzone"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 226,
+      "original": "seriis bu tilim",
+      "propuesta": "Biddiiw"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 227,
+      "original": "seriis bu ñaaw",
+      "propuesta": "Ananas"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 228,
+      "original": "palto bu ndaw",
+      "propuesta": "Piscine"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 229,
+      "original": "palto bu ñuul",
+      "propuesta": "Aveni"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 230,
+      "original": "palto bu tilim",
+      "propuesta": "Detektif"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 231,
+      "original": "palto bu ñaaw",
+      "propuesta": "Toolu mbey"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 232,
+      "original": "tubéy bu ndaw",
+      "propuesta": "Taalibe"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 233,
+      "original": "tubéy bu ñuul",
+      "propuesta": "Bunt bu mag"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 234,
+      "original": "tubéy bu tilim",
+      "propuesta": "Ponton"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 235,
+      "original": "tubéy bu ñaaw",
+      "propuesta": "Weteñ"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 236,
+      "original": "suwetmaa bu ndaw",
+      "propuesta": "Kalamar"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 237,
+      "original": "suwetmaa bu ñuul",
+      "propuesta": "Digal"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 238,
+      "original": "suwetmaa bu tilim",
+      "propuesta": "Bëër"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 239,
+      "original": "suwetmaa bu ñaaw",
+      "propuesta": "Car"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 240,
+      "original": "piis bu ndaw",
+      "propuesta": "Tapis bu souris"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 241,
+      "original": "piis bu ñuul",
+      "propuesta": "Noppalu"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 242,
+      "original": "piis bu tilim",
+      "propuesta": "Raportëër"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 243,
+      "original": "piis bu ñaaw",
+      "propuesta": "Kronometër"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 244,
+      "original": "sër bu ndaw",
+      "propuesta": "Cafeteria"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 245,
+      "original": "sër bu ñuul",
+      "propuesta": "Portre bu sa bopp"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 246,
+      "original": "sër bu tilim",
+      "propuesta": "Empereur"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 247,
+      "original": "sër bu ñaaw",
+      "propuesta": "Làk"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 248,
+      "original": "niir bu ndaw",
+      "propuesta": "Garabu acajou"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 249,
+      "original": "niir bu ñuul",
+      "propuesta": "Nit ku jóge beneen planèt"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 250,
+      "original": "niir bu tilim",
+      "propuesta": "Tulip"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 251,
+      "original": "niir bu ñaaw",
+      "propuesta": "Marker"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 252,
+      "original": "tool bu ndaw",
+      "propuesta": "Modem"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 253,
+      "original": "tool bu ñuul",
+      "propuesta": "Futbalu Amerig"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 254,
+      "original": "tool bu tilim",
+      "propuesta": "Mbuubu lal"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 255,
+      "original": "tool bu ñaaw",
+      "propuesta": "Chorizo"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 256,
+      "original": "maraaj bu ndaw",
+      "propuesta": "Thon"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 257,
+      "original": "maraaj bu ñuul",
+      "propuesta": "Anchois"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 258,
+      "original": "maraaj bu tilim",
+      "propuesta": "Cin"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 259,
+      "original": "maraaj bu ñaaw",
+      "propuesta": "Njax"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 260,
+      "original": "sàkket bu ndaw",
+      "propuesta": "Fotëy"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 261,
+      "original": "sàkket bu ñuul",
+      "propuesta": "Kaske"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 262,
+      "original": "sàkket bu tilim",
+      "propuesta": "Supp bu crème"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 263,
+      "original": "sàkket bu ñaaw",
+      "propuesta": "Bato bu mag"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 264,
+      "original": "baaraam bu ndaw",
+      "propuesta": "Nit ku bon ci film"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 265,
+      "original": "baaraam bu ñuul",
+      "propuesta": "Windsurf"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 266,
+      "original": "baaraam bu tilim",
+      "propuesta": "Sashimi"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 267,
+      "original": "baaraam bu ñaaw",
+      "propuesta": "Siis"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 268,
+      "original": "bëñ bu ndaw",
+      "propuesta": "Burrito"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 269,
+      "original": "bëñ bu ñuul",
+      "propuesta": "Patisserie"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 270,
+      "original": "bëñ bu tilim",
+      "propuesta": "Taxi bu app"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 271,
+      "original": "bëñ bu ñaaw",
+      "propuesta": "Funiculaire"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 272,
+      "original": "lammiñ bu ndaw",
+      "propuesta": "Cintre"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 273,
+      "original": "lammiñ bu ñuul",
+      "propuesta": "Padel"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 274,
+      "original": "lammiñ bu tilim",
+      "propuesta": "Barometër"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 275,
+      "original": "lammiñ bu ñaaw",
+      "propuesta": "Bijuw"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 276,
+      "original": "sarbet bu ndaw",
+      "propuesta": "Raie"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 277,
+      "original": "sarbet bu ñuul",
+      "propuesta": "Poivron"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 278,
+      "original": "sarbet bu tilim",
+      "propuesta": "Soda bu jinjar"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 279,
+      "original": "sarbet bu ñaaw",
+      "propuesta": "Nen yu ñu jaxase"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 280,
+      "original": "fowukaay bu ndaw",
+      "propuesta": "Jasig"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 281,
+      "original": "fowukaay bu ñuul",
+      "propuesta": "Ekskawatris"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 282,
+      "original": "fowukaay bu tilim",
+      "propuesta": "Fougère"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 283,
+      "original": "fowukaay bu ñaaw",
+      "propuesta": "Metro"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 284,
+      "original": "oto bu ndaw",
+      "propuesta": "Saxofon"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 285,
+      "original": "oto bu ñuul",
+      "propuesta": "Seriis"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 286,
+      "original": "oto bu tilim",
+      "propuesta": "Xar"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 287,
+      "original": "oto bu ñaaw",
+      "propuesta": "Gaalu ñaari yaram"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 288,
+      "original": "moto bu ndaw",
+      "propuesta": "Balkoŋ"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 289,
+      "original": "moto bu ñuul",
+      "propuesta": "Jupe"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 290,
+      "original": "moto bu tilim",
+      "propuesta": "Biolojist"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 291,
+      "original": "moto bu ñaaw",
+      "propuesta": "Po bu taabal"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 292,
+      "original": "ganaar bu ndaw",
+      "propuesta": "Violoncelle"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 293,
+      "original": "ganaar bu ñuul",
+      "propuesta": "Geyser"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 294,
+      "original": "ganaar bu tilim",
+      "propuesta": "Naaj"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 295,
+      "original": "ganaar bu ñaaw",
+      "propuesta": "Dàllu daw"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 296,
+      "original": "beref bu ndaw",
+      "propuesta": "Akwariom"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 297,
+      "original": "beref bu ñuul",
+      "propuesta": "Till"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 298,
+      "original": "beref bu tilim",
+      "propuesta": "Dalal"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "impostorSimilares",
+      "indice": 299,
+      "original": "beref bu ñaaw",
+      "propuesta": "Milkshake"
     }
   ],
   "siguiente": [
-    "ios",
-    "impostorSimilares",
+    "non_ios",
+    "rules",
     0
   ]
 }
