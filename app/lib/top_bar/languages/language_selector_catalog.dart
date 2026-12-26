@@ -1,24 +1,24 @@
 part of 'language_selector_overlay.dart';
 
 const Map<String, String> _clearRegionCodes = <String, String>{
-  'en_world': '001',
-  'fr_EUROPE': '150',
-  'pt_AFRICA': '002',
-  'en_AU_NZ': '053',
-  'en_CARIBE': '029',
-  'es_CARIBE': '029',
-  'nl_CARIBE': '029',
-  'es_CENTROAMERICA': '013',
-  'en_EAST_AFRICA': '014',
-  'en_WEST_AFRICA': '011',
-  'fr_WEST_AFRICA': '011',
-  'fr_CENTRAL_AFRICA': '017',
-  'en_SOUTHERN_AFRICA': '018',
-  'en_SE_ASIA': '035',
-  'en_MELANESIA': '054',
-  'fr_MELANESIA': '054',
-  'en_POLYNESIA': '061',
-  'fr_POLYNESIA': '061'
+  'en': '001',
+  'fr': '150',
+  'pt_AO': '002',
+  'en_AU': '053',
+  'en_AG': '029',
+  'es_AW': '029',
+  'nl_AW': '029',
+  'es_BZ': '013',
+  'en_BI': '014',
+  'en_CM': '011',
+  'fr_BF': '011',
+  'fr_CF': '017',
+  'en_BW': '018',
+  'en_CC': '035',
+  'en_FJ': '054',
+  'fr_NC': '054',
+  'en_CK': '061',
+  'fr_PF': '061'
 };
 
 const Map<String, String> _catalogLanguageNames = <String, String>{
@@ -169,7 +169,7 @@ List<_LanguageSeed> _buildLanguageSeeds(Set<String> catalogs) {
       final tag = option.tag;
       final target = _selectedCatalog(tag, catalogs);
       final locale = SystemLocaleResolver.localeFromTag(tag);
-      final regionCode = _clearRegionCodes[target];
+      final regionCode = _clearRegionCodes[tag];
       final String? displayTag;
       if (language == 'sr' && tag == 'sr') {
         displayTag = 'sr_Cyrl';

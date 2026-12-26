@@ -2,6 +2,7 @@ import 'dart:convert';
 import 'dart:io';
 import '../lib/common/easter_dare_words.dart';
 import '../lib/l10n/locale_routes.dart';
+import '../lib/l10n/app_localizations_extra_locales.dart';
 
 const List<String> _widgetArbKeys = <String>[
   'gameYoNunca',
@@ -100,6 +101,8 @@ void main(List<String> arguments) {
     'en',
     ...localeRoutes.keys.map(_normalizeLocaleId),
     ...gameCatalogRepresentatives.values.map(_normalizeLocaleId),
+    ...appLocalizationExtraLocaleTags.map(_normalizeLocaleId).where((tag) =>
+      _resolveUiLocale(tag) != gameCatalogFor(languageCode: _LocaleTag.parse(tag).language)),
     ...arbByLocale.entries.where((entry) => !entry.key.startsWith('block:') && _hasDirectWidgetText(entry.value)).map((entry) => entry.key)
   };
   final sortedLocales = sourceLocales.toList()..sort();

@@ -103,16 +103,8 @@ class LocaleRouting:
     if not source_path.is_file():
       raise RuntimeError(f'No se encuentran las rutas de la app: {source_path}')
     source = source_path.read_text(encoding='utf-8')
-    groups = re.search(r'_localeRouteGroups\s*=\s*<String,\s*String>\s*\{(.*?)\n\};', source, re.S)
-    if not groups:
-      raise RuntimeError(f'No se pudieron interpretar las rutas de {source_path}')
-    self.routes = {}
-    for entry in re.finditer(r"'([^']+)'\s*:\s*((?:'[^']*'\s*)+),", groups.group(1), re.S):
-      route = entry.group(1)
-      for locale in ''.join(re.findall(r"'([^']*)'", entry.group(2))).split():
-        if locale in self.routes and self.routes[locale] != route:
-          raise RuntimeError(f'Ruta de contenido duplicada para {locale}')
-        self.routes[locale] = route
+    from scripts.localization.play_locale_routes import load_game_routes
+    self.routes = load_game_routes(source)
     self.unified = "gameCatalogRepresentatives" in source
     self.ui_routes = load_ui_routes(source)
     if len(self.routes) < 100 or not self.ui_routes:

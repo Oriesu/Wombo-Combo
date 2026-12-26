@@ -21,7 +21,7 @@ void main() {
     await GameData.loadForLocale(const Locale('es', 'ES'));
     final l10n = AppLocalizations(const Locale('es', 'ES'));
     if (!usesIosTarget) expect(l10n.frikiQuestionPenalty, 'El que no sepa o repita se acaba el cubata');
-    final raw = await rootBundle.loadString(appAssetKey('assets/i18n/game_data_es_ES.json'));
+    final raw = await rootBundle.loadString(appAssetKey('assets/i18n/game_data_es_AD_BR_DE_ES_FR_GI_MA_PH_PT_RO.json'));
     expect((jsonDecode(raw) as Map<String, dynamic>).containsKey('frikiQuestionPenalty'), isFalse);
     expect(GameData.frikiQuestions.first, 'Por turnos, nombrad animes');
     expect(GameData.frikiQuestions.every((question) => !question.contains('se acaba el cubata')), isTrue);
@@ -35,7 +35,7 @@ void main() {
     final esCo = AppLocalizations(const Locale('es', 'CO'));
     final en = AppLocalizations(const Locale('en'));
     if (usesIosTarget) return;
-    expect(esCo.gameCatalog, 'es_NORANDINO');
+    expect(esCo.gameCatalog, 'es_CO_PA_VE');
     expect(es.gameCatalog, 'es_MX');
     expect(esCo.frikiQuestionPenalty, isNotEmpty);
     expect(es.frikiQuestionPenalty, isNotEmpty);
@@ -49,7 +49,7 @@ void main() {
 
   test('the board and drinking catalog follow the selected platform', () async {
     final locale = const Locale('es', 'ES');
-    final raw = await rootBundle.loadString(appAssetKey('assets/i18n/game_data_es_ES.json'));
+    final raw = await rootBundle.loadString(appAssetKey('assets/i18n/game_data_es_AD_BR_DE_ES_FR_GI_MA_PH_PT_RO.json'));
     final catalog = jsonDecode(raw) as Map<String, dynamic>;
     expect(catalog.containsKey('beber'), !usesIosTarget);
     expect(catalog.containsKey('rules'), !usesIosTarget);
@@ -123,7 +123,7 @@ void main() {
   });
 
   test('current dare catalogs preserve every entry in order', () async {
-    final raw = await rootBundle.loadString(appAssetKey('assets/i18n/game_data_es_ES.json'));
+    final raw = await rootBundle.loadString(appAssetKey('assets/i18n/game_data_es_AD_BR_DE_ES_FR_GI_MA_PH_PT_RO.json'));
     final catalog = jsonDecode(raw) as Map<String, dynamic>;
     final expected = (catalog['retos'] as List<dynamic>).cast<String>().toList();
     expect(expected.length, usesIosTarget ? 251 : 283);

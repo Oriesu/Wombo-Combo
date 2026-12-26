@@ -17,7 +17,7 @@ void main() {
     expect(keys.where((key) => key.startsWith('packages/__OTHER_ICON_PACKAGE__/')), isEmpty);
     expect(keys.where((key) => key.startsWith('packages/wombo_combo_assets_native/')).length, __NATIVE_COUNT__);
     for (final path in [...RewardShop.images.map(RewardShop.image), 'assets/icons/beer.webp', 'assets/icons/ui_bug.webp', 'assets/eventos/pascua/huevo1.webp',
-      'assets/i18n/game_data_es_ES.json', 'assets/dados/dice_roll.__AUDIO_EXT__', 'assets/barajaEsp/card_flip.__AUDIO_EXT__', 'assets/tick.wav',
+      'assets/i18n/game_data_es_AD_BR_DE_ES_FR_GI_MA_PH_PT_RO.json', 'assets/dados/dice_roll.__AUDIO_EXT__', 'assets/barajaEsp/card_flip.__AUDIO_EXT__', 'assets/tick.wav',
       'assets/icons/ui_github.webp', 'assets/icons/ui_google_play.webp', 'assets/icons/ui_app_store.webp',
       'assets/ruletas/fortune_wheel_preview.webp', 'assets/shop/fortune_wheel_preview.webp',
       'assets/shop/manual_icons_preview.webp', 'assets/shop/linked_players_preview.webp']) {

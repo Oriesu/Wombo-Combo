@@ -83827,11 +83827,11 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "christmasGoodTeam": "Good children",
     "christmasNaughtyTeam": "Naughty children"
   },
-  "block:en_NA": <String, Object>{
+  "block:en_CA_US": <String, Object>{
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Anyone who can't think of one or repeats one finishes their drink"
   },
-  "block:en_UK_IE": <String, Object>{
+  "block:en_GB_GG_GI_IE_IM_JE": <String, Object>{
     "addNamesUnlockModes": "Add players to unlock more modes, challenges and questions",
     "appearanceLightColor": "Light interface colour",
     "appearanceNormalOnly": "Applies to the normal interface; events retain their colours.",
@@ -83842,7 +83842,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Quien no sepa o repita, se acaba el trago"
   },
-  "block:es_ES": <String, Object>{
+  "block:es_AD_BR_DE_ES_FR_GI_MA_PH_PT_RO": <String, Object>{
     "addNamesHint": "Añadir nombres",
     "betOnWinningHorse": "Apostad por el caballo que creáis que va a ganar",
     "webLoadGamesFailed": "No se han podido cargar los juegos. Comprueba tu conexión.",
@@ -83855,7 +83855,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Quien no sepa o repita, se acaba el trago"
   },
-  "block:es_RIOPLATENSE": <String, Object>{
+  "block:es_AR_PY_UY": <String, Object>{
     "addNamesUnlockModes": "Agregá jugadores para desbloquear más modos, retos y preguntas",
     "choose": "Elegí:",
     "enterName": "Por favor, ingresá un nombre",
@@ -83878,7 +83878,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Quien no sepa o repita, se acaba el trago"
   },
-  "block:ff_EAST": <String, Object>{
+  "block:ff_Adlm_BF_CM_GH_GM_GN_GW_LR_MR_NE_NG_SL_SN": <String, Object>{
     "achievementDescription_christmas_list_switch": "𞤏𞤢𞤴𞤤𞤵 𞤬𞤭𞤶𞤮𞥅𞤯𞤮 𞤸𞤢𞤳𞥆𞤵𞤲𞤣𞤫 𞤣𞤮𞤺𞥆𞤮𞤤 𞤧𞤵𞤳𞤢𞥄𞤩𞤫 𞤥𞤮𞤰𞥆𞤵𞤩𞤫 𞤫 𞤦𞤮𞤲𞤩𞤫 Santa Claus 𞤫 𞤶𞤢𞤥𞤢𞤲𞤵 𞤐𞤮𞤱𞤫𞤤.",
     "achievementDescription_countdown_100": "𞤒𞤭𞤴𞤼𞤵 𞤺𞤮𞤤𞥆𞤫𞥅𞤶𞤭 𞥑𞥐𞥐 𞤫 𞥓, 𞥒, 𞥑...!",
     "achievementDescription_countdown_300": "𞤒𞤭𞤴𞤼𞤵 𞤺𞤮𞤤𞥆𞤫𞥅𞤶𞤭 𞥓𞥐𞥐 𞤫 𞥓, 𞥒, 𞥑...!",
@@ -85021,7 +85021,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "selectedPlayerDrinks": "선택된 참가자가 마셔"
   },
-  "block:ku_Arab_LEVANT": <String, Object>{
+  "block:ku_Arab_LB": <String, Object>{
     "achievementDescription_christmas_list_switch": "د دەما نۆئێلێ دە لیستکڤانەکی د ناڤبەرا لیستەیێن باش ئوو خراب ئێن بابا نۆئێل دە بگوهەزینە.",
     "achievementDescription_countdown_100": "100 پەیورێن ژمارتنا پاشڤە کەشف بکە.",
     "achievementDescription_countdown_300": "300 پەیورێن ژمارتنا پاشڤە کەشف بکە.",
@@ -85548,7 +85548,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "یێ کو نزانە ئان بەرسڤەکێ دوبارە دکە قەدەها خوە ڤالا دکە"
   },
-  "block:man_Nkoo": <String, Object>{
+  "block:man_Nkoo_GM_GN": <String, Object>{
     "achievementDescription_christmas_list_switch":
       "ߣߏߋߟ ߕߎߡߊ߸ ߌ ߦߋ߫ ߕߏߟߏ߲ߠߊ ߞߋߟߋ߲ ߓߏ ߛߊ߲ߕߊ ߞߊ߬ ߘߌ߲ߘߌ߲ ߓߋߕߏߟߎ ߟߊ߫ ߟߌߛߕߋ ߞߏߣߏ ߞߊ߬ ߊ߬ ߟߊߝߊ ߘߌ߲ߘߌ߲ ߖߎ߯ ߟߎ ߟߊ߫ ߟߌߛߕߋ ߞߏߣߏ߸ ߥߊߟߌߡߊ ߥߏ ߣߌ߫ ߥߏ.",
     "achievementDescription_countdown_100": "3߸ 2߸ 1...߹ ߟߊ߫ ߢߌ߬ߣߌ߲߬ߞߊߟߌ 100 ߢߌߣߌ ߞߊ߬ ߊ߬ ߛߐ߬ߘߐ߲߬.",
@@ -90448,7 +90448,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "بیلمېدیک یا-دا گایتالاپ ایدان ادام ستاکانىنى گۇتارسىن"
   },
-  "block:ug_Cyrl": <String, Object>{
+  "block:ug_KZ": <String, Object>{
     "achievementDescription_christmas_list_switch": "Рождество байримида бир ойниғучини санта бовайниң яхши вә шох балилар тизимлики арисида йөткә.",
     "achievementDescription_countdown_100": "Тәтүр санаштики 100 соални байқа.",
     "achievementDescription_countdown_300": "Тәтүр санаштики 300 соални байқа.",
@@ -91534,7 +91534,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "بیلمای قالگان یاکی تاکرارلاگان ۉز یچیملیگینی توگاتادی"
   },
-  "block:zh_Hant_TW": <String, Object>{
+  "block:zh_Hant_BN_GF_ID_PA_PF_PH_SR_TH_TW_VN": <String, Object>{
     "achievementDescription_christmas_list_switch": "聖誕節期間，將一名玩家在聖誕老人的乖孩子與調皮孩子名單之間調換。",
     "achievementDescription_countdown_100": "發現 100 個倒數提示。",
     "achievementDescription_countdown_300": "發現 300 個倒數提示。",

@@ -1,5 +1,5 @@
 {
-  "@@locale": "es_RIOPLATENSE",
+  "@@locale": "es_AR_PY_UY",
   "drinkForEachMissing": "Tomá por cada una que te falte",
   "drinksHidalgos": "{count, plural, =1{TOMÁ 1 COPA} other{TOMÁ {count} COPAS}}",
   "drinksSips": "{count, plural, =1{TOMÁ 1 TRAGO} other{TOMÁ {count} TRAGOS}}",

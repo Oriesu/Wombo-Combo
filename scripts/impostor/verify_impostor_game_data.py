@@ -13,21 +13,21 @@ from scripts.impostor.audit_impostor_coverage import collect_catalogs, coverage
 from scripts.impostor.impostor_validation import EXPECTED_LOCALES, PLATFORMS, normalize
 
 REGIONAL_FAMILIES = {
-    "es_ES": ("es_ANDINO", "es_CARIBE", "es_CENTROAMERICA", "es_CL", "es_GQ", "es_MX", "es_NORANDINO", "es_RIOPLATENSE", "es_US"),
+    "es_AD_BR_DE_ES_FR_GI_MA_PH_PT_RO": ("es_BO_EC_PE", "es_AW_BQ_CU_CW_DO_PR_SX_TT", "es_BZ_CR_GT_HN_NI_SV", "es_CL", "es_GQ", "es_MX", "es_CO_PA_VE", "es_AR_PY_UY", "es_US"),
     "en_world": (
-        "en_AU_NZ", "en_CARIBE", "en_CAROLINE_MARSHALL", "en_EAST_AFRICA", "en_FK", "en_KIRIBATI_NAURU", "en_MARIANAS",
-        "en_MELANESIA", "en_NA", "en_PITCAIRN_NORFOLK", "en_POLYNESIA", "en_SAMOA", "en_SE_ASIA", "en_SOUTHERN_AFRICA",
-        "en_SOUTH_AFRICA", "en_UK_IE", "en_WEST_AFRICA"
+        "en_AU_NZ", "en_AG_AI_AW_BB_BM_BQ_BS_BZ_CW_DM_GD_GY_JM_KN_KY_LC_MS_PR_SX_TC_TT_VC_VG_VI", "en_FM_MH_PW", "en_BI_KE_SS_TZ_UG", "en_FK", "en_KI_NR", "en_GU_MP",
+        "en_FJ_PG_SB_VU", "en_CA_US", "en_NF_PN", "en_CK_NU_TK_TO_TV", "en_AS_WS", "en_CC_CX_MY_SG", "en_BW_MW_NA_ZM_ZW",
+        "en_LS_SZ_ZA", "en_GB_GG_GI_IE_IM_JE", "en_CM_GH_GM_LR_NG_SL"
     ),
-    "pt_PT": ("pt_BR", "pt_AFRICA", "pt_TL"),
-    "fr_EUROPE": (
-        "fr_ANTILLES", "fr_CA", "fr_CENTRAL_AFRICA", "fr_DJ", "fr_GF", "fr_GREAT_LAKES", "fr_KM_YT", "fr_MAGHREB",
-        "fr_MELANESIA", "fr_MG", "fr_MU_RE_SC", "fr_POLYNESIA", "fr_WEST_AFRICA"
+    "pt_CH_FR_LU_MO_PT": ("pt_BR", "pt_AO_CV_GW_MZ_ST", "pt_TL"),
+    "fr_AD_AT_BE_CH_CY_DE_FR_GR_HU_IT_LU_MC_MT_NL_PT_RO": (
+        "fr_BL_GP_MF_MQ", "fr_CA", "fr_CF_CG_CM_GA_GQ_TD", "fr_DJ", "fr_GF", "fr_BI_CD", "fr_KM_YT", "fr_DZ_MA_TN",
+        "fr_NC_VU", "fr_MG", "fr_MU_RE_SC", "fr_PF_WF", "fr_BF_BJ_CI_GN_GW_ML_MR_NE_SN_TG"
     ),
-    "nl_NL_BE": ("nl_SR", "nl_CARIBE"),
-    "ru_POSTSOVIET": ("ru_UA", "ru_BG"),
+    "nl_NL_BE": ("nl_SR", "nl_AW_BQ_CW_SX"),
+    "ru_BY_EE_KG_KZ_LT_LV_MD_RU_TJ_TM_UZ": ("ru_UA", "ru_BG"),
     "ko_KR": ("ko_CN", "ko_KP"),
-    "zh_Hans_CN": ("zh_Hans_MY_SG",),
+    "zh_Hans_CN_MN": ("zh_Hans_MY_SG",),
     "ms_MY_SG_BN": ("ms_CC",),
     "ta_IN": ("ta_LK", "ta_MY_SG", "ta_MU_RE"),
 }
@@ -92,7 +92,7 @@ def main():
     if len(complete) != EXPECTED_LOCALES or missing or invalid:
         raise SystemExit(f"Structural coverage failed: {len(complete)}/{EXPECTED_LOCALES}; missing={missing}; invalid={invalid}")
     vocabularies = {locale: catalogs[PLATFORMS[0]][locale][0] for locale in complete}
-    spanish = vocabularies["es_ES"][0]
+    spanish = vocabularies["es_AD_BR_DE_ES_FR_GI_MA_PH_PT_RO"][0]
     if spanish != sorted(spanish, key=spanish_sort_key):
         raise SystemExit("Spanish common words are not in canonical order")
     differences, moved = regional_differences(vocabularies)

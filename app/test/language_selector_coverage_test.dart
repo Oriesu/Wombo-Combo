@@ -45,12 +45,12 @@ void main() {
     }
     const expected = {
       'de_CA':'de', 'de_US':'de', 'it_CA':'it', 'en_MV':'en_world', 'en_XX':'en_world',
-      'en_CA':'en_NA', 'en_US':'en_NA', 'en_NZ':'en_AU_NZ', 'za_CN':'za',
-      'kaa_AF':'kaa', 'kaa_IR':'kaa', 'ug_AF':'ug', 'ug_Cyrl_MN':'ug_Cyrl', 'ln_AO':'ln', 'mnw_TH':'mnw', 'ks_PK':'ks',
-      'gl_ES':'es_ES', 'gl_PT':'pt_PT', 'chr_US':'en_NA', 'bs_Cyrl_BA':'sr_Cyrl',
+      'en_CA':'en_CA_US', 'en_US':'en_CA_US', 'en_NZ':'en_AU_NZ', 'za_CN':'za',
+      'kaa_AF':'kaa', 'kaa_IR':'kaa', 'ug_AF':'ug', 'ug_Cyrl_MN':'ug_KZ', 'ln_AO':'ln', 'mnw_TH':'mnw', 'ks_PK':'ks',
+      'gl_ES':'es_AD_BR_DE_ES_FR_GI_MA_PH_PT_RO', 'gl_PT':'pt_CH_FR_LU_MO_PT', 'chr_US':'en_CA_US', 'bs_Cyrl_BA':'sr_Cyrl',
       'kk_Arab_MN':'kk_MN', 'mn_Mong_CN':'mn_CN', 'sd_Deva_IN':'sd_IN', 'tk_Arab_AF':'tk_AF', 'uz_Arab_AF':'uz_AF',
       'thl_NP':'tharu', 'thq_NP':'tharu', 'thr_NP':'thr', 'mni_Beng_IN':'mni', 'mni_Mtei_IN':'mni_Mtei',
-      'sr':'sr_Cyrl', 'sr_Latn':'sr', 'kri_SL':'en_WEST_AFRICA', 'und':'en_world'
+      'sr':'sr_Cyrl', 'sr_Latn':'sr', 'kri_SL':'en_CM_GH_GM_LR_NG_SL', 'und':'en_world'
     };
     for (final entry in expected.entries) {
       final locale = SystemLocaleResolver.localeFromTag(entry.key);
@@ -68,7 +68,7 @@ void main() {
     for (final key in appLocalizationData.keys.where((tag) => tag.startsWith('block:'))) {
       expect(catalogs, contains(key.substring(6)));
     }
-    for (final block in ['kk_MN','mn_CN','sd_IN','tk_AF','uz_AF','zh_Hant_TW','sr','mni_Mtei','ug_Cyrl']) {
+    for (final block in ['kk_MN','mn_CN','sd_IN','tk_AF','uz_AF','zh_Hant_BN_GF_ID_PA_PF_PH_SR_TH_TW_VN','sr','mni_Mtei','ug_KZ']) {
       expect(appLocalizationData['block:$block'], isNotEmpty);
       final locale = SystemLocaleResolver.localeFromTag(gameCatalogRepresentatives[block]!);
       final l10n = AppLocalizations(locale);

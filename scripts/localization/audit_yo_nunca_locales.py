@@ -49,7 +49,7 @@ def read_never(path):
 
 def audit(platform, issues):
     files = files_for(platform)
-    spanish, es_error = read_never(files["es_ES"])
+    spanish, es_error = read_never(files["es_AD_BR_DE_ES_FR_GI_MA_PH_PT_RO"])
     english, en_error = read_never(files["en_world"])
     if es_error or en_error:
         raise ValueError(f"{platform}: error en referencias es_ES/en_world")

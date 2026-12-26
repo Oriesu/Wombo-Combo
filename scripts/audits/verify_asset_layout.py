@@ -155,7 +155,7 @@ def verify_game_catalog(path, reference):
 def main():
     for package in (IOS, NON_IOS):
         folder = COMMON_ASSETS / PACKAGES[package] / "i18n"
-        reference = json.loads((folder / "game_data_es_ES.json").read_text(encoding="utf-8"))
+        reference = json.loads((folder / "game_data_es_AD_BR_DE_ES_FR_GI_MA_PH_PT_RO.json").read_text(encoding="utf-8"))
         for path in sorted(folder.glob("game_data_*.json")):
             verify_game_catalog(path, reference)
     for platform in PLATFORMS:

@@ -27,7 +27,7 @@ def locale_candidates(tag):
   ) if candidate]
 
 
-def load_game_routes(source):
+def load_explicit_game_routes(source):
   groups = re.search(r"_localeRouteGroups\s*=\s*<String,\s*String>\s*\{(.*?)\n\};", source, re.S)
   if not groups:
     raise RuntimeError("Cannot parse canonical game locale routes")
@@ -45,6 +45,48 @@ def load_representatives(source):
   if not table:
     raise RuntimeError("Cannot parse canonical game catalog representatives")
   return dict(re.findall(r"'([^']+)'\s*:\s*'([^']+)'", table[1]))
+
+
+
+def routes_from_catalog_names(representatives):
+  routes = {}
+  for block in representatives:
+    parts = block.split("_")
+    if len(parts) < 2:
+      continue
+    script = parts[1] if re.fullmatch(r"[A-Z][a-z]{3}", parts[1]) else None
+    countries = parts[2:] if script else parts[1:]
+    if not countries or not all(re.fullmatch(r"[A-Z]{2}", country) for country in countries):
+      continue
+    for country in countries:
+      tag = "_".join([parts[0], *([script] if script else []), country])
+      if tag in routes:
+        raise ValueError(f"Duplicate catalog country: {tag}")
+      routes[tag] = block
+  for block, tag in representatives.items():
+    if block == tag:
+      continue
+    if tag in routes and routes[tag] != block:
+      raise ValueError(f"Conflicting representative: {tag}")
+    routes[tag] = block
+  for block in representatives:
+    parts = block.split("_")
+    if len(parts) < 3 or not re.fullmatch(r"[A-Z][a-z]{3}", parts[1]):
+      continue
+    default = routes.get(parts[0], "")
+    if not default.startswith(f"{parts[0]}_{parts[1]}_"):
+      continue
+    for country in parts[2:]:
+      if re.fullmatch(r"[A-Z]{2}", country):
+        routes.setdefault(f"{parts[0]}_{country}", block)
+  return routes
+
+
+def load_game_routes(source):
+  explicit = load_explicit_game_routes(source)
+  if "Duplicate catalog country" not in source:
+    return explicit
+  return {**routes_from_catalog_names(load_representatives(source)), **explicit}
 
 
 def game_language(block):

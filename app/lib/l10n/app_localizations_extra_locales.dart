@@ -134,5 +134,8 @@ const List<String> appLocalizationExtraLocaleTags = <String>[
   "zea_NL", "zgh_MA", "zh_CA", "zh_CN", "zh_HK", "zh_Hant_AU", "zh_Hant_BN", "zh_Hant_GB",
   "zh_Hant_GF", "zh_Hant_ID", "zh_Hant_PA", "zh_Hant_PF", "zh_Hant_PH", "zh_Hant_SR", "zh_Hant_TH", "zh_Hant_US",
   "zh_Hant_VN", "zh_MN", "zh_MO", "zh_MY", "zh_SG", "zmi_MY", "zu_LS", "zu_MW",
-  "zu_MZ", "zu_SZ", "zza_TR"
+  "zu_MZ", "zu_SZ", "zza_TR",
+  "bho_Deva", "bm_Latn", "en_AE", "en_AQ", "en_BE", "en_CH", "en_CY", "en_EE", "en_ER", "en_GS", "en_HM", "en_IL", "en_IN", "en_IO",
+  "en_IQ", "en_LU", "en_LV", "en_MU", "en_SC", "en_SH", "en_UM", "ff_Latn", "fr_PM", "fr_TF", "ku_Latn", "man_Latn", "mni_Mtei",
+  "ru_SJ", "shi_Tfng", "sr_Cyrl"
 ];

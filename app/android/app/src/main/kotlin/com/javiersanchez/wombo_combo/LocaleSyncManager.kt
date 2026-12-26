@@ -298,8 +298,8 @@ object LocaleSyncManager {
             if (tag.script != null && tag.country != null) {
                 add("${tag.language}_${tag.script}_${tag.country}")
             }
-            if (tag.script != null) add("${tag.language}_${tag.script}")
             if (tag.country != null) add("${tag.language}_${tag.country}")
+            if (tag.script != null) add("${tag.language}_${tag.script}")
             add(tag.language)
         }
         val routed = routeCandidates.firstNotNullOfOrNull { candidate ->

@@ -3,7 +3,7 @@ from collections import Counter
 import re
 import unittest
 
-from scripts.localization.play_locale_routes import load_game_routes, load_representatives, resolve_game_block, game_language
+from scripts.localization.play_locale_routes import load_game_routes, load_explicit_game_routes, load_representatives, resolve_game_block, game_language, routes_from_catalog_names
 from scripts.repository_layout import ROOT, game_catalog_dir
 
 
@@ -49,6 +49,27 @@ class LocaleRouteReviewTests(unittest.TestCase):
             self.assertNotIn(tag, games)
             self.assertEqual(game_language(resolve_game_block(tag, games, reps)), tag.split("_")[0])
 
+
+    def test_regional_routes_are_derived_from_catalog_names_and_defaults(self):
+        source = (ROOT / "app/lib/l10n/locale_routes.dart").read_text()
+        explicit = load_explicit_game_routes(source)
+        reps = load_representatives(source)
+        derived = routes_from_catalog_names(reps)
+        self.assertTrue(explicit)
+        self.assertTrue(all(tag.split("_")[0] != game_language(block) for tag, block in explicit.items()))
+        examples = {
+            "es_BO": "es_BO_EC_PE", "es_EC": "es_BO_EC_PE", "es_PE": "es_BO_EC_PE",
+            "en_NA": "en_BW_MW_NA_ZM_ZW", "en_CA": "en_CA_US", "en_GB": "en_GB_GG_GI_IE_IM_JE",
+            "es": "es_MX", "zh_MY": "zh_Hans_MY_SG", "zh_Hant_TW": "zh_Hant_BN_GF_ID_PA_PF_PH_SR_TH_TW_VN",
+            "ug_KZ": "ug_KZ", "ug_Cyrl": "ug_KZ", "ff_Adlm_GN": "ff_Adlm_BF_CM_GH_GM_GN_GW_LR_MR_NE_NG_SL_SN"
+        }
+        for tag, block in examples.items():
+            with self.subTest(tag=tag):
+                self.assertEqual(derived[tag], block)
+                self.assertNotIn(tag, explicit)
+        self.assertEqual(resolve_game_block("qu_PE", {**derived, **explicit}, reps), "es_BO_EC_PE")
+        self.assertEqual(resolve_game_block("it_CA", {**derived, **explicit}, reps), "it")
+        self.assertEqual(resolve_game_block("en_XX", {**derived, **explicit}, reps), "en_world")
 
     def test_new_interface_catalogs_are_complete_in_both_variants(self):
         languages = json.loads((ROOT / 'scripts/localization/locale_route_review.json').read_text())['new_interface_catalogs']
