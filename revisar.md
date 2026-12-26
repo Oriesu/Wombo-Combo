@@ -282,7 +282,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "verdades": [
         [
           0,
-          79
+          177
         ]
       ]
     },
@@ -946,12 +946,96 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 75,
       "original": "你有没有参加过群交？没参加过的话愿意吗？",
       "propuesta": "你有没有参加过群交？你还愿意参加吗？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "verdades",
+      "indice": 117,
+      "original": "如果你有一天变成另一个性别，你会做什么？",
+      "propuesta": "如果你变成异性一天，你会做什么？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "verdades",
+      "indice": 120,
+      "original": "如果有人拿你最大的秘密勒索你8万元，你会怎么办？",
+      "propuesta": "如果有人扬言要公开你最大的秘密，除非你给他5.7万元，你会怎么办？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "verdades",
+      "indice": 124,
+      "original": "如果有人给你4万元，让你在100个人面前脱衣舞，你会怎么办？",
+      "propuesta": "如果有人给你2.85万元，让你在100个人面前跳脱衣舞，你会怎么办？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "verdades",
+      "indice": 126,
+      "original": "如果对象要你纹他的名字，你会怎么办？",
+      "propuesta": "如果对象要你把对象的名字纹在身上，你会怎么办？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "verdades",
+      "indice": 139,
+      "original": "你觉得现场谁的最大、谁的最小、谁的最丑？",
+      "propuesta": "你觉得现场谁的丁丁最大、谁的最小、谁的最丑？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "verdades",
+      "indice": 142,
+      "original": "如果给你800万元，你会和对象分手吗？",
+      "propuesta": "如果给你570万元，你会和对象分手吗？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "verdades",
+      "indice": 152,
+      "original": "如果必须和一名玩家约会，你会选谁？",
+      "propuesta": "如果有机会和一名玩家约会，你会选谁？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "verdades",
+      "indice": 158,
+      "original": "如果必须和一名玩家睡，你会选谁？为什么？",
+      "propuesta": "如果必须和一名玩家上床，你会选谁？为什么？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "verdades",
+      "indice": 159,
+      "original": "如果每跟一个人搞过就能拿到8元钱，你现在买得起什么？",
+      "propuesta": "如果每和一个人热吻过就能拿到5.7元钱，你现在买得起什么？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "verdades",
+      "indice": 161,
+      "original": "给你2500元，你愿意吃一只蟑螂吗？最低多少钱肯吃？",
+      "propuesta": "给你1710元，你愿意吃一只蟑螂吗？多少钱才肯吃？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "verdades",
+      "indice": 172,
+      "original": "给你40万元，你愿意把 ---- 的脸纹在身上吗？",
+      "propuesta": "给你28.5万元，你愿意把 ---- 的脸纹在身上吗？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "verdades",
+      "indice": 176,
+      "original": "你们一起去派对：谁最先睡着，谁会酒精中毒，谁会和主人上床？",
+      "propuesta": "你们一起去派对：谁最先睡着，谁会喝到酒精中毒昏迷，谁会跟派对的组织者上床？"
     }
   ],
   "siguiente": [
     "ios",
-    "verdades",
-    80
+    "retos",
+    0
   ]
 }
 <!-- AUDIT-END -->
