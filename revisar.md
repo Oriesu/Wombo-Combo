@@ -294,7 +294,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          599
+          720
         ]
       ]
     },
@@ -10247,12 +10247,817 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 599,
       "original": "Gou caengz regret tattoo gvaq",
       "propuesta": "Gou caengz baenzhoj aen duab ndaemq gwnz ndang gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 600,
+      "original": "Gou caengz daih naj vih bonjfaenh caengz sex caeuq boux ndeu gvaq",
+      "propuesta": "Gou caengz daihnaj vih bonjfaenh caeuq boux ndeu doxej gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 601,
+      "original": "Gou caengz swi ndang lohsaek youq beach gvaq",
+      "propuesta": "Gou caengz youzraemx ndang lumj youq henz haij gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 602,
+      "original": "Gou caengz cup boux youq gizneix gvaq",
+      "propuesta": "Gou caengz homq boux youq gizneix gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 603,
+      "original": "Gou caengz cup baengyoux ceiq ndei gvaq",
+      "propuesta": "Gou caengz homq baengyoux ceiq ndei gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 605,
+      "original": "Gou caengz doek daj bicycle gvaq",
+      "propuesta": "Gou caengz doek daj cehfwngz gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 606,
+      "original": "Gou caengz gaij roeg sam gvaq",
+      "propuesta": "Gou caengz gaij roeg byoem gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 607,
+      "original": "Gou caengz cungq daeuz caeuq door glass gvaq",
+      "propuesta": "Gou caengz cungq gyaeuj daengz aen dou bohleih gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 608,
+      "original": "Gou caengz oral sex hawj lai gvaq song aen penis ndaw cawj ndeu gvaq",
+      "propuesta": "Gou caengz swd lai gvaq song aen viz ndaw haemh ndeu gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 609,
+      "original": "Gou caengz oral sex hawj lai gvaq aen vulva ndaw cawj ndeu gvaq",
+      "propuesta": "Gou caengz laep giz singq lai gvaq bouxnyingz ndeu ndaw haemh ndeu gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 610,
+      "original": "Gou caengz oral sex hawj lai gvaq aen penis baez ndeu gvaq",
+      "propuesta": "Gou caengz swd lai gvaq aen viz ndeu caez baez ndeu gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 611,
+      "original": "Gou caengz gwn aen booger gvaq",
+      "propuesta": "Gou caengz gwn ndeih ndaeng gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 612,
+      "original": "Gou caengz oral sex hawj aen penis miz condom gvaq",
+      "propuesta": "Gou caengz swd aen viz miz baujsenjdom gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 613,
+      "original": "Gou caengz oral sex hawj aen penis miz flavored condom gvaq",
+      "propuesta": "Gou caengz swd aen viz miz baujsenjdom miz roeg bak gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 614,
+      "original": "Gou caengz cawx porn magazine gvaq",
+      "propuesta": "Gou caengz cawx aen sawbik singq gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 615,
+      "original": "Gou caengz orgasm mbouj gangj gonq gvaq",
+      "propuesta": "Gou caengz daengz gauhcauz singq mbouj naeuz hawj bouxwnq rox gonq gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 616,
+      "original": "Gou caengz shave giz bwnh sex daengz cut bonjfaenh gvaq",
+      "propuesta": "Gou caengz caet byoem giz singq daengz gak ndang bonjfaenh gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 617,
+      "original": "Gou caengz guh fake account gwnz social media gvaq",
+      "propuesta": "Gou caengz hai aen hauhmaj gyaj gwnz vangj gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 619,
+      "original": "Gou caengz rox vunz yawj gou sex gvaq (duz meuz hix seonq)",
+      "propuesta": "Gou caengz raen vunz yawj gou doxej gvaq (duz meuz hix suenq)"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 620,
+      "original": "Gou caengz ceng naenghndaw youq ranz mbouj dwg bonjfaenh gvaq",
+      "propuesta": "Gou caengz louz vaqndaw youq ranz mbouj dwg bonjfaenh gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 622,
+      "original": "Gou caengz daenj costume guh sex gvaq",
+      "propuesta": "Gou caengz daenj buh guh lumj bouxwnq seiz doxej gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 623,
+      "original": "Gou caengz gwn laeuj itdingz bohmeh gvaq",
+      "propuesta": "Gou caengz gwn laeuj maeu caeuq bohmeh gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 624,
+      "original": "Gou caengz gwn laeuj sam ngoenz roxnaeuz lai itdingz gvaq",
+      "propuesta": "Gou caengz moix ngoenz gwn laeuj maeu lai gvaq sam ngoenz doxgaen gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 625,
+      "original": "Gou caengz gwn laeuj cawjcaeuz gvaq",
+      "propuesta": "Gou caengz gwn laeuj maeu ngoenzhaet gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 626,
+      "original": "Gou caengz doeggo gwn laeuj gvaq",
+      "propuesta": "Gou caengz doeggo gwn laeuj maeu gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 627,
+      "original": "Gou caengz erection youq class gvaq",
+      "propuesta": "Gou caengz viz ngaenq youq ndaw dangz hag gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 629,
+      "original": "Gou caengz fatheiq vih video game gvaq",
+      "propuesta": "Gou caengz fatheiq seiz cawz youzgiq dienh gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 630,
+      "original": "Gou caengz haeuj loek hole roxnaeuz boux dangj haeuj loek gvaq",
+      "propuesta": "Gou caengz haeuj loek luegh roxnaeuz deng bouxwnq haeuj loek luegh gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 631,
+      "original": "Gou caengz sex caeuq vunz ranz baih gvaq",
+      "propuesta": "Gou caengz caeuq vunz ranz baih doxej gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 632,
+      "original": "Gou caengz smoke aen cigarette butt daj ashtray gvaq",
+      "propuesta": "Gou caengz gwn aen dungj inaen daj ndaw buj faex'inaen gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 633,
+      "original": "Gou caengz masturbate daengz guh bonjfaenh nauh gvaq",
+      "propuesta": "Gou caengz yungh fwngz guh singq bonjfaenh daengz ndang naengh gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 634,
+      "original": "Gou caengz sex daengz guh bonjfaenh nauh gvaq",
+      "propuesta": "Gou caengz doxej daengz guh ndang bonjfaenh naengh gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 635,
+      "original": "Gou caengz masturbate liux couh ninz gvaq",
+      "propuesta": "Gou caengz yungh fwngz guh singq bonjfaenh liux couh ninz gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 636,
+      "original": "Gou caengz caeuq ex doxbaez gvaq",
+      "propuesta": "Gou caengz caeuq doiqceij gaeuq bae youz gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 637,
+      "original": "Gou caengz siengj song boux youq gizneix sex gvaq",
+      "propuesta": "Gou caengz siengjraen song boux youq gizneix doxej gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 638,
+      "original": "Gou caengz siengj size penis baengyoux gvaq",
+      "propuesta": "Gou caengz siengjraen hung iq viz baengyoux gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 639,
+      "original": "Gou caengz coba oral sex hawj bonjfaenh gvaq",
+      "propuesta": "Gou caengz sawq swd viz bonjfaenh gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 640,
+      "original": "Gou caengz geijnaeuz bonjfaenh mbouj ndei vih mbouj siengj sex gvaq",
+      "propuesta": "Gou caengz guh gyaj naeuz ndang bonjfaenh mbouj swiz vih mbouj siengj doxej gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 641,
+      "original": "Gou caengz gyaeuh boux caeuq gou diferens age lai gvaq 10 bi gvaq",
+      "propuesta": "Gou caengz doxcup singq sim caeuq boux bi lai roxnaeuz noix gvaq gou cib bi gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 642,
+      "original": "Gou caengz gyaeuh boux caeuq gou diferens age lai gvaq 5 bi gvaq",
+      "propuesta": "Gou caengz doxcup singq sim caeuq boux bi lai roxnaeuz noix gvaq gou haj bi gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 643,
+      "original": "Gou caengz gyaeuh boux ndeu vih siengj hawj boux daihsam nauh gvaq",
+      "propuesta": "Gou caengz doxcup singq sim caeuq boux ndeu cij vih hawj boux daihsam simhoj gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 644,
+      "original": "Gou caengz gyaeuh boux ndeu vih desperation gvaq",
+      "propuesta": "Gou caengz doxcup singq sim caeuq boux ndeu vih sim laeng hoj gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 645,
+      "original": "Gou caengz gyaeuh boux ndeu vih pity gvaq",
+      "propuesta": "Gou caengz doxcup singq sim caeuq boux ndeu vih hojsim de gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 646,
+      "original": "Gou caengz gyaeuh boux youq gizneix gvaq",
+      "propuesta": "Gou caengz doxcup singq sim caeuq boux youq gizneix gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 647,
+      "original": "Gou caengz gyaeuh boux cij ok gvaq gvaq",
+      "propuesta": "Gou caengz doxcup singq sim caeuq boux ngamq taejok gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 648,
+      "original": "Gou caengz gyaeuh boux bonjfaenh mbouj gyaez gvaq",
+      "propuesta": "Gou caengz doxcup singq sim caeuq boux bonjfaenh mbouj gyaez gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 649,
+      "original": "Gou caengz gyaeuh boux miz doiqgvan gvaq",
+      "propuesta": "Gou caengz doxcup singq sim caeuq boux miz doiqceij gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 650,
+      "original": "Gou caengz gyaeuh boux ndeu raenlaeng regret daq gvaq",
+      "propuesta": "Gou caengz doxcup singq sim caeuq boux ndeu, seiz haenx couh baenzhoj gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 651,
+      "original": "Gou caengz cawj ndeu gyaeuh song boux roxnaeuz lai, sex de mbouj doengz gvaq",
+      "propuesta": "Gou caengz haemh ndeu doxcup singq sim caeuq song boux roxnaeuz lai, singq de mbouj doengz gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 652,
+      "original": "Gou caengz cawj ndeu gyaeuh song boux roxnaeuz lai gvaq",
+      "propuesta": "Gou caengz haemh ndeu doxcup singq sim caeuq song boux roxnaeuz lai gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 653,
+      "original": "Gou caengz gyaeuh song boux itdingz baez ndeu gvaq",
+      "propuesta": "Gou caengz doxcup singq sim caeuq song boux caez baez ndeu gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 654,
+      "original": "Gou caengz gyaeuh doengz boux baengyoux gyaeuh gvaq",
+      "propuesta": "Gou caengz doxcup singq sim caeuq doengz boux baengyoux gou doxcup gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 655,
+      "original": "Gou caengz gyaeuh baengyoux ceiq ndei gvaq",
+      "propuesta": "Gou caengz doxcup singq sim caeuq baengyoux ceiq ndei gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 656,
+      "original": "Gou caengz gyaeuh boux doeg neix gvaq",
+      "propuesta": "Gou caengz doxcup singq sim caeuq boux doeg gij neix gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 657,
+      "original": "Gou caengz gyaeuh roxnaeuz sex caeuq boux daj guek dangj gvaq",
+      "propuesta": "Gou caengz doxcup singq sim roxnaeuz doxej caeuq vunz rog guek gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 658,
+      "original": "Gou caengz gyaeuh roxnaeuz sex caeuq ex baengyoux gvaq",
+      "propuesta": "Gou caengz doxcup singq sim roxnaeuz doxej caeuq doiqceij gaeuq baengyoux gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 659,
+      "original": "Gou caengz caet bakndaw yak daengz paper boet caeuq fwngzdiq daengz anus gvaq",
+      "propuesta": "Gou caengz caet caekhaex rengz daengz saw daeg, lwgfwngz daengz luegh hai gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 660,
+      "original": "Gou caengz caet semen daj gwnz sheet gvaq",
+      "propuesta": "Gou caengz caet namxcingq daj gwnz buh congz gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 661,
+      "original": "Gou caengz daj doxgaiq daj ranz boux ndeu vih miz excuse dauq hix gvaq",
+      "propuesta": "Gou caengz dawz doxgaiq daj ranz boux ndeu cij vih miz cawjleix dauqbae gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 662,
+      "original": "Gou caengz ngoenz ndeu masturbate 4 baez gvaq",
+      "propuesta": "Gou caengz ngoenz ndeu yungh fwngz guh singq bonjfaenh seiq baez gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 663,
+      "original": "Gou caengz masturbate yungh doxgaiq gwn gvaq",
+      "propuesta": "Gou caengz yungh gijgwn guh singq bonjfaenh gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 664,
+      "original": "Gou caengz masturbate itdingz baengyoux gvaq",
+      "propuesta": "Gou caengz caeuq baengyoux caez yungh fwngz guh singq bonjfaenh gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 665,
+      "original": "Gou caengz masturbate caeuq doxgaiq mbouj miz sengmingh gvaq",
+      "propuesta": "Gou caengz yungh doxgaiq mbouj guh vih gij saeh singq guh singq bonjfaenh gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 666,
+      "original": "Gou caengz masturbate caeuq dienyingj mbouj dwg porno gvaq",
+      "propuesta": "Gou caengz yungh fwngz guh singq bonjfaenh seiz yawj dienyingj mbouj dwg dienyingj singq gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 667,
+      "original": "Gou caengz masturbate youq ranz baengyoux gvaq",
+      "propuesta": "Gou caengz yungh fwngz guh singq bonjfaenh youq ranz baengyoux gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 668,
+      "original": "Gou caengz masturbate youq class roxnaeuz hong gvaq",
+      "propuesta": "Gou caengz yungh fwngz guh singq bonjfaenh youq dangz hag roxnaeuz hong gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 669,
+      "original": "Gou caengz masturbate youq cinema gvaq",
+      "propuesta": "Gou caengz yungh fwngz guh singq bonjfaenh youq yienj dienyingj gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 670,
+      "original": "Gou caengz masturbate youq ci gvaq",
+      "propuesta": "Gou caengz yungh fwngz guh singq bonjfaenh youq ndaw ceh gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 671,
+      "original": "Gou caengz group masturbate gvaq",
+      "propuesta": "Gou caengz caeuq gyoengq vunz caez yungh fwngz guh singq bonjfaenh gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 672,
+      "original": "Gou caengz masturbate ndaw 24 diemj ceiqlaeng gvaq",
+      "propuesta": "Gou caengz yungh fwngz guh singq bonjfaenh ndaw 24 diemj ceiqlaeng gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 673,
+      "original": "Gou caengz masturbate youq gunggunz gvaq",
+      "propuesta": "Gou caengz yungh fwngz guh singq bonjfaenh youq giz gunggungh gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 674,
+      "original": "Gou caengz hwnjdaeuj couh masturbate gvaq",
+      "propuesta": "Gou caengz daenj hwnj couh yungh fwngz guh singq bonjfaenh gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 675,
+      "original": "Gou caengz masturbate itdingz siengj boux youq gizneix gvaq",
+      "propuesta": "Gou caengz yungh fwngz guh singq bonjfaenh faenh siengj boux youq gizneix gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 676,
+      "original": "Gou caengz masturbate vih bored gvaq",
+      "propuesta": "Gou caengz yungh fwngz guh singq bonjfaenh vih simmbouj angq gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 677,
+      "original": "Gou caengz masturbate liux mbouj swi fwngz gvaq",
+      "propuesta": "Gou caengz yungh fwngz guh singq bonjfaenh liux mbouj swiq fwngz gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 678,
+      "original": "Gou caengz piss gwnz bonjfaenh gvaq",
+      "propuesta": "Gou caengz ndwi gwnz ndang bonjfaenh gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 679,
+      "original": "Gou caengz daemz penis bonjfaenh gvaq",
+      "propuesta": "Gou caengz liangz viz bonjfaenh raez geij gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 680,
+      "original": "Gou caengz daj fwngzdiq haeuj anus bonjfaenh gvaq",
+      "propuesta": "Gou caengz daj lwgfwngz haeuj luegh hai bonjfaenh gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 682,
+      "original": "Gou caengz ngauz nail gvaq",
+      "propuesta": "Gou caengz ngauz goenj fwngz gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 684,
+      "original": "Gou caengz lumz boux bonjfaenh caengz gyaeuh gvaq",
+      "propuesta": "Gou caengz lumz boux bonjfaenh doxcup singq sim gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 685,
+      "original": "Gou caengz lumz bonjfaenh miz appointment caeuq boux ndeu gvaq",
+      "propuesta": "Gou caengz lumz bonjfaenh miz rapyuek caeuq boux ndeu gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 686,
+      "original": "Gou caengz boet ha gvaq",
+      "propuesta": "Gou caengz boet doj gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 687,
+      "original": "Gou caengz caeuq boux ndeu doengz gwn gum gvaq",
+      "propuesta": "Gou caengz daj daengz gwn ndaw bak gou songq haeuj bak boux ndeu gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 688,
+      "original": "Gou caengz caeuq boux ndeu fight yak gvaq",
+      "propuesta": "Gou caengz caeuq boux ndeu doxdwk naek gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 689,
+      "original": "Gou caengz daemz body weight gonq caeuq laeng bae toilet gvaq",
+      "propuesta": "Gou caengz cangh ndang naek gonq caeuq laeng bae gvanq gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 690,
+      "original": "Gou caengz siengj caeuq ex dauq hix gvaq",
+      "propuesta": "Gou caengz siengj cingqnaek caeuq doiqceij gaeuq dauq guh doiqceij gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 691,
+      "original": "Gou caengz goq social media like gvaq",
+      "propuesta": "Gou caengz goanj bonjfaenh ndaej geij aen can gwnz vangj gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 692,
+      "original": "Gou caengz youq beach ninz bak roengz vih gyungz erection gvaq",
+      "propuesta": "Gou caengz youq henz haij ninz laeng gwnz vih comz viz ngaenq gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 693,
+      "original": "Gou caengz gaenj youq ndaw elevator gvaq",
+      "propuesta": "Gou caengz deng gaenj youq ndaw dienhdaej gvaq."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 694,
+      "original": "Gou caengz sex daengz ninz roengz gvaq",
+      "propuesta": "Gou caengz doxej daengz ninz roengz gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 695,
+      "original": "Gou caengz sex liux lij mbouj satisfied gvaq",
+      "propuesta": "Gou caengz doxej liux lij mbouj daengz sim gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 696,
+      "original": "Gou caengz guh gwn daengz fire bonjfaenh gvaq",
+      "propuesta": "Gou caengz guh gijgwn daengz feiz beiz ndang bonjfaenh gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 697,
+      "original": "Gou caengz siengj gyaeuh boux youq gizneix gvaq",
+      "propuesta": "Gou caengz siengj doxcup singq sim caeuq boux youq gizneix gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 698,
+      "original": "Gou caengz gyaeu daengzndaet raenlaeng haeuj hoiq fwngzdiq gvaq",
+      "propuesta": "Gou caengz gaeuj caekhaex raenlaeng lum hoiq lwgfwngz gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 699,
+      "original": "Gou caengz siu youq funeral gvaq",
+      "propuesta": "Gou caengz riu youq souqfunz gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 700,
+      "original": "Gou caengz sex daengz frenulum boet gvaq",
+      "propuesta": "Gou caengz doxej daengz naeng laj gyaeuj viz daeg gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 701,
+      "original": "Gou caengz foto bonjfaenh provocative gvaq",
+      "propuesta": "Gou caengz ciuq aen duab bonjfaenh hawj vunz miz singq sim gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 702,
+      "original": "Gou caengz attracted doiq baengyoux gvaq",
+      "propuesta": "Gou caengz singq sim doiq baengyoux gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 703,
+      "original": "Gou caengz attracted doiq baengyoux doiqgvan gvaq",
+      "propuesta": "Gou caengz singq sim doiq baengyoux doiqceij gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 704,
+      "original": "Gou caengz attracted doiq relative gvaq",
+      "propuesta": "Gou caengz singq sim doiq boux ndaw gya gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 705,
+      "original": "Gou caengz attracted doiq cartoon character gvaq",
+      "propuesta": "Gou caengz singq sim doiq boux ndaw dungghvafienq gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 706,
+      "original": "Gou caengz sexually attracted doiq bohmeh aen boux youq gizneix gvaq",
+      "propuesta": "Gou caengz singq sim doiq boh roxnaeuz meh boux youq gizneix gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 707,
+      "original": "Gou caengz sex caeuq ex gvaq",
+      "propuesta": "Gou caengz caeuq doiqceij gaeuq doxej gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 708,
+      "original": "Daj hoij game neix gou caengz burp roxnaeuz fart gvaq",
+      "propuesta": "Daj hwnjdaeuj cawz youzgiq neix gou caengz ek heiq roxnaeuz boq faiq gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 709,
+      "original": "Gou caengz fart ndaw swimming pool gvaq",
+      "propuesta": "Gou caengz boq faiq ndaw aen gyaeuj youzraemx gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 710,
+      "original": "Gou caengz fart seiz gwn doxgaiq gvaq",
+      "propuesta": "Gou caengz boq faiq seiz gwn gijgwn gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 711,
+      "original": "Gou caengz fart seiz exercise gvaq",
+      "propuesta": "Gou caengz boq faiq seiz guh yindung gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 712,
+      "original": "Gou caengz silent fart gvaq",
+      "propuesta": "Gou caengz boq faiq mbouj miz sing gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 713,
+      "original": "Gou caengz fart raenlaeng gangjyaeuh naeuz boux dangj guh gvaq",
+      "propuesta": "Gou caengz boq faiq raenlaeng gangjyaeuh naeuz dwg bouxwnq guh gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 714,
+      "original": "Gou caengz daenj sexy vih job interview gvaq",
+      "propuesta": "Gou caengz daenj buh hawj vunz miz singq sim vih mienhsiq aeu hong gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 715,
+      "original": "Gou caengz ok gwnz bonjfaenh gvaq",
+      "propuesta": "Gou caengz taejok gwnz ndang bonjfaenh gvaq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 716,
+      "original": "Gou mbouj siengj gyaeuh boux youq gizneix",
+      "propuesta": "Gou yungjyenj mbouj doxcup singq sim caeuq boux youq gizneix"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 717,
+      "original": "Gou mbouj siengj dai vih boux dangj",
+      "propuesta": "Gou yungjyenj mbouj dai vih bouxwnq"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 718,
+      "original": "Gou mbouj gyaez gwn ndei gvaq sex",
+      "propuesta": "Gou mbouj gyaez senj gwn haemh ndei gvaq senj doxej"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 719,
+      "original": "Gou mbouj siengj sex caeuq boux youq gizneix",
+      "propuesta": "Gou yungjyenj mbouj caeuq boux youq gizneix doxej"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "yoNuncaFrases",
+      "indice": 720,
+      "original": "Gou mbouj yungh social media fanzcang doxbaez bonjfaenh",
+      "propuesta": "Gou mbouj yungh vangj baijmingz gij bae youz bonjfaenh"
     }
   ],
   "siguiente": [
     "ios",
-    "yoNuncaFrases",
-    600
+    "impostorComunes",
+    0
   ]
 }
 <!-- AUDIT-END -->
