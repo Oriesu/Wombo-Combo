@@ -230,26 +230,5 @@ No quedan dudas específicas documentadas que requieran una entrada independient
 
 ## Bloque activo de auditoría
 <!-- AUDIT-START -->
-{
-  "archivo": "game_data_ur.json",
-  "base": "08025a917bd924b9925bbfc8f07c5f926a73facd",
-  "blobs": {
-    "ios/game_data_ur.json": "3bceba63f0473240c601d1cc5956ef1767690757",
-    "ios/game_data_es_ES.json": "59b6522e478f749c901a185f8d4273f6ec9a7d83",
-    "ios/game_data_en_world.json": "a9780386ab3008332f2f17dcdad957b80a311204",
-    "non_ios/game_data_ur.json": "0e2ba9edc3f3116b702374ba8c398e40562abad0",
-    "non_ios/game_data_es_ES.json": "753fb3522df5815761c127a0180a432e18a55575",
-    "non_ios/game_data_en_world.json": "442c4bc6e33d4b8663bbd7d4340e2fd42db11428"
-  },
-  "revisado": {
-    "ios": {},
-    "non_ios": {}
-  },
-  "cambios": [],
-  "siguiente": [
-    "ios",
-    "frikiQuestions",
-    0
-  ]
-}
+{"archivo":"game_data_ur.json","base":"08025a917bd924b9925bbfc8f07c5f926a73facd","blobs":{"ios/game_data_ur.json":"3bceba63f0473240c601d1cc5956ef1767690757","ios/game_data_es_ES.json":"59b6522e478f749c901a185f8d4273f6ec9a7d83","ios/game_data_en_world.json":"a9780386ab3008332f2f17dcdad957b80a311204","non_ios/game_data_ur.json":"0e2ba9edc3f3116b702374ba8c398e40562abad0","non_ios/game_data_es_ES.json":"753fb3522df5815761c127a0180a432e18a55575","non_ios/game_data_en_world.json":"442c4bc6e33d4b8663bbd7d4340e2fd42db11428"},"revisado":{"ios":{"frikiQuestions":[[0,21]]},"non_ios":{}},"cambios":[{"ruta":"ios/game_data_ur.json","lista":"frikiQuestions","indice":2,"original":"باری باری مشہور دیسی کھانوں یا اسنیکس کے نام لو","propuesta":"باری باری پاکستانی کھانوں کے نام لو"},{"ruta":"ios/game_data_ur.json","lista":"frikiQuestions","indice":9,"original":"باری باری برازیل کے فٹبالرز کے نام لو","propuesta":"باری باری پاکستانی کرکٹرز کے نام لو"},{"ruta":"ios/game_data_ur.json","lista":"frikiQuestions","indice":14,"original":"باری باری اپنے آس پاس عام بولی جانے والی زبانوں کے نام لو","propuesta":"باری باری جنوبی امریکہ کے ملکوں کے نام لو"}],"siguiente":["ios","challenges123",0]}
 <!-- AUDIT-END -->
