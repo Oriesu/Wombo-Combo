@@ -306,7 +306,14 @@ No quedan dudas específicas documentadas que requieran una entrada independient
         ]
       ]
     },
-    "non_ios": {}
+    "non_ios": {
+      "rules": [
+        [
+          0,
+          32
+        ]
+      ]
+    }
   },
   "cambios": [
     {
@@ -15008,11 +15015,137 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 299,
       "original": "beref bu ñaaw",
       "propuesta": "Milkshake"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "rules",
+      "indice": 0,
+      "original": "Léegi sa tur mooy ‘Dof’. Ku la woowe lu dul sa tur, na naan benn yoon ngir ñakk respet",
+      "propuesta": "Léegi sa tur mooy ‘Dof’. Ku la woowe lu dul sa tur, na naan benn yoon ngir ñàkk worma."
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "rules",
+      "indice": 1,
+      "original": "Léegi yaa di séducteur bi. Mën nga xool kenn ci ñi ngay fo ak moom, tëj ko bët; moom war na la tontu ak compliment. Su ko deful, na naan 1 yoon",
+      "propuesta": "Léegi yaa di ki gën a séyloo nit ñi. Bu la neexee tëjal benn bëtëm ci kanamu kenn ci po mi; moom war na la tontu ak wax bu lay màggal. Su ko deful, na naan 1 yoon."
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "rules",
+      "indice": 2,
+      "original": "Ku nekk na tànn sa bopp benn saaga ngir muy sa surnom. Dangeen koy jëfandikoo ba partie bi jeex",
+      "propuesta": "Ku nekk na tànn saaga mu doon turam bu tànk. Jëfandikuleen ko ba po mi jeex."
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "rules",
+      "indice": 5,
+      "original": "For two rounds you must speak, purposely mispronouncing one of the difficult sounds in your language.",
+      "propuesta": "Ci 2 wër, saa soo waxee jaxaseel arafu L ak R."
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "rules",
+      "indice": 6,
+      "original": "Ba partie bi jeex, saa su nga wara naan, yokkal benn yoon; saa su nga wara séddale, séddale ñaari yoon",
+      "propuesta": "Ba po mi jeex, saa soo wara naanee, yokkal benn yoon; saa soo wara séddalee, séddale ñaari yoon lim bi."
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "rules",
+      "indice": 7,
+      "original": "Ci partie bii, ku tànn bière ngir yombal mbir mi, na naan ñaari yoon",
+      "propuesta": "Ci po mii, ku ragal ba tànn bière na naan ñaari yoon lim bi."
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "rules",
+      "indice": 8,
+      "original": "Ñeneen ñi nañu la sol lu la metti te gênant. Toog ak moom ba partie bi jeex",
+      "propuesta": "Ñeneen ñi nañu la sol yére yu lay sonal te rusloo la. Toog ak yooyu ba po mi jeex."
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "rules",
+      "indice": 9,
+      "original": "Tànnal coudes wala genoux. Boo tànnee, doo leen mën a yëngu ba partie bi jeex",
+      "propuesta": "Tànnal say jomp wala say óom. Boo tànnee, doo leen mën a sëgg ba po mi jeex."
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "rules",
+      "indice": 12,
+      "original": "Yaa di Cupidon: tànnal ñaari joueur ñu nekk couple bi. Bu kenn naan, ki ci des itam na naan",
+      "propuesta": "Yaa di Cupidon: tànnal ñaari nit ci po mi ñu doon ñaari ku bëggante. Bu kenn naanee, ki ci des itam na naan."
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "rules",
+      "indice": 14,
+      "original": "Saa yu 3 minutes weesoo, waxal waxtu wi ci kaw. Kontine ba groupe bi fàtte ne dangaa ko wara def wala ba partie bi jeex. Saa su nga fàttee, naan benn yoon",
+      "propuesta": "Saa yu 3 simili weesoo, yuuxul waxtu wi. Wéyal ba ñi ci po mi fàtte ne danga ko wara def wala ba po mi jeex. Soo fàttee, naan benn yoon."
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "rules",
+      "indice": 16,
+      "original": "Ba jeu bi jeex, kenn du dem toilettes te parewul ak sa verre",
+      "propuesta": "Ba po mi jeex, kenn du dem wanag te jeexalul kaasam."
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "rules",
+      "indice": 19,
+      "original": "Kenn du laal téléphone bi, lu dul ngir Wombo Combo wala def défi. Ki ko jëkk a laal, na naan 3 yoon",
+      "propuesta": "Kenn du laal sa telefon lu dul ngir fo Wombo Combo wala def sas. Ki jëkk a moytu sàrt bii na naan 3 yoon."
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "rules",
+      "indice": 23,
+      "original": "Ci ordre bu tour, ku nekk na jox kenn benn yoon",
+      "propuesta": "Ci seen wàll, ku nekk na jox benn yoon naan ku mu tànn."
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "rules",
+      "indice": 24,
+      "original": "Su Mary Jane nekk ci soirée bi, ci 2 tours yi ñëw yoon yi dañuy doon tiri. Su amul wala joueur bi du tux, yoon yi rekk lañuy ñaareel ☺️",
+      "propuesta": "Su cannabis amee ci xew bi, ci 2 wër yi ñëw bépp yoon naan dina doon benn xëcc. Su amul wala nit ki du tux, limu naanam ñaareel rekk ☺️"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "rules",
+      "indice": 25,
+      "original": "Soo juddoo ci weer wu limam pair, doo jëfandikoo benn loxo ba partie bi jeex. Su dee impair, doo jëfandikoo benn ci ñaari loxo yi",
+      "propuesta": "Soo juddoo ci weer wu limam pair, doo jëfandikoo benn loxo ba po mi jeex. Su dee impair, doo jëfandikoo benn ci ñaari loxo yi."
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "rules",
+      "indice": 26,
+      "original": "Defal benn verre, def ci loo bëgg. Ba muy jeex, ñépp dañuy naan ci verre boobu",
+      "propuesta": "Feesal benn kaas te def ci loo bëgg. Ba mu jeex, ñépp dañuy naan ci kaas boobu."
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "rules",
+      "indice": 31,
+      "original": "Yow ak joueur bi nekk sa kanam, dangeen di def défi yu ñaar yi yépp",
+      "propuesta": "Yaw ak ki toog ci sa kanam, defleen seen sas, yu ñépp ñaar."
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "rules",
+      "indice": 32,
+      "original": "Ñaari yoon ci partie bi, mën nga def ba beneen joueur def défi ci sa wàllu. Benn yoon, danga war a def défi ci wàllu beneen joueur. Su partie bi jeex te defuloo ko, mën nañu la fey",
+      "propuesta": "Ñaari yoon ci po mi, mën nga def ba keneen def sas ci sa palaas. Benn yoon, danga wara def sas ci palaasu keneen. Su po mi jeex te defuloo sas boobu, ñeneen ñi mën nañu feyyoo ci yaw."
     }
   ],
   "siguiente": [
     "non_ios",
-    "rules",
+    "frikiQuestions",
     0
   ]
 }
