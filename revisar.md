@@ -272,7 +272,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "verdades": [
         [
           0,
-          59
+          119
         ]
       ]
     },
@@ -1489,12 +1489,82 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 49,
       "original": "Bạn cần uống bao nhiêu ly mới chịu hôn kiểu Pháp ----?",
       "propuesta": "Bạn cần uống bao nhiêu ly mới chịu hôn lưỡi ----?"
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "verdades",
+      "indice": 66,
+      "original": "Bạn đang yêu không? Yêu ai?",
+      "propuesta": "Bạn đang yêu ai không? Người đó là ai?"
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "verdades",
+      "indice": 67,
+      "original": "Bạn có chịu quan hệ ba người với hai người ở đây không?",
+      "propuesta": "Bạn có muốn chơi threesome với hai người ở đây không?"
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "verdades",
+      "indice": 70,
+      "original": "Bạn từng kích thích hậu môn bằng miệng cho ai hoặc được ai kích thích hậu môn bằng miệng chưa?",
+      "propuesta": "Bạn từng liếm lỗ đít của ai hoặc được ai liếm lỗ đít chưa?"
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "verdades",
+      "indice": 75,
+      "original": "Bạn từng tham gia quan hệ tình dục tập thể chưa? Nếu chưa, bạn có thử không?",
+      "propuesta": "Bạn từng tham gia sex tập thể chưa? Bạn có muốn thử không?"
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "verdades",
+      "indice": 76,
+      "original": "Bạn từng hẹn hò với người quen qua mạng chưa?",
+      "propuesta": "Bạn từng gặp mặt một người quen qua mạng chưa?"
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "verdades",
+      "indice": 86,
+      "original": "Bạn từng mộng tinh về ai ở đây chưa?",
+      "propuesta": "Bạn từng có giấc mơ tình dục với ai ở đây chưa?"
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "verdades",
+      "indice": 90,
+      "original": "thây ma tràn vào: ai có hầm trú ẩn, ai chết trước, và ai sẽ làm tình với thây ma?",
+      "propuesta": "Zombie tràn vào: ai có hầm trú ẩn, ai chết trước và ai sẽ làm tình với zombie?"
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "verdades",
+      "indice": 96,
+      "original": "Nếu là diễn viên phim khiêu dâm, nghệ danh của bạn sẽ là gì?",
+      "propuesta": "Nếu là ngôi sao phim sex, bạn muốn có nghệ danh gì?"
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "verdades",
+      "indice": 107,
+      "original": "Điều gì làm bạn hứng nhất?",
+      "propuesta": "Điều gì làm bạn nứng nhất?"
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "verdades",
+      "indice": 111,
+      "original": "Nếu phát hiện sếp thích bạn theo kiểu tình cảm, bạn sẽ làm gì?",
+      "propuesta": "Nếu phát hiện sếp đang mê mình, bạn sẽ làm gì?"
     }
   ],
   "siguiente": [
     "ios",
     "verdades",
-    60
+    120
   ]
 }
 <!-- AUDIT-END -->
