@@ -330,6 +330,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           133
         ]
+      ],
+      "preferencias": [
+        [
+          0,
+          154
+        ]
       ]
     }
   },
@@ -7949,11 +7955,284 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 133,
       "original": "Kim ex’iga qaytishi ehtimoli ko‘proq?",
       "propuesta": "Kim sobiq sevgilisiga qaytishi ehtimoli ko‘proq?"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "preferencias",
+      "indice": 3,
+      "original": "Tukli kindikdan shot ichishmi yoki tishi yo‘q odam bilan til qo‘shib o‘pishishmi?",
+      "propuesta": "Tukli kindikdan bir qadah ichimlik ichishmi yoki tishi yo‘q odam bilan til qo‘shib o‘pishishmi?"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "preferencias",
+      "indice": 12,
+      "original": "Ex’ingning eski suratiga tasodifan layk bosishmi yoki ishdagi Telegram guruhiga yalang‘och suratingni xato yuborishmi?",
+      "propuesta": "Sobiq sevgilingning eski suratiga tasodifan layk bosishmi yoki ishdagi Telegram guruhiga yalang‘och suratingni adashib yuborishmi?"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "preferencias",
+      "indice": 13,
+      "original": "Echkiga anal seks qilish-u, hech kim bilmasligi yoki buni qilmasang ham hamma qilgan deb o‘ylashimi? Oramizda qolsin, seks — seks...",
+      "propuesta": "Echkiga anal seks qilib, hech kim bilmasligimi yoki buni qilmay turib hamma qilgan deb o‘ylashimi? Oramizda qolsin, seks — seks..."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "preferencias",
+      "indice": 14,
+      "original": "Uysiz odamning tukini tishing bilan olishmi yoki kokain ichgan gorilla seni bor kuchi bilan masturbatsiya qilishimi?",
+      "propuesta": "Uysiz odamning tukini tishing bilan olishmi yoki kokain ta’siridagi gorilla seni bor kuchi bilan masturbatsiya qilishimi?"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "preferencias",
+      "indice": 20,
+      "original": "Zombi apokalipsisi: ularni faqat qulog‘ini yalab o‘ldirish mumkin bo‘lishimi yoki seni yemay qo‘yishi evaziga ularni masturbatsiya qilishingmi?",
+      "propuesta": "Zombi apokalipsisi: ularni faqat qulog‘ini yalab o‘ldirish mumkin bo‘lishimi yoki ularni masturbatsiya qilsang senga hujum qilmasligimi?"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "preferencias",
+      "indice": 24,
+      "original": "500 million so‘m yutishmi yoki eng yaqin do‘sting 10 milliard so‘m yutishimi?",
+      "propuesta": "300 million so‘m yutishmi yoki eng yaqin do‘sting 6 milliard so‘m yutishimi?"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "preferencias",
+      "indice": 44,
+      "original": "Yashash uchun batareya kerak: 4 soatlik zaryadmi yoki cheksiz zaryad, lekin umr 50 yilmi?",
+      "propuesta": "Yashash uchun batareya kerak: 4 soatga yetadigan zaryadmi yoki cheksiz zaryad, lekin umr 50 yilmi?"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "preferencias",
+      "indice": 56,
+      "original": "Giyohvand moddalar sochilgan joyda shprits bosib olishmi yoki bir hafta tashlandiq uyda notanishlar bilan yashashmi?",
+      "propuesta": "Bir uyum krek orasida shprits bosib olishmi yoki bir hafta egallab olingan tashlandiq uyda yashashmi?"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "preferencias",
+      "indice": 57,
+      "original": "O'n daqiqada sakkiz soat uxlashni yaxshi ko'rasizmi, lekin \"Men tushdi mashinasiman!\" keyingi o'ttiz daqiqa davomida to'xtovsiz, yoki hech qachon uxlash kerak emas, lekin har kuni ikki soat davomida maneken kabi harakatsiz yotish kerakmi?",
+      "propuesta": "8 soatlik uyquni 10 daqiqada olish, lekin uyg‘ongach 30 daqiqa «Men toster bo‘ldim!» deb baqirishmi yoki umuman uxlashga hojat bo‘lmasligi, lekin har kuni 2 soat manekendek qimirlamay turishmi?"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "preferencias",
+      "indice": 58,
+      "original": "Siz xohlagan vaqtda ko'rinmas bo'lib qola olasizmi, lekin kiyimingiz hali ham ko'rinib turadimi yoki devorlardan o'ta olasizmi, lekin buni qilganingizda signal beradimi?",
+      "propuesta": "Xohlagan payting ko‘rinmas bo‘lib qolish, lekin kiyimlaring ko‘rinib turishimi yoki devorlardan o‘tish, lekin har safar signal chalinishimi?"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "preferencias",
+      "indice": 59,
+      "original": "Kuniga bir marta vaqtni besh daqiqa orqaga qaytarish mumkinmi, lekin keyingi 24 soat davomida tovuq sizni ta'qib qiladimi yoki kuniga besh daqiqa vaqtni to'xtata oladimi, lekin sochlari butunlay yalang'och qoladimi?",
+      "propuesta": "Kuniga bir marta vaqtni 5 daqiqa orqaga qaytarib, keyingi 24 soat tovuq seni quvib yurishimi yoki kuniga 5 daqiqa vaqtni to‘xtatish, lekin shunda tanangdagi butun tuk va soching to‘kilib ketishimi?"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "preferencias",
+      "indice": 60,
+      "original": "Uchish imkoniyatiga ega bo'lish, lekin faqat odamning yurish tezligida yoki teleportatsiya qila olish, lekin har doim tovuq kabi kiyingan holda ko'rinadi?",
+      "propuesta": "Ucha olish, lekin piyoda odam tezligidami yoki istagan yerga teleportatsiya qilish, lekin har safar tovuq kiyimida paydo bo‘lishmi?"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "preferencias",
+      "indice": 61,
+      "original": "Har safar xonaga kirganingizda tsirk musiqasi yangraydimi yoki har safar chiqayotganingizda hamma yengillik bilan qarsak chaladimi?",
+      "propuesta": "Har safar xonaga kirganingda sirk musiqasi yangrashimi yoki har safar chiqqaningda hamma yengil tortib qarsak chalishimi?"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "preferencias",
+      "indice": 62,
+      "original": "Har gal aksirganingizda shimingiz yiqilib tushadimi yoki esnaganingizda echkidek qichqirasizmi?",
+      "propuesta": "Har aksirganingda shiming tushib ketishimi yoki har esnaganingda echkidek baqirishmi?"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "preferencias",
+      "indice": 63,
+      "original": "O‘zbekiston terma jamoasi har gol urganda yoningdagi odam seni qattiq urishimi yoki Iniesta Niderlandiyada tug‘ilib, 2010-yilgi Jahon chempionatini Niderlandiya yutgan dunyoda yashashmi?",
+      "propuesta": "O‘zbekiston terma jamoasi har gol urganda yoningdagi odam seni qattiq urishimi yoki Messi Fransiyada tug‘ilib, 2022-yilgi jahon chempionatini Fransiya yutgan dunyoda yashashmi?"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "preferencias",
+      "indice": 64,
+      "original": "Har Telegram xabaring nusxasi juftingga borishimi yoki har kuni kayfiyatingni yaxshi-yomon qilishni bitta hamster hal qilishi?",
+      "propuesta": "Yuborgan har bir Telegram xabaring nusxasi juftingga borishimi yoki har kuni yaxshi yoki yomon kun o‘tkazishingni bitta hamster hal qilishimi?"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "preferencias",
+      "indice": 66,
+      "original": "Rahbaring har hojatxonaga borganda unga suhbatdosh bo‘lib kirishmi yoki sumo jangidan keyin tagligini almashtirishmi?",
+      "propuesta": "Rahbaring har hojatxonaga borganda unga suhbatdosh bo‘lib kirishmi yoki sumo janglaridan keyin uning tagligini almashtirib ishlashmi?"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "preferencias",
+      "indice": 67,
+      "original": "Bir yil davomida oladigan har bir ovozli xabaring 10 daqiqadan uzun bo‘lishimi yoki har hafta ex’ingni yangi jufti bilan suratini ko‘rishmi?",
+      "propuesta": "Bir yil davomida oladigan har bir ovozli xabaring 10 daqiqadan uzun bo‘lishimi yoki har hafta sobiq sevgilingning yangi jufti bilan suratini ko‘rishmi?"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "preferencias",
+      "indice": 78,
+      "original": "Kichkina bolalarning hammasi senga ishora qilib, yig'lay boshlaydilarmi yoki barcha keksalar sizni qarzdor deb adashadimi?",
+      "propuesta": "Hamma kichkina bola seni ko‘rsatib yig‘lay boshlashimi yoki hamma keksa odam seni o‘zidan qarzdor odam deb o‘ylashimi?"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "preferencias",
+      "indice": 85,
+      "original": "Yangi rahbaring seni yomon ko‘radigan ex’ing bo‘lishimi yoki maktabda masxara qilgan odaming bo‘lib, u ham seni yomon ko‘rishimi?",
+      "propuesta": "Yangi rahbaring seni yomon ko‘radigan sobiq sevgiling bo‘lishimi yoki maktabda xo‘rlagan odaming bo‘lib, u ham seni yomon ko‘rishimi?"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "preferencias",
+      "indice": 91,
+      "original": "Jufting ex’ining ismini tatuirovka qilib yurib, o‘chirishni xohlamasligi yoki sen ham uning ismini tatuirovka qilishingni obsesiv talab qilishi?",
+      "propuesta": "Jufting sobiq sevgilisining ismini tatuirovka qilib yurib, o‘chirishni xohlamasligimi yoki sen uning ismini tatuirovka qilishingni tinmay talab qilishimi?"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "preferencias",
+      "indice": 93,
+      "original": "O'z soyangiz sizni kuniga uch marta o'ldirishni yoki o'zingiz moyak buralib qolishini afzal ko'rasizmi?",
+      "propuesta": "Soyang seni kuniga 3 marta o‘ldirmoqchi bo‘lishimi yoki moyaging buralib qolishimi?"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "preferencias",
+      "indice": 96,
+      "original": "Ex’ingning chaqalog‘i bo‘lib qayta tug‘ilishmi yoki dunyodagi eng baxtli it bo‘lib?",
+      "propuesta": "Sobiq sevgilingning chaqalog‘i bo‘lib qayta tug‘ilishmi yoki dunyodagi eng baxtli it bo‘lib?"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "preferencias",
+      "indice": 104,
+      "original": "Xato tufayli omma oldida «cancel» bo‘lishmi yoki endi hech qachon oral seks qilmaslikmi?",
+      "propuesta": "Yanglish ayblov tufayli omma oldida «cancel» bo‘lishmi yoki endi hech qachon oral seksdan bahramand bo‘lmaslikmi?"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "preferencias",
+      "indice": 106,
+      "original": "Omadsiz bo‘lib, hech kim bilmasligi yoki omadsiz bo‘lmasang ham hamma shunday deb o‘ylashimi?",
+      "propuesta": "Omadsizlik keltirib, hech kim bilmasligimi yoki omadsizlik keltirmasang ham hamma shunday deb o‘ylashimi?"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "preferencias",
+      "indice": 115,
+      "original": "AQSHning O‘rta G‘arbidagi Demokratlarni qo‘llaydigan bir shtatda baxtli uysiz bo‘lib yashashmi yoki Hitler bo‘lib, o‘z joniga qasd qilishidan ikki yil oldingi davrni yashashmi?",
+      "propuesta": "Katta shaharda baxtli uysiz odam bo‘lishmi yoki Hitlerning o‘limidan ikki yil oldingi holatida bo‘lishmi?"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "preferencias",
+      "indice": 124,
+      "original": "Penis rasmini tatuirovka qildirishmi yoki ex’ing ismini?",
+      "propuesta": "Penis rasmini tatuirovka qildirishmi yoki sobiq sevgilingning ismini?"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "preferencias",
+      "indice": 127,
+      "original": "Ex’ingning yuzi sendami yoki uning tanasi?",
+      "propuesta": "Sobiq sevgilingning yuzi sendami yoki uning tanasi?"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "preferencias",
+      "indice": 130,
+      "original": "Faqat o'ylab topilgan maqollar orqali muloqot qilish kerakmi yoki barcha suhbatlaringiz bema'ni axloq bilan tugaydimi?",
+      "propuesta": "Faqat o‘ylab topilgan maqollar orqali gaplashishmi yoki har bir suhbating bema’ni xulosa bilan tugashimi?"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "preferencias",
+      "indice": 132,
+      "original": "Har doim issiq yostiq bilan uxlash kerakmi yoki sovunlaganda sizni haqorat qiladigan dush boshi bilan dush qabul qilish kerakmi?",
+      "propuesta": "Doim issiq yostiqda uxlashmi yoki sovunlanayotganingda seni haqorat qiladigan dush ostida yuvinishmi?"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "preferencias",
+      "indice": 135,
+      "original": "Har bir ish suhbatida dinozavr kostyumini kiyish yoki masxaraboz sifatida kiyingan har bir to'yga chiqish kerakmi?",
+      "propuesta": "Har ish suhbatiga dinozavr kiyimida borishmi yoki har bir to‘yga masxaraboz kiyimida kelishmi?"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "preferencias",
+      "indice": 136,
+      "original": "Bir aridek hasharot doim Oydek atrofingda aylanib yurishimi yoki har uydan chiqishda kalitingni otning anusidan olib chiqishingmi?",
+      "propuesta": "Bir qovoqari doim Oydek atrofingda aylanib yurishimi yoki har uydan chiqishda kalitingni otning anusidan olib chiqishingmi?"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "preferencias",
+      "indice": 138,
+      "original": "Burningda 6 sm qalin, uzilmaydigan bitta tuk bo‘lishimi yoki pitsani faqat shokolad kremi bilan yeyishmi?",
+      "propuesta": "Burningdan 6 sm uzun, qalin va uzilmaydigan tuk o‘sib turishimi yoki pitsani faqat shokolad kremi bilan yeyishmi?"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "preferencias",
+      "indice": 140,
+      "original": "Ishonchga to‘la, lekin hissiz munosabatmi yoki ehtirosli, lekin mutlaqo ishonchsiz munosabat?",
+      "propuesta": "Ishonchga to‘la, lekin hayajonsiz munosabatmi yoki ehtirosli, lekin mutlaqo ishonchsiz munosabatmi?"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "preferencias",
+      "indice": 142,
+      "original": "Do‘stlaring bilan dahshatli preliminariyalar yoki bobo-buving bilan ajoyib preliminariyalar?",
+      "propuesta": "Do‘stlaring bilan rasvo jinsiy erkalashlarmi yoki bobo-buving bilan ajoyib jinsiy erkalashlarmi?"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "preferencias",
+      "indice": 147,
+      "original": "Jufting bilan ota-onangdan biri tanasini almashtirib qoladi va faqat bittasi bilan seks qilinsa qaytadi: jufting bilan ota-onang tanasida yoki ota-onang bilan jufting tanasida?",
+      "propuesta": "Jufting bilan ota-onangdan biri tanalarini almashtirib qoladi. Faqat bittasi bilan seks qilib, ularni o‘z holiga qaytarish mumkin. Jufting bilan ota-onang tanasida seks qilishmi yoki ota-onang bilan jufting tanasida?"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "preferencias",
+      "indice": 148,
+      "original": "Boshqalarni seks qilayotganini ko‘rishmi yoki ular seni ko‘rishimi?",
+      "propuesta": "Boshqalarning seks qilayotganini ko‘rishmi yoki sen seks qilayotganingda ular seni ko‘rishimi?"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "preferencias",
+      "indice": 149,
+      "original": "Umr bo‘yi har kuni ota-onangni seks qilayotganini ko‘rishmi yoki bir marta ularga qo‘shilishmi?",
+      "propuesta": "Umr bo‘yi har kuni ota-onangning seks qilishini ko‘rishmi yoki bir marta ularga qo‘shilishmi?"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "preferencias",
+      "indice": 152,
+      "original": "Pornosiz dunyodami yoki yiliga bir marta «Purga» bo‘ladigan dunyodami?",
+      "propuesta": "Pornosiz dunyoda yashashmi yoki yiliga bir marta «The Purge» bo‘ladigan dunyoda yashashmi?"
     }
   ],
   "siguiente": [
     "non_ios",
-    "preferencias",
+    "verdades",
     0
   ]
 }
