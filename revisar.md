@@ -292,6 +292,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           251
         ]
+      ],
+      "equipos": [
+        [
+          0,
+          113
+        ]
       ]
     },
     "non_ios": {}
@@ -1080,11 +1086,172 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 251,
       "original": "倒霉了吧：做####个波比跳",
       "propuesta": "倒霉了吧：做 #### 个波比跳"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "equipos",
+      "indice": 58,
+      "original": "队里生日最接近今天的人所在队获胜.",
+      "propuesta": "生日最接近今天的玩家所在的队伍获胜。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "equipos",
+      "indice": 62,
+      "original": "全队穿孔最多的队获胜.",
+      "propuesta": "全队身体穿孔数量最多的队伍获胜。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "equipos",
+      "indice": 71,
+      "original": "队里现金最多的人所在队获胜.",
+      "propuesta": "队里现金最多的人所在队获胜。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "equipos",
+      "indice": 75,
+      "original": "还在 Instagram 关注前任的人最多的队获胜.",
+      "propuesta": "还在 Instagram 关注前任的人最多的队获胜。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "equipos",
+      "indice": 76,
+      "original": "手机占用储存空间最多的人让自己队获胜.",
+      "propuesta": "手机占用储存空间最多的人让自己队获胜。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "equipos",
+      "indice": 79,
+      "original": "能用舌头碰到自己鼻子的人让自己队获胜.",
+      "propuesta": "能用舌头碰到自己鼻子的人让自己队获胜。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "equipos",
+      "indice": 81,
+      "original": "最近有过性生活的人让自己队获胜.",
+      "propuesta": "最后一次性生活离现在最近的玩家所在的队伍获胜。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "equipos",
+      "indice": 83,
+      "original": "第一队拍出一张全员同一个表情或动作的合照自拍就获胜.",
+      "propuesta": "第一队拍出一张全员同一个表情或动作的合照自拍就获胜。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "equipos",
+      "indice": 84,
+      "original": "第一队让两名队员嘴对嘴亲一下就获胜.",
+      "propuesta": "第一队让两名队员嘴对嘴亲一下就获胜。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "equipos",
+      "indice": 85,
+      "original": "第一队把所有队员的头发弄得乱七八糟就获胜.",
+      "propuesta": "第一队把所有队员的头发弄得乱七八糟就获胜。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "equipos",
+      "indice": 86,
+      "original": "第一个拿出自己可爱童年照的人让自己队获胜.",
+      "propuesta": "第一个拿出自己可爱童年照的人让自己队获胜。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "equipos",
+      "indice": 89,
+      "original": "宠物总数最多的队获胜.",
+      "propuesta": "宠物总数最多的队获胜。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "equipos",
+      "indice": 90,
+      "original": "左撇子最多的队获胜.",
+      "propuesta": "左撇子最多的队获胜。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "equipos",
+      "indice": 91,
+      "original": "打火机最多的队获胜.",
+      "propuesta": "打火机最多的队获胜。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "equipos",
+      "indice": 92,
+      "original": "队员参与运动种类最多的队获胜.",
+      "propuesta": "队员参与运动种类最多的队获胜。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "equipos",
+      "indice": 93,
+      "original": "把《生日快乐》唱得最慢、最戏剧化的队获胜.",
+      "propuesta": "把《生日快乐》唱得最慢、最戏剧化的队获胜。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "equipos",
+      "indice": 94,
+      "original": "最快按身高排好队的队获胜.",
+      "propuesta": "最快按身高排好队的队获胜。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "equipos",
+      "indice": 95,
+      "original": "30秒内写出最多首林俊杰歌曲的队获胜.",
+      "propuesta": "30秒内写出最多首林俊杰歌曲的队获胜。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "equipos",
+      "indice": 97,
+      "original": "能一起唱出最多首 Eurovision（欧洲歌唱大赛）歌曲副歌的队获胜.",
+      "propuesta": "能一起唱出最多首世界杯歌曲副歌的队获胜。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "equipos",
+      "indice": 98,
+      "original": "能说出最多对方队员姓氏的队获胜.",
+      "propuesta": "能说出最多对方队员姓氏的队获胜。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "equipos",
+      "indice": 100,
+      "original": "有穿搭最贵玩家的队获胜.",
+      "propuesta": "有穿搭最贵玩家的队获胜。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "equipos",
+      "indice": 101,
+      "original": "第一队按姓氏的英文拼写字母顺序排好队就获胜.",
+      "propuesta": "第一队按姓氏的英文拼写字母顺序排好队就获胜。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "equipos",
+      "indice": 103,
+      "original": "两队轮流用有创意的方式吐槽对方，不能重复。最先想不出新点子的队伍输掉本轮。",
+      "propuesta": "两队轮流用有创意的方式骂对方，不能重复。最先想不出新点子的队伍输掉本轮。"
     }
   ],
   "siguiente": [
     "ios",
-    "equipos",
+    "yoNuncaFrases",
     0
   ]
 }
