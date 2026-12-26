@@ -262,6 +262,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           413
         ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          69
+        ]
       ]
     },
     "non_ios": {}
@@ -3304,12 +3310,502 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 413,
       "original": "Wo para ho soirée kulazimu peleka 3 shintru za wandisa première lettre ya dzina laho. Hindri ngo peleka?",
       "propuesta": "Wo para ho mashuhuli kulazimu peleka 3 zintru za wandisa herufi ya kwanza ya dzina laho. Hindri ngo peleka?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 0,
+      "original": "Ndo nge plus probable wa daba ya groupe iyo?",
+      "propuesta": "Ndo nge mndru wa akili ndogo zaidi ho kundi?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 1,
+      "original": "Ndo nge plus probable wa kidnapper?",
+      "propuesta": "Ndo nge mndru watsoweza uteka?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 2,
+      "original": "Eka we ubidi epuka ho cadavre, ndo ngo para?",
+      "propuesta": "Eka we ubidi uondoa maiti, ndo ngo para akusaidie?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 3,
+      "original": "Ndo mndru wa kutsu peleka ho braquage ya imagination?",
+      "propuesta": "Ndo mndru wa kutsu peleka ho wizi wa kufikiria?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 4,
+      "original": "Ndo mndru wa kutsu dénk yaho mwana ye fuata ko?",
+      "propuesta": "Ndo mndru wa kutsu mpa mwana waho amwangalie?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 5,
+      "original": "Ndo nge plus probable wa frimer ho réseaux sociaux?",
+      "propuesta": "Ndo nge asirionesha zaidi ho mitandao?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 6,
+      "original": "Ndo nge plus probable wa nolowa baâda masihu aya?",
+      "propuesta": "Ndo nge zaidi utsomaliza nolowa kabisa masihu haya?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 7,
+      "original": "Ndo nge plus probable wa hwenda prison?",
+      "propuesta": "Ndo nge zaidi utsomaliza ho dzela?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 8,
+      "original": "Ndo nge plus probable wa ishi des mwaha ho île déserte?",
+      "propuesta": "Ndo nge utsoweza uka miaka mingi ho shisiwa shisina wandru?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 9,
+      "original": "Ndo nge plus probable wa roha ho reality show?",
+      "propuesta": "Ndo nge utsoroha ho reality show kama Big Brother?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 10,
+      "original": "Ndo nge plus probable wa lala ba lewo peluche?",
+      "propuesta": "Ndo nge bado hulala na nyama ya peluche?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 11,
+      "original": "Ndo nge plus probable wa des wazazi wahe ba 40 mwaha?",
+      "propuesta": "Ndo nge bado utsokaa na wazazi wahe na miaka 40?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 12,
+      "original": "Ndo nge plus probable wandisa nwa alcool asubuhi?",
+      "propuesta": "Ndo nge hutsowandza unwa pombe asubuhi?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 13,
+      "original": "Ndo nge plus probable wa embrasser ya ndjema?",
+      "propuesta": "Ndo nge asibusu ndjema zaidi?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 14,
+      "original": "Ndo nge plus probable wa hwendesa oto ya nai?",
+      "propuesta": "Ndo nge ahwendesa oto vibaya zaidi?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 15,
+      "original": "Ndo nge plus probable wa hazi ho cirque?",
+      "propuesta": "Ndo nge utsopata hazi ho cirque?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 16,
+      "original": "Ndo nge plus probable wa fikiri ne mwema mno zaidi shintru ye ka?",
+      "propuesta": "Ndo nge asifikiri ne ye mwema wa uso zaidi ya vile ye ka?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 17,
+      "original": "Ndo nge plus probable wamba joke mndru tsi tsesha?",
+      "propuesta": "Ndo nge utsowamba mzaha na mndru atsetshe?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 18,
+      "original": "Ndo nge plus probable wa réer ho soirée?",
+      "propuesta": "Ndo nge utsohudja réer wakati wa mashuhuli?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 19,
+      "original": "Ndo nge plus probable wamba ‘lewo tsi mi nwa’ maliza nolowa?",
+      "propuesta": "Ndo nge utsowamba «lewo tsi nwa» na umaliza nolowa?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 20,
+      "original": "Ndo nge plus probable wamba ‘mi tsi mi raciste, lakini...’?",
+      "propuesta": "Ndo nge utsowamba «mi tsi raciste, lakini...»?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 21,
+      "original": "Ndo nge plus probable wa jiite dunia?",
+      "propuesta": "Ndo nge utsotawala dunia?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 22,
+      "original": "Ndo nge plus probable wa kumbuka partenaire yaho?",
+      "propuesta": "Ndo nge utsokumbuka mpenzi wahe?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 23,
+      "original": "Ndo nge plus probable wa sexy ba 70 mwaha?",
+      "propuesta": "Ndo nge utsoka wa kuvutia zaidi na miaka 70?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 24,
+      "original": "Ndo nge plus probable wa obsessé likes ho réseaux sociaux?",
+      "propuesta": "Ndo nge asifuatilia likes za mitandao mno?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 25,
+      "original": "Ndo nge plus probable wa sexe masihu aya?",
+      "propuesta": "Ndo nge utsafanya trombo masihu haya?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 26,
+      "original": "Ndo nge plus probable wa fanya sexe ya ndjema?",
+      "propuesta": "Ndo nge asifanya trombo ndjema zaidi?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 27,
+      "original": "Ndo nge plus probable wa fanya sexe ya nai?",
+      "propuesta": "Ndo nge asifanya trombo vibaya zaidi?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 28,
+      "original": "Ndo nge plus probable wa ka mwana ya nai iyo ye ndawoon?",
+      "propuesta": "Ndo nge alikuwa mwana mbaya wa uso zaidi?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 29,
+      "original": "Ndo nge plus probable wa furaha ho années 80?",
+      "propuesta": "Ndo nge angafurahi zaidi miaka ya 80?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 30,
+      "original": "Ndo nge plus probable wa gagné loterie poteza billet iyo?",
+      "propuesta": "Ndo nge utsoshinda loterie na upoteza billet?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 31,
+      "original": "Ndo nge plus probable wa gagné Hunger Games?",
+      "propuesta": "Ndo nge utsoshinda Hunger Games?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 32,
+      "original": "Ndo nge plus probable wa gagné médaille olympique?",
+      "propuesta": "Ndo nge utsoshinda medali ya Olimpiki?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 33,
+      "original": "Ndo nge plus probable wa gagné médaille paralympique?",
+      "propuesta": "Ndo nge utsoshinda medali ya Paralimpiki?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 34,
+      "original": "Ndo nge plus probable wa étoile de mer ho sexe?",
+      "propuesta": "Ndo nge utsolala kama nyota ya bahari bila usogea wakati wa trombo?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 35,
+      "original": "Ndo nge plus probable wa fanya bruit ya zaidi ho kitanda?",
+      "propuesta": "Ndo nge atsora kelele zaidi ho shitanda?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 36,
+      "original": "Ndo nge plus probable wa fanya sexe oral ya ndjema?",
+      "propuesta": "Ndo nge asifanya trombo ha hanywa ndjema zaidi?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 37,
+      "original": "Ndo nge plus probable wa wuzisa questions haina wakati ho film au série?",
+      "propuesta": "Ndo nge asiwuzisa maswali kila wakati ho filamu au série?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 38,
+      "original": "Ndo nge plus probable wa wuzisa question ya daba?",
+      "propuesta": "Ndo nge utsowuzisa swali la ujinga?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 39,
+      "original": "Ndo nge plus probable wa paro a ramba vulves zaidi ho maisha yahe?",
+      "propuesta": "Ndo nge paro a ramba uke zaidi ho maisha yahe?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 40,
+      "original": "Ndo nge plus probable wa paro a suck mboo zaidi ho maisha yahe?",
+      "propuesta": "Ndo nge paro a suça mboo zaidi ho maisha yahe?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 41,
+      "original": "Ndo nge plus probable wa pretend ne nwa depuis jeu iyo wandisa?",
+      "propuesta": "Ndo nge utsorifanya ne nwa tangu mtezo uwandza?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 42,
+      "original": "Ndo nge plus probable wa fanya sexe zaidi ho ayu-wusiku yinu?",
+      "propuesta": "Ndo nge paro a fanya trombo zaidi ho wiki yinu?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 43,
+      "original": "Ndo nge plus probable wa washa daho lino iyo nde pika?",
+      "propuesta": "Ndo nge utsowasha ɗaho moto iyo nde pika?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 44,
+      "original": "Ndo nge plus probable wa haribu flirt? Eka réussisee masihu aya, ka droit de revanche",
+      "propuesta": "Ndo nge utsokosa wakati wa kutongoza? Eka ashinda masihu haya, ana haki ya revanche"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 45,
+      "original": "Ndo nge plus probable wa membre ya zaidi a huu?",
+      "propuesta": "Ndo nge ana mboo huu zaidi?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 46,
+      "original": "Ndo nge plus probable wa kutsaha a roha soirée ho ndorte lakini ya demée kutsaha a redjea daho?",
+      "propuesta": "Ndo nge usikataa urenda mashuhuli lakini baâda akataa redjea ɗaho?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 47,
+      "original": "Ndo nge plus probable wo tromper ye?",
+      "propuesta": "Ndo nge watsomfanyia unafiki kwa mpenzi?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 48,
+      "original": "Ndo nge plus probable wa renga partenaire ya mwandzani waho?",
+      "propuesta": "Ndo nge utsorenga mpenzi wa mwandzani wahe?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 49,
+      "original": "Ndo nge plus probable wa peleka veste ‘au cas où’ ho 30°C?",
+      "propuesta": "Ndo nge utsopeleka veste «kwa tahadhari» na 30°C?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 50,
+      "original": "Ndo nge plus probable wa peleka préservatif?",
+      "propuesta": "Ndo nge utsopeleka préservatif?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 51,
+      "original": "Ndo nge plus probable wa rey mndru par accident?",
+      "propuesta": "Ndo nge utsora hitswa mndru bila kutaka?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 52,
+      "original": "Ndo nge plus probable wa tudd ex yaho?",
+      "propuesta": "Ndo nge utsotaja mpenzi wahe wa zamani?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 53,
+      "original": "Ndo nge plus probable wa fa mwanzo ho apocalypse zombie?",
+      "propuesta": "Ndo nge utsofa mwanzo ho apocalypse zombie?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 54,
+      "original": "Ndo nge plus probable wa fa mwanzo ho film d’horreur?",
+      "propuesta": "Ndo nge utsofa mwanzo ho filamu ya hofu?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 55,
+      "original": "Ndo nge plus probable wa fa sababu mzaha?",
+      "propuesta": "Ndo nge utsofa sababu ya ujinga?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 56,
+      "original": "Ndo nge plus probable wa fa virgin?",
+      "propuesta": "Ndo nge utsofa hafanya trombo abadan?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 57,
+      "original": "Ndo nge plus probable wa lazimu mwengine verre?",
+      "propuesta": "Ndo nge alazimuo glasi nyingine ya pombe?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 58,
+      "original": "Ndo nge plus probable wa lazimu foie ya mpya ho urgence?",
+      "propuesta": "Ndo nge utsohitaji ini lipya apvasa-apvasa?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 59,
+      "original": "Ndo nge plus probable wa kutsaha a djibu messages?",
+      "propuesta": "Ndo nge asitsudjibu ujumbe?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 60,
+      "original": "Ndo nge plus probable wa monopoliser conversation iyo?",
+      "propuesta": "Ndo nge atsuwacha wandru wengine warongoe?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 61,
+      "original": "Ndo nge plus probable wa kutsumuda mwindji shintru ho kitanda?",
+      "propuesta": "Ndo nge katsumuda mwindji ho shitanda?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 62,
+      "original": "Ndo nge plus probable wa hwenda haina sous-vêtements?",
+      "propuesta": "Ndo nge usiroha bila nguo za ndani?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 63,
+      "original": "Ndo nge plus probable wa diwaza yontsi baâda soirée?",
+      "propuesta": "Ndo nge utsodiwaza yontsi baâda ya mashuhuli?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 64,
+      "original": "Ndo nge plus probable wa kutsaha a oa abadan?",
+      "propuesta": "Ndo nge atsowoa abadan?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 65,
+      "original": "Ndo nge plus probable wa poteza téléphone?",
+      "propuesta": "Ndo nge utsopoteza simu?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 66,
+      "original": "Ndo nge plus probable wa poteza passeport ho voyage?",
+      "propuesta": "Ndo nge utsopoteza passeport wakati wa safari?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 67,
+      "original": "Ndo nge plus probable wa perdre virginité mwiso?",
+      "propuesta": "Ndo nge utsafanya trombo ya mwanzo wa mwisho?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 68,
+      "original": "Ndo nge plus probable wa tromper partenaire yaho?",
+      "propuesta": "Ndo nge utsomfanyia mpenzi wahe unafiki?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 69,
+      "original": "Ndo nge plus probable wa hupva yaho mwana madzina ya personnage ya série, film au jeu vidéo?",
+      "propuesta": "Ndo nge utsompa mwana wahe dzina la mhusika wa série, filamu au jeu vidéo?"
     }
   ],
   "siguiente": [
     "ios",
     "quienMasProbableFrases",
-    0
+    70
   ]
 }
 <!-- AUDIT-END -->
