@@ -300,7 +300,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          199
+          299
         ]
       ]
     },
@@ -1853,12 +1853,166 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 192,
       "original": "我从来没有在车头盖上做爱",
       "propuesta": "我从来没有在汽车引擎盖上做爱"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 204,
+      "original": "我从来没有明明不想做却还是做了爱",
+      "propuesta": "我从来没有没什么性欲却还是做了爱"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 209,
+      "original": "我从来没有花钱只为了省下一点点懒得动的功夫。",
+      "propuesta": "我从来没有为了省一点点力气而花钱。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 210,
+      "original": "我从来没有一天买衣服花掉超过3000元",
+      "propuesta": "我从来没有一天买衣服花掉超过2280元"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 216,
+      "original": "我从来没有把一个购物袋塞进另一个购物袋里存着。",
+      "propuesta": "我从来没有把一个永辉超市的购物袋塞进另一个永辉的购物袋里存着。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 217,
+      "original": "我从来没有把空盒子保留几个月，因为“它肯定有用处”。",
+      "propuesta": "我从来没有因为想着‘总有一天能用上’，把空盒子留了好几个月。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 220,
+      "original": "我从来没有在学校或大学做过任何性行为",
+      "propuesta": "我从来没有在高中或大学做过任何与性有关的事"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 228,
+      "original": "我从来没有发过色情短信",
+      "propuesta": "我从来没有和别人发过露骨的调情消息"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 231,
+      "original": "我从来没有上身全裸过",
+      "propuesta": "我从来没有光着上半身晒过太阳"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 234,
+      "original": "我从来没有在网上开过直播",
+      "propuesta": "我从来没有在哔哩哔哩开过直播"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 238,
+      "original": "我从来没有做展示前根本没看自己负责的那页幻灯片。",
+      "propuesta": "我从来没有连自己负责的那页PPT都没看，就直接上台做汇报。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 240,
+      "original": "我从来没有健身后趁着肌肉还充血，赶紧拍照显得自己更壮。",
+      "propuesta": "我从来没有健身后趁着接下来十分钟看起来很壮，赶紧拍了张照。"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 241,
+      "original": "我从来没有列过一张跟自己搞过的所有人的名单",
+      "propuesta": "我从来没有列过一份和我热吻过的所有人的名单"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 243,
+      "original": "我从来没有逃过警察",
+      "propuesta": "我从来没有躲着警察逃跑过"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 245,
+      "original": "我从来没有嗑高了去上课",
+      "propuesta": "我从来没有抽大麻抽嗨了去上课"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 262,
+      "original": "我从来没有试过跟名人搞上",
+      "propuesta": "我从来没有试过撩明星"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 268,
+      "original": "我从来没有玩过跟食物有关的恶心色情挑战游戏",
+      "propuesta": "我从来没有玩过‘射饼干’的游戏（所有人对着同一块饼干自慰射精，最后射的人要吃掉饼干）"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 280,
+      "original": "我从来没有只是为了让第三个人吃醋而跟某个人搞上",
+      "propuesta": "我从来没有为了让另一个人吃醋而故意去撩人"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 281,
+      "original": "我从来没有在有对象时还跟别人搞上",
+      "propuesta": "我从来没有有了对象还去撩别人"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 282,
+      "original": "我从来没有跟调酒师搞过",
+      "propuesta": "我从来没有成功撩到过服务员或调酒师"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 283,
+      "original": "我从来没有在网上跟人搞上",
+      "propuesta": "我从来没有在网上撩过人"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 284,
+      "original": "我从来没有不小心叫老师“妈”",
+      "propuesta": "我从来没有把女老师叫成‘妈妈’"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 292,
+      "original": "我从来没有都这么大了，还带着妈妈给我包的三明治出门。",
+      "propuesta": "我从来没有都那么大了，还带着妈妈用锡纸包好的三明治出门。"
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    200
+    300
   ]
 }
 <!-- AUDIT-END -->
