@@ -266,6 +266,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           413
         ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          133
+        ]
       ]
     },
     "non_ios": {}
@@ -1397,11 +1403,375 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 406,
       "original": "Yisho ama-show amathathu amahle kakhulu esikhathi useyingane",
       "propuesta": "Yisho izinhlelo ezintathu zikamabonakude ezazihamba phambili useyingane"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 0,
+      "original": "Ubani ongase abe yi-clueless kancane?",
+      "propuesta": "Ubani ongase abe nenqondo engavuthiwe kahle?"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 3,
+      "original": "Ubani ongafuni kakhulu ukumfaka ku-robbery enizenza sengathi niyayenza?",
+      "propuesta": "Ubani ongeke umfake eqenjini uma nicabanga ukugebenga?"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 5,
+      "original": "Ubani o-show off-a kakhulu ezinkundleni zokuxhumana?",
+      "propuesta": "Ubani obukisa kakhulu ezinkundleni zokuxhumana?"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 9,
+      "original": "Ubani ongase agcine kwi-reality show?",
+      "propuesta": "Ubani ongase avele ku-Big Brother Mzansi?"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 10,
+      "original": "Ubani ongase asalala ne-stuffed toy?",
+      "propuesta": "Ubani ongase asalala nonodoli othambile?"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 16,
+      "original": "Ubani ongase acabange ukuthi u-hot kakhulu kunalokho anjalo ngempela?",
+      "propuesta": "Ubani ongase acabange ukuthi ukhanga kakhulu kunalokho ayikho ngempela?"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 20,
+      "original": "Ubani ongase athi 'Angiyena racist, kodwa...' ?",
+      "propuesta": "Ubani ongase athi 'Angibandlululi ngokobuhlanga, kodwa...'?"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 23,
+      "original": "Ubani ongase asabe hot eseneminyaka engu-70?",
+      "propuesta": "Ubani ongase akhange kakhulu eseneminyaka engu-70?"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 24,
+      "original": "Ubani ongase abe obsessed nama-like ezinkundleni zokuxhumana?",
+      "propuesta": "Ubani ongase akhathazeke kakhulu ngama-like ezinkundleni zokuxhumana?"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 27,
+      "original": "Ubani ongase abe worst embhedeni?",
+      "propuesta": "Ubani ongase abe mubi kakhulu embhedeni?"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 32,
+      "original": "Ubani ongase awine i-medal yama-Olympics?",
+      "propuesta": "Ubani ongase awine indondo yama-Olympics?"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 33,
+      "original": "Ubani ongase awine i-medal yama-Paralympics?",
+      "propuesta": "Ubani ongase awine indondo yama-Paralympics?"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 34,
+      "original": "Ubani ongase alale nje njenge-starfish ngesikhathi socansi?",
+      "propuesta": "Ubani ongase alale nje avule izandla nemilenze njengenkanyezi yasolwandle ngesikhathi socansi?"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 37,
+      "original": "Ubani ongase aqhubeke ebuza imibuzo ngesikhathi se-movie noma i-series?",
+      "propuesta": "Ubani ongase aqhubeke ebuza imibuzo ngesikhathi nibuka ifilimu noma uchungechunge?"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 39,
+      "original": "Ubani ongase abe useke wadla i-pussy kakhulu empilweni yakhe?",
+      "propuesta": "Ubani ongase abe usekhothile izitho zangasese zabesifazane abaningi kunabo bonke?"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 40,
+      "original": "Ubani ongase abe useke wamunca ama-dick amaningi kakhulu empilweni yakhe?",
+      "propuesta": "Ubani ongase abe usemunce amapipi amaningi kunabo bonke?"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 44,
+      "original": "Ubani ongase aphazame kakhulu uma e-flirt-a? Uma ethola inhlanhla namhlanje ebusuku, uthola ithuba lokuphinde azame",
+      "propuesta": "Ubani ongase aphazame kakhulu uma eshela? Uma ephumelela namhlanje ebusuku, unelungelo lokuphinde azame"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 45,
+      "original": "Ubani ongase abe ne-biggest one?",
+      "propuesta": "Ubani ongase abe nepipi elikhulu kunawo wonke?"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 46,
+      "original": "Ubani ongase abe lazy kakhulu ukuphuma, kodwa uma esephumile enqabe ukuya ekhaya?",
+      "propuesta": "Ubani ongase avilaphe kakhulu ukuphuma, kodwa uma esephumile enqabe ukuya ekhaya?"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 47,
+      "original": "Ubani ongase a-cheat-iwe?",
+      "propuesta": "Ubani ongase akhohliswe yisithandwa sakhe?"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 49,
+      "original": "Ubani ongase aphathe i-jacket 'just in case' ngisho noma kushisa ngo-30°C?",
+      "propuesta": "Ubani ongase aphathe ijakhethi ethi 'uma kwenzeka' ngisho noma kushisa ngo-30°C?"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 53,
+      "original": "Ubani ongase afe kuqala kwi-zombie apocalypse?",
+      "propuesta": "Ubani ongase afe kuqala uma umhlaba ugcwala ama-zombie?"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 54,
+      "original": "Ubani ongase afe kuqala kwi-horror movie?",
+      "propuesta": "Ubani ongase afe kuqala efilimini esabekayo?"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 56,
+      "original": "Ubani ongase afe eyi-virgin?",
+      "propuesta": "Ubani ongase afe engakaze aye ocansini?"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 58,
+      "original": "Ubani ongase adinge i-liver entsha ngokuphuthumayo?",
+      "propuesta": "Ubani ongase adinge isibindi esisha ngokuphuthumayo?"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 59,
+      "original": "Ubani ongase angaphenduli ama-message?",
+      "propuesta": "Ubani ongase angaphenduli imiyalezo?"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 61,
+      "original": "Ubani ongase angahlali nhlobo embhedeni?",
+      "propuesta": "Ubani ongase asheshe aqede kakhulu embhedeni?"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 62,
+      "original": "Ubani ongase angagqokile i-underwear?",
+      "propuesta": "Ubani ongase angagqokile izingubo zangaphansi?"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 68,
+      "original": "Ubani ongase a-cheat-e?",
+      "propuesta": "Ubani ongase akhohlise isithandwa sakhe?"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 70,
+      "original": "Ubani ongase aphakamise ukuthi kuphunywe bese eba lazy kakhulu ukuya?",
+      "propuesta": "Ubani ongase aphakamise ukuthi kuphunywe bese evilapha ukuya?"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 84,
+      "original": "Ubani ongase athole i-genital piercing?",
+      "propuesta": "Ubani ongase abhoboze isitho sakhe sangasese afake ubucwebe?"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 88,
+      "original": "Ubani ongase a-masturbate-e emphakathini?",
+      "propuesta": "Ubani ongase azishaye indlwabu emphakathini?"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 89,
+      "original": "Ubani ongase a-masturbate-e kakhulu kunabo bonke?",
+      "propuesta": "Ubani ongase azishaye indlwabu kaningi kunabo bonke?"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 90,
+      "original": "Ubani ongase angene empini?",
+      "propuesta": "Ubani ongase angene ekulweni?"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 96,
+      "original": "Ubani ongase akhiphe i-fart bese eyaphika?",
+      "propuesta": "Ubani ongase adedele umoya bese ephika?"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 98,
+      "original": "Ubani ongase abe adopted?",
+      "propuesta": "Ubani okungenzeka wakhuliswa abazali abamthatha njengengane yabo?"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 99,
+      "original": "Ubani ongase abe i-VIP customer e-brothel?",
+      "propuesta": "Ubani ongase abe ikhasimende le-VIP endlini yezifebe?"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 100,
+      "original": "Ubani ongase abe controlling?",
+      "propuesta": "Ubani ongase athande ukulawula abanye?"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 106,
+      "original": "Ubani ongase abe professional ekugwemeni ukuqabulwa?",
+      "propuesta": "Ubani ongase abe yingcweti ekugwemeni ukuqabulwa?"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 108,
+      "original": "Ubani ongase abe submissive ngesikhathi socansi?",
+      "propuesta": "Ubani ongase athande ukuthobela omunye ngesikhathi socansi?"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 109,
+      "original": "Ubani ongase abe yi-pervert enkulu ngasese?",
+      "propuesta": "Ubani ongase abe umuntu okhathazeka ngokweqile ngezinto ngasese?"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 111,
+      "original": "Ubani ongase apost-e isithombe engenandaba nokuthi bonke abanye babukeka kabi?",
+      "propuesta": "Ubani ongase afake isithombe ezinkundleni zokuxhumana engenandaba nokuthi bonke abanye babukeka kabi?"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 113,
+      "original": "Ubani ongase athathe amasonto amabili ukuphendula i-message?",
+      "propuesta": "Ubani ongase athathe amasonto amabili ukuphendula umlayezo?"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 114,
+      "original": "Ubani ongase akusize ngesikhathi ugone i-toilet?",
+      "propuesta": "Ubani ongase akusize ngesikhathi uhlanza ugone indlu yangasese?"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 116,
+      "original": "Ubani ongase avinjelwe ukungena e-nightclub?",
+      "propuesta": "Ubani ongase avinjelwe ukungena ekilabhini yasebusuku?"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 118,
+      "original": "Ubani ongase abe ne-pubic hair eningi kakhulu?",
+      "propuesta": "Ubani ongase abe nezinwele eziningi kakhulu ezithweni zangasese?"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 121,
+      "original": "Ubani ongase abe ne-taste embi kakhulu emculweni?",
+      "propuesta": "Ubani ongase akhethe umculo omubi kunawo wonke?"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 122,
+      "original": "Ubani ongase abe nezinkinga ze-sexual performance?",
+      "propuesta": "Ubani ongase abe nezinkinga zokusebenza kahle kwezitho zocansi?"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 124,
+      "original": "Ubani ongase alale nothisha ukuze athole i-mark engcono?",
+      "propuesta": "Ubani ongase alale nomfundisi wakhe wasenyuvesi ukuze athole amamaki angcono?"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 125,
+      "original": "Ubani ongase abe ne-pregnancy engahleliwe?",
+      "propuesta": "Ubani ongase akhulelwe noma akhulelise omunye umuntu engakuhlelile?"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 131,
+      "original": "Ubani ongase aye e-nightclub kodwa angadansi?",
+      "propuesta": "Ubani ongase aye ekilabhini yasebusuku kodwa angadansi?"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 132,
+      "original": "Ubani ongase abuke i-porn kakhulu kunabo bonke?",
+      "propuesta": "Ubani ongase abuke izithombe zocansi kakhulu kunabo bonke?"
     }
   ],
   "siguiente": [
     "ios",
-    "quienMasProbableFrases",
+    "preferencias",
     0
   ]
 }
