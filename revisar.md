@@ -290,7 +290,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          119
+          219
         ]
       ]
     },
@@ -2025,12 +2025,124 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 118,
       "original": "Tôi chưa bao giờ nói \"cái điện thoại di động khốn nạn\" khi vấn đề rõ ràng là của tôi.",
       "propuesta": "Tôi chưa bao giờ chửi “điện thoại như cứt” khi rõ ràng lỗi là do mình."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 120,
+      "original": "Tôi chưa bao giờ nói \"một lần và chúng ta sẽ đi\" khi biết rõ rằng đó là lời nói dối.",
+      "propuesta": "Tôi chưa bao giờ nói “Thêm một ly nữa rồi về” dù biết thừa là nói dối."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 121,
+      "original": "Tôi chưa bao giờ nói \"Tôi đã làm điều đó\" khi xem thể thao chuyên nghiệp từ ghế dài.",
+      "propuesta": "Tôi chưa bao giờ ngồi trên sofa xem vận động viên chuyên nghiệp thi đấu rồi nói “Hồi trước mình cũng làm được thế”."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 136,
+      "original": "Tôi chưa bao giờ cố làm ai say để mong qua đêm với họ.",
+      "propuesta": "Tôi chưa bao giờ chuốc say ai đó để tán tỉnh họ."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 138,
+      "original": "Tôi chưa bao giờ bắt đầu ăn kiêng vào thứ Hai rồi bỏ luôn trước thứ Tư.",
+      "propuesta": "Tôi chưa bao giờ bắt đầu ăn kiêng vào thứ Hai rồi vứt mẹ nó trước thứ Tư."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 141,
+      "original": "Tôi chưa bao giờ luyện tập một cuộc tranh luận trong trí tưởng tượng của mình và đã giành chiến thắng vang dội.",
+      "propuesta": "Tôi chưa bao giờ tưởng tượng ra một cuộc cãi nhau rồi thắng áp đảo."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 144,
+      "original": "Tôi chưa bao giờ nộp một bài báo nào mà không đọc lại vì tôi không muốn biết.",
+      "propuesta": "Tôi chưa bao giờ nộp bài mà không đọc lại vì thà không biết còn hơn."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 153,
+      "original": "Tôi chưa bao giờ chờ đợi ngày trả lương như thể đó là Giáng sinh.",
+      "propuesta": "Tôi chưa bao giờ mong đến ngày nhận lương như mong Tết."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 159,
+      "original": "Tôi chưa bao giờ thích một người chỉ xem tôi là bạn.",
+      "propuesta": "Tôi chưa bao giờ bị rơi vào friendzone."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 162,
+      "original": "Tôi chưa bao giờ phóng đại một giai thoại cho đến khi nó là hư cấu về mặt kỹ thuật.",
+      "propuesta": "Tôi chưa bao giờ phóng đại một câu chuyện đến mức thành chuyện bịa."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 164,
+      "original": "Tôi chưa bao giờ bỏ học và sau đó tức giận vì họ giải thích điều gì đó quan trọng.",
+      "propuesta": "Tôi chưa bao giờ cúp học rồi lại bực vì buổi đó thầy cô giảng phần quan trọng."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 165,
+      "original": "Tôi chưa bao giờ nghỉ học hoặc nghỉ làm vì bị cơn mệt sau say.",
+      "propuesta": "Tôi chưa bao giờ nghỉ học hoặc nghỉ làm vì hôm trước uống quá say."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 168,
+      "original": "Tôi chưa bao giờ giả vờ biết một bài hát để không giống một ông nội.",
+      "propuesta": "Tôi chưa bao giờ giả vờ biết một bài hát để khỏi bị coi là già rồi."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 173,
+      "original": "Tôi chưa bao giờ giả vờ tỉnh trước mặt bố mẹ.",
+      "propuesta": "Tôi chưa bao giờ giả vờ không say trước mặt bố mẹ."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 175,
+      "original": "Tôi chưa bao giờ giả vờ nhận ra ai đó biết rõ tôi và tôi thậm chí còn không biết họ là ai.",
+      "propuesta": "Tôi chưa bao giờ giả vờ nhận ra người quen mình rõ ràng nhưng mình chẳng biết họ là ai."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 210,
+      "original": "Tôi chưa bao giờ tiêu hơn 13 triệu ₫ mua quần áo trong một ngày.",
+      "propuesta": "Tôi chưa bao giờ tiêu hơn 4,8 triệu đồng mua quần áo trong một ngày."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 219,
+      "original": "Tôi chưa bao giờ chụp 30 bức ảnh thực tế giống hệt nhau để tải lên bức ảnh đầu tiên.",
+      "propuesta": "Tôi chưa bao giờ chụp 30 tấm ảnh gần như y hệt nhau rồi cuối cùng đăng tấm đầu tiên."
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    120
+    220
   ]
 }
 <!-- AUDIT-END -->
