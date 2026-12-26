@@ -316,6 +316,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           32
         ]
+      ],
+      "frikiQuestions": [
+        [
+          0,
+          22
+        ]
       ]
     }
   },
@@ -4057,11 +4063,25 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 32,
       "original": "成局遊戲入面，你可以兩次叫另一個玩家代你做挑戰。你亦要代另一個玩家做一次挑戰。如果完場都未做，其他人就可以報仇",
       "propuesta": "成局遊戲入面，你可以兩次叫另一個玩家代你做挑戰。你亦一定要代另一個玩家做一次佢嘅挑戰。如果遊戲結束前你仲未代其他玩家做過挑戰，其他玩家就可以向你報仇。"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "frikiQuestions",
+      "indice": 2,
+      "original": "輪流講飲茶會食到嘅點心、燒味、糖水或者其他本地美食",
+      "propuesta": "輪流講粵港澳嘅地道美食"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "frikiQuestions",
+      "indice": 11,
+      "original": "輪流講桌游",
+      "propuesta": "輪流講桌上遊戲"
     }
   ],
   "siguiente": [
     "non_ios",
-    "frikiQuestions",
+    "challenges123",
     0
   ]
 }
