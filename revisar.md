@@ -358,6 +358,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           283
         ]
+      ],
+      "equipos": [
+        [
+          0,
+          128
+        ]
       ]
     }
   },
@@ -3994,11 +4000,298 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 283,
       "original": "倒霉了吧：做####个波比跳",
       "propuesta": "倒霉了吧：做 #### 个波比跳"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "equipos",
+      "indice": 2,
+      "original": "----，你的命运交给队友：你们队每有一台屏幕裂掉或破掉的手机，你就喝1口",
+      "propuesta": "----，你的命运交给队友：你们队每有一台屏幕破裂或刮花的手机，你就喝1口"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "equipos",
+      "indice": 3,
+      "original": "----，10秒内说出5个英文名称以同一个字母开头的国家。成功则另一队输掉本轮，否则你们队输掉本轮。",
+      "propuesta": "----，10秒内说出5个国名拼音以同一个字母开头的国家。成功则另一队输掉本轮，否则你们队输掉本轮。"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "equipos",
+      "indice": 4,
+      "original": "----，从你们队里选一人喝一杯烈酒。如果对方拒绝，你们队输掉本轮。",
+      "propuesta": "----，从你们队里选一人干掉一小杯烈酒。如果对方拒绝，你们队输掉本轮。"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "equipos",
+      "indice": 7,
+      "original": "----，你有1分钟仔细看另一队的衣服。然后离开，他们会根据穿搭准备6个问题。",
+      "propuesta": "----，你有1分钟仔细观察另一队队员的衣服。然后离开，他们会准备6个关于穿搭的问题。答对3个，你们队获胜。"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "equipos",
+      "indice": 17,
+      "original": "每队派一人喝一杯烈酒。喝完后把杯子倒扣，手指压在杯底上绕着杯子转5圈。",
+      "propuesta": "每队派一人喝一小杯烈酒。喝完后把杯子倒扣，手指压在杯底上绕着杯子转5圈。最先完成的人获胜。"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "equipos",
+      "indice": 52,
+      "original": "每队各派一人离开房间，然后把3样东西藏在自己队员身上。两位代表蒙眼后有2分钟找出对方队的东西。",
+      "propuesta": "每队选出一名代表离开房间。其余队员将3样东西藏在自己队员的衣服或身上。代表蒙眼，在2分钟内寻找对方队伍藏好的东西。找到更多东西的队伍获胜。"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "equipos",
+      "indice": 54,
+      "original": "每队选出大腿最强的人，20秒内比谁深蹲最多。",
+      "propuesta": "每队选出大腿最强壮的玩家作为代表。两人进行深蹲比赛，20秒内完成次数更多的人获胜。"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "equipos",
+      "indice": 56,
+      "original": "每队派一名代表，把杯子倒满。先喝完并完成翻杯的人获胜.",
+      "propuesta": "每队派一名代表，把杯子倒满。先喝完并把空杯从桌边弹起来、倒扣落在桌上的人获胜。"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "equipos",
+      "indice": 59,
+      "original": "每队有30秒写出尽可能多首歌词里有“喝”或“drink”的歌。写得较少的队伍输掉本轮。",
+      "propuesta": "每队有30秒写出尽可能多首歌词里有‘喝’字的歌。写得较少的队伍输掉本轮。"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "equipos",
+      "indice": 65,
+      "original": "队里生日最接近今天的人所在队获胜.",
+      "propuesta": "生日最接近今天的玩家所在的队伍获胜。"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "equipos",
+      "indice": 67,
+      "original": "全队社交媒体粉丝总数最多的队伍获胜。",
+      "propuesta": "全队抖音粉丝总数最多的队伍获胜。"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "equipos",
+      "indice": 71,
+      "original": "全队穿孔最多的队获胜.",
+      "propuesta": "全队身体穿孔数量最多的队伍获胜。"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "equipos",
+      "indice": 75,
+      "original": "发布过短视频的玩家最多的队伍输掉本轮。",
+      "propuesta": "在抖音上发布过作品的玩家最多的队伍输掉本轮。"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "equipos",
+      "indice": 79,
+      "original": "另一队偷偷写下5个由4到5个英文字母组成的单词。----，选一名队友用屁股在空中画出字母。你有2分钟猜出全部单词。全部猜中则另一队输掉本轮，否则你们队输掉本轮。",
+      "propuesta": "另一队偷偷写下5个拼音由4到5个字母组成的词。----，选一名队友用屁股在空中画出拼音字母。你有2分钟猜出全部词语。全部猜中则另一队输掉本轮，否则你们队输掉本轮。"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "equipos",
+      "indice": 81,
+      "original": "队里现金最多的人所在队获胜.",
+      "propuesta": "队里现金最多的人所在队获胜。"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "equipos",
+      "indice": 83,
+      "original": "第一队找到英文名称分别以 C、M、T 开头的3样东西就获胜。",
+      "propuesta": "第一队找到名称拼音分别以 C、M、T 开头的3样东西就获胜。"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "equipos",
+      "indice": 85,
+      "original": "还在社交媒体关注前任的人最多的队获胜.",
+      "propuesta": "还在抖音关注前任的人最多的队伍获胜。"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "equipos",
+      "indice": 86,
+      "original": "手机占用储存空间最多的人让自己队获胜.",
+      "propuesta": "手机占用储存空间最多的人让自己队获胜。"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "equipos",
+      "indice": 87,
+      "original": "最近发布社交媒体动态的玩家所在的队伍输掉本轮。",
+      "propuesta": "最近一次发布抖音作品的玩家所在的队伍输掉本轮。"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "equipos",
+      "indice": 88,
+      "original": "两队里鞋码最大的那个人各自喝酒",
+      "propuesta": "每队鞋码最大的玩家各自喝酒"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "equipos",
+      "indice": 90,
+      "original": "能用舌头碰到自己鼻子的人让自己队获胜.",
+      "propuesta": "能用舌头碰到自己鼻子的人让自己队获胜。"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "equipos",
+      "indice": 92,
+      "original": "为了来这里路程最远的人，给另一队分5口酒",
+      "propuesta": "为了来这里跑得最远的玩家，给另一队分配5口酒"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "equipos",
+      "indice": 93,
+      "original": "最近有过性生活的人让自己队获胜.",
+      "propuesta": "最后一次性生活离现在最近的玩家所在的队伍获胜。"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "equipos",
+      "indice": 95,
+      "original": "第一队拍出一张全员同一个表情或动作的合照自拍就获胜.",
+      "propuesta": "第一队拍出一张全员同一个表情或动作的合照自拍就获胜。"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "equipos",
+      "indice": 96,
+      "original": "第一队让两名队员嘴对嘴亲一下就获胜.",
+      "propuesta": "第一队让两名队员嘴对嘴亲一下就获胜。"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "equipos",
+      "indice": 97,
+      "original": "第一队把所有队员的头发弄得乱七八糟就获胜.",
+      "propuesta": "第一队把所有队员的头发弄得乱七八糟就获胜。"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "equipos",
+      "indice": 98,
+      "original": "第一个拿出自己可爱童年照的人让自己队获胜.",
+      "propuesta": "第一个拿出自己可爱童年照的人让自己队获胜。"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "equipos",
+      "indice": 101,
+      "original": "宠物总数最多的队获胜.",
+      "propuesta": "宠物总数最多的队获胜。"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "equipos",
+      "indice": 102,
+      "original": "左撇子最多的队获胜.",
+      "propuesta": "左撇子最多的队获胜。"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "equipos",
+      "indice": 103,
+      "original": "打火机最多的队获胜.",
+      "propuesta": "打火机最多的队获胜。"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "equipos",
+      "indice": 104,
+      "original": "队员参与运动种类最多的队获胜.",
+      "propuesta": "队员参与运动种类最多的队获胜。"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "equipos",
+      "indice": 105,
+      "original": "把《生日快乐》唱得最慢、最戏剧化的队获胜.",
+      "propuesta": "把《生日快乐》唱得最慢、最戏剧化的队获胜。"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "equipos",
+      "indice": 106,
+      "original": "最快按身高排好队的队获胜.",
+      "propuesta": "最快按身高排好队的队获胜。"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "equipos",
+      "indice": 107,
+      "original": "30秒内写出最多首华语流行歌的队获胜.",
+      "propuesta": "30秒内写出最多首周杰伦歌曲的队伍获胜。"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "equipos",
+      "indice": 108,
+      "original": "1分钟内写出最多首歌词里有“喝”或“drink”的歌，写得最多的队获胜.",
+      "propuesta": "1分钟内写出最多首歌词里有‘喝’字的歌的队伍获胜。"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "equipos",
+      "indice": 109,
+      "original": "能一起唱出最多首人人都会的K歌副歌的队获胜.",
+      "propuesta": "能一起唱出最多首世界杯歌曲副歌的队伍获胜。"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "equipos",
+      "indice": 110,
+      "original": "能说出最多对方队员姓氏的队获胜.",
+      "propuesta": "能说出最多对方队员姓氏的队获胜。"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "equipos",
+      "indice": 112,
+      "original": "有穿搭最贵玩家的队获胜.",
+      "propuesta": "有穿搭最贵玩家的队获胜。"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "equipos",
+      "indice": 113,
+      "original": "第一队按姓氏的英文拼写字母顺序排好队就获胜.",
+      "propuesta": "最先按姓氏的拼音字母顺序排好队的队伍获胜。"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "equipos",
+      "indice": 114,
+      "original": "今晚之前玩过 Wombo Combo 的人举手。",
+      "propuesta": "今晚之前玩过 Wombo Combo 的玩家请举手。举手人数最多的队伍获胜。"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "equipos",
+      "indice": 116,
+      "original": "两队轮流用有创意的方式吐槽对方，不能重复。最先想不出新点子的队伍输掉本轮。",
+      "propuesta": "两队轮流用有创意的方式骂对方，不能重复。最先想不出新点子的队伍输掉本轮。"
     }
   ],
   "siguiente": [
     "non_ios",
-    "equipos",
+    "beber",
     0
   ],
   "paresImpostor": [
