@@ -286,6 +286,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           113
         ]
+      ],
+      "yoNuncaFrases": [
+        [
+          0,
+          119
+        ]
       ]
     },
     "non_ios": {}
@@ -1844,12 +1850,187 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 103,
       "original": "Hai đội lần lượt trêu chọc đối phương một cách sáng tạo, không được lặp lại. Đội đầu tiên cạn ý tưởng thua vòng này.",
       "propuesta": "Hai đội lần lượt chửi đối phương một cách sáng tạo, không được lặp lại. Đội đầu tiên cạn ý tưởng thua vòng này."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 0,
+      "original": "Lần lượt nói 1 việc mình chưa bao giờ làm.",
+      "propuesta": "Lần lượt nói một việc mình chưa bao giờ làm. Ai đã từng làm việc đó thì giơ tay."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 11,
+      "original": "Tôi chưa bao giờ kết thúc bằng việc ăn phở vào giờ mà người khác đã bắt đầu ngày mới.",
+      "propuesta": "Tôi chưa bao giờ đi chơi cả đêm rồi ăn phở sáng vào lúc người khác đã bắt đầu ngày mới."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 14,
+      "original": "Tôi chưa bao giờ chấp nhận cookie mà không có chút ý tưởng nào về những gì tôi đang chấp nhận.",
+      "propuesta": "Tôi chưa bao giờ bấm chấp nhận cookie mà chẳng biết mình vừa đồng ý với cái gì."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 24,
+      "original": "Tôi chưa bao giờ gật đầu trong một cuộc trò chuyện về một chủ đề mà tôi không biết gì cả.",
+      "propuesta": "Tôi chưa bao giờ gật gù trong một cuộc nói chuyện về chủ đề mà mình chẳng biết cái quái gì."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 26,
+      "original": "Tôi chưa bao giờ tăng kích thước phông chữ hoặc lề để làm cho tác phẩm trông dài hơn.",
+      "propuesta": "Tôi chưa bao giờ tăng cỡ chữ hoặc nới lề để bài tập trông dài hơn."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 39,
+      "original": "Tôi chưa bao giờ Google tên mình.",
+      "propuesta": "Tôi chưa bao giờ tìm tên mình trên Google."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 40,
+      "original": "Tôi chưa bao giờ tìm kính khi đeo chúng.",
+      "propuesta": "Tôi chưa bao giờ đi tìm kính khi đang đeo kính."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 46,
+      "original": "Tôi chưa bao giờ đổi tên một contact để giấu danh tính người đó.",
+      "propuesta": "Tôi chưa bao giờ đổi tên một người trong danh bạ để giấu danh tính người đó."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 47,
+      "original": "Tôi chưa bao giờ thay đổi bản nhạc mà người khác đã chơi vì về mặt khách quan, tôi cho rằng bản nhạc của tôi hay hơn.",
+      "propuesta": "Tôi chưa bao giờ đổi nhạc người khác đang bật vì nghĩ nhạc mình khách quan mà nói hay hơn."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 55,
+      "original": "Tôi chưa bao giờ phải ăn món gì đó cực kỳ khốn khổ cho bữa tối vì tôi quá lười nấu nướng.",
+      "propuesta": "Tôi chưa bao giờ ăn tối qua loa đến thảm hại vì lười nấu."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 63,
+      "original": "Tôi chưa bao giờ tranh với người khác để qua đêm với một người.",
+      "propuesta": "Tôi chưa bao giờ thi xem ai tán đổ cùng một người trước."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 72,
+      "original": "Tôi chưa bao giờ đếm xem mình đã qua đêm với bao nhiêu người.",
+      "propuesta": "Tôi chưa bao giờ đếm xem mình đã hôn say đắm bao nhiêu người."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 73,
+      "original": "Tôi chưa bao giờ kể một giai thoại \"không nêu tên\" để cung cấp đủ thông tin để biết rõ tôi đang nói về ai.",
+      "propuesta": "Tôi chưa bao giờ kể chuyện “không nêu tên” nhưng nói đủ chi tiết để ai cũng biết mình đang nói về ai."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 75,
+      "original": "Tôi chưa bao giờ gian lận trong bài kiểm tra và thậm chí sau đó tôi còn bị điểm kém hơn người mà tôi đã gian lận.",
+      "propuesta": "Tôi chưa bao giờ chép bài thi mà vẫn bị điểm thấp hơn người cho mình chép."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 81,
+      "original": "Tôi chưa bao giờ chỉ trích một trọng tài khi chưa xem kỹ trận đấu.",
+      "propuesta": "Tôi chưa bao giờ chửi trọng tài khi chưa nhìn rõ pha bóng."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 85,
+      "original": "Tôi chưa bao giờ giữ được New Year's resolution cả năm.",
+      "propuesta": "Tôi chưa bao giờ thực hiện được mục tiêu đặt ra đầu năm suốt cả năm."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 91,
+      "original": "Tôi chưa bao giờ đi vòng quanh vài lần để tìm chỗ đậu xe vì tôi không trả hai euro.",
+      "propuesta": "Tôi chưa bao giờ chạy lòng vòng tìm chỗ đỗ xe chỉ để khỏi mất 25.000 đồng."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 92,
+      "original": "Tôi chưa bao giờ nợ ít hơn hai euro và tôi thầm hy vọng người kia sẽ quên điều đó.",
+      "propuesta": "Tôi chưa bao giờ nợ ai chưa đến 25.000 đồng rồi âm thầm mong người ta quên."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 93,
+      "original": "Tôi chưa bao giờ bênh Milo hoặc Ovaltine với mức độ quyết liệt khó biện minh.",
+      "propuesta": "Tôi chưa bao giờ bênh Milo hay Ovaltine nhiệt tình đến mức khó hiểu."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 96,
+      "original": "Tôi chưa bao giờ ngừng tập thể dục vì có điều gì đó khiến tôi đau đớn đến mức tôi không còn đau một cách kỳ diệu khi về đến nhà.",
+      "propuesta": "Tôi chưa bao giờ bỏ tập vì bị đau, rồi vừa về đến nhà thì tự nhiên hết đau."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 102,
+      "original": "Tôi chưa bao giờ mong một cặp chia tay để tôi có thể qua đêm với một trong hai.",
+      "propuesta": "Tôi chưa bao giờ mong một cặp chia tay để có cơ hội tán một trong hai."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 109,
+      "original": "Tôi chưa bao giờ nói rằng tôi không thích Giáng sinh và tôi thực sự coi trọng những ngày nghỉ lễ này.",
+      "propuesta": "Tôi chưa bao giờ nói mình không thích Tết rồi lại ăn Tết rất nghiêm túc."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 111,
+      "original": "Tôi chưa bao giờ nói \"như đối tác của tôi đã giải thích\" bởi vì tôi không biết phải thêm gì.",
+      "propuesta": "Tôi chưa bao giờ nói “như bạn em vừa giải thích” vì chẳng biết thêm cái quái gì."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 112,
+      "original": "Tôi chưa bao giờ nói “Tôi đang đến” mà chưa rời khỏi nhà.",
+      "propuesta": "Tôi chưa bao giờ nói “Sắp đến rồi” khi còn chưa ra khỏi nhà."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 118,
+      "original": "Tôi chưa bao giờ nói \"cái điện thoại di động khốn nạn\" khi vấn đề rõ ràng là của tôi.",
+      "propuesta": "Tôi chưa bao giờ chửi “điện thoại như cứt” khi rõ ràng lỗi là do mình."
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    0
+    120
   ]
 }
 <!-- AUDIT-END -->
