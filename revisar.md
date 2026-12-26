@@ -340,6 +340,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           133
         ]
+      ],
+      "preferencias": [
+        [
+          0,
+          154
+        ]
       ]
     }
   },
@@ -7329,11 +7335,508 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 132,
       "original": "Ubani ongase abuke i-porn kakhulu kunabo bonke?",
       "propuesta": "Ubani ongase abuke izithombe zocansi kakhulu kunabo bonke?"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "preferencias",
+      "indice": 2,
+      "original": "Ungakhetha ukuphuza amanzi e-public swimming pool noma ukudla i-croissant ekhishwe emgqonyeni kadoti?",
+      "propuesta": "Ungakhetha ukuphuza amanzi echibi lokubhukuda lomphakathi noma ukudla i-croissant ekhishwe emgqonyeni kadoti?"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "preferencias",
+      "indice": 3,
+      "original": "Ungakhetha ukuphuza i-shot enkinobheni yesisu enoboya noma u-French kiss umuntu ongenamazinyo?",
+      "propuesta": "Ungakhetha ukuphuza i-shot enkabeni enoboya noma ukuqabula ngolimi umuntu ongenamazinyo?"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "preferencias",
+      "indice": 8,
+      "original": "Ungakhetha ukudla i-pet yakho noma i-pet yakho idle wena?",
+      "propuesta": "Ungakhetha ukudla isilwane sakho sasekhaya noma sona sikudle?"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "preferencias",
+      "indice": 10,
+      "original": "Ungakhetha uku-orgasm-a njalo uma umuntu ebuza ukuthi 'Uyaphi?' noma ukuhlanza phezu kwakho njalo uma kudlala ingoma kaShakira?",
+      "propuesta": "Ungakhetha ukufinyelela esiqongweni senjabulo yocansi njalo uma umuntu ebuza ukuthi 'Uyaphi?' noma ukuhlanza phezu kwakho njalo uma kudlala ingoma kaShakira?"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "preferencias",
+      "indice": 11,
+      "original": "Ungakhetha ukucabanga ukuthi umuntu wakho uyaku-cheat-a kanti akakwenzi, noma ukuthi aku-cheat-e ngempela kodwa wena ungazi neze?",
+      "propuesta": "Ungakhetha ukucabanga ukuthi isithandwa sakho siyakukopela kanti asikwenzi, noma sikukopele ngempela kodwa ungazi neze?"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "preferencias",
+      "indice": 12,
+      "original": "Ungakhetha uku-like-a ngephutha isithombe esidala sika-ex wakho noma ukuthumela ngephutha i-nude kwi-work group chat?",
+      "propuesta": "Ungakhetha ukucindezela u-like ngephutha esithombeni esidala sika-ex wakho noma ukuthumela ngephutha isithombe sakho unqunu eqenjini lasemsebenzini ku-WhatsApp?"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "preferencias",
+      "indice": 13,
+      "original": "Ungakhetha ukwenza i-anal sex nembuzi kungazi muntu, noma ungakwenzi kodwa wonke umuntu acabange ukuthi wakwenza? Phakathi kwethu, i-sex yi-sex...",
+      "propuesta": "Ungakhetha ukwenza ucansi lwasendunu nembuzi kungazi muntu, noma ungakwenzi kodwa wonke umuntu acabange ukuthi wakwenza? Phakathi kwethu, ucansi lucansi..."
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "preferencias",
+      "indice": 15,
+      "original": "Ungakhetha ukuvuka e-boot yemoto ungazi ukuthi ufike kanjani lapho noma uvule i-boot yakho uthole umuntu elele phakathi?",
+      "propuesta": "Ungakhetha ukuvuka ebhuthini yemoto ungazi ukuthi ufike kanjani lapho noma uvule ibhuthi yakho uthole umuntu elele phakathi?"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "preferencias",
+      "indice": 18,
+      "original": "Ungakhetha ukuthola ukuthi abazali bakho benza ama-orgy nabantu abangaphezu kuka-10 njalo nge-weekend noma ukuthola ukuthi benza i-BDSM?",
+      "propuesta": "Ungakhetha ukuthola ukuthi abazali bakho benza ucansi lweqembu labantu abangaphezu kwabayishumi njalo ngempelasonto noma ukuthola ukuthi benza i-BDSM?"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "preferencias",
+      "indice": 19,
+      "original": "Ungakhetha umsebenzi okhokha kakhulu ngenxa yama-connection kuphela bese wonke umuntu ekuzonda, noma uzisebenze uze ufe usindisa izingane cishe mahhala futhi ungatholi recognition?",
+      "propuesta": "Ungakhetha umsebenzi okhokha kakhulu ngenxa yokwazi abantu abafanele kuphela bese wonke umuntu ekuzonda, noma uzikhandle kuze kube sekufeni usindisa izingane cishe mahhala futhi umsebenzi wakho unganconywa?"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "preferencias",
+      "indice": 20,
+      "original": "Kwi-zombie apocalypse, ungakhetha ukuthi ama-zombie abulawe kuphela ngokuwakhotha izindlebe, noma akushiye uma uwa-masturbate-a?",
+      "propuesta": "Uma umhlaba ugcwala ama-zombie, ungakhetha ukuthi abulawe kuphela ngokuwakhotha izindlebe, noma akushiye uma uwashaya indlwabu?"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "preferencias",
+      "indice": 21,
+      "original": "Ungakhetha uku-constipate-a unyaka owodwa noma ukuba ne-diarrhoea unyaka owodwa?",
+      "propuesta": "Ungakhetha ukuqunjelwa unyaka owodwa noma ukuhanjiswa yisisu unyaka owodwa?"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "preferencias",
+      "indice": 22,
+      "original": "Ungakhetha ukuphuthelwa i-penalty yokugcina kwi-World Cup final noma ukusebenza utshela izingane ezincane ukuthi umlingiswa wazo wobuntwana eziwuthandayo akayena real?",
+      "propuesta": "Ungakhetha ukuphuthelwa i-penalty yokugcina kowamanqamu eNdebeni Yomhlaba noma ukusebenza utshela izingane ezincane ukuthi uFather Christmas akekho?"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "preferencias",
+      "indice": 24,
+      "original": "Ungakhetha ukuwina imali eshintsha impilo noma umngani wakho omkhulu awine ephindwe ka-20?",
+      "propuesta": "Ungakhetha ukuwina u-R650 000 noma umngani wakho omkhulu awine u-R13 000 000?"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "preferencias",
+      "indice": 26,
+      "original": "Ungakhetha ukumemeza 'Waka Waka' njalo uma u-orgasm-a noma uku-orgasm-a njalo uma kudlala uShakira?",
+      "propuesta": "Ungakhetha ukumemeza 'Waka Waka' njalo uma ufinyelela esiqongweni senjabulo yocansi noma ufinyelele kuso njalo uma kudlala uShakira?"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "preferencias",
+      "indice": 28,
+      "original": "Ungakhetha ukubhala zonke izivivinyo zakho zase-high school futhi noma ukuqala kabusha i-lockdown yobhubhane kusukela ngosuku lokuqala?",
+      "propuesta": "Ungakhetha ukuphinda zonke izivivinyo zakho zasesikoleni samabanga aphezulu noma ukuqala kabusha ukuvalelwa ekhaya ngesikhathi sobhubhane kusukela ngosuku lokuqala?"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "preferencias",
+      "indice": 30,
+      "original": "Ungakhetha ukuya kudokotela wamazinyo njalo ngesonto noma ku-proctologist njalo ngenyanga?",
+      "propuesta": "Ungakhetha ukuya kudokotela wamazinyo njalo ngesonto noma kudokotela wezifo zendunu njalo ngenyanga?"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "preferencias",
+      "indice": 31,
+      "original": "Ungakhetha ukubizwa ngo-Adolf Hitler noma ukuba nobuso bakhe, moustache nayo?",
+      "propuesta": "Ungakhetha ukubizwa ngo-Adolf Hitler noma ukuba nobuso bakhe kuhlanganise namadevu?"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "preferencias",
+      "indice": 34,
+      "original": "Ungakhetha ukukhala njalo uma u-orgasm-a noma uku-orgasm-a njalo uma ukhala?",
+      "propuesta": "Ungakhetha ukukhala njalo uma ufinyelela esiqongweni senjabulo yocansi noma ufinyelele kuso njalo uma ukhala?"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "preferencias",
+      "indice": 36,
+      "original": "Ungakhetha ukubulala ama-panda okugcina kungazi muntu noma i-boss yakho ikuhlazise phambi kozakwenu nsuku zonke?",
+      "propuesta": "Ungakhetha ukubulala ama-panda okugcina kungazi muntu noma umphathi wakho akuhlazise phambi kozakwenu nsuku zonke?"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "preferencias",
+      "indice": 38,
+      "original": "Ungakhetha ukuchama i-grape noma ukukaka i-pineapple?",
+      "propuesta": "Ungakhetha ukuchama igilebhisi noma ukukaka uphayinaphu?"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "preferencias",
+      "indice": 41,
+      "original": "Ungakhetha ukufa uyi-virgin noma ukwenza ucansi okokuqala ngosuku olwandulela ukufa kwakho bese uqaphela ukuthi uchithe impilo yakho yonke?",
+      "propuesta": "Ungakhetha ukufa ungakaze uye ocansini noma ukuya ocansini okokuqala ngosuku olwandulela ukufa kwakho bese uqaphela ukuthi uchithe impilo yakho yonke?"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "preferencias",
+      "indice": 45,
+      "original": "Ungakhetha ukungagezi futhi impilo yakho yonke noma ukungaphinde u-masturbate-e?",
+      "propuesta": "Ungakhetha ukungaphinde ugeze impilo yakho yonke noma ukungaphinde uzishaye indlwabu?"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "preferencias",
+      "indice": 51,
+      "original": "Ungakhetha ukungaphinde uye eholidini noma ukulalela i-political speech yehora elilodwa njalo ekuseni?",
+      "propuesta": "Ungakhetha ukungaphinde uye eholidini noma ukulalela inkulumo kaFidel Castro yehora elilodwa njalo ekuseni?"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "preferencias",
+      "indice": 52,
+      "original": "Ungakhetha ukungaphinde uphuze utshwala noma ukufika udakiwe kuyo yonke i-job interview impilo yakho yonke?",
+      "propuesta": "Ungakhetha ukungaphinde uphuze utshwala noma ukufika udakiwe kuyo yonke inhlolokhono yomsebenzi impilo yakho yonke?"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "preferencias",
+      "indice": 56,
+      "original": "Ungakhetha ukunyathela i-syringe phezu kwenqwaba ye-crack noma ukuchitha isonto esakhiweni esilahliwe esihlala abantu ngokungekho emthethweni?",
+      "propuesta": "Ungakhetha ukunyathela umjovo phezu kwenqwaba ye-crack noma ukuchitha isonto esakhiweni esilahliwe esihlala abantu ngokungekho emthethweni?"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "preferencias",
+      "indice": 57,
+      "original": "Ungathanda ukulala amahora ayisishiyagalombili emizuzwini eyishumi, kodwa uvuke umemeza \"Ngiyi-toaster!\" ungami imizuzu engamashumi amathathu ezayo, noma awudingi ukulala, kodwa kufanele ulale unganyakazi njenge-mannequin amahora amabili nsuku zonke?",
+      "propuesta": "Ungakhetha ukulala amahora ayisishiyagalombili emizuzwini eyishumi kodwa uvuke umemeza 'Ngiyi-toaster!' imizuzu engamashumi amathathu ungami, noma ungadingi ukulala kodwa uphoqwe ukuma unganyakazi njengonodoli wasesitolo amahora amabili nsuku zonke?"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "preferencias",
+      "indice": 59,
+      "original": "Ukukwazi ukubuyela emuva imizuzu emihlanu kanye ngosuku, kodwa inkukhu ikuxoshe amahora angu-24 alandelayo, noma ukwazi ukumisa isikhathi imizuzu emihlanu ngosuku, kodwa ushiywe ungenalutho nhlobo izinwele zenza kanjalo?",
+      "propuesta": "Ungakhetha ukubuyela emuva imizuzu emihlanu ngesikhathi kanye ngosuku kodwa inkukhu ikuxoshe amahora angu-24 alandelayo, noma ukumisa isikhathi imizuzu emihlanu ngosuku kodwa ulahlekelwe yibo bonke uboya bomzimba njalo uma wenza kanjalo?"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "preferencias",
+      "indice": 60,
+      "original": "Ukukwazi ukundiza, kodwa kuphela ngesivinini somuntu ohambayo, noma ukukwazi teleport, kodwa njalo avele egqoke njengenkukhu?",
+      "propuesta": "Ungakhetha ukundiza ngesivinini somuntu ohambayo kuphela noma ukunyamalala uvele kwenye indawo kodwa uhlale ufika ugqoke njengenkukhu?"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "preferencias",
+      "indice": 64,
+      "original": "Ungakhetha ukuthi yonke i-message oyithumelayo ikopishwe kumuntu wakho, noma ikusasa losuku lwakho lincike nsuku zonke ku-hamster enquma ukuthi usuku luzoba luhle noma lubi?",
+      "propuesta": "Ungakhetha ukuthi yonke imiyalezo oyithumela ku-WhatsApp ikopishwe esithandweni sakho, noma ikusasa losuku lwakho lincike ku-hamster enquma ukuthi usuku luzoba luhle noma lubi?"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "preferencias",
+      "indice": 66,
+      "original": "Ungakhetha ukuthi njalo uma i-boss yakho iya e-toilet kufanele uyokhuluma nayo, noma umsebenzi wakho kube ukushintsha i-nappy yayo ngemva kwama-sumo fight?",
+      "propuesta": "Ungakhetha ukuthi njalo uma umphathi wakho eya endlini yangasese kufanele uyokhuluma naye, noma umsebenzi wakho kube ukushintsha inabukeni lakhe ngemva kwemincintiswano ye-sumo?"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "preferencias",
+      "indice": 68,
+      "original": "Ungakhetha umholi wezwe olandelayo abe i-religious extremist noma iqembu lesizwe lebhola lingaphinde lingene kwi-World Cup?",
+      "propuesta": "Ungakhetha umholi wezwe olandelayo abe ngumuntu oweqisayo ngokwenkolo noma iBafana Bafana ingaphinde ingene eNdebeni Yomhlaba?"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "preferencias",
+      "indice": 69,
+      "original": "Ungakhetha ukuthi ama-shopping channel abe ukuphela kwe-entertainment emhlabeni noma i-heavy metal idlale nge-volume ephezulu kuyo yonke indawo yomphakathi?",
+      "propuesta": "Ungakhetha ukuthi izinhlelo zokuthenga kumabonakude zibe ukuphela kokuzilibazisa emhlabeni noma i-heavy metal idlale phezulu kakhulu kuyo yonke indawo yomphakathi?"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "preferencias",
+      "indice": 72,
+      "original": "Ungakhetha i-museum edumile ivule i-exhibition ngempilo yakho yonke yothando noma ulale ngaphakathi kwe-rubbish truck inyanga yonke?",
+      "propuesta": "Ungakhetha ukuthi i-Iziko South African National Gallery ivule umbukiso wempilo yakho yonke yothando noma ulale ngaphakathi kweloli likadoti inyanga yonke?"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "preferencias",
+      "indice": 73,
+      "original": "Ungakhetha njalo ulayini ohamba kancane kakhulu noma uhlale uthola i-toilet igcwele uma uyidinga?",
+      "propuesta": "Ungakhetha uhlale ukhetha ulayini ohamba kancane kunayo yonke noma uhlale uthola indlu yangasese inomuntu uma uyidinga?"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "preferencias",
+      "indice": 74,
+      "original": "Ungakhetha ukuphuza amanzi kuphela noma zonke iziphuzo zakho zibe ne-drop eyodwa yomchamo?",
+      "propuesta": "Ungakhetha ukuphuza amanzi kuphela noma zonke iziphuzo zakho zibe neconsi elilodwa lomchamo?"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "preferencias",
+      "indice": 80,
+      "original": "Ungakhetha bonke oxhumana nabo kwi-messaging app bathole i-notification njalo uma ukaka noma njalo uma wenza ucansi?",
+      "propuesta": "Ungakhetha bonke abantu onabo ku-WhatsApp bathole isaziso njalo uma ukaka noma njalo uma uya ocansini?"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "preferencias",
+      "indice": 81,
+      "original": "Ungakhetha ingane yakho ibe i-porn star noma kudingeke uyitshele ukuthi wena wake waba yona?",
+      "propuesta": "Ungakhetha ingane yakho ibe yisihlabani samafilimu ocansi lapho isikhulile noma kudingeke uyitshele ukuthi wena wake waba yiso?"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "preferencias",
+      "indice": 82,
+      "original": "Ungakhetha umama wakho abhale ama-erotic story wena ungumlingiswa oyinhloko noma abakhwe bakho bagcine i-painting yakho unqunu e-dining room yabo?",
+      "propuesta": "Ungakhetha umama wakho abhale izindaba zothando olushisayo wena ungumlingiswa oyinhloko noma abakhwe bakho bagcine umdwebo wakho unqunu endlini yabo yokudlela?"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "preferencias",
+      "indice": 83,
+      "original": "Ungakhetha umama wakho akuhambise nge-leash noma akuphathe ezingalweni zakhe njalo?",
+      "propuesta": "Ungakhetha umama wakho akuhambise ngentambo njengenja noma akuphathe ezingalweni zakhe njalo?"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "preferencias",
+      "indice": 84,
+      "original": "Ungakhetha umngani wakho omkhulu abe ne-threesome nomuntu wakho nomunye wabazali bakho, noma akuscam-e nge-company enayiqala ndawonye akushiye ungenamali?",
+      "propuesta": "Ungakhetha umngani wakho omkhulu aye ocansini nesithandwa sakho kanye nomunye wabazali bakho ngesikhathi esisodwa, noma akuqole ngenkampani enayiqala ndawonye akushiye ungenamali?"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "preferencias",
+      "indice": 85,
+      "original": "Ungakhetha i-boss yakho entsha ibe u-ex okuzondayo noma umuntu owawumhlukumeza esikoleni naye okuzondayo?",
+      "propuesta": "Ungakhetha umphathi wakho omusha kube u-ex okuzondayo noma umuntu owawumhlukumeza esikoleni naye okuzondayo?"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "preferencias",
+      "indice": 90,
+      "original": "Ungakhetha umuntu wakho afake isikhwama ekhanda lakho njalo uma nenza ucansi noma akunike i-performance review ngemva kwalokho?",
+      "propuesta": "Ungakhetha umuntu wakho afake isikhwama ekhanda lakho njalo uma nenza ucansi noma ahlaziye indlela owenze ngayo ngemva kwalokho?"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "preferencias",
+      "indice": 91,
+      "original": "Ungakhetha umuntu wakho agcine i-tattoo yegama lika-ex wakhe enqabe ukuyisusa, noma abe obsessed ngokwenza wena u-tattoo-e igama lakhe?",
+      "propuesta": "Ungakhetha umuntu wakho agcine i-tattoo yegama lika-ex wakhe enqabe ukuyisusa noma aphikelele ngokweqile ukuthi uzidwebe igama lakhe?"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "preferencias",
+      "indice": 92,
+      "original": "Ungakhetha umuntu wakho abe ne-lover eyodwa ayithandayo noma abe nama-lover amaningi, AMANINGI angawathandi?",
+      "propuesta": "Ungakhetha isithandwa sakho sibe nomuntu oyedwa esithandana naye ngempela noma sibe nezithandani eziningi, EZININGI esingazithandi?"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "preferencias",
+      "indice": 93,
+      "original": "Ungathanda ukuba nesakho isithunzi sizame ukukubulala kathathu ngosuku, noma uhlushwa yi-testicular torsion ngokwakho?",
+      "propuesta": "Ungakhetha isithunzi sakho sizame ukukubulala kathathu ngosuku noma isende lakho lizisonte?"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "preferencias",
+      "indice": 94,
+      "original": "Ungakhetha ama-fart akho azwakale njenge-horn yemoto noma wenze i-Tarzan yell njalo uma uchama?",
+      "propuesta": "Ungakhetha ukuphuma komoya kwakho kuzwakale njengophondo lwemoto noma umemeze njengoTarzan njalo uma uchama?"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "preferencias",
+      "indice": 100,
+      "original": "Ungakhetha ukudating-a umakhelwane wakho ongakhangi kakhulu kodwa ogeza futhi onemoto, noma ukuchitha isigamu sosuku uhamba uyobona uthando lwempilo yakho?",
+      "propuesta": "Ungakhetha ukuthandana nomakhelwane ongakhangi kakhulu kodwa ogeza futhi onemoto, noma uthathe amabhasi amabili, i-metro nesitimela uyobona uthando lwempilo yakho?"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "preferencias",
+      "indice": 101,
+      "original": "Ungakhetha ukuchitha izinyanga ezi-6 ejele noma uvumele i-security guard yobulili obufanayo nawe yenze ucansi nawe bese uphuma ngalolo suku?",
+      "propuesta": "Ungakhetha ukuchitha izinyanga eziyisithupha ejele noma uvumele unogada wobulili obufanayo nawe enze ucansi nawe bese uphuma ngalolo suku?"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "preferencias",
+      "indice": 103,
+      "original": "Ungakhetha ukuzizwa ubhekiwe njalo uma usebenzisa i-toilet noma njalo uma u-masturbate-a?",
+      "propuesta": "Ungakhetha ukuzizwa ubhekiwe njalo uma uya endlini yangasese noma njalo uma uzishaya indlwabu?"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "preferencias",
+      "indice": 105,
+      "original": "Ungakhetha ukuba yisisebenzi se-millionaire enomusa noma ukuba umuntu womuntu oyi-asshole ephelele?",
+      "propuesta": "Ungakhetha ukuba yisigqila sikasozigidi onomusa noma ukuba yisithandwa somuntu oyisicefe esibi kakhulu?"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "preferencias",
+      "indice": 108,
+      "original": "Ungakhetha ukuba ubuso be-anti-vaccine campaign noma be-campaign ephika i-climate change?",
+      "propuesta": "Ungakhetha ukuba ubuso bomkhankaso wokulwa nemigomo yokugoma noma womkhankaso ophika ukuguquka kwesimo sezulu?"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "preferencias",
+      "indice": 109,
+      "original": "Ungakhetha ukuba umuntu wonke umuntu amzondayo emsebenzini kodwa oqhubeka e-promote-wa, noma umuntu wonke umuntu amthandayo kodwa ongakaze athuthuke?",
+      "propuesta": "Ungakhetha ukuba umuntu wonke umuntu amzondayo emsebenzini kodwa oqhubeka ekhushulelwa ezikhundleni, noma umuntu wonke umuntu amthandayo kodwa ongakaze athuthuke?"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "preferencias",
+      "indice": 110,
+      "original": "Ungakhetha ukuba average emsebenzini wakho noma average njenge-lover?",
+      "propuesta": "Ungakhetha ukungabi nekhono elitheni emsebenzini wakho noma ekuthandaneni?"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "preferencias",
+      "indice": 111,
+      "original": "Ungakhetha ukuba racist noma homophobic?",
+      "propuesta": "Ungakhetha ukubandlulula ngokobuhlanga noma ukuzonda abantu abathandana nabobulili obufanayo?"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "preferencias",
+      "indice": 112,
+      "original": "Ungakhetha ukuba umculi brilliant obhujiswe ngokuphelele yizidakamizwa noma umculi average onempilo ephelele?",
+      "propuesta": "Ungakhetha ukuba umculi onekhono elimangalisayo obhujiswe yizidakamizwa noma umculi ongavelele onempilo enhle kakhulu?"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "preferencias",
+      "indice": 113,
+      "original": "Ungakhetha ukuba umholi we-cult noma i-boss ye-drug cartel? Chaza impendulo yakho",
+      "propuesta": "Ungakhetha ukuba umholi wehlelo lenkolo noma umphathi weqembu labashushumbisi bezidakamizwa? Chaza impendulo yakho"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "preferencias",
+      "indice": 114,
+      "original": "Ungakhetha ukuba i-suppository noma i-toilet brush?",
+      "propuesta": "Ungakhetha ukuba umuthi ofakwa endunu noma ibhulashi lasendlini yangasese?"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "preferencias",
+      "indice": 117,
+      "original": "Ungakhetha ukuba i-virgin impilo yakho yonke noma ukuba ne-cancer?",
+      "propuesta": "Ungakhetha ukungayi ocansini impilo yakho yonke noma ukuba nomdlavuza?"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "preferencias",
+      "indice": 120,
+      "original": "Ungakhetha ukusula izinqe ngamaqabunga ezihlahla kuphela noma ukubuka amahora ayi-10 ama-show e-celebrity gossip njalo ngesonto?",
+      "propuesta": "Ungakhetha ukusula izinqe ngamaqabunga ezihlahla kuphela noma ukubuka amahora ayishumi ezinhlelo zamahlebezi ngosaziwayo njalo ngesonto?"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "preferencias",
+      "indice": 122,
+      "original": "Ungakhetha ukuthatha amahora ama-3 uku-orgasm-a noma ukuqeda ngemizuzwana engu-40?",
+      "propuesta": "Ungakhetha ukuthatha amahora amathathu ukufinyelela esiqongweni senjabulo yocansi noma ukuqeda ngemizuzwana engu-40?"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "preferencias",
+      "indice": 129,
+      "original": "Ungakhetha ukulala njalo ebusuku nomiyane o-buzz-a endlebeni noma ukuzwa 'Baby Shark' ngemuva njalo uma umuntu ekhuluma nawe?",
+      "propuesta": "Ungakhetha ukulala njalo ebusuku nomiyane ovungama endlebeni noma ukuzwa 'Baby Shark' ngemuva njalo uma umuntu ekhuluma nawe?"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "preferencias",
+      "indice": 130,
+      "original": "Ingabe kufanele ukhulume kuphela ngokusebenzisa izaga eziqanjiwe noma ukuba zonke izingxoxo zakho ziphele ngokuziphatha okungenangqondo?",
+      "propuesta": "Ungakhetha ukukhuluma ngezaga oziqambile kuphela noma ukuthi zonke izingxoxo zakho ziphele ngesifundo esingenangqondo?"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "preferencias",
+      "indice": 134,
+      "original": "Ungakhetha ukukhuluma njalo nge-hand puppet noma ukuba ne-silicone sex doll kuphela njengomuntu wakho?",
+      "propuesta": "Ungakhetha ukukhuluma njalo usebenzisa unodoli wesandla noma ukuba nonodoli wocansi we-silicone kuphela njengesithandwa sakho?"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "preferencias",
+      "indice": 136,
+      "original": "Ungakhetha ukuba ne-beetle enkulu ezungeza wena njengeNyanga njalo noma ukukhipha okhiye bendlu yakho endunu yehhashi njalo uma ufuna ukuphuma?",
+      "propuesta": "Ungakhetha inyosi enkulu ikuzungeze njengeNyanga njalo noma ukukhipha okhiye bendlu yakho endunu yehhashi njalo uma ufuna ukuphuma?"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "preferencias",
+      "indice": 140,
+      "original": "Ungakhetha relationship egcwele trust kodwa engena excitement, noma relationship enothando olushisayo kodwa engena trust?",
+      "propuesta": "Ungakhetha ubudlelwano obugcwele ukwethembana kodwa obungenayo injabulo, noma obugcwele inkanuko kodwa obungenakho ukwethembana?"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "preferencias",
+      "indice": 143,
+      "original": "Ungakhetha ukuba ne-pubic hair esikhundleni samazinyo noma amazinyo esikhundleni se-pubic hair?",
+      "propuesta": "Ungakhetha ukuba nezinwele zasezithweni zangasese esikhundleni samazinyo noma amazinyo esikhundleni salezo zinwele?"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "preferencias",
+      "indice": 145,
+      "original": "Unesikweletu okufanele usikhokhe. Ungakhetha ukuboleka imali kuma-mafia noma ukuthumba umuntu omaziyo ufune i-ransom?",
+      "propuesta": "Unesikweletu okufanele usikhokhe. Ungakhetha ukuboleka imali ezigilamkhubeni noma ukuthumba umuntu omaziyo ufune imali yokumkhulula?"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "preferencias",
+      "indice": 146,
+      "original": "Ungakhetha ukusebenza uhlanza ama-toilet asejele unyaka wonke noma ukuchitha izinyanga ezi-3 e-psychiatric hospital ngephutha?",
+      "propuesta": "Ungakhetha ukusebenza uhlanza izindlu zangasese zasejele unyaka wonke noma ukuvalelwa esibhedlela sabagula ngengqondo ngephutha izinyanga ezintathu?"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "preferencias",
+      "indice": 152,
+      "original": "Ungakhetha ukuphila emhlabeni ongena porn noma emhlabeni lapho i-The Purge yenzeka kanye ngonyaka?",
+      "propuesta": "Ungakhetha ukuphila emhlabeni ongenazo izithombe zocansi noma emhlabeni lapho i-The Purge yenzeka kanye ngonyaka?"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "preferencias",
+      "indice": 153,
+      "original": "Ungakhetha ukuhlanza njalo uma uvuka noma ukuba ne-incontinence?",
+      "propuesta": "Ungakhetha ukuhlanza njalo uma uvuka noma ukungakwazi ukubamba umchamo?"
     }
   ],
   "siguiente": [
     "non_ios",
-    "preferencias",
+    "verdades",
     0
   ]
 }
