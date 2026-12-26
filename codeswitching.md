@@ -3742,3 +3742,7 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 ### Uigur (`ug`)
 
 - Revisar inserciones inglesas `slow motion`, `DM`, `Story`, `selfie`, `crush`, `push-up`, `squat`, `burpee`, `bartender`, `outfit`, `gymbro`, `piercing`, `relay`, `App`, `Notes`; usar formas naturales uigures o préstamos asentados según contexto. Revisar fragmentos cirílicos dentro de escritura árabe (p. ej. `ئاچып`). Conservar siglas, nombres de productos y títulos reconocibles cuando corresponda.
+
+### Ucraniano (`uk`)
+
+- Conservar préstamos juveniles asentados: `лайк`, `сторіс`, `селфі`, `краш`, `стріп-покер`, `френдзона`, `стрім`, `берпі`, `фристайл`, `лук`, etc. No confundir un préstamo asentado con una traducción incompleta. `bottle flip` puede requerir aclaración funcional; los nombres propios, siglas, letras de títulos y marcas son válidos.
