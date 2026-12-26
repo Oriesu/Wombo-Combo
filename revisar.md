@@ -290,6 +290,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           251
         ]
+      ],
+      "equipos": [
+        [
+          0,
+          113
+        ]
       ]
     },
     "non_ios": {}
@@ -3332,11 +3338,53 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 246,
       "original": "Wena no---- yenzani i-fashion show. Owenza kabi kakhulu wenza inselelo ekhethwa yiqembu",
       "propuesta": "Wena no---- yenzani umbukiso wemfashini. Owenza kabi kakhulu wenza inselelo ekhethwa yiqembu"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "equipos",
+      "indice": 62,
+      "original": "Iqembu elinama-piercing amaningi liyawina.",
+      "propuesta": "Iqembu elinobucwebe obufakwe ezimbotsheni zomzimba obuningi liyawina."
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "equipos",
+      "indice": 65,
+      "original": "Iqembu elinabadlali abaningi abafake izibuko noma amalensi okuxhumana liyahlulwa.",
+      "propuesta": "Iqembu elinabadlali abaningi abafake izibuko noma amalensi afakwa emehlweni liyahlulwa."
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "equipos",
+      "indice": 69,
+      "original": "Elinye iqembu libhala izingoma ezinhlanu. ----, khetha ilungu leqembu lakho elizohaya imiculo yalezo zingoma lithi «hawu» njengomdlwane. Unemizuzu emibili yokuqagela zonke. Uma uziqagela zonke, kuhlulwa elinye iqembu. Uma kungenjalo, kuhlulwa elakho.",
+      "propuesta": "Elinye iqembu libhala izingoma ezinhlanu. ----, khetha ilungu leqembu lakho elizohaya imiculo yalezo zingoma likhonkothe lithi «hawu» njengomdlwane. Unemizuzu emibili yokuqagela zonke. Uma uziqagela zonke, kuhlulwa elinye iqembu. Uma kungenjalo, kuhlulwa elakho."
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "equipos",
+      "indice": 91,
+      "original": "Iqembu elinama-lighter amaningi liyawina.",
+      "propuesta": "Iqembu elinezinto zokukhanyisa ugwayi eziningi liyawina."
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "equipos",
+      "indice": 93,
+      "original": "Iqembu elicula 'Happy Birthday' ngendlela ehamba kancane futhi ene-drama kakhulu liyawina.",
+      "propuesta": "Iqembu elicula 'Happy Birthday' kancane kunawo wonke futhi ngokweqisa imizwa liyawina."
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "equipos",
+      "indice": 97,
+      "original": "Iqembu elicula ndawonye amakhorasi amaningi kakhulu ezingoma zephathi ezaziwayo kule ndawo liyawina.",
+      "propuesta": "Iqembu elikwazi ukucula ndawonye izimpinda eziningi kakhulu zezingoma zeNdebe Yomhlaba liyawina."
     }
   ],
   "siguiente": [
     "ios",
-    "equipos",
+    "yoNuncaFrases",
     0
   ]
 }
