@@ -256,7 +256,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          79
+          159
         ]
       ]
     },
@@ -556,12 +556,110 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 75,
       "original": "Sọ ọ̀nà mẹ́ta láti máa fa ẹnikan sẹ́yìn",
       "propuesta": "Sọ ọ̀nà mẹ́ta láti máa sọ pé o máa ṣe ohun kan fún ẹnikan lẹ́yìn náà, kí o má ṣe é"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "challenges123",
+      "indice": 92,
+      "original": "Sọ ọ̀nà mẹ́ta láti mọ ẹni tó ní èrò òṣèlú tó le gan-an",
+      "propuesta": "Sọ ọ̀nà mẹ́ta láti mọ ẹni tó ń tẹ̀lé èrò òṣèlú apá ọ̀tún tó le gan-an"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "challenges123",
+      "indice": 93,
+      "original": "Sọ ọ̀nà mẹ́ta láti mọ alárinká ìfẹ́",
+      "propuesta": "Sọ àmì mẹ́ta láti mọ fuckboy tàbí ọkùnrin tó ń lé obìnrin káàkiri"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "challenges123",
+      "indice": 97,
+      "original": "Sọ ohun mẹ́ta tí olùtà ohun mímu lè sọ nígbà tó ń fún ẹnikan ní bíà",
+      "propuesta": "Sọ gbólóhùn mẹ́ta tí ẹni tó mọ bí a ṣe ń bá ènìyàn ṣeré ìfẹ́ máa ń sọ"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "challenges123",
+      "indice": 105,
+      "original": "Sọ ibi mẹ́ta tí o máa fi ẹ̀yà ìbímọ rẹ sí lálẹ́ yìí",
+      "propuesta": "Sọ ibi mẹ́ta tí o máa fi kòfẹ́ rẹ sí lálẹ́ yìí"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "challenges123",
+      "indice": 115,
+      "original": "Sọ àkókò mẹ́ta tí o máa jẹ́ kí ẹni tí o bá pàdé san owó",
+      "propuesta": "Sọ ìgbà mẹ́ta tí o ti jẹ́ kí ẹni tí o bá lọ sí date san owó"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "challenges123",
+      "indice": 128,
+      "original": "Sọ ìdí mẹ́ta tí o fi lè ní ìṣòro ẹ̀jẹ̀ ní ihò ìdí",
+      "propuesta": "Sọ ìdí mẹ́ta tí o fi lè ní jẹ̀díjẹ̀dí tó ń kan ihò ìdí"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "challenges123",
+      "indice": 137,
+      "original": "Sọ oúnjẹ mẹ́ta tí o máa ń ṣe tí olùdánilẹ́kọ̀ọ́ onjẹ olókìkí kan yóò tutọ̀ síta",
+      "propuesta": "Sọ oúnjẹ mẹ́ta tí o máa ń ṣe tí Gordon Ramsay yóò tutọ̀ síta"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "challenges123",
+      "indice": 146,
+      "original": "Sọ ìdí mẹ́ta láti pa fọ́tò ẹni tí o ti yapa pẹ̀lú mọ́",
+      "propuesta": "Sọ ìdí mẹ́ta tí o fi lè má pa àwọn fọ́tò ìwọ àti ex rẹ rẹ́"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "challenges123",
+      "indice": 147,
+      "original": "Sọ ìdí mẹ́ta láti má lá ọmú ẹnikan",
+      "propuesta": "Sọ ìdí mẹ́ta láti má lá orí ọmú ẹnikan"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "challenges123",
+      "indice": 148,
+      "original": "Sọ ìdí mẹ́ta láti fi ìtàn Instagram rẹ pamọ́ fún ẹnikan",
+      "propuesta": "Sọ ìdí mẹ́ta láti fi àwọn story Instagram rẹ pamọ́ fún ẹnikan"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "challenges123",
+      "indice": 149,
+      "original": "Sọ ìdí mẹ́ta láti run ọwọ́ rẹ lẹ́yìn tí o bá yọ ìdí rẹ",
+      "propuesta": "Sọ ìdí mẹ́ta láti gbóòórùn ọwọ́ rẹ lẹ́yìn tí o bá ha ìdí rẹ"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "Sọ ìdí mẹ́ta láti kọjá sí ẹ̀gbẹ́ kejì òpópónà",
+      "propuesta": "Sọ ìdí mẹ́ta tí o fi lè bá ẹni tó jẹ́ akọ tàbí abo bí ìwọ ṣe rí ṣeré ìfẹ́"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "challenges123",
+      "indice": 158,
+      "original": "Sọ àmì ìkìlọ̀ mẹ́ta tí o máa wò nígbà tí o ṣẹ̀ṣẹ̀ ń mọ ẹnikan",
+      "propuesta": "Sọ red flag mẹ́ta nígbà tí o ṣẹ̀ṣẹ̀ ń mọ ẹnikan"
+    },
+    {
+      "ruta": "ios/game_data_yo.json",
+      "lista": "challenges123",
+      "indice": 159,
+      "original": "Sọ òfin pàtàkì mẹ́ta fún ìbáṣepọ̀ ọ̀rẹ́ tí ó ní ìbálòpọ̀ láìjẹ́ olólùfẹ́",
+      "propuesta": "Sọ òfin pàtàkì mẹ́ta tó lè mú kí ìbáṣepọ̀ ọ̀rẹ́ tí wọ́n ń bálòpọ̀ láìjẹ́ olólùfẹ́ ṣiṣẹ́ dáadáa"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    80
+    160
   ]
 }
 <!-- AUDIT-END -->
