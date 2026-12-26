@@ -1,0 +1,73 @@
+{
+  "@@locale": "ii",
+  "achievementDescription_wombo_combo_bottoms_up": "ꎧꅝꌠꅇꂷꋍꂷꋌꇫꅐꇁ。",
+  "achievementDescription_wombo_combo_rulebook": "ꄹꏦꋍꑵꋍꑵꃅꇫꅐꇁ",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo：ꎧꅝꌦ",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo ꏦꃤꄯꒉ",
+  "boardModeNormal": "ꎃꐚ",
+  "boardModeWithAlcohol": "ꎧꅝꄟ",
+  "cellRuleTitle": "ꏦꃤ",
+  "cheers": "ꎧꅝ 🍻",
+  "communistRoundContent": "ꋯꁦꉪꏦꈩꀜꋍꈭ ☭，ꈩꀜꊿꋍꂷꎧꅝꎭꆏ，ꊿꈀꐥꎧꅝ。",
+  "communistRoundTitle": "ꋯꁦꉪꏦꈩꀜꋍꈭ！",
+  "drinkActionTitle": "ꅝ",
+  "drinkForEachMissing": "ꋍꀋꁧꆏꅝ",
+  "drinkingRules": "ꎧꅝꏦꃤ",
+  "drinksHidalgos": "{count, plural, =1{ꎧꀞꍗ 1ꆤꅝ} other{ꎧꀞꍗ {count}ꆤꅝ}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{ꎧꁠꆤ 1ꆤꅝ} other{ꎧꁠꆤ {count}ꆤꅝ}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "ꎧꅝ！",
+  "everyoneDrinks": "ꊿꈀꐥꌠꐯꇯꅝ！",
+  "everyoneFinishesDrink": "ꊿꈀꐥꌠꎧꅝꒉꅝꌐ！",
+  "frikiQuestionPenalty": "ꊿꇫꉘꀋꇉꅀꀱꌊꇫꅝꌠꆏ，ꊨꏦꎧꅝꌐꀐ",
+  "hidalgoCount": "{count, plural, =1{ꀞꍗ 1ꆤ} other{ꀞꍗ {count}ꆤ}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "ꂽꈧꌠꎭꌠꎧꅝ",
+  "preferenceExplanation": "ꊿꈀꐥꌠꃅꅇꀱ，ꀉꁁꁥꌠꅝ",
+  "selectedPlayerDrinks": "ꊿꌋꌊꈧꌠꅝ",
+  "sipCount": "{count, plural, =1{ꁠꆤ 1ꆤ} other{ꁠꆤ {count}ꆤ}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "ꊿꌤꋌꐘꃅꋺꅀꊿꑠꃅꊿꌌꊝꋺꈧꌠꎧꅝ！🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{ꊋꄉ ꎧꀞꍗ 1ꆤꌞ} other{ꊋꄉ ꎧꀞꍗ {count}ꆤꌞ}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{ꊋꄉ ꎧꁠꆤ 1ꆤꌞ} other{ꊋꄉ ꎧꁠꆤ {count}ꆤꌞ}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rouletteModeShots": "ꎧꌺ"
+}

@@ -3470,11 +3470,7 @@
     "case": "diaspora_generic",
     "note": "Italian diaspora uses the generic Italian ARB and JSON by normal fallback, with no explicit route."
   },
-  "game_languages_without_arb": [
-    "dv",
-    "ii",
-    "sat"
-  ],
+  "game_languages_without_arb": [],
   "catalog_identifier_aliases": {
     "tharu": [
       "thl",
@@ -3605,10 +3601,12 @@
     "crs",
     "dje",
     "doi",
+    "dv",
     "ee",
     "ff",
     "ff_Adlm",
     "fon",
+    "ii",
     "kaa",
     "kab",
     "kac",
@@ -3640,6 +3638,7 @@
     "rhg",
     "rif",
     "rif_Tfng",
+    "sat",
     "se",
     "sg",
     "shi",

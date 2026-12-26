@@ -85,7 +85,10 @@ const Map<String, String> _catalogLanguageNames = <String, String>{
   'sus': 'Sosoxui',
   'tsj': 'Tshangla',
   'dje': 'Zarma',
-  'wo': 'Wolof'
+  'wo': 'Wolof',
+  'ii': 'ꆈꌠꉙ',
+  'sat': 'ᱥᱟᱱᱛᱟᱲᱤ',
+  'dv': 'ދިވެހި'
 };
 
 String? _selectedCatalog(String tag, Set<String> catalogs) =>

@@ -1,0 +1,589 @@
+{
+  "@@locale": "ii",
+  "achievementDescription_christmas_list_switch": "ꎺꄅꋩꑍꄮꇬ，ꊿꈩꌒꌠꋍꂷꊿꑳꌠꀉꑳꌋꆀꊾꇨꌠꀉꑳꂓꁱꂷꇬꄉꄻꌊꀱꌊꀉꁁꂷꁳ。",
+  "achievementDescription_countdown_100": "100ꂷꃷꁨꌗꋊꌠꄜꋊꌠꇫꅐ。",
+  "achievementDescription_countdown_300": "300ꂷꃷꁨꌗꋊꃅꌠꄜꋊꌠꋌꊌꂿ。",
+  "achievementDescription_countdown_all": "ꌗꋊꌗꃷꁨꂷꌠꄜꋊꌠꋌꇫꅐꇁ",
+  "achievementDescription_daredevil_100": "ꎖꉺ 100ꂷꌌꊋꋠꌠꉜꄉꌶ。",
+  "achievementDescription_daredevil_all": "ꊋꋠꌠꋍꂷꋋꈨꋌꇫꅐꇁ",
+  "achievementDescription_easter_eggs": "ꀱꐥꄮꇬꂁꄉꌠꐎꂷꏃꂷꋌꇫꅐꇁ。",
+  "achievementDescription_filthy_rich": "ꎆꃀ1,000ꂷꏓꄉꌠꉬ。",
+  "achievementDescription_generic_321_played": "ꈩ 3、2、1……！",
+  "achievementDescription_generic_all_played": "ꈩꀜꀄꊭꈀꐥꃅ。",
+  "achievementDescription_generic_impostor_played": "ꋍꃢꌌꂁꌤꃅ",
+  "achievementDescription_generic_most_likely_played": "ꈩꇁꉆꐥꌠꉬ",
+  "achievementDescription_generic_never_played": "《ꉢꈍꄮꑌꀋꐥ》ꑵꉙꉉ。",
+  "achievementDescription_generic_teams_played": "ꉻꏑꌠꌌꌌꁈꌌꁈꏭꌌꁈꌌꁈꌌꁈꏭꌌꁈꌌꁈꏭꌌꁈꌌꁈꏭꌌꁈꌌꁈ",
+  "achievementDescription_generic_terrible_played": "《ꃶꐚꃅꏤꐪ》ꄜꋊ",
+  "achievementDescription_generic_truth_dare_played": "ꉌꂵꀋꎪꃅꅇꂷꀉꒉꃅꈩꆫ",
+  "achievementDescription_generic_versus_played": "ꊋꑌꈩꀜꋍꃢꃅ。",
+  "achievementDescription_halloween_jokers": "ꄯꒉꑍꁁꏯꇬꄉ Halloween Joker 4 ꂷꈀꐥꇫꅐꇁ。",
+  "achievementDescription_horse_race_four_suits": "ꇖꑵꃅꌠꋒ",
+  "achievementDescription_horse_race_played": "ꃅꋩꃅꋩꇁ。",
+  "achievementDescription_impostor_100": "ꂁꄉꌠꈬꇬꄉꊿꉹꁌꅇꂷꋍꑵꋍꑵꀋꉬꃅꌠ100ꂷꋌꊌꂿ。",
+  "achievementDescription_impostor_all": "ꂁꄉꌠꈬꇬꄉꉹꁌꅇꂷꈀꐥꌠꋌꇫꅐꇁ。",
+  "achievementDescription_impostor_role_master": "ꈁꁠꄻꌠꈩꅉꇬꄉ，ꊿꋍꂷꃅꄉ，ꉹꁌꊿ、ꈁꁠꄻꌠꌋꆀꂁꉱꌠꃅꄉ，ꋍꂷꃅꌌꊋꐛ。",
+  "achievementDescription_minigame_explorer": "ꈩꀜꁱꂷꌠꇬ ꈩꀜꀄꊭꈀꐥꃅ。",
+  "achievementDescription_most_likely_legend": "ꅇꊪꇬꅑꌠꋍꑵꀋꉬꀋꉆꌠꋌꇫꅐꇁ。",
+  "achievementDescription_never_100": "100ꂷꉢꇫꅐꀋꋻꌠꅇꂷꉢꋌꇫꅐꀐ。",
+  "achievementDescription_never_300": "ꉢꇫꅐꇁꌠ300ꏢꌠꉢꇫꅉꀋꋻꌠꅇꊪ。",
+  "achievementDescription_never_500": "ꉢꇫꅐꇁꌠ500ꂷꉢꇫꅐꀋꋻꌠꅇꂷꑠꉬ。",
+  "achievementDescription_never_all": "ꉢꇫꅐꇁꌠꅇꂷꉢꇫꉘꀋꋻꌠꋍꂷꉬ。",
+  "achievementDescription_roulette_master_of_gambling": "ꏮꅍꎆꇬ 0 ꇬꎆꃀꄻꄉꊋ。",
+  "achievementDescription_roulette_place_your_bets": "ꏮꀻꎆꌠꋍꃢꈩ。",
+  "achievementDescription_team_challenge_champion": "ꋍꉻꋍꉻꌌꊋꋠꌠꋌꊌꂿ。",
+  "achievementDescription_terrible_decisions_expert": "ꉪꊇꆏꑞꃅꌠꉪꊇꇫꅉꐚꀐ。",
+  "achievementDescription_truth_seeker": "ꅇꐚꋍꂷꋍꂷꇫꅐꇁ。",
+  "achievementDescription_wombo_combo_champion": "Wombo Comboꈩꌒꃅꌐ",
+  "achievementDescription_wombo_combo_geek": "ꇬꎷꇬꎷꌠꏢꄖꌤꃆꋍꑵꐥ。",
+  "achievementEasterEgg": "Easter ꃬꏿ ꂁꄉꌠ",
+  "achievementsCount": "ꊌ {completed}/{total}",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "achievementsLoadError": "ꈩꌒꐨꄻꀋꄐ。",
+  "achievementsLocked": "ꈢꄉ",
+  "achievementsPlayUnavailable": "ꇬꉚꇬꎷꌠꀋꄐ。ꄚꇬꄉꆍꊇꊌꐨꊌꐨꉜꉆ。",
+  "achievementsRefreshProgress": "ꏀꀺꐨꋊ",
+  "achievementsTitle": "ꊌ",
+  "achievementsUnlocked": "ꁉꃑ",
+  "achievementTitle_christmas_list_switch": "ꎺꄅꋩꑍꆏ",
+  "achievementTitle_countdown_100": "3、2、1……！：ꀊꏀꌺ",
+  "achievementTitle_countdown_300": "3、2、1……！：ꌧꊿ",
+  "achievementTitle_countdown_all": "3、2、1……！：ꃆꂮ",
+  "achievementTitle_daredevil_100": "ꉌꂵꀋꎪꃅꅇꂷꀉꒉꌠꇬꄉꈩꈩ：ꈊꃀꑊꋌꌋꅪ",
+  "achievementTitle_daredevil_all": "ꉌꂵꀋꎪꃅꉉꌠꀋꎪꃅꉪꁏ：ꈊꃀꑊꋌꌋꆀꀉꑳꀉꑳꌠ",
+  "achievementTitle_easter_eggs": "ꀱꐥꄹꉇ",
+  "achievementTitle_filthy_rich": "ꌣꈚꌠ",
+  "achievementTitle_generic_321_played": "3、2、1……！：ꃷꁨꌗꋊꇬꇁ",
+  "achievementTitle_generic_all_played": "ꋠꈩꉻꑫꎹꈹꊿ",
+  "achievementTitle_generic_impostor_played": "ꂁꄉꃅꌠ",
+  "achievementTitle_generic_most_likely_played": "ꀊꅰꃅꇫꅐꇁꌠ",
+  "achievementTitle_generic_never_played": "ꉢꈍꄮꑌꇫꐥꀋꋻ：ꂴꈭꇬ",
+  "achievementTitle_generic_teams_played": "ꁥꌠꌌꉈꈽ：ꁥꌠꐊꈽꊿ",
+  "achievementTitle_generic_terrible_played": "ꀋꎪꀋꎙꌠꏤꄉꌠ：ꊋꋠꌠꌋꆀꊋꋠꌠꌋꆀꄉꌠ",
+  "achievementTitle_generic_truth_dare_played": "ꉌꂵꀋꎪꃅꅇꂷꀉꒉꌠꇬꄉꈩꈩꌠ：ꅽꃅꐨꃅ",
+  "achievementTitle_generic_versus_played": "ꊋꑌꈩꀜ：ꇬꂾꋍꃢ",
+  "achievementTitle_halloween_jokers": "ꂿꄜꇖꂷꑊꋌꁱꂷ",
+  "achievementTitle_horse_race_four_suits": "ꃅꋩꈩ",
+  "achievementTitle_horse_race_played": "ꃅꏸꅥ",
+  "achievementTitle_impostor_100": "ꂁꄉꊿ",
+  "achievementTitle_impostor_all": "ꂁꄉꊿ",
+  "achievementTitle_impostor_role_master": "ꈁꃅꈁꃅꌧꃀ",
+  "achievementTitle_minigame_explorer": "ꈩꅍꀉꑌꌠꎹꎹꊿ",
+  "achievementTitle_most_likely_legend": "ꇰꀋꃀꌠ",
+  "achievementTitle_never_100": "ꉢꈍꄮꑌꀋꋻ：ꀊꏀꌺ",
+  "achievementTitle_never_300": "ꉢꈍꄮꑌꇫꐥꀋꋻ：ꅉꀕꃅ",
+  "achievementTitle_never_500": "ꉢꈍꄮꑌꌧꊿꂷꐥꀋꋻ",
+  "achievementTitle_never_all": "ꉢꈍꄮꑌꇫꐥꀋꋻ：ꁱꂷꁱꇐ",
+  "achievementTitle_roulette_master_of_gambling": "ꏮꅍꎆ：ꎆꃀꊋꌠꀉꎼ",
+  "achievementTitle_roulette_place_your_bets": "ꏮꅍꎆ：ꎆꃀꄻ",
+  "achievementTitle_team_challenge_champion": "ꉻꏑꋓꈿꍔꃚꌋꆀꐯꈽꄉꌠ",
+  "achievementTitle_terrible_decisions_expert": "ꏤꇽꌠꌧꃀꌧꃀ",
+  "achievementTitle_truth_seeker": "ꀋꎪꃅꉉꌠꉪꁏꇬꎷꌠ",
+  "achievementTitle_wombo_combo_champion": "Wombo Combo ꊋꌠ",
+  "achievementTitle_wombo_combo_geek": "Wombo Combo ꌧꊿ",
+  "add": "ꇱ",
+  "addNamesHint": "ꂓꁱꂷꇱ",
+  "addNamesUnlockModes": "ꈩꊿꇱꇱꄉꀉꁁꃅꉻ、ꋓꀖꌋꆀꌤꃆꀉꑌꑵꁉ",
+  "adultWarning": "ꌬꈧꋋꈨꆹꊿꀉꑳꌠꌋꆀꎧꅿꋌꃆꂮꐥꌠꇬꐊꄉꌬ，ꊿꀉꑳꌠꇬꄉꌬꌠꀉꄂ",
+  "appearanceApply": "ꌬ",
+  "appearanceBlue": "ꃴ",
+  "appearanceButton": "ꃛꂷ {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "appearanceDarkMode": "ꆈꋧꃅꉻ",
+  "appearanceEventInterface": "ꇙꐺꐛꉻ",
+  "appearanceGreen": "ꀈꆧ",
+  "appearanceInvalidColor": "ꀊꐎꌋꆀꆈꌬꀋꎭ。",
+  "appearanceLightColor": "ꀑꑊꐛꐨ",
+  "appearanceNormalOnly": "ꎃꐚꐛꉻꇬꄉꌬ；ꇙꐺꌠꆏꊨꏦꐛꐨꌋꆀꐛꐨꀋꉬ。",
+  "appearanceRed": "ꅪ",
+  "appearanceTitle": "ꉇꉻ",
+  "appStartupFailed": "Wombo Combo ꇬꂾꃅꀋꄎ。\n{error}",
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "back": "ꀱꇁ",
+  "betLossDetail": "{bet}：-{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "betOnWinningHorse": "ꆏꊋꎭꄷꉌꂵꌠꃅꏭꎆꃀꄻ。",
+  "betWinDetail": "{bet}：+{amount}（{stake} × {multiplier}）",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "blueTeam": "ꃴ ꊿꁥ",
+  "bugReportAdditionalInfoHint": "ꌤꑞꃅꀐ？ꆏꂴꇯꆐꌤꑞꃅꏾꌠꉬ？",
+  "bugReportAdditionalInfoLabel": "ꊫꌐꅇ",
+  "bugReportCategoryFunctionality": "ꄐꅍ",
+  "bugReportCategoryOther": "ꀉꁁ",
+  "bugReportCategoryTranslation": "ꁱꉉ",
+  "bugReportDiagnosticsNote": "ꀋꃋꄆꁁꏯꄆꒌꌬꌠꇮꇐꈨꃆꂮꆹꊨꏦꃅꄉꇫꐊ。ꈩꀜꊿꌠꂓꀋꐥ。",
+  "bugReportSend": "ꅇꄜ",
+  "bugReportSendFailed": "ꅇꄜꅐꀋꄐ",
+  "bugReportSendFailedCopied": "ꁊꉆꀋꄐ。ꅇꄜꌠꆏꌌꄯꒉꁱꄀꄉꌠꇬꊐꄉꀐ。",
+  "bugReportSending": "ꇬꊎꄉꌠꆹ…",
+  "bugReportSent": "ꅇꄜꅇꃑꌠꃅꐛ",
+  "bugReportTitle": "ꑽꃤꉉ",
+  "bugReportTypeLabel": "ꑽꃤꉹꌠ",
+  "cellChallengeTitle": "ꌌꁈ",
+  "cellGeekQuestionTitle": "ꇮꇐꌤꃆ",
+  "cellLabel": "ꇱꄲ",
+  "cellNumber": "{number} ꃛꋍꅉ",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "ꀱꄺꀱꆏꊨꏦꊨꏦꄉꀧ",
+  "choose": "ꌋ",
+  "christmasGoodTeam": "ꀊꉘꀉꑳ",
+  "christmasNaughtyTeam": "ꉌꆓꌺ",
+  "congratulations": "ꋬꂻ！",
+  "continueButton": "ꐪꊛ",
+  "currentPlayers": "ꈩꀜꊿ（{count}）",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dareUpper": "ꃅꎭꌠꌤ",
+  "deck": "ꁱꂷꄯꒉ",
+  "deckCards": "{count, plural, =0{ꄯꒉ 0ꂷ} =1{ꄯꒉ 1ꂷ} other{ꄯꒉ {count}ꂷ}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "discards": "ꁱꀋꌬ",
+  "drawCard": "ꄯꒉꈻ",
+  "duplicateName": "ꂓꆏꐥꑴꌦ",
+  "empty": "ꀈꈥ",
+  "enterName": "ꂓꄜꄻ",
+  "everyoneWins": "ꊿꈀꐥꌠꊋꀐ！",
+  "firstPlayer": "ꂴꈩꀜꊿ",
+  "fortuneWheel": "ꉌꂵꉘꇉꌠꏮꅍ",
+  "game321Drink": "3, 2, 1...!",
+  "gameBoardNotConfigured": "ꑽꃤ",
+  "gameDrinkRoulette": "ꏮꅍꎆ",
+  "gameHorseRace": "ꃅꋩꋓ",
+  "gameImpostor": "ꈱꌠ",
+  "gameMostLikely": "ꈀꄸꃅꄎꀉꑌ？",
+  "gameTerribleDecisions": "ꇨꌠꏤꄻ",
+  "gameTruthDare": "ꅇꐚꉉ ꀋꉬꆏ ꃅꎭꌠꌤ",
+  "gameWomboCombo": "Wombo Combo",
+  "gameYoNunca": "ꉢꃅꀋꋻ",
+  "homeWidgetFirstLaunch": "ꋍꃢꃅꌬꈧꌠꌬꄉꁥꌠꌬ",
+  "horseRaceProgressA11y": "{suit}：{position}/{total} ꈭ",
+  "@horseRaceProgressA11y": {
+    "placeholders": {
+      "suit": {
+        "type": "String"
+      },
+      "position": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextAllImpostorsFound": "ꈀꄸꂷꌌꍍꋉꄸꄀꌠꃅꇫꅐꇁꀐ！",
+  "impostorTextAtLeastThree": "ꈩꀜꊿꌕꂷꀋꉬꆏꌕꂷꑎꆹꀉꑌꐥꑟꌶ。",
+  "impostorTextBeginDiscussion": "ꇬꂾꉉ",
+  "impostorTextChooseElimination": "ꈩꀜꇬꄉꀑꇬꐙꎭꌠꊿꋍꂷꌋ。ꆏꅽꊨꏦꀋꌋꄎ。",
+  "impostorTextConfirmVote": "ꌋꀾꊐꌐꑌ",
+  "impostorTextDescribeWords": "ꅇꂷꐯꃅꀋꉉꄉꅇꂷꌠꌠꉉ。ꈀꄸꂷꎴꃅꌠꎹ。",
+  "impostorTextEliminatedPlayer": "ꊿꀜꋊꇫꎭꌠ",
+  "impostorTextEveryonesRoles": "ꊿꈩꊿꈁꐥꌠꃅꐨ",
+  "impostorTextFinishRevealRoles": "ꌐꇈꄇꄜꋊ",
+  "impostorTextFirstToSpeak": "ꂴꅇꉉ",
+  "impostorTextGameOver": "ꈩꌒꌐ",
+  "impostorTextHideCard": "ꂁꄉꌠꈌ",
+  "impostorTextImpostor": "ꈱꌠ",
+  "impostorTextImpostorCard": "ꆏꈱꌠꉬ。ꊿꋍꂷꑌꆏꈱꌠꉬꌠꄡꌧꄻ！",
+  "@impostorTextImpostorCard": {
+    "description": "Social deduction / bluffing game: the impostor must avoid being recognized by other players. 'Blend in' means act inconspicuously, not physically mix substances."
+  },
+  "impostorTextImpostorCounter": "ꈱꌠ（ꅇꂷꀋꐥ）",
+  "impostorTextImpostorsWin": "ꈱꌠꃷꁨ≥ꈩꀜꊿꀉꁁꈧꌠꃷꁨꆏ，ꈱꌠꈧꌠꊋ。",
+  "impostorTextKeyWords": "ꅇꂷꌐꂷ",
+  "impostorTextKeyWordsInfo": "ꉹꁌꊿꑍꂷꃅꄉꅇꂷꌐꂷꋍꂷꀋꉬꆏꀋꐥ（ꃷꁨ≤3）。ꅇꂷꁱꂷꌞ，ꈩꀜꊿꋍꂷꋍꂷꁱꂷꋍꁱꌐꊌ。",
+  "impostorTextManualVotingInfo": "ꆏꊇꊨꏦꀋꉈꃅꊿꌋꎭꌠꏤꄉ。ꄆꅇꏦꌤꋋꈨꇬꆏꊇꌋꌠꃷꁨꀋꃅ。",
+  "impostorTextMultipleRounds": "ꉈꑴꉈꃢꌠ",
+  "impostorTextMultipleRoundsInfo": "ꈱꌠꈀꐥꌠꎹꊌꑟꀋꉬꆏꈱꌠꃷꁨꌋꆀꈩꀜꊿꀉꁁꈧꌠꃷꁨꐯꌠꑟ，ꀱꃅ。",
+  "impostorTextNewGame": "ꈩꀜ ꀊꏀ",
+  "impostorTextNextPlayer": "ꊁꈩꀜꊿ",
+  "impostorTextNextRound": "ꊁꈭꋍꈭ",
+  "impostorTextPassTo": "ꏮ",
+  "impostorTextPassVoter": "ꄆꅇꊿꌋꌠꊿꏭꌞ。ꉻꈩꀜꊿꋍꂷꑌꋌꌋꌠꄡꉜ。",
+  "impostorTextPlayerCount": "{count} ꂷꈩꀜꊿ",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRegular": "ꎃꐚꈩꀜꊿ",
+  "impostorTextRevealCard": "ꁱꂷꌬꅍ",
+  "impostorTextRoleLimits": "ꈱꌠꃷꁨ<ꈩꀜꊿꈀꐥꃷꁨ÷2。ꈱꌠꌋꆀꂁꄉꀀꌠꃷꁨ≤ꈩꀜꊿꈀꐥꃷꁨ÷2。",
+  "impostorTextRoleValue": "ꊿꌠꅉ：{role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextRoundNumber": "ꈩꀜ {round} ꈭ",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextSecretCard": "ꅽꂁꌤꈌꁧ",
+  "impostorTextSecretVoting": "ꂁꄉꌋꀾꊐ",
+  "impostorTextSecretVotingInfo": "ꈩꀜꊿꂱꑱ ꂁꄉꌋꀾꊐ。",
+  "impostorTextSeeFinalResult": "ꌐꅉꇬꉚ",
+  "impostorTextSetUpGame": "ꈩꀜꅍꄻ",
+  "impostorTextShowCandidates": "ꌋꃅꊿꌋꃅꌠ",
+  "impostorTextStartError": "ꈩꀜꇬꂾꀋꄎ。ꏦꌤꃅꐛꌠꉜ。",
+  "impostorTextStartGame": "ꈩꀜꇬꂾꃅ",
+  "impostorTextStartSecretVoting": "ꂁꄉꈁꁠꀞ",
+  "impostorTextTimeToGiveClues": "ꂁꄉꌠꂁꌐꀐ！",
+  "impostorTextUndercover": "ꂁꄉꌠꈩꀜꊿ",
+  "impostorTextUndercoverCounter": "ꂁꄉꀀꌠ（ꅇꂷꐯꌠ）",
+  "impostorTextUndercoverInfo": "ꂁꄉꀀꌠꅇꂷꋍꑵꀉꁁꌠꋌꊌꂿ。ꋌꊨꏦꂁꄉꀀꌠꉬꌠꋌꀋꌧ。",
+  "impostorTextVoteAgain": "ꌋꀾꊐꉈꃅ",
+  "impostorTextVotesCount": "{count} ꀾ",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingComplete": "ꉈꑴꉈꑴꀞꇽꌐꀐ",
+  "impostorTextVotingResults": "ꉈꑴꉈꌠ",
+  "impostorTextVotingTie": "ꋍꃷꁨꋍꑵ",
+  "lastPlayer": "ꀋꃋꊿꋋꂷ",
+  "managePlayers": "ꈩꆫꏲꂠ",
+  "managePlayersButton": "ꈩꆫꏲꂠ",
+  "manageTeam": "ꏲꂠꁥꌠ",
+  "mostLikelyUpper": "ꈀꄸꃅꄎꀉꑌ？",
+  "myBets": "ꉠꎆꃀꀁꋌꊰꌠꆹ：",
+  "nameTooLong": "ꂓꁱ15ꂷꀋꉬꑲꆏ，ꂓꁱ15ꂷꀋꉬꌠꆹ，ꂓꁱ15ꂷꀋꉬꌠꆹ，ꂓꁱ15ꂷꀋꉬꌠꆹ，ꂓꁱ15ꂷꀋꉬꌠ",
+  "next": "ꊁꋍꂷ",
+  "nextChallenge": "ꊁꆏꌌꁈꊋꋠ",
+  "nextPlayer": "ꊁꈩꀜꊿ",
+  "noBetsYet": "ꀋꃅꎆꇱꀋꐥ",
+  "noChanges": "ꐛꐈꀋꐥ",
+  "placeYourBets": "ꎆꊐ！",
+  "playAgain": "ꉈꑴꋍꃢꈩ",
+  "playerNameHint": "ꈩꊿꂓ",
+  "playersLabel": "ꈩꀜꊿ：",
+  "playersReady": "{count, plural, =1{ꈩꀜꊿ 1ꂷ ꄐꏤꀐ} other{ꈩꀜꊿ {count}ꂷ ꄐꏤꀐ}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playerWon": "{player} ꊋꀐ！",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "preferenceTitle": "ꆏꀊꅰꃅꇿꇬꏾ？",
+  "previous": "ꀋꉊꋋꂷ",
+  "privacyOptionsTooltip": "ꂁꌤꄐꈉ",
+  "raceAboutToStart": "ꀥꈿꃅꇁꂯꄉꀐ！",
+  "redTeam": "ꅪ ꊿꁥ",
+  "rewardShop_balance": "ꎆꃀꀋꇎꃷꁨ",
+  "rewardShop_billiards": "ꄠꀠ",
+  "rewardShop_bowling": "ꀧꍩ",
+  "rewardShop_bunny": "Easter ꀋꆪ",
+  "rewardShop_buy": "ꃼ",
+  "rewardShop_can": "ꒉꋌꊐꅍ",
+  "rewardShop_controller": "ꈩꈩꇇꌭ",
+  "rewardShop_dart": "ꍩꁧ",
+  "rewardShop_disco": "ꄂꌦꈌ",
+  "rewardShop_fortuneWheel": "ꉌꂵꉘꇉꌠꏮꅍ",
+  "rewardShop_gift": "ꎺꄅꃀ",
+  "rewardShop_glass": "ꀆꐒꀋꋌ ꀞꍗ",
+  "rewardShop_heel": "ꑬꅮ",
+  "rewardShop_horse": "ꃅ",
+  "rewardShop_ice": "ꐻꇓ",
+  "rewardShop_images": "ꈩꀜꊿꁱꂷ",
+  "rewardShop_impostor": "ꈱꌠ",
+  "rewardShop_joker": "ꀊꐭꀊꐭ",
+  "rewardShop_linkedPlayers": "ꐯꊛꊿ",
+  "rewardShop_manualIcons": "ꈩꊿꁱꂷꌋ",
+  "rewardShop_nextRefresh": "{time} ꄉꉈꄻꄉ",
+  "rewardShop_phone": "ꄆꅇ",
+  "rewardShop_pumpkin": "ꃬ",
+  "rewardShop_soda": "ꒉꋌꁬ",
+  "rewardShop_title": "ꃼꇇꁌꒉ",
+  "rouletteBlack": "ꆈ",
+  "rouletteBlackUpper": "ꆈ",
+  "rouletteColorResult": "ꑊꃪ：{color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "rouletteColumnOne": "1ꏢ",
+  "rouletteColumnThree": "3ꏢ",
+  "rouletteColumnTwo": "2ꏢ",
+  "rouletteEven": "ꀑꊝ",
+  "rouletteEvenUpper": "ꀑꊝ",
+  "rouletteFirstDozen": "1–12",
+  "rouletteGreen": "ꀈꆧ",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteOdd": "ꅱꄜ",
+  "rouletteOddUpper": "ꅱꄜ",
+  "roulettePayoutTwoToOne": "2:1",
+  "rouletteRed": "ꅪ",
+  "rouletteRedUpper": "ꅪ",
+  "rouletteResult": "ꏮꅍꊌꐨ",
+  "rouletteSecondDozen": "13–24",
+  "rouletteThirdDozen": "25–36",
+  "secondsRemaining": "ꀋꋒꄮꃷꁨ",
+  "skipTimer": "ꄮꈉꎖ",
+  "spinRoulette": "ꏮꅍꎆꊪ",
+  "startRace": "ꃅꄉꀥ",
+  "startTimer": "ꄮꈉꌗꄻ",
+  "suitBastos": "ꌅꈌ",
+  "suitCopas": "ꎧꌺ",
+  "suitEspadas": "ꂗꍵ",
+  "suitOros": "ꎆꃀ",
+  "supportLicenses": "Wombo Combo ꏓꂱ",
+  "supportOnlineProjects": "ꆏꉠꐘꃆꋍꑞꋍꑵꁳꐪꊛꄉꄆꈴꉆꎻꉆ！",
+  "supportOpenLinkFailed": "ꇇꌒꈴꌠꁉꀋꄐ",
+  "supportOtherProjects": "ꀉꁁꐘꃆ",
+  "supportProjectTooltip": "ꊋꁈꄏꌠꐘꃆ",
+  "tapAnywhereToContinue": "ꇇꌭꑞꂷꇬꄉꉈꑴꃅ",
+  "tapDiceToRoll": "ꎷꂷꉚ\nꎷꎭ",
+  "tapToSkip": "ꅥ",
+  "teams": "ꊿꁥ",
+  "thanksForPlaying": "ꈩꌒꅊꇈ！",
+  "timeUp": "ꄮꈉꑟ！",
+  "truthTitle": "ꅇꐯ",
+  "truthUpper": "ꅇꐯ",
+  "turnOf": "ꏮꇁ",
+  "versusTextArmWrestle": "ꇇꃀꇱ",
+  "versusTextArmWrestleInfo": "ꇇꃀꏸꑭꌌꈫꈈꌠꇬꄀꄉ，ꇇꋒꇇꒃ，ꇇꋒꌌꇁꌠꋌꁳꄀꄉ。ꀋꄸꄷꆅꌸꇬꎷ，ꋋꇅꃅꇫꎭꅊꇈ。",
+  "versusTextBetPrompt": "ꆏꇬꉚꇬꈀꄸꂷꇫꅐꄎꂯ？ꆏꇁꄉꄐꌐ！",
+  "versusTextBlackjack": "ꑍꊰꋍꂷ",
+  "versusTextBlackjackHit": "ꄯꒉ",
+  "versusTextBlackjackInfo": "ꊿꈧꌠꋍꂷꌠꌌꄀꌠꑍꂷꊌ，ꄚꄉꀱꌊꄀꌠꅀꀋꄐꃅꇫꋒꉆ。ꃷꁨ21ꄩꀋꒉꌠꌋꆀꃷꁨ21ꇬꀋꒉꌠꉬꇮꃅꌌꊿꀋꄐ。",
+  "minigamesTitle": "ꈩꅍꀉꑌꌠ",
+  "versusTextConnectFour": "ꋍꃥꇖꂷ",
+  "versusTextConnectFourInfo": "ꈩꌤꋍꂷꋍꏢꇬꊰꄻ。ꇀꃼꇀꑳ、ꄊꉱꏯ、ꀋꉬꆏꇀꃼꄊꄉꇀꑳꉱꏯꃅꈩꌤ4ꂷꋍꃥꄂꄎꆏꊋ。",
+  "versusTextSlidingTicTacToe": "ꌕꌺꃅꀻꏮ",
+  "versusTextSlidingTicTacToeInfo": "ꈩꀜꊿꋍꂷꋍꂷꈩꌤ3ꂷꇬꄀꄉ，ꊨꏦꈩꌤꋍꂷꄷꊐꅉꀋꐥꌠꇬꄷꊐ，5ꈭꑟ。ꈩꌤ3ꂷꋍꃥꏓꆏꊋ。ꑍꂷꋍꂷ8ꈭꃅꄉꀋꊋꆏꐯꌠ。",
+  "versusTextSelectPiece": "ꏢꂷꌋ",
+  "versusTextSelectDestination": "ꂷꌐꂷꀋꐥꂷꇬꄉꌋꄉ",
+  "versusTextBrisca": "ꀙꆀꏸ",
+  "versusTextBriscaInfo": "ꊿꂷꇬꌕꁱꄯꒉꋐꌠꉬ，ꌕꄙꅥꀉꑌ。ꎆꃀꀉꒉꌠꌌꁈꀋꃋꌋꆀꐯꇯꄉꌐꂷꇬꎷ；ꂸꇱꌠꆏꆹ，ꂴꅐꀊꐎꌠꀉꒉꂶꌠꊌ。ꍯꆹꋍꊂꄓꇁꌦ。\nꁱꂷꌠꆹꀉꒉꇁꀁꑌꃅꐙꄉ：1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2。ꍯꈌꀉꑌꌠꊌꂿꂯꄉꀐ。",
+  "versusTextBriscaTrump": "ꁱꂷ",
+  "versusTextBriscaShowHand": "ꉠꇇꌒꁱꂷꍤ",
+  "versusTextBriscaNextTrick": "ꋍꊂꋍ",
+  "versusTextSecretSum": "ꂁꄉꐮꄮ",
+  "versusTextSecretSumInfo": "ꊿꂷꆏ1ꂷ3ꂷꇬꄉꌋꀋꉉꌠꂷꌋꄉ，ꉈꑴ2ꂷ6ꂷꇬꄉꌋꀋꉉꌠꂷꌌꌗ，ꃷꁨꐊꆽꀕꌠꆏꊋꐛ；ꃷꁨꐊꆽꀕꌠꆏꐯꇯꐯꀋꐥ。",
+  "versusTextSecretNumber": "ꂁꇐꃷꁨ",
+  "versusTextTotalGuess": "ꏓꌗꊨ",
+  "versusTextConfirmChoice": "ꏤꄉ",
+  "versusTextBlackjackStand": "ꑬꆏ",
+  "versusTextBoardMatch": "---- ꌋꆀ ---- **** ꇬꈩꀜꃅ。",
+  "versusTextCard": "ꈌꁱ",
+  "versusTextCardMatch": "ꈌꁱꋍꂷꋒ",
+  "versusTextCardMatchCorrect": "ꉬ！+1",
+  "versusTextCardMatchFalse": "ꆹꑽ！-1",
+  "versusTextCardMatchInfo": "20 s ꇬꄉꄯꒉꑍꂷꉜ。ꄯꒉꑍꂷꃷꁨꐯꌟꆏ，ꊨꏦꃛꂷꇬꂾꊐ。ꇬꂾꊒꆏ +1，ꃷꁨꐯꀋꌟꈭꐨꊐꆏ -1。ꈁꊌꀊꂥꌠꊋ。",
+  "versusTextCardMatchRound": "ꋍꁥ",
+  "versusTextCardMatchTap": "ꐮꋒ！",
+  "versusTextCardRank": "ꁱꂷꃷꁨ",
+  "versusTextCell": "ꉻ",
+  "versusTextClockPass": "ꄆꅇꇇꌭꄻꌊ",
+  "versusTextClockRunning": "ꄮꈉꂁꄉꀐ。ꊋꇤꄉ5ꄮꑟꇬꆏ，ꀋꆏꃅꇬꀋꁧ。",
+  "versusTextClockStart": "ꄮꈉꌗꄻ",
+  "versusTextClockStop": "ꀋꆏꃅ",
+  "versusTextClockTarget": "ꀑꐱꃅ：5.000 ꎖ",
+  "versusTextClover": "ꌩꏪ",
+  "versusTextCoin": "ꎆꃀ",
+  "versusTextCrown": "ꃰꃅꀂꏾ",
+  "versusTextDanceDuel": "ꀛꐂꄉꊋꑌꎭ",
+  "versusTextDanceDuelInfo": "ꑍꂷꈩꀜꊿꌋꌠꑵꉙꀋꉬꆏꑵꉙꌦꐊꄉ20 s ꀛꐂ。ꉻꈩꀜꊿꊋꑌꌠꊿꌋ。",
+  "versusTextDiamond": "ꇓꂵ",
+  "versusTextDiceDuel": "ꀑꐱ",
+  "versusTextDiceDuelInfo": "ꊿꋍꂷꌠꎷꂷꋍꃢꎷ。ꌗꂷꀉꒉꌠꌌꌊꃅꌠꊌ，ꌗꂷꐯꌟꌠꆏꐮꆽꃅꌠꉬ。",
+  "versusTextDiceRoll": "ꀑꐱ",
+  "versusTextDraw": "ꋒꃅ！",
+  "versusTextEmptyCell": "ꀈꈥ",
+  "versusTextFaceDown": "ꉈꑴꉜꆹ",
+  "versusTextFashionShow": "ꃢꈜꉜꄻꄉꊋꑌꎭ",
+  "versusTextFashionShowInfo": "ꑍꂷꋴꑌꁮꃅꃢꈜꉜꄻꄉꆏꉪꄎꌠꑵꃅꁧ。ꈩꀜꊿꋍꂷꋍꂷ20 s ꊌ。ꉻꈩꀜꊿꁧꈻꀉꑌꌠꊿꌋ。",
+  "versusTextFlexibilityDuel": "ꇷꇙꐨꋓꈿ",
+  "versusTextFlexibilityDuelInfo": "ꑭꑭꑍꁆꌠꆏꑭꐕꄉꉆ，ꇇꌌꑭꑭꇇꇬꉩꉚ。ꑭꑭꁁꏯꀋꏮꃅꀊꅰꃅꁦꎆꌠꆹꊋꐛ。ꄡꇤꃅꄉ。",
+  "versusTextFloorRaceDuel": "ꅉꃀꐳꃅ",
+  "versusTextFloorRaceDuelInfo": "ꈝꃀꈢꀋꉆꌠꃅꅉꇬꄉ，ꊿꑍꂷꑭꊂꑭꊂ、ꇇꊭꇇꊭꃅꄉꀀ。ꄚꇬꉆꄉꅉꑟꅉꏤꄉꌠꉜꄉꉜꄉꁧꌠꀋꉬꃅ，ꄡꅉꑟ。",
+  "versusTextHeart": "ꉂꏣ",
+  "versusTextHigher": "ꀊꅰꃅꀉꒉ",
+  "versusTextHigherContinue": "ꋍꃢꌠꌌꁈ",
+  "versusTextHigherCorrect": "ꄤꊒ！",
+  "versusTextHigherLower": "ꈁꏾꈁꀋꏾ",
+  "versusTextHigherLowerInfo": "ꋍꈭꐨꇇꌭꌬꇬꎷꄉꉈꏭꌠꃅ。ꊿꂷꆏꁱꇓꁱꋍꑵꌌꄐꄉꀋꃋꋋꄮꈁꅑꌠꌋꆀꀁꑌꌠꏭꐯꀥꇬꉚꑴꌦꄷꅲ，ꉬꇬꉬꃅꇰꌠꆏ。ꀊꅰꃅꀉꒉꌠ，ꉪꐨꑽꑌꀉꑌꌠꊌꂿꌐꇬꂾꃅꌋꅪꀋꐥ。",
+  "versusTextHigherPass": "ꄆꅇꇇꌭꄻꌊ",
+  "versusTextHigherProgress": "ꈁꄐꃢꌠ",
+  "versusTextHigherReady": "ꉠꌐꂷꍤ",
+  "versusTextHigherWrong": "ꄤꆹꑽ！",
+  "versusTextHighFive": "ꇬꂾꊋꑌꎭ",
+  "versusTextHighFiveInfo": "ꇇꋒꇇꋒꅐ。ꊿꂷꆏꇢꊭꇬꃢꌠꐥ，ꋍꁮꐚꇇꋒꇇꋒꌠꂾꄉꇇꋒꇇꋒꌠꇢꊭꇬꇢ。ꋍꃢꌠꇬꉚꈭꐨꆏ，ꉈꈽꌠꇬꉈꈽꌠꇬꐮꏮ。",
+  "versusTextJokeDuel": "ꈩꅍꄸꌠꉉꄉꊋꑌꎭ",
+  "versusTextJokeDuelInfo": "ꑍꂷꋴꑌꁮꃅꈩꅍꄸꌠꉉ，ꄡꒉ。ꇬꂾꒉꌠꊿꈔ。ꑍꂷꑌꀋꒉꆏ，ꉻꈩꀜꊿꈩꅍꌓꋗꀉꑌꌠꊿꌋ。",
+  "versusTextLightFalseStart": "ꀥ",
+  "versusTextLightFinished": "ꌐꀐ",
+  "versusTextLightNoReaction": "ꅇꀋꅐ",
+  "versusTextLightNow": "ꄓ",
+  "versusTextLightPress": "ꅥ！",
+  "versusTextLightWait": "ꇁꉚ",
+  "versusTextLower": "ꀊꅰꀁꋌꊰ",
+  "versusTextMatched": "ꐮꋒꃅꋒ",
+  "versusTextMemory": "ꎺꄅꐮꊒ",
+  "versusTextMemoryInfo": "ꌐꂷꐯꌟꌠꎹꌊꇁ。ꐮꋒꐯꋒꌠꆏꉈꑴꈩꋒꂷꉆ。",
+  "versusTextObjectFlirtDuel": "ꎊꈬꌌꊿꅥ",
+  "versusTextObjectFlirtDuelInfo": "ꋍꂷꌋꆀꋍꑵꐯꇯꐥꇐꀑꇬꀋꑌꌠꑠꏭꅇꂷꇰꄉꉉꏽ；ꀉꁁꑋꅉꀕꃅꌬꅍꂶꌠꉬꄿꂿ，ꄆꏸ、ꈈꇉꅑꇓꂵꑠꌡ。ꊿꀉꁁꈧꌠꋍꏅꌌꍡꑮꀊꅰꃅꇰꀋꃀꂶꌠꌋꌊꄉꁧꄷꇖꂟꇁꀐ。",
+  "versusTextOddsEvens": "ꅱꄜ ꀋꉬꆏ ꀑꊝ",
+  "versusTextOddsEvensInfo": "ꂴꋍꂷꅀꋍꂷꃅꄉ，ꉈꑴꋍꇅꃅꇇꇀ0ꂷꅑꅷ5ꂷꅑ。ꇇꂷꃷꁨꐯꇯꏓꄉ，ꐯꇯꎖꉚ。",
+  "versusTextParanormalStoryDuel": "ꑟꀋꉬꆏꉪꄎꌠꅇꂷ",
+  "versusTextParanormalStoryDuelInfo": "ꈩꀜꊿꋍꂷꋍꂷꑟꀋꉬꆏꉪꄎꌠꅇꂷꋍꑵꉉ。ꊿꁥꈧꌠꅇꂷꀉꒉꀊꂾꌠꌋ。",
+  "versusTextPerfectTimer": "ꎖꐽꄮꈉ",
+  "versusTextPerfectTimerInfo": "ꊿꈧꌠꆏꀋꎪꃅꐯꇯꋍꈨꀕꃅꐳꌐꂷꂁꄉꌠꇬꊐꁧꌶ，ꊋꀥꇱꄉꇬꃹꅷ5.000ꂷꐛ。ꋍꈭꐨꌐꈭꐛꇈꇇꌭꏮꊿꀊꏀꂷꁵ。ꊿꁻꌐꄮꇬꑟꌠꆹꊋꐛꀐ。",
+  "versusTextPoker": "5 ꂷ ꄯꒉ Poker",
+  "versusTextPokerDraw": "ꇇꌒ",
+  "versusTextPokerIntro": "ꊿꂷꆏꌐꍓꌠꉬ，ꋍꂷꀉꄂꌌꄻꇬꎷ，ꋍꂷꀉꄂꌌꄻꇬꎷꌠꆏ，ꌌꄻꇬꎷꌠꉬ。ꌐꍓꌠꀉꒉꂶꌠꌌꌊꄻꇬꎷꌠꆏ，ꌌꌊꄻꇬꎷꌠꉬ。ꋍꈭꐨꆏ，ꇇꌭꄆꅇꏮꌊꄻꇬꎷ。",
+  "versusTextPokerPass": "ꄆꅇꇇꌭꌌꄐꏤꄉꌠꊿꁵ。ꄐꏤꄉꌠꊿꀉꄂꊨꏦꇇꌭꉜꉆ。",
+  "versusTextPokerReveal": "ꉠꇇꌒꁱꂷꍤ",
+  "versusTextPokerSelection": "ꀉꑌꈧꌠ，ꀉꑳꌕꂷꌋꆀꀉꑳꉬꂷꌌꆦꄻꉆ，ꉬꇮꃅꌌꀧꑌꉆ。",
+  "versusTextPong": "ꀱꀊꆨꃅꈩ",
+  "versusTextPongField": "ꄆꅇꐙꄉ Pong ꈩ。ꄊꏯꀋꉬꆏꉱꏯꇬꇬꇇꇀꃼꇀꑳꏯꌳ。",
+  "versusTextPongInfo": "ꈩꀜꊿꋍꂷꋍꂷꊨꏦꄆꅇꈌꏯꇬꇬꇇꇀꃼꇀꑳꏯꌳ。ꇬꂾꌐ3ꂷꊌꌠꊿꊋ。",
+  "versusTextPrecision": "ꊋꐛꃅꌌꊋꐛ",
+  "versusTextPrecisionAttempt": "ꉪꉚ",
+  "versusTextPrecisionInfo": "ꈩꀜꊿꑍꂷꊨꏦꃅꈯꄜꇬꄉꈌꈽꇬꑟꌠꊐ。ꈩꀜꊿꋍꂷꋍꂷ3ꃢ，ꏓꐯꇯ15 s。ꋍꃢꇬ100ꁧꊌꑟ，ꏓꌗꌠꀊꂥꌠꊋ。",
+  "versusTextPrecisionLast": "ꀋꂿꑘꃅꑍ",
+  "versusTextPrecisionPoints": "ꁸ",
+  "versusTextPrecisionStop": "ꀋꆏꃅ",
+  "versusTextPrecisionTarget": "ꇙꐺꌐꂷꁳꈯꄔꇬꎍ",
+  "versusTextPushUpDuel": "ꀀꀀꅥ",
+  "versusTextPushUpDuelInfo": "ꋍꁁꏯꌋꆀꋍꁁꏯꐯꇯ20ꂷꇬꄉꊋꇤꄉꎃꊒꃅꀂꏾꄩꅥꌠꃅ。ꃅꐨꑽꑌꃅꌠꃷꁨꀉꑌꃅꌠꌌꌌꉈꑴ。ꄸꈐꇬꐒꊀꌠꇬꆏ，ꄡꅉ。",
+  "versusTextRockPaper": "ꇓ、ꁱꂷ、ꅅ",
+  "versusTextRockPaperInfo": "ꌕꂷꌗꈭꐨꆏ，ꊿꑍꂷꐯꇯꇓꂵ、ꅥꍩꌋꆀꃢꈜꅐꇁ。ꌕꁥꑍꂷꊋꐛ。",
+  "versusTextSpade": "ꌧꃴ",
+  "versusTextSquatDuel": "ꀀꀀꄉꊋꑌꎭ",
+  "versusTextSquatDuelInfo": "ꋍꁁꏯꌋꆀꋍꁁꏯꐯꇯ20ꂷꇬꄉꊋꇤꄉꎃꐚꃅꑭꉱꄉꌠꃷꁨꀉꑌꃅꐛ。ꃅꐨꑽꑌꐛꌠꃷꁨꀉꑌꃅꐛꌠꆏꊋꐛ。ꄸꈐꇬꐒꊀꌠꇬꆏ，ꄡꑟ。",
+  "versusTextStaring": "ꑓꐊꉜꄉꊋꑌꎭ",
+  "versusTextStaringInfo": "ꑍꂷꑓꐊꉜ。ꇬꂾꑓꂭꌠꀋꉬꆏꒉꌠꊿꈔ。",
+  "versusTextStart": "ꇬꂾ",
+  "versusTextTap": "ꅥ！",
+  "versusTextTapRace": "ꐳꃅꅥ",
+  "versusTextTapRaceInfo": "ꋍꑊꐯꇯ10ꂷꇬꄉꐯꇯꐳꃅꊨꏦꇬꄀꄉꌠꌌคะแนꎷ。คะแนꀊꅰꀉꒉꌠꌌꊿꊌꅜ。",
+  "versusTextThumbWar": "ꇇꃀꊋꑌꎭ",
+  "versusTextThumbWarInfo": "ꑍꂷꇇꐊꋇꄉꉻꈩꀜꊿꇇꃀꉱꏯꅥꄉ3 s ꋇꈹꃅ。",
+  "versusTextTicTacToe": "ꐱꁱ",
+  "versusTextTicTacToeInfo": "ꋍꈭꋍꈭꃅꃅ。ꂴꅑꌠꌕꌺꎂꀕꃅꋍꈭꌠꊋꐛ。",
+  "versusTextTrafficLight": "ꂷꇭꅪꀕ",
+  "versusTextTrafficLightInfo": "ꀈꆧꆏꍑꄉꊨꏦꃛꂷꊐ。ꅪꈭꐨꊐꆏꈔ。ꇬꂾꊒꃅꊐꌠꊋ。",
+  "versusTextTurn": "ꀱ",
+  "versusTextTwerkDuel": "ꄆꑭꈩꅥꋓ",
+  "versusTextTwerkDuelInfo": "ꋍꑊꐯꇯꄆꑭꐂꌠꋍꑵꀉꒉꃅꐙꌠꃅ。ꊿꀉꁁꈧꌠꈁꁠꌌꄐꐨꀉꒉꌠꃅꐨꉜꄉꌌꁰꍋꌠꌋꆀ，ꈀꄸꑌꀋꎪꃅꃅꇫꑟꌠꀋꉬꀋꉆꀐ。",
+  "versusTextVersus": "ꐮꌉ",
+  "versusTextVs": "VS",
+  "versusTextWanted": "ꂿꃆꎹ",
+  "versusTextWantedFind": "ꎹꈹ",
+  "versusTextWantedInfo": "ꊨꏦꃅꄷꇬꄉ，35ꂷꁰꒌꇬꄉ3ꂷꄐꏤꌠꋌꌊꄉ，ꂴꈀꅐꈧꌠꌌꌊꈁꑽ。20ꂷꆏ，คะแนꎷꀊꂥꌠꌌꌊꈁꑽ；ꐯꌟꌠꆏ，ꐮꆽꀕ。",
+  "versusTextWins": "ꊋꀐ！",
+  "volumeTooltip": "ꃚꈯꄿ",
+  "wait": "ꆏꀉꄂꇁꉚꄉ……",
+  "webLoadGamesFailed": "ꈩꅍꄻꀋꄐ。ꅽꄆꅇꈴꅍꉜꄉ。",
+  "whatDoYouPreferUpper": "ꆏꀊꅰꃅꇿꇬꏾ？",
+  "yoNuncaUpper": "ꉢꃅꀋꋻ",
+  "rewardShop_reorderPlayers": "ꈩꊿꃅꐨꋊꄻ",
+  "rewardShop_statistics": "ꈩꌒꌗꎖ",
+  "rewardShop_bottleGame": "ꀻꊪꏮ",
+  "rewardShop_playTime": "ꈩꌒꄮꈉ",
+  "rewardShop_features": "ꄐꅍ",
+  "gameStats_progress": "ꈩꌒꐨ",
+  "gameStats_activity": "ꉢꈩꈍꑋꃅꀕ？",
+  "gameStats_time": "ꄮꈉ",
+  "gameStats_totalTime": "ꌐꄮ",
+  "gameStats_prompts": "ꌤꃆꌋꆀꊋꋠꐨ",
+  "gameStats_gamesAndSpins": "ꈩꈩꃷꁨꌋꆀꏮꏮꃷꁨ",
+  "gameStats_boardSpaces": "ꁱꂷ",
+  "gameStats_group": "ꉠꁥꌠ",
+  "gameStats_groupSize": "ꁥꌠꊻꂷ",
+  "gameStats_groupPlayers": "ꆏꈀꄸꌋꆀꐯꇯꈩ？",
+  "gameStats_averagePlayers": "ꐽꏡꃅꊿꈩꌠꃷꁨ",
+  "gameStats_noData": "ꄐꅍꀋꐥ",
+  "gameStats_versusDraws": "ꋍꁥꋍꁥ",
+  "gameStats_versusMatches": "ꈁꄸꈁꄸꌠꉻꑫꈩꅉꃷꁨ",
+  "gameStats_trackingNotice": "ꌗꄻꅍꀊꏀꌠꆏꋋꃢꄺꀱꈭꐨꄉꇬꇯꄉꄀꄉ。",
+  "gameStats_spins": "ꏮꈴꃷꁨ",
+  "rouletteModeForFun": "ꈩꌒꄟꉻ"
+}

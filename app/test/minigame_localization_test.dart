@@ -11,7 +11,7 @@ void main() {
       final match = RegExp(r'^app_(.+)\.arb$').firstMatch(file.uri.pathSegments.last);
       if (match != null) catalogs[match[1]!] = jsonDecode(file.readAsStringSync()) as Map<String, dynamic>;
     }
-    expect(catalogs, hasLength(179));
+    expect(catalogs, hasLength(182));
     const keys = [
       'connectFour', 'connectFourInfo', 'slidingTicTacToe', 'slidingTicTacToeInfo', 'selectPiece', 'selectDestination',
       'brisca', 'briscaInfo', 'briscaTrump', 'briscaShowHand', 'briscaNextTrick', 'secretSum', 'secretSumInfo', 'secretNumber', 'totalGuess', 'confirmChoice'

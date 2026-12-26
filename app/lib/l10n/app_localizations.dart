@@ -599,7 +599,10 @@ const Map<String, Locale> _frameworkLocaleFallbacks = <String, Locale>{
   'sus': Locale('fr'),
   'tsj': Locale('en'),
   'dje': Locale('fr'),
-  'wo': Locale('fr')
+  'wo': Locale('fr'),
+  'ii': Locale('zh'),
+  'sat': Locale('hi'),
+  'dv': Locale('ar')
 };
 
 bool _isPakistaniPunjabi(Locale locale) => locale.languageCode == 'pa' &&

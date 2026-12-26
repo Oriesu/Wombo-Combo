@@ -55,7 +55,7 @@ void main() {
 
   test('every retained ARB resolves to its own game language', () async {
     final catalogs = await GameData.availableCatalogs();
-    expect(appLocalizationData.length, 179);
+    expect(appLocalizationData.length, 182);
     final selected = selectableLocaleSignatures(catalogs);
     final effectiveArbs = selected.values.expand((signature) => signature.substring(0, signature.lastIndexOf('|')).split(RegExp(r'[/|]'))).toSet();
     expect(appLocalizationData.keys.toSet().difference(effectiveArbs), isEmpty);
