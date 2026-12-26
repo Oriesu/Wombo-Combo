@@ -340,6 +340,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           154
         ]
+      ],
+      "verdades": [
+        [
+          0,
+          180
+        ]
       ]
     }
   },
@@ -4977,11 +4983,340 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 153,
       "original": "你寧願每日醒嚟都吐，定係長期失禁？",
       "propuesta": "你寧願每日醒嚟都嘔，定係長期失禁？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 0,
+      "original": "---- 像咩動物？",
+      "propuesta": "---- 似咩動物？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 3,
+      "original": "你嘅邊個觀點最容易令呢一桌嘅人吵起嚟？",
+      "propuesta": "上次有得投票嘅選舉，你投咗畀邊個政黨？如果冇投，你會揀邊個？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 4,
+      "original": "你平時最常喺網上偷偷關注邊個？",
+      "propuesta": "你平時最鍾意上網 stalk 邊個？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 6,
+      "original": "你有冇發過自己嘅裸照？",
+      "propuesta": "你有冇 send 過自己嘅裸照？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 7,
+      "original": "你有冇差點死過？發生咗咩？",
+      "propuesta": "你有冇差啲死過？發生咗咩事？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 11,
+      "original": "你有冇同一個夜晚同好幾個人搞喺一齊？",
+      "propuesta": "你有冇同一晚同幾個人熱吻過？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 12,
+      "original": "你有冇食完嘢冇付錢就跑？",
+      "propuesta": "你有冇食完嘢唔埋單就走咗？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 14,
+      "original": "你會畀自己嘅生殖器取咩花名？",
+      "propuesta": "你會幫自己嗰度改咩花名？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 18,
+      "original": "你同幾多人親熱過？",
+      "propuesta": "你同幾多人熱吻過？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 22,
+      "original": "你最棒嘅一次性愛係同邊個？講出嚟！",
+      "propuesta": "你最正嘅一次做愛係同邊個？講出嚟！"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 23,
+      "original": "你哋一齊跑馬拉松：邊個第一個到終點，邊個差點將肺咳出嚟，邊個會作弊？",
+      "propuesta": "你哋一齊跑馬拉松：邊個第一個衝線，邊個差啲跑到斷氣，邊個會出貓？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 26,
+      "original": "你最長多久冇沖涼？",
+      "propuesta": "你試過最耐幾耐冇沖涼？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 27,
+      "original": "你自慰過最糟糕嘅地方係邊度？",
+      "propuesta": "你喺邊個地方打飛機最伏？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 29,
+      "original": "你細個嗰陣做過最壞嘅事係咩？如果其實冇嗰麼壞，就飲！",
+      "propuesta": "你細個嗰陣做過最曳嘅事係咩？如果唔係好曳，就飲！"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 31,
+      "original": "你出去玩時最常點咩飲料？",
+      "propuesta": "你最鍾意飲咩 cocktail？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 33,
+      "original": "你最長多久冇瞓覺？",
+      "propuesta": "你試過最耐幾耐冇瞓覺？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 38,
+      "original": "你一天自慰最多幾次？",
+      "propuesta": "你一日自慰最多幾多次？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 40,
+      "original": "你試過最辛苦、又焗住要去大便嘅地方係邊度？",
+      "propuesta": "你試過喺邊度焗住屙屎最唔舒服？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 42,
+      "original": "你喺床上做過最髒嘅事係咩？",
+      "propuesta": "你喺床上做過最鹹濕嘅事係咩？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 52,
+      "original": "失去處男/處女之身後，你最長多久冇性生活？",
+      "propuesta": "破處之後，你試過最耐幾耐冇做愛？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 53,
+      "original": "你多久冇去睇前任嘅社交平台咗？",
+      "propuesta": "你有幾耐冇去睇前任嘅社交平台？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 55,
+      "original": "講一個發生喺你身上嘅故事……都可能根本冇發生。其他人要猜真假。猜對嘅話你飲！",
+      "propuesta": "講個曾經發生喺你身上嘅故事……或者根本冇發生過。其他人要估真定假。估啱就你飲！"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 70,
+      "original": "你有冇喺廁所以外嘅地方大便？邊度？",
+      "propuesta": "你有冇喺廁所以外嘅地方屙屎？邊度？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 81,
+      "original": "你有冇同性做過愛？",
+      "propuesta": "你有冇同同性做過愛？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 84,
+      "original": "你有冇喺岳父母/公婆嘅床上做過愛？",
+      "propuesta": "你有冇喺另一半父母張床度做過愛？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 85,
+      "original": "過去一周你做愛超過兩次呀？",
+      "propuesta": "過去一個星期你做愛超過兩次呀？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 89,
+      "original": "你有冇經常對人哋撒嘅、關於自己嘅謊？",
+      "propuesta": "有冇啲關於自己嘅大話你成日同人講？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 93,
+      "original": "如果可以付錢回到過去某個時刻，你願意呀？幾多錢、邊個時刻、點解？",
+      "propuesta": "如果畀錢可以返去以前某個時刻，你會唔會畀？畀幾多、返去幾時同點解？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 106,
+      "original": "你嘅搜索記錄入面最丟臉嘅內容可能係咩？",
+      "propuesta": "你嘅搜尋紀錄入面最瘀嘅嘢可能係咩？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 117,
+      "original": "如果你唔小心將裸照發咗入班群或工作群，而且刪唔走，你會點算？",
+      "propuesta": "如果你唔小心將裸照 send 咗入班 group 或公司 group，而且刪唔走，你會點算？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 120,
+      "original": "如果你嘅兄弟姐妹嘅另一半嚟撩你，你會點算？",
+      "propuesta": "如果你兄弟姊妹嘅另一半嚟溝你，你會點算？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 122,
+      "original": "如果有人拎你最大嘅秘密勒索你10萬蚊，你會點算？",
+      "propuesta": "如果有人拎你最大嘅秘密勒索你9.5萬港幣（5.7萬人民幣／8.1萬澳門幣），你會點算？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 124,
+      "original": "如果發現自己喺唔知情嘅情況下同二代表親瞓過，你會點算？",
+      "propuesta": "如果發現自己唔知情之下同遠房表親上過床，你會點算？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 126,
+      "original": "如果有人畀你5萬蚊，要你喺100個人面前跳脫衣舞，你會點算？",
+      "propuesta": "如果有人畀你4.75萬港幣（2.85萬人民幣／4萬澳門幣），要你喺100個人面前跳 striptease，你會點算？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 129,
+      "original": "如果第一次去岳父母/公婆家就將廁所堵咗，你會點算？",
+      "propuesta": "如果第一次去另一半父母屋企就塞咗個廁所，你會點算？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 130,
+      "original": "你最希望邊個玩家安靜一陣子？",
+      "propuesta": "你最想邊個玩家收聲一陣？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 135,
+      "original": "你覺得 ---- 寧願每句結尾都罵人，定係每句都打一個嗝？猜錯就飲",
+      "propuesta": "你覺得 ---- 寧願每句結尾都鬧人，定係每句都打個嗝？估錯就飲"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 141,
+      "original": "你覺得現場邊個嘅最大、邊個嘅最小、邊個嘅最醜？",
+      "propuesta": "你覺得現場邊個條J最大、邊個最細、邊個最樣衰？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 144,
+      "original": "如果畀你1000萬蚊，你會同另一半分手嗎？",
+      "propuesta": "如果畀你950萬港幣（570萬人民幣／810萬澳門幣），你會同另一半分手嗎？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 161,
+      "original": "如果每同一個人親熱過就有10蚊，你而家買得起咩？",
+      "propuesta": "如果每同一個人熱吻過就有9.5港幣（5.7人民幣／8澳門幣），你而家買得起咩？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 163,
+      "original": "畀你3000蚊，你願唔願意食一隻曱甴？最低幾多錢肯食？",
+      "propuesta": "畀你2,850港幣（1,700人民幣／2,400澳門幣），你肯唔肯食一隻曱甴？最少要幾多錢？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 167,
+      "original": "你有冇睇色情片時畀抓過？",
+      "propuesta": "你有冇睇 AV 嗰陣畀人捉到過？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 172,
+      "original": "你會喺沖涼時尿尿呀？",
+      "propuesta": "你會唔會沖涼嗰陣屙尿？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 174,
+      "original": "畀你50萬蚊，你願唔願意將 ---- 塊面紋喺身上？",
+      "propuesta": "畀你47.5萬港幣（28.5萬人民幣／40萬澳門幣），你肯唔肯將 ---- 塊面紋喺身上？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 175,
+      "original": "畀你5000蚊，你願唔願意吞一個陌生人嘅精液？最低幾多錢肯做？",
+      "propuesta": "畀你4,750港幣（2,850人民幣／4,050澳門幣），你肯唔肯吞陌生人嘅精液？最少要幾多錢？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 177,
+      "original": "你會同性做愛呀？",
+      "propuesta": "你會唔會同同性做愛？"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 179,
+      "original": "你哋一齊去party：邊個最先瞓着，邊個會酒精中毒，邊個會同主人上床？",
+      "propuesta": "你哋一齊去 party：邊個最先瞓着，邊個會酒精中毒，邊個會同搞 party 嗰個上床？"
     }
   ],
   "siguiente": [
     "non_ios",
-    "verdades",
+    "retos",
     0
   ]
 }
