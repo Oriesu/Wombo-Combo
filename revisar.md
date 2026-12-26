@@ -268,6 +268,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           413
         ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          133
+        ]
       ]
     },
     "non_ios": {}
@@ -531,11 +537,88 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 371,
       "original": "說出3個你可能會染上 COVID-19 的原因",
       "propuesta": "說出3個讓你寧願確診 COVID-19 的理由"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 3,
+      "original": "如果是假裝搶劫，你最不想把誰拉進來？",
+      "propuesta": "如果計畫一場假想的搶劫，你最不想讓誰加入？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 22,
+      "original": "誰最想自己的另一半？",
+      "propuesta": "誰最可能想念自己的另一半？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 23,
+      "original": "誰最有可能70歲了還很辣？",
+      "propuesta": "誰最可能到了70歲還是最辣的那個？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 24,
+      "original": "誰最在意社群平台的按讚數？",
+      "propuesta": "誰最可能對社群平台的按讚數超級執著？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 56,
+      "original": "誰最有可能處男/處女到死？",
+      "propuesta": "誰最有可能到死都還是處男或處女？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 60,
+      "original": "誰最有可能聊天時完全不給別人說話？",
+      "propuesta": "誰最有可能聊天時完全不給別人說話的機會？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 77,
+      "original": "誰最有可能出家當修女？",
+      "propuesta": "誰最有可能出家當尼姑？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 109,
+      "original": "誰最有可能表面正常、私下其實超級變態？",
+      "propuesta": "誰最有可能表面看不出來，私下裡什麼事都超龜毛？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 120,
+      "original": "誰的父母最有可能其實是兄妹？",
+      "propuesta": "誰的父母最有可能其實是親兄妹或姐弟？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 124,
+      "original": "誰最有可能為了更好的成績和老師上床？",
+      "propuesta": "誰最有可能為了更高的成績和大學老師上床？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 129,
+      "original": "誰最有可能吃 威而鋼？",
+      "propuesta": "誰最有可能吃威而鋼？"
     }
   ],
   "siguiente": [
     "ios",
-    "quienMasProbableFrases",
+    "preferencias",
     0
   ]
 }
