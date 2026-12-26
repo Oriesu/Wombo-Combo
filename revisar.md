@@ -348,6 +348,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           283
         ]
+      ],
+      "equipos": [
+        [
+          0,
+          128
+        ]
       ]
     }
   },
@@ -8877,11 +8883,151 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 283,
       "original": "Tamom bo‘lding: #### burpi qil",
       "propuesta": "Bo‘pti, chidash kerak: #### ta burpi qil"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "equipos",
+      "indice": 2,
+      "original": "----, jamoangga bog‘liqsan: jamoangdagi har bir singan yoki tirnalgan telefon ekrani uchun ich",
+      "propuesta": "----, jamoangga bog‘liqsan: jamoangdagi har bir singan yoki tirnalgan telefon ekrani uchun 1 qultum ich"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "equipos",
+      "indice": 4,
+      "original": "----, jamoangdan shot ichadigan bir o‘yinchini tanla. U rad etsa, jamoang bu raundda yutqazadi.",
+      "propuesta": "----, jamoangdan bir kichik qadah ichadigan o‘yinchini tanla. U rad etsa, jamoang bu raundda yutqazadi."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "equipos",
+      "indice": 7,
+      "original": "----, raqib jamoaning kiyimlarini 1 daqiqa diqqat bilan ko‘r. Keyin chiqib tur; ular outfitlari haqida 6 savol tayyorlaydi. 3 tasini topsang jamoang yutadi.",
+      "propuesta": "----, raqib jamoaning kiyimlarini 1 daqiqa diqqat bilan ko‘r. Keyin chiqib tur; ular kiyimlari haqida 6 savol tayyorlaydi. 3 tasini topsang jamoang yutadi."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "equipos",
+      "indice": 9,
+      "original": "----, jamoang alifboni teskari tartibda, har bir o‘yinchi bittadan harf aytib, xatosiz tugatsin. Kimdir xato qilsa, jamoang yutqazadi; uddalasangiz, raqib jamoa yutqazadi.",
+      "propuesta": "----, jamoang alifboni teskari tartibda, har bir o‘yinchi bittadan harfni chiqsin. Kimdir xato qilsa, jamoang raundni yutqazadi. Alifboning boshiga yetsangiz, raqib jamoa yutqazadi."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "equipos",
+      "indice": 17,
+      "original": "Har jamoa shot ichadigan bir o‘yinchi tanlaydi. Tugatgach stakanni teskari qo‘yib, ustiga barmoq qo‘yadi va atrofida 5 marta aylanadi. Tezroq tugatgan yutadi.",
+      "propuesta": "Har jamoa bir kichik qadah ichadigan bir o‘yinchi tanlaydi. Tugatgach stakanni teskari qo‘yib, ustiga barmoq qo‘yadi va atrofida 5 marta aylanadi. Tezroq tugatgan yutadi."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "equipos",
+      "indice": 52,
+      "original": "Har jamoa bir vakilni xonadan chiqaradi. Keyin jamoa a’zolari tanasiga 3 ta buyum yashiriladi. Ko‘zi bog‘langan vakillar 2 daqiqada raqib jamoaning buyumlarini topadi.",
+      "propuesta": "Har jamoa bir vakilni xonadan chiqaradi. Keyin har jamoa o‘z a’zolari tanasida uchta buyum yashiradi. Ko‘zlari bog‘langan vakillar raqib jamoaning buyumlarini topish uchun ikki daqiqaga ega. Ko‘proq buyum topgan jamoa yutadi."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "equipos",
+      "indice": 54,
+      "original": "Har jamoa son mushaklari eng kuchli o‘yinchini tanlaydi. 20 soniyada kim ko‘proq squat qilsa yutadi.",
+      "propuesta": "Har jamoa sonlari eng zo‘r o‘yinchini tanlaydi. 20 soniyada kim ko‘proq o‘tirib-tursa, yutadi."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "equipos",
+      "indice": 56,
+      "original": "Har jamoa vakil tanlaydi va stakanini to‘ldiradi. Kim birinchi tugatib flip cup qilsa yutadi.",
+      "propuesta": "Har jamoa vakil tanlaydi va vakillar stakanlarini to‘ldiradi. Kim ichib tugatib, stakanni birinchi bo‘lib havoda aylantirgancha og‘zini pastga qilib qo‘ndira olsa, yutadi."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "equipos",
+      "indice": 75,
+      "original": "TikTokda post joylagan o‘yinchilari eng ko‘p jamoa bu raundda yutqazadi.",
+      "propuesta": "Instagram Reels’ga video joylagan o‘yinchilari eng ko‘p jamoa raundni yutqazadi."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "equipos",
+      "indice": 77,
+      "original": "Yaqinda yangi ish boshlagan o‘yinchi qaysi jamoada bo‘lsa, jamoasi uni tabriklab tost qiladi va ichadi",
+      "propuesta": "Yaqinda yangi ish boshlagan o‘yinchi qaysi jamoada bo‘lsa, jamoasi uni tabriklab tost qiladi va ichadi. Yangi ishing muborak!"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "equipos",
+      "indice": 83,
+      "original": "C, M va T harflaridan boshlanadigan bittadan buyumni birinchi topgan jamoa yutadi.",
+      "propuesta": "K, M va T harflaridan boshlanadigan bittadan buyumni birinchi topgan jamoa yutadi."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "equipos",
+      "indice": 85,
+      "original": "Instagramda ex’ini hali ham follow qiladiganlari ko‘proq jamoa yutadi.",
+      "propuesta": "Instagramda sobiq sevgilisini hali ham kuzatadigan a’zolari ko‘proq jamoa yutadi."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "equipos",
+      "indice": 90,
+      "original": "Tilini burningga birinchi tekkiza olgan o‘yinchi jamoasiga g‘alaba olib keladi.",
+      "propuesta": "Tilini o‘z burniga tekkiza olgan o‘yinchi jamoasiga g‘alaba olib keladi."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "equipos",
+      "indice": 95,
+      "original": "Hamma bir xil yuz ifodasini qilgan guruh selfisini birinchi olgan jamoa yutadi.",
+      "propuesta": "Hamma bir xil imo-ishora yoki yuz ifodasini qilgan guruh selfisini birinchi olgan jamoa yutadi."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "equipos",
+      "indice": 100,
+      "original": "Bu o‘yinni o‘ynashni taklif qilgan dahoni tabriklaymiz! Uning jamoasi bu raundni avtomatik yutadi.",
+      "propuesta": "Bu o‘yinni o‘ynashni taklif qilgan dahoni tabriklaymiz! Jamoang bu raundni avtomatik yutadi."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "equipos",
+      "indice": 109,
+      "original": "Jamoaviy ravishda Eurovision qo‘shiqlarining eng ko‘p nakoratini kuylay olgan jamoa yutadi.",
+      "propuesta": "Jahon chempionati qo‘shiqlaridan eng ko‘p naqoratni birgalikda kuylay olgan jamoa yutadi."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "equipos",
+      "indice": 111,
+      "original": "A'zolari jami eng ko'p soat va uzuklarga ega bo'lgan jamoa g'alaba qozonadi",
+      "propuesta": "A’zolaridagi jami soat va uzuklar soni eng ko‘p jamoa yutadi."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "equipos",
+      "indice": 112,
+      "original": "Eng qimmat outfit egasi bor jamoa yutadi.",
+      "propuesta": "Eng qimmat kiyim kiygan o‘yinchisi bor jamoa yutadi."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "equipos",
+      "indice": 114,
+      "original": "Bugundan oldin Wombo Combo o‘ynagan bo‘lsang qo‘l ko‘tar. Ko‘proq qo‘l ko‘tarilgan jamoa yutadi.",
+      "propuesta": "Shu kechadan oldin Wombo Combo o‘ynagan bo‘lsang qo‘l ko‘tar. Ko‘proq qo‘l ko‘tarilgan jamoa yutadi."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "equipos",
+      "indice": 118,
+      "original": "Jamoalar navbat bilan uchrashuvni bekor qilish bahonalarini aytsin. Birinchi takrorlagan yoki yangi bahona topolmagan jamoa bu raundda yutqazadi.",
+      "propuesta": "Navbat bilan kechki sayrni bekor qilish bahonalarini ayting. Birinchi bahonani takrorlagan yoki g‘oyasi tugagan jamoa raundni yutqazadi."
     }
   ],
   "siguiente": [
     "non_ios",
-    "equipos",
+    "beber",
     0
   ]
 }
