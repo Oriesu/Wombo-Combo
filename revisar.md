@@ -334,6 +334,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           154
         ]
+      ],
+      "verdades": [
+        [
+          0,
+          180
+        ]
       ]
     }
   },
@@ -22968,11 +22974,1278 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 154,
       "original": "گهینهر چهیی داکیېرسینگ: یهنگی کامپیوتېرینگې داکولسینمی یاکی جینس هگزهنگه?",
       "propuesta": "قیناغن چای پیاله‌نگ توکیلسه قیسی‌نی تنله‌یسن: یانگی کامپیوترینگ‌گه توکولشینی یا جنسی عضونگگه؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 0,
+      "original": "---- قهیسی ههیاهنه مېنگزېیېر?",
+      "propuesta": "---- قیسی حیوانگه اوخشه‌یدی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 1,
+      "original": "قهیسی مولتفیلم گههریمهنی بیلهن سېکس قیلهردینگ?",
+      "propuesta": "قیسی کارتون قهرمانی بیلن سکس قیله‌سن؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 2,
+      "original": "بهکیرلیگینگی نېچه یهشینگده وی کیم بیلهن ییتیردینگ?",
+      "propuesta": "باکره‌لیگینگنی نِچه یاشینگ‌ده و کِم بیلن یوقاتدینگ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 3,
+      "original": "سانگکی سهیلهاده قهیسی پهرتییه اواز بېردینگ?",
+      "propuesta": "آخیرگی انتخاباتده قیسی حزبگه آواز بیردینگ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 4,
+      "original": "کیملېری یجتیمایی مېدیهده یهشیرین یزهرلهپ یارسونگ?",
+      "propuesta": "اجتماعی شبکه‌لرده اوده‌تده کِمنی یشیرینچه کۉزته‌یسن؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 5,
+      "original": "هېچ وهقت جینسیی وگرونگ ههقیده شوبهې قیلدینگمی?",
+      "propuesta": "هیچ جنسی میلانینگگه شک قیلگنمی‌سن؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 6,
+      "original": "هېچ وهقت یهلهنگءاچ سورهتینگی یبېردینگمی?",
+      "propuesta": "هیچ یالنگاچ صورتینگنی یوبارگنمی‌سن؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 7,
+      "original": "هېچ وهقت الوم بیلهن یوزبې-یوز بالدونگمی? نیمه بالدی?",
+      "propuesta": "هیچ اولیمگه یاقین بولگنمی‌سن؟ نیمه بولدی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 8,
+      "original": "هېچ وهقت وچ هدهملیک سېکس قیلدینگمی? ېتمېدیک بۉلسهنگ یچ, بېلکی بو سېنگه کامېک ېدېر",
+      "propuesta": "هیچ اوچ نفرلیک سکس قیلگنمی‌سن؟ قیلمه‌گن بولسنگ ایچ، شاید بو یاردم بیره‌دی"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 9,
+      "original": "هېچ وهقت «چیگلی دویش» گاردونگمی? هېکهیه قیل",
+      "propuesta": "هیچ احتلام بولگنمی‌سن؟ آیتب بیر"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 10,
+      "original": "هېچ وهقت دوشېگې دهنگیلدینگمی?",
+      "propuesta": "هیچ بیر آدم سېنی یتاقگه باغلب قویگن‌می؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 11,
+      "original": "هېچ وهقت بیر گیجېدې بیرنېچې ادهم بیلهن اپوشدینگ یاکی فلیرتینگ بالدومی?",
+      "propuesta": "بیر کِچه‌ده بیر نِچه آدم بیلن شوریده اوپیشگن‌می‌سن؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 12,
+      "original": "هېچ وهقت ههسهبی تالېمېن چیکدینگمی?",
+      "propuesta": "هیچ حسابنی تولمه‌ی چقب کِتگنمی‌سن؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 13,
+      "original": "دوشده هیتدیم هیدیهرمینگ?",
+      "propuesta": "دوش‌ده قوشیق آیته‌سنمی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 14,
+      "original": "جینس هگزهنگه قهندهی لهکهم دهکهردینگ?",
+      "propuesta": "جنسی عضولرینگگه قنده‌ی لقب قویه‌سن؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 15,
+      "original": "سېنینگ پیکیرینگچې ---- یاتاقده قهندهی?",
+      "propuesta": "---- یتاق‌ده قنده‌ی دیب اویله‌یسن؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 16,
+      "original": "سانگکی سېکس تېجریبېلېرینگ قهندهی بالدی?",
+      "propuesta": "آخیرگی جنسی تجربه‌لرینگ قنده‌ی بولدی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 17,
+      "original": "نېچه ادهم بیلهن سېکس ېتدینگ?",
+      "propuesta": "نِچه آدم بیلن سکس قیله‌گن‌سن؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 18,
+      "original": "نېچه ادهم بیلهن اپوشدینگ یاکی فلیرتینگ بالدی?",
+      "propuesta": "نِچه آدم بیلن شوریده اوپیشگن‌سن؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 19,
+      "original": "بیرینچی نهوبهت نېچه یهشینگده سېکس ېتدینگ?",
+      "propuesta": "بیرینچی مرضه سکس قیلگن‌ده نِچه یاشینگ بار ایدی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 20,
+      "original": "قهیسی هرتیست بیلهن بیر دېلی کېچه گېچیرېردینگ?",
+      "propuesta": "قیسی هنرمند بیلن بیر شورلوق کِچه اوتکزه‌سن؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 21,
+      "original": "قهیسی مهشهور ادهم بیلهن سېکس قیلهردینگ?",
+      "propuesta": "قیسی مشهور آدم بیلن سکس قیلگینگ کِله‌دی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 22,
+      "original": "ېنگ یهخشی سېکس تېجریبېنگ کیم بیلهن بالدی? گهپ بېر!",
+      "propuesta": "انگ یخشی سکسینگ کِم بیلن بولگن؟ آیتب بیر!"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 23,
+      "original": "مهرهفان یلگهسهنگیز: کیم بیرینجی گېلهر, کیمینگ ایکېنی چیقهر کهبی بالهر وی کیم هلدهر?",
+      "propuesta": "همه‌نگیز ماراتون چوپه‌سیز: کِم بیرینچی کېله‌دی، کِم‌نینگ اُپکه‌سی چقب کِته‌ی دېیدی و کِم آلدش قیلدی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 24,
+      "original": "روهلهره ینهنیهرمینگ?",
+      "propuesta": "ارواحلرگه ایشنه‌سنمی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 25,
+      "original": "سېکس قیلگهن ېنگ گېنگ یېرینگ نیرې?",
+      "propuesta": "سکس قیلگن انگ عجیب جایینگ قیر؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 26,
+      "original": "سووگه دوشمېن ېنگ کۉپ نېچه وهقت گېچیردینگ?",
+      "propuesta": "انگ اوزاق نِچه وقت چوملمَی یوردینگ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 27,
+      "original": "مهستوربهتسییه قیلگهن ېنگ یامان یېرینگ نیرې?",
+      "propuesta": "استمناء قیلگن انگ یامان جایینگ قیر؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 28,
+      "original": "کۉرگهن ېنگ گېنگ پارنا ایدېان قهیسی?",
+      "propuesta": "کورگن انگ عجیب پورنو ویدیو قیسی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 29,
+      "original": "چهگهلیکده قیلگهن ېنگ کهتته یهرهمهزلیگینگ نیمه? کهتته نهرسه ېمهس بۉلسه, یچ!",
+      "propuesta": "بله‌لیک‌ده قیلگن انگ کته شوخلیکینگ نیمه؟ جوده کته امس بولسه، ایچ!"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 30,
+      "original": "سېکس وهقتی سینهب کۉرگهن ېنگ گېنگ پازیسییهنگ قهیسی?",
+      "propuesta": "سکس وقتی‌ده سینب کورگن انگ عجیب پوزه‌نگ قیسی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 31,
+      "original": "ېنگ یاقتیرهدیگهن هلکاگاللی یچگینگ قهیسی?",
+      "propuesta": "انگ یاقتیره‌دیگن الکوللی کوکتیلینگ قیسی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 32,
+      "original": "جینسیی فهنتهزییهنگ نیمه?",
+      "propuesta": "جنسی خیالینگ نیمه؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 33,
+      "original": "وکلهمهن گېچیرېن ېنگ کۉپ سهگهدینگ نېچه?",
+      "propuesta": "اوخلمَی اوتکزگن انگ کوپ ساعتینگ نِچه؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 34,
+      "original": "ېنگ کهتته گارکونگ نیمه?",
+      "propuesta": "انگ کتّه قورقووینگ نیمه؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 35,
+      "original": "ېنگ یهخشی هېسییېتینگ نیمه?",
+      "propuesta": "انگ یخشی خصوصیتینگ نیمه؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 36,
+      "original": "ېنگ یامان کېمچیلیگینگ نیمه?",
+      "propuesta": "انگ یامان کمچیلیگینگ نیمه؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 37,
+      "original": "ېنگ یاقتیرهدیگهن سېکس پازهنگ قهیسی? کۉرسهت!",
+      "propuesta": "انگ یخشی کورگن سکس حالتی‌نگ قیسی؟ کورست!"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 38,
+      "original": "بیر گوندې مهستوربهتسییه قیلیش رېکاردینگ نېچه?",
+      "propuesta": "بیر کون‌ده استمناء قیلش ریکوردینگ نِچه؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 39,
+      "original": "هېچ کیمې هیتمهیهن ېندیگینگ نیمه?",
+      "propuesta": "هیچ کِمگه آیتالمه‌دیگن عادتینگ نیمه؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 40,
+      "original": "کهتته یشینگی ېتمېلی بۉلگهن ېنگ انگهیسیز یېرینگ نیرې?",
+      "propuesta": "حاجت قیلشینگ کِره‌ک بولگن انگ ناقولای جای قیر؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 41,
+      "original": "سېکس ېتمېلی بۉلگهن ېنگ انگهیسیز یېرینگ نیرې?",
+      "propuesta": "سکس قیلگن انگ ناقولای جایینگ قیر؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 42,
+      "original": "یاتاقده قیلگهن ېنگ ههپه زهدینگ نیمه?",
+      "propuesta": "یتاق‌ده قیلگن انگ بی‌حیا ایشینگ نیمه؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 43,
+      "original": "گېچیرېن ېنگ یامان دوشوشیگینگ قهیسی? نیمه وچون?",
+      "propuesta": "انگ یامان اوچراشووینگ قنده‌ی بولگن؟ نیمه اوچون؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 44,
+      "original": "ېنگ وتهنچلی پورسهدینگ قهیسی?",
+      "propuesta": "انگ اویاتلی وقتی‌نگ قیسی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 45,
+      "original": "سېنینگ بیلهن بیر کېچه گېچیرمېک وچون بهههنینگ نېچه بالهردی?",
+      "propuesta": "سېنینگ بیلن بیر کِچه اوتکزیش‌نینگ قیمتینی آیت"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 46,
+      "original": "100 ییل دانگدوریلهن یهگدهیدهن ایهنهنینگده بیرینچی سارهگینگ نیمه بالهردی?",
+      "propuesta": "100 ییل موزلب قالگن‌دن کِین اویغانسنگ بیرینچی سوالینگ نیمه بولردی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 47,
+      "original": "تېلېفانونگدهکی ېنگ یهخشی 3 پراگرهممه قهیسی?",
+      "propuesta": "موبایلینگ‌ده‌گی انگ یخشی 3 اپلیکیشن قیسی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 48,
+      "original": "اخیرگی مهرته قهچان مهستوربهتسییه قیلگهنسیز?",
+      "propuesta": "آخیرگی مرضه قچان استمناء قیلدینگ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 49,
+      "original": "ېنگ سانگکی نهوبهت قهچان سېکس ېتدینگ?",
+      "propuesta": "آخیرگی مرضه قچان سکس قیلدینگ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 50,
+      "original": "---- بیلهن دیلینگی گاشوپ اپوشمېک وچون نېچه یچگی کېرهک?",
+      "propuesta": "---- بیلن تیل قوشیب اوپیش اوچون نِچه پیاله شراب ایچشینگ کِره‌ک؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 51,
+      "original": "نېچه هیلیک هلیهنگ?",
+      "propuesta": "نِچه پول تاپه‌سن؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 52,
+      "original": "بهکیرلیگینگی ییتیرېنینگدېن سۉنگ سېکس ېتمېن ېنگ وزاق نېچه وهقت گېچیردینگ?",
+      "propuesta": "باکره‌لیگینگنی یوقاتگن‌دن کِین انگ اوزاق نِچه وقت سکسسز یوردینگ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 53,
+      "original": "الدینگی سېوگیلینگ یجتیمایی مېدییهسینه سېرېتمېنینگې نېچه وهقت بالدی?",
+      "propuesta": "اولدینگی شریکینگ‌نینگ اجتماعی شبکه‌لرینی کورمه‌گنینگگه نِچه وقت بولدی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 54,
+      "original": "بیز بیلمېیېن بیر نهرسهنگنی هیت یاکی 2 قولتوم یچ",
+      "propuesta": "سېندن بیز بیلمه‌دیگن بیر نرسه‌نی آیت یا 2 قولتوم ایچ"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 55,
+      "original": "بهشینگدهن گېچېن یاکی ایلهپ تهپهن بیر هېکهیه هیت. باشقهلهر یهلهنمی-داگریمی چهکلهسین. داگری تهپسهلهر, یچ!",
+      "propuesta": "باشینگدن اوتگن یا اوتمه‌گن بیر حکایه آیت. اویینچیلر راست یا یالغان‌لیگینی تاپسین. توغری تاپسالر، ایچ!"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 56,
+      "original": "ېنگ سانگکی سېکس تېجریبېنگ قهندهی بالدی? گهپ بېر",
+      "propuesta": "آخیرگی مرضه سکس قیلگن‌ینگ قنده‌ی بولدی؟ آیتب بیر."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 57,
+      "original": "قهیسی هیدیمی بهشیندهن سانگونه گهچه یهتدهن بیلیېنگ?",
+      "propuesta": "قیسی قوشیق‌نینگ همه سوزینی یاد بیله‌سن؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 58,
+      "original": "قهیسی ۉیینچینینگ xxx ایدېاسینی گارېردینگ?",
+      "propuesta": "قیسی اویینچینی‌نگ XXX ویدیوسینی کوره‌سن؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 59,
+      "original": "1-دهن 10-ه گهچه سېکسدېکی ۉز بهههنگ نېچه?",
+      "propuesta": "یتاق‌ده اۉزینگ‌گه 1-دن 10-گه‌چه نِچه نمره بیره‌سن؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 60,
+      "original": "قهیسی ۉیینچی بیلهن سېکس قیلهردینگ, ههیسیسینه ایلېنېردینگ وی ههیسیسینی الدورېردینگ? هیتمهسهنگ 3 قولتوم یچ",
+      "propuesta": "قیسی اویینچی بیلن سکس قیلشینگ، قیسی بیلن ازدواج قیلشینگ و قیسی‌نی اولدیرشینگنی آیت یا 3 قولتوم ایچ"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 61,
+      "original": "بیرینچی سېکس قیلگهن یېرینگ نیرې?",
+      "propuesta": "بیرینچی مرضه سکس قیلگن جایینگ قیر؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 62,
+      "original": "گوروه سېنگه بیر سهوال بېرېر. تۉله داگری جهواب بېر یاکی 2 قولتوم یچ",
+      "propuesta": "گروه سېنگه بیر سوال بیره‌دی. عملاً راست جواب بیر یا 2 قولتوم ایچ"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 63,
+      "original": "ولولیک ههکیکهتدهن ماهوممی? نیمه وچون?",
+      "propuesta": "سایز حقیقتاً مهم‌می؟ نیمه اوچون؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 64,
+      "original": "سینهب کۉرگهن ههممه نېچه سېریشدېلېرینگی سهنه. هېچ نهرسه هیتمهسهنگ, یچ!",
+      "propuesta": "سینب کورگن همّه مخدر مادّه‌لرینی سنه. هیچ بیر‌سی‌نی آیت‌مه‌سنگ، ایچ!"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 65,
+      "original": "2040-نجی ییل: کیم بهی, کیم وچیهن مهشینه سوریېر وی کیم کاپرینینگ هشهگینده یهشهیهر?",
+      "propuesta": "2040-ییل: کِم بای، کِم اوچر ماشین هایدی‌دی و کِم کوپریک آستی‌ده یشه‌یدی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 66,
+      "original": "هااپ هستیندهسینگ وی 2 ایونچه قۉنگءیراق ېدیېرسینگ: کیم دېررېا جهواب بېرېر, کیم بیر ههفته سۉنگ?",
+      "propuesta": "خطر‌ده‌سن و 2 اویینچی‌گه تلفون قیله‌سن: کِم دارحال آله‌دی، کِم بیر هفته‌دن کِین جواب بیره‌دی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 67,
+      "original": "هشیکمینگ? کیمې?",
+      "propuesta": "عاشقمِسن؟ کِمگه؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 68,
+      "original": "شو یېرده اتورهن یککی ادهم بیلهن وچ هدهملیک سېکس ېدېردینگمی?",
+      "propuesta": "بو یرده‌گی اککی آدم بیلن اوچ نفرلیک سکس قیلگینگ کِله‌دی‌می؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 69,
+      "original": "ۉز جینسینگدهکی بیرینی اپوپ گاردونگمی?",
+      "propuesta": "هیچ اۉز جنسینگ‌ده‌گی آدم‌نی اوپگنمی‌سن؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 70,
+      "original": "هاجهتخانه ېمهس یېرده تېرېت قیلدینگمی? نیرېدې?",
+      "propuesta": "هیچ حاجتخانه امس جای‌ده حاجت قیلگنمی‌سن؟ قیر‌ده؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 71,
+      "original": "بیرینینگ هرکهسینی یهلهدینگمی یاکی سېنگه ېتدیلېرمی?",
+      "propuesta": "بیر آدم‌نینگ قومبه‌سینی یلگنمی‌سن یا سېنینگ قومبه‌نگنی یلگلرمی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 72,
+      "original": "هېچ وهقت سېکس اینهاهجینی ساهت هلدینگمی? ههیسیسینی?",
+      "propuesta": "هیچ سکس اویینچاغی ساتیب آلگنمی‌سن؟ قیسی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 73,
+      "original": "ېکزهمېندې هېچ وهقت گاچوردینگمی?",
+      "propuesta": "هیچ امتحان‌ده نقل قیله‌گنمی‌سن؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 74,
+      "original": "انه-اتهنگ سېکس ېدیشینی ېشیتدینگمی یاکی گاردونگمی?",
+      "propuesta": "آته‌اننگنی سکس قیلگنینی اشیتگن یا کورگنمی‌سن؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 75,
+      "original": "مهست وهقتینگ پوشمهن قیلگهن بیر نهرسهنگنی قیلدینگمی?",
+      "propuesta": "مست حالده بیر ایش قیلیب، کِین اونگه پوشایمان بولگنمی‌سن؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 76,
+      "original": "ارگییه گهتنهشدینگمی? گهتنهشهردینگمی?",
+      "propuesta": "هیچ اورگیه‌گه قاتنشگنمی‌سن؟ قاتنشه‌سنمی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 77,
+      "original": "ینتېرنېتدې تهنشهن بیری بیلهن دوشوشدینگمی?",
+      "propuesta": "انترنیت‌ده تانیشگن آدم بیلن یوزمه‌یوز اوچراشگنمی‌سن؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 78,
+      "original": "هېچ وهقت بیر نهرسه اگورلهدینگمی?",
+      "propuesta": "هیچ بیر نرسه اوغیرلگنمی‌سن؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 79,
+      "original": "باکیرهلیک قیلدینگمی? کیم بیلهن?",
+      "propuesta": "شریکینگگه خیانت قیلگنمی‌سن؟ کِم بیلن؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 80,
+      "original": "تېلېفان ارقهلی سېکس قیلدینگمی? قیلگهن بۉلسهنگ گهپ بېر, ېتمېدیک بۉلسهنگ یچ!",
+      "propuesta": "هیچ تلفون آرقه‌لی سکس قیلگنمی‌سن؟ ها بولسه آیتب بیر، یوغ بولسه ایچ!"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 81,
+      "original": "ۉز جینسینگدهکی بیری بیلهن سېکس قیلدینگمی?",
+      "propuesta": "هیچ اۉز جنسینگ‌ده‌گی آدم بیلن سکس قیلگنمی‌سن؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 82,
+      "original": "شو یېرده اتورهنلهرینگ بیری بیلهن سېکس قیلدینگمی?",
+      "propuesta": "بو یرده‌گی بیر آدم بیلن سکس قیلگنمی‌سن؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 83,
+      "original": "انه-اتهنگ دوشېگیندې سېکس قیلدینگمی?",
+      "propuesta": "هیچ آته‌اننگ‌نینگ یتاغیده سکس قیلگنمی‌سن؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 84,
+      "original": "گهیینلهرینگ دوشېگیندې سېکس قیلدینگمی?",
+      "propuesta": "هیچ قاینه‌تا-قاینه‌اننگ یتاغیده سکس قیلگنمی‌سن؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 85,
+      "original": "سانگکی ههفته یککی گېزېکدېن کۉپ سېکس قیلدینگمی?",
+      "propuesta": "اوتگن هفته اککی مرضه‌دن کوپ سکس قیلدینگمی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 86,
+      "original": "کۉپچیلیک جاییده سېکس قیلدینگمی?",
+      "propuesta": "هیچ عامّه جای‌ده سکس قیلگنمی‌سن؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 87,
+      "original": "شو یېرده اتورهن بیری ههقیده چیگلی دویش گاردونگمی?",
+      "propuesta": "هیچ بو یرده‌گی بیر آدم حقیده شهوانی توش کورگنمی‌سن؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 88,
+      "original": "شو یېرده سېکس قیلیش یسلېجېک بیری بهرمی?",
+      "propuesta": "بو یرده سکس قیلگینگ کِله‌دیگن آدم بارمی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 89,
+      "original": "ۉزینگ ههقیده ییگی هیتهدیگهن بیر یهلهنینگ بهرمی?",
+      "propuesta": "اۉزینگ حقیده دایم آیتیب یوره‌دیگن یالغانینگ بارمی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 90,
+      "original": "بیرینینگ هیهگینی یهلهدینگمی?",
+      "propuesta": "هیچ بیر آدم‌نینگ آیاغینی سورگنمی‌سن؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 91,
+      "original": "زامبیلهر کېلدی: قهیسی ۉیینچینینگ بونکېری بار, کیم بیرینچی الیېر وی کیم زامبی بیلهن سېکس ېدیېر?",
+      "propuesta": "زومبی‌لر باستیریب کِلدی: قیسی اویینچینینگ پناهگاه‌ی بار، کِم بیرینچی اۉله‌دی و کِم زومبی بیلن سکس قیله‌دی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 92,
+      "original": "شو یېرده اتورهن بیری بیلهن یهتمهک وچون پول تالېردینگمی? نېچه? کیم بیلهن?",
+      "propuesta": "بو یرده‌گی بیر آدم بیلن سکس قیلیش اوچون پول بیره‌میدینگ؟ نِچه پول؟ کِم بیلن؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 93,
+      "original": "گېچمیشدېکی بیر پورسهده دالهنمهک وچون پول تالېردینگمی? نېچه, قهیسی پورسهده وی نیمه وچون?",
+      "propuesta": "اوتگن بیر وقتگه قیتیش اوچون پول بیره‌میدینگ؟ نِچه پول، قیسی وقتگه و نیمه اوچون؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 94,
+      "original": "سېوگیلینگ ېنگ یهخشی دۉستینگ بیلهن باکیرهلیک ېتسې بهگیشلهردینگمی?",
+      "propuesta": "شریکینگ انگ یخشی دوستینگ بیلن خیانت قیلگنینی کِچیره‌میدینگ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 95,
+      "original": "تۉله نېتهنیش بیرینی الدورمېک وچون نېچه پول کېرهک?",
+      "propuesta": "بیوتون‌لیگینچه ناتانیش آدم‌نی نِچه پولگه اولدیره‌میدینگ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 96,
+      "original": "گهشلهرینگی تۉله سیردیرمهک وچون نېچه پول کېرهک?",
+      "propuesta": "قاش‌لرینگنی نِچه پولگه قیریب تشله‌میدینگ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 97,
+      "original": "قهیسی جینسیی هېرېکېتی هېچ وهقت ېتمېرین ایدیېنگ?",
+      "propuesta": "قیسی جنسی ایشنی هیچ قچان قیلمه‌یمَن دیب اویله‌یسن؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 98,
+      "original": "پارنا ییلدیزی بۉلسهنگ, قهندهی لهکهم یسلېیېردینگ?",
+      "propuesta": "پورنو یولدوزی بولسنگ، قنده‌ی لقب‌نی تَنله‌میدینگ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 99,
+      "original": "10 ییل یزه دالهنسهنگ نیمه ویتگېدېردینگ?",
+      "propuesta": "10 ییل اورقه‌گه قیتسنگ، نیمه‌نی اۉزگَرته‌میدینگ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 100,
+      "original": "هدهملهر سېنینگ ههقیده نیمه فیکر ېدیېر, لېکین و یالغان?",
+      "propuesta": "آدم‌لر سېن حقینگده نیمه‌نی راست دیب اویله‌یدی، لِکین او یالغان؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 101,
+      "original": "بیرینچی اپوشینگ نېچه یهشینگده بالدی? ۉشه سهنینگ یهریسینه دېنگ قولتوم یچ",
+      "propuesta": "بیرینچی مرضه اوپیشگن‌ده نِچه یاشده ایدینگ؟ اوشه عدد‌نینگ یرمی‌چه قولتوم ایچ"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 102,
+      "original": "اتوریلیشیکده قیلگهن ېنگ بهتیرگهی زهدینگ نیمه?",
+      "propuesta": "بزم‌ده قیلگن انگ جسور ایشینگ نیمه؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 103,
+      "original": "کۉپچیلیک جاییده قیلگهن ېنگ ییگرېنجی زهدینگ نیمه?",
+      "propuesta": "عامّه جای‌ده قیلگن انگ جیغیرنجلی ایشینگ نیمه؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 104,
+      "original": "مهست وهقتی قیلگهن ېنگ وتهنچلی زهدینگ نیمه?",
+      "propuesta": "مست حالده قیلگن انگ اویالتیره‌دیگن ایشینگ نیمه؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 105,
+      "original": "یاتاقده سېندېن سارهلهن ېنگ گېنگ نهرسه نیمه?",
+      "propuesta": "یتاق‌ده سېندن سورلگن انگ غلتی نرسه نیمه؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 106,
+      "original": "برهوزېر تهریهینگده تهپیپ بۉلهدیگهن ېنگ وتهنچلی نهرسه نیمه?",
+      "propuesta": "انترنیت‌ده قیدیرگن نرسه‌لرینگ تاریخچه‌سیده انگ اویاتلی نیمه بار؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 107,
+      "original": "سېکس وهقتی بهشینگه گېلېن ېنگ وتهنچلی نهرسه نیمه?",
+      "propuesta": "سکس قیلگن‌ده باشینگ‌دن اوتگن انگ اویاتلی واقعه نیمه؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 108,
+      "original": "لاتېرېیهنی وتسهنگ بیرینچی نیمه قیلهردینگ?",
+      "propuesta": "لاتریه‌ده یوتسنگ بیرینچی نیمه قیله‌میدینگ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 109,
+      "original": "سېنی ېنگ کۉپ نیمه گیزدیریهر?",
+      "propuesta": "سېنی انگ کوپ نیمه قیزدیره‌دی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 110,
+      "original": "یهکینده اگورلهن ېنگ سانگکی زهدینگ نیمه? نېدیپ ېتدینگ?",
+      "propuesta": "آخیرگی اوغیرلگن نرسه‌نگ نیمه؟ قنده‌ی اوغیرلدینگ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 111,
+      "original": "تېلېفانونگده ېنگ سانگکی نیمه گازلېدینگ?",
+      "propuesta": "تلفونینگده آخیرگی نیمه‌نی قیدیرلدینگ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 112,
+      "original": "---- یامان یس هلسه نیمه قیلهردینگ?",
+      "propuesta": "---- دن یامان هید کِلسه نیمه قیله‌میدینگ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 113,
+      "original": "بهشلیگینگ سېنی ههلهیهندیگینی بیلسهنگ نیمه قیلهردینگ?",
+      "propuesta": "باشلیغینگ سېنی یخشی کوره‌دیگنینی بیلسنگ نیمه قیله‌میدینگ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 114,
+      "original": "قهرشی گانگشینگ ههر کېچه سېنی سینلهیهندیگینی بیلسهنگ نیمه قیلهردینگ?",
+      "propuesta": "روبه‌رو قوشنینگ هر کِچه سېنی یاشیرینچه کۉزه‌تگنینی بیلسنگ نیمه قیله‌میدینگ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 115,
+      "original": "ېجېنگینگ دوشېک یهنی ستالونده ایبرهتار تهپسهنگ نیمه قیلهردینگ?",
+      "propuesta": "آننگنینگ یتاغی یانیده‌گی میزده ویبراتور تاپسنگ نیمه قیله‌میدینگ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 116,
+      "original": "ېجېنگی کېچهسی کلوبده گارسېنگ نیمه قیلهردینگ?",
+      "propuesta": "آننگنی کِچگی کلوب‌ده کورسنگ نیمه قیله‌میدینگ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 117,
+      "original": "سینپ یاکی یش تاپهرینه یهلهنگءاچ سورهتینگی تهسادیفهن یبېریپ, پازوپ بیلمېسېنگ نیمه قیلهردینگ?",
+      "propuesta": "صنف یا ایش گروهی‌گه اده‌شیب یلنگاچ رَسمینگنی یوباریب، اونی اوچیره آلمه‌سنگ نیمه قیله‌میدینگ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 118,
+      "original": "کېچه یاتاقده یهتیرکهنگ ایونگې اگرینینگ گیرېندیگینی ېشیتسېنگ نیمه قیلهردینگ?",
+      "propuesta": "کِچه یتاغینگده یتیب، اۉیینگده بیر آدم اوغیرلیک قیله‌یتگنینی اشیتسنگ نیمه قیله‌میدینگ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 119,
+      "original": "بیر کون قهرشی جینس بۉلسهنگ نیمه قیلهردینگ?",
+      "propuesta": "بیر کون باشقه جنسلی آدم بولیب قالسنگ نیمه قیله‌میدینگ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 120,
+      "original": "داگهنینگ سېوگیلیسی سېنی فلیرت قیلیشگه چهلیشسه نیمه قیلهردینگ?",
+      "propuesta": "اکه‌اوکه‌نگ یا آپه‌سینگلینگ‌نینگ شریکی سېن بیلن گپ اتیشیب کورسه نیمه قیله‌میدینگ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 121,
+      "original": "انه-هتهنگدهن بیرینی بېیلېکیسینې باکیرهلیک قیلهدیگهن وهقتی توتسهنگ نیمه قیلهردینگ?",
+      "propuesta": "آته‌اننگدن بیری ایکینچی‌سیگه خیانت قیله‌یتگنینی بیلیب قالسنگ نیمه قیله‌میدینگ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 122,
+      "original": "ېنگ کهتته سیرینگی هیتجهک دېب 800 مینگ هفگههنی تهلهپ قیلیب سېنی شهنتهج ېتسېلهر نیمه قیلهردینگ?",
+      "propuesta": "240 مینگ افغانی بیرمه‌سنگ انگ کته سیرینگنی آچب تشله‌یمیز دیب تهدید قیلشلر سه نیمه قیله‌میدینگ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 123,
+      "original": "وچلېم چهگهنگ بۉلهدیگهن دییسېلهر نیمه قیلهردینگ?",
+      "propuesta": "اوچ اِگیزک بله‌نگ بوله‌دی دِیسلر نیمه قیله‌میدینگ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 124,
+      "original": "بیلمېزدېن یکینجی دېرېجېلی داگهنینگ بیلهن یهتهنینگی بیلسهنگ نیمه قیلهردینگ?",
+      "propuesta": "بیلمه‌ستن ایکینچی درجه قرنداشینگ بیلن سکس قیلگن‌ینگنی بیلیب قالسنگ نیمه قیله‌میدینگ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 125,
+      "original": "هرزوا قیلهدیگهن یشینگی جوده وزاق یېرده تېکلیپ قیلیب, گیتمېک وچون ههممه نهرسهنی تهشلهمهلی بۉلسهنگ نیمه قیلهردینگ?",
+      "propuesta": "آرزوینگ‌ده‌گی ایشنی جوده اوزاق جای‌ده تکلیف قیلسه‌لر و همّه نرسه‌نی تشلب کِتیشینگ کِره‌ک بولسه نیمه قیله‌میدینگ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 126,
+      "original": "100 ادهمینگ الدیده ستریپتېهسې قیلیش وچون 400 مینگ هفگههنی تېکلیپ ېتسېلهر نیمه قیلهردینگ?",
+      "propuesta": "100 آدم آلدیده 120 مینگ افغانی اوچون استریپتیز قیلیشنی تکلیف قیلسلر نیمه قیله‌میدینگ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 127,
+      "original": "ېنگ یهخشی دۉستینگ سېنگه هشیکدیگینی بایون هلسه نیمه قیلهردینگ?",
+      "propuesta": "انگ یخشی دوستینگ سېنگه عاشق‌لیگینی آیتسه نیمه قیله‌میدینگ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 128,
+      "original": "سېوگیلینگ ۉز یسمینی تهتویرااکه ېتدیرمېگینگی سارهسه نیمه قیلهردینگ?",
+      "propuesta": "شریکینگ اۉز اسمینی بدننگگه تتو قیلدیرسنگ دِسه نیمه قیله‌میدینگ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 129,
+      "original": "گهیینلهرینگ ایونې بیرینچی نهوبهت بهریپ, ههجهتههنهنی دیکیپ گایسهنگ نیمه قیلهردینگ?",
+      "propuesta": "قاینه‌تا-قاینه‌اننگ اویگه بیرینچی باریب، توالتنی تِقیب قویسنگ نیمه قیله‌میدینگ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 130,
+      "original": "قهیسی ۉیینچینینگ بیرهز دیممهگینی یسلېیېرسینگ?",
+      "propuesta": "قیسی اویینچی بیر آز جیم اوتیرسین دیب ایسته‌یسن؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 131,
+      "original": "قهیسی ۉیینچی ههیاهنهت بهگینده یهپیلمهلی?",
+      "propuesta": "قیسی اویینچی‌نی حیوانات باغیگه قامش کِره‌ک؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 132,
+      "original": "بېدېنینگ قهیسی بالېگی سېنی ېنگ کۉپ گیزدیریهر?",
+      "propuesta": "بدن‌نینگ قیسی جای سېنی انگ کوپ قیزدیره‌دی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 133,
+      "original": "بېیلېکیلېری ههلهس قیلیش وچون شو یېرده اتورهن قهیسی ادهمنی گوربهن قیلهردینگ?",
+      "propuesta": "قالگن‌لرنی قتقریش اوچون بو یرده‌گی قیسی آدم‌نی قربان قیلردینگ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 134,
+      "original": "وچ هدهملیک سېکس ههقیده نیمه فیکر ېدیېرسینگ?",
+      "propuesta": "اوچ نفرلیک سکس حقیده نیمه دیب اویله‌یسن؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 135,
+      "original": "---- ههر سازلېمینی ساگونچ بیلهن گوتهرمهلیمی یاکی ههر سازلېمدې گېگیرمېلیمی? یهلنگیشسهنگ یچ",
+      "propuesta": "---- هر جمله‌نی سۉکیش بیلن توگتشنی یا هر جمله‌ده کِکِریشنی تنله‌میدی؟ آده‌شسنگ ایچ"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 136,
+      "original": "ېتمېدیک یشینگ وچون ۉزینگ قهماقخانه دوشمېکمی یاکی قیلگهن یشینگ وچون دۉستینگ قهماقخانه دوشسونمی?",
+      "propuesta": "قیلماگن ایشینگ اوچون قماقخانه‌گه توشیشنی یا سېن قیلگن ایش اوچون دوستینگ قمالیشینی تنله‌یسن؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 137,
+      "original": "بو ایونده سېنگه دوشمېگیندېن ېنگ کۉپ گارکیهن سارهگینگ قهیسی?",
+      "propuesta": "بو اویین‌ده قیسی سوال سېنگه چیقیشیدن قورقه‌سن؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 138,
+      "original": "قهیسی سوپېر گویجونگ بالهردی?",
+      "propuesta": "قنده‌ی فوق‌العاده قوّتینگ بولیشینی ایسته‌یسن؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 139,
+      "original": "یاتاقده سېنگه نیمه دیییلمېگینی ههلهیهرسینگ?",
+      "propuesta": "یتاق‌ده سېنگه نیمه دییش‌لرینی یخشی کوره‌سن؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 140,
+      "original": "قهیسی پارنا گارنوشینی ههلهیهرسینگ?",
+      "propuesta": "قنده‌ی پورنو یخشی کوره‌سن؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 141,
+      "original": "ایونچیلهرینگ هرهسینده کیمینگکی ېنگ کهتته, ېنگ کیچی وی ېنگ گارمېکسیز دېب فیکر ېدیېرسینگ?",
+      "propuesta": "اویینچیلر آره‌سیده کِمنینگی انگ کته، انگ کیچیک و انگ خونوک دیب اویله‌یسن؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 142,
+      "original": "تاپهرده هکیللی, ااهدهن وی گولکونچ ادهم کیم?",
+      "propuesta": "گروه‌ده کِم اۉتکیر عقللی، کِم چیرایلی و کِم کولگیلی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 143,
+      "original": "کیم بیرینچی المېگې ېهتیمالی کۉپراق وی قهندهی?",
+      "propuesta": "کِم بیرینچی اۉلیشی ممکن و قنده‌ی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 144,
+      "original": "1 میللیان داللهر وچون سېوگیلینگ بیلهن هیریلیشهردینگمی?",
+      "propuesta": "24 میلیون افغانی اوچون شریکینگ‌دن آیرله‌میدینگ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 145,
+      "original": "بېدېنی ېنگ یهخشی دېب فیکر قیلهدیگهن ایونچینگی کۉرسهت یاکی 3 قولتوم یچ",
+      "propuesta": "بدنی انگ یخشی دیب اویله‌گن اویینچینی کورست یا 3 قولتوم ایچ"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 146,
+      "original": "یسلېندیک مهشینی ساهت الیب بیلسهنگ ههیسیسینی هلهردینگ?",
+      "propuesta": "ایسته‌گن ماشینینگنی ساتیب آله آلسنگ قیسی‌نی تنله‌میدینگ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 147,
+      "original": "نېتیجېسی بالمهزدهن بهشلیگینگی خاهلهگهن نهرسهنگنی هیدیپ بیلسهنگ نیمه دییېردینگ?",
+      "propuesta": "هیچ آقیبت‌سیز باشلیغینگگه ایسته‌گن نرسه‌نی آیت آلسنگ نیمه دِیردینگ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 148,
+      "original": "بیر کون باشقه ۉیینچی بۉلیب بیلسهنگ کیم بالهردینگ?",
+      "propuesta": "بیر کون باشقه اویینچی بوله آلسنگ کِم بولردینگ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 149,
+      "original": "یسلېندیک ههیاهنی ای ههیاهنی قیلیب بیلسهنگ ههیسیسینی سهیلهردینگ وی نیمه وچون?",
+      "propuesta": "ایسته‌گن حیواننی اۉیده باقیب آله آلسنگ، قیسی‌نی تنله‌میدینگ و نیمه اوچون؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 150,
+      "original": "یسلېندیک مهشهور ادهم بیلهن سېکس قیلیب بیلسهنگ کیم بیلهن?",
+      "propuesta": "ایسته‌گن مشهور آدم بیلن سکس قیله آلسنگ کِم‌نی تنله‌میدینگ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 151,
+      "original": "امرونگ قالگهن بالېگیندې فهقهت بیر تهگهم یییپ بیلسهنگ ههیسیسی?",
+      "propuesta": "عمرینگنینگ قالگن قسمیده فقط بیر تاماق ییه آلسنگ، قیسی بولردی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 152,
+      "original": "3 کون هدهده یهلنگیز گهلمهلی بۉلسهنگ قهیسی ۉیینچینی یهنینگه هلهردینگ?",
+      "propuesta": "3 کون آره‌ل‌ده یلنگاچ قالسنگ، قیسی اویینچینی یانینگگه آلردینگ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 153,
+      "original": "الدینگی سېوگیلینگ پارنا دوشورسې گارېردینگمی?",
+      "propuesta": "اولدینگی شریکینگ پورنو فیلمده رول اوینسه اونی کورردینگمی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 154,
+      "original": "ایونچیلهرینگ بیری بیلهن دوشوشیگه چیکمهگه مومکینچیلیک بۉلسه کیمی سهیلهردینگ?",
+      "propuesta": "اویینچیلردن بیری بیلن عاشقانه اوچراشیش امکانی بولسه کِم‌نی تنله‌میدینگ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 155,
+      "original": "دوکهن هچمهلی بۉلسهنگ نیمه سهتهردینگ?",
+      "propuesta": "دوکان آچیشینگ کِره‌ک بولسه، نیمه ساتردینگ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 156,
+      "original": "بېش دویگینگدهن بیریسیز یهشهمهلی بۉلسهنگ ههیسیسینی سهیلهردینگ?",
+      "propuesta": "بِش حسینگدن بیرسی‌سیز یشه‌شینگ کِره‌ک بولسه قیسی‌نی تنله‌میدینگ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 157,
+      "original": "بیکهنون پول گهزهنمهلی بۉلسهنگ قهندهی ېدېردونگ?",
+      "propuesta": "غیرقانونی یول بیلن پول تاپشینگ کِره‌ک بولسه قنده‌ی قیله‌میدینگ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 158,
+      "original": "ایونچیلهرینگ بیرینینگ ېمزیگینی یهلهمهلی بۉلسهنگ کیمی سهیلهردینگ?",
+      "propuesta": "بیر اویینچینینگ کۉکرک اوچینی یلشینگ کِره‌ک بولسه کِم‌نی تنله‌میدینگ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 159,
+      "original": "چهگهنگه دونیېنینگ بیر یېرینینگ یسمینی دهکمهلی بۉلسهنگ ههیسیسینی?",
+      "propuesta": "بله‌نگگه دنیا‌ده‌گی بیر جای‌نینگ اسمینی قویشینگ کِره‌ک بولسه قیسی‌نی قویردینگ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 160,
+      "original": "ایونچیلهرینگ بیری بیلهن سېکس ېتمېلی بۉلسهنگ کیمی وی نیمه وچون سهیلهردینگ?",
+      "propuesta": "بیر اویینچی بیلن سکس قیلشینگ کِره‌ک بولسه، کِم‌نی و نیمه اوچون تنله‌میدینگ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 161,
+      "original": "اپوشېن یاکی فلیرتینگ بۉلگهن ههر ادهم وچون 1 داللهر هلسهنگ هېزیر نیمه ساهت الیب بیلېردینگ?",
+      "propuesta": "تیل قوشیب اوپیشگن هر آدم اوچون 24 افغانی آلگن بولسنگ، حاضر نیمه ساتیب آلردینگ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 162,
+      "original": "گویننېسس رېکاردینگ بۉلسه نیمه بایونچه بالهردی?",
+      "propuesta": "گینس ریکاردینگ بولسه، نیمه بویچه بولردی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 163,
+      "original": "300 داللهر وچون تهرهکهن ییېردینگمی? یۉق بۉلسه نېچه پوله?",
+      "propuesta": "7100 افغانی اوچون ترکان ییردینگمی؟ نِچه پول اوچون؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 164,
+      "original": "هنهل جینسیی ههلهیهرمینگ?",
+      "propuesta": "آرقدن سکس قیلیشنی یخشی کوره‌سنمی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 165,
+      "original": "سېکس وهقتی بیری سېنگه تویکوردیمی یاکی سېن بیریگه تویکوردینگمی?",
+      "propuesta": "سکس قیلگن‌ده بیر آدم سېنگه تُپُرگنمی یا سېن اونگه تُپُرگنمی‌سن؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 166,
+      "original": "مېکدېپدېن هېچ وهقت کااولدینگمی?",
+      "propuesta": "هیچ مکتب‌دن هایدلگنمی‌سن؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 167,
+      "original": "پارنا گاریېن وهقتینگ توتولدینگمی?",
+      "propuesta": "پورنو کوره‌یتگن‌ده هیچ قۉلگه توشگنمی‌سن؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 168,
+      "original": "ارقه دېشیگینگې هېچ وهقت بیر نهرسه سهلدینگمی?",
+      "propuesta": "هیچ قومبه‌نگگه بیر نرسه تِقیب کورگنمی‌سن؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 169,
+      "original": "الدینگی سېوگیلینگ سورهتینه سېرېدیپ مهستوربهتسییه قیلدینگمی?",
+      "propuesta": "اولدینگی شریکینگ‌نینگ رسمیگه قراب استمناء قیلگنمی‌سن؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 170,
+      "original": "سېوگیلینگ پارنا هکتیاری بۉلسه سېنگه پېسگېل بېرېرمی?",
+      "propuesta": "شریکینگ پورنو اکتیور بولسه سېنگه فرق قیله‌دی‌می؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 171,
+      "original": "ههجهتههنهدهن چیکمهزدهن الد دایم قۉلینگنی یوایهرمینگ?",
+      "propuesta": "حاجتخانه‌دن چیقیشدن آلدین هر دایم قولینگنی یووه‌سنمی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 172,
+      "original": "دوشده پییاده ېدیېرمینگ?",
+      "propuesta": "دوش‌ده سِیَه‌سنمی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 173,
+      "original": "کۉپچیلیک جاییده سېکس قیلیش سېنی گیزدیریهرمی?",
+      "propuesta": "عامّه جای‌ده سکس قیلیش سېنی قیزدیره‌دی‌می؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 174,
+      "original": "40 مینگ داللهر وچون ---- یوزونی تهتویرااکه ېتدیرېردینگمی?",
+      "propuesta": "12 لک افغانی اوچون ---- نینگ یوزینی بدننگگه تتو قیلدیره‌میدینگ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 175,
+      "original": "نېتهنیش بیرینینگ سپېرمهسینی 500 داللهر وچون یوادهردینگمی? یۉق بۉلسه نېچه پوله?",
+      "propuesta": "ناتانیش آدم‌نینگ منیسینی 12 مینگ افغانی اوچون یوته‌میدینگ؟ نِچه پول اوچون؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 176,
+      "original": "داستلهرینگدهن بیرینینگ سېوگیلیسی بیلهن سېکس ېدېردینگمی?",
+      "propuesta": "دوست‌لرینگدن بیرینینگ شریکی بیلن سکس قیله‌میدینگ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 177,
+      "original": "ۉز جینسینگدهکی بیری بیلهن سېکس ېدېردینگمی?",
+      "propuesta": "اۉز جنسینگ‌ده‌گی بیر آدم بیلن سکس قیله‌میدینگ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 178,
+      "original": "هېچ کیمینگ بیلمېیېن سیرینگ بهرمی?",
+      "propuesta": "هیچ کِم بیلمه‌دیگن سیرینگ بارمی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 179,
+      "original": "بهزمگه کېلدینگیزلهر: کیم بیرینچی وخلهب قالهدی, کیم هلکاگال کامهسیگه توشهدی وه کیم بهزم ېگهسی بیلهن یاتهدی?",
+      "propuesta": "همّه‌نگیز بزم‌گه باردینگیز: کِم بیرینچی اوخلب قاله‌دی، کِم شراب‌دن کماگه توشه‌دی و کِم بزم صاحب‌ی بیلن سکس قیله‌دی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "verdades",
+      "indice": 180,
+      "original": "پارنا گاریېرمینگ?",
+      "propuesta": "پورنو کوره‌سنمی؟"
     }
   ],
   "siguiente": [
     "non_ios",
-    "verdades",
+    "retos",
     0
   ]
 }
