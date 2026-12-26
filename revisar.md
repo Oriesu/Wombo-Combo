@@ -306,7 +306,14 @@ No quedan dudas específicas documentadas que requieran una entrada independient
         ]
       ]
     },
-    "non_ios": {}
+    "non_ios": {
+      "rules": [
+        [
+          0,
+          32
+        ]
+      ]
+    }
   },
   "cambios": [
     {
@@ -7343,11 +7350,67 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 299,
       "original": "radio",
       "propuesta": "Sutli kokteyl"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "rules",
+      "indice": 1,
+      "original": "Endi sen guruhning noz-karashmachisisan. Xohlagan payting bir o‘yinchiga ko‘z qis; u senga maqtov bilan javob berishi kerak. Javob bermasa, 1 qultum ichadi",
+      "propuesta": "Endi sen davradagi rasmiy gap otuvchi odamsan. Xohlagan payting bir o‘yinchiga ko‘z qis; u senga maqtov aytishi kerak. Aytmasa, 1 qultum ichadi"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "rules",
+      "indice": 5,
+      "original": "Ikki tur davomida siz tilingizdagi qiyin tovushlardan birini ataylab noto'g'ri talaffuz qilib, gapirishingiz kerak.",
+      "propuesta": "Ikki raund davomida biror tovushni ataylab noto‘g‘ri talaffuz qilib gapir"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "rules",
+      "indice": 10,
+      "original": "Biror buyumni tanla — u sening omad tumoringsan. O‘yin oxirigacha qo‘lingdan qo‘ymaysan",
+      "propuesta": "Biror buyumni tanla: u omad tumoring bo‘ladi. O‘yin oxirigacha qo‘lingdan qo‘ymaysan"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "rules",
+      "indice": 13,
+      "original": "Sen guruhning rasmiy ichuvchisisan: navbating kelganda 1 qultum ich va yana 1 qultumni xohlagan o‘yinchiga ber",
+      "propuesta": "Sen guruhning rasmiy masti bo‘lding: navbating kelganda 1 qultum ich va yana 1 qultum tarqat"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "rules",
+      "indice": 15,
+      "original": "«Soliq» oshdi: har bir o‘yinchi o‘yin oxirigacha ustidagi bitta kiyimni yechadi",
+      "propuesta": "Soliq idorasi yangi soliq joriy qildi: har bir o‘yinchi o‘yin oxirigacha ustidagi bitta kiyimni yechadi"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "rules",
+      "indice": 24,
+      "original": "Agar bu davrada marixuana bo‘lsa, 2 raund davomida qultumlar tortishga almashadi. Bo‘lmasa yoki o‘yinchi chekmaydigan bo‘lsa, qultumlar shunchaki ikki baravar bo‘ladi ☺️",
+      "propuesta": "Agar bu davrada marixuana bo‘lsa, 2 raund davomida har bir qultum o‘rniga bir marta tutun tortiladi. Bo‘lmasa yoki o‘yinchi chekmaydigan bo‘lsa, qultumlar shunchaki ikki baravar bo‘ladi ☺️"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "rules",
+      "indice": 26,
+      "original": "Bitta qadah tayyorlab, ichiga xohlagan narsangizni soling. U bo‘shamaguncha hamma o‘sha qadahdan ichadi",
+      "propuesta": "Bir qadah ichimlik tayyorlab, ichiga xohlagan narsangni sol. U bo‘shamaguncha hamma o‘sha qadahdan ichadi"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "rules",
+      "indice": 32,
+      "original": "O‘yin davomida ikki marta boshqa o‘yinchiga o‘z topshirig‘ingni bajartirishing mumkin. Bir marta boshqa o‘yinchining topshirig‘ini bajarishing kerak. O‘yin tugaguncha buni qilmasang, ular sendan o‘ch olishlari mumkin",
+      "propuesta": "O‘yin davomida ikki marta boshqa o‘yinchiga o‘z topshirig‘ingni bajartirishing mumkin. Bir marta boshqa o‘yinchining topshirig‘ini bajarishing shart. O‘yin oxirigacha aynan shu majburiy topshiriqni bajarmasang, qolgan o‘yinchilar sendan o‘ch olishlari mumkin."
     }
   ],
   "siguiente": [
     "non_ios",
-    "rules",
+    "frikiQuestions",
     0
   ]
 }
