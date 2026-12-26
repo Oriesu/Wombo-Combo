@@ -264,7 +264,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "quienMasProbableFrases": [
         [
           0,
-          99
+          133
         ]
       ]
     },
@@ -2300,12 +2300,166 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 99,
       "original": "Bouxlawz ceiq baenznaengz dwg VIP customer youq brothel?",
       "propuesta": "Bouxlawz ceiq aiq guh boux VIP youq ranz gai ndang?"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 101,
+      "original": "Bouxlawz ceiq baenznaengz vunz gangjcaet caet?",
+      "propuesta": "Bouxlawz ceiq aiq deng gyaengjcaet gaem?"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 103,
+      "original": "Bouxlawz ceiq baenznaengz mbouj cingz doiqgvan?",
+      "propuesta": "Bouxlawz ceiq aiq mbouj sohsat caeuq doiqceij?"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 108,
+      "original": "Bouxlawz ceiq baenznaengz guh sex seiz sunzfuq?",
+      "propuesta": "Bouxlawz doxej seiz ceiq aiq coengzcingq vunz?"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 109,
+      "original": "Bouxlawz ceiq baenznaengz baihnaj couh cingzcang, baqlaj caen dwg bianq?",
+      "propuesta": "Bouxlawz amq'amq miz gyaezhoj geizgvaiq ceiq lai?"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 110,
+      "original": "Bouxlawz ceiq baenznaengz raeuz daengz 《Squid Game》 laj?",
+      "propuesta": "Bouxlawz ceiq ndaej lix gvaq 《Squid Game》?"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 111,
+      "original": "Bouxlawz ceiq baenznaengz hwnj foto gwnz social media mbouj goq vunz dangj yawj ndei mbouj ndei?",
+      "propuesta": "Bouxlawz ceiq aiq fat aen duab gwnz vangj mbouj goanj vunzwnq yawj ndei mbouj ndei?"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 115,
+      "original": "Bouxlawz ceiq baenznaengz miz aen dildo ceiq hung?",
+      "propuesta": "Bouxlawz miz aen viz gyaj ceiq hung?"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 116,
+      "original": "Bouxlawz ceiq baenznaengz aen bar/club mbouj hawj de haeuj?",
+      "propuesta": "Bouxlawz ceiq aiq deng yehcwngz mbouj hawj de haeuj?"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 117,
+      "original": "Bouxlawz ceiq baenznaengz ngoenz ndeu guh sex ceiq lai baez?",
+      "propuesta": "Bouxlawz ngoenz ndeu doxej ceiq lai baez?"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 118,
+      "original": "Bouxlawz ceiq baenznaengz maenz giz bwnh sex ceiq lai?",
+      "propuesta": "Bouxlawz byoem giz singq ceiq lai?"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 119,
+      "original": "Bouxlawz ceiq baenznaengz daengzndaet ceiq ndei?",
+      "propuesta": "Bouxlawz caekhaex ceiq ndei yawj?"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 121,
+      "original": "Bouxlawz ceiq baenznaengz miuzgikj taste ceiq vaih?",
+      "propuesta": "Bouxlawz ceiq mbouj rox ciengj yinhyoz?"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 122,
+      "original": "Bouxlawz ceiq baenznaengz miz sexual dysfunction?",
+      "propuesta": "Bouxlawz ceiq aiq miz vwndiz ndaw saeh singq?"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 123,
+      "original": "Bouxlawz ceiq baenznaengz caeuq boux yawj vaih guh sex?",
+      "propuesta": "Bouxlawz ceiq aiq caeuq boux yakyawj doxej?"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 124,
+      "original": "Bouxlawz ceiq baenznaengz caeuq gyaujsae guh sex vih aeu fen hung?",
+      "propuesta": "Bouxlawz ceiq aiq caeuq gyaujsae doxej vih aeu faensuq sang?"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 125,
+      "original": "Bouxlawz ceiq baenznaengz miz pregnancy mbouj siengj roxnaeuz hawj bouxwnq pregnancy mbouj siengj?",
+      "propuesta": "Bouxlawz ceiq aiq miz ndang mbouj siengj roxnaeuz hawj bouxwnq miz ndang mbouj siengj?"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 126,
+      "original": "Bouxlawz ceiq baenznaengz miz aen reality show bonjfaenh?",
+      "propuesta": "Bouxlawz ceiq ndaej miz aen cienzmuz caen vunz bonjfaenh?"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 128,
+      "original": "Bouxlawz ceiq baenznaengz cawj neix ok daengz ceiqlaeng?",
+      "propuesta": "Bouxlawz haemhneix ceiq aiq daengz ceiqlaeng taejok?"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 130,
+      "original": "Bouxlawz ceiq baenznaengz youq farm guh hong?",
+      "propuesta": "Bouxlawz ceiq aiq youq ndaw aen nungzcangz guh hong?"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 131,
+      "original": "Bouxlawz ceiq baenznaengz bae nightclub hoeng mbouj diuqfoux?",
+      "propuesta": "Bouxlawz ceiq aiq bae yehcwngz hoeng mbouj diuqfoux?"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 132,
+      "original": "Bouxlawz ceiq baenznaengz yawj porno ceiq lai?",
+      "propuesta": "Bouxlawz ceiq aiq yawj dienyingj singq lai?"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 133,
+      "original": "Bouxlawz ceiq baenznaengz caeuq ex dauq hix?",
+      "propuesta": "Bouxlawz ceiq aiq caeuq doiqceij gaeuq dauq guhdoiq?"
     }
   ],
   "siguiente": [
     "ios",
-    "quienMasProbableFrases",
-    100
+    "preferencias",
+    0
   ]
 }
 <!-- AUDIT-END -->
