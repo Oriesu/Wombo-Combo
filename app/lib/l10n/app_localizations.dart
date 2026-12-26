@@ -73,6 +73,12 @@ class AppLocalizations {
     if (language != 'en' && alias != 'en') yield 'en';
   }
 
+  String get catalogSignature {
+    final text = _fallbackKeys.where((key) => appLocalizationData.containsKey(key) || gameLocalizationOverrides.containsKey(key)).join('/');
+    final regional = _regionalFallbackKeys.where(appLocalizationData.containsKey).join('/');
+    return '$text|$regional';
+  }
+
   T? _firstLocalized<T>(Iterable<String> keys, T? Function(String) lookup) {
     for (final localeKey in keys) {
       final value = lookup(localeKey);

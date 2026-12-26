@@ -6,9 +6,9 @@ import '../../common/event_theme.dart';
 import '../../common/layout_metrics.dart';
 import '../audio/app_audio_controller.dart';
 import '../../l10n/app_localizations_data.dart';
-import '../../l10n/app_localizations_extra_locales.dart';
-import '../../data/game_data.dart';
+import '../../l10n/app_localizations.dart';
 import '../../l10n/locale_routes.dart';
+import '../../data/game_data.dart';
 import '../../l10n/system_locale.dart';
 import 'language_selector_presentation.dart';
 
@@ -36,6 +36,7 @@ class _LanguageSelectorOverlayState extends State<LanguageSelectorOverlay> {
   final TextEditingController _searchController = TextEditingController();
   final Set<String> _expandedLanguages = <String>{};
   List<_LanguageItem>? _languages;
+  Set<String> _catalogs = const <String>{};
   bool _selecting = false;
   String _query = '';
 
@@ -53,7 +54,8 @@ class _LanguageSelectorOverlayState extends State<LanguageSelectorOverlay> {
   }
 
   Future<void> _loadCatalog() async {
-    final seeds = _buildLanguageSeeds(await GameData.availableCatalogs());
+    final catalogs = await GameData.availableCatalogs();
+    final seeds = _buildLanguageSeeds(catalogs);
     final tags = <String>{
       for (final seed in seeds) seed.languageCode,
       for (final seed in seeds)
@@ -72,10 +74,10 @@ class _LanguageSelectorOverlayState extends State<LanguageSelectorOverlay> {
         final meta = displayNames[displayTag];
         final country = meta?.country.trim() ?? '';
         final script = meta?.script.trim() ?? '';
-        final baseLabel = country.isNotEmpty ? country : script.isNotEmpty ? script : displayTag;
+        final baseLabel = country.isNotEmpty ? country : script.isNotEmpty ? script : _nonEmpty(meta?.language, displayTag);
         return _ResolvedLocaleOption(
           tag: option.tag,
-          routeTarget: option.routeTarget,
+          signature: _localeSelectionSignature(SystemLocaleResolver.localeFromTag(option.tag), catalogs),
           baseLabel: baseLabel,
           script: script,
           isRtl: meta?.isRtl ?? false
@@ -91,17 +93,23 @@ class _LanguageSelectorOverlayState extends State<LanguageSelectorOverlay> {
       final options = rawOptions.map((option) {
         final repeated = (labelCounts[option.baseLabel.toLowerCase()] ?? 0) > 1;
         final label = repeated && option.script.isNotEmpty ? '${option.baseLabel} · ${option.script}' : option.baseLabel;
-        return _LocaleOption(tag: option.tag, routeTarget: option.routeTarget, label: label, isRtl: option.isRtl);
+        return _LocaleOption(tag: option.tag, signature: option.signature, label: label, isRtl: option.isRtl);
       }).toList()
-        ..sort((a, b) => _sortKey(a.label).compareTo(_sortKey(b.label)));
+        ..sort((a, b) {
+          if (a.tag == seed.languageCode && b.tag != seed.languageCode) return -1;
+          if (b.tag == seed.languageCode && a.tag != seed.languageCode) return 1;
+          return _sortKey(a.label).compareTo(_sortKey(b.label));
+        });
 
-      return _LanguageItem(languageCode: seed.languageCode, name: languageName, isRtl: languageMeta?.isRtl ?? false, options: options);
+      return _LanguageItem(languageCode: seed.languageCode, defaultTag: seed.defaultTag, name: languageName,
+        isRtl: languageMeta?.isRtl ?? false, options: options);
     }).toList()
       ..sort((a, b) => _sortKey(a.name).compareTo(_sortKey(b.name)));
 
     if (!mounted) return;
     setState(() {
       _languages = languages;
+      _catalogs = catalogs;
       final activeLanguage = widget.activeLocale.languageCode.toLowerCase();
       final active = languages.where((language) => language.languageCode == activeLanguage);
       if (active.isNotEmpty && active.first.options.isNotEmpty) {
@@ -275,6 +283,7 @@ class _LanguageSelectorOverlayState extends State<LanguageSelectorOverlay> {
       (option) => _sortKey(option.label).contains(_query) || option.tag.toLowerCase().contains(_query)).toList(growable: false);
     final expanded = hasOptions && (_query.isNotEmpty ? matchingOptions.isNotEmpty : _expandedLanguages.contains(language.languageCode));
     final activeLanguage = widget.activeLocale.languageCode.toLowerCase() == language.languageCode;
+    final activeSignature = expanded ? _localeSelectionSignature(widget.activeLocale, _catalogs) : '';
     final languageBorderRadius = activeLanguage && hasOptions ? const BorderRadius.only(
       topLeft: Radius.circular(12),
       topRight: Radius.circular(12),
@@ -294,7 +303,7 @@ class _LanguageSelectorOverlayState extends State<LanguageSelectorOverlay> {
                   _expandedLanguages.remove(language.languageCode);
                 }
               });
-            } : () => _selectLocale(language.languageCode),
+            } : () => _selectLocale(language.defaultTag),
             child: AnimatedContainer(
               duration: AppAccessibility.duration(context, const Duration(milliseconds: 140)),
               padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 12),
@@ -341,16 +350,15 @@ class _LanguageSelectorOverlayState extends State<LanguageSelectorOverlay> {
           )
         ),
         if (expanded)
-          ...matchingOptions.map((option) => _buildLocaleOption(option))
+          ...matchingOptions.map((option) => _buildLocaleOption(option, activeSignature))
       ]
     );
   }
 
-  Widget _buildLocaleOption(_LocaleOption option) {
+  Widget _buildLocaleOption(_LocaleOption option, String activeSignature) {
     final optionBackground = AppEventPalette.isSeasonal ? AppEventPalette.gridCardColor
         : (AppAccessibility.highContrast(context) ? const Color(0xFF161616) : AppEventPalette.normalTone(_localeOptionBackground, 0.30));
-    final active = option.routeTarget == null ? _localeMatchesTag(widget.activeLocale, option.tag): _localeMatchesRouteTarget(widget.activeLocale,
-      option.routeTarget!);
+    final active = option.signature == activeSignature;
 
     return Padding(
       padding: const EdgeInsetsDirectional.only(start: 20),
@@ -399,7 +407,7 @@ class _LanguageSelectorOverlayState extends State<LanguageSelectorOverlay> {
 
   bool _matchesLanguage(_LanguageItem language) {
     if (_query.isEmpty) return true;
-    if (_sortKey(language.name).contains(_query) || language.languageCode.contains(_query)) {
+    if (_sortKey(language.name).contains(_query) || language.languageCode.contains(_query) || language.defaultTag.toLowerCase().contains(_query)) {
       return true;
     }
     return language.options.any((option) => _sortKey(option.label).contains(_query) || option.tag.toLowerCase().contains(_query));
@@ -409,36 +417,36 @@ class _LanguageSelectorOverlayState extends State<LanguageSelectorOverlay> {
 class _LanguageSeed {
   const _LanguageSeed({
     required this.languageCode,
+    required this.defaultTag,
     required this.options
   });
 
   final String languageCode;
+  final String defaultTag;
   final List<_LocaleSeed> options;
 }
 
 class _LocaleSeed {
   const _LocaleSeed({
     required this.tag,
-    this.displayTag,
-    this.routeTarget
+    this.displayTag
   });
 
   final String tag;
   final String? displayTag;
-  final String? routeTarget;
 }
 
 class _ResolvedLocaleOption {
   const _ResolvedLocaleOption({
     required this.tag,
-    required this.routeTarget,
+    required this.signature,
     required this.baseLabel,
     required this.script,
     required this.isRtl
   });
 
   final String tag;
-  final String? routeTarget;
+  final String signature;
   final String baseLabel;
   final String script;
   final bool isRtl;
@@ -447,12 +455,14 @@ class _ResolvedLocaleOption {
 class _LanguageItem {
   const _LanguageItem({
     required this.languageCode,
+    required this.defaultTag,
     required this.name,
     required this.isRtl,
     required this.options
   });
 
   final String languageCode;
+  final String defaultTag;
   final String name;
   final bool isRtl;
   final List<_LocaleOption> options;
@@ -461,13 +471,13 @@ class _LanguageItem {
 class _LocaleOption {
   const _LocaleOption({
     required this.tag,
-    required this.routeTarget,
+    required this.signature,
     required this.label,
     required this.isRtl
   });
 
   final String tag;
-  final String? routeTarget;
+  final String signature;
   final String label;
   final bool isRtl;
 }
