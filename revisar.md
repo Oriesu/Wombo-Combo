@@ -264,7 +264,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          139
+          219
         ]
       ]
     },
@@ -417,12 +417,89 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 138,
       "original": "说出3个你绝对不会回答‘会’的问题",
       "propuesta": "说出3个你绝对不会回答‘是’的问题"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "challenges123",
+      "indice": 144,
+      "original": "说出3个下次约会还要带黄油的理由",
+      "propuesta": "说出3个下次和探探上认识的人约会时带黄油的理由"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "challenges123",
+      "indice": 146,
+      "original": "说出3个删掉和前任合照的理由",
+      "propuesta": "说出3个不删和前任合照的理由"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "challenges123",
+      "indice": 148,
+      "original": "说出3个不想让某个人看到你社交平台动态的理由",
+      "propuesta": "说出3个不让某个人看你微信朋友圈的理由"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "说出3个会让你突然“弯了”的理由",
+      "propuesta": "说出3个会让你愿意和同性约会的理由"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "challenges123",
+      "indice": 158,
+      "original": "说出刚认识一个人时会让你心里警铃大作的3个危险信号",
+      "propuesta": "说出刚认识一个人时会让你警铃大作的3个红旗信号"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "challenges123",
+      "indice": 182,
+      "original": "用3种方式接下去：前几天我去参加家庭聚会，是为了……",
+      "propuesta": "用3种方式接下去：前几天我去寺庙祈福，是为了……"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "challenges123",
+      "indice": 187,
+      "original": "两秒就结束后，讲出3个借口",
+      "propuesta": "两秒就射了之后，讲出3个借口"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "challenges123",
+      "indice": 194,
+      "original": "给出3个使用聊天软件的理由",
+      "propuesta": "给出3个用微信聊天的理由"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "challenges123",
+      "indice": 213,
+      "original": "给出3个在公共交通的厕所里躲起来的理由",
+      "propuesta": "给出3个躲在火车厕所里的理由"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "challenges123",
+      "indice": 216,
+      "original": "给出3个把服务员带回家的理由",
+      "propuesta": "给出3个把酒吧调酒师带回家的理由"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "challenges123",
+      "indice": 218,
+      "original": "给出3个不在海边做的理由",
+      "propuesta": "给出3个不在海滩上做爱的理由"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    140
+    220
   ]
 }
 <!-- AUDIT-END -->
