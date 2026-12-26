@@ -364,6 +364,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           128
         ]
+      ],
+      "beber": [
+        [
+          0,
+          87
+        ]
       ]
     }
   },
@@ -4287,11 +4293,151 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 116,
       "original": "两队轮流用有创意的方式吐槽对方，不能重复。最先想不出新点子的队伍输掉本轮。",
       "propuesta": "两队轮流用有创意的方式骂对方，不能重复。最先想不出新点子的队伍输掉本轮。"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "beber",
+      "indice": 2,
+      "original": "喝####口。你右边的人少喝1口，再下一个再少1口，以此类推直到0",
+      "propuesta": "喝 #### 口。你右边的人少喝1口，再往右的人又少1口，以此类推直到0"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "beber",
+      "indice": 8,
+      "original": "最矮的人喝：好东西都是小包装",
+      "propuesta": "最矮的人喝：浓缩的都是精华"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "beber",
+      "indice": 15,
+      "original": "现在最缺性的人喝",
+      "propuesta": "最饥渴、最想做爱的人喝"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "beber",
+      "indice": 16,
+      "original": "最近刚分手的人喝",
+      "propuesta": "最后一次分手离现在最近的人喝"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "beber",
+      "indice": 23,
+      "original": "最后一个亲了自己对象以外的人喝",
+      "propuesta": "最近一次亲了对象以外的人喝"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "beber",
+      "indice": 24,
+      "original": "最后一个买过安全套的人喝",
+      "propuesta": "最近一次买安全套的人喝"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "beber",
+      "indice": 25,
+      "original": "最后一个发消息的人喝",
+      "propuesta": "最近一次发消息的人喝"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "beber",
+      "indice": 26,
+      "original": "最后一个在车里做过爱的人喝",
+      "propuesta": "最近一次在车里做爱的人喝"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "beber",
+      "indice": 27,
+      "original": "最后一个看过色情片的人喝",
+      "propuesta": "最近一次看色情片的人喝"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "beber",
+      "indice": 28,
+      "original": "最后一个玩过三人接吻的人喝",
+      "propuesta": "最近一次玩三人吻的人喝"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "beber",
+      "indice": 31,
+      "original": "手机每有一条未读通知就喝1口",
+      "propuesta": "你的手机每有一条未读通知，你就喝1口"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "beber",
+      "indice": 51,
+      "original": "今天想做爱的人喝。如果你觉得真的有机会发生，再喝2口",
+      "propuesta": "今天想做爱的人喝。如果你觉得真的有机会发生，就喝2口"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "beber",
+      "indice": 61,
+      "original": "有穿孔的人喝",
+      "propuesta": "身上有穿孔饰品的人喝"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "beber",
+      "indice": 66,
+      "original": "英文名或姓名拼音里有字母 A 的人喝",
+      "propuesta": "姓名拼音里有字母 A 的人喝"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "beber",
+      "indice": 67,
+      "original": "英文名或姓名拼音里有字母 E 的人喝",
+      "propuesta": "姓名拼音里有字母 E 的人喝"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "beber",
+      "indice": 68,
+      "original": "英文名或姓名拼音里有字母 I 的人喝",
+      "propuesta": "姓名拼音里有字母 I 的人喝"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "beber",
+      "indice": 69,
+      "original": "英文名或姓名拼音里有字母 O 的人喝",
+      "propuesta": "姓名拼音里有字母 O 的人喝"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "beber",
+      "indice": 70,
+      "original": "英文名或姓名拼音里有字母 U 的人喝",
+      "propuesta": "姓名拼音里有字母 U 的人喝"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "beber",
+      "indice": 75,
+      "original": "黑发玩家喝",
+      "propuesta": "深色头发的玩家喝"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "beber",
+      "indice": 86,
+      "original": "如果你的手机现在看得见，喝",
+      "propuesta": "如果你的手机现在就在视线里，你喝"
     }
   ],
   "siguiente": [
     "non_ios",
-    "beber",
+    "yoNuncaFrases",
     0
   ],
   "paresImpostor": [
