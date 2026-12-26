@@ -239,3 +239,31 @@ No quedan dudas específicas documentadas que requieran una entrada independient
 - `zdj`: contrastar con hablantes nativos de Ngazidja uso y grafía de préstamos franceses, concordancia, expresiones sexuales especializadas y naturalidad del registro joven; confirmar el término cotidiano para trago.
 
 - `zgh`: contrastar con hablantes nativos del amazigh estándar marroquí la morfosintaxis, terminología especializada y naturalidad de préstamos; distinguir del tashelhit y Atlas Central. Los 300 pares de Impostor antes eran combinaciones artificiales de posesivos; se reconstruyeron, pero requieren validación léxica nativa.
+
+## Bloque activo de auditoría
+<!-- AUDIT-START -->
+{
+  "archivo": "game_data_zh_Hans_MY_SG.json",
+  "base": "b4ec4449136ea17d38bc7d5cd840fb238225b61f",
+  "blobs": {
+    "ios/game_data_zh_Hans_MY_SG.json": "18b39a2af6215b23af5f533fa7eda58aa71e7940",
+    "ios/game_data_es_ES.json": "59b6522e478f749c901a185f8d4273f6ec9a7d83",
+    "ios/game_data_en_world.json": "a9780386ab3008332f2f17dcdad957b80a311204",
+    "ios/game_data_zh_Hans_CN.json": "5b72093935b002809ab1faff11a4af6c51125fe5",
+    "non_ios/game_data_zh_Hans_MY_SG.json": "ae1a070508ef8d7af1cc1a66d9a09390f99988d5",
+    "non_ios/game_data_es_ES.json": "753fb3522df5815761c127a0180a432e18a55575",
+    "non_ios/game_data_en_world.json": "442c4bc6e33d4b8663bbd7d4340e2fd42db11428",
+    "non_ios/game_data_zh_Hans_CN.json": "fd88d437788bdaab89b13c3f394212d4dba3fa97"
+  },
+  "revisado": {
+    "ios": {},
+    "non_ios": {}
+  },
+  "cambios": [],
+  "siguiente": [
+    "ios",
+    "frikiQuestions",
+    0
+  ]
+}
+<!-- AUDIT-END -->
