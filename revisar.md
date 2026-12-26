@@ -274,6 +274,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           177
         ]
+      ],
+      "retos": [
+        [
+          0,
+          79
+        ]
       ]
     },
     "non_ios": {}
@@ -1615,12 +1621,68 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 172,
       "original": "Bạn có xăm mặt ---- lên người để lấy 1,3 tỷ ₫ không?",
       "propuesta": "Bạn có xăm mặt ---- lên người để lấy 600 triệu đồng không?"
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "retos",
+      "indice": 1,
+      "original": "---- chọn địa điểm và ---- chọn tư thế. Ở đúng chỗ và tư thế đó trong 1 vòng, ăn mặc theo cách mọi người sắp xếp.",
+      "propuesta": "---- chọn địa điểm và ---- chọn tư thế. Ở đúng chỗ và tư thế đó trong 1 vòng, ăn mặc và trang trí theo cách mọi người sắp xếp."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "retos",
+      "indice": 30,
+      "original": "Mỗi người chơi khác vỗ bạn 1 cái vào bộ phận cơ thể tùy thích hoặc thực hiện một động tác squat cho mỗi người chơi.",
+      "propuesta": "Mỗi người chơi khác tát bạn 1 cái vào bộ phận cơ thể tùy thích, hoặc bạn phải squat 1 cái cho mỗi người chơi khác."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "retos",
+      "indice": 38,
+      "original": "Wildcard! Thách bất kỳ ai trong nhóm làm một thử thách bất kỳ bạn chọn.",
+      "propuesta": "Lá bài tự do! Thách bất kỳ ai trong nhóm làm một thử thách bất kỳ bạn chọn."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "retos",
+      "indice": 41,
+      "original": "Trả lời ngẫu nhiên một tin bằng nội dung do cả nhóm chọn.",
+      "propuesta": "Trả lời story ngẫu nhiên bằng nội dung do cả nhóm chọn."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "retos",
+      "indice": 50,
+      "original": "Mở masterclass dạy bạn bè cách tìm clitoris.",
+      "propuesta": "Mở một lớp chuyên sâu dạy bạn bè cách tìm âm vật."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "retos",
+      "indice": 55,
+      "original": "mát-xa 15 giây cho người chơi đầu tiên cởi áo. Nếu không ai cởi, bạn phải cởi.",
+      "propuesta": "Mát-xa 15 giây cho người chơi đầu tiên cởi áo. Nếu không ai cởi, bạn phải cởi."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "retos",
+      "indice": 59,
+      "original": "bấm thích 5 ảnh của người đầu tiên không phải người nổi tiếng bạn thấy trên Instagram.",
+      "propuesta": "Thả 5 like vào ảnh của người đầu tiên không phải người nổi tiếng bạn thấy trên Instagram."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "retos",
+      "indice": 67,
+      "original": "Để ---- đăng một tin trên Instagram của bạn. Giữ đến hết trò chơi.",
+      "propuesta": "Để ---- đăng một story trên Instagram của bạn. Giữ đến hết trò chơi."
     }
   ],
   "siguiente": [
     "ios",
     "retos",
-    0
+    80
   ]
 }
 <!-- AUDIT-END -->
