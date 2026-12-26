@@ -342,6 +342,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           180
         ]
+      ],
+      "retos": [
+        [
+          0,
+          94
+        ]
       ]
     }
   },
@@ -4293,12 +4299,103 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 175,
       "original": "Bạn có nuốt tinh dịch của người lạ để lấy 13 triệu ₫ không? Giá thấp nhất bạn chấp nhận là bao nhiêu?",
       "propuesta": "Bạn có nuốt tinh dịch của người lạ để lấy 6 triệu đồng không? Giá thấp nhất bạn chấp nhận là bao nhiêu?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "retos",
+      "indice": 2,
+      "original": "---- chọn địa điểm và ---- chọn tư thế. Ở đúng chỗ và tư thế đó trong 1 vòng, ăn mặc theo cách mọi người sắp xếp, hoặc uống 4 ngụm.",
+      "propuesta": "---- chọn địa điểm và ---- chọn tư thế. Ở đúng chỗ và tư thế đó trong 1 vòng, ăn mặc và trang trí theo cách mọi người sắp xếp, hoặc uống 4 ngụm."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "retos",
+      "indice": 5,
+      "original": "----, ---- và ---- mỗi người tát/vỗ bạn 1 cái. Bạn chọn cho từng người uống 1, 2 hoặc 3 ngụm.",
+      "propuesta": "----, ---- và ---- mỗi người tát bạn 1 cái. Bạn chọn cho từng người uống 1, 2 hoặc 3 ngụm."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "retos",
+      "indice": 28,
+      "original": "Uống một ly rượu nhỏ giấm.",
+      "propuesta": "Uống một ly nhỏ giấm."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "retos",
+      "indice": 37,
+      "original": "Mỗi người chơi khác vỗ bạn 1 cái vào bất kỳ bộ phận nào, hoặc bạn uống 1 ngụm cho mỗi người.",
+      "propuesta": "Mỗi người chơi khác tát bạn 1 cái vào bộ phận cơ thể tùy thích, hoặc bạn uống 1 ngụm cho mỗi người chơi khác."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "retos",
+      "indice": 49,
+      "original": "Wildcard! Thách bất kỳ ai trong nhóm làm một thử thách bất kỳ bạn chọn.",
+      "propuesta": "Lá bài tự do! Thách bất kỳ ai trong nhóm làm một thử thách bất kỳ bạn chọn."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "retos",
+      "indice": 52,
+      "original": "Trả lời ngẫu nhiên một tin bằng nội dung do cả nhóm chọn hoặc uống 3 ngụm.",
+      "propuesta": "Trả lời story ngẫu nhiên bằng nội dung do cả nhóm chọn hoặc uống 3 ngụm."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "retos",
+      "indice": 61,
+      "original": "Mở masterclass dạy bạn bè cách tìm clitoris.",
+      "propuesta": "Mở một lớp chuyên sâu dạy bạn bè cách tìm âm vật."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "retos",
+      "indice": 67,
+      "original": "mát-xa 15 giây cho người chơi đầu tiên cởi áo. Nếu không ai cởi, bạn phải cởi.",
+      "propuesta": "Mát-xa 15 giây cho người chơi đầu tiên cởi áo. Nếu không ai cởi, bạn phải cởi."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "retos",
+      "indice": 71,
+      "original": "bấm thích 5 ảnh của người đầu tiên không phải người nổi tiếng bạn thấy trên Instagram, hoặc uống 3 ngụm.",
+      "propuesta": "Thả 5 like vào ảnh của người đầu tiên không phải người nổi tiếng bạn thấy trên Instagram, hoặc uống 3 ngụm."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "retos",
+      "indice": 77,
+      "original": "Tỏ tình với cuộc trò chuyện Zalo đầu tiên trong danh sách, không tính gia đình và nhóm, hoặc uống 4 ngụm.",
+      "propuesta": "Tỏ tình với người đầu tiên trong danh sách chat Zalo, không tính người nhà và nhóm, hoặc uống 4 ngụm."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "retos",
+      "indice": 79,
+      "original": "Để ---- đăng một tin trên Instagram của bạn. Giữ đến hết trò chơi.",
+      "propuesta": "Để ---- đăng một story trên Instagram của bạn. Giữ đến hết trò chơi."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "retos",
+      "indice": 90,
+      "original": "Nói tên mình theo thứ tự ngược từ cuối lên đầu. Sai thì uống.",
+      "propuesta": "Đánh vần tên mình từ cuối lên đầu. Sai thì uống."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "retos",
+      "indice": 91,
+      "original": "Thách ---- hét “BEEEEEEER!” lâu nhất có thể. Người dừng trước uống 3 ngụm.",
+      "propuesta": "Thách ---- hét “BIAAAAAAA!” lâu nhất có thể. Người dừng trước uống 3 ngụm."
     }
   ],
   "siguiente": [
     "non_ios",
     "retos",
-    0
+    95
   ]
 }
 <!-- AUDIT-END -->
