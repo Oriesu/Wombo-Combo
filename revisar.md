@@ -250,6 +250,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           21
         ]
+      ],
+      "challenges123": [
+        [
+          0,
+          59
+        ]
       ]
     },
     "non_ios": {}
@@ -275,12 +281,96 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 19,
       "original": "Lần lượt kể tên cách nói khác của từ “uống”. Tiếng lóng thông dụng cũng tính.",
       "propuesta": "Lần lượt kể các cách nói khác của từ «uống». Tiếng lóng cũng tính."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 4,
+      "original": "Kể 3 món ăn bạn sẽ dùng để làm không khí nóng hơn.",
+      "propuesta": "Kể 3 món ăn bạn sẽ dùng để làm nóng bầu không khí."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 6,
+      "original": "Kể 3 người bạn mà bạn có thể ngồi xem khiêu dâm cùng.",
+      "propuesta": "Kể 3 đứa bạn mà bạn có thể xem phim sex cùng."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 9,
+      "original": "Kể 3 người nổi tiếng được biết đến vì có cái... rất to...",
+      "propuesta": "Kể 3 người nổi tiếng vì có cái... rất to."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 24,
+      "original": "Kể 3 thứ hồi nhỏ bạn ghét nhưng giờ lại thích.",
+      "propuesta": "Kể 3 thứ hồi nhỏ thấy kinh tởm nhưng giờ lại mê."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 27,
+      "original": "Kể 3 câu bạn nói khi thức dậy với cơn cơn mệt sau say.",
+      "propuesta": "Kể 3 câu bạn hay nói khi sáng dậy vẫn còn vật vờ vì say rượu."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 28,
+      "original": "Kể 3 câu bạn sẽ nói nếu nó đi nhầm lỗ.",
+      "propuesta": "Kể 3 câu bạn sẽ nói nếu đối phương đưa nhầm lỗ."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 35,
+      "original": "Kể 3 thứ bạn sẽ làm trong bộ phim khiêu dâm của chính mình.",
+      "propuesta": "Kể 3 việc bạn sẽ làm trong bộ phim sex của chính mình."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 39,
+      "original": "Kể 3 thứ không nên nói trong lúc quan hệ ba người.",
+      "propuesta": "Kể 3 câu không nên nói trong lúc chơi threesome."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 49,
+      "original": "Kể 3 thứ có thể đi sai khi làm tình kiểu tư thế từ phía sau.",
+      "propuesta": "Kể 3 chuyện có thể trục trặc khi quan hệ tư thế doggy."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 50,
+      "original": "Kể 3 thứ có thể đi sai khi xuất tinh lên mặt.",
+      "propuesta": "Kể 3 chuyện có thể trục trặc khi xuất tinh lên mặt."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 51,
+      "original": "Kể 3 thứ có thể đi sai trong phát trực tiếp về tưởng tượng tình dục.",
+      "propuesta": "Kể 3 chuyện có thể trục trặc khi livestream về những tưởng tượng tình dục."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 53,
+      "original": "Kể 3 thứ có thể bù lại cho dương vật siêu nhỏ.",
+      "propuesta": "Kể 3 việc bạn có thể làm để bù đắp cho cậu nhỏ siêu bé."
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    0
+    60
   ]
 }
 <!-- AUDIT-END -->
