@@ -272,7 +272,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "verdades": [
         [
           0,
-          119
+          177
         ]
       ]
     },
@@ -4982,12 +4982,313 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 119,
       "original": "Lan ngay def soo jàppee benn ci say waajur di tromper keneen ki?",
       "propuesta": "Lan ngay def soo jàppee benn ci say waajur di wor keneen ki?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 120,
+      "original": "Lan ngay def su ñu la menasee wax sa secret bu gën a réy su joxoowul 6,5 millions FCFA?",
+      "propuesta": "Lan ngay def su ñu la waxee ne dinañu siiwal sa kumpa bu gën a réy soo leen joxul 3,75 milyoŋ FCFA?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 121,
+      "original": "Lan ngay def su ñu la waxee ne triplets ngay am?",
+      "propuesta": "Lan ngay def su ñu la waxee ne ñetti doom ngay am benn yoon?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 122,
+      "original": "Lan ngay def soo xamee ne danga def sexe ak sa cousin éloigné te xamoonoo ko?",
+      "propuesta": "Lan ngay def soo xamee ne danga tëdde ak kenn ku nga bokk ak moom benn maamu maam te xamoonoo ko?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 124,
+      "original": "Lan ngay def su ñu la joxee 3,3 millions FCFA ngir striptease ci kanamu 100 nit?",
+      "propuesta": "Lan ngay def su ñu la joxee 1,9 milyoŋ FCFA ngir def striptease ci kanamu 100 nit?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 126,
+      "original": "Lan ngay def su sa partenaire laajee nga tattoo sa tur?",
+      "propuesta": "Lan ngay def su ki nga ànd ak moom laajee nga tatu turam?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 127,
+      "original": "Lan ngay def su nga demee kër say beaux-parents première fois te nga bouché toilettes bi?",
+      "propuesta": "Lan ngay def su nga demee kër waajuri ki nga ànd ak moom bu njëkk te tëj wanag wi?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 128,
+      "original": "Ban joueur nga bëgg mu noppi tuuti?",
+      "propuesta": "Kan ci ñi ci po mi nga bëgg mu noppi tuuti?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 129,
+      "original": "Ban joueur lañu war a tëj ci zoo?",
+      "propuesta": "Kan ci ñi ci po mi lañu war a tëj ci zoo?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 130,
+      "original": "Ban cér ci yaram moo lay excite gën?",
+      "propuesta": "Ban cér ci yaram moo lay gën a yokkal cofeel?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 131,
+      "original": "Kan ci ñi fi nekk nga sacrifice ngir musal ñeneen ñi?",
+      "propuesta": "Kan ci ñi fi nekk nga doon joxe ngir musal ñeneen ñi?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 132,
+      "original": "Lan ngay xalaat ci threesome?",
+      "propuesta": "Lan ngay xalaat ci jaxasoo ñetti nit?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 133,
+      "original": "Ci sa xalaat, ---- lan la gën a tànn: jeexal bépp phrase ak insulte wala roter ci bépp phrase?",
+      "propuesta": "Ci sa xalaat, ---- lan la gën a tànn: jeexal bépp wax ak saaga wala yëru ci bépp wax?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 135,
+      "original": "Ban question ci jeu bii ngay ragal mu la dal?",
+      "propuesta": "Ban laaj ci po mii ngay ragal mu la dal?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 136,
+      "original": "Ban superpower nga bëgg am?",
+      "propuesta": "Ban kàttan gu extraordinaire nga bëgg am?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 139,
+      "original": "Ci joueurs yi, kan nga xalaat ne am na pénis bu gën a réy, bu gën a tuuti ak bu gën a ñaaw?",
+      "propuesta": "Ci ñi ci po mi, kan nga xalaat ne am na awra wu góor wu gën a réy, wu gën a tuuti ak wu gën a ñaaw?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 142,
+      "original": "Dinga bàyyi sa partenaire ngir 600 millions FCFA?",
+      "propuesta": "Dinga bàyyi ki nga ànd ak moom ngir 375 milyoŋ FCFA?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 143,
+      "original": "Won joueur bi nga xalaat ne am na yaram bi gën a rafet",
+      "propuesta": "Wonal ki nga xalaat ne am na yaram wi gën a rafet ci po mi"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 145,
+      "original": "Soo mën a wax sa patron lépp te dara du la dal, lan ngay wax?",
+      "propuesta": "Soo mën a wax sa njiitu liggéey lépp te dara du la dal, lan ngay wax?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 146,
+      "original": "Soo mën a nekk benn joueur benn fan, kan ngay tànn?",
+      "propuesta": "Soo mën a nekk keneen ci ñi ci po mi benn fan, kan ngay tànn?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 148,
+      "original": "Soo mën a def sexe ak bépp célébrité, kan ngay tànn?",
+      "propuesta": "Soo mën a jaxasoo ak bépp nit ku siiw, kan ngay tànn?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 149,
+      "original": "Soo mën a lekk benn plat rekk sa dund gépp, lan ngay tànn?",
+      "propuesta": "Soo mën a lekk benn ñam rekk sa dund gépp, lan ngay tànn?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 150,
+      "original": "Soo wara nekk ci île 3 fan, ban joueur ngay yóbbu?",
+      "propuesta": "Soo desee ci dun 3 fan, kan ci ñi ci po mi ngay yóbbu?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 152,
+      "original": "Soo mën a date ak benn joueur, kan ngay tànn?",
+      "propuesta": "Soo mën a séyloo kenn ci ñi ci po mi, kan ngay tànn?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 154,
+      "original": "Soo wara ñàkk benn ci 5 sens yi, ban ngay tànn?",
+      "propuesta": "Soo wara dund te amul benn ci juróomi yëg-yëg yi, ban ngay tànn?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 155,
+      "original": "Soo wara gagné xaalis ci lu illegal, naka nga koy def?",
+      "propuesta": "Soo wara am xaalis ci lu jaaduwul yoon, naka nga koy def?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 156,
+      "original": "Soo wara lacc téton bu benn joueur, kan ngay tànn?",
+      "propuesta": "Soo wara lacc boppu weenu kenn ci ñi ci po mi, kan ngay tànn?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 158,
+      "original": "Soo wara def sexe ak kenn ci joueurs yi, kan ngay tànn te lu tax?",
+      "propuesta": "Soo wara tëdde ak kenn ci ñi ci po mi, kan ngay tànn te lu tax?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 159,
+      "original": "Soo amee 650 FCFA ci bépp nit boo mas a fóonante ak moom, lan nga mën a jënd léegi?",
+      "propuesta": "Soo amee 375 FCFA ci bépp nit boo mas a fóonante ak moom, lan nga mën a jënd léegi?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 161,
+      "original": "Dinga lekk cafard ngir 200 000 FCFA? Ñaata la minimum nga bëgg?",
+      "propuesta": "Dinga lekk cafard ngir 110.000 FCFA? Ñaata la lu gën a néew nga nangu?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 162,
+      "original": "Dangay bëgg sexe anal?",
+      "propuesta": "Dangay bëgg ñu dugg ci sa paxu gannaaw?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 163,
+      "original": "Mas nañu la tifli ci kaw wala yow nga tifli ci kaw kenn ci sexe?",
+      "propuesta": "Mas nañu la tifli ci kaw wala yaw nga tifli ci kaw kenn boo di jaxasoo?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 164,
+      "original": "Mas nañu la dàq ci école?",
+      "propuesta": "Mas nañu la dàq ci daara?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 166,
+      "original": "Mas nga dugal dara ci sa derrière?",
+      "propuesta": "Mas nga dugal dara ci sa paxu gannaaw?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 167,
+      "original": "Mas nga masturber ci photo bu sa ex?",
+      "propuesta": "Mas nga fowal sa bopp ak nataalu sa ex?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 168,
+      "original": "Su sa partenaire doon acteur wala actrice porno, dina la déranger?",
+      "propuesta": "Su ki nga ànd ak moom doon ku di fowe ci film porno, dina la sonal?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 169,
+      "original": "Dangay raxas say loxo saa su nekk bala nga génn toilettes?",
+      "propuesta": "Dangay raxas say loxo saa su nekk bala nga génn wanag?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 170,
+      "original": "Dangay pisser ci douche?",
+      "propuesta": "Dangay saw boo di sangu?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 171,
+      "original": "Sexe ci barab public dina la excite?",
+      "propuesta": "Ndax jaxasoo ci kanamu nit ñi di la yokkal cofeel?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 172,
+      "original": "Dinga tattoo kanamu ---- ngir 33 millions FCFA?",
+      "propuesta": "Dinga tatu kanamu ---- ngir 19 milyoŋ FCFA?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 173,
+      "original": "Doon nga def sexe ak partenaire bu sa xarit?",
+      "propuesta": "Doon nga jaxasoo ak ki sa xarit ànd ak moom?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 174,
+      "original": "Doon nga def sexe ak nit bu même genre?",
+      "propuesta": "Doon nga jaxasoo ak nit ku bokk ak yaw ci góor wala jigéen?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 175,
+      "original": "Am nga secret bu kenn xamul?",
+      "propuesta": "Am nga kumpa bu kenn xamul?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 176,
+      "original": "Ngeen dem soirée: kan moo nelaw jëkk, kan moo am intoxication alcoolique, te kan moo fóonante ak ki organise soirée bi?",
+      "propuesta": "Ngeen dem xew: kan moo nelaw jëkk, kan moo màndi ba nelawu dee, te kan moo tëdde ak ki defar xew bi?"
     }
   ],
   "siguiente": [
     "ios",
-    "verdades",
-    120
+    "retos",
+    0
   ]
 }
 <!-- AUDIT-END -->
