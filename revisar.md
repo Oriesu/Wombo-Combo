@@ -346,7 +346,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          129
+          194
         ]
       ]
     }
@@ -8709,12 +8709,96 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 124,
       "original": "Qolganlar video tanlaydi. Kulmay ko‘rib chiqolsang, hamma ichadi; kulsang, o‘zing ichasan",
       "propuesta": "Qolganlar video tanlaydi. Kulmay oxirigacha ko‘rsang, sendan boshqa hamma ichadi; kulsang, o‘zing ichasan"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 135,
+      "original": "Telegramdagi uchinchi shaxsiy kontaktingga seks taklif qiladigan xabar yubor yoki 3 qultum ich",
+      "propuesta": "Telegramdagi chatlar ro‘yxatining uchinchi odamiga seks taklif qiladigan xabar yubor yoki 3 qultum ich"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 136,
+      "original": "Qolganlar tanlagan yopiq Instagram akkauntiga follow request yubor. O‘yin tugaguncha qabul qilsa, 3 qultum tarqatasan",
+      "propuesta": "Qolganlar tanlagan yopiq Instagram akkauntiga obuna bo‘lish so‘rovini yubor. O‘yin tugaguncha seni qabul qilsa, 3 qultum tarqatasan"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 137,
+      "original": "Ex’ingga selfi yubor yoki 3 qultum ich",
+      "propuesta": "Sobiq sevgilingga selfi yubor yoki 3 qultum ich"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 142,
+      "original": "Ex’ingga uni sog‘inganingni yoz yoki 3 qultum ich",
+      "propuesta": "Sobiq sevgilingga uni sog‘inganingni yoz yoki 3 qultum ich"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 143,
+      "original": "Ex’ingga «Menda xlamidiya bor» deb yoz yoki 3 qultum ich",
+      "propuesta": "Sobiq sevgilingga «Menda xlamidiya bor» deb yoz yoki 3 qultum ich"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 156,
+      "original": "Tagiga bir o‘yinchi yotgan holda 5 ta otjimaniya qil. Har pastga tushganda uni o‘p",
+      "propuesta": "Bir o‘yinchi ostingda yotsin, sen esa 5 ta otjimaniya qil. Har pastga tushganda uni o‘p"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 164,
+      "original": "---- bilan armrestling qil. Yutqazgan 3 qultum ichadi",
+      "propuesta": "---- bilan qo‘l kuchini sinash. Yutqazgan 3 qultum ichadi"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 165,
+      "original": "Qolganlar bergan 5 ta so‘z bilan rap qil. Seni qutqarish yoki ichirishni ular hal qiladi",
+      "propuesta": "Qolganlar bergan 5 ta so‘z bilan rep ayt. Ichishing yoki ichmasligingni ular hal qiladi"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 166,
+      "original": "---- bilan freestyle battle qil",
+      "propuesta": "---- bilan fristayl rep jangini o‘tkaz"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 171,
+      "original": "Ikki iyagingni chiqarib selfi qil va crush’ingga yubor yoki 3 qultum ich",
+      "propuesta": "Baqbaqangni chiqarib suratga tush va yoqtirgan odamingga yubor yoki 3 qultum ich"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 173,
+      "original": "Guruh tanlagan o‘yinchining qo‘ltiq hidini hidla",
+      "propuesta": "Guruh tanlagan o‘yinchining qo‘ltig‘ini hidla"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 176,
+      "original": "Mushukka taqlid qil va tanlagan «eganging» seni silasin",
+      "propuesta": "Mushukka taqlid qil va tanlagan «egang» seni silasin"
     }
   ],
   "siguiente": [
     "non_ios",
     "retos",
-    130
+    195
   ]
 }
 <!-- AUDIT-END -->
