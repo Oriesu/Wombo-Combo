@@ -3754,3 +3754,7 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 ### Uzbeko meridional (`uz_AF`)
 
 - Contaminación por transliteración mecánica: `قهچان`, `ۉیین`, `هدهملهر`, `پرافیل`, `ایونچینگی`, `پرېزېراهتیا`, `گازونگی`, y cadenas enteras latinas (`Men hech qachon`, `Chekuvchilar ichishadi`, `Each team chooses a representative`). Evaluar cada forma en contexto; no eliminar letras ni préstamos persas/árabes legítimos. Mantener marcas válidas y préstamos efectivamente integrados, no híbridos incomprensibles.
+
+### Uzbeko latino (`uz_UZ`)
+
+- Interferencia inglesa innecesaria: `follow request`, `fart`, `outfit`, `slang`, `hangover`, `crush’im`, `stalk qilmoq`, `rimming`, `titjob`, `roleplay`, `pre-party`. Sustituir solo cuando no funcione como préstamo asentado; preservar marcas, vocabulario juvenil y términos reconocibles como layk/selfi/strip-poker.

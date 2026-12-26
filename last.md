@@ -1,1 +1,1 @@
-game_data_uz_AF.json
+game_data_uz_UZ.json
