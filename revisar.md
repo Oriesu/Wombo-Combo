@@ -324,6 +324,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           32
         ]
+      ],
+      "frikiQuestions": [
+        [
+          0,
+          22
+        ]
       ]
     }
   },
@@ -2277,7 +2283,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
   ],
   "siguiente": [
     "non_ios",
-    "frikiQuestions",
+    "challenges123",
     0
   ]
 }
