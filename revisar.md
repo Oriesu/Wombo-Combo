@@ -330,6 +330,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           133
         ]
+      ],
+      "preferencias": [
+        [
+          0,
+          154
+        ]
       ]
     }
   },
@@ -3812,11 +3818,249 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 132,
       "original": "Ai dễ xem phim khiêu dâm nhiều nhất?",
       "propuesta": "Ai có vẻ xem phim sex nhiều nhất?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "preferencias",
+      "indice": 3,
+      "original": "Uống một ly rượu nhỏ từ cái rốn đầy lông hay hôn kiểu Pháp một người không có răng?",
+      "propuesta": "Uống một shot rượu từ cái rốn đầy lông hay hôn kiểu Pháp một người không có răng?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "preferencias",
+      "indice": 12,
+      "original": "lỡ bấm thích một tấm ảnh cũ của người yêu cũ hay lỡ gửi ảnh khỏa thân vào nhóm Zalo công việc?",
+      "propuesta": "Lỡ thả tim ảnh cũ của người yêu cũ hay lỡ gửi ảnh nude vào nhóm Zalo công việc?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "preferencias",
+      "indice": 14,
+      "original": "Dùng răng nhổ lông cơ thể cho một người vô gia cư hay để một con gorilla phê cocain thủ dâm cho bạn hết sức?",
+      "propuesta": "Dùng răng nhổ lông cho một người vô gia cư hay để một con khỉ đột phê cocaine tuốt cho bạn hết sức?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "preferencias",
+      "indice": 24,
+      "original": "Nhận 1,3 tỷ ₫ hay để bạn thân nhận 26 tỷ ₫?",
+      "propuesta": "Trúng 600 triệu đồng hay để bạn thân trúng 12 tỷ đồng?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "preferencias",
+      "indice": 35,
+      "original": "Đánh nhau với 50 con bò cỡ Chihuahua hay 1 con Chihuahua cỡ bò?",
+      "propuesta": "Đánh nhau với 50 con bò đực cỡ Chihuahua hay 1 con Chihuahua cỡ bò đực?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "preferencias",
+      "indice": 50,
+      "original": "Không bao giờ phải lòng nữa hay mất vị giác?",
+      "propuesta": "Không bao giờ phải lòng ai nữa hay mất vị giác?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "preferencias",
+      "indice": 54,
+      "original": "Ở trong chiến tranh 1 năm hay ở tù 1 năm?",
+      "propuesta": "Trải qua một năm trong chiến tranh hay một năm trong tù?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "preferencias",
+      "indice": 57,
+      "original": "Bạn thà ngủ tám tiếng trong mười phút rồi thức dậy và hét lên \"Tôi là cái máy nướng bánh mì!\" không ngừng nghỉ trong ba mươi phút tiếp theo, hay không bao giờ cần ngủ mà phải nằm yên như ma-nơ-canh suốt hai tiếng đồng hồ mỗi ngày?",
+      "propuesta": "Ngủ đủ 8 tiếng chỉ trong 10 phút nhưng mỗi lần tỉnh dậy phải hét «Tôi là cái máy nướng bánh mì!» suốt 30 phút, hay không cần ngủ bao giờ nhưng mỗi ngày phải bất động như ma-nơ-canh trong 2 tiếng?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "preferencias",
+      "indice": 58,
+      "original": "Bạn có thể tàng hình bất cứ khi nào bạn muốn nhưng vẫn nhìn thấy quần áo của bạn hoặc có thể đi xuyên tường nhưng phát ra âm thanh báo động khi làm như vậy?",
+      "propuesta": "Tàng hình bất cứ lúc nào nhưng quần áo vẫn hiện rõ, hay đi xuyên tường được nhưng lần nào cũng phát còi báo động?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "preferencias",
+      "indice": 59,
+      "original": "Có thể quay ngược thời gian 5 phút mỗi ngày nhưng bị một con gà đuổi theo trong 24 giờ tiếp theo, hay có thể dừng thời gian 5 phút mỗi ngày nhưng lại để trần hoàn toàn khi làm như vậy?",
+      "propuesta": "Mỗi ngày được quay ngược thời gian 5 phút nhưng bị một con gà mái đuổi suốt 24 tiếng tiếp theo, hay được dừng thời gian 5 phút mỗi ngày nhưng mỗi lần làm thế lại rụng sạch tóc và lông trên người?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "preferencias",
+      "indice": 61,
+      "original": "Rằng mỗi khi bạn bước vào phòng, nhạc xiếc sẽ vang lên hay mỗi khi bạn rời khỏi, mọi người có mặt đều vỗ tay nhẹ nhõm?",
+      "propuesta": "Cứ bước vào phòng là nhạc xiếc vang lên, hay cứ bước ra là mọi người vỗ tay vì nhẹ nhõm?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "preferencias",
+      "indice": 62,
+      "original": "Rằng mỗi khi bạn hắt hơi, quần bạn sẽ tụt xuống hay mỗi khi bạn ngáp bạn sẽ hét lên như một con dê?",
+      "propuesta": "Cứ hắt hơi là tụt quần, hay cứ ngáp là be be như dê?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "preferencias",
+      "indice": 63,
+      "original": "Mỗi lần đội tuyển Việt Nam ghi bàn, người gần nhất đấm bạn thật mạnh, hay sống trong thế giới Messi sinh ở Pháp và Pháp vô địch World Cup 2022?",
+      "propuesta": "Mỗi lần đội tuyển Việt Nam ghi bàn, người gần nhất tát bạn thật mạnh, hay sống trong thế giới Messi sinh ở Pháp và Pháp vô địch World Cup 2022?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "preferencias",
+      "indice": 64,
+      "original": "Mọi tin nhắn Zalo bạn gửi đều được gửi bản sao cho người yêu, hay mỗi ngày để một con hamster quyết định hôm đó bạn gặp may hay xui?",
+      "propuesta": "Mọi tin nhắn Zalo bạn gửi đều được chuyển tiếp cho người yêu, hay ngày nào cũng để một con hamster quyết định hôm đó bạn vui hay khổ?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "preferencias",
+      "indice": 72,
+      "original": "Để Louvre mở triển lãm về toàn bộ đời sống tình cảm của bạn hay ngủ trong xe rác 1 tháng?",
+      "propuesta": "Để Bảo tàng Mỹ thuật Việt Nam mở triển lãm về toàn bộ đời sống tình cảm của bạn hay ngủ trong xe rác 1 tháng?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "preferencias",
+      "indice": 73,
+      "original": "Luôn chọn đúng hàng chậm nhất hay lần nào cần đi vệ sinh cũng thấy phòng đang có người?",
+      "propuesta": "Luôn chọn làn đường hoặc hàng chờ chậm nhất, hay cứ cần đi vệ sinh là có người chiếm chỗ?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "preferencias",
+      "indice": 78,
+      "original": "Rằng tất cả những đứa trẻ chỉ vào bạn và bắt đầu khóc hay tất cả những người lớn tuổi đều nhầm bạn với người nợ tiền họ?",
+      "propuesta": "Đứa trẻ nào thấy bạn cũng chỉ tay vào bạn rồi khóc, hay người già nào cũng tưởng bạn là người nợ tiền họ?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "preferencias",
+      "indice": 82,
+      "original": "Để mẹ viết truyện khiêu dâm với bạn làm nhân vật chính, hay để nhà người yêu treo tranh khỏa thân của bạn trong phòng ăn?",
+      "propuesta": "Mẹ viết truyện sex mà bạn là nhân vật chính, hay bố mẹ người yêu treo tranh khỏa thân của bạn trong phòng ăn?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "preferencias",
+      "indice": 93,
+      "original": "Bạn thà để cái bóng của chính mình cố gắng giết bạn ba lần một ngày, hay tự mình bị xoắn tinh hoàn?",
+      "propuesta": "Bị cái bóng của chính mình tìm cách giết 3 lần mỗi ngày hay bị xoắn tinh hoàn?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "preferencias",
+      "indice": 95,
+      "original": "Để một người bên nhà người yêu ghét bạn tận xương, hay cực kỳ bị bạn hấp dẫn về tình dục và thể hiện lộ liễu?",
+      "propuesta": "Bị bố hoặc mẹ người yêu ghét tận xương, hay bị một trong hai người mê về thể xác đến mức lộ liễu?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "preferencias",
+      "indice": 102,
+      "original": "Ngồi lên bánh hay ăn bánh?",
+      "propuesta": "Ngồi lên bánh kem hay ăn bánh kem?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "preferencias",
+      "indice": 105,
+      "original": "Làm nô lệ cho một triệu phú tử tế hay làm người yêu của một kẻ khốn nạn hoàn toàn?",
+      "propuesta": "Làm nô lệ cho một triệu phú tử tế hay làm người yêu của một kẻ cực kỳ khốn nạn?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "preferencias",
+      "indice": 115,
+      "original": "Làm người vô gia cư hạnh phúc ở một bang miền Trung Tây Hoa Kỳ ủng hộ Đảng Dân chủ, hay làm Hitler hai năm trước khi tự sát?",
+      "propuesta": "Làm người vô gia cư hạnh phúc ở một thành phố lớn hay sống trong vai Hitler hai năm trước khi ông ta chết?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "preferencias",
+      "indice": 116,
+      "original": "Làm vegan hay feminist?",
+      "propuesta": "Ăn thuần chay hay theo chủ nghĩa nữ quyền?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "preferencias",
+      "indice": 126,
+      "original": "Có tóc Donald Trump hay lông mày Frida Kahlo?",
+      "propuesta": "Có mái tóc như Donald Trump hay cặp lông mày như Frida Kahlo?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "preferencias",
+      "indice": 130,
+      "original": "Phải giao tiếp độc quyền bằng những câu tục ngữ được sáng tạo ra hoặc mọi cuộc trò chuyện của bạn đều kết thúc bằng một đạo đức ngớ ngẩn?",
+      "propuesta": "Chỉ được giao tiếp bằng những câu tục ngữ tự bịa, hay phải kết thúc mọi cuộc trò chuyện bằng một bài học đạo lý ngớ ngẩn?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "preferencias",
+      "indice": 131,
+      "original": "Mỗi ngày gấp 10 ga giường bo chun hay ăn 10 chiếc cracker khô vào bữa sáng mà không được uống gì?",
+      "propuesta": "Mỗi ngày phải gấp 10 tấm ga giường bo chun, hay ăn 10 cái bánh quy khô khốc vào bữa sáng mà không được uống gì?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "preferencias",
+      "indice": 132,
+      "original": "Phải ngủ với một chiếc gối luôn ấm áp hay phải tắm bằng vòi sen khiến bạn cảm thấy khó chịu khi đang thoa xà phòng?",
+      "propuesta": "Luôn phải ngủ trên một cái gối nóng hầm hập, hay tắm dưới vòi sen cứ mở miệng chửi bạn mỗi khi xoa xà phòng?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "preferencias",
+      "indice": 135,
+      "original": "Phải mặc trang phục khủng long đến mọi cuộc phỏng vấn xin việc hoặc xuất hiện trong mọi đám cưới trong trang phục chú hề?",
+      "propuesta": "Mặc đồ khủng long đến mọi buổi phỏng vấn xin việc, hay hóa trang thành chú hề đến mọi đám cưới?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "preferencias",
+      "indice": 136,
+      "original": "Có một con bọ khổng lồ luôn bay quanh bạn như Mặt Trăng, hay mỗi lần ra khỏi nhà phải lấy chìa khóa từ hậu môn ngựa?",
+      "propuesta": "Có một con ong nghệ cứ bay quanh bạn như Mặt Trăng suốt ngày đêm, hay mỗi lần ra khỏi nhà phải lấy chìa khóa từ hậu môn ngựa?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "preferencias",
+      "indice": 138,
+      "original": "Có một sợi lông mũi dày 6 cm không thể nhổ đứt hay chỉ được ăn pizza phết Nutella?",
+      "propuesta": "Có một sợi lông mũi dài 6 cm, dày và không thể bứt đứt, hay chỉ được ăn pizza phết Nutella?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "preferencias",
+      "indice": 142,
+      "original": "màn dạo đầu tệ với bạn bè hay màn dạo đầu tuyệt vời với ông bà?",
+      "propuesta": "Có màn dạo đầu tệ hại với bạn bè hay màn dạo đầu tuyệt vời với ông bà?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "preferencias",
+      "indice": 148,
+      "original": "Xem người khác làm tình hay để người khác xem bạn?",
+      "propuesta": "Xem người khác làm tình hay để người khác nhìn bạn làm tình?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "preferencias",
+      "indice": 152,
+      "original": "Sống trong thế giới không có phim khiêu dâm hay thế giới có The Purge mỗi năm một lần?",
+      "propuesta": "Sống trong thế giới không có phim sex hay mỗi năm có một đêm thanh trừng như phim The Purge?"
     }
   ],
   "siguiente": [
     "non_ios",
-    "preferencias",
+    "verdades",
     0
   ]
 }
