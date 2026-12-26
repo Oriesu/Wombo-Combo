@@ -328,6 +328,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           22
         ]
+      ],
+      "challenges123": [
+        [
+          0,
+          413
+        ]
       ]
     }
   },
@@ -2830,11 +2836,312 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 15,
       "original": "轮流按英文国名的字母顺序讲国家",
       "propuesta": "轮流按国名汉语拼音的字母顺序说出国家"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "challenges123",
+      "indice": 17,
+      "original": "说出3样比社交媒体上的免费手机抽奖还假的东西",
+      "propuesta": "说出3样比抖音上免费送手机的抽奖还假的东西"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "challenges123",
+      "indice": 24,
+      "original": "说出3样小时候讨厌、现在却喜欢的东西",
+      "propuesta": "说出3样小时候觉得恶心、现在却特别喜欢的东西"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "challenges123",
+      "indice": 28,
+      "original": "说出3句不小心进错洞时会说的话",
+      "propuesta": "说出3句对方不小心进错洞时你会说的话"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "challenges123",
+      "indice": 29,
+      "original": "说出3件第一次很难一次成功的事",
+      "propuesta": "说出3样很难一次就塞进去的东西"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "challenges123",
+      "indice": 33,
+      "original": "说出3件在宗教仪式或礼拜场所绝对不该做的事",
+      "propuesta": "说出3件在宗教场所除了祈祷之外还能做的事"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "challenges123",
+      "indice": 49,
+      "original": "说出3件四脚着地做爱时可能出错的事",
+      "propuesta": "说出3件用后入式做爱时可能出岔子的事"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "challenges123",
+      "indice": 53,
+      "original": "说出3种可以弥补小阴茎的方法",
+      "propuesta": "说出3种用来弥补阴茎特别小的方法"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "challenges123",
+      "indice": 56,
+      "original": "说出3句在网约车里和床上都能说的话",
+      "propuesta": "说出3句在滴滴车里和床上都能说的话"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "challenges123",
+      "indice": 67,
+      "original": "说出3个不回上一条消息的借口",
+      "propuesta": "说出3个不回上一条微信消息的借口"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "challenges123",
+      "indice": 70,
+      "original": "说出3种表示‘我真的很想大便’的说法",
+      "propuesta": "说出3种表达‘我要拉屎了’的说法"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "challenges123",
+      "indice": 74,
+      "original": "说出3种让高速公路堵上100公里的方法",
+      "propuesta": "说出3种让京港澳高速堵上100公里的方法"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "challenges123",
+      "indice": 84,
+      "original": "说出3种让昨晚约炮的人赶快离开你家的方法",
+      "propuesta": "说出3种让昨晚撩到的对象赶快离开你家的方法"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "challenges123",
+      "indice": 97,
+      "original": "说出服务员端饮料来时可能说的3句话",
+      "propuesta": "说出3句搭讪高手常用的撩人话术"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "challenges123",
+      "indice": 98,
+      "original": "说出3句能让你像听到‘这单请你的’一样开心的话",
+      "propuesta": "说出3句能让你像听到‘这单我请客’一样开心的话"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "challenges123",
+      "indice": 105,
+      "original": "说出今晚你打算把私处放进去的3个地方",
+      "propuesta": "说出今晚你打算把自己的丁丁伸进去的3个地方"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "challenges123",
+      "indice": 114,
+      "original": "说出3个会让你大喊‘祖国万岁！’或类似爱国口号的时刻",
+      "propuesta": "说出3个会让你大喊‘中国加油！’的时刻"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "challenges123",
+      "indice": 115,
+      "original": "说出3个你会让约会对象买单的时刻",
+      "propuesta": "说出3次你曾让约会对象买单的经历"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "challenges123",
+      "indice": 121,
+      "original": "说出3个在夜店里到处找人约炮的理由",
+      "propuesta": "说出3个在夜店里到处撩人的理由"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "challenges123",
+      "indice": 133,
+      "original": "说出3个英文名以 G 开头的国家",
+      "propuesta": "说出3个国名拼音以 G 开头的国家"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "challenges123",
+      "indice": 138,
+      "original": "说出3个你绝对不会回答‘会’的问题",
+      "propuesta": "说出3个你绝对不会回答‘是’的问题"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "challenges123",
+      "indice": 144,
+      "original": "说出3个下次约会还要带黄油的理由",
+      "propuesta": "说出3个下次和探探上认识的人约会时带黄油的理由"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "challenges123",
+      "indice": 146,
+      "original": "说出3个删掉和前任合照的理由",
+      "propuesta": "说出3个不删和前任合照的理由"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "challenges123",
+      "indice": 148,
+      "original": "说出3个不想让某个人看到你社交平台动态的理由",
+      "propuesta": "说出3个不让某个人看你微信朋友圈的理由"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "说出3个会让你突然“弯了”的理由",
+      "propuesta": "说出3个会让你愿意和同性约会的理由"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "challenges123",
+      "indice": 158,
+      "original": "说出刚认识一个人时会让你心里警铃大作的3个危险信号",
+      "propuesta": "说出刚认识一个人时会让你警铃大作的3个红旗信号"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "challenges123",
+      "indice": 182,
+      "original": "用3种方式接下去：前几天我去参加家庭聚会，是为了……",
+      "propuesta": "用3种方式接下去：前几天我去寺庙祈福，是为了……"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "challenges123",
+      "indice": 187,
+      "original": "两秒就结束后，讲出3个借口",
+      "propuesta": "两秒就射了之后，讲出3个借口"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "challenges123",
+      "indice": 194,
+      "original": "给出3个使用聊天软件的理由",
+      "propuesta": "给出3个用微信聊天的理由"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "challenges123",
+      "indice": 213,
+      "original": "给出3个在公共交通的厕所里躲起来的理由",
+      "propuesta": "给出3个躲在火车厕所里的理由"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "challenges123",
+      "indice": 216,
+      "original": "给出3个把服务员带回家的理由",
+      "propuesta": "给出3个把酒吧调酒师带回家的理由"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "challenges123",
+      "indice": 218,
+      "original": "给出3个不在海边做的理由",
+      "propuesta": "给出3个不在海滩上做爱的理由"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "challenges123",
+      "indice": 225,
+      "original": "给出3个和一对父子都上床的理由（但圣灵不算）",
+      "propuesta": "给出3个和一对父子都上床的理由"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "challenges123",
+      "indice": 241,
+      "original": "说出3句你绝对不会对岳母或婆婆说的话",
+      "propuesta": "说出3句你绝对不会对丈母娘或婆婆说的话"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "challenges123",
+      "indice": 270,
+      "original": "说出3个你会夹紧屁股的时刻",
+      "propuesta": "说出3个你会不自觉夹紧屁股的时刻"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "challenges123",
+      "indice": 271,
+      "original": "说出3个很像派对咖或夜店咖的典型名字",
+      "propuesta": "说出3个一听就很像精神小伙或精神小妹的名字"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "challenges123",
+      "indice": 295,
+      "original": "列出你塞进嘴里过的3个最大东西",
+      "propuesta": "列出你吃过的3样最大的东西"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "challenges123",
+      "indice": 319,
+      "original": "说出3个可以把自己弄湿的地方",
+      "propuesta": "说出3个可以让你的丁丁湿一湿的地方"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "challenges123",
+      "indice": 344,
+      "original": "说出如果你变成另一个性别会做的3件事",
+      "propuesta": "说出3件如果你变成异性会做的事"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "challenges123",
+      "indice": 357,
+      "original": "说出3个带有性暗示的 emoji",
+      "propuesta": "说出3个带有性暗示的表情符号"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "challenges123",
+      "indice": 371,
+      "original": "说出3个你会心甘情愿整周待在家里的理由",
+      "propuesta": "说出3个让你宁愿阳一次的理由"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "challenges123",
+      "indice": 375,
+      "original": "说出你左边玩家最想做坏事的3个人",
+      "propuesta": "说出你左边玩家最想一起做羞羞的事的3个人"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "challenges123",
+      "indice": 411,
+      "original": "说出一个英文名以 A 开头的城市、一种水果和一种动物",
+      "propuesta": "说出一个拼音以 B 开头的城市、一种水果和一种动物"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "challenges123",
+      "indice": 413,
+      "original": "你受邀去参加聚会，必须带3样英文名称的首字母和你的英文名或姓名拼音首字母相同的东西。你会带什么？",
+      "propuesta": "你受邀去参加聚会，必须带3样拼音首字母和你名字拼音首字母相同的东西。你会带什么？"
     }
   ],
   "siguiente": [
     "non_ios",
-    "challenges123",
+    "quienMasProbableFrases",
     0
   ],
   "paresImpostor": [
