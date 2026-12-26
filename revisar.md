@@ -272,7 +272,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "verdades": [
         [
           0,
-          59
+          119
         ]
       ]
     },
@@ -1097,12 +1097,89 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 53,
       "original": "Biz bilmaydigan bir narsani ayt",
       "propuesta": "O‘zing haqingda biz bilmaydigan bir narsani ayt"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "verdades",
+      "indice": 62,
+      "original": "Hajm rostdan ham muhimmi? Nega?",
+      "propuesta": "O‘lcham rostdan ham muhimmi? Nega?"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "verdades",
+      "indice": 66,
+      "original": "Sevib qolganmisan? Kimga?",
+      "propuesta": "Oshiqmisan? Kimga?"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "verdades",
+      "indice": 89,
+      "original": "Hech kimning oyog‘ini yalaganmisan?",
+      "propuesta": "Hech kimning oyog‘ini so‘rganmisan?"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "verdades",
+      "indice": 98,
+      "original": "Odamlar sen haqingda nimani noto‘g‘ri deb o‘ylaydi?",
+      "propuesta": "Odamlar sen haqingda nimani rost deb o‘ylaydi-yu, aslida u yolg‘on?"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "verdades",
+      "indice": 99,
+      "original": "Birinchi o‘pishingda necha yoshda eding?",
+      "propuesta": "Ilk bor o‘pishganingda necha yoshda eding?"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "verdades",
+      "indice": 100,
+      "original": "Bazmda qilgan eng jasur ishing nima?",
+      "propuesta": "Bazmda qilgan eng dadil ishing nima?"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "verdades",
+      "indice": 108,
+      "original": "Yaqinda o‘g‘irlagan oxirgi narsang nima? Qanday qilgansan?",
+      "propuesta": "Oxirgi o‘g‘irlagan narsang nima? Qanday qilib o‘g‘irlagansan?"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "verdades",
+      "indice": 110,
+      "original": "---- yomon hidlasa nima qilarding?",
+      "propuesta": "---- dan yomon hid kelsa, nima qilarding?"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "verdades",
+      "indice": 111,
+      "original": "Rahbaring seni yoqtirishini bilib qolsang nima qilarding?",
+      "propuesta": "Rahbaring senga ko‘ngil qo‘yganini bilib qolsang nima qilarding?"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "verdades",
+      "indice": 112,
+      "original": "Ro‘paradagi qo‘shni har kecha seni kuzatishini bilib qolsang nima qilarding?",
+      "propuesta": "Ro‘paradagi qo‘shni har kecha seni yashirincha kuzatishini bilib qolsang nima qilarding?"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "verdades",
+      "indice": 118,
+      "original": "Aka-uka yoki opa-singlingning jufti seni ilintirmoqchi bo‘lsa nima qilarding?",
+      "propuesta": "Aka-ukang yoki opa-singlingning jufti senga gap otmoqchi bo‘lsa, nima qilarding?"
     }
   ],
   "siguiente": [
     "ios",
     "verdades",
-    60
+    120
   ]
 }
 <!-- AUDIT-END -->
