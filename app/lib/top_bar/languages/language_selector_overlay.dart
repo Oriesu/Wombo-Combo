@@ -59,7 +59,10 @@ class _LanguageSelectorOverlayState extends State<LanguageSelectorOverlay> {
     final tags = <String>{
       for (final seed in seeds) seed.languageCode,
       for (final seed in seeds)
-        for (final option in seed.options) option.displayTag ?? option.tag
+        for (final option in seed.choices) option.displayTag ?? option.tag,
+      for (final seed in seeds)
+        for (final choice in seed.choices)
+          for (final alias in choice.aliases) SystemLocaleResolver.localeFromTag(alias).languageCode
     };
     final displayNames =await SystemLocaleResolver.getLocaleDisplayNames(tags);
 
@@ -69,7 +72,7 @@ class _LanguageSelectorOverlayState extends State<LanguageSelectorOverlay> {
         _catalogLanguageNames[seed.languageCode] ?? _nonEmpty(languageMeta?.language, seed.languageCode.toUpperCase())
       );
 
-      final rawOptions = seed.options.map((option) {
+      final rawOptions = seed.choices.map((option) {
         final displayTag = option.displayTag ?? option.tag;
         final meta = displayNames[displayTag];
         final country = meta?.country.trim() ?? '';
@@ -77,7 +80,11 @@ class _LanguageSelectorOverlayState extends State<LanguageSelectorOverlay> {
         final baseLabel = country.isNotEmpty ? country : script.isNotEmpty ? script : _nonEmpty(meta?.language, displayTag);
         return _ResolvedLocaleOption(
           tag: option.tag,
-          signature: _localeSelectionSignature(SystemLocaleResolver.localeFromTag(option.tag), catalogs),
+          signature: option.signature,
+          searchAliases: option.aliases.map((alias) {
+            final code = SystemLocaleResolver.localeFromTag(alias).languageCode;
+            return '$alias ${displayNames[code]?.language ?? ''}';
+          }).join(' ').toLowerCase(),
           baseLabel: baseLabel,
           script: script,
           isRtl: meta?.isRtl ?? false
@@ -93,7 +100,7 @@ class _LanguageSelectorOverlayState extends State<LanguageSelectorOverlay> {
       final options = rawOptions.map((option) {
         final repeated = (labelCounts[option.baseLabel.toLowerCase()] ?? 0) > 1;
         final label = repeated && option.script.isNotEmpty ? '${option.baseLabel} · ${option.script}' : option.baseLabel;
-        return _LocaleOption(tag: option.tag, signature: option.signature, label: label, isRtl: option.isRtl);
+        return _LocaleOption(tag: option.tag, signature: option.signature, searchAliases: option.searchAliases, label: label, isRtl: option.isRtl);
       }).toList()
         ..sort((a, b) {
           if (a.tag == seed.languageCode && b.tag != seed.languageCode) return -1;
@@ -102,7 +109,8 @@ class _LanguageSelectorOverlayState extends State<LanguageSelectorOverlay> {
         });
 
       return _LanguageItem(languageCode: seed.languageCode, defaultTag: seed.defaultTag, name: languageName,
-        isRtl: languageMeta?.isRtl ?? false, options: options);
+        isRtl: languageMeta?.isRtl ?? false, options: options.length > 1 ? options : const <_LocaleOption>[],
+        signatures: options.map((option) => option.signature).toSet(), searchAliases: options.map((option) => option.searchAliases).join(' '));
     }).toList()
       ..sort((a, b) => _sortKey(a.name).compareTo(_sortKey(b.name)));
 
@@ -110,10 +118,10 @@ class _LanguageSelectorOverlayState extends State<LanguageSelectorOverlay> {
     setState(() {
       _languages = languages;
       _catalogs = catalogs;
-      final activeLanguage = widget.activeLocale.languageCode.toLowerCase();
-      final active = languages.where((language) => language.languageCode == activeLanguage);
+      final activeSignature = _localeSelectionSignature(widget.activeLocale, catalogs);
+      final active = languages.where((language) => language.signatures.contains(activeSignature));
       if (active.isNotEmpty && active.first.options.isNotEmpty) {
-        _expandedLanguages.add(activeLanguage);
+        _expandedLanguages.add(active.first.languageCode);
       }
     });
   }
@@ -172,8 +180,9 @@ class _LanguageSelectorOverlayState extends State<LanguageSelectorOverlay> {
   Widget _buildHeader(BuildContext context, List<_LanguageItem>? languages) {
     _LanguageItem? currentLanguage;
     if (languages != null) {
+      final signature = _localeSelectionSignature(widget.activeLocale, _catalogs);
       for (final language in languages) {
-        if (language.languageCode == widget.activeLocale.languageCode.toLowerCase()) {
+        if (language.signatures.contains(signature)) {
           currentLanguage = language;
           break;
         }
@@ -280,10 +289,11 @@ class _LanguageSelectorOverlayState extends State<LanguageSelectorOverlay> {
     final hasOptions = language.options.isNotEmpty;
     final languageMatches = _query.isNotEmpty && (_sortKey(language.name).contains(_query) || language.languageCode.contains(_query));
     final matchingOptions = _query.isEmpty || languageMatches ? language.options : language.options.where(
-      (option) => _sortKey(option.label).contains(_query) || option.tag.toLowerCase().contains(_query)).toList(growable: false);
+      (option) => _sortKey(option.label).contains(_query) || option.tag.toLowerCase().contains(_query) || option.searchAliases.contains(_query))
+      .toList(growable: false);
     final expanded = hasOptions && (_query.isNotEmpty ? matchingOptions.isNotEmpty : _expandedLanguages.contains(language.languageCode));
-    final activeLanguage = widget.activeLocale.languageCode.toLowerCase() == language.languageCode;
-    final activeSignature = expanded ? _localeSelectionSignature(widget.activeLocale, _catalogs) : '';
+    final activeSignature = _localeSelectionSignature(widget.activeLocale, _catalogs);
+    final activeLanguage = language.signatures.contains(activeSignature);
     final languageBorderRadius = activeLanguage && hasOptions ? const BorderRadius.only(
       topLeft: Radius.circular(12),
       topRight: Radius.circular(12),
@@ -410,7 +420,8 @@ class _LanguageSelectorOverlayState extends State<LanguageSelectorOverlay> {
     if (_sortKey(language.name).contains(_query) || language.languageCode.contains(_query) || language.defaultTag.toLowerCase().contains(_query)) {
       return true;
     }
-    return language.options.any((option) => _sortKey(option.label).contains(_query) || option.tag.toLowerCase().contains(_query));
+    return language.searchAliases.contains(_query) || language.options.any((option) => _sortKey(option.label).contains(_query) ||
+      option.tag.toLowerCase().contains(_query));
   }
 }
 
@@ -418,21 +429,25 @@ class _LanguageSeed {
   const _LanguageSeed({
     required this.languageCode,
     required this.defaultTag,
-    required this.options
+    required this.choices
   });
 
   final String languageCode;
   final String defaultTag;
-  final List<_LocaleSeed> options;
+  final List<_LocaleSeed> choices;
 }
 
 class _LocaleSeed {
   const _LocaleSeed({
     required this.tag,
+    required this.signature,
+    required this.aliases,
     this.displayTag
   });
 
   final String tag;
+  final String signature;
+  final List<String> aliases;
   final String? displayTag;
 }
 
@@ -440,6 +455,7 @@ class _ResolvedLocaleOption {
   const _ResolvedLocaleOption({
     required this.tag,
     required this.signature,
+    required this.searchAliases,
     required this.baseLabel,
     required this.script,
     required this.isRtl
@@ -447,6 +463,7 @@ class _ResolvedLocaleOption {
 
   final String tag;
   final String signature;
+  final String searchAliases;
   final String baseLabel;
   final String script;
   final bool isRtl;
@@ -458,7 +475,9 @@ class _LanguageItem {
     required this.defaultTag,
     required this.name,
     required this.isRtl,
-    required this.options
+    required this.options,
+    required this.signatures,
+    required this.searchAliases
   });
 
   final String languageCode;
@@ -466,18 +485,22 @@ class _LanguageItem {
   final String name;
   final bool isRtl;
   final List<_LocaleOption> options;
+  final Set<String> signatures;
+  final String searchAliases;
 }
 
 class _LocaleOption {
   const _LocaleOption({
     required this.tag,
     required this.signature,
+    required this.searchAliases,
     required this.label,
     required this.isRtl
   });
 
   final String tag;
   final String signature;
+  final String searchAliases;
   final String label;
   final bool isRtl;
 }

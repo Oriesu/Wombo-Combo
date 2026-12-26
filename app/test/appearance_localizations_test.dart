@@ -10,7 +10,7 @@ void main() {
       'appearanceRed', 'appearanceGreen', 'appearanceBlue', 'appearanceInvalidColor', 'appearanceApply', 'appearanceButton'
     ];
     final rows = appLocalizationData.entries.where((entry) => keys.any(entry.value.containsKey));
-    expect(rows, hasLength(114));
+    expect(rows, hasLength(96));
     for (final entry in rows) {
       expect(keys.every((key) => entry.value[key] is String && (entry.value[key] as String).trim().isNotEmpty), isTrue, reason: entry.key);
       expect(entry.value['appearanceButton'], contains('{n}'), reason: entry.key);
@@ -45,15 +45,13 @@ void main() {
       ].every((value) => value.trim().isNotEmpty), isTrue, reason: locale.toString());
     }
   });
-  test('Cherokee and Kalenjin use dedicated appearance labels', () {
-    final chr = AppLocalizations(const Locale('chr'));
-    final kln = AppLocalizations(const Locale('kln', 'KE'));
-    expect(chr.viewTeams, appLocalizationData['chr']!['manageTeam']);
-    expect(kln.viewTeams, appLocalizationData['kln_KE']!['manageTeam']);
-    expect(chr.appearanceApply, appLocalizationData['chr']!['appearanceApply']);
-    expect(kln.appearanceApply, appLocalizationData['kln_KE']!['appearanceApply']);
-    expect(chr.appearanceTitle, isNot('Appearance'));
-    expect(kln.appearanceTitle, isNot('Appearance'));
-    expect(AppLocalizations(const Locale('kln')).appearanceTitle, kln.appearanceTitle);
+  test('Cherokee and Kalenjin use English appearance labels', () {
+    final english = AppLocalizations(const Locale('en'));
+    for (final locale in const [Locale('chr'), Locale('chr', 'US'), Locale('kln'), Locale('kln', 'KE')]) {
+      final text = AppLocalizations(locale);
+      expect(text.viewTeams, english.viewTeams);
+      expect(text.appearanceTitle, english.appearanceTitle);
+      expect(text.appearanceApply, english.appearanceApply);
+    }
   });
 }

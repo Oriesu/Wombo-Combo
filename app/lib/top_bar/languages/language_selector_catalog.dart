@@ -22,7 +22,7 @@ const Map<String, String> _clearRegionCodes = <String, String>{
 };
 
 const Map<String, String> _catalogLanguageNames = <String, String>{
-  'thl': 'Dangaura Tharu',
+  'thl': 'Tharu (Dangaura / Madhya-Purbiya)',
   'thq': 'Madhya-Purbiya Tharu',
   'thr': 'Rana Tharu'
 };
@@ -34,7 +34,7 @@ String _localeSelectionSignature(Locale locale, Set<String> catalogs) {
   final uiLocale = SystemLocaleResolver.resolve([locale], AppLocalizations.supportedLocales);
   final ui = AppLocalizations(uiLocale).catalogSignature;
   final game = GameData.catalogForLocale(locale, catalogs) ?? '';
-  return '${locale.languageCode}|$ui|$game';
+  return '$ui|$game';
 }
 
 Set<String> _declaredLocaleTags() =>
@@ -58,11 +58,7 @@ Map<String, String> eligibleLocaleSignatures(Set<String> catalogs) => {
 
 Iterable<String> _selectableTags(Set<String> catalogs) sync* {
   for (final seed in _buildLanguageSeeds(catalogs)) {
-    if (seed.options.isEmpty) {
-      yield seed.defaultTag;
-    } else {
-      yield* seed.options.map((option) => option.tag);
-    }
+    yield* seed.choices.map((option) => option.tag);
   }
 }
 
@@ -81,39 +77,55 @@ Map<String, String> selectableGameCatalogs(Set<String> catalogs) {
 
 List<_LanguageSeed> _buildLanguageSeeds(Set<String> catalogs) {
   final declared = _declaredLocaleTags();
-  final byLanguage = <String, Map<String, List<String>>>{};
+  final equivalenceGroups = <String, List<String>>{};
   for (final entry in eligibleLocaleSignatures(catalogs).entries) {
-    final language = SystemLocaleResolver.localeFromTag(entry.key).languageCode;
-    byLanguage.putIfAbsent(language, () => <String, List<String>>{})
-      .putIfAbsent(entry.value, () => <String>[]).add(entry.key);
+    equivalenceGroups.putIfAbsent(entry.value, () => <String>[]).add(entry.key);
+  }
+
+  final byLanguage = <String, List<_LocaleSeed>>{};
+  for (final entry in equivalenceGroups.entries) {
+    final tags = entry.value;
+    final target = _selectedCatalog(tags.first, catalogs) ?? '';
+    final owner = switch (target) {
+      'makhuwa' => 'vmw',
+      'tharu' => 'thl',
+      _ => target.split('_').first
+    };
+    final uiLanguage = entry.key.split(RegExp(r'[/|_]')).first;
+
+    int rank(String tag) {
+      final language = SystemLocaleResolver.localeFromTag(tag).languageCode;
+      final ownerRank = language == owner ? 0 : language == uiLanguage ? 10 : 20;
+      if (language == 'mni' && (tag == 'mni_Beng_IN' || tag == 'mni_Mtei_IN')) return ownerRank - 1;
+      if (tag == language && declared.contains(tag)) return ownerRank;
+      if (appLocalizationData.containsKey(tag)) return ownerRank + 1;
+      if (declared.contains(tag)) return ownerRank + 2;
+      if (tag == language) return ownerRank + 3;
+      return ownerRank + 4;
+    }
+
+    final sorted = [...tags]..sort((a, b) {
+      final comparison = rank(a).compareTo(rank(b));
+      if (comparison != 0) return comparison;
+      final length = a.length.compareTo(b.length);
+      return length != 0 ? length : a.compareTo(b);
+    });
+    final tag = sorted.first;
+    final language = SystemLocaleResolver.localeFromTag(tag).languageCode;
+    byLanguage.putIfAbsent(language, () => <_LocaleSeed>[])
+      .add(_LocaleSeed(tag: tag, signature: entry.key, aliases: sorted));
   }
 
   return byLanguage.entries.map((entry) {
     final language = entry.key;
-    final groups = entry.value.values.toList(growable: false);
     final targets = <String, int>{};
-    for (final tags in groups) {
-      final target = _selectedCatalog(tags.first, catalogs) ?? '';
+    for (final option in entry.value) {
+      final target = _selectedCatalog(option.tag, catalogs) ?? '';
       targets[target] = (targets[target] ?? 0) + 1;
     }
 
-    int rank(String tag) {
-      if (language == 'mni' && (tag == 'mni_Beng_IN' || tag == 'mni_Mtei_IN')) return -1;
-      if (tag == language && declared.contains(tag)) return 0;
-      if (appLocalizationData.containsKey(tag)) return 1;
-      if (declared.contains(tag)) return 2;
-      if (tag == language) return 3;
-      return 4;
-    }
-
-    final options = groups.map((tags) {
-      final sorted = [...tags]..sort((a, b) {
-        final comparison = rank(a).compareTo(rank(b));
-        if (comparison != 0) return comparison;
-        final length = a.length.compareTo(b.length);
-        return length != 0 ? length : a.compareTo(b);
-      });
-      final tag = sorted.first;
+    final choices = entry.value.map((option) {
+      final tag = option.tag;
       final target = _selectedCatalog(tag, catalogs);
       final locale = SystemLocaleResolver.localeFromTag(tag);
       final regionCode = _clearRegionCodes[target];
@@ -128,11 +140,11 @@ List<_LanguageSeed> _buildLanguageSeeds(Set<String> catalogs) {
         displayTag = null;
       }
 
-      return _LocaleSeed(tag: tag, displayTag: displayTag);
+      return _LocaleSeed(tag: tag, signature: option.signature, aliases: option.aliases, displayTag: displayTag);
     }).toList(growable: false);
 
-    final defaultTag = options.firstWhere((option) => option.tag == language, orElse: () => options.first).tag;
-    return _LanguageSeed(languageCode: language, defaultTag: defaultTag, options: options.length > 1 ? options : const <_LocaleSeed>[]);
+    final defaultTag = choices.firstWhere((option) => option.tag == language, orElse: () => choices.first).tag;
+    return _LanguageSeed(languageCode: language, defaultTag: defaultTag, choices: choices);
   }).toList(growable: false);
 }
 
