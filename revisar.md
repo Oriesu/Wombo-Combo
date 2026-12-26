@@ -312,6 +312,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           32
         ]
+      ],
+      "frikiQuestions": [
+        [
+          0,
+          22
+        ]
       ]
     }
   },
@@ -15141,11 +15147,172 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 32,
       "original": "Ñaari yoon ci partie bi, mën nga def ba beneen joueur def défi ci sa wàllu. Benn yoon, danga war a def défi ci wàllu beneen joueur. Su partie bi jeex te defuloo ko, mën nañu la fey",
       "propuesta": "Ñaari yoon ci po mi, mën nga def ba keneen def sas ci sa palaas. Benn yoon, danga wara def sas ci palaasu keneen. Su po mi jeex te defuloo sas boobu, ñeneen ñi mën nañu feyyoo ci yaw."
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "frikiQuestions",
+      "indice": 0,
+      "original": "Ci tour, waxleen turu anime",
+      "propuesta": "Ci seen ayu-waxtaan, waxleen turi anime"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "frikiQuestions",
+      "indice": 1,
+      "original": "Ci tour, waxleen capitales yu Europe",
+      "propuesta": "Ci seen ayu-waxtaan, waxleen turi péeyi njiitu réewi Ëroop"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "frikiQuestions",
+      "indice": 2,
+      "original": "Ci tour, waxleen lekk yu Sénégal",
+      "propuesta": "Ci seen ayu-waxtaan, waxleen turi ñam yu siiw ci Senegaal"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "frikiQuestions",
+      "indice": 3,
+      "original": "Ci tour, waxleen turu dictateurs",
+      "propuesta": "Ci seen ayu-waxtaan, waxleen turi njiit yu téye réew ak doole"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "frikiQuestions",
+      "indice": 4,
+      "original": "Ci tour, waxleen effets yu màndi wala gueule de bois",
+      "propuesta": "Ci seen ayu-waxtaan, waxleen jafe-jafe yi ñuy am bu ñu màndee wala gannaaw màndi"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "frikiQuestions",
+      "indice": 5,
+      "original": "Ci tour, waxleen slogans publicitaires",
+      "propuesta": "Ci seen ayu-waxtaan, waxleen ay waxi reklàm"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "frikiQuestions",
+      "indice": 6,
+      "original": "Ci tour, waxleen xeetu picc",
+      "propuesta": "Ci seen ayu-waxtaan, waxleen xeeti picc"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "frikiQuestions",
+      "indice": 7,
+      "original": "Ci tour, waxleen excuses ngir annuler sortie",
+      "propuesta": "Ci seen ayu-waxtaan, waxleen ay sabab yu ñu mën a joxe ngir bañ a génn"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "frikiQuestions",
+      "indice": 8,
+      "original": "Ci tour, waxleen phrases yu siiw ci séries sénégalaises",
+      "propuesta": "Ci seen ayu-waxtaan, waxleen ay wax yu siiw ci seri Senegaal"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "frikiQuestions",
+      "indice": 9,
+      "original": "Ci tour, waxleen footballeurs sénégalais",
+      "propuesta": "Ci seen ayu-waxtaan, waxleen turi futbalkat yu Senegaal"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "frikiQuestions",
+      "indice": 10,
+      "original": "Ci tour, waxleen instruments de musique",
+      "propuesta": "Ci seen ayu-waxtaan, waxleen turi jumtukaayi misik"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "frikiQuestions",
+      "indice": 11,
+      "original": "Ci tour, waxleen jeux de société",
+      "propuesta": "Ci seen ayu-waxtaan, waxleen turi ay po yu ñuy fo ci taabal"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "frikiQuestions",
+      "indice": 12,
+      "original": "Ci tour, waxleen marques d’alcool",
+      "propuesta": "Ci seen ayu-waxtaan, waxleen turi marki sàngara"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "frikiQuestions",
+      "indice": 13,
+      "original": "Ci tour, waxleen ay mbir yu ñu mën a jëfandikoo ci lal",
+      "propuesta": "Ci seen ayu-waxtaan, waxleen ay mbir yu ñu mën a jëfandikoo ci lal"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "frikiQuestions",
+      "indice": 14,
+      "original": "Ci tour, waxleen réewi Amérique du Sud",
+      "propuesta": "Ci seen ayu-waxtaan, waxleen réewi Amerig gu Bëj-Saalum"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "frikiQuestions",
+      "indice": 15,
+      "original": "Ci tour, waxleen réew yi ci ordre alphabétique",
+      "propuesta": "Ci seen ayu-waxtaan, waxleen turi réew yi toppante ci araf yi"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "frikiQuestions",
+      "indice": 16,
+      "original": "Ci tour, waxleen personnages yu Simpsons",
+      "propuesta": "Ci seen ayu-waxtaan, waxleen turi nit ñi ci The Simpsons"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "frikiQuestions",
+      "indice": 17,
+      "original": "Ci tour, waxleen lekk yu Asi",
+      "propuesta": "Ci seen ayu-waxtaan, waxleen turi ñam yu siiw ci Asi"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "frikiQuestions",
+      "indice": 18,
+      "original": "Ci tour, waxleen positions yu Kamasutra",
+      "propuesta": "Ci seen ayu-waxtaan, waxleen anam yi ñuy tëdde ci Kamasutra"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "frikiQuestions",
+      "indice": 19,
+      "original": "Ci tour, waxleen sagas de jeux vidéo",
+      "propuesta": "Ci seen ayu-waxtaan, waxleen turi seri yu po bu wideo"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "frikiQuestions",
+      "indice": 20,
+      "original": "Ci tour, waxleen yeneen waxin yu ‘naan’. expressions itam baax na",
+      "propuesta": "Ci seen ayu-waxtaan, waxleen yeneen waxin yu naan; waxi xale yi itam baax na"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "frikiQuestions",
+      "indice": 21,
+      "original": "Ci tour, waxleen super-héros",
+      "propuesta": "Ci seen ayu-waxtaan, waxleen turi super-héros"
+    },
+    {
+      "ruta": "non_ios/game_data_wo.json",
+      "lista": "frikiQuestions",
+      "indice": 22,
+      "original": "Ci tour, waxleen méchants de films",
+      "propuesta": "Ci seen ayu-waxtaan, waxleen turi nit ñu bon ñi ci film yi"
     }
   ],
   "siguiente": [
     "non_ios",
-    "frikiQuestions",
+    "challenges123",
     0
   ]
 }
