@@ -310,7 +310,14 @@ No quedan dudas específicas documentadas que requieran una entrada independient
         ]
       ]
     },
-    "non_ios": {}
+    "non_ios": {
+      "rules": [
+        [
+          0,
+          32
+        ]
+      ]
+    }
   },
   "cambios": [
     {
@@ -4022,11 +4029,39 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 299,
       "original": "沙冰",
       "propuesta": "奶昔"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "rules",
+      "indice": 1,
+      "original": "由而家開始你係情場高手。想幾時向邊個放電都得，對方一定要回你一句撩人對白。唔回就飲1啖",
+      "propuesta": "由而家開始你係情場高手。想幾時向邊個單眼放電都得，對方一定要讚你一句。唔讚就由佢飲1啖"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "rules",
+      "indice": 25,
+      "original": "如果你出生喺偶數月份，成局遊戲都唔可以用一隻手；否則兩隻手都唔可以用",
+      "propuesta": "如果你喺雙數月份出世，成局遊戲都唔可以用其中一隻手臂；否則兩隻手臂都唔可以用"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "rules",
+      "indice": 31,
+      "original": "你同正對面嗰位玩家要互相幫對方做挑戰",
+      "propuesta": "你同正對面嗰位玩家都要做晒你哋兩個嘅挑戰"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "rules",
+      "indice": 32,
+      "original": "成局遊戲入面，你可以兩次叫另一個玩家代你做挑戰。你亦要代另一個玩家做一次挑戰。如果完場都未做，其他人就可以報仇",
+      "propuesta": "成局遊戲入面，你可以兩次叫另一個玩家代你做挑戰。你亦一定要代另一個玩家做一次佢嘅挑戰。如果遊戲結束前你仲未代其他玩家做過挑戰，其他玩家就可以向你報仇。"
     }
   ],
   "siguiente": [
     "non_ios",
-    "rules",
+    "frikiQuestions",
     0
   ]
 }
