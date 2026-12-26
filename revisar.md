@@ -290,7 +290,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          319
+          419
         ]
       ]
     },
@@ -2284,12 +2284,124 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 319,
       "original": "Chưa ai từng phải nhắc tôi mình đã qua đêm với ai vì tôi không nhớ.",
       "propuesta": "Tôi chưa bao giờ phải nhờ ai nhắc lại mình đã hôn ai vì không nhớ."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 320,
+      "original": "Tôi chưa bao giờ ngửi thức ăn để quyết định xem việc ăn nó có còn hợp pháp hay không.",
+      "propuesta": "Tôi chưa bao giờ ngửi đồ ăn để xem liệu ăn vào còn an toàn không."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 327,
+      "original": "Tôi chưa bao giờ trả tiền hoặc dùng thử Pornhub Premium.",
+      "propuesta": "Tôi chưa bao giờ trả tiền hoặc dùng thử gói cao cấp của một trang phim người lớn."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 330,
+      "original": "Tôi chưa bao giờ tham gia một cuộc đấu hào quang",
+      "propuesta": "Tôi chưa bao giờ tham gia một trận đấu aura."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 336,
+      "original": "Tôi chưa bao giờ gọi món xa lát và sau đó ăn trộm đồ ăn của người khác.",
+      "propuesta": "Tôi chưa bao giờ gọi salad rồi ăn ké đồ ăn của người khác."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 339,
+      "original": "Tôi chưa bao giờ dính gỉ mũi dưới gầm bàn.",
+      "propuesta": "Tôi chưa bao giờ quẹt gỉ mũi dưới gầm bàn."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 348,
+      "original": "Tôi chưa bao giờ nghĩ rằng một đoạn ghi âm dài hơn hai phút là bất hợp pháp.",
+      "propuesta": "Tôi chưa bao giờ nghĩ tin nhắn thoại dài hơn hai phút đáng bị cấm."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 353,
+      "original": "Tôi chưa bao giờ thua hơn 2,6 triệu ₫ ở sòng bạc.",
+      "propuesta": "Tôi chưa bao giờ thua hơn 1,2 triệu đồng ở sòng bạc."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 375,
+      "original": "Tôi chưa bao giờ cho vay tiền vì nghĩ rằng có lẽ tôi sẽ không bao giờ gặp lại nó nữa.",
+      "propuesta": "Tôi chưa bao giờ cho vay tiền mà nghĩ chắc sẽ không đòi lại được."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 381,
+      "original": "Tôi chưa bao giờ thử magic mushrooms.",
+      "propuesta": "Tôi chưa bao giờ thử nấm ảo giác."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 390,
+      "original": "Tôi chưa bao giờ muốn trở thành Pokémon trainer.",
+      "propuesta": "Tôi chưa bao giờ muốn làm nhà huấn luyện Pokémon."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 397,
+      "original": "Tôi chưa bao giờ từ chối một cuộc quan hệ ba người.",
+      "propuesta": "Tôi chưa bao giờ từ chối chơi threesome."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 404,
+      "original": "Tôi chưa bao giờ nhận được một lá thư từ Cơ quan quản lý và đã cho rằng mình đã làm sai điều gì đó trước khi mở nó.",
+      "propuesta": "Tôi chưa bao giờ nhận thư của cơ quan nhà nước rồi nghĩ chắc mình làm gì sai dù còn chưa mở thư."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 406,
+      "original": "Tôi chưa bao giờ sắp xếp lại máy rửa chén sau khi người khác đổ đầy nó \"sai\".",
+      "propuesta": "Tôi chưa bao giờ xếp lại bát đĩa trong máy rửa bát vì người khác xếp “sai”."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 411,
+      "original": "Tôi chưa bao giờ trì hoãn việc đi khám bác sĩ/nha sĩ cho đến khi cơ thể tôi nói rõ rằng việc thương lượng không còn là một lựa chọn nữa.",
+      "propuesta": "Tôi chưa bao giờ trì hoãn đi khám bác sĩ hoặc nha sĩ đến khi cơ thể không cho phép trì hoãn nữa."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 412,
+      "original": "Tôi chưa bao giờ kiểm tra last seen của người yêu.",
+      "propuesta": "Tôi chưa bao giờ kiểm tra lần online cuối của người yêu."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 416,
+      "original": "Tôi chưa bao giờ ăn cắp thứ trị giá hơn 1,3 triệu ₫.",
+      "propuesta": "Tôi chưa bao giờ ăn cắp thứ trị giá hơn 600.000 đồng."
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    320
+    420
   ]
 }
 <!-- AUDIT-END -->
