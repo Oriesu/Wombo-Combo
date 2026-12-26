@@ -272,7 +272,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "verdades": [
         [
           0,
-          59
+          119
         ]
       ]
     },
@@ -4653,12 +4653,341 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 59,
       "original": "Waxal ban joueur nga doon def sexe ak moom, kan nga doon takk, te kan nga doon rey",
       "propuesta": "Waxal kan ci ñi ci po mi nga doon tëdde ak moom, kan nga doon takk, te kan nga doon rey"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 60,
+      "original": "Fan nga def sa premier sexe?",
+      "propuesta": "Fan nga jëkkee jaxasoo?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 61,
+      "original": "Groupe bi dina la laaj benn question. Tontul dëgg bu mat",
+      "propuesta": "Ñi ci po mi dinañu la laaj benn laaj. Tontul dëgg bu mat"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 62,
+      "original": "Taille am na solo dëgg? Lu tax?",
+      "propuesta": "Ndax réyaay bi am na solo dëgg? Lu tax?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 63,
+      "original": "Limal drogues yépp yoo mas a jéem.",
+      "propuesta": "Limal droog yépp yoo mas a jéem."
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 65,
+      "original": "Danga nekk ci danger te woow 2 joueurs: kan moo tontu ci saa si, te kan moo tontu benn ayu-bés gannaaw?",
+      "propuesta": "Danga nekk ci lu lay lor te woo 2 nit ci po mi: kan moo tontu ci saa si, te kan moo tontu benn ayubés gannaaw?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 66,
+      "original": "Danga enamorado? Ak kan?",
+      "propuesta": "Ndax danga bëgg kenn? Kan?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 67,
+      "original": "Doon nga def threesome ak ñaari nit ci ñi fi nekk?",
+      "propuesta": "Doon nga jaxasoo ak ñaari nit ci ñi fi nekk benn yoon?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 68,
+      "original": "Mas nga fóon nit bu même genre?",
+      "propuesta": "Mas nga fóon nit ku bokk ak yaw ci góor wala jigéen?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 69,
+      "original": "Mas nga def sa affaire ci barab bu dul toilettes? Fan?",
+      "propuesta": "Mas nga def sa biir ci barab bu dul wanag? Fan?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 70,
+      "original": "Mas nga lacc derrière bu kenn wala ñu lacc sa bos?",
+      "propuesta": "Mas nga lacc gannaawu kenn wala ñu lacc sa bos?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 72,
+      "original": "Mas nga tricher ci examen?",
+      "propuesta": "Mas nga naxe ci eksemeŋ?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 73,
+      "original": "Mas nga dégg wala gis say waajur di def sexe?",
+      "propuesta": "Mas nga dégg wala gis say waajur di jaxasoo?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 74,
+      "original": "Mas nga def mbir bi nga réccu gannaaw boo màndee?",
+      "propuesta": "Mas nga def mbir moo réccu boo màndee?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 78,
+      "original": "Mas nga tromper sa partenaire? Ak kan?",
+      "propuesta": "Mas nga wor ki nga ànd ak moom? Ak kan?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 79,
+      "original": "Mas nga def phone sex? Su waaw, nettali.",
+      "propuesta": "Mas nga jaxasoo ci telefon? Su waaw, nettali."
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 80,
+      "original": "Mas nga def sexe ak nit bu même genre?",
+      "propuesta": "Mas nga jaxasoo ak nit ku bokk ak yaw ci góor wala jigéen?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 81,
+      "original": "Mas nga def sexe ak kenn ci ñi fi nekk?",
+      "propuesta": "Mas nga jaxasoo ak kenn ci ñi fi nekk?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 82,
+      "original": "Mas nga def sexe ci lal bu say waajur?",
+      "propuesta": "Mas nga jaxasoo ci lalu say waajur?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 83,
+      "original": "Mas nga def sexe ci lal bu say beaux-parents?",
+      "propuesta": "Mas nga jaxasoo ci lalu waajuri ki nga ànd ak moom?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 84,
+      "original": "Def nga sexe lu ëpp ñaari yoon ci ayu-bés bi weesu?",
+      "propuesta": "Jaxasoo nga lu ëpp ñaari yoon ci ayubés bi weesu?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 85,
+      "original": "Mas nga def sexe ci barab public?",
+      "propuesta": "Mas nga jaxasoo ci barab bu ñépp di dem?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 86,
+      "original": "Mas nga am wet dream ak kenn ci ñi fi nekk?",
+      "propuesta": "Mas nga gént mbiri jaxasoo ak kenn ci ñi fi nekk ba sa yaram tuur ndox?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 87,
+      "original": "Am na kenn fii boo doon def sexe ak moom?",
+      "propuesta": "Am na kenn fii boo doon jaxasoo ak moom?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 89,
+      "original": "Mas nga mucc tànku kenn?",
+      "propuesta": "Mas nga mës tànku kenn?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 90,
+      "original": "Zombie yi atac nu: kan moo am bunker, kan moo dee jëkk, te kan mooy def sexe ak zombie?",
+      "propuesta": "Zombie yi ñëw nañu nu song: kan moo am bunker, kan moo dee jëkk, te kan mooy jaxasoo ak zombie?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 91,
+      "original": "Doon nga fay ngir dellu ci moment bu weesu? Ñaata, ban moment, te lu tax?",
+      "propuesta": "Doon nga fay ngir dellu ci jamono ju weesu? Ñaata, ban jamono, te lu tax?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 92,
+      "original": "Soo fekk sa partenaire tromper la ak sa xarit bu gën a jege, dinga baal?",
+      "propuesta": "Soo fekk ki nga ànd ak moom wor la ak sa xarit bu la gën a jege, dinga baal?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 94,
+      "original": "Ñaata xaalis nga nangu ngir rasé say sourcils?",
+      "propuesta": "Ñaata xaalis nga nangu ngir wat say fudd?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 95,
+      "original": "Ban pratique sexuelle nga xalaat ne doo ko def mukk?",
+      "propuesta": "Ban anam yu jaxasoo nga xalaat ne doo ko def mukk?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 96,
+      "original": "Soo doon pornstar, ban surnom nga bëgg?",
+      "propuesta": "Soo doon nit ku siiw ci porno, ban tur nga bëgg?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 99,
+      "original": "Ñaata at nga amoon ci sa premier baiser?",
+      "propuesta": "Ñaata at nga amoon bi nga jëkkee fóon kenn?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 100,
+      "original": "Lan mooy mbir mi gën a audacieux yoo mas a def ci soirée?",
+      "propuesta": "Lan mooy mbir mi gën a jàmbaarloo yi nga mas a def ci xew bu guddi?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 101,
+      "original": "Lan mooy mbir mi gën a ñaaw yoo mas a def ci barab public?",
+      "propuesta": "Lan mooy mbir mi gën a ñaaw yi nga mas a def ci kanamu nit ñi?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 103,
+      "original": "Lan mooy mbir mi gën a bizarre ñu mas a laaj la ci lal?",
+      "propuesta": "Lan mooy mbir mi gën a jaaxal yi ñu mas a laaj la ci lal?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 104,
+      "original": "Lan mooy mbir mi gën a ruslu ñu mën a gis ci sa historique?",
+      "propuesta": "Lan mooy mbir mi gën a rusloo nit yi ñu mën a gis ci li nga seet ci internet?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 105,
+      "original": "Lan mooy li gën a ruslu lu la mas a xew ci sexe?",
+      "propuesta": "Lan mooy li la mas a gën a rusloo boo di jaxasoo?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 106,
+      "original": "Soo gagné loterie, lan ngay def jëkk?",
+      "propuesta": "Soo jëlee ndamu loteri, lan ngay def jëkk?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 107,
+      "original": "Lan moo lay excite gën?",
+      "propuesta": "Lan moo lay gën a yokkal cofeel?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 109,
+      "original": "Lan nga seet yoon wu mujj ci sa téléphone?",
+      "propuesta": "Lan nga seet yoon wu mujj ci sa telefon?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 111,
+      "original": "Lan ngay def soo xamee ne sa patron am na crush ci yow?",
+      "propuesta": "Lan ngay def soo xamee ne sa njiitu liggéey bëgg na la?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 112,
+      "original": "Lan ngay def soo xamee ne sa voisin bi ci kanam di la spy bépp guddi?",
+      "propuesta": "Lan ngay def soo xamee ne sa dëkkandoo bi ci kanam di la seetaan bépp guddi?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 113,
+      "original": "Lan ngay def soo fekkee vibrateur ci table de nuit bu sa yaay?",
+      "propuesta": "Lan ngay def soo fekkee vibratëër ci taabal bu nekk ci wetu lalu sa yaay?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 114,
+      "original": "Lan ngay def soo daje ak sa yaay ci club?",
+      "propuesta": "Lan ngay def soo daje ak sa yaay ci diskotek?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 115,
+      "original": "Lan ngay def soo yónnee nude par erreur ci groupe bu classe wala liggéey te mënu koo far?",
+      "propuesta": "Lan ngay def soo yónnee nude ci grupu kalaas wala liggéey te bëggoo ko, te mënuloo ko far?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 117,
+      "original": "Lan ngay def soo doon genre opposé benn fan?",
+      "propuesta": "Lan ngay def soo doonoon jigéen fekk góor nga wala góor fekk jigéen nga benn fan?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 118,
+      "original": "Lan ngay def su partenaire bu sa mag wala rakk di flirt ak yow?",
+      "propuesta": "Lan ngay def su ki sa mag wala rakk ànd ak moom di jéem a séyloo yaw?"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "verdades",
+      "indice": 119,
+      "original": "Lan ngay def soo jàppee benn ci say waajur di tromper keneen ki?",
+      "propuesta": "Lan ngay def soo jàppee benn ci say waajur di wor keneen ki?"
     }
   ],
   "siguiente": [
     "ios",
     "verdades",
-    60
+    120
   ]
 }
 <!-- AUDIT-END -->
