@@ -254,7 +254,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          359
+          413
         ]
       ]
     },
@@ -575,12 +575,89 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 359,
       "original": "Opener bo‘lmasdan pivo ochishning 3 ta usulini ayt",
       "propuesta": "Ochqichsiz pivo ochishning 3 ta usulini ayt"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 360,
+      "original": "Jufting yoki do‘stingni tezda jahlini chiqarishning 3 ta usulini ayt",
+      "propuesta": "Jufting yoki do‘stingning tezda jahlini chiqarishning 3 ta usulini ayt"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 362,
+      "original": "Miyani tozalashning 3 ta usulini ayt",
+      "propuesta": "Xayolingni chalg‘itib, miyangga dam berishning 3 ta usulini ayt"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 371,
+      "original": "COVID-19 yuqtirib olishing mumkin bo‘lgan 3 ta sababni ayt",
+      "propuesta": "COVID-19 yuqtirishga ham rozi bo‘ladigan 3 ta sababni ayt"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 373,
+      "original": "O‘rtacha penis o‘lchami kattaroq deb hisoblanadigan 3 ta davlatni ayt",
+      "propuesta": "O‘rtacha olat uzunligi jahon o‘rtachasidan kattaroq bo‘lgan 3 ta davlatni ayt"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 378,
+      "original": "Zo‘r TV’dagi “trash TV” deb hisoblamaydigan 3 ta ko‘rsatuvni ayt",
+      "propuesta": "Zo‘r TV’dagi saviyasiz deb hisoblamaydigan 3 ta ko‘rsatuvni ayt"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 379,
+      "original": "Noto‘g‘ri telefon raqami berishga 3 ta sabab ayt",
+      "propuesta": "Ataylab noto‘g‘ri telefon raqami berishga 3 ta sabab ayt"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 382,
+      "original": "Anal oqartirish qildirishga 3 ta sabab ayt",
+      "propuesta": "Anus atrofidagi terini oqartirishga 3 ta sabab ayt"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 392,
+      "original": "U kichkina ekanini ko‘rsatadigan 3 ta belgini ayt",
+      "propuesta": "Olati kichkina ekanini ko‘rsatadigan 3 ta belgini ayt"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 393,
+      "original": "U juda katta ekanini ko‘rsatadigan 3 ta belgini ayt",
+      "propuesta": "Olati juda katta ekanini ko‘rsatadigan 3 ta belgini ayt"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 395,
+      "original": "«Seks qilish»ning 3 ta sinonim yoki slang variantini ayt",
+      "propuesta": "«Seks qilish»ning 3 ta sinonimini yoki og‘zaki iborasini ayt"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 398,
+      "original": "Keladigan va ko‘rib turib javob bermay qo‘yadigan 3 turdagi xabarni ayt",
+      "propuesta": "O‘qib, javobsiz qoldiradigan 3 turdagi xabarni ayt"
     }
   ],
   "siguiente": [
     "ios",
-    "challenges123",
-    360
+    "quienMasProbableFrases",
+    0
   ]
 }
 <!-- AUDIT-END -->
