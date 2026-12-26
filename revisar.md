@@ -280,6 +280,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           251
         ]
+      ],
+      "equipos": [
+        [
+          0,
+          64
+        ]
       ]
     },
     "non_ios": {}
@@ -1516,12 +1522,33 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 251,
       "original": "Tamom bo‘lding: #### burpi qil",
       "propuesta": "Bo‘pti, chidash kerak: #### ta burpi qil"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "equipos",
+      "indice": 4,
+      "original": "----, raqib jamoaning kiyimlarini 1 daqiqa diqqat bilan ko‘r. Keyin chiqib tur; ular outfitlari haqida 6 savol tayyorlaydi. 3 tasini topsang jamoang yutadi.",
+      "propuesta": "----, raqib jamoaning kiyimlarini 1 daqiqa diqqat bilan ko‘r. Keyin chiqib tur; ular kiyimlari haqida 6 savol tayyorlaydi. 3 tasini topsang jamoang yutadi."
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "equipos",
+      "indice": 5,
+      "original": "----, jamoang alifboni teskari tartibda, har bir o‘yinchi bittadan harf aytib, sanasin. Kimdir xato qilsa, jamoang raundni yutqazadi. Alifboning boshiga yetsangiz, raqib jamoa yutqazadi.",
+      "propuesta": "----, jamoang alifboni teskari tartibda, har bir o‘yinchi bittadan harfni chiqsin. Kimdir xato qilsa, jamoang raundni yutqazadi. Alifboning boshiga yetsangiz, raqib jamoa yutqazadi."
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "equipos",
+      "indice": 49,
+      "original": "Har jamoa son mushaklari eng kuchli o‘yinchini tanlaydi. 20 soniyada kim ko‘proq squat qilsa yutadi.",
+      "propuesta": "Har jamoa sonlari eng zo‘r o‘yinchini tanlaydi. 20 soniyada kim ko‘proq o‘tirib-tursa, yutadi."
     }
   ],
   "siguiente": [
     "ios",
     "equipos",
-    0
+    65
   ]
 }
 <!-- AUDIT-END -->
