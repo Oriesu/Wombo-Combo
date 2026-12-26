@@ -378,6 +378,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           720
         ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
       ]
     }
   },
@@ -4329,11 +4335,39 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 718,
       "original": "我從來沒有選過吃一頓超好吃的，而放棄做愛",
       "propuesta": "我從來不會為了吃頓好的而放棄做愛"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "impostorComunes",
+      "indice": 32,
+      "original": "鼓",
+      "propuesta": "爵士鼓"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "impostorComunes",
+      "indice": 93,
+      "original": "雙胞胎",
+      "propuesta": "甜甜圈"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "impostorComunes",
+      "indice": 202,
+      "original": "熊",
+      "propuesta": "黑熊"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "impostorComunes",
+      "indice": 209,
+      "original": "螢幕",
+      "propuesta": "投影布幕"
     }
   ],
   "siguiente": [
     "non_ios",
-    "impostorComunes",
+    "impostorSimilares",
     0
   ]
 }
