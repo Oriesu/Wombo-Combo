@@ -370,6 +370,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           720
         ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
       ]
     }
   },
@@ -7884,11 +7890,186 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 718,
       "original": "我從來冇試過為咗食餐好嘅而放棄做愛",
       "propuesta": "我從來都唔會揀食大餐多過做愛"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "impostorComunes",
+      "indice": 10,
+      "original": "地毯",
+      "propuesta": "小地氈"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "impostorComunes",
+      "indice": 45,
+      "original": "襪子",
+      "propuesta": "短襪"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "impostorComunes",
+      "indice": 59,
+      "original": "巧克力",
+      "propuesta": "朱古力"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "impostorComunes",
+      "indice": 60,
+      "original": "熱巧克力",
+      "propuesta": "熱朱古力"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "impostorComunes",
+      "indice": 62,
+      "original": "自行車運動",
+      "propuesta": "單車運動"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "impostorComunes",
+      "indice": 84,
+      "original": "湯匙",
+      "propuesta": "匙羹"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "impostorComunes",
+      "indice": 100,
+      "original": "沙拉",
+      "propuesta": "沙律"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "impostorComunes",
+      "indice": 101,
+      "original": "攀岩",
+      "propuesta": "攀石"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "impostorComunes",
+      "indice": 105,
+      "original": "義大利直麵",
+      "propuesta": "意大利粉"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "impostorComunes",
+      "indice": 106,
+      "original": "鏡子",
+      "propuesta": "鏡"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "impostorComunes",
+      "indice": 118,
+      "original": "照片",
+      "propuesta": "相片"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "impostorComunes",
+      "indice": 127,
+      "original": "小蝦",
+      "propuesta": "蝦"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "impostorComunes",
+      "indice": 138,
+      "original": "吉他",
+      "propuesta": "結他"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "impostorComunes",
+      "indice": 175,
+      "original": "醫師",
+      "propuesta": "醫生"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "impostorComunes",
+      "indice": 177,
+      "original": "淡菜",
+      "propuesta": "青口"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "impostorComunes",
+      "indice": 185,
+      "original": "摩卡",
+      "propuesta": "mocha"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "impostorComunes",
+      "indice": 188,
+      "original": "蚊子",
+      "propuesta": "蚊"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "impostorComunes",
+      "indice": 202,
+      "original": "熊",
+      "propuesta": "黑熊"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "impostorComunes",
+      "indice": 208,
+      "original": "貓熊",
+      "propuesta": "熊貓"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "impostorComunes",
+      "indice": 209,
+      "original": "螢幕",
+      "propuesta": "投影幕"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "impostorComunes",
+      "indice": 249,
+      "original": "機器人",
+      "propuesta": "機械人"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "impostorComunes",
+      "indice": 256,
+      "original": "鮭魚",
+      "propuesta": "三文魚"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "impostorComunes",
+      "indice": 260,
+      "original": "沙發",
+      "propuesta": "梳化"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "impostorComunes",
+      "indice": 267,
+      "original": "凳子",
+      "propuesta": "凳"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "impostorComunes",
+      "indice": 294,
+      "original": "胡蘿蔔",
+      "propuesta": "紅蘿蔔"
     }
   ],
   "siguiente": [
     "non_ios",
-    "impostorComunes",
+    "impostorSimilares",
     0
   ]
 }
