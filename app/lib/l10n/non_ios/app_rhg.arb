@@ -1,0 +1,73 @@
+{
+  "@@locale": "rhg",
+  "achievementDescription_wombo_combo_bottoms_up": "Beggún mot háar célenj tuaí bar goró.",
+  "achievementDescription_wombo_combo_rulebook": "Beggún kaida tuaí bar goró.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Ek dame hái félau",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo or kaidar kitab",
+  "boardModeNormal": "Aam",
+  "boardModeWithAlcohol": "Mot loi",
+  "cellRuleTitle": "Kaida",
+  "cheers": "Gom óibarlla 🍻",
+  "communistRoundContent": "KOMUNIST GÁS ☭, ekzon kéloya ore mot hána forile, beggún mot háibou",
+  "communistRoundTitle": "KOMUNIST GÁS!",
+  "drinkActionTitle": "Mot háo!",
+  "drinkForEachMissing": "Harek no milai deé hítar dorlla ek dhuk háo",
+  "drinkingRules": "Mot háar kaida",
+  "drinksHidalgos": "{count, plural, =1{1 FIYALA HÁO} other{{count} FIYALA HÁO}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{1 DHUK HÁO} other{{count} DHUK HÁO}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Háo!",
+  "everyoneDrinks": "Beggún mot háibou!",
+  "everyoneFinishesDrink": "Beggún nizor fiyala hótom goribou!",
+  "frikiQuestionPenalty": "Ze ekkuán zuab tuaí no fare ya ekkuán zuab abar hoó, híte nizor fiyala hótom goribou",
+  "hidalgoCount": "{count, plural, =1{1 fiyala} other{{count} fiyala}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "Haara dol mot háibou",
+  "preferenceExplanation": "Beggún zuab dibou, hom manúic or dol háibou",
+  "selectedPlayerDrinks": "Basí loiyé kéloya mot háibou",
+  "sipCount": "{count, plural, =1{1 dhuk} other{{count} dhuk}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "Ze éyan goijjé ya híbar loge éyan óiye, hita mot háibou! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{BAÑÇI DIBOLLA 1 FIYALA ZITTÉ} other{BAÑÇI DIBOLLA {count} FIYALA ZITTÉ}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{BAÑÇI DIBOLLA 1 DHUK ZITTÉ} other{BAÑÇI DIBOLLA {count} DHUK ZITTÉ}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rouletteModeShots": "Soth mot"
+}

@@ -610,6 +610,7 @@ const Map<String, String> uiLocaleRoutes = <String, String>{
   'wal_ET': 'am',
   'war_PH': 'fil',
   'wls_WF': 'fr',
+  'wni_KM': 'swb',
   'wuu_CN': 'zh',
   'xmf_GE': 'ka',
   'xnr_IN': 'hi',

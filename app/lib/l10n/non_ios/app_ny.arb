@@ -1,0 +1,73 @@
+{
+  "@@locale": "ny",
+  "achievementDescription_wombo_combo_bottoms_up": "Pezani malangizo onse a kumwa.",
+  "achievementDescription_wombo_combo_rulebook": "Pezani malamulo onse.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Malizani chakumwa",
+  "achievementTitle_wombo_combo_rulebook": "Buku la malamulo a Wombo Combo",
+  "boardModeNormal": "Wamba",
+  "boardModeWithAlcohol": "Ndi mowa",
+  "cellRuleTitle": "Lamulo",
+  "cheers": "Tiyeni timwe 🍻",
+  "communistRoundContent": "RAUNDI YA CHIKOMUNISITI ☭, wosewera m'modzi akayenera kumwa, onse amamwa",
+  "communistRoundTitle": "RAUNDI YA CHIKOMUNISITI!",
+  "drinkActionTitle": "Imwani!",
+  "drinkForEachMissing": "Imwani pa lililonse limene simunapeze",
+  "drinkingRules": "Malamulo a kumwa",
+  "drinksHidalgos": "{count, plural, =1{IMWANI GALASI 1} other{IMWANI MAGALASI {count}}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{IMWANI KAMODZI PANG'ONO 1} other{IMWANI {count} PANG'ONO}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Imwani!",
+  "everyoneDrinks": "Onse amwe!",
+  "everyoneFinishesDrink": "Onse amalize zakumwa zawo!",
+  "frikiQuestionPenalty": "Aliyense amene walephera kupeza yankho kapena wabwereza yankho amalize chakumwa chake",
+  "hidalgoCount": "{count, plural, =1{galasi 1} other{magalasi {count}}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "Gulu lolephera limamwa",
+  "preferenceExplanation": "Onse ayankhe, ochepa amwe",
+  "selectedPlayerDrinks": "Wosewera wosankhidwa amamwa",
+  "sipCount": "{count, plural, =1{kamodzi pang'ono} other{maulendo {count} pang'ono}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "Amene anachitapo kapena anachitiridwapo amwe! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{WAPAMBANA GALASI 1 LOPEREKA} other{WAPAMBANA MAGALASI {count} OPEREKA}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{WAPAMBANA KAMODZI PANG'ONO KOPEREKA} other{WAPAMBANA MAULENDO {count} PANG'ONO OPEREKA}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rouletteModeShots": "Mashoti"
+}

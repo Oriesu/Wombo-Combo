@@ -1,0 +1,589 @@
+{
+  "@@locale": "ny",
+  "achievementDescription_christmas_list_switch": "Pa Khirisimasi, suntha wosewera kuchokera pa mndandanda wa ana abwino a Santa kupita pa wa ana oipa, kapena mosiyana.",
+  "achievementDescription_countdown_100": "Pezani mafunso 100 a 3, 2, 1...!",
+  "achievementDescription_countdown_300": "Pezani mafunso 300 a 3, 2, 1...!",
+  "achievementDescription_countdown_all": "Pezani mafunso onse a 3, 2, 1...!",
+  "achievementDescription_daredevil_100": "Pezani zovuta 100.",
+  "achievementDescription_daredevil_all": "Pezani zovuta zonse.",
+  "achievementDescription_easter_eggs": "Pezani mazira onse asanu ndi awiri obisika pa Isitala.",
+  "achievementDescription_filthy_rich": "Khalani ndi mapointi 1,000 pa nthawi imodzi.",
+  "achievementDescription_generic_321_played": "Sewerani 3, 2, 1...!",
+  "achievementDescription_generic_all_played": "Yesani mitundu yonse ya masewerawa.",
+  "achievementDescription_generic_impostor_played": "Sewerani Wonyenga kamodzi.",
+  "achievementDescription_generic_most_likely_played": "Sewerani Ndani angachite?",
+  "achievementDescription_generic_never_played": "Sewerani Sindinachitepo.",
+  "achievementDescription_generic_teams_played": "Sewerani Zovuta zamagulu.",
+  "achievementDescription_generic_terrible_played": "Sewerani Zosankha zovuta.",
+  "achievementDescription_generic_truth_dare_played": "Sewerani Choonadi kapena vuto.",
+  "achievementDescription_generic_versus_played": "Sewerani Mpikisano kamodzi.",
+  "achievementDescription_halloween_jokers": "Onetsani ma joker onse anayi a Halowini a m'maphukusi onse awiri a makadi.",
+  "achievementDescription_horse_race_four_suits": "Pambanani ndi mtundu uliwonse mwa mitundu inayi ya makadi.",
+  "achievementDescription_horse_race_played": "Yambitsani mpikisano wa akavalo.",
+  "achievementDescription_impostor_100": "Pezani mawu 100 osiyanasiyana a osewera wamba pa Wonyenga.",
+  "achievementDescription_impostor_all": "Pezani mawu onse a osewera wamba pa Wonyenga.",
+  "achievementDescription_impostor_role_master": "Pa Wonyenga, pambanani ngati munthu wamba, wonyenga ndi kazitape wobisika pogwiritsa ntchito wosewera yemweyo.",
+  "achievementDescription_minigame_explorer": "Sewerani masewera aang'ono onse amene alipo.",
+  "achievementDescription_most_likely_legend": "Pezani mafunso onse a Ndani angachite?",
+  "achievementDescription_never_100": "Pezani mawu 100 a Sindinachitepo.",
+  "achievementDescription_never_300": "Pezani mawu 300 a Sindinachitepo.",
+  "achievementDescription_never_500": "Pezani mawu 500 a Sindinachitepo.",
+  "achievementDescription_never_all": "Pezani mawu onse a Sindinachitepo.",
+  "achievementDescription_roulette_master_of_gambling": "Pambanani kubetcha pa ziro pa roulette.",
+  "achievementDescription_roulette_place_your_bets": "Sewerani roulette kamodzi.",
+  "achievementDescription_team_challenge_champion": "Pezani zovuta zonse zamagulu.",
+  "achievementDescription_terrible_decisions_expert": "Pezani zosankha zonse zovuta.",
+  "achievementDescription_truth_seeker": "Pezani mafunso onse a choonadi.",
+  "achievementDescription_wombo_combo_champion": "Malizani sewero limodzi la Wombo Combo.",
+  "achievementDescription_wombo_combo_geek": "Pezani mafunso onse a nzeru.",
+  "achievementEasterEgg": "Dzira lobisika la Isitala",
+  "achievementsCount": "{completed} mwa {total} zatsegulidwa",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "achievementsLoadError": "Sizinathe kutsegula zomwe mwachita.",
+  "achievementsLocked": "Zokhoma",
+  "achievementsPlayUnavailable": "Google Play Games sikupezeka. Mungathe kuwona zomwe mwapambana pano.",
+  "achievementsRefreshProgress": "Sinthani zomwe mwachita",
+  "achievementsTitle": "Zomwe mwapambana",
+  "achievementsUnlocked": "Zotseguka",
+  "achievementTitle_christmas_list_switch": "Khirisimasi: Woipa kapena wabwino?",
+  "achievementTitle_countdown_100": "3, 2, 1...!: Watsopano",
+  "achievementTitle_countdown_300": "3, 2, 1...!: Katswiri",
+  "achievementTitle_countdown_all": "3, 2, 1...!: Ngwazi",
+  "achievementTitle_daredevil_100": "Choonadi kapena vuto: Wolimba mtima",
+  "achievementTitle_daredevil_all": "Choonadi kapena vuto: Wolimba mtima II",
+  "achievementTitle_easter_eggs": "Isitala: Wosaka mazira",
+  "achievementTitle_filthy_rich": "Wolemera kwambiri",
+  "achievementTitle_generic_321_played": "3, 2, 1...!: Kuwerenga kwayamba",
+  "achievementTitle_generic_all_played": "Woyesa mitundu ya masewera",
+  "achievementTitle_generic_impostor_played": "Wonyenga: Wokayikiridwa",
+  "achievementTitle_generic_most_likely_played": "Ndani angachite?: Chisankho choyamba",
+  "achievementTitle_generic_never_played": "Sindinachitepo: Raundi yoyamba",
+  "achievementTitle_generic_teams_played": "Zovuta zamagulu: Wosewera wa gulu",
+  "achievementTitle_generic_terrible_played": "Zosankha zovuta: Chisankho chovuta",
+  "achievementTitle_generic_truth_dare_played": "Choonadi kapena vuto: Nthawi yako",
+  "achievementTitle_generic_versus_played": "Mpikisano: Mpikisano woyamba",
+  "achievementTitle_halloween_jokers": "Ma joker anayi a mapeto a dziko",
+  "achievementTitle_horse_race_four_suits": "Mpikisano wa akavalo: Mitundu inayi",
+  "achievementTitle_horse_race_played": "Mpikisano wa akavalo: Polekezera kuyamba",
+  "achievementTitle_impostor_100": "Wonyenga: Katswiri wonyenga",
+  "achievementTitle_impostor_all": "Wonyenga: Ngwazi",
+  "achievementTitle_impostor_role_master": "Katswiri wa maudindo onse",
+  "achievementTitle_minigame_explorer": "Woyesa masewera aang'ono",
+  "achievementTitle_most_likely_legend": "Ngwazi ya Ndani angachite?",
+  "achievementTitle_never_100": "Sindinachitepo: Watsopano",
+  "achievementTitle_never_300": "Sindinachitepo: Wozolowera",
+  "achievementTitle_never_500": "Sindinachitepo: Katswiri",
+  "achievementTitle_never_all": "Sindinachitepo: Ngwazi",
+  "achievementTitle_roulette_master_of_gambling": "Roulette: Katswiri wa kubetcha",
+  "achievementTitle_roulette_place_your_bets": "Roulette: Ikani mabetchi anu",
+  "achievementTitle_team_challenge_champion": "Wopambana pa zovuta zamagulu",
+  "achievementTitle_terrible_decisions_expert": "Katswiri wa zosankha zovuta",
+  "achievementTitle_truth_seeker": "Choonadi kapena vuto: Wofunafuna choonadi",
+  "achievementTitle_wombo_combo_champion": "Wopambana wa Wombo Combo",
+  "achievementTitle_wombo_combo_geek": "Katswiri wa Wombo Combo",
+  "add": "Onjezani",
+  "addNamesHint": "Onjezani mayina",
+  "addNamesUnlockModes": "Onjezani osewera kuti mutsegule mitundu yambiri ya masewera, zovuta ndi mafunso",
+  "adultWarning": "App iyi ili ndi nkhani za akuluakulu ndi zolozera ku mowa. Ndi ya akuluakulu okha",
+  "appearanceApply": "Gwiritsani ntchito",
+  "appearanceBlue": "Buluu",
+  "appearanceButton": "Batani {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "appearanceDarkMode": "Maonekedwe akuda",
+  "appearanceEventInterface": "Maonekedwe a chikondwerero",
+  "appearanceGreen": "Wobiriwira",
+  "appearanceInvalidColor": "Woyera ndi wakuda saloledwa.",
+  "appearanceLightColor": "Mtundu wa maonekedwe owala",
+  "appearanceNormalOnly": "Zikugwira ntchito pa maonekedwe wamba; zikondwerero zisunga mitundu yawo.",
+  "appearanceRed": "Wofiira",
+  "appearanceTitle": "Maonekedwe",
+  "appStartupFailed": "Sizinathe kuyambitsa Wombo Combo.\n{error}",
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "back": "Bwererani",
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "betOnWinningHorse": "Betchani kavalo amene mukuganiza kuti apambana",
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "blueTeam": "Gulu la buluu",
+  "bugReportAdditionalInfoHint": "Chachitika ndi chiyani? Munkayembekeza kuti chichitike ndi chiyani?",
+  "bugReportAdditionalInfoLabel": "Mfundo zina",
+  "bugReportCategoryFunctionality": "Kagwiridwe ka ntchito",
+  "bugReportCategoryOther": "Zina",
+  "bugReportCategoryTranslation": "Kumasulira",
+  "bugReportDiagnosticsNote": "Zambiri zaukadaulo za sikirini ino zaphatikizidwa zokha. Mayina a osewera sanaphatikizidwe.",
+  "bugReportSend": "Tumizani lipoti",
+  "bugReportSendFailed": "Sizinathe kutumiza lipoti",
+  "bugReportSendFailedCopied": "Sizinathe kutumiza. Lipoti lakopedwa ku clipboard.",
+  "bugReportSending": "Zikutumiza…",
+  "bugReportSent": "Lipoti latumizidwa bwino",
+  "bugReportTitle": "Nenani cholakwika",
+  "bugReportTypeLabel": "Mtundu wa cholakwika",
+  "cellChallengeTitle": "Vuto",
+  "cellGeekQuestionTitle": "Funso la nzeru",
+  "cellLabel": "Bokosi:",
+  "cellNumber": "Bokosi {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "Zosintha zimasungidwa zokha",
+  "choose": "Sankhani:",
+  "christmasGoodTeam": "Ana abwino",
+  "christmasNaughtyTeam": "Ana oipa",
+  "congratulations": "Zikomo!",
+  "continueButton": "Pitirizani",
+  "currentPlayers": "Osewera alipo ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dareUpper": "VUTO",
+  "deck": "Paketi ya makadi",
+  "deckCards": "{count, plural, =0{Makadi 0} =1{Kadi 1} other{Makadi {count}}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "discards": "Makadi otayidwa",
+  "drawCard": "Tengani kadi",
+  "duplicateName": "Dzina limeneli lilipo kale",
+  "empty": "Palibe",
+  "enterName": "Lowetsani dzina chonde",
+  "everyoneWins": "Onse apambana!",
+  "firstPlayer": "Wosewera woyamba",
+  "fortuneWheel": "Gudumu la mwayi",
+  "game321Drink": "3, 2, 1...!",
+  "gameBoardNotConfigured": "Cholakwika: Bolodi silinakonzedwe",
+  "gameDrinkRoulette": "Roulette",
+  "gameHorseRace": "Mpikisano wa akavalo",
+  "gameImpostor": "Wonyenga",
+  "gameMostLikely": "Ndani angachite?",
+  "gameTerribleDecisions": "Zosankha zovuta",
+  "gameTruthDare": "Choonadi kapena vuto",
+  "gameWomboCombo": "Wombo Combo",
+  "gameYoNunca": "Sindinachitepo",
+  "homeWidgetFirstLaunch": "Tsegulani app kamodzi kuti widget iyambe kugwira ntchito",
+  "horseRaceProgressA11y": "{suit}: gawo {position} mwa {total}",
+  "@horseRaceProgressA11y": {
+    "placeholders": {
+      "suit": {
+        "type": "String"
+      },
+      "position": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextAllImpostorsFound": "Onyenga onse apezeka!",
+  "impostorTextAtLeastThree": "Pakufunika osewera osachepera 3.",
+  "impostorTextBeginDiscussion": "Yambitsani kukambirana",
+  "impostorTextChooseElimination": "Sankhani amene mukufuna kuchotsa. Simungadzivotere nokha.",
+  "impostorTextConfirmVote": "Tsimikizani voti",
+  "impostorTextDescribeWords": "Fotokozani mawu osawanena mwachindunji. Pezani amene akungoyerekezera.",
+  "impostorTextEliminatedPlayer": "Wosewera wochotsedwa",
+  "impostorTextEveryonesRoles": "Maudindo a onse",
+  "impostorTextFinishRevealRoles": "Malizani ndi kuonetsa maudindo",
+  "impostorTextFirstToSpeak": "Woyamba kulankhula",
+  "impostorTextGameOver": "Masewerawa atha",
+  "impostorTextHideCard": "Bisani kadi",
+  "impostorTextImpostor": "Wonyenga",
+  "impostorTextImpostorCard": "Ndiwe wonyenga. Musalole wina aliyense adziwe!",
+  "@impostorTextImpostorCard": {
+    "description": "Social deduction / bluffing game: the impostor must avoid being recognized by other players. 'Blend in' means act inconspicuously, not physically mix substances."
+  },
+  "impostorTextImpostorCounter": "Onyenga (alibe mawu)",
+  "impostorTextImpostorsWin": "Onyenga ali ofanana kapena ochuluka kuposa osewera otsala.",
+  "impostorTextKeyWords": "Mawu ofunika",
+  "impostorTextKeyWordsInfo": "Mawu ofunika amodzi okha pa osewera wamba awiri (mpaka atatu). Mawu agawidwa: wosewera aliyense amalandira kadi imodzi yokha.",
+  "impostorTextManualVotingInfo": "Sankhani nokha momwe mungavotere. App sidzasonkhanitsa mavoti amenewo.",
+  "impostorTextMultipleRounds": "Maraundi ambiri ovotera",
+  "impostorTextMultipleRoundsInfo": "Bwerezani mpaka onyenga onse apezeka kapena chiwerengero chawo chikhale chofanana ndi cha osewera ena otsala.",
+  "impostorTextNewGame": "Masewera atsopano",
+  "impostorTextNextPlayer": "Wosewera wotsatira",
+  "impostorTextNextRound": "Raundi yotsatira",
+  "impostorTextPassTo": "Patsani",
+  "impostorTextPassVoter": "Patsani foni kwa wovota. Wina aliyense asaone chisankho chake.",
+  "impostorTextPlayerCount": "Osewera {count}",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRegular": "Wamba",
+  "impostorTextRevealCard": "Onetsani kadi",
+  "impostorTextRoleLimits": "Malire a maudindo: onyenga ayenera kuchepera theka. Onyenga ndi azitape obisika pamodzi asapitirire theka la osewera.",
+  "impostorTextRoleValue": "Udindo: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextRoundNumber": "Raundi {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextSecretCard": "Kadi yanu yachinsinsi",
+  "impostorTextSecretVoting": "Kuvota kwachinsinsi",
+  "impostorTextSecretVotingInfo": "Wosewera aliyense amavota mwachinsinsi.",
+  "impostorTextSeeFinalResult": "Onani zotsatira zomaliza",
+  "impostorTextSetUpGame": "Konzani masewera",
+  "impostorTextShowCandidates": "Onetsani anthu ovoteredwa",
+  "impostorTextStartError": "Sizinathe kuyambitsa masewera. Onani makonda.",
+  "impostorTextStartGame": "Yambitsani masewera",
+  "impostorTextStartSecretVoting": "Yambitsani kuvota kwachinsinsi",
+  "impostorTextTimeToGiveClues": "Nthawi yopereka zizindikiro!",
+  "impostorTextUndercover": "Kazitape wobisika",
+  "impostorTextUndercoverCounter": "Azitape obisika (mawu ofanana)",
+  "impostorTextUndercoverInfo": "Kazitape wobisika amaona mawu ena ndipo sadziwa udindo wake.",
+  "impostorTextVoteAgain": "Votananso",
+  "impostorTextVotesCount": "Mavoti {count}",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingComplete": "Kuvota kwatha.",
+  "impostorTextVotingResults": "Zotsatira za mavoti",
+  "impostorTextVotingTie": "Afanana: palibe wochotsedwa.",
+  "lastPlayer": "Wosewera womaliza",
+  "managePlayers": "Konzani osewera",
+  "managePlayersButton": "Konzani osewera",
+  "manageTeam": "Konzani gulu",
+  "mostLikelyUpper": "NDANI ANGACHITE?",
+  "myBets": "Mabetchi anga:",
+  "nameTooLong": "Dzina lisapitirire zilembo 15",
+  "next": "Chotsatira",
+  "nextChallenge": "Vuto lotsatira",
+  "nextPlayer": "Wosewera wotsatira",
+  "noBetsYet": "Palibe mabetchi pakadali pano",
+  "noChanges": "PALIBE ZOSINTHA",
+  "placeYourBets": "Ikani mabetchi anu!",
+  "playAgain": "Seweraninso",
+  "playerNameHint": "Dzina la wosewera",
+  "playersLabel": "Osewera:",
+  "playersReady": "{count, plural, =1{Wosewera 1 wakonzeka} other{Osewera {count} akonzeka}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playerWon": "{player} wapambana masewerawa",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "preferenceTitle": "Mungakonde iti?",
+  "previous": "Chapita",
+  "privacyOptionsTooltip": "Zosankha zachinsinsi",
+  "raceAboutToStart": "Mpikisano uli pafupi kuyamba!",
+  "redTeam": "Gulu lofiira",
+  "rewardShop_balance": "Zotsala",
+  "rewardShop_billiards": "Mpira wa billiard",
+  "rewardShop_bowling": "Pini ya bowling",
+  "rewardShop_bunny": "Kalulu wa Isitala",
+  "rewardShop_buy": "Gulani",
+  "rewardShop_can": "Chitini cha soda",
+  "rewardShop_controller": "Chowongolera masewera",
+  "rewardShop_dart": "Kamuvi",
+  "rewardShop_disco": "Mpira wa disco",
+  "rewardShop_fortuneWheel": "Gudumu la mwayi",
+  "rewardShop_gift": "Santa Claus",
+  "rewardShop_glass": "Galasi lopanda kanthu",
+  "rewardShop_heel": "Nsapato yokhala ndi chidendene chachitali",
+  "rewardShop_horse": "Kavalo",
+  "rewardShop_ice": "Kachidutswa ka ayisi",
+  "rewardShop_images": "Zithunzi za osewera",
+  "rewardShop_impostor": "Wonyenga",
+  "rewardShop_joker": "Joker",
+  "rewardShop_linkedPlayers": "Lumikizani osewera",
+  "rewardShop_manualIcons": "Sankhani zithunzi za osewera",
+  "rewardShop_nextRefresh": "Zidzasinthidwa pa {time}",
+  "rewardShop_phone": "Foni",
+  "rewardShop_pumpkin": "Dzungu",
+  "rewardShop_soda": "Botolo la soda",
+  "rewardShop_title": "Sitolo ya mphoto",
+  "rouletteBlack": "Wakuda",
+  "rouletteBlackUpper": "WAKUDA",
+  "rouletteColorResult": "Mtundu: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "rouletteColumnOne": "Mzere 1",
+  "rouletteColumnThree": "Mzere 3",
+  "rouletteColumnTwo": "Mzere 2",
+  "rouletteEven": "Nambala yogawika ndi 2",
+  "rouletteEvenUpper": "NAMBALA YOGAWIKA NDI 2",
+  "rouletteFirstDozen": "12 zoyamba",
+  "rouletteGreen": "Wobiriwira",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteOdd": "Nambala yosagawika ndi 2",
+  "rouletteOddUpper": "NAMBALA YOSAGAWIKA NDI 2",
+  "roulettePayoutTwoToOne": "2 kwa 1",
+  "rouletteRed": "Wofiira",
+  "rouletteRedUpper": "WOFIIRA",
+  "rouletteResult": "Zotsatira za roulette",
+  "rouletteSecondDozen": "12 zachiwiri",
+  "rouletteThirdDozen": "12 zachitatu",
+  "secondsRemaining": "masekondi atsala",
+  "skipTimer": "Dumphani kuwerengera nthawi",
+  "spinRoulette": "Zungulirani roulette",
+  "startRace": "Yambitsani mpikisano",
+  "startTimer": "Yambitsani kuwerengera nthawi",
+  "suitBastos": "Ndodo",
+  "suitCopas": "Makapu",
+  "suitEspadas": "Malupanga",
+  "suitOros": "Ndalama zachitsulo",
+  "supportLicenses": "Za Wombo Combo",
+  "supportOnlineProjects": "Mungathe kundithandiza kuti ntchito zanga zizikhalabe pa intaneti!",
+  "supportOpenLinkFailed": "Sizinathe kutsegula ulalo.",
+  "supportOtherProjects": "Ntchito zina",
+  "supportProjectTooltip": "Thandizani ntchito imeneyi",
+  "tapAnywhereToContinue": "Gwirani kulikonse kuti mupitirize",
+  "tapDiceToRoll": "Gwirani dayisi\nkuti mugwedeze",
+  "tapToSkip": "Gwirani kuti mudumphe",
+  "teams": "Magulu",
+  "thanksForPlaying": "Zikomo chifukwa chosewera Wombo Combo!",
+  "timeUp": "Nthawi yatha!",
+  "truthTitle": "Choonadi",
+  "truthUpper": "CHOONADI",
+  "turnOf": "Nthawi ya:",
+  "versusTextArmWrestle": "Mpikisano wa mikono",
+  "versusTextArmWrestleInfo": "Ikani zigongono zanu patebulo lolimba, gwiranani manja ndipo yesetsani kutsitsa dzanja la winayo. Imani nthawi yomweyo mukamva kupweteka.",
+  "versusTextBetPrompt": "Mukuganiza kuti ndani apambana? Ikani mabetchi anu!",
+  "versusTextBlackjack": "Blackjack",
+  "versusTextBlackjackHit": "Tengani kadi",
+  "versusTextBlackjackInfo": "Wosewera aliyense amalandira makadi awiri. Tengani ena kapena imani. Amene ali ndi chiwerengero chapamwamba kwambiri chosapitirira 21 apambana.",
+  "minigamesTitle": "Masewera aang'ono",
+  "versusTextConnectFour": "Zinayi motsatana",
+  "versusTextConnectFourInfo": "Ikani kachidutswa ka masewera mu mzere woyima. Pangani zinayi motsatana m'lifupi, molunjika kapena mopendekera kuti mupambane.",
+  "versusTextSlidingTicTacToe": "Zitatu zoyenda motsatana",
+  "versusTextSlidingTicTacToeInfo": "Ikani zidutswa zitatu aliyense, kenako aliyense ali ndi zosuntha mpaka zisanu. Sunthani chimodzi mwa zidutswa zanu ku bokosi lililonse lopanda kanthu. Atatu motsatana amapambana. Ngati sichoncho, mumafanana aliyense akamaliza maulendo asanu ndi atatu.",
+  "versusTextSelectPiece": "Sankhani kachidutswa",
+  "versusTextSelectDestination": "Sankhani bokosi lopanda kanthu",
+  "versusTextBrisca": "Brisca",
+  "versusTextBriscaInfo": "Aliyense alandira makadi atatu, maraundi atatu. Kadi yapamwamba ya trump imapambana, kapena kadi yapamwamba ya mtundu umene unayamba. Wopambana ayambitse raundi yotsatira.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Amene wapambana maraundi ambiri apambana.",
+  "versusTextBriscaTrump": "Trump",
+  "versusTextBriscaShowHand": "Onetsani makadi anga",
+  "versusTextBriscaNextTrick": "Raundi yotsatira",
+  "versusTextSecretSum": "Chiwerengero chachinsinsi",
+  "versusTextSecretSumInfo": "Wosewera aliyense amasankha mwachinsinsi nambala kuchokera 1 mpaka 3 ndipo amaganizira chiwerengero cha nambala ziwirizo kuchokera 2 mpaka 6. Amene wayandikira kwambiri apambana. Ngati mtunda uli wofanana, mumafanana.",
+  "versusTextSecretNumber": "Nambala yachinsinsi",
+  "versusTextTotalGuess": "Ganizirani chiwerengero chonse",
+  "versusTextConfirmChoice": "Tsimikizani",
+  "versusTextBlackjackStand": "Imani",
+  "versusTextBoardMatch": "---- ndi ---- akupikisana pa ****",
+  "versusTextCard": "Kadi",
+  "versusTextCardMatch": "Makadi ofanana",
+  "versusTextCardMatchCorrect": "Zolondola! +1",
+  "versusTextCardMatchFalse": "Zolakwika! -1",
+  "versusTextCardMatchInfo": "Yang'anani makadi awiriwo kwa masekondi 20. Akakhala ndi nambala yofanana, gwirani batani lanu wosewera wina asanagwire lake. Woyamba wolondola amalandira pointi 1; kugwira pamene manambala asiyana kumachotsa pointi 1. Ali ndi mapointi ambiri apambana.",
+  "versusTextCardMatchRound": "Awiri ofanana",
+  "versusTextCardMatchTap": "AFANANA!",
+  "versusTextCardRank": "nambala",
+  "versusTextCell": "Bokosi",
+  "versusTextClockPass": "Patsani foni kwa",
+  "versusTextClockRunning": "Nthawi yabisika. Imitsani pafupi ndi masekondi asanu momwe mungathere.",
+  "versusTextClockStart": "Yambitsani kuwerengera nthawi",
+  "versusTextClockStop": "IMANI!",
+  "versusTextClockTarget": "Cholinga: 5.000 s",
+  "versusTextClover": "clover",
+  "versusTextCoin": "ndalama yachitsulo",
+  "versusTextCrown": "chisoti chachifumu",
+  "versusTextDanceDuel": "Mpikisano wovina",
+  "versusTextDanceDuelInfo": "Onse avine kwa masekondi 20 nyimbo kapena kayimbidwe kamene gulu lasankha. Ena onse amasankha wopambana.",
+  "versusTextDiamond": "diamondi",
+  "versusTextDiceDuel": "Mpikisano wa dayisi",
+  "versusTextDiceDuelInfo": "Wosewera aliyense aponye dayisi imodzi. Nambala yapamwamba ipambana; nambala zofanana zimafanana.",
+  "versusTextDiceRoll": "Ponyani dayisi",
+  "versusTextDraw": "Mwafanana!",
+  "versusTextEmptyCell": "lopanda kanthu",
+  "versusTextFaceDown": "nkhope ili pansi",
+  "versusTextFashionShow": "Mpikisano woyenda ngati pa fashoni",
+  "versusTextFashionShowInfo": "Mosinthana, aliyense ayende mwanjira yapadera. Aliyense ali ndi masekondi 20. Gulu livotere woyenda bwino kwambiri.",
+  "versusTextFlexibilityDuel": "Mpikisano wopinda thupi",
+  "versusTextFlexibilityDuelInfo": "Imani mawondo osapinda ndi kuyesa kugwira zala za kumapazi. Wosewera amene wafika kutali osapinda mawondo apambana. Mukakamize kutambasula ayi.",
+  "versusTextFloorRaceDuel": "Mpikisano pansi",
+  "versusTextFloorRaceDuelInfo": "Pamalo opanda zopinga komanso otetezeka, nonse gonani miyendo ili pamodzi ndi mikono ili m'mbali mwa thupi. Thamangani kufika pa mzere womaliza umene mwagwirizana uli pafupi osaimirira. Imani ngati simukumva bwino.",
+  "versusTextHeart": "mtima",
+  "versusTextHigher": "Yapamwamba",
+  "versusTextHigherContinue": "Kadi yotsatira",
+  "versusTextHigherCorrect": "Zolondola!",
+  "versusTextHigherLower": "Yapamwamba kapena yotsika",
+  "versusTextHigherLowerInfo": "Muzisinthana kugwiritsa ntchito foni. Wosewera aliyense amaganizira ngati kadi yotsatira idzakhala yapamwamba kapena yotsika, kasanu. Ace ndi yapamwamba kwambiri; amene ali ndi mayankho ambiri olondola apambana.",
+  "versusTextHigherPass": "Patsani foni kwa",
+  "versusTextHigherProgress": "Kuganizira",
+  "versusTextHigherReady": "Onetsani kadi yanga",
+  "versusTextHigherWrong": "Zosalondola!",
+  "versusTextHighFive": "Mpikisano woyankha mwachangu",
+  "versusTextHighFiveInfo": "Tambasulani manja anu. Wosewera aliyense ali ndi mayeso atatu ogwira dzanja la winayo asanalikoke. Sinthanani maudindo mukamaliza kuyesa kulikonse.",
+  "versusTextJokeDuel": "Mpikisano wa nthabwala zoipa",
+  "versusTextJokeDuelInfo": "Mosinthana, nenani nthabwala zopusa osaseka. Woyamba kuseka amalephera. Ngati palibe amene waseka, gulu lisankhe amene akuseketsa kwambiri.",
+  "versusTextLightFalseStart": "Kuyamba kolakwika",
+  "versusTextLightFinished": "Zatha",
+  "versusTextLightNoReaction": "Palibe kuyankha",
+  "versusTextLightNow": "PITANI!",
+  "versusTextLightPress": "GWIRANI!",
+  "versusTextLightWait": "DIKIRANI",
+  "versusTextLower": "Yotsika",
+  "versusTextMatched": "zafanana",
+  "versusTextMemory": "Kukumbukira",
+  "versusTextMemoryInfo": "Pezani mapeyala ofanana. Mukapeza peyala mumalandira nthawi ina.",
+  "versusTextObjectFlirtDuel": "Mpikisano wosintha mtima wa chinthu",
+  "versusTextObjectFlirtDuelInfo": "Wosewera aliyense anene mawu okopa ndi oseweretsa ku chinthu chosakhala ndi moyo monga nyali kapena pilo. Gulu livotere amene akuseketsa kwambiri.",
+  "versusTextOddsEvens": "Nambala yosagawika kapena yogawika ndi 2",
+  "versusTextOddsEvensInfo": "Sankhani nambala yosagawika kapena yogawika ndi 2, kenako muonetse zala 0 mpaka 5 nthawi imodzi. Onjezerani kuti mupeze wopambana.",
+  "versusTextParanormalStoryDuel": "Nkhani zachinsinsi",
+  "versusTextParanormalStoryDuelInfo": "Wosewera aliyense anene nkhani yake yachilendo kwambiri kapena yachinsinsi. Gulu livotere nkhani yodabwitsa kwambiri.",
+  "versusTextPerfectTimer": "Wotchi yolondola",
+  "versusTextPerfectTimerInfo": "Wosewera aliyense ayenera kuyimitsa mobisa wotchi yobisika pafupi ndi masekondi 5.000 momwe angathere. Muzipatsirana foni pakati pa maraundi. Woyandikira kwambiri apambana.",
+  "versusTextPoker": "Poker ya makadi 5",
+  "versusTextPokerDraw": "Tsimikizani makadi",
+  "versusTextPokerIntro": "Wosewera aliyense amalandira makadi asanu ndipo angasinthe mpaka atatu. Makadi abwino kwambiri amapambana. Patsiranani foni pakati pa maraundi.",
+  "versusTextPokerPass": "Patsani foni kwa wosewera amene watchulidwa. Ndi iyeyo yekha amene ayenera kuonetsa makadi ake.",
+  "versusTextPokerReveal": "Onetsani makadi anga",
+  "versusTextPokerSelection": "Sankhani mpaka makadi atatu oti musinthe, kapena sungani onse asanu.",
+  "versusTextPong": "Pong yakale",
+  "versusTextPongField": "Pong yoyima. Sunthani ndodo yapamwamba kapena yapansi m'lifupi.",
+  "versusTextPongInfo": "Wosewera aliyense amawongolera ndodo yomwe ili kumapeto kwa foni kwake. Woyamba kufika pa mapointi 3 apambana.",
+  "versusTextPrecision": "Kulondola",
+  "versusTextPrecisionAttempt": "Kuyesa",
+  "versusTextPrecisionInfo": "Osewera awiriwa ayimitse chizindikiro chawo choyenda pafupi ndi pakati momwe angathere. Aliyense ali ndi mayeso 3 ndi masekondi 15 onse pamodzi. Kuyesa kulikonse kungapeze mpaka mapointi 100; amene ali ndi mapointi ambiri apambana.",
+  "versusTextPrecisionLast": "Kuyesa komaliza",
+  "versusTextPrecisionPoints": "mapointi",
+  "versusTextPrecisionStop": "IMANI!",
+  "versusTextPrecisionTarget": "Imitsani chizindikiro choyenda pakati",
+  "versusTextPushUpDuel": "Mpikisano wa ma push-up",
+  "versusTextPushUpDuelInfo": "Nonse chitani ma push-up ochuluka momwe mungathere bwino mu masekondi 20. Werengani amene mwamaliza molondola okha; nambala yapamwamba ipambana. Imani ngati mukumva kupweteka.",
+  "versusTextRockPaper": "Mwala, pepala, sikelo",
+  "versusTextRockPaperInfo": "Mukafika pa zitatu, nonse onetsani mwala, pepala kapena sikelo. Amene wapambana kwambiri mwa maraundi atatu apambana.",
+  "versusTextSpade": "pique",
+  "versusTextSquatDuel": "Mpikisano wa ma squat",
+  "versusTextSquatDuelInfo": "Nonse chitani ma squat ochuluka momwe mungathere bwino mu masekondi 20. Werengani amene mwamaliza molondola okha; nambala yapamwamba ipambana. Imani ngati mukumva kupweteka.",
+  "versusTextStaring": "Mpikisano woyang'anitsitsa",
+  "versusTextStaringInfo": "Yang'anani m'maso. Woyamba kutsinzina kapena kuseka amalephera.",
+  "versusTextStart": "Yambitsani",
+  "versusTextTap": "GWIRANI!",
+  "versusTextTapRace": "Mpikisano wogwira batani mwachangu",
+  "versusTextTapRaceInfo": "Osewera awiriwa agwire batani la aliyense mwachangu momwe angathere kwa masekondi 10. Ali ndi mapointi ambiri apambana.",
+  "versusTextThumbWar": "Mpikisano wa zala zazikulu",
+  "versusTextThumbWarInfo": "Gwiranani manja ndipo yesetsani kukanikiza chala chachikulu cha winayo kwa masekondi atatu.",
+  "versusTextTicTacToe": "Zitatu motsatana",
+  "versusTextTicTacToeInfo": "Muzisinthana. Pangani mzere wa zitatu kuti mupambane.",
+  "versusTextTrafficLight": "Magetsi a pamsewu",
+  "versusTextTrafficLightInfo": "Dikirani wobiriwira, kenako gwirani batani lanu. Kugwira likakhala lofiira ndi kuyamba kolakwika ndipo mumalephera. Woyankha mwachangu kwambiri apambana.",
+  "versusTextTurn": "Nthawi:",
+  "versusTextTwerkDuel": "Mpikisano wa twerk",
+  "versusTextTwerkDuelInfo": "Osewera awiriwa avine twerk kwa nthawi yochepa. Gulu livotere amene wavina mwanjira yapadera kwambiri; kutenga nawo mbali n'kosankha.",
+  "versusTextVersus": "Mpikisano",
+  "versusTextVs": "VS",
+  "versusTextWanted": "Wofunidwa",
+  "versusTextWantedFind": "Pezani",
+  "versusTextWantedInfo": "Pezani zithunzi 3 zofanana pakati pa zithunzi 35 zoyenda m'dera lanu. Woyamba kupeza zonse zitatu apambana. Pambuyo pa masekondi 20, wosewera ali ndi mapointi ambiri apambana; mapointi akafanana, mumafanana.",
+  "versusTextWins": "wapambana!",
+  "volumeTooltip": "Mulingo wa mawu",
+  "wait": "Dikirani…",
+  "webLoadGamesFailed": "Sizinathe kutsegula masewera. Onani kulumikizana kwanu.",
+  "whatDoYouPreferUpper": "MUNGAKONDE ITI?",
+  "yoNuncaUpper": "SINDINACHITEPO",
+  "rewardShop_reorderPlayers": "Konzaninso ndondomeko ya osewera",
+  "rewardShop_statistics": "Ziwerengero za masewera",
+  "rewardShop_bottleGame": "Zungulirani botolo",
+  "rewardShop_playTime": "Nthawi yosewera",
+  "rewardShop_features": "Zinthu zogwira ntchito",
+  "gameStats_progress": "Kupita patsogolo kwa masewera",
+  "gameStats_activity": "Ndasewera mochuluka bwanji?",
+  "gameStats_time": "Nthawi",
+  "gameStats_totalTime": "Nthawi yonse",
+  "gameStats_prompts": "Mafunso ndi zovuta",
+  "gameStats_gamesAndSpins": "Masewera ndi kuzungulira",
+  "gameStats_boardSpaces": "Mabokosi a bolodi",
+  "gameStats_group": "Gulu langa",
+  "gameStats_groupSize": "Kukula kwa gulu",
+  "gameStats_groupPlayers": "Mumasewera ndi ndani?",
+  "gameStats_averagePlayers": "Chiwerengero chapakati cha osewera",
+  "gameStats_noData": "Palibe zambiri pakadali pano",
+  "gameStats_versusDraws": "Mpikisano wofanana",
+  "gameStats_versusMatches": "Masewera a mtundu uliwonse wa mpikisano",
+  "gameStats_trackingNotice": "Ziwerengero zatsopano ziyamba kulembedwa kuyambira pomwe zasinthidwa izi.",
+  "gameStats_spins": "Kuzungulira",
+  "rouletteModeForFun": "Zoseweretsa"
+}

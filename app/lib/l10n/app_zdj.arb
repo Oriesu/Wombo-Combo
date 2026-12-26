@@ -1,0 +1,589 @@
+{
+  "@@locale": "zdj",
+  "achievementDescription_christmas_list_switch": "Badilisha mtshezadji mmoja kati ya orodha za Papa Noël za wana wazuri na wabaya wakati wa Noël.",
+  "achievementDescription_countdown_100": "Para matereo 100 ya mbala ya kuhesabu kushuka chini.",
+  "achievementDescription_countdown_300": "Para matereo 300 ya mbala ya kuhesabu kushuka chini.",
+  "achievementDescription_countdown_all": "Para matereo yontsi ya mbala ya kuhesabu kushuka chini.",
+  "achievementDescription_daredevil_100": "Para matereo 100.",
+  "achievementDescription_daredevil_all": "Para matereo yontsi.",
+  "achievementDescription_easter_eggs": "Para madjai saba yontsi yaliyofichwa wakati wa Pâques.",
+  "achievementDescription_filthy_rich": "Kaa na pointi 1 000 wakati mmoja.",
+  "achievementDescription_generic_321_played": "Ra 3, 2, 1...!",
+  "achievementDescription_generic_all_played": "Angalia mihala yontsi ya mtshezo.",
+  "achievementDescription_generic_impostor_played": "Ra Mdanganyifu mara moja.",
+  "achievementDescription_generic_most_likely_played": "Ra Ndo nge watsoweza zaidi?",
+  "achievementDescription_generic_never_played": "Ra Mi tsiparo.",
+  "achievementDescription_generic_teams_played": "Ra Matereo ya vipu.",
+  "achievementDescription_generic_terrible_played": "Ra Maamuzi mabaya.",
+  "achievementDescription_generic_truth_dare_played": "Ra Ukweli au tereo.",
+  "achievementDescription_generic_versus_played": "Ra Versus mara moja.",
+  "achievementDescription_halloween_jokers": "Funua jokers nne zontsi za Halloween ho pake mbili za karti.",
+  "achievementDescription_horse_race_four_suits": "Shinda kwa haina moja ya rangi nne za karti.",
+  "achievementDescription_horse_race_played": "Anza mashindano ya mbio za farasi.",
+  "achievementDescription_impostor_100": "Para kalima 100 tofauti za raia ho Mdanganyifu.",
+  "achievementDescription_impostor_all": "Para kalima zontsi za raia ho Mdanganyifu.",
+  "achievementDescription_impostor_role_master": "Shinda ho Mdanganyifu ukiwa raia, mdanganyifu na jasusi kwa mtshezadji huyo mmoja.",
+  "achievementDescription_minigame_explorer": "Ra mitshezo midogo yontsi ho galerie.",
+  "achievementDescription_most_likely_legend": "Para maswali yontsi ya Ndo nge watsoweza zaidi?",
+  "achievementDescription_never_100": "Para sentensi 100 za Mi tsiparo.",
+  "achievementDescription_never_300": "Para sentensi 300 za Mi tsiparo.",
+  "achievementDescription_never_500": "Para sentensi 500 za Mi tsiparo.",
+  "achievementDescription_never_all": "Para sentensi zontsi za Mi tsiparo.",
+  "achievementDescription_roulette_master_of_gambling": "Shinda pari ya zéro ho roulette.",
+  "achievementDescription_roulette_place_your_bets": "Ra roulette mara moja.",
+  "achievementDescription_team_challenge_champion": "Para matereo yontsi ya vipu.",
+  "achievementDescription_terrible_decisions_expert": "Para maamuzi yontsi mabaya.",
+  "achievementDescription_truth_seeker": "Para maswali yontsi ya ukweli.",
+  "achievementDescription_wombo_combo_champion": "Maliza mtshezo mmoja wa Wombo Combo.",
+  "achievementDescription_wombo_combo_geek": "Para maswali yontsi ya geek.",
+  "achievementEasterEgg": "Djai la Pâques lifichwa",
+  "achievementsCount": "{completed} kati ya {total} zimefunguliwa",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "achievementsLoadError": "Maendeleo haya kuweza kufunguka.",
+  "achievementsLocked": "Imefungwa",
+  "achievementsPlayUnavailable": "Google Play Games haina. We ushinda kuona mafanikio yaho hanu.",
+  "achievementsRefreshProgress": "Fanya upya maendeleo",
+  "achievementsTitle": "Mafanikio",
+  "achievementsUnlocked": "Imefunguliwa",
+  "achievementTitle_christmas_list_switch": "Noël: Mwana mwema au mbaya?",
+  "achievementTitle_countdown_100": "3, 2, 1...!: Mtsa mpya",
+  "achievementTitle_countdown_300": "3, 2, 1...!: Mjuzi",
+  "achievementTitle_countdown_all": "3, 2, 1...!: Shujaa",
+  "achievementTitle_daredevil_100": "Ukweli au tereo: Mshujaa",
+  "achievementTitle_daredevil_all": "Ukweli au tereo: Mshujaa II",
+  "achievementTitle_easter_eggs": "Pâques: Mhwata madjai",
+  "achievementTitle_filthy_rich": "Tajiri mno",
+  "achievementTitle_generic_321_played": "3, 2, 1...!: Hesabu ya kushuka ianza",
+  "achievementTitle_generic_all_played": "Mhwata mihala ya sherehe",
+  "achievementTitle_generic_impostor_played": "Mdanganyifu: Wa shaka",
+  "achievementTitle_generic_most_likely_played": "Ndo nge watsoweza zaidi?: Utsaua wa mwanzo",
+  "achievementTitle_generic_never_played": "Mi tsiparo: Zamu ya mwanzo",
+  "achievementTitle_generic_teams_played": "Matereo ya vipu: Mtshezadji wa kipu",
+  "achievementTitle_generic_terrible_played": "Maamuzi mabaya: Utsaua mgumu",
+  "achievementTitle_generic_truth_dare_played": "Ukweli au tereo: Zamu yaho",
+  "achievementTitle_generic_versus_played": "Versus: Shindano la mwanzo",
+  "achievementTitle_halloween_jokers": "Jokers nne za Apocalypse",
+  "achievementTitle_horse_race_four_suits": "Mbio za farasi: Rangi nne",
+  "achievementTitle_horse_race_played": "Mbio za farasi: Mstari wa kuanza",
+  "achievementTitle_impostor_100": "Mdanganyifu: Bingwa wa udanganyifu",
+  "achievementTitle_impostor_all": "Mdanganyifu: Shujaa",
+  "achievementTitle_impostor_role_master": "Bingwa wa majukumu yontsi",
+  "achievementTitle_minigame_explorer": "Mhwata mitshezo midogo",
+  "achievementTitle_most_likely_legend": "Shujaa wa Ndo nge watsoweza zaidi?",
+  "achievementTitle_never_100": "Mi tsiparo: Mtsa mpya",
+  "achievementTitle_never_300": "Mi tsiparo: Mtshezadji wa kawaida",
+  "achievementTitle_never_500": "Mi tsiparo: Mjuzi",
+  "achievementTitle_never_all": "Mi tsiparo: Shujaa",
+  "achievementTitle_roulette_master_of_gambling": "Roulette: Bingwa wa pari",
+  "achievementTitle_roulette_place_your_bets": "Roulette: Wekani pari zenu",
+  "achievementTitle_team_challenge_champion": "Bingwa wa matereo ya vipu",
+  "achievementTitle_terrible_decisions_expert": "Mjuzi wa maamuzi mabaya",
+  "achievementTitle_truth_seeker": "Ukweli au tereo: Mhwata ukweli",
+  "achievementTitle_wombo_combo_champion": "Bingwa wa Wombo Combo",
+  "achievementTitle_wombo_combo_geek": "Geek wa Wombo Combo",
+  "add": "Engeza",
+  "addNamesHint": "Engeza madzina",
+  "addNamesUnlockModes": "Engeza watshezadji ili kufungua mihala, matereo na maswali mengine",
+  "adultWarning": "Appli inu ina mambo ya wandru wazima na maneno ya pombe. Ni ya wandru wazima tu",
+  "appearanceApply": "Rumia",
+  "appearanceBlue": "Buluu",
+  "appearanceButton": "Bouton {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "appearanceDarkMode": "Interface ya giza",
+  "appearanceEventInterface": "Interface ya sherehe",
+  "appearanceGreen": "Kidjani",
+  "appearanceInvalidColor": "Nyeupe na nyeusi haziruhusiwi.",
+  "appearanceLightColor": "Rangi ya interface ya mwanga",
+  "appearanceNormalOnly": "Ni ya interface ya kawaida; sherehe zibakiza rangi zao.",
+  "appearanceRed": "Nyekundu",
+  "appearanceTitle": "Maonekano",
+  "appStartupFailed": "Wombo Combo ishindi kuanza.\n{error}",
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "back": "Rejea",
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "betOnWinningHorse": "Weka pari kwa farasi we hwona atshinda",
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "blueTeam": "Kipu sha buluu",
+  "bugReportAdditionalInfoHint": "Shindru gani shaparofanyika? We hwandza shifanyike shindru gani?",
+  "bugReportAdditionalInfoLabel": "Habari za ziada",
+  "bugReportCategoryFunctionality": "Urumiya",
+  "bugReportCategoryOther": "Mengine",
+  "bugReportCategoryTranslation": "Tarjama",
+  "bugReportDiagnosticsNote": "Habari za technique za écrani inu zatsengezwa zenyewe. Madzina ya watshezadji hayamo.",
+  "bugReportSend": "Rumiza rapport",
+  "bugReportSendFailed": "Rapport ishindi kurumizwa",
+  "bugReportSendFailedCopied": "Ishindi kurumizwa. Rapport ikopiwa ho presse-papiers.",
+  "bugReportSending": "Inarumizwa…",
+  "bugReportSent": "Rapport irumizwa vizuri",
+  "bugReportTitle": "Amba kosa",
+  "bugReportTypeLabel": "Aina ya kosa",
+  "cellChallengeTitle": "Tereo",
+  "cellGeekQuestionTitle": "Swali la geek",
+  "cellLabel": "Case:",
+  "cellNumber": "Case {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "Mabadiliko yaandikwa yenyewe",
+  "choose": "Tsaua:",
+  "christmasGoodTeam": "Wana wazuri",
+  "christmasNaughtyTeam": "Wana wabaya",
+  "congratulations": "Hongera!",
+  "continueButton": "Endelea",
+  "currentPlayers": "Watshezadji wa apvasa ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dareUpper": "TEREO",
+  "deck": "Pake ya karti",
+  "deckCards": "{count, plural, =0{Karti 0} =1{Karti 1} other{Karti {count}}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "discards": "Karti za kuachwa",
+  "drawCard": "Hea karti",
+  "duplicateName": "Dzina hilo lipo tayari",
+  "empty": "Tupu",
+  "enterName": "Tafadhali andziha dzina",
+  "everyoneWins": "Wontsi washinda!",
+  "firstPlayer": "Mtshezadji wa mwanzo",
+  "fortuneWheel": "Roue la bahati",
+  "game321Drink": "3, 2, 1...!",
+  "gameBoardNotConfigured": "Kosa: Plateau haijaandaliwa",
+  "gameDrinkRoulette": "Roulette",
+  "gameHorseRace": "Mbio za farasi",
+  "gameImpostor": "Mdanganyifu",
+  "gameMostLikely": "Ndo nge watsoweza zaidi?",
+  "gameTerribleDecisions": "Maamuzi mabaya",
+  "gameTruthDare": "Ukweli au tereo",
+  "gameWomboCombo": "Wombo Combo",
+  "gameYoNunca": "Mi tsiparo",
+  "homeWidgetFirstLaunch": "Fungua appli mara moja ili widget ifanye kazi",
+  "horseRaceProgressA11y": "{suit}: hatua {position} kati ya {total}",
+  "@horseRaceProgressA11y": {
+    "placeholders": {
+      "suit": {
+        "type": "String"
+      },
+      "position": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextAllImpostorsFound": "Wadanganyifu wontsi wapariwa!",
+  "impostorTextAtLeastThree": "Lazima watshezadji watatu au zaidi.",
+  "impostorTextBeginDiscussion": "Anza mazungumzo",
+  "impostorTextChooseElimination": "Tsaua ndo wa kuondoa. Kutsorumia vote kwa nafsi yaho mwenyewe.",
+  "impostorTextConfirmVote": "Hakikisha vote",
+  "impostorTextDescribeWords": "Elezeni kalima bila kuzamba moja kwa moja. Parani ndo nge anadanganya.",
+  "impostorTextEliminatedPlayer": "Mtshezadji aliyeondolewa",
+  "impostorTextEveryonesRoles": "Majukumu ya wandru wontsi",
+  "impostorTextFinishRevealRoles": "Maliza na funua majukumu",
+  "impostorTextFirstToSpeak": "Wa mwanzo wamba",
+  "impostorTextGameOver": "Mtshezo umaliza",
+  "impostorTextHideCard": "Ficha karti",
+  "impostorTextImpostor": "Mdanganyifu",
+  "impostorTextImpostorCard": "We mdanganyifu. Usiahe mndru adjuwe!",
+  "@impostorTextImpostorCard": {
+    "description": "Social deduction / bluffing game: the impostor must avoid being recognized by other players. 'Blend in' means act inconspicuously, not physically mix substances."
+  },
+  "impostorTextImpostorCounter": "Wadanganyifu (hawana kalima)",
+  "impostorTextImpostorsWin": "Wadanganyifu ni sawa au wengi zaidi ya watshezadji wengine waliobaki.",
+  "impostorTextKeyWords": "Kalima muhimu",
+  "impostorTextKeyWordsInfo": "Kalima muhimu moja tu kwa haina raia wawili wa kawaida (ba tatu). Kalima zigawanywa: haina mtshezadji apara karti moja tu.",
+  "impostorTextManualVotingInfo": "Amueni wenyewe jinsi ya vote. Appli itsokusanya votes hizo ke.",
+  "impostorTextMultipleRounds": "Zamu nyingi za vote",
+  "impostorTextMultipleRoundsInfo": "Rudieni ba wadanganyifu wontsi wapariwe au wawe sawa na idadi ya watshezadji wengine waliobaki.",
+  "impostorTextNewGame": "Mtshezo mpya",
+  "impostorTextNextPlayer": "Mtshezadji wa kufuata",
+  "impostorTextNextRound": "Zamu ya kufuata",
+  "impostorTextPassTo": "Mpe",
+  "impostorTextPassVoter": "Mpe téléphone mtshezadji watsovote. Mndru mwingine asione utsaua wahe.",
+  "impostorTextPlayerCount": "Watshezadji {count}",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRegular": "Kawaida",
+  "impostorTextRevealCard": "Funua karti",
+  "impostorTextRoleLimits": "Wadanganyifu: lazima wahe chini ya nusu. Wadanganyifu na majasusi pamoja: wasizidi nusu ya watshezadji.",
+  "impostorTextRoleValue": "Jukumu: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextRoundNumber": "Zamu {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextSecretCard": "Karti yaho ya siri",
+  "impostorTextSecretVoting": "Vote ya siri",
+  "impostorTextSecretVotingInfo": "Haina mtshezadji avote ho siri.",
+  "impostorTextSeeFinalResult": "Ona matokeo ya mwisho",
+  "impostorTextSetUpGame": "Andaa mtshezo",
+  "impostorTextShowCandidates": "Onyesha candidats",
+  "impostorTextStartError": "Mtshezo ushindi kuanza. Angalia paramètres.",
+  "impostorTextStartGame": "Anza mtshezo",
+  "impostorTextStartSecretVoting": "Anza vote ya siri",
+  "impostorTextTimeToGiveClues": "Wakati wa kutoa vidokezo!",
+  "impostorTextUndercover": "Jasusi",
+  "impostorTextUndercoverCounter": "Majasusi (kalima inayofanana)",
+  "impostorTextUndercoverInfo": "Jasusi aona kalima tofauti na kadjui jukumu lahe.",
+  "impostorTextVoteAgain": "Vote tena",
+  "impostorTextVotesCount": "Votes {count}",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingComplete": "Vote imaliza.",
+  "impostorTextVotingResults": "Matokeo ya vote",
+  "impostorTextVotingTie": "Sawa: hakuna aliyeondolewa.",
+  "lastPlayer": "Mtshezadji wa mwisho",
+  "managePlayers": "Simamia watshezadji",
+  "managePlayersButton": "Simamia watshezadji",
+  "manageTeam": "Simamia kipu",
+  "mostLikelyUpper": "NDO NGE WATSOWEZA ZAIDI?",
+  "myBets": "Pari zangu:",
+  "nameTooLong": "Dzina halindji kuzidi herufi 15",
+  "next": "Inayofuata",
+  "nextChallenge": "Tereo linalofuata",
+  "nextPlayer": "Mtshezadji wa kufuata",
+  "noBetsYet": "Hakuna pari bado",
+  "noChanges": "HAKUNA MABADILIKO",
+  "placeYourBets": "Wekani pari zenu!",
+  "playAgain": "Ra tena",
+  "playerNameHint": "Dzina la mtshezadji",
+  "playersLabel": "Watshezadji:",
+  "playersReady": "{count, plural, =1{Mtshezadji 1 tayari} other{Watshezadji {count} tayari}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playerWon": "{player} ashinda mtshezo",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "preferenceTitle": "Hwandza nini?",
+  "previous": "Iliyotangulia",
+  "privacyOptionsTooltip": "Chaguo za siri",
+  "raceAboutToStart": "Mbio zitaanzoa apvasa!",
+  "redTeam": "Kipu shekundu",
+  "rewardShop_balance": "Salio",
+  "rewardShop_billiards": "Boule la billard",
+  "rewardShop_bowling": "Quille la bowling",
+  "rewardShop_bunny": "Sungura ya Pâques",
+  "rewardShop_buy": "Nunuwa",
+  "rewardShop_can": "Canette ya soda",
+  "rewardShop_controller": "Manette ya mtshezo",
+  "rewardShop_dart": "Fléchette",
+  "rewardShop_disco": "Boule la disco",
+  "rewardShop_fortuneWheel": "Roue la bahati",
+  "rewardShop_gift": "Papa Noël",
+  "rewardShop_glass": "Glasi tupu",
+  "rewardShop_heel": "Kiatu sha talon ndefu",
+  "rewardShop_horse": "Farasi",
+  "rewardShop_ice": "Kipande sha barafu",
+  "rewardShop_images": "Alama za watshezadji",
+  "rewardShop_impostor": "Mdanganyifu",
+  "rewardShop_joker": "Joker",
+  "rewardShop_linkedPlayers": "Unganisha watshezadji",
+  "rewardShop_manualIcons": "Tsaua alama za watshezadji",
+  "rewardShop_nextRefresh": "Itafanywa upya ndani ya {time}",
+  "rewardShop_phone": "Téléphone",
+  "rewardShop_pumpkin": "Maboga",
+  "rewardShop_soda": "Chupa ya soda",
+  "rewardShop_title": "Duka la zawadi",
+  "rouletteBlack": "Nyeusi",
+  "rouletteBlackUpper": "NYEUSI",
+  "rouletteColorResult": "Rangi: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "rouletteColumnOne": "Colonne 1",
+  "rouletteColumnThree": "Colonne 3",
+  "rouletteColumnTwo": "Colonne 2",
+  "rouletteEven": "Pair",
+  "rouletteEvenUpper": "PAIR",
+  "rouletteFirstDozen": "Douzaine ya mwanzo",
+  "rouletteGreen": "Kidjani",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteOdd": "Impair",
+  "rouletteOddUpper": "IMPAIR",
+  "roulettePayoutTwoToOne": "2 kwa 1",
+  "rouletteRed": "Nyekundu",
+  "rouletteRedUpper": "NYEKUNDU",
+  "rouletteResult": "Matokeo ya roulette",
+  "rouletteSecondDozen": "Douzaine ya pili",
+  "rouletteThirdDozen": "Douzaine ya tatu",
+  "secondsRemaining": "sekunde zilizobaki",
+  "skipTimer": "Pita chronomètre",
+  "spinRoulette": "Zungusha roulette",
+  "startRace": "Anza mbio",
+  "startTimer": "Anza chronomètre",
+  "suitBastos": "Vidjiti",
+  "suitCopas": "Vikombe",
+  "suitEspadas": "Panga",
+  "suitOros": "Pièces za monnaie",
+  "supportLicenses": "Habari za Wombo Combo",
+  "supportOnlineProjects": "We ushinda kunisaidia kuweka projets zangu online!",
+  "supportOpenLinkFailed": "Lien ishindi kufunguka.",
+  "supportOtherProjects": "Projets nyingine",
+  "supportProjectTooltip": "Saidia projet",
+  "tapAnywhereToContinue": "Bonyeza ho mahala popote uendelee",
+  "tapDiceToRoll": "Bonyeza dé\nuitupe",
+  "tapToSkip": "Bonyeza ili upite",
+  "teams": "Vipu",
+  "thanksForPlaying": "Marahaba kwa ra Wombo Combo!",
+  "timeUp": "Wakati umaliza!",
+  "truthTitle": "Ukweli",
+  "truthUpper": "UKWELI",
+  "turnOf": "Zamu ya:",
+  "versusTextArmWrestle": "Bras de fer",
+  "versusTextArmWrestleInfo": "Wekani viwiko vya nguzo ho meza imara, kazeni mihono na jaribuni kushusha muhono wa mtshezadji mwingine. Simameni mara moja eka yauma.",
+  "versusTextBetPrompt": "Huona ndo nge atshinda? Wekani pari zenu!",
+  "versusTextBlackjack": "Blackjack",
+  "versusTextBlackjackHit": "Hea karti",
+  "versusTextBlackjackInfo": "Haina mtshezadji apara karti mbili. Hea zaidi au simama. Jumla kubwa zaidi bila kuzidi 21 ishinda.",
+  "minigamesTitle": "Mitshezo midogo",
+  "versusTextConnectFour": "Nne ho mstari",
+  "versusTextConnectFourInfo": "Dondosha pion ho colonne moja. Weka nne ho mstari wa upande, chini au diagonal ili ushinde.",
+  "versusTextSlidingTicTacToe": "Morpion inayoteleza",
+  "versusTextSlidingTicTacToeInfo": "Haina mndru aweke pions tatu, kisha haina mmoja afanye kuhamisha ba mara tano. Hamisha pion moja yaho ho case tupu yoyote. Tatu ho mstari zishinda. Eka la, sawa baada ya zamu nane haina mmoja.",
+  "versusTextSelectPiece": "Tsaua pion",
+  "versusTextSelectDestination": "Tsaua case tupu",
+  "versusTextBrisca": "Brisca",
+  "versusTextBriscaInfo": "Karti tatu haina mmoja, plis tatu. Atout ya juu zaidi ishinda, au karti ya juu zaidi ya rangi ya mwanzo. Mshindi aanza pli ifuatayo.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Atakayepara plis nyingi ashinda.",
+  "versusTextBriscaTrump": "Atout",
+  "versusTextBriscaShowHand": "Onyesha karti zangu",
+  "versusTextBriscaNextTrick": "Pli ifuatayo",
+  "versusTextSecretSum": "Jumla ya siri",
+  "versusTextSecretSumInfo": "Haina mtshezadji atsaua kwa siri numéro 1 ba 3 na adjuwe jumla ya numéros mbili 2 ba 6. Atakayekaribia zaidi ashinda. Eka umbali sawa hamna mshindi.",
+  "versusTextSecretNumber": "Numéro ya siri",
+  "versusTextTotalGuess": "Djuwa jumla",
+  "versusTextConfirmChoice": "Hakikisha",
+  "versusTextBlackjackStand": "Simama",
+  "versusTextBoardMatch": "---- na ---- washindane ho ****",
+  "versusTextCard": "Karti",
+  "versusTextCardMatch": "Karti za kulingana",
+  "versusTextCardMatchCorrect": "Sawa! +1",
+  "versusTextCardMatchFalse": "Kosa! -1",
+  "versusTextCardMatchInfo": "Angalieni karti mbili kwa sekunde 20. Eka zina valeur sawa, bonyeza bouton yaho kabla ya mtshezadji mwingine. Bonyeza sawa wa mwanzo watsopara pointi 1; kubonyeza valeurs tofauti watsopoteza pointi 1. Pointi nyingi zaidi zishinda.",
+  "versusTextCardMatchRound": "Pair",
+  "versusTextCardMatchTap": "ZINALINGANA!",
+  "versusTextCardRank": "valeur",
+  "versusTextCell": "Case",
+  "versusTextClockPass": "Mpe téléphone",
+  "versusTextClockRunning": "Wakati ufichwa. Simama karibu zaidi na sekunde tano.",
+  "versusTextClockStart": "Anza chronomètre",
+  "versusTextClockStop": "SIMAMA!",
+  "versusTextClockTarget": "Cible: 5.000 s",
+  "versusTextClover": "trèfle",
+  "versusTextCoin": "pièce ya monnaie",
+  "versusTextCrown": "couronne",
+  "versusTextDanceDuel": "Duel ya danse",
+  "versusTextDanceDuelInfo": "Wontsi wawili ra danse sekunde 20 kwa chanson au rythme kundi litsaua. Wengine watsaua mshindi.",
+  "versusTextDiamond": "diamant",
+  "versusTextDiceDuel": "Duel ya dé",
+  "versusTextDiceDuelInfo": "Haina mtshezadji atupe dé moja. Numéro kubwa zaidi ishinda; eka sawa, hamna mshindi.",
+  "versusTextDiceRoll": "Tupa dé",
+  "versusTextDraw": "Sawa!",
+  "versusTextEmptyCell": "tupu",
+  "versusTextFaceDown": "uso chini",
+  "versusTextFashionShow": "Duel ya défilé",
+  "versusTextFashionShowInfo": "Ha zamu, fanyani défilé yenu ya original zaidi. Haina mmoja ana sekunde 20. Kundi livote défilé bora zaidi.",
+  "versusTextFlexibilityDuel": "Duel ya souplesse",
+  "versusTextFlexibilityDuelInfo": "Simameni na magoti yanyooshe na jaribuni kugusa vidole vya miguu. Atakayefika mbali zaidi bila kukunja magoti ashinda. Musilazimishe miili yenu.",
+  "versusTextFloorRaceDuel": "Mbio za chini",
+  "versusTextFloorRaceDuelInfo": "Ho sakafu tupu na salama, wontsi wawili lala na miguu pamoja na mihono pembeni ya mwili. Shindaneni ba mstari wa mwisho wa karibu mkubalianao bila kusimama. Simameni mkisikia maumivu.",
+  "versusTextHeart": "moyo",
+  "versusTextHigher": "Juu zaidi",
+  "versusTextHigherContinue": "Karti ifuatayo",
+  "versusTextHigherCorrect": "Sawa!",
+  "versusTextHigherLower": "Juu zaidi au chini zaidi",
+  "versusTextHigherLowerInfo": "Pitisheni téléphone ha zamu. Haina mtshezadji adjuwe mara tano eka karti ifuatayo itakuwa juu au chini. As ndiyo kubwa zaidi; mwenye madjibu sahihi mengi ashinda.",
+  "versusTextHigherPass": "Mpe téléphone",
+  "versusTextHigherProgress": "Prévision",
+  "versusTextHigherReady": "Onyesha karti yangu",
+  "versusTextHigherWrong": "Si sawa!",
+  "versusTextHighFive": "Duel ya réflexe",
+  "versusTextHighFiveInfo": "Heani mihono. Haina mtshezadji ana majaribio matatu kugusa muhono wa mwenzake kabla hajauondoa. Badilisheni majukumu baada ya haina jaribio.",
+  "versusTextJokeDuel": "Duel ya blagues mabaya",
+  "versusTextJokeDuelInfo": "Ha zamu ambeni blagues za upuuzi bila kucheka. Atakayecheka wa mwanzo ashindwe. Eka hakuna achekaye, kundi litsaua mwenye kuchekesha zaidi.",
+  "versusTextLightFalseStart": "Départ ya kosa",
+  "versusTextLightFinished": "Imaliza",
+  "versusTextLightNoReaction": "Hakuna réaction",
+  "versusTextLightNow": "ENDA!",
+  "versusTextLightPress": "BONYEZA!",
+  "versusTextLightWait": "NGOJA",
+  "versusTextLower": "Chini zaidi",
+  "versusTextMatched": "zimefanana",
+  "versusTextMemory": "Kumbukumbu",
+  "versusTextMemoryInfo": "Para paires zinazofanana. Uparapo paire, unapata zamu nyingine.",
+  "versusTextObjectFlirtDuel": "Duel ya kutongoza vindru",
+  "versusTextObjectFlirtDuelInfo": "Haina mtshezadji atoe sifa ya kuchekesha na original kwa shindru kisicho na uhai, kama lampe au coussin. Kundi livote atakayechekesha zaidi.",
+  "versusTextOddsEvens": "Pair au impair",
+  "versusTextOddsEvensInfo": "Tsauani impair au pair, kisha haina mmoja ahe vidole 0 ba 5 wakati mmoja. Jumlisheni ili udjua mshindi.",
+  "versusTextParanormalStoryDuel": "Hadithi za mambo ya ajabu",
+  "versusTextParanormalStoryDuelInfo": "Haina mtshezadji ambe hadithi yahe ya ajabu au yenye siri zaidi. Kundi livote hadithi inayovutia zaidi.",
+  "versusTextPerfectTimer": "Chronomètre parfait",
+  "versusTextPerfectTimerInfo": "Haina mtshezadji asimamishe ho siri chronomètre iliyofichwa karibu zaidi na sekunde 5.000. Pitisheni téléphone ha zamu. Atakayekaribia zaidi ashinda.",
+  "versusTextPoker": "Poker ya karti 5",
+  "versusTextPokerDraw": "Hakikisha karti",
+  "versusTextPokerIntro": "Haina mtshezadji apara karti tano na ushinda kubadilisha ba tatu. Muhono bora zaidi ushinda. Pitisheni téléphone ha zamu.",
+  "versusTextPokerPass": "Mpe téléphone mtshezadji wa dzina litajwa. Yeye tu aone karti zahe.",
+  "versusTextPokerReveal": "Funua karti zangu",
+  "versusTextPokerSelection": "Tsaua karti ba tatu za kubadilisha, au baki na tano zontsi.",
+  "versusTextPong": "Retro Pong",
+  "versusTextPongField": "Pong ya wima. Sogeza raquette ya juu au chini upande kwa upande.",
+  "versusTextPongInfo": "Haina mtshezadji arumia raquette upande wahe wa téléphone. Atakayepara pointi 3 wa mwanzo ashinda.",
+  "versusTextPrecision": "Précision",
+  "versusTextPrecisionAttempt": "Jaribio",
+  "versusTextPrecisionInfo": "Watshezadji wawili wasimamishe marqueur wao unaosogea karibu zaidi na katikati. Muna majaribio 3 haina mmoja na sekunde 15 jumla. Haina jaribio litsha ba pointi 100; jumla kubwa zaidi ishinda.",
+  "versusTextPrecisionLast": "Jaribio la mwisho",
+  "versusTextPrecisionPoints": "pointi",
+  "versusTextPrecisionStop": "SIMAMA!",
+  "versusTextPrecisionTarget": "Simamisha marqueur unaosogea katikati",
+  "versusTextPushUpDuel": "Duel ya pompes",
+  "versusTextPushUpDuelInfo": "Wontsi wawili fanyeni pompes kwa usalama nyingi kadiri iwezekanavyo kwa sekunde 20. Hesabuni zile zilizofanywa vizuri tu; idadi kubwa zaidi ishinda. Simameni eka yauma.",
+  "versusTextRockPaper": "Djive, karatasi, mkasi",
+  "versusTextRockPaperInfo": "Mukihesabu ba tatu, wontsi wawili heani djive, karatasi au mkasi. Mshindi wa zamu mbili kati ya tatu ashinda.",
+  "versusTextSpade": "pique",
+  "versusTextSquatDuel": "Duel ya squats",
+  "versusTextSquatDuelInfo": "Wontsi wawili fanyeni squats kwa usalama nyingi kadiri iwezekanavyo kwa sekunde 20. Hesabuni zile zilizofanywa vizuri tu; idadi kubwa zaidi ishinda. Simameni eka yauma.",
+  "versusTextStaring": "Duel ya kuangaliana",
+  "versusTextStaringInfo": "Angalianeni ho madzitso. Atakayefunga dzitso au kucheka wa mwanzo ashindwe.",
+  "versusTextStart": "Anza",
+  "versusTextTap": "BONYEZA!",
+  "versusTextTapRace": "Mbio za kubonyeza",
+  "versusTextTapRaceInfo": "Watshezadji wawili wabonyeze boutons zao kwa kasi zaidi kwa sekunde 10. Pointi nyingi zaidi zishinda.",
+  "versusTextThumbWar": "Mapambano ya dole gumba",
+  "versusTextThumbWarInfo": "Kazaneni mihono na jaribuni kushika dole gumba la mwenzenu chini kwa sekunde tatu.",
+  "versusTextTicTacToe": "Morpion",
+  "versusTextTicTacToeInfo": "Rani kwa zamu. Weka tatu ho mstari ili ushinde.",
+  "versusTextTrafficLight": "Feu ya circulation",
+  "versusTextTrafficLightInfo": "Ngojeni kidjani, kisha bonyezeni boutons zenu. Kubonyeza wakati nyekundu ni départ ya kosa na unapoteza. Réaction ya kasi zaidi ishinda.",
+  "versusTextTurn": "Zamu:",
+  "versusTextTwerkDuel": "Duel ya twerk",
+  "versusTextTwerkDuelInfo": "Watshezadji wawili wafanye danse fupi ya twerk. Kundi livote performance original zaidi; haina mndru ha lazima ara.",
+  "versusTextVersus": "Versus",
+  "versusTextVs": "VS",
+  "versusTextWanted": "Wanted",
+  "versusTextWantedFind": "Para",
+  "versusTextWantedInfo": "Para alama 3 zinazofanana kati ya picha 35 zinazosogea ho mahala mwaho. Atakayepata tatu zontsi wa mwanzo ashinda. Baada ya sekunde 20, score kubwa zaidi ishinda; scores sawa ni kukosa mshindi.",
+  "versusTextWins": "ashinda!",
+  "volumeTooltip": "Volume",
+  "wait": "Ngoja...",
+  "webLoadGamesFailed": "Mitshezo ishindi kufunguka. Angalia connexion yaho.",
+  "whatDoYouPreferUpper": "HWANDZA NINI?",
+  "yoNuncaUpper": "MI TSIPARO",
+  "rewardShop_reorderPlayers": "Badilisha mpangilio wa watshezadji",
+  "rewardShop_statistics": "Statistiques za mtshezo",
+  "rewardShop_bottleGame": "Zungusha chupa",
+  "rewardShop_playTime": "Wakati wa mtshezo",
+  "rewardShop_features": "Fonctions",
+  "gameStats_progress": "Maendeleo ya mtshezo",
+  "gameStats_activity": "Mi ra kiasi gani?",
+  "gameStats_time": "Wakati",
+  "gameStats_totalTime": "Wakati jumla",
+  "gameStats_prompts": "Maswali na matereo",
+  "gameStats_gamesAndSpins": "Mitshezo na zamu",
+  "gameStats_boardSpaces": "Cases za plateau",
+  "gameStats_group": "Kundi langu",
+  "gameStats_groupSize": "Idadi ya kundi",
+  "gameStats_groupPlayers": "We ra na ndo?",
+  "gameStats_averagePlayers": "Moyenne ya watshezadji",
+  "gameStats_noData": "Hakuna habari bado",
+  "gameStats_versusDraws": "Kukosa mshindi ho Versus",
+  "gameStats_versusMatches": "Mitshezo kwa mihala ya Versus",
+  "gameStats_trackingNotice": "Compteurs mpya zinaandikwa kuanzia mise à jour inu.",
+  "gameStats_spins": "Zamu",
+  "rouletteModeForFun": "Kwa raha"
+}

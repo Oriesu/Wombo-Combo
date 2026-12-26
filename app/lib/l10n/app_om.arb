@@ -1,0 +1,589 @@
+{
+  "@@locale": "om",
+  "achievementDescription_christmas_list_switch": "Yeroo Ayyaana Qillee, taphataa tokko tarree ijoollee gaarii Saantaa irraa gara tarree ijoollee hamoo isaatti dabarsi ykn faallaa isaa.",
+  "achievementDescription_countdown_100": "Gaaffii 100 tapha 3, 2, 1...! keessaa argadhu.",
+  "achievementDescription_countdown_300": "Gaaffii 300 tapha 3, 2, 1...! keessaa argadhu.",
+  "achievementDescription_countdown_all": "Gaaffii hunda tapha 3, 2, 1...! keessaa argadhu.",
+  "achievementDescription_daredevil_100": "Qormaata 100 argadhu.",
+  "achievementDescription_daredevil_all": "Qormaata hunda argadhu.",
+  "achievementDescription_easter_eggs": "Yeroo Faasikaa hanqaaquu torban dhokfaman hunda barbaadiitii argadhu.",
+  "achievementDescription_filthy_rich": "Yeroo tokko qabxii 1,000 qabaadhu.",
+  "achievementDescription_generic_321_played": "3, 2, 1...! taphadhu.",
+  "achievementDescription_generic_all_played": "Akkaataa tapha hunda qoradhu.",
+  "achievementDescription_generic_impostor_played": "Nama Sobaa yeroo tokko taphadhu.",
+  "achievementDescription_generic_most_likely_played": "Eenyutu hunda caalaa? taphadhu.",
+  "achievementDescription_generic_never_played": "Ani takkaa hin goone taphadhu.",
+  "achievementDescription_generic_teams_played": "Qormaata garee taphadhu.",
+  "achievementDescription_generic_terrible_played": "Filannoo ulfaataa taphadhu.",
+  "achievementDescription_generic_truth_dare_played": "Dhugaa moo qormaata? taphadhu.",
+  "achievementDescription_generic_versus_played": "Waldorgommii yeroo tokko taphadhu.",
+  "achievementDescription_halloween_jokers": "Jookaroota Halowiin afran kuusaa kaardii lamaan keessaa hunda mul'isi.",
+  "achievementDescription_horse_race_four_suits": "Gosa kaardii afran hunda tokko tokkoon mo'adhu.",
+  "achievementDescription_horse_race_played": "Dorgommii fardaa jalqabi.",
+  "achievementDescription_impostor_100": "Tapha Nama Sobaa keessatti jecha taphattoota idilee 100 adda addaa argadhu.",
+  "achievementDescription_impostor_all": "Tapha Nama Sobaa keessatti jecha taphattoota idilee hunda argadhu.",
+  "achievementDescription_impostor_role_master": "Tapha Nama Sobaa keessatti taphataa tokkoon akka nama idilee, nama sobaa fi basaasaa dhokataatti mo'adhu.",
+  "achievementDescription_minigame_explorer": "Tapha xixiqqaa tarree keessa jiran hunda taphadhu.",
+  "achievementDescription_most_likely_legend": "Gaaffii Eenyutu hunda caalaa? hunda argadhu.",
+  "achievementDescription_never_100": "Hima 100 tapha Ani takkaa hin goone keessaa argadhu.",
+  "achievementDescription_never_300": "Hima 300 tapha Ani takkaa hin goone keessaa argadhu.",
+  "achievementDescription_never_500": "Hima 500 tapha Ani takkaa hin goone keessaa argadhu.",
+  "achievementDescription_never_all": "Hima hunda tapha Ani takkaa hin goone keessaa argadhu.",
+  "achievementDescription_roulette_master_of_gambling": "Ruuleetii irratti zeeroo irratti betii godhiitii mo'adhu.",
+  "achievementDescription_roulette_place_your_bets": "Ruuleetii yeroo tokko taphadhu.",
+  "achievementDescription_team_challenge_champion": "Qormaata garee hunda argadhu.",
+  "achievementDescription_terrible_decisions_expert": "Filannoo ulfaataa hunda argadhu.",
+  "achievementDescription_truth_seeker": "Gaaffii dhugaa hunda argadhu.",
+  "achievementDescription_wombo_combo_champion": "Tapha Wombo Combo tokko xumuri.",
+  "achievementDescription_wombo_combo_geek": "Gaaffii beekumsaa hunda argadhu.",
+  "achievementEasterEgg": "Hanqaaquu Faasikaa dhokataa",
+  "achievementsCount": "{total} keessaa {completed} banamaniiru",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "achievementsLoadError": "Tarkaanfiiwwan fe'uun hin danda'amne.",
+  "achievementsLocked": "Cufame",
+  "achievementsPlayUnavailable": "Google Play Games hin argamu. Waan galmeessite asitti ilaaluu dandeessa.",
+  "achievementsRefreshProgress": "Tarkaanfiiwwan haaromsi",
+  "achievementsTitle": "Milkaa'inoota",
+  "achievementsUnlocked": "Baname",
+  "achievementTitle_christmas_list_switch": "Qillee: Hamaa moo gaarii?",
+  "achievementTitle_countdown_100": "3, 2, 1...!: Jalqabaa",
+  "achievementTitle_countdown_300": "3, 2, 1...!: Ogeessa",
+  "achievementTitle_countdown_all": "3, 2, 1...!: Gooticha",
+  "achievementTitle_daredevil_100": "Dhugaa moo qormaata: Nama ija jabeessa",
+  "achievementTitle_daredevil_all": "Dhugaa moo qormaata: Nama ija jabeessa II",
+  "achievementTitle_easter_eggs": "Faasikaa: Barbaadaa hanqaaquu",
+  "achievementTitle_filthy_rich": "Sooressa guddaa",
+  "achievementTitle_generic_321_played": "3, 2, 1...!: Lakkoofsi jalqabame",
+  "achievementTitle_generic_all_played": "Qorataa gosoota taphaa",
+  "achievementTitle_generic_impostor_played": "Nama Sobaa: Shakkamaa",
+  "achievementTitle_generic_most_likely_played": "Eenyutu hunda caalaa?: Filannoo jalqabaa",
+  "achievementTitle_generic_never_played": "Ani takkaa hin goone: Marsaa jalqabaa",
+  "achievementTitle_generic_teams_played": "Qormaata garee: Taphataa garee",
+  "achievementTitle_generic_terrible_played": "Filannoo ulfaataa: Filannoo cimaa",
+  "achievementTitle_generic_truth_dare_played": "Dhugaa moo qormaata: Dabaree kee",
+  "achievementTitle_generic_versus_played": "Waldorgommii: Dorgommii jalqabaa",
+  "achievementTitle_halloween_jokers": "Jookaroota Afur Dhuma Addunyaa",
+  "achievementTitle_horse_race_four_suits": "Dorgommii fardaa: Gosa kaardii afur",
+  "achievementTitle_horse_race_played": "Dorgommii fardaa: Sarara jalqabaa",
+  "achievementTitle_impostor_100": "Nama Sobaa: Ogeessa gowwoomsuu",
+  "achievementTitle_impostor_all": "Nama Sobaa: Gooticha",
+  "achievementTitle_impostor_role_master": "Ogeessa gahee hundaa",
+  "achievementTitle_minigame_explorer": "Qorataa tapha xixiqqaa",
+  "achievementTitle_most_likely_legend": "Gooticha Eenyutu hunda caalaa?",
+  "achievementTitle_never_100": "Ani takkaa hin goone: Jalqabaa",
+  "achievementTitle_never_300": "Ani takkaa hin goone: Taphataa idilee",
+  "achievementTitle_never_500": "Ani takkaa hin goone: Ogeessa",
+  "achievementTitle_never_all": "Ani takkaa hin goone: Gooticha",
+  "achievementTitle_roulette_master_of_gambling": "Ruuleetii: Ogeessa betii",
+  "achievementTitle_roulette_place_your_bets": "Ruuleetii: Betii keessan kaa'aa",
+  "achievementTitle_team_challenge_champion": "Shaampiyoona qormaata garee",
+  "achievementTitle_terrible_decisions_expert": "Ogeessa filannoo ulfaataa",
+  "achievementTitle_truth_seeker": "Dhugaa moo qormaata: Barbaadaa dhugaa",
+  "achievementTitle_wombo_combo_champion": "Shaampiyoona Wombo Combo",
+  "achievementTitle_wombo_combo_geek": "Ogeessa Wombo Combo",
+  "add": "Dabali",
+  "addNamesHint": "Maqaalee dabali",
+  "addNamesUnlockModes": "Gosoota taphaa, qormaataa fi gaaffiiwwan dabalataa banuuf taphattoota dabali",
+  "adultWarning": "Appiin kun mata dureelee namoota gurguddoo fi waa'ee alkoolii qaba. Namoota gurguddoof qofa",
+  "appearanceApply": "Hojiirra oolchi",
+  "appearanceBlue": "Cuquliisa",
+  "appearanceButton": "Qabduu {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "appearanceDarkMode": "Mul'ata dukkanaa'aa",
+  "appearanceEventInterface": "Mul'ata ayyaanaa",
+  "appearanceGreen": "Magariisa",
+  "appearanceInvalidColor": "Adii fi gurraachi hin hayyamaman.",
+  "appearanceLightColor": "Halluu mul'ata ifaa",
+  "appearanceNormalOnly": "Mul'ata idileef hojjeta; ayyaanni halluu isaa qabaata.",
+  "appearanceRed": "Diimaa",
+  "appearanceTitle": "Mul'ata",
+  "appStartupFailed": "Wombo Combo jalqabuun hin danda'amne.\n{error}",
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "back": "Deebi'i",
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "betOnWinningHorse": "Farda mo'ata jettee yaaddu irratti betii godhi",
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "blueTeam": "Garee cuquliisaa",
+  "bugReportAdditionalInfoHint": "Maal ta'e? Maal akka ta'u eegde?",
+  "bugReportAdditionalInfoLabel": "Odeeffannoo dabalataa",
+  "bugReportCategoryFunctionality": "Hojii appii",
+  "bugReportCategoryOther": "Kan biraa",
+  "bugReportCategoryTranslation": "Hiikkaa",
+  "bugReportDiagnosticsNote": "Odeeffannoon teeknikaa iskiriinii ammaa ofumaan dabalama. Maqaan taphattootaa hin dabalamu.",
+  "bugReportSend": "Gabaasa ergi",
+  "bugReportSendFailed": "Gabaasa erguun hin danda'amne",
+  "bugReportSendFailedCopied": "Erguun hin danda'amne. Gabaasni gara gabatee kooppiitti garagalchameera.",
+  "bugReportSending": "Ergaa jira…",
+  "bugReportSent": "Gabaasni milkaa'inaan ergame",
+  "bugReportTitle": "Dogoggora gabaasi",
+  "bugReportTypeLabel": "Gosa dogoggoraa",
+  "cellChallengeTitle": "Qormaata",
+  "cellGeekQuestionTitle": "Gaaffii beekumsaa",
+  "cellLabel": "Saanduqa:",
+  "cellNumber": "Saanduqa {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "Jijjiiramoonni ofumaan kuufamu",
+  "choose": "Filadhu:",
+  "christmasGoodTeam": "Ijoollee gaarii",
+  "christmasNaughtyTeam": "Ijoollee hamoo",
+  "congratulations": "Baga gammaddan!",
+  "continueButton": "Itti fufi",
+  "currentPlayers": "Taphattoota ammaa ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dareUpper": "QORMAATA",
+  "deck": "Kuusaa kaardii",
+  "deckCards": "{count, plural, =0{Kaardii 0} =1{Kaardii 1} other{Kaardii {count}}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "discards": "Kaardiiwwan gataman",
+  "drawCard": "Kaardii fudhadhu",
+  "duplicateName": "Maqaan kun duraan jira",
+  "empty": "Duwwaa",
+  "enterName": "Maaloo maqaa galchi",
+  "everyoneWins": "Hundi ni mo'atu!",
+  "firstPlayer": "Taphataa jalqabaa",
+  "fortuneWheel": "Geengoo carraa",
+  "game321Drink": "3, 2, 1...!",
+  "gameBoardNotConfigured": "Dogoggora: Gabateen taphaa hin qophoofne",
+  "gameDrinkRoulette": "Ruuleetii",
+  "gameHorseRace": "Dorgommii fardaa",
+  "gameImpostor": "Nama Sobaa",
+  "gameMostLikely": "Eenyutu hunda caalaa?",
+  "gameTerribleDecisions": "Filannoo ulfaataa",
+  "gameTruthDare": "Dhugaa moo qormaata?",
+  "gameWomboCombo": "Wombo Combo",
+  "gameYoNunca": "Ani takkaa hin goone",
+  "homeWidgetFirstLaunch": "Wiijetii hojiitti galchuuf appii yeroo tokko bani",
+  "horseRaceProgressA11y": "{suit}: sadarkaa {total} keessaa {position}",
+  "@horseRaceProgressA11y": {
+    "placeholders": {
+      "suit": {
+        "type": "String"
+      },
+      "position": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextAllImpostorsFound": "Namoonni sobaa hundi argamaniiru!",
+  "impostorTextAtLeastThree": "Yoo xiqqaate taphattoota 3 barbaachisu.",
+  "impostorTextBeginDiscussion": "Marii jalqabi",
+  "impostorTextChooseElimination": "Eenyun akka baaftu filadhu. Ofii keetiif sagalee kennuu hin dandeessu.",
+  "impostorTextConfirmVote": "Sagalee mirkaneessi",
+  "impostorTextDescribeWords": "Jecha sana kallattiin osoo hin dubbatin ibsi. Eenyutu akka fakkeessaa jiru adda baasi.",
+  "impostorTextEliminatedPlayer": "Taphataa baafame",
+  "impostorTextEveryonesRoles": "Gahee namoota hundaa",
+  "impostorTextFinishRevealRoles": "Xumuriitii gahee mul'isi",
+  "impostorTextFirstToSpeak": "Dubbataa jalqabaa",
+  "impostorTextGameOver": "Tapha xumurame",
+  "impostorTextHideCard": "Kaardii dhoksi",
+  "impostorTextImpostor": "Nama Sobaa",
+  "impostorTextImpostorCard": "Ati nama sobaa dha. Namni biraa akka hin beekne godhi!",
+  "@impostorTextImpostorCard": {
+    "description": "Social deduction / bluffing game: the impostor must avoid being recognized by other players. 'Blend in' means act inconspicuously, not physically mix substances."
+  },
+  "impostorTextImpostorCounter": "Namoota sobaa (jecha hin qaban)",
+  "impostorTextImpostorsWin": "Lakkoofsi namoota sobaa lakkoofsa taphattoota hafanii waliin walqixa ykn caala.",
+  "impostorTextKeyWords": "Jechoota ijoo",
+  "impostorTextKeyWordsInfo": "Taphattoota idilee lama hundaaf jecha ijoo tokko qofa (hanga sadiitti). Jechoonni ni qoodamu: taphataan tokko kaardii tokko qofa argata.",
+  "impostorTextManualVotingInfo": "Akkaataa sagalee kennitan isinuma murteessaa. Appiin sagalee sana hin funaanu.",
+  "impostorTextMultipleRounds": "Marsaa sagalee kennuu hedduu",
+  "impostorTextMultipleRoundsInfo": "Hanga namoonni sobaa hundi argamanitti ykn lakkoofsi isaanii lakkoofsa taphattoota biroo hafanii waliin walqixa ta'utti irra deebi'aa.",
+  "impostorTextNewGame": "Tapha haaraa",
+  "impostorTextNextPlayer": "Taphataa itti aanu",
+  "impostorTextNextRound": "Marsaa itti aanu",
+  "impostorTextPassTo": "Kenniif",
+  "impostorTextPassVoter": "Bilbila nama sagalee kennuuf kenni. Namni biraa filannoo isaa arguu hin qabu.",
+  "impostorTextPlayerCount": "Taphattoota {count}",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRegular": "Idilee",
+  "impostorTextRevealCard": "Kaardii mul'isi",
+  "impostorTextRoleLimits": "Daangaa gahee: namoonni sobaa walakkaa gadi ta'uu qabu. Namoonni sobaa fi basaasonni dhokatoon walitti qabamanii walakkaa taphattootaa caaluu hin qaban.",
+  "impostorTextRoleValue": "Gahee: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextRoundNumber": "Marsaa {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextSecretCard": "Kaardii kee iccitii",
+  "impostorTextSecretVoting": "Sagalee iccitiin kennuu",
+  "impostorTextSecretVotingInfo": "Taphataan hundi kophaa isaatti sagalee kenna.",
+  "impostorTextSeeFinalResult": "Bu'aa dhumaa ilaali",
+  "impostorTextSetUpGame": "Tapha qopheessi",
+  "impostorTextShowCandidates": "Filatamtoota mul'isi",
+  "impostorTextStartError": "Tapha jalqabuun hin danda'amne. Qindaa'inoota ilaali.",
+  "impostorTextStartGame": "Tapha jalqabi",
+  "impostorTextStartSecretVoting": "Sagalee iccitiin kennuu jalqabi",
+  "impostorTextTimeToGiveClues": "Yeroon mallattoo kennuu ga'eera!",
+  "impostorTextUndercover": "Basaasaa dhokataa",
+  "impostorTextUndercoverCounter": "Basaastota dhokataa (jecha wal fakkaatu)",
+  "impostorTextUndercoverInfo": "Basaasaan dhokataa jecha adda ta'e arga, garuu gahee isaa hin beeku.",
+  "impostorTextVoteAgain": "Ammas sagalee kenni",
+  "impostorTextVotesCount": "Sagaleewwan {count}",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingComplete": "Sagalee kennuun xumurameera.",
+  "impostorTextVotingResults": "Bu'aa sagalee kennuu",
+  "impostorTextVotingTie": "Walqixa: namni tokko illee hin baafamu.",
+  "lastPlayer": "Taphataa dhumaa",
+  "managePlayers": "Taphattoota bulchi",
+  "managePlayersButton": "Taphattoota bulchi",
+  "manageTeam": "Garee bulchi",
+  "mostLikelyUpper": "EENYUTU HUNDA CAALAA?",
+  "myBets": "Betii koo:",
+  "nameTooLong": "Maqaan qubee 15 caaluu hin qabu",
+  "next": "Itti aanu",
+  "nextChallenge": "Qormaata itti aanu",
+  "nextPlayer": "Taphataa itti aanu",
+  "noBetsYet": "Betii hin jiru ammallee",
+  "noChanges": "JIJJIIRAMNI HIN JIRU",
+  "placeYourBets": "Betii keessan kaa'aa!",
+  "playAgain": "Ammas taphadhu",
+  "playerNameHint": "Maqaa taphataa",
+  "playersLabel": "Taphattoota:",
+  "playersReady": "{count, plural, =1{Taphataa 1 qophaa'e} other{Taphattoota {count} qophaa'an}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playerWon": "{player} tapha mo'ateera",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "preferenceTitle": "Kamiin filatta?",
+  "previous": "Kan duraa",
+  "privacyOptionsTooltip": "Filannoowwan iccitii",
+  "raceAboutToStart": "Dorgommiin jalqabuuf jira!",
+  "redTeam": "Garee diimaa",
+  "rewardShop_balance": "Qarshii hafe",
+  "rewardShop_billiards": "Kubbaa biliyaardii",
+  "rewardShop_bowling": "Pinii boowulingii",
+  "rewardShop_bunny": "Illeettii Faasikaa",
+  "rewardShop_buy": "Biti",
+  "rewardShop_can": "Qaawwa soodaa",
+  "rewardShop_controller": "Meeshaa tapha to'atu",
+  "rewardShop_dart": "Xiyya darbamu",
+  "rewardShop_disco": "Kubbaa diiskoo",
+  "rewardShop_fortuneWheel": "Geengoo carraa",
+  "rewardShop_gift": "Saantaa Klaas",
+  "rewardShop_glass": "Burcuqqoo duwwaa",
+  "rewardShop_heel": "Kophee koomee dheeraa",
+  "rewardShop_horse": "Farda",
+  "rewardShop_ice": "Cita cabbii",
+  "rewardShop_images": "Fakkiiwwan taphattootaa",
+  "rewardShop_impostor": "Nama Sobaa",
+  "rewardShop_joker": "Jookarii",
+  "rewardShop_linkedPlayers": "Taphattoota wal qunnamsiisi",
+  "rewardShop_manualIcons": "Fakkiiwwan taphattootaa filadhu",
+  "rewardShop_nextRefresh": "{time} booda haaromfama",
+  "rewardShop_phone": "Bilbila",
+  "rewardShop_pumpkin": "Buqqee",
+  "rewardShop_soda": "Qaruuraa soodaa",
+  "rewardShop_title": "Suuqii badhaasaa",
+  "rouletteBlack": "Gurraacha",
+  "rouletteBlackUpper": "GURRAACHA",
+  "rouletteColorResult": "Halluu: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "rouletteColumnOne": "Tarree 1",
+  "rouletteColumnThree": "Tarree 3",
+  "rouletteColumnTwo": "Tarree 2",
+  "rouletteEven": "Lakkoofsa guutuu",
+  "rouletteEvenUpper": "LAKKOOFSA GUUTUU",
+  "rouletteFirstDozen": "12 jalqabaa",
+  "rouletteGreen": "Magariisa",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteOdd": "Lakkoofsa mangoo",
+  "rouletteOddUpper": "LAKKOOFSA MANGOO",
+  "roulettePayoutTwoToOne": "2 gara 1",
+  "rouletteRed": "Diimaa",
+  "rouletteRedUpper": "DIIMAA",
+  "rouletteResult": "Bu'aa ruuleetii",
+  "rouletteSecondDozen": "12 lammaffaa",
+  "rouletteThirdDozen": "12 sadaffaa",
+  "secondsRemaining": "sekondii hafe",
+  "skipTimer": "Lakkoofsa yeroo darbisi",
+  "spinRoulette": "Ruuleetii naannessi",
+  "startRace": "Dorgommii jalqabi",
+  "startTimer": "Lakkoofsa yeroo jalqabi",
+  "suitBastos": "Ulee",
+  "suitCopas": "Kubbaayyaa",
+  "suitEspadas": "Goraadee",
+  "suitOros": "Saantima",
+  "supportLicenses": "Waa'ee Wombo Combo",
+  "supportOnlineProjects": "Pirojektoota koo intarneetii irratti tursuuf na gargaaruu dandeessa!",
+  "supportOpenLinkFailed": "Geessituu banuun hin danda'amne.",
+  "supportOtherProjects": "Pirojektoota biroo",
+  "supportProjectTooltip": "Pirojektii kana deeggari",
+  "tapAnywhereToContinue": "Itti fufuuf bakka barbaaddu tuqi",
+  "tapDiceToRoll": "Diichii tuqi\nitti darbuuf",
+  "tapToSkip": "Dabarsuuf tuqi",
+  "teams": "Gareewwan",
+  "thanksForPlaying": "Wombo Combo taphachuu keetiif galatoomi!",
+  "timeUp": "Yeroon dhume!",
+  "truthTitle": "Dhugaa",
+  "truthUpper": "DHUGAA",
+  "turnOf": "Dabaree:",
+  "versusTextArmWrestle": "Waldorgommii harka cabsuu",
+  "versusTextArmWrestleInfo": "Ciqqilee keessan minjaala jabaataa irra kaa'aa, harka wal qabadhaa fi harka isa kaanii gadi buusuuf yaalaa. Yoo isin dhukkube yeruma sana dhaabbadhaa.",
+  "versusTextBetPrompt": "Eenyutu mo'ata jettanii yaaddu? Betii keessan kaa'aa!",
+  "versusTextBlackjack": "Blackjack",
+  "versusTextBlackjackHit": "Kaardii fudhadhu",
+  "versusTextBlackjackInfo": "Taphataan hundi kaardii lama argata. Dabalataa fudhadhu ykn dhaabbadhu. Ida'ama guddaa 21 hin caalle kan qabu mo'ata.",
+  "minigamesTitle": "Tapha xixiqqaa",
+  "versusTextConnectFour": "Afur tarree keessatti",
+  "versusTextConnectFourInfo": "Cita taphaa tarree dhaabbataa keessa kaa'i. Cinaacha, gadi ykn dalgee afur walitti aansee kaa'iitii mo'adhu.",
+  "versusTextSlidingTicTacToe": "Sadii tarree keessa siqu",
+  "versusTextSlidingTicTacToeInfo": "Tokkoon tokkoon keessan cita taphaa sadii kaa'aa, achi booda hanga yeroo shaniitti siqaa. Cita taphaa kee tokko gara saanduqa duwwaa kamiiyyuu siqsi. Sadiin tarree keessa jiran mo'atu. Akkas hin taane yoo ta'e erga tokkoon tokkoon keessan dabaree saddeet taphattanii walqixa xumurtu.",
+  "versusTextSelectPiece": "Cita taphaa filadhu",
+  "versusTextSelectDestination": "Saanduqa duwwaa filadhu",
+  "versusTextBrisca": "Brisca",
+  "versusTextBriscaInfo": "Tokkoon tokkoon kaardii sadii fi marsaa sadii qaba. Kaardii atuutii ol'aanaa mo'ata; yoo hin jirre, kaardiin ol'aanaan gosa jalqaba taphatamee mo'ata. Mo'ataan marsaa itti aanu jalqaba.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Namni marsaa hunda caalaa mo'ate ni mo'ata.",
+  "versusTextBriscaTrump": "Atuutii",
+  "versusTextBriscaShowHand": "Kaardii koo mul'isi",
+  "versusTextBriscaNextTrick": "Marsaa itti aanu",
+  "versusTextSecretSum": "Ida'ama iccitii",
+  "versusTextSecretSumInfo": "Taphataan hundi iccitiin lakkoofsa 1 hanga 3 filata; ida'ama filannoo lamaanii 2 hanga 6 tilmaama. Namni hunda caalaa itti dhiyaate mo'ata. Fageenyi walqixa yoo ta'e walqixa xumurama.",
+  "versusTextSecretNumber": "Lakkoofsa iccitii",
+  "versusTextTotalGuess": "Ida'ama tilmaami",
+  "versusTextConfirmChoice": "Mirkaneessi",
+  "versusTextBlackjackStand": "Dhaabbadhu",
+  "versusTextBoardMatch": "---- fi ---- **** keessatti waldorgomu",
+  "versusTextCard": "Kaardii",
+  "versusTextCardMatch": "Kaardiiwwan wal fakkaatan",
+  "versusTextCardMatchCorrect": "Sirrii! +1",
+  "versusTextCardMatchFalse": "Dogoggora! -1",
+  "versusTextCardMatchInfo": "Sekondii 20 kaardii lamaan ilaalaa. Gatiin isaanii walqixa taanaan taphataa kaan dura qabduu kee tuqi. Namni jalqaba sirriitti tuqe qabxii 1 argata; yeroo gatiin isaanii garaagara ta'e tuquun qabxii 1 balleessa. Qabxii guddaa kan qabu mo'ata.",
+  "versusTextCardMatchRound": "Cimdii",
+  "versusTextCardMatchTap": "WAL FAKKAATA!",
+  "versusTextCardRank": "Gatii",
+  "versusTextCell": "Saanduqa",
+  "versusTextClockPass": "Bilbila kenniif",
+  "versusTextClockRunning": "Yeroon dhokateera. Hanga dandeessaniitti sekondii shanitti dhiyaattanii dhaabaa.",
+  "versusTextClockStart": "Lakkoofsa yeroo jalqabi",
+  "versusTextClockStop": "DHAABI!",
+  "versusTextClockTarget": "Galma: 5.000 s",
+  "versusTextClover": "clover",
+  "versusTextCoin": "maallaqa saantimaa",
+  "versusTextCrown": "gonfoo",
+  "versusTextDanceDuel": "Waldorgommii shubbisaa",
+  "versusTextDanceDuelInfo": "Lachuu sirba ykn sagalee gareen filate irratti sekondii 20 shubbisaa. Warri kaan hundi mo'ataa filatu.",
+  "versusTextDiamond": "daayimandii",
+  "versusTextDiceDuel": "Waldorgommii diichii",
+  "versusTextDiceDuelInfo": "Taphataan tokko diichii tokko darba. Lakkoofsi ol'aanaan mo'ata; yoo walqixa ta'an walqixa xumurama.",
+  "versusTextDiceRoll": "Diichii darbi",
+  "versusTextDraw": "Walqixa!",
+  "versusTextEmptyCell": "duwwaa",
+  "versusTextFaceDown": "fuula gaditti",
+  "versusTextFashionShow": "Waldorgommii deemsa faashinii",
+  "versusTextFashionShowInfo": "Dabaree dabareen deemsa keessan adda ta'e agarsiisaa. Tokkoon tokkoon keessan hanga sekondii 20 qabdu. Gareen deemsa hunda caalu irratti sagalee kenna.",
+  "versusTextFlexibilityDuel": "Waldorgommii qaama laaffisuu",
+  "versusTextFlexibilityDuelInfo": "Jilba qajeelchaa dhaabbadhaa fi quba miilaa tuquuf yaalaa. Taphataan jilba isaa osoo hin dabsin bakka fagoo ga'e mo'ata. Qaama dirqamaan hin diriirsinaa.",
+  "versusTextFloorRaceDuel": "Waldorgommii lafa irra fiiguu",
+  "versusTextFloorRaceDuelInfo": "Lafa qulqulluu fi nageenya qabu irratti lachuu miilota walitti qabattanii, harka qaama bira kaa'attanii ciisaa. Kottaa osoo hin dhaabbatin gara sarara xumuraa isin walii galtanitti dorgomaa. Yoo mijataa hin taane dhaabbadhaa.",
+  "versusTextHeart": "onne",
+  "versusTextHigher": "Ol'aanaa",
+  "versusTextHigherContinue": "Kaardii itti aanu",
+  "versusTextHigherCorrect": "Sirrii!",
+  "versusTextHigherLower": "Ol'aanaa moo gadi aanaa",
+  "versusTextHigherLowerInfo": "Dabaree dabareen bilbila fayyadamaa. Taphataan hundi yeroo shan kaardiin itti aanu ol'aanaa ykn gadi aanaa akka ta'u tilmaama. Aasiin ol'aanaa dha; namni tilmaama sirrii caalaa qabu mo'ata.",
+  "versusTextHigherPass": "Bilbila kenniif",
+  "versusTextHigherProgress": "Tilmaama",
+  "versusTextHigherReady": "Kaardii koo mul'isi",
+  "versusTextHigherWrong": "Sirrii miti!",
+  "versusTextHighFive": "Waldorgommii saffisaan deebisuu",
+  "versusTextHighFiveInfo": "Harka keessan diriirsaa. Taphataan tokko yeroo sadii harka taphataa kaanii inni osoo hin harkisiin tuquuf yaala. Yaalii hunda booda gahee jijjiiraa.",
+  "versusTextJokeDuel": "Waldorgommii qoosaa badaa",
+  "versusTextJokeDuelInfo": "Dabaree dabareen osoo hin kolfiin qoosaa gowwaa himaa. Namni jalqaba kolfe ni mo'ama. Namni tokko illee yoo hin kolfne gareen nama hunda caalaa nama kolfisiisu filata.",
+  "versusTextLightFalseStart": "Jalqaba dogoggoraa",
+  "versusTextLightFinished": "Xumurame",
+  "versusTextLightNoReaction": "Deebiin hin jiru",
+  "versusTextLightNow": "DEEMI!",
+  "versusTextLightPress": "TUQI!",
+  "versusTextLightWait": "EEGI",
+  "versusTextLower": "Gadi aanaa",
+  "versusTextMatched": "wal fakkaate",
+  "versusTextMemory": "Yaadannoo",
+  "versusTextMemoryInfo": "Cimdiiwwan wal fakkaatan barbaadi. Cimdii argachuun dabaree dabalataa siif kenna.",
+  "versusTextObjectFlirtDuel": "Waldorgommii meeshaa faarsuu",
+  "versusTextObjectFlirtDuelInfo": "Taphataan hundi meeshaa lubbuu hin qabne, akka ibsaa ykn boraatii, qoosaa fi kalaqaan faarsa. Gareen agarsiisa nama kolfisiisu irratti sagalee kenna.",
+  "versusTextOddsEvens": "Mangoo moo guutuu",
+  "versusTextOddsEvensInfo": "Lakkoofsa mangoo ykn guutuu filadhaa, achi booda yeroo tokkotti quba 0 hanga 5 agarsiisaa. Mo'ataa beekuuf walitti ida'aa.",
+  "versusTextParanormalStoryDuel": "Seenaawwan iccitii",
+  "versusTextParanormalStoryDuelInfo": "Taphataan hundi seenaa isaa isa ajaa'ibaa ykn iccitii qabu hima. Gareen seenaa hunda caalaa dinqisiisaa ta'e irratti sagalee kenna.",
+  "versusTextPerfectTimer": "Sa'aatii sirrii",
+  "versusTextPerfectTimerInfo": "Taphataan hundi sa'aatii dhokataa iccitiin sekondii 5.000tti dhiyaatee dhaabuu qaba. Dabaree gidduutti bilbila waliif kennaa. Namni hunda caalaa itti dhiyaate mo'ata.",
+  "versusTextPoker": "Pookarii kaardii 5",
+  "versusTextPokerDraw": "Kaardii mirkaneessi",
+  "versusTextPokerIntro": "Taphataan hundi kaardii shan argata, hanga sadiitti jijjiiruu danda'a. Kaardii hunda caalaa gaarii kan qabu mo'ata. Dabaree gidduutti bilbila waliif kennaa.",
+  "versusTextPokerPass": "Bilbila taphataa maqaan isaa waamameef kenni. Isa qofa kaardii isaa mul'isuu qaba.",
+  "versusTextPokerReveal": "Kaardii koo mul'isi",
+  "versusTextPokerSelection": "Hanga kaardii sadii jijjiiruuf filadhu ykn shanan hunda qabadhu.",
+  "versusTextPong": "Pong durii",
+  "versusTextPongField": "Pong dhaabbataa. Ulee ol ykn gadi jiru dalgee sochoosi.",
+  "versusTextPongInfo": "Taphataan hundi ulee dhuma bilbila isaa irra jiru to'ata. Namni jalqaba qabxii 3 ga'e mo'ata.",
+  "versusTextPrecision": "Sirrummaa",
+  "versusTextPrecisionAttempt": "Yaalii",
+  "versusTextPrecisionInfo": "Taphattoonni lamaan mallattoo isaanii socho'u hanga dandeessanitti gara giddugaleessaatti dhiyeessanii dhaabu. Tokkoon tokkoon keessan yaalii 3 fi sekondii 15 walitti qabamanii qabdu. Yaaliin tokko hanga qabxii 100 argata; ida'ama guddaa kan qabu mo'ata.",
+  "versusTextPrecisionLast": "Yaalii dhumaa",
+  "versusTextPrecisionPoints": "qabxiilee",
+  "versusTextPrecisionStop": "DHAABI!",
+  "versusTextPrecisionTarget": "Mallattoo socho'u giddugaleessa irratti dhaabi",
+  "versusTextPushUpDuel": "Waldorgommii push-up",
+  "versusTextPushUpDuelInfo": "Lachuu sekondii 20 keessatti push-up to'atame hanga dandeessanitti godhaa. Irra deddeebii sirriitti xumuraman qofa lakkaa'aa; namni lakkoofsa guddaa qabu mo'ata. Yoo dhukkubbii dhageessan dhaabbadhaa.",
+  "versusTextRockPaper": "Dhagaa, waraqaa, maqasii",
+  "versusTextRockPaperInfo": "Yeroo sadii jennu lachuu dhagaa, waraqaa ykn maqasii agarsiisaa. Marsaa sadii keessaa hunda caalaa kan mo'ate mo'ata.",
+  "versusTextSpade": "pique",
+  "versusTextSquatDuel": "Waldorgommii squat",
+  "versusTextSquatDuelInfo": "Lachuu sekondii 20 keessatti squat to'atame hanga dandeessanitti godhaa. Squat sirriitti xumuraman qofa lakkaa'aa; namni lakkoofsa guddaa qabu mo'ata. Yoo dhukkubbii dhageessan dhaabbadhaa.",
+  "versusTextStaring": "Waldorgommii wal ilaaluu",
+  "versusTextStaringInfo": "Ija wal ilaalaa. Namni jalqaba ija qarsate ykn kolfe ni mo'ama.",
+  "versusTextStart": "Jalqabi",
+  "versusTextTap": "TUQI!",
+  "versusTextTapRace": "Dorgommii saffisaan tuquu",
+  "versusTextTapRaceInfo": "Taphattoonni lamaan sekondii 10 keessatti qabduu isaanii saffisaan hanga danda'anitti tuqu. Qabxiin ol'aanaan mo'ata.",
+  "versusTextThumbWar": "Waraana quba guddaa",
+  "versusTextThumbWarInfo": "Harka wal keessa galchaa, quba guddaa taphataa kaanii sekondii sadiif gadi qabuu yaalaa.",
+  "versusTextTicTacToe": "Sadii tarree keessa",
+  "versusTextTicTacToeInfo": "Dabaree dabareen taphadhaa. Tarree sadii uumuu mo'ata.",
+  "versusTextTrafficLight": "Ifa tiraafikaa",
+  "versusTextTrafficLightInfo": "Magariisa eegiitii qabduu kee tuqi. Yeroo diimaa ta'e tuquun jalqaba dogoggoraa dha, ni mo'amta. Namni saffisaan deebise mo'ata.",
+  "versusTextTurn": "Dabaree:",
+  "versusTextTwerkDuel": "Waldorgommii twerk",
+  "versusTextTwerkDuelInfo": "Lamaan isaanii shubbisa twerk gabaabaa agarsiisu. Gareen agarsiisa adda ta'e irratti sagalee kenna; hirmaachuun filannoo dha.",
+  "versusTextVersus": "Waldorgommii",
+  "versusTextVs": "VS",
+  "versusTextWanted": "Barbaadamaa",
+  "versusTextWantedFind": "Barbaadi",
+  "versusTextWantedInfo": "Fakkiiwwan socho'an 35 naannoo kee keessaa fakkiiwwan wal fakkaatan 3 barbaadi. Namni jalqaba sadan hunda argate mo'ata. Sekondii 20 booda qabxiin ol'aanaan mo'ata; qabxiin walqixa taanaan walqixa xumurama.",
+  "versusTextWins": "mo'ate!",
+  "volumeTooltip": "Cimina sagalee",
+  "wait": "Eegi…",
+  "webLoadGamesFailed": "Taphoota fe'uun hin danda'amne. Qunnamtii kee ilaali.",
+  "whatDoYouPreferUpper": "KAMIIN FILATTA?",
+  "yoNuncaUpper": "ANI TAKKAA HIN GOONE",
+  "rewardShop_reorderPlayers": "Taphattoota irra deebi'ii tarreessi",
+  "rewardShop_statistics": "Istaatistiksii taphaa",
+  "rewardShop_bottleGame": "Qaruuraa naannessi",
+  "rewardShop_playTime": "Yeroo taphaa",
+  "rewardShop_features": "Amaloota",
+  "gameStats_progress": "Tarkaanfii taphaa",
+  "gameStats_activity": "Hagam taphadheera?",
+  "gameStats_time": "Yeroo",
+  "gameStats_totalTime": "Yeroo waliigalaa",
+  "gameStats_prompts": "Gaaffii fi qormaata",
+  "gameStats_gamesAndSpins": "Taphoota fi naannessuu",
+  "gameStats_boardSpaces": "Saanduqa gabatee taphaa",
+  "gameStats_group": "Garee koo",
+  "gameStats_groupSize": "Hammamtaa garee",
+  "gameStats_groupPlayers": "Eenyu waliin taphatta?",
+  "gameStats_averagePlayers": "Giddugaleessa lakkoofsa taphattootaa",
+  "gameStats_noData": "Odeeffannoon ammallee hin jiru",
+  "gameStats_versusDraws": "Waldorgommii walqixa xumurame",
+  "gameStats_versusMatches": "Taphoota akka gosa waldorgommiitti",
+  "gameStats_trackingNotice": "Lakkoofsi haaraan haaromsa kana irraa eegalee galmaa'a.",
+  "gameStats_spins": "Naannessuu",
+  "rouletteModeForFun": "Bohaartiif"
+}

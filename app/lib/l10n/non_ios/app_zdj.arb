@@ -1,0 +1,73 @@
+{
+  "@@locale": "zdj",
+  "achievementDescription_wombo_combo_bottoms_up": "Para matereo yontsi ya unwa.",
+  "achievementDescription_wombo_combo_rulebook": "Para kanuni zontsi.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Maliza glasi",
+  "achievementTitle_wombo_combo_rulebook": "Kitabu sha kanuni za Wombo Combo",
+  "boardModeNormal": "Kawaida",
+  "boardModeWithAlcohol": "Na pombe",
+  "cellRuleTitle": "Kanuni",
+  "cheers": "Afya 🍻",
+  "communistRoundContent": "ZAMU YA COMMUNISTE ☭, eka mtshezadji mmoja lazima anwe, wontsi wanwe",
+  "communistRoundTitle": "ZAMU YA COMMUNISTE!",
+  "drinkActionTitle": "Nwa glasi nzima!",
+  "drinkForEachMissing": "Nwa kwa haina djibu lisiloparwa",
+  "drinkingRules": "Kanuni za unwa",
+  "drinksHidalgos": "{count, plural, =1{NWA GLASI 1} other{NWA GLASI {count}}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{NWA FUNDA 1} other{NWA MAFUNDA {count}}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Nwa!",
+  "everyoneDrinks": "Wontsi wanwe!",
+  "everyoneFinishesDrink": "Wontsi wamalize glasi zao!",
+  "frikiQuestionPenalty": "Mndru asidjue djibu au aliyerudia djibu anwe glasi yahe yontsi",
+  "hidalgoCount": "{count, plural, =1{glasi 1} other{glasi {count}}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "Kipu shishindwe shanwa",
+  "preferenceExplanation": "Wontsi wajibu, wachache wanwe",
+  "selectedPlayerDrinks": "Mtshezadji atsauwa anwa",
+  "sipCount": "{count, plural, =1{funda 1} other{mafunda {count}}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "Wale waliofanya au waliofanywa hivyo wanwe! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{ASHINDA GLASI 1 YA KUGAWA} other{ASHINDA GLASI {count} ZA KUGAWA}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{ASHINDA FUNDA 1 LA KUGAWA} other{ASHINDA MAFUNDA {count} YA KUGAWA}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rouletteModeShots": "Shots"
+}

@@ -1,0 +1,589 @@
+{
+  "@@locale": "tly",
+  "achievementDescription_christmas_list_switch": "Milad vaxtədə i oyunçu Şaxta babay şiştə uşağon iyən şıltağə uşağon siyahiyorədə bıdəyiş.",
+  "achievementDescription_countdown_100": "Əksə hesobi 100 tapşırığış peydo bıkə.",
+  "achievementDescription_countdown_300": "Əksə hesobi 300 tapşırığış peydo bıkə.",
+  "achievementDescription_countdown_all": "Əksə hesobi hamə tapşırığon peydo bıkə.",
+  "achievementDescription_daredevil_100": "100 tapşırığış peydo bıkə.",
+  "achievementDescription_daredevil_all": "Hamə tapşırığon peydo bıkə.",
+  "achievementDescription_easter_eggs": "Pasxa vaxtədə pınə karde 7 yumurtay hamış peydo bıkə.",
+  "achievementDescription_filthy_rich": "İ vade 1.000 xal cəm bıkə.",
+  "achievementDescription_generic_321_played": "3, 2, 1...! oyun bıkə.",
+  "achievementDescription_generic_all_played": "Hamə oyun rejimon sınə.",
+  "achievementDescription_generic_impostor_played": "Aldadıcı i kərə oyun bıkə.",
+  "achievementDescription_generic_most_likely_played": "Hamədə ki-ro ehtimal ziodə? oyun bıkə.",
+  "achievementDescription_generic_never_played": "Az heç vaxt... oyun bıkə.",
+  "achievementDescription_generic_teams_played": "Komanda tapşırığon oyun bıkə.",
+  "achievementDescription_generic_terrible_played": "Bədə qəroron oyun bıkə.",
+  "achievementDescription_generic_truth_dare_played": "Rost ya tapşırığ oyun bıkə.",
+  "achievementDescription_generic_versus_played": "Yarış i kərə oyun bıkə.",
+  "achievementDescription_halloween_jokers": "Har du karti dəstdə bıə 4 Halloween jokeron bədi.",
+  "achievementDescription_horse_race_four_suits": "Har komə 4 karti növdən qələbə bıkə.",
+  "achievementDescription_horse_race_played": "Aspi yarışi baş bıkə.",
+  "achievementDescription_impostor_100": "Aldadıcıdə adi oyunçiyə 100 fərqli sıxani peydo bıkə.",
+  "achievementDescription_impostor_all": "Aldadıcıdə adi oyunçiyə hamə sıxanon peydo bıkə.",
+  "achievementDescription_impostor_role_master": "Aldadıcıdə eyni oyunçiyə adi oyunçu, aldadıcı iyən pınə agent bıbi qələbə bıkə.",
+  "achievementDescription_minigame_explorer": "Qalereyadə bıə hamə kıte oyunon oyun bıkə.",
+  "achievementDescription_most_likely_legend": "Hamədə ki-ro ehtimal ziodə? hamə sualon peydo bıkə.",
+  "achievementDescription_never_100": "Az heç vaxt... 100 cumlə peydo bıkə.",
+  "achievementDescription_never_300": "Az heç vaxt... 300 cumlə peydo bıkə.",
+  "achievementDescription_never_500": "Az heç vaxt... 500 cumlə peydo bıkə.",
+  "achievementDescription_never_all": "Az heç vaxt... hamə cumləvon peydo bıkə.",
+  "achievementDescription_roulette_master_of_gambling": "Ruletədə sıfırədə mərc bıkə iyən qələbə bıkə.",
+  "achievementDescription_roulette_place_your_bets": "Ruletə i kərə oyun bıkə.",
+  "achievementDescription_team_challenge_champion": "Hamə komanda tapşırığon peydo bıkə.",
+  "achievementDescription_terrible_decisions_expert": "Hamə bədə qəroron peydo bıkə.",
+  "achievementDescription_truth_seeker": "Hamə rosti sualon peydo bıkə.",
+  "achievementDescription_wombo_combo_champion": "I Wombo Combo oyuni tamom bıkə.",
+  "achievementDescription_wombo_combo_geek": "Bilişi hamə sualon peydo bıkə.",
+  "achievementEasterEgg": "Pınə karde Pasxa yumurta",
+  "achievementsCount": "{total}-də {completed} bıə obə",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "achievementsLoadError": "Pişrəft yüklə bıə nıbə.",
+  "achievementsLocked": "Bestə",
+  "achievementsPlayUnavailable": "Google Play Games iş nəkarde. Eşte nailiyyəton inədə bəvinış.",
+  "achievementsRefreshProgress": "Pişrəfti təzə bıkə",
+  "achievementsTitle": "Nailiyyəton",
+  "achievementsUnlocked": "Obə",
+  "achievementTitle_christmas_list_switch": "Milad: Şıltağ ya şiştə?",
+  "achievementTitle_countdown_100": "3, 2, 1...!: Tojə oyunçu",
+  "achievementTitle_countdown_300": "3, 2, 1...!: Usto",
+  "achievementTitle_countdown_all": "3, 2, 1...!: Əfsanə",
+  "achievementTitle_daredevil_100": "Rost ya tapşırığ: Cəsur",
+  "achievementTitle_daredevil_all": "Rost ya tapşırığ: Cəsur II",
+  "achievementTitle_easter_eggs": "Pasxa: Yumurta co də",
+  "achievementTitle_filthy_rich": "Xəlé dovlətiyin",
+  "achievementTitle_generic_321_played": "3, 2, 1...!: Əksə hesab baş bıə",
+  "achievementTitle_generic_all_played": "Bayrami oyunon axtar də",
+  "achievementTitle_generic_impostor_played": "Aldadıcı: Şübhə jində",
+  "achievementTitle_generic_most_likely_played": "Hamədə ki-ro ehtimal ziodə?: Əvvəlin cınt",
+  "achievementTitle_generic_never_played": "Az heç vaxt...: Əvvəlin raund",
+  "achievementTitle_generic_teams_played": "Komanda tapşırığon: Komanda üzv",
+  "achievementTitle_generic_terrible_played": "Bədə qəroron: Çətin cınt",
+  "achievementTitle_generic_truth_dare_played": "Rost ya tapşırığ: Eşte növbə",
+  "achievementTitle_generic_versus_played": "Yarış: Əvvəlin yarış",
+  "achievementTitle_halloween_jokers": "Qiyaməti 4 joker",
+  "achievementTitle_horse_race_four_suits": "Aspi yarış: 4 karti növ",
+  "achievementTitle_horse_race_played": "Aspi yarış: Baş bıə xət",
+  "achievementTitle_impostor_100": "Aldadıcı: Aldade ustosu",
+  "achievementTitle_impostor_all": "Aldadıcı: Əfsanə",
+  "achievementTitle_impostor_role_master": "Hamə rolon ustosu",
+  "achievementTitle_minigame_explorer": "Kıte oyunon axtar də",
+  "achievementTitle_most_likely_legend": "Hamədə ki-ro ehtimal ziodə? əfsanə",
+  "achievementTitle_never_100": "Az heç vaxt...: Tojə oyunçu",
+  "achievementTitle_never_300": "Az heç vaxt...: Daimi oyunçu",
+  "achievementTitle_never_500": "Az heç vaxt...: Usto",
+  "achievementTitle_never_all": "Az heç vaxt...: Əfsanə",
+  "achievementTitle_roulette_master_of_gambling": "Ruletə: Mərc ustosu",
+  "achievementTitle_roulette_place_your_bets": "Ruletə: Mərc bıkə",
+  "achievementTitle_team_challenge_champion": "Komanda tapşırığon çempion",
+  "achievementTitle_terrible_decisions_expert": "Bədə qəroron ustosu",
+  "achievementTitle_truth_seeker": "Rost ya tapşırığ: Rosti axtar də",
+  "achievementTitle_wombo_combo_champion": "Wombo Combo çempion",
+  "achievementTitle_wombo_combo_geek": "Wombo Combo biləy kas",
+  "add": "İlovə bıkə",
+  "addNamesHint": "Nomon ilovə bıkə",
+  "addNamesUnlockModes": "Ziodə rejim, tapşırığ iyən sualon obə karde ro oyunçion ilovə bıkə",
+  "adultWarning": "Imi tətbiqədə böyüklər-ro mövzuvon iyən alkoli sıxanon heste. Ancaq bılyandı bo.",
+  "appearanceApply": "Tətbiq bıkə",
+  "appearanceBlue": "Kavə",
+  "appearanceButton": "Düymə {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "appearanceDarkMode": "Tarıkə rejim",
+  "appearanceEventInterface": "Tədbiri ekran",
+  "appearanceGreen": "Səvzə",
+  "appearanceInvalidColor": "Sıpi iyən siyo rəng icazə nıdə.",
+  "appearanceLightColor": "Rışnə ekrani rəng",
+  "appearanceNormalOnly": "Adi ekrani-ro tətbiq bəbe; tədbiron ıştə rəngon saxle.",
+  "appearanceRed": "Sor",
+  "appearanceTitle": "Görünüş",
+  "appStartupFailed": "Wombo Combo baş bıə nıbə.\n{error}",
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "back": "Poştə",
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "betOnWinningHorse": "Qələbə karde ehtimali bıə aspədə mərc bıkə",
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "blueTeam": "Kavə komanda",
+  "bugReportAdditionalInfoHint": "Çi bıə? Çi bıəvi gözle karde?",
+  "bugReportAdditionalInfoLabel": "İlovə məlumot",
+  "bugReportCategoryFunctionality": "İş karde",
+  "bugReportCategoryOther": "Diyə",
+  "bugReportCategoryTranslation": "Tərcümə",
+  "bugReportDiagnosticsNote": "Bıə ekrani texniki məlumoton avtomatik ilovə bəbe. Oyunçiyon nomon ilovə nıbe.",
+  "bugReportSend": "Hesaboti vığande",
+  "bugReportSendFailed": "Hesabot vığandə nıbə",
+  "bugReportSendFailedCopied": "Vığandə nıbə. Hesabot clipboardədə kopyə karde bıə.",
+  "bugReportSending": "Vığandə bəbe…",
+  "bugReportSent": "Hesabot uğur bilə vığandə bıə",
+  "bugReportTitle": "Xətay xəbər bıdə",
+  "bugReportTypeLabel": "Xəta növ",
+  "cellChallengeTitle": "Tapşırığ",
+  "cellGeekQuestionTitle": "Bilişi sual",
+  "cellLabel": "Xonə:",
+  "cellNumber": "Xonə {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "Dəyişiklikon avtomatik saxle bəbe",
+  "choose": "Bıvıjn:",
+  "christmasGoodTeam": "Şiştə uşağon",
+  "christmasNaughtyTeam": "Şıltağə uşağon",
+  "congratulations": "Təbrik!",
+  "continueButton": "Dəvom bıkə",
+  "currentPlayers": "İndi bıə oyunçion ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dareUpper": "TAPŞIRIG",
+  "deck": "Karti dəst",
+  "deckCards": "{count, plural, =0{0 kart} =1{1 kart} other{{count} kart}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "discards": "Thonə karde karton",
+  "drawCard": "Kart bıgi",
+  "duplicateName": "Imi nom əvvəldə heste",
+  "empty": "Holi",
+  "enterName": "İ nom bınəvis",
+  "everyoneWins": "Hamə qələbə kardin!",
+  "firstPlayer": "Əvvəlin oyunçu",
+  "fortuneWheel": "Bəxti çarx",
+  "game321Drink": "3, 2, 1...!",
+  "gameBoardNotConfigured": "Xəta: Lövhə qurə nıbə",
+  "gameDrinkRoulette": "Ruletə",
+  "gameHorseRace": "Aspi yarış",
+  "gameImpostor": "Aldadıcı",
+  "gameMostLikely": "Hamədə ki-ro ehtimal ziodə?",
+  "gameTerribleDecisions": "Bədə qəroron",
+  "gameTruthDare": "Rost ya tapşırığ",
+  "gameWomboCombo": "Wombo Combo",
+  "gameYoNunca": "Az heç vaxt...",
+  "homeWidgetFirstLaunch": "Widget aktiv karde ro tətbiqi i kərə o bıkə",
+  "horseRaceProgressA11y": "{suit}: {total}-də mərhələ {position}",
+  "@horseRaceProgressA11y": {
+    "placeholders": {
+      "suit": {
+        "type": "String"
+      },
+      "position": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextAllImpostorsFound": "Hamə aldadıcıon peydo karde bıə!",
+  "impostorTextAtLeastThree": "Ən kam 3 oyunçu lozime.",
+  "impostorTextBeginDiscussion": "Muzakirəni baş bıkə",
+  "impostorTextChooseElimination": "Oyuni bedıəki-rə bıvıjn. Xod-ro səs do nızınış.",
+  "impostorTextConfirmVote": "Səsi təsdiğ bıkə",
+  "impostorTextDescribeWords": "Sıxanon rostə nıvotə izoh bıdə. Ki aldadə peydo bıkə.",
+  "impostorTextEliminatedPlayer": "Bedıə bıə oyunçu",
+  "impostorTextEveryonesRoles": "Haməy rolon",
+  "impostorTextFinishRevealRoles": "Tamom bıkə iyən rolon o bıkə",
+  "impostorTextFirstToSpeak": "Əvvəl sıxan karde kas",
+  "impostorTextGameOver": "Oyun tamom bıə",
+  "impostorTextHideCard": "Karti pınə bıkə",
+  "impostorTextImpostor": "Aldadıcı",
+  "impostorTextImpostorCard": "Tı aldadıcıye. Heç kas nıbəzın!",
+  "@impostorTextImpostorCard": {
+    "description": "Social deduction / bluffing game: the impostor must avoid being recognized by other players. 'Blend in' means act inconspicuously, not physically mix substances."
+  },
+  "impostorTextImpostorCounter": "Aldadıcıon (sıxan ni)",
+  "impostorTextImpostorsWin": "Aldadıcıon say mandə oyunçiyə say bərabər ya ziodəye.",
+  "impostorTextKeyWords": "Açari sıxanon",
+  "impostorTextKeyWordsInfo": "Har du adi oyunçiyəro ən ziodə i açari sıxan (se-yə qədər). Sıxanon pay karde bəbe: har komə oyunçu ancaq i kart gıte.",
+  "impostorTextManualVotingInfo": "Xod qərar bıdəşon ki, çonə səs bıdəşon. Tətbiq i səson cəm nəkarde.",
+  "impostorTextMultipleRounds": "Neçə səstı do raund",
+  "impostorTextMultipleRoundsInfo": "Hamə aldadıcıon peydo karde bıə qədər ya əvoni say mandə oyunçiyə sayi bilə bərabər bıə qədər təkrar bıkə.",
+  "impostorTextNewGame": "Tojə oyun",
+  "impostorTextNextPlayer": "Sonraki oyunçu",
+  "impostorTextNextRound": "Sonraki raund",
+  "impostorTextPassTo": "Bədə",
+  "impostorTextPassVoter": "Cihaz səs do oyunçiyə bıdə. Diyə heç kas cınti nıvine.",
+  "impostorTextPlayerCount": "{count} oyunçu",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRegular": "Adi",
+  "impostorTextRevealCard": "Karti o bıkə",
+  "impostorTextRoleLimits": "Aldadıcıon: oyunçiyə nimədən kam. Aldadıcıon iyən pınə agenton hamış: ən ziodə oyunçiyə nimə.",
+  "impostorTextRoleValue": "Rol: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextRoundNumber": "Raund {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextSecretCard": "Eşte pınə kart",
+  "impostorTextSecretVoting": "Pınə səstı do",
+  "impostorTextSecretVotingInfo": "Har oyunçu pınə səs bıdə.",
+  "impostorTextSeeFinalResult": "Əvosor nəticə bəvin",
+  "impostorTextSetUpGame": "Oyuni saz bıkə",
+  "impostorTextShowCandidates": "Namizədon bədi",
+  "impostorTextStartError": "Oyun baş bıə nıbə. Sazlamon bəvin.",
+  "impostorTextStartGame": "Oyuni baş bıkə",
+  "impostorTextStartSecretVoting": "Pınə səstı do baş bıkə",
+  "impostorTextTimeToGiveClues": "İpucu do vade!",
+  "impostorTextUndercover": "Pınə agent",
+  "impostorTextUndercoverCounter": "Pınə agenton (oxşo sıxan)",
+  "impostorTextUndercoverInfo": "Pınə agent i diyə sıxani vine iyən ıştə roli nızone.",
+  "impostorTextVoteAgain": "Təzədən səs bıdə",
+  "impostorTextVotesCount": "{count} səs",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingComplete": "Səstı do tamom bıə.",
+  "impostorTextVotingResults": "Səstı do nəticəvon",
+  "impostorTextVotingTie": "Bərabər: heç kas bedıə nıbe.",
+  "lastPlayer": "Əvosor oyunçu",
+  "managePlayers": "Oyunçion idarə bıkə",
+  "managePlayersButton": "Oyunçion idarə bıkə",
+  "manageTeam": "Komandə idarə bıkə",
+  "mostLikelyUpper": "HAMƏDƏ Kİ-RO EHTİMAL ZİODƏ?",
+  "myBets": "Çımı mərc:",
+  "nameTooLong": "Nom 15 hərfədə ziodə bıə nızın",
+  "next": "Sonraki",
+  "nextChallenge": "Sonraki tapşırığ",
+  "nextPlayer": "Sonraki oyunçu",
+  "noBetsYet": "Hələ mərc ni",
+  "noChanges": "DƏYİŞİKLİK Nİ",
+  "placeYourBets": "Eşte mərc bıkə!",
+  "playAgain": "Təzədən oyun bıkə",
+  "playerNameHint": "Oyunçu nom",
+  "playersLabel": "Oyunçion:",
+  "playersReady": "{count, plural, =1{1 oyunçu hazır} other{{count} oyunçu hazır}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playerWon": "{player} oyunədə qələbə karde",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "preferenceTitle": "Tı ki xos karde?",
+  "previous": "Əvvəlki",
+  "privacyOptionsTooltip": "Məxfilik cınton",
+  "raceAboutToStart": "Yarış indi baş bəbe!",
+  "redTeam": "Sor komanda",
+  "rewardShop_balance": "Balans",
+  "rewardShop_billiards": "Bilyard top",
+  "rewardShop_bowling": "Bowlinq kegl",
+  "rewardShop_bunny": "Pasxa hərgüş",
+  "rewardShop_buy": "Bıhər",
+  "rewardShop_can": "Qazlı içəy banka",
+  "rewardShop_controller": "Oyuni idarə",
+  "rewardShop_dart": "Dart oğu",
+  "rewardShop_disco": "Disko top",
+  "rewardShop_fortuneWheel": "Bəxti çarx",
+  "rewardShop_gift": "Şaxta baba",
+  "rewardShop_glass": "Holi stəkan",
+  "rewardShop_heel": "Bılyand daban",
+  "rewardShop_horse": "Asp",
+  "rewardShop_ice": "Yəxə kub",
+  "rewardShop_images": "Oyunçiyə ikonon",
+  "rewardShop_impostor": "Aldadıcı",
+  "rewardShop_joker": "Joker",
+  "rewardShop_linkedPlayers": "Oyunçion bıbəst",
+  "rewardShop_manualIcons": "Oyunçiyə ikonon seç bıkə",
+  "rewardShop_nextRefresh": "{time} bəvədə təzə bəbe",
+  "rewardShop_phone": "Telefon",
+  "rewardShop_pumpkin": "Balqabağ",
+  "rewardShop_soda": "Qazlı içəy şüşə",
+  "rewardShop_title": "Mükofoti dükan",
+  "rouletteBlack": "Siyo",
+  "rouletteBlackUpper": "SİYO",
+  "rouletteColorResult": "Rəng: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "rouletteColumnOne": "1 sütun",
+  "rouletteColumnThree": "3 sütun",
+  "rouletteColumnTwo": "2 sütun",
+  "rouletteEven": "Cüt",
+  "rouletteEvenUpper": "CÜT",
+  "rouletteFirstDozen": "1–12",
+  "rouletteGreen": "Səvzə",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteOdd": "Tək",
+  "rouletteOddUpper": "TƏK",
+  "roulettePayoutTwoToOne": "2 bə 1",
+  "rouletteRed": "Sor",
+  "rouletteRedUpper": "SOR",
+  "rouletteResult": "Ruletə nəticə",
+  "rouletteSecondDozen": "13–24",
+  "rouletteThirdDozen": "25–36",
+  "secondsRemaining": "saniyə mandə",
+  "skipTimer": "Taymeri bıvış",
+  "spinRoulette": "Ruletə çərx bıdə",
+  "startRace": "Yarışi baş bıkə",
+  "startTimer": "Taymeri baş bıkə",
+  "suitBastos": "Çuvon",
+  "suitCopas": "Komon",
+  "suitEspadas": "Şəmşiron",
+  "suitOros": "Sikkəvon",
+  "supportLicenses": "Wombo Combo barədə",
+  "supportOnlineProjects": "Tı bə çımı layihəvon onlayn mandə-ro kömək karde bəzınış!",
+  "supportOpenLinkFailed": "Link o bıə nıbə.",
+  "supportOtherProjects": "Diyə layihəvon",
+  "supportProjectTooltip": "Layihə-ro kömək bıkə",
+  "tapAnywhereToContinue": "Dəvom karde ro har yerə bızən",
+  "tapDiceToRoll": "Zər dənoştə ro\nəy bızən",
+  "tapToSkip": "Vışte ro bızən",
+  "teams": "Komandəvon",
+  "thanksForPlaying": "Wombo Combo oyun karde ro sağ bi!",
+  "timeUp": "Vaxt tamom bıə!",
+  "truthTitle": "Rost",
+  "truthUpper": "ROST",
+  "turnOf": "Növbə:",
+  "versusTextArmWrestle": "Dəst guleş",
+  "versusTextArmWrestleInfo": "Əştə dirsəğon möhkəm miz sərədə bının, dəston i-birə bıgirən iyən qarşı oyunçiyə dəsti jində karde sınən. Dərd bəka, dərhal dayanən.",
+  "versusTextBetPrompt": "Eşte fikri bilə ki qələbə bəkə? Mərc bıkə!",
+  "versusTextBlackjack": "Blekcek",
+  "versusTextBlackjackHit": "Kart bıgi",
+  "versusTextBlackjackInfo": "Har oyunçu du kart gıte. Ziodə kart bıgi ya dayan. 21-dən ziodə nıbə ən bılyand cəm qələbə bəka.",
+  "minigamesTitle": "Kıte oyunon",
+  "versusTextConnectFour": "İ xəttədə çor",
+  "versusTextConnectFourInfo": "İ fişka bə sütunı dənoşt. Qələbə ro çor fişkon i üfüqi, şaquli ya çəp xəttədə bının.",
+  "versusTextSlidingTicTacToe": "Hərəkət karde X-O",
+  "versusTextSlidingTicTacToeInfo": "Har komə se fişka bının, sonra ponc gedişə qədər bıkə. Eşte i fişka bə har holi xonə keçır. İ xəttədə se fişka bıbe, qələbə. Əgər nıbı, har komə heşt növbədən bərabər.",
+  "versusTextSelectPiece": "İ fişka bıvıjn",
+  "versusTextSelectDestination": "İ holi xonə bıvıjn",
+  "versusTextBrisca": "Briska",
+  "versusTextBriscaInfo": "Har oyunçiyə se kart, se gediş. Ən bılyand kozır qələbə bəka; nıbı, əvvəl noştə karti növdə ən bılyand kart qələbə bəka. Qələbə kardə kas sonraki gediş baş bəka.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Ən ziodə gediş qələbə kardə kas qələbə bəka.",
+  "versusTextBriscaTrump": "Kozır",
+  "versusTextBriscaShowHand": "Çımı karton bədi",
+  "versusTextBriscaNextTrick": "Sonraki gediş",
+  "versusTextSecretSum": "Pınə cəm",
+  "versusTextSecretSumInfo": "Har oyunçu pınə i rəqəm 1-dən 3-ə qədər seç bəka iyən har du rəqəmi cəmi 2-dən 6-ya qədər təxmin bəka. Ən nəzikə təxmin qələbə bəka. Fərq bərabər be, bərabər.",
+  "versusTextSecretNumber": "Pınə rəqəm",
+  "versusTextTotalGuess": "Cəmi təxmin bıkə",
+  "versusTextConfirmChoice": "Təsdiğ bıkə",
+  "versusTextBlackjackStand": "Dayan",
+  "versusTextBoardMatch": "---- iyən ---- ****-ədə i-birə bilə yarış bəkən",
+  "versusTextCard": "Kart",
+  "versusTextCardMatch": "Eyni karton",
+  "versusTextCardMatchCorrect": "Roste! +1",
+  "versusTextCardMatchFalse": "Səhve! -1",
+  "versusTextCardMatchInfo": "20 saniyə du karti bəvin. Hər duy qiymət eyni be, diyə oyunçiyədən əvvəl eşte düymə bızən. Əvvəl rostə zəne 1 xal bıdə; qiyməton fərqli be, zəne 1 xal kəm bəka. Ən ziodə xal doy qələbə bəka.",
+  "versusTextCardMatchRound": "Cüt",
+  "versusTextCardMatchTap": "EYNİ!",
+  "versusTextCardRank": "dərəcə",
+  "versusTextCell": "Xonə",
+  "versusTextClockPass": "Telefoni bədə",
+  "versusTextClockRunning": "Vaxt pınə karde bıə. Ponc saniyə har çandə nəzik bəzınış dayan.",
+  "versusTextClockStart": "Taymeri baş bıkə",
+  "versusTextClockStop": "DAYAN!",
+  "versusTextClockTarget": "Məqsəd: 5.000 s",
+  "versusTextClover": "xac",
+  "versusTextCoin": "sikkə",
+  "versusTextCrown": "toc",
+  "versusTextDanceDuel": "Rəqsi yarış",
+  "versusTextDanceDuelInfo": "Har du 20 saniyə qrupi seç kardə i mahnı ya ritm bilə rəqs bıkən. Mandə hamə qələbə kardə kas seç bəkən.",
+  "versusTextDiamond": "xal",
+  "versusTextDiceDuel": "Zəri yarış",
+  "versusTextDiceDuelInfo": "Har oyunçu i zər dənoşt. Ən bılyand rəqəm qələbə bəka; rəqəmon eyni be, bərabər.",
+  "versusTextDiceRoll": "Zəri dənoşt",
+  "versusTextDraw": "Bərabər!",
+  "versusTextEmptyCell": "holi",
+  "versusTextFaceDown": "ru jində",
+  "versusTextFashionShow": "Podiumi yarış",
+  "versusTextFashionShowInfo": "Növbə bilə ıştə ən fərqlə podiumi rəvə bədi. Har komə 20 saniyə qədər vaxt heste. Qrup ən şinə gediş səstı do.",
+  "versusTextFlexibilityDuel": "Elastikə bədə yarış",
+  "versusTextFlexibilityDuelInfo": "Rostə zonunonədə rəmənin iyən lıngə anquşton-rə toxunde sınən. Zonuni zük karde nıbə ən durə gəsi kas qələbə bəka. Xod məcbur məkən.",
+  "versusTextFloorRaceDuel": "Zəmini yarış",
+  "versusTextFloorRaceDuelInfo": "Təmiz iyən təhlükəsiz zəminədə har du lıngon i-birə bilə iyən dəston bədən kənardə bınon, bıxısən. Bolyand be nıbə, razı bıə nəzikə finiş xətədə qaçan. Narahat be, dayanən.",
+  "versusTextHeart": "dıl",
+  "versusTextHigher": "Bılyandə",
+  "versusTextHigherContinue": "Sonraki kart",
+  "versusTextHigherCorrect": "Roste!",
+  "versusTextHigherLower": "Bılyandə ya jınə",
+  "versusTextHigherLowerInfo": "Növbə bilə telefon bıgirən. Har oyunçu ponc kərə sonraki kart bılyandə ya jınə be təxmin bəka. Tuz ən bılyand e; ən ziodə rostə təxmin kardə kas qələbə bəka.",
+  "versusTextHigherPass": "Telefoni bədə",
+  "versusTextHigherProgress": "Təxmin",
+  "versusTextHigherReady": "Çımı kart bədi",
+  "versusTextHigherWrong": "Səhve!",
+  "versusTextHighFive": "Refleks yarış",
+  "versusTextHighFiveInfo": "Əştə dəston bıkəşən. Har oyunçiyə se cəhd heste diyə oyunçiyə dəsti toxunde, əv ıştə dəsti bıkəşi əvvəl. Har cəhdi bəvədə rolon bıdəyişən.",
+  "versusTextJokeDuel": "Bədə zarafat yarış",
+  "versusTextJokeDuelInfo": "Növbə bilə xande nıbə bədə zarafat bıvotən. Əvvəl xandə oyunçu uduze. Har du nıxande, qrup ən xande do kas seç bəka.",
+  "versusTextLightFalseStart": "Səhvə baş bıə",
+  "versusTextLightFinished": "Tamom bıə",
+  "versusTextLightNoReaction": "Reaksiya ni",
+  "versusTextLightNow": "BƏŞO!",
+  "versusTextLightPress": "BIZƏN!",
+  "versusTextLightWait": "ÇEŞ BIKƏ",
+  "versusTextLower": "Jınə",
+  "versusTextMatched": "oxşe",
+  "versusTextMemory": "Yod",
+  "versusTextMemoryInfo": "Eyni cüton peydo bıkə. Eyni cüt tapış bıka, i diyə növbə bəgıtiş.",
+  "versusTextObjectFlirtDuel": "Əşya flirti yarış",
+  "versusTextObjectFlirtDuelInfo": "Har oyunçu cansız i əşyay-ro, məsələn i çırağ ya bəliş, məzəli iyən yaradıcı tərif bıvot. Qrup ən məzəli çıxış səstı do.",
+  "versusTextOddsEvens": "Tək ya cüt",
+  "versusTextOddsEvensInfo": "Tək ya cüt bıvıjn, sonra har du i vade 0-dən 5-ə qədər anquşt bədi. Qələbə kardə kas peydo bıkəe ro cəm bıkə.",
+  "versusTextParanormalStoryDuel": "Paranormal qissə",
+  "versusTextParanormalStoryDuelInfo": "Har oyunçu ıştə ən qəribə paranormal ya sirli qissə bıvot. Qrup ən maraqlı qissə səstı do.",
+  "versusTextPerfectTimer": "Dəqiq saniyəölçən",
+  "versusTextPerfectTimerInfo": "Har oyunçu pınə saniyəölçəni pınə 5.000 saniyə har çandə nəzik bəzıne, dayandə. Növbəvon dəyiş bıbe, telefon bıdən. Ən nəzikə qələbə bəka.",
+  "versusTextPoker": "5 karti poker",
+  "versusTextPokerDraw": "Karton təsdiğ bıkə",
+  "versusTextPokerIntro": "Har oyunçu ponc kart gıte iyən se-yə qədər dəyiş karde bəzıne. Ən şinə karti kombinasiya qələbə bəka. Növbəvonədə telefon bıdən.",
+  "versusTextPokerPass": "Nomi nıvıştə bıə oyunçiyə telefon bıdən. Ancaq əv ıştə karton bədi.",
+  "versusTextPokerReveal": "Çımı karton o bıkə",
+  "versusTextPokerSelection": "Dəyiş karde ro se kartə qədər bıvıjn ya har ponc kart saxle bıkə.",
+  "versusTextPong": "Retro Pong",
+  "versusTextPongField": "Şaquli Pong. Sərə ya jinə platformə üfüqi sürüşdə.",
+  "versusTextPongInfo": "Har oyunçu telefoni ıştə tərəfdə bıə platformən idarə bəka. Əvvəl 3 xal do kas qələbə bəka.",
+  "versusTextPrecision": "Dəqiqlik",
+  "versusTextPrecisionAttempt": "Cəhd",
+  "versusTextPrecisionInfo": "Har du oyunçu ıştə hərəkət karde nişanı mərkəzə har çandə nəzik bəzıne dayandə. Har komə 3 cəhd iyən hamədə 15 saniyə heste. Har cəhd 100-ə qədər xal bıdə; ən ziodə cəm qələbə bəka.",
+  "versusTextPrecisionLast": "Əvosor cəhd",
+  "versusTextPrecisionPoints": "xal",
+  "versusTextPrecisionStop": "DAYAN!",
+  "versusTextPrecisionTarget": "Hərəkət karde nişanı mərkəzədə dayandə",
+  "versusTextPushUpDuel": "Push-up yarış",
+  "versusTextPushUpDuelInfo": "Har du 20 saniyə har çandə ziodə bəzının rostə push-up bıkən. Ancaq tam rostə icra bıə təkraron hesab bıkən; ziodə karde kas qələbə bəka. Dərd bəka, dayanən.",
+  "versusTextRockPaper": "Sanq, kağəz, miğraz",
+  "versusTextRockPaperInfo": "Se hesabədə har du sanq, kağəz ya miğraz bədi. Sədə du qələbə karde kas qələbə bəka.",
+  "versusTextSpade": "pika",
+  "versusTextSquatDuel": "Oturbılyandə yarış",
+  "versusTextSquatDuelInfo": "Har du 20 saniyə har çandə ziodə bəzının rostə oturbılyandə bıkən. Ancaq tam rostə icra bıə təkraron hesab bıkən; ziodə karde kas qələbə bəka. Dərd bəka, dayanən.",
+  "versusTextStaring": "Çeşmədə bəvinə yarış",
+  "versusTextStaringInfo": "I-birə çeşmonədə bəvinən. Əvvəl çeşm qırpə ya xandə kas uduze.",
+  "versusTextStart": "Baş bıkə",
+  "versusTextTap": "BIZƏN!",
+  "versusTextTapRace": "Düyməli yarış",
+  "versusTextTapRaceInfo": "Har du oyunçu 10 saniyə ıştə düymə har çandə tez bəzıne bızən. Ən ziodə xal do kas qələbə bəka.",
+  "versusTextThumbWar": "Bılyand anquşti guleş",
+  "versusTextThumbWarInfo": "Dəston i-birə bıgirən iyən diyə oyunçiyə bılyand anquşti se saniyə tutə sınən.",
+  "versusTextTicTacToe": "X-O",
+  "versusTextTicTacToeInfo": "Növbə bilə oyun bıkən. Qələbə ro i xəttədə se fişka bının.",
+  "versusTextTrafficLight": "Svetofor",
+  "versusTextTrafficLightInfo": "Səvzə rəngə qədər çəş bıkə, sonra eşte düymə bızən. Sor vaxtədə zəne səhvə baş bıə iyən uduze. Ən tez reaksiya qələbə bəka.",
+  "versusTextTurn": "Növbə:",
+  "versusTextTwerkDuel": "Tverki yarış",
+  "versusTextTwerkDuelInfo": "Har du oyunçu i kıte tverk rəqs bəka. Qrup ən fərqlə çıxış səstı do; iştirak məcburi ni.",
+  "versusTextVersus": "Yarış",
+  "versusTextVs": "VS",
+  "versusTextWanted": "Axtarə",
+  "versusTextWantedFind": "Peydo bıkə",
+  "versusTextWantedInfo": "Iştə meydoni 35 hərəkət karde rəsmi miyandə 3 eyni ikoni peydo bıkə. Əvvəl har se tapə kas qələbə bəka. 20 saniyəni bəvədə ən ziodə xal do kas qələbə bəka; xal bərabər be, bərabər.",
+  "versusTextWins": "qələbə karde!",
+  "volumeTooltip": "Səs",
+  "wait": "Çəş bıkə...",
+  "webLoadGamesFailed": "Oyunon yüklə bıə nıbə. Iştə bağlantı bəvin.",
+  "whatDoYouPreferUpper": "TI Kİ XOS KARDE?",
+  "yoNuncaUpper": "AZ HEÇ VAXT...",
+  "rewardShop_reorderPlayers": "Oyunçiyə sıroy dəyiş bıkə",
+  "rewardShop_statistics": "Oyun statistikə",
+  "rewardShop_bottleGame": "Şüşə çərx bıdə",
+  "rewardShop_playTime": "Oyuni vaxt",
+  "rewardShop_features": "Xüsusiyyətvon",
+  "gameStats_progress": "Oyun pişrəft",
+  "gameStats_activity": "Mı çandə oyun kardəm?",
+  "gameStats_time": "Vaxt",
+  "gameStats_totalTime": "Hamə vaxt",
+  "gameStats_prompts": "Sualon iyən tapşırığon",
+  "gameStats_gamesAndSpins": "Oyunon iyən çərxon",
+  "gameStats_boardSpaces": "Lövhə xonon",
+  "gameStats_group": "Çımı qrup",
+  "gameStats_groupSize": "Qrupi ölçü",
+  "gameStats_groupPlayers": "Tı ki bilə oyun kardış?",
+  "gameStats_averagePlayers": "Oyunçiyə miyono say",
+  "gameStats_noData": "Hələ məlumot ni",
+  "gameStats_versusDraws": "Bərabərə yarışon",
+  "gameStats_versusMatches": "Yarışi rejimi bilə oyunon",
+  "gameStats_trackingNotice": "Tojə hesablər imi təzə versiyədən qeyd bəbe.",
+  "gameStats_spins": "Çərxon",
+  "rouletteModeForFun": "Əyləncə ro ancaq"
+}

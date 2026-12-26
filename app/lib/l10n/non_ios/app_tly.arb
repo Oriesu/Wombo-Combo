@@ -1,0 +1,73 @@
+{
+  "@@locale": "tly",
+  "achievementDescription_wombo_combo_bottoms_up": "Hamə içə tapşırığon peydo bıkə.",
+  "achievementDescription_wombo_combo_rulebook": "Hamə qaydon peydo bıkə.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: İ nəfəsədə bıvo",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo qaydon kitob",
+  "boardModeNormal": "Adi",
+  "boardModeWithAlcohol": "Alkol bilə",
+  "cellRuleTitle": "Qaydə",
+  "cheers": "Sağlamətiro 🍻",
+  "communistRoundContent": "KOMMUNİST RAUND ☭, i oyunçu içış lozime be, hamə içış",
+  "communistRoundTitle": "KOMMUNİST RAUND!",
+  "drinkActionTitle": "Bıvo!",
+  "drinkForEachMissing": "Tap nəkardə har koməro i qurtum iç",
+  "drinkingRules": "İçə qaydon",
+  "drinksHidalgos": "{count, plural, =1{1 STƏKAN İÇ} other{{count} STƏKAN İÇ}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{1 QURTUM İÇ} other{{count} QURTUM İÇ}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "İç!",
+  "everyoneDrinks": "Hamə bıvon!",
+  "everyoneFinishesDrink": "Hamə ıştə stəkan tamom bıkən!",
+  "frikiQuestionPenalty": "I cavabı tap nəkardə ya təkrar kardə kas ıştə içəy tamom bəkə",
+  "hidalgoCount": "{count, plural, =1{1 stəkan} other{{count} stəkan}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "Uduzə komanda içış",
+  "preferenceExplanation": "Hamə cavab bədo, kamə qrup içış",
+  "selectedPlayerDrinks": "Seç karde oyunçu içış",
+  "sipCount": "{count, plural, =1{1 qurtum} other{{count} qurtum}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "Imi işi kardə ya əvoni bilə i iş bıə kas bıvon! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{PAY KARDE RO 1 STƏKAN QƏLƏBƏ KARDE} other{PAY KARDE RO {count} STƏKAN QƏLƏBƏ KARDE}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{PAY KARDE RO 1 QURTUM QƏLƏBƏ KARDE} other{PAY KARDE RO {count} QURTUM QƏLƏBƏ KARDE}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rouletteModeShots": "Şoton"
+}

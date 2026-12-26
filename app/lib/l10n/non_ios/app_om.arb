@@ -1,0 +1,73 @@
+{
+  "@@locale": "om",
+  "achievementDescription_wombo_combo_bottoms_up": "Qajeelfama dhugaatii hunda argadhu.",
+  "achievementDescription_wombo_combo_rulebook": "Seera hunda argadhu.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Hunda dhugi",
+  "achievementTitle_wombo_combo_rulebook": "Kitaaba seera Wombo Combo",
+  "boardModeNormal": "Idilee",
+  "boardModeWithAlcohol": "Alkoolii waliin",
+  "cellRuleTitle": "Seera",
+  "cheers": "Nagaa 🍻",
+  "communistRoundContent": "MARSAA KOMINISTII ☭, yoo taphataan tokko dhuguu qabaate hundi dhuga",
+  "communistRoundTitle": "MARSAA KOMINISTII!",
+  "drinkActionTitle": "Dhugi!",
+  "drinkForEachMissing": "Kan hin argine hundaaf dhugi",
+  "drinkingRules": "Seera dhugaatii",
+  "drinksHidalgos": "{count, plural, =1{BURCUQQOO 1 DHUGI} other{BURCUQQOO {count} DHUGI}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{XUUXAA 1 DHUGI} other{XUUXAA {count} DHUGI}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Dhugi!",
+  "everyoneDrinks": "Hundi dhugaa!",
+  "everyoneFinishesDrink": "Hundi dhugaatii isaa fixaa!",
+  "frikiQuestionPenalty": "Namni tokko yaaduu hin dandeenye ykn irra deebi'e dhugaatii isaa haa fixu",
+  "hidalgoCount": "{count, plural, =1{burcuqqoo 1} other{burcuqqoo {count}}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "Gareen mo'ame ni dhuga",
+  "preferenceExplanation": "Hundi deebisa, warri muraasaan deebisan ni dhugu",
+  "selectedPlayerDrinks": "Taphataan filatame ni dhuga",
+  "sipCount": "{count, plural, =1{xuuxaa 1} other{xuuxaa {count}}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "Warri gocha kana godhan ykn irratti godhame haa dhugan! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{BURCUQQOO 1 NAMAAF KENNUUF MO'ATE} other{BURCUQQOO {count} NAMAAF KENNUUF MO'ATE}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{XUUXAA 1 NAMAAF KENNUUF MO'ATE} other{XUUXAA {count} NAMAAF KENNUUF MO'ATE}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rouletteModeShots": "Shoota"
+}

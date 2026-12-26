@@ -1,0 +1,73 @@
+{
+  "@@locale": "ndc",
+  "achievementDescription_wombo_combo_bottoms_up": "Wana mirairo yeshe yokumwa.",
+  "achievementDescription_wombo_combo_rulebook": "Wana mirairo yeshe.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Pedza chinwiwa",
+  "achievementTitle_wombo_combo_rulebook": "Bhuku remirairo yeWombo Combo",
+  "boardModeNormal": "Yenguva dzeshe",
+  "boardModeWithAlcohol": "Nedoro",
+  "cellRuleTitle": "Murairo",
+  "cheers": "Makorokoto 🍻",
+  "communistRoundContent": "MUPINDA WECOMMUNIST ☭, kana mutambi umwe echifanira kumwa, veshe vanonwa",
+  "communistRoundTitle": "MUPINDA WECOMMUNIST!",
+  "drinkActionTitle": "Inwa!",
+  "drinkForEachMissing": "Inwa kune umwe ngaumwe wausina kuwana",
+  "drinkingRules": "Mirairo yokumwa",
+  "drinksHidalgos": "{count, plural, =1{INWA GIRAZI 1} other{INWA MAGIRAZI {count}}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{INWA MUGWASHO 1} other{INWA MIGWASHO {count}}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Inwa!",
+  "everyoneDrinks": "Veshe vanonwa!",
+  "everyoneFinishesDrink": "Veshe vanopedza chinwiwa chavo!",
+  "frikiQuestionPenalty": "Munhu usikakwanisi kufunga chimwe kana anodzokorora chimwe unopedza chinwiwa chake",
+  "hidalgoCount": "{count, plural, =1{girazi 1} other{magirazi {count}}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "Chikwata chakundwa chinonwa",
+  "preferenceExplanation": "Veshe vanopindura, vashoma ndivo vanonwa",
+  "selectedPlayerDrinks": "Mutambi wakasarudzwa unonwa",
+  "sipCount": "{count, plural, =1{mugwasho 1} other{migwasho {count}}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "Vakambochiita kana kuti chakaitwa kwavari ngavanwe! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{UNOHWINA GIRAZI 1 ROKUPA} other{UNOHWINA MAGIRAZI {count} OKUPA}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{UNOHWINA MUGWASHO 1 WOKUPA} other{UNOHWINA MIGWASHO {count} YOKUPA}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rouletteModeShots": "Mashoti"
+}

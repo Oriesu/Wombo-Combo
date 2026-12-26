@@ -1,0 +1,589 @@
+{
+  "@@locale": "rhg",
+  "achievementDescription_christmas_list_switch": "Krismas or woktót ekzon kéloya ore Santa or gom ar bodmaic fuain dor talika duián or mazé bodol goró.",
+  "achievementDescription_countdown_100": "Ulça gonitir 100 célenj tuaí bar goró.",
+  "achievementDescription_countdown_300": "Ulça gonitir 300 célenj tuaí bar goró.",
+  "achievementDescription_countdown_all": "Ulça gonitir beggún célenj tuaí bar goró.",
+  "achievementDescription_daredevil_100": "100 célenj tuaí bar goró.",
+  "achievementDescription_daredevil_all": "Beggún célenj tuaí bar goró.",
+  "achievementDescription_easter_eggs": "Easter or woktót lukai raikké beggún 7 andha tuaí bar goró.",
+  "achievementDescription_filthy_rich": "Ekkuán woktót 1,000 point zoma goró.",
+  "achievementDescription_generic_321_played": "3, 2, 1...! kélo.",
+  "achievementDescription_generic_all_played": "Kélaar beggún torika kucíc goró.",
+  "achievementDescription_generic_impostor_played": "Duka diya ore ek bar kélo.",
+  "achievementDescription_generic_most_likely_played": "Hon óibou boli bicí lage? kélo.",
+  "achievementDescription_generic_never_played": "Áñi hondino... kélo.",
+  "achievementDescription_generic_teams_played": "Dolor célenj kélo.",
+  "achievementDescription_generic_terrible_played": "Hóraf fosón ókkol kélo.",
+  "achievementDescription_generic_truth_dare_played": "Hósa na célenj kélo.",
+  "achievementDescription_generic_versus_played": "Duizon or mukabela ek bar kélo.",
+  "achievementDescription_halloween_jokers": "Dui pack or beggún sair Halloween joker dehaó.",
+  "achievementDescription_horse_race_four_suits": "Sair kisím or card hárek kisím loi zito.",
+  "achievementDescription_horse_race_played": "Gurar dour cúru goró.",
+  "achievementDescription_impostor_100": "Duka diya kélaait aam kéloyar 100 alada hotá tuaí bar goró.",
+  "achievementDescription_impostor_all": "Duka diya kélaait aam kéloyar beggún hotá tuaí bar goró.",
+  "achievementDescription_impostor_role_master": "Duka diya kélaait ekkuán kéloya loi aam kéloya, duka diya ar lukai táka manúic hísafe zito.",
+  "achievementDescription_minigame_explorer": "Galeri or beggún gura kélaa kélo.",
+  "achievementDescription_most_likely_legend": "Hon óibou boli bicí lage? or beggún sual tuaí bar goró.",
+  "achievementDescription_never_100": "Áñi hondino... or 100 hotá tuaí bar goró.",
+  "achievementDescription_never_300": "Áñi hondino... or 300 hotá tuaí bar goró.",
+  "achievementDescription_never_500": "Áñi hondino... or 500 hotá tuaí bar goró.",
+  "achievementDescription_never_all": "Áñi hondino... or beggún hotá tuaí bar goró.",
+  "achievementDescription_roulette_master_of_gambling": "Rulet ot sifir or uore bazi dóri zito.",
+  "achievementDescription_roulette_place_your_bets": "Rulet ek bar kélo.",
+  "achievementDescription_team_challenge_champion": "Dolor beggún célenj tuaí bar goró.",
+  "achievementDescription_terrible_decisions_expert": "Beggún hóraf fosón ókkol tuaí bar goró.",
+  "achievementDescription_truth_seeker": "Beggún hósa sual tuaí bar goró.",
+  "achievementDescription_wombo_combo_champion": "Wombo Combo or ekkuán kélaa hótom goró.",
+  "achievementDescription_wombo_combo_geek": "Zaanar beggún sual tuaí bar goró.",
+  "achievementEasterEgg": "Lukai raikké Easter or andha",
+  "achievementsCount": "{total} ottú {completed} khuli giyé",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "achievementsLoadError": "Agor háal aní no fare.",
+  "achievementsLocked": "Bon goríye",
+  "achievementsPlayUnavailable": "Google Play Games ehon solé na. Tuáñr zita ókkol iyánot dehá faríba.",
+  "achievementsRefreshProgress": "Agor háal noya goró",
+  "achievementsTitle": "Kamiabi ókkol",
+  "achievementsUnlocked": "Khuli giyé",
+  "achievementTitle_christmas_list_switch": "Krismas: Gom na bodmaic?",
+  "achievementTitle_countdown_100": "3, 2, 1...!: Noya kéloya",
+  "achievementTitle_countdown_300": "3, 2, 1...!: Ustad",
+  "achievementTitle_countdown_all": "3, 2, 1...!: Mocúr manúic",
+  "achievementTitle_daredevil_100": "Hósa na célenj: Bador",
+  "achievementTitle_daredevil_all": "Hósa na célenj: Bador II",
+  "achievementTitle_easter_eggs": "Easter: Andha tuaí dar manúic",
+  "achievementTitle_filthy_rich": "Bicí foisa ola",
+  "achievementTitle_generic_321_played": "3, 2, 1...!: Ulça goniti cúru óiye",
+  "achievementTitle_generic_all_played": "Party or kélaa tuaí dar manúic",
+  "achievementTitle_generic_impostor_played": "Duka diya: Cók or bútore",
+  "achievementTitle_generic_most_likely_played": "Hon óibou boli bicí lage?: Foóila fosón",
+  "achievementTitle_generic_never_played": "Áñi hondino...: Foóila gás",
+  "achievementTitle_generic_teams_played": "Dolor célenj: Dolor kéloya",
+  "achievementTitle_generic_terrible_played": "Hóraf fosón: Mocokil fosón",
+  "achievementTitle_generic_truth_dare_played": "Hósa na célenj: Tuáñr gás",
+  "achievementTitle_generic_versus_played": "Duizon or mukabela: Foóila mukabela",
+  "achievementTitle_halloween_jokers": "Kiyamot or sair joker",
+  "achievementTitle_horse_race_four_suits": "Gurar dour: Sair kisím or card",
+  "achievementTitle_horse_race_played": "Gurar dour: Cúru gorár lain",
+  "achievementTitle_impostor_100": "Duka diya: Duka gorár ustad",
+  "achievementTitle_impostor_all": "Duka diya: Mocúr manúic",
+  "achievementTitle_impostor_role_master": "Beggún kirdar or ustad",
+  "achievementTitle_minigame_explorer": "Gura kélaa tuaí dar manúic",
+  "achievementTitle_most_likely_legend": "Hon óibou boli bicí lage? or mocúr manúic",
+  "achievementTitle_never_100": "Áñi hondino...: Noya kéloya",
+  "achievementTitle_never_300": "Áñi hondino...: Borabor kéloya",
+  "achievementTitle_never_500": "Áñi hondino...: Ustad",
+  "achievementTitle_never_all": "Áñi hondino...: Mocúr manúic",
+  "achievementTitle_roulette_master_of_gambling": "Rulet: Bazi dorár ustad",
+  "achievementTitle_roulette_place_your_bets": "Rulet: Bazi dóro",
+  "achievementTitle_team_challenge_champion": "Dolor célenj or cémpiyon",
+  "achievementTitle_terrible_decisions_expert": "Hóraf fosón or ustad",
+  "achievementTitle_truth_seeker": "Hósa na célenj: Hósa tuaí dar manúic",
+  "achievementTitle_wombo_combo_champion": "Wombo Combo or cémpiyon",
+  "achievementTitle_wombo_combo_geek": "Wombo Combo or zaanóya",
+  "add": "Zoma goró",
+  "addNamesHint": "Nam zoma goró",
+  "addNamesUnlockModes": "Aro kélar torika, célenj ar sual khulibolla kéloya zoma goró",
+  "adultWarning": "Ei app ot donr manúic or hotá ar mot or hotá asé. Donr manúic orlla só.",
+  "appearanceApply": "Estemal goró",
+  "appearanceBlue": "Nila",
+  "appearanceButton": "Buton {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "appearanceDarkMode": "Añdár mode",
+  "appearanceEventInterface": "Onustan or screen",
+  "appearanceGreen": "Hóriti",
+  "appearanceInvalidColor": "Dola ar hála rong estemal gorí no faríba.",
+  "appearanceLightColor": "Fora screen or rong",
+  "appearanceNormalOnly": "Aam screen ot só estemal óibou; onustan or nizor nizor rong tákibou.",
+  "appearanceRed": "Lal",
+  "appearanceTitle": "Dehá",
+  "appStartupFailed": "Wombo Combo cúru óilo na.\n{error}",
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "back": "Fiñça",
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "betOnWinningHorse": "Ze gura zitibou boli lager, hítar uore bazi dóro",
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "blueTeam": "Nila dol",
+  "bugReportAdditionalInfoHint": "Ki óiye? Ki óibou boli tuñí háiyal goijjó?",
+  "bugReportAdditionalInfoLabel": "Aro maalumat",
+  "bugReportCategoryFunctionality": "Ham gorár torika",
+  "bugReportCategoryOther": "Aro",
+  "bugReportCategoryTranslation": "Torzuma",
+  "bugReportDiagnosticsNote": "Ehon or screen or tekniki maalumat nizor-nizori zoma óibou. Kéloyar nam ókkol zoma no óibou.",
+  "bugReportSend": "Ripot deó",
+  "bugReportSendFailed": "Ripot deí no fare",
+  "bugReportSendFailedCopied": "Deí no fare. Ripot clipboard ot copy óiye.",
+  "bugReportSending": "Deér…",
+  "bugReportSent": "Ripot gomgori deé giyé",
+  "bugReportTitle": "Gólot or hóbor deó",
+  "bugReportTypeLabel": "Gólot or kisím",
+  "cellChallengeTitle": "Célenj",
+  "cellGeekQuestionTitle": "Zaanar sual",
+  "cellLabel": "Gor:",
+  "cellNumber": "Gor {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "Bodol ókkol nizor-nizori raikké óibou",
+  "choose": "Basí loí:",
+  "christmasGoodTeam": "Gom fuain",
+  "christmasNaughtyTeam": "Bodmaic fuain",
+  "congratulations": "Mubarak!",
+  "continueButton": "Salai zaó",
+  "currentPlayers": "Ehon or kéloya ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dareUpper": "CÉLENJ",
+  "deck": "Card or pack",
+  "deckCards": "{count, plural, =0{0 card} =1{1 card} other{{count} card}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "discards": "Fálai deé card",
+  "drawCard": "Card tule loí",
+  "duplicateName": "Ei nam age ottú asé",
+  "empty": "Háli",
+  "enterName": "Ekkuán nam lekó",
+  "everyoneWins": "Beggún zitté!",
+  "firstPlayer": "Foóila kéloya",
+  "fortuneWheel": "Nocibor sákka",
+  "game321Drink": "3, 2, 1...!",
+  "gameBoardNotConfigured": "Gólot: Board sañça óiye na",
+  "gameDrinkRoulette": "Rulet",
+  "gameHorseRace": "Gurar dour",
+  "gameImpostor": "Duka diya",
+  "gameMostLikely": "Hon óibou boli bicí lage?",
+  "gameTerribleDecisions": "Hóraf fosón",
+  "gameTruthDare": "Hósa na célenj",
+  "gameWomboCombo": "Wombo Combo",
+  "gameYoNunca": "Áñi hondino...",
+  "homeWidgetFirstLaunch": "Widget solai dibolla app ek bar khulo",
+  "horseRaceProgressA11y": "{suit}: {total} ottú dhorof {position}",
+  "@horseRaceProgressA11y": {
+    "placeholders": {
+      "suit": {
+        "type": "String"
+      },
+      "position": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextAllImpostorsFound": "Beggún duka diya tuaí faiyé!",
+  "impostorTextAtLeastThree": "Hom ottú hom 3 zon kéloya lagibou.",
+  "impostorTextBeginDiscussion": "Mocowara cúru goró",
+  "impostorTextChooseElimination": "Hon ore bar goríba basí loí. Nizor uore vot deí no faríba.",
+  "impostorTextConfirmVote": "Nizor vot fokka goró",
+  "impostorTextDescribeWords": "Hotá ókkol cidá no hoi hót or mane buzó. Hon e duka der, tuaí bar goró.",
+  "impostorTextEliminatedPlayer": "Bar gorí deé kéloya",
+  "impostorTextEveryonesRoles": "Beggún or kirdar",
+  "impostorTextFinishRevealRoles": "Hótom goró ar kirdar dehaó",
+  "impostorTextFirstToSpeak": "Foóila hotá hoóya",
+  "impostorTextGameOver": "Kélaa hótom",
+  "impostorTextHideCard": "Card lukao",
+  "impostorTextImpostor": "Duka diya",
+  "impostorTextImpostorCard": "Tuñí duka diya. Honó manuic ore zani no deó!",
+  "@impostorTextImpostorCard": {
+    "description": "Social deduction / bluffing game: the impostor must avoid being recognized by other players. 'Blend in' means act inconspicuously, not physically mix substances."
+  },
+  "impostorTextImpostorCounter": "Duka diya ókkol (hotá nai)",
+  "impostorTextImpostorsWin": "Duka diya ókkol or ginoti baki kéloyar loge soman ba bicí.",
+  "impostorTextKeyWords": "Maham hotá",
+  "impostorTextKeyWordsInfo": "Harek dui aam kéloya orlla besí ottú besí ek maham hotá (tin foijjonto). Hotá ókkol bañçibou: harek kéloya ore ekkuán card só dibou.",
+  "impostorTextManualVotingInfo": "Nizor morzi loi vot dorár faisala goró. App éi vot ókkol zoma no goribou.",
+  "impostorTextMultipleRounds": "Bicí vot or gás",
+  "impostorTextMultipleRoundsInfo": "Beggún duka diya tuaí no fa foijjonto ya hítarar ginoti baki kéloya or loge soman no ói foijjonto abar goró.",
+  "impostorTextNewGame": "Noya kélaa",
+  "impostorTextNextPlayer": "Forer kéloya",
+  "impostorTextNextRound": "Forer gás",
+  "impostorTextPassTo": "Deó",
+  "impostorTextPassVoter": "Hí kéloya ore fon deó ze vot dibou. Ar honó manúice híbar fosón no dehe.",
+  "impostorTextPlayerCount": "{count} kéloya",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRegular": "Aam",
+  "impostorTextRevealCard": "Card dehaó",
+  "impostorTextRoleLimits": "Duka diya: kéloyar adá ottú hom. Duka diya ar lukai táka manúic ek loge: besí ottú besí kéloyar adá.",
+  "impostorTextRoleValue": "Kirdar: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextRoundNumber": "Gás {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextSecretCard": "Tuáñr lukai raikké card",
+  "impostorTextSecretVoting": "Lukai vot",
+  "impostorTextSecretVotingInfo": "Harek kéloyai lukai vot de.",
+  "impostorTextSeeFinalResult": "Ahéri notiza saá",
+  "impostorTextSetUpGame": "Kélaa sañço",
+  "impostorTextShowCandidates": "Basí loibar manúic ókkol dehaó",
+  "impostorTextStartError": "Kélaa cúru gorí no fare. Sañça ókkol saá.",
+  "impostorTextStartGame": "Kélaa cúru goró",
+  "impostorTextStartSecretVoting": "Lukai vot cúru goró",
+  "impostorTextTimeToGiveClues": "Icára dibar woktó!",
+  "impostorTextUndercover": "Lukai táka manúic",
+  "impostorTextUndercoverCounter": "Lukai táka manúic (ekdila hotá)",
+  "impostorTextUndercoverInfo": "Lukai táka manúice ar ekkuán hotá dehe ar nizor kirdar zane na.",
+  "impostorTextVoteAgain": "Abar vot deó",
+  "impostorTextVotesCount": "{count} vot",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingComplete": "Vot hótom óiye.",
+  "impostorTextVotingResults": "Vot or notiza",
+  "impostorTextVotingTie": "Soman: honó kéloya ore bar no goribou.",
+  "lastPlayer": "Ahéri kéloya",
+  "managePlayers": "Kéloya ókkol sañço",
+  "managePlayersButton": "Kéloya ókkol sañço",
+  "manageTeam": "Dol sañço",
+  "mostLikelyUpper": "HON ÓIBOU BOLI BICÍ LAGE?",
+  "myBets": "Áñr bazi ókkol:",
+  "nameTooLong": "Nam 15 hórof ottú lamba ói no fare",
+  "next": "Forer",
+  "nextChallenge": "Forer célenj",
+  "nextPlayer": "Forer kéloya",
+  "noBetsYet": "Ehon o honó bazi nai",
+  "noChanges": "HONÓ BODOL NAI",
+  "placeYourBets": "Nizor bazi dóro!",
+  "playAgain": "Abar kélo",
+  "playerNameHint": "Kéloyar nam",
+  "playersLabel": "Kéloya ókkol:",
+  "playersReady": "{count, plural, =1{1 kéloya toiyar} other{{count} kéloya toiyar}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playerWon": "{player} kélaa zitté",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "preferenceTitle": "Tuñí ki kuán fosón goró?",
+  "previous": "Agor",
+  "privacyOptionsTooltip": "Privasi or fosón",
+  "raceAboutToStart": "Dour ehon cúru óibou!",
+  "redTeam": "Lal dol",
+  "rewardShop_balance": "Baki foisa",
+  "rewardShop_billiards": "Biliar or bol",
+  "rewardShop_bowling": "Bowling pin",
+  "rewardShop_bunny": "Easter or hórois",
+  "rewardShop_buy": "Kino",
+  "rewardShop_can": "Soda or tin",
+  "rewardShop_controller": "Kélar control",
+  "rewardShop_dart": "Dart",
+  "rewardShop_disco": "Disco or bol",
+  "rewardShop_fortuneWheel": "Nocibor sákka",
+  "rewardShop_gift": "Santa Claus",
+  "rewardShop_glass": "Háli fiyala",
+  "rewardShop_heel": "Uccá zor",
+  "rewardShop_horse": "Gura",
+  "rewardShop_ice": "Borof or tukura",
+  "rewardShop_images": "Kéloyar icára ókkol",
+  "rewardShop_impostor": "Duka diya",
+  "rewardShop_joker": "Joker",
+  "rewardShop_linkedPlayers": "Kéloya ókkol zura lagao",
+  "rewardShop_manualIcons": "Kéloyar icára ókkol basí loí",
+  "rewardShop_nextRefresh": "{time} or fore noya óibou",
+  "rewardShop_phone": "Fon",
+  "rewardShop_pumpkin": "Kumura",
+  "rewardShop_soda": "Soda or butol",
+  "rewardShop_title": "Inam or duan",
+  "rouletteBlack": "Hála",
+  "rouletteBlackUpper": "HÁLA",
+  "rouletteColorResult": "Rong: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "rouletteColumnOne": "Kolam 1",
+  "rouletteColumnThree": "Kolam 3",
+  "rouletteColumnTwo": "Kolam 2",
+  "rouletteEven": "Zura",
+  "rouletteEvenUpper": "ZURA",
+  "rouletteFirstDozen": "1–12",
+  "rouletteGreen": "Hóriti",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteOdd": "Be-zura",
+  "rouletteOddUpper": "BE-ZURA",
+  "roulettePayoutTwoToOne": "2 lággé 1",
+  "rouletteRed": "Lal",
+  "rouletteRedUpper": "LAL",
+  "rouletteResult": "Rulet or notiza",
+  "rouletteSecondDozen": "13–24",
+  "rouletteThirdDozen": "25–36",
+  "secondsRemaining": "sekén baki asé",
+  "skipTimer": "Taimer baad deó",
+  "spinRoulette": "Rulet gúrao",
+  "startRace": "Dour cúru goró",
+  "startTimer": "Taimer cúru goró",
+  "suitBastos": "Laçi",
+  "suitCopas": "Fiyala",
+  "suitEspadas": "Tuluar",
+  "suitOros": "Sikka",
+  "supportLicenses": "Wombo Combo or baabote",
+  "supportOnlineProjects": "Áñr projek ókkol online raikkibolla tuñí modot gorí faríba!",
+  "supportOpenLinkFailed": "Link khuli no fare.",
+  "supportOtherProjects": "Ar projek ókkol",
+  "supportProjectTooltip": "Projek ot modot goró",
+  "tapAnywhereToContinue": "Salai zaibolla ze honó zagat tebó",
+  "tapDiceToRoll": "Paca fáláibolla\nétot tebó",
+  "tapToSkip": "Baad dibolla tebó",
+  "teams": "Dol ókkol",
+  "thanksForPlaying": "Wombo Combo kélai ye hítar dorlla cúkuriya!",
+  "timeUp": "Woktó hótom!",
+  "truthTitle": "Hósa",
+  "truthUpper": "HÓSA",
+  "turnOf": "Gás:",
+  "versusTextArmWrestle": "Hátor mukabela",
+  "versusTextArmWrestleInfo": "Kolba ókkol ekkuán mozbut mez or uore raikkó, hát loi hát dóro ar ar kéloyar hát nise lamaibar kucíc goró. Betá óile loge loge támo.",
+  "versusTextBetPrompt": "Tuáñr háiyal ot hon zitibou? Bazi dóro!",
+  "versusTextBlackjack": "Blakjak",
+  "versusTextBlackjackHit": "Card tule loí",
+  "versusTextBlackjackInfo": "Harek kéloyai dui card faibou. Aro loí ya támo. 21 ottú bicí no óiye bicí ottú bicí zoma ziti zaibou.",
+  "minigamesTitle": "Gura kélaa",
+  "versusTextConnectFour": "Ek lainot sair",
+  "versusTextConnectFourInfo": "Ek guçi kolam ot fálai deó. Zitibolla sair guçi ek cidá lainot, uore-nise ba tirsa gorí zura lagao.",
+  "versusTextSlidingTicTacToe": "Loréde X-O",
+  "versusTextSlidingTicTacToeInfo": "Harek kéloyai tin guçi raikkibou, fore fañs gás foijjonto larai faribou. Nizor ek guçi ze honó háli gor ot loí zaó. Ek lainot tin guçi óile zitté. No óile harek kéloyar aat gás or fore soman.",
+  "versusTextSelectPiece": "Ek guçi basí loí",
+  "versusTextSelectDestination": "Ek háli gor basí loí",
+  "versusTextBrisca": "Briska",
+  "versusTextBriscaInfo": "Harek kéloya orlla tin card, tin gás. Bicí ottú bicí truf ziti zaibou, na óile foóila deé kisím or bicí ottú bicí card zitté. Zita kéloyai forer gás cúru goribou.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Bicí gás zitté kéloya zitibou.",
+  "versusTextBriscaTrump": "Truf",
+  "versusTextBriscaShowHand": "Áñr card ókkol dehaó",
+  "versusTextBriscaNextTrick": "Forer gás",
+  "versusTextSecretSum": "Lukai zoma",
+  "versusTextSecretSumInfo": "Harek kéloyai lukai 1 ottú 3 foijjonto ek nambar basíbo, ar dui nambar or zoma 2 ottú 6 foijjonto ki óibou háiyal goribou. Zomar bicí ottú bicí usse háiyal zitté. Forók soman óile soman.",
+  "versusTextSecretNumber": "Lukai nambar",
+  "versusTextTotalGuess": "Zoma ki óibou háiyal goró",
+  "versusTextConfirmChoice": "Fokka goró",
+  "versusTextBlackjackStand": "Támo",
+  "versusTextBoardMatch": "---- ar ---- **** ot mukabela goribou",
+  "versusTextCard": "Card",
+  "versusTextCardMatch": "Ekdila card",
+  "versusTextCardMatchCorrect": "Hósa! +1",
+  "versusTextCardMatchFalse": "Gólot! -1",
+  "versusTextCardMatchInfo": "20 sekén foijjonto dui card saá. Duián or daam soman óile ar kéloyar age nizor buton tebó. Age hósa tebile 1 point faíba; daam alada tákle tebile 1 point komibou. Bicí ottú bicí point zoma goróya zitté.",
+  "versusTextCardMatchRound": "Zura",
+  "versusTextCardMatchTap": "EKDILA!",
+  "versusTextCardRank": "dorza",
+  "versusTextCell": "Gor",
+  "versusTextClockPass": "Fon deó",
+  "versusTextClockRunning": "Woktó lukai raikké. Fañs sekén or zéddur usse fare támao.",
+  "versusTextClockStart": "Taimer cúru goró",
+  "versusTextClockStop": "TÁMAO!",
+  "versusTextClockTarget": "Mokcót: 5.000 s",
+  "versusTextClover": "trefo",
+  "versusTextCoin": "sikka",
+  "versusTextCrown": "taz",
+  "versusTextDanceDuel": "Nac or mukabela",
+  "versusTextDanceDuelInfo": "Duizon e dolor basí loiyé gan ya taal loi 20 sekén nasó. Ar beggúne zita kéloya ore basíbo.",
+  "versusTextDiamond": "hiira",
+  "versusTextDiceDuel": "Paca or mukabela",
+  "versusTextDiceDuelInfo": "Harek kéloyai ek paca fáláibou. Bicí ottú bicí nambar zitté; soman nambar óile soman.",
+  "versusTextDiceRoll": "Paca fála",
+  "versusTextDraw": "Soman!",
+  "versusTextEmptyCell": "háli",
+  "versusTextFaceDown": "muh nise",
+  "versusTextFashionShow": "Catwalk or mukabela",
+  "versusTextFashionShowInfo": "Gás loi gás loi tuáñrar bicí ottú bicí alada catwalk dehaó. Harek zon orlla 20 sekén foijjonto asé. Dol e beggún or sé gom catwalk ore vot dibou.",
+  "versusTextFlexibilityDuel": "Gaa moraibar mukabela",
+  "versusTextFlexibilityDuelInfo": "Áñçu cidá raikkí tínó ar thengor aungul sui bar kucíc goró. Ze áñçu mora sara duré foóñsse híte zitibou. Zor no goró.",
+  "versusTextFloorRaceDuel": "Zomin or dour",
+  "versusTextFloorRaceDuelInfo": "Háli ar nirapod zomint duizon theng ek loge gorí ar hát gaa or kinarat raikkí foori táko. Tiñái no ói, usse duizone razi óiye hítar ahéri lain foijjonto douró. Biáram óile támo.",
+  "versusTextHeart": "dil",
+  "versusTextHigher": "Bicí lamba",
+  "versusTextHigherContinue": "Forer card",
+  "versusTextHigherCorrect": "Hósa!",
+  "versusTextHigherLower": "Bicí lamba na sóto",
+  "versusTextHigherLowerInfo": "Gás loi gás loi fon loí. Harek kéloyai fañs bar fore card bicí lamba na sóto óibou háiyal goribou. Ace beggún or sé lamba; bicí hósa háiyal goróya zitibou.",
+  "versusTextHigherPass": "Fon deó",
+  "versusTextHigherProgress": "Háiyal",
+  "versusTextHigherReady": "Áñr card dehaó",
+  "versusTextHigherWrong": "Gólot!",
+  "versusTextHighFive": "Zoldi horibár mukabela",
+  "versusTextHighFiveInfo": "Hát eddur deó. Harek kéloya orlla tin mouka asé ar kéloyar hát tañni neki no neribar age suibolla. Harek moukar fore kirdar bodol goró.",
+  "versusTextJokeDuel": "Hóraf thóñça gorár mukabela",
+  "versusTextJokeDuelInfo": "Gás loi gás loi hasi sara beahol thóñça hoó. Fooila hase de kéloya haaribou. Honó manuic e no hasile dol e beggún or sé thóñça ola ore basíbo.",
+  "versusTextLightFalseStart": "Gólot cúru",
+  "versusTextLightFinished": "Hótom óiye",
+  "versusTextLightNoReaction": "Honó zuab nai",
+  "versusTextLightNow": "ZAÓ!",
+  "versusTextLightPress": "TEBÓ!",
+  "versusTextLightWait": "ENTÉZAR GORÓ",
+  "versusTextLower": "Bicí sóto",
+  "versusTextMatched": "miillé",
+  "versusTextMemory": "Yad",
+  "versusTextMemoryInfo": "Ekdila zura ókkol tuaí bar goró. Ek zura faile aro ek gás faíba.",
+  "versusTextObjectFlirtDuel": "Ciz or loge fosón gorár mukabela",
+  "versusTextObjectFlirtDuelInfo": "Harek kéloyai zaan sara honó ciz, zendila bati ya baluc, ore thóñça gorí ar noya torika loi tareef goribou. Dol e bicí ottú bicí thóñça ola ham ore vot dibou.",
+  "versusTextOddsEvens": "Be-zura na zura",
+  "versusTextOddsEvensInfo": "Be-zura na zura basí loí, fore duizon ekkuán woktót 0 ottú 5 foijjonto aungul dehaó. Zoma gorí hon zitté tuaí bar goró.",
+  "versusTextParanormalStoryDuel": "Azob kissá",
+  "versusTextParanormalStoryDuelInfo": "Harek kéloyai nizor beggún or sé azob, zín or baabote ya lukai táka kissá hoibou. Dol e beggún or sé mocza ola kissá ore vot dibou.",
+  "versusTextPerfectTimer": "Fokka stopwatch",
+  "versusTextPerfectTimerInfo": "Harek kéloyai lukai raikké stopwatch lukai 5.000 sekén or zéddur usse fare támaibou foribou. Gás ókkol or mazé fon deó. Bicí ottú bicí usse kéloya zitté.",
+  "versusTextPoker": "5 card or draw poker",
+  "versusTextPokerDraw": "Card ókkol fokka goró",
+  "versusTextPokerIntro": "Harek kéloya fañs card faibou ar tin foijjonto bodol gorí faribou. Beggún or sé gom card or zar zitté. Gás ókkol or mazé fon deó.",
+  "versusTextPokerPass": "Nam leká asé de kéloya ore fon deó. Híte só nizor card dehaibou.",
+  "versusTextPokerReveal": "Áñr card ókkol dehaó",
+  "versusTextPokerSelection": "Bodol goribolla tin card foijjonto basí loí ya beggún fañs card raikkó.",
+  "versusTextPong": "Retro Pong",
+  "versusTextPongField": "Pong lamba screen ot. Uoror ya nisor paddle kinaror dák larai deó.",
+  "versusTextPongInfo": "Harek kéloyai fon or nizor dák or paddle solai. Foóila 3 point faíye de kéloya zitté.",
+  "versusTextPrecision": "Fokka nican",
+  "versusTextPrecisionAttempt": "Kucíc",
+  "versusTextPrecisionInfo": "Dui kéloyai nizor lorede nican mazor zagar zéddur usse fare támaibou. Harek zon tin kucíc ar zoma 15 sekén asé. Harek kucíc 100 point foijjonto de; bicí ottú bicí zoma zitté.",
+  "versusTextPrecisionLast": "Ahéri kucíc",
+  "versusTextPrecisionPoints": "point",
+  "versusTextPrecisionStop": "TÁMAO!",
+  "versusTextPrecisionTarget": "Lorede nican mazot támao",
+  "versusTextPushUpDuel": "Push-up or mukabela",
+  "versusTextPushUpDuelInfo": "Duizon e 20 sekén ot zéddur fare gomgori push-up goró. Hósa gori hótom goijjé push-up só gino; bicí goróya zitté. Betá óile támo.",
+  "versusTextRockPaper": "Fattór, kaagós, kãsí",
+  "versusTextRockPaperInfo": "Tin ginile duizon e fattór, kaagós ya kãsí dehaó. Tin gás or dui gás zita kéloya zitté.",
+  "versusTextSpade": "pika",
+  "versusTextSquatDuel": "Squat or mukabela",
+  "versusTextSquatDuelInfo": "Duizon e 20 sekén ot zéddur fare gomgori ut-boi goró. Hósa gori hótom goijjé ut-boi só gino; bicí goróya zitté. Betá óile támo.",
+  "versusTextStaring": "Cóuk loi saar mukabela",
+  "versusTextStaringInfo": "Ekzon e arokzonor cóuk ot saá. Fooila cóuk tipé ya hase kéloya haaribou.",
+  "versusTextStart": "Cúru goró",
+  "versusTextTap": "TEBÓ!",
+  "versusTextTapRace": "Tebar dour",
+  "versusTextTapRaceInfo": "Dui kéloyai 10 sekén ot zéddur zoldi fare nizor buton tebó. Bicí ottú bicí point zoma goróya zitté.",
+  "versusTextThumbWar": "Donr aungul or larai",
+  "versusTextThumbWarInfo": "Hát loi hát dóro ar ar kéloyar donr aungul tin sekén foijjonto tebaibar kucíc goró.",
+  "versusTextTicTacToe": "X-O",
+  "versusTextTicTacToeInfo": "Gás loi gás loi kélo. Zitibolla ek lainot tin guçi raikkó.",
+  "versusTextTrafficLight": "Trafik bati",
+  "versusTextTrafficLightInfo": "Hóriti bati foíllon foijjonto entézar goró, fore nizor buton tebó. Lal bati ot teba gólot cúru ar haara. Bicí ottú bicí zoldi goróya zitté.",
+  "versusTextTurn": "Gás:",
+  "versusTextTwerkDuel": "Twerk or mukabela",
+  "versusTextTwerkDuelInfo": "Dui kéloyai ekkuán sóto twerk nac goribou. Dol e bicí ottú bicí alada nac ore vot dibou; éyanot cuá óon zoruri no.",
+  "versusTextVersus": "Duizon or mukabela",
+  "versusTextVs": "VS",
+  "versusTextWanted": "Tuaí dar",
+  "versusTextWantedFind": "Tuaí bar goró",
+  "versusTextWantedInfo": "Nizor zagar 35 lorede sábí or mazé 3 ekdila icára tuaí bar goró. Foóila beggún tinán faíye de kéloya zitté. 20 sekén or fore bicí ottú bicí point or kéloya zitté; point soman óile soman.",
+  "versusTextWins": "zitté!",
+  "volumeTooltip": "Awas",
+  "wait": "Entézar goró...",
+  "webLoadGamesFailed": "Kélaa ókkol aní no fare. Nizor internet connection saá.",
+  "whatDoYouPreferUpper": "TUÑÍ KI KUÁN FOSÓN GORÓ?",
+  "yoNuncaUpper": "ÁÑI HONDINO...",
+  "rewardShop_reorderPlayers": "Kéloyar taraf bodol goró",
+  "rewardShop_statistics": "Kélar ginoti",
+  "rewardShop_bottleGame": "Butol gúrao",
+  "rewardShop_playTime": "Kélar woktó",
+  "rewardShop_features": "Suhuliat ókkol",
+  "gameStats_progress": "Kélar agor háal",
+  "gameStats_activity": "Áñi hód dur kéliye?",
+  "gameStats_time": "Woktó",
+  "gameStats_totalTime": "Beggún woktó zoma",
+  "gameStats_prompts": "Sual ar célenj",
+  "gameStats_gamesAndSpins": "Kélaa ar gúra",
+  "gameStats_boardSpaces": "Board or gor",
+  "gameStats_group": "Áñr dol",
+  "gameStats_groupSize": "Dolor ginoti",
+  "gameStats_groupPlayers": "Tuñí kar loge kélo?",
+  "gameStats_averagePlayers": "Kéloyar dórmiyani ginoti",
+  "gameStats_noData": "Ehon o honó maalumat nai",
+  "gameStats_versusDraws": "Mukabela ot soman",
+  "gameStats_versusMatches": "Mukabelar kisím or kélaa",
+  "gameStats_trackingNotice": "Noya counter ókkol ei update ottú cúru gorí leká óibou.",
+  "gameStats_spins": "Gúra",
+  "rouletteModeForFun": "Mocza goribolla só"
+}
