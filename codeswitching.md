@@ -3762,3 +3762,7 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 ### Vietnamita (`vi`)
 
 - `New Year's resolution`, `GRENADE!`, `Hum`, `contact`, `Pokémon trainer`, `magic mushrooms`, `Instagram tin`: sustituir o reordenar cuando sean intrusiones ajenas a la sintaxis vietnamita. Conservar préstamos juveniles de uso natural, p. ej. crush, story, selfie, FWB, like, doggy, shot, twerk, burpee, gym, freestyle y board game, valorando cada contexto.
+
+### Wolof (`wo`)
+
+- Detectar especialmente frases inglesas completas `I have never`, `Each player`, `For two rounds`, `When was`; intrusiones como `punishment`, `serious voice`, `spell`, `meow`, `desperate`, `competitive`, `breakup`, `ticklish`, `public hair`, `pretend`. Revisar segmentos franceses calcados, sin eliminar automáticamente préstamos habituales como selfie, story, live, like, strip poker, gym, piercing, rap, freestyle o vocabulario técnico de difusión local.
