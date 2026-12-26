@@ -348,6 +348,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           154
         ]
+      ],
+      "verdades": [
+        [
+          0,
+          180
+        ]
       ]
     }
   },
@@ -2808,11 +2814,165 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 135,
       "original": "每次面試時都必須穿著恐龍服裝，或是裝扮成小丑出席每次婚禮？",
       "propuesta": "你寧願每次求職面試都穿恐龍裝，還是每次參加婚禮都打扮成小丑？"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "verdades",
+      "indice": 3,
+      "original": "你的哪個觀點最容易讓這一桌的人吵起來？",
+      "propuesta": "你上一次選舉投給哪個政黨？"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "verdades",
+      "indice": 11,
+      "original": "你有沒有同一個晚上和好幾個人搞在一起？",
+      "propuesta": "你有沒有在同一個晚上和好幾個人熱吻？"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "verdades",
+      "indice": 18,
+      "original": "你跟多少人親熱過？",
+      "propuesta": "你跟多少個人熱吻過？"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "verdades",
+      "indice": 31,
+      "original": "你出去玩時最常點什麼飲料？",
+      "propuesta": "你最喜歡喝哪種調酒？"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "verdades",
+      "indice": 58,
+      "original": "如果現場某個玩家去拍A片，你最想看誰？",
+      "propuesta": "如果現場某個玩家去拍A片，你最想看誰拍的？"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "verdades",
+      "indice": 60,
+      "original": "說出現場誰適合睡、誰適合結婚、誰該殺掉，不然喝3口",
+      "propuesta": "說出現場你想和誰上床、和誰結婚、把誰殺掉，不然喝3口"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "verdades",
+      "indice": 67,
+      "original": "你戀愛了嗎？對方是誰？",
+      "propuesta": "你現在喜歡上誰了嗎？是誰？"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "verdades",
+      "indice": 76,
+      "original": "你有沒有參加過群交？沒參加過的話願意嗎？",
+      "propuesta": "你有沒有參加過群交？你願意參加嗎？"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "verdades",
+      "indice": 106,
+      "original": "你的搜索記錄裡最丟臉的內容可能是什麼？",
+      "propuesta": "你的搜尋紀錄裡最丟臉的內容可能是什麼？"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "verdades",
+      "indice": 119,
+      "original": "如果你有一天變成另一個性別，你會做什麼？",
+      "propuesta": "如果你變成異性一天，你會做什麼？"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "verdades",
+      "indice": 122,
+      "original": "如果有人拿你最大的秘密勒索你40萬元，你會怎麼辦？",
+      "propuesta": "如果有人揚言要公開你最大的秘密，除非你給他23.4萬元，你會怎麼辦？"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "verdades",
+      "indice": 126,
+      "original": "如果有人給你20萬元，讓你在100個人面前脫衣舞，你會怎麼辦？",
+      "propuesta": "如果有人給你11.7萬元，讓你在100個人面前跳脫衣舞，你會怎麼辦？"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "verdades",
+      "indice": 128,
+      "original": "如果另一半要你紋他的名字，你會怎麼辦？",
+      "propuesta": "如果另一半要求你把另一半的名字刺在身上，你會怎麼辦？"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "verdades",
+      "indice": 141,
+      "original": "你覺得現場誰的最大、誰的最小、誰的最醜？",
+      "propuesta": "你覺得現場誰的雞雞最大、誰的最小、誰的最醜？"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "verdades",
+      "indice": 144,
+      "original": "如果給你4000萬元，你會和另一半分手嗎？",
+      "propuesta": "如果給你2340萬元，你會和另一半分手嗎？"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "verdades",
+      "indice": 154,
+      "original": "如果必須和一名玩家約會，你會選誰？",
+      "propuesta": "如果有機會和一名玩家約會，你會選誰？"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "verdades",
+      "indice": 160,
+      "original": "如果必須和一名玩家睡，你會選誰？為什麼？",
+      "propuesta": "如果必須和一名玩家上床，你會選誰？為什麼？"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "verdades",
+      "indice": 161,
+      "original": "如果每跟一個人親熱過就能拿到40元，你現在買得起什麼？",
+      "propuesta": "如果每跟一個人熱吻過就能拿到23.5元，你現在買得起什麼？"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "verdades",
+      "indice": 163,
+      "original": "給你1萬元，你願意吃一隻蟑螂嗎？最低多少錢肯吃？",
+      "propuesta": "給你7000元，你願意吃一隻蟑螂嗎？多少錢才肯吃？"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "verdades",
+      "indice": 174,
+      "original": "給你200萬元，你願意把 ---- 的臉紋在身上嗎？",
+      "propuesta": "給你117萬元，你願意把 ---- 的臉刺在身上嗎？"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "verdades",
+      "indice": 175,
+      "original": "給你2萬元，你願意吞一個陌生人的精液嗎？最低多少錢肯做？",
+      "propuesta": "給你11,700元，你願意吞一個陌生人的精液嗎？最低多少錢肯做？"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "verdades",
+      "indice": 179,
+      "original": "你們一起去派對：誰最先睡著，誰會酒精中毒，誰會和主人上床？",
+      "propuesta": "你們一起去派對：誰最先睡著，誰會喝到酒精中毒昏迷，誰會跟主辦派對的人上床？"
     }
   ],
   "siguiente": [
     "non_ios",
-    "verdades",
+    "retos",
     0
   ]
 }
