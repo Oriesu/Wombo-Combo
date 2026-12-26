@@ -364,6 +364,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           128
         ]
+      ],
+      "beber": [
+        [
+          0,
+          87
+        ]
       ]
     }
   },
@@ -10153,11 +10159,221 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 128,
       "original": "Valar Drinkghulis: hlukanani nibe amaqembu abhekene, bese nenza i-relay yokugijimela ukuqeda iziphuzo zenu. Iqembu lokuqala ukuqeda liwina umdlalo",
       "propuesta": "Valar Drinkghulis: hlukanani nibe amaqembu abhekene, bese nincintisana ngokushintshana ngokuqeda iziphuzo zenu. Iqembu lokuqala ukuqeda liwina umdlalo"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "beber",
+      "indice": 2,
+      "original": "Phuza ama-sip angu-####. Umuntu ongakwesokudla uphuza elilodwa elingaphansi, olandelayo elilodwa elingaphansi futhi, kuqhubeke kuze kube ngu-0",
+      "propuesta": "Phuza izikhathi ezingu-####. Umuntu ongakwesokudla uphuza kanye ngaphansi kwakho, olandelayo kanye ngaphansi kwakhe, kuqhubeke kuze kube ngu-0"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "beber",
+      "indice": 3,
+      "original": "Phuza ama-sip ama-2 engilazini okungeyona eyakho",
+      "propuesta": "Phuza izikhathi ezingu-2 engilazini okungeyona eyakho"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "beber",
+      "indice": 4,
+      "original": "Phuza ama-sip ama-3 uma ucabanga ukuthi umuntu lapha unegama elibi kakhulu",
+      "propuesta": "Phuza izikhathi ezingu-3 uma ucabanga ukuthi umuntu lapha unegama elibi kakhulu"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "beber",
+      "indice": 5,
+      "original": "Phuza ama-sip ama-6. Umuntu ongakwesobunxele uphuza elilodwa elingaphansi, olandelayo aphuze elilodwa elingaphansi futhi, kuqhubeke kuze kube ngu-0",
+      "propuesta": "Phuza izikhathi eziyisithupha. Umuntu ongakwesobunxele uphuza kanye ngaphansi kwakho, olandelayo kanye ngaphansi kwakhe, kuqhubeke kuze kube ngu-0"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "beber",
+      "indice": 6,
+      "original": "Umuntu o-addicted kakhulu efoni yakhe uyaphuza",
+      "propuesta": "Umuntu ongakwazi ukuhlukana nefoni yakhe uyaphuza"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "beber",
+      "indice": 16,
+      "original": "Umuntu osanda ku-breakup kamuva kakhulu uyaphuza",
+      "propuesta": "Umuntu osanda kuhlukana nesithandwa sakhe kunabo bonke uyaphuza"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "beber",
+      "indice": 17,
+      "original": "Umuntu one-taste embi kakhulu emculweni uyaphuza",
+      "propuesta": "Umuntu okhetha umculo omubi kunabo bonke uyaphuza"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "beber",
+      "indice": 20,
+      "original": "Umuntu othi yebo kuyo yonke i-plan uyaphuza",
+      "propuesta": "Umuntu ovuma zonke izinhlelo zokuphuma uyaphuza"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "beber",
+      "indice": 21,
+      "original": "Umuntu one-taste enhle kakhulu emculweni uyaphuza",
+      "propuesta": "Umuntu okhetha umculo omnandi kunabo bonke uyaphuza"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "beber",
+      "indice": 23,
+      "original": "Umuntu wokugcina ukuqabula omunye umuntu ongeyena i-partner yakhe uyaphuza",
+      "propuesta": "Umuntu ogcine ukuqabula omunye umuntu ongeyena isithandwa sakhe uyaphuza"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "beber",
+      "indice": 25,
+      "original": "Umuntu wokugcina ukuthumela i-text message uyaphuza",
+      "propuesta": "Umuntu ogcine ukuthumela umlayezo uyaphuza"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "beber",
+      "indice": 27,
+      "original": "Umuntu wokugcina ukubuka i-porn uyaphuza",
+      "propuesta": "Umuntu ogcine ukubuka izithombe zocansi uyaphuza"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "beber",
+      "indice": 28,
+      "original": "Umuntu wokugcina ukwenza i-three-way kiss uyaphuza",
+      "propuesta": "Umuntu ogcine ukuqabulana nabanye ababili ngesikhathi esisodwa uyaphuza"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "beber",
+      "indice": 31,
+      "original": "Phuza i-sip engu-1 nge-notification ngayinye engakafundwa efoni yakho",
+      "propuesta": "Phuza kanye ngesaziso ngasinye ongasifundanga efonini yakho"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "beber",
+      "indice": 33,
+      "original": "Umuntu othola ama-date amaningi kakhulu uyaphuza",
+      "propuesta": "Umuntu ophumelela kakhulu ekusheleni uyaphuza"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "beber",
+      "indice": 36,
+      "original": "Umuntu ogqoke i-outfit ebiza kakhulu uyaphuza",
+      "propuesta": "Umuntu ogqoke izingubo ezibiza kakhulu uyaphuza"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "beber",
+      "indice": 37,
+      "original": "Umuntu ogqoke i-underwear embi kakhulu uyaphuza",
+      "propuesta": "Umuntu ogqoke izingubo zangaphansi ezimbi kakhulu uyaphuza"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "beber",
+      "indice": 38,
+      "original": "Umuntu ogqoke i-underwear eseksi kakhulu uyaphuza",
+      "propuesta": "Umuntu ogqoke izingubo zangaphansi eziheha kakhulu uyaphuza"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "beber",
+      "indice": 48,
+      "original": "Abalandeli be-football bayaphuza",
+      "propuesta": "Abalandeli bebhola lezinyawo bayaphuza"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "beber",
+      "indice": 51,
+      "original": "Noma ubani ofuna ucansi namuhla uyaphuza. Phuza ama-sip ama-2 uma ucabanga ukuthi kuzokwenzeka ngempela",
+      "propuesta": "Noma ubani ofuna ucansi namuhla uyaphuza. Uma ucabanga ukuthi luzokwenzeka ngempela, phuza kabili"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "beber",
+      "indice": 56,
+      "original": "Noma ubani one-driving licence uyaphuza",
+      "propuesta": "Noma ubani onelayisensi yokushayela uyaphuza"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "beber",
+      "indice": 59,
+      "original": "Labo abanesiphuzo sesikrini seselula esiphukile noma esiklwetshiwe",
+      "propuesta": "Abantu abanesikrini sefoni esiqhekekile noma esiklwebhekile bayaphuza"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "beber",
+      "indice": 63,
+      "original": "Abantu abangashadile bayaphuza",
+      "propuesta": "Abantu abangenazo izithandwa bayaphuza"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "beber",
+      "indice": 64,
+      "original": "Noma ubani owake waba ne-long-distance relationship uyaphuza",
+      "propuesta": "Noma ubani owake waba sebudlelwaneni bothando nomuntu ohlala kude uyaphuza"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "beber",
+      "indice": 72,
+      "original": "Wonke umuntu wenza i-toast kulo mhlangano omuhle",
+      "propuesta": "Sonke siphakamisa izingilazi sibungaze lo mhlangano omuhle"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "beber",
+      "indice": 78,
+      "original": "Noma ubani ose-relationship uyaphuza",
+      "propuesta": "Noma ubani onesithandwa uyaphuza"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "beber",
+      "indice": 81,
+      "original": "Yisho isibongo somdlali ngamunye. Phuza i-sip engu-1 ngephutha ngalinye",
+      "propuesta": "Yisho isibongo somdlali ngamunye. Phuza kanye ngephutha ngalinye"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "beber",
+      "indice": 83,
+      "original": "Noma ubani ogqoke ama-high heels uyaphuza",
+      "propuesta": "Noma ubani ogqoke izicathulo ezinezithende eziphakeme uyaphuza"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "beber",
+      "indice": 85,
+      "original": "Uma ugqoke ama-ring, phuza",
+      "propuesta": "Uma ugqoke izindandatho, phuza"
+    },
+    {
+      "ruta": "non_ios/game_data_zu.json",
+      "lista": "beber",
+      "indice": 87,
+      "original": "Wonke umuntu uphuza inani elifanayo naliphuze ku-round eyedlule",
+      "propuesta": "Wonke umuntu uphuza inani elifanayo nalelo aliphuze emzuliswaneni odlule"
     }
   ],
   "siguiente": [
     "non_ios",
-    "beber",
+    "yoNuncaFrases",
     0
   ]
 }
