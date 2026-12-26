@@ -306,6 +306,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           299
         ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
+        ]
       ]
     },
     "non_ios": {}
@@ -14373,11 +14379,2111 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 299,
       "original": "ⵊⵡⴰⵏⵙⵏ",
       "propuesta": "jus"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 0,
+      "original": "ⵜⵉⴼⵍⵓⵜ",
+      "propuesta": "ⴰⵔⵥⵓⵥ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 1,
+      "original": "ⵍ-ⴱⵢⵓⵜ",
+      "propuesta": "veste"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 2,
+      "original": "ⴱⵓⵜⵃⴰⵏⵓⵜ",
+      "propuesta": "ⵉⵖⵣⴻⵔ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 3,
+      "original": "ⵜⵉⴳⵍⴰⵢ",
+      "propuesta": "harmonica"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 4,
+      "original": "ⵍ-ⴼⵔⵎⴰⵊ",
+      "propuesta": "ⴰⵎⵖⴻⵏⵏⴰⵊ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 5,
+      "original": "ⴷⴰⵏⵓⵏ",
+      "propuesta": "peinture à l'huile"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 6,
+      "original": "ⵍ-ⵇⵀⵡⴰ",
+      "propuesta": "chromosome"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 7,
+      "original": "ⵣ-ⵣⵉⵜ",
+      "propuesta": "ⴰⵎⴰⵏ ⵙ ⵍⴳⴰⵣ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 8,
+      "original": "ⵍ-ⵍⵓⵣ",
+      "propuesta": "ⵍⴱⴰⵣ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 9,
+      "original": "ⵛ-ⵛⴽⵍⴰⵜ",
+      "propuesta": "ⴰⵣⴰⵍⵉⵎ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 10,
+      "original": "ⵍ-ⵎⵙⴽⴰ",
+      "propuesta": "moquette"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 11,
+      "original": "ⵍ-ⵎⵓⵏⴰⴹⴰ",
+      "propuesta": "site web"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 12,
+      "original": "ⵛ-ⵛⴰⵎⵒⵡⴰⵏ",
+      "propuesta": "hamster"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 13,
+      "original": "ⵊⴰⵠⵉⵍ",
+      "propuesta": "lyre"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 14,
+      "original": "ⴷⵓⵏⵜⵉⴼⵔⵉⵙ",
+      "propuesta": "ingénieur"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 15,
+      "original": "ⵙ-ⵙⵔⴼ",
+      "propuesta": "corail"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 16,
+      "original": "ⴰⵢⵢⵓⵔ",
+      "propuesta": "pâtes"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 17,
+      "original": "ⴰⴹⴰⵔ",
+      "propuesta": "ⵜⴰⴼⴻⵔⵔⴰⵟⵟ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 18,
+      "original": "ⵉⵎⵉ",
+      "propuesta": "pilote"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 19,
+      "original": "ⵜⵓⵖⵎⴰⵙ",
+      "propuesta": "météorologue"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 20,
+      "original": "ⴰⴷⵎⵔ",
+      "propuesta": "marathon"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 21,
+      "original": "ⵜⴰⴼⵓⵏⴰⵙⵜ",
+      "propuesta": "molécule"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 22,
+      "original": "ⵜⵉⵍⵉ",
+      "propuesta": "haut-parleur"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 23,
+      "original": "ⵉⴼⵓⵍⵍⵓⵙⵏ",
+      "propuesta": "tramway"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 24,
+      "original": "ⴱⴰⵟⴰⵟⴰ",
+      "propuesta": "émeu"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 25,
+      "original": "ⴰⵣⴰⵍⵉⵎ",
+      "propuesta": "hélicoptère"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 26,
+      "original": "ⵎⴰⵟⵉⵛⴰ",
+      "propuesta": "virus"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 27,
+      "original": "ⵍⵍⵓⴱⵢⴰ",
+      "propuesta": "golfe"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 28,
+      "original": "ⵍ-ⴼⵊⵍ",
+      "propuesta": "gymnaste"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 29,
+      "original": "ⵜⴰⵖⵙⴰⵢⵜ",
+      "propuesta": "danse contemporaine"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 30,
+      "original": "ⵜ-ⵜⴼⴰⵃ",
+      "propuesta": "volley"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 31,
+      "original": "ⵍ-ⵅⵓⵅ",
+      "propuesta": "yacht"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 32,
+      "original": "ⵜ-ⵜⵓⵜ",
+      "propuesta": "percussion"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 33,
+      "original": "ⵍ-ⵎⵛⵎⴰⵛ",
+      "propuesta": "pile"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 34,
+      "original": "ⵍⴰⵠⵓⴽⴰ",
+      "propuesta": "cricket"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 35,
+      "original": "ⴳⵔⴰⵎ",
+      "propuesta": "ⵜⴰⵃⴰⵏⵓⵜ ⵏ ⵉⴷⵍⵉⵙⵏ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 36,
+      "original": "ⵊⵍⵍⴰⴱⴰ",
+      "propuesta": "trottinette"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 37,
+      "original": "ⵙⴱⴱⴰⵜ",
+      "propuesta": "secouriste"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 38,
+      "original": "ⵔ-ⵔⵡⵉⴷⴰ",
+      "propuesta": "jungle"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 39,
+      "original": "ⵊⵡⴰ",
+      "propuesta": "bottines"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 40,
+      "original": "ⵜⴰⴷⴷⴰⵔⵜⵏⴽ",
+      "propuesta": "karaté"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 41,
+      "original": "ⵜⴰⴷⴷⴰⵔⵜⵏⵙ",
+      "propuesta": "cravate"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 42,
+      "original": "ⵜⴰⴷⴷⴰⵔⵜⵏⵓⵏ",
+      "propuesta": "ⴰⵖⵢⵓⵍ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 43,
+      "original": "ⵜⴰⴷⴷⴰⵔⵜⵏⵙⵏⵜ",
+      "propuesta": "aloe vera"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 44,
+      "original": "ⵜⵉⴼⵍⵓⵜⵏⴽ",
+      "propuesta": "ⴰⵜⴰⵢ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 45,
+      "original": "ⵜⵉⴼⵍⵓⵜⵏⵙ",
+      "propuesta": "bas"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 46,
+      "original": "ⵜⵉⴼⵍⵓⵜⵏⵓⵏ",
+      "propuesta": "hamac"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 47,
+      "original": "ⵜⵉⴼⵍⵓⵜⵏⵙⵏⵜ",
+      "propuesta": "iguane"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 48,
+      "original": "ⵍ-ⴽⵓⵣⵉⵏⴰⵏⴽ",
+      "propuesta": "jumelles"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 49,
+      "original": "ⵍ-ⴽⵓⵣⵉⵏⴰⵏⵙ",
+      "propuesta": "semi-remorque"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 50,
+      "original": "ⵍ-ⴽⵓⵣⵉⵏⴰⵏⵓⵏ",
+      "propuesta": "polo"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 51,
+      "original": "ⵍ-ⴽⵓⵣⵉⵏⴰⵏⵙⵏⵜ",
+      "propuesta": "homard"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 52,
+      "original": "ⵍ-ⴱⵢⵓⵜⵏⴽ",
+      "propuesta": "koala"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 53,
+      "original": "ⵍ-ⴱⵢⵓⵜⵏⵙ",
+      "propuesta": "kayak"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 54,
+      "original": "ⵍ-ⴱⵢⵓⵜⵏⵓⵏ",
+      "propuesta": "café latte"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 55,
+      "original": "ⵍ-ⴱⵢⵓⵜⵏⵙⵏⵜ",
+      "propuesta": "limace"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 56,
+      "original": "ⵜⴰⵃⴰⵏⵓⵜⵏⴽ",
+      "propuesta": "ébéniste"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 57,
+      "original": "ⵜⴰⵃⴰⵏⵓⵜⵏⵙ",
+      "propuesta": "ⵜⴰⵖⴱⴰⵍⵓⵜ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 58,
+      "original": "ⵜⴰⵃⴰⵏⵓⵜⵏⵓⵏ",
+      "propuesta": "ⵍⵇⵚⵔ ⵏ ⵓⴳⵍⵍⵉⴷ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 59,
+      "original": "ⵜⴰⵃⴰⵏⵓⵜⵏⵙⵏⵜ",
+      "propuesta": "caramel"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 60,
+      "original": "ⴰⵖⵔⵓⵎⵏⴽ",
+      "propuesta": "cacao"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 61,
+      "original": "ⴰⵖⵔⵓⵎⵏⵙ",
+      "propuesta": "parapluie"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 62,
+      "original": "ⴰⵖⵔⵓⵎⵏⵓⵏ",
+      "propuesta": "triathlon"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 63,
+      "original": "ⴰⵖⵔⵓⵎⵏⵙⵏⵜ",
+      "propuesta": "renne"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 64,
+      "original": "ⵜⵉⴳⵍⴰⵢⵏⴽ",
+      "propuesta": "théâtre"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 65,
+      "original": "ⵜⵉⴳⵍⴰⵢⵏⵙ",
+      "propuesta": "bretelles"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 66,
+      "original": "ⵜⵉⴳⵍⴰⵢⵏⵓⵏ",
+      "propuesta": "séminaire"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 67,
+      "original": "ⵜⵉⴳⵍⴰⵢⵏⵙⵏⵜ",
+      "propuesta": "moto"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 68,
+      "original": "ⵣ-ⵣⴱⴷⴰⵏⴽ",
+      "propuesta": "serveur"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 69,
+      "original": "ⵣ-ⵣⴱⴷⴰⵏⵙ",
+      "propuesta": "ⵍⴰⵠⵓⴽⴰ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 70,
+      "original": "ⵣ-ⵣⴱⴷⴰⵏⵓⵏ",
+      "propuesta": "sonde spatiale"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 71,
+      "original": "ⵣ-ⵣⴱⴷⴰⵏⵙⵏⵜ",
+      "propuesta": "ⵍⵎⴻⵅⴷⴷⴰ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 72,
+      "original": "ⵍ-ⴼⵔⵎⴰⵊⵏⴽ",
+      "propuesta": "limonade"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 73,
+      "original": "ⵍ-ⴼⵔⵎⴰⵊⵏⵙ",
+      "propuesta": "université"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 74,
+      "original": "ⵍ-ⴼⵔⵎⴰⵊⵏⵓⵏ",
+      "propuesta": "roman graphique"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 75,
+      "original": "ⵍ-ⴼⵔⵎⴰⵊⵏⵙⵏⵜ",
+      "propuesta": "table de nuit"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 76,
+      "original": "ⵍ-ⵃⵍⵉⴱⵏⴽ",
+      "propuesta": "équerre"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 77,
+      "original": "ⵍ-ⵃⵍⵉⴱⵏⵙ",
+      "propuesta": "festival"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 78,
+      "original": "ⵍ-ⵃⵍⵉⴱⵏⵓⵏ",
+      "propuesta": "manette"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 79,
+      "original": "ⵍ-ⵃⵍⵉⴱⵏⵙⵏⵜ",
+      "propuesta": "code PIN"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 80,
+      "original": "ⴷⴰⵏⵓⵏⵏⴽ",
+      "propuesta": "SMS"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 81,
+      "original": "ⴷⴰⵏⵓⵏⵏⵙ",
+      "propuesta": "store"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 82,
+      "original": "ⴷⴰⵏⵓⵏⵏⵓⵏ",
+      "propuesta": "ⴱⵔⵉⵡⴰⵜ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 83,
+      "original": "ⴷⴰⵏⵓⵏⵏⵙⵏⵜ",
+      "propuesta": "agenda"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 84,
+      "original": "ⴰⵜⴰⵢⵏⴽ",
+      "propuesta": "fourchette"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 85,
+      "original": "ⴰⵜⴰⵢⵏⵙ",
+      "propuesta": "grotte"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 86,
+      "original": "ⴰⵜⴰⵢⵏⵓⵏ",
+      "propuesta": "ⵜⴰⵎⵖⵔⴰ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 87,
+      "original": "ⴰⵜⴰⵢⵏⵙⵏⵜ",
+      "propuesta": "baleine"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 88,
+      "original": "ⵍ-ⵇⵀⵡⴰⵏⴽ",
+      "propuesta": "orthodontiste"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 89,
+      "original": "ⵍ-ⵇⵀⵡⴰⵏⵙ",
+      "propuesta": "savane"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 90,
+      "original": "ⵍ-ⵇⵀⵡⴰⵏⵓⵏ",
+      "propuesta": "ⵍⵎⴰⵔⵃⴱⴰ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 91,
+      "original": "ⵍ-ⵇⵀⵡⴰⵏⵙⵏⵜ",
+      "propuesta": "encyclopédie"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 92,
+      "original": "ⵙ-ⵙⴽⴽⴰⵔⵏⴽ",
+      "propuesta": "certificat"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 93,
+      "original": "ⵙ-ⵙⴽⴽⴰⵔⵏⵙ",
+      "propuesta": "ⵙⴼⵏⵊ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 94,
+      "original": "ⵙ-ⵙⴽⴽⴰⵔⵏⵓⵏ",
+      "propuesta": "dinosaure"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 95,
+      "original": "ⵙ-ⵙⴽⴽⴰⵔⵏⵙⵏⵜ",
+      "propuesta": "robot aspirateur"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 96,
+      "original": "ⵣ-ⵣⵉⵜⵏⴽ",
+      "propuesta": "baignoire"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 97,
+      "original": "ⵣ-ⵣⵉⵜⵏⵙ",
+      "propuesta": "oasis"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 98,
+      "original": "ⵣ-ⵣⵉⵜⵏⵓⵏ",
+      "propuesta": "aurore boréale"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 99,
+      "original": "ⵣ-ⵣⵉⵜⵏⵙⵏⵜ",
+      "propuesta": "rhinocéros"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 100,
+      "original": "ⴽⴰⵡⴽⴰⵡⵏⴽ",
+      "propuesta": "ⵍⵅⴹⵔⴰ ⵎⵛⵡⵉⵢⴰ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 101,
+      "original": "ⴽⴰⵡⴽⴰⵡⵏⵙ",
+      "propuesta": "randonnée"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 102,
+      "original": "ⴽⴰⵡⴽⴰⵡⵏⵓⵏ",
+      "propuesta": "araignée"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 103,
+      "original": "ⴽⴰⵡⴽⴰⵡⵏⵙⵏⵜ",
+      "propuesta": "ⵍⵎⵉⴷⴰ ⵏ ⵓⵛⵛⵉ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 104,
+      "original": "ⵍ-ⵍⵓⵣⵏⴽ",
+      "propuesta": "tir à l'arc"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 105,
+      "original": "ⵍ-ⵍⵓⵣⵏⵙ",
+      "propuesta": "macaroni"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 106,
+      "original": "ⵍ-ⵍⵓⵣⵏⵓⵏ",
+      "propuesta": "ⵣⵣⴰⵊ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 107,
+      "original": "ⵍ-ⵍⵓⵣⵏⵙⵏⵜ",
+      "propuesta": "snowboard"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 108,
+      "original": "ⵍ-ⴱⵉⵙⴽⵡⵉⵏⴽ",
+      "propuesta": "aéroport"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 109,
+      "original": "ⵍ-ⴱⵉⵙⴽⵡⵉⵏⵙ",
+      "propuesta": "salle omnisports"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 110,
+      "original": "ⵍ-ⴱⵉⵙⴽⵡⵉⵏⵓⵏ",
+      "propuesta": "placard"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 111,
+      "original": "ⵍ-ⴱⵉⵙⴽⵡⵉⵏⵙⵏⵜ",
+      "propuesta": "devoir"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 112,
+      "original": "ⵛ-ⵛⴽⵍⴰⵜⵏⴽ",
+      "propuesta": "zombie"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 113,
+      "original": "ⵛ-ⵛⴽⵍⴰⵜⵏⵙ",
+      "propuesta": "parapharmacie"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 114,
+      "original": "ⵛ-ⵛⴽⵍⴰⵜⵏⵓⵏ",
+      "propuesta": "ⵙⵙⵓⵇ ⵏ ⵓⴱⵔⵉⴷ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 115,
+      "original": "ⵛ-ⵛⴽⵍⴰⵜⵏⵙⵏⵜ",
+      "propuesta": "héron"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 116,
+      "original": "ⵍ-ⵃⵍⵡⴰⵏⴽ",
+      "propuesta": "crème dessert"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 117,
+      "original": "ⵍ-ⵃⵍⵡⴰⵏⵙ",
+      "propuesta": "clarinette"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 118,
+      "original": "ⵍ-ⵃⵍⵡⴰⵏⵓⵏ",
+      "propuesta": "illustration"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 119,
+      "original": "ⵍ-ⵃⵍⵡⴰⵏⵙⵏⵜ",
+      "propuesta": "caméraman"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 120,
+      "original": "ⵍ-ⵎⵙⴽⴰⵏⴽ",
+      "propuesta": "lavabo"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 121,
+      "original": "ⵍ-ⵎⵙⴽⴰⵏⵙ",
+      "propuesta": "framboise"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 122,
+      "original": "ⵍ-ⵎⵙⴽⴰⵏⵓⵏ",
+      "propuesta": "ⵍⵄⵣⴰ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 123,
+      "original": "ⵍ-ⵎⵙⴽⴰⵏⵙⵏⵜ",
+      "propuesta": "pick-up"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 124,
+      "original": "ⵍ-ⵇⵔⵄⴰⵏⴽ",
+      "propuesta": "basket-ball"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 125,
+      "original": "ⵍ-ⵇⵔⵄⴰⵏⵙ",
+      "propuesta": "madeleine"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 126,
+      "original": "ⵍ-ⵇⵔⵄⴰⵏⵓⵏ",
+      "propuesta": "ⴱⵟⵟⴰ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 127,
+      "original": "ⵍ-ⵇⵔⵄⴰⵏⵙⵏⵜ",
+      "propuesta": "langoustine"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 128,
+      "original": "ⵍ-ⵎⵓⵏⴰⴹⴰⵏⴽ",
+      "propuesta": "tigre"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 129,
+      "original": "ⵍ-ⵎⵓⵏⴰⴹⴰⵏⵙ",
+      "propuesta": "ⴰⵙⴹⴹⵉⴼ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 130,
+      "original": "ⵍ-ⵎⵓⵏⴰⴹⴰⵏⵓⵏ",
+      "propuesta": "complexe sportif"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 131,
+      "original": "ⵍ-ⵎⵓⵏⴰⴹⴰⵏⵙⵏⵜ",
+      "propuesta": "iceberg"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 132,
+      "original": "ⵙ-ⵙⴰⴱⵓⵏⵏⴽ",
+      "propuesta": "remise des prix"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 133,
+      "original": "ⵙ-ⵙⴰⴱⵓⵏⵏⵙ",
+      "propuesta": "jus d'amande"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 134,
+      "original": "ⵙ-ⵙⴰⴱⵓⵏⵏⵓⵏ",
+      "propuesta": "givre"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 135,
+      "original": "ⵙ-ⵙⴰⴱⵓⵏⵏⵙⵏⵜ",
+      "propuesta": "tuyau d'arrosage"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 136,
+      "original": "ⵛ-ⵛⴰⵎⵒⵡⴰⵏⵏⴽ",
+      "propuesta": "ⵃⵣⵉⵢⵔ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 137,
+      "original": "ⵛ-ⵛⴰⵎⵒⵡⴰⵏⵏⵙ",
+      "propuesta": "moufle"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 138,
+      "original": "ⵛ-ⵛⴰⵎⵒⵡⴰⵏⵏⵓⵏ",
+      "propuesta": "ukulélé"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 139,
+      "original": "ⵛ-ⵛⴰⵎⵒⵡⴰⵏⵏⵙⵏⵜ",
+      "propuesta": "hot-dog"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 140,
+      "original": "ⵜ-ⵜⵉⴷⵏⴽ",
+      "propuesta": "sorbet"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 141,
+      "original": "ⵜ-ⵜⵉⴷⵏⵙ",
+      "propuesta": "buffle"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 142,
+      "original": "ⵜ-ⵜⵉⴷⵏⵓⵏ",
+      "propuesta": "lacrosse"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 143,
+      "original": "ⵜ-ⵜⵉⴷⵏⵙⵏⵜ",
+      "propuesta": "termite"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 144,
+      "original": "ⵊⴰⵠⵉⵍⵏⴽ",
+      "propuesta": "micro-ondes"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 145,
+      "original": "ⵊⴰⵠⵉⵍⵏⵙ",
+      "propuesta": "clinique"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 146,
+      "original": "ⵊⴰⵠⵉⵍⵏⵓⵏ",
+      "propuesta": "auberge"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 147,
+      "original": "ⵊⴰⵠⵉⵍⵏⵙⵏⵜ",
+      "propuesta": "électroaimant"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 148,
+      "original": "ⵔⵔⴰⵣⵡⴰⵔⵏⴽ",
+      "propuesta": "scanner"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 149,
+      "original": "ⵔⵔⴰⵣⵡⴰⵔⵏⵙ",
+      "propuesta": "camomille"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 150,
+      "original": "ⵔⵔⴰⵣⵡⴰⵔⵏⵓⵏ",
+      "propuesta": "péninsule"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 151,
+      "original": "ⵔⵔⴰⵣⵡⴰⵔⵏⵙⵏⵜ",
+      "propuesta": "ⵃⵍⵍⵓⴼ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 152,
+      "original": "ⴷⵓⵏⵜⵉⴼⵔⵉⵙⵏⴽ",
+      "propuesta": "dinde"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 153,
+      "original": "ⴷⵓⵏⵜⵉⴼⵔⵉⵙⵏⵙ",
+      "propuesta": "ⴰⴼⵍⵍⴰⵃ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 154,
+      "original": "ⴷⵓⵏⵜⵉⴼⵔⵉⵙⵏⵓⵏ",
+      "propuesta": "zèbre"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 155,
+      "original": "ⴷⵓⵏⵜⵉⴼⵔⵉⵙⵏⵙⵏⵜ",
+      "propuesta": "taekwondo"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 156,
+      "original": "ⴰⴼⵓⵍⵍⵓⵙⵏⴽ",
+      "propuesta": "avocat"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 157,
+      "original": "ⴰⴼⵓⵍⵍⵓⵙⵏⵙ",
+      "propuesta": "mangue"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 158,
+      "original": "ⴰⴼⵓⵍⵍⵓⵙⵏⵓⵏ",
+      "propuesta": "observatoire"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 159,
+      "original": "ⴰⴼⵓⵍⵍⵓⵙⵏⵙⵏⵜ",
+      "propuesta": "lanterne"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 160,
+      "original": "ⵜⴰⴼⵓⵏⴰⵙⵜⵏⴽ",
+      "propuesta": "stylo"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 161,
+      "original": "ⵜⴰⴼⵓⵏⴰⵙⵜⵏⵙ",
+      "propuesta": "lave-vaisselle"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 162,
+      "original": "ⵜⴰⴼⵓⵏⴰⵙⵜⵏⵓⵏ",
+      "propuesta": "ⴷⴰⵏⵓⵏ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 163,
+      "original": "ⵜⴰⴼⵓⵏⴰⵙⵜⵏⵙⵏⵜ",
+      "propuesta": "ⴰⵖⵉⵍⴰⵙ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 164,
+      "original": "ⴰⵖⵢⵓⵍⵏⴽ",
+      "propuesta": "magazine"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 165,
+      "original": "ⴰⵖⵢⵓⵍⵏⵙ",
+      "propuesta": "ⴰⵡⵜⵓⵍ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 166,
+      "original": "ⴰⵖⵢⵓⵍⵏⵓⵏ",
+      "propuesta": "citron vert"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 167,
+      "original": "ⴰⵖⵢⵓⵍⵏⵙⵏⵜ",
+      "propuesta": "jus d'orange"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 168,
+      "original": "ⵉⵙⵍⵎⴰⵏⵏⴽ",
+      "propuesta": "tempête"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 169,
+      "original": "ⵉⵙⵍⵎⴰⵏⵏⵙ",
+      "propuesta": "perruche"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 170,
+      "original": "ⵉⵙⵍⵎⴰⵏⵏⵓⵏ",
+      "propuesta": "scarabée"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 171,
+      "original": "ⵉⵙⵍⵎⴰⵏⵏⵙⵏⵜ",
+      "propuesta": "ⵜⴰⴼⵓⴽⵜ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 172,
+      "original": "ⵉⴼⵓⵍⵍⵓⵙⵏⵏⴽ",
+      "propuesta": "ⵜⵉⴼⵉⵔⵙⵜ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 173,
+      "original": "ⵉⴼⵓⵍⵍⵓⵙⵏⵏⵙ",
+      "propuesta": "boussole"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 174,
+      "original": "ⵉⴼⵓⵍⵍⵓⵙⵏⵏⵓⵏ",
+      "propuesta": "libellule"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 175,
+      "original": "ⵉⴼⵓⵍⵍⵓⵙⵏⵏⵙⵏⵜ",
+      "propuesta": "infirmier"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 176,
+      "original": "ⵅⵉⵣⵣⵓⵏⴽ",
+      "propuesta": "anémone"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 177,
+      "original": "ⵅⵉⵣⵣⵓⵏⵙ",
+      "propuesta": "palourde"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 178,
+      "original": "ⵅⵉⵣⵣⵓⵏⵓⵏ",
+      "propuesta": "ⵜⴰⴷⴷⵍⵍⴰⵃⵜ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 179,
+      "original": "ⵅⵉⵣⵣⵓⵏⵙⵏⵜ",
+      "propuesta": "disque dur"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 180,
+      "original": "ⴱⴰⵟⴰⵟⴰⵏⴽ",
+      "propuesta": "supermarché"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 181,
+      "original": "ⴱⴰⵟⴰⵟⴰⵏⵙ",
+      "propuesta": "dictaphone"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 182,
+      "original": "ⴱⴰⵟⴰⵟⴰⵏⵓⵏ",
+      "propuesta": "télescope"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 183,
+      "original": "ⴱⴰⵟⴰⵟⴰⵏⵙⵏⵜ",
+      "propuesta": "confiture"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 184,
+      "original": "ⵜⵉⴼⵍⴼⵉⵍⵜⵏⴽ",
+      "propuesta": "valise"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 185,
+      "original": "ⵜⵉⴼⵍⴼⵉⵍⵜⵏⵙ",
+      "propuesta": "espresso"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 186,
+      "original": "ⵜⵉⴼⵍⴼⵉⵍⵜⵏⵓⵏ",
+      "propuesta": "rollers"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 187,
+      "original": "ⵜⵉⴼⵍⴼⵉⵍⵜⵏⵙⵏⵜ",
+      "propuesta": "ⵜⴰⵡⵔⵉⵔⵜ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 188,
+      "original": "ⴰⵣⴰⵍⵉⵎⵏⴽ",
+      "propuesta": "ⵉⵣⵉ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 189,
+      "original": "ⴰⵣⴰⵍⵉⵎⵏⵙ",
+      "propuesta": "montre connectée"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 190,
+      "original": "ⴰⵣⴰⵍⵉⵎⵏⵓⵏ",
+      "propuesta": "hibou"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 191,
+      "original": "ⴰⵣⴰⵍⵉⵎⵏⵙⵏⵜ",
+      "propuesta": "galerie"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 192,
+      "original": "ⵜ-ⵜⵓⵎⴰⵏⴽ",
+      "propuesta": "mandarine"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 193,
+      "original": "ⵜ-ⵜⵓⵎⴰⵏⵙ",
+      "propuesta": "plongée"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 194,
+      "original": "ⵜ-ⵜⵓⵎⴰⵏⵓⵏ",
+      "propuesta": "satellite"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 195,
+      "original": "ⵜ-ⵜⵓⵎⴰⵏⵙⵏⵜ",
+      "propuesta": "ⵔⴰⵙ ⵍⵄⴰⵎ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 196,
+      "original": "ⵎⴰⵟⵉⵛⴰⵏⴽ",
+      "propuesta": "congélateur"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 197,
+      "original": "ⵎⴰⵟⵉⵛⴰⵏⵙ",
+      "propuesta": "ⵉⵙⵉⴳⵏⵡ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 198,
+      "original": "ⵎⴰⵟⵉⵛⴰⵏⵓⵏ",
+      "propuesta": "ⴰⴳⵔⵉⵙ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 199,
+      "original": "ⵎⴰⵟⵉⵛⴰⵏⵙⵏⵜ",
+      "propuesta": "ⵉⵍⴻⵍ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 200,
+      "original": "ⵊⵍⴱⴰⵏⴰⵏⴽ",
+      "propuesta": "comédie musicale"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 201,
+      "original": "ⵊⵍⴱⴰⵏⴰⵏⵙ",
+      "propuesta": "tablette"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 202,
+      "original": "ⵊⵍⴱⴰⵏⴰⵏⵓⵏ",
+      "propuesta": "ours brun"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 203,
+      "original": "ⵊⵍⴱⴰⵏⴰⵏⵙⵏⵜ",
+      "propuesta": "risotto"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 204,
+      "original": "ⵍⵍⵓⴱⵢⴰⵏⴽ",
+      "propuesta": "cocotier"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 205,
+      "original": "ⵍⵍⵓⴱⵢⴰⵏⵙ",
+      "propuesta": "toast"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 206,
+      "original": "ⵍⵍⵓⴱⵢⴰⵏⵓⵏ",
+      "propuesta": "pâtisserie"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 207,
+      "original": "ⵍⵍⵓⴱⵢⴰⵏⵙⵏⵜ",
+      "propuesta": "pâtissier"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 208,
+      "original": "ⵍ-ⵇⵓⵇⵏⴽ",
+      "propuesta": "ours polaire"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 209,
+      "original": "ⵍ-ⵇⵓⵇⵏⵙ",
+      "propuesta": "moniteur"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 210,
+      "original": "ⵍ-ⵇⵓⵇⵏⵓⵏ",
+      "propuesta": "jeans"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 211,
+      "original": "ⵍ-ⵇⵓⵇⵏⵙⵏⵜ",
+      "propuesta": "zone humide"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 212,
+      "original": "ⵍ-ⴼⵊⵍⵏⴽ",
+      "propuesta": "jardin"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 213,
+      "original": "ⵍ-ⴼⵊⵍⵏⵙ",
+      "propuesta": "patate douce"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 214,
+      "original": "ⵍ-ⴼⵊⵍⵏⵓⵏ",
+      "propuesta": "ⵜⴰⵅⴰⵜⴰⵎⵜ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 215,
+      "original": "ⵍ-ⴼⵊⵍⵏⵙⵏⵜ",
+      "propuesta": "ⵜⴰⵖⵙⴰⵢⵜ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 216,
+      "original": "ⵙ-ⵙⵍⴰⵡⵉⵏⴽ",
+      "propuesta": "ⴰⵎⵢⴰⵔⵓ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 217,
+      "original": "ⵙ-ⵙⵍⴰⵡⵉⵏⵙ",
+      "propuesta": "ⵓⵛⵛⵏ ⵏ ⵍⵖⴰⴱⵜ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 218,
+      "original": "ⵙ-ⵙⵍⴰⵡⵉⵏⵓⵏ",
+      "propuesta": "poisson-globe"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 219,
+      "original": "ⵙ-ⵙⵍⴰⵡⵉⵏⵙⵏⵜ",
+      "propuesta": "clavier"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 220,
+      "original": "ⵜⴰⵖⵙⴰⵢⵜⵏⴽ",
+      "propuesta": "macareux"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 221,
+      "original": "ⵜⴰⵖⵙⴰⵢⵜⵏⵙ",
+      "propuesta": "sapin"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 222,
+      "original": "ⵜⴰⵖⵙⴰⵢⵜⵏⵓⵏ",
+      "propuesta": "sculpteur"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 223,
+      "original": "ⵜⴰⵖⵙⴰⵢⵜⵏⵙⵏⵜ",
+      "propuesta": "explorateur"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 224,
+      "original": "ⵍ-ⵍⵉⵎⵓⵏⵏⴽ",
+      "propuesta": "projecteur"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 225,
+      "original": "ⵍ-ⵍⵉⵎⵓⵏⵏⵙ",
+      "propuesta": "calzone"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 226,
+      "original": "ⵍ-ⵍⵉⵎⵓⵏⵏⵓⵏ",
+      "propuesta": "ⵉⵜⵔⵉ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 227,
+      "original": "ⵍ-ⵍⵉⵎⵓⵏⵏⵙⵏⵜ",
+      "propuesta": "ⵍⴰⵏⴰⵏⴰⵙ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 228,
+      "original": "ⵜ-ⵜⴼⴰⵃⵏⴽ",
+      "propuesta": "piscine"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 229,
+      "original": "ⵜ-ⵜⴼⴰⵃⵏⵙ",
+      "propuesta": "avenue"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 230,
+      "original": "ⵜ-ⵜⴼⴰⵃⵏⵓⵏ",
+      "propuesta": "détective"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 231,
+      "original": "ⵜ-ⵜⴼⴰⵃⵏⵙⵏⵜ",
+      "propuesta": "ⵍⵅⵍⴰ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 232,
+      "original": "ⵍ-ⴱⴰⵏⴰⵏⵏⴽ",
+      "propuesta": "ⴰⵏⴻⵍⵎⴰⴷ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 233,
+      "original": "ⵍ-ⴱⴰⵏⴰⵏⵏⵙ",
+      "propuesta": "ⵍⴱⴰⴱ ⴰⵎⵇⵇⵔⴰⵏ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 234,
+      "original": "ⵍ-ⴱⴰⵏⴰⵏⵏⵓⵏ",
+      "propuesta": "embarcadère"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 235,
+      "original": "ⵍ-ⴱⴰⵏⴰⵏⵏⵙⵏⵜ",
+      "propuesta": "tique"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 236,
+      "original": "ⵍ-ⵅⵓⵅⵏⴽ",
+      "propuesta": "calamar"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 237,
+      "original": "ⵍ-ⵅⵓⵅⵏⵙ",
+      "propuesta": "collier"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 238,
+      "original": "ⵍ-ⵅⵓⵅⵏⵓⵏ",
+      "propuesta": "ⵣⵣⴱⴷⴰ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 239,
+      "original": "ⵍ-ⵅⵓⵅⵏⵙⵏⵜ",
+      "propuesta": "ⴰⵙⵟⵟⴰ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 240,
+      "original": "ⵍ-ⴼⵔⵉⵣⵏⴽ",
+      "propuesta": "tapis de souris"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 241,
+      "original": "ⵍ-ⴼⵔⵉⵣⵏⵙ",
+      "propuesta": "repos"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 242,
+      "original": "ⵍ-ⴼⵔⵉⵣⵏⵓⵏ",
+      "propuesta": "rapporteur"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 243,
+      "original": "ⵍ-ⴼⵔⵉⵣⵏⵙⵏⵜ",
+      "propuesta": "chronomètre"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 244,
+      "original": "ⵜ-ⵜⵓⵜⵏⴽ",
+      "propuesta": "café"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 245,
+      "original": "ⵜ-ⵜⵓⵜⵏⵙ",
+      "propuesta": "autoportrait"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 246,
+      "original": "ⵜ-ⵜⵓⵜⵏⵓⵏ",
+      "propuesta": "empereur"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 247,
+      "original": "ⵜ-ⵜⵓⵜⵏⵙⵏⵜ",
+      "propuesta": "ⴰⴳⴻⵍⵎⴰⵎ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 248,
+      "original": "ⵍ-ⴱⵔⵇⵓⵇⵏⴽ",
+      "propuesta": "chêne vert"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 249,
+      "original": "ⵍ-ⴱⵔⵇⵓⵇⵏⵙ",
+      "propuesta": "extraterrestre"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 250,
+      "original": "ⵍ-ⴱⵔⵇⵓⵇⵏⵓⵏ",
+      "propuesta": "tulipe"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 251,
+      "original": "ⵍ-ⴱⵔⵇⵓⵇⵏⵙⵏⵜ",
+      "propuesta": "marqueur"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 252,
+      "original": "ⵍ-ⵎⵛⵎⴰⵛⵏⴽ",
+      "propuesta": "modem"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 253,
+      "original": "ⵍ-ⵎⵛⵎⴰⵛⵏⵙ",
+      "propuesta": "football américain"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 254,
+      "original": "ⵍ-ⵎⵛⵎⴰⵛⵏⵓⵏ",
+      "propuesta": "couverture"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 255,
+      "original": "ⵍ-ⵎⵛⵎⴰⵛⵏⵙⵏⵜ",
+      "propuesta": "chorizo"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 256,
+      "original": "ⵍⴰⵏⴰⵏⴰⵙⵏⴽ",
+      "propuesta": "thon"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 257,
+      "original": "ⵍⴰⵏⴰⵏⴰⵙⵏⵙ",
+      "propuesta": "anchois"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 258,
+      "original": "ⵍⴰⵏⴰⵏⴰⵙⵏⵓⵏ",
+      "propuesta": "ⵟⴰⵏⵊⵔⴰ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 259,
+      "original": "ⵍⴰⵏⴰⵏⴰⵙⵏⵙⵏⵜ",
+      "propuesta": "jeune pousse"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 260,
+      "original": "ⵍⴰⵠⵓⴽⴰⵏⴽ",
+      "propuesta": "fauteuil"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 261,
+      "original": "ⵍⴰⵠⵓⴽⴰⵏⵙ",
+      "propuesta": "casquette"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 262,
+      "original": "ⵍⴰⵠⵓⴽⴰⵏⵓⵏ",
+      "propuesta": "soupe"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 263,
+      "original": "ⵍⴰⵠⵓⴽⴰⵏⵙⵏⵜ",
+      "propuesta": "navire"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 264,
+      "original": "ⵍ-ⵎⵉⵣⴰⵏⵏⴽ",
+      "propuesta": "méchant"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 265,
+      "original": "ⵍ-ⵎⵉⵣⴰⵏⵏⵙ",
+      "propuesta": "windsurf"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 266,
+      "original": "ⵍ-ⵎⵉⵣⴰⵏⵏⵓⵏ",
+      "propuesta": "sashimi"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 267,
+      "original": "ⵍ-ⵎⵉⵣⴰⵏⵏⵙⵏⵜ",
+      "propuesta": "ⴰⴽⵓⵔⵙⵉ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 268,
+      "original": "ⴽⵙⵡⴰⵏⴽ",
+      "propuesta": "burrito"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 269,
+      "original": "ⴽⵙⵡⴰⵏⵙ",
+      "propuesta": "tarte"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 270,
+      "original": "ⴽⵙⵡⴰⵏⵓⵏ",
+      "propuesta": "inDrive"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 271,
+      "original": "ⴽⵙⵡⴰⵏⵙⵏⵜ",
+      "propuesta": "funiculaire"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 272,
+      "original": "ⵊⵍⵍⴰⴱⴰⵏⴽ",
+      "propuesta": "cintre"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 273,
+      "original": "ⵊⵍⵍⴰⴱⴰⵏⵙ",
+      "propuesta": "padel"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 274,
+      "original": "ⵊⵍⵍⴰⴱⴰⵏⵓⵏ",
+      "propuesta": "baromètre"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 275,
+      "original": "ⵊⵍⵍⴰⴱⴰⵏⵙⵏⵜ",
+      "propuesta": "bijou"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 276,
+      "original": "ⵙⴱⵔⴷⵉⵍⴰⵏⴽ",
+      "propuesta": "raie"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 277,
+      "original": "ⵙⴱⵔⴷⵉⵍⴰⵏⵙ",
+      "propuesta": "ⵜⵉⴼⵍⴼⵉⵍⵜ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 278,
+      "original": "ⵙⴱⵔⴷⵉⵍⴰⵏⵓⵏ",
+      "propuesta": "ginger ale"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 279,
+      "original": "ⵙⴱⵔⴷⵉⵍⴰⵏⵙⵏⵜ",
+      "propuesta": "œufs brouillés"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 280,
+      "original": "ⵙⴱⴱⴰⵜⵏⴽ",
+      "propuesta": "crocodile"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 281,
+      "original": "ⵙⴱⴱⴰⵜⵏⵙ",
+      "propuesta": "pelleteuse"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 282,
+      "original": "ⵙⴱⴱⴰⵜⵏⵓⵏ",
+      "propuesta": "fougère"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 283,
+      "original": "ⵙⴱⴱⴰⵜⵏⵙⵏⵜ",
+      "propuesta": "métro"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 284,
+      "original": "ⵜ-ⵜⴰⴽⵙⵉⵏⴽ",
+      "propuesta": "saxophone"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 285,
+      "original": "ⵜ-ⵜⴰⴽⵙⵉⵏⵙ",
+      "propuesta": "cerise"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 286,
+      "original": "ⵜ-ⵜⴰⴽⵙⵉⵏⵓⵏ",
+      "propuesta": "ⵜⵉⵖⵙⵉ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 287,
+      "original": "ⵜ-ⵜⴰⴽⵙⵉⵏⵙⵏⵜ",
+      "propuesta": "catamaran"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 288,
+      "original": "ⵔ-ⵔⵡⵉⴷⴰⵏⴽ",
+      "propuesta": "balcon"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 289,
+      "original": "ⵔ-ⵔⵡⵉⴷⴰⵏⵙ",
+      "propuesta": "jupe"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 290,
+      "original": "ⵔ-ⵔⵡⵉⴷⴰⵏⵓⵏ",
+      "propuesta": "biologiste"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 291,
+      "original": "ⵔ-ⵔⵡⵉⴷⴰⵏⵙⵏⵜ",
+      "propuesta": "ⵓⵔⴰⵔ ⵏ ⵍⵎⵉⴷⴰ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 292,
+      "original": "ⵜⴰⴱⵔⴰⵜⵏⴽ",
+      "propuesta": "violoncelle"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 293,
+      "original": "ⵜⴰⴱⵔⴰⵜⵏⵙ",
+      "propuesta": "geyser"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 294,
+      "original": "ⵜⴰⴱⵔⴰⵜⵏⵓⵏ",
+      "propuesta": "ⵍⵇⵔⵄⴰ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 295,
+      "original": "ⵜⴰⴱⵔⴰⵜⵏⵙⵏⵜ",
+      "propuesta": "ⵙⴱⵔⴷⵉⵍⴰ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 296,
+      "original": "ⵊⵡⴰⵏⴽ",
+      "propuesta": "aquarium"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 297,
+      "original": "ⵊⵡⴰⵏⵙ",
+      "propuesta": "ⵓⵛⵛⵏ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 298,
+      "original": "ⵊⵡⴰⵏⵓⵏ",
+      "propuesta": "sandale"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorSimilares",
+      "indice": 299,
+      "original": "ⵊⵡⴰⵏⵙⵏⵜ",
+      "propuesta": "milkshake"
     }
   ],
   "siguiente": [
-    "ios",
-    "impostorSimilares",
+    "non_ios",
+    "rules",
     0
   ],
   "paresImpostor": [
