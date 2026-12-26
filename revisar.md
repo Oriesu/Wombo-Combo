@@ -274,6 +274,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           133
         ]
+      ],
+      "preferencias": [
+        [
+          0,
+          145
+        ]
       ]
     },
     "non_ios": {}
@@ -572,11 +578,179 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 124,
       "original": "谁最有可能为了更好的成绩和老师上床？",
       "propuesta": "谁最有可能为了更高的成绩和大学老师上床？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "preferencias",
+      "indice": 2,
+      "original": "你宁愿从一个长满毛的肚脐眼喝一 shot，还是和一个完全没牙的人舌吻？",
+      "propuesta": "你宁愿从一个长满毛的肚脐眼喝一小杯烈酒，还是和一个完全没牙的人舌吻？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "preferencias",
+      "indice": 20,
+      "original": "你宁愿自己拿到25万令吉／7.5万新元，还是最好的朋友拿到你那笔钱的20倍？",
+      "propuesta": "你宁愿自己赢得12万令吉／8.4万新元，还是最好的朋友赢得240万令吉／168万新元？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "preferencias",
+      "indice": 24,
+      "original": "你宁愿重考所有中学考试，还是从第一天重新读最后一个学年？",
+      "propuesta": "你宁愿重考所有中学考试，还是从第一天重新经历疫情封控？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "preferencias",
+      "indice": 53,
+      "original": "你愿意在十分钟内睡八个小时，但醒来时大喊“我是烤面包机！”接下来的三十分钟不间断，或者永远不需要睡觉，但每天必须像人体模特一样躺两个小时？",
+      "propuesta": "你宁愿十分钟就睡够八小时，但每次醒来都连续半小时大喊‘我是烤面包机！’，还是永远不用睡觉，但每天必须像人体模特一样一动不动地站满两小时？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "preferencias",
+      "indice": 54,
+      "original": "能够随时隐身，但你的衣服仍然可见，或者能够穿过墙壁，但这样做时会发出警报？",
+      "propuesta": "你宁愿随时隐身但衣服还是看得见，还是能穿墙却每次都会触发警报？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "preferencias",
+      "indice": 55,
+      "original": "每天能够让时间倒退 5 分钟，但接下来的 24 小时里会有一只鸡追着你，或者每天能够让时间停止 5 分钟，但这样做却让你的头发光秃秃的？",
+      "propuesta": "你宁愿每天让时间倒退5分钟，却在接下来的24小时被一只母鸡追着跑，还是每天让时间停止5分钟，却每次都掉光全身的毛？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "preferencias",
+      "indice": 56,
+      "original": "能够飞行，但只能以人行走的速度，或者能够瞬移，但总是打扮成鸡？",
+      "propuesta": "你宁愿能飞但只能飞得像走路一样慢，还是能瞬移却每次都穿着鸡的服装出现？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "preferencias",
+      "indice": 57,
+      "original": "每次你进入房间时都会播放马戏音乐，或者每次你离开时在场的每个人都会如释重负地鼓掌？",
+      "propuesta": "你宁愿每次进房间都响起马戏团音乐，还是每次离开时在场的人都如释重负地鼓掌？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "preferencias",
+      "indice": 58,
+      "original": "每次你打喷嚏的时候你的裤子都会掉下来，或者每次你打哈欠的时候你都会像山羊一样尖叫？",
+      "propuesta": "你宁愿每次打喷嚏裤子都掉下来，还是每次打哈欠都像山羊一样尖叫？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "preferencias",
+      "indice": 59,
+      "original": "你宁愿每次支持的球队进球，离你最近的人都狠狠打你一下，还是你最大的体育死敌赢下所有重要赛事？",
+      "propuesta": "你宁愿马来西亚或新加坡国家队每进一球，离你最近的人就狠狠扇你一巴掌，还是生活在 Messi 生在法国、法国赢了2022年世界杯的世界里？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "preferencias",
+      "indice": 64,
+      "original": "你宁愿住在由极端宗教政府统治的地方，还是你最喜欢的球队以后永远拿不到大赛冠军？",
+      "propuesta": "你宁愿国家下一任领导人是宗教极端主义者，还是自己的国家足球队再也进不了世界杯？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "preferencias",
+      "indice": 68,
+      "original": "你宁愿一家著名博物馆办展览公开你完整情史，还是在垃圾车里睡一个月？",
+      "propuesta": "你宁愿马来西亚国家美术馆或新加坡国家美术馆举办一场展览，公开你完整的情史，还是在垃圾车里睡一个月？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "preferencias",
+      "indice": 74,
+      "original": "所有的小孩子都指着你哭，或者所有的老人都误认为你欠他们钱？",
+      "propuesta": "你宁愿所有小孩子一看到你就指着你哭，还是所有老人都误以为你欠他们钱？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "preferencias",
+      "indice": 79,
+      "original": "你宁愿新老板是恨死你的前任，还是学生时代被你欺负过、现在也恨死你的人？",
+      "propuesta": "你宁愿新老板是恨你入骨的前任，还是曾被你校园霸凌、现在也恨你入骨的人？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "preferencias",
+      "indice": 85,
+      "original": "你宁愿伴侣保留前任名字的纹身、死都不洗掉，还是疯狂逼你纹上他的名字？",
+      "propuesta": "你宁愿伴侣纹着前任的名字死都不洗掉，还是执着地要求你纹上伴侣的名字？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "preferencias",
+      "indice": 87,
+      "original": "你愿意让自己的影子一天三次杀死你，还是自己承受睾丸扭转的痛苦？",
+      "propuesta": "你宁愿自己的影子每天试图杀死你3次，还是经历睾丸扭转？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "preferencias",
+      "indice": 89,
+      "original": "你宁愿一个姻亲恨你恨到骨子里，还是对你超级有性吸引力而且完全不掩饰？",
+      "propuesta": "你宁愿对象的爸爸或妈妈恨你入骨，还是明显馋你的身子？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "preferencias",
+      "indice": 94,
+      "original": "你宁愿和隔壁邻居约会——长得一般但会冲凉又有车——还是每次见真爱都要搭半天公共交通？",
+      "propuesta": "你宁愿和长相一般但会冲凉、有车的邻居谈恋爱，还是每次见真爱都要搭两趟巴士、一次地铁和一次火车？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "preferencias",
+      "indice": 108,
+      "original": "你宁愿在美国中西部一个由民主党执政的州当一个快乐的无家可归者，还是成为自杀前两年的 Hitler？",
+      "propuesta": "你宁愿在大城市里当一个快乐的无家可归者，还是成为自杀前两年的 Hitler？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "preferencias",
+      "indice": 117,
+      "original": "你宁愿在阴茎上纹身，还是纹上前任的名字？",
+      "propuesta": "你宁愿纹一个丁丁图案，还是纹上前任的名字？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "preferencias",
+      "indice": 123,
+      "original": "必须仅通过发明的谚语进行交流，还是所有的谈话都以荒谬的道德结束？",
+      "propuesta": "你宁愿只能用自己编的谚语和人交流，还是每次聊天都必须以一个荒唐的寓意收尾？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "preferencias",
+      "indice": 125,
+      "original": "睡觉时必须枕着始终温暖的枕头，还是必须用淋浴喷头洗澡，而在肥皂清洗时却会侮辱您？",
+      "propuesta": "你宁愿睡觉时枕头永远热乎乎的，还是洗澡时花洒会在你抹沐浴露的时候一直骂你？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "preferencias",
+      "indice": 128,
+      "original": "每次面试时都必须穿着恐龙服装，或者装扮成小丑出席每次婚礼？",
+      "propuesta": "你宁愿每次求职面试都穿恐龙服，还是每次参加婚礼都打扮成小丑？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "preferencias",
+      "indice": 129,
+      "original": "你宁愿一只巨型甲虫永远像月亮一样绕着你转，还是每次出门都必须从马的肛门里拿出家门钥匙？",
+      "propuesta": "你宁愿一只熊蜂像月亮一样一直绕着你转，还是每次出门都得从马的肛门里掏出家门钥匙？"
     }
   ],
   "siguiente": [
     "ios",
-    "preferencias",
+    "verdades",
     0
   ]
 }
