@@ -284,6 +284,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           177
         ]
+      ],
+      "retos": [
+        [
+          0,
+          99
+        ]
       ]
     },
     "non_ios": {}
@@ -2710,12 +2716,243 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 177,
       "original": "Uyabuka i-porn?",
       "propuesta": "Uyabuka izithombe zocansi?"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 1,
+      "original": "---- ukhetha indawo bese ---- ukhetha i-position. Hlala lapho kuleyo position umzuliswano owodwa, ugqokiswe futhi uhlotshiswe ngendlela abanye abakhetha ngayo",
+      "propuesta": "---- ukhetha indawo bese ---- ukhetha indlela yokuma noma yokuhlala. Hlala kuleyo ndawo nakuleso simo umzuliswano owodwa, ugqokiswe futhi uhlotshiswe ngendlela ekhethwa abanye abadlali"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 3,
+      "original": "Wena no---- yimani nifulathelene nenze sengathi nenza i-phone sex. Iqembu kufanele lihlulele indlela enikwenze ngayo",
+      "propuesta": "Wena no---- yimani nifulathelene nenze sengathi nenza ucansi ngocingo. Iqembu lihlole indlela enikwenze ngayo"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 4,
+      "original": "----, ---- no---- ngamunye akushaye nge-slap eyodwa",
+      "propuesta": "----, ---- no---- ngamunye akushaye ngempama eyodwa"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 6,
+      "original": "----, ----, ----, ---- no---- ngamunye uthola into edliwayo. Kufanele udle noma uphuze i-mixture yokugcina",
+      "propuesta": "----, ----, ----, ---- no---- ngamunye athole into edliwayo. Kufanele udle noma uphuze ingxube yezinto abazitholile"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 9,
+      "original": "Qagela umbala we-underwear yomdlali ngamunye. Kufanele bakukhombise ukuze uhlole",
+      "propuesta": "Qagela umbala wezingubo zangaphansi zomdlali ngamunye. Kufanele bakukhombise ukuze uhlole"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 10,
+      "original": "Qagela i-shoe size yomdlali ngamunye. Gqoka izicathulo zomuntu owenze iphutha elikhulu kakhulu ngosayizi wakhe",
+      "propuesta": "Qagela usayizi wezicathulo zomdlali ngamunye. Gqoka ezomuntu ophambuke kakhulu ekuqageleni usayizi wakhe"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 21,
+      "original": "Phuza ingilazi encane ye-vinegar",
+      "propuesta": "Phuza ingilazi encane kaviniga"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 28,
+      "original": "Wonke umdlali ukhetha igama elilodwa. Thumela umuntu i-message enawo wonke lawo magama",
+      "propuesta": "Wonke umdlali ukhetha igama elilodwa. Thumela umuntu umlayezo onawo wonke lawo magama"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 30,
+      "original": "Bonke abanye abadlali bakushaya nge-slap eyodwa kunoma iyiphi ingxenye yomzimba abayikhethayo noma benze i-squat eyodwa ngomdlali ngamunye",
+      "propuesta": "Bonke abanye abadlali bakushaya ngempama eyodwa kunoma iyiphi ingxenye yomzimba abayikhethayo, noma wena wenze i-squat eyodwa ngomunye nomunye wabo"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 32,
+      "original": "Shintsha i-profile photo yakho kwi-messaging app oyisebenzisa kakhulu ubusuku bonke ibe yileyo ekhethwa abanye abadlali",
+      "propuesta": "Shintsha isithombe sakho sephrofayela ku-WhatsApp ubusuku bonke sibe yileso esikhethwa abanye abadlali"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 33,
+      "original": "Cula i-chorus yengoma. Uma abanye abadlali bengayazi, hlala umile imizuliswano emi-2",
+      "propuesta": "Cula impinda yengoma. Uma abanye abadlali bengayazi, hlala umile imizuliswano emibili"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 37,
+      "original": "Comment-a u-'Damn, HOT' esithombeni sokuqala osibona ezinkundleni zokuxhumana",
+      "propuesta": "Bhala u-'Damn, HOT' esithombeni sokuqala osibona uma uvula i-Instagram"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 38,
+      "original": "Wildcard! Phonsa inselelo kunoma ubani eqenjini ukuba enze noma iyiphi inselelo oyikhethayo",
+      "propuesta": "Ikhadi elikhethekile! Phonsa inselelo kunoma ubani eqenjini ukuba enze noma iyiphi inselelo oyikhethayo"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 39,
+      "original": "Bona ukuthi mangaki ama-ice cube ongawafaka emlonyeni",
+      "propuesta": "Bona ukuthi zingaki izingcezu zeqhwa ongazifaka emlonyeni"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 42,
+      "original": "Njalo uma intombazane ifuna ukuya e-toilet, yithwale emhlane uye nayo uphinde uyibuyise",
+      "propuesta": "Njalo uma intombazane ifuna ukuya endlini yangasese, yithwale emhlane uye nayo uphinde uyibuyise"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 45,
+      "original": "Xoxela wonke umuntu nge-sexual experience yakho embi kakhulu",
+      "propuesta": "Xoxela wonke umuntu ngocansi olubi kakhulu owake waba nalo"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 48,
+      "original": "Xoxela wonke umuntu nge-wet dream yakho eyodwa",
+      "propuesta": "Xoxela wonke umuntu ngephupho locansi elakwenza waba manzi"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 54,
+      "original": "Hug-a wonke umdlali",
+      "propuesta": "Gona wonke umdlali"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 55,
+      "original": "Nikeza i-massage yemizuzwana engu-15 kumdlali wokuqala okhumula i-shirt. Uma kungekho okwenzayo, khumula eyakho",
+      "propuesta": "Hlikihla umzimba womdlali wokuqala okhumula isikibha imizuzwana engu-15. Uma kungekho okwenzayo, khumula esakho"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 59,
+      "original": "Like-a izithombe ezi-5 zomuntu wokuqala ongadumile ombona ezinkundleni zokuxhumana",
+      "propuesta": "Faka ama-like ezithombeni ezinhlanu zomuntu wokuqala ongadumile ombona ku-Instagram"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 60,
+      "original": "Qabula umuntu omncane kunabo bonke",
+      "propuesta": "Qabula umdlali omncane kunabo bonke abadlali abadala"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 65,
+      "original": "Memezela uthando lwakho kwi-private chat yakho yokuqala, kungabi umndeni noma group",
+      "propuesta": "Memezela uthando lwakho kumuntu wokuqala ohlwini lwezingxoxo zakho ze-WhatsApp, kungabi umndeni noma iqembu"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 67,
+      "original": "Vumela ---- apost-e i-story ku-akhawunti yakho yezinkundla zokuxhumana. Yishiye kuze kuphele umdlalo",
+      "propuesta": "Vumela ---- afake i-story ku-akhawunti yakho ye-Instagram. Yishiye kuze kuphele umdlalo"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 75,
+      "original": "Vumela abanye abadlali bakuphulule ngesikhathi u-meow-a futhi u-purr-a njengekati",
+      "propuesta": "Vumela abanye abadlali bakuphulule ngesikhathi uklabalasa futhi ububula njengekati"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 79,
+      "original": "Challenge-a noma yimuphi umdlali ku-rock, paper, scissors. Ohluliwe ulingisa into ekhethwe owinile",
+      "propuesta": "Phonsa inselelo kunoma yimuphi umdlali ku-rock, paper, scissors. Ohluliwe ulingisa into ekhethwe owinile"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 81,
+      "original": "Challenge-a noma yimuphi umdlali. Owokuqala ukuhleka uyahlulwa",
+      "propuesta": "Phonsa inselelo kunoma yimuphi umdlali. Owokuqala ukuhleka uyahlulwa"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 84,
+      "original": "Yisho i-tongue twister ngokuphelele ngaphandle kwephutha",
+      "propuesta": "Yisho umusho wokusonta ulimi ngaphandle kwephutha"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 87,
+      "original": "Dweba ipipi elibukeka real kakhulu ongakwazi",
+      "propuesta": "Dweba ipipi elibukeka njengelangempela kangangokunokwenzeka"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 89,
+      "original": "Imizuliswano emi-2, wena nomdlali oqondene nawe nenza izinselelo zomunye nomunye",
+      "propuesta": "Imizuliswano emibili, wena nomdlali oqondene nawe nobabili nenza zonke izinselelo enizitholayo nobabili"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 93,
+      "original": "Umzuliswano owodwa, wena no---- kufanele nihlale ni-hug-a",
+      "propuesta": "Umzuliswano owodwa, wena no---- kufanele nihlale nigonene"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 95,
+      "original": "Umzuliswano owodwa, ungum-commentator. Chaza konke okwenzekayo",
+      "propuesta": "Umzuliswano owodwa, ungumhlaziyi womdlalo. Chaza konke okwenzekayo"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 97,
+      "original": "Umzuliswano owodwa, khuluma ngezwi lakho elise-sexy kakhulu",
+      "propuesta": "Umzuliswano owodwa, khuluma ngezwi lakho eliheha kakhulu ngokocansi"
+    },
+    {
+      "ruta": "ios/game_data_zu.json",
+      "lista": "retos",
+      "indice": 99,
+      "original": "Umzuliswano owodwa, hlebela igama lomdlali ongakwesobunxele ngezwi elise-sexy njalo uma ekhuluma",
+      "propuesta": "Umzuliswano owodwa, hlebela igama lomdlali ongakwesobunxele ngezwi elihehayo njalo uma ekhuluma"
     }
   ],
   "siguiente": [
     "ios",
     "retos",
-    0
+    100
   ]
 }
 <!-- AUDIT-END -->
