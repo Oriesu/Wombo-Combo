@@ -714,3 +714,9 @@ Trabajar directamente en `audit-tr`; no tocar `main`, ARB, la hoja, otras ramas 
 - PPA de consumo de hogares 2025 del Banco Mundial: China 3,46 CNY, Hong Kong 5,77 HKD y Macao 4,95 MOP frente a 0,607856 EUR; redondeo por euro español a 5,7 CNY/9,5 HKD/8,1 MOP, con las tres cantidades indicadas. <https://data.worldbank.org/indicator/PA.NUS.PRVT.PP?locations=Z4>.
 - Por las distintas disponibilidades, conservar las marcas reconocibles de Hong Kong y Macao junto a las opciones accesibles en China continental (WhatsApp/微信, IG/小紅書 o朋友圈, TikTok/抖音/Reels, Tinder/探探, Twitch/Bilibili, Google/百度 y transferencia móvil, incluidas 轉數快 y 微信支付). No atribuir a los servicios funciones que no poseen; la funcionalidad de seguimiento privado admite otra plataforma compatible. OnlyFans y Pornhub permanecen explícitos junto a una opción genérica por la restricción continental; no se presume la misma restricción en Hong Kong ni Macao.
 - Sin paréntesis del Espíritu Santo en `challenges123[225]`; conservar referencias culturales cristianas comprensibles. Registro coloquial cantonés (屙屎, 屎忽, 錫, 溝仔溝女); diferenciar beso, morreo y sexo. Impostor conserva pares correctamente localizados y corrige términos y variantes no naturales.
+
+## Zhuang (`za`)
+
+- Bloque `za_CN`: China continental; estándar latino de Guangxi, no mandarín ni otras lenguas tai. Contraste léxico con [Sawloih Cuengh-Gun (1984)](https://dokumen.pub/sawloih-cuengh-gun-ocr.html).
+- WeChat, Douyin, Bilibili, Baidu, Didi, Tantan y WeChat Pay según la interacción; servicios para adultos bloqueados con equivalencia funcional. Referencias de Guangxi/China. Se elimina el paréntesis cristiano de `challenges123[225]`.
+- PPA de consumo China/España 2025, aproximadamente 5,7 CNY por euro español ([Banco Mundial](https://data.worldbank.org/indicator/PA.NUS.PRVT.PP?locations=Z4)); redondeo según magnitud. Penalizaciones de iOS y non_ios diferenciadas y 300 pares Impostor revisados en ambos catálogos.

@@ -1,1 +1,1 @@
-game_data_yue.json
+game_data_za.json

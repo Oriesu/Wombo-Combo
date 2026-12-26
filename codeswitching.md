@@ -3774,3 +3774,7 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 ### Cantonés (`yue`)
 
 - Evitar calcos formales del mandarín cuando desentonan (`大便`, `襪子`, `猜`, `臉`, `摳門`, `俯臥撐`, `機器人`, `滑坡`, `尿尿`, `照片`, `髒衫`) en el habla coloquial; usar equivalentes cantoneses según contexto. Retener préstamos habituales (App, DM, like, story, selfie, crush, group, gym, strip poker, mute, mon, rap, flip cup).
+
+### Zhuang (`za`)
+
+- Interferencia detectada: `player`, `round`, `team`, `challenge`, `sex toy`, `orgasm`, `penis`, `masturbate`, `toilet`, `condom`, `shoe size`, `hair curl`, `single`, `break-up`, `music taste`, `drunken`, `ticklish`, `competitive`, `cracked screen`, `phone sex`, `T-shirt`, `selfie`, `private account`, `swallow semen`, `dating app`, `push-up`, `arm wrestle`, `flip cup`; se distingue préstamo establecido, título comercial y alternancia injustificada.
