@@ -1,0 +1,589 @@
+{
+  "@@locale": "sg",
+  "achievementDescription_christmas_list_switch": "Na ngoi ti Noël, hon na joueur oko so ayeke na liste ti amolenge nzoni ti Père Noël na liste ti amolenge so asala buba ye, wala kiri na mbage nde.",
+  "achievementDescription_countdown_100": "Ga na ahunda 100 ti 3, 2, 1...!",
+  "achievementDescription_countdown_300": "Ga na ahunda 300 ti 3, 2, 1...!",
+  "achievementDescription_countdown_all": "Ga na ahunda kwe ti 3, 2, 1...!",
+  "achievementDescription_daredevil_100": "Ga na adefi 100.",
+  "achievementDescription_daredevil_all": "Ga na adefi kwe.",
+  "achievementDescription_easter_eggs": "Gi apara mbasambala kwe so i honde na ngoi ti Pâques.",
+  "achievementDescription_filthy_rich": "Yeke na apoint 1 000 na ngoi oko.",
+  "achievementDescription_generic_321_played": "Sala 3, 2, 1...!",
+  "achievementDescription_generic_all_played": "Meka ambeni lege ti jeu kwe.",
+  "achievementDescription_generic_impostor_played": "Sala jeu ti Zo ti Vuna la oko.",
+  "achievementDescription_generic_most_likely_played": "Sala Zo wa alingbi?",
+  "achievementDescription_generic_never_played": "Sala Mbi sala la oko pepe.",
+  "achievementDescription_generic_teams_played": "Sala adefi ti aequipe.",
+  "achievementDescription_generic_terrible_played": "Sala asoro so ayeke ngangu.",
+  "achievementDescription_generic_truth_dare_played": "Sala Tene Biani wala defi.",
+  "achievementDescription_generic_versus_played": "Sala jeu ti abirie oko la oko.",
+  "achievementDescription_halloween_jokers": "Gue na ajoker osio kwe ti Halloween na popo ti abuku carte use.",
+  "achievementDescription_horse_race_four_suits": "Gagne na mara ti carte oko oko na mara osio.",
+  "achievementDescription_horse_race_played": "Komanse course ti ambarata.",
+  "achievementDescription_impostor_100": "Gi atene 100 so ayeke nde nde ti ajoueur ti biani na Zo ti Vuna.",
+  "achievementDescription_impostor_all": "Gi atene kwe ti ajoueur ti biani na Zo ti Vuna.",
+  "achievementDescription_impostor_role_master": "Na Zo ti Vuna, gagne na position ti zo ti biani, zo ti vuna na zo so ahonde na joueur oko so.",
+  "achievementDescription_minigame_explorer": "Sala aye ti jeu kete kwe so ayeke na liste.",
+  "achievementDescription_most_likely_legend": "Ga na ahunda kwe ti Zo wa alingbi?",
+  "achievementDescription_never_100": "Ga na atene 100 ti Mbi sala la oko pepe.",
+  "achievementDescription_never_300": "Ga na atene 300 ti Mbi sala la oko pepe.",
+  "achievementDescription_never_500": "Ga na atene 500 ti Mbi sala la oko pepe.",
+  "achievementDescription_never_all": "Ga na atene kwe ti Mbi sala la oko pepe.",
+  "achievementDescription_roulette_master_of_gambling": "Gagne pari na zero na roulette.",
+  "achievementDescription_roulette_place_your_bets": "Sala roulette la oko.",
+  "achievementDescription_team_challenge_champion": "Ga na adefi ti aequipe kwe.",
+  "achievementDescription_terrible_decisions_expert": "Ga na asoro so ayeke ngangu kwe.",
+  "achievementDescription_truth_seeker": "Ga na ahunda ti tene biani kwe.",
+  "achievementDescription_wombo_combo_champion": "Lungula jeu oko ti Wombo Combo.",
+  "achievementDescription_wombo_combo_geek": "Ga na ahunda kwe ti ndara.",
+  "achievementEasterEgg": "Para ti Pâques so i honde",
+  "achievementsCount": "{completed} na popo ti {total} azi awe",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "achievementsLoadError": "Aye so mo sala awe ayeke charge pepe.",
+  "achievementsLocked": "A-kanga",
+  "achievementsPlayUnavailable": "Google Play Games ayeke dä pepe. Mo lingbi ba aye so mo gagne awe na ndo so.",
+  "achievementsRefreshProgress": "Sala aye so mo sala awe ga finî",
+  "achievementsTitle": "Aye so mo gagne awe",
+  "achievementsUnlocked": "A-zi",
+  "achievementTitle_christmas_list_switch": "Noël: Buba wala nzoni?",
+  "achievementTitle_countdown_100": "3, 2, 1...!: Zo ti ndjoni",
+  "achievementTitle_countdown_300": "3, 2, 1...!: Zo ti ndara",
+  "achievementTitle_countdown_all": "3, 2, 1...!: Zo ti kota iri",
+  "achievementTitle_daredevil_100": "Tene Biani wala defi: Zo ti gbu bê",
+  "achievementTitle_daredevil_all": "Tene Biani wala defi: Zo ti gbu bê II",
+  "achievementTitle_easter_eggs": "Pâques: Wagi-para",
+  "achievementTitle_filthy_rich": "Zo ti kufaranga mingi",
+  "achievementTitle_generic_321_played": "3, 2, 1...!: Diko a komanse",
+  "achievementTitle_generic_all_played": "Wagi-lege ti jeu",
+  "achievementTitle_generic_impostor_played": "Zo ti Vuna: Azo ma lo ngangu",
+  "achievementTitle_generic_most_likely_played": "Zo wa alingbi?: Soro ti kozo",
+  "achievementTitle_generic_never_played": "Mbi sala la oko pepe: Tour ti kozo",
+  "achievementTitle_generic_teams_played": "Adefi ti aequipe: Zo ti équipe",
+  "achievementTitle_generic_terrible_played": "Asoro so ayeke ngangu: Soro so ayeke ngangu",
+  "achievementTitle_generic_truth_dare_played": "Tene Biani wala defi: Tour ti mo",
+  "achievementTitle_generic_versus_played": "Abirie oko: Concours ti kozo",
+  "achievementTitle_halloween_jokers": "Ajoker osio ti suka ti sese",
+  "achievementTitle_horse_race_four_suits": "Course ti ambarata: Mara ti carte osio",
+  "achievementTitle_horse_race_played": "Course ti ambarata: Ligne ti komanse",
+  "achievementTitle_impostor_100": "Zo ti Vuna: Wa ti ndara ti vuna",
+  "achievementTitle_impostor_all": "Zo ti Vuna: Zo ti kota iri",
+  "achievementTitle_impostor_role_master": "Wa ti ndara ti aposition kwe",
+  "achievementTitle_minigame_explorer": "Wagi ajeukete",
+  "achievementTitle_most_likely_legend": "Zo ti kota iri ti Zo wa alingbi?",
+  "achievementTitle_never_100": "Mbi sala la oko pepe: Zo ti ndjoni",
+  "achievementTitle_never_300": "Mbi sala la oko pepe: Zo so asala la oko oko",
+  "achievementTitle_never_500": "Mbi sala la oko pepe: Zo ti ndara",
+  "achievementTitle_never_all": "Mbi sala la oko pepe: Zo ti kota iri",
+  "achievementTitle_roulette_master_of_gambling": "Roulette: Wa ti ndara ti pari",
+  "achievementTitle_roulette_place_your_bets": "Roulette: Sala pari ti ala",
+  "achievementTitle_team_challenge_champion": "Zo so agagne adefi ti aequipe",
+  "achievementTitle_terrible_decisions_expert": "Wa ti ndara ti asoro so ayeke ngangu",
+  "achievementTitle_truth_seeker": "Tene Biani wala defi: Wagi-tene-biani",
+  "achievementTitle_wombo_combo_champion": "Zo so agagne Wombo Combo",
+  "achievementTitle_wombo_combo_geek": "Wa ti ndara ti Wombo Combo",
+  "add": "Mû nde",
+  "addNamesHint": "Mû airi nde",
+  "addNamesUnlockModes": "Mû ajoueur nde tongaso ti zi alege ti jeu nde, adefi na ahunda nde",
+  "adultWarning": "App so ayeke na atene ti azo kota na atene ti sâmba. Ayeke ndali ti azo kota gi",
+  "appearanceApply": "Sala ni",
+  "appearanceBlue": "Bleu",
+  "appearanceButton": "Bouton {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "appearanceDarkMode": "Ecran vuko",
+  "appearanceEventInterface": "Ecran ti fêti",
+  "appearanceGreen": "Ngungunza",
+  "appearanceInvalidColor": "I lingbi soro vuru na vuko pepe.",
+  "appearanceLightColor": "Couleur ti écran nzere",
+  "appearanceNormalOnly": "Sala gi na écran so i sala na ngoi kwe; afêti abata couleur ti ala.",
+  "appearanceRed": "Bengba",
+  "appearanceTitle": "Le ti app",
+  "appStartupFailed": "I lingbi komanse Wombo Combo pepe.\n{error}",
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "back": "Kiri",
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "betOnWinningHorse": "Sala pari na mbarata so mo tene fade agagne",
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "blueTeam": "Equipe bleu",
+  "bugReportAdditionalInfoHint": "Nyen so asala? Mo tene nyen alingbi sala?",
+  "bugReportAdditionalInfoLabel": "Atende nde",
+  "bugReportCategoryFunctionality": "Sala ti app",
+  "bugReportCategoryOther": "Ye nde",
+  "bugReportCategoryTranslation": "Kiri tene na yanga nde",
+  "bugReportDiagnosticsNote": "Ainformation technique ti écran so aga na tere ti lo. I mû iri ti ajoueur pepe.",
+  "bugReportSend": "Fa tene ni",
+  "bugReportSendFailed": "I lingbi fa tene ni na mbeti pepe",
+  "bugReportSendFailedCopied": "I lingbi fa tene ni pepe. I sara copie ti mbeti ni na presse-papier.",
+  "bugReportSending": "Fade i fa tene ni…",
+  "bugReportSent": "I fa tene ni nzoni awe",
+  "bugReportTitle": "Fa tene ti faute",
+  "bugReportTypeLabel": "Mara ti faute",
+  "cellChallengeTitle": "Defi",
+  "cellGeekQuestionTitle": "Hunda ti ndara",
+  "cellLabel": "Case:",
+  "cellNumber": "Case {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "Aye so i changê abata na tere ti lo",
+  "choose": "Soro:",
+  "christmasGoodTeam": "Amolenge nzoni",
+  "christmasNaughtyTeam": "Amolenge so asala buba ye",
+  "congratulations": "Nzoni mingi!",
+  "continueButton": "Gue na gigi",
+  "currentPlayers": "Ajoueur ti ngoi so ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dareUpper": "DEFI",
+  "deck": "Buku ti carte",
+  "deckCards": "{count, plural, =0{Carte 0} =1{Carte 1} other{Carte {count}}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "discards": "Acarte so i zi awe",
+  "drawCard": "Mû carte",
+  "duplicateName": "Iri so ayeke dä awe",
+  "empty": "Ye oko pepe",
+  "enterName": "Mû iri oko, pardon",
+  "everyoneWins": "Azo kwe agagne!",
+  "firstPlayer": "Joueur ti kozo",
+  "fortuneWheel": "Roue ti chance",
+  "game321Drink": "3, 2, 1...!",
+  "gameBoardNotConfigured": "Faute: i nzere plateau ti jeu pepe",
+  "gameDrinkRoulette": "Roulette",
+  "gameHorseRace": "Course ti ambarata",
+  "gameImpostor": "Zo ti Vuna",
+  "gameMostLikely": "Zo wa alingbi?",
+  "gameTerribleDecisions": "Asoro so ayeke ngangu",
+  "gameTruthDare": "Tene Biani wala defi",
+  "gameWomboCombo": "Wombo Combo",
+  "gameYoNunca": "Mbi sala la oko pepe",
+  "homeWidgetFirstLaunch": "Zi app la oko tongaso widget akomanse sala kua",
+  "horseRaceProgressA11y": "{suit}: etape {position} na popo ti {total}",
+  "@horseRaceProgressA11y": {
+    "placeholders": {
+      "suit": {
+        "type": "String"
+      },
+      "position": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextAllImpostorsFound": "I gi na Zo ti Vuna kwe awe!",
+  "impostorTextAtLeastThree": "I yeke na bezoin ti joueur ota wala mingi.",
+  "impostorTextBeginDiscussion": "Komanse sara tene",
+  "impostorTextChooseElimination": "Soro zo so mo ye zi. Mo lingbi soro tere ti mo pepe.",
+  "impostorTextConfirmVote": "Fa soro ni biani",
+  "impostorTextDescribeWords": "Fa atene ni na lege nde, tene atene ni pepe. Gi zo so avuna.",
+  "impostorTextEliminatedPlayer": "Joueur so i zi awe",
+  "impostorTextEveryonesRoles": "Position ti azo kwe",
+  "impostorTextFinishRevealRoles": "Lungula, fa aposition",
+  "impostorTextFirstToSpeak": "Zo so atene kozo",
+  "impostorTextGameOver": "Jeu awu awe",
+  "impostorTextHideCard": "Honde carte",
+  "impostorTextImpostor": "Zo ti Vuna",
+  "impostorTextImpostorCard": "Mo yeke Zo ti Vuna. Mû lege na zo oko biani ti hinga pepe!",
+  "@impostorTextImpostorCard": {
+    "description": "Social deduction / bluffing game: the impostor must avoid being recognized by other players. 'Blend in' means act inconspicuously, not physically mix substances."
+  },
+  "impostorTextImpostorCounter": "Azo ti Vuna (tene ayeke dä pepe)",
+  "impostorTextImpostorsWin": "Lengo ti azo ti vuna alingbi na so ti azo nde so aduti wala ahon.",
+  "impostorTextKeyWords": "Atene ti kota",
+  "impostorTextKeyWordsInfo": "Tene ti kota oko na chaque azo ti biani use (juska ota). I kâ atene: joueur oko oko amû gi carte oko.",
+  "impostorTextManualVotingInfo": "Ala-mven soro lege ti vote. App amû vote ni pepe.",
+  "impostorTextMultipleRounds": "Atour ti vote mingi",
+  "impostorTextMultipleRoundsInfo": "Kiri na ni juska i gi na azo ti vuna kwe, wala juska ala lingbi na azo nde so aduti.",
+  "impostorTextNewGame": "Jeu fini",
+  "impostorTextNextPlayer": "Joueur so aga na peko",
+  "impostorTextNextRound": "Tour so aga na peko",
+  "impostorTextPassTo": "Mû na",
+  "impostorTextPassVoter": "Mû téléphone na zo so asoro. Azo nde alingbi ba soro ti lo pepe.",
+  "impostorTextPlayerCount": "Ajoueur {count}",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRegular": "Zo ti biani",
+  "impostorTextRevealCard": "Fa carte",
+  "impostorTextRoleLimits": "Ndö ti aposition: azo ti vuna alingbi yeke kete mingi na moitié. Azo ti vuna na azo so ahonde, kêtê wala moitié ti ajoueur.",
+  "impostorTextRoleValue": "Position: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextRoundNumber": "Tour {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextSecretCard": "Carte so mo honde",
+  "impostorTextSecretVoting": "Soro na lege so mo honde",
+  "impostorTextSecretVotingInfo": "Joueur oko oko asoro na lege so zo nde ahinga pepe.",
+  "impostorTextSeeFinalResult": "Ba résultat ti suka",
+  "impostorTextSetUpGame": "Nzere jeu",
+  "impostorTextShowCandidates": "Fa azo so i lingbi soro",
+  "impostorTextStartError": "I lingbi komanse jeu pepe. Ba lege so mo nzere awe.",
+  "impostorTextStartGame": "Komanse jeu",
+  "impostorTextStartSecretVoting": "Komanse soro na lege so mo honde",
+  "impostorTextTimeToGiveClues": "Ngoi ni ti mû signe!",
+  "impostorTextUndercover": "Zo so ahonde",
+  "impostorTextUndercoverCounter": "Azo so ahonde (tene so afana)",
+  "impostorTextUndercoverInfo": "Zo so ahonde aba tene nde na lo hinga position ti lo pepe.",
+  "impostorTextVoteAgain": "Soro encore",
+  "impostorTextVotesCount": "Vote {count}",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingComplete": "Vote awu awe.",
+  "impostorTextVotingResults": "Aye so aga ti vote",
+  "impostorTextVotingTie": "Ngbä oko: zo oko i zi pepe.",
+  "lastPlayer": "Joueur ti suka",
+  "managePlayers": "Nzere ajoueur",
+  "managePlayersButton": "Nzere ajoueur",
+  "manageTeam": "Nzere équipe",
+  "mostLikelyUpper": "ZO WA ALINGBI?",
+  "myBets": "Apari ti mbi:",
+  "nameTooLong": "Iri alingbi hon alettre 15 pepe",
+  "next": "Peko",
+  "nextChallenge": "Defi so aga na peko",
+  "nextPlayer": "Joueur so aga na peko",
+  "noBetsYet": "Pari ayeke dä ndjoni pepe",
+  "noChanges": "I CHANGE YE OKO PEPE",
+  "placeYourBets": "Sala pari ti ala!",
+  "playAgain": "Sala encore",
+  "playerNameHint": "Iri ti joueur",
+  "playersLabel": "Ajoueur:",
+  "playersReady": "{count, plural, =1{Joueur 1 anzere awe} other{Joueur {count} anzere awe}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playerWon": "{player} agagne jeu ni awe",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "preferenceTitle": "Mo ye zo wa mingi?",
+  "previous": "Kozo",
+  "privacyOptionsTooltip": "Asoro ti honde tene",
+  "raceAboutToStart": "Course ayeke na ndima ti komanse!",
+  "redTeam": "Equipe bengba",
+  "rewardShop_balance": "Kufaranga so aduti",
+  "rewardShop_billiards": "Balle ti billard",
+  "rewardShop_bowling": "Quille ti bowling",
+  "rewardShop_bunny": "Lapin ti Pâques",
+  "rewardShop_buy": "Vo",
+  "rewardShop_can": "Boîte ti soda",
+  "rewardShop_controller": "Manette ti jeu",
+  "rewardShop_dart": "Kete flèche",
+  "rewardShop_disco": "Balle ti disco",
+  "rewardShop_fortuneWheel": "Roue ti chance",
+  "rewardShop_gift": "Père Noël",
+  "rewardShop_glass": "Verre vide",
+  "rewardShop_heel": "Soulier na talon ndüzü",
+  "rewardShop_horse": "Mbarata",
+  "rewardShop_ice": "Kete glace",
+  "rewardShop_images": "Aimage ti ajoueur",
+  "rewardShop_impostor": "Zo ti Vuna",
+  "rewardShop_joker": "Joker",
+  "rewardShop_linkedPlayers": "Kanga ajoueur oko na oko",
+  "rewardShop_manualIcons": "Soro aimage ti ajoueur",
+  "rewardShop_nextRefresh": "Aga fini na {time}",
+  "rewardShop_phone": "Téléphone",
+  "rewardShop_pumpkin": "Citrouille",
+  "rewardShop_soda": "Bouteille ti soda",
+  "rewardShop_title": "Duka ti récompense",
+  "rouletteBlack": "Vuko",
+  "rouletteBlackUpper": "VUKO",
+  "rouletteColorResult": "Couleur: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "rouletteColumnOne": "Colonne 1",
+  "rouletteColumnThree": "Colonne 3",
+  "rouletteColumnTwo": "Colonne 2",
+  "rouletteEven": "Nombre pair",
+  "rouletteEvenUpper": "NOMBRE PAIR",
+  "rouletteFirstDozen": "12 ti kozo",
+  "rouletteGreen": "Ngungunza",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteOdd": "Nombre impair",
+  "rouletteOddUpper": "NOMBRE IMPAIR",
+  "roulettePayoutTwoToOne": "2 na 1",
+  "rouletteRed": "Bengba",
+  "rouletteRedUpper": "BENGBA",
+  "rouletteResult": "Résultat ti roulette",
+  "rouletteSecondDozen": "12 ti use",
+  "rouletteThirdDozen": "12 ti ota",
+  "secondsRemaining": "seconde so aduti",
+  "skipTimer": "Hon diko ti ngoi",
+  "spinRoulette": "Vûnga roulette",
+  "startRace": "Komanse course",
+  "startTimer": "Komanse diko ti ngoi",
+  "suitBastos": "Bâton",
+  "suitCopas": "Coupe",
+  "suitEspadas": "Epée",
+  "suitOros": "Kufaranga",
+  "supportLicenses": "Ndali ti Wombo Combo",
+  "supportOnlineProjects": "Mo lingbi mû maboko na mbi tongaso aye ti kua ti mbi aduti na internet!",
+  "supportOpenLinkFailed": "I lingbi zi lien ni pepe.",
+  "supportOtherProjects": "Aye ti kua nde",
+  "supportProjectTooltip": "Mû maboko na ye ti kua",
+  "tapAnywhereToContinue": "Mû maboko na écran na ndo kwe ti gue na gigi",
+  "tapDiceToRoll": "Mû maboko na dé\nti to lo",
+  "tapToSkip": "Mû maboko ti hon",
+  "teams": "Aéquipe",
+  "thanksForPlaying": "Merci ti sala jeu ti Wombo Combo!",
+  "timeUp": "Ngoi ni awu awe!",
+  "truthTitle": "Tene biani",
+  "truthUpper": "TENE BIANI",
+  "turnOf": "Tour ti:",
+  "versusTextArmWrestle": "Bras de fer",
+  "versusTextArmWrestleInfo": "Bata coude ti ala na table so ayeke ngangu, gbu maboko oko na oko na meka sigigi maboko ti zo nde na sese. Lûngula na ngoi ni so tongana ala ma pasi.",
+  "versusTextBetPrompt": "Ala tene zo wa fade agagne? Sala pari ti ala!",
+  "versusTextBlackjack": "Blackjack",
+  "versusTextBlackjackHit": "Mû carte",
+  "versusTextBlackjackInfo": "Joueur oko oko amû carte use. Mû carte nde wala lungula. Nombre so ayeke kota mingi na ahon 21 pepe agagne.",
+  "minigamesTitle": "Ajeukete",
+  "versusTextConnectFour": "Osio na ligne",
+  "versusTextConnectFourInfo": "Mû pion na colonne oko. Sala pion osio oko na oko na mbage, na nze wala na lege ti diagonale ti gagner.",
+  "versusTextSlidingTicTacToe": "Ota na ligne so i lingbi duti nde",
+  "versusTextSlidingTicTacToeInfo": "Ala oko oko a sala pion ota, na peko ala lingbi hon na mouvement-okue juska oku. Laka pion oko ti mo na case vide nde kwe. Pion ota na ligne agagne. Tongana zo oko agagne pepe na peko ti tour miombe na zo oko oko, ala lingbi.",
+  "versusTextSelectPiece": "Soro pion",
+  "versusTextSelectDestination": "Soro case vide",
+  "versusTextBrisca": "Brisca",
+  "versusTextBriscaInfo": "Azo oko oko amû carte ota, tour ota. Carte atout so ayeke kota mingi agagne, wala carte so ayeke kota mingi ti mara ti carte so akomanse. Zo so agagne akomanse tour ti peko.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Zo so agagne tour mingi ahon agagne.",
+  "versusTextBriscaTrump": "Atout",
+  "versusTextBriscaShowHand": "Fa acarte ti mbi",
+  "versusTextBriscaNextTrick": "Tour so aga na peko",
+  "versusTextSecretSum": "Somme so i honde",
+  "versusTextSecretSumInfo": "Joueur oko oko asoro na lege so i honde nombre oko ti 1 juska 3, na gi somme ti asoro use ti 2 juska 6. Zo so asoro so ayeke ndima mingi agagne. Tongana distance alingbi, ala lingbi.",
+  "versusTextSecretNumber": "Nombre so i honde",
+  "versusTextTotalGuess": "Gi somme ni",
+  "versusTextConfirmChoice": "Fa biani",
+  "versusTextBlackjackStand": "Lungula",
+  "versusTextBoardMatch": "---- na ---- asala birie oko na ****",
+  "versusTextCard": "Carte",
+  "versusTextCardMatch": "Acarte so afana",
+  "versusTextCardMatchCorrect": "Biani! +1",
+  "versusTextCardMatchFalse": "Faute! -1",
+  "versusTextCardMatchInfo": "Ba acarte use na ngoi ti seconde 20. Tongana valeur ti ala use ayeke oko, mû maboko na bouton ti mo fadë joueur nde asala ni. Mû maboko kozo na lege biani amû point 1; mû maboko tongana valeur ayeke nde nde azi point 1. Zo so amû point mingi ahon agagne.",
+  "versusTextCardMatchRound": "Carte use so afana",
+  "versusTextCardMatchTap": "AFANA!",
+  "versusTextCardRank": "valeur",
+  "versusTextCell": "Case",
+  "versusTextClockPass": "Mû téléphone na",
+  "versusTextClockRunning": "I honde ngoi ni. Lungula na ndima mingi ti seconde oku tongana mo lingbi.",
+  "versusTextClockStart": "Komanse diko ti ngoi",
+  "versusTextClockStop": "LUNGULA!",
+  "versusTextClockTarget": "Ndö ti ngoi: 5.000 s",
+  "versusTextClover": "trèfle",
+  "versusTextCoin": "kufaranga",
+  "versusTextCrown": "couronne",
+  "versusTextDanceDuel": "Concours ti danse",
+  "versusTextDanceDuelInfo": "Ala use abina na ngoi ti seconde 20 na bia wala rythme so équipe asoro. Azo nde kwe asoro zo so agagne.",
+  "versusTextDiamond": "diamant",
+  "versusTextDiceDuel": "Concours ti dé",
+  "versusTextDiceDuelInfo": "Joueur oko oko ato dé oko. Nombre so ayeke kota mingi agagne; tongana ala lingbi, ala lingbi.",
+  "versusTextDiceRoll": "To dé",
+  "versusTextDraw": "Ala lingbi!",
+  "versusTextEmptyCell": "ye oko pepe",
+  "versusTextFaceDown": "le na sese",
+  "versusTextFashionShow": "Concours ti défilé",
+  "versusTextFashionShowInfo": "Na tour ti ala, tambela na lege fini so ala hinga. Ala oko oko ayeke na ngoi juska seconde 20. Equipe asoro défilé so ayeke nzoni mingi.",
+  "versusTextFlexibilityDuel": "Concours ti lâka tere",
+  "versusTextFlexibilityDuelInfo": "Luti na genou so ayeke droite, meka ti gbu asônda ti gere ti ala. Zo so asi na ndo nde ahon, na lo akota genou pepe, agagne. Mû ngangu na tere pepe.",
+  "versusTextFloorRaceDuel": "Course na sese",
+  "versusTextFloorRaceDuelInfo": "Na sese so ayeke nzoni, obstacle ayeke de pepe, ala use alâ na gere oko na oko na maboko na mbage ti tere. Kuru na ligne ti suka so ayeke ndima so ala agree, ala luti pepe. Lungula tongana ala ma pasi.",
+  "versusTextHeart": "bê",
+  "versusTextHigher": "Kota mingi",
+  "versusTextHigherContinue": "Carte so aga na peko",
+  "versusTextHigherCorrect": "Biani!",
+  "versusTextHigherLower": "Kota mingi wala kete mingi",
+  "versusTextHigherLowerInfo": "Na tour ti ala, mû téléphone. Joueur oko oko alingbi soro tongana carte so aga na peko ayeke kota mingi wala kete mingi, la oku. As ayeke kota mingi ahon; zo so amû asoro biani mingi agagne.",
+  "versusTextHigherPass": "Mû téléphone na",
+  "versusTextHigherProgress": "Soro",
+  "versusTextHigherReady": "Fa carte ti mbi",
+  "versusTextHigherWrong": "Biani pepe!",
+  "versusTextHighFive": "Concours ti kiri fade fade",
+  "versusTextHighFiveInfo": "Laka maboko ti ala. Joueur oko oko ayeke na meka ota ti mû maboko ti zo nde fadë lo to maboko ti lo. Change position na peko ti meka oko oko.",
+  "versusTextJokeDuel": "Concours ti buba blague",
+  "versusTextJokeDuelInfo": "Na tour ti ala, tene ablagues ti buba na ala ahîrî pepe. Zo so ahîrî kozo aperdre. Tongana zo oko ahîrî pepe, équipe asoro zo so asala azo ahîrî mingi.",
+  "versusTextLightFalseStart": "Komanse na lege ti faute",
+  "versusTextLightFinished": "Awu awe",
+  "versusTextLightNoReaction": "I kiri tene pepe",
+  "versusTextLightNow": "GUE!",
+  "versusTextLightPress": "MU MABOKO!",
+  "versusTextLightWait": "KU",
+  "versusTextLower": "Kete mingi",
+  "versusTextMatched": "afana",
+  "versusTextMemory": "Dabe",
+  "versusTextMemoryInfo": "Gi acarte use so afana. Tongana mo gi na acarte use so afana, mo yeke na tour nde.",
+  "versusTextObjectFlirtDuel": "Concours ti tene nzoni na ye",
+  "versusTextObjectFlirtDuelInfo": "Joueur oko oko atene na mbeni ye so ayeke na fini pepe, tongana lampe wala coussin, tene nzoni so asala rire na lege fini. Equipe asoro zo so asala rire mingi.",
+  "versusTextOddsEvens": "Nombre impair wala pair",
+  "versusTextOddsEvensInfo": "Soro nombre impair wala pair, na peko fa asônda 0 juska 5 na ngoi oko. Mû nombre ni oko na oko ti gi zo so agagne.",
+  "versusTextParanormalStoryDuel": "Atënë ti ye so asala na lege nde",
+  "versusTextParanormalStoryDuelInfo": "Joueur oko oko atene histoire ti ye so asala na lege nde wala ye so lo hinga pepe mingi. Equipe asoro histoire so asala yeke na bê mingi.",
+  "versusTextPerfectTimer": "Chronomètre biani",
+  "versusTextPerfectTimerInfo": "Joueur oko oko alingbi lungula chronomètre so i honde na lege so i honde na ndima ti seconde 5.000 tongana lo lingbi. Mû téléphone na zo nde na popo ti atour. Zo so asi ndima mingi agagne.",
+  "versusTextPoker": "Poker na carte 5",
+  "versusTextPokerDraw": "Fa acarte biani",
+  "versusTextPokerIntro": "Joueur oko oko amû carte oku na lo lingbi change juska ota. Acarte so ayeke nzoni mingi agagne. Mû téléphone na zo nde na popo ti atour.",
+  "versusTextPokerPass": "Mû téléphone na joueur so iri ti lo atene. Lo oko alingbi fa acarte ti lo.",
+  "versusTextPokerReveal": "Fa acarte ti mbi",
+  "versusTextPokerSelection": "Soro juska carte ota ti change, wala bata oku kwe.",
+  "versusTextPong": "Pong ti giriri",
+  "versusTextPongField": "Pong na écran ndüzü. Laka paddle ti ndüzü wala ti sese na mbage.",
+  "versusTextPongInfo": "Joueur oko oko akanga paddle na mbage ti lo na téléphone. Zo so asi point 3 kozo agagne.",
+  "versusTextPrecision": "Biani ti lege",
+  "versusTextPrecisionAttempt": "Meka",
+  "versusTextPrecisionInfo": "Joueur use use alungula marqueur ti lo so atambela na ndima mingi ti popo. Ala yeke na meka 3 na zo oko oko na seconde 15 kwe. Meka oko oko alingbi mû juska point 100. Zo so amû point mingi agagne.",
+  "versusTextPrecisionLast": "Meka ti suka",
+  "versusTextPrecisionPoints": "point",
+  "versusTextPrecisionStop": "LUNGULA!",
+  "versusTextPrecisionTarget": "Lungula marqueur so atambela na popo",
+  "versusTextPushUpDuel": "Concours ti pompe",
+  "versusTextPushUpDuelInfo": "Ala use asala pompe mingi tongana ala lingbi na lege ni nzoni na ngoi ti seconde 20. Diko gi pompe so ala sala nzoni awe. Zo so ayeke na nombre mingi ahon agagne. Lungula tongana ala ma pasi.",
+  "versusTextRockPaper": "Tene roche, mbeti, ciseaux",
+  "versusTextRockPaperInfo": "Tongana i diko juska ota, ala use afa roche, mbeti wala ciseaux. Zo so agagne mingi na popo ti tour ota agagne.",
+  "versusTextSpade": "pique",
+  "versusTextSquatDuel": "Concours ti squat",
+  "versusTextSquatDuelInfo": "Ala use asala squat mingi tongana ala lingbi na lege ni nzoni na ngoi ti seconde 20. Diko gi squat so ala sala nzoni awe. Zo so ayeke na nombre mingi ahon agagne. Lungula tongana ala ma pasi.",
+  "versusTextStaring": "Concours ti ba le",
+  "versusTextStaringInfo": "Ba oko na oko na le. Zo so akanga le wala ahîrî kozo aperdre.",
+  "versusTextStart": "Komanse",
+  "versusTextTap": "MU MABOKO!",
+  "versusTextTapRace": "Course ti mû maboko",
+  "versusTextTapRaceInfo": "Joueur use use amû maboko na bouton ti lo fade fade tongana lo lingbi na ngoi ti seconde 10. Zo so ayeke na point mingi ahon agagne.",
+  "versusTextThumbWar": "Concours ti pouce",
+  "versusTextThumbWarInfo": "Gbu maboko oko na oko, meka gbu pouce ti zo nde na sese na ngoi ti seconde ota.",
+  "versusTextTicTacToe": "Ota na ligne",
+  "versusTextTicTacToeInfo": "Na tour ti ala. Sala ligne ti pione ota ti gagner.",
+  "versusTextTrafficLight": "Feu ti route",
+  "versusTextTrafficLightInfo": "Ku juska feu ayeke ngungunza, na peko mû maboko na bouton ti mo. Mû maboko tongana ayeke bengba ayeke komanse na lege ti faute na mo perdre. Zo so akiri fade fade mingi agagne.",
+  "versusTextTurn": "Tour:",
+  "versusTextTwerkDuel": "Concours ti twerk",
+  "versusTextTwerkDuelInfo": "Joueur use use abina kete twerk. Equipe asoro danse so ayeke fini mingi; ala lingbi soro bina wala pepe.",
+  "versusTextVersus": "Abirie oko",
+  "versusTextVs": "VS",
+  "versusTextWanted": "Zo so i gi",
+  "versusTextWantedFind": "Gi",
+  "versusTextWantedInfo": "Gi aimage ota so afana na popo ti aimage 35 so atambela na ndo ti mo. Zo so agi ota kwe kozo agagne. Na peko ti seconde 20, zo so ayeke na point mingi agagne; tongana ala lingbi, ala lingbi.",
+  "versusTextWins": "agagne!",
+  "volumeTooltip": "Go ti go",
+  "wait": "Ku…",
+  "webLoadGamesFailed": "I lingbi charge ajeux pepe. Ba connexion ti mo.",
+  "whatDoYouPreferUpper": "MO YE ZO WA MINGI?",
+  "yoNuncaUpper": "MBI SALA LA OKO PEPE",
+  "rewardShop_reorderPlayers": "Nzere ordre ti ajoueur encore",
+  "rewardShop_statistics": "Nombre ti jeu",
+  "rewardShop_bottleGame": "Vûnga bouteille",
+  "rewardShop_playTime": "Ngoi ti sala jeu",
+  "rewardShop_features": "Aye so mo lingbi sala",
+  "gameStats_progress": "Aye so mo sala awe na jeu",
+  "gameStats_activity": "Mbi sala jeu ngoi oko wa?",
+  "gameStats_time": "Ngoi",
+  "gameStats_totalTime": "Ngoi kwe",
+  "gameStats_prompts": "Ahunda na adefi",
+  "gameStats_gamesAndSpins": "Ajeux na avûnga",
+  "gameStats_boardSpaces": "Acase ti plateau",
+  "gameStats_group": "Equipe ti mbi",
+  "gameStats_groupSize": "Lengo ti azo ti équipe",
+  "gameStats_groupPlayers": "Mo sala jeu na zo wa?",
+  "gameStats_averagePlayers": "Lengo ti ajoueur na moyenne",
+  "gameStats_noData": "Information ayeke dä ndjoni pepe",
+  "gameStats_versusDraws": "Abirie oko so ala lingbi",
+  "gameStats_versusMatches": "Jeu na mara ti abirie oko",
+  "gameStats_trackingNotice": "I diko anombre fini tongo na ndjoni version so gue na gigi.",
+  "gameStats_spins": "Avûnga",
+  "rouletteModeForFun": "Ndali ti sara ngia"
+}

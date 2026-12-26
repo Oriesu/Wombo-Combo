@@ -1,0 +1,73 @@
+{
+  "@@locale": "tig",
+  "achievementDescription_wombo_combo_bottoms_up": "ክሎም ናይ ምስታይ ፈተነታት ርአ።",
+  "achievementDescription_wombo_combo_rulebook": "ክሎም ሕግታት ርአ።",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo፦ ኩባየ ወድእ",
+  "achievementTitle_wombo_combo_rulebook": "ናይ ሕግ መጽሐፍ Wombo Combo",
+  "boardModeNormal": "ልሙድ",
+  "boardModeWithAlcohol": "ምስል ሰክሪ",
+  "cellRuleTitle": "ሕግ",
+  "cheers": "እግል ጥዕና 🍻",
+  "communistRoundContent": "ናይ ኮሚኒስት ተራ ☭፣ ሓደ ለዓቢ እን ሰቴ ክል ሰብ ልስቴ",
+  "communistRoundTitle": "ናይ ኮሚኒስት ተራ!",
+  "drinkActionTitle": "ምሉእ ስቴ!",
+  "drinkForEachMissing": "እግል ክል ለኢፈልጥካዮ መልሲ ስቴ",
+  "drinkingRules": "ናይ ምስታይ ሕግታት",
+  "drinksHidalgos": "{count, plural, =1{1 ኩባየ ስቴ} other{{count} ኩባያት ስቴ}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{1 ጉንጪ ስቴ} other{{count} ጉንጪ ስቴ}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "ስቴ!",
+  "everyoneDrinks": "ክል ሰብ ልስቴ!",
+  "everyoneFinishesDrink": "ክል ሰብ ኩባየሁ ልወድእ!",
+  "frikiQuestionPenalty": "መልሲ ለኢልፈልጥ አው ለደገመ ሰብ ኩባየሁ ልወድእ",
+  "hidalgoCount": "{count, plural, =1{1 ኩባየ} other{{count} ኩባያት}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "ለከሰረ ሐሽም ልስቴ",
+  "preferenceExplanation": "ክል ሰብ ልመልስ፣ ሐሽር ሕሳብ ለህላ ሰብ ልስቴ",
+  "selectedPlayerDrinks": "ለተሐረ ለዓቢ ልስቴ",
+  "sipCount": "{count, plural, =1{1 ጉንጪ} other{{count} ጉንጪ}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "ለወዴዎ አው እቶም ለተወዴየ ክሎም ልስተው! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{እግል ልሀብ 1 ኩባየ ረከበ} other{እግል ልሀብ {count} ኩባያት ረከበ}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{እግል ልሀብ 1 ጉንጪ ረከበ} other{እግል ልሀብ {count} ጉንጪ ረከበ}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rouletteModeShots": "ሻትስ"
+}

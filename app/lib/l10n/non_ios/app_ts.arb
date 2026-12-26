@@ -1,0 +1,73 @@
+{
+  "@@locale": "ts",
+  "achievementDescription_wombo_combo_bottoms_up": "Kuma mintlhontlho hinkwato yo nwa.",
+  "achievementDescription_wombo_combo_rulebook": "Kuma milawu hinkwato.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Nwa u heta",
+  "achievementTitle_wombo_combo_rulebook": "Buku ya milawu ya Wombo Combo",
+  "boardModeNormal": "Wa ntolovelo",
+  "boardModeWithAlcohol": "Hi byala",
+  "cellRuleTitle": "Nawu",
+  "cheers": "Rihanyo 🍻",
+  "communistRoundContent": "RHAWUNDI YA VUKOMUNISI ☭, loko mutlangi un'we a fanele a nwa, hinkwavo va nwa",
+  "communistRoundTitle": "RHAWUNDI YA VUKOMUNISI!",
+  "drinkActionTitle": "Nwa u heta!",
+  "drinkForEachMissing": "Nwa kan'we eka xin'wana ni xin'wana lexi u tsandzekeke ku xi vula",
+  "drinkingRules": "Milawu yo nwa",
+  "drinksHidalgos": "{count, plural, =1{NWA 1 GILAZI} other{NWA {count} GILAZI}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{NWA KAN'WE} other{NWA {count} WA MINKARHI}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Nwa!",
+  "everyoneDrinks": "Hinkwavo va nwa!",
+  "everyoneFinishesDrink": "Hinkwavo va nwa va heta swo nwa swa vona!",
+  "frikiQuestionPenalty": "Loyi a nga kotiki ku ehleketa hi nhlamulo kumbe a vuyelela yin'wana u nwa a heta swo nwa swa yena",
+  "hidalgoCount": "{count, plural, =1{1 gilazi} other{{count} wa tigilazi}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "Ntlawa lowu hluriwaka wu nwa",
+  "preferenceExplanation": "Hinkwavo va hlamula, lava nga vatsongo va nwa",
+  "selectedPlayerDrinks": "Mutlangi la hlawuriweke u nwa",
+  "sipCount": "{count, plural, =1{kan'we} other{{count} wa minkarhi}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "Lava endleke leswi kumbe lava swi va humeleleke va nwa! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{HLULA 1 GILAZI YO AVA} other{HLULA {count} WA TIGILAZI TO AVA}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{HLULA KU NYIKA UN'WANA A NWA KAN'WE} other{HLULA {count} WA MINKARHI YO AVA}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rouletteModeShots": "Shot"
+}

@@ -10,7 +10,7 @@ void main() {
       'appearanceRed', 'appearanceGreen', 'appearanceBlue', 'appearanceInvalidColor', 'appearanceApply', 'appearanceButton'
     ];
     final rows = appLocalizationData.entries.where((entry) => keys.any(entry.value.containsKey));
-    expect(rows, hasLength(150));
+    expect(rows, hasLength(160));
     for (final entry in rows) {
       expect(keys.every((key) => entry.value[key] is String && (entry.value[key] as String).trim().isNotEmpty), isTrue, reason: entry.key);
       expect(entry.value['appearanceButton'], contains('{n}'), reason: entry.key);

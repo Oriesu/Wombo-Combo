@@ -70,7 +70,14 @@ const Map<String, String> _catalogLanguageNames = <String, String>{
   'tly': 'Tolışi',
   'tzm': 'Tamaziɣt',
   'zdj': 'Shingazidja',
-  'zgh': 'ⵜⴰⵎⴰⵣⵉⵖⵜ'
+  'zgh': 'ⵜⴰⵎⴰⵣⵉⵖⵜ',
+  'man': 'Mandinka',
+  'raj': 'राजस्थानी',
+  'se': 'Davvisámegiella',
+  'sg': 'Sängö',
+  'tig': 'ትግረ',
+  'tmh': 'Tamasheq',
+  'ts': 'Xitsonga'
 };
 
 String? _selectedCatalog(String tag, Set<String> catalogs) =>

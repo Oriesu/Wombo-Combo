@@ -1,0 +1,589 @@
+{
+  "@@locale": "ts",
+  "achievementDescription_christmas_list_switch": "Hi nkarhi wa Khisimusi, susa mutlangi un'we eka nxaxamelo wa vana lavanene wa Santa u n'wi yisa eka wa vana vo biha, kumbe ku suka eka wolowo.",
+  "achievementDescription_countdown_100": "Kuma mintlhontlho ya 100 ya ku hlayela endzhaku.",
+  "achievementDescription_countdown_300": "Kuma mintlhontlho ya 300 ya ku hlayela endzhaku.",
+  "achievementDescription_countdown_all": "Kuma mintlhontlho hinkwato ya ku hlayela endzhaku.",
+  "achievementDescription_daredevil_100": "Kuma mintlhontlho ya 100.",
+  "achievementDescription_daredevil_all": "Kuma mintlhontlho hinkwato.",
+  "achievementDescription_easter_eggs": "Kuma matandza ya nkombo lama tumbetiweke hi nkarhi wa Paseka.",
+  "achievementDescription_filthy_rich": "Hlengeleta 1 000 wa tipoyinti hi nkarhi wun'we.",
+  "achievementDescription_generic_321_played": "Tlanga 3, 2, 1...!",
+  "achievementDescription_generic_all_played": "Ringa tinxaka hinkwato ta mitlangu.",
+  "achievementDescription_generic_impostor_played": "Tlanga Mukanganyisi kan'we.",
+  "achievementDescription_generic_most_likely_played": "Tlanga I mani loyi a nga talaka...?",
+  "achievementDescription_generic_never_played": "Tlanga A ndzi si tshamaka...",
+  "achievementDescription_generic_teams_played": "Tlanga Mintlhontlho ya mintlawa.",
+  "achievementDescription_generic_terrible_played": "Tlanga Swiboho swo biha.",
+  "achievementDescription_generic_truth_dare_played": "Tlanga Ntiyiso kumbe ntlhontlho.",
+  "achievementDescription_generic_versus_played": "Tlanga Mphikizano kan'we.",
+  "achievementDescription_halloween_jokers": "Kombisa majokara ya mune ya Halloween eka tinhulu timbirhi ta makhadi.",
+  "achievementDescription_horse_race_four_suits": "Hlula hi yin'wana ni yin'wana ya mune ya tinxaka ta makhadi.",
+  "achievementDescription_horse_race_played": "Sungula mphikizano wa tihanci.",
+  "achievementDescription_impostor_100": "Eka Mukanganyisi, kuma marito ya 100 yo hambana ya vatlangi lava tolovelekeke.",
+  "achievementDescription_impostor_all": "Eka Mukanganyisi, kuma marito hinkwato ya vatlangi lava tolovelekeke.",
+  "achievementDescription_impostor_role_master": "Eka Mukanganyisi, hlula hi ku va mutlangi wa ntolovelo, mukanganyisi ni mutirhi wa xihundla hi mutlangi un'we.",
+  "achievementDescription_minigame_explorer": "Tlanga mitlangu leyitsongo hinkwato eka galari.",
+  "achievementDescription_most_likely_legend": "Kuma swivutiso hinkwato swa I mani loyi a nga talaka...?",
+  "achievementDescription_never_100": "Kuma swivulwa swa 100 swa A ndzi si tshamaka...",
+  "achievementDescription_never_300": "Kuma swivulwa swa 300 swa A ndzi si tshamaka...",
+  "achievementDescription_never_500": "Kuma swivulwa swa 500 swa A ndzi si tshamaka...",
+  "achievementDescription_never_all": "Kuma swivulwa hinkwato swa A ndzi si tshamaka...",
+  "achievementDescription_roulette_master_of_gambling": "Hlula hi ku becha eka ziro eka rulete.",
+  "achievementDescription_roulette_place_your_bets": "Tlanga rulete kan'we.",
+  "achievementDescription_team_challenge_champion": "Kuma mintlhontlho hinkwato ya mintlawa.",
+  "achievementDescription_terrible_decisions_expert": "Kuma swiboho swo biha hinkwato.",
+  "achievementDescription_truth_seeker": "Kuma swivutiso swa ntiyiso hinkwato.",
+  "achievementDescription_wombo_combo_champion": "Heta ntlangu wun'we wa Wombo Combo.",
+  "achievementDescription_wombo_combo_geek": "Kuma swivutiso swa vutivi hinkwato.",
+  "achievementEasterEgg": "Tandza ra Paseka leri fihliweke",
+  "achievementsCount": "{completed} eka {total} swi pfulekile",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "achievementsLoadError": "A swi kotekanga ku layicha nhluvuko.",
+  "achievementsLocked": "Lokiwile",
+  "achievementsPlayUnavailable": "Google Play Games a yi kumeki sweswi. U nga vona ku humelela ka wena laha.",
+  "achievementsRefreshProgress": "Pfuxeta nhluvuko",
+  "achievementsTitle": "Ku humelela",
+  "achievementsUnlocked": "Pfulekile",
+  "achievementTitle_christmas_list_switch": "Khisimusi: Lonene kumbe wo biha?",
+  "achievementTitle_countdown_100": "3, 2, 1...!: Mutlangi lontshwa",
+  "achievementTitle_countdown_300": "3, 2, 1...!: Mutivi",
+  "achievementTitle_countdown_all": "3, 2, 1...!: Xihontlovila",
+  "achievementTitle_daredevil_100": "Ntiyiso kumbe ntlhontlho: Wa xivindzi",
+  "achievementTitle_daredevil_all": "Ntiyiso kumbe ntlhontlho: Wa xivindzi II",
+  "achievementTitle_easter_eggs": "Paseka: Muhloti wa matandza",
+  "achievementTitle_filthy_rich": "Mufuwi lonkulu",
+  "achievementTitle_generic_321_played": "3, 2, 1...!: Ku hlayela endzhaku ku sungurile",
+  "achievementTitle_generic_all_played": "Mulavisisi wa mitlangu ya nkhuvo",
+  "achievementTitle_generic_impostor_played": "Mukanganyisi: Wa ku ehleketeleriwa",
+  "achievementTitle_generic_most_likely_played": "I mani loyi a nga talaka...?: Nhlawulo wo sungula",
+  "achievementTitle_generic_never_played": "A ndzi si tshamaka...: Rhawundi yo sungula",
+  "achievementTitle_generic_teams_played": "Mintlhontlho ya mintlawa: Mutlangi wa ntlawa",
+  "achievementTitle_generic_terrible_played": "Swiboho swo biha: Nhlawulo wo tika",
+  "achievementTitle_generic_truth_dare_played": "Ntiyiso kumbe ntlhontlho: Nkarhi wa wena",
+  "achievementTitle_generic_versus_played": "Mphikizano: Mphikizano wo sungula",
+  "achievementTitle_halloween_jokers": "Majokara ya mune ya ku hela ka misava",
+  "achievementTitle_horse_race_four_suits": "Mphikizano wa tihanci: Tinxaka ta mune ta makhadi",
+  "achievementTitle_horse_race_played": "Mphikizano wa tihanci: Layini yo sungula",
+  "achievementTitle_impostor_100": "Mukanganyisi: Mutivi wa vuxisi",
+  "achievementTitle_impostor_all": "Mukanganyisi: Xihontlovila",
+  "achievementTitle_impostor_role_master": "Mutivi wa swiyenge hinkwato",
+  "achievementTitle_minigame_explorer": "Mulavisisi wa mitlangu leyitsongo",
+  "achievementTitle_most_likely_legend": "Xihontlovila xa I mani loyi a nga talaka...?",
+  "achievementTitle_never_100": "A ndzi si tshamaka...: Mutlangi lontshwa",
+  "achievementTitle_never_300": "A ndzi si tshamaka...: Mutlangi wa nkarhi na nkarhi",
+  "achievementTitle_never_500": "A ndzi si tshamaka...: Mutivi",
+  "achievementTitle_never_all": "A ndzi si tshamaka...: Xihontlovila",
+  "achievementTitle_roulette_master_of_gambling": "Rulete: Mutivi wa ku becha",
+  "achievementTitle_roulette_place_your_bets": "Rulete: Becha",
+  "achievementTitle_team_challenge_champion": "Muhluri wa mintlhontlho ya mintlawa",
+  "achievementTitle_terrible_decisions_expert": "Mutivi wa swiboho swo biha",
+  "achievementTitle_truth_seeker": "Ntiyiso kumbe ntlhontlho: Mulavisisi wa ntiyiso",
+  "achievementTitle_wombo_combo_champion": "Muhluri wa Wombo Combo",
+  "achievementTitle_wombo_combo_geek": "Mutivi wa Wombo Combo",
+  "add": "Engetela",
+  "addNamesHint": "Engetela mavito",
+  "addNamesUnlockModes": "Engetela vatlangi ku pfula tinxaka tin'wana, mintlhontlho ni swivutiso",
+  "adultWarning": "App leyi yi ni timhaka ta lavakulu ni timhaka ta byala. I ya lavakulu ntsena.",
+  "appearanceApply": "Tirhisa",
+  "appearanceBlue": "Wasi",
+  "appearanceButton": "Batheni {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "appearanceDarkMode": "Xikirini xa munyama",
+  "appearanceEventInterface": "Xikirini xa xiendlakalo",
+  "appearanceGreen": "Rihlaza",
+  "appearanceInvalidColor": "Wo basa ni wa ntima a swi pfumeleriwi.",
+  "appearanceLightColor": "Muhlovo wa xikirini xo vonakala",
+  "appearanceNormalOnly": "Swi tirha eka xikirini xa ntolovelo ntsena; swiendlakalo swi hlayisa mihlovo ya swona.",
+  "appearanceRed": "Wo tshwuka",
+  "appearanceTitle": "Xivumbeko",
+  "appStartupFailed": "A swi kotekanga ku sungula Wombo Combo.\n{error}",
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "back": "Endzhaku",
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "betOnWinningHorse": "Becha hanci leyi u anakanyaka leswaku yi ta hlula",
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "blueTeam": "Ntlawa wa wasi",
+  "bugReportAdditionalInfoHint": "Ku humelele yini? A wu langutele leswaku ku humelela yini?",
+  "bugReportAdditionalInfoLabel": "Rungula ro engetela",
+  "bugReportCategoryFunctionality": "Matirhelo",
+  "bugReportCategoryOther": "Swin'wana",
+  "bugReportCategoryTranslation": "Vuhundzuluxeri",
+  "bugReportDiagnosticsNote": "Rungula ra thekiniki ra xikirini xa sweswi ri engeteleriwa hi roxe. Mavito ya vatlangi a ma katsiwi.",
+  "bugReportSend": "Rhumela xiviko",
+  "bugReportSendFailed": "A swi kotekanga ku rhumela xiviko",
+  "bugReportSendFailedCopied": "A swi kotekanga ku rhumela. Xiviko xi kopiwile eka clipboard.",
+  "bugReportSending": "Ku rhumeriwa…",
+  "bugReportSent": "Xiviko xi rhumeriwile kahle",
+  "bugReportTitle": "Vika xihoxo",
+  "bugReportTypeLabel": "Muxaka wa xihoxo",
+  "cellChallengeTitle": "Ntlhontlho",
+  "cellGeekQuestionTitle": "Xivutiso xa vutivi",
+  "cellLabel": "Xikwere:",
+  "cellNumber": "Xikwere {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "Ku cinca ku hlayisiwa hi koxe",
+  "choose": "Hlawula:",
+  "christmasGoodTeam": "Vana lavanene",
+  "christmasNaughtyTeam": "Vana vo biha",
+  "congratulations": "Ha ku hoyozela!",
+  "continueButton": "Yana mahlweni",
+  "currentPlayers": "Vatlangi va sweswi ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dareUpper": "NTLHONTLHO",
+  "deck": "Ntshunxo wa makhadi",
+  "deckCards": "{count, plural, =0{0 makhadi} =1{1 khadi} other{{count} makhadi}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "discards": "Makhadi lama cukumetiweke",
+  "drawCard": "Teka khadi",
+  "duplicateName": "Vito leri ri kona",
+  "empty": "Ku hava",
+  "enterName": "Nghenisa vito",
+  "everyoneWins": "Hinkwavo va hlurile!",
+  "firstPlayer": "Mutlangi wo sungula",
+  "fortuneWheel": "Vhilwa ra nkateko",
+  "game321Drink": "3, 2, 1...!",
+  "gameBoardNotConfigured": "Xihoxo: Bodo a yi lulamisiwanga",
+  "gameDrinkRoulette": "Rulete",
+  "gameHorseRace": "Mphikizano wa tihanci",
+  "gameImpostor": "Mukanganyisi",
+  "gameMostLikely": "I mani loyi a nga talaka...?",
+  "gameTerribleDecisions": "Swiboho swo biha",
+  "gameTruthDare": "Ntiyiso kumbe ntlhontlho",
+  "gameWomboCombo": "Wombo Combo",
+  "gameYoNunca": "A ndzi si tshamaka...",
+  "homeWidgetFirstLaunch": "Pfula app kan'we ku sungula widget",
+  "horseRaceProgressA11y": "{suit}: xiteji xa {position} eka {total}",
+  "@horseRaceProgressA11y": {
+    "placeholders": {
+      "suit": {
+        "type": "String"
+      },
+      "position": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextAllImpostorsFound": "Vakanganyisi hinkwavo va kumekile!",
+  "impostorTextAtLeastThree": "Ku laveka vatlangi va 3 kumbe ku tlurisa.",
+  "impostorTextBeginDiscussion": "Sungula mbulavurisano",
+  "impostorTextChooseElimination": "Hlawula loyi u lavaka ku n'wi susa. A wu nge tivhoteli.",
+  "impostorTextConfirmVote": "Tiyisisa vhoti",
+  "impostorTextDescribeWords": "Hlamusela marito u nga boxi marito hi woxe. Kuma loyi a kanganyisaka.",
+  "impostorTextEliminatedPlayer": "Mutlangi loyi a susiweke",
+  "impostorTextEveryonesRoles": "Swiyenge swa vanhu hinkwavo",
+  "impostorTextFinishRevealRoles": "Heta u tlhela u komba swiyenge",
+  "impostorTextFirstToSpeak": "Wo sungula ku vula",
+  "impostorTextGameOver": "Ntlangu wu herile",
+  "impostorTextHideCard": "Fihla khadi",
+  "impostorTextImpostor": "Mukanganyisi",
+  "impostorTextImpostorCard": "U mukanganyisi. U nga pfumeleli munhu ku swi tiva!",
+  "@impostorTextImpostorCard": {
+    "description": "Social deduction / bluffing game: the impostor must avoid being recognized by other players. 'Blend in' means act inconspicuously, not physically mix substances."
+  },
+  "impostorTextImpostorCounter": "Vakanganyisi (ku hava rito)",
+  "impostorTextImpostorsWin": "Nhlayo ya vakanganyisi yi ringana kumbe yi hundza nhlayo ya vatlangi lava saleke.",
+  "impostorTextKeyWords": "Marito ya nkoka",
+  "impostorTextKeyWordsInfo": "Eka vatlangi vambirhi va ntolovelo ku va ni rito rin'we ra nkoka ntsena (ku fika eka manharhu). Marito ma aviwa: mutlangi un'wana ni un'wana u kuma khadi rin'we ntsena.",
+  "impostorTextManualVotingInfo": "Tilawuleleni leswaku mi ta vhota njani. App a yi nge hlengeleti tivhoti teto.",
+  "impostorTextMultipleRounds": "Tirhawundi to tala ta ku vhota",
+  "impostorTextMultipleRoundsInfo": "Vuyelelani ku fikela vakanganyisi hinkwavo va kumeka kumbe nhlayo ya vona yi ringana ni ya vatlangi van'wana lava saleke.",
+  "impostorTextNewGame": "Ntlangu lowuntshwa",
+  "impostorTextNextPlayer": "Mutlangi la landzelaka",
+  "impostorTextNextRound": "Rhawundi leyi landzelaka",
+  "impostorTextPassTo": "Nyika",
+  "impostorTextPassVoter": "Nyika xitirhisiwa eka muvhoti. Munhu un'wana a nga fanelanga a vona nhlawulo wa yena.",
+  "impostorTextPlayerCount": "{count} wa vatlangi",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRegular": "Wa ntolovelo",
+  "impostorTextRevealCard": "Kombisa khadi",
+  "impostorTextRoleLimits": "Vakanganyisi: va le hansi ka hafu. Vakanganyisi ni vatirhi va xihundla va hlanganile: ku nga hundzi hafu ya vatlangi.",
+  "impostorTextRoleValue": "Xiyenge: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextRoundNumber": "Rhawundi {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextSecretCard": "Khadi ra wena ra xihundla",
+  "impostorTextSecretVoting": "Ku vhota hi xihundla",
+  "impostorTextSecretVotingInfo": "Mutlangi un'wana ni un'wana u vhota exihundleni.",
+  "impostorTextSeeFinalResult": "Vona mbuyelo wo hetelela",
+  "impostorTextSetUpGame": "Lulamisa ntlangu",
+  "impostorTextShowCandidates": "Kombisa vahlawuriwa",
+  "impostorTextStartError": "A swi kotekanga ku sungula ntlangu. Kambela swiyimiso.",
+  "impostorTextStartGame": "Sungula ntlangu",
+  "impostorTextStartSecretVoting": "Sungula ku vhota hi xihundla",
+  "impostorTextTimeToGiveClues": "I nkarhi wo nyika vuthala!",
+  "impostorTextUndercover": "Mutirhi wa xihundla",
+  "impostorTextUndercoverCounter": "Vatirhi va xihundla (rito ro fana)",
+  "impostorTextUndercoverInfo": "Mutirhi wa xihundla u vona rito rin'wana naswona a nga tivi xiyenge xa yena.",
+  "impostorTextVoteAgain": "Vhota nakambe",
+  "impostorTextVotesCount": "{count} wa tivhoti",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingComplete": "Ku vhota ku herile.",
+  "impostorTextVotingResults": "Mimbuyelo ya ku vhota",
+  "impostorTextVotingTie": "Ku ringana: a ku na munhu la susiwaka.",
+  "lastPlayer": "Mutlangi wo hetelela",
+  "managePlayers": "Lawula vatlangi",
+  "managePlayersButton": "Lawula vatlangi",
+  "manageTeam": "Lawula ntlawa",
+  "mostLikelyUpper": "I MANI LOYI A NGA TALAKA...?",
+  "myBets": "Ku becha ka mina:",
+  "nameTooLong": "Vito a ri nge hundzi swihlawulekisi swa 15",
+  "next": "Mahlweni",
+  "nextChallenge": "Ntlhontlho lowu landzelaka",
+  "nextPlayer": "Mutlangi la landzelaka",
+  "noBetsYet": "Ku hava ku becha sweswi",
+  "noChanges": "KU HAVA KU CINCA",
+  "placeYourBets": "Bechani!",
+  "playAgain": "Tlanga nakambe",
+  "playerNameHint": "Vito ra mutlangi",
+  "playersLabel": "Vatlangi:",
+  "playersReady": "{count, plural, =1{1 mutlangi la lunghekeke} other{{count} vatlangi va lunghekile}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playerWon": "{player} u hlurile eka ntlangu",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "preferenceTitle": "U nga hlawula yini?",
+  "previous": "Lowu hundzeke",
+  "privacyOptionsTooltip": "Swihlawulekisi swa vuhlayiseki bya vuxokoxoko",
+  "raceAboutToStart": "Mphikizano wu le kusuhi ni ku sungula!",
+  "redTeam": "Ntlawa wo tshwuka",
+  "rewardShop_balance": "Balansi",
+  "rewardShop_billiards": "Bolo ya biliyadi",
+  "rewardShop_bowling": "Phini ya bowling",
+  "rewardShop_bunny": "Mpfundla wa Paseka",
+  "rewardShop_buy": "Xava",
+  "rewardShop_can": "Toti ya soda",
+  "rewardShop_controller": "Kontrola ya ntlangu",
+  "rewardShop_dart": "Museve wa darts",
+  "rewardShop_disco": "Bolo ya disko",
+  "rewardShop_fortuneWheel": "Vhilwa ra nkateko",
+  "rewardShop_gift": "Santa Claus",
+  "rewardShop_glass": "Gilazi leyi nga hava",
+  "rewardShop_heel": "Xirhendze xo leha",
+  "rewardShop_horse": "Hanci",
+  "rewardShop_ice": "Xiphemu xa ayisi",
+  "rewardShop_images": "Swifaniso swa vatlangi",
+  "rewardShop_impostor": "Mukanganyisi",
+  "rewardShop_joker": "Jokara",
+  "rewardShop_linkedPlayers": "Hlanganisa vatlangi",
+  "rewardShop_manualIcons": "Hlawula swifaniso swa vatlangi",
+  "rewardShop_nextRefresh": "Swi pfuxetiwa hi {time}",
+  "rewardShop_phone": "Riqingho",
+  "rewardShop_pumpkin": "Rhanga",
+  "rewardShop_soda": "Bodhlela ra soda",
+  "rewardShop_title": "Vhengele ra tihakelo",
+  "rouletteBlack": "Ntima",
+  "rouletteBlackUpper": "NTIMA",
+  "rouletteColorResult": "Muhlovo: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "rouletteColumnOne": "Kholomu ya 1",
+  "rouletteColumnThree": "Kholomu ya 3",
+  "rouletteColumnTwo": "Kholomu ya 2",
+  "rouletteEven": "Nhlayo-ndzingano",
+  "rouletteEvenUpper": "NDZINGANO",
+  "rouletteFirstDozen": "1–12",
+  "rouletteGreen": "Rihlaza",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteOdd": "Nhlayo-fadzenga",
+  "rouletteOddUpper": "FADZENGA",
+  "roulettePayoutTwoToOne": "2 eka 1",
+  "rouletteRed": "Wo tshwuka",
+  "rouletteRedUpper": "WO TSHWUKA",
+  "rouletteResult": "Mbuyelo wa rulete",
+  "rouletteSecondDozen": "13–24",
+  "rouletteThirdDozen": "25–36",
+  "secondsRemaining": "tisekoni leti saleke",
+  "skipTimer": "Tlula thayimara",
+  "spinRoulette": "Rhendzeleta rulete",
+  "startRace": "Sungula mphikizano",
+  "startTimer": "Sungula thayimara",
+  "suitBastos": "Tinhonga",
+  "suitCopas": "Tikhapu",
+  "suitEspadas": "Matlharhi",
+  "suitOros": "Timali ta nsimbi",
+  "supportLicenses": "Hi Wombo Combo",
+  "supportOnlineProjects": "U nga ndzi pfuna ku hlayisa tiphurojeke ta mina eka inthanete!",
+  "supportOpenLinkFailed": "A swi kotekanga ku pfula linki.",
+  "supportOtherProjects": "Tiphurojeke tin'wana",
+  "supportProjectTooltip": "Seketela phurojeke",
+  "tapAnywhereToContinue": "Khomisa kwihi na kwihi ku ya mahlweni",
+  "tapDiceToRoll": "Khomisa dayizi\nku yi hoxa",
+  "tapToSkip": "Khomisa ku tlula",
+  "teams": "Mintlawa",
+  "thanksForPlaying": "Hi nkhensa ku tlanga Wombo Combo!",
+  "timeUp": "Nkarhi wu herile!",
+  "truthTitle": "Ntiyiso",
+  "truthUpper": "NTIYISO",
+  "turnOf": "Nkarhi wa:",
+  "versusTextArmWrestle": "Mphikizano wa mavoko",
+  "versusTextArmWrestleInfo": "Vekani swikokola swa n'wina etafuleni ro tiya, khomanani mavoko kutani mi ringeta ku susumeta voko ra mutlangi un'wana ri ya ehansi. Yimani hi ku hatlisa loko swi vava.",
+  "versusTextBetPrompt": "U anakanya leswaku i mani a nga ta hlula? Becha!",
+  "versusTextBlackjack": "Blackjack",
+  "versusTextBlackjackHit": "Teka khadi",
+  "versusTextBlackjackInfo": "Mutlangi un'wana ni un'wana u kuma makhadi mambirhi. Teka man'wana kumbe yima. Nhlayo ya le henhla leyi nga hundziki 21 yi hlula.",
+  "minigamesTitle": "Mitlangu leyitsongo",
+  "versusTextConnectFour": "Mune eka layini",
+  "versusTextConnectFourInfo": "Hoxa xiphemu eka kholomu. Endla layini ya swiphemu swa mune hi tlhelo, hi ku ya ehenhla na le hansi kumbe hi diagonali ku hlula.",
+  "versusTextSlidingTicTacToe": "Tik-tak-toe leyi susiwayo",
+  "versusTextSlidingTicTacToeInfo": "Vekani swiphemu swinharhu hi munhu, kutani mi endla ku fambisa ku fika eka ntlhanu hi munhu. Fambisa xin'we xa swiphemu swa wena eka xikwere xihi na xihi lexi nga hava. Swinharhu eka layini swi hlula. Loko swi nga koteki, ku ringana endzhaku ka mikarhi ya nhungu hi munhu.",
+  "versusTextSelectPiece": "Hlawula xiphemu",
+  "versusTextSelectDestination": "Hlawula xikwere lexi nga hava",
+  "versusTextBrisca": "Brisca",
+  "versusTextBriscaInfo": "Makhadi manharhu hi munhu, mikarhi yinharhu. Khadi ra trumfu ra le henhla ri hlula, kumbe khadi ra le henhla ra muxaka lowu rhangeke. Muhluri u rhanga nkarhi lowu landzelaka.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. La hlulaka mikarhi yo tala u hlula.",
+  "versusTextBriscaTrump": "Trumfu",
+  "versusTextBriscaShowHand": "Kombisa makhadi ya mina",
+  "versusTextBriscaNextTrick": "Nkarhi lowu landzelaka",
+  "versusTextSecretSum": "Nhlayo ya xihundla",
+  "versusTextSecretSumInfo": "Mutlangi un'wana ni un'wana u hlawula nhlayo ya 1 ku ya eka 3 hi xihundla, a kumbetela nhlayo ya tinhlayo timbirhi ku suka eka 2 ku fika eka 6. Muvhumbi la nga ekusuhi swinene u hlula. Ku hambana loku ringanaka i ku ringana.",
+  "versusTextSecretNumber": "Nhlayo ya xihundla",
+  "versusTextTotalGuess": "Kumbetela nhlayo leyi hlanganisiweke",
+  "versusTextConfirmChoice": "Tiyisisa",
+  "versusTextBlackjackStand": "Yima",
+  "versusTextBoardMatch": "---- na ---- va phikizana eka ****",
+  "versusTextCard": "Khadi",
+  "versusTextCardMatch": "Makhadi lama fanaka",
+  "versusTextCardMatchCorrect": "Swi lulamile! +1",
+  "versusTextCardMatchFalse": "Swi hoxekile! -1",
+  "versusTextCardMatchInfo": "Languta makhadi mambirhi hi tisekoni ta 20. Loko ma ri ni nhlayo leyi fanaka, khomisa batheni ya wena u rhangela mutlangi un'wana. Ku khomisa ko sungula loku lulameke ku nyika 1 poyinti; ku khomisa loko tinhlayo ti hambana ku susa 1 poyinti. La nga ni tipoyinti to tala u hlula.",
+  "versusTextCardMatchRound": "Phere",
+  "versusTextCardMatchTap": "SWI FANA!",
+  "versusTextCardRank": "nhlayo ya khadi",
+  "versusTextCell": "Xikwere",
+  "versusTextClockPass": "Nyika riqingho eka",
+  "versusTextClockRunning": "Nkarhi wu fihliwile. Yimisa ekusuhi swinene ni tisekoni ta ntlhanu.",
+  "versusTextClockStart": "Sungula thayimara",
+  "versusTextClockStop": "YIMISA!",
+  "versusTextClockTarget": "Xikongomelo: 5.000 s",
+  "versusTextClover": "trefo",
+  "versusTextCoin": "Mali ya nsimbi",
+  "versusTextCrown": "harhi",
+  "versusTextDanceDuel": "Mphikizano wa ku cina",
+  "versusTextDanceDuelInfo": "Havambiri cinani tisekoni ta 20 hi risimu kumbe ritimu leri hlawuriweke hi ntlawa. Van'wana hinkwavo va hlawula muhluri.",
+  "versusTextDiamond": "dayimani",
+  "versusTextDiceDuel": "Mphikizano wa dayizi",
+  "versusTextDiceDuelInfo": "Mutlangi un'wana ni un'wana u hoxa dayizi yin'we. Nhlayo ya le henhla yi hlula; tinhlayo leti fanaka ta ringana.",
+  "versusTextDiceRoll": "Hoxa dayizi",
+  "versusTextDraw": "Ku ringana!",
+  "versusTextEmptyCell": "ku hava",
+  "versusTextFaceDown": "xikandza xi languta ehansi",
+  "versusTextFashionShow": "Mphikizano wa catwalk",
+  "versusTextFashionShowInfo": "Cincanani ku famba hi ndlela ya fexeni yo hlawuleka swinene. Un'wana ni un'wana u ni ku fika eka tisekoni ta 20. Ntlawa wu vhota ndlela leyinene ngopfu.",
+  "versusTextFlexibilityDuel": "Mphikizano wa ku olova ka miri",
+  "versusTextFlexibilityDuelInfo": "Yimani hi matsolo lama lulameke kutani mi ringeta ku khumba swikunwana swa milenge. Mutlangi la fikaka ekule swinene a nga govi matsolo u hlula. Mi nga tisusumeti hi ku sindzisa.",
+  "versusTextFloorRaceDuel": "Mphikizano ehansi",
+  "versusTextFloorRaceDuelInfo": "Ehansi loku nga hava swilo ni ku hlayiseka, havambiri etlelani hi milenge yi hlanganile ni mavoko etlhelo ka miri. Fambani ku fika eka layini yo hetelela leyi nga ekusuhi leyi mi pfumelelaneke ha yona mi nga si yima. Yimani loko mi twa ku nga tsaki.",
+  "versusTextHeart": "mbilu",
+  "versusTextHigher": "Ehenhla",
+  "versusTextHigherContinue": "Khadi leri landzelaka",
+  "versusTextHigherCorrect": "Swi lulamile!",
+  "versusTextHigherLower": "Ehenhla kumbe ehansi",
+  "versusTextHigherLowerInfo": "Cincanani hi riqingho. Mutlangi un'wana ni un'wana u kumbetela loko khadi leri landzelaka ri ta va ra le henhla kumbe ehansi, ka ntlhanu. Ace i ya le henhla ngopfu; la nga ni ku kumbetela ko tala loku lulameke u hlula.",
+  "versusTextHigherPass": "Nyika riqingho eka",
+  "versusTextHigherProgress": "Nkumbetelo",
+  "versusTextHigherReady": "Kombisa khadi ra mina",
+  "versusTextHigherWrong": "Swi hoxekile!",
+  "versusTextHighFive": "Mphikizano wa ku hatla",
+  "versusTextHighFiveInfo": "Andlalani mavoko. Mutlangi un'wana ni un'wana u ni miringo yinharhu yo khumba voko ra mutlangi un'wana a nga si ri tlherisela endzhaku. Cincani swiyenge endzhaku ka ku ringeta kun'wana ni kun'wana.",
+  "versusTextJokeDuel": "Mphikizano wa mafenya yo biha",
+  "versusTextJokeDuelInfo": "Cincanani ku vula mafenya yo pfumala vutlhari mi nga hleki. Mutlangi wo sungula ku hleka u hluriwa. Loko havambiri va nga hleki, ntlawa wu hlawula loyi a hlekisaka swinene.",
+  "versusTextLightFalseStart": "Ku sungula ka mavunwa",
+  "versusTextLightFinished": "Swi herile",
+  "versusTextLightNoReaction": "Ku hava nhlamulo",
+  "versusTextLightNow": "FAMBA!",
+  "versusTextLightPress": "KHOMISA!",
+  "versusTextLightWait": "YIMELA",
+  "versusTextLower": "Ehansi",
+  "versusTextMatched": "swi fambelana",
+  "versusTextMemory": "Miehleketo",
+  "versusTextMemoryInfo": "Kuma tiphere leti fanaka. Phere leyi fambelanaka yi ku nyika nkarhi wun'wana.",
+  "versusTextObjectFlirtDuel": "Mphikizano wa ku gangisa swilo",
+  "versusTextObjectFlirtDuelInfo": "Mutlangi un'wana ni un'wana u vula ku bumabumela hi vuhungasi ni vutumbuluxi eka xilo lexi nga hanyiki, ku fana ni rivoni kumbe xikhigelo. Ntlawa wu vhota xiendlo lexi hlekisaka swinene.",
+  "versusTextOddsEvens": "Fadzenga kumbe ndzingano",
+  "versusTextOddsEvensInfo": "Hlawulani fadzenga kumbe ndzingano, kutani havambiri va komba tintiho ku suka eka 0 ku fika eka 5 hi nkarhi wun'we. Hlanganisa tinhlayo ku kuma muhluri.",
+  "versusTextParanormalStoryDuel": "Timhaka ta swilo swo hlamarisa",
+  "versusTextParanormalStoryDuelInfo": "Mutlangi un'wana ni un'wana u rungula mhaka ya yena leyi hlamarisaka swinene ya swilo swo hlamarisa kumbe swa xihundla. Ntlawa wu vhota mhaka leyi hlamarisaka ngopfu.",
+  "versusTextPerfectTimer": "Xipimelo xa nkarhi lexi hetisekeke",
+  "versusTextPerfectTimerInfo": "Mutlangi un'wana ni un'wana u fanele a yimisa xipimelo xa nkarhi lexi fihliweke hi xihundla ekusuhi swinene ni tisekoni ta 5.000. Nyikanani riqingho loko mi cinca mikarhi. La nga ekusuhi ngopfu u hlula.",
+  "versusTextPoker": "Phokara ya makhadi ya 5",
+  "versusTextPokerDraw": "Tiyisisa makhadi",
+  "versusTextPokerIntro": "Mutlangi un'wana ni un'wana u kuma makhadi ya ntlhanu naswona a nga cinca ku fika eka manharhu. Ntlawa wa makhadi lowunene swinene wu hlula. Nyikanani riqingho loko mi cinca mikarhi.",
+  "versusTextPokerPass": "Nyika riqingho eka mutlangi loyi vito ra yena ri kombisiweke. Yena ntsena a nga kombisaka makhadi ya yena.",
+  "versusTextPokerReveal": "Kombisa makhadi ya mina",
+  "versusTextPokerSelection": "Hlawula ku fika eka makhadi manharhu yo cinca, kumbe hlayisa hinkwato ya ntlhanu.",
+  "versusTextPong": "Retro Pong",
+  "versusTextPongField": "Pong hi ku yima. Fambisa phadi ra le henhla kumbe ra le hansi hi tlhelo.",
+  "versusTextPongInfo": "Mutlangi un'wana ni un'wana u lawula phadi leri nga emakumu ka riqingho ra yena. Wo sungula ku kuma tipoyinti ta 3 u hlula.",
+  "versusTextPrecision": "Ku pakanisa",
+  "versusTextPrecisionAttempt": "Ku ringeta",
+  "versusTextPrecisionInfo": "Vatlangi havambirhi va yimisa mfungho wa vona lowu fambaka ekusuhi swinene ni le xivindzini. Mun'wana ni mun'wana u ni ku ringeta ka 3 ni tisekoni ta 15 hinkwato. Ku ringeta kun'wana ni kun'wana ku tisa ku fika eka tipoyinti ta 100; la nga ni nhlayo yo tala u hlula.",
+  "versusTextPrecisionLast": "Ku ringeta ko hetelela",
+  "versusTextPrecisionPoints": "tipoyinti",
+  "versusTextPrecisionStop": "YIMISA!",
+  "versusTextPrecisionTarget": "Yimisa mfungho lowu fambaka exivindzini",
+  "versusTextPushUpDuel": "Mphikizano wa push-up",
+  "versusTextPushUpDuelInfo": "Havambiri endlani tipush-up to tala hi ndlela leyi faneleke eka tisekoni ta 20. Hlayani ntsena leti endliweke kahle ti hetisekile; la endleke to tala u hlula. Yimani loko mi twa ku vava.",
+  "versusTextRockPaper": "Ribye, phepha, xikero",
+  "versusTextRockPaperInfo": "Eka tinharhu, havambiri kombisani ribye, phepha kumbe xikero. La hlulaka timbirhi eka tinharhu u hlula.",
+  "versusTextSpade": "spade",
+  "versusTextSquatDuel": "Mphikizano wa squat",
+  "versusTextSquatDuelInfo": "Havambiri endlani tisquat to tala hi ndlela leyi faneleke eka tisekoni ta 20. Hlayani ntsena leti endliweke kahle ti hetisekile; la endleke to tala u hlula. Yimani loko mi twa ku vava.",
+  "versusTextStaring": "Mphikizano wo langutana",
+  "versusTextStaringInfo": "Langutanani ematihlweni. Wo sungula ku pfala tihlo ni ku tlhela a pfula kumbe ku hleka u hluriwa.",
+  "versusTextStart": "Sungula",
+  "versusTextTap": "KHOMISA!",
+  "versusTextTapRace": "Mphikizano wo khomisa",
+  "versusTextTapRaceInfo": "Vatlangi havambirhi va khomisa tibatheni ta vona hi ku hatlisa swinene hi tisekoni ta 10. La nga ni tipoyinti to tala u hlula.",
+  "versusTextThumbWar": "Nxaka wa rintiho lerikulu",
+  "versusTextThumbWarInfo": "Khomanani mavoko kutani mi ringeta ku khoma rintiho lerikulu ra mutlangi un'wana hi tisekoni tinharhu.",
+  "versusTextTicTacToe": "Tik-tak-toe",
+  "versusTextTicTacToeInfo": "Cincanani ku tlanga. Endlani layini ya swinharhu ku hlula.",
+  "versusTextTrafficLight": "Mavoni ya le magondzweni",
+  "versusTextTrafficLightInfo": "Yimela muhlovo wa rihlaza, kutani u khomisa batheni ya wena. Ku khomisa loko ku tshwuka i ku sungula hi ku hatlisa ni ku hluriwa. La hlamulaka hi ku hatlisa swinene u hlula.",
+  "versusTextTurn": "Nkarhi:",
+  "versusTextTwerkDuel": "Mphikizano wa twerk",
+  "versusTextTwerkDuelInfo": "Vatlangi havambirhi va cina twerk leyitsongo. Ntlawa wu vhota xiendlo xo hlawuleka swinene; ku hlanganyela a swi sindzisiwi.",
+  "versusTextVersus": "Mphikizano",
+  "versusTextVs": "VS",
+  "versusTextWanted": "Laviwa",
+  "versusTextWantedFind": "Kuma",
+  "versusTextWantedInfo": "Kuma swifaniso swa 3 leswi fanaka eka swifaniso swa 35 leswi fambaka endhawini ya wena. Wo sungula ku kuma hinkwato ta 3 u hlula. Endzhaku ka tisekoni ta 20, la nga ni tipoyinti to tala u hlula; tipoyinti leti ringanaka i ku ringana.",
+  "versusTextWins": "u hlurile!",
+  "volumeTooltip": "Mpfumawulo",
+  "wait": "Yimela...",
+  "webLoadGamesFailed": "A swi kotekanga ku layicha mitlangu. Kambela vuhlanganisi bya inthanete.",
+  "whatDoYouPreferUpper": "U NGA HLAWULA YINI?",
+  "yoNuncaUpper": "A NDZI SI TSHAMAKA...",
+  "rewardShop_reorderPlayers": "Cinca ndzandzelelano wa vatlangi",
+  "rewardShop_statistics": "Tinhlayo ta ntlangu",
+  "rewardShop_bottleGame": "Rhendzeleta bodhlela",
+  "rewardShop_playTime": "Nkarhi wo tlanga",
+  "rewardShop_features": "Swilo leswi tirhaka",
+  "gameStats_progress": "Nhluvuko wa ntlangu",
+  "gameStats_activity": "Ndzi tlangile ku fikela kwihi?",
+  "gameStats_time": "Nkarhi",
+  "gameStats_totalTime": "Nkarhi hinkwato",
+  "gameStats_prompts": "Swivutiso ni mintlhontlho",
+  "gameStats_gamesAndSpins": "Mitlangu ni ku rhendzeleta",
+  "gameStats_boardSpaces": "Swikwere swa bodo",
+  "gameStats_group": "Ntlawa wa mina",
+  "gameStats_groupSize": "Vukulu bya ntlawa",
+  "gameStats_groupPlayers": "U tlanga na mani?",
+  "gameStats_averagePlayers": "Nhlayo ya le xikarhini ya vatlangi",
+  "gameStats_noData": "Ku hava rungula sweswi",
+  "gameStats_versusDraws": "Ku ringana ka mphikizano",
+  "gameStats_versusMatches": "Mitlangu hi muxaka wa mphikizano",
+  "gameStats_trackingNotice": "Tinhlayo letintshwa ti rhekhodiwa ku sukela eka mpfuxeto lowu.",
+  "gameStats_spins": "Ku rhendzeleta",
+  "rouletteModeForFun": "Ku tiphina ntsena"
+}

@@ -1,0 +1,73 @@
+{
+  "@@locale": "sg",
+  "achievementDescription_wombo_combo_bottoms_up": "Ga na atene ti nyon sâmba kwe.",
+  "achievementDescription_wombo_combo_rulebook": "Ga na arègle kwe.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Nyon verre ni kwe",
+  "achievementTitle_wombo_combo_rulebook": "Buku ti règle ti Wombo Combo",
+  "boardModeNormal": "So ayeke na ngoi kwe",
+  "boardModeWithAlcohol": "Na sâmba",
+  "cellRuleTitle": "Règle",
+  "cheers": "Balao 🍻",
+  "communistRoundContent": "TOUR TI COMMUNISTE ☭, tongana joueur oko alingbi nyon, azo kwe anyon",
+  "communistRoundTitle": "TOUR TI COMMUNISTE!",
+  "drinkActionTitle": "Nyon!",
+  "drinkForEachMissing": "Nyon ndali ti ye oko oko so mo gi pepe",
+  "drinkingRules": "Arègle ti nyon sâmba",
+  "drinksHidalgos": "{count, plural, =1{NYON VERRE 1} other{NYON AVERRE {count}}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{NYON KETE 1} other{NYON KETE {count}}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Nyon!",
+  "everyoneDrinks": "Azo kwe anyon!",
+  "everyoneFinishesDrink": "Azo kwe anyon verre ti ala kwe!",
+  "frikiQuestionPenalty": "Zo so agi réponse pepe wala akiri tene oko so i tene awe anyon verre ti lo kwe",
+  "hidalgoCount": "{count, plural, =1{verre 1} other{averre {count}}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "Equipe so aperdre anyon",
+  "preferenceExplanation": "Azo kwe akiri na réponse, azo kete anyon",
+  "selectedPlayerDrinks": "Joueur so i soro anyon",
+  "sipCount": "{count, plural, =1{kete 1} other{kete {count}}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "Azo so asala ye ni awe wala i sala ye ni na ala anyon! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{AGAGNE VERRE 1 TI MU NA ZO NDE} other{AGAGNE AVERRE {count} TI MU NA ZO NDE}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{AGAGNE KETE 1 TI MU NA ZO NDE} other{AGAGNE KETE {count} TI MU NA ZO NDE}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rouletteModeShots": "Shots"
+}

@@ -1,0 +1,73 @@
+{
+  "@@locale": "man_Nkoo",
+  "achievementDescription_wombo_combo_bottoms_up": "ߡߌ߲߬ߠߌ߲ ߞߎߡߊ ߟߎ߬ ߓߍ߯ ߢߌߣߌ ߞߊ߬ ߊ߬ ߛߐ߬ߘߐ߲߬.",
+  "achievementDescription_wombo_combo_rulebook": "ߘߋߝߌߏ ߟߎ ߓߍ߯ ߢߌߣߌ ߞߊ߬ ߊ߬ ߛߐ߬ߘߐ߲߬.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: ߡߍ߲ ߞߊ߬ ߊ߬ ߓߊ߲",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo ߟߊ߫ ߘߋߝߌߏ ߟߊ߫ ߓߎߞߏ߯",
+  "boardModeNormal": "ߞߏߕߏ߯",
+  "boardModeWithAlcohol": "ߣߌ߫ ߘߏߟߏ ߦߋ߫",
+  "cellRuleTitle": "ߘߋߝߌߏ",
+  "cheers": "ߊߟߎ߫ ߓߍ߯ ߦߋ߫ ߡߍ߲ 🍻",
+  "communistRoundContent": "ߞߏߡߎߣߌߛߌ ߕߎߙߒ ☭߸ ߣߌ߫ ߕߏߟߏ߲ߠߊ ߞߋߟߋ߲ ߞߊ߬ ߡߍ߲߸ ߓߍ߯ ߓߍ߫ ߡߍ߲",
+  "communistRoundTitle": "ߞߏߡߎߣߌߛߌ ߕߎߙߒ߹",
+  "drinkActionTitle": "ߡߍ߲߹",
+  "drinkForEachMissing": "ߞߋߟߋ߲-ߞߋߟߋ߲ ߡߍ߲ ߡߍ߲ ߠߎ߬ ߌ ߡߊ߫ ߛߐ߬ߘߐ߲߬ ߞߏߛߏ߲",
+  "drinkingRules": "ߡߌ߲߬ߠߌ߲ ߘߋߝߌߏ ߟߎ",
+  "drinksHidalgos": "{count, plural, =1{koppo 1 ߡߍ߲} other{koppo {count} ߡߍ߲}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{minli 1 ߡߍ߲} other{minli {count} ߡߍ߲}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "ߡߍ߲߹",
+  "everyoneDrinks": "ߓߍ߯ ߦߋ߫ ߡߍ߲߹",
+  "everyoneFinishesDrink": "ߓߍ߯ ߞߊ߬ ߌ ߟߊ߫ ߡߍ߲ ߝߋ߲ ߡߍ߲ ߞߊ߬ ߊ߬ ߓߊ߲߹",
+  "frikiQuestionPenalty": "ߡߐ߱ ߡߍ߲ ߡߊ߫ ߛߋ߫ ߞߊ߬ ߖߋ߬ߓߌ߬ ߛߐ߬ߘߐ߲߬ ߥߊߟߌߡߊ ߊ߬ ߞߊ߬ ߞߋߟߋ߲ ߝߏߕߊ ߞߏ߫ ߕߎ߲߸ ߊ߬ ߦߋ߫ ߊ߬ ߟߊ߫ ߡߍ߲ ߝߋ߲ ߡߍ߲ ߞߊ߬ ߊ߬ ߓߊ߲",
+  "hidalgoCount": "{count, plural, =1{koppo 1} other{koppo {count}}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "ߞߊߝߏ ߡߍ߲ ߝߌߟߌ߲ߕߊ߸ ߊ߬ ߓߍ߫ ߡߍ߲",
+  "preferenceExplanation": "ߓߍ߯ ߦߋ߫ ߖߋ߬ߓߌ߬߸ ߡߐ߱ ߘߌ߲ߣߎ ߡߍ߲ ߞߊ߬ ߘߏߦߌ߸ ߏ߬ ߟߎ߬ ߦߋ߫ ߡߍ߲",
+  "selectedPlayerDrinks": "ߕߏߟߏ߲ߠߊ ߛߎߥߊߘߌ߲ߕߊ ߓߍ߫ ߡߍ߲",
+  "sipCount": "{count, plural, =1{minli 1} other{minli {count}}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "ߡߐ߱ ߡߍ߲ ߠߎ߬ ߦߋ߫ ߊ߬ ߞߍ߫ ߥߊߟߌߡߊ ߊ߬ ߞߋ߯ߕߊ ߌ ߡߊ߫߸ ߊߟߎ߫ ߦߋ߫ ߡߍ߲߹ 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{A ߦߋ߫ ߞߏߔߔߏ 1 ߣߏ ߞߊ߬ ߊ߬ ߘߌ} other{A ߦߋ߫ ߞߏߔߔߏ {count} ߣߏ ߞߊ߬ ߊ߬ ߘߌ}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{A ߦߋ߫ ߡߌ߲߬ߠߌ߲ 1 ߣߏ ߞߊ߬ ߊ߬ ߘߌ} other{A ߦߋ߫ ߡߌ߲߬ߠߌ߲ {count} ߣߏ ߞߊ߬ ߊ߬ ߘߌ}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rouletteModeShots": "ߛߤߏߕߛ"
+}

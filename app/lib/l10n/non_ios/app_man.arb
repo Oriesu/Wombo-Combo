@@ -1,0 +1,73 @@
+{
+  "@@locale": "man",
+  "achievementDescription_wombo_combo_bottoms_up": "Minni kumaalu bee ñini ka a soto.",
+  "achievementDescription_wombo_combo_rulebook": "Kantoo lu bee ñini ka a soto.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Min ka a ban",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo la kantoo la bukoo",
+  "boardModeNormal": "Kotoo",
+  "boardModeWithAlcohol": "Niŋ dolo ye",
+  "cellRuleTitle": "Kantoo",
+  "cheers": "Ali bee ye min 🍻",
+  "communistRoundContent": "KOMUNISI TURN ☭, ni tuloŋkeelaa kiliŋ ka min, bee be min",
+  "communistRoundTitle": "KOMUNISI TURN!",
+  "drinkActionTitle": "Min!",
+  "drinkForEachMissing": "Kiliŋ-kiliŋ min minnu i ma soto koson",
+  "drinkingRules": "Minni kantoo lu",
+  "drinksHidalgos": "{count, plural, =1{WERROO 1 MIN} other{WERROO {count} MIN}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{MINNI 1 MIN} other{MINNI {count} MIN}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Min!",
+  "everyoneDrinks": "Bee ye min!",
+  "everyoneFinishesDrink": "Bee ka i la min feŋ min ka a ban!",
+  "frikiQuestionPenalty": "Moo min ma se ka jaabi soto walima a ka kiliŋ fota ko tuŋ, a ye a la min feŋ min ka a ban",
+  "hidalgoCount": "{count, plural, =1{werroo 1} other{werroo {count}}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "Kafoo min filinta, a be min",
+  "preferenceExplanation": "Bee ye jaabi, moo dinnu min ka doyi, olu ye min",
+  "selectedPlayerDrinks": "Tuloŋkeelaa sugandinta be min",
+  "sipCount": "{count, plural, =1{minni 1} other{minni {count}}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "Moo minnu ye a ke walima a keeta i ma, ali ye min! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{A YE WERROO 1 NO KA A DI} other{A YE WERROO {count} NO KA A DI}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{A YE MINNI 1 NO KA A DI} other{A YE MINNI {count} NO KA A DI}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rouletteModeShots": "Shots"
+}

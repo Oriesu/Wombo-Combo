@@ -1,0 +1,73 @@
+{
+  "@@locale": "tmh",
+  "achievementDescription_wombo_combo_bottoms_up": "Ănhəy tənnawen kul n-əšwu.",
+  "achievementDescription_wombo_combo_rulebook": "Ănhəy ilugan kul.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Ašwu alkăs ketnet",
+  "achievementTitle_wombo_combo_rulebook": "Ilugan n-Wombo Combo",
+  "boardModeNormal": "Iɛadîn",
+  "boardModeWithAlcohol": "Dər alkol",
+  "cellRuleTitle": "Alugan",
+  "cheers": "Əšwăt s-isalan n-tənnəmert 🍻",
+  "communistRoundContent": "TOUR N-KOMINIS ☭, ma iqqan i-amuddan iyen ad išwu, kul məddăn ad əšwăn",
+  "communistRoundTitle": "TOUR N-KOMINIS!",
+  "drinkActionTitle": "Ašwu!",
+  "drinkForEachMissing": "Ašwu fəl kul iyen wa wăr tufăd",
+  "drinkingRules": "Ilugan n-əšwu",
+  "drinksHidalgos": "{count, plural, =1{AŠWU 1 ALKĂS} other{AŠWU {count} ILKĂSAN}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{AŠWU 1 IKET} other{AŠWU {count} IKATĂN}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Ašwu!",
+  "everyoneDrinks": "Məddăn kul ad əšwăn!",
+  "everyoneFinishesDrink": "Məddăn kul ad əšwăn əšwi-năsăn ketnet!",
+  "frikiQuestionPenalty": "Wa wăr iddob ad i-d-yaf iyen meɣ wa əɣăl wa t-iwănnăn ad išwu alkăs-net ketnet",
+  "hidalgoCount": "{count, plural, =1{1 alkăs} other{{count} ilkăsan}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "Agraw wa ixṣărăn ad išwu",
+  "preferenceExplanation": "Kul amuddan ad irăr; win imadrin ogăr ad əšwăn",
+  "selectedPlayerDrinks": "Amuddan wa itəwăfrănăn ad išwu",
+  "sipCount": "{count, plural, =1{1 iket} other{{count} ikatăn}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "Məddăn win igăn adi meɣ təwăggă asăn adi ad əšwăn! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{IRBƏḤ 1 ALKĂS I-ƏWƏḌWĂN} other{IRBƏḤ {count} ILKĂSAN I-ƏWƏḌWĂN}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{IRBƏḤ 1 IKET I-ƏWƏḌWĂN} other{IRBƏḤ {count} IKATĂN I-ƏWƏḌWĂN}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rouletteModeShots": "Ilkăsan mədrin"
+}

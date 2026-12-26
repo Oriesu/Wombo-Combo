@@ -42,9 +42,9 @@ void main() {
   testWidgets('new game languages use their own UI and script direction', (tester) async {
     for (final tag in [
       'aa', 'ace', 'awa', 'bal', 'bho', 'bho_Latn', 'bm', 'bm_Nkoo', 'ckb', 'crs', 'doi', 'ee', 'ff', 'ff_Adlm', 'fon', 'kaa',
-      'kab', 'kac', 'kea', 'kg', 'kpe', 'ks', 'ku', 'ku_Arab', 'lb', 'ln', 'lu', 'lua', 'mag', 'mai', 'mfe', 'mg', 'mni',
-      'mni_Mtei', 'mnw', 'ndc', 'ny', 'om', 'rhg', 'rif', 'rif_Tfng', 'shi', 'shi_Latn', 'skr', 'swb', 'tet', 'tly', 'tt', 'tzm',
-      'ug', 'ug_Cyrl', 'vmw', 'zdj', 'zgh'
+      'kab', 'kac', 'kea', 'kg', 'kpe', 'ks', 'ku', 'ku_Arab', 'lb', 'ln', 'lu', 'lua', 'mag', 'mai', 'man', 'man_Nkoo', 'mfe',
+      'mg', 'mni', 'mni_Mtei', 'mnw', 'ndc', 'ny', 'om', 'raj', 'rhg', 'rif', 'rif_Tfng', 'se', 'sg', 'shi', 'shi_Latn', 'skr',
+      'swb', 'tet', 'thl', 'thr', 'tig', 'tly', 'tmh', 'ts', 'tt', 'tzm', 'ug', 'ug_Cyrl', 'vmw', 'zdj', 'zgh'
     ]) {
       final locale = SystemLocaleResolver.localeFromTag(tag);
       final l10n = AppLocalizations(locale);

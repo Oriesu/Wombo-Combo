@@ -1,0 +1,589 @@
+{
+  "@@locale": "se",
+  "achievementDescription_christmas_list_switch": "Sirdde ovtta spealli Juovlastálu buriid ja baháid mánáid listtuid gaskkas juovllaid áigge.",
+  "achievementDescription_countdown_100": "Gávnna 100 lohkanruovttoluotta-bargobihtá.",
+  "achievementDescription_countdown_300": "Gávnna 300 lohkanruovttoluotta-bargobihtá.",
+  "achievementDescription_countdown_all": "Gávnna buot lohkanruovttoluotta-bargobihtáid.",
+  "achievementDescription_daredevil_100": "Gávnna 100 hástalusa.",
+  "achievementDescription_daredevil_all": "Gávnna buot hástalusaid.",
+  "achievementDescription_easter_eggs": "Gávnna buot čieža čihkkojuvvon bassebeassášmoni bassebeassážiid áigge.",
+  "achievementDescription_filthy_rich": "Čohkke 1 000 čuoggá hávális.",
+  "achievementDescription_generic_321_played": "Speala 3, 2, 1...!",
+  "achievementDescription_generic_all_played": "Geahččal buot speallanvugiid.",
+  "achievementDescription_generic_impostor_played": "Speala Behtolaš oktii.",
+  "achievementDescription_generic_most_likely_played": "Speala Gii dás jáhkkimis...?",
+  "achievementDescription_generic_never_played": "Speala In goassege...",
+  "achievementDescription_generic_teams_played": "Speala Joavkohástalusain.",
+  "achievementDescription_generic_terrible_played": "Speala Heajos válljemušaid.",
+  "achievementDescription_generic_truth_dare_played": "Speala Duohtavuohta dahje hástalus.",
+  "achievementDescription_generic_versus_played": "Speala Gilvvohallama oktii.",
+  "achievementDescription_halloween_jokers": "Almmustahttá buot njeallje Halloween-jokerkortta guovtti koarttabáhkas.",
+  "achievementDescription_horse_race_four_suits": "Vuoitte juohke njeallje koarttaslájaiguin.",
+  "achievementDescription_horse_race_played": "Álggat heastagilvvu.",
+  "achievementDescription_impostor_100": "Behtolaš-spealus gávnna 100 dábálaš spealli iešguđet sáni.",
+  "achievementDescription_impostor_all": "Behtolaš-spealus gávnna buot dábálaš spealli sániid.",
+  "achievementDescription_impostor_role_master": "Behtolaš-spealus vuoitte seamma spealliin dábálaš speallin, behtolažžan ja čiegus ageantan.",
+  "achievementDescription_minigame_explorer": "Speala buot smávvaspealuid gallerijas.",
+  "achievementDescription_most_likely_legend": "Gávnna buot Gii dás jáhkkimis...? jearaldagaid.",
+  "achievementDescription_never_100": "Gávnna 100 In goassege... cealkaga.",
+  "achievementDescription_never_300": "Gávnna 300 In goassege... cealkaga.",
+  "achievementDescription_never_500": "Gávnna 500 In goassege... cealkaga.",
+  "achievementDescription_never_all": "Gávnna buot In goassege... cealkagiid.",
+  "achievementDescription_roulette_master_of_gambling": "Vuoitte roulehtta-vuorbádeamis go náidat nollái.",
+  "achievementDescription_roulette_place_your_bets": "Speala roulehta oktii.",
+  "achievementDescription_team_challenge_champion": "Gávnna buot joavkohástalusaid.",
+  "achievementDescription_terrible_decisions_expert": "Gávnna buot heajos válljemušaid.",
+  "achievementDescription_truth_seeker": "Gávnna buot duohtavuođajearaldagaid.",
+  "achievementDescription_wombo_combo_champion": "Speala ovtta Wombo Combo-spealu lohppii.",
+  "achievementDescription_wombo_combo_geek": "Gávnna buot diehtojearaldagaid.",
+  "achievementEasterEgg": "Čihkkojuvvon bassebeassášmonni",
+  "achievementsCount": "{completed} / {total} rahppojuvvon",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "achievementsLoadError": "Ovddáneami ii sáhttán viežžat.",
+  "achievementsLocked": "Lohkaduvvon",
+  "achievementsPlayUnavailable": "Google Play Games ii leat olámuttus. Sáhtát geahččat du olahusaid dáppe.",
+  "achievementsRefreshProgress": "Ođasmahte ovddáneami",
+  "achievementsTitle": "Olahusat",
+  "achievementsUnlocked": "Rahppojuvvon",
+  "achievementTitle_christmas_list_switch": "Juovllat: Heittot vai buorre?",
+  "achievementTitle_countdown_100": "3, 2, 1...!: Álggi",
+  "achievementTitle_countdown_300": "3, 2, 1...!: Áššedovdi",
+  "achievementTitle_countdown_all": "3, 2, 1...!: Legenda",
+  "achievementTitle_daredevil_100": "Duohtavuohta dahje hástalus: Duostil",
+  "achievementTitle_daredevil_all": "Duohtavuohta dahje hástalus: Duostil II",
+  "achievementTitle_easter_eggs": "Bassebeassážat: Monne bivdi",
+  "achievementTitle_filthy_rich": "Menddo rikkis",
+  "achievementTitle_generic_321_played": "3, 2, 1...!: Lohkanruovttoluotta álgii",
+  "achievementTitle_generic_all_played": "Feasta-spealuid dutki",
+  "achievementTitle_generic_impostor_played": "Behtolaš: Eahpiduvvon",
+  "achievementTitle_generic_most_likely_played": "Gii dás jáhkkimis...?: Vuosttaš válljen",
+  "achievementTitle_generic_never_played": "In goassege...: Vuosttaš vuorru",
+  "achievementTitle_generic_teams_played": "Joavkohástalusat: Joavkospealli",
+  "achievementTitle_generic_terrible_played": "Heajos válljemušat: Váttis válljen",
+  "achievementTitle_generic_truth_dare_played": "Duohtavuohta dahje hástalus: Du vuorru",
+  "achievementTitle_generic_versus_played": "Gilvvohallan: Vuosttaš gilvu",
+  "achievementTitle_halloween_jokers": "Máilmmi loahpa njeallje jokera",
+  "achievementTitle_horse_race_four_suits": "Heastagilvu: Njeallje koarttaslája",
+  "achievementTitle_horse_race_played": "Heastagilvu: Álgolinnjá",
+  "achievementTitle_impostor_100": "Behtolaš: Behttenmeašttir",
+  "achievementTitle_impostor_all": "Behtolaš: Legenda",
+  "achievementTitle_impostor_role_master": "Buot rollaid meašttir",
+  "achievementTitle_minigame_explorer": "Smávvaspealuid dutki",
+  "achievementTitle_most_likely_legend": "Gii dás jáhkkimis...? legenda",
+  "achievementTitle_never_100": "In goassege...: Álggi",
+  "achievementTitle_never_300": "In goassege...: Dábálaš spealli",
+  "achievementTitle_never_500": "In goassege...: Áššedovdi",
+  "achievementTitle_never_all": "In goassege...: Legenda",
+  "achievementTitle_roulette_master_of_gambling": "Roulehtta: Vuorbádanmeašttir",
+  "achievementTitle_roulette_place_your_bets": "Roulehtta: Bidja vuorbádahttinruđa",
+  "achievementTitle_team_challenge_champion": "Joavkohástalusaid vuoiti",
+  "achievementTitle_terrible_decisions_expert": "Heajos válljemušaid áššedovdi",
+  "achievementTitle_truth_seeker": "Duohtavuohta dahje hástalus: Duohtavuođa ohcci",
+  "achievementTitle_wombo_combo_champion": "Wombo Combo vuoiti",
+  "achievementTitle_wombo_combo_geek": "Wombo Combo diehtočeahppi",
+  "add": "Lasit",
+  "addNamesHint": "Lasit namaid",
+  "addNamesUnlockModes": "Lasit spealliid rahpat eanet speallanvugiid, hástalusaid ja jearaldagaid",
+  "adultWarning": "Dán prográmmas leat rávisolbmuid fáttát ja alkoholageavaheapmi. Lea dušše rávisolbmuide.",
+  "appearanceApply": "Geavat",
+  "appearanceBlue": "Alit",
+  "appearanceButton": "Boallu {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "appearanceDarkMode": "Seavdnjadas modus",
+  "appearanceEventInterface": "Dáhpáhusa geavahanlavda",
+  "appearanceGreen": "Ruoná",
+  "appearanceInvalidColor": "Vilges ja čáhppes ivnnit eai leat lobálaččat.",
+  "appearanceLightColor": "Čuovgga geavahanlavdda ivdni",
+  "appearanceNormalOnly": "Gusto dušše dábálaš geavahanlavdii; dáhpáhusat seailluhit iežaset ivnniid.",
+  "appearanceRed": "Rukses",
+  "appearanceTitle": "Fárda",
+  "appStartupFailed": "Wombo Combo ii sáhttán álggahuvvot.\n{error}",
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "back": "Ruovttoluotta",
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "betOnWinningHorse": "Bija ruđa heastta ala mii jáhkát vuoitit",
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "blueTeam": "Alit joavku",
+  "bugReportAdditionalInfoHint": "Mii dáhpáhuvai? Maid ordnet dáhpáhuvvat?",
+  "bugReportAdditionalInfoLabel": "Lassedieđut",
+  "bugReportCategoryFunctionality": "Doaibma",
+  "bugReportCategoryOther": "Eará",
+  "bugReportCategoryTranslation": "Jorgalus",
+  "bugReportDiagnosticsNote": "Dán šearpma teknihkalaš dieđut laktásit automáhtalaččat. Spealliid namat eai leat fárus.",
+  "bugReportSend": "Sádde raportta",
+  "bugReportSendFailed": "Raportta ii sáhttán sáddet",
+  "bugReportSendFailedCopied": "Ii sáhttán sáddet. Raporta lea máŋgejuvvon čuohppusbeavdái.",
+  "bugReportSending": "Sáddejuvvo…",
+  "bugReportSent": "Raporta sádden lihkostuvai",
+  "bugReportTitle": "Dieđit boasttuvuođa",
+  "bugReportTypeLabel": "Boasttuvuohtašládja",
+  "cellChallengeTitle": "Hástalus",
+  "cellGeekQuestionTitle": "Diehtojearaldat",
+  "cellLabel": "Ruvttu:",
+  "cellNumber": "Ruvttu {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "Rievdadusat vurkejuvvojit automáhtalaččat",
+  "choose": "Vállje:",
+  "christmasGoodTeam": "Buorit mánát",
+  "christmasNaughtyTeam": "Heittot mánát",
+  "congratulations": "Lihkku!",
+  "continueButton": "Joatkke",
+  "currentPlayers": "Dálá speallit ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dareUpper": "HÁSTALUS",
+  "deck": "Koarttabáhka",
+  "deckCards": "{count, plural, =0{0 koartta} =1{1 koarta} other{{count} koartta}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "discards": "Bálkestuvvon koarttat",
+  "drawCard": "Váldde koartta",
+  "duplicateName": "Dát namma lea juo",
+  "empty": "Guorus",
+  "enterName": "Čále nama",
+  "everyoneWins": "Buohkat vuite!",
+  "firstPlayer": "Vuosttaš spealli",
+  "fortuneWheel": "Lihkorievti",
+  "game321Drink": "3, 2, 1...!",
+  "gameBoardNotConfigured": "Boasttuvuohta: Speallanbeavdi ii leat heivehuvvon",
+  "gameDrinkRoulette": "Roulehtta",
+  "gameHorseRace": "Heastagilvu",
+  "gameImpostor": "Behtolaš",
+  "gameMostLikely": "Gii dás jáhkkimis...?",
+  "gameTerribleDecisions": "Heajos válljemušat",
+  "gameTruthDare": "Duohtavuohta dahje hástalus",
+  "gameWomboCombo": "Wombo Combo",
+  "gameYoNunca": "In goassege...",
+  "homeWidgetFirstLaunch": "Raba prográmma oktii vai widget doaibmá",
+  "horseRaceProgressA11y": "{suit}: dási {position} / {total}",
+  "@horseRaceProgressA11y": {
+    "placeholders": {
+      "suit": {
+        "type": "String"
+      },
+      "position": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextAllImpostorsFound": "Buot behtolaččat leat gávdnon!",
+  "impostorTextAtLeastThree": "Dárbbašuvvojit unnimusat 3 spealli.",
+  "impostorTextBeginDiscussion": "Álggat ságastallama",
+  "impostorTextChooseElimination": "Vállje gean sihkut. Ii sáhte jienastit iežas ovddas.",
+  "impostorTextConfirmVote": "Nanne jiena",
+  "impostorTextDescribeWords": "Čilge sániid it go daid dadja njuolga. Gávnna gii speallá riektaheami.",
+  "impostorTextEliminatedPlayer": "Sihkkojuvvon spealli",
+  "impostorTextEveryonesRoles": "Buohkaid rollat",
+  "impostorTextFinishRevealRoles": "Heaitte ja almmustahtte rollaid",
+  "impostorTextFirstToSpeak": "Vuosttaš hupmi",
+  "impostorTextGameOver": "Speallu nohkai",
+  "impostorTextHideCard": "Čiega koartta",
+  "impostorTextImpostor": "Behtolaš",
+  "impostorTextImpostorCard": "Don leat behtolaš. Ale divtte oktage gávdnat!",
+  "@impostorTextImpostorCard": {
+    "description": "Social deduction / bluffing game: the impostor must avoid being recognized by other players. 'Blend in' means act inconspicuously, not physically mix substances."
+  },
+  "impostorTextImpostorCounter": "Behtolaččat (sátni ii leat)",
+  "impostorTextImpostorsWin": "Behtolaččat leat seamma olu dahje eanet go báhcán speallit.",
+  "impostorTextKeyWords": "Čoavddasánit",
+  "impostorTextKeyWordsInfo": "Eanemusat okta čoavddasátni juohke guovtti dábálaš spealli hárrái (golmma rádjái). Sánit juhkkojuvvojit: juohke spealli oažžu dušše ovtta koartta.",
+  "impostorTextManualVotingInfo": "Mearridehket ieža mot jienastat. Prográmma ii čohkke daid jienaid.",
+  "impostorTextMultipleRounds": "Máŋga jienastanvuoru",
+  "impostorTextMultipleRoundsInfo": "Gearddut dassážii go buot behtolaččat leat gávdnon dahje sin lohku lea seamma go eará báhcán speallit.",
+  "impostorTextNewGame": "Ođđa speallu",
+  "impostorTextNextPlayer": "Boahttevaš spealli",
+  "impostorTextNextRound": "Boahttevaš vuorru",
+  "impostorTextPassTo": "Atte",
+  "impostorTextPassVoter": "Atte telefovnna jienasteaddjái. Ii oktage eará galgga oaidnit válljema.",
+  "impostorTextPlayerCount": "{count} spealli",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRegular": "Dábálaš",
+  "impostorTextRevealCard": "Almmustahtte koartta",
+  "impostorTextRoleLimits": "Behtolaččaid galgá leat unnit go bealli spealliin. Behtolaččat ja čiegus ageanttat oktanaga: eanemusat bealli spealliin.",
+  "impostorTextRoleValue": "Rolla: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextRoundNumber": "Vuorru {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextSecretCard": "Du čiegus koarta",
+  "impostorTextSecretVoting": "Čiegus jienasteapmi",
+  "impostorTextSecretVotingInfo": "Juohke spealli jienasta čiegusit.",
+  "impostorTextSeeFinalResult": "Geahča loahppabohtosa",
+  "impostorTextSetUpGame": "Heivet spealu",
+  "impostorTextShowCandidates": "Čájet evttohusaid",
+  "impostorTextStartError": "Spealu ii sáhttán álggahit. Dárkkis heivehusaid.",
+  "impostorTextStartGame": "Álggat spealu",
+  "impostorTextStartSecretVoting": "Álggat čiegus jienasteami",
+  "impostorTextTimeToGiveClues": "Áigi addit rávvagiid!",
+  "impostorTextUndercover": "Čiegus ageanta",
+  "impostorTextUndercoverCounter": "Čiegus ageanttat (sullasaš sátni)",
+  "impostorTextUndercoverInfo": "Čiegus ageanta oaidná eará sáni ja ii dieđe iežas rolla.",
+  "impostorTextVoteAgain": "Jienas ođđasit",
+  "impostorTextVotesCount": "{count} jiena",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingComplete": "Jienasteapmi nohkai.",
+  "impostorTextVotingResults": "Jienasteami bohtosat",
+  "impostorTextVotingTie": "Dásseárvu: oktage ii sihkojuvvo.",
+  "lastPlayer": "Maŋemus spealli",
+  "managePlayers": "Hálddaš spealliid",
+  "managePlayersButton": "Hálddaš spealliid",
+  "manageTeam": "Hálddaš joavkku",
+  "mostLikelyUpper": "GII DÁS JÁHKKIMIS...?",
+  "myBets": "Mu vuorbádahttinruđat:",
+  "nameTooLong": "Namma ii sáhte leat guhkit go 15 mearkka",
+  "next": "Boahttevaš",
+  "nextChallenge": "Boahttevaš hástalus",
+  "nextPlayer": "Boahttevaš spealli",
+  "noBetsYet": "Eai leat vel vuorbádahttinruđat",
+  "noChanges": "EAI LEAT RIEVDADUSAT",
+  "placeYourBets": "Bidjet vuorbádahttinruđaid!",
+  "playAgain": "Speala ođđasit",
+  "playerNameHint": "Spealli namma",
+  "playersLabel": "Speallit:",
+  "playersReady": "{count, plural, =1{1 spealli gárvvis} other{{count} spealli gárvvis}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playerWon": "{player} lea vuoitán spealu",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "preferenceTitle": "Guđe vállješit?",
+  "previous": "Ovddit",
+  "privacyOptionsTooltip": "Priváhtavuođa molssaeavttut",
+  "raceAboutToStart": "Gilvu álggá fargga!",
+  "redTeam": "Rukses joavku",
+  "rewardShop_balance": "Báhcán ruhta",
+  "rewardShop_billiards": "Billiárdačiekŋa",
+  "rewardShop_bowling": "Bowlingkeaila",
+  "rewardShop_bunny": "Bassebeassášnjoammil",
+  "rewardShop_buy": "Oastte",
+  "rewardShop_can": "Luođđajuhkosa dohppa",
+  "rewardShop_controller": "Speallanstivron",
+  "rewardShop_dart": "Dart-piila",
+  "rewardShop_disco": "Discočiekŋa",
+  "rewardShop_fortuneWheel": "Lihkorievti",
+  "rewardShop_gift": "Juovlastállu",
+  "rewardShop_glass": "Guorus lásse",
+  "rewardShop_heel": "Alla goikilat",
+  "rewardShop_horse": "Heasta",
+  "rewardShop_ice": "Jiekŋabihttá",
+  "rewardShop_images": "Spealliid ikonat",
+  "rewardShop_impostor": "Behtolaš",
+  "rewardShop_joker": "Joker",
+  "rewardShop_linkedPlayers": "Čatna spealliid",
+  "rewardShop_manualIcons": "Vállje spealliid ikonaid",
+  "rewardShop_nextRefresh": "Ođasmahttojuvvo {time} geahčen",
+  "rewardShop_phone": "Telefovdna",
+  "rewardShop_pumpkin": "Gurbihtta",
+  "rewardShop_soda": "Luođđajuhkosa bohttal",
+  "rewardShop_title": "Bálkkašusbuvda",
+  "rouletteBlack": "Čáhppes",
+  "rouletteBlackUpper": "ČÁHPPES",
+  "rouletteColorResult": "Ivdni: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "rouletteColumnOne": "1. čuolddas",
+  "rouletteColumnThree": "3. čuolddas",
+  "rouletteColumnTwo": "2. čuolddas",
+  "rouletteEven": "Párralohku",
+  "rouletteEvenUpper": "PÁRRALOHKU",
+  "rouletteFirstDozen": "1–12",
+  "rouletteGreen": "Ruoná",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteOdd": "Eahpepárralohku",
+  "rouletteOddUpper": "EAHPEPÁRRALOHKU",
+  "roulettePayoutTwoToOne": "2 guovtti vuostá 1",
+  "rouletteRed": "Rukses",
+  "rouletteRedUpper": "RUKSES",
+  "rouletteResult": "Roulehtta bohtos",
+  "rouletteSecondDozen": "13–24",
+  "rouletteThirdDozen": "25–36",
+  "secondsRemaining": "sekunda báhcán",
+  "skipTimer": "Njuike áigemeari badjel",
+  "spinRoulette": "Jorat roulehta",
+  "startRace": "Álggat gilvvu",
+  "startTimer": "Álggat áigemeari",
+  "suitBastos": "Soappit",
+  "suitCopas": "Gohpat",
+  "suitEspadas": "Miekkat",
+  "suitOros": "Spiilut",
+  "supportLicenses": "Wombo Combo birra",
+  "supportOnlineProjects": "Sáhtát mu veahkehit doallat mu prošeavttaid fierpmádagas!",
+  "supportOpenLinkFailed": "Liŋkka ii sáhttán rahpat.",
+  "supportOtherProjects": "Eará prošeavttat",
+  "supportProjectTooltip": "Doarjjo prošeavtta",
+  "tapAnywhereToContinue": "Deaddil guđege sajis joatkin dihte",
+  "tapDiceToRoll": "Deaddil birccu\njerret dihte",
+  "tapToSkip": "Deaddil njuiket badjel",
+  "teams": "Joavkkut",
+  "thanksForPlaying": "Giitu go spealet Wombo Combo!",
+  "timeUp": "Áigi nohkká!",
+  "truthTitle": "Duohtavuohta",
+  "truthUpper": "DUOHTAVUOHTA",
+  "turnOf": "Vuorru:",
+  "versusTextArmWrestle": "Giehtagilvu",
+  "versusTextArmWrestleInfo": "Bija čibbiideaskka nannos beavdái, doalle gieđain ja geahččal vuolidit vuostálas spealli gieđa. Bisánet dakkaviđe jus šaddá bávččas.",
+  "versusTextBetPrompt": "Gii jáhkát vuoitit? Bija vuorbádahttinruđaid!",
+  "versusTextBlackjack": "Blackjack",
+  "versusTextBlackjackHit": "Váldde koartta",
+  "versusTextBlackjackInfo": "Juohke spealli oažžu guokte koartta. Váldde eanet dahje bisán. Vuoitá stuorimus supmi mii ii mana badjel 21.",
+  "minigamesTitle": "Smávvaspealut",
+  "versusTextConnectFour": "Njeallje ráiddus",
+  "versusTextConnectFourInfo": "Luoitte speallambihtá čuolddahassii. Ráhkat njeallje bihtá ráiddu laktábaicce, ceaggut dahje vierrut vai vuoitát.",
+  "versusTextSlidingTicTacToe": "Sirddehahtti X-O-speallu",
+  "versusTextSlidingTicTacToeInfo": "Juohke spealli bidjá golbma bihtá ja das maŋŋel guđehahttit gitta viđa gearddi. Sirdde ovtta du bihtáin guđege guorus ruvttui. Golbma bihtá ráiddus vuoitá. Muđui lea dásseárvu go goappašagat leat dagahan gávcci vuoru.",
+  "versusTextSelectPiece": "Vállje bihtá",
+  "versusTextSelectDestination": "Vállje guorus ruvttu",
+  "versusTextBrisca": "Brisca",
+  "versusTextBriscaInfo": "Golbma koartta juohkehaččii, golbma vuoru. Árvvosamos trumfa vuoitá dahje muđui vuosttaš koarttaslája árvvosamos koarta. Vuoiti álgá boahttevaš vuoru.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Gii vuoitá eanemus vuoruid, vuoitá.",
+  "versusTextBriscaTrump": "Trumfa",
+  "versusTextBriscaShowHand": "Čájet mu koarttaid",
+  "versusTextBriscaNextTrick": "Boahttevaš vuorru",
+  "versusTextSecretSum": "Čiegus supmi",
+  "versusTextSecretSumInfo": "Juohke spealli vállje čiegusit logu 1–3 ja árvida guovtti logu supmi 2–6. Lagamus árvalus vuoitá. Seamma guhkkosaš erohus lea dásseárvu.",
+  "versusTextSecretNumber": "Čiegus lohku",
+  "versusTextTotalGuess": "Árvidit supmi",
+  "versusTextConfirmChoice": "Nanne",
+  "versusTextBlackjackStand": "Bisán",
+  "versusTextBoardMatch": "---- ja ---- gilvvohallaba ****-spealus",
+  "versusTextCard": "Koarta",
+  "versusTextCardMatch": "Seammalágan koarttat",
+  "versusTextCardMatchCorrect": "Riekta! +1",
+  "versusTextCardMatchFalse": "Boastut! -1",
+  "versusTextCardMatchInfo": "Geahča guokte koartta 20 sekunda. Go goappašagain lea seamma árvu, deaddil du boalu ovdal nuppi spealli. Vuosttaš rievttes deaddileapmi addá 1 čuoggá; iešguđet árvvuid deaddileapmi váldá 1 čuoggá eret. Eanemus čuoggáid ožžon vuoitá.",
+  "versusTextCardMatchRound": "Párra",
+  "versusTextCardMatchTap": "SEAMMA!",
+  "versusTextCardRank": "koartta árvu",
+  "versusTextCell": "Ruvttu",
+  "versusTextClockPass": "Atte telefovnna",
+  "versusTextClockRunning": "Áigi lea čihkkojuvvon. Bisán nu lahka vihtta sekunda go sáhtát.",
+  "versusTextClockStart": "Álggat áigemeari",
+  "versusTextClockStop": "BISÁN!",
+  "versusTextClockTarget": "Mihttomearri: 5.000 s",
+  "versusTextClover": "tráfa",
+  "versusTextCoin": "spiilu",
+  "versusTextCrown": "gonagasgahpir",
+  "versusTextDanceDuel": "Dánsungilvu",
+  "versusTextDanceDuelInfo": "Dánsojet guohtil 20 sekunda laului dahje ritmui man joavku vállje. Buohkat earát válljejit vuoiti.",
+  "versusTextDiamond": "ruto",
+  "versusTextDiceDuel": "Birccugilvu",
+  "versusTextDiceDuelInfo": "Juohke spealli jorgala ovtta birccu. Stuorimus lohku vuoitá; seamma logut leat dásseárvu.",
+  "versusTextDiceRoll": "Jorgal birccu",
+  "versusTextDraw": "Dásseárvu!",
+  "versusTextEmptyCell": "guorus",
+  "versusTextFaceDown": "gárvvis bealde vuolás",
+  "versusTextFashionShow": "Modábeavdegilvu",
+  "versusTextFashionShowInfo": "Čájet juohkehaš vuoruid mielde iehčadet erenomáš modájohkama. Juohkehažžii 20 sekunda rádjái. Joavku jienasta buoremus modájohkama ovddas.",
+  "versusTextFlexibilityDuel": "Geahppilvuođagilvu",
+  "versusTextFlexibilityDuelInfo": "Čuoččut njuolggas bulvviiguin ja geahččalehket guoskat juolgesurbmáid. Gii olle guhkimus bulvviid sojahit haga, vuoitá. Ale bágge iežat.",
+  "versusTextFloorRaceDuel": "Geardegilvu",
+  "versusTextFloorRaceDuelInfo": "Guorus dorvvolaš gearddis nohkkalehket guohtil čaktiin oktanaga ja gieđain rumaša bálddas. Gilvvohalehket čuoččut haga oanehis šiehtaduvvon loahppalinnjái. Bisánet jus ii leat buorre dilli.",
+  "versusTextHeart": "vaibmu",
+  "versusTextHigher": "Alit",
+  "versusTextHigherContinue": "Boahttevaš koarta",
+  "versusTextHigherCorrect": "Riekta!",
+  "versusTextHigherLower": "Alit vai vuolit",
+  "versusTextHigherLowerInfo": "Váldet telefovnna vuoruid mielde. Juohke spealli árvida viđa geardde lea go boahttevaš koarta alit dahje vuolit. Ása lea alimus; eanemus rievttes árvalusaid vuoiti vuoitá.",
+  "versusTextHigherPass": "Atte telefovnna",
+  "versusTextHigherProgress": "Árvalus",
+  "versusTextHigherReady": "Čájet mu koartta",
+  "versusTextHigherWrong": "Ii leat riekta!",
+  "versusTextHighFive": "Refleaksagilvu",
+  "versusTextHighFiveInfo": "Njulge gieđaid. Juohke speallis leat golbma geahččaleami guoskat nuppi spealli gieđa ovdal go son gessa eret gieđas. Lonuhit rollaid juohke geahččaleami maŋŋel.",
+  "versusTextJokeDuel": "Heajos huumorgilvu",
+  "versusTextJokeDuelInfo": "Muitalehket vuoruid mielde heajos hearvvasstemiid boagustkeahttá. Vuosttaš boagusteaddji massá. Jus oktage ii boagus, joavku vállje somámusa.",
+  "versusTextLightFalseStart": "Boasttu álggaheapmi",
+  "versusTextLightFinished": "Loahpahuvvon",
+  "versusTextLightNoReaction": "Ii leat reageapmi",
+  "versusTextLightNow": "MANA!",
+  "versusTextLightPress": "DEADDIL!",
+  "versusTextLightWait": "VUORDDE",
+  "versusTextLower": "Vuolit",
+  "versusTextMatched": "heivvolaš",
+  "versusTextMemory": "Muitu",
+  "versusTextMemoryInfo": "Gávnna seammalágan páraid. Okta seamma párra addá ođđa vuoru.",
+  "versusTextObjectFlirtDuel": "Dávvirliiggastallangilvu",
+  "versusTextObjectFlirtDuelInfo": "Juohke spealli muitala somás hutkáivuođain komplimeantta eahpeellin dávvirii, ovdamearkka dihte lámpui dahje buidui. Joavku jienasta somámus ovdanbuktima ovddas.",
+  "versusTextOddsEvens": "Eahpepárralohku vai párralohku",
+  "versusTextOddsEvensInfo": "Válljejehket eahpepárralogu dahje párralogu, das maŋŋel čájehehket hávális 0–5 suorbma. Rehkenastit daid oktii vuoiti gávdnan dihte.",
+  "versusTextParanormalStoryDuel": "Dovdameahttun muitalusat",
+  "versusTextParanormalStoryDuelInfo": "Juohke spealli muitala suohtasamos eahpedábálaš dahje čiegus muitalusas. Joavku jienasta eanemus čuohccilis muitalusa ovddas.",
+  "versusTextPerfectTimer": "Dárkilis áigemihttu",
+  "versusTextPerfectTimerInfo": "Juohke spealli galgá čiegusit bisánit čihkkojuvvon áigemihtu nu lahka 5.000 sekundda go sáhttá. Atte telefovnna vuoruid gaskkas. Lagamus vuoitá.",
+  "versusTextPoker": "5 koartta lonuhanpoker",
+  "versusTextPokerDraw": "Nanne koarttaid",
+  "versusTextPokerIntro": "Juohke spealli oažžu vihtta koartta ja sáhttá lonuhit gitta golmma koartta. Buoremus koartajovddaga vuoitá. Atte telefovnna vuoruid gaskkas.",
+  "versusTextPokerPass": "Atte telefovnna namuhuvvon speallái. Dušše son galgá almmustahttit iežas koarttaid.",
+  "versusTextPokerReveal": "Almmustahtte mu koarttaid",
+  "versusTextPokerSelection": "Vállje gitta golmma koartta lonuheami várás dahje doala buot viđa.",
+  "versusTextPong": "Retro Pong",
+  "versusTextPongField": "Pong geavahanlavdda ceaggut. Sirdde bajábeale dahje vuolábeale láhttu lássebaicce.",
+  "versusTextPongInfo": "Juohke spealli stivre láhtu telefovnna iežas bealde. Vuosttaš 3 čuoggá ožžu vuoitá.",
+  "versusTextPrecision": "Dárkilvuohta",
+  "versusTextPrecisionAttempt": "Geahččaleapmi",
+  "versusTextPrecisionInfo": "Goappaš spealli bisánahttá iežas lihkadeaddji mearkka nu lahka guovdilis go sáhttá. Juohkehaččas leat 3 geahččaleami ja oktiibuot 15 sekunda. Juohke geahččaleapmi addá gitta 100 čuoggá; stuorimus oktiibuotrehket vuoitá.",
+  "versusTextPrecisionLast": "Maŋemus geahččaleapmi",
+  "versusTextPrecisionPoints": "čuoggá",
+  "versusTextPrecisionStop": "BISÁN!",
+  "versusTextPrecisionTarget": "Bisánat lihkadeaddji mearkka guovdilis",
+  "versusTextPushUpDuel": "Push-up-gilvu",
+  "versusTextPushUpDuelInfo": "Goappašagat dahkaba nu olu dárkilis push-up go sáhttiba 20 sekunnas. Rehkenastit dušše riekta loahpahuvvon dáguid; stuorimus lohku vuoitá. Bávččas dilli: bisánet.",
+  "versusTextRockPaper": "Geađgi, báber, skárja",
+  "versusTextRockPaperInfo": "Golmma lohkamis čájehehket goappašagat geađggi, bábera dahje skárjja. Gii vuoitá guokte vuoru golmmas, vuoitá.",
+  "versusTextSpade": "spiika",
+  "versusTextSquatDuel": "Čohkkedit-čuoččastit-gilvu",
+  "versusTextSquatDuelInfo": "Goappašagat dahkaba nu olu dárkilis čohkkedit-čuoččastima go sáhttiba 20 sekunnas. Rehkenastit dušše riekta loahpahuvvon dáguid; stuorimus lohku vuoitá. Bávččas dilli: bisánet.",
+  "versusTextStaring": "Čalbmegeahččangilvu",
+  "versusTextStaringInfo": "Geahččalehket guoibmádeaskka čalmmiide. Vuosttaš čalbmmi giddeaddji dahje boagusteaddji massá.",
+  "versusTextStart": "Álggat",
+  "versusTextTap": "DEADDIL!",
+  "versusTextTapRace": "Deaddilangilvu",
+  "versusTextTapRaceInfo": "Goappaš spealli deaddila iežas boalu nu jođánit go sáhttá 10 sekunda. Eanemus čuoggáid ožžon vuoitá.",
+  "versusTextThumbWar": "Bealjesuorpma gilvu",
+  "versusTextThumbWarInfo": "Doallet gieđaid oktii ja geahččalehket dollet nuppi spealli bealjesuorpma vuolás golbma sekunda.",
+  "versusTextTicTacToe": "X-O-speallu",
+  "versusTextTicTacToeInfo": "Spealehket vuoruid mielde. Ráhkat golbma bihtá ráiddu vai vuoitát.",
+  "versusTextTrafficLight": "Johtolatčuovga",
+  "versusTextTrafficLightInfo": "Vuordde ruoná čuovgga ja deaddil du boalu. Deaddileapmi rukses čuovggas lea boasttu álggaheapmi ja massin. Jođánimus reageapmi vuoitá.",
+  "versusTextTurn": "Vuorru:",
+  "versusTextTwerkDuel": "Twerk-gilvu",
+  "versusTextTwerkDuelInfo": "Goappaš spealli dánso oanehis twerk-dánssa. Joavku jienasta erenomáš ovdanbuktima ovddas; oassálastin ii leat bákkolaš.",
+  "versusTextVersus": "Gilvvohallan",
+  "versusTextVs": "VS",
+  "versusTextWanted": "Ohccojuvvon",
+  "versusTextWantedFind": "Gávnna",
+  "versusTextWantedInfo": "Gávnna 3 seammalágan ikona 35 lihkadeaddji gova gaskkas iežat guovllus. Vuosttaš gii gávdná buot 3 vuoitá. 20 sekunda maŋŋel stuorimus čuoggát vuoitit; seamma čuoggát leat dásseárvu.",
+  "versusTextWins": "vuoittii!",
+  "volumeTooltip": "Jietnadássi",
+  "wait": "Vuordde...",
+  "webLoadGamesFailed": "Spealuid ii sáhttán viežžat. Dárkkis fierpmádat oktavuođa.",
+  "whatDoYouPreferUpper": "GUĐE VÁLLJEŠIT?",
+  "yoNuncaUpper": "IN GOASSEGE...",
+  "rewardShop_reorderPlayers": "Rievdat spealliid ortnega",
+  "rewardShop_statistics": "Spealu statistihkka",
+  "rewardShop_bottleGame": "Jorat bohttala",
+  "rewardShop_playTime": "Speallan áigi",
+  "rewardShop_features": "Doaimmat",
+  "gameStats_progress": "Spealu ovddáneapmi",
+  "gameStats_activity": "Man olu lean speallan?",
+  "gameStats_time": "Áigi",
+  "gameStats_totalTime": "Oktiibuot áigi",
+  "gameStats_prompts": "Bargobihtát",
+  "gameStats_gamesAndSpins": "Spealut ja jorat",
+  "gameStats_boardSpaces": "Speallanbeavddi ruvttut",
+  "gameStats_group": "Mu joavku",
+  "gameStats_groupSize": "Joavkku sturrodat",
+  "gameStats_groupPlayers": "Geainna spealat?",
+  "gameStats_averagePlayers": "Spealliid gaskamearálaš lohku",
+  "gameStats_noData": "Eai leat vel dieđut",
+  "gameStats_versusDraws": "Gilvvohallamiid dásseárvvut",
+  "gameStats_versusMatches": "Gilvvohallanspealut speallanvugiid mielde",
+  "gameStats_trackingNotice": "Ođđa rehkenastit čállet dán ođasmahttima rájes.",
+  "gameStats_spins": "Jorat",
+  "rouletteModeForFun": "Dušše suohtastallat"
+}

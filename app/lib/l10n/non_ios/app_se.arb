@@ -1,0 +1,73 @@
+{
+  "@@locale": "se",
+  "achievementDescription_wombo_combo_bottoms_up": "Gávnna buot juhkanbargobihtáid.",
+  "achievementDescription_wombo_combo_rulebook": "Gávnna buot njuolggadusaid.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Juga loahpa",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo njuolggadusgirji",
+  "boardModeNormal": "Dábálaš",
+  "boardModeWithAlcohol": "Alkoholiin",
+  "cellRuleTitle": "Njuolggadus",
+  "cheers": "Dearvvašvuođa ovddas 🍻",
+  "communistRoundContent": "KOMMUNISTA VUORRU ☭, jus ovtta spealli ferte juhkat, de buohkat juhket",
+  "communistRoundTitle": "KOMMUNISTA VUORRU!",
+  "drinkActionTitle": "Juga loahpa!",
+  "drinkForEachMissing": "Juga ovtta njama juohke maide it gávnna várás",
+  "drinkingRules": "Juhkan njuolggadusat",
+  "drinksHidalgos": "{count, plural, =1{JUGA 1 LÁSE} other{JUGA {count} LÁSE}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{JUGA 1 NJAMA} other{JUGA {count} NJAMA}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Juga!",
+  "everyoneDrinks": "Buohkat juhket!",
+  "everyoneFinishesDrink": "Buohkat gorit iežaset juhkosa!",
+  "frikiQuestionPenalty": "Gii ii gávnna ovttage vástádusa dahje geardduha ovtta, gorá iežas láse",
+  "hidalgoCount": "{count, plural, =1{1 lásse} other{{count} láse}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "Masson joavku juhká",
+  "preferenceExplanation": "Buohkat vástidit, unnitlohku juhká",
+  "selectedPlayerDrinks": "Válljejuvvon spealli juhká",
+  "sipCount": "{count, plural, =1{1 njama} other{{count} njama}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "Sii geat leat dan dahkan dahje geaidda lea dan dahkojuvvon, juhket! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{VUOITÁ 1 LÁSE JUHKIT} other{VUOITÁ {count} LÁSE JUHKIT}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{VUOITÁ 1 NJAMA JUHKIT} other{VUOITÁ {count} NJAMA JUHKIT}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rouletteModeShots": "Šohtat"
+}

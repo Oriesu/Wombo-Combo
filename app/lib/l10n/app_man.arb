@@ -1,0 +1,589 @@
+{
+  "@@locale": "man",
+  "achievementDescription_christmas_list_switch": "Noel tuma, i ye tuloŋkeelaa kiliŋ bo Santa ka dindiŋ betolu la liste kono ka a lafa dindiŋ juu lu la liste kono, walima wo niŋ wo.",
+  "achievementDescription_countdown_100": "3, 2, 1...! la ñininkali 100 ñini ka a soto.",
+  "achievementDescription_countdown_300": "3, 2, 1...! la ñininkali 300 ñini ka a soto.",
+  "achievementDescription_countdown_all": "3, 2, 1...! la ñininkalilu bee ñini ka a soto.",
+  "achievementDescription_daredevil_100": "Tuloŋ kantoo 100 ñini ka a soto.",
+  "achievementDescription_daredevil_all": "Tuloŋ kantoolu bee ñini ka a soto.",
+  "achievementDescription_easter_eggs": "Pak tuma, kilo kemen woloŋwula minnu suturanta, i ye olu bee ñini ka olu soto.",
+  "achievementDescription_filthy_rich": "I la jate 1 000 soto waati kiliŋ kono.",
+  "achievementDescription_generic_321_played": "3, 2, 1...! ke tuloŋ ti.",
+  "achievementDescription_generic_all_played": "Tuloŋ suuqalu bee kotoobo.",
+  "achievementDescription_generic_impostor_played": "Moo finno la tuloŋ ke siña kiliŋ.",
+  "achievementDescription_generic_most_likely_played": "Jumaa de ka teli? ke tuloŋ ti.",
+  "achievementDescription_generic_never_played": "N nenemaŋ a ke tuloŋ ke.",
+  "achievementDescription_generic_teams_played": "Kafoo kantoo tuloŋ ke.",
+  "achievementDescription_generic_terrible_played": "Sugandili gbeleŋlu tuloŋ ke.",
+  "achievementDescription_generic_truth_dare_played": "Tiñaa walima kanto tuloŋ ke.",
+  "achievementDescription_generic_versus_played": "Ñaa kafoo tuloŋ ke siña kiliŋ.",
+  "achievementDescription_halloween_jokers": "Halloween la joker naani bee bondi karti muumee fula kono.",
+  "achievementDescription_horse_race_four_suits": "Karti suuqaa naani bee kiliŋ-kiliŋ no.",
+  "achievementDescription_horse_race_played": "Soo wulili damma.",
+  "achievementDescription_impostor_100": "Moo kotooru la kuma 100 minnu te kiliŋ ti ñini ka a soto Moo finno kono.",
+  "achievementDescription_impostor_all": "Moo kotooru la kumalu bee ñini ka a soto Moo finno kono.",
+  "achievementDescription_impostor_role_master": "Moo finno kono, tuloŋkeelaa kiliŋ to ka a la baara saba no: moo kotoo, moo finno niŋ moo dawurila.",
+  "achievementDescription_minigame_explorer": "Tuloŋ misenlu bee minnu be listoo kono, i ye olu ke.",
+  "achievementDescription_most_likely_legend": "Jumaa de ka teli? la ñininkalilu bee ñini ka a soto.",
+  "achievementDescription_never_100": "N nenemaŋ a ke la kuma 100 ñini ka a soto.",
+  "achievementDescription_never_300": "N nenemaŋ a ke la kuma 300 ñini ka a soto.",
+  "achievementDescription_never_500": "N nenemaŋ a ke la kuma 500 ñini ka a soto.",
+  "achievementDescription_never_all": "N nenemaŋ a ke la kumalu bee ñini ka a soto.",
+  "achievementDescription_roulette_master_of_gambling": "Roulette kono pari ke zero kan ka no.",
+  "achievementDescription_roulette_place_your_bets": "Roulette ke siña kiliŋ.",
+  "achievementDescription_team_challenge_champion": "Kafoo kantoolu bee ñini ka a soto.",
+  "achievementDescription_terrible_decisions_expert": "Sugandili gbeleŋlu bee ñini ka a soto.",
+  "achievementDescription_truth_seeker": "Tiñaa ñininkalilu bee ñini ka a soto.",
+  "achievementDescription_wombo_combo_champion": "Wombo Combo tuloŋ kiliŋ ke ka a ban.",
+  "achievementDescription_wombo_combo_geek": "Loŋniŋ la ñininkalilu bee ñini ka a soto.",
+  "achievementEasterEgg": "Pak la kilo suturanta",
+  "achievementsCount": "{total} kono {completed} wulita",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "achievementsLoadError": "A ma se ka i la taaño bondi.",
+  "achievementsLocked": "A datuuta.",
+  "achievementsPlayUnavailable": "Google Play Games te jee. I be se ka i ka noolu je jaŋ.",
+  "achievementsRefreshProgress": "I ka taaño kuraya",
+  "achievementsTitle": "Noolu",
+  "achievementsUnlocked": "A wulita.",
+  "achievementTitle_christmas_list_switch": "Noel: Juu walima betoo?",
+  "achievementTitle_countdown_100": "3, 2, 1...!: Dammarilaa",
+  "achievementTitle_countdown_300": "3, 2, 1...!: Karammoo",
+  "achievementTitle_countdown_all": "3, 2, 1...!: Toonyaa baa",
+  "achievementTitle_daredevil_100": "Tiñaa walima kanto: Suusuulaa",
+  "achievementTitle_daredevil_all": "Tiñaa walima kanto: Suusuulaa II",
+  "achievementTitle_easter_eggs": "Pak: Kilo ñinila",
+  "achievementTitle_filthy_rich": "Naafulutii baa",
+  "achievementTitle_generic_321_played": "3, 2, 1...!: Jate dammata",
+  "achievementTitle_generic_all_played": "Tuloŋ suuqalu ñinila",
+  "achievementTitle_generic_impostor_played": "Moo finno: A la sikoo be",
+  "achievementTitle_generic_most_likely_played": "Jumaa de ka teli?: Sugandili folo",
+  "achievementTitle_generic_never_played": "N nenemaŋ a ke: Turn folo",
+  "achievementTitle_generic_teams_played": "Kafoo kantoolu: Kafoo tuloŋkeelaa",
+  "achievementTitle_generic_terrible_played": "Sugandili gbeleŋlu: Sugandili gbeleŋ",
+  "achievementTitle_generic_truth_dare_played": "Tiñaa walima kanto: I la turn",
+  "achievementTitle_generic_versus_played": "Ñaa kafoo: Ñaa kafoo folo",
+  "achievementTitle_halloween_jokers": "Duñaa laban la joker naani",
+  "achievementTitle_horse_race_four_suits": "Soo wulili: Karti suuqaa naani",
+  "achievementTitle_horse_race_played": "Soo wulili: Dammara yoro",
+  "achievementTitle_impostor_100": "Moo finno: Finneya karammoolaa",
+  "achievementTitle_impostor_all": "Moo finno: Toonyaa baa",
+  "achievementTitle_impostor_role_master": "Baaraalu bee la karammoolaa",
+  "achievementTitle_minigame_explorer": "Tuloŋ misenlu ñinila",
+  "achievementTitle_most_likely_legend": "Jumaa de ka teli? toonyaa baa",
+  "achievementTitle_never_100": "N nenemaŋ a ke: Dammarilaa",
+  "achievementTitle_never_300": "N nenemaŋ a ke: Tuloŋkeelaa kotoo",
+  "achievementTitle_never_500": "N nenemaŋ a ke: Karammoolaa",
+  "achievementTitle_never_all": "N nenemaŋ a ke: Toonyaa baa",
+  "achievementTitle_roulette_master_of_gambling": "Roulette: Pari karammoolaa",
+  "achievementTitle_roulette_place_your_bets": "Roulette: Ali ka pari",
+  "achievementTitle_team_challenge_champion": "Kafoo kantoolu noola",
+  "achievementTitle_terrible_decisions_expert": "Sugandili gbeleŋlu karammoolaa",
+  "achievementTitle_truth_seeker": "Tiñaa walima kanto: Tiñaa ñinila",
+  "achievementTitle_wombo_combo_champion": "Wombo Combo noola",
+  "achievementTitle_wombo_combo_geek": "Wombo Combo karammoolaa",
+  "add": "Fara a kan",
+  "addNamesHint": "Togolu fara a kan",
+  "addNamesUnlockModes": "Tuloŋkeelaalu fara a kan ka tuloŋ suuqalu, kantoolu niŋ ñininkalilu wuli",
+  "adultWarning": "App nin kono kumalu mu moo baa lu ta ti, niŋ dolo musoo. Moo baa lu de ka a ke",
+  "appearanceApply": "Ke",
+  "appearanceBlue": "Bulu",
+  "appearanceButton": "Butoo {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "appearanceDarkMode": "Ñaa dimbaa",
+  "appearanceEventInterface": "Ñaa tiloo",
+  "appearanceGreen": "Fitoo",
+  "appearanceInvalidColor": "A jamaa niŋ a finnama te se ka sugandi.",
+  "appearanceLightColor": "Ñaa kendee kuulaa",
+  "appearanceNormalOnly": "A be baara ke ñaa kotoo la dorong; tiloolu ka kuulaalu be to i bulu.",
+  "appearanceRed": "Wulimaa",
+  "appearanceTitle": "Ñaa",
+  "appStartupFailed": "Wombo Combo ma se ka damma.\n{error}",
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "back": "Kuruŋ",
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "betOnWinningHorse": "Soo min i hakiloo la bena no, pari ke a kan",
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "blueTeam": "Kafoo bulu",
+  "bugReportAdditionalInfoHint": "Mun keeta? I miirita ko mun be kena?",
+  "bugReportAdditionalInfoLabel": "Kuma were lu",
+  "bugReportCategoryFunctionality": "Baarakecogo",
+  "bugReportCategoryOther": "Were",
+  "bugReportCategoryTranslation": "Kuma bayelmaniŋ",
+  "bugReportDiagnosticsNote": "A senna ñaa nin la baara cogo kunnafoniŋ be lafa a la i ma a ke. Tuloŋkeelaalu la togolu te lafa.",
+  "bugReportSend": "Kumoo kii",
+  "bugReportSendFailed": "Kumoo ma se ka kii",
+  "bugReportSendFailedCopied": "Kumoo ma se ka kii. A kopita ka la clipboard kono.",
+  "bugReportSending": "A be kii la…",
+  "bugReportSent": "Kumoo kiita beteya la",
+  "bugReportTitle": "Filili fo",
+  "bugReportTypeLabel": "Filili suuqaa",
+  "cellChallengeTitle": "Kanto",
+  "cellGeekQuestionTitle": "Loŋniŋ ñininkali",
+  "cellLabel": "Yoro:",
+  "cellNumber": "Yoro {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "Yelemaalu be mara i ma a ke",
+  "choose": "Sugandi:",
+  "christmasGoodTeam": "Dindiŋ betolu",
+  "christmasNaughtyTeam": "Dindiŋ juulu",
+  "congratulations": "I niŋ baraji!",
+  "continueButton": "Taa ñato",
+  "currentPlayers": "Tuloŋkeelaalu minnu be jee ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dareUpper": "KANTO",
+  "deck": "Karti muumee",
+  "deckCards": "{count, plural, =0{Karti 0} =1{Karti 1} other{Karti {count}}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "discards": "Karti wulilenlu",
+  "drawCard": "Karti ta",
+  "duplicateName": "Too nin be jee kabi",
+  "empty": "A te feŋ ti",
+  "enterName": "I ye too kiliŋ safe",
+  "everyoneWins": "Bee nota!",
+  "firstPlayer": "Tuloŋkeela folo",
+  "fortuneWheel": "Lañiniŋ wiliŋ",
+  "game321Drink": "3, 2, 1...!",
+  "gameBoardNotConfigured": "Filili: Tuloŋ tabloo ma labari",
+  "gameDrinkRoulette": "Roulette",
+  "gameHorseRace": "Soo wulili",
+  "gameImpostor": "Moo finno",
+  "gameMostLikely": "Jumaa de ka teli?",
+  "gameTerribleDecisions": "Sugandili gbeleŋlu",
+  "gameTruthDare": "Tiñaa walima kanto",
+  "gameWomboCombo": "Wombo Combo",
+  "gameYoNunca": "N nenemaŋ a ke",
+  "homeWidgetFirstLaunch": "App wuli siña kiliŋ fo widget ka damma",
+  "horseRaceProgressA11y": "{suit}: sen {position} {total} kono",
+  "@horseRaceProgressA11y": {
+    "placeholders": {
+      "suit": {
+        "type": "String"
+      },
+      "position": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextAllImpostorsFound": "Moo finnelu bee soto ta!",
+  "impostorTextAtLeastThree": "Tuloŋkeelaa saba walima a tambi mako be.",
+  "impostorTextBeginDiscussion": "Kumataama damma",
+  "impostorTextChooseElimination": "Moo min i b'a fe ka bo, a sugandi. I te se ka i ja sugandi.",
+  "impostorTextConfirmVote": "Sugandili sabati",
+  "impostorTextDescribeWords": "Kumalu yitandi, kana olu fo ale baa ma. Moo min be finni la, a loŋ.",
+  "impostorTextEliminatedPlayer": "Tuloŋkeelaa bota",
+  "impostorTextEveryonesRoles": "Bee la baaraalu",
+  "impostorTextFinishRevealRoles": "A ke ka ban, baaraalu bondi",
+  "impostorTextFirstToSpeak": "Kumaa foo folo",
+  "impostorTextGameOver": "Tuloŋ banna",
+  "impostorTextHideCard": "Karti sutura",
+  "impostorTextImpostor": "Moo finno",
+  "impostorTextImpostorCard": "I mu moo finno le ti. Kana a to moo si ka a loŋ!",
+  "@impostorTextImpostorCard": {
+    "description": "Social deduction / bluffing game: the impostor must avoid being recognized by other players. 'Blend in' means act inconspicuously, not physically mix substances."
+  },
+  "impostorTextImpostorCounter": "Moo finnelu (kuma te a bulu)",
+  "impostorTextImpostorsWin": "Moo finnelu la jate be kiliŋ ti walima a ka ca tuloŋkeelaa tooraalu la jate ti.",
+  "impostorTextKeyWords": "Kuma kuntoolu",
+  "impostorTextKeyWordsInfo": "Kuma kunto kiliŋ doroŋ moo kotoo fula bee koson (fo saba). Kumalu be tila: tuloŋkeelaa bee be karti kiliŋ soto doroŋ.",
+  "impostorTextManualVotingInfo": "Ali ye ali jaa sugandili cogoo latigii. App te wo sugandililu jate la.",
+  "impostorTextMultipleRounds": "Sugandili turn caaman",
+  "impostorTextMultipleRoundsInfo": "A ke tuŋ fo moo finnelu bee ka soto walima i la jate ka kiliŋ ke tuloŋkeelaa tooraalu ye.",
+  "impostorTextNewGame": "Tuloŋ kutoo",
+  "impostorTextNextPlayer": "Tuloŋkeelaa nata",
+  "impostorTextNextRound": "Turn nata",
+  "impostorTextPassTo": "A di",
+  "impostorTextPassVoter": "Telefonoo di moo la min be sugandi la. Moo were si ma se ka a la sugandili je.",
+  "impostorTextPlayerCount": "Tuloŋkeelaa {count}",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRegular": "Kotoo",
+  "impostorTextRevealCard": "Karti bondi",
+  "impostorTextRoleLimits": "Baaraalu la dan: Moo finnelu mako le ka doyi kotoo tilan kiliŋ ti. Moo finnelu niŋ moo dawurilaalu bee kafo ma se ka tuloŋkeelaa bee tilan kiliŋ tambi.",
+  "impostorTextRoleValue": "Baaraa: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextRoundNumber": "Turn {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextSecretCard": "I la karti sutura",
+  "impostorTextSecretVoting": "Sugandili sutura",
+  "impostorTextSecretVotingInfo": "Tuloŋkeelaa kiliŋ-kiliŋ be sugandi la sutura la.",
+  "impostorTextSeeFinalResult": "Laban jaabi je",
+  "impostorTextSetUpGame": "Tuloŋ labara",
+  "impostorTextShowCandidates": "Moolu yitandi minnu be se ka sugandi",
+  "impostorTextStartError": "Tuloŋ ma se ka damma. Labarali je.",
+  "impostorTextStartGame": "Tuloŋ damma",
+  "impostorTextStartSecretVoting": "Sugandili sutura damma",
+  "impostorTextTimeToGiveClues": "Wo mu waatoo le ti ka kuma yitandirilaa fo!",
+  "impostorTextUndercover": "Moo dawurila",
+  "impostorTextUndercoverCounter": "Moo dawurilaalu (kuma min be daañoo)",
+  "impostorTextUndercoverInfo": "Moo dawurila be kuma were je, a ma a la baara loŋ.",
+  "impostorTextVoteAgain": "Sugandili ke tuŋ",
+  "impostorTextVotesCount": "Sugandili {count}",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingComplete": "Sugandili banna.",
+  "impostorTextVotingResults": "Sugandili jaabi",
+  "impostorTextVotingTie": "Jate kiliŋ: moo si ma bo.",
+  "lastPlayer": "Tuloŋkeelaa labaŋ",
+  "managePlayers": "Tuloŋkeelaalu labara",
+  "managePlayersButton": "Tuloŋkeelaalu labara",
+  "manageTeam": "Kafoo labara",
+  "mostLikelyUpper": "JUMAA DE KA TELI?",
+  "myBets": "N ka pari lu:",
+  "nameTooLong": "Too ma se ka safeeri 15 tambi",
+  "next": "Nata",
+  "nextChallenge": "Kanto nata",
+  "nextPlayer": "Tuloŋkeelaa nata",
+  "noBetsYet": "Pari te jee folo",
+  "noChanges": "YELEMA TE",
+  "placeYourBets": "Ali ka pari!",
+  "playAgain": "A ke tuŋ",
+  "playerNameHint": "Tuloŋkeelaa too",
+  "playersLabel": "Tuloŋkeelaalu:",
+  "playersReady": "{count, plural, =1{Tuloŋkeelaa 1 labarata} other{Tuloŋkeelaa {count} labarata}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playerWon": "{player} ye tuloŋ no",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "preferenceTitle": "Mun de i b'a fe?",
+  "previous": "Temenen",
+  "privacyOptionsTooltip": "Sutura sugandili",
+  "raceAboutToStart": "Wulili be damma la sisaŋ!",
+  "redTeam": "Kafoo wulimaa",
+  "rewardShop_balance": "Naafuloo min to",
+  "rewardShop_billiards": "Biliard la buluŋ",
+  "rewardShop_bowling": "Bowling la joo",
+  "rewardShop_bunny": "Pak la soosoo",
+  "rewardShop_buy": "Saŋ",
+  "rewardShop_can": "Soda la kan",
+  "rewardShop_controller": "Tuloŋ mineerilaa",
+  "rewardShop_dart": "Dikamiso",
+  "rewardShop_disco": "Disco la buluŋ",
+  "rewardShop_fortuneWheel": "Lañiniŋ wiliŋ",
+  "rewardShop_gift": "Santa Claus",
+  "rewardShop_glass": "Werroo fuu",
+  "rewardShop_heel": "Samaa sanmataa",
+  "rewardShop_horse": "Soo",
+  "rewardShop_ice": "Ji kututaara",
+  "rewardShop_images": "Tuloŋkeelaalu la jaalu",
+  "rewardShop_impostor": "Moo finno",
+  "rewardShop_joker": "Joker",
+  "rewardShop_linkedPlayers": "Tuloŋkeelaalu kafo",
+  "rewardShop_manualIcons": "Tuloŋkeelaalu la jaalu sugandi",
+  "rewardShop_nextRefresh": "A be kuraya la {time} kono",
+  "rewardShop_phone": "Telefonoo",
+  "rewardShop_pumpkin": "Yirimaa",
+  "rewardShop_soda": "Soda la buteloo",
+  "rewardShop_title": "Mansa jaati la bitikoo",
+  "rouletteBlack": "Fin",
+  "rouletteBlackUpper": "FIN",
+  "rouletteColorResult": "Kuulaa: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "rouletteColumnOne": "Siraa 1",
+  "rouletteColumnThree": "Siraa 3",
+  "rouletteColumnTwo": "Siraa 2",
+  "rouletteEven": "Jate min be fula la tila",
+  "rouletteEvenUpper": "JATE MIN BE FULA LA TILA",
+  "rouletteFirstDozen": "12 folo",
+  "rouletteGreen": "Fitoo",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteOdd": "Jate min te fula la tila",
+  "rouletteOddUpper": "JATE MIN TE FULA LA TILA",
+  "roulettePayoutTwoToOne": "2 niŋ 1 ye",
+  "rouletteRed": "Wulimaa",
+  "rouletteRedUpper": "WULIMAA",
+  "rouletteResult": "Roulette jaabi",
+  "rouletteSecondDozen": "12 fulanaa",
+  "rouletteThirdDozen": "12 sabanaa",
+  "secondsRemaining": "sekondi minnu toota",
+  "skipTimer": "Waatoo jate taa",
+  "spinRoulette": "Roulette to i ka wuli",
+  "startRace": "Wulili damma",
+  "startTimer": "Waatoo jate damma",
+  "suitBastos": "Beroolu",
+  "suitCopas": "Weroolu",
+  "suitEspadas": "Faaloo",
+  "suitOros": "Wodi kirilu",
+  "supportLicenses": "Wombo Combo foñoo",
+  "supportOnlineProjects": "I be se ka n baara banta ka n ka baaraalu to internet kan!",
+  "supportOpenLinkFailed": "Lien ma se ka wuli.",
+  "supportOtherProjects": "Baara were lu",
+  "supportProjectTooltip": "Bara nin banta",
+  "tapAnywhereToContinue": "Ñaa yoro bee digii ka taa ñato",
+  "tapDiceToRoll": "Dé digi\nka a wuli",
+  "tapToSkip": "Digii ka a tambi",
+  "teams": "Kafoo lu",
+  "thanksForPlaying": "I niŋ baraji ka Wombo Combo ke tuloŋ ti!",
+  "timeUp": "Waatoo banna!",
+  "truthTitle": "Tiñaa",
+  "truthUpper": "TIÑAA",
+  "turnOf": "Turn mu:",
+  "versusTextArmWrestle": "Bulo ñaa kafoo",
+  "versusTextArmWrestleInfo": "Ali ka kantunku la tabloo keng fato, bulolu mine ñaa ma ka moo were la bulo lafa duguma. Ni a be diming ali la, ali ye a tinna sisaŋ.",
+  "versusTextBetPrompt": "Jumaa de ali hakiloo la bena no? Ali ka pari!",
+  "versusTextBlackjack": "Blackjack",
+  "versusTextBlackjackHit": "Karti ta",
+  "versusTextBlackjackInfo": "Tuloŋkeelaa bee be karti fula soto. Karti were ta walima to. Jate ka ca min ma 21 tambi be no.",
+  "minigamesTitle": "Tuloŋ misenlu",
+  "versusTextConnectFour": "Naani la siraa kiliŋ",
+  "versusTextConnectFourInfo": "Tuloŋ kiriliŋ lafa siraa sanmataa kono. Naani la siraa kiliŋ, ñaa la, duguma walima danko la fo i ye no.",
+  "versusTextSlidingTicTacToe": "Saba la siraa taa",
+  "versusTextSlidingTicTacToeInfo": "Ali bee ye tuloŋ kiriliŋ saba lafa, wo koma ali bee la mooyi be se ka i taa fo luulu. I la kiriliŋ kiliŋ ye taa yoro min fuu ti. Saba la siraa kiliŋ ka no. Ni a ma ke, turn sey niŋ sey be la ka jate kiliŋ ti.",
+  "versusTextSelectPiece": "Tuloŋ kiriliŋ sugandi",
+  "versusTextSelectDestination": "Yoro fuu sugandi",
+  "versusTextBrisca": "Brisca",
+  "versusTextBriscaInfo": "Ali bee be karti saba soto, turn saba. Atout karti baa be no; walima karti baa suuqaa min ye damma. Moo min nota, a be turn nata damma la.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Moo min ye turn caaman no a be no.",
+  "versusTextBriscaTrump": "Atout",
+  "versusTextBriscaShowHand": "N ka kartilu bondi",
+  "versusTextBriscaNextTrick": "Turn nata",
+  "versusTextSecretSum": "Jate bee sutura",
+  "versusTextSecretSumInfo": "Tuloŋkeelaa bee be jate kiliŋ sugandi la sutura la 1 fo 3, ka sugandili fula jate bee miiri 2 fo 6. Moo min be siita a balanta de be no. Ni nyañaa be kiliŋ ti, a mu jate kiliŋ le ti.",
+  "versusTextSecretNumber": "Jate sutura",
+  "versusTextTotalGuess": "Jate bee miiri",
+  "versusTextConfirmChoice": "Sabati",
+  "versusTextBlackjackStand": "To",
+  "versusTextBoardMatch": "---- niŋ ---- be ñaa kafoo la **** kono",
+  "versusTextCard": "Karti",
+  "versusTextCardMatch": "Karti minnu be daañoo la",
+  "versusTextCardMatchCorrect": "A tiñaata! +1",
+  "versusTextCardMatchFalse": "Filili! -1",
+  "versusTextCardMatchInfo": "Karti fula je sekondi 20 kono. Ni i la jate be kiliŋ ti, i butoo digi tuloŋkeelaa were ñato. Digi folo min tiñaata be poindi 1 soto; ni jate te kiliŋ ti, digi be poindi 1 bondu. Moo min la jate ka ca be no.",
+  "versusTextCardMatchRound": "Fula daañoo",
+  "versusTextCardMatchTap": "A DAANÕO!",
+  "versusTextCardRank": "jate",
+  "versusTextCell": "Yoro",
+  "versusTextClockPass": "Telefonoo di",
+  "versusTextClockRunning": "Waatoo suturanta. Tinna ka si sekondi luulu la i be se cogo min na.",
+  "versusTextClockStart": "Waatoo jate damma",
+  "versusTextClockStop": "TINNA!",
+  "versusTextClockTarget": "Nafaa: 5.000 s",
+  "versusTextClover": "trèfle",
+  "versusTextCoin": "wodi kiriliŋ",
+  "versusTextCrown": "mansa kunta",
+  "versusTextDanceDuel": "Doono ñaa kafoo",
+  "versusTextDanceDuelInfo": "Ali fula ye doonoo ke sekondi 20 kono donkiloo walima ritmo min kafoo sugandinta. Moo tooraalu be noola sugandi la.",
+  "versusTextDiamond": "daimani",
+  "versusTextDiceDuel": "Dé ñaa kafoo",
+  "versusTextDiceDuelInfo": "Tuloŋkeelaa bee be dé kiliŋ wuli la. Jate ka ca be no; ni jate be kiliŋ ti, jate kiliŋ.",
+  "versusTextDiceRoll": "Dé wuli",
+  "versusTextDraw": "Jate kiliŋ!",
+  "versusTextEmptyCell": "fuu",
+  "versusTextFaceDown": "kunta firi duguma",
+  "versusTextFashionShow": "Katwalk ñaa kafoo",
+  "versusTextFashionShowInfo": "Kiliŋ-kiliŋ tambi ka ali la taama kutoo yitandi. Ali bee be sekondi 20 fo a danoo. Kafoo be taamoo betoo sugandi la.",
+  "versusTextFlexibilityDuel": "Fari yelema ñaa kafoo",
+  "versusTextFlexibilityDuelInfo": "Ali ye loo niŋ ali kunkoo te yelema, ali ye kata ka sen soroo mine. Moo min be si yoro janma la a ma kunkoo yelema, wo de be no. Kana ali farikolo la se fanka la.",
+  "versusTextFloorRaceDuel": "Duguma wulili",
+  "versusTextFloorRaceDuelInfo": "Duguma kendee joobaa te yoro min na, ali fula da ka ali senolu lafa ñaa ma, ali bulolu lafa fari sannoo la. Ali ye wulili ke ka si labaŋ siraa la ali sonna a la, kana loo. Ni a ma dii ali ma, ali ye a tinna.",
+  "versusTextHeart": "jusoo",
+  "versusTextHigher": "Ka ca",
+  "versusTextHigherContinue": "Karti nata",
+  "versusTextHigherCorrect": "A tiñaata!",
+  "versusTextHigherLower": "Ka ca walima ka doyi",
+  "versusTextHigherLowerInfo": "Telefonoo ke kiliŋ-kiliŋ. Tuloŋkeelaa bee be miiri la niŋ karti nata be ca walima a be doyi, siña luulu. As ka ca bee ti; miiri tiñaata caaman de be no.",
+  "versusTextHigherPass": "Telefonoo di",
+  "versusTextHigherProgress": "Miiri",
+  "versusTextHigherReady": "N ka karti bondi",
+  "versusTextHigherWrong": "A ma tiñaa!",
+  "versusTextHighFive": "Teliyaa ñaa kafoo",
+  "versusTextHighFiveInfo": "Ali ye ali bulolu lafa ɲa la. Tuloŋkeelaa bee be kotoobo saba soto ka moo were la bulo mine fo a ma se ka a bo. Baaraa yelema kotoobo bee koma.",
+  "versusTextJokeDuel": "Kuma ñaakoyi juu ñaa kafoo",
+  "versusTextJokeDuelInfo": "Ali ye kuma ñaakoyi juulu fo kiliŋ-kiliŋ, kana yele. Moo folo min yelenta, wo de be fili la. Ni moo si ma yele, kafoo ye moo min ka yelebo ca sugandi.",
+  "versusTextLightFalseStart": "Dammara filili",
+  "versusTextLightFinished": "A banna",
+  "versusTextLightNoReaction": "Jaabi te",
+  "versusTextLightNow": "TAA!",
+  "versusTextLightPress": "DIGI!",
+  "versusTextLightWait": "TINNA",
+  "versusTextLower": "Ka doyi",
+  "versusTextMatched": "a daañoota",
+  "versusTextMemory": "Hakiloo bula",
+  "versusTextMemoryInfo": "Karti fula minnu be daañoo la, olu ñini. Ni i ye fula soto, i be turn were soto.",
+  "versusTextObjectFlirtDuel": "Feŋ kandin ñaa kafoo",
+  "versusTextObjectFlirtDuelInfo": "Tuloŋkeelaa bee ye kuma diimaa kutoo fo feŋ min te nii ma ti, i na a fo lampu walima piro. Kafoo be moo min ye yelebo ca ke sugandi la.",
+  "versusTextOddsEvens": "Jate le fula la tila walima a ma se",
+  "versusTextOddsEvensInfo": "Sugandi jate min te fula la tila walima min be fula la tila, ali bee ye bulokono 0 fo 5 yitandi waati kiliŋ. Olu kafo ka noola loŋ.",
+  "versusTextParanormalStoryDuel": "Kibaaroo la kabako",
+  "versusTextParanormalStoryDuelInfo": "Tuloŋkeelaa bee ye a la kabako baa walima kibaaroo sutura fo. Kafoo be kibaaroo min ka kabako ca sugandi la.",
+  "versusTextPerfectTimer": "Waatoo jate tiñaa",
+  "versusTextPerfectTimerInfo": "Tuloŋkeelaa bee ka waatoo jate sutura tinna sutura la ka si sekondi 5.000 la a be se cogo min na. Telefonoo di turn lu cema. Moo min siita a balanta de be no.",
+  "versusTextPoker": "Poker karti 5",
+  "versusTextPokerDraw": "Karti sabati",
+  "versusTextPokerIntro": "Tuloŋkeelaa bee be karti luulu soto, a be se ka saba yelema. Kartilu minnu ka betoo ca be no. Telefonoo di turn lu cema.",
+  "versusTextPokerPass": "Telefonoo di tuloŋkeelaa la min too fota. Ale kiliŋ dorong ka a la kartilu bondi.",
+  "versusTextPokerReveal": "N ka kartilu bondi",
+  "versusTextPokerSelection": "Karti fo saba sugandi ka yelema, walima luulu bee mara.",
+  "versusTextPong": "Pong kotoo",
+  "versusTextPongField": "Pong sanmataa. Paddle sanmaa walima dugumaa taamayandi ñaa la.",
+  "versusTextPongInfo": "Tuloŋkeelaa bee be paddle min be a la telefonoo kajaa la, a mara. Moo folo min siita poindi 3 la, a be no.",
+  "versusTextPrecision": "Tiñaata",
+  "versusTextPrecisionAttempt": "Kotoobo",
+  "versusTextPrecisionInfo": "Tuloŋkeelaa fula bee ka i la taamakuma tinna ka si cema la a be se cogo min na. Ali bee be kotoobo saba niŋ sekondi 15 soto bee la. Kotoobo kiliŋ-kiliŋ be se ka poindi 100 soto; moo min la jate ka ca be no.",
+  "versusTextPrecisionLast": "Kotoobo labaŋ",
+  "versusTextPrecisionPoints": "poindi",
+  "versusTextPrecisionStop": "TINNA!",
+  "versusTextPrecisionTarget": "Taamakuma tinna cema la",
+  "versusTextPushUpDuel": "Push-up ñaa kafoo",
+  "versusTextPushUpDuelInfo": "Ali fula ye push-up caaman minnu be se ka ke tiñaa la ke sekondi 20 kono. Min banna tiñaa la, wo lu dorong jate; moo min la jate ka ca de be no. Ali ye a tinna ni i ka diming je.",
+  "versusTextRockPaper": "Kata, kaitoo, sizo",
+  "versusTextRockPaperInfo": "Ni a sera saba la, ali fula ye kata, kaitoo walima sizo yitandi. Siña saba kono moo min ye ca no, a be no.",
+  "versusTextSpade": "pique",
+  "versusTextSquatDuel": "Squat ñaa kafoo",
+  "versusTextSquatDuelInfo": "Ali fula ye squat caaman minnu be se ka ke tiñaa la ke sekondi 20 kono. Min banna tiñaa la wo lu dorong jate; moo min la jate ka ca de be no. Ali ye a tinna ni i ka diming je.",
+  "versusTextStaring": "Ñaa je ñaa kafoo",
+  "versusTextStaringInfo": "Ali ye ñaa je ñaa ma. Moo folo min datu ñaa la walima yelenta, wo de be fili la.",
+  "versusTextStart": "Damma",
+  "versusTextTap": "DIGI!",
+  "versusTextTapRace": "Digili wulili",
+  "versusTextTapRaceInfo": "Tuloŋkeelaa fula bee ye i ja la butoo digi teliyama sekondi 10 kono. Moo min la poindi ka ca de be no.",
+  "versusTextThumbWar": "Bulokusoo baa ñaa kafoo",
+  "versusTextThumbWarInfo": "Ali ka bulolu mine ñaa ma ka kata ka moo were la bulokusoo baa lafa duguma sekondi saba kono.",
+  "versusTextTicTacToe": "Saba la siraa",
+  "versusTextTicTacToeInfo": "Kiliŋ-kiliŋ ke. Saba la siraa kiliŋ ke ka no.",
+  "versusTextTrafficLight": "Siraa kanaa",
+  "versusTextTrafficLightInfo": "I ye fitoo makoo, wo koma, i butoo digi. Ni a wulimaa la digi, dammara filili be soto la, i be fili la. Moo min ka teli digi la, wo de be no.",
+  "versusTextTurn": "Turn:",
+  "versusTextTwerkDuel": "Twerk ñaa kafoo",
+  "versusTextTwerkDuelInfo": "Tuloŋkeelaa fula bee ye twerk doonoo kunuŋ ke. Kafoo ye doonoo kutoo min ka ca sugandi; moo si ma waajiya ka ke.",
+  "versusTextVersus": "Ñaa kafoo",
+  "versusTextVs": "VS",
+  "versusTextWanted": "Ñinirinta",
+  "versusTextWantedFind": "Ñini",
+  "versusTextWantedInfo": "Jaa saba minnu be daañoo la ñini jaa 35 minnu be taama la i la yoro la. Moo folo min ye saba bee soto be no. Sekondi 20 koma, moo min la poindi ka ca be no; ni poindilu be kiliŋ ti, jate kiliŋ.",
+  "versusTextWins": "nota!",
+  "volumeTooltip": "Kumoo fankaa",
+  "wait": "Makoo…",
+  "webLoadGamesFailed": "Tuloŋlu ma se ka wuli. I la internet bataa je.",
+  "whatDoYouPreferUpper": "MUN DE I B'A FE?",
+  "yoNuncaUpper": "N NENEMAŊ A KE",
+  "rewardShop_reorderPlayers": "Tuloŋkeelaalu la siraa yelema",
+  "rewardShop_statistics": "Tuloŋ la jatelu",
+  "rewardShop_bottleGame": "Buteloo to a ka wuli",
+  "rewardShop_playTime": "Tuloŋ waatoo",
+  "rewardShop_features": "Baaralu",
+  "gameStats_progress": "Tuloŋ taaño",
+  "gameStats_activity": "N ye tuloŋ ke fo jumaa?",
+  "gameStats_time": "Waatoo",
+  "gameStats_totalTime": "Waatoo bee",
+  "gameStats_prompts": "Ñininkalilu niŋ kantoolu",
+  "gameStats_gamesAndSpins": "Tuloŋlu niŋ wulili",
+  "gameStats_boardSpaces": "Tuloŋ tabloo yorolu",
+  "gameStats_group": "N ka kafoo",
+  "gameStats_groupSize": "Kafoo la jate",
+  "gameStats_groupPlayers": "I ka tuloŋ ke niŋ moo jumaa ye?",
+  "gameStats_averagePlayers": "Tuloŋkeelaalu la jate cema",
+  "gameStats_noData": "Kunnafoniŋ te folo",
+  "gameStats_versusDraws": "Ñaa kafoo jate kiliŋ",
+  "gameStats_versusMatches": "Tuloŋlu ñaa kafoo suuqaa la",
+  "gameStats_trackingNotice": "Jate kutoolu be safee la kurayaa nin ñato.",
+  "gameStats_spins": "Wulili",
+  "rouletteModeForFun": "Ñaakoyi koson"
+}
