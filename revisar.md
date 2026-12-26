@@ -6,7 +6,6 @@ Los índices son base cero. Salvo indicación contraria, comprobar las dos plata
 
 Las decisiones de traducción y localización ya acordadas son vinculantes y se mantienen en [criterios.md](criterios.md); los criterios de naturalidad y detección de interferencias, en [codeswitching.md](codeswitching.md).
 
-- Pendiente de comprobación transversal: contrastar con este criterio los importes de los bloques ya auditados que se adaptaron por tipo de cambio nominal, excepto los bloques documentados como reevaluados después de V1 en criterios.md. Eliminar esta entrada cuando se hayan reevaluado los demás bloques anteriores al criterio.
 
 
 ## Afar — game_data_aa.json
@@ -207,7 +206,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
 
 ## V2: revisión intensiva de naturalidad y precisión del diff
 
-- Revisar sistemáticamente los diffs de V1 frente al original, en todas las variantes, buscando explicaciones innecesarias, pérdida de naturalidad juvenil, desplazamiento de intensidad y sustitución genérica de referencias accesibles. Restaurar la formulación idiomática si mantiene semántica y mecánica. No empezar V2 hasta cerrar V1.
+- Revisar sistemáticamente los diffs de V1 frente al original, en todas las variantes, buscando explicaciones innecesarias, pérdida de naturalidad juvenil, desplazamiento de intensidad y sustitución genérica de referencias accesibles. Restaurar la formulación idiomática si mantiene semántica y mecánica. V1 cerrada; no iniciar esta revisión intensiva hasta que lo indique el usuario.
 
 - **Turcomano de Turkmenistán (`tk_TM`):** la PPA de consumo privado publicada se detiene en 2021; se usa provisionalmente 2,4 manat/€ de poder adquisitivo español, no cambio nominal. Revisar si aparecen datos más recientes, dada la dualidad de tipos de cambio y las limitaciones estadísticas del país. La solicitud de seguimiento de perfiles privados y las historias dependen de la red social local que use el jugador; BB Social tiene historias, perfiles y seguidores en ambas plataformas; queda por confirmar la solicitud de acceso a perfiles privados y ocultación de historias en Android.
 
