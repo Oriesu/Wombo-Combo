@@ -324,6 +324,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           413
         ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          133
+        ]
       ]
     }
   },
@@ -3526,11 +3532,291 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 410,
       "original": "Kể 3 điểm ngoại hình đẹp nhất của bạn.",
       "propuesta": "Kể 3 điểm đẹp nhất trên cơ thể bạn."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 0,
+      "original": "Ai dễ ngơ ngơ nhất?",
+      "propuesta": "Ai có vẻ hơi ngáo nhất?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 3,
+      "original": "Ai là người bạn ít muốn cho vào đội cướp giả vờ nhất?",
+      "propuesta": "Nếu tưởng tượng ra một vụ cướp, ai là người bạn ít muốn cho vào đội nhất?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 8,
+      "original": "Ai dễ sống sót nhiều năm trên đảo hoang nhất?",
+      "propuesta": "Ai có khả năng sống sót nhiều năm trên đảo hoang nhất?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 9,
+      "original": "Ai dễ xuất hiện trong Big Brother nhất?",
+      "propuesta": "Ai dễ tham gia một show thực tế kiểu Big Brother nhất?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 10,
+      "original": "Ai dễ vẫn còn ôm thú bông ngủ nhất?",
+      "propuesta": "Ai có khả năng vẫn ôm thú bông ngủ nhất?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 13,
+      "original": "Ai dễ hôn giỏi nhất?",
+      "propuesta": "Ai có vẻ hôn giỏi nhất?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 20,
+      "original": "Ai dễ nói “Tôi không kỳ thị đâu, nhưng...” nhất?",
+      "propuesta": "Ai dễ nói «Tôi không phân biệt chủng tộc đâu, nhưng...» nhất?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 23,
+      "original": "Ai dễ vẫn còn hấp dẫn ở tuổi 70 nhất?",
+      "propuesta": "Ai có khả năng vẫn sexy nhất ở tuổi 70?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 26,
+      "original": "Ai dễ giỏi chuyện giường chiếu nhất?",
+      "propuesta": "Ai có vẻ giỏi chuyện giường chiếu nhất?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 27,
+      "original": "Ai dễ tệ nhất trên giường?",
+      "propuesta": "Ai có vẻ tệ nhất trên giường?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 28,
+      "original": "Ai dễ từng là đứa trẻ xấu nhất?",
+      "propuesta": "Ai có vẻ hồi nhỏ xấu nhất?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 29,
+      "original": "Ai dễ hạnh phúc hơn nếu sống vào thập niên 1980?",
+      "propuesta": "Ai có khả năng sống hạnh phúc hơn vào thập niên 1980?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 31,
+      "original": "Ai dễ thắng The Hunger Games nhất?",
+      "propuesta": "Ai có khả năng thắng Đấu trường sinh tử nhất?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 39,
+      "original": "Ai dễ từng liếm âm hộ nhiều nhất đời?",
+      "propuesta": "Ai có khả năng đã liếm lồn nhiều nhất đời?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 40,
+      "original": "Ai dễ từng bú cu nhiều nhất đời?",
+      "propuesta": "Ai có khả năng đã bú cu nhiều nhất đời?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 42,
+      "original": "Ai dễ làm tình nhiều nhất trong tuần này?",
+      "propuesta": "Ai có khả năng đã quan hệ nhiều nhất tuần này?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 53,
+      "original": "Ai dễ chết đầu tiên trong tận thế thây ma nhất?",
+      "propuesta": "Ai dễ chết đầu tiên trong đại dịch zombie?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 61,
+      "original": "Ai dễ xong nhanh nhất trên giường?",
+      "propuesta": "Ai dễ ra nhanh nhất trên giường?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 64,
+      "original": "Ai dễ không bao giờ kết hôn nhất?",
+      "propuesta": "Ai có khả năng ở vậy cả đời nhất?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 69,
+      "original": "Ai dễ đặt tên con theo nhân vật trong loạt phim, phim hoặc trò chơi nhất?",
+      "propuesta": "Ai dễ đặt tên con theo nhân vật trong phim, phim bộ hoặc game nhất?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 74,
+      "original": "Ai dễ đồng ý với mọi kế hoạch nhất?",
+      "propuesta": "Ai dễ chốt mọi kèo nhất?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 77,
+      "original": "Ai dễ đi tu làm nữ tu nhất?",
+      "propuesta": "Ai dễ trở thành nữ tu nhất?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 87,
+      "original": "Ai dễ tin mọi thứ nhất? Người đó uống 3 ngụm. Nếu tin luôn câu này thì uống đủ 3; nếu không thì chỉ uống 1.",
+      "propuesta": "Ai cả tin nhất? Người đó uống 3 ngụm. Nếu tin luôn câu này thì uống đủ 3; nếu không thì chỉ uống 1."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 89,
+      "original": "Ai dễ thủ dâm thường xuyên nhất?",
+      "propuesta": "Ai có vẻ thủ dâm thường xuyên nhất?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 98,
+      "original": "Ai dễ là con nuôi nhất?",
+      "propuesta": "Ai có vẻ là con nuôi nhất?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 102,
+      "original": "Ai dễ có con đầu tiên nhất?",
+      "propuesta": "Ai có khả năng có con đầu tiên?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 104,
+      "original": "Ai dễ được người yêu nuôi về tiền bạc nhất?",
+      "propuesta": "Ai có khả năng sống nhờ tiền người yêu nhất?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 107,
+      "original": "Ai dễ làm người tình được chu cấp nhất?",
+      "propuesta": "Ai dễ trở thành sugar baby nhất?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 108,
+      "original": "Ai dễ thích làm bên submissive khi làm tình nhất?",
+      "propuesta": "Ai dễ thích làm bên phục tùng khi quan hệ nhất?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 110,
+      "original": "Ai dễ sống sót qua Squid Game nhất?",
+      "propuesta": "Ai dễ sống sót qua Trò chơi con mực nhất?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 111,
+      "original": "Ai dễ đăng ảnh mà chẳng quan tâm người khác trong ảnh trông tệ đến đâu nhất?",
+      "propuesta": "Ai dễ đăng ảnh lên mạng mặc kệ người khác trong ảnh có đẹp hay không?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 112,
+      "original": "Ai dễ bị bố mẹ mắng vì tối nay có mặt ở đây nhất?",
+      "propuesta": "Ai dễ bị bố mẹ phạt vì tối nay có mặt ở đây nhất?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 114,
+      "original": "Ai dễ giúp bạn khi bạn đang ôm bồn cầu nôn nhất? Thiên thần này có thể tặng ngụm của mình cho người khác.",
+      "propuesta": "Ai có khả năng giúp bạn nhất khi bạn đang ôm bồn cầu nôn? Thiên thần này có thể tặng ngụm của mình cho người khác nếu muốn."
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 118,
+      "original": "Ai dễ có nhiều lông vùng kín nhất?",
+      "propuesta": "Ai có vẻ rậm lông vùng kín nhất?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 119,
+      "original": "Ai dễ có mông đẹp nhất?",
+      "propuesta": "Ai có vẻ có mông đẹp nhất?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 123,
+      "original": "Ai dễ làm tình với người xấu nhất?",
+      "propuesta": "Ai dễ quan hệ với người xấu xí nhất?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 124,
+      "original": "Ai dễ ngủ với giáo viên để đổi lấy điểm cao nhất?",
+      "propuesta": "Ai dễ ngủ với giáo viên để được nâng điểm nhất?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 125,
+      "original": "Ai dễ có thai ngoài kế hoạch hoặc làm ai đó có thai ngoài kế hoạch nhất?",
+      "propuesta": "Ai dễ mang thai ngoài ý muốn hoặc vô tình làm người khác có thai nhất?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 128,
+      "original": "Ai dễ kết thúc tối nay bằng việc nôn nhất?",
+      "propuesta": "Ai dễ chốt đêm nay bằng một trận nôn nhất?"
+    },
+    {
+      "ruta": "non_ios/game_data_vi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 132,
+      "original": "Ai dễ xem phim khiêu dâm nhiều nhất?",
+      "propuesta": "Ai có vẻ xem phim sex nhiều nhất?"
     }
   ],
   "siguiente": [
     "non_ios",
-    "quienMasProbableFrases",
+    "preferencias",
     0
   ]
 }
