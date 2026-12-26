@@ -350,7 +350,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          94
+          189
         ]
       ]
     }
@@ -5521,12 +5521,222 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 90,
       "original": "將自己個名倒轉串。出錯就飲",
       "propuesta": "將自己個名嘅英文或拼音倒轉串。串錯就飲"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 95,
+      "original": "同任意玩家比賽互瞪。先眨眼嘅人飲3啖",
+      "propuesta": "同任何玩家鬥眼定定。先眨眼嘅人飲3啖"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 100,
+      "original": "畫一根盡可能逼真係陰莖",
+      "propuesta": "畫條盡可能逼真嘅J"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 102,
+      "original": "接下嚟2輪，你同正對面嘅玩家互相幫對方做挑戰",
+      "propuesta": "接下嚟2輪，你同正對面嘅玩家都要做晒你哋兩個嘅挑戰"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 104,
+      "original": "20秒內原地運動並唱歌，同時其他人朝你扔嘢，唔係就飲5啖",
+      "propuesta": "20秒內原地做運動兼唱歌，同時其他人掟嘢畀你，唔係就飲5啖"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 105,
+      "original": "接下嚟2輪只可以慢動作移動，唔係就飲3啖",
+      "propuesta": "接落嚟2輪，所有動作都要好似慢鏡咁，唔係就飲3啖"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 107,
+      "original": "呢一輪一隻手放喺右邊玩家肩上，一隻腳搭喺左邊玩家身上。放開就飲4啖",
+      "propuesta": "呢一輪一隻手放喺右邊玩家膊頭，一隻腳搭喺左邊玩家身上。唔做或者放開一邊或兩邊就飲4啖"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 108,
+      "original": "呢一輪你係現場解講員。發生咩都要解講，唔係就飲2啖",
+      "propuesta": "呢一輪你係現場評述員，發生咩都要講畀大家聽，唔係就飲2啖"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 110,
+      "original": "呢一輪用你最性感嘅聲音講話",
+      "propuesta": "呢一輪用你最性感嘅聲講嘢"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 112,
+      "original": "呢一輪左邊玩家每次飲酒，你都要用性感聲音耳語佢嘅名字",
+      "propuesta": "呢一輪左邊玩家每次飲酒，你都要用性感嘅聲喺佢耳邊講佢個名"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 117,
+      "original": "呢一輪只要有人叫你吐，你都要吐進同一個容器入面",
+      "propuesta": "呢一輪只要有人叫你吐口水，你都要吐落同一個容器"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 119,
+      "original": "大家揀一個人，你一定要發訊息問對方「想唔想見面？」，唔係就飲3啖",
+      "propuesta": "大家揀一個人，你一定要 DM 對方「出嚟見面？」唔係就飲3啖"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 121,
+      "original": "大家隨便揀一張照片發到你嘅社交平台動態。你拒絕或刪走，就將杯倒滿再飲完",
+      "propuesta": "大家隨便揀張相，po 上你嘅 IG story 或朋友圈。你拒絕或者刪走，就倒滿杯再飲晒"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 123,
+      "original": "右邊玩家揀一個數字，左邊玩家揀一個字母。打開聯繫人，搵到嗰個字母，再按揀定數字向下數，發畀嗰個人：「我一個人喺家。要唔要過嚟？」",
+      "propuesta": "右邊玩家揀一個數字，左邊玩家揀一個英文字母。打開聯絡人列表，搵到嗰個字母，再按揀定數字向下數，send 畀嗰個人：「我一個人喺屋企，過唔過嚟？」"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 124,
+      "original": "其他人揀一個影片。你睇完唔笑，其他人飲；你笑咗就你飲",
+      "propuesta": "其他人揀一條片。你睇完唔笑，其他人飲；你笑咗就你飲"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 132,
+      "original": "展示相冊最後3張照片，唔係就飲3啖",
+      "propuesta": "畀大家睇相簿最後3張相，唔係就飲3啖"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 135,
+      "original": "喺微信最近聊天列表搵第3個人，發訊息約佢做愛，唔係就飲3啖",
+      "propuesta": "喺 WhatsApp 或微信最近聊天列表搵第3個人，send 訊息約佢做愛，唔係就飲3啖"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 136,
+      "original": "畀其他人揀一個私人社交平台帳號，你發關注請求。遊戲結束前對方接受嘅話，你可以分配3啖",
+      "propuesta": "畀其他人揀一個 IG 私人帳號或者其他平台嘅私人帳號，你 send follow request。遊戲結束前對方接受嘅話，你可以派3啖"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 137,
+      "original": "發一張自拍畀前任，唔係就飲3啖",
+      "propuesta": "Send 張 selfie 畀前任，唔係就飲3啖"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 143,
+      "original": "畀前任發「我得衣原體咗」，唔係就飲3啖",
+      "propuesta": "Send「我有衣原體感染」畀前任，唔係就飲3啖"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 144,
+      "original": "10秒內令右邊玩家興奮起嚟",
+      "propuesta": "10秒內撩到右邊玩家性慾大增"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 155,
+      "original": "做5個俯臥撐，唔係就飲3啖",
+      "propuesta": "做5個掌上壓，唔係就飲3啖"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 156,
+      "original": "另一名玩家瞓喺你下面，你做5個俯臥撐。每次下去都要親對方",
+      "propuesta": "另一名玩家瞓喺你下面，你做5個掌上壓。每次落去都要錫佢"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 157,
+      "original": "跳機器人舞，唔係就飲3啖",
+      "propuesta": "跳機械人舞，唔係就飲3啖"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 160,
+      "original": "唔使手，演出3種抓屎忽嘅方法",
+      "propuesta": "唔使手，演出3種 R 屎忽嘅方法"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 164,
+      "original": "同 ---- 扳手腕。輸嘅人飲3啖",
+      "propuesta": "同 ---- 拗手瓜。輸嘅人飲3啖"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 167,
+      "original": "拎你搵到嘅第一個物品，假裝對它自慰10秒",
+      "propuesta": "拎你搵到嘅第一樣嘢，扮幫佢打飛機10秒"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 169,
+      "original": "同自己嘅飲料自拍一張發畀阿媽，唔係就飲3啖",
+      "propuesta": "同自己杯酒影張 selfie send 畀阿媽，唔係就飲3啖"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 171,
+      "original": "拍一張雙下巴照片發畀暗戀對象，唔係就飲3啖",
+      "propuesta": "影張見到雙下巴嘅相，send 畀你個 crush，唔係就飲3啖"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 177,
+      "original": "模仿大家指定嘅玩家。其他人覺得唔像就飲2啖",
+      "propuesta": "模仿大家指定嘅玩家。其他人覺得唔似就飲2啖"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "retos",
+      "indice": 178,
+      "original": "模仿狗，只可以用嘴將人哋扔出去嘅嘢叼返嚟，唔係就飲3啖",
+      "propuesta": "扮狗，只可以用個口將人哋掟出去嘅嘢叼返嚟，唔係就飲3啖"
     }
   ],
   "siguiente": [
     "non_ios",
     "retos",
-    95
+    190
   ]
 }
 <!-- AUDIT-END -->
