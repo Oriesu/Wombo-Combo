@@ -254,7 +254,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          359
+          413
         ]
       ]
     },
@@ -792,12 +792,89 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 358,
       "original": "Kể 3 từ lóng mà bà bạn chắc không hiểu.",
       "propuesta": "Kể 3 cách nói mà bà bạn chắc không hiểu."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 361,
+      "original": "Kể 3 cách làm còng tay DIY.",
+      "propuesta": "Kể 3 cách tự chế còng tay."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 362,
+      "original": "Kể 3 cách làm đầu óc trống rỗng.",
+      "propuesta": "Kể 3 cách để đầu óc thư thái."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 366,
+      "original": "Kể 3 câu kinh điển trong khiêu dâm.",
+      "propuesta": "Kể 3 câu kinh điển trong phim sex."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 377,
+      "original": "Kể 3 nghề thường xuất hiện trong phim khiêu dâm.",
+      "propuesta": "Kể 3 nghề thường xuất hiện trong phim sex."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 379,
+      "original": "Cho 3 lý do để đưa số điện thoại sai cho ai đó.",
+      "propuesta": "Cho 3 lý do để cố tình cho ai đó số điện thoại sai."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 384,
+      "original": "Cho 3 lý do để từ chối quan hệ ba người.",
+      "propuesta": "Cho 3 lý do để từ chối threesome."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 390,
+      "original": "Kể 3 phản ứng khi người bạn vừa làm tình nói sau đó rằng họ bị chlamydia.",
+      "propuesta": "Kể 3 phản ứng khi vừa quan hệ xong thì đối phương bảo họ bị chlamydia."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 394,
+      "original": "Kể 3 loạt phim bạn muốn được sống trong thế giới đó.",
+      "propuesta": "Kể 3 bộ phim bộ mà bạn muốn được sống trong thế giới của chúng."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 400,
+      "original": "Kể 3 lợi ích của ngủ với bạn thân.",
+      "propuesta": "Kể 3 lợi ích của việc ngủ với bạn thân."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 403,
+      "original": "Kể 3 thể loại khiêu dâm kỳ lạ nhất.",
+      "propuesta": "Kể 3 thể loại phim sex kỳ lạ nhất."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 410,
+      "original": "Kể 3 điểm ngoại hình đẹp nhất của bạn.",
+      "propuesta": "Kể 3 điểm đẹp nhất trên cơ thể bạn."
     }
   ],
   "siguiente": [
     "ios",
-    "challenges123",
-    360
+    "quienMasProbableFrases",
+    0
   ]
 }
 <!-- AUDIT-END -->
