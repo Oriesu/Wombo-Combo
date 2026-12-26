@@ -372,6 +372,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           299
         ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
+        ]
       ]
     }
   },
@@ -12765,12 +12771,2108 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 299,
       "original": "televizor",
       "propuesta": "Sharbat"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 0,
+      "original": "ikki",
+      "propuesta": "Qovoqari"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 1,
+      "original": "qora",
+      "propuesta": "Kurtka"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 2,
+      "original": "mushuk",
+      "propuesta": "Jarlik"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 3,
+      "original": "qaldirg‘och",
+      "propuesta": "Og‘iz garmoni"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 4,
+      "original": "ari",
+      "propuesta": "Xonanda"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 5,
+      "original": "nok",
+      "propuesta": "Moybo‘yoq"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 6,
+      "original": "batat",
+      "propuesta": "Xromosoma"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 7,
+      "original": "patir",
+      "propuesta": "Gazli suv"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 8,
+      "original": "ota",
+      "propuesta": "Lochin"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 9,
+      "original": "soch",
+      "propuesta": "Piyoz"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 10,
+      "original": "kvartira",
+      "propuesta": "Kovrolin"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 11,
+      "original": "noutbuk",
+      "propuesta": "Veb-sayt"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 12,
+      "original": "kollej",
+      "propuesta": "Xomyak"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 13,
+      "original": "tramvay",
+      "propuesta": "Lira"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 14,
+      "original": "hamshira",
+      "propuesta": "Muhandis"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 15,
+      "original": "futbolka",
+      "propuesta": "Marjon"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 16,
+      "original": "basketbol",
+      "propuesta": "Makaron"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 17,
+      "original": "daftar",
+      "propuesta": "Supurgi"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 18,
+      "original": "kech",
+      "propuesta": "Uchuvchi"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 19,
+      "original": "oy nuri",
+      "propuesta": "Meteorolog"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 20,
+      "original": "yangi yil",
+      "propuesta": "Marafon"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 21,
+      "original": "kelmoq",
+      "propuesta": "Molekula"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 22,
+      "original": "kichik",
+      "propuesta": "Karnay"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 23,
+      "original": "raqs",
+      "propuesta": "Tramvay"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 24,
+      "original": "to‘rt",
+      "propuesta": "Emu"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 25,
+      "original": "ko‘k",
+      "propuesta": "Vertolyot"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 26,
+      "original": "eshak",
+      "propuesta": "Virus"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 27,
+      "original": "zag‘izg‘on",
+      "propuesta": "Ko‘rfaz"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 28,
+      "original": "termit",
+      "propuesta": "Gimnastikachi"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 29,
+      "original": "ananas",
+      "propuesta": "Zamonaviy raqs"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 30,
+      "original": "lavlagi",
+      "propuesta": "Voleybol"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 31,
+      "original": "manti",
+      "propuesta": "Yaxta"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 32,
+      "original": "buvi",
+      "propuesta": "Zarbli cholg‘ular"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 33,
+      "original": "quloq",
+      "propuesta": "Batareyka"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 34,
+      "original": "deraza",
+      "propuesta": "Kriket"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 35,
+      "original": "planshet",
+      "propuesta": "Kitob do‘koni"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 36,
+      "original": "kutubxona",
+      "propuesta": "Samokat"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 37,
+      "original": "metro",
+      "propuesta": "Qutqaruvchi"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 38,
+      "original": "o‘quvchi",
+      "propuesta": "Changalzor"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 39,
+      "original": "jinsi",
+      "propuesta": "Kalta qo‘njli etik"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 40,
+      "original": "gandbol",
+      "propuesta": "Karate"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 41,
+      "original": "qalam",
+      "propuesta": "Galstuk"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 42,
+      "original": "tun",
+      "propuesta": "Eshak"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 43,
+      "original": "sayyora",
+      "propuesta": "Aloe"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 44,
+      "original": "to‘y",
+      "propuesta": "Choy"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 45,
+      "original": "yugurmoq",
+      "propuesta": "Uzun paypoq"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 46,
+      "original": "eski",
+      "propuesta": "Gamak"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 47,
+      "original": "haykaltaroshlik",
+      "propuesta": "Iguana"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 48,
+      "original": "olti",
+      "propuesta": "Durbin"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 49,
+      "original": "sariq",
+      "propuesta": "Tirkama"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 50,
+      "original": "buqa",
+      "propuesta": "Polo"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 51,
+      "original": "kakku",
+      "propuesta": "Omar"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 52,
+      "original": "tun kapalagi",
+      "propuesta": "Koala"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 53,
+      "original": "mandarin",
+      "propuesta": "Kayak"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 54,
+      "original": "bodring",
+      "propuesta": "Latte"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 55,
+      "original": "shavla",
+      "propuesta": "Chig‘anoqsiz shilliqqurt"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 56,
+      "original": "uka",
+      "propuesta": "Mebelsoz"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 57,
+      "original": "og‘iz",
+      "propuesta": "Buloq"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 58,
+      "original": "stul",
+      "propuesta": "Saroy"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 59,
+      "original": "sichqoncha",
+      "propuesta": "Konfet"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 60,
+      "original": "bozor",
+      "propuesta": "Kakao"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 61,
+      "original": "samokat",
+      "propuesta": "Soyabon"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 62,
+      "original": "askar",
+      "propuesta": "Triatlon"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 63,
+      "original": "yubka",
+      "propuesta": "Shimol bug‘usi"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 64,
+      "original": "badminton",
+      "propuesta": "Teatr"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 65,
+      "original": "qalamdon",
+      "propuesta": "Shim tutqich"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 66,
+      "original": "ertaga",
+      "propuesta": "Seminar"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 67,
+      "original": "yer",
+      "propuesta": "Mototsikl"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 68,
+      "original": "ro‘za hayiti",
+      "propuesta": "Ofitsiant"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 69,
+      "original": "turmoq",
+      "propuesta": "Avokado"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 70,
+      "original": "yomon",
+      "propuesta": "Kosmik zond"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 71,
+      "original": "drama",
+      "propuesta": "Yostiq"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 72,
+      "original": "sakkiz",
+      "propuesta": "Limonli gazli ichimlik"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 73,
+      "original": "kulrang",
+      "propuesta": "Universitet"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 74,
+      "original": "echki",
+      "propuesta": "Grafik roman"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 75,
+      "original": "lochin",
+      "propuesta": "Tumbochka"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 76,
+      "original": "pashsha",
+      "propuesta": "Uchburchak chizg‘ich"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 77,
+      "original": "laym",
+      "propuesta": "Festival"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 78,
+      "original": "sarimsoq",
+      "propuesta": "Joystik"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 79,
+      "original": "sho‘rva",
+      "propuesta": "PIN-kod"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 80,
+      "original": "singil",
+      "propuesta": "SMS"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 81,
+      "original": "til",
+      "propuesta": "Jalyuzi"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 82,
+      "original": "divan",
+      "propuesta": "Somsa"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 83,
+      "original": "skaner",
+      "propuesta": "Kundalik reja daftari"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 84,
+      "original": "poliklinika",
+      "propuesta": "Sanchqi"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 85,
+      "original": "skuter",
+      "propuesta": "Grot"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 86,
+      "original": "bog‘bon",
+      "propuesta": "To‘y"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 87,
+      "original": "telpak",
+      "propuesta": "Kit"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 88,
+      "original": "kriket",
+      "propuesta": "Ortodont"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 89,
+      "original": "bo‘r",
+      "propuesta": "Savanna"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 90,
+      "original": "indinga",
+      "propuesta": "Kutib olish"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 91,
+      "original": "suv tomchisi",
+      "propuesta": "Ensiklopediya"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 92,
+      "original": "pasxa",
+      "propuesta": "Sertifikat"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 93,
+      "original": "uyg‘onmoq",
+      "propuesta": "Churros"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 94,
+      "original": "sovuq",
+      "propuesta": "Dinozavr"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 95,
+      "original": "tanbur",
+      "propuesta": "Robot changyutgich"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 96,
+      "original": "o‘n",
+      "propuesta": "Vanna"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 97,
+      "original": "pushti",
+      "propuesta": "Voha"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 98,
+      "original": "lama",
+      "propuesta": "Qutb yog‘dusi"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 99,
+      "original": "qirg‘iy",
+      "propuesta": "Karkidon"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 100,
+      "original": "qo‘ng‘iz",
+      "propuesta": "Qovurilgan sabzavot"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 101,
+      "original": "gilos",
+      "propuesta": "Piyoda sayohat"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 102,
+      "original": "kabachki",
+      "propuesta": "O‘rgimchak"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 103,
+      "original": "norin",
+      "propuesta": "Ovqatlanish stoli"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 104,
+      "original": "qiz",
+      "propuesta": "Kamonbozlik"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 105,
+      "original": "yonoq",
+      "propuesta": "Makaron naychalari"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 106,
+      "original": "ko‘rpa",
+      "propuesta": "Shisha"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 107,
+      "original": "vayfay",
+      "propuesta": "Snoubord"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 108,
+      "original": "tibbiyot markazi",
+      "propuesta": "Aeroport"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 109,
+      "original": "vertolyot",
+      "propuesta": "Sport arenasi"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 110,
+      "original": "temirchi",
+      "propuesta": "Kiyim javoni"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 111,
+      "original": "kamzul",
+      "propuesta": "Uy vazifasi"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 112,
+      "original": "karate",
+      "propuesta": "Zombi"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 113,
+      "original": "marker",
+      "propuesta": "Giyoh do‘koni"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 114,
+      "original": "keyin",
+      "propuesta": "Ko‘cha bozori"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 115,
+      "original": "tuproq",
+      "propuesta": "Qarqara"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 116,
+      "original": "tantana",
+      "propuesta": "Vanilli krem"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 117,
+      "original": "ichmoq",
+      "propuesta": "Klarnet"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 118,
+      "original": "qisqa",
+      "propuesta": "Illyustratsiya"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 119,
+      "original": "g‘ijjak",
+      "propuesta": "Videooperator"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 120,
+      "original": "o‘n ikki",
+      "propuesta": "Qo‘l yuvgich"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 121,
+      "original": "och sariq",
+      "propuesta": "Malina"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 122,
+      "original": "yo‘lbars",
+      "propuesta": "Ta’ziya"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 123,
+      "original": "o‘rdak",
+      "propuesta": "Pikap"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 124,
+      "original": "kana",
+      "propuesta": "Basketbol"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 125,
+      "original": "xurmo",
+      "propuesta": "Keks"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 126,
+      "original": "gulkaram",
+      "propuesta": "O‘rdak"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 127,
+      "original": "xonim",
+      "propuesta": "Daryo qisqichbaqasi"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 128,
+      "original": "chaqaloq",
+      "propuesta": "Yo‘lbars"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 129,
+      "original": "kiprik",
+      "propuesta": "Qovoq sho‘rvasi"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 130,
+      "original": "yotoqxona",
+      "propuesta": "Sport majmuasi"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 131,
+      "original": "ilova",
+      "propuesta": "Aysberg"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 132,
+      "original": "o‘yingoh",
+      "propuesta": "Taqdirlash marosimi"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 133,
+      "original": "qayiq",
+      "propuesta": "Sovuq choy"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 134,
+      "original": "ofitsiant",
+      "propuesta": "Qirov"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 135,
+      "original": "palto",
+      "propuesta": "Shlang"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 136,
+      "original": "taekvondo",
+      "propuesta": "Chigirtka"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 137,
+      "original": "uy vazifasi",
+      "propuesta": "Bir barmoqli qo‘lqop"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 138,
+      "original": "oy",
+      "propuesta": "Ukulele"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 139,
+      "original": "qum",
+      "propuesta": "Xot-dog"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 140,
+      "original": "an’ana",
+      "propuesta": "Sorbet"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 141,
+      "original": "eshitmoq",
+      "propuesta": "Buyvol"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 142,
+      "original": "past",
+      "propuesta": "Lakross"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 143,
+      "original": "nay",
+      "propuesta": "Termit"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 144,
+      "original": "o‘n to‘rt",
+      "propuesta": "Mikroto‘lqinli pech"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 145,
+      "original": "kumush rang",
+      "propuesta": "Klinika"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 146,
+      "original": "gepard",
+      "propuesta": "Xostel"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 147,
+      "original": "kurka",
+      "propuesta": "Elektromagnit"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 148,
+      "original": "beshiktervatar",
+      "propuesta": "Skaner"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 149,
+      "original": "qovun",
+      "propuesta": "Moychechak choyi"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 150,
+      "original": "bulg‘or qalampiri",
+      "propuesta": "Yarimorol"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 151,
+      "original": "shashlik",
+      "propuesta": "Uy cho‘chqasi"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 152,
+      "original": "xotin",
+      "propuesta": "Kurka go‘shti"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 153,
+      "original": "oyoq",
+      "propuesta": "Dehqon"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 154,
+      "original": "hojatxona",
+      "propuesta": "Zebra"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 155,
+      "original": "xabar",
+      "propuesta": "Taekvondo"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 156,
+      "original": "qishloq",
+      "propuesta": "Advokat"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 157,
+      "original": "yengil avtomobil",
+      "propuesta": "Mango"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 158,
+      "original": "jurnalist",
+      "propuesta": "Rasadxona"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 159,
+      "original": "jemper",
+      "propuesta": "Fonar"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 160,
+      "original": "belbog‘li kurash",
+      "propuesta": "Ruchka"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 161,
+      "original": "ma’ruza",
+      "propuesta": "Idish yuvish mashinasi"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 162,
+      "original": "asr",
+      "propuesta": "Yogurt"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 163,
+      "original": "qor",
+      "propuesta": "Qoplon"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 164,
+      "original": "tilak",
+      "propuesta": "Jurnal"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 165,
+      "original": "yozmoq",
+      "propuesta": "Uy quyoni"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 166,
+      "original": "yengil",
+      "propuesta": "Laym"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 167,
+      "original": "skripka",
+      "propuesta": "Apelsinli gazli ichimlik"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 168,
+      "original": "o‘n olti",
+      "propuesta": "Bo‘ron"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 169,
+      "original": "to‘q ko‘k",
+      "propuesta": "To‘lqinli to‘ti"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 170,
+      "original": "panda",
+      "propuesta": "Go‘ng qo‘ng‘izi"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 171,
+      "original": "jo‘ja",
+      "propuesta": "Quyosh"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 172,
+      "original": "ipak qurti",
+      "propuesta": "Nok"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 173,
+      "original": "malina",
+      "propuesta": "Kompas"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 174,
+      "original": "shirin qalampir",
+      "propuesta": "Ninachi"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 175,
+      "original": "hasip",
+      "propuesta": "Hamshira"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 176,
+      "original": "kuyov",
+      "propuesta": "Dengiz anemoni"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 177,
+      "original": "tirnoq",
+      "propuesta": "Dengiz chig‘anog‘i"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 178,
+      "original": "yo‘lak",
+      "propuesta": "Tarvuz"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 179,
+      "original": "pin-kod",
+      "propuesta": "Qattiq disk"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 180,
+      "original": "poytaxt",
+      "propuesta": "Supermarket"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 181,
+      "original": "furgon",
+      "propuesta": "Diktofon"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 182,
+      "original": "qo‘shiqchi",
+      "propuesta": "Teleskop"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 183,
+      "original": "botinka",
+      "propuesta": "Murabbo"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 184,
+      "original": "ot poygasi",
+      "propuesta": "Chamadon"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 185,
+      "original": "javob",
+      "propuesta": "Espresso"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 186,
+      "original": "lahza",
+      "propuesta": "Rolik"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 187,
+      "original": "soya",
+      "propuesta": "Tepa"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 188,
+      "original": "namoz",
+      "propuesta": "Pashsha"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 189,
+      "original": "tinglamoq",
+      "propuesta": "Aqlli soat"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 190,
+      "original": "sekin",
+      "propuesta": "Boyo‘g‘li"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 191,
+      "original": "royal",
+      "propuesta": "Galereya"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 192,
+      "original": "o‘n sakkiz",
+      "propuesta": "Mandarin"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 193,
+      "original": "to‘q yashil",
+      "propuesta": "Sho‘ng‘ish"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 194,
+      "original": "tulki",
+      "propuesta": "Sun’iy yo‘ldosh"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 195,
+      "original": "flamingo",
+      "propuesta": "Yangi yil"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 196,
+      "original": "yaltiroq qo‘ng‘iz",
+      "propuesta": "Muzxona"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 197,
+      "original": "maymunjon",
+      "propuesta": "Yupqa tuman"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 198,
+      "original": "yasmiq",
+      "propuesta": "Muz"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 199,
+      "original": "sumalak",
+      "propuesta": "Dengiz"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 200,
+      "original": "chevara",
+      "propuesta": "Myuzikl"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 201,
+      "original": "tovon",
+      "propuesta": "Planshet"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 202,
+      "original": "surat",
+      "propuesta": "Qo‘ng‘ir ayiq"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 203,
+      "original": "videokamera",
+      "propuesta": "Risotto"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 204,
+      "original": "davlat",
+      "propuesta": "Kokos palmasi"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 205,
+      "original": "ekskavator",
+      "propuesta": "Tost"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 206,
+      "original": "musiqachi",
+      "propuesta": "Qandolat do‘koni"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 207,
+      "original": "sandal",
+      "propuesta": "Qandolatchi"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 208,
+      "original": "shashka",
+      "propuesta": "Oq ayiq"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 209,
+      "original": "yechim",
+      "propuesta": "Monitor"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 210,
+      "original": "seshanba",
+      "propuesta": "Jinsi"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 211,
+      "original": "chaqmoq",
+      "propuesta": "Sernam yer"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 212,
+      "original": "tuhfa",
+      "propuesta": "Bog‘"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 213,
+      "original": "olmoq",
+      "propuesta": "Batat"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 214,
+      "original": "nordon",
+      "propuesta": "Uzuk"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 215,
+      "original": "nog‘ora",
+      "propuesta": "Kabachki"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 216,
+      "original": "yigirma",
+      "propuesta": "Yozuvchi"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 217,
+      "original": "to‘q qizil",
+      "propuesta": "Bo‘ri"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 218,
+      "original": "olmaxon",
+      "propuesta": "Pufak baliq"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 219,
+      "original": "laylak",
+      "propuesta": "Sintezator"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 220,
+      "original": "bit",
+      "propuesta": "Tupik qushi"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 221,
+      "original": "shaftoli",
+      "propuesta": "Oqqarag‘ay"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 222,
+      "original": "no‘xat",
+      "propuesta": "Haykaltarosh"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 223,
+      "original": "suzma",
+      "propuesta": "Sayyoh-tadqiqotchi"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 224,
+      "original": "qaynota",
+      "propuesta": "Proyektor"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 225,
+      "original": "tizza",
+      "propuesta": "Kaltsone"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 226,
+      "original": "shift",
+      "propuesta": "Yulduz"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 227,
+      "original": "karnay",
+      "propuesta": "Ananas"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 228,
+      "original": "xiyobon",
+      "propuesta": "Hovuz"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 229,
+      "original": "mikroavtobus",
+      "propuesta": "Xiyobon"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 230,
+      "original": "advokat",
+      "propuesta": "Detektiv"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 231,
+      "original": "kolgotka",
+      "propuesta": "Dala"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 232,
+      "original": "narda",
+      "propuesta": "O‘quvchi"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 233,
+      "original": "she’r",
+      "propuesta": "Darvoza"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 234,
+      "original": "payshanba",
+      "propuesta": "Pristan"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 235,
+      "original": "tuman",
+      "propuesta": "Kana"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 236,
+      "original": "sunnat to‘yi",
+      "propuesta": "Kalmar"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 237,
+      "original": "sotmoq",
+      "propuesta": "Marjon taqinchoq"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 238,
+      "original": "sho‘r",
+      "propuesta": "Sariyog‘"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 239,
+      "original": "kuy",
+      "propuesta": "Shox"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 240,
+      "original": "qirq",
+      "propuesta": "Sichqoncha gilamchasi"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 241,
+      "original": "havorang",
+      "propuesta": "Ishdagi dam"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 242,
+      "original": "ko‘rsichqon",
+      "propuesta": "Transportir"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 243,
+      "original": "ukki",
+      "propuesta": "Sekundomer"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 244,
+      "original": "zararkunanda",
+      "propuesta": "Kafe"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 245,
+      "original": "nektarin",
+      "propuesta": "Avtoportret"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 246,
+      "original": "bug‘doy",
+      "propuesta": "Imperator"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 247,
+      "original": "qaymoq",
+      "propuesta": "Ko‘l"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 248,
+      "original": "tog‘a",
+      "propuesta": "Mahagoni"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 249,
+      "original": "bo‘yin",
+      "propuesta": "O‘zga sayyoralik"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 250,
+      "original": "zinapoya",
+      "propuesta": "Lola"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 251,
+      "original": "diktofon",
+      "propuesta": "Marker"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 252,
+      "original": "tunnel",
+      "propuesta": "Modem"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 253,
+      "original": "o‘t o‘chiruvchi mashina",
+      "propuesta": "Amerika futboli"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 254,
+      "original": "me’mor",
+      "propuesta": "Ko‘rpa"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 255,
+      "original": "mitenka",
+      "propuesta": "Achchiq kolbasa"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 256,
+      "original": "piyoda yurish",
+      "propuesta": "Tunes"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 257,
+      "original": "hikoya",
+      "propuesta": "Anchous"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 258,
+      "original": "shanba",
+      "propuesta": "Qozon"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 259,
+      "original": "dovul",
+      "propuesta": "Nihol"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 260,
+      "original": "mehmondo‘stlik",
+      "propuesta": "Kreslo"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 261,
+      "original": "yig‘lamoq",
+      "propuesta": "Kepka"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 262,
+      "original": "iflos",
+      "propuesta": "Krem-sho‘rva"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 263,
+      "original": "ritm",
+      "propuesta": "Yuk kemasi"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 264,
+      "original": "oltmish",
+      "propuesta": "Yovuz qahramon"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 265,
+      "original": "bo‘yoq",
+      "propuesta": "Vindsyorfing"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 266,
+      "original": "kalamush",
+      "propuesta": "Sashimi"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 267,
+      "original": "bulbul",
+      "propuesta": "Stul"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 268,
+      "original": "chumoli uyasi",
+      "propuesta": "Burrito"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 269,
+      "original": "mango",
+      "propuesta": "Pirojniy"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 270,
+      "original": "arpa",
+      "propuesta": "Ilova orqali taksi"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 271,
+      "original": "tvorog",
+      "propuesta": "Funikulyor"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 272,
+      "original": "xola",
+      "propuesta": "Kiyim ilgich"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 273,
+      "original": "qorin",
+      "propuesta": "Padel"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 274,
+      "original": "kalit",
+      "propuesta": "Barometr"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 275,
+      "original": "batareya",
+      "propuesta": "Zeb-ziynat"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 276,
+      "original": "pochta",
+      "propuesta": "Skat baliq"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 277,
+      "original": "yelkanli qayiq",
+      "propuesta": "Bulg‘or qalampiri"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 278,
+      "original": "tadqiqotchi",
+      "propuesta": "Zanjabilli gazli ichimlik"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 279,
+      "original": "kepka",
+      "propuesta": "Aralashtirib qovurilgan tuxum"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 280,
+      "original": "sho‘ng‘ish",
+      "propuesta": "Timsoh"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 281,
+      "original": "geografiya",
+      "propuesta": "Ekskavator"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 282,
+      "original": "dam olish kuni",
+      "propuesta": "Qirqquloq"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 283,
+      "original": "cho‘l manzarasi",
+      "propuesta": "Metro"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 284,
+      "original": "minnatdorchilik",
+      "propuesta": "Saksofon"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 285,
+      "original": "yutmoq",
+      "propuesta": "Gilos"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 286,
+      "original": "xunuk",
+      "propuesta": "Qo‘y"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 287,
+      "original": "tomoshabin",
+      "propuesta": "Katamaran"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 288,
+      "original": "sakson",
+      "propuesta": "Balkon"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 289,
+      "original": "oqish",
+      "propuesta": "Yubka"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 290,
+      "original": "gorilla",
+      "propuesta": "Biolog"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 291,
+      "original": "pingvin",
+      "propuesta": "Stol o‘yini"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 292,
+      "original": "lichinka",
+      "propuesta": "Violonchel"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 293,
+      "original": "papayya",
+      "propuesta": "Geyzer"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 294,
+      "original": "tariq",
+      "propuesta": "Qovoq"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 295,
+      "original": "o‘simlik yog‘i",
+      "propuesta": "Krossovka"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 296,
+      "original": "aka-uka",
+      "propuesta": "Akvarium"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 297,
+      "original": "kurak",
+      "propuesta": "Chiyabo‘ri"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 298,
+      "original": "sham",
+      "propuesta": "Sandal"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "impostorSimilares",
+      "indice": 299,
+      "original": "radio",
+      "propuesta": "Sutli kokteyl"
     }
   ],
-  "siguiente": [
-    "non_ios",
-    "impostorSimilares",
-    0
-  ]
+  "siguiente": null
 }
 <!-- AUDIT-END -->
