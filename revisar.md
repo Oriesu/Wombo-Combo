@@ -276,7 +276,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "preferencias": [
         [
           0,
-          79
+          145
         ]
       ]
     },
@@ -821,12 +821,75 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 79,
       "original": "你宁愿新老板是恨死你的前任，还是学生时代被你欺负过、现在也恨死你的人？",
       "propuesta": "你宁愿新老板是恨你入骨的前任，还是曾被你校园霸凌、现在也恨你入骨的人？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "preferencias",
+      "indice": 85,
+      "original": "你宁愿对象保留前任名字的纹身、死都不洗掉，还是疯狂逼你纹上他的名字？",
+      "propuesta": "你宁愿对象纹着前任的名字死都不洗掉，还是执着地要求你纹上对象的名字？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "preferencias",
+      "indice": 87,
+      "original": "你愿意让自己的影子一天三次杀死你，还是自己承受睾丸扭转的痛苦？",
+      "propuesta": "你宁愿自己的影子每天试图杀死你3次，还是经历睾丸扭转？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "preferencias",
+      "indice": 89,
+      "original": "你宁愿一个姻亲恨你恨到骨子里，还是对你超级有性吸引力而且完全不掩饰？",
+      "propuesta": "你宁愿对象的爸爸或妈妈恨你入骨，还是明显馋你的身子？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "preferencias",
+      "indice": 94,
+      "original": "你宁愿和隔壁邻居约会——长得一般但会洗澡又有车——还是每次见真爱都要坐半天公共交通？",
+      "propuesta": "你宁愿和长相一般但会洗澡、有车的邻居谈恋爱，还是每次见真爱都要坐两趟公交、一次地铁和一次火车？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "preferencias",
+      "indice": 117,
+      "original": "你宁愿在阴茎上纹身，还是纹上前任的名字？",
+      "propuesta": "你宁愿纹一个丁丁图案，还是纹上前任的名字？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "preferencias",
+      "indice": 123,
+      "original": "必须仅通过发明的谚语进行交流，还是所有的谈话都以荒谬的道德结束？",
+      "propuesta": "你宁愿只能用自己编的谚语和人交流，还是每次聊天都必须以一个荒唐的寓意收尾？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "preferencias",
+      "indice": 125,
+      "original": "睡觉时必须枕着始终温暖的枕头，还是必须用淋浴喷头洗澡，而在肥皂清洗时却会侮辱您？",
+      "propuesta": "你宁愿睡觉时枕头永远热乎乎的，还是洗澡时花洒会在你抹沐浴露的时候一直骂你？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "preferencias",
+      "indice": 128,
+      "original": "每次面试时都必须穿着恐龙服装，或者装扮成小丑出席每次婚礼？",
+      "propuesta": "你宁愿每次求职面试都穿恐龙服，还是每次参加婚礼都打扮成小丑？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "preferencias",
+      "indice": 129,
+      "original": "你宁愿一只巨型甲虫永远像月亮一样绕着你转，还是每次出门都必须从马的肛门里拿出家门钥匙？",
+      "propuesta": "你宁愿一只熊蜂像月亮一样一直绕着你转，还是每次出门都得从马的肛门里掏出家门钥匙？"
     }
   ],
   "siguiente": [
     "ios",
-    "preferencias",
-    80
+    "verdades",
+    0
   ]
 }
 <!-- AUDIT-END -->
