@@ -278,7 +278,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "verdades": [
         [
           0,
-          59
+          119
         ]
       ]
     },
@@ -5674,12 +5674,418 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 59,
       "original": "wamba hindri joueur we ka fanya sexe ye, ndo we ka oa, ndo we ka rey",
       "propuesta": "Wamba mchezi gani we ka fanya trombo naye, ndo we ka oa, ndo we ka ra hitswa"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "verdades",
+      "indice": 60,
+      "original": "Ndahu we fanyaho premier sexe?",
+      "propuesta": "Ndahu we fanya trombo mara ya mwanzo?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "verdades",
+      "indice": 61,
+      "original": "Groupe iyo djo wuzisa moja question. djibu kweli ya kamili",
+      "propuesta": "Kundi litsohuwuzisa swali moja. Djibu kweli kabisa"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "verdades",
+      "indice": 62,
+      "original": "Taille ka solo kweli? shintru sababu?",
+      "propuesta": "Ukubwa wa mboo ni wa muhimu kweli? Kwa hindri?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "verdades",
+      "indice": 63,
+      "original": "Hesabu drogues yontsi za paro a jaribu.",
+      "propuesta": "Wamba dawa zontsi za kulewesha za paro a jaribu."
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "verdades",
+      "indice": 64,
+      "original": "Atum 2040: ndo nde mwenye mali, ndo nde hwendesa oto ya voler, ndo nde ka ho ntsini ya pont?",
+      "propuesta": "Atum 2040: ndo nde mwenye mali, ndo nde hwendesa oto ya kuruka, ndo nde ka chini ya pont?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "verdades",
+      "indice": 65,
+      "original": "we ka ho danger para 2 joueurs: ndo nge djibu ho wakati si, ndo nge djibu moja ayu-wusiku baâda?",
+      "propuesta": "We ka ho hatari na para wachezi 2: ndo nge djibu apvasa, ndo nge djibu wiki moja baâda?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "verdades",
+      "indice": 66,
+      "original": "We enamorado? Na ndo?",
+      "propuesta": "We ka na mahaba? Na ndo?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "verdades",
+      "indice": 67,
+      "original": "Ka we fanya threesome mbili mndru ho wandru hunu ka?",
+      "propuesta": "Ngo fanya trombo na wandru wawili wa hunu?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "verdades",
+      "indice": 68,
+      "original": "Uparo we embrasser mndru ya même genre?",
+      "propuesta": "Uparo we busu mndru wa jinsia yaho?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "verdades",
+      "indice": 69,
+      "original": "Uparo we fanyaho affaire ho mahala ya tsi toilettes? Ndahu?",
+      "propuesta": "Uparo we nya mahala isiyo choo? Ndahu?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "verdades",
+      "indice": 70,
+      "original": "Uparo we ramba trako ya mndru au wo ramba yaho mboo?",
+      "propuesta": "Uparo we ramba matako ya mndru au wo ramba matako yaho?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "verdades",
+      "indice": 71,
+      "original": "Uparo we hula sex-toy? Ban?",
+      "propuesta": "Uparo we nunua sex-toy? Ipi?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "verdades",
+      "indice": 72,
+      "original": "Uparo we tricher ho examen?",
+      "propuesta": "Uparo we fanya unafiki ho examen?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "verdades",
+      "indice": 73,
+      "original": "Uparo we wishia au hwana wazazi waho fanya sexe?",
+      "propuesta": "Uparo we ishie au wona wazazi waho umbafanya trombo?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "verdades",
+      "indice": 74,
+      "original": "Uparo we fanya shintru iyo we jutia baâda eka we nolowa?",
+      "propuesta": "Uparo we fanya shindru sho we jutia iyo we nolowa?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "verdades",
+      "indice": 76,
+      "original": "Uparo we onana mndru we djua ho internet?",
+      "propuesta": "Uparo we ronoa na mndru we djua ho internet?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "verdades",
+      "indice": 77,
+      "original": "Uparo we iba shintru?",
+      "propuesta": "Uparo we hiɓa shindru?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "verdades",
+      "indice": 78,
+      "original": "Uparo we tromper partenaire yaho? Na ndo?",
+      "propuesta": "Uparo we mfanyia mpenzi waho unafiki? Na ndo?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "verdades",
+      "indice": 79,
+      "original": "Uparo we fanya phone sex? Eka oui, hadisi.",
+      "propuesta": "Uparo we fanya trombo ha simu? Eka ewa, hadisi."
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "verdades",
+      "indice": 80,
+      "original": "Uparo we fanya sexe mndru ya même genre?",
+      "propuesta": "Uparo we fanya trombo na mndru wa jinsia yaho?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "verdades",
+      "indice": 81,
+      "original": "Uparo we fanya sexe mndru ho wandru hunu ka?",
+      "propuesta": "Uparo we fanya trombo na mndru wa hunu?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "verdades",
+      "indice": 82,
+      "original": "Uparo we fanya sexe ho kitanda ya wazazi waho?",
+      "propuesta": "Uparo we fanya trombo ho shitanda sha wazazi waho?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "verdades",
+      "indice": 83,
+      "original": "Uparo we fanya sexe ho kitanda ya zaho beaux-parents?",
+      "propuesta": "Uparo we fanya trombo ho shitanda sha wazazi wa mpenzi waho?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "verdades",
+      "indice": 84,
+      "original": "Fanya we sexe shintru zaidi mbili mara ho ayu-wusiku iyo pita?",
+      "propuesta": "Fanya we trombo mara zaidi ya mbili ho wiki iyo pita?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "verdades",
+      "indice": 85,
+      "original": "Uparo we fanya sexe ho mahala public?",
+      "propuesta": "Uparo we fanya trombo ho mahala ya hadhara?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "verdades",
+      "indice": 86,
+      "original": "Uparo we ka upande dream mndru ho wandru hunu ka?",
+      "propuesta": "Uparo we lota trombo na mndru wa hunu na udjuha umelowa?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "verdades",
+      "indice": 87,
+      "original": "Am mndru hunu eka we ka fanya sexe ye?",
+      "propuesta": "Am mndru hunu we ka fanya trombo naye?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "verdades",
+      "indice": 88,
+      "original": "Am we mentir eka we wamba haina wakati ho wewe pvaho?",
+      "propuesta": "Am ndraɓo we huiwamba kila wakati ho nafsi yaho?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "verdades",
+      "indice": 89,
+      "original": "Uparo we epuka tànku mndru?",
+      "propuesta": "Uparo we suça mivo ya mndru?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "verdades",
+      "indice": 90,
+      "original": "Zombie zo atac sisi: ndo nge ka bunker, ndo nge fa mwanzo, ndo nde fanya sexe zombie?",
+      "propuesta": "Zombie zo hushambulia sisi: ndo mchezi ana bunker, ndo nge fa mwanzo, ndo nde fanya trombo na zombie?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "verdades",
+      "indice": 91,
+      "original": "Ka we lipva ili redjea ho moment ya pita? Ngapvi, hindri moment, shintru sababu?",
+      "propuesta": "Ka we lipva ili uredjea ho wakati wa zamani? Ngapvi, wakati gani, kwa hindri?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "verdades",
+      "indice": 92,
+      "original": "Eka we hundra partenaire yaho tromper mwandzani waho ya zaidi a karibu, ngo samehe?",
+      "propuesta": "Eka hundra mpenzi waho hufanya unafiki na mwandzani waho wa karibu zaidi, ngo samehe?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "verdades",
+      "indice": 93,
+      "original": "Ngapvi mapesa we kubali ili rey mndru ku we kadjua shintru?",
+      "propuesta": "Ngapvi mapesa we kubali ili ura hitswa mndru ku we kadjua shintru?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "verdades",
+      "indice": 94,
+      "original": "Ngapvi mapesa we kubali ili rasé zaho sourcils?",
+      "propuesta": "Ngapvi mapesa we kubali ili unyoe nyile za matso yaho?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "verdades",
+      "indice": 95,
+      "original": "Hindri pratique sexuelle we fikiri ne kutsu yo fanya abadan?",
+      "propuesta": "Hindri tendo la trombo we fikiri ne kutsu yo fanya abadan?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "verdades",
+      "indice": 96,
+      "original": "Eka we ka pornstar, hindri surnom we hwandza?",
+      "propuesta": "Eka we ka acteur maarufu wa porno, hindri dzina la mzaha we hwandza?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "verdades",
+      "indice": 97,
+      "original": "Eka we ushinda redjea 10 mwaha ho baâda, hindri ngo badili?",
+      "propuesta": "Eka we ushinda redjea miaka 10 ho baâda, hindri ngo badili?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "verdades",
+      "indice": 98,
+      "original": "Hindri mndru wandru fikiri ho we tsi kweli?",
+      "propuesta": "Hindri wandru wafikiri ho we tsi kweli?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "verdades",
+      "indice": 99,
+      "original": "Ngapvi mwaha we kaya na ho yaho premier baiser?",
+      "propuesta": "Ngapvi miaka we kaya nayo iyo we busu mara ya mwanzo?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "verdades",
+      "indice": 100,
+      "original": "Hindri nde shintru mi zaidi a audacieux za paro a fanya ho soirée?",
+      "propuesta": "Hindri shindru sha ujasiri zaidi za paro a fanya ho mashuhuli?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "verdades",
+      "indice": 101,
+      "original": "Hindri nde shintru mi zaidi a nai za paro a fanya ho mahala public?",
+      "propuesta": "Hindri shindru sha uchafu zaidi za paro a fanya mbele ya wandru?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "verdades",
+      "indice": 102,
+      "original": "Hindri nde shintru mi zaidi a aibu za paro a fanya iyo we nolowa?",
+      "propuesta": "Hindri shindru sha aibu zaidi za paro a fanya iyo we nolowa?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "verdades",
+      "indice": 103,
+      "original": "Hindri nde shintru mi zaidi a bizarre wo paro a wuzisa ho kitanda?",
+      "propuesta": "Hindri shindru sha ajabu zaidi wo paro a wuzisa ho shitanda?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "verdades",
+      "indice": 104,
+      "original": "Hindri nde shintru mi zaidi a aibu wo ushinda hwana ho yaho historique?",
+      "propuesta": "Hindri shindru sha aibu zaidi wo ushinda hwana ho historia ya recherche yaho?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "verdades",
+      "indice": 105,
+      "original": "Hindri nde shintru zaidi a aibu shintru paro a tokea ho sexe?",
+      "propuesta": "Hindri shindru sha aibu zaidi sha tokea wakati wa trombo?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "verdades",
+      "indice": 106,
+      "original": "Eka we gagné loterie, hindri ngo fanya mwanzo?",
+      "propuesta": "Eka we ushinda loterie, hindri ngo fanya mwanzo?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "verdades",
+      "indice": 107,
+      "original": "Hindri nge ya excite zaidi?",
+      "propuesta": "Hindri nge huamsha hamu yaho ya trombo zaidi?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "verdades",
+      "indice": 108,
+      "original": "Hindri nde shintru ya mwiso eka we iba? Dje we yo defe?",
+      "propuesta": "Hindri shindru sha mwisho we iba? Dje we yo defe?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "verdades",
+      "indice": 109,
+      "original": "Hindri we tsaha mara wa mwiso ho téléphone yaho?",
+      "propuesta": "Hindri we tsaha mara ya mwisho ho simu yaho?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "verdades",
+      "indice": 111,
+      "original": "Hindri ngo fanya eka we djua ne yaho patron ka crush ho we?",
+      "propuesta": "Hindri ngo fanya eka udjua ne mkuu wa hazi yaho akutamani?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "verdades",
+      "indice": 112,
+      "original": "Hindri ngo fanya eka we djua ne yaho voisin iyo ho uso spy haina masihu?",
+      "propuesta": "Hindri ngo fanya eka udjua ne jirani waho wa mbele hwangalia kwa siri kila masihu?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "verdades",
+      "indice": 113,
+      "original": "Hindri ngo fanya eka we eka vibrateur ho table de nuit ya mdzadze waho?",
+      "propuesta": "Hindri ngo fanya eka uhwana vibrateur ho meza ya karibu na shitanda sha mama waho?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "verdades",
+      "indice": 114,
+      "original": "Hindri ngo fanya eka we onana mdzadze waho club?",
+      "propuesta": "Hindri ngo fanya eka uronoa na mama waho ho boîte?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "verdades",
+      "indice": 115,
+      "original": "Hindri ngo fanya eka we rumiza nude par erreur ho groupe ya classe au hazi ashinda kutsu far?",
+      "propuesta": "Hindri ngo fanya eka rumiza picha yaho uchi bila kutaka ho groupe ya darasa au hazi na huwezi ifuta?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "verdades",
+      "indice": 116,
+      "original": "Hindri ngo fanya eka we ulala masihu wishia mndru mndru wa iba ho daho laho?",
+      "propuesta": "Hindri ngo fanya eka ulala ho shitanda masihu na wishia mndru akiiba ndani ya ɗaho laho?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "verdades",
+      "indice": 117,
+      "original": "Hindri ngo fanya eka we ka genre opposé moja wusiku?",
+      "propuesta": "Hindri ngo fanya eka we ka wa jinsia nyingine kwa ndahu moja?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "verdades",
+      "indice": 118,
+      "original": "Hindri ngo fanya eka partenaire yaho mle au ndugu mdogo flirt we?",
+      "propuesta": "Hindri ngo fanya eka mpenzi wa ndugu yaho ajaribu hukutongoza?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "verdades",
+      "indice": 119,
+      "original": "Hindri ngo fanya eka we kamata moja ho wazazi waho tromper mndru mwengine ye?",
+      "propuesta": "Hindri ngo fanya eka kamata mbaba au mama waho umbafanyia mwingine unafiki?"
     }
   ],
   "siguiente": [
     "ios",
     "verdades",
-    60
+    120
   ]
 }
 <!-- AUDIT-END -->
