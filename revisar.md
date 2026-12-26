@@ -382,6 +382,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           299
         ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
+        ]
       ]
     }
   },
@@ -5579,13 +5585,114 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 272,
       "original": "晾衣架",
       "propuesta": "晾衣绳"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "impostorSimilares",
+      "indice": 7,
+      "original": "苏打水",
+      "propuesta": "气泡水"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "impostorSimilares",
+      "indice": 10,
+      "original": "挂毯",
+      "propuesta": "满铺地毯"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "impostorSimilares",
+      "indice": 48,
+      "original": "望远镜",
+      "propuesta": "双筒望远镜"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "impostorSimilares",
+      "indice": 60,
+      "original": "可可饮料",
+      "propuesta": "可可粉"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "impostorSimilares",
+      "indice": 75,
+      "original": "抽屉柜",
+      "propuesta": "床头柜"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "impostorSimilares",
+      "indice": 85,
+      "original": "岩洞",
+      "propuesta": "溶洞"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "impostorSimilares",
+      "indice": 116,
+      "original": "牛奶布丁",
+      "propuesta": "蛋奶糊"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "impostorSimilares",
+      "indice": 127,
+      "original": "大对虾",
+      "propuesta": "小龙虾"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "impostorSimilares",
+      "indice": 140,
+      "original": "雪葩",
+      "propuesta": "水果雪芭"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "impostorSimilares",
+      "indice": 167,
+      "original": "橙汁",
+      "propuesta": "橙味汽水"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "impostorSimilares",
+      "indice": 199,
+      "original": "海洋",
+      "propuesta": "近海"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "impostorSimilares",
+      "indice": 225,
+      "original": "卡尔佐内",
+      "propuesta": "披萨饺"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "impostorSimilares",
+      "indice": 248,
+      "original": "栎树",
+      "propuesta": "冬青栎"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "impostorSimilares",
+      "indice": 253,
+      "original": "美式足球",
+      "propuesta": "美式橄榄球"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "impostorSimilares",
+      "indice": 269,
+      "original": "芝士蛋糕",
+      "propuesta": "泡芙"
     }
   ],
-  "siguiente": [
-    "non_ios",
-    "impostorSimilares",
-    0
-  ],
+  "siguiente": null,
   "paresImpostor": [
     [
       "蜜蜂",
