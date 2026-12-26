@@ -272,6 +272,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           145
         ]
+      ],
+      "verdades": [
+        [
+          0,
+          89
+        ]
       ]
     },
     "non_ios": {}
@@ -1165,12 +1171,194 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 144,
       "original": "你寧願每日醒嚟都吐，定係長期失禁？",
       "propuesta": "你寧願每日醒嚟都嘔，定係長期失禁？"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 0,
+      "original": "---- 像咩動物？",
+      "propuesta": "---- 似咩動物？"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 3,
+      "original": "你嘅邊個觀點最容易令呢一桌嘅人吵起嚟？",
+      "propuesta": "上次有得投票嘅選舉，你投咗畀邊個政黨？如果冇投，你會揀邊個？"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 4,
+      "original": "你平時最常喺網上偷偷關注邊個？",
+      "propuesta": "你平時最鍾意上網 stalk 邊個？"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 6,
+      "original": "你有冇發過自己嘅裸照？",
+      "propuesta": "你有冇 send 過自己嘅裸照？"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 7,
+      "original": "你有冇差點死過？發生咗咩？",
+      "propuesta": "你有冇差啲死過？發生咗咩事？"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 11,
+      "original": "你有冇同一個夜晚同好幾個人搞喺一齊？",
+      "propuesta": "你有冇同一晚同幾個人熱吻過？"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 12,
+      "original": "你有冇食完嘢冇付錢就跑？",
+      "propuesta": "你有冇食完嘢唔埋單就走咗？"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 14,
+      "original": "你會畀自己嘅生殖器取咩花名？",
+      "propuesta": "你會幫自己嗰度改咩花名？"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 18,
+      "original": "你同幾多人親熱過？",
+      "propuesta": "你同幾多人熱吻過？"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 22,
+      "original": "你最棒嘅一次性愛係同邊個？講出嚟！",
+      "propuesta": "你最正嘅一次做愛係同邊個？講出嚟！"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 23,
+      "original": "你哋一齊跑馬拉松：邊個第一個到終點，邊個差點將肺咳出嚟，邊個會作弊？",
+      "propuesta": "你哋一齊跑馬拉松：邊個第一個衝線，邊個差啲跑到斷氣，邊個會出貓？"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 26,
+      "original": "你最長多久冇沖涼？",
+      "propuesta": "你試過最耐幾耐冇沖涼？"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 27,
+      "original": "你自慰過最糟糕嘅地方係邊度？",
+      "propuesta": "你喺邊個地方打飛機最伏？"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 31,
+      "original": "你出去玩時最常點咩飲料？",
+      "propuesta": "你最鍾意飲咩 cocktail？"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 33,
+      "original": "你最長多久冇瞓覺？",
+      "propuesta": "你試過最耐幾耐冇瞓覺？"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 37,
+      "original": "你一天自慰最多幾次？",
+      "propuesta": "你一日自慰最多幾多次？"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 39,
+      "original": "你試過最辛苦、又焗住要去大便嘅地方係邊度？",
+      "propuesta": "你試過喺邊度焗住屙屎最唔舒服？"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 41,
+      "original": "你喺床上做過最髒嘅事係咩？",
+      "propuesta": "你喺床上做過最鹹濕嘅事係咩？"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 51,
+      "original": "失去處男/處女之身後，你最長多久冇性生活？",
+      "propuesta": "破處之後，你試過最耐幾耐冇做愛？"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 52,
+      "original": "你多久冇去睇前任嘅社交平台咗？",
+      "propuesta": "你有幾耐冇去睇前任嘅社交平台？"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 54,
+      "original": "講一個發生喺你身上嘅故事……都可能根本冇發生。其他人要猜真假。",
+      "propuesta": "講個曾經發生喺你身上嘅故事……或者根本冇發生過。其他人要估真定假。"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 69,
+      "original": "你有冇喺廁所以外嘅地方大便？邊度？",
+      "propuesta": "你有冇喺廁所以外嘅地方屙屎？邊度？"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 80,
+      "original": "你有冇同性做過愛？",
+      "propuesta": "你有冇同同性做過愛？"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 83,
+      "original": "你有冇喺岳父母/公婆嘅床上做過愛？",
+      "propuesta": "你有冇喺另一半父母張床度做過愛？"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 84,
+      "original": "過去一周你做愛超過兩次呀？",
+      "propuesta": "過去一個星期你做愛超過兩次呀？"
+    },
+    {
+      "ruta": "ios/game_data_yue.json",
+      "lista": "verdades",
+      "indice": 88,
+      "original": "你有冇經常對人哋撒嘅、關於自己嘅謊？",
+      "propuesta": "有冇啲關於自己嘅大話你成日同人講？"
     }
   ],
   "siguiente": [
     "ios",
     "verdades",
-    0
+    90
   ]
 }
 <!-- AUDIT-END -->
