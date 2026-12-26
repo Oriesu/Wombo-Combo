@@ -330,6 +330,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           22
         ]
+      ],
+      "challenges123": [
+        [
+          0,
+          413
+        ]
       ]
     }
   },
@@ -2279,11 +2285,270 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 32,
       "original": "本局遊戲中，你可以讓其他玩家替你完成挑戰兩次。你也必須替其他玩家完成一次挑戰。如果遊戲結束時你還沒做到，其他人就可以報復你",
       "propuesta": "本局遊戲中，你可以讓其他玩家替你完成挑戰兩次。你也必須替其他玩家完成一次挑戰。如果遊戲結束時你還沒有替其他玩家完成那一次必須做的挑戰，其他人就可以報復你"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "challenges123",
+      "indice": 5,
+      "original": "說出3種 威而鋼 的替代品",
+      "propuesta": "說出3種威而鋼的替代品"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "challenges123",
+      "indice": 24,
+      "original": "說出3樣小時候討厭、現在卻喜歡的東西",
+      "propuesta": "說出3樣小時候覺得噁心、現在卻超喜歡的東西"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "challenges123",
+      "indice": 28,
+      "original": "說出3句不小心進錯洞時會說的話",
+      "propuesta": "說出3句對方不小心進錯洞時你會說的話"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "challenges123",
+      "indice": 29,
+      "original": "說出3件第一次很難一次成功的事",
+      "propuesta": "說出3樣很難一次就塞進去的東西"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "challenges123",
+      "indice": 32,
+      "original": "說出吃了太多 威而鋼、結果約會的人取消後你會做的3件事",
+      "propuesta": "說出吃了太多威而鋼、結果被約會對象放鳥後你會做的3件事"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "challenges123",
+      "indice": 33,
+      "original": "說出3件在宗教儀式或禮拜場所絕對不該做的事",
+      "propuesta": "說出3件在宗教場所除了祈禱之外還能做的事"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "challenges123",
+      "indice": 49,
+      "original": "說出3件四腳著地做愛時可能出錯的事",
+      "propuesta": "說出3件用後入式做愛時可能出包的事"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "challenges123",
+      "indice": 53,
+      "original": "說出3種可以彌補小雞雞的方法",
+      "propuesta": "說出3種可以彌補雞雞特別小的方法"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "challenges123",
+      "indice": 74,
+      "original": "說出3種讓高速公路塞車塞上100公里的方法",
+      "propuesta": "說出3種讓國道一號塞車塞上100公里的方法"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "challenges123",
+      "indice": 84,
+      "original": "說出3種讓昨晚約炮的人趕快離開你家的方法",
+      "propuesta": "說出3種讓昨晚撩到的對象趕快離開你家的方法"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "challenges123",
+      "indice": 97,
+      "original": "說出店員端飲料來時可能說的3句話",
+      "propuesta": "說出3句玩咖常用的搭訕台詞"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "challenges123",
+      "indice": 105,
+      "original": "說出今晚你打算把私處放進去的3個地方",
+      "propuesta": "說出今晚你打算把雞雞伸進去的3個地方"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "challenges123",
+      "indice": 115,
+      "original": "說出3個你會讓約會的人買單的時刻",
+      "propuesta": "說出3次你曾讓約會對象買單的經驗"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "challenges123",
+      "indice": 121,
+      "original": "說出3個在夜店裡到處找人約炮的理由",
+      "propuesta": "說出3個在夜店裡到處搭訕的理由"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "challenges123",
+      "indice": 138,
+      "original": "說出3個你絕對不會回答「會」的問題",
+      "propuesta": "說出3個你絕對不會回答「是」的問題"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "challenges123",
+      "indice": 144,
+      "original": "說出3個下次 Tinder 約會還要帶奶油的理由",
+      "propuesta": "說出3個下次 Tinder 約會要帶奶油的理由"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "challenges123",
+      "indice": 146,
+      "original": "說出3個刪掉和前任合照的理由",
+      "propuesta": "說出3個不刪和前任合照的理由"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "challenges123",
+      "indice": 148,
+      "original": "說出3個把 IG 限時動態隱藏給某個人看的理由",
+      "propuesta": "說出3個不讓某個人看到你 IG 限時動態的理由"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "說出3個會讓你突然「彎了」的理由",
+      "propuesta": "說出3個會讓你願意和同性約會的理由"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "challenges123",
+      "indice": 182,
+      "original": "用3種方式接下去：前幾天我去參加家庭聚會，是為了……",
+      "propuesta": "用3種方式接下去：前幾天我去廟裡拜拜，是為了……"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "challenges123",
+      "indice": 187,
+      "original": "兩秒就結束後，說出3個藉口",
+      "propuesta": "兩秒就射了之後，說出3個藉口"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "challenges123",
+      "indice": 191,
+      "original": "說出3個現在立刻在這裡來一髮的理由",
+      "propuesta": "說出3個現在立刻在這裡來一發的理由"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "challenges123",
+      "indice": 216,
+      "original": "說出3個把店員帶回家的理由",
+      "propuesta": "說出3個把調酒師帶回家的理由"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "challenges123",
+      "indice": 218,
+      "original": "說出3個不在海邊做的理由",
+      "propuesta": "說出3個不在海灘上做愛的理由"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "challenges123",
+      "indice": 225,
+      "original": "說出3個和一對父子都上床的理由（但聖靈不算）",
+      "propuesta": "說出3個和一對父子都上床的理由"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "challenges123",
+      "indice": 241,
+      "original": "說出3句你絕對不會對岳母或婆婆說的話",
+      "propuesta": "說出3句你絕對不會對丈母娘或婆婆說的話"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "challenges123",
+      "indice": 295,
+      "original": "列出你塞進嘴裡過的3個最大東西",
+      "propuesta": "列出你吃過的3樣最大的東西"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "challenges123",
+      "indice": 296,
+      "original": "想象如果我們交換身體，你會做的3件事",
+      "propuesta": "想像如果我們交換身體，你會做的3件事"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "challenges123",
+      "indice": 297,
+      "original": "想象你70歲時還能做到的3件事",
+      "propuesta": "想像你70歲時還能做到的3件事"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "challenges123",
+      "indice": 298,
+      "original": "想象一年沒有性生活後可能發生的3件事",
+      "propuesta": "想像一年沒有性生活後可能發生的3件事"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "challenges123",
+      "indice": 299,
+      "original": "想象如果有人撞見你的雞雞插在果醬罐裡，你會給出的3種解釋",
+      "propuesta": "想像如果有人撞見你的雞雞插在果醬罐裡，你會給出的3種解釋"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "challenges123",
+      "indice": 300,
+      "original": "想象3種在工作上搞砸到極致的方法",
+      "propuesta": "想像3種在工作上搞砸到極致的方法"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "challenges123",
+      "indice": 301,
+      "original": "想象3個可以整室友的超狠惡作劇",
+      "propuesta": "想像3個可以整室友的超狠惡作劇"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "challenges123",
+      "indice": 302,
+      "original": "想象約會時最尷尬的3種情況",
+      "propuesta": "想像約會時最尷尬的3種情況"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "challenges123",
+      "indice": 319,
+      "original": "說出3個可以把自己弄濕的地方",
+      "propuesta": "說出3個可以讓你的雞雞濕一濕的地方"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "challenges123",
+      "indice": 344,
+      "original": "說出如果你變成另一個性別會做的3件事",
+      "propuesta": "說出3件如果你變成異性會做的事"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hant_TW.json",
+      "lista": "challenges123",
+      "indice": 371,
+      "original": "說出3個你可能會染上 COVID-19 的原因",
+      "propuesta": "說出3個讓你寧願確診 COVID-19 的理由"
     }
   ],
   "siguiente": [
     "non_ios",
-    "challenges123",
+    "quienMasProbableFrases",
     0
   ]
 }
