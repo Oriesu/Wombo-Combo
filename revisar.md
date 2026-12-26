@@ -268,6 +268,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           145
         ]
+      ],
+      "verdades": [
+        [
+          0,
+          59
+        ]
       ]
     },
     "non_ios": {}
@@ -1392,12 +1398,103 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 143,
       "original": "Sống trong thế giới không có phim khiêu dâm hay thế giới có The Purge mỗi năm một lần?",
       "propuesta": "Sống trong thế giới không có phim sex hay mỗi năm có một đêm thanh trừng như phim The Purge?"
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "verdades",
+      "indice": 3,
+      "original": "Lần bầu cử gần nhất, bạn đã bỏ phiếu cho ứng viên nào?",
+      "propuesta": "Bạn đã bầu cho ứng viên nào trong cuộc bầu cử gần nhất?"
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "verdades",
+      "indice": 9,
+      "original": "Bạn từng mộng tinh chưa? Kể nghe xem.",
+      "propuesta": "Bạn từng có giấc mơ ướt át chưa? Kể nghe xem."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "verdades",
+      "indice": 11,
+      "original": "Bạn từng qua đêm với nhiều người trong cùng một đêm chưa?",
+      "propuesta": "Bạn từng hôn môi nhiều người trong cùng một đêm chưa?"
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "verdades",
+      "indice": 18,
+      "original": "Bạn đã qua đêm với bao nhiêu người?",
+      "propuesta": "Bạn từng hôn môi bao nhiêu người?"
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "verdades",
+      "indice": 23,
+      "original": "Cả nhóm chạy marathon: ai về đích trước, ai gần ho ra phổi, và ai gian lận?",
+      "propuesta": "Cả nhóm chạy marathon: ai về đích trước, ai thở muốn rớt phổi và ai gian lận?"
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "verdades",
+      "indice": 28,
+      "original": "Video tình dục kỳ lạ nhất bạn từng xem là gì?",
+      "propuesta": "Video sex kỳ lạ nhất bạn từng xem là gì?"
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "verdades",
+      "indice": 29,
+      "original": "Điều tệ nhất bạn từng làm khi còn nhỏ là gì?",
+      "propuesta": "Trò nghịch ngợm tệ nhất bạn từng làm hồi nhỏ là gì?"
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "verdades",
+      "indice": 30,
+      "original": "tư thế quan hệ kỳ lạ nhất bạn từng thử là gì?",
+      "propuesta": "Tư thế quan hệ kỳ lạ nhất bạn từng thử là gì?"
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "verdades",
+      "indice": 31,
+      "original": "Đồ uống pha yêu thích của bạn là gì?",
+      "propuesta": "Bạn thích cocktail nào nhất?"
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "verdades",
+      "indice": 32,
+      "original": "tưởng tượng tình dục của bạn là gì?",
+      "propuesta": "Bạn có tưởng tượng tình dục nào?"
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "verdades",
+      "indice": 38,
+      "original": "Guilty pleasure bí mật của bạn là gì?",
+      "propuesta": "Sở thích bí mật nào bạn không dám thú nhận?"
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "verdades",
+      "indice": 44,
+      "original": "Nếu phải định giá, một đêm với bạn đáng bao nhiêu?",
+      "propuesta": "Một đêm với bạn có giá bao nhiêu?"
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "verdades",
+      "indice": 49,
+      "original": "Bạn cần uống bao nhiêu ly mới chịu hôn kiểu Pháp ----?",
+      "propuesta": "Bạn cần uống bao nhiêu ly mới chịu hôn lưỡi ----?"
     }
   ],
   "siguiente": [
     "ios",
     "verdades",
-    0
+    60
   ]
 }
 <!-- AUDIT-END -->
