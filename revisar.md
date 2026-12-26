@@ -288,7 +288,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          159
+          251
         ]
       ]
     },
@@ -1211,12 +1211,96 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 150,
       "original": "拿你找到的第一个物品，假装对它自慰10秒",
       "propuesta": "拿你找到的第一个物品，假装给它打飞机10秒"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "retos",
+      "indice": 163,
+      "original": "模仿鸡",
+      "propuesta": "模仿母鸡"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "retos",
+      "indice": 178,
+      "original": "抛硬币。正面：你脱一件。反面：你指定任意玩家脱一件",
+      "propuesta": "抛硬币。正面：你脱一件。反面：你帮任意一名玩家脱一件"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "retos",
+      "indice": 180,
+      "original": "站起来扮丘比特，向你选的两名玩家射箭。他们必须亲一下",
+      "propuesta": "站起来扮丘比特，向你选的两名玩家射箭。他们必须互相亲一下"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "retos",
+      "indice": 188,
+      "original": "发一条语音给某个人，假装自己正在经历人生最爽的一次高潮",
+      "propuesta": "给某个人发条微信语音，假装自己正在经历人生最爽的一次高潮"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "retos",
+      "indice": 201,
+      "original": "和右边玩家贴身磨蹭",
+      "propuesta": "和右边玩家贴着身体扭屁股跳舞"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "retos",
+      "indice": 211,
+      "original": "把相册最后一张照片发到社交媒体",
+      "propuesta": "把相册最后一张照片发到微信朋友圈"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "retos",
+      "indice": 212,
+      "original": "只穿内裤，跑",
+      "propuesta": "只穿内衣裤，跑！"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "retos",
+      "indice": 217,
+      "original": "让另一名玩家打你一下",
+      "propuesta": "挨另一名玩家一巴掌"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "retos",
+      "indice": 222,
+      "original": "随机选一条社交平台动态，然后发一条自己的，尽量模仿得一模一样。看看对方会不会发现",
+      "propuesta": "随机选一条朋友圈动态，然后发一条自己的，尽量模仿得一模一样。看看对方会不会发现"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "retos",
+      "indice": 228,
+      "original": "发一段自己唱《小苹果》的短视频，到下一轮前都不能删",
+      "propuesta": "在抖音上发一段自己唱《小苹果》的视频，到下一轮前都不能删"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "retos",
+      "indice": 237,
+      "original": "这一轮每句话结尾都加“鸡巴”",
+      "propuesta": "这一轮每句话结尾都加上‘哥们儿’"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "retos",
+      "indice": 251,
+      "original": "倒霉了吧：做####个波比跳",
+      "propuesta": "倒霉了吧：做 #### 个波比跳"
     }
   ],
   "siguiente": [
     "ios",
-    "retos",
-    160
+    "equipos",
+    0
   ]
 }
 <!-- AUDIT-END -->
