@@ -250,6 +250,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           21
         ]
+      ],
+      "challenges123": [
+        [
+          0,
+          59
+        ]
       ]
     },
     "non_ios": {}
@@ -275,12 +281,54 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 19,
       "original": "Navbat bilan «ichmoq» so‘zining sinonim yoki slang variantlarini ayting",
       "propuesta": "Navbat bilan «ichmoq» so‘zining sinonimlarini ayting (og‘zaki iboralar ham bo‘ladi)"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 4,
+      "original": "Vaziyatni qizdirish uchun ishlatadigan 3 ta ovqatni ayt",
+      "propuesta": "Muhitni qizdirish uchun ishlatadigan 3 ta yegulikni ayt"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 8,
+      "original": "Hamma so‘zlarini biladigan 3 ta rasvo qo‘shiqni ayt",
+      "propuesta": "So‘zlarini hamma yoddan biladigan 3 ta rasvo qo‘shiqni ayt"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 22,
+      "original": "Tavakkal qilishing kerak bo‘lgan 3 ta narsani ayt",
+      "propuesta": "Tavakkal qilib ko‘rishing kerak edi deb o‘ylaydigan 3 ta narsani ayt"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 25,
+      "original": "Pastga tushganingda baliq hidi kelganda aytadigan 3 ta gapingni ayt",
+      "propuesta": "Pastga tushganingda baliq hidi kelsa, aytadigan 3 ta gapingni ayt"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 26,
+      "original": "Hajm ko‘nglingni qoldirganda aytadigan 3 ta gapingni ayt",
+      "propuesta": "O‘lcham ko‘nglingni qoldirganda aytadigan 3 ta gapingni ayt"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 49,
+      "original": "Doggy-style paytida chappasiga ketishi mumkin bo‘lgan 3 ta narsani ayt",
+      "propuesta": "To‘rt oyoqlab seks qilayotganda chappasiga ketishi mumkin bo‘lgan 3 ta narsani ayt"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    0
+    60
   ]
 }
 <!-- AUDIT-END -->
