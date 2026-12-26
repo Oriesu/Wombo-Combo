@@ -266,7 +266,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "preferencias": [
         [
           0,
-          119
+          145
         ]
       ]
     },
@@ -1329,12 +1329,75 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 119,
       "original": "Có tóc Donald Trump hay lông mày Frida Kahlo?",
       "propuesta": "Có mái tóc như Donald Trump hay cặp lông mày như Frida Kahlo?"
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "preferencias",
+      "indice": 123,
+      "original": "Phải giao tiếp độc quyền bằng những câu tục ngữ được sáng tạo ra hoặc mọi cuộc trò chuyện của bạn đều kết thúc bằng một đạo đức ngớ ngẩn?",
+      "propuesta": "Chỉ được giao tiếp bằng những câu tục ngữ tự bịa, hay phải kết thúc mọi cuộc trò chuyện bằng một bài học đạo lý ngớ ngẩn?"
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "preferencias",
+      "indice": 124,
+      "original": "Mỗi ngày gấp 10 ga giường bo chun hay ăn 10 chiếc cracker khô vào bữa sáng mà không được uống gì?",
+      "propuesta": "Mỗi ngày phải gấp 10 tấm ga giường bo chun, hay ăn 10 cái bánh quy khô khốc vào bữa sáng mà không được uống gì?"
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "preferencias",
+      "indice": 125,
+      "original": "Phải ngủ với một chiếc gối luôn ấm áp hay phải tắm bằng vòi sen khiến bạn cảm thấy khó chịu khi đang thoa xà phòng?",
+      "propuesta": "Luôn phải ngủ trên một cái gối nóng hầm hập, hay tắm dưới vòi sen cứ mở miệng chửi bạn mỗi khi xoa xà phòng?"
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "preferencias",
+      "indice": 128,
+      "original": "Phải mặc trang phục khủng long đến mọi cuộc phỏng vấn xin việc hoặc xuất hiện trong mọi đám cưới trong trang phục chú hề?",
+      "propuesta": "Mặc đồ khủng long đến mọi buổi phỏng vấn xin việc, hay hóa trang thành chú hề đến mọi đám cưới?"
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "preferencias",
+      "indice": 129,
+      "original": "Có một con bọ khổng lồ luôn bay quanh bạn như Mặt Trăng, hay mỗi lần ra khỏi nhà phải lấy chìa khóa từ hậu môn ngựa?",
+      "propuesta": "Có một con ong nghệ cứ bay quanh bạn như Mặt Trăng suốt ngày đêm, hay mỗi lần ra khỏi nhà phải lấy chìa khóa từ hậu môn ngựa?"
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "preferencias",
+      "indice": 131,
+      "original": "Có một sợi lông mũi dày 6 cm không thể nhổ đứt hay chỉ được ăn pizza phết Nutella?",
+      "propuesta": "Có một sợi lông mũi dài 6 cm, dày và không thể bứt đứt, hay chỉ được ăn pizza phết Nutella?"
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "preferencias",
+      "indice": 135,
+      "original": "màn dạo đầu tệ với bạn bè hay màn dạo đầu tuyệt vời với ông bà?",
+      "propuesta": "Có màn dạo đầu tệ hại với bạn bè hay màn dạo đầu tuyệt vời với ông bà?"
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "preferencias",
+      "indice": 140,
+      "original": "Xem người khác làm tình hay để người khác xem bạn?",
+      "propuesta": "Xem người khác làm tình hay để người khác nhìn bạn làm tình?"
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "preferencias",
+      "indice": 143,
+      "original": "Sống trong thế giới không có phim khiêu dâm hay thế giới có The Purge mỗi năm một lần?",
+      "propuesta": "Sống trong thế giới không có phim sex hay mỗi năm có một đêm thanh trừng như phim The Purge?"
     }
   ],
   "siguiente": [
     "ios",
-    "preferencias",
-    120
+    "verdades",
+    0
   ]
 }
 <!-- AUDIT-END -->
