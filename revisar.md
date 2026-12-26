@@ -346,7 +346,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          64
+          129
         ]
       ]
     }
@@ -8590,12 +8590,131 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 64,
       "original": "Bir oyoqda stolni aylanib chiq. Eplolmasang 3 qultum ich",
       "propuesta": "Bir oyoqda sakrab stolni aylanib chiq. Eplolmasang, 3 qultum ich"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 66,
+      "original": "Har bir o‘yinchini u aytgan joyidan o‘p. Rad etgan har biring uchun bitta kiyimingni yech",
+      "propuesta": "Har bir o‘yinchini o‘zi aytgan joyidan o‘p. Sen o‘pishni rad etgan har bir odam uchun bitta kiyimingni yech"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 68,
+      "original": "O‘z jinsingdagi hamma odamga yengil o‘pich ber yoki 3 qultum ich",
+      "propuesta": "O‘z jinsingdagi hamma odamni labidan yengil o‘p yoki 3 qultum ich"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 69,
+      "original": "Boshqa jinsdagi hamma odamga yengil o‘pich ber yoki 3 qultum ich",
+      "propuesta": "Boshqa jinsdagi hamma odamni labidan yengil o‘p yoki 3 qultum ich"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 73,
+      "original": "Eng katta yoshdagi o‘yinchiga yengil o‘pich ber",
+      "propuesta": "Eng katta yoshdagi o‘yinchini labidan yengil o‘p"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 77,
+      "original": "Telegramdagi birinchi shaxsiy chatga «seni sevaman» mazmunida izhor yubor — qarindosh va guruhlar hisoblanmaydi — yoki 4 qultum ich",
+      "propuesta": "Telegramdagi birinchi shaxsiy chatdagi odamga sevgingni izhor qil (qarindoshlar va guruhlar hisoblanmaydi) yoki 4 qultum ich"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 81,
+      "original": "---- 7 soniya dumbangni ushlasin. Biringiz qarshi bo‘lsa, 3 qultum ich",
+      "propuesta": "---- 7 soniya dumbangni ushlasin. Kim rad etsa, o‘sha 3 qultum ichadi"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 86,
+      "original": "Bir o‘yinchi seni xohlagandek bo‘yasin",
+      "propuesta": "Bir o‘yinchi yuzingga xohlagancha makiyaj qilsin"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 91,
+      "original": "---- ni kim ko‘proq «PIVOOOOO!» deb baqira olishi bo‘yicha duelga chaqir. Birinchi to‘xtagan 3 qultum ichadi",
+      "propuesta": "---- bilan kim uzoqroq «PIVOOOOO!» deb baqirishi bo‘yicha bellash. Birinchi to‘xtagan 3 qultum ichadi"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 95,
+      "original": "Xohlagan o‘yinching bilan ko‘z uzmay qarash. Birinchi ko‘zini pirpiratgan 3 qultum ichadi",
+      "propuesta": "Xohlagan o‘yinching bilan bir-biringizga tikilib turing. Birinchi ko‘zini pirpiratgan 3 qultum ichadi"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 98,
+      "original": "Alifbodagi har bir harfga bittadan davlat ayt. Topolmagan har biri uchun 1 qultum ich",
+      "propuesta": "Alifbodagi har bir harf bilan boshlanadigan bittadan davlat ayt. Topolmagan har bir harf uchun 1 qultum ich"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 101,
+      "original": "Qirg‘iziston poytaxtini ayt yoki 2 qultum ich. Omad",
+      "propuesta": "Qirg‘iziston poytaxtini ayt yoki 2 qultum ich. O‘zingga havola"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 107,
+      "original": "Bir raund o‘ng qo‘shningning yelkasida qo‘ling, chap qo‘shningga oyog‘ing tegib tursin. Qoida buzilsa 4 qultum ich",
+      "propuesta": "Bir raund qo‘ling o‘ngingdagi o‘yinchining yelkasida, oyog‘ing chapingdagi o‘yinchi ustida tursin. Qilmasang yoki birini olib qo‘ysang, 4 qultum ich"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 114,
+      "original": "Bir raund davomida har ichganingdan keyin dramatik ingrash qil. Unutsang yana ich",
+      "propuesta": "Bir raund davomida har ichganingdan keyin ingra. Unutsang yana ich"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 119,
+      "original": "Guruh kimga DM orqali «Ko‘rishamizmi?» deb yozishingni tanlaydi yoki 3 qultum ich",
+      "propuesta": "Guruh kimga shaxsiy xabarda «Ko‘rishamizmi?» deb yozishingni tanlaydi yoki 3 qultum ich"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 122,
+      "original": "Guruh senga syurpriz shot tayyorlaydi. Ko‘zingni bog‘lab nima ekanini top yoki stakaningni tugat",
+      "propuesta": "Guruh senga kutilmagan ichimlikdan bir kichik qadah tayyorlasin. Ko‘zingni bog‘lab nima ekanini top yoki stakaningni tugat"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 123,
+      "original": "O‘ngingdagi o‘yinchi son, chapingdagi harf tanlaydi. Kontaktlardan shu harfni qidir, tanlangan sonchalik pastga tushib o‘sha odamga «Uyda yolg‘izman. Kelasanmi?» deb yoz",
+      "propuesta": "O‘ngingdagi o‘yinchi son, chapingdagi harf tanlaydi. Kontaktlaringdan shu harfni top, tanlangan soncha kontaktni pastga sanab, o‘sha odamga «Uyda yolg‘izman. Kelasanmi?» deb yoz"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "retos",
+      "indice": 124,
+      "original": "Qolganlar video tanlaydi. Kulmay ko‘rib chiqolsang, hamma ichadi; kulsang, o‘zing ichasan",
+      "propuesta": "Qolganlar video tanlaydi. Kulmay oxirigacha ko‘rsang, sendan boshqa hamma ichadi; kulsang, o‘zing ichasan"
     }
   ],
   "siguiente": [
     "non_ios",
     "retos",
-    65
+    130
   ]
 }
 <!-- AUDIT-END -->
