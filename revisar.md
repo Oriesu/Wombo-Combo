@@ -260,7 +260,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "quienMasProbableFrases": [
         [
           0,
-          66
+          133
         ]
       ]
     },
@@ -707,12 +707,82 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 52,
       "original": "Kim ex’ini gap orasiga tiqishi ehtimoli ko‘proq?",
       "propuesta": "Kim gap orasida sobiq sevgilisini esga olishi ehtimoli ko‘proq?"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 93,
+      "original": "Kimning sochi eng erta to‘kilishi ehtimoli ko‘proq?",
+      "propuesta": "Kimning kal bo‘lib qolish ehtimoli ko‘proq?"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 95,
+      "original": "Kim bir hafta oldin tanishgan odamining ismini tatuirovka qildirish ehtimoli ko‘proq?",
+      "propuesta": "Kim bir hafta oldin tanishgan odamining ismini tatuirovka qildirishi ehtimoli ko‘proq?"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 96,
+      "original": "Kim gaz chiqarib, keyin «men emas» deyishi ehtimoli ko‘proq?",
+      "propuesta": "Kim yel chiqarib, keyin «men emas» deyishi ehtimoli ko‘proq?"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 109,
+      "original": "Kim yashirincha eng g‘alati obsesiyalari bor odam bo‘lishi ehtimoli ko‘proq?",
+      "propuesta": "Kim yashirincha hamma narsaga haddan tashqari sinchkov bo‘lishi ehtimoli ko‘proq?"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 111,
+      "original": "Kim boshqalar suratda yomon chiqqaniga qaramay, baribir ijtimoiy tarmoqqa joylashi ehtimoli ko‘proq?",
+      "propuesta": "Kim boshqalar suratda yaxshi chiqqan-chiqmaganiga qaramay, uni ijtimoiy tarmoqqa joylashi ehtimoli ko‘proq?"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 114,
+      "original": "Kim quchoqlab unitazga osilib turganingda senga yordam beradi?",
+      "propuesta": "Kim unitazni quchoqlab o‘tirganingda senga yordam berishi ehtimoli ko‘proq?"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 125,
+      "original": "Kimning rejalashtirilmagan homiladorligi bo‘lishi yoki birovni rejasiz homilador qilib qo‘yishi ehtimoli ko‘proq?",
+      "propuesta": "Kim istalmagan homiladorlikka duch kelishi yoki birovni rejasiz homilador qilib qo‘yishi ehtimoli ko‘proq?"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 126,
+      "original": "Kimning o‘z reality-shousi bo‘lishi ehtimoli ko‘proq?",
+      "propuesta": "Kimning o‘z realiti-shousi bo‘lishi ehtimoli ko‘proq?"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 128,
+      "original": "Bugun kechqurun kim qusib tugatishi ehtimoli ko‘proq?",
+      "propuesta": "Bugun kechqurun kim oxiri qusib yuborishi ehtimoli ko‘proq?"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 133,
+      "original": "Kim ex’iga qaytishi ehtimoli ko‘proq?",
+      "propuesta": "Kim sobiq sevgilisiga qaytishi ehtimoli ko‘proq?"
     }
   ],
   "siguiente": [
     "ios",
-    "quienMasProbableFrases",
-    67
+    "preferencias",
+    0
   ]
 }
 <!-- AUDIT-END -->
