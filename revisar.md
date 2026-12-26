@@ -354,6 +354,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           180
         ]
+      ],
+      "retos": [
+        [
+          0,
+          283
+        ]
       ]
     }
   },
@@ -3143,11 +3149,270 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 179,
       "original": "你们一起去派对：谁最先睡着，谁会酒精中毒，谁会和主人上床？",
       "propuesta": "你们一起去派对：谁最先睡着，谁会喝到酒精中毒昏迷，谁会跟派对的组织者上床？"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "retos",
+      "indice": 0,
+      "original": "让 ---- 在你任何地方留下吻痕，不然喝3口",
+      "propuesta": "---- 要在你身上任选一个地方种草莓。如果对方不做，你喝3口。"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "retos",
+      "indice": 5,
+      "original": "----、---- 和 ---- 各打你一下。你决定让他们分别喝1、2或3口",
+      "propuesta": "----、---- 和 ---- 各扇你一巴掌。你决定让他们分别喝1、2或3口"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "retos",
+      "indice": 9,
+      "original": "干杯到底：把自己的酒一口喝完",
+      "propuesta": "倒霉了吧：把自己的酒一口气喝完"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "retos",
+      "indice": 28,
+      "original": "喝一 shot醋",
+      "propuesta": "一口干掉一小杯醋"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "retos",
+      "indice": 34,
+      "original": "每个玩家选择你的下一杯饮料应该包含的成分。",
+      "propuesta": "每位玩家各选一种配料，必须加进你下一杯酒里。"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "retos",
+      "indice": 36,
+      "original": "其他每位玩家都可以任选你身体一个部位咬一下。谁拒绝谁喝3口，别玩过头",
+      "propuesta": "其他每位玩家都要任选你身体一个部位咬一下。谁拒绝谁喝3口，别玩过头"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "retos",
+      "indice": 37,
+      "original": "其他每位玩家都可以任选你身体一个部位打一下。你也可以选择每人喝1口来代替",
+      "propuesta": "其他每位玩家都要任选你身体一个部位拍一下，否则由你喝酒，其他玩家有几个人，你就喝几口。"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "retos",
+      "indice": 38,
+      "original": "其他每位玩家都可以任选你身体一个部位舔一下。谁拒绝谁喝3口，别玩过头",
+      "propuesta": "其他每位玩家都要任选你身体一个部位舔一下。谁拒绝谁喝3口，别玩过头"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "retos",
+      "indice": 58,
+      "original": "讲一个关于自己的故事。其他人判断真假。多数人猜对，你喝2口；猜错的人各自喝",
+      "propuesta": "讲一个关于自己的故事。其他人判断真假。多数人猜对，你喝2口；否则猜错的玩家各自喝"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "retos",
+      "indice": 77,
+      "original": "在 WhatsApp 聊天列表第一个私人对话里告白，不能是家人也不能是群聊，不然喝4口",
+      "propuesta": "向 WhatsApp 聊天列表里的第一个联系人告白，家人和群聊不算，不然喝4口"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "retos",
+      "indice": 83,
+      "original": "让大家掐你、挠你痒20秒，或者干脆30秒。没得逃",
+      "propuesta": "让大家捏你、挠你痒20秒，或者干脆30秒。没得逃"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "retos",
+      "indice": 90,
+      "original": "把自己的名字倒着拼。出错就喝",
+      "propuesta": "从最后一个字母倒着拼出自己的名字。出错就喝"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "retos",
+      "indice": 99,
+      "original": "画现场任何一名玩家！没人认出来，你喝；有人认出来，被你画的人喝",
+      "propuesta": "画你想画的任意一名玩家！如果没有人认出来，就由你喝；如果有人认出来，就由被画的那名玩家喝。"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "retos",
+      "indice": 102,
+      "original": "接下来2轮，你和正对面的玩家互相替对方做挑战",
+      "propuesta": "接下来2轮，你和正对面的玩家都要完成两个人抽到的所有挑战"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "retos",
+      "indice": 107,
+      "original": "这一轮一只手放在右边玩家肩上，一只脚搭在左边玩家身上。放开就喝4口",
+      "propuesta": "这一轮一只手放在右边玩家肩上，一只脚搭在左边玩家身上。没做或移开其中任何一个，就喝4口"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "retos",
+      "indice": 117,
+      "original": "这一轮只要有人叫你吐，你都要吐进同一个容器里",
+      "propuesta": "这一轮只要有玩家叫你吐口水，你都必须吐在同一个容器里"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "retos",
+      "indice": 127,
+      "original": "选两个人来一个三人吻",
+      "propuesta": "选两个人，和他们来一个三人吻"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "retos",
+      "indice": 131,
+      "original": "先唱一首歌，---- 必须接着唱。不知道怎么接就喝3口",
+      "propuesta": "先唱一首歌，---- 必须接着唱。对方不知道怎么接，就由对方喝3口"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "retos",
+      "indice": 135,
+      "original": "给 WhatsApp 最近聊天列表里的第3个人发消息约性，不然喝3口",
+      "propuesta": "给 WhatsApp 聊天列表里的第3个人发消息：要不要做爱？不然喝3口"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "retos",
+      "indice": 136,
+      "original": "让其他人选一个私人 Instagram 账号，你发关注请求。游戏结束前对方接受的话，你可以分配3口",
+      "propuesta": "让其他人选一个私密 Instagram 账号，你发关注请求。游戏结束前对方接受的话，你可以分配3口"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "retos",
+      "indice": 142,
+      "original": "发消息给前任说你想他，不然喝3口",
+      "propuesta": "给前任发消息说你想念对方，不然喝3口"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "retos",
+      "indice": 143,
+      "original": "给前任发‘我得衣原体了’，不然喝3口",
+      "propuesta": "给前任发‘我感染了衣原体’，不然喝3口"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "retos",
+      "indice": 144,
+      "original": "10秒内让右边玩家兴奋起来",
+      "propuesta": "10秒内把右边玩家撩到欲火焚身"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "retos",
+      "indice": 167,
+      "original": "拿你找到的第一个物品，假装对它自慰10秒",
+      "propuesta": "拿你找到的第一个物品，假装给它打飞机10秒"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "retos",
+      "indice": 169,
+      "original": "和自己的饮料自拍一张发给妈妈，不然喝3口",
+      "propuesta": "和自己的酒自拍一张发给妈妈，不然喝3口"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "retos",
+      "indice": 180,
+      "original": "模仿鸡，不然喝2口",
+      "propuesta": "模仿母鸡，不然喝2口"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "retos",
+      "indice": 197,
+      "original": "抛硬币。正面：你脱一件。反面：你指定任意玩家脱一件",
+      "propuesta": "抛硬币。正面：你脱一件。反面：你帮任意一名玩家脱一件"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "retos",
+      "indice": 200,
+      "original": "站起来扮丘比特，向你选的两名玩家射箭。他们必须亲，不然喝3口",
+      "propuesta": "站起来扮丘比特，向你选的两名玩家射箭。他们必须互相亲一下，不然两人各喝3口"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "retos",
+      "indice": 206,
+      "original": "打给联系人里第一个名字拼音以 M 开头的人（妈妈不算），然后唱《Happy Birthday》。完成的话指定一名玩家把酒喝完",
+      "propuesta": "打给联系人里第一个名字以 M 开头的人（妈妈不算），然后给对方唱《Happy Birthday》。完成的话指定一名玩家把酒喝完"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "retos",
+      "indice": 212,
+      "original": "演给大家猜：晨勃醒来",
+      "propuesta": "演给大家猜：一觉醒来发现自己晨勃"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "retos",
+      "indice": 227,
+      "original": "和右边玩家贴身磨蹭，不然喝3口",
+      "propuesta": "和右边玩家贴着身体扭屁股跳舞，不然喝3口"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "retos",
+      "indice": 238,
+      "original": "只穿内裤，跑！不然喝3口",
+      "propuesta": "只穿内衣裤，跑！不然喝3口"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "retos",
+      "indice": 244,
+      "original": "让另一名玩家打你一下，不然喝3口",
+      "propuesta": "挨另一名玩家一巴掌，不然喝3口"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "retos",
+      "indice": 267,
+      "original": "这一轮每句话结尾都加“鸡巴”。忘记就喝！",
+      "propuesta": "这一轮每句话结尾都加上‘bro’。忘记就喝！"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "retos",
+      "indice": 271,
+      "original": "抛硬币。正面就亲正对面的玩家，不然喝3口",
+      "propuesta": "抛硬币。如果是正面，就亲正对面的玩家，不想亲就喝3口"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "retos",
+      "indice": 275,
+      "original": "喝1口先含在嘴里，然后唱歌。没人认出来，就把那口吐回自己杯里。下次加油",
+      "propuesta": "喝1口先含在嘴里，然后唱歌。没人认出来，就把那口吐回自己杯里，留着下次喝。"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "retos",
+      "indice": 283,
+      "original": "倒霉了吧：做####个波比跳",
+      "propuesta": "倒霉了吧：做 #### 个波比跳"
     }
   ],
   "siguiente": [
     "non_ios",
-    "retos",
+    "equipos",
     0
   ]
 }
