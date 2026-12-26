@@ -254,7 +254,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          299
+          359
         ]
       ]
     },
@@ -2164,12 +2164,292 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 299,
       "original": "Xalaatal 3 explications su ñu la jàppee sa pénis nekk ci pot de confiture",
       "propuesta": "Xalaatal 3 lay su ñu la jàppee sa awra nekk ci ndab lu am konfitir"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "challenges123",
+      "indice": 300,
+      "original": "Xalaatal 3 manières extrêmes ngir def grosse erreur ci liggéey",
+      "propuesta": "Xalaatal 3 yoon yu dof yu nga mën a yàqe mbir mi ci liggéey"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "challenges123",
+      "indice": 301,
+      "original": "Xalaatal 3 coups bas yoo def sa colocataire",
+      "propuesta": "Xalaatal 3 caaxaan yu bon yoo mën a def ki nga dëkkal"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "challenges123",
+      "indice": 302,
+      "original": "Xalaatal 3 situations yu gën a ruslu ci date",
+      "propuesta": "Xalaatal 3 mbir yu gën a rusloo nit boo di daje ak ki nga bëgg"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "challenges123",
+      "indice": 305,
+      "original": "Waxal 3 mbir yoo def su nga doon invisible benn fan",
+      "propuesta": "Waxal 3 mbir yoo def su kenn mënuloon la gis benn fan"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "challenges123",
+      "indice": 309,
+      "original": "Waxal 3 mbir yoo mën a def ak concombre yu dul lekk ko",
+      "propuesta": "Waxal 3 mbir yoo mën a def ak kokombër lu dul lekk ko"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "challenges123",
+      "indice": 310,
+      "original": "Waxal 3 mbir yoo mën a def ak cuillère yu dul lekk",
+      "propuesta": "Waxal 3 mbir yoo mën a def ak kuddu lu dul lekke ko"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "challenges123",
+      "indice": 311,
+      "original": "Waxal 3 mbir yu gën a metti a expliquer théorie des cordes",
+      "propuesta": "Waxal 3 mbir yu gën a metti a leeral théorie des cordes"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "challenges123",
+      "indice": 312,
+      "original": "Waxal 3 mbir yu gën a gênant benn silence ci ascenseur",
+      "propuesta": "Waxal 3 mbir yu gën a rusloo nit lu nekk ci ascenseur te kenn waxul"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "challenges123",
+      "indice": 314,
+      "original": "Waxal 3 mbir yu gën a prévisible fin bu telenovela",
+      "propuesta": "Waxal 3 mbir yu gën a yomb a xam li ci topp lu muju seri tele"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "challenges123",
+      "indice": 316,
+      "original": "Waxal 3 talents yu amul njariñ waaye nga proud ci ñoom",
+      "propuesta": "Waxal 3 xam-xam yoo am te amul njariñ, waaye nga damu ci"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "challenges123",
+      "indice": 317,
+      "original": "Waxal 3 inventions yu wone ne doom aadama mingi yàqu",
+      "propuesta": "Waxal 3 mbir yu ñu sos te wone ne doom aadama mi ngi yàqu"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "challenges123",
+      "indice": 318,
+      "original": "Waxal 3 inventions yu àddina soxla léegi-léegi",
+      "propuesta": "Waxal 3 mbir yu àddina soxla ñu sos léegi-léegi"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "challenges123",
+      "indice": 319,
+      "original": "Waxal 3 barab yoo mën a tooyal",
+      "propuesta": "Waxal 3 barab yoo mën a tooyale sa awra wu góor"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "challenges123",
+      "indice": 320,
+      "original": "Waxal 3 barab yoo mën a dugal sa poing",
+      "propuesta": "Waxal 3 barab yoo mën a dugal sa loxo bu tëju"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "challenges123",
+      "indice": 321,
+      "original": "Waxal 3 barab yoo mën a ñu la yeewe",
+      "propuesta": "Waxal 3 barab yu ñu mën la yeewe"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "challenges123",
+      "indice": 322,
+      "original": "Waxal 3 moments yoo mën a jeex ci ñeenti tànk",
+      "propuesta": "Waxal 3 jamono yoo mën a jeex ci ñeenti cér"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "challenges123",
+      "indice": 323,
+      "original": "Waxal 3 films yoo bëgg seen version porno am",
+      "propuesta": "Waxal 3 film yoo bëgg ñu def ko ci porno"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "challenges123",
+      "indice": 324,
+      "original": "Waxal 3 nit yoo mën a tontu téléphone bi ngay def sexe",
+      "propuesta": "Waxal 3 nit yoo mën a tontu ci telefon bi ngay jaxasoo"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "challenges123",
+      "indice": 326,
+      "original": "Waxal 3 sons yoo bëggul a dégg ci néeg bu nekk ci wet",
+      "propuesta": "Waxal 3 coow yoo bëggul a dégg ci néeg bi nekk ci wet"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "challenges123",
+      "indice": 327,
+      "original": "Waxal 3 say xarit yu mënuñu a yàgg ba 7 waxtu suba",
+      "propuesta": "Waxal 3 say xarit yu mënul a yàgg ci biti ba 7 waxtu suba"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "challenges123",
+      "indice": 329,
+      "original": "Waxal 3 joueurs yu gën a soxla sexe ci groupe bi",
+      "propuesta": "Waxal 3 nit ci po mi yu gën a soxla jaxasoo"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "challenges123",
+      "indice": 330,
+      "original": "Waxal 3 acteurs wala actrices porno yu actuel",
+      "propuesta": "Waxal 3 nit ñuy fowe ci film porno jamono jii"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "challenges123",
+      "indice": 331,
+      "original": "Waxal 3 say xarit yoo mas a gis yaramu neen wala yoo mën a gis noonu",
+      "propuesta": "Waxal 3 say xarit yoo mas a gis te soluñu dara wala yoo bëgg a gis noonu"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "challenges123",
+      "indice": 332,
+      "original": "Waxal 3 apps yoo ubbi automatiquement bu nga yewwoo",
+      "propuesta": "Waxal 3 app yoo faral di ubbi boo yewwoo"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "challenges123",
+      "indice": 333,
+      "original": "Waxal 3 surnoms yoo jox say ween",
+      "propuesta": "Waxal 3 tur yu tànk yoo jox say ween"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "challenges123",
+      "indice": 334,
+      "original": "Waxal 3 avantages yu golden shower",
+      "propuesta": "Waxal 3 njariñi ñu lay sawal ci yaram"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "challenges123",
+      "indice": 335,
+      "original": "Waxal 3 achats impulsifs yoo mas a def",
+      "propuesta": "Waxal 3 mbir yoo jëndoon ci saasi te xalaatoonul ko"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "challenges123",
+      "indice": 339,
+      "original": "Waxal 3 mbir yoo mën a def benn waxtu ak sexe",
+      "propuesta": "Waxal 3 mbir yoo mën a def benn waxtu ak jaxasoo"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "challenges123",
+      "indice": 340,
+      "original": "Waxal 3 mbir yoo def su nga xamee ne dafa tight lool",
+      "propuesta": "Waxal 3 mbir yoo def boo gis ne pax bi xojee na lool"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "challenges123",
+      "indice": 341,
+      "original": "Waxal 3 mbir yoo di def ak smile bu réy",
+      "propuesta": "Waxal 3 mbir yoo def te muuñ bu réy nekk ci sa kanam"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "challenges123",
+      "indice": 343,
+      "original": "Waxal 3 mbir yoo def su nga yégee ne ñu tromper na la",
+      "propuesta": "Waxal 3 mbir yoo def boo xamee ne ñu wor na la"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "challenges123",
+      "indice": 344,
+      "original": "Waxal 3 mbir yoo def su nga amoon yaramu sexe opposé benn fan",
+      "propuesta": "Waxal 3 mbir yoo def soo doonoon jigéen fekk góor nga wala góor fekk jigéen nga"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "challenges123",
+      "indice": 346,
+      "original": "Waxal 3 mbir yu dul vieillissement bu baax",
+      "propuesta": "Waxal 3 mbir yu yàgg du leen gënal"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "challenges123",
+      "indice": 348,
+      "original": "Waxal 3 phrases yoo mën a wax ci classe ak ci sexe",
+      "propuesta": "Waxal 3 wax yoo mën a wax ci kalaas ak boo di jaxasoo"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "challenges123",
+      "indice": 354,
+      "original": "Waxal 3 signes yu tax nga xam ne relation bi toxic la",
+      "propuesta": "Waxal 3 màndarga yu tax nga xam ne ki nga ànd ak moom di la lor"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "challenges123",
+      "indice": 355,
+      "original": "Waxal 3 inconvénients yu nekk acteur wala actrice porno",
+      "propuesta": "Waxal 3 jafe-jafe yu nekk nit kuy fowe ci film porno"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "challenges123",
+      "indice": 356,
+      "original": "Waxal 3 déguisements sexy",
+      "propuesta": "Waxal 3 yére yu ñuy sol ngir soppi tur te ñu di yee cofeel"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "challenges123",
+      "indice": 357,
+      "original": "Waxal 3 emojis yu am connotation sexuelle",
+      "propuesta": "Waxal 3 emoji yu am tekki ci mbiri sex"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "challenges123",
+      "indice": 358,
+      "original": "Waxal 3 expressions modernes yu sa maam du xam",
+      "propuesta": "Waxal 3 waxin yu sa maam du dégg"
+    },
+    {
+      "ruta": "ios/game_data_wo.json",
+      "lista": "challenges123",
+      "indice": 359,
+      "original": "Waxal 3 manières ngir ubbi bière te amoo décapsuleur.",
+      "propuesta": "Waxal 3 yoon yi nga mën a ubbee buteelu bière te amuloo ubbi-buteel"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    300
+    360
   ]
 }
 <!-- AUDIT-END -->
