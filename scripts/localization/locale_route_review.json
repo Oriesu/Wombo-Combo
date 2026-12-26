@@ -3660,7 +3660,50 @@
     "ug_Cyrl",
     "vmw",
     "wo",
+    "za",
     "zdj",
     "zgh"
-  ]
+  ],
+  "dedicated_language_fallback": {
+    "rule": "Existing dedicated interface languages use their own generic or script/region game block when no matching JSON exists; preserve separately reviewed explicit minority-common-language routes. English never routes to a non-English JSON.",
+    "preserved_explicit_minority_routes": [
+      {
+        "locale": "kaa_AF",
+        "json": "fa_AF",
+        "arb": "fa"
+      },
+      {
+        "locale": "ug_AF",
+        "json": "fa_AF",
+        "arb": "fa"
+      },
+      {
+        "locale": "kaa_IR",
+        "json": "fa_IR",
+        "arb": "fa"
+      },
+      {
+        "locale": "ug_Cyrl_MN",
+        "json": "mn_MN",
+        "arb": "mn"
+      },
+      {
+        "locale": "ln_AO",
+        "json": "pt_AFRICA",
+        "arb": "pt"
+      },
+      {
+        "locale": "mnw_TH",
+        "json": "th",
+        "arb": "th"
+      },
+      {
+        "locale": "ks_PK",
+        "json": "ur",
+        "arb": "ur"
+      }
+    ],
+    "removed_cross_language_content_route_count": 166,
+    "removed_english_cross_language_route_count": 56
+  }
 }

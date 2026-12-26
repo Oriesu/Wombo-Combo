@@ -259,8 +259,7 @@ class AppLocalizations {
       yield const <String, String>{
         'en_AU': 'en_GB', 'en_NZ': 'en_GB', 'en_IE': 'en_GB',
         'pa_Arab': 'pa_Arab_PK', 'pa_PK': 'pa_Arab_PK',
-        'zh_TW': 'zh_Hant', 'zh_HK': 'zh_Hant', 'zh_MO': 'zh_Hant',
-        'za': 'za_CN'
+        'zh_TW': 'zh_Hant', 'zh_HK': 'zh_Hant', 'zh_MO': 'zh_Hant'
       }[localeKey] ?? localeKey;
     }
   }

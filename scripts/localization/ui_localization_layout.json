@@ -176,7 +176,7 @@
     "wo",
     "yo",
     "yue",
-    "za_CN",
+    "za",
     "zdj",
     "zgh",
     "zh",
@@ -360,7 +360,7 @@
     "wo",
     "yo",
     "yue",
-    "za_CN",
+    "za",
     "zdj",
     "zgh",
     "zh",
@@ -544,7 +544,7 @@
     "wo",
     "yo",
     "yue",
-    "za_CN",
+    "za",
     "zdj",
     "zgh",
     "zh",
@@ -2746,7 +2746,7 @@
       "versusTextDiceDuelInfo",
       "versusTextDiceRoll"
     ],
-    "za_CN": [
+    "za": [
       "achievementDescription_christmas_list_switch",
       "achievementDescription_easter_eggs",
       "achievementDescription_generic_impostor_played",
@@ -6969,7 +6969,7 @@
       "versusTextDiceDuelInfo",
       "versusTextDiceRoll"
     ],
-    "za_CN": [
+    "za": [
       "achievementDescription_christmas_list_switch",
       "achievementDescription_easter_eggs",
       "achievementDescription_generic_all_played",

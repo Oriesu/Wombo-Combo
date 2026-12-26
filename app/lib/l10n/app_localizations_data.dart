@@ -177,7 +177,7 @@ const List<String> appLocalizationLocaleTags = <String>[
   "wo",
   "yo",
   "yue",
-  "za_CN",
+  "za",
   "zdj",
   "zgh",
   "zh",
@@ -86388,7 +86388,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "諗唔到或者講重複嘅人飲晒自己杯酒"
   },
-  "za_CN": <String, Object>{
+  "za": <String, Object>{
     "achievementDescription_countdown_100": "Yawj 100 aen cam soq dauq.",
     "achievementDescription_countdown_300": "Yawj 300 aen cam soq dauq.",
     "achievementDescription_countdown_all": "Yawj daengz gij cam soq dauq.",
@@ -86833,11 +86833,11 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "webLoadGamesFailed": "Mbouj ndaej dawz gij guh'angq daeuj. Cingj yawj lienzvangj.",
     "whatDoYouPreferUpper": "MWNGZ CEIQ SIENGJ GENJ GAENQ LAWZ?",
     "yoNuncaUpper": "GOU MIJCAENGZ...",
-    "rewardShop_bottleGame": "Baenq bingz",
-    "rewardShop_features": "Gij yunghcawq",
-    "rewardShop_playTime": "Seizgan guh'angq",
     "rewardShop_reorderPlayers": "Baiz gij bouxguh'angq moq",
     "rewardShop_statistics": "Gyoepsuenq gij youxhi",
+    "rewardShop_bottleGame": "Baenq bingz",
+    "rewardShop_playTime": "Seizgan guh'angq",
+    "rewardShop_features": "Gij yunghcawq",
     "gameStats_progress": "Gij cingqdoz guh'angq",
     "gameStats_activity": "Gou guh'angq geijlai lo?",
     "gameStats_time": "Seizgan",
@@ -93699,7 +93699,7 @@ const Map<String, Map<String, String>> gameLocalizationOverrides = <String, Map<
     "versusTextDiceDuelInfo": "每位玩家擲一次骰。點數大嗰位贏，一樣就打和。",
     "versusTextDiceRoll": "擲骰"
   },
-  "za_CN": <String, String>{
+  "za": <String, String>{
     "achievementDescription_christmas_list_switch":
       "Youq Ciet Sengdan, yienh bouxguh'angq ndeu youq mingzdan lwgnyingz ndei caeuq mbouj dingq vah gij Santa.",
     "achievementDescription_easter_eggs": "Ra ndaej caet aen daeg Fuzhoz Ciet daengz cungj daengz.",

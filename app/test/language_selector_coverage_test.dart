@@ -53,6 +53,32 @@ void main() {
     expect(selected.length, lessThan(eligible.length));
   });
 
+  test('locales with a dedicated language fall back to that language, not a host-country language', () async {
+    final catalogs = await GameData.availableCatalogs();
+    const expected = <String, (String, String)>{
+      'de_CA': ('de', 'de'), 'de_US': ('de', 'de'), 'de_GB': ('de', 'de'),
+      'it_US': ('it', 'it'), 'it_AU': ('it', 'it'), 'it_CA': ('it', 'it'),
+      'en_MV': ('en', 'en_world'), 'en_AR': ('en', 'en_world'),
+      'en_DE': ('en', 'en_world'), 'en_CN': ('en', 'en_world'),
+      'en_CA': ('en_CA', 'en_NA'), 'en_NZ': ('en', 'en_AU_NZ'),
+      'za': ('za', 'za'), 'za_CN': ('za', 'za')
+    };
+    for (final entry in expected.entries) {
+      final locale = SystemLocaleResolver.localeFromTag(entry.key);
+      final ui = SystemLocaleResolver.resolve([locale], AppLocalizations.supportedLocales);
+      expect(AppLocalizations(ui).catalogSignature.split(RegExp(r'[/|]')).first, entry.value.$1, reason: entry.key);
+      expect(GameData.catalogForLocale(locale, catalogs), entry.value.$2, reason: entry.key);
+    }
+    expect(appLocalizationData.containsKey('za'), isTrue);
+    expect(appLocalizationData.containsKey('za_CN'), isFalse);
+    for (final entry in eligibleLocaleSignatures(catalogs).entries) {
+      final uiLanguage = entry.value.split(RegExp(r'[/|_]')).first;
+      final game = entry.value.split('|').last;
+      final gameLanguage = const {'makhuwa': 'vmw', 'tharu': 'thl'}[game] ?? game.split('_').first;
+      expect(uiLanguage, gameLanguage, reason: entry.key);
+    }
+  });
+
   test('every retained ARB resolves to its own game language', () async {
     final catalogs = await GameData.availableCatalogs();
     expect(appLocalizationData.length, 182);

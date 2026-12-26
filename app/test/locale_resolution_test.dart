@@ -45,7 +45,7 @@ void main() {
       'ff_Adlm', 'fon', 'ii', 'kaa', 'kab', 'kac', 'kea', 'kg', 'kpe', 'ks', 'ku', 'ku_Arab', 'lb', 'ln', 'lu', 'lua', 'mag',
       'mai', 'man', 'man_Nkoo', 'mfe', 'mg', 'mni', 'mni_Mtei', 'mnw', 'mos', 'ndc', 'new', 'ny', 'om', 'raj', 'rhg', 'rif',
       'rif_Tfng', 'sat', 'se', 'sg', 'shi', 'shi_Latn', 'skr', 'sus', 'swb', 'tet', 'thl', 'thr', 'tig', 'tly', 'tmh', 'ts',
-      'tsj', 'tt', 'tzm', 'ug', 'ug_Cyrl', 'vmw', 'wo', 'zdj', 'zgh'
+      'tsj', 'tt', 'tzm', 'ug', 'ug_Cyrl', 'vmw', 'wo', 'za', 'zdj', 'zgh'
     ]) {
       final locale = SystemLocaleResolver.localeFromTag(tag);
       final l10n = AppLocalizations(locale);

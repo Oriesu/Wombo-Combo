@@ -36,6 +36,33 @@ class LocaleRouteReviewTests(unittest.TestCase):
                     self.assertEqual(row["json"].split("_")[0], row["arb"].split("_")[0])
 
 
+    def test_dedicated_languages_do_not_route_to_unrelated_game_languages(self):
+        source = (ROOT / "app/lib/l10n/locale_routes.dart").read_text()
+        grouped = source.split("final Map<String, String> localeRoutes")[0]
+        games = {}
+        for match in re.finditer(r"^\s*'([^']+)':\s*((?:'[^']*'\s*)+),?", grouped, re.M):
+            for tag in "".join(re.findall(r"'([^']*)'", match[2])).split():
+                games[tag] = match[1]
+        arbs = {f.stem.removeprefix("app_") for f in (ROOT / "app/lib/l10n").glob("app_*.arb")}
+        aliases = {"makhuwa": "vmw", "tharu": "thl"}
+        catalogs = {f.stem.removeprefix("game_data_") for f in game_catalog_dir("ios").glob("game_data_*.json")}
+        owners = {aliases.get(game, game.split("_")[0]) for game in catalogs}
+        self.assertEqual(owners, {arb.split("_")[0] for arb in arbs})
+        self.assertTrue(owners <= arbs)
+        self.assertNotIn("za_CN", arbs)
+        ui = load_ui_routes(source)
+        for tag, game in games.items():
+            language = tag.split("_")[0]
+            target = aliases.get(game, game.split("_")[0])
+            route = routed_locale(tag, ui)
+            if language in owners and language != target:
+                self.assertIsNotNone(route, (tag, game))
+                self.assertEqual(route.split("_")[0], target, (tag, game))
+            if language == "en":
+                self.assertEqual(target, "en", tag)
+        self.assertNotIn("de_CA", games)
+        self.assertNotIn("en_MV", games)
+
     def test_new_interface_catalogs_are_complete_in_both_variants(self):
         languages = json.loads((ROOT / 'scripts/localization/locale_route_review.json').read_text())['new_interface_catalogs']
         for folder in (ROOT / 'app/lib/l10n', ROOT / 'app/lib/l10n/non_ios'):

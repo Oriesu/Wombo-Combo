@@ -1,5 +1,5 @@
 {
-  "@@locale": "za_CN",
+  "@@locale": "za",
   "achievementDescription_christmas_list_switch": "Youq Ciet Sengdan, yienh bouxguh'angq ndeu youq mingzdan lwgnyingz ndei caeuq mbouj dingq vah gij Santa.",
   "achievementDescription_countdown_100": "Yawj 100 aen cam soq dauq.",
   "achievementDescription_countdown_300": "Yawj 300 aen cam soq dauq.",
@@ -219,6 +219,19 @@
   "gameYoNunca": "Gou mijcaengz...",
   "homeWidgetFirstLaunch": "Hai Wombo Combo baez ndeu, cij ndaej yungh widget.",
   "horseRaceProgressA11y": "{suit}: dangq {position} / {total}",
+  "@horseRaceProgressA11y": {
+    "placeholders": {
+      "suit": {
+        "type": "String"
+      },
+      "position": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
   "impostorTextAllImpostorsFound": "Ra ndaej gij boux gyajok daengz lo!",
   "impostorTextAtLeastThree": "Ceiqnoix sam bouxguh'angq",
   "impostorTextBeginDiscussion": "Hainduj doxgangj",
@@ -233,6 +246,9 @@
   "impostorTextHideCard": "Cangz baiz",
   "impostorTextImpostor": "Boux gyajok",
   "impostorTextImpostorCard": "Mwngz dwg boux gyajok. Gyajok ndei!",
+  "@impostorTextImpostorCard": {
+    "description": "Social deduction / bluffing game: the impostor must avoid being recognized by other players. 'Blend in' means act inconspicuously, not physically mix substances."
+  },
   "impostorTextImpostorCounter": "Gij boux gyajok (mbouj miz cih)",
   "impostorTextImpostorsWin": "Gij boux gyajok doengz roxnaeuz lai gvaq gij bouxguh'angq lijmiz.",
   "impostorTextKeyWords": "Gij cih muzbyauh",
@@ -548,11 +564,11 @@
   "webLoadGamesFailed": "Mbouj ndaej dawz gij guh'angq daeuj. Cingj yawj lienzvangj.",
   "whatDoYouPreferUpper": "MWNGZ CEIQ SIENGJ GENJ GAENQ LAWZ?",
   "yoNuncaUpper": "GOU MIJCAENGZ...",
-  "rewardShop_bottleGame": "Baenq bingz",
-  "rewardShop_features": "Gij yunghcawq",
-  "rewardShop_playTime": "Seizgan guh'angq",
   "rewardShop_reorderPlayers": "Baiz gij bouxguh'angq moq",
   "rewardShop_statistics": "Gyoepsuenq gij youxhi",
+  "rewardShop_bottleGame": "Baenq bingz",
+  "rewardShop_playTime": "Seizgan guh'angq",
+  "rewardShop_features": "Gij yunghcawq",
   "gameStats_progress": "Gij cingqdoz guh'angq",
   "gameStats_activity": "Gou guh'angq geijlai lo?",
   "gameStats_time": "Seizgan",

@@ -1,5 +1,5 @@
 {
-  "@@locale": "za_CN",
+  "@@locale": "za",
   "achievementDescription_wombo_combo_bottoms_up": "Yawj daengz gij cam gwn laeuj.",
   "achievementDescription_wombo_combo_rulebook": "Yawj daengz gij gvejdingh.",
   "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Gwn laeuj liux",
@@ -22,6 +22,13 @@
     }
   },
   "drinksSips": "{count, plural, =1{GWN 1 AMQ NOIX} other{GWN {count} AMQ NOIX}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "drinkTitle": "Gwn laeuj!",
   "everyoneDrinks": "Bouxboux cungj gwn laeuj!",
   "everyoneFinishesDrink": "Bouxboux cungj gwn laeuj liux!",
@@ -38,6 +45,13 @@
   "preferenceExplanation": "Gij bouxguh'angq bouxboux hoizdap; gij boux ceiq noix gwn laeuj.",
   "selectedPlayerDrinks": "Bouxguh'angq deng senj gwn laeuj",
   "sipCount": "{count, plural, =1{1 amq noix} other{{count} amq noix}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "thoseWhoDidDrink": "Gij boux gaenq guh roxnaeuz deng vunz guh hawj bonjfaenh, gwn laeuj! 🍻",
   "winsHidalgosToDistribute": "{count, plural, =1{NDAEJ 1 CENJ HAWJ BOUXWNQ} other{NDAEJ {count} CENJ HAWJ BOUXWNQ}}",
   "@winsHidalgosToDistribute": {
@@ -48,5 +62,12 @@
     }
   },
   "winsSipsToDistribute": "{count, plural, =1{NDAEJ 1 AMQ NOIX HAWJ BOUXWNQ} other{NDAEJ {count} AMQ NOIX HAWJ BOUXWNQ}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "rouletteModeShots": "Laeuj boi iq"
 }
