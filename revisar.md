@@ -296,7 +296,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          599
+          720
         ]
       ]
     },
@@ -13098,12 +13098,852 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 598,
       "original": "Mi tsiparo jutia message iyo mi rumiza lewo. Kaza téléphone iyo usi daba-doflu",
       "propuesta": "Mi tsiparo jutia ujumbe mi rumiza lewo. Kaza simu iyo usi fanya ujinga"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 600,
+      "original": "Mi tsiparo ka na aibu sababu mi paro a fanya sexe mndru",
+      "propuesta": "Mi tsiparo ka aibu sababu mi paro a fanya trombo na mndru"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 601,
+      "original": "Mi tsiparo oga mwili wa uchi ho plage",
+      "propuesta": "Mi tsiparo oga uchi mbwani"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 602,
+      "original": "Mi tsiparo embrasser mndru ho wandru hunu ka",
+      "propuesta": "Mi tsiparo busana na mndru ho wandru hunu ka"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 603,
+      "original": "Mi tsiparo embrasser meilleur ami wahangu",
+      "propuesta": "Mi tsiparo busana na mwandzani wangu wa karibu zaidi"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 604,
+      "original": "Mi tsiparo fanya hangu affaire ho hangu nguo",
+      "propuesta": "Mi tsiparo nya ho nguo zangu"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 605,
+      "original": "Mi tsiparo huwa ho vélo",
+      "propuesta": "Mi tsiparo dondoka ho vélo"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 606,
+      "original": "Mi tsiparo badili couleur nyile zahangu",
+      "propuesta": "Mi tsiparo badili rangi ya nyile zangu"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 607,
+      "original": "Mi tsiparo tokea ho mlango ya verre",
+      "propuesta": "Mi tsiparo gonga mlango wa kioo"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 608,
+      "original": "Mi tsiparo fanya sexe oral shintru zaidi mbili mndrume ho moja masihu",
+      "propuesta": "Mi tsiparo suça mboo zaidi ya mbili ho masihu moja"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 609,
+      "original": "Mi tsiparo fanya sexe oral shintru zaidi moja mndrumshé ho moja masihu",
+      "propuesta": "Mi tsiparo ramba uke zaidi ya mmoja ho masihu moja"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 610,
+      "original": "Mi tsiparo fanya sexe oral shintru zaidi moja mboo ho moja mara",
+      "propuesta": "Mi tsiparo suça mboo zaidi ya moja mara moja"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 611,
+      "original": "Mi tsiparo hula hangu abadan",
+      "propuesta": "Mi tsiparo la makamasi yangu"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 612,
+      "original": "Mi tsiparo fanya sexe oral mboo ya ka préservatif",
+      "propuesta": "Mi tsiparo suça mboo yenye préservatif"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 613,
+      "original": "Mi tsiparo fanya sexe oral mboo ya ka préservatif parfumé",
+      "propuesta": "Mi tsiparo suça mboo yenye préservatif ya ladha"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 614,
+      "original": "Mi tsiparo hula magazine porno",
+      "propuesta": "Mi tsiparo nunua magazine ya porno"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 615,
+      "original": "Mi tsiparo orgasm kutswamba yo mndru kabla hiyo",
+      "propuesta": "Mi tsiparo hisa bila kumwambia mndru mwingine kabla"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 616,
+      "original": "Mi tsiparo kata mimi pvangu iyo hupva depiler hangu parties intimes",
+      "propuesta": "Mi tsiparo katra nafsi yangu iyo mi nyoa unga wa sehemu za siri"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 617,
+      "original": "Mi tsiparo sos faux compte ho réseau social",
+      "propuesta": "Mi tsiparo fungua akaunti ya ndraɓo ho mtandao"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 618,
+      "original": "Mi tsiparo amini mentir sababu ntsutsaha kaya kubali kweli iyo",
+      "propuesta": "Mi tsiparo amini ndraɓo sababu mi katsaha ukubali kweli"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 619,
+      "original": "Mi tsiparo djua ne mndru mi hwangalia iyo hupva fanya sexe (paha iyo pvaho shiriki na)",
+      "propuesta": "Mi tsiparo djua ne mndru mingalia wakati wa trombo (paha nayo ihisabiwe)"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 620,
+      "original": "Mi tsiparo diwaza lingerie ho daho iyo tsi daho langu",
+      "propuesta": "Mi tsiparo acha nguo zangu za ndani ho ɗaho lisilo langu"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 621,
+      "original": "Mi tsiparo djuha kutsu djua ndahu mi ka",
+      "propuesta": "Mi tsiparo djuha bila udjua ndahu mi ka"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 622,
+      "original": "Mi tsiparo vaya déguisement iyo hupva fanya sexe",
+      "propuesta": "Mi tsiparo vaza déguisement wakati wa trombo"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 623,
+      "original": "Mi tsiparo nolowa zangu wazazi ka fa",
+      "propuesta": "Mi tsiparo nolowa wakati na wazazi wangu"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 624,
+      "original": "Mi tsiparo nolowa shintru zaidi 3 ndahu fuatana",
+      "propuesta": "Mi tsiparo nolowa zaidi ya ndahu 3 fuatana"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 626,
+      "original": "Mi tsiparo nolowa mimi pvangu tshe",
+      "propuesta": "Mi tsiparo nolowa peke yangu"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 627,
+      "original": "Mi tsiparo ka érection ho classe",
+      "propuesta": "Mi tsiparo ka mboo isimama ho darasa"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 628,
+      "original": "Mi tsiparo hwandza mbili mndru au shintru zaidi ho moja wakati",
+      "propuesta": "Mi tsiparo ka mahaba na zaidi ya mndru mmoja wakati mmoja"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 629,
+      "original": "Mi tsiparo mer sababu jeu vidéo",
+      "propuesta": "Mi tsiparo kasirika wakati mi ra jeu vidéo"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 630,
+      "original": "Mi tsiparo kosa ho shimo iyo, au wo kosa ho mi",
+      "propuesta": "Mi tsiparo kosa shimo ya kuingiza au wo kosa ho mi"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 631,
+      "original": "Mi tsiparo fanya sexe hangu voisin au voisine",
+      "propuesta": "Mi tsiparo fanya trombo na jirani wangu"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 632,
+      "original": "Mi tsiparo vuta msi mégot ya mi renga ho cendrier",
+      "propuesta": "Mi tsiparo cug kipande sha sigara sha mi renga ho cendrier"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 633,
+      "original": "Mi tsiparo tsindza mimi pvangu iyo hupva masturber",
+      "propuesta": "Mi tsiparo jiumiza wakati mi fanya raha ha muhono"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 634,
+      "original": "Mi tsiparo tsindziwa iyo hupva fanya sexe",
+      "propuesta": "Mi tsiparo jiumiza wakati wa trombo"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 635,
+      "original": "Mi tsiparo fanya ‘moja paja lala’",
+      "propuesta": "Mi tsiparo fanya raha ha muhono tshe urenda lala"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 636,
+      "original": "Mi tsiparo safari ex yahangu",
+      "propuesta": "Mi tsiparo safari na mpenzi wangu wa zamani"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 637,
+      "original": "Mi tsiparo imagine mbili mndru ho wandru hunu ka fanya sexe",
+      "propuesta": "Mi tsiparo fikiri wandru wawili wa hunu wakifanya trombo"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 638,
+      "original": "Mi tsiparo imagine taille ya mboo ya mwandzani wahangu",
+      "propuesta": "Mi tsiparo fikiri ukubwa wa mboo ya mwandzani wangu"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 639,
+      "original": "Mi tsiparo jaribu a fanya sexe oral mimi pvangu",
+      "propuesta": "Mi tsiparo djaribu suça mboo yangu mwenyewe"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 640,
+      "original": "Mi tsiparo mentir ne mi feebar ili kutsaha sexe",
+      "propuesta": "Mi tsiparo rifanya ne mi mgonjwa ili kutsufanya trombo"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 641,
+      "original": "Mi tsiparo embrasser mndru ku mi mle au mi yo mle shintru zaidi 10 mwaha",
+      "propuesta": "Mi tsiparo busana kwa hamu na mndru wa miaka zaidi ya 10 tofauti na mi"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 642,
+      "original": "Mi tsiparo embrasser mndru ku mi mle au mi yo mle shintru zaidi 5 mwaha",
+      "propuesta": "Mi tsiparo busana kwa hamu na mndru wa miaka zaidi ya 5 tofauti na mi"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 643,
+      "original": "Mi tsiparo embrasser mndru tshe ili tsindza mndru mwengine",
+      "propuesta": "Mi tsiparo busana kwa hamu na mndru ili kuumiza mwingine"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 644,
+      "original": "Mi tsiparo embrasser mndru sababu désespoir",
+      "propuesta": "Mi tsiparo busana kwa hamu na mndru sababu mi kukosa matumaini"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 645,
+      "original": "Mi tsiparo embrasser mndru sababu huruma",
+      "propuesta": "Mi tsiparo busana kwa hamu na mndru sababu ya huruma"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 646,
+      "original": "Mi tsiparo pécho na mndru ho wandru hunu ka",
+      "propuesta": "Mi tsiparo busana kwa hamu na mndru wa hunu"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 647,
+      "original": "Mi tsiparo embrasser mndru ku door a toa",
+      "propuesta": "Mi tsiparo busana kwa hamu na mndru aliye paro a rapviha apvasa"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 648,
+      "original": "Mi tsiparo embrasser mndru ku mi neexul",
+      "propuesta": "Mi tsiparo busana kwa hamu na mndru ku mi katsumhwandza"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 649,
+      "original": "Mi tsiparo embrasser mndru ku ka partenaire",
+      "propuesta": "Mi tsiparo busana kwa hamu na mndru ana mpenzi"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 650,
+      "original": "Mi tsiparo embrasser mndru jutia yo ho wakati si",
+      "propuesta": "Mi tsiparo busana kwa hamu na mndru na kujutia mara moja baada"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 651,
+      "original": "Mi tsiparo embrasser mbili mndru au shintru zaidi za ka genre za tafauti ho moja masihu",
+      "propuesta": "Mi tsiparo busana kwa hamu na wandru wawili au zaidi wa jinsia tofauti ho masihu moja"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 652,
+      "original": "Mi tsiparo embrasser mbili mndru au shintru zaidi ho moja masihu",
+      "propuesta": "Mi tsiparo busana kwa hamu na wandru wawili au zaidi ho masihu moja"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 653,
+      "original": "Mi tsiparo embrasser mbili mndru ho moja mara",
+      "propuesta": "Mi tsiparo busana kwa hamu na wandru wawili mara moja"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 654,
+      "original": "Mi tsiparo embrasser mndru ku mwandzani wahangu pvaho paro a embrasser ye",
+      "propuesta": "Mi tsiparo busana kwa hamu na mndru ye mwandzani wangu paro a busana naye kwa hamu"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 655,
+      "original": "Mi tsiparo pécho na meilleur ami wahangu",
+      "propuesta": "Mi tsiparo busana kwa hamu na mwandzani wangu wa karibu zaidi"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 656,
+      "original": "Mi tsiparo embrasser ye ngo soma lii",
+      "propuesta": "Mi tsiparo busana kwa hamu na ye asoma hii"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 657,
+      "original": "Mi tsiparo embrasser au fanya sexe étranger au étrangère",
+      "propuesta": "Mi tsiparo busana kwa hamu au fanya trombo na mndru wa ntsi nyingine"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 658,
+      "original": "Mi tsiparo embrasser au fanya sexe ex ya mwandzani wahangu",
+      "propuesta": "Mi tsiparo busana kwa hamu au fanya trombo na mpenzi wa zamani wa mwandzani wangu"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 659,
+      "original": "Mi tsiparo osha hangu trako ba papier iyo pasua hangu shaya sua hangu anus",
+      "propuesta": "Mi tsiparo pangusa matako yangu kwa nguvu ba karatasi ivundza na shaya shangu kisua shimo ya matako"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 660,
+      "original": "Mi tsiparo osha sperme ho draps zo",
+      "propuesta": "Mi tsiparo safisha malio ho mashuka"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 661,
+      "original": "Mi tsiparo renga shintru ho daho ya mndru mwengine ili ka excuse ili redjea",
+      "propuesta": "Mi tsiparo renga shindru ho ɗaho la mndru mwingine ili ka sababu ya uredjea"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 662,
+      "original": "Mi tsiparo masturber 4 mara ho moja wusiku",
+      "propuesta": "Mi tsiparo fanya raha ha muhono mara 4 ho ndahu moja"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 663,
+      "original": "Mi tsiparo masturber shahula",
+      "propuesta": "Mi tsiparo fanya raha ha muhono kwa rumia shahula"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 664,
+      "original": "Mi tsiparo masturber mwandzani wahangu",
+      "propuesta": "Mi tsiparo fanya raha ha muhono pamoja na mwandzani wangu"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 665,
+      "original": "Mi tsiparo masturber objet ya dundul",
+      "propuesta": "Mi tsiparo fanya raha ha muhono na shindru shisichotengenezwa kwa trombo"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 666,
+      "original": "Mi tsiparo masturber film ya tsi porno",
+      "propuesta": "Mi tsiparo fanya raha ha muhono wakati angalia filamu isiyo porno"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 667,
+      "original": "Mi tsiparo masturber ho daho mwandzani wahangu",
+      "propuesta": "Mi tsiparo fanya raha ha muhono ho ɗaho la mwandzani wangu"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 668,
+      "original": "Mi tsiparo masturber ho classe au ho hazi",
+      "propuesta": "Mi tsiparo fanya raha ha muhono ho darasa au hazi"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 669,
+      "original": "Mi tsiparo masturber ho cinéma",
+      "propuesta": "Mi tsiparo fanya raha ha muhono ho cinéma"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 670,
+      "original": "Mi tsiparo masturber ho oto",
+      "propuesta": "Mi tsiparo fanya raha ha muhono ho oto"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 671,
+      "original": "Mi tsiparo masturber ho groupe",
+      "propuesta": "Mi tsiparo fanya raha ha muhono pamoja na kundi"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 672,
+      "original": "Mi tsiparo masturber ho 24 wakati zo pita",
+      "propuesta": "Mi tsiparo fanya raha ha muhono ho saa 24 zo pita"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 673,
+      "original": "Mi tsiparo masturber ho mahala public",
+      "propuesta": "Mi tsiparo fanya raha ha muhono ho mahala ya hadhara"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 674,
+      "original": "Mi tsiparo masturber juste iyo mi djuha",
+      "propuesta": "Mi tsiparo fanya raha ha muhono mara moja iyo mi djuha"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 675,
+      "original": "Mi tsiparo masturber fikiri mndru ho wandru hunu ka",
+      "propuesta": "Mi tsiparo fanya raha ha muhono huku fikiri mndru wa hunu"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 676,
+      "original": "Mi tsiparo masturber sababu mi choka tshe",
+      "propuesta": "Mi tsiparo fanya raha ha muhono sababu mi choshwa na haina shindru sha fanya"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 677,
+      "original": "Mi tsiparo masturber raxasuma mhono wahangu baâda",
+      "propuesta": "Mi tsiparo fanya raha ha muhono na tsi osha mihono baâda"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 678,
+      "original": "Mi tsiparo pisser ho hangu nguo",
+      "propuesta": "Mi tsiparo nyawa ho nguo zangu"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 679,
+      "original": "Mi tsiparo pima hangu mboo",
+      "propuesta": "Mi tsiparo pima mboo yangu"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 680,
+      "original": "Mi tsiparo ingiza hangu shaya ho hangu anus",
+      "propuesta": "Mi tsiparo ingiza shaya shangu ho shimo ya matako yangu"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 681,
+      "original": "Mi tsiparo ingiza mimi pvangu objet ya wo defarul hiyo",
+      "propuesta": "Mi tsiparo ingiza shindru ndani yangu shisichotengenezwa kwa hilo"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 682,
+      "original": "Mi tsiparo uma zangu we",
+      "propuesta": "Mi tsiparo uma ndzoho zangu"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 683,
+      "original": "Mi tsiparo toxu daho",
+      "propuesta": "Mi tsiparo hama ɗaho"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 684,
+      "original": "Mi tsiparo diwaza mndru ku mi paro a embrasser ye",
+      "propuesta": "Mi tsiparo diwaza mndru ye mi paro a busana naye kwa hamu"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 685,
+      "original": "Mi tsiparo diwaza ne mi ka rendez-vous mndru",
+      "propuesta": "Mi tsiparo diwaza ne mi ana rendez-vous na mndru"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 686,
+      "original": "Mi tsiparo vundza moja dzinyo",
+      "propuesta": "Mi tsiparo vundza dzinyo moja"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 687,
+      "original": "Mi tsiparo séddoo chewing-gum mndru hanywa hanywa",
+      "propuesta": "Mi tsiparo pva chewing-gum kutoka hanywa langu hadi hanywa la mndru"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 688,
+      "original": "Mi tsiparo wana mndru",
+      "propuesta": "Mi tsiparo wanana na mndru hadi kupigana ngumi"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 689,
+      "original": "Mi tsiparo pima hangu poids kabla baâda mi hwenda toilettes",
+      "propuesta": "Mi tsiparo pima unene wangu kabla na baâda ya urenda choo"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 690,
+      "original": "Mi tsiparo fikiri redjea ex yahangu",
+      "propuesta": "Mi tsiparo fikiri kwa kweli uredjea mpenzi wangu wa zamani"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 691,
+      "original": "Mi tsiparo soxal mimi pvangu sababu likes ho réseaux sociaux",
+      "propuesta": "Mi tsiparo wasiwasi kuhusu idadi ya likes ho mitandao"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 692,
+      "original": "Mi tsiparo lala ho hangu ndani ho plage ili ficha érection",
+      "propuesta": "Mi tsiparo lala kifua chini mbwani ili kuficha mboo isimama"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 693,
+      "original": "Mi tsiparo baki fungiwa ndani ya ascenseur.",
+      "propuesta": "Mi tsiparo baki fungiwa ho ascenseur."
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 694,
+      "original": "Mi tsiparo lala iyo hupva fanya sexe",
+      "propuesta": "Mi tsiparo lala wakati wa trombo"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 695,
+      "original": "Mi tsiparo maliza sexe satisfaituma",
+      "propuesta": "Mi tsiparo baki bila kuridhika baâda ya trombo"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 696,
+      "original": "Mi tsiparo lugha mimi pvangu iyo hupva pika",
+      "propuesta": "Mi tsiparo pva nafsi yangu wakati mi piha"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 697,
+      "original": "Mi tsiparo hwandza a embrasser mndru ho wandru hunu ka",
+      "propuesta": "Mi tsiparo hwandza busana kwa hamu na mndru wa hunu"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 698,
+      "original": "Mi tsiparo osha hangu trako nuka zangu shaya baâda",
+      "propuesta": "Mi tsiparo kwanya matako yangu na nukiza shaya zangu baâda"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 699,
+      "original": "Mi tsiparo tsesha ho funérailles",
+      "propuesta": "Mi tsiparo tseha wakati wa maziko"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 700,
+      "original": "Mi tsiparo dogg hangu frein iyo hupva fanya sexe",
+      "propuesta": "Mi tsiparo katra ngozi ndogo chini ya shitswa sha mboo yangu wakati wa trombo"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 701,
+      "original": "Mi tsiparo renga photo ya sexy mimi pvangu",
+      "propuesta": "Mi tsiparo tsukua picha yangu ya kuvutia kwa trombo"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 702,
+      "original": "Mi tsiparo hisia attraction ho mwandzani wahangu",
+      "propuesta": "Mi tsiparo tamani mwandzani wangu"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 703,
+      "original": "Mi tsiparo hisia attraction ho xaritu partenaire yahangu",
+      "propuesta": "Mi tsiparo tamani mwandzani wa mpenzi wangu"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 704,
+      "original": "Mi tsiparo hisia attraction ho hangu famille",
+      "propuesta": "Mi tsiparo tamani mndru wa familia yangu"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 705,
+      "original": "Mi tsiparo hisia attraction ho personnage de dessin animé",
+      "propuesta": "Mi tsiparo tamani mhusika wa dessin animé"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 706,
+      "original": "Mi tsiparo hisia attraction sexuelle ho mbaba au mdzadze ya mndru ho wandru hunu ka",
+      "propuesta": "Mi tsiparo tamani trombo na mbaba au mama wa mndru wa hunu"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 707,
+      "original": "Mi tsiparo fanya sexe ex yahangu",
+      "propuesta": "Mi tsiparo fanya trombo na mpenzi wangu wa zamani"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 708,
+      "original": "Mi tsiparo eructer au pet shintru depuis jeu iyo wandisa",
+      "propuesta": "Mi tsiparo ra mwea au pua upepo tangu mtezo uwandza"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 709,
+      "original": "Mi tsiparo pet ho piscine",
+      "propuesta": "Mi tsiparo pua upepo ho piscine"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 710,
+      "original": "Mi tsiparo pet iyo hupva shahula",
+      "propuesta": "Mi tsiparo pua upepo wakati mi la"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 711,
+      "original": "Mi tsiparo pet iyo hupva fanya sport",
+      "propuesta": "Mi tsiparo pua upepo wakati mi fanya mazoezi"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 712,
+      "original": "Mi tsiparo pet mndru déggul ko",
+      "propuesta": "Mi tsiparo pua upepo usina sauti"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 713,
+      "original": "Mi tsiparo pet tuuma yo mndru mwengine",
+      "propuesta": "Mi tsiparo pua upepo na kusingizia mndru mwingine"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 714,
+      "original": "Mi tsiparo vaya sexy ili hwenda entretien d’embauche",
+      "propuesta": "Mi tsiparo vaza sexy ili urenda usaili wa hazi"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 715,
+      "original": "Mi tsiparo toa ho mimi pvangu",
+      "propuesta": "Mi tsiparo rapviha juu yangu mwenyewe"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 716,
+      "original": "Mi tsi pécho na mndru ho wandru hunu ka",
+      "propuesta": "Mi tsi busana kwa hamu na mndru wa hunu"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 717,
+      "original": "Mi tsiparo fa ili mndru mwengine",
+      "propuesta": "Mi tsi fa kwa ajili ya mndru mwingine"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 718,
+      "original": "Mi tsiparo tsaua hula ya djipva kaza sexe",
+      "propuesta": "Mi tsi tsaua shahula shendjema badala ya trombo"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 719,
+      "original": "Mi tsiparo hwandza a fanya sexe mndru ho wandru hunu ka",
+      "propuesta": "Mi tsi fanya trombo na mndru wa hunu"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "yoNuncaFrases",
+      "indice": 720,
+      "original": "Mi tsiparo rumia réseaux sociaux ili frimer zangu safari",
+      "propuesta": "Mi tsi rumia mitandao ili kurionesha kwa safari zangu"
     }
   ],
   "siguiente": [
     "ios",
-    "yoNuncaFrases",
-    600
+    "impostorComunes",
+    0
   ]
 }
 <!-- AUDIT-END -->
