@@ -254,7 +254,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          179
+          239
         ]
       ]
     },
@@ -428,12 +428,54 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 159,
       "original": "Doimiy seks-sherik bilan munosabat yurishi uchun 3 ta asosiy qoida ayt",
       "propuesta": "Seks qilib turadigan do‘st bilan munosabat yurishi uchun 3 ta asosiy qoida ayt"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 189,
+      "original": "«Oxirgisi, keyin ketamiz» degan taklifni rad etishga 3 ta asosli bahona ayt",
+      "propuesta": "«Yana bitta ichamiz-u, ketamiz» degan taklifni rad etishga 3 ta asosli bahona ayt"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 208,
+      "original": "Do‘stingning ex’i bilan uchrashishga 3 ta sabab ayt",
+      "propuesta": "Do‘stingning sobiq sevgilisi bilan uchrashishga 3 ta sabab ayt"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 225,
+      "original": "Ota va O‘g‘il bilan yotishga 3 ta sabab ayt (ammo Muqaddas Ruh bilan emas)",
+      "propuesta": "Ham ota, ham o‘g‘il bilan yotishga 3 ta sabab ayt"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 226,
+      "original": "Ex’ing bilan yana gaplashishga 3 ta sabab ayt",
+      "propuesta": "Sobiq sevgiling bilan yana gaplashishga 3 ta sabab ayt"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 227,
+      "original": "Jufting senga strap-on sovg‘a qilganda ko‘rsatadigan 3 ta reaksiyani ayt",
+      "propuesta": "Jufting senga strap-on (taqiladigan sun’iy olat) sovg‘a qilganda 3 ta reaksiyangni ayt"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 236,
+      "original": "2017-yilgi Kataloniya Respublikasidan ham qisqa davom etadigan 3 ta narsani ayt",
+      "propuesta": "Mashhurlarning nikohidan ham qisqa davom etadigan 3 ta narsani ayt"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    180
+    240
   ]
 }
 <!-- AUDIT-END -->
