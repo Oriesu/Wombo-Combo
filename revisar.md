@@ -292,6 +292,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           720
         ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
       ]
     },
     "non_ios": {}
@@ -2746,11 +2752,67 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 716,
       "original": "Tôi sẽ không bao giờ qua đêm với ai ở đây.",
       "propuesta": "Tôi sẽ không bao giờ hôn say đắm ai ở đây."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "impostorComunes",
+      "indice": 10,
+      "original": "Thảm trải sàn",
+      "propuesta": "Thảm rời"
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "impostorComunes",
+      "indice": 39,
+      "original": "Ủng",
+      "propuesta": "Bốt cao cổ"
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "impostorComunes",
+      "indice": 127,
+      "original": "Tép",
+      "propuesta": "Tôm"
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "impostorComunes",
+      "indice": 202,
+      "original": "Gấu",
+      "propuesta": "Gấu đen"
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "impostorComunes",
+      "indice": 209,
+      "original": "Màn hình",
+      "propuesta": "Màn chiếu"
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "impostorComunes",
+      "indice": 251,
+      "original": "Bút dạ",
+      "propuesta": "Bút dạ màu"
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "impostorComunes",
+      "indice": 279,
+      "original": "Trứng ốp la",
+      "propuesta": "Trứng chiên"
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "impostorComunes",
+      "indice": 295,
+      "original": "Giày",
+      "propuesta": "Giày tây"
     }
   ],
   "siguiente": [
     "ios",
-    "impostorComunes",
+    "impostorSimilares",
     0
   ]
 }
