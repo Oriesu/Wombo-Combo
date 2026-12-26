@@ -304,6 +304,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           720
         ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
       ]
     },
     "non_ios": {}
@@ -2261,11 +2267,74 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 716,
       "original": "我绝对不会跟现场某个人搞上",
       "propuesta": "我绝对不会和现场任何人热吻"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "impostorComunes",
+      "indice": 2,
+      "original": "海边悬崖",
+      "propuesta": "悬崖"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "impostorComunes",
+      "indice": 7,
+      "original": "饮用水",
+      "propuesta": "白水"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "impostorComunes",
+      "indice": 10,
+      "original": "地毯",
+      "propuesta": "小地毯"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "impostorComunes",
+      "indice": 105,
+      "original": "意大利面",
+      "propuesta": "意大利细面"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "impostorComunes",
+      "indice": 127,
+      "original": "小虾",
+      "propuesta": "虾"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "impostorComunes",
+      "indice": 202,
+      "original": "熊",
+      "propuesta": "黑熊"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "impostorComunes",
+      "indice": 204,
+      "original": "棕榈树",
+      "propuesta": "枣椰树"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "impostorComunes",
+      "indice": 209,
+      "original": "屏幕",
+      "propuesta": "投影幕"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_MY_SG.json",
+      "lista": "impostorComunes",
+      "indice": 253,
+      "original": "橄榄球",
+      "propuesta": "英式橄榄球"
     }
   ],
   "siguiente": [
     "ios",
-    "impostorComunes",
+    "impostorSimilares",
     0
   ]
 }
