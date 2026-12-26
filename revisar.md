@@ -278,6 +278,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           145
         ]
+      ],
+      "verdades": [
+        [
+          0,
+          79
+        ]
       ]
     },
     "non_ios": {}
@@ -884,12 +890,68 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 129,
       "original": "你宁愿一只巨型甲虫永远像月亮一样绕着你转，还是每次出门都必须从马的肛门里拿出家门钥匙？",
       "propuesta": "你宁愿一只熊蜂像月亮一样一直绕着你转，还是每次出门都得从马的肛门里掏出家门钥匙？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "verdades",
+      "indice": 3,
+      "original": "你的哪个观点最容易让这一桌的人吵起来？",
+      "propuesta": "你的哪个政治观点最容易让这一桌的人吵起来？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "verdades",
+      "indice": 11,
+      "original": "你有没有同一个晚上和好几个人搞在一起？",
+      "propuesta": "你有没有在同一个晚上和好几个人亲热接吻？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "verdades",
+      "indice": 18,
+      "original": "你和多少个人搞过暧昧或约过炮？",
+      "propuesta": "你和多少个人热吻过？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "verdades",
+      "indice": 31,
+      "original": "你出去玩时最常点什么饮料？",
+      "propuesta": "你最喜欢喝哪种调酒？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "verdades",
+      "indice": 57,
+      "original": "如果现场某个玩家去拍A片，你最想看谁？",
+      "propuesta": "如果现场某个玩家去拍A片，你最想看谁的？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "verdades",
+      "indice": 59,
+      "original": "说出现场谁适合睡、谁适合结婚、谁该杀掉",
+      "propuesta": "说出现场你想和谁上床、和谁结婚、把谁杀掉"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "verdades",
+      "indice": 66,
+      "original": "你恋爱了吗？对象是谁？",
+      "propuesta": "你现在喜欢上谁了吗？是谁？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "verdades",
+      "indice": 75,
+      "original": "你有没有参加过群交？没参加过的话愿意吗？",
+      "propuesta": "你有没有参加过群交？你还愿意参加吗？"
     }
   ],
   "siguiente": [
     "ios",
     "verdades",
-    0
+    80
   ]
 }
 <!-- AUDIT-END -->
