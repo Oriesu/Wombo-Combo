@@ -322,6 +322,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           413
         ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          133
+        ]
       ]
     }
   },
@@ -20933,11 +20939,949 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 413,
       "original": "اتوریلیشیگه چهگیریلیهرسینگ وی هدینگینگ بیرینچی ههرفی بیلهن بهشلهنیهن 3 نهرسه گېتیرمېلی. نیمه گېتیرېرسینگ?",
       "propuesta": "سېنی محفل‌گه چاقیرشلر و اسمینگ‌نینگ بیرینچی حرفی بیلن باشلنه‌دیگن 3 نرسه آلیب بارشینگ کِره‌ک. نیمه آلیب باره‌سن؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 0,
+      "original": "کیم بیرهز هقللی کهم کهبی کۉرینیشگه ېهتیمالی کۉپراق?",
+      "propuesta": "کیم‌نینگ عقلی بیتّه کم‌دِک؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 1,
+      "original": "کیم ۉغیرلهب قاچیب کېتیشگه ېهتیمالی کۉپراق?",
+      "propuesta": "کیم‌نی اوغیرلب کِتیش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 2,
+      "original": "جهسهددهن قوتولیش وچون کیمې قۉنگءیراق ېتمېگینگ ېهتیمالی کۉپراق?",
+      "propuesta": "جسد‌دن قوتولیشگه یاردملش اوچون کِمگه تلفون قیله‌سن؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 3,
+      "original": "گیپاتېزیکی تهلهنگچیلیگه کیمی قۉشمهسلیگینگ ېهتیمالی کۉپراق?",
+      "propuesta": "فرضی تالانچیلیک برنامه‌نگگه کِمنی قوشمَیسن؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 4,
+      "original": "چهگهنگه سېرېتمېگی کیمې یشانمهسلیگینگ ېهتیمالی کۉپراق?",
+      "propuesta": "بالنگنی بقیش اوچون کِمگه انگ کم ایشنه‌سن؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 5,
+      "original": "یجتیمایی مېدیهده کیم کۉپراق کۉپ گارکېزمې ېدیېر?",
+      "propuesta": "اجتماعی شبکه‌لرده کِم اۉزینی انگ کوپ کورسه‌تادی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 6,
+      "original": "شو کېچه کیم کۉپراق جوده مهست بۉلیب گوتهرمهگه ېهتیمالی کۉپراق?",
+      "propuesta": "بوکچه کِم جوده مست بولش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 7,
+      "original": "کیم تورمېدې گوتهرمهگه ېهتیمالی کۉپراق?",
+      "propuesta": "کِم زندانگه توشیش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 8,
+      "original": "کیم چاللوک هدهده ییللهرجه یهشهپ بیلمېگې ېهتیمالی کۉپراق?",
+      "propuesta": "کِم بیابان جزیره‌ده ییللر تیریك قله آلش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 9,
+      "original": "کیم Big Brother دهستوریگه چیقیشی ېهتیمالی کۉپراق?",
+      "propuesta": "کِم Big Brother‌دیک ریالیتی شوگه چیقش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 10,
+      "original": "کیم هېنیزېم یومشهک ایونجهک بیلهن یهتمهگه ېهتیمالی کۉپراق?",
+      "propuesta": "کِم هنوز یومشاق اویینچاق بیلن اوخله‌ش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 11,
+      "original": "کیم 40 یهشینده ههم انه-هتهسی بیلهن یهشهمهگه ېهتیمالی کۉپراق?",
+      "propuesta": "کِم 40 یاشیده هم آته‌انسی بیلن یشه‌ش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 12,
+      "original": "کیم یردېن تورهن بهدینه هلکاگال یچیپ بهشلهمهکچی بۉلیشگه ېهتیمالی کۉپراق?",
+      "propuesta": "کِم صبح‌دن شراب ایچش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 13,
+      "original": "کیم کۉپراق یهخشی اپوشمېگې ېهتیمالی کۉپراق?",
+      "propuesta": "انگ یخشی اوپه‌دیگن کِم؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 14,
+      "original": "کیم کۉپراق یامان مهشینه سورمېگې ېهتیمالی کۉپراق?",
+      "propuesta": "انگ یامان ماشین هایدادیگن کِم؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 15,
+      "original": "کیم سیرکدې یش تهپمهگه ېهتیمالی کۉپراق?",
+      "propuesta": "کِم سیرک‌ده ایش تاپیش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 16,
+      "original": "کیم ازونی ههکیکهتده بالشوندهن کۉپراق ۉزیگه چېکیجی ههسهپلهمهگه ېهتیمالی کۉپراق?",
+      "propuesta": "کِم اۉزینی حقیقی حالیدن هم جذاب دیب اویله‌شی احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 17,
+      "original": "کیم دېگیشمې هیدیپ, هېچ کیمی گولدورمېزلیگې ېهتیمالی کۉپراق?",
+      "propuesta": "کِم لطیفه آیتسه هیچ کِم کولماسلیگی احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 18,
+      "original": "اتوریلیشیک گیجېسیندې کیم ییتیپ گیتمېگې ېهتیمالی کۉپراق?",
+      "propuesta": "بیر محفل وسطیده کِم غایب بولیش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 19,
+      "original": "کیم «بو کون یچېماک» دېب, سۉنگ مهست بۉلیشگه ېهتیمالی کۉپراق?",
+      "propuesta": "کِم «بوکون ایچمیمَن» دیب آخیر مست بولیش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 20,
+      "original": "کیم «مېن رهسیست ېمهس, لېکین...» دییمېگې ېهتیمالی کۉپراق?",
+      "propuesta": "کِم «مېن نژادپرست امسمن، لیکن...» دییش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 21,
+      "original": "کیم دونیېنی دالهندیرمهگه ېهتیمالی کۉپراق?",
+      "propuesta": "کِم دنیاگه حکمروان بولیش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 22,
+      "original": "کیم سایگولیسینی کۉپراق کۉپ کویسېمېگې ېهتیمالی کۉپراق?",
+      "propuesta": "کِم شریکینی انگ کوپ ساغینیش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 23,
+      "original": "کیم 70 یهشینده ههم کۉپراق ۉزیگه چېکیجی بۉلیشگه ېهتیمالی کۉپراق?",
+      "propuesta": "کِم 70 یاشیده هم انگ جذاب بولیش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 24,
+      "original": "کیم یجتیمایی مېدیهده «لیکې»-لهره کۉپراق کۉپ بهش گاشمهگه ېهتیمالی کۉپراق?",
+      "propuesta": "کِم اجتماعی شبکه‌ده‌گی لایکلرگه انگ کوپ باغلنه‌دی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 25,
+      "original": "کیم شو کېچه سېکس قیلیشگه ېهتیمالی کۉپراق?",
+      "propuesta": "کِم بوکچه سکس قیلش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 26,
+      "original": "کیم کۉپراق یهخشی سېکس قیلیشگه ېهتیمالی کۉپراق?",
+      "propuesta": "کِم یتاق‌ده انگ یخشی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 27,
+      "original": "کیم کۉپراق یامان سېکس قیلیشگه ېهتیمالی کۉپراق?",
+      "propuesta": "کِم یتاق‌ده انگ یامان؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 28,
+      "original": "کیم چهگهلیکده ېنگ گارمېکسیز بۉلیشگه ېهتیمالی کۉپراق?",
+      "propuesta": "کِم باله‌لیک‌ده انگ بدرنگ بولگن احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 29,
+      "original": "کیم 1980-نجی ییللهرده کۉپراق بهگتلی یهشهمهگه ېهتیمالی کۉپراق?",
+      "propuesta": "کِم 1980 ییللرده بختلیراق یشه‌یش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 30,
+      "original": "کیم لاتېرېیهده وتوپ, بیلېتینی ییتیرمېگې ېهتیمالی کۉپراق?",
+      "propuesta": "کِم لاتریده یوتیب بلیتینی یوقاتش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 31,
+      "original": "کیم «هچلیک ایونلهرینی» وتمهگه ېهتیمالی کۉپراق?",
+      "propuesta": "کِم «آچلیک اویینلری»نی یوتش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 32,
+      "original": "کیم الیمپییه مېدهلینی گهزهنمهگه ېهتیمالی کۉپراق?",
+      "propuesta": "کِم اولمپیک مدالی یوتش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 33,
+      "original": "کیم پهرهلیمپییه مېدهلینی گهزهنمهگه ېهتیمالی کۉپراق?",
+      "propuesta": "کِم پارالمپیک مدالی یوتش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 34,
+      "original": "کیم سېکس وهقتی «دېنگیز ییلدیزی» بۉلیب یهتمهگه ېهتیمالی کۉپراق?",
+      "propuesta": "کِم سکس وقتی‌ده دنگیز یولدوزی‌دیک یتش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 35,
+      "original": "کیم یاتاقده ېنگ کۉپ اواز چیکهرمهگه ېهتیمالی کۉپراق?",
+      "propuesta": "کِم یتاق‌ده انگ کوپ آواز چقَره‌دی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 36,
+      "original": "کیم ارهل جینسیی کۉپراق یهخشی قیلیشگه ېهتیمالی کۉپراق?",
+      "propuesta": "کِم انگ یخشی آغز بیلن سکس قیلش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 37,
+      "original": "کیم سېریهل یاکی فیلم وهقتی کۉپ سهوال بېرمېگې ېهتیمالی کۉپراق?",
+      "propuesta": "کِم فیلم یا سریال وقتی‌ده انگ کوپ سوال بیرادی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 38,
+      "original": "کیم سهمسیک سهوال بېرمېگې ېهتیمالی کۉپراق?",
+      "propuesta": "کِم احمقانه سوال بیرش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 39,
+      "original": "کیم امروندې ېنگ کۉپ اهگینهنی یهلهمهگه ېهتیمالی کۉپراق?",
+      "propuesta": "کِم بوتون عمر‌ده انگ کوپ عورت جنسی عضوسینی یلگن احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 40,
+      "original": "کیم امروندې ېنگ کۉپ پېنیس ارهل سېکسینی قیلیشگه ېهتیمالی کۉپراق?",
+      "propuesta": "کِم بوتون عمر‌ده انگ کوپ ایرکک جنسی عضوسینی سورگن احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 41,
+      "original": "کیم ۉیین بهشلهنی بېری یچیېن کهبی بۉلیب هلدهپ گېلمېگې ېهتیمالی کۉپراق?",
+      "propuesta": "کِم اویین باشلنگندن بیری ایچگندیک آلدب یوریش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 42,
+      "original": "کیم شو ههفته ېنگ کۉپ سېکس قیلگهن بۉلیشگه ېهتیمالی کۉپراق?",
+      "propuesta": "کِم بو هفته انگ کوپ سکس قیلگن احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 43,
+      "original": "کیم اوقهت بیشیریپ ایی یهکمهگه ېهتیمالی کۉپراق?",
+      "propuesta": "کِم طعام پشریب اوینی یاندیرش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 44,
+      "original": "کیم فلیرت ېدېندې یشی بولهشدیرمهگه ېهتیمالی کۉپراق? شو کېچه وستونلیک گهزهنسه, رېاهنش ههکینی الهدی",
+      "propuesta": "کِم فلرت قیلگن‌ده ایشنی بوزیش احتمالی کوپ؟ بوکچه موفق بولسه، انتقام آلش حقّی بار"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 45,
+      "original": "کیمدې پېنیس ېنگ کهتته بۉلیشگه ېهتیمالی کۉپراق?",
+      "propuesta": "کِمنینگ جنسی عضوسی انگ کتّه بولیش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 46,
+      "original": "کیم چیکمهگه یهلتهنیپ, سۉنگ ایې دالهنمهک یسلېمېزلیگې ېهتیمالی کۉپراق?",
+      "propuesta": "کِم محفل‌گه چقیشگه ارینب، کِین اویگه قیتیشنی خواهلمسلیگی احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 47,
+      "original": "کیمې باکیرهلیک ېدیلمېگې ېهتیمالی کۉپراق?",
+      "propuesta": "کِمگه شریکینی خیانت قیلش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 48,
+      "original": "کیم داستونینگ سایگولیسینی ېلیندېن هلمهگه ېهتیمالی کۉپراق?",
+      "propuesta": "کِم دوست‌نینگ شریکینی اوغیرلب آلش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 49,
+      "original": "کیم 30 دېرېجې یسسیده-ده «بېلکی کېرهک بالهر» دېب کورتکه الیب چیکمهگه ېهتیمالی کۉپراق?",
+      "propuesta": "30 درجه ایسیق‌ده هم «احتیاط اوچون» دیب جاکت آلیب چقه‌دیگن کِم؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 50,
+      "original": "کیم یهنینده پرېزېراهتیا گاتېرمېگې ېهتیمالی کۉپراق?",
+      "propuesta": "کِم‌نینگ یانی‌ده کاندوم بولیش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 51,
+      "original": "کیم تهسادیفهن بیرینی الدورمېگې ېهتیمالی کۉپراق?",
+      "propuesta": "کِم بی‌اختیار بیر آدم‌نی اولدیرش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 52,
+      "original": "کیم الدینگی سایگولیسینی گوررونگې گاشمهگه ېهتیمالی کۉپراق?",
+      "propuesta": "کِم اولدینگی شریکینی اسلش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 53,
+      "original": "کیم زامبی هپاکهلیپسیسیندې بیرینچی المېگې ېهتیمالی کۉپراق?",
+      "propuesta": "زامبی آخر زمانیده انگ آلدین اولادیگن کِم؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 54,
+      "original": "کیم گارکونچ فیلمدې بیرینچی المېگې ېهتیمالی کۉپراق?",
+      "propuesta": "قورقینچ فیلمیده انگ آلدین اولادیگن کِم؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 55,
+      "original": "کیم سهمسیکلیک قیلیب المېگې ېهتیمالی کۉپراق?",
+      "propuesta": "کِم احمقانه ایش قیلیب اولیش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 56,
+      "original": "کیم بهکیر یاکی گیز یهگدهیینده المېگې ېهتیمالی کۉپراق?",
+      "propuesta": "کِم باکره اولیش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 57,
+      "original": "کیمې یهنه بیر یچگی کۉپراق کېرهک?",
+      "propuesta": "کِمگه یَنه بیر پیاله کِره‌ک بولیش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 58,
+      "original": "کیمې یهنگی بهگیر گیسسهگلی کېرهک بۉلیشگه ېهتیمالی کۉپراق?",
+      "propuesta": "کِمگه فوری یانگی جگر کِره‌ک بولیش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 59,
+      "original": "کیم ههبهرلهره جهواب بېرمېزلیگې ېهتیمالی کۉپراق?",
+      "propuesta": "کِم خبرلرگه جواب بیرمسلیگی احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 60,
+      "original": "کیم گوررونگدې بهشگهلهره ساز بېرمېن گېپلېمېگې ېهتیمالی کۉپراق?",
+      "propuesta": "کِم صحبت‌ده باشقه‌لرنی گپرتیشگه رخصت بیرمَیدی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 61,
+      "original": "کیم یاتاقده جوده کهم دااهم قیلیشگه ېهتیمالی کۉپراق?",
+      "propuesta": "کِم یتاق‌ده هیچ دوام قیلماسلیگی احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 62,
+      "original": "کیم یچکی ېشیکسیز بۉلیشگه ېهتیمالی کۉپراق?",
+      "propuesta": "کِم ایچ کِییمسز یوریش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 63,
+      "original": "کیم اتوریلیشیک گیجېسیندېن سۉنگ هېچ نهرسهنی یهتلهمهزلیگه ېهتیمالی کۉپراق?",
+      "propuesta": "کِم محفل‌دن کِین هیچ نرسه‌نی اسلماسلیگی احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 64,
+      "original": "کیم هېچ وهقت ایلېنمېزلیگې ېهتیمالی کۉپراق?",
+      "propuesta": "کِم هیچ وقت ازدواج قیلمسلیگی احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 65,
+      "original": "کیم تېلېفانینی ییتیرمېگې ېهتیمالی کۉپراق?",
+      "propuesta": "کِم موبایلینی یوقاتش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 66,
+      "original": "کیم سییهههتده پهسپارتینی ییتیرمېگې ېهتیمالی کۉپراق?",
+      "propuesta": "کِم سفر‌ده پاسپورتینی یوقاتش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 67,
+      "original": "کیم بهکیرلیگینی ېنگ گیچ ییتیرمېگې ېهتیمالی کۉپراق?",
+      "propuesta": "کِم باکره‌لیگینی انگ کِیِن یوقاتش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 68,
+      "original": "کیم باکیرهلیک قیلیشگه ېهتیمالی کۉپراق?",
+      "propuesta": "کِم شریکینی خیانت قیلش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 69,
+      "original": "کیم چهگهسینه سېریهلدهن, فیلمدېن یاکی ایدېاایوندهن هت دهکمهگه ېهتیمالی کۉپراق?",
+      "propuesta": "کِم باله‌سی‌گه سریال، فیلم یا ویدیو اویین قهرمانی‌نینگ اسمی‌نی قویش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 70,
+      "original": "کیم اتوریلیشیگه چیکمهگی تېکلیپ قیلیب, سۉنگ یهلتهنمهگه ېهتیمالی کۉپراق?",
+      "propuesta": "کِم محفل‌گه چقیشنی تکلیف قیلیب، کِین ارینش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 71,
+      "original": "کیم سېکس وهقتی ېنگ کۉپ کهلارییه یهکمهگه ېهتیمالی کۉپراق?",
+      "propuesta": "کِم سکس وقتی‌ده انگ کوپ کالوری یاندیرش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 72,
+      "original": "کیم پرېزېراهتیای گهیتهدهن ولهنمهگه ېهتیمالی کۉپراق?",
+      "propuesta": "کِم کاندومنی قیتدن ایشلتیش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 73,
+      "original": "کیم شو یېرده اتورهنلهرینگ بیرینینگ ېجېسی یاکی کهکهسی بیلهن یهتمهگه ېهتیمالی کۉپراق?",
+      "propuesta": "کِم بو یرده‌گی بیرینینگ آنه‌سی یا آته‌سی بیلن سکس قیلش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 74,
+      "original": "کیم یسلېندیک پلهنه گاشولمهگه ېهتیمالی کۉپراق?",
+      "propuesta": "کِم هر برنامه‌گه «ها» دییش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 75,
+      "original": "کیم یسمینی ویتگېدیپ باشقه یورتده یهشهمهگه گیتمېگې ېهتیمالی کۉپراق?",
+      "propuesta": "کِم اسمینی اوزگرتریب باشقه مملکتگه کوچیب کِتیش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 76,
+      "original": "کیم بیرینچی بۉلیب ایلېنمېگې ېهتیمالی کۉپراق?",
+      "propuesta": "کِم انگ آلدین ازدواج قیلش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 77,
+      "original": "کیم مانهه هیهله اارولمېگې ېهتیمالی کۉپراق?",
+      "propuesta": "کِم راهبه بولیش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 78,
+      "original": "کیم ستریپتیزچی بۉلیشگه ېهتیمالی کۉپراق?",
+      "propuesta": "کِم استریپر بولیش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 79,
+      "original": "کیم کاپچولیگینگ الدیده یهلهنگهچلهنمهگه ېهتیمالی کۉپراق?",
+      "propuesta": "کِم خلق آلدیده یالنگاچ بولیش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 80,
+      "original": "کیم سهپهکده وکلهمهگه ېهتیمالی کۉپراق?",
+      "propuesta": "کِم صنف‌ده اوخلب قالش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 81,
+      "original": "کیم اتوریلیشیک گیجېسیندې نېتهنیش بیری بیلهن داستلهشمهگه ېهتیمالی کۉپراق?",
+      "propuesta": "کِم محفل‌ده ناتانیش بیری بیلن دوستله‌شیش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 82,
+      "original": "کیم مهشهور بۉلیشگه ېهتیمالی کۉپراق?",
+      "propuesta": "کِم مشهور بولیش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 83,
+      "original": "کیم کهزیناده بهیهمهگه ېهتیمالی کۉپراق?",
+      "propuesta": "کِم کازینو‌ده بای بولیش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 84,
+      "original": "کیم جینس هگزهسینه پیرسینگ ېتدیرمېگې ېهتیمالی کۉپراق?",
+      "propuesta": "کِم جنسی عضوسی‌گه پیرسینگ قویش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 85,
+      "original": "کیم پرېزېراهتیالېرینینگ ماهلېتینی گېچیریپ گایبېرمېگې ېهتیمالی کۉپراق?",
+      "propuesta": "کِم کاندوملری‌نینگ محلتینی اوتکزیب یوبارش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 86,
+      "original": "کیم سیری هگزیندهن سیپدیرمهگه ېهتیمالی کۉپراق?",
+      "propuesta": "کِم بی‌اختیار بیر سرّنی آیتب قویش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 87,
+      "original": "کیم ههممه زهده ینهنمهگه ېهتیمالی کۉپراق? ۉشه ۉیینچی 3 قولتوم یچسین. ېگېر ههکیکهتدهن ینهنسه, قۉی 3-سینی یچسین; ینهنمهسه 1 قولتوم یېتېر",
+      "propuesta": "کِم همّه نرسه‌گه ایشانیشی ممکن؟ او اویینچی 3 قولتوم ایچسین. بونگه هم ایشانسه اوچته‌سینی ایچسین؛ ایشانمه‌سه، 1 قولتوم."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 88,
+      "original": "کیم کۉپچیلیک جاییده مهستوربهتسییه قیلیشگه ېهتیمالی کۉپراق?",
+      "propuesta": "کِم خلق آلدیده استمناء قیلش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 89,
+      "original": "کیم ېنگ ییگی مهستوربهتسییه قیلیشگه ېهتیمالی کۉپراق?",
+      "propuesta": "کِم انگ کوپ استمناء قیلش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 90,
+      "original": "کیم وروشه-دهاه گاشولمهگه ېهتیمالی کۉپراق?",
+      "propuesta": "کِم جنجالگه قوشیلش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 91,
+      "original": "کیم بېیلېکیلېرینگ توغیلگهن گونونی یهتدهن چیکهرمهگه ېهتیمالی کۉپراق?",
+      "propuesta": "کِم باشقه‌لرنینگ توغیلگن کونینی اونوتش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 92,
+      "original": "کیم ۉز سایگولیسینینگ توغیلگهن گونونی یهتدهن چیکهرمهگه ېهتیمالی کۉپراق?",
+      "propuesta": "کِم شریکینی‌نگ توغیلگن کونینی اونوتش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 93,
+      "original": "کیم کېل بۉلیشگه ېهتیمالی کۉپراق?",
+      "propuesta": "کِم کَل بولیش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 94,
+      "original": "کیم یېرلیکسیز پورسهتده گولمېگې ېهتیمالی کۉپراق?",
+      "propuesta": "کِم نامناسب وقتده کولیش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 95,
+      "original": "کیم بیر ههفته الد تهنشهن هدهمینینگ یسمینی تهتویرااکه ېتدیرمېگې ېهتیمالی کۉپراق?",
+      "propuesta": "کِم بیر هفته‌دن آلدین تانیشگن آدم‌نینگ اسمینی تاتو قیلدیرش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 96,
+      "original": "کیم یېل چیکهریپ, سۉنگ ۉزیگه دېگیشلی دېلدیگینی هیتمهگه ېهتیمالی کۉپراق?",
+      "propuesta": "کِم ییل چقارِب اۉزینی انکار قیلش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 97,
+      "original": "کیم شو کون بیرینچی بۉلیب گیتمېگې ېهتیمالی کۉپراق?",
+      "propuesta": "کِم بوکچه انگ آلدین کِتیش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 98,
+      "original": "کیم اگوللیگه یاکی گیزلیگه هلنهن بۉلیشگه ېهتیمالی کۉپراق?",
+      "propuesta": "کِم فرزندلیکگه آلینگن بولیش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 99,
+      "original": "کیم باردېلینگ ایپ موشدېریسی بۉلیشگه ېهتیمالی کۉپراق?",
+      "propuesta": "کِم فاحشه‌خانه‌نینگ VIP مشتری‌سی بولیش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 100,
+      "original": "کیم ههممه نهرسهنی گازېگچیلیکدې سهکلهمهکچی بۉلیشگه ېهتیمالی کۉپراق?",
+      "propuesta": "کِم همه‌نی کنترل قیلش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 101,
+      "original": "کیم توسسهگ ېدیلمېگې ېهتیمالی کۉپراق?",
+      "propuesta": "کِم توقیف بولیش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 102,
+      "original": "کیم بیرینچی بۉلیب چهگه ېدینمېگې ېهتیمالی کۉپراق?",
+      "propuesta": "کِم انگ آلدین باله چا‌قه‌لی بولیش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 103,
+      "original": "کیم بیاېپهلیک قیلیشگه ېهتیمالی کۉپراق?",
+      "propuesta": "کِم وفاسز بولیش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 104,
+      "original": "کیم سایگولیسینینگ ههسهبینه یهشهمهگه ېهتیمالی کۉپراق?",
+      "propuesta": "کِم شریکینی‌نگ پولیگه یشه‌ش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 105,
+      "original": "کیم گهریپ بۉلیشگه ېهتیمالی کۉپراق?",
+      "propuesta": "کِم غریب بولیش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 106,
+      "original": "کیم اپوشدېن سۉنگ کېللېسینی سااوپ «کابره» ېتمېکدې وسسهت بۉلیشگه ېهتیمالی کۉپراق?",
+      "propuesta": "کِم اوپیش‌دن قاچیردیش‌نینگ اوستاسی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 107,
+      "original": "کیم سوگهر بهبی بۉلیشگه ېهتیمالی کۉپراق?",
+      "propuesta": "کِم شوگر بیبی بولیش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 108,
+      "original": "کیم سېکسدې بایون ېگیجی بۉلیشگه ېهتیمالی کۉپراق?",
+      "propuesta": "کِم سکس وقتی‌ده تابِع بولیش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 109,
+      "original": "کیم یهشیرینچه ېنگ غهلهتی ابسېسییهلهری بار ادهم بۉلیشی ېهتیمالی کۉپراق?",
+      "propuesta": "کِم یشیرینچه هر نرسه‌گه وسواسلی بولیش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 110,
+      "original": "کیم «سقوید گهمې»-دهن دیری چیکمهگه ېهتیمالی کۉپراق?",
+      "propuesta": "کِم «Squid Game»‌دن تیریك قالش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 111,
+      "original": "کیم باشقهلهر یامان توشسه-دې یجتیمایی مېدیهده سورهتی گایبېرمېگې ېهتیمالی کۉپراق?",
+      "propuesta": "کِم باشقه‌لر صورت‌ده یخشی چقگنمی دیب اویله‌مَی اجتماعی شبکه‌گه صورت قویش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 112,
+      "original": "کیم شو کېچه شو یېرده بالهنی وچون انه-هتهسیندهن کېیینچ ېشیتمېگې ېهتیمالی کۉپراق?",
+      "propuesta": "کِم بوکچه بو یرده بولگنی اوچون آته‌انسی‌دن جزا آلش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 113,
+      "original": "کیم ههبهره یککی ههفته سۉنگ جهواب بېرمېگې ېهتیمالی کۉپراق?",
+      "propuesta": "کِم بیر خبرگه اکّی هفته‌دن کِین جواب بیرش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 114,
+      "original": "سېن ونیتهزه گوجهکلهپ اتورهنینگده کیم کامېک قیلیشگه ېهتیمالی کۉپراق? ۉشه یهگشی ادهم یسلېسې ۉز ااوردینی باشقه بیریگه بېریپ بیلهر",
+      "propuesta": "توالت‌نی قچاقله‌ب اوتیرگنینگده کِم یاردم بیرشی ممکن؟ شو یخشی آدم خاهله‌سه اۉز قولتومینی باشقه بیریگه بیرسن"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 115,
+      "original": "کیمدې ېنگ کهتته دیلدا بۉلیشگه ېهتیمالی کۉپراق?",
+      "propuesta": "کِمده انگ کتّه دیلدو بولیش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 116,
+      "original": "کیم بیر بهره گیرمېکدېن تهقیقلهنگهن ېدیلېن بۉلیشگه ېهتیمالی کۉپراق?",
+      "propuesta": "کِم شب‌کلوب‌گه کیریش‌دن منع بولیش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 117,
+      "original": "کیم بیر گوندې ېنگ کۉپ نهوبهت سېکس قیلیشگه ېهتیمالی کۉپراق?",
+      "propuesta": "کِم بیر کون‌ده انگ کوپ مرضه سکس قیلش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 118,
+      "original": "کیمدې جینس تویی ېنگ کۉپ بۉلیشگه ېهتیمالی کۉپراق?",
+      "propuesta": "کِم‌نینگ جنسی عضوسی‌نینگ توکلری انگ کوپ بولیش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 119,
+      "original": "کیمدې ېنگ یهخشی ارقه بۉلیشگه ېهتیمالی کۉپراق?",
+      "propuesta": "کِمده انگ جذاب قومبه بار؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 120,
+      "original": "کیمنینگ اته-انهسی هکه-وکه یاکی اپه-سینگیل بۉلیشی ېهتیمالی کۉپراق?",
+      "propuesta": "کِم‌نینگ آته آنه‌سی بیر بیریگه اکه-سینگیل بولیش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 121,
+      "original": "کیمدې هیتدیم-سهز تهگهمی ېنگ یامان بۉلیشگه ېهتیمالی کۉپراق?",
+      "propuesta": "کِم‌ده موسیقی ذوقی انگ یامان بولیش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 122,
+      "original": "کیمدې جینسیی دیسفونکسییه پرابلېمهسی بۉلیشگه ېهتیمالی کۉپراق?",
+      "propuesta": "کِم‌ده جنسی عملکرد مشکلی بولیش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 123,
+      "original": "کیم ۉزیگه چېکیجی ېمهس بیری بیلهن سېکس قیلیشگه ېهتیمالی کۉپراق?",
+      "propuesta": "کِم بدرنگ آدم بیلن سکس قیلش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 124,
+      "original": "کیم بههه یاکهرلهندیرمهک وچون موگهللیم بیلهن سېکس قیلیشگه ېهتیمالی کۉپراق?",
+      "propuesta": "کِم یخشی نمره آلیش اوچون معلم بیلن سکس قیلش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 125,
+      "original": "کیمده رېجهلهشتیریلمهگهن هامیلهدارلیک بۉلیشی یاکی بیراونی رېجهسیز هامیلهدار قیلیب قۉییشی ېهتیمالی کۉپراق?",
+      "propuesta": "کِم خواهیشسز حامله بولش یا بیری‌نی بی‌اختیار حامله قیلش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 126,
+      "original": "کیمینگ ۉز رېهلیتی-شاوسی بۉلیشگه ېهتیمالی کۉپراق?",
+      "propuesta": "کِم‌نینگ اۉز ریالیتی شوسی بولیش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 127,
+      "original": "کیم سېوگیلیسی بیلهن بیرینچی هیریلیشمهگه ېهتیمالی کۉپراق?",
+      "propuesta": "کِم شریکینی انگ آلدین تشلب کِتیش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 128,
+      "original": "کیم شو کېچه گوسوپ گوتهرمهگه ېهتیمالی کۉپراق?",
+      "propuesta": "کِم بوکچه قوسب کچه‌نی ختم قیلش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 129,
+      "original": "کیم ویهگره ولهنمهگه ېهتیمالی کۉپراق?",
+      "propuesta": "کِم ویاگره ایچش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 130,
+      "original": "کیم فېرمهده یشلېمېگې ېهتیمالی کۉپراق?",
+      "propuesta": "کِم فرمه‌ده ایشله‌ش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 131,
+      "original": "کیم تونگی کلوبگه باریب, ومومهن رهقسگه توشمهسلیگی ېهتیمالی کۉپراق?",
+      "propuesta": "کِم کلوبگه باریب هیچ رقص قیلمسلیگی احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 132,
+      "original": "کیم ېنگ کۉپ پارنا گارمېگې ېهتیمالی کۉپراق?",
+      "propuesta": "کِم انگ کوپ پورنو کورش احتمالی کوپ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 133,
+      "original": "کیم الدینگی سایگولیسینې دالهنمهگه ېهتیمالی کۉپراق?",
+      "propuesta": "کِم اولدینگی شریکینه قیتش احتمالی کوپ؟"
     }
   ],
   "siguiente": [
     "non_ios",
-    "quienMasProbableFrases",
+    "preferencias",
     0
   ]
 }
