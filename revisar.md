@@ -322,6 +322,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           22
         ]
+      ],
+      "challenges123": [
+        [
+          0,
+          413
+        ]
       ]
     }
   },
@@ -4077,11 +4083,529 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 11,
       "original": "輪流講桌游",
       "propuesta": "輪流講桌上遊戲"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 13,
+      "original": "講出3個已經進過你呢張小嘴入面嘅巨大嘢",
+      "propuesta": "講出3樣已經塞過入你個小嘴度嘅超大嘢"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 17,
+      "original": "講出3樣比社交平台嘅免費手機抽獎仲假嘅嘢",
+      "propuesta": "講出3樣比 IG 或小紅書免費送手機嘅抽獎仲假嘅嘢"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 29,
+      "original": "講出3件第一次好難一次成功嘅事",
+      "propuesta": "講出3樣好難第一次就塞得入嘅嘢"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 30,
+      "original": "講出3樣吐出嚟比吞下去更好嘅嘢",
+      "propuesta": "講出3樣最好吐出嚟嘅嘢"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 33,
+      "original": "講出3件喺宗教儀式或禮拜場所絕對唔應該做嘅事",
+      "propuesta": "講出3件喺教堂或者廟宇入面除咗祈禱之外可以做嘅事"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 43,
+      "original": "講出3件可可以令你坐牢嘅事",
+      "propuesta": "講出3件可能會令你坐監嘅事"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 56,
+      "original": "講出3句搭嘅士或者網約車同喺床上都講得通嘅講嘢",
+      "propuesta": "講出3句搭的士或者網約車同喺床上都講得通嘅說話"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 67,
+      "original": "講出3個唔覆上一條微信訊息嘅藉口",
+      "propuesta": "講出3個唔覆上一條 WhatsApp 或微信訊息嘅藉口"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 84,
+      "original": "講出3種令昨晚約炮嘅人快啲走你家嘅方法",
+      "propuesta": "講出3種令噚晚識嗰個人快啲離開你屋企嘅方法"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 97,
+      "original": "講出侍應端飲料嚟時可能講嘅3句話",
+      "propuesta": "講出3句溝仔溝女高手成日講嘅搭訕說話"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 104,
+      "original": "講出3個你吐過嘅地方",
+      "propuesta": "講出3個你嘔過嘅地方"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 105,
+      "original": "講出今晚你打算將私處放入去嘅3個地方",
+      "propuesta": "講出今晚你打算將條J插入去嘅3個地方"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 107,
+      "original": "講出3種口交技巧",
+      "propuesta": "講出3種幫人含J嘅方法"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 112,
+      "original": "講出上廁所時3個好爽嘅時刻",
+      "propuesta": "講出3個喺廁所入面好爽嘅時刻"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 115,
+      "original": "講出3個你會令約會對象買單嘅時刻",
+      "propuesta": "講出3次你由約會對象埋單嘅經歷"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 116,
+      "original": "講出3個絕對唔可以叫錯名字嘅時刻",
+      "propuesta": "講出3個絕對唔可以叫錯名嘅時刻"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 119,
+      "original": "講出3件我哋細個嗰陣都做過、而家想起嚟超丟臉嘅事",
+      "propuesta": "講出3件我哋細個嗰陣都做過、而家諗返都覺得瘀嘅事"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 124,
+      "original": "講出3個同自己奶奶參加群交嘅理由",
+      "propuesta": "講出3個同自己嫲嫲一齊參加群交嘅理由"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 142,
+      "original": "講出3個將大便拉喺自己手上嘅理由",
+      "propuesta": "講出3個屙屎落自己隻手度嘅理由"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 143,
+      "original": "講出3個只著丁字褲去參加宗教儀式嘅理由",
+      "propuesta": "講出3個著住丁字褲去教堂或者廟宇嘅理由"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 144,
+      "original": "講出3個下次用 Tantan 約會仲要帶牛油嘅理由",
+      "propuesta": "講出3個下次 Tinder 或探探約會帶埋牛油嘅理由"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 145,
+      "original": "講出3個將陰莖伸進巧克力噴泉嘅理由",
+      "propuesta": "講出3個將條J伸入朱古力噴泉嘅理由"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 146,
+      "original": "講出3個刪走同前任合照嘅理由",
+      "propuesta": "講出3個唔刪走同前任合照嘅理由"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 148,
+      "original": "講出3個將社交平台限時動態隱藏畀某個人睇嘅理由",
+      "propuesta": "講出3個唔畀某個人睇你 IG story 或朋友圈嘅理由"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 150,
+      "original": "講出3個開付費成人內容平台帳號嘅理由",
+      "propuesta": "講出3個開 OnlyFans 或同類收費成人內容帳號嘅理由"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 152,
+      "original": "講出3個你左邊玩家開付費成人內容平台帳號一定好有潛力嘅理由",
+      "propuesta": "講出3個你左邊玩家開 OnlyFans 或同類收費成人內容帳號一定好有潛力嘅理由"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "講出3個會令你突然「轉軚」嘅理由",
+      "propuesta": "講出3個會令你同同性拍拖嘅理由"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 157,
+      "original": "講出畀抓到出軌時嘅3種反應",
+      "propuesta": "講出3個畀人捉到出軌時嘅反應"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 158,
+      "original": "講出啱啱識一個人嗰陣會令你心入面響起警鐘嘅3個警號",
+      "propuesta": "講出啱啱識一個人嗰陣嘅3個 red flag"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 160,
+      "original": "講出侍應問「要飲咩？」時你會畀嘅3個答",
+      "propuesta": "講出酒保問「飲咩？」時你會畀嘅3個答案"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 176,
+      "original": "講出胸小嘅3個好處",
+      "propuesta": "講出胸細嘅3個好處"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 182,
+      "original": "用3種方式接下去：前幾天我去參加家庭聚會，係為咗……",
+      "propuesta": "用3種方式接下去：前幾日我去教堂或者廟宇，係為咗……"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 187,
+      "original": "兩秒就結束後，講出3個藉口",
+      "propuesta": "兩秒就射咗之後，講出3個藉口"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 194,
+      "original": "講出3個使用加密通訊 App 嘅理由",
+      "propuesta": "講出3個用 Telegram 或微信聯絡嘅理由"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 201,
+      "original": "講出3個喺養老院裸體走嚟走去嘅理由",
+      "propuesta": "講出3個喺老人院赤裸裸周圍行嘅理由"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 207,
+      "original": "講出陰莖可能會痛嘅3個原因",
+      "propuesta": "講出條J可能會痛嘅3個原因"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 209,
+      "original": "講出3個交一些長得唔好睇嘅朋友嘅理由",
+      "propuesta": "講出3個同樣衰嘅人做朋友嘅理由"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 211,
+      "original": "講出3個喺電梯入面留紙條嘅理由",
+      "propuesta": "講出3個喺𨋢入面留紙仔嘅理由"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 216,
+      "original": "講出3個將侍應帶返屋企嘅理由",
+      "propuesta": "講出3個帶酒保返屋企嘅理由"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 219,
+      "original": "講出3個唔好細路嘅理由",
+      "propuesta": "講出3個唔生仔女嘅理由"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 225,
+      "original": "講出3個同一對父子都上床嘅理由（但聖靈唔計）",
+      "propuesta": "講出3個同一對父子都上床嘅理由"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 227,
+      "original": "如果另一半送你一個穿戴式假陽具，講出3種反應",
+      "propuesta": "如果另一半送你一個 strap-on，講出3種反應"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 228,
+      "original": "講出3個真係會令你去健身房嘅理由",
+      "propuesta": "講出3個真係會令你去 gym 嘅理由"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 232,
+      "original": "講出3件你大便時會想嘅事",
+      "propuesta": "講出3件你屙屎時會諗嘅事"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 248,
+      "original": "講出3件大便時可以做嘅事",
+      "propuesta": "講出3件屙屎時可以做嘅事"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 253,
+      "original": "講出3件機器人比你另一半做得更好嘅事",
+      "propuesta": "講出3件機械人比你另一半做得更好嘅事"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 257,
+      "original": "講出3種將人趕出你家嘅方法",
+      "propuesta": "講出3種趕人出你屋企嘅方法"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 260,
+      "original": "講出3句你奶奶總會講嘅話",
+      "propuesta": "講出3句你嫲嫲或者婆婆成日講嘅話"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 267,
+      "original": "講出講出軌後3種報復方法",
+      "propuesta": "講出畀人出軌之後3種報復方法"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 271,
+      "original": "講出3個好像party 咖或夜店咖嘅典型名字",
+      "propuesta": "講出3個典型蒲友嘅名"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 280,
+      "original": "講出3個唔將另一半同細路設成手機壁紙嘅理由",
+      "propuesta": "講出3個唔將另一半同仔女設成手機桌布嘅理由"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 285,
+      "original": "講出3個跡象，講明同你傾偈嘅人想同你上床",
+      "propuesta": "講出3個跡象，證明同你傾偈嗰個人想同你上床"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 291,
+      "original": "講出鼻子好大嘅3個好處",
+      "propuesta": "講出個鼻好大嘅3個好處"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 295,
+      "original": "列出你塞進嘴入面過嘅3個最大嘢",
+      "propuesta": "列出你食過嘅3樣最大嘅嘢"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 300,
+      "original": "想象3種喺工作上搞砸到極致嘅方法",
+      "propuesta": "諗出3種喺返工嗰陣搞到一鑊粥嘅方法"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 304,
+      "original": "用3種唔同語言叫人哋滾蛋",
+      "propuesta": "用3種唔同語言叫人哋收皮"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 312,
+      "original": "講出3種比電梯入面冇人講嘢仲尷尬嘅場面",
+      "propuesta": "講出3種比𨋢入面冇人出聲仲尷尬嘅場面"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 314,
+      "original": "講出3樣比肥皂劇結局仲好猜嘅嘢",
+      "propuesta": "講出3樣比連續劇大結局仲易估嘅嘢"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 319,
+      "original": "講出3個可以將自己整濕嘅地方",
+      "propuesta": "講出3個可以濕下條J嘅地方"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 325,
+      "original": "講出3個一睇到就令你想吐嘅人",
+      "propuesta": "講出3個一見到就令你想嘔嘅人"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 333,
+      "original": "畀自己嘅胸部取3個花名",
+      "propuesta": "幫自己對胸改3個花名"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 334,
+      "original": "講出黃金浴嘅3個好處",
+      "propuesta": "講出3個黃金浴（淋尿）嘅好處"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 343,
+      "original": "講出發現自己講出軌後會做嘅3件事",
+      "propuesta": "講出發現自己畀人戴綠帽後會做嘅3件事"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 344,
+      "original": "講出如果你變成另一個性別會做嘅3件事",
+      "propuesta": "講出如果你變成異性會做嘅3件事"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 358,
+      "original": "講出3個你奶奶聽唔識嘅流行講法",
+      "propuesta": "講出3個你嫲嫲或者婆婆聽唔明嘅潮語"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 371,
+      "original": "講出3個你可能會感染 COVID-19 嘅原因",
+      "propuesta": "講出3個你甘願中 COVID-19 嘅理由"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 376,
+      "original": "講出3個經常出而家你夢入面嘅人",
+      "propuesta": "講出3個成日出現喺你夢入面嘅人"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 380,
+      "original": "講出3個做愛時唔除襪子嘅理由",
+      "propuesta": "講出3個做愛時唔除襪嘅理由"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 392,
+      "original": "講出3個跡象講明佢嘅陰莖好小",
+      "propuesta": "講出3個跡象話畀你知佢條J好細"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 393,
+      "original": "講出3個跡象講明佢嘅陰莖好大",
+      "propuesta": "講出3個跡象話畀你知佢條J超大"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 396,
+      "original": "講出3種你嘅車絕對唔可以拋錨嘅情況",
+      "propuesta": "講出3種你架車絕對唔可以死火嘅情況"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 402,
+      "original": "講出3個坐過牢嘅名人",
+      "propuesta": "講出3個坐過監嘅名人"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 408,
+      "original": "講出你覺得最糟糕嘅3個星座",
+      "propuesta": "講出你覺得最差嘅3個星座"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "challenges123",
+      "indice": 413,
+      "original": "你受邀去參加聚會，一定要帶3樣英文名稱嘅首字母同你嘅英文名或姓名拼音首字母相同嘅嘢。你會帶咩？",
+      "propuesta": "有人邀請你去 party，你要帶3樣英文名嘅頭一個字母同你自己個名嘅英文或拼音一樣嘅嘢。你會帶咩？"
     }
   ],
   "siguiente": [
     "non_ios",
-    "challenges123",
+    "quienMasProbableFrases",
     0
   ]
 }
