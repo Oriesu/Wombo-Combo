@@ -310,6 +310,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           32
         ]
+      ],
+      "frikiQuestions": [
+        [
+          0,
+          22
+        ]
       ]
     }
   },
@@ -17862,11 +17868,172 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 32,
       "original": "ۉیین دوامی‌ده ایکی مرته باشقه ۉیینچیگه ۉز تهبشیریغینگنی بجهرتیریشینگ ممکن. بیر مرته باشقه ۉیینچینینگ تهبشیریغینی بجهریشینگ کېرک. ۉیین توگگنچه بونی قیلمهسنگ، اولر سېندن ۉچ آلیشلری ممکن",
       "propuesta": "اویین‌ده 2 مرتبه باشقه اویینچی‌گه اۉز شرطینگنی بجرته آله‌سن. بیر مرتبه باشقه اویینچی‌نینگ شرطینی بجریشینگ شرط. اویین توگه‌گونچه شو واجب شرطنی بجرمه‌سنگ، باشقه اویینچیلر سېندن اۉچ آلشی ممکن."
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "frikiQuestions",
+      "indice": 0,
+      "original": "نهوبهت بیلهن هنیمې هتلهرینی هیتینگ",
+      "propuesta": "نوبت بیلن انیمه‌لرنی آیتینگ"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "frikiQuestions",
+      "indice": 1,
+      "original": "نهوبهت بیلهن یېاراپهنینگ پهیتهگتلهرینی هیتینگ",
+      "propuesta": "نوبت بیلن اروپا پایتختلرینی آیتینگ"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "frikiQuestions",
+      "indice": 2,
+      "original": "نهوبهت بیلهن هفغان نهههرلهرینی هیتینگ",
+      "propuesta": "نوبت بیلن افغانستان‌نینگ ملی طعاملرینی آیتینگ"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "frikiQuestions",
+      "indice": 3,
+      "original": "نهوبهت بیلهن دیکتهتارلهرینگ هتلهرینی هیتینگ",
+      "propuesta": "نوبت بیلن دیکتاتورلرنی آیتینگ"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "frikiQuestions",
+      "indice": 4,
+      "original": "نهوبهت بیلهن مهستلیکنینگ یاکی ههنگااېرینگ تېسیرلېرینی هیتینگ",
+      "propuesta": "نوبت بیلن مستلیک یا شراب اثرلرینی آیتینگ"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "frikiQuestions",
+      "indice": 5,
+      "original": "نهوبهت بیلهن مهههبهت شیگهرلهرینی هیتینگ",
+      "propuesta": "نوبت بیلن مشهور اعلان شعارلرینی آیتینگ"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "frikiQuestions",
+      "indice": 6,
+      "original": "نهوبهت بیلهن گوش گارنوشلېرینی هیتینگ",
+      "propuesta": "نوبت بیلن قوشلر تورلرینی آیتینگ"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "frikiQuestions",
+      "indice": 7,
+      "original": "نهوبهت بیلهن دوشوشیگی یهتیرمهک وچون بهههنهلهری هیتینگ",
+      "propuesta": "نوبت بیلن بیرگه بیر جایگه باریشنی بیکار قیلیش اوچون بهانه‌لر آیتینگ"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "frikiQuestions",
+      "indice": 8,
+      "original": "نهوبهت بیلهن هفغان فیلملېریندېن یاکی سېریهللهریندهن مهشهور سازلېری هیتینگ",
+      "propuesta": "نوبت بیلن افغان سریاللریدن مشهور گپلر آیتینگ"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "frikiQuestions",
+      "indice": 9,
+      "original": "نهوبهت بیلهن هفغان فوتبالچیلهرینینگ هتلهرینی هیتینگ",
+      "propuesta": "نوبت بیلن افغان فوتبالچیلرینی آیتینگ"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "frikiQuestions",
+      "indice": 10,
+      "original": "نهوبهت بیلهن سهز گورهللهرینی هیتینگ",
+      "propuesta": "نوبت بیلن موسیقی اسبابلرینی آیتینگ"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "frikiQuestions",
+      "indice": 11,
+      "original": "نهوبهت بیلهن ستال ایونلهرینی هیتینگ",
+      "propuesta": "نوبت بیلن میز اویینلرینی آیتینگ"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "frikiQuestions",
+      "indice": 12,
+      "original": "نهوبهت بیلهن هلکاگال مهرکهلهرینی هیتینگ",
+      "propuesta": "نوبت بیلن الکوللی ایچیملیک مارکه‌لرینی آیتینگ"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "frikiQuestions",
+      "indice": 13,
+      "original": "نهوبهت بیلهن یاتاقده ولهنیپ بۉلهدیگهن زهتلهری هیتینگ",
+      "propuesta": "نوبت بیلن یتاق‌ده ایشلتیله‌دیگن نرسه‌لرنی آیتینگ"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "frikiQuestions",
+      "indice": 14,
+      "original": "نهوبهت بیلهن گونارته همېریکهنینگ یورتلهرینی هیتینگ",
+      "propuesta": "نوبت بیلن جنوبی امریکا مملکتلرینی آیتینگ"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "frikiQuestions",
+      "indice": 15,
+      "original": "نهوبهت بیلهن یورتلهری ېلیپبیی تېرتیبیندې هیتینگ",
+      "propuesta": "نوبت بیلن مملکتلرنی الفبا ترتیبی‌ده آیتینگ"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "frikiQuestions",
+      "indice": 16,
+      "original": "نهوبهت بیلهن سیمپسانلهر گههریمهنلهرینی هیتینگ",
+      "propuesta": "نوبت بیلن «سیمپسونلر» قهرمانلرینی آیتینگ"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "frikiQuestions",
+      "indice": 17,
+      "original": "نهوبهت بیلهن هزییهنینگ هدهتی نهههرلهرینی هیتینگ",
+      "propuesta": "نوبت بیلن آسیا ملی طعاملرینی آیتینگ"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "frikiQuestions",
+      "indice": 18,
+      "original": "نهوبهت بیلهن کهمهسوتره پازهلهرینی هیتینگ",
+      "propuesta": "نوبت بیلن کاماسوترا پوزه‌لرینی آیتینگ"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "frikiQuestions",
+      "indice": 19,
+      "original": "نهوبهت بیلهن ایدېاایون سېرییهلهرینی هیتینگ",
+      "propuesta": "نوبتمه‌نوبت ویدیو اویین سریه‌لرینی آیتینگلر"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "frikiQuestions",
+      "indice": 20,
+      "original": "نهوبهت بیلهن «یچمېک» سازونینگ سینانیملېرینی یاکی دېگیشلی هنگلهتمهلهری هیتینگ",
+      "propuesta": "نوبت بیلن «ایچمک» سۉزینینگ مترادفلرینی آیتینگ (عبارتلر هم بولدی)"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "frikiQuestions",
+      "indice": 21,
+      "original": "نهوبهت بیلهن سوپېرگههریمهنلهرینگ هتلهرینی هیتینگ",
+      "propuesta": "نوبت بیلن سوپر قهرمانلرنی آیتینگ"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_AF.json",
+      "lista": "frikiQuestions",
+      "indice": 22,
+      "original": "نهوبهت بیلهن فیلملېردېکی یامان گههریمهنلهرینگ هتلهرینی هیتینگ",
+      "propuesta": "نوبت بیلن فیلم‌لردگی یامان قهرمانلرنی آیتینگ"
     }
   ],
   "siguiente": [
     "non_ios",
-    "frikiQuestions",
+    "challenges123",
     0
   ]
 }
