@@ -358,6 +358,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           128
         ]
+      ],
+      "beber": [
+        [
+          0,
+          87
+        ]
       ]
     }
   },
@@ -22005,11 +22011,431 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 128,
       "original": "Valar Drinkghulis: Faen baenz song team, ndwn doiqnaj. Relay race gwn gyahaeuj cup. Team gyaeuj ndeu gyahaeuj baenz game",
       "propuesta": "Valar Drinkghulis: Faen baenz song duivuj, ndwn doiqnaj. Ciuh boux doxhoengx gwn daengx boi. Duivuj daih'it gwn liux hingz youzgiq."
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "beber",
+      "indice": 0,
+      "original": "---- caeuq mwngz guh bottle flip. Boux gyaeuj ndaej hawj boux dangj gwn",
+      "propuesta": "---- caeuq mwngz boz aen bingz hawj de roengz ndwn. Boux ndaej daih'it hawj bouxwnq gwn."
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "beber",
+      "indice": 2,
+      "original": "Gwn #### ca; boux baihgvaz gwn noix ca ndeu, raenlaeng baenzneix daengz 0",
+      "propuesta": "Gwn #### bak; boux baihgvaz gwn noix bak ndeu, raenlaeng baenzneix daengz 0"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "beber",
+      "indice": 3,
+      "original": "Gwn 2 ca daj aen buj mbouj dwg mwngz",
+      "propuesta": "Gwn 2 bak daj aen buj mbouj dwg mwngz"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "beber",
+      "indice": 4,
+      "original": "Danghnaeuz mwngz nyinhnaeuz boux ndeu gizneix mingzcoh vaih daih, gwn 3 ca",
+      "propuesta": "Danghnaeuz mwngz nyinhnaeuz boux ndeu gizneix mingzcoh vaih daih, gwn 3 bak"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "beber",
+      "indice": 5,
+      "original": "Gwn 6 ca; boux baihswix gwn noix ca ndeu, boux baihswix de youh noix ndeu, baenzneix daengz 0",
+      "propuesta": "Gwn 6 bak; boux baihswix gwn noix bak ndeu, boux baihswix de youh noix ndeu, baenzneix daengz 0"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "beber",
+      "indice": 6,
+      "original": "Boux ceiq addiction dinhvah gwn",
+      "propuesta": "Boux ceiq gyaez yungh dienhvah mbouj dingz gwn."
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "beber",
+      "indice": 8,
+      "original": "Boux ceiq daemq gwn, hawj bonjfaenh bienq baenz perfume",
+      "propuesta": "Boux ceiq daemq gwn, hawj bonjfaenh baenz raemxhom."
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "beber",
+      "indice": 9,
+      "original": "Boux ceiq competitive gwn",
+      "propuesta": "Boux ceiq siengj hingz gwn."
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "beber",
+      "indice": 15,
+      "original": "Boux ceiq gik raen sex gwn",
+      "propuesta": "Boux ceiq siengj doxej gwn."
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "beber",
+      "indice": 16,
+      "original": "Boux break-up ceiq moq gwn",
+      "propuesta": "Boux liz doiqceij ceiq moq gwn."
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "beber",
+      "indice": 17,
+      "original": "Boux music taste ceiq vaih gwn",
+      "propuesta": "Boux senj fwen vaih ceiq gwn."
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "beber",
+      "indice": 19,
+      "original": "Boux ciengz gangj «5 min cij daengz» gwn",
+      "propuesta": "Boux ciengz gangj «5 faen cung cij daengz» gwn."
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "beber",
+      "indice": 20,
+      "original": "Boux gij plan maz cungj goj gwn",
+      "propuesta": "Boux gij anqbaih maz cungj goj gwn."
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "beber",
+      "indice": 21,
+      "original": "Boux music taste ceiq ndei gwn",
+      "propuesta": "Boux senj fwen ndei ceiq gwn."
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "beber",
+      "indice": 22,
+      "original": "Boux birthday ceiq rae gwn",
+      "propuesta": "Boux sengngoenz ceiq gyawj gwn."
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "beber",
+      "indice": 23,
+      "original": "Boux ceiqlaeng cup boux mbouj dwg doiqgvan gwn",
+      "propuesta": "Boux ceiqlaeng homq boux mbouj dwg doiqceij gwn."
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "beber",
+      "indice": 24,
+      "original": "Boux ceiqlaeng cawx condom gwn",
+      "propuesta": "Boux ceiqlaeng cawx aen baujsenjdom gwn."
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "beber",
+      "indice": 25,
+      "original": "Boux ceiqlaeng fat text gwn",
+      "propuesta": "Boux ceiqlaeng fat saehsing gwn."
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "beber",
+      "indice": 26,
+      "original": "Boux ceiqlaeng sex ndaw ci gwn",
+      "propuesta": "Boux ceiqlaeng ndaw ci doxej gwn."
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "beber",
+      "indice": 28,
+      "original": "Boux ceiqlaeng three-way kiss gwn",
+      "propuesta": "Boux ceiqlaeng sam boux doxcup gwn."
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "beber",
+      "indice": 29,
+      "original": "Boux ceiq drunken gwn",
+      "propuesta": "Boux maeu ceiq gwn."
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "beber",
+      "indice": 30,
+      "original": "Boux ceiq noix drunken gwn",
+      "propuesta": "Boux maeu noix ceiq gwn."
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "beber",
+      "indice": 31,
+      "original": "Vih moix notification caengz doeg gwn ca ndeu",
+      "propuesta": "Moix geiq saehsing caengz doeg gwnz dienhvah gwn 1 bak."
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "beber",
+      "indice": 33,
+      "original": "Boux lig ceiq lai gwn",
+      "propuesta": "Boux ceiq rox raemxsim hawj vunz gyaez gwn."
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "beber",
+      "indice": 34,
+      "original": "Boux daenj socks bak gwn",
+      "propuesta": "Boux daenj mued ga bak gwn."
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "beber",
+      "indice": 35,
+      "original": "Boux daenj flip-flop gwn",
+      "propuesta": "Boux daenj haiz dep gwn."
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "beber",
+      "indice": 36,
+      "original": "Boux outfit price ceiq lai gwn",
+      "propuesta": "Boux daenj buh vaq miz gyacienz sang ceiq gwn."
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "beber",
+      "indice": 37,
+      "original": "Boux naenghndaw ceiq cutre gwn",
+      "propuesta": "Boux buh vaq ndaw vaih ceiq gwn."
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "beber",
+      "indice": 38,
+      "original": "Boux naenghndaw ceiq sexy gwn",
+      "propuesta": "Boux buh vaq ndaw daezraemx ceiq gwn."
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "beber",
+      "indice": 39,
+      "original": "Boux gyae ceiq mbouj sex gwn",
+      "propuesta": "Boux gyae ceiq mbouj doxej gwn."
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "beber",
+      "indice": 41,
+      "original": "Boux ticklish ceiq gwn",
+      "propuesta": "Boux ceiq lau soh gwn."
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "beber",
+      "indice": 43,
+      "original": "Boux bak sexy ceiq gwn",
+      "propuesta": "Boux miz bak daezraemx ceiq gwn."
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "beber",
+      "indice": 46,
+      "original": "Boux ex yawj vaih ceiq gwn",
+      "propuesta": "Boux miz doiqceij gaeuq yawj vaih ceiq gwn."
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "beber",
+      "indice": 48,
+      "original": "Boux gyaez football gwn",
+      "propuesta": "Boux gyaez daenj giuz ga gwn."
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "beber",
+      "indice": 49,
+      "original": "Smokers drink",
+      "propuesta": "Boux cug ien gwn."
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "beber",
+      "indice": 50,
+      "original": "Gymbro gyahaeuj gwn",
+      "propuesta": "Boux siengj byaij yunghdoengh moix ngoenz gwn."
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "beber",
+      "indice": 51,
+      "original": "Boux siengj sex cawj neix gwn; danghnaeuz nyinhnaeuz ndaej, gwn 2 ca",
+      "propuesta": "Boux siengj doxej haemh neix gwn; danghnaeuz nyinhnaeuz ndaej, gwn 2 bak."
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "beber",
+      "indice": 52,
+      "original": "Pisces drink",
+      "propuesta": "Boux seng ndaw singhcoh song bya gwn."
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "beber",
+      "indice": 55,
+      "original": "Boux miz beard lawz cungj gwn",
+      "propuesta": "Boux miz daek bak gwn."
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "beber",
+      "indice": 56,
+      "original": "Boux miz driving licence gwn",
+      "propuesta": "Boux miz cingciq hoi ci gwn."
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "beber",
+      "indice": 57,
+      "original": "Boux sam curl gwn",
+      "propuesta": "Boux sam guenj gwn."
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "beber",
+      "indice": 59,
+      "original": "Anyone with a cracked or scratched phone screen drinks",
+      "propuesta": "Boux bingzmuq dienhvah miz roih roxnaeuz baenz gwn."
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "beber",
+      "indice": 60,
+      "original": "Boux miz pet gwn",
+      "propuesta": "Boux ciengx duz doengh gwn."
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "beber",
+      "indice": 61,
+      "original": "Boux miz piercing gwn",
+      "propuesta": "Boux miz loengz ndang daenj vangq gwn."
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "beber",
+      "indice": 62,
+      "original": "Boux miz tattoo gwn",
+      "propuesta": "Boux miz roih veh gwnz naeng gwn."
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "beber",
+      "indice": 63,
+      "original": "Single people drink",
+      "propuesta": "Boux caengz miz doiqceij gwn."
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "beber",
+      "indice": 64,
+      "original": "Boux caengz miz long-distance relationship gwn",
+      "propuesta": "Boux gyaez doiqceij youq dieg gyae gvaq gwn."
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "beber",
+      "indice": 65,
+      "original": "Boux miz lai gvaq 3 tattoo gwn",
+      "propuesta": "Boux miz lai gvaq 3 roih veh gwnz naeng gwn."
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "beber",
+      "indice": 72,
+      "original": "Sojmiz toast vih gyoengq raeuz hoiz youq ndei",
+      "propuesta": "Sojmiz dawz boi gwn vih gyoengq raeuz doxcomz ndei."
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "beber",
+      "indice": 73,
+      "original": "Turn laeng boux siu caeuq boux hawj vunz siu gyahaeuj gwn",
+      "propuesta": "Daengz ciuh laeng, boux siu caeuq boux hawj vunz siu cungj gwn."
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "beber",
+      "indice": 74,
+      "original": "Laj ga dwg feiz lava! Boux ceiqlaeng hwnj dieg sang aeu gwn gyahaeuj aen buj",
+      "propuesta": "Laj ga dwg raemx feiz! Boux ceiqlaeng hwnj dieg sang aeu gwn daengx boi."
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "beber",
+      "indice": 76,
+      "original": "Boux miz nanz lai gvaq 80kg gwn gyahaeuj drink",
+      "propuesta": "Boux ndang naek lai gvaq 80 kg gwn daengx boi."
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "beber",
+      "indice": 77,
+      "original": "Boux miz nanz noix gvaq 70kg gwn",
+      "propuesta": "Boux ndang naek noix gvaq 70 kg gwn."
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "beber",
+      "indice": 78,
+      "original": "Boux miz doiqgvan gwn",
+      "propuesta": "Boux miz doiqceij gwn."
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "beber",
+      "indice": 79,
+      "original": "Boux skin light gwn",
+      "propuesta": "Boux naeng bak gwn."
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "beber",
+      "indice": 81,
+      "original": "Gangj surname sojmiz player. Meiz loek ndeu gwn ca ndeu",
+      "propuesta": "Gangj singq sojmiz boux cawz youzgiq. Moix loek gwn 1 bak."
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "beber",
+      "indice": 83,
+      "original": "Boux daenj high heels gwn",
+      "propuesta": "Boux daenj haiz coenq ga sang gwn."
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "beber",
+      "indice": 84,
+      "original": "Danghnaeuz daenj watch, gwn",
+      "propuesta": "Danghnaeuz daenj biuj fwngz, gwn."
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "beber",
+      "indice": 85,
+      "original": "Danghnaeuz miz ring, gwn",
+      "propuesta": "Danghnaeuz miz vangq fwngz, gwn."
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "beber",
+      "indice": 87,
+      "original": "Sojmiz player gwn geij ca doengz lumj round gaxgonq de gwn",
+      "propuesta": "Sojmiz boux cawz youzgiq gwn geij bak doengz lumj loen gaxgonq de gwn"
     }
   ],
   "siguiente": [
     "non_ios",
-    "beber",
+    "yoNuncaFrases",
     0
   ]
 }
