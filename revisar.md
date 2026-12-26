@@ -272,7 +272,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "verdades": [
         [
           0,
-          119
+          177
         ]
       ]
     },
@@ -1174,12 +1174,89 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 118,
       "original": "Aka-uka yoki opa-singlingning jufti seni ilintirmoqchi bo‘lsa nima qilarding?",
       "propuesta": "Aka-ukang yoki opa-singlingning jufti senga gap otmoqchi bo‘lsa, nima qilarding?"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "verdades",
+      "indice": 120,
+      "original": "Eng katta siringni aytib yuborish bilan shantaj qilib, 150 million so‘m talab qilishsa nima qilarding?",
+      "propuesta": "Eng katta siringni oshkor qilamiz deb 60 million so‘m talab qilishsa, nima qilarding?"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "verdades",
+      "indice": 124,
+      "original": "100 kishi oldida striptiz qilish uchun 75 million so‘m taklif qilishsa nima qilarding?",
+      "propuesta": "100 kishi oldida striptiz qilish uchun 30 million so‘m taklif qilishsa nima qilarding?"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "verdades",
+      "indice": 130,
+      "original": "Tanangning qaysi qismi seni eng ko‘p qo‘zg‘atadi?",
+      "propuesta": "Tananing qaysi qismi seni eng ko‘p qo‘zg‘atadi?"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "verdades",
+      "indice": 142,
+      "original": "1 million dollar uchun jufting bilan ajrasharmiding?",
+      "propuesta": "6 milliard so‘m uchun jufting bilan ajrasharmiding?"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "verdades",
+      "indice": 143,
+      "original": "Eng yaxshi tana kimda deb o‘ylasang, o‘sha o‘yinchini ko‘rsat",
+      "propuesta": "Tanasi eng kelishgan deb o‘ylagan o‘yinchini ko‘rsat"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "verdades",
+      "indice": 151,
+      "original": "Ex’ing porno suratga olsa, ko‘rarmiding?",
+      "propuesta": "Sobiq sevgiling porno suratga olsa, ko‘rarmiding?"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "verdades",
+      "indice": 159,
+      "original": "O‘pishib yoki yaqinlashib yurgan har bir odaming uchun 10 000 so‘m olsang, hozir nima sotib ola olarding?",
+      "propuesta": "Til qo‘shib o‘pishgan har bir odaming uchun 6 000 so‘m olsang, hozir nima sotib olarding?"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "verdades",
+      "indice": 161,
+      "original": "5 million so‘m uchun tarakan yermiding? Qancha pulga rozi bo‘larding?",
+      "propuesta": "1,8 million so‘m uchun suvarak yermiding? Qancha pulga rozi bo‘larding?"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "verdades",
+      "indice": 162,
+      "original": "Anal seksni yoqtirasanmi?",
+      "propuesta": "Orqa teshiging orqali seks qilishlarini yoqtirasanmi?"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "verdades",
+      "indice": 167,
+      "original": "Ex’ingning suratiga qarab masturbatsiya qilganmisan?",
+      "propuesta": "Sobiq sevgilingning suratiga qarab masturbatsiya qilganmisan?"
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "verdades",
+      "indice": 172,
+      "original": "750 million so‘m uchun ---- ning yuzini tatuirovka qildirarmiding?",
+      "propuesta": "300 million so‘m uchun ---- ning yuzini tatuirovka qildirarmiding?"
     }
   ],
   "siguiente": [
     "ios",
-    "verdades",
-    120
+    "retos",
+    0
   ]
 }
 <!-- AUDIT-END -->
