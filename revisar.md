@@ -196,7 +196,9 @@ No quedan dudas específicas documentadas que requieran una entrada independient
 
 - **Tétum (`tet`):** reconstruidas las 300 parejas de Impostor que eran combinaciones artificiales de color/tamaño. Conviene validación nativa del vocabulario especializado de especies, instrumentos y objetos poco habituales, especialmente préstamos portugueses (parejas 0–299); no se asegura su naturalidad nativa únicamente por la comprobación estructural.
 
-- **Tharu (`tharu`):** el mismo catálogo sirve a `thl_NP`, `thq_NP`, `thr_NP`. La inteligibilidad entre Dangaura, madhya-purbiya y Rana no puede darse por garantizada; conviene decidir si separar variantes tras validación con hablantes (especialmente Rana). Se ha mantenido el registro terai del catálogo sin sustituir el idioma por nepalí o hindi. Revisión nativa pendiente de léxico técnico y naturalidad. [SIL](https://nepal.sil.org/resources/archives/68057), [Rana Tharu](https://link.springer.com/article/10.1007/s11159-025-10217-7).
+- **Tharu (tharu, thl_NP/thq_NP):** separación de Rana decidida; el bloque compartido conserva una base occidental con léxico contrastado con Madhya-Purbiya. Confirmar con hablantes de ambas variedades la comprensión de las formas pronominales, cópulas y verbos de pasado, especialmente en «Yo nunca». No se ha demostrado una norma única común.
+
+- **Rana Tharu (thr, thr_NP):** redacción independiente de trabajo de las dos plataformas, con gramática y léxico propios documentados. Pendiente completar revisión contextual de modalidades, concordancia, términos sexuales y pares técnicos; validar con hablantes antes de darla por finalizada. El alcance indio no se presume mientras no se decida ampliar las rutas.
 
 - **Tigriña (`ti`):** contraste nativo de registro coloquial, terminología específica de Impostor y diferencias dialectales Eritrea/Tigray; PPA eritrea provisional (último dato disponible 2021).
 
