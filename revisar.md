@@ -274,7 +274,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "preferencias": [
         [
           0,
-          74
+          145
         ]
       ]
     },
@@ -3801,12 +3801,509 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 74,
       "original": "Would you rather have every small child point at you and cry, or have every elderly person mistake you for someone who owes them money?",
       "propuesta": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⵜⴰⵔⵡⴰ ⵜⵉⵎⵥⵉⵢⵉⵏ ⴰⴽⴽ ⴰⴷ ⴽ ⵙⴱⴻⵖⵏ ⵙ ⵓⴹⴰⴹ ⵓ ⴰⴷ ⴱⴷⵓⵏ ⵜⵜⵔⵓⵏ ⵏⵉⵖ ⵉⵎⵖⴰⵔⵏ ⴰⴽⴽ ⴰⴷ ⵖⵉⵍⵏ ⵜⵜⴰⵍⴰⵙ ⴷ ⵉⴷⵔⵉⵎⵏ ⵏⵏⵙⵏ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "preferencias",
+      "indice": 75,
+      "original": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴽⵓⵍⵍⵓ ⴰⴷ ⴳⴰⵏ flat-earthers ⵏⵉⵖ ⴽⵓⵍⵍⵓ ⴰⴷ ⵜⵜⵛⵏ ⵙ ⵉⵎⵉ ⵉⵔⵥⵎⵏ?",
+      "propuesta": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⵎⵉⴷⴷⵏ ⴰⴽⴽ ⴰⴷ ⵖⵉⵍⵏ ⴰⵎⴰⴹⴰⵍ ⴷ ⵜⴰⴼⴻⵙⵙⴰⵙⵜ ⵏⵉⵖ ⵎⵉⴷⴷⵏ ⴰⴽⴽ ⴰⴷ ⵜⵜⵛⵏ ⵙ ⵉⵎⵉ ⵉⵔⵥⵎⵏ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "preferencias",
+      "indice": 76,
+      "original": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴽⵓ contacts WhatsApp ⵏⵏⴽ ⴰⴷ ⴰⵙⵏ ⵉⵍⴽⵎ notification ⴽⵓ ⵜⵉⴽⴽⵍⵜ ⵜⵙⵙⵓⴼⵖⴷ poop ⵏⵉⵖ ⴰⴷ ⴰⵙⵏ ⵉⵍⴽⵎ ⴽⵓ ⵜⵉⴽⴽⵍⵜ ⵜⵇⵇⵓⴷ?",
+      "propuesta": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⵉⵎⴳⴳⵉⵡⵔⴰ ⵏ WhatsApp ⵏⵏⴽ ⴰⴽⴽ ⴰⴷ ⴰⵙⵏ ⵉⵍⴽⵎ ⵢⴰⵏ ⵉⵣⴻⵏ ⴽⵓ ⵜⵉⴽⴽⵍⵜ ⵜⴹⴻⵃⵃⴷ ⵏⵉⵖ ⴽⵓ ⵜⵉⴽⴽⵍⵜ ⵜⵙⴽⵔⴷ ⵍⵄⴰⵍⴰⵇⴰ ⵏ ⵍⵊⵉⵏⵙ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "preferencias",
+      "indice": 77,
+      "original": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⵉⵎⵎⴰ ⵏⵏⴽ ⴰⴷ ⵜⴰⵔⴰ erotic stories ⴽⵉⵢⵢⵉ ⴷ hero ⵏⵉⵖ in-laws ⵏⵏⴽ ⴰⴷ ⴷⴰⵔⵙⵏ painting ⵏⵏⴽ nude ⴳ salon?",
+      "propuesta": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⵉⵎⵎⴰ ⵏⵏⴽ ⴰⴷ ⵜⴰⵔⵓ ⵜⵉⵃⵓⵊⵊⴰ ⵏ ⵍⵊⵉⵏⵙ ⴽⵉⵢⵢⵉ ⴷ ⴱⴰⵟⴰⵍ ⵏⵉⵖ ⵉⵎⵖⴰⵔⵏ ⵏ ⵓⵎⴷⴷⴰⴽⴽⵯⵍ ⵏⵏⴽ ⴰⴷ ⴷⴰⵔⵙⵏ ⵜⴰⴱⵍⴻⴰⵓ ⵏⵏⴽ ⵄⵔⵢⴰⵏ ⵖ ⵜⵅⴰⵎⵜ ⵏ ⵡⵓⵛⵛⵉ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "preferencias",
+      "indice": 78,
+      "original": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⵉⵎⵎⴰ ⵏⵏⴽ ⴰⴷ ⴽ ⵜⵙⵙⵉⵔⵉ ⵙ leash ⵏⵉⵖ ⴰⴷ ⴽ ⵜⴰⵙⵉ ⴳ ⵉⴼⴰⵙⵙⵏ ⴽⵓ ⵜⵉⵣⵉ?",
+      "propuesta": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⵉⵎⵎⴰ ⵏⵏⴽ ⴰⴷ ⴽ ⵜⵙⵙⵉⵔⵉ ⵙ ⵓⵙⵇⵇⵏ ⵏⵉⵖ ⴰⴷ ⴽ ⵜⴰⵙⵉ ⵖ ⵉⴼⴰⵙⵙⵏ ⴽⵓ ⵜⵉⵣⵉ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "preferencias",
+      "indice": 79,
+      "original": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: boss ⴰⵎⴰⵢⵏⵓ ⴰⴷ ⵉⴳ ex ⵏⵏⴽ ⵏⵏⴰ ⴽ ⵉⴽⵔⵀⵏ ⵏⵉⵖ ⴰⴷ ⵉⴳ ⵡⴰⵏⵏⴰ ⴼ ⵜⵙⴽⵔⴷ bullying ⴳ lycée ⵏⵏⴰ ⴷⴰⵖ ⴽ ⵉⴽⵔⵀⵏ?",
+      "propuesta": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⵛⵀⴻⴼ ⴰⵎⴰⵢⵏⵓ ⴰⴷ ⵉⴳ ⴰⵎⴷⴷⴰⴽⴽⵯⵍ ⵏⵏⴽ ⴰⵇⴱⵓⵔ ⵏⵏⴰ ⴽ ⵉⴽⵔⵀⵏ ⵏⵉⵖ ⴰⴷ ⵉⴳ ⵡⴰⵏⵏⴰ ⵉ ⵜⵃⵇⵔⴷ ⵖ ⵍⵢⵛⵉⴻ ⵏⵏⴰ ⴷⴰⵖ ⴽ ⵉⴽⵔⵀⵏ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "preferencias",
+      "indice": 80,
+      "original": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: partner ⵏⵏⴽ ⴰⴷ ⵉⵔⵓ ⴳ sex ⵏⵉⵖ partner ⵏⵏⴽ ⴰⴷ ⴽ ⵉⵙⵙⵎ ⵙ insults ⵉⵅⵛⵏ ⴱⴰⵀⵔⴰ?",
+      "propuesta": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⵎⴷⴷⴰⴽⴽⵯⵍ ⵏⵏⴽ ⴰⴷ ⵉⵔⵓ ⵖ ⵍⵄⴰⵍⴰⵇⴰ ⵏ ⵍⵊⵉⵏⵙ ⵏⵉⵖ ⴰⴷ ⴰⴽ ⵉⵙⴻⴱⴱ ⴱⴰⵀⵔⴰ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "preferencias",
+      "indice": 81,
+      "original": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: partner ⵏⵏⴽ ⴰⴷ ⵉⵇⵇⵓ ⴷ best friend ⵏⵏⴽ ⵏⵉⵖ partner ⵏⵏⴽ ⴰⴷ ⵉⵇⵇⵓ ⴷ ⵢⴰⵏ ⵙⴳ family ⵏⵏⴽ?",
+      "propuesta": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⵎⴷⴷⴰⴽⴽⵯⵍ ⵏⵏⴽ ⴰⴷ ⵉⵙⴽⵔ ⵍⵄⴰⵍⴰⵇⴰ ⵏ ⵍⵊⵉⵏⵙ ⴷ ⵓⵎⴷⴷⴰⴽⴽⵯⵍ ⵏⵏⴽ ⵍⵍⵉ ⵜⵃⴻⵎⵍⴻⴷ ⵓⴳⴳⴰⵔ ⵏⵉⵖ ⴷ ⵢⴰⵏ ⵙⴳ ⵍⵄⴰⵢⵍⴰ ⵏⵏⴽ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "preferencias",
+      "indice": 82,
+      "original": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: partner ⵏⵏⴽ ⴰⴷ ⴽ ⵉⴰⵊⵊ ⴼ ⵢⴰⵏ ⵏ same sex ⵏⵉⵖ partner ⵏⵏⴽ ⴰⴷ ⴽ ⵉⴰⵊⵊ ⴼ ⵢⴰⵏ ⵏ opposite sex?",
+      "propuesta": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⵎⴷⴷⴰⴽⴽⵯⵍ ⵏⵏⴽ ⴰⴷ ⴽ ⵉⵊⵊ ⵖⴼ ⵢⴰⵏ ⵏ ⵊⵉⵏⵙ ⵏⵏⴽ ⵏⵉⵖ ⵖⴼ ⵢⴰⵏ ⵏ ⵊⵉⵏⵙ ⵏⵉⴹⵏ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "preferencias",
+      "indice": 83,
+      "original": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: partner ⵏⵏⴽ ⴰⴷ ⴰⴽ ⵉⵙⴰⵡⴰⵍ «ⴰⵃⴱⵉⴱ ⵉⵏⵓ» ⵣⴷⴰⵜ ⴽⵓⵍⵍⵓ ⴽⵓ ⵜⵉⵣⵉ ⵏⵉⵖ ⴷⴰⵔⵙ voodoo doll ⵏⵏⴽ ⵓ ⵉⵙⵙⵎⵔⴰⵙ ⵜ ⵎⴰ ⵜⵎⵏⴰⵖⵎ?",
+      "propuesta": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⵎⴷⴷⴰⴽⴽⵯⵍ ⵏⵏⴽ ⴰⴷ ⴰⴽ ⵉⵙⴰⵡⴰⵍ «ⴰⵃⴱⵉⴱ ⵉⵏⵓ ⴰⵎⵥⵢⴰⵏ» ⵣⴷⴰⵜ ⵎⵉⴷⴷⵏ ⴰⴽⴽ ⴽⵓ ⵜⵉⵣⵉ ⵏⵉⵖ ⴷⴰⵔⵙ ⵒⵓⵓⵒⵉⴻ ⵏ ⵠⴰⵓⴷⵓⵓ ⵏ ⵢⵉⵅⴼ ⵏⵏⴽ ⵓ ⵉⵙⵙⵎⵔⴰⵙ ⵜⵜ ⵎⴰ ⵜⵎⵏⴰⵖⵎ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "preferencias",
+      "indice": 84,
+      "original": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: partner ⵏⵏⴽ ⴰⴷ ⴰⴽ ⵉⵙⵔⵙ bag ⴳ head ⴽⵓ sex ⵏⵉⵖ ⴹⴰⵕⵜ sex ⴰⴷ ⴰⴽ ⵉⵙⴽⵔ performance review?",
+      "propuesta": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⵎⴷⴷⴰⴽⴽⵯⵍ ⵏⵏⴽ ⴰⴷ ⴰⴽ ⵉⵙⵔⵙ ⵙⴰⵛ ⵖⴼ ⵓⵇⴻⵔⵔⵓ ⴽⵓ ⵍⵄⴰⵍⴰⵇⴰ ⵏ ⵍⵊⵉⵏⵙ ⵏⵉⵖ ⴷⴼⴼⵉⵔ ⵏ ⵍⵄⴰⵍⴰⵇⴰ ⴰⴷ ⴰⴽ ⵉⴼⴽ ⵏⵓⵜⴻ ⵖⴼ ⵎⴰ ⵜⵙⴽⵔⴷ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "preferencias",
+      "indice": 85,
+      "original": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: partner ⵏⵏⴽ ⴷⴰⵔⵙ tattoo ⵏ ⵉⵙⵎ ⵏ ex ⵓ ⵓⵔ ⵉⵔⵉ ⴰⴷ ⵜ ⵉⴽⴽⵙ ⵏⵉⵖ partner ⵏⵏⴽ ⵉⵍⵍⴰ obsession ⴰⵎⵇⵇⵔⴰⵏ ⵉⵙ ⵜⵙⴽⵔⴷ tattoo ⵏ ⵉⵙⵎ ⵏⵏⵙ?",
+      "propuesta": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⵎⴷⴷⴰⴽⴽⵯⵍ ⵏⵏⴽ ⴷⴰⵔⵙ ⵜⴰⵜⵓⵓⴰⴳⴻ ⵏ ⵉⵙⵎ ⵏ ⵓⵎⴷⴷⴰⴽⴽⵯⵍ ⵏⵏⵙ ⴰⵇⴱⵓⵔ ⵓ ⵓⵔ ⵉⵔⵉ ⴰⴷ ⵜ ⵉⴽⴽⵙ ⵏⵉⵖ ⴰⴷ ⵉⵍⵉ ⵓⴱⵙⵉⴷⵉ ⵎⴰⵙ ⵜⵙⴽⵔⴷ ⵜⴰⵜⵓⵓⴰⴳⴻ ⵏ ⵉⵙⵎ ⵏⵏⵙ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "preferencias",
+      "indice": 86,
+      "original": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: partner ⵏⵏⴽ ⴷⴰⵔⵙ lover ⵢⴰⵏ ⵏⵏⴰ ⵉⵔⴰ ⵏⵉⵖ ⴷⴰⵔⵙ lovers ⴰⵜⵜⴰⵙ ⵏⵏⴰ ⵓⵔ ⵉⵔⵉ?",
+      "propuesta": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⵎⴷⴷⴰⴽⴽⵯⵍ ⵏⵏⴽ ⴷⴰⵔⵙ ⵢⴰⵏ ⵃⴱⵉⴱ ⵏⵏⴰ ⵉⵔⴰ ⵏⵉⵖ ⴷⴰⵔⵙ ⵉⵃⴱⵉⴱⴰⵏ ⴱⴰⵀⵔⴰ ⵏⵏⴰ ⵓⵔ ⵉⵔⵉ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "preferencias",
+      "indice": 87,
+      "original": "Would you rather have your shadow try to murder you three times a day, or suffer testicular torsion?",
+      "propuesta": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⵜⵉⵍⵉ ⵏⵏⴽ ⴰⴷ ⵜⵄⵔⴻⴹ ⴰⴷ ⴽ ⵜⵏⵖ 3 ⵜⵉⴽⴽⴰⵍ ⵖ ⵡⴰⵙⵙ ⵏⵉⵖ ⴰⴷ ⴽ ⵜⴹⵔⵓ ⵜⵓⵔⵙⵉⵓⵏ ⵏ ⵜⴰⴳⵍⴰⵢⵉⵏ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "preferencias",
+      "indice": 88,
+      "original": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: farts ⵏⵏⴽ ⴰⴷ ⵙⵙⴽⵔⵏ sound ⵏ horn ⵏⵉⵖ ⴰⴷ ⵜⵙⴽⵔⴷ sound ⵏ Tarzan ⵎⴰ ⵜⵣⵣⵍⴷ?",
+      "propuesta": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⵉⴼⴻⵟⵟⵓⵏ ⵏⵏⴽ ⴰⴷ ⵙⵙⴽⵔⵏ ⵚⵚⵓⵜ ⵏ ⴽⵍⴰⵅⵓⵏ ⵏⵉⵖ ⴰⴷ ⵜⵙⴽⵔⴷ ⵚⵚⵓⵜ ⵏ Tarzan ⵎⴰ ⵜⵣⵣⵍⴷ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "preferencias",
+      "indice": 89,
+      "original": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⵢⴰⵏ ⵙⴳ in-laws ⵏⵏⴽ ⴰⴷ ⴽ ⵉⴽⵔⵀ ⵙ ⵓⵍ ⴽⵓⵍⵍⵓ ⵏⵉⵖ ⴰⴷ ⵉⵙⵙⵏⵓⴱⴳ ⴽ ⵙ attraction ⵜⴰⵏⴰⵎⵎⴰⵙⵜ ⵉⴱⴰⵏⵏ?",
+      "propuesta": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⵢⴰⵏ ⵙⴳ ⵉⵎⵖⴰⵔⵏ ⵏ ⵓⵎⴷⴷⴰⴽⴽⵯⵍ ⵏⵏⴽ ⴰⴷ ⴽ ⵉⴽⵔⵀ ⵙ ⵓⵍ ⴽⵓⵍⵍⵓ ⵏⵉⵖ ⴰⴷ ⴽ ⵉⵜⵎⵉⵏⵉ ⵙ ⵛⵛⴻⵀⵡⴰ ⴱⴰⵀⵔⴰ ⵓ ⴰⴷ ⵜ ⵉⴱⴰⵏ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "preferencias",
+      "indice": 90,
+      "original": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⴷ ⵜⴰⵍⵙⴷ ⵜⴰⵍⴰⵍⵉⵜ ⴳ baby ⵏ ex ⵏⵏⴽ ⵏⵉⵖ ⴰⴷ ⵜⴰⵍⵙⴷ ⵜⴰⵍⴰⵍⵉⵜ ⴳ ⵓⵢⴷⵉ ⵓⴼⵔⵉⵃ ⵓⴳⴳⴰⵔ ⴳ world?",
+      "propuesta": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⴷ ⵜⴰⵍⵙⴷ ⵜⴰⵍⴰⵍⵉⵜ ⴷ ⴰⵔⴱⴰ ⵏ ⵓⵎⴷⴷⴰⴽⴽⵯⵍ ⵏⵏⴽ ⴰⵇⴱⵓⵔ ⵏⵉⵖ ⴷ ⵓⵢⴷⵉ ⵓⴼⵔⵉⵃ ⵓⴳⴳⴰⵔ ⵖ ⵓⵎⴰⴹⴰⵍ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "preferencias",
+      "indice": 91,
+      "original": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⴷ ⵜⵙⵙⵏⴷ ⵎⵉⵍⵎⵉ parents ⵏⵏⴽ ⵙⴽⴰⵔⵏ sex ⵏⵉⵖ parents ⵏⵏⴽ ⴰⴷ ⵙⵙⵏⵏ ⵎⵉⵍⵎⵉ ⵜⵙⴽⴽⴰⵔⴷ sex?",
+      "propuesta": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⴷ ⵜⵙⵙⵏⴷ ⵎⵉⵍⵎⵉ ⵉⵎⴰⵡⵍⴰⵏ ⵏⵏⴽ ⵙⴽⴰⵔⵏ ⵍⵄⴰⵍⴰⵇⴰ ⵏ ⵍⵊⵉⵏⵙ ⵏⵉⵖ ⵏⵉⵜⵏⵉ ⴰⴷ ⵙⵙⵏⵏ ⵎⵉⵍⵎⵉ ⵜⵙⴽⴽⴰⵔⴷ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "preferencias",
+      "indice": 92,
+      "original": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⴷ ⵜⵙⵙⵏⴷ ⴰⵙⵙ ⵏⵏⴰ ⴳ ⵔⴰⴷ ⵜⵎⵎⵜⴷ ⵏⵉⵖ ⴰⴷ ⵜⵙⵙⵏⴷ cause ⵏ death ⵏⵏⴽ?",
+      "propuesta": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⴷ ⵜⵙⵙⵏⴷ ⴰⵙⵙ ⵏⵏⴰ ⴳ ⵔⴰⴷ ⵜⵎⵎⵜⴷ ⵏⵉⵖ ⴰⴷ ⵜⵙⵙⵏⴷ ⵙⵙⴱⴰⴱ ⵏ ⵍⵎⵓⵜ ⵏⵏⴽ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "preferencias",
+      "indice": 93,
+      "original": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⴷ ⵜⵙⵙⵏⴷ ⵎⴰ ⵜⵜⵅⴰⵎⵏⵏ ⴽⵓⵍⵍⵓ ⵏⵉⵖ ⴽⵓⵍⵍⵓ ⴰⴷ ⵙⵙⵏⵏ ⵎⴰ ⵜⵜⵅⴰⵎⵏⴷ?",
+      "propuesta": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⴷ ⵜⵙⵙⵏⴷ ⵎⴰ ⵜⵜⵅⵎⵎⵏ ⵎⵉⴷⴷⵏ ⴰⴽⴽ ⵏⵉⵖ ⵎⵉⴷⴷⵏ ⴰⴽⴽ ⴰⴷ ⵙⵙⵏⵏ ⵎⴰ ⵜⵜⵅⵎⵎⵏⴷ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "preferencias",
+      "indice": 94,
+      "original": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⴷ ⵜⴼⴼⵖⴷ ⴷ neighbour ⵏⵏⴽ ⵓⵔ ⵉⵎⵇⵇⵓⵔⵏ ⴱⴰⵀⵔⴰ ⵎⴰⵛⴰ ⵉⵙⵙⵉⵔⴷ ⵓ ⴷⴰⵔⵙ car ⵏⵉⵖ ⴰⴷ ⵜⴰⵙⵉⴷ 2 buses ⴷ tram/train ⵃⵎⴰ ⴰⴷ ⵜⵎⵓⵇⵇⵍⴷ love ⵏ life ⵏⵏⴽ?",
+      "propuesta": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⴷ ⵜⵎⵍⵉⵍⵉⴷ ⵙ ⵏⵉⵢⵢⴻⵜ ⵏ ⵜⴰⵄⴰⵔⵓⴼ ⴷ ⵓⵊⴰⵔ ⵏⵏⴽ ⵓⵔ ⵉⴼⵓⵍⴽⵉⵏ ⴱⴰⵀⵔⴰ ⵎⴰⵛⴰ ⵉⵙⵙⵉⵔⴷ ⵓ ⴷⴰⵔⵙ ⵟⵟⵓⵎⵓⴱⵉⵍ ⵏⵉⵖ ⴰⴷ ⵜⴰⵙⵉⴷ 2 ⴱⵓⵙ ⴷ ⵜⵔⴰⵎ ⴷ ⵜⵔⴰⵉⵏ ⵃⵎⴰ ⴰⴷ ⵜⵥⵕⴷ ⵢⴰⵏ ⵍⵍⵉ ⵜⵃⴻⵎⵍⴻⴷ ⵓⴳⴳⴰⵔ ⵖ ⵜⵓⴷⵔⵜ ⵏⵏⴽ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "preferencias",
+      "indice": 95,
+      "original": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⴷ ⵜⵇⵇⵉⵎⴷ ⴼ cake ⵏⵉⵖ ⴰⴷ ⵜⵜⵛⴷ cake?",
+      "propuesta": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⴷ ⵜⵇⵇⵉⵎⴷ ⵖⴼ ⴳⴰⵜⴻⴰⵓ ⵏⵉⵖ ⴰⴷ ⵜⵜⵛⴷ ⵜ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "preferencias",
+      "indice": 96,
+      "original": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⴷ ⵜⵃⵙⴷ ⵉⵙ ⴽ ⵜⵜⵎⵓⵇⵇⵓⵍⵏ ⴽⵓ ⵜⵉⴽⴽⵍⵜ ⵜⴷⴷⴰⴷ ⵙ toilet ⵏⵉⵖ ⴰⴷ ⵜⵃⵙⴷ ⴰⴽⴽⴰ ⴽⵓ ⵜⵉⴽⴽⵍⵜ ⵜⵙⴽⴽⴰⵔⴷ masturbation?",
+      "propuesta": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⴷ ⵜⵃⵙⴷ ⵉⵙ ⴽ ⵜⵜⵎⵓⵇⵇⵓⵍⵏ ⴽⵓ ⵜⵉⴽⴽⵍⵜ ⵜⴷⴷⴰⴷ ⵙ ⵜⵓⵉⵍⴻⵜⵜⴻ ⵏⵉⵖ ⴰⴷ ⵜⵃⵙⴷ ⴰⴽⴽⴰ ⴽⵓ ⵜⵉⴽⴽⵍⵜ ⵜⵙⴽⴽⴰⵔⴷ ⵍⵎⵓⵜⵄⴰ ⵉ ⵢⵉⵅⴼ ⵏⵏⴽ ⵙ ⵓⴼⵓⵙ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "preferencias",
+      "indice": 97,
+      "original": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⴷ ⴽ cancel ⵙ public ⵙ ⵜⵓⵛⴹⴰ ⵏⵉⵖ ⵓⵔ ⵜⵙⴽⴽⴰⵔⴷ oral sex ⵊⵊⵉⵏ?",
+      "propuesta": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⴷ ⴽ ⴰⵏⵏⵓⵍⵉⵏ ⵎⵉⴷⴷⵏ ⴳⴰⵔ-ⴰⵙⵏ ⵙ ⵜⵓⵛⴹⴰ ⵏⵉⵖ ⵓⵔ ⴷⴰⵔⴽ ⵍⵄⴰⵍⴰⵇⴰ ⵏ ⵍⵊⵉⵏⵙ ⵙ ⵉⵎⵉ ⵜⵉⴽⴽⵍⵜ ⵢⴰⴹⵏ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "preferencias",
+      "indice": 98,
+      "original": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⴷ ⵜⴳⴷ slave ⵏ millionaire ⴰⴼⵓⵍⴽⵉ ⵏⵉⵖ ⴰⴷ partner ⵏⵏⴽ ⵉⴳ ⵢⴰⵏ ⵓⴼⴳⴰⵏ ⵉⵅⵛⵏ ⴱⴰⵀⵔⴰ?",
+      "propuesta": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⴷ ⵜⴳⴷ ⴰⴽⵍⵉ ⵏ ⵎⵉⵍⵍⵉⵓⵏⵏⴰⵉⵔⴻ ⴰⴼⵓⵍⴽⵉ ⵏⵉⵖ ⴰⴷ ⴰⵎⴷⴷⴰⴽⴽⵯⵍ ⵏⵏⴽ ⵉⴳ ⵢⴰⵏ ⵓⴼⴳⴰⵏ ⵉⵅⵛⵏ ⴱⴰⵀⵔⴰ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "preferencias",
+      "indice": 99,
+      "original": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⴷ ⵜⴳⴷ unlucky ⵓ ⵓⵔ ⵉⵙⵙⵉⵏ ⵢⴰⵏ ⵏⵉⵖ ⴽⵓⵍⵍⵓ ⴰⵎⵏⵏ ⵉⵙ ⵜⴳⵉⴷ unlucky ⵎⴰⵛⴰ ⵓⵔ?",
+      "propuesta": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⴷ ⵜⴰⵡⵉⴷ ⵇⴱⴻⵃ ⵏ ⵣⵀⴻⵔ ⵓ ⵓⵔ ⵉⵙⵙⵉⵏ ⵢⴰⵏ ⵏⵉⵖ ⵎⵉⴷⴷⵏ ⴰⴽⴽ ⴰⵎⵏⵏ ⵉⵙ ⵜⵜⴰⵡⵉⴷ ⵇⴱⴻⵃ ⵏ ⵣⵀⴻⵔ ⵎⴰⵛⴰ ⵓⵔ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "preferencias",
+      "indice": 100,
+      "original": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⴷ ⵜⴳⴷ invisible ⵏⵉⵖ ⴰⴷ ⵜⵣⵎⵔⴷ ⴰⴷ ⵜⴰⴼⴼⴳⴷ?",
+      "propuesta": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⵓⵔ ⵉⵣⵎⵉⵔ ⵢⴰⵏ ⴰⴷ ⴽ ⵉⵥⵕ ⵏⵉⵖ ⴰⴷ ⵜⵣⵎⵔⴷ ⴰⴷ ⵜⴰⴼⴼⴳⴷ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "preferencias",
+      "indice": 101,
+      "original": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⴷ ⵜⴳⴷ face ⵏ anti-vaccine campaign ⵏⵉⵖ ⴰⴷ ⵜⴳⴷ face ⵏ campaign ⵏⵏⴰ ⵉⵏⴽⴽⵔⵏ climate change?",
+      "propuesta": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⴷ ⵜⴳⴷ ⵓⴷⵎ ⵏ ⵛⴰⵎⵒⴰⴳⵏⴻ ⵎⴳⴰⵍ ⵠⴰⵛⵛⵉⵏ ⵏⵉⵖ ⴰⴷ ⵜⴳⴷ ⵓⴷⵎ ⵏ ⵛⴰⵎⵒⴰⴳⵏⴻ ⵏⵏⴰ ⵉⵏⴽⴽⵔⵏ ⵛⵀⴰⵏⴳⴻⵎⴻⵏⵜ ⵛⵍⵉⵎⴰⵜⵉⵇⵓⴻ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "preferencias",
+      "indice": 102,
+      "original": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⴷ ⵜⴳⴷ ⵡⴰⵏⵏⴰ ⴽⵓⵍⵍⵓ ⵉⴽⵔⵀⵏ ⴳ work ⵎⴰⵛⴰ promotions ⴷⴰⵢⵎⴰ ⵏⵉⵖ ⴰⴷ ⵜⴳⴷ ⵡⴰⵏⵏⴰ ⴽⵓⵍⵍⵓ ⵉⵔⴰⵏ ⵎⴰⵛⴰ ⵓⵔ ⵜⵙⴼⵍⴷ ⴳ career?",
+      "propuesta": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⴷ ⵜⴳⴷ ⵡⴰⵏⵏⴰ ⵎⵉⴷⴷⵏ ⴰⴽⴽ ⵉⴽⵔⵀⵏ ⵖ ⵜⵡⵓⵔⵉ ⵎⴰⵛⴰ ⴷⵉⵎⴰ ⴽ ⵒⵔⵓⵎⵓⵜⵉⵡⵏ ⵏⵉⵖ ⴰⴷ ⵜⴳⴷ ⵡⴰⵏⵏⴰ ⵎⵉⴷⴷⵏ ⴰⴽⴽ ⵉⵔⴰⵏ ⵎⴰⵛⴰ ⵓⵔ ⵜⵜⴷⴷⵓⴷ ⵖ ⵣⴷⴰⵜ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "preferencias",
+      "indice": 103,
+      "original": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⴷ ⵜⴳⴷ mediocre professional ⵏⵉⵖ ⴰⴷ ⵜⴳⴷ mediocre lover?",
+      "propuesta": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⴷ ⵜⴳⴷ ⵎⵉⴷⵉⵓⵛⵔⴻ ⵖ ⵜⵡⵓⵔⵉ ⵏⵉⵖ ⵖ ⵍⵄⴰⵍⴰⵇⴰ ⵏ ⵍⵊⵉⵏⵙ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "preferencias",
+      "indice": 104,
+      "original": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⴷ ⵜⴳⴷ racist ⵏⵉⵖ ⴰⴷ ⵜⴳⴷ homophobic?",
+      "propuesta": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⴷ ⵜⴳⴷ ⵔⴰⵛⵉⵙⵜⴻ ⵏⵉⵖ ⵀⵓⵎⵓⵒⵀⵓⴱⴻ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "preferencias",
+      "indice": 105,
+      "original": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⴷ ⵜⴳⴷ musician ⴰⵎⵇⵇⵔⴰⵏ ⵎⴰⵛⴰ drugs ⵙⵔⵏ ⴽ ⵏⵉⵖ ⴰⴷ ⵜⴳⴷ musician ⵎⴰⵎⵎⴽ ⴽⵓⵍⵍⵓ ⵎⴰⵛⴰ health ⵏⵏⴽ ⵜⵇⵇⴰⵏ?",
+      "propuesta": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⴷ ⵜⴳⴷ ⵎⵓⵙⵉⵛⵉⴻⵏ ⴰⵎⵇⵇⵔⴰⵏ ⵎⴰⵛⴰ ⴷⵔⵓⴳⴰⵜ ⵙⵔⵏ ⴽ ⵏⵉⵖ ⴰⴷ ⵜⴳⴷ ⵎⵓⵙⵉⵛⵉⴻⵏ ⵎⵓⵢⴻⵏ ⵎⴰⵛⴰ ⵚⵚⴰⵃⵜ ⵏⵏⴽ ⵉⴼⵓⵍⴽⵉ ⴱⴰⵀⵔⴰ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "preferencias",
+      "indice": 106,
+      "original": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⴷ ⵜⴳⴷ guru ⵏ sect ⵏⵉⵖ ⴰⴷ ⵜⴳⴷ capo ⵏ drug network. ⵎⵍ ⵎⴰⵅ?",
+      "propuesta": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⴷ ⵜⴳⴷ ⵣⴰⵄⵉⵎ ⵏ ⵙⴻⵛⵜⴻ ⵏⵉⵖ ⵛⵀⴻⴼ ⵏ ⵛⴰⵔⵜⴻⵍ ⵏ ⴷⵔⵓⴳⴰⵜ? ⵎⵍ ⵎⴰⵅ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "preferencias",
+      "indice": 107,
+      "original": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⴷ ⵜⴳⴷ suppository ⵏⵉⵖ ⴰⴷ ⵜⴳⴷ toilet brush?",
+      "propuesta": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⴷ ⵜⴳⴷ ⵙⵓⵒⵒⵓⵙⵉⵜⵓⵉⵔⴻ ⵏⵉⵖ ⴱⵔⵓⵙⵙⴻ ⵏ ⵜⵓⵉⵍⴻⵜⵜⴻ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "preferencias",
+      "indice": 108,
+      "original": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⴷ ⵜⴳⴷ homeless ⵓⴼⵔⵉⵃ ⴳ ⵢⴰⵜ ⵜⵎⴰⵏⴽⵜ ⵜⴰⴱⴰⵔⴰⵔⵜ ⵏⵉⵖ ⴰⴷ ⵜⴳⴷ Hitler 2 ⵉⵙⴳⴳⵯⴰⵙⵏ ⵣⴷⴰⵜ suicide ⵏⵏⵙ?",
+      "propuesta": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⴷ ⵜⴳⴷ ⵢⴰⵏ ⴱⵍⴰ ⵓⵅⵅⴰⵎ ⵓⴼⵔⵉⵃ ⵖ ⵢⴰⵜ ⵜⵎⴷⵉⵏⵜ ⵜⴰⵎⵇⵇⵔⴰⵏⵜ ⵏⵉⵖ ⴰⴷ ⵜⴳⴷ Hitler 2 ⵉⵙⴳⴳⵯⴰⵙⵏ ⵣⴷⴰⵜ ⵙⵓⵉⵛⵉⴷⴻ ⵏⵏⵙ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "preferencias",
+      "indice": 109,
+      "original": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⴷ ⵜⴳⴷ vegan ⵏⵉⵖ ⴰⴷ ⵜⴳⴷ feminist?",
+      "propuesta": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⴷ ⵜⴳⴷ ⵠⵉⴳⴰⵏⴻ ⵏⵉⵖ ⴼⵉⵎⵉⵏⵉⵙⵜⴻ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "preferencias",
+      "indice": 110,
+      "original": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⴷ ⵜⴳⴷ virgin ⵜⵓⴷⵔⵜ ⴽⵓⵍⵍⵓ ⵏⵉⵖ ⴰⴷ ⴷⴰⵔⴽ ⵉⵍⵉ cancer?",
+      "propuesta": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⴷ ⵜⵎⵎⵜⴷ ⴱⵍⴰ ⵎⴰ ⵜⵙⴽⵔⴷ ⵊⵊⵉⵏ ⵍⵄⴰⵍⴰⵇⴰ ⵏ ⵍⵊⵉⵏⵙ ⵏⵉⵖ ⴰⴷ ⴷⴰⵔⴽ ⵉⵍⵉ ⵛⴰⵏⵛⴻⵔ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "preferencias",
+      "indice": 111,
+      "original": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⴷ ⵜⴷⴷⵓⴷ ⴽⴰ ⵙ dance ⵏⵉⵖ ⴰⴷ ⵜⵙⴰⵡⴰⵍⴷ ⴽⴰ ⵙ singing?",
+      "propuesta": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⴷ ⵜⴷⴷⵓⴷ ⴽⴰ ⵙ ⵔⵔⴻⵇⵚ ⵏⵉⵖ ⴰⴷ ⵜⵙⴰⵡⴰⵍⴷ ⴽⴰ ⵙ ⵓⵣⴰⵡⴰⵏ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "preferencias",
+      "indice": 112,
+      "original": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⴷ ⵜⵙⴰⵡⴰⵍⴷ ⴽⴰ ⵙ screaming ⵏⵉⵖ ⴰⴷ ⵜⵙⴰⵡⴰⵍⴷ ⴽⴰ ⵙ whisper?",
+      "propuesta": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⴷ ⵜⵙⴰⵡⴰⵍⴷ ⴽⴰ ⵙ ⵚⵚⵓⵜ ⴰⵄⵍⵉ ⵏⵉⵖ ⴰⴷ ⵜⵙⴰⵡⴰⵍⴷ ⴽⴰ ⵙ ⵚⵚⵓⵜ ⵉⵅⴼⵏ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "preferencias",
+      "indice": 113,
+      "original": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⴷ ⵜⵙⵙⵉⵔⴷ butt ⵏⵏⴽ ⵙ leaves ⵏ trees ⴽⴰ ⵏⵉⵖ ⴰⴷ ⵜⵎⵓⵇⵇⵍⴷ 10 hours ⴳ week gossip TV?",
+      "propuesta": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⴷ ⵜⵙⵙⵉⵔⴷ ⵜⴻⵔⵎⴰ ⵏⵏⴽ ⵙ ⵉⴼⵔⴰⵡⵏ ⵏ ⵉⵙⴽⵍⴰⵏ ⴽⴰ ⵏⵉⵖ ⴰⴷ ⵜⵥⵕⴷ 10 ⵏ ⵜⵓⵙⴰⵄⵉⵏ ⵖ ⵙⵉⵎⴰⵏⴰ ⵒⵔⵓⴳⵔⴰⵎⵎⴻⵙ ⵏ ⵏⵏⴰⵎⵉⵎⴰ ⵏ ⵎⵉⴷⴷⵏ ⵉⵎⵛⵀⵀⵓⵔⵏ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "preferencias",
+      "indice": 114,
+      "original": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⴷ ⵜⵣⵣⵍⴷ ⴽⴰ ⵎⴰ ⵜⴳⵏⴷ ⵏⵉⵖ ⴽⵓ ⵜⵉⴽⴽⵍⵜ ⵜⵔⵉⴷ sex ⴰⴷ ⵜⵙⵙⴰⵎⴷⴷ form ⵓ 1-hour paperwork?",
+      "propuesta": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⴷ ⵜⵣⵣⵍⴷ ⴽⴰ ⵎⴰ ⵜⴹⴻⵍⵇⴹ ⵏⵉⵖ ⴽⵓ ⵜⵉⴽⴽⵍⵜ ⵜⵔⵉⴷ ⵍⵄⴰⵍⴰⵇⴰ ⵏ ⵍⵊⵉⵏⵙ ⴰⴷ ⵜⵄⴻⵎⵔⴷ ⴼⵓⵔⵎⵓⵍⴰⵉⵔⴻ ⵓ ⵇⴰⵜ ⵢⴰⵜ ⵜⵓⵙⴰⵄⵜ ⵖ ⴱⵓⵔⴻⴰⵓ ⵏ ⵍⵃⵓⴽⵓⵎⴰ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "preferencias",
+      "indice": 115,
+      "original": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: orgasm ⴹⴰⵕⵜ 3 hours ⵏⵉⵖ orgasm ⴹⴰⵕⵜ 40 seconds?",
+      "propuesta": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⴷ ⵜⵙⵙⵓⵔⴼⴷ 3 ⵏ ⵜⵓⵙⴰⵄⵉⵏ ⵃⵎⴰ ⴰⴷ ⵜⴰⵡⴹⴷ ⵓⵔⴳⴰⵙⵎⴻ ⵏⵉⵖ 40 ⵜⵓⵙⵏⴰⵏ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "preferencias",
+      "indice": 116,
+      "original": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⴷ ⵜⵙⴽⵔⴷ tattoo ⴳ butt ⵏⵉⵖ ⴰⴷ ⵜⵙⴽⵔⴷ piercing ⴳ tongue. ⵎⴰⵅ??",
+      "propuesta": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⴷ ⵜⵙⴽⵔⴷ ⵜⴰⵜⵓⵓⴰⴳⴻ ⵖ ⵜⴻⵔⵎⴰ ⵏⵉⵖ ⴰⴷ ⵜⵙⴽⵔⴷ ⵒⵉⴻⵔⵛⵉⵏⴳ ⵖ ⵉⵍⵙ? ⵎⴰⵅ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "preferencias",
+      "indice": 117,
+      "original": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⴷ ⵜⵙⴽⵔⴷ tattoo ⵏ penis ⵏⵉⵖ ⴰⴷ ⵜⵙⴽⵔⴷ tattoo ⵏ ⵉⵙⵎ ⵏ ex?",
+      "propuesta": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⴷ ⵜⵙⴽⵔⴷ ⵜⴰⵜⵓⵓⴰⴳⴻ ⵏ ⵍⵄⴰⵡⵔⴰ ⵏ ⵓⵔⴳⴰⵣ ⵏⵉⵖ ⵏ ⵉⵙⵎ ⵏ ⵓⵎⴷⴷⴰⴽⴽⵯⵍ ⵏⵏⴽ ⴰⵇⴱⵓⵔ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "preferencias",
+      "indice": 118,
+      "original": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⴷ ⴷⴰⵔⴽ ⵉⵍⵉ ⵙⵉⵏ mouths ⵏⵉⵖ ⴰⴷ ⴷⴰⵔⴽ ⵉⵍⵉ ⵙⵉⵏ anuses?",
+      "propuesta": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⴷ ⴷⴰⵔⴽ ⵉⵍⵉ ⵙⵉⵏ ⵉⵎⴰⵡⵏ ⵏⵉⵖ ⵙⵏⴰⵜ ⵜⵇⴱⵉⵡⵉⵏ ⵏ ⵜⴻⵔⵎⴰ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "preferencias",
+      "indice": 119,
+      "original": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⴷ ⴷⴰⵔⴽ ⵉⵍⵉ hair ⵏ Trump ⵏⵉⵖ ⴰⴷ ⴷⴰⵔⴽ ⵉⵍⵉ eyebrows ⵉⵙⵙⵡⵀⴰⵎⵏ ⴱⴰⵀⵔⴰ?",
+      "propuesta": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⴷ ⴷⴰⵔⴽ ⵉⵍⵉ ⴰⵣⵣⴰⵔ ⵏ Donald Trump ⵏⵉⵖ ⵜⵉⵎⵉⵡⵉⵏ ⵏ Frida Kahlo?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "preferencias",
+      "indice": 120,
+      "original": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⴷ ⴷⴰⵔⴽ ⵉⵍⵉ face ⵏ ex ⵏⵉⵖ ⴰⴷ ⴷⴰⵔⴽ ⵉⵍⵉ body ⵏ ex?",
+      "propuesta": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⴷ ⴷⴰⵔⴽ ⵉⵍⵉ ⵓⴷⵎ ⵏ ⵓⵎⴷⴷⴰⴽⴽⵯⵍ ⵏⵏⴽ ⴰⵇⴱⵓⵔ ⵏⵉⵖ ⵜⴼⴻⴽⴽⴰ ⵏⵏⵙ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "preferencias",
+      "indice": 121,
+      "original": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⴷ ⵜⵃⵙⴷ ⴷⴰⵢⵎⴰ ⵉⵙ ⵜⵔⵉⴷ ⴰⴷ ⵜⵣⵣⵍⴷ ⵏⵉⵖ ⴰⴷ ⵜⵃⵙⴷ ⴷⴰⵢⵎⴰ ⵉⵙ ⵜⵜⵖⵍⵉⴷ ⵙⴳ cliff?",
+      "propuesta": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⴷ ⵜⵃⵙⴷ ⴷⵉⵎⴰ ⵉⵙ ⵜⵔⵉⴷ ⴰⴷ ⵜⵣⵣⵍⴷ ⵏⵉⵖ ⴰⴷ ⵜⵃⵙⴷ ⴷⵉⵎⴰ ⵉⵙ ⵜⵜⵖⵍⵉⴷ ⵙⴳ ⵍⵖⴰⵔ ⴰⵎⵇⵇⵔⴰⵏ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "preferencias",
+      "indice": 122,
+      "original": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴽⵓ ⵉⴹ ⴰⴷ ⵜⴳⵏⴷ ⴷ buzz ⵏ mosquito ⴳ ⵓⵎⵥⵥⵓⵖ ⵏⵉⵖ ⴽⵓ ⵜⵉⴽⴽⵍⵜ ⴰⴽ ⵉⵙⴰⵡⴰⵍ ⵢⴰⵏ «Baby Shark» ⴰⴷ ⵉⵙⵍⴰ background?",
+      "propuesta": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴽⵓ ⵉⴹ ⴰⴷ ⵜⴳⵏⴷ ⵙ ⵚⵚⵓⵜ ⵏ ⵎⵓⵓⵙⵜⵉⵇⵓⴻ ⵖ ⵓⵎⵥⵥⵓⵖ ⵏⵏⴽ ⵏⵉⵖ ⴽⵓ ⵜⵉⴽⴽⵍⵜ ⴰⴽ ⵉⵙⴰⵡⴰⵍ ⵢⴰⵏ «Baby Shark» ⴰⴷ ⵢⵓⵔⴰⵔ ⵖ ⴷⴼⴼⵉⵔ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "preferencias",
+      "indice": 123,
+      "original": "Would you rather only communicate through made-up proverbs, or have to end every conversation with an absurd moral?",
+      "propuesta": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⴷ ⵜⵙⴰⵡⴰⵍⴷ ⴽⴰ ⵙ ⵉⵏⵣⴰⵏ ⵉ ⵜⵎⵓⵜⵜⴳⴷ ⵏⵉⵖ ⵉⵍⵍⴰ ⴰⴷ ⵜⴼⴰⴽⴽⴷ ⴽⵓ ⴰⵎⴻⵙⵍⴰⵢ ⵙ ⵜⴰⵎⵙⵙⵉⵔⵜ ⵏ ⵍⵃⵎⴰⵇⵜ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "preferencias",
+      "indice": 124,
+      "original": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⴷ ⵜⵙⴼⵙⴰⴷ 10 fitted sheets ⴽⵓ ⴰⵙⵙ ⵏⵉⵖ ⴰⴷ ⵜⵜⵛⴷ 10 dry sweets ⴳ breakfast ⴱⵍⴰ drink?",
+      "propuesta": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⴷ ⵜⵟⵡⵉⴷ 10 ⴷⵔⴰⵒⵙ-ⵀⵓⵓⵙⵙⴻⵙ ⴽⵓ ⴰⵙⵙ ⵏⵉⵖ ⴰⴷ ⵜⵜⵛⴷ 10 ⴱⵉⵙⵛⵓⵉⵜⵙ ⵉⵇⵇⵓⵔⵏ ⵙ ⵚⵚⴱⴻⵃ ⴱⵍⴰ ⵎⴰ ⵜⵙⵓⴷ ⵡⴰⵍⵓ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "preferencias",
+      "indice": 125,
+      "original": "Would you rather sleep on an always-hot pillow, or shower under a showerhead that insults you while you wash?",
+      "propuesta": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⴷ ⵜⴳⵏⴷ ⵖ ⵍⵎⴻⵅⴻⴷⴷⴰ ⵜⵃⵎⴰ ⴷⵉⵎⴰ ⵏⵉⵖ ⴰⴷ ⵜⴷⵓⵛⵀⴷ ⵙ ⵒⵓⵎⵎⴻⴰⵓ ⵏ ⴷⵓⵓⵛⵀⴻ ⵉ ⴰⴽ ⵉⵜⵜⵙⴻⴱⴱ ⵎⴽⴰⵏⵏⴰ ⵜⴻⵜⵜⵖⵓⵎⵎⵓⴷ ⵉⵎⴰⵏ ⵏⵏⴽ ⵙ ⵚⵚⴰⴱⵓⵏ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "preferencias",
+      "indice": 126,
+      "original": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⴷ ⵜⴼⴼⵖⴷ ⵙ exile ⵙⴳ Morocco ⵏⵉⵖ ⵓⵔ ⵜⵣⵎⵉⵔⴷ ⴰⴷ ⵜⴼⴼⵖⴷ ⵙⴳ Morocco ⴰⵔ ⵜⵎⵎⵜⴷ?",
+      "propuesta": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⴷ ⵜⴼⴼⵖⴷ ⵙ ⵍⵎⴰⵏⴼⴰ ⵙⴳ ⵜⵎⵓⵔⵜ ⵏⵏⴽ ⵏⵉⵖ ⵓⵔ ⵜⵣⵎⵉⵔⴷ ⴰⴷ ⵜⴼⴼⵖⴷ ⴳⵉⵙ ⴰⵔ ⵜⵎⵎⵜⴷ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "preferencias",
+      "indice": 127,
+      "original": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⴷ ⵜⵙⴰⵡⴰⵍⴷ ⴷⴰⵢⵎⴰ ⵙ hand puppet ⵏⵉⵖ partner ⵏⵏⴽ ⴽⴰ ⴰⴷ ⵉⴳ silicone sex doll?",
+      "propuesta": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⴷ ⵜⵙⴰⵡⴰⵍⴷ ⴷⵉⵎⴰ ⵙ ⵎⴰⵔⵉⵓⵏⵏⴻⵜⵜⴻ ⵏ ⵓⴼⵓⵙ ⵏⵉⵖ ⴰⵎⴷⴷⴰⴽⴽⵯⵍ ⵏⵏⴽ ⴽⴰ ⴰⴷ ⵉⴳ ⵒⵓⵓⵒⵉⴻ ⵏ ⵍⵊⵉⵏⵙ ⵏ ⵙⵉⵍⵉⵛⵓⵏⴻ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "preferencias",
+      "indice": 128,
+      "original": "Would you rather wear a dinosaur costume to every job interview, or show up dressed as a clown at every wedding?",
+      "propuesta": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⴷ ⵜⵍⵙⴷ ⵛⵓⵙⵜⵓⵎⴻ ⵏ ⴷⵉⵏⵓⵙⴰⵓⵔⴻ ⵖ ⴽⵓ ⴻⵏⵜⵔⴻⵜⵉⴻⵏ ⵏ ⵜⵡⵓⵔⵉ ⵏⵉⵖ ⴰⴷ ⵜⴰⵡⴹⴷ ⵖ ⴽⵓ ⵜⴰⵎⵖⵔⴰ ⵙ ⵉⵙⵍⵙⴰ ⵏ ⵛⵍⵓⵡⵏ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "preferencias",
+      "indice": 129,
+      "original": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⴷ ⴰⴽ ⵉⴹⴼⵔ bumblebee ⴰⵎ Moon ⴽⵓ ⵜⵉⵣⵉ ⵏⵉⵖ ⴽⵓ ⵜⵉⴽⴽⵍⵜ ⵜⵔⵉⴷ ⴰⴷ ⵜⴼⴼⵖⴷ ⴰⴷ ⵜⴽⴽⵙⴷ keys ⵙⴳ anus ⵏ horse?",
+      "propuesta": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⴷ ⴰⴽ ⵉⴷⵓⵔ ⴱⵓⵓⵔⴷⵓⵏ ⴰⵎⵇⵇⵔⴰⵏ ⴰⵎ ⵡⴰⵢⵢⵓⵔ ⴽⵓ ⵜⵉⵣⵉ ⵏⵉⵖ ⴽⵓ ⵜⵉⴽⴽⵍⵜ ⵜⵔⵉⴷ ⴰⴷ ⵜⴼⴼⵖⴷ ⴰⴷ ⵜⴽⴽⵙⴷ ⵜⵉⵙⵓⵔⴰ ⵙⴳ ⵜⵇⴱⴰ ⵏ ⵜⴻⵔⵎⴰ ⵏ ⵓⵢⵉⵙ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "preferencias",
+      "indice": 130,
+      "original": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: robotic arm ⵏⵏⴽ ⴰⴷ ⵉⴳ kleptomaniac ⵏⵉⵖ robotic arm ⵏⵏⴽ ⴰⴷ ⵉⵜⵜⵉⵙ butt ⵏ ⵎⴷⴷⵏ?",
+      "propuesta": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⴷ ⴷⴰⵔⴽ ⵉⵍⵉ ⴰⵖⵉⵍ ⵔⵓⴱⵓⵜⵉⵇⵓⴻ ⵉⵜⵜⴻⴽⴽⴻⵙ ⵜⵉⵖⴰⵡⵙⵉⵡⵉⵏ ⵏⵉⵖ ⴰⵖⵉⵍ ⵔⵓⴱⵓⵜⵉⵇⵓⴻ ⵉⵜⵜⴻⵟⵟⴻⴼ ⵜⴻⵔⵎⴰ ⵏ ⵎⵉⴷⴷⵏ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "preferencias",
+      "indice": 131,
+      "original": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⴷ ⵉⵍⵉ ⵢⴰⵏ hair ⵏ 6 cm ⵉⵛⵛⵓⵔⵏ ⴱⴰⵀⵔⴰ ⴳ nose ⵏⵏⴽ ⵓ ⵓⵔ ⵉⵔⵥⵥⴰ ⵏⵉⵖ ⴰⴷ ⵜⵜⵛⴷ pizza ⵙ chocolate spread ⴽⴰ?",
+      "propuesta": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⴷ ⵉⵍⵉ ⵢⴰⵏ ⴰⵣⵣⴰⵔ ⵏ 6 ⵛⵎ ⵉⵛⵛⵓⵔⵏ ⴱⴰⵀⵔⴰ ⵖ ⵓⵏⵣⴰⵔ ⵏⵏⴽ ⵓ ⵓⵔ ⵉⵔⵥⵥⴰ ⵏⵉⵖ ⴰⴷ ⵜⵜⵛⴷ ⵒⵉⵣⵣⴰ ⵙ Nutella ⴽⴰ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "preferencias",
+      "indice": 132,
+      "original": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: face ⵏ butt ⵎⴰⵛⴰ body ⴰⴼⵓⵍⴽⵉ ⴱⴰⵀⵔⴰ ⵏⵉⵖ face ⴰⵙⵙⴰⴼⴰ ⵎⴰⵛⴰ body ⵉⵅⵛⵏ?",
+      "propuesta": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⵓⴷⵎ ⵉⵅⵛⵏ ⵎⴰⵛⴰ ⵜⴼⴻⴽⴽⴰ ⵉⴼⵓⵍⴽⵉⵏ ⴱⴰⵀⵔⴰ ⵏⵉⵖ ⵓⴷⵎ ⵉⴼⵓⵍⴽⵉ ⵎⴰⵛⴰ ⵜⴼⴻⴽⴽⴰ ⵉⵅⵛⵏ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "preferencias",
+      "indice": 133,
+      "original": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: relationship ⵉⵛⵛⴰⵔⵏ ⵙ trust ⵎⴰⵛⴰ ⴱⵍⴰ passion ⵏⵉⵖ relationship ⵉⵛⵛⴰⵔⵏ ⵙ passion ⵎⴰⵛⴰ ⴱⵍⴰ trust?",
+      "propuesta": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⵍⵄⴰⵍⴰⵇⴰ ⵉⵛⵛⴰⵔⵏ ⵙ ⵜⵉⵇⴰ ⵎⴰⵛⴰ ⴱⵍⴰ ⵍⵃⴻⵔⵇⴰ ⵏ ⵜⴰⵢⵔⵉ ⵏⵉⵖ ⵍⵄⴰⵍⴰⵇⴰ ⵉⵛⵛⴰⵔⵏ ⵙ ⵛⵛⴻⵀⵡⴰ ⵎⴰⵛⴰ ⴱⵍⴰ ⵜⵉⵇⴰ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "preferencias",
+      "indice": 134,
+      "original": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: allergy ⵉⵅⵛⵏ ⵉ sugar ⵏⵉⵖ allergy ⵉⵅⵛⵏ ⵉ oral sex?",
+      "propuesta": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⵍⵍⴻⵔⴳⵉⴻ ⵉⵅⵛⵏ ⵉ ⵙⵙⴻⴽⴽⵡⴰⵔ ⵏⵉⵖ ⴰⵍⵍⴻⵔⴳⵉⴻ ⵉⵅⵛⵏ ⵉ ⵍⵄⴰⵍⴰⵇⴰ ⵏ ⵍⵊⵉⵏⵙ ⵙ ⵉⵎⵉ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "preferencias",
+      "indice": 135,
+      "original": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: foreplay ⵉⵅⵛⵏ ⴱⴰⵀⵔⴰ ⴷ friends ⵏⵏⴽ ⵏⵉⵖ foreplay ⵉⴼⵓⵍⴽⵉⵏ ⴱⴰⵀⵔⴰ ⴷ grandparents ⵏⵏⴽ?",
+      "propuesta": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⵒⵔⵉⵍⵉⵎⵉⵏⴰⵉⵔⴻⵙ ⵉⵅⵛⵏ ⴱⴰⵀⵔⴰ ⴷ ⵉⵎⴷⴷⵓⴽⴽⴰⵍ ⵏⵏⴽ ⵏⵉⵖ ⵒⵔⵉⵍⵉⵎⵉⵏⴰⵉⵔⴻⵙ ⵉⴼⵓⵍⴽⵉⵏ ⴱⴰⵀⵔⴰ ⴷ ⵉⵊⴷⴷⴰⴷ ⵏⵏⴽ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "preferencias",
+      "indice": 136,
+      "original": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: pubic hair ⴳ ⵓⵎⴹⵉⵇ ⵏ teeth ⵏⵉⵖ teeth ⴳ ⵓⵎⴹⵉⵇ ⵏ pubic hair?",
+      "propuesta": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⵣⵣⴰⵔ ⵏ ⵍⵄⴰⵡⵔⴰ ⵖ ⵓⵎⴹⵉⵇ ⵏ ⵜⵓⵖⵎⴰⵙ ⵏⵉⵖ ⵜⵓⵖⵎⴰⵙ ⵖ ⵓⵎⴹⵉⵇ ⵏ ⵓⵣⴰⵔ ⵏ ⵍⵄⴰⵡⵔⴰ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "preferencias",
+      "indice": 137,
+      "original": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: voice ⵏ baby ⵜⵓⴷⵔⵜ ⴽⵓⵍⵍⵓ ⵏⵉⵖ voice ⵏ old person ⵜⵓⴷⵔⵜ ⴽⵓⵍⵍⵓ?",
+      "propuesta": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⵚⵚⵓⵜ ⵏ ⴰⵔⴱⴰ ⴰⵎⵥⵢⴰⵏ ⵜⵓⴷⵔⵜ ⴽⵓⵍⵍⵓ ⵏⵉⵖ ⵚⵚⵓⵜ ⵏ ⵓⵎⵖⴰⵔ ⵜⵓⴷⵔⵜ ⴽⵓⵍⵍⵓ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "preferencias",
+      "indice": 138,
+      "original": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⴷ ⵜⵙⵙⵓⵜⵔⴷ loan ⵙⴳ mafia ⵃⵎⴰ ⴰⴷ ⵜⵅⵍⵍⵚⴷ debt ⵏⵉⵖ ⴰⴷ ⵜⵙⵙⵓⴼⵖⴷ ⵢⴰⵏ ⵜⵙⵙⵓⵜⵔⴷ ransom?",
+      "propuesta": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴷⴰⵔⴽ ⴷⴷⵉⵏ: ⴰⴷ ⵜⵙⵍⴼⴷ ⵉⴷⵔⵉⵎⵏ ⵙⴳ ⵎⴰⴼⵉⴰ ⵃⵎⴰ ⴰⴷ ⵜⵅⵍⵍⵚⴷ ⴷⴷⵉⵏ ⵏⵏⴽ ⵏⵉⵖ ⴰⴷ ⵜⵅⵟⴼⴷ ⵢⴰⵏ ⵉ ⵜⵙⵙⵏⴷ ⵓ ⵜⵙⵙⵓⵜⵔⴷ ⵉⴷⵔⵉⵎⵏ ⵃⵎⴰ ⴰⴷ ⵜ ⵜⴰⴳⵢⴷ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "preferencias",
+      "indice": 139,
+      "original": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⴷ ⵜⵅⴷⵎⴷ 1 year ⵜⵙⴼⴹⴷ toilets ⵏ prison ⵏⵉⵖ ⴰⴷ ⵜⵇⵇⵉⵎⴷ 3 months ⴳ psychiatric hospital ⵙ error?",
+      "propuesta": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⴷ ⵜⵅⴷⵎⴷ 1 ⵓⵙⴳⴳⵯⴰⵙ ⵜⵙⴼⴹⴷ ⵜⵓⵉⵍⴻⵜⵜⴻⵙ ⵏ ⵍⵃⴱⵙ ⵏⵉⵖ ⴰⴷ ⵜⵇⵇⵉⵎⴷ 3 ⵡⴰⵢⵢⵓⵔⵏ ⵖ ⵀⵓⵒⵉⵜⴰⵍ ⵒⵙⵢⵛⵀⵉⴰⵜⵔⵉⵇⵓⴻ ⵙ ⵜⵓⵛⴹⴰ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "preferencias",
+      "indice": 140,
+      "original": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⴷ ⵜⵎⵓⵇⵇⵍⴷ ⵢⴰⵏ ⵉⵜⵜⵇⵇⵓ ⵏⵉⵖ ⴰⴷ ⴽ ⵎⵓⵇⵇⵍⵏ ⵎⴰ ⵜⵇⵇⵓⴷ?",
+      "propuesta": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⴷ ⵜⵥⵕⴷ ⵢⴰⵏ ⵉⵙⴽⵔ ⵍⵄⴰⵍⴰⵇⴰ ⵏ ⵍⵊⵉⵏⵙ ⵏⵉⵖ ⴰⴷ ⴽ ⵥⵕⵏ ⵎⴰ ⵜⵙⴽⵔⴷ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "preferencias",
+      "indice": 141,
+      "original": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⴷ ⵜⴷⵔⴷ ⵙ boxing gloves ⴳ ⵉⴼⴰⵙⵙⵏ ⵏⵉⵖ ⴰⴷ ⵜⴷⵔⴷ ⵙ swim fins ⴳ ⵉⴹⴰⵕⵏ?",
+      "propuesta": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⴷ ⵜⴷⵔⴷ ⵙ ⴳⴰⵏⵜⵙ ⵏ ⴱⵓⵅⴻ ⵖ ⵉⴼⴰⵙⵙⵏ ⵏⵉⵖ ⴰⴷ ⵜⴷⵔⴷ ⵙ ⵒⴰⵍⵎⴻⵙ ⵏ ⵏⴰⵜⴰⵜⵉⵓⵏ ⵖ ⵉⴹⴰⵔⵏ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "preferencias",
+      "indice": 142,
+      "original": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⴷ ⵜⴷⵔⴷ ⴳ society ⵏ “1984” ⵏⵉⵖ ⴰⴷ ⵜⴷⵔⴷ ⴳ total anarchy?",
+      "propuesta": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⴷ ⵜⴷⵔⴷ ⵖ ⵍⵎⵓⵊⵜⴰⵎⴰⵄ ⵏ «1984» ⵏⵉⵖ ⴰⴷ ⵜⴷⵔⴷ ⵖ ⴰⵏⴰⵔⴽⵉ ⴽⴰⵎⵍⴰ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "preferencias",
+      "indice": 143,
+      "original": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⴷ ⵜⴷⵔⴷ ⴳ world ⴱⵍⴰ porno ⵏⵉⵖ ⴰⴷ ⵜⴷⵔⴷ ⴳ world ⵏⵏⴰ ⴳ ⵢⴰⵜ Purge ⵜⴰⵍⵍⴰ ⴽⵓ ⵓⵙⴳⴳⵯⴰⵙ?",
+      "propuesta": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⴷ ⵜⴷⵔⴷ ⵖ ⵓⵎⴰⴹⴰⵍ ⴱⵍⴰ ⵒⵓⵔⵏⵓ ⵏⵉⵖ ⴰⴷ ⵜⴷⵔⴷ ⵖ ⵓⵎⴰⴹⴰⵍ ⵏⵏⴰ ⴳ ⵢⴰⵜ The Purge ⵜⴰⵍⵍⴰ ⴽⵓ ⵓⵙⴳⴳⵯⴰⵙ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "preferencias",
+      "indice": 144,
+      "original": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⴷ ⵜⵔⴰⵔⴷ ⴽⵓ ⵙⵙⴱⴰⵃ ⵎⴰ ⵜⴽⴽⵔⴷ ⵏⵉⵖ ⴰⴷ ⴷⴰⵔⴽ ⵜⵉⵍⵉ incontinence?",
+      "propuesta": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⴰⴷ ⵜⵇⵢⵉⴹ ⴽⵓ ⵚⵚⴱⴻⵃ ⵎⴰ ⵜⴽⴽⵔⴷ ⵏⵉⵖ ⵓⵔ ⵜⵣⵎⵉⵔⴷ ⴰⴷ ⵜⵃⴱⵙⴷ ⵍⴱⵓⵍ ⵏⵏⴽ?"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "preferencias",
+      "indice": 145,
+      "original": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: tea ⵉⵃⵎⴰⵏ ⴰⴷ ⵉⵖⵍⵉ ⴼ laptop ⴰⵎⴰⵢⵏⵓ ⵏⵏⴽ ⵏⵉⵖ tea ⵉⵃⵎⴰⵏ ⴰⴷ ⵉⵖⵍⵉ ⴼ genitals ⵏⵏⴽ?",
+      "propuesta": "ⵎⴰ ⵜⵙⵜⴰⵢⴷ: ⵜⵙⴻⵖⵍⵉⴷ ⵍⴽⴰⵙⵙ ⵏ ⵡⴰⵜⴰⵢ ⵉⵃⵎⴰⵏ: ⴰⴷ ⵉⵖⵍⵉ ⵖⴼ ⵓⵔⴷⵉⵏⴰⵜⴻⵓⵔ ⴰⵎⴰⵢⵏⵓ ⵏⵏⴽ ⵏⵉⵖ ⵖⴼ ⵍⵄⴰⵡⵔⴰ ⵏⵏⴽ?"
     }
   ],
   "siguiente": [
     "ios",
-    "preferencias",
-    75
+    "verdades",
+    0
   ]
 }
 <!-- AUDIT-END -->
