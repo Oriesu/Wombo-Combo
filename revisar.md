@@ -310,7 +310,14 @@ No quedan dudas específicas documentadas que requieran una entrada independient
         ]
       ]
     },
-    "non_ios": {}
+    "non_ios": {
+      "rules": [
+        [
+          0,
+          32
+        ]
+      ]
+    }
   },
   "cambios": [
     {
@@ -15264,11 +15271,67 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 299,
       "original": "makdoengj henj",
       "propuesta": "raemx naizmak"
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "rules",
+      "indice": 1,
+      "original": "Daeklaeng neix mwngz dwg «boux raemxsim». Seizlawz siengj raemxda bae boux ndeu couh ndaej; de aeu gangj vah daezraemx dauq. Mbouj gangj couh gwn 1 bak.",
+      "propuesta": "Daeklaeng neix mwngz dwg boux rox raemxsim. Seizlawz siengj gyaep da hawj boux cawz youzgiq lawz couh ndaej; de aeu gangj vah daezraemx dauq. Mbouj gangj couh gwn 1 bak."
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "rules",
+      "indice": 5,
+      "original": "Ndaw song round neix, mwngz gangj vah seiz aeu daegdaengq fat loek aen sing hoj ndeu.",
+      "propuesta": "Ndaw song loen neix, gangj vah seiz aeu fat sing s baenz x."
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "rules",
+      "indice": 7,
+      "original": "Ndaw gaiq youq neix, bouxlawz caengz ndaej gwn laeuj haenq couh byaij bae gwn beer, couh aeu gwn song bouh.",
+      "propuesta": "Ndaw youzgiq neix, bouxlawz mbouj gamj gwn laeuj haenq aeu gwn bijlaeuj, couh aeu gwn song bouh."
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "rules",
+      "indice": 9,
+      "original": "Cungj fwngz roxnaeuz gyaeujsaen ndeu. Daengz gaiq youq sat mbouj ndaej oet aen mwngz sienq haenx.",
+      "propuesta": "Senj coengx fwngz roxnaeuz gyaeujsaen. Daengz youzgiq sat mbouj ndaej oet baih mwngz senj haenx."
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "rules",
+      "indice": 12,
+      "original": "Mwngz dwg Cupid: sienq song boux guh song boux gyaez. Boux ndeu gwn, bouxwnq caemh gwn.",
+      "propuesta": "Mwngz dwg saenz gyaez: senj song boux cawz youzgiq baenz song boux gyaez. Boux ndeu gwn, bouxwnq caemh gwn."
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "rules",
+      "indice": 16,
+      "original": "Daengz gaiq youq sat, bouxlawz siengj bae gwnz gvanq aeu gwn liux boi bonjfaenh gonq.",
+      "propuesta": "Daengz youzgiq sat, bouxlawz siengj bae gvanq aeu gwn liux boi bonjfaenh gonq."
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "rules",
+      "indice": 24,
+      "original": "Danghnaeuz hwhneix miz marijuana, ndaw song round laeng gij «1 bak» gaij baenz «1 gaemz smoke». Danghnaeuz mbouj miz roxnaeuz player mbouj smoke, gij bak de song bouh ☺️.",
+      "propuesta": "Danghnaeuz haemh neix miz daemzmaz, ndaw song loen laeng gij «1 bak» gaij baenz «1 gaemz fwn». Danghnaeuz mbouj miz roxnaeuz boux cawz youzgiq mbouj cug, gij bak de song bouh ☺️."
+    },
+    {
+      "ruta": "non_ios/game_data_za.json",
+      "lista": "rules",
+      "indice": 32,
+      "original": "Youq giz youz, song baez mwngz ndaej hawj player aenwnq guh daezmuengh daiq mwngz. Baez ndeu mwngz aeu guh daezmuengh daiq player aenwnq. Danghnaeuz youz sat le mwngz lij miz guh, gyoengq de ndaej boiqsouh mwngz.",
+      "propuesta": "Ndaw youzgiq, song baez mwngz ndaej hawj bouxwnq guh daezmuengh dingj mwngz. Baez ndeu mwngz aeu guh daezmuengh dingj bouxwnq. Danghnaeuz youzgiq sat le mwngz caengz guh daezmuengh aen haenx, gyoengq de ndaej boiqsouh mwngz."
     }
   ],
   "siguiente": [
     "non_ios",
-    "rules",
+    "frikiQuestions",
     0
   ]
 }
