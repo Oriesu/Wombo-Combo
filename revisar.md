@@ -278,7 +278,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          159
+          251
         ]
       ]
     },
@@ -1754,12 +1754,61 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 150,
       "original": "Quay tay cho món đồ đầu tiên bạn nhìn thấy trong 10 giây.",
       "propuesta": "Giả vờ quay tay cho món đồ đầu tiên bạn nhìn thấy trong 10 giây."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "retos",
+      "indice": 169,
+      "original": "rap ứng tác trong 10 giây.",
+      "propuesta": "Rap ứng tác trong 10 giây."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "retos",
+      "indice": 201,
+      "original": "Nhảy cọ sát với người bên phải.",
+      "propuesta": "Nhảy cọ xát với người bên phải."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "retos",
+      "indice": 205,
+      "original": "Bò bằng bốn chi và bắt chước một con chó đang uống nước.",
+      "propuesta": "Chống cả hai tay và hai chân xuống sàn, bắt chước chó đang uống nước."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "retos",
+      "indice": 206,
+      "original": "Bò bằng bốn chi và sủa như cún con.",
+      "propuesta": "Chống cả hai tay và hai chân xuống sàn, sủa như cún con."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "retos",
+      "indice": 217,
+      "original": "Nhận một cái vỗ/tát từ người chơi khác.",
+      "propuesta": "Để một người chơi khác tát bạn một cái."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "retos",
+      "indice": 222,
+      "original": "Chọn ngẫu nhiên một Instagram tin rồi đăng tin của bạn bắt chước giống nhất có thể. Họ có nhận ra không?",
+      "propuesta": "Chọn ngẫu nhiên một story trên Instagram rồi đăng story bắt chước giống nhất có thể. Họ có nhận ra không?"
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "retos",
+      "indice": 246,
+      "original": "Bạn và ---- trình diễn trên sàn. Ai làm tệ hơn phải làm thử thách do cả nhóm chọn.",
+      "propuesta": "Bạn và ---- trình diễn catwalk. Ai làm tệ hơn phải làm thử thách do cả nhóm chọn."
     }
   ],
   "siguiente": [
     "ios",
-    "retos",
-    160
+    "equipos",
+    0
   ]
 }
 <!-- AUDIT-END -->
