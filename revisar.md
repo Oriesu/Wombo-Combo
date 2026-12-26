@@ -280,6 +280,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           251
         ]
+      ],
+      "equipos": [
+        [
+          0,
+          113
+        ]
       ]
     },
     "non_ios": {}
@@ -1803,11 +1809,46 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 246,
       "original": "Bạn và ---- trình diễn trên sàn. Ai làm tệ hơn phải làm thử thách do cả nhóm chọn.",
       "propuesta": "Bạn và ---- trình diễn catwalk. Ai làm tệ hơn phải làm thử thách do cả nhóm chọn."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "equipos",
+      "indice": 4,
+      "original": "---- bạn có 1 phút ghi nhớ quần áo đội kia. Sau đó ra ngoài khi họ chuẩn bị 6 câu hỏi. Trả lời đúng 3 câu thì đội bạn thắng.",
+      "propuesta": "----, bạn có 1 phút ghi nhớ quần áo đội kia. Sau đó ra ngoài khi họ chuẩn bị 6 câu hỏi về trang phục của họ. Trả lời đúng 3 câu thì đội bạn thắng."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "equipos",
+      "indice": 49,
+      "original": "Mỗi đội chọn người có đùi đẹp nhất. Thi đứng lên ngồi xuống trong 20 giây.",
+      "propuesta": "Mỗi đội chọn người có đùi đẹp nhất. Hai người thi squat trong 20 giây, ai làm được nhiều hơn thì thắng."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "equipos",
+      "indice": 51,
+      "original": "Mỗi đội chọn một đại diện và đặt một cốc nhựa rỗng ở mép bàn. Ai búng cốc lộn một vòng trên không và tiếp đất úp ngược thành công trước thì thắng.",
+      "propuesta": "Mỗi đội chọn một đại diện và đặt một cốc nhựa rỗng ở mép bàn. Ai búng cốc lộn một vòng trên không và đáp xuống bàn úp ngược thành công trước thì thắng."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "equipos",
+      "indice": 83,
+      "original": "Đội đầu tiên chụp ảnh tự sướng cả nhóm mà mọi người cùng làm một khuôn mặt hoặc động tác thắng.",
+      "propuesta": "Đội đầu tiên chụp selfie cả nhóm mà mọi người cùng làm một biểu cảm hoặc động tác thắng."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "equipos",
+      "indice": 103,
+      "original": "Hai đội lần lượt trêu chọc đối phương một cách sáng tạo, không được lặp lại. Đội đầu tiên cạn ý tưởng thua vòng này.",
+      "propuesta": "Hai đội lần lượt chửi đối phương một cách sáng tạo, không được lặp lại. Đội đầu tiên cạn ý tưởng thua vòng này."
     }
   ],
   "siguiente": [
     "ios",
-    "equipos",
+    "yoNuncaFrases",
     0
   ]
 }
