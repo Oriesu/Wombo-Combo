@@ -284,7 +284,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "equipos": [
         [
           0,
-          64
+          113
         ]
       ]
     },
@@ -1543,12 +1543,82 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 49,
       "original": "Har jamoa son mushaklari eng kuchli o‘yinchini tanlaydi. 20 soniyada kim ko‘proq squat qilsa yutadi.",
       "propuesta": "Har jamoa sonlari eng zo‘r o‘yinchini tanlaydi. 20 soniyada kim ko‘proq o‘tirib-tursa, yutadi."
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "equipos",
+      "indice": 66,
+      "original": "TikTokda post joylagan o‘yinchilari eng ko‘p jamoa raundni yutqazadi.",
+      "propuesta": "Instagram Reels’ga video joylagan o‘yinchilari eng ko‘p jamoa raundni yutqazadi."
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "equipos",
+      "indice": 73,
+      "original": "C, M va T harflaridan boshlanadigan bittadan buyumni birinchi topgan jamoa yutadi.",
+      "propuesta": "K, M va T harflaridan boshlanadigan bittadan buyumni birinchi topgan jamoa yutadi."
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "equipos",
+      "indice": 75,
+      "original": "Instagramda ex’ini hali ham follow qiladiganlari ko‘proq jamoa yutadi.",
+      "propuesta": "Instagramda sobiq sevgilisini hali ham kuzatadigan a’zolari ko‘proq jamoa yutadi."
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "equipos",
+      "indice": 79,
+      "original": "Tilini burningga birinchi tekkiza olgan o‘yinchi jamoasiga g‘alaba olib keladi.",
+      "propuesta": "Tilini o‘z burniga tekkiza olgan o‘yinchi jamoasiga g‘alaba olib keladi."
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "equipos",
+      "indice": 83,
+      "original": "Hamma bir xil yuz ifodasini qilgan guruh selfisini birinchi olgan jamoa yutadi.",
+      "propuesta": "Hamma bir xil imo-ishora yoki yuz ifodasini qilgan guruh selfisini birinchi olgan jamoa yutadi."
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "equipos",
+      "indice": 88,
+      "original": "Bu o‘yinni o‘ynashni taklif qilgan dahoni tabriklaymiz. Uning jamoasi bu raundni avtomatik ravishda yutadi.",
+      "propuesta": "Bu o‘yinni o‘ynashni taklif qilgan dahoni tabriklaymiz. Jamoang bu raundni avtomatik yutadi."
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "equipos",
+      "indice": 97,
+      "original": "Jamoaviy ravishda Eurovision qo‘shiqlarining eng ko‘p nakoratini kuylay olgan jamoa yutadi.",
+      "propuesta": "Jahon chempionati qo‘shiqlaridan eng ko‘p naqoratni birgalikda kuylay olgan jamoa yutadi."
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "equipos",
+      "indice": 99,
+      "original": "A'zolari jami eng ko'p soat va uzuklarga ega bo'lgan jamoa g'alaba qozonadi",
+      "propuesta": "A’zolaridagi jami soat va uzuklar soni eng ko‘p jamoa yutadi."
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "equipos",
+      "indice": 100,
+      "original": "Eng qimmat outfit egasi bor jamoa yutadi.",
+      "propuesta": "Eng qimmat kiyim kiygan o‘yinchisi bor jamoa yutadi."
+    },
+    {
+      "ruta": "ios/game_data_uz_UZ.json",
+      "lista": "equipos",
+      "indice": 102,
+      "original": "Bugundan oldin Wombo Combo o‘ynagan bo‘lsang qo‘l ko‘tar. Ko‘proq qo‘l ko‘tarilgan jamoa yutadi.",
+      "propuesta": "Shu kechadan oldin Wombo Combo o‘ynagan bo‘lsang qo‘l ko‘tar. Ko‘proq qo‘l ko‘tarilgan jamoa yutadi."
     }
   ],
   "siguiente": [
     "ios",
-    "equipos",
-    65
+    "yoNuncaFrases",
+    0
   ]
 }
 <!-- AUDIT-END -->
