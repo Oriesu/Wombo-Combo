@@ -304,7 +304,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "impostorComunes": [
         [
           0,
-          99
+          199
         ]
       ]
     },
@@ -12973,12 +12973,712 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 99,
       "original": "ⵣ-ⵣⵉⵜⵏⵙⵏ",
       "propuesta": "ⴼⵉⵍ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 100,
+      "original": "ⴽⴰⵡⴽⴰⵡⵉⵏⵓ",
+      "propuesta": "salade"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 101,
+      "original": "ⴽⴰⵡⴽⴰⵡⵏⵎ",
+      "propuesta": "escalade"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 102,
+      "original": "ⴽⴰⵡⴽⴰⵡⵏⴰ",
+      "propuesta": "ⵜⴰⵖⵔⴷⵎⵜ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 103,
+      "original": "ⴽⴰⵡⴽⴰⵡⵏⵙⵏ",
+      "propuesta": "bureau"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 104,
+      "original": "ⵍ-ⵍⵓⵣⵉⵏⵓ",
+      "propuesta": "escrime"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 105,
+      "original": "ⵍ-ⵍⵓⵣⵏⵎ",
+      "propuesta": "spaghetti"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 106,
+      "original": "ⵍ-ⵍⵓⵣⵏⴰ",
+      "propuesta": "ⵍⵎⵔⵉⵢⴰ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 107,
+      "original": "ⵍ-ⵍⵓⵣⵏⵙⵏ",
+      "propuesta": "ski"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 108,
+      "original": "ⵍ-ⴱⵉⵙⴽⵡⵉⵏⵓ",
+      "propuesta": "gare"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 109,
+      "original": "ⵍ-ⴱⵉⵙⴽⵡⵉⵏⵎ",
+      "propuesta": "stade"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 110,
+      "original": "ⵍ-ⴱⵉⵙⴽⵡⵉⵏⴰ",
+      "propuesta": "étagère"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 111,
+      "original": "ⵍ-ⴱⵉⵙⴽⵡⵉⵏⵙⵏ",
+      "propuesta": "ⵉⵎⵜⵉⵃⴰⵏ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 112,
+      "original": "ⵛ-ⵛⴽⵍⴰⵜⵉⵏⵓ",
+      "propuesta": "ⵔⵓⵃ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 113,
+      "original": "ⵛ-ⵛⴽⵍⴰⵜⵏⵎ",
+      "propuesta": "pharmacie"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 114,
+      "original": "ⵛ-ⵛⴽⵍⴰⵜⵏⴰ",
+      "propuesta": "foire"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 115,
+      "original": "ⵛ-ⵛⴽⵍⴰⵜⵏⵙⵏ",
+      "propuesta": "flamant rose"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 116,
+      "original": "ⵍ-ⵃⵍⵡⴰⵏⵓ",
+      "propuesta": "flan"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 117,
+      "original": "ⵍ-ⵃⵍⵡⴰⵏⵎ",
+      "propuesta": "flûte"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 118,
+      "original": "ⵍ-ⵃⵍⵡⴰⵏⴰ",
+      "propuesta": "ⵜⴰⵡⵍⴰⴼⵜ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 119,
+      "original": "ⵍ-ⵃⵍⵡⴰⵏⵙⵏ",
+      "propuesta": "photographe"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 120,
+      "original": "ⵍ-ⵎⵙⴽⴰⵏⵓ",
+      "propuesta": "évier"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 121,
+      "original": "ⵍ-ⵎⵙⴽⴰⵏⵎ",
+      "propuesta": "ⵍⴼⵔⵉⵣ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 122,
+      "original": "ⵍ-ⵎⵙⴽⴰⵏⴰ",
+      "propuesta": "ⵊⴰⵏⴰⵣⴰ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 123,
+      "original": "ⵍ-ⵎⵙⴽⴰⵏⵙⵏ",
+      "propuesta": "fourgonnette"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 124,
+      "original": "ⵍ-ⵇⵔⵄⴰⵏⵓ",
+      "propuesta": "ⵍⴽⵓⵔⵔⴰ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 125,
+      "original": "ⵍ-ⵇⵔⵄⴰⵏⵎ",
+      "propuesta": "ⵍⴱⵉⵙⴽⵡⵉ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 126,
+      "original": "ⵍ-ⵇⵔⵄⴰⵏⴰ",
+      "propuesta": "ⵜⴰⴼⵓⵍⵍⵓⵙⵜ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 127,
+      "original": "ⵍ-ⵇⵔⵄⴰⵏⵙⵏ",
+      "propuesta": "crevette"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 128,
+      "original": "ⵍ-ⵎⵓⵏⴰⴹⴰⵏⵓ",
+      "propuesta": "ⴰⵎⵓⵛⵛ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 129,
+      "original": "ⵍ-ⵎⵓⵏⴰⴹⴰⵏⵎ",
+      "propuesta": "ⵃⵔⵉⵔⴰ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 130,
+      "original": "ⵍ-ⵎⵓⵏⴰⴹⴰⵏⴰ",
+      "propuesta": "salle de sport"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 131,
+      "original": "ⵍ-ⵎⵓⵏⴰⴹⴰⵏⵙⵏ",
+      "propuesta": "glacier"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 132,
+      "original": "ⵙ-ⵙⴰⴱⵓⵏⵉⵏⵓ",
+      "propuesta": "remise des diplômes"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 133,
+      "original": "ⵙ-ⵙⴰⴱⵓⵏⵏⵎ",
+      "propuesta": "granité"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 134,
+      "original": "ⵙ-ⵙⴰⴱⵓⵏⵏⴰ",
+      "propuesta": "ⴱⵔⵓⵔⵉ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 135,
+      "original": "ⵙ-ⵙⴰⴱⵓⵏⵏⵙⵏ",
+      "propuesta": "robinet"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 136,
+      "original": "ⵛ-ⵛⴰⵎⵒⵡⴰⵏⵉⵏⵓ",
+      "propuesta": "grillon"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 137,
+      "original": "ⵛ-ⵛⴰⵎⵒⵡⴰⵏⵏⵎ",
+      "propuesta": "gant"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 138,
+      "original": "ⵛ-ⵛⴰⵎⵒⵡⴰⵏⵏⴰ",
+      "propuesta": "guitare"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 139,
+      "original": "ⵛ-ⵛⴰⵎⵒⵡⴰⵏⵏⵙⵏ",
+      "propuesta": "hamburger"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 140,
+      "original": "ⵜ-ⵜⵉⴷⵉⵏⵓ",
+      "propuesta": "glace sucrée"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 141,
+      "original": "ⵜ-ⵜⵉⴷⵏⵎ",
+      "propuesta": "hippopotame"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 142,
+      "original": "ⵜ-ⵜⵉⴷⵏⴰ",
+      "propuesta": "hockey"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 143,
+      "original": "ⵜ-ⵜⵉⴷⵏⵙⵏ",
+      "propuesta": "ⵜⴰⵡⴻⵟⵟⵓⴼⵜ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 144,
+      "original": "ⵊⴰⵠⵉⵍⵉⵏⵓ",
+      "propuesta": "ⴰⴼⵔⵔⴰⵏ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 145,
+      "original": "ⵊⴰⵠⵉⵍⵏⵎ",
+      "propuesta": "ⵙⴱⵉⵟⴰⵔ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 146,
+      "original": "ⵊⴰⵠⵉⵍⵏⴰ",
+      "propuesta": "hôtel"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 147,
+      "original": "ⵊⴰⵠⵉⵍⵏⵙⵏ",
+      "propuesta": "aimant"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 148,
+      "original": "ⵔⵔⴰⵣⵡⴰⵔⵉⵏⵓ",
+      "propuesta": "imprimante"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 149,
+      "original": "ⵔⵔⴰⵣⵡⴰⵔⵏⵎ",
+      "propuesta": "tisane"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 150,
+      "original": "ⵔⵔⴰⵣⵡⴰⵔⵏⴰ",
+      "propuesta": "ⵜⴰⵊⴰⵣⵉⵔⵜ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 151,
+      "original": "ⵔⵔⴰⵣⵡⴰⵔⵏⵙⵏ",
+      "propuesta": "ⵉⵍⴼ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 152,
+      "original": "ⴷⵓⵏⵜⵉⴼⵔⵉⵙⵉⵏⵓ",
+      "propuesta": "jambon"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 153,
+      "original": "ⴷⵓⵏⵜⵉⴼⵔⵉⵙⵏⵎ",
+      "propuesta": "jardinier"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 154,
+      "original": "ⴷⵓⵏⵜⵉⴼⵔⵉⵙⵏⴰ",
+      "propuesta": "ⵊⵉⵔⴰⴼⴰ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 155,
+      "original": "ⴷⵓⵏⵜⵉⴼⵔⵉⵙⵏⵙⵏ",
+      "propuesta": "judo"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 156,
+      "original": "ⴰⴼⵓⵍⵍⵓⵙⵉⵏⵓ",
+      "propuesta": "ⵍⵇⴰⴹⵉ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 157,
+      "original": "ⴰⴼⵓⵍⵍⵓⵙⵏⵎ",
+      "propuesta": "kiwi"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 158,
+      "original": "ⴰⴼⵓⵍⵍⵓⵙⵏⴰ",
+      "propuesta": "laboratoire"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 159,
+      "original": "ⴰⴼⵓⵍⵍⵓⵙⵏⵙⵏ",
+      "propuesta": "lampe"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 160,
+      "original": "ⵜⴰⴼⵓⵏⴰⵙⵜⵉⵏⵓ",
+      "propuesta": "crayon"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 161,
+      "original": "ⵜⴰⴼⵓⵏⴰⵙⵜⵏⵎ",
+      "propuesta": "machine à laver"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 162,
+      "original": "ⵜⴰⴼⵓⵏⴰⵙⵜⵏⴰ",
+      "propuesta": "ⵍⵃⵍⵉⴱ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 163,
+      "original": "ⵜⴰⴼⵓⵏⴰⵙⵜⵏⵙⵏ",
+      "propuesta": "ⵉⵣⵎ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 164,
+      "original": "ⴰⵖⵢⵓⵍⵉⵏⵓ",
+      "propuesta": "ⴰⴷⵍⵉⵙ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 165,
+      "original": "ⴰⵖⵢⵓⵍⵏⵎ",
+      "propuesta": "lièvre"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 166,
+      "original": "ⴰⵖⵢⵓⵍⵏⴰ",
+      "propuesta": "ⵍⵃⴰⵎⴹ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 167,
+      "original": "ⴰⵖⵢⵓⵍⵏⵙⵏ",
+      "propuesta": "jus de citron"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 168,
+      "original": "ⵉⵙⵍⵎⴰⵏⵉⵏⵓ",
+      "propuesta": "ⴰⵏⵥⴰⵔ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 169,
+      "original": "ⵉⵙⵍⵎⴰⵏⵏⵎ",
+      "propuesta": "perroquet"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 170,
+      "original": "ⵉⵙⵍⵎⴰⵏⵏⴰ",
+      "propuesta": "luciole"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 171,
+      "original": "ⵉⵙⵍⵎⴰⵏⵏⵙⵏ",
+      "propuesta": "ⴰⵢⵢⵓⵔ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 172,
+      "original": "ⵉⴼⵓⵍⵍⵓⵙⵏⵉⵏⵓ",
+      "propuesta": "ⵜⵜⴼⴰⵃ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 173,
+      "original": "ⵉⴼⵓⵍⵍⵓⵙⵏⵏⵎ",
+      "propuesta": "carte"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 174,
+      "original": "ⵉⴼⵓⵍⵍⵓⵙⵏⵏⴰ",
+      "propuesta": "ⴰⴼⴻⵔⵜⵟⵓ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 175,
+      "original": "ⵉⴼⵓⵍⵍⵓⵙⵏⵏⵙⵏ",
+      "propuesta": "ⵟⴱⵉⴱ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 176,
+      "original": "ⵅⵉⵣⵣⵓⵏⵓ",
+      "propuesta": "méduse"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 177,
+      "original": "ⵅⵉⵣⵣⵓⵏⵎ",
+      "propuesta": "moule"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 178,
+      "original": "ⵅⵉⵣⵣⵓⵏⴰ",
+      "propuesta": "ⴰⴼⵇⵇⵓⵙ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 179,
+      "original": "ⵅⵉⵣⵣⵓⵏⵙⵏ",
+      "propuesta": "clé USB"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 180,
+      "original": "ⴱⴰⵟⴰⵟⴰⵏⵓ",
+      "propuesta": "ⵙⵙⵓⵇ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 181,
+      "original": "ⴱⴰⵟⴰⵟⴰⵏⵎ",
+      "propuesta": "micro"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 182,
+      "original": "ⴱⴰⵟⴰⵟⴰⵏⴰ",
+      "propuesta": "microscope"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 183,
+      "original": "ⴱⴰⵟⴰⵟⴰⵏⵙⵏ",
+      "propuesta": "ⵜⴰⵎⴻⵏⵜ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 184,
+      "original": "ⵜⵉⴼⵍⴼⵉⵍⵜⵉⵏⵓ",
+      "propuesta": "sac à dos"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 185,
+      "original": "ⵜⵉⴼⵍⴼⵉⵍⵜⵏⵎ",
+      "propuesta": "moka"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 186,
+      "original": "ⵜⵉⴼⵍⴼⵉⵍⵜⵏⴰ",
+      "propuesta": "skate"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 187,
+      "original": "ⵜⵉⴼⵍⴼⵉⵍⵜⵏⵙⵏ",
+      "propuesta": "ⴰⴷⵔⴰⵔ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 188,
+      "original": "ⴰⵣⴰⵍⵉⵎⵉⵏⵓ",
+      "propuesta": "moustique"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 189,
+      "original": "ⴰⵣⴰⵍⵉⵎⵏⵎ",
+      "propuesta": "ⵜⵉⵍⵉⵖⵔⵉ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 190,
+      "original": "ⴰⵣⴰⵍⵉⵎⵏⴰ",
+      "propuesta": "ⴰⵅⴼⴼⴰⵛ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 191,
+      "original": "ⴰⵣⴰⵍⵉⵎⵏⵙⵏ",
+      "propuesta": "musée"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 192,
+      "original": "ⵜ-ⵜⵓⵎⴰⵏⵓ",
+      "propuesta": "ⵍⵍⵉⵎⵓⵏ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 193,
+      "original": "ⵜ-ⵜⵓⵎⴰⵏⵎ",
+      "propuesta": "natation"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 194,
+      "original": "ⵜ-ⵜⵓⵎⴰⵏⴰ",
+      "propuesta": "vaisseau spatial"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 195,
+      "original": "ⵜ-ⵜⵓⵎⴰⵏⵙⵏ",
+      "propuesta": "Noël"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 196,
+      "original": "ⵎⴰⵟⵉⵛⴰⵏⵓ",
+      "propuesta": "frigo"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 197,
+      "original": "ⵎⴰⵟⵉⵛⴰⵏⵎ",
+      "propuesta": "ⵜⴰⴳⵓⵜ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 198,
+      "original": "ⵎⴰⵟⵉⵛⴰⵏⴰ",
+      "propuesta": "ⴰⴷⴼⵍ"
+    },
+    {
+      "ruta": "ios/game_data_zgh.json",
+      "lista": "impostorComunes",
+      "indice": 199,
+      "original": "ⵎⴰⵟⵉⵛⴰⵏⵙⵏ",
+      "propuesta": "océan"
     }
   ],
   "siguiente": [
     "ios",
     "impostorComunes",
-    100
+    200
   ],
   "paresImpostor": [
     [
@@ -13380,6 +14080,406 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     [
       "fil",
       "{rhinocéros}"
+    ],
+    [
+      "{salade}",
+      "lxḍra mcwiya"
+    ],
+    [
+      "{escalade}",
+      "{randonnée}"
+    ],
+    [
+      "taɣrdmt",
+      "{araignée}"
+    ],
+    [
+      "{bureau}",
+      "lmida n ucci"
+    ],
+    [
+      "{escrime}",
+      "{tir à l'arc}"
+    ],
+    [
+      "{spaghetti}",
+      "{macaroni}"
+    ],
+    [
+      "lmriya",
+      "zzaj"
+    ],
+    [
+      "{ski}",
+      "{snowboard}"
+    ],
+    [
+      "{gare}",
+      "{aéroport}"
+    ],
+    [
+      "{stade}",
+      "{salle omnisports}"
+    ],
+    [
+      "{étagère}",
+      "{placard}"
+    ],
+    [
+      "imtiḥan",
+      "{devoir}"
+    ],
+    [
+      "ruḥ",
+      "{zombie}"
+    ],
+    [
+      "{pharmacie}",
+      "{parapharmacie}"
+    ],
+    [
+      "{foire}",
+      "ssuq n ubrid"
+    ],
+    [
+      "{flamant rose}",
+      "{héron}"
+    ],
+    [
+      "{flan}",
+      "{crème dessert}"
+    ],
+    [
+      "{flûte}",
+      "{clarinette}"
+    ],
+    [
+      "tawlaft",
+      "{illustration}"
+    ],
+    [
+      "{photographe}",
+      "{caméraman}"
+    ],
+    [
+      "{évier}",
+      "{lavabo}"
+    ],
+    [
+      "lfriz",
+      "{framboise}"
+    ],
+    [
+      "janaza",
+      "lɛza"
+    ],
+    [
+      "{fourgonnette}",
+      "{pick-up}"
+    ],
+    [
+      "lkurra",
+      "{basket-ball}"
+    ],
+    [
+      "lbiskwi",
+      "{madeleine}"
+    ],
+    [
+      "tafullust",
+      "bṭṭa"
+    ],
+    [
+      "{crevette}",
+      "{langoustine}"
+    ],
+    [
+      "amucc",
+      "{tigre}"
+    ],
+    [
+      "ḥrira",
+      "asḍḍif"
+    ],
+    [
+      "{salle de sport}",
+      "{complexe sportif}"
+    ],
+    [
+      "{glacier}",
+      "{iceberg}"
+    ],
+    [
+      "{remise des diplômes}",
+      "{remise des prix}"
+    ],
+    [
+      "{granité}",
+      "{jus d'amande}"
+    ],
+    [
+      "bruri",
+      "{givre}"
+    ],
+    [
+      "{robinet}",
+      "{tuyau d'arrosage}"
+    ],
+    [
+      "{grillon}",
+      "ḥziyr"
+    ],
+    [
+      "{gant}",
+      "{moufle}"
+    ],
+    [
+      "{guitare}",
+      "{ukulélé}"
+    ],
+    [
+      "{hamburger}",
+      "{hot-dog}"
+    ],
+    [
+      "{glace sucrée}",
+      "{sorbet}"
+    ],
+    [
+      "{hippopotame}",
+      "{buffle}"
+    ],
+    [
+      "{hockey}",
+      "{lacrosse}"
+    ],
+    [
+      "taweṭṭuft",
+      "{termite}"
+    ],
+    [
+      "afrran",
+      "{micro-ondes}"
+    ],
+    [
+      "sbiṭar",
+      "{clinique}"
+    ],
+    [
+      "{hôtel}",
+      "{auberge}"
+    ],
+    [
+      "{aimant}",
+      "{électroaimant}"
+    ],
+    [
+      "{imprimante}",
+      "{scanner}"
+    ],
+    [
+      "{tisane}",
+      "{camomille}"
+    ],
+    [
+      "tajazirt",
+      "{péninsule}"
+    ],
+    [
+      "ilf",
+      "ḥlluf"
+    ],
+    [
+      "{jambon}",
+      "{dinde}"
+    ],
+    [
+      "{jardinier}",
+      "afllaḥ"
+    ],
+    [
+      "jirafa",
+      "{zèbre}"
+    ],
+    [
+      "{judo}",
+      "{taekwondo}"
+    ],
+    [
+      "lqaḍi",
+      "{avocat}"
+    ],
+    [
+      "{kiwi}",
+      "{mangue}"
+    ],
+    [
+      "{laboratoire}",
+      "{observatoire}"
+    ],
+    [
+      "{lampe}",
+      "{lanterne}"
+    ],
+    [
+      "{crayon}",
+      "{stylo}"
+    ],
+    [
+      "{machine à laver}",
+      "{lave-vaisselle}"
+    ],
+    [
+      "lḥlib",
+      "danun"
+    ],
+    [
+      "izm",
+      "aɣilas"
+    ],
+    [
+      "adlis",
+      "{magazine}"
+    ],
+    [
+      "{lièvre}",
+      "awtul"
+    ],
+    [
+      "lḥamḍ",
+      "{citron vert}"
+    ],
+    [
+      "{jus de citron}",
+      "{jus d'orange}"
+    ],
+    [
+      "anẓar",
+      "{tempête}"
+    ],
+    [
+      "{perroquet}",
+      "{perruche}"
+    ],
+    [
+      "{luciole}",
+      "{scarabée}"
+    ],
+    [
+      "ayyur",
+      "tafukt"
+    ],
+    [
+      "ttfaḥ",
+      "tifirst"
+    ],
+    [
+      "{carte}",
+      "{boussole}"
+    ],
+    [
+      "afertṭu",
+      "{libellule}"
+    ],
+    [
+      "ṭbib",
+      "{infirmier}"
+    ],
+    [
+      "{méduse}",
+      "{anémone}"
+    ],
+    [
+      "{moule}",
+      "{palourde}"
+    ],
+    [
+      "afqqus",
+      "taddllaḥt"
+    ],
+    [
+      "{clé USB}",
+      "{disque dur}"
+    ],
+    [
+      "ssuq",
+      "{supermarché}"
+    ],
+    [
+      "{micro}",
+      "{dictaphone}"
+    ],
+    [
+      "{microscope}",
+      "{télescope}"
+    ],
+    [
+      "tament",
+      "{confiture}"
+    ],
+    [
+      "{sac à dos}",
+      "{valise}"
+    ],
+    [
+      "{moka}",
+      "{espresso}"
+    ],
+    [
+      "{skate}",
+      "{rollers}"
+    ],
+    [
+      "adrar",
+      "tawrirt"
+    ],
+    [
+      "{moustique}",
+      "izi"
+    ],
+    [
+      "tiliɣri",
+      "{montre connectée}"
+    ],
+    [
+      "axffac",
+      "{hibou}"
+    ],
+    [
+      "{musée}",
+      "{galerie}"
+    ],
+    [
+      "llimun",
+      "{mandarine}"
+    ],
+    [
+      "{natation}",
+      "{plongée}"
+    ],
+    [
+      "{vaisseau spatial}",
+      "{satellite}"
+    ],
+    [
+      "{Noël}",
+      "Ras lɛam"
+    ],
+    [
+      "{frigo}",
+      "{congélateur}"
+    ],
+    [
+      "tagut",
+      "isignw"
+    ],
+    [
+      "adfl",
+      "agris"
+    ],
+    [
+      "{océan}",
+      "ilel"
     ]
   ]
 }
