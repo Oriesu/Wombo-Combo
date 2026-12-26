@@ -264,7 +264,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          219
+          299
         ]
       ]
     },
@@ -494,12 +494,47 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 218,
       "original": "给出3个不在海边做的理由",
       "propuesta": "给出3个不在海滩上做爱的理由"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "challenges123",
+      "indice": 225,
+      "original": "给出3个和一对父子都上床的理由（但圣灵不算）",
+      "propuesta": "给出3个和一对父子都上床的理由"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "challenges123",
+      "indice": 241,
+      "original": "说出3句你绝对不会对岳母或婆婆说的话",
+      "propuesta": "说出3句你绝对不会对丈母娘或婆婆说的话"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "challenges123",
+      "indice": 270,
+      "original": "说出3个你会夹紧屁股的时刻",
+      "propuesta": "说出3个你会不自觉夹紧屁股的时刻"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "challenges123",
+      "indice": 271,
+      "original": "说出3个很像派对咖或夜店咖的典型名字",
+      "propuesta": "说出3个一听就很像精神小伙或精神小妹的名字"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hans_CN.json",
+      "lista": "challenges123",
+      "indice": 295,
+      "original": "列出你塞进嘴里过的3个最大东西",
+      "propuesta": "列出你吃过的3样最大的东西"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    220
+    300
   ]
 }
 <!-- AUDIT-END -->
