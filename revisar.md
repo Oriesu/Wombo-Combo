@@ -356,6 +356,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           128
         ]
+      ],
+      "beber": [
+        [
+          0,
+          87
+        ]
       ]
     }
   },
@@ -10558,11 +10564,116 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 128,
       "original": "Valar Drinkghulis: pín sí ẹgbẹ́ tó dojú kọ ara wọn, kí ẹ sì dije lọ́kọ̀ọ̀kan láti mu ohun mímu yín tán. Ẹgbẹ́ àkọ́kọ́ tó parí borí eré",
       "propuesta": "Valar Drinkghulis: pín sí ẹgbẹ́ méjì tó dojú kọ ara wọn, kí ẹ sì dije relay láti mu ohun mímu yín tán. Ẹgbẹ́ àkọ́kọ́ tó parí borí eré"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "beber",
+      "indice": 0,
+      "original": "Ìwọ àti ---- yí igo sókè kí ẹ jẹ́ kó dúró. Ẹni àkọ́kọ́ tó mú igo dúró mú kí èkejì mu",
+      "propuesta": "Ìwọ àti ---- ṣe bottle flip. Ẹni àkọ́kọ́ tó mú igo dúró ló mú kí èkejì mu"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "beber",
+      "indice": 6,
+      "original": "Ẹni tó ti di afẹ́sẹ̀jẹ sí fóònù rẹ jù mu",
+      "propuesta": "Ẹni tí fóònù rẹ̀ ti di bárakú fún jù mu"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "beber",
+      "indice": 27,
+      "original": "Ẹni tó kẹ́yìn láti wo ere oníhòòhò mu",
+      "propuesta": "Ẹni tó kẹ́yìn láti wo porn mu"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "beber",
+      "indice": 31,
+      "original": "Mu díẹ̀ fún gbogbo ìkìlọ̀ fóònù tí o kò tíì ka",
+      "propuesta": "Mu díẹ̀ fún gbogbo notification fóònù tí o kò tíì ka"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "beber",
+      "indice": 33,
+      "original": "Ẹni tó máa ń rí ìpàdé ìfẹ́ jù mu",
+      "propuesta": "Ẹni tó máa ń tage, tó sì máa ń ṣeyọrí jù mu"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "beber",
+      "indice": 41,
+      "original": "Ẹni tó máa ń yọ̀ rọrùn jù mu",
+      "propuesta": "Ẹni tí fífi ọwọ́ jẹ́ rẹ̀ lára máa ń mú rẹ́rìn-ín jù mu"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "beber",
+      "indice": 46,
+      "original": "Ẹni tí àwọn ẹni tó ti yapa pẹ̀lú burú jù mu",
+      "propuesta": "Ẹni tí ex rẹ̀ burú jù mu"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "beber",
+      "indice": 49,
+      "original": "Awọn taba mu",
+      "propuesta": "Àwọn tó ń mu sìgá mu"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "beber",
+      "indice": 50,
+      "original": "Àwọn ẹni ilé eré-ara mu",
+      "propuesta": "Àwọn gymbro mu"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "beber",
+      "indice": 52,
+      "original": "Eniyan ti Pisces ami mimu",
+      "propuesta": "Gbogbo ẹni tí Pisces jẹ́ àmì zodiac rẹ̀ mu"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "beber",
+      "indice": 59,
+      "original": "Awon ti o baje tabi scratched mobile iboju mimu",
+      "propuesta": "Gbogbo ẹni tí iboju fóònù rẹ̀ fọ́ tàbí ní àlà mu"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "beber",
+      "indice": 61,
+      "original": "Ẹnikẹ́ni tó ní ihò ọ̀ṣọ́ ara mu",
+      "propuesta": "Ẹnikẹ́ni tó ní piercing mu"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "beber",
+      "indice": 62,
+      "original": "Ẹnikẹ́ni tó ní àmì ara mu",
+      "propuesta": "Ẹnikẹ́ni tó ní tattoo mu"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "beber",
+      "indice": 63,
+      "original": "Nikan eniyan mimu",
+      "propuesta": "Gbogbo ẹni tí kò ní olólùfẹ́ mu"
+    },
+    {
+      "ruta": "non_ios/game_data_yo.json",
+      "lista": "beber",
+      "indice": 65,
+      "original": "Ẹnikẹ́ni tó ní àmì ara ju mẹ́ta lọ mu",
+      "propuesta": "Gbogbo ẹni tó ní tattoo tó ju mẹ́ta lọ mu"
     }
   ],
   "siguiente": [
     "non_ios",
-    "beber",
+    "yoNuncaFrases",
     0
   ]
 }
