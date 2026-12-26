@@ -258,7 +258,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          249
+          349
         ]
       ]
     },
@@ -1370,12 +1370,327 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 249,
       "original": "Gangj ok sam doxgaiq ndaej comz laj cimq gonq guh sex, gyang guh caiq dawz ok.",
       "propuesta": "Gangj ok sam doxgaiq ndaej comz laj cimq gonq caemh ninz, gyang guh caiq dawz ok."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "challenges123",
+      "indice": 254,
+      "original": "Gangj ok sam giz mwngz lumj bae hag youq rog guek couh miz sex life lai.",
+      "propuesta": "Gangj ok sam giz mwngz rox naeuz bae hag youq rog guek couh ndaej caemh vunz ninz lai gvaq."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "challenges123",
+      "indice": 256,
+      "original": "Gangj ok sam cawj fap mwngz yungh danghnaeuz youq gwnz cehfoz mbouj miz ticket dai gyaep raen.",
+      "propuesta": "Gangj ok sam cawjleix mwngz yungh danghnaeuz youq gwnz fozceh mbouj miz biu caeuq vunz raen."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "challenges123",
+      "indice": 259,
+      "original": "Gangj ok sam fap swiq geiqhauh semen.",
+      "propuesta": "Gangj ok sam fap swiq geiqhauh namxcingq."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "challenges123",
+      "indice": 261,
+      "original": "Gangj ok sam saeh ngonz mwngz guh seiz teenage.",
+      "propuesta": "Gangj ok sam saeh ngonz mwngz guh seiz caengz daih."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "challenges123",
+      "indice": 265,
+      "original": "Gangj ok sam fap dispose aen corpse.",
+      "propuesta": "Gangj ok sam fap sungq daengx seihaiz ok bae."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "challenges123",
+      "indice": 266,
+      "original": "Gangj ok sam fap hawj baengyoux ceiq ndei rox «gou siengj caeuq mwngz guh sex».",
+      "propuesta": "Gangj ok sam fap hawj baengyoux ceiq ndei rox «gou siengj caemh mwngz ninz»."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "challenges123",
+      "indice": 267,
+      "original": "Gangj ok sam fap bauqfuk dajlaeng vunz okrai.",
+      "propuesta": "Gangj ok sam fap bauqfuk dajlaeng doiqceij mbouj sohsat caeuq mwngz."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "challenges123",
+      "indice": 268,
+      "original": "Gangj ok sam brand condom.",
+      "propuesta": "Gangj ok sam baiz baujsenjdom."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "challenges123",
+      "indice": 271,
+      "original": "Gangj ok sam coh ciengz lumj coh boux party rox club.",
+      "propuesta": "Gangj ok sam coh ciengz lumj coh boux gyaez bae hwh."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "challenges123",
+      "indice": 272,
+      "original": "Gangj ok sam doxgaiq ngoenzngoenz hawj mwngz horny.",
+      "propuesta": "Gangj ok sam doxgaiq ngoenzngoenz hawj mwngz miz singq sim."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "challenges123",
+      "indice": 275,
+      "original": "Gangj ok sam daezcam mwngz siengj cam sexologist.",
+      "propuesta": "Gangj ok sam daezcam mwngz siengj cam boux conhgyah singq."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "challenges123",
+      "indice": 276,
+      "original": "Gangj ok sam vwndiz rapyuek caeuq boux sex addict.",
+      "propuesta": "Gangj ok sam vwndiz rapyuek caeuq boux gyaez singq daengz baenz bingh."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "challenges123",
+      "indice": 277,
+      "original": "Gangj ok sam hong hawj mwngz miz fantasy sex.",
+      "propuesta": "Gangj ok sam cungj hong hawj mwngz siengj gij saeh singq."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "challenges123",
+      "indice": 280,
+      "original": "Gangj ok sam cawj yenz mbouj yungh foto doiqceij caeuq lwg guh wallpaper dienhvah.",
+      "propuesta": "Gangj ok sam cawjleix mbouj yungh aen duab doiqceij caeuq lwg guh aen duab gwnz bienj dienhvah."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "challenges123",
+      "indice": 282,
+      "original": "Gangj ok sam cawj yenz miz sex doll ciengz heiq.",
+      "propuesta": "Gangj ok sam cawjleix miz aen vunzgyaj singq ndaej cuengq heiq haeuj."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "challenges123",
+      "indice": 284,
+      "original": "Gangj ok sam diuzgenh vih guh boux baij porno.",
+      "propuesta": "Gangj ok sam diuzgenh vih guh boux baij dienyingj singq."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "challenges123",
+      "indice": 285,
+      "original": "Gangj ok sam geiqhauh naeuz boux mwngz gangjvah caeuq siengj caeuq mwngz guh sex.",
+      "propuesta": "Gangj ok sam geiqhauh naeuz boux mwngz gangjvah caeuq siengj caemh mwngz ninz."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "challenges123",
+      "indice": 287,
+      "original": "Gangj ok sam subscription moix ndwen mwngz mbouj ndaej noix.",
+      "propuesta": "Gangj ok sam cungj gij fu cienz moix ndwen mwngz mbouj ndaej noix."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "challenges123",
+      "indice": 288,
+      "original": "Gangj ok sam fap comz laeuj haeuj party.",
+      "propuesta": "Gangj ok sam fap comz laeuj haeuj hwh."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "challenges123",
+      "indice": 290,
+      "original": "Gangj ok sam leih ndei masturbate youq ndaw shower.",
+      "propuesta": "Gangj ok sam leih ndei yungh fwngz guh singq bonjfaenh seiz swiqndang."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "challenges123",
+      "indice": 293,
+      "original": "Gangj roxnaeuz doz sam sex position mwngz siengj sawq.",
+      "propuesta": "Gangj roxnaeuz guh lumj sam yiengh caemh ninz mwngz siengj sawq."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "challenges123",
+      "indice": 295,
+      "original": "Biuj ok sam doxgaiq hung ceiq mwngz gya haeuj bak gvaq.",
+      "propuesta": "Biuj ok sam doxgaiq hung ceiq mwngz gwn gvaq."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "challenges123",
+      "indice": 298,
+      "original": "Ngamj siengj sam saeh ndaej fat seng dajlaeng mbouj guh sex 1 bi.",
+      "propuesta": "Ngamj siengj sam saeh ndaej fat seng dajlaeng mbouj miz saeh singq bi ndeu."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "challenges123",
+      "indice": 299,
+      "original": "Ngamj siengj sam cawj fap danghnaeuz vunz gyaep raen penis mwngz youq ndaw boemz jam.",
+      "propuesta": "Ngamj siengj sam cawjleix danghnaeuz vunz gyaep raen saenhswz mwngz youq ndaw boemz doengjmak."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "challenges123",
+      "indice": 301,
+      "original": "Ngamj siengj sam prank haenq mwngz guh hawj roommate.",
+      "propuesta": "Ngamj siengj sam saeh vaih aeu guh siuq hawj boux caemh ranz mwngz."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "challenges123",
+      "indice": 305,
+      "original": "Gangj ok sam saeh mwngz guh danghnaeuz invisible ngoenz ndeu.",
+      "propuesta": "Gangj ok sam saeh mwngz guh danghnaeuz vunz yawj mbouj raen mwngz ngoenz ndeu."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "challenges123",
+      "indice": 309,
+      "original": "Gangj ok sam yunghfap cucumber cawz gwn.",
+      "propuesta": "Gangj ok sam yunghfap aen makva cawz gwn."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "challenges123",
+      "indice": 310,
+      "original": "Gangj ok sam yunghfap aen spoon cawz yungh gwn.",
+      "propuesta": "Gangj ok sam yunghfap aen ciux cawz yungh gwn."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "challenges123",
+      "indice": 311,
+      "original": "Gangj ok sam doxgaiq nanz gangjcing gvaq string theory.",
+      "propuesta": "Gangj ok sam doxgaiq nanz gangjcing gvaq leixlwnh gij saiq ndiuz."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "challenges123",
+      "indice": 312,
+      "original": "Gangj ok sam cingzgvang mbouj swnh gvaq gyoengq vunz youq lift cungj mbouj gangj.",
+      "propuesta": "Gangj ok sam cingzgvang mbouj swnh gvaq gyoengq vunz youq ndaw dienhdaej cungj mbouj gangj."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "challenges123",
+      "indice": 313,
+      "original": "Gangj ok sam doxgaiq menh gvaq public Wi‑Fi vaih.",
+      "propuesta": "Gangj ok sam doxgaiq menh gvaq Wi-Fi gunggungh."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "challenges123",
+      "indice": 314,
+      "original": "Gangj ok sam doxgaiq rox gonq gvaq aen ending soap opera.",
+      "propuesta": "Gangj ok sam doxgaiq rox gonq gvaq gietgoj aen dienhsigiz."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "challenges123",
+      "indice": 315,
+      "original": "Gangj ok sam geiq vah mwngz gangj hawj bonjfaenh dajlaeng yawj porno.",
+      "propuesta": "Gangj ok sam geiq vah mwngz gangj hawj bonjfaenh dajlaeng yawj dienyingj singq."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "challenges123",
+      "indice": 319,
+      "original": "Gangj ok sam giz mwngz ndaej hawj bonjfaenh lumj.",
+      "propuesta": "Gangj ok sam giz mwngz ndaej hawj saenhswz bonjfaenh lumj."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "challenges123",
+      "indice": 323,
+      "original": "Gangj ok sam bouh dienyingj mwngz siengj miz banj porno.",
+      "propuesta": "Gangj ok sam bouh dienyingj mwngz siengj miz banj singq."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "challenges123",
+      "indice": 324,
+      "original": "Gangj ok sam boux vunz, cungj bauqnaeuz mwngz guh sex cungj ciuq ciep dinhvah de.",
+      "propuesta": "Gangj ok sam boux vunz, danghnaeuz mwngz caemh vunz ninz cungj ciep dinhvah de."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "challenges123",
+      "indice": 327,
+      "original": "Gangj ok sam boux baengyoux mbouj ndaej stay awake daengz 7 diemj caet.",
+      "propuesta": "Gangj ok sam boux baengyoux mbouj ndaej youz youq rog daengz 7 diemj caet."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "challenges123",
+      "indice": 329,
+      "original": "Gangj ok sam boux ndaw gyoengq raeuz ceiq raen mbouj ndaej sex.",
+      "propuesta": "Gangj ok sam boux ndaw gyoengq raeuz ceiq siengj miz saeh singq."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "challenges123",
+      "indice": 330,
+      "original": "Gangj ok sam boux aktor porno seizneix.",
+      "propuesta": "Gangj ok sam boux baij dienyingj singq seizneix."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "challenges123",
+      "indice": 334,
+      "original": "Gangj ok sam gij ndei aeu ndwi ndaej daj vunz.",
+      "propuesta": "Gangj ok sam gij ndei hawj vunz ndwi youq ndang mwngz."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "challenges123",
+      "indice": 337,
+      "original": "Gangj ok sam gij mwngz hag daj gwnz cungj cietmu reality.",
+      "propuesta": "Gangj ok sam gij mwngz hag daj yawj cienzmuz caen vunz gwnz dienhsi."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "challenges123",
+      "indice": 339,
+      "original": "Gangj ok sam cungj saeh ndaej guh itdingz caeuq seiz guh sex.",
+      "propuesta": "Gangj ok sam cungj saeh ndaej guh itdingz caeuq seiz caemh ninz."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "challenges123",
+      "indice": 343,
+      "original": "Gangj ok sam cungj saeh mwngz guh danghnaeuz rox vunz ndaej doiq mwngz mbouj cingz.",
+      "propuesta": "Gangj ok sam cungj saeh mwngz guh danghnaeuz rox doiqceij mbouj sohsat caeuq mwngz."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "challenges123",
+      "indice": 348,
+      "original": "Gangj ok sam gawq vah youq dangz hag caeuq seiz guh sex cungj gangj ndaej.",
+      "propuesta": "Gangj ok sam gawq vah youq dangz hag caeuq seiz caemh ninz cungj gangj ndaej."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "challenges123",
+      "indice": 349,
+      "original": "Gangj ok sam cungj doxgaiq ndaej doiq vibrator.",
+      "propuesta": "Gangj ok sam cungj doxgaiq ndaej daih aen doxgaiq singq ndoengh."
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    250
+    350
   ]
 }
 <!-- AUDIT-END -->
