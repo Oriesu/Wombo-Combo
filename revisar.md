@@ -312,7 +312,14 @@ No quedan dudas específicas documentadas que requieran una entrada independient
         ]
       ]
     },
-    "non_ios": {}
+    "non_ios": {
+      "rules": [
+        [
+          0,
+          32
+        ]
+      ]
+    }
   },
   "cambios": [
     {
@@ -18150,11 +18157,242 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 299,
       "original": "nye shashi",
       "propuesta": "milkshake"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "rules",
+      "indice": 0,
+      "original": "Apvasa dzina laho nde ‘Daba’. Ku para shintru tsi dzina laho, anwe moja mara ili kosa respet",
+      "propuesta": "Apvasa dzina laho nde «Daba». Mndru asikuite kwa dzina hilo anwe funda moja kwa ukosa heshima."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "rules",
+      "indice": 1,
+      "original": "Apvasa we séducteur iyo. Ngoshinda hwangalia mndru ho wandru ngo jouer ye, funga yo dzitso; ye alazimu djibu compliment. Eka yo kafanya, anwe 1 mara",
+      "propuesta": "Apvasa we mndru wa kutongoza wa kundi. Funga dzitso moja ukimwangalia mchezi wowote wakati hwandza; lazima akusifu. Eka kafanya, anwe funda moja."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "rules",
+      "indice": 2,
+      "original": "Ku ka tsaua wewe pvaho moja insulte ili nde yaho surnom. Nyinyi yo rumia ba partie iyo maliza",
+      "propuesta": "Haina mchezi atsaua tusi kama dzina la mzaha. Rumiani madzina hayo ba mtezo umalize."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "rules",
+      "indice": 3,
+      "original": "Mbili mara ho partie iyo, ngoshinda fanya mndru nwa ho yaho mahala. Moja mara pvaho, we ubidi nwa ho mahala ya mndru. Eka partie iyo maliza kufanya ko, we nwa mdumu waho iyo yontsi",
+      "propuesta": "Mara mbili ho mtezo we ushinda kumfanya mchezi mwingine anwe kwa niaba yaho. Mara moja lazima unwe kwa niaba ya mchezi mwingine. Eka mtezo umalize bila we ufanya hivyo, nwa glasi yaho yontsi mara moja."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "rules",
+      "indice": 4,
+      "original": "Ho 3 tours zo hudja, ya wo para dzina laho, usi geuka. Eka we geuka, nwa moja mara",
+      "propuesta": "Kwa zamu 3 zo hudja, usigeuke wakikuita. Ukigeuka, nwa funda moja."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "rules",
+      "indice": 5,
+      "original": "Ho tours mbili, we ubidi wamba na makusudi ukitamka sauti moja ngumu ho lugha yaho.",
+      "propuesta": "Kwa zamu mbili tamka sauti «s» kama «sh» kila urongoa."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "rules",
+      "indice": 6,
+      "original": "Ba partie iyo maliza, esaya we ubidi nwa, ongeza moja mara; esaya we ubidi gawa, gawa mbili mara",
+      "propuesta": "Ba mtezo umalize, kila unaenda nwa, ongeza funda moja; kila ugawa, gawa mara mbili."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "rules",
+      "indice": 7,
+      "original": "Ho partie yinu, ku tsaua bière ili rahisi shintru mi, anwe mbili mara",
+      "propuesta": "Ho mtezo winu waoga watsaochagua bière wanwe mara mbili."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "rules",
+      "indice": 8,
+      "original": "Wengine wandru wo vaya shintru nai gênant. Kaantsi ye ba partie iyo maliza",
+      "propuesta": "Wachezi wengine wakuvalishe nguo za kukosa raha na kukera. Kaa hivyo ba mtezo umalize."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "rules",
+      "indice": 9,
+      "original": "Tsaua coudes au genoux. Eka we tsaua, kutsu wao ushinda songa ba partie iyo maliza",
+      "propuesta": "Tsaua vifundo vya mihono au magunguno. Kutsuweza kuvikunja ba mtezo umalize."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "rules",
+      "indice": 10,
+      "original": "Tsaua moja shintru nde yaho gri-gri. Usi yo kaza ba partie iyo maliza",
+      "propuesta": "Tsaua shindru skimoja, shitsoka hirizi yaho ya bahati. Usishiache ba mtezo umalize."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "rules",
+      "indice": 11,
+      "original": "Tsaua moja kalima. Mndru tsi yo wamba ba partie iyo maliza",
+      "propuesta": "Tsaua kalima moja. Hamna mndru atsoweza kuwambe ba mtezo umalize."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "rules",
+      "indice": 12,
+      "original": "we Cupidon: Tsaua mbili joueur wo ka couple iyo. Ya mndru nwa, ye ho des pvaho anwe",
+      "propuesta": "We Cupidon: tsaua wachezi wawili wawe wapenzi. Mmoja anwa, mwingine anwe pia."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "rules",
+      "indice": 13,
+      "original": "we nolowa-kat officiel ya groupe iyo. Wakati eka yaho tour agsi, nwa moja mara hupva mndru moja mara",
+      "propuesta": "We mlevi officiel wa kundi. Kila zamu yaho, nwa funda moja na gawa lingine."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "rules",
+      "indice": 14,
+      "original": "Wakati za 3 minutes weesoo, Wamba wakati wo ho djuu. endelea ba groupe iyo diwaza ne dangaa yo ubidi fanya au ba partie iyo maliza. Wakati eka we diwaza, nwa moja mara",
+      "propuesta": "Ura kio saa kila dakika 3 ba kundi lidiwaze ulazimuo fanya hivyo au ba mtezo umalize. Kila udiwaza, nwa funda moja."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "rules",
+      "indice": 15,
+      "original": "Impôts zo wuzisa wo taxe ya mpya: haina mndru pua moja nguo kaza yo ba partie iyo maliza",
+      "propuesta": "Service des impôts idai taxe mpya: haina mchezi avue nguo moja ba mtezo umalize."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "rules",
+      "indice": 16,
+      "original": "Ba jeu iyo maliza, mndru tsi hwenda toilettes katsumaliza mdumu waho",
+      "propuesta": "Ba mtezo umalize, hamna mndru atsorenda choo bila kumaliza glasi yahe."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "rules",
+      "indice": 17,
+      "original": "Wandru vaya lunettes ka wo immunité ho cases ‘Nwa’. Ushinda wo gawa zao mara zo ho wengine wandru 😎",
+      "propuesta": "Wachezi wenye lunettes wana kinga kwa cases za «Nwa». Washinda ugawa mafunda yatsowatokea 😎"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "rules",
+      "indice": 18,
+      "original": "Ho 2 tours zo hudja, joueur iyo uhwanga madzitso yaho anwe moja mara ho ujasiri wakwe",
+      "propuesta": "Mchezi atsoangalia matso yaho kwa zamu 2 zo hudja anwe funda moja kwa ujasiri wahe."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "rules",
+      "indice": 19,
+      "original": "Mndru tsi sua téléphone iyo, shintru tsi ili Wombo Combo au fanya défi. Ki yo mwanzo a sua, anwe 3 mara",
+      "propuesta": "Hamna mndru atsosua simu yahe isipokuwa ura Wombo Combo au ufanya tereo. Wa mwanzo kuisua anwe mafunda 3."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "rules",
+      "indice": 20,
+      "original": "Ho partie yinu, ‘oui’ ‘âa’ wo wao kataza. Ku wamba moja ho kalima zo, anwe 2 mara",
+      "propuesta": "«Ewa» na «â'â» wo katazwa ba mtezo umalize. Atakayewamba moja anwe mafunda 2."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "rules",
+      "indice": 21,
+      "original": "amani haina kwa wandru nai: wontsi wanwe 3 mara",
+      "propuesta": "Hamna amani kwa wandru wabaya: wontsi wanwe mafunda 3."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "rules",
+      "indice": 22,
+      "original": "Kutsu ushinda rumia nusu mwili waho: funika moja dzitso, usi rumia mhono mndu za upande iyo ba partie iyo maliza",
+      "propuesta": "Huwezi rumia nusu moja ya mwili waho: funika dzitso moja, usitumie muhono wala mgu wa upande uwo ba mtezo umalize."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "rules",
+      "indice": 23,
+      "original": "Ho ordre ya tour, haina mndru hupva mndru moja mara",
+      "propuesta": "Kwa zamu, kila mchezi ahupve funda moja kwa mchezi ye atsaua."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "rules",
+      "indice": 24,
+      "original": "Eka Mary Jane ka ho soirée iyo, ho 2 tours zo hudja mara zo wo ka tiri. Eka haiau joueur iyo tsi vuta msi, mara zo tshe wo mara ya mbili ☺️",
+      "propuesta": "Eka kuna cannabis ho mashuhuli haya, kwa zamu 2 zo hudja kila funda litsoka mvuto mmoja. Eka hamna cannabis au mchezi katsucug, mafunda yahe yaka mara mbili basi ☺️"
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "rules",
+      "indice": 25,
+      "original": "Eka we zaliwa ho mwezi wa idadi yahe pair, kutsu rumia moja mhono ba partie iyo maliza. Eka fa impair, kutsu rumia moja ho mbili mhono zo",
+      "propuesta": "Eka we zaliwa mwezi wenye numéro pair, kutsorumia muhono mmoja ba mtezo umalize. Eka ni impair, kutsorumia mihono yote miwili."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "rules",
+      "indice": 26,
+      "original": "Fanya moja verre, fanya ho shintru hwandza. Ba nde maliza, wontsi wo nwa ho verre iyo",
+      "propuesta": "Jaza glasi na utrie shindru hwandza. Ba glasi iwe tupu, wandru wontsi wanwe ndani yake."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "rules",
+      "indice": 27,
+      "original": "Ho tour moja, ntsini tshe we ushinda hwangalia",
+      "propuesta": "Ushinda angalia chini basi kwa zamu moja."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "rules",
+      "indice": 28,
+      "original": "Ya wo para dzina laho, usi geuka. Eka we geuka, nwa moja mara",
+      "propuesta": "Usigeuke wakikuita. Ukigeuka, nwa funda moja."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "rules",
+      "indice": 29,
+      "original": "Nwa moja mara haina wakati mndru amba ‘Ndo nge ho tour?’ au ‘Mi nge ho tour?’",
+      "propuesta": "Nwa kila mndru awamba «Ndo nge ho zamu?» au «Mi nge ho zamu?»."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "rules",
+      "indice": 30,
+      "original": "Haina mndru alazimu redjeza kalima ya mwiso ho haina phrase. Phrase. Eka we ukosa, nwa 1 mara. Kosa. Règle iyo imaliza esaya mndru amaliza mdumu wahe mara moja. Mara moja",
+      "propuesta": "Wachezi wontsi warudie kalima la mwisho la kila sentensi. Sentensi. Funda moja kwa kila kosa. Kosa. Iishe mndru akimaliza glasi nzima mara moja. Moja."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "rules",
+      "indice": 31,
+      "original": "we joueur iyo ka yaho uso, nyinyi fanya défi za mbili zo yontsi",
+      "propuesta": "We na mchezi wa mbele yaho mufanye matereo ya wontsi wawili."
+    },
+    {
+      "ruta": "non_ios/game_data_zdj.json",
+      "lista": "rules",
+      "indice": 32,
+      "original": "Mara mbili ho partie, we ushinda kumfanya joueur mwingine afanye défi badala yaho. Mara moja we lazima ufanye défi badala ya joueur mwingine. Partie ikimaliza we hujafanya iyo, wao washinda kulipa kisasi",
+      "propuesta": "Mara mbili ho mtezo, we ushinda kumfanya mchezi mwingine afanye tereo kwa niaba yaho. Mara moja lazima ufanye tereo la mchezi mwingine. Eka mtezo umalize na we bado hujafanya tereo hilo la lazima, wachezi wengine washinda kulipa kisasi kwaho."
     }
   ],
   "siguiente": [
     "non_ios",
-    "rules",
+    "frikiQuestions",
     0
   ]
 }
