@@ -318,6 +318,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           22
         ]
+      ],
+      "challenges123": [
+        [
+          0,
+          413
+        ]
       ]
     }
   },
@@ -7440,11 +7446,382 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 20,
       "original": "Navbat bilan «ichmoq» so‘zining sinonim yoki slang variantlarini ayting",
       "propuesta": "Navbat bilan «ichmoq» so‘zining sinonimlarini ayting (og‘zaki iboralar ham bo‘ladi)"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 4,
+      "original": "Vaziyatni qizdirish uchun ishlatadigan 3 ta ovqatni ayt",
+      "propuesta": "Muhitni qizdirish uchun ishlatadigan 3 ta yegulikni ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 8,
+      "original": "Hamma so‘zlarini biladigan 3 ta rasvo qo‘shiqni ayt",
+      "propuesta": "So‘zlarini hamma yoddan biladigan 3 ta rasvo qo‘shiqni ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 22,
+      "original": "Tavakkal qilishing kerak bo‘lgan 3 ta narsani ayt",
+      "propuesta": "Tavakkal qilib ko‘rishing kerak edi deb o‘ylaydigan 3 ta narsani ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 25,
+      "original": "Pastga tushganingda baliq hidi kelganda aytadigan 3 ta gapingni ayt",
+      "propuesta": "Pastga tushganingda baliq hidi kelsa, aytadigan 3 ta gapingni ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 26,
+      "original": "Hajm ko‘nglingni qoldirganda aytadigan 3 ta gapingni ayt",
+      "propuesta": "O‘lcham ko‘nglingni qoldirganda aytadigan 3 ta gapingni ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 49,
+      "original": "Doggy-style paytida chappasiga ketishi mumkin bo‘lgan 3 ta narsani ayt",
+      "propuesta": "To‘rt oyoqlab seks qilayotganda chappasiga ketishi mumkin bo‘lgan 3 ta narsani ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 61,
+      "original": "Badanningni jimirlab yuboradigan 3 ta narsani ayt",
+      "propuesta": "Etlaringni junjiktirib yuboradigan 3 ta narsani ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 75,
+      "original": "Biror odamni umidvor qilib yurishning 3 ta usulini ayt",
+      "propuesta": "Biror odamni bahona bilan paysalga solishning 3 ta usulini ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 78,
+      "original": "Ex’ingga iz qoldirishning 3 ta usulini ayt",
+      "propuesta": "Sobiq sevgilingda iz qoldirishning 3 ta usulini ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 97,
+      "original": "Barda mijoz ilintiradigan xodim aytishi mumkin bo‘lgan 3 ta gapni ayt",
+      "propuesta": "Boshqalar bilan gap otishni yaxshi ko‘radigan odam aytadigan 3 ta odatiy gapni ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 98,
+      "original": "«Hammasi men tomondan!» degandek xursand qiladigan 3 ta gapni ayt",
+      "propuesta": "«Hisob to‘langan!» degan gapdek xursand qiladigan 3 ta gapni ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 107,
+      "original": "Og‘iz orqali qoniqtirishning 3 ta usulini ayt",
+      "propuesta": "Og‘iz bilan olatni qoniqtirishning 3 ta usulini ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 109,
+      "original": "O‘qituvchilarning 3 ta g‘alati odatini ayt",
+      "propuesta": "O‘qituvchilarning 3 ta asabga tegadigan odatini ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 121,
+      "original": "Ko‘chada «ovga chiqish»ning 3 ta sababini ayt",
+      "propuesta": "Tungi klubda tanishadigan odam qidirib aylanib chiqishning 3 ta sababini ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 124,
+      "original": "Buvang bilan orgiya qilishga 3 ta sabab ayt",
+      "propuesta": "Buving bilan orgiya qilishga 3 ta sabab ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 125,
+      "original": "Televizion tanlovga qatnashish uchun 3 ta sabab ayt",
+      "propuesta": "Televizion tanlovda qatnashish uchun 3 ta sabab ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 130,
+      "original": "Azada ereksiya bo‘lib qolishiga 3 ta sabab ayt",
+      "propuesta": "Azada ereksiya paydo bo‘lishiga 3 ta sabab ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 146,
+      "original": "Ex’ing bilan suratlarni o‘chirishga 3 ta sabab ayt",
+      "propuesta": "Sobiq sevgiling bilan tushgan suratlarni o‘chirmaslikka 3 ta sabab ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 149,
+      "original": "Dumbingni qashlagandan keyin qo‘lingni hidlashga 3 ta sabab ayt",
+      "propuesta": "Dumbangni qashlagandan keyin qo‘lingni hidlashga 3 ta sabab ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "Jinsiy orientatsiyangni o‘zgartirishga 3 ta sabab ayt",
+      "propuesta": "O‘z jinsingdagi odam bilan uchrashishga 3 ta sabab ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 159,
+      "original": "Doimiy seks-sherik bilan munosabat yurishi uchun 3 ta asosiy qoida ayt",
+      "propuesta": "Seks qilib turadigan do‘st bilan munosabat yurishi uchun 3 ta asosiy qoida ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 189,
+      "original": "«Oxirgisi, keyin ketamiz» degan taklifni rad etishga 3 ta asosli bahona ayt",
+      "propuesta": "«Yana bitta ichamiz-u, ketamiz» degan taklifni rad etishga 3 ta asosli bahona ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 208,
+      "original": "Do‘stingning ex’i bilan uchrashishga 3 ta sabab ayt",
+      "propuesta": "Do‘stingning sobiq sevgilisi bilan uchrashishga 3 ta sabab ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 225,
+      "original": "Ota va O‘g‘il bilan yotishga 3 ta sabab ayt (ammo Muqaddas Ruh bilan emas)",
+      "propuesta": "Ham ota, ham o‘g‘il bilan yotishga 3 ta sabab ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 226,
+      "original": "Ex’ing bilan yana gaplashishga 3 ta sabab ayt",
+      "propuesta": "Sobiq sevgiling bilan yana gaplashishga 3 ta sabab ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 227,
+      "original": "Jufting senga strap-on sovg‘a qilganda ko‘rsatadigan 3 ta reaksiyani ayt",
+      "propuesta": "Jufting senga strap-on (taqiladigan sun’iy olat) sovg‘a qilganda 3 ta reaksiyangni ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 236,
+      "original": "2017-yilgi Kataloniya Respublikasidan ham qisqa davom etadigan 3 ta narsani ayt",
+      "propuesta": "Mashhurlarning nikohidan ham qisqa davom etadigan 3 ta narsani ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 254,
+      "original": "Erasmusga borib, ko‘proq seks qilishing aniq bo‘lgan 3 ta manzilni ayt",
+      "propuesta": "Talaba almashinuvi dasturida ko‘proq seks qilishing aniq bo‘lgan 3 ta manzilni ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 256,
+      "original": "Transportda biletsiz ushlansang aytadigan 3 ta bahonangni ayt",
+      "propuesta": "Poyezdda chiptasiz ushlansang aytadigan 3 ta bahonani ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 270,
+      "original": "Dumbani qattiq qisadigan 3 ta vaziyatni ayt",
+      "propuesta": "Dumbangni qattiq qisadigan 3 ta vaziyatni ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 271,
+      "original": "Mahalladagi «bezori»ga mos 3 ta ismni ayt",
+      "propuesta": "Kecha-yu kunduz bazmda yuradigan qiz yoki yigitga mos 3 ta ism ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 276,
+      "original": "Nimfoman odam bilan yurishning 3 ta muammosini ayt",
+      "propuesta": "Seksga qaram odam bilan yurishning 3 ta muammosini ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 289,
+      "original": "Maktabda ko‘chirishning 3 ta usulini ayt",
+      "propuesta": "Maktabda imtihon yoki nazoratda aldashning 3 ta usulini ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 298,
+      "original": "Bir yil jinsiy aloqasiz yashagandan keyin yuz berishi mumkin bo‘lgan 3 ta narsani tasavvur qil",
+      "propuesta": "Bir yil sekssiz yashagandan keyin yuz berishi mumkin bo‘lgan 3 ta narsani tasavvur qil"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 300,
+      "original": "Ishda juda qattiq rasvo bo‘lishning 3 ta ekstremal usulini tasavvur qil",
+      "propuesta": "Ishda juda katta xato qilishning 3 ta keskin usulini tasavvur qil"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 304,
+      "original": "3 xil tilda kimnidir jahannamga jo‘nat",
+      "propuesta": "Kimnidir 3 xil tilda «yo‘qol» deb so‘k"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 309,
+      "original": "Bodring bilan yeyishdan tashqari qilish mumkin bo‘lgan 3 ta narsani ayt",
+      "propuesta": "Bodringni yeyishdan tashqari u bilan qilish mumkin bo‘lgan 3 ta narsani ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 311,
+      "original": "String nazariyasidan ham tushuntirish qiyin bo‘lgan 3 ta narsani ayt",
+      "propuesta": "Torlar nazariyasidan ham tushuntirish qiyin bo‘lgan 3 ta narsani ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 319,
+      "original": "Uni ho‘llash mumkin bo‘lgan 3 ta joyni ayt",
+      "propuesta": "Olatni ho‘llash mumkin bo‘lgan 3 ta joyni ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 328,
+      "original": "Itdek so‘lak oqizadigan 3 ta odamni ayt",
+      "propuesta": "Itdan ham ko‘proq so‘lak oqizadigan 3 ta odamni ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 334,
+      "original": "Golden shower’ning 3 ta «foydasi»ni ayt",
+      "propuesta": "Siydik bilan «oltin dush» qilishning 3 ta «foydasi»ni ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 359,
+      "original": "Opener bo‘lmasdan pivo ochishning 3 ta usulini ayt",
+      "propuesta": "Ochqichsiz pivo ochishning 3 ta usulini ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 360,
+      "original": "Jufting yoki do‘stingni tezda jahlini chiqarishning 3 ta usulini ayt",
+      "propuesta": "Jufting yoki do‘stingning tezda jahlini chiqarishning 3 ta usulini ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 362,
+      "original": "Miyani tozalashning 3 ta usulini ayt",
+      "propuesta": "Xayolingni chalg‘itib, miyangga dam berishning 3 ta usulini ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 371,
+      "original": "COVID-19 yuqtirib olishing mumkin bo‘lgan 3 ta sababni ayt",
+      "propuesta": "COVID-19 yuqtirishga ham rozi bo‘ladigan 3 ta sababni ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 373,
+      "original": "O‘rtacha penis o‘lchami kattaroq deb hisoblanadigan 3 ta davlatni ayt",
+      "propuesta": "O‘rtacha olat uzunligi jahon o‘rtachasidan kattaroq bo‘lgan 3 ta davlatni ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 378,
+      "original": "Zo‘r TV’dagi “trash TV” deb hisoblamaydigan 3 ta ko‘rsatuvni ayt",
+      "propuesta": "Zo‘r TV’dagi saviyasiz deb hisoblamaydigan 3 ta ko‘rsatuvni ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 379,
+      "original": "Noto‘g‘ri telefon raqami berishga 3 ta sabab ayt",
+      "propuesta": "Ataylab noto‘g‘ri telefon raqami berishga 3 ta sabab ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 382,
+      "original": "Anal oqartirish qildirishga 3 ta sabab ayt",
+      "propuesta": "Anus atrofidagi terini oqartirishga 3 ta sabab ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 392,
+      "original": "U kichkina ekanini ko‘rsatadigan 3 ta belgini ayt",
+      "propuesta": "Olati kichkina ekanini ko‘rsatadigan 3 ta belgini ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 393,
+      "original": "U juda katta ekanini ko‘rsatadigan 3 ta belgini ayt",
+      "propuesta": "Olati juda katta ekanini ko‘rsatadigan 3 ta belgini ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 395,
+      "original": "«Seks qilish»ning 3 ta sinonim yoki slang variantini ayt",
+      "propuesta": "«Seks qilish»ning 3 ta sinonimini yoki og‘zaki iborasini ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_uz_UZ.json",
+      "lista": "challenges123",
+      "indice": 398,
+      "original": "Keladigan va ko‘rib turib javob bermay qo‘yadigan 3 turdagi xabarni ayt",
+      "propuesta": "O‘qib, javobsiz qoldiradigan 3 turdagi xabarni ayt"
     }
   ],
   "siguiente": [
     "non_ios",
-    "challenges123",
+    "quienMasProbableFrases",
     0
   ]
 }
