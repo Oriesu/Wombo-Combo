@@ -284,6 +284,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           251
         ]
+      ],
+      "equipos": [
+        [
+          0,
+          113
+        ]
       ]
     },
     "non_ios": {}
@@ -5916,11 +5922,571 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 250,
       "original": "Caeuq boux gyoengq cawj doeggo 5 min",
       "propuesta": "Caeuq boux gyoengq senj youq song boux haj faen cungj"
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "equipos",
+      "indice": 0,
+      "original": "----, daemz 4,8,12... daengz 100. Mbouj loek: team dangj swh round neix; loek: team mwngz swh round neix",
+      "propuesta": "----, suenq 4, 8, 12... daengz 100. Danghnaeuz loek, duivuj mwngz caemh loen neix. Danghnaeuz daengz 100 mbouj loek, duivujwnq caemh."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "equipos",
+      "indice": 1,
+      "original": "----, 10 second gangj 5 aen guek mingzcoh daj doengz aen cihsaw hoij. Ndaej: team dangj swh round neix; mbouj ndaej: team mwngz swh round neix",
+      "propuesta": "----, ndaw cib miuj gangj coh haj aen guek daj doengz cihmeh hoij. Danghnaeuz ndaej, duivujwnq caemh. Danghnaeuz mbouj ndaej, duivuj mwngz caemh."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "equipos",
+      "indice": 2,
+      "original": "----, daj cienz daj sang gyaeuj boz haeuj aen buj. Miz 3 baez. Ndaej: team dangj swh round neix; mbouj: team mwngz swh round neix",
+      "propuesta": "----, daj giz sang gyaeuj boz cienz haeuj aen buj. Miz sam baez. Danghnaeuz deng, duivujwnq caemh. Danghnaeuz sam baez cungj loek, duivuj mwngz caemh."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "equipos",
+      "indice": 3,
+      "original": "----, danghnaeuz mwngz caeuq boux teammate cungj siengj cup bak, team mwngz baenz. Danghnaeuz mbouj siengj, team mwngz swh round neix.",
+      "propuesta": "----, danghnaeuz mwngz caeuq boux ndeu ndaw duivuj cungj siengj doxcup bak, duivuj mwngz hingz. Danghnaeuz song boux siengj gvaqbae, duivuj mwngz caemh loen neix."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "equipos",
+      "indice": 4,
+      "original": "----, mwngz miz 1 min yawj ndei outfit team dangj. Raenlaeng ok gyoengq, de prepare 6 camnangz. Huiz ndaej 3: team mwngz baenz.",
+      "propuesta": "----, mwngz miz faen cungj ndeu yawj ndei buhvaq duivujwnq. Raenlaeng okbae, gyoengqde bien 6 daezcam doiq buhvaq. Dauq ndaej sam aen, duivuj mwngz hingz."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "equipos",
+      "indice": 5,
+      "original": "----, team mwngz aeu gangj alphabet dauqdaeng mbouj loek, moix player cih ndeu. Bouxlawz loek: team mwngz swh round neix. Ndaej gyahaeuj: team dangj swh round neix",
+      "propuesta": "----, duivuj mwngz aeu gangj cihmeh A-Z dauqlaeng, moix boux gangj cih ndeu. Bouxlawz loek, duivuj mwngz caemh. Daengz A, duivujwnq caemh."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "equipos",
+      "indice": 6,
+      "original": "----, team mwngz aeu yaep gyahaeuj 1 min. Bouxlawz gangj: team swh round neix. Mbouj gangj: team dangj swh round neix",
+      "propuesta": "----, duivuj mwngz aeu dingz bak faen cungj ndeu. Bouxlawz gangjvah, duivuj mwngz caemh. Mbouj miz boux gangjvah, duivujwnq caemh."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "equipos",
+      "indice": 7,
+      "original": "----, gaenj da player team dangj. De aeu caiz 3 doxgaiq mwngz hawj. Loek baez ndeu: team de swh. Caiz ndaej 3 dox: team mwngz swh.",
+      "propuesta": "----, senj boux ndeu ndaw duivujwnq. Daemj da, de aeu gaem sam cungj doxgaiq mwngz hawj de hawj cai ok dwg gijmaz. Loek ndeu, duivuj de caemh. Cai ndaej sam cungj, duivuj mwngz caemh."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "equipos",
+      "indice": 8,
+      "original": "Daemz daengz 3, sojmiz vunz ngaep bak, guj song baih gaemz. Boux riu gyaeuj, team de swh round neix.",
+      "propuesta": "Suenq daengz sam, daengx vunz gaenj bak, gaem heiq hawj song baih naj buq. Boux riu gyaeuj ndeu hawj duivuj de caemh."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "equipos",
+      "indice": 9,
+      "original": "Song team itdingz camnangz mbouj personal. Boux gyaeuj ndeu mbouj rox huiz hawj team de swh round neix",
+      "propuesta": "Song duivuj ciuh baez cam daezcam mbouj doiq vunz. Duivuj gyaeuj ndeu mbouj rox dauq caemh loen neix."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "equipos",
+      "indice": 10,
+      "original": "Song team itdingz camnangz personal. Team cam aen camnangz ceiq awkward baenz (gyahaeuj aeu huiz)",
+      "propuesta": "Song duivuj ciuh baez cam daezcam doiq vunz caeuq dauq. Duivuj cam aen daezcam ceiq hawj vunz daihnaj hingz loen neix."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "equipos",
+      "indice": 11,
+      "original": "Team miz boux ceiq laeng cawx doxgaiq gwnz internet swh round neix",
+      "propuesta": "Boux cawx doxgaiq gwnz vangj ceiqlaeng hawj duivuj de caemh."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "equipos",
+      "indice": 12,
+      "original": "Team miz player ceiq daemq swh round neix",
+      "propuesta": "Duivuj boux ceiq daemq caemh loen neix."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "equipos",
+      "indice": 13,
+      "original": "Moix team cawj boux ndeu. Daj aen buj dauqdaeng gwnz daiz, daj fwngzdiq ndeu gwnz, raq aen buj 5 vòng. Boux gyahaeuj gyaeuj baenz.",
+      "propuesta": "Moix duivuj senj boux daibyauj ndeu. Dawz aen buj dauqlaeng gwnz daiz. Dawz lwgfwngz ndeu gwnz buj, byaij raunh aen buj haj baez. Boux sat gyaeuj ndeu hingz."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "equipos",
+      "indice": 47,
+      "original": "Moix team cawj representative guh fashion show. Boux style ceiq vaih hawj team de swh round neix",
+      "propuesta": "Moix duivuj senj boux daibyauj ndeu beij byaij biujyienh buhvaq. Boux biujyienh ceiq vaih hawj duivuj de caemh."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "equipos",
+      "indice": 48,
+      "original": "Moix team cawj representative ok ranz. Team ra 3 doxgaiq gyungz youq gwnz ndang boux ndaw team. Representative gaenj da, 2 min ra doxgaiq team dangj. Team ra ndaej lai ceiq baenz.",
+      "propuesta": "Moix duivuj senj boux daibyauj ok ndaw hong. De ok le, moix duivuj comz sam doxgaiq gwnz ndang boux ndaw duivuj. Gaenj da daibyauj, miz song faen cungj ra doxgaiq duivujwnq. Duivuj ra ndaej lai ceiq hingz."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "equipos",
+      "indice": 49,
+      "original": "Moix duivuj senj boux gyaek ceiq ndei guh daibyauj. Naiq 20 mbanj, boux deuz daemq lai ceiq couh baenz.",
+      "propuesta": "Moix duivuj senj boux miz ga hung ndei ceiq guh daibyauj. Ndaw 20 miuj, boux ngaenz roengz hwnj baez lai ceiq hingz."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "equipos",
+      "indice": 50,
+      "original": "Moix team cawj representative push-up contest. Boux guh noix ceiq hawj team swh round neix",
+      "propuesta": "Moix duivuj senj boux daibyauj beij guh fwngz dingj ndang hwnj. Boux guh baez noix ceiq hawj duivuj de caemh."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "equipos",
+      "indice": 51,
+      "original": "Moix team cawj representative, daj aen buj plastic hungq youq bien daiz. Daj fwngzdiq flip aen buj, hawj de roengz dauqdaeng. Boux guh ndaej gyaeuj baenz.",
+      "propuesta": "Moix duivuj senj boux daibyauj, daj aen buj souqliauq hoengq youq bienh daiz. Dungj lwgfwngz hawj aen buj fwj youq gwnz mbwn caeuq doek daengj laeng. Boux guh ndaej gyaeuj hingz."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "equipos",
+      "indice": 52,
+      "original": "Moix team cawj player miz story ex ceiq drama. Song boux gangj detail; story ceiq bei baenz",
+      "propuesta": "Moix duivuj senj boux miz gojsaeh doiqceij gaeuq ceiq hawj vunz daej. Song boux gangj cingcuj, boux miz gojsaeh ceiq simhoj hingz."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "equipos",
+      "indice": 53,
+      "original": "Moix team miz 30 second sij ndaw notes fwen miz vah «diuqfoux». Team sij noix swh round neix",
+      "propuesta": "Moix duivuj miz 30 miuj sij coh fwen miz vah «diuqfoux». Duivuj sij noix ceiq caemh loen neix."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "equipos",
+      "indice": 54,
+      "original": "Moix player gangj zodiac sign. Team miz sign cungj lai ceiq baenz",
+      "propuesta": "Moix boux gangj coh singhcoh de. Duivuj miz singhcoh cungj lai ceiq hingz."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "equipos",
+      "indice": 55,
+      "original": "Team miz player unread messages lai ceiq swh round neix",
+      "propuesta": "Duivuj boux miz sinhsik caengz doeg lai ceiq caemh."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "equipos",
+      "indice": 56,
+      "original": "Team miz player ceiq gaeuj baenz",
+      "propuesta": "Duivuj boux bi lai ceiq hingz."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "equipos",
+      "indice": 57,
+      "original": "Team miz player singqci neix ninz noix ceiq swh round neix",
+      "propuesta": "Duivuj boux ndaw singhgiz neix ninz noix ceiq caemh."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "equipos",
+      "indice": 58,
+      "original": "Team miz player birthday ceiq rae baenz.",
+      "propuesta": "Duivuj miz boux ngoenz seng ceiq gwnz henz seizneix hingz."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "equipos",
+      "indice": 59,
+      "original": "Team miz single lai ceiq swh round neix",
+      "propuesta": "Duivuj miz boux dangjdan lai ceiq caemh."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "equipos",
+      "indice": 60,
+      "original": "Team follower Douyin daemz lai ceiq baenz",
+      "propuesta": "Duivuj gangj faen gij vunz gwnz Douyin yaep yawj lai ceiq hingz."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "equipos",
+      "indice": 61,
+      "original": "Team outfit miz roeg lai ceiq baenz",
+      "propuesta": "Duivuj buhvaq miz roeg cungj lai ceiq hingz."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "equipos",
+      "indice": 62,
+      "original": "Team miz piercing lai ceiq baenz.",
+      "propuesta": "Duivuj miz luegh gwnz ndang vih cangbouh lai ceiq hingz."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "equipos",
+      "indice": 63,
+      "original": "Team miz ex lai ceiq swh round neix",
+      "propuesta": "Duivuj miz doiqceij gaeuq daemz lai ceiq caemh."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "equipos",
+      "indice": 64,
+      "original": "Team miz dating app youq dinhvah lai ceiq swh round neix",
+      "propuesta": "Duivuj miz boux an aen app ra doiqceij youq dinhvah lai ceiq caemh."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "equipos",
+      "indice": 65,
+      "original": "Team miz player daenj glasses/contact lens lai ceiq swh round neix",
+      "propuesta": "Duivuj miz boux daenj gingq da roxnaeuz gingq da ndaw da lai ceiq caemh."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "equipos",
+      "indice": 66,
+      "original": "Team miz player caengz post gwnz Douyin lai ceiq swh round neix",
+      "propuesta": "Duivuj miz boux fat vidijoz gwnz Douyin gvaq lai ceiq caemh."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "equipos",
+      "indice": 67,
+      "original": "Team miz tattoo duz sat lai ceiq swh round neix. Danghnaeuz song team miz doengzyiengh lai, daj bingz.",
+      "propuesta": "Duivuj miz aen duz doenghduz ndaemq gwnz ndang lai ceiq caemh. Danghnaeuz song duivuj doengz lai noix, bingz."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "equipos",
+      "indice": 68,
+      "original": "Team miz boux hoij hong moq swh round neix",
+      "propuesta": "Bouxlawz ngamq hwnj hong moq ceiqlaeng? Duivuj de caemh loen neix."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "equipos",
+      "indice": 69,
+      "original": "Team dangj sij 5 aen fwen. ----, cawj boux team mwngz hum fwen cij gangj «wang wang» lumj duz ma; 2 min caiz 5 aen. Ndaej: team dangj swh round neix; mbouj: team mwngz swh round neix",
+      "propuesta": "Duivujwnq sij haj go fwen. ----, senj boux ndaw duivuj mwngz rwix fwen cij gangj «wang wang» lumj duz ma. Miz song faen cungj cai haj go. Cai ndaej liux, duivujwnq caemh. Mbouj ndaej, duivuj mwngz caemh."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "equipos",
+      "indice": 70,
+      "original": "Team dangj simiz sij 5 vah miz 4-5 cihsaw. ----, cawj boux team mwngz daj daengzndaet veh cihsaw. 2 min caiz gyahaeuj. Ndaej: team dangj swh round neix; mbouj: team mwngz swh round neix",
+      "propuesta": "Duivujwnq amq'amq sij haj coenzvah miz 4-5 cihmeh. ----, senj boux ndaw duivuj mwngz yungh caekhaex veh cihmeh hawj mwngz cai. Miz song faen cungj cai liux. Cai ndaej liux, duivujwnq caemh. Mbouj ndaej, duivuj mwngz caemh."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "equipos",
+      "indice": 71,
+      "original": "Team miz player dawz cash lai ceiq youq gizneix baenz.",
+      "propuesta": "Duivuj miz boux dawz cienz sawj lai ceiq youq gizneix hingz."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "equipos",
+      "indice": 72,
+      "original": "Team daenj jeans lai ceiq swh round neix",
+      "propuesta": "Duivuj miz boux daenj vaq jeans lai ceiq caemh."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "equipos",
+      "indice": 73,
+      "original": "Team gyaeuj ndeu ra aen doxgaiq daj C, ndeu daj M, ndeu daj T hoij baenz.",
+      "propuesta": "Duivuj gyaeuj ndeu ra doxgaiq ndeu coh C, ndeu M, ndeu T hingz."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "equipos",
+      "indice": 74,
+      "original": "Team caiz temperature baihrog ceiq rae baenz",
+      "propuesta": "Duivuj cai gij ndat nit rog ceiq rae hingz."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "equipos",
+      "indice": 75,
+      "original": "Team miz player lij follow ex gwnz Douyin lai ceiq baenz.",
+      "propuesta": "Duivuj boux lij yaep yawj doiqceij gaeuq gwnz Douyin lai ceiq hingz."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "equipos",
+      "indice": 76,
+      "original": "Player dinhvah storage yungh GB lai ceiq hawj team baenz.",
+      "propuesta": "Boux dinhvah yungh GB lai ceiq hawj duivuj de hingz."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "equipos",
+      "indice": 77,
+      "original": "Player post Douyin ceiq moq hawj team de swh round neix",
+      "propuesta": "Boux fat aen duab gwnz Douyin ceiqmoq hawj duivuj de caemh."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "equipos",
+      "indice": 78,
+      "original": "Player gyaeuj ndeu caemh pet youq ranz hawj team baenz. Mbouj miz pet, caemh boux doeg neix hix ndaej.",
+      "propuesta": "Boux gyaeuj ndeu lumj fwngz ndang duz doenghduz ndaw ranz hawj duivuj de hingz. Danghnaeuz mbouj miz, lumj boux doeg neix hix ndaej."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "equipos",
+      "indice": 79,
+      "original": "Player daj linx daengz ndaeng ndaej hawj team baenz.",
+      "propuesta": "Boux yungh rwed daengz ndaeng ndaej hawj duivuj de hingz."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "equipos",
+      "indice": 80,
+      "original": "Player miz fanmwngh ceiq gwih singqci neix gangj. Team de baenz",
+      "propuesta": "Boux miz fanmwngh ceiq geizgvaiq singhgiz neix gangj hawj raeuz dingq. Duivuj de hingz."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "equipos",
+      "indice": 81,
+      "original": "Player sex ceiq laeng hawj team de baenz.",
+      "propuesta": "Boux doxej ceiqlaeng hawj duivuj de hingz."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "equipos",
+      "indice": 82,
+      "original": "Player miz long-distance relationship gyae ceiq hawj team baenz",
+      "propuesta": "Boux miz doiqceij youq dieg gyae raez ceiq hawj duivuj de hingz."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "equipos",
+      "indice": 83,
+      "original": "Team gyaeuj ndeu selfie itdingz, sojmiz guh doengz pose, baenz.",
+      "propuesta": "Duivuj gyaeuj ndeu ciuq aen selfie caez, sojmiz guh doengz yienghndang, hingz."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "equipos",
+      "indice": 84,
+      "original": "Team gyaeuj ndeu hawj song boux ndaw team cup bak baenz.",
+      "propuesta": "Duivuj gyaeuj ndeu hawj song boux de doxcup bak hingz."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "equipos",
+      "indice": 85,
+      "original": "Team gyaeuj ndeu hawj sojmiz boux sam luenh gyahaeuj baenz.",
+      "propuesta": "Duivuj gyaeuj ndeu hawj byoem gyaeuj sojmiz boux loengh liux hingz."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "equipos",
+      "indice": 86,
+      "original": "Player gyaeuj ndeu hawj foto seiz lwgnyez mwngz gyaez raen baenz hawj team baenz.",
+      "propuesta": "Boux gyaeuj ndeu hawj raen aen duab de seiz iq ndei yawj hawj duivuj de hingz."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "equipos",
+      "indice": 87,
+      "original": "Player gyaeuj ndeu video-call boux mbouj youq gizneix baenz hawj team baenz",
+      "propuesta": "Boux gyaeuj ndeu yungh dinhvah yawj naj gangjvah caeuq boux mbouj youq gizneix hawj duivuj de hingz."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "equipos",
+      "indice": 88,
+      "original": "Gungjheij genius propose game neix. Team mwngz round neix baenz auto",
+      "propuesta": "Gungheij boux coengmingz daez ok cawz youzgiq neix. Duivuj mwngz hingz loen neix."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "equipos",
+      "indice": 89,
+      "original": "Team pet daemz lai ceiq baenz.",
+      "propuesta": "Duivuj ciengx duz doenghduz daemz lai ceiq hingz."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "equipos",
+      "indice": 90,
+      "original": "Team boux fwngzswix lai ceiq baenz.",
+      "propuesta": "Duivuj miz boux yungh fwngzswix lai ceiq hingz."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "equipos",
+      "indice": 91,
+      "original": "Team miz lighter lai ceiq baenz.",
+      "propuesta": "Duivuj miz aen dajfeiz lai ceiq hingz."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "equipos",
+      "indice": 92,
+      "original": "Team player guh sport cungj lai ceiq baenz.",
+      "propuesta": "Duivuj miz boux guh yindung cungj lai ceiq hingz."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "equipos",
+      "indice": 93,
+      "original": "Team rwix «Happy Birthday» laem ceiq caeuq drama ceiq baenz.",
+      "propuesta": "Duivuj rwix «Happy Birthday» menh ceiq caeuq hawj vunz riu ceiq hingz."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "equipos",
+      "indice": 94,
+      "original": "Team itdingz sang-daemq caep ceiq baenz.",
+      "propuesta": "Duivuj baiz doih ciuq sang daemq vaiq ceiq hingz."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "equipos",
+      "indice": 95,
+      "original": "30 second, team sij fwen Jay Chou lai ceiq baenz.",
+      "propuesta": "Ndaw 30 miuj, duivuj sij coh go fwen Jay Chou lai ceiq hingz."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "equipos",
+      "indice": 96,
+      "original": "1 min, team sij fwen miz vah «haemh» lai ceiq baenz.",
+      "propuesta": "Ndaw faen cungj ndeu, duivuj sij coh go fwen miz vah «haemh» lai ceiq hingz."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "equipos",
+      "indice": 97,
+      "original": "Team gangj chorus sam aen fwen daj «Singer 2026» ndaej lai ceiq baenz.",
+      "propuesta": "Duivuj caez rwix bouh coengq fwen daj «Singer 2026» lai ceiq hingz."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "equipos",
+      "indice": 98,
+      "original": "Team gangj surname player team dangj lai ceiq baenz.",
+      "propuesta": "Duivuj gangj coh singq boux duivujwnq lai ceiq hingz."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "equipos",
+      "indice": 99,
+      "original": "The team with the most watches and rings combined among its members wins",
+      "propuesta": "Duivuj miz aen biujfwngz caeuq aen gaivwngz daemz lai ceiq hingz."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "equipos",
+      "indice": 100,
+      "original": "Team miz outfit price lai ceiq baenz.",
+      "propuesta": "Duivuj miz boux daenj buhvaq gyaqgaenj ceiq hingz."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "equipos",
+      "indice": 101,
+      "original": "Team gyaeuj ndeu itdingz surname A-Z baenz.",
+      "propuesta": "Duivuj gyaeuj ndeu baiz doih ciuq coh singq A-Z hingz."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "equipos",
+      "indice": 103,
+      "original": "By turn, team itdingz fanz team dangj baenz creative mbouj ndaej repeat. Team mbouj miz idea swh round neix",
+      "propuesta": "Song duivuj ciuh baez raeh duivujwnq, bienq yiengh mbouj ndaej doengz. Duivuj siengj mbouj ok hix caemh loen neix."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "equipos",
+      "indice": 104,
+      "original": "By turn, team gangj excuse cancel plan. Repeat roxnaeuz mbouj miz idea swh round neix",
+      "propuesta": "Song duivuj ciuh baez gangj cawjleix mbouj okbae youz. Duivuj gangj doengz roxnaeuz siengj mbouj ok hix caemh."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "equipos",
+      "indice": 105,
+      "original": "Song round, membaz doengz team mbouj ndaej caemh. Danghnaeuz song boux ndaw doengz team dem baenz, team de swh round neix.",
+      "propuesta": "Song loen laeng neix, boux ndaw doengz duivuj mbouj ndaej deng dox ndang. Danghnaeuz song boux deng dox, duivuj de caemh loen haenx."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "equipos",
+      "indice": 106,
+      "original": "Bouxlawz break-up ceiq moq? Team de swh round neix",
+      "propuesta": "Bouxlawz daengz ceiqmoq faenfwngz caeuq doiqceij? Duivuj de caemh."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "equipos",
+      "indice": 107,
+      "original": "Bouxlawz alarm cawjcaeuz ceiq gyaeuj? Team de swh round neix",
+      "propuesta": "Bouxlawz dingh aen cungj heuh hwnj ngoenzcoq caet ceiq lai? Duivuj de caemh."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "equipos",
+      "indice": 108,
+      "original": "Danghnaeuz player ceiqlaeng bae toilet youq team mwngz, team mwngz swh round neix",
+      "propuesta": "Duivuj boux ceiqlaeng bae gvanq caemh."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "equipos",
+      "indice": 109,
+      "original": "Danghnaeuz team ndeu boux lai gvaq team dangj, team de swh round neix vih balance advantage. Danghnaeuz boux lai noix doengzyiengh, daj bingz.",
+      "propuesta": "Danghnaeuz duivuj ndeu boux lai gvaq duivujwnq, duivuj boux lai caemh loen neix vih hawj de doengz. Danghnaeuz doengz lai noix, bingz."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "equipos",
+      "indice": 110,
+      "original": "Sojmiz vunz group hug! Gij fat seng youq game cij youq game.",
+      "propuesta": "Daengx vunz doxgot! Gij fat sang ndaw youzgiq louz ndaw youzgiq."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "equipos",
+      "indice": 111,
+      "original": "Moix player daenj gij daeng ndaej 1 faen hawj team de. Team miz faen noix swh round neix.",
+      "propuesta": "Moix boux daenj doxgaiq hoengz ndaej 1 faen hawj duivuj de. Duivuj faen noix ceiq caemh."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "equipos",
+      "indice": 112,
+      "original": "Representative moix team gaem ice cube ndaw fwngz gaenj daengz rongz. Boux yieng gyaeuj hawj team swh round neix",
+      "propuesta": "Moix duivuj senj boux daibyauj gaem aen binh ndaw fwngz daengz yungz. Boux cuengq gyaeuj ndeu hawj duivuj de caemh."
+    },
+    {
+      "ruta": "ios/game_data_za.json",
+      "lista": "equipos",
+      "indice": 113,
+      "original": "Relay caiz duz sat! Moix team sij 3 cungj duz sat mbouj doengz hawj team dangj. Song team by turn miz 1 min caiz duz sat, cij ndaej guh action. Caiz deng duz ndeu couh vuenh boux guh action. Team caiz deng lai ceiq baenz game. Danghnaeuz daj bingz, moix team sij 3 cungj duz sat moq, youh guh baez ndeu.",
+      "propuesta": "Beijcaiq lienjdoih guh lumj duz doenghduz ceiqlaeng! Moix duivuj sij sam cungj doenghduz hawj duivujwnq. Song duivuj ciuh baez miz faen cungj ndeu ma cai duz doenghduz. Moix cai ndaej cungj ndeu, gaij boux guh lumj. Duivuj cai ndaej lai ceiq hingz youzgiq. Danghnaeuz bingz, moix duivuj sij sam cungj moq, guh hix baez ndeu."
     }
   ],
   "siguiente": [
     "ios",
-    "equipos",
+    "yoNuncaFrases",
     0
   ]
 }
