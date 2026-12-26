@@ -274,6 +274,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           133
         ]
+      ],
+      "preferencias": [
+        [
+          0,
+          145
+        ]
       ]
     },
     "non_ios": {}
@@ -614,11 +620,172 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 129,
       "original": "誰最有可能吃 威而鋼？",
       "propuesta": "誰最有可能吃威而鋼？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "preferencias",
+      "indice": 2,
+      "original": "你寧願從一個長滿毛的肚臍眼喝一 shot，還是和一個完全沒牙的人舌吻？",
+      "propuesta": "你寧願從一個長滿毛的肚臍喝一小杯烈酒，還是和一個完全沒牙的人舌吻？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "preferencias",
+      "indice": 11,
+      "original": "你寧願手滑點讚前任幾年前的舊照片，還是誤把裸照發到工作群？",
+      "propuesta": "你寧願手滑按讚前任幾年前的舊照片，還是誤把裸照傳到工作的 LINE 群組？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "preferencias",
+      "indice": 20,
+      "original": "你寧願自己拿到200萬元，還是最好的朋友拿到4000萬元？",
+      "propuesta": "你寧願自己贏得117萬元，還是最好的朋友贏得2340萬元？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "preferencias",
+      "indice": 24,
+      "original": "你寧願重考所有中學考試，還是從第一天重新讀最後一個學年？",
+      "propuesta": "你寧願重考所有高中考試，還是從第一天重新經歷疫情期間的居家防疫？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "preferencias",
+      "indice": 53,
+      "original": "你願意在十分鐘內睡八個小時，但醒來時大喊「我是烤麵包機！」接下來的三十分鐘不間斷，或者永遠不需要睡覺，但每天必須像人體模特兒一樣躺兩個小時？",
+      "propuesta": "你寧願十分鐘就睡飽八小時，但每次醒來都要連續半小時大喊「我是烤麵包機！」，還是永遠不用睡覺，但每天必須像假人模特兒一樣一動不動地站滿兩小時？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "preferencias",
+      "indice": 54,
+      "original": "能夠隨時隱身，但你的衣服仍然可見，或者能夠穿過牆壁，但這樣做時會發出警報？",
+      "propuesta": "你寧願隨時隱身但衣服還是看得見，還是能穿牆但每次都會觸發警報？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "preferencias",
+      "indice": 55,
+      "original": "每天能夠讓時間倒退 5 分鐘，但接下來的 24 小時裡會有一隻雞追著你，或者每天能夠讓時間停止 5 分鐘，但這樣做卻讓你的頭髮光禿禿的？",
+      "propuesta": "你寧願每天讓時間倒退5分鐘，卻在接下來24小時被一隻母雞追著跑，還是每天讓時間停止5分鐘，卻每次都掉光全身的毛？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "preferencias",
+      "indice": 56,
+      "original": "能夠飛行，但只能以人行走的速度，或能夠瞬移，但總是打扮成雞？",
+      "propuesta": "你寧願能飛但只能飛得像走路那麼慢，還是能瞬間移動卻每次都穿著雞的裝扮出現？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "preferencias",
+      "indice": 57,
+      "original": "每次你進入房間時都會播放馬戲音樂，或者每次你離開時在場的每個人都會如釋重負地鼓掌？",
+      "propuesta": "你寧願每次進房間都響起馬戲團音樂，還是每次離開時在場的人都如釋重負地鼓掌？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "preferencias",
+      "indice": 58,
+      "original": "每次你打噴嚏的時候你的褲子都會掉下來，或者每次你打哈欠的時候你都會像山羊一樣尖叫？",
+      "propuesta": "你寧願每次打噴嚏褲子都掉下來，還是每次打哈欠都像山羊一樣尖叫？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "preferencias",
+      "indice": 59,
+      "original": "你寧願支持的球隊每進一球，旁邊的人就狠狠揍你一拳，還是眼睜睜看著你最討厭的死對頭球隊拿下所有冠軍？",
+      "propuesta": "你寧願台灣棒球代表隊每得一分，離你最近的人就狠狠賞你一巴掌，還是活在陳傑憲出生在日本、日本贏下2024年世界棒球12強賽的世界裡？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "preferencias",
+      "indice": 61,
+      "original": "你寧願每次出門都被阿姨硬拉去跳土風舞，還是每天早上都被超洗腦的短影音神曲鬧鐘強制叫醒？",
+      "propuesta": "你寧願每次出門都被阿姨硬拉去跳土風舞，還是每天早上都被《保庇》當鬧鐘強制叫醒？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "preferencias",
+      "indice": 64,
+      "original": "你寧願住在由極端宗教政府統治的地方，還是你最喜歡的球隊以後永遠拿不到大賽冠軍？",
+      "propuesta": "你寧願下一任總統是宗教極端主義者，還是台灣棒球代表隊再也打不進世界棒球經典賽？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "preferencias",
+      "indice": 74,
+      "original": "所有的小孩都指著你哭，或是所有的老人都誤以為你欠他們錢？",
+      "propuesta": "你寧願所有小孩一看到你就指著你哭，還是所有老人都誤以為你欠他們錢？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "preferencias",
+      "indice": 85,
+      "original": "你寧願另一半保留前任名字的紋身、死都不洗掉，還是瘋狂逼你紋上他的名字？",
+      "propuesta": "你寧願另一半刺著前任的名字死都不去除，還是堅持要你刺上另一半的名字？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "preferencias",
+      "indice": 87,
+      "original": "你願意讓自己的影子一天三次殺死你，還是自己承受睪丸扭轉的痛苦？",
+      "propuesta": "你寧願自己的影子每天試圖殺你3次，還是承受睪丸扭轉的痛苦？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "preferencias",
+      "indice": 89,
+      "original": "你寧願一個姻親恨你恨到骨子裡，還是對你超級有性吸引力而且完全不掩飾？",
+      "propuesta": "你寧願另一半的爸爸或媽媽恨你入骨，還是明顯對你有強烈的性吸引力？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "preferencias",
+      "indice": 117,
+      "original": "你寧願在雞雞上紋身，還是紋上前任的名字？",
+      "propuesta": "你寧願刺一個雞雞圖案，還是刺上前任的名字？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "preferencias",
+      "indice": 123,
+      "original": "必須僅透過發明的諺語進行交流，還是所有的談話都以荒謬的道德結束？",
+      "propuesta": "你寧願只能用自己編的諺語跟人交流，還是每次聊天都要用一個荒唐的寓意收尾？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "preferencias",
+      "indice": 124,
+      "original": "你寧願每天折10張床笠，還是早餐吃10片超乾餅乾而且不能喝水？",
+      "propuesta": "你寧願每天摺10張床包，還是早餐吃10片超乾餅乾而不能喝任何東西？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "preferencias",
+      "indice": 125,
+      "original": "睡覺時必須枕著始終溫暖的枕頭，還是必須用淋浴噴頭洗澡，而在肥皂清洗時卻會侮辱您？",
+      "propuesta": "你寧願睡覺時枕頭永遠熱呼呼的，還是洗澡時蓮蓬頭會在你抹沐浴乳時一直罵你？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "preferencias",
+      "indice": 127,
+      "original": "你寧願以後只能通過手偶說話，還是唯一另一半是一具硅膠性愛娃娃？",
+      "propuesta": "你寧願以後只能透過手偶說話，還是唯一的另一半是一具矽膠性愛娃娃？"
+    },
+    {
+      "ruta": "ios/game_data_zh_Hant_TW.json",
+      "lista": "preferencias",
+      "indice": 128,
+      "original": "每次面試時都必須穿著恐龍服裝，或是裝扮成小丑出席每次婚禮？",
+      "propuesta": "你寧願每次求職面試都穿恐龍裝，還是每次參加婚禮都打扮成小丑？"
     }
   ],
   "siguiente": [
     "ios",
-    "preferencias",
+    "verdades",
     0
   ]
 }
