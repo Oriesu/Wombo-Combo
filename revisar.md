@@ -254,7 +254,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          59
+          119
         ]
       ]
     },
@@ -365,12 +365,89 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 53,
       "original": "Kể 3 thứ có thể bù lại cho dương vật siêu nhỏ.",
       "propuesta": "Kể 3 việc bạn có thể làm để bù đắp cho cậu nhỏ siêu bé."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 76,
+      "original": "Kể 3 cách nói với ai đó rằng họ đang dính thức ăn ở răng.",
+      "propuesta": "Kể 3 cách nói với ai đó rằng họ bị giắt thức ăn ở kẽ răng."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 77,
+      "original": "Kể 3 cách nói với ai đó rằng khóa quần họ đang mở.",
+      "propuesta": "Kể 3 cách nói với ai đó rằng họ chưa kéo khóa quần."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 83,
+      "original": "Kể 3 cách giả vờ một vụ tai nạn cho thật.",
+      "propuesta": "Kể 3 cách giả vờ gặp tai nạn."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 89,
+      "original": "Kể 3 cách giấu vết dấu hôn.",
+      "propuesta": "Kể 3 cách giấu dấu hickey."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 95,
+      "original": "Kể 3 cách biết rằng nó đã vào sâu.",
+      "propuesta": "Kể 3 cách nhận ra đối phương đã đưa vào tận sâu bên trong."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 96,
+      "original": "Kể 3 cách che một lỗ nứt trên kính chắn gió.",
+      "propuesta": "Kể 3 cách che một cái lỗ trên kính chắn gió."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 97,
+      "original": "Kể 3 câu nhân viên pha chế có thể nói khi phục vụ bia.",
+      "propuesta": "Kể 3 câu cửa miệng của dân chuyên thả thính."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 107,
+      "original": "Kể 3 cách làm quan hệ bằng miệng cho nam.",
+      "propuesta": "Kể 3 kiểu blowjob."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 108,
+      "original": "Kể 3 cách xử lý cương buổi sáng.",
+      "propuesta": "Kể 3 cách xử lý lúc cậu nhỏ chào cờ buổi sáng."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 111,
+      "original": "Kể 3 lời nói dối to ngang câu “Tôi đang ra khỏi nhà rồi”.",
+      "propuesta": "Kể 3 lời nói dối to ngang câu «Tao đang ra khỏi nhà rồi»."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 115,
+      "original": "Kể 3 lúc bạn để người đi hẹn hò cùng trả tiền.",
+      "propuesta": "Kể 3 lần bạn để người hẹn hò cùng mình trả tiền."
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    60
+    120
   ]
 }
 <!-- AUDIT-END -->
