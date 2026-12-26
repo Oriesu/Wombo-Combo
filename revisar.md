@@ -260,7 +260,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          329
+          413
         ]
       ]
     },
@@ -2716,12 +2716,600 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 329,
       "original": "Wamba 3 joueurs zaidi a lazimu sexe ho groupe iyo",
       "propuesta": "Wamba wachezi 3 wa kundi hili walazimuo trombo zaidi"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "challenges123",
+      "indice": 330,
+      "original": "Wamba 3 acteurs au actrices porno za actuel",
+      "propuesta": "Wamba 3 acteurs wa porno wa apvasa"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "challenges123",
+      "indice": 331,
+      "original": "Wamba 3 wandzani waho za paro a hwana mwili wa uchi au za ushinda hwana haizo",
+      "propuesta": "Wamba 3 wandzani waho za paro a wona uchi au za hwandza a wona uchi"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "challenges123",
+      "indice": 332,
+      "original": "Wamba 3 apps za bua automatiquement ya we djuha",
+      "propuesta": "Wamba 3 apps za ubua bila fikiri iyo we djuha"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "challenges123",
+      "indice": 333,
+      "original": "Wamba 3 surnoms za hupva zaho seins",
+      "propuesta": "Wamba 3 madzina za hupva maziwa yaho"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "challenges123",
+      "indice": 334,
+      "original": "Wamba 3 avantages za golden shower",
+      "propuesta": "Wamba 3 faida za kunyelewa madji ya mkojo"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "challenges123",
+      "indice": 335,
+      "original": "Wamba 3 achats impulsifs za paro a fanya",
+      "propuesta": "Wamba 3 zintru za ununua bila fikiri"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "challenges123",
+      "indice": 336,
+      "original": "Wamba 3 shintru za tupa mapesa ya zaidi ho",
+      "propuesta": "Wamba 3 zintru za utsaha mapesa mengi mno ho"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "challenges123",
+      "indice": 337,
+      "original": "Wamba 3 shintru za soma ho hwangalia reality show",
+      "propuesta": "Wamba 3 zintru za soma kwa uangalia reality show"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "challenges123",
+      "indice": 338,
+      "original": "Wamba 3 shintru za mapesa ashinda a badili",
+      "propuesta": "Wamba 3 zintru za mapesa ashinda a badili"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "challenges123",
+      "indice": 339,
+      "original": "Wamba 3 shintru za ushinda fanya moja wakati sexe",
+      "propuesta": "Wamba 3 zintru za ushinda fanya wakati mmoja na trombo"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "challenges123",
+      "indice": 340,
+      "original": "Wamba 3 shintru za fanya eka we djua ne tight mno",
+      "propuesta": "Wamba 3 zintru za fanya eka we djua ne ifinyana mno"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "challenges123",
+      "indice": 341,
+      "original": "Wamba 3 shintru za fanya smile ya huu",
+      "propuesta": "Wamba 3 zintru za fanya mbatseha kwa furaha"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "challenges123",
+      "indice": 342,
+      "original": "Wamba 3 shintru zaidi wandzani waho",
+      "propuesta": "Wamba 3 zintru za fanya ndjema zaidi wandzani waho"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "challenges123",
+      "indice": 343,
+      "original": "Wamba 3 shintru za fanya eka we yégee ne wo tromper la",
+      "propuesta": "Wamba 3 zintru za fanya eka we djua ne mpenzi waho hufanya unafiki"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "challenges123",
+      "indice": 344,
+      "original": "Wamba 3 shintru za fanya eka we kaya na mwili wa sexe opposé moja wusiku",
+      "propuesta": "Wamba 3 zintru za fanya eka we kaya na mwili wa jinsia nyingine"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "challenges123",
+      "indice": 345,
+      "original": "Wamba 3 shintru za fanya kasirisha wazazi waho",
+      "propuesta": "Wamba 3 zintru za fanya zikakasirisha wazazi waho"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "challenges123",
+      "indice": 346,
+      "original": "Wamba 3 shintru za tsi vieillissement ya ndjema",
+      "propuesta": "Wamba 3 zintru za tsi zeeka ya ndjema"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "challenges123",
+      "indice": 347,
+      "original": "Wamba 3 shintru za tsi hula abadan",
+      "propuesta": "Wamba 3 zintru za tsi la abadan"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "challenges123",
+      "indice": 348,
+      "original": "Wamba 3 phrases za ushinda wamba ho classe ho sexe",
+      "propuesta": "Wamba 3 maneno za ushinda wamba ho darasa na wakati wa trombo"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "challenges123",
+      "indice": 349,
+      "original": "Wamba 3 shintru za ushinda badili vibrateur",
+      "propuesta": "Wamba 3 zintru za ushinda badili vibrateur"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "challenges123",
+      "indice": 350,
+      "original": "Wamba 3 shintru za wo ushinda ongeza mndru tsi wao sua",
+      "propuesta": "Wamba 3 zintru za wo ushinda ongeza ukubwa wake bila husua"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "challenges123",
+      "indice": 351,
+      "original": "Wamba 3 shintru za ushinda fanya ili jutia amende",
+      "propuesta": "Wamba 3 zintru za ushinda fanya ili kutsulipva amende"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "challenges123",
+      "indice": 352,
+      "original": "Wamba 3 shintru za rahisi a vundza",
+      "propuesta": "Wamba 3 zintru za rahisi uvuɗza"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "challenges123",
+      "indice": 353,
+      "original": "Wamba 3 shintru za hwandza wo Fanya la",
+      "propuesta": "Wamba 3 zintru za hwandza wo hufanyie"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "challenges123",
+      "indice": 354,
+      "original": "Wamba 3 signes za sababu we djua ne relation iyo toxic la",
+      "propuesta": "Wamba 3 alama za kuonyesha ne mahaba yaho yahuridhisha vibaya"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "challenges123",
+      "indice": 355,
+      "original": "Wamba 3 inconvénients za ka acteur au actrice porno",
+      "propuesta": "Wamba 3 shida za uka acteur wa porno"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "challenges123",
+      "indice": 356,
+      "original": "Wamba 3 déguisements sexy",
+      "propuesta": "Wamba 3 mavazi ya kujigeuza ya kuamsha hamu ya trombo"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "challenges123",
+      "indice": 357,
+      "original": "Wamba 3 emojis za ka connotation sexuelle",
+      "propuesta": "Wamba 3 emoji za zina maana ya trombo"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "challenges123",
+      "indice": 358,
+      "original": "Wamba 3 expressions modernes za yaho grand-parent tsi djua",
+      "propuesta": "Wamba 3 misemo ya apvasa za koko waho katsodjua"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "challenges123",
+      "indice": 359,
+      "original": "Wamba 3 manières ili bua bière haina décapsuleur.",
+      "propuesta": "Wamba 3 namna za ubua bière bila décapsuleur"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "challenges123",
+      "indice": 360,
+      "original": "Wamba 3 manières ili kasirisha partenaire yaho au mwandzani waho ya haraka",
+      "propuesta": "Wamba 3 namna za ukasirisha mpenzi au mwandzani waho bila shida"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "challenges123",
+      "indice": 361,
+      "original": "Wamba 3 manières ili fanya menottes maison",
+      "propuesta": "Wamba 3 namna za ufanya menottes ɗahoni"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "challenges123",
+      "indice": 362,
+      "original": "Wamba 3 manières ili netwaye yaho ankili",
+      "propuesta": "Wamba 3 namna za utuliza akili yaho"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "challenges123",
+      "indice": 363,
+      "original": "Wamba 3 manières ili yee zaho voisins",
+      "propuesta": "Wamba 3 namna za uwaamsha majirani waho"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "challenges123",
+      "indice": 364,
+      "original": "Wamba 3 manières ili attirer attention",
+      "propuesta": "Wamba 3 namna za kuwafanya wandru wakuangalia"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "challenges123",
+      "indice": 365,
+      "original": "Wamba 3 phrases typiques za profs",
+      "propuesta": "Wamba 3 maneno ya kawaida ya walimu"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "challenges123",
+      "indice": 366,
+      "original": "Wamba 3 phrases typiques za porno",
+      "propuesta": "Wamba 3 maneno ya kawaida ho porno"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "challenges123",
+      "indice": 367,
+      "original": "Wamba 3 inconvénients za sexe ya we nolowa",
+      "propuesta": "Wamba 3 shida za ufanya trombo iyo we nolowa"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "challenges123",
+      "indice": 368,
+      "original": "Wamba 3 mahala za kutsahao a onana yaho patron",
+      "propuesta": "Wamba 3 mahala za kutsahao uronana na mkuu wa hazi yaho"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "challenges123",
+      "indice": 369,
+      "original": "Wamba 3 mahala za tooy",
+      "propuesta": "Wamba 3 mahala ya madji"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "challenges123",
+      "indice": 370,
+      "original": "Wamba 3 mahala za giza",
+      "propuesta": "Wamba 3 mahala ya giza"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "challenges123",
+      "indice": 371,
+      "original": "Wamba 3 raisons za absurde za kubali ka COVID‑19 ili wo",
+      "propuesta": "Wamba 3 sababu za ukubali hwana COVID-19"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "challenges123",
+      "indice": 372,
+      "original": "Wamba 3 objets za sawa na taille ya mboo",
+      "propuesta": "Wamba 3 zintru za ukubwa sawa na mboo"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "challenges123",
+      "indice": 373,
+      "original": "Wamba 3 ntsi za wo wamba ne moyenne de taille tsi mboo huu",
+      "propuesta": "Wamba 3 ntsi za urefu wa kawaida wa mboo upita urefu wa kawaida wa dunia"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "challenges123",
+      "indice": 374,
+      "original": "Wamba 3 cér ho mwili waho za tsi rasé abadan",
+      "propuesta": "Wamba 3 sehemu za mwili waho za tsi nyoa abadan"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "challenges123",
+      "indice": 375,
+      "original": "Wamba 3 mndru za joueur iyo ho usheni mwaho hwandza a fanya wo des shintru za dirty",
+      "propuesta": "Wamba 3 wandru za mchezi wa usheni mwaho ahwandza ufanya nawo mambo ya trombo"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "challenges123",
+      "indice": 376,
+      "original": "Wamba 3 mndru za mendji ho zaho lota",
+      "propuesta": "Wamba 3 wandru za huwaona mara nyingi ho ndoto zaho"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "challenges123",
+      "indice": 377,
+      "original": "Wamba 3 métiers za hwana haina wakati ho films porno",
+      "propuesta": "Wamba 3 hazi za huonekana mara nyingi ho filamu za porno"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "challenges123",
+      "indice": 378,
+      "original": "Wamba 3 émissions za ORTC za we fikiri ne tsi télé-poubelle.",
+      "propuesta": "Wamba 3 reality shows za ufikiri ne tsi télé-poubelle"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "challenges123",
+      "indice": 379,
+      "original": "Wamba 3 raisons ili hupva faux numéro de téléphone",
+      "propuesta": "Wamba 3 sababu za hupva namba ya simu ya uwongo"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "challenges123",
+      "indice": 380,
+      "original": "Wamba 3 raisons ili kazaho chaussettes iyo nyinyi yo fanya",
+      "propuesta": "Wamba 3 sababu za uacha soksi wakati wa trombo"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "challenges123",
+      "indice": 381,
+      "original": "Wamba 3 raisons ili fanya sexe ho silence",
+      "propuesta": "Wamba 3 sababu za ufanya trombo kimya"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "challenges123",
+      "indice": 382,
+      "original": "Wamba 3 raisons ili blanchiment anal",
+      "propuesta": "Wamba 3 sababu za kufanya shimo ya matako iwe nyeupe"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "challenges123",
+      "indice": 383,
+      "original": "Wamba 3 raisons ili kutsaha a fanya sexe ho douche",
+      "propuesta": "Wamba 3 sababu za kutsufanya trombo ho douche"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "challenges123",
+      "indice": 384,
+      "original": "Wamba 3 raisons ili kutsaha threesome",
+      "propuesta": "Wamba 3 sababu za ukataa trombo ya wandru watraru"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "challenges123",
+      "indice": 385,
+      "original": "Wamba 3 raisons ili ka faux ongles",
+      "propuesta": "Wamba 3 sababu za uka na ndzoho bandia"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "challenges123",
+      "indice": 386,
+      "original": "Wamba 3 raisons za absurde ili pakaza sauce César ho yaho membre",
+      "propuesta": "Wamba 3 sababu za wazimu za upaka sauce César ho mboo yaho"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "challenges123",
+      "indice": 387,
+      "original": "Wamba 3 raisons ili rumia ceinture de chasteté",
+      "propuesta": "Wamba 3 sababu za urumia ceinture de chasteté"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "challenges123",
+      "indice": 388,
+      "original": "Wamba 3 raisons ili lala yaayu mwandzani waho",
+      "propuesta": "Wamba 3 sababu za lazimuo ufanya trombo na mama wa mwandzani waho"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "challenges123",
+      "indice": 389,
+      "original": "Wamba 3 raisons ili hwandza a redjea mwana",
+      "propuesta": "Wamba 3 sababu za urudjea uka mwana"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "challenges123",
+      "indice": 390,
+      "original": "Wamba 3 réactions eka partenaire yaho wamba baâda sexe ne ka chlamydia",
+      "propuesta": "Wamba 3 namna za utenda eka mndru akwambia baâda ya trombo ne ana chlamydia"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "challenges123",
+      "indice": 391,
+      "original": "Wamba 3 sultans za Ngazidja",
+      "propuesta": "Wamba 3 masultani wa Ngazidja"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "challenges123",
+      "indice": 392,
+      "original": "Wamba 3 signes za onyesha ne ka mboo ya mpbapvi",
+      "propuesta": "Wamba 3 alama za kuonyesha ne ana mboo ndogo"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "challenges123",
+      "indice": 393,
+      "original": "Wamba 3 signes za onyesha ne ka mboo ya huu mno",
+      "propuesta": "Wamba 3 alama za kuonyesha ne ana mboo huu mno"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "challenges123",
+      "indice": 394,
+      "original": "Wamba 3 séries za hwandza a ishi ho ndani",
+      "propuesta": "Wamba 3 séries za hwandza uishi ndani"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "challenges123",
+      "indice": 395,
+      "original": "Wamba 3 slang words ili ‘fanya sexe’",
+      "propuesta": "Wamba 3 maneno mengine ya uamba «ufanya trombo»"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "challenges123",
+      "indice": 396,
+      "original": "Wamba 3 situations za oto iyo kutsulazimu panne abadan",
+      "propuesta": "Wamba 3 nyakati za oto yaho kutsulazimu haribika abadan"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "challenges123",
+      "indice": 397,
+      "original": "Wamba 3 situations za hura kio ‘Du foofu!’",
+      "propuesta": "Wamba 3 nyakati za ura kio «Tsi pvaho!»"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "challenges123",
+      "indice": 398,
+      "original": "Wamba 3 aina ya messages za pata kaza ho vu",
+      "propuesta": "Wamba 3 aina za ujumbe za upata na usome bila udjibu (vu)"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "challenges123",
+      "indice": 399,
+      "original": "Wamba 3 usages za matraque au bant",
+      "propuesta": "Wamba 3 matumizi ya fimbo ya polisi"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "challenges123",
+      "indice": 400,
+      "original": "Wamba 3 avantages za lala mwandzani waho ya zaidi a karibu",
+      "propuesta": "Wamba 3 faida za ufanya trombo na mwandzani waho wa karibu zaidi"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "challenges123",
+      "indice": 401,
+      "original": "Wamba 3 avantages za ka shintru yées 18 mwaha",
+      "propuesta": "Wamba 3 faida za uka na miaka chini ya 18"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "challenges123",
+      "indice": 402,
+      "original": "Wamba 3 célébrités za paro a ka prison",
+      "propuesta": "Wamba 3 wandru maarufu za paro a ka ho dzela"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "challenges123",
+      "indice": 403,
+      "original": "Wamba 3 catégories porno zaidi a bizarre",
+      "propuesta": "Wamba aina 3 za porno za ajabu zaidi"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "challenges123",
+      "indice": 404,
+      "original": "Wamba 3 cér ho mwili waho zaidi a mpbapvi a osha",
+      "propuesta": "Wamba sehemu 3 za mwili waho za uosha mara chache zaidi"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "challenges123",
+      "indice": 405,
+      "original": "Wamba 3 mahala zaidi ili fanya sexe ho daho",
+      "propuesta": "Wamba mahala 3 mendjema zaidi za ufanya trombo ho ɗaho"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "challenges123",
+      "indice": 406,
+      "original": "Wamba 3 émissions zaidi a hwandza iyo we ka mwana",
+      "propuesta": "Wamba émissions 3 zendjema zaidi iyo we ka mwana"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "challenges123",
+      "indice": 407,
+      "original": "Wamba 3 cadeaux zaidi a nai za paro a pata",
+      "propuesta": "Wamba zawadi 3 mbi zaidi za paro a pata"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "challenges123",
+      "indice": 408,
+      "original": "Wamba 3 signes tsi zodiaque zaidi a nai",
+      "propuesta": "Wamba alama 3 mbi zaidi za zodiaque"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "challenges123",
+      "indice": 409,
+      "original": "wamba zaho 3 ura zaidi a huu",
+      "propuesta": "Wamba hofu zaho 3 kubwa zaidi"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "challenges123",
+      "indice": 410,
+      "original": "wamba zaho 3 qualités physiques zaidi",
+      "propuesta": "Wamba uzuri 3 wa mwili waho zaidi"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "challenges123",
+      "indice": 411,
+      "original": "wamba moja ka, moja matunda moja nyama za wandisa A",
+      "propuesta": "Wamba mdji, tunda na nyama za wandisa herufi A"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "challenges123",
+      "indice": 412,
+      "original": "Eka daho laho ka moto, hindri 3 shintru we ka okoa?",
+      "propuesta": "Eka ɗaho laho ka moto, hindri 3 zintru utsookoa?"
+    },
+    {
+      "ruta": "ios/game_data_zdj.json",
+      "lista": "challenges123",
+      "indice": 413,
+      "original": "Wo para ho soirée kulazimu peleka 3 shintru za wandisa première lettre ya dzina laho. Hindri ngo peleka?",
+      "propuesta": "Wo para ho mashuhuli kulazimu peleka 3 zintru za wandisa herufi ya kwanza ya dzina laho. Hindri ngo peleka?"
     }
   ],
   "siguiente": [
     "ios",
-    "challenges123",
-    330
+    "quienMasProbableFrases",
+    0
   ]
 }
 <!-- AUDIT-END -->
