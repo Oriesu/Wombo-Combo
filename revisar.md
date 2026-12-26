@@ -358,6 +358,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           128
         ]
+      ],
+      "beber": [
+        [
+          0,
+          87
+        ]
       ]
     }
   },
@@ -6101,11 +6107,172 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 114,
       "original": "今晚之前玩過 Wombo Combo 嘅人舉手。",
       "propuesta": "今晚之前玩過 Wombo Combo 嘅人舉手。最多人舉手嗰隊贏。"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "beber",
+      "indice": 0,
+      "original": "你同 ---- 比 bottle flip。第一個成功令瓶子立起嚟嘅人令對方飲",
+      "propuesta": "你同 ---- 鬥 bottle flip。第一個反到個樽直立嘅人叫對方飲"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "beber",
+      "indice": 1,
+      "original": "所有人一齊憋氣。除咗最後一個開始呼吸嘅人，其他人都飲",
+      "propuesta": "所有人一齊閉氣。除咗最後一個唞氣嘅人，其他人都飲"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "beber",
+      "indice": 2,
+      "original": "飲####口。你右邊嘅人少飲1啖，再下一個再少1啖，以此類推直到0",
+      "propuesta": "飲 #### 啖。你右邊嘅人少飲1啖，再下一個再少1啖，以此類推直到0"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "beber",
+      "indice": 4,
+      "original": "如果你覺得現場有人名字好難聽，飲3啖",
+      "propuesta": "如果你覺得現場有人個名勁難聽，飲3啖"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "beber",
+      "indice": 10,
+      "original": "最醜嘅人飲",
+      "propuesta": "最樣衰嘅人飲"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "beber",
+      "indice": 12,
+      "original": "最摳門嘅人飲",
+      "propuesta": "最孤寒嘅人飲"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "beber",
+      "indice": 15,
+      "original": "而家最缺性嘅人飲",
+      "propuesta": "最饑渴嘅人飲"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "beber",
+      "indice": 32,
+      "original": "身上味道最重嘅人飲",
+      "propuesta": "全場最臭嗰個飲"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "beber",
+      "indice": 33,
+      "original": "最識撩人嗰個飲",
+      "propuesta": "溝仔溝女最成功嗰個飲"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "beber",
+      "indice": 36,
+      "original": "造型最貴嘅人飲",
+      "propuesta": "Outfit 最貴嘅人飲"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "beber",
+      "indice": 37,
+      "original": "底褲最醜嘅人飲",
+      "propuesta": "底褲最樣衰嘅人飲"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "beber",
+      "indice": 39,
+      "original": "最久冇做愛嘅人飲",
+      "propuesta": "最耐冇做愛嘅人飲"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "beber",
+      "indice": 41,
+      "original": "最怕癢嘅人飲",
+      "propuesta": "最怕痕嘅人飲"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "beber",
+      "indice": 45,
+      "original": "耳朵最大嘅人飲",
+      "propuesta": "耳仔最大嘅人飲"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "beber",
+      "indice": 46,
+      "original": "前任最醜嘅人飲",
+      "propuesta": "前任最樣衰嘅人飲"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "beber",
+      "indice": 49,
+      "original": "吸煙者飲酒",
+      "propuesta": "食煙嘅人飲"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "beber",
+      "indice": 50,
+      "original": "健身狂人飲",
+      "propuesta": "Gym bro 飲"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "beber",
+      "indice": 51,
+      "original": "今日想做愛嘅人飲。如果你覺得真係有機會發生，再飲2啖",
+      "propuesta": "今日想做愛嘅人飲。如果你覺得真係有機會發生，就飲2啖"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "beber",
+      "indice": 52,
+      "original": "雙魚座嘅人會飲酒",
+      "propuesta": "雙魚座嘅人飲"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "beber",
+      "indice": 55,
+      "original": "有鬍子嘅人飲，唔理咩樣嘅鬍子",
+      "propuesta": "有鬚嘅人飲，咩樣嘅鬚都計"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "beber",
+      "indice": 59,
+      "original": "手機螢幕有爛或刮花嘅人飲嘢",
+      "propuesta": "手機爆 mon 或者 mon 刮花嘅人飲"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "beber",
+      "indice": 63,
+      "original": "單身人士飲酒",
+      "propuesta": "單身嘅人飲"
+    },
+    {
+      "ruta": "non_ios/game_data_yue.json",
+      "lista": "beber",
+      "indice": 64,
+      "original": "談過異地戀嘅人飲",
+      "propuesta": "試過異地戀嘅人飲"
     }
   ],
   "siguiente": [
     "non_ios",
-    "beber",
+    "yoNuncaFrases",
     0
   ]
 }
