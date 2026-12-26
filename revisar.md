@@ -356,7 +356,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          189
+          283
         ]
       ]
     }
@@ -3882,12 +3882,124 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 180,
       "original": "模仿鸡，不然喝2口",
       "propuesta": "模仿母鸡，不然喝2口"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "retos",
+      "indice": 197,
+      "original": "抛硬币。正面：你脱一件。反面：你指定任意玩家脱一件",
+      "propuesta": "抛硬币。正面：你脱一件。反面：你帮任意一名玩家脱一件"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "retos",
+      "indice": 200,
+      "original": "站起来扮丘比特，向你选的两名玩家射箭。他们必须亲，不然喝3口",
+      "propuesta": "站起来扮丘比特，向你选的两名玩家射箭。他们必须互相亲一下，不然两人各喝3口"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "retos",
+      "indice": 206,
+      "original": "打给联系人里第一个名字拼音以 M 开头的人（妈妈不算），然后给他唱《生日快乐》。完成的话指定一名玩家把酒喝完",
+      "propuesta": "打给联系人里第一个名字拼音以 M 开头的人（妈妈不算），然后给对方唱《生日快乐》。完成的话指定一名玩家把酒喝完"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "retos",
+      "indice": 208,
+      "original": "发一条语音给某个人，假装自己正在经历人生最爽的一次高潮",
+      "propuesta": "给某个人发条微信语音，假装自己正在经历人生最爽的一次高潮"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "retos",
+      "indice": 209,
+      "original": "通过你最常用的聊天软件发一张火辣照片给 ----",
+      "propuesta": "微信发一张火辣照片给 ----"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "retos",
+      "indice": 212,
+      "original": "演给大家猜：晨勃醒来",
+      "propuesta": "演给大家猜：一觉醒来发现自己晨勃"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "retos",
+      "indice": 227,
+      "original": "和右边玩家贴身磨蹭，不然喝3口",
+      "propuesta": "和右边玩家贴着身体扭屁股跳舞，不然喝3口"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "retos",
+      "indice": 237,
+      "original": "把相册最后一张照片发到社交媒体",
+      "propuesta": "把相册最后一张照片发到微信朋友圈"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "retos",
+      "indice": 238,
+      "original": "只穿内裤，跑！不然喝3口",
+      "propuesta": "只穿内衣裤，跑！不然喝3口"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "retos",
+      "indice": 244,
+      "original": "让另一名玩家打你一下，不然喝3口",
+      "propuesta": "挨另一名玩家一巴掌，不然喝3口"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "retos",
+      "indice": 251,
+      "original": "随机选一条社交平台动态，然后发一条自己的，尽量模仿得一模一样。看看对方会不会发现",
+      "propuesta": "随机选一条朋友圈动态，然后发一条自己的，尽量模仿得一模一样。看看对方会不会发现"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "retos",
+      "indice": 258,
+      "original": "发一段自己唱《小苹果》的短视频，到下一轮前都不能删",
+      "propuesta": "在抖音上发一段自己唱《小苹果》的视频，到下一轮前都不能删"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "retos",
+      "indice": 267,
+      "original": "这一轮每句话结尾都加“鸡巴”。忘记就喝！",
+      "propuesta": "这一轮每句话结尾都加上‘哥们儿’。忘记就喝！"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "retos",
+      "indice": 271,
+      "original": "抛硬币。正面就亲正对面的玩家，不然喝3口",
+      "propuesta": "抛硬币。如果是正面，就亲正对面的玩家，不想亲就喝3口"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "retos",
+      "indice": 275,
+      "original": "喝1口先含在嘴里，然后唱歌。没人认出来，就把那口吐回自己杯里。下次加油",
+      "propuesta": "喝1口先含在嘴里，然后唱歌。没人认出来，就把那口吐回自己杯里，留着下次喝。"
+    },
+    {
+      "ruta": "non_ios/game_data_zh_Hans_CN.json",
+      "lista": "retos",
+      "indice": 283,
+      "original": "倒霉了吧：做####个波比跳",
+      "propuesta": "倒霉了吧：做 #### 个波比跳"
     }
   ],
   "siguiente": [
     "non_ios",
-    "retos",
-    190
+    "equipos",
+    0
   ],
   "paresImpostor": [
     [
