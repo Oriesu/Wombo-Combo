@@ -254,7 +254,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          239
+          299
         ]
       ]
     },
@@ -645,12 +645,68 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 239,
       "original": "Kể 3 thứ bạn cực kỳ tệ.",
       "propuesta": "Kể 3 việc bạn làm dở tệ."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 241,
+      "original": "Kể 3 thứ bạn không bao giờ nói với mẹ chồng hoặc mẹ vợ.",
+      "propuesta": "Kể 3 câu bạn sẽ không bao giờ nói với mẹ chồng hoặc mẹ vợ."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 242,
+      "original": "Kể 3 thứ người khác nói sau lưng bạn.",
+      "propuesta": "Kể 3 điều người ta hay nói sau lưng bạn."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 254,
+      "original": "Kể 3 quốc gia mà nếu đi du học bạn chắc mình sẽ làm tình nhiều hơn.",
+      "propuesta": "Kể 3 điểm đến du học mà bạn chắc chắn sẽ được làm tình nhiều hơn."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 271,
+      "original": "Kể 3 cái tên mang kiểu khuôn mẫu dân quẩy.",
+      "propuesta": "Kể 3 cái tên nghe là nghĩ ngay đến dân chuyên đi quẩy."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 272,
+      "original": "Kể 3 đồ vật hằng ngày làm bạn hứng.",
+      "propuesta": "Kể 3 đồ vật hằng ngày làm bạn nứng."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 277,
+      "original": "Kể 3 nghề khiến bạn nảy sinh tưởng tượng tình dục.",
+      "propuesta": "Kể 3 nghề khiến bạn nảy sinh những tưởng tượng tình dục."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 287,
+      "original": "Kể 3 subscription hằng tháng bạn không thể sống thiếu.",
+      "propuesta": "Kể 3 gói đăng ký trả phí hằng tháng mà bạn không thể sống thiếu."
+    },
+    {
+      "ruta": "ios/game_data_vi.json",
+      "lista": "challenges123",
+      "indice": 295,
+      "original": "Kể 3 thứ lớn nhất bạn từng cho vào miệng.",
+      "propuesta": "Kể 3 thứ to nhất bạn từng ăn."
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    240
+    300
   ]
 }
 <!-- AUDIT-END -->
