@@ -19,7 +19,7 @@ Usar en la auditoría de todos los catálogos. **No es una lista universal de pa
 
 ## Candidatos compartidos
 
-Lista ampliada mediante el escaneo íntegro de los 454 catálogos del repositorio (`ios` y `non_ios`), identificando 187 archivos principalmente no latinos correspondientes a 94 idiomas/regiones. Incluye palabras y frases latinas recurrentes de al menos tres de esos idiomas, más candidatos previos y concretos detectados. Es una selección **de detección**, no una afirmación de error en todos los usos. El [inventario bruto](codeswitching-inventario.json) conserva asimismo las formas raras, ocurrencias, frases recurrentes, formas híbridas y límites ambiguos de escritura, para que una palabra ausente del índice principal nunca quede excluida.
+Lista ampliada mediante el escaneo histórico íntegro de 454 catálogos (`ios` y `non_ios`), anterior a la sincronización de los 498 JSON actuales, identificando 187 archivos principalmente no latinos correspondientes a 94 idiomas/regiones. Incluye palabras y frases latinas recurrentes de al menos tres de esos idiomas, más candidatos previos y concretos detectados. Es una selección **de detección**, no una afirmación de error en todos los usos. El [inventario bruto](codeswitching-inventario.json) conserva su fuente y nombres originales de aquel escaneo; no es una enumeración de los archivos vigentes. Conserva asimismo las formas raras, ocurrencias, frases recurrentes, formas híbridas y límites ambiguos de escritura, para que una palabra ausente del índice principal nunca quede excluida.
 
 - abandoned
 - abandoned building
@@ -3328,7 +3328,7 @@ Detectados al revisar catálogos con contacto lingüístico francés. Solo consi
 
 ## Escrituras no latinas: préstamos transliterados
 
-En adlam (`ff_EAST`), buscar también las formas fonéticas de las palabras de esta lista, no solo el alfabeto latino. Ejemplos reales: `turn`, `turno`, `challenge`, `posture`, `bacƙack`, `whisper`, `partner`, `hookup`, `fing`, `fetišes`, `punišment`, `perdedor`, `cerveza`, `dating app`, `relationšip`, `push-ups`, `puš-ups`, `flip cup`, `staring contest`, `sex toy`, `job interview`, `body parts`, `follow request`, `ñemmbu` (esta última sí es una forma local, no corregir por coincidencia con palabras externas). Una transliteración reversible puede ayudar a localizar casos; confirmar el sentido en su contexto. Distinguir préstamos y títulos legítimos de calcos no adaptados. En Impostor, comprobar además que cada pareja sea realmente de términos relacionados: la unicidad por sí sola no detecta catálogos con frases arbitrarias repetitivas.
+En adlam (`ff_Adlm_BF_CM_GH_GM_GN_GW_LR_MR_NE_NG_SL_SN`), buscar también las formas fonéticas de las palabras de esta lista, no solo el alfabeto latino. Ejemplos reales: `turn`, `turno`, `challenge`, `posture`, `bacƙack`, `whisper`, `partner`, `hookup`, `fing`, `fetišes`, `punišment`, `perdedor`, `cerveza`, `dating app`, `relationšip`, `push-ups`, `puš-ups`, `flip cup`, `staring contest`, `sex toy`, `job interview`, `body parts`, `follow request`, `ñemmbu` (esta última sí es una forma local, no corregir por coincidencia con palabras externas). Una transliteración reversible puede ayudar a localizar casos; confirmar el sentido en su contexto. Distinguir préstamos y títulos legítimos de calcos no adaptados. En Impostor, comprobar además que cada pareja sea realmente de términos relacionados: la unicidad por sí sola no detecta catálogos con frases arbitrarias repetitivas.
 
 ## Anglicismos flexionados en francés
 
@@ -3401,9 +3401,9 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 
 - `makhuwa`: cadenas completas en inglés (`I have never…`, `Would you rather…`, `Each player…`, `Smokers drink`, `Single people drink`), verbos ingleses con prefijos locales (`obeija` no es inglés pero se prefiere `ophootana`, `ohookup`, `opiss`, `ofart`, `oburp`, `Mthrow`, `Muchallenge`), y palabras como `underwear`, `phone sex`, `relationship`, `friend`, `player`, `drink` cuando sustituyen vocabulario local. No eliminar automáticamente préstamos de uso juvenil o términos técnicos reconocibles; revisar contexto y confirmar formas centrales.
 
-- `man_GN_GM`: mezcla de bambara (`N ma deli`, `Ne ma deli`, `bɛ`, `tɛ`, `kɛ`, `dɔ`, `ɲɔgɔn`, `mɔgɔ`, terminación plural `-w`), frases enteramente inglesas (`Would you rather`, `I have never`, `Smokers drink`, `Single people drink`, `Anyone with a cracked…`) y calcos o términos de otras lenguas (`çizir`, `underwear`, `phone sex`, `fart`, `private parts`, `teacher`, `boss`, `party`, `family name`) cuando existe forma mandinka. Conservar anglicismos de uso juvenil o términos técnicos reconocibles según contexto. Los caracteres bambara no se marcan como error en el catálogo bambara.
+- `man_Latn_GN_GM`: mezcla de bambara (`N ma deli`, `Ne ma deli`, `bɛ`, `tɛ`, `kɛ`, `dɔ`, `ɲɔgɔn`, `mɔgɔ`, terminación plural `-w`), frases enteramente inglesas (`Would you rather`, `I have never`, `Smokers drink`, `Single people drink`, `Anyone with a cracked…`) y calcos o términos de otras lenguas (`çizir`, `underwear`, `phone sex`, `fart`, `private parts`, `teacher`, `boss`, `party`, `family name`) cuando existe forma mandinka. Conservar anglicismos de uso juvenil o términos técnicos reconocibles según contexto. Los caracteres bambara no se marcan como error en el catálogo bambara.
 
-### N’Ko (`man_Nkoo`)
+### N’Ko (`man_Nkoo_GM_GN`)
 
 - En escritura N’Ko, la transliteración mecánica puede ocultar codeswitching o vocabulario extranjero incluso sin letras latinas. Revisar `ߢ߭` usado como nasal final de palabras mandinka, `ߡߊߢ߭` como negación calcada, frases literales inglesas (`literally`, `what a shitty mobile phone`, `no offense`, `what a bunch of assholes`) y fragmentos mixtos como `œߎߝߛ`. No aplicar sustituciones ciegas: conservar préstamos asentados, marcas, siglas y grafemas utilizados como referencia del juego.
 
@@ -3420,16 +3420,16 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 - `ചുറ്റിക്കുക the കുപ്പി`, `I പ്രേമം നീ`, `ജന്മദിനംs`: intrusiones inglesas y plural inglés adherido. Sustituir por formulación natural, no por eliminación automática de todo préstamo.
 - `ഉത്തേജിപ്പിക്കുക ഓൺ`, `സ്വയംഭോഗം ചെയ്യുക ചെയ്യുക`, `കത്ത്-ന്` (cuando significa letra), `കണ്ണട` cuando el objeto es vaso y no gafas: calcos o selección semántica equivocada. Revisar por contexto; no marcar préstamos juveniles asentados ni nombres propios.
 
-### Mongol tradicional (`mn_CN`)
+### Mongol tradicional (`mn_Mong_CN`)
 
 - Detectar cirílico ajeno al bloque, incluidos enunciados completos, y transliteración fonética artificial como `ᠡᠡᠯᠵᠡᠡᠷ`, `ᠽᠦᠢᠯ`, `ᠤᠤᠬ`, `ᠰᠶᠡᠺᠰ`; contrastar con escritura tradicional genuina, no aplicar estos patrones al bloque cirílico.
 - Expresiones inglesas a revisar en contexto: `private account`, `follow request`, `accept`, `voice message`, `gallery`, `submissive`, `roleplay`, `browser history`, `dating app`, `notification`, `outfit`, `slow motion`, `surprise shot`, `group hug`, `clitoral suction toy`, `video call`, `trainer`, `padding`, `fake account`. No marcar como error marcas, siglas, nombres de obras o préstamos asentados.
 
-### Mongol cirílico (`mn_MN`)
+### Mongol cirílico (`mn_Cyrl_MN`)
 
 - Revisar interferencias `submissive`, `roleplay`, `retouch`, `notification`, `padding`, `trainer`, `fake account`, `group hug`, `clitoral suction toy`, `subscription`, `titjob`, `stalk хийж`, `flirt хийж`, `squat хий`, `vibrator хэрэглэж`; contextualizar los préstamos asentados en público joven, las siglas y las marcas. Detectar calcos semánticos: `жигнэмэг` cuando corresponde a cookies del navegador, `гутлын үдээс` para agujetas musculares, `өгүүллэг` para story de redes.
 
-### Manipuri / Meitei (`mni`)
+### Manipuri / Meitei (`mni_Beng_IN`)
 
 - Detectar transliteraciones latinas de vocabulario local pegadas a texto bengalí: `nakoŋ`, `nok-honba`, `thakpa pamliba`, `thugaihon-u`, `heijill-o`, `tai-hon-ganu`, `koir-o`, `chur-o`, `piro`. No son necesariamente préstamos ingleses; corregir la escritura y la expresión en contexto.
 - Revisar la mezcla de Meitei Mayek y escritura bengalí en una misma oración o baraja, además de intrusiones puntuales de otros alfabetos (p. ej. malayalam). No confundir una escritura válida de la lengua con un error universal: esta decisión se refiere al catálogo bengalí existente. Conservar marcas, siglas, títulos y préstamos técnicos genuinos.
@@ -3479,13 +3479,13 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 
 - Detectados segmentos ingleses completos en `yoNuncaFrases`, `retos`, `beber`, etc.: `hookup`, `give/receive`, `get caught`, `take`, `sex with`, `during`, `worst`, `turn`, `sip`, `drink`, `challenge`, `player`, `group`, `guess`, `fail`, `receive`, `family member`, `same gender`, `swallow`, `masturbate`, `flirt`, `relationship`, `friendzone`, `stalk`, `voice note`, `game`, `race`, `first`, `last`, `shot`, `team`, `winner`, `loser`, `after`, `before`. Examinar en contexto; no eliminar marcas ni préstamos naturales. Detectar también secuencias tailandesas, cingalesas, birmanas o cualquier alfabeto ajeno al devanagari/latino, y parejas artificiales por adjetivos de color.
 
-### Neerlandés caribeño (`nl_CARIBE`)
+### Neerlandés caribeño (`nl_AW_BQ_CW_SX`)
 
 - No tratar como contaminación el inglés integrado en el habla juvenil neerlandesa y caribeña: `outfit`, `crush`, `datingapp`, `like`, `story`, `DM`, `twerk`, `striptease`, `strippoker`, `topless`, `friendzone`, `friends with benefits`, `beerpong`, `freestyle`, `bottle flip`, `flip cup`, `push-up`, `squat`, `slow motion`. Priorizar expresiones naturales frente a calcos literales como `schoenveters` para agujetas, `aanvraag` para app, `concept` para descripción bancaria y `andere kant van de straat` para atracción homosexual.
 
 ### Neerlandés europeo (`nl_NL_BE`)
 
-- Comparte el criterio de préstamos naturales de `nl_CARIBE`; preferir el significado y registro sobre la eliminación mecánica. Correcciones específicas: `van team wisselen` no transmite atracción hacia el mismo sexo; `foto's verwijderen` invertía el sentido; `lul` como vocativo traducía literalmente «picha», se usa `bro`. Conservar `pre-party`, `adje`, `like`, `crush`, `outfit` y otros usos juveniles en contexto.
+- Comparte el criterio de préstamos naturales de `nl_AW_BQ_CW_SX`; preferir el significado y registro sobre la eliminación mecánica. Correcciones específicas: `van team wisselen` no transmite atracción hacia el mismo sexo; `foto's verwijderen` invertía el sentido; `lul` como vocativo traducía literalmente «picha», se usa `bro`. Conservar `pre-party`, `adje`, `like`, `crush`, `outfit` y otros usos juveniles en contexto.
 
 ### Neerlandés surinamés (`nl_SR`)
 
@@ -3503,11 +3503,11 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 
 - Interferencia: `player`, `team`, `round`, `challenge`, `hookup`, `sex`, `kiss`, `drink`, `guess`, `body`, `partner`, `parents`, `relative`, `friend`, `message`, `toilet`, `group`, `smoke`, `porn`, `handjob`, `climax`, `orgasm`, `nipple`, `semen`, `condom`, `fart`, `breast`, `underwear`, `voice`, `story`, `crush`, `dating app`, `last seen`, `fine`, `job interview`, `flip cup`, `single`, `birthday`, `loser`, `shoplifting`, `stalk`, `surgery`, `screenshot` cuando se incrustan sin adaptar. Secuencias corruptas frecuentes: `କ never ଣସି`, `କ a ଣସି`, `ପ read ି`, `ent ଣ`, `ପୁନ organ ସଂଗଠିତ`, `କ fuck ଣସି`, `ବିଶ୍ ver ାସୀ`, `କ series ଣସି`, `removed`, `ବୁ negoti ାମଣା`; revisar el sentido de la frase completa, nunca sustituir ciegamente por una lista. Mantener siglas, nombres de apps, títulos y términos juveniles naturales en escritura odia.
 
-### Panyabí de India (`pa_IN`)
+### Panyabí de India (`pa_Guru_IN`)
 
 - No se eliminan indiscriminadamente préstamos juveniles establecidos: ਫਲਰਟ, ਕਰਸ਼, ਫ੍ਰੈਂਡਜ਼ੋਨ, ਡੇਟ, ਸੈਕਸ, ਥ੍ਰੀਸਮ, ਟੌਪਲੈੱਸ, ਸਟ੍ਰਿਪ ਪੋਕਰ, ਲਵ ਬਾਈਟ, ਫੋਨ, ਲਾਈਕ, ਸਟੋਰੀ, ਟੈਟੂ, ਪੀਅਰਸਿੰਗ, ਜਿਮ y otros transcritos. Se reparan calcos del hindi y de traducción automática (ਪਹਾੜੋਂ, ਬਾਰੇ ਵਿੱਚ, ਖਾਧਾ/ਕੀਤੇ sin concordancia, ਰਖਤੇ, ਪੜੋਸਿਯੋਂ, ਸੁਪਨੋਂ, ਆਵਾਜ਼ੇਂ, ਟਪਕਾਤੇ, ਗਾਂਵ; también traducciones literales de ‘bajar’, ‘aguja’, ‘fingir’, ‘rematar’ o ‘ligar’); se mantienen marcas, unidades y nombres propios en latín cuando resulte natural. No se hallaron fragmentos de otros alfabetos en el resultado.
 
-### Panyabí de Pakistán (`pa_PK`)
+### Panyabí de Pakistán (`pa_Arab_PK`)
 
 - Buscar intrusiones de devanagari/gurmukhi y calcos o transliteraciones hindi: کانک/کاںک، دکھاای، واکتی، شبد، دےش، ارتھ، بدھیمان، سپشٹ، اپرادھ، آلسی، پڑوسیوں، پھلم. Sustituir en contexto por panyabí natural (ملک، لفظ، گوانڈھی, etc.). No confundir préstamo habitual con interferencia. Préstamos juveniles naturales como سیکس، کس، فلرٹ، پارٹنر، ایکس، ڈیٹ، کرش، سٹوری، لائیک، شاٹ، سٹرپ پوکر y ٹاپ لیس se conservan; marcas/títulos internacionales pueden mantener grafía oficial.
 
@@ -3529,7 +3529,7 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 - Interferencia inglesa innecesaria detectada: `challenges`, `physical activities`, `beauty salon`, `hookup`, `sexual fantasies`, `main messenger`, `follow request`, `spelling`, `group selfie`, `drunk`, `unread notification`, `shoe size`, `same gender`, `stalk`, `runway`, `spot exercise`, `slap`, `nickname`, `dating app`, `performance rating`, `twerk`; traducir función y contexto, con préstamos consolidados en escritura pastún cuando aporten naturalidad. `بھوسڑیکے` (insulto urdu) se sustituye por `یاره` para conservar el vocativo coloquial de `picha`, no un insulto grave.
 - Mantener marcas y títulos pertinentes (`Wombo Combo`, `Muzz`, `GPS`, `Baby Shark`, `One Direction`, `The Purge`) y formas integradas como `فلرټ`, `موبایل`, `ټیک‌ټاک`, `انسټاګرام`, `واټس‌اپ`, `پوزیشن`. Reconstruir pares artificiales, no confundir uso de alfabeto árabe con naturalidad pashtún.
 
-### Portugués africano (`pt_AFRICA`)
+### Portugués africano (`pt_AO_CV_GW_MZ_ST`)
 
 - Detectar discordancias de registro como você/tu, gerundios brasileños de traducción automática (estava aceitando), se comunicar, travesseiro y calcos de inglés; no sustituir automáticamente variantes regionales ni préstamos juveniles asentados (crush, likes, story, topless, strip poker, striptease, sex shop, ménage, gymbro). Preferir vocabulario común a los cinco mercados.
 
@@ -3537,7 +3537,7 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 
 - Intrusiones de portugués europeo: equipa→time, ronda→rodada, alcatifa→carpete, ADN→DNA, cromossoma→cromossomo, banda desenhada→história em quadrinhos, consola/comando→console/controle, duche→chuveiro, carrinha/camioneta→van/caminhonete, loiça→louça, candeeiro→abajur, pirilampo→vaga-lume, carraça→carrapato, curgete→abobrinha, router→roteador, pimento→pimentão, feto (planta)→samambaia, videojogo→videogame. Evaluar contexto; no aplicar como reemplazo ciego a otras variantes portuguesas. Anglicismos juveniles habituales conservados.
 
-### Portugués europeo (`pt_PT`)
+### Portugués europeo (`pt_CH_FR_LU_MO_PT`)
 
 - Detectar segmentos enteros brasileños (você prefere, gerundios, suas roupas, travesseiro, toda vez, balada, Jogos Vorazes, assinatura de servicios, surfe), sin eliminar anglicismos juveniles consolidados. Preferir tu, a + infinitivo, almofada, sempre que, discoteca, Jogos da Fome, subscrição y surf en su contexto. Mantener TVDE, MB WAY y referencias culturales portuguesas.
 
@@ -3553,7 +3553,7 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 
 - Detectar bengalí completo en escritura bengalí, `Would you rather`, `I have never`, `Each team chooses`, `Smokers drink`, `Single people drink`, y mezclas hindi/inglés con `player`, `group`, `sip`, `round`, `turn`, `thppdd`, `gddbdd`, `ttik`, `bcpn`, `khrc`, `phnsl`, `mhsuus`, `vishvaas`, `rkhnaa`, `hotom`, `juab`; los últimos dos pueden ser préstamos/variantes aceptables, no sustituir automáticamente. Mantener términos internacionales juveniles asentados (`crush`, `sexting`, `strip poker`, `topless`, `tattoo`, `app`) y nombres comerciales, usando formulaciones en rohinyá en el resto.
 
-### Rifeño (`rif_MA`)
+### Rifeño (`rif_Latn_MA`)
 
 - Interferencias contextuales detectadas: `hookup`, `make-out`, `threesome`, `wet dream`, `best friend`, `wrong person`, `guess`, `sip`, `sips`, `drink`, `challenge`, `player`, `team`, `body part`, `private parts`, `underwear`, `phone sex`, `voice message`, `last seen`, `gender`, `hangover`, `fart`, `burp`, `flirt`, `brag`, `fake`, `high`, `sleep`, `forehead`, `belly button`, `stare`, `wimp`, `your`, `someone`, `each team`. Importante: conservar préstamos asentados como `story`, `crush`, `tattoo`, `piercing`, `topless`, `strip poker`, `freestyle`, `Tinder`, `TikTok`, `WhatsApp`, `GPS`, tecnicismos franceses efectivamente reconocibles; no sustituir automáticamente.
 
@@ -3569,7 +3569,7 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 
 - Conservar préstamos juveniles asentados en cirílico (`краш`, `лайк`, `сторис`, `френдзона`, `стрим`, `фристайл`, `секстинг`, `кринж`) y marcas/siglas. Corregir anglicismos crudos cuando no resulten naturales o expliquen peor la mecánica, y calcos semánticos (ligón≠бармен; agujetas≠шнурки; seno cristiano `Святой Дух` no se omite para Bulgaria).
 
-### Ruso postsoviético (`ru_POSTSOVIET`)
+### Ruso postsoviético (`ru_BY_EE_KG_KZ_LT_LV_MD_RU_TJ_TM_UZ`)
 
 - Revisar `bottle flip`, `kayak` y calcos de género; se sustituyen por instrucciones naturales o transliteración. Se mantienen nombres propios y préstamos juveniles asentados (краш, лайк, сторис, дедлайн), siglas de moneda y marcas en los contextos en que tienen sentido.
 
@@ -3585,11 +3585,11 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 
 - Detectar interferencias inglesas y portuguesas incluso en frases con prefijos, sufijos o negación Ol Chiki: `would`, `if`, `when`, `player`, `group`, `challenge`, `sex`, `partner`, `hooked up`, `threesome`, `sip`, `shot`, `phone`, `drink`, `while`, `talk`, `story`, `shower`, `toilet`, `copo`, `bebida`, `fodeu`, `deixei`, `comia`, `fazemos`, `gabei`, `arranhei`, `desviei`, `cogumelos`, `cena`, `chinelos`, `loiros`, `morenos`, `comprido`, `encaracolado`, `cuecas`, `pastilha`, `fales`, `acabei`, `proposto`, `apaga-a`, `tirar`, `chegue`, `juntares`. Revisar el significado de la frase completa; no basta con transliterar. Se admiten nombres de plataformas, artistas y títulos, monedas INR/BDT/NPR y siglas técnicas asentadas.
 
-### Sindhi de India (`sd_IN`)
+### Sindhi de India (`sd_Deva_IN`)
 
 - Interferencia de konkani: `हांवें`, `तुवें`, `केन्नाच`, `म्हाका`, `सगळ्यांत`, `खंयच्या`, `जाल्यार`, `पिवचे`, `घोट`, `ताका`, `आसता`, `भुरग्य`, `गोयकार`, `पयलीं`, `करचें`; corregir según contexto, no mediante reemplazos ciegos. Se sustituyeron además oraciones completas en escritura árabe y cadenas inglesas. Préstamos juveniles admitidos en devanagari según contexto: डेट, फ्लर्ट, क्रश, ऐप, सेक्स, टॉपलेस, स्ट्रिप पोकर, वीडियो, रैप; conservar marcas y títulos reconocibles.
 
-### Sindhi de Pakistán (`sd_PK`)
+### Sindhi de Pakistán (`sd_Arab_PK`)
 
 - Se corrigieron intrusiones inglesas recurrentes: `guess`, `fail`, `success`, `backward`, `whisper`, `staring contest`, `position`, `underwear`, `hookup`, `cheat`, `stalk`, `masturbate`, `virginity`, `turn on`, `private parts`, `drink`, `shot`, `partner`, `boss`, `photo`, `upload`, `story`, `message`, `breakup`, `birthday`, `weekday`, `push-ups`, `burpees`, `flip cup`, `toast`, `member`, `team`; conservar únicamente préstamos integrados o nombres propios fiables, principalmente en escritura árabe, y revisar el significado contextual. No sustituir automáticamente marcas ni tecnicismos populares.
 
@@ -3605,7 +3605,7 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 
 - Señales de interferencia cabilia: `ara` posverbal, `deg`, `neɣ`; comprobar contexto y sustituir por formas del Souss. Detectar frases completas `I have never`, `Would you rather`, `Who is most likely`, así como etiquetas Impostor artificiales por posesivos. Francés/dariya asentados y nombres propios pueden ser naturales; no eliminar mecánicamente.
 
-### Tashelhit tifinagh (`shi_MA`)
+### Tashelhit tifinagh (`shi_Tfng_MA`)
 
 - Detectar interferencia inglesa/francesa escrita en tifinagh: `ⵇⵓⴻⵙⵜⵉⵧⵏⵙ`, `ⵙⴻⵏⵜⴻⵏⵛⴻⵙ`, `ⵛⵀⴰⵍⵍⴻⵏⴳⴻⵙ`, `ⵒⵔⴻⵎⵉⴻⵔⴻ`, `ⴻⵇⵓⵉⵒⴻ`, `ⵍⵉⴳⵀⵜ`, `ⵒⴰⵔⵜⵏⴻⵔ`, `ⵙⴻⵅⵓⴰⵍ`, `ⵀⴰⵏⴳⵧⵠⴻⵔ`, `ⵊⵧⵓⴻⵓⵔ` y cadenas inglesas completas de equipos. No confundir transliteración mecánica con localización natural; mantener marcas y préstamos verdaderamente reconocibles.
 
@@ -3638,7 +3638,7 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 
 - Evitar calcos automáticos en frases largas (*rrëshqitje dheu* para victoria aplastante, *listë për luajtje*, *ngarkuar një histori* para story, *koncept* de transferencia), y anglicismos poco naturales como *cash*, *hangover*, *hickey* cuando hay expresión clara; conservar el léxico juvenil asentado o reconocible: *crush, like, story, selfie, strip poker, topless, sex shop, rap, freestyle, shot, squat, online, piercing, friendzone* y nombres de marcas. No confundir *sombra* (hija) con hija de una persona, ni convertir referencia sexual explícita en reto vago.
 
-### Serbio (`sr`)
+### Serbio (`sr_Latn`)
 
 - Corregir mezclas de cirílico y latino en el catálogo, calcos largos y formas croatas aisladas cuando no encajan con el registro principal (*žlica*, *dupīn*, *klokan*, *kava*, *zvijezda*). Conservar los préstamos integrados al habla juvenil: *dejt, stori/story, lajkovati, seen, red flag, selfi, strip poker, toples, freestyle, rep, outfit, friendzone, pirsing*, marcas y acrónimos. Recuperar el significado de *tiracañas* como persona que flirtea; la galleta no es un reto de comida genérico.
 
@@ -3703,11 +3703,11 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 
 - Interferencia inglesa extensa (p. ej. hook up, job interview, sex, braces, staring contest, body, contact, hangover), múltiples frases completas en inglés, y morfología de tigriña en Yo Nunca. Conservación de nombres propios, títulos y marcas disponibles. Los 300 pares de Impostor consistían en etiquetas repetitivas artificiales; se reconstruyeron y verificaron entre plataformas.
 
-### Turcomano afgano (`tk_AF`)
+### Turcomano afgano (`tk_Arab_AF`)
 
 - Cadenas completas en turcomano latino (`Men hiç haçan…`, `Çilim çekýänler içýärler`, `Agzalarynyň…`, `Jübi ekrany…`, `Balakly adamlar…`, `leeke adamlar…`) y fórmulas completas en inglés de equipos: corregir al alfabeto árabe y recuperar el significado real. Revisar `bottle flip`, `flip cup`, `slow motion`, `crush` y `story` en contexto; marcas, siglas, títulos y préstamos deportivos consolidados no se eliminan por su origen extranjero.
 
-### Turcomano latino (`tk_TM`)
+### Turcomano latino (`tk_Latn_TM`)
 
 - Revisar calcos y mezclas: `hangower`, `pohmel`, `hickey`, `crush`, `slow-motion`, `otjimaniýa`, `skuat`, `flip-jup`, `balakly adamlar içgä gol çekýärler` (Piscis, no pantalones), `leeke`. Distinguir traducción explicativa necesaria de la innecesaria: préstamos deportivos/juegos (`twerk`, `burpee`, `strip poker`, `freestyle`, `story`, `laýk`) y nombres comerciales útiles se mantienen cuando el público los entiende; no sustituir de forma mecánica.
 
@@ -3739,7 +3739,7 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 
 - Patrones a revisar: `Would you rather`, `I have never`, `Each team`, `Smokers drink`, `Pisces drink`, `Single people drink`, `stacken`, `excitin`, `kidnapped`, `tliaisoned`, `turn`, `foreign accent`, `glace cubes`, `hairs`, `arm`, `chicken`, `pregnant`, `bzzaf motion`, `tissit tameẓyant happens`, `lɛa2ila`. Mantener préstamos franceses o árabes asentados y términos juveniles reconocibles, no reemplazar por traducciones demasiado explicativas ni inventar equivalencias no atestiguadas.
 
-### Uigur (`ug`)
+### Uigur (`ug_Arab`)
 
 - Revisar inserciones inglesas `slow motion`, `DM`, `Story`, `selfie`, `crush`, `push-up`, `squat`, `burpee`, `bartender`, `outfit`, `gymbro`, `piercing`, `relay`, `App`, `Notes`; usar formas naturales uigures o préstamos asentados según contexto. Revisar fragmentos cirílicos dentro de escritura árabe (p. ej. `ئاچып`). Conservar siglas, nombres de productos y títulos reconocibles cuando corresponda.
 
@@ -3751,11 +3751,11 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 
 - Conservar préstamos juveniles de uso habitual: `فلرٹ`, `لائک`, `سیلفی`, `اسٹوری`, `کرش`, `میک آؤٹ`, `اسٹرپ پوکر`, `ٹاپ لیس`, `اسکواٹ`, etc. No confundir *ligar* con tener sexo: `لائن مارنا` / `فلرٹ`, y *liarse* con `میک آؤٹ` cuando implica contacto romántico. Evitar calcos automáticos como `صابن سیریل` (telenovela), `درخواست` (aplicación móvil) o `تصور` (concepto de transferencia en ese contexto). Mantener siglas, nombres de marcas y títulos válidos.
 
-### Uzbeko meridional (`uz_AF`)
+### Uzbeko meridional (`uz_Arab_AF`)
 
 - Contaminación por transliteración mecánica: `قهچان`, `ۉیین`, `هدهملهر`, `پرافیل`, `ایونچینگی`, `پرېزېراهتیا`, `گازونگی`, y cadenas enteras latinas (`Men hech qachon`, `Chekuvchilar ichishadi`, `Each team chooses a representative`). Evaluar cada forma en contexto; no eliminar letras ni préstamos persas/árabes legítimos. Mantener marcas válidas y préstamos efectivamente integrados, no híbridos incomprensibles.
 
-### Uzbeko latino (`uz_UZ`)
+### Uzbeko latino (`uz_Latn_UZ`)
 
 - Interferencia inglesa innecesaria: `follow request`, `fart`, `outfit`, `slang`, `hangover`, `crush’im`, `stalk qilmoq`, `rimming`, `titjob`, `roleplay`, `pre-party`. Sustituir solo cuando no funcione como préstamo asentado; preservar marcas, vocabulario juvenil y términos reconocibles como layk/selfi/strip-poker.
 
@@ -3787,7 +3787,7 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 
 - Interferencia: `first sex`, `body part`, `player`, `group`, `truth/lie`, `drink`, `turn`, `round`, `same gender`, `hookup`, `flirt`, `fake`, `stalk`, `masturbate`, `phone`, `birthday`, `country`, `notification`, `I have never…`; sustituir según contexto, no transliterar frases inglesas. Se han detectado etiquetas artificiales de Impostor formadas añadiendo posesivos a sustantivos no relacionados con los conceptos de referencia. Mantener nombres propios y préstamos juveniles funcionales; términos franceses especializados sujetos a validación nativa, no a sustitución sistemática.
 
-### Mandarín simplificado (`zh_Hans_CN`)
+### Mandarín simplificado (`zh_Hans_CN_MN`)
 
 - No sustituir automáticamente `App`, `PPT`, `GPS`, `DJ`, `BDSM`, `freestyle`, `Cookie`, nombres propios o siglas usuales del público joven. Corregir anglicismos accidentales y calcos de traducción literal; usar 一小杯烈酒 para shot y vocabulario chino natural cuando corresponda.
 
@@ -3795,7 +3795,7 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 
 - `blur`, `bro`, `Alamak`, `rap`, `freestyle`, `twerk`, `beer pong`, `bottle flip`, `flip cup`, `Milo`, `Ovaltine`, `App`, `Cookie`, `Viagra` y nombres de servicios son préstamos y referencias naturales en contexto bilingüe local: no sustituir automáticamente. Corregir sólo interferencias artificiales y calcos de frases enteras.
 
-### zh_Hant_TW
+### zh_Hant_BN_GF_ID_PA_PF_PH_SR_TH_TW_VN
 - Evitar calcos de mandarín continental cuando existe término taiwanés natural (物件 como pareja → 另一半, 视频 → 影片, 点赞 → 按讚, 信号 → 訊號). Conservar préstamos establecidos (IG, shot, beer pong, App) y bopomofo expresivo.
 
 ### zu (isiZulu)
