@@ -22,6 +22,10 @@ const Map<String, String> _clearRegionCodes = <String, String>{
 };
 
 const Map<String, String> _catalogLanguageNames = <String, String>{
+  'ss': "SiSwati",
+  'sn': "ChiShona",
+  'tn': "Setswana",
+  'st': "Sesotho",
   'jv': "Basa Jawa",
   'su': "Basa Sunda",
   'xh': "IsiXhosa",

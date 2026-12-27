@@ -23,8 +23,7 @@ const Map<String, String> _localeRouteGroups = <String, String>{
       'ach_UG asa_TZ bez_TZ cgg_UG dav_KE ebu_KE guz_KE jmc_TZ kam_KE kde_TZ ki_KE kln kln_KE ksb_TZ lag_TZ laj_UG lg_UG luo_KE luy_KE mas_KE '
       'mas_TZ mer_KE mgy_TZ myx_UG nus_SS nym_TZ nyn_UG pko_KE rof_TZ rwk_TZ saq_KE sbp_TZ suk_TZ teo_KE teo_UG ttj_UG vun_TZ xog_UG',
   'en_BW_MW_NA_ZM_ZW':
-      'bem_ZM hz_NA kck_ZW kj_NA kqn_ZM leb_ZM loz_ZM lue_ZM lun_ZM mxc_ZW naq_NA nd_ZW ng_NA nse_ZM sn_ZW tn_BW tn_NA tn_ZW tog_MW toi_ZM '
-      'tum_MW tum_ZM ve_ZW',
+      'bem_ZM hz_NA kck_ZW kj_NA kqn_ZM leb_ZM loz_ZM lue_ZM lun_ZM mxc_ZW naq_NA nd_ZW ng_NA nse_ZM tog_MW toi_ZM tum_MW tum_ZM ve_ZW',
   'en_CA_US':
       'atj_CA bla_CA cad_US cho_US chp_CA chr chr_US cic_US clc_CA cr_CA crg_CA crk_CA crl_CA csw_CA dak_CA dak_US den_CA dgr_CA esu_US frc_US '
       'gwi_CA haw_US hnj_US hur_CA ik_US io_US iu_CA iu_Latn_CA jbo_US kwk_CA lil_CA lkt_US mic_CA moe_CA moh_CA mus_US nsk_CA nv_US oj_CA '
@@ -39,7 +38,7 @@ const Map<String, String> _localeRouteGroups = <String, String>{
   'en_GB_GG_GI_IE_IM_JE': 'cy cy_GB ga ga_GB ga_IE gd gd_GB gv_IM kw_GB sco_GB',
   'en_GU_MP': 'ch_GU ch_MP',
   'en_KI_NR': 'gil_KI na_NR',
-  'en_LS_SZ_ZA': 'nr_ZA nso_ZA ss_LS ss_SZ ss_ZA st_LS st_ZA tn_ZA ve_ZA',
+  'en_LS_SZ_ZA': 'nr_ZA nso_ZA ve_ZA',
   'en_world':
       'bfq_IN bft_IN btv_IN byn_ER dcc_IN ecy_CY eo_SM gmy_GR gon_IN grc_GR grt_IN gub_BR hoc_IN ia_FR ia_SE ie_EE kgp_BR kha_IN khn_IN kht_IN '
       'knf_GW kru_IN kxv_IN lep_BT lol_CD lrc_IQ ngl_MZ njo_IN os_GE prg_PL ria_IN rng_MZ saz_IN sck_IN seh_MZ sli_PL srx_IN ssy_ER tsd_GR '
@@ -378,10 +377,13 @@ const Map<String, String> gameCatalogRepresentatives = <String, String>{
   'sk': 'sk',
   'skr': 'skr',
   'sl': 'sl',
+  'sn_ZW': 'sn',
   'so': 'so',
   'sq': 'sq',
   'sr_Cyrl': 'sr',
   'sr_Latn': 'sr_Latn',
+  'ss_SZ_ZA': 'ss',
+  'st_LS_ZA': 'st',
   'su_ID': 'su',
   'sus': 'sus',
   'sv': 'sv',
@@ -403,6 +405,7 @@ const Map<String, String> gameCatalogRepresentatives = <String, String>{
   'tk_Latn_TM': 'tk',
   'tly': 'tly',
   'tmh': 'tmh',
+  'tn_BW_ZA': 'tn',
   'tpi_PG': 'tpi',
   'tr': 'tr',
   'ts': 'ts',

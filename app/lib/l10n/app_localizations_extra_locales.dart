@@ -137,7 +137,5 @@ const List<String> appLocalizationExtraLocaleTags = <String>[
   "zu_MZ", "zu_SZ", "zza_TR",
   "bho_Deva", "bm_Latn", "en_AE", "en_AQ", "en_BE", "en_CH", "en_CY", "en_EE", "en_ER", "en_GS", "en_HM", "en_IL", "en_IN", "en_IO",
   "en_IQ", "en_LU", "en_LV", "en_MU", "en_SC", "en_SH", "en_UM", "ff_Latn", "fr_PM", "fr_TF", "ku_Latn", "man_Latn", "mni_Mtei",
-  "ru_SJ", "shi_Tfng", "sr_Cyrl",
-  "gn_PY",
-  "jv_ID"
+  "ru_SJ", "shi_Tfng", "sr_Cyrl"
 ];

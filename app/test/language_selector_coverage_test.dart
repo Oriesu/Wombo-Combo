@@ -15,7 +15,7 @@ void main() {
   test('each packaged JSON has one selector option and one effective UI binding', () async {
     final catalogs = await GameData.availableCatalogs();
     final selected = selectableGameCatalogs(catalogs);
-    expect(catalogs.length, 243);
+    expect(catalogs.length, 247);
     expect(gameCatalogRepresentatives.keys.toSet(), catalogs);
     expect(selected.length, catalogs.length);
     expect(selected.values.toSet(), catalogs);
@@ -51,6 +51,13 @@ void main() {
       'jv_ID':'jv_ID', 'jv':'jv_ID', 'jv_CA':'jv_ID',
       'su_ID':'su_ID', 'su':'su_ID', 'su_CA':'su_ID',
       'xh_ZA':'xh_ZA', 'xh':'xh_ZA', 'xh_CA':'xh_ZA',
+      'sn_ZW':'sn_ZW', 'sn':'sn_ZW', 'sn_GB':'sn_ZW',
+      'tn_BW':'tn_BW_ZA', 'tn':'tn_BW_ZA', 'tn_NA':'tn_BW_ZA',
+      'tn_ZA':'tn_BW_ZA',
+      'st_LS':'st_LS_ZA', 'st':'st_LS_ZA', 'st_BW':'st_LS_ZA',
+      'st_ZA':'st_LS_ZA',
+      'ss_SZ':'ss_SZ_ZA', 'ss':'ss_SZ_ZA', 'ss_GB':'ss_SZ_ZA',
+      'ss_ZA':'ss_SZ_ZA',
       'de_CA':'de', 'de_US':'de', 'it_CA':'it', 'en_MV':'en_world', 'en_XX':'en_world',
       'en_CA':'en_CA_US', 'en_US':'en_CA_US', 'en_NZ':'en_AU_NZ', 'za_CN':'za',
       'kaa_AF':'kaa', 'kaa_IR':'kaa', 'ug_AF':'ug_Arab', 'ug_Cyrl_MN':'ug_Cyrl_KZ', 'ln_AO':'ln', 'mnw_TH':'mnw', 'ks_PK':'ks',
@@ -100,7 +107,7 @@ void main() {
     final catalogs = await GameData.availableCatalogs();
     final generic = appLocalizationData.keys.where((tag) => !tag.startsWith('block:')).toSet();
     expect(generic, catalogs.map(gameLanguageFor).toSet());
-    expect(generic.length, 165);
+    expect(generic.length, 169);
     for (final key in appLocalizationData.keys.where((tag) => tag.startsWith('block:'))) {
       expect(catalogs, contains(key.substring(6)));
     }

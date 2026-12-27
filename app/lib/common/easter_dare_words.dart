@@ -383,4 +383,12 @@ const easterDareWords = <String, String>{
   "Antepan batur meupeuskeun endog dina sirah anjeun atawa inum 3 tegukan": "endog",
   "Vumela umntu akophulele iqanda entloko": "iqanda",
   "Vumela umntu akophulele iqanda entloko okanye urhabule izihlandlo ezi-3": "iqanda",
+  "Rega mumwe munhu atyore zai pamusoro wako": "zai",
+  "Rega mumwe munhu atyore zai pamusoro wako kana inwa katatu": "zai",
+  "Letla mongwe a thube lee mo tlhogong ya gago": "lee",
+  "Letla mongwe a thube lee mo tlhogong ya gago kgotsa o nwe makgetlho a le 3": "lee",
+  "Lumella motho e mong ho roba lehe hloohong ea hao": "lehe",
+  "Lumella motho e mong ho roba lehe hloohong ea hao kapa u noe makhetlo a 3": "lehe",
+  "Vumela umuntfu aphule licandza enhloko yakho": "licandza",
+  "Vumela umuntfu aphule licandza enhloko yakho noma unatse kancane katsatfu": "licandza",
 };
