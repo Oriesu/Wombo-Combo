@@ -369,4 +369,10 @@ const easterDareWords = <String, String>{
   "Les kikenn kas enn dizef lor to latet ouswa bwar 3 gorge": "dizef",
   "Lɛ sɔmbɔdi brok ɛg pan yu ɛd": "ɛg",
   "Lɛ sɔmbɔdi brok ɛg pan yu ɛd ɔ drin 3 sip": "ɛg",
+  "Tugoti ang usa ka tawo nga mobuak og itlog ibabaw sa imong ulo": "itlog",
+  "Tugoti ang usa ka tawo nga mobuak og itlog ibabaw sa imong ulo o inom og 3 ka higop": "itlog",
+  "Emera ko umuntu aguturira igi ku mutwe": "igi",
+  "Emera ko umuntu aguturira igi ku mutwe canke unywe udutama 3": "igi",
+  "Larim wanpela man brukim ek antap long het bilong yu": "ek",
+  "Larim wanpela man brukim ek antap long het bilong yu o dring 3 liklik dring": "ek",
 };

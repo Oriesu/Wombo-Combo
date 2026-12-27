@@ -22,6 +22,9 @@ const Map<String, String> _clearRegionCodes = <String, String>{
 };
 
 const Map<String, String> _catalogLanguageNames = <String, String>{
+  'tpi': "Tok Pisin",
+  'rn': "Ikirundi",
+  'ceb': "Cebuano",
   'kri': "Krio",
   'crs': 'Kreol Seselwa',
   'kaa': 'Qaraqalpaq tili',

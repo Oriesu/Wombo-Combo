@@ -21,7 +21,7 @@ const Map<String, String> _localeRouteGroups = <String, String>{
   'en_AU_NZ': 'hnj_AU mi_NZ wbp_AU',
   'en_BI_KE_SS_TZ_UG':
       'ach_UG asa_TZ bez_TZ cgg_UG dav_KE ebu_KE guz_KE jmc_TZ kam_KE kde_TZ ki_KE kln kln_KE ksb_TZ lag_TZ laj_UG lg_UG luo_KE luy_KE mas_KE '
-      'mas_TZ mer_KE mgy_TZ myx_UG nus_SS nym_TZ nyn_UG pko_KE rn_BI rof_TZ rwk_TZ saq_KE sbp_TZ suk_TZ teo_KE teo_UG ttj_UG vun_TZ xog_UG',
+      'mas_TZ mer_KE mgy_TZ myx_UG nus_SS nym_TZ nyn_UG pko_KE rof_TZ rwk_TZ saq_KE sbp_TZ suk_TZ teo_KE teo_UG ttj_UG vun_TZ xog_UG',
   'en_BW_MW_NA_ZM_ZW':
       'bem_ZM hz_NA kck_ZW kj_NA kqn_ZM leb_ZM loz_ZM lue_ZM lun_ZM mxc_ZW naq_NA nd_ZW ng_NA nse_ZM sn_ZW tn_BW tn_NA tn_ZW tog_MW toi_ZM '
       'tum_MW tum_ZM ve_ZW',
@@ -34,7 +34,7 @@ const Map<String, String> _localeRouteGroups = <String, String>{
       'ada_GH agq_CM amo_NG ann_NG bas_CM bax_CM bbj_CM bfd_CM bin_NG bkm_CM bss_CM bum_CM byv_CM cch_NG dua_CM efi_NG ewo_CM fuv_NG gaa_GH '
       'gur_GH ibb_NG jgo_CM kaj_NG kcg_NG ken_CM kkj_CM ksf_CM maf_CM men_LR men_SL mgo_CM mua_CM nmg_CM nnh_CM nzi_GH saf_GH tem_SL tiv_NG '
       'vai_LR vai_Latn_LR yav_CM ybb_CM',
-  'en_FJ_PG_SB_VU': 'bi_VU fj_FJ hif_FJ ho_PG pis_SB rtm_FJ rug_SB tpi_PG',
+  'en_FJ_PG_SB_VU': 'bi_VU fj_FJ hif_FJ ho_PG pis_SB rtm_FJ rug_SB',
   'en_FM_MH_PW': 'chk_FM kos_FM mh_MH pau_PW pon_FM uli_FM yap_FM',
   'en_GB_GG_GI_IE_IM_JE': 'cy cy_GB ga ga_GB ga_IE gd gd_GB gv_IM kw_GB sco_GB',
   'en_GU_MP': 'ch_GU ch_MP',
@@ -57,7 +57,7 @@ const Map<String, String> _localeRouteGroups = <String, String>{
   'fa_IR': 'bqi_IR gbz_IR glk_IR lki_IR lrc_IR luz_IR mzn_IR prd_IR rmt_IR sdh_IR',
   'ff_Latn_BF_CM_GH_GM_GN_GW_LR_MR_NE_NG_SL_SN': 'ffm_ML fuq_NE',
   'fi': 'rmf_FI smn_FI sms_FI',
-  'fil': 'bik_PH bku_PH bto_PH ceb_PH cps_PH fbl_PH hil_PH hnn_PH ilo_PH krj_PH mdh_PH pag_PH pam_PH tbw_PH tsg_PH war_PH',
+  'fil': 'bik_PH bku_PH bto_PH cps_PH fbl_PH hil_PH hnn_PH ilo_PH krj_PH mdh_PH pag_PH pam_PH tbw_PH tsg_PH war_PH',
   'fr_AD_AT_BE_CH_CY_DE_FR_GR_HU_IT_LU_MC_MT_NL_PT_RO': 'br_FR co_FR eu_FR frp_FR gsw_FR hnj_FR oc_FR pcd_FR wa_BE',
   'fr_BF_BJ_CI_GN_GW_ML_MR_NE_SN_TG': 'bci_CI blo_BJ blo_TG bqv_CI dnj_CI ife_TG kfo_CI sef_CI',
   'fr_CF_CG_CM_GA_GQ_TD': 'puu_GA',
@@ -209,6 +209,7 @@ const Map<String, String> gameCatalogRepresentatives = <String, String>{
   'bo': 'bo',
   'brx': 'brx',
   'ca': 'ca',
+  'ceb_PH': 'ceb',
   'ckb': 'ckb',
   'crs': 'crs',
   'cs': 'cs',
@@ -357,6 +358,7 @@ const Map<String, String> gameCatalogRepresentatives = <String, String>{
   'rhg': 'rhg',
   'rif_Latn_MA': 'rif',
   'rif_Tfng_MA': 'rif_Tfng',
+  'rn_BI': 'rn',
   'ro': 'ro',
   'ru_BG': 'ru_BG',
   'ru_BY_EE_KG_KZ_LT_LV_MD_RU_TJ_TM_UZ': 'ru',
@@ -398,6 +400,7 @@ const Map<String, String> gameCatalogRepresentatives = <String, String>{
   'tk_Latn_TM': 'tk',
   'tly': 'tly',
   'tmh': 'tmh',
+  'tpi_PG': 'tpi',
   'tr': 'tr',
   'ts': 'ts',
   'tsj': 'tsj',
