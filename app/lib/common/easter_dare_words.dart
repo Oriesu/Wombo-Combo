@@ -391,4 +391,8 @@ const easterDareWords = <String, String>{
   "Lumella motho e mong ho roba lehe hloohong ea hao kapa u noe makhetlo a 3": "lehe",
   "Vumela umuntfu aphule licandza enhloko yakho": "licandza",
   "Vumela umuntfu aphule licandza enhloko yakho noma unatse kancane katsatfu": "licandza",
+  "Leka umuntu atobe ilini pa mutwe obe": "ilini",
+  "Leka umuntu atobe ilini pa mutwe obe nangu nwa imiku itatu": "ilini",
+  "Leka omuntu amenye eggi ku mutwe gwo": "eggi",
+  "Leka omuntu amenye eggi ku mutwe gwo oba nywa emirundi 3": "eggi",
 };

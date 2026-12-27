@@ -20,10 +20,10 @@ const Map<String, String> _localeRouteGroups = <String, String>{
   'en_AS_WS': 'sm_AS sm_WS',
   'en_AU_NZ': 'hnj_AU mi_NZ wbp_AU',
   'en_BI_KE_SS_TZ_UG':
-      'ach_UG asa_TZ bez_TZ cgg_UG dav_KE ebu_KE guz_KE jmc_TZ kam_KE kde_TZ ki_KE kln kln_KE ksb_TZ lag_TZ laj_UG lg_UG luo_KE luy_KE mas_KE '
+      'ach_UG asa_TZ bez_TZ cgg_UG dav_KE ebu_KE guz_KE jmc_TZ kam_KE kde_TZ ki_KE kln kln_KE ksb_TZ lag_TZ laj_UG luo_KE luy_KE mas_KE '
       'mas_TZ mer_KE mgy_TZ myx_UG nus_SS nym_TZ nyn_UG pko_KE rof_TZ rwk_TZ saq_KE sbp_TZ suk_TZ teo_KE teo_UG ttj_UG vun_TZ xog_UG',
   'en_BW_MW_NA_ZM_ZW':
-      'bem_ZM hz_NA kck_ZW kj_NA kqn_ZM leb_ZM loz_ZM lue_ZM lun_ZM mxc_ZW naq_NA nd_ZW ng_NA nse_ZM tog_MW toi_ZM tum_MW tum_ZM ve_ZW',
+      'hz_NA kck_ZW kj_NA kqn_ZM leb_ZM loz_ZM lue_ZM lun_ZM mxc_ZW naq_NA nd_ZW ng_NA nse_ZM tog_MW toi_ZM tum_MW tum_ZM ve_ZW',
   'en_CA_US':
       'atj_CA bla_CA cad_US cho_US chp_CA chr chr_US cic_US clc_CA cr_CA crg_CA crk_CA crl_CA csw_CA dak_CA dak_US den_CA dgr_CA esu_US frc_US '
       'gwi_CA haw_US hnj_US hur_CA ik_US io_US iu_CA iu_Latn_CA jbo_US kwk_CA lil_CA lkt_US mic_CA moe_CA moh_CA mus_US nsk_CA nv_US oj_CA '
@@ -199,6 +199,7 @@ const Map<String, String> gameCatalogRepresentatives = <String, String>{
   'awa': 'awa',
   'az': 'az',
   'bal': 'bal',
+  'bem_ZM': 'bem',
   'bg': 'bg',
   'bho_Deva_IN_NP': 'bho',
   'bho_Latn_MU': 'bho_Latn',
@@ -309,6 +310,7 @@ const Map<String, String> gameCatalogRepresentatives = <String, String>{
   'ku_Latn_AM_AZ_DE_GE_SY_TM_TR': 'ku',
   'ky': 'ky',
   'lb': 'lb',
+  'lg_UG': 'lg',
   'ln': 'ln',
   'lo': 'lo',
   'lt': 'lt',

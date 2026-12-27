@@ -15,7 +15,7 @@ void main() {
   test('each packaged JSON has one selector option and one effective UI binding', () async {
     final catalogs = await GameData.availableCatalogs();
     final selected = selectableGameCatalogs(catalogs);
-    expect(catalogs.length, 247);
+    expect(catalogs.length, 249);
     expect(gameCatalogRepresentatives.keys.toSet(), catalogs);
     expect(selected.length, catalogs.length);
     expect(selected.values.toSet(), catalogs);
@@ -44,6 +44,8 @@ void main() {
       expect(l10n.deckCards(2), isNotEmpty, reason: entry.key);
     }
     const expected = {
+      'bem_ZM':'bem_ZM', 'bem':'bem_ZM', 'bem_GB':'bem_ZM',
+      'lg_UG':'lg_UG', 'lg':'lg_UG', 'lg_GB':'lg_UG',
       'ceb_PH':'ceb_PH', 'ceb':'ceb_PH', 'ceb_US':'ceb_PH',
       'rn_BI':'rn_BI', 'rn':'rn_BI', 'rn_FR':'rn_BI',
       'tpi_PG':'tpi_PG', 'tpi':'tpi_PG', 'tpi_AU':'tpi_PG',
@@ -107,7 +109,7 @@ void main() {
     final catalogs = await GameData.availableCatalogs();
     final generic = appLocalizationData.keys.where((tag) => !tag.startsWith('block:')).toSet();
     expect(generic, catalogs.map(gameLanguageFor).toSet());
-    expect(generic.length, 169);
+    expect(generic.length, 171);
     for (final key in appLocalizationData.keys.where((tag) => tag.startsWith('block:'))) {
       expect(catalogs, contains(key.substring(6)));
     }

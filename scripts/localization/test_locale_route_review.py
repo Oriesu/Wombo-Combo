@@ -59,6 +59,7 @@ class LocaleRouteReviewTests(unittest.TestCase):
         self.assertTrue(explicit)
         self.assertTrue(all(tag.split("_")[0] != game_language(block) for tag, block in explicit.items()))
         examples = {
+            "bem": "bem_ZM", "bem_ZM": "bem_ZM", "lg": "lg_UG", "lg_UG": "lg_UG",
             "es_BO": "es_BO_EC_PE", "es_EC": "es_BO_EC_PE", "es_PE": "es_BO_EC_PE",
             "en_NA": "en_BW_MW_NA_ZM_ZW", "en_CA": "en_CA_US", "en_GB": "en_GB_GG_GI_IE_IM_JE",
             "es": "es_MX", "zh_MY": "zh_Hans_MY_SG", "zh_Hant_TW": "zh_Hant_BN_GF_ID_PA_PF_PH_SR_TH_TW_VN",
