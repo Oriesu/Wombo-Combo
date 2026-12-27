@@ -73,6 +73,8 @@ No quedan dudas específicas documentadas que requieran una entrada independient
 
 ## Nuosu (ii)
 
+- `yoNuncaFrases[268]` (ambas plataformas): falta confirmar la referencia específica de la galleta. No se hallaron equivalentes independientes de galleta/semen en las glosas consultadas de [SIL-Nuosu](https://larc-iu.github.io/stedt/source/SIL-Nuosu/); no recombinar formas del catálogo sin contraste lingüístico fiable. El resto de los casos de esta carta resueltos se documentan en `diagnostico-v2-sospechas.md`.
+
 - Impostor [189]: se corrigió el término de móvil por `ꄆꅇ`, que aparece en varias frases de llamadas y teléfono del propio catálogo. Queda por contrastar el término de reloj inteligente de esa pareja (`ꄙ`), así como la etiqueta de gato en [128]. No deducir traducciones de interfaz a partir de etiquetas de Impostor sin verificar su significado.
 
 - Necesita contraste lingüístico especializado: el original mezclaba masivamente chino/inglés con yi y contenía falsos equivalentes. Revisadas las 5.347 entradas y corregidas 4.325; se contrastaron las parejas de Impostor con el [diccionario SIL Nuosu](https://larc-iu.github.io/stedt/source/SIL-Nuosu/) y la forma experiencial con [Walters, partículas posverbales](https://inter.payap.ac.th/wp-content/uploads/linguistics_workingpapers/Post-verbal_Particles_in_the_Nuosu_Yi_Clause.pdf). Las composiciones descriptivas y la sintaxis de las frases largas no tienen validación de naturalidad nativa. No dar por resuelto este problema sistémico.
