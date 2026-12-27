@@ -12,7 +12,7 @@ void main() {
       final match = RegExp(r'^app_(.+)\.arb$').firstMatch(file.uri.pathSegments.last);
       if (match != null) catalogs[match[1]!] = jsonDecode(file.readAsStringSync()) as Map<String, dynamic>;
     }
-    expect(catalogs, hasLength(157));
+    expect(catalogs, hasLength(158));
     final blocks = <String, Map<String, dynamic>>{};
     for (final file in Directory('../../app/lib/l10n/blocks').listSync().whereType<File>()) {
       final match = RegExp(r'^app_(.+)\.arb$').firstMatch(file.uri.pathSegments.last);

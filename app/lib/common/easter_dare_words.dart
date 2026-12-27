@@ -367,4 +367,6 @@ const easterDareWords = <String, String>{
   "Dexa es kebra un obu na bu kabesa ô bebe 3 golu": "obu",
   "Les kikenn kas enn dizef lor to latet": "dizef",
   "Les kikenn kas enn dizef lor to latet ouswa bwar 3 gorge": "dizef",
+  "Lɛ sɔmbɔdi brok ɛg pan yu ɛd": "ɛg",
+  "Lɛ sɔmbɔdi brok ɛg pan yu ɛd ɔ drin 3 sip": "ɛg",
 };

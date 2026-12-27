@@ -15,7 +15,7 @@ void main() {
   test('each packaged JSON has one selector option and one effective UI binding', () async {
     final catalogs = await GameData.availableCatalogs();
     final selected = selectableGameCatalogs(catalogs);
-    expect(catalogs.length, 235);
+    expect(catalogs.length, 236);
     expect(gameCatalogRepresentatives.keys.toSet(), catalogs);
     expect(selected.length, catalogs.length);
     expect(selected.values.toSet(), catalogs);
@@ -50,7 +50,7 @@ void main() {
       'gl_ES':'es_AD_BR_DE_ES_FR_GI_MA_PH_PT_RO', 'gl_PT':'pt_CH_FR_LU_MO_PT', 'chr_US':'en_CA_US', 'bs_Cyrl_BA':'sr_Cyrl',
       'kk_Arab_MN':'kk_Arab_MN', 'mn_Mong_CN':'mn_Mong_CN', 'sd_Deva_IN':'sd_Deva_IN', 'tk_Arab_AF':'tk_Arab_AF', 'uz_Arab_AF':'uz_Arab_AF',
       'thl_NP':'tharu', 'thq_NP':'tharu', 'thr_NP':'thr', 'mni_Beng_IN':'mni_Beng_IN', 'mni_Mtei_IN':'mni_Mtei_IN',
-      'sr':'sr_Cyrl', 'sr_Latn':'sr_Latn', 'kri_SL':'en_CM_GH_GM_LR_NG_SL', 'und':'en_world'
+      'sr':'sr_Cyrl', 'sr_Latn':'sr_Latn', 'kri':'kri_SL', 'kri_SL':'kri_SL', 'kri_GB':'kri_SL', 'und':'en_world'
     };
     for (final entry in expected.entries) {
       final locale = SystemLocaleResolver.localeFromTag(entry.key);
@@ -93,7 +93,7 @@ void main() {
     final catalogs = await GameData.availableCatalogs();
     final generic = appLocalizationData.keys.where((tag) => !tag.startsWith('block:')).toSet();
     expect(generic, catalogs.map(gameLanguageFor).toSet());
-    expect(generic.length, 157);
+    expect(generic.length, 158);
     for (final key in appLocalizationData.keys.where((tag) => tag.startsWith('block:'))) {
       expect(catalogs, contains(key.substring(6)));
     }

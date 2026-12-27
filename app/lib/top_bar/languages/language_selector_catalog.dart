@@ -22,6 +22,7 @@ const Map<String, String> _clearRegionCodes = <String, String>{
 };
 
 const Map<String, String> _catalogLanguageNames = <String, String>{
+  'kri': "Krio",
   'crs': 'Kreol Seselwa',
   'kaa': 'Qaraqalpaq tili',
   'kea': 'Kriolu Kabuverdianu',
