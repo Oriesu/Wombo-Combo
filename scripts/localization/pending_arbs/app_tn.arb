@@ -1,0 +1,589 @@
+{
+  "@@locale": "tn",
+  "achievementDescription_christmas_list_switch": "Fetisetsa motshameki go tswa mo lenaaneng la bana ba ba siameng la ga Santa go ya kwa la ba ba sa siamang, kgotsa ka tsela e nngwe, ka Keresemose.",
+  "achievementDescription_countdown_100": "Sibolola dipolelo tse 100 tsa 3, 2, 1...!",
+  "achievementDescription_countdown_300": "Sibolola dipolelo tse 300 tsa 3, 2, 1...!",
+  "achievementDescription_countdown_all": "Sibolola dipolelo tsotlhe tsa 3, 2, 1...!",
+  "achievementDescription_daredevil_100": "Sibolola dikgwetlho tse 100.",
+  "achievementDescription_daredevil_all": "Sibolola dikgwetlho tsotlhe.",
+  "achievementDescription_easter_eggs": "Batla mae otlhe a supa a a fitlhilweng ka Paseka.",
+  "achievementDescription_filthy_rich": "Nna le maduo a le 1,000 ka nako e le nngwe.",
+  "achievementDescription_generic_321_played": "Tshameka 3, 2, 1...!",
+  "achievementDescription_generic_all_played": "Leka mefuta yotlhe ya metshameko.",
+  "achievementDescription_generic_impostor_played": "Tshameka Moikaketsi gangwe.",
+  "achievementDescription_generic_most_likely_played": "Tshameka Ke mang yo o nang le kgonagalo e kgolo?",
+  "achievementDescription_generic_never_played": "Tshameka Ga ke ise ke...",
+  "achievementDescription_generic_teams_played": "Tshameka Dikgwetlho tsa ditlhopha.",
+  "achievementDescription_generic_terrible_played": "Tshameka Ditshwetso tse di Maswe.",
+  "achievementDescription_generic_truth_dare_played": "Tshameka Boammaaruri kgotsa Kgwetlho.",
+  "achievementDescription_generic_versus_played": "Tshameka Tlhabano gangwe.",
+  "achievementDescription_halloween_jokers": "Senola dikarata tsotlhe tse nne tsa joker tsa Halloween mo mekotleng e mebedi ya dikarata.",
+  "achievementDescription_horse_race_four_suits": "Fenya ka mofuta mongwe le mongwe wa mefuta e mene ya dikarata.",
+  "achievementDescription_horse_race_played": "Simolola lobelo lwa dipitse.",
+  "achievementDescription_impostor_100": "Sibolola mafoko a le 100 a a farologaneng a batshameki ba ba tlwaelegileng mo go Moikaketsi.",
+  "achievementDescription_impostor_all": "Sibolola mafoko otlhe a batshameki ba ba tlwaelegileng mo go Moikaketsi.",
+  "achievementDescription_impostor_role_master": "Fenya mo go Moikaketsi jaaka motshameki yo o tlwaelegileng, moikaketsi le motshameki wa sephiri ka motshameki a le mongwe.",
+  "achievementDescription_minigame_explorer": "Tshameka metshameko e mennye yotlhe e e mo lenaaneng.",
+  "achievementDescription_most_likely_legend": "Sibolola dipolelo tsotlhe tsa Ke mang yo o nang le kgonagalo e kgolo?",
+  "achievementDescription_never_100": "Sibolola dipolelo tse 100 tsa Ga ke ise ke...",
+  "achievementDescription_never_300": "Sibolola dipolelo tse 300 tsa Ga ke ise ke...",
+  "achievementDescription_never_500": "Sibolola dipolelo tse 500 tsa Ga ke ise ke...",
+  "achievementDescription_never_all": "Sibolola dipolelo tsotlhe tsa Ga ke ise ke...",
+  "achievementDescription_roulette_master_of_gambling": "Fenya ka go betšha mo go lefela la rouletta.",
+  "achievementDescription_roulette_place_your_bets": "Tshameka rouletta gangwe.",
+  "achievementDescription_team_challenge_champion": "Sibolola dikgwetlho tsotlhe tsa ditlhopha.",
+  "achievementDescription_terrible_decisions_expert": "Sibolola ditshwetso tsotlhe tse di maswe.",
+  "achievementDescription_truth_seeker": "Sibolola boammaaruri jotlhe.",
+  "achievementDescription_wombo_combo_champion": "Fetsa motshameko wa Wombo Combo.",
+  "achievementDescription_wombo_combo_geek": "Sibolola dipotso tsotlhe tsa kitso e e kgethegileng.",
+  "achievementEasterEgg": "Lee la Paseka le le fitlhilweng",
+  "achievementsCount": "Go butswitswe {completed} mo go {total}",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "achievementsLoadError": "Re paletswe ke go bala kgatelopele.",
+  "achievementsLocked": "E sa ntse e tswetswe",
+  "achievementsPlayUnavailable": "Google Play Games ga e teng. O ka bona dikatlego tsa gago fano.",
+  "achievementsRefreshProgress": "Ntšhafatsa kgatelopele",
+  "achievementsTitle": "Dikatlego",
+  "achievementsUnlocked": "E butswe",
+  "achievementTitle_christmas_list_switch": "Keresemose: Mo lenaaneng lefe?",
+  "achievementTitle_countdown_100": "3, 2, 1...!: Mosimolodi",
+  "achievementTitle_countdown_300": "3, 2, 1...!: Setswerere",
+  "achievementTitle_countdown_all": "3, 2, 1...!: Mogaka",
+  "achievementTitle_daredevil_100": "Boammaaruri kgotsa Kgwetlho: Motho yo o se nang poifo",
+  "achievementTitle_daredevil_all": "Boammaaruri kgotsa Kgwetlho: Motho yo o se nang poifo II",
+  "achievementTitle_easter_eggs": "Paseka: Motsomi wa mae",
+  "achievementTitle_filthy_rich": "Mohumi wa tota",
+  "achievementTitle_generic_321_played": "3, 2, 1...!: Go bala go simolotse",
+  "achievementTitle_generic_all_played": "Moleki wa metshameko ya moletlo",
+  "achievementTitle_generic_impostor_played": "Moikaketsi: O belaelwa",
+  "achievementTitle_generic_most_likely_played": "Ke mang yo o nang le kgonagalo e kgolo?: Tlhopho ya ntlha",
+  "achievementTitle_generic_never_played": "Ga ke ise ke...: Potologo ya ntlha",
+  "achievementTitle_generic_teams_played": "Dikgwetlho tsa ditlhopha: Motshameki wa setlhopha",
+  "achievementTitle_generic_terrible_played": "Ditshwetso tse di Maswe: Tlhopho e e thata",
+  "achievementTitle_generic_truth_dare_played": "Boammaaruri kgotsa Kgwetlho: Nako ya gago",
+  "achievementTitle_generic_versus_played": "Tlhabano: Tlhabano ya ntlha",
+  "achievementTitle_halloween_jokers": "Dijoker tse nne tsa Bokhutlo jwa Lefatshe",
+  "achievementTitle_horse_race_four_suits": "Lobelo lwa Dipitse: Mefuta e mene ya dikarata",
+  "achievementTitle_horse_race_played": "Lobelo lwa Dipitse: Mola wa tshimologo",
+  "achievementTitle_impostor_100": "Moikaketsi: Setswerere sa tsietso",
+  "achievementTitle_impostor_all": "Moikaketsi: Mogaka",
+  "achievementTitle_impostor_role_master": "Setswerere sa dikarolo tsotlhe",
+  "achievementTitle_minigame_explorer": "Moleki wa metshameko e mennye",
+  "achievementTitle_most_likely_legend": "Mogaka wa Ke mang yo o nang le kgonagalo e kgolo?",
+  "achievementTitle_never_100": "Ga ke ise ke...: Mosimolodi",
+  "achievementTitle_never_300": "Ga ke ise ke...: Motshameki wa ka metlha",
+  "achievementTitle_never_500": "Ga ke ise ke...: Setswerere",
+  "achievementTitle_never_all": "Ga ke ise ke...: Mogaka",
+  "achievementTitle_roulette_master_of_gambling": "Rouletta: Setswerere sa go betšha",
+  "achievementTitle_roulette_place_your_bets": "Rouletta: Betšhang",
+  "achievementTitle_team_challenge_champion": "Mmampodi wa dikgwetlho tsa ditlhopha",
+  "achievementTitle_terrible_decisions_expert": "Setswerere sa ditshwetso tse di maswe",
+  "achievementTitle_truth_seeker": "Boammaaruri kgotsa Kgwetlho: Mmatli wa boammaaruri",
+  "achievementTitle_wombo_combo_champion": "Mmampodi wa Wombo Combo",
+  "achievementTitle_wombo_combo_geek": "Ramatlhale wa Wombo Combo",
+  "add": "Tsenya",
+  "addNamesHint": "Tsenya maina",
+  "addNamesUnlockModes": "Tsenya batshameki go bula mefuta e mengwe ya metshameko, dikgwetlho le dipotso",
+  "adultWarning": "Sedirisiwa seno se na le dikgang tsa bagolo le tse di umakang bojalwa. Se diretswe bagolo fela",
+  "appearanceApply": "Dirisa",
+  "appearanceBlue": "Botala jwa legodimo",
+  "appearanceButton": "Konopo {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "appearanceDarkMode": "Ponalo e e lefifi",
+  "appearanceEventInterface": "Ponalo ya tiragalo",
+  "appearanceGreen": "Botala jwa tlhaga",
+  "appearanceInvalidColor": "Bosweu le bontsho ga di a letlelelwa.",
+  "appearanceLightColor": "Mmala wa ponalo e e phatsimang",
+  "appearanceNormalOnly": "E ama ponalo ya tlwaelo fela; ditiragalo di boloka mebala ya tsone.",
+  "appearanceRed": "Khibidu",
+  "appearanceTitle": "Ponalo",
+  "appStartupFailed": "Wombo Combo e paletswe ke go simolola.\n{error}",
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "back": "Boela morago",
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "betOnWinningHorse": "Betšha ka pitse e o akanyang gore e tla fenya",
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "blueTeam": "Setlhopha sa Botala jwa Legodimo",
+  "bugReportAdditionalInfoHint": "Go diragetseng? O ne o lebeletse gore go diragale eng?",
+  "bugReportAdditionalInfoLabel": "Tshedimosetso e e oketsegileng",
+  "bugReportCategoryFunctionality": "Tiragatso",
+  "bugReportCategoryOther": "Tse dingwe",
+  "bugReportCategoryTranslation": "Thanolo",
+  "bugReportDiagnosticsNote": "Tshedimosetso ya botegeniki ya sekirini seno e tsenngwa ka boyone. Maina a batshameki ga a tsenngwe.",
+  "bugReportSend": "Romela pegelo",
+  "bugReportSendFailed": "Pegelo ga e a kgona go romelwa",
+  "bugReportSendFailedCopied": "Go paletswe go e romela. Pegelo e kopolotswe gore o kgone go e manega.",
+  "bugReportSending": "E a romelwa…",
+  "bugReportSent": "Pegelo e rometswe ka katlego",
+  "bugReportTitle": "Bega phoso",
+  "bugReportTypeLabel": "Mofuta wa phoso",
+  "cellChallengeTitle": "Kgwetlho",
+  "cellGeekQuestionTitle": "Potso ya kitso e e kgethegileng",
+  "cellLabel": "Lebokoso:",
+  "cellNumber": "Lebokoso {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "Diphetogo di bolokwa ka botsone",
+  "choose": "Tlhopha:",
+  "christmasGoodTeam": "Bana ba ba siameng",
+  "christmasNaughtyTeam": "Bana ba ba sa siamang",
+  "congratulations": "Re a go akgola!",
+  "continueButton": "Tswelela",
+  "currentPlayers": "Batshameki ba jaanong ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dareUpper": "KGWETLHO",
+  "deck": "Mokoa wa dikarata",
+  "deckCards": "{count, plural, =0{dikarata di le 0} =1{karata e le 1} other{dikarata di le {count}}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "discards": "Dikarata tse di latlhilweng",
+  "drawCard": "Goga karata",
+  "duplicateName": "Leina leno le setse le le teng",
+  "empty": "Ga go na sepe",
+  "enterName": "Tsweetswee, tsenya leina",
+  "everyoneWins": "Mongwe le mongwe o a fenya!",
+  "firstPlayer": "Motshameki wa ntlha",
+  "fortuneWheel": "Lebidi la lesego",
+  "game321Drink": "3, 2, 1...!",
+  "gameBoardNotConfigured": "Phoso: Boto ga e a rulaganngwa",
+  "gameDrinkRoulette": "Rouletta",
+  "gameHorseRace": "Lobelo lwa Dipitse",
+  "gameImpostor": "Moikaketsi",
+  "gameMostLikely": "Ke mang yo o nang le kgonagalo e kgolo?",
+  "gameTerribleDecisions": "Ditshwetso tse di Maswe",
+  "gameTruthDare": "Boammaaruri kgotsa Kgwetlho",
+  "gameWomboCombo": "Wombo Combo",
+  "gameYoNunca": "Ga ke ise ke...",
+  "homeWidgetFirstLaunch": "Bula sedirisiwa gangwe go tsenya widget mo tirisong",
+  "horseRaceProgressA11y": "{suit}: kgato {position} mo go {total}",
+  "@horseRaceProgressA11y": {
+    "placeholders": {
+      "suit": {
+        "type": "String"
+      },
+      "position": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextAllImpostorsFound": "Baikaketsi botlhe ba bonwe!",
+  "impostorTextAtLeastThree": "Go tlhokega batshameki ba le 3 bobotlana.",
+  "impostorTextBeginDiscussion": "Simolola puisano",
+  "impostorTextChooseElimination": "Tlhopha yo o tla ntshiwang. Ga o ka ke wa ivoutela.",
+  "impostorTextConfirmVote": "Tlhomamisa bouto",
+  "impostorTextDescribeWords": "Tlhalosang mafoko lo sa a bue ka tlhamalalo. Batlang gore ke mang yo o itirang e seng se a leng sone.",
+  "impostorTextEliminatedPlayer": "Motshameki yo o ntshitsweng",
+  "impostorTextEveryonesRoles": "Dikarolo tsa botlhe",
+  "impostorTextFinishRevealRoles": "Fetsa mme o senole dikarolo",
+  "impostorTextFirstToSpeak": "Wa ntlha go bua",
+  "impostorTextGameOver": "Motshameko o fedile",
+  "impostorTextHideCard": "Fitlha karata",
+  "impostorTextImpostor": "Moikaketsi",
+  "impostorTextImpostorCard": "Ke wena moikaketsi. Se letle ope go go lemoga!",
+  "@impostorTextImpostorCard": {
+    "description": "Social deduction / bluffing game: the impostor must avoid being recognized by other players. 'Blend in' means act inconspicuously, not physically mix substances."
+  },
+  "impostorTextImpostorCounter": "Baikaketsi (ga ba na lefoko)",
+  "impostorTextImpostorsWin": "Baikaketsi ba lekana kgotsa ba feta batshameki ba bangwe ba ba setseng.",
+  "impostorTextKeyWords": "Mafoko a botlhokwa",
+  "impostorTextKeyWordsInfo": "Bogolo ke lefoko le le lengwe la botlhokwa mo batshameking bangwe le bangwe ba babedi ba ba tlwaelegileng (go fitlha go a mararo). Mafoko a a abiwa: motshameki mongwe le mongwe o amogela karata e le nngwe fela.",
+  "impostorTextManualVotingInfo": "Itireleng tshwetso ya gore lo tla bouta jang. Sedirisiwa ga se kitla se kwala dibouto tseo.",
+  "impostorTextMultipleRounds": "Dipotologo tse dintsi tsa go bouta",
+  "impostorTextMultipleRoundsInfo": "Boeletsang go fitlha baikaketsi botlhe ba bonwa kgotsa ba lekana le palo ya batshameki ba bangwe ba ba setseng.",
+  "impostorTextNewGame": "Motshameko o mošwa",
+  "impostorTextNextPlayer": "Motshameki yo o latelang",
+  "impostorTextNextRound": "Potologo e e latelang",
+  "impostorTextPassTo": "Fetisetsa kwa",
+  "impostorTextPassVoter": "Naya mobouti sedirisiwa. Ope yo mongwe ga a tshwanela go bona tlhopho.",
+  "impostorTextPlayerCount": "Batshameki ba le {count}",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRegular": "Yo o tlwaelegileng",
+  "impostorTextRevealCard": "Senola karata",
+  "impostorTextRoleLimits": "Baikaketsi: ba nne kwa tlase ga halofo. Baikaketsi le batshameki ba sephiri mmogo ba se fete halofo ya batshameki.",
+  "impostorTextRoleValue": "Karolo: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextRoundNumber": "Potologo {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextSecretCard": "Karata ya gago ya sephiri",
+  "impostorTextSecretVoting": "Go bouta ka sephiri",
+  "impostorTextSecretVotingInfo": "Motshameki mongwe le mongwe o bouta ka sephiri.",
+  "impostorTextSeeFinalResult": "Bona dipholo tsa bofelo",
+  "impostorTextSetUpGame": "Rulaganya motshameko",
+  "impostorTextShowCandidates": "Bontsha ba ba ka tlhophwang",
+  "impostorTextStartError": "Motshameko ga o a kgona go simolola. Sekaseka dipeakanyo.",
+  "impostorTextStartGame": "Simolola motshameko",
+  "impostorTextStartSecretVoting": "Simolola go bouta ka sephiri",
+  "impostorTextTimeToGiveClues": "Ke nako ya go naya metlhala!",
+  "impostorTextUndercover": "Motshameki wa sephiri",
+  "impostorTextUndercoverCounter": "Batshameki ba sephiri (lefoko le le tshwanang)",
+  "impostorTextUndercoverInfo": "Motshameki wa sephiri o bona lefoko le le farologaneng mme ga a itse karolo ya gagwe.",
+  "impostorTextVoteAgain": "Bouta gape",
+  "impostorTextVotesCount": "Dibouto di le {count}",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingComplete": "Go bouta go fedile.",
+  "impostorTextVotingResults": "Dipholo tsa dibouto",
+  "impostorTextVotingTie": "Go a lekana: ga go ope yo o ntshiwang.",
+  "lastPlayer": "Motshameki wa bofelo",
+  "managePlayers": "Laola batshameki",
+  "managePlayersButton": "Laola batshameki",
+  "manageTeam": "Laola setlhopha",
+  "mostLikelyUpper": "KE MANG YO O NANG LE KGONAGALO E KGOLO?",
+  "myBets": "Dibete tsa me:",
+  "nameTooLong": "Leina ga le a tshwanela go feta ditlhaka di le 15",
+  "next": "Latelang",
+  "nextChallenge": "Kgwetlho e e latelang",
+  "nextPlayer": "Motshameki yo o latelang",
+  "noBetsYet": "Ga go ise go betšhwe",
+  "noChanges": "GA GO DIPHETOGO",
+  "placeYourBets": "Betšhang!",
+  "playAgain": "Tshameka gape",
+  "playerNameHint": "Leina la motshameki",
+  "playersLabel": "Batshameki:",
+  "playersReady": "{count, plural, =1{motshameki a le 1 o ipaakantse} other{batshameki ba le {count} ba ipaakantse}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playerWon": "{player} o fentse motshameko",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "preferenceTitle": "O ka rata efe?",
+  "previous": "E e fetileng",
+  "privacyOptionsTooltip": "Ditlhopho tsa sephiri",
+  "raceAboutToStart": "Lobelo lo tloga lo simolola!",
+  "redTeam": "Setlhopha se se Khibidu",
+  "rewardShop_balance": "Madi a a setseng",
+  "rewardShop_billiards": "Bolo ya biliate",
+  "rewardShop_bowling": "Phini ya bowling",
+  "rewardShop_bunny": "Mmutla wa Paseka",
+  "rewardShop_buy": "Reka",
+  "rewardShop_can": "Lekotikoti la senotsididi",
+  "rewardShop_controller": "Selaodi sa motshameko",
+  "rewardShop_dart": "Motswi o monnye",
+  "rewardShop_disco": "Bolo ya disko",
+  "rewardShop_fortuneWheel": "Lebidi la lesego",
+  "rewardShop_gift": "Rre Santa",
+  "rewardShop_glass": "Galase e e lolea",
+  "rewardShop_heel": "Setlhako sa serethe se se kwa godimo",
+  "rewardShop_horse": "Pitse",
+  "rewardShop_ice": "Sekwere sa aese",
+  "rewardShop_images": "Matshwao a batshameki",
+  "rewardShop_impostor": "Moikaketsi",
+  "rewardShop_joker": "Joker",
+  "rewardShop_linkedPlayers": "Golaganya batshameki",
+  "rewardShop_manualIcons": "Tlhopha matshwao a batshameki",
+  "rewardShop_nextRefresh": "E a ntšhafala morago ga {time}",
+  "rewardShop_phone": "Mogala",
+  "rewardShop_pumpkin": "Lephutshe",
+  "rewardShop_soda": "Lebotlolo la senotsididi",
+  "rewardShop_title": "Lebenkele la meputso",
+  "rouletteBlack": "Ntsho",
+  "rouletteBlackUpper": "NTSHO",
+  "rouletteColorResult": "Mmala: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "rouletteColumnOne": "Kholomo 1",
+  "rouletteColumnThree": "Kholomo 3",
+  "rouletteColumnTwo": "Kholomo 2",
+  "rouletteEven": "Palo e e kgaogang ka 2",
+  "rouletteEvenUpper": "PALO E E KGAOGANG KA 2",
+  "rouletteFirstDozen": "Dipalo tse 12 tsa ntlha",
+  "rouletteGreen": "Botala jwa tlhaga",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteOdd": "Palo e e sa kgaogang ka 2",
+  "rouletteOddUpper": "PALO E E SA KGAOGANG KA 2",
+  "roulettePayoutTwoToOne": "2 go 1",
+  "rouletteRed": "Khibidu",
+  "rouletteRedUpper": "KHIBIDU",
+  "rouletteResult": "Dipholo tsa rouletta",
+  "rouletteSecondDozen": "Dipalo tse 12 tsa bobedi",
+  "rouletteThirdDozen": "Dipalo tse 12 tsa boraro",
+  "secondsRemaining": "metsotswana e e setseng",
+  "skipTimer": "Tlola selekanyanako",
+  "spinRoulette": "Dikolosa rouletta",
+  "startRace": "Simolola lobelo",
+  "startTimer": "Simolola selekanyanako",
+  "suitBastos": "Melamu",
+  "suitCopas": "Dikopi",
+  "suitEspadas": "Ditšhaka",
+  "suitOros": "Madi a tshipi",
+  "supportLicenses": "Ka ga Wombo Combo",
+  "supportOnlineProjects": "O ka nthusa go boloka diporojeke tsa me mo inthaneteng!",
+  "supportOpenLinkFailed": "Go paletswe ke go bula kgolagano.",
+  "supportOtherProjects": "Diporojeke tse dingwe",
+  "supportProjectTooltip": "Tshegetsa porojeke",
+  "tapAnywhereToContinue": "Tobetsa gongwe le gongwe go tswelela",
+  "tapDiceToRoll": "Tobetsa letaese\ngo le latlhela",
+  "tapToSkip": "Tobetsa go tlola",
+  "teams": "Ditlhopha",
+  "thanksForPlaying": "Re lebogela gore o tshamekile Wombo Combo!",
+  "timeUp": "Nako e fedile!",
+  "truthTitle": "Boammaaruri",
+  "truthUpper": "BOAMMAARURI",
+  "turnOf": "Nako ya go tshameka ya:",
+  "versusTextArmWrestle": "Go lekanya maatla a mabogo",
+  "versusTextArmWrestleInfo": "Bayang dikgono tsa lona mo tafoleng e e tiileng, tshwaranang ka diatla mme lo leke go isa seatla sa moganetsi kwa tlase. Emang ka bonako fa lo utlwa botlhoko.",
+  "versusTextBetPrompt": "Lo akanya gore ke mang yo o tla fenyang? Betšhang!",
+  "versusTextBlackjack": "Blackjack",
+  "versusTextBlackjackHit": "Goga karata",
+  "versusTextBlackjackInfo": "Motshameki mongwe le mongwe o amogela dikarata tse pedi. Goga tse dingwe kgotsa emisa. Yo palogotlhe ya gagwe e leng kwa godimo thata e sa fete 21 o a fenya.",
+  "minigamesTitle": "Metshameko e mennye",
+  "versusTextConnectFour": "Tse nne mo moleng",
+  "versusTextConnectFourInfo": "Tsenya letshwao mo kholomong. Baya matshwao a mane mo moleng o o rapameng, o o tsepameng kgotsa o o sekameng gore o fenye.",
+  "versusTextSlidingTicTacToe": "Tse tharo mo moleng ka go suthisa matshwao",
+  "versusTextSlidingTicTacToeInfo": "Mongwe le mongwe a beye matshwao a mararo, lo bo lo a suthisa ka dinako tse dingwe tse di sa feteng tlhano mongwe le mongwe. Suthisetsa letshwao la gago mo lebokosong le le lolea. Yo o bayang a mararo mo moleng o a fenya. Fa go se ope yo o dirileng jalo morago ga dinako di le robedi mongwe le mongwe, lo a lekana.",
+  "versusTextSelectPiece": "Tlhopha letshwao",
+  "versusTextSelectDestination": "Tlhopha lebokoso le le lolea",
+  "versusTextBrisca": "Brisca",
+  "versusTextBriscaInfo": "Dikarata tse tharo mongwe le mongwe, dikgaisano tse tharo tsa dikarata. Karata e e nonofileng ya mofuta wa phenyo e a fenya, kgotsa karata e e kwa godimo ya mofuta o o simolotseng. Mofenyi o simolola kgaisano e e latelang.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Yo o fentseng dikgaisano tse dintsi o a fenya.",
+  "versusTextBriscaTrump": "Mofuta o o fenyang",
+  "versusTextBriscaShowHand": "Bontsha dikarata tsa me",
+  "versusTextBriscaNextTrick": "Kgaisano e e latelang ya dikarata",
+  "versusTextSecretSum": "Palogotlhe ya sephiri",
+  "versusTextSecretSumInfo": "Motshameki mongwe le mongwe o tlhopha palo go tswa go 1 go ya go 3 ka sephiri, mme a fopholetsa palogotlhe ya ditlhopho ka bobedi go tswa go 2 go ya go 6. Yo o fopholetsang gaufi thata o a fenya. Fa lo le sekgala se se tshwanang, lo a lekana.",
+  "versusTextSecretNumber": "Palo ya sephiri",
+  "versusTextTotalGuess": "Fopholetsa palogotlhe",
+  "versusTextConfirmChoice": "Tlhomamisa",
+  "versusTextBlackjackStand": "Ema",
+  "versusTextBoardMatch": "---- le ---- ba gaisana mo go ****",
+  "versusTextCard": "Karata",
+  "versusTextCardMatch": "Dikarata tse di tshwanang",
+  "versusTextCardMatchCorrect": "Go siame! +1",
+  "versusTextCardMatchFalse": "Phoso! -1",
+  "versusTextCardMatchInfo": "Lebelelang dikarata tse pedi metsotswana e le 20. Fa di na le boleng jo bo tshwanang, tobetsa konopo ya gago pele ga moganetsi. Yo o tobetsang pele ka nepo o bona leduo le le 1; fa o tobetsa dikarata di sa tshwane o latlhegelwa ke leduo le le 1. Yo o nang le maduo a mantsi o a fenya.",
+  "versusTextCardMatchRound": "Dikarata tse pedi",
+  "versusTextCardMatchTap": "DI A TSHWANA!",
+  "versusTextCardRank": "boleng",
+  "versusTextCell": "Lebokoso",
+  "versusTextClockPass": "Naya mogala",
+  "versusTextClockRunning": "Nako e fitlhilwe. Emisa selekanyanako gaufi thata le metsotswana e le metlhano.",
+  "versusTextClockStart": "Simolola selekanyanako",
+  "versusTextClockStop": "EMISA!",
+  "versusTextClockTarget": "Mokgele: 5.000 s",
+  "versusTextClover": "letlhare la clover",
+  "versusTextCoin": "ledinyana la tshipi",
+  "versusTextCrown": "serwalo sa bogosi",
+  "versusTextDanceDuel": "Kgaisano ya go bina",
+  "versusTextDanceDuelInfo": "Binang ka bobedi metsotswana e le 20 ka pina kgotsa morethetho o o tlhophilweng ke setlhopha. Ba bangwe botlhe ba tlhopha mofenyi.",
+  "versusTextDiamond": "taemane",
+  "versusTextDiceDuel": "Kgaisano ya mataese",
+  "versusTextDiceDuelInfo": "Motshameki mongwe le mongwe o latlhela letaese le le lengwe. Palo e e kwa godimo e a fenya; dipalo tse di tshwanang di dira gore lo lekane.",
+  "versusTextDiceRoll": "Latlhela letaese",
+  "versusTextDraw": "Lo a lekana!",
+  "versusTextEmptyCell": "lo lolea",
+  "versusTextFaceDown": "se bo lebile kwa tlase",
+  "versusTextFashionShow": "Kgaisano ya go tsamaya ka setaele",
+  "versusTextFashionShowInfo": "Tsamayang ka bongwe ka setaele se sentsha sa lona. Mongwe le mongwe o na le metsotswana e e sa feteng 20. Setlhopha se boutela yo o tsamaileng botoka.",
+  "versusTextFlexibilityDuel": "Kgaisano ya go nanabela",
+  "versusTextFlexibilityDuelInfo": "Emang lo sa obega mangole mme lo leke go ama menwana ya maoto. Yo o fitlhang kgakala thata a sa obega mangole o a fenya. Lo se ka lwa pateletsa mmele go ikotlola.",
+  "versusTextFloorRaceDuel": "Lobelo mo bodilong",
+  "versusTextFloorRaceDuelInfo": "Mo bodilong jo bo sa tlalang dilo e bile bo babalesegile, namalalang ka bobedi maoto a kopane le mabogo a le mo matlhakoreng a mmele. Gaisanang go ya kwa moleng wa bofelo o lo dumalaneng ka one o o gaufi lo sa eme. Emang fa lo sa ikutlwe sentle.",
+  "versusTextHeart": "pelo",
+  "versusTextHigher": "Kwa godimo",
+  "versusTextHigherContinue": "Karata e e latelang",
+  "versusTextHigherCorrect": "Go siame!",
+  "versusTextHigherLower": "Kwa godimo kgotsa kwa tlase",
+  "versusTextHigherLowerInfo": "Fetisanang mogala ka bongwe. Motshameki mongwe le mongwe o fopholetsa gore karata e e latelang e tla nna ya boleng jo bo kwa godimo kgotsa jo bo kwa tlase, makgetlho a le matlhano. Ace ke karata e e kwa godimo thata; yo o fopholetsang sentle makgetlho a mantsi o a fenya.",
+  "versusTextHigherPass": "Naya mogala",
+  "versusTextHigherProgress": "Ponelopele",
+  "versusTextHigherReady": "Bontsha karata ya me",
+  "versusTextHigherWrong": "Ga o a nepisa!",
+  "versusTextHighFive": "Kgaisano ya lebelo la diatla",
+  "versusTextHighFiveInfo": "Otlolang diatla tsa lona. Motshameki mongwe le mongwe o leka gararo go ama seatla sa moganetsi pele a se busetsa morago. Fetolang dikarolo morago ga teko nngwe le nngwe.",
+  "versusTextJokeDuel": "Kgaisano ya metlae e e sa tshegise",
+  "versusTextJokeDuelInfo": "Anelang metlae e e bosula ka bongwe lo sa tshege. Yo o tshegang pele o a latlhegelwa. Fa go se ope yo o tshegang, setlhopha se tlhopha motlae o o tshegisang go feta.",
+  "versusTextLightFalseStart": "Go simolola pele ga nako",
+  "versusTextLightFinished": "Go fedile",
+  "versusTextLightNoReaction": "Ga go karabelo",
+  "versusTextLightNow": "TSAMAYA!",
+  "versusTextLightPress": "TOBETSA!",
+  "versusTextLightWait": "EMA",
+  "versusTextLower": "Kwa tlase",
+  "versusTextMatched": "para e bonwe",
+  "versusTextMemory": "Segopotso",
+  "versusTextMemoryInfo": "Batlang dipara tse di tshwanang. Fa o bona para, o tshameka gape.",
+  "versusTextObjectFlirtDuel": "Kgaisano ya go kgatlha dilo",
+  "versusTextObjectFlirtDuelInfo": "Motshameki mongwe le mongwe o bolelela selo se se sa tsheleng, jaaka lebone kgotsa mosamo, mafoko a a monate a go se kgatlha ka tsela e e tshegisang. Setlhopha se boutela yo o dirileng se se tshegisang go feta.",
+  "versusTextOddsEvens": "Dipalo tse di kgaogang ka 2 kgotsa tse di sa kgaogang ka 2",
+  "versusTextOddsEvensInfo": "Tlhophang dipalo tse di kgaogang ka 2 kgotsa tse di sa kgaogang ka 2, mme lo bontshe menwana e le 0 go ya go 5 mongwe le mongwe ka nako e le nngwe. Di kopanyeng go bona mofenyi.",
+  "versusTextParanormalStoryDuel": "Dikgang tsa ditiragalo tse di gakgamatsang",
+  "versusTextParanormalStoryDuelInfo": "Mongwe le mongwe o anela kgang ya gagwe e e gakgamatsang thata ya tiragalo e e sa tlhaloganyesegeng kgotsa e e masaitseweng. Setlhopha se boutela kgang e e kgatlhang thata.",
+  "versusTextPerfectTimer": "Selekanyanako se se nepileng",
+  "versusTextPerfectTimerInfo": "Motshameki mongwe le mongwe o tshwanetse go emisa selekanyanako se se fitlhilweng ka sephiri, gaufi thata le metsotswana e le 5.000. Fetisanang mogala fa lo refosana. Yo o atamelang thata o a fenya.",
+  "versusTextPoker": "Poker ya dikarata tse 5",
+  "versusTextPokerDraw": "Tlhomamisa dikarata tsa gago",
+  "versusTextPokerIntro": "Motshameki mongwe le mongwe o amogela dikarata tse tlhano mme a ka emisetsa tse di sa feteng tharo. Dikarata tse di siameng go feta di a fenya. Fetisanang mogala fa lo refosana.",
+  "versusTextPokerPass": "Naya motshameki yo leina la gagwe le tswang mogala. Ke ene fela yo o tshwanetseng go senola dikarata tsa gagwe.",
+  "versusTextPokerReveal": "Senola dikarata tsa me",
+  "versusTextPokerSelection": "Tlhopha dikarata tse di sa feteng tharo go di emisetsa, kgotsa boloka tsotlhe tse tlhano.",
+  "versusTextPong": "Pong ya bogologolo",
+  "versusTextPongField": "Pong e e emeng ka boleele. Suthisa thobane e e kwa godimo kgotsa e e kwa tlase o e rapamisa.",
+  "versusTextPongInfo": "Motshameki mongwe le mongwe o laola thobane kwa bofelong jwa gagwe jwa mogala. Yo o bonang maduo a le 3 pele o a fenya.",
+  "versusTextPrecision": "Nepo",
+  "versusTextPrecisionAttempt": "Teko",
+  "versusTextPrecisionInfo": "Batshameki ka bobedi ba emisa letshwao la bona le le tsamayang gaufi thata le bogare. Lo na le diteko di le 3 mongwe le mongwe le metsotswana e le 15 ka palogotlhe. Teko nngwe le nngwe e bona go fitlha go maduo a le 100; palogotlhe e e kwa godimo e a fenya.",
+  "versusTextPrecisionLast": "Teko ya bofelo",
+  "versusTextPrecisionPoints": "maduo",
+  "versusTextPrecisionStop": "EMISA!",
+  "versusTextPrecisionTarget": "Emisa letshwao le le tsamayang mo bogareng",
+  "versusTextPushUpDuel": "Kgaisano ya go ikgarameletsa godimo ka mabogo",
+  "versusTextPushUpDuelInfo": "Lo le babedi, dirang boikatiso jwa go ikgarameletsa kwa godimo le kwa tlase ka mabogo, lo bolokile mmele o tlhamaletse, makgetlho a mantsi ka fa lo ka kgonang ka teng mo metsotswaneng e le 20. Balang fela makgetlho a a dirilweng sentle ka botlalo; yo o dirileng makgetlho a mantsi o a fenya. Emang fa lo utlwa botlhoko.",
+  "versusTextRockPaper": "Leje, pampiri, dikere",
+  "versusTextRockPaperInfo": "Fa lo bala go fitlha go tharo, bontshang ka bobedi leje, pampiri kgotsa dikere. Yo o fenyang gabedi mo go gararo o a fenya.",
+  "versusTextSpade": "pika",
+  "versusTextSquatDuel": "Kgaisano ya go khubama le go tlhatloga",
+  "versusTextSquatDuelInfo": "Dirang boikatiso jwa go khubama le go tlhatloga ka taolo, ka fa lo ka kgonang ka teng mo metsotswaneng e le 20. Balang fela jo bo dirilweng sentle ka botlalo; yo o dirileng jo bontsi o a fenya. Emang fa lo utlwa botlhoko.",
+  "versusTextStaring": "Kgaisano ya go lebalebana",
+  "versusTextStaringInfo": "Lebalebanang mo matlhong. Yo o ponyang kgotsa a tshegang pele o a latlhegelwa.",
+  "versusTextStart": "Simolola",
+  "versusTextTap": "TOBETSA!",
+  "versusTextTapRace": "Kgaisano ya go tobetsa ka bonako",
+  "versusTextTapRaceInfo": "Motshameki mongwe le mongwe o tobetsa konopo ya gagwe ka bonako jo a ka bo kgonang mo metsotswaneng e le 10. Yo o bonang maduo a mantsi o a fenya.",
+  "versusTextThumbWar": "Ntwa ya menwana e megolo ya diatla",
+  "versusTextThumbWarInfo": "Tshwaranang ka diatla mme lo leke go tshwara monwana o mogolo wa moganetsi o sa tshikinyege metsotswana e le meraro.",
+  "versusTextTicTacToe": "Tse tharo mo moleng",
+  "versusTextTicTacToeInfo": "Tshamekang ka bongwe. Yo o bayang matshwao a mararo mo moleng o a fenya.",
+  "versusTextTrafficLight": "Mabone a pharakano",
+  "versusTextTrafficLightInfo": "Letang go fitlha lebone le nna le letala, mme mongwe le mongwe a tobetse konopo ya gagwe. Fa o tobetsa le le khibidu, o simolotse pele ga nako mme o a latlhegelwa. Yo o tsibogang ka bonako thata o a fenya.",
+  "versusTextTurn": "Nako ya go tshameka:",
+  "versusTextTwerkDuel": "Kgaisano ya twerk",
+  "versusTextTwerkDuelInfo": "Batshameki ka bobedi ba bina twerk ka nakwana. Setlhopha se boutela yo o binileng ka setaele se se kgethegileng go feta; go tsaya karolo ga go patelediwe.",
+  "versusTextVersus": "Tlhabano",
+  "versusTextVs": "KGATLHANONG",
+  "versusTextWanted": "Batlwa",
+  "versusTextWantedFind": "Batla",
+  "versusTextWantedInfo": "Batla matshwao a le 3 a a tshwanang le letshwao le o le batlang mo ditshwantshong di le 35 tse di tsamayang mo lefelong la gago. Yo o a bonang otlhe a le 3 pele o a fenya. Morago ga metsotswana e le 20 yo o nang le maduo a mantsi o a fenya; fa a lekana, lo a lekana.",
+  "versusTextWins": "o a fenya!",
+  "volumeTooltip": "Bogodimo jwa modumo",
+  "wait": "Ema...",
+  "webLoadGamesFailed": "Metshameko ga e a kgona go bulwa. Sekaseka kgolagano ya gago.",
+  "whatDoYouPreferUpper": "O KA RATA EFE?",
+  "yoNuncaUpper": "GA KE ISE KE...",
+  "rewardShop_reorderPlayers": "Fetola thulaganyo ya batshameki",
+  "rewardShop_statistics": "Dipalopalo tsa motshameko",
+  "rewardShop_bottleGame": "Dikolosa lebotlolo",
+  "rewardShop_playTime": "Nako ya go tshameka",
+  "rewardShop_features": "Ditiro tsa sedirisiwa",
+  "gameStats_progress": "Kgatelopele ya motshameko",
+  "gameStats_activity": "Ke tshamekile go le kana kang?",
+  "gameStats_time": "Nako",
+  "gameStats_totalTime": "Nako yotlhe",
+  "gameStats_prompts": "Dipolelo",
+  "gameStats_gamesAndSpins": "Metshameko le go dikolosa",
+  "gameStats_boardSpaces": "Mabokoso a boto",
+  "gameStats_group": "Setlhopha sa me",
+  "gameStats_groupSize": "Bogolo jwa setlhopha",
+  "gameStats_groupPlayers": "O tshameka le mang?",
+  "gameStats_averagePlayers": "Palo ya batshameki ka palogare",
+  "gameStats_noData": "Ga go ise go nne le tshedimosetso",
+  "gameStats_versusDraws": "Ditlhopho tsa Tlhabano ka lotho",
+  "gameStats_versusMatches": "Metshameko ka mofuta wa Tlhabano",
+  "gameStats_trackingNotice": "Dipalelo tse disha di kwalwa go simolola mo ntšhafatsong eno.",
+  "gameStats_spins": "Go dikolosa",
+  "rouletteModeForFun": "Go itumela"
+}

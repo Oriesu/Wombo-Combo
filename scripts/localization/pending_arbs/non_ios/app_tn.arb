@@ -1,0 +1,73 @@
+{
+  "@@locale": "tn",
+  "achievementDescription_wombo_combo_bottoms_up": "Sibolola dipolelo tsotlhe tsa go nwa.",
+  "achievementDescription_wombo_combo_rulebook": "Sibolola melao yotlhe.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: A re nweng!",
+  "achievementTitle_wombo_combo_rulebook": "Buka ya melao ya Wombo Combo",
+  "boardModeNormal": "Tlwaelo",
+  "boardModeWithAlcohol": "Ka bojalwa",
+  "cellRuleTitle": "Molao",
+  "cheers": "A re nweng! 🍻",
+  "communistRoundContent": "POTOLOGO YA BOKOMONISI ☭, fa motshameki a le mongwe a tshwanetse go nwa, botlhe ba a nwa",
+  "communistRoundTitle": "POTOLOGO YA BOKOMONISI!",
+  "drinkActionTitle": "Nwa!",
+  "drinkForEachMissing": "Nwa gangwe mo go sengwe le sengwe se se go tlhaelang",
+  "drinkingRules": "Melao ya go nwa",
+  "drinksHidalgos": "{count, plural, =1{NWA GALASE E LE 1} other{NWA DIGALASE DI LE {count}}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{NWA GANGWE (1)} other{NWA MAKGETLHO A LE {count}}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Nwa!",
+  "everyoneDrinks": "Botlhe ba a nwa!",
+  "everyoneFinishesDrink": "Mongwe le mongwe o fetsa senô sa gagwe!",
+  "frikiQuestionPenalty": "Mongwe le mongwe yo o sa itseng karabo kgotsa yo o ipoeletsang karabo e e setseng e builwe o fetsa senô sa gagwe",
+  "hidalgoCount": "{count, plural, =1{galase e le 1} other{digalase di le {count}}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "Setlhopha se se latlhegetsweng se a nwa",
+  "preferenceExplanation": "Botlhe ba araba; ba ba mmalwa ba ba tlhophileng karabo e le nngwe ba a nwa",
+  "selectedPlayerDrinks": "Motshameki yo o tlhophilweng o a nwa",
+  "sipCount": "{count, plural, =1{go nwa gangwe (1)} other{go nwa makgetlho a le {count}}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "Ba ba kileng ba se dira kgotsa ba se diretsweng ba a nwa! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{O FENYA GALASE E LE 1 GO E ABELA BA BANGWE} other{O FENYA DIGALASE DI LE {count} GO DI ABELA BA BANGWE}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{O FENYA GO NWA GANGWE (1) GO GO ABELA BA BANGWE} other{O FENYA GO NWA MAKGETLHO A LE {count} GO GO ABELA BA BANGWE}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rouletteModeShots": "Digalase tse dinnye tsa bojalwa"
+}

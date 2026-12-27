@@ -1,0 +1,73 @@
+{
+  "@@locale": "ss",
+  "achievementDescription_wombo_combo_bottoms_up": "Tfola yonkhe imisho yekunatsa.",
+  "achievementDescription_wombo_combo_rulebook": "Tfola yonkhe imitsetfo.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Natsa ucedze!",
+  "achievementTitle_wombo_combo_rulebook": "Imitsetfo ye-Wombo Combo",
+  "boardModeNormal": "Lokuvamile",
+  "boardModeWithAlcohol": "Ngetjwala",
+  "cellRuleTitle": "Umtsetfo",
+  "cheers": "Impilo! 🍻",
+  "communistRoundContent": "UMJIKELETO WEMAKHOMANISI ☭, uma umdlali munye kufanele anatse, bonkhe bayanatsa",
+  "communistRoundTitle": "UMJIKELETO WEMAKHOMANISI!",
+  "drinkActionTitle": "Natsa!",
+  "drinkForEachMissing": "Natsa ngakunye longakukhulumanga",
+  "drinkingRules": "Imitsetfo yekunatsa",
+  "drinksHidalgos": "{count, plural, =1{NATSA INGILAZI YINYE} other{NATSA TINGILAZI LETINGU-{count}}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{NATSA KANCANE KANYE} other{NATSA KANCANE TIKHATSI LETINGU-{count}}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Natsa!",
+  "everyoneDrinks": "Bonkhe bayanatsa!",
+  "everyoneFinishesDrink": "Bonkhe bacedza tinatselo tabo!",
+  "frikiQuestionPenalty": "Lowehluleka kucabanga ngemphendvulo noma lophindza leyashiwo ucedza sinatselo sakhe",
+  "hidalgoCount": "{count, plural, =1{ingilazi yinye} other{tingilazi letingu-{count}}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "Licembu lelehluliwe liyanatsa",
+  "preferenceExplanation": "Bonkhe bayaphendvula; licembu lelinemalunga lambalwa liyanatsa",
+  "selectedPlayerDrinks": "Umdlali lokhetsiwe uyanatsa",
+  "sipCount": "{count, plural, =1{kunatsa kancane kanye} other{kunatsa kancane tikhatsi letingu-{count}}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "Labakwentile noma labentelwe kona bayanatsa! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{UWINA INGILAZI YINYE YEKWABELA LABANYE} other{UWINA TINGILAZI LETINGU-{count} TEKWABELA LABANYE}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{UWINA KUNATSA KANCANE KANYE LOKWABELA LABANYE} other{UWINA KUNATSA KANCANE TIKHATSI LETINGU-{count} TEKWABELA LABANYE}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rouletteModeShots": "Ema-shot"
+}

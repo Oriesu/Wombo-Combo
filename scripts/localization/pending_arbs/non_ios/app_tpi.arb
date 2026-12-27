@@ -1,0 +1,73 @@
+{
+  "@@locale": "tpi",
+  "achievementDescription_wombo_combo_bottoms_up": "Painim olgeta tok pilai bilong dring.",
+  "achievementDescription_wombo_combo_rulebook": "Painim olgeta lo.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Pinisim dring",
+  "achievementTitle_wombo_combo_rulebook": "Buk bilong ol lo bilong Wombo Combo",
+  "boardModeNormal": "Nating",
+  "boardModeWithAlcohol": "Wantaim alkohol",
+  "cellRuleTitle": "Lo",
+  "cheers": "Yumi dring! 🍻",
+  "communistRoundContent": "RAUN BILONG KOMUNIS ☭, sapos wanpela man i mas dring, olgeta i dring",
+  "communistRoundTitle": "RAUN BILONG KOMUNIS!",
+  "drinkActionTitle": "Dring!",
+  "drinkForEachMissing": "Dring wanpela taim long wan wan samting yu lusim",
+  "drinkingRules": "Ol lo bilong dring",
+  "drinksHidalgos": "{count, plural, =1{DRING 1 GLAS} other{DRING {count} GLAS}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{DRING 1 LIKLIK DRING} other{DRING {count} LIKLIK DRING}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Dring!",
+  "everyoneDrinks": "Olgeta i dring!",
+  "everyoneFinishesDrink": "Olgeta i pinisim dring bilong ol!",
+  "frikiQuestionPenalty": "Husat i no inap tingim wanpela o i kolim samting ol i kolim pinis, em i pinisim dring bilong em",
+  "hidalgoCount": "{count, plural, =1{1 glas} other{{count} glas}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "Tim i lus i dring",
+  "preferenceExplanation": "Olgeta i bekim. Grup i gat liklik namba bilong manmeri i mas dring.",
+  "selectedPlayerDrinks": "Man ol i makim i dring",
+  "sipCount": "{count, plural, =1{1 liklik dring} other{{count} liklik dring}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "Ol manmeri i bin mekim dispela o narapela i bin mekim long ol, ol i dring! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{WINIM 1 GLAS BILONG GIVIM LONG NARAPELA} other{WINIM {count} GLAS BILONG GIVIM LONG OL ARAPELA}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{WINIM 1 LIKLIK DRING BILONG GIVIM LONG NARAPELA} other{WINIM {count} LIKLIK DRING BILONG GIVIM LONG OL ARAPELA}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rouletteModeShots": "Ol liklik glas alkohol"
+}

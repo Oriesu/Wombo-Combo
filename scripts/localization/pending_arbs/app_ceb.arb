@@ -1,0 +1,589 @@
+{
+  "@@locale": "ceb",
+  "achievementDescription_christmas_list_switch": "Ibalhin ang usa ka magdudula tali sa lista ni Santa sa buotan ug badlongon panahon sa Pasko.",
+  "achievementDescription_countdown_100": "Diskobreha ang 100 ka mga pahayag sa 3, 2, 1...!",
+  "achievementDescription_countdown_300": "Diskobreha ang 300 ka mga pahayag sa 3, 2, 1...!",
+  "achievementDescription_countdown_all": "Diskobreha ang tanang pahayag sa 3, 2, 1...!",
+  "achievementDescription_daredevil_100": "Diskobreha ang 100 ka hagit.",
+  "achievementDescription_daredevil_all": "Diskobreha ang tanang hagit.",
+  "achievementDescription_easter_eggs": "Pangitaa ang tanang pito ka gitagong itlog panahon sa Pasko sa Pagkabanhaw.",
+  "achievementDescription_filthy_rich": "Tigoma ang 1,000 ka puntos sa usa ka higayon.",
+  "achievementDescription_generic_321_played": "Dulaa ang 3, 2, 1...!",
+  "achievementDescription_generic_all_played": "Sulayi ang tanang matang sa dula.",
+  "achievementDescription_generic_impostor_played": "Dulaa ang Impostor kausa.",
+  "achievementDescription_generic_most_likely_played": "Dulaa ang Kinsa ang labing lagmit?",
+  "achievementDescription_generic_never_played": "Dulaa ang Wala Pa Gyod Ko.",
+  "achievementDescription_generic_teams_played": "Dulaa ang Mga Hagit sa Grupo.",
+  "achievementDescription_generic_terrible_played": "Dulaa ang Makalilisang nga mga Desisyon.",
+  "achievementDescription_generic_truth_dare_played": "Dulaa ang Kamatuoran o Hagit.",
+  "achievementDescription_generic_versus_played": "Dulaa ang Versus kausa.",
+  "achievementDescription_halloween_jokers": "Ipakita ang upat ka joker sa Halloween gikan sa duha ka dek sa baraha.",
+  "achievementDescription_horse_race_four_suits": "Daoga gamit ang matag usa sa upat ka klase sa baraha.",
+  "achievementDescription_horse_race_played": "Sugdi ang lumba sa kabayo.",
+  "achievementDescription_impostor_100": "Diskobreha ang 100 ka lainlaing pulong sa mga sibilyan sa Impostor.",
+  "achievementDescription_impostor_all": "Diskobreha ang tanang pulong sa mga sibilyan sa Impostor.",
+  "achievementDescription_impostor_role_master": "Daog sa Impostor isip sibilyan, impostor ug tinagong espiya gamit ang mao rang magdudula.",
+  "achievementDescription_minigame_explorer": "Dulaa ang tanang gagmayng dula sa galeriya.",
+  "achievementDescription_most_likely_legend": "Diskobreha ang tanang pahayag sa Kinsa ang labing lagmit?",
+  "achievementDescription_never_100": "Diskobreha ang 100 ka pahayag sa Wala Pa Gyod Ko.",
+  "achievementDescription_never_300": "Diskobreha ang 300 ka pahayag sa Wala Pa Gyod Ko.",
+  "achievementDescription_never_500": "Diskobreha ang 500 ka pahayag sa Wala Pa Gyod Ko.",
+  "achievementDescription_never_all": "Diskobreha ang tanang pahayag sa Wala Pa Gyod Ko.",
+  "achievementDescription_roulette_master_of_gambling": "Daoga ang pusta sa sero sa ruleta.",
+  "achievementDescription_roulette_place_your_bets": "Dulaa ang ruleta kausa.",
+  "achievementDescription_team_challenge_champion": "Diskobreha ang tanang hagit sa grupo.",
+  "achievementDescription_terrible_decisions_expert": "Diskobreha ang tanang makalilisang nga desisyon.",
+  "achievementDescription_truth_seeker": "Diskobreha ang tanang kamatuoran.",
+  "achievementDescription_wombo_combo_champion": "Humana ang usa ka duwa sa Wombo Combo.",
+  "achievementDescription_wombo_combo_geek": "Diskobreha ang tanang pangutana sa mga nerd.",
+  "achievementEasterEgg": "Gitagong itlog sa Pasko sa Pagkabanhaw",
+  "achievementsCount": "{completed} sa {total} ang naablihan",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "achievementsLoadError": "Dili ma-load ang progreso.",
+  "achievementsLocked": "Wala pa maablihi",
+  "achievementsPlayUnavailable": "Dili magamit ang Google Play Games. Makita nimo dinhi ang imong mga kalampusan.",
+  "achievementsRefreshProgress": "I-update ang progreso",
+  "achievementsTitle": "Mga kalampusan",
+  "achievementsUnlocked": "Naablihan na",
+  "achievementTitle_christmas_list_switch": "Pasko: Buotan o Badlongon?",
+  "achievementTitle_countdown_100": "3, 2, 1...!: Bag-ohan",
+  "achievementTitle_countdown_300": "3, 2, 1...!: Eksperto",
+  "achievementTitle_countdown_all": "3, 2, 1...!: Leyenda",
+  "achievementTitle_daredevil_100": "Kamatuoran o Hagit: Maisogon",
+  "achievementTitle_daredevil_all": "Kamatuoran o Hagit: Maisogon II",
+  "achievementTitle_easter_eggs": "Pasko sa Pagkabanhaw: Tigpangitag Itlog",
+  "achievementTitle_filthy_rich": "Dato kaayo",
+  "achievementTitle_generic_321_played": "3, 2, 1...!: Nagsugod na ang Ihap Paatras",
+  "achievementTitle_generic_all_played": "Tigsulay sa mga Dula sa Salosalo",
+  "achievementTitle_generic_impostor_played": "Impostor: Gidudahan",
+  "achievementTitle_generic_most_likely_played": "Kinsa ang labing lagmit?: Unang Pagpili",
+  "achievementTitle_generic_never_played": "Wala Pa Gyod Ko: Unang Hugna",
+  "achievementTitle_generic_teams_played": "Mga Hagit sa Grupo: Maayong Kauban",
+  "achievementTitle_generic_terrible_played": "Makalilisang nga mga Desisyon: Lisod nga Pagpili",
+  "achievementTitle_generic_truth_dare_played": "Kamatuoran o Hagit: Imo Nang Turno",
+  "achievementTitle_generic_versus_played": "Versus: Unang Duelo",
+  "achievementTitle_halloween_jokers": "Ang Upat ka Joker sa Apokalipsis",
+  "achievementTitle_horse_race_four_suits": "Lumba sa Kabayo: Upat ka Klase sa Baraha",
+  "achievementTitle_horse_race_played": "Lumba sa Kabayo: Sugod",
+  "achievementTitle_impostor_100": "Impostor: Hawod sa Pagpangilad",
+  "achievementTitle_impostor_all": "Impostor: Leyenda",
+  "achievementTitle_impostor_role_master": "Hawod sa Tanang Papel",
+  "achievementTitle_minigame_explorer": "Tigsulay sa Gagmayng Dula",
+  "achievementTitle_most_likely_legend": "Leyenda sa Kinsa ang Labing Lagmit?",
+  "achievementTitle_never_100": "Wala Pa Gyod Ko: Bag-ohan",
+  "achievementTitle_never_300": "Wala Pa Gyod Ko: Kanunayng Magdudula",
+  "achievementTitle_never_500": "Wala Pa Gyod Ko: Eksperto",
+  "achievementTitle_never_all": "Wala Pa Gyod Ko: Leyenda",
+  "achievementTitle_roulette_master_of_gambling": "Ruleta: Hawod sa Pagsugal",
+  "achievementTitle_roulette_place_your_bets": "Ruleta: Ipusta na!",
+  "achievementTitle_team_challenge_champion": "Kampiyon sa Mga Hagit sa Grupo",
+  "achievementTitle_terrible_decisions_expert": "Eksperto sa Makalilisang nga mga Desisyon",
+  "achievementTitle_truth_seeker": "Kamatuoran o Hagit: Tigpangita sa Kamatuoran",
+  "achievementTitle_wombo_combo_champion": "Kampiyon sa Wombo Combo",
+  "achievementTitle_wombo_combo_geek": "Nerd sa Wombo Combo",
+  "add": "Idugang",
+  "addNamesHint": "Idugang ang mga ngalan",
+  "addNamesUnlockModes": "Pagdugang og mga magdudula aron maablihan ang dugang nga mga matang sa dula, hagit ug pangutana",
+  "adultWarning": "Kini nga app adunay mga temang panghamtong ug mga hisgot bahin sa alkohol. Para ra kini sa mga hamtong",
+  "appearanceApply": "Ipatuman",
+  "appearanceBlue": "Asul",
+  "appearanceButton": "Buton {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "appearanceDarkMode": "Itom nga tema",
+  "appearanceEventInterface": "Tema sa okasyon",
+  "appearanceGreen": "Berde",
+  "appearanceInvalidColor": "Dili tugotan ang puti ug itom.",
+  "appearanceLightColor": "Kolor sa hayag nga tema",
+  "appearanceNormalOnly": "Para kini sa normal nga tema; dili mausab ang kolor sa mga okasyon.",
+  "appearanceRed": "Pula",
+  "appearanceTitle": "Panagway",
+  "appStartupFailed": "Dili masugdan ang Wombo Combo.\n{error}",
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "back": "Balik",
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "betOnWinningHorse": "Pusta sa kabayo nga sa inyong hunahuna modaog",
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "blueTeam": "Asul nga Grupo",
+  "bugReportAdditionalInfoHint": "Unsay nahitabo? Unsay imong gipaabot nga mahitabo?",
+  "bugReportAdditionalInfoLabel": "Dugang impormasyon",
+  "bugReportCategoryFunctionality": "Pag-andar sa app",
+  "bugReportCategoryOther": "Uban pa",
+  "bugReportCategoryTranslation": "Hubad",
+  "bugReportDiagnosticsNote": "Awtomatikong iapil ang teknikal nga datos sa kasamtangang screen. Dili iapil ang ngalan sa mga magdudula.",
+  "bugReportSend": "Ipadala ang report",
+  "bugReportSendFailed": "Dili mapadala ang report",
+  "bugReportSendFailedCopied": "Napakyas ang pagpadala. Gikopya ang report sa clipboard.",
+  "bugReportSending": "Nagpadala…",
+  "bugReportSent": "Malampusong napadala ang report",
+  "bugReportTitle": "Ireport ang sayop",
+  "bugReportTypeLabel": "Matang sa sayop",
+  "cellChallengeTitle": "Hagit",
+  "cellGeekQuestionTitle": "Pangutana sa Nerd",
+  "cellLabel": "Kahon:",
+  "cellNumber": "Kahon {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "Awtomatikong ma-save ang mga kausaban",
+  "choose": "Pilia:",
+  "christmasGoodTeam": "Buotan nga mga bata",
+  "christmasNaughtyTeam": "Badlongon nga mga bata",
+  "congratulations": "Pahalipay!",
+  "continueButton": "Padayon",
+  "currentPlayers": "Kasamtangang mga Magdudula ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dareUpper": "HAGIT",
+  "deck": "Dek sa Baraha",
+  "deckCards": "{count, plural, =0{0 ka baraha} =1{1 ka baraha} other{{count} ka baraha}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "discards": "Mga Gilabay nga Baraha",
+  "drawCard": "Kuha og Baraha",
+  "duplicateName": "Naa na kining ngalana",
+  "empty": "Walay sulod",
+  "enterName": "Palihog og sulod ug ngalan",
+  "everyoneWins": "Daog ang tanan!",
+  "firstPlayer": "Unang Magdudula",
+  "fortuneWheel": "Ruleta sa Suwerte",
+  "game321Drink": "3, 2, 1...!",
+  "gameBoardNotConfigured": "Sayop: Wala pa ma-set up ang dulaanan",
+  "gameDrinkRoulette": "Ruleta",
+  "gameHorseRace": "Lumba sa Kabayo",
+  "gameImpostor": "Impostor",
+  "gameMostLikely": "Kinsa ang labing lagmit?",
+  "gameTerribleDecisions": "Makalilisang nga mga Desisyon",
+  "gameTruthDare": "Kamatuoran o Hagit",
+  "gameWomboCombo": "Wombo Combo",
+  "gameYoNunca": "Wala Pa Gyod Ko",
+  "homeWidgetFirstLaunch": "Ablihi ang app kausa aron mapaandar ang widget",
+  "horseRaceProgressA11y": "{suit}: yugto {position} sa {total}",
+  "@horseRaceProgressA11y": {
+    "placeholders": {
+      "suit": {
+        "type": "String"
+      },
+      "position": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextAllImpostorsFound": "Nakaplagan ang tanang impostor!",
+  "impostorTextAtLeastThree": "Kinahanglan og labing menos 3 ka magdudula.",
+  "impostorTextBeginDiscussion": "Sugdi ang diskusyon",
+  "impostorTextChooseElimination": "Pilia kon kinsa ang papahawaon. Dili nimo puwedeng botohan ang imong kaugalingon.",
+  "impostorTextConfirmVote": "Kompirmaha ang boto",
+  "impostorTextDescribeWords": "Ihulagway ang mga pulong nga dili diretsong isulti kini. Ilha kon kinsa ang nagpakaaron-ingnon.",
+  "impostorTextEliminatedPlayer": "Gipapahawa nga magdudula",
+  "impostorTextEveryonesRoles": "Mga papel sa tanan",
+  "impostorTextFinishRevealRoles": "Taposa ug ipakita ang mga papel",
+  "impostorTextFirstToSpeak": "Unang mosulti",
+  "impostorTextGameOver": "Human na ang dula",
+  "impostorTextHideCard": "Tagoa ang baraha",
+  "impostorTextImpostor": "Impostor",
+  "impostorTextImpostorCard": "Ikaw ang impostor. Ayaw pagpaila!",
+  "@impostorTextImpostorCard": {
+    "description": "Social deduction / bluffing game: the impostor must avoid being recognized by other players. 'Blend in' means act inconspicuously, not physically mix substances."
+  },
+  "impostorTextImpostorCounter": "Mga impostor (walay pulong)",
+  "impostorTextImpostorsWin": "Ang mga impostor pareha o mas daghan pa kaysa nahibiling mga magdudula.",
+  "impostorTextKeyWords": "Mga mahinungdanong pulong",
+  "impostorTextKeyWordsInfo": "Labing daghan usa ka mahinungdanong pulong matag duha ka ordinaryong sibilyan (kutob sa tulo). Ipang-apod-apod ang mga pulong: usa ra ka baraha matag magdudula.",
+  "impostorTextManualVotingInfo": "Pag-uyon mo unsaon pagboto. Dili irekord sa app ang inyong mga boto.",
+  "impostorTextMultipleRounds": "Daghang hugna sa pagboto",
+  "impostorTextMultipleRoundsInfo": "Balika hangtod mailhan ang tanang impostor o mapareho ang ilang gidaghanon sa ubang nahibiling magdudula.",
+  "impostorTextNewGame": "Bag-ong dula",
+  "impostorTextNextPlayer": "Sunod nga magdudula",
+  "impostorTextNextRound": "Sunod nga hugna",
+  "impostorTextPassTo": "Ipasa kang",
+  "impostorTextPassVoter": "Ipasa ang gadyet sa moboto. Dili dapat makita sa uban ang iyang gipili.",
+  "impostorTextPlayerCount": "{count} ka magdudula",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRegular": "Ordinaryo",
+  "impostorTextRevealCard": "Ipakita ang baraha",
+  "impostorTextRoleLimits": "Mga impostor: ubos gyod sa katunga. Mga impostor ug tinagong espiya kung iusa: kutob sa katunga sa mga magdudula.",
+  "impostorTextRoleValue": "Papel: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextRoundNumber": "Hugna {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextSecretCard": "Ang imong sekretong baraha",
+  "impostorTextSecretVoting": "Sekretong pagboto",
+  "impostorTextSecretVotingInfo": "Ang matag magdudula moboto nga tinago.",
+  "impostorTextSeeFinalResult": "Tan-awa ang kataposang resulta",
+  "impostorTextSetUpGame": "I-set up ang dula",
+  "impostorTextShowCandidates": "Ipakita ang mga kandidato",
+  "impostorTextStartError": "Wala masugdi ang dula. Susiha ang settings.",
+  "impostorTextStartGame": "Sugdi ang dula",
+  "impostorTextStartSecretVoting": "Sugdi ang sekretong pagboto",
+  "impostorTextTimeToGiveClues": "Panahon na sa paghatag og mga timailhan!",
+  "impostorTextUndercover": "Tinagong Espiya",
+  "impostorTextUndercoverCounter": "Mga tinagong espiya (susamang pulong)",
+  "impostorTextUndercoverInfo": "Lahi ang pulong nga makita sa tinagong espiya ug wala siya kahibalo sa iyang papel.",
+  "impostorTextVoteAgain": "Boto pag-usab",
+  "impostorTextVotesCount": "{count} ka boto",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingComplete": "Human na ang pagboto.",
+  "impostorTextVotingResults": "Mga resulta sa pagboto",
+  "impostorTextVotingTie": "Tabla: walay papahawaon.",
+  "lastPlayer": "Kataposang Magdudula",
+  "managePlayers": "Pagdumala sa mga Magdudula",
+  "managePlayersButton": "Dumalaa ang mga Magdudula",
+  "manageTeam": "Dumalaa ang grupo",
+  "mostLikelyUpper": "KINSA ANG LABING LAGMIT?",
+  "myBets": "Akong Mga Pusta:",
+  "nameTooLong": "Dili molapas sa 15 ka karakter ang ngalan",
+  "next": "Sunod",
+  "nextChallenge": "Sunod nga Hagit",
+  "nextPlayer": "Sunod nga Magdudula",
+  "noBetsYet": "Wala pay pusta",
+  "noChanges": "WALAY KAUSABAN",
+  "placeYourBets": "Ipusta na!",
+  "playAgain": "Dula Pag-usab",
+  "playerNameHint": "Ngalan sa magdudula",
+  "playersLabel": "Mga magdudula:",
+  "playersReady": "{count, plural, =1{1 ka magdudula ang andam} other{{count} ka magdudula ang andam}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playerWon": "Si {player} nakadaog sa dula",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "preferenceTitle": "Unsa may mas gusto nimo?",
+  "previous": "Miagi",
+  "privacyOptionsTooltip": "Mga kapilian sa pribasiya",
+  "raceAboutToStart": "Hapit nang magsugod ang lumba!",
+  "redTeam": "Pula nga Grupo",
+  "rewardShop_balance": "Balanse",
+  "rewardShop_billiards": "Bola sa bilyar",
+  "rewardShop_bowling": "Pin sa bowling",
+  "rewardShop_bunny": "Koneho sa Pasko sa Pagkabanhaw",
+  "rewardShop_buy": "Palita",
+  "rewardShop_can": "Lata sa soft drink",
+  "rewardShop_controller": "Kontroler sa dula",
+  "rewardShop_dart": "Dart",
+  "rewardShop_disco": "Bola sa disco",
+  "rewardShop_fortuneWheel": "Ruleta sa Suwerte",
+  "rewardShop_gift": "Santa Claus",
+  "rewardShop_glass": "Basong walay sulod",
+  "rewardShop_heel": "Sapatos nga taas og tikod",
+  "rewardShop_horse": "Kabayo",
+  "rewardShop_ice": "Kubikong yelo",
+  "rewardShop_images": "Mga icon sa magdudula",
+  "rewardShop_impostor": "Impostor",
+  "rewardShop_joker": "Joker",
+  "rewardShop_linkedPlayers": "Ikonektar ang mga magdudula",
+  "rewardShop_manualIcons": "Pilia ang mga icon sa magdudula",
+  "rewardShop_nextRefresh": "Bag-ohon human sa {time}",
+  "rewardShop_phone": "Telepono",
+  "rewardShop_pumpkin": "Kalabasa",
+  "rewardShop_soda": "Botelya sa soft drink",
+  "rewardShop_title": "Tindahan sa mga Ganti",
+  "rouletteBlack": "Itom",
+  "rouletteBlackUpper": "ITOM",
+  "rouletteColorResult": "Kolor: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "rouletteColumnOne": "Kolum 1",
+  "rouletteColumnThree": "Kolum 3",
+  "rouletteColumnTwo": "Kolum 2",
+  "rouletteEven": "Pares",
+  "rouletteEvenUpper": "PARES",
+  "rouletteFirstDozen": "Unang Dosena",
+  "rouletteGreen": "Berde",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteOdd": "Dili pares",
+  "rouletteOddUpper": "DILI PARES",
+  "roulettePayoutTwoToOne": "2 ngadto sa 1",
+  "rouletteRed": "Pula",
+  "rouletteRedUpper": "PULA",
+  "rouletteResult": "Resulta sa Ruleta",
+  "rouletteSecondDozen": "Ikaduhang Dosena",
+  "rouletteThirdDozen": "Ikatulong Dosena",
+  "secondsRemaining": "segundo ang nabilin",
+  "skipTimer": "Laktawi ang Orasan",
+  "spinRoulette": "Patuyoka ang Ruleta",
+  "startRace": "Sugdi ang lumba",
+  "startTimer": "Sugdi ang orasan",
+  "suitBastos": "Baston",
+  "suitCopas": "Kopa",
+  "suitEspadas": "Espada",
+  "suitOros": "Sensilyo",
+  "supportLicenses": "Bahin sa Wombo Combo",
+  "supportOnlineProjects": "Makatabang ka nga mapabiling online ang akong mga proyekto!",
+  "supportOpenLinkFailed": "Dili maablihan ang link.",
+  "supportOtherProjects": "Ubán pang proyekto",
+  "supportProjectTooltip": "Suportahi ang proyekto",
+  "tapAnywhereToContinue": "Pindota bisan asa aron mopadayon",
+  "tapDiceToRoll": "Pindota ang dado\naron ilabay",
+  "tapToSkip": "Pindota aron laktawan",
+  "teams": "Mga Grupo",
+  "thanksForPlaying": "Salamat sa pagdula sa Wombo Combo!",
+  "timeUp": "Human na ang oras!",
+  "truthTitle": "Kamatuoran",
+  "truthUpper": "KAMATUORAN",
+  "turnOf": "Turno ni:",
+  "versusTextArmWrestle": "Buno sa bukton",
+  "versusTextArmWrestleInfo": "Ipatong ang inyong mga siko sa lig-ong lamesa, pagkapot sa kamot ug sulayi og paubos ang kamot sa kontra. Hunong dayon kon masakitan.",
+  "versusTextBetPrompt": "Kinsa sa inyong hunahuna ang modaog? Ipusta na!",
+  "versusTextBlackjack": "Blackjack",
+  "versusTextBlackjackHit": "Kuha og baraha",
+  "versusTextBlackjackInfo": "Ang matag magdudula makadawat og duha ka baraha. Mahimong mokuha pa o mohunong. Modaog ang pinakataas nga total nga dili molapas sa 21.",
+  "minigamesTitle": "Gagmayng Dula",
+  "versusTextConnectFour": "Upat ka Sunod-sunod",
+  "versusTextConnectFourInfo": "Ihulog ang usa ka piyesa sa usa ka kolum. Modaog kon makalinya og upat ka piyesa nga pahigda, patindog o dayagonal.",
+  "versusTextSlidingTicTacToe": "Tres sa Linya nga Ibalhinbalhin ang Piyesa",
+  "versusTextSlidingTicTacToeInfo": "Ibutang ang tig-tulo ka piyesa, unya adunay hangtod lima pa ka lihok ang matag usa. Ibalhin ang usa sa imong piyesa sa bisan unsang bakanteng kahon. Modaog ang makalinya og tulo. Kon walay makadaog human sa walo ka turno matag usa, tabla.",
+  "versusTextSelectPiece": "Pilia ang piyesa",
+  "versusTextSelectDestination": "Pilia ang bakanteng kahon",
+  "versusTextBrisca": "Brisca",
+  "versusTextBriscaInfo": "Tig-tulo ka baraha ang matag usa, tulo ka hugna. Modaog ang pinakataas nga trump o ang pinakataas nga baraha sa klase sa baraha nga giuna og gawas. Ang modaog maoy mouna sa sunod.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Modaog ang may pinakadaghang nadaog nga hugna.",
+  "versusTextBriscaTrump": "Trump",
+  "versusTextBriscaShowHand": "Tan-awa ang akong mga baraha",
+  "versusTextBriscaNextTrick": "Sunod nga hugna sa baraha",
+  "versusTextSecretSum": "Sekretong suma",
+  "versusTextSecretSumInfo": "Ang matag magdudula pilion sa tago ang numero gikan sa 1 hangtod 3 ug tagnaon ang suma sa duha ka gipili gikan sa 2 hangtod 6. Modaog ang pinakaduol nga tagna. Kon managsama ang kalay-on, tabla.",
+  "versusTextSecretNumber": "Sekretong numero",
+  "versusTextTotalGuess": "Tagnaa ang suma",
+  "versusTextConfirmChoice": "Kompirmaha",
+  "versusTextBlackjackStand": "Hunong sa pagkuha",
+  "versusTextBoardMatch": "Si ---- ug si ---- mag-atbang sa ****",
+  "versusTextCard": "Baraha",
+  "versusTextCardMatch": "Managsamang baraha",
+  "versusTextCardMatchCorrect": "Sakto! +1",
+  "versusTextCardMatchFalse": "Sayop! -1",
+  "versusTextCardMatchInfo": "Tan-awa ang duha ka baraha sulod sa 20 segundos. Kon pareha ang bili sa duha, pindota ang inyong kaugalingong buton sa dili pa ang kontra. Ang unang saktong pagpindot makadugang og 1 ka puntos; kon dili managsama ang bili, makuhaan og 1 ka puntos. Ang may pinakadaghang puntos ang modaog.",
+  "versusTextCardMatchRound": "Pares",
+  "versusTextCardMatchTap": "PAREHAS!",
+  "versusTextCardRank": "bili",
+  "versusTextCell": "Kahon",
+  "versusTextClockPass": "Ipasa ang telepono kang",
+  "versusTextClockRunning": "Tago ang oras. Pahunonga ang orasan nga labing duol sa lima ka segundos.",
+  "versusTextClockStart": "Sugdi ang orasan",
+  "versusTextClockStop": "HUNONG!",
+  "versusTextClockTarget": "Tumong: 5.000 s",
+  "versusTextClover": "trebol",
+  "versusTextCoin": "sensilyo",
+  "versusTextCrown": "korona",
+  "versusTextDanceDuel": "Duelo sa Sayaw",
+  "versusTextDanceDuelInfo": "Pareho mong mosayaw sulod sa 20 segundos sa kanta o ritmo nga pilion sa grupo. Ang mga uban mopili sa modaog.",
+  "versusTextDiamond": "diamante",
+  "versusTextDiceDuel": "Duelo sa Dado",
+  "versusTextDiceDuelInfo": "Ang matag magdudula molabay og usa ka dado. Modaog ang pinakataas nga numero; kon pareha, tabla.",
+  "versusTextDiceRoll": "Ilabay ang dado",
+  "versusTextDraw": "Tabla!",
+  "versusTextEmptyCell": "walay sulod",
+  "versusTextFaceDown": "nag-atubang paubos",
+  "versusTextFashionShow": "Duelo sa Pagparada",
+  "versusTextFashionShowInfo": "Magpuli-puli sa pagparada sa inyong labing talagsaong estilo. Matag usa adunay hangtod 20 segundos. Moboto ang grupo kon kinsay labing maayo nga miparada.",
+  "versusTextFlexibilityDuel": "Duelo sa Pag-inat",
+  "versusTextFlexibilityDuelInfo": "Barog nga tul-id ang tuhod ug sulayi nga hikapon ang mga tudlo sa tiil. Modaog ang makaabot sa labing layo nga walay pagduko sa tuhod. Ayaw pugsa ang pag-inat.",
+  "versusTextFloorRaceDuel": "Lumba sa Salog",
+  "versusTextFloorRaceDuelInfo": "Sa hawan ug luwas nga salog, pareho mong mohigda nga magdikit ang mga tiil ug nakapahimutang ang mga bukton sa kilid sa lawas. Paglumba hangtod sa duol nga gitakdang tumoy nga dili mobarog. Hunong kon dili komportable.",
+  "versusTextHeart": "kasingkasing",
+  "versusTextHigher": "Mas taas",
+  "versusTextHigherContinue": "Sunod nga baraha",
+  "versusTextHigherCorrect": "Sakto!",
+  "versusTextHigherLower": "Mas taas o mas ubos",
+  "versusTextHigherLowerInfo": "Pagpuli-puli sa telepono. Ang matag magdudula motagna og lima ka higayon kon mas taas o mas ubos ang sunod nga baraha. Ang alas ang pinakataas; modaog ang pinakadaghan og saktong tagna.",
+  "versusTextHigherPass": "Ipasa ang telepono kang",
+  "versusTextHigherProgress": "Tagna",
+  "versusTextHigherReady": "Ipakita ang akong baraha",
+  "versusTextHigherWrong": "Sayop!",
+  "versusTextHighFive": "Duelo sa Katulin sa Reaksiyon",
+  "versusTextHighFiveInfo": "Ituy-od ang inyong kamot. Ang matag usa adunay tulo ka higayon sa paghikap sa kamot sa kontra sa dili pa kini ibira. Pagbaylo og papel human sa matag pagsulay.",
+  "versusTextJokeDuel": "Duelo sa Bati nga mga Komedya",
+  "versusTextJokeDuelInfo": "Pagpuli-puli og sulti sa mga komedyang binuang nga dili mokatawa. Pildi ang unang mokatawa. Kon walay mokatawa, pilion sa grupo ang pinakakataw-anan.",
+  "versusTextLightFalseStart": "Sayo kaayo ang pagsugod",
+  "versusTextLightFinished": "Human na",
+  "versusTextLightNoReaction": "Walay reaksiyon",
+  "versusTextLightNow": "SUGOD!",
+  "versusTextLightPress": "PINDOT!",
+  "versusTextLightWait": "HUWAT",
+  "versusTextLower": "Mas ubos",
+  "versusTextMatched": "napares na",
+  "versusTextMemory": "Memorya",
+  "versusTextMemoryInfo": "Pangitaa ang managsamang mga pares. Kon makakita kag usa, makadula ka pag-usab.",
+  "versusTextObjectFlirtDuel": "Duelo sa Pagpanguyab sa Butang",
+  "versusTextObjectFlirtDuelInfo": "Ang matag magdudula mohatag og kataw-anan ug mamugnaong pagdayeg sa usa ka butang nga walay kinabuhi, sama sa lampara o unlan. Moboto ang grupo sa pinakakataw-anan nga pasundayag.",
+  "versusTextOddsEvens": "Pares o dili pares",
+  "versusTextOddsEvensInfo": "Pilia kon pares o dili pares, unya sabaya og pakita sa 0 hangtod 5 ka tudlo. Sumaha aron mahibaloan kon kinsay modaog.",
+  "versusTextParanormalStoryDuel": "Misteryosong mga Istorya",
+  "versusTextParanormalStoryDuelInfo": "Ang matag magdudula mosugilon sa iyang labing talagsaong kasinatian nga paranormal o misteryosong istorya. Moboto ang grupo sa labing impresibong istorya.",
+  "versusTextPerfectTimer": "Eksaktong Orasan",
+  "versusTextPerfectTimerInfo": "Ang matag usa pahunongon ang tinagong orasan sa tago nga labing duol sa 5.000 segundos. Ipasa ang telepono matag turno. Ang pinakaduol ang modaog.",
+  "versusTextPoker": "Poker nga Lima ka Baraha",
+  "versusTextPokerDraw": "Kompirmaha ang mga baraha",
+  "versusTextPokerIntro": "Ang matag magdudula makadawat og lima ka baraha ug mahimong mag-ilis og hangtod tulo. Modaog ang labing maayong kombinasyon. Ipasa ang telepono matag turno.",
+  "versusTextPokerPass": "Ipasa ang telepono sa magdudula nga ginganlan. Siya ra ang puwedeng motan-aw sa iyang mga baraha.",
+  "versusTextPokerReveal": "Ipakita ang akong mga baraha",
+  "versusTextPokerSelection": "Pili og hangtod tulo ka baraha nga ilisan, o ipabilin ang lima.",
+  "versusTextPong": "Retro Pong",
+  "versusTextPongField": "Pong nga patindog. I-slide sa wala o tuo ang ibabaw o ubos nga bat.",
+  "versusTextPongInfo": "Ang matag magdudula mokontrol sa bat sa iyang tumoy sa telepono. Ang unang makaabot og 3 ka puntos ang modaog.",
+  "versusTextPrecision": "Katukma",
+  "versusTextPrecisionAttempt": "Pagsulay",
+  "versusTextPrecisionInfo": "Ang matag magdudula mopahunong sa iyang naglihok nga timailhan nga labing duol sa tunga. Aduna moy tig-3 ka pagsulay ug 15 segundos sa kinatibuk-an. Ang matag pagsulay makahatag og hangtod 100 ka puntos; modaog ang may pinakataas nga total.",
+  "versusTextPrecisionLast": "Kataposang pagsulay",
+  "versusTextPrecisionPoints": "puntos",
+  "versusTextPrecisionStop": "HUNONG!",
+  "versusTextPrecisionTarget": "Pahunonga ang naglihok nga timailhan sa tunga",
+  "versusTextPushUpDuel": "Duelo sa Push-up",
+  "versusTextPushUpDuelInfo": "Pareho mong buhat og daghang kontroladong push-up kutob sa mahimo sulod sa 20 segundos. Ihapa lang ang husto ug kompletong mga push-up; modaog ang mas daghan. Hunong kon masakitan.",
+  "versusTextRockPaper": "Bato, papel, gunting",
+  "versusTextRockPaperInfo": "Sa pag-ihap og tulo, ipakita ninyo ang bato, papel o gunting. Ang makadaog og duha sa tulo maoy mananaog.",
+  "versusTextSpade": "pala",
+  "versusTextSquatDuel": "Duelo sa Squat",
+  "versusTextSquatDuelInfo": "Pareho mong buhat og daghang kontroladong squat kutob sa mahimo sulod sa 20 segundos. Ihapa lang ang hustong kompletong squat; modaog ang mas daghan. Hunong kon masakitan.",
+  "versusTextStaring": "Duelo sa Pagtinana-aw",
+  "versusTextStaringInfo": "Pagtinan-away mo sa mata. Pildi ang unang mokidhat o mokatawa.",
+  "versusTextStart": "Sugdi",
+  "versusTextTap": "PINDOT!",
+  "versusTextTapRace": "Lumba sa Pagpindot",
+  "versusTextTapRaceInfo": "Pindota ninyo ang kaugalingong buton kutob sa inyong kapaspas sulod sa 10 segundos. Modaog ang may pinakadaghang puntos.",
+  "versusTextThumbWar": "Gubat sa Kumagko",
+  "versusTextThumbWarInfo": "Pagkinapot sa kamot ug sulayi og pugong sa kumagko sa kontra sulod sa tulo ka segundos.",
+  "versusTextTicTacToe": "Tres sa Linya",
+  "versusTextTicTacToeInfo": "Pagpuli-puli sa turno. Paghimo og linya nga tulo ka piyesa aron modaog.",
+  "versusTextTrafficLight": "Senyas sa Trapiko",
+  "versusTextTrafficLightInfo": "Huwata ang berde, unya pindota ang inyong kaugalingong buton. Kon mopindot samtang pula pa, pildi kay sayo kaayo. Modaog ang labing paspas nga reaksiyon.",
+  "versusTextTurn": "Turno:",
+  "versusTextTwerkDuel": "Duelo sa Twerk",
+  "versusTextTwerkDuelInfo": "Pareho mong mosayaw og mubo nga twerk. Moboto ang grupo sa labing talagsaong pasundayag; boluntaryo ang pag-apil.",
+  "versusTextVersus": "Versus",
+  "versusTextVs": "VS",
+  "versusTextWanted": "Gipangita",
+  "versusTextWantedFind": "Pangitaa",
+  "versusTextWantedInfo": "Pangitaa ang 3 ka managsamang icon taliwala sa 35 ka naglihok nga hulagway sa imong kaugalingong bahin. Ang unang makakaplag sa tanang 3 ang modaog. Human sa 20 segundos, ang may pinakadaghang nakaplagan ang modaog; kon parehas ang puntos, tabla.",
+  "versusTextWins": "ang nakadaog!",
+  "volumeTooltip": "Kakusog sa tingog",
+  "wait": "Huwat...",
+  "webLoadGamesFailed": "Wala ma-load ang mga dula. Susiha ang imong koneksiyon.",
+  "whatDoYouPreferUpper": "UNSA MAY MAS GUSTO NIMO?",
+  "yoNuncaUpper": "WALA PA GYOD KO",
+  "rewardShop_reorderPlayers": "Usba ang han-ay sa mga magdudula",
+  "rewardShop_statistics": "Mga estadistika sa dula",
+  "rewardShop_bottleGame": "Patuyoka ang botelya",
+  "rewardShop_playTime": "Oras sa pagdula",
+  "rewardShop_features": "Mga gimbuhaton",
+  "gameStats_progress": "Progreso sa dula",
+  "gameStats_activity": "Unsa na kadaghan akong nadula?",
+  "gameStats_time": "Oras",
+  "gameStats_totalTime": "Kinatibuk-ang oras",
+  "gameStats_prompts": "Mga pahayag",
+  "gameStats_gamesAndSpins": "Mga dula ug pagtuyok",
+  "gameStats_boardSpaces": "Mga kahon sa dulaanan",
+  "gameStats_group": "Akong grupo",
+  "gameStats_groupSize": "Gidak-on sa grupo",
+  "gameStats_groupPlayers": "Kinsa ang imong mga kadula?",
+  "gameStats_averagePlayers": "Aberids nga gidaghanon sa magdudula",
+  "gameStats_noData": "Wala pay datos",
+  "gameStats_versusDraws": "Mga Versus nga napili pinaagi sa suwerte",
+  "gameStats_versusMatches": "Mga dula matag matang sa Versus",
+  "gameStats_trackingNotice": "Ang bag-ong mga ihap sugdan og rekord gikan niining update.",
+  "gameStats_spins": "Mga pagtuyok",
+  "rouletteModeForFun": "Para sa kalingawan"
+}

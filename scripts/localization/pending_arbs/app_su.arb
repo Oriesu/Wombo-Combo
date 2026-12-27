@@ -1,0 +1,589 @@
+{
+  "@@locale": "su",
+  "achievementDescription_christmas_list_switch": "Pindahkeun hiji pamaén antara daptar budak bageur jeung budak bangor Santa mangsa Natal.",
+  "achievementDescription_countdown_100": "Panggihan 100 kalimah tina 3, 2, 1...!",
+  "achievementDescription_countdown_300": "Panggihan 300 kalimah tina 3, 2, 1...!",
+  "achievementDescription_countdown_all": "Panggihan sakabéh kalimah 3, 2, 1...!",
+  "achievementDescription_daredevil_100": "Panggihan 100 tangtangan.",
+  "achievementDescription_daredevil_all": "Panggihan sakabéh tangtangan.",
+  "achievementDescription_easter_eggs": "Panggihan tujuh endog Paskah nu disumputkeun.",
+  "achievementDescription_filthy_rich": "Kumpulkeun saldo 1.000 poin sakaligus.",
+  "achievementDescription_generic_321_played": "Maén 3, 2, 1...!",
+  "achievementDescription_generic_all_played": "Cobaan sakabéh mode kaulinan.",
+  "achievementDescription_generic_impostor_played": "Maén Panyamar sakali.",
+  "achievementDescription_generic_most_likely_played": "Maén Saha nu Paling Mungkin?",
+  "achievementDescription_generic_never_played": "Maén Kuring Acan Kungsi.",
+  "achievementDescription_generic_teams_played": "Maén Tangtangan Tim.",
+  "achievementDescription_generic_terrible_played": "Maén Pilihan Pikasieuneun.",
+  "achievementDescription_generic_truth_dare_played": "Maén Jujur atawa Tangtangan.",
+  "achievementDescription_generic_versus_played": "Maén Versus sakali.",
+  "achievementDescription_halloween_jokers": "Buka opat joker Halloween tina dua set kartu.",
+  "achievementDescription_horse_race_four_suits": "Menang maké masing-masing tina opat jinis kartu.",
+  "achievementDescription_horse_race_played": "Mimitian balapan kuda.",
+  "achievementDescription_impostor_100": "Panggihan 100 kecap béda milik pamaén biasa dina Panyamar.",
+  "achievementDescription_impostor_all": "Panggihan sakabéh kecap milik pamaén biasa dina Panyamar.",
+  "achievementDescription_impostor_role_master": "Menang dina Panyamar salaku pamaén biasa, panyamar jeung panyusup ku pamaén nu sarua.",
+  "achievementDescription_minigame_explorer": "Maén sakabéh kaulinan leutik di galéri.",
+  "achievementDescription_most_likely_legend": "Panggihan sakabéh kalimah Saha nu Paling Mungkin?",
+  "achievementDescription_never_100": "Panggihan 100 kalimah Kuring Acan Kungsi.",
+  "achievementDescription_never_300": "Panggihan 300 kalimah Kuring Acan Kungsi.",
+  "achievementDescription_never_500": "Panggihan 500 kalimah Kuring Acan Kungsi.",
+  "achievementDescription_never_all": "Panggihan sakabéh kalimah Kuring Acan Kungsi.",
+  "achievementDescription_roulette_master_of_gambling": "Menang taruhan angka nol dina rulet.",
+  "achievementDescription_roulette_place_your_bets": "Maén rulet sakali.",
+  "achievementDescription_team_challenge_champion": "Panggihan sakabéh tangtangan tim.",
+  "achievementDescription_terrible_decisions_expert": "Panggihan sakabéh pilihan pikasieuneun.",
+  "achievementDescription_truth_seeker": "Panggihan sakabéh pananya kajujuran.",
+  "achievementDescription_wombo_combo_champion": "Tamatkeun sakali kaulinan Wombo Combo.",
+  "achievementDescription_wombo_combo_geek": "Panggihan sakabéh pananya trivia.",
+  "achievementEasterEgg": "Endog Paskah nu disumputkeun",
+  "achievementsCount": "{completed} tina {total} geus kabuka",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "achievementsLoadError": "Progrés teu bisa dibaca.",
+  "achievementsLocked": "Acan kabuka",
+  "achievementsPlayUnavailable": "Google Play Games teu sadia. Préstasi bisa ditingali di dieu.",
+  "achievementsRefreshProgress": "Anyarkeun progrés",
+  "achievementsTitle": "Préstasi",
+  "achievementsUnlocked": "Geus kabuka",
+  "achievementTitle_christmas_list_switch": "Natal: Bangor atawa Bageur?",
+  "achievementTitle_countdown_100": "3, 2, 1...!: Pamula",
+  "achievementTitle_countdown_300": "3, 2, 1...!: Ahli",
+  "achievementTitle_countdown_all": "3, 2, 1...!: Légenda",
+  "achievementTitle_daredevil_100": "Jujur atawa Tangtangan: Wani",
+  "achievementTitle_daredevil_all": "Jujur atawa Tangtangan: Wani II",
+  "achievementTitle_easter_eggs": "Paskah: Pamburu endog",
+  "achievementTitle_filthy_rich": "Beunghar Pisan",
+  "achievementTitle_generic_321_played": "3, 2, 1...!: Itungan dimimitian",
+  "achievementTitle_generic_all_played": "Pangumbara mode pésta",
+  "achievementTitle_generic_impostor_played": "Panyamar: Dicurigaan",
+  "achievementTitle_generic_most_likely_played": "Saha nu Paling Mungkin?: Pilihan kahiji",
+  "achievementTitle_generic_never_played": "Kuring Acan Kungsi: Ronde kahiji",
+  "achievementTitle_generic_teams_played": "Tangtangan Tim: Pamaén tim",
+  "achievementTitle_generic_terrible_played": "Pilihan Pikasieuneun: Pilihan hésé",
+  "achievementTitle_generic_truth_dare_played": "Jujur atawa Tangtangan: Giliran",
+  "achievementTitle_generic_versus_played": "Versus: Tanding kahiji",
+  "achievementTitle_halloween_jokers": "Opat Joker Ahir Jaman",
+  "achievementTitle_horse_race_four_suits": "Balapan Kuda: Opat jinis kartu",
+  "achievementTitle_horse_race_played": "Balapan Kuda: Garis mimiti",
+  "achievementTitle_impostor_100": "Panyamar: Ahli Tipu Daya",
+  "achievementTitle_impostor_all": "Panyamar: Légenda",
+  "achievementTitle_impostor_role_master": "Ahli Sakabéh Peran",
+  "achievementTitle_minigame_explorer": "Pangumbara kaulinan leutik",
+  "achievementTitle_most_likely_legend": "Légenda Saha nu Paling Mungkin?",
+  "achievementTitle_never_100": "Kuring Acan Kungsi: Pamula",
+  "achievementTitle_never_300": "Kuring Acan Kungsi: Geus biasa",
+  "achievementTitle_never_500": "Kuring Acan Kungsi: Ahli",
+  "achievementTitle_never_all": "Kuring Acan Kungsi: Légenda",
+  "achievementTitle_roulette_master_of_gambling": "Rulet: Ahli taruhan",
+  "achievementTitle_roulette_place_your_bets": "Rulet: Pasang taruhan",
+  "achievementTitle_team_challenge_champion": "Juara Tangtangan Tim",
+  "achievementTitle_terrible_decisions_expert": "Ahli Pilihan Pikasieuneun",
+  "achievementTitle_truth_seeker": "Jujur atawa Tangtangan: Pamaluruh Bebener",
+  "achievementTitle_wombo_combo_champion": "Juara Wombo Combo",
+  "achievementTitle_wombo_combo_geek": "Jago Trivia Wombo Combo",
+  "add": "Tambahkeun",
+  "addNamesHint": "Tambahkeun ngaran",
+  "addNamesUnlockModes": "Tambahkeun pamaén sangkan mode, tangtangan jeung pananya séjén kabuka",
+  "adultWarning": "Aplikasi ieu eusina téma keur déwasa jeung nyebut inuman alkohol. Ngan keur nu geus déwasa.",
+  "appearanceApply": "Larapkeun",
+  "appearanceBlue": "Biru",
+  "appearanceButton": "Tombol {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "appearanceDarkMode": "Tampilan mode poék",
+  "appearanceEventInterface": "Tampilan acara",
+  "appearanceGreen": "Héjo",
+  "appearanceInvalidColor": "Warna bodas jeung hideung teu meunang dipilih.",
+  "appearanceLightColor": "Warna tampilan caang",
+  "appearanceNormalOnly": "Husus keur tampilan biasa; warna acara tetep sarua.",
+  "appearanceRed": "Beureum",
+  "appearanceTitle": "Tampilan",
+  "appStartupFailed": "Wombo Combo teu bisa dimimitian.\n{error}",
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "back": "Balik",
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "betOnWinningHorse": "Taruhan kana kuda nu dikira bakal meunang",
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "blueTeam": "Tim Biru",
+  "bugReportAdditionalInfoHint": "Naon nu kajadian? Kumaha sakuduna?",
+  "bugReportAdditionalInfoLabel": "Katerangan tambahan",
+  "bugReportCategoryFunctionality": "Cara gawéna",
+  "bugReportCategoryOther": "Nu séjén",
+  "bugReportCategoryTranslation": "Tarjamahan",
+  "bugReportDiagnosticsNote": "Data téknis tina layar ayeuna otomatis diasupkeun. Ngaran pamaén teu diasupkeun.",
+  "bugReportSend": "Kirim laporan",
+  "bugReportSendFailed": "Laporan teu bisa dikirim",
+  "bugReportSendFailedCopied": "Teu bisa ngirim. Laporan geus disalin ka papan klip.",
+  "bugReportSending": "Keur ngirim…",
+  "bugReportSent": "Laporan hasil dikirim",
+  "bugReportTitle": "Laporkeun kasalahan",
+  "bugReportTypeLabel": "Jinis kasalahan",
+  "cellChallengeTitle": "Tangtangan",
+  "cellGeekQuestionTitle": "Pananya Trivia",
+  "cellLabel": "Kotak:",
+  "cellNumber": "Kotak {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "Parobahan disimpen otomatis",
+  "choose": "Pilih:",
+  "christmasGoodTeam": "Budak bageur",
+  "christmasNaughtyTeam": "Budak bangor",
+  "congratulations": "Wilujeng!",
+  "continueButton": "Teruskeun",
+  "currentPlayers": "Pamaén Ayeuna ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dareUpper": "TANGTANGAN",
+  "deck": "Set kartu",
+  "deckCards": "{count, plural, =0{0 kartu} =1{1 kartu} other{{count} kartu}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "discards": "Kartu nu dipiceun",
+  "drawCard": "Cokot Kartu",
+  "duplicateName": "Ngaran ieu geus aya",
+  "empty": "Kosong",
+  "enterName": "Asupkeun ngaran",
+  "everyoneWins": "Sadayana meunang!",
+  "firstPlayer": "Pamaén Kahiji",
+  "fortuneWheel": "Roda Untung",
+  "game321Drink": "3, 2, 1...!",
+  "gameBoardNotConfigured": "Kasalahan: Papan kaulinan acan diatur",
+  "gameDrinkRoulette": "Rulet",
+  "gameHorseRace": "Balapan Kuda",
+  "gameImpostor": "Panyamar",
+  "gameMostLikely": "Saha nu paling mungkin?",
+  "gameTerribleDecisions": "Pilihan Pikasieuneun",
+  "gameTruthDare": "Jujur atawa Tangtangan",
+  "gameWomboCombo": "Wombo Combo",
+  "gameYoNunca": "Kuring Acan Kungsi",
+  "homeWidgetFirstLaunch": "Buka aplikasi sakali pikeun ngaktipkeun widget",
+  "horseRaceProgressA11y": "{suit}: tahap {position} tina {total}",
+  "@horseRaceProgressA11y": {
+    "placeholders": {
+      "suit": {
+        "type": "String"
+      },
+      "position": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextAllImpostorsFound": "Sakabéh panyamar geus kapanggih!",
+  "impostorTextAtLeastThree": "Kudu aya sahanteuna 3 pamaén.",
+  "impostorTextBeginDiscussion": "Mimitian badami",
+  "impostorTextChooseElimination": "Pilih saha nu rék dikaluarkeun. Teu meunang milih diri sorangan.",
+  "impostorTextConfirmVote": "Pastikeun pilihan",
+  "impostorTextDescribeWords": "Jelaskeun kecapna tanpa nyebutkeun kecap éta langsung. Panggihan saha nu ukur pura-pura nyaho.",
+  "impostorTextEliminatedPlayer": "Pamaén nu dikaluarkeun",
+  "impostorTextEveryonesRoles": "Peran sakabéh pamaén",
+  "impostorTextFinishRevealRoles": "Réngsékeun jeung buka sakabéh peran",
+  "impostorTextFirstToSpeak": "Nu nyarita ti heula",
+  "impostorTextGameOver": "Kaulinan réngsé",
+  "impostorTextHideCard": "Sumputkeun kartu",
+  "impostorTextImpostor": "Panyamar",
+  "impostorTextImpostorCard": "Anjeun panyamarna. Ulah nepi ka kanyahoan!",
+  "@impostorTextImpostorCard": {
+    "description": "Social deduction / bluffing game: the impostor must avoid being recognized by other players. 'Blend in' means act inconspicuously, not physically mix substances."
+  },
+  "impostorTextImpostorCounter": "Panyamar (tanpa kecap)",
+  "impostorTextImpostorsWin": "Jumlah panyamar sarua atawa leuwih loba ti batan pamaén séjén nu masih nyésa.",
+  "impostorTextKeyWords": "Kecap konci",
+  "impostorTextKeyWordsInfo": "Paling loba hiji kecap konci keur unggal dua pamaén biasa (nepi ka tilu). Kecap dibagikeun: unggal pamaén ngan meunang hiji kartu.",
+  "impostorTextManualVotingInfo": "Badamikeun sorangan kumaha cara nyokot sora. Aplikasi moal nyatet sora-sora éta.",
+  "impostorTextMultipleRounds": "Sababaraha ronde milih",
+  "impostorTextMultipleRoundsInfo": "Malikan nepi ka sakabéh panyamar kapanggih atawa jumlahna sarua jeung pamaén séjén nu masih nyésa.",
+  "impostorTextNewGame": "Kaulinan anyar",
+  "impostorTextNextPlayer": "Pamaén saterusna",
+  "impostorTextNextRound": "Ronde saterusna",
+  "impostorTextPassTo": "Operkeun ka",
+  "impostorTextPassVoter": "Operkeun alat ka nu rék milih. Nu séjén teu meunang nempo pilihanana.",
+  "impostorTextPlayerCount": "{count} pamaén",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRegular": "Biasa",
+  "impostorTextRevealCard": "Buka kartu",
+  "impostorTextRoleLimits": "Panyamar: kudu kurang ti satengah. Jumlah panyamar jeung panyusup: paling loba satengah tina sakabéh pamaén.",
+  "impostorTextRoleValue": "Peran: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextRoundNumber": "Ronde {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextSecretCard": "Kartu rusiah",
+  "impostorTextSecretVoting": "Milih sacara rusiah",
+  "impostorTextSecretVotingInfo": "Unggal pamaén milih sacara rusiah.",
+  "impostorTextSeeFinalResult": "Tingali hasil ahir",
+  "impostorTextSetUpGame": "Atur kaulinan",
+  "impostorTextShowCandidates": "Témbongkeun calon",
+  "impostorTextStartError": "Kaulinan teu bisa dimimitian. Pariksa setélanana.",
+  "impostorTextStartGame": "Mimitian kaulinan",
+  "impostorTextStartSecretVoting": "Mimitian milih sacara rusiah",
+  "impostorTextTimeToGiveClues": "Waktuna méré pituduh!",
+  "impostorTextUndercover": "Panyusup",
+  "impostorTextUndercoverCounter": "Panyusup (kecap nu méh sarua)",
+  "impostorTextUndercoverInfo": "Panyusup meunang kecap nu béda jeung teu nyaho peranna sorangan.",
+  "impostorTextVoteAgain": "Milih deui",
+  "impostorTextVotesCount": "{count} sora",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingComplete": "Pamilihan geus réngsé.",
+  "impostorTextVotingResults": "Hasil pamilihan",
+  "impostorTextVotingTie": "Séri: taya nu dikaluarkeun.",
+  "lastPlayer": "Pamaén Pamungkas",
+  "managePlayers": "Atur pamaén",
+  "managePlayersButton": "Atur pamaén",
+  "manageTeam": "Atur tim",
+  "mostLikelyUpper": "SAHA NU PALING MUNGKIN?",
+  "myBets": "Taruhan kuring:",
+  "nameTooLong": "Ngaran teu meunang leuwih ti 15 karakter",
+  "next": "Saterusna",
+  "nextChallenge": "Tangtangan Saterusna",
+  "nextPlayer": "Pamaén Saterusna",
+  "noBetsYet": "Acan aya taruhan",
+  "noChanges": "TAYA PAROBAHAN",
+  "placeYourBets": "Pasang taruhan!",
+  "playAgain": "Maén Deui",
+  "playerNameHint": "Ngaran pamaén",
+  "playersLabel": "Pamaén:",
+  "playersReady": "{count, plural, =1{1 pamaén geus siap} other{{count} pamaén geus siap}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playerWon": "{player} geus meunang kaulinan",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "preferenceTitle": "Rék milih nu mana?",
+  "previous": "Saméméhna",
+  "privacyOptionsTooltip": "Pilihan privasi",
+  "raceAboutToStart": "Balapan rék dimimitian!",
+  "redTeam": "Tim Beureum",
+  "rewardShop_balance": "Saldo",
+  "rewardShop_billiards": "Bal biliar",
+  "rewardShop_bowling": "Pin boling",
+  "rewardShop_bunny": "Kalinci Paskah",
+  "rewardShop_buy": "Meuli",
+  "rewardShop_can": "Kaléng soda",
+  "rewardShop_controller": "Kontroler kaulinan",
+  "rewardShop_dart": "Jamparing leutik",
+  "rewardShop_disco": "Bal disko",
+  "rewardShop_fortuneWheel": "Roda Untung",
+  "rewardShop_gift": "Santa Claus",
+  "rewardShop_glass": "Gelas kosong",
+  "rewardShop_heel": "Sapatu hak luhur",
+  "rewardShop_horse": "Kuda",
+  "rewardShop_ice": "Sapotong és",
+  "rewardShop_images": "Ikon pamaén",
+  "rewardShop_impostor": "Panyamar",
+  "rewardShop_joker": "Joker",
+  "rewardShop_linkedPlayers": "Sambungkeun pamaén",
+  "rewardShop_manualIcons": "Pilih ikon pamaén",
+  "rewardShop_nextRefresh": "Dianyarkeun dina {time}",
+  "rewardShop_phone": "HP",
+  "rewardShop_pumpkin": "Waluh",
+  "rewardShop_soda": "Botol soda",
+  "rewardShop_title": "Toko hadiah",
+  "rouletteBlack": "Hideung",
+  "rouletteBlackUpper": "HIDEUNG",
+  "rouletteColorResult": "Warna: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "rouletteColumnOne": "Kolom 1",
+  "rouletteColumnThree": "Kolom 3",
+  "rouletteColumnTwo": "Kolom 2",
+  "rouletteEven": "Genap",
+  "rouletteEvenUpper": "GENAP",
+  "rouletteFirstDozen": "12 angka kahiji",
+  "rouletteGreen": "Héjo",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteOdd": "Ganjil",
+  "rouletteOddUpper": "GANJIL",
+  "roulettePayoutTwoToOne": "2 banding 1",
+  "rouletteRed": "Beureum",
+  "rouletteRedUpper": "BEUREUM",
+  "rouletteResult": "Hasil Rulet",
+  "rouletteSecondDozen": "12 angka kadua",
+  "rouletteThirdDozen": "12 angka katilu",
+  "secondsRemaining": "detik deui",
+  "skipTimer": "Liwatan timer",
+  "spinRoulette": "Puter Rulet",
+  "startRace": "Mimitian balapan",
+  "startTimer": "Mimitian timer",
+  "suitBastos": "Iteuk",
+  "suitCopas": "Cangkir",
+  "suitEspadas": "Pedang",
+  "suitOros": "Duit logam",
+  "supportLicenses": "Ngeunaan Wombo Combo",
+  "supportOnlineProjects": "Bisa mantuan sangkan proyék-proyék kuring tetep online!",
+  "supportOpenLinkFailed": "Tautan teu bisa dibuka.",
+  "supportOtherProjects": "Proyék séjén",
+  "supportProjectTooltip": "Dukung proyék",
+  "tapAnywhereToContinue": "Toél di mana waé keur neruskeun",
+  "tapDiceToRoll": "Toél daduna\nkeur ngalungkeun",
+  "tapToSkip": "Toél keur ngaliwat",
+  "teams": "Tim",
+  "thanksForPlaying": "Nuhun geus maén Wombo Combo!",
+  "timeUp": "Waktuna béak!",
+  "truthTitle": "Jujur",
+  "truthUpper": "JUJUR",
+  "turnOf": "Giliran:",
+  "versusTextArmWrestle": "Adu panco",
+  "versusTextArmWrestleInfo": "Simpen siku dina méja nu pageuh, silih cekel leungeun, tuluy coba nurunkeun leungeun lawan. Geuwat eureun lamun karasa nyeri.",
+  "versusTextBetPrompt": "Saha nu dikira bakal meunang? Pasang taruhan!",
+  "versusTextBlackjack": "Blackjack",
+  "versusTextBlackjackHit": "Ménta kartu",
+  "versusTextBlackjackInfo": "Unggal pamaén meunang dua kartu. Bisa nyokot deui atawa eureun. Jumlah nu pangluhurna asal teu ngaleuwihan 21 nu meunang.",
+  "minigamesTitle": "Kaulinan leutik",
+  "versusTextConnectFour": "Opat ngaréndéng",
+  "versusTextConnectFourInfo": "Asupkeun hiji biji kana kolom. Nu bisa ngajajarkeun opat ngadatar, nangtung atawa miring nu meunang.",
+  "versusTextSlidingTicTacToe": "Tilu ngaréndéng ku tilu biji",
+  "versusTextSlidingTicTacToeInfo": "Unggal pamaén nunda tilu biji, tuluy meunang paling loba lima giliran tambahan. Pindahkeun salah sahiji bijina kana kotak kosong mana waé. Nu bisa ngajajarkeun tilu meunang. Lamun taya nu hasil sanggeus dalapan giliran unggal pamaén, hasilna séri.",
+  "versusTextSelectPiece": "Pilih biji",
+  "versusTextSelectDestination": "Pilih kotak kosong",
+  "versusTextBrisca": "Brisca",
+  "versusTextBriscaInfo": "Unggal pamaén meunang tilu kartu, maén tilu ronde kartu. Kartu truf pangluhurna meunang, atawa kartu pangluhurna tina jinis kartu nu muka ronde. Nu meunang muka ronde saterusna.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Nu panglobana meunang ronde jadi juara.",
+  "versusTextBriscaTrump": "Truf",
+  "versusTextBriscaShowHand": "Tingali kartu kuring",
+  "versusTextBriscaNextTrick": "Ronde kartu saterusna",
+  "versusTextSecretSum": "Jumlah rusiah",
+  "versusTextSecretSumInfo": "Unggal pamaén milih angka 1 nepi ka 3 sacara rusiah, tuluy nebak jumlah éta dua angka, ti 2 nepi ka 6. Nu tebakanana pangdeukeutna meunang. Lamun sarua deukeutna, hasilna séri.",
+  "versusTextSecretNumber": "Angka rusiah",
+  "versusTextTotalGuess": "Tebak jumlahna",
+  "versusTextConfirmChoice": "Pastikeun",
+  "versusTextBlackjackStand": "Eureun nyokot kartu",
+  "versusTextBoardMatch": "---- jeung ---- tanding dina ****",
+  "versusTextCard": "Kartu",
+  "versusTextCardMatch": "Kartu nu sarua",
+  "versusTextCardMatchCorrect": "Bener! +1",
+  "versusTextCardMatchFalse": "Salah! -1",
+  "versusTextCardMatchInfo": "Perhatikeun dua kartu salila 20 detik. Lamun nilaina sarua, pencét tombol sorangan saméméh lawan. Nu pangheulana mencét kalayan bener meunang 1 poin; mencét nalika nilaina béda ngurangan 1 poin. Nu panglobana poin meunang.",
+  "versusTextCardMatchRound": "Pasangan",
+  "versusTextCardMatchTap": "SARUA!",
+  "versusTextCardRank": "nilai",
+  "versusTextCell": "Kotak",
+  "versusTextClockPass": "Operkeun HP ka",
+  "versusTextClockRunning": "Waktuna disumputkeun. Eureunkeun timer sacaket-caketna kana lima detik.",
+  "versusTextClockStart": "Mimitian stopwatch",
+  "versusTextClockStop": "EUREUN!",
+  "versusTextClockTarget": "Target: 5,000 dtk",
+  "versusTextClover": "samanggi",
+  "versusTextCoin": "duit logam",
+  "versusTextCrown": "makuta",
+  "versusTextDanceDuel": "Adu ngibing",
+  "versusTextDanceDuelInfo": "Duanana ngibing salila 20 detik nurutkeun lagu atawa wirahma pilihan kelompok. Pamaén séjén nangtukeun nu meunang.",
+  "versusTextDiamond": "intén",
+  "versusTextDiceDuel": "Adu dadu",
+  "versusTextDiceDuelInfo": "Unggal pamaén ngalungkeun hiji dadu. Nu meunang angka pangluhurna nu meunang; lamun angkana sarua, séri.",
+  "versusTextDiceRoll": "Alungkeun dadu",
+  "versusTextDraw": "Séri!",
+  "versusTextEmptyCell": "kosong",
+  "versusTextFaceDown": "nyanghareup ka handap",
+  "versusTextFashionShow": "Adu catwalk",
+  "versusTextFashionShowInfo": "Leumpang bagilir dina catwalk ku gaya pangunikna. Unggal pamaén dibéré waktu paling lila 20 detik. Kelompok milih gaya nu pangalusna.",
+  "versusTextFlexibilityDuel": "Adu kalenturan",
+  "versusTextFlexibilityDuelInfo": "Nangtung bari tuur tetep lempeng, tuluy coba noél tungtung ramo suku. Nu leungeunna pangjauhna ngahontal bari tuur teu dibéngkokkeun meunang. Ulah maksakeun ngaleuleuskeun awak.",
+  "versusTextFloorRaceDuel": "Balapan dina lanté",
+  "versusTextFloorRaceDuelInfo": "Dina lanté nu kosong tur aman, duanana ngagolér, suku dihijikeun jeung leungeun di sisi awak. Balapan nepi ka garis finis deukeut nu geus disatujuan, tanpa nangtung. Eureun lamun karasa teu genah.",
+  "versusTextHeart": "haté",
+  "versusTextHigher": "Leuwih luhur",
+  "versusTextHigherContinue": "Kartu saterusna",
+  "versusTextHigherCorrect": "Bener!",
+  "versusTextHigherLower": "Leuwih luhur atawa handap",
+  "versusTextHigherLowerInfo": "Maén bagilir maké HP. Unggal pamaén nebak lima kali naha kartu saterusna bakal leuwih luhur atawa leuwih handap. Kartu as pangluhurna; nu panglobana bener meunang.",
+  "versusTextHigherPass": "Operkeun HP ka",
+  "versusTextHigherProgress": "Tebakan",
+  "versusTextHigherReady": "Tingali kartu kuring",
+  "versusTextHigherWrong": "Teu bener!",
+  "versusTextHighFive": "Adu réfléks",
+  "versusTextHighFiveInfo": "Jurungkeun leungeun. Unggal pamaén meunang tilu kasempetan noél leungeun lawan saméméh ditarik. Ganti peran sanggeus unggal cobaan.",
+  "versusTextJokeDuel": "Adu heureuy garing",
+  "versusTextJokeDuelInfo": "Bagilir nyaritakeun heureuy garing tanpa seuri. Nu seuri ti heula éléh. Lamun taya nu seuri, kelompok milih nu pangpikaseurieunana.",
+  "versusTextLightFalseStart": "Ti heula ngamimitian",
+  "versusTextLightFinished": "Geus réngsé",
+  "versusTextLightNoReaction": "Taya réaksi",
+  "versusTextLightNow": "HAYU!",
+  "versusTextLightPress": "PENCÉT!",
+  "versusTextLightWait": "ANTOSAN",
+  "versusTextLower": "Leuwih handap",
+  "versusTextMatched": "pasangan kapanggih",
+  "versusTextMemory": "Mémori",
+  "versusTextMemoryInfo": "Panggihan pasangan nu sarua. Lamun bener, meunang giliran deui.",
+  "versusTextObjectFlirtDuel": "Adu ngagombal ka barang",
+  "versusTextObjectFlirtDuelInfo": "Unggal pamaén bagilir méré gombalan nu pikaseurieun tur kréatif ka barang paéh, misalna lampu atawa bantal. Kelompok milih pintonan nu pangpikaseurieunana.",
+  "versusTextOddsEvens": "Ganjil atawa genap",
+  "versusTextOddsEvensInfo": "Pilih ganjil atawa genap, tuluy sakaligus témbongkeun ramo 0 nepi ka 5. Jumlahkeun pikeun nangtukeun nu meunang.",
+  "versusTextParanormalStoryDuel": "Adu carita gaib",
+  "versusTextParanormalStoryDuelInfo": "Unggal pamaén nyaritakeun pangalaman gaib atawa carita misterius nu paling anéh. Kelompok milih carita nu paling matak héran.",
+  "versusTextPerfectTimer": "Stopwatch sampurna",
+  "versusTextPerfectTimerInfo": "Unggal pamaén kudu eureunkeun stopwatch nu disumputkeun sacara rusiah sacaket-caketna kana 5,000 detik. Operkeun HP unggal ganti giliran. Nu pangdeukeutna meunang.",
+  "versusTextPoker": "Poker 5 kartu",
+  "versusTextPokerDraw": "Pastikeun kartu dina leungeun",
+  "versusTextPokerIntro": "Unggal pamaén meunang lima kartu jeung bisa ngaganti nepi ka tilu kartu. Nu kartuna pangalusna meunang. Operkeun HP unggal ganti giliran.",
+  "versusTextPokerPass": "Operkeun HP ka pamaén nu ngaranna dituduhkeun. Ngan manéhna nu meunang muka kartuna.",
+  "versusTextPokerReveal": "Buka kartu kuring",
+  "versusTextPokerSelection": "Pilih nepi ka tilu kartu keur diganti, atawa terus maké éta lima kartu.",
+  "versusTextPong": "Pong rétro",
+  "versusTextPongField": "Pong vertikal. Gésérkeun pamukul luhur atawa handap ka kénca atawa katuhu.",
+  "versusTextPongInfo": "Unggal pamaén ngatur pamukul di tungtung HP sorangan. Nu pangheulana meunang 3 poin meunang.",
+  "versusTextPrecision": "Présisi",
+  "versusTextPrecisionAttempt": "Cobaan",
+  "versusTextPrecisionInfo": "Unggal pamaén eureunkeun tanda nu obah sacaket-caketna kana tengah. Unggal pamaén meunang 3 kasempetan, waktuna 15 detik sakabéhna. Unggal cobaan meunang nepi ka 100 poin; nu totalna pangluhurna meunang.",
+  "versusTextPrecisionLast": "Cobaan pamungkas",
+  "versusTextPrecisionPoints": "poin",
+  "versusTextPrecisionStop": "EUREUN!",
+  "versusTextPrecisionTarget": "Eureunkeun tanda nu obah pas di tengah",
+  "versusTextPushUpDuel": "Adu push-up",
+  "versusTextPushUpDuelInfo": "Duanana ngalakukeun push-up kalayan gerakan nu kakontrol saloba-lobana dina 20 detik. Itung ngan gerakan nu réngsé kalayan bener; nu panglobana meunang. Eureun lamun karasa nyeri.",
+  "versusTextRockPaper": "Batu, kertas, gunting",
+  "versusTextRockPaperInfo": "Lamun itungan nepi ka tilu, duanana némbongkeun batu, kertas atawa gunting. Nu meunang dua kali jadi juara.",
+  "versusTextSpade": "sekop",
+  "versusTextSquatDuel": "Adu squat",
+  "versusTextSquatDuelInfo": "Duanana ngalakukeun squat kalayan gerakan nu kakontrol saloba-lobana dina 20 detik. Itung ngan squat nu réngsé kalayan bener; nu panglobana meunang. Eureun lamun karasa nyeri.",
+  "versusTextStaring": "Adu neuteup",
+  "versusTextStaringInfo": "Silih teuteup panon. Nu kiceup atawa seuri ti heula éléh.",
+  "versusTextStart": "Mimitian",
+  "versusTextTap": "PENCÉT!",
+  "versusTextTapRace": "Adu mencét",
+  "versusTextTapRaceInfo": "Unggal pamaén mencét tombol sorangan sagancang-gancangna salila 10 detik. Nu skorna pangluhurna meunang.",
+  "versusTextThumbWar": "Adu jempol",
+  "versusTextThumbWarInfo": "Silih cekel leungeun jeung coba tahan jempol lawan salila tilu detik.",
+  "versusTextTicTacToe": "Tilu ngaréndéng",
+  "versusTextTicTacToeInfo": "Maén bagilir. Nu bisa ngajajarkeun tilu biji meunang.",
+  "versusTextTrafficLight": "Lampu lalu lintas",
+  "versusTextTrafficLightInfo": "Antosan nepi ka héjo, tuluy pencét tombol sorangan. Mencét waktu masih beureum diitung ti heula ngamimitian tur langsung éléh. Nu réaksina panggancangna meunang.",
+  "versusTextTurn": "Giliran:",
+  "versusTextTwerkDuel": "Adu twerk",
+  "versusTextTwerkDuelInfo": "Dua pamaén ngibing twerk sakeudeung. Kelompok milih pintonan nu pangunikna; milu atawa henteu mah sukarela.",
+  "versusTextVersus": "Versus",
+  "versusTextVs": "VS",
+  "versusTextWanted": "Ditéangan",
+  "versusTextWantedFind": "Téangan",
+  "versusTextWantedInfo": "Téangan 3 gambar ikon nu sarua jeung target di antara 35 gambar nu obah di wewengkon sorangan. Nu pangheulana manggihan tiluanana meunang. Sanggeus 20 detik, nu skorna pangluhurna meunang; lamun sarua, séri.",
+  "versusTextWins": "meunang!",
+  "volumeTooltip": "Volume",
+  "wait": "Antosan...",
+  "webLoadGamesFailed": "Kaulinan teu bisa dimuat. Pariksa konéksina.",
+  "whatDoYouPreferUpper": "RÉK MILIH NU MANA?",
+  "yoNuncaUpper": "KURING ACAN KUNGSI",
+  "rewardShop_reorderPlayers": "Atur runtuyan pamaén",
+  "rewardShop_statistics": "Statistik kaulinan",
+  "rewardShop_bottleGame": "Puter botol",
+  "rewardShop_playTime": "Waktu maén",
+  "rewardShop_features": "Fitur",
+  "gameStats_progress": "Progrés kaulinan",
+  "gameStats_activity": "Sabaraha loba kuring geus maén?",
+  "gameStats_time": "Waktu",
+  "gameStats_totalTime": "Total waktu",
+  "gameStats_prompts": "Kalimah kaulinan",
+  "gameStats_gamesAndSpins": "Kaulinan jeung puteran",
+  "gameStats_boardSpaces": "Kotak papan kaulinan",
+  "gameStats_group": "Kelompok kuring",
+  "gameStats_groupSize": "Jumlah anggota kelompok",
+  "gameStats_groupPlayers": "Jeung saha maénna?",
+  "gameStats_averagePlayers": "Rata-rata pamaén",
+  "gameStats_noData": "Acan aya data",
+  "gameStats_versusDraws": "Undian Versus",
+  "gameStats_versusMatches": "Kaulinan unggal mode Versus",
+  "gameStats_trackingNotice": "Itungan anyar mimiti dicatet ti apdét ieu jeung saterusna.",
+  "gameStats_spins": "Puteran",
+  "rouletteModeForFun": "Keur senang-senang"
+}

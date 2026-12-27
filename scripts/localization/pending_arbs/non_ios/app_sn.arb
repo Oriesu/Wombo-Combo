@@ -1,0 +1,73 @@
+{
+  "@@locale": "sn",
+  "achievementDescription_wombo_combo_bottoms_up": "Ziva mibvunzo nedenho dzose dzekunwa.",
+  "achievementDescription_wombo_combo_rulebook": "Ziva mitemo yose.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Pedza Chinwiwa",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo: Bhuku reMitemo",
+  "boardModeNormal": "Zvenguva dzose",
+  "boardModeWithAlcohol": "Zvine doro",
+  "cellRuleTitle": "Mutemo",
+  "cheers": "Kuutano hwedu 🍻",
+  "communistRoundContent": "RAUNDI RECHIKOMUNISITI ☭, kana mutambi mumwe achifanira kunwa, vose vanonwa",
+  "communistRoundTitle": "RAUNDI RECHIKOMUNISITI!",
+  "drinkActionTitle": "Pedza chinwiwa!",
+  "drinkForEachMissing": "Inwa pachimwe nechimwe chaunotadza kutaura",
+  "drinkingRules": "Mitemo yekunwa doro",
+  "drinksHidalgos": "{count, plural, =1{INWA GIRAZI 1} other{INWA MAGIRAZI {count}}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{INWA ZVISHOMA KAMWE CHETE} other{INWA ZVISHOMA KA{count}}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Inwa!",
+  "everyoneDrinks": "Vose vanonwa!",
+  "everyoneFinishesDrink": "Vose vanopedza zvavanenge vachinwa!",
+  "frikiQuestionPenalty": "Anotadza kufunga nezvechimwe kana kudzokorora zvataurwa anopedza chinwiwa chake",
+  "hidalgoCount": "{count, plural, =1{girazi 1} other{magirazi {count}}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "Chikwata chakundwa chinonwa",
+  "preferenceExplanation": "Vose vanopindura, vashoma vane mhinduro imwe chete ndivo vanonwa",
+  "selectedPlayerDrinks": "Mutambi akasarudzwa anonwa",
+  "sipCount": "{count, plural, =1{kunwa zvishoma kamwe} other{kunwa zvishoma ka{count}}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "Vakazviita kana vakamboitirwa vanonwa! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{AHWINA GIRAZI 1 REKUPA MUMWE} other{AHWINA MAGIRAZI {count} EKUPA VAMWE}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{AHWINA KUNWA ZVISHOMA KAMWE KWEKUPA MUMWE} other{AHWINA KUNWA ZVISHOMA KA{count} KWEKUPA VAMWE}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rouletteModeShots": "Magirazi madiki edoro"
+}

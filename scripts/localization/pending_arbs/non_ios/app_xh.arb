@@ -1,0 +1,73 @@
+{
+  "@@locale": "xh",
+  "achievementDescription_wombo_combo_bottoms_up": "Fumana yonke imiyalezo yokusela.",
+  "achievementDescription_wombo_combo_rulebook": "Fumana yonke imithetho.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Sela ugqibe!",
+  "achievementTitle_wombo_combo_rulebook": "Incwadi yemithetho yeWombo Combo",
+  "boardModeNormal": "Okuqhelekileyo",
+  "boardModeWithAlcohol": "Ngotywala",
+  "cellRuleTitle": "Umthetho",
+  "cheers": "Impilo! 🍻",
+  "communistRoundContent": "UMJIKELO WAMAKHOMANISI ☭, xa umdlali omnye kufuneka asele, bonke bayasela",
+  "communistRoundTitle": "UMJIKELO WAMAKHOMANISI!",
+  "drinkActionTitle": "Sela!",
+  "drinkForEachMissing": "Sela ngento nganye ongayikhankanyanga",
+  "drinkingRules": "Imithetho yokusela",
+  "drinksHidalgos": "{count, plural, =1{SELA IGLASI ENYE} other{SELA IIGLASI EZI-{count}}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{RHABULA KANYE} other{RHABULA IZIHLANDLO EZI-{count}}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Sela!",
+  "everyoneDrinks": "Bonke bayasela!",
+  "everyoneFinishesDrink": "Bonke bagqiba iziselo zabo!",
+  "frikiQuestionPenalty": "Ongakwazi ukucinga ngempendulo okanye ophinda esele ithethiwe ugqiba isiselo sakhe",
+  "hidalgoCount": "{count, plural, =1{iglasi enye} other{iiglasi ezi-{count}}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "Iqela eloyisiweyo liyasela",
+  "preferenceExplanation": "Bonke bayaphendula; iqela elinabantu abambalwa liyasela",
+  "selectedPlayerDrinks": "Umdlali okhethiweyo uyasela",
+  "sipCount": "{count, plural, =1{ukurhabula kanye} other{ukurhabula izihlandlo ezi-{count}}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "Abakwenzileyo okanye abenzelwe oko bayasela! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{UPHUMELELA IGLASI ENYE YOKWABELA ABANYE} other{UPHUMELELA IIGLASI EZI-{count} ZOKWABELA ABANYE}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{UPHUMELELA UKURHABULA KANYE UKWABELA ABANYE} other{UPHUMELELA UKURHABULA IZIHLANDLO EZI-{count} UKWABELA ABANYE}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rouletteModeShots": "Ii-shot"
+}

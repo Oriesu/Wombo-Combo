@@ -1,0 +1,73 @@
+{
+  "@@locale": "jv",
+  "achievementDescription_wombo_combo_bottoms_up": "Temokna kabeh ukara ngombe.",
+  "achievementDescription_wombo_combo_rulebook": "Temokna kabeh aturan.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Ayo ngombe!",
+  "achievementTitle_wombo_combo_rulebook": "Buku aturan Wombo Combo",
+  "boardModeNormal": "Biasa",
+  "boardModeWithAlcohol": "Nganggo alkohol",
+  "cellRuleTitle": "Aturan",
+  "cheers": "Ayo ngombe! 🍻",
+  "communistRoundContent": "RONDE KOMUNIS ☭, yen ana siji pemain sing kudu ngombe, kabeh padha ngombe",
+  "communistRoundTitle": "RONDE KOMUNIS!",
+  "drinkActionTitle": "Ayo ngombe!",
+  "drinkForEachMissing": "Ngombea saben ana siji sing luput",
+  "drinkingRules": "Aturan ngombe",
+  "drinksHidalgos": "{count, plural, =1{NGOMBE 1 GELAS} other{NGOMBE {count} GELAS}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{NGOMBE 1 SRUPUTAN} other{NGOMBE {count} SRUPUTAN}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Ngombea!",
+  "everyoneDrinks": "Kabeh padha ngombe!",
+  "everyoneFinishesDrink": "Kabeh padha ngentekake ombene!",
+  "frikiQuestionPenalty": "Sapa sing ora bisa mikir jawaban utawa mbaleni jawaban sing wis disebut kudu ngentekake ombene",
+  "hidalgoCount": "{count, plural, =1{1 gelas} other{{count} gelas}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "Tim sing kalah padha ngombe",
+  "preferenceExplanation": "Kabeh mangsuli, sing milih wangsulan sing paling sithik pemilihe padha ngombe",
+  "selectedPlayerDrinks": "Pemain sing dipilih kudu ngombe",
+  "sipCount": "{count, plural, =1{1 sruputan} other{{count} sruputan}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "Sing wis tau nglakoni utawa tau ngalami kudu ngombe! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{MENANG 1 GELAS KANGGO DIBAGEKAKE} other{MENANG {count} GELAS KANGGO DIBAGEKAKE}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{MENANG 1 SRUPUTAN KANGGO DIBAGEKAKE} other{MENANG {count} SRUPUTAN KANGGO DIBAGEKAKE}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rouletteModeShots": "Shot"
+}

@@ -1,0 +1,589 @@
+{
+  "@@locale": "kri",
+  "achievementDescription_christmas_list_switch": "Chenj wan pleya frɔm Santa gud pikin dɛn list go bad pikin dɛn list ɔ frɔm bad go gud na Krismes tɛm.",
+  "achievementDescription_countdown_100": "Fɛn 100 tok fɔ di gem 3, 2, 1...!",
+  "achievementDescription_countdown_300": "Fɛn 300 tok fɔ di gem 3, 2, 1...!",
+  "achievementDescription_countdown_all": "Fɛn ɔl di tok fɔ di gem 3, 2, 1...!",
+  "achievementDescription_daredevil_100": "Fɛn 100 tin we yu fɔ gɛt maynd fɔ du.",
+  "achievementDescription_daredevil_all": "Fɛn ɔl di tin dɛn we yu fɔ gɛt maynd fɔ du.",
+  "achievementDescription_easter_eggs": "Fɛn ɔl di sɛvin ɛg dɛn we dɛn ayd na Ista tɛm.",
+  "achievementDescription_filthy_rich": "Gɛt 1,000 pɔynt na wan tɛm.",
+  "achievementDescription_generic_321_played": "Ple 3, 2, 1...!",
+  "achievementDescription_generic_all_played": "Tray ɔl kayn gem dɛn.",
+  "achievementDescription_generic_impostor_played": "Ple Pretɛnda wan tɛm.",
+  "achievementDescription_generic_most_likely_played": "Ple Udat Go Du Am Pas Ɔl?",
+  "achievementDescription_generic_never_played": "Ple A Nɔ Dɔn Du Am Atɔl.",
+  "achievementDescription_generic_teams_played": "Ple Tim Trayal Dɛn.",
+  "achievementDescription_generic_terrible_played": "Ple Bad Bad Chɔys Dɛn.",
+  "achievementDescription_generic_truth_dare_played": "Ple Tok Tru ɔ Trayal.",
+  "achievementDescription_generic_versus_played": "Ple Wan wit Wan wan tɛm.",
+  "achievementDescription_halloween_jokers": "Shɔ ɔl di fo Halowin joka dɛn insay di tu pak kad dɛn.",
+  "achievementDescription_horse_race_four_suits": "Win wit ɛni wan pan di fo kayn kad dɛn.",
+  "achievementDescription_horse_race_played": "Bigɛn wan res fɔ ɔs dɛn.",
+  "achievementDescription_impostor_100": "Fɛn 100 difrɛn wɔd fɔ di ɔdinari pleya dɛn insay Pretɛnda.",
+  "achievementDescription_impostor_all": "Fɛn ɔl di wɔd dɛn fɔ di ɔdinari pleya dɛn insay Pretɛnda.",
+  "achievementDescription_impostor_role_master": "Insay Pretɛnda, win as ɔdinari pleya, pretɛnda ɛn sikrit pleya wit di sem wan pleya.",
+  "achievementDescription_minigame_explorer": "Ple ɔl di smɔl gem dɛn insay di galeri.",
+  "achievementDescription_most_likely_legend": "Fɛn ɔl di tok fɔ Udat Go Du Am Pas Ɔl?",
+  "achievementDescription_never_100": "Fɛn 100 tok fɔ A Nɔ Dɔn Du Am Atɔl.",
+  "achievementDescription_never_300": "Fɛn 300 tok fɔ A Nɔ Dɔn Du Am Atɔl.",
+  "achievementDescription_never_500": "Fɛn 500 tok fɔ A Nɔ Dɔn Du Am Atɔl.",
+  "achievementDescription_never_all": "Fɛn ɔl di tok fɔ A Nɔ Dɔn Du Am Atɔl.",
+  "achievementDescription_roulette_master_of_gambling": "Win bɛt na nambo ziro na rulɛt.",
+  "achievementDescription_roulette_place_your_bets": "Ple rulɛt wan tɛm.",
+  "achievementDescription_team_challenge_champion": "Fɛn ɔl di tim trayal dɛn.",
+  "achievementDescription_terrible_decisions_expert": "Fɛn ɔl di bad bad chɔys dɛn.",
+  "achievementDescription_truth_seeker": "Fɛn ɔl di trut kwɛstyɔn dɛn.",
+  "achievementDescription_wombo_combo_champion": "Dɔn ple wan Wombo Combo gem.",
+  "achievementDescription_wombo_combo_geek": "Fɛn ɔl di nɔlej kwɛstyɔn dɛn.",
+  "achievementEasterEgg": "Ista ɛg we dɛn ayd",
+  "achievementsCount": "{completed} pan {total} we yu dɔn opin",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "achievementsLoadError": "Wi nɔ ebul fɔ gɛt di prɔgrɛs.",
+  "achievementsLocked": "I lɔk yet",
+  "achievementsPlayUnavailable": "Google Play Games nɔ de wɔk naw. Yu kin si di tin dɛn we yu dɔn achiv na ya.",
+  "achievementsRefreshProgress": "Gɛt di nyu prɔgrɛs",
+  "achievementsTitle": "Tin dɛn we yu dɔn achiv",
+  "achievementsUnlocked": "I dɔn opin",
+  "achievementTitle_christmas_list_switch": "Krismes: Bad ɔ Gud?",
+  "achievementTitle_countdown_100": "3, 2, 1...!: Nyuman",
+  "achievementTitle_countdown_300": "3, 2, 1...!: Padi we sabi",
+  "achievementTitle_countdown_all": "3, 2, 1...!: Big masta",
+  "achievementTitle_daredevil_100": "Tok Tru ɔ Trayal: Man we nɔ fred",
+  "achievementTitle_daredevil_all": "Tok Tru ɔ Trayal: Man we nɔ fred II",
+  "achievementTitle_easter_eggs": "Ista: Man we de fɛn ɛg",
+  "achievementTitle_filthy_rich": "Rɛchman prɔpa",
+  "achievementTitle_generic_321_played": "3, 2, 1...!: Di kɔnt dɔn bigɛn",
+  "achievementTitle_generic_all_played": "Man we de tray ɔl kayn pati gem",
+  "achievementTitle_generic_impostor_played": "Pretɛnda: Dɛn tink se na yu",
+  "achievementTitle_generic_most_likely_played": "Udat Go Du Am Pas Ɔl?: Fas Chɔys",
+  "achievementTitle_generic_never_played": "A Nɔ Dɔn Du Am Atɔl: Fas Rawnd",
+  "achievementTitle_generic_teams_played": "Tim Trayal Dɛn: Gud Tim Pleya",
+  "achievementTitle_generic_terrible_played": "Bad Bad Chɔys Dɛn: At Chɔys",
+  "achievementTitle_generic_truth_dare_played": "Tok Tru ɔ Trayal: Na yu tɔn",
+  "achievementTitle_generic_versus_played": "Wan wit Wan: Fas Fɛt",
+  "achievementTitle_halloween_jokers": "Di fo joka dɛn fɔ di las de",
+  "achievementTitle_horse_race_four_suits": "Ɔs Res: Fo kayn kad",
+  "achievementTitle_horse_race_played": "Ɔs Res: Bigɛn layn",
+  "achievementTitle_impostor_100": "Pretɛnda: Masta fɔ ful pipul",
+  "achievementTitle_impostor_all": "Pretɛnda: Big masta",
+  "achievementTitle_impostor_role_master": "Masta fɔ ɔl di wok dɛn",
+  "achievementTitle_minigame_explorer": "Man we de tray smɔl gem dɛn",
+  "achievementTitle_most_likely_legend": "Big masta fɔ Udat Go Du Am Pas Ɔl?",
+  "achievementTitle_never_100": "A Nɔ Dɔn Du Am Atɔl: Nyuman",
+  "achievementTitle_never_300": "A Nɔ Dɔn Du Am Atɔl: Man we de ple bɔku",
+  "achievementTitle_never_500": "A Nɔ Dɔn Du Am Atɔl: Padi we sabi",
+  "achievementTitle_never_all": "A Nɔ Dɔn Du Am Atɔl: Big masta",
+  "achievementTitle_roulette_master_of_gambling": "Rulɛt: Masta fɔ bɛt",
+  "achievementTitle_roulette_place_your_bets": "Rulɛt: Put una bɛt dɛn",
+  "achievementTitle_team_challenge_champion": "Champyɔn fɔ tim trayal dɛn",
+  "achievementTitle_terrible_decisions_expert": "Masta fɔ bad bad chɔys dɛn",
+  "achievementTitle_truth_seeker": "Tok Tru ɔ Trayal: Man we de fɛn trut",
+  "achievementTitle_wombo_combo_champion": "Wombo Combo Champyɔn",
+  "achievementTitle_wombo_combo_geek": "Man we nɔlej bɔku na Wombo Combo",
+  "add": "Put",
+  "addNamesHint": "Put nem dɛn",
+  "addNamesUnlockModes": "Put pleya dɛn fɔ opin mɔ kayn gem, trayal ɛn kwɛstyɔn dɛn",
+  "adultWarning": "Dis ap gɛt tok bɔt big pipul biznɛs ɛn alkɔhɔl. Na fɔ big pipul nɔmɔ",
+  "appearanceApply": "Yuz",
+  "appearanceBlue": "Blu",
+  "appearanceButton": "Bɔtin {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "appearanceDarkMode": "Dak skrin",
+  "appearanceEventInterface": "Skrin fɔ speshal de",
+  "appearanceGreen": "Grin",
+  "appearanceInvalidColor": "Yu nɔ fɔ yuz wayt ɔ blak.",
+  "appearanceLightColor": "Layt kɔlɔ fɔ di skrin",
+  "appearanceNormalOnly": "Na fɔ di nɔmal skrin; di speshal de dɛn go stil gɛt dɛn yon kɔlɔ.",
+  "appearanceRed": "Rɛd",
+  "appearanceTitle": "Aw di ap luk",
+  "appStartupFailed": "Wi nɔ ebul fɔ stat Wombo Combo.\n{error}",
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "back": "Go bak",
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "betOnWinningHorse": "Bɛt pan di ɔs we yu tink se go win",
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "blueTeam": "Blu Tim",
+  "bugReportAdditionalInfoHint": "Wetin apin? Wetin yu bin tink se fɔ apin?",
+  "bugReportAdditionalInfoLabel": "Mɔ infɔmeshɔn",
+  "bugReportCategoryFunctionality": "Aw di ap de wɔk",
+  "bugReportCategoryOther": "Ɔda",
+  "bugReportCategoryTranslation": "Transleshɔn",
+  "bugReportDiagnosticsNote": "Di ap de put di tɛknikal infɔmeshɔn fɔ dis skrin wantɛm. I nɔ de put pleya dɛn nem.",
+  "bugReportSend": "Sɛn ripɔt",
+  "bugReportSendFailed": "Wi nɔ ebul fɔ sɛn di ripɔt",
+  "bugReportSendFailedCopied": "Wi nɔ ebul fɔ sɛn am. Di ripɔt dɔn kɔpi go na klipbɔd.",
+  "bugReportSending": "Wi de sɛn am…",
+  "bugReportSent": "Di ripɔt dɔn go fayn",
+  "bugReportTitle": "Ripɔt wan prɔblɛm",
+  "bugReportTypeLabel": "Kayn prɔblɛm",
+  "cellChallengeTitle": "Trayal",
+  "cellGeekQuestionTitle": "Nɔlej Kwɛstyɔn",
+  "cellLabel": "Bɔks:",
+  "cellNumber": "Bɔks {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "Di ap de sev di chenj dɛn wantɛm",
+  "choose": "Pik:",
+  "christmasGoodTeam": "Gud pikin dɛn",
+  "christmasNaughtyTeam": "Bad pikin dɛn",
+  "congratulations": "Wi gladi fɔ yu!",
+  "continueButton": "Go bifo",
+  "currentPlayers": "Pleya dɛn we de naw ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dareUpper": "GƐT MAYND DU AM",
+  "deck": "Pak kad",
+  "deckCards": "{count, plural, =0{0 kad} =1{1 kad} other{{count} kad dɛn}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "discards": "Kad dɛn we yu pul",
+  "drawCard": "Pul wan kad frɔm di pak",
+  "duplicateName": "Dis nem dɔn de",
+  "empty": "Ɛmpti",
+  "enterName": "Duya rayt wan nem",
+  "everyoneWins": "Ɔlman win!",
+  "firstPlayer": "Fas Pleya",
+  "fortuneWheel": "Wil fɔ lɔk",
+  "game321Drink": "3, 2, 1...!",
+  "gameBoardNotConfigured": "Prɔblɛm: Dɛn nɔ sɛt di gem bɔd",
+  "gameDrinkRoulette": "Rulɛt",
+  "gameHorseRace": "Ɔs Res",
+  "gameImpostor": "Pretɛnda",
+  "gameMostLikely": "Udat go du am pas ɔl?",
+  "gameTerribleDecisions": "Bad Bad Chɔys Dɛn",
+  "gameTruthDare": "Tok Tru ɔ Trayal",
+  "gameWomboCombo": "Wombo Combo",
+  "gameYoNunca": "A Nɔ Dɔn Du Am Atɔl",
+  "homeWidgetFirstLaunch": "Opin di ap wan tɛm fɔ mek di wijɛt wɔk",
+  "horseRaceProgressA11y": "{suit}: stej {position} pan {total}",
+  "@horseRaceProgressA11y": {
+    "placeholders": {
+      "suit": {
+        "type": "String"
+      },
+      "position": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextAllImpostorsFound": "Wi dɔn fɛn ɔl di pretɛnda dɛn!",
+  "impostorTextAtLeastThree": "Una nid at lis 3 pleya.",
+  "impostorTextBeginDiscussion": "Bigɛn di diskɔshɔn",
+  "impostorTextChooseElimination": "Pik udat una go pul na di gem. Yu nɔ fɔ vot fɔ yusɛf.",
+  "impostorTextConfirmVote": "Kɔnfirm vot",
+  "impostorTextDescribeWords": "Diskrayb di wɔd dɛn bɔt nɔ kɔl di wɔd dɛn stret. Fɛn udat de pretɛn.",
+  "impostorTextEliminatedPlayer": "Pleya we dɛn dɔn pul",
+  "impostorTextEveryonesRoles": "Ɔlman wok na di gem",
+  "impostorTextFinishRevealRoles": "Dɔn ɛn shɔ ɔlman wok",
+  "impostorTextFirstToSpeak": "Fas man fɔ tok",
+  "impostorTextGameOver": "Gem dɔn",
+  "impostorTextHideCard": "Ayd di kad",
+  "impostorTextImpostor": "Fɔl pretɛnda",
+  "impostorTextImpostorCard": "Na yu di pretɛnda. Nɔ lɛ ɛnibɔdi no!",
+  "@impostorTextImpostorCard": {
+    "description": "Social deduction / bluffing game: the impostor must avoid being recognized by other players. 'Blend in' means act inconspicuously, not physically mix substances."
+  },
+  "impostorTextImpostorCounter": "Fɔl pretɛnda dɛn (dɛn nɔ gɛt wɔd)",
+  "impostorTextImpostorsWin": "Di pretɛnda dɛn ikwal ɔ pas di ɔda pleya dɛn we lɛf.",
+  "impostorTextKeyWords": "Men wɔd dɛn",
+  "impostorTextKeyWordsInfo": "Na wan men wɔd nɔmɔ fɔ ɛvri tu ɔdinari pleya (at mos tri). Dɛn go sheb di wɔd dɛn: wan wan pleya go gɛt wan kad nɔmɔ.",
+  "impostorTextManualVotingInfo": "Una sɛf disayd aw una go vot. Di ap nɔ go gadɛ di vot dɛn ya.",
+  "impostorTextMultipleRounds": "Vot bɔku rawnd",
+  "impostorTextMultipleRoundsInfo": "Du am bak te una fɛn ɔl di pretɛnda dɛn ɔ te dɛn nambo ikwal di ɔda pleya dɛn we lɛf.",
+  "impostorTextNewGame": "Nyu gem",
+  "impostorTextNextPlayer": "Nɛks pleya",
+  "impostorTextNextRound": "Nɛks rawnd",
+  "impostorTextPassTo": "Gi am to",
+  "impostorTextPassVoter": "Gi di fon to di pɔsin we fɔ vot. Nɔ lɛ ɔda pɔsin si di chɔys.",
+  "impostorTextPlayerCount": "{count} pleya dɛn",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRegular": "Ɔdinari",
+  "impostorTextRevealCard": "Shɔ di kad",
+  "impostorTextRoleLimits": "Fɔl pretɛnda dɛn: dɛn fɔ smɔl pas af prɔpa. Fɔl pretɛnda dɛn ɛn sikrit pleya dɛn togɛda: at mos af di pleya dɛn.",
+  "impostorTextRoleValue": "Wok na di gem: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextRoundNumber": "Rawnd {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextSecretCard": "Yu sikrit kad",
+  "impostorTextSecretVoting": "Sikrit vot",
+  "impostorTextSecretVotingInfo": "Wan wan pleya de vot na sikrit.",
+  "impostorTextSeeFinalResult": "Si di las rizɔlt",
+  "impostorTextSetUpGame": "Sɛt di gem",
+  "impostorTextShowCandidates": "Shɔ di pɔsin dɛn we una kin vot fɔ",
+  "impostorTextStartError": "Wi nɔ ebul fɔ bigɛn di gem. Chɛk di sɛtin dɛn.",
+  "impostorTextStartGame": "Bigɛn di gem",
+  "impostorTextStartSecretVoting": "Bigɛn sikrit vot",
+  "impostorTextTimeToGiveClues": "Tɛm fɔ gi klu dɛn!",
+  "impostorTextUndercover": "Sikrit pleya",
+  "impostorTextUndercoverCounter": "Sikrit pleya dɛn (wɔd we nia di ɔda wan)",
+  "impostorTextUndercoverInfo": "Di sikrit pleya si difrɛn wɔd ɛn i nɔ no se na sikrit pleya i bi.",
+  "impostorTextVoteAgain": "Vot bak",
+  "impostorTextVotesCount": "{count} vot",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingComplete": "Di vot dɔn.",
+  "impostorTextVotingResults": "Vot rizɔlt",
+  "impostorTextVotingTie": "Ikwal: dɛn nɔ pul ɛnibɔdi.",
+  "lastPlayer": "Las Pleya",
+  "managePlayers": "Luk afta Pleya Dɛn",
+  "managePlayersButton": "Luk afta Pleya Dɛn",
+  "manageTeam": "Luk afta di tim",
+  "mostLikelyUpper": "UDAT GO DU AM PAS ƆL?",
+  "myBets": "Mi Bɛt Dɛn:",
+  "nameTooLong": "Di nem nɔ fɔ lɔng pas 15 lɛta ɔ sayn",
+  "next": "Nɛks",
+  "nextChallenge": "Nɛks Trayal",
+  "nextPlayer": "Nɛks Pleya",
+  "noBetsYet": "Bɛt nɔ de yet",
+  "noChanges": "CHENJ NƆ DE",
+  "placeYourBets": "Put una bɛt dɛn!",
+  "playAgain": "Ple Bak",
+  "playerNameHint": "Pleya nem",
+  "playersLabel": "Pleya dɛn:",
+  "playersReady": "{count, plural, =1{1 pleya dɔn rɛdi} other{{count} pleya dɛn dɔn rɛdi}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playerWon": "{player} dɔn win di gem",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "preferenceTitle": "Us wan yu lɛk pas?",
+  "previous": "Di wan bifo",
+  "privacyOptionsTooltip": "Prayvasi sɛtin dɛn",
+  "raceAboutToStart": "Di res go bigɛn naw naw!",
+  "redTeam": "Rɛd Tim",
+  "rewardShop_balance": "Balans",
+  "rewardShop_billiards": "Biliad bɔl",
+  "rewardShop_bowling": "Bolin pin",
+  "rewardShop_bunny": "Ista rabit",
+  "rewardShop_buy": "Bay",
+  "rewardShop_can": "Tin fɔ switdrin",
+  "rewardShop_controller": "Gem kɔntrola",
+  "rewardShop_dart": "Daf fɔ sut",
+  "rewardShop_disco": "Disko bɔl",
+  "rewardShop_fortuneWheel": "Wil fɔ lɔk",
+  "rewardShop_gift": "Santa Claus",
+  "rewardShop_glass": "Ɛmpti glas",
+  "rewardShop_heel": "Su wit ay il",
+  "rewardShop_horse": "Ɔs",
+  "rewardShop_ice": "Smɔl blok ays",
+  "rewardShop_images": "Pikcha dɛn fɔ pleya dɛn",
+  "rewardShop_impostor": "Fɔl pretɛnda",
+  "rewardShop_joker": "Joka",
+  "rewardShop_linkedPlayers": "Jɔn di pleya dɛn togɛda",
+  "rewardShop_manualIcons": "Pik pleya dɛn pikcha",
+  "rewardShop_nextRefresh": "I go chenj bak afta {time}",
+  "rewardShop_phone": "Fon",
+  "rewardShop_pumpkin": "Pɔmkin",
+  "rewardShop_soda": "Bɔtil switdrin",
+  "rewardShop_title": "Shɔp fɔ prayz",
+  "rouletteBlack": "Blak",
+  "rouletteBlackUpper": "BLAK",
+  "rouletteColorResult": "Kɔlɔ: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "rouletteColumnOne": "Kɔlɔm 1",
+  "rouletteColumnThree": "Kɔlɔm 3",
+  "rouletteColumnTwo": "Kɔlɔm 2",
+  "rouletteEven": "Nambo we yu kin divayd na tu",
+  "rouletteEvenUpper": "NAMBO WE YU KIN DIVAYD NA TU",
+  "rouletteFirstDozen": "Fas 12",
+  "rouletteGreen": "Grin",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteOdd": "Nambo we yu nɔ kin divayd na tu ikwal",
+  "rouletteOddUpper": "NAMBO WE YU NƆ KIN DIVAYD NA TU IKWAL",
+  "roulettePayoutTwoToOne": "2 to 1",
+  "rouletteRed": "Rɛd",
+  "rouletteRedUpper": "RƐD",
+  "rouletteResult": "Rulɛt Rizɔlt",
+  "rouletteSecondDozen": "Sɛkɔn 12",
+  "rouletteThirdDozen": "Tɔd 12",
+  "secondsRemaining": "sɛkɔn dɛn we lɛf",
+  "skipTimer": "Skɛp di tayma",
+  "spinRoulette": "Spin di rulɛt",
+  "startRace": "Bigɛn di res",
+  "startTimer": "Bigɛn di tayma",
+  "suitBastos": "Tik",
+  "suitCopas": "Kɔp",
+  "suitEspadas": "Sɔd",
+  "suitOros": "Kɔyn",
+  "supportLicenses": "Bɔt Wombo Combo",
+  "supportOnlineProjects": "Yu kin ɛp mi fɔ kip mi prɔjɛk dɛn online!",
+  "supportOpenLinkFailed": "Wi nɔ ebul fɔ opin di link.",
+  "supportOtherProjects": "Ɔda prɔjɛk dɛn",
+  "supportProjectTooltip": "Sɛpɔt di prɔjɛk",
+  "tapAnywhereToContinue": "Tɔch ɛni say fɔ go bifo",
+  "tapDiceToRoll": "Tɔch di days\nfɔ rol am",
+  "tapToSkip": "Tɔch fɔ skɛp",
+  "teams": "Tim dɛn",
+  "thanksForPlaying": "Tɛnki fɔ ple Wombo Combo!",
+  "timeUp": "Tɛm dɔn!",
+  "truthTitle": "Tok tru",
+  "truthUpper": "TOK TRU",
+  "turnOf": "I tɔn fɔ:",
+  "versusTextArmWrestle": "An fɛt",
+  "versusTextArmWrestleInfo": "Put una ɛlbow pan sɛbul we no de muv, ol una an togɛda ɛn tray fɔ mek una padi an go dɔŋ. Stɔp wantɛm if i de at yu.",
+  "versusTextBetPrompt": "Udat una tink se go win? Put una bɛt dɛn!",
+  "versusTextBlackjack": "Blackjack",
+  "versusTextBlackjackHit": "Tek mɔ kad",
+  "versusTextBlackjackInfo": "Wan wan pleya gɛt tu kad. Yu kin tek mɔ kad ɔ stɔp. Di ayɛst total we nɔ pas 21 go win.",
+  "minigamesTitle": "Smɔl gem dɛn",
+  "versusTextConnectFour": "Fo na wan layn",
+  "versusTextConnectFourInfo": "Lɛ wan pis drɔp go insay kɔlɔm. Mek fo na wan layn go akrɔs, dɔŋ ɔ dayagɔnal fɔ win.",
+  "versusTextSlidingTicTacToe": "Tri na wan layn wit muv pis dɛn",
+  "versusTextSlidingTicTacToeInfo": "Put tri pis ɛni wan, dɔn ple fɔ muv am te fayv tɔn ɛni wan. Muv wan pan yu pis dɛn go na ɛni ɛmpti bɔks. Udat gɛt tri na layn go win. If nɔbɔdi win afta et tɔn ɛni wan, dɛn ikwal.",
+  "versusTextSelectPiece": "Pik wan pis",
+  "versusTextSelectDestination": "Pik ɛmpti bɔks",
+  "versusTextBrisca": "Brisca",
+  "versusTextBriscaInfo": "Wan wan pɔsin tek tri kad, ple tri rawnd fɔ tek kad dɛn. Di ayɛst trɔmp go win, ɔ di ayɛst kad pan di kayn we dɛn ple fas. Udat win go bigɛn di nɛks rawnd.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Udat tek mɔ rawnd go win.",
+  "versusTextBriscaTrump": "Trɔmp kad",
+  "versusTextBriscaShowHand": "Shɔ mi kad dɛn",
+  "versusTextBriscaNextTrick": "Nɛks rawnd fɔ tek kad dɛn",
+  "versusTextSecretSum": "Sikrit total",
+  "versusTextSecretSumInfo": "Wan wan pleya pik sikrit nambo frɔm 1 go 3 ɛn gɛs di total fɔ di tu nambo frɔm 2 go 6. Udat gɛs nia am pas ɔl go win. If dɛn nia am ikwal dɛn ikwal.",
+  "versusTextSecretNumber": "Sikrit nambo",
+  "versusTextTotalGuess": "Gɛs di total",
+  "versusTextConfirmChoice": "Kɔnfirm",
+  "versusTextBlackjackStand": "Stɔp tek kad",
+  "versusTextBoardMatch": "---- ɛn ---- go kɔmpit na ****",
+  "versusTextCard": "Kad",
+  "versusTextCardMatch": "Kad dɛn we mach",
+  "versusTextCardMatchCorrect": "Kɔrɛkt! +1",
+  "versusTextCardMatchFalse": "Rɔŋ! -1",
+  "versusTextCardMatchInfo": "Wach di tu kad dɛn fɔ 20 sɛkɔn. We di tu kad dɛn gɛt di sem valyu, tɔch yu bɔtin bifo di ɔda pleya. Di fas kɔrɛkt tɔch gi 1 pɔynt; if yu tɔch we di valyu dɛn difrɛn, yu lus 1 pɔynt. Udat gɛt mɔ pɔynt go win.",
+  "versusTextCardMatchRound": "Tu kad",
+  "versusTextCardMatchTap": "DƐN MACH!",
+  "versusTextCardRank": "valyu",
+  "versusTextCell": "Bɔks",
+  "versusTextClockPass": "Gi di fon to",
+  "versusTextClockRunning": "Di tɛm ayd. Stɔp am nia 5 sɛkɔn as yu kin du.",
+  "versusTextClockStart": "Stat tayma",
+  "versusTextClockStop": "STƆP!",
+  "versusTextClockTarget": "Mak: 5.000 s",
+  "versusTextClover": "klofa lif",
+  "versusTextCoin": "kɔyn",
+  "versusTextCrown": "krawn",
+  "versusTextDanceDuel": "Dans fɛt",
+  "versusTextDanceDuelInfo": "Una tu dans fɔ 20 sɛkɔn wit di bit ɔ sɔŋ we di grup pik. Di ɔda pɔsin dɛn go pik udat win.",
+  "versusTextDiamond": "dayamɔnd",
+  "versusTextDiceDuel": "Days fɛt",
+  "versusTextDiceDuelInfo": "Wan wan pleya rol wan days. Di ayɛst nambo go win; if dɛn nambo ikwal, dɛn ikwal.",
+  "versusTextDiceRoll": "Rol di days",
+  "versusTextDraw": "Dɛn ikwal!",
+  "versusTextEmptyCell": "ɛmpti",
+  "versusTextFaceDown": "di fes de dɔŋ",
+  "versusTextFashionShow": "Fɛshin waka kɔmpitishɔn",
+  "versusTextFashionShowInfo": "Una tek tɔn fɔ du di fɛshin waka we kɔmɔt na una yon ɛd. Wan wan gɛt 20 sɛkɔn at mos. Di grup go vot fɔ di bɛst waka.",
+  "versusTextFlexibilityDuel": "Fɛt fɔ si udat kin bɛn bɔdi pas ɔl",
+  "versusTextFlexibilityDuelInfo": "Tinap wit stret ni ɛn tray fɔ tɔch una fut finga dɛn. Udat rich fɔda witawt bɛn in ni go win. Nɔ fɔ fos di bɔdi.",
+  "versusTextFloorRaceDuel": "Res na grɔn",
+  "versusTextFloorRaceDuelInfo": "Na klin sef grɔn, una tu ledɔŋ wit pik fut togɛda ɛn an na una bɔdi say. Res go nia finis layn we una dɔn disayd witawt tinap. Stɔp if una nɔ fil fayn.",
+  "versusTextHeart": "at",
+  "versusTextHigher": "Ay pas",
+  "versusTextHigherContinue": "Nɛks kad",
+  "versusTextHigherCorrect": "Kɔrɛkt!",
+  "versusTextHigherLower": "Ay pas ɔ lo pas",
+  "versusTextHigherLowerInfo": "Una tek tɔn wit di fon. Wan wan pleya go gɛs fayv tɛm wɛda di nɛks kad go ay pas ɔ lo pas. Es na di ayɛst. Udat gɛs kɔrɛkt pas ɔl go win.",
+  "versusTextHigherPass": "Gi di fon to",
+  "versusTextHigherProgress": "Gɛs",
+  "versusTextHigherReady": "Shɔ mi kad",
+  "versusTextHigherWrong": "E nɔ kɔrɛkt!",
+  "versusTextHighFive": "Kwik an fɛt",
+  "versusTextHighFiveInfo": "Stret una an go na bifo. Wan wan pleya gɛt tri trayal fɔ tɔch di ɔda pleya an bifo i pul am bak. Chenj di wok dɛn afta ɛni trayal.",
+  "versusTextJokeDuel": "Fɛt fɔ bad bad jok",
+  "versusTextJokeDuelInfo": "Una tek tɔn fɔ mek fulish jok bɔt nɔ laf. Udat laf fas go lus. If nɔbɔdi laf, di grup go pik di jok we fɔ mek pɔsin laf pas ɔl.",
+  "versusTextLightFalseStart": "Rɔŋ stat",
+  "versusTextLightFinished": "Dɔn",
+  "versusTextLightNoReaction": "Yu nɔ du natin",
+  "versusTextLightNow": "GO!",
+  "versusTextLightPress": "TƆCH!",
+  "versusTextLightWait": "WET",
+  "versusTextLower": "Lo pas",
+  "versusTextMatched": "dɛn dɔn mach",
+  "versusTextMemory": "Mɛmɔri",
+  "versusTextMemoryInfo": "Fɛn di tu tu pis dɛn we mach. If yu gɛt wan, na yu tɔn bak.",
+  "versusTextObjectFlirtDuel": "Fɛt fɔ tosh tin we nɔ gɛt layf",
+  "versusTextObjectFlirtDuelInfo": "Wan wan pleya mek swit tok fɔ mek man laf to tin we nɔ gɛt layf, lɛk lamp ɔ pilo. Di grup go vot fɔ di wan we mek dɛn laf pas ɔl.",
+  "versusTextOddsEvens": "Nambo we yu kin divayd na tu ɔ nɔ kin",
+  "versusTextOddsEvensInfo": "Pik nambo we yu kin divayd na tu ɔ nɔ kin, dɔn una ɛni wan shɔ 0 to 5 finga dɛn na di sem tɛm. Ad dem togɛda fɔ si udat win.",
+  "versusTextParanormalStoryDuel": "Stori dɛn bɔt debul debul tin",
+  "versusTextParanormalStoryDuelInfo": "Wan wan pleya tɛl di mos at fɔ biliv stori we i dɔn ɛkspiriɛns bɔt mistri ɔ debul debul tin. Di grup go vot fɔ di stori we mek dɛn wɔnda pas ɔl.",
+  "versusTextPerfectTimer": "Pɛrfɛkt tayma",
+  "versusTextPerfectTimerInfo": "Wan wan pleya fɔ stɔp di tayma we ayd na sikrit nia 5.000 sɛkɔn as i ebul fɔ du. Pas di fon afta ɛni tɔn. Udat nia am pas ɔl go win.",
+  "versusTextPoker": "Poka fɔ 5 kad",
+  "versusTextPokerDraw": "Kɔnfirm mi kad dɛn",
+  "versusTextPokerIntro": "Wan wan pleya gɛt 5 kad ɛn kin chenj at mos tri. Di bɛst kad dɛn go win. Pas di fon afta ɛni tɔn.",
+  "versusTextPokerPass": "Gi di fon to di pleya we dɛn kɔl in nem. Na insɛf nɔmɔ fɔ shɔ in kad dɛn.",
+  "versusTextPokerReveal": "Shɔ mi kad dɛn",
+  "versusTextPokerSelection": "Pik at mos tri kad fɔ chenj, ɔ ol ɔl di fayv kad dɛn.",
+  "versusTextPong": "Pong fɔ ol tɛm",
+  "versusTextPongField": "Pong na di skrin lɔng say. Muv di tik fɔ it bɔl na ɔp ɔ dɔŋ go lɛf ɛn rayt.",
+  "versusTextPongInfo": "Wan wan pleya kɔntrol di tik fɔ it bɔl na in yon say na di fon. Udat gɛt 3 pɔynt fas go win.",
+  "versusTextPrecision": "Gɛt am stret",
+  "versusTextPrecisionAttempt": "Trayal",
+  "versusTextPrecisionInfo": "Una tu stɔp una yon mak we de muv nia di midul as una kin du. Wan wan gɛt 3 trayal ɛn 15 sɛkɔn togɛda. Wan wan trayal gi at mos 100 pɔynt; udat gɛt di ayɛst total go win.",
+  "versusTextPrecisionLast": "Las trayal",
+  "versusTextPrecisionPoints": "pɔynt",
+  "versusTextPrecisionStop": "STƆP!",
+  "versusTextPrecisionTarget": "Stɔp di mak we de muv na di midul",
+  "versusTextPushUpDuel": "Push-ɔp fɛt",
+  "versusTextPushUpDuelInfo": "Una tu du bɔku push-ɔp as una ebul wit gud kɔntrol fɔ 20 sɛkɔn. Kɔnt di wan dɛn we una du stret nɔmɔ; udat gɛt mɔ go win. Stɔp if una fil pen.",
+  "versusTextRockPaper": "Ston, pepa, sisɔs",
+  "versusTextRockPaperInfo": "Kɔnt te tri, una tu shɔ ston, pepa ɔ sisɔs. Udat win pas ɔl na tri tɛm go win.",
+  "versusTextSpade": "sped",
+  "versusTextSquatDuel": "Skwat fɛt",
+  "versusTextSquatDuelInfo": "Una tu du bɔku skwat as una ebul wit gud kɔntrol fɔ 20 sɛkɔn. Kɔnt di skwat dɛn we una du stret nɔmɔ; udat gɛt mɔ go win. Stɔp if una fil pen.",
+  "versusTextStaring": "Luk luk fɛt",
+  "versusTextStaringInfo": "Luk di ɔda man yay. Udat blayk in yay ɔ laf fas go lus.",
+  "versusTextStart": "Bigɛn",
+  "versusTextTap": "TƆCH!",
+  "versusTextTapRace": "Kwik tɔch res",
+  "versusTextTapRaceInfo": "Una tu tɔch una yon bɔtin as una kin du kwik kwik fɔ 10 sɛkɔn. Udat gɛt mɔ pɔynt go win.",
+  "versusTextThumbWar": "Big finga fɛt",
+  "versusTextThumbWarInfo": "Ol una an togɛda ɛn tray fɔ prɛs di ɔda pleya big finga dɔŋ fɔ 3 sɛkɔn.",
+  "versusTextTicTacToe": "Tri na wan layn",
+  "versusTextTicTacToeInfo": "Una tek tɔn. Mek tri na wan layn fɔ win.",
+  "versusTextTrafficLight": "Trafik layt",
+  "versusTextTrafficLightInfo": "Wet fɔ di grin layt, dɔn tɔch yu yon bɔtin. If yu tɔch we i rɛd, yu stat rɔŋ tɛm ɛn yu lus. Di kwikɛst wan go win.",
+  "versusTextTurn": "Tɔn:",
+  "versusTextTwerkDuel": "As dans fɛt",
+  "versusTextTwerkDuelInfo": "Una tu du wan smɔl dans we una shek una as. Di grup go vot fɔ di dans we gɛt difrɛn stayl pas ɔl; na yu disayd if yu want jɔn.",
+  "versusTextVersus": "Wan wit Wan",
+  "versusTextVs": "VS",
+  "versusTextWanted": "Fɛn am",
+  "versusTextWantedFind": "Fɛn",
+  "versusTextWantedInfo": "Fɛn di 3 pikcha dɛn we mach bitwin di 35 pikcha we de muv na yu yon say. Udat fɛn ɔl di 3 fas go win. Afta 20 sɛkɔn, udat gɛt mɔ pɔynt go win; if di pɔynt dɛn ikwal, nɔbɔdi win.",
+  "versusTextWins": "win!",
+  "volumeTooltip": "Sawnd",
+  "wait": "Wet...",
+  "webLoadGamesFailed": "Wi nɔ ebul fɔ lɔd di gem dɛn. Chɛk yu kɔnɛkshɔn.",
+  "whatDoYouPreferUpper": "US WAN YU LƐK PAS?",
+  "yoNuncaUpper": "A NƆ DƆN DU AM ATƆL",
+  "rewardShop_reorderPlayers": "Chenj di ɔda fɔ di pleya dɛn",
+  "rewardShop_statistics": "Nambo dɛn fɔ di gem",
+  "rewardShop_bottleGame": "Spin di bɔtil",
+  "rewardShop_playTime": "Tɛm fɔ ple",
+  "rewardShop_features": "Tin dɛn we di ap kin du",
+  "gameStats_progress": "Gem prɔgrɛs",
+  "gameStats_activity": "Aw bɔku A dɔn ple?",
+  "gameStats_time": "Tɛm",
+  "gameStats_totalTime": "Ɔl di tɛm togɛda",
+  "gameStats_prompts": "Tok fɔ gem",
+  "gameStats_gamesAndSpins": "Gem dɛn ɛn spin dɛn",
+  "gameStats_boardSpaces": "Bɔks dɛn na di gem bɔd",
+  "gameStats_group": "Mi grup",
+  "gameStats_groupSize": "Ɔmɔs pɔsin de na di grup",
+  "gameStats_groupPlayers": "Udat yu de ple wit?",
+  "gameStats_averagePlayers": "Ɔmɔs pleya na di grup fɔ mɔs tɛm",
+  "gameStats_noData": "Natin nɔ de yet",
+  "gameStats_versusDraws": "Wan wit Wan gem dɛn we di ap pik ba chans",
+  "gameStats_versusMatches": "Gem dɛn fɔ wan wan kayn Wan wit Wan",
+  "gameStats_trackingNotice": "Stat frɔm dis ɔpdet, di ap de kɔnt ɛn sev di nyu nambo dɛn.",
+  "gameStats_spins": "Spin dɛn",
+  "rouletteModeForFun": "Fɔ ɛnjɔy nɔmɔ"
+}

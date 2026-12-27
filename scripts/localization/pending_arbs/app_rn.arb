@@ -1,0 +1,589 @@
+{
+  "@@locale": "rn",
+  "achievementDescription_christmas_list_switch": "Mu gihe ca Noweli, yimura umukinyi hagati y'urutonde rwa Papa Noweli rw'abana beza n'urw'abana b'intumva.",
+  "achievementDescription_countdown_100": "Vumbura ibibazo 100 vyo muri 3, 2, 1...!",
+  "achievementDescription_countdown_300": "Vumbura ibibazo 300 vyo muri 3, 2, 1...!",
+  "achievementDescription_countdown_all": "Vumbura ibibazo vyose vyo muri 3, 2, 1...!",
+  "achievementDescription_daredevil_100": "Vumbura ibigeragezo 100.",
+  "achievementDescription_daredevil_all": "Vumbura ibigeragezo vyose.",
+  "achievementDescription_easter_eggs": "Tora amagi indwi yahishijwe mu gihe ca Pasika.",
+  "achievementDescription_filthy_rich": "Gira amanota 1 000 icarimwe.",
+  "achievementDescription_generic_321_played": "Kina 3, 2, 1...!",
+  "achievementDescription_generic_all_played": "Gerageza uburyo bwose bwo gukina.",
+  "achievementDescription_generic_impostor_played": "Kina Umubeshi incuro imwe.",
+  "achievementDescription_generic_most_likely_played": "Kina Ni nde yoshobora kubikora kurusha abandi?",
+  "achievementDescription_generic_never_played": "Kina Sinigeze...",
+  "achievementDescription_generic_teams_played": "Kina Ibigeragezo vy'imigwi.",
+  "achievementDescription_generic_terrible_played": "Kina Amahitamwo mabi cane.",
+  "achievementDescription_generic_truth_dare_played": "Kina Ukuri canke ikigeragezo.",
+  "achievementDescription_generic_versus_played": "Kina Versus incuro imwe.",
+  "achievementDescription_halloween_jokers": "Vumbura amajoker ane ya Halloween yo mu migwi yompi y'amakarata.",
+  "achievementDescription_horse_race_four_suits": "Tsinda ukoresheje buri bwoko muri bune bw'amakarata.",
+  "achievementDescription_horse_race_played": "Tangura ihiganwa ry'amafarasi.",
+  "achievementDescription_impostor_100": "Vumbura amajambo 100 atandukanye y'abakinyi basanzwe mu Mubeshi.",
+  "achievementDescription_impostor_all": "Vumbura amajambo yose y'abakinyi basanzwe mu Mubeshi.",
+  "achievementDescription_impostor_role_master": "Mu Mubeshi, tsinda ukoresheje umukinyi umwe ari umukinyi asanzwe, umubeshi n'uwinjiye mw'ibanga.",
+  "achievementDescription_minigame_explorer": "Kina udukino twose turi mu rutonde rw'udukino.",
+  "achievementDescription_most_likely_legend": "Vumbura ibibazo vyose vyo muri Ni nde yoshobora kubikora kurusha abandi?",
+  "achievementDescription_never_100": "Vumbura amajambo 100 yo muri Sinigeze...",
+  "achievementDescription_never_300": "Vumbura amajambo 300 yo muri Sinigeze...",
+  "achievementDescription_never_500": "Vumbura amajambo 500 yo muri Sinigeze...",
+  "achievementDescription_never_all": "Vumbura amajambo yose yo muri Sinigeze...",
+  "achievementDescription_roulette_master_of_gambling": "Tsinda amahera wategeye kuri zeru mu mukino wa ruleta.",
+  "achievementDescription_roulette_place_your_bets": "Kina ruleta incuro imwe.",
+  "achievementDescription_team_challenge_champion": "Vumbura ibigeragezo vyose vy'imigwi.",
+  "achievementDescription_terrible_decisions_expert": "Vumbura amahitamwo mabi cane yose.",
+  "achievementDescription_truth_seeker": "Vumbura ibibazo vyose vy'ukuri.",
+  "achievementDescription_wombo_combo_champion": "Rangiza umukino wa Wombo Combo.",
+  "achievementDescription_wombo_combo_geek": "Vumbura ibibazo vyose vy'ubumenyi.",
+  "achievementEasterEgg": "Igi rya Pasika ryahishijwe",
+  "achievementsCount": "Harafunguwe {completed} muri {total}",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "achievementsLoadError": "Ntivyashobotse kwerekana ivyo umaze gushikako.",
+  "achievementsLocked": "Cugaye",
+  "achievementsPlayUnavailable": "Google Play Games ntiboneka. Ushobora kuraba ivyo umaze gushikako hano.",
+  "achievementsRefreshProgress": "Sasizura ivyo umaze gushikako",
+  "achievementsTitle": "Ivyo umaze gushikako",
+  "achievementsUnlocked": "Cuguruwe",
+  "achievementTitle_christmas_list_switch": "Noweli: Umwana mwiza canke w'intumva?",
+  "achievementTitle_countdown_100": "3, 2, 1...!: Uwugitangura",
+  "achievementTitle_countdown_300": "3, 2, 1...!: Umuhinga",
+  "achievementTitle_countdown_all": "3, 2, 1...!: Kirangirire",
+  "achievementTitle_daredevil_100": "Ukuri canke ikigeragezo: Intwari",
+  "achievementTitle_daredevil_all": "Ukuri canke ikigeragezo: Intwari II",
+  "achievementTitle_easter_eggs": "Pasika: Umuhigi w'amagi",
+  "achievementTitle_filthy_rich": "Umutunzi rutura",
+  "achievementTitle_generic_321_played": "3, 2, 1...!: Guharura kuratanguye",
+  "achievementTitle_generic_all_played": "Umushakashatsi w'imikino y'ibirori",
+  "achievementTitle_generic_impostor_played": "Umubeshi: Arikekwa",
+  "achievementTitle_generic_most_likely_played": "Ni nde yoshobora kubikora kurusha abandi?: Ihitamwo rya mbere",
+  "achievementTitle_generic_never_played": "Sinigeze...: Iciciro ca mbere",
+  "achievementTitle_generic_teams_played": "Ibigeragezo vy'imigwi: Umukinyi w'umugwi",
+  "achievementTitle_generic_terrible_played": "Amahitamwo mabi cane: Ihitamwo rigoye",
+  "achievementTitle_generic_truth_dare_played": "Ukuri canke ikigeragezo: Ni wewe ukurikira",
+  "achievementTitle_generic_versus_played": "Versus: Ihiganwa rya mbere",
+  "achievementTitle_halloween_jokers": "Ama joker ane y'umuhero w'isi",
+  "achievementTitle_horse_race_four_suits": "Ihiganwa ry'amafarasi: Ubwoko bune bw'amakarata",
+  "achievementTitle_horse_race_played": "Ihiganwa ry'amafarasi: Aho batangurira",
+  "achievementTitle_impostor_100": "Umubeshi: Umuhinga mu kubesha",
+  "achievementTitle_impostor_all": "Umubeshi: Kirangirire",
+  "achievementTitle_impostor_role_master": "Umuhinga mu ruhara rwose",
+  "achievementTitle_minigame_explorer": "Umushakashatsi w'udukino",
+  "achievementTitle_most_likely_legend": "Kirangirire ca Ni nde yoshobora kubikora kurusha abandi?",
+  "achievementTitle_never_100": "Sinigeze...: Uwugitangura",
+  "achievementTitle_never_300": "Sinigeze...: Uwukina kenshi",
+  "achievementTitle_never_500": "Sinigeze...: Umuhinga",
+  "achievementTitle_never_all": "Sinigeze...: Kirangirire",
+  "achievementTitle_roulette_master_of_gambling": "Ruleta: Umuhinga mu gutega",
+  "achievementTitle_roulette_place_your_bets": "Ruleta: Tega!",
+  "achievementTitle_team_challenge_champion": "Nyampinga w'ibigeragezo vy'imigwi",
+  "achievementTitle_terrible_decisions_expert": "Umuhinga mu mahitamwo mabi cane",
+  "achievementTitle_truth_seeker": "Ukuri canke ikigeragezo: Umurondera ukuri",
+  "achievementTitle_wombo_combo_champion": "Nyampinga wa Wombo Combo",
+  "achievementTitle_wombo_combo_geek": "Umuhinga wa Wombo Combo",
+  "add": "Ongeramwo",
+  "addNamesHint": "Wongeremwo amazina",
+  "addNamesUnlockModes": "Ongeramwo abakinyi kugira ngo wugurure iyindi mikino, ibigeragezo n'ibibazo",
+  "adultWarning": "Iyi porogarama irimwo ivyerekeye abakuze n'inzoga. Yagenewe abantu bamaze gushika imyaka y'ubukure gusa",
+  "appearanceApply": "Shira mu ngiro",
+  "appearanceBlue": "Ubururu",
+  "appearanceButton": "Akabuto {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "appearanceDarkMode": "Isura y'umwijima",
+  "appearanceEventInterface": "Isura y'ibirori",
+  "appearanceGreen": "Ibara ry'icatsi",
+  "appearanceInvalidColor": "Ibara ryera n'iryirabura ntivyemewe.",
+  "appearanceLightColor": "Ibara ry'isura ibonerana",
+  "appearanceNormalOnly": "Bikora ku sura isanzwe; ibirori bigumana amabara yavyo.",
+  "appearanceRed": "Umutuku",
+  "appearanceTitle": "Isura",
+  "appStartupFailed": "Ntivyashobotse gutanguza Wombo Combo.\n{error}",
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "back": "Subira inyuma",
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "betOnWinningHorse": "Mutege ku ifarasi mwiyumvira ko izotsinda",
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "blueTeam": "Umugwi w'ubururu",
+  "bugReportAdditionalInfoHint": "Habaye iki? Wari witeze ko haba iki?",
+  "bugReportAdditionalInfoLabel": "Andi makuru",
+  "bugReportCategoryFunctionality": "Imikorere",
+  "bugReportCategoryOther": "Ikindi",
+  "bugReportCategoryTranslation": "Ubuhinduzi",
+  "bugReportDiagnosticsNote": "Amakuru ya tekinike y'ico uriko uraraba ku gikoresho arongerwako ubwavyo. Amazina y'abakinyi ntashirwamwo.",
+  "bugReportSend": "Rungika raporo",
+  "bugReportSendFailed": "Ntivyashobotse kurungika raporo",
+  "bugReportSendFailedCopied": "Ntivyashobotse kurungika. Raporo yarimuwe kugira ngo uyishire ahandi.",
+  "bugReportSending": "Biriko birarungikwa…",
+  "bugReportSent": "Raporo yarungitswe neza",
+  "bugReportTitle": "Menyesha ikosa",
+  "bugReportTypeLabel": "Ubwoko bw'ikosa",
+  "cellChallengeTitle": "Ikigeragezo",
+  "cellGeekQuestionTitle": "Ikibazo c'ubumenyi",
+  "cellLabel": "Akazu:",
+  "cellNumber": "Akazu {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "Ivyahinduwe bibikwa ubwavyo",
+  "choose": "Hitamwo:",
+  "christmasGoodTeam": "Abana beza",
+  "christmasNaughtyTeam": "Abana b'intumva",
+  "congratulations": "Turagukeje!",
+  "continueButton": "Bandanya",
+  "currentPlayers": "Abakinyi bahari ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dareUpper": "IKIGERAGEZO",
+  "deck": "Umugwi w'amakarata",
+  "deckCards": "{count, plural, =0{amakarata 0} =1{ikarata 1} other{amakarata {count}}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "discards": "Amakarata yajugunywe",
+  "drawCard": "Fata ikarata",
+  "duplicateName": "Iri zina rirasanzwe rihari",
+  "empty": "Ubusa",
+  "enterName": "Andika izina, ndakwinginze",
+  "everyoneWins": "Bose baratsinze!",
+  "firstPlayer": "Umukinyi wa mbere",
+  "fortuneWheel": "Uruziga rw'amahirwe",
+  "game321Drink": "3, 2, 1...!",
+  "gameBoardNotConfigured": "Ikosa: Ikibaho ntikiratunganywa",
+  "gameDrinkRoulette": "Ruleta",
+  "gameHorseRace": "Ihiganwa ry'amafarasi",
+  "gameImpostor": "Umubeshi",
+  "gameMostLikely": "Ni nde yoshobora kubikora kurusha abandi?",
+  "gameTerribleDecisions": "Amahitamwo mabi cane",
+  "gameTruthDare": "Ukuri canke ikigeragezo",
+  "gameWomboCombo": "Wombo Combo",
+  "gameYoNunca": "Sinigeze...",
+  "homeWidgetFirstLaunch": "Ugurura porogarama incuro imwe kugira ngo utangure gukoresha igikoresho co ku rupapuro rw'intango",
+  "horseRaceProgressA11y": "{suit}: iciciro ca {position} muri {total}",
+  "@horseRaceProgressA11y": {
+    "placeholders": {
+      "suit": {
+        "type": "String"
+      },
+      "position": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextAllImpostorsFound": "Ababeshi bose babonetse!",
+  "impostorTextAtLeastThree": "Hakenewe abakinyi n'imiburiburi 3.",
+  "impostorTextBeginDiscussion": "Tangura ikiganiro",
+  "impostorTextChooseElimination": "Hitamwo uwo mukura mu mukino. Ntushobora kwitora.",
+  "impostorTextConfirmVote": "Emeza itora",
+  "impostorTextDescribeWords": "Musigure amajambo mutayavuze ubwayo. Murondere uwuriko arihindura uwundi.",
+  "impostorTextEliminatedPlayer": "Umukinyi yakuwemwo",
+  "impostorTextEveryonesRoles": "Uruhara rwa buri mukinyi",
+  "impostorTextFinishRevealRoles": "Rangiza werekane uruhara rwa buri wese",
+  "impostorTextFirstToSpeak": "Uwuvuga ubwa mbere",
+  "impostorTextGameOver": "Umukino urarangiye",
+  "impostorTextHideCard": "Hisha ikarata",
+  "impostorTextImpostor": "Umubeshi",
+  "impostorTextImpostorCard": "Uri umubeshi. Ntihagire n'umwe abimenya!",
+  "@impostorTextImpostorCard": {
+    "description": "Social deduction / bluffing game: the impostor must avoid being recognized by other players. 'Blend in' means act inconspicuously, not physically mix substances."
+  },
+  "impostorTextImpostorCounter": "Ababeshi (nta jambo)",
+  "impostorTextImpostorsWin": "Ababeshi bangana canke baruta abakinyi basigaye mu gitigiri.",
+  "impostorTextKeyWords": "Amajambo nyamukuru",
+  "impostorTextKeyWordsInfo": "Ijambo nyamukuru rimwe gusa ku bakinyi babiri basanzwe (gushika ku majambo atatu). Amajambo aragaburwa: umukinyi wese aronka ikarata imwe gusa.",
+  "impostorTextManualVotingInfo": "Mwihitiremwo ukuntu mutora. Porogarama ntizobika ayo matora.",
+  "impostorTextMultipleRounds": "Gutora mu ncuro nyinshi",
+  "impostorTextMultipleRoundsInfo": "Subiramwo gushika ababeshyi bose babonetse canke banganye n'abandi bakinyi basigaye.",
+  "impostorTextNewGame": "Umukino mushasha",
+  "impostorTextNextPlayer": "Umukinyi akurikira",
+  "impostorTextNextRound": "Iciciro gikurikira",
+  "impostorTextPassTo": "Ha",
+  "impostorTextPassVoter": "Ha igikoresho uwugiye gutora. Ntihagire uwundi abona uwo ahisemwo.",
+  "impostorTextPlayerCount": "Abakinyi {count}",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRegular": "Asanzwe",
+  "impostorTextRevealCard": "Erekana ikarata",
+  "impostorTextRoleLimits": "Ababeshi: ntibashika ku gice ca kabiri. Ababeshi n'abinjiye mw'ibanga hamwe ntibarenga igice ca kabiri c'abakinyi.",
+  "impostorTextRoleValue": "Uruhara: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextRoundNumber": "Iciciro ca {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextSecretCard": "Ikarata yawe y'ibanga",
+  "impostorTextSecretVoting": "Gutora mw'ibanga",
+  "impostorTextSecretVotingInfo": "Umukinyi wese atora ari wenyene.",
+  "impostorTextSeeFinalResult": "Raba ivyavuye mu mukino",
+  "impostorTextSetUpGame": "Tunganya umukino",
+  "impostorTextShowCandidates": "Erekana abashobora gutorwa",
+  "impostorTextStartError": "Ntivyashobotse gutangura umukino. Suzuma uko wawutunganyije.",
+  "impostorTextStartGame": "Tangura umukino",
+  "impostorTextStartSecretVoting": "Tangura gutora mw'ibanga",
+  "impostorTextTimeToGiveClues": "Igihe co gutanga ibimenyetso!",
+  "impostorTextUndercover": "Uwinjiye mw'ibanga",
+  "impostorTextUndercoverCounter": "Abinjiye mw'ibanga (ijambo risa)",
+  "impostorTextUndercoverInfo": "Uwinjiye mw'ibanga aronka ijambo ritandukanye kandi ntazi uruhara rwiwe.",
+  "impostorTextVoteAgain": "Subira utore",
+  "impostorTextVotesCount": "Amajwi {count}",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingComplete": "Gutora kwarangiye.",
+  "impostorTextVotingResults": "Ivyavuye mu matora",
+  "impostorTextVotingTie": "Banganye: nta mukinyi akuwemwo.",
+  "lastPlayer": "Umukinyi wa nyuma",
+  "managePlayers": "Gutunganya abakinyi",
+  "managePlayersButton": "Tunganya abakinyi",
+  "manageTeam": "Tunganya umugwi",
+  "mostLikelyUpper": "NI NDE YOSHOBORA KUBIKORA KURUSHA ABANDI?",
+  "myBets": "Ivyo nategeye:",
+  "nameTooLong": "Izina ntirishobora kurenza indome 15",
+  "next": "Kurikira",
+  "nextChallenge": "Ikigeragezo gikurikira",
+  "nextPlayer": "Umukinyi akurikira",
+  "noBetsYet": "Nta co muratega",
+  "noChanges": "NTA CAHINDUTSE",
+  "placeYourBets": "Mutege!",
+  "playAgain": "Subira ukine",
+  "playerNameHint": "Izina ry'umukinyi",
+  "playersLabel": "Abakinyi:",
+  "playersReady": "{count, plural, =1{umukinyi 1 yiteguye} other{abakinyi {count} biteguye}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playerWon": "{player} yatsinze umukino",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "preferenceTitle": "Wohitamwo iki?",
+  "previous": "Icabanjirije",
+  "privacyOptionsTooltip": "Ivyo gucungera ibanga ry'amakuru",
+  "raceAboutToStart": "Ihiganwa rigiye gutangura!",
+  "redTeam": "Umugwi w'umutuku",
+  "rewardShop_balance": "Amanota asigaye",
+  "rewardShop_billiards": "Umupira wa biyari",
+  "rewardShop_bowling": "Agati ko mu mukino wa bowling",
+  "rewardShop_bunny": "Urukwavu rwa Pasika",
+  "rewardShop_buy": "Gura",
+  "rewardShop_can": "Agakopo k'ikinyobwa kidasindisha",
+  "rewardShop_controller": "Igikoresho co kugenzura umukino",
+  "rewardShop_dart": "Akampi",
+  "rewardShop_disco": "Umupira urabagirana wo mw'itambiro",
+  "rewardShop_fortuneWheel": "Uruziga rw'amahirwe",
+  "rewardShop_gift": "Papa Noweli",
+  "rewardShop_glass": "Ikirahuri kitagira ikirimwo",
+  "rewardShop_heel": "Urukweto rufise agatsinsino karekare",
+  "rewardShop_horse": "Ifarasi",
+  "rewardShop_ice": "Agace k'urubura",
+  "rewardShop_images": "Amashusho y'abakinyi",
+  "rewardShop_impostor": "Umubeshi",
+  "rewardShop_joker": "Joker",
+  "rewardShop_linkedPlayers": "Huza abakinyi",
+  "rewardShop_manualIcons": "Hitamwo amashusho y'abakinyi",
+  "rewardShop_nextRefresh": "Bizosubirwamwo inyuma ya {time}",
+  "rewardShop_phone": "Terefone",
+  "rewardShop_pumpkin": "Igihaza",
+  "rewardShop_soda": "Icupa ry'ikinyobwa kidasindisha",
+  "rewardShop_title": "Iduka ry'impembo",
+  "rouletteBlack": "Umwirabure",
+  "rouletteBlackUpper": "UMWIRABURE",
+  "rouletteColorResult": "Ibara: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "rouletteColumnOne": "Inkingi ya 1",
+  "rouletteColumnThree": "Inkingi ya 3",
+  "rouletteColumnTwo": "Inkingi ya 2",
+  "rouletteEven": "Imibare igaburwa na 2",
+  "rouletteEvenUpper": "IMIBARE IGABURWA NA 2",
+  "rouletteFirstDozen": "Umugwi wa mbere w'imibare 12",
+  "rouletteGreen": "Ibara ry'icatsi",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteOdd": "Imibare itagaburwa na 2",
+  "rouletteOddUpper": "IMIBARE ITAGABURWA NA 2",
+  "roulettePayoutTwoToOne": "2 kuri 1",
+  "rouletteRed": "Umutuku",
+  "rouletteRedUpper": "UMUTUKU",
+  "rouletteResult": "Ivyavuye muri ruleta",
+  "rouletteSecondDozen": "Umugwi wa kabiri w'imibare 12",
+  "rouletteThirdDozen": "Umugwi wa gatatu w'imibare 12",
+  "secondsRemaining": "amasegonda asigaye",
+  "skipTimer": "Rengana igiharuro c'igihe",
+  "spinRoulette": "Zungurutsa ruleta",
+  "startRace": "Tangura ihiganwa",
+  "startTimer": "Tangura kubara igihe",
+  "suitBastos": "Inkoni",
+  "suitCopas": "Ibikombe",
+  "suitEspadas": "Inkota",
+  "suitOros": "Ibiceri",
+  "supportLicenses": "Ivyerekeye Wombo Combo",
+  "supportOnlineProjects": "Urashobora kumfasha kugumiza imigambi yanje kuri interineti!",
+  "supportOpenLinkFailed": "Ntivyashobotse kwugurura iyo nzira.",
+  "supportOtherProjects": "Iyindi migambi",
+  "supportProjectTooltip": "Shigikira umugambi",
+  "tapAnywhereToContinue": "Kanda ahantu hose kugira ngo ubandanye",
+  "tapDiceToRoll": "Kanda ku kibuye k'umukino\nkugira ngo ugitere",
+  "tapToSkip": "Kanda kugira ngo urengane",
+  "teams": "Imigwi",
+  "thanksForPlaying": "Murakoze gukina Wombo Combo!",
+  "timeUp": "Igihe kirarangiye!",
+  "truthTitle": "Ukuri",
+  "truthUpper": "UKURI",
+  "turnOf": "Igihe ca:",
+  "versusTextArmWrestle": "Guhiganwa n'amaboko",
+  "versusTextArmWrestleInfo": "Mushire inkokora zanyu ku meza akomeye, mufatane ibiganza, umwe agerageze kumanura ukuboko kw'uwundi. Muhagarare ubwo nyene nimwumva ububabare.",
+  "versusTextBetPrompt": "Mwiyumvira ko ari nde azotsinda? Mutege!",
+  "versusTextBlackjack": "Blackjack",
+  "versusTextBlackjackHit": "Saba ikarata",
+  "versusTextBlackjackInfo": "Umukinyi wese aronka amakarata abiri. Ashobora gusaba ayandi canke guhagarara. Uwufise igiteranyo kinini kitarenga 21 ni we atsinda.",
+  "minigamesTitle": "Udukino",
+  "versusTextConnectFour": "Utune ku murongo",
+  "versusTextConnectFourInfo": "Shira akabuye mu nkingi imwe. Uwushoboye gushira utubuye tune ku murongo utambitse, uhagaze canke w'imfuruka ni we atsinda.",
+  "versusTextSlidingTicTacToe": "Utubuye dutatu twimuka",
+  "versusTextSlidingTicTacToeInfo": "Buri mukinyi ashira utubuye dutatu, hanyuma yimura akabuye kiwe incuro zitanu z'inyongera zitarenga. Imurira akabuye kawe mu kazu ako ari ko kose katagira akabuye. Uwuronka utubuye dutatu ku murongo aratsinda. Ata wubishoboye, banganya buri wese amaze gukina incuro umunani.",
+  "versusTextSelectPiece": "Hitamwo akabuye",
+  "versusTextSelectDestination": "Hitamwo akazu katagira akabuye",
+  "versusTextBrisca": "Brisca",
+  "versusTextBriscaInfo": "Buri mukinyi aronka amakarata atatu, hagakinwa incuro zitatu. Ikarata isumba izindi yo mu bwoko bw'intsinzi ni yo itsinda, canke ikarata isumba izindi yo mu bwoko bw'iyatanguye. Uwutsinze aca atangura ikindi ciciro.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Uwutsinze incuro nyinshi aratsinda umukino.",
+  "versusTextBriscaTrump": "Ubwoko bw'intsinzi",
+  "versusTextBriscaShowHand": "Erekana amakarata yanje",
+  "versusTextBriscaNextTrick": "Iciciro gikurikira",
+  "versusTextSecretSum": "Igiteranyo c'ibanga",
+  "versusTextSecretSumInfo": "Buri mukinyi ahitamwo mw'ibanga igitigiri kuva kuri 1 gushika kuri 3, hanyuma akagerageza gukeka igiteranyo c'ivyo bitigiri bibiri kuva kuri 2 gushika kuri 6. Uwegereye igisubizo kurusha uwundi aratsinda. Iyo begeranye kumwe, barangana.",
+  "versusTextSecretNumber": "Igitigiri c'ibanga",
+  "versusTextTotalGuess": "Keka igiteranyo",
+  "versusTextConfirmChoice": "Emeza",
+  "versusTextBlackjackStand": "Hagarara",
+  "versusTextBoardMatch": "---- na ---- barahiganwa mu mukino wa ****",
+  "versusTextCard": "Ikarata",
+  "versusTextCardMatch": "Amakarata ahuje agaciro",
+  "versusTextCardMatchCorrect": "Ni vyo! +1",
+  "versusTextCardMatchFalse": "Si vyo! -1",
+  "versusTextCardMatchInfo": "Murabe amakarata abiri mu masegonda 20. Iyo afise agaciro kamwe, kanda ku kabuto kawe imbere y'uwundi mukinyi. Uwukanze neza ubwa mbere aronka inota 1; uwukanze amakarata atangana atakaza inota 1. Uwufise amanota menshi ni we atsinda.",
+  "versusTextCardMatchRound": "Amakarata abiri",
+  "versusTextCardMatchTap": "ARAHUYE!",
+  "versusTextCardRank": "agaciro",
+  "versusTextCell": "Akazu",
+  "versusTextClockPass": "Ha terefone",
+  "versusTextClockRunning": "Igihe kirahishijwe. Hagarika igiharuro c'igihe wegere amasegonda atanu uko ushoboye.",
+  "versusTextClockStart": "Tangura kubara igihe",
+  "versusTextClockStop": "HAGARIKA!",
+  "versusTextClockTarget": "Intumbero: 5,000 s",
+  "versusTextClover": "ikimera gifise amababi atatu",
+  "versusTextCoin": "igiceri",
+  "versusTextCrown": "urugori",
+  "versusTextDanceDuel": "Ihiganwa ryo gutamba",
+  "versusTextDanceDuelInfo": "Mwese mubiri mutambe mu masegonda 20 ku ruririmbo canke injyana yahisemwo n'umugwi. Abandi bose bahitamwo uwutsinze.",
+  "versusTextDiamond": "idiyama",
+  "versusTextDiceDuel": "Ihiganwa ryo gutera utubuye tw'umukino",
+  "versusTextDiceDuelInfo": "Buri mukinyi atera akabuye kamwe k'umukino. Uwuronse igitigiri kinini aratsinda; iyo banganye nta wutsinda.",
+  "versusTextDiceRoll": "Tera akabuye",
+  "versusTextDraw": "Munganyije!",
+  "versusTextEmptyCell": "nta kintu kirimwo",
+  "versusTextFaceDown": "ubuso buri hasi",
+  "versusTextFashionShow": "Ihiganwa ryo kwerekana imideri",
+  "versusTextFashionShowInfo": "Muhindurane mwiyerekane mu kugenda nk'aberekana imideri, umwe wese mu buryo bwiwe bw'umwihariko. Umwe wese afise amasegonda 20 atarenga. Umugwi utora uwabikoze neza.",
+  "versusTextFlexibilityDuel": "Ihiganwa ryo kwigorora",
+  "versusTextFlexibilityDuelInfo": "Muhagarare amavi atagondamye, mugerageze gukora ku mano. Uwushika kure kurusha uwundi atagonze amavi ni we atsinda. Ntimwigorore ku nguvu.",
+  "versusTextFloorRaceDuel": "Ihiganwa ryo hasi",
+  "versusTextFloorRaceDuelInfo": "Muryame hasi ahatagira ikibabuza kugenda kandi hatekanye, amaguru yegeranye, amaboko ku mpande z'umubiri. Mugere aho mwumvikanye hafi mutahagurutse. Muhagarare nimwumva mutamerewe neza.",
+  "versusTextHeart": "umutima",
+  "versusTextHigher": "Iruta",
+  "versusTextHigherContinue": "Ikarata ikurikira",
+  "versusTextHigherCorrect": "Ni vyo!",
+  "versusTextHigherLower": "Iruta canke iri munsi",
+  "versusTextHigherLowerInfo": "Muhindurane gukoresha terefone. Umukinyi wese akeka incuro zitanu ko ikarata ikurikira iruta iyo afise canke iri munsi yayo. Ace ni yo karata iruta izindi. Uwaronse inyishu nyinshi nziza aratsinda.",
+  "versusTextHigherPass": "Ha terefone",
+  "versusTextHigherProgress": "Igikekwa",
+  "versusTextHigherReady": "Erekana ikarata yanje",
+  "versusTextHigherWrong": "Si vyo!",
+  "versusTextHighFive": "Ihiganwa ryo kwihuta",
+  "versusTextHighFiveInfo": "Murambure amaboko. Buri mukinyi afise incuro zitatu zo kugerageza gukora ku kuboko kw'uwundi atarakwigiza kure. Muhindurane uruhara inyuma ya buri geragezo.",
+  "versusTextJokeDuel": "Ihiganwa ry'ibitwenza bibi",
+  "versusTextJokeDuelInfo": "Muhindurane kuvuga ibitwenza bibi mudatwenze. Uwutwenga ubwa mbere aratsindwa. Ata n'umwe atwenze, umugwi uhitamwo uwuvuze igitwenza kibereye.",
+  "versusTextLightFalseStart": "Gutangura imbere y'igihe",
+  "versusTextLightFinished": "Birarangiye",
+  "versusTextLightNoReaction": "Nta cakozwe",
+  "versusTextLightNow": "NONEHO!",
+  "versusTextLightPress": "KANDA!",
+  "versusTextLightWait": "RINDIRA",
+  "versusTextLower": "Iri munsi",
+  "versusTextMatched": "zirahuje",
+  "versusTextMemory": "Kwibuka",
+  "versusTextMemoryInfo": "Rondera amakarata abiri abiri ahuye. Iyo uyaronse, uca usubira gukina.",
+  "versusTextObjectFlirtDuel": "Ihiganwa ryo kuryosharyosha ibintu",
+  "versusTextObjectFlirtDuelInfo": "Buri mukinyi abwire ikintu kitagira ubuzima, nk'itara canke umusego, amajambo y'urukundo atwenza kandi ahimbaye. Umugwi utora uwabigize mu buryo butwenza cane.",
+  "versusTextOddsEvens": "Imibare igaburwa na 2 canke itagaburwa na 2",
+  "versusTextOddsEvensInfo": "Muhitemwo imibare igaburwa na 2 canke itagaburwa na 2, hanyuma mwese mwerekane intoke ziri hagati ya 0 na 5 icarimwe. Muziteranye kugira ngo mumenye uwutsinze.",
+  "versusTextParanormalStoryDuel": "Ihiganwa ry'inkuru z'amayobera",
+  "versusTextParanormalStoryDuelInfo": "Buri mukinyi avuga inkuru yiwe idasanzwe cane y'ikintu c'amayobera canke c'ibitangaza. Umugwi utora inkuru itangaje kurusha izindi.",
+  "versusTextPerfectTimer": "Igiharuro c'igihe kibereye",
+  "versusTextPerfectTimerInfo": "Buri mukinyi ategerezwa guhagarika mw'ibanga igiharuro c'igihe kitagaragara, yegereye amasegonda 5,000 uko ashoboye. Muhe terefone uwundi inyuma y'igihe cawe co gukina. Uwegereye cane ico gihe aratsinda.",
+  "versusTextPoker": "Poker y'amakarata atanu",
+  "versusTextPokerDraw": "Emeza amakarata",
+  "versusTextPokerIntro": "Buri mukinyi aronka amakarata atanu kandi ashobora gusubiriza atarenga atatu. Uwufise amakarata meza kurusha ay'uwundi aratsinda. Muhindurane gukoresha terefone.",
+  "versusTextPokerPass": "Ha terefone umukinyi yavuzwe. Ni we wenyene akwiye kwerekana amakarata yiwe.",
+  "versusTextPokerReveal": "Erekana amakarata yanje",
+  "versusTextPokerSelection": "Hitamwo amakarata atarenga atatu yo gusubiriza canke ugumane yose uko ari atanu.",
+  "versusTextPong": "Pong ya kera",
+  "versusTextPongField": "Pong ihagaze. Nyereza agati ko gukubita kari hejuru canke hasi utambitse.",
+  "versusTextPongInfo": "Buri mukinyi agenzura agati kari ku ruhande rwiwe rwa terefone. Uwushikira amanota 3 ubwa mbere aratsinda.",
+  "versusTextPrecision": "Gushika neza ku ntumbero",
+  "versusTextPrecisionAttempt": "Igerageza",
+  "versusTextPrecisionInfo": "Abakinyi bombi bahagarika ikimenyetso cabo kiriko kiragenda cegere hagati uko bashoboye. Buri wese afise amagerageza 3 mu masegonda 15 yose hamwe. Igerageza rimwe rishobora gutanga amanota ashika ku 100. Uwuronse amanota menshi aratsinda.",
+  "versusTextPrecisionLast": "Igerageza rya nyuma",
+  "versusTextPrecisionPoints": "amanota",
+  "versusTextPrecisionStop": "HAGARIKA!",
+  "versusTextPrecisionTarget": "Hagarika ikimenyetso kiriko kiragenda hagati",
+  "versusTextPushUpDuel": "Ihiganwa ryo kwisunura n'amaboko hasi",
+  "versusTextPushUpDuelInfo": "Mwese mubiri mukore incuro nyinshi z'imyimenyerezo yo kuduza no kumanura umubiri ukoresheje amaboko hasi mu masegonda 20. Muharure izakozwe neza gusa; uwukoze nyinshi ni we atsinda. Muhagarare nimwumva ububabare.",
+  "versusTextRockPaper": "Ibuye, urupapuro, umukasi",
+  "versusTextRockPaperInfo": "Mugeze kuri gatatu, mwese mwerekane ibuye, urupapuro canke umukasi. Uwutsinze incuro zibiri muri zitatu aratsinda.",
+  "versusTextSpade": "ikimenyetso c'icumu",
+  "versusTextSquatDuel": "Ihiganwa ryo kugonda amavi",
+  "versusTextSquatDuelInfo": "Mwese mubiri mugonde amavi nk'aho mwicara, muhaguruke, musubiremwo kenshi uko mushoboye mu masegonda 20 mutihuta cane. Muharure izakozwe neza gusa; uwukoze nyinshi aratsinda. Muhagarare nimwumva ububabare.",
+  "versusTextStaring": "Ihiganwa ryo kurabana",
+  "versusTextStaringInfo": "Murabane mu maso. Uwuhumbya canke uwutwenga ubwa mbere aratsindwa.",
+  "versusTextStart": "Tangura",
+  "versusTextTap": "KANDA!",
+  "versusTextTapRace": "Ihiganwa ryo gukanda ningoga",
+  "versusTextTapRaceInfo": "Abakinyi bombi bakanda ku kabuto kabo ningoga uko bashoboye mu masegonda 10. Uwuronse amanota menshi aratsinda.",
+  "versusTextThumbWar": "Intambara y'ibikumwe",
+  "versusTextThumbWarInfo": "Mufatane ibiganza, mugerageze kuzibira igikumwe c'uwundi mu masegonda atatu.",
+  "versusTextTicTacToe": "Ututatu ku murongo",
+  "versusTextTicTacToeInfo": "Muhindurane gukina. Uwuronse ututatu ku murongo aratsinda.",
+  "versusTextTrafficLight": "Itara ry'umuhanda",
+  "versusTextTrafficLightInfo": "Murindire itara ribe icatsi, muce mukanda ku kabuto kanyu. Uwukanze itara rikiri umutuku aba atanguye imbere y'igihe kandi aratsindwa. Uwukanze ningoga kuruta uwundi aratsinda.",
+  "versusTextTurn": "Igihe co gukina:",
+  "versusTextTwerkDuel": "Ihiganwa ryo kuzungazunga amatako",
+  "versusTextTwerkDuelInfo": "Abakinyi bombi batambe akanya gato bazungazunga amatako (twerk). Umugwi utora uwatamvye mu buryo bw'umwihariko cane; kwitabira si ngombwa.",
+  "versusTextVersus": "Versus",
+  "versusTextVs": "VS",
+  "versusTextWanted": "Icishakishwa",
+  "versusTextWantedFind": "Rondera",
+  "versusTextWantedInfo": "Rondera amashusho 3 asa n'icishakishwa mu mashusho 35 ariko aragenda mu gice cawe. Uwuyaronse yose 3 ubwa mbere aratsinda. Inyuma y'amasegonda 20, uwufise amanota menshi aratsinda; amanota angana asigura ko banganye.",
+  "versusTextWins": "aratsinda!",
+  "volumeTooltip": "Ijwi",
+  "wait": "Rindira...",
+  "webLoadGamesFailed": "Ntivyashobotse kuzana imikino. Suzuma ihuzwa ryawe na interineti.",
+  "whatDoYouPreferUpper": "WOHITAMWO IKI?",
+  "yoNuncaUpper": "SINIGEZE...",
+  "rewardShop_reorderPlayers": "Hindura uko abakinyi bakurikirana",
+  "rewardShop_statistics": "Imibare y'umukino",
+  "rewardShop_bottleGame": "Zungurutsa icupa",
+  "rewardShop_playTime": "Igihe co gukina",
+  "rewardShop_features": "Ibiranga umukino",
+  "gameStats_progress": "Aho umukino ugeze",
+  "gameStats_activity": "Maze gukina bingana iki?",
+  "gameStats_time": "Igihe",
+  "gameStats_totalTime": "Igihe cose",
+  "gameStats_prompts": "Ibibazo n'ibigeragezo",
+  "gameStats_gamesAndSpins": "Incuro zo gukina no kuzungurutsa",
+  "gameStats_boardSpaces": "Utuzu tw'ikibaho",
+  "gameStats_group": "Umugwi wanje",
+  "gameStats_groupSize": "Igitigiri c'abagize umugwi",
+  "gameStats_groupPlayers": "Ukina na nde?",
+  "gameStats_averagePlayers": "Igitigiri c'abakinyi ugereranije",
+  "gameStats_noData": "Nta makuru arahari",
+  "gameStats_versusDraws": "Incuro zo guhitamwo ku mahirwe muri Versus",
+  "gameStats_versusMatches": "Incuro zo gukina buri buryo bwa Versus",
+  "gameStats_trackingNotice": "Ibiharuro bishasha bitangura kubikwa kuva kuri iri vugururwa.",
+  "gameStats_spins": "Incuro zo kuzungurutsa",
+  "rouletteModeForFun": "Kwinezereza"
+}

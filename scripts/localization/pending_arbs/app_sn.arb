@@ -1,0 +1,589 @@
+{
+  "@@locale": "sn",
+  "achievementDescription_christmas_list_switch": "PaKisimusi, chinja mutambi kubva parondedzero yaSanta yevana vanoita zvakanaka kuenda kune yevanoita misikanzwa, kana kudzokera.",
+  "achievementDescription_countdown_100": "Ziva mitsara 100 ye3, 2, 1...!",
+  "achievementDescription_countdown_300": "Ziva mitsara 300 ye3, 2, 1...!",
+  "achievementDescription_countdown_all": "Ziva mitsara yose ye3, 2, 1...!",
+  "achievementDescription_daredevil_100": "Ziva denho 100.",
+  "achievementDescription_daredevil_all": "Ziva denho dzose.",
+  "achievementDescription_easter_eggs": "Wana mazai manomwe akavanzwa paIsita.",
+  "achievementDescription_filthy_rich": "Ita kuti uve nemapoinzi 1,000 panguva imwe chete.",
+  "achievementDescription_generic_321_played": "Tamba 3, 2, 1...!",
+  "achievementDescription_generic_all_played": "Edza mhando dzose dzemitambo.",
+  "achievementDescription_generic_impostor_played": "Tamba Munyengeri kamwe chete.",
+  "achievementDescription_generic_most_likely_played": "Tamba Ndiani angangoita...?",
+  "achievementDescription_generic_never_played": "Tamba Handisati ndambo...",
+  "achievementDescription_generic_teams_played": "Tamba Denho dzemapoka.",
+  "achievementDescription_generic_terrible_played": "Tamba Sarudzo dzakaipisisa.",
+  "achievementDescription_generic_truth_dare_played": "Tamba Chokwadi kana Denho.",
+  "achievementDescription_generic_versus_played": "Tamba Versus kamwe chete.",
+  "achievementDescription_halloween_jokers": "Wana majoker mana eHalloween ari mumapoka ose maviri emakadhi.",
+  "achievementDescription_horse_race_four_suits": "Kunda uchishandisa imwe neimwe yemhando ina dzemakadhi.",
+  "achievementDescription_horse_race_played": "Tanga mujaho wemabhiza.",
+  "achievementDescription_impostor_100": "Ziva mashoko 100 akasiyana evatambiwo zvavo muna Munyengeri.",
+  "achievementDescription_impostor_all": "Ziva mashoko ose evatambiwo zvavo muna Munyengeri.",
+  "achievementDescription_impostor_role_master": "Muna Munyengeri, kunda nemutambi mumwe chete semutambiwo zvake, semunyengeri uye semupindi wepachivande.",
+  "achievementDescription_minigame_explorer": "Tamba mitambo midiki yose iri muunganidzwa wemitambo.",
+  "achievementDescription_most_likely_legend": "Ziva mibvunzo yose yeNdiani angangoita...?",
+  "achievementDescription_never_100": "Ziva mitsara 100 yeHandisati ndambo...",
+  "achievementDescription_never_300": "Ziva mitsara 300 yeHandisati ndambo...",
+  "achievementDescription_never_500": "Ziva mitsara 500 yeHandisati ndambo...",
+  "achievementDescription_never_all": "Ziva mitsara yose yeHandisati ndambo...",
+  "achievementDescription_roulette_master_of_gambling": "Hwina bheti rawaisa pazero murureta.",
+  "achievementDescription_roulette_place_your_bets": "Tamba rureta kamwe chete.",
+  "achievementDescription_team_challenge_champion": "Ziva denho dzose dzemapoka.",
+  "achievementDescription_terrible_decisions_expert": "Ziva sarudzo dzose dzakaipisisa.",
+  "achievementDescription_truth_seeker": "Ziva mibvunzo yose yechokwadi.",
+  "achievementDescription_wombo_combo_champion": "Pedzisa mutambo weWombo Combo.",
+  "achievementDescription_wombo_combo_geek": "Ziva mibvunzo yose yeruzivo.",
+  "achievementEasterEgg": "Zai reIsita rakavanzwa",
+  "achievementsCount": "{completed} pa{total} zvavhurwa",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "achievementsLoadError": "Hazvina kukwanisa kuverenga zvawafambira mberi.",
+  "achievementsLocked": "Chakakiiwa",
+  "achievementsPlayUnavailable": "Google Play Games haisi kushanda. Unogona kuona zvawakawana pano.",
+  "achievementsRefreshProgress": "Gadziridza zvawawana",
+  "achievementsTitle": "Zvawakabudirira kuita",
+  "achievementsUnlocked": "Chavhurwa",
+  "achievementTitle_christmas_list_switch": "Kisimusi: Vana vakanaka kana vanoita misikanzwa?",
+  "achievementTitle_countdown_100": "3, 2, 1...!: Mutambi mutsva",
+  "achievementTitle_countdown_300": "3, 2, 1...!: Nyanzvi",
+  "achievementTitle_countdown_all": "3, 2, 1...!: Shasha",
+  "achievementTitle_daredevil_100": "Chokwadi kana Denho: Gamba",
+  "achievementTitle_daredevil_all": "Chokwadi kana Denho: Gamba II",
+  "achievementTitle_easter_eggs": "Isita: Muvhimi wemazai",
+  "achievementTitle_filthy_rich": "Shoroma",
+  "achievementTitle_generic_321_played": "3, 2, 1...!: Kuverenga kwatanga",
+  "achievementTitle_generic_all_played": "Muongorori wemitambo yemafaro",
+  "achievementTitle_generic_impostor_played": "Munyengeri: Ari kufungidzirwa",
+  "achievementTitle_generic_most_likely_played": "Ndiani angangoita...?: Sarudzo yekutanga",
+  "achievementTitle_generic_never_played": "Handisati ndambo...: Raundi rekutanga",
+  "achievementTitle_generic_teams_played": "Denho dzemapoka: Mutambi wechikwata",
+  "achievementTitle_generic_terrible_played": "Sarudzo dzakaipisisa: Sarudzo inonetsa",
+  "achievementTitle_generic_truth_dare_played": "Chokwadi kana Denho: Chijana chako",
+  "achievementTitle_generic_versus_played": "Versus: Kukwikwidzana kwekutanga",
+  "achievementTitle_halloween_jokers": "Majoker mana ekuguma kwenyika",
+  "achievementTitle_horse_race_four_suits": "Mujaho wemabhiza: Mhando ina dzemakadhi",
+  "achievementTitle_horse_race_played": "Mujaho wemabhiza: Panotangira mujaho",
+  "achievementTitle_impostor_100": "Munyengeri: Nyanzvi yekunyengera",
+  "achievementTitle_impostor_all": "Munyengeri: Shasha",
+  "achievementTitle_impostor_role_master": "Nyanzvi yezvinzvimbo zvose",
+  "achievementTitle_minigame_explorer": "Muongorori wemitambo midiki",
+  "achievementTitle_most_likely_legend": "Shasha yeNdiani angangoita...?",
+  "achievementTitle_never_100": "Handisati ndambo...: Mutambi mutsva",
+  "achievementTitle_never_300": "Handisati ndambo...: Mutambi anogara achitamba",
+  "achievementTitle_never_500": "Handisati ndambo...: Nyanzvi",
+  "achievementTitle_never_all": "Handisati ndambo...: Shasha",
+  "achievementTitle_roulette_master_of_gambling": "Rureta: Nyanzvi yekubheja",
+  "achievementTitle_roulette_place_your_bets": "Rureta: Isai mabheti enyu",
+  "achievementTitle_team_challenge_champion": "Shasha yedenho dzemapoka",
+  "achievementTitle_terrible_decisions_expert": "Nyanzvi yesarudzo dzakaipisisa",
+  "achievementTitle_truth_seeker": "Chokwadi kana Denho: Mutsvaki wechokwadi",
+  "achievementTitle_wombo_combo_champion": "Shasha yeWombo Combo",
+  "achievementTitle_wombo_combo_geek": "Nyanzvi yeWombo Combo",
+  "add": "Wedzera",
+  "addNamesHint": "Wedzera mazita",
+  "addNamesUnlockModes": "Wedzera vatambi kuti uvhure mimwe mitambo, denho nemibvunzo",
+  "adultWarning": "App iyi ine nyaya dzevakuru uye dzinotaura nezvedoro. Yakagadzirirwa vanhu vakuru chete",
+  "appearanceApply": "Shandisa",
+  "appearanceBlue": "Bhuruu",
+  "appearanceButton": "Bhatani {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "appearanceDarkMode": "Chitarisiko chine rima",
+  "appearanceEventInterface": "Chitarisiko chemhemberero",
+  "appearanceGreen": "Girini",
+  "appearanceInvalidColor": "Ruvara ruchena nerutema harubvumidzwi.",
+  "appearanceLightColor": "Ruvara rwechitarisiko chakajeka",
+  "appearanceNormalOnly": "Zvinoshanda pachitarisiko chenguva dzose; nguva dzemhemberero dzinochengeta mavara adzo.",
+  "appearanceRed": "Tsvuku",
+  "appearanceTitle": "Chitarisiko",
+  "appStartupFailed": "Wombo Combo haina kukwanisa kutanga.\n{error}",
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "back": "Dzokera",
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "betOnWinningHorse": "Bhejai bhiza ramunofunga kuti richakunda",
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "blueTeam": "Chikwata chebhuruu",
+  "bugReportAdditionalInfoHint": "Chii chakaitika? Wanga uchitarisira kuti chii chiitike?",
+  "bugReportAdditionalInfoLabel": "Mamwe mashoko",
+  "bugReportCategoryFunctionality": "Mashandiro",
+  "bugReportCategoryOther": "Zvimwe",
+  "bugReportCategoryTranslation": "Kushandura mutauro",
+  "bugReportDiagnosticsNote": "Mashoko ehunyanzvi echidzitiro chauri kuona anowedzerwa otomatiki. Mazita evatambi haawedzerwi.",
+  "bugReportSend": "Tumira ripoti",
+  "bugReportSendFailed": "Ripoti harina kukwanisa kutumirwa",
+  "bugReportSendFailedCopied": "Ripoti harina kukwanisa kutumirwa. Rakopwa kuti unamate kune imwe nzvimbo.",
+  "bugReportSending": "Rava kutumirwa…",
+  "bugReportSent": "Ripoti ratumirwa zvakanaka",
+  "bugReportTitle": "Zivisa dambudziko",
+  "bugReportTypeLabel": "Rudzi rwedambudziko",
+  "cellChallengeTitle": "Denho",
+  "cellGeekQuestionTitle": "Mubvunzo weruzivo",
+  "cellLabel": "Bhokisi:",
+  "cellNumber": "Bhokisi {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "Shanduko dzinochengetedzwa otomatiki",
+  "choose": "Sarudza:",
+  "christmasGoodTeam": "Vana vanoita zvakanaka",
+  "christmasNaughtyTeam": "Vana vanoita misikanzwa",
+  "congratulations": "Makorokoto!",
+  "continueButton": "Enderera mberi",
+  "currentPlayers": "Vatambi varipo ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dareUpper": "DENHO",
+  "deck": "Boka remakadhi",
+  "deckCards": "{count, plural, =0{makadhi 0} =1{kadhi 1} other{makadhi {count}}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "discards": "Makadhi araswa",
+  "drawCard": "Tora kadhi",
+  "duplicateName": "Zita iri ragara riripo",
+  "empty": "Hapana chinhu",
+  "enterName": "Ndapota nyora zita",
+  "everyoneWins": "Vose vakunda!",
+  "firstPlayer": "Mutambi wekutanga",
+  "fortuneWheel": "Vhiri rerombo",
+  "game321Drink": "3, 2, 1...!",
+  "gameBoardNotConfigured": "Dambudziko: Bhodhi harina kugadzirirwa",
+  "gameDrinkRoulette": "Rureta",
+  "gameHorseRace": "Mujaho wemabhiza",
+  "gameImpostor": "Munyengeri",
+  "gameMostLikely": "Ndiani angangoita...?",
+  "gameTerribleDecisions": "Sarudzo dzakaipisisa",
+  "gameTruthDare": "Chokwadi kana Denho",
+  "gameWomboCombo": "Wombo Combo",
+  "gameYoNunca": "Handisati ndambo...",
+  "homeWidgetFirstLaunch": "Vhura app kamwe chete kuti widget iri pasikirini yekutanga ishande",
+  "horseRaceProgressA11y": "{suit}: nhanho {position} pa{total}",
+  "@horseRaceProgressA11y": {
+    "placeholders": {
+      "suit": {
+        "type": "String"
+      },
+      "position": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextAllImpostorsFound": "Vanyengeri vose vawanikwa!",
+  "impostorTextAtLeastThree": "Panodiwa vatambi vanosvika 3 kana kupfuura.",
+  "impostorTextBeginDiscussion": "Tanga hurukuro",
+  "impostorTextChooseElimination": "Sarudza waunoda kubvisa. Haukwanisi kuzvivhotera.",
+  "impostorTextConfirmVote": "Simbisa vhoti",
+  "impostorTextDescribeWords": "Tsanangurai mashoko musingaatauri pachawo. Tsvagai ari kunyepedzera.",
+  "impostorTextEliminatedPlayer": "Mutambi abviswa",
+  "impostorTextEveryonesRoles": "Zvinzvimbo zvevatambi vose",
+  "impostorTextFinishRevealRoles": "Pedzisa uye ratidza zvinzvimbo",
+  "impostorTextFirstToSpeak": "Anotanga kutaura",
+  "impostorTextGameOver": "Mutambo wapera",
+  "impostorTextHideCard": "Viga kadhi",
+  "impostorTextImpostor": "Munyengeri",
+  "impostorTextImpostorCard": "Ndiwe munyengeri. Usaita kuti vamwe vazive!",
+  "@impostorTextImpostorCard": {
+    "description": "Social deduction / bluffing game: the impostor must avoid being recognized by other players. 'Blend in' means act inconspicuously, not physically mix substances."
+  },
+  "impostorTextImpostorCounter": "Vanyengeri (hapana shoko)",
+  "impostorTextImpostorsWin": "Vanyengeri vakaenzana kana kupfuura vamwe vatambi vasara pakuwanda.",
+  "impostorTextKeyWords": "Mashoko makuru",
+  "impostorTextKeyWordsInfo": "Shoko guru rimwe chete rinobvumidzwa pavatambiwo zvavo vaviri (asingapfuuri matatu). Mashoko anogoverwa: mutambi mumwe nemumwe anowana kadhi rimwe chete.",
+  "impostorTextManualVotingInfo": "Sarudzai nzira yamunoda kuvhota nayo. App haizochengeti mavhoti acho.",
+  "impostorTextMultipleRounds": "Maraundi akawanda ekuvhota",
+  "impostorTextMultipleRoundsInfo": "Dzokororai kusvikira vanyengeri vose vawanikwa kana kuti vaenzana nevamwe vatambi vasara pakuwanda.",
+  "impostorTextNewGame": "Mutambo mutsva",
+  "impostorTextNextPlayer": "Mutambi anotevera",
+  "impostorTextNextRound": "Raundi rinotevera",
+  "impostorTextPassTo": "Ipai kuna",
+  "impostorTextPassVoter": "Ipa mudziyo kumunhu ari kuvhota. Hapana mumwe anofanira kuona waanosarudza.",
+  "impostorTextPlayerCount": "Vatambi {count}",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRegular": "Wenguva dzose",
+  "impostorTextRevealCard": "Ratidza kadhi",
+  "impostorTextRoleLimits": "Vanyengeri: vave vashoma pane hafu. Vanyengeri nevapindi vepachivande pamwe chete: vasapfuure hafu yevatambi.",
+  "impostorTextRoleValue": "Chinzvimbo: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextRoundNumber": "Raundi {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextSecretCard": "Kadhi rako rakavanzika",
+  "impostorTextSecretVoting": "Kuvhota pachivande",
+  "impostorTextSecretVotingInfo": "Mutambi mumwe nemumwe anovhota ari ega.",
+  "impostorTextSeeFinalResult": "Ona zvabuda pakupedzisira",
+  "impostorTextSetUpGame": "Gadzirira mutambo",
+  "impostorTextShowCandidates": "Ratidza vanogona kuvhoterwa",
+  "impostorTextStartError": "Mutambo hauna kukwanisa kutanga. Tarisa marongero.",
+  "impostorTextStartGame": "Tanga mutambo",
+  "impostorTextStartSecretVoting": "Tanga kuvhota pachivande",
+  "impostorTextTimeToGiveClues": "Nguva yekupa zvinobatsira pakufungidzira!",
+  "impostorTextUndercover": "Mupindi wepachivande",
+  "impostorTextUndercoverCounter": "Vapindi vepachivande (shoko rakada kufanana)",
+  "impostorTextUndercoverInfo": "Mupindi wepachivande anowana shoko rakasiyana uye haazivi chinzvimbo chake.",
+  "impostorTextVoteAgain": "Vhotazve",
+  "impostorTextVotesCount": "Mavhoti {count}",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingComplete": "Kuvhota kwapera.",
+  "impostorTextVotingResults": "Zvabuda pakuvhota",
+  "impostorTextVotingTie": "Vaenzana: hapana anobviswa.",
+  "lastPlayer": "Mutambi wekupedzisira",
+  "managePlayers": "Kuronga vatambi",
+  "managePlayersButton": "Ronga vatambi",
+  "manageTeam": "Ronga chikwata",
+  "mostLikelyUpper": "NDIANI ANGANGOITA...?",
+  "myBets": "Mabheti angu:",
+  "nameTooLong": "Zita harifaniri kudarika mavara 15",
+  "next": "Tevera",
+  "nextChallenge": "Denho inotevera",
+  "nextPlayer": "Mutambi anotevera",
+  "noBetsYet": "Hapasati paine mabheti",
+  "noChanges": "HAPANA CHACHINJWA",
+  "placeYourBets": "Isai mabheti enyu!",
+  "playAgain": "Tambazve",
+  "playerNameHint": "Zita remutambi",
+  "playersLabel": "Vatambi:",
+  "playersReady": "{count, plural, =1{mutambi 1 agadzirira} other{vatambi {count} vagadzirira}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playerWon": "{player} akunda mutambo",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "preferenceTitle": "Ungasarudza chii?",
+  "previous": "Chapfuura",
+  "privacyOptionsTooltip": "Sarudzo dzekuvanzika kwemashoko",
+  "raceAboutToStart": "Mujaho wava kuda kutanga!",
+  "redTeam": "Chikwata chitsvuku",
+  "rewardShop_balance": "Mapoinzi asara",
+  "rewardShop_billiards": "Bhora remutambo wepool",
+  "rewardShop_bowling": "Pini yebowling",
+  "rewardShop_bunny": "Tsuro yeIsita",
+  "rewardShop_buy": "Tenga",
+  "rewardShop_can": "Gaba rechinwiwa chinotapira",
+  "rewardShop_controller": "Mudziyo wekutamba nawo",
+  "rewardShop_dart": "Museve mudiki wedarts",
+  "rewardShop_disco": "Bhora rinopenya redhisiko",
+  "rewardShop_fortuneWheel": "Vhiri rerombo",
+  "rewardShop_gift": "Santa Claus",
+  "rewardShop_glass": "Girazi risina chinhu",
+  "rewardShop_heel": "Shangu ine chitsitsinho chakareba",
+  "rewardShop_horse": "Bhiza",
+  "rewardShop_ice": "Chidimbu cheaizi",
+  "rewardShop_images": "Mifananidzo yevatambi",
+  "rewardShop_impostor": "Munyengeri",
+  "rewardShop_joker": "Joker",
+  "rewardShop_linkedPlayers": "Batanidza vatambi",
+  "rewardShop_manualIcons": "Sarudza mifananidzo yevatambi",
+  "rewardShop_nextRefresh": "Zvichavandudzwa munguva ye{time}",
+  "rewardShop_phone": "Foni",
+  "rewardShop_pumpkin": "Nhanga",
+  "rewardShop_soda": "Bhodhoro rechinwiwa chinotapira",
+  "rewardShop_title": "Chitoro chemibayiro",
+  "rouletteBlack": "Nhema",
+  "rouletteBlackUpper": "NHEMA",
+  "rouletteColorResult": "Ruvara: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "rouletteColumnOne": "Koramu 1",
+  "rouletteColumnThree": "Koramu 3",
+  "rouletteColumnTwo": "Koramu 2",
+  "rouletteEven": "Nhamba dzinogovanika na2",
+  "rouletteEvenUpper": "NHAMBA DZINOGOVANIKA NA2",
+  "rouletteFirstDozen": "Boka rekutanga renhamba 12",
+  "rouletteGreen": "Girini",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteOdd": "Nhamba dzisingagovaniki na2",
+  "rouletteOddUpper": "NHAMBA DZISINGAGOVANIKI NA2",
+  "roulettePayoutTwoToOne": "2 pa1",
+  "rouletteRed": "Tsvuku",
+  "rouletteRedUpper": "TSVUKU",
+  "rouletteResult": "Zvabuda murureta",
+  "rouletteSecondDozen": "Boka rechipiri renhamba 12",
+  "rouletteThirdDozen": "Boka rechitatu renhamba 12",
+  "secondsRemaining": "masekonzi asara",
+  "skipTimer": "Svetuka kuverenga nguva",
+  "spinRoulette": "Tenderedza rureta",
+  "startRace": "Tanga mujaho",
+  "startTimer": "Tanga kuverenga nguva",
+  "suitBastos": "Tsvimbo",
+  "suitCopas": "Mikombe",
+  "suitEspadas": "Mapakatwa",
+  "suitOros": "Mari dzesimbi",
+  "supportLicenses": "Nezve Wombo Combo",
+  "supportOnlineProjects": "Unogona kundibatsira kuti mapurojekiti angu arambe ari paindaneti!",
+  "supportOpenLinkFailed": "Link haina kukwanisa kuvhurwa.",
+  "supportOtherProjects": "Mamwe mapurojekiti",
+  "supportProjectTooltip": "Tsigira purojekiti",
+  "tapAnywhereToContinue": "Baya chero papi kuti uenderere mberi",
+  "tapDiceToRoll": "Baya dhayisi\nkuti urikande",
+  "tapToSkip": "Baya kuti usvetuke",
+  "teams": "Zvikwata",
+  "thanksForPlaying": "Tinotenda nekutamba Wombo Combo!",
+  "timeUp": "Nguva yapera!",
+  "truthTitle": "Chokwadi",
+  "truthUpper": "CHOKWADI",
+  "turnOf": "Chijana cha:",
+  "versusTextArmWrestle": "Kukwikwidzana nekutsikirirana maoko",
+  "versusTextArmWrestleInfo": "Isai magokora enyu patafura yakasimba, batanidzai zvanza zvenyu uye edzai kutsikirira ruoko rwemupikisi pasi. Mirai ipapo kana muchirwadziwa.",
+  "versusTextBetPrompt": "Munofunga kuti ndiani achakunda? Isai mabheti enyu!",
+  "versusTextBlackjack": "Blackjack",
+  "versusTextBlackjackHit": "Tora rimwe kadhi",
+  "versusTextBlackjackInfo": "Mutambi mumwe nemumwe anowana makadhi maviri. Anogona kutora mamwe kana kumira. Ane huwandu hwepamusoro husingapfuuri 21 ndiye anokunda.",
+  "minigamesTitle": "Mitambo midiki",
+  "versusTextConnectFour": "Zvina mumutsetse",
+  "versusTextConnectFourInfo": "Donhedza chidimbu mukoramu. Anokunda ndiye anoisa zvidimbu zvina mumutsetse wakachinjika, wakatwasuka kana wakatsveyama.",
+  "versusTextSlidingTicTacToe": "Zvitatu mumutsetse zvinofamba",
+  "versusTextSlidingTicTacToeInfo": "Isa zvidimbu zvitatu pamutambi mumwe nemumwe, mozozvifambisa kusvika kuzvijana zvimwe zvishanu pamutambi. Fambisa chimwe chidimbu chako kuenda panzvimbo isina chinhu. Anokunda ndiye anoita mutsetse wezvitatu. Kana pasina anokunda mushure mezvijana zvisere pamutambi, vaenzana.",
+  "versusTextSelectPiece": "Sarudza chidimbu",
+  "versusTextSelectDestination": "Sarudza bhokisi risina chinhu",
+  "versusTextBrisca": "Brisca",
+  "versusTextBriscaInfo": "Mutambi mumwe nemumwe anopiwa makadhi matatu, motamba maraundi matatu. Kadhi repamusoro rerudzi runokunda ndiro rinokunda, kana kuti repamusoro rerudzi rwekadhi rakatanga. Anokunda ndiye anotanga raundi rinotevera.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Anokunda maraundi akawanda ndiye anokunda mutambo.",
+  "versusTextBriscaTrump": "Rudzi runokunda",
+  "versusTextBriscaShowHand": "Ratidza makadhi angu",
+  "versusTextBriscaNextTrick": "Raundi rinotevera",
+  "versusTextSecretSum": "Huwandu hwepachivande",
+  "versusTextSecretSumInfo": "Mutambi mumwe nemumwe anosarudza pachivande nhamba kubva pa1 kusvika pa3, ofungidzira huwandu hwenhamba dzacho mbiri kubva pa2 kusvika pa6. Ane fungidziro iri pedyo zvikuru ndiye anokunda. Kana vari pedyo zvakaenzana, vaenzana.",
+  "versusTextSecretNumber": "Nhamba yakavanzika",
+  "versusTextTotalGuess": "Fungidzira huwandu",
+  "versusTextConfirmChoice": "Simbisa",
+  "versusTextBlackjackStand": "Mira",
+  "versusTextBoardMatch": "---- na ---- vari kukwikwidzana mu ****",
+  "versusTextCard": "Kadhi",
+  "versusTextCardMatch": "Makadhi akaenzana",
+  "versusTextCardMatchCorrect": "Wagona! +1",
+  "versusTextCardMatchFalse": "Wakanganisa! -1",
+  "versusTextCardMatchInfo": "Tarisai makadhi maviri kwemasekonzi 20. Kana ese aine nhamba imwe chete, baya bhatani rako pamberi pemumwe mutambi. Anotanga kubaya zvakarurama anowana poinzi 1; kubaya kana nhamba dzacho dzakasiyana kunobvisa poinzi 1. Ane mapoinzi akawanda anokunda.",
+  "versusTextCardMatchRound": "Mapeya",
+  "versusTextCardMatchTap": "AKAENZANA!",
+  "versusTextCardRank": "kukosha",
+  "versusTextCell": "Bhokisi",
+  "versusTextClockPass": "Ipa foni kuna",
+  "versusTextClockRunning": "Nguva yakavanzwa. Misa wachi uchiedza kuswedera kumasekonzi mashanu zvakanyanya.",
+  "versusTextClockStart": "Tanga wachi",
+  "versusTextClockStop": "MISA!",
+  "versusTextClockTarget": "Chinangwa: 5.000 s",
+  "versusTextClover": "shizha rine zvikamu zvitatu",
+  "versusTextCoin": "mari yesimbi",
+  "versusTextCrown": "korona",
+  "versusTextDanceDuel": "Kukwikwidzana kwekutamba",
+  "versusTextDanceDuelInfo": "Tambai mose kwemasekonzi 20 muchitevedza rwiyo kana mutinhimira wasarudzwa nechikwata. Vamwe vose vanosarudza anokunda.",
+  "versusTextDiamond": "dhaimondi",
+  "versusTextDiceDuel": "Makwikwi ekukanda madhayisi",
+  "versusTextDiceDuelInfo": "Mutambi mumwe nemumwe anokanda dhayisi rimwe. Ane nhamba huru anokunda; kana dzakaenzana, vaenzana.",
+  "versusTextDiceRoll": "Kanda dhayisi",
+  "versusTextDraw": "Makaenzana!",
+  "versusTextEmptyCell": "hapana chinhu",
+  "versusTextFaceDown": "rakatarisa pasi",
+  "versusTextFashionShow": "Kukwikwidzana kwekuratidza fashoni",
+  "versusTextFashionShowInfo": "Fambai muchitevedzana sevanoratidza fashoni, umwe neumwe nenzira yake yakasiyana. Mumwe nemumwe ane masekonzi anosvika 20. Chikwata chinovhotera afamba zvakanakisisa.",
+  "versusTextFlexibilityDuel": "Makwikwi ekugona kutambanuka",
+  "versusTextFlexibilityDuelInfo": "Mirai mabvi akatwasuka, moedza kubata zvigunwe zvetsoka dzenyu. Anosvika kure zvikuru asingapeti mabvi ndiye anokunda. Musazvimanikidze kutambanuka.",
+  "versusTextFloorRaceDuel": "Mujaho wepasi",
+  "versusTextFloorRaceDuelInfo": "Rarai pasi pakachengeteka pasina zvipingaidzo, makumbo enyu akabatana uye maoko ari parutivi rwemuviri. Kwikwidzanai kusvika pamunenge mabvumirana pedyo musina kusimuka. Mirai kana muchinzwa kusagadzikana.",
+  "versusTextHeart": "moyo",
+  "versusTextHigher": "Repamusoro",
+  "versusTextHigherContinue": "Kadhi rinotevera",
+  "versusTextHigherCorrect": "Wagona!",
+  "versusTextHigherLower": "Repamusoro kana repasi",
+  "versusTextHigherLowerInfo": "Chinjanai kushandisa foni. Mutambi mumwe nemumwe anofungidzira kashanu kana kadhi rinotevera riri repamusoro kana repasi. Ace ndiro kadhi repamusoro. Ane mhinduro dzakarurama dzakawanda ndiye anokunda.",
+  "versusTextHigherPass": "Ipa foni kuna",
+  "versusTextHigherProgress": "Fungidziro",
+  "versusTextHigherReady": "Ratidza kadhi rangu",
+  "versusTextHigherWrong": "Wakanganisa!",
+  "versusTextHighFive": "Makwikwi ekuita zvinhu nekukurumidza",
+  "versusTextHighFiveInfo": "Tambanudzai maoko enyu. Mumwe nemumwe ane mikana mitatu yekuedza kubata ruoko rwemumwe asati arubvisa. Chinjanai zvinzvimbo mushure mekuedza kwega kwega.",
+  "versusTextJokeDuel": "Makwikwi emajee akaipa",
+  "versusTextJokeDuelInfo": "Chinjanai kutaura majee asina kunaka musingaseki. Anotanga kuseka anokundwa. Kana pasina aseka, chikwata chinosarudza ane jee rinonyanya kusekesa.",
+  "versusTextLightFalseStart": "Kutanga nguva isati yasvika",
+  "versusTextLightFinished": "Zvapera",
+  "versusTextLightNoReaction": "Hapana chaitwa",
+  "versusTextLightNow": "CHITANGAI!",
+  "versusTextLightPress": "BAYA!",
+  "versusTextLightWait": "MIRIRA",
+  "versusTextLower": "Repasi",
+  "versusTextMatched": "akaenzana",
+  "versusTextMemory": "Ndangariro",
+  "versusTextMemoryInfo": "Tsvagai mapeya emakadhi akafanana. Kana wawana peya, unopiwa chimwe chijana.",
+  "versusTextObjectFlirtDuel": "Makwikwi ekupfimba zvinhu",
+  "versusTextObjectFlirtDuelInfo": "Mutambi mumwe nemumwe ataure mashoko anonakidza uye anosetsa achirumbidza chinhu chisina upenyu, chakaita serambi kana piro. Chikwata chinovhotera anenge anyanya kusekesa.",
+  "versusTextOddsEvens": "Nhamba dzinogovanika na2 kana dzisingagovaniki na2",
+  "versusTextOddsEvensInfo": "Sarudzai nhamba dzinogovanika na2 kana dzisingagovaniki na2, mozoratidza zvigunwe kubva pa0 kusvika pa5 panguva imwe chete. Zviwedzerei kuti muzive anokunda.",
+  "versusTextParanormalStoryDuel": "Makwikwi enyaya dzemashura",
+  "versusTextParanormalStoryDuelInfo": "Mutambi mumwe nemumwe anotaurira vamwe nyaya yake inoshamisa kupfuura dzose yezvinhu zvemashura kana zvakavanzika. Chikwata chinovhotera nyaya inoshamisa zvikuru.",
+  "versusTextPerfectTimer": "Wachi chaiyo",
+  "versusTextPerfectTimerInfo": "Mutambi mumwe nemumwe anofanira kumisa pachivande wachi yakavanzika pedyo nemasekonzi 5.000 sezvaanogona. Chinjanai foni mushure mechijana chega chega. Ari pedyo zvikuru ndiye anokunda.",
+  "versusTextPoker": "Poker yemakadhi mashanu",
+  "versusTextPokerDraw": "Simbisa makadhi",
+  "versusTextPokerIntro": "Mutambi mumwe nemumwe anopiwa makadhi mashanu uye anogona kuchinjanisa anosvika matatu. Ane makadhi akanakisisa ndiye anokunda. Chinjanai foni pamuchinjana.",
+  "versusTextPokerPass": "Ipa foni kumutambi ataurwa. Iye oga ndiye anofanira kuratidza makadhi ake.",
+  "versusTextPokerReveal": "Ratidza makadhi angu",
+  "versusTextPokerSelection": "Sarudza makadhi anosvika matatu ekuchinjanisa, kana kuchengeta mashanu ose.",
+  "versusTextPong": "Pong yekare",
+  "versusTextPongField": "Pong yakatwasuka. Svetedza chimuti chekurova bhora chiri kumusoro kana pasi zvakachinjika.",
+  "versusTextPongInfo": "Mutambi mumwe nemumwe anodzora chimuti chekurova bhora chiri kumucheto kwake kwefoni. Anotanga kuwana mapoinzi 3 anokunda.",
+  "versusTextPrecision": "Kunanga chaiko",
+  "versusTextPrecisionAttempt": "Mukana",
+  "versusTextPrecisionInfo": "Vatambi vose vari vaviri vanomisa chiratidzo chavo chinofamba chiri pedyo nepakati sezvavanogona. Mumwe nemumwe ane mikana 3 mumasekonzi 15 ose pamwe chete. Mukana umwe neumwe unopa mapoinzi anosvika 100. Ane mapoinzi akawanda ndiye anokunda.",
+  "versusTextPrecisionLast": "Mukana wekupedzisira",
+  "versusTextPrecisionPoints": "mapoinzi",
+  "versusTextPrecisionStop": "MISA!",
+  "versusTextPrecisionTarget": "Misa chiratidzo chinofamba chiri pakati",
+  "versusTextPushUpDuel": "Makwikwi ekusimudza muviri nemaoko",
+  "versusTextPushUpDuelInfo": "Simudzai nekudzikisa miviri yenyu nemaoko pasi kakawanda sezvamunogona mumasekonzi 20, muchidzora mafambiro enyu (push-up). Verengai zvakapedzwa zvakanaka chete. Anenge aita zvakawanda ndiye anokunda. Mirai kana muchinzwa kurwadziwa.",
+  "versusTextRockPaper": "Dombo, bepa, chigero",
+  "versusTextRockPaperInfo": "Paverengwa kusvika pamatatu, mose ratidzai dombo, bepa kana chigero. Anokunda kaviri pamitambo mitatu ndiye anokunda.",
+  "versusTextSpade": "piki",
+  "versusTextSquatDuel": "Makwikwi ekukotamisa mabvi nekusimuka",
+  "versusTextSquatDuelInfo": "Mose muri vaviri kotamisai mabvi sokugara pachigaro, mopindazve pakumira, kakawanda sezvamunogona mumasekonzi 20 muchidzora mafambiro. Verengai akapedzwa zvakanaka chete; anoita zvakawanda anokunda. Mirai kana muchinzwa kurwadziwa.",
+  "versusTextStaring": "Makwikwi ekutarisana",
+  "versusTextStaringInfo": "Tarisanai mumaziso. Anotanga kubwaira kana kuseka ndiye anokundwa.",
+  "versusTextStart": "Tanga",
+  "versusTextTap": "BAYA!",
+  "versusTextTapRace": "Makwikwi ekubaya nekumhanya",
+  "versusTextTapRaceInfo": "Mutambi mumwe nemumwe anobaya bhatani rake kakawanda sezvaanogona kwemasekonzi 10. Ane mapoinzi akawanda anokunda.",
+  "versusTextThumbWar": "Hondo yezvigunwe zvikuru zvemaoko",
+  "versusTextThumbWarInfo": "Batanidzai maoko moedza kutsikirira chigunwe chikuru chemumwe mutambi kwemasekonzi matatu.",
+  "versusTextTicTacToe": "Zvitatu mumutsetse",
+  "versusTextTicTacToeInfo": "Chinjanai kutamba. Anoisa zvidimbu zvitatu mumutsetse anokunda.",
+  "versusTextTrafficLight": "Marobhoti emumugwagwa",
+  "versusTextTrafficLightInfo": "Mirirai kuti ruvara ruve girini, mobaya bhatani renyu. Kubaya pachiri tsvuku kutanga nguva isati yasvika uye munokundwa. Anokurumidza kubaya kana pava negirini ndiye anokunda.",
+  "versusTextTurn": "Chijana:",
+  "versusTextTwerkDuel": "Makwikwi ekutamba twerk",
+  "versusTextTwerkDuelInfo": "Vatambi vari vaviri vatambe twerk kwenguva pfupi vachizungunusa magaro. Chikwata chinosarudza ane matambiro akasiyana zvikuru; hazvimanikidzwi kutamba.",
+  "versusTextVersus": "Versus",
+  "versusTextVs": "VS",
+  "versusTextWanted": "Chiri kutsvakwa",
+  "versusTextWantedFind": "Tsvaga",
+  "versusTextWantedInfo": "Tsvaga mifananidzo 3 yakafanana nechiratidzo chiri kutsvakwa pakati pemifananidzo 35 iri kufamba munzvimbo yako. Anotanga kuwana yose mitatu anokunda. Kana masekonzi 20 apera, ane mapoinzi akawanda anokunda; kana mapoinzi akaenzana, vaenzana.",
+  "versusTextWins": "akunda!",
+  "volumeTooltip": "Vhoriyamu",
+  "wait": "Mira...",
+  "webLoadGamesFailed": "Mitambo haina kukwanisa kuvhurwa. Tarisa kubatana kwako neindaneti.",
+  "whatDoYouPreferUpper": "UNGASARUDZA CHII?",
+  "yoNuncaUpper": "HANDISATI NDOMBO...",
+  "rewardShop_reorderPlayers": "Ronga vatambi patsva",
+  "rewardShop_statistics": "Nhamba dzemutambo",
+  "rewardShop_bottleGame": "Tenderedza bhodhoro",
+  "rewardShop_playTime": "Nguva yekutamba",
+  "rewardShop_features": "Zvinhu zviri mumutambo",
+  "gameStats_progress": "Zvawafambira mberi mumutambo",
+  "gameStats_activity": "Ndatamba zvakadini?",
+  "gameStats_time": "Nguva",
+  "gameStats_totalTime": "Nguva yose",
+  "gameStats_prompts": "Mibvunzo nedenho",
+  "gameStats_gamesAndSpins": "Mitambo nekutenderedza vhiri",
+  "gameStats_boardSpaces": "Mabhokisi ari pabhodhi",
+  "gameStats_group": "Chikwata changu",
+  "gameStats_groupSize": "Huwandu hwevanhu vari muchikwata",
+  "gameStats_groupPlayers": "Unotamba naani?",
+  "gameStats_averagePlayers": "Avhareji yevatambi",
+  "gameStats_noData": "Hapasati pava nedata",
+  "gameStats_versusDraws": "Kusarudzwa kwemitambo yeVersus nemhanza",
+  "gameStats_versusMatches": "Mitambo pamhando imwe neimwe yeVersus",
+  "gameStats_trackingNotice": "Nhamba dzekutamba itsva dzinochengetwa kubva pakuvandudzwa uku zvichienda mberi.",
+  "gameStats_spins": "Kutenderedza",
+  "rouletteModeForFun": "Zvekufara"
+}

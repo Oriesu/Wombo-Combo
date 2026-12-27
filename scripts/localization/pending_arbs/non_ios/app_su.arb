@@ -1,0 +1,73 @@
+{
+  "@@locale": "su",
+  "achievementDescription_wombo_combo_bottoms_up": "Panggihan sakabéh kalimah nginum.",
+  "achievementDescription_wombo_combo_rulebook": "Panggihan sakabéh aturan.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Hayu nginum!",
+  "achievementTitle_wombo_combo_rulebook": "Buku aturan Wombo Combo",
+  "boardModeNormal": "Biasa",
+  "boardModeWithAlcohol": "Kalayan alkohol",
+  "cellRuleTitle": "Aturan",
+  "cheers": "Hayu nginum! 🍻",
+  "communistRoundContent": "RONDE KOMUNIS ☭, lamun hiji pamaén kudu nginum, kabéh milu nginum",
+  "communistRoundTitle": "RONDE KOMUNIS!",
+  "drinkActionTitle": "Hayu nginum!",
+  "drinkForEachMissing": "Inum unggal aya hiji nu kaliwat",
+  "drinkingRules": "Aturan nginum",
+  "drinksHidalgos": "{count, plural, =1{INUM 1 GELAS} other{INUM {count} GELAS}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{INUM 1 TEGUKAN} other{INUM {count} TEGUKAN}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Inum!",
+  "everyoneDrinks": "Kabéh nginum!",
+  "everyoneFinishesDrink": "Kabéh ngabéakkeun inumanana!",
+  "frikiQuestionPenalty": "Saha nu teu bisa mikir jawaban atawa malikan jawaban nu geus disebut kudu ngabéakkeun inumanana",
+  "hidalgoCount": "{count, plural, =1{1 gelas} other{{count} gelas}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "Tim nu éléh kudu nginum",
+  "preferenceExplanation": "Kabéh ngajawab, nu milih jawaban nu pangsaeutikna nu milih kudu nginum",
+  "selectedPlayerDrinks": "Pamaén nu kapilih kudu nginum",
+  "sipCount": "{count, plural, =1{1 tegukan} other{{count} tegukan}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "Nu geus kungsi ngalakukeun atawa ngalaman kudu nginum! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{MEUNANG 1 GELAS KEUR DIBAGIKEUN} other{MEUNANG {count} GELAS KEUR DIBAGIKEUN}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{MEUNANG 1 TEGUKAN KEUR DIBAGIKEUN} other{MEUNANG {count} TEGUKAN KEUR DIBAGIKEUN}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rouletteModeShots": "Shot"
+}

@@ -1,0 +1,73 @@
+{
+  "@@locale": "gn",
+  "achievementDescription_wombo_combo_bottoms_up": "Eikuaa opa ñe'ẽjoaju bebida je'u rehegua.",
+  "achievementDescription_wombo_combo_rulebook": "Eikuaa opa regla.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: ¡Salud!",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Regla Ryru",
+  "boardModeNormal": "Normal",
+  "boardModeWithAlcohol": "Alcohol reheve",
+  "cellRuleTitle": "Regla",
+  "cheers": "¡Salud! 🍻",
+  "communistRoundContent": "RONDA COMUNISTA ☭, peteĩ oha'ãva ho'úramo, opavave ho'u",
+  "communistRoundTitle": "¡RONDA COMUNISTA!",
+  "drinkActionTitle": "¡E'u!",
+  "drinkForEachMissing": "E'u peteĩteĩ umi ofaltávare",
+  "drinkingRules": "Regla bebida je'u rehegua",
+  "drinksHidalgos": "{count, plural, =1{E'U 1 VÁSO} other{E'U {count} VÁSO}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{E'U 1 TRAGO} other{E'U {count} TRAGO}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "¡E'u!",
+  "everyoneDrinks": "¡Opavave ho'u!",
+  "everyoneFinishesDrink": "¡Opavave ho'u opa iváso!",
+  "frikiQuestionPenalty": "Pe ndoikuaáiva mba'épa he'íta térã he'íva peteĩ respuesta oje'éma va'ekue ho'u opa iváso",
+  "hidalgoCount": "{count, plural, =1{1 váso} other{{count} váso}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "Pe aty operdéva ho'u",
+  "preferenceExplanation": "Opavave ombohovái, umi mbovyvéva ho'u",
+  "selectedPlayerDrinks": "Pe ojeporavóva ho'u",
+  "sipCount": "{count, plural, =1{1 trago} other{{count} trago}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "¡Ho'u umi ojapómava térã ojejapomava'ekue hese! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{OGANA 1 VÁSO OME'Ẽ HAG̃UA} other{OGANA {count} VÁSO OME'Ẽ HAG̃UA}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{OGANA 1 TRAGO OME'Ẽ HAG̃UA} other{OGANA {count} TRAGO OME'Ẽ HAG̃UA}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rouletteModeShots": "Trago michĩ"
+}

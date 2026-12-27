@@ -1,0 +1,589 @@
+{
+  "@@locale": "ss",
+  "achievementDescription_christmas_list_switch": "Ngesikhatsi saKhisimusi, susa umdlali eluhlwini lwebantfwana labalungile baSanta umfake kulwebantfwana labagangile noma ngalokuphambene.",
+  "achievementDescription_countdown_100": "Tfola imisho lengu-100 yemdlalo wa-3, 2, 1...!",
+  "achievementDescription_countdown_300": "Tfola imisho lengu-300 yemdlalo wa-3, 2, 1...!",
+  "achievementDescription_countdown_all": "Tfola yonkhe imisho yemdlalo wa-3, 2, 1...!",
+  "achievementDescription_daredevil_100": "Tfola tinselele letingu-100.",
+  "achievementDescription_daredevil_all": "Tfola tonkhe tinselele.",
+  "achievementDescription_easter_eggs": "Tfola onkhe emacandza lasikhombisa ePhasika lafihliwe.",
+  "achievementDescription_filthy_rich": "Ube nemaphuzu langu-1 000 ngesikhatsi sinye.",
+  "achievementDescription_generic_321_played": "Dlala 3, 2, 1...!",
+  "achievementDescription_generic_all_played": "Linga tonkhe tindlela tekudlala.",
+  "achievementDescription_generic_impostor_played": "Dlala Umkhohlisi kanye.",
+  "achievementDescription_generic_most_likely_played": "Dlala Ngubani Lokungenteka Kakhulu Kutsi...?",
+  "achievementDescription_generic_never_played": "Dlala Angikaze ngi...",
+  "achievementDescription_generic_teams_played": "Dlala Tinselele Temacembu.",
+  "achievementDescription_generic_terrible_played": "Dlala Tincumo Letimbi.",
+  "achievementDescription_generic_truth_dare_played": "Dlala Liciniso noma Inselele.",
+  "achievementDescription_generic_versus_played": "Dlala Kubhekana kanye.",
+  "achievementDescription_halloween_jokers": "Veta onkhe emakhadi e-joker lamane e-Halloween emaphaketheni lamabili emakhadi.",
+  "achievementDescription_horse_race_four_suits": "Wina ngeluhlobo ngalunye lwemakhadi lamane.",
+  "achievementDescription_horse_race_played": "Cala umjaho wemahhashi.",
+  "achievementDescription_impostor_100": "Tfola emagama langu-100 lahlukene ebadlali labavamile emdlalweni weMkhohlisi.",
+  "achievementDescription_impostor_all": "Tfola onkhe emagama ebadlali labavamile emdlalweni weMkhohlisi.",
+  "achievementDescription_impostor_role_master": "Emdlalweni weMkhohlisi, wina ngemdlali munye njengemdlali lovamile, umkhohlisi nenhloli.",
+  "achievementDescription_minigame_explorer": "Dlala yonkhe imidlalo lemincane egalari.",
+  "achievementDescription_most_likely_legend": "Tfola yonkhe imisho yemdlalo Ngubani Lokungenteka Kakhulu Kutsi...?",
+  "achievementDescription_never_100": "Tfola imisho lengu-100 yemdlalo Angikaze ngi...",
+  "achievementDescription_never_300": "Tfola imisho lengu-300 yemdlalo Angikaze ngi...",
+  "achievementDescription_never_500": "Tfola imisho lengu-500 yemdlalo Angikaze ngi...",
+  "achievementDescription_never_all": "Tfola yonkhe imisho yemdlalo Angikaze ngi...",
+  "achievementDescription_roulette_master_of_gambling": "Wina ngekubhejela liziro ku-roulette.",
+  "achievementDescription_roulette_place_your_bets": "Dlala i-roulette kanye.",
+  "achievementDescription_team_challenge_champion": "Tfola tonkhe tinselele temacembu.",
+  "achievementDescription_terrible_decisions_expert": "Tfola tonkhe tincumo letimbi.",
+  "achievementDescription_truth_seeker": "Tfola yonkhe imibuto yeliciniso.",
+  "achievementDescription_wombo_combo_champion": "Cedzela umdlalo we-Wombo Combo.",
+  "achievementDescription_wombo_combo_geek": "Tfola yonkhe imibuto yema-geek.",
+  "achievementEasterEgg": "Licandza lePhasika lelifihliwe",
+  "achievementsCount": "{completed} ku-{total} kuvuliwe",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "achievementsLoadError": "Akukhonakalanga kulayisha inchubekela embili.",
+  "achievementsLocked": "Kukhiyiwe",
+  "achievementsPlayUnavailable": "I-Google Play Games ayitfolakali. Ungabuka imphumelelo yakho lapha.",
+  "achievementsRefreshProgress": "Vuselela inchubekela embili",
+  "achievementsTitle": "Imphumelelo",
+  "achievementsUnlocked": "Kuvuliwe",
+  "achievementTitle_christmas_list_switch": "Khisimusi: Ugangile noma ulungile?",
+  "achievementTitle_countdown_100": "3, 2, 1...!: Umcali",
+  "achievementTitle_countdown_300": "3, 2, 1...!: Ingcweti",
+  "achievementTitle_countdown_all": "3, 2, 1...!: Ingwazi",
+  "achievementTitle_daredevil_100": "Liciniso noma Inselele: Umuntfu lonesibindzi",
+  "achievementTitle_daredevil_all": "Liciniso noma Inselele: Umuntfu lonesibindzi II",
+  "achievementTitle_easter_eggs": "LiPhasika: Umzingeli wemacandza",
+  "achievementTitle_filthy_rich": "Ucebe kakhulu",
+  "achievementTitle_generic_321_played": "3, 2, 1...!: Kubala kuhlehla sekucalile",
+  "achievementTitle_generic_all_played": "Umhloli wemidlalo yemaphathi",
+  "achievementTitle_generic_impostor_played": "Umkhohlisi: Uyasoleka",
+  "achievementTitle_generic_most_likely_played": "Ngubani Lokungenteka Kakhulu Kutsi...?: Kukhetsa kwekucala",
+  "achievementTitle_generic_never_played": "Angikaze ngi...: Umjikeleto wekucala",
+  "achievementTitle_generic_teams_played": "Tinselele Temacembu: Umdlali welicembu",
+  "achievementTitle_generic_terrible_played": "Tincumo Letimbi: Kukhetsa lokumatima",
+  "achievementTitle_generic_truth_dare_played": "Liciniso noma Inselele: Litfuba lakho",
+  "achievementTitle_generic_versus_played": "Kubhekana: Umncintiswano wekucala",
+  "achievementTitle_halloween_jokers": "Ema-joker lamane ekupheleni kwemhlaba",
+  "achievementTitle_horse_race_four_suits": "Umjaho Wemahhashi: Tinhlobo letine temakhadi",
+  "achievementTitle_horse_race_played": "Umjaho Wemahhashi: Umugca wekucala",
+  "achievementTitle_impostor_100": "Umkhohlisi: Ingcweti yekukhohlisa",
+  "achievementTitle_impostor_all": "Umkhohlisi: Ingwazi",
+  "achievementTitle_impostor_role_master": "Ingcweti yato tonkhe tindzima",
+  "achievementTitle_minigame_explorer": "Umhloli wemidlalo lemincane",
+  "achievementTitle_most_likely_legend": "Ingwazi yemdlalo Ngubani Lokungenteka Kakhulu Kutsi...?",
+  "achievementTitle_never_100": "Angikaze ngi...: Umcali",
+  "achievementTitle_never_300": "Angikaze ngi...: Umdlali lovamile",
+  "achievementTitle_never_500": "Angikaze ngi...: Ingcweti",
+  "achievementTitle_never_all": "Angikaze ngi...: Ingwazi",
+  "achievementTitle_roulette_master_of_gambling": "I-Roulette: Ingcweti yekubheja",
+  "achievementTitle_roulette_place_your_bets": "I-Roulette: Faka kubheja kwakho",
+  "achievementTitle_team_challenge_champion": "Ingwazi yetinselele temacembu",
+  "achievementTitle_terrible_decisions_expert": "Ingcweti yetincumo letimbi",
+  "achievementTitle_truth_seeker": "Liciniso noma Inselele: Umfuni weliciniso",
+  "achievementTitle_wombo_combo_champion": "Ingwazi ye-Wombo Combo",
+  "achievementTitle_wombo_combo_geek": "I-Geek ye-Wombo Combo",
+  "add": "Yengeta",
+  "addNamesHint": "Yengeta emagama",
+  "addNamesUnlockModes": "Yengeta badlali kuze uvule letinye tindlela tekudlala, tinselele nemibuto",
+  "adultWarning": "Le-app icuketse tihloko tebantfu labadzala nekukhuluma ngetjwala. Yebantfu labadzala kuphela",
+  "appearanceApply": "Sebentisa",
+  "appearanceBlue": "Luhlata sasibhakabhaka",
+  "appearanceButton": "Inkinobho {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "appearanceDarkMode": "Indlela lebumnyama",
+  "appearanceEventInterface": "Indlela yekubukeka yemcimbi",
+  "appearanceGreen": "Luhlata lwetjani",
+  "appearanceInvalidColor": "Lokumhlophe nalokumnyama akuvunyelwe.",
+  "appearanceLightColor": "Umbala wendlela lekhanyako",
+  "appearanceNormalOnly": "Kusebenta ekubukekeni lokuvamile; imicimbi igcina imibala yayo.",
+  "appearanceRed": "Bomvu",
+  "appearanceTitle": "Kubukeka",
+  "appStartupFailed": "Yehlulekile kucalisa i-Wombo Combo.\n{error}",
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "back": "Emuva",
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "betOnWinningHorse": "Bhejela lihhashi locabanga kutsi litawuwina",
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "blueTeam": "Licembu lelihlata sasibhakabhaka",
+  "bugReportAdditionalInfoHint": "Kwentekeni? Bewulindzele kutsi kwentekeni?",
+  "bugReportAdditionalInfoLabel": "Lwati lolwengetiwe",
+  "bugReportCategoryFunctionality": "Kusebenta",
+  "bugReportCategoryOther": "Lokunye",
+  "bugReportCategoryTranslation": "Kuhumusha",
+  "bugReportDiagnosticsNote": "Lwati lwebuchwepheshe lwesikrini sanyalo lufakwa ngekwalo. Emagama ebadlali akafakwa.",
+  "bugReportSend": "Tfumela umbiko",
+  "bugReportSendFailed": "Akukhonakalanga kutfumela umbiko",
+  "bugReportSendFailedCopied": "Akukhonakalanga kutfumela. Umbiko ukopishelwe endzaweni yekugcina lokukopishiwe.",
+  "bugReportSending": "Kuyatfunyelwa…",
+  "bugReportSent": "Umbiko utfumeleke ngemphumelelo",
+  "bugReportTitle": "Bika liphutsa",
+  "bugReportTypeLabel": "Luhlobo lweliphutsa",
+  "cellChallengeTitle": "Inselele",
+  "cellGeekQuestionTitle": "Umbuto we-Geek",
+  "cellLabel": "Libhokisi:",
+  "cellNumber": "Libhokisi {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "Tingucuko tigcinwa ngekwato",
+  "choose": "Khetsa:",
+  "christmasGoodTeam": "Bantfwana labalungile",
+  "christmasNaughtyTeam": "Bantfwana labagangile",
+  "congratulations": "Siyakuhalalisela!",
+  "continueButton": "Chubeka",
+  "currentPlayers": "Badlali Bamanje ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dareUpper": "INSELELE",
+  "deck": "Liphakethe lemakhadi",
+  "deckCards": "{count, plural, =0{emakhadi langu-0} =1{likhadi linye} other{emakhadi langu-{count}}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "discards": "Emakhadi lalahliwe",
+  "drawCard": "Donsa likhadi",
+  "duplicateName": "Leligama selikhona",
+  "empty": "Kute",
+  "enterName": "Sicela ufake ligama",
+  "everyoneWins": "Bonkhe bayawina!",
+  "firstPlayer": "Umdlali wekucala",
+  "fortuneWheel": "Lisondvo lenhlanhla",
+  "game321Drink": "3, 2, 1...!",
+  "gameBoardNotConfigured": "Liphutsa: Ibhodi ayikalungiselelwa",
+  "gameDrinkRoulette": "I-Roulette",
+  "gameHorseRace": "Umjaho Wemahhashi",
+  "gameImpostor": "Umkhohlisi",
+  "gameMostLikely": "Ngubani lokungenteka kakhulu kutsi...?",
+  "gameTerribleDecisions": "Tincumo Letimbi",
+  "gameTruthDare": "Liciniso noma Inselele",
+  "gameWomboCombo": "Wombo Combo",
+  "gameYoNunca": "Angikaze ngi...",
+  "homeWidgetFirstLaunch": "Vula le-app kanye kuze usebentise i-widget",
+  "horseRaceProgressA11y": "{suit}: sigaba {position} ku-{total}",
+  "@horseRaceProgressA11y": {
+    "placeholders": {
+      "suit": {
+        "type": "String"
+      },
+      "position": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextAllImpostorsFound": "Bonkhe bakhohlisi batfolakele!",
+  "impostorTextAtLeastThree": "Kudzingeka badlali lokungenani labangu-3.",
+  "impostorTextBeginDiscussion": "Cala ingcoco",
+  "impostorTextChooseElimination": "Khetsa kutsi ngubani lofuna kumsusa emdlalweni. Awukwati kutivotela wena.",
+  "impostorTextConfirmVote": "Cinisekisa livoti",
+  "impostorTextDescribeWords": "Chaza emagama ngaphandle kwekuwasho ngco. Tfola kutsi ngubani lotentisako.",
+  "impostorTextEliminatedPlayer": "Umdlali losusiwe emdlalweni",
+  "impostorTextEveryonesRoles": "Tindzima tabo bonkhe badlali",
+  "impostorTextFinishRevealRoles": "Cedzela uvete tindzima",
+  "impostorTextFirstToSpeak": "Ukhuluma kucala",
+  "impostorTextGameOver": "Umdlalo uphelile",
+  "impostorTextHideCard": "Fihla likhadi",
+  "impostorTextImpostor": "Umkhohlisi",
+  "impostorTextImpostorCard": "Wena ungumkhohlisi. Ungavumeli muntfu kutsi akubone!",
+  "@impostorTextImpostorCard": {
+    "description": "Social deduction / bluffing game: the impostor must avoid being recognized by other players. 'Blend in' means act inconspicuously, not physically mix substances."
+  },
+  "impostorTextImpostorCounter": "Bakhohlisi (abatfoli ligama)",
+  "impostorTextImpostorsWin": "Bakhohlisi balingana nobe banyenti kunebadlali labasele.",
+  "impostorTextKeyWords": "Emagama layinhloko",
+  "impostorTextKeyWordsInfo": "Ligama linye leliyinhloko ngebadlali lababili labavamile, angabi ngetulu kwalatsatfu. Emagama ayabiwa: umdlali ngamunye utfola likhadi linye kuphela.",
+  "impostorTextManualVotingInfo": "Tincumeleni kutsi nitawuvota njani. Le-app angeke iwahlanganise lamavoti.",
+  "impostorTextMultipleRounds": "Imijikeleto leminyenti yekuvota",
+  "impostorTextMultipleRoundsInfo": "Phindzani kuze kutfolakale bonkhe bakhohlisi noma linani labo lilingane nelebadlali labasele.",
+  "impostorTextNewGame": "Umdlalo lomusha",
+  "impostorTextNextPlayer": "Umdlali lolandzelako",
+  "impostorTextNextRound": "Umjikeleto lolandzelako",
+  "impostorTextPassTo": "Dlulisela ku",
+  "impostorTextPassVoter": "Nika lovotako lucingo. Kungabikho lomunye lobona lokukhetsiwe.",
+  "impostorTextPlayerCount": "Badlali labangu-{count}",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRegular": "Lovamile",
+  "impostorTextRevealCard": "Veta likhadi",
+  "impostorTextRoleLimits": "Bakhohlisi: babe ngaphansi kwesigamu sebadlali. Bakhohlisi netinhloli sekuhlangene: kungabi ngetulu kwesigamu sebadlali.",
+  "impostorTextRoleValue": "Indzima: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextRoundNumber": "Umjikeleto {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextSecretCard": "Likhadi lakho leliyimfihlo",
+  "impostorTextSecretVoting": "Kuvota ngemfihlo",
+  "impostorTextSecretVotingInfo": "Umdlali ngamunye uvota ngemfihlo.",
+  "impostorTextSeeFinalResult": "Buka umphumela wekugcina",
+  "impostorTextSetUpGame": "Lungisela umdlalo",
+  "impostorTextShowCandidates": "Khombisa labangakhetfwa",
+  "impostorTextStartError": "Akukhonakalanga kucalisa umdlalo. Hlola emasethingi.",
+  "impostorTextStartGame": "Cala umdlalo",
+  "impostorTextStartSecretVoting": "Cala kuvota ngemfihlo",
+  "impostorTextTimeToGiveClues": "Sekusikhatsi sekuniketa tinkhomba!",
+  "impostorTextUndercover": "Inhloli",
+  "impostorTextUndercoverCounter": "Tinhloli (ligama lelisondzelene)",
+  "impostorTextUndercoverInfo": "Inhloli ibona ligama lelehlukile futsi ayiyati indzima yayo.",
+  "impostorTextVoteAgain": "Vota futsi",
+  "impostorTextVotesCount": "Emavoti langu-{count}",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingComplete": "Kuvota sekuphelile.",
+  "impostorTextVotingResults": "Imiphumela yekuvota",
+  "impostorTextVotingTie": "Kuyalingana: kute losuswako emdlalweni.",
+  "lastPlayer": "Umdlali wekugcina",
+  "managePlayers": "Phatsa badlali",
+  "managePlayersButton": "Phatsa badlali",
+  "manageTeam": "Phatsa licembu",
+  "mostLikelyUpper": "NGUBANI LOKUNGENTEKA KAKHULU KUTSI...?",
+  "myBets": "Kubheja Kwami:",
+  "nameTooLong": "Ligama alikwati kuba netinhlamvu letingetulu kwa-15",
+  "next": "Lokulandzelako",
+  "nextChallenge": "Inselele lelandzelako",
+  "nextPlayer": "Umdlali lolandzelako",
+  "noBetsYet": "Kute kubheja kwanyalo",
+  "noChanges": "KUTE TINGUCUKO",
+  "placeYourBets": "Bhejisani!",
+  "playAgain": "Dlala futsi",
+  "playerNameHint": "Ligama lemdlali",
+  "playersLabel": "Badlali:",
+  "playersReady": "{count, plural, =1{Umdlali munye ulungile} other{Badlali labangu-{count} balungile}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playerWon": "{player} uwine umdlalo",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "preferenceTitle": "Ungakhetsa ini?",
+  "previous": "Lokwengcile",
+  "privacyOptionsTooltip": "Tindlela tebumfihlo",
+  "raceAboutToStart": "Umjaho sewutawucala!",
+  "redTeam": "Licembu lelibovu",
+  "rewardShop_balance": "Emaphuzu lasasele",
+  "rewardShop_billiards": "Libhola le-billiard",
+  "rewardShop_bowling": "Liphinikhodi le-bowling",
+  "rewardShop_bunny": "Logwaja wePhasika",
+  "rewardShop_buy": "Tsenga",
+  "rewardShop_can": "Lithini lesinatselo",
+  "rewardShop_controller": "Silawuli semdlalo",
+  "rewardShop_dart": "Umcibisholo lomncane",
+  "rewardShop_disco": "Libhola le-disco",
+  "rewardShop_fortuneWheel": "Lisondvo lenhlanhla",
+  "rewardShop_gift": "Santa Claus",
+  "rewardShop_glass": "Ingilazi lengenalutfo",
+  "rewardShop_heel": "Sicathulo lesinetitsendze letiphakeme",
+  "rewardShop_horse": "Lihhashi",
+  "rewardShop_ice": "Lucetu lwelichwa",
+  "rewardShop_images": "Titfombe tebadlali",
+  "rewardShop_impostor": "Umkhohlisi",
+  "rewardShop_joker": "I-Joker",
+  "rewardShop_linkedPlayers": "Chumanisa badlali",
+  "rewardShop_manualIcons": "Khetsa titfombe tebadlali",
+  "rewardShop_nextRefresh": "Kuvuseleleka emuva kwa-{time}",
+  "rewardShop_phone": "Lucingo",
+  "rewardShop_pumpkin": "Litsanga",
+  "rewardShop_soda": "Libhodlela lesinatselo",
+  "rewardShop_title": "Sitolo semivuzo",
+  "rouletteBlack": "Mnyama",
+  "rouletteBlackUpper": "MNYAMA",
+  "rouletteColorResult": "Umbala: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "rouletteColumnOne": "Ikholomu 1",
+  "rouletteColumnThree": "Ikholomu 3",
+  "rouletteColumnTwo": "Ikholomu 2",
+  "rouletteEven": "Lokuhlukaniseka nga-2 kungasali lutfo",
+  "rouletteEvenUpper": "LOKUHLUKANISEKA NGA-2 KUNGASALI LUTFO",
+  "rouletteFirstDozen": "Tinombolo letingu-12 tekucala",
+  "rouletteGreen": "Luhlata lwetjani",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteOdd": "Lenensalela uma lehlukaniswe nga-2",
+  "rouletteOddUpper": "LENENSALELA UMA LEHLUKANISWE NGA-2",
+  "roulettePayoutTwoToOne": "2 ku-1",
+  "rouletteRed": "Bomvu",
+  "rouletteRedUpper": "BOMVU",
+  "rouletteResult": "Umphumela we-Roulette",
+  "rouletteSecondDozen": "Tinombolo letingu-12 tesibili",
+  "rouletteThirdDozen": "Tinombolo letingu-12 tesitsatfu",
+  "secondsRemaining": "Emasekhondi lasele",
+  "skipTimer": "Yeqa sibali sesikhatsi",
+  "spinRoulette": "Jikeleta i-roulette",
+  "startRace": "Cala umjaho",
+  "startTimer": "Cala sibali sesikhatsi",
+  "suitBastos": "Tindvuku",
+  "suitCopas": "Tindzebe",
+  "suitEspadas": "Tinkemba",
+  "suitOros": "Tinhlavu tegolide",
+  "supportLicenses": "Mayelana ne-Wombo Combo",
+  "supportOnlineProjects": "Ungangisita kugcina emaphrojekthi ami asebenta ku-inthanethi!",
+  "supportOpenLinkFailed": "Akukhonakalanga kuvula sichumanisi.",
+  "supportOtherProjects": "Lamanye emaphrojekthi",
+  "supportProjectTooltip": "Sekela lephrojekthi",
+  "tapAnywhereToContinue": "Tsintsa noma ngukuphi kuze uchubeke",
+  "tapDiceToRoll": "Tsintsa lidayisi\nkuze uliphose",
+  "tapToSkip": "Tsintsa kuze wece",
+  "teams": "Emacembu",
+  "thanksForPlaying": "Siyabonga ngekudlala i-Wombo Combo!",
+  "timeUp": "Sikhatsi siphelile!",
+  "truthTitle": "Liciniso",
+  "truthUpper": "LICINISO",
+  "turnOf": "Litfuba la:",
+  "versusTextArmWrestle": "Kubambisana ngetingalo",
+  "versusTextArmWrestleInfo": "Bekani tindololwane etafuleni lelizinzile, nibambane ngetandla bese nitama kwehlisa sandla salomunye umdlali. Yimani masinyane uma kubuhlungu.",
+  "versusTextBetPrompt": "Ucabanga kutsi ngubani lotawuwina? Bhejisani!",
+  "versusTextBlackjack": "Blackjack",
+  "versusTextBlackjackHit": "Donsa",
+  "versusTextBlackjackInfo": "Umdlali ngamunye utfola emakhadi lamabili. Donsa lamanye noma ume. Lotfola linani leliphakeme lelingu-21 noma ngaphansi kwalo uyawina.",
+  "minigamesTitle": "Imidlalo lemincane",
+  "versusTextConnectFour": "Lokune emgceni",
+  "versusTextConnectFourInfo": "Faka incetu kukholomu. Wina ngekuhlanganisa tincetu letine emgceni lovundlile, lomile noma lotsambekele.",
+  "versusTextSlidingTicTacToe": "Lokutsatfu lokushelelako emgceni",
+  "versusTextSlidingTicTacToeInfo": "Bekani tincetu letintsatfu umuntfu ngamunye, bese ngamunye uba nematfuba ekutihambisa langengci kulasihlanu. Hambisa incetu yakho uyifake kunoma nguliphi libhokisi lelingenalutfo. Wina ngekuhlanganisa letintsatfu emgceni. Nangabe kute lowinako emuva kwematfuba lasiphohlongo ngamunye, kuyalingana.",
+  "versusTextSelectPiece": "Khetsa incetu",
+  "versusTextSelectDestination": "Khetsa libhokisi lelingenalutfo",
+  "versusTextBrisca": "Brisca",
+  "versusTextBriscaInfo": "Emakhadi lamatsatfu kumdlali ngamunye, imijikeleto lemitsatfu. Likhadi leliphakeme kuhlobo lwemakhadi lolunemandla liyawina, uma lingekho kuwina leliphakeme kuhlobo loludlalwe kucala. Lowinile ucala umjikeleto lolandzelako.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Lowina imijikeleto leminyenti uyawina.",
+  "versusTextBriscaTrump": "Luhlobo lwemakhadi lolunemandla",
+  "versusTextBriscaShowHand": "Khombisa emakhadi ami",
+  "versusTextBriscaNextTrick": "Umjikeleto lolandzelako",
+  "versusTextSecretSum": "Samba lesiyimfihlo",
+  "versusTextSecretSumInfo": "Umdlali ngamunye ukhetsa ngemfihlo inombolo lesuka ku-1 iye ku-3 bese ucagela samba setinombolo letimbili lesisuka ku-2 siye ku-6. Losondzele kakhulu uyawina. Uma basondzele ngalokulinganako, kuyalingana.",
+  "versusTextSecretNumber": "Inombolo leyimfihlo",
+  "versusTextTotalGuess": "Cagela samba",
+  "versusTextConfirmChoice": "Cinisekisa",
+  "versusTextBlackjackStand": "Yima",
+  "versusTextBoardMatch": "---- na ---- bayabhekana ku-****",
+  "versusTextCard": "Likhadi",
+  "versusTextCardMatch": "Emakhadi lafanako",
+  "versusTextCardMatchCorrect": "Kulungile! +1",
+  "versusTextCardMatchFalse": "Akukalungi! -1",
+  "versusTextCardMatchInfo": "Bukani emakhadi lamabili ngemasekhondi langu-20. Uma omabili akhombisa linani lelifanako, cindzetela inkinobho yakho ngembi kwalomunye umdlali. Locindzetela kucala kahle utfola liphuzu linye; kucindzetela emanani ehlukene kukucedzela liphuzu linye. Lophuma nemaphuzu lamanyenti uyawina.",
+  "versusTextCardMatchRound": "Lipheya",
+  "versusTextCardMatchTap": "AYAFANA!",
+  "versusTextCardRank": "Linani",
+  "versusTextCell": "Libhokisi",
+  "versusTextClockPass": "Dlulisela lucingo ku",
+  "versusTextClockRunning": "Sikhatsi sifihliwe. Misa sibe sedvute kakhulu nemasekhondi lasihlanu.",
+  "versusTextClockStart": "Cala sibali sesikhatsi",
+  "versusTextClockStop": "MISA!",
+  "versusTextClockTarget": "Inhloso: 5.000 s",
+  "versusTextClover": "Sicabunga se-clover",
+  "versusTextCoin": "Luhlavu lwemali",
+  "versusTextCrown": "Umchele webukhosi",
+  "versusTextDanceDuel": "Umncintiswano wekudansa",
+  "versusTextDanceDuelInfo": "Dansani nobabili ngemasekhondi langu-20 ngengoma noma sigci lesikhetfwe licembu. Bonkhe labanye bakhetsa lowinile.",
+  "versusTextDiamond": "Lidayimane",
+  "versusTextDiceDuel": "Umncintiswano wemadayisi",
+  "versusTextDiceDuelInfo": "Umdlali ngamunye uphosa lidayisi linye. Lotfola linani leliphakeme uyawina; uma kulingana, kuyalingana.",
+  "versusTextDiceRoll": "Phosa lidayisi",
+  "versusTextDraw": "Kuyalingana!",
+  "versusTextEmptyCell": "Kute",
+  "versusTextFaceDown": "Libheke phansi",
+  "versusTextFashionShow": "Umncintiswano wekukhombisa imfashini",
+  "versusTextFashionShowInfo": "Shintjanani nihambe ngendlela yekukhombisa imfashini leneliciko. Umuntfu ngamunye unaso sikhatsi lesingengci emasekhondini langu-20. Licembu livotela indlela yekuhamba lencono kakhulu.",
+  "versusTextFlexibilityDuel": "Umncintiswano wekugobeka",
+  "versusTextFlexibilityDuelInfo": "Manini ngemadvolo lacondzile bese netama kutsintsa tintwane tenu. Losondzela kakhulu ngaphandle kwekugobisa emadvolo uyawina. Ningatiphoceleli kwelula umtimba.",
+  "versusTextFloorRaceDuel": "Umjaho waphansi",
+  "versusTextFloorRaceDuelInfo": "Endzaweni lehlantekile nephephile, lalani phansi imilente ihlangene netingalo tiseceleni kwemtimba. Chudzelanani nifinyelele emgceni lose dvute lenivumelene ngawo ngaphandle kwekusukuma. Yimani uma ningakhululeki.",
+  "versusTextHeart": "Inhlitiyo",
+  "versusTextHigher": "Lokuphakeme",
+  "versusTextHigherContinue": "Likhadi lelilandzelako",
+  "versusTextHigherCorrect": "Kulungile!",
+  "versusTextHigherLower": "Lokuphakeme noma lokuphansi",
+  "versusTextHigherLowerInfo": "Shintjanani ngelucingo. Umdlali ngamunye ucagela tikhatsi letisihlanu kutsi likhadi lelilandzelako litawuba ngetulu noma ngaphansi kwalelamanje. I-Ace ngiyo lephakeme kakhulu; lonekuhlawumbisela lokulungile lokunyenti uyawina.",
+  "versusTextHigherPass": "Dlulisela lucingo ku",
+  "versusTextHigherProgress": "Kucagela",
+  "versusTextHigherReady": "Khombisa likhadi lami",
+  "versusTextHigherWrong": "Akukalungi!",
+  "versusTextHighFive": "Umncintiswano wekushesha kuphendvula",
+  "versusTextHighFiveInfo": "Yelulani tandla tenu. Umdlali ngamunye unematfuba lamatsatfu ekutsintsa sandla salomunye ngaphambi kwekutsi asihocise. Shintjanani ngetindzima emuva kwemtamo ngamunye.",
+  "versusTextJokeDuel": "Umncintiswano wemahlaya lamabi",
+  "versusTextJokeDuelInfo": "Shintjanani nicocelane emahlaya ngaphandle kwekuhleka. Lohleka kucala uyehlulwa. Uma kute lohlekako, licembu likhetsa lohlekisa kakhulu.",
+  "versusTextLightFalseStart": "Kucala singakafiki sikhatsi",
+  "versusTextLightFinished": "Kuphelile",
+  "versusTextLightNoReaction": "Kute kuphendvula",
+  "versusTextLightNow": "HAMBA!",
+  "versusTextLightPress": "TSINTSA!",
+  "versusTextLightWait": "LINDZA",
+  "versusTextLower": "Lokuphansi",
+  "versusTextMatched": "Kuyafana",
+  "versusTextMemory": "Inkhumbulo",
+  "versusTextMemoryInfo": "Tfola emapheya lafanako. Uma utfole lipheya, uphindze udlale.",
+  "versusTextObjectFlirtDuel": "Umncintiswano wekuyenga intfo",
+  "versusTextObjectFlirtDuelInfo": "Umdlali ngamunye uncoma intfo lengaphili ngendlela lehlekisako nenebuciko, njengesibani noma umcamelo. Licembu livotela indlela lehlekisa kakhulu.",
+  "versusTextOddsEvens": "Tinombolo lete insalela noma letinayo uma tihlukaniswe nga-2",
+  "versusTextOddsEvensInfo": "Khetsani kutsi samba sitawuhlukaniseka nga-2 kungasali lutfo noma cha, bese ngamunye akhombisa iminwe engu-0 kuya ku-5 ngesikhatsi sinye. Hlanganisani iminwe kuze nitfole lowinile.",
+  "versusTextParanormalStoryDuel": "Umncintiswano wetindzaba letiyimfihlakalo",
+  "versusTextParanormalStoryDuelInfo": "Umdlali ngamunye ucoca indzaba yakhe lemangalisako yetintfo letingetulu kwemvelo noma leyimfihlakalo. Licembu livotela indzaba lehlaba umxhwele kakhulu.",
+  "versusTextPerfectTimer": "Sibali sesikhatsi lesinembile",
+  "versusTextPerfectTimerInfo": "Umdlali ngamunye umisa ngemfihlo sibali sesikhatsi lesifihliwe sibe sedvute kakhulu nemasekhondi langu-5.000. Dlulisani lucingo ngematfuba. Losondzele kakhulu uyawina.",
+  "versusTextPoker": "I-Poker yemakhadi lasihlanu",
+  "versusTextPokerDraw": "Cinisekisa emakhadi akho",
+  "versusTextPokerIntro": "Umdlali ngamunye utfola emakhadi lasihlanu angashintja kuze kube matsatfu. Lonemakhadi lancono kakhulu uyawina. Dlulisani lucingo nakushintjwana.",
+  "versusTextPokerPass": "Dlulisela lucingo kumdlali lokhonjisiwe. Nguye kuphela lokufanele avete emakhadi akhe.",
+  "versusTextPokerReveal": "Veta emakhadi ami",
+  "versusTextPokerSelection": "Khetsa emakhadi langengci kulamatsatfu kuze uwashintje, noma ugcine onkhe lasihlanu.",
+  "versusTextPong": "I-Pong yakudzala",
+  "versusTextPongField": "I-Pong lesesikrinini lesimile. Shelelisa silawuli lesisetulu noma lesingaphansi siye etinceleni.",
+  "versusTextPongInfo": "Umdlali ngamunye ulawula silawuli lesisekugcineni kwelucingo ngakuye. Lofika emaphuzwini langu-3 kucala uyawina.",
+  "versusTextPrecision": "Kunemba",
+  "versusTextPrecisionAttempt": "Umtamo",
+  "versusTextPrecisionInfo": "Badlali bobabili bamisa luphawu lwabo lolunyakatako lusondzele kakhulu enkhabeni. Ngamunye unematfuba langu-3, kantsi sikhatsi sonkhe singemasekhondi langu-15. Umtamo ngamunye utfola emaphuzu langafika ku-100; lonemaphuzu lamanyenti uyawina.",
+  "versusTextPrecisionLast": "Umtamo wekugcina",
+  "versusTextPrecisionPoints": "Emaphuzu",
+  "versusTextPrecisionStop": "MISA!",
+  "versusTextPrecisionTarget": "Misa luphawu lolunyakatako enkhabeni",
+  "versusTextPushUpDuel": "Umncintiswano wema-push-up",
+  "versusTextPushUpDuelInfo": "Entani ema-push-up lamanyenti lenikwatako ngekulawula umtimba ngemasekhondi langu-20. Balani kuphindza lokucedzelwe kahle kuphela; lowenta lokunyenti uyawina. Yimani uma niva buhlungu.",
+  "versusTextRockPaper": "Litje, liphepha, sikelo",
+  "versusTextRockPaperInfo": "Nasibala sitsi kutsatfu, nobabili khombisani litje, liphepha noma sikelo. Lowina kabili kwemitsatfu uyawina.",
+  "versusTextSpade": "Lifosholo",
+  "versusTextSquatDuel": "Umncintiswano wema-squat",
+  "versusTextSquatDuelInfo": "Entani ema-squat lamanyenti lenikwatako ngekulawula umtimba ngemasekhondi langu-20. Balani kuphela ema-squat lacedzelwe kahle; lowenta lamanyenti uyawina. Yimani uma niva buhlungu.",
+  "versusTextStaring": "Umncintiswano wekubukana",
+  "versusTextStaringInfo": "Bukanani emehlweni. Locwayita noma ahleke kucala uyehlulwa.",
+  "versusTextStart": "Cala",
+  "versusTextTap": "TSINTSA!",
+  "versusTextTapRace": "Umjaho wekucindzetela",
+  "versusTextTapRaceInfo": "Badlali bobabili abacindzetele inkinobho yabo ngekushesha lokukhulu ngemasekhondi langu-10. Lonemaphuzu lamanyenti uyawina.",
+  "versusTextThumbWar": "Imphi yetitfupha",
+  "versusTextThumbWarInfo": "Bambani tandla tenu bese netama kucindzetela sitfupha sembangi singanyakati ngemasekhondi lamatsatfu.",
+  "versusTextTicTacToe": "Lokutsatfu emgceni",
+  "versusTextTicTacToeInfo": "Shintjanani. Lowenta tincetu letintsatfu emgceni uyawina.",
+  "versusTextTrafficLight": "Lilambu lemigwaco",
+  "versusTextTrafficLightInfo": "Lindzelani lilambu leliluhlata bese nicindzetela inkinobho yenu. Uma lilambu libovu, kucindzetela kusenesikhatsi futsi niyehlulwa. Loshesha kakhulu kuphendvula uyawina.",
+  "versusTextTurn": "Litfuba:",
+  "versusTextTwerkDuel": "Umncintiswano we-twerk",
+  "versusTextTwerkDuelInfo": "Badlali bobabili badansa i-twerk lemfishane. Licembu livotela umdanso lowehlukile kakhulu; kuhlanganyela kukutitsandzela.",
+  "versusTextVersus": "Kubhekana",
+  "versusTextVs": "VS",
+  "versusTextWanted": "Lokufunwako",
+  "versusTextWantedFind": "Tfola",
+  "versusTextWantedInfo": "Tfola titfombe letingu-3 letifanako nesithonjana lesifunwako emkhakheni wakho emkhatsini wetitfombe letinyakatako letingu-35. Lotfola tonkhe letingu-3 kucala uyawina. Emuva kwemasekhondi langu-20, lonemaphuzu lamanyenti uyawina; uma emaphuzu alingana, kuyalingana.",
+  "versusTextWins": "uyawina!",
+  "volumeTooltip": "Umsindvo",
+  "wait": "Lindza...",
+  "webLoadGamesFailed": "Imidlalo ayikwazanga kulayisha. Hlola kuchumana kwakho ne-inthanethi.",
+  "whatDoYouPreferUpper": "UNGAKHETSA INI?",
+  "yoNuncaUpper": "ANGIKAZE NGI...",
+  "rewardShop_reorderPlayers": "Shintja kulandzelana kwebadlali",
+  "rewardShop_statistics": "Tibalo temdlalo",
+  "rewardShop_bottleGame": "Jikeleta libhodlela",
+  "rewardShop_playTime": "Sikhatsi sekudlala",
+  "rewardShop_features": "Lokusebenta kwaleyo app",
+  "gameStats_progress": "Inchubekela embili yemdlalo",
+  "gameStats_activity": "Sengidlale kangakanani?",
+  "gameStats_time": "Sikhatsi",
+  "gameStats_totalTime": "Sikhatsi sesisonkhe",
+  "gameStats_prompts": "Imibuto netinselele",
+  "gameStats_gamesAndSpins": "Imidlalo nekujikiswa",
+  "gameStats_boardSpaces": "Emabhokisi asebhodini",
+  "gameStats_group": "Licembu lami",
+  "gameStats_groupSize": "Linani lemalunga elicembu",
+  "gameStats_groupPlayers": "Udlala nabani?",
+  "gameStats_averagePlayers": "Sililinganiso selinani lebadlali",
+  "gameStats_noData": "Kute lwati kwanyalo",
+  "gameStats_versusDraws": "Kukhetfwa kwemidlalo yeKubhekana ngekungahleliwe",
+  "gameStats_versusMatches": "Imidlalo ngeluhlobo lweKubhekana",
+  "gameStats_trackingNotice": "Tibali letinsha ticala kugcina lwati kusukela kulesibuyeketo.",
+  "gameStats_spins": "Kujikiswa",
+  "rouletteModeForFun": "Kutijabulisa"
+}

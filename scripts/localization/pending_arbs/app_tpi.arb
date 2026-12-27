@@ -1,0 +1,589 @@
+{
+  "@@locale": "tpi",
+  "achievementDescription_christmas_list_switch": "Senisim wanpela man bilong pilai namel long tupela lista bilong Santa, lista bilong ol gutpela pikinini na ol bikhet pikinini, long Krismas.",
+  "achievementDescription_countdown_100": "Painim 100 tok pilai bilong 3, 2, 1...!",
+  "achievementDescription_countdown_300": "Painim 300 tok pilai bilong 3, 2, 1...!",
+  "achievementDescription_countdown_all": "Painim olgeta tok pilai bilong 3, 2, 1...!",
+  "achievementDescription_daredevil_100": "Painim 100 wok bilong traim strong.",
+  "achievementDescription_daredevil_all": "Painim olgeta wok bilong traim strong.",
+  "achievementDescription_easter_eggs": "Painim olgeta 7 ek i hait long Ista.",
+  "achievementDescription_filthy_rich": "Holim 1,000 poin long wanpela taim.",
+  "achievementDescription_generic_321_played": "Pilaim 3, 2, 1...!",
+  "achievementDescription_generic_all_played": "Traim olgeta kain pilai.",
+  "achievementDescription_generic_impostor_played": "Pilaim Man Bilong Giaman wanpela taim.",
+  "achievementDescription_generic_most_likely_played": "Pilaim Husat i Gat Bikpela Sans Moa Bilong Mekim?",
+  "achievementDescription_generic_never_played": "Pilaim Mi No Bin Mekim.",
+  "achievementDescription_generic_teams_played": "Pilaim Ol Traim Bilong Tim.",
+  "achievementDescription_generic_terrible_played": "Pilaim Ol Disisen Nogut.",
+  "achievementDescription_generic_truth_dare_played": "Pilaim Tok Tru o Traim Strong.",
+  "achievementDescription_generic_versus_played": "Pilaim Bung Pait wanpela taim.",
+  "achievementDescription_halloween_jokers": "Kamapim olgeta 4 jokar bilong Halowin long tupela hip kat.",
+  "achievementDescription_horse_race_four_suits": "Win long wan wan bilong 4 kain kat.",
+  "achievementDescription_horse_race_played": "Statim res bilong hos.",
+  "achievementDescription_impostor_100": "Painim 100 narapela narapela tok bilong ol man nating long Man Bilong Giaman.",
+  "achievementDescription_impostor_all": "Painim olgeta tok bilong ol man nating long Man Bilong Giaman.",
+  "achievementDescription_impostor_role_master": "Long Man Bilong Giaman, win wantaim wankain man bilong pilai olsem man nating, man bilong giaman na man hait.",
+  "achievementDescription_minigame_explorer": "Pilaim olgeta liklik pilai long ples bilong ol liklik pilai.",
+  "achievementDescription_most_likely_legend": "Painim olgeta tok bilong Husat i Gat Bikpela Sans Moa Bilong Mekim?",
+  "achievementDescription_never_100": "Painim 100 tok bilong Mi No Bin Mekim.",
+  "achievementDescription_never_300": "Painim 300 tok bilong Mi No Bin Mekim.",
+  "achievementDescription_never_500": "Painim 500 tok bilong Mi No Bin Mekim.",
+  "achievementDescription_never_all": "Painim olgeta tok bilong Mi No Bin Mekim.",
+  "achievementDescription_roulette_master_of_gambling": "Winim bet long namba 0 long wil bilong bet.",
+  "achievementDescription_roulette_place_your_bets": "Pilaim wil bilong bet wanpela taim.",
+  "achievementDescription_team_challenge_champion": "Painim olgeta traim bilong tim.",
+  "achievementDescription_terrible_decisions_expert": "Painim olgeta hatpela disisen.",
+  "achievementDescription_truth_seeker": "Painim olgeta askim bilong tok tru.",
+  "achievementDescription_wombo_combo_champion": "Pinisim wanpela pilai bilong Wombo Combo.",
+  "achievementDescription_wombo_combo_geek": "Painim olgeta askim save.",
+  "achievementEasterEgg": "Ek bilong Ista i hait",
+  "achievementsCount": "Yu opim pinis {completed} bilong {total}",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "achievementsLoadError": "I no inap kisim mak bilong wok yu mekim.",
+  "achievementsLocked": "I lok yet",
+  "achievementsPlayUnavailable": "Google Play Games i no wok nau. Yu inap lukim ol win bilong yu hia.",
+  "achievementsRefreshProgress": "Kisim nupela mak bilong wok yu mekim",
+  "achievementsTitle": "Ol win bilong yu",
+  "achievementsUnlocked": "I op pinis",
+  "achievementTitle_christmas_list_switch": "Krismas: Bikhet o gutpela?",
+  "achievementTitle_countdown_100": "3, 2, 1...!: Nupela man",
+  "achievementTitle_countdown_300": "3, 2, 1...!: Man i gat save",
+  "achievementTitle_countdown_all": "3, 2, 1...!: Biknem",
+  "achievementTitle_daredevil_100": "Tok Tru o Traim Strong: Man i no pret",
+  "achievementTitle_daredevil_all": "Tok Tru o Traim Strong: Man i no pret II",
+  "achievementTitle_easter_eggs": "Ista: Man bilong painim ek",
+  "achievementTitle_filthy_rich": "Man i gat planti mani tru",
+  "achievementTitle_generic_321_played": "3, 2, 1...!: Kaun i stat",
+  "achievementTitle_generic_all_played": "Man bilong traim ol kain pilai bilong pati",
+  "achievementTitle_generic_impostor_played": "Man Bilong Giaman: Ol i ting yu giaman",
+  "achievementTitle_generic_most_likely_played": "Husat i Gat Bikpela Sans Moa Bilong Mekim?: Namba wan makim",
+  "achievementTitle_generic_never_played": "Mi No Bin Mekim: Namba wan raun",
+  "achievementTitle_generic_teams_played": "Ol Traim Bilong Tim: Man bilong tim",
+  "achievementTitle_generic_terrible_played": "Ol Disisen Nogut: Hatpela disisen",
+  "achievementTitle_generic_truth_dare_played": "Tok Tru o Traim Strong: Taim bilong yu",
+  "achievementTitle_generic_versus_played": "Bung Pait: Namba wan tonamen",
+  "achievementTitle_halloween_jokers": "Fopela jokar bilong las de",
+  "achievementTitle_horse_race_four_suits": "Res Bilong Hos: Fopela kain kat",
+  "achievementTitle_horse_race_played": "Res Bilong Hos: Mak bilong stat",
+  "achievementTitle_impostor_100": "Man Bilong Giaman: Bikman bilong giaman",
+  "achievementTitle_impostor_all": "Man Bilong Giaman: Biknem",
+  "achievementTitle_impostor_role_master": "Bikman bilong olgeta wok",
+  "achievementTitle_minigame_explorer": "Man bilong traim liklik pilai",
+  "achievementTitle_most_likely_legend": "Biknem bilong Husat i Gat Bikpela Sans Moa Bilong Mekim?",
+  "achievementTitle_never_100": "Mi No Bin Mekim: Nupela man",
+  "achievementTitle_never_300": "Mi No Bin Mekim: Man bilong pilai planti taim",
+  "achievementTitle_never_500": "Mi No Bin Mekim: Man i gat save",
+  "achievementTitle_never_all": "Mi No Bin Mekim: Biknem",
+  "achievementTitle_roulette_master_of_gambling": "Wil Bilong Bet: Bikman bilong bet",
+  "achievementTitle_roulette_place_your_bets": "Wil Bilong Bet: Putim ol bet",
+  "achievementTitle_team_challenge_champion": "Bikman bilong ol traim bilong tim",
+  "achievementTitle_terrible_decisions_expert": "Man i gat save long ol disisen nogut",
+  "achievementTitle_truth_seeker": "Tok Tru o Traim Strong: Man bilong painim tok tru",
+  "achievementTitle_wombo_combo_champion": "Bikman bilong Wombo Combo",
+  "achievementTitle_wombo_combo_geek": "Man i gat planti save long Wombo Combo",
+  "add": "Putim",
+  "addNamesHint": "Putim ol nem",
+  "addNamesUnlockModes": "Putim ol man bilong pilai na opim moa kain pilai, traim na askim",
+  "adultWarning": "Dispela ap i gat ol tok bilong bikpela manmeri na ol tok bilong alkohol. Em i bilong ol bikpela manmeri tasol",
+  "appearanceApply": "Yusim",
+  "appearanceBlue": "Blu",
+  "appearanceButton": "Baten {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "appearanceDarkMode": "Pes bilong ap i tudak",
+  "appearanceEventInterface": "Pes bilong ap long spesel de",
+  "appearanceGreen": "Grin",
+  "appearanceInvalidColor": "Yu no ken makim wait o blak.",
+  "appearanceLightColor": "Klapela kala bilong pes bilong ap",
+  "appearanceNormalOnly": "Em i bilong pes bilong ap long ol de nating. Ol kala bilong spesel de i stap wankain.",
+  "appearanceRed": "Ret",
+  "appearanceTitle": "Luk bilong ap",
+  "appStartupFailed": "I no inap statim Wombo Combo.\n{error}",
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "back": "Go bek",
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "betOnWinningHorse": "Putim bet long hos yu ting bai win",
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "blueTeam": "Blu Tim",
+  "bugReportAdditionalInfoHint": "Wanem samting i kamap? Yu bin ting wanem samting bai kamap?",
+  "bugReportAdditionalInfoLabel": "Sampela moa tok",
+  "bugReportCategoryFunctionality": "Pasin bilong ap long wok",
+  "bugReportCategoryOther": "Narapela",
+  "bugReportCategoryTranslation": "Tanim tok",
+  "bugReportDiagnosticsNote": "Ap yet i putim ol teknikal infomesen bilong dispela pes. Em i no putim nem bilong ol man bilong pilai.",
+  "bugReportSend": "Salim ripot",
+  "bugReportSendFailed": "I no inap salim ripot",
+  "bugReportSendFailedCopied": "I no inap salim. Ap i bin kopiim ripot i go long klipbot.",
+  "bugReportSending": "I salim nau…",
+  "bugReportSent": "Ripot i go pinis",
+  "bugReportTitle": "Ripotim wanpela rong",
+  "bugReportTypeLabel": "Kain rong",
+  "cellChallengeTitle": "Traim strong",
+  "cellGeekQuestionTitle": "Askim save",
+  "cellLabel": "Bokis:",
+  "cellNumber": "Bokis {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "Ap yet i save sevim ol senis",
+  "choose": "Makim:",
+  "christmasGoodTeam": "Ol gutpela pikinini",
+  "christmasNaughtyTeam": "Ol bikhet pikinini",
+  "congratulations": "Amamas!",
+  "continueButton": "Go het",
+  "currentPlayers": "Ol man bilong pilai nau ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dareUpper": "TRAIM STRONG",
+  "deck": "Hip kat",
+  "deckCards": "{count, plural, =0{0 kat} =1{1 kat} other{{count} kat}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "discards": "Ol kat yu rausim",
+  "drawCard": "Kisim kat",
+  "duplicateName": "Dispela nem i stap pinis",
+  "empty": "Emti",
+  "enterName": "Plis raitim wanpela nem",
+  "everyoneWins": "Olgeta i win!",
+  "firstPlayer": "Namba wan man bilong pilai",
+  "fortuneWheel": "Wil bilong laki",
+  "game321Drink": "3, 2, 1...!",
+  "gameBoardNotConfigured": "Rong: Ol i no setim bod bilong pilai",
+  "gameDrinkRoulette": "Wil bilong bet",
+  "gameHorseRace": "Res Bilong Hos",
+  "gameImpostor": "Man Bilong Giaman",
+  "gameMostLikely": "Husat i gat bikpela sans moa bilong mekim?",
+  "gameTerribleDecisions": "Ol Disisen Nogut",
+  "gameTruthDare": "Tok Tru o Traim Strong",
+  "gameWomboCombo": "Wombo Combo",
+  "gameYoNunca": "Mi No Bin Mekim",
+  "homeWidgetFirstLaunch": "Opim ap wanpela taim bilong mekim liklik ap long hom skrin i wok",
+  "horseRaceProgressA11y": "{suit}: hap {position} bilong {total}",
+  "@horseRaceProgressA11y": {
+    "placeholders": {
+      "suit": {
+        "type": "String"
+      },
+      "position": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextAllImpostorsFound": "Yumi painim pinis olgeta man bilong giaman!",
+  "impostorTextAtLeastThree": "I mas gat 3 o moa man bilong pilai.",
+  "impostorTextBeginDiscussion": "Statim toktok",
+  "impostorTextChooseElimination": "Makim man bilong rausim. Yu no ken vot long yu yet.",
+  "impostorTextConfirmVote": "Strongim vot",
+  "impostorTextDescribeWords": "Stori long ol tok, tasol no ken kolim ol tok stret. Painimaut husat i mekim olsem em i save.",
+  "impostorTextEliminatedPlayer": "Man bilong pilai ol i rausim",
+  "impostorTextEveryonesRoles": "Wok bilong olgeta wan wan",
+  "impostorTextFinishRevealRoles": "Pinis na kamapim ol wok",
+  "impostorTextFirstToSpeak": "Man bilong toktok pastaim",
+  "impostorTextGameOver": "Pilai i pinis",
+  "impostorTextHideCard": "Haitim kat",
+  "impostorTextImpostor": "Man bilong giaman",
+  "impostorTextImpostorCard": "Yu man bilong giaman. No ken larim wanpela man i painimaut!",
+  "@impostorTextImpostorCard": {
+    "description": "Social deduction / bluffing game: the impostor must avoid being recognized by other players. 'Blend in' means act inconspicuously, not physically mix substances."
+  },
+  "impostorTextImpostorCounter": "Ol man bilong giaman (nogat tok)",
+  "impostorTextImpostorsWin": "Namba bilong ol man bilong giaman i wankain o winim namba bilong ol narapela man i stap yet.",
+  "impostorTextKeyWords": "Ol bikpela tok",
+  "impostorTextKeyWordsInfo": "Tupela man nating i gat wanpela bikpela tok tasol namel long tupela (inap 3 bikpela tok). Ol i tilim ol tok: wan wan man i kisim wanpela kat tasol.",
+  "impostorTextManualVotingInfo": "Yupela yet i makim rot bilong vot. Ap i no bungim ol dispela vot.",
+  "impostorTextMultipleRounds": "Vot planti raun",
+  "impostorTextMultipleRoundsInfo": "Mekim gen i go inap yupela i painim olgeta man bilong giaman o namba bilong ol i wankain olsem namba bilong ol arapela man i stap yet.",
+  "impostorTextNewGame": "Nupela pilai",
+  "impostorTextNextPlayer": "Narapela man bilong pilai",
+  "impostorTextNextRound": "Narapela raun",
+  "impostorTextPassTo": "Givim long",
+  "impostorTextPassVoter": "Givim fon long man i vot. Ol arapela i no ken lukim makim bilong em.",
+  "impostorTextPlayerCount": "{count} man bilong pilai",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRegular": "Man nating",
+  "impostorTextRevealCard": "Kamapim kat",
+  "impostorTextRoleLimits": "Ol man bilong giaman: namba bilong ol i mas liklik long hap. Ol man bilong giaman na ol man hait wantaim: inap long hap tasol bilong olgeta man.",
+  "impostorTextRoleValue": "Wok: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextRoundNumber": "Raun {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextSecretCard": "Kat hait bilong yu",
+  "impostorTextSecretVoting": "Vot hait",
+  "impostorTextSecretVotingInfo": "Wan wan man i vot long hait ples.",
+  "impostorTextSeeFinalResult": "Lukim laspela risal",
+  "impostorTextSetUpGame": "Setim pilai",
+  "impostorTextShowCandidates": "Soim ol man bilong vot long ol",
+  "impostorTextStartError": "I no inap statim pilai. Lukim ol samting yu setim.",
+  "impostorTextStartGame": "Statim pilai",
+  "impostorTextStartSecretVoting": "Statim vot hait",
+  "impostorTextTimeToGiveClues": "Taim bilong givim ol mak!",
+  "impostorTextUndercover": "Man hait",
+  "impostorTextUndercoverCounter": "Ol man hait (tok i klostu wankain)",
+  "impostorTextUndercoverInfo": "Man hait i lukim narapela tok na em i no save em i man hait.",
+  "impostorTextVoteAgain": "Vot gen",
+  "impostorTextVotesCount": "{count} vot",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingComplete": "Vot i pinis.",
+  "impostorTextVotingResults": "Risal bilong vot",
+  "impostorTextVotingTie": "Namba i wankain: ol i no rausim wanpela man.",
+  "lastPlayer": "Laspela man bilong pilai",
+  "managePlayers": "Lukautim ol man bilong pilai",
+  "managePlayersButton": "Lukautim ol man bilong pilai",
+  "manageTeam": "Lukautim tim",
+  "mostLikelyUpper": "HUSAT I GAT BIKPELA SANS MOA BILONG MEKIM?",
+  "myBets": "Ol Bet Bilong Mi:",
+  "nameTooLong": "Nem i no ken winim 15 leta",
+  "next": "Go het",
+  "nextChallenge": "Narapela Traim",
+  "nextPlayer": "Narapela Man Bilong Pilai",
+  "noBetsYet": "Nogat bet yet",
+  "noChanges": "NOGAT SENIS",
+  "placeYourBets": "Putim ol bet bilong yupela!",
+  "playAgain": "Pilai Gen",
+  "playerNameHint": "Nem bilong man bilong pilai",
+  "playersLabel": "Ol man bilong pilai:",
+  "playersReady": "{count, plural, =1{1 man i redi} other{{count} man i redi}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playerWon": "{player} i winim pilai pinis",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "preferenceTitle": "Yu laik makim wanem?",
+  "previous": "Go bek",
+  "privacyOptionsTooltip": "Ol makim bilong haitim infomesen",
+  "raceAboutToStart": "Res bai i stat nau!",
+  "redTeam": "Ret Tim",
+  "rewardShop_balance": "Poin i stap yet",
+  "rewardShop_billiards": "Bal bilong biliat",
+  "rewardShop_bowling": "Stik bilong boling",
+  "rewardShop_bunny": "Rabit bilong Ista",
+  "rewardShop_buy": "Baim",
+  "rewardShop_can": "Tin bilong dring",
+  "rewardShop_controller": "Kontrola bilong pilai",
+  "rewardShop_dart": "Dap bilong sutim mak",
+  "rewardShop_disco": "Bal lait bilong disko",
+  "rewardShop_fortuneWheel": "Wil bilong laki",
+  "rewardShop_gift": "Santa Claus",
+  "rewardShop_glass": "Glas i no gat dring",
+  "rewardShop_heel": "Su i gat longpela bek",
+  "rewardShop_horse": "Hos",
+  "rewardShop_ice": "Hap ais",
+  "rewardShop_images": "Ol piksa bilong ol man bilong pilai",
+  "rewardShop_impostor": "Man bilong giaman",
+  "rewardShop_joker": "Jokar",
+  "rewardShop_linkedPlayers": "Joinim ol man bilong pilai",
+  "rewardShop_manualIcons": "Makim ol piksa bilong ol man bilong pilai",
+  "rewardShop_nextRefresh": "Senis gen long {time}",
+  "rewardShop_phone": "Fon",
+  "rewardShop_pumpkin": "Pamkin",
+  "rewardShop_soda": "Botol bilong dring",
+  "rewardShop_title": "Stoa bilong ol prais",
+  "rouletteBlack": "Blak",
+  "rouletteBlackUpper": "BLAK",
+  "rouletteColorResult": "Kala: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "rouletteColumnOne": "Kolom 1",
+  "rouletteColumnThree": "Kolom 3",
+  "rouletteColumnTwo": "Kolom 2",
+  "rouletteEven": "Namba i bruk long 2 stret",
+  "rouletteEvenUpper": "NAMBA I BRUK LONG 2 STRET",
+  "rouletteFirstDozen": "Namba wan 12",
+  "rouletteGreen": "Grin",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteOdd": "Namba i no bruk long 2 stret",
+  "rouletteOddUpper": "NAMBA I NO BRUK LONG 2 STRET",
+  "roulettePayoutTwoToOne": "2 long 1",
+  "rouletteRed": "Ret",
+  "rouletteRedUpper": "RET",
+  "rouletteResult": "Risal Bilong Wil Bilong Bet",
+  "rouletteSecondDozen": "Namba 2 lain 12",
+  "rouletteThirdDozen": "Namba 3 lain 12",
+  "secondsRemaining": "sekon i stap yet",
+  "skipTimer": "Kalapim taim",
+  "spinRoulette": "Spinnim wil bilong bet",
+  "startRace": "Statim res",
+  "startTimer": "Statim taim",
+  "suitBastos": "Stik",
+  "suitCopas": "Kap",
+  "suitEspadas": "Bainat",
+  "suitOros": "Koin",
+  "supportLicenses": "Stori long Wombo Combo",
+  "supportOnlineProjects": "Yu inap helpim mi long ol projek bilong mi i stap onlain!",
+  "supportOpenLinkFailed": "I no inap opim link.",
+  "supportOtherProjects": "Ol narapela projek",
+  "supportProjectTooltip": "Sapotim dispela projek",
+  "tapAnywhereToContinue": "Presim wanpela hap bilong go het",
+  "tapDiceToRoll": "Presim dais\nbilong tromoi",
+  "tapToSkip": "Presim bilong kalapim",
+  "teams": "Ol tim",
+  "thanksForPlaying": "Tenkyu long pilaim Wombo Combo!",
+  "timeUp": "Taim i pinis!",
+  "truthTitle": "Tok tru",
+  "truthUpper": "TOK TRU",
+  "turnOf": "Taim bilong:",
+  "versusTextArmWrestle": "Pait han",
+  "versusTextArmWrestleInfo": "Putim skru bilong han long tebol i stap strong, holim han bilong narapela na traim daunim han bilong em. Sapos yu pilim pen, stop wantu.",
+  "versusTextBetPrompt": "Yu ting husat bai win? Putim ol bet bilong yupela!",
+  "versusTextBlackjack": "Blackjack",
+  "versusTextBlackjackHit": "Kisim moa kat",
+  "versusTextBlackjackInfo": "Wan wan man i kisim tupela kat. Kisim moa kat o stop. Namba olgeta i bikpela moa na i no winim 21, em i win.",
+  "minigamesTitle": "Ol liklik pilai",
+  "versusTextConnectFour": "Fopela long wanpela lain",
+  "versusTextConnectFourInfo": "Lusim wanpela mak i go daun long kolom. Putim fopela mak long wanpela lain i go arere, i go daun o i go long sait, na yu win.",
+  "versusTextSlidingTicTacToe": "Tripela long lain wantaim mak i muv",
+  "versusTextSlidingTicTacToeInfo": "Yupela wan wan i putim 3 mak, bihain muv inap 5 taim moa. Muvim wanpela mak bilong yu i go long wanpela bokis nating. Husat i putim 3 long wanpela lain i win. Sapos nogat, pilai i pas wankain bihain long 8 taim bilong wan wan man.",
+  "versusTextSelectPiece": "Makim wanpela mak",
+  "versusTextSelectDestination": "Makim wanpela bokis nating",
+  "versusTextBrisca": "Brisca",
+  "versusTextBriscaInfo": "Wan wan man i kisim 3 kat na pilai 3 taim. Kat bilong kain i gat strong, i gat namba bikpela, i win; o kat bikpela bilong kain kat ol i pilaim pastaim. Man i win i statim narapela taim.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Husat i winim moa taim i win.",
+  "versusTextBriscaTrump": "Kain kat i gat strong",
+  "versusTextBriscaShowHand": "Soim ol kat bilong mi",
+  "versusTextBriscaNextTrick": "Narapela taim bilong kat",
+  "versusTextSecretSum": "Namba olgeta i hait",
+  "versusTextSecretSumInfo": "Wan wan man i makim namba 1 i go inap 3 long hait na gesim namba olgeta bilong tupela namba, 2 i go inap 6. Ges i klostu moa i win. Sapos tupela i klostu wankain, pilai i pas wankain.",
+  "versusTextSecretNumber": "Namba i hait",
+  "versusTextTotalGuess": "Gesim namba olgeta",
+  "versusTextConfirmChoice": "Strongim",
+  "versusTextBlackjackStand": "Stop kisim kat",
+  "versusTextBoardMatch": "---- na ---- i resis long ****",
+  "versusTextCard": "Kat",
+  "versusTextCardMatch": "Ol kat i gat wankain namba",
+  "versusTextCardMatchCorrect": "Stret! +1",
+  "versusTextCardMatchFalse": "Rong! -1",
+  "versusTextCardMatchInfo": "Lukim tupela kat inap 20 sekon. Sapos tupela i gat wankain namba, presim baten bilong yu pastaim long narapela man. Namba wan man i presim stret i kisim 1 poin. Presim taim namba i narapela, yu lusim 1 poin. Husat i gat moa poin i win.",
+  "versusTextCardMatchRound": "Tupela kat",
+  "versusTextCardMatchTap": "WANKAIN!",
+  "versusTextCardRank": "namba bilong kat",
+  "versusTextCell": "Bokis",
+  "versusTextClockPass": "Givim fon long",
+  "versusTextClockRunning": "Taim i hait. Stopim taim klostu tru long 5 sekon.",
+  "versusTextClockStart": "Statim taim",
+  "versusTextClockStop": "STOP!",
+  "versusTextClockTarget": "Mak: 5.000 s",
+  "versusTextClover": "klova",
+  "versusTextCoin": "koin",
+  "versusTextCrown": "hat king",
+  "versusTextDanceDuel": "Pait danis",
+  "versusTextDanceDuelInfo": "Yupela tupela i danis inap 20 sekon bihainim singsing o bit ol lain i makim. Ol arapela man i makim husat i win.",
+  "versusTextDiamond": "daimon",
+  "versusTextDiceDuel": "Res bilong dais",
+  "versusTextDiceDuelInfo": "Wan wan man i tromoi wanpela dais. Namba i bikpela moa i win; sapos tupela i wankain, pilai i pas wankain.",
+  "versusTextDiceRoll": "Tromoi dais",
+  "versusTextDraw": "Pas wankain!",
+  "versusTextEmptyCell": "nating",
+  "versusTextFaceDown": "pes i go daun",
+  "versusTextFashionShow": "Res bilong wokabaut olsem model",
+  "versusTextFashionShowInfo": "Yupela i senis senis long wokabaut long pasin bilong model yu tingim yet. Wan wan i gat 20 sekon tasol. Ol arapela i vot long husat i mekim gutpela moa.",
+  "versusTextFlexibilityDuel": "Res bilong stretim bodi",
+  "versusTextFlexibilityDuelInfo": "Sanap na no ken brukim skru bilong lek. Traim tasim ol pinga bilong lek. Husat i go daun moa na i no brukim skru bilong lek i win. No ken fosim bodi.",
+  "versusTextFloorRaceDuel": "Res long floa",
+  "versusTextFloorRaceDuelInfo": "Long floa i klia na i seif, tupela i slip wantaim tupela lek i bung na tupela han i stap arere long bodi. Res i go long mak pinis klostu yupela i makim pinis, tasol no ken sanap. Stop sapos yu pilim nogut.",
+  "versusTextHeart": "lewa",
+  "versusTextHigher": "Bikpela moa",
+  "versusTextHigherContinue": "Narapela kat",
+  "versusTextHigherCorrect": "Stret!",
+  "versusTextHigherLower": "Bikpela moa o liklik moa",
+  "versusTextHigherLowerInfo": "Senis senis long holim fon. Wan wan man i ges 5 taim sapos neks kat bai i gat namba bikpela o liklik moa. Es i kat bikpela moa; husat i ges stret planti taim i win.",
+  "versusTextHigherPass": "Givim fon long",
+  "versusTextHigherProgress": "Ges",
+  "versusTextHigherReady": "Soim kat bilong mi",
+  "versusTextHigherWrong": "I no stret!",
+  "versusTextHighFive": "Res bilong spit bilong han",
+  "versusTextHighFiveInfo": "Stretim han bilong yupela. Wan wan man i gat 3 traim bilong tasim han bilong narapela man bipo em i pulim han i go bek. Senis wok bihain long wan wan traim.",
+  "versusTextJokeDuel": "Res bilong ol paulpela tok pilai",
+  "versusTextJokeDuelInfo": "Senis senis long mekim ol paulpela tok pilai na no ken lap. Husat i lap pastaim i lus. Sapos nogat wanpela i lap, ol narapela i makim tok pilai i mekim ol i lap moa.",
+  "versusTextLightFalseStart": "Stat nating",
+  "versusTextLightFinished": "Pinis",
+  "versusTextLightNoReaction": "I no bin mekim wanpela samting",
+  "versusTextLightNow": "GO!",
+  "versusTextLightPress": "PRESIM!",
+  "versusTextLightWait": "WET",
+  "versusTextLower": "Liklik moa",
+  "versusTextMatched": "tupela i wankain pinis",
+  "versusTextMemory": "Tingim bek",
+  "versusTextMemoryInfo": "Painim tupela tupela mak i wankain. Sapos yu painim wanpela, yu pilai gen.",
+  "versusTextObjectFlirtDuel": "Res bilong gris long samting",
+  "versusTextObjectFlirtDuelInfo": "Wan wan man i mekim tok swit i pulim lap long wanpela samting i no laip, olsem lam o pilo. Ol lain i vot long pasin i pulim lap moa.",
+  "versusTextOddsEvens": "Namba i bruk long 2 stret o nogat",
+  "versusTextOddsEvensInfo": "Makim namba i bruk long 2 stret o nogat. Bihain yupela tupela i soim 0 i go inap 5 pinga wantaim. Bungim namba bilong ol pinga bilong painimaut husat i win.",
+  "versusTextParanormalStoryDuel": "Ol stori bilong masalai",
+  "versusTextParanormalStoryDuelInfo": "Wan wan man i stori long bikpela narakain samting i hait o bilong masalai i bin kamap. Ol lain i vot long stori i strong moa long tingting bilong ol.",
+  "versusTextPerfectTimer": "Was bilong taim i stret tru",
+  "versusTextPerfectTimerInfo": "Wan wan man i mas stopim wanpela was bilong taim i hait klostu tru long 5.000 sekon long hait. Givim fon i go long narapela bihain long taim bilong yu. Husat i klostu moa i win.",
+  "versusTextPoker": "Poka bilong 5 kat",
+  "versusTextPokerDraw": "Strongim ol kat",
+  "versusTextPokerIntro": "Wan wan man i kisim 5 kat na inap senisim inap 3. Ol kat i gutpela moa i win. Givim fon long narapela bihain long taim bilong yu.",
+  "versusTextPokerPass": "Givim fon long man ol i kolim nem bilong em. Em wanpela tasol i ken kamapim ol kat bilong em.",
+  "versusTextPokerReveal": "Kamapim ol kat bilong mi",
+  "versusTextPokerSelection": "Makim inap 3 kat bilong senis o holimpas olgeta 5 kat.",
+  "versusTextPong": "Pong bilong bipo",
+  "versusTextPongField": "Pong longpela skrin. Muvim hap bilong paitim bal antap o daunbilo i go long sait.",
+  "versusTextPongInfo": "Wan wan man i bosim hap bilong paitim bal long sait bilong em yet long fon. Husat i kisim 3 poin pastaim i win.",
+  "versusTextPrecision": "Stret tru",
+  "versusTextPrecisionAttempt": "Traim",
+  "versusTextPrecisionInfo": "Tupela man bilong pilai i stopim mak bilong em yet i muv klostu tru long namel. Wan wan i gat 3 traim na 15 sekon olgeta. Wan wan traim i givim inap 100 poin; husat i gat moa poin olgeta i win.",
+  "versusTextPrecisionLast": "Laspela traim",
+  "versusTextPrecisionPoints": "poin",
+  "versusTextPrecisionStop": "STOP!",
+  "versusTextPrecisionTarget": "Stopim mak i muv long namel",
+  "versusTextPushUpDuel": "Res bilong pusap",
+  "versusTextPushUpDuelInfo": "Yupela tupela i mekim planti pusap long stretpela pasin inap 20 sekon. Kaunim ol pusap yu pinisim stret tasol; bikpela namba i win. Stop sapos yu pilim pen.",
+  "versusTextRockPaper": "Ston, pepa, sisis",
+  "versusTextRockPaperInfo": "Long kaun 3, tupela i soim ston, pepa o sisis. Husat i winim moa long 3 taim i win.",
+  "versusTextSpade": "spet",
+  "versusTextSquatDuel": "Res bilong daunim bodi",
+  "versusTextSquatDuelInfo": "Tupela i mekim planti raun bilong sanap na sindaun long skru bilong lek long stretpela pasin inap 20 sekon. Kaunim ol raun yu pinisim stret tasol; bikpela namba i win. Stop sapos yu pilim pen.",
+  "versusTextStaring": "Res bilong lukluk",
+  "versusTextStaringInfo": "Lukim ai bilong narapela. Husat i pasim ai o lap pastaim i lus.",
+  "versusTextStart": "Stat",
+  "versusTextTap": "PRESIM!",
+  "versusTextTapRace": "Res bilong presim baten",
+  "versusTextTapRaceInfo": "Tupela man i presim baten bilong em yet kwik tru inap 10 sekon. Husat i gat moa poin i win.",
+  "versusTextThumbWar": "Pait bilong bikpela pinga",
+  "versusTextThumbWarInfo": "Holim han bilong narapela na traim holim bikpela pinga bilong em i go daun inap 3 sekon.",
+  "versusTextTicTacToe": "Tripela long wanpela lain",
+  "versusTextTicTacToeInfo": "Senis senis long pilai. Putim tripela mak long wanpela lain bilong win.",
+  "versusTextTrafficLight": "Lait bilong rot",
+  "versusTextTrafficLightInfo": "Wet inap lait i grin, na presim baten bilong yu yet. Sapos yu presim taim em i ret, yu stat nating na yu lus. Husat i presim kwik moa i win.",
+  "versusTextTurn": "Taim:",
+  "versusTextTwerkDuel": "Res bilong danis long as",
+  "versusTextTwerkDuelInfo": "Tupela man bilong pilai i mekim sotpela danis long muvim as. Ol lain i vot long pasin i gat nupela tingting moa. Yu ken makim sapos yu laik insait o nogat.",
+  "versusTextVersus": "Bung Pait",
+  "versusTextVs": "VS",
+  "versusTextWanted": "Painim",
+  "versusTextWantedFind": "Painim",
+  "versusTextWantedInfo": "Painim 3 piksa i wankain namel long 35 piksa i muv insait long hap bilong yu yet. Husat i painim olgeta 3 pastaim i win. Bihain long 20 sekon, husat i gat moa poin i win; sapos poin i wankain, pilai i pas wankain.",
+  "versusTextWins": "i win!",
+  "volumeTooltip": "Bikpela o liklik nois",
+  "wait": "Wet...",
+  "webLoadGamesFailed": "I no inap kisim ol pilai. Lukim koneksen bilong yu.",
+  "whatDoYouPreferUpper": "YU LAIK MAKIM WANEM?",
+  "yoNuncaUpper": "MI NO BIN MEKIM",
+  "rewardShop_reorderPlayers": "Senisim lain bilong ol man bilong pilai",
+  "rewardShop_statistics": "Namba bilong ol pilai",
+  "rewardShop_bottleGame": "Spinnim botol",
+  "rewardShop_playTime": "Taim bilong pilai",
+  "rewardShop_features": "Ol samting ap i ken mekim",
+  "gameStats_progress": "Mak bilong pilai",
+  "gameStats_activity": "Mi bin pilai hamas?",
+  "gameStats_time": "Taim",
+  "gameStats_totalTime": "Taim olgeta",
+  "gameStats_prompts": "Ol tok pilai",
+  "gameStats_gamesAndSpins": "Ol pilai na ol raun bilong wil",
+  "gameStats_boardSpaces": "Ol bokis bilong bod",
+  "gameStats_group": "Lain bilong mi",
+  "gameStats_groupSize": "Namba bilong lain",
+  "gameStats_groupPlayers": "Yu save pilai wantaim husat?",
+  "gameStats_averagePlayers": "Namba bilong ol man long averis",
+  "gameStats_noData": "Nogat infomesen yet",
+  "gameStats_versusDraws": "Ol Bung Pait ap i makim long sans",
+  "gameStats_versusMatches": "Ol pilai long wan wan kain Bung Pait",
+  "gameStats_trackingNotice": "Stat long dispela apdet, ap i rekodim ol nupela namba.",
+  "gameStats_spins": "Ol spinnim",
+  "rouletteModeForFun": "Bilong amamas tasol"
+}

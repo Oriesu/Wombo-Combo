@@ -1,0 +1,73 @@
+{
+  "@@locale": "ceb",
+  "achievementDescription_wombo_combo_bottoms_up": "Diskobreha ang tanang pahayag sa pag-inom.",
+  "achievementDescription_wombo_combo_rulebook": "Diskobreha ang tanang lagda.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Tagay!",
+  "achievementTitle_wombo_combo_rulebook": "Basahon sa mga Lagda sa Wombo Combo",
+  "boardModeNormal": "Normal",
+  "boardModeWithAlcohol": "Naay alkohol",
+  "cellRuleTitle": "Lagda",
+  "cheers": "Tagay! 🍻",
+  "communistRoundContent": "KOMUNISTANG HUGNA ☭, kon kinahanglang moinom ang usa ka magdudula, moinom ang tanan",
+  "communistRoundTitle": "KOMUNISTANG HUGNA!",
+  "drinkActionTitle": "Inom na!",
+  "drinkForEachMissing": "Inom sa matag usa nga wala nimo makuha",
+  "drinkingRules": "Mga lagda sa pag-inom",
+  "drinksHidalgos": "{count, plural, =1{INOM OG 1 KA BASO} other{INOM OG {count} KA BASO}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{INOM OG 1 KA HIGOP} other{INOM OG {count} KA HIGOP}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Inom!",
+  "everyoneDrinks": "Moinom ang tanan!",
+  "everyoneFinishesDrink": "Huroton sa tanan ang ilang ilimnon!",
+  "frikiQuestionPenalty": "Ang dili makatubag o mosubli sa tubag nga nasulti na maghurot sa iyang ilimnon",
+  "hidalgoCount": "{count, plural, =1{1 ka baso} other{{count} ka baso}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "Moinom ang napilding grupo",
+  "preferenceExplanation": "Motubag ang tanan, moinom ang minoriya",
+  "selectedPlayerDrinks": "Ang gipiling magdudula maoy moinom",
+  "sipCount": "{count, plural, =1{1 ka higop} other{{count} ka higop}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "Moinom ang tanang nakabuhat niini o nabuhatan niini! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{NAKADAOG OG 1 KA BASO NGA IPANGHATAG} other{NAKADAOG OG {count} KA BASO NGA IPANGHATAG}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{NAKADAOG OG 1 KA HIGOP NGA IPANGHATAG} other{NAKADAOG OG {count} KA HIGOP NGA IPANGHATAG}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rouletteModeShots": "Mga shot"
+}

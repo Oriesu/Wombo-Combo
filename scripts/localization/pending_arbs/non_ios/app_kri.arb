@@ -1,0 +1,73 @@
+{
+  "@@locale": "kri",
+  "achievementDescription_wombo_combo_bottoms_up": "Fɛn ɔl di tok fɔ drin.",
+  "achievementDescription_wombo_combo_rulebook": "Fɛn ɔl di rul dɛn.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Dɔn yu drin",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo Rul Buk",
+  "boardModeNormal": "Nɔmal",
+  "boardModeWithAlcohol": "Wit alkɔhɔl",
+  "cellRuleTitle": "Rul",
+  "cheers": "Lɛ wi drin! 🍻",
+  "communistRoundContent": "KƆMYUNIS RAWND ☭, if wan pleya fɔ drin, ɔlman de drin",
+  "communistRoundTitle": "KƆMYUNIS RAWND!",
+  "drinkActionTitle": "Drin!",
+  "drinkForEachMissing": "Drin fɔ ɛni wan we yu mis",
+  "drinkingRules": "Rul dɛn fɔ drin",
+  "drinksHidalgos": "{count, plural, =1{DRIN 1 GLAS} other{DRIN {count} GLAS DƐN}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{DRIN 1 SIP} other{DRIN {count} SIP DƐN}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Drin!",
+  "everyoneDrinks": "Ɔlman de drin!",
+  "everyoneFinishesDrink": "Ɔlman dɔn dɛn drin!",
+  "frikiQuestionPenalty": "Udat nɔ ebul fɔ tink bɔt wan ɔ de ripit wan we dɛn dɔn tok fɔ dɔn in drin",
+  "hidalgoCount": "{count, plural, =1{1 glas} other{{count} glas dɛn}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "Di tim we lus de drin",
+  "preferenceExplanation": "Ɔlman ansa; di grup we gɛt smɔl pɔsin pas ɔl de drin",
+  "selectedPlayerDrinks": "Di pleya we dɛn pik de drin",
+  "sipCount": "{count, plural, =1{1 sip} other{{count} sip dɛn}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "Ɔlman we dɔn du am ɔ dɛn dɔn du am to dɛn de drin! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{WIN 1 GLAS FƆ GI ƆDA PƆSIN} other{WIN {count} GLAS DƐN FƆ GI ƆDA PƆSIN DƐN}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{WIN 1 SIP FƆ GI ƆDA PƆSIN} other{WIN {count} SIP DƐN FƆ GI ƆDA PƆSIN DƐN}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rouletteModeShots": "Shɔt drin dɛn"
+}

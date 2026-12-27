@@ -1,0 +1,73 @@
+{
+  "@@locale": "st",
+  "achievementDescription_wombo_combo_bottoms_up": "Fumana lipolelo tsohle tsa ho noa.",
+  "achievementDescription_wombo_combo_rulebook": "Fumana melao eohle.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: A re noeng!",
+  "achievementTitle_wombo_combo_rulebook": "Buka ea melao ea Wombo Combo",
+  "boardModeNormal": "Tloaelehileng",
+  "boardModeWithAlcohol": "Ka joala",
+  "cellRuleTitle": "Molao",
+  "cheers": "A re noeng! 🍻",
+  "communistRoundContent": "POTOLOHO EA BOKOMONISI ☭, ha sebapali se le seng se lokela ho noa, bohle baa noa",
+  "communistRoundTitle": "POTOLOHO EA BOKOMONISI!",
+  "drinkActionTitle": "Noa!",
+  "drinkForEachMissing": "Noa hang bakeng sa se seng le se seng se u haellang",
+  "drinkingRules": "Melao ea ho noa",
+  "drinksHidalgos": "{count, plural, =1{NOA KHALASE E LE 1} other{NOA LIKHALASE TSE {count}}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{NOA HANG (1)} other{NOA MAKHETLO A {count}}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Noa!",
+  "everyoneDrinks": "Bohle baa noa!",
+  "everyoneFinishesDrink": "E mong le e mong o qeta seno sa hae!",
+  "frikiQuestionPenalty": "E mong le e mong ea sa tsebeng karabo kapa ea phetang karabo e seng e boletsoe o qeta seno sa hae",
+  "hidalgoCount": "{count, plural, =1{khalase e le 1} other{likhalase tse {count}}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "Sehlopha se hlōlohileng sea noa",
+  "preferenceExplanation": "Bohle baa araba; ba fokolang ba khethileng karabo e le 'ngoe baa noa",
+  "selectedPlayerDrinks": "Sebapali se khethiloeng sea noa",
+  "sipCount": "{count, plural, =1{ho noa hang (1)} other{ho noa makhetlo a {count}}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "Ba kileng ba se etsa kapa ba se etselitsoeng baa noa! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{O HLOLA KHALASE E LE 1 HO E ABELA BA BANG} other{O HLOLA LIKHALASE TSE {count} HO LI ABELA BA BANG}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{O HLOLA HO NOA HANG (1) HO HO ABELA BA BANG} other{O HLOLA HO NOA MAKHETLO A {count} HO HO ABELA BA BANG}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rouletteModeShots": "Likhalase tse nyenyane tsa joala"
+}

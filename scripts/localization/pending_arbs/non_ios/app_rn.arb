@@ -1,0 +1,73 @@
+{
+  "@@locale": "rn",
+  "achievementDescription_wombo_combo_bottoms_up": "Vumbura ibibazo vyose vyo kunywa.",
+  "achievementDescription_wombo_combo_rulebook": "Vumbura amategeko yose.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Nywa ubimare",
+  "achievementTitle_wombo_combo_rulebook": "Wombo Combo: Igitabu c'amategeko",
+  "boardModeNormal": "Bisanzwe",
+  "boardModeWithAlcohol": "Harimwo inzoga",
+  "cellRuleTitle": "Itegeko",
+  "cheers": "Ku magara 🍻",
+  "communistRoundContent": "ICICIRO CA GIKOMINISITI ☭, iyo umukinyi umwe ategerezwa kunywa, bose baranywa",
+  "communistRoundTitle": "ICICIRO CA GIKOMINISITI!",
+  "drinkActionTitle": "Nywa ubimare!",
+  "drinkForEachMissing": "Nywa ku co cose utashoboye kuvuga",
+  "drinkingRules": "Amategeko yo kunywa inzoga",
+  "drinksHidalgos": "{count, plural, =1{NYWA IKIRAHURI 1} other{NYWA IBIRAHURI {count}}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{NYWA AGATAMA 1} other{NYWA UDUTAMA {count}}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Nywa!",
+  "everyoneDrinks": "Bose baranywa!",
+  "everyoneFinishesDrink": "Bose bamara ico bariko baranywa!",
+  "frikiQuestionPenalty": "Uwubuze ico avuga canke asubiyemwo icavuzwe aramara ico ariko aranywa",
+  "hidalgoCount": "{count, plural, =1{ikirahuri 1} other{ibirahuri {count}}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "Umugwi utsinzwe uranywa",
+  "preferenceExplanation": "Bose barishura, umugwi w'abishuye ari bake uranywa",
+  "selectedPlayerDrinks": "Umukinyi yatowe aranywa",
+  "sipCount": "{count, plural, =1{agatama 1} other{udutama {count}}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "Ababikoze canke ababikorewe baranywa! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{ATSINDIRA IKIRAHURI 1 CO GUHA UWUNDI} other{ATSINDIRA IBIRAHURI {count} VYO GUHA ABANDI}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{ATSINDIRA AGATAMA 1 KO GUHA UWUNDI} other{ATSINDIRA UDUTAMA {count} TWO GUHA ABANDI}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rouletteModeShots": "Uturahuri tw'inzoga"
+}
