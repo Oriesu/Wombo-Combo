@@ -3149,13 +3149,13 @@
     },
     {
       "locale": "su_ID",
-      "case": "minority_common",
+      "case": "dedicated_language",
       "status": "applied",
       "previous_ui_language": "en",
       "previous_json": "id",
-      "json": "id",
-      "arb": "id",
-      "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
+      "json": "su_ID",
+      "arb": "su",
+      "note": "Dedicated game and interface catalogs now resolve automatically from the language and country identifier.",
       "block_override": null
     },
     {
@@ -3951,7 +3951,9 @@
     "ee",
     "ff",
     "fon",
+    "gn",
     "ii",
+    "jv",
     "kaa",
     "kab",
     "kac",
@@ -3986,6 +3988,7 @@
     "sg",
     "shi",
     "skr",
+    "su",
     "sus",
     "swb",
     "tet",
@@ -4002,6 +4005,7 @@
     "ug",
     "vmw",
     "wo",
+    "xh",
     "za",
     "zdj",
     "zgh"

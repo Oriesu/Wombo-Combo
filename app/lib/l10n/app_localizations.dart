@@ -467,6 +467,7 @@ const Map<String, Locale> _frameworkLocaleFallbacks = <String, Locale>{
   'hy': Locale('en'),
   'ig': Locale('en'),
   'jv': Locale('id'),
+  'su': Locale('id'),
   'ceb': Locale('fil'),
   'kaa': Locale('tr'),
   'ka': Locale('en'),

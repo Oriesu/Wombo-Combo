@@ -375,4 +375,12 @@ const easterDareWords = <String, String>{
   "Emera ko umuntu aguturira igi ku mutwe canke unywe udutama 3": "igi",
   "Larim wanpela man brukim ek antap long het bilong yu": "ek",
   "Larim wanpela man brukim ek antap long het bilong yu o dring 3 liklik dring": "ek",
+  "Eheja peteĩ tapicha omopẽ peteĩ ryguasu rupi'a nde akã rehe": "rupi'a",
+  "Eheja peteĩ tapicha omopẽ peteĩ ryguasu rupi'a nde akã rehe térã e'u 3 trago": "rupi'a",
+  "Jarna wong liya mecah endhog ing sirahmu": "endhog",
+  "Jarna wong liya mecah endhog ing sirahmu utawa ngombe 3 sruputan": "endhog",
+  "Antepan batur meupeuskeun endog dina sirah anjeun": "endog",
+  "Antepan batur meupeuskeun endog dina sirah anjeun atawa inum 3 tegukan": "endog",
+  "Vumela umntu akophulele iqanda entloko": "iqanda",
+  "Vumela umntu akophulele iqanda entloko okanye urhabule izihlandlo ezi-3": "iqanda",
 };
