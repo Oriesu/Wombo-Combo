@@ -1,37 +1,42 @@
 {
   "base": "b5747dd902af3838cd096f5144ff27ee286b4677",
-  "correcciones": "fc33ba3ede14a382ed676554224a5795d186a56a",
-  "nota": "Registros abiertos, no número de errores únicos; las adaptaciones justificadas y reparaciones no se incluyen.",
+  "correcciones": "6d3801956ee36a7d084cd51c07926c91799262fc",
+  "nota": "Registros abiertos y reformulados provisionalmente, no número de errores únicos; las adaptaciones justificadas y reparaciones inequívocas no se incluyen.",
   "resumen": {
     "cultura": {
-      "confirmado": 1,
+      "confirmado": 0,
       "probable": 6,
       "incierto": 23,
-      "mejorable": 33
+      "mejorable": 33,
+      "provisional": 1
     },
     "mercado": {
       "confirmado": 0,
       "probable": 22,
       "incierto": 16,
-      "mejorable": 24
+      "mejorable": 24,
+      "provisional": 0
     },
     "codeswitching": {
-      "confirmado": 40,
+      "confirmado": 8,
       "probable": 0,
       "incierto": 2,
-      "mejorable": 15
+      "mejorable": 15,
+      "provisional": 32
     },
     "lenguas_proximas": {
       "confirmado": 0,
       "probable": 0,
       "incierto": 0,
-      "mejorable": 3
+      "mejorable": 3,
+      "provisional": 0
     },
     "semantica": {
       "confirmado": 0,
       "probable": 0,
       "incierto": 0,
-      "mejorable": 56
+      "mejorable": 56,
+      "provisional": 0
     }
   },
   "pendientes": [
@@ -1866,13 +1871,14 @@
       "plataforma": "non_ios",
       "seccion": "preferencias",
       "indice": 63,
-      "texto": "ꆏ 只要ꆏ支持的球队一进球，旁边的ꊿ就狠狠揍ꆏ一拳， ꋋꈨꑭ 眼睁睁ꂿ着ꆏ最讨厌的ꌦ对头球队赢下所有冠军ꎺ？",
+      "texto": "ꆏꅽꇩꏤꑭꀧꀜꐯꋑꇬꃏꊌꌠꄮꈉꌐ，ꅽꏢꁮꊿꂷꁳꆎꊋꇤꄉꁧꇉꏶꎻꏽꀕ？ꅀꆏꋧꃅꂷꇬꐥꏽꀕ，ꅽꉌꃹꌠꑭꀧꀜꄿꎟꋓꊿꂷꅽꇩꏤꋓꀠꇩꏤꇬꃹꄉ，ꋌꇩꏤꁳꋧꃅꑭꀧꀜꂓꀦꋓꇬꊋꐛꎻꌠ？",
       "es": "¿Que cada vez que la selección meta un gol la persona que tienes más cerca te dé una hostia tremenda o vivir en un mundo en el que Iniesta nació en Holanda y el mundial del 2010 lo ganaron ellos?",
       "en": "Get slapped hard by the nearest person every time your national football team scores, or live in a world where Messi was born in France and France won the 2022 World Cup?",
-      "estado": "S",
-      "dictamen": "confirmado",
-      "razon": "Oraciones en mandarín insertadas en Yi; además cambia un Mundial concreto por que el rival gane todos los campeonatos. Prioridad de traducción íntegra.",
-      "fuentes": []
+      "estado": "Reformulación publicada, sin cláusula extranjera; requiere contraste idiomático",
+      "dictamen": "provisional",
+      "razon": "Gol de selección, bofetón de alguien a tu lado, o mundo donde futbolista favorito se une al país rival y lo hace campeón mundial; composición descriptiva para Mundial y contrafactual. Confianza media-baja; no certificada nativamente.",
+      "fuentes": [],
+      "texto_original": "ꆏ 只要ꆏ支持的球队一进球，旁边的ꊿ就狠狠揍ꆏ一拳， ꋋꈨꑭ 眼睁睁ꂿ着ꆏ最讨厌的ꌦ对头球队赢下所有冠军ꎺ？"
     },
     {
       "categoria": "cultura",
@@ -3625,17 +3631,18 @@
       "plataforma": "ios",
       "seccion": "preferencias",
       "indice": 3,
-      "texto": "ꆏ 每打一个喷嚏就变一次sex别， ꋋꈨꑭ 永远分不清婴儿和纸杯蛋糕ꎺ？",
+      "texto": "ꆏꀉꊴꃅꌠꄮꈉꌐꅽꌺꅪꐛꁏꏽꀕ？ꅀꀉꑳꀿꏂꌋꆀꏿꃚꀄꊭꐩꍂꃅꊨꄅꀋꍑꌠꉬꏽꀕ？",
       "es": "¿Cambiar de sexo cada vez que estornudes o no ser capaz de diferenciar entre un bebé y un cupcake?",
       "en": "Change sex every time you sneeze or be unable to tell a baby from a cupcake?",
       "tipo": "otra_escritura_revisar",
       "motivo": {
         "Han": 23
       },
-      "estado": "candidata contextual",
-      "dictamen": "confirmado",
-      "razon": "Segmento chino en escritura Han dentro de texto Yi; no nombre propio aislado. Priorizar sustitución por expresión Yi completa y revisión de sentido. En 17 pares largos y otros fragmentos se repiten cláusulas narrativas; no corregir automáticamente cada ideograma.",
-      "fuentes": []
+      "estado": "Reformulación publicada, sin cláusula extranjera; requiere contraste idiomático",
+      "dictamen": "provisional",
+      "razon": "Cambio de sexo cada estornudo vs no distinguir bebé de pastel pequeño; cupcake adaptado descriptivamente. Confianza media-baja; no certificada nativamente.",
+      "fuentes": [],
+      "texto_original": "ꆏ 每打一个喷嚏就变一次sex别， ꋋꈨꑭ 永远分不清婴儿和纸杯蛋糕ꎺ？"
     },
     {
       "categoria": "codeswitching",
@@ -3643,17 +3650,18 @@
       "plataforma": "ios",
       "seccion": "preferencias",
       "indice": 12,
-      "texto": "ꆏ 用牙帮一个流浪汉脱体毛， ꋋꈨꑭ 让一只嗑了可卡因的大猩猩用尽全力帮ꆏmasturbateꎺ？",
+      "texto": "ꆏꄁꃰꌠꊿꂷꇭꀧꀍꑐꎐꌌꑐꇖꏽꀕ？ꅀꈍꈂꑳꏶꅝꌠꀊꑙꊨꄂꂷꁳꆎꊋꇤꄉꇇꏙꎻꏽꀕ？",
       "es": "¿Depilar a un indigente con los dientes o que un gorila cocainómano te masturbe con todas sus fuerzas?",
       "en": "Remove a homeless person's body hair with your teeth or let a gorilla high on cocaine masturbate you with all its strength?",
       "tipo": "otra_escritura_revisar",
       "motivo": {
         "Han": 28
       },
-      "estado": "candidata contextual",
-      "dictamen": "confirmado",
-      "razon": "Segmento chino en escritura Han dentro de texto Yi; no nombre propio aislado. Priorizar sustitución por expresión Yi completa y revisión de sentido. En 17 pares largos y otros fragmentos se repiten cláusulas narrativas; no corregir automáticamente cada ideograma.",
-      "fuentes": []
+      "estado": "Reformulación publicada, sin cláusula extranjera; requiere contraste idiomático",
+      "dictamen": "provisional",
+      "razon": "Personas sin hogar, depilar vello con dientes vs gorila bajo cocaína que masturba con toda fuerza; glosas atestiguadas, causativa aproximada. Confianza media-baja; no certificada nativamente.",
+      "fuentes": [],
+      "texto_original": "ꆏ 用牙帮一个流浪汉脱体毛， ꋋꈨꑭ 让一只嗑了可卡因的大猩猩用尽全力帮ꆏmasturbateꎺ？"
     },
     {
       "categoria": "codeswitching",
@@ -3661,17 +3669,18 @@
       "plataforma": "ios",
       "seccion": "preferencias",
       "indice": 24,
-      "texto": "ꆏ 中学考试ꐯꇯꀉꄂꃅꄉ，ꋋꈨꑭ pandemic quarantine ꂴꄉꀉꄂꃅꎺ？",
+      "texto": "ꆏꐧꌶꅉꀊꂥꊐꌠꎖꉚꉬꇮꃄꀱꏽꀕ？ꅀꇵꆅꃆꂮꏢꀱꄑꏽꀕ？",
       "es": "¿Hacer de nuevo todos los exámenes del instituto o empezar de cero la cuarentena de la pandemia?",
       "en": "Take all your high-school exams again or restart the pandemic lockdown from day one?",
       "tipo": "otra_escritura_revisar",
       "motivo": {
         "Han": 4
       },
-      "estado": "candidata contextual",
-      "dictamen": "confirmado",
-      "razon": "Segmento chino en escritura Han dentro de texto Yi; no nombre propio aislado. Priorizar sustitución por expresión Yi completa y revisión de sentido. En 17 pares largos y otros fragmentos se repiten cláusulas narrativas; no corregir automáticamente cada ideograma.",
-      "fuentes": []
+      "estado": "Reformulación publicada, sin cláusula extranjera; requiere contraste idiomático",
+      "dictamen": "provisional",
+      "razon": "Rehacer exámenes de secundaria superior vs reiniciar cuarentena epidémica; glosas y sintaxis tentativa. Confianza media-baja; no certificada nativamente.",
+      "fuentes": [],
+      "texto_original": "ꆏ 中学考试ꐯꇯꀉꄂꃅꄉ，ꋋꈨꑭ pandemic quarantine ꂴꄉꀉꄂꃅꎺ？"
     },
     {
       "categoria": "codeswitching",
@@ -3679,17 +3688,18 @@
       "plataforma": "ios",
       "seccion": "preferencias",
       "indice": 40,
-      "texto": "ꆏ活着ꄻꅐ电池：每次只有4ꄮꈉ续航， ꋋꈨꑭ 无限电量但只能活到50岁ꎺ？",
+      "texto": "ꅽꀑꇬꄻꆏꄆꍹꈉꐨ。ꆏꄆꅓꐨ4ꄮꈉꀉꄂꐪꊛꄉꌠꉌꃹꅀꄆꅓꐨꌐꅉꀋꐛ，ꄚꅽꐥꍂ50ꈎꀉꄂꌠꉌꃹ？",
       "es": "Necesitas una batería para vivir: ¿prefieres tener 4 horas de autonomía o autonomía ilimitada pero vida útil de 50 años?",
       "en": "You need a battery to stay alive: would you rather have 4 hours of battery life or unlimited battery but only live to 50?",
       "tipo": "otra_escritura_revisar",
       "motivo": {
         "Han": 20
       },
-      "estado": "candidata contextual",
-      "dictamen": "confirmado",
-      "razon": "Segmento chino en escritura Han dentro de texto Yi; no nombre propio aislado. Priorizar sustitución por expresión Yi completa y revisión de sentido. En 17 pares largos y otros fragmentos se repiten cláusulas narrativas; no corregir automáticamente cada ideograma.",
-      "fuentes": []
+      "estado": "Reformulación publicada, sin cláusula extranjera; requiere contraste idiomático",
+      "dictamen": "provisional",
+      "razon": "Batería necesaria para vivir, 4h de electricidad vs ilimitada y solo 50 años de vida; cifras conservadas. Confianza media-baja; no certificada nativamente.",
+      "fuentes": [],
+      "texto_original": "ꆏ活着ꄻꅐ电池：每次只有4ꄮꈉ续航， ꋋꈨꑭ 无限电量但只能活到50岁ꎺ？"
     },
     {
       "categoria": "codeswitching",
@@ -3697,17 +3707,18 @@
       "plataforma": "ios",
       "seccion": "preferencias",
       "indice": 52,
-      "texto": "ꆏ 踩到一根吸毒的ꊿ用过的废弃针头， ꋋꈨꑭ 在被ꊿ非法占着的废楼里住一个星期ꎺ？",
+      "texto": "ꆏꅋꇐꏶꅝꌠꊿꂷꌬꃄꄉꇤꇧꎭꌠꑱꉀꅍꂷꑭꁆꌌꄔꎪꏽꀕ？ꅀꊿꈧꌠꏦꀋꊒꃅꇑꍆꌠꑳꇤꇧꎭꇬꏃꑍꀀꏽꀕ？",
       "es": "¿Pisar una jeringuilla en una montaña de crack o pasarte una semana en una casa okupa?",
       "en": "Step on a syringe on top of a pile of crack or spend a week in an abandoned occupied building?",
       "tipo": "otra_escritura_revisar",
       "motivo": {
         "Han": 29
       },
-      "estado": "candidata contextual",
-      "dictamen": "confirmado",
-      "razon": "Segmento chino en escritura Han dentro de texto Yi; no nombre propio aislado. Priorizar sustitución por expresión Yi completa y revisión de sentido. En 17 pares largos y otros fragmentos se repiten cláusulas narrativas; no corregir automáticamente cada ideograma.",
-      "fuentes": []
+      "estado": "Reformulación publicada, sin cláusula extranjera; requiere contraste idiomático",
+      "dictamen": "provisional",
+      "razon": "Adaptación existente: pisar jeringa desechada de drogadicto vs siete días en casa abandonada ocupada ilegalmente. Sin término contrastado para crack; ausencia del detalle concreto sigue pendiente. Confianza media-baja; no certificada nativamente.",
+      "fuentes": [],
+      "texto_original": "ꆏ 踩到一根吸毒的ꊿ用过的废弃针头， ꋋꈨꑭ 在被ꊿ非法占着的废楼里住一个星期ꎺ？"
     },
     {
       "categoria": "codeswitching",
@@ -3715,17 +3726,18 @@
       "plataforma": "ios",
       "seccion": "preferencias",
       "indice": 59,
-      "texto": "ꆏ 只要ꆏ支持的球队一进球，旁边的ꊿ就狠狠揍ꆏ一拳， ꋋꈨꑭ 眼睁睁ꂿ着ꆏ最讨厌的ꌦ对头球队赢下所有冠军ꎺ？",
+      "texto": "ꆏꅽꇩꏤꑭꀧꀜꐯꋑꇬꃏꊌꌠꄮꈉꌐ，ꅽꏢꁮꊿꂷꁳꆎꊋꇤꄉꁧꇉꏶꎻꏽꀕ？ꅀꆏꋧꃅꂷꇬꐥꏽꀕ，ꅽꉌꃹꌠꑭꀧꀜꄿꎟꋓꊿꂷꅽꇩꏤꋓꀠꇩꏤꇬꃹꄉ，ꋌꇩꏤꁳꋧꃅꑭꀧꀜꂓꀦꋓꇬꊋꐛꎻꌠ？",
       "es": "¿Que cada vez que la selección meta un gol la persona que tienes más cerca te dé una hostia tremenda o vivir en un mundo en el que Iniesta nació en Holanda y el mundial del 2010 lo ganaron ellos?",
       "en": "Get slapped hard by the nearest person every time your national football team scores, or live in a world where Messi was born in France and France won the 2022 World Cup?",
       "tipo": "otra_escritura_revisar",
       "motivo": {
         "Han": 37
       },
-      "estado": "candidata contextual",
-      "dictamen": "confirmado",
-      "razon": "Segmento chino en escritura Han dentro de texto Yi; no nombre propio aislado. Priorizar sustitución por expresión Yi completa y revisión de sentido. En 17 pares largos y otros fragmentos se repiten cláusulas narrativas; no corregir automáticamente cada ideograma.",
-      "fuentes": []
+      "estado": "Reformulación publicada, sin cláusula extranjera; requiere contraste idiomático",
+      "dictamen": "provisional",
+      "razon": "Gol de selección, bofetón de alguien a tu lado, o mundo donde futbolista favorito se une al país rival y lo hace campeón mundial; composición descriptiva para Mundial y contrafactual. Confianza media-baja; no certificada nativamente.",
+      "fuentes": [],
+      "texto_original": "ꆏ 只要ꆏ支持的球队一进球，旁边的ꊿ就狠狠揍ꆏ一拳， ꋋꈨꑭ 眼睁睁ꂿ着ꆏ最讨厌的ꌦ对头球队赢下所有冠军ꎺ？"
     },
     {
       "categoria": "codeswitching",
@@ -3733,17 +3745,18 @@
       "plataforma": "ios",
       "seccion": "preferencias",
       "indice": 61,
-      "texto": "ꆏ 每次出门都被大妈硬拉去跳广场舞， ꋋꈨꑭ ꑍꑍ早上都被《最炫民族风》的闹钟强行叫醒ꎺ？",
+      "texto": "ꆏꉈꏭꁧꌠꄮꈉꌐ，ꆏꌧꀋꌧꌠꊿꈧꌠꁳꆎꋍꉻꃅꀛꐂꄀꇗꇱꎻꏽꀕ？ꅀꎸꄑꃀꄮꈉꌐ，《最炫民族风》ꑵꃚꌌꀀꄓꄀꇗꎻꏽꀕ？",
       "es": "¿Que cada vez que salgas de tu casa te metan en una conga o despertarte al ritmo de 'Paquito el chocolatero'?",
       "en": "Every time you leave home, strangers pull you into a conga line, or you wake up every day to 'YMCA'?",
       "tipo": "otra_escritura_revisar",
       "motivo": {
         "Han": 31
       },
-      "estado": "candidata contextual",
-      "dictamen": "confirmado",
-      "razon": "Segmento chino en escritura Han dentro de texto Yi; no nombre propio aislado. Priorizar sustitución por expresión Yi completa y revisión de sentido. En 17 pares largos y otros fragmentos se repiten cláusulas narrativas; no corregir automáticamente cada ideograma.",
-      "fuentes": []
+      "estado": "Reformulación publicada, sin cláusula extranjera; requiere contraste idiomático",
+      "dictamen": "provisional",
+      "razon": "Danza colectiva al salir o despertarse al ritmo de canción de la adaptación china. Único segmento Han es título propio reconocido, no traducción parcial. Confianza media-baja; no certificada nativamente.",
+      "fuentes": [],
+      "texto_original": "ꆏ 每次出门都被大妈硬拉去跳广场舞， ꋋꈨꑭ ꑍꑍ早上都被《最炫民族风》的闹钟强行叫醒ꎺ？"
     },
     {
       "categoria": "codeswitching",
@@ -3751,17 +3764,18 @@
       "plataforma": "ios",
       "seccion": "preferencias",
       "indice": 62,
-      "texto": "ꆏ ꌊꁈ每次去ꉜꊰꅉꆏ都必须跟ꇬꈴ聊天， ꋋꈨꑭ ꌤꃅ内容是在相扑比赛后帮他换尿布ꎺ？",
+      "texto": "ꆏ ꌊꁈ每次去ꉜꊰꅉꆏ都必须跟ꇬꈴ聊天， ꅀ ꌤꃅ内容是在相扑比赛后帮他换尿布？",
       "es": "¿Que cada vez que tu jefe vaya al baño tengas que ir a darle conversación o trabajar cambiándole el pañal después de sus combates de sumo?",
       "en": "Every time your boss goes to the bathroom, you must go and talk to them, or your job is changing their diaper after sumo fights?",
       "tipo": "otra_escritura_revisar",
       "motivo": {
         "Han": 23
       },
-      "estado": "candidata contextual",
+      "estado": "Conector y puntuación corregidos; cláusulas Han aún pendientes de retraducción íntegra.",
       "dictamen": "confirmado",
       "razon": "Segmento chino en escritura Han dentro de texto Yi; no nombre propio aislado. Priorizar sustitución por expresión Yi completa y revisión de sentido. En 17 pares largos y otros fragmentos se repiten cláusulas narrativas; no corregir automáticamente cada ideograma.",
-      "fuentes": []
+      "fuentes": [],
+      "texto_original": "ꆏ ꌊꁈ每次去ꉜꊰꅉꆏ都必须跟ꇬꈴ聊天， ꋋꈨꑭ ꌤꃅ内容是在相扑比赛后帮他换尿布ꎺ？"
     },
     {
       "categoria": "codeswitching",
@@ -3769,17 +3783,18 @@
       "plataforma": "ios",
       "seccion": "preferencias",
       "indice": 65,
-      "texto": "ꆏ 全ꃅꄷ唯一娱乐只剩购物频道， ꋋꈨꑭ 所有公共场所24ꄮꈉ超大声放重金属ꎺ？",
+      "texto": "ꆏꃅꄷꇬꊿꈩꀜꄆꁱꇬꎊꈬꃼꌠꀻꄌꀉꄂꐥꏽꀕ？ꅀꋍꏅꃅꄷꁨꇬꄫꑌꎸꑮꂢꇐꃚꊣꀊꂥꃅꊒꆽꀕꂢꈷꏽꀕ？",
       "es": "¿Que el único entretenimiento que exista sea la teletienda o que en todos los lugares públicos suene siempre heavy metal a todo volumen?",
       "en": "Have shopping channels be the only entertainment in the world or have heavy metal play at full volume in every public place?",
       "tipo": "otra_escritura_revisar",
       "motivo": {
         "Han": 24
       },
-      "estado": "candidata contextual",
-      "dictamen": "confirmado",
-      "razon": "Segmento chino en escritura Han dentro de texto Yi; no nombre propio aislado. Priorizar sustitución por expresión Yi completa y revisión de sentido. En 17 pares largos y otros fragmentos se repiten cláusulas narrativas; no corregir automáticamente cada ideograma.",
-      "fuentes": []
+      "estado": "Reformulación publicada, sin cláusula extranjera; requiere contraste idiomático",
+      "dictamen": "provisional",
+      "razon": "Teletienda como único entretenimiento, o heavy metal continuamente alto en todos los lugares públicos; compuesto descriptivo. Confianza media-baja; no certificada nativamente.",
+      "fuentes": [],
+      "texto_original": "ꆏ 全ꃅꄷ唯一娱乐只剩购物频道， ꋋꈨꑭ 所有公共场所24ꄮꈉ超大声放重金属ꎺ？"
     },
     {
       "categoria": "codeswitching",
@@ -3787,17 +3802,18 @@
       "plataforma": "ios",
       "seccion": "preferencias",
       "indice": 71,
-      "texto": "ꆏ 被鲨鱼攻击、手里只有一根泳池浮条防身， ꋋꈨꑭ 被熊攻击、手里只有ꒉ球ꎺ？",
+      "texto": "ꆏ 被鲨鱼攻击、手里只有一根泳池浮条防身， ꅀ 被熊攻击、手里只有ꒉ球？",
       "es": "¿Que te ataque un tiburón y solo puedas defenderte con un churro de natación o que te ataque un oso y solo puedas defenderte con globos de agua?",
       "en": "Be attacked by a shark and only have a pool noodle to defend yourself, or be attacked by a bear and only have water balloons?",
       "tipo": "otra_escritura_revisar",
       "motivo": {
         "Han": 26
       },
-      "estado": "candidata contextual",
+      "estado": "Conector y puntuación corregidos; cláusulas Han aún pendientes de retraducción íntegra.",
       "dictamen": "confirmado",
       "razon": "Segmento chino en escritura Han dentro de texto Yi; no nombre propio aislado. Priorizar sustitución por expresión Yi completa y revisión de sentido. En 17 pares largos y otros fragmentos se repiten cláusulas narrativas; no corregir automáticamente cada ideograma.",
-      "fuentes": []
+      "fuentes": [],
+      "texto_original": "ꆏ 被鲨鱼攻击、手里只有一根泳池浮条防身， ꋋꈨꑭ 被熊攻击、手里只有ꒉ球ꎺ？"
     },
     {
       "categoria": "codeswitching",
@@ -3805,17 +3821,18 @@
       "plataforma": "ios",
       "seccion": "preferencias",
       "indice": 97,
-      "texto": "ꆏ 莫名其妙被全网抵制， ꋋꈨꑭ 以后再也收不到oral sexꎺ？",
+      "texto": "ꆏ 莫名其妙被全网抵制， ꅀ 以后再也收不到oral sex？",
       "es": "¿Ser cancelado públicamente por error o no volver a tener sexo oral?",
       "en": "Be publicly cancelled by mistake or never receive oral sex again?",
       "tipo": "otra_escritura_revisar",
       "motivo": {
         "Han": 16
       },
-      "estado": "candidata contextual",
+      "estado": "Conector y puntuación corregidos; cláusulas Han aún pendientes de retraducción íntegra.",
       "dictamen": "confirmado",
       "razon": "Segmento chino en escritura Han dentro de texto Yi; no nombre propio aislado. Priorizar sustitución por expresión Yi completa y revisión de sentido. En 17 pares largos y otros fragmentos se repiten cláusulas narrativas; no corregir automáticamente cada ideograma.",
-      "fuentes": []
+      "fuentes": [],
+      "texto_original": "ꆏ 莫名其妙被全网抵制， ꋋꈨꑭ 以后再也收不到oral sexꎺ？"
     },
     {
       "categoria": "codeswitching",
@@ -3823,17 +3840,18 @@
       "plataforma": "ios",
       "seccion": "preferencias",
       "indice": 101,
-      "texto": "ꆏ 当反疫苗宣传代言ꊿ， ꋋꈨꑭ 当否认气候变化的宣传代言ꊿꎺ？",
+      "texto": "ꆏꆄꁿꋌꉌꀋꃹꌠꄜꉺꎃꃅꉉꊿꉬꏽꀕ？ꅀꂿꃅꐛꁏꀋꐯꌠꄜꉺꎃꃅꉉꊿꉬꏽꀕ？",
       "es": "¿Ser la cara de una campaña antivacunas o de una que niega el cambio climático?",
       "en": "Be the face of an anti-vaccine campaign or a campaign denying climate change?",
       "tipo": "otra_escritura_revisar",
       "motivo": {
         "Han": 20
       },
-      "estado": "candidata contextual",
-      "dictamen": "confirmado",
-      "razon": "Segmento chino en escritura Han dentro de texto Yi; no nombre propio aislado. Priorizar sustitución por expresión Yi completa y revisión de sentido. En 17 pares largos y otros fragmentos se repiten cláusulas narrativas; no corregir automáticamente cada ideograma.",
-      "fuentes": []
+      "estado": "Reformulación publicada, sin cláusula extranjera; requiere contraste idiomático",
+      "dictamen": "provisional",
+      "razon": "Portavoz de campaña antivacunas vs portavoz de negación del cambio climático; glosas documentadas y marco interrogativo. Confianza media-baja; no certificada nativamente.",
+      "fuentes": [],
+      "texto_original": "ꆏ 当反疫苗宣传代言ꊿ， ꋋꈨꑭ 当否认气候变化的宣传代言ꊿꎺ？"
     },
     {
       "categoria": "codeswitching",
@@ -3841,17 +3859,18 @@
       "plataforma": "ios",
       "seccion": "preferencias",
       "indice": 107,
-      "texto": "ꆏ 变成栓剂， ꋋꈨꑭ 马桶刷ꎺ？",
+      "texto": "ꆏꐔꈌꈐꏭꇱꌠꁬꋌꂶꂷꉬꏽꀕ？ꅀꄽꀮꋌꅍꉬꏽꀕ？",
       "es": "¿Ser un supositorio o una escobilla de baño?",
       "en": "Be a suppository or a toilet brush?",
       "tipo": "otra_escritura_revisar",
       "motivo": {
         "Han": 7
       },
-      "estado": "candidata contextual",
-      "dictamen": "confirmado",
-      "razon": "Segmento chino en escritura Han dentro de texto Yi; no nombre propio aislado. Priorizar sustitución por expresión Yi completa y revisión de sentido. En 17 pares largos y otros fragmentos se repiten cláusulas narrativas; no corregir automáticamente cada ideograma.",
-      "fuentes": []
+      "estado": "Reformulación publicada, sin cláusula extranjera; requiere contraste idiomático",
+      "dictamen": "provisional",
+      "razon": "Supositorio (medicina introducida en el ano) vs escobilla de inodoro; glosas atestiguadas y marco interrogativo. Confianza media-baja; no certificada nativamente.",
+      "fuentes": [],
+      "texto_original": "ꆏ 变成栓剂， ꋋꈨꑭ 马桶刷ꎺ？"
     },
     {
       "categoria": "codeswitching",
@@ -3859,17 +3878,18 @@
       "plataforma": "ios",
       "seccion": "preferencias",
       "indice": 108,
-      "texto": "ꆏ 在大ꏃꃅ里当一个快乐的无ꀉꄉꂷ可归者， ꋋꈨꑭ 成为自杀前两年的希特勒ꎺ？",
+      "texto": "ꆏꇓꈓꀉꒉꂷꇬꉌꌒꑓꌒꃅꄁꃰꌠꊿꂷꉬꏽꀕ？ꅀꇫꇽꂾꈎꑍꌠꑭꄯꇍꉬꏽꀕ？",
       "es": "¿Ser un vagabundo feliz en un estado demócrata del medio oeste o ser Hitler 2 años antes de suicidarse?",
       "en": "Be a happy homeless person in a major city or be Hitler two years before his suicide?",
       "tipo": "otra_escritura_revisar",
       "motivo": {
         "Han": 24
       },
-      "estado": "candidata contextual",
-      "dictamen": "confirmado",
-      "razon": "Segmento chino en escritura Han dentro de texto Yi; no nombre propio aislado. Priorizar sustitución por expresión Yi completa y revisión de sentido. En 17 pares largos y otros fragmentos se repiten cláusulas narrativas; no corregir automáticamente cada ideograma.",
-      "fuentes": []
+      "estado": "Reformulación publicada, sin cláusula extranjera; requiere contraste idiomático",
+      "dictamen": "provisional",
+      "razon": "Conserva adaptación de mercado existente: vagabundo feliz en gran ciudad vs segunda alternativa histórica; vocabulario documentado. Confianza media-baja; no certificada nativamente.",
+      "fuentes": [],
+      "texto_original": "ꆏ 在大ꏃꃅ里当一个快乐的无ꀉꄉꂷ可归者， ꋋꈨꑭ 成为自杀前两年的希特勒ꎺ？"
     },
     {
       "categoria": "codeswitching",
@@ -3877,17 +3897,18 @@
       "plataforma": "ios",
       "seccion": "preferencias",
       "indice": 109,
-      "texto": "ꆏ 当纯素主义者， ꋋꈨꑭ 女权主义者ꎺ？",
+      "texto": "ꆏꋦꁧꋠꇐꀉꄂꋠꌠꊿꉬꏽꀕ？ꅀꌋꅪꌅꈌꇇꀨꌠꊿꉬꏽꀕ？",
       "es": "¿Ser vegano o feminista?",
       "en": "Be vegan or feminist?",
       "tipo": "otra_escritura_revisar",
       "motivo": {
         "Han": 11
       },
-      "estado": "candidata contextual",
-      "dictamen": "confirmado",
-      "razon": "Segmento chino en escritura Han dentro de texto Yi; no nombre propio aislado. Priorizar sustitución por expresión Yi completa y revisión de sentido. En 17 pares largos y otros fragmentos se repiten cláusulas narrativas; no corregir automáticamente cada ideograma.",
-      "fuentes": []
+      "estado": "Reformulación publicada, sin cláusula extranjera; requiere contraste idiomático",
+      "dictamen": "provisional",
+      "razon": "Persona de dieta exclusivamente vegetal vs defensora de derechos de las mujeres; compuestos de glosas. Confianza media-baja; no certificada nativamente.",
+      "fuentes": [],
+      "texto_original": "ꆏ 当纯素主义者， ꋋꈨꑭ 女权主义者ꎺ？"
     },
     {
       "categoria": "codeswitching",
@@ -3895,17 +3916,18 @@
       "plataforma": "ios",
       "seccion": "preferencias",
       "indice": 127,
-      "texto": "ꆏ 以后只能通过手偶ꉙ， ꋋꈨꑭ 唯一partner是一具硅胶sex娃娃ꎺ？",
+      "texto": "ꆏ 以后只能通过手偶ꉙ， ꅀ 唯一partner是一具硅胶sex娃娃？",
       "es": "¿Tener que hablar siempre usando una marioneta de mano o que tu única pareja sea un muñeco sexual de silicona?",
       "en": "Always speak through a hand puppet or have a silicone sex doll as your only partner?",
       "tipo": "otra_escritura_revisar",
       "motivo": {
         "Han": 17
       },
-      "estado": "candidata contextual",
+      "estado": "Conector y puntuación corregidos; cláusulas Han aún pendientes de retraducción íntegra.",
       "dictamen": "confirmado",
       "razon": "Segmento chino en escritura Han dentro de texto Yi; no nombre propio aislado. Priorizar sustitución por expresión Yi completa y revisión de sentido. En 17 pares largos y otros fragmentos se repiten cláusulas narrativas; no corregir automáticamente cada ideograma.",
-      "fuentes": []
+      "fuentes": [],
+      "texto_original": "ꆏ 以后只能通过手偶ꉙ， ꋋꈨꑭ 唯一partner是一具硅胶sex娃娃ꎺ？"
     },
     {
       "categoria": "codeswitching",
@@ -3913,17 +3935,18 @@
       "plataforma": "ios",
       "seccion": "preferencias",
       "indice": 135,
-      "texto": "ꆏ ꌋꆀꃅꐯ有超级糟糕的前戏， ꋋꈨꑭ 和祖ꀉꂿꀉꄉ有超级棒的前戏ꎺ？",
+      "texto": "ꆏꅽꐋꀨꌋꆀꐮꃅꐯꑽꂾꁌꒉꌒꅉꆽꀠꐋꀋꌡꃅꃅꏽꀕ？ꅀꅽꀉꁌꀊꂵꌋꆀꐮꃅꐯꑽꂾꁌꒉꌒꅉꉾꃪꐋꀋꌡꃅꃅꏽꀕ？",
       "es": "¿Tener unos terribles preliminares con tus amigos o unos increíbles preliminares con tus abuelos?",
       "en": "Have terrible foreplay with your friends or amazing foreplay with your grandparents?",
       "tipo": "otra_escritura_revisar",
       "motivo": {
         "Han": 17
       },
-      "estado": "candidata contextual",
-      "dictamen": "confirmado",
-      "razon": "Segmento chino en escritura Han dentro de texto Yi; no nombre propio aislado. Priorizar sustitución por expresión Yi completa y revisión de sentido. En 17 pares largos y otros fragmentos se repiten cláusulas narrativas; no corregir automáticamente cada ideograma.",
-      "fuentes": []
+      "estado": "Reformulación publicada, sin cláusula extranjera; requiere contraste idiomático",
+      "dictamen": "provisional",
+      "razon": "Caricias antes del sexo muy desagradables con amigos vs muy buenas con abuelos, paráfrasis de preliminares. Confianza media-baja; no certificada nativamente.",
+      "fuentes": [],
+      "texto_original": "ꆏ ꌋꆀꃅꐯ有超级糟糕的前戏， ꋋꈨꑭ 和祖ꀉꂿꀉꄉ有超级棒的前戏ꎺ？"
     },
     {
       "categoria": "codeswitching",
@@ -3931,17 +3954,18 @@
       "plataforma": "ios",
       "seccion": "yoNuncaFrases",
       "indice": 292,
-      "texto": "ꉢ ꀋꃅꄧ：带过妈妈在不合时宜的年纪准备的铝箔包裹的三明治。",
+      "texto": "ꉢꈎꄜꀉꒉꀐꇬꄡꇗꉠꀉꂿꄐꏤꄉꍩꄯꒉꌌꄟꅓꁧꌠꎭꃚꇬꄟꌌꐺꀋꋻ。",
       "es": "Yo nunca he llevado un bocadillo envuelto en papel de aluminio preparado por mi madre a una edad poco justificable.",
       "en": "I have never brought a sandwich my mother wrapped in aluminum foil when I was far too old for that.",
       "tipo": "otra_escritura_revisar",
       "motivo": {
         "Han": 23
       },
-      "estado": "candidata contextual",
-      "dictamen": "confirmado",
-      "razon": "Segmento chino en escritura Han dentro de texto Yi; no nombre propio aislado. Priorizar sustitución por expresión Yi completa y revisión de sentido. En 17 pares largos y otros fragmentos se repiten cláusulas narrativas; no corregir automáticamente cada ideograma.",
-      "fuentes": []
+      "estado": "Reformulación publicada, sin cláusula extranjera; requiere contraste idiomático",
+      "dictamen": "provisional",
+      "razon": "A edad ya grande, seguir llevando pan relleno preparado por la madre y envuelto en papel de aluminio; paráfrasis léxica de bocadillo. Confianza media-baja; no certificada nativamente.",
+      "fuentes": [],
+      "texto_original": "ꉢ ꀋꃅꄧ：带过妈妈在不合时宜的年纪准备的铝箔包裹的三明治。"
     },
     {
       "categoria": "codeswitching",
@@ -3949,17 +3973,18 @@
       "plataforma": "non_ios",
       "seccion": "preferencias",
       "indice": 4,
-      "texto": "ꆏ 每打一个喷嚏就变一次sex别， ꋋꈨꑭ 永远分不清婴儿和纸杯蛋糕ꎺ？",
+      "texto": "ꆏꀉꊴꃅꌠꄮꈉꌐꅽꌺꅪꐛꁏꏽꀕ？ꅀꀉꑳꀿꏂꌋꆀꏿꃚꀄꊭꐩꍂꃅꊨꄅꀋꍑꌠꉬꏽꀕ？",
       "es": "¿Cambiar de sexo cada vez que estornudes o no ser capaz de diferenciar entre un bebé y un cupcake?",
       "en": "Change sex every time you sneeze or be unable to tell a baby from a cupcake?",
       "tipo": "otra_escritura_revisar",
       "motivo": {
         "Han": 23
       },
-      "estado": "candidata contextual",
-      "dictamen": "confirmado",
-      "razon": "Segmento chino en escritura Han dentro de texto Yi; no nombre propio aislado. Priorizar sustitución por expresión Yi completa y revisión de sentido. En 17 pares largos y otros fragmentos se repiten cláusulas narrativas; no corregir automáticamente cada ideograma.",
-      "fuentes": []
+      "estado": "Reformulación publicada, sin cláusula extranjera; requiere contraste idiomático",
+      "dictamen": "provisional",
+      "razon": "Cambio de sexo cada estornudo vs no distinguir bebé de pastel pequeño; cupcake adaptado descriptivamente. Confianza media-baja; no certificada nativamente.",
+      "fuentes": [],
+      "texto_original": "ꆏ 每打一个喷嚏就变一次sex别， ꋋꈨꑭ 永远分不清婴儿和纸杯蛋糕ꎺ？"
     },
     {
       "categoria": "codeswitching",
@@ -3967,17 +3992,18 @@
       "plataforma": "non_ios",
       "seccion": "preferencias",
       "indice": 14,
-      "texto": "ꆏ 用牙帮一个流浪汉脱体毛， ꋋꈨꑭ 让一只嗑了可卡因的大猩猩用尽全力帮ꆏmasturbateꎺ？",
+      "texto": "ꆏꄁꃰꌠꊿꂷꇭꀧꀍꑐꎐꌌꑐꇖꏽꀕ？ꅀꈍꈂꑳꏶꅝꌠꀊꑙꊨꄂꂷꁳꆎꊋꇤꄉꇇꏙꎻꏽꀕ？",
       "es": "¿Depilar a un indigente con los dientes o que un gorila cocainómano te masturbe con todas sus fuerzas?",
       "en": "Remove a homeless person's body hair with your teeth or let a gorilla high on cocaine masturbate you with all its strength?",
       "tipo": "otra_escritura_revisar",
       "motivo": {
         "Han": 28
       },
-      "estado": "candidata contextual",
-      "dictamen": "confirmado",
-      "razon": "Segmento chino en escritura Han dentro de texto Yi; no nombre propio aislado. Priorizar sustitución por expresión Yi completa y revisión de sentido. En 17 pares largos y otros fragmentos se repiten cláusulas narrativas; no corregir automáticamente cada ideograma.",
-      "fuentes": []
+      "estado": "Reformulación publicada, sin cláusula extranjera; requiere contraste idiomático",
+      "dictamen": "provisional",
+      "razon": "Personas sin hogar, depilar vello con dientes vs gorila bajo cocaína que masturba con toda fuerza; glosas atestiguadas, causativa aproximada. Confianza media-baja; no certificada nativamente.",
+      "fuentes": [],
+      "texto_original": "ꆏ 用牙帮一个流浪汉脱体毛， ꋋꈨꑭ 让一只嗑了可卡因的大猩猩用尽全力帮ꆏmasturbateꎺ？"
     },
     {
       "categoria": "codeswitching",
@@ -3985,17 +4011,18 @@
       "plataforma": "non_ios",
       "seccion": "preferencias",
       "indice": 28,
-      "texto": "ꆏ 中学考试ꐯꇯꀉꄂꃅꄉ，ꋋꈨꑭ pandemic quarantine ꂴꄉꀉꄂꃅꎺ？",
+      "texto": "ꆏꐧꌶꅉꀊꂥꊐꌠꎖꉚꉬꇮꃄꀱꏽꀕ？ꅀꇵꆅꃆꂮꏢꀱꄑꏽꀕ？",
       "es": "¿Hacer de nuevo todos los exámenes del instituto o empezar de cero la cuarentena de la pandemia?",
       "en": "Take all your high-school exams again or restart the pandemic lockdown from day one?",
       "tipo": "otra_escritura_revisar",
       "motivo": {
         "Han": 4
       },
-      "estado": "candidata contextual",
-      "dictamen": "confirmado",
-      "razon": "Segmento chino en escritura Han dentro de texto Yi; no nombre propio aislado. Priorizar sustitución por expresión Yi completa y revisión de sentido. En 17 pares largos y otros fragmentos se repiten cláusulas narrativas; no corregir automáticamente cada ideograma.",
-      "fuentes": []
+      "estado": "Reformulación publicada, sin cláusula extranjera; requiere contraste idiomático",
+      "dictamen": "provisional",
+      "razon": "Rehacer exámenes de secundaria superior vs reiniciar cuarentena epidémica; glosas y sintaxis tentativa. Confianza media-baja; no certificada nativamente.",
+      "fuentes": [],
+      "texto_original": "ꆏ 中学考试ꐯꇯꀉꄂꃅꄉ，ꋋꈨꑭ pandemic quarantine ꂴꄉꀉꄂꃅꎺ？"
     },
     {
       "categoria": "codeswitching",
@@ -4003,17 +4030,18 @@
       "plataforma": "non_ios",
       "seccion": "preferencias",
       "indice": 44,
-      "texto": "ꆏ活着ꄻꅐ电池：每次只有4ꄮꈉ续航， ꋋꈨꑭ 无限电量但只能活到50岁ꎺ？",
+      "texto": "ꅽꀑꇬꄻꆏꄆꍹꈉꐨ。ꆏꄆꅓꐨ4ꄮꈉꀉꄂꐪꊛꄉꌠꉌꃹꅀꄆꅓꐨꌐꅉꀋꐛ，ꄚꅽꐥꍂ50ꈎꀉꄂꌠꉌꃹ？",
       "es": "Necesitas una batería para vivir: ¿prefieres tener 4 horas de autonomía o autonomía ilimitada pero vida útil de 50 años?",
       "en": "You need a battery to stay alive: would you rather have 4 hours of battery life or unlimited battery but only live to 50?",
       "tipo": "otra_escritura_revisar",
       "motivo": {
         "Han": 20
       },
-      "estado": "candidata contextual",
-      "dictamen": "confirmado",
-      "razon": "Segmento chino en escritura Han dentro de texto Yi; no nombre propio aislado. Priorizar sustitución por expresión Yi completa y revisión de sentido. En 17 pares largos y otros fragmentos se repiten cláusulas narrativas; no corregir automáticamente cada ideograma.",
-      "fuentes": []
+      "estado": "Reformulación publicada, sin cláusula extranjera; requiere contraste idiomático",
+      "dictamen": "provisional",
+      "razon": "Batería necesaria para vivir, 4h de electricidad vs ilimitada y solo 50 años de vida; cifras conservadas. Confianza media-baja; no certificada nativamente.",
+      "fuentes": [],
+      "texto_original": "ꆏ活着ꄻꅐ电池：每次只有4ꄮꈉ续航， ꋋꈨꑭ 无限电量但只能活到50岁ꎺ？"
     },
     {
       "categoria": "codeswitching",
@@ -4021,17 +4049,18 @@
       "plataforma": "non_ios",
       "seccion": "preferencias",
       "indice": 56,
-      "texto": "ꆏ 踩到一根吸毒的ꊿ用过的废弃针头， ꋋꈨꑭ 在被ꊿ非法占着的废楼里住一个星期ꎺ？",
+      "texto": "ꆏꅋꇐꏶꅝꌠꊿꂷꌬꃄꄉꇤꇧꎭꌠꑱꉀꅍꂷꑭꁆꌌꄔꎪꏽꀕ？ꅀꊿꈧꌠꏦꀋꊒꃅꇑꍆꌠꑳꇤꇧꎭꇬꏃꑍꀀꏽꀕ？",
       "es": "¿Pisar una jeringuilla en una montaña de crack o pasarte una semana en una casa okupa?",
       "en": "Step on a syringe on top of a pile of crack or spend a week in an abandoned occupied building?",
       "tipo": "otra_escritura_revisar",
       "motivo": {
         "Han": 29
       },
-      "estado": "candidata contextual",
-      "dictamen": "confirmado",
-      "razon": "Segmento chino en escritura Han dentro de texto Yi; no nombre propio aislado. Priorizar sustitución por expresión Yi completa y revisión de sentido. En 17 pares largos y otros fragmentos se repiten cláusulas narrativas; no corregir automáticamente cada ideograma.",
-      "fuentes": []
+      "estado": "Reformulación publicada, sin cláusula extranjera; requiere contraste idiomático",
+      "dictamen": "provisional",
+      "razon": "Adaptación existente: pisar jeringa desechada de drogadicto vs siete días en casa abandonada ocupada ilegalmente. Sin término contrastado para crack; ausencia del detalle concreto sigue pendiente. Confianza media-baja; no certificada nativamente.",
+      "fuentes": [],
+      "texto_original": "ꆏ 踩到一根吸毒的ꊿ用过的废弃针头， ꋋꈨꑭ 在被ꊿ非法占着的废楼里住一个星期ꎺ？"
     },
     {
       "categoria": "codeswitching",
@@ -4039,17 +4068,18 @@
       "plataforma": "non_ios",
       "seccion": "preferencias",
       "indice": 63,
-      "texto": "ꆏ 只要ꆏ支持的球队一进球，旁边的ꊿ就狠狠揍ꆏ一拳， ꋋꈨꑭ 眼睁睁ꂿ着ꆏ最讨厌的ꌦ对头球队赢下所有冠军ꎺ？",
+      "texto": "ꆏꅽꇩꏤꑭꀧꀜꐯꋑꇬꃏꊌꌠꄮꈉꌐ，ꅽꏢꁮꊿꂷꁳꆎꊋꇤꄉꁧꇉꏶꎻꏽꀕ？ꅀꆏꋧꃅꂷꇬꐥꏽꀕ，ꅽꉌꃹꌠꑭꀧꀜꄿꎟꋓꊿꂷꅽꇩꏤꋓꀠꇩꏤꇬꃹꄉ，ꋌꇩꏤꁳꋧꃅꑭꀧꀜꂓꀦꋓꇬꊋꐛꎻꌠ？",
       "es": "¿Que cada vez que la selección meta un gol la persona que tienes más cerca te dé una hostia tremenda o vivir en un mundo en el que Iniesta nació en Holanda y el mundial del 2010 lo ganaron ellos?",
       "en": "Get slapped hard by the nearest person every time your national football team scores, or live in a world where Messi was born in France and France won the 2022 World Cup?",
       "tipo": "otra_escritura_revisar",
       "motivo": {
         "Han": 37
       },
-      "estado": "confirmada parcial",
-      "dictamen": "confirmado",
-      "razon": "Segmento chino en escritura Han dentro de texto Yi; no nombre propio aislado. Priorizar sustitución por expresión Yi completa y revisión de sentido. En 17 pares largos y otros fragmentos se repiten cláusulas narrativas; no corregir automáticamente cada ideograma.",
-      "fuentes": []
+      "estado": "Reformulación publicada, sin cláusula extranjera; requiere contraste idiomático",
+      "dictamen": "provisional",
+      "razon": "Gol de selección, bofetón de alguien a tu lado, o mundo donde futbolista favorito se une al país rival y lo hace campeón mundial; composición descriptiva para Mundial y contrafactual. Confianza media-baja; no certificada nativamente.",
+      "fuentes": [],
+      "texto_original": "ꆏ 只要ꆏ支持的球队一进球，旁边的ꊿ就狠狠揍ꆏ一拳， ꋋꈨꑭ 眼睁睁ꂿ着ꆏ最讨厌的ꌦ对头球队赢下所有冠军ꎺ？"
     },
     {
       "categoria": "codeswitching",
@@ -4057,17 +4087,18 @@
       "plataforma": "non_ios",
       "seccion": "preferencias",
       "indice": 65,
-      "texto": "ꆏ 每次出门都被大妈硬拉去跳广场舞， ꋋꈨꑭ ꑍꑍ早上都被《最炫民族风》的闹钟强行叫醒ꎺ？",
+      "texto": "ꆏꉈꏭꁧꌠꄮꈉꌐ，ꆏꌧꀋꌧꌠꊿꈧꌠꁳꆎꋍꉻꃅꀛꐂꄀꇗꇱꎻꏽꀕ？ꅀꎸꄑꃀꄮꈉꌐ，《最炫民族风》ꑵꃚꌌꀀꄓꄀꇗꎻꏽꀕ？",
       "es": "¿Que cada vez que salgas de tu casa te metan en una conga o despertarte al ritmo de 'Paquito el chocolatero'?",
       "en": "Every time you leave home, strangers pull you into a conga line, or you wake up every day to 'YMCA'?",
       "tipo": "otra_escritura_revisar",
       "motivo": {
         "Han": 31
       },
-      "estado": "candidata contextual",
-      "dictamen": "confirmado",
-      "razon": "Segmento chino en escritura Han dentro de texto Yi; no nombre propio aislado. Priorizar sustitución por expresión Yi completa y revisión de sentido. En 17 pares largos y otros fragmentos se repiten cláusulas narrativas; no corregir automáticamente cada ideograma.",
-      "fuentes": []
+      "estado": "Reformulación publicada, sin cláusula extranjera; requiere contraste idiomático",
+      "dictamen": "provisional",
+      "razon": "Danza colectiva al salir o despertarse al ritmo de canción de la adaptación china. Único segmento Han es título propio reconocido, no traducción parcial. Confianza media-baja; no certificada nativamente.",
+      "fuentes": [],
+      "texto_original": "ꆏ 每次出门都被大妈硬拉去跳广场舞， ꋋꈨꑭ ꑍꑍ早上都被《最炫民族风》的闹钟强行叫醒ꎺ？"
     },
     {
       "categoria": "codeswitching",
@@ -4075,17 +4106,18 @@
       "plataforma": "non_ios",
       "seccion": "preferencias",
       "indice": 66,
-      "texto": "ꆏ ꌊꁈ每次去ꉜꊰꅉꆏ都必须跟ꇬꈴ聊天， ꋋꈨꑭ ꌤꃅ内容是在相扑比赛后帮他换尿布ꎺ？",
+      "texto": "ꆏ ꌊꁈ每次去ꉜꊰꅉꆏ都必须跟ꇬꈴ聊天， ꅀ ꌤꃅ内容是在相扑比赛后帮他换尿布？",
       "es": "¿Que cada vez que tu jefe vaya al baño tengas que ir a darle conversación o trabajar cambiándole el pañal después de sus combates de sumo?",
       "en": "Every time your boss goes to the bathroom, you must go and talk to them, or your job is changing their diaper after sumo fights?",
       "tipo": "otra_escritura_revisar",
       "motivo": {
         "Han": 23
       },
-      "estado": "candidata contextual",
+      "estado": "Conector y puntuación corregidos; cláusulas Han aún pendientes de retraducción íntegra.",
       "dictamen": "confirmado",
       "razon": "Segmento chino en escritura Han dentro de texto Yi; no nombre propio aislado. Priorizar sustitución por expresión Yi completa y revisión de sentido. En 17 pares largos y otros fragmentos se repiten cláusulas narrativas; no corregir automáticamente cada ideograma.",
-      "fuentes": []
+      "fuentes": [],
+      "texto_original": "ꆏ ꌊꁈ每次去ꉜꊰꅉꆏ都必须跟ꇬꈴ聊天， ꋋꈨꑭ ꌤꃅ内容是在相扑比赛后帮他换尿布ꎺ？"
     },
     {
       "categoria": "codeswitching",
@@ -4093,17 +4125,18 @@
       "plataforma": "non_ios",
       "seccion": "preferencias",
       "indice": 69,
-      "texto": "ꆏ 全ꃅꄷ唯一娱乐只剩购物频道， ꋋꈨꑭ 所有公共场所24ꄮꈉ超大声放重金属ꎺ？",
+      "texto": "ꆏꃅꄷꇬꊿꈩꀜꄆꁱꇬꎊꈬꃼꌠꀻꄌꀉꄂꐥꏽꀕ？ꅀꋍꏅꃅꄷꁨꇬꄫꑌꎸꑮꂢꇐꃚꊣꀊꂥꃅꊒꆽꀕꂢꈷꏽꀕ？",
       "es": "¿Que el único entretenimiento que exista sea la teletienda o que en todos los lugares públicos suene siempre heavy metal a todo volumen?",
       "en": "Have shopping channels be the only entertainment in the world or have heavy metal play at full volume in every public place?",
       "tipo": "otra_escritura_revisar",
       "motivo": {
         "Han": 24
       },
-      "estado": "candidata contextual",
-      "dictamen": "confirmado",
-      "razon": "Segmento chino en escritura Han dentro de texto Yi; no nombre propio aislado. Priorizar sustitución por expresión Yi completa y revisión de sentido. En 17 pares largos y otros fragmentos se repiten cláusulas narrativas; no corregir automáticamente cada ideograma.",
-      "fuentes": []
+      "estado": "Reformulación publicada, sin cláusula extranjera; requiere contraste idiomático",
+      "dictamen": "provisional",
+      "razon": "Teletienda como único entretenimiento, o heavy metal continuamente alto en todos los lugares públicos; compuesto descriptivo. Confianza media-baja; no certificada nativamente.",
+      "fuentes": [],
+      "texto_original": "ꆏ 全ꃅꄷ唯一娱乐只剩购物频道， ꋋꈨꑭ 所有公共场所24ꄮꈉ超大声放重金属ꎺ？"
     },
     {
       "categoria": "codeswitching",
@@ -4111,17 +4144,18 @@
       "plataforma": "non_ios",
       "seccion": "preferencias",
       "indice": 75,
-      "texto": "ꆏ 被鲨鱼攻击、手里只有一根泳池浮条防身， ꋋꈨꑭ 被熊攻击、手里只有ꒉ球ꎺ？",
+      "texto": "ꆏ 被鲨鱼攻击、手里只有一根泳池浮条防身， ꅀ 被熊攻击、手里只有ꒉ球？",
       "es": "¿Que te ataque un tiburón y solo puedas defenderte con un churro de natación o que te ataque un oso y solo puedas defenderte con globos de agua?",
       "en": "Be attacked by a shark and only have a pool noodle to defend yourself, or be attacked by a bear and only have water balloons?",
       "tipo": "otra_escritura_revisar",
       "motivo": {
         "Han": 26
       },
-      "estado": "candidata contextual",
+      "estado": "Conector y puntuación corregidos; cláusulas Han aún pendientes de retraducción íntegra.",
       "dictamen": "confirmado",
       "razon": "Segmento chino en escritura Han dentro de texto Yi; no nombre propio aislado. Priorizar sustitución por expresión Yi completa y revisión de sentido. En 17 pares largos y otros fragmentos se repiten cláusulas narrativas; no corregir automáticamente cada ideograma.",
-      "fuentes": []
+      "fuentes": [],
+      "texto_original": "ꆏ 被鲨鱼攻击、手里只有一根泳池浮条防身， ꋋꈨꑭ 被熊攻击、手里只有ꒉ球ꎺ？"
     },
     {
       "categoria": "codeswitching",
@@ -4129,17 +4163,18 @@
       "plataforma": "non_ios",
       "seccion": "preferencias",
       "indice": 104,
-      "texto": "ꆏ 莫名其妙被全网抵制， ꋋꈨꑭ 以后再也收不到oral sexꎺ？",
+      "texto": "ꆏ 莫名其妙被全网抵制， ꅀ 以后再也收不到oral sex？",
       "es": "¿Ser cancelado públicamente por error o no volver a tener sexo oral?",
       "en": "Be publicly cancelled by mistake or never receive oral sex again?",
       "tipo": "otra_escritura_revisar",
       "motivo": {
         "Han": 16
       },
-      "estado": "candidata contextual",
+      "estado": "Conector y puntuación corregidos; cláusulas Han aún pendientes de retraducción íntegra.",
       "dictamen": "confirmado",
       "razon": "Segmento chino en escritura Han dentro de texto Yi; no nombre propio aislado. Priorizar sustitución por expresión Yi completa y revisión de sentido. En 17 pares largos y otros fragmentos se repiten cláusulas narrativas; no corregir automáticamente cada ideograma.",
-      "fuentes": []
+      "fuentes": [],
+      "texto_original": "ꆏ 莫名其妙被全网抵制， ꋋꈨꑭ 以后再也收不到oral sexꎺ？"
     },
     {
       "categoria": "codeswitching",
@@ -4147,17 +4182,18 @@
       "plataforma": "non_ios",
       "seccion": "preferencias",
       "indice": 108,
-      "texto": "ꆏ 当反疫苗宣传代言ꊿ， ꋋꈨꑭ 当否认气候变化的宣传代言ꊿꎺ？",
+      "texto": "ꆏꆄꁿꋌꉌꀋꃹꌠꄜꉺꎃꃅꉉꊿꉬꏽꀕ？ꅀꂿꃅꐛꁏꀋꐯꌠꄜꉺꎃꃅꉉꊿꉬꏽꀕ？",
       "es": "¿Ser la cara de una campaña antivacunas o de una que niega el cambio climático?",
       "en": "Be the face of an anti-vaccine campaign or a campaign denying climate change?",
       "tipo": "otra_escritura_revisar",
       "motivo": {
         "Han": 20
       },
-      "estado": "candidata contextual",
-      "dictamen": "confirmado",
-      "razon": "Segmento chino en escritura Han dentro de texto Yi; no nombre propio aislado. Priorizar sustitución por expresión Yi completa y revisión de sentido. En 17 pares largos y otros fragmentos se repiten cláusulas narrativas; no corregir automáticamente cada ideograma.",
-      "fuentes": []
+      "estado": "Reformulación publicada, sin cláusula extranjera; requiere contraste idiomático",
+      "dictamen": "provisional",
+      "razon": "Portavoz de campaña antivacunas vs portavoz de negación del cambio climático; glosas documentadas y marco interrogativo. Confianza media-baja; no certificada nativamente.",
+      "fuentes": [],
+      "texto_original": "ꆏ 当反疫苗宣传代言ꊿ， ꋋꈨꑭ 当否认气候变化的宣传代言ꊿꎺ？"
     },
     {
       "categoria": "codeswitching",
@@ -4165,17 +4201,18 @@
       "plataforma": "non_ios",
       "seccion": "preferencias",
       "indice": 114,
-      "texto": "ꆏ 变成栓剂， ꋋꈨꑭ 马桶刷ꎺ？",
+      "texto": "ꆏꐔꈌꈐꏭꇱꌠꁬꋌꂶꂷꉬꏽꀕ？ꅀꄽꀮꋌꅍꉬꏽꀕ？",
       "es": "¿Ser un supositorio o una escobilla de baño?",
       "en": "Be a suppository or a toilet brush?",
       "tipo": "otra_escritura_revisar",
       "motivo": {
         "Han": 7
       },
-      "estado": "candidata contextual",
-      "dictamen": "confirmado",
-      "razon": "Segmento chino en escritura Han dentro de texto Yi; no nombre propio aislado. Priorizar sustitución por expresión Yi completa y revisión de sentido. En 17 pares largos y otros fragmentos se repiten cláusulas narrativas; no corregir automáticamente cada ideograma.",
-      "fuentes": []
+      "estado": "Reformulación publicada, sin cláusula extranjera; requiere contraste idiomático",
+      "dictamen": "provisional",
+      "razon": "Supositorio (medicina introducida en el ano) vs escobilla de inodoro; glosas atestiguadas y marco interrogativo. Confianza media-baja; no certificada nativamente.",
+      "fuentes": [],
+      "texto_original": "ꆏ 变成栓剂， ꋋꈨꑭ 马桶刷ꎺ？"
     },
     {
       "categoria": "codeswitching",
@@ -4183,17 +4220,18 @@
       "plataforma": "non_ios",
       "seccion": "preferencias",
       "indice": 115,
-      "texto": "ꆏ 在大ꏃꃅ里当一个快乐的无ꀉꄉꂷ可归者， ꋋꈨꑭ 成为自杀前两年的希特勒ꎺ？",
+      "texto": "ꆏꇓꈓꀉꒉꂷꇬꉌꌒꑓꌒꃅꄁꃰꌠꊿꂷꉬꏽꀕ？ꅀꇫꇽꂾꈎꑍꌠꑭꄯꇍꉬꏽꀕ？",
       "es": "¿Ser un vagabundo feliz en un estado demócrata del medio oeste o ser Hitler 2 años antes de suicidarse?",
       "en": "Be a happy homeless person in a major city or be Hitler two years before his suicide?",
       "tipo": "otra_escritura_revisar",
       "motivo": {
         "Han": 24
       },
-      "estado": "candidata contextual",
-      "dictamen": "confirmado",
-      "razon": "Segmento chino en escritura Han dentro de texto Yi; no nombre propio aislado. Priorizar sustitución por expresión Yi completa y revisión de sentido. En 17 pares largos y otros fragmentos se repiten cláusulas narrativas; no corregir automáticamente cada ideograma.",
-      "fuentes": []
+      "estado": "Reformulación publicada, sin cláusula extranjera; requiere contraste idiomático",
+      "dictamen": "provisional",
+      "razon": "Conserva adaptación de mercado existente: vagabundo feliz en gran ciudad vs segunda alternativa histórica; vocabulario documentado. Confianza media-baja; no certificada nativamente.",
+      "fuentes": [],
+      "texto_original": "ꆏ 在大ꏃꃅ里当一个快乐的无ꀉꄉꂷ可归者， ꋋꈨꑭ 成为自杀前两年的希特勒ꎺ？"
     },
     {
       "categoria": "codeswitching",
@@ -4201,17 +4239,18 @@
       "plataforma": "non_ios",
       "seccion": "preferencias",
       "indice": 116,
-      "texto": "ꆏ 当纯素主义者， ꋋꈨꑭ 女权主义者ꎺ？",
+      "texto": "ꆏꋦꁧꋠꇐꀉꄂꋠꌠꊿꉬꏽꀕ？ꅀꌋꅪꌅꈌꇇꀨꌠꊿꉬꏽꀕ？",
       "es": "¿Ser vegano o feminista?",
       "en": "Be vegan or feminist?",
       "tipo": "otra_escritura_revisar",
       "motivo": {
         "Han": 11
       },
-      "estado": "candidata contextual",
-      "dictamen": "confirmado",
-      "razon": "Segmento chino en escritura Han dentro de texto Yi; no nombre propio aislado. Priorizar sustitución por expresión Yi completa y revisión de sentido. En 17 pares largos y otros fragmentos se repiten cláusulas narrativas; no corregir automáticamente cada ideograma.",
-      "fuentes": []
+      "estado": "Reformulación publicada, sin cláusula extranjera; requiere contraste idiomático",
+      "dictamen": "provisional",
+      "razon": "Persona de dieta exclusivamente vegetal vs defensora de derechos de las mujeres; compuestos de glosas. Confianza media-baja; no certificada nativamente.",
+      "fuentes": [],
+      "texto_original": "ꆏ 当纯素主义者， ꋋꈨꑭ 女权主义者ꎺ？"
     },
     {
       "categoria": "codeswitching",
@@ -4219,17 +4258,18 @@
       "plataforma": "non_ios",
       "seccion": "preferencias",
       "indice": 134,
-      "texto": "ꆏ 以后只能通过手偶ꉙ， ꋋꈨꑭ 唯一partner是一具硅胶sex娃娃ꎺ？",
+      "texto": "ꆏ 以后只能通过手偶ꉙ， ꅀ 唯一partner是一具硅胶sex娃娃？",
       "es": "¿Tener que hablar siempre usando una marioneta de mano o que tu única pareja sea un muñeco sexual de silicona?",
       "en": "Always speak through a hand puppet or have a silicone sex doll as your only partner?",
       "tipo": "otra_escritura_revisar",
       "motivo": {
         "Han": 17
       },
-      "estado": "candidata contextual",
+      "estado": "Conector y puntuación corregidos; cláusulas Han aún pendientes de retraducción íntegra.",
       "dictamen": "confirmado",
       "razon": "Segmento chino en escritura Han dentro de texto Yi; no nombre propio aislado. Priorizar sustitución por expresión Yi completa y revisión de sentido. En 17 pares largos y otros fragmentos se repiten cláusulas narrativas; no corregir automáticamente cada ideograma.",
-      "fuentes": []
+      "fuentes": [],
+      "texto_original": "ꆏ 以后只能通过手偶ꉙ， ꋋꈨꑭ 唯一partner是一具硅胶sex娃娃ꎺ？"
     },
     {
       "categoria": "codeswitching",
@@ -4237,17 +4277,18 @@
       "plataforma": "non_ios",
       "seccion": "preferencias",
       "indice": 142,
-      "texto": "ꆏ ꌋꆀꃅꐯ有超级糟糕的前戏， ꋋꈨꑭ 和祖ꀉꂿꀉꄉ有超级棒的前戏ꎺ？",
+      "texto": "ꆏꅽꐋꀨꌋꆀꐮꃅꐯꑽꂾꁌꒉꌒꅉꆽꀠꐋꀋꌡꃅꃅꏽꀕ？ꅀꅽꀉꁌꀊꂵꌋꆀꐮꃅꐯꑽꂾꁌꒉꌒꅉꉾꃪꐋꀋꌡꃅꃅꏽꀕ？",
       "es": "¿Tener unos terribles preliminares con tus amigos o unos increíbles preliminares con tus abuelos?",
       "en": "Have terrible foreplay with your friends or amazing foreplay with your grandparents?",
       "tipo": "otra_escritura_revisar",
       "motivo": {
         "Han": 17
       },
-      "estado": "candidata contextual",
-      "dictamen": "confirmado",
-      "razon": "Segmento chino en escritura Han dentro de texto Yi; no nombre propio aislado. Priorizar sustitución por expresión Yi completa y revisión de sentido. En 17 pares largos y otros fragmentos se repiten cláusulas narrativas; no corregir automáticamente cada ideograma.",
-      "fuentes": []
+      "estado": "Reformulación publicada, sin cláusula extranjera; requiere contraste idiomático",
+      "dictamen": "provisional",
+      "razon": "Caricias antes del sexo muy desagradables con amigos vs muy buenas con abuelos, paráfrasis de preliminares. Confianza media-baja; no certificada nativamente.",
+      "fuentes": [],
+      "texto_original": "ꆏ ꌋꆀꃅꐯ有超级糟糕的前戏， ꋋꈨꑭ 和祖ꀉꂿꀉꄉ有超级棒的前戏ꎺ？"
     },
     {
       "categoria": "codeswitching",
@@ -4255,17 +4296,18 @@
       "plataforma": "non_ios",
       "seccion": "yoNuncaFrases",
       "indice": 292,
-      "texto": "ꉢ ꀋꃅꄧ：带过妈妈在不合时宜的年纪准备的铝箔包裹的三明治。",
+      "texto": "ꉢꈎꄜꀉꒉꀐꇬꄡꇗꉠꀉꂿꄐꏤꄉꍩꄯꒉꌌꄟꅓꁧꌠꎭꃚꇬꄟꌌꐺꀋꋻ。",
       "es": "Yo nunca he llevado un bocadillo envuelto en papel de aluminio preparado por mi madre a una edad poco justificable.",
       "en": "I have never brought a sandwich my mother wrapped in aluminum foil when I was far too old for that.",
       "tipo": "otra_escritura_revisar",
       "motivo": {
         "Han": 23
       },
-      "estado": "candidata contextual",
-      "dictamen": "confirmado",
-      "razon": "Segmento chino en escritura Han dentro de texto Yi; no nombre propio aislado. Priorizar sustitución por expresión Yi completa y revisión de sentido. En 17 pares largos y otros fragmentos se repiten cláusulas narrativas; no corregir automáticamente cada ideograma.",
-      "fuentes": []
+      "estado": "Reformulación publicada, sin cláusula extranjera; requiere contraste idiomático",
+      "dictamen": "provisional",
+      "razon": "A edad ya grande, seguir llevando pan relleno preparado por la madre y envuelto en papel de aluminio; paráfrasis léxica de bocadillo. Confianza media-baja; no certificada nativamente.",
+      "fuentes": [],
+      "texto_original": "ꉢ ꀋꃅꄧ：带过妈妈在不合时宜的年纪准备的铝箔包裹的三明治。"
     },
     {
       "categoria": "codeswitching",
@@ -4273,15 +4315,16 @@
       "plataforma": "ios",
       "seccion": "equipos",
       "indice": 82,
-      "texto": "Nuu ɓe a had the longest long-distance relationship: e team wins.",
+      "texto": "Nuu nyii da nuu da kpɛni di kɛɛ ŋwɛli su a tãi su kôya e tɛɛ nuui kelee ma, kɛ́lɛ di faa lɛɛ taa tɔnɔ su: ŋɔkpulu a pâi kpulu da kpɛni lòkwai.",
       "es": "El jugador que haya tenido una relación a distancia durante más tiempo hace ganar a su equipo.",
       "en": "The player who had the longest long-distance relationship makes their team win.",
       "tipo": "fragmento_confirmado",
       "motivo": "had the longest long-distance relationship: enunciado narrativo en inglés dentro de traducción",
-      "estado": "confirmada parcial",
-      "dictamen": "confirmado",
-      "razon": "Secuencias narrativas inglesas largas (no nombres/términos sueltos), incompletas en Kpelle; equipos[82]/[94] reproduce una cláusula de relación a distancia; preferencias[63,72] mezcla frases inglesas con elementos Kpelle. Contraste nativo necesario para corrección.",
-      "fuentes": []
+      "estado": "Reformulación publicada, sin cláusula extranjera; requiere contraste idiomático",
+      "dictamen": "provisional",
+      "razon": "Persona que mantuvo relación amorosa a distancia (no vivían en el mismo pueblo) durante más tiempo; su grupo vence. Léxico y construcciones de corpus liberiano. Confianza media-baja; no certificada nativamente.",
+      "fuentes": [],
+      "texto_original": "Nuu ɓe a had the longest long-distance relationship: e team wins."
     },
     {
       "categoria": "codeswitching",
@@ -4289,15 +4332,16 @@
       "plataforma": "non_ios",
       "seccion": "equipos",
       "indice": 94,
-      "texto": "Nuu ɓe a had the longest long-distance relationship: e team wins.",
+      "texto": "Nuu nyii da nuu da kpɛni di kɛɛ ŋwɛli su a tãi su kôya e tɛɛ nuui kelee ma, kɛ́lɛ di faa lɛɛ taa tɔnɔ su: ŋɔkpulu a pâi kpulu da kpɛni lòkwai.",
       "es": "El jugador que haya tenido una relación a distancia durante más tiempo hace ganar a su equipo.",
       "en": "The player who had the longest long-distance relationship makes their team win.",
       "tipo": "fragmento_confirmado",
       "motivo": "had the longest long-distance relationship: enunciado narrativo en inglés dentro de traducción",
-      "estado": "confirmada parcial",
-      "dictamen": "confirmado",
-      "razon": "Secuencias narrativas inglesas largas (no nombres/términos sueltos), incompletas en Kpelle; equipos[82]/[94] reproduce una cláusula de relación a distancia; preferencias[63,72] mezcla frases inglesas con elementos Kpelle. Contraste nativo necesario para corrección.",
-      "fuentes": []
+      "estado": "Reformulación publicada, sin cláusula extranjera; requiere contraste idiomático",
+      "dictamen": "provisional",
+      "razon": "Persona que mantuvo relación amorosa a distancia (no vivían en el mismo pueblo) durante más tiempo; su grupo vence. Léxico y construcciones de corpus liberiano. Confianza media-baja; no certificada nativamente.",
+      "fuentes": [],
+      "texto_original": "Nuu ɓe a had the longest long-distance relationship: e team wins."
     },
     {
       "categoria": "codeswitching",
@@ -4305,15 +4349,16 @@
       "plataforma": "non_ios",
       "seccion": "preferencias",
       "indice": 63,
-      "texto": "Siŋ e country wɔ football team score, nuu ɓe a nɔ e yala e hit kɛtɛ, loo e country's team-best-player nɔ rival country ma da rival team World Cup win?",
+      "texto": "Tãi kelee ipɔ kɔ̂ne ŋɔ bɔ̂ɔ-kɔ́ kpulu goal tɔnɔ kɛ́, nùu nyii káa ikɔlɛ a pâi ikoma lòkwai a dámaa, kpaa máŋ ipɔ kɔ̂ne ŋɔ bɔ̂ɔ-kɔ́-nuui nyii wɛ́li káa yɛ̂ a pâi bɔ̂ɔ kɔ̂i kɔ̂ne da kpɛni ŋɔkpulu su, gɛ́ kpulu ŋí a pâi ipɔ kɔ̂ne ŋɔkpulu lòkwai World Cup final su?",
       "es": "¿Que cada vez que la selección meta un gol la persona que tienes más cerca te dé una hostia tremenda o vivir en un mundo en el que Iniesta nació en Holanda y el mundial del 2010 lo ganaron ellos?",
       "en": "Get slapped hard by the nearest person every time your national football team scores, or live in a world where Messi was born in France and France won the 2022 World Cup?",
       "tipo": "revision contextual",
       "motivo": "frases inglesas integradas: country, football team, World Cup win",
-      "estado": "confirmada parcial",
-      "dictamen": "confirmado",
-      "razon": "Secuencias narrativas inglesas largas (no nombres/términos sueltos), incompletas en Kpelle; equipos[82]/[94] reproduce una cláusula de relación a distancia; preferencias[63,72] mezcla frases inglesas con elementos Kpelle. Contraste nativo necesario para corrección.",
-      "fuentes": []
+      "estado": "Reformulación publicada, sin cláusula extranjera; requiere contraste idiomático",
+      "dictamen": "provisional",
+      "razon": "Selección anota y persona cercana golpea fuerte; futbolista favorito juega en selección de otro país y rival vence en final. Léxico y construcciones de Liberia, conserva préstamos deportivos aislados. Confianza media-baja; no certificada nativamente.",
+      "fuentes": [],
+      "texto_original": "Siŋ e country wɔ football team score, nuu ɓe a nɔ e yala e hit kɛtɛ, loo e country's team-best-player nɔ rival country ma da rival team World Cup win?"
     },
     {
       "categoria": "codeswitching",
@@ -4321,15 +4366,16 @@
       "plataforma": "non_ios",
       "seccion": "preferencias",
       "indice": 72,
-      "texto": "National museum kɛ exhibition e love-life tɔnɔ pɔɔ loo nyii yálɔŋ 1 garbage truck su?",
+      "texto": "Museum kɛtɛ ŋi ipɔ kɔ̂ne su e exhibition kɛ́ i wɛli-kɛ-maa fulu-laai kelee mɛni ma, kpaa máŋ í nyii a ɣáloŋ tɔnɔ kala kéleŋ su?",
       "es": "¿Que se inaugure en el Reina Sofía una exposición sobre toda tu historia amorosa o tener que dormir un mes en un camión de la basura?",
       "en": "Have a major national art gallery open an exhibition about your entire love life or sleep inside a garbage truck for a month?",
       "tipo": "revision contextual",
       "motivo": "National museum… exhibition… love-life… garbage truck",
-      "estado": "confirmada parcial",
-      "dictamen": "confirmado",
-      "razon": "Secuencias narrativas inglesas largas (no nombres/términos sueltos), incompletas en Kpelle; equipos[82]/[94] reproduce una cláusula de relación a distancia; preferencias[63,72] mezcla frases inglesas con elementos Kpelle. Contraste nativo necesario para corrección.",
-      "fuentes": []
+      "estado": "Reformulación publicada, sin cláusula extranjera; requiere contraste idiomático",
+      "dictamen": "provisional",
+      "razon": "Museo grande del país, exposición sobre vida amorosa completa, o dormir un mes en camión de basura. Léxico y construcción de corpus Kpelle liberiano; conserva préstamos técnicos. Confianza media-baja; no certificada nativamente.",
+      "fuentes": [],
+      "texto_original": "National museum kɛ exhibition e love-life tɔnɔ pɔɔ loo nyii yálɔŋ 1 garbage truck su?"
     },
     {
       "categoria": "codeswitching",
