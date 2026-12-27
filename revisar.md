@@ -73,12 +73,9 @@ No quedan dudas específicas documentadas que requieran una entrada independient
 
 ## Nuosu (ii)
 
-- `yoNuncaFrases[268]` (ambas plataformas): se recuperó la referencia específica con galleta (`ꎬꐚꏪꌺ`) y eyacular (`ꇗꒉꆶ`) documentados en el [diccionario Nuosu](https://www.yixueyanjiu.com/dict/), conservando el negativo experiencial; verificar la composición idiomática con hablante nativo. No es ya una referencia genérica.
-
 - Impostor [189]: se corrigió el término de móvil por `ꄆꅇ`, que aparece en varias frases de llamadas y teléfono del propio catálogo. Queda por contrastar el término de reloj inteligente de esa pareja (`ꄙ`), así como la etiqueta de gato en [128]. No deducir traducciones de interfaz a partir de etiquetas de Impostor sin verificar su significado.
 
 - Necesita contraste lingüístico especializado: el original mezclaba masivamente chino/inglés con yi y contenía falsos equivalentes. Revisadas las 5.347 entradas y corregidas 4.325; se contrastaron las parejas de Impostor con el [diccionario SIL Nuosu](https://larc-iu.github.io/stedt/source/SIL-Nuosu/) y la forma experiencial con [Walters, partículas posverbales](https://inter.payap.ac.th/wp-content/uploads/linguistics_workingpapers/Post-verbal_Particles_in_the_Nuosu_Yi_Clause.pdf). Las composiciones descriptivas y la sintaxis de las frases largas no tienen validación de naturalidad nativa. No dar por resuelto este problema sistémico.
-- Las 22 frases únicas (44 entradas entre plataformas) que mezclaban cláusulas o palabras Han/inglés se reconstruyeron con glosas documentadas y se verificó su aplicación en los archivos reales; no queda Han fuera del título chino de la canción. Verificar idiomaticidad: `preferencias` iOS[62]/non_ios[66] usa descripción de lucha japonesa para sumo; iOS[71]/non_ios[75] describe tiburón por gran pez marino cartilaginoso de dientes afilados (no denominación inequívoca); iOS[52]/non_ios[56] recupera jeringa sobre cocaína sólida amontonada; queda la denominación inequívoca de crack. iOS[3] cupcake se describe como pastel pequeño; iOS[65] heavy metal es composición descriptiva. El título chino de la canción real en preferencias iOS[61]/non_ios[65] se conserva legítimamente como nombre propio. Se comprobaron los núcleos léxicos de las 28 reformulaciones anteriores sin hallar contradicciones adicionales; persiste la necesidad de contraste sintáctico y del sentido de las frases aparentemente monolingües. Mantener Weixin, Xiaohongshu, Douyin, MOMO, DiDi y Baidu cuando la mecánica corresponda al mercado chino.
 
 
 ### `game_data_kaa.json` (karakalpako)
@@ -102,7 +99,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
 
 ## Kpelle — game_data_kpe.json
 
-- Se reformularon `equipos` iOS[82]/non_ios[94] y `preferencias` iOS[59,68]/non_ios[63,72] con léxico y construcciones de Liberia, y una segunda lectura distinguió el verbo de golpe físico del comparativo de ganar/superar. `retos` non_ios[189] conserva el título original y traduce instrucciones. Konoshenko (2019) documenta diferencias importantes entre variedades liberiana y guineana; falta confirmar la comprensión de ambas sin dar por certificada la naturalidad del bloque. La segunda investigación contrastó estas diez preferencias; se redujeron cláusulas en siete pares y quedan fragmentos impropios en iOS `preferencias[0,3,9,13,16,19,53,94]` y equivalentes non_ios. Las [6,46] están reformuladas por completo pero con sintaxis provisional. La lista comparativa de Konoshenko da 94/100 cognados básicos, no porcentaje de comprensión de cartas. Véase [diagnostico-v2.md](diagnostico-v2.md).
+- Las 16 cláusulas parciales detectadas en el diagnóstico anterior se reconstruyeron por completo en las ocho parejas. Queda contraste sintáctico/ortográfico de esas oraciones compuestas y comprensión Guinea/Liberia; los nueve casos provisionales específicos anteriores se cerraron en significado. Las nuevas señales están en [diagnostico-v2.md](diagnostico-v2.md), sin correcciones.
 
 - El bloque original contenía frases completas en inglés, una negación experiencial inconsistente y parejas artificiales de Impostor. Se corrigieron las frases y reconstruyeron las 300 parejas; queda una dificultad concreta de naturalidad y cobertura dialectal: comprobar las construcciones con `Fé tá … ní` frente a la variante guineana, especialmente en las frases largas, y decidir las equivalencias de uso juvenil para los conceptos técnicos y sexuales que aún conservan préstamos ingleses (p. ej., `sex`, `masturbate`, `challenge`, `player` y las especies e instrumentos poco documentados de Impostor). No confundir la validación estructural con una certificación nativa. Referencias: [Thach y Dwyer, gramática y léxico del kpelle liberiano](https://files.eric.ed.gov/fulltext/ED217690.pdf) y [Konoshenko, diccionario kpelle guineano](https://llacan.cnrs.fr/PDF/Mandenkan62/62konoshenko.pdf).
 
@@ -254,5 +251,5 @@ No quedan dudas específicas documentadas que requieran una entrada independient
 
 ## Dudas específicas de las pruebas V2
 
-- Confirmar concordancia posesiva y sintaxis de las cartas Tigre con el término atestiguado `ፈሪቅ` («equipo»), ya corregido sistemáticamente. La carta musical conserva títulos, artista local y 30 segundos.
-- Las 8 colisiones de cartas casi redundantes en las referencias (kazajo, Nuosu y mongol tradicional) se indican en el informe, sin suprimir cartas.
+- Contrastar consistencia terminológica Tigre: `ሐሽም` también significa grupo/séquito, no exclusivamente vergüenza; `ፈሪቅ` es equipo. Quedan 27 posesivos residuales, sin error semántico demostrado. Véase el diagnóstico.
+- Las 6 colisiones de cartas casi redundantes en las referencias (kazajo y Nuosu) se indican en el informe, sin suprimir cartas.
