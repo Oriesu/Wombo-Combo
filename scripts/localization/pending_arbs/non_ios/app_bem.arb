@@ -1,0 +1,73 @@
+{
+  "@@locale": "bem",
+  "achievementDescription_wombo_combo_bottoms_up": "Sanga amashiwi yonse ya kunwa.",
+  "achievementDescription_wombo_combo_rulebook": "Sanga amafunde yonse.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Tumfwane, tunwe!",
+  "achievementTitle_wombo_combo_rulebook": "Icitabo ca mafunde ya Wombo Combo",
+  "boardModeNormal": "Ica lyonse",
+  "boardModeWithAlcohol": "No bwalwa",
+  "cellRuleTitle": "Ifunde",
+  "cheers": "Tunwe! 🍻",
+  "communistRoundContent": "UMUKU WA COMMUNIST ☭, nga uwaangala umo alingile ukunwa, bonse balenwa",
+  "communistRoundTitle": "UMUKU WA COMMUNIST!",
+  "drinkActionTitle": "Nweni!",
+  "drinkForEachMissing": "Nwa umuku umo pa cintu conse ico waluba",
+  "drinkingRules": "Amafunde ya kunwa",
+  "drinksHidalgos": "{count, plural, =1{NWA IKOMBE 1} other{NWA AMAKOMBE {count}}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{NWA UMUKU 1} other{NWA IMIKU {count}}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Nwa!",
+  "everyoneDrinks": "Bonse balenwa!",
+  "everyoneFinishesDrink": "Bonse bapwisha ifyakunwa mu makombe yabo!",
+  "frikiQuestionPenalty": "Uushishiba icakulanda nangu uwabwekeshapo alingile ukupwisha ifili mu kombe lyakwe",
+  "hidalgoCount": "{count, plural, =1{Ikombe 1} other{Amakombe {count}}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "Icibumba icilusa cilanwa",
+  "preferenceExplanation": "Bonse basuka, abali abanono balenwa",
+  "selectedPlayerDrinks": "Uwaangala uwasalwa alanwa",
+  "sipCount": "{count, plural, =1{Umuku 1} other{Imiku {count}}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "Abacita ici nangu abo bacitile ichi balenwa! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{ACIMFYA IKOMBE 1 ILYAKUPATULILA} other{ACIMFYA AMAKOMBE {count} AYAKUPATULILA}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{ACIMFYA UMUKU 1 UWAKUPATULILA} other{ACIMFYA IMIKU {count} IYAKUPATULILA}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rouletteModeShots": "Amakompe ayanono aya bwalwa"
+}

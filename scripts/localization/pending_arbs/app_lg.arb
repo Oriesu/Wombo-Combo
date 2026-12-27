@@ -1,0 +1,589 @@
+{
+  "@@locale": "lg",
+  "achievementDescription_christmas_list_switch": "Kyusa omuzannyi okuva ku lukalala lwa Santa olw'abaana abalungi okudda ku lw'ababi oba okuva ku lw'ababi okudda ku lw'abalungi mu Ssekukkulu.",
+  "achievementDescription_countdown_100": "Zuula ebigambo 100 ebya 3, 2, 1...!",
+  "achievementDescription_countdown_300": "Zuula ebigambo 300 ebya 3, 2, 1...!",
+  "achievementDescription_countdown_all": "Zuula ebigambo byonna ebya 3, 2, 1...!",
+  "achievementDescription_daredevil_100": "Zuula okusoomooza 100.",
+  "achievementDescription_daredevil_all": "Zuula okusoomooza kwonna.",
+  "achievementDescription_easter_eggs": "Zuula amagi omusanvu gonna agakwekeddwa mu Paasika.",
+  "achievementDescription_filthy_rich": "Kuŋŋaanya obubonero 1,000 omulundi gumu.",
+  "achievementDescription_generic_321_played": "Zannya 3, 2, 1...!",
+  "achievementDescription_generic_all_played": "Gezaako emizannyo egy'engeri zonna.",
+  "achievementDescription_generic_impostor_played": "Zannya Omukuusa omulundi gumu.",
+  "achievementDescription_generic_most_likely_played": "Zannya Ani Asinga Okusobola?",
+  "achievementDescription_generic_never_played": "Zannya Sinnakikolako.",
+  "achievementDescription_generic_teams_played": "Zannya Okusoomooza kw'Ebibinja.",
+  "achievementDescription_generic_terrible_played": "Zannya Okusalawo Okubi.",
+  "achievementDescription_generic_truth_dare_played": "Zannya Amazima oba Okusoomooza.",
+  "achievementDescription_generic_versus_played": "Zannya Okuvuganya omulundi gumu.",
+  "achievementDescription_halloween_jokers": "Zuula kaadi za Halloween ennya ez'enjawulo okuva mu bibinja bya kaadi byombi.",
+  "achievementDescription_horse_race_four_suits": "Wangula ng'okozesa buli emu ku bika bya kaadi ebina.",
+  "achievementDescription_horse_race_played": "Tandika empaka z'embalaasi.",
+  "achievementDescription_impostor_100": "Zuula ebigambo 100 eby'enjawulo eby'abazannyi ababulijjo mu Mukuusa.",
+  "achievementDescription_impostor_all": "Zuula ebigambo byonna eby'abazannyi ababulijjo mu Mukuusa.",
+  "achievementDescription_impostor_role_master": "Wangula mu Mukuusa ng'omuzannyi ow'abulijjo, omukuusa era omukessi ng'okozesa omuzannyi y'omu.",
+  "achievementDescription_minigame_explorer": "Zannya emizannyo emitono gyonna egiri mu tterekero.",
+  "achievementDescription_most_likely_legend": "Zuula ebigambo byonna ebya Ani Asinga Okusobola?",
+  "achievementDescription_never_100": "Zuula ebigambo 100 ebya Sinnakikolako.",
+  "achievementDescription_never_300": "Zuula ebigambo 300 ebya Sinnakikolako.",
+  "achievementDescription_never_500": "Zuula ebigambo 500 ebya Sinnakikolako.",
+  "achievementDescription_never_all": "Zuula ebigambo byonna ebya Sinnakikolako.",
+  "achievementDescription_roulette_master_of_gambling": "Wangula ssente z'okuteega ku zeero mu roulette.",
+  "achievementDescription_roulette_place_your_bets": "Zannya roulette omulundi gumu.",
+  "achievementDescription_team_challenge_champion": "Zuula okusoomooza kwonna okw'ebibinja.",
+  "achievementDescription_terrible_decisions_expert": "Zuula okusalawo okubi kwonna.",
+  "achievementDescription_truth_seeker": "Zuula ebibuuzo byonna eby'amazima.",
+  "achievementDescription_wombo_combo_champion": "Maliriza omuzannyo gwa Wombo Combo.",
+  "achievementDescription_wombo_combo_geek": "Zuula ebibuuzo byonna eby'abayivu b'ebyamasanyu.",
+  "achievementEasterEgg": "Eggi lya Paasika erikwekeddwa",
+  "achievementsCount": "{completed} ku {total} bituukiddwaako",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "achievementsLoadError": "Tetwasobodde kusoma entambula yo.",
+  "achievementsLocked": "Tekinnabikkulwa",
+  "achievementsPlayUnavailable": "Google Play Games teriwo. Osobola okulaba ebirabo by'owangudde wano.",
+  "achievementsRefreshProgress": "Ddamu okulaga entambula",
+  "achievementsTitle": "Ebituukiddwaako",
+  "achievementsUnlocked": "Kibikkuddwa",
+  "achievementTitle_christmas_list_switch": "Ssekukkulu: Mulungi oba Mubi?",
+  "achievementTitle_countdown_100": "3, 2, 1...!: Omupya",
+  "achievementTitle_countdown_300": "3, 2, 1...!: Omukugu",
+  "achievementTitle_countdown_all": "3, 2, 1...!: Omuzira",
+  "achievementTitle_daredevil_100": "Amazima oba Okusoomooza: Omuvumu",
+  "achievementTitle_daredevil_all": "Amazima oba Okusoomooza: Omuvumu II",
+  "achievementTitle_easter_eggs": "Paasika: Omuyizzi w'Amagi",
+  "achievementTitle_filthy_rich": "Mugagga Nnyo",
+  "achievementTitle_generic_321_played": "3, 2, 1...!: Okubala Kutandise",
+  "achievementTitle_generic_all_played": "Omukeese w'Emizannyo gy'Embaga",
+  "achievementTitle_generic_impostor_played": "Omukuusa: Ateeberezebwa",
+  "achievementTitle_generic_most_likely_played": "Ani Asinga Okusobola?: Okulonda Okusooka",
+  "achievementTitle_generic_never_played": "Sinnakikolako: Oluzannya Olusooka",
+  "achievementTitle_generic_teams_played": "Okusoomooza kw'Ebibinja: Omuzannyi w'Ekibinja",
+  "achievementTitle_generic_terrible_played": "Okusalawo Okubi: Okulonda Okuzibu",
+  "achievementTitle_generic_truth_dare_played": "Amazima oba Okusoomooza: Omutendera Gwo",
+  "achievementTitle_generic_versus_played": "Okuvuganya: Empaka Ezisooka",
+  "achievementTitle_halloween_jokers": "Kaadi Ennya ez'Enjawulo ez'Enkomerero y'Ensi",
+  "achievementTitle_horse_race_four_suits": "Empaka z'Embalaasi: Ebika bya Kaadi Ebina",
+  "achievementTitle_horse_race_played": "Empaka z'Embalaasi: Entandikwa",
+  "achievementTitle_impostor_100": "Omukuusa: Omukugu mu Kulimba",
+  "achievementTitle_impostor_all": "Omukuusa: Omuzira",
+  "achievementTitle_impostor_role_master": "Omukugu mu Bifo Byonna",
+  "achievementTitle_minigame_explorer": "Omukeese w'Emizannyo Emitono",
+  "achievementTitle_most_likely_legend": "Omuzira wa Ani Asinga Okusobola?",
+  "achievementTitle_never_100": "Sinnakikolako: Omupya",
+  "achievementTitle_never_300": "Sinnakikolako: Owa Bulijjo",
+  "achievementTitle_never_500": "Sinnakikolako: Omukugu",
+  "achievementTitle_never_all": "Sinnakikolako: Omuzira",
+  "achievementTitle_roulette_master_of_gambling": "Roulette: Omukugu mu Kuteega",
+  "achievementTitle_roulette_place_your_bets": "Roulette: Muteege",
+  "achievementTitle_team_challenge_champion": "Nantameggwa w'Okusoomooza kw'Ebibinja",
+  "achievementTitle_terrible_decisions_expert": "Omukugu w'Okusalawo Okubi",
+  "achievementTitle_truth_seeker": "Amazima oba Okusoomooza: Omuyizzi w'Amazima",
+  "achievementTitle_wombo_combo_champion": "Nantameggwa wa Wombo Combo",
+  "achievementTitle_wombo_combo_geek": "Omuyivu w'Emizannyo gya Wombo Combo",
+  "add": "Gatta",
+  "addNamesHint": "Yingiza amannya",
+  "addNamesUnlockModes": "Gatta abazannyi obikkule emizannyo emirala, okusoomooza n'ebibuuzo",
+  "adultWarning": "Enkola eno erimu emiramwa gy'abantu abakulu n'eby'enjogeza ebikwata ku mwenge. Ya bakulu bokka",
+  "appearanceApply": "Kozesa",
+  "appearanceBlue": "Bbululu",
+  "appearanceButton": "Bbaatuuni {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "appearanceDarkMode": "Endabika enzirugavu",
+  "appearanceEventInterface": "Endabika y'omukolo",
+  "appearanceGreen": "Kiragala",
+  "appearanceInvalidColor": "Enjeru n'enzirugavu tezikkirizibwa.",
+  "appearanceLightColor": "Langi y'endabika entangaavu",
+  "appearanceNormalOnly": "Ekola ku ndabika eya bulijjo; emikolo gukuumira langi zaagyo.",
+  "appearanceRed": "Myufu",
+  "appearanceTitle": "Endabika",
+  "appStartupFailed": "Wombo Combo tesobodde kutandika.\n{error}",
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "back": "Ddayo",
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "betOnWinningHorse": "Muteege embalaasi gye mulowooza ejja okuwangula",
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "blueTeam": "Ekibinja kya Bbululu",
+  "bugReportAdditionalInfoHint": "Kiki ekibaddewo? Kiki kye wali osuubira okubaawo?",
+  "bugReportAdditionalInfoLabel": "Ebisingawo",
+  "bugReportCategoryFunctionality": "Enkola y'emirimu",
+  "bugReportCategoryOther": "Ebirala",
+  "bugReportCategoryTranslation": "Okuvvuunula",
+  "bugReportDiagnosticsNote": "Amawulire ag'ekikugu ag'olutimbe olw'ekiseera kino gateekebwamu gokka. Amannya g'abazannyi tegateekebwamu.",
+  "bugReportSend": "Weereza alipoota",
+  "bugReportSendFailed": "Tetwasobodde kuweereza alipoota",
+  "bugReportSendFailedCopied": "Okugiweereza kuganye. Alipoota ekoppoloddwa mu tterekero ery'ekiseera.",
+  "bugReportSending": "Eweerezebwa…",
+  "bugReportSent": "Alipoota eweerezeddwa bulungi",
+  "bugReportTitle": "Loopa ensobi",
+  "bugReportTypeLabel": "Ekika ky'ensobi",
+  "cellChallengeTitle": "Okusoomooza",
+  "cellGeekQuestionTitle": "Ekibuuzo ky'Omuyivu",
+  "cellLabel": "Akabokisi:",
+  "cellNumber": "Akabokisi {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "Enkyukakyuka ziterekebwa zokka",
+  "choose": "Londa:",
+  "christmasGoodTeam": "Abaana abalungi",
+  "christmasNaughtyTeam": "Abaana ababi",
+  "congratulations": "Tukuyozaayoza!",
+  "continueButton": "Weeyongereyo",
+  "currentPlayers": "Abazannyi Abaliwo ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dareUpper": "OKUSOOMOOZA",
+  "deck": "Ekibinja kya kaadi",
+  "deckCards": "{count, plural, =0{kaadi 0} =1{kaadi 1} other{kaadi {count}}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "discards": "Kaadi ezisuuliddwa",
+  "drawCard": "Kwata Kaadi",
+  "duplicateName": "Erinnya lino lyaliwo dda",
+  "empty": "Njereere",
+  "enterName": "Bambi yingiza erinnya",
+  "everyoneWins": "Bonna bawangudde!",
+  "firstPlayer": "Omuzannyi Asooka",
+  "fortuneWheel": "Nnamuziga y'omukisa",
+  "game321Drink": "3, 2, 1...!",
+  "gameBoardNotConfigured": "Ensobi: Ekibanja ky'omuzannyo tekitegekeddwa",
+  "gameDrinkRoulette": "Roulette",
+  "gameHorseRace": "Empaka z'Embalaasi",
+  "gameImpostor": "Omukuusa",
+  "gameMostLikely": "Ani asinga okusobola?",
+  "gameTerribleDecisions": "Okusalawo Okubi",
+  "gameTruthDare": "Amazima oba Okusoomooza",
+  "gameWomboCombo": "Wombo Combo",
+  "gameYoNunca": "Sinnakikolako",
+  "homeWidgetFirstLaunch": "Ggulawo pulogulaamu omulundi gumu okutandisa widget",
+  "horseRaceProgressA11y": "{suit}: omutendera {position} ku {total}",
+  "@horseRaceProgressA11y": {
+    "placeholders": {
+      "suit": {
+        "type": "String"
+      },
+      "position": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextAllImpostorsFound": "Tewakyaliwo bakuusa!",
+  "impostorTextAtLeastThree": "Wetaaga abazannyi waakiri 3.",
+  "impostorTextBeginDiscussion": "Mutandike okukubaganya ebirowoozo",
+  "impostorTextChooseElimination": "Londa gw'onoggyamu. Tosobola kwesalira kalulu.",
+  "impostorTextConfirmVote": "Kakasa akalulu",
+  "impostorTextDescribeWords": "Munnyonnyole ebigambo nga temubyogera butereevu. Muzuule ani alyazaamaanya.",
+  "impostorTextEliminatedPlayer": "Omuzannyi aggiddwamu",
+  "impostorTextEveryonesRoles": "Emirimu gy'abazannyi bonna",
+  "impostorTextFinishRevealRoles": "Maliriza olage emirimu",
+  "impostorTextFirstToSpeak": "Asooka okwogera",
+  "impostorTextGameOver": "Omuzannyo guwedde",
+  "impostorTextHideCard": "Kweka kaadi",
+  "impostorTextImpostor": "Omukuusa",
+  "impostorTextImpostorCard": "Oli omukuusa. Tokkiriza muntu yenna kukizuula!",
+  "@impostorTextImpostorCard": {
+    "description": "Social deduction / bluffing game: the impostor must avoid being recognized by other players. 'Blend in' means act inconspicuously, not physically mix substances."
+  },
+  "impostorTextImpostorCounter": "Abakuusa (tebalina kigambo)",
+  "impostorTextImpostorsWin": "Abakuusa benkana oba basinga abazannyi abasigadde obungi.",
+  "impostorTextKeyWords": "Ebigambo ebikulu",
+  "impostorTextKeyWordsInfo": "Ekigambo ekikulu kimu kyokka ku bazannyi ababiri aba bulijjo (ebisukka si bisatu). Ebigambo bigabibwa: buli muzannyi afuna kaadi emu yokka.",
+  "impostorTextManualVotingInfo": "Mwesalirewo engeri y'okulonda. Pulogulaamu tejja kubala bululu obwo.",
+  "impostorTextMultipleRounds": "Enzirukanya z'okulonda eziwera",
+  "impostorTextMultipleRoundsInfo": "Muddemu okutuusa nga muzuudde abakuusa bonna oba nga benkana n'abazannyi abalala abasigadde.",
+  "impostorTextNewGame": "Omuzannyo omupya",
+  "impostorTextNextPlayer": "Omuzannyi addako",
+  "impostorTextNextRound": "Oluzannya oluddako",
+  "impostorTextPassTo": "Wa",
+  "impostorTextPassVoter": "Wa omuntu alonda ekyuma. Omuntu omulala yenna tasaanidde kulaba ky'alonze.",
+  "impostorTextPlayerCount": "Abazannyi {count}",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRegular": "Wa bulijjo",
+  "impostorTextRevealCard": "Laga kaadi",
+  "impostorTextRoleLimits": "Abakuusa: wansi w'ekitundu. Abakuusa n'abakessi bonna awamu: tebasukka kitundu ky'abazannyi.",
+  "impostorTextRoleValue": "Omulimu: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextRoundNumber": "Oluzannya {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextSecretCard": "Kaadi yo ey'ekyama",
+  "impostorTextSecretVoting": "Okulonda okw'ekyama",
+  "impostorTextSecretVotingInfo": "Buli muzannyi alonda mu kyama.",
+  "impostorTextSeeFinalResult": "Laba ebyavuddemu",
+  "impostorTextSetUpGame": "Tegeka omuzannyo",
+  "impostorTextShowCandidates": "Laga abesimbawo",
+  "impostorTextStartError": "Omuzannyo tegusobodde kutandika. Kebera enteekateeka.",
+  "impostorTextStartGame": "Tandika omuzannyo",
+  "impostorTextStartSecretVoting": "Tandika okulonda okw'ekyama",
+  "impostorTextTimeToGiveClues": "Kiseera kya kuwa bubonero!",
+  "impostorTextUndercover": "Omukessi",
+  "impostorTextUndercoverCounter": "Abakessi (ekigambo ekifaanagana)",
+  "impostorTextUndercoverInfo": "Omukessi alaba ekigambo eky'enjawulo era tamanyi nti ye mukessi.",
+  "impostorTextVoteAgain": "Ddamu okulonda",
+  "impostorTextVotesCount": "Obululu {count}",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingComplete": "Okulonda kuwedde.",
+  "impostorTextVotingResults": "Ebyavudde mu kulonda",
+  "impostorTextVotingTie": "Okulonda kwenkana: tewali aggibwamu.",
+  "lastPlayer": "Omuzannyi Asembayo",
+  "managePlayers": "Ddukanya Abazannyi",
+  "managePlayersButton": "Ddukanya Abazannyi",
+  "manageTeam": "Ddukanya ekibinja",
+  "mostLikelyUpper": "ANI ASINGA OKUSOBOLA?",
+  "myBets": "Okuteega Kwange:",
+  "nameTooLong": "Erinnya terisobola kusukka bubonero 15",
+  "next": "Ekiddako",
+  "nextChallenge": "Okusoomooza Okuddako",
+  "nextPlayer": "Omuzannyi Addako",
+  "noBetsYet": "Tewali kuteega n'okutuusa kati",
+  "noChanges": "TEWALI NKYUKAKYUKA",
+  "placeYourBets": "Muteege!",
+  "playAgain": "Ddamu Okuzannya",
+  "playerNameHint": "Erinnya ly'omuzannyi",
+  "playersLabel": "Abazannyi:",
+  "playersReady": "{count, plural, =1{Omuzannyi 1 mwetegefu} other{Abazannyi {count} beetegefu}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playerWon": "{player} awangudde omuzannyo",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "preferenceTitle": "Kiki ky'osinga okwagala?",
+  "previous": "Eky'emabega",
+  "privacyOptionsTooltip": "Enkola z'obukuumi bw'ekyama",
+  "raceAboutToStart": "Empaka zinaatera okutandika!",
+  "redTeam": "Ekibinja Ekimyufu",
+  "rewardShop_balance": "Obubonero obuliwo",
+  "rewardShop_billiards": "Omupiira gwa billiards",
+  "rewardShop_bowling": "Akati ka bowling",
+  "rewardShop_bunny": "Akamyu ka Paasika",
+  "rewardShop_buy": "Gula",
+  "rewardShop_can": "Ekikebe kya sooda",
+  "rewardShop_controller": "Ekyuma ekifuga omuzannyo",
+  "rewardShop_dart": "Akasaale",
+  "rewardShop_disco": "Omupiira gw'amataala g'ekibanda ky'amazina",
+  "rewardShop_fortuneWheel": "Nnamuziga y'omukisa",
+  "rewardShop_gift": "Santa Claus",
+  "rewardShop_glass": "Egiraasi etaliimu kintu",
+  "rewardShop_heel": "Engatto ey'akasinziro akawanvu",
+  "rewardShop_horse": "Embalaasi",
+  "rewardShop_ice": "Akazira ak'omuzira",
+  "rewardShop_images": "Obubonero bw'abazannyi",
+  "rewardShop_impostor": "Omukuusa",
+  "rewardShop_joker": "Kaadi ey'enjawulo",
+  "rewardShop_linkedPlayers": "Yunga abazannyi",
+  "rewardShop_manualIcons": "Londa obubonero bw'abazannyi",
+  "rewardShop_nextRefresh": "Bizzibwa obupya mu {time}",
+  "rewardShop_phone": "Essimu",
+  "rewardShop_pumpkin": "Ensujju",
+  "rewardShop_soda": "Eccupa ya sooda",
+  "rewardShop_title": "Eduuka ly'ebirabo",
+  "rouletteBlack": "Nzirugavu",
+  "rouletteBlackUpper": "NZIRUGAVU",
+  "rouletteColorResult": "Langi: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "rouletteColumnOne": "Olunyiriri 1",
+  "rouletteColumnThree": "Olunyiriri 3",
+  "rouletteColumnTwo": "Olunyiriri 2",
+  "rouletteEven": "Ennamba egabikaamu 2",
+  "rouletteEvenUpper": "ENNAMBA EGABIKAAMU 2",
+  "rouletteFirstDozen": "Ekkumi n'ebiri erisooka",
+  "rouletteGreen": "Kiragala",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteOdd": "Ennamba etagabikaamu 2",
+  "rouletteOddUpper": "ENNAMBA ETAGABIKAAMU 2",
+  "roulettePayoutTwoToOne": "2 ku 1",
+  "rouletteRed": "Myufu",
+  "rouletteRedUpper": "MYUFU",
+  "rouletteResult": "Ebyavudde mu Roulette",
+  "rouletteSecondDozen": "Ekkumi n'ebiri eryokubiri",
+  "rouletteThirdDozen": "Ekkumi n'ebiri eryokusatu",
+  "secondsRemaining": "sikonda ezisigadde",
+  "skipTimer": "Buuka ekiseera ekibala",
+  "spinRoulette": "Zingulula roulette",
+  "startRace": "Tandika empaka",
+  "startTimer": "Tandika okubala ekiseera",
+  "suitBastos": "Emiggo",
+  "suitCopas": "Ebikopo",
+  "suitEspadas": "Ebitala",
+  "suitOros": "Ebinusu",
+  "supportLicenses": "Ebikwata ku Wombo Combo",
+  "supportOnlineProjects": "Osobola okunnyamba okukuuma pulojekiti zange ku yintaneeti!",
+  "supportOpenLinkFailed": "Tetwasobodde kuggulawo akagatta.",
+  "supportOtherProjects": "Pulojekiti endala",
+  "supportProjectTooltip": "Wagira pulojekiti",
+  "tapAnywhereToContinue": "Kwata wonna okweyongerayo",
+  "tapDiceToRoll": "Kwata dayisi\nokugikuba",
+  "tapToSkip": "Kwata okubuuka",
+  "teams": "Ebibinja",
+  "thanksForPlaying": "Webale kuzannya Wombo Combo!",
+  "timeUp": "Ekiseera kiweddeyo!",
+  "truthTitle": "Amazima",
+  "truthUpper": "AMAZIMA",
+  "turnOf": "Omulundi gwa:",
+  "versusTextArmWrestle": "Okuvuganya kw'emikono",
+  "versusTextArmWrestleInfo": "Mussa enkovu ku mmeeza egumu, mukwatagane emikono era mugezeeko okussa omukono gw'omuvuganyi wammanga. Muyimirire mangu bwe mulumwa.",
+  "versusTextBetPrompt": "Mulowooza ani ajja okuwangula? Muteege!",
+  "versusTextBlackjack": "Blackjack",
+  "versusTextBlackjackHit": "Saba kaadi",
+  "versusTextBlackjackInfo": "Buli muzannyi afuna kaadi bbiri. Asobola okusaba endala oba okuyimirira. Omuwendo ogusinga obunene ogutasukka 21 gwe guwangula.",
+  "minigamesTitle": "Emizannyo emitono",
+  "versusTextConnectFour": "Bina mu lunyiriri",
+  "versusTextConnectFourInfo": "Teeka akabonero mu lunyiriri. Gatta ebina mu lunyiriri olw'obukiika, obuwanvu oba obw'okusala okuwanga.",
+  "versusTextSlidingTicTacToe": "Bisatu mu lunyiriri n'obubonero busatu",
+  "versusTextSlidingTicTacToeInfo": "Buli omu ateeke obubonero busatu, oluvannyuma buli omu akole emirundi emirala egitasukka etaano. Tambuza akamu ku bubonero bwo mu kabokisi akataliimu kintu. Agatta ebisatu mu lunyiriri awangula. Bwe wataba awangudde oluvannyuma lwa buli omu okuzannya emirundi munaana, kunkana.",
+  "versusTextSelectPiece": "Londa akabonero",
+  "versusTextSelectDestination": "Londa akabokisi akataliimu kintu",
+  "versusTextBrisca": "Brisca",
+  "versusTextBriscaInfo": "Kaadi ssatu buli omu, enzannya ssatu ez'okugoba kaadi. Kaadi ey'ekika ekiwangula esinga obunene ewangula, oba kaadi esinga obunene ey'ekika ekyasoose. Awangudde ye asooka omulundi oguddako.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Awangula enzannya ezisinga obungi y'awangula.",
+  "versusTextBriscaTrump": "Ekika ekiwangula",
+  "versusTextBriscaShowHand": "Laga kaadi zange",
+  "versusTextBriscaNextTrick": "Oluzannya oluddako",
+  "versusTextSecretSum": "Omugatte ogw'ekyama",
+  "versusTextSecretSumInfo": "Buli muzannyi alonda mu kyama ennamba okuva ku 1 okutuuka ku 3 era ateebereza omugatte gw'ennamba zombi okuva ku 2 okutuuka ku 6. Asinga okusemberera omugatte awangula. Bwe basemberera kyenkanyi, kunkana.",
+  "versusTextSecretNumber": "Ennamba ey'ekyama",
+  "versusTextTotalGuess": "Teebereza omugatte",
+  "versusTextConfirmChoice": "Kakasa",
+  "versusTextBlackjackStand": "Yimirira",
+  "versusTextBoardMatch": "---- ne ---- bavuganya mu ****",
+  "versusTextCard": "Kaadi",
+  "versusTextCardMatch": "Kaadi ezifaanagana",
+  "versusTextCardMatchCorrect": "Kituufu! +1",
+  "versusTextCardMatchFalse": "Kikyamu! -1",
+  "versusTextCardMatchInfo": "Mulabe kaadi ebbiri okumala sikonda 20. Bwe ziba n'omuwendo gwe gumu, munyige bbaatuuni zammwe nga muvuganyi tannaba kunyiga. Asooka okunyiga obulungi afuna akabonero 1; okunyiga ng'emiwendo gyawukana kuggyako akabonero 1. Afuna obubonero obusinga awangula.",
+  "versusTextCardMatchRound": "Kaadi ebbiri",
+  "versusTextCardMatchTap": "ZIFANANA!",
+  "versusTextCardRank": "omuwendo",
+  "versusTextCell": "Akabokisi",
+  "versusTextClockPass": "Wa essimu",
+  "versusTextClockRunning": "Ekiseera kikwekeddwa. Kiyimirize nga kisemberedde nnyo sikonda ttaano.",
+  "versusTextClockStart": "Tandika okubala ekiseera",
+  "versusTextClockStop": "YIMIRIZA!",
+  "versusTextClockTarget": "Ekigendererwa: 5.000 s",
+  "versusTextClover": "ekikoola ky'ebitundu bisatu",
+  "versusTextCoin": "ekinusu",
+  "versusTextCrown": "engule",
+  "versusTextDanceDuel": "Empaka z'amazina",
+  "versusTextDanceDuelInfo": "Mwembi muzine okumala sikonda 20 ku nnyimba oba enkuba y'amadoboozi ekibinja kye kironze. Abalala bonna balonde awangudde.",
+  "versusTextDiamond": "dayimanda",
+  "versusTextDiceDuel": "Empaka za dayisi",
+  "versusTextDiceDuelInfo": "Buli muzannyi akuba dayisi emu. Ennamba esinga obunene ewangula; bwe zenkana, kunkana.",
+  "versusTextDiceRoll": "Kuba dayisi",
+  "versusTextDraw": "Kunkana!",
+  "versusTextEmptyCell": "tekalimu kintu",
+  "versusTextFaceDown": "eyolekedde wansi",
+  "versusTextFashionShow": "Empaka z'okutambula okw'emisono",
+  "versusTextFashionShowInfo": "Mutambule nga mukyusakyusa nga mulaga emisono gyammwe egy'enjawulo. Buli omu alina sikonda ezitasukka 20. Ekibinja kironda atambudde obulungi.",
+  "versusTextFlexibilityDuel": "Empaka z'okweweta",
+  "versusTextFlexibilityDuelInfo": "Muyimirire nga temufukamye mwegezeeko okukwata ku bigere byammwe n'engalo. Asinga okusembera nga tafukamye awangula. Temwewaliriza.",
+  "versusTextFloorRaceDuel": "Empaka ku ttaka",
+  "versusTextFloorRaceDuelInfo": "Ku ttaka eritaliiko bintu era eritali lya bulabe, mwembi mugalamire nga amagulu geegasse n'emikono eri ku mabbali. Muvuganye okutuuka ku layini y'enkomerero gye mukkaanyizzaako eriraanye nga temuyimiridde. Muyimirire bwe mutawulira bulungi.",
+  "versusTextHeart": "omutima",
+  "versusTextHigher": "Ennene",
+  "versusTextHigherContinue": "Kaadi eddako",
+  "versusTextHigherCorrect": "Kituufu!",
+  "versusTextHigherLower": "Ennene oba entono",
+  "versusTextHigherLowerInfo": "Mukozese essimu nga mukyusakyusa. Buli muzannyi ateebereza emirundi etaano oba kaadi eddako eneeba nnene oba ntono. Ace ye kaadi esinga obunene; asinga okuteebereza obulungi awangula.",
+  "versusTextHigherPass": "Wa essimu",
+  "versusTextHigherProgress": "Okuteebereza",
+  "versusTextHigherReady": "Laga kaadi yange",
+  "versusTextHigherWrong": "Kikyamu!",
+  "versusTextHighFive": "Empaka z'okukola amangu",
+  "versusTextHighFiveInfo": "Mugolole emikono. Buli muzannyi alina emirundi esatu okugezaako okukwata mukono gwa munne nga tannaguggyaawo. Mukyuse emirimu buli luvannyuma lw'okugezaako.",
+  "versusTextJokeDuel": "Empaka z'ebisesa ebibi",
+  "versusTextJokeDuelInfo": "Mukyusakyuse okwogera ebisesa ebibi nga temuseka. Asooka okuseka awangulwa. Bwe wataba aseka, ekibinja kironda ekisinga okusesa.",
+  "versusTextLightFalseStart": "Okutandika okukyamu",
+  "versusTextLightFinished": "Kiwedde",
+  "versusTextLightNoReaction": "Takikozeeko",
+  "versusTextLightNow": "GENDA!",
+  "versusTextLightPress": "NYIGA!",
+  "versusTextLightWait": "LINDA",
+  "versusTextLower": "Entono",
+  "versusTextMatched": "ezifaanagana zizuuliddwa",
+  "versusTextMemory": "Okujjukira",
+  "versusTextMemoryInfo": "Muzuule kaadi ezifaanagana bbiri bbiri. Bw'ozuula eza babiri, oddamu okuzannya.",
+  "versusTextObjectFlirtDuel": "Empaka z'okusuuta ebintu",
+  "versusTextObjectFlirtDuelInfo": "Buli muzannyi ayogere ebigambo ebinyuma era ebisesa okusuuta ekintu ekitali kiramu, nga ettaala oba omutto. Ekibinja kironda asinga okusesa.",
+  "versusTextOddsEvens": "Ennamba ezigabika oba ezitagabika emirundi ebiri",
+  "versusTextOddsEvensInfo": "Londa ennamba ezitagabika oba ezigabika emirundi ebiri, oluvannyuma buli omu alage engalo okuva ku 0 okutuuka ku 5 mu kiseera kye kimu. Mugatte engalo okumanya awangudde.",
+  "versusTextParanormalStoryDuel": "Emboozi ez'eby'amagero",
+  "versusTextParanormalStoryDuelInfo": "Buli muzannyi anyumye emboozi ye esinga okwewuunyisa ey'eby'amagero oba ey'ekyama. Ekibinja kironda emboozi esinga okunyuma.",
+  "versusTextPerfectTimer": "Okubala ekiseera okutuufu",
+  "versusTextPerfectTimerInfo": "Buli muzannyi ayimirize akabazi k'ekiseera akakwekereddwa mu kyama nga kisemberedde nnyo sikonda 5.000. Muwe essimu omulala buli lwe mukyusa. Asinga okusemberera awangula.",
+  "versusTextPoker": "Poker eya kaadi ettaano",
+  "versusTextPokerDraw": "Kakasa kaadi zo",
+  "versusTextPokerIntro": "Buli muzannyi afuna kaadi ttaano era asobola okukyusa ezitasukka ssatu. Alina kaadi ezisinga obulungi awangula. Muwe essimu omulala buli lwe mukyusa.",
+  "versusTextPokerPass": "Wa essimu omuzannyi erinnya lye eriragiddwa. Ye yekka y'alina okubikkula kaadi ze.",
+  "versusTextPokerReveal": "Laga kaadi zange",
+  "versusTextPokerSelection": "Londa kaadi ezitasukka ssatu ozikyuse, oba osigaze ettaano zonna.",
+  "versusTextPong": "Pong ey'edda",
+  "versusTextPongField": "Pong ey'obuwanvu. Sika akati akali waggulu oba wansi ku ludda olw'obukiika.",
+  "versusTextPongInfo": "Buli muzannyi afuga akati akali ku ludda lwe olw'essimu. Asooka okufuna obubonero 3 awangula.",
+  "versusTextPrecision": "Obutuufu",
+  "versusTextPrecisionAttempt": "Okugezaako",
+  "versusTextPrecisionInfo": "Buli muzannyi ayimiriza akabonero ke akatambula nga kasemberedde nnyo wakati. Buli omu alina emirundi 3 okugezaako era mwenna mulina sikonda 15. Buli kugezako kuwa obubonero obutasukka 100; alina omugatte ogusinga awangula.",
+  "versusTextPrecisionLast": "Okugezaako okusembayo",
+  "versusTextPrecisionPoints": "obubonero",
+  "versusTextPrecisionStop": "YIMIRIZA!",
+  "versusTextPrecisionTarget": "Yimiriza akabonero akatambula wakati",
+  "versusTextPushUpDuel": "Empaka za push-up",
+  "versusTextPushUpDuelInfo": "Mwembi mukole push-up nnyingi nga bwe musobola mu ngeri entuufu okumala sikonda 20. Mubale ezo ezikoleddwa mu bujjuvu zokka; asingamu obungi awangula. Muyimirire bwe mulumwa.",
+  "versusTextRockPaper": "Ejjinja, olupapula, makansi",
+  "versusTextRockPaperInfo": "Bwe munaamala okubala ssatu, mwembi mulage ejjinja, olupapula oba makansi. Awangula emirundi ebiri ku esatu y'awangula.",
+  "versusTextSpade": "akabonero k'ekikumbi",
+  "versusTextSquatDuel": "Empaka za squat",
+  "versusTextSquatDuelInfo": "Mwembi mukole squat nnyingi nga bwe musobola mu ngeri entuufu okumala sikonda 20. Mubale ezo ezikoleddwa mu bujjuvu zokka; asingamu obungi awangula. Muyimirire bwe mulumwa.",
+  "versusTextStaring": "Empaka z'okutunuulagana",
+  "versusTextStaringInfo": "Mutunuulire mu maaso. Asooka okumyansa amaaso oba okuseka awangulwa.",
+  "versusTextStart": "Tandika",
+  "versusTextTap": "NYIGA!",
+  "versusTextTapRace": "Empaka z'okunyiga",
+  "versusTextTapRaceInfo": "Buli muzannyi anyige bbaatuuni ye emirundi mingi nga bw'asobola okumala sikonda 10. Asinga okunyiga obungi awangula.",
+  "versusTextThumbWar": "Olutalo lw'ebinkumu",
+  "versusTextThumbWarInfo": "Mukwatagane emikono era mugezeeko okunyweza ekinkumu ky'omuvuganyi okumala sikonda ssatu.",
+  "versusTextTicTacToe": "Bisatu mu lunyiriri",
+  "versusTextTicTacToeInfo": "Muzannye nga mukyusakyusa. Akola olunyiriri lw'ebisatu awangula.",
+  "versusTextTrafficLight": "Amataala g'oku nguudo",
+  "versusTextTrafficLightInfo": "Mulinde ettaala efuuke kiragala, olwo buli omu anyige bbaatuuni ye. Okunyiga nga myufu kwe kutandika okukyamu era ozaawa. Asinga okukola amangu awangula.",
+  "versusTextTurn": "Omulundi:",
+  "versusTextTwerkDuel": "Empaka za twerk",
+  "versusTextTwerkDuelInfo": "Mwembi muzine twerk mu kaseera katono. Ekibinja kironda okoze eby'enjawulo okusinga; tewali akakibwa okwetabamu.",
+  "versusTextVersus": "Okuvuganya",
+  "versusTextVs": "VS",
+  "versusTextWanted": "Kino Kinnoonyezebwa",
+  "versusTextWantedFind": "Noonya",
+  "versusTextWantedInfo": "Noonya obubonero 3 obufaanagana mu bifaananyi 35 ebitambula mu kisaawe kyo. Asooka okuzuula obusatu bwonna awangula. Bwe wayitawo sikonda 20, asinga obubonero awangula; bwe byenkana, kunkana.",
+  "versusTextWins": "awangudde!",
+  "volumeTooltip": "Eddoboozi",
+  "wait": "Linda...",
+  "webLoadGamesFailed": "Tetwasobodde kuleeta mizannyo. Kebera omukutu gwo.",
+  "whatDoYouPreferUpper": "KIKI KY'OSINGA OKWAGALA?",
+  "yoNuncaUpper": "SINNAKIKOLAKO",
+  "rewardShop_reorderPlayers": "Kyusa ensengeka y'abazannyi",
+  "rewardShop_statistics": "Ebibalo by'omuzannyo",
+  "rewardShop_bottleGame": "Zingulula eccupa",
+  "rewardShop_playTime": "Ekiseera ky'okuzannya",
+  "rewardShop_features": "Emirimu",
+  "gameStats_progress": "Entambula y'omuzannyo",
+  "gameStats_activity": "Nnazannye kwenkana wa?",
+  "gameStats_time": "Ekiseera",
+  "gameStats_totalTime": "Ekiseera kyonna",
+  "gameStats_prompts": "Ebigambo by'omuzannyo",
+  "gameStats_gamesAndSpins": "Emizannyo n'okuzingulula",
+  "gameStats_boardSpaces": "Obubokisi bw'ekibanja",
+  "gameStats_group": "Ekibinja kyange",
+  "gameStats_groupSize": "Obunene bw'ekibinja",
+  "gameStats_groupPlayers": "Ozannya n'ani?",
+  "gameStats_averagePlayers": "Omuwendo gw'abazannyi ogwa wakati",
+  "gameStats_noData": "Tewali mawulire n'okutuusa kati",
+  "gameStats_versusDraws": "Emirundi gy'okulonda emizannyo gy'Okuvuganya egy'ekiguddewo",
+  "gameStats_versusMatches": "Emizannyo okusinziira ku kika ky'Okuvuganya",
+  "gameStats_trackingNotice": "Ebipya ebibala bitandika okuwandiikibwa okuva ku kulongoosa kuno.",
+  "gameStats_spins": "Okuzingulula",
+  "rouletteModeForFun": "Okusanyuka"
+}

@@ -1,0 +1,589 @@
+{
+  "@@locale": "bem",
+  "achievementDescription_christmas_list_switch": "Ushintishe uwaangala pakati pa nkalata sha Santa isha baana abasuma ne sha baana ababi pa Khisimasi.",
+  "achievementDescription_countdown_100": "Sanga amashiwi 100 aya 3, 2, 1...!",
+  "achievementDescription_countdown_300": "Sanga amashiwi 300 aya 3, 2, 1...!",
+  "achievementDescription_countdown_all": "Sanga amashiwi yonse aya 3, 2, 1...!",
+  "achievementDescription_daredevil_100": "Sanga amalinga 100.",
+  "achievementDescription_daredevil_all": "Sanga amalinga yonse.",
+  "achievementDescription_easter_eggs": "Sanga amani yonse 7 ayafisama pa Pasaka.",
+  "achievementDescription_filthy_rich": "Kwata amapointi 1,000 pa nshita imo.",
+  "achievementDescription_generic_321_played": "Cita ubwangalo bwa 3, 2, 1...!",
+  "achievementDescription_generic_all_played": "Esha imisango yonse ya bwangalo.",
+  "achievementDescription_generic_impostor_played": "Cita ubwangalo bwa Mubufi umuku umo.",
+  "achievementDescription_generic_most_likely_played": "Cita ubwangalo bwa Ni nani uwingacita?",
+  "achievementDescription_generic_never_played": "Cita ubwangalo bwa Ine nshatala.",
+  "achievementDescription_generic_teams_played": "Cita ubwangalo bwa Malinga ya fibumba.",
+  "achievementDescription_generic_terrible_played": "Cita ubwangalo bwa Kusala ukwabipa.",
+  "achievementDescription_generic_truth_dare_played": "Cita ubwangalo bwa Cine nangu Ilinga.",
+  "achievementDescription_generic_versus_played": "Cita ubwangalo bwa Kulwisha umuku umo.",
+  "achievementDescription_halloween_jokers": "Sokolola amakhadi yonse 4 aya Joker ya Halloween ukufuma mu mulu wa makhadi onse yabili.",
+  "achievementDescription_horse_race_four_suits": "Cimfya mu musango onse pa misango 4 ya makhadi.",
+  "achievementDescription_horse_race_played": "Tendeka ukupikishanya kwa mbilo kwa bakabalwe.",
+  "achievementDescription_impostor_100": "Sanga amashiwi 100 ayapusana ayabantu abasuma mu Mubufi.",
+  "achievementDescription_impostor_all": "Sanga amashiwi yonse ayabantu abasuma mu Mubufi.",
+  "achievementDescription_impostor_role_master": "Cimfya mu Mubufi nga umuntu waibumba, umubufi no wingila mu nkama, na uwaangala umo wine.",
+  "achievementDescription_minigame_explorer": "Cita tubwangalo tonse utunono utuli mu cibamba.",
+  "achievementDescription_most_likely_legend": "Sanga amashiwi yonse aya Ni nani uwingacita?",
+  "achievementDescription_never_100": "Sanga amashiwi 100 aya Ine nshatala.",
+  "achievementDescription_never_300": "Sanga amashiwi 300 aya Ine nshatala.",
+  "achievementDescription_never_500": "Sanga amashiwi 500 aya Ine nshatala.",
+  "achievementDescription_never_all": "Sanga amashiwi yonse aya Ine nshatala.",
+  "achievementDescription_roulette_master_of_gambling": "Wina pa mupeto wa 0 mu ruleti.",
+  "achievementDescription_roulette_place_your_bets": "Cita ubwangalo bwa ruleti umuku umo.",
+  "achievementDescription_team_challenge_champion": "Sanga amalinga yonse ya fibumba.",
+  "achievementDescription_terrible_decisions_expert": "Sanga ukusala konse ukwabipa.",
+  "achievementDescription_truth_seeker": "Sanga ifishinka fyonse.",
+  "achievementDescription_wombo_combo_champion": "Pwishisha ubwangalo bwa Wombo Combo.",
+  "achievementDescription_wombo_combo_geek": "Sanga amepusho yonse ya bantu abatemwa ukwishiba.",
+  "achievementEasterEgg": "Ilini lya Pasaka ilyafisama",
+  "achievementsCount": "{completed} pa {total} fyaisulwa",
+  "@achievementsCount": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "achievementsLoadError": "Tacabombeke ukubelenga uko wafika.",
+  "achievementsLocked": "Tafilaisulwa",
+  "achievementsPlayUnavailable": "Google Play Games taili po. Ulamona ifyo wacimfya pano.",
+  "achievementsRefreshProgress": "Bweshamo uko wafika",
+  "achievementsTitle": "Ifyo wacimfya",
+  "achievementsUnlocked": "Caisulwa",
+  "achievementTitle_christmas_list_switch": "Khisimasi: Mwaana umusuma nangu umubi?",
+  "achievementTitle_countdown_100": "3, 2, 1...!: Uwacili umutendeka",
+  "achievementTitle_countdown_300": "3, 2, 1...!: Uwaishiba ubwangalo bwino",
+  "achievementTitle_countdown_all": "3, 2, 1...!: Umucimfi wa lulumbi",
+  "achievementTitle_daredevil_100": "Cine nangu Ilinga: Uwabula akatina",
+  "achievementTitle_daredevil_all": "Cine nangu Ilinga: Uwabula akatina II",
+  "achievementTitle_easter_eggs": "Pasaka: Kafwailisha amani",
+  "achievementTitle_filthy_rich": "Uwacuma icikulu sana",
+  "achievementTitle_generic_321_played": "3, 2, 1...!: Ukupenda kwatendeka",
+  "achievementTitle_generic_all_played": "Kafwailisha imisango ya bwangalo",
+  "achievementTitle_generic_impostor_played": "Mubufi: Balakutwishika",
+  "achievementTitle_generic_most_likely_played": "Ni nani uwingacita?: Ukusala ukwa ntanshi",
+  "achievementTitle_generic_never_played": "Ine nshatala: Umuku wa ntanshi",
+  "achievementTitle_generic_teams_played": "Malinga ya fibumba: Umucinshi wa cibumba",
+  "achievementTitle_generic_terrible_played": "Kusala ukwabipa: Ukusala ukwayafya",
+  "achievementTitle_generic_truth_dare_played": "Cine nangu Ilinga: Ni nshita yobe",
+  "achievementTitle_generic_versus_played": "Kulwisha: Ukulwisha kwa ntanshi",
+  "achievementTitle_halloween_jokers": "Ama Joker yane aya mpela ya calo",
+  "achievementTitle_horse_race_four_suits": "Ukupikishanya kwa mbilo kwa bakabalwe: imisango ine ya makhadi",
+  "achievementTitle_horse_race_played": "Ukupikishanya kwa mbilo kwa bakabalwe: umutendekelo",
+  "achievementTitle_impostor_100": "Mubufi: Uwaishiba ukubepa bwino",
+  "achievementTitle_impostor_all": "Mubufi: Umucimfi wa lulumbi",
+  "achievementTitle_impostor_role_master": "Uwaishiba imilimo yonse",
+  "achievementTitle_minigame_explorer": "Kafwailisha tubwangalo utunono",
+  "achievementTitle_most_likely_legend": "Umucimfi wa Ni nani uwingacita?",
+  "achievementTitle_never_100": "Ine nshatala: Uwatendeka",
+  "achievementTitle_never_300": "Ine nshatala: Ulaangala lyonse",
+  "achievementTitle_never_500": "Ine nshatala: Uwaishiba ubwangalo bwino",
+  "achievementTitle_never_all": "Ine nshatala: Umucimfi wa lulumbi",
+  "achievementTitle_roulette_master_of_gambling": "Ruleti: Uwaishiba ukuposa amapointi bwino",
+  "achievementTitle_roulette_place_your_bets": "Ruleti: Poseni amapointi",
+  "achievementTitle_team_challenge_champion": "Umucimfi wa malinga ya fibumba",
+  "achievementTitle_terrible_decisions_expert": "Uwaishiba ukusala ukwabipa bwino",
+  "achievementTitle_truth_seeker": "Cine nangu Ilinga: Kafwailisha ifishinka",
+  "achievementTitle_wombo_combo_champion": "Umucimfi wa Wombo Combo",
+  "achievementTitle_wombo_combo_geek": "Uwatemwa Wombo Combo sana",
+  "add": "Lundako",
+  "addNamesHint": "Lundako amashina",
+  "addNamesUnlockModes": "Lundako abaangala pa kwisula imisango ya bwangalo, amalinga na mepusho ayengi",
+  "adultWarning": "Iyi programu ili na milandu ya bakalamba no kulandapo ubwalwa. Iya bakalamba fye.",
+  "appearanceApply": "Bika",
+  "appearanceBlue": "Makumbimakumbi",
+  "appearanceButton": "Ibutoni {n}",
+  "@appearanceButton": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "appearanceDarkMode": "Ifyakumoneka ifya mfifi",
+  "appearanceEventInterface": "Ifyakumoneka fya myambo",
+  "appearanceGreen": "Katapakatapa",
+  "appearanceInvalidColor": "Ukubuta no kufita tafisuminishiwa.",
+  "appearanceLightColor": "Ulubala lwa fyakumoneka ifya kubuta",
+  "appearanceNormalOnly": "Fibomba pa fyakumoneka ifya nshiku shonse; ifya myambo filasunga amalangi yafiko.",
+  "appearanceRed": "Ukukashika",
+  "appearanceTitle": "Ifyakumoneka",
+  "appStartupFailed": "Wombo Combo taatendeke.\n{error}",
+  "@appStartupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "back": "Bwelera",
+  "betLossDetail": "{bet}: -{amount}",
+  "@betLossDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "betOnWinningHorse": "Poseni amapointi pa kabalwe uo muleelenganya akacimfya",
+  "betWinDetail": "{bet}: +{amount} ({stake} × {multiplier})",
+  "@betWinDetail": {
+    "placeholders": {
+      "bet": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "stake": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "int"
+      }
+    }
+  },
+  "blueTeam": "Icibumba ca Makumbimakumbi",
+  "bugReportAdditionalInfoHint": "Finshi fyacitika? Ninshi walefwaya ficitike?",
+  "bugReportAdditionalInfoLabel": "Amashiwi na yambi",
+  "bugReportCategoryFunctionality": "Ukubomba",
+  "bugReportCategoryOther": "Fimbi",
+  "bugReportCategoryTranslation": "Ukupilibula",
+  "bugReportDiagnosticsNote": "Imilandu ya mashini iya pa cipasho pali ino nshita ilaingilamo yeka. Amashina ya bacushi tayengilamo.",
+  "bugReportSend": "Tumina ilyashi",
+  "bugReportSendFailed": "Ukutuma ilyashi takwacitika",
+  "bugReportSendFailedCopied": "Ukutuma takwacitika. Ilyashi lyakopololwa pa cipendo ca kukopolola.",
+  "bugReportSending": "Ukutuma…",
+  "bugReportSent": "Ilyashi lyatumwa bwino",
+  "bugReportTitle": "Landa pa cilubo",
+  "bugReportTypeLabel": "Umusango wa cilubo",
+  "cellChallengeTitle": "Ilinga",
+  "cellGeekQuestionTitle": "Ipusho lya kwishiba",
+  "cellLabel": "Ilyuto:",
+  "cellNumber": "Ilyuto {number}",
+  "@cellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "changesSavedAutomatically": "Ifyalulwa filasungilwa fyeka",
+  "choose": "Sala:",
+  "christmasGoodTeam": "Abaana abasuma",
+  "christmasNaughtyTeam": "Abaana ababi",
+  "congratulations": "Mwalibomba bwino!",
+  "continueButton": "Twalilila",
+  "currentPlayers": "Abaangala nomba ({count})",
+  "@currentPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dareUpper": "ILINGA",
+  "deck": "Umulu wa makhadi",
+  "deckCards": "{count, plural, =0{Amakhadi 0} =1{Ikhadi 1} other{Amakhadi {count}}}",
+  "@deckCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "discards": "Amakhadi ayasumbulwa",
+  "drawCard": "Bula ikhadi",
+  "duplicateName": "Ili ishina nalikala po",
+  "empty": "Tapali nangu cimo",
+  "enterName": "Lembamo ishina",
+  "everyoneWins": "Bonse bacimfya!",
+  "firstPlayer": "Uwa kwangala wa ntanshi",
+  "fortuneWheel": "Incinga ya shuko",
+  "game321Drink": "3, 2, 1...!",
+  "gameBoardNotConfigured": "Icailubo: Icibansa ca bwangalo tacipekanyishiwa",
+  "gameDrinkRoulette": "Ruleti",
+  "gameHorseRace": "Ukupikishanya kwa mbilo kwa bakabalwe",
+  "gameImpostor": "Mubufi",
+  "gameMostLikely": "Ni nani uwingacita?",
+  "gameTerribleDecisions": "Kusala ukwabipa",
+  "gameTruthDare": "Cine nangu Ilinga",
+  "gameWomboCombo": "Wombo Combo",
+  "gameYoNunca": "Ine nshatala",
+  "homeWidgetFirstLaunch": "Isula iyi programu umuku umo pa kupangisha akacipande ka pa cipasho ukubomba",
+  "horseRaceProgressA11y": "{suit}: incende {position} pa {total}",
+  "@horseRaceProgressA11y": {
+    "placeholders": {
+      "suit": {
+        "type": "String"
+      },
+      "position": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextAllImpostorsFound": "Ababufi bonse basangwa!",
+  "impostorTextAtLeastThree": "Mulefwaikwa abaangala abali 3 nangu ukucilapo.",
+  "impostorTextBeginDiscussion": "Tendekeni ukulanshanya",
+  "impostorTextChooseElimination": "Saleni uwo mulefwaya ukufumyamo. Teti mwisalile mwebene.",
+  "impostorTextConfirmVote": "Shininkisha ivoti",
+  "impostorTextDescribeWords": "Londololeni amashiwi ukwabula ukulanda ishiwi lyine. Ishibeni uwalebepa.",
+  "impostorTextEliminatedPlayer": "Uwaangala uwafumishiwamo",
+  "impostorTextEveryonesRoles": "Imilimo ya bonse abaangala",
+  "impostorTextFinishRevealRoles": "Pwishisha no kusokolola imilimo",
+  "impostorTextFirstToSpeak": "Tendeka ukulanda",
+  "impostorTextGameOver": "Ubwangalo bwapwa",
+  "impostorTextHideCard": "Fisa ikhadi",
+  "impostorTextImpostor": "Mubufi",
+  "impostorTextImpostorCard": "Niwe mubufi. Wila leka abambi bakwishibe!",
+  "@impostorTextImpostorCard": {
+    "description": "Social deduction / bluffing game: the impostor must avoid being recognized by other players. 'Blend in' means act inconspicuously, not physically mix substances."
+  },
+  "impostorTextImpostorCounter": "Ababufi (tapali ishiwi)",
+  "impostorTextImpostorsWin": "Ababufi balilingana nangu balicila abaangala abashala.",
+  "impostorTextKeyWords": "Amashiwi ya kulangilila",
+  "impostorTextKeyWordsInfo": "Ishiwi limo ilya kulangilila fye pa bantu babili abaibumba (teti yacile patatu). Amashiwi yakanyangwa: cila muntu apokelela ikhadi limo fye.",
+  "impostorTextManualVotingInfo": "Saleni mwebene ifyo muleavota. Iyi programu tailebelenga amavoti ayo.",
+  "impostorTextMultipleRounds": "Imiku iingi iya kuvota",
+  "impostorTextMultipleRoundsInfo": "Bwekeshapo ukufika ababufi bonse basangwa nangu bafike pa mpendwa ya bambi abashala mu bwangalo.",
+  "impostorTextNewGame": "Ubwangalo bupya",
+  "impostorTextNextPlayer": "Uwaangala ukonkapo",
+  "impostorTextNextRound": "Umuku ukonkapo",
+  "impostorTextPassTo": "Pela",
+  "impostorTextPassVoter": "Pela foni kuli uwalevota. Abambi tabalingile ukumona ifyo asala.",
+  "impostorTextPlayerCount": "Abaangala {count}",
+  "@impostorTextPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextRegular": "Ica lyonse",
+  "impostorTextRevealCard": "Sokolola ikhadi",
+  "impostorTextRoleLimits": "Ababufi balingile ukuba abanono ukucila pakati. Ababufi ne bengila mu nkama pamo tekuti bacile pakati pa baangala.",
+  "impostorTextRoleValue": "Umulimo: {role}",
+  "@impostorTextRoleValue": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "impostorTextRoundNumber": "Umuku {round}",
+  "@impostorTextRoundNumber": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextSecretCard": "Ikhadi lyobe ilya nkama",
+  "impostorTextSecretVoting": "Ukuvota mu nkama",
+  "impostorTextSecretVotingInfo": "Uwaangala onse aavota mu nkama.",
+  "impostorTextSeeFinalResult": "Mona ifyafumine pa mpela",
+  "impostorTextSetUpGame": "Pekanya ubwangalo",
+  "impostorTextShowCandidates": "Langa abasaliwa",
+  "impostorTextStartError": "Ubwangalo tabwatendeke. Cenjesha ifyo wapekanya.",
+  "impostorTextStartGame": "Tendeka ubwangalo",
+  "impostorTextStartSecretVoting": "Tendeka ukuvota mu nkama",
+  "impostorTextTimeToGiveClues": "Nshita ya kupela ifilandililo!",
+  "impostorTextUndercover": "Uwaingila mu nkama",
+  "impostorTextUndercoverCounter": "Abengila mu nkama (ishiwi ilyapalana)",
+  "impostorTextUndercoverInfo": "Uwaingila mu nkama amona ishiwi ilyapusana, taishiba umulimo wakwe.",
+  "impostorTextVoteAgain": "Vota nakabili",
+  "impostorTextVotesCount": "Amavoti {count}",
+  "@impostorTextVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impostorTextVotingComplete": "Ukuvota kwapwa.",
+  "impostorTextVotingResults": "Ifyafumine mu kuvota",
+  "impostorTextVotingTie": "Ukulingana: tapali uwafumishiwamo.",
+  "lastPlayer": "Uwaangala wa kulekelesha",
+  "managePlayers": "Ukutungulula abaangala",
+  "managePlayersButton": "Tungulula abaangala",
+  "manageTeam": "Tungulula icibumba",
+  "mostLikelyUpper": "NI NANI UWINGACITA?",
+  "myBets": "Ifyandi ifya kuposa:",
+  "nameTooLong": "Ishina talingile ukucila pa bulembo 15",
+  "next": "Konkako",
+  "nextChallenge": "Ilinga ilikonkapo",
+  "nextPlayer": "Uwaangala ukonkapo",
+  "noBetsYet": "Tapali ubuposo nangu bumo",
+  "noChanges": "TAKWALULA",
+  "placeYourBets": "Poseni amapointi!",
+  "playAgain": "Angala nakabili",
+  "playerNameHint": "Ishina lya uwaangala",
+  "playersLabel": "Abaangala:",
+  "playersReady": "{count, plural, =1{Uwaangala 1 alipekanya} other{Abaangala {count} balipekanya}}",
+  "@playersReady": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playerWon": "{player} acimfya ubwangalo",
+  "@playerWon": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "preferenceTitle": "Finshi wasala?",
+  "previous": "Bwekeshako",
+  "privacyOptionsTooltip": "Ifya kusala pa nkama",
+  "raceAboutToStart": "Ukucindana kuli pepi ukutendeka!",
+  "redTeam": "Icibumba ca Kashika",
+  "rewardShop_balance": "Amapointi ayashala",
+  "rewardShop_billiards": "Umupila wa biliadi",
+  "rewardShop_bowling": "Icipala ca bowling",
+  "rewardShop_bunny": "Kalulu wa Pasaka",
+  "rewardShop_buy": "Shita",
+  "rewardShop_can": "Ilatini lya cakunwa",
+  "rewardShop_controller": "Icikwatililo ca bwangalo",
+  "rewardShop_dart": "Akafumo ka kuposa",
+  "rewardShop_disco": "Umupila wa dansi",
+  "rewardShop_fortuneWheel": "Incinga ya shuko",
+  "rewardShop_gift": "Santa Claus",
+  "rewardShop_glass": "Ikombe ilyabula icintu",
+  "rewardShop_heel": "Insapato ya citendwe icitali",
+  "rewardShop_horse": "Kabalwe",
+  "rewardShop_ice": "Icice",
+  "rewardShop_images": "Ifishibilo fya baangala",
+  "rewardShop_impostor": "Mubufi",
+  "rewardShop_joker": "Joker",
+  "rewardShop_linkedPlayers": "Lundanya abaangala",
+  "rewardShop_manualIcons": "Sala ifishibilo fya baangala",
+  "rewardShop_nextRefresh": "Fikabwekeshwa mu {time}",
+  "rewardShop_phone": "Foni",
+  "rewardShop_pumpkin": "Icibwabwa",
+  "rewardShop_soda": "Ibotolo lya cakunwa",
+  "rewardShop_title": "Icitolo ca mabupe",
+  "rouletteBlack": "Ukufita",
+  "rouletteBlackUpper": "FITA",
+  "rouletteColorResult": "Ulubala: {color}",
+  "@rouletteColorResult": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "rouletteColumnOne": "Umusintililo 1",
+  "rouletteColumnThree": "Umusintililo 3",
+  "rouletteColumnTwo": "Umusintililo 2",
+  "rouletteEven": "Ipendwa lyaputulwa na 2",
+  "rouletteEvenUpper": "LYAPUTULWA NA 2",
+  "rouletteFirstDozen": "12 ya ntanshi",
+  "rouletteGreen": "Katapakatapa",
+  "@rouletteGreen": {
+    "description": "Color verde de la ruleta"
+  },
+  "rouletteOdd": "Ipendwa ilishaputulwa na 2",
+  "rouletteOddUpper": "TALIPUTULWA NA 2",
+  "roulettePayoutTwoToOne": "2 ku 1",
+  "rouletteRed": "Ukukashika",
+  "rouletteRedUpper": "KASHIKA",
+  "rouletteResult": "Icafumine mu ruleti",
+  "rouletteSecondDozen": "12 ya cibili",
+  "rouletteThirdDozen": "12 ya citatu",
+  "secondsRemaining": "amasekondi ayashala",
+  "skipTimer": "Luka akapima inshita",
+  "spinRoulette": "Shingulula ruleti",
+  "startRace": "Tendeka ukucindana",
+  "startTimer": "Tendeka akapima inshita",
+  "suitBastos": "Inkoli",
+  "suitCopas": "Amakompe",
+  "suitEspadas": "Ifipanga",
+  "suitOros": "Indalama",
+  "supportLicenses": "Pa lwa Wombo Combo",
+  "supportOnlineProjects": "Kuti mwangafwa ukusunga imilimo yandi pa intaneti!",
+  "supportOpenLinkFailed": "Takwalibike ukukwata icilango ca intaneti.",
+  "supportOtherProjects": "Imilimo imbi",
+  "supportProjectTooltip": "Afwa umulimo",
+  "tapAnywhereToContinue": "Ikata pa conse pa kuti utwalilile",
+  "tapDiceToRoll": "Ikata idaisi\npa kuliposa",
+  "tapToSkip": "Ikata pa kuti uluke",
+  "teams": "Ifibumba",
+  "thanksForPlaying": "Natotela pa kwangala Wombo Combo!",
+  "timeUp": "Inshita yapwa!",
+  "truthTitle": "Icishinka",
+  "truthUpper": "ICISHINKA",
+  "turnOf": "Ni nshita ya:",
+  "versusTextArmWrestle": "Ukulwisha kwa maboko",
+  "versusTextArmWrestleInfo": "Bikeni amashiko pa tebulo ilyashintilila, ikateneni amaboko no kwesesha ukutula ukuboko kwa munenu. Lekeni pa kuti mwaufwa ubulanda.",
+  "versusTextBetPrompt": "Ni nani muleelenganya akacimfya? Poseni amapointi!",
+  "versusTextBlackjack": "Blackjack",
+  "versusTextBlackjackHit": "Bula ikhadi",
+  "versusTextBlackjackInfo": "Cila uwaangala apokelela amakhadi yabili. Bulapo ayambi nangu iminina. Uwakwata umpendwa ukulu uuli 21 nangu munsi ya 21 eucimfya.",
+  "minigamesTitle": "Tubwangalo utunono",
+  "versusTextConnectFour": "Ifine mu mulongo",
+  "versusTextConnectFourInfo": "Posa akantu ka bwangalo mu musintililo. Uucita utuntu tune mu mulongo uwapingama, uwiminina nangu uwapendama eucimfya.",
+  "versusTextSlidingTicTacToe": "Ututatu utushintulwa mu mulongo",
+  "versusTextSlidingTicTacToeInfo": "Bikeni utuntu tutatu cila muntu, lilya mungashintula pa miku isano iya kulundapo. Sendesha akantu kobe ku ncende iishakwata akantu. Uwacita ututatu mu mulongo eucimfya. Nga tapali uwacimfya pa miku 8 cila muntu, mwalingana.",
+  "versusTextSelectPiece": "Sala akantu ka bwangalo",
+  "versusTextSelectDestination": "Sala icifulo icishali na cintu",
+  "versusTextBrisca": "Brisca",
+  "versusTextBriscaInfo": "Amakhadi yatatu cila uwaangala, imiku itatu iya kupoka amakhadi. Ikhadi lya maka ilya pa mulu eucimfya, nangu ikhadi ilya pa mulu mu musango uwatendekelwe. Uwacimfya ewatendeka ukonkapo.\n1 › 3 › 12 › 11 › 10 › 7 › 6 › 5 › 4 › 2. Uwacimfya imiku iingi eucimfya.",
+  "versusTextBriscaTrump": "Umusango wa maka",
+  "versusTextBriscaShowHand": "Langa amakhadi yandi",
+  "versusTextBriscaNextTrick": "Umuku wa kupoka amakhadi ukonkapo",
+  "versusTextSecretSum": "Umupendo wa nkama",
+  "versusTextSecretSumInfo": "Cila uwaangala asala mu nkama ipendo lya pa 1 ukufika pa 3, no kulinganya umupendo wa mapendo yabili ukufuma pa 2 ukufika pa 6. Uwasendama ku cipendo ca cine eucimfya. Nga balilingana, bwalingana.",
+  "versusTextSecretNumber": "Ipendwa lya nkama",
+  "versusTextTotalGuess": "Linganisha umupendo",
+  "versusTextConfirmChoice": "Shininkisha",
+  "versusTextBlackjackStand": "Minina",
+  "versusTextBoardMatch": "---- na ---- balalwisha mu ****",
+  "versusTextCard": "Ikhadi",
+  "versusTextCardMatch": "Amakhadi ayalingana",
+  "versusTextCardMatchCorrect": "Cinshinka! +1",
+  "versusTextCardMatchFalse": "Uwaluba! -1",
+  "versusTextCardMatchInfo": "Moneni amakhadi yabili pa masekondi 20. Nga yalikwata umupendo umo wine, ikata ibutoni yobe intanshi ya munobe. Uwaikatapo intanshi bwino apokelela ipointi 1; ukukatapo imipendo nga yapusana kutosha ipointi 1. Uwakwata amapointi ayengi eucimfya.",
+  "versusTextCardMatchRound": "Amakhadi yabili",
+  "versusTextCardMatchTap": "YALILINGANA!",
+  "versusTextCardRank": "Umupendo",
+  "versusTextCell": "Ilyuto",
+  "versusTextClockPass": "Pela foni kuli",
+  "versusTextClockRunning": "Inshita yafisama. Iminisha akapima inshita mupepi sana na masekondi yasano.",
+  "versusTextClockStart": "Tendeka akapima inshita",
+  "versusTextClockStop": "IMINISHA!",
+  "versusTextClockTarget": "Ifyo ulefwaya: 5.000 s",
+  "versusTextClover": "Akani ka mabula yatatu",
+  "versusTextCoin": "Indalama ya cuma",
+  "versusTextCrown": "Ubulungo bwa mfumu",
+  "versusTextDanceDuel": "Ukulwisha kwa dansi",
+  "versusTextDanceDuelInfo": "Yenyeni mwababili pa masekondi 20 ukulingana no lwimbo nangu ulwendo lwa nyimbo ulwasalwa ne cibumba. Abambi bonse balasala uwacimfya.",
+  "versusTextDiamond": "Daimondi",
+  "versusTextDiceDuel": "Ukulwisha kwa madaisi",
+  "versusTextDiceDuelInfo": "Cila uwaangala aposa idaisi limo. Uwakwata ipendo ilikulu eucimfya; nga yalilingana, mwalingana.",
+  "versusTextDiceRoll": "Posa idaisi",
+  "versusTextDraw": "MWALILINGANA!",
+  "versusTextEmptyCell": "Tapali icaika",
+  "versusTextFaceDown": "Yalola panshi",
+  "versusTextFashionShow": "Ukulwisha kwa kumona ifyakufwala",
+  "versusTextFashionShowInfo": "Endeni umo umo no kulanga imibele ya kufwala iyapusanako. Cila muntu akwata amasekondi 20 nangu ayacepa. Icibumba civota uwacita bwino.",
+  "versusTextFlexibilityDuel": "Ukulwisha kwa kupepa umubili",
+  "versusTextFlexibilityDuelInfo": "Iminineni amabondo ukwabula ukuyafwanta, esheni ukukuma ifikunwe fya makasa. Uwaenda ukutali ukwabula ukufwanta amabondo eucimfya. Wilashushika umubili.",
+  "versusTextFloorRaceDuel": "Ukucindana panshi",
+  "versusTextFloorRaceDuelInfo": "Pa ncende iisuma, iyabula ifintu ifya kuiponena, mwesamike panshi mwababili no kulundanya amakasa no kubika amaboko ku mbali ya mubili. Cindaneniko ukufika pa mpela iyo mwalanshanya ukwabula ukwiminina. Lekeni nga tamuleumfwa bwino.",
+  "versusTextHeart": "Umutima",
+  "versusTextHigher": "Ilikulu",
+  "versusTextHigherContinue": "Ikhadi ilikonkapo",
+  "versusTextHigherCorrect": "Cinshinka!",
+  "versusTextHigherLower": "Ilikulu nangu ilinono",
+  "versusTextHigherLowerInfo": "Angaleni foni cila umo pa nshita. Cila muntu alinganya imiku isano nga ikhadi ilikonkapo likaba likulu nangu linono. Ace eikhadi ilikulu; uwalungama imiku iingi eucimfya.",
+  "versusTextHigherPass": "Pela foni kuli",
+  "versusTextHigherProgress": "Ukulinganya",
+  "versusTextHigherReady": "Langa ikhadi lyandi",
+  "versusTextHigherWrong": "Uwaluba!",
+  "versusTextHighFive": "Ukulwisha kwa kucenjela",
+  "versusTextHighFiveInfo": "Tambalaleni amaboko. Cila muntu akwata imiku itatu iya kwesesha ukukuma ukuboko kwa munankwe ilyo talakulufumya. Cinjaneni imilimo pa kwesesha konse.",
+  "versusTextJokeDuel": "Ukulwisha kwa milumbe iyabipa",
+  "versusTextJokeDuelInfo": "Landa imilumbe ya bupuba no kulondana ukwabula ukuseka. Uwatendeka ukuseka alilusa. Nga tapali uwaseka, icibumba cisala uwacita usekesha.",
+  "versusTextLightFalseStart": "Umutendekelo wa bufi",
+  "versusTextLightFinished": "Cipwile",
+  "versusTextLightNoReaction": "Taikatapo",
+  "versusTextLightNow": "NOMBA!",
+  "versusTextLightPress": "IKATA!",
+  "versusTextLightWait": "LINDA",
+  "versusTextLower": "Ilinono",
+  "versusTextMatched": "Yasangwa",
+  "versusTextMemory": "Ukwibukisha",
+  "versusTextMemoryInfo": "Sangeni amakhadi ayalingana. Nga mwasanga ayalingana, mwangala umuku umbi.",
+  "versusTextObjectFlirtDuel": "Ukulwisha kwa kutasha ifintu",
+  "versusTextObjectFlirtDuelInfo": "Cila uwaangala alanda ishiwi lya kutasha ilyasekesha no kwelenganya ku cintu icishili ca mweo, ngo lubuuto nangu akapililo. Icibumba civota uwacita usekesha.",
+  "versusTextOddsEvens": "Ayaputulwa na 2 nangu ayashaputulwa",
+  "versusTextOddsEvensInfo": "Saleni ipendo lyaputulwa na 2 nangu ilishaputulwa; lilya langeni pamo ifikunwe ukufuma pa 0 ukufika pa 5. Lundanyeni ifikunwe pa kwishiba uwacimfya.",
+  "versusTextParanormalStoryDuel": "Amalyashi ya fintu ifisungusha",
+  "versusTextParanormalStoryDuelInfo": "Cila uwaangala alanda ilyashi lyakwe ilya fintu ifisungusha ifishabikilwa ilyapusanako. Icibumba cisala ilyashi ilyasungusha ukucila ayambi.",
+  "versusTextPerfectTimer": "Akapima inshita akalungama",
+  "versusTextPerfectTimerInfo": "Cila uwaangala alingile ukwiminisha mu nkama akapima inshita akafisama mupepi sana na masekondi 5.000. Pelaneni foni pa miku yenu. Uwasendama ukucila bambi eucimfya.",
+  "versusTextPoker": "Poker ya makhadi 5",
+  "versusTextPokerDraw": "Shininkisha amakhadi yobe",
+  "versusTextPokerIntro": "Cila uwaangala apokelela amakhadi yasano; kuti ashinte ayatatu nangu ayacepa. Uwakwata amakhadi ayacila ayambi eucimfya. Pelaneni foni pa miku yenu.",
+  "versusTextPokerPass": "Pela foni kuli uwaangala uwalembwa ishina. Ena eka alingile ukumona amakhadi yakwe.",
+  "versusTextPokerReveal": "Sokolola amakhadi yandi",
+  "versusTextPokerSelection": "Sala amakhadi yatatu nangu ayacepa ayakushinta, nangu sungilila yasano yonse.",
+  "versusTextPong": "Pong ya kale",
+  "versusTextPongField": "Pong iyiminina. Sendesha icakukuba ica pamulu nangu ica panshi ukulola ku mbali.",
+  "versusTextPongInfo": "Cila uwaangala atungulula icakukuba icili ku mpela ya foni ku mbali yakwe. Uwafika pa mapointi 3 eucimfya.",
+  "versusTextPrecision": "Ukulungama",
+  "versusTextPrecisionAttempt": "Ukwesha",
+  "versusTextPrecisionInfo": "Cila muntu aiminisha icilangililo cakwe icileenda mupepi sana no pakati. Mwalikwata imiku 3 cila muntu na masekondi 15 pamo. Cila kwesesha kupela ukufika pa mapointi 100; uwakwata ayengi eucimfya.",
+  "versusTextPrecisionLast": "Ukwesha kwa kulekelesha",
+  "versusTextPrecisionPoints": "amapointi",
+  "versusTextPrecisionStop": "IMINISHA!",
+  "versusTextPrecisionTarget": "Iminisha icilangililo icileenda pakati",
+  "versusTextPushUpDuel": "Ukulwisha kwa kuinuna na maboko ukufuma panshi",
+  "versusTextPushUpDuelInfo": "Citani imiku iingi iyo mwinga inuna na maboko mwa kutungulula umubili mu masekondi 20. Pendeni imiku iyo mwapwisha bwino fye; uwacita imiku iingi eucimfya. Lekeni nga mwaufwa ubulanda.",
+  "versusTextRockPaper": "Ilibwe, ipepa, umukasi",
+  "versusTextRockPaperInfo": "Pa kupenda ukufika pa butatu, mwababili langeni ilibwe, ipepa nangu umukasi. Uwacimfya imiku ibili pa itatu eucimfya.",
+  "versusTextSpade": "ipika",
+  "versusTextSquatDuel": "Ukulwisha kwa kufwanta amabondo",
+  "versusTextSquatDuelInfo": "Citani imiku iingi iyo mwinga ikala pa mabondo no kwiminina bwino mu masekondi 20. Pendeni imiku iyo mwapwisha bwino fye; uwacita imiku iingi eucimfya. Lekeni nga mwaufwa ubulanda.",
+  "versusTextStaring": "Ukulwisha kwa kutontomana",
+  "versusTextStaringInfo": "Monaneni mu menso. Uwafumpanya amenso nangu uwaseka intanshi alilusa.",
+  "versusTextStart": "Tendeka",
+  "versusTextTap": "IKATA!",
+  "versusTextTapRace": "Ukucindana kwa kukata pa butoni",
+  "versusTextTapRaceInfo": "Cila muntu aikata pa ibutoni yakwe imiku iingi iyo engacita mu masekondi 10. Uwaikatapo imiku iingi eucimfya.",
+  "versusTextThumbWar": "Ukulwisha kwa fikunwe ifikulu",
+  "versusTextThumbWarInfo": "Lundanyeni amaboko no kwesesha ukushingamina icikunwe icikulu ica munenu pa masekondi yatatu.",
+  "versusTextTicTacToe": "Ututatu mu mulongo",
+  "versusTextTicTacToeInfo": "Angaleni no kulondana. Uwacita utuntu tutatu mu mulongo eucimfya.",
+  "versusTextTrafficLight": "Amalwa ya pa musebo",
+  "versusTextTrafficLightInfo": "Lindileni ulubala lwa katapakatapa, lilya ikateni pa ibutoni yenu. Ukukatapo nga lyakashika kulaba ukutendeka kwa bufi, walilusa. Uwaikatapo lubilo eucimfya.",
+  "versusTextTurn": "Ni nshita ya:",
+  "versusTextTwerkDuel": "Ukulwisha kwa twerk",
+  "versusTextTwerkDuelInfo": "Ambilileni twerk, dansi ya kusunkanya amatako, pa nshita inono mwababili. Icibumba cisala uwacita iyapusanako ukucila; muntu tapatikishiwa ukwambako.",
+  "versusTextVersus": "Kulwisha",
+  "versusTextVs": "VS",
+  "versusTextWanted": "Ifyalefwayiwa",
+  "versusTextWantedFind": "Fwaya",
+  "versusTextWantedInfo": "Fwaya ifishibilo 3 fyalingana ne cilangililo pakati pa fikope 35 ifileenda mu ncende yobe. Uwasanga 3 fyonse intanshi eucimfya. Nga amasekondi 20 yapwa, uwakwata amapointi ayengi eucimfya; nga yalilingana, mwalingana.",
+  "versusTextWins": "acimfya!",
+  "volumeTooltip": "Ukukosha kwa lishi",
+  "wait": "Linda...",
+  "webLoadGamesFailed": "Ubwangalo tabwaingilemo. Monako nga intaneti ilebomba.",
+  "whatDoYouPreferUpper": "FINSHI WASALA?",
+  "yoNuncaUpper": "INE NSHATALA",
+  "rewardShop_reorderPlayers": "Shintanya imilongo ya baangala",
+  "rewardShop_statistics": "Impendwa sha bwangalo",
+  "rewardShop_bottleGame": "Ukushingulula ibotolo",
+  "rewardShop_playTime": "Inshita ya kwangala",
+  "rewardShop_features": "Ifya kubomba",
+  "gameStats_progress": "Uko ubwangalo bwafika",
+  "gameStats_activity": "Nalaangala inshita inga?",
+  "gameStats_time": "Inshita",
+  "gameStats_totalTime": "Inshita yonse",
+  "gameStats_prompts": "Amashiwi ya bwangalo",
+  "gameStats_gamesAndSpins": "Ubwangalo ne kuposa",
+  "gameStats_boardSpaces": "Amayuto ya cibansa ca bwangalo",
+  "gameStats_group": "Icibumba candi",
+  "gameStats_groupSize": "Ubungi bwa cibumba",
+  "gameStats_groupPlayers": "Ulaangala na nani?",
+  "gameStats_averagePlayers": "Ubungi bwa baangala aba pakati",
+  "gameStats_noData": "Tapali amashiwi pa ino nshita",
+  "gameStats_versusDraws": "Imiku ya kusalilamo ukulwisha",
+  "gameStats_versusMatches": "Ubwangalo ukulingana ne misango ya Kulwisha",
+  "gameStats_trackingNotice": "Impendwa impya shalalembwa ukufuma pa kulenga iyi programu iya nomba ukutwalilila.",
+  "gameStats_spins": "Ukuposa",
+  "rouletteModeForFun": "Pa kusekelela fye"
+}

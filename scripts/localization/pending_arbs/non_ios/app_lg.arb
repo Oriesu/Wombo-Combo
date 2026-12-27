@@ -1,0 +1,73 @@
+{
+  "@@locale": "lg",
+  "achievementDescription_wombo_combo_bottoms_up": "Zuula ebigambo byonna eby'okunywa.",
+  "achievementDescription_wombo_combo_rulebook": "Zuula amateeka gonna.",
+  "achievementTitle_wombo_combo_bottoms_up": "Wombo Combo: Tuyiise emwenge!",
+  "achievementTitle_wombo_combo_rulebook": "Ekitabo ky'Amateeka ga Wombo Combo",
+  "boardModeNormal": "Wa bulijjo",
+  "boardModeWithAlcohol": "Nga mulimu omwenge",
+  "cellRuleTitle": "Etteeka",
+  "cheers": "Tusanyuke 🍻",
+  "communistRoundContent": "OLUZANNYA OLW'OBWAKOMUNISITI ☭, omuzannyi omu bw'alina okunywa, bonna banywa",
+  "communistRoundTitle": "OLUZANNYA OLW'OBWAKOMUNISITI!",
+  "drinkActionTitle": "Nywa!",
+  "drinkForEachMissing": "Nywa ku buli kimu ky'otofunye",
+  "drinkingRules": "Amateeka g'okunywa",
+  "drinksHidalgos": "{count, plural, =1{NYWA EGIRAASI 1} other{NYWA EGIRAASI {count}}}",
+  "@drinksHidalgos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinksSips": "{count, plural, =1{MIRA OMULUNDI 1} other{MIRA EMIRUNDI {count}}}",
+  "@drinksSips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "drinkTitle": "Nywa!",
+  "everyoneDrinks": "Bonna banywa!",
+  "everyoneFinishesDrink": "Bonna bamaliriza ebyokunywa byabwe!",
+  "frikiQuestionPenalty": "Buli atamanyi kyakwogera oba addamu okwogera ekyayogeddwa amaliriza ekyokunywa kye",
+  "hidalgoCount": "{count, plural, =1{egiraasi 1} other{egiraasi {count}}}",
+  "@hidalgoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "losingTeamDrinks": "Ekibinja ekiwanguddwa kinywa",
+  "preferenceExplanation": "Bonna baddamu. Ekibinja ekirimu abantu abatono okusinga kye kinywa",
+  "selectedPlayerDrinks": "Omuzannyi alondeddwa anywa",
+  "sipCount": "{count, plural, =1{okumira omulundi 1} other{okumira emirundi {count}}}",
+  "@sipCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "thoseWhoDidDrink": "Abakikoze oba abakikoleddwa banywa! 🍻",
+  "winsHidalgosToDistribute": "{count, plural, =1{AFUNA EGIRAASI 1 OKUWA ABALALA} other{AFUNA EGIRAASI {count} OKUWA ABALALA}}",
+  "@winsHidalgosToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "winsSipsToDistribute": "{count, plural, =1{AFUNA OKUMIRA OMULUNDI 1 OKUWA ABALALA} other{AFUNA OKUMIRA EMIRUNDI {count} OKUWA ABALALA}}",
+  "@winsSipsToDistribute": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rouletteModeShots": "Shot"
+}
