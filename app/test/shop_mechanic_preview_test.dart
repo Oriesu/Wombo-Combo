@@ -49,25 +49,28 @@ class _TestCodec implements ui.Codec {
 
 void main() {
   const fallbackKey = ValueKey('static-preview');
-  const previewAsset = 'assets/shop/manual_icons_preview.webp';
+  const previewAsset = 'assets/shop/seleccionar_avatar.webp';
 
-  testWidgets('all three WebPs decode every source frame and retain the final duration',
+  testWidgets('all six shop WebPs decode every source frame and retain the final duration',
       (tester) async {
     await tester.runAsync(() async {
-      const expected = <String, (int, int, int)>{
-        'manual_icons_preview.webp': (106, 11418, 717),
-        'fortune_wheel_preview.webp': (94, 9418, 1250),
-        'linked_players_preview.webp': (120, 13418, 717)
+      const expected = <String, (int, int, int, int, int)>{
+        'cambiar_orden.webp': (275, 300, 57, 6267, 917),
+        'estadisticas.webp': (275, 400, 37, 6050, 1733),
+        'juego_botella.webp': (275, 300, 53, 4833, 767),
+        'ruleta_fortuna.webp': (275, 380, 63, 6316, 916),
+        'seleccionar_avatar.webp': (275, 300, 73, 6867, 883),
+        'vincular_jugadores.webp': (275, 300, 57, 7033, 1300)
       };
       for (final entry in expected.entries) {
         final data = await rootBundle.load(appAssetKey('assets/shop/${entry.key}'));
         final source = ShopPreviewWebp.parse(
           data.buffer.asUint8List(data.offsetInBytes, data.lengthInBytes));
-        expect(source.width, 276);
-        expect(source.height, 520);
-        expect(source.frameCount, entry.value.$1);
-        expect(source.duration.inMilliseconds, entry.value.$2);
-        expect(source.durationAt(source.frameCount - 1).inMilliseconds, entry.value.$3);
+        expect(source.width, entry.value.$1);
+        expect(source.height, entry.value.$2);
+        expect(source.frameCount, entry.value.$3);
+        expect(source.duration.inMilliseconds, entry.value.$4);
+        expect(source.durationAt(source.frameCount - 1).inMilliseconds, entry.value.$5);
 
         final codec = source.openCodec();
         try {
