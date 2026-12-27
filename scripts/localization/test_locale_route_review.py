@@ -61,7 +61,7 @@ class LocaleRouteReviewTests(unittest.TestCase):
             "es_BO": "es_BO_EC_PE", "es_EC": "es_BO_EC_PE", "es_PE": "es_BO_EC_PE",
             "en_NA": "en_BW_MW_NA_ZM_ZW", "en_CA": "en_CA_US", "en_GB": "en_GB_GG_GI_IE_IM_JE",
             "es": "es_MX", "zh_MY": "zh_Hans_MY_SG", "zh_Hant_TW": "zh_Hant_BN_GF_ID_PA_PF_PH_SR_TH_TW_VN",
-            "ug_KZ": "ug_KZ", "ug_Cyrl": "ug_KZ", "ff_Adlm_GN": "ff_Adlm_BF_CM_GH_GM_GN_GW_LR_MR_NE_NG_SL_SN"
+            "ug_KZ": "ug_Cyrl_KZ", "ug_Cyrl": "ug_Cyrl_KZ", "ff_Adlm_GN": "ff_Adlm_BF_CM_GH_GM_GN_GW_LR_MR_NE_NG_SL_SN"
         }
         for tag, block in examples.items():
             with self.subTest(tag=tag):
@@ -70,6 +70,32 @@ class LocaleRouteReviewTests(unittest.TestCase):
         self.assertEqual(resolve_game_block("qu_PE", {**derived, **explicit}, reps), "es_BO_EC_PE")
         self.assertEqual(resolve_game_block("it_CA", {**derived, **explicit}, reps), "it")
         self.assertEqual(resolve_game_block("en_XX", {**derived, **explicit}, reps), "en_world")
+
+    def test_named_script_defaults_precede_regional_fallback(self):
+        source = (ROOT / "app/lib/l10n/locale_routes.dart").read_text()
+        explicit = load_explicit_game_routes(source)
+        reps = load_representatives(source)
+        routes = load_game_routes(source)
+        expected = {
+            "sr": "sr_Cyrl", "sr_Latn_RS": "sr_Latn", "sr_Cyrl_ME": "sr_Cyrl",
+            "mni": "mni_Beng_IN", "mni_IN": "mni_Beng_IN", "mni_Mtei_IN": "mni_Mtei_IN",
+            "kk_MN": "kk_Arab_MN", "kk_Arab_KZ": "kk_Arab_MN", "kk_Cyrl_MN": "kk_Cyrl_KZ",
+            "mn_Mong_MN": "mn_Mong_CN", "mn_Cyrl_CN": "mn_Cyrl_MN",
+            "pa_PK": "pa_Arab_PK", "pa_Arab_IN": "pa_Arab_PK", "pa_Guru_PK": "pa_Guru_IN",
+            "sd_Deva_PK": "sd_Deva_IN", "sd_Arab_IN": "sd_Arab_PK", "ug_Arab_KZ": "ug_Arab", "ug_Cyrl_MN": "ug_Cyrl_KZ",
+            "tk_Arab_TM": "tk_Arab_AF", "uz_Arab_UZ": "uz_Arab_AF", "uz_Cyrl_UZ": "uz_Latn_UZ",
+            "zh_TW": "zh_Hant_BN_GF_ID_PA_PF_PH_SR_TH_TW_VN", "zh_Hant_CN": "zh_Hant_BN_GF_ID_PA_PF_PH_SR_TH_TW_VN",
+            "zh_Hans_TW": "zh_Hans_CN_MN", "zh_Hans_MY": "zh_Hans_MY_SG",
+            "bho_Latn_IN": "bho_Latn_MU", "bho_Deva_MU": "bho_Deva_IN_NP",
+            "ff_GN": "ff_Latn_BF_CM_GH_GM_GN_GW_LR_MR_NE_NG_SL_SN",
+            "ff_Adlm_GN": "ff_Adlm_BF_CM_GH_GM_GN_GW_LR_MR_NE_NG_SL_SN",
+        }
+        for tag, block in expected.items():
+            with self.subTest(tag=tag):
+                self.assertEqual(resolve_game_block(tag, routes, reps), block)
+                self.assertNotIn(tag, explicit)
+        self.assertEqual(resolve_game_block("bs_Cyrl_BA", routes, reps), "sr_Cyrl")
+        self.assertEqual(resolve_game_block("bs_BA", routes, reps), "sr_Latn")
 
     def test_new_interface_catalogs_are_complete_in_both_variants(self):
         languages = json.loads((ROOT / 'scripts/localization/locale_route_review.json').read_text())['new_interface_catalogs']

@@ -168,13 +168,12 @@ List<_LanguageSeed> _buildLanguageSeeds(Set<String> catalogs) {
     final choices = entry.value.map((option) {
       final tag = option.tag;
       final target = _selectedCatalog(tag, catalogs);
-      final locale = SystemLocaleResolver.localeFromTag(tag);
       final regionCode = _clearRegionCodes[tag];
       final String? displayTag;
       if (language == 'sr' && tag == 'sr') {
         displayTag = 'sr_Cyrl';
-      } else if (language == 'mni' && (tag == 'mni_Beng_IN' || tag == 'mni_Mtei_IN')) {
-        displayTag = 'mni_${locale.scriptCode}';
+      } else if (language == 'mni' && target != null) {
+        displayTag = 'mni_${gameCatalogScriptFor(target)}';
       } else if (regionCode != null && target!.startsWith('${language}_') && targets[target] == 1) {
         displayTag = '${language}_$regionCode';
       } else {

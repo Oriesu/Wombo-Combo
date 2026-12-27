@@ -82735,7 +82735,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Ongakwazi ukuphendula noma ophinda impendulo uqeda isiphuzo sakhe"
   },
-  "block:bho_MU": <String, Object>{
+  "block:bho_Latn_MU": <String, Object>{
     "achievementDescription_christmas_list_switch":
       "Christmas men ego khilaari ke Santa ke niman aa badamaash bachawan ke suchi men se dosaraa suchi men bheja.",
     "achievementDescription_countdown_100": "ultaa ginti ke 100 sawaal khoja.",
@@ -84423,7 +84423,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "La personne qui ne trouve plus rien ou répète une réponse cale son verre"
   },
-  "block:kk_MN": <String, Object>{
+  "block:kk_Arab_MN": <String, Object>{
     "achievementDescription_christmas_list_switch": "روجدەستۆودا ويىنشىنى سانتانىڭ جاقسى جانە تەنتەك بالالار تىزىمدەرى اراسىندا اۋىستىر.",
     "achievementDescription_countdown_100": "100 كەرى ساناق نۇسقاۋلارىن تابىڭىز.",
     "achievementDescription_countdown_300": "300 كەرى ساناق نۇسقاۋىن تابىڭىز.",
@@ -86095,7 +86095,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "ߡߐ߱ ߡߍ߲ ߡߊ߫ ߛߋ߫ ߞߊ߬ ߖߋ߬ߓߌ߬ ߛߐ߬ߘߐ߲߬ ߥߊߟߌߡߊ ߊ߬ ߞߊ߬ ߞߋߟߋ߲ ߝߏߕߊ ߞߏ߫ ߕߎ߲߸ ߊ߬ ߦߋ߫ ߊ߬ ߟߊ߫ ߡߍ߲ ߝߋ߲ ߡߍ߲ ߞߊ߬ ߊ߬ ߓߊ߲"
   },
-  "block:mn_CN": <String, Object>{
+  "block:mn_Mong_CN": <String, Object>{
     "achievementDescription_christmas_list_switch":
       "ᠵᠤᠯᠠ ᠰᠠᠷᠠ᠎ᠪᠠᠷ ᠲᠣᠭᠯᠠᠭᠴᠢ᠎ᠶᠢ ᠰᠠᠩ᠎ᠲᠤ᠎ᠶᠢ᠎ᠶᠢᠨ ᠰᠠᠢᠨ ᠪᠠ ᠰᠠᠬᠢᠯᠭ᠎ᠠ ᠦᠭᠡᠢ ᠬᠡᠦᠬᠡᠳ᠎ᠦᠨ ᠵᠢᠭᠰᠠᠭᠠᠯᠲᠠ᠎ᠶᠢᠨ ᠬᠣᠭᠤᠷᠤᠨᠳᠤ ᠰᠢᠯᠵᠢᠭᠦᠯ.",
     "achievementDescription_countdown_100": "100 ᠲᠣᠯᠯᠤᠭ᠎ᠤᠨ ᠰᠠᠨᠠᠭᠤᠯᠭ᠎ᠠ᠎ᠶᠢ ᠣᠯᠵᠤ ᠮᠡᠳᠡᠷᠡᠢ.",
@@ -86643,7 +86643,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "ᠮᠡᠳᠡᠬᠦ ᠦᠭᠡᠢ ᠡᠰᠪᠡᠯ ᠳᠠᠪᠲᠠᠭᠰᠠᠨ ᠬᠦᠮᠦᠨ ᠤᠮᠳᠠᠭ᠎ᠠ᠎ᠪᠠᠨ ᠳᠠᠭᠤᠰᠬᠠᠨ᠎ᠠ"
   },
-  "block:mni_Mtei": <String, Object>{
+  "block:mni_Mtei_IN": <String, Object>{
     "achievementDescription_christmas_list_switch": "ꯈ꯭ꯔꯤꯁ꯭ꯇꯃꯥꯁꯇꯥ ꯁꯥꯟꯇꯥꯒꯤ ꯑꯐꯕꯥ ꯑꯝꯁꯨꯡ ꯐꯠꯇꯕꯥ ꯑꯉꯥꯡꯁꯤꯡꯒꯤ ꯂꯤꯁ꯭ꯠ ꯑꯅꯤꯒꯤ ꯃꯔꯛꯇꯥ ꯁꯥꯟꯅꯔꯤꯕꯥ ꯃꯤ ꯑꯃꯕꯨ ꯑꯣꯅꯊꯣꯀꯎ꯫",
     "achievementDescription_countdown_100": "ꯀꯥꯎꯟꯇꯗꯥꯎꯅꯒꯤ ꯋꯥꯍꯪ ꯱꯰꯰ ꯈꯪꯗꯣꯛꯎ꯫",
     "achievementDescription_countdown_300": "ꯀꯥꯎꯟꯇꯗꯥꯎꯅꯒꯤ ꯋꯥꯍꯪ ꯳꯰꯰ ꯈꯪꯗꯣꯛꯎ꯫",
@@ -87168,7 +87168,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "ꯍꯥꯢꯕꯥ ꯉꯝꯗꯕꯥ ꯅꯇ꯭ꯔꯒꯥ ꯍꯥꯟꯅꯥ ꯍꯥꯢꯈ꯭ꯔꯕꯥ ꯍꯥꯢꯕꯥ ꯃꯤꯅꯥ ꯃꯍꯥꯛꯀꯤ ꯌꯨ ꯃꯊꯛ ꯂꯣꯏꯁꯤꯜꯂꯨ"
   },
-  "block:pa_PK": <String, Object>{
+  "block:pa_Arab_PK": <String, Object>{
     "achievementDescription_christmas_list_switch": "کرسمس تے اک کھڈاری نوں سانتا دیاں چنگے تے شرارتی بچیاں دیاں لسٹاں وچ بدل دیو۔",
     "achievementDescription_countdown_100": "100 کااوںٹڈااون پروںپٹ کھوجو۔",
     "achievementDescription_countdown_300": "300 کااوںٹڈااون پروںپٹ کھوجو۔",
@@ -88322,7 +88322,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "ⵡⵉⵏ ⵡⴰⵔ ⵢⵓⴼⵉ ⵛⴰ ⵉⵛⵜ ⵏⴻⵖ ⵄⴰⵡⴷⴻⵏ ⵜⵉⵏ ⵇⴱⴻⵔ ⴰⴷ ⵉⴽⴻⵎⵎⴻⵔ ⵛⵛⵕⴰⴱ ⵏⵏⴻⵙ"
   },
-  "block:sd_IN": <String, Object>{
+  "block:sd_Deva_IN": <String, Object>{
     "achievementDescription_christmas_list_switch": "क्रिसमस जे दौरान सांता जी ख़ूबसूरत ऐं शरारती लिस्टनि जे विचु में हिकु प्लेयर खे हलायो",
     "achievementDescription_countdown_100": "100 काउंटडाउन प्रॉम्प्टस खे डिनो",
     "achievementDescription_countdown_300": "300 काउंटडाउन प्रॉम्प्ट डिसकुवर कर्यो",
@@ -89378,7 +89378,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Win ur yufin ula yat n tɣawsa nɣ iɛawdn tin iɛddan ad ikmml ccrab nns"
   },
-  "block:sr": <String, Object>{
+  "block:sr_Latn": <String, Object>{
     "achievementDescription_christmas_list_switch": "Tokom Božića premesti igrača između spiskova dobre i nestašne dece Deda Mraza.",
     "achievementDescription_countdown_100": "Otkrijte 100 upita za odbrojavanje.",
     "achievementDescription_countdown_300": "Otkrijte 300 upita za odbrojavanje.",
@@ -89918,7 +89918,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Ko ne zna dalje ili ponovi nešto, ispija čašu"
   },
-  "block:tk_AF": <String, Object>{
+  "block:tk_Arab_AF": <String, Object>{
     "achievementDescription_christmas_list_switch": "روژدېستوو واگتىندا ویۇنچىنى سانتانیڭ گووى وې شادییان چاگالار ساناولارینیڭ اراسىندا گېچیر.",
     "achievementDescription_countdown_100": "100 سانى ساناما گۆرکېزمېسینی تاپیڭ.",
     "achievementDescription_countdown_300": "300 ساناما گۆرکېزمېسینی تاپیڭ.",
@@ -90448,7 +90448,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "بیلمېدیک یا-دا گایتالاپ ایدان ادام ستاکانىنى گۇتارسىن"
   },
-  "block:ug_KZ": <String, Object>{
+  "block:ug_Cyrl_KZ": <String, Object>{
     "achievementDescription_christmas_list_switch": "Рождество байримида бир ойниғучини санта бовайниң яхши вә шох балилар тизимлики арисида йөткә.",
     "achievementDescription_countdown_100": "Тәтүр санаштики 100 соални байқа.",
     "achievementDescription_countdown_300": "Тәтүр санаштики 300 соални байқа.",
@@ -90994,7 +90994,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Һечнемә тапалмиған яки бурун ейтилғанни тәкрарлиған киши ичимликини түгәтсун"
   },
-  "block:uz_AF": <String, Object>{
+  "block:uz_Arab_AF": <String, Object>{
     "achievementDescription_christmas_list_switch": "راجدېستوادا اۉیینچینی سانتانینگ یخشی وا شۉخ بالالار رۉیخاتلاری اراسیدا المشتیر.",
     "achievementDescription_countdown_100": "100 تا ارتگا هیسابلاش کۉرساتمالارینی تاپینگ.",
     "achievementDescription_countdown_300": "300 تا ارقاگا هیسابلاش کۉرساتمالارینی کاشف ېتینگ.",

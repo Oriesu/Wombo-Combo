@@ -1876,8 +1876,8 @@
       "case": "minority_common",
       "status": "applied",
       "previous_ui_language": "en",
-      "previous_json": "pa_IN",
-      "json": "pa_IN",
+      "previous_json": "pa_Guru_IN",
+      "json": "pa_Guru_IN",
       "arb": "pa",
       "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
       "block_override": null
@@ -1887,11 +1887,11 @@
       "case": "minority_common",
       "status": "applied",
       "previous_ui_language": "en",
-      "previous_json": "pa_PK",
-      "json": "pa_PK",
+      "previous_json": "pa_Arab_PK",
+      "json": "pa_Arab_PK",
       "arb": "pa",
       "note": "Existing country-specific common-language game route retained; interface now uses its corresponding regional ARB.",
-      "block_override": "pa_PK"
+      "block_override": "pa_Arab_PK"
     },
     {
       "locale": "lb_LU",
@@ -2339,7 +2339,7 @@
       "status": "applied",
       "previous_ui_language": "en",
       "previous_json": "bn",
-      "json": "mni",
+      "json": "mni_Beng_IN",
       "arb": "mni",
       "note": "Historical Meitei diaspora; generic Bengali-script ARB/game fallback, Meitei Mayek separately selectable.",
       "block_override": null
@@ -2823,7 +2823,7 @@
       "status": "applied",
       "previous_ui_language": "en",
       "previous_json": "nl_NL_BE",
-      "json": "rif_MA",
+      "json": "rif_Latn_MA",
       "arb": "rif",
       "note": "Riffian diaspora uses generic Latin Tarifit UI and Moroccan game block; Tifinagh separately selectable.",
       "block_override": null
@@ -3417,7 +3417,7 @@
       "status": "applied",
       "previous_ui_language": "en",
       "previous_json": "fa_AF",
-      "json": "ug",
+      "json": "ug_Arab",
       "arb": "ug",
       "note": "Use the dedicated language or script interface and game catalog through normal fallback, regardless of the host country.",
       "block_override": null
@@ -3428,21 +3428,21 @@
       "status": "applied",
       "previous_ui_language": "en",
       "previous_json": "ru_BY_EE_KG_KZ_LT_LV_MD_RU_TJ_TM_UZ",
-      "json": "ug_KZ",
+      "json": "ug_Cyrl_KZ",
       "arb": "ug",
       "note": "Cyrillic Uyghur for Central Asia, principally Kazakhstan; locally adapted game content and UI. USD alternatives not needed for this Kazakhstan route.",
-      "block_override": "ug_KZ"
+      "block_override": "ug_Cyrl_KZ"
     },
     {
       "locale": "ug_Cyrl_MN",
       "case": "own_catalog",
       "status": "applied",
       "previous_ui_language": "en",
-      "previous_json": "mn_MN",
-      "json": "ug_KZ",
+      "previous_json": "mn_Cyrl_MN",
+      "json": "ug_Cyrl_KZ",
       "arb": "ug",
       "note": "Use the dedicated language or script interface and game catalog through normal fallback, regardless of the host country.",
-      "block_override": "ug_KZ"
+      "block_override": "ug_Cyrl_KZ"
     },
     {
       "locale": "umb_AO",

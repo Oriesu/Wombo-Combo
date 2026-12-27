@@ -21,8 +21,8 @@ def locale_candidates(tag):
   country = next((part.upper() for part in parts[1:] if re.fullmatch(r"[A-Za-z]{2}|\d{3}", part)), None)
   return [candidate for candidate in (
     f"{language}_{script}_{country}" if script and country else None,
-    f"{language}_{country}" if country else None,
     f"{language}_{script}" if script else None,
+    f"{language}_{country}" if country else None,
     language
   ) if candidate]
 
@@ -48,37 +48,61 @@ def load_representatives(source):
 
 
 
+def catalog_script(block):
+  parts = block.split("_")
+  return parts[1] if len(parts) > 1 and re.fullmatch(r"[A-Z][a-z]{3}", parts[1]) else None
+
+
 def routes_from_catalog_names(representatives):
   routes = {}
+  script_blocks, country_blocks = {}, {}
   for block in representatives:
     parts = block.split("_")
     if len(parts) < 2:
       continue
-    script = parts[1] if re.fullmatch(r"[A-Z][a-z]{3}", parts[1]) else None
+    script = catalog_script(block)
+    if script is not None:
+      script_blocks.setdefault(f"{parts[0]}_{script}", []).append(block)
     countries = parts[2:] if script else parts[1:]
-    if not countries or not all(re.fullmatch(r"[A-Z]{2}", country) for country in countries):
+    if not all(re.fullmatch(r"[A-Z]{2}", country) for country in countries):
       continue
     for country in countries:
       tag = "_".join([parts[0], *([script] if script else []), country])
       if tag in routes:
         raise ValueError(f"Duplicate catalog country: {tag}")
       routes[tag] = block
+      if script is not None:
+        country_blocks.setdefault(f"{parts[0]}_{country}", []).append(block)
   for block, tag in representatives.items():
     if block == tag:
       continue
     if tag in routes and routes[tag] != block:
       raise ValueError(f"Conflicting representative: {tag}")
     routes[tag] = block
-  for block in representatives:
-    parts = block.split("_")
-    if len(parts) < 3 or not re.fullmatch(r"[A-Z][a-z]{3}", parts[1]):
+  for tag, blocks in script_blocks.items():
+    if tag in routes:
+      if routes[tag] not in blocks:
+        raise ValueError(f"Conflicting script default: {tag}")
       continue
-    default = routes.get(parts[0], "")
-    if not default.startswith(f"{parts[0]}_{parts[1]}_"):
+    default = routes.get(tag.split("_")[0])
+    if default in blocks:
+      routes[tag] = default
+    elif len(blocks) == 1:
+      routes[tag] = blocks[0]
+    else:
+      raise ValueError(f"Missing script default: {tag}")
+  for tag, blocks in country_blocks.items():
+    if tag in routes:
       continue
-    for country in parts[2:]:
-      if re.fullmatch(r"[A-Z]{2}", country):
-        routes.setdefault(f"{parts[0]}_{country}", block)
+    if len(blocks) == 1:
+      routes[tag] = blocks[0]
+    else:
+      default = routes.get(tag.split("_")[0])
+      script = catalog_script(default) if default else None
+      matches = [block for block in blocks if catalog_script(block) == script]
+      if len(matches) != 1:
+        raise ValueError(f"Missing country script default: {tag}")
+      routes[tag] = matches[0]
   return routes
 
 

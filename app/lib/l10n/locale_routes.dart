@@ -9,7 +9,7 @@ const Map<String, String> _localeRouteGroups = <String, String>{
   'ar_EG_SD': 'apd_SD arz_EG bej_SD cop_EG fia_SD fvr_SD mls_SD zag_SD',
   'az': 'tkr_AZ ttt_AZ',
   'bal': 'bgn_AF bgn_IR bgn_PK',
-  'bm_ML': 'bmq_ML bze_ML dtm_ML dyu_BF kao_ML khq_ML mwk_ML ses_ML snk_ML',
+  'bm_Latn_ML': 'bmq_ML bze_ML dtm_ML dyu_BF kao_ML khq_ML mwk_ML ses_ML snk_ML',
   'bn': 'bpy_IN ccp_BD ccp_IN grt_BD mro_BD rkt_BD rkt_IN syl_BD',
   'da': 'jut_DK',
   'de':
@@ -55,7 +55,7 @@ const Map<String, String> _localeRouteGroups = <String, String>{
   'et': 'vro_EE',
   'fa_AF': 'haz_AF prd_AF',
   'fa_IR': 'bqi_IR gbz_IR glk_IR lki_IR lrc_IR luz_IR mzn_IR prd_IR rmt_IR sdh_IR',
-  'ff_BF_CM_GH_GM_GN_GW_LR_MR_NE_NG_SL_SN': 'ffm_ML fuq_NE',
+  'ff_Latn_BF_CM_GH_GM_GN_GW_LR_MR_NE_NG_SL_SN': 'ffm_ML fuq_NE',
   'fi': 'rmf_FI smn_FI sms_FI',
   'fil': 'bik_PH bku_PH bto_PH ceb_PH cps_PH fbl_PH hil_PH hnn_PH ilo_PH krj_PH mdh_PH pag_PH pam_PH tbw_PH tsg_PH war_PH',
   'fr_AD_AT_BE_CH_CY_DE_FR_GR_HU_IT_LU_MC_MT_NL_PT_RO': 'br_FR co_FR eu_FR frp_FR gsw_FR hnj_FR oc_FR pcd_FR wa_BE',
@@ -88,8 +88,8 @@ const Map<String, String> _localeRouteGroups = <String, String>{
   'ne': 'bap_NP bfy_NP dty_NP gvr_NP jml_NP lep_IN lep_NP lif_IN lif_NP mgp_NP mrd_NP rjs_NP taj_NP tdg_NP tdh_NP tkt_NP unr_Deva_NP xsr_NP',
   'nl_NL_BE': 'fy_NL gos_NL li_NL nds_NL vls_BE zea_NL',
   'nl_SR': 'hnj_SR srn_SR',
-  'pa_IN': 'lah_IN',
-  'pa_PK': 'lah_PK',
+  'pa_Guru_IN': 'lah_IN',
+  'pa_Arab_PK': 'lah_PK',
   'pl': 'be_PL csb_PL szl_PL',
   'pt_AO_CV_GW_MZ_ST': 'kmb_AO umb_AO',
   'pt_BR': 'yrl_BR',
@@ -98,7 +98,7 @@ const Map<String, String> _localeRouteGroups = <String, String>{
   'ru_BY_EE_KG_KZ_LT_LV_MD_RU_TJ_TM_UZ':
       'ab_GE ady_RU alt_RU av_RU ba ba_RU be be_BY bua_RU ce_RU chm_RU cu_RU cv cv_RU dar_RU gag_MD inh_RU izh_RU kbd_RU koi_RU krc_RU krl_RU '
       'kum_RU kv_RU lbe_RU lez_RU mdf_RU mrj_RU myv_RU os_RU pnt_Cyrl_RU sah_RU tyv_RU udm_RU vep_RU vot_RU',
-  'sr': 'bs bs_BA',
+  'sr_Latn': 'bs bs_BA',
   'sr_Cyrl': 'bs_Cyrl_BA',
   'sv': 'fit_SE rmu_SE sma_SE smj_SE yi_SE',
   'swb': 'wni_KM',
@@ -119,16 +119,21 @@ final Map<String, String> localeRoutes = _expandRouteGroups(_localeRouteGroups);
 
 Map<String, String> _expandRouteGroups(Map<String, String> groups) {
   final routes = <String, String>{};
+  final scriptBlocks = <String, List<String>>{};
+  final countryBlocks = <String, List<String>>{};
   for (final block in gameCatalogRepresentatives.keys) {
     final parts = block.split('_');
+    final language = parts.first;
     if (parts.length < 2) continue;
-    final script = RegExp(r'^[A-Z][a-z]{3}$').hasMatch(parts[1]) ? parts[1] : null;
+    final script = gameCatalogScriptFor(block);
+    if (script != null) scriptBlocks.putIfAbsent('${language}_$script', () => []).add(block);
     final countries = parts.skip(script == null ? 1 : 2);
-    if (countries.isEmpty || !countries.every(RegExp(r'^[A-Z]{2}$').hasMatch)) continue;
+    if (!countries.every(RegExp(r'^[A-Z]{2}$').hasMatch)) continue;
     for (final country in countries) {
-      final tag = [parts.first, if (script != null) script, country].join('_');
+      final tag = [language, if (script != null) script, country].join('_');
       if (routes.containsKey(tag)) throw StateError('Duplicate catalog country: $tag');
       routes[tag] = block;
+      if (script != null) countryBlocks.putIfAbsent('${language}_$country', () => []).add(block);
     }
   }
   for (final entry in gameCatalogRepresentatives.entries) {
@@ -136,13 +141,33 @@ Map<String, String> _expandRouteGroups(Map<String, String> groups) {
     if (routes.containsKey(entry.value) && routes[entry.value] != entry.key) throw StateError('Conflicting representative: ${entry.value}');
     routes[entry.value] = entry.key;
   }
-  for (final block in gameCatalogRepresentatives.keys) {
-    final parts = block.split('_');
-    if (parts.length < 3 || !RegExp(r'^[A-Z][a-z]{3}$').hasMatch(parts[1])) continue;
-    final defaultBlock = routes[parts.first];
-    if (defaultBlock == null || !defaultBlock.startsWith('${parts.first}_${parts[1]}_')) continue;
-    for (final country in parts.skip(2)) {
-      if (RegExp(r'^[A-Z]{2}$').hasMatch(country)) routes.putIfAbsent('${parts.first}_$country', () => block);
+  for (final entry in scriptBlocks.entries) {
+    final language = entry.key.split('_').first;
+    final existing = routes[entry.key];
+    if (existing != null) {
+      if (!entry.value.contains(existing)) throw StateError('Conflicting script default: ${entry.key}');
+      continue;
+    }
+    final defaultBlock = routes[language];
+    if (entry.value.contains(defaultBlock)) {
+      routes[entry.key] = defaultBlock!;
+    } else if (entry.value.length == 1) {
+      routes[entry.key] = entry.value.single;
+    } else {
+      throw StateError('Missing script default: ${entry.key}');
+    }
+  }
+  for (final entry in countryBlocks.entries) {
+    if (routes.containsKey(entry.key)) continue;
+    final language = entry.key.split('_').first;
+    if (entry.value.length == 1) {
+      routes[entry.key] = entry.value.single;
+    } else {
+      final defaultBlock = routes[language];
+      final defaultScript = defaultBlock == null ? null : gameCatalogScriptFor(defaultBlock);
+      final matches = entry.value.where((block) => gameCatalogScriptFor(block) == defaultScript).toList();
+      if (matches.length != 1) throw StateError('Missing country script default: ${entry.key}');
+      routes[entry.key] = matches.single;
     }
   }
   for (final entry in groups.entries) {
@@ -151,6 +176,11 @@ Map<String, String> _expandRouteGroups(Map<String, String> groups) {
     }
   }
   return Map<String, String>.unmodifiable(routes);
+}
+
+String? gameCatalogScriptFor(String block) {
+  final parts = block.split('_');
+  return parts.length > 1 && RegExp(r'^[A-Z][a-z]{3}$').hasMatch(parts[1]) ? parts[1] : null;
 }
 
 const Map<String, String> gameCatalogRepresentatives = <String, String>{
@@ -171,9 +201,9 @@ const Map<String, String> gameCatalogRepresentatives = <String, String>{
   'az': 'az',
   'bal': 'bal',
   'bg': 'bg',
-  'bho_IN_NP': 'bho',
-  'bho_MU': 'bho_Latn',
-  'bm_ML': 'bm',
+  'bho_Deva_IN_NP': 'bho',
+  'bho_Latn_MU': 'bho_Latn',
+  'bm_Latn_ML': 'bm',
   'bm_Nkoo_ML': 'bm_Nkoo',
   'bn': 'bn',
   'bo': 'bo',
@@ -222,7 +252,7 @@ const Map<String, String> gameCatalogRepresentatives = <String, String>{
   'fa_AF': 'fa_AF',
   'fa_IR': 'fa',
   'ff_Adlm_BF_CM_GH_GM_GN_GW_LR_MR_NE_NG_SL_SN': 'ff_Adlm',
-  'ff_BF_CM_GH_GM_GN_GW_LR_MR_NE_NG_SL_SN': 'ff',
+  'ff_Latn_BF_CM_GH_GM_GN_GW_LR_MR_NE_NG_SL_SN': 'ff',
   'fi': 'fi',
   'fil': 'fil',
   'fo': 'fo',
@@ -261,8 +291,8 @@ const Map<String, String> gameCatalogRepresentatives = <String, String>{
   'kac': 'kac',
   'kea': 'kea',
   'kg': 'kg',
-  'kk_KZ': 'kk',
-  'kk_MN': 'kk_Arab_MN',
+  'kk_Cyrl_KZ': 'kk',
+  'kk_Arab_MN': 'kk_Arab_MN',
   'kl': 'kl',
   'km': 'km',
   'kn': 'kn',
@@ -272,7 +302,7 @@ const Map<String, String> gameCatalogRepresentatives = <String, String>{
   'kok': 'kok',
   'kpe': 'kpe',
   'ks': 'ks',
-  'ku_AM_AZ_DE_GE_SY_TM_TR': 'ku',
+  'ku_Latn_AM_AZ_DE_GE_SY_TM_TR': 'ku',
   'ku_Arab_LB': 'ku_Arab',
   'ky': 'ky',
   'lb': 'lb',
@@ -285,16 +315,16 @@ const Map<String, String> gameCatalogRepresentatives = <String, String>{
   'mag': 'mag',
   'mai': 'mai',
   'makhuwa': 'vmw',
-  'man_GN_GM': 'man',
+  'man_Latn_GN_GM': 'man',
   'man_Nkoo_GM_GN': 'man_Nkoo',
   'mfe': 'mfe',
   'mg': 'mg',
   'mk': 'mk',
   'ml': 'ml',
-  'mn_CN': 'mn_Mong_CN',
-  'mn_MN': 'mn',
-  'mni': 'mni_Beng_IN',
-  'mni_Mtei': 'mni_Mtei_IN',
+  'mn_Mong_CN': 'mn_Mong_CN',
+  'mn_Cyrl_MN': 'mn',
+  'mni_Beng_IN': 'mni',
+  'mni_Mtei_IN': 'mni_Mtei_IN',
   'mnw': 'mnw',
   'mos': 'mos',
   'mr': 'mr',
@@ -312,8 +342,8 @@ const Map<String, String> gameCatalogRepresentatives = <String, String>{
   'ny': 'ny',
   'om': 'om',
   'or': 'or',
-  'pa_IN': 'pa',
-  'pa_PK': 'pa_Arab_PK',
+  'pa_Guru_IN': 'pa',
+  'pa_Arab_PK': 'pa_Arab_PK',
   'pcm': 'pcm',
   'pl': 'pl',
   'ps_AF': 'ps_AF',
@@ -324,7 +354,7 @@ const Map<String, String> gameCatalogRepresentatives = <String, String>{
   'pt_TL': 'pt_TL',
   'raj': 'raj',
   'rhg': 'rhg',
-  'rif_MA': 'rif',
+  'rif_Latn_MA': 'rif',
   'rif_Tfng_MA': 'rif_Tfng',
   'ro': 'ro',
   'ru_BG': 'ru_BG',
@@ -332,12 +362,12 @@ const Map<String, String> gameCatalogRepresentatives = <String, String>{
   'ru_UA': 'ru_UA',
   'rw': 'rw',
   'sat': 'sat',
-  'sd_IN': 'sd_Deva_IN',
-  'sd_PK': 'sd',
+  'sd_Deva_IN': 'sd_Deva_IN',
+  'sd_Arab_PK': 'sd',
   'se': 'se',
   'sg': 'sg',
   'shi_Latn_MA': 'shi_Latn',
-  'shi_MA': 'shi',
+  'shi_Tfng_MA': 'shi',
   'shn': 'shn',
   'si': 'si',
   'sk': 'sk',
@@ -345,7 +375,7 @@ const Map<String, String> gameCatalogRepresentatives = <String, String>{
   'sl': 'sl',
   'so': 'so',
   'sq': 'sq',
-  'sr': 'sr_Latn',
+  'sr_Latn': 'sr_Latn',
   'sr_Cyrl': 'sr',
   'sus': 'sus',
   'sv': 'sv',
@@ -363,8 +393,8 @@ const Map<String, String> gameCatalogRepresentatives = <String, String>{
   'thr': 'thr',
   'ti': 'ti',
   'tig': 'tig',
-  'tk_AF': 'tk_Arab_AF',
-  'tk_TM': 'tk',
+  'tk_Arab_AF': 'tk_Arab_AF',
+  'tk_Latn_TM': 'tk',
   'tly': 'tly',
   'tmh': 'tmh',
   'tr': 'tr',
@@ -372,12 +402,12 @@ const Map<String, String> gameCatalogRepresentatives = <String, String>{
   'tsj': 'tsj',
   'tt': 'tt',
   'tzm': 'tzm',
-  'ug': 'ug',
-  'ug_KZ': 'ug_Cyrl',
+  'ug_Arab': 'ug',
+  'ug_Cyrl_KZ': 'ug_Cyrl',
   'uk': 'uk',
   'ur': 'ur',
-  'uz_AF': 'uz_Arab_AF',
-  'uz_UZ': 'uz',
+  'uz_Arab_AF': 'uz_Arab_AF',
+  'uz_Latn_UZ': 'uz',
   'vi': 'vi',
   'wo': 'wo',
   'yo': 'yo',
@@ -410,8 +440,8 @@ Iterable<String> gameCatalogCandidates({required String languageCode, String? sc
   final route = localeRouteFor(languageCode: language, scriptCode: script, countryCode: country);
   if (route != null) yield route;
   if (script != null && country != null) yield '${language}_${script}_$country';
-  if (country != null) yield '${language}_$country';
   if (script != null) yield '${language}_$script';
+  if (country != null) yield '${language}_$country';
   yield language;
   yield gameDataUltimateFallback;
 }
@@ -441,13 +471,13 @@ String? _routeFor(
       final exact = routes['${language}_${script}_$country'];
       if (exact != null) return exact;
     }
-    if (country != null) {
-      final regional = routes['${language}_$country'];
-      if (regional != null) return regional;
-    }
     if (script != null) {
       final scripted = routes['${language}_$script'];
       if (scripted != null) return scripted;
+    }
+    if (country != null) {
+      final regional = routes['${language}_$country'];
+      if (regional != null) return regional;
     }
     return routes[language];
   }

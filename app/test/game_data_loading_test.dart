@@ -102,9 +102,9 @@ void main() {
     final variants = <Locale, String>{
       const Locale('sr'): 'sr_Cyrl',
       const Locale.fromSubtags(languageCode: 'sr', scriptCode: 'Cyrl', countryCode: 'RS'): 'sr_Cyrl',
-      const Locale.fromSubtags(languageCode: 'sr', scriptCode: 'Latn', countryCode: 'RS'): 'sr',
-      const Locale.fromSubtags(languageCode: 'mni', scriptCode: 'Mtei', countryCode: 'IN'): 'mni_Mtei',
-      const Locale.fromSubtags(languageCode: 'mni', scriptCode: 'Beng', countryCode: 'IN'): 'mni'
+      const Locale.fromSubtags(languageCode: 'sr', scriptCode: 'Latn', countryCode: 'RS'): 'sr_Latn',
+      const Locale.fromSubtags(languageCode: 'mni', scriptCode: 'Mtei', countryCode: 'IN'): 'mni_Mtei_IN',
+      const Locale.fromSubtags(languageCode: 'mni', scriptCode: 'Beng', countryCode: 'IN'): 'mni_Beng_IN'
     };
     for (final entry in variants.entries) {
       await GameData.loadForLocale(entry.key);
