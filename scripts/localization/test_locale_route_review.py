@@ -5,6 +5,7 @@ import unittest
 
 from scripts.localization.play_locale_routes import load_game_routes, load_explicit_game_routes, load_representatives, resolve_game_block, game_language, routes_from_catalog_names
 from scripts.repository_layout import ROOT, game_catalog_dir
+from scripts.localization.arb_catalogs import load_block_arb
 
 
 class LocaleRouteReviewTests(unittest.TestCase):
@@ -96,6 +97,33 @@ class LocaleRouteReviewTests(unittest.TestCase):
                 self.assertNotIn(tag, explicit)
         self.assertEqual(resolve_game_block("bs_Cyrl_BA", routes, reps), "sr_Cyrl")
         self.assertEqual(resolve_game_block("bs_BA", routes, reps), "sr_Latn")
+
+    def test_friki_question_penalty_stays_separate_from_all_game_catalogs(self):
+        base = ROOT / "app/lib/l10n"
+        source = (base / "locale_routes.dart").read_text()
+        reps = load_representatives(source)
+        routes = load_game_routes(source)
+        labels = set()
+        for block in reps:
+            with self.subTest(block=block):
+                label = load_block_arb(base, block).get("frikiQuestionPenalty")
+                self.assertTrue(isinstance(label, str) and label.strip())
+                labels.add(label.casefold())
+        reference = resolve_game_block("es_ES", routes, reps)
+        for platform in ("ios", "android"):
+            folder = game_catalog_dir(platform)
+            count = len(json.loads((folder / f"game_data_{reference}.json").read_text())["frikiQuestions"])
+            self.assertGreater(count, 0)
+            for block in reps:
+                with self.subTest(platform=platform, block=block):
+                    catalog = json.loads((folder / f"game_data_{block}.json").read_text())
+                    self.assertNotIn("frikiQuestionPenalty", catalog)
+                    questions = catalog["frikiQuestions"]
+                    self.assertIsInstance(questions, list)
+                    self.assertEqual(len(questions), count)
+                    for question in questions:
+                        self.assertTrue(isinstance(question, str) and question.strip())
+                        self.assertFalse(any(label in question.casefold() for label in labels))
 
     def test_new_interface_catalogs_are_complete_in_both_variants(self):
         languages = json.loads((ROOT / 'scripts/localization/locale_route_review.json').read_text())['new_interface_catalogs']
